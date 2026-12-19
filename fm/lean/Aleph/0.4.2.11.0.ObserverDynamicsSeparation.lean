@@ -301,4 +301,164 @@ theorem checked_certificate_rejects_violation :
 theorem checked_certificate_accepts_valid :
     checkDefectBound 0 1 = true := rfl
 
+
+/-! ## Dynamical adequacy in general (Slice B generalization)
+
+The fixtures above are instances of one criterion, stated here in
+plain form (this module imports no fiber-descent owner, and no
+parallel adequacy definition is introduced): a report `P` is
+dynamically adequate for demand `D` under dynamics `T` iff
+`D ∘ T` is constant on `P`-fibers, iff no colliding pair is
+separated by the evolved demand. The canonical kernel-inclusion
+packaging is `Aleph.Discovery.FiberDescent.KernelLe P (D ∘ T)` in
+`0.2.3.1.8.FiberDescentClassifier`; the statements below are its
+decoder/fiber form for this module's fixtures. -/
+
+/-- Dynamical adequacy criterion: fiber constancy of the evolved
+demand is exactly absence of a dynamical obstruction pair.
+Decidable demand equality keeps the reverse direction
+constructive; for arbitrary `Q` it is classical. -/
+theorem dyn_adequate_iff_no_collision {X R Q : Type} [DecidableEq Q]
+    (P : X → R) (D : X → Q) (T : X → X) :
+    (∀ a b, P a = P b → D (T a) = D (T b)) ↔
+      ¬ ∃ a b, P a = P b ∧ D (T a) ≠ D (T b) := by
+  constructor
+  · rintro h ⟨a, b, hab, hne⟩
+    exact hne (h a b hab)
+  · intro h a b hab
+    by_cases hd : D (T a) = D (T b)
+    · exact hd
+    · exact absurd ⟨a, b, hab, hd⟩ h
+
+/-- A dynamical decoder exists only if the evolved demand is
+constant on report fibers (forward half, no hypotheses). The
+converse needs a default demand value for unrealized reports;
+see the empty-boundary countermodel below. -/
+theorem dyn_fiberConstant_of_decoder {X R Q : Type}
+    {P : X → R} {D : X → Q} {T : X → X}
+    (h : ∃ g : R → Q, ∀ a, g (P a) = D (T a)) :
+    ∀ a b, P a = P b → D (T a) = D (T b) := by
+  obtain ⟨g, hg⟩ := h
+  intro a b hab
+  rw [← hg a, ← hg b, hab]
+
+/-- Pointwise report preservation `P (T a) = P a` lets the static
+decoder itself decode the evolved demand. This generalizes
+`dynamical_adequate_of_report_preserving` from
+`Bool × Bool`/first-coordinate to arbitrary report/demand.
+Preservation is sufficient, not necessary (next theorem); the
+exact criterion is fiber constancy of `D ∘ T` above. -/
+theorem dyn_decoder_of_static_of_report_preserving {X R Q : Type}
+    {P : X → R} {D : X → Q} {T : X → X}
+    (hstatic : ∃ g : R → Q, ∀ a, g (P a) = D a)
+    (hpres : ∀ a, P (T a) = P a) :
+    ∃ g : R → Q, ∀ a, g (P a) = D (T a) := by
+  obtain ⟨g, hg⟩ := hstatic
+  exact ⟨g, fun a => by rw [← hpres a]; exact hg (T a)⟩
+
+/-- Pointwise preservation is stronger than needed: negating the
+reported coordinate preserves fibers (fiber law holds, dynamical
+decoder `not` exists) but does not preserve the report pointwise. -/
+theorem report_preserving_not_necessary :
+    (∃ g : Bool → Bool, ∀ x : Bool × Bool,
+        g x.1 = (fun y : Bool × Bool => y.1) ((fun z : Bool × Bool =>
+          (!z.1, z.2)) x)) ∧
+      ¬ ∀ x : Bool × Bool,
+          ((fun z : Bool × Bool => (!z.1, z.2)) x).1 = x.1 :=
+  ⟨⟨fun b => !b, fun _ => rfl⟩,
+    fun h => Bool.noConfusion (h (true, false))⟩
+
+/-- Static adequacy does not imply dynamical adequacy, integer
+form: first-coordinate report/demand, swap dynamics. -/
+theorem static_not_dyn_int :
+    (∃ g : Int → Int, ∀ v : Int × Int, g v.1 = v.1) ∧
+      ¬ ∃ g : Int → Int, ∀ v : Int × Int, g v.1 = (Prod.swap v).1 :=
+  ⟨⟨id, fun _ => rfl⟩,
+    no_decoder_of_collision Prod.fst (fun v : Int × Int => (Prod.swap v).1)
+      (x := (1, 0)) (x' := (1, 1)) rfl (by decide)⟩
+
+/-- Dynamical adequacy does not imply static adequacy: collapsing
+dynamics. The evolved demand is constant, the static demand is
+the obstructed second coordinate. -/
+theorem dyn_not_static :
+    (∃ g : Bool → Bool, ∀ x : Bool × Bool,
+        g x.1 = (fun y : Bool × Bool => y.2)
+          ((fun _ : Bool × Bool => (false, false)) x)) ∧
+      ¬ ∃ g : Bool → Bool, ∀ x : Bool × Bool, g x.1 = x.2 :=
+  ⟨⟨fun _ => false, fun _ => rfl⟩,
+    no_decoder_of_collision Prod.fst Prod.snd
+      (x := (true, false)) (x' := (true, true)) rfl (by decide)⟩
+
+/-- Empty boundary: fiber constancy holds vacuously, but no total
+decoder `Unit → Empty` exists. Fiber constancy is realized-image
+decoding, not ambient decoding, without an inhabitedness
+hypothesis. -/
+theorem dyn_empty_no_ambient_decoder :
+    (∀ a b : Empty, (fun _ : Empty => ()) a = (fun _ : Empty => ()) b →
+        (fun e : Empty => (Empty.elim e : Empty)) (id a) =
+          (fun e : Empty => (Empty.elim e : Empty)) (id b)) ∧
+      ¬ ∃ g : Unit → Empty, ∀ a : Empty, g () = a.elim :=
+  ⟨fun a => Empty.elim a, fun h => by obtain ⟨g, -⟩ := h; exact Empty.elim (g ())⟩
+
+/-- Nonsurjective report, integer form: dynamical decoders need
+not be unique off the realized image. -/
+theorem dyn_decoder_not_unique_int :
+    ∃ g₁ g₂ : Int → Int,
+      (∀ a : Int, g₁ ((fun _ : Int => 0) a) =
+          (fun _ : Int => 0) (id a)) ∧
+      (∀ a : Int, g₂ ((fun _ : Int => 0) a) =
+          (fun _ : Int => 0) (id a)) ∧
+      g₁ ≠ g₂ :=
+  ⟨fun _ => 0, id, fun _ => rfl, fun _ => rfl,
+    fun h => by have h' := congrFun h 1; simp at h'⟩
+
+/-! ## Restricted search / replay coverage
+
+A decoder (or replay) verified on a listed set of states extends
+to all states exactly under representative coverage: every state
+has a listed representative with the same report and the same
+evolved demand. Without coverage, restricted success is not
+universal adequacy. -/
+
+/-- Representative coverage extends a restricted dynamical decoder
+to a universal one. -/
+theorem dyn_decoder_of_restricted_representatives {X R Q : Type}
+    {P : X → R} {D : X → Q} {T : X → X} {l : List X} {g : R → Q}
+    (hrep : ∀ a, ∃ a' ∈ l, P a' = P a ∧ D (T a') = D (T a))
+    (hcheck : ∀ a ∈ l, g (P a) = D (T a)) :
+    ∀ a, g (P a) = D (T a) := by
+  intro a
+  obtain ⟨a', ha', hP, hD⟩ := hrep a
+  rw [← hP, hcheck a' ha', hD]
+
+/-- Without coverage the extension fails: identity decoder checks
+on the single listed state `(true, true)` for swap dynamics, yet
+no universal dynamical decoder exists, and `(true, false)` has
+no representative in the list. This is the restricted-quantifier
+fence behind `replay_one_trajectory_not_universal`, in decoder
+form. -/
+theorem restricted_decoder_not_universal :
+    (∀ x ∈ [(true, true)], id x.1 = (Prod.swap x).1) ∧
+      (¬ ∃ g : Bool → Bool, ∀ x : Bool × Bool, g x.1 = (Prod.swap x).1) ∧
+      ¬ ∀ a : Bool × Bool, ∃ a' ∈ [(true, true)],
+          a'.1 = a.1 ∧ (Prod.swap a').1 = (Prod.swap a).1 := by
+  refine ⟨by simp, static_adequate_dynamically_inadequate.2,
+    fun hrep => ?_⟩
+  obtain ⟨a', ha', -, hD⟩ := hrep (true, false)
+  simp at ha'
+  rw [ha'] at hD
+  exact Bool.noConfusion hD
+
+#print axioms dyn_adequate_iff_no_collision
+#print axioms dyn_fiberConstant_of_decoder
+#print axioms dyn_decoder_of_static_of_report_preserving
+#print axioms report_preserving_not_necessary
+#print axioms static_not_dyn_int
+#print axioms dyn_not_static
+#print axioms dyn_empty_no_ambient_decoder
+#print axioms dyn_decoder_not_unique_int
+#print axioms dyn_decoder_of_restricted_representatives
+#print axioms restricted_decoder_not_universal
+
+
 end Aleph.ObserverDynamicsSeparation

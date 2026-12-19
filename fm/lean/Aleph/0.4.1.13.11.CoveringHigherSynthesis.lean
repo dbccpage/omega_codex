@@ -400,4 +400,91 @@ theorem graded_square_fence
       HigherCellOnset.matZero :=
   (HigherCellOnset.graded_square_commuting dh0 dh1 dv0 dv1 s hs hh hv hc).1
 
+
+/-! ## Restricted search: coverage is the price of a negative result
+
+Slice B generalization of `cap_search_none_is_family_exact`. A
+negative search over a restricted candidate family yields a
+universal nonexistence statement exactly under representative
+coverage of the declared candidate class. Without coverage, the
+negative result is about the searched family only. -/
+
+/-- Representative-coverage form: if every candidate in the
+declared class `P` has a listed representative with the same
+`fits` value, and no listed candidate fits, then no candidate in
+the class fits. Literal containment of the class in the list is
+sufficient but stronger than needed. -/
+theorem restricted_search_none_of_representatives {α : Type}
+    {fits : α → Bool} {P : α → Prop} {l : List α}
+    (hrep : ∀ c, P c → ∃ c' ∈ l, fits c' = fits c)
+    (hnone : ∀ c ∈ l, fits c = false) :
+    ¬ ∃ c, P c ∧ fits c = true := by
+  rintro ⟨c, hc, hfit⟩
+  obtain ⟨c', hc', hfits⟩ := hrep c hc
+  rw [hnone c' hc', hfit] at hfits
+  exact Bool.noConfusion hfits
+
+/-- Coverage cannot be dropped: searching `[false]` with
+`fits = id` is negative, a fitting candidate exists in the class
+`True`, and representative coverage fails. -/
+theorem restricted_search_not_covering_countermodel :
+    (∀ c ∈ [false], id c = false) ∧
+      (∃ c : Bool, True ∧ id c = true) ∧
+      ¬ ∀ c : Bool, True → ∃ c' ∈ [false], id c' = id c := by
+  refine ⟨by decide, ⟨true, trivial, rfl⟩, fun hrep => ?_⟩
+  obtain ⟨c', hc', hfit⟩ := hrep true trivial
+  simp at hc'
+  rw [hc'] at hfit
+  exact Bool.noConfusion hfit
+
+/-- Representative coverage is strictly weaker than containing
+the class: `[false]` represents all of `Bool` for a constant
+`fits`, although `true ∉ [false]`. -/
+theorem restricted_representatives_strictly_weaker :
+    (∀ c : Bool, True →
+        ∃ c' ∈ [false], (fun _ : Bool => false) c' =
+          (fun _ : Bool => false) c) ∧
+      ¬ ∀ c : Bool, c ∈ [false] :=
+  ⟨fun _ _ => ⟨false, by simp, rfl⟩,
+    fun h => by have h' := h true; simp at h'⟩
+
+/-- Cap-search form: a negative cap search does not exclude
+fitting candidates outside the permutation family of the searched
+vertices. Length-two candidates fit, the searched family is the
+permutations of `[false]` only. -/
+theorem cap_search_none_not_universal_outside_family :
+    CapBoundedElimination.capSearch
+        (fun l : List Bool => decide (l.length = 2)) [false] = none ∧
+      ∃ candidate : List Bool,
+        decide (candidate.length = 2) = true ∧
+          ¬ candidate.Perm [false] := by
+  refine ⟨by decide, [false, true], by decide, fun hperm => ?_⟩
+  have hlen := hperm.length_eq
+  simp at hlen
+
+/-- The searched family depends only on the permutation class of
+the vertices: negative cap search is invariant under permuting
+the vertex list. Coverage of a candidate class by permutations
+of one vertex list is coverage by permutations of any permuted
+list; it is still not coverage of other lengths/classes. -/
+theorem cap_search_none_perm_invariant {α : Type}
+    (fits : List α → Bool) {vertices vertices' : List α}
+    (hperm : vertices'.Perm vertices) :
+    CapBoundedElimination.capSearch fits vertices' = none ↔
+      CapBoundedElimination.capSearch fits vertices = none := by
+  rw [CapBoundedElimination.capSearch_none_iff,
+    CapBoundedElimination.capSearch_none_iff]
+  constructor
+  · intro h ⟨candidate, hcand, hfit⟩
+    exact h ⟨candidate, hcand.trans hperm.symm, hfit⟩
+  · intro h ⟨candidate, hcand, hfit⟩
+    exact h ⟨candidate, hcand.trans hperm, hfit⟩
+
+#print axioms restricted_search_none_of_representatives
+#print axioms restricted_search_not_covering_countermodel
+#print axioms restricted_representatives_strictly_weaker
+#print axioms cap_search_none_not_universal_outside_family
+#print axioms cap_search_none_perm_invariant
+
+
 end Aleph.CoveringHigher

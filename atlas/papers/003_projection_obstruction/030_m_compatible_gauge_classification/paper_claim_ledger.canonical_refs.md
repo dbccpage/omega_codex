@@ -1,33 +1,68 @@
-# Canonical Aleph references — 030_m_compatible_gauge_classification (Wave 6 snippet, append to paper_claim_ledger.md; manuscript not overwritten)
+# Canonical Aleph references — 030_m_compatible_gauge_classification (Slice C, PR #1531 head `81b193e2` supplied pin; base main `3deaf5d7118b78a2363fbbbf427c6af3741238d1`)
 
-AuthorityEffect: None. GenesisEffect: None. Base main `3deaf5d7118b78a2363fbbbf427c6af3741238d1`. Full rows: `fm/lean/Aleph/Discovery/projection_obstruction_crosswalk.tsv`. Discovery-declaration rows (807) are in the crosswalk, not repeated here.
+AuthorityEffect: None. GenesisEffect: None. Append-ready snippet for `paper_claim_ledger.md`; manuscript/ledger not overwritten. Full rows: `fm/lean/Aleph/Discovery/projection_obstruction_crosswalk.tsv` (1175 rows).
 
-| claim_id | verified | disposition | canonical_module | canonical_declaration | remaining_obligation |
-|---|---|---|---|---|---|
-| 1 | ASSUMED | CONDITIONAL | 0.4.1.11.0.MaximalGaugeEndpoint;0.4.1.11.4.MCompatibleGauge (unfetched) | direction_independence;gauge_proportional_of_split;greatest_monoid_least_gauge_class (W2) | poset/presheaf wrapper Mathlib-side |
-| 2 | ASSUMED | CONDITIONAL | 0.4.1.0.0.IntegerCochains | Cochain1 | Mathlib-side carrier |
-| 2b | BLOCKED | DUPLICATE |  |  | not claimed |
-| 3 | ASSUMED | CONDITIONAL | 0.4.1.11.4.MCompatibleGauge (unfetched; predecessor Compat) | Compat (predecessor);compat_comp;compat_scale (W2 in 11.0) | verify 11.4 body after 429; absorb compat closure there if absent |
-| 4 | ASSUMED | CONDITIONAL |  |  | Mathlib-side imported Term |
-| 5 | PROVED | EXISTING_OWNER | 0.4.1.11.4.MCompatibleGauge (unfetched; predecessor order_reversal);0.4.1.11.0.MaximalGaugeEndpoint | order_reversal (predecessor);greatest_monoid_least_gauge_class (W2) | verify 11.4 body |
-| 6 | ASSUMED | CONDITIONAL | 0.4.1.11.0.MaximalGaugeEndpoint | direction_independence;gauge_proportional_of_split;second_axis_has_no_unit_split | Hahn-Banach Mathlib-side |
-| 7 | ASSUMED | CONDITIONAL |  |  | imported Term |
-| 8 | ASSUMED | CONDITIONAL | 0.4.1.12.1.PlanarRotationGauge | sphere_const_of_unit_transitive;gauge_of_unit_transitive | group action instantiation Mathlib-side |
-| 9 | ASSUMED | CONDITIONAL | 0.4.1.12.1.PlanarRotationGauge | so2_circle_const;quarterTurn_invariance_not_select (W2 countermodel to finite subgroup) | SO(k) bridge Mathlib-side; finite rotations do not suffice |
-| 10 | ASSUMED | CONDITIONAL | 0.4.1.11.4.MCompatibleGauge (unfetched);0.4.1.6.0.SignedCoordinateGauge | signedPerm_iff;signedPerm_not_select (predecessor k=2) | real body classification Mathlib-side |
-| 11 | ASSUMED | CONDITIONAL | 0.4.1.11.4.MCompatibleGauge (unfetched) | diagCompat_of_mono;spike_diagCompat;spike_not_mono (predecessor) | Rat/real converse |
-| 12 | ASSUMED | CONDITIONAL | 0.4.1.11.4.MCompatibleGauge (unfetched) | diagCompat_of_mono (predecessor, diagonal form) | positive vs signed diagonal distinction in real form |
-| 13 | ASSUMED | CONDITIONAL |  |  | imported Term |
-| 14 | ASSUMED | CONDITIONAL | 0.4.1.11.3.GaugeCountermodels (unfetched) | cptp_monotone_not_select_finite;monotone_scale (predecessor) | PCC quotient bridge; P3 parenthetical in 030 contradicts Ex3.6 (correction recorded) |
-| 15 | PROVED | EXISTING_OWNER | 0.4.1.11.4.MCompatibleGauge (unfetched) | trivial_admits_all (predecessor) | verify 11.4 body |
-| 16 | ASSUMED | CONDITIONAL | 0.4.1.11.0.MaximalGaugeEndpoint | direction_independence | Mathlib-side norming |
-| 17 | ASSUMED | CONDITIONAL | 0.4.1.11.0.MaximalGaugeEndpoint;0.4.1.12.3.EdgeDecomposition | gauge_proportional_of_split;separable_of_prefix_split | wrapper Mathlib-side |
-| 18 | CHECKED | CONDITIONAL | 0.4.1.3.0.CoordinateWiseGauge | orbit_weighted_replay (13 vs 10 variant) | ledger fixture not replayed; values differ by fixture |
-| 19 | ASSUMED | CONDITIONAL | 0.4.1.11.1.GaugeIndependenceWitnesses;0.4.1.11.4.MCompatibleGauge (unfetched) | p1_necessity..p4_necessity (predecessor);max_not_additive;zero_not_faithful;weighted_not_one_scalar | real necessity form |
-| 20 | ASSUMED | CONDITIONAL | 0.4.1.11.0.MaximalGaugeEndpoint;0.4.1.6.0.SignedCoordinateGauge | uniform_weight_of_orbit;coordWeighted_weights_unique (W2);compat_not_literal_unique (W2) | normalization must be stated; literal uniqueness refuted |
-| 21 | ASSUMED | CONDITIONAL | 0.4.1.11.4.MCompatibleGauge (unfetched) | prop71_two_edge (predecessor) | general form |
-| 22 | ASSUMED | CONDITIONAL | 0.4.1.12.3.EdgeDecomposition | separable_of_prefix_split | weak decomposability needs extra hypotheses |
-| 23 | CONJECTURE | OPEN |  |  | open |
-| 24 | ASSUMED | CONDITIONAL |  |  | priced Term |
-| 25 | ASSUMED | CONDITIONAL |  |  | priced Term |
-| GS-001 | BLOCKED | DUPLICATE |  |  | not a claim |
+**Correspondence kinds.** `exact`: verified Lean/check ref states the paper claim as stated (no missing hypotheses, not CONDITIONAL). `specialization`: verified ref proves a finite/restricted/diagonal/scalar fragment or the claim under extra hypotheses — the broader paper statement is NOT thereby proved. `conditional`: ASSUMED paper claim with a candidate ref; correspondence holds only modulo the listed missing hypotheses/Terms — candidate is NOT a verified ref. `thematic`: CONJECTURE/BLOCKED/REFUTED-without-countermodel or no candidate; any candidate shown is thematic only. A verified ref is integrated **only** in the `verified_ref` column of exact/specialization rows (incl. REFUTED rows with a kernel-checked countermodel). Status words: PROVED = kernel-checked Lean statement as scoped; CHECKED = finite/executable exact check; ASSUMED = imported/analytic Term, not Lean-proved; CONJECTURE = open, no proof claimed; REFUTED = countermodel/withdrawn as stated; BLOCKED = verification could not be completed (fence/fetch/aggregate), not a mathematical verdict.
+
+Counts (27 paper claims): correspondence exact 1, specialization 2, conditional 16, thematic 8; verified_status PROVED 2, CHECKED 1, ASSUMED 21, CONJECTURE 1, BLOCKED 2.
+
+| claim_id | claim (ledger summary, verbatim) | verified | disposition | correspondence | verified_ref (module :: declaration) | candidate_ref_NOT_verified | missing_hypotheses | remaining_obligation |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Main classification faithful+edge-additive+maximal symmetry implies weighted l1 | ASSUMED | CONDITIONAL | conditional |  | 0.4.1.11.0.MaximalGaugeEndpoint;0.4.1.11.4.MCompatibleGauge (unfetched) :: direction_independence;gauge_proportional_of_split;greatest_monoid_least_gauge_class (W2) [canonical Lean, body unfetched (429 fence)] | finite poset, Banach presheaf, P1-P3, faithfulness, monoid compat, Hahn-Banach | poset/presheaf wrapper Mathlib-side |
+| 2 | C1(P,F) cochain space; l1 cross-norm | ASSUMED | CONDITIONAL | conditional |  | 0.4.1.0.0.IntegerCochains :: Cochain1 [canonical Lean] | Banach stalks imported | Mathlib-side carrier |
+| 2b | Cat_Res morphism cross-reference HANDOFF-003 | BLOCKED | DUPLICATE | thematic |  |  | live Cat_Res carrier | not claimed |
+| 3 | M-compatible gauge defined | ASSUMED | CONDITIONAL | conditional |  | 0.4.1.11.4.MCompatibleGauge (unfetched; predecessor Compat) :: Compat (predecessor);compat_comp;compat_scale (W2 in 11.0) [canonical Lean, body unfetched (429 fence)] | submonoid of End_b(V); opNorm declared; submultiplicativity for composite declared bound | verify 11.4 body after 429; absorb compat closure there if absent |
+| 4 | Theorem2.2 gauge/convex-body correspondence | ASSUMED | CONDITIONAL | thematic |  |  | Minkowski functional, finite dimension, closed convex balanced absorbing bounded body | Mathlib-side imported Term |
+| 5 | Corollary1 order reversal M1 subset M2 implies Gauge(M2) subset Gauge(M1) | PROVED | EXISTING_OWNER | specialization | 0.4.1.11.4.MCompatibleGauge (unfetched; predecessor order_reversal);0.4.1.11.0.MaximalGaugeEndpoint :: order_reversal (predecessor);greatest_monoid_least_gauge_class (W2) [canonical Lean, body unfetched (429 fence)] |  | finite predicate form proved; Banach form assumed | verify 11.4 body |
+| 6 | Corollary2 maximal-symmetry endpoint M=End_b(V) implies j=c native norm | ASSUMED | CONDITIONAL | conditional |  | 0.4.1.11.0.MaximalGaugeEndpoint :: direction_independence;gauge_proportional_of_split;second_axis_has_no_unit_split [canonical Lean] | Hahn-Banach norming, native norm, unit split, homogeneity; maximal=greatest monoid not maximal gauge | Hahn-Banach Mathlib-side |
+| 7 | Corollary3 compact-group Haar-average construction | ASSUMED | CONDITIONAL | thematic |  |  | compact group, normalized Haar measure | imported Term |
+| 8 | Corollary4 transitive isometric sphere action implies j=c norm | ASSUMED | CONDITIONAL | conditional |  | 0.4.1.12.1.PlanarRotationGauge :: sphere_const_of_unit_transitive;gauge_of_unit_transitive [canonical Lean] | transitive action supplied; real sphere | group action instantiation Mathlib-side |
+| 9 | Theorem3.1 SO(k) invariance implies Euclidean balls | ASSUMED | CONDITIONAL | conditional |  | 0.4.1.12.1.PlanarRotationGauge :: so2_circle_const;quarterTurn_invariance_not_select (W2 countermodel to finite subgroup) [canonical Lean] | Euclidean ambient norm and full SO(k) imported; k>=2 | SO(k) bridge Mathlib-side; finite rotations do not suffice |
+| 10 | Theorem3.2 signed permutations classify symmetric unconditional bodies | ASSUMED | CONDITIONAL | conditional |  | 0.4.1.11.4.MCompatibleGauge (unfetched);0.4.1.6.0.SignedCoordinateGauge :: signedPerm_iff;signedPerm_not_select (predecessor k=2) [canonical Lean, body unfetched (429 fence)] | real convex body; signed-perm invariant ambient norm | real body classification Mathlib-side |
+| 11 | Theorem3.3 diagonal contractions classify monotone unconditional bodies | ASSUMED | CONDITIONAL | conditional |  | 0.4.1.11.4.MCompatibleGauge (unfetched) :: diagCompat_of_mono;spike_diagCompat;spike_not_mono (predecessor) [canonical Lean, body unfetched (429 fence)] | real division a_i=x_i/y_i load-bearing; l_inf ambient | Rat/real converse |
+| 12 | Theorem3.4 positive diagonal contractions classify cone-monotone gauges | ASSUMED | CONDITIONAL | conditional |  | 0.4.1.11.4.MCompatibleGauge (unfetched) :: diagCompat_of_mono (predecessor, diagonal form) [canonical Lean, body unfetched (429 fence)] | positive-diagonal monoid, real cone | positive vs signed diagonal distinction in real form |
+| 13 | Theorem3.5 unitary conjugation / singular-value classification | ASSUMED | CONDITIONAL | thematic |  |  | two-sided unitary invariance, von Neumann | imported Term |
+| 14 | Example3.6 CPTP monotonicity does not force trace norm; minimal quotient | ASSUMED | CONDITIONAL | conditional |  | 0.4.1.11.3.GaugeCountermodels (unfetched) :: cptp_monotone_not_select_finite;monotone_scale (predecessor) [Discovery/predecessor Lean (transfer pending; 429 re-verify fence where noted)] | Helstrom/PCC quotient supplied; finite scale countermodel only | PCC quotient bridge; P3 parenthetical in 030 contradicts Ex3.6 (correction recorded) |
+| 15 | Theorem3.7 trivial monoid admits all gauges | PROVED | EXISTING_OWNER | exact | 0.4.1.11.4.MCompatibleGauge (unfetched) :: trivial_admits_all (predecessor) [canonical Lean, body unfetched (429 fence)] |  |  | verify 11.4 body |
+| 16 | Lemma4.1 direction independence under maximal symmetry | ASSUMED | CONDITIONAL | conditional |  | 0.4.1.11.0.MaximalGaugeEndpoint :: direction_independence [canonical Lean] | Hahn-Banach norming hypothesis supplied | Mathlib-side norming |
+| 17 | Theorem4.2 maximal-symmetry l1 endpoint | ASSUMED | CONDITIONAL | conditional |  | 0.4.1.11.0.MaximalGaugeEndpoint;0.4.1.12.3.EdgeDecomposition :: gauge_proportional_of_split;separable_of_prefix_split [canonical Lean] | P1-P3, P4 for uniformity, poset/presheaf | wrapper Mathlib-side |
+| 18 | Numerical illustration weighted 13 vs unweighted 6 | CHECKED | CONDITIONAL | specialization | 0.4.1.3.0.CoordinateWiseGauge :: orbit_weighted_replay (13 vs 10 variant) [canonical Lean] |  |  | ledger fixture not replayed; values differ by fixture |
+| 19 | Necessity P1/P2/P3/edge-uniformity S9b | ASSUMED | CONDITIONAL | conditional |  | 0.4.1.11.1.GaugeIndependenceWitnesses;0.4.1.11.4.MCompatibleGauge (unfetched) :: p1_necessity..p4_necessity (predecessor);max_not_additive;zero_not_faithful;weighted_not_one_scalar [canonical Lean, body unfetched (429 fence)] | finite witnesses; real two-sided independence assumed | real necessity form |
+| 20 | Proposition7.1 normalized uniqueness | ASSUMED | CONDITIONAL | conditional |  | 0.4.1.11.0.MaximalGaugeEndpoint;0.4.1.6.0.SignedCoordinateGauge :: uniform_weight_of_orbit;coordWeighted_weights_unique (W2);compat_not_literal_unique (W2) [canonical Lean] | P1-P4/single orbit; uniqueness up to scale only | normalization must be stated; literal uniqueness refuted |
+| 21 | Corollary7.2 commutative factorization | ASSUMED | CONDITIONAL | conditional |  | 0.4.1.11.4.MCompatibleGauge (unfetched) :: prop71_two_edge (predecessor) [canonical Lean, body unfetched (429 fence)] | non-l1 fails P1 or P3 | general form |
+| 22 | l1 additive edge-sum positioning | ASSUMED | CONDITIONAL | conditional |  | 0.4.1.12.3.EdgeDecomposition :: separable_of_prefix_split [canonical Lean] | strong disjoint-support splitting | weak decomposability needs extra hypotheses |
+| 23 | Reflective completion congruence-complete | CONJECTURE | OPEN | thematic |  |  | PL-002-3/PL-000-1 | open |
+| 24 | Observer passivity/no-creation O1 | ASSUMED | CONDITIONAL | thematic |  |  | imported primitive axiomatics | priced Term |
+| 25 | Declared regime tuple poset/Banach stalks/restrictions | ASSUMED | CONDITIONAL | thematic |  |  | declared inputs | priced Term |
+| GS-001 | Packaging body-ID registration | BLOCKED | DUPLICATE | thematic |  |  |  | not a claim |
+
+## Unresolved obligations — top list, exact statements (26 non-exact rows, priority order)
+
+Statement = ledger claim summary verbatim; a specialization row is unresolved only for the broader paper statement, its finite fragment is proved/checked as scoped above.
+
+1. **23** [CONJECTURE/OPEN/thematic] Reflective completion congruence-complete Missing: PL-002-3/PL-000-1. Owed: open.
+2. **2b** [BLOCKED/DUPLICATE/thematic] Cat_Res morphism cross-reference HANDOFF-003 Missing: live Cat_Res carrier. Owed: not claimed.
+3. **GS-001** [BLOCKED/DUPLICATE/thematic] Packaging body-ID registration Owed: not a claim.
+4. **1** [ASSUMED/CONDITIONAL/conditional] Main classification faithful+edge-additive+maximal symmetry implies weighted l1 Missing: finite poset, Banach presheaf, P1-P3, faithfulness, monoid compat, Hahn-Banach. Owed: poset/presheaf wrapper Mathlib-side.
+5. **10** [ASSUMED/CONDITIONAL/conditional] Theorem3.2 signed permutations classify symmetric unconditional bodies Missing: real convex body; signed-perm invariant ambient norm. Owed: real body classification Mathlib-side. Countermodel: max and l1 both signed-perm compatible: compatibility does not select.
+6. **11** [ASSUMED/CONDITIONAL/conditional] Theorem3.3 diagonal contractions classify monotone unconditional bodies Missing: real division a_i=x_i/y_i load-bearing; l_inf ambient. Owed: Rat/real converse. Countermodel: spike gauge refutes integer-diagonal converse.
+7. **12** [ASSUMED/CONDITIONAL/conditional] Theorem3.4 positive diagonal contractions classify cone-monotone gauges Missing: positive-diagonal monoid, real cone. Owed: positive vs signed diagonal distinction in real form.
+8. **13** [ASSUMED/CONDITIONAL/thematic] Theorem3.5 unitary conjugation / singular-value classification Missing: two-sided unitary invariance, von Neumann. Owed: imported Term.
+9. **14** [ASSUMED/CONDITIONAL/conditional] Example3.6 CPTP monotonicity does not force trace norm; minimal quotient Missing: Helstrom/PCC quotient supplied; finite scale countermodel only. Owed: PCC quotient bridge; P3 parenthetical in 030 contradicts Ex3.6 (correction recorded). Countermodel: j and 2j both monotone, distinct.
+10. **16** [ASSUMED/CONDITIONAL/conditional] Lemma4.1 direction independence under maximal symmetry Missing: Hahn-Banach norming hypothesis supplied. Owed: Mathlib-side norming.
+11. **17** [ASSUMED/CONDITIONAL/conditional] Theorem4.2 maximal-symmetry l1 endpoint Missing: P1-P3, P4 for uniformity, poset/presheaf. Owed: wrapper Mathlib-side.
+12. **19** [ASSUMED/CONDITIONAL/conditional] Necessity P1/P2/P3/edge-uniformity S9b Missing: finite witnesses; real two-sided independence assumed. Owed: real necessity form. Countermodel: max, zero, weighted gauges.
+13. **2** [ASSUMED/CONDITIONAL/conditional] C1(P,F) cochain space; l1 cross-norm Missing: Banach stalks imported. Owed: Mathlib-side carrier.
+14. **20** [ASSUMED/CONDITIONAL/conditional] Proposition7.1 normalized uniqueness Missing: P1-P4/single orbit; uniqueness up to scale only. Owed: normalization must be stated; literal uniqueness refuted. Countermodel: j vs 2j both compatible.
+15. **21** [ASSUMED/CONDITIONAL/conditional] Corollary7.2 commutative factorization Missing: non-l1 fails P1 or P3. Owed: general form.
+16. **22** [ASSUMED/CONDITIONAL/conditional] l1 additive edge-sum positioning Missing: strong disjoint-support splitting. Owed: weak decomposability needs extra hypotheses.
+17. **24** [ASSUMED/CONDITIONAL/thematic] Observer passivity/no-creation O1 Missing: imported primitive axiomatics. Owed: priced Term.
+18. **25** [ASSUMED/CONDITIONAL/thematic] Declared regime tuple poset/Banach stalks/restrictions Missing: declared inputs. Owed: priced Term.
+19. **3** [ASSUMED/CONDITIONAL/conditional] M-compatible gauge defined Missing: submonoid of End_b(V); opNorm declared; submultiplicativity for composite declared bound. Owed: verify 11.4 body after 429; absorb compat closure there if absent.
+20. **4** [ASSUMED/CONDITIONAL/thematic] Theorem2.2 gauge/convex-body correspondence Missing: Minkowski functional, finite dimension, closed convex balanced absorbing bounded body. Owed: Mathlib-side imported Term.
+21. **6** [ASSUMED/CONDITIONAL/conditional] Corollary2 maximal-symmetry endpoint M=End_b(V) implies j=c native norm Missing: Hahn-Banach norming, native norm, unit split, homogeneity; maximal=greatest monoid not maximal gauge. Owed: Hahn-Banach Mathlib-side. Countermodel: axis gauge: no unit split, proportionality fails.
+22. **7** [ASSUMED/CONDITIONAL/thematic] Corollary3 compact-group Haar-average construction Missing: compact group, normalized Haar measure. Owed: imported Term.
+23. **8** [ASSUMED/CONDITIONAL/conditional] Corollary4 transitive isometric sphere action implies j=c norm Missing: transitive action supplied; real sphere. Owed: group action instantiation Mathlib-side.
+24. **9** [ASSUMED/CONDITIONAL/conditional] Theorem3.1 SO(k) invariance implies Euclidean balls Missing: Euclidean ambient norm and full SO(k) imported; k>=2. Owed: SO(k) bridge Mathlib-side; finite rotations do not suffice. Countermodel: C4 quarter-turn: l1 and max both invariant, not scalar multiples.
+25. **18** [CHECKED/CONDITIONAL/specialization] Numerical illustration weighted 13 vs unweighted 6 Owed: ledger fixture not replayed; values differ by fixture.
+26. **5** [PROVED/EXISTING_OWNER/specialization] Corollary1 order reversal M1 subset M2 implies Gauge(M2) subset Gauge(M1) Missing: finite predicate form proved; Banach form assumed. Owed: verify 11.4 body. Countermodel: strictness: weighted gauge swap-incompatible (predecessor).

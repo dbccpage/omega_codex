@@ -512,6 +512,380 @@ theorem induced_unique_on_image_applied {X : Type} {M : Type}
     ∀ x, T₁ (p x) = T₂ (p x) :=
   Aleph.Discovery.ObservationalAdequacy.induced_unique_on_image p T h₁ h₂
 
+
+/-! ## 6. Dynamical fiber descent: adequacy for `D ∘ T`
+
+Slice B generalization. No new adequacy definition is introduced:
+dynamical adequacy of a report `P` for a demand `D` after dynamics
+`T` is the existing `KernelLe P (D ∘ T)`, i.e. `D ∘ T` is constant
+on `P`-fibers. Static adequacy `KernelLe P D` neither implies nor
+is implied by it; the fiber law for `T` plus static adequacy is
+sufficient but not necessary. -/
+
+/-- Dynamical adequacy is exactly constancy of `D ∘ T` on
+`P`-fibers. This is definitional (`KernelLe`/`FiberConstant`/
+`Refines` are the same predicate); the content is in the decoder
+and boundary forms below. -/
+theorem dyn_kernelLe_iff_fiberConstant {X : Type u} {R : Type v}
+    {Q : Type w} (P : X → R) (D : X → Q) (T : X → X) :
+    KernelLe P (D ∘ T) ↔ ∀ a b, P a = P b → D (T a) = D (T b) :=
+  Iff.rfl
+
+/-- Realized-image dynamical decoder: no inhabitedness hypothesis,
+no surjectivity of `P`. Unrealized reports carry no obligation. -/
+theorem dyn_kernelLe_iff_realized_decode {X : Type u} {R : Type v}
+    {Q : Type w} (P : X → R) (D : X → Q) (T : X → X) :
+    KernelLe P (D ∘ T) ↔
+      ∃ decode : RealizedReportFiber P → Q,
+        ∀ a, decode (Quotient.mk (ReportKernel P) a) = D (T a) :=
+  kernelLe_iff_realized_decode P (D ∘ T)
+
+/-- Ambient dynamical decoder, exact boundary: kernel inclusion
+plus a demand value whenever a report value exists. In
+particular dynamical adequacy alone does not give a total decoder
+on a nonsurjective/empty boundary (see the countermodel below). -/
+theorem dyn_ambient_factors_iff {X : Type u} {R : Type v}
+    {Q : Type w} (P : X → R) (D : X → Q) (T : X → X) :
+    Factors P (D ∘ T) ↔ KernelLe P (D ∘ T) ∧ (Nonempty R → Nonempty Q) :=
+  ambient_factors_iff_kernelLe_and_nonempty P (D ∘ T)
+
+/-- No dynamical obstruction pair anywhere is exactly dynamical
+adequacy. The reverse direction is the owner's
+`no_obstruction_iff_fiberConstant`; deciding `D (T a) = D (T b)`
+for arbitrary `Q` is where classical reasoning enters. -/
+theorem dyn_no_obstruction_iff {X : Type u} {R : Type v}
+    {Q : Type w} (P : X → R) (D : X → Q) (T : X → X) :
+    (∀ a b, ¬ O P (D ∘ T) a b) ↔ KernelLe P (D ∘ T) :=
+  no_obstruction_iff_fiberConstant P (D ∘ T)
+
+/-- Sufficient repair: static adequacy plus the fiber law for `T`
+(`P ∘ T` constant on `P`-fibers, the owner's `Adequate P T` at
+`Type`) gives dynamical adequacy. Neither hypothesis is necessary
+in general (countermodels below). -/
+theorem dyn_kernelLe_of_static_of_fiberLaw {X : Type u} {R : Type v}
+    {Q : Type w} {P : X → R} {D : X → Q} {T : X → X}
+    (hstatic : KernelLe P D)
+    (hlaw : ∀ a b, P a = P b → P (T a) = P (T b)) :
+    KernelLe P (D ∘ T) :=
+  fun a b hab => hstatic (T a) (T b) (hlaw a b hab)
+
+/-- Static adequacy does not imply dynamical adequacy: first
+coordinate report/demand, swap dynamics. -/
+theorem static_not_dyn_countermodel :
+    KernelLe (Prod.fst : Bool × Bool → Bool) (Prod.fst : Bool × Bool → Bool) ∧
+      ¬ KernelLe (Prod.fst : Bool × Bool → Bool) ((Prod.fst : Bool × Bool → Bool) ∘ (Prod.swap : Bool × Bool → Bool × Bool)) := by
+  refine ⟨fun _ _ h => h, fun h => ?_⟩
+  have h' := h (true, false) (true, true) rfl
+  exact Bool.noConfusion h'
+
+/-- Dynamical adequacy does not imply static adequacy: collapsing
+dynamics makes `D ∘ T` constant while `D` itself is obstructed. -/
+theorem dyn_not_static_countermodel :
+    ¬ KernelLe (Prod.fst : Bool × Bool → Bool) (Prod.snd : Bool × Bool → Bool) ∧
+      KernelLe (Prod.fst : Bool × Bool → Bool) (Prod.snd ∘ fun _ : Bool × Bool => (false, false)) := by
+  refine ⟨fun h => Bool.noConfusion (h (true, false) (true, true) rfl),
+    fun _ _ _ => rfl⟩
+
+/-- The fiber law is stronger than needed: with a constant demand,
+static and dynamical adequacy both hold while swap violates the
+fiber law for the first-coordinate report. -/
+theorem dyn_fiberLaw_not_necessary :
+    KernelLe (Prod.fst : Bool × Bool → Bool) (fun _ : Bool × Bool => false) ∧
+      KernelLe (Prod.fst : Bool × Bool → Bool) ((fun _ : Bool × Bool => false) ∘ Prod.swap) ∧
+      ¬ ∀ a b : Bool × Bool, Prod.fst a = Prod.fst b →
+          Prod.fst (Prod.swap a) = Prod.fst (Prod.swap b) := by
+  refine ⟨fun _ _ _ => rfl, fun _ _ _ => rfl, fun h => ?_⟩
+  exact Bool.noConfusion (h (true, false) (true, true) rfl)
+
+/-- Empty boundary: dynamical adequacy and realized decoding hold
+vacuously, ambient decoding fails (`Unit → Empty` does not exist).
+Kernel inclusion alone is therefore not an ambient decoder. -/
+theorem dyn_empty_ambient_boundary :
+    KernelLe (fun _ : Empty => ()) ((fun e : Empty => (Empty.elim e : Empty)) ∘ (id : Empty → Empty)) ∧
+      ¬ Factors (fun _ : Empty => ()) ((fun e : Empty => (Empty.elim e : Empty)) ∘ (id : Empty → Empty)) := by
+  refine ⟨fun a => Empty.elim a, fun h => ?_⟩
+  obtain ⟨g, -⟩ := h
+  exact Empty.elim (g ())
+
+/-- Nonsurjective report: ambient dynamical decoders, when they
+exist, need not be unique; they can differ at unrealized reports.
+Uniqueness holds only on the realized image. -/
+theorem dyn_nonsurjective_decoder_not_unique :
+    ∃ g₁ g₂ : Bool → Bool,
+      (∀ a : Bool, g₁ ((fun _ : Bool => false) a) =
+          (fun _ : Bool => false) (id a)) ∧
+      (∀ a : Bool, g₂ ((fun _ : Bool => false) a) =
+          (fun _ : Bool => false) (id a)) ∧
+      g₁ ≠ g₂ :=
+  ⟨fun _ => false, id, fun _ => rfl, fun _ => rfl,
+    fun h => Bool.noConfusion (congrFun h true)⟩
+
+/-- Iteration: static adequacy plus the fiber law gives adequacy
+for every iterate, in the owner's `TransformationDescent.iter`
+vocabulary (hence `Type`, not universe-polymorphic). The converse
+package is false: adequacy at every iterate does not imply the
+fiber law when the demand is constant. -/
+theorem dyn_kernelLe_iterate_of_static_of_fiberLaw {X R Q : Type}
+    {P : X → R} {D : X → Q} {T : X → X}
+    (hstatic : KernelLe P D)
+    (hlaw : ∀ a b, P a = P b → P (T a) = P (T b)) (n : Nat) :
+    KernelLe P (D ∘ Aleph.Discovery.TransformationDescent.iter T n) := by
+  induction n with
+  | zero => exact fun a b hab => hstatic a b hab
+  | succ n ih =>
+    intro a b hab
+    exact ih (T a) (T b) (hlaw a b hab)
+
+/-! ## 7. Joint refinement is the least informative repair
+
+`joint_coarsest_admissible` already says every admissible
+refinement refines `Joint p d`. The additions here are the
+obstruction-removing reading, forced separations, uniqueness up
+to kernel equality (not literal uniqueness), and the fence that
+leastness is inside the refinements of `p`, not global. -/
+
+/-- The joint report removes every obstruction pair for `d`. -/
+theorem joint_obstruction_removing {X : Type u} {R : Type v}
+    {Q : Type w} (p : X → R) (d : X → Q) :
+    ∀ a b, ¬ O (Aleph.Refinement.Joint p d) d a b :=
+  fun _ _ h => h.2 ((joint_eq_iff p d _ _).mp h.1).2
+
+/-- Least-informative package: `Joint p d` is admissible,
+obstruction-removing, and every admissible refinement refines it
+(so it makes no distinction an admissible repair can avoid). -/
+theorem joint_least_informative_admissible {X : Type u} {R : Type v}
+    {Q : Type w} (p : X → R) (d : X → Q) :
+    AdmissibleRefinement p d (Aleph.Refinement.Joint p d) ∧
+      (∀ a b, ¬ O (Aleph.Refinement.Joint p d) d a b) ∧
+      ∀ {S : Type t} (s : X → S), AdmissibleRefinement p d s →
+        Refines s (Aleph.Refinement.Joint p d) :=
+  ⟨joint_admissible p d, joint_obstruction_removing p d,
+    fun _ hs => joint_coarsest_admissible hs⟩
+
+/-- Obstruction-removing refinements of `p` are exactly the
+admissible ones, hence refine the joint report. Decidable demand
+equality keeps this direction constructive; without it, passing
+from `¬ O s d a b` to `d a = d b` is classical. -/
+theorem joint_least_obstruction_removing {X : Type u} {R : Type v}
+    {Q : Type w} {S : Type t} [DecidableEq Q]
+    {p : X → R} {d : X → Q} {s : X → S}
+    (href : Refines s p) (hno : ∀ a b, ¬ O s d a b) :
+    AdmissibleRefinement p d s ∧
+      Refines s (Aleph.Refinement.Joint p d) := by
+  have hadm : AdmissibleRefinement p d s := ⟨href, fun a b hab => by
+    by_cases hd : d a = d b
+    · exact hd
+    · exact absurd ⟨hab, hd⟩ (hno a b)⟩
+  exact ⟨hadm, joint_coarsest_admissible hadm⟩
+
+/-- Forced separations: every admissible (indeed every sufficient)
+report separates demand-distinct pairs. The joint report
+separates exactly the pairs distinguished by `p` or by `d`
+(decidable form), so its extra separations over a sufficient
+report are precisely the `p`-distinctions admissibility demands. -/
+theorem admissible_separates_demand {X : Type u} {R : Type v}
+    {Q : Type w} {S : Type t} {p : X → R} {d : X → Q} {s : X → S}
+    (hs : AdmissibleRefinement p d s) {a b : X} (hd : d a ≠ d b) :
+    s a ≠ s b :=
+  fun h => hd (hs.2 a b h)
+
+theorem joint_separates_iff {X : Type u} {R : Type v} {Q : Type w}
+    [DecidableEq R] [DecidableEq Q] (p : X → R) (d : X → Q) (a b : X) :
+    Aleph.Refinement.Joint p d a ≠ Aleph.Refinement.Joint p d b ↔
+      p a ≠ p b ∨ d a ≠ d b := by
+  constructor
+  · intro h
+    by_cases hp : p a = p b
+    · refine Or.inr (fun hd => h ?_)
+      exact (joint_eq_iff p d a b).mpr ⟨hp, hd⟩
+    · exact Or.inl hp
+  · rintro (hp | hd) h
+    · exact hp ((joint_eq_iff p d a b).mp h).1
+    · exact hd ((joint_eq_iff p d a b).mp h).2
+
+/-- Uniqueness is up to kernel equality: an admissible report that
+the joint report refines has exactly the joint kernel. -/
+theorem joint_kernel_eq_of_admissible_of_joint_refines
+    {X : Type u} {R : Type v} {Q : Type w} {S : Type t}
+    {p : X → R} {d : X → Q} {s : X → S}
+    (hs : AdmissibleRefinement p d s)
+    (hjoint : Refines (Aleph.Refinement.Joint p d) s) (a b : X) :
+    s a = s b ↔
+      Aleph.Refinement.Joint p d a = Aleph.Refinement.Joint p d b :=
+  ⟨fun h => joint_coarsest_admissible hs a b h,
+    fun h => hjoint a b h⟩
+
+/-- Literal uniqueness fails: `Joint fst snd` and `Joint snd fst`
+on `Bool × Bool` are both coarsest admissible for `fst`/`snd`,
+have the same (discrete) kernel, and are different functions. -/
+theorem joint_coarsest_not_literal_unique :
+    AdmissibleRefinement (Prod.fst : Bool × Bool → Bool) (Prod.snd : Bool × Bool → Bool)
+        (Aleph.Refinement.Joint (Prod.snd : Bool × Bool → Bool) (Prod.fst : Bool × Bool → Bool)) ∧
+      Refines (Aleph.Refinement.Joint (Prod.fst : Bool × Bool → Bool) (Prod.snd : Bool × Bool → Bool))
+        (Aleph.Refinement.Joint (Prod.snd : Bool × Bool → Bool) (Prod.fst : Bool × Bool → Bool)) ∧
+      Aleph.Refinement.Joint (Prod.fst : Bool × Bool → Bool) (Prod.snd : Bool × Bool → Bool) ≠
+        Aleph.Refinement.Joint (Prod.snd : Bool × Bool → Bool) (Prod.fst : Bool × Bool → Bool) := by
+  refine ⟨⟨fun a b h => ((joint_eq_iff _ _ a b).mp h).2,
+      fun a b h => ((joint_eq_iff _ _ a b).mp h).1⟩,
+    fun a b h => (joint_eq_iff _ _ a b).mpr
+      ⟨((joint_eq_iff _ _ a b).mp h).2, ((joint_eq_iff _ _ a b).mp h).1⟩,
+    fun h => ?_⟩
+  have h' := congrFun h (true, false)
+  exact Bool.noConfusion (congrArg Prod.fst h')
+
+/-- Leastness is relative to refinements of `p`, not global: a
+constant report is sufficient for a constant demand and strictly
+coarser than `Joint id (const)`, but it does not refine `id`, so
+it is not admissible and does not contradict joint leastness. -/
+theorem joint_not_globally_least_countermodel :
+    KernelLe (fun _ : Bool => ()) (fun _ : Bool => false) ∧
+      ¬ Refines (fun _ : Bool => ()) id ∧
+      Refines (Aleph.Refinement.Joint id (fun _ : Bool => false))
+        (fun _ : Bool => ()) ∧
+      ¬ Refines (fun _ : Bool => ())
+        (Aleph.Refinement.Joint id (fun _ : Bool => false)) := by
+  refine ⟨fun _ _ _ => rfl, fun h => Bool.noConfusion (h false true rfl),
+    fun _ _ _ => rfl, fun h => ?_⟩
+  have h' := h false true rfl
+  exact Bool.noConfusion (congrArg Prod.fst h')
+
+/-- Dynamical joint repair: adjoining the evolved demand, not the
+static demand, is the coarsest admissible repair for dynamical
+adequacy. The static joint report can remain dynamically
+obstructed. -/
+theorem dyn_joint_coarsest {X : Type u} {R : Type v} {Q : Type w}
+    (P : X → R) (D : X → Q) (T : X → X) :
+    AdmissibleRefinement P (D ∘ T)
+        (Aleph.Refinement.Joint P (D ∘ T)) ∧
+      ∀ {S : Type t} (s : X → S),
+        AdmissibleRefinement P (D ∘ T) s →
+          Refines s (Aleph.Refinement.Joint P (D ∘ T)) :=
+  ⟨joint_admissible P (D ∘ T),
+    fun _ hs => joint_coarsest_admissible hs⟩
+
+theorem joint_static_not_dyn_countermodel :
+    ¬ KernelLe (Aleph.Refinement.Joint (Prod.fst : Bool × Bool → Bool) (Prod.fst : Bool × Bool → Bool))
+        ((Prod.fst : Bool × Bool → Bool) ∘ (Prod.swap : Bool × Bool → Bool × Bool)) ∧
+      KernelLe (Aleph.Refinement.Joint (Prod.fst : Bool × Bool → Bool) ((Prod.fst : Bool × Bool → Bool) ∘ (Prod.swap : Bool × Bool → Bool × Bool)))
+        ((Prod.fst : Bool × Bool → Bool) ∘ (Prod.swap : Bool × Bool → Bool × Bool)) := by
+  refine ⟨fun h => Bool.noConfusion (h (true, false) (true, true) rfl),
+    (joint_admissible _ _).2⟩
+
+/-! ## 8. Restricted search: the exact coverage condition
+
+A negative finite search (`findObstruction r d l = none`) yields
+universal adequacy under representative coverage: every point has
+a listed representative with the same report and demand values.
+Literal covering (`∀ a, a ∈ l`) is sufficient but strictly
+stronger than needed; no coverage at all is insufficient. -/
+
+/-- Representative coverage is the load-bearing hypothesis:
+negative search on representatives is universal kernel inclusion. -/
+theorem kernelLe_of_findObstruction_none_representatives
+    {X : Type u} {R : Type v} {Q : Type w}
+    [DecidableEq R] [DecidableEq Q] {r : X → R} {d : X → Q}
+    {l : List X}
+    (hrep : ∀ a, ∃ a' ∈ l, r a' = r a ∧ d a' = d a)
+    (h : findObstruction r d l = none) : KernelLe r d := by
+  intro a b hab
+  by_cases hd : d a = d b
+  · exact hd
+  · obtain ⟨a', ha', hra, hda⟩ := hrep a
+    obtain ⟨b', hb', hrb, hdb⟩ := hrep b
+    exact absurd ⟨by rw [hra, hrb]; exact hab,
+      by rw [hda, hdb]; exact hd⟩
+      (findObstruction_none h a' ha' b' hb')
+
+/-- Literal covering implies representative coverage, recovering
+`kernelLe_of_findObstruction_none_cover` as the special case. -/
+theorem representatives_of_cover {X : Type u} {R : Type v} {Q : Type w}
+    {r : X → R} {d : X → Q} {l : List X} (hcover : ∀ a, a ∈ l) :
+    ∀ a, ∃ a' ∈ l, r a' = r a ∧ d a' = d a :=
+  fun a => ⟨a, hcover a, rfl, rfl⟩
+
+/-- Representative coverage is strictly weaker than covering:
+`[false]` represents all of `Bool` for constant report/demand,
+although `true ∉ [false]`. -/
+theorem representatives_strictly_weaker :
+    (∀ a : Bool, ∃ a' ∈ [false],
+      (fun _ : Bool => ()) a' = (fun _ : Bool => ()) a ∧
+        (fun _ : Bool => false) a' = (fun _ : Bool => false) a) ∧
+      (¬ ∀ a : Bool, a ∈ [false]) ∧
+      findObstruction (fun _ : Bool => ()) (fun _ : Bool => false)
+          [false] = none ∧
+      KernelLe (fun _ : Bool => ()) (fun _ : Bool => false) := by
+  refine ⟨fun a => ⟨false, by simp, rfl, rfl⟩, fun h => by
+      have h' := h true; simp at h', by decide, fun _ _ _ => rfl⟩
+
+/-- Boolean-checker form: `obstructionIn = false` plus
+representative coverage is universal adequacy. -/
+theorem kernelLe_of_obstructionIn_false_representatives
+    {X : Type u} {R : Type v} {Q : Type w}
+    [DecidableEq R] [DecidableEq Q] {r : X → R} {d : X → Q}
+    {l : List X}
+    (hrep : ∀ a, ∃ a' ∈ l, r a' = r a ∧ d a' = d a)
+    (h : obstructionIn r d l = false) : KernelLe r d := by
+  cases hf : findObstruction r d l with
+  | none => exact kernelLe_of_findObstruction_none_representatives hrep hf
+  | some p =>
+    have htrue : obstructionIn r d l = true :=
+      (obstructionIn_eq_true_iff_findObstruction_some r d l).mpr ⟨p, hf⟩
+    rw [h] at htrue
+    exact Bool.noConfusion htrue
+
+/-- Dynamical form: negative search for `D ∘ T` on representatives
+(w.r.t. `P` and `D ∘ T`) is universal dynamical adequacy. -/
+theorem dyn_kernelLe_of_findObstruction_none_representatives
+    {X : Type u} {R : Type v} {Q : Type w}
+    [DecidableEq R] [DecidableEq Q] {P : X → R} {D : X → Q}
+    {T : X → X} {l : List X}
+    (hrep : ∀ a, ∃ a' ∈ l, P a' = P a ∧ D (T a') = D (T a))
+    (h : findObstruction P (D ∘ T) l = none) :
+    KernelLe P (D ∘ T) :=
+  kernelLe_of_findObstruction_none_representatives hrep h
+
+/-- Positive detection is unconditional: a found dynamical
+obstruction blocks dynamical adequacy, with no coverage needed.
+Coverage is only the price of reading a negative result. -/
+theorem dyn_not_kernelLe_of_findObstruction_some
+    {X : Type u} {R : Type v} {Q : Type w}
+    [DecidableEq R] [DecidableEq Q] {P : X → R} {D : X → Q}
+    {T : X → X} {l : List X} {a b : X}
+    (h : findObstruction P (D ∘ T) l = some (a, b)) :
+    O P (D ∘ T) a b ∧ ¬ KernelLe P (D ∘ T) :=
+  ⟨(findObstruction_some h).2.2.1, (findObstruction_some h).2.2.2.2⟩
+
+/-- Empty-list boundary: search on `[]` is always negative, and
+representative coverage for `[]` holds only when the carrier is
+empty. A negative empty search on a nonempty carrier certifies
+nothing. -/
+theorem findObstruction_nil_boundary {X : Type u} {R : Type v}
+    {Q : Type w} [DecidableEq R] [DecidableEq Q]
+    (r : X → R) (d : X → Q) :
+    findObstruction r d [] = none ∧
+      ((∀ a, ∃ a' ∈ ([] : List X), r a' = r a ∧ d a' = d a) →
+        (X → False)) :=
+  ⟨rfl, fun hrep a => by
+    obtain ⟨a', ha', -⟩ := hrep a
+    cases ha'⟩
+
+/-- Integer countermodel: negative search on `[0]` for the
+constant report and identity demand, no representative coverage,
+and universal adequacy fails. The coverage hypothesis cannot be
+dropped. -/
+theorem restricted_search_not_universal_int :
+    findObstruction (fun _ : Int => ()) id [0] = none ∧
+      ¬ KernelLe (fun _ : Int => ()) id ∧
+      ¬ ∀ a : Int, ∃ a' ∈ [(0 : Int)],
+          (fun _ : Int => ()) a' = (fun _ : Int => ()) a ∧ id a' = id a := by
+  refine ⟨by decide, fun h => by
+      have h' := h 0 1 rfl; simp at h', fun hrep => ?_⟩
+  obtain ⟨a', ha', -, hd⟩ := hrep 1
+  simp at ha'
+  rw [ha'] at hd
+  simp at hd
+
+
 /-! ## Axiom audit -/
 
 #print axioms kernelLe_iff_fiberConstant
@@ -545,5 +919,35 @@ theorem induced_unique_on_image_applied {X : Type} {M : Type}
 #print axioms descent_unique_applied
 #print axioms surjective_of_unique_descent
 #print axioms induced_unique_on_image_applied
+
+#print axioms dyn_kernelLe_iff_fiberConstant
+#print axioms dyn_kernelLe_iff_realized_decode
+#print axioms dyn_ambient_factors_iff
+#print axioms dyn_no_obstruction_iff
+#print axioms dyn_kernelLe_of_static_of_fiberLaw
+#print axioms static_not_dyn_countermodel
+#print axioms dyn_not_static_countermodel
+#print axioms dyn_fiberLaw_not_necessary
+#print axioms dyn_empty_ambient_boundary
+#print axioms dyn_nonsurjective_decoder_not_unique
+#print axioms dyn_kernelLe_iterate_of_static_of_fiberLaw
+#print axioms joint_obstruction_removing
+#print axioms joint_least_informative_admissible
+#print axioms joint_least_obstruction_removing
+#print axioms admissible_separates_demand
+#print axioms joint_separates_iff
+#print axioms joint_kernel_eq_of_admissible_of_joint_refines
+#print axioms joint_coarsest_not_literal_unique
+#print axioms joint_not_globally_least_countermodel
+#print axioms dyn_joint_coarsest
+#print axioms joint_static_not_dyn_countermodel
+#print axioms kernelLe_of_findObstruction_none_representatives
+#print axioms representatives_of_cover
+#print axioms representatives_strictly_weaker
+#print axioms kernelLe_of_obstructionIn_false_representatives
+#print axioms dyn_kernelLe_of_findObstruction_none_representatives
+#print axioms dyn_not_kernelLe_of_findObstruction_some
+#print axioms findObstruction_nil_boundary
+#print axioms restricted_search_not_universal_int
 
 end Aleph.Discovery.FiberDescent
