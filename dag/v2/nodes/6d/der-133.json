@@ -104,19 +104,19 @@
     {
       "content_sha256": "15026f2953a8a92ec0680fea26c2d070bc30936b9eb9667f515b4e31b03e9654",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Transport_and_Obstruction.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/Transport_and_Obstruction.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "01b0c70ca5428763953abedf99019d54ffc1f8a5b50b3a16314ed5a6b1b66997",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/research_readings/s6_3.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/research_readings/s6_3.json",
       "role": "document_reference"
     },
     {
       "content_sha256": "3bb66938d3c6623433fef5b82b88e424b85eac8f9c1b22b4ed903aa4f82319de",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/transport_obstruction.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/verification/transport_obstruction.json",
       "role": "document_reference"
     }
   ],

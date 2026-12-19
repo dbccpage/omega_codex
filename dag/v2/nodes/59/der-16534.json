@@ -55,25 +55,25 @@
     {
       "content_sha256": "ada9fe6cec7410c0cce2f6894e0bef5de5ddda9685aefd483326a05476dbf121",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Response_Prices.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/Response_Prices.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "3f87e04e049f3c741a896f7cbf2c9d1cb18dec38900fff48c04ddf6499de6b6c",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/response_prices.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/verification/response_prices.json",
       "role": "document_reference"
     },
     {
       "content_sha256": "bdc89881e546d3367ee2ee21df0277d1bfc1945567cc5161f2a49cb6d7c0157c",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Reading_F_Classes.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/Reading_F_Classes.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "f08b203c33c69f2e9e62dda17391304046396897520a1aa076c06221d9889832",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/reading_f_classes.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/verification/reading_f_classes.json",
       "role": "document_reference"
     }
   ],

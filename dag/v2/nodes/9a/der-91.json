@@ -77,13 +77,13 @@
     {
       "content_sha256": "55e6267839ef073f97760e94b8ae4baedfe34f27bad68d0b5a4fce3d97c03b0e",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Boundary_Weights.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/Boundary_Weights.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "68f97a32e182bc0f159bbd2a59e1b7592d13c02d7f9d3122ab6a86e7ff3e0d61",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/boundary_weights.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/verification/boundary_weights.json",
       "role": "document_reference"
     }
   ],

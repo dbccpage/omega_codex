@@ -446,53 +446,63 @@ def expand_aliases(tree: Tree, whitelist: AliasWhitelist,
 # Typed rare-subterm index
 # --------------------------------------------------------------------------
 
-def _normalized_subterms(tree: Tree, depth: int = 0, proper: bool = False):
-    """Yield (normalized_subtree, node_count) for subtrees of ``tree``.
+def _normalized_subterms_fast(tree: Tree, depth: int = 0, out: Optional[list] = None):
+    """Single-pass bottom-up collector returning `(norm, size)` for `tree`
+    while appending every list-node subtree's `(norm, size)` to `out`.
 
-    De Bruijn variables are normalized against local binder depth: a
-    variable bound inside the subterm keeps its relative index, a variable
-    bound outside becomes ["v_free", index - depth], so the same shape in
-    different telescope positions compares equal only when it refers to the
-    same relative binder."""
+    Semantically identical to `_normalized_subterms`, avoiding repeated
+    `_normalize`, `_node_count`, and `copy.deepcopy` calls per ancestor.
+    """
     if not isinstance(tree, list) or not tree:
-        return
+        return tree, 1
     tag = tree[0]
-    # Build normalized form bottom-up via recursion on children.
     if tag == "v":
         norm = ["v", tree[1]] if tree[1] < depth else ["v_free", tree[1] - depth]
-        yield norm, 1
-        return
+        if out is not None:
+            out.append((norm, 1))
+        return norm, 1
     if tag in ("lam", "pi"):
-        dom = list(_normalized_subterms(tree[2], depth))
-        body = list(_normalized_subterms(tree[3], depth + 1))
-        # Whole-subtree normalized form needs the children's whole forms,
-        # which are the last (largest) yields of each side only if we yield
-        # children before parents; instead recompute directly:
-        yield from dom
-        yield from body
-        norm = [tag, tree[1], _normalize(tree[2], depth),
-                _normalize(tree[3], depth + 1)]
-        yield norm, 1 + _node_count(tree[2]) + _node_count(tree[3])
-        return
+        n2, s2 = _normalized_subterms_fast(tree[2], depth, out)
+        n3, s3 = _normalized_subterms_fast(tree[3], depth + 1, out)
+        norm = [tag, tree[1], n2, n3]
+        size = 1 + s2 + s3
+        if out is not None:
+            out.append((norm, size))
+        return norm, size
     if tag == "let":
-        for child, d in ((tree[2], depth), (tree[3], depth), (tree[4], depth + 1)):
-            yield from _normalized_subterms(child, d)
-        norm = ["let", tree[1], _normalize(tree[2], depth),
-                _normalize(tree[3], depth), _normalize(tree[4], depth + 1)]
-        yield norm, 1 + sum(_node_count(tree[i]) for i in (2, 3, 4))
-        return
+        n2, s2 = _normalized_subterms_fast(tree[2], depth, out)
+        n3, s3 = _normalized_subterms_fast(tree[3], depth, out)
+        n4, s4 = _normalized_subterms_fast(tree[4], depth + 1, out)
+        norm = ["let", tree[1], n2, n3, n4]
+        size = 1 + s2 + s3 + s4
+        if out is not None:
+            out.append((norm, size))
+        return norm, size
     if tag == "@":
-        yield from _normalized_subterms(tree[1], depth)
-        yield from _normalized_subterms(tree[2], depth)
-        yield ["@", _normalize(tree[1], depth), _normalize(tree[2], depth)], \
-            1 + _node_count(tree[1]) + _node_count(tree[2])
-        return
+        n1, s1 = _normalized_subterms_fast(tree[1], depth, out)
+        n2, s2 = _normalized_subterms_fast(tree[2], depth, out)
+        norm = ["@", n1, n2]
+        size = 1 + s1 + s2
+        if out is not None:
+            out.append((norm, size))
+        return norm, size
     if tag == "proj":
-        yield from _normalized_subterms(tree[3], depth)
-        yield ["proj", tree[1], tree[2], _normalize(tree[3], depth)], \
-            1 + _node_count(tree[3])
-        return
-    yield copy.deepcopy(tree), 1
+        n3, s3 = _normalized_subterms_fast(tree[3], depth, out)
+        norm = ["proj", tree[1], tree[2], n3]
+        size = 1 + s3
+        if out is not None:
+            out.append((norm, size))
+        return norm, size
+    if out is not None:
+        out.append((tree, 1))
+    return tree, 1
+
+
+def _normalized_subterms(tree: Tree, depth: int = 0, proper: bool = False):
+    """Yield (normalized_subtree, node_count) for subtrees of ``tree``."""
+    out: list = []
+    _normalized_subterms_fast(tree, depth, out)
+    yield from out
 
 
 def _normalize(tree: Tree, depth: int) -> Tree:
@@ -551,6 +561,7 @@ def subterm_index(records: list[Record], source: str = "both",
     record in the corpus (typed subterm); otherwise it is None and matching
     is on subtree + head only."""
     by_name = {r.name: r for r in records}
+    head_tkey_cache: dict[str, Optional[str]] = {}
     index: dict[str, SubtermInfo] = {}
     for i, r in enumerate(records):
         trees = []
@@ -560,8 +571,10 @@ def subterm_index(records: list[Record], source: str = "both",
             trees.append(r.body)
         seen_here = set()
         for tree in trees:
-            whole = tree_key(_normalize(tree, 0))
-            for norm, size in _normalized_subterms(tree):
+            subterms: list = []
+            whole_norm, _ = _normalized_subterms_fast(tree, 0, subterms)
+            whole = tree_key(whole_norm)
+            for norm, size in subterms:
                 if not (min_nodes <= size <= max_nodes):
                     continue
                 if tree_key(norm) == whole:
@@ -571,10 +584,14 @@ def subterm_index(records: list[Record], source: str = "both",
                     continue
                 if is_tag(norm, "c") or is_tag(norm, "v") or is_tag(norm, "sort"):
                     continue
-                head_rec = by_name.get(head)
-                head_type_key = (type_key_of(head_rec.universe_count,
-                                             head_rec.type_tree)
-                                 if head_rec is not None else None)
+                if head in head_tkey_cache:
+                    head_type_key = head_tkey_cache[head]
+                else:
+                    head_rec = by_name.get(head)
+                    head_type_key = (type_key_of(head_rec.universe_count,
+                                                 head_rec.type_tree)
+                                     if head_rec is not None else None)
+                    head_tkey_cache[head] = head_type_key
                 key = tree_key([norm, head, head_type_key])
                 if key in seen_here:
                     continue
@@ -619,24 +636,31 @@ class SubtermPair:
 
 def subterm_candidate_pairs(records, max_df: int = 4,
                             require_different_type: bool = True,
-                            max_pairs: Optional[int] = None) -> dict:
+                            max_pairs: Optional[int] = None,
+                            max_pair_budget: Optional[int] = None) -> dict:
     """Candidate pairs sharing a rare typed subterm across different
     signatures (type keys). Deterministically ranked by rarity, then names;
-    ``max_pairs`` bounds emission with an incomplete flag + counts."""
+    ``max_pairs`` bounds emission with an incomplete flag + counts.
+    ``max_pair_budget`` optionally bounds evaluated rare-subterm pairs."""
     records = [as_record(r) for r in records]
-    index, per_record = _shared_rare_by_record(records, max_df=max_df,
-                                               source="both")
+    tkeys = [type_key_of(r.universe_count, r.type_tree) for r in records]
+    index, _ = _shared_rare_by_record(records, max_df=max_df, source="both")
     pair_shared: dict[tuple, dict] = defaultdict(dict)
+    budget_hit = False
     for key, info in index.items():
         for i, j in itertools.combinations(sorted(info.records), 2):
+            if max_pair_budget is not None and (i, j) not in pair_shared and len(pair_shared) >= max_pair_budget:
+                budget_hit = True
+                break
             pair_shared[(i, j)][key] = info
+        if budget_hit:
+            break
     pairs = []
     for (i, j), shared in pair_shared.items():
         a, b = records[i], records[j]
-        same_type = (type_key_of(a.universe_count, a.type_tree)
-                     == type_key_of(b.universe_count, b.type_tree)
-                     and canonical(a.type_tree) == canonical(b.type_tree)
-                     and a.universe_count == b.universe_count)
+        same_type = (tkeys[i] == tkeys[j]
+                     and a.universe_count == b.universe_count
+                     and canonical(a.type_tree) == canonical(b.type_tree))
         if require_different_type and same_type:
             continue
         score = sum((Fraction(1, info.df) for info in shared.values()),
@@ -651,8 +675,8 @@ def subterm_candidate_pairs(records, max_df: int = 4,
                               p.left.name, p.right.name,
                               p.left.file, p.right.file))
     total = len(pairs)
-    incomplete = max_pairs is not None and total > max_pairs
-    if incomplete:
+    incomplete = budget_hit or (max_pairs is not None and total > max_pairs)
+    if max_pairs is not None and total > max_pairs:
         pairs = pairs[:max_pairs]
     return {"pairs": pairs, "total_pairs": total,
             "emitted_pairs": len(pairs),

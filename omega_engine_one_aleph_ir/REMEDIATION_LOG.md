@@ -452,7 +452,7 @@ Test evidence (2026-12-13, Lean 4.35.0):
 Files changed (slice B): `aleph_ir/verify.py`,
 `aleph_ir/schemas.py` (one mapping entry), `README.md`,
 `tests/test_verify_obstruction_refine.py` (two contract updates),
-`tests/test_remediation_slice_b.py` (new), `REMEDIATION_LOG.md`
+`tests/test_remediation_slice_b.py` (new), `remediation_log.md`
 (this entry).  Not pushed.  AuthorityEffect: None.
 
 ## MUSE-IR-003 (second review)
@@ -467,4 +467,4 @@ rename (lean-replay alias). Contract changes to prior tests: schema
 version 2→3 (2 assertions), checked-edge theorem-name dedup (theorem
 name attribute only). PR #1274 corpus evaluated with extracted Discovery
 declarations (staged FiberDescent compile failure fenced). See
-CLAIM_LEDGER IR-17..IR-21, PR1274_EVALUATION.md.
+CLAIM_LEDGER IR-17..IR-21, pr1274_evaluation.md.

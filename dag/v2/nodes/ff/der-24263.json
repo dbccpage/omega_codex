@@ -42,13 +42,13 @@
     {
       "content_sha256": "a3410e1bd7ad4ce6a58188fe1f04d78b33a3d98f04514e166c341d087c674004",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Window_Capacity.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/Window_Capacity.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "4badb7e19101971ef83315df439bf23a99ef86adceaeda331adbce560bc54aed",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/window_capacity.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/verification/window_capacity.json",
       "role": "document_reference"
     }
   ],

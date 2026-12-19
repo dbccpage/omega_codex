@@ -40,8 +40,8 @@ the final-review repair (schema v4, 196 tests/193 pass/3 skip) and the
 
 ## (a) Docs read; atlas packet gap
 
-Staging `README.md` (110 lines), `CLAIM_LEDGER.md` (IR-01..IR-21),
-`IMPLEMENTATION_STATUS.md`, `REMEDIATION_LOG.md` (423 lines), `llr/README.md`
+Staging `README.md` (110 lines), `claim_ledger.md` (IR-01..IR-21),
+`implementation_status.md`, `remediation_log.md` (423 lines), `llr/README.md`
 read. Fetched from main: `AGENTS.md` (5,536 B), `CONTRIBUTING.md`
 (23,018 B; root Lean pinned `leanprover/lean4:v4.33.0`, line 43), and
 `omega_engine_one_aleph_ir/{README,CLAIM_LEDGER,IMPLEMENTATION_STATUS,REMEDIATION_LOG}.md`

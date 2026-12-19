@@ -100,13 +100,13 @@
     {
       "content_sha256": "394b2eec15187c7f90ea622864983f3e1945759c75b8d5f5256abd393a75d15b",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Network_Fidelity.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/Network_Fidelity.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "4ce71231ab7ae0f82f703c211381c2a547c2babe702fab3f85e6fe57969d96da",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/network_fidelity.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/verification/network_fidelity.json",
       "role": "document_reference"
     }
   ],

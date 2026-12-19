@@ -8,7 +8,7 @@ vs Astra's 4.33.0 pilot unless stated.
 Final review adds exported structural comparison independent of caller
 hints, schema-v4 audit-qualified edge identity, and superseded-evidence
 query/deduplication checks. The 196-test suite has 193 passes and three
-explicit missing-pilot skips. See REMEDIATION_LOG.md for reproduced
+explicit missing-pilot skips. See remediation_log.md for reproduced
 failures, repairs, and the inherited hosted-CI failures.
 
 | # | Claim | Class | Evidence | Does not establish |
@@ -37,7 +37,7 @@ independent pilot replay, complete environment binding, checked_edge
 axiom-audit identity. CI failures on PR #1273 appear unrelated
 (missing TypeScript/Rust paths; PR touches only omega_engine_one_aleph_ir/) but base
 equivalence is unestablished — not claimed. See
-IMPLEMENTATION_STATUS.md and REMEDIATION_LOG.md.
+implementation_status.md and remediation_log.md.
 
 ## MUSE-IR-003 (second review, head 4b578929)
 
@@ -47,8 +47,23 @@ IMPLEMENTATION_STATUS.md and REMEDIATION_LOG.md.
 | IR-18 | Inventory: complete-snapshot deletion reconciliation without `expected`; invalidation unbounded + immediate (all resume-key mismatches stale at batch=1, reprocessing bounded); incomplete discovery deletes nothing, including a walk that yields one file and then raises | executable tests | tests/test_ir003_inventory.py (15) | Atomic snapshot under concurrent mutation; one DB per root |
 | IR-19 | Index schema v3: content-addressed checked-edge identity incl. proposition/contract/scope/hypotheses/substitution/proof artifact/env manifest (theorem name attribute only; two check0 propositions distinct; proposition-less = incomplete, unpromotable); FK + transactional Active(e)⇒Active(src)∧Active(dst), stale/nonexistent insertion rejected; DAG resolve verifies child keys/lengths/cycles; module_build immutable attempts | executable tests | tests/test_ir003_index.py (23) | v2 DB migration (refused, re-ingest); environment-compatible requires full-manifest kind (partial fingerprint never reaches it) |
 | IR-20 | Evidence levels historical/toolchain-compatible/environment-compatible/current-replay; recorded-evidence (was lean-replay, alias retained); same version + changed environment or equal partial fingerprint ⇒ no current promotion when expected_environment supplied | executable tests | test_ir003_index.py; strict regression 27/27 | Fresh replay (current-replay requires caller-asserted replay) |
-| IR-21 | PR #1274 six-pair corpus: Joint/joint(recon) + FiberConstant/Refines(recon) declaration-wide definitional; fin_pigeonhole + joint_eq_iff Eq full-domain; Factors/Recoverable conditional only (unconditional attempt failed, not merged); RealizedReportFiber/Image Eq proved-propositional | kernel-checked (extracted Discovery decls; staged FiberDescent failed compile at line 243 during concurrent remediation — fence) | tests/pr1274_corpus_eval.py; PR1274_EVALUATION.md | Detector recall on full Discovery corpus; staged-module import path |
+| IR-21 | PR #1274 six-pair corpus: Joint/joint(recon) + FiberConstant/Refines(recon) declaration-wide definitional; fin_pigeonhole + joint_eq_iff Eq full-domain; Factors/Recoverable conditional only (unconditional attempt failed, not merged); RealizedReportFiber/Image Eq proved-propositional | kernel-checked (extracted Discovery decls; staged FiberDescent failed compile at line 243 during concurrent remediation — fence) | tests/pr1274_corpus_eval.py; pr1274_evaluation.md | Detector recall on full Discovery corpus; staged-module import path |
 
 Review repair: a matching certificate hash alone is not replay evidence, so
 mathematical consolidation stays unmeasured. Ball checks the fixed workload
 and derived stages rather than trusting self-reported originals.
+
+## Aleph IR V0 (2026-12-19, base `9d7f1dc59d`, Lean `4.33.0`, Rust `1.99.0`, Python `3.12.10`)
+
+| # | Claim | Class | Evidence | Does not establish |
+|---|---|---|---|---|
+| IR-22 | `fm/lean/Aleph/Discovery/FiniteLiftObstruction.lean` compiles cleanly under Lean `4.33.0` (`[propext, Quot.sound]` only, `0` `sorry`) | `PROVED` | `lean` exit `0` + `#print axioms` output | General n-simplex cochain cohomology |
+| IR-23 | Native Lean executable `aleph-demand-check.exe` compiles cleanly with proved `checkPairForDemand_none_iff`, `checkPairForDemand_some_sound`, and `jointReport_preserves_*` (`[propext]` max), and matches Python `obstruction.py` across 6 finite cases + 3 refusals | `PROVED` (core lemmas) + `CHECKED` (CLI differential) | `lake build aleph-demand-check` (`4/4`); `tests/test_aleph_ir_v0.py` | Full-IR native Lean extraction or infinite carriers |
+| IR-24 | Single-pass `_normalized_subterms_fast` preserves `subterm_index` keys (`1,237`) and pairs (`54`) on C00 while cutting index time `2,189.9 → 694.9 ms` (`3.15×`) and peak Python RAM `6.31 → 1.46 MB` (`4.32×`), and passes `79/79` detector tests | `CHECKED` | C00/C01 benchmark + `test_detect` + `test_aleph_ir_005` | Sub-linear scaling at 200k files |
+| IR-25 | Full `fm/lean/Aleph` inventory scans `1,152` files (`1,106` `.lean`, `802` `.olean`, `613` complete closures) in `12.4 s`, and modifying `Base.lean` in a 20-file linked fixture invalidates exactly the `10` dependent files | `CHECKED` | `scratch/aleph_ir_v0/inventory_results.json` | 200k-file `fm/lean/Math` inventory runtime |
+| IR-26 | C03 (`802` `.olean` shards → `55,060` decls, `755` populated modules, `1,093,269` unique DAG nodes, `6,830,123` visits, `6.25×` sharing) exports with `0` failed batches and ingests via Rust `aleph-ir.exe` in `129.25 s` (`1.26 GB` Peak RSS, `600.7 MB` DB, `20.52 ms` query, `quick_check=ok`, `0` FK errors) | `CHECKED` | `scratch/aleph_ir_v0/c03_{export,ingest}_summary.json` | Proof-body extraction (`proof_body_policy=omitted`) or Lean replay of C03 |
+| IR-27 | Typed `OccurrenceSelection` (`0.8.1.0.6`), `compress_under_demand` (`ACCEPTED`/`REPAIRED_WITH_RESIDUAL`/`REFUSED`), zero-NULL PG/DAG staging bridge (`vector_similarity_is_lead_only=True`), and 8 adversarial cases pass with `0` false promotions | `CHECKED` | `tests/test_aleph_ir_v0.py` (`6/6 OK`) | Live PostgreSQL ingestion (never touched) |
+| IR-28 | C01 13-hit law adjudication: `10/13` genuine mathematical laws/invariants, `3/13` compiler/unfolding/commutation leads; held-out family split (`190` train vs `333` held-out) yields `0` exact same-type cross pairs and `0` false promotions | `CHECKED` | C01 adjudication printout + `bucket_pairs(mode="cross")` | Precision on C03 or cross-family recall |
+| IR-29 | Bounding `store.rs` to a per-declaration `ExprInterner` + `KEY_CACHE_LIMIT = 32_768` + `last_insert_rowid()` fast path reduces C03 Peak RSS `1,262.66 → 77.36 MB` (`16.32×`) and wall time `129.25 → 115.31 s` (`1.12×`) with exact parity (`55,060` decls, `1,093,269` unique nodes, `quick_check=ok`, `0` FK errors) | `CHECKED` | `task-838` (`c03_bounded_summary.json`), `cargo test` (`15/15`), `test_rust_engine_parity` + `test_store_compat_and_recovery` (`8/8`) | Peak RSS on `200k`-file `Math` ingestion or with proof bodies included |
+| IR-30 | Elaborated `type_tree` check found `0` true Lawvere diagonal fixed-point theorems in C02 (`Q08` candidates `DiagonalZero` and `cmFixedPoint` are false friends); deduplicated `RET00`–`RET05` on `9` scored C02 queries shows `RET05_hybrid` highest `P@10` (`0.1667`)/`R@10` (`0.5556`), `RET01` highest `MRR` (`0.6389`), `RET04` highest `Hits@10` (`0.8889`) with `0.0` misleading@10 | `CHECKED` (provisional, pending human sign-off) | `retrieval_eval.py` output (`ret00_05_c02_dedup.json`) + `tests/fixtures/retrieval_query_set_v1.jsonl` | Independent human ground truth or superiority of `RET04`/`RET05` on unseen corpora |
+| IR-31 | Read-only inventory of `fm/lean/Math/Algebra` (`4.34.1`) completes in `4,823.4 ms` (`442.6 files/s`) across `2,135` `.lean` files with `0` ambiguous edges, `0` duplicate module identities, and `8` complete closure certificates | `CHECKED` | `scratch/aleph_ir_v0/math_algebra_inventory.json` | Compiled `.olean` availability, extraction coverage, or kernel verification of `Math` |

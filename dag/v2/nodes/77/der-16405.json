@@ -42,19 +42,19 @@
     {
       "content_sha256": "b545f03b609a7176d0cceffb51c6fbef98253005f3fc3f57d29642d5da876462",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Closure_Continuation.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/Closure_Continuation.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "d32462a88a0fa9eff3c34af3c375b252d75c2a663a63201aa2565ad5eebc203b",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/three_point_map_invalidation.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/verification/three_point_map_invalidation.json",
       "role": "document_reference"
     },
     {
       "content_sha256": "f2ce87fb45c314988a395e8142858b9904ff1cde2e7fc4d992ea2a53ca686b5f",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/closure_continuation.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/verification/closure_continuation.json",
       "role": "document_reference"
     }
   ],

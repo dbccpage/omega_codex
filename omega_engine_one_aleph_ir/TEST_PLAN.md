@@ -21,7 +21,7 @@ Note: On Windows, run Python tests with `cwd=omega_engine_one_aleph_ir` in small
 | T10 | Future equivalence & separating continuations | `distinctions/cp2/test_cp2.py`, `distinctions/cp3/test_marked.py`, `tests/test_verify_obstruction_refine.py` | `NOT_RUN` | `One/Future.lean` (`countdown_sharp`, `refusal_only_separation`, `cost_only_separation`), `One/AlephIR.lean` (`IR3Automaton`) | Presently identical states with different futures, refusal-only, exact rational cost-only (`1/3` vs `2/3`), disabled costs inert, empty alphabet `Fin 0` | `NOT_RUN` (for Rust & fresh Lean replay in this session); cp2/cp3 historical scripts not re-run |
 | T11 | Lean replay & axiom audits | `tests/test_evaluate_adversarial.py`, `tests/test_verify_obstruction_refine.py`, `tests/test_remediation_slice_b.py`, `tests/test_schemas_e2e.py` | `NOT_RUN` | `One/Core.lean`, `One/Future.lean`, `One/DifferentialAudit/RegressionControls.lean` | `sorryAx` demotion, `native_decide` ban, `4.33.0` vs `4.34.1` vs `4.35.0` mismatch, `Init` unresolved on Windows | `REFUTED` / failing baseline checks (3 hardcoded `4.35.0` assertions + 1 Windows `Init` manifest check; no fresh `lake build` run) |
 | T12 | Retrieval accuracy | `aleph_ir/evaluate.py`, `tests/test_detect.py`, `tests/run_regression.py` | `NOT_RUN` | — | Hot bucket cutoff, `same_name_different_meaning`, `altered_literal`, `wrapper_obscured`, ambiguous query names | `CHECKED` (`test_detect` 34/34; pilot eval blocked on missing `decl.jsonl`) |
-| T13 | Performance & resource consumption | `BENCHMARKS.jsonl` | `aleph-ir dag-stats --max-nodes` (`expr::tests::budget_exhaustion_is_outcome_not_engine_error`) | — | Memory/node budget exhaustion (`BudgetExhausted` exit 13), raw vs zlib bytes (`one_codec` 2.31x zlib regression found) | `CHECKED` (C00 58-decl measured: Rust 20.2 ms internal / 30.9 ms subprocess vs Python 455.9 ms combined) |
+| T13 | Performance & resource consumption | `benchmarks.jsonl` | `aleph-ir dag-stats --max-nodes` (`expr::tests::budget_exhaustion_is_outcome_not_engine_error`) | — | Memory/node budget exhaustion (`BudgetExhausted` exit 13), raw vs zlib bytes (`one_codec` 2.31x zlib regression found) | `CHECKED` (C00 58-decl measured: Rust 20.2 ms internal / 30.9 ms subprocess vs Python 455.9 ms combined) |
 | T14 | Interrupted execution & recovery | `tests/test_production_defects.py`, `tests/test_ir003_inventory.py`, `tests/test_ball_production.py` | `NOT_RUN` | — | Torn checkpoint, stale verification receipt, dependency-digest invalidation, sibling batch isolation | `CHECKED` (Python unit tests only; Rust recovery `NOT_RUN`) |
 | T15 | LLM token & cost measurements | `research/aleph_ir_006/` (historical docs/receipts only) | `NOT_RUN` | — | Provider credential hygiene, zero secret logging | `NOT_RUN` |
 
@@ -91,3 +91,27 @@ Note: On Windows, run Python tests with `cwd=omega_engine_one_aleph_ir` in small
 | C02 export + ingest + parity + Peak RSS | `ExportIR.lean --pairs` (100 req / 99 emitted, 7,185 decls, 183,519 nodes) | `EXACT_MATCH` counts, `216.83 MB` Peak RSS, `integrity_check=ok` | `CHECKED` |
 | RET00–RET04 & mechanism exp (C02) | `py -3.12 -m aleph_ir.retrieval_eval --db c02_bench.sqlite --mechanism-exp` | exit `0` (provisional metrics; 28 cross-theorem pairs) | `CHECKED` (provisional) |
 | C03 (~687 Aleph modules) | — | Deferred to Iteration 005 | `NOT_RUN` |
+
+## Aleph IR V0 Verification Results (2026-12-19, base `9d7f1dc59d`, Lean `4.33.0`, Rust `1.99.0`, Python `3.12.10`)
+
+| Check | Command | Result | Status |
+|---|---|---|---|
+| `FiniteLiftObstruction` consolidated into Aleph | `lean fm/lean/Aleph/Discovery/FiniteLiftObstruction.lean` | exit `0` (`[propext, Quot.sound]`, `0` `sorry`) | `PROVED` |
+| Native Lean `aleph-demand-check.exe` build | `lake build aleph-demand-check` (`omega_engine_one_aleph_ir/lean`) | `4/4` jobs, exit `0`, `[propext]` max | `PROVED` / `CHECKED` |
+| V0 integrated suite (native Lean diff, LLR, Omega, 8 adversarial, PG bridge) | `PYTHONPATH=omega_engine_one_aleph_ir py -3.12 -m unittest tests.test_aleph_ir_v0 -v` | `6 passed, 0 failed` (`1.035s`) | `CHECKED` |
+| Optimized `detect.py` + `005` suite | `PYTHONPATH=omega_engine_one_aleph_ir py -3.12 -m unittest tests.test_detect tests.test_aleph_ir_005 -v` | `79 passed, 0 failed` (`0.501s`) | `CHECKED` |
+| `finite_lift`, `rust_engine_parity`, `store_compat_and_recovery` | `PYTHONPATH=omega_engine_one_aleph_ir py -3.12 -m unittest tests.test_finite_lift_obstruction tests.test_rust_engine_parity tests.test_store_compat_and_recovery -v` | `9 passed, 0 failed` (`0.841s`) | `CHECKED` |
+| Rust `aleph-ir` unit tests | `CARGO_HOME=$HOME/.cargo cargo test --offline --manifest-path src/aleph/ir/Cargo.toml` | `15 passed, 0 failed` (`0.04s`) | `CHECKED` |
+| Pilot regression pack | `py -3.12 omega_engine_one_aleph_ir/tests/run_regression.py` | `pass=16 fail=0 skip=5` (exit `0`) | `CHECKED` |
+| Full `fm/lean/Aleph` inventory + 20-file incremental test | `Inventory.scan` (`batch=300`) | `1,152` discovered (`1,106` `.lean`, `802` `.olean`, `613` complete), `10` stale / `10` untouched | `CHECKED` |
+| C03 full Aleph export + Rust SQLite ingest | `ExportIR.lean --pairs` (`9` batches) + `aleph-ir.exe ingest --batch-size 100` | `55,060` decls, `1,093,269` nodes, `129.25 s`, `1,262.66 MB` Peak RSS, `quick_check=ok`, `0` FK errors | `CHECKED` |
+
+## O2 / O1 / O4 Verification Results (2026-12-19, base `5d71f11968`, Lean `4.33.0` / `Math` `4.34.1`, Rust `1.99.0`, Python `3.12.10`)
+
+| Check | Command | Result | Status |
+|---|---|---|---|
+| O2 Rust `aleph-ir` unit tests (bounded cache + `last_insert_rowid`) | `CARGO_HOME=$HOME/.cargo cargo test --offline --manifest-path src/aleph/ir/Cargo.toml` | `15 passed, 0 failed` (`0.03s`); release build OK (`3.16s`) | `CHECKED` |
+| O2 Parity, cross-language compat & real `proc.kill()` recovery | `PYTHONPATH=omega_engine_one_aleph_ir py -3.12 -m unittest tests.test_rust_engine_parity tests.test_store_compat_and_recovery -v` | `8 passed, 0 failed` (`0.831s`) | `CHECKED` |
+| O2 C03 bounded-cache ingest (`55,060` decls, `1,093,269` unique nodes) | `aleph-ir.exe ingest --batch-size 100` (`task-838`) | **`77.36 MB` Peak RSS** (`16.32×` reduction from `1,262.66 MB`), **`115.31 s`** (`477.5 decls/s`), `parity_vs_prev_c03=true`, `quick_check=ok`, `0` FK violations | `CHECKED` |
+| O1 Deduplicated `RET00`–`RET05` eval on C02 (`9` scored queries, `Q08` excluded) | `PYTHONPATH=omega_engine_one_aleph_ir py -3.12 -m aleph_ir.retrieval_eval --db c02_bench.sqlite --queries tests/fixtures/retrieval_query_set_v1.jsonl` | `RET05_hybrid`: `P@10=0.1667`, `R@10=0.5556`, `Hits@10=0.7778`, `MRR=0.5926`; `RET04_mechanism`: `Hits@10=0.8889`, `misleading@10=0.0` | `CHECKED` (pending human sign-off) |
+| O4 Read-only `fm/lean/Math/Algebra` (`4.34.1`) inventory shard | `Inventory.scan` (`batch=500`, `6` passes) | `2,135` `.lean` files (`ok=2135`), `4,823.4 ms` (`442.6 files/s`), `3,977,216 B` DB, `4,383` resolved / `1,213` external edges, `0` ambiguous/dup, `8` complete closures | `CHECKED` |

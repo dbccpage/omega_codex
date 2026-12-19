@@ -59,13 +59,13 @@
     {
       "content_sha256": "03f73814322038cafe9719b81ce8a0d5eb808d2704959aac86b11220c0fceea1",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Interpreter_Limits.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/Interpreter_Limits.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "bc784adab01579749c69455bf3f2b74f9114c0bc0aef798dff50601cf677eb9f",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/interpreter_limits.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/verification/interpreter_limits.json",
       "role": "document_reference"
     },
     {
