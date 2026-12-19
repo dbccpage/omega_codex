@@ -1,4 +1,7 @@
 /-
+Canonical consolidated owner: `fm/lean/Aleph/Discovery/FiniteLiftObstruction.lean`
+(namespace `Aleph.Discovery.FiniteLiftObstruction`). Retained here as a
+compatibility copy pending import migration.
 Small core witness for one triangle. It restates the integer reading of
 `FiniteCochain.non_trivial_circulation_not_coboundary`: each edge has a
 local potential, and no one vertex potential reproduces all three edges.

@@ -189,3 +189,26 @@ Review challenge to Draft 0.1:
   - `H03` (Reduced presentations improve retrieval): **MIXED / PROVISIONAL** (BM25 leads MRR; mechanism features win on Q01 and misleading-hit avoidance; pending human adjudication).
   - `H04` (Obstruction-driven refinement improves abstraction): **UNTESTED** (first-order `generalize.anti_unify` refused all 28 cross-theorem pairs; binder/head abstraction needed).
   - `H05` (Verified reuse reduces LLM cost): **UNTESTED**.
+
+---
+
+## Aleph IR V0 Update & Remaining-Obligation DAG (2026-12-19, base `9d7f1dc59d`)
+
+Completed in V0:
+- Native Lean `4.33.0` executable `omega_engine_one_aleph_ir/lean/.lake/build/bin/aleph-demand-check.exe` (proved soundness/completeness lemmas, zero `sorry`).
+- Canonical Aleph consolidation: `fm/lean/Aleph/Discovery/FiniteLiftObstruction.lean` (`[propext, Quot.sound]`).
+- `detect.py` single-pass `_normalized_subterms_fast` (`3.15×` faster / `4.32×` lower RAM on C00; C01 `5.06 s`; `79/79` tests).
+- Typed LLR `OccurrenceSelection` (`aleph_ir/llr.py`), operational Omega compression (`aleph_ir/omega_compress.py`), and zero-NULL PG/DAG staging bridge (`aleph_ir/pg_dag_bridge.py`).
+- Full `fm/lean/Aleph` inventory (`1,106` `.lean`, `802` `.olean`, `613` complete closures, `12.4 s`) + 20-file incremental invalidation (`10` stale / `10` untouched).
+- **C03 full precompiled Aleph ingestion:** `802` shards → `55,060` declarations, `1,093,269` unique DAG nodes, `6,830,123` visits (`6.25×` sharing), `129.25 s`, `1.26 GB` Peak RSS, `600.7 MB` DB, `20.52 ms` query, `quick_check=ok`, `0` FK violations.
+
+### Remaining-Obligation DAG
+
+| Obligation | Obstruction | Existing Mechanism | Missing Mechanism | Dependencies | Smallest Next Implementation | Acceptance Criterion |
+|---|---|---|---|---|---|---|
+| **O1: Human H03 adjudication** | Provisional metrics lack independent human labels | `tests/fixtures/retrieval_query_set_v1.jsonl` + `retrieval_eval.py` | Jeremy/ChatGPT approval + hybrid `RET01`+`RET04` ranker | C02/C03 SQLite DB | Add `RET05_hybrid` combining BM25 + refined mechanism tags | Approved query labels + measured MRR/Hits@10 delta |
+| **O2: Bounded-memory C03+ ingest** | `1.26 GB` Peak RSS on `55k` decls (in-memory interner retains all `1.09M` shapes) | `src/aleph/ir/src/store.rs` (`TxGuard`, stmt reuse) | Disk-backed/LRU shape cache + skip redundant `SELECT` after new `INSERT` | O1 independent | Replace full `HashMap<NodeShape, usize>` with bounded LRU + `last_insert_rowid()` | Peak RSS `< 300 MB` on C03 with exact count parity |
+| **O3: Binder/head-aware generalization** | First-order `generalize.anti_unify` refused `28/28` cross-module C02 pairs | `aleph_ir/generalize.py` + `detect.py` law hits | Binder-telescope normalization & head-abstraction templates | C03 DB | Prototype `anti_unify_telescope` on `Obstruction` ↔ `DistinctionTransports` pairs | Produces replayable Lean template for ≥1 cross-module pair |
+| **O4: C04/C05 scaling (`Math` 201k files)** | `fm/lean/Math` pinned to `4.34.1` vs `Aleph` `4.33.0` | `aleph_ir/inventory.py` + `ExportIR.lean --pairs` | Per-package toolchain dispatch & 2k→10k shard runner | O2 | Run `inventory.py` read-only over a `2,000`-file `Math` shard | Complete status distribution without cross-toolchain `.olean` mixing |
+| **O5: Live PG/DAG sync adapter** | Staging bridge is read-only JSON only | `aleph_ir/pg_dag_bridge.py` + `05_postgresql_architecture_and_sync.md` | Transactional staging loader gated by human approval | O1 + explicit user auth | Dry-run COPY validator against a scratch PG schema | Zero-NULL ingest + `vector_similarity_is_lead_only=True` verified |
+| **O6: `One/` + `Aleph` proof-body extraction** | C03 omitted proof bodies (`proof_body_policy=omitted`) | `ExportIR.lean --include-proofs` | Budgeted proof-body export & replay harness for promoted edges | O2 | Export proof bodies on C00/C01 subset and verify witness replay | Zero false promotions on `checked_edge` replay |

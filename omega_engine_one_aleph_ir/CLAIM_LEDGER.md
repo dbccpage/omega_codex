@@ -52,3 +52,15 @@ IMPLEMENTATION_STATUS.md and REMEDIATION_LOG.md.
 Review repair: a matching certificate hash alone is not replay evidence, so
 mathematical consolidation stays unmeasured. Ball checks the fixed workload
 and derived stages rather than trusting self-reported originals.
+
+## Aleph IR V0 (2026-12-19, base `9d7f1dc59d`, Lean `4.33.0`, Rust `1.99.0`, Python `3.12.10`)
+
+| # | Claim | Class | Evidence | Does not establish |
+|---|---|---|---|---|
+| IR-22 | `fm/lean/Aleph/Discovery/FiniteLiftObstruction.lean` compiles cleanly under Lean `4.33.0` (`[propext, Quot.sound]` only, `0` `sorry`) | `PROVED` | `lean` exit `0` + `#print axioms` output | General n-simplex cochain cohomology |
+| IR-23 | Native Lean executable `aleph-demand-check.exe` compiles cleanly with proved `checkPairForDemand_none_iff`, `checkPairForDemand_some_sound`, and `jointReport_preserves_*` (`[propext]` max), and matches Python `obstruction.py` across 6 finite cases + 3 refusals | `PROVED` (core lemmas) + `CHECKED` (CLI differential) | `lake build aleph-demand-check` (`4/4`); `tests/test_aleph_ir_v0.py` | Full-IR native Lean extraction or infinite carriers |
+| IR-24 | Single-pass `_normalized_subterms_fast` preserves `subterm_index` keys (`1,237`) and pairs (`54`) on C00 while cutting index time `2,189.9 → 694.9 ms` (`3.15×`) and peak Python RAM `6.31 → 1.46 MB` (`4.32×`), and passes `79/79` detector tests | `CHECKED` | C00/C01 benchmark + `test_detect` + `test_aleph_ir_005` | Sub-linear scaling at 200k files |
+| IR-25 | Full `fm/lean/Aleph` inventory scans `1,152` files (`1,106` `.lean`, `802` `.olean`, `613` complete closures) in `12.4 s`, and modifying `Base.lean` in a 20-file linked fixture invalidates exactly the `10` dependent files | `CHECKED` | `scratch/aleph_ir_v0/inventory_results.json` | 200k-file `fm/lean/Math` inventory runtime |
+| IR-26 | C03 (`802` `.olean` shards → `55,060` decls, `755` populated modules, `1,093,269` unique DAG nodes, `6,830,123` visits, `6.25×` sharing) exports with `0` failed batches and ingests via Rust `aleph-ir.exe` in `129.25 s` (`1.26 GB` Peak RSS, `600.7 MB` DB, `20.52 ms` query, `quick_check=ok`, `0` FK errors) | `CHECKED` | `scratch/aleph_ir_v0/c03_{export,ingest}_summary.json` | Proof-body extraction (`proof_body_policy=omitted`) or Lean replay of C03 |
+| IR-27 | Typed `OccurrenceSelection` (`0.8.1.0.6`), `compress_under_demand` (`ACCEPTED`/`REPAIRED_WITH_RESIDUAL`/`REFUSED`), zero-NULL PG/DAG staging bridge (`vector_similarity_is_lead_only=True`), and 8 adversarial cases pass with `0` false promotions | `CHECKED` | `tests/test_aleph_ir_v0.py` (`6/6 OK`) | Live PostgreSQL ingestion (never touched) |
+| IR-28 | C01 13-hit law adjudication: `10/13` genuine mathematical laws/invariants, `3/13` compiler/unfolding/commutation leads; held-out family split (`190` train vs `333` held-out) yields `0` exact same-type cross pairs and `0` false promotions | `CHECKED` | C01 adjudication printout + `bucket_pairs(mode="cross")` | Precision on C03 or cross-family recall |

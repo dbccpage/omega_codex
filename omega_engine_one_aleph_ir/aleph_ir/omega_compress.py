@@ -1,0 +1,401 @@
+"""Operational Omega Engine demand-relative compression.
+
+AuthorityEffect: None.
+
+Realizes the bounded loop:
+  declare demand contract -> propose transformation (report N) ->
+  check retained distinctions & contextual transition stability ->
+  produce separating witness on failure ->
+  attempt least supported repair under declared cost ->
+  validate repaired representation ->
+  emit typed CompressionReceipt (ACCEPTED | REPAIRED_WITH_RESIDUAL | REFUSED | UNRESOLVED).
+
+Reuses `aleph_ir.obstruction`, `aleph_ir.refine`, `aleph_ir.lift_forget`, and
+optionally cross-checks the native Lean 4.33.0 executable `aleph-demand-check.exe`.
+Never forces an arbitrary lift or claims uniqueness without hypothesis.
+"""
+from __future__ import annotations
+
+import json
+import subprocess
+from dataclasses import dataclass, field
+from pathlib import Path
+from typing import Any, Callable, Mapping, Sequence
+
+from . import obstruction, refine
+
+OUTCOMES = ("ACCEPTED", "REPAIRED_WITH_RESIDUAL", "REFUSED", "UNRESOLVED")
+
+
+@dataclass(frozen=True)
+class CompressionReceipt:
+    outcome: str
+    demand_names: tuple[str, ...]
+    transition_names: tuple[str, ...]
+    retained_classes: int
+    forgotten_pairs: int
+    carrier_size: int
+    recoverable_demands: tuple[str, ...]
+    unrecoverable_demands: tuple[str, ...]
+    witness: dict[str, Any] | None
+    residual_tags: dict[Any, Any] | None
+    repair_cost: float | None
+    cost_budget: float | None
+    uniqueness_claimed: bool
+    native_lean_cross_check: dict[str, Any] | None = None
+    notes: tuple[str, ...] = field(default_factory=tuple)
+
+    def to_dict(self) -> dict[str, Any]:
+        return {
+            "schema": "aleph_ir.omega_compression_receipt/v1",
+            "authority_effect": "None",
+            "outcome": self.outcome,
+            "demand_names": list(self.demand_names),
+            "transition_names": list(self.transition_names),
+            "retained_classes": self.retained_classes,
+            "forgotten_pairs": self.forgotten_pairs,
+            "carrier_size": self.carrier_size,
+            "recoverable_demands": list(self.recoverable_demands),
+            "unrecoverable_demands": list(self.unrecoverable_demands),
+            "witness": self.witness,
+            "residual_tags": (
+                {str(k): v for k, v in self.residual_tags.items()}
+                if self.residual_tags is not None
+                else None
+            ),
+            "repair_cost": self.repair_cost,
+            "cost_budget": self.cost_budget,
+            "uniqueness_claimed": self.uniqueness_claimed,
+            "native_lean_cross_check": self.native_lean_cross_check,
+            "notes": list(self.notes),
+        }
+
+
+def default_native_lean_binary() -> Path | None:
+    root = Path(__file__).resolve().parent.parent / "lean" / ".lake" / "build" / "bin"
+    for name in ("aleph-demand-check.exe", "aleph-demand-check"):
+        cand = root / name
+        if cand.is_file():
+            return cand
+    return None
+
+
+def run_native_demand_check(
+    carrier: Sequence[Any],
+    report: Mapping[Any, Any],
+    demands: Mapping[str, Mapping[Any, Any]],
+    transitions: Mapping[str, Mapping[Any, Any]] | None = None,
+    *,
+    binary: Path | str | None = None,
+    timeout_s: float = 30.0,
+) -> dict[str, Any]:
+    """Run the compiled Lean `aleph-demand-check` binary on a finite instance."""
+    exe = Path(binary) if binary is not None else default_native_lean_binary()
+    if exe is None or not exe.is_file():
+        return {"status": "unavailable", "detail": "aleph-demand-check binary not found"}
+    idx_of = {x: i for i, x in enumerate(carrier)}
+    payload = {
+        "carrier": list(carrier),
+        "report": [report[x] for x in carrier],
+        "demands": [
+            {"name": name, "values": [fn[x] for x in carrier]}
+            for name, fn in demands.items()
+        ],
+        "transitions": [
+            {"name": name, "map": [idx_of[fn[x]] for x in carrier]}
+            for name, fn in (transitions or {}).items()
+        ],
+    }
+    proc = subprocess.run(
+        [str(exe)],
+        input=json.dumps(payload).encode("utf-8"),
+        capture_output=True,
+        timeout=timeout_s,
+    )
+    stdout = proc.stdout.decode("utf-8", errors="replace").strip()
+    if not stdout:
+        return {
+            "status": "error",
+            "exit_code": proc.returncode,
+            "detail": proc.stderr.decode("utf-8", errors="replace")[:300],
+        }
+    decoded = json.loads(stdout)
+    decoded["exit_code"] = proc.returncode
+    return decoded
+
+
+def _as_table(carrier: Sequence[Any], fn: Mapping[Any, Any] | Callable[[Any], Any]) -> dict[Any, Any]:
+    if isinstance(fn, Mapping):
+        missing = [x for x in carrier if x not in fn]
+        if missing:
+            raise ValueError(f"partial mapping; missing {missing!r}")
+        return {x: fn[x] for x in carrier}
+    if callable(fn):
+        return {x: fn(x) for x in carrier}
+    raise ValueError("expected mapping or callable")
+
+
+def _forgotten_pair_count(carrier: Sequence[Any], report_table: Mapping[Any, Any]) -> int:
+    count = 0
+    for i in range(len(carrier)):
+        for j in range(i + 1, len(carrier)):
+            if report_table[carrier[i]] == report_table[carrier[j]]:
+                count += 1
+    return count
+
+
+def compress_under_demand(
+    carrier: Sequence[Any],
+    report: Mapping[Any, Any] | Callable[[Any], Any],
+    demands: Mapping[str, Mapping[Any, Any] | Callable[[Any], Any]],
+    *,
+    transitions: Mapping[str, Mapping[Any, Any] | Callable[[Any], Any]] | None = None,
+    allow_repair: bool = True,
+    cost_budget: float | None = None,
+    native_lean_bin: Path | str | None = None,
+    missing_policy: str = "reject",
+) -> CompressionReceipt:
+    """Check whether `report` forgets only distinctions outside `demands` (and
+    remains stable under `transitions`). If obstructed and `allow_repair=True`,
+    construct the coarsest adequate refinement and record its exact residual tags
+    and class-growth cost.
+    """
+    X = list(carrier)
+    if len(X) != len(set(X)):
+        return CompressionReceipt(
+            outcome="REFUSED",
+            demand_names=tuple(demands.keys()),
+            transition_names=tuple((transitions or {}).keys()),
+            retained_classes=0,
+            forgotten_pairs=0,
+            carrier_size=len(X),
+            recoverable_demands=(),
+            unrecoverable_demands=(),
+            witness={"code": "duplicate-carrier-element"},
+            residual_tags=None,
+            repair_cost=None,
+            cost_budget=cost_budget,
+            uniqueness_claimed=False,
+            notes=("carrier contains duplicate elements",),
+        )
+
+    try:
+        rep_tbl = _as_table(X, report)
+        dem_tbls = {k: _as_table(X, v) for k, v in demands.items()}
+        trans_tbls = (
+            {k: _as_table(X, v) for k, v in transitions.items()}
+            if transitions
+            else {}
+        )
+    except ValueError as exc:
+        return CompressionReceipt(
+            outcome="REFUSED",
+            demand_names=tuple(demands.keys()),
+            transition_names=tuple((transitions or {}).keys()),
+            retained_classes=0,
+            forgotten_pairs=0,
+            carrier_size=len(X),
+            recoverable_demands=(),
+            unrecoverable_demands=(),
+            witness={"code": "invalid-or-partial-input", "detail": str(exc)},
+            residual_tags=None,
+            repair_cost=None,
+            cost_budget=cost_budget,
+            uniqueness_claimed=False,
+            notes=(str(exc),),
+        )
+
+    # Check total transitions stay inside carrier
+    X_set = set(X)
+    for tname, tmap in trans_tbls.items():
+        for x, img in tmap.items():
+            if img not in X_set:
+                return CompressionReceipt(
+                    outcome="REFUSED",
+                    demand_names=tuple(dem_tbls.keys()),
+                    transition_names=tuple(trans_tbls.keys()),
+                    retained_classes=len(set(rep_tbl.values())),
+                    forgotten_pairs=_forgotten_pair_count(X, rep_tbl),
+                    carrier_size=len(X),
+                    recoverable_demands=(),
+                    unrecoverable_demands=(),
+                    witness={
+                        "code": "transition-outside-carrier",
+                        "transition": tname,
+                        "element": x,
+                        "image": img,
+                    },
+                    residual_tags=None,
+                    repair_cost=None,
+                    cost_budget=cost_budget,
+                    uniqueness_claimed=False,
+                )
+
+    obs = obstruction.find_obstructions(
+        X,
+        rep_tbl,
+        protected=dem_tbls,
+        transformations=trans_tbls or None,
+    )
+
+    recoverable = []
+    unrecoverable = []
+    for dname, dmap in dem_tbls.items():
+        bad = False
+        for i in range(len(X)):
+            for j in range(i + 1, len(X)):
+                if rep_tbl[X[i]] == rep_tbl[X[j]] and dmap[X[i]] != dmap[X[j]]:
+                    bad = True
+                    break
+            if bad:
+                break
+        (unrecoverable if bad else recoverable).append(dname)
+
+    native_check = None
+    if native_lean_bin is not None:
+        native_check = run_native_demand_check(
+            X, rep_tbl, dem_tbls, trans_tbls, binary=native_lean_bin
+        )
+
+    init_classes = len({rep_tbl[x] for x in X})
+    forgotten = _forgotten_pair_count(X, rep_tbl)
+
+    if not obs.obstructed:
+        return CompressionReceipt(
+            outcome="ACCEPTED",
+            demand_names=tuple(dem_tbls.keys()),
+            transition_names=tuple(trans_tbls.keys()),
+            retained_classes=init_classes,
+            forgotten_pairs=forgotten,
+            carrier_size=len(X),
+            recoverable_demands=tuple(recoverable),
+            unrecoverable_demands=(),
+            witness=None,
+            residual_tags=None,
+            repair_cost=0.0,
+            cost_budget=cost_budget,
+            uniqueness_claimed=False,
+            native_lean_cross_check=native_check,
+            notes=("report preserves all declared demands and transition stability on this finite carrier",),
+        )
+
+    first_witness = obs.counterexamples[0]
+    if not allow_repair:
+        return CompressionReceipt(
+            outcome="REFUSED",
+            demand_names=tuple(dem_tbls.keys()),
+            transition_names=tuple(trans_tbls.keys()),
+            retained_classes=init_classes,
+            forgotten_pairs=forgotten,
+            carrier_size=len(X),
+            recoverable_demands=tuple(recoverable),
+            unrecoverable_demands=tuple(unrecoverable),
+            witness=first_witness,
+            residual_tags=None,
+            repair_cost=None,
+            cost_budget=cost_budget,
+            uniqueness_claimed=False,
+            native_lean_cross_check=native_check,
+            notes=("obstructed and repair disabled; refusal retains witness",),
+        )
+
+    # Attempt least adequate refinement under declared demands + transitions
+    paired_readouts = {"_report": rep_tbl, **dem_tbls}
+    try:
+        ref = refine.refine_partition(
+            X,
+            readouts=paired_readouts,
+            transitions=trans_tbls or {},
+            missing_policy=missing_policy,
+        )
+    except ValueError as exc:
+        return CompressionReceipt(
+            outcome="UNRESOLVED",
+            demand_names=tuple(dem_tbls.keys()),
+            transition_names=tuple(trans_tbls.keys()),
+            retained_classes=init_classes,
+            forgotten_pairs=forgotten,
+            carrier_size=len(X),
+            recoverable_demands=tuple(recoverable),
+            unrecoverable_demands=tuple(unrecoverable),
+            witness=first_witness,
+            residual_tags=None,
+            repair_cost=None,
+            cost_budget=cost_budget,
+            uniqueness_claimed=False,
+            native_lean_cross_check=native_check,
+            notes=(f"refinement refused: {exc}",),
+        )
+
+    # Map each element to its refined class id and extract minimal residual tag per original report fiber
+    repaired_report = refine.block_index(ref.partition)
+    new_classes = len({repaired_report[x] for x in X})
+    repair_cost = float(new_classes - init_classes)
+    if cost_budget is not None and repair_cost > cost_budget:
+        return CompressionReceipt(
+            outcome="REFUSED",
+            demand_names=tuple(dem_tbls.keys()),
+            transition_names=tuple(trans_tbls.keys()),
+            retained_classes=init_classes,
+            forgotten_pairs=forgotten,
+            carrier_size=len(X),
+            recoverable_demands=tuple(recoverable),
+            unrecoverable_demands=tuple(unrecoverable),
+            witness=first_witness,
+            residual_tags=None,
+            repair_cost=repair_cost,
+            cost_budget=cost_budget,
+            uniqueness_claimed=False,
+            native_lean_cross_check=native_check,
+            notes=(
+                f"repair adds {int(repair_cost)} classes, exceeding cost_budget={cost_budget}",
+            ),
+        )
+
+    # Verify repaired representation passes obstruction check
+    recheck = obstruction.find_obstructions(
+        X,
+        repaired_report,
+        protected=dem_tbls,
+        transformations=trans_tbls or None,
+    )
+    if recheck.obstructed:
+        return CompressionReceipt(
+            outcome="UNRESOLVED",
+            demand_names=tuple(dem_tbls.keys()),
+            transition_names=tuple(trans_tbls.keys()),
+            retained_classes=new_classes,
+            forgotten_pairs=_forgotten_pair_count(X, repaired_report),
+            carrier_size=len(X),
+            recoverable_demands=tuple(recoverable),
+            unrecoverable_demands=tuple(unrecoverable),
+            witness=recheck.counterexamples[0],
+            residual_tags=None,
+            repair_cost=repair_cost,
+            cost_budget=cost_budget,
+            uniqueness_claimed=False,
+            native_lean_cross_check=native_check,
+            notes=("repaired partition failed re-verification",),
+        )
+
+    residual_tags = {x: repaired_report[x] for x in X}
+    return CompressionReceipt(
+        outcome="REPAIRED_WITH_RESIDUAL",
+        demand_names=tuple(dem_tbls.keys()),
+        transition_names=tuple(trans_tbls.keys()),
+        retained_classes=new_classes,
+        forgotten_pairs=_forgotten_pair_count(X, repaired_report),
+        carrier_size=len(X),
+        recoverable_demands=tuple(dem_tbls.keys()),
+        unrecoverable_demands=(),
+        witness=first_witness,
+        residual_tags=residual_tags,
+        repair_cost=repair_cost,
+        cost_budget=cost_budget,
+        uniqueness_claimed=False,
+        native_lean_cross_check=native_check,
+        notes=(
+            "repaired by finite coarsest stable refinement; uniqueness applies only to the "
+            "partition kernel on this finite closed carrier, not to arbitrary encodings",
+        ),
+    )

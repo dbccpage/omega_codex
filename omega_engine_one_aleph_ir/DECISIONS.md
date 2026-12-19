@@ -86,3 +86,11 @@ AuthorityEffect: None. Baseline commit: `b6cd3b49c135dfc4da343b6476aa842c502682f
 ## D015 — Provisional H03 result: lexical BM25 vs typed mechanism signatures
 - **Evidence (C02, 7,185 decls, 10 provisional queries):** `RET01` BM25 led MRR (`0.6750` vs `0.4776`), while `RET04` uniquely solved `Q01` (`witnessed_distinction`) and had `0.00` misleading@10. `generalize.anti_unify` refused all 28 cross-theorem pairs in the projection-obstruction experiment.
 - **Decision:** Keep `RET04` experimental in Python until human adjudication of `retrieval_query_set_v1.jsonl` completes and binder/head-aware generalization is designed. Do **not** declare `RET04` superior or migrate it to Rust yet.
+
+## D016 — First native Lean executable (`aleph-demand-check`) alongside Python & Rust
+- **Decision:** Keep Rust (`src/aleph/ir`) as the ingestion/SQLite/DAG engine, Python as the thin orchestration & experiment harness, and introduce a small pure-Lean-core executable (`omega_engine_one_aleph_ir/lean/DemandCheck.lean` → `aleph-demand-check.exe`) for finite demand-preservation and transition-stability checking with proved soundness/completeness lemmas (`[propext]` max).
+- **Rationale:** Establishes a verified Lean-to-native-executable path without attempting a premature full migration.
+
+## D017 — Single-pass bottom-up `detect.py` normalization & C03 memory finding
+- **Decision:** Keep `_normalized_subterms_fast` (single-pass `(norm, size)`) and cached head `type_key` lookups in `detect.py` (exact key/pair parity verified on C00/C01; `3.15×` faster / `4.32×` less RAM on C00).
+- **C03 finding:** Full 802-shard Aleph ingest (`55,060` decls, `1.09M` unique nodes) succeeded in `129.25 s` but reached **`1.26 GB` Peak RSS** because `ExprInterner` retains every `NodeShape` in memory for the full run. Bounded LRU shape cache + `last_insert_rowid()` optimization is the top engineering target before `C04/C05`.

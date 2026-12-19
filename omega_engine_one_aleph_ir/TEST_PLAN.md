@@ -91,3 +91,17 @@ Note: On Windows, run Python tests with `cwd=omega_engine_one_aleph_ir` in small
 | C02 export + ingest + parity + Peak RSS | `ExportIR.lean --pairs` (100 req / 99 emitted, 7,185 decls, 183,519 nodes) | `EXACT_MATCH` counts, `216.83 MB` Peak RSS, `integrity_check=ok` | `CHECKED` |
 | RET00–RET04 & mechanism exp (C02) | `py -3.12 -m aleph_ir.retrieval_eval --db c02_bench.sqlite --mechanism-exp` | exit `0` (provisional metrics; 28 cross-theorem pairs) | `CHECKED` (provisional) |
 | C03 (~687 Aleph modules) | — | Deferred to Iteration 005 | `NOT_RUN` |
+
+## Aleph IR V0 Verification Results (2026-12-19, base `9d7f1dc59d`, Lean `4.33.0`, Rust `1.99.0`, Python `3.12.10`)
+
+| Check | Command | Result | Status |
+|---|---|---|---|
+| `FiniteLiftObstruction` consolidated into Aleph | `lean fm/lean/Aleph/Discovery/FiniteLiftObstruction.lean` | exit `0` (`[propext, Quot.sound]`, `0` `sorry`) | `PROVED` |
+| Native Lean `aleph-demand-check.exe` build | `lake build aleph-demand-check` (`omega_engine_one_aleph_ir/lean`) | `4/4` jobs, exit `0`, `[propext]` max | `PROVED` / `CHECKED` |
+| V0 integrated suite (native Lean diff, LLR, Omega, 8 adversarial, PG bridge) | `PYTHONPATH=omega_engine_one_aleph_ir py -3.12 -m unittest tests.test_aleph_ir_v0 -v` | `6 passed, 0 failed` (`1.035s`) | `CHECKED` |
+| Optimized `detect.py` + `005` suite | `PYTHONPATH=omega_engine_one_aleph_ir py -3.12 -m unittest tests.test_detect tests.test_aleph_ir_005 -v` | `79 passed, 0 failed` (`0.501s`) | `CHECKED` |
+| `finite_lift`, `rust_engine_parity`, `store_compat_and_recovery` | `PYTHONPATH=omega_engine_one_aleph_ir py -3.12 -m unittest tests.test_finite_lift_obstruction tests.test_rust_engine_parity tests.test_store_compat_and_recovery -v` | `9 passed, 0 failed` (`0.841s`) | `CHECKED` |
+| Rust `aleph-ir` unit tests | `CARGO_HOME=$HOME/.cargo cargo test --offline --manifest-path src/aleph/ir/Cargo.toml` | `15 passed, 0 failed` (`0.04s`) | `CHECKED` |
+| Pilot regression pack | `py -3.12 omega_engine_one_aleph_ir/tests/run_regression.py` | `pass=16 fail=0 skip=5` (exit `0`) | `CHECKED` |
+| Full `fm/lean/Aleph` inventory + 20-file incremental test | `Inventory.scan` (`batch=300`) | `1,152` discovered (`1,106` `.lean`, `802` `.olean`, `613` complete), `10` stale / `10` untouched | `CHECKED` |
+| C03 full Aleph export + Rust SQLite ingest | `ExportIR.lean --pairs` (`9` batches) + `aleph-ir.exe ingest --batch-size 100` | `55,060` decls, `1,093,269` nodes, `129.25 s`, `1,262.66 MB` Peak RSS, `quick_check=ok`, `0` FK errors | `CHECKED` |
