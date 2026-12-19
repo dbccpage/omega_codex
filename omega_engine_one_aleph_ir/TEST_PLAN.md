@@ -115,3 +115,37 @@ Note: On Windows, run Python tests with `cwd=omega_engine_one_aleph_ir` in small
 | O2 C03 bounded-cache ingest (`55,060` decls, `1,093,269` unique nodes) | `aleph-ir.exe ingest --batch-size 100` (`task-838`) | **`77.36 MB` Peak RSS** (`16.32×` reduction from `1,262.66 MB`), **`115.31 s`** (`477.5 decls/s`), `parity_vs_prev_c03=true`, `quick_check=ok`, `0` FK violations | `CHECKED` |
 | O1 Deduplicated `RET00`–`RET05` eval on C02 (`9` scored queries, `Q08` excluded) | `PYTHONPATH=omega_engine_one_aleph_ir py -3.12 -m aleph_ir.retrieval_eval --db c02_bench.sqlite --queries tests/fixtures/retrieval_query_set_v1.jsonl` | `RET05_hybrid`: `P@10=0.1667`, `R@10=0.5556`, `Hits@10=0.7778`, `MRR=0.5926`; `RET04_mechanism`: `Hits@10=0.8889`, `misleading@10=0.0` | `CHECKED` (pending human sign-off) |
 | O4 Read-only `fm/lean/Math/Algebra` (`4.34.1`) inventory shard | `Inventory.scan` (`batch=500`, `6` passes) | `2,135` `.lean` files (`ok=2135`), `4,823.4 ms` (`442.6 files/s`), `3,977,216 B` DB, `4,383` resolved / `1,213` external edges, `0` ambiguous/dup, `8` complete closures | `CHECKED` |
+
+## Dual-Vertical Convergence Verification Results (2026-12-19, base `507f8c641d`, Lean `4.33.0` / `Math` `4.34.1` / `MUB` `4.36.0`, Rust `1.99.0`, Python `3.12.10`)
+
+| Check | Command | Result | Status |
+|---|---|---|---|
+| Rust `aleph-ir` unit tests (`expr.rs` structural sigs + `store.rs` `decl_dep`/`decl_structural_sig` + CLI) | `CARGO_HOME=$env:USERPROFILE\.cargo cargo test --offline --manifest-path src/aleph/ir/Cargo.toml` | `19 passed, 0 failed` (`0.06s`); release build OK (`7.30s`) | `CHECKED` |
+| Python/Rust parity, schema compat & crash recovery | `tests.test_rust_engine_parity` + `tests.test_store_compat_and_recovery` | `8 passed, 0 failed` | `CHECKED` |
+| Dual-vertical unit & integration suite | `tests.test_dual_vertical_v1` | `3 passed, 0 failed` (`4.227s`) | `CHECKED` |
+| `fm/lean/Aleph/0.0.0.0.0.MinusOne.lean` | `lake env lean` (`fm/lean`, Lean `4.33.0`) | exit `0`, `.olean` written, `9/11` zero-axiom, `2/11` `[propext]` (`0` `sorry`) | `PROVED` |
+| `fm/lean/Aleph/0.0.0.0.0.PreMark.lean` | `lake env lean` (`fm/lean`, Lean `4.33.0`) | exit `0`, `.olean` written, `4/4` zero-axiom (`0` `sorry`) | `PROVED` |
+| `fm/lean/Aleph/0.0.0.0.8.GenerativeReconstruction.lean` | `lake env lean "Aleph/0.0.0.0.8.GenerativeReconstruction.lean"` (`fm/lean`, Lean `4.33.0`) | exit `0`, `0` errors, `0` warnings, `0` `sorry`, `0` `Classical.choice`, `36/45` zero-axiom, `9/45` `[propext]`/`[Quot.sound]` | `PROVED` (bounded models) |
+| `C01-proofs` (`v4.33.0`, `--include-proofs --max-body-nodes 50000`) | `aleph_ir/corpus_pipeline.py` | `23/23` modules, `2,152` decls (`737` thm bodies, `1,845/1,845` def+thm), `24,397` deps, `25.28 MB` Peak RSS, `qc=ok`, `0` FK errors, `5/5` `inspect` round-trips | `CHECKED` |
+| `M01-Mathlib` (`v4.36.0`, `.olean.private` merge, proof bodies omitted) | `aleph_ir/corpus_pipeline.py` | `154/275` receipts (`3` batches `0xC0000005`, `2` truncated lines dropped), `16,962` decls (`12,750` `theorem`, `0` misclassified `axiom`s), `206,702` deps, `54.85 MB` Peak RSS, `qc=ok`, `0` FK errors | `CHECKED` (partial batch recovery) |
+| `C03-clean` (`v4.33.0`, `158` orphan `.olean`s excluded, proof bodies omitted) | `aleph_ir/corpus_pipeline.py` | `698/698` live `.olean`s, `63,619` decls, `597,437` deps, `1,291,215` unique / `7,547,614` visits, `77.91 MB` Peak RSS, `qc=ok`, `0` FK errors, `0` dropped lines | `CHECKED` |
+| `I04-Math-10k` (`v4.34.1`, read-only source inventory) | `aleph_ir/corpus_pipeline.py` | `11,582` `.lean` files across `8` roots (`ok:11582`), `25,188` resolved / `8,397` unresolved, `0` ambiguous/dup, `121` complete closures, `49,841.89 ms` (`232.4 files/s`) | `CHECKED` (`source_inventory_only`) |
+
+## PR #1559 Review Repair Verification Results (2026-12-19)
+
+| Check | Command | Result | Status |
+|---|---|---|---|
+| Rust `aleph-ir` unit tests (incl. A04 backfill, A05 dep status, A06 capture/collision/under-app/mdata) | `CARGO_HOME=$env:USERPROFILE\.cargo cargo test --offline --manifest-path src/aleph/ir/Cargo.toml` | `24 passed, 0 failed` (`0.06s`); release build OK (`4.79s`) | `CHECKED` |
+| Python dual-vertical + parity + compat/crash recovery | `tests.test_dual_vertical_v1`, `tests.test_rust_engine_parity`, `tests.test_store_compat_and_recovery` | `11 passed, 0 failed` (`5.182s`) | `CHECKED` |
+| A02 regression (`Multiset.olean`, `v4.36.0`) | `elan run leanprover/lean4:v4.36.0 lean --run ExportIR.lean .../Multiset.olean` | `EXIT=0`, `records_emitted=17`, `records_omitted=14`, `module_private_checked=true` | `CHECKED` |
+| `ExportIR.lean` `v4.33.0` compatibility smoke test | `elan run leanprover/lean4:v4.33.0 lean --run ExportIR.lean .../0.0.0.0.3.Obstruction.olean` | `EXIT=0`, `records_emitted=58`, `records_omitted=5` | `CHECKED` |
+| DV-01 `M01-Mathlib-fixed` (`v4.36.0`, `readModuleDataParts`) | `scratch/run_dv01_m01.py` | `272/272` modules, `export_complete=true`, `0` failed batches, `0` dropped lines, `16,199` decls (`0` misclassified `axiom`s), `77.38 MB` Rust RSS, `qc=ok`, `0` FK errors | `CHECKED` |
+| DV-03 `Mathlib.Algebra.Group.*` mechanical anti-unification | `scratch/dv03_group_family.py` | `N=4,026`, `K=340`, `R=742` (`0` round-trip failures), `C_R=0.1843`, `C_F=2.1824`, `1.911×` net byte ratio (`template+params`), `E_eliminated_lean_verified=0` | `CHECKED` (structural only) |
+
+## DV-03 Lean Replay & `PairQuotient` Migration Checks (2026-12-19)
+
+| Check | Command | Result | Status |
+|---|---|---|---|
+| DV-03 Lean `v4.36.0` replay (`5` clusters, `N=30`, `K=5`) | `lake env lean scratch/dv03_replay.lean` (`fm/lean/Math/MUB`, read-only) | `DV03_EXIT=0`, `R=30/30`, `E_eliminated_lean_verified=25`, `16/16` audited symbols zero-axiom (5 `def`→`theorem` linter warnings) | `PROVED` (sampled one-law templates) |
+| `fm/lean/Aleph/0.1.1.0.1.PairQuotient.lean` (`R14`/`R16` migration) | `lake env lean "Aleph/0.1.1.0.1.PairQuotient.lean" -o ...` (`fm/lean`, Lean `4.33.0`) | `PQ_EXIT=0`, `0` errors, `0` warnings, `0` `sorry`, `0` `Classical.choice`, `[propext, Quot.sound]` max | `PROVED` |
+| DV-03 multi-law derived Lean `v4.36.0` replay (`5` clusters, `N=10`, `K=5`) | `lake env lean scratch/dv03_multilaw_replay.lean` (`fm/lean/Math/MUB`, read-only) | `ML_EXIT=0`, `0` errors, `0` warnings, `R=10/10`, `E_eliminated_lean_verified=5`, `16/16` audited symbols zero-axiom | `PROVED` (primitive axioms only) |

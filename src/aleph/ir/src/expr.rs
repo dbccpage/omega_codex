@@ -67,6 +67,353 @@ fn sha256_hex(bytes: &[u8]) -> String {
     out
 }
 
+/// Decode an ExportIR nested name array `[parent, leaf]` into a dot-separated string.
+pub fn ir_name_str(comps: &Value) -> String {
+    match comps {
+        Value::Null => String::new(),
+        Value::Array(arr) if arr.len() == 2 => {
+            let p = ir_name_str(&arr[0]);
+            let leaf = match &arr[1] {
+                Value::String(s) => s.clone(),
+                other => other.to_string(),
+            };
+            if p.is_empty() {
+                leaf
+            } else {
+                format!("{p}.{leaf}")
+            }
+        }
+        Value::String(s) => s.clone(),
+        other => other.to_string(),
+    }
+}
+
+/// Structural signature derived from a declaration's type tree (Vertical B -> Vertical A feedback).
+#[derive(Clone, PartialEq, Eq, Debug, Serialize, Deserialize)]
+pub struct StructuralSig {
+    pub conclusion_head: Option<String>,
+    pub pi_depth: usize,
+    pub coercion_depth: usize,
+    pub stripped_type_key: String,
+    pub coercion_stripped_key: String,
+    pub basis_hint: String,
+}
+
+/// Peel leading `pi` binders from an ExportIR type tree, returning `(conclusion_body, pi_depth)`.
+pub fn peel_pi(mut tree: &Value) -> (&Value, usize) {
+    let mut depth: usize = 0;
+    while let Some(arr) = tree.as_array() {
+        if arr.first().and_then(Value::as_str) == Some("pi") && arr.len() >= 4 {
+            tree = &arr[3];
+            depth += 1;
+        } else {
+            break;
+        }
+    }
+    (tree, depth)
+}
+
+/// Conclusion head constant after peeling leading `pi` binders and unwrapping `@` spines.
+pub fn conclusion_head(tree: &Value) -> Option<String> {
+    let (mut body, _) = peel_pi(tree);
+    loop {
+        let arr = body.as_array()?;
+        match arr.first().and_then(Value::as_str)? {
+            "@" if arr.len() >= 2 => body = &arr[1],
+            "c" if arr.len() >= 2 => return Some(ir_name_str(&arr[1])),
+            _ => return None,
+        }
+    }
+}
+
+/// True when a constant leaf looks like a Lean typeclass instance or projection coercion (`inst*` or `to[A-Z]*`).
+fn is_coercion_leaf(name: &str) -> bool {
+    let leaf = name.rsplit('.').next().unwrap_or(name);
+    leaf.starts_with("inst")
+        || (leaf.starts_with("to")
+            && leaf.len() > 2
+            && leaf.as_bytes()[2].is_ascii_uppercase())
+}
+
+/// Measure Lean typeclass projection / coercion chain depth (`proj` nesting and `inst*`/`to[A-Z]*` apps).
+pub fn coercion_depth(tree: &Value) -> usize {
+    let Some(arr) = tree.as_array() else {
+        return 0;
+    };
+    match arr.first().and_then(Value::as_str) {
+        Some("proj") if arr.len() >= 4 => 1 + coercion_depth(&arr[3]),
+        Some("@") if arr.len() >= 3 => {
+            let (head, args) = collect_app_spine(tree);
+            let bonus = match head.as_array() {
+                Some(ha) if ha.first().and_then(Value::as_str) == Some("c") && ha.len() >= 2 => {
+                    let n = ir_name_str(&ha[1]);
+                    if is_coercion_leaf(&n) { 1 } else { 0 }
+                }
+                _ => 0,
+            };
+            let max_child = args
+                .into_iter()
+                .map(coercion_depth)
+                .fold(coercion_depth(head), usize::max);
+            bonus + max_child
+        }
+        Some("lam" | "pi") if arr.len() >= 4 => {
+            coercion_depth(&arr[2]).max(coercion_depth(&arr[3]))
+        }
+        Some("let") if arr.len() >= 5 => {
+            coercion_depth(&arr[2])
+                .max(coercion_depth(&arr[3]))
+                .max(coercion_depth(&arr[4]))
+        }
+        Some("mdata") if arr.len() >= 2 => coercion_depth(&arr[1]),
+        _ => 0,
+    }
+}
+
+/// Universe-level and binder-info normalized type tree.
+pub fn stripped_type(tree: &Value) -> Value {
+    let Some(arr) = tree.as_array() else {
+        return json!(["invalid"]);
+    };
+    match arr.first().and_then(Value::as_str) {
+        Some("c") if arr.len() >= 2 => json!(["c", ir_name_str(&arr[1])]),
+        Some("@") if arr.len() >= 3 => json!(["@", stripped_type(&arr[1]), stripped_type(&arr[2])]),
+        Some("lam" | "pi") if arr.len() >= 4 => {
+            json!([arr[0], stripped_type(&arr[2]), stripped_type(&arr[3])])
+        }
+        Some("let") if arr.len() >= 5 => json!([
+            "let",
+            stripped_type(&arr[2]),
+            stripped_type(&arr[3]),
+            stripped_type(&arr[4])
+        ]),
+        Some("proj") if arr.len() >= 4 => {
+            json!(["proj", ir_name_str(&arr[1]), arr[2], stripped_type(&arr[3])])
+        }
+        Some("v") if arr.len() >= 2 => json!(["v", arr[1]]),
+        Some("sort") => json!(["sort"]),
+        Some("nat" | "str") => json!([arr[0]]),
+        Some(other) => json!([other]),
+        None => json!(["invalid"]),
+    }
+}
+
+/// Map heterogeneous/arithmetic wrapper head names to shared `(abstract_slot, operand_arity)`
+/// so multiplicative/additive dual operators (e.g. `HMul`/`HAdd`, `Inv`/`Neg`) cluster as structural leads.
+fn abstract_op_slot(name: &str) -> Option<(&'static str, usize)> {
+    let leaf = name.rsplit('.').next().unwrap_or(name);
+    match leaf {
+        "hMul" | "mul" | "HMul" | "Mul" | "hAdd" | "add" | "HAdd" | "Add" => Some(("op_bin", 2)),
+        "hSub" | "sub" | "HSub" | "Sub" | "hDiv" | "div" | "HDiv" | "Div" => {
+            Some(("op_bin_inv", 2))
+        }
+        "inv" | "Inv" | "hNeg" | "neg" | "Neg" => Some(("op_unary_inv", 1)),
+        "hPow" | "pow" | "HPow" | "Pow" | "hSMul" | "smul" | "HSMul" | "SMul" => {
+            Some(("op_act", 2))
+        }
+        "one" | "One" | "zero" | "Zero" => Some(("op_id", 0)),
+        _ => None,
+    }
+}
+
+/// Unwrap a curried `@` application spine into `(head, left_to_right_args)`.
+fn collect_app_spine<'a>(mut tree: &'a Value) -> (&'a Value, Vec<&'a Value>) {
+    let mut args = Vec::new();
+    while let Some(arr) = tree.as_array() {
+        if arr.first().and_then(Value::as_str) == Some("@") && arr.len() >= 3 {
+            args.push(&arr[2]);
+            tree = &arr[1];
+        } else {
+            break;
+        }
+    }
+    args.reverse();
+    (tree, args)
+}
+
+fn remap_bvar(idx: usize, kept_flags: &[bool]) -> Value {
+    let len = kept_flags.len();
+    if idx < len {
+        let pos = len - 1 - idx;
+        if !kept_flags[pos] {
+            return json!(["tc_slot"]);
+        }
+        let new_idx = kept_flags[(pos + 1)..len].iter().filter(|&&k| k).count();
+        json!(["v", new_idx])
+    } else {
+        let kept_total = kept_flags.iter().filter(|&&k| k).count();
+        let new_idx = idx.saturating_sub(len - kept_total);
+        json!(["v", new_idx])
+    }
+}
+
+fn coercion_stripped_inner(tree: &Value, kept_flags: &mut Vec<bool>) -> Value {
+    let Some(arr) = tree.as_array() else {
+        return json!(["invalid"]);
+    };
+    match arr.first().and_then(Value::as_str) {
+        Some("pi") if arr.len() >= 4 => {
+            if arr[1].as_i64() == Some(3) {
+                kept_flags.push(false);
+                let out = coercion_stripped_inner(&arr[3], kept_flags);
+                kept_flags.pop();
+                out
+            } else {
+                let dom = coercion_stripped_inner(&arr[2], kept_flags);
+                kept_flags.push(true);
+                let body = coercion_stripped_inner(&arr[3], kept_flags);
+                kept_flags.pop();
+                json!(["pi", dom, body])
+            }
+        }
+        Some("lam") if arr.len() >= 4 => {
+            let dom = coercion_stripped_inner(&arr[2], kept_flags);
+            kept_flags.push(true);
+            let body = coercion_stripped_inner(&arr[3], kept_flags);
+            kept_flags.pop();
+            json!(["lam", dom, body])
+        }
+        Some("let") if arr.len() >= 5 => {
+            let dom = coercion_stripped_inner(&arr[2], kept_flags);
+            let val = coercion_stripped_inner(&arr[3], kept_flags);
+            kept_flags.push(true);
+            let body = coercion_stripped_inner(&arr[4], kept_flags);
+            kept_flags.pop();
+            json!(["let", dom, val, body])
+        }
+        Some("proj") if arr.len() >= 4 => json!(["tc_slot"]),
+        Some("@") if arr.len() >= 3 => {
+            let (head, args) = collect_app_spine(tree);
+            if let Some(ha) = head.as_array() {
+                if ha.first().and_then(Value::as_str) == Some("c") && ha.len() >= 2 {
+                    let hname = ir_name_str(&ha[1]);
+                    if let Some((slot, arity)) = abstract_op_slot(&hname) {
+                        if args.len() >= arity {
+                            let tail = &args[args.len() - arity..];
+                            let mut out = Vec::with_capacity(1 + arity);
+                            out.push(Value::String(slot.to_owned()));
+                            for a in tail {
+                                out.push(coercion_stripped_inner(a, kept_flags));
+                            }
+                            return Value::Array(out);
+                        }
+                    }
+                    if is_coercion_leaf(&hname) {
+                        return json!(["tc_slot"]);
+                    }
+                }
+            }
+            let mut acc = coercion_stripped_inner(head, kept_flags);
+            for a in args {
+                let sa = coercion_stripped_inner(a, kept_flags);
+                acc = json!(["@", acc, sa]);
+            }
+            acc
+        }
+        Some("c") if arr.len() >= 2 => {
+            let n = ir_name_str(&arr[1]);
+            if let Some((slot, _)) = abstract_op_slot(&n) {
+                json!([slot])
+            } else if is_coercion_leaf(&n) {
+                json!(["tc_slot"])
+            } else {
+                json!(["c", n])
+            }
+        }
+        Some("v") if arr.len() >= 2 => match arr[1].as_u64() {
+            Some(i) => remap_bvar(i as usize, kept_flags),
+            None => json!(["v", arr[1]]),
+        },
+        Some("sort") => json!(["sort"]),
+        Some("nat" | "str") => json!([arr[0]]),
+        Some(other) => json!([other]),
+        None => json!(["invalid"]),
+    }
+}
+
+/// Vertical B -> Vertical A feedback view: strips `BinderInfo = 3` typeclass binders
+/// with de Bruijn remapping, collapses `proj`/`inst*`/`to[A-Z]*` chains to `["tc_slot"]`,
+/// and normalizes curried `HMul`/`HAdd`/`Inv`/`Neg` spines to shared abstract op slots.
+/// Structural lead only; never mathematical equivalence.
+pub fn coercion_stripped_type(tree: &Value) -> Value {
+    let mut kept_flags = Vec::new();
+    coercion_stripped_inner(tree, &mut kept_flags)
+}
+
+/// 4-tier basis hint derived from `conclusion_head`.
+pub fn basis_hint(conclusion_head: Option<&str>) -> String {
+    let Some(h) = conclusion_head else {
+        return "tier3_corpus".to_owned();
+    };
+    if h.starts_with("Aleph.MinusOne") || h.starts_with("One.MinusOne") {
+        "tier0_minus_one".to_owned()
+    } else if h.starts_with("Aleph.Mark")
+        || h.starts_with("Aleph.PreMark")
+        || h.starts_with("Aleph.Relation")
+        || h.starts_with("Aleph.Obstruction")
+        || h.starts_with("Aleph.Refinement")
+        || matches!(
+            h,
+            "Eq" | "Ne" | "Not" | "And" | "Or" | "Iff" | "Exists" | "True" | "False"
+        )
+    {
+        "tier1_mark_relation".to_owned()
+    } else if h.contains("Group")
+        || h.contains("Monoid")
+        || h.contains("Mul")
+        || h.contains("Add")
+        || h.contains("Inv")
+        || h.contains("Neg")
+        || h.contains("Sub")
+        || h.contains("Div")
+        || h.contains("Semigroup")
+        || h.contains("Ring")
+        || h.contains("Field")
+        || h.contains("Module")
+        || matches!(h, "LE" | "LT" | "GE" | "GT")
+    {
+        "tier2_algebraic".to_owned()
+    } else {
+        "tier3_corpus".to_owned()
+    }
+}
+
+/// Compute the full `StructuralSig` for a declaration's `type_tree`.
+pub fn compute_structural_sig(type_tree: &Value) -> StructuralSig {
+    let ch = conclusion_head(type_tree);
+    let (_, pi_d) = peel_pi(type_tree);
+    let c_d = coercion_depth(type_tree);
+    let st = stripped_type(type_tree);
+    let stripped_type_key = sha256_hex(canonical_json(&st).as_bytes());
+    let cst = coercion_stripped_type(type_tree);
+    let coercion_stripped_key = sha256_hex(canonical_json(&cst).as_bytes());
+    let hint = basis_hint(ch.as_deref());
+    StructuralSig {
+        conclusion_head: ch,
+        pi_depth: pi_d,
+        coercion_depth: c_d,
+        stripped_type_key,
+        coercion_stripped_key,
+        basis_hint: hint,
+    }
+}
+
+/// Extract sorted unique constant dependency names from a `deps_type` or `deps_body` JSON array.
+pub fn extract_dep_names(val: Option<&Value>) -> Vec<String> {
+    let Some(Value::Array(arr)) = val else {
+        return Vec::new();
+    };
+    let mut set = BTreeSet::new();
+    for item in arr {
+        if let Some(s) = item.as_str() {
+            if !s.is_empty() {
+                set.insert(s.to_owned());
+            }
+        }
+    }
+    set.into_iter().collect()
+}
+
 /// Recursive `expr-node-v2` content key matching `aleph_ir.ir.node_content_key`.
 pub fn node_content_key(
     tag: &str,
@@ -1428,5 +1775,125 @@ mod tests {
                 ..
             }) if budget_kind == "max_time_ms"
         ));
+    }
+
+    #[test]
+    fn peel_pi_and_conclusion_head_resolve_quantified_theorems() {
+        let tree: Value = serde_json::from_str(
+            r#"["pi",0,["sort",["0"]],["pi",3,["c",[null,"Group"],[]],["@",["c",[null,"Eq"],[]],["v",0]]]]"#,
+        )
+        .unwrap();
+        let (_, depth) = peel_pi(&tree);
+        assert_eq!(depth, 2);
+        assert_eq!(conclusion_head(&tree).as_deref(), Some("Eq"));
+        let sig = compute_structural_sig(&tree);
+        assert_eq!(sig.pi_depth, 2);
+        assert_eq!(sig.basis_hint, "tier1_mark_relation");
+    }
+
+    #[test]
+    fn coercion_depth_and_coercion_stripped_collapse_group_addgroup_leads() {
+        // (a b : G) (a b : A) with HMul vs HAdd
+        let mul_tree: Value = serde_json::from_str(
+            r#"["pi",0,["c",[null,"G"],[]],["pi",0,["c",[null,"G"],[]],["@",["@",["@",["c",[null,"HMul.hMul"],[]],["c",[null,"G"],[]]],["v",1]],["v",0]]]]"#,
+        )
+        .unwrap();
+        let add_tree: Value = serde_json::from_str(
+            r#"["pi",0,["c",[null,"A"],[]],["pi",0,["c",[null,"A"],[]],["@",["@",["@",["c",[null,"HAdd.hAdd"],[]],["c",[null,"A"],[]]],["v",1]],["v",0]]]]"#,
+        )
+        .unwrap();
+        let proj_chain: Value = serde_json::from_str(
+            r#"["proj",[null,"Group"],0,["proj",[null,"DivInvMonoid"],0,["proj",[null,"Monoid"],0,["v",0]]]]"#,
+        )
+        .unwrap();
+        assert_eq!(coercion_depth(&proj_chain), 3);
+        assert_eq!(coercion_stripped_type(&proj_chain), json!(["tc_slot"]));
+
+        // Same carrier name with HMul vs HAdd collapses to the same coercion_stripped_key
+        let mul_same: Value = serde_json::from_str(
+            r#"["pi",0,["c",[null,"M"],[]],["pi",0,["c",[null,"M"],[]],["@",["@",["c",[null,"HMul.hMul"],[]],["v",1]],["v",0]]]]"#,
+        )
+        .unwrap();
+        let add_same: Value = serde_json::from_str(
+            r#"["pi",0,["c",[null,"M"],[]],["pi",0,["c",[null,"M"],[]],["@",["@",["c",[null,"HAdd.hAdd"],[]],["v",1]],["v",0]]]]"#,
+        )
+        .unwrap();
+        assert_ne!(mul_tree, add_tree);
+        assert_eq!(
+            compute_structural_sig(&mul_same).coercion_stripped_key,
+            compute_structural_sig(&add_same).coercion_stripped_key
+        );
+    }
+
+    #[test]
+    fn realistic_mathlib_mul_inv_and_add_neg_cancel_right_cluster() {
+        let mul_cancel: Value = serde_json::from_str(
+            r#"["pi",1,["sort",["s",["u",0]]],["pi",3,["@",["c",[null,"Group"],[["u",0]]],["v",0]],["pi",0,["v",1],["pi",0,["v",2],["@",["@",["@",["c",[null,"Eq"],[["s",["u",0]]]],["v",3]],["@",["@",["@",["@",["@",["@",["c",[[null,"HMul"],"hMul"],[["u",0],["u",0],["u",0]]],["v",3]],["v",3]],["v",3]],["@",["@",["c",[null,"instHMul"],[["u",0]]],["v",3]],["@",["@",["c",[[null,"MulOne"],"toMul"],[["u",0]]],["v",3]],["@",["@",["c",[[null,"MulOneClass"],"toMulOne"],[["u",0]]],["v",3]],["@",["@",["c",[[null,"Monoid"],"toMulOneClass"],[["u",0]]],["v",3]],["@",["@",["c",[[null,"DivInvMonoid"],"toMonoid"],[["u",0]]],["v",3]],["@",["@",["c",[[null,"Group"],"toDivInvMonoid"],[["u",0]]],["v",3]],["v",2]]]]]]]],["@",["@",["@",["@",["@",["@",["c",[[null,"HMul"],"hMul"],[["u",0],["u",0],["u",0]]],["v",3]],["v",3]],["v",3]],["@",["@",["c",[null,"instHMul"],[["u",0]]],["v",3]],["@",["@",["c",[[null,"MulOne"],"toMul"],[["u",0]]],["v",3]],["@",["@",["c",[[null,"MulOneClass"],"toMulOne"],[["u",0]]],["v",3]],["@",["@",["c",[[null,"Monoid"],"toMulOneClass"],[["u",0]]],["v",3]],["@",["@",["c",[[null,"DivInvMonoid"],"toMonoid"],[["u",0]]],["v",3]],["@",["@",["c",[[null,"Group"],"toDivInvMonoid"],[["u",0]]],["v",3]],["v",2]]]]]]]],["v",1]],["v",0]]],["@",["@",["@",["c",[[null,"Inv"],"inv"],[["u",0]]],["v",3]],["@",["@",["c",[[null,"DivInvMonoid"],"toInv"],[["u",0]]],["v",3]],["@",["@",["c",[[null,"Group"],"toDivInvMonoid"],[["u",0]]],["v",3]],["v",2]]]],["v",0]]]],["v",1]]]]]]"#,
+        )
+        .unwrap();
+        let add_cancel: Value = serde_json::from_str(
+            r#"["pi",1,["sort",["s",["u",0]]],["pi",3,["@",["c",[null,"AddGroup"],[["u",0]]],["v",0]],["pi",0,["v",1],["pi",0,["v",2],["@",["@",["@",["c",[null,"Eq"],[["s",["u",0]]]],["v",3]],["@",["@",["@",["@",["@",["@",["c",[[null,"HAdd"],"hAdd"],[["u",0],["u",0],["u",0]]],["v",3]],["v",3]],["v",3]],["@",["@",["c",[null,"instHAdd"],[["u",0]]],["v",3]],["@",["@",["c",[[null,"AddZero"],"toAdd"],[["u",0]]],["v",3]],["@",["@",["c",[[null,"AddZeroClass"],"toAddZero"],[["u",0]]],["v",3]],["@",["@",["c",[[null,"AddMonoid"],"toAddZeroClass"],[["u",0]]],["v",3]],["@",["@",["c",[[null,"SubNegMonoid"],"toAddMonoid"],[["u",0]]],["v",3]],["@",["@",["c",[[null,"AddGroup"],"toSubNegMonoid"],[["u",0]]],["v",3]],["v",2]]]]]]]],["@",["@",["@",["@",["@",["@",["c",[[null,"HAdd"],"hAdd"],[["u",0],["u",0],["u",0]]],["v",3]],["v",3]],["v",3]],["@",["@",["c",[null,"instHAdd"],[["u",0]]],["v",3]],["@",["@",["c",[[null,"AddZero"],"toAdd"],[["u",0]]],["v",3]],["@",["@",["c",[[null,"AddZeroClass"],"toAddZero"],[["u",0]]],["v",3]],["@",["@",["c",[[null,"AddMonoid"],"toAddZeroClass"],[["u",0]]],["v",3]],["@",["@",["c",[[null,"SubNegMonoid"],"toAddMonoid"],[["u",0]]],["v",3]],["@",["@",["c",[[null,"AddGroup"],"toSubNegMonoid"],[["u",0]]],["v",3]],["v",2]]]]]]]],["v",1]],["v",0]]],["@",["@",["@",["c",[[null,"Neg"],"neg"],[["u",0]]],["v",3]],["@",["@",["c",[[null,"SubNegMonoid"],"toNeg"],[["u",0]]],["v",3]],["@",["@",["c",[[null,"AddGroup"],"toSubNegMonoid"],[["u",0]]],["v",3]],["v",2]]]],["v",0]]]],["v",1]]]]]]"#,
+        )
+        .unwrap();
+        let s_mul = compute_structural_sig(&mul_cancel);
+        let s_add = compute_structural_sig(&add_cancel);
+        assert_eq!(s_mul.conclusion_head.as_deref(), Some("Eq"));
+        assert_eq!(s_add.conclusion_head.as_deref(), Some("Eq"));
+        assert_eq!(s_mul.pi_depth, 4);
+        assert_eq!(s_add.pi_depth, 4);
+        assert!(s_mul.coercion_depth >= 5, "got {}", s_mul.coercion_depth);
+        assert!(s_add.coercion_depth >= 5, "got {}", s_add.coercion_depth);
+        assert_ne!(s_mul.stripped_type_key, s_add.stripped_type_key);
+        assert_eq!(s_mul.coercion_stripped_key, s_add.coercion_stripped_key);
+    }
+
+    #[test]
+    fn coercion_stripped_debruijn_capture_and_dropped_inst_slot() {
+        // pi(0, A, pi(3, Group #0, pi(0, #1, lam(0, #2, app(app(#3, #2), #0)))))
+        // Dropping bi=3 binder shifts outer kept `A` consistently and replaces any ref to the bi=3 binder with ["tc_slot"].
+        let tree: Value = serde_json::from_str(
+            r#"["pi",0,["c",[null,"A"],[]],["pi",3,["@",["c",[null,"Group"],[]],["v",0]],["pi",0,["v",1],["lam",0,["v",2],["@",["@",["v",3],["v",2]],["v",0]]]]]]"#,
+        )
+        .unwrap();
+        let expected: Value = serde_json::from_str(
+            r#"["pi",["c","A"],["pi",["v",0],["lam",["v",1],["@",["@",["v",2],["tc_slot"]],["v",0]]]]]"#,
+        )
+        .unwrap();
+        assert_eq!(coercion_stripped_type(&tree), expected);
+    }
+
+    #[test]
+    fn coercion_stripped_false_collision_and_underapplied_op_are_explicit() {
+        // Distinct algebraic strength (Group vs CommGroup) intentionally collide under coercion_stripped_type
+        // while remaining distinct under stripped_type — proving coercion_stripped_key is a lead only.
+        let g_tree: Value = serde_json::from_str(
+            r#"["pi",1,["sort",["0"]],["pi",3,["@",["c",[null,"Group"],[]],["v",0]],["pi",0,["v",1],["v",2]]]]"#,
+        )
+        .unwrap();
+        let cg_tree: Value = serde_json::from_str(
+            r#"["pi",1,["sort",["0"]],["pi",3,["@",["c",[null,"CommGroup"],[]],["v",0]],["pi",0,["v",1],["v",2]]]]"#,
+        )
+        .unwrap();
+        let sg = compute_structural_sig(&g_tree);
+        let scg = compute_structural_sig(&cg_tree);
+        assert_ne!(sg.stripped_type_key, scg.stripped_type_key);
+        assert_eq!(sg.coercion_stripped_key, scg.coercion_stripped_key);
+
+        // Under-applied binary op (`HMul.hMul` with 1 arg < arity 2) must not drop its argument.
+        let under: Value = serde_json::from_str(
+            r#"["@",["c",[[null,"HMul"],"hMul"],[]],["v",0]]"#,
+        )
+        .unwrap();
+        assert_eq!(coercion_stripped_type(&under), json!(["@", ["op_bin"], ["v", 0]]));
+    }
+
+    #[test]
+    fn coercion_depth_handles_curried_spine_and_mdata() {
+        let tree: Value = serde_json::from_str(
+            r#"["mdata",["@",["@",["c",[[null,"Group"],"toDivInvMonoid"],[]],["v",0]],["@",["c",[null,"instHMul"],[]],["v",1]]]]"#,
+        )
+        .unwrap();
+        // Outer toDivInvMonoid (+1) + inner instHMul (+1) = 2
+        assert_eq!(coercion_depth(&tree), 2);
     }
 }

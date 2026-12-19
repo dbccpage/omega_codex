@@ -30,4 +30,6 @@ roots = [
   "One.«7.3.GenesisAuthAndWdp»",
   "One.«7.4.GenesisPrimitives»",
   "One.«7.5.GenesisSupplyErasure»",
+  "One.«8.0.WitnessedDifference»",
+  "One.«8.1.CodaPrimitiveAxiomatics»",
 ]

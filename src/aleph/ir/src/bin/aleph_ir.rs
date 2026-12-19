@@ -15,7 +15,8 @@ use aleph_ir::outcome::{
     EngineEnvelope, EngineError, MathematicalOutcome, ObstructionWitness,
 };
 use aleph_ir::store::{
-    ingest_jsonl, inspect_declaration, query_declarations, IngestConfig, QueryFilter,
+    analyze_families, backfill_deps_and_sigs, ingest_jsonl, inspect_declaration,
+    query_declarations, query_deps_scoped, IngestConfig, QueryFilter,
 };
 use aleph_ir::{display_class_count, stable_class_count, witness_paths};
 use serde_json::json;
@@ -579,6 +580,162 @@ fn run_inspect(args: &[String]) -> ExitCode {
     ))
 }
 
+fn run_analyze_families(args: &[String]) -> ExitCode {
+    let mut db: Option<String> = None;
+    let mut min_cluster: usize = 2;
+    let mut limit: usize = 50;
+
+    let mut i = 0;
+    while i < args.len() {
+        match args[i].as_str() {
+            "--db" => {
+                match parse_str_flag("--db", args.get(i + 1)) {
+                    Ok(v) => db = Some(v),
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--min-cluster" => {
+                match parse_usize_flag("--min-cluster", args.get(i + 1)) {
+                    Ok(v) => min_cluster = v,
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--limit" => {
+                match parse_usize_flag("--limit", args.get(i + 1)) {
+                    Ok(v) => limit = v,
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            other => return emit_error("usage", format!("unknown flag: {other}")),
+        }
+    }
+    let Some(db_path) = db else {
+        return emit_error(
+            "usage",
+            "usage: aleph-ir analyze-families --db <path.sqlite> [--min-cluster N] [--limit N]",
+        );
+    };
+    emit_result(analyze_families(&PathBuf::from(db_path), min_cluster, limit))
+}
+
+fn run_backfill(args: &[String]) -> ExitCode {
+    let mut db: Option<String> = None;
+
+    let mut i = 0;
+    while i < args.len() {
+        match args[i].as_str() {
+            "--db" => {
+                match parse_str_flag("--db", args.get(i + 1)) {
+                    Ok(v) => db = Some(v),
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            other => return emit_error("usage", format!("unknown flag: {other}")),
+        }
+    }
+    let Some(db_path) = db else {
+        return emit_error(
+            "usage",
+            "usage: aleph-ir backfill --db <path.sqlite>",
+        );
+    };
+    emit_result(backfill_deps_and_sigs(&PathBuf::from(db_path)))
+}
+
+fn run_deps(args: &[String]) -> ExitCode {
+    let mut db: Option<String> = None;
+    let mut name: Option<String> = None;
+    let mut direction = "forward".to_owned();
+    let mut depth: usize = 2;
+    let mut max_nodes: usize = 500;
+    let mut package: Option<String> = None;
+    let mut toolchain: Option<String> = None;
+    let mut decl_id: Option<i64> = None;
+
+    let mut i = 0;
+    while i < args.len() {
+        match args[i].as_str() {
+            "--db" => {
+                match parse_str_flag("--db", args.get(i + 1)) {
+                    Ok(v) => db = Some(v),
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--name" => {
+                match parse_str_flag("--name", args.get(i + 1)) {
+                    Ok(v) => name = Some(v),
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--direction" => {
+                match parse_str_flag("--direction", args.get(i + 1)) {
+                    Ok(v) => direction = v,
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--depth" => {
+                match parse_usize_flag("--depth", args.get(i + 1)) {
+                    Ok(v) => depth = v,
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--max-nodes" => {
+                match parse_usize_flag("--max-nodes", args.get(i + 1)) {
+                    Ok(v) => max_nodes = v,
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--package" => {
+                match parse_str_flag("--package", args.get(i + 1)) {
+                    Ok(v) => package = Some(v),
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--toolchain" => {
+                match parse_str_flag("--toolchain", args.get(i + 1)) {
+                    Ok(v) => toolchain = Some(v),
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--decl-id" => {
+                match parse_i64_flag("--decl-id", args.get(i + 1)) {
+                    Ok(v) => decl_id = Some(v),
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            other => return emit_error("usage", format!("unknown flag: {other}")),
+        }
+    }
+    let (Some(db_path), Some(decl_name)) = (db, name) else {
+        return emit_error(
+            "usage",
+            "usage: aleph-ir deps --db <path.sqlite> --name <decl> [--direction forward|reverse] [--depth N] [--max-nodes N] [--package P] [--toolchain T] [--decl-id ID]",
+        );
+    };
+    emit_result(query_deps_scoped(
+        &PathBuf::from(db_path),
+        &decl_name,
+        &direction,
+        depth,
+        max_nodes,
+        package.as_deref(),
+        toolchain.as_deref(),
+        decl_id,
+    ))
+}
+
 fn run_component_witness() -> ExitCode {
     let paths = witness_paths();
     let payload = json!({
@@ -601,10 +758,13 @@ fn main() -> ExitCode {
         Some("ingest") => run_ingest(&args[1..]),
         Some("query") => run_query(&args[1..]),
         Some("inspect") => run_inspect(&args[1..]),
+        Some("analyze-families") => run_analyze_families(&args[1..]),
+        Some("backfill") => run_backfill(&args[1..]),
+        Some("deps") => run_deps(&args[1..]),
         Some("component-witness") => run_component_witness(),
         _ => emit_error(
             "usage",
-            "usage: aleph-ir <dag-stats|verify-witness|ingest|query|inspect|component-witness> [args...]",
+            "usage: aleph-ir <dag-stats|verify-witness|ingest|query|inspect|analyze-families|backfill|deps|component-witness> [args...]",
         ),
     }
 }
