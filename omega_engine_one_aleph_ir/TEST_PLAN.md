@@ -59,3 +59,35 @@ Note: On Windows, run Python tests with `cwd=omega_engine_one_aleph_ir` in small
 | `code/rust/checks/normal_forms` | `NOT_RUN` | Outside M00 edit scope; `dag/derivations/10_snf_retirement/contracts_json` verified present |
 | `One` Lake build / replay | `NOT_RUN` | Precompiled `One.olean`, `One/{Core,Aleph,AlephIR}.olean` present; `Future`/`DifferentialAudit` not rebuilt |
 
+
+## Iteration 003 Verification Results (2026-12-18, base `b6045bea8b`, Lean `4.33.0`, Python `3.12.10`, Rust `1.99.0`)
+
+| Check | Command | Result | Status |
+|---|---|---|---|
+| Rust `aleph-ir` unit tests (with bundled SQLite + R07/R08 tests) | `CARGO_HOME=$HOME/.cargo cargo test --offline --manifest-path src/aleph/ir/Cargo.toml` | `15 passed, 0 failed` (0 warnings, 0.04s) | `CHECKED` |
+| Rust release build (`aleph-ir.exe` w/ bundled SQLite) | `CARGO_HOME=$HOME/.cargo cargo build --offline --release --manifest-path src/aleph/ir/Cargo.toml` | exit `0` (18.81s) | `CHECKED` |
+| Pilot regression pack (LF `.gitattributes`) | `py -3.12 omega_engine_one_aleph_ir/tests/run_regression.py` | `pass=16 fail=0 skip=5` (exit `0`) | `CHECKED` |
+| Windows `Init` resolution (`lean --print-libdir` fix) | `PYTHONPATH=omega_engine_one_aleph_ir py -3.12 -m unittest tests.test_remediation_slice_b.TestEnvPartialFingerprint -v` | `5 passed, 0 failed` (7.089s) | `CHECKED` |
+| Rust `normal_forms` checker (R10 diagnosis) | `cargo test --offline --manifest-path code/rust/Cargo.toml -p normal_forms` | `7 passed, 1 failed` (`naming_rule.json` stale manifest from `1e7e55c620` + CRLF) | `REFUTED` / known stale manifest |
+| C00 witness replay + tamper rejection | `aleph-ir verify-witness --input c00.jsonl --witness c00_witness.json` | Valid exit `0` (`structural-fiber-collision-only`); bad contract exit `11` | `CHECKED` (independent replay) |
+| C00 differential parity + restart idempotence | `store.rs` vs `ir.py` / `index.py` (58 decls, 2,072 nodes) | `EXACT_MATCH` (interrupted at 20 + resumed == uninterrupted) | `CHECKED` |
+| C01 differential parity + restart idempotence | `store.rs` vs `ir.py` / `index.py` (10 modules, 660 decls, 16,189 nodes) | `EXACT_MATCH` (interrupted at 200 + resumed == uninterrupted) | `CHECKED` |
+| C00/C01 exact retrieval & inspect | `aleph-ir query` + `aleph-ir inspect` | `verified_round_trip: true` | `CHECKED` |
+| `One/` Lean fresh `lake build` & axiom audit | Source grep only (`0` `sorry`/`admit`/`axiom` decls; `One.olean` dated `2026-12-16`) | `NOT_RUN` (no fresh rebuild executed) | `NOT_RUN` |
+| C02 (100-module corpus) & peak RSS | — | `NOT_RUN` | `NOT_RUN` |
+
+## Iteration 004 Verification Results (2026-12-18, base `b6045bea8b`, Lean `4.33.0`, Python `3.12.10`, Rust `1.99.0`)
+
+| Check | Command | Result | Status |
+|---|---|---|---|
+| Rust `aleph-ir` unit tests (R12 + `parse_json_bounded`) | `CARGO_HOME=$HOME/.cargo cargo test --offline --manifest-path src/aleph/ir/Cargo.toml` | `15 passed, 0 failed` (0 warnings) | `CHECKED` |
+| R13/R15 compat & crash recovery | `PYTHONPATH=omega_engine_one_aleph_ir py -3.12 -m unittest tests.test_store_compat_and_recovery -v` | `4 passed, 0 failed` (0 warnings) | `CHECKED` |
+| R14 `normal_forms` checker | `cargo test --offline --manifest-path code/rust/Cargo.toml -p normal_forms` | exit `0` (`contracts_catalog` `8/8`) | `CHECKED` |
+| Fresh `One/` Lean build & axiom audit | `lake build One` (`ANA-666-ONE-AND-ALEPH/lean4`) | `16/16` built, exit `0`, `380` `#print axioms`, `0` `sorryAx`/`ofReduceBool`/`trustCompiler` | `PROVED` (on host `4.33.0`) |
+| `test_evaluate_adversarial` | `PYTHONPATH=omega_engine_one_aleph_ir py -3.12 -m unittest tests.test_evaluate_adversarial -v` | `15 passed, 0 failed` | `CHECKED` |
+| `test_schemas_e2e` | `PYTHONPATH=omega_engine_one_aleph_ir py -3.12 -m unittest tests.test_schemas_e2e -v` | `12 passed, 0 failed, 1 skipped` | `CHECKED` |
+| `test_verify_obstruction_refine` | `PYTHONPATH=omega_engine_one_aleph_ir py -3.12 -m unittest tests.test_verify_obstruction_refine -v` | `36 passed, 0 failed` | `CHECKED` |
+| Pilot regression pack | `py -3.12 omega_engine_one_aleph_ir/tests/run_regression.py` | `pass=16 fail=0 skip=5` (exit `0`) | `CHECKED` |
+| C02 export + ingest + parity + Peak RSS | `ExportIR.lean --pairs` (100 req / 99 emitted, 7,185 decls, 183,519 nodes) | `EXACT_MATCH` counts, `216.83 MB` Peak RSS, `integrity_check=ok` | `CHECKED` |
+| RET00–RET04 & mechanism exp (C02) | `py -3.12 -m aleph_ir.retrieval_eval --db c02_bench.sqlite --mechanism-exp` | exit `0` (provisional metrics; 28 cross-theorem pairs) | `CHECKED` (provisional) |
+| C03 (~687 Aleph modules) | — | Deferred to Iteration 005 | `NOT_RUN` |

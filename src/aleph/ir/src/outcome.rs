@@ -13,12 +13,24 @@ pub const ENGINE_RESULT_SCHEMA: &str = "aleph_ir.engine_result/v1";
 pub const AUTHORITY_EFFECT: &str = "None";
 
 /// Witnessed separation or collision produced by a mathematical check.
+///
+/// Independently replayable: binds stable `expr-node-v2` SHA-256 content keys,
+/// the input corpus digest, the representation version, the observation
+/// contract, and the required demand. Process-local node IDs are kept only as
+/// diagnostic pointers within one run.
 #[derive(Clone, PartialEq, Eq, Debug, Serialize, Deserialize)]
 pub struct ObstructionWitness {
     pub kind: String,
+    pub obstruction_class: String,
+    pub input_digest: String,
+    pub representation_version: String,
+    pub observation_contract: String,
+    pub demand: String,
     pub report_id: usize,
     pub left_node_id: usize,
     pub right_node_id: usize,
+    pub left_node_key: String,
+    pub right_node_key: String,
     pub fiber_size: usize,
     pub detail: String,
 }
@@ -41,10 +53,13 @@ pub struct UnresolvedReason {
 #[derive(Clone, PartialEq, Eq, Debug, Serialize, Deserialize)]
 pub struct PartialReceipt {
     pub budget_kind: String,
-    pub limit: usize,
+    pub limit: u64,
+    pub counted_as: String,
     pub declarations_processed: usize,
     pub total_expr_nodes: usize,
     pub unique_dag_nodes: usize,
+    pub input_bytes_read: usize,
+    pub elapsed_ms: u64,
 }
 
 /// Mathematical computation outcome, separated from infrastructure failures.
@@ -130,9 +145,16 @@ mod tests {
             MathematicalOutcome::<()>::Accepted(()).exit_code(),
             MathematicalOutcome::<()>::Obstructed(ObstructionWitness {
                 kind: "view-fiber-collision".to_owned(),
+                obstruction_class: "structural-fiber-collision".to_owned(),
+                input_digest: "sha256:00".to_owned(),
+                representation_version: "expr-node-v2".to_owned(),
+                observation_contract: "One.AbsorbedExpr/6-ctor".to_owned(),
+                demand: "absorbed-expr-injectivity".to_owned(),
                 report_id: 1,
                 left_node_id: 0,
                 right_node_id: 1,
+                left_node_key: "00".to_owned(),
+                right_node_key: "11".to_owned(),
                 fiber_size: 2,
                 detail: "test".to_owned(),
             })
@@ -150,9 +172,12 @@ mod tests {
             MathematicalOutcome::<()>::BudgetExhausted(PartialReceipt {
                 budget_kind: "max_nodes".to_owned(),
                 limit: 1,
+                counted_as: "attempted".to_owned(),
                 declarations_processed: 0,
                 total_expr_nodes: 2,
                 unique_dag_nodes: 1,
+                input_bytes_read: 0,
+                elapsed_ms: 0,
             })
             .exit_code(),
         ];

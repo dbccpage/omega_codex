@@ -59,3 +59,30 @@ AuthorityEffect: None. Baseline commit: `b6cd3b49c135dfc4da343b6476aa842c502682f
 5. Decide whether to migrate `ExportIR.lean` receipt digest from `fnv-1a-64` to `sha256` (or retain dual algorithm-tagged verification).
 6. Approve prioritizing M02+M03 (Rust inventory/index/retrieval) vs M04 (unified Rust codec) vs M06/M07 (obstruction/future refinement) after M01 sign-off.
 
+
+## D010 — Bundled SQLite (`libsqlite3-sys 0.30.1`) via RAII wrapper in `src/aleph/ir/src/store.rs`
+- **Decision:** Use offline-cached `libsqlite3-sys 0.30.1` (`features = ["bundled"]`) directly behind a minimal RAII wrapper inside `src/aleph/ir/src/store.rs`, changing crate lint from `#![forbid(unsafe_code)]` to `#![deny(unsafe_code)]` with `#[allow(unsafe_code)]` scoped strictly to `store.rs`.
+- **Rationale:** Zero external DLL dependency, zero network access, compiles in ~18.8s release, maintains `SCHEMA_VERSION = 4` compatibility with `aleph_ir/index.py`, and keeps `expr.rs` / `outcome.rs` / `lib.rs` strictly safe and SQLite-independent.
+- **Note:** On this Windows host `CARGO_HOME` pointed to `C:\Users\a343o\source\repos\.cargo` while `libsqlite3-sys-0.30.1.crate` was cached in `$HOME\.cargo`.
+
+## D011 — Cooperative vs hard resource bounds & witness semantics
+- **Decision:** `read_bounded_line` enforces `max_record_bytes` prior to full line allocation. `max_time_ms` and `max_scalar_bytes` are cooperative checks inside `intern_with_budget` (no OS-level hard preemption claimed).
+- **Witness scope:** `verify-witness` checks exact input digest, contract fields, distinct structural shapes, equal `One.AbsorbedExpr` reports, and exact round-trip reconstruction. It records `establishes: "structural-fiber-collision-only"` and `proves_mathematical_inequivalence: false`.
+
+## D012 — Resolution status of R09, R10, and Windows `Init`
+- **Windows `Init`:** Caused by `elan.exe` shim path lacking sibling `lib/lean`. Fixed in `verify.py:compute_env_digest` by falling back to `lean --print-libdir`.
+- **R09:** Compiler identity tests compare reported version/line directly against actual `lean --version` output.
+- **R10 (`naming_rule.json`):** Commit `1e7e55c620` edited the `summary` field from `normal_forms/` to `omega_engine_normal_forms/` without updating `dag/derivations/10_snf_retirement/contracts_json/MANIFEST.json` (`1e7e55c620^` LF bytes hash exactly to `9aaef8edc9ef1642b8cc93a5f2c477ba225601ca61c2ba20c97b86ffe97c9de2`). Left unmodified pending owner decision on updating the manifest.
+- **Zlib check:** On identical raw UTF-8 LF bytes in both C00 (`10,062` → `9,336`, `-726 B`) and C01 (`103,237` → `95,730`, `-7,507 B`), `zlib.compress(raw, 9)` is strictly smaller than `zlib.compress(raw, 6)`. The earlier anomaly was not reproduced on identical raw bytes.
+
+## D013 — Deep JSON nesting pre-check (`parse_json_bounded`)
+- **Finding:** Real C02 Lean declaration `PontryaginResidualDualProgramme.IntegralRefinementC3C6.instDecidableEqScopeBoundary.decEq` has JSON nesting depth `131`, exceeding `serde_json`'s default limit `128`.
+- **Decision:** Keep a linear-time string/escape-aware bracket-depth guard (`parse_json_bounded`, default `max_depth = 2048`, capped by `budget.max_expr_depth`) before invoking `serde_json::Deserializer` with `unbounded_depth`.
+
+## D014 — Version separation & `module_build_id` identity semantics
+- **Decision:** Explicitly record `storage_schema` (`PRAGMA user_version = 4`), `representation_version` (`expr-node-v2`), and `corpus_contract_version` (`export-ir-v1`) in `corpus_snapshot`.
+- **Finding:** Python `index.py` qualifies declaration uniqueness by `COALESCE(module_build_id, 0)`. Rust always populates a `module_build` row, so cross-engine duplicate detection requires matching `(module, package, source_sha256, checked_toolchain)` provenance.
+
+## D015 — Provisional H03 result: lexical BM25 vs typed mechanism signatures
+- **Evidence (C02, 7,185 decls, 10 provisional queries):** `RET01` BM25 led MRR (`0.6750` vs `0.4776`), while `RET04` uniquely solved `Q01` (`witnessed_distinction`) and had `0.00` misleading@10. `generalize.anti_unify` refused all 28 cross-theorem pairs in the projection-obstruction experiment.
+- **Decision:** Keep `RET04` experimental in Python until human adjudication of `retrieval_query_set_v1.jsonl` completes and binder/head-aware generalization is designed. Do **not** declare `RET04` superior or migrate it to Rust yet.

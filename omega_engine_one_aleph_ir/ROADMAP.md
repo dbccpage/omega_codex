@@ -140,3 +140,52 @@ Review challenge to Draft 0.1:
 - **Actual results:** `NOT_RUN`.
 - **Outstanding blockers:** M03, M08, M09.
 
+
+---
+
+## Iteration 003 Update (2026-12-18, base `b6045bea8b`, Lean `4.33.0`, Python `3.12.10`, Rust `1.99.0`)
+
+- **M00 (Baseline) — `AMBER` (improved):**
+  - Pilot regression CRLF fixed via `pilot/evidence/.gitattributes` (`*.tsv text eol=lf`): `run_regression.py` now `pass=16 fail=0 skip=5` (exit `0`).
+  - Windows `Init` resolution bug diagnosed & fixed in `aleph_ir/verify.py:compute_env_digest` (elan shim fallback to `lean --print-libdir`): `TestEnvPartialFingerprint` `5/5 OK`.
+  - `verify.py` now emits `[toolchain-matched]` on `4.33.0` instead of unconditional `[toolchain-upgraded]`.
+  - R09 fixed: 3 compiler identity tests (`test_evaluate_adversarial.py`, `test_verify_obstruction_refine.py`, `test_schemas_e2e.py`) now compare reported identity to actual `lean --version` output.
+  - R10 diagnosed (not modified): `code/rust/checks/normal_forms` `7/8`; `naming_rule.json` hash mismatch stems from commit `1e7e55c620` editing `summary` (`normal_forms/` → `omega_engine_normal_forms/`) without updating `MANIFEST.json` (plus Windows CRLF checkout). Parent commit `1e7e55c620^` LF bytes hash exactly to `9aaef8ed...`.
+  - Remaining M00 blockers: 5 missing external pilot baseline artifacts (`$ALEPH_BASELINE_RUN`), full Python suite not re-run sequentially, `normal_forms` stale manifest hash, fresh `One/` `lake build` + axiom audit (`One.olean` present; 0 `sorry`/`admit`/`axiom` declarations in source grep).
+- **M01 (Domain/Outcome Contracts & Witness Replay) — `AMBER` (hardened & replayed):**
+  - `ObstructionWitness` binds `input_digest`, `representation_version`, `observation_contract`, `demand`, `obstruction_class`, `left_node_key`, `right_node_key`.
+  - Added independent `aleph-ir verify-witness --input <corpus.jsonl> --witness <witness.json>` checking digest, contracts, distinct node structures, equal `One.AbsorbedExpr` reports, and exact round-trip reconstruction (`establishes: "structural-fiber-collision-only"`, `proves_mathematical_inequivalence: false`).
+  - Hardened resource budgets with pre-allocation `read_bounded_line` (`max_record_bytes`), in-traversal cooperative `max_time_ms`, `max_scalar_bytes`, `max_expr_visits`, `max_expr_depth`, and `max_output_bytes`.
+- **M02 (Persistent Rust SQLite Ingestion) — `CHECKED` (C00 + C01 verified):**
+  - Implemented `src/aleph/ir/src/store.rs` using offline-cached `libsqlite3-sys 0.30.1` (`bundled`), `SCHEMA_VERSION = 4` compatible with `aleph_ir/index.py` plus additive `corpus_snapshot` table.
+  - Verified exact differential parity vs Python `ir.py` & `index.py` on **C00** (58 decls, 2,072 expr nodes) and **C01** (10 real Aleph modules, 660 decls, 16,189 expr nodes): `EXACT_MATCH` on `exact_key`, `type_key`, `skeleton_key`, `head_constant`, and `expr_node` counts.
+  - Verified interrupted ingestion (`--max-decls`) followed by restart yields identical logical corpus to uninterrupted ingestion on both C00 (interrupt at 20) and C01 (interrupt at 200).
+- **M03.0 (Exact Mathematical Retrieval) — `CHECKED` (C00 + C01):**
+  - Added `aleph-ir query` (`--name`, `--module`, `--contains`, `--exact-key`, `--type-key`, `--kind`, `--limit`) and `aleph-ir inspect` (round-trip DAG reconstruction check).
+  - Updated `tests/fixtures/retrieval_query_set_v1.jsonl` with real C01 declaration identities (9/10 concepts populated; Q08 Lawvere diagonal pending C02; `adjudication_status: provisional-pending-human-review`).
+- **Next slice:** Export and benchmark **C02** (100 compatible Aleph modules), optimize prepared-statement reuse in `store.rs`, measure peak Rust RSS across C00/C01/C02, and complete human adjudication of `retrieval_query_set_v1.jsonl` before advancing H03 retrieval experiments.
+
+---
+
+## Iteration 004 Update (2026-12-18, base `b6045bea8b`, Lean `4.33.0`, Python `3.12.10`, Rust `1.99.0`)
+
+- **R12 (SQLite safety boundary & optimization) — `CHECKED`:**
+  - `rusqlite` unavailable in offline Cargo cache; retained minimal `libsqlite3-sys 0.30.1` (`bundled`) wrapper scoped strictly to `src/aleph/ir/src/store.rs`.
+  - Added `i32::try_from(val.len())` guard on `bind_text`, RAII `TxGuard` rollback on drop, `Stmt::reset` + prepared-statement reuse for hot `expr_node`/`declaration` statements, and documented safety invariants.
+  - Separated storage schema (`PRAGMA user_version = 4`), expression representation (`expr-node-v2`), and corpus contract (`export-ir-v1`) in `corpus_snapshot`.
+  - Prepared-statement reuse speedup vs Iteration 003: C00 `149.09 → 114.01 ms` (`1.31×`), C01 `1,169.14 → 679.50 ms` (`1.72×`, `3.09×` vs Python).
+- **R13 (Cross-language DB compatibility) — `CHECKED`:** `tests.test_store_compat_and_recovery` `4/4 OK` (0 warnings): Python→Rust read/append, Rust→Python read/append/invalidate (`stale=0` respected), distinct `module_build_id` provenance preserved, incompatible `user_version=2` refused.
+- **R14 (`normal_forms` manifest) — `CHECKED`:** Restored authenticated `naming_rule.json` from `1e7e55c620^` (exact SHA-256 `9aaef8ed...`), added `contracts_json/.gitattributes` (`*.json text eol=lf`), normalized 120 CRLF JSONs to LF without modifying `MANIFEST.json`. `cargo test --offline -p normal_forms` exit `0` (`contracts_catalog` `8/8`).
+- **R15 (Real-process crash recovery) — `CHECKED`:** `proc.kill()` mid-stream at early (`35`) and mid (`180`) transaction boundaries across 400 declarations; restart yields exact logical corpus, `PRAGMA integrity_check=ok`, and empty `foreign_key_check`.
+- **Fresh `One/` Lean build & axiom audit — `CHECKED` (`PROVED` in `One/`):** `lake build One` exit `0` (`16/16` jobs), `380` `#print axioms` lines audited, `0` `sorryAx` / `ofReduceBool` / `ofReduceNat` / `trustCompiler` (`113` use `Classical.choice` + `propext`/`Quot.sound`).
+- **C02 Scaling (100 req / 99 emitted, 7,185 decls, 26.8 MB) — `CHECKED`:**
+  - Found & fixed real-world JSON nesting depth `131` (exceeding `serde_json` default `128`) on `PontryaginResidualDualProgramme.IntegralRefinementC3C6.instDecidableEqScopeBoundary.decEq` via linear-time `parse_json_bounded` (`max_depth=2048`, capped by `budget.max_expr_depth`).
+  - `183,519` unique DAG nodes / `1,181,840` expr visits (`6.44×` sharing), `PeakWorkingSetSize = 216.83 MB`, `20.95 s` Rust vs `37.28 s` Python (`1.78×`), `10.58 ms` query median, `EXACT_MATCH` counts, `integrity_check=ok`. C03 (~687 modules) deferred to Iteration 005 (`NOT_RUN`).
+- **H03 Comparative Retrieval (`RET00–RET04`, PROVISIONAL on C02):**
+  - `RET01` lexical BM25 (`mrr=0.6750`, `hits@10=0.80`, `p@10=0.18`) outperformed `RET04` (`mrr=0.4776`, `hits@10=0.80`, `p@10=0.15`) overall, while `RET04` uniquely solved `Q01` (`witnessed_distinction`, `0.3333` vs `0.0` for all others) and achieved `0.00` misleading@10 (vs `0.10` for `RET00`/`RET01`).
+- **Hypothesis Ledger:**
+  - `H01` (Rust performance): Supported on C00/C01/C02 (`2.23×` / `3.09×` / `1.78×` end-to-end ingest).
+  - `H02` (Structural sharing): Supported on C00/C01/C02 (`3.65×` / `4.11×` / `6.44×` visits/unique).
+  - `H03` (Reduced presentations improve retrieval): **MIXED / PROVISIONAL** (BM25 leads MRR; mechanism features win on Q01 and misleading-hit avoidance; pending human adjudication).
+  - `H04` (Obstruction-driven refinement improves abstraction): **UNTESTED** (first-order `generalize.anti_unify` refused all 28 cross-theorem pairs; binder/head abstraction needed).
+  - `H05` (Verified reuse reduces LLM cost): **UNTESTED**.

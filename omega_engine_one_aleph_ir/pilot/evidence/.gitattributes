@@ -1,0 +1,2 @@
+# Preserve exact LF line endings for pinned pilot evidence TSV artifacts.
+*.tsv text eol=lf
