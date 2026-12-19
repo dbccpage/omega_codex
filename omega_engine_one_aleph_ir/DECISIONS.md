@@ -1,0 +1,88 @@
+# Aleph IR Architectural Decisions
+
+AuthorityEffect: None. Baseline commit: `b6cd3b49c135dfc4da343b6476aa842c502682f7`.
+
+## D001 — Python/Rust boundary: versioned subprocess CLI first, PyO3 deferred
+- **Decision:** Use the `aleph-ir` binary with JSONL/JSON stdin/file input and `aleph_ir.engine_result/v1` JSON stdout + typed exit codes (`0/10/11/12/13/2`).
+- **Evidence:** On the 58-declaration `Aleph.«0.0.0.0.3.Obstruction»` export, median full subprocess round-trip is **30.940 ms** vs **20.229 ms** internal Rust (~10.7 ms spawn + JSON IPC overhead) and **455.871 ms** combined Python (`14.7x` end-to-end speedup). Zero C-ABI coupling across Python `3.14.2` vs documented `3.12`. Crash/OOM isolation comes free.
+- **Revisit trigger:** M09 profiling showing subprocess spawn/framing overhead exceeds 10% of wall time on batched C03/C04 workloads.
+
+## D002 — Extend `src/aleph/ir`; keep `code/rust/checks/normal_forms` separate
+- **Decision:** Grow `src/aleph/ir` (`aleph-ir`) as the single Aleph IR computational engine. Do not create a parallel crate.
+- **Context:** `code/rust/checks/normal_forms` is a separate Rust port of the `simplex-normal-forms` (`smplx.nf.contract.v0`) contract checker reading `dag/derivations/10_snf_retirement/contracts_json/` (present on disk). It validates YAML/JSON normal-form contracts, cochain/BQNF rules, and `NFKernelSpec` — not Lean `ExportIR` expression DAGs.
+- **Follow-up:** Keep a thin contract bridge (as proposed in `ALEPH_IR_004_IMPLEMENTATION_ROADMAP.md` Slice 5) rather than merging the two crates prematurely.
+
+## D003 — Separate `MathematicalOutcome<T>` from `EngineError`
+- **Decision:** Adopt `Result<MathematicalOutcome<T>, EngineError>` with five mathematical outcomes: `Accepted`, `Obstructed`, `Refused`, `Unresolved`, `BudgetExhausted` (CLI exits `0, 10, 11, 12, 13`; `EngineError` exits `2`).
+- **Rationale:** Discovering an `One.AbsorbedExpr` fiber collision or hitting `max_nodes` is a valid computational result, never an infrastructure failure.
+
+## D004 — Consolidate three Python DAG interners/codecs into one Rust DAG (pending wire-format choice)
+- **Observation:** `omega_engine_one_aleph_ir/aleph_ir/` currently carries three separate DAG codecs:
+  1. `ir.py:Interner` (`expr-node-v2` SHA-256 content keys, used by `index.py` schema v4).
+  2. `production.py:_dag_archive` + `_string_table` (`ball-nf/v1`, dictionary + string table + literal fallback).
+  3. `one.py:Archive` + `one_codec.py` (`["one.dag", 1]` postorder rule lines + `view_node` fibers).
+- **Measured evidence on 58-decl `Obstruction` (236,503 raw JSONL bytes):**
+  - `ball-nf/v1`: 122,148 B raw, **14,029 B zlib** (vs 14,379 B raw zlib — 2.4% reduction).
+  - `one.dag/v1`: 145,435 B raw, **29,921 B zlib** (vs 12,978 B raw zlib — **2.31x worse** than raw JSONL under zlib!).
+- **Decision:** `src/aleph/ir/src/expr.rs` adopts `ir.py`'s `expr-node-v2` content key and `one.py`'s partial `AbsorbedExpr` view for read-only analysis & parity. The canonical compressed wire format (binary DAG / columnar / zstd / dictionary JSON) is **OPEN** for M04/M05 experiments before replacing `production.py` or `one_codec.py`.
+
+## D005 — Assessment of `IR1Packet`, `IR2Packet`, `IR3Automaton`, `IR4Closure` (`One/AlephIR.lean`)
+- **Finding:** These four structures formalize **distinct mathematical mechanisms** with strict separations proved in `One/Core.lean`, `One/AlephIR.lean`, and `One/Future.lean`:
+  - `IR1Packet` (report + demand, `Factors`, `O`, `Joint` repair): stateless demand-side quotient/fiber obstruction.
+  - `IR2Packet` (additive/differential `Observer` + demand, `forgetToIR1`): strictly stronger than `IR1Packet` (`ir1_strictly_weaker_than_ir2` — cycle lifting witness `d0` vs `d0twice`).
+  - `IR3Automaton` (total `step` + `obs`, `Future`; refined by `symbolGame.partialAutomaton` for refusal, and by `One.Future.FutureTable` for refusal + exact `Rat` cost + label): behavioral/operational continuation equivalence.
+  - `IR4Closure` (deductive `Rules` + `stock` + `keep` + `forbid`, `trim_preserves_safety`): syntactic/deductive dependency slicing.
+- **Recommendation:** Do **not** collapse these into one flat production struct or force all four into one algorithm. Treat them as four composable typed views over a shared `Declaration` / `ExpressionDAG` substrate: `IR1` = fiber/collision view, `IR2` = algebraic/differential residual record, `IR3`/`FutureTable` = transition/continuation checker, `IR4` = dependency closure slice.
+
+## D006 — Lean toolchain drift (`4.33.0` vs `4.34.1` vs `4.35.0`)
+- **Observation:**
+  - Root `lean-toolchain`, `fm/lean/lean-toolchain`, `ANA-666-ONE-AND-ALEPH/lean4/lean-toolchain`, and `production.py:TOOLCHAIN` pin **`4.33.0`**.
+  - `fm/lean/Math/lean-toolchain` pins **`4.34.1`**.
+  - `verify.py` (`DEFAULT_LEAN` POSIX path, `TOOLCHAIN_LABEL = "toolchain-upgraded"`), `ExportIR.lean` header comment, `evaluate.py:DEFAULT_TOOLCHAIN`, `reproduction_manifest.json`, and 3 tests (`test_evaluate_adversarial.py:281`, `test_verify_obstruction_refine.py:86`, `test_schemas_e2e.py:323`) hardcode **`4.35.0`**.
+- **Defect:** `verify.py` appends `[toolchain-upgraded]` even when running Lean `4.33.0`!
+- **Recommendation (awaiting approval):** Read expected toolchain dynamically from `lean-toolchain` / caller flag instead of hardcoding `4.35.0`, and derive `TOOLCHAIN_LABEL` from actual vs pinned version comparison.
+
+## D007 — Windows CRLF checkout breaks `reproduction_manifest.json` raw-byte checks
+- **Observation:** `core.autocrlf=true` checks out `pilot/evidence/{results,adjudicated,laws}.tsv` with CRLF (+30, +30, +43 bytes). LF-normalized SHA-256 matches `reproduction_manifest.json` identically on all three files.
+- **Recommendation (awaiting approval):** Add `omega_engine_one_aleph_ir/pilot/evidence/** -text` to `.gitattributes` (or re-verify after `git checkout`) rather than weakening raw-byte verification.
+
+## D008 — Receipt digest mismatch & stale paths & duplicate Lean owner
+- **Receipt mismatch:** `ExportIR.lean` emits `artifact_digest` using `fnv-1a-64` (`artifact_digest_alg: "fnv-1a-64"`), whereas `aleph_ir/export_receipt.py` computes `sha256` with no algorithm field. Must standardize (prefer `sha256` on Rust ingest or explicit tagged digest) before M02.
+- **Stale paths:** `ComponentBoundary.lean` is at `atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4/ComponentBoundary.lean` (not `ANA-667-ALEPH-IR` as cited in `component_boundary.py:8`, `README.md:161`, and previously `src/aleph/ir/src/lib.rs:8`). Repo-root `normal_forms/` no longer exists; YAML contracts now appear under `ANA-001-SN/normal_forms/` and `ANA-004-WDP/normal_forms/` while Rust reads `dag/derivations/10_snf_retirement/contracts_json/`.
+- **Duplicate Lean owner:** `One/DifferentialAudit/FutureKernel.lean` (2,190 lines) remains present even though `One/Future.lean` (2,774 lines) states the staging file is deleted once landed. Do not delete without Jeremy's explicit instruction.
+
+## D009 — Open decisions requiring Jeremy & ChatGPT approval
+1. Standardize toolchain policy (`4.33.0` vs `4.35.0`) and patch the 3 hardcoded `4.35.0` tests + `verify.py:TOOLCHAIN_LABEL`.
+2. Approve `.gitattributes` `-text` rule for `omega_engine_one_aleph_ir/pilot/evidence/**` (and commit policy for `src/aleph/ir/Cargo.lock` with `serde`/`serde_json`/`sha2`).
+3. Approve `aleph_ir.engine_result/v1` envelope and `MathematicalOutcome<T>` exit codes as M01 contract.
+4. Choose canonical M04 compressed wire format (replacing `ball-nf/v1` and `one.dag/v1`).
+5. Decide whether to migrate `ExportIR.lean` receipt digest from `fnv-1a-64` to `sha256` (or retain dual algorithm-tagged verification).
+6. Approve prioritizing M02+M03 (Rust inventory/index/retrieval) vs M04 (unified Rust codec) vs M06/M07 (obstruction/future refinement) after M01 sign-off.
+
+
+## D010 — Bundled SQLite (`libsqlite3-sys 0.30.1`) via RAII wrapper in `src/aleph/ir/src/store.rs`
+- **Decision:** Use offline-cached `libsqlite3-sys 0.30.1` (`features = ["bundled"]`) directly behind a minimal RAII wrapper inside `src/aleph/ir/src/store.rs`, changing crate lint from `#![forbid(unsafe_code)]` to `#![deny(unsafe_code)]` with `#[allow(unsafe_code)]` scoped strictly to `store.rs`.
+- **Rationale:** Zero external DLL dependency, zero network access, compiles in ~18.8s release, maintains `SCHEMA_VERSION = 4` compatibility with `aleph_ir/index.py`, and keeps `expr.rs` / `outcome.rs` / `lib.rs` strictly safe and SQLite-independent.
+- **Note:** On this Windows host `CARGO_HOME` pointed to `C:\Users\a343o\source\repos\.cargo` while `libsqlite3-sys-0.30.1.crate` was cached in `$HOME\.cargo`.
+
+## D011 — Cooperative vs hard resource bounds & witness semantics
+- **Decision:** `read_bounded_line` enforces `max_record_bytes` prior to full line allocation. `max_time_ms` and `max_scalar_bytes` are cooperative checks inside `intern_with_budget` (no OS-level hard preemption claimed).
+- **Witness scope:** `verify-witness` checks exact input digest, contract fields, distinct structural shapes, equal `One.AbsorbedExpr` reports, and exact round-trip reconstruction. It records `establishes: "structural-fiber-collision-only"` and `proves_mathematical_inequivalence: false`.
+
+## D012 — Resolution status of R09, R10, and Windows `Init`
+- **Windows `Init`:** Caused by `elan.exe` shim path lacking sibling `lib/lean`. Fixed in `verify.py:compute_env_digest` by falling back to `lean --print-libdir`.
+- **R09:** Compiler identity tests compare reported version/line directly against actual `lean --version` output.
+- **R10 (`naming_rule.json`):** Commit `1e7e55c620` edited the `summary` field from `normal_forms/` to `omega_engine_normal_forms/` without updating `dag/derivations/10_snf_retirement/contracts_json/MANIFEST.json` (`1e7e55c620^` LF bytes hash exactly to `9aaef8edc9ef1642b8cc93a5f2c477ba225601ca61c2ba20c97b86ffe97c9de2`). Left unmodified pending owner decision on updating the manifest.
+- **Zlib check:** On identical raw UTF-8 LF bytes in both C00 (`10,062` → `9,336`, `-726 B`) and C01 (`103,237` → `95,730`, `-7,507 B`), `zlib.compress(raw, 9)` is strictly smaller than `zlib.compress(raw, 6)`. The earlier anomaly was not reproduced on identical raw bytes.
+
+## D013 — Deep JSON nesting pre-check (`parse_json_bounded`)
+- **Finding:** Real C02 Lean declaration `PontryaginResidualDualProgramme.IntegralRefinementC3C6.instDecidableEqScopeBoundary.decEq` has JSON nesting depth `131`, exceeding `serde_json`'s default limit `128`.
+- **Decision:** Keep a linear-time string/escape-aware bracket-depth guard (`parse_json_bounded`, default `max_depth = 2048`, capped by `budget.max_expr_depth`) before invoking `serde_json::Deserializer` with `unbounded_depth`.
+
+## D014 — Version separation & `module_build_id` identity semantics
+- **Decision:** Explicitly record `storage_schema` (`PRAGMA user_version = 4`), `representation_version` (`expr-node-v2`), and `corpus_contract_version` (`export-ir-v1`) in `corpus_snapshot`.
+- **Finding:** Python `index.py` qualifies declaration uniqueness by `COALESCE(module_build_id, 0)`. Rust always populates a `module_build` row, so cross-engine duplicate detection requires matching `(module, package, source_sha256, checked_toolchain)` provenance.
+
+## D015 — Provisional H03 result: lexical BM25 vs typed mechanism signatures
+- **Evidence (C02, 7,185 decls, 10 provisional queries):** `RET01` BM25 led MRR (`0.6750` vs `0.4776`), while `RET04` uniquely solved `Q01` (`witnessed_distinction`) and had `0.00` misleading@10. `generalize.anti_unify` refused all 28 cross-theorem pairs in the projection-obstruction experiment.
+- **Decision:** Keep `RET04` experimental in Python until human adjudication of `retrieval_query_set_v1.jsonl` completes and binder/head-aware generalization is designed. Do **not** declare `RET04` superior or migrate it to Rust yet.

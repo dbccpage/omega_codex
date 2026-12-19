@@ -1,0 +1,93 @@
+# Aleph IR Persistent Test Plan
+
+AuthorityEffect: None. Baseline commit: `b6cd3b49c135dfc4da343b6476aa842c502682f7`.
+Status labels: `PROVED` / `CHECKED` / `ASSUMED` / `CONJECTURE` / `NOT_RUN` / `REFUTED`.
+
+Note: On Windows, run Python tests with `cwd=omega_engine_one_aleph_ir` in small sequential batches (1–3 files; no whole-suite sweeps).
+
+## Test Matrix (T01–T15)
+
+| ID | Family | Existing Owners / Tests | Rust Tests | Lean Specification | Adversarial / Degenerate Cases | Current Status |
+|---|---|---|---|---|---|---|
+| T01 | Inventory completeness | `tests/test_inventory_ir_index.py`, `tests/test_ir003_inventory.py`, `tests/test_component_boundary.py` | `src/aleph/ir/src/lib.rs` (3 tests) | `ComponentBoundary.lean` | Empty path, quoted dotted `A.«B.C»`, duplicate `canon_module`, missing/deleted files, interrupted walk | `CHECKED` (Python 70/70 batch 2 + 15/15 batch 1; Rust 3/3) |
+| T02 | Extraction & receipt validation | `lean/ExportIR.lean`, `aleph_ir/export_receipt.py`, `tests/test_corpus.py`, `tests/test_production_defects.py`, `tests/run_regression.py` | `expr::tests::empty_corpus_and_duplicate_identity_refuse` | `ExportIR.lean` | Truncated stream, wrong toolchain, missing receipt, duplicate `(module, name)`, FNV-1a-64 vs SHA-256 mismatch | `CHECKED` (partial: 58-decl `Obstruction` exported OK under `4.33.0`; `run_regression.py` 3 CRLF FAIL + 5 SKIP) |
+| T03 | Serialization & reconstruction | `aleph_ir/ir.py`, `production.py`, `one.py`, `one_codec.py`, `tests/test_ball_production.py`, `tests/test_remediation_slice_a.py` | `expr::tests::shared_subterms_hash_cons_and_reconstruct_arbitrarily_large_nat` | `One/AlephIR.lean` (`AbsorbedExpr`) | Corrupted archive, cycle/forward edge, `nat > u64::MAX`, escaped Unicode strings, `bool` vs `int`, bad arity | `CHECKED` (58-decl `Obstruction` 0 failures across `ir.Interner`, `ball`, `one_codec`, Rust `expr.rs`) |
+| T04 | Python/Rust differential parity | `tests/test_rust_engine_parity.py`, `tests/fixtures/dag_parity_sample.jsonl` | `src/aleph/ir` (`aleph-ir` CLI) | `ComponentBoundary.lean`, `One/AlephIR.lean` | Unicode quoted names, nested binders, `let`, `proj`, `sort max`, `One.AbsorbedExpr` level/bi collisions, `EngineError` vs `Refused` | `CHECKED` (4/4 fixture + 3,434/3,434 SHA-256 `expr-node-v2` keys on 58-decl `Obstruction`) |
+| T05 | Normal-form idempotence | `tests/test_llr_combined.py`, `tests/test_llr_integration.py`, `tests/test_aleph_ir_005.py` | `NOT_RUN` | `One/Future.lean` (`mergeable_idempotent`) | Singleton/empty carriers, repeated normalization, NF02–NF06 | `CHECKED` (LLR/Python finite only); Rust NF02–NF06 `NOT_RUN` |
+| T06 | Demand preservation | `tests/test_transport_ir.py`, `tests/test_distinction_contract.py`, `tests/test_ir003_contract.py` | `NOT_RUN` | `One/Core.lean` (`Factors`, `FiberConstant`, `realized_fiber_decode_iff`) | Empty source (`empty_source_no_O_and_no_factors`), vacuous `False`/`Empty` binders, specialized `P 0 ↔ Q 0`, conditional edges | `CHECKED` (Python finite/Lean fixtures; `test_ir003_contract` included in batch) |
+| T07 | Obstruction counterexamples | `tests/test_verify_obstruction_refine.py`, `tests/test_finite_lift_obstruction.py`, `tests/test_step1_defects.py` | `expr::tests::absorbed_expr_forgets_universe_levels_and_reports_obstruction` | `One/Core.lean` (`O_blocks_factors`), `FiniteLiftObstruction.lean` | Equal hash/report with unequal observation, 3-way lawful-response failure, non-coboundary triangle `(1,1,1)` | `CHECKED` (`test_verify_obstruction_refine` 50/51, 1 hardcoded `4.35.0` FAIL; `One.AbsorbedExpr` witness verified) |
+| T08 | Lift adequacy | `tests/test_lift_forget.py`, `tests/test_finite_lift_obstruction.py` | `NOT_RUN` | `One/Core.lean` (`joint_adequate`, `joint_least`), `One/Aleph.lean` (`Aleph.Capacity`) | Outside-carrier demand, uncompelled lift, empty expr to Unit | `CHECKED` (Python finite only); Rust `NOT_RUN` |
+| T09 | Forget & residual accounting | `tests/test_lift_forget.py`, `tests/test_transport_ir.py`, `aleph_ir/compression.py` | `expr.rs` (`residual_only_nodes`) | `One/Dual.Words`, `One/AlephIR.lean` (`IR2Packet.forgetToIR1`) | Residual-only `let`/`proj`/`nat`/`str`/symbolic `sort`, IR1 vs IR2 cycle separation, denominator includes dictionary/residuals | `CHECKED` (514 residual-only nodes matched Python/Rust on 58-decl `Obstruction`); full cost model `NOT_RUN` |
+| T10 | Future equivalence & separating continuations | `distinctions/cp2/test_cp2.py`, `distinctions/cp3/test_marked.py`, `tests/test_verify_obstruction_refine.py` | `NOT_RUN` | `One/Future.lean` (`countdown_sharp`, `refusal_only_separation`, `cost_only_separation`), `One/AlephIR.lean` (`IR3Automaton`) | Presently identical states with different futures, refusal-only, exact rational cost-only (`1/3` vs `2/3`), disabled costs inert, empty alphabet `Fin 0` | `NOT_RUN` (for Rust & fresh Lean replay in this session); cp2/cp3 historical scripts not re-run |
+| T11 | Lean replay & axiom audits | `tests/test_evaluate_adversarial.py`, `tests/test_verify_obstruction_refine.py`, `tests/test_remediation_slice_b.py`, `tests/test_schemas_e2e.py` | `NOT_RUN` | `One/Core.lean`, `One/Future.lean`, `One/DifferentialAudit/RegressionControls.lean` | `sorryAx` demotion, `native_decide` ban, `4.33.0` vs `4.34.1` vs `4.35.0` mismatch, `Init` unresolved on Windows | `REFUTED` / failing baseline checks (3 hardcoded `4.35.0` assertions + 1 Windows `Init` manifest check; no fresh `lake build` run) |
+| T12 | Retrieval accuracy | `aleph_ir/evaluate.py`, `tests/test_detect.py`, `tests/run_regression.py` | `NOT_RUN` | — | Hot bucket cutoff, `same_name_different_meaning`, `altered_literal`, `wrapper_obscured`, ambiguous query names | `CHECKED` (`test_detect` 34/34; pilot eval blocked on missing `decl.jsonl`) |
+| T13 | Performance & resource consumption | `BENCHMARKS.jsonl` | `aleph-ir dag-stats --max-nodes` (`expr::tests::budget_exhaustion_is_outcome_not_engine_error`) | — | Memory/node budget exhaustion (`BudgetExhausted` exit 13), raw vs zlib bytes (`one_codec` 2.31x zlib regression found) | `CHECKED` (C00 58-decl measured: Rust 20.2 ms internal / 30.9 ms subprocess vs Python 455.9 ms combined) |
+| T14 | Interrupted execution & recovery | `tests/test_production_defects.py`, `tests/test_ir003_inventory.py`, `tests/test_ball_production.py` | `NOT_RUN` | — | Torn checkpoint, stale verification receipt, dependency-digest invalidation, sibling batch isolation | `CHECKED` (Python unit tests only; Rust recovery `NOT_RUN`) |
+| T15 | LLM token & cost measurements | `research/aleph_ir_006/` (historical docs/receipts only) | `NOT_RUN` | — | Provider credential hygiene, zero secret logging | `NOT_RUN` |
+
+## Specification -> Rust -> Executable Test Mapping
+
+| Mathematical Spec (Lean) | Rust Implementation (`src/aleph/ir`) | Reference Python | Executable Tests |
+|---|---|---|---|
+| `ComponentBoundary.lean` (`flatten`, `parent`, `stableBit_iff_eq`) | `src/lib.rs` (`Component`, `ModulePath`, `display`, `parent`, `stable`, `stable_class_count`, `witness_paths`) | `aleph_ir/component_boundary.py` | `cargo test` (3), `test_component_boundary.py`, `test_rust_engine_parity.py` |
+| `One/AlephIR.lean` (`AbsorbedExpr`, `IR1Packet` fiber collisions) | `src/expr.rs` (`observe_view`, `ExprInterner::first_obstruction`) | `aleph_ir/one.py` (`observe`, `Archive.address`) | `expr::tests::absorbed_expr_*`, `test_one.py`, `test_rust_engine_parity.py` |
+| `expr-node-v2` DAG contract (`ir.py` / `index.py`) | `src/expr.rs` (`node_content_key`, `ExprInterner::intern`, `reconstruct`) | `aleph_ir/ir.py` (`Interner`) | `expr::tests::shared_subterms_*`, `test_rust_engine_parity.py`, 58-decl differential run |
+| Outcome separation (M01) | `src/outcome.rs` (`MathematicalOutcome<T>`, `EngineError`, `EngineEnvelope<T>`) | `aleph_ir/engine_client.py` (`EngineResponse`, `EngineClientError`) | `outcome::tests::*`, `expr::tests::budget_*`, `expr::tests::malformed_*`, `test_rust_engine_parity.py` |
+| `One/Core.lean` (`O`, `Factors`, `Joint`, `RealizedFiber`) | `NOT_RUN` (planned M06) | `aleph_ir/obstruction.py`, `aleph_ir/lift_forget.py`, `aleph_ir/transport_ir.py` | `test_verify_obstruction_refine.py`, `test_lift_forget.py`, `test_transport_ir.py` |
+| `One/Future.lean` (`FutureTable`, `Mergeable`, `extractSep`, `countdown_sharp`) | `NOT_RUN` (planned M07) | `distinctions/cp2/{quotient,checker}.py` | `One/DifferentialAudit/RegressionControls.lean` (`NOT_RUN` fresh replay here) |
+| `One/AlephIR.lean` (`IR2Packet`, `IR4Closure`) | `NOT_RUN` (planned M02/M07) | `aleph_ir/one.py` (`dependencies`), `aleph_ir/inventory.py` | `test_one.py`, `test_ir003_inventory.py` |
+
+## Baseline Test Suite Results (2026-12-18, `b6cd3b49c1`, Lean `4.33.0`, Python `3.14.2`, Rust `1.99.0`)
+
+| Command / Batch | Result | Notes |
+|---|---|---|
+| `cargo test --offline --manifest-path src/aleph/ir/Cargo.toml` (baseline) | 3 passed, 0 failed | Before bounded slice |
+| `cargo test --offline --manifest-path src/aleph/ir/Cargo.toml` (post-slice) | 10 passed, 0 failed | Debug + release built offline |
+| `python omega_engine_one_aleph_ir/tests/run_regression.py` | 13 PASS, 3 FAIL, 5 SKIP | CRLF checkout on `pilot/evidence/*.tsv`; LF hashes match manifest 100%; `~/workspace/aleph_ir/work/baseline/run` absent |
+| Batch 1: `test_component_boundary`, `test_one`, `test_corpus` | 15 OK (0.065s) | |
+| Batch 2: `test_inventory_ir_index`, `test_ir003_index`, `test_ir003_inventory` | 70 OK (2.681s) | 1 `ResourceWarning` unclosed sqlite3 in `inventory.py:649` |
+| `test_detect` | 34 OK (0.023s) | |
+| `test_generalize_nested_binders` | 25 OK (0.012s) | |
+| Batch 3b: `test_verify_obstruction_refine`, `test_lift_forget`, `test_distinction_contract` | 50 passed, 1 FAILED (81.044s) | `test_equal_defs_exact_structural` expects `"4.35.0"`, got `4.33.0 ... [toolchain-upgraded]` |
+| Batch 5: `test_production_defects`, `test_ball_production`, `test_aleph_ir_005` | 62 OK (1.891s) | |
+| Batch 6: `test_remediation_slice_a`, `test_remediation_slice_b`, `test_slice_c_audit` | 46 passed, 1 FAILED (42.281s) | `test_manifest_labelling_and_recorded_environment`: `unresolved_modules=['Init']` on Windows |
+| Batch 7: `test_transport_ir`, `test_step1_defects`, `test_finite_lift_obstruction` | 104 OK (0.498s) | |
+| Batch 8: `test_llr_combined`, `test_llr_integration`, `test_aleph_ir_006_custody` | 14 OK (0.106s) | |
+| `test_evaluate_adversarial` | 14 passed, 1 FAILED (8.130s) | `test_toolchain_mismatch_fixture` expects `"4.35.0"`, got `"4.33.0"` |
+| Batch 9: `test_ir003_contract`, `test_schemas_e2e` | 32 passed, 1 FAILED, 1 skipped (16.546s) | `test_end_to_end` expects `"4.35.0"`, got `"4.33.0"` |
+| `test_rust_engine_parity` (new) | 4 OK (0.077s) | Cross-language parity + outcomes + errors |
+| `code/rust/checks/normal_forms` | `NOT_RUN` | Outside M00 edit scope; `dag/derivations/10_snf_retirement/contracts_json` verified present |
+| `One` Lake build / replay | `NOT_RUN` | Precompiled `One.olean`, `One/{Core,Aleph,AlephIR}.olean` present; `Future`/`DifferentialAudit` not rebuilt |
+
+
+## Iteration 003 Verification Results (2026-12-18, base `b6045bea8b`, Lean `4.33.0`, Python `3.12.10`, Rust `1.99.0`)
+
+| Check | Command | Result | Status |
+|---|---|---|---|
+| Rust `aleph-ir` unit tests (with bundled SQLite + R07/R08 tests) | `CARGO_HOME=$HOME/.cargo cargo test --offline --manifest-path src/aleph/ir/Cargo.toml` | `15 passed, 0 failed` (0 warnings, 0.04s) | `CHECKED` |
+| Rust release build (`aleph-ir.exe` w/ bundled SQLite) | `CARGO_HOME=$HOME/.cargo cargo build --offline --release --manifest-path src/aleph/ir/Cargo.toml` | exit `0` (18.81s) | `CHECKED` |
+| Pilot regression pack (LF `.gitattributes`) | `py -3.12 omega_engine_one_aleph_ir/tests/run_regression.py` | `pass=16 fail=0 skip=5` (exit `0`) | `CHECKED` |
+| Windows `Init` resolution (`lean --print-libdir` fix) | `PYTHONPATH=omega_engine_one_aleph_ir py -3.12 -m unittest tests.test_remediation_slice_b.TestEnvPartialFingerprint -v` | `5 passed, 0 failed` (7.089s) | `CHECKED` |
+| Rust `normal_forms` checker (R10 diagnosis) | `cargo test --offline --manifest-path code/rust/Cargo.toml -p normal_forms` | `7 passed, 1 failed` (`naming_rule.json` stale manifest from `1e7e55c620` + CRLF) | `REFUTED` / known stale manifest |
+| C00 witness replay + tamper rejection | `aleph-ir verify-witness --input c00.jsonl --witness c00_witness.json` | Valid exit `0` (`structural-fiber-collision-only`); bad contract exit `11` | `CHECKED` (independent replay) |
+| C00 differential parity + restart idempotence | `store.rs` vs `ir.py` / `index.py` (58 decls, 2,072 nodes) | `EXACT_MATCH` (interrupted at 20 + resumed == uninterrupted) | `CHECKED` |
+| C01 differential parity + restart idempotence | `store.rs` vs `ir.py` / `index.py` (10 modules, 660 decls, 16,189 nodes) | `EXACT_MATCH` (interrupted at 200 + resumed == uninterrupted) | `CHECKED` |
+| C00/C01 exact retrieval & inspect | `aleph-ir query` + `aleph-ir inspect` | `verified_round_trip: true` | `CHECKED` |
+| `One/` Lean fresh `lake build` & axiom audit | Source grep only (`0` `sorry`/`admit`/`axiom` decls; `One.olean` dated `2026-12-16`) | `NOT_RUN` (no fresh rebuild executed) | `NOT_RUN` |
+| C02 (100-module corpus) & peak RSS | — | `NOT_RUN` | `NOT_RUN` |
+
+## Iteration 004 Verification Results (2026-12-18, base `b6045bea8b`, Lean `4.33.0`, Python `3.12.10`, Rust `1.99.0`)
+
+| Check | Command | Result | Status |
+|---|---|---|---|
+| Rust `aleph-ir` unit tests (R12 + `parse_json_bounded`) | `CARGO_HOME=$HOME/.cargo cargo test --offline --manifest-path src/aleph/ir/Cargo.toml` | `15 passed, 0 failed` (0 warnings) | `CHECKED` |
+| R13/R15 compat & crash recovery | `PYTHONPATH=omega_engine_one_aleph_ir py -3.12 -m unittest tests.test_store_compat_and_recovery -v` | `4 passed, 0 failed` (0 warnings) | `CHECKED` |
+| R14 `normal_forms` checker | `cargo test --offline --manifest-path code/rust/Cargo.toml -p normal_forms` | exit `0` (`contracts_catalog` `8/8`) | `CHECKED` |
+| Fresh `One/` Lean build & axiom audit | `lake build One` (`ANA-666-ONE-AND-ALEPH/lean4`) | `16/16` built, exit `0`, `380` `#print axioms`, `0` `sorryAx`/`ofReduceBool`/`trustCompiler` | `PROVED` (on host `4.33.0`) |
+| `test_evaluate_adversarial` | `PYTHONPATH=omega_engine_one_aleph_ir py -3.12 -m unittest tests.test_evaluate_adversarial -v` | `15 passed, 0 failed` | `CHECKED` |
+| `test_schemas_e2e` | `PYTHONPATH=omega_engine_one_aleph_ir py -3.12 -m unittest tests.test_schemas_e2e -v` | `12 passed, 0 failed, 1 skipped` | `CHECKED` |
+| `test_verify_obstruction_refine` | `PYTHONPATH=omega_engine_one_aleph_ir py -3.12 -m unittest tests.test_verify_obstruction_refine -v` | `36 passed, 0 failed` | `CHECKED` |
+| Pilot regression pack | `py -3.12 omega_engine_one_aleph_ir/tests/run_regression.py` | `pass=16 fail=0 skip=5` (exit `0`) | `CHECKED` |
+| C02 export + ingest + parity + Peak RSS | `ExportIR.lean --pairs` (100 req / 99 emitted, 7,185 decls, 183,519 nodes) | `EXACT_MATCH` counts, `216.83 MB` Peak RSS, `integrity_check=ok` | `CHECKED` |
+| RET00–RET04 & mechanism exp (C02) | `py -3.12 -m aleph_ir.retrieval_eval --db c02_bench.sqlite --mechanism-exp` | exit `0` (provisional metrics; 28 cross-theorem pairs) | `CHECKED` (provisional) |
+| C03 (~687 Aleph modules) | — | Deferred to Iteration 005 | `NOT_RUN` |

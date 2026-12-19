@@ -83,8 +83,13 @@ class TestVerifyHarness(unittest.TestCase):
         for field_name in ("left", "right", "class", "proof", "owner",
                            "axioms", "toolchain", "env_digest"):
             self.assertIn(field_name, row)
-        self.assertIn("4.35.0", row["toolchain"])
-        self.assertIn("toolchain-upgraded", row["toolchain"])
+        actual_version = subprocess.check_output(
+            [self.env.resolved_lean(), "--version"], text=True).strip().splitlines()[0]
+        self.assertTrue(row["toolchain"].startswith(actual_version), row["toolchain"])
+        if "4.33.0" in actual_version:
+            self.assertIn("toolchain-matched", row["toolchain"])
+        else:
+            self.assertIn("toolchain-upgraded", row["toolchain"])
         self.assertEqual(len(row["env_digest"]), 64)
 
     def test_wrapper_kernel_definitional_different_body(self):

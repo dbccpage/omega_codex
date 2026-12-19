@@ -1,0 +1,10 @@
+[package]
+name = "paper_012_gr_sr_gm_bell"
+version = "0.1.0"
+edition = "2021"
+description = "Exact rational and finite algebraic verifiers mapping to experiments/012_gr_sr_gm_bell_aleph_one/paper.md"
+publish = false
+
+[lib]
+path = "src/lib.rs"
+

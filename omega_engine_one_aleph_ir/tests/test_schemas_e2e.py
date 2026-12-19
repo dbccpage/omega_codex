@@ -320,8 +320,11 @@ class TestEndToEnd(unittest.TestCase):
                              schemas.EVIDENCE_SCHEMA_VERSION)
             self.assertEqual(r["evidence"],
                              schemas.CLASS_TO_EVIDENCE[r["class"]])
-            self.assertEqual(r["toolchain_version"], "4.35.0")
-            self.assertIn("4.35.0", r["toolchain"])  # raw string preserved
+            actual_line = subprocess.check_output(
+                [self.lean, "--version"], text=True).strip().splitlines()[0]
+            actual_ver = schemas.normalize_toolchain(actual_line)
+            self.assertEqual(r["toolchain_version"], actual_ver)
+            self.assertIn(actual_line, r["toolchain"])  # exact compiler identity preserved
 
         # --- persist checked edges into the index ----------------------
         for r in result.rows:
@@ -357,10 +360,10 @@ class TestEndToEnd(unittest.TestCase):
         verification = load_edges(checked_path)  # JSON array, no conversion
         self.assertEqual([e.evidence for e in verification],
                          ["RFL", "RFL", "RFL", "IFF", "SEPARATED"])
-        self.assertTrue(all(e.toolchain == "4.35.0" for e in verification))
+        self.assertTrue(all(e.toolchain == actual_ver for e in verification))
 
         report = evaluate(decls, gt, verification,
-                          expected_toolchain="4.35.0")
+                          expected_toolchain=actual_ver)
         self.assertEqual(report["corpora"], {"Aleph": 5, "Math": 4})
         self.assertEqual(report["eligible_coverage"], 1.0)
         self.assertEqual(report["positive_bridges"], 4)

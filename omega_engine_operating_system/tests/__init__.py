@@ -1,1 +1,0 @@
-"""OEOS Python adapter tests."""

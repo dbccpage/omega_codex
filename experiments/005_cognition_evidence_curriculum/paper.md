@@ -233,5 +233,35 @@ the parties bearing each. Report raw results, negative controls and uncertainty.
 Equal checklist and executable-ledger accuracy is a legitimate result. Auditability
 and repeatable enforcement can be useful without an accuracy improvement.
 
-Original chapter retained in Git at 2845a6b59bab5956534c413ab8d92bd3d234cd4f.
+---
 
+# Formal results: recovery by genuine imports into Lean (2026-12-17)
+
+**Status:** this section was added by the GLM recovery assignment (Assignment C). It formalizes the distinction between a system that reproduces an answer and a system that preserves the criterion by which the answer is warranted, using only mathematics that already exists in Aleph — and it does so by GENUINELY IMPORTING the owner modules, not restating them. It establishes no claim of general intelligence, consciousness, alignment, or autonomous authority, and it does not validate the historical corpus, the catalogue records, or any real case.
+
+**Artifact:** `lean/CecWitnesses.lean`, compiled with the repository's pinned toolchain `leanprover/lean4:v4.33.0` against an assembled closure (plain `lean`, `LEAN_PATH` at the assembled root — the standalone-build practice recorded in the repository's receipts): 0 errors, 0 warnings, no `sorry`; seven `#eval` witnesses all `true`; embedded `#print axioms` census `{propext, Quot.sound}` only. The file imports nine Aleph owner modules:
+
+`Aleph.«0.0.0.0.2.Reports»`, `Aleph.«0.0.0.0.3.Obstruction»`, `Aleph.«0.0.0.0.4.Refinement»`, `Aleph.«0.0.0.0.5.AuthIncompleteness»`, `Aleph.«0.0.0.0.7.CriterionRetention»`, `Aleph.«1.1.3.0.0.WitnessedReasoning»`, `Aleph.«1.1.3.0.1.ExecutableReasoning»`, `Aleph.«1.2.0.0.45.SituatedInquiry»`, `Aleph.«0.8.6.0.0.ProposalFidelityCore»`.
+
+Referenced but not imported (owner-verified, outside this closure): `Aleph.«0.8.6.0.2.DetectorCustody»`, `Aleph.«0.8.6.0.3.AuthorityFirewall»`, `Aleph.«1.2.0.0.46.SummarySufficiency»` (recovered in experiment 004's artifact), `Aleph.«1.0.0.0.24.RetainedProfileCecBridge»` (different import chain).
+
+## Answer reproduction versus criterion preservation
+
+The formal separation: a *hardcoded answer* reproduces the right output on every query while no checked trace warrants it (`hardcoded_answer_without_criterion`: in the imported empty theory, a constant answer at `a` exists, but `CheckedTrace (EmptyTheory Nat) trace` with `a ∈ trace` is impossible, by the imported `inert_seed_derives_nothing` and `checked_trace_derivable`); a *warranted answer* derives the verdict, stores a one-step checked trace, and is sound in every model (`warranted_answer_preserves_criterion`, over the imported `Derivable`/`Models`/`CheckedTrace`). The executable layer is exercised end-to-end: the imported checker accepts a demo lesson and the imported `checkProof_sound` lifts the accepted `Bool` to a derivation (`demo_lesson_checked`, `demo_lesson_derives_goal`) — the answer is reproduced because the criterion was preserved and replayed, not because it was hardcoded.
+
+## The six example pairs
+
+1. **Correct answer with incorrect criterion.** `correct_answer_incorrect_criterion`: the always-true authorizer is correct on the accepting packet of the toy contract, wrong overall, and the self-receipt warrants no total authorizer (imported `AuthorizationIncompleteness.self_receipt_blocks_authorization`).
+2. **Correct answer without sufficient evidence.** `correct_answer_without_sufficient_evidence`: the complete report answers correctly everywhere (imported `complete_receipt_decides_toy_contract`), while the receipt alone remains insufficient.
+3. **Retained criterion under changed presentation.** Positive: `criterion_retained_under_reencoding` — the injective re-encoding of the occasions with its left inverse is an exact recovery, hence judged recovery of the equality criterion (imported `Aleph.Relation.exactRecovery_implies_judgedRecovery`). Negative: `collapsing_encoding_loses_criterion` — a collapsing encoding with a constant retraction loses judged recovery and exact recovery at the erased distinction.
+4. **Failure of transfer despite successful repetition.** `repetition_success_does_not_transfer`: the shortcut is exact on the rehearsed surface and wrong on the transfer surface while the structural rule is exact on both (imported `SituatedInquiry.rehearsal_succeeds_locally_fails_transfer`).
+5. **Successful correction following a witnessed obstruction.** `correction_after_witnessed_obstruction`: once `O pi keepCase` is witnessed on the occasions, the joint report both factors the demand and separates the witnessed pair (imported `Aleph.Refinement.joint_adequate` via `paired_factors`, and `paired_separates`).
+6. **Refusal when the evidence cannot resolve a distinction.** `refuse_when_evidence_cannot_resolve`: no total authorizer exists for the split fiber, and the bounded checker's `refusedBudget` is distinct from both `refuted` and `supported` (imported `split_fiber_blocks_total_authorization` and the `runBoundedCheck` controls). Receipt scope does not extend to unchecked indices (`scope_does_not_extend`), an empty receipt establishes nothing (`empty_receipt_establishes_nothing`), and refuse-everything is sound but useless (`refuse_all_sound_but_useless`) — all imported from `Aleph.«0.8.6.0.0.ProposalFidelityCore»`.
+
+## Evidence custody and authority boundaries
+
+The imported pipeline pieces bind the chapter-4 procedure: pipeline preservation (`run_preserves`, `host_acceptance_sound`), local-green-is-not-global-green (`clean_scan_without_coverage`), scoped receipt soundness (`checked_scope_sound`, `receipt_acceptance_sound`), and the custody controls on external records (uncalibrated or unlinked records with a true content bit are inadmissible). The full evidence-custody and authority-separation modules `Aleph.«0.8.6.0.2.DetectorCustody»` and `Aleph.«0.8.6.0.3.AuthorityFirewall»` are referenced in the ledger as owner-verified and were not imported in this slice.
+
+## Memory and forgetting
+
+The summary-descent criterion and the Hadamard phase-erasing counterexample are recovered in experiment 004's artifact (owner `Aleph.«1.2.0.0.46.SummarySufficiency»`); the CEC-01 reserve exercise remains the finite-arithmetic example it already was, and CEC-03's fiber criterion is the realized-fiber factorization theorem recorded in 004's ledger (`realized_fiber_decode_iff`).

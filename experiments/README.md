@@ -1,4 +1,4 @@
-# experiments/
+# Experimental research
 
 Runnable experiments that are not results yet: swarm tools, their problem files, and
 probes we may throw away. Nothing here counts as a result. A finding from an experiment

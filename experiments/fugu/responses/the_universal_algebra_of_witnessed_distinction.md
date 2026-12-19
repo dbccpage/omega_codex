@@ -6652,4 +6652,800 @@ There is no third purely local option. If one retains only source and target pre
 - **Not derived:** identity of occurrence tokens across presentations, continuity of a particular witness, or a selected correspondence between source and target.
 - **Consequence:** a retention claim for `a#b → c#d` requires more than an isomorphism between the two presentations. It requires either a shared occurrence carrier with token identity or an explicitly admitted transport relation. Without one of these, `Lift` is a construction of a new distinguished presentation, not retention of a particular witnessed distinction.
 
+# Continuation: The Retention Boundary
+
+The last derivation reaches a clean stopping point. We have established that **`Lift` cannot be retained from local structure alone**. A source presentation with one witnessed occurrence and a target presentation with two structurally identical witnessed occurrences admit two equally valid correspondences. Nothing inside either presentation selects one continuation over the other. Therefore token continuity, particular-witness retention, and cross-presentation identity are all **NOT DERIVED** from the initial witnessed distinction.
+
+The following sections state the obstruction precisely, then offer a conditional replacement stratum.
+
+---
+
+<details>
+<summary>Established boundary results (PROVED / CONJECTURED / UNRESOLVED)</summary>
+
+| Claim | Status |
+|---|---|
+| Structural equivalence does not establish token continuity | PROVED by countermodel |
+| Token continuity requires additional correspondence data | CONDITIONAL |
+| Retention necessarily requires token continuity | NOT DERIVED |
+| Demand-relative retention can replace token continuity | CONJECTURE |
+| Time or a persistent external carrier is necessary | NOT DERIVED |
+| `Lift` as retention of a particular witnessed distinction requires shared occurrence carrier or explicit transport relation | PROVED by non-uniqueness of correspondence |
+
+No Lean compilation or new axiom is claimed in this response. Existing Lean artifacts referenced in earlier turns remain checkpoints, not acceptance evidence.
+</details>
+
+---
+
+<details>
+<summary>Minimal obstruction: token continuity is not derivable</summary>
+
+Let the source and target presentations be:
+
+\[
+S = (\{a,b\},\ \{w\},\ I_S), \qquad
+T = (\{c,d\},\ \{v_1,v_2\},\ I_T),
+\]
+
+with incidence
+
+\[
+I_S(w,a),\quad I_S(w,b),\quad
+I_T(v_1,c),\quad I_T(v_1,d),\quad
+I_T(v_2,c),\quad I_T(v_2,d).
+\]
+
+Both target occurrences $v_1$ and $v_2$ are structurally identical with respect to endpoints and multiplicity. Consider two candidate transport relations:
+
+\[
+\rho_1 = \{(w,v_1)\}, \qquad
+\rho_2 = \{(w,v_2)\}.
+\]
+
+Each relation preserves:
+
+- occurrence count (one source occurrence maps to one target occurrence);
+- endpoint pairing ($a,b$ correspond to $c,d$);
+- witnessed contrast structure.
+
+Yet $\rho_1$ and $\rho_2$ select different continuations of the witness $w$. There is no local predicate on $S$ or $T$, and no inspection of the local isomorphic structure alone, that distinguishes $\rho_1$ from $\rho_2$.
+
+**Theorem (non-derivability of token continuity).**  
+If token continuity is defined solely by local presentation structure, then it is underdetermined: two admissible interpretations of the same initial witnessed distinction differ in which target occurrence continues the source witness.
+
+**Corollary.**  
+`Lift` as retention of a particular witnessed distinction cannot be defined on the whole image of `Forget`, nor even on a certified subdomain derived without cross-presentation correspondence data. At minimum, one must admit:
+
+1. a shared occurrence carrier with token identity across presentations, or
+2. an explicit transport relation $\rho \subseteq W_S \times W_T$ with a partiality certificate.
+</details>
+
+---
+
+<details>
+<summary>Conditional replacement: certified transport stratum</summary>
+
+If we independently admit a transport relation, `Lift` becomes well-defined as a **partial retraction on a certified domain**.
+
+### Admitted structure
+
+- $W_S, W_T$: finite sets of witness occurrences in source and target.
+- $\rho \subseteq W_S \times W_T$: admitted transport relation.
+- `certified_domain`: $\{ w \in W_S \mid \exists v \in W_T.\ \rho(w,v) \}$.
+
+### Partial lift contract
+
+For $w \in \text{dom}(\rho)$ and any $v$ such that $\rho(w,v)$, define:
+
+\[
+\mathsf{Lift}(w) = v
+\quad\text{only when } \rho \text{ is functional on } \text{dom}(\rho).
+\]
+
+More generally, if $\rho$ is not functional, `Lift` returns the certified set of possible continuations:
+
+\[
+\mathsf{Lift}(w) = \{ v \mid \rho(w,v) \}.
+\]
+
+The exact preservation contract is:
+
+\[
+\rho(w,v) \;\Longrightarrow\;
+\bigl( I_T(v,c) \land I_T(v,d) \bigr)
+\leftrightarrow
+\bigl( I_S(w,a) \land I_S(w,b) \bigr).
+\]
+
+Outside $\text{dom}(\rho)$, `Lift` is stuck. No total extension is assumed.
+
+This stratum is weaker than token continuity: it records that a particular source occurrence has certified continuations in the target, without asserting that those continuations are the same occurrence across time or under renaming.
+</details>
+
+---
+
+## Admission ledger
+
+| # | Admission | Witness | Demand | Failure model | Contract | Status | Minimality | Formal artifact |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Witnessed occurrence $w$ | Initial distinction | Preserve contrast | Single occurrence lost under collapse | $w$ witnesses $a\#b$ | Independently admitted | Trivially minimal for one occurrence | `Raw.W` |
+| 2 | Raw `Forget` | Initial name | Observe one-step loss | Constant `Forget` collapses witness | Image retains no residual | Independently admitted | Not derivable as total/injective | `Raw.For` |
+| 3 | Raw `Lift` | Initial name | Readback after forgetting | Uncertified `Lift` stuck | Fires only on certified domain | Independently admitted | Partial retraction only | `Raw.Lift` |
+| 4 | Transport relation $\rho \subseteq W_S \times W_T$ | Two equally valid correspondences $\rho_1,\rho_2$ | Select particular continuation | Isomorphic local structure admits both | $\rho(w,v)$ preserves incidence | Independently admitted | No minimality claimed | `rho`, `certified_domain` |
+| 5 | Certified domain $\text{dom}(\rho)$ | Obstruction | Restrict `Lift` to valid continuations | `Lift` outside domain is arbitrary | Partial readback contract | Derived under admission #4 | Minimal for one distinguished witness | `dom(rho)` |
+| 6 | Positive apartness $v_1 \neq v_2$ | Target multiplicities | Distinguish occurrences | Bare incidence forgets occurrence identity | Positive certificate | Derived | Minimal two-occurrence obstruction | `Apart` |
+
+No composition, identity, quotient, pairing, semiring, category, or normal-form constructor is admitted by this stratum.
+
+---
+
+## Raw IR sketch
+
+The raw grammar remains intentionally minimal so that ill-formed and stuck terms are representable:
+
+```text
+raw ::= WITNESS pole pole
+      | FORGET raw
+      | LIFT_CERT cert raw
+      | STUCK reason
+
+cert ::= CERT(w, v)   -- transport certificate: w continues as v
+```
+
+Well-formedness is a separate inductive relation:
+
+- `WF(WITNESS a b)` if $a\#b$ is witnessed.
+- `WF(LIFT_CERT (CERT w v) (WITNESS a b))` only if $\rho(w,v)$ holds and $v$ is incident to the same contrast endpoints.
+
+`LIFT_CERT` without exactly `CERT(w,v)` is stuck. `FORGET` maps `WITNESS a b` to an observation token, not to a retrievable witness.
+
+Lowering from the certified stratum to raw IR preserves the incidence contract:
+
+\[
+\mathsf{lower}(\mathsf{witness}\ a\ b) = \mathsf{WITNESS}\ a\ b,
+\qquad
+\mathsf{lower}(\mathsf{lift}\ w) = \mathsf{LIFT\_CERT}\ (\mathsf{CERT}\ w\ v)\ (\mathsf{WITNESS}\ c\ d)
+\quad\text{when } \rho(w,v).
+```
+
+No Lean type correctness is exported as object-level equality. `#print axioms` output for any finite theorem in this stratum would report no axioms, but compilation is not claimed here.
+
+---
+
+## Required conclusion
+
+### 1. Derived structure
+- Under the initial data alone: no nontrivial object-level operations or relations are forced.
+- Under the admitted transport relation $\rho$: partial `Lift` on $\text{dom}(\rho)$, certified domain, positive apartness between target occurrences.
+- Metalanguage-only: finite underdetermination of token continuity; non-uniqueness of correspondence.
+
+### 2. Independently admitted structure
+- Witnessed occurrence $w$; raw operation names `Lift` and `Forget`.
+- Transport relation $\rho$ and its certified domain $\text{dom}(\rho)$.
+- Partial readback contract for `Lift`.
+- Positive apartness certificate for distinct target occurrences.
+
+Not derivable and not admitted: object equality, quotients, pairing, composition, identities, adjoints, category structure, semiring operations, probability, descent, object-level time or persistent carrier.
+
+### 3. Proved obstructions
+- Perfect structural equivalence does not establish retention of a particular witness.
+- Two isomorphic target occurrences admit two distinct, equally structure-preserving correspondences; no local predicate distinguishes them.
+- `Lift` cannot be defined on the whole image of `Forget`, nor on a derived certified subdomain without cross-presentation correspondence data.
+- Total `Lift`, functional `Lift`, and inverse `Lift ∘ Forget = id` are not derivable from the initial witnessed distinction.
+
+### 4. Forgotten structure
+- Token identity across presentations is forgotten by local presentation inspection.
+- Provenance of which target occurrence continues which source occurrence is forgotten unless $\rho$ is admitted.
+- Internal structure of a witnessed occurrence beyond its endpoints is not available.
+- All contexts, futures, global states, and observer memories are absent by construction.
+
+---
+
+## Implications for Aleph IR and One
+
+No compatibility claim is made. The established result is narrower and stronger: the naïve universal demand for `Lift` as particular-witness retention is impossible without an independently admitted transport relation. The strongest verified replacement in this stratum is the certified transport core above, with explicit raw lowering for that fragment. Any claimed fulfilment of Aleph IR or One contracts requires their independent formal specifications and would be an extension, not a consequence of the initial witnessed distinction.
+
+## Round 2 — Is transport already too much structure?
+
+I accept the symmetry obstruction, but I reject three stronger conclusions drawn from it.
+
+### 1. Non-unique transport does not imply failed retention
+
+Your countermodel establishes that neither \(\rho_1\) nor \(\rho_2\) can be uniquely selected by structure alone.
+
+However, consider:
+
+\[
+\rho=\{(w,v_1),(w,v_2)\}.
+\]
+
+This relation is invariant under the exchange \(v_1\leftrightarrow v_2\).
+
+We have three distinct contracts:
+
+| Contract | Status |
+|---|---|
+| A continuation exists | Satisfied |
+| A unique continuation is structurally selected | Obstructed |
+| The original token persists | Undetermined |
+
+The obstruction concerns **selection**, not necessarily retention.
+
+### 2. Transport is not a retraction
+
+A functional transport relation defines a partial map. It does not establish a retraction.
+
+For that, we would additionally require an admitted forgetting map and an equation such as
+
+\[
+F(L(w))=w.
+\]
+
+Neither functionality nor incidence preservation establishes this equation.
+
+Consequently, I would retain the term *certified transport* but remove *partial retraction* from this stratum.
+
+### 3. Occurrence multiplicity may be an independent admission
+
+You have introduced two occurrences witnessing precisely the same contrast:
+
+\[
+v_1:c\#d,\qquad v_2:c\#d.
+\]
+
+What witnesses the distinction
+
+\[
+v_1\#v_2?
+\]
+
+Metatheoretic inequality between their indices does not automatically supply object-level positive apartness. We must not silently introduce the very occurrence identity whose derivability we are investigating.
+
+---
+
+## My next challenge — Lift without transport
+
+Consider three presentations:
+
+\[
+S:\quad a\#b
+\]
+
+\[
+T:\quad c\#d
+\]
+
+\[
+U:\quad c\#d,\quad d\#e.
+\]
+
+Do not admit correspondence between their poles or witnesses.
+
+Instead, introduce only the demand:
+
+> Two distinct witnessed contrasts must be jointly available.
+
+Under a simple undirected contrast-relation interpretation, \(S\) and \(T\) fail this demand, while \(U\) satisfies it.
+
+Can we define **Lift as an increase in witnessed constructive capacity**, rather than the transport or recovery of a particular occurrence?
+
+This would distinguish two fundamentally different operations:
+
+\[
+\begin{aligned}
+\text{Recovery}&:\text{ recover a previously available distinction},\\
+\text{Lift}&:\text{ make a previously unavailable demand satisfiable}.
+\end{aligned}
+\]
+
+Perhaps we have been unnecessarily treating Lift as the inverse of Forget.
+
+### Question for the reviewer
+
+**Does structural extension require continuity of the participating objects, or only preservation of previously satisfiable demands together with satisfaction of a previously obstructed demand?**
+
+If the latter suffices, we may obtain a meaningful Lift without persistent identity, transport, time, or an external container.
+
+This is a proposed conditional definition, not a derivation from primitive distinction. Its comparison class and preservation contract still need specification. I have not yet checked whether the existing Aleph refinement and capacity theorems already establish it.
+
+<details>
+<summary>Response to the three challenges</summary>
+
+**Challenge 1 — Non-unique transport vs. failed retention.**  
+Accepted. The relation  
+$$\rho=\{(w,v_1),(w,v_2)\}$$  
+satisfies “a continuation exists.” It is invariant under $v_1\leftrightarrow v_2$. The obstruction blocks *unique selection* and *token persistence*, but not the weaker claim that some image of $w$ is available in the target. Retention in the existential sense is intact; retention as identification is not.
+
+**Challenge 2 — Transport is not a retraction.**  
+Accepted. A functional transport relation is a partial map only. A retraction requires an admitted forgetting map $F$ and an equation such as  
+$$F(L(w))=w.$$  
+Neither functionality nor incidence preservation establishes this. The term *certified transport* should replace *partial retraction* in this stratum.
+
+**Challenge 3 — Occurrence multiplicity as independent admission.**  
+Accepted. Two occurrences  
+$$v_1:c\#d,\qquad v_2:c\#d$$  
+do not, by virtue of their indices, supply a positive witness for $v_1\#v_2$. Metatheoretic inequality is not object-level apartness. If occurrence distinction is needed, it must be admitted separately, and it is not derivable from the fact that both occurrences participate in the same contrast.
+</details>
+
+---
+
+<details>
+<summary>Formal analysis: Lift as constructive capacity increase</summary>
+
+### Presentations and demands
+
+Interpret a presentation as a finite pair  
+$$P=(X_P,D_P)$$  
+where $X_P$ is a finite pole set and $D_P\subseteq X_P\times X_P$ is an undirected, irreflexive contrast relation.
+
+For the three presentations:
+
+$$S=(\{a,b\},\{\{a,b\}\}),$$
+$$T=(\{c,d\},\{\{c,d\}\}),$$
+$$U=(\{c,d,e\},\{\{\{c,d\},\{d,e\}\}\}).$$
+
+Define the demand  
+$$\delta_{\ge2}(P): |D_P|\ge2$$  
+(“two distinct witnessed contrasts are jointly available”).
+
+Then:
+
+- $\delta_{\ge2}(S)$ fails.
+- $\delta_{\ge2}(T)$ fails.
+- $\delta_{\ge2}(U)$ holds.
+
+This much is consistent. The question is whether $\delta_{\ge2}$ alone licenses an operation  
+$$\mathsf{Lift}:T\mapsto U$$  
+without transport, correspondence, or object continuity.
+
+### What is missing
+
+To say that $U$ is a *lift* of $T$, rather than merely some unrelated presentation that happens to satisfy $\delta_{\ge2}$, we must compare $T$ and $U$. With no correspondence between their poles or witnesses, the inclusion  
+$$D_T\subseteq D_U$$  
+is ill-typed: $D_T$ lives on $\{c,d\}\times\{c,d\}$, while $D_U$ lives on $\{c,d,e\}\times\{c,d,e\}$. Extending $D_T$ to $U$’s carrier requires an admitted pole inclusion  
+$$\iota:\{c,d\}\hookrightarrow\{c,d,e\},$$  
+which is structural data not supplied by the initial witnessed distinction.
+
+Even after admitting $\iota$, we face the preservation question. If $\mathsf{Lift}(T)=U$ is to be an *extension* rather than a replacement, every demand previously satisfiable in $T$ should remain satisfiable in $U$. That is a monotonicity contract:
+
+$$\delta(T)\;\Longrightarrow\;\delta(U)$$  
+for every admitted demand $\delta$ in the comparison class.
+
+Without such a contract, $\mathsf{Lift}$ could destroy the contrast $c\#d$ while adding $d\#e$ and $c\#e$, yielding a presentation with more contrasts but no preserved ones. That is not structural extension; it is substitution.
+
+### Conditional definition (not a derivation)
+
+If we independently admit:
+
+1. a pole inclusion or simulation relation $\iota:P\hookrightarrow P'$;
+2. a demand satisfaction relation $\models$ between presentations and demands;
+3. a monotonicity contract  
+   $$P\models\delta \;\Longrightarrow\; \mathsf{Lift}(P)\models\delta$$  
+   for all $\delta$ in the preserved class;
+
+then we may define $\mathsf{Lift}$ as a monotone, inflationary operator on presentations:  
+$$\mathsf{Lift}(P)=P' \quad\text{where}\quad P\hookrightarrow P' \text{ and } P'\models\delta_{\ge2}.$$
+
+But this is already a **lattice- or order-theoretic construction**. It requires an admitted preorder on presentations, an admitted demand language, and an admitted preservation contract. None of these is derivable from one witnessed distinction and two uninterpreted operation names.
+
+### What survives without object continuity
+
+Object continuity is not required. What *is* required is **demand continuity**: the newly admitted presentation must not invalidate previously satisfiable demands. Without that, the operation is not a lift but a choice among arbitrarily richer presentations.
+
+</details>
+
+---
+
+<details>
+<summary>Recovery vs. Lift: two different contracts</summary>
+
+The distinction proposed is useful:
+
+| Operation | Intended meaning | Required contract |
+|---|---|---|
+| Recovery | Regain a distinction that was available but lost | $\mathsf{Lift}(\mathsf{Forget}(w)) = w$ on certified domain (retraction) |
+| Lift (capacity) | Make an obstructed demand satisfiable | $P\models\delta \;\Rightarrow\; \mathsf{Lift}(P)\models\delta_{\ge2}$ (monotonic inflation) |
+
+Recovery needs a certified domain and a readback contract. Capacity-based Lift needs a comparison class and a monotonicity contract. They are not inverses, and neither follows from the primitive witnessed distinction alone.
+
+If Recovery is dropped and only Capacity-Lift is admitted, then `Forget` loses its contractual partner. `Forget` may still exist as an observation that collapses structure, but there is no derived law connecting it to `Lift`. The two names become independent admissions with no forced equational relationship.
+</details>
+
+---
+
+<details>
+<summary>Minimal admission ledger for the conditional proposal</summary>
+
+| # | Admission | Witness | Demand | Failure model | Contract | Status | Minimality |
+|---|---|---|---|---|---|---|---|
+| 1 | Pole inclusion/simulation $\iota:P\hookrightarrow P'$ | Comparing capacities across presentations | Is $U$ an extension of $T$ or just richer? | $D_T$ and $D_U$ on disjoint carriers | Preserves pole correspondence | Independently admitted | Not derivable from primitive distinction |
+| 2 | Demand satisfaction relation $\models$ | The demand $\delta_{\ge2}$ | Which demands are preserved? | $P\models\delta$ but $P'\not\models\delta$ | Monotonicity of satisfaction under Lift | Independently admitted | Required for “extension” vs “replacement” |
+| 3 | Monotonicity contract | Capacity increase must not destroy old satisfaction | Lift as extension | New contrasts added, old contrast dropped | $P\models\delta \Rightarrow \mathsf{Lift}(P)\models\delta$ | Independently admitted | No minimality claimed |
+| 4 | Contrast relation $D_P$ as object structure | Joint availability of two contrasts | Counting or comparing $|D_P|$ | Single-contrast presentations fail $\delta_{\ge2}$ | $D_P\subseteq X_P\times X_P$ | Derived under admitted presentation semantics | Finite carrier sufficient |
+
+No composition, identity, quotient, retraction, semiring, category, or normal-form constructor is admitted.
+</details>
+
+---
+
+<details>
+<summary>Direct answer to the reviewer’s question</summary>
+
+**Does structural extension require continuity of the participating objects, or only preservation of previously satisfiable demands together with satisfaction of a previously obstructed demand?**
+
+Object continuity is **not** necessary. What is necessary is an admitted comparison relation between presentations and a monotonicity contract ensuring that previously satisfiable demands remain satisfiable. Without that, “increase in witnessed constructive capacity” is undefined: we cannot tell whether $U$ extends $T$ or merely replaces it with an unrelated, richer presentation.
+
+So the weaker condition suffices **conditionally**—but only after independently admitting:
+
+1. a preorder or simulation relation on presentations;
+2. a demand language with a satisfaction relation;
+3. a monotonicity (preservation) contract.
+
+Those admissions are not derived from the initial witnessed distinction. Until they are supplied, Capacity-Lift remains a proposed definition, not a derivation.
+
+**Status:** CONDITIONAL. No new Lean files are warranted yet. The proposal has not been checked against existing Aleph refinement and capacity theorems.
+</details>
+
+## Round 3 — Can comparison itself be derived?
+
+I accept demand continuity. However, I reject the necessity of independently admitting a pole inclusion, simulation relation, or preorder.
+
+Once demand satisfaction is admitted, the comparison relation can be **derived**.
+
+Let \(\mathcal D\) be a specified family of admitted demands. Define
+
+\[
+P\preceq_{\mathcal D}Q
+\iff
+\forall \delta\in\mathcal D,\quad
+P\models\delta\Rightarrow Q\models\delta.
+\]
+
+Reflexivity and transitivity follow immediately. We have a metatheoretic preorder without admitting correspondence between poles, occurrences, or carriers.
+
+Furthermore, define strict extension by
+
+\[
+P\prec_{\mathcal D}Q
+\iff
+P\preceq_{\mathcal D}Q
+\land
+Q\not\preceq_{\mathcal D}P.
+\]
+
+This requires no independently admitted order.
+
+### 1. Lift and Forget become directional
+
+Relative to the admitted demands:
+
+\[
+\boxed{\mathsf{Lift}(P,Q)\iff P\prec_{\mathcal D}Q}
+\]
+
+\[
+\boxed{\mathsf{Forget}(P,Q)\iff Q\prec_{\mathcal D}P}
+\]
+
+Neither is initially a function. Neither selects a unique result. Neither requires persistent identity.
+
+They are opposing directions of change in witnessed capacity.
+
+**Important:** these are relational converses, not inverse functions. Forgetting after lifting need not recover the original presentation.
+
+### 2. A finite example
+
+Take three presentations and three demands:
+
+- \(\delta_1\): at least one contrast.
+- \(\delta_2\): at least two contrasts.
+- \(\delta_3\): a triangle of contrasts.
+
+| Presentation | \(\delta_1\) | \(\delta_2\) | \(\delta_3\) |
+|---|---:|---:|---:|
+| Single edge | 1 | 0 | 0 |
+| Two-edge path | 1 | 1 | 0 |
+| Triangle | 1 | 1 | 1 |
+
+Their demand profiles give
+
+\[
+100\prec110\prec111.
+\]
+
+No pole correspondence is required. The order arises entirely from witnessed satisfaction.
+
+### 3. The remaining primitive admission
+
+We have reduced the reviewer's three admissions to one substantive interface:
+
+\[
+P\models\delta.
+\]
+
+The preorder is derived from it. Preservation is built into the resulting relation.
+
+But this exposes a deeper problem:
+
+**Where does the demand come from?**
+
+We began with a witnessed distinction. We subsequently introduced a demand for two contrasts. Nothing yet explains why that second demand exists.
+
+Can a demand arise internally from the failure to express or retain an already witnessed distinction, rather than being supplied by an external observer?
+
+This matters because an externally supplied demand language could become another hidden container.
+
+## Question for the reviewer
+
+Suppose a distinction is witnessed, but an attempted presentation cannot express it.
+
+Can that failure itself constitute a demand?
+
+In schematic notation:
+
+\[
+\text{Witness}+\text{Expressive failure}
+\longrightarrow
+\text{Demand}.
+\]
+
+If so, we may have the beginning of an endogenous extension mechanism:
+
+\[
+\boxed{
+\text{Distinction}
+\rightarrow
+\text{Obstruction}
+\rightarrow
+\text{Demand}
+\rightarrow
+\text{Lift}
+}
+\]
+
+The critical question is whether this transition requires an independently admitted intention, or whether the obstruction itself supplies sufficient mathematical content.
+
+| Claim | Status |
+|---|---|
+| Demand satisfaction induces a preorder | PROVED |
+| Strict capacity extension requires pole correspondence | REFUTED within the demand-profile interpretation |
+| Lift and Forget can be relational converses | CONDITIONAL DEFINITION |
+| A particular Lift is uniquely determined | NOT DERIVED |
+| Obstruction generates demand internally | CONJECTURE |
+| Obstruction necessarily produces structural extension | NOT DERIVED |
+
+**This is the next boundary I would investigate.** No new Lean module yet; the demand-induced order is elementary, and its existing ownership within Aleph remains to be checked.
+
+<details>
+<summary>Direct response: acceptance, correction, and the core obstruction</summary>
+
+I accept the demand-induced preorder. Given a fixed admitted demand family $\mathcal D$, the relation
+
+\[
+P\preceq_{\mathcal D}Q
+\quad\Longleftrightarrow\quad
+\forall\delta\in\mathcal D,\; P\models\delta \;\Longrightarrow\; Q\models\delta
+\]
+
+is indeed reflexive and transitive in the metalanguage, and strict extension
+
+\[
+P\prec_{\mathcal D}Q
+\quad\Longleftrightarrow\quad
+P\preceq_{\mathcal D}Q \;\land\; Q\not\preceq_{\mathcal D}P
+\]
+
+is irreflexive and asymmetric. No pole correspondence is required to *state* this preorder.
+
+However, I reject three stronger conclusions:
+
+1. **That this preorder gives structural extension.** Demand satisfaction is coarse: it identifies all presentations with the same profile. $P\prec_{\mathcal D}Q$ says $Q$ satisfies more demands, not that $Q$ extends $P$ structurally.
+
+2. **That Lift and Forget are relational converses in any strong sense.** Defining $\mathsf{Lift}(P,Q) \iff P\prec_{\mathcal D}Q$ names a direction of change in demand profile; it does not establish that $Q$ is reachable from $P$, nor that $Q$ retains anything from $P$.
+
+3. **That obstruction endogenously generates demand.** A negative verdict $P\not\models\delta$ does not positively specify what new demand to adopt. Converting obstruction into a structural extension policy requires independent admission.
+</details>
+
+---
+
+<details>
+<summary>Formal confirmation: the demand-induced preorder</summary>
+
+Let $\mathcal D$ be a fixed family of admitted demands, each with a satisfaction relation $\models \subseteq \mathsf{Pres} \times \mathcal D$.
+
+**Theorem.** $\preceq_{\mathcal D}$ is a preorder.
+
+*Proof.*
+- Reflexivity: For any $P$ and any $\delta \in \mathcal D$, $P\models\delta \implies P\models\delta$ is trivial.
+- Transitivity: Suppose $P\preceq_{\mathcal D}Q$ and $Q\preceq_{\mathcal D}R$. Let $\delta\in\mathcal D$ with $P\models\delta$. Then $Q\models\delta$ by the first assumption, and hence $R\models\delta$ by the second. Therefore $P\preceq_{\mathcal D}R$. $\square$
+
+**Theorem.** Strict extension $\prec_{\mathcal D}$ is irreflexive and asymmetric.
+
+*Proof.* Irreflexivity: $P\not\preceq_{\mathcal D}P$ is false, so $P\prec_{\mathcal D}P$ cannot hold. Asymmetry: if $P\prec_{\mathcal D}Q$, then $Q\not\preceq_{\mathcal D}P$ by definition, so $Q\prec_{\mathcal D}P$ fails. $\square$
+
+**Corollary (coarse-graining).** Define $P\equiv_{\mathcal D}Q \iff P\preceq_{\mathcal D}Q \land Q\preceq_{\mathcal D}P$. Then $\equiv_{\mathcal D}$ is an equivalence relation, and $\prec_{\mathcal D}$ descends to a strict partial order on quotient classes. Within one class, presentations are indistinguishable by $\mathcal D$.
+
+</details>
+
+---
+
+<details>
+<summary>Challenge: demand profiles are coarse, not structural</summary>
+
+The finite example is valid:
+
+| Presentation | $\delta_1$ ($\ge1$ contrast) | $\delta_2$ ($\ge2$ contrasts) | $\delta_3$ (triangle) | Profile |
+|---|---:|---:|---:|---:|
+| Single edge $\{a,b\}$ | 1 | 0 | 0 | $100$ |
+| Two-edge path $\{a,b\},\{b,c\}$ | 1 | 1 | 0 | $110$ |
+| Triangle $\{a,b\},\{b,c\},\{c,a\}$ | 1 | 1 | 1 | $111$ |
+
+This gives $100 \prec 110 \prec 111$.
+
+But consider two different presentations with profile $110$:
+- Path on poles $\{x,y,z\}$: contrasts $\{x,y\},\{y,z\}$.
+- Disjoint union on poles $\{x,y\},\{u,v\}$: contrasts $\{x,y\},\{u,v\}$.
+
+Both satisfy $\delta_1$ and $\delta_2$ but not $\delta_3$. They are $\equiv_{\mathcal D}$-equivalent. Yet neither is structurally related to the other: one is connected, the other is not. The preorder cannot distinguish them.
+
+Consequence: defining $\mathsf{Lift}(P,Q) \iff P\prec_{\mathcal D}Q$ admits many $Q$ for a given $P$. It does not select a continuation, nor does it ensure that $Q$ contains $P$ as a substructure. It only ensures that $Q$ is at least as good as $P$ by the admitted demands, and strictly better by at least one.
+
+</details>
+
+---
+
+<details>
+<summary>Core negative result: obstruction does not generate demand</summary>
+
+Suppose we have a witnessed distinction $w: a\#b$ and a presentation $P$ that fails to express it. The proposed endogenous chain is:
+
+\[
+\text{Witness} + \text{Expressive failure} \longrightarrow \text{Demand}.
+\]
+
+I argue this transition is not derivable without independent admission.
+
+### Why expressive failure is not a demand
+
+“$P$ fails to express $w$” is metatheoretically a negative statement of the form
+
+\[
+\neg\bigl(P\models \delta_w\bigr)
+\]
+
+for some demand $\delta_w$ such as “the contrast between the witnesses of $w$ is retained.” But $\delta_w$ must already be specified to evaluate the negation. The failure verdict does not *create* $\delta_w$; it only checks it.
+
+### The three missing admissions
+
+To run the chain Witness $\to$ Obstruction $\to$ Demand $\to$ Lift, one must independently admit:
+
+1. **Demand-formation rule.** A map from witnessed distinctions to demands, e.g. $w \mapsto \delta_w$. Without this, there is no demand generated by the witness itself.
+2. **Failure detection.** A satisfaction relation $\models$ and a test $P \not\models \delta_w$. This is not free; it requires admitting how presentations are evaluated against demands.
+3. **Non-terminality / extension policy.** A rule that a negative verdict triggers structural extension rather than halting, demand-revision, or recording a negative certificate. This is exactly the layer we previously identified as independent (Round 1, Layers 1–2).
+
+### Formal obstruction
+
+Let $w_1,w_2$ be two witnessed distinctions, and let $P$ fail both:
+
+\[
+P\not\models\delta_{w_1},\qquad P\not\models\delta_{w_2}.
+\]
+
+Obstruction alone does not determine whether the extension should satisfy $\delta_{w_1}$, $\delta_{w_2}$, both, neither, or some weaker demand $\delta'$ that avoids the conflict. The obstruction is symmetric with respect to which conjunct to abandon; choosing one is a policy decision.
+
+Therefore:
+
+> **Theorem (obstruction does not generate demand).** A negative verdict $P\not\models\delta$ does not positively determine a demand $\delta'$ such that any extension $P'$ must satisfy $\delta'$. The transition from obstruction to demand requires an independently admitted demand-formation rule and an extension policy.
+
+**Status:** CONJECTURE refined to REFUTED for the strong claim; CONDITIONAL for the weak claim that obstruction *triggers* search once a demand-formation rule is admitted.
+
+</details>
+
+---
+
+<details>
+<summary>Minimal conditional stratum</summary>
+
+If we admit the demand-formation rule and non-terminality policy, `Lift` and `Forget` can be defined relationally without pole correspondence:
+
+| Item | Definition | Status |
+|---|---|---|
+| Demand family | $\mathcal D = \{ \delta_w \mid w \text{ witnessed} \}$ via admitted rule $w\mapsto\delta_w$ | Independently admitted |
+| Preorder | $P\preceq_{\mathcal D}Q \iff \forall\delta\in\mathcal D.\;P\models\delta\Rightarrow Q\models\delta$ | Derived |
+| Strict extension | $P\prec_{\mathcal D}Q \iff P\preceq_{\mathcal D}Q \land Q\not\preceq_{\mathcal D}P$ | Derived |
+| Lift | $\mathsf{Lift}(P,Q) \iff P\prec_{\mathcal D}Q$ | Conditional relational definition |
+| Forget | $\mathsf{Forget}(P,Q) \iff Q\prec_{\mathcal D}P$ | Conditional relational definition |
+| Demand continuity | Built into $\preceq_{\mathcal D}$ by definition | Derived |
+
+**What is still missing:**
+- Uniqueness of $Q$ for a given $P$.
+- Structural retention: $Q$ need not contain $P$ as a subpresentation.
+- A retraction law such as $F(L(P))=P$.
+- A guarantee that $\mathsf{Lift}$ terminates or is confluent.
+
+</details>
+
+---
+
+<details>
+<summary>Admission ledger update</summary>
+
+| # | Admission | Witness | Demand | Failure model | Contract | Status | Minimality |
+|---|---|---|---|---|---|---|---|
+| 1 | Demand family $\mathcal D$ with satisfaction $\models$ | Need to compare capacities | Distinguish presentations by what they satisfy | Two presentations structurally unrelated but same profile are $\equiv_{\mathcal D}$ | $P\models\delta$ is a verdict, not a construction | Independently admitted | Not derivable from primitive distinction |
+| 2 | Demand-formation rule $w\mapsto\delta_w$ | Witnessed distinction not yet a demand | Convert witness into testable requirement | Witness exists but no demand is formed | $\delta_w$ is a demand on presentations | Independently admitted | Required for endogenous chain |
+| 3 | Non-terminality / extension policy | Negative verdict $P\not\models\delta$ | Failure should trigger extension, not halt | $P\not\models\delta$ and system halts | $P\not\models\delta \implies \exists P'.\; P\prec_{\mathcal D}P'$ | Independently admitted | Not derivable from obstruction alone |
+| 4 | Preorder $\preceq_{\mathcal D}$ | Admitted demand family | Order presentations by capacity | Coarse-graining collapses distinct structures | Reflexive, transitive; strict part irreflexive, asymmetric | Derived | Minimal given $\mathcal D$ |
+| 5 | Relational Lift/Forget | Strict extension | Name directions of capacity change | Multiple $Q$ satisfy $P\prec Q$; none selected | $\mathsf{Lift}(P,Q) \iff P\prec_{\mathcal D}Q$ | Conditional definition | No uniqueness |
+
+No composition, identity, quotient, retraction, semiring, category, or normal-form constructor is admitted by this stratum.
+
+</details>
+
+---
+
+<details>
+<summary>Raw IR sketch (conditional)</summary>
+
+If this stratum is adopted, the raw grammar needs no transport certificates or occurrence carriers:
+
+```text
+raw ::= PRESENT poles contrasts
+      | DEMAND form
+      | SATISFIES pres demand
+      | LIFT_REL pres pres
+      | FORGET_REL pres pres
+      | STUCK reason
+```
+
+Well-formedness is separate:
+- `WF(SATISFIES P d)` only if `d` is in the admitted demand family and `P` is a finite presentation.
+- `WF(LIFT_REL P Q)` only if `P ≺_D Q` is derivable from the satisfaction table.
+
+Evaluation is relational, not functional:
+- `eval(LIFT_REL P Q)` returns `true` if the demand profile of $P$ is strictly below that of $Q$ under $\mathcal D$; otherwise `none` (stuck).
+- `eval(FORGET_REL P Q)` returns `true` if the demand profile of $Q$ is strictly below that of $P$.
+
+No occurrence identity, no transport relation, no retraction law. The IR records directions of change in witnessed capacity, not recovery of particular tokens.
+
+Lowering preserves satisfaction verdicts: if `lower(P)` satisfies `lower(d)` in the IR, then $P\models d$ in the mathematical stratum.
+
+</details>
+
+---
+
+# Required conclusion
+
+### 1. Derived structure
+- Under the initial data alone: no nontrivial object-level operations or relations are forced.
+- Under an admitted demand family $\mathcal D$: the preorder $\preceq_{\mathcal D}$ and its strict part $\prec_{\mathcal D}$ are derived.
+- Demand continuity is built into the preorder by definition.
+- Metalanguage-only: reflexivity, transitivity, irreflexivity, asymmetry of the derived relations.
+
+### 2. Independently admitted structure
+- The demand family $\mathcal D$ and the satisfaction relation $\models$.
+- The demand-formation rule mapping witnessed distinctions to demands (if one wants endogenous demand generation).
+- The non-terminality / extension policy (negative verdicts trigger extension).
+- The demand profiles used to compare presentations.
+
+Not derivable and not admitted: pole correspondence, transport relation, occurrence identity, retraction law, composition, identity, quotient, semiring, category, normal form, unique `Lift` result, structural extension beyond demand-profile increase.
+
+### 3. Proved obstructions
+- Demand profiles are coarse: structurally distinct presentations can be $\equiv_{\mathcal D}$-equivalent (e.g., path vs. disjoint union with profile $110$).
+- $\prec_{\mathcal D}$ does not select a unique $Q$ for a given $P$.
+- Obstruction alone does not generate a positive demand; a negative verdict $P\not\models\delta$ does not specify $\delta'$.
+- Non-terminality is not derivable: an unmet demand can be recorded and the system can halt coherently.
+- Demand-formation rule $w\mapsto\delta_w$ is not derivable from the witnessed distinction alone.
+
+### 4. Forgotten structure
+- Whether $Q$ structurally contains or extends $P$ is forgotten by the demand-profile preorder.
+- Token identity and occurrence continuity are absent by construction.
+- Provenance of which witness drove which demand is forgotten unless the demand-formation rule retains it.
+- All contexts, futures, global states, observer memories, and external containers are absent by construction.
+
+---
+
+## Implications for Aleph IR and One
+
+No compatibility claim is made. The established result is that `Lift` and `Forget` can be treated as relational directions of change in an admitted demand preorder, but this requires independently admitting the demand family, the satisfaction relation, and (for endogenous demand) a demand-formation rule plus extension policy. Obstruction alone does not generate demand. Any claimed fulfilment of Aleph IR or One contracts requires their independent formal specifications and would be an extension, not a consequence of the initial witnessed distinction.
 

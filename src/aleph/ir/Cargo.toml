@@ -4,8 +4,18 @@ version = "0.1.0"
 edition = "2021"
 publish = false
 license = "MIT OR Apache-2.0"
-description = "Production Rust for the omega_engine_one_aleph_ir component-boundary check."
+description = "Aleph IR computational engine: outcome contracts, component-boundary check, expression DAG hash-consing, and partial One.AbsorbedExpr view."
 
 [lib]
 name = "aleph_ir"
 path = "src/lib.rs"
+
+[[bin]]
+name = "aleph-ir"
+path = "src/bin/aleph_ir.rs"
+
+[dependencies]
+libsqlite3-sys = { version = "0.30.1", features = ["bundled"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = { version = "1.0", features = ["arbitrary_precision", "unbounded_depth"] }
+sha2 = "0.10"
