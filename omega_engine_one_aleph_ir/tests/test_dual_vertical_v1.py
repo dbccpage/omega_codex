@@ -615,6 +615,148 @@ class TestDualVerticalV1(unittest.TestCase):
             self.assertNotIn("sorry", text, f"unexpected sorry in {path}")
             self.assertIn(mod_name, lakefile, f"{mod_name} missing from lakefile.toml")
 
+    def test_dv_r09_existing_sig_missing_deps_refuses(self) -> None:
+        row = {
+            "module": "M",
+            "name": "M.thm",
+            "kind": "theorem",
+            "type_tree": ["c", [None, "Nat"], []],
+            "body_tree": None,
+            "deps_type": ["Dep.A", "Dep.B"],
+            "deps_body": [],
+        }
+        jsonl = (json.dumps(row) + "\n").encode("utf-8")
+        with tempfile.TemporaryDirectory() as td:
+            db = Path(td) / "sig_no_deps.sqlite"
+            self.assertEqual(
+                engine_client.ingest(db, jsonl_bytes=jsonl, compiler="4.33.0", package="pkg").outcome,
+                "accepted",
+            )
+            conn = sqlite3.connect(str(db))
+            try:
+                conn.execute("DELETE FROM decl_dep")
+                conn.commit()
+            finally:
+                conn.close()
+
+            fam = engine_client.analyze_families(db)
+            self.assertEqual(fam.outcome, "refused")
+            self.assertEqual(fam.payload["code"], "incomplete-index-coverage")
+            dep = engine_client.query_deps(db, "M.thm")
+            self.assertEqual(dep.outcome, "refused")
+            self.assertEqual(dep.payload["code"], "incomplete-index-coverage")
+
+    def test_dv_r10_backfill_repairs_missing_deps_despite_existing_sig(self) -> None:
+        row = {
+            "module": "M",
+            "name": "M.thm",
+            "kind": "theorem",
+            "type_tree": ["c", [None, "Nat"], []],
+            "body_tree": None,
+            "deps_type": ["Dep.A", "Dep.B"],
+            "deps_body": [],
+        }
+        jsonl = (json.dumps(row) + "\n").encode("utf-8")
+        with tempfile.TemporaryDirectory() as td:
+            db = Path(td) / "repair_deps.sqlite"
+            self.assertEqual(
+                engine_client.ingest(db, jsonl_bytes=jsonl, compiler="4.33.0", package="pkg").outcome,
+                "accepted",
+            )
+            conn = sqlite3.connect(str(db))
+            try:
+                conn.execute("DELETE FROM decl_dep")
+                conn.commit()
+            finally:
+                conn.close()
+
+            bf = engine_client.backfill(db)
+            self.assertEqual(bf.outcome, "accepted")
+            self.assertEqual(bf.payload["declarations_scanned"], 1)
+            self.assertEqual(bf.payload["sigs_inserted"], 0)
+            self.assertEqual(bf.payload["deps_inserted"], 2)
+            self.assertTrue(bf.payload["index_coverage_complete"])
+
+            fam = engine_client.analyze_families(db)
+            self.assertEqual(fam.outcome, "accepted")
+            self.assertEqual(fam.payload["total_dep_edges"], 2)
+
+            bf2 = engine_client.backfill(db)
+            self.assertEqual(bf2.outcome, "accepted")
+            self.assertEqual(bf2.payload["declarations_scanned"], 0)
+            self.assertEqual(bf2.payload["deps_inserted"], 0)
+            self.assertTrue(bf2.payload["index_coverage_complete"])
+
+    def test_dv_r11_dependency_free_decl_passes_coverage(self) -> None:
+        row = {
+            "module": "M",
+            "name": "M.leaf",
+            "kind": "axiom",
+            "type_tree": ["sort", ["0"]],
+            "body_tree": None,
+            "deps_type": [],
+            "deps_body": [],
+        }
+        jsonl = (json.dumps(row) + "\n").encode("utf-8")
+        with tempfile.TemporaryDirectory() as td:
+            db = Path(td) / "zero_deps.sqlite"
+            self.assertEqual(
+                engine_client.ingest(db, jsonl_bytes=jsonl, compiler="4.33.0", package="pkg").outcome,
+                "accepted",
+            )
+            fam = engine_client.analyze_families(db)
+            self.assertEqual(fam.outcome, "accepted")
+            self.assertTrue(fam.payload["index_coverage_complete"])
+            self.assertEqual(fam.payload["total_dep_edges"], 0)
+
+            dep = engine_client.query_deps(db, "M.leaf")
+            self.assertEqual(dep.outcome, "accepted")
+            self.assertTrue(dep.payload["index_coverage_complete"])
+            self.assertEqual(dep.payload["edges"], [])
+
+    def test_dv_r12_equal_dep_count_different_set_refuses_and_backfill_repairs(self) -> None:
+        row = {
+            "module": "M",
+            "name": "M.thm",
+            "kind": "theorem",
+            "type_tree": ["c", [None, "Nat"], []],
+            "body_tree": None,
+            "deps_type": ["Dep.A", "Dep.B"],
+            "deps_body": [],
+        }
+        jsonl = (json.dumps(row) + "\n").encode("utf-8")
+        with tempfile.TemporaryDirectory() as td:
+            db = Path(td) / "dep_mismatch.sqlite"
+            self.assertEqual(
+                engine_client.ingest(db, jsonl_bytes=jsonl, compiler="4.33.0", package="pkg").outcome,
+                "accepted",
+            )
+            conn = sqlite3.connect(str(db))
+            try:
+                conn.execute("UPDATE decl_dep SET target_name='Dep.C' WHERE target_name='Dep.B'")
+                conn.commit()
+            finally:
+                conn.close()
+
+            fam_ref = engine_client.analyze_families(db)
+            self.assertEqual(fam_ref.outcome, "refused")
+            self.assertEqual(fam_ref.payload["code"], "incomplete-index-coverage")
+            dep_ref = engine_client.query_deps(db, "M.thm")
+            self.assertEqual(dep_ref.outcome, "refused")
+            self.assertEqual(dep_ref.payload["code"], "incomplete-index-coverage")
+
+            bf = engine_client.backfill(db)
+            self.assertEqual(bf.outcome, "accepted")
+            self.assertEqual(bf.payload["declarations_scanned"], 1)
+            self.assertTrue(bf.payload["index_coverage_complete"])
+
+            dep_ok = engine_client.query_deps(db, "M.thm")
+            self.assertEqual(dep_ok.outcome, "accepted")
+            names = {n["name"] for n in dep_ok.payload["node_details"]}
+            self.assertIn("Dep.A", names)
+            self.assertIn("Dep.B", names)
+            self.assertNotIn("Dep.C", names)
+
 
 if __name__ == "__main__":
     unittest.main()
