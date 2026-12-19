@@ -106,6 +106,100 @@ theorem second_axis_has_no_unit_split :
   injection hsplit with h0 _h1
   omega
 
+
+/-! ## Wave 2 (papers 030/040): maximal versus greatest, compat closure
+
+AuthorityEffect: None.  Finite/abstract residue only: no Hahn-Banach,
+Haar measure, Minkowski correspondence, or continuum `SO(k)` is imported.
+"Maximal symmetry" in 030 is the *greatest* monoid `M = End_b(V)`;
+order reversal then gives the *least* admissible gauge class.  A maximal
+admissible class need not be greatest, and need not be unique. -/
+
+/-- Greatest symmetry monoid gives the least gauge class: any antitone
+assignment `GaugeClass` (030 Corollary 1 order reversal, as hypothesis)
+sends a monoid containing every other to a class contained in every
+other.  This is a statement about the greatest monoid, not about a
+maximal gauge. -/
+theorem greatest_monoid_least_gauge_class {Monoid Gauge : Type}
+    (GaugeClass : Monoid → Gauge → Prop) (Sub : Monoid → Monoid → Prop)
+    (antitone : ∀ {M₁ M₂ : Monoid}, Sub M₁ M₂ →
+      ∀ j : Gauge, GaugeClass M₂ j → GaugeClass M₁ j)
+    (Mtop : Monoid) (greatest : ∀ M : Monoid, Sub M Mtop)
+    (M : Monoid) (j : Gauge) (hj : GaugeClass Mtop j) :
+    GaugeClass M j :=
+  antitone (greatest M) j hj
+
+/-- Maximal admissible families need not be greatest, and there need
+not be a greatest admissible family at all.  Admissibility here is
+"not both marks"; the two singleton families are each maximal,
+incomparable, and no admissible family contains both.  Hence
+"maximal" cannot be promoted to "greatest" (030 endpoint language
+must keep the two apart). -/
+theorem maximal_admissible_not_greatest :
+    ∃ (Adm : (Bool → Prop) → Prop) (F G : Bool → Prop),
+      Adm F ∧ Adm G ∧
+      (∀ H : Bool → Prop, Adm H → (∀ x, F x → H x) → ∀ x, H x → F x) ∧
+      (∀ H : Bool → Prop, Adm H → (∀ x, G x → H x) → ∀ x, H x → G x) ∧
+      ¬ (∀ x, G x → F x) ∧
+      ¬ ∃ H : Bool → Prop, Adm H ∧ (∀ x, F x → H x) ∧ (∀ x, G x → H x) := by
+  refine ⟨fun H => ¬ (H true ∧ H false), fun x => x = true,
+    fun x => x = false, ?_, ?_, ?_, ?_, ?_, ?_⟩
+  · intro h; exact Bool.noConfusion h.2
+  · intro h; exact Bool.noConfusion h.1
+  · intro H hH hFH x hx
+    cases x with
+    | true => rfl
+    | false => exact absurd ⟨hFH true rfl, hx⟩ hH
+  · intro H hH hGH x hx
+    cases x with
+    | false => rfl
+    | true => exact absurd ⟨hx, hGH false rfl⟩ hH
+  · intro h; exact Bool.noConfusion (h false rfl)
+  · rintro ⟨H, hH, hF, hG⟩
+    exact hH ⟨hF true rfl, hG false rfl⟩
+
+/-- M-compatibility (030 condition 4, in the inline form used by
+`direction_independence`) is closed under composition when the
+outer declared bound is nonnegative.  The composite bound is the
+product bound; identifying it with a declared bound for a composite
+monoid element additionally needs submultiplicativity of `opNorm`,
+which compatibility for generators alone does not give. -/
+theorem compat_comp {V Endo : Type} (j : V → Int)
+    (apply : Endo → V → V) (opNorm : Endo → Int)
+    (hcompat : ∀ (T : Endo) (x : V), j (apply T x) ≤ opNorm T * j x)
+    (S T : Endo) (hS : 0 ≤ opNorm S) (x : V) :
+    j (apply S (apply T x)) ≤ (opNorm S * opNorm T) * j x := by
+  calc j (apply S (apply T x)) ≤ opNorm S * j (apply T x) :=
+        hcompat S (apply T x)
+    _ ≤ opNorm S * (opNorm T * j x) :=
+        Int.mul_le_mul_of_nonneg_left (hcompat T x) hS
+    _ = (opNorm S * opNorm T) * j x := (Int.mul_assoc _ _ _).symm
+
+theorem compat_scale {V Endo : Type} (j : V → Int)
+    (apply : Endo → V → V) (opNorm : Endo → Int)
+    (hcompat : ∀ (T : Endo) (x : V), j (apply T x) ≤ opNorm T * j x)
+    {c : Int} (hc : 0 ≤ c) (T : Endo) (x : V) :
+    (fun y => c * j y) (apply T x) ≤ opNorm T * (fun y => c * j y) x := by
+  show c * j (apply T x) ≤ opNorm T * (c * j x)
+  have h := Int.mul_le_mul_of_nonneg_left (hcompat T x) hc
+  calc c * j (apply T x) ≤ c * (opNorm T * j x) := h
+    _ = opNorm T * (c * j x) := by rw [← Int.mul_assoc, Int.mul_comm c (opNorm T), Int.mul_assoc]
+
+/-- Literal uniqueness fails already for the identity action:
+`j` and `2j` are both compatible and distinct. -/
+theorem compat_not_literal_unique :
+    (∀ x : Int, (fun y : Int => y.natAbs) x ≤ 1 * (fun y : Int => y.natAbs) x) ∧
+    (∀ x : Int, (fun y : Int => 2 * y.natAbs) x ≤
+      1 * (fun y : Int => 2 * y.natAbs) x) ∧
+    (1 : Int).natAbs ≠ 2 * (1 : Int).natAbs := by
+  refine ⟨fun x => by simp, fun x => by simp, by decide⟩
+
+#print axioms greatest_monoid_least_gauge_class
+#print axioms maximal_admissible_not_greatest
+#print axioms compat_comp
+#print axioms compat_scale
+#print axioms compat_not_literal_unique
+
 #print axioms direction_independence
 #print axioms gauge_proportional_of_split
 #print axioms uniform_weight_of_orbit

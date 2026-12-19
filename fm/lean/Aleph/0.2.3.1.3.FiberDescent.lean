@@ -55,6 +55,18 @@ this piece -- see the campaign ledger fence):
 4. The stop-bit pigeonhole: a report `Fin (n+1) → Fin n` collides, so any
    injective demand is obstructed; sharpness at `Fin n → Fin n` by the
    identity report.
+5. The smallest joint Schur-residual obstruction (Track D CM-P-03):
+   zero diagonal residuals with a nonzero cross-residual `δ` give
+   determinant `-δ * δ < 0` and an indefinite scalar form
+   `2 * δ * x * y`, so separate (diagonal) redundancy does not imply
+   joint redundancy. PSD companion: a scalar form
+   `a * x * x + 2 * r * x * y + c * y * y` nonnegative on all integer
+   pairs with a zero diagonal entry (`a = 0`, resp. `c = 0`) forces
+   the cross-entry `r = 0`; hence the zero-diagonal residual block
+   with `r ≠ 0` is not PSD (not jointly Euclidean-realizable as a
+   Gram/Schur residual), however admissible each diagonal entry is
+   separately. Scalar `Int` entries only; no matrix, Gram,
+   Schur-congruence, Sylvester, or signature theorem is stated here.
 
 Terms: carrier, report, and demand are supplied. No analytic, quantum,
 stochastic, or continuum claim is made. This module does not establish
@@ -571,10 +583,143 @@ theorem sufficient_not_constant_within_answer_classes :
     cases this
 
 
+
+/-! ## 5. Joint Schur residual: separate redundancy is not joint
+
+Finite scalar-entry form of the Track D CM-P-03 hidden-null example
+(`experiments/012_gr_sr_gm_bell_aleph_one/paper.md`): retained table
+`diag(9, 16)`, cross-vectors `(9, 16)` and `(9, -16)`, diagonal entries
+`25`, recorded cross-entry `-6` against the joint-redundancy prediction
+`-7`. The quotients in `uᵀ diag(9,16)⁻¹ u = 81/9 + 256/16` are entered
+through the exact integer identities `81 = 9 * 9` and `256 = 16 * 16`,
+so the diagonal residuals are `25 - (9 + 16) = 0` and the cross-residual
+is `-6 - (9 - 16) = 1`. No rational division, matrix type, Gram
+realization, Schur-complement congruence, or signature claim is
+formalized; those stay Terms of the paper statement. The boundary case
+is the predicted cross-entry `-7`, whose cross-residual is `0`.
+
+PSD companion (Track D repair): separate admissibility of the two
+diagonal residuals does not give joint realizability. If the scalar
+form `a * x * x + 2 * r * x * y + c * y * y` is nonnegative on every
+integer pair (the scalar PSD condition, checked on integer pairs
+only -- a weaker hypothesis than nonnegativity on all rational or
+real pairs, and already enough to force the conclusion) and one
+diagonal entry vanishes, then the cross-entry vanishes. Applied to
+the residual block with both diagonal entries `0`, a nonzero
+cross-residual is therefore not PSD. This is the scalar-entry shadow
+of "a PSD block with a zero diagonal entry has zero row/column";
+no matrix or Gram type, and no rational/real PSD theory, is stated.
+-/
+
+/-- A `2 × 2` residual block with zero diagonal entries and nonzero
+cross-residual `δ` (scalar entries `0, δ, δ, 0`) has negative
+determinant `0 * 0 - δ * δ`, and its scalar form `2 * δ * x * y` is
+indefinite: neither everywhere nonnegative nor everywhere
+nonpositive. Zero diagonal residuals therefore do not certify joint
+redundancy when the cross-residual is nonzero. -/
+theorem joint_schur_residual_zero_diag_obstruction (δ : Int) (hδ : δ ≠ 0) :
+    (0 * 0 - δ * δ : Int) < 0 ∧
+    ¬ (∀ x y : Int, 0 ≤ 2 * δ * x * y) ∧
+    ¬ (∀ x y : Int, 2 * δ * x * y ≤ 0) := by
+  have hpos : 0 < δ * δ := by
+    rcases Int.lt_or_gt_of_ne hδ with h | h
+    · exact Int.mul_pos_of_neg_of_neg h h
+    · exact Int.mul_pos h h
+  refine ⟨by omega, ?_, ?_⟩ <;> intro h
+  · have h1 := h 1 1
+    have h2 := h 1 (-1)
+    omega
+  · have h1 := h 1 1
+    have h2 := h 1 (-1)
+    omega
+
+/-- CM-P-03 concrete entries: both diagonal Schur residuals vanish,
+the cross-residual is `1`, the joint residual determinant is `-1`,
+the form takes values `2` and `-2`, and the boundary cross-entry `-7`
+(predicted by joint redundancy) would give cross-residual `0`. -/
+theorem cm_p_03_joint_schur_residual :
+    (81 : Int) = 9 * 9 ∧ (256 : Int) = 16 * 16 ∧
+    25 - (9 + 16) = 0 ∧
+    -6 - (9 - 16) = 1 ∧
+    (0 * 0 - 1 * 1 : Int) = -1 ∧
+    2 * 1 * 1 * 1 = 2 ∧ 2 * 1 * 1 * (-1) = -2 ∧
+    -7 - (9 - 16) = 0 := by
+  decide
+
+/-- PSD companion, left diagonal: if the scalar form
+`a * x * x + 2 * r * x * y + c * y * y` is nonnegative on all integer
+pairs and the left diagonal entry `a` is `0`, the cross-entry `r` is
+`0`. Proof: at `y = 1` the form is `2 * r * x + c`; taking
+`x = ±(c.natAbs + 1)` with the sign opposing `r` makes it negative
+unless `r = 0`, since `|r| ≥ 1` for nonzero integer `r`. -/
+theorem psd_zero_diag_forces_zero_cross {a c r : Int}
+    (hpsd : ∀ x y : Int, 0 ≤ a * x * x + 2 * r * x * y + c * y * y)
+    (ha : a = 0) : r = 0 := by
+  by_cases hr : r = 0
+  · exact hr
+  · exfalso
+    have hc : c ≤ (c.natAbs : Int) := Int.le_natAbs
+    have hK : (0 : Int) ≤ (c.natAbs : Int) + 1 := by omega
+    rcases Int.lt_or_gt_of_ne hr with hneg | hpos
+    · -- `r ≤ -1`: evaluate at `(c.natAbs + 1, 1)`.
+      have h := hpsd ((c.natAbs : Int) + 1) 1
+      simp [ha] at h
+      have hmul : r * ((c.natAbs : Int) + 1) ≤ -((c.natAbs : Int) + 1) := by
+        have hle := Int.mul_le_mul_of_nonneg_right (a := r) (b := -1)
+          (c := (c.natAbs : Int) + 1) (by omega) hK
+        simpa using hle
+      rw [Int.mul_assoc] at h
+      omega
+    · -- `r ≥ 1`: evaluate at `(-(c.natAbs + 1), 1)`.
+      have h := hpsd (-((c.natAbs : Int) + 1)) 1
+      simp [ha] at h
+      have hmul : (c.natAbs : Int) + 1 ≤ r * ((c.natAbs : Int) + 1) := by
+        have hle := Int.mul_le_mul_of_nonneg_right (a := 1) (b := r)
+          (c := (c.natAbs : Int) + 1) (by omega) hK
+        simpa using hle
+      rw [Int.mul_neg, Int.mul_assoc] at h
+      omega
+
+/-- PSD companion, right diagonal (symmetric form): nonnegativity on
+all integer pairs with the right diagonal entry `c = 0` likewise
+forces the cross-entry `r = 0`; proved by symmetry from the left-diagonal theorem (exchange `x ↔ y`, `a ↔ c`). -/
+theorem psd_zero_diag_right_forces_zero_cross {a c r : Int}
+    (hpsd : ∀ x y : Int, 0 ≤ a * x * x + 2 * r * x * y + c * y * y)
+    (hc : c = 0) : r = 0 := by
+  -- Symmetry: exchange `x ↔ y` and `a ↔ c`, reducing to the left
+  -- diagonal theorem `psd_zero_diag_forces_zero_cross`.
+  refine psd_zero_diag_forces_zero_cross (a := c) (c := a) ?_ hc
+  intro x y
+  have h := hpsd y x
+  have hcross : 2 * r * x * y = 2 * r * y * x := by
+    rw [Int.mul_assoc (2 * r) x y, Int.mul_comm x y, ← Int.mul_assoc]
+  rw [hcross]
+  omega
+
+/-- Joint residual block, PSD direction: if the zero-diagonal
+residual form `2 * r * x * y` (scalar entries `0, r, r, 0`) is
+nonnegative on all integer pairs, the cross-residual `r` is `0`.
+Separate (diagonal) redundancy therefore does not certify joint
+realizability: joint PSD is exactly what forces the cross-term. -/
+theorem joint_residual_psd_forces_zero_cross {r : Int}
+    (hpsd : ∀ x y : Int, 0 ≤ 0 * x * x + 2 * r * x * y + 0 * y * y) :
+    r = 0 :=
+  psd_zero_diag_forces_zero_cross hpsd rfl
+
+/-- Joint residual block, contrapositive: a zero-diagonal residual
+with nonzero cross-residual `r` is not PSD -- its scalar form is not
+nonnegative on all integer pairs, so it is not jointly
+Euclidean-realizable as a Gram/Schur residual, even though each
+diagonal residual vanishes separately. -/
+theorem joint_residual_not_psd_of_cross_ne_zero {r : Int} (hr : r ≠ 0) :
+    ¬ (∀ x y : Int, 0 ≤ 0 * x * x + 2 * r * x * y + 0 * y * y) :=
+  fun h => hr (joint_residual_psd_forces_zero_cross h)
+
 /-! ## Axiom audit (complete)
 
-`#print axioms` for every theorem in this file (36 theorems).
-Output captured in `ProjectionObstruction/AXIOM_AUDIT.txt`.
+`#print axioms` for every public theorem in this file (42 theorems;
+the 2 private `List.any` helpers are audited in the same capture).
+Output captured in `Discovery/ProjectionObstruction/TRACK_D_AXIOM_AUDIT.txt`.
 -/
 
 #print axioms fiberConstant_of_factors
@@ -620,5 +765,12 @@ Output captured in `ProjectionObstruction/AXIOM_AUDIT.txt`.
 #print axioms minimally_sufficient_iff_kernel_eq
 
 #print axioms sufficient_not_constant_within_answer_classes
+
+#print axioms joint_schur_residual_zero_diag_obstruction
+#print axioms cm_p_03_joint_schur_residual
+#print axioms psd_zero_diag_forces_zero_cross
+#print axioms psd_zero_diag_right_forces_zero_cross
+#print axioms joint_residual_psd_forces_zero_cross
+#print axioms joint_residual_not_psd_of_cross_ne_zero
 
 end Aleph.Discovery.FiberDescent
