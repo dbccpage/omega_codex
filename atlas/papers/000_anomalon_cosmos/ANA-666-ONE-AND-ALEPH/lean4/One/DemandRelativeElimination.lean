@@ -405,9 +405,9 @@ theorem iter_add {α : Type} (f : α → α) (m n : Nat) (x : α) :
 
 theorem iter_mul_fixed {α : Type} (f : α → α) {k : Nat} {x : α}
     (h : iter f k x = x) : ∀ m, iter f (m * k) x = x
-  | 0 => rfl
+  | 0 => by rw [Nat.zero_mul]; rfl
   | m + 1 => by
-      rw [Nat.succ_mul, Nat.add_comm, iter_add, h, iter_mul_fixed f h m]
+      rw [Nat.succ_mul, iter_add, h, iter_mul_fixed f h m]
 
 /-- R19: Injective map with invariant closure recovers membership. -/
 theorem membership_recovery {U : Type} (Φ : U → U) (M : U → Prop)
@@ -455,9 +455,9 @@ theorem swapFin_invol {n : Nat} (a b x : Fin n) :
   unfold swapFin
   by_cases h₁ : x = a
   · subst h₁
-    by_cases h₂ : b = a
+    by_cases h₂ : b = x
     · subst h₂; simp
-    · simp [h₂]
+    · simp
   · by_cases h₂ : x = b
     · subst h₂; simp [h₁]
     · simp [h₁, h₂]
@@ -476,8 +476,9 @@ theorem fin_inj_surj : ∀ {n : Nat} (f : Fin n → Fin n),
       have val_lt_of_ne_last : ∀ z : Fin (n + 1), z ≠ last → z.val < n := by
         intro z hz
         have hle : z.val ≤ n := Nat.le_of_lt_succ z.isLt
-        by_contra hn
-        exact hz (Fin.ext (by omega))
+        rcases Nat.eq_or_lt_of_le hle with heq | hlt
+        · exact False.elim (hz (Fin.ext heq))
+        · exact hlt
       by_cases hy : y = f last
       · exact ⟨last, hy.symm⟩
       · let g : Fin (n + 1) → Fin (n + 1) := fun x => swapFin (f last) last (f x)
@@ -488,21 +489,31 @@ theorem fin_inj_surj : ∀ {n : Nat} (f : Fin n → Fin n),
           intro i heq
           have hi := hginj (emb i) last (heq.trans hglast.symm)
           exact (Nat.ne_of_lt i.isLt) (congrArg Fin.val hi)
-        let g' : Fin n → Fin n := fun i => ⟨(g (emb i)).val, val_lt_of_ne_last _ (hgne i)⟩
+        let g' : Fin n → Fin n := fun i => ⟨(g (emb i)).val, val_lt_of_ne_last (g (emb i)) (hgne i)⟩
         have hg'inj : ∀ i j, g' i = g' j → i = j := by
           intro i j hij
-          have hge : g (emb i) = g (emb j) := Fin.ext (congrArg Fin.val hij)
-          exact Fin.ext (congrArg Fin.val (hginj _ _ hge))
+          have hv : (g' i).val = (g' j).val := congrArg Fin.val hij
+          have hge : g (emb i) = g (emb j) := Fin.ext hv
+          have hemb : (emb i).val = (emb j).val := congrArg Fin.val (hginj _ _ hge)
+          exact Fin.ext hemb
         let y' : Fin (n + 1) := swapFin (f last) last y
         have hy'ne : y' ≠ last := by
           intro heq
           have hya : y = f last := by
             have h' := congrArg (swapFin (f last) last) heq
-            simpa [y', swapFin_invol, swapFin] using h'
+            rw [swapFin_invol] at h'
+            have hswap : swapFin (f last) last last = f last := by
+              unfold swapFin
+              by_cases h : last = f last
+              · rw [if_pos h, ← h]
+              · rw [if_neg h, if_pos rfl]
+            rw [hswap] at h'
+            exact h'
           exact hy hya
-        rcases fin_inj_surj g' hg'inj ⟨y'.val, val_lt_of_ne_last _ hy'ne⟩ with ⟨x, hx⟩
+        rcases fin_inj_surj g' hg'inj ⟨y'.val, val_lt_of_ne_last y' hy'ne⟩ with ⟨x, hx⟩
         refine ⟨emb x, ?_⟩
-        exact swapFin_inj (f last) last (Fin.ext (congrArg Fin.val hx))
+        have hgx : (g' x).val = y'.val := congrArg Fin.val hx
+        exact swapFin_inj (f last) last (Fin.ext hgx)
 
 theorem finite_subset_surj_bijective {q : Nat} (Y : Fin q → Prop)
     (ψ : (y : Fin q) → Y y → Fin q)
@@ -516,9 +527,12 @@ theorem finite_subset_surj_bijective {q : Nat} (Y : Fin q → Prop)
     fun z => Classical.choose_spec (hsurj z)
   have hinv_inj : ∀ z₁ z₂, ψinv z₁ = ψinv z₂ → z₁ = z₂ := by
     intro z₁ z₂ heq
-    rcases hspec z₁ with ⟨_, e₁⟩
-    rcases hspec z₂ with ⟨_, e₂⟩
-    rw [← e₁, ← e₂, heq]
+    rcases hspec z₁ with ⟨h₁, e₁⟩
+    rcases hspec z₂ with ⟨h₂, e₂⟩
+    have hcongr : ∀ {a b : Fin q} (ha : Y a) (hb : Y b),
+        a = b → ψ a ha = ψ b hb := by
+      rintro a _ ha hb rfl; rfl
+    exact e₁.symm.trans ((hcongr h₁ h₂ heq).trans e₂)
   have hinv_surj : ∀ y, ∃ z, ψinv z = y := fin_inj_surj ψinv hinv_inj
   have hY : ∀ y, Y y := by
     intro y
@@ -528,10 +542,9 @@ theorem finite_subset_surj_bijective {q : Nat} (Y : Fin q → Prop)
   refine ⟨hY, ψinv, hspec, ?_⟩
   intro y hy
   rcases hinv_surj y with ⟨z, hz⟩
-  have hyval : ψ y hy = z := by
-    rcases hspec z with ⟨_, hzeq⟩
-    rwa [← hz] at hzeq
-  rw [hyval, hz]
+  subst hz
+  rcases hspec z with ⟨_, hzeq⟩
+  rw [hzeq]
 
 /-- Abstract subset-surjection collapse for any finite-encoded ambient type `U`:
 if `A ⊆ B ⊆ U` and `A` surjects onto `B`, then `A = B`. -/
@@ -562,8 +575,11 @@ theorem finite_subset_surj_eq {U : Type} {K : Nat}
       rw [dif_pos hAidx]
       have hu_eq : Classical.choose hAidx = a :=
         henc _ _ (Classical.choose_spec hAidx).1
-      have hΨeq : Ψ (Classical.choose hAidx) (Classical.choose_spec hAidx).2 = Ψ a haA := by
-        cases hu_eq; rfl
+      have hΨ_congr : ∀ {u₁ u₂ : U} (h₁ : A u₁) (h₂ : A u₂),
+          u₁ = u₂ → Ψ u₁ h₁ = Ψ u₂ h₂ := by
+        rintro u₁ u₂ h₁ h₂ rfl; rfl
+      have hΨeq : Ψ (Classical.choose hAidx) (Classical.choose_spec hAidx).2 = Ψ a haA :=
+        hΨ_congr _ _ hu_eq
       rw [hΨeq, hΨ, hbz]
     · have hYz : Y z := Or.inr hB
       have hnoA : ¬ (∃ u, enc u = z ∧ A u) := by
@@ -644,8 +660,8 @@ theorem infinite_closure_boundary :
       (∀ m, M m → M (Φ m)) ∧
       (∃ u, M (Φ u) ∧ ¬ M u) := by
   refine ⟨fun n => 2 * n, fun n => n % 2 = 0, ?_, ?_, ?_⟩
-  · intro x y h; omega
-  · intro m _; simp [Nat.mul_mod]
+  · intro x y h; dsimp only at h; omega
+  · intro m hm; dsimp only at hm ⊢; omega
   · exact ⟨1, by decide, by decide⟩
 
 /-!
@@ -757,7 +773,7 @@ theorem monoid_surj_implies_quotientRealizable
     dsimp only [Ψ]
     exact qRun_tr_inj_of_suff Q ρ hsuff (Classical.choose_spec hf).2
   have hM_Nρ : ∀ m, M m → Nρ m :=
-    finite_subset_surj_eq encodeVec encodeVec_inj Nρ M hNρ_M Ψ hΨ_surj
+    finite_subset_surj_eq encodeVec (fun _ _ h => encodeVec_inj h) Nρ M hNρ_M Ψ hΨ_surj
   intro k
   have hkM : M (qAct Q k) := ⟨[k], Or.inr (by simp), rfl⟩
   exact hNρ_N (qAct Q k) (hM_Nρ (qAct Q k) hkM)
@@ -1208,12 +1224,12 @@ theorem good_next_B (x y : St) (k : C) :
 
 theorem valid_rhoA : ValidTranslation true S_CA rhoA := by
   constructor
-  · intro k q hq; cases k <;> simp [rhoA, S_CA] at hq ⊢
+  · intro k q hq; cases k <;> simp_all [rhoA, S_CA]
   · intro _; exact Or.inl rfl
 
 theorem valid_rhoB : ValidTranslation true S_CB rhoB := by
   constructor
-  · intro k q hq; cases k <;> simp [rhoB, S_CB] at hq ⊢
+  · intro k q hq; cases k <;> simp_all [rhoB, S_CB]
   · intro _; exact Or.inl rfl
 
 theorem sufficient_CA : ContractA step obs true S_CA A :=
@@ -1225,22 +1241,30 @@ theorem sufficient_CB : ContractA step obs true S_CB A :=
 theorem necessary {S : C → Prop}
     (hS : ContractA step obs true S A) :
     S c ∧ (S a ∨ S b) := by
-  have hc : S c := by
-    by_contra hnc
-    exact run_obstruction_sound step obs true S A
-      (fun y => y = s0) s0 (by simp [A]) rfl
-      (by intro y k hy hk; subst y; cases k <;> simp_all [step])
-      true (by intro y hy; subst y; decide)
-      [c] (by decide) hS
-  have hab : S a ∨ S b := by
-    by_contra hn
-    have ha : ¬ S a := fun ha => hn (Or.inl ha)
-    have hb : ¬ S b := fun hb => hn (Or.inr hb)
-    exact run_obstruction_sound step obs true S A
-      (fun y => y = s1 ∨ y = s2) s1 (by simp [A]) (Or.inl rfl)
-      (by intro y k hy hk; cases k <;> simp_all [step])
-      true (by intro y hy; rcases hy with rfl | rfl <;> decide)
-      [c, a] (by decide) hS
+  have hc : S c :=
+    Classical.byContradiction fun hnc =>
+      run_obstruction_sound step obs true S A
+        (fun y => y = s0) s0 (by simp [A]) rfl
+        (by
+          intro y k hy hk
+          subst y
+          cases k <;> simp [step]
+          exact False.elim (hnc hk))
+        true (by intro y hy; subst y; decide)
+        [c] (by decide) hS
+  have hab : S a ∨ S b :=
+    Classical.byContradiction fun hn =>
+      let ha : ¬ S a := fun ha => hn (Or.inl ha)
+      let hb : ¬ S b := fun hb => hn (Or.inr hb)
+      run_obstruction_sound step obs true S A
+        (fun y => y = s1 ∨ y = s2) s1 (by simp [A]) (Or.inl rfl)
+        (by
+          intro y k hy hk
+          rcases hy with rfl | rfl <;> cases k <;> simp [step]
+          · exact False.elim (ha hk)
+          · exact False.elim (hb hk))
+        true (by intro y hy; rcases hy with rfl | rfl <;> decide)
+        [c, a] (by decide) hS
   exact ⟨hc, hab⟩
 
 theorem insufficient_C : ¬ ContractA step obs true (fun k => k = c) A := by
@@ -1283,12 +1307,15 @@ theorem exact_b_indispensable {S : C → Prop} (hb : ¬ S b)
     | cons k v ih =>
         intro hv
         have hk : S k := hv k (by simp)
-        have hks : step k s4 = s4 := by cases k <;> simp_all [step]
+        have hks : step k s4 = s4 := by
+          cases k <;> simp [step]
+          exact False.elim (hb hk)
         rw [run, hks]
         exact ih (fun q hq => hv q (by simp [hq]))
   have heq := hexact s4 trivial [b]
   have htr : run step (tr ρ [b]) s4 = s4 := by
-    simp only [tr, List.append_nil]
+    change run step (ρ b ++ []) s4 = s4
+    rw [List.append_nil]
     exact hrun (ρ b) (hvalid.1 b)
   rw [htr] at heq
   cases heq
@@ -1301,7 +1328,7 @@ def R0 (x y : St) : Prop := (x = s0 ∧ y = s0) ∨ (x = s3 ∧ y = s3)
 theorem sufficient_only_s0 :
     ContractA step obs true (fun k => k = c) (fun x => x = s0) := by
   have hvalid : ValidTranslation true (fun k => k = c) rhoC :=
-    ⟨fun k q hq => by cases k <;> simp [rhoC] at hq ⊢, fun _ => Or.inl rfl⟩
+    ⟨fun k q hq => by cases k <;> simp_all [rhoC], fun _ => Or.inl rfl⟩
   refine ⟨rhoC, hvalid, ?_⟩
   apply safe_sound step obs (fun x => x = s0) rhoC R0
   refine ⟨?_, ?_, ?_⟩
@@ -1318,23 +1345,23 @@ inductive S : Type where | z | o deriving DecidableEq
 open K S
 
 def step2 : K → S → S
-  | k, z => o | k, o => z | r, x => x
+  | K.k, S.z => S.o | K.k, S.o => S.z | K.r, x => x
 
 def obs2 : S → S := id
 
 def rho2 : K → List K
-  | k => [k] | r => [k, k]
+  | K.k => [K.k] | K.r => [K.k, K.k]
 
 theorem nonempty_identity :
-    ContractA step2 obs2 false (fun k => k = K.k) (fun _ => True) := by
-  have hv : ValidTranslation false (fun k => k = K.k) rho2 :=
-    ⟨fun k q hq => by cases k <;> simp [rho2] at hq ⊢,
-     fun k => by cases k <;> simp [rho2, AdmittedWord]⟩
+    ContractA step2 obs2 false (fun x => x = K.k) (fun _ => True) := by
+  have hv : ValidTranslation false (fun x => x = K.k) rho2 :=
+    ⟨fun x q hq => by cases x <;> simp_all [rho2],
+     fun x => by cases x <;> simp [rho2, AdmittedWord]⟩
   refine ⟨rho2, hv, ?_⟩
   apply safe_sound step2 obs2 (fun _ => True) rho2 (fun x y => x = y)
   refine ⟨fun _ _ => rfl, ?_, fun _ _ h => congrArg obs2 h⟩
-  intro x y k hxy; subst y
-  cases k <;> cases x <;> simp_all [step2, rho2, run]
+  intro x y k' hxy; subst y
+  cases k' <;> cases x <;> simp_all [step2, rho2, run]
 
 theorem nonempty_identity_cannot_be_empty :
     ¬ AdmittedWord false ([] : List K) := by
@@ -1371,7 +1398,7 @@ def I (x y : Int) : Prop := y = 2 * x
 theorem sufficient_recoding :
     ContractA step obs true S (fun n => n = 0) := by
   have hv : ValidTranslation true S rho :=
-    ⟨fun k q hq => by cases k <;> simp [rho, S] at hq ⊢, fun _ => Or.inl rfl⟩
+    ⟨fun k q hq => by cases k <;> simp_all [rho, S], fun _ => Or.inl rfl⟩
   refine ⟨rho, hv, ?_⟩
   apply safe_sound step obs (fun n => n = 0) rho I
   refine ⟨?_, ?_, ?_⟩
@@ -1410,7 +1437,7 @@ theorem no_retraction :
 
 end IntegerBoundary
 
-/-- F01, F02, F05, F06 repaired Boolean term obstructions. -/
+/-! F01, F02, F05, F06 repaired Boolean term obstructions. -/
 namespace BoolTerms
 
 inductive T : Type where
@@ -1567,41 +1594,45 @@ theorem valid_single (S' : C → Prop) (ρ : C → List C)
   ⟨hsupp, fun _ => Or.inl rfl⟩
 
 theorem sufficient_D1_A : ContractA step obs₁ true SA A := by
-  refine ⟨rhoA, valid_single SA rhoA (by intro k q hq; cases k <;> simp [rhoA, SA] at hq ⊢), ?_⟩
+  refine ⟨rhoA, valid_single SA rhoA (by intro k q hq; cases k <;> simp_all [rhoA, SA]), ?_⟩
   apply safe_sound step obs₁ A rhoA (fun x y => obs₁ x = obs₁ y)
   refine ⟨fun _ _ => rfl, ?_, fun _ _ h => h⟩
   intro x y k hxy; cases k <;> cases x <;> cases y <;> simp_all [step, rhoA, run, obs₁]
 
 theorem sufficient_D1_B : ContractA step obs₁ true SB A := by
-  refine ⟨rhoB₁, valid_single SB rhoB₁ (by intro k q hq; cases k <;> simp [rhoB₁, SB] at hq ⊢), ?_⟩
+  refine ⟨rhoB₁, valid_single SB rhoB₁ (by intro k q hq; cases k <;> simp_all [rhoB₁, SB]), ?_⟩
   apply safe_sound step obs₁ A rhoB₁ (fun x y => obs₁ x = obs₁ y)
   refine ⟨fun _ _ => rfl, ?_, fun _ _ h => h⟩
   intro x y k hxy; cases k <;> cases x <;> cases y <;> simp_all [step, rhoB₁, run, obs₁]
 
 theorem sufficient_D2_B : ContractA step obs₂ true SB A := by
-  refine ⟨rhoB₂, valid_single SB rhoB₂ (by intro k q hq; cases k <;> simp [rhoB₂, SB] at hq ⊢), ?_⟩
+  refine ⟨rhoB₂, valid_single SB rhoB₂ (by intro k q hq; cases k <;> simp_all [rhoB₂, SB]), ?_⟩
   apply safe_sound step obs₂ A rhoB₂ (fun x y => obs₂ x = obs₂ y)
   refine ⟨fun _ _ => rfl, ?_, fun _ _ h => h⟩
   intro x y k hxy; cases k <;> cases x <;> cases y <;> simp_all [step, rhoB₂, run, obs₂]
 
 theorem sufficient_D2_C : ContractA step obs₂ true SC A := by
-  refine ⟨rhoC, valid_single SC rhoC (by intro k q hq; cases k <;> simp [rhoC, SC] at hq ⊢), ?_⟩
+  refine ⟨rhoC, valid_single SC rhoC (by intro k q hq; cases k <;> simp_all [rhoC, SC]), ?_⟩
   apply safe_sound step obs₂ A rhoC (fun x y => obs₂ x = obs₂ y)
   refine ⟨fun _ _ => rfl, ?_, fun _ _ h => h⟩
   intro x y k hxy; cases k <;> cases x <;> cases y <;> simp_all [step, rhoC, run, obs₂]
 
 theorem insufficient_joint_B : ¬ ContractA step obsJoint true SB A := by
-  apply run_obstruction_sound step obsJoint true SB A
+  refine run_obstruction_sound step obsJoint true SB A
     (fun x => x = s0 ∨ x = s3) s0 (by simp [A]) (Or.inl rfl)
-  · intro y k hy hk; cases k <;> simp_all [step]
-  · exact 1
+    ?_ 1 ?_ [a] (by decide)
+  · intro y k hy hk
+    rcases hy with rfl | rfl <;> cases k <;> simp_all [SB, step]
   · intro y hy; rcases hy with rfl | rfl <;> decide
-  · exact [a]
-  · decide
 
 theorem sufficient_joint_AC : ContractA step obsJoint true SAC A := by
   refine ⟨rhoAC, valid_single SAC rhoAC
-    (by intro k q hq; cases k <;> simp [rhoAC, SAC] at hq ⊢), ?_⟩
+    (by
+      intro k q hq
+      cases k <;> simp [rhoAC] at hq
+      · subst hq; trivial
+      · rcases hq with rfl | rfl <;> trivial
+      · subst hq; trivial), ?_⟩
   apply safe_sound step obsJoint A rhoAC (fun x y => x = y)
   refine ⟨fun _ _ => rfl, ?_, fun _ _ h => congrArg obsJoint h⟩
   intro x y k hxy; subst y
