@@ -9,7 +9,7 @@ Advance **Vertical A** (corpus acquisition, canonical expression DAG ingestion, 
 ### Baseline Grounding (Observed in Repository)
 
 | Asset / Location | Toolchain | Observed State | Implication for This Slice |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `fm/lean/Aleph` | `v4.33.0` | `1,106` `.lean` files (`812` flat numbered from `0.0.0.0.0.PreMark.lean` / `0.0.0.0.0.Mark.lean`; `301` in 5 subfolders: `AlephExternal`, `Sciences`, `Discovery`, `Woland`, `Education`). **No `MinusOne` file yet.** | Root flat address `0.0.0.0.0` can host `0.0.0.0.0.MinusOne.lean`; all new reconstruction modules stay flat with zero new subfolders. |
 | `fm/lean/.lake/build/lib/lean` | `v4.33.0` | `1,000` `.olean`s (`802` under `Aleph/`: **`661` live source-matched + `141` stale pre-rename orphans** such as `Aleph/000_000_Mark`, `Aleph/ANA000/*`; plus `198` non-Aleph `.olean`s). | Previous C03 (`55,060` decls) included 141 orphan `.olean`s, inflating duplicates. Must filter live vs orphan explicitly. |
 | `atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4/One` | `v4.33.0` | `35+` precompiled `.olean`s (`0.0.MinusOne` through `7.5.GenesisSupplyErasure`), including zero-axiom `0.0.MinusOne.lean` (`1,088` lines) and `4.0.ConstructiveSynthesis.lean` (`2,590` lines). **Working tree has pre-existing staged deletions and untracked files here — leave untouched.** | Read-only export of `One` `.olean`s into Vertical A; consolidate core `MinusOne` into `fm/lean/Aleph/` without modifying `ANA-666-ONE-AND-ALEPH/`. |
@@ -44,14 +44,17 @@ flowchart LR
 ## Decisions Requiring Sign-Off Before Execution
 
 ### Q1. Foundational ordering (`MinusOne → PreMark → Mark`) vs existing `4.0.ConstructiveSynthesis.lean`
+
 - **Observation:** The brief places `MinusOne` before `PreMark` and `PreMark` before `Mark`, while `ANA-666-ONE-AND-ALEPH/lean4/One/4.0.ConstructiveSynthesis.lean` currently places `SubMinusOne` (`PreMark.Read`, `EmptyCarrier`, `Mark`) *below* `MinusOne`, and `fm/lean/Aleph/` has no `MinusOne` file yet.
 - **Recommended default:** Add flat `fm/lean/Aleph/0.0.0.0.0.MinusOne.lean` (`Init` only, zero axioms, no imports from `PreMark`/`Mark`). In the reconstruction module, establish the exact constructive bridge from `MinusOne` upward to `PreMark`/`Mark`/`Relation`/`Obstruction`, explicitly recording whether `PreMark.Read` reduces to `MinusOne` or requires an independent polymorphic host-reading term. Leave existing `0.0.0.0.0.PreMark.lean` and `0.0.0.0.0.Mark.lean` unbroken.
 
 ### Q2. Scope of Section B6 (eliminating historical namespaces and subfolders in `fm/lean/Aleph/`)
+
 - **Observation:** `fm/lean/Aleph/` currently holds `301` tracked `.lean` files across 5 subfolders (`AlephExternal`, `Sciences`, `Discovery`, `Woland`, `Education`) referenced by `fm/lean/lakefile.toml`, and workspace rules prohibit unapproved bulk deletions.
 - **Recommended default:** Strictly obey **no new subfolders** (both new Lean files go flat into `fm/lean/Aleph/`), leave existing tracked subfolders and pre-existing `ANA-666-ONE-AND-ALEPH/` working-tree edits untouched during this slice, and produce a **machine-checked B6 Elimination & Absorption Ledger** (covering the `141` orphan `.olean`s, duplicate `SignedDifference`/`BalanceCompletion`/`LggrI*` families, and PREGEN/SN/MSS-N/GEN/Symbol Game/Eschaton namespaces with earliest justified flat addresses) ready for an explicitly authorized deletion PR.
 
 ### Q3. Bounded multi-toolchain corpora in Work Package A
+
 - **Recommended default:**
   - **`C03-clean` (`v4.33.0`):** `661` live source-matched `Aleph` `.olean`s + `35` `One` `.olean`s (excluding the `141` orphan `.olean`s, logged separately).
   - **`C01-proofs` (`v4.33.0`, `--include-proofs`):** ~25 core `Aleph` (`0.0.0.0.*`–`0.0.2.*`, `0.1.1.*`, `0.4.1.13.10`, `0.4.4.0.67`) + core `One` (`0.0.MinusOne`, `1.0.Core`, `1.2.AlephIR`) modules with full theorem proof bodies ingested.
@@ -122,28 +125,36 @@ flowchart LR
 ## Verification Plan (Scoped, Sequential Checks)
 
 1. **Rust tests & release build:**
+
    ```powershell
    $env:CARGO_HOME = "$env:USERPROFILE\.cargo"
    cargo test --offline --manifest-path src/aleph/ir/Cargo.toml
    cargo build --release --offline --manifest-path src/aleph/ir/Cargo.toml
    ```
+
    - Verify all 15 existing + new `expr.rs`/`store.rs` tests pass (`#![deny(unsafe_code)]` preserved outside `store.rs`).
 2. **Lean `4.33.0` kernel check & axiom audit (from `fm/lean/`):**
+
    ```powershell
    lake env lean Aleph/0.0.0.0.0.MinusOne.lean
    lake env lean Aleph/0.0.0.0.8.GenerativeReconstruction.lean
    ```
+
    - Verify exit `0`, zero `sorry`/`admit`/custom axioms, and inspect every `#print axioms` line (`0.0.0.0.0.MinusOne.lean` axiom-free; `0.0.0.0.8.GenerativeReconstruction.lean` explicitly bounded).
 3. **`ExportIR.lean` `v4.36.0` `.olean.private` check:**
+
    ```powershell
    elan run leanprover/lean4:v4.36.0 lean --run omega_engine_one_aleph_ir/lean/ExportIR.lean --max 10 --module Mathlib.Algebra.Group.Defs fm/lean/Math/MUB/.lake/packages/mathlib/.lake/build/lib/lean/Mathlib/Algebra/Group/Defs.olean
    ```
+
    - Verify `mul_inv_cancel_right` emits `"kind": "theorem"` (not `"axiom"`).
 4. **Targeted Python parity, DB compat, crash recovery, & dual-vertical tests:**
+
    ```powershell
    $env:PYTHONPATH = "omega_engine_one_aleph_ir"
    py -3.12 -m unittest tests.test_rust_engine_parity tests.test_store_compat_and_recovery tests.test_dual_vertical_v1 -v
    ```
+
 5. **Corpus runs & convergence re-scan (artifacts in scratch dir, metrics appended to `benchmarks.jsonl`):**
    - `C03-clean`: Peak RSS `< 300 MB`, `PRAGMA quick_check = ok`, `0` FK errors, `conclusion_head` coverage jump over `17.5%`, `decl_dep` edge count.
    - `C01-proofs`: theorem `body_root IS NOT NULL`, zero `aleph-ir inspect` reconstruction failures.
@@ -151,9 +162,10 @@ flowchart LR
    - `I04-Math-10k` (`v4.34.1`, read-only): `≥10,000` `.lean` files inventoried with zero modifications to `fm/lean/Math/`.
 
 ### Re-plan Triggers
+
 Pause and re-plan rather than improvise if:
+
 - Lean `v4.36.0` `readModuleData` cannot load `.olean.private` directly without switching to `importModules` + `LEAN_PATH`.
 - Adding `decl_dep` / `decl_structural_sig` pushes `C03-clean` Peak RSS above `300 MB` or slows ingest by `>2×`.
 - Any of the 20 Lean reconstructions hits an unexpected classical-axiom or universe obstruction that alters the theorem statement.
 - Any step requires touching pre-existing uncommitted files in `ANA-666-ONE-AND-ALEPH/` or deleting tracked files in `fm/lean/Aleph/`.
-
