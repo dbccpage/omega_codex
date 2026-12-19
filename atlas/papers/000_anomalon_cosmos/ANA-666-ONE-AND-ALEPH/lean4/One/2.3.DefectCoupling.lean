@@ -1,10 +1,10 @@
-import One.LocalCuts
-import One.FiniteTests
-import One.Transport
+import One.«2.0.LocalCuts»
+import One.«2.1.ContextualBounds»
+import One.«2.2.Transport»
 
 /-! Rounds 8–10. Finite tests on supplied presentations.
 AuthorityEffect: None. No step converts a successful test into authority. -/
-namespace One.TOEV0
+namespace One.DefectCoupling
 set_option autoImplicit false
 
 -- Three independent inputs to a chosen coupling. This coupling is extra data.
@@ -14,7 +14,7 @@ structure Defect where
   oddLoop : Bool
 
 def defects (a b : Int) (e : Bool → Bool → Int) (x y z : Bool) : Defect :=
-  ⟨a-b, FiniteTests.score e - 50, x ^^ y ^^ z⟩
+  ⟨a-b, ContextualBounds.score e - 50, x ^^ y ^^ z⟩
 
 abbrev V := Int × Int
 abbrev Op := V → V
@@ -26,7 +26,7 @@ def mixed (d : Defect) (p : V) :=
   let r := comm (seqOp d) (ctxOp d) p
   if d.oddLoop then Transport.neg r else r
 
-def sample := defects 10 6 FiniteTests.corr true false false
+def sample := defects 10 6 ContextualBounds.corr true false false
 
 theorem controls :
     mixed sample (1,0) = (-80,0) ∧
@@ -83,7 +83,7 @@ theorem audit (k : Loss) : obstruction k := by
   | phase => exact fun u => (Transport.projections u).1
   | hiddenSuffix => exact Transport.early_loss
 
-end One.TOEV0
+end One.DefectCoupling
 
 #print axioms One.LocalCuts.hold_iff
 #print axioms One.LocalCuts.bind_quiet
@@ -91,17 +91,17 @@ end One.TOEV0
 #print axioms One.LocalCuts.pending_forever
 #print axioms One.LocalCuts.future_split
 #print axioms One.LocalCuts.reunion
-#print axioms One.FiniteTests.noPositiveJoint
-#print axioms One.FiniteTests.tsirelson
-#print axioms One.FiniteTests.Process.positive
-#print axioms One.FiniteTests.Process.normalize
-#print axioms One.FiniteTests.Process.forbidden
-#print axioms One.FiniteTests.Process.orderBound
-#print axioms One.FiniteTests.Process.game
+#print axioms One.ContextualBounds.noPositiveJoint
+#print axioms One.ContextualBounds.tsirelson
+#print axioms One.ContextualBounds.Process.positive
+#print axioms One.ContextualBounds.Process.normalize
+#print axioms One.ContextualBounds.Process.forbidden
+#print axioms One.ContextualBounds.Process.orderBound
+#print axioms One.ContextualBounds.Process.game
 #print axioms One.Transport.odd
 #print axioms One.Transport.relational
 #print axioms One.Transport.lifted
 #print axioms One.Transport.fiber
 #print axioms One.Transport.reversible
-#print axioms One.TOEV0.controls
-#print axioms One.TOEV0.audit
+#print axioms One.DefectCoupling.controls
+#print axioms One.DefectCoupling.audit

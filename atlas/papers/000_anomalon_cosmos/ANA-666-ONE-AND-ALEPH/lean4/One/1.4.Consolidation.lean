@@ -1,5 +1,5 @@
-import One.Aleph
-import One.ComponentBoundary
+import One.«1.1.Aleph»
+import One.«1.3.ComponentBoundary»
 
 /-!
 Results from experiments/900_one_aleph at 395c1de8d751958fd5c16469ba780f7f1ac3b0d3.

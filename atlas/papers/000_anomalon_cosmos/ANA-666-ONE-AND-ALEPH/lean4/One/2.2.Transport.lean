@@ -1,4 +1,4 @@
-import One.Aleph
+import One.«1.1.Aleph»
 
 /-! Rounds 6–7. Finite transport and exterior projections.
 All sign, clock, and code conventions are parameters of the examples.

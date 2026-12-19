@@ -1,6 +1,6 @@
-import One.Future
-import One.DifferentialAudit.RepairBoundaries
-import One.DifferentialAudit.NormalFormCountermodels
+import One.«1.5.FaithfulNormalization»
+import One.«3.0.RepairBoundaries»
+import One.«3.1.NormalFormCountermodels»
 
 set_option autoImplicit false
 
@@ -20,7 +20,7 @@ Compile (Lean 4.33.0, against the staged package mirror):
 
 namespace ClosureControls
 
-open One.Future
+open One.FaithfulNormalization
 open One.DifferentialAudit
 
 /-! ## 1. Empty demand family: constant-demand kernel, not total

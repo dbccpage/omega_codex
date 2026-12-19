@@ -1,6 +1,6 @@
 import Init
 import Std.Data.HashMap
-import One.Core
+import One.«1.0.Core»
 
 set_option autoImplicit false
 

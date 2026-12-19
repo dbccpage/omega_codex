@@ -1,6 +1,6 @@
-import One.Core
-import One.Aleph
-import One.DifferentialAudit.RepairBoundaries
+import One.«1.0.Core»
+import One.«1.1.Aleph»
+import One.«3.0.RepairBoundaries»
 
 /-!
 # ANA-666 differential audit, Slice B completion: normal-form countermodels

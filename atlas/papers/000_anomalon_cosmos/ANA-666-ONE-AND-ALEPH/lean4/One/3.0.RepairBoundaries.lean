@@ -1,5 +1,5 @@
-import One.Core
-import One.Aleph
+import One.«1.0.Core»
+import One.«1.1.Aleph»
 
 /-!
 # ANA-666 differential audit, Slice B completion: repair boundaries

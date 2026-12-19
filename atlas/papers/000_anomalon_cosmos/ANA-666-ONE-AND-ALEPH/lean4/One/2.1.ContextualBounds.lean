@@ -1,9 +1,9 @@
-import One.Core
+import One.«1.0.Core»
 
 /-! Rounds 4–5. All weights are integer numerators. Clearing a common
 denominator covers finite rational mixtures. No complex Hilbert-space
 or field reconstruction is claimed. AuthorityEffect: None. -/
-namespace One.FiniteTests
+namespace One.ContextualBounds
 set_option autoImplicit false
 
 def sq (x : Int) := x*x
@@ -226,4 +226,4 @@ theorem game : (∀ x y, roundWins x y false = 288 ∧ roundWins x y true = 256)
     4 * (2*128 + 2*144) = 2176 ∧ 2176 * 4 > 2560 * 3 := by decide
 
 end Process
-end One.FiniteTests
+end One.ContextualBounds

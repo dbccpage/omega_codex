@@ -1,11 +1,11 @@
-import One.Core
-import One.AlephIR
-import One.LocalCuts
+import One.«1.0.Core»
+import One.«1.2.AlephIR»
+import One.«2.0.LocalCuts»
 
 set_option autoImplicit false
 
 /-!
-# ANA-666 — One.Future: future-faithful normalization (canonical owner)
+# ANA-666 — One.FaithfulNormalization: future-faithful normalization (canonical owner)
 
 AuthorityEffect: None. Genesis: None.
 
@@ -82,7 +82,7 @@ theorem joint_future (step : X → Act → Option X) (p : X → P) (q : X → Q)
 #print axioms joint_future
 end AlephIR.SymbolGame
 
-namespace One.Future
+namespace One.FaithfulNormalization
 
 
 /-! ## Restated definitions (shape of `Aleph.Discovery.Pfp`) -/
@@ -2540,7 +2540,7 @@ no greatest separating element, because separation imposes a
 distinction that stability at a fixed table does not. Neither result
 contradicts the other; the demand differs.
 
-**Canonical `One.Future` ↔ fm correspondence.** This module is the
+**Canonical `One.FaithfulNormalization` ↔ fm correspondence.** This module is the
 canonical owner in this package. The fm owners
 (`Aleph.Discovery.Pfp`, `fm/lean/Aleph/0.2.3.1.5.FutureFaithfulCompression.lean`;
 `Aleph.Discovery.ObservationalAdequacy`,
@@ -2694,81 +2694,81 @@ theorem constant_obs_all_disabled_mergeable {X A W : Type}
     ⟨Subsingleton.elim _ _, hq x y⟩
 
 
-end One.Future
+end One.FaithfulNormalization
 
-#print axioms One.Future.mergeable_family
-#print axioms One.Future.mergeable_family_empty
-#print axioms One.Future.mergeable_family_singleton
-#print axioms One.Future.mergeable_family_nonempty
-#print axioms One.Future.mergeable_family_append
-#print axioms One.Future.mergeable_family_mono_subset
-#print axioms One.Future.mergeable_family_duplicate
-#print axioms One.Future.mergeable_hetFamily
-#print axioms One.Future.mergeable_hetFamily_cons
-#print axioms One.Future.mergeable_mono
-#print axioms One.Future.mergeable_adjoin
-#print axioms One.Future.mergeable_idempotent
-#print axioms One.Future.mergeable_trans_of_coarsest
-#print axioms One.Future.futureReport_coarsestWitness
-#print axioms One.Future.mergeable_greatest
-#print axioms One.Future.mergeable_trans
-#print axioms One.Future.mergeable_idempotent_futureReport
-#print axioms One.Future.extractSep_some_spec
-#print axioms One.Future.extractSep_sound
-#print axioms One.Future.extractSep_minimal
-#print axioms One.Future.extractSep_complete
-#print axioms One.Future.extractSep_none_iff_horizon
-#print axioms One.Future.mergeable_iff_futureEq_of_label_coverage
-#print axioms One.Future.exists_separating_of_not_mergeable
-#print axioms One.Future.extractSep_complete_of_not_mergeable
-#print axioms One.Future.empty_alphabet_extract
-#print axioms One.Future.label_only_separation
-#print axioms One.Future.refusal_only_separation
-#print axioms One.Future.cost_only_separation
-#print axioms One.Future.wordCost_append_of_run
-#print axioms One.Future.countdown_sharp
-#print axioms One.Future.countdown_three_quantities
-#print axioms One.Future.countdown_refineReport_strict_step
-#print axioms One.Future.countdown_refineReport_stabilized
-#print axioms One.Future.extractSep_of_refineReport_ne
-#print axioms One.Future.refineReport_ne_of_extractSep_some
-#print axioms One.Future.extractSep_length_eq_of_refine_history
-#print axioms One.Future.refineReport_eq_iff_horizon_of_label_coverage
-#print axioms One.Future.total_of_section
-#print axioms One.Future.realized_not_total_empty
-#print axioms One.Future.realized_fiber_decode_iff_owner
-#print axioms One.Future.total_factorization_owner
-#print axioms One.Future.admitted_id_iff_paid
-#print axioms One.Future.total_not_admitted
-#print axioms One.Future.total_decoder_fiberConstant
-#print axioms One.Future.total_unique_of_surjective_or_subsingleton
-#print axioms One.Future.surjective_or_subsingleton_of_total_unique
-#print axioms One.Future.total_unique_iff_surjective_or_subsingleton
-#print axioms One.Future.total_unique_iff_surjective_or_subsingleton_of_exists
-#print axioms One.Future.total_unique_iff_surjective_or_subsingleton_pointwise
-#print axioms One.Future.not_subsingleton_bool
-#print axioms One.Future.total_unique_control_surjective
-#print axioms One.Future.total_unique_control_nonsurjective_bool
-#print axioms One.Future.total_unique_control_nonsurjective_unit
-#print axioms One.Future.total_unique_control_no_decoder
-#print axioms One.Future.profile_joint_eq_iff
-#print axioms One.Future.partialAutomaton_equiv_iff
-#print axioms One.Future.partialAutomaton_equiv_not_profile
-#print axioms One.Future.futureEq_iff_dynamics_future_of_total_zero
-#print axioms One.Future.sum_not_product
-#print axioms One.Future.mergeable_update_sequential
-#print axioms One.Future.mergeable_update_const
-#print axioms One.Future.mergeable_const_not_total
-#print axioms One.Future.mergeable_universal
-#print axioms One.Future.mergeable_update_universal
-#print axioms One.Future.mergeable_stable_partial_update
-#print axioms One.Future.mergeable_update_self
-#print axioms One.Future.mergeable_family_update_one
-#print axioms One.Future.mergeable_empty_family_not_total
-#print axioms One.Future.futureReport_greatest_five
-#print axioms One.Future.empty_word_profile
-#print axioms One.Future.disabled_profile
-#print axioms One.Future.zero_costs_wordCost
-#print axioms One.Future.empty_alphabet_futureReport_eq_iff
-#print axioms One.Future.all_disabled_futureReport_eq_iff
-#print axioms One.Future.constant_obs_all_disabled_mergeable
+#print axioms One.FaithfulNormalization.mergeable_family
+#print axioms One.FaithfulNormalization.mergeable_family_empty
+#print axioms One.FaithfulNormalization.mergeable_family_singleton
+#print axioms One.FaithfulNormalization.mergeable_family_nonempty
+#print axioms One.FaithfulNormalization.mergeable_family_append
+#print axioms One.FaithfulNormalization.mergeable_family_mono_subset
+#print axioms One.FaithfulNormalization.mergeable_family_duplicate
+#print axioms One.FaithfulNormalization.mergeable_hetFamily
+#print axioms One.FaithfulNormalization.mergeable_hetFamily_cons
+#print axioms One.FaithfulNormalization.mergeable_mono
+#print axioms One.FaithfulNormalization.mergeable_adjoin
+#print axioms One.FaithfulNormalization.mergeable_idempotent
+#print axioms One.FaithfulNormalization.mergeable_trans_of_coarsest
+#print axioms One.FaithfulNormalization.futureReport_coarsestWitness
+#print axioms One.FaithfulNormalization.mergeable_greatest
+#print axioms One.FaithfulNormalization.mergeable_trans
+#print axioms One.FaithfulNormalization.mergeable_idempotent_futureReport
+#print axioms One.FaithfulNormalization.extractSep_some_spec
+#print axioms One.FaithfulNormalization.extractSep_sound
+#print axioms One.FaithfulNormalization.extractSep_minimal
+#print axioms One.FaithfulNormalization.extractSep_complete
+#print axioms One.FaithfulNormalization.extractSep_none_iff_horizon
+#print axioms One.FaithfulNormalization.mergeable_iff_futureEq_of_label_coverage
+#print axioms One.FaithfulNormalization.exists_separating_of_not_mergeable
+#print axioms One.FaithfulNormalization.extractSep_complete_of_not_mergeable
+#print axioms One.FaithfulNormalization.empty_alphabet_extract
+#print axioms One.FaithfulNormalization.label_only_separation
+#print axioms One.FaithfulNormalization.refusal_only_separation
+#print axioms One.FaithfulNormalization.cost_only_separation
+#print axioms One.FaithfulNormalization.wordCost_append_of_run
+#print axioms One.FaithfulNormalization.countdown_sharp
+#print axioms One.FaithfulNormalization.countdown_three_quantities
+#print axioms One.FaithfulNormalization.countdown_refineReport_strict_step
+#print axioms One.FaithfulNormalization.countdown_refineReport_stabilized
+#print axioms One.FaithfulNormalization.extractSep_of_refineReport_ne
+#print axioms One.FaithfulNormalization.refineReport_ne_of_extractSep_some
+#print axioms One.FaithfulNormalization.extractSep_length_eq_of_refine_history
+#print axioms One.FaithfulNormalization.refineReport_eq_iff_horizon_of_label_coverage
+#print axioms One.FaithfulNormalization.total_of_section
+#print axioms One.FaithfulNormalization.realized_not_total_empty
+#print axioms One.FaithfulNormalization.realized_fiber_decode_iff_owner
+#print axioms One.FaithfulNormalization.total_factorization_owner
+#print axioms One.FaithfulNormalization.admitted_id_iff_paid
+#print axioms One.FaithfulNormalization.total_not_admitted
+#print axioms One.FaithfulNormalization.total_decoder_fiberConstant
+#print axioms One.FaithfulNormalization.total_unique_of_surjective_or_subsingleton
+#print axioms One.FaithfulNormalization.surjective_or_subsingleton_of_total_unique
+#print axioms One.FaithfulNormalization.total_unique_iff_surjective_or_subsingleton
+#print axioms One.FaithfulNormalization.total_unique_iff_surjective_or_subsingleton_of_exists
+#print axioms One.FaithfulNormalization.total_unique_iff_surjective_or_subsingleton_pointwise
+#print axioms One.FaithfulNormalization.not_subsingleton_bool
+#print axioms One.FaithfulNormalization.total_unique_control_surjective
+#print axioms One.FaithfulNormalization.total_unique_control_nonsurjective_bool
+#print axioms One.FaithfulNormalization.total_unique_control_nonsurjective_unit
+#print axioms One.FaithfulNormalization.total_unique_control_no_decoder
+#print axioms One.FaithfulNormalization.profile_joint_eq_iff
+#print axioms One.FaithfulNormalization.partialAutomaton_equiv_iff
+#print axioms One.FaithfulNormalization.partialAutomaton_equiv_not_profile
+#print axioms One.FaithfulNormalization.futureEq_iff_dynamics_future_of_total_zero
+#print axioms One.FaithfulNormalization.sum_not_product
+#print axioms One.FaithfulNormalization.mergeable_update_sequential
+#print axioms One.FaithfulNormalization.mergeable_update_const
+#print axioms One.FaithfulNormalization.mergeable_const_not_total
+#print axioms One.FaithfulNormalization.mergeable_universal
+#print axioms One.FaithfulNormalization.mergeable_update_universal
+#print axioms One.FaithfulNormalization.mergeable_stable_partial_update
+#print axioms One.FaithfulNormalization.mergeable_update_self
+#print axioms One.FaithfulNormalization.mergeable_family_update_one
+#print axioms One.FaithfulNormalization.mergeable_empty_family_not_total
+#print axioms One.FaithfulNormalization.futureReport_greatest_five
+#print axioms One.FaithfulNormalization.empty_word_profile
+#print axioms One.FaithfulNormalization.disabled_profile
+#print axioms One.FaithfulNormalization.zero_costs_wordCost
+#print axioms One.FaithfulNormalization.empty_alphabet_futureReport_eq_iff
+#print axioms One.FaithfulNormalization.all_disabled_futureReport_eq_iff
+#print axioms One.FaithfulNormalization.constant_obs_all_disabled_mergeable

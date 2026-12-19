@@ -1,6 +1,6 @@
 import Init
-import One.Core
-import One.Aleph
+import One.«1.0.Core»
+import One.«1.1.Aleph»
 
 set_option autoImplicit false
 
