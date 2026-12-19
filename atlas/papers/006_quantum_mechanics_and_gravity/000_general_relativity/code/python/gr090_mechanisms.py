@@ -296,13 +296,13 @@ def d0(edges, alpha):
 
 
 def d1_triangle(edges, delta, tri):
-    """Curvature on oriented triangle (a,b,c): sum over boundary cycle.
+    """Curvature on oriented triangle (a,b,c): signed sum over boundary cycle.
 
-    Simplicial regime: requires edges (a,b), (b,c), (c,a) present in
-    that orientation (a reversed boundary edge is a different stated
-    orientation, not silently flipped), three distinct triangle
-    vertices, len(delta) == len(edges), and no antiparallel pair or
-    self-loop anywhere in `edges`.
+    Simplicial regime: requires each boundary edge {a,b}, {b,c}, {c,a}
+    present in either orientation (a stored reversed edge contributes
+    with sign -1, matching ``cycle_holonomy`` and ``simplicial_edge_value``),
+    three distinct triangle vertices, len(delta) == len(edges), and no
+    antiparallel pair or self-loop anywhere in ``edges``.
     """
     edges = _simplicial_edges(edges)
     delta = _exact_seq(delta, "delta", len(edges))
@@ -312,10 +312,14 @@ def d1_triangle(edges, delta, tri):
     a, b, c = tri
     idx = _edge_index(edges)
     total = F(0)
-    for e in ((a, b), (b, c), (c, a)):
-        if e not in idx:
-            raise InvalidExactInput(f"triangle boundary edge {e!r} not in edges")
-        total += delta[idx[e]]
+    for u, v in ((a, b), (b, c), (c, a)):
+        if (u, v) in idx:
+            total += delta[idx[(u, v)]]
+        elif (v, u) in idx:
+            total -= delta[idx[(v, u)]]
+        else:
+            raise InvalidExactInput(
+                f"triangle boundary edge {(u, v)!r} (in either orientation) not in edges")
     return total
 
 

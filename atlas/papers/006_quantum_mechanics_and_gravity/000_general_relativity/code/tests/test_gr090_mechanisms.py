@@ -600,12 +600,35 @@ def test_orientation_reversal_is_explicit():
         flipped, (F(-1), F(2), F(3)), (0, 1, 2)) == F(6))
     _check(m.cycle_holonomy(
         flipped, delta, (0, 1, 2)) == F(4))
-    # d1_triangle states its boundary orientation: the flipped edge set
-    # is refused for tri (0,1,2) even with the negated entry, not
-    # silently reoriented to fit.
+    # d1_triangle uses signed incidence, matching cycle_holonomy and
+    # simplicial_edge_value: reversing a stored edge and negating its value
+    # leaves curvature unchanged.
+    _check(m.d1_triangle(
+        flipped, (F(-1), F(2), F(3)), (0, 1, 2)) == F(6))
+    _check(m.d1_triangle(
+        [(0, 1), (1, 2), (0, 2)], (F(1), F(2), F(3)), (0, 1, 2)) == F(0))
+    _check(m.d1_triangle(
+        TRI_EDGES, delta, (0, 1, 2)) == F(6))
+    # Missing boundary edge (in either orientation) is still rejected.
     _rejected(lambda: m.d1_triangle(
-        flipped, (F(-1), F(2), F(3)), (0, 1, 2)))
+        [(0, 1), (1, 2)], (F(1), F(2)), (0, 1, 2)))
     _check(m.simplicial_edge_value(TRI_EDGES, delta, (1, 0)) == F(-1))
+
+
+def test_d1_triangle_orientation_invariance_gauge_and_nilpotency():
+    from itertools import product
+    base_edges = ((0, 1), (1, 2), (2, 0))
+    base_delta = (F(5, 2), F(-3, 4), F(7, 3))
+    expected = sum(base_delta)
+    alpha = {0: F(2), 1: F(-5, 3), 2: F(11, 7)}
+    for flips in product((False, True), repeat=3):
+        edges = tuple((v, u) if fl else (u, v) for (u, v), fl in zip(base_edges, flips))
+        oriented_delta = tuple(-d if fl else d for d, fl in zip(base_delta, flips))
+        _check(m.d1_triangle(edges, oriented_delta, (0, 1, 2)) == expected)
+        _check(m.d1_triangle(edges, m.d0(edges, alpha), (0, 1, 2)) == F(0))
+        shifted = m.gauge_transform(edges, oriented_delta, alpha)
+        _check(m.d1_triangle(edges, shifted, (0, 1, 2)) == expected)
+        _check(m.d1_triangle(edges, oriented_delta, (0, 2, 1)) == -expected)
 
 
 def test_two_edge_directed_cycle_explicit_steps():
