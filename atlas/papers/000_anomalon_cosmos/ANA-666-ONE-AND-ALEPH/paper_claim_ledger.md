@@ -261,6 +261,77 @@ B rejected, C deferred; no promotion). fm/lean local copies are
 shape-verbatim, non-importable zero-dependency boundary; aliasing owed if
 fm becomes a dependency, statement similarity is not definitional equality.
 
+## Part VI: IR Ledger & Counterexample Regression (2026-12-19)
+
+**AuthorityEffect:** None.  
+**Sources:** [experiments/ir_and_grsrqmbell/review.md](../../../../experiments/ir_and_grsrqmbell/review.md) and [experiments/ir_and_grsrqmbell/ir_discussion_v001.md](../../../../experiments/ir_and_grsrqmbell/ir_discussion_v001.md).  
+**Lean 4.33.0 integration:** [lean4/One/3.3.IrLedgerCore.lean](lean4/One/3.3.IrLedgerCore.lean) (`One.IrLedger`), [lean4/One/3.4.IrLedgerCounterexamples.lean](lean4/One/3.4.IrLedgerCounterexamples.lean) (`One.IrLedgerCounterexamples`), and [lean4/One.lean](lean4/One.lean). Build receipt: `lake build One` exit 0 (43 jobs), `lake env lean -DwarningAsError=true` exit 0 on both new modules, 56 new `#print axioms` principals in `One.lean` all ⊆ `{propext, Classical.choice, Quot.sound}` (`sorryAx` 0, custom axioms 0).
+
+| Claim ID | Statement | Status | Novelty | Evidence / Lean Declaration | Unresolved |
+| --- | --- | --- | --- | --- | --- |
+| `IRL-M01` | Local record multisets do not determine cross-record incidence | `ELABORATED (Lean 4.33.0)` | ESTABLISHED | `One.IrLedger.Foundation.local_records_do_not_determine_incidence` | Conditional on no shared carrier |
+| `IRL-M02` | Explicit binary port gluing suffices to witness finite chain steps | `ELABORATED (Lean 4.33.0)` | ESTABLISHED | `One.IrLedger.Foundation.gluing_represents_finite_chain` | — |
+| `IRL-M03` | Orientation separates traversal `L+` from comparison `L-` | `ELABORATED (Lean 4.33.0)` | ESTABLISHED | `One.IrLedger.Foundation.orientation_forget_obstruction`, `forget_orientation_equal` | Two-record level |
+| `IRL-M04` | Independent polarity unnecessary for the two-record experiment | `PAPER_PROOF` | ESTABLISHED | `review.md` §2 (`M04`) | Arity ≥ 3 not covered |
+| `IRL-M05` | Strict `Nat`-measure decreasing contraction terminates | `ELABORATED (Lean 4.33.0)` | ESTABLISHED | `One.IrLedger.Foundation.contraction_terminates_of_measure` | Concrete graph contraction instantiation separate |
+| `IRL-M06` | Terminating locally confluent contraction has unique normal forms (Newman) | `ELABORATED (Lean 4.33.0)` | ESTABLISHED | `One.IrLedger.Foundation.newman_confluent`, `unique_normal_form_of_confluent` | Iso-class graph instantiation separate |
+| `IRL-M07` | Subdivision-invariant `F : P → Y` (arbitrary `Y`) cannot recover raw length ratios `n/m` | `PAPER_PROOF` | ESTABLISHED | `review.md` §2 (`M07`); `ir_discussion_v001.md` Part 1 | Preserved invariant ratios (`β, R`) excluded from no-go |
+| `IRL-M08` | Blocking alone does not force arithmetic (overlaps `IRL-E01`) | `ELABORATED (Lean 4.33.0)` | ESTABLISHED | `One.IrLedgerCounterexamples.c04_boolean_blocking_quotient` | — |
+| `IRL-M09` | Cycle-rank survival: `β₁(J_k(A,B)) = k - 1` (`k ≥ 1`, incl. parallel edges) | `PAPER_PROOF` | ESTABLISHED | `review.md` §2 (`M09`) | Exogenous cross-gluings; fails at `k = 0` |
+| `IRL-M10` | Reversal-count invariance `R(P)` (`R(L+)=0`, `R(L-)=2`) | `PAPER_PROOF` | ESTABLISHED | `review.md` §2 (`M10`) | Not a complete invariant |
+| `IRL-M11` | Ratios require coupled refinement + compositional comparison closure | `PAPER_PROOF` | ESTABLISHED | `review.md` §2 (`M11`) | Capabilities absent from primitive |
+| `IRL-E01` | Blocking admits a finite Boolean quotient (`Bool, \|\|`) | `ELABORATED (Lean 4.33.0)` | ESTABLISHED | `One.IrLedgerCounterexamples.c04_boolean_blocking_quotient` | Duplicates `IRL-M08` |
+| `IRL-E01b` | Coherent blocking `B_coh` minimally requires 2 parallel coherent gluings (1 role-reversing gluing suffices for `B`) | `ELABORATED (Lean 4.33.0)` | ESTABLISHED | `One.IrLedgerCounterexamples.c05_single_role_reversing_gluing_irreducible` | General graph case |
+| `IRL-E02` | Monotone saturation cannot separate parallel multiplicities ≥ 2 | `PAPER_PROOF` | ESTABLISHED | `review.md` §3 (`E02`) | Conditional on monotone rules |
+| `IRL-E03` | Local discharge yields unbounded distinguishability | `PAPER_PROOF` | ESTABLISHED | `review.md` §3 (`E03`) | Discharge rule added |
+| `IRL-E03b` | Decrement threshold / Myhill–Nerode unbounded linear distinguishability | `PAPER_PROOF` | ESTABLISHED | `review.md` §3 (`E03b`) | Uses external repetition |
+| `IRL-E04` | Paired exhaustion characterizes equal deterministic depths | `PAPER_PROOF` | ESTABLISHED | `review.md` §3 (`E04`) | Requires paired synchronization |
+| `IRL-E05` | Exhaustion spectra compose by Minkowski addition (assoc.) | `ELABORATED (Lean 4.33.0)` | ESTABLISHED | `One.IrLedger.Exhaustion.minkowski_assoc` | Concrete discharge-trace definition separate |
+| `IRL-E05b` | Path spectrum `E(H_n) = {⌊n/2⌋, …, n-1}` & cascade-contraction witness | `PAPER_PROOF` | UNVERIFIED | `review.md` §3 (`E05b`) | Not Lean-elaborated |
+| `IRL-E06` | Minimum and maximum exhaustion depths are additive | `ELABORATED (Lean 4.33.0)` | ESTABLISHED | `One.IrLedger.Exhaustion.isMin_minkowski`, `isMax_minkowski` | — |
+| `IRL-E07` | Minimum and maximum induce distinct scalar quotients | `PAPER_PROOF` | ESTABLISHED | `review.md` §3 (`E07`) | — |
+| `IRL-E08` | Exact joint extremal quotient is `I_*` (closed under addition) | `ELABORATED (Lean 4.33.0)` | ESTABLISHED | `One.IrLedger.Exhaustion.Istar_add_closed`, `Istar_indecomposable` | Presentation-to-`I_*` surjectivity is `PAPER_PROOF` |
+| `IRL-E09` | `I_*` is not finitely generated (independent of `E10`) | `ELABORATED (Lean 4.33.0)` | ESTABLISHED | `One.IrLedger.Exhaustion.extremal_monoid_not_finitely_generated` | — |
+| `IRL-E10` | Every exhaustion spectrum is an integer interval | `CONJECTURE` | UNKNOWN | Checked on 4,800 small presentations (`ir_discussion_v001.md` Part 2) | Unproved |
+| `IRL-E11` | Multiplication is forced by the primitive | `OPEN` | UNKNOWN | `review.md` §3 (`E11`) | Not established |
+| `IRL-W01` | Global realizability implies closed-walk survival | `ELABORATED (Lean 4.33.0)` | ESTABLISHED | `One.IrLedger.Comparison.global_section_implies_closed_walk_survival` | — |
+| `IRL-W02` | Deterministic holonomy fixed-point equivalence `Γ(N) ≅ Fix(H_u)` | `ELABORATED (Lean 4.33.0)` | ESTABLISHED | `One.IrLedger.Comparison.bijective_holonomy_fixed_point_equiv` | Finite count `δ_u` external arithmetic |
+| `IRL-W03` | Spanning-tree uniqueness suffices for unique global descent | `ELABORATED (Lean 4.33.0)` | ESTABLISHED | `One.IrLedger.Comparison.spanning_tree_unique_descent` | — |
+| `IRL-W04` | Closed-walk survival does not imply global realizability | `ELABORATED (Lean 4.33.0)` | Candidate specific witness (`C09`) | `c09_four_vertex_tree_no_global_section`, `c10_k4_three_color_closed_walk_no_global` | — |
+| `IRL-W05` | Path dependence and global nonrealizability are independent | `PAPER_PROOF` | ESTABLISHED | `review.md` §4 (`W05`) | Not Lean-elaborated |
+| `IRL-W06` | Ordinary relational composition forgets repeated-variable bindings | `ELABORATED (Lean 4.33.0)` | ESTABLISHED | `One.IrLedger.Comparison.naive_does_not_enforce_binding_equality` | — |
+| `IRL-W07` | Support-indexed witness relations compose by natural join | `ELABORATED (Lean 4.33.0)` | ESTABLISHED (CSP/DB) | `One.IrLedger.Comparison.W_concat` | — |
+| `IRL-W08` | Natural-join composition is associative | `ELABORATED (Lean 4.33.0)` | ESTABLISHED (CSP/DB) | `One.IrLedger.Comparison.natural_join_assoc` | — |
+| `IRL-W09` | Endpoint projection exact iff compatible overlap witnesses exist | `ELABORATED (Lean 4.33.0)` | ESTABLISHED | `One.IrLedger.Comparison.endpoint_projection_exact_iff`, `endpoint_projection_shared_overlap_exact_iff` | — |
+| `IRL-W10` | Unbounded remembered-vertex witness memory hierarchy | `PAPER_PROOF` | Prior art unresolved | `review.md` §4 (`W10`) | Compare vs Freuder (1982) CSP local consistency |
+| `IRL-W11` | Coherent witness preservation forces probabilities/amplitudes | `OPEN` | UNKNOWN | `review.md` §4 (`W11`) | Not established |
+| `IRL-A01` | Maximal demand-preserving congruence & unique factorization through `Q_D` | `ELABORATED (Lean 4.33.0)` | **REDISCOVERED** (Słomiński `Syn(R_D)`) | `One.IrLedger.IR.equivD_equivalence`, `equivD_congr`, `equivD_maximal`, `sound_surjective_factorization` | Computational efficiency open |
+| `IRL-A02` | Unsound encoding iff `ObstructionReceipt` exists | `ELABORATED (Lean 4.33.0)` | ESTABLISHED | `One.IrLedger.IR.unsound_iff_obstruction` | Does not guarantee repair |
+| `IRL-A03` | Demand union intersects contextual congruences | `ELABORATED (Lean 4.33.0)` | ESTABLISHED | `One.IrLedger.IR.equivD_union` | Fixed operation alphabet |
+| `IRL-A04` | Restricted-context observational equivalence | `ELABORATED (Lean 4.33.0)` | ESTABLISHED | `One.IrLedger.IR.equivL` (`3.3.IrLedgerCore.lean`) | — |
+| `IRL-A05` | Hitting-profile normal form `Φ_F` is a complete invariant | `ELABORATED (Lean 4.33.0)` | ESTABLISHED | `One.IrLedger.IR.profile_complete_invariant` | Exponential worst-case size |
+| `IRL-A06` | Saturation `Sat_F`: extensive, profile-preserving, idempotent, unique max | `ELABORATED (Lean 4.33.0)` | ESTABLISHED | `One.IrLedger.IR.subset_sat`, `profile_sat`, `sat_idem`, `sat_unique_maximal` | Minimal generators non-unique (`C16`) |
+| `IRL-A07` | Observable-region theorem & full recovery iff `U_K = UnivP` | `ELABORATED (Lean 4.33.0)` | ESTABLISHED | `One.IrLedger.IR.equivL_unrestricted`, `full_recovery_iff` | — |
+| `IRL-A08` | Lift-Receipt existence iff equal `(ρ, κ)` force equal refinement class | `ELABORATED (Lean 4.33.0)` | ESTABLISHED (factorization) | `One.IrLedger.IR.lift_exists_iff_receipt_sufficient` | Non-constructive choice; no effective algo |
+| `IRL-A09` | Obstruction certificate need not be a repair certificate | `ELABORATED (Lean 4.33.0)` | ESTABLISHED | `One.IrLedger.IR.obstruction_does_not_imply_repair` | — |
+| `IRL-A10` | Coarsening a receipt scheme can destroy Lift existence | `ELABORATED (Lean 4.33.0)` | ESTABLISHED | `One.IrLedger.IR.receipt_coarsening_can_destroy_lift` | — |
+| `IRL-A11` | Recovering 3 classes requires carrier larger than 2 | `ELABORATED (Lean 4.33.0)` | ESTABLISHED | `One.IrLedger.IR.lift_requires_larger_carrier` | — |
+| `IRL-A12` | No fixed finite `k`-state receipt budget distinguishes `k+1` classes | `ELABORATED (Lean 4.33.0)` | ESTABLISHED (pigeonhole) | `One.IrLedger.IR.pigeonhole`, `no_fixed_finite_receipt_budget` | — |
+| `IRL-A13` | Internal reducedness does not certify external adequacy | `ELABORATED (Lean 4.33.0)` | ESTABLISHED | `One.IrLedger.IR.internal_reducedness_not_external_adequacy` | — |
+| `IRL-A14` | Future-demand-relative receipt equivalence characterizes sufficiency | `ELABORATED (Lean 4.33.0)` | ESTABLISHED | `One.IrLedger.IR.receipt_equiv_characterizes_sufficiency` | Common evidence interface required |
+| `IRL-C01`..`IRL-C17` | Regression suite (`C01, C03, C04, C05, C07, C08, C09, C10, C11, C15, C16, C17` Lean-verified; `C02, C06, C12, C13, C14` documented in `review.md` §9) | `ELABORATED (Lean 4.33.0)` / `PAPER_PROOF` | Mixed (`C09` specific witness) | `One.IrLedgerCounterexamples.*` (`3.4.IrLedgerCounterexamples.lean`) | `C02, C06, C12–C14` not yet Lean-encoded |
+| `IRL-P4-01` | Part 4 novelty audit: `A01` = Słomiński `Syn(R_D)` (`REDISCOVERED`); Freuder (1982) check owed for `W10` | `AUDITED` | — | `ir_discussion_v001.md` Part 4; `review.md` §14.1 | Freuder comparison owed |
+| `IRL-P4-02` | Three-history Clock vs Spin mutual underdetermination + 2-element minimality | `ELABORATED (Lean 4.33.0)` | ESTABLISHED_PHYSICS | `One.IrLedgerCounterexamples.p4_three_history_clock_spin_underdetermination` | Flat-space kinematics only |
+| `IRL-P4-03` | Semiclassical Dirac compatibility `e^{iP} = e^{-iω_m ΔT} Ξ(W₁, W₂)` and 1+1D twin witness | `ESTABLISHED_PHYSICS` (conditional) | ESTABLISHED | `ir_discussion_v001.md` Part 4; `review.md` §14.3 | Exact arbitrary-acceleration factorization & curvature-repair claims NOT established |
+
+### Integrated build & axiom census note (2026-12-19)
+
+- `atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4`: `lake build One` exit 0 (43 jobs, pinned Lean 4.33.0).
+- Standalone `experiments/ir_and_grsrqmbell/lean`: `lake build` exit 0 (14 jobs); `lake env lean Aleph/AxiomAudit.lean` exit 0.
+- `One/3.3.IrLedgerCore.lean` and `One/3.4.IrLedgerCounterexamples.lean`: both pass `lake env lean -DwarningAsError=true` with exit 0 and zero warnings; zero `sorry`, zero `admit`, zero custom axioms.
+- All 56 new `#print axioms` principals added to `One.lean` (lines 165–220) depend only on subsets of `{propext, Classical.choice, Quot.sound}` (`sorryAx` 0).
+- Note: `One.IrLedger` is a standalone pure-core namespace alongside existing `One.Kernel`, `One.FaithfulNormalization`, and `MinusOne`; no existing theorems or Parts I–V claim statuses were modified or promoted.
+
 ## Part VI: Pre-Genesis (ANA-000-PREGEN)
 
 Historical source: `papers/pregen_claim_ledger.md` (consolidated from `ANA-000-PREGEN`; original claim statuses preserved without promotion; `AuthorityEffect: None`).

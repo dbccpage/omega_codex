@@ -55,7 +55,7 @@ The following IDs are proposed consolidation identifiers, not existing repositor
 ## A. Minus One — primitive structure
 
 | ID | Result | Status | Priority |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | M01 | Local admissibility does not determine cross-record incidence | PROVED, conditional; Lean-verified | High |
 | M02 | Explicit binary port gluing suffices to represent finite traces | PROVED; Lean-verified | High |
 | M03 | Orientation distinguishes traversal from comparison | PROVED, conditional; Lean-verified | High |
@@ -159,7 +159,7 @@ This is not yet a proof of absolute foundational minimality.
 This is a separate mathematical development and deserves its own section or companion paper.
 
 | ID | Result | Status |
-|---|---|---|
+| --- | --- | --- |
 | E01 | Blocking admits a finite Boolean quotient (duplicates `M08`; see `C04`) | PROVED; `C04` Lean-verified |
 | E01b | Repaired coherent blocking minimality (`B_coh`): 1 role-reversing gluing suffices for `B`; 2 parallel coherent gluings is minimal for `B_coh` (see `C05`) | PROVED in source; `C05` Lean-verified |
 | E02 | Monotone saturation cannot distinguish arbitrary parallel multiplicities | PROVED, conditional |
@@ -191,6 +191,7 @@ For independent disjoint union:
 \boxed{
 \mathcal E(A\sqcup B)
 =
+
 \mathcal E(A)+\mathcal E(B)
 }
 \]
@@ -214,6 +215,7 @@ Both are additive:
 \[
 d_\pm(A\sqcup B)
 =
+
 d_\pm(A)+d_\pm(B).
 \]
 
@@ -255,7 +257,7 @@ This is stronger than simply recovering an additive natural-number quotient. Ord
 ### Essential counterpoints
 
 | Claim | Correction |
-|---|---|
+| --- | --- |
 | Blocking forces arithmetic | False: a Boolean blocking quotient suffices. |
 | Port gluing generates paired exhaustion | Paired move synchronization must be explicitly admitted. |
 | The image includes \((0,1)\) | Impossible: minimum depth zero implies terminality. |
@@ -272,7 +274,7 @@ The paper should describe this as **arithmetic characterized through operational
 This is the bridge from Minus One to Aleph IR.
 
 | ID | Result | Status |
-|---|---|---|
+| --- | --- | --- |
 | W01 | Global realizability implies closed-walk survival | PROVED; Lean-verified |
 | W02 | Partial-bijection / deterministic transport admits holonomy fixed-point equivalence \(\Gamma(\mathcal N)\cong\operatorname{Fix}(H_u)\) and finite obstruction count \(\delta_u=\lvert X_u\rvert-\lvert\operatorname{Fix}(H_u)\rvert\) | PROVED; fixed-point equivalence Lean-verified |
 | W03 | Spanning-tree uniqueness suffices for global descent | PROVED; Lean-verified |
@@ -360,7 +362,7 @@ W(A\star B)=W(A)\bowtie W(B)
 
 with equality enforced on shared variables.
 
-Under these static relational semantics, order and repeated traversal can be forgotten because conjunction is commutative and idempotent. Witness bindings cannot generally be forgotten. 
+Under these static relational semantics, order and repeated traversal can be forgotten because conjunction is commutative and idempotent. Witness bindings cannot generally be forgotten.
 
 ### Critical counterexample: obstruction without cycles
 
@@ -376,7 +378,7 @@ Consequently:
 }
 \]
 
-This correction matters. It separates the general Projection Obstruction program from a theory based exclusively on holonomy or curvature. 
+This correction matters. It separates the general Projection Obstruction program from a theory based exclusively on holonomy or curvature.
 
 ---
 
@@ -500,6 +502,7 @@ For two demand families:
 \boxed{
 \Theta_{\mathcal D_1\cup\mathcal D_2}
 =
+
 \Theta_{\mathcal D_1}
 \cap
 \Theta_{\mathcal D_2}
@@ -547,10 +550,11 @@ A\equiv_L B
 \forall E\in L,\quad
 [A\cap E\neq\varnothing]
 =
+
 [B\cap E\neq\varnothing].
 \]
 
-This is the largest equivalence preserving the admitted tests under all allowed compositions. 
+This is the largest equivalence preserving the admitted tests under all allowed compositions.
 
 ## A05 — Hitting-profile normal form
 
@@ -602,7 +606,7 @@ A\subseteq\operatorname{Sat}_L(A),
 \operatorname{Sat}_L^2=\operatorname{Sat}_L.
 \]
 
-It is the unique maximal representative of its observational equivalence class. Minimal representatives need not be unique. 
+It is the unique maximal representative of its observational equivalence class. Minimal representatives need not be unique.
 
 ## A07 — Observable-region theorem
 
@@ -635,7 +639,7 @@ This is a particularly useful result for IR design: increasing compositional pow
 ### Three normal-form targets
 
 | Normal form | Representation | Property |
-|---|---|---|
+| --- | --- | --- |
 | Profile NF | \(\Phi_L(A)\) | Canonical observable signature |
 | Saturated NF | \(\operatorname{Sat}_L(A)\) | Unique maximal representative |
 | Generator NF | Family of minimal representatives | Canonical family, not necessarily unique element |
@@ -692,12 +696,12 @@ Here \(\cong_Q\) means isomorphism preserving the operations, observations and p
 
 In other words, the information retained must determine the required refined presentation up to the appropriate isomorphism. [ir_discussion_v001.md](ir_discussion_v001.md)
 
-*Prototype script bug recorded in source audit:* DeepSeek's prototype Python Lift-Receipt isomorphism checker incorrectly applied the carrier permutation `φ` to observable output values ([ir_discussion_v001.md](ir_discussion_v001.md)), allowing false identifications of nonisomorphic observable structures; the bug must not be carried into implementation.
+_Prototype script bug recorded in source audit:_ DeepSeek's prototype Python Lift-Receipt isomorphism checker incorrectly applied the carrier permutation `φ` to observable output values ([ir_discussion_v001.md](ir_discussion_v001.md)), allowing false identifications of nonisomorphic observable structures; the bug must not be carried into implementation.
 
 ## Consequences
 
 | ID | Consequence |
-|---|---|
+| --- | --- |
 | A09 | An obstruction certificate need not be a repair certificate. |
 | A10 | Destructive forgetting can eliminate future Lift capability. |
 | A11 | Lift may require enlarging the retained carrier. |
@@ -717,7 +721,7 @@ Two qualifications should be added before formalization:
 I would replace the ambiguous Lift/Forget formulations scattered throughout the historical documents with the following distinctions.
 
 | Operation | Meaning |
-|---|---|
+| --- | --- |
 | **Forget** | Pass to a coarser adequate quotient. |
 | **Refine** | Introduce a finer congruence on a retained carrier. |
 | **Lift** | Reconstruct or introduce a presentation supporting newly admitted demands. |
@@ -750,7 +754,7 @@ The distinction should be explicit in the Omega Engine implementation.
 These should be preserved as Lean regression theorems, not buried in historical conversations.
 
 | ID | Counterexample | Refutes |
-|---|---|---|
+| --- | --- | --- |
 | C01 | Two records with and without cross-record gluing | Local records determine composition |
 | C02 | Shared variable in ordinary carrier semantics | Ternary incidence is universally necessary |
 | C03 | Coherent versus comparison loop | Orientation can always be forgotten |
@@ -784,7 +788,7 @@ Pure core Lean 4.33.0 (`import Init`, **zero Mathlib**, **zero `sorry`**, **zero
    - [lean4/One.lean](../../atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4/One.lean) (`lake build One` exit 0, 43 jobs; all 56 new `#print axioms` principals depend only on subsets of `{propext, Classical.choice, Quot.sound}`, zero `sorryAx`).
 
 | Ledger ID | Verified Lean theorem (`One.IrLedger.*` / `One.IrLedgerCounterexamples.*`) |
-|---|---|
+| --- | --- |
 | M01 / C01 | `Foundation.local_records_do_not_determine_incidence` / `c01_local_records_not_composition` |
 | M02 | `Foundation.gluing_represents_finite_chain` |
 | M03 / C03 | `Foundation.orientation_forget_obstruction`, `Foundation.forget_orientation_equal` / `c03_orientation_obstruction` |
@@ -832,7 +836,7 @@ The paper does not need to reproduce all three historical research trajectories.
 I would retain five central mathematical results.
 
 | Section | Central result |
-|---|---|
+| --- | --- |
 | 1. Admission | Local records do not determine shared incidence. |
 | 2. Composition | Witness-preserving composition requires coherent bindings. |
 | 3. Forget | The maximal sound congruence determines the least compositional memory. |
@@ -876,7 +880,7 @@ Together they give the One and Aleph program a precise, demand-relative theory o
 # 13. What remains open
 
 | Question | Status |
-|---|---|
+| --- | --- |
 | Absolute minimality of Minus One | Open |
 | General exhaustion interval conjecture | Open |
 | Operational necessity of multiplication | Open |
@@ -897,7 +901,7 @@ Recorded from [ir_discussion_v001.md](ir_discussion_v001.md) (Part 4).
 Every substantive result carries two independent verdicts: **Validity** (proved/checked/false/unresolved) and **Novelty** (established/rediscovered/extension/candidate novel/unknown). A Lean proof establishes validity only, not originality.
 
 | Result | Validity | Novelty verdict |
-|---|---|---|
+| --- | --- | --- |
 | `A01` General compositional-memory theorem (\(\Theta_{\mathcal D} = \operatorname{Syn}(R_{\mathcal D})\)) | Lean-verified | **REDISCOVERED** (Słomiński syntactic congruence, universal algebra) |
 | `A04–A07` Restricted-context quotient, profiles, saturation, observable region | Lean-verified | **ESTABLISHED** specialization |
 | `A08–A14` Lift-Receipt existence, budget bounds, insufficiency | Lean-verified | **ESTABLISHED** elementary factorization / pigeonhole |
