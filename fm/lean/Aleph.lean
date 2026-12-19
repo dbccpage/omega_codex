@@ -65,6 +65,7 @@ import Aleph.«0.2.3.1.4.SixPredicates»
 import Aleph.«0.2.3.1.5.FutureFaithfulCompression»
 import Aleph.«0.2.3.1.6.Diagnostics»
 import Aleph.«0.2.3.1.7.ObserverRelativeNonidentifiability»
+import Aleph.«0.2.3.1.8.FiberDescentClassifier»
 import Aleph.«0.2.3.2.0.InstrumentReports»
 import Aleph.«0.2.3.3.0.RestrictionTransport»
 import Aleph.«0.3.0.0.0.SeparatingLessons»
@@ -140,6 +141,7 @@ import Aleph.«0.4.1.13.7.CapBoundedElimination»
 import Aleph.«0.4.1.13.8.ContextGraphBoundary»
 import Aleph.«0.4.1.13.9.PairwiseGlobalObstruction»
 import Aleph.«0.4.1.13.10.CochainBoundary»
+import Aleph.«0.4.1.13.11.CoveringHigherSynthesis»
 import Aleph.«0.4.2.0.0.FiniteGenesisExamples»
 import Aleph.«0.4.2.1.0.LicensedFrames»
 import Aleph.«0.4.2.1.1.FiniteLadderReadings»
@@ -154,6 +156,7 @@ import Aleph.«0.4.2.7.0.SpectralSchatten»
 import Aleph.«0.4.2.8.0.ShortTimeFactors»
 import Aleph.«0.4.2.9.0.JordanQuaternion»
 import Aleph.«0.4.2.10.0.ProjectedEvolution»
+import Aleph.«0.4.2.11.0.ObserverDynamicsSeparation»
 import Aleph.«0.4.3.0.0.PresentationTransport»
 import Aleph.«0.5.0.0.0.QubitReadout»
 import Aleph.«0.5.1.0.0.TorusReadoutCost»

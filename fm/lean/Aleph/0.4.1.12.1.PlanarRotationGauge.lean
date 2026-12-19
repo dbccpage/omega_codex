@@ -132,6 +132,60 @@ theorem so2_circle_const (j : Int × Int → Nat)
   rcases so2_transitive_on_circle u v hu hv with ⟨R, hR⟩
   rw [← hR, h_inv]
 
+
+/-! ## Wave 2 (paper 040): finite rotation subgroup does not select
+
+AuthorityEffect: None.  Invariance under the finite quarter-turn group
+`C₄ ⊂ SO(2)` (and under a reflection) is shared by the `ℓ¹` and `ℓ∞`
+gauges, which are not scalar multiples.  A finite collection of
+rotations therefore does not imply the `SO(k)` classification
+(040 Theorem 3.1); transitivity on the circle (`so2_circle_const`,
+for the integer circle) or the continuum group is load-bearing.
+No `Real`, `sqrt`, or Lie-group structure is imported. -/
+
+/-- Quarter-turn rotation. -/
+def quarterTurn (p : Int × Int) : Int × Int := (-p.2, p.1)
+
+def l1Gauge2 (p : Int × Int) : Nat := p.1.natAbs + p.2.natAbs
+
+def maxGauge2 (p : Int × Int) : Nat := max p.1.natAbs p.2.natAbs
+
+theorem l1Gauge2_quarterTurn_invariant (p : Int × Int) :
+    l1Gauge2 (quarterTurn p) = l1Gauge2 p := by
+  simp [quarterTurn, l1Gauge2, Int.natAbs_neg, Nat.add_comm]
+
+theorem maxGauge2_quarterTurn_invariant (p : Int × Int) :
+    maxGauge2 (quarterTurn p) = maxGauge2 p := by
+  simp [quarterTurn, maxGauge2, Int.natAbs_neg, Nat.max_comm]
+
+theorem l1Gauge2_reflection_invariant (p : Int × Int) :
+    l1Gauge2 (p.2, p.1) = l1Gauge2 p := by
+  simp [l1Gauge2, Nat.add_comm]
+
+theorem maxGauge2_reflection_invariant (p : Int × Int) :
+    maxGauge2 (p.2, p.1) = maxGauge2 p := by
+  simp [maxGauge2, Nat.max_comm]
+
+/-- Finite-subgroup invariance does not select a shape: both gauges
+above are quarter-turn invariant, agree on the axis unit, and are
+not scalar multiples of each other. -/
+theorem quarterTurn_invariance_not_select :
+    (∀ p, l1Gauge2 (quarterTurn p) = l1Gauge2 p) ∧
+    (∀ p, maxGauge2 (quarterTurn p) = maxGauge2 p) ∧
+    l1Gauge2 (1, 0) = maxGauge2 (1, 0) ∧
+    ¬ ∃ c : Nat, ∀ p, maxGauge2 p = c * l1Gauge2 p := by
+  refine ⟨l1Gauge2_quarterTurn_invariant, maxGauge2_quarterTurn_invariant,
+    rfl, ?_⟩
+  rintro ⟨c, hc⟩
+  have h1 := hc (1, 0)
+  have h2 := hc (1, 1)
+  simp [l1Gauge2, maxGauge2] at h1 h2
+  omega
+
+#print axioms quarterTurn_invariance_not_select
+#print axioms l1Gauge2_quarterTurn_invariant
+#print axioms maxGauge2_quarterTurn_invariant
+
 #print axioms sphere_const_of_unit_transitive
 #print axioms gauge_of_unit_transitive
 #print axioms so2_transitive_on_circle
