@@ -82,3 +82,20 @@ Consolidates the valuable, nonredundant mathematical, computational, and provena
 - **Deleted source directory:** `experiments/ana_000_to_cog_war_asi/derivations/` (`297` files, `103,665,379` bytes, including `279` files / `103,499,171` bytes in `publication_records/evidence/`).
 - **Retained document:** `experiments/ana_000_to_cog_war_asi/documentation/derivations_distilled.md`.
 - **Compression:** `>99.99%` byte reduction (`103,665,379` bytes → `~7 KB`).
+---
+
+## 9. APS pedagogy distillation (recovered 2026-12-18, sole remaining derivations file)
+
+Source: `derivations/anomalon_pedagogy/aps/docs/aps_distillation.md` (7,441 B, blob `63298bb06f90e61e397270ae0a162964bde71dea`, SHA-256 `ccbecbf3e293532ac0697e9364d3e1c73d596c32e604c05200de644605d53c2d`), re-added in `f1900210a50a` after the 297-file removal `8a9d116b5afb`. Class UNIQUE+HISTORICAL+COUNTEREXAMPLE. Its S1–S9 checker is canonical at `atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/009_situated_inquiry_coupling_feedback_and_retained_distinctions/code/aps_finite_checks.py` (blob `e002663891f71576bb4f0e9b4db92263dc02fba9`, run exit 0). Exact-rational: S1,S2,S6,S8. Float tol 1e-12 (weaker, CHECKED only): S3–S5,S7,S9.
+
+- **S1 CHECKED:** triangle `delta=(1,1,0)`, `r01+r12-r02=2`, L1 repair cost min 2, witnesses f=(0,1,2),(0,1,0). Not fiber minimax.
+- **S2 CHECKED:** normalisation (3,1)/(6,2)->(3/4,1/4); Born (1/5,4/5) vs L1 (1/3,2/3) separate assumptions.
+- **S3–S4 CHECKED:** Hadamard c± same (1/2,1/2) report, opposite readouts; `P_A=1/2+sqrt(w1w2)cosθ`. ReportFiberDescent instance, not whole-fiber theorem.
+- **S5 CHECKED:** w=9/10,γ=1: V=3/5,D=4/5; `V=|γ|` only at w=1/2 (counterexample retained).
+- **S6 CHECKED exact:** Kraus diag(1,3/5),diag(0,4/5); rho01=[1/2,3/10,9/50,27/250], P_A=[1,4/5,17/25,76/125]; log deletion ≠ U^T.
+- **S7 CHECKED:** relative state retains phase absent convention. **S8 CHECKED:** roots (5±√5)/10, rational candidates excluded. **S9 CHECKED:** Bell basis identity only, no negative-mass content.
+- **COUNTEREXAMPLES retained:** Laman K4+triangle n=6,e=9, 6≤5 false (raw 2n-e-3=0 insufficient); (2,7,3) infeasible; gap≠area; coboundary≠conservation; Bloch/Regge/geometric-phase corrections.
+- **Provenance UNIQUE:** five evidence tiers computed/replayed/source-reported/supplied/open; bridge discipline assuming≠therefore.
+- **Pedagogy UNIQUE:** prediction before formalism; one control one question; inline qualifications; optional participation, no dark patterns.
+- **OPEN:** dangling S10 reference, no fixture; 25-file/432,600 B source claim supplied unverifiable, not lossless evidence. Duplicate `fiber_minimax.rs` blob `53f84b5f…` two copies, single-owner transfer owed outside scope.
+- **Deletion fence:** whether re-add in Jeremy's `jhc local changes` was deliberate is unestablished; confirm before deleting sole remaining file. Inbound refs: exact path 1 (this doc), aps_distillation 0 (search index lag fence), CI/lakefile/Cargo clean; legacy dag/derivations/anomalon_pedagogy refs already dangling pre-existing.
