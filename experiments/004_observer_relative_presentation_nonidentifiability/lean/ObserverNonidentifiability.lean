@@ -40,6 +40,7 @@ application's implementation.
 import Aleph.«0.0.0.0.2.Reports»
 import Aleph.«0.0.0.0.3.Obstruction»
 import Aleph.«0.0.0.0.4.Refinement»
+import Aleph.«0.2.1.3.2.ImageFactorBridge»
 import Aleph.«0.2.3.1.7.ObserverRelativeNonidentifiability»
 import Aleph.«1.2.0.0.34.MirrorNonIdentification»
 import Aleph.«1.2.0.0.41.ReportDescent»
@@ -63,9 +64,9 @@ theorem kernel_subset_iff_realized_decode {X : Type u} {R : Type v} {Q : Type w}
   (realized_fiber_decode_iff q f).symm
 
 /-- BRIDGE (multi-observer, joint refinement). A protected demand factors
-through the joint of two admitted reports iff it is constant on the fibers of
-each. Composition of the imported `realized_fiber_decode_iff` with
-`Aleph.Refinement.joint_eq_iff` (`Quotient.lift` over the joint kernel;
+through the joint of two supplied reports iff it is constant on the joint
+fibers of `(q₁, q₂)`. Composition of the imported `realized_fiber_decode_iff`
+with `Aleph.Refinement.joint_eq_iff` (`Quotient.lift` over the joint kernel;
 choice-free). -/
 theorem demand_factors_joint_iff {X : Type u} {R : Type v} {S : Type z} {Q : Type w}
     (q₁ : Report X R) (q₂ : Report X S) (f : Demand X Q) :
@@ -87,8 +88,8 @@ theorem demand_factors_joint_iff {X : Type u} {R : Type v} {S : Type z} {Q : Typ
 
 /-- A generic actor keeping a memory `m` beside the report answers the readout.
 Generalization of the imported `OmegaCodex.Reasoning.ReportDescent.Answers`
-(whose owner proves the biconditional constructively on `Fin n` carriers); the
-statement here is the choice-free direction at arbitrary carriers. -/
+(whose owner establishes the biconditional constructively on `Fin n` carriers);
+the statement here is the choice-free direction at arbitrary carriers. -/
 def Answers {X : Type u} {R : Type v} {M : Type z} {Q : Type w}
     (q : Report X R) (m : X → M) (a : Demand X Q) : Prop :=
   ∃ g : R → M → Q, ∀ x, a x = g (q x) (m x)
@@ -152,11 +153,11 @@ theorem two_model_decoding_of_separation {X : Type u} {Y : Type v} {Z : Type w}
      · exact if_pos rfl
      · exact if_neg (Ne.symm hsep)⟩
 
-/-- BRIDGE (witnessed obstruction ⇒ joint correction). After a witnessed
-obstruction `O q f`, the joint report `Joint q f` both factors the demand and
-separates the witnessed pair: correction following a witnessed obstruction.
-Composition of the imported `Aleph.Refinement.joint_adequate` with
-`adequate_preserves`; packaged for experiment 005 item 5. -/
+/-- Fenced positive control only (not substantive or minimal repair discovery).
+After a witnessed obstruction `O q f`, adjoining the demand itself via
+`Joint q f` necessarily factors `f` via `Prod.snd` and separates the witnessed
+pair. This does not establish that a useful, compatible, or minimal repair has
+been found. Composition of `Aleph.Refinement.joint_adequate`. -/
 theorem correction_after_obstruction {X : Type u} {R : Type v} {Q : Type w}
     (q : Report X R) (f : Demand X Q) {a b : X} (h : O q f a b) :
     (∃ d : R × Q → Q, ∀ x, d (Joint q f x) = f x)
@@ -191,95 +192,11 @@ theorem erased_stays_erased {X S V : Type} (s : X → S) (step : X → X)
 
 end Orpni001.Bridge
 
-/-! ## Fenced block: the ImageFactorBridge residue
+/-! ## Canonical ImageFactorBridge re-export (duplicate `Orpni001.Fenced` removed)
 
-Owner: `Aleph.«0.2.1.3.2.ImageFactorBridge»`. That owner's import chain
-reaches `0.2.3.1.3.FiberDescent` → `0.2.3.1.0.QuotientDescent` →
-`1.2.0.0.8.ObsDescent` → the `0.0.2.3.x` primitive-difference family, which is
-outside the assembled closure for this slice, so the block is RESTATEd here
-against the imported obstruction pieces (`Aleph.Obstruction` supplies
-`ReportKernel`, `RealizedReportFiber`, `realized_fiber_decode_iff`,
-`O_blocks_factors`, `demand_descends_to_realized_fibers`,
-`empty_source_no_pair`, `empty_source_no_factors`, `emptyReport`,
-`emptyAnswer`). Wiring this owner into the closure remains open follow-up
-work. -/
-
-namespace Orpni001.Fenced
-
-open Aleph.Report Aleph.Obstruction
-
-/-- Realized values of `pi` inside the report codomain.
-Owner: `Aleph.ImageFactor.SubtypeImage`. -/
-abbrev SubtypeImage {X : Type u} {R : Type v} (pi : X → R) :=
-  { r : R // ∃ x : X, pi x = r }
-
-/-- A subtype decoder forces fiber constancy. No choice.
-Owner: `Aleph.ImageFactor.fiber_constant_of_subtype_decoder`. -/
-theorem fiber_constant_of_subtype_decoder {X : Type u} {R : Type v} {Q : Type w}
-    {pi : X → R} {need : X → Q} (d : SubtypeImage pi → Q)
-    (hd : ∀ a, d ⟨pi a, ⟨a, rfl⟩⟩ = need a) :
-    ∀ a b, pi a = pi b → need a = need b := by
-  intro a b hab
-  have hpt : (⟨pi a, ⟨a, rfl⟩⟩ : SubtypeImage pi) = ⟨pi b, ⟨b, rfl⟩⟩ :=
-    Subtype.ext hab
-  exact (hd a).symm.trans ((congrArg d hpt).trans (hd b))
-
-/-- Subtype decoder iff fiber constancy (the reverse uses `Classical.choice`,
-as in the owner). Owner:
-`Aleph.ImageFactor.subtype_decoder_iff_fiber_constant`. -/
-theorem subtype_decoder_iff_fiber_constant {X : Type u} {R : Type v} {Q : Type w}
-    (pi : X → R) (need : X → Q) :
-    (∃ d : SubtypeImage pi → Q, ∀ a, d ⟨pi a, ⟨a, rfl⟩⟩ = need a) ↔
-      (∀ a b, pi a = pi b → need a = need b) := by
-  constructor
-  · rintro ⟨d, hd⟩
-    exact fiber_constant_of_subtype_decoder d hd
-  · intro h
-    refine ⟨fun r => need (Classical.choose r.2), ?_⟩
-    intro a
-    exact h (Classical.choose (⟨a, rfl⟩ : ∃ x, pi x = pi a)) a
-      (Classical.choose_spec (⟨a, rfl⟩ : ∃ x, pi x = pi a))
-
-/-- An `O` pair blocks a subtype decoder. Owner:
-`Aleph.ImageFactor.O_blocks_subtype_decoder`. -/
-theorem O_blocks_subtype_decoder {X : Type u} {R : Type v} {Q : Type w}
-    {pi : X → R} {need : X → Q} {a b : X} (h : O pi need a b) :
-    ¬ ∃ d : SubtypeImage pi → Q, ∀ x, d ⟨pi x, ⟨x, rfl⟩⟩ = need x := by
-  intro ⟨d, hd⟩
-  exact h.2 (fiber_constant_of_subtype_decoder d hd a b h.1)
-
-/-- Empty source, two encodings, both true: no `O` pair exists, total
-reconstruction is impossible, yet reconstruction over the realized image and
-over the subtype image both exist. Realized-image reconstruction is NOT total
-reconstruction, and neither is identity. Owner:
-`Aleph.ImageFactor.empty_source_two_encodings`, composed here from the
-imported `Aleph.Obstruction` pieces. -/
-theorem empty_source_two_encodings :
-    ¬ (∃ a b, Aleph.Obstruction.O Aleph.Obstruction.emptyReport
-        Aleph.Obstruction.emptyAnswer a b) ∧
-    ¬ (Aleph.Obstruction.Factors Aleph.Obstruction.emptyReport
-        Aleph.Obstruction.emptyAnswer) ∧
-    (∃ decode : RealizedReportFiber Aleph.Obstruction.emptyReport → Aleph.EmptyCarrier.Presentation,
-      ∀ a, decode (Quotient.mk (ReportKernel Aleph.Obstruction.emptyReport) a)
-        = Aleph.Obstruction.emptyAnswer a) ∧
-    (∃ d : SubtypeImage Aleph.Obstruction.emptyReport → Aleph.EmptyCarrier.Presentation,
-      ∀ a, d ⟨Aleph.Obstruction.emptyReport a, ⟨a, rfl⟩⟩ = Aleph.Obstruction.emptyAnswer a) ∧
-    ¬ Nonempty (Unit → Aleph.EmptyCarrier.Presentation) ∧
-    ¬ Nonempty (SubtypeImage Aleph.Obstruction.emptyReport) := by
-  have hpair := Aleph.Obstruction.empty_source_no_pair
-  have hfac := Aleph.Obstruction.empty_source_no_factors
-  refine ⟨hpair, hfac, ?_, ?_, ?_, ?_⟩
-  · exact Aleph.Obstruction.demand_descends_to_realized_fibers
-      Aleph.Obstruction.emptyReport Aleph.Obstruction.emptyAnswer
-      (fun a => Empty.elim a)
-  · exact ⟨fun r => False.elim (Exists.elim r.2 (fun x _ => Empty.elim x)),
-      fun a => Empty.elim a⟩
-  · rintro ⟨f⟩
-    exact Empty.elim (f ())
-  · rintro ⟨r⟩
-    exact Exists.elim r.2 (fun x _ => Empty.elim x)
-
-end Orpni001.Fenced
+All subtype-image and empty-source boundary theorems are now imported directly
+from canonical `Aleph.«0.2.1.3.2.ImageFactorBridge»` (`Aleph.ImageFactor.*`);
+the restated `Orpni001.Fenced` namespace has been eliminated. -/
 
 /-! ## Finite executable witnesses -/
 
@@ -310,13 +227,14 @@ end Orpni001.Witness
 
 #print axioms Orpni001.Bridge.kernel_subset_iff_realized_decode
 #print axioms Orpni001.Bridge.demand_factors_joint_iff
+#print axioms Orpni001.Bridge.answers_require_joint_fiber_constancy
 #print axioms Orpni001.Bridge.memory_reconstruction_requires_joint_descent
 #print axioms Orpni001.Bridge.two_model_decoding_requires_separation
 #print axioms Orpni001.Bridge.two_model_decoding_of_separation
 #print axioms Orpni001.Bridge.correction_after_obstruction
 #print axioms Orpni001.Bridge.no_decoder_needs_no_carrier_terms
 #print axioms Orpni001.Bridge.erased_stays_erased
-#print axioms Orpni001.Fenced.fiber_constant_of_subtype_decoder
-#print axioms Orpni001.Fenced.subtype_decoder_iff_fiber_constant
-#print axioms Orpni001.Fenced.O_blocks_subtype_decoder
-#print axioms Orpni001.Fenced.empty_source_two_encodings
+#print axioms Aleph.ImageFactor.fiber_constant_of_subtype_decoder
+#print axioms Aleph.ImageFactor.subtype_decoder_iff_fiber_constant
+#print axioms Aleph.ImageFactor.O_blocks_subtype_decoder
+#print axioms Aleph.ImageFactor.empty_source_two_encodings

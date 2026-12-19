@@ -154,12 +154,12 @@ theorem repetition_success_does_not_transfer :
   refine ⟨fun x => rfl, ⟨true, ?_, rfl⟩⟩
   decide
 
-/-- BRIDGE (item 6, correction after a witnessed obstruction). Once the
-obstruction `O pi keepCase` is witnessed on the occasions, the joint report
-both factors the demand and separates the witnessed pair: the correction is
-earned by the witnessed distinction. Composition of the imported
-`Aleph.Refinement.joint_adequate` (via `paired_factors`) with
-`paired_separates`. -/
+/-- Fenced positive control only (not substantive or minimal repair discovery).
+Once the obstruction `O pi keepCase` is witnessed on the occasions, adjoining
+the demand itself via `Aleph.Refinement.rho` necessarily factors `keepCase`
+and separates the witnessed pair. This does not establish that a useful,
+compatible, or minimal repair has been found. Composition of
+`Aleph.Refinement.paired_factors` with `Aleph.Refinement.paired_separates`. -/
 theorem correction_after_witnessed_obstruction :
     (∃ d : Aleph.Mark.Presentation × Aleph.Report.Occasion → Aleph.Report.Occasion,
         ∀ x, d (Aleph.Refinement.rho x) = Aleph.Report.keepCase x)
