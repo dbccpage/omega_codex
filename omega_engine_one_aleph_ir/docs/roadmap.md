@@ -239,3 +239,14 @@ Completed slices (details in [reconstruction_experiment_001.md](../research/reco
 - **DV-02 (`CHECKED`):** Added A03 completeness receipts, A04 idempotent `backfill_deps_and_sigs`, A05 `resolved`/`stale`/`external_or_missing` dep status counts, A06 adversarial capture/collision tests (`cargo test` `24/24`), and A07 per-process RSS reporting.
 - **DV-03 (`CHECKED`, structural only):** Mechanical anti-unification across `4,026` external `Mathlib.Algebra.Group.*` theorems produced `K=340` templates, `R=742` (`C_R=0.1843`, `C_F=2.1824`, `1.911×` net byte ratio counting `template+params`, `E_eliminated_lean_verified=0`).
 - **DV-04 / DV-05 (`OPEN`):** Replay Lean proofs for sampled `DV-03` dual clusters to move `E_eliminated_lean_verified > 0`, and migrate surviving constructions out of benchmark `0.0.0.0.8.GenerativeReconstruction.lean` into their earliest justified Aleph DAG positions.
+
+### DV-04 / DV-05 Progress (2026-12-19)
+- **DV-03 Lean `v4.36.0` replay (`PROVED` on 5 sampled clusters):** `N=30` real `Mathlib.Algebra.Group.*` theorems (`inv_inv`/`neg_neg`, `add_comm`/`mul_comm`, `zero_add`/`one_mul`, `inv_one`/`neg_zero`, `add_zero`/`mul_one`), `K=5` minimal templates, `R=30`, **`E_eliminated_lean_verified = 25`**, `0` axioms on all `16` audited symbols, plus negative control `neg_control_list_append_not_comm`. Scope: one-law dual-notation + hierarchy re-exports parameterized by operator and law hypotheses.
+- **DV-05 first migration slice (`PROVED`):** Migrated `R14`/`R16` `PairQuotient` out of benchmark `0.0.0.0.8.GenerativeReconstruction.lean` to flat canonical address `fm/lean/Aleph/0.1.1.0.1.PairQuotient.lean` (`PQ_EXIT=0`, `.olean` built, `0` warnings, `0` `sorry`, `0` `Classical.choice`, `[propext, Quot.sound]` max).
+- **Remaining migration plan from `0.0.0.0.8.GenerativeReconstruction.lean`:**
+  - `R01`/`R02`/`R03` → already owned by `0.0.0.0.0.{MinusOne,PreMark,Mark}` & `0.0.0.0.1.Relation`
+  - `R04`/`R07`/`R10`/`R20` → already owned by `0.0.0.0.3.Obstruction`, `0.0.0.0.4.Refinement`, `0.0.0.0.7.CriterionRetention`
+  - `R09` → merge fixed-point-free separation into `0.4.4.0.67.InvolutionPrimitiveTrial`
+  - `R13`/`R15` → place minimal `MonoidPresentation` / `GroupPresentation` flat under `0.1.1.0.*` once authorized
+  - `R17`/`R18`/`R19` → reconcile with `0.4.1.13.10.CochainBoundary` and `1.1.0.0.100–112.Lggr*`
+- **DV-03 multi-law derived replay (`PROVED`):** `N=10` real `Group`/`AddGroup` theorems (`mul_inv_cancel_right`/`add_neg_cancel_right`, `inv_mul_cancel_right`/`neg_add_cancel_right`, `mul_inv_cancel_left`/`add_neg_cancel_left`, `inv_mul_cancel_left`/`neg_add_cancel_left`, `mul_inv_rev`/`neg_add_rev`), `K=5` primitive-axiom derived proofs (`ML_EXIT=0`, `0` warnings, `0` axioms on all `16` audited symbols, **`E_eliminated_lean_verified = 5`**; combined DV-03 replay total: `N=40`, `K=10`, **`E_eliminated_lean_verified = 30`**).

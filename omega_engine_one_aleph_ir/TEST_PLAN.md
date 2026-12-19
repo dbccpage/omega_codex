@@ -141,3 +141,11 @@ Note: On Windows, run Python tests with `cwd=omega_engine_one_aleph_ir` in small
 | `ExportIR.lean` `v4.33.0` compatibility smoke test | `elan run leanprover/lean4:v4.33.0 lean --run ExportIR.lean .../0.0.0.0.3.Obstruction.olean` | `EXIT=0`, `records_emitted=58`, `records_omitted=5` | `CHECKED` |
 | DV-01 `M01-Mathlib-fixed` (`v4.36.0`, `readModuleDataParts`) | `scratch/run_dv01_m01.py` | `272/272` modules, `export_complete=true`, `0` failed batches, `0` dropped lines, `16,199` decls (`0` misclassified `axiom`s), `77.38 MB` Rust RSS, `qc=ok`, `0` FK errors | `CHECKED` |
 | DV-03 `Mathlib.Algebra.Group.*` mechanical anti-unification | `scratch/dv03_group_family.py` | `N=4,026`, `K=340`, `R=742` (`0` round-trip failures), `C_R=0.1843`, `C_F=2.1824`, `1.911×` net byte ratio (`template+params`), `E_eliminated_lean_verified=0` | `CHECKED` (structural only) |
+
+## DV-03 Lean Replay & `PairQuotient` Migration Checks (2026-12-19)
+
+| Check | Command | Result | Status |
+|---|---|---|---|
+| DV-03 Lean `v4.36.0` replay (`5` clusters, `N=30`, `K=5`) | `lake env lean scratch/dv03_replay.lean` (`fm/lean/Math/MUB`, read-only) | `DV03_EXIT=0`, `R=30/30`, `E_eliminated_lean_verified=25`, `16/16` audited symbols zero-axiom (5 `def`→`theorem` linter warnings) | `PROVED` (sampled one-law templates) |
+| `fm/lean/Aleph/0.1.1.0.1.PairQuotient.lean` (`R14`/`R16` migration) | `lake env lean "Aleph/0.1.1.0.1.PairQuotient.lean" -o ...` (`fm/lean`, Lean `4.33.0`) | `PQ_EXIT=0`, `0` errors, `0` warnings, `0` `sorry`, `0` `Classical.choice`, `[propext, Quot.sound]` max | `PROVED` |
+| DV-03 multi-law derived Lean `v4.36.0` replay (`5` clusters, `N=10`, `K=5`) | `lake env lean scratch/dv03_multilaw_replay.lean` (`fm/lean/Math/MUB`, read-only) | `ML_EXIT=0`, `0` errors, `0` warnings, `R=10/10`, `E_eliminated_lean_verified=5`, `16/16` audited symbols zero-axiom | `PROVED` (primitive axioms only) |
