@@ -1,0 +1,6 @@
+name = "AlephIRLedger"
+version = "0.1.0"
+defaultTargets = ["Aleph"]
+
+[[lean_lib]]
+name = "Aleph"

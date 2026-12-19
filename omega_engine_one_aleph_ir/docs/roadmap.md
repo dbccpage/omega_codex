@@ -20,6 +20,7 @@ M03 + M08 + M09 -> M10 (LLM-Assisted Discovery & Reuse)
 ```
 
 Review challenge to Draft 0.1:
+
 - **Re-order note:** Partial `M04` (read-only expression DAG hash-consing + `One.AbsorbedExpr` view) landed alongside `M01` because `ir.Interner` already had a frozen `expr-node-v2` SHA-256 contract, zero Lean/SQLite schema churn, and gave an immediate 17.8x internal speedup on the 58-declaration `Obstruction` export. Full `M04` (replacing `production.py` + `one_codec.py` + `ir.py` codecs with one Rust codec) still depends on `M01` + `M02`.
 - **Missing prerequisite in Draft 0.1:** Toolchain reconciliation (`4.33.0` root/Aleph/One vs `4.34.1` Math vs hardcoded `4.35.0` in `verify.py` / `test_evaluate_adversarial.py` / `test_schemas_e2e.py` / `test_verify_obstruction_refine.py`) and Windows CRLF line-ending protection for `pilot/evidence/*.tsv` block a clean green `M00` baseline on Windows.
 - **Hidden duplicate owner:** `One/DifferentialAudit/FutureKernel.lean` (2,190 lines) remains in the tree despite `One/Future.lean` (2,774 lines) stating it is deleted once landed. `aleph_ir/transport_ir.py` (1,965 lines) is also absent from `ALEPH_IR_004_*`.
@@ -27,6 +28,7 @@ Review challenge to Draft 0.1:
 ## Milestones
 
 ### M00 — Reproducible Baseline (`CHECKED` with recorded blockers)
+
 - **Inputs:** `omega_engine_one_aleph_ir/`, `src/aleph/ir/`, `atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4/One/`, `fm/lean/Aleph/` (1,102 `.lean` files, 802 `.olean` files under `v4.33.0`), `fm/lean/Math/` (200,833 `.lean` files under `v4.34.1`).
 - **Outputs:** Executed test inventory, 58-declaration `Aleph.«0.0.0.0.3.Obstruction»` JSONL baseline, `benchmarks.jsonl` rows, defect list.
 - **Mathematical obligations:** Reuse existing `One/Core.lean`, `One/AlephIR.lean`, `ComponentBoundary.lean`; no new axioms or `sorry`.
@@ -41,6 +43,7 @@ Review challenge to Draft 0.1:
 - **Outstanding blockers:** (1) `.gitattributes` `-text`/LF rule for `pilot/evidence/*.tsv`, (2) toolchain parametrization for `4.33.0`/`4.35.0` tests and `verify.py:TOOLCHAIN_LABEL`, (3) Windows `Init` resolution in `compute_env_digest`, (4) missing `~/workspace/aleph_ir/work/baseline/run` artifacts for strict manifest replay.
 
 ### M01 — Domain and API Contracts (`CHECKED` partial slice; full schema `NOT_RUN`)
+
 - **Inputs:** M00 inventory and `One/Core.lean`, `One/AlephIR.lean`, `aleph_ir/schemas.py`, `aleph_ir/transport_ir.py`, `src/aleph/ir/src/outcome.rs`.
 - **Outputs:** Frozen `MathematicalOutcome<T>` + `EngineError` envelope (`aleph_ir.engine_result/v1`), exit-code table (`0/10/11/12/13/2`), unified `Declaration` / `Expression` / `Obstruction` / `Demand` / `Residual` / `Certificate` / `CorpusSnapshot` contract mapped to existing Lean & Python types.
 - **Mathematical obligations:** Keep syntactic identity, structural equality, definitional equality, propositional equivalence, demand-relative equivalence, future equivalence, and reconstructibility disjoint; keep `EngineError` disjoint from `Obstructed`/`Refused`/`Unresolved`/`BudgetExhausted`.
@@ -51,6 +54,7 @@ Review challenge to Draft 0.1:
 - **Outstanding blockers:** Approval of minimal domain model and `aleph_ir.engine_result/v1` envelope; resolution of `ExportIR.lean` FNV-1a-64 vs `export_receipt.py` SHA-256 receipt mismatch.
 
 ### M02 — Rust Ingestion and Indexing (`NOT_RUN`)
+
 - **Inputs:** M01 contracts, `aleph_ir/inventory.py`, `aleph_ir/corpus.py`, `aleph_ir/index.py`, `ExportIR.lean`.
 - **Outputs:** Rust inventory scanner (preserving structured quoted `canon_module`), streaming JSONL + receipt validator (`dep-fp/v1`, explicit cycle/incomplete flags, duplicate path retention on `ambiguous`), SQLite schema v4+ writer/reader.
 - **Mathematical obligations:** `canon_module` preserves quoting (`A.«B.C» ≠ A.B.C`); unresolved/ambiguous/truncated closures stay `incomplete` with empty certificate; `Active(e) => Active(src) ∧ Active(dst)`.
@@ -61,6 +65,7 @@ Review challenge to Draft 0.1:
 - **Outstanding blockers:** M01 contract approval; receipt hash alignment (`sha256` vs `fnv-1a-64`).
 
 ### M03 — Mathematical Retrieval (`NOT_RUN`)
+
 - **Inputs:** M02 index, `aleph_ir/detect.py`, `aleph_ir/evaluate.py`, `aleph_ir/index.py`.
 - **Outputs:** Non-quadratic candidate indexes (exact class, signature `type_key`/`skeleton_key`, rare-subterm posting list with `max_df` cutoff, typed law profile) + precision/recall/ranking benchmark harness.
 - **Mathematical obligations:** Retrieval returns syntactic leads only (`verified_pairs = 0`); bounded search flags `exhaustive=false` and omits pair-object allocation above budget.
@@ -71,6 +76,7 @@ Review challenge to Draft 0.1:
 - **Outstanding blockers:** M02 index + adjudicated retrieval query set beyond the 29 pilot pairs.
 
 ### M04 — Rust Expression Representation & Unified Codec (`CHECKED` partial DAG slice; full codec `NOT_RUN`)
+
 - **Inputs:** M01 contracts, `ir.py:Interner`, `production.py:_dag_archive`, `one.py:Archive`, `one_codec.py`.
 - **Outputs:** Single canonical Rust DAG + pack/unpack codec replacing the 3 separate Python codecs (`ir.py`, `production.py`, `one_codec.py`), keeping exact `expr-node-v2` content keys.
 - **Mathematical obligations:** Exact round-trip reconstruction for all admitted `ExportIR` tags; `NodeKeyCollision` refuses silent merge; `One.AbsorbedExpr` residual nodes stay exact.
@@ -81,6 +87,7 @@ Review challenge to Draft 0.1:
 - **Outstanding blockers:** Select canonical archive wire format (decisions.md D004).
 
 ### M05 — Comparative Normal-Form Experiments (`NOT_RUN`)
+
 - **Inputs:** M04 codec, identical C00/C01/C02 corpora and preservation contracts, `aleph_ir_004_compression_experiments.md`.
 - **Outputs:** Controlled comparison of NF00 (raw ExportIR), NF01 (hash-consed DAG), NF02 (binder-normalized), NF03 (typed anti-unification), NF04 (demand-relative), NF05 (future-faithful), NF06 (Lift/Forget IR).
 - **Mathematical obligations:** Denominator charges generator + parameters + dictionary + adapters + certificates + residuals; zero incorrect merges under declared demand.
@@ -91,6 +98,7 @@ Review challenge to Draft 0.1:
 - **Outstanding blockers:** M04 codec.
 
 ### M06 — Obstruction-Driven Refinement (`NOT_RUN`)
+
 - **Inputs:** M05, `aleph_ir/obstruction.py`, `aleph_ir/refine.py`, `distinctions/cp2/{quotient,checker}.py`, `One/Core.lean`.
 - **Outputs:** Rust obstruction search + partition refinement + independent witness checker with explicit refusal/cost/label separation.
 - **Mathematical obligations:** Coarsest stable refinement on finite carriers (`≤ |X| - b₀` strict passes); shortest separating word per split; empty/singleton/partial-transition policies explicit.
@@ -101,6 +109,7 @@ Review challenge to Draft 0.1:
 - **Outstanding blockers:** M01, M04.
 
 ### M07 — Future-Faithful Compression (`NOT_RUN`)
+
 - **Inputs:** M06, `One/Future.lean`, `One/AlephIR.lean` (`IR3Automaton`), `One/DifferentialAudit/RegressionControls.lean`.
 - **Outputs:** Rust `FutureTable` engine with exact rational (`num-rational`) costs, refusal-only and cost-only distinctions, and separating continuations.
 - **Mathematical obligations:** Exact `Rat`/`Int` arithmetic; no merge across label/refusal/enabled-cost/continuation differences; disabled costs remain inert; `countdown` sharpness preserved.
@@ -111,6 +120,7 @@ Review challenge to Draft 0.1:
 - **Outstanding blockers:** M06; Lean reconciliation of `One/Future.lean` vs `One/DifferentialAudit/FutureKernel.lean`.
 
 ### M08 — Verified Mathematical Generalization (`NOT_RUN`)
+
 - **Inputs:** M05–M07, `aleph_ir/generalize.py`, `verify.py`, `ExportIR.lean --env-query`, Experiments A/B/C.
 - **Outputs:** Rust first-order/typed anti-unification + certificate generator + Lean replay batch verifier (isolated per-batch `Trial.lean`/`Checked.lean` so one failure never drops siblings).
 - **Mathematical obligations:** Capture-avoiding substitutions; unresolved hole types stay unresolved; `sorryAx`/`Lean.ofReduceBool` demote; `env_digest` stays labelled partial fingerprint.
@@ -121,6 +131,7 @@ Review challenge to Draft 0.1:
 - **Outstanding blockers:** M05, M06; `verify.py` batch isolation and toolchain alignment.
 
 ### M09 — Corpus-Scale Deployment (C02–C05) (`NOT_RUN`)
+
 - **Inputs:** M02, M04, existing compatible `.olean` caches (`fm/lean/.lake` 802 Aleph `.olean`s; separate Math build when present).
 - **Outputs:** Bounded, resumable, shard-scheduled pipeline covering inventory at C02 (~1,102), C03 (10,000), C04 (50,000), C05 (~200,833 Math + 1,102 Aleph), keeping inventory/artifact/extraction/index/verification coverage separate.
 - **Mathematical obligations:** No cross-version `.olean` mixing; explicit omitted-work records for unextracted shards; no full-corpus Lake build required.
@@ -131,6 +142,7 @@ Review challenge to Draft 0.1:
 - **Outstanding blockers:** M02, M04.
 
 ### M10 — LLM-Assisted Mathematical Discovery and Reuse (`NOT_RUN`)
+
 - **Inputs:** M03 retrieval, M08 verified abstractions, M09 corpus index, provider adapters via repo-local env vars (no secrets logged).
 - **Outputs:** Controlled benchmark comparing LLM discovery with Aleph retrieval/reuse vs raw Lean source prompts on identical problem sets.
 - **Mathematical obligations:** Every LLM-proposed equivalence or generalization passes Rust checks + Lean replay before reuse.
@@ -139,7 +151,6 @@ Review challenge to Draft 0.1:
 - **Acceptance criteria:** Measured token/cost/latency delta and verified reuse rate with zero unverified promotions.
 - **Actual results:** `NOT_RUN`.
 - **Outstanding blockers:** M03, M08, M09.
-
 
 ---
 
@@ -195,6 +206,7 @@ Review challenge to Draft 0.1:
 ## Aleph IR V0 Update & Remaining-Obligation DAG (2026-12-19, base `9d7f1dc59d`)
 
 Completed in V0:
+
 - Native Lean `4.33.0` executable `omega_engine_one_aleph_ir/lean/.lake/build/bin/aleph-demand-check.exe` (proved soundness/completeness lemmas, zero `sorry`).
 - Canonical Aleph consolidation: `fm/lean/Aleph/Discovery/FiniteLiftObstruction.lean` (`[propext, Quot.sound]`).
 - `detect.py` single-pass `_normalized_subterms_fast` (`3.15×` faster / `4.32×` lower RAM on C00; C01 `5.06 s`; `79/79` tests).
@@ -205,7 +217,7 @@ Completed in V0:
 ### Remaining-Obligation DAG
 
 | Obligation | Obstruction | Existing Mechanism | Missing Mechanism | Dependencies | Smallest Next Implementation | Acceptance Criterion |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | **O1: Human H03 adjudication** | Agent type-checked `retrieval_query_set_v1.jsonl` (`pending-human-signoff`); `Q08` has 0 true Lawvere theorems in C02 | `retrieval_query_set_v1.jsonl` + `retrieval_eval.py` (`RET00`–`RET05`, deduplicated) | Jeremy/ChatGPT sign-off + C03/Math search for Q08 + tune hybrid BM25/mechanism weights | C02/C03 SQLite DB | Human review of Q01–Q10 labels | Signed-off labels + verified MRR/Hits@10 |
 | **O2: Bounded-memory C03+ ingest** | **RESOLVED (`CHECKED`):** `77.36 MB` Peak RSS (`16.32×` reduction from `1,262.66 MB`), `115.31 s` (`1.12×` faster) | `src/aleph/ir/src/store.rs` (per-decl interner, `KEY_CACHE_LIMIT=32_768`, `last_insert_rowid()`) | — | — | Completed | Peak RSS `< 300 MB` + exact C03 parity (`55,060` decls / `1,093,269` nodes) |
 | **O3: Binder/head-aware generalization** | First-order `generalize.anti_unify` refused `28/28` cross-module C02 pairs | `aleph_ir/generalize.py` + `detect.py` law hits | Binder-telescope normalization & head-abstraction templates | C03 DB | Prototype `anti_unify_telescope` on `Obstruction` ↔ `DistinctionTransports` pairs | Produces replayable Lean template for ≥1 cross-module pair |
@@ -218,6 +230,7 @@ Completed in V0:
 ## Dual-Vertical Convergence Update (2026-12-19, base `507f8c641d`)
 
 Completed slices (details in [reconstruction_experiment_001.md](../research/reconstruction_experiment_001.md)):
+
 - **Vertical A (Ingestion, dependencies, & structural signatures — `CHECKED`):**
   - `.olean.private` merge + `--max-body-nodes` in `lean/ExportIR.lean` verified on `v4.36.0` (`M01-Mathlib`: `16,962` decls, `12,750` `theorem`, `0` misclassified `axiom`s) and `v4.33.0` (`C01-proofs`: `737` theorem bodies, `5/5` round-trips).
   - Additive `decl_dep` + `decl_structural_sig` tables (`user_version=4`), `analyze-families`, and `deps` queries in `src/aleph/ir` + `engine_client.py` (`cargo test` `19/19`, `test_dual_vertical_v1` `3/3`).
@@ -229,18 +242,21 @@ Completed slices (details in [reconstruction_experiment_001.md](../research/reco
   - Non-destructive Section B6 elimination/absorption audit ledger grounded in disk census (`1,108` `.lean` files in `fm/lean/Aleph/`, `141` Aleph + `17` One stale orphan `.olean`s).
 
 ### Remaining Open Items
+
 1. **Iterative `ExportIR.lean` traversal (`OPEN`):** Eliminate Windows stack overflow `0xC0000005` on `3/6` `M01-Mathlib` batches (`154/275` emitted) and re-run `M01-Mathlib` to `275/275` modules.
 2. **Lean proof-replay promotion for `coercion_stripped_key` clusters (`OPEN`):** Promote sampled `Group`/`AddGroup` dual clusters from `structural-lead-only-not-equivalence` to replayable Lean transport proofs.
 3. **Human sign-off on B6 cleanup & `O1` (`OPEN`):** Authorize removal of `158` stale orphan `.olean` build artifacts, consolidation of duplicate `D2`/`S2` and `Report`/`Demand` definitions, and final sign-off on `retrieval_query_set_v1.jsonl`.
 4. **Foundational boundaries (`OPEN`):** Constructive derivation of `PreMark.Read` host-type quantification from bare `MinusOne.Confrontation` (`R02`); non-eliminable `IR-2` additive/coboundary structure (`r18_same_kernel_diff_image`); infinite/Hilbert-space terms outside finite `CoordVec`.
 
 ### PR #1559 Review Repairs Completed (2026-12-19)
+
 - **DV-01 (`CHECKED`):** `readModuleDataParts` fix in `ExportIR.lean` resolves `0xC0000005`; `M01-Mathlib-fixed` completed `272/272` modules (`export_complete=true`, `0` failed batches, `0` dropped lines, `0` misclassified `axiom`s).
 - **DV-02 (`CHECKED`):** Added A03 completeness receipts, A04 idempotent `backfill_deps_and_sigs`, A05 `resolved`/`stale`/`external_or_missing` dep status counts, A06 adversarial capture/collision tests (`cargo test` `24/24`), and A07 per-process RSS reporting.
 - **DV-03 (`CHECKED`, structural only):** Mechanical anti-unification across `4,026` external `Mathlib.Algebra.Group.*` theorems produced `K=340` templates, `R=742` (`C_R=0.1843`, `C_F=2.1824`, `1.911×` net byte ratio counting `template+params`, `E_eliminated_lean_verified=0`).
 - **DV-04 / DV-05 (`OPEN`):** Replay Lean proofs for sampled `DV-03` dual clusters to move `E_eliminated_lean_verified > 0`, and migrate surviving constructions out of benchmark `0.0.0.0.8.GenerativeReconstruction.lean` into their earliest justified Aleph DAG positions.
 
 ### DV-04 / DV-05 Progress (2026-12-19)
+
 - **DV-03 Lean `v4.36.0` replay (`PROVED` on 5 sampled clusters):** `N=30` real `Mathlib.Algebra.Group.*` theorems (`inv_inv`/`neg_neg`, `add_comm`/`mul_comm`, `zero_add`/`one_mul`, `inv_one`/`neg_zero`, `add_zero`/`mul_one`), `K=5` minimal templates, `R=30`, **`E_eliminated_lean_verified = 25`**, `0` axioms on all `16` audited symbols, plus negative control `neg_control_list_append_not_comm`. Scope: one-law dual-notation + hierarchy re-exports parameterized by operator and law hypotheses.
 - **DV-05 first migration slice (`PROVED`):** Migrated `R14`/`R16` `PairQuotient` out of benchmark `0.0.0.0.8.GenerativeReconstruction.lean` to flat canonical address `fm/lean/Aleph/0.1.1.0.1.PairQuotient.lean` (`PQ_EXIT=0`, `.olean` built, `0` warnings, `0` `sorry`, `0` `Classical.choice`, `[propext, Quot.sound]` max).
 - **Remaining migration plan from `0.0.0.0.8.GenerativeReconstruction.lean`:**
