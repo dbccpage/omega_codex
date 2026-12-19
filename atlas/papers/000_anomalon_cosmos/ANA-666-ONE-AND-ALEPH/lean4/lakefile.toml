@@ -4,4 +4,4 @@ defaultTargets = ["One"]
 
 [[lean_lib]]
 name = "One"
-roots = ["One", "ComponentBoundary"]
+roots = ["One", "One.ComponentBoundary"]
