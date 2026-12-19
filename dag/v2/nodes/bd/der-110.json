@@ -85,19 +85,19 @@
     {
       "content_sha256": "b529bad065c9ca00ba16806e4c3d558cfb4e046561abd1362593d828d60cf628",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Observer_Visibility.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/Observer_Visibility.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "a13ddc299fe75000b0b5665f36100ff46c2ec3ddf1a77e7d1b3e535cab7e256a",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/research_readings/s6_4.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/research_readings/s6_4.json",
       "role": "document_reference"
     },
     {
       "content_sha256": "c00665831c00880a129d0d3fc1396e089637d8a24766d8b0533013e811cebc88",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/research_readings/s6_4_support.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/research_readings/s6_4_support.json",
       "role": "document_reference"
     }
   ],

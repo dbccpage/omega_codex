@@ -741,8 +741,8 @@ constancy holds vacuously and the realized-fiber decoder exists
 exists. (Aleph.md §6 lists this as a direct example; here it is a
 checked separation of the two levels.) -/
 theorem realized_not_total_empty :
-    One.Kernel.FiberConstant (fun e : Empty => ()) (fun e : Empty => e) ∧
-    ¬ One.Kernel.Factors (fun e : Empty => ()) (fun e : Empty => e) := by
+    One.Kernel.FiberConstant (fun _ : Empty => ()) (fun e : Empty => e) ∧
+    ¬ One.Kernel.Factors (fun _ : Empty => ()) (fun e : Empty => e) := by
   refine ⟨fun a => a.elim, ?_⟩
   rintro ⟨d, -⟩
   exact (d ()).elim
@@ -1441,7 +1441,7 @@ theorem futureReport_coarsestWitness {X A L W : Type}
     (T : FutureTable X A L) (q : X → W) :
     CoarsestWitness T q (futureReport T q) :=
   ⟨futureReport_faithful T q,
-   fun _ s hf x y hxy => faithful_kernel_futureReport T q hf hxy⟩
+   fun _ _ hf _ _ hxy => faithful_kernel_futureReport T q hf hxy⟩
 
 theorem exists_coarsestWitness {X A L W : Type} (T : FutureTable X A L)
     (q : X → W) :
@@ -1477,7 +1477,7 @@ theorem mergeable_greatest {X A L W : Type} (T : FutureTable X A L)
   ⟨⟨mergeable_refl T q, fun h => mergeable_symm T q h,
     fun h₁ h₂ => mergeable_trans T q h₁ h₂⟩,
    fun _ _ h => mergeable_subset_kernel T q h,
-   fun Z s hf x y hxy => ⟨Z, s, hf, hxy⟩,
+   fun Z s hf _ _ hxy => ⟨Z, s, hf, hxy⟩,
    (futureReport_faithful T q).2,
    fun x y => mergeable_eq_futureReport T q x y⟩
 
@@ -1958,7 +1958,7 @@ theorem refineReport_eq_of_horizon_of_label_coverage
         simp [runWord, hx, hy] at h1
       | some v =>
         obtain ⟨huv, hcost⟩ := horizon_succ_successor T q h hx hy
-        simp [hx, hy, ih u v huv, hcost]
+        simp [ih u v huv, hcost]
 
 theorem refineReport_eq_iff_horizon_of_label_coverage
     {X A L W : Type} (T : FutureTable X A L) (q : X → W)
@@ -2251,7 +2251,7 @@ theorem profile_joint_eq_iff {X A L W V : Type}
     cases hy : runWord T w y with
     | none => simp
     | some v =>
-      simp only [hx, hy, Option.map_some]
+      simp only [Option.map_some]
       constructor
       · intro h
         have h1 : (q u, p u) = (q v, p v) :=

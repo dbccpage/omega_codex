@@ -228,9 +228,9 @@ theorem pass (s : Section A B) (log : Fin 8 → Gate → Option Signals)
 end PFP.Rewriting
 
 /-! The grammar and its observation boundary.
-All productions are transcribed from rewriting/pfp.ebnf. Every recognizer
-call has an explicit start. Literal spelling (including Unicode sequences)
-is retained; parsing is not admission, denotation, or permission.
+All productions are transcribed from rewriting/pfp.ebnf and rewriting/genesis.ebnf.
+Every recognizer call has an explicit start. Literal spelling (including Unicode
+sequences) is retained; parsing is not admission, denotation, or permission.
 -/
 namespace SymbolGame.Grammar
 
@@ -313,6 +313,24 @@ def production : String → Option Expr
   | "balance_matrix" => some (.seq (.seq (.seq (.seq (.seq (.seq (.lit "balance<") (.lit "sites:")) (.ref "digits")) (.lit ",")) (.lit "trace:")) (.ref "digits")) (.lit ">"))
   | "refusal" => some (.seq (.seq (.lit "refusal<") (.ref "refusal_code")) (.lit ">"))
   | "refusal_code" => some (.alt (.alt (.alt (.lit "ERR_FIBER_NON_CONSTANT") (.lit "ERR_MALFORMED_FILLER")) (.lit "ERR_CAPACITY_EXHAUSTED")) (.lit "ERR_DUAL_IMBALANCE"))
+  | "genesis_statement" => some (.alt (.alt (.alt (.ref "genesis_event") (.ref "delta_candidate")) (.ref "regime_snapshot")) (.ref "token"))
+  | "token" => some (.alt (.alt (.alt (.ref "ground_token") (.ref "supplied_token")) (.ref "pair_token")) (.ref "cut_token"))
+  | "pair_token" => some (.seq (.seq (.seq (.lit "<") (.ref "glyph")) (.ref "glyph")) (.lit ">"))
+  | "cut_token" => some (.seq (.seq (.seq (.seq (.lit "<") (.ref "glyph")) (.lit "->")) (.ref "glyph")) (.lit ">"))
+  | "genesis_event" => some (.alt (.alt (.alt (.alt (.alt (.ref "supply_event") (.ref "admit_datum_event")) (.ref "admit_form_event")) (.ref "admit_inst_event")) (.ref "admit_rule_all_event")) (.ref "impose_event"))
+  | "supply_event" => some (.seq (.seq (.lit "supply(") (.ref "token")) (.lit ")"))
+  | "admit_datum_event" => some (.seq (.seq (.lit "admit_datum(") (.ref "token")) (.lit ")"))
+  | "admit_form_event" => some (.seq (.seq (.lit "admit_form(") (.ref "digits")) (.lit ")"))
+  | "admit_inst_event" => some (.seq (.seq (.seq (.seq (.seq (.seq (.lit "admit_inst(") (.ref "digits")) (.lit ",")) (.lit "[")) (.alt .eps (.seq (.ref "digits") (.many (.seq (.lit ",") (.ref "digits")))))) (.lit "]")) (.lit ")"))
+  | "admit_rule_all_event" => some (.seq (.seq (.lit "admit_rule_all(") (.ref "digits")) (.lit ")"))
+  | "impose_event" => some (.seq (.seq (.seq (.seq (.lit "impose(") (.ref "digits")) (.lit ",")) (.ref "digits")) (.lit ")"))
+  | "delta_candidate" => some (.seq (.seq (.lit "delta<") (.alt .eps (.seq (.ref "candidate_item") (.many (.seq (.lit ";") (.ref "candidate_item")))))) (.lit ">"))
+  | "candidate_item" => some (.alt (.alt (.alt (.ref "new_datum") (.ref "new_form")) (.ref "new_inst")) (.ref "new_rule_all"))
+  | "new_datum" => some (.lit "NewDatum")
+  | "new_form" => some (.seq (.seq (.lit "NewForm(") (.ref "digits")) (.lit ")"))
+  | "new_inst" => some (.seq (.seq (.seq (.seq (.seq (.seq (.lit "NewInst(") (.ref "digits")) (.lit ",")) (.lit "[")) (.alt .eps (.seq (.ref "digits") (.many (.seq (.lit ",") (.ref "digits")))))) (.lit "]")) (.lit ")"))
+  | "new_rule_all" => some (.seq (.seq (.lit "NewRuleAll(") (.ref "digits")) (.lit ")"))
+  | "regime_snapshot" => some (.seq (.seq (.seq (.seq (.seq (.seq (.seq (.seq (.seq (.lit "regime<") (.lit "data:")) (.ref "digits")) (.lit ",")) (.lit "forms:")) (.ref "digits")) (.lit ",")) (.lit "insts:")) (.ref "digits")) (.seq (.seq (.seq (.lit ",") (.lit "rules:")) (.ref "digits")) (.lit ">")))
   | _ => none
 
 /-- The unbounded declarative contract; repetition must make progress. -/
@@ -604,13 +622,32 @@ def cases : List Case := [
   ⟨"WDP_016_TRANSPORT_D0_REJECT_EMPTY", "d0_map", "d0()", false⟩,
   ⟨"WDP_017_WITNESS_REJECT_INVALID_STATUS", "quotient_witness", "witness<fiber:w,status:INVALID_STATUS>", false⟩,
   ⟨"WDP_018_REFUSAL_REJECT_UNKNOWN_CODE", "refusal", "refusal<UNKNOWN_ERROR>", false⟩,
+  ⟨"GEN_001", "genesis_statement", "<>", true⟩,
+  ⟨"GEN_002", "genesis_statement", "<a>", true⟩,
+  ⟨"GEN_003", "genesis_statement", "<ab>", true⟩,
+  ⟨"GEN_004", "genesis_statement", "<a->b>", true⟩,
+  ⟨"GEN_005", "genesis_statement", "supply(<>)", true⟩,
+  ⟨"GEN_006", "genesis_statement", "admit_datum(<ab>)", true⟩,
+  ⟨"GEN_007", "genesis_statement", "admit_form(2)", true⟩,
+  ⟨"GEN_008", "genesis_statement", "admit_inst(0,[])", true⟩,
+  ⟨"GEN_009", "genesis_statement", "admit_inst(1,[0,2])", true⟩,
+  ⟨"GEN_010", "genesis_statement", "admit_rule_all(3)", true⟩,
+  ⟨"GEN_011", "genesis_statement", "impose(1,2)", true⟩,
+  ⟨"GEN_012", "genesis_statement", "delta<>", true⟩,
+  ⟨"GEN_013", "genesis_statement", "delta<NewDatum;NewForm(1);NewInst(2,[0,1]);NewRuleAll(3)>", true⟩,
+  ⟨"GEN_014", "genesis_statement", "regime<data:2,forms:1,insts:3,rules:0>", true⟩,
+  ⟨"GEN_015", "genesis_event", "supply<>", false⟩,
+  ⟨"GEN_016", "admit_inst_event", "admit_inst(1,[0,])", false⟩,
+  ⟨"GEN_017", "delta_candidate", "delta<NewDatum,NewForm(1)>", false⟩,
+  ⟨"GEN_018", "regime_snapshot", "regime<data:1,forms:1,insts:1>", false⟩,
+  ⟨"GEN_019", "delta_candidate", "delta<NewDatum;NewDatum;NewForm(1);NewForm(2);NewInst(1,[1,2]);NewInst(2,[3,1]);NewRuleAll(1)>", true⟩,
 ]
 
 def mismatches : List String :=
   (cases.filter fun c =>
     recognizes (32 * (c.text.toList.length + 1)) c.start c.text != c.accept).map Case.id
 
-#guard cases.length == 182
+#guard cases.length == 201
 #guard mismatches == []
 
 end SymbolGame.Grammar
@@ -692,4 +729,158 @@ theorem nonDescent_iff (s : Section X Y) (b : Y) :
   · exact outside s b
 
 end TypedDescent
+
+/-! Genesis Wire Rewriting Strategies (G1–G10, transcribed from
+    rewriting/rewriting_strategies_gen_wire.md). AuthorityEffect: None. -/
+section GenesisWire
+
+/-- 4-coordinate Genesis regime state (Def 2.1). -/
+structure GenesisState where
+  data  : List String
+  forms : List Nat
+  insts : List (Nat × List Nat)
+  rules : List Nat
+  deriving DecidableEq, Repr
+
+def GenesisState.empty : GenesisState :=
+  { data := [], forms := [], insts := [], rules := [] }
+
+/-- Canonical snapshot encoding (Strategy G3). -/
+def GenesisState.snapshot (σ : GenesisState) : String :=
+  "regime<data:" ++ toString σ.data.length ++
+  ",forms:" ++ toString σ.forms.length ++
+  ",insts:" ++ toString σ.insts.length ++
+  ",rules:" ++ toString σ.rules.length ++ ">"
+
+inductive GenesisItem where
+  | newDatum (token : String)
+  | newForm (id : Nat)
+  | newInst (formId : Nat) (args : List Nat)
+  | newRuleAll (formId : Nat)
+  deriving DecidableEq, Repr
+
+inductive GenesisEvent where
+  | supply (token : String)
+  | admitDatum (token : String)
+  | admitForm (id : Nat)
+  | admitInst (formId : Nat) (args : List Nat)
+  | admitRuleAll (formId : Nat)
+  | impose (d1 d2 : Nat)
+  deriving DecidableEq, Repr
+
+inductive GenesisError where
+  | diagonalViolation
+  | unadmittedFormArity
+  | unsatisfiedObstruction
+  deriving DecidableEq, Repr
+
+def isDiagonal : List Nat → Bool
+  | [a, b] => a == b
+  | _ => false
+
+/-- Apply one candidate item under declared dedup (G7) and irreflexivity (Def 2.7) policy. -/
+def applyItem (dedup : Bool) (irrefl : List Nat) (σ : GenesisState) :
+    GenesisItem → Except GenesisError GenesisState
+  | .newDatum t =>
+      if dedup && σ.data.contains t then .ok σ
+      else .ok { σ with data := σ.data ++ [t] }
+  | .newForm k =>
+      .ok { σ with forms := σ.forms ++ [k] }
+  | .newInst k args =>
+      if !σ.forms.contains k then .error .unadmittedFormArity
+      else if irrefl.contains k && isDiagonal args then .error .diagonalViolation
+      else .ok { σ with insts := σ.insts ++ [(k, args)] }
+  | .newRuleAll k =>
+      .ok { σ with rules := σ.rules ++ [k] }
+
+/-- Atomic sequential delta fold (Strategy G2). -/
+def applyDelta (dedup : Bool) (irrefl : List Nat) (σ : GenesisState)
+    (items : List GenesisItem) : Except GenesisError GenesisState :=
+  items.foldlM (applyItem dedup irrefl) σ
+
+/-- Elementary event transition (Def 2.2, Strategy G1). -/
+def stepEvent (dedup : Bool) (irrefl : List Nat) (σ : GenesisState) :
+    GenesisEvent → Except GenesisError GenesisState
+  | .supply _ => .ok σ
+  | .impose _ _ => .ok σ
+  | .admitDatum t => applyItem dedup irrefl σ (.newDatum t)
+  | .admitForm k => applyItem dedup irrefl σ (.newForm k)
+  | .admitInst k args => applyItem dedup irrefl σ (.newInst k args)
+  | .admitRuleAll k => applyItem dedup irrefl σ (.newRuleAll k)
+
+/-- Terminal receipt sealing (Strategies G8 & G10, AP-GEN08). -/
+def sealGenesis (sat : GenesisState → Bool) (σ : GenesisState) :
+    Except GenesisError String :=
+  if sat σ then .ok ("<<cert><" ++ σ.snapshot ++ "><receipt>>>")
+  else .error .unsatisfiedObstruction
+
+theorem supply_preserves_state (dedup : Bool) (irrefl : List Nat)
+    (σ : GenesisState) (t : String) :
+    stepEvent dedup irrefl σ (.supply t) = .ok σ := rfl
+
+theorem admitDatum_dedup_idempotent (irrefl : List Nat) (σ : GenesisState)
+    (t : String) (hMem : σ.data.contains t = true) :
+    stepEvent true irrefl σ (.admitDatum t) = .ok σ := by
+  dsimp only [stepEvent, applyItem]
+  rw [hMem]
+  rfl
+
+theorem admitDatum_occurrence_grows (irrefl : List Nat) (σ : GenesisState)
+    (t : String) :
+    stepEvent false irrefl σ (.admitDatum t) =
+      .ok { σ with data := σ.data ++ [t] } := by
+  simp [stepEvent, applyItem]
+
+theorem unadmitted_form_refused (dedup : Bool) (irrefl : List Nat)
+    (σ : GenesisState) (k : Nat) (args : List Nat)
+    (hMiss : σ.forms.contains k = false) :
+    applyItem dedup irrefl σ (.newInst k args) = .error .unadmittedFormArity := by
+  dsimp only [applyItem]
+  rw [hMiss]
+  rfl
+
+theorem diagonal_refused_under_irreflexive (dedup : Bool) (irrefl : List Nat)
+    (σ : GenesisState) (k a : Nat)
+    (hForm : σ.forms.contains k = true) (hIrr : irrefl.contains k = true) :
+    applyItem dedup irrefl σ (.newInst k [a, a]) = .error .diagonalViolation := by
+  dsimp only [applyItem]
+  rw [hForm, hIrr]
+  simp [isDiagonal]
+
+theorem sealGenesis_blocks_unsatisfied (sat : GenesisState → Bool)
+    (σ : GenesisState) (hUnsat : sat σ = false) :
+    sealGenesis sat σ = .error .unsatisfiedObstruction := by
+  simp [sealGenesis, hUnsat]
+
+theorem sealGenesis_ok_of_sat (sat : GenesisState → Bool)
+    (σ : GenesisState) (hSat : sat σ = true) :
+    sealGenesis sat σ = .ok ("<<cert><" ++ σ.snapshot ++ "><receipt>>>") := by
+  simp [sealGenesis, hSat]
+
+-- Trace 1 executable check: supply(<>) does not mutate; admit yields regime<data:2,forms:1,insts:1,rules:0>
+private def trace1Result : Except GenesisError String := do
+  let s0 ← stepEvent true [] GenesisState.empty (.supply "<>")
+  let s1 ← applyDelta true [] s0
+    [.newDatum "<a>", .newDatum "<b>", .newForm 1, .newInst 1 [1, 2]]
+  pure s1.snapshot
+
+#guard match trace1Result with
+  | .ok "regime<data:2,forms:1,insts:1,rules:0>" => true
+  | _ => false
+
+-- AP-GEN02 executable check: diagonal self-loop under irreflexive policy is refused
+#guard match applyDelta true [1] GenesisState.empty [.newDatum "<a>", .newForm 1, .newInst 1 [1, 1]] with
+  | .error .diagonalViolation => true
+  | _ => false
+
+end GenesisWire
+
 end PFP.Rewriting
+
+#print axioms PFP.Rewriting.supply_preserves_state
+#print axioms PFP.Rewriting.admitDatum_dedup_idempotent
+#print axioms PFP.Rewriting.admitDatum_occurrence_grows
+#print axioms PFP.Rewriting.unadmitted_form_refused
+#print axioms PFP.Rewriting.diagonal_refused_under_irreflexive
+#print axioms PFP.Rewriting.sealGenesis_blocks_unsatisfied
+#print axioms PFP.Rewriting.sealGenesis_ok_of_sat

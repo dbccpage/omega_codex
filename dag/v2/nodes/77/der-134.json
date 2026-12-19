@@ -116,19 +116,19 @@
     {
       "content_sha256": "a3584a898372b122136aa57a58adc1f572673d6e56043f3a3de3762791f3e889",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Succession_and_Duration.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/Succession_and_Duration.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "9d1a66c670e57390c094dc5e4de04064c56e0428f0997df39f659be1bfeb6c52",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/research_readings/s6_2.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/research_readings/s6_2.json",
       "role": "document_reference"
     },
     {
       "content_sha256": "1a1285162f12effd696f16a9267a63eb5a84681bc279843e7162ef7c8ec99158",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/succession_duration.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/verification/succession_duration.json",
       "role": "document_reference"
     }
   ],

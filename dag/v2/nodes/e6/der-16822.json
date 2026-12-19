@@ -45,13 +45,13 @@
     {
       "content_sha256": "c112074773cffbc989830b6b40874119ee70b035b45f2975f5fc54b43686b404",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Supply_and_Demand.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/Supply_and_Demand.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "b2b4911b0ffa5e1db37858c7f8091adadfa56ac00b9e6f2c164d0e6616fb564a",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/supply_and_demand.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/verification/supply_and_demand.json",
       "role": "document_reference"
     }
   ],

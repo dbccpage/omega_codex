@@ -95,19 +95,19 @@
     {
       "content_sha256": "91ec1b9a3b85d1ec4a933e3b1c2cd62b70a69dba03961011cd7086b09f66f911",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Pointed_Occurrence.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/Pointed_Occurrence.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "74f7bfa6431cca53e734a8402102272d93df07ba5effd78b28074ee00ea46ff9",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/pointed_occurrence.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/verification/pointed_occurrence.json",
       "role": "document_reference"
     },
     {
       "content_sha256": "ec9bbcca6ec66af837e73519445bff97bda2095136724453963bf6ae70a77858",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/pointed_occurrence_compat.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/verification/pointed_occurrence_compat.json",
       "role": "document_reference"
     }
   ],

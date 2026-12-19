@@ -48,13 +48,13 @@
     {
       "content_sha256": "fe461d0057ec14c786ba83eadf05fc1474459a3f783a74cc67a91610a0e52af6",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Passage_Attachment.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/Passage_Attachment.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "2a71144de57921a7119e049058e6ab5ced339d73d7e260080afcf9b9610ef3cd",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/passage_attachment.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/primitives/omega_codex_eschaton/verification/passage_attachment.json",
       "role": "document_reference"
     }
   ],
