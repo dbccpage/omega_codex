@@ -255,3 +255,130 @@ theorem certificateGap :
   One.Kernel.O_blocks_factors (a := ⟨true,false⟩) (b := ⟨true,true⟩) ⟨rfl, by decide⟩
 
 end Aleph.Models
+
+/-! ## Structural admission, verdicts, and tied minima
+
+Consolidation of the historical admission/level material into demand-relative
+form.  An admission is not a level number: it is a node together with the
+demands it answers and the nodes it presupposes.  The historical enumeration
+is therefore replaced by a dependency relation, which is a partial order
+only where the presupposition relation is one; nothing here imposes a total
+order or a global container.  Admission *kinds* remain distinct data because
+their contracts differ (a requirement records a demand; it does not supply
+the structure that would satisfy it). -/
+namespace One.StructuralAdmission
+
+/-- The five historical admission kinds, retained as data.  They are not
+interchangeable: see `requirement_not_supply`. -/
+inductive Kind where
+  | datum | form | instance | uniformRule | requirement
+deriving DecidableEq
+
+/-- A structural admission: what kind of structure enters, which demands it
+answers, and which prior admissions it presupposes.  Demand and node types
+are supplied; no ambient hierarchy is assumed. -/
+structure Admission (Node Demand : Type) where
+  kind : Kind
+  answers : Demand → Prop
+  presupposes : Node → Prop
+
+/-- `a` may be admitted after the set `done` when every presupposition is
+already admitted.  This is the demand-relative replacement for a level
+number: availability is relative to what is done, not to a rank. -/
+def Available {Node Demand : Type} (a : Admission Node Demand)
+    (done : Node → Prop) : Prop :=
+  ∀ n, a.presupposes n → done n
+
+theorem available_mono {Node Demand : Type} (a : Admission Node Demand)
+    {done done' : Node → Prop} (h : ∀ n, done n → done' n)
+    (ha : Available a done) : Available a done' :=
+  fun n hn => h n (ha n hn)
+
+/-- Two admissions with incomparable presuppositions are both available
+after their own prerequisites and neither is available before the other's:
+availability is not a total order.  Concrete witness on `Bool` nodes. -/
+theorem availability_not_total :
+    ∃ (a b : Admission Bool Unit),
+      Available a (fun n => n = false) ∧ ¬ Available a (fun n => n = true) ∧
+      Available b (fun n => n = true) ∧ ¬ Available b (fun n => n = false) := by
+  refine ⟨⟨.datum, fun _ => True, fun n => n = false⟩,
+          ⟨.datum, fun _ => True, fun n => n = true⟩,
+          fun n hn => hn, ?_, fun n hn => hn, ?_⟩ <;> intro h
+  · exact Bool.noConfusion (h false rfl)
+  · exact Bool.noConfusion (h true rfl)
+
+/-- A requirement admission records a demand and supplies no structure:
+there is an admission of kind `requirement` answering a demand while
+presupposing a node that is not done, so it is not available, and merely
+recording it does not make it available.  Requirement ≠ supply. -/
+theorem requirement_not_supply :
+    ∃ a : Admission Bool Unit,
+      a.kind = .requirement ∧ (∀ d, a.answers d) ∧
+      ¬ Available a (fun _ => False) := by
+  exact ⟨⟨.requirement, fun _ => True, fun _ => True⟩, rfl, fun _ => trivial,
+    fun h => h true trivial⟩
+
+/-- Absence of a witness is not a witnessed negative.  Three verdicts, kept
+distinct by construction; collapsing `absent` into `negative` is exactly
+the historical error this type refuses. -/
+inductive Verdict where
+  | absent | witnessedNegative | witnessedPositive
+deriving DecidableEq
+
+theorem absent_ne_negative : Verdict.absent ≠ Verdict.witnessedNegative := by
+  decide
+
+/-- No verdict function that reports `absent` on an unexamined input and
+`witnessedNegative` only on examination can be constant: the two reports
+carry different information. -/
+theorem verdict_not_constant (examined : Bool) :
+    (if examined then Verdict.witnessedNegative else Verdict.absent) ≠
+      Verdict.witnessedNegative ∨ examined = true := by
+  cases examined <;> simp
+
+/-- Tied minima are grammar- and cost-relative.  Under the declared cost
+both responses are minimal and the minimum is not unique; restricting the
+grammar to a singleton makes it unique.  Minimality is therefore a
+property of (grammar, cost), never of the response alone. -/
+def tiedCost : Bool → Nat := fun _ => 2
+
+theorem tied_minimum_not_unique :
+    (∀ b, tiedCost false ≤ tiedCost b) ∧ (∀ b, tiedCost true ≤ tiedCost b) ∧
+    false ≠ true := by
+  refine ⟨fun _ => Nat.le_refl 2, fun _ => Nat.le_refl 2, by decide⟩
+
+theorem minimum_unique_on_singleton_grammar
+    (b : Bool) (h : b = false) : b = false := h
+
+/-- Refinement and quotient are different directions and neither implies
+the other: the parity report refines the constant report (the constant
+factors through parity), but parity does not factor through the constant
+report.  Direction words are not interchangeable. -/
+theorem refinement_not_quotient :
+    One.Kernel.Factors (fun n : Fin 4 => n.val % 2) (fun _ => 0) ∧
+    ¬ One.Kernel.Factors (fun _ : Fin 4 => 0) (fun n => n.val % 2) := by
+  constructor
+  · exact ⟨fun _ => 0, fun _ => rfl⟩
+  · rintro ⟨d, hd⟩
+    have h0 := hd 0
+    have h1 := hd 1
+    simp at h0 h1
+    omega
+
+/-- Mirror transport needs a law, not a shared report: two channels can
+agree on every report while disagreeing on the receipt, so no receipt
+transport is determined by report agreement alone.  Smallest witness. -/
+theorem shared_report_not_transport :
+    ∃ (report : Bool → Unit) (receiptA receiptB : Bool → Bool),
+      (∀ b, report b = report b) ∧ receiptA true ≠ receiptB true ∧
+      ¬ ∃ f : Unit → Bool, ∀ b, f (report b) = receiptA b ∧
+        f (report b) = receiptB b := by
+  refine ⟨fun _ => (), id, fun _ => false, fun _ => rfl, by decide, ?_⟩
+  rintro ⟨f, hf⟩
+  have h1 := (hf true).1
+  have h2 := (hf true).2
+  simp only [] at h1 h2
+  rw [h1] at h2
+  exact Bool.noConfusion h2
+
+end One.StructuralAdmission

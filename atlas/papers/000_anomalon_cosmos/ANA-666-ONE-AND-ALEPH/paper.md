@@ -16,7 +16,7 @@ agree today, a permitted partial rewrite that succeeds on one and refuses
 on the other separates their futures. Typed sections must reject outside
 their image. These are interface laws, not a claim that all grammars or
 rewrites are semantically complete. See
-[`lean4/One/AlephIR.lean`](lean4/One/AlephIR.lean) and
+[`lean4/One/1.2.AlephIR.lean`](lean4/One/1.2.AlephIR.lean) and
 [`GrammarRewriting.lean`](../ANA-051-PFP-SYMGAME/lean/GrammarRewriting.lean).
 
 - [One](#part-i-one): no consequences without an entered witness.
@@ -425,7 +425,7 @@ The transcript investigates stable observational refinement, descent, universal 
 
 ### ONE-EXT-LATER: What a later demand can distinguish
 
-**Statement.** Let \(c:X\to C\) be a code for a supplied finite presentation, and require a decoder only on realized codes. Every binary demand \(d:X\to\{0,1\}\) factors through \(c\) if and only if \(c\) is injective. If \(c(x)=c(y)\) for distinct \(x\) and \(y\), the indicator of \(\{x\}\) separates them, so that demand does not factor. If \(c\) is injective, each realized code names its source, and the scan in [`lean4/One/Core.lean`](lean4/One/Core.lean) (`One.Kernel.every_binary_demand_factors_iff_injective`) returns the demand at that source. Every genuine merge therefore has an explicit separating demand. Whether that demand is admitted is a further commitment. The saying supplies neither \(X\) nor a family of demands. This is a boundary inside a supplied host. It is not a denotation of the saying.
+**Statement.** Let \(c:X\to C\) be a code for a supplied finite presentation, and require a decoder only on realized codes. Every binary demand \(d:X\to\{0,1\}\) factors through \(c\) if and only if \(c\) is injective. If \(c(x)=c(y)\) for distinct \(x\) and \(y\), the indicator of \(\{x\}\) separates them, so that demand does not factor. If \(c\) is injective, each realized code names its source, and the scan in [`lean4/One/1.0.Core.lean`](lean4/One/1.0.Core.lean) (`One.Kernel.every_binary_demand_factors_iff_injective`) returns the demand at that source. Every genuine merge therefore has an explicit separating demand. Whether that demand is admitted is a further commitment. The saying supplies neither \(X\) nor a family of demands. This is a boundary inside a supplied host. It is not a denotation of the saying.
 
 **Holds On (Terms).** A supplied finite source `Fin n`, a supplied code into a type with decidable equality, and an arbitrary function from that source to `Bool`. Decoding is equality of the decoder with the demand on realized codes. Unrealized codes are not constrained.
 
@@ -434,7 +434,7 @@ The transcript investigates stable observational refinement, descent, universal 
 **Counterexamples / Excluded Scope.** countermodel: equality of two visible bits has boundary counts \((1,0,0,1)\) in the order \(00,01,10,11\). One free hidden bit doubles the realized states and the counts become \((2,0,0,2)\). Every visible feasibility bit survives, because a count is positive in the same four positions. An exact counting demand sees \(1\) become \(2\) and detects the erasure. Scaling the count vector by two changes those numerical values and does not change its equivalence kernel on the four visible inputs, since multiplication by two is injective on the nonnegative integers. [`_ow/one/gemini_03.md`](https://github.com/dbccpage/omega_codex/blob/ac170518b585fd29e5b1bf38f7f1ce369fdd08aa/_ow/one/gemini_03.md) marks this pair `Obs_N = NO` because the tuples differ. The kernel does not differ. obstructs: reading the indicator separation as a consequence of the saying, and reading a change of numerical values as a change of kernel.
 
 **Lean / Rust / Receipt Pointers.** Current owner:
-[`lean4/One/Core.lean`](lean4/One/Core.lean),
+[`lean4/One/1.0.Core.lean`](lean4/One/1.0.Core.lean),
 `One.Kernel.every_binary_demand_factors_iff_injective` (the former standalone
 `lean4/LaterDemand.lean` was absorbed; `AlephIR.later_demand_absorbed` is the
 bridge). The historical standalone elaboration on `leanprover/lean4:v4.33.0`
@@ -477,7 +477,7 @@ lake env lean -DwarningAsError=true One.lean
 Exit 0. For each theorem in the `#print axioms` census — `nothing_follows`, `exposure_at_least`, `exposure_attained`, `fieldless_unique`, `fieldless_no_two_cases`, `fieldless_not_empty`, `fieldless_roundtrip`, `unit_roundtrip`, `numerals_not_fixed`, `reports_not_fixed`, `fieldless_no_irrefl_witness`, `continuation_not_fixed`, `host_check_selects_neither`, `fieldless_ledger_still_selects_neither`, `HostMark.token_unique`, `HostMark.no_two_cases`, `HostMark.presentation_not_empty` — the elaborator reported that the theorem does not depend on any axioms. No `sorry`. The list equalities are `rfl` in the same file. The names in Carried external statements are not in that census. `ONE-EXT-LATER` is not in it either.
 
 Historical receipt (standalone file since absorbed into
-`lean4/One/Core.lean`): `lean -DwarningAsError=true LaterDemand.lean` exited 0
+`lean4/One/1.0.Core.lean`): `lean -DwarningAsError=true LaterDemand.lean` exited 0
 on the same toolchain, with `every_binary_demand_factors_iff_injective` and
 `scanFrom_found` depending on `propext` and `Quot.sound` only. Not re-run
 against the current combined tree.
@@ -1036,7 +1036,7 @@ obstructs: These four `.olean` files obstruct a claim about the other Aleph Lean
 
 **Result.** These are three distinct checks. For instance, on three coordinates the doubled basis recovers numerical profiles but cannot generate the middle unit vector with constants, addition and multiplication. On component paths, the same printed name can have two different printed parents. A successful repair needs a term in the specified language or a permitted extension together with its witness.
 
-**Evidence.** [Core](lean4/One/Core.lean) covers report kernels and unary words. [Aleph](lean4/One/Aleph.lean) covers future agreement, parity, capped construction, chains and enumeration. [Consolidation](lean4/One/Consolidation.lean) supplies the remaining proofs and the tests below. [One.lean](lean4/One.lean) imports them and requests the axiom dependencies. The original [replay record](https://github.com/dbccpage/omega_codex/blob/395c1de8d751958fd5c16469ba780f7f1ac3b0d3/experiments/900_one_aleph/README.md) applies to the six standalone sources. The combined build was verified 2026-12-17 on a local mirror of the package (see Differential audit); repo CI replay remains separate.
+**Evidence.** [Core](lean4/One/1.0.Core.lean) covers report kernels and unary words. [Aleph](lean4/One/1.1.Aleph.lean) covers future agreement, parity, capped construction, chains and enumeration. [Consolidation](lean4/One/1.4.Consolidation.lean) supplies the remaining proofs and the tests below. [One.lean](lean4/One.lean) imports them and requests the axiom dependencies. The original [replay record](https://github.com/dbccpage/omega_codex/blob/395c1de8d751958fd5c16469ba780f7f1ac3b0d3/experiments/900_one_aleph/README.md) applies to the six standalone sources. The combined build was verified 2026-12-17 on a local mirror of the package (see Differential audit); repo CI replay remains separate.
 
 **Limit.** Proof sketches below retain the source identifiers. Only named Lean declarations specify the formal scope. A finite replay checks its listed inputs. It does not prove an enumeration formula for all sizes or derive a carrier from One.
 
@@ -1059,9 +1059,9 @@ A01 and A02 refer to the supplied host and library in Parts I and II. The follow
 
 #### Recovery
 
-**D01 Proof** (ANA-668 C03–05). For functions p,q on X, q decodes on im p iff ker p ⊆ ker q. Necessity is substitution, sufficiency assigns the unique answer on each realized fiber. In classical sets a total decoder additionally needs surjectivity or an inhabited answer type (use a default, or evaluate an existing decoder off-image). Empty → Unit with answer Empty separates them. Uniqueness: factorization determines a decoder exactly on `im p`; off-image it is arbitrary subject to the answer type, so (given existence) the total decoder is unique iff `p` is surjective or the answer type is a subsingleton — e.g. constant `true : Unit → Bool` with answer `Unit` has a unique total decoder although `false` is unrealized. Five levels stay distinct: (1) kernel inclusion / fiber constancy, (2) realized-image decoder (existence equivalent to (1), but a function on the quotient, unique outright), (3) total decoder on all reports, (4) admitted decoder (a total decoder a stated policy accepts), (5) reconstruction/lift (recovering source or literals, e.g. a section — strictly more than answering one demand). Separations: (2)≠(3) by Empty→Unit/Empty, (3)≠(4) and (4)≠unique by policy countermodels (DA-03), (3)≠(5) since answering a demand need not recover the source. The joint report has the greatest kernel retaining both. [LaterDemand](lean4/One/Core.lean) treats finite codes and Boolean demands. Every such demand factors exactly for injective codes, since a singleton indicator exposes any collision. For finite nonempty X, supplementing p to recover x needs exactly max fiber size many auxiliary labels among fixed-alphabet side channels, by injectivity per fiber and reuse across fibers.
+**D01 Proof** (ANA-668 C03–05). For functions p,q on X, q decodes on im p iff ker p ⊆ ker q. Necessity is substitution, sufficiency assigns the unique answer on each realized fiber. In classical sets a total decoder additionally needs surjectivity or an inhabited answer type (use a default, or evaluate an existing decoder off-image). Empty → Unit with answer Empty separates them. Uniqueness: factorization determines a decoder exactly on `im p`; off-image it is arbitrary subject to the answer type, so (given existence) the total decoder is unique iff `p` is surjective or the answer type is a subsingleton — e.g. constant `true : Unit → Bool` with answer `Unit` has a unique total decoder although `false` is unrealized. Five levels stay distinct: (1) kernel inclusion / fiber constancy, (2) realized-image decoder (existence equivalent to (1), but a function on the quotient, unique outright), (3) total decoder on all reports, (4) admitted decoder (a total decoder a stated policy accepts), (5) reconstruction/lift (recovering source or literals, e.g. a section — strictly more than answering one demand). Separations: (2)≠(3) by Empty→Unit/Empty, (3)≠(4) and (4)≠unique by policy countermodels (DA-03), (3)≠(5) since answering a demand need not recover the source. The joint report has the greatest kernel retaining both. [LaterDemand](lean4/One/1.0.Core.lean) treats finite codes and Boolean demands. Every such demand factors exactly for injective codes, since a singleton indicator exposes any collision. For finite nonempty X, supplementing p to recover x needs exactly max fiber size many auxiliary labels among fixed-alphabet side channels, by injectivity per fiber and reuse across fibers.
 
-**D02 Proof** (CMP-008, [criterion and mergeFeasible](lean4/One/Aleph.lean) for totalized steps). For deterministic partial actions with visible failure, extend by an absorbing failure with a distinct label. Intersect kernels of all protected readouts after all words including empty — an intersection over observations, i.e. the kernel of the future-profile map, not an intersection over candidate stable equivalences, which would give the finest rather than the greatest relation (see the finite-future-kernels section and `One.Future.futureReport_greatest_five`). Prefixing gives stability. Induction puts every stable refinement inside this relation. On finite X split first by outputs then successor blocks until stationary. Each strict round adds a block, and induction identifies round k with words through length k. The limit is independent of splitting order if every outstanding split is eventually made. Required mergers must lie inside the limit and a cap on realized labels must cover its index. These conditions suffice when arbitrary class coding is allowed. The five [IR paths](lean4/ComponentBoundary.lean) have four displays and five stable classes. Parent distinguishes [A,"B.C"] from [A,B,C]. No claim about all resolvers.
+**D02 Proof** (CMP-008, [criterion and mergeFeasible](lean4/One/1.1.Aleph.lean) for totalized steps). For deterministic partial actions with visible failure, extend by an absorbing failure with a distinct label. Intersect kernels of all protected readouts after all words including empty — an intersection over observations, i.e. the kernel of the future-profile map, not an intersection over candidate stable equivalences, which would give the finest rather than the greatest relation (see the finite-future-kernels section and `One.Future.futureReport_greatest_five`). Prefixing gives stability. Induction puts every stable refinement inside this relation. On finite X split first by outputs then successor blocks until stationary. Each strict round adds a block, and induction identifies round k with words through length k. The limit is independent of splitting order if every outstanding split is eventually made. Required mergers must lie inside the limit and a cap on realized labels must cover its index. These conditions suffice when arbitrary class coding is allowed. The five [IR paths](lean4/ComponentBoundary.lean) have four displays and five stable classes. Parent distinguishes [A,"B.C"] from [A,B,C]. No claim about all resolvers.
 
 **D03 Proof.** For finite moves preserving evaluation, the invariant distinguishes undirected components iff the number of realized outputs equals the component count (surjection of finite sets). Linear evaluation modulo translations by im d needs kernel exactly im d, equivalently vanishing there and rank equal to codimension. Neither test chooses an equivariant representative or proves directed termination. A stable report admits a quotient action by applying each update to any representative. Agreement of raw reports alone fails this check.
 
@@ -1069,7 +1069,7 @@ A01 and A02 refer to the supplied host and library in Parts I and II. The follow
 
 #### Scope and tests
 
-**I01 Source Lean** for the Boolean implication equivalence in [sharing](lean4/One/Core.lean). For symmetric irreflexive Boolean apartness on slots the false edges give a partition iff apartness is cotransitive. Reflexivity and symmetry are immediate, transitivity is the checked equivalence. One edge on three slots fails. Conversely complement any partition. Class minima give unique codes on ordered finite slots (regressive idempotent functions have their fixed value least in each fiber). A distinction on *values* supplies none of these slot data.
+**I01 Source Lean** for the Boolean implication equivalence in [sharing](lean4/One/1.0.Core.lean). For symmetric irreflexive Boolean apartness on slots the false edges give a partition iff apartness is cotransitive. Reflexivity and symmetry are immediate, transitivity is the checked equivalence. One edge on three slots fails. Conversely complement any partition. Class minima give unique codes on ordered finite slots (regressive idempotent functions have their fixed value least in each fiber). A distinction on *values* supplies none of these slot data.
 
 **I02 Proof.** On finite domains let w(j) count private extensions satisfying a conjunction at boundary assignment j. Disjoint private scopes give a Cartesian product on joining at fixed j, hence multiplication. Hiding sums. Induction gives substitutivity for these contexts. Renaming private ports is harmless. For even ternary parity T, T(a,b,t) and T(c,d,u) determine t,u uniquely. Requiring t=u, leaving them independent or demanding inequality gives even, arbitrary or odd quadruples (8,16,8). Every proper projection of even parity is full. Replacing sharing by an equality atom still shares slots with that atom. Reopening a hidden bit distinguishes pins 0 and 1 of equal closed count. A free bit doubles counts while preserving support.
 
@@ -1083,7 +1083,7 @@ A01 and A02 refer to the supplied host and library in Parts I and II. The follow
 
 **I06 Proof.** Let S(A) use 0,1,+ and pointwise product. For target r, truncate coordinate i at rᵢ+1. Truncation respects both operations with saturated arithmetic, including overflow times zero. The target fiber is singleton. Close the generator images and constants under both operations in at most ∏(rᵢ+2) states. Every inserted state has a term by induction and every term appears by closure. Mutual generator membership decides equality. This decision need not give a shortest term or a unique syntax. Supports of S form the bounded union/intersection lattice. Its rational span consists of functions constant on equal generator columns, by multiplying affine factors separating one column from each rival and scaling.
 
-**I07 Source Lean** ([collapseCriterion](lean4/One/Aleph.lean), C14, under the stated adjoining law). For a fixed readout, recovered tests Rec(A) are all tests constant on answer fibers. Equality of kernels and equality of generated closures define the same comparison on all finite families iff Rec(A)=S(A) for each. The law says adjoining a test preserves closure iff it was constructible. [Both implications can fail](#two-independent-losses). Keep both invariants.
+**I07 Source Lean** ([collapseCriterion](lean4/One/1.1.Aleph.lean), C14, under the stated adjoining law). For a fixed readout, recovered tests Rec(A) are all tests constant on answer fibers. Equality of kernels and equality of generated closures define the same comparison on all finite families iff Rec(A)=S(A) for each. The law says adjoining a test preserves closure iff it was constructible. [Both implications can fail](#two-independent-losses). Keep both invariants.
 
 **I08 Proof.** With subtraction, any finite homomorphic image of an infinite additive group identifies a nonzero difference with zero and so isolates no target. In ℤ^J instead take the integer lattice of 1 and generators, repeatedly adding products of basis rows and reducing to Hermite form. Bilinearity proves closure at stationarity, and subgroups of finite-rank free abelian groups are finitely generated (project to one coordinate and induct on the kernel), so the union has generators at a finite stage. Smith coordinates separate a nonmember by a violated divisor or reduction modulo an integer larger than a nonzero free coordinate.
 
@@ -1093,11 +1093,11 @@ A01 and A02 refer to the supplied host and library in Parts I and II. The follow
 
 **Q02 Proof.** For a family of tables take the common equality kernel of their outputs on U. Order its classes by **reachability** of containment edges. Every coordinate is monotone along paths, so a cycle forces coordinatewise equality. This is the least order making the projection monotone. Every monotone map constant on classes descends uniquely by evaluation. For arbitrary proposed partitions acyclicity between distinct classes is necessary and sufficient for exact scalar monotone coding. Topologically sort and assign increasing positive ranks. For U_n embedded in U_M extend by the maximum of 1 and all assigned ranks on contained old intervals. Thus the least M among enlarged chains retaining levels and coding exactly this kernel is max(n,number of classes). Distinct classes need distinct labels. An increasing injection into a chain need not reflect order.
 
-**Q03 Proof.** [commonKernel](lean4/One/Aleph.lean) checks the joint equality for every n≥1. Take B_n of all base, unit tables without EK. Its quotient map is
+**Q03 Proof.** [commonKernel](lean4/One/1.1.Aleph.lean) checks the joint equality for every n≥1. Take B_n of all base, unit tables without EK. Its quotient map is
 q(a,b)=[max(1,a),max(1,b)].
 The two separating tables are right endpoint and interval length, extended by zero. Thus two tables suffice and for n≥2 one cannot, since N=n(n+1)/2>n. Representatives with positive endpoints give exactly the interval containment order. Hull is join, singletons are minimal, disjoint intervals have no meet. A scalar realization at M=N on the old domain is precisely a linear extension by ranks. Counts concern restrictions, with no uniqueness asserted for arbitrary tails.
 
-**Q04 Proof.** Write K=[1,1], C_b=[1,b]. Base or unit prevents exact scalar coding for n≥2. If K has rank 1 and C_b≤b, the b intervals ending at b≥2 need b distinct labels excluding 1 and at most b. Base forces both hypotheses, as does unit. EK also prevents coding even without either. Capacity gives M≥3. At (x,u,v)=(3,1,2) both inner values are zero so C₂≤K, while monotonicity and q give K<C₂. [ek_collapse](lean4/One/Core.lean) checks the local antisymmetry argument. This is specific to the demanded classes.
+**Q04 Proof.** Write K=[1,1], C_b=[1,b]. Base or unit prevents exact scalar coding for n≥2. If K has rank 1 and C_b≤b, the b intervals ending at b≥2 need b distinct labels excluding 1 and at most b. Base forces both hypotheses, as does unit. EK also prevents coding even without either. Capacity gives M≥3. At (x,u,v)=(3,1,2) both inner values are zero so C₂≤K, while monotonicity and q give K<C₂. [ek_collapse](lean4/One/1.0.Core.lean) checks the local antisymmetry argument. This is specific to the demanded classes.
 
 **Q05 Proof.** Without a ceiling across old levels, append intervals ending at b by decreasing left endpoint for successive b. This gives a K-first family with consistent ranks on old U_n. Requiring agreement on **all** U_N of the old enlarged carrier fails already at the next level for n≥2. The next interval [1,n+1] contains every old interval, so requires a rank >N even though n+1≤N.
 
@@ -1114,7 +1114,7 @@ Here is a proof independent of fitting initial values. At zero the Vandermonde c
 $$e_n=N!/\prod_{j=1}^n(2j-1)^{n+1-j},\qquad
 e_{K,n}=\frac{e_n}{N}\prod_{j=1}^{n-1}\frac{2j+1}{2j}.$$
 
-The second expression removes the top-row corner last in the reversed order. At n=5 the pair is **292864, 48048**. Ideal enumeration through n=8 is in [Aleph.Finite](lean4/One/Aleph.lean).
+The second expression removes the top-row corner last in the reversed order. At n=5 the pair is **292864, 48048**. Ideal enumeration through n=8 is in [Aleph.Finite](lean4/One/1.1.Aleph.lean).
 
 **Q08 Proof on fixed sum action and skeletal levels.** Every natural choice of the naming bijection on nonempty Hom sets differs by a single flip. Naturality for zero-phase arrows expanding each interval to the full one forces the same flip everywhere. The constant phase-one natural automorphism exchanges the two. To compose the names as actual endomorphisms first require L(I,I)=I (or specify transport). In a minimal skeletal coding this requires K first. Only the unflipped map preserves identity and addition. For e extensions, k K-first, the four rules allow respectively any flip, correct flip when defined, defined only, defined and correct. Raw counts are (2e,2e−k,2k,k). Identifying flips only off K-first gives (e+k,e,2k,k). Allowing all flips makes the second and fourth predicates fail invariance, with saturations first and third. None of this classifies arbitrary arrow actions.
 
@@ -1124,7 +1124,7 @@ The second expression removes the top-row corner last in the reversed order. At 
 
 **R02 Counterexample.** It is false that support lattice membership alone suffices in Gemini E2 (lines 1848–1860). For A empty, J of size two, r=(1,2), full support belongs by the free unit. No nonzero test can be adjoined without separating zero from some profile. Constant terms cannot realize r. One coordinate cannot fail since all naturals are constants. A nonempty example is A={100}, r=112.
 
-**R03 Source Lean** ([repair](lean4/One/Aleph.lean), corrected criterion). Allow any finite nonnegative integer generator extension preserving B on all profiles. Let H be the union/intersection closure of the original supports including ∅ but **without adjoining J**. Then r becomes constructible iff some integer 0≤c≤min r satisfies supp(r−c·1)∈H (empty coordinates trivial). Lean proves the equivalent offset form c≤r with {i : c<rᵢ} a nonempty finite meet of unions. Each term uses finitely many added generators.
+**R03 Source Lean** ([repair](lean4/One/1.1.Aleph.lean), corrected criterion). Allow any finite nonnegative integer generator extension preserving B on all profiles. Let H be the union/intersection closure of the original supports including ∅ but **without adjoining J**. Then r becomes constructible iff some integer 0≤c≤min r satisfies supp(r−c·1)∈H (empty coordinates trivial). Lean proves the equivalent offset form c≤r with {i : c<rᵢ} a nonempty finite meet of unions. Each term uses finitely many added generators.
 
 **R04 Proof.** Under N protection replace the generator pool by all nonnegative integer points of the rational span. Under both protections also require each added support in the original union closure. Necessity is I03 and sufficiency follows because a term uses finitely many generators. This gives a finite decision even for both. For each capped vector from I06 and eligible support, require exact small coordinates, lower bounds at overflow, prescribed zeros and the integer equations cutting out the span. Feasibility is an existential Presburger problem. T01 asks for explicit bounds. For a finite forbidden set F alone, a safe generating extension exists iff S(A∪{r}) avoids F by inclusion. Combining the protections requires the **same** extension.
 
@@ -1138,7 +1138,7 @@ The second expression removes the top-row corner last in the reversed order. At 
 
 ### Unary words and witnesses
 
-**U01 Proof.** See [allModels, infiniteOrbit and noPair](lean4/One/Core.lean). Supply a≠b, unary L,F and FL=id on a common carrier. Both identity and simultaneous swap on two points preserve the distinction. These exhaust the two-point cases since L is injective. Infinitude needs more, e.g. a outside im L gives distinct iterates by cancellation. FL→empty shortens and has no self-overlap, so disjoint deletions commute and induction gives unique words LᵐFⁿ. Composition cancels min(n,p) in LᵐFⁿLᵖFᑫ. With both inverse laws the normal form is integer displacement. Without equations use raw words. Evaluation gives the unique homomorphism from the indicated free syntax, with apartness generated only as required. An equation in a chosen model may identify distinct words. Structural induction gives at most one dependent variable per term, excluding injective pairing on nontrivial carriers.
+**U01 Proof.** See [allModels, infiniteOrbit and noPair](lean4/One/1.0.Core.lean). Supply a≠b, unary L,F and FL=id on a common carrier. Both identity and simultaneous swap on two points preserve the distinction. These exhaust the two-point cases since L is injective. Infinitude needs more, e.g. a outside im L gives distinct iterates by cancellation. FL→empty shortens and has no self-overlap, so disjoint deletions commute and induction gives unique words LᵐFⁿ. Composition cancels min(n,p) in LᵐFⁿLᵖFᑫ. With both inverse laws the normal form is integer displacement. Without equations use raw words. Evaluation gives the unique homomorphism from the indicated free syntax, with apartness generated only as required. An equation in a chosen model may identify distinct words. Structural induction gives at most one dependent variable per term, excluding injective pairing on nontrivial carriers.
 
 **U02 Counterexample.** It is false that the free pointed algebra always has a coarsest distinction-preserving quotient. Identity merges a with La, swap merges La with b, joint coarsening loses the witness. Non-apartness needs I01. In contrast D02 fixes observations. For split maps between sorts, any extra point y outside im L collides with LFy under F. A one-point base and two-point total space suffice. Injective F forces LF=id. If outputs are instead nonempty subsets of k labels, at most 2ᵏ−1 distinguishable states fit, attained by all subsets except empty. This changes observations.
 
@@ -1146,7 +1146,7 @@ The second expression removes the top-row corner last in the reversed order. At 
 
 ### Where the chain arguments break
 
-**Q09 Counterexample.** [Projected edges](lean4/One/Aleph.lean) need not be transitive. On U₂ take 00→1, 11,01,22→2, 12→3, 02→4. This is monotone and extends to level 4 by Q02. The first two classes compare via 00⊂01 and the next two via 22⊂12, but 00 is outside 12. On U₁ only two strict comparisons into the same top exist, so no such three-class chain occurs. Three output levels cannot witness this failure since the largest value occurs at the full interval. For a same-carrier example take U₄ and assign 4 to every interval ending above 2. Unlike Q03, arbitrary families require reachability. Even convex blocks may cycle (two disjoint chains with reversed block colors). Exact tag classes at constant level colored 0,1,0 along a three-cell chain also cycle. Tag equality differs from isomorphism.
+**Q09 Counterexample.** [Projected edges](lean4/One/1.1.Aleph.lean) need not be transitive. On U₂ take 00→1, 11,01,22→2, 12→3, 02→4. This is monotone and extends to level 4 by Q02. The first two classes compare via 00⊂01 and the next two via 22⊂12, but 00 is outside 12. On U₁ only two strict comparisons into the same top exist, so no such three-class chain occurs. Three output levels cannot witness this failure since the largest value occurs at the full interval. For a same-carrier example take U₄ and assign 4 to every interval ending above 2. Unlike Q03, arbitrary families require reachability. Even convex blocks may cycle (two disjoint chains with reversed block colors). Exact tag classes at constant level colored 0,1,0 along a three-cell chain also cycle. Tag equality differs from isomorphism.
 
 **Q10 Counterexample.** It is false that an arbitrary nontrivial kernel obstructs EK (Max 50 compression lemma). Q06's last-column example has two classes and passes EK. Conversely on 0,1,2 the table 222/011/001 gives a lawful naming bijection but fails EK at x=0,u=0,v=1 since 2>1. Actual arrows for the composable chain 0→0→1 exist. In the disconnected three-object groupoid with only phase endomorphisms name diagonal pairs at I and others at 0. Triple (I,0,v) needs 0→I, absent, though no corresponding composite exists. Actual composition, its transport through bijections and an internal operation at every triple have different types.
 
@@ -1270,3 +1270,62 @@ existence and production remain separate unproved obligations —
 fm/lean owner aliasing if that package becomes a dependency, the
 11 `One/Future.lean` linter warnings,
 per-mechanism sub-Mark independence models.
+
+## Part V. Structural admission: what the historical systems became
+
+The historical PREGEN, Genesis, MSS-N, and Eschaton material is not a
+second foundation beside MinusOne, One, and Aleph, and it is not preserved
+as one. What survives of it is mathematics, stated here in the current
+architecture; the full disposition of the seventeen source files is in
+`CONSOLIDATION_LEDGER.md`. Two of its results were already the kernel
+obstruction: forced separation and replay necessity are
+`One.Kernel.O_blocks_factors` and `One.Kernel.Factors`. Most of the rest
+was not in the Lean estate at all, and this part says so rather than
+renaming it into existence.
+
+An admission is not a level. The MSS-N enumeration (Levels 00–100) is
+eliminated as structure and replaced by demand-relative admission: a node
+with a kind, the demands it answers, and the admissions it presupposes
+(`One.StructuralAdmission.Admission`), available when its presuppositions
+are done (`Available`). Availability is not a total order
+(`availability_not_total`): incomparable presuppositions give
+incomparable admissions, and no global container or rank is imposed.
+Thirty-eight historical levels introduce genuinely independent structure
+and survive as candidate admission nodes; thirty-seven are compositions
+or examples; the remainder was apparatus. None is formalized yet, and the
+ledger lists them as OPEN rather than absorbed.
+
+Admission kinds remain distinct because their contracts differ. Datum,
+form, and instance add structure; a uniform rule is a derivability
+disjunction; a requirement records a demand and supplies nothing
+(`requirement_not_supply`). The five kinds therefore do not collapse into
+`LawfulLift`, and their operational semantics are still unowned.
+
+Absence of a witness is not a witnessed negative. That distinction, which
+the historical material repeatedly paid for, is now a type
+(`One.StructuralAdmission.Verdict`): `absent`, `witnessedNegative`, and
+`witnessedPositive` are distinct by construction, and no constant report
+can carry both. Mirror transport likewise needs a law, not a shared
+report: channels agreeing on every report can disagree on the receipt
+(`shared_report_not_transport`), so receipts travel only under an explicit
+per-type transport law, which remains to be formalized.
+
+Minimality is grammar- and cost-relative. The tied minima of the
+historical material survive in that form only: under a declared cost both
+responses can be minimal with no unique minimum
+(`tied_minimum_not_unique`), and uniqueness appears when the grammar is
+restricted (`minimum_unique_on_singleton_grammar`). The μ₁ tie and μ₂
+uniqueness are not yet formalized and are not claimed here. Refinement and
+quotient are different directions (`refinement_not_quotient`); the
+estate's three Lift owners and five Forget notions are not yet unified,
+and the historical normal-form names, whose bodies are absent, are not
+identified with Aleph normal forms.
+
+MinusOne eliminates the ambient carrier, primitive equality,
+irreflexivity-as-axiom, symmetric apartness, the transition primitive, and
+the primitive observation quotient. It does not eliminate its own
+Tok/verdict/Glue duality, tier contracts, or replay/provenance, and it
+currently has two owners in two islands with no import edge into the main
+component. PreMark — `Read`/`Natural` beneath the mark — exists twice and
+is named nowhere. Those merges are the next mathematical obligations, in
+that order, before any historical source file is retired.

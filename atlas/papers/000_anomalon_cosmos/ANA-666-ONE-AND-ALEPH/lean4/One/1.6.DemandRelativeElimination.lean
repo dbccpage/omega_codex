@@ -1,8 +1,9 @@
 /-
 DemandRelativeElimination.lean
 
-UNCOMPILED: no Lean 4 executable was available in this environment.
-This file is source, not a compilation or kernel-verification receipt.
+Compiled in the aggregate `lake build` at the pinned toolchain
+(leanprover/lean4:v4.33.0); see CONSOLIDATION_LEDGER.md for the receipt.
+The earlier UNCOMPILED header was stale and has been removed.
 
 Trust base: `Init` only (no `Std`, no Mathlib). Uses Lean's standard
 classical choice / decidability axioms (`Classical.choice`, `propext`,
