@@ -212,3 +212,41 @@ Completed in V0:
 | **O4: C04/C05 scaling (`Math` 201k files)** | `2,135`-file `Math/Algebra` (`4.34.1`) read-only inventory **DONE** (`4.82 s`, `442.6 files/s`, `0` ambiguous/dup) | `aleph_ir/inventory.py` + `ExportIR.lean --pairs` | Per-package toolchain dispatch & 10k→50k shard runner | O2 (done) | Scale read-only inventory to `10,000`-file `Math` shard | Complete status distribution without cross-toolchain `.olean` mixing |
 | **O5: Live PG/DAG sync adapter** | Staging bridge is read-only JSON only | `aleph_ir/pg_dag_bridge.py` + `05_postgresql_architecture_and_sync.md` | Transactional staging loader gated by human approval | O1 + explicit user auth | Dry-run COPY validator against a scratch PG schema | Zero-NULL ingest + `vector_similarity_is_lead_only=True` verified |
 | **O6: `One/` + `Aleph` proof-body extraction** | C03 omitted proof bodies (`proof_body_policy=omitted`) | `ExportIR.lean --include-proofs` | Budgeted proof-body export & replay harness for promoted edges | O2 | Export proof bodies on C00/C01 subset and verify witness replay | Zero false promotions on `checked_edge` replay |
+
+---
+
+## Dual-Vertical Convergence Update (2026-12-19, base `507f8c641d`)
+
+Completed slices (details in [reconstruction_experiment_001.md](../research/reconstruction_experiment_001.md)):
+- **Vertical A (Ingestion, dependencies, & structural signatures — `CHECKED`):**
+  - `.olean.private` merge + `--max-body-nodes` in `lean/ExportIR.lean` verified on `v4.36.0` (`M01-Mathlib`: `16,962` decls, `12,750` `theorem`, `0` misclassified `axiom`s) and `v4.33.0` (`C01-proofs`: `737` theorem bodies, `5/5` round-trips).
+  - Additive `decl_dep` + `decl_structural_sig` tables (`user_version=4`), `analyze-families`, and `deps` queries in `src/aleph/ir` + `engine_client.py` (`cargo test` `19/19`, `test_dual_vertical_v1` `3/3`).
+  - `C03-clean` (`698` live `.olean`s, `158` orphans excluded): `63,619` decls, `597,437` dep edges, `77.91 MB` Peak RSS, `pi`-peeling head coverage `4.17×` (`9,642 → 40,190`).
+  - `I04-Math-10k` (`v4.34.1`, read-only source inventory): `11,582` `.lean` files across `8` roots (`232.4 files/s`, `0` ambiguous/dup, `121` complete closures).
+- **Vertical B (Flat Lean reconstructions & non-destructive B6 ledger — `PROVED` on bounded models):**
+  - `fm/lean/Aleph/0.0.0.0.0.MinusOne.lean` (`9/11` zero-axiom, `2/11` `[propext]`) and `0.0.0.0.0.PreMark.lean` (`4/4` zero-axiom).
+  - `fm/lean/Aleph/0.0.0.0.8.GenerativeReconstruction.lean`: `20/20` constructions (`R01`–`R20`) across 14 subjects (`36/45` zero-axiom, `9/45` `[propext]`/`[Quot.sound]`, `0` `sorry`, `0` `Classical.choice`).
+  - Non-destructive Section B6 elimination/absorption audit ledger grounded in disk census (`1,108` `.lean` files in `fm/lean/Aleph/`, `141` Aleph + `17` One stale orphan `.olean`s).
+
+### Remaining Open Items
+1. **Iterative `ExportIR.lean` traversal (`OPEN`):** Eliminate Windows stack overflow `0xC0000005` on `3/6` `M01-Mathlib` batches (`154/275` emitted) and re-run `M01-Mathlib` to `275/275` modules.
+2. **Lean proof-replay promotion for `coercion_stripped_key` clusters (`OPEN`):** Promote sampled `Group`/`AddGroup` dual clusters from `structural-lead-only-not-equivalence` to replayable Lean transport proofs.
+3. **Human sign-off on B6 cleanup & `O1` (`OPEN`):** Authorize removal of `158` stale orphan `.olean` build artifacts, consolidation of duplicate `D2`/`S2` and `Report`/`Demand` definitions, and final sign-off on `retrieval_query_set_v1.jsonl`.
+4. **Foundational boundaries (`OPEN`):** Constructive derivation of `PreMark.Read` host-type quantification from bare `MinusOne.Confrontation` (`R02`); non-eliminable `IR-2` additive/coboundary structure (`r18_same_kernel_diff_image`); infinite/Hilbert-space terms outside finite `CoordVec`.
+
+### PR #1559 Review Repairs Completed (2026-12-19)
+- **DV-01 (`CHECKED`):** `readModuleDataParts` fix in `ExportIR.lean` resolves `0xC0000005`; `M01-Mathlib-fixed` completed `272/272` modules (`export_complete=true`, `0` failed batches, `0` dropped lines, `0` misclassified `axiom`s).
+- **DV-02 (`CHECKED`):** Added A03 completeness receipts, A04 idempotent `backfill_deps_and_sigs`, A05 `resolved`/`stale`/`external_or_missing` dep status counts, A06 adversarial capture/collision tests (`cargo test` `24/24`), and A07 per-process RSS reporting.
+- **DV-03 (`CHECKED`, structural only):** Mechanical anti-unification across `4,026` external `Mathlib.Algebra.Group.*` theorems produced `K=340` templates, `R=742` (`C_R=0.1843`, `C_F=2.1824`, `1.911×` net byte ratio counting `template+params`, `E_eliminated_lean_verified=0`).
+- **DV-04 / DV-05 (`OPEN`):** Replay Lean proofs for sampled `DV-03` dual clusters to move `E_eliminated_lean_verified > 0`, and migrate surviving constructions out of benchmark `0.0.0.0.8.GenerativeReconstruction.lean` into their earliest justified Aleph DAG positions.
+
+### DV-04 / DV-05 Progress (2026-12-19)
+- **DV-03 Lean `v4.36.0` replay (`PROVED` on 5 sampled clusters):** `N=30` real `Mathlib.Algebra.Group.*` theorems (`inv_inv`/`neg_neg`, `add_comm`/`mul_comm`, `zero_add`/`one_mul`, `inv_one`/`neg_zero`, `add_zero`/`mul_one`), `K=5` minimal templates, `R=30`, **`E_eliminated_lean_verified = 25`**, `0` axioms on all `16` audited symbols, plus negative control `neg_control_list_append_not_comm`. Scope: one-law dual-notation + hierarchy re-exports parameterized by operator and law hypotheses.
+- **DV-05 first migration slice (`PROVED`):** Migrated `R14`/`R16` `PairQuotient` out of benchmark `0.0.0.0.8.GenerativeReconstruction.lean` to flat canonical address `fm/lean/Aleph/0.1.1.0.1.PairQuotient.lean` (`PQ_EXIT=0`, `.olean` built, `0` warnings, `0` `sorry`, `0` `Classical.choice`, `[propext, Quot.sound]` max).
+- **Remaining migration plan from `0.0.0.0.8.GenerativeReconstruction.lean`:**
+  - `R01`/`R02`/`R03` → already owned by `0.0.0.0.0.{MinusOne,PreMark,Mark}` & `0.0.0.0.1.Relation`
+  - `R04`/`R07`/`R10`/`R20` → already owned by `0.0.0.0.3.Obstruction`, `0.0.0.0.4.Refinement`, `0.0.0.0.7.CriterionRetention`
+  - `R09` → merge fixed-point-free separation into `0.4.4.0.67.InvolutionPrimitiveTrial`
+  - `R13`/`R15` → place minimal `MonoidPresentation` / `GroupPresentation` flat under `0.1.1.0.*` once authorized
+  - `R17`/`R18`/`R19` → reconcile with `0.4.1.13.10.CochainBoundary` and `1.1.0.0.100–112.Lggr*`
+- **DV-03 multi-law derived replay (`PROVED`):** `N=10` real `Group`/`AddGroup` theorems (`mul_inv_cancel_right`/`add_neg_cancel_right`, `inv_mul_cancel_right`/`neg_add_cancel_right`, `mul_inv_cancel_left`/`add_neg_cancel_left`, `inv_mul_cancel_left`/`neg_add_cancel_left`, `mul_inv_rev`/`neg_add_rev`), `K=5` primitive-axiom derived proofs (`ML_EXIT=0`, `0` warnings, `0` axioms on all `16` audited symbols, **`E_eliminated_lean_verified = 5`**; combined DV-03 replay total: `N=40`, `K=10`, **`E_eliminated_lean_verified = 30`**).

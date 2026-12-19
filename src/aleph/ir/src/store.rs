@@ -34,7 +34,8 @@
 //! - Safe interruption/restart: batched commits + idempotent active declaration uniqueness.
 
 use crate::expr::{
-    canonical_json, read_bounded_line, Budget, ExprInterner, InternStop, LineRead,
+    canonical_json, compute_structural_sig, extract_dep_names, read_bounded_line, Budget,
+    ExprInterner, InternStop, LineRead,
 };
 use crate::outcome::{
     EngineError, EngineResult, MathematicalOutcome, PartialReceipt, RefusalReason,
@@ -138,6 +139,24 @@ CREATE TABLE IF NOT EXISTS corpus_snapshot(
   records_inserted INTEGER NOT NULL DEFAULT 0,
   status TEXT NOT NULL DEFAULT 'complete',
   UNIQUE(snapshot_digest, compiler_identity, exporter_identity));
+CREATE TABLE IF NOT EXISTS decl_dep(
+  decl_id INTEGER NOT NULL REFERENCES declaration(id),
+  target_name TEXT NOT NULL,
+  slot TEXT NOT NULL,
+  UNIQUE(decl_id, target_name, slot));
+CREATE INDEX IF NOT EXISTS decl_dep_target ON decl_dep(target_name, decl_id);
+CREATE INDEX IF NOT EXISTS decl_dep_decl ON decl_dep(decl_id, slot);
+CREATE TABLE IF NOT EXISTS decl_structural_sig(
+  decl_id INTEGER PRIMARY KEY REFERENCES declaration(id),
+  conclusion_head TEXT,
+  pi_depth INTEGER NOT NULL DEFAULT 0,
+  coercion_depth INTEGER NOT NULL DEFAULT 0,
+  stripped_type_key TEXT NOT NULL,
+  coercion_stripped_key TEXT NOT NULL,
+  basis_hint TEXT NOT NULL DEFAULT 'tier3_corpus');
+CREATE INDEX IF NOT EXISTS decl_sig_coercion ON decl_structural_sig(coercion_stripped_key, decl_id);
+CREATE INDEX IF NOT EXISTS decl_sig_stripped ON decl_structural_sig(stripped_type_key, decl_id);
+CREATE INDEX IF NOT EXISTS decl_sig_head ON decl_structural_sig(conclusion_head, decl_id);
 "#;
 
 fn sha256_hex(bytes: &[u8]) -> String {
@@ -562,7 +581,95 @@ pub struct IngestReport {
     pub transactions_committed: usize,
     pub unique_dag_nodes_in_run: usize,
     pub total_expr_visits_in_run: usize,
+    pub deps_inserted: usize,
+    pub sigs_inserted: usize,
     pub elapsed_us: u128,
+}
+
+#[derive(Clone, PartialEq, Eq, Debug, Serialize, Deserialize)]
+pub struct FamilyCluster {
+    pub key: String,
+    pub count: usize,
+    pub distinct_modules: usize,
+    pub sample_names: Vec<String>,
+    pub classification: String,
+}
+
+#[derive(Clone, PartialEq, Eq, Debug, Serialize, Deserialize)]
+pub struct DepHub {
+    pub target_name: String,
+    pub incoming_edges: usize,
+}
+
+#[derive(Clone, PartialEq, Eq, Debug, Serialize, Deserialize)]
+pub struct FamilyAnalysisReport {
+    pub db_path: String,
+    pub total_active_decls: usize,
+    pub indexed_sig_decls: usize,
+    pub missing_sig_decls: usize,
+    pub index_coverage_complete: bool,
+    pub thm_def_count: usize,
+    pub old_head_constant_non_null: usize,
+    pub conclusion_head_non_null: usize,
+    pub with_body_count: usize,
+    pub thm_with_body_count: usize,
+    pub total_dep_edges: usize,
+    pub max_coercion_depth: usize,
+    pub basis_hint_counts: std::collections::BTreeMap<String, usize>,
+    pub coercion_depth_histogram: std::collections::BTreeMap<String, usize>,
+    pub exact_type_clusters: Vec<FamilyCluster>,
+    pub stripped_type_clusters: Vec<FamilyCluster>,
+    pub coercion_stripped_clusters: Vec<FamilyCluster>,
+    pub top_dep_hubs: Vec<DepHub>,
+}
+
+#[derive(Clone, PartialEq, Eq, Debug, Serialize, Deserialize)]
+pub struct DepNodeInfo {
+    pub node_id: String,
+    pub name: String,
+    pub status: String,
+    pub decl_id: Option<i64>,
+    pub module: Option<String>,
+    pub package: Option<String>,
+    pub checked_toolchain: Option<String>,
+}
+
+#[derive(Clone, PartialEq, Eq, Debug, Serialize, Deserialize)]
+pub struct DepEdge {
+    pub from_name: String,
+    pub to_name: String,
+    pub slot: String,
+}
+
+#[derive(Clone, PartialEq, Eq, Debug, Serialize, Deserialize)]
+pub struct DepQueryReport {
+    pub db_path: String,
+    pub root: String,
+    pub direction: String,
+    pub max_depth: usize,
+    pub indexed_sig_decls: usize,
+    pub total_active_decls: usize,
+    pub index_coverage_complete: bool,
+    pub boundary_edges_omitted: usize,
+    pub nodes: Vec<String>,
+    pub node_details: Vec<DepNodeInfo>,
+    pub node_statuses: std::collections::BTreeMap<String, String>,
+    pub status_counts: std::collections::BTreeMap<String, usize>,
+    pub edges: Vec<DepEdge>,
+    pub truncated: bool,
+}
+
+#[derive(Clone, PartialEq, Eq, Debug, Serialize, Deserialize)]
+pub struct BackfillReport {
+    pub db_path: String,
+    pub schema_version: i32,
+    pub declarations_scanned: usize,
+    pub sigs_inserted: usize,
+    pub deps_inserted: usize,
+    pub total_active_decls: usize,
+    pub indexed_sig_decls: usize,
+    pub missing_sig_decls: usize,
+    pub index_coverage_complete: bool,
 }
 
 #[derive(Clone, PartialEq, Eq, Debug, Serialize, Deserialize)]
@@ -774,6 +881,15 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
     let mut ins_decl_stmt = db.prepare(
         "INSERT OR IGNORE INTO declaration(module,name,kind,owner,universe_count,level_params_json,exact_key,type_key,skeleton_key,head_constant,type_root,body_root,record_json,module_build_id,evidence_version,stale) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,1,0)",
     )?;
+    let mut sel_existing_decl_stmt = db.prepare(
+        "SELECT id FROM declaration WHERE module=? AND name=? AND owner=? AND exact_key=? AND COALESCE(module_build_id,0)=? AND evidence_version=1 AND stale=0 AND superseded_by IS NULL LIMIT 1",
+    )?;
+    let mut ins_sig_stmt = db.prepare(
+        "INSERT OR IGNORE INTO decl_structural_sig(decl_id,conclusion_head,pi_depth,coercion_depth,stripped_type_key,coercion_stripped_key,basis_hint) VALUES(?,?,?,?,?,?,?)",
+    )?;
+    let mut ins_dep_stmt = db.prepare(
+        "INSERT OR IGNORE INTO decl_dep(decl_id,target_name,slot) VALUES(?,?,?)",
+    )?;
 
     let mut key_row_cache: std::collections::HashMap<String, i64> = std::collections::HashMap::new();
     let mut module_cache: std::collections::HashMap<String, i64> = std::collections::HashMap::new();
@@ -783,6 +899,8 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
     let mut seen: usize = 0;
     let mut inserted: usize = 0;
     let mut duplicates: usize = 0;
+    let mut deps_inserted: usize = 0;
+    let mut sigs_inserted: usize = 0;
     let mut total_expr_visits: usize = 0;
     let mut unique_nodes_inserted: usize = 0;
     let mut tx: Option<TxGuard<'_>> = None;
@@ -1007,11 +1125,58 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
         ins_decl_stmt.bind_text(13, &rec_json)?;
         ins_decl_stmt.bind_i64(14, mod_build_id)?;
         let _ = ins_decl_stmt.step()?;
-        if db.changes() > 0 {
+        let decl_id_opt = if db.changes() > 0 {
             inserted += 1;
+            Some(db.last_insert_rowid())
         } else {
             duplicates += 1;
             let _ = cfg.resume;
+            sel_existing_decl_stmt.reset()?;
+            sel_existing_decl_stmt.bind_text(1, module)?;
+            sel_existing_decl_stmt.bind_text(2, name)?;
+            sel_existing_decl_stmt.bind_text(3, &cfg.owner)?;
+            sel_existing_decl_stmt.bind_text(4, &ek)?;
+            sel_existing_decl_stmt.bind_i64(5, mod_build_id)?;
+            if sel_existing_decl_stmt.step()? {
+                Some(sel_existing_decl_stmt.col_i64(0))
+            } else {
+                None
+            }
+        };
+        if let Some(decl_id) = decl_id_opt {
+            let sig = compute_structural_sig(type_tree);
+            ins_sig_stmt.reset()?;
+            ins_sig_stmt.bind_i64(1, decl_id)?;
+            ins_sig_stmt.bind_opt_text(2, sig.conclusion_head.as_deref())?;
+            ins_sig_stmt.bind_i64(3, sig.pi_depth as i64)?;
+            ins_sig_stmt.bind_i64(4, sig.coercion_depth as i64)?;
+            ins_sig_stmt.bind_text(5, &sig.stripped_type_key)?;
+            ins_sig_stmt.bind_text(6, &sig.coercion_stripped_key)?;
+            ins_sig_stmt.bind_text(7, &sig.basis_hint)?;
+            let _ = ins_sig_stmt.step()?;
+            if db.changes() > 0 {
+                sigs_inserted += 1;
+            }
+            for dep in extract_dep_names(obj.get("deps_type")) {
+                ins_dep_stmt.reset()?;
+                ins_dep_stmt.bind_i64(1, decl_id)?;
+                ins_dep_stmt.bind_text(2, &dep)?;
+                ins_dep_stmt.bind_text(3, "type")?;
+                let _ = ins_dep_stmt.step()?;
+                if db.changes() > 0 {
+                    deps_inserted += 1;
+                }
+            }
+            for dep in extract_dep_names(obj.get("deps_body")) {
+                ins_dep_stmt.reset()?;
+                ins_dep_stmt.bind_i64(1, decl_id)?;
+                ins_dep_stmt.bind_text(2, &dep)?;
+                ins_dep_stmt.bind_text(3, "body")?;
+                let _ = ins_dep_stmt.step()?;
+                if db.changes() > 0 {
+                    deps_inserted += 1;
+                }
+            }
         }
         seen += 1;
         tx_count += 1;
@@ -1066,6 +1231,8 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
         transactions_committed,
         unique_dag_nodes_in_run: unique_nodes_inserted,
         total_expr_visits_in_run: total_expr_visits,
+        deps_inserted,
+        sigs_inserted,
         elapsed_us: started.elapsed().as_micros(),
     }))
 }
@@ -1300,6 +1467,862 @@ pub fn inspect_declaration(
     }))
 }
 
+fn check_existing_schema(db: &SqliteDb) -> Result<(), RefusalOrError> {
+    let mut st = db.prepare("PRAGMA user_version").map_err(RefusalOrError::Err)?;
+    let ver = if st.step().map_err(RefusalOrError::Err)? {
+        st.col_i64(0) as i32
+    } else {
+        0
+    };
+    if ver != SCHEMA_VERSION {
+        return Err(RefusalOrError::Refused(RefusalReason {
+            code: "incompatible-schema-version".to_owned(),
+            detail: format!("expected PRAGMA user_version={SCHEMA_VERSION}, found {ver}"),
+        }));
+    }
+    Ok(())
+}
+
+fn recorded_dep_pairs(rec_json: &str) -> Option<std::collections::BTreeSet<(String, String)>> {
+    let row = crate::expr::parse_json_bounded(rec_json, 2048).ok()?;
+    let obj = row.as_object()?;
+    let mut set = std::collections::BTreeSet::new();
+    for (field, slot) in [("deps_type", "type"), ("deps_body", "body")] {
+        for dep in extract_dep_names(obj.get(field)) {
+            set.insert((slot.to_owned(), dep));
+        }
+    }
+    Some(set)
+}
+
+fn load_active_indexed_deps(
+    db: &SqliteDb,
+) -> Result<std::collections::HashMap<i64, std::collections::BTreeSet<(String, String)>>, EngineError> {
+    let mut map: std::collections::HashMap<i64, std::collections::BTreeSet<(String, String)>> =
+        std::collections::HashMap::new();
+    let mut st = db.prepare(
+        "SELECT dd.decl_id, dd.slot, dd.target_name FROM decl_dep dd JOIN declaration d ON d.id=dd.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL",
+    )?;
+    while st.step()? {
+        map.entry(st.col_i64(0))
+            .or_default()
+            .insert((st.col_text(1), st.col_text(2)));
+    }
+    Ok(map)
+}
+
+fn check_index_coverage(db: &SqliteDb) -> Result<(usize, usize, usize), RefusalOrError> {
+    let table_count = {
+        let mut st = db
+            .prepare(
+                "SELECT COUNT(*) FROM sqlite_master WHERE type='table' AND name IN ('decl_structural_sig','decl_dep')",
+            )
+            .map_err(RefusalOrError::Err)?;
+        if st.step().map_err(RefusalOrError::Err)? {
+            st.col_i64(0).max(0) as usize
+        } else {
+            0
+        }
+    };
+    if table_count < 2 {
+        return Err(RefusalOrError::Refused(RefusalReason {
+            code: "incomplete-index-coverage".to_owned(),
+            detail: "historical schema-v4 database is missing decl_structural_sig and/or decl_dep tables; run `aleph-ir backfill` first".to_owned(),
+        }));
+    }
+    let total_active = {
+        let mut st = db
+            .prepare("SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL")
+            .map_err(RefusalOrError::Err)?;
+        if st.step().map_err(RefusalOrError::Err)? {
+            st.col_i64(0).max(0) as usize
+        } else {
+            0
+        }
+    };
+    let indexed_sig = {
+        let mut st = db
+            .prepare(
+                "SELECT COUNT(*) FROM declaration d JOIN decl_structural_sig s ON s.decl_id=d.id WHERE d.stale=0 AND d.superseded_by IS NULL",
+            )
+            .map_err(RefusalOrError::Err)?;
+        if st.step().map_err(RefusalOrError::Err)? {
+            st.col_i64(0).max(0) as usize
+        } else {
+            0
+        }
+    };
+    let missing_sig = total_active.saturating_sub(indexed_sig);
+
+    let indexed_deps = load_active_indexed_deps(db).map_err(RefusalOrError::Err)?;
+    let empty_deps: std::collections::BTreeSet<(String, String)> = std::collections::BTreeSet::new();
+    let mut dep_mismatch_decls = 0usize;
+    {
+        let mut st = db
+            .prepare(
+                "SELECT d.id, d.record_json FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL",
+            )
+            .map_err(RefusalOrError::Err)?;
+        while st.step().map_err(RefusalOrError::Err)? {
+            let decl_id = st.col_i64(0);
+            let rec_json = st.col_text(1);
+            match recorded_dep_pairs(&rec_json) {
+                None => {
+                    dep_mismatch_decls += 1;
+                }
+                Some(expected) => {
+                    let actual = indexed_deps.get(&decl_id).unwrap_or(&empty_deps);
+                    if actual != &expected {
+                        dep_mismatch_decls += 1;
+                    }
+                }
+            }
+        }
+    }
+
+    if missing_sig > 0 || dep_mismatch_decls > 0 {
+        return Err(RefusalOrError::Refused(RefusalReason {
+            code: "incomplete-index-coverage".to_owned(),
+            detail: format!(
+                "{missing_sig} missing signatures and {dep_mismatch_decls} dependency-set mismatches across {total_active} active declarations; run `aleph-ir backfill` first"
+            ),
+        }));
+    }
+    Ok((total_active, indexed_sig, missing_sig))
+}
+
+fn format_decl_node_id(status: &str, package: &str, toolchain: &str, module: &str, name: &str, decl_id: i64) -> String {
+    let prefix = if status == "stale" { "stale" } else { "decl" };
+    format!("{prefix}:{package}@{toolchain}::{module}::{name}#{decl_id}")
+}
+
+fn external_node_info(name: &str) -> DepNodeInfo {
+    DepNodeInfo {
+        node_id: format!("external:{name}"),
+        name: name.to_owned(),
+        status: "external_or_missing".to_owned(),
+        decl_id: None,
+        module: None,
+        package: None,
+        checked_toolchain: None,
+    }
+}
+
+fn make_decl_node_info(
+    decl_id: i64,
+    module: String,
+    name: String,
+    package: String,
+    checked_toolchain: String,
+    status: &str,
+) -> DepNodeInfo {
+    DepNodeInfo {
+        node_id: format_decl_node_id(status, &package, &checked_toolchain, &module, &name, decl_id),
+        name,
+        status: status.to_owned(),
+        decl_id: Some(decl_id),
+        module: Some(module),
+        package: Some(package),
+        checked_toolchain: Some(checked_toolchain),
+    }
+}
+
+fn collect_clusters(
+    db: &SqliteDb,
+    sql: &str,
+    sample_sql: &str,
+    min_cluster: usize,
+    limit: usize,
+    classification: &str,
+) -> Result<Vec<FamilyCluster>, EngineError> {
+    let mut out = Vec::new();
+    let mut st = db.prepare(sql)?;
+    st.bind_i64(1, min_cluster.max(1) as i64)?;
+    st.bind_i64(2, limit.clamp(1, 500) as i64)?;
+    let mut rows: Vec<(String, usize, usize)> = Vec::new();
+    while st.step()? {
+        rows.push((
+            st.col_text(0),
+            st.col_i64(1).max(0) as usize,
+            st.col_i64(2).max(0) as usize,
+        ));
+    }
+    drop(st);
+    let mut s_stmt = db.prepare(sample_sql)?;
+    for (key, count, distinct_modules) in rows {
+        s_stmt.reset()?;
+        s_stmt.bind_text(1, &key)?;
+        let mut samples = Vec::new();
+        while s_stmt.step()? {
+            samples.push(s_stmt.col_text(0));
+        }
+        out.push(FamilyCluster {
+            key,
+            count,
+            distinct_modules,
+            sample_names: samples,
+            classification: classification.to_owned(),
+        });
+    }
+    Ok(out)
+}
+
+/// Analyze structural clusters, `pi`-peeled head coverage, coercion depth, and dependency hubs.
+pub fn analyze_families(
+    db_path: &Path,
+    min_cluster: usize,
+    limit: usize,
+) -> EngineResult<FamilyAnalysisReport> {
+    let db = SqliteDb::open(db_path)?;
+    if let Err(stop) = check_existing_schema(&db) {
+        return match stop {
+            RefusalOrError::Refused(r) => Ok(MathematicalOutcome::Refused(r)),
+            RefusalOrError::Err(e) => Err(e),
+        };
+    }
+    let (total_active_decls, indexed_sig_decls, missing_sig_decls) =
+        match check_index_coverage(&db) {
+            Ok(v) => v,
+            Err(RefusalOrError::Refused(r)) => return Ok(MathematicalOutcome::Refused(r)),
+            Err(RefusalOrError::Err(e)) => return Err(e),
+        };
+
+    let scalar_count = |sql: &str| -> Result<usize, EngineError> {
+        let mut st = db.prepare(sql)?;
+        if st.step()? {
+            Ok(st.col_i64(0).max(0) as usize)
+        } else {
+            Ok(0)
+        }
+    };
+    let thm_def_count = scalar_count(
+        "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL AND kind IN ('theorem','def')",
+    )?;
+    let old_head_constant_non_null = scalar_count(
+        "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL AND kind IN ('theorem','def') AND head_constant IS NOT NULL AND head_constant != ''",
+    )?;
+    let conclusion_head_non_null = scalar_count(
+        "SELECT COUNT(*) FROM declaration d JOIN decl_structural_sig s ON s.decl_id=d.id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') AND s.conclusion_head IS NOT NULL AND s.conclusion_head != ''",
+    )?;
+    let with_body_count = scalar_count(
+        "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL AND body_root IS NOT NULL",
+    )?;
+    let thm_with_body_count = scalar_count(
+        "SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL AND kind='theorem' AND body_root IS NOT NULL",
+    )?;
+    let total_dep_edges = scalar_count(
+        "SELECT COUNT(*) FROM decl_dep dd JOIN declaration d ON d.id=dd.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL",
+    )?;
+    let max_coercion_depth = scalar_count(
+        "SELECT COALESCE(MAX(s.coercion_depth),0) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL",
+    )?;
+
+    let mut basis_hint_counts = std::collections::BTreeMap::new();
+    {
+        let mut st = db.prepare(
+            "SELECT s.basis_hint, COUNT(*) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL GROUP BY s.basis_hint",
+        )?;
+        while st.step()? {
+            basis_hint_counts.insert(st.col_text(0), st.col_i64(1).max(0) as usize);
+        }
+    }
+
+    let mut coercion_depth_histogram = std::collections::BTreeMap::new();
+    {
+        let mut st = db.prepare(
+            "SELECT s.coercion_depth, COUNT(*) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL GROUP BY s.coercion_depth ORDER BY s.coercion_depth ASC",
+        )?;
+        while st.step()? {
+            coercion_depth_histogram
+                .insert(st.col_i64(0).to_string(), st.col_i64(1).max(0) as usize);
+        }
+    }
+
+    let exact_type_clusters = collect_clusters(
+        &db,
+        "SELECT d.type_key, COUNT(*), COUNT(DISTINCT d.module) FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') GROUP BY d.type_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, d.type_key ASC LIMIT ?",
+        "SELECT d.name FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') AND d.type_key=? ORDER BY d.name ASC LIMIT 5",
+        min_cluster,
+        limit,
+        "exact-type-key-lead",
+    )?;
+
+    let stripped_type_clusters = collect_clusters(
+        &db,
+        "SELECT s.stripped_type_key, COUNT(*), COUNT(DISTINCT d.module) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') GROUP BY s.stripped_type_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, s.stripped_type_key ASC LIMIT ?",
+        "SELECT d.name FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') AND s.stripped_type_key=? ORDER BY d.name ASC LIMIT 5",
+        min_cluster,
+        limit,
+        "stripped-type-lead",
+    )?;
+
+    let coercion_stripped_clusters = collect_clusters(
+        &db,
+        "SELECT s.coercion_stripped_key, COUNT(*), COUNT(DISTINCT d.module) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') GROUP BY s.coercion_stripped_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, s.coercion_stripped_key ASC LIMIT ?",
+        "SELECT d.name FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') AND s.coercion_stripped_key=? ORDER BY d.name ASC LIMIT 5",
+        min_cluster,
+        limit,
+        "structural-lead-only-not-equivalence",
+    )?;
+
+    let mut top_dep_hubs = Vec::new();
+    {
+        let mut st = db.prepare(
+            "SELECT dd.target_name, COUNT(*) FROM decl_dep dd JOIN declaration d ON d.id=dd.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL GROUP BY dd.target_name ORDER BY COUNT(*) DESC, dd.target_name ASC LIMIT ?",
+        )?;
+        st.bind_i64(1, limit.clamp(1, 500) as i64)?;
+        while st.step()? {
+            top_dep_hubs.push(DepHub {
+                target_name: st.col_text(0),
+                incoming_edges: st.col_i64(1).max(0) as usize,
+            });
+        }
+    }
+
+    Ok(MathematicalOutcome::Accepted(FamilyAnalysisReport {
+        db_path: db_path.to_string_lossy().into_owned(),
+        total_active_decls,
+        indexed_sig_decls,
+        missing_sig_decls,
+        index_coverage_complete: missing_sig_decls == 0,
+        thm_def_count,
+        old_head_constant_non_null,
+        conclusion_head_non_null,
+        with_body_count,
+        thm_with_body_count,
+        total_dep_edges,
+        max_coercion_depth,
+        basis_hint_counts,
+        coercion_depth_histogram,
+        exact_type_clusters,
+        stripped_type_clusters,
+        coercion_stripped_clusters,
+        top_dep_hubs,
+    }))
+}
+
+/// Bounded forward or reverse dependency traversal over `decl_dep`.
+pub fn query_deps(
+    db_path: &Path,
+    name: &str,
+    direction: &str,
+    max_depth: usize,
+    max_nodes: usize,
+) -> EngineResult<DepQueryReport> {
+    query_deps_scoped(db_path, name, direction, max_depth, max_nodes, None, None, None)
+}
+
+/// Bounded environment-qualified forward or reverse dependency traversal over `decl_dep`.
+///
+/// Bounded discovery limitation (R08): `(package, checked_toolchain)` does not uniquely
+/// distinguish separate dependency snapshots that share both values, and unresolved external
+/// nodes (`external:<name>`) are not yet qualified by originating environment.
+#[allow(clippy::too_many_arguments)]
+pub fn query_deps_scoped(
+    db_path: &Path,
+    name: &str,
+    direction: &str,
+    max_depth: usize,
+    max_nodes: usize,
+    package: Option<&str>,
+    toolchain: Option<&str>,
+    decl_id: Option<i64>,
+) -> EngineResult<DepQueryReport> {
+    if direction != "forward" && direction != "reverse" {
+        return Ok(MathematicalOutcome::Refused(RefusalReason {
+            code: "invalid-direction".to_owned(),
+            detail: format!("direction must be 'forward' or 'reverse', got '{direction}'"),
+        }));
+    }
+    let db = SqliteDb::open(db_path)?;
+    if let Err(stop) = check_existing_schema(&db) {
+        return match stop {
+            RefusalOrError::Refused(r) => Ok(MathematicalOutcome::Refused(r)),
+            RefusalOrError::Err(e) => Err(e),
+        };
+    }
+    let (total_active_decls, indexed_sig_decls, missing_sig_decls) =
+        match check_index_coverage(&db) {
+            Ok(v) => v,
+            Err(RefusalOrError::Refused(r)) => return Ok(MathematicalOutcome::Refused(r)),
+            Err(RefusalOrError::Err(e)) => return Err(e),
+        };
+
+    let bound_nodes = max_nodes.clamp(1, 50_000);
+    let mut visited: std::collections::BTreeMap<String, DepNodeInfo> =
+        std::collections::BTreeMap::new();
+    let mut frontier: std::collections::VecDeque<(DepNodeInfo, usize)> =
+        std::collections::VecDeque::new();
+    let mut edges: Vec<DepEdge> = Vec::new();
+    let mut truncated = false;
+    let mut boundary_edges_omitted: usize = 0;
+
+    // Seed root nodes with environment-qualified identities.
+    let mut seed_roots: Vec<DepNodeInfo> = Vec::new();
+    if let Some(target_id) = decl_id {
+        let mut st = db.prepare(
+            "SELECT d.id, d.module, d.name, COALESCE(m.package,''), COALESCE(m.checked_toolchain,''), d.stale, d.superseded_by FROM declaration d LEFT JOIN module_build m ON m.id=d.module_build_id WHERE d.id=? LIMIT 1",
+        )?;
+        st.bind_i64(1, target_id)?;
+        if !st.step()? {
+            return Ok(MathematicalOutcome::Refused(RefusalReason {
+                code: "not-found".to_owned(),
+                detail: format!("declaration id {target_id} not found"),
+            }));
+        }
+        let stale = st.col_i64(5) != 0 || st.col_opt_i64(6).is_some();
+        let status = if stale { "stale" } else { "resolved" };
+        seed_roots.push(make_decl_node_info(
+            st.col_i64(0),
+            st.col_text(1),
+            st.col_text(2),
+            st.col_text(3),
+            st.col_text(4),
+            status,
+        ));
+    } else {
+        let mut clauses = vec!["d.name = ?", "d.stale=0", "d.superseded_by IS NULL"];
+        let mut binds: Vec<String> = vec![name.to_owned()];
+        if let Some(pkg) = package {
+            clauses.push("COALESCE(m.package,'') = ?");
+            binds.push(pkg.to_owned());
+        }
+        if let Some(tc) = toolchain {
+            clauses.push("COALESCE(m.checked_toolchain,'') = ?");
+            binds.push(tc.to_owned());
+        }
+        let sql = format!(
+            "SELECT d.id, d.module, d.name, COALESCE(m.package,''), COALESCE(m.checked_toolchain,'') FROM declaration d LEFT JOIN module_build m ON m.id=d.module_build_id WHERE {} ORDER BY d.id ASC",
+            clauses.join(" AND ")
+        );
+        let mut st = db.prepare(&sql)?;
+        for (idx, val) in binds.iter().enumerate() {
+            st.bind_text((idx + 1) as c_int, val)?;
+        }
+        while st.step()? {
+            seed_roots.push(make_decl_node_info(
+                st.col_i64(0),
+                st.col_text(1),
+                st.col_text(2),
+                st.col_text(3),
+                st.col_text(4),
+                "resolved",
+            ));
+        }
+        if seed_roots.is_empty() {
+            let mut st_clauses = vec![
+                "d.name = ?",
+                "(d.stale!=0 OR d.superseded_by IS NOT NULL)",
+            ];
+            let mut st_binds: Vec<String> = vec![name.to_owned()];
+            if let Some(pkg) = package {
+                st_clauses.push("COALESCE(m.package,'') = ?");
+                st_binds.push(pkg.to_owned());
+            }
+            if let Some(tc) = toolchain {
+                st_clauses.push("COALESCE(m.checked_toolchain,'') = ?");
+                st_binds.push(tc.to_owned());
+            }
+            let st_sql = format!(
+                "SELECT d.id, d.module, d.name, COALESCE(m.package,''), COALESCE(m.checked_toolchain,'') FROM declaration d LEFT JOIN module_build m ON m.id=d.module_build_id WHERE {} ORDER BY d.id ASC",
+                st_clauses.join(" AND ")
+            );
+            let mut stale_st = db.prepare(&st_sql)?;
+            for (idx, val) in st_binds.iter().enumerate() {
+                stale_st.bind_text((idx + 1) as c_int, val)?;
+            }
+            while stale_st.step()? {
+                seed_roots.push(make_decl_node_info(
+                    stale_st.col_i64(0),
+                    stale_st.col_text(1),
+                    stale_st.col_text(2),
+                    stale_st.col_text(3),
+                    stale_st.col_text(4),
+                    "stale",
+                ));
+            }
+        }
+        if seed_roots.is_empty() {
+            seed_roots.push(external_node_info(name));
+        }
+    }
+
+    for root_info in seed_roots {
+        if visited.contains_key(&root_info.node_id) {
+            continue;
+        }
+        if visited.len() >= bound_nodes {
+            truncated = true;
+            break;
+        }
+        visited.insert(root_info.node_id.clone(), root_info.clone());
+        frontier.push_back((root_info, 0));
+    }
+
+    let mut fwd_deps_st = db.prepare(
+        "SELECT DISTINCT target_name, slot FROM decl_dep WHERE decl_id = ? ORDER BY target_name ASC, slot ASC",
+    )?;
+    let mut resolve_active_env_st = db.prepare(
+        "SELECT d.id, d.module, d.name, COALESCE(m.package,''), COALESCE(m.checked_toolchain,'') FROM declaration d LEFT JOIN module_build m ON m.id=d.module_build_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.name=? AND COALESCE(m.package,'')=? AND COALESCE(m.checked_toolchain,'')=? ORDER BY d.id ASC",
+    )?;
+    let mut resolve_stale_env_st = db.prepare(
+        "SELECT d.id, d.module, d.name, COALESCE(m.package,''), COALESCE(m.checked_toolchain,'') FROM declaration d LEFT JOIN module_build m ON m.id=d.module_build_id WHERE (d.stale!=0 OR d.superseded_by IS NOT NULL) AND d.name=? AND COALESCE(m.package,'')=? AND COALESCE(m.checked_toolchain,'')=? ORDER BY d.id ASC",
+    )?;
+    let mut rev_env_st = db.prepare(
+        "SELECT DISTINCT d.id, d.module, d.name, COALESCE(m.package,''), COALESCE(m.checked_toolchain,''), dd.slot FROM decl_dep dd JOIN declaration d ON d.id=dd.decl_id LEFT JOIN module_build m ON m.id=d.module_build_id WHERE d.stale=0 AND d.superseded_by IS NULL AND dd.target_name=? AND COALESCE(m.package,'')=? AND COALESCE(m.checked_toolchain,'')=? ORDER BY d.id ASC, dd.slot ASC",
+    )?;
+
+    #[allow(clippy::too_many_arguments)]
+    fn admit_edge(
+        direction: &str,
+        bound_nodes: usize,
+        visited: &mut std::collections::BTreeMap<String, DepNodeInfo>,
+        frontier: &mut std::collections::VecDeque<(DepNodeInfo, usize)>,
+        edges: &mut Vec<DepEdge>,
+        truncated: &mut bool,
+        boundary_edges_omitted: &mut usize,
+        cur: &DepNodeInfo,
+        neighbor: DepNodeInfo,
+        slot: String,
+        depth: usize,
+    ) {
+        if !visited.contains_key(&neighbor.node_id) {
+            if visited.len() >= bound_nodes {
+                *truncated = true;
+                *boundary_edges_omitted += 1;
+                return;
+            }
+            visited.insert(neighbor.node_id.clone(), neighbor.clone());
+            frontier.push_back((neighbor.clone(), depth + 1));
+        }
+        let (from_name, to_name) = if direction == "forward" {
+            (cur.node_id.clone(), neighbor.node_id)
+        } else {
+            (neighbor.node_id, cur.node_id.clone())
+        };
+        edges.push(DepEdge {
+            from_name,
+            to_name,
+            slot,
+        });
+    }
+
+    while let Some((cur, depth)) = frontier.pop_front() {
+        if depth >= max_depth {
+            continue;
+        }
+        if direction == "forward" {
+            let Some(cid) = cur.decl_id else {
+                continue;
+            };
+            let cur_pkg = cur.package.as_deref().unwrap_or("");
+            let cur_tc = cur.checked_toolchain.as_deref().unwrap_or("");
+            fwd_deps_st.reset()?;
+            fwd_deps_st.bind_i64(1, cid)?;
+            let mut dep_rows: Vec<(String, String)> = Vec::new();
+            while fwd_deps_st.step()? {
+                dep_rows.push((fwd_deps_st.col_text(0), fwd_deps_st.col_text(1)));
+            }
+            for (target_name, slot) in dep_rows {
+                let mut neighbors: Vec<DepNodeInfo> = Vec::new();
+                resolve_active_env_st.reset()?;
+                resolve_active_env_st.bind_text(1, &target_name)?;
+                resolve_active_env_st.bind_text(2, cur_pkg)?;
+                resolve_active_env_st.bind_text(3, cur_tc)?;
+                while resolve_active_env_st.step()? {
+                    neighbors.push(make_decl_node_info(
+                        resolve_active_env_st.col_i64(0),
+                        resolve_active_env_st.col_text(1),
+                        resolve_active_env_st.col_text(2),
+                        resolve_active_env_st.col_text(3),
+                        resolve_active_env_st.col_text(4),
+                        "resolved",
+                    ));
+                }
+                if neighbors.is_empty() {
+                    resolve_stale_env_st.reset()?;
+                    resolve_stale_env_st.bind_text(1, &target_name)?;
+                    resolve_stale_env_st.bind_text(2, cur_pkg)?;
+                    resolve_stale_env_st.bind_text(3, cur_tc)?;
+                    while resolve_stale_env_st.step()? {
+                        neighbors.push(make_decl_node_info(
+                            resolve_stale_env_st.col_i64(0),
+                            resolve_stale_env_st.col_text(1),
+                            resolve_stale_env_st.col_text(2),
+                            resolve_stale_env_st.col_text(3),
+                            resolve_stale_env_st.col_text(4),
+                            "stale",
+                        ));
+                    }
+                }
+                if neighbors.is_empty() {
+                    neighbors.push(external_node_info(&target_name));
+                }
+                for nb in neighbors {
+                    admit_edge(
+                        direction,
+                        bound_nodes,
+                        &mut visited,
+                        &mut frontier,
+                        &mut edges,
+                        &mut truncated,
+                        &mut boundary_edges_omitted,
+                        &cur,
+                        nb,
+                        slot.clone(),
+                        depth,
+                    );
+                }
+            }
+        } else if cur.status == "resolved" {
+            let cur_pkg = cur.package.as_deref().unwrap_or("");
+            let cur_tc = cur.checked_toolchain.as_deref().unwrap_or("");
+            rev_env_st.reset()?;
+            rev_env_st.bind_text(1, &cur.name)?;
+            rev_env_st.bind_text(2, cur_pkg)?;
+            rev_env_st.bind_text(3, cur_tc)?;
+            let mut callers: Vec<(DepNodeInfo, String)> = Vec::new();
+            while rev_env_st.step()? {
+                callers.push((
+                    make_decl_node_info(
+                        rev_env_st.col_i64(0),
+                        rev_env_st.col_text(1),
+                        rev_env_st.col_text(2),
+                        rev_env_st.col_text(3),
+                        rev_env_st.col_text(4),
+                        "resolved",
+                    ),
+                    rev_env_st.col_text(5),
+                ));
+            }
+            for (nb, slot) in callers {
+                admit_edge(
+                    direction,
+                    bound_nodes,
+                    &mut visited,
+                    &mut frontier,
+                    &mut edges,
+                    &mut truncated,
+                    &mut boundary_edges_omitted,
+                    &cur,
+                    nb,
+                    slot,
+                    depth,
+                );
+            }
+        } else {
+            let mut clauses = vec![
+                "d.stale=0",
+                "d.superseded_by IS NULL",
+                "dd.target_name=?",
+            ];
+            let mut binds: Vec<String> = vec![cur.name.clone()];
+            if let Some(pkg) = package {
+                clauses.push("COALESCE(m.package,'')=?");
+                binds.push(pkg.to_owned());
+            }
+            if let Some(tc) = toolchain {
+                clauses.push("COALESCE(m.checked_toolchain,'')=?");
+                binds.push(tc.to_owned());
+            }
+            let rev_sql = format!(
+                "SELECT DISTINCT d.id, d.module, d.name, COALESCE(m.package,''), COALESCE(m.checked_toolchain,''), dd.slot FROM decl_dep dd JOIN declaration d ON d.id=dd.decl_id LEFT JOIN module_build m ON m.id=d.module_build_id WHERE {} ORDER BY d.id ASC, dd.slot ASC",
+                clauses.join(" AND ")
+            );
+            let mut rev_st = db.prepare(&rev_sql)?;
+            for (idx, val) in binds.iter().enumerate() {
+                rev_st.bind_text((idx + 1) as c_int, val)?;
+            }
+            let mut callers: Vec<(DepNodeInfo, String)> = Vec::new();
+            while rev_st.step()? {
+                callers.push((
+                    make_decl_node_info(
+                        rev_st.col_i64(0),
+                        rev_st.col_text(1),
+                        rev_st.col_text(2),
+                        rev_st.col_text(3),
+                        rev_st.col_text(4),
+                        "resolved",
+                    ),
+                    rev_st.col_text(5),
+                ));
+            }
+            for (nb, slot) in callers {
+                admit_edge(
+                    direction,
+                    bound_nodes,
+                    &mut visited,
+                    &mut frontier,
+                    &mut edges,
+                    &mut truncated,
+                    &mut boundary_edges_omitted,
+                    &cur,
+                    nb,
+                    slot,
+                    depth,
+                );
+            }
+        }
+    }
+
+    let mut nodes: Vec<String> = Vec::with_capacity(visited.len());
+    let mut node_details: Vec<DepNodeInfo> = Vec::with_capacity(visited.len());
+    let mut node_statuses: std::collections::BTreeMap<String, String> =
+        std::collections::BTreeMap::new();
+    let mut status_counts: std::collections::BTreeMap<String, usize> =
+        std::collections::BTreeMap::new();
+    for (nid, info) in visited {
+        nodes.push(nid.clone());
+        node_statuses.insert(nid, info.status.clone());
+        *status_counts.entry(info.status.clone()).or_insert(0) += 1;
+        node_details.push(info);
+    }
+
+    Ok(MathematicalOutcome::Accepted(DepQueryReport {
+        db_path: db_path.to_string_lossy().into_owned(),
+        root: name.to_owned(),
+        direction: direction.to_owned(),
+        max_depth,
+        indexed_sig_decls,
+        total_active_decls,
+        index_coverage_complete: missing_sig_decls == 0,
+        boundary_edges_omitted,
+        nodes,
+        node_details,
+        node_statuses,
+        status_counts,
+        edges,
+        truncated,
+    }))
+}
+
+/// Idempotently ensure additive `decl_dep` and `decl_structural_sig` tables exist on a
+/// `user_version = 4` database and backfill both missing signatures and missing/mismatched
+/// dependency sets for active declarations (even when a signature row already exists).
+pub fn backfill_deps_and_sigs(db_path: &Path) -> EngineResult<BackfillReport> {
+    let db = SqliteDb::open(db_path)?;
+    if let Err(stop) = db.init_schema() {
+        return match stop {
+            RefusalOrError::Refused(r) => Ok(MathematicalOutcome::Refused(r)),
+            RefusalOrError::Err(e) => Err(e),
+        };
+    }
+    let existing_sigs: std::collections::HashSet<i64> = {
+        let mut st = db.prepare(
+            "SELECT s.decl_id FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL",
+        )?;
+        let mut set = std::collections::HashSet::new();
+        while st.step()? {
+            set.insert(st.col_i64(0));
+        }
+        set
+    };
+    let indexed_deps = load_active_indexed_deps(&db)?;
+    let empty_deps: std::collections::BTreeSet<(String, String)> = std::collections::BTreeSet::new();
+    let pending: Vec<(i64, String, bool, bool)> = {
+        let mut st = db.prepare(
+            "SELECT d.id, d.record_json FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL ORDER BY d.id ASC",
+        )?;
+        let mut rows = Vec::new();
+        while st.step()? {
+            let decl_id = st.col_i64(0);
+            let rec_json = st.col_text(1);
+            let needs_sig = !existing_sigs.contains(&decl_id);
+            let needs_dep_repair = match recorded_dep_pairs(&rec_json) {
+                Some(expected) => indexed_deps.get(&decl_id).unwrap_or(&empty_deps) != &expected,
+                None => false,
+            };
+            if needs_sig || needs_dep_repair {
+                rows.push((decl_id, rec_json, needs_sig, needs_dep_repair));
+            }
+        }
+        rows
+    };
+    let tx = db.begin_immediate()?;
+    let mut ins_sig = db.prepare(
+        "INSERT OR IGNORE INTO decl_structural_sig(decl_id,conclusion_head,pi_depth,coercion_depth,stripped_type_key,coercion_stripped_key,basis_hint) VALUES(?,?,?,?,?,?,?)",
+    )?;
+    let mut del_dep = db.prepare("DELETE FROM decl_dep WHERE decl_id = ?")?;
+    let mut ins_dep = db.prepare(
+        "INSERT OR IGNORE INTO decl_dep(decl_id,target_name,slot) VALUES(?,?,?)",
+    )?;
+    let mut sigs_inserted = 0usize;
+    let mut deps_inserted = 0usize;
+    for (decl_id, rec_json, needs_sig, needs_dep_repair) in &pending {
+        let Ok(row) = crate::expr::parse_json_bounded(rec_json, 2048) else {
+            continue;
+        };
+        let Some(obj) = row.as_object() else {
+            continue;
+        };
+        if *needs_sig {
+            if let Some(type_tree) = obj.get("type_tree") {
+                let sig = compute_structural_sig(type_tree);
+                ins_sig.reset()?;
+                ins_sig.bind_i64(1, *decl_id)?;
+                ins_sig.bind_opt_text(2, sig.conclusion_head.as_deref())?;
+                ins_sig.bind_i64(3, sig.pi_depth as i64)?;
+                ins_sig.bind_i64(4, sig.coercion_depth as i64)?;
+                ins_sig.bind_text(5, &sig.stripped_type_key)?;
+                ins_sig.bind_text(6, &sig.coercion_stripped_key)?;
+                ins_sig.bind_text(7, &sig.basis_hint)?;
+                let _ = ins_sig.step()?;
+                if db.changes() > 0 {
+                    sigs_inserted += 1;
+                }
+            }
+        }
+        if *needs_dep_repair {
+            if let Some(expected) = recorded_dep_pairs(rec_json) {
+                let existing = indexed_deps.get(decl_id).unwrap_or(&empty_deps);
+                if existing.iter().any(|pair| !expected.contains(pair)) {
+                    del_dep.reset()?;
+                    del_dep.bind_i64(1, *decl_id)?;
+                    let _ = del_dep.step()?;
+                }
+                for (slot, dep) in expected {
+                    ins_dep.reset()?;
+                    ins_dep.bind_i64(1, *decl_id)?;
+                    ins_dep.bind_text(2, &dep)?;
+                    ins_dep.bind_text(3, &slot)?;
+                    let _ = ins_dep.step()?;
+                    if db.changes() > 0 {
+                        deps_inserted += 1;
+                    }
+                }
+            }
+        }
+    }
+    tx.commit()?;
+    let total_active_decls = {
+        let mut st = db.prepare("SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL")?;
+        if st.step()? { st.col_i64(0).max(0) as usize } else { 0 }
+    };
+    let indexed_sig_decls = {
+        let mut st = db.prepare(
+            "SELECT COUNT(*) FROM declaration d JOIN decl_structural_sig s ON s.decl_id=d.id WHERE d.stale=0 AND d.superseded_by IS NULL",
+        )?;
+        if st.step()? { st.col_i64(0).max(0) as usize } else { 0 }
+    };
+    let missing_sig_decls = total_active_decls.saturating_sub(indexed_sig_decls);
+    let index_coverage_complete = match check_index_coverage(&db) {
+        Ok(_) => true,
+        Err(RefusalOrError::Refused(_)) => false,
+        Err(RefusalOrError::Err(e)) => return Err(e),
+    };
+    Ok(MathematicalOutcome::Accepted(BackfillReport {
+        db_path: db_path.to_string_lossy().into_owned(),
+        schema_version: SCHEMA_VERSION,
+        declarations_scanned: pending.len(),
+        sigs_inserted,
+        deps_inserted,
+        total_active_decls,
+        indexed_sig_decls,
+        missing_sig_decls,
+        index_coverage_complete,
+    }))
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -1449,6 +2472,748 @@ mod tests {
             out,
             MathematicalOutcome::Refused(r) if r.code == "incompatible-schema-version"
         ));
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn decl_dep_structural_sig_analyze_families_and_query_deps() {
+        let dir = std::env::temp_dir().join(format!(
+            "aleph_ir_families_test_{}",
+            std::process::id()
+        ));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+        let db_path = dir.join("fam.sqlite");
+
+        let corpus = concat!(
+            r#"{"module":"M.Mul","name":"M.Mul.op_eq","kind":"theorem","level_params":["u"],"type_tree":["pi",1,["sort",["s",["u",0]]],["pi",3,["@",["c",[null,"Group"],[["u",0]]],["v",0]],["pi",0,["v",1],["pi",0,["v",2],["@",["@",["@",["c",[null,"Eq"],[["s",["u",0]]]],["v",3]],["@",["@",["c",[[null,"HMul"],"hMul"],[]],["v",1]],["v",0]]],["v",1]]]]]],"body_tree":null,"deps_type":["Eq","Group","HMul.hMul"],"deps_body":[]}"#,
+            "\n",
+            r#"{"module":"M.Add","name":"M.Add.op_eq","kind":"theorem","level_params":["u"],"type_tree":["pi",1,["sort",["s",["u",0]]],["pi",3,["@",["c",[null,"AddGroup"],[["u",0]]],["v",0]],["pi",0,["v",1],["pi",0,["v",2],["@",["@",["@",["c",[null,"Eq"],[["s",["u",0]]]],["v",3]],["@",["@",["c",[[null,"HAdd"],"hAdd"],[]],["v",1]],["v",0]]],["v",1]]]]]],"body_tree":null,"deps_type":["Eq","AddGroup","HAdd.hAdd"],"deps_body":[]}"#,
+            "\n",
+            r#"{"module":"M.Use","name":"M.Use.caller","kind":"def","level_params":[],"type_tree":["c",[null,"Nat"],[]],"body_tree":["c",[[null,"M"],"Mul"],"op_eq"],"deps_type":["Nat"],"deps_body":["M.Mul.op_eq"]}"#,
+            "\n"
+        );
+
+        let res = ingest_jsonl(
+            Cursor::new(corpus),
+            &IngestConfig {
+                db_path: db_path.clone(),
+                compiler_identity: "Lean 4.36.0".to_owned(),
+                exporter_identity: "ExportIR".to_owned(),
+                proof_body_policy: "omitted".to_owned(),
+                package: "mathlib".to_owned(),
+                source_sha256: "xyz".to_owned(),
+                owner: String::new(),
+                batch_size: 10,
+                resume: true,
+                budget: Budget::unbounded(),
+            },
+        )
+        .expect("no engine error");
+        match res {
+            MathematicalOutcome::Accepted(r) => {
+                assert_eq!(r.declarations_inserted, 3);
+                assert_eq!(r.sigs_inserted, 3);
+                assert_eq!(r.deps_inserted, 8);
+            }
+            other => panic!("expected accepted, got {other:?}"),
+        }
+
+        let fam = analyze_families(&db_path, 2, 10).expect("no engine error");
+        match fam {
+            MathematicalOutcome::Accepted(f) => {
+                assert_eq!(f.total_active_decls, 3);
+                assert_eq!(f.old_head_constant_non_null, 1);
+                assert_eq!(f.conclusion_head_non_null, 3);
+                assert_eq!(f.total_dep_edges, 8);
+                assert_eq!(f.exact_type_clusters.len(), 0);
+                assert_eq!(f.coercion_stripped_clusters.len(), 1);
+                assert_eq!(f.coercion_stripped_clusters[0].count, 2);
+                assert_eq!(
+                    f.coercion_stripped_clusters[0].classification,
+                    "structural-lead-only-not-equivalence"
+                );
+            }
+            other => panic!("expected accepted family analysis, got {other:?}"),
+        }
+
+        let fwd = query_deps(&db_path, "M.Use.caller", "forward", 2, 10).expect("no engine error");
+        match fwd {
+            MathematicalOutcome::Accepted(d) => {
+                assert!(!d.truncated);
+                assert!(d.index_coverage_complete);
+                assert!(d.node_details.iter().any(|n| n.name == "M.Mul.op_eq" && n.status == "resolved"));
+                assert!(d.node_details.iter().any(|n| n.name == "Eq" && n.status == "external_or_missing"));
+                let node_set: std::collections::BTreeSet<&str> =
+                    d.nodes.iter().map(String::as_str).collect();
+                for e in &d.edges {
+                    assert!(node_set.contains(e.from_name.as_str()));
+                    assert!(node_set.contains(e.to_name.as_str()));
+                }
+            }
+            other => panic!("expected forward deps, got {other:?}"),
+        }
+
+        let rev = query_deps(&db_path, "Eq", "reverse", 2, 2).expect("no engine error");
+        match rev {
+            MathematicalOutcome::Accepted(d) => {
+                assert!(d.truncated);
+                assert!(d.nodes.len() <= 2);
+                let node_set: std::collections::BTreeSet<&str> =
+                    d.nodes.iter().map(String::as_str).collect();
+                for e in &d.edges {
+                    assert!(node_set.contains(e.from_name.as_str()));
+                    assert!(node_set.contains(e.to_name.as_str()));
+                }
+            }
+            other => panic!("expected reverse deps, got {other:?}"),
+        }
+
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn legacy_v4_db_migration_and_backfill_is_idempotent() {
+        let dir = std::env::temp_dir().join(format!(
+            "aleph_ir_backfill_test_{}",
+            std::process::id()
+        ));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+        let db_path = dir.join("legacy_v4.sqlite");
+        let rec = r#"{"module":"M","name":"M.thm","kind":"theorem","level_params":[],"type_tree":["pi",0,["sort",["0"]],["c",[null,"Eq"],[]]],"body_tree":null,"deps_type":["Eq","MissingExt"],"deps_body":[]}"#;
+        {
+            let db = SqliteDb::open(&db_path).unwrap();
+            db.exec(SCHEMA_SQL).unwrap();
+            db.exec("DROP TABLE decl_dep; DROP TABLE decl_structural_sig; PRAGMA user_version=4;")
+                .unwrap();
+            let mut ins = db.prepare(
+                "INSERT INTO declaration(module,name,kind,owner,universe_count,exact_key,type_key,skeleton_key,record_json,stale) VALUES('M','M.thm','theorem','',0,'e','t','s',?,0)",
+            ).unwrap();
+            ins.bind_text(1, rec).unwrap();
+            let _ = ins.step().unwrap();
+        }
+
+        let first = backfill_deps_and_sigs(&db_path).expect("no engine error");
+        match first {
+            MathematicalOutcome::Accepted(r) => {
+                assert_eq!(r.schema_version, 4);
+                assert_eq!(r.declarations_scanned, 1);
+                assert_eq!(r.sigs_inserted, 1);
+                assert_eq!(r.deps_inserted, 2);
+                assert_eq!(r.total_active_decls, 1);
+                assert_eq!(r.indexed_sig_decls, 1);
+                assert_eq!(r.missing_sig_decls, 0);
+                assert!(r.index_coverage_complete);
+            }
+            other => panic!("expected accepted backfill, got {other:?}"),
+        }
+
+        // Second backfill is strictly idempotent.
+        let second = backfill_deps_and_sigs(&db_path).expect("no engine error");
+        match second {
+            MathematicalOutcome::Accepted(r) => {
+                assert_eq!(r.declarations_scanned, 0);
+                assert_eq!(r.sigs_inserted, 0);
+                assert_eq!(r.deps_inserted, 0);
+                assert!(r.index_coverage_complete);
+            }
+            other => panic!("expected idempotent backfill, got {other:?}"),
+        }
+
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn query_deps_distinguishes_resolved_stale_and_external_missing() {
+        let dir = std::env::temp_dir().join(format!(
+            "aleph_ir_dep_status_test_{}",
+            std::process::id()
+        ));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+        let db_path = dir.join("statuses.sqlite");
+
+        let corpus = concat!(
+            r#"{"module":"M","name":"M.root","kind":"theorem","type_tree":["c",[null,"Nat"],[]],"body_tree":null,"deps_type":["M.active","M.stale","Ext.missing"],"deps_body":[]}"#,
+            "\n",
+            r#"{"module":"M","name":"M.active","kind":"def","type_tree":["c",[null,"Nat"],[]],"body_tree":null,"deps_type":[],"deps_body":[]}"#,
+            "\n",
+            r#"{"module":"M","name":"M.stale","kind":"def","type_tree":["c",[null,"Nat"],[]],"body_tree":null,"deps_type":[],"deps_body":[]}"#,
+            "\n"
+        );
+        let _ = ingest_jsonl(
+            Cursor::new(corpus),
+            &IngestConfig {
+                db_path: db_path.clone(),
+                compiler_identity: "Lean 4.33.0".to_owned(),
+                exporter_identity: "ExportIR".to_owned(),
+                proof_body_policy: "omitted".to_owned(),
+                package: "p".to_owned(),
+                source_sha256: "s".to_owned(),
+                owner: String::new(),
+                batch_size: 10,
+                resume: true,
+                budget: Budget::unbounded(),
+            },
+        )
+        .expect("ingest ok");
+        {
+            let db = SqliteDb::open(&db_path).unwrap();
+            db.exec("UPDATE declaration SET stale=1 WHERE name='M.stale';").unwrap();
+        }
+
+        let fwd = query_deps(&db_path, "M.root", "forward", 1, 20).expect("no engine error");
+        match fwd {
+            MathematicalOutcome::Accepted(d) => {
+                let status_by_name = |nm: &str| {
+                    d.node_details
+                        .iter()
+                        .find(|n| n.name == nm)
+                        .map(|n| n.status.as_str())
+                };
+                assert_eq!(status_by_name("M.root"), Some("resolved"));
+                assert_eq!(status_by_name("M.active"), Some("resolved"));
+                assert_eq!(status_by_name("M.stale"), Some("stale"));
+                assert_eq!(status_by_name("Ext.missing"), Some("external_or_missing"));
+                assert_eq!(d.status_counts.get("resolved").copied(), Some(2));
+                assert_eq!(d.status_counts.get("stale").copied(), Some(1));
+                assert_eq!(d.status_counts.get("external_or_missing").copied(), Some(1));
+            }
+            other => panic!("expected accepted deps report, got {other:?}"),
+        }
+
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn dv_r01_historical_v4_db_refuses_incomplete_analysis() {
+        let dir = std::env::temp_dir().join(format!(
+            "aleph_ir_dv_r01_{}",
+            std::process::id()
+        ));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+        let db_path = dir.join("missing_tables.sqlite");
+        let rec = r#"{"module":"M","name":"M.a","kind":"theorem","level_params":[],"type_tree":["c",[null,"Nat"],[]],"body_tree":null,"deps_type":["Nat"],"deps_body":[]}"#;
+        {
+            let db = SqliteDb::open(&db_path).unwrap();
+            db.exec(SCHEMA_SQL).unwrap();
+            db.exec("DROP TABLE decl_dep; DROP TABLE decl_structural_sig; PRAGMA user_version=4;")
+                .unwrap();
+            let mut ins = db.prepare(
+                "INSERT INTO declaration(module,name,kind,owner,universe_count,exact_key,type_key,skeleton_key,record_json,stale) VALUES('M','M.a','theorem','',0,'e','t','s',?,0)",
+            ).unwrap();
+            ins.bind_text(1, rec).unwrap();
+            let _ = ins.step().unwrap();
+        }
+        assert!(matches!(
+            analyze_families(&db_path, 2, 10).expect("refusal not error"),
+            MathematicalOutcome::Refused(r) if r.code == "incomplete-index-coverage"
+        ));
+        assert!(matches!(
+            query_deps(&db_path, "M.a", "forward", 1, 10).expect("refusal not error"),
+            MathematicalOutcome::Refused(r) if r.code == "incomplete-index-coverage"
+        ));
+
+        // Tables exist, but sig table is empty -> still refuses.
+        {
+            let db = SqliteDb::open(&db_path).unwrap();
+            db.exec(SCHEMA_SQL).unwrap();
+        }
+        assert!(matches!(
+            analyze_families(&db_path, 2, 10).expect("refusal not error"),
+            MathematicalOutcome::Refused(r) if r.code == "incomplete-index-coverage"
+        ));
+        assert!(matches!(
+            query_deps(&db_path, "M.a", "forward", 1, 10).expect("refusal not error"),
+            MathematicalOutcome::Refused(r) if r.code == "incomplete-index-coverage"
+        ));
+
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn dv_r02_reingest_duplicate_backfills_missing_sigs_and_deps() {
+        let dir = std::env::temp_dir().join(format!(
+            "aleph_ir_dv_r02_{}",
+            std::process::id()
+        ));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+        let db_path = dir.join("dup_backfill.sqlite");
+        let corpus = concat!(
+            r#"{"module":"M","name":"M.dup","kind":"theorem","level_params":[],"type_tree":["c",[null,"Nat"],[]],"body_tree":null,"deps_type":["Nat","Eq"],"deps_body":[]}"#,
+            "\n"
+        );
+        let cfg = IngestConfig {
+            db_path: db_path.clone(),
+            compiler_identity: "Lean 4.33.0".to_owned(),
+            exporter_identity: "ExportIR".to_owned(),
+            proof_body_policy: "omitted".to_owned(),
+            package: "pkg".to_owned(),
+            source_sha256: "s1".to_owned(),
+            owner: String::new(),
+            batch_size: 10,
+            resume: true,
+            budget: Budget::unbounded(),
+        };
+        let _ = ingest_jsonl(Cursor::new(corpus), &cfg).expect("initial ingest");
+        {
+            let db = SqliteDb::open(&db_path).unwrap();
+            db.exec("DELETE FROM decl_dep; DELETE FROM decl_structural_sig;").unwrap();
+        }
+        assert!(matches!(
+            analyze_families(&db_path, 2, 10).expect("refusal not error"),
+            MathematicalOutcome::Refused(r) if r.code == "incomplete-index-coverage"
+        ));
+        let re = ingest_jsonl(Cursor::new(corpus), &cfg).expect("duplicate reingest");
+        match re {
+            MathematicalOutcome::Accepted(r) => {
+                assert_eq!(r.declarations_inserted, 0);
+                assert_eq!(r.declarations_duplicate, 1);
+                assert_eq!(r.sigs_inserted, 1);
+                assert_eq!(r.deps_inserted, 2);
+            }
+            other => panic!("expected accepted duplicate backfill, got {other:?}"),
+        }
+        let fam = analyze_families(&db_path, 2, 10).expect("analysis after backfill");
+        assert!(matches!(
+            fam,
+            MathematicalOutcome::Accepted(f) if f.index_coverage_complete && f.total_dep_edges == 2
+        ));
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn dv_r03_backfill_is_idempotent() {
+        let dir = std::env::temp_dir().join(format!(
+            "aleph_ir_dv_r03_{}",
+            std::process::id()
+        ));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+        let db_path = dir.join("idem.sqlite");
+        let corpus = concat!(
+            r#"{"module":"M","name":"M.x","kind":"def","level_params":[],"type_tree":["c",[null,"Nat"],[]],"body_tree":null,"deps_type":["Nat"],"deps_body":[]}"#,
+            "\n"
+        );
+        let cfg = IngestConfig {
+            db_path: db_path.clone(),
+            compiler_identity: "Lean 4.33.0".to_owned(),
+            exporter_identity: "ExportIR".to_owned(),
+            proof_body_policy: "omitted".to_owned(),
+            package: "pkg".to_owned(),
+            source_sha256: "s1".to_owned(),
+            owner: String::new(),
+            batch_size: 10,
+            resume: true,
+            budget: Budget::unbounded(),
+        };
+        let _ = ingest_jsonl(Cursor::new(corpus), &cfg).expect("initial ingest");
+        {
+            let db = SqliteDb::open(&db_path).unwrap();
+            db.exec("DELETE FROM decl_dep; DELETE FROM decl_structural_sig;").unwrap();
+        }
+        let b1 = backfill_deps_and_sigs(&db_path).expect("first backfill");
+        assert!(matches!(
+            b1,
+            MathematicalOutcome::Accepted(r)
+                if r.declarations_scanned == 1 && r.sigs_inserted == 1 && r.deps_inserted == 1 && r.index_coverage_complete
+        ));
+        let b2 = backfill_deps_and_sigs(&db_path).expect("second backfill");
+        assert!(matches!(
+            b2,
+            MathematicalOutcome::Accepted(r)
+                if r.declarations_scanned == 0 && r.sigs_inserted == 0 && r.deps_inserted == 0 && r.index_coverage_complete
+        ));
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn dv_r04_query_deps_no_dangling_edges_under_truncation() {
+        let dir = std::env::temp_dir().join(format!(
+            "aleph_ir_dv_r04_{}",
+            std::process::id()
+        ));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+        let db_path = dir.join("trunc.sqlite");
+        let corpus = concat!(
+            r#"{"module":"M","name":"A","kind":"def","type_tree":["c",[null,"Nat"],[]],"body_tree":null,"deps_type":["B"],"deps_body":[]}"#,
+            "\n",
+            r#"{"module":"M","name":"B","kind":"def","type_tree":["c",[null,"Nat"],[]],"body_tree":null,"deps_type":["C"],"deps_body":[]}"#,
+            "\n",
+            r#"{"module":"M","name":"C","kind":"def","type_tree":["c",[null,"Nat"],[]],"body_tree":null,"deps_type":[],"deps_body":[]}"#,
+            "\n"
+        );
+        let _ = ingest_jsonl(
+            Cursor::new(corpus),
+            &IngestConfig {
+                db_path: db_path.clone(),
+                compiler_identity: "Lean 4.33.0".to_owned(),
+                exporter_identity: "ExportIR".to_owned(),
+                proof_body_policy: "omitted".to_owned(),
+                package: "pkg".to_owned(),
+                source_sha256: "s1".to_owned(),
+                owner: String::new(),
+                batch_size: 10,
+                resume: true,
+                budget: Budget::unbounded(),
+            },
+        )
+        .expect("ingest ok");
+
+        // Counterexample: A -> B with max_nodes = 1 must not emit a dangling edge.
+        let r1 = query_deps(&db_path, "A", "forward", 3, 1).expect("query ok");
+        match r1 {
+            MathematicalOutcome::Accepted(d) => {
+                assert_eq!(d.nodes.len(), 1);
+                assert!(d.edges.is_empty());
+                assert!(d.truncated);
+                assert!(d.boundary_edges_omitted >= 1);
+            }
+            other => panic!("expected accepted truncated report, got {other:?}"),
+        }
+
+        // Chain A -> B -> C with max_nodes = 2: every edge endpoint is in nodes.
+        let r2 = query_deps(&db_path, "A", "forward", 3, 2).expect("query ok");
+        match r2 {
+            MathematicalOutcome::Accepted(d) => {
+                assert_eq!(d.nodes.len(), 2);
+                assert!(d.truncated);
+                assert!(d.boundary_edges_omitted >= 1);
+                let node_set: std::collections::BTreeSet<&str> =
+                    d.nodes.iter().map(String::as_str).collect();
+                for e in &d.edges {
+                    assert!(node_set.contains(e.from_name.as_str()));
+                    assert!(node_set.contains(e.to_name.as_str()));
+                }
+            }
+            other => panic!("expected accepted truncated report, got {other:?}"),
+        }
+
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn dv_r05_same_name_distinct_environments_remain_distinguishable() {
+        let dir = std::env::temp_dir().join(format!(
+            "aleph_ir_dv_r05_{}",
+            std::process::id()
+        ));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+        let db_path = dir.join("multi_env.sqlite");
+        let corpus_a = concat!(
+            r#"{"module":"Shared","name":"Shared.thm","kind":"theorem","type_tree":["c",[null,"Nat"],[]],"body_tree":null,"deps_type":["Dep.A"],"deps_body":[]}"#,
+            "\n"
+        );
+        let corpus_b = concat!(
+            r#"{"module":"Shared","name":"Shared.thm","kind":"theorem","type_tree":["c",[null,"Nat"],[]],"body_tree":null,"deps_type":["Dep.B"],"deps_body":[]}"#,
+            "\n"
+        );
+        let _ = ingest_jsonl(
+            Cursor::new(corpus_a),
+            &IngestConfig {
+                db_path: db_path.clone(),
+                compiler_identity: "4.33.0".to_owned(),
+                exporter_identity: "ExportIR".to_owned(),
+                proof_body_policy: "omitted".to_owned(),
+                package: "pkg_a".to_owned(),
+                source_sha256: "sa".to_owned(),
+                owner: String::new(),
+                batch_size: 10,
+                resume: true,
+                budget: Budget::unbounded(),
+            },
+        )
+        .expect("ingest a");
+        let _ = ingest_jsonl(
+            Cursor::new(corpus_b),
+            &IngestConfig {
+                db_path: db_path.clone(),
+                compiler_identity: "4.36.0".to_owned(),
+                exporter_identity: "ExportIR".to_owned(),
+                proof_body_policy: "omitted".to_owned(),
+                package: "pkg_b".to_owned(),
+                source_sha256: "sb".to_owned(),
+                owner: String::new(),
+                batch_size: 10,
+                resume: true,
+                budget: Budget::unbounded(),
+            },
+        )
+        .expect("ingest b");
+
+        // Unscoped query keeps both environments distinct with non-mixed edges.
+        let both = query_deps(&db_path, "Shared.thm", "forward", 1, 20).expect("both ok");
+        match both {
+            MathematicalOutcome::Accepted(d) => {
+                let roots: Vec<&DepNodeInfo> = d
+                    .node_details
+                    .iter()
+                    .filter(|n| n.name == "Shared.thm")
+                    .collect();
+                assert_eq!(roots.len(), 2);
+                assert_ne!(roots[0].node_id, roots[1].node_id);
+                let root_a = roots
+                    .iter()
+                    .find(|n| n.package.as_deref() == Some("pkg_a"))
+                    .unwrap();
+                let root_b = roots
+                    .iter()
+                    .find(|n| n.package.as_deref() == Some("pkg_b"))
+                    .unwrap();
+                let targets_a: Vec<&str> = d
+                    .edges
+                    .iter()
+                    .filter(|e| e.from_name == root_a.node_id)
+                    .map(|e| e.to_name.as_str())
+                    .collect();
+                let targets_b: Vec<&str> = d
+                    .edges
+                    .iter()
+                    .filter(|e| e.from_name == root_b.node_id)
+                    .map(|e| e.to_name.as_str())
+                    .collect();
+                assert_eq!(targets_a, vec!["external:Dep.A"]);
+                assert_eq!(targets_b, vec!["external:Dep.B"]);
+            }
+            other => panic!("expected accepted multi-env report, got {other:?}"),
+        }
+
+        // Scoped query isolates pkg_a@4.33.0.
+        let scoped_a = query_deps_scoped(
+            &db_path,
+            "Shared.thm",
+            "forward",
+            1,
+            20,
+            Some("pkg_a"),
+            Some("4.33.0"),
+            None,
+        )
+        .expect("scoped ok");
+        match scoped_a {
+            MathematicalOutcome::Accepted(d) => {
+                assert!(d.node_details.iter().any(|n| n.name == "Dep.A"));
+                assert!(!d.node_details.iter().any(|n| n.name == "Dep.B"));
+                assert_eq!(d.edges.len(), 1);
+            }
+            other => panic!("expected accepted scoped report, got {other:?}"),
+        }
+
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn dv_r09_existing_sig_missing_deps_refuses() {
+        let dir = std::env::temp_dir().join(format!(
+            "aleph_ir_dv_r09_{}",
+            std::process::id()
+        ));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+        let db_path = dir.join("sig_no_deps.sqlite");
+        let corpus = concat!(
+            r#"{"module":"M","name":"M.thm","kind":"theorem","type_tree":["c",[null,"Nat"],[]],"body_tree":null,"deps_type":["Dep.A","Dep.B"],"deps_body":[]}"#,
+            "\n"
+        );
+        let _ = ingest_jsonl(
+            Cursor::new(corpus),
+            &IngestConfig {
+                db_path: db_path.clone(),
+                compiler_identity: "4.33.0".to_owned(),
+                exporter_identity: "ExportIR".to_owned(),
+                proof_body_policy: "omitted".to_owned(),
+                package: "pkg".to_owned(),
+                source_sha256: "s1".to_owned(),
+                owner: String::new(),
+                batch_size: 10,
+                resume: true,
+                budget: Budget::unbounded(),
+            },
+        )
+        .expect("ingest ok");
+        // Drop only decl_dep rows while preserving decl_structural_sig.
+        {
+            let db = SqliteDb::open(&db_path).unwrap();
+            db.exec("DELETE FROM decl_dep;").unwrap();
+        }
+        assert!(matches!(
+            analyze_families(&db_path, 2, 10).expect("refusal not error"),
+            MathematicalOutcome::Refused(r) if r.code == "incomplete-index-coverage"
+        ));
+        assert!(matches!(
+            query_deps(&db_path, "M.thm", "forward", 1, 10).expect("refusal not error"),
+            MathematicalOutcome::Refused(r) if r.code == "incomplete-index-coverage"
+        ));
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn dv_r10_backfill_repairs_missing_deps_despite_existing_sig() {
+        let dir = std::env::temp_dir().join(format!(
+            "aleph_ir_dv_r10_{}",
+            std::process::id()
+        ));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+        let db_path = dir.join("repair_deps.sqlite");
+        let corpus = concat!(
+            r#"{"module":"M","name":"M.thm","kind":"theorem","type_tree":["c",[null,"Nat"],[]],"body_tree":null,"deps_type":["Dep.A","Dep.B"],"deps_body":[]}"#,
+            "\n"
+        );
+        let _ = ingest_jsonl(
+            Cursor::new(corpus),
+            &IngestConfig {
+                db_path: db_path.clone(),
+                compiler_identity: "4.33.0".to_owned(),
+                exporter_identity: "ExportIR".to_owned(),
+                proof_body_policy: "omitted".to_owned(),
+                package: "pkg".to_owned(),
+                source_sha256: "s1".to_owned(),
+                owner: String::new(),
+                batch_size: 10,
+                resume: true,
+                budget: Budget::unbounded(),
+            },
+        )
+        .expect("ingest ok");
+        {
+            let db = SqliteDb::open(&db_path).unwrap();
+            db.exec("DELETE FROM decl_dep;").unwrap();
+        }
+        let b1 = backfill_deps_and_sigs(&db_path).expect("backfill ok");
+        assert!(matches!(
+            b1,
+            MathematicalOutcome::Accepted(r)
+                if r.declarations_scanned == 1
+                    && r.sigs_inserted == 0
+                    && r.deps_inserted == 2
+                    && r.index_coverage_complete
+        ));
+        assert!(matches!(
+            analyze_families(&db_path, 2, 10).expect("analysis ok"),
+            MathematicalOutcome::Accepted(f) if f.index_coverage_complete && f.total_dep_edges == 2
+        ));
+        assert!(matches!(
+            query_deps(&db_path, "M.thm", "forward", 1, 10).expect("deps ok"),
+            MathematicalOutcome::Accepted(d) if d.index_coverage_complete && d.edges.len() == 2
+        ));
+        let b2 = backfill_deps_and_sigs(&db_path).expect("second backfill ok");
+        assert!(matches!(
+            b2,
+            MathematicalOutcome::Accepted(r)
+                if r.declarations_scanned == 0
+                    && r.sigs_inserted == 0
+                    && r.deps_inserted == 0
+                    && r.index_coverage_complete
+        ));
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn dv_r11_dependency_free_decl_passes_coverage() {
+        let dir = std::env::temp_dir().join(format!(
+            "aleph_ir_dv_r11_{}",
+            std::process::id()
+        ));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+        let db_path = dir.join("zero_deps.sqlite");
+        let corpus = concat!(
+            r#"{"module":"M","name":"M.leaf","kind":"axiom","type_tree":["sort",["0"]],"body_tree":null,"deps_type":[],"deps_body":[]}"#,
+            "\n"
+        );
+        let _ = ingest_jsonl(
+            Cursor::new(corpus),
+            &IngestConfig {
+                db_path: db_path.clone(),
+                compiler_identity: "4.33.0".to_owned(),
+                exporter_identity: "ExportIR".to_owned(),
+                proof_body_policy: "omitted".to_owned(),
+                package: "pkg".to_owned(),
+                source_sha256: "s1".to_owned(),
+                owner: String::new(),
+                batch_size: 10,
+                resume: true,
+                budget: Budget::unbounded(),
+            },
+        )
+        .expect("ingest ok");
+        assert!(matches!(
+            analyze_families(&db_path, 2, 10).expect("analysis ok"),
+            MathematicalOutcome::Accepted(f) if f.index_coverage_complete && f.total_dep_edges == 0
+        ));
+        assert!(matches!(
+            query_deps(&db_path, "M.leaf", "forward", 1, 10).expect("deps ok"),
+            MathematicalOutcome::Accepted(d) if d.index_coverage_complete && d.edges.is_empty()
+        ));
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn dv_r12_equal_dep_count_different_set_refuses_and_backfill_repairs() {
+        let dir = std::env::temp_dir().join(format!(
+            "aleph_ir_dv_r12_{}",
+            std::process::id()
+        ));
+        let _ = std::fs::remove_dir_all(&dir);
+        std::fs::create_dir_all(&dir).unwrap();
+        let db_path = dir.join("dep_set_mismatch.sqlite");
+        let corpus = concat!(
+            r#"{"module":"M","name":"M.thm","kind":"theorem","type_tree":["c",[null,"Nat"],[]],"body_tree":null,"deps_type":["Dep.A","Dep.B"],"deps_body":[]}"#,
+            "\n"
+        );
+        let _ = ingest_jsonl(
+            Cursor::new(corpus),
+            &IngestConfig {
+                db_path: db_path.clone(),
+                compiler_identity: "4.33.0".to_owned(),
+                exporter_identity: "ExportIR".to_owned(),
+                proof_body_policy: "omitted".to_owned(),
+                package: "pkg".to_owned(),
+                source_sha256: "s1".to_owned(),
+                owner: String::new(),
+                batch_size: 10,
+                resume: true,
+                budget: Budget::unbounded(),
+            },
+        )
+        .expect("ingest ok");
+        // Keep cardinality equal (2 == 2), but replace Dep.B with Dep.C.
+        {
+            let db = SqliteDb::open(&db_path).unwrap();
+            db.exec("UPDATE decl_dep SET target_name='Dep.C' WHERE target_name='Dep.B';")
+                .unwrap();
+        }
+        assert!(matches!(
+            analyze_families(&db_path, 2, 10).expect("refusal not error"),
+            MathematicalOutcome::Refused(r) if r.code == "incomplete-index-coverage"
+        ));
+        assert!(matches!(
+            query_deps(&db_path, "M.thm", "forward", 1, 10).expect("refusal not error"),
+            MathematicalOutcome::Refused(r) if r.code == "incomplete-index-coverage"
+        ));
+        let bf = backfill_deps_and_sigs(&db_path).expect("backfill ok");
+        assert!(matches!(
+            bf,
+            MathematicalOutcome::Accepted(r)
+                if r.declarations_scanned == 1 && r.index_coverage_complete
+        ));
+        let d = query_deps(&db_path, "M.thm", "forward", 1, 10).expect("deps ok");
+        match d {
+            MathematicalOutcome::Accepted(rep) => {
+                let names: std::collections::BTreeSet<&str> =
+                    rep.node_details.iter().map(|n| n.name.as_str()).collect();
+                assert!(names.contains("Dep.A"));
+                assert!(names.contains("Dep.B"));
+                assert!(!names.contains("Dep.C"));
+            }
+            other => panic!("expected accepted deps report, got {other:?}"),
+        }
         let _ = std::fs::remove_dir_all(&dir);
     }
 }

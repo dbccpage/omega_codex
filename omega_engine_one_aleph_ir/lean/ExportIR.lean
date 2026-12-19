@@ -92,9 +92,32 @@ structure Opts where
   includeProofs : Bool := false
   includeInternal : Bool := false
   maxDecls : Nat := 100000
+  maxBodyNodes : Nat := 0
   moduleOverride : Option String := none
   envQuery : Bool := false
   decls : List String := []
+
+/-- Count expression AST nodes up to `limit + 1` (short-circuiting once limit is exceeded). -/
+partial def exprNodeCountBounded (e : Expr) (limit : Nat) : Nat :=
+  let rec go (fuel : Nat) (cur : Expr) (acc : Nat) : Nat :=
+    if acc > limit || fuel == 0 then acc
+    else
+      let f := fuel - 1
+      match cur with
+      | .app fn arg => go f arg (go f fn (acc + 1))
+      | .lam _ d b _ => go f b (go f d (acc + 1))
+      | .forallE _ d b _ => go f b (go f d (acc + 1))
+      | .letE _ d v b _ => go f b (go f v (go f d (acc + 1)))
+      | .proj _ _ v => go f v (acc + 1)
+      | .mdata _ inner => go f inner acc
+      | _ => acc + 1
+  go (limit * 4 + 64) e 0
+
+/-- Merge a key-value pair into a JSON object. -/
+def jsonObjMerge (base : Json) (k : String) (v : Json) : Json :=
+  match base with
+  | .obj kv => .obj (kv.insert k v)
+  | other => other
 
 def moduleOf (file : String) (o : Opts) : String :=
   match o.moduleOverride with
@@ -103,9 +126,9 @@ def moduleOf (file : String) (o : Opts) : String :=
     let base := (file.splitOn "/").getLast?.getD file
     if base.endsWith ".olean" then String.ofList (base.toList.take (base.length - 6)) else base
 
-def record (o : Opts) (file : String) (ci : ConstantInfo) : Option Json := do
+def record (o : Opts) (file : String) (ci : ConstantInfo) (modulePrivateChecked : Bool := false) : Option Json := do
   let us := ci.levelParams
-  let (kind, body, extra) : String × Option Expr × Json ← match ci with
+  let (kind, body, mutExtra) : String × Option Expr × Json ← match ci with
     | .defnInfo d => pure ("def", some d.value, Json.mkObj [
         ("safety", toJson (match d.safety with | .safe => "safe" | .unsafe => "unsafe" | .partial => "partial")), ("all", .arr (d.all.map fun n => toJson n.toString).toArray)])
     | .thmInfo d => pure ("theorem", if o.includeProofs then some d.value else none, Json.mkObj [])
@@ -128,6 +151,17 @@ def record (o : Opts) (file : String) (ci : ConstantInfo) : Option Json := do
           ("ctor", toJson r.ctor.toString), ("nfields", toJson r.nfields),
           ("rhs", tree us r.rhs)]).toArray)])
     | .quotInfo d => pure ("quot", none, Json.mkObj [("quot_kind", toJson (quotKind d.kind))])
+  let (body, extra) :=
+    if o.maxBodyNodes > 0 then
+      match body with
+      | some b =>
+        if exprNodeCountBounded b o.maxBodyNodes > o.maxBodyNodes then
+          (none, jsonObjMerge mutExtra "body_omitted_reason" (toJson "body-node-budget"))
+        else
+          (some b, mutExtra)
+      | none => (none, mutExtra)
+    else (body, mutExtra)
+  let extra := jsonObjMerge extra "module_private_checked" (toJson modulePrivateChecked)
   pure <| Json.mkObj [
     ("schema_version", toJson 1),
     ("module", toJson (moduleOf file o)),
@@ -202,7 +236,32 @@ def emitReceipt (o : Opts) (requested : String) (emitted filtered : Nat)
   IO.eprintln receipt.compress
 
 def scan (o : Opts) (file : String) : IO (Nat × Nat × Bool) := do
-  let (md, _) ← readModuleData file
+  let basePath := System.FilePath.mk file
+  let serverPath := System.FilePath.mk (file ++ ".server")
+  let privPath := System.FilePath.mk (file ++ ".private")
+  let hasServer ← serverPath.pathExists
+  let hasPriv ← privPath.pathExists
+  let mut privMap : Std.HashMap Name ConstantInfo := {}
+  let mut modulePrivateChecked : Bool := false
+  let md ←
+    if hasPriv then
+      let parts :=
+        if hasServer then #[basePath, serverPath, privPath]
+        else #[basePath, privPath]
+      let loaded ← readModuleDataParts parts
+      if h0 : 0 < loaded.size then
+        let (baseMd, _) := loaded[0]
+        if hLast : loaded.size - 1 < loaded.size then
+          let (privMd, _) := loaded[loaded.size - 1]
+          for pci in privMd.constants do
+            privMap := privMap.insert pci.name pci
+          modulePrivateChecked := true
+        pure baseMd
+      else
+        throw <| IO.userError s!"readModuleDataParts returned empty array for {file}"
+    else
+      let (baseMd, _) ← readModuleData file
+      pure baseMd
   let mut emitted : Nat := 0
   let mut filtered : Nat := 0
   let mut truncated : Bool := false
@@ -213,7 +272,17 @@ def scan (o : Opts) (file : String) : IO (Nat × Nat × Bool) := do
     if !o.includeInternal && (ci.name.isInternal || isPrivateName ci.name) then
       filtered := filtered + 1
       continue
-    if let some row := record o file ci then
+    let effectiveCi : ConstantInfo :=
+      if modulePrivateChecked then
+        match ci with
+        | .axiomInfo _ =>
+          match privMap[ci.name]? with
+          | some (.thmInfo d) => .thmInfo d
+          | some (.defnInfo d) => .defnInfo d
+          | _ => ci
+        | _ => ci
+      else ci
+    if let some row := record o file effectiveCi modulePrivateChecked then
       IO.println row.compress
       emitted := emitted + 1
     else
@@ -225,6 +294,7 @@ partial def parse : List String → Opts → List String → IO (Opts × List St
   | "--include-proofs" :: rest, o, files => parse rest { o with includeProofs := true } files
   | "--include-internal" :: rest, o, files => parse rest { o with includeInternal := true } files
   | "--max" :: n :: rest, o, files => parse rest { o with maxDecls := n.toNat! } files
+  | "--max-body-nodes" :: n :: rest, o, files => parse rest { o with maxBodyNodes := n.toNat! } files
   | "--module" :: m :: rest, o, files => parse rest { o with moduleOverride := some m } files
   | "--env-query" :: rest, o, files => parse rest { o with envQuery := true } files
   | "--decl" :: d :: rest, o, files => parse rest { o with decls := o.decls ++ [d] } files

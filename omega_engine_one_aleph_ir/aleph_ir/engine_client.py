@@ -273,6 +273,55 @@ def inspect_declaration(db_path: Path | str, *,
     return _invoke(args, binary=binary, timeout_s=timeout_s)
 
 
+def analyze_families(db_path: Path | str, *,
+                     min_cluster: int = 2,
+                     limit: int = 50,
+                     binary: Path | str | None = None,
+                     timeout_s: float = 60.0) -> EngineResponse:
+    """Analyze structural clusters, conclusion-head coverage, coercion depth, and dep hubs."""
+    args = [
+        "analyze-families",
+        "--db", str(db_path),
+        "--min-cluster", str(min_cluster),
+        "--limit", str(limit),
+    ]
+    return _invoke(args, binary=binary, timeout_s=timeout_s)
+
+
+def backfill(db_path: Path | str, *,
+             binary: Path | str | None = None,
+             timeout_s: float = 120.0) -> EngineResponse:
+    """Idempotently ensure and backfill `decl_dep` and `decl_structural_sig` tables."""
+    return _invoke(["backfill", "--db", str(db_path)], binary=binary, timeout_s=timeout_s)
+
+
+def query_deps(db_path: Path | str, name: str, *,
+               direction: str = "forward",
+               depth: int = 2,
+               max_nodes: int = 500,
+               package: str | None = None,
+               toolchain: str | None = None,
+               decl_id: int | None = None,
+               binary: Path | str | None = None,
+               timeout_s: float = 30.0) -> EngineResponse:
+    """Bounded environment-qualified forward or reverse dependency traversal over `decl_dep`."""
+    args = [
+        "deps",
+        "--db", str(db_path),
+        "--name", name,
+        "--direction", direction,
+        "--depth", str(depth),
+        "--max-nodes", str(max_nodes),
+    ]
+    if package is not None:
+        args.extend(["--package", package])
+    if toolchain is not None:
+        args.extend(["--toolchain", toolchain])
+    if decl_id is not None:
+        args.extend(["--decl-id", str(decl_id)])
+    return _invoke(args, binary=binary, timeout_s=timeout_s)
+
+
 def component_witness(*, binary: Path | str | None = None,
                       timeout_s: float = 30.0) -> EngineResponse:
     """Run Rust `aleph-ir component-witness`."""
