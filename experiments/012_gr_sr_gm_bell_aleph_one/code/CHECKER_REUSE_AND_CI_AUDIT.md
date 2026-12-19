@@ -1,9 +1,8 @@
-# Track D checker — reuse and CI audit (PR #1530 repair, staging only)
+# Track D checker — reuse and CI audit (PR #1530 repair)
 
-AuthorityEffect: None. Nothing pushed. This audit touches only
-`check_track_d_exact.py` (additions below) and this report. The staged
-tree is the 3-file PR #1530 set (`paper.md`, this checker, and
-`fm/lean/Aleph/0.2.3.1.3.FiberDescent.lean`); no workflow file is in it.
+AuthorityEffect: None. The PR #1530 set is 5 files (`paper.md`, this checker, this audit,
+`fm/lean/Aleph/0.2.3.1.3.FiberDescent.lean`, and
+`fm/lean/Aleph/Discovery/ProjectionObstruction/TRACK_D_AXIOM_AUDIT.txt`); no workflow file is in it.
 
 ## 1. Checker receipts
 
@@ -113,12 +112,13 @@ Structural blockers, independent of semantics:
   that keeps most of the validation it was meant to delete, while
   coupling Track D to GR090's module. Net saving ≈ 0 lines, real
   coupling cost.
-- **Verdict:** there is no importable canonical shared exact-arithmetic
-  module in the fetched/staged tree. The duplication is real but
+- **Verdict:** no importable canonical shared exact-arithmetic
+  module was found in the fetched/staged local trees searched;
+  absence from the full repository at head is not established. The duplication is real but
   shallow (each paper's checker re-implements ~100 lines of validated
   `Fraction` matrix helpers); consolidating it is a repo-level change
   (create one owner, rewire all importers, delete the copies), not
-  something PR #1530's 3 files can or should do. No new library was
+  something PR #1530's 5 files can or should do. No new library was
   built here.
 
 ### Within-file shrink assessment
@@ -191,10 +191,8 @@ re-fetched here, per instructions to avoid GitHub fetch/429 risk):
   census/evidence/provider path constants) vs the actual
   `src/omega_engine/…` layout.
 
-Why PR #1530 cannot be the cause: its staged set is exactly 3 files
-(`experiments/012_gr_sr_gm_bell_aleph_one/paper.md`,
-`experiments/012_gr_sr_gm_bell_aleph_one/code/check_track_d_exact.py`,
-`fm/lean/Aleph/0.2.3.1.3.FiberDescent.lean`) — no workflow, gate, or
+Why PR #1530 cannot be the cause: its set is exactly 5 files (`paper.md`, checker, this audit,
+`FiberDescent.lean`, `TRACK_D_AXIOM_AUDIT.txt`) — no workflow, gate, or
 `omega_engine*` path — and the route job fails before PR code runs.
 The checker itself passes locally in both modes (receipts above);
 that is a local result, not a CI result.

@@ -682,34 +682,19 @@ theorem psd_zero_diag_forces_zero_cross {a c r : Int}
 
 /-- PSD companion, right diagonal (symmetric form): nonnegativity on
 all integer pairs with the right diagonal entry `c = 0` likewise
-forces the cross-entry `r = 0`, evaluating at `(1, ±(a.natAbs + 1))`. -/
+forces the cross-entry `r = 0`; proved by symmetry from the left-diagonal theorem (exchange `x ↔ y`, `a ↔ c`). -/
 theorem psd_zero_diag_right_forces_zero_cross {a c r : Int}
     (hpsd : ∀ x y : Int, 0 ≤ a * x * x + 2 * r * x * y + c * y * y)
     (hc : c = 0) : r = 0 := by
-  by_cases hr : r = 0
-  · exact hr
-  · exfalso
-    have ha : a ≤ (a.natAbs : Int) := Int.le_natAbs
-    have hK : (0 : Int) ≤ (a.natAbs : Int) + 1 := by omega
-    rcases Int.lt_or_gt_of_ne hr with hneg | hpos
-    · -- `r ≤ -1`: evaluate at `(1, a.natAbs + 1)`.
-      have h := hpsd 1 ((a.natAbs : Int) + 1)
-      simp [hc] at h
-      have hmul : r * ((a.natAbs : Int) + 1) ≤ -((a.natAbs : Int) + 1) := by
-        have hle := Int.mul_le_mul_of_nonneg_right (a := r) (b := -1)
-          (c := (a.natAbs : Int) + 1) (by omega) hK
-        simpa using hle
-      rw [Int.mul_assoc] at h
-      omega
-    · -- `r ≥ 1`: evaluate at `(1, -(a.natAbs + 1))`.
-      have h := hpsd 1 (-((a.natAbs : Int) + 1))
-      simp [hc] at h
-      have hmul : (a.natAbs : Int) + 1 ≤ r * ((a.natAbs : Int) + 1) := by
-        have hle := Int.mul_le_mul_of_nonneg_right (a := 1) (b := r)
-          (c := (a.natAbs : Int) + 1) (by omega) hK
-        simpa using hle
-      rw [Int.mul_neg, Int.mul_assoc] at h
-      omega
+  -- Symmetry: exchange `x ↔ y` and `a ↔ c`, reducing to the left
+  -- diagonal theorem `psd_zero_diag_forces_zero_cross`.
+  refine psd_zero_diag_forces_zero_cross (a := c) (c := a) ?_ hc
+  intro x y
+  have h := hpsd y x
+  have hcross : 2 * r * x * y = 2 * r * y * x := by
+    rw [Int.mul_assoc (2 * r) x y, Int.mul_comm x y, ← Int.mul_assoc]
+  rw [hcross]
+  omega
 
 /-- Joint residual block, PSD direction: if the zero-diagonal
 residual form `2 * r * x * y` (scalar entries `0, r, r, 0`) is

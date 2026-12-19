@@ -1,5 +1,5 @@
 Track D (PR #1530) axiom audit -- FiberDescent PSD companion
-AuthorityEffect: None. Staging only; nothing pushed.
+AuthorityEffect: None.
 
 Module: fm/lean/Aleph/0.2.3.1.3.FiberDescent.lean
   (namespace Aleph.Discovery.FiberDescent)

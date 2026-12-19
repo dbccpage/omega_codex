@@ -4259,14 +4259,26 @@ The coefficient $\delta$ is not representation-independent until the units and o
 - **Smallest general counterexample when only no-signaling is demanded:** the PR table, which is compatible with $\mathcal J_{\rm NS}$ but not $\mathcal J_Q$.
 - **Tidal-label residuals:** can obstruct $\mathcal J_0$ or a specified $\mathcal J_\delta$, but do not by themselves establish backreaction or quantized geometry.
 
-## OP-06 — Restore and close the original stationary $(R,S,W)$ problem [OPEN]
+**Status & Integration (2026-12-18):** **CLOSED ON BOUNDED / FINITE MODELS; GENERAL JOINT OBSTRUCTION NOT DERIVED.**
+- Audited findings integrated from `docs/nemotron_ultra_op35_op10_receipt.md` (response `chatcmpl-dc6c9312-bd0c-4f1c-ba09-62044b574a87`).
+- Rust checks (`code/tests/paper_claims.rs`): `op35_pr_box_no_signaling_and_signed_weights`, `op35_and_op09_tidal_phase_j0_and_j_delta_obstructions`.
+- Lean checks (`lean/Paper012Claims.lean`): `prBox_norm`, `prBox_no_signaling_alice`, `prBox_no_signaling_bob`, `prSignedWeight16_values`, `prSignedWeight16_sum_and_neg_mass`, `op35_j0_witness_nonzero`, `op35_j_delta_k2_contradiction`.
+- Open: general dynamical joint gravitational–quantum obstruction (`A-30`).
 
-- **Status:** OPEN. OP-01 (affine-tube, $(\alpha_v,\beta_v,\omega_e)$) does not close this problem.
+## OP-06 — Restore and close the original stationary $(R,S,W)$ problem [OPEN — finite witnesses checked; general realization open]
+
+- **Status:** OPEN in general. OP-01 (affine-tube, $(\alpha_v,\beta_v,\omega_e)$) does not close this problem. The 2026-12-18 integration block below closes only the listed finite witnesses; it does not supply the general graph-realization algorithm or Farkas certificate required by the acceptance criterion.
 
 - **Exact question:** For finite directed graphs of maps $F_{ij}(x)=R_{ij}x+b_{ij}$ with $R_{ij}=a_j/a_i$, what are necessary and sufficient conditions for an original $(R,S,W)$ realization, including origin gauge, slope holonomy, relay order, and quadratic-signature demands?
 - **Existing prerequisites:** Core Part I; the affine-cycle algorithm from OP-01, used only as an algorithmic analogy — its widths $\omega_e$ are not the offsets $W_{ij}$.
 - **Desired theorem or counterexample:** A finite realization algorithm returning $(a_i,S_{ij},W_{ij})$, the complete gauge group, quadratic signature, or a minimal failure certificate.
 - **Acceptance criterion:** Exact examples covering a complete graph, an incomplete four-cycle, $R_{ij}R_{jk}R_{ki}\ne1$, a hidden-null quadratic obstruction, and a relay-order violation. The width-based substitution (using $\omega_e$ in place of $W_{ij}$) is not accepted.
+
+**Status & Integration (2026-12-18):** **FINITE WITNESSES CHECKED; GENERAL GRAPH REALIZATION ALGORITHM NOT YET IMPLEMENTED IN CODE — OP-06 REMAINS OPEN IN GENERAL.**
+- **Audit correction (`S6-04`):** The raw Nemotron output wrote the origin-gauge shift as $b_{ij}\mapsto b_{ij}+a_j h_j-a_i h_i$, which breaks invariance of $S_{ij}$ when $a_i\ne a_j$. Under normalized shifts $u_i=h_i/a_i$, the gauge action is $b_{ij}'=b_{ij}+a_j(u_j-u_i)$ and $b_{ji}'=b_{ji}+a_i(u_i-u_j)$, leaving $R_{ij}$, $S_{ij}$, and cycle sums $\Omega(\gamma)$ invariant.
+- Rust checks (`code/tests/paper_claims.rs`): `op06_origin_gauge_preserves_r_s_and_cycle_holonomy`, `op06_incomplete_four_cycle_gauge_invariance`, `op06_slope_holonomy_and_relay_dominance_obstructions`, `op06_exp04_relay_bound_and_cm_p03_full_derivation`, `op06_hidden_null_residual_block_determinant`.
+- Lean checks (`lean/Paper012Claims.lean`): `cycleSum3_gauge_invariant`, `cycleSum4_gauge_invariant`, `exp04_relay_bound_witness`, `op06_relay_dominance_gap`, `cm_p03_five_ship_prediction`, `cm_p03_cross_residual_det_neg_one`.
+- Open: general automated graph-realization solver returning a full Farkas certificate for arbitrary graphs.
 
 ## OP-07 — Minimal directional record separating inertial and twirled trajectories
 
@@ -4275,12 +4287,26 @@ The coefficient $\delta$ is not representation-independent until the units and o
 - **Desired theorem or counterexample:** A finite directional certificate or a proof that only a particular class of continuous bearing data suffices.
 - **Acceptance criterion:** An explicit bearing sequence $\widehat{\mathbf n}_\theta(s(t))$ contrasted with the inertial bearing, including the exact sampling points and a proof that all four scalar channels remain unchanged. Any acceleration computation must use the corrected formula.
 
+**Status & Integration (2026-12-18):** **CLOSED ON FINITE CLOSEST-APPROACH WITNESS (SINGLE BEARING SEPARATION).**
+- At $t=t_*$ ($s=0$), the inertial bearing $(0,1,0)$ and twirled bearing $(\sin\theta,0,\cos\theta)$ share unit norm and identical scalar range $r=b$, while differing in elevation ($\cos\theta\ne 0$ for $\theta\ne\pi/2$). The corrected acceleration formula gives $|\ddot{\mathbf x}_{\rm tw}(t_*)|^2=\frac{v^4}{b^2}(\cos^2\theta+\sin^{-2}\theta)>0$ (evaluated on rational triple $\sin\theta=3/5,\cos\theta=4/5$ giving $769/15625$).
+- **Audit correction (`S6-02`):** Stage 6 Countermodel #4 wrote round-trip delay $L(s)=\frac98 s+\frac{15}8\sqrt{s^2+16}$, which is asymmetric and conflates directed $F(e)$ with the symmetric centered round-trip delay $L(m)=2\sqrt{v^2m^2+b^2}$.
+- Rust checks (`code/tests/paper_claims.rs`): `op07_twirled_acceleration_nonzero_at_closest_approach`, `op07_bearing_separation_and_stage6_cm4_symmetry_check`.
+- Lean checks (`lean/Paper012Claims.lean`): `op07_bearing_distinction_scaled`, `stage6_cm4_asymmetry_witness`.
+- Open: continuous-time/noisy-camera finite-resolution tolerance bounds.
+
 ## OP-08 — Minimum-cardinality real/complex/GPT discrimination experiment
 
 - **Exact question:** What is the smallest total number of preparation, measurement, and composition procedures needed to distinguish rebit, complex-qubit, and general no-signaling realizations?
 - **Existing prerequisites:** OP-04, the three-MUB table, and the states $\rho_0,\rho_1$ witnessing failure of real-quantum local tomography.
 - **Desired theorem or counterexample:** Minimum procedure counts for each separation, with explicit finite tables and realizations or impossibility proofs.
 - **Acceptance criterion:** Separate certificates for local two-level geometry and for composition. The solution must state explicitly that local tomography alone does not force complex quantum mechanics.
+
+**Status & Integration (2026-12-18):** **PARTIALLY CLOSED (SEPARATION CERTIFICATES CHECKED; MINIMALITY LOWER BOUNDS OPEN).**
+- Local two-level geometry (3-MUB table) and bipartite composition ($\rho_0=I/4$, $\rho_1=(I+Y\otimes Y)/4$ indistinguishable on all $9$ real product Pauli observables $\{I,X,Z\}^{\otimes 2}$ but separated by $Y\otimes Y$) are explicitly separated. Local tomography alone does not force complex quantum mechanics because no-signaling GPTs also satisfy product-statistic reconstruction.
+- **Audit caveat:** Procedure counts cited by Nemotron (`6` local, `11` bipartite) are protocol upper bounds from the displayed constructions, not proved lower bounds over arbitrary POVMs/preparations.
+- Rust checks (`code/tests/paper_claims.rs`): `op08_chsh_deterministic_bound_and_isotropic_signed_mass`, `op08_real_local_tomography_failure_witness`.
+- Lean checks (`lean/Paper012Claims.lean`): `chsh_det_bound`, `op08_real_local_tomography_indistinguishable`, `op08_nonlocal_yy_distinguishes`.
+- Open: lower-bound proof over arbitrary smaller preparation/POVM families.
 
 ## OP-09 — Calibration-invariant residual for tidal-tagged coherent trials
 
@@ -4289,11 +4315,52 @@ The coefficient $\delta$ is not representation-independent until the units and o
 - **Desired theorem or counterexample:** A gauge-invariant residual with an identifiability theorem, or a proof that no such residual exists without further calibration.
 - **Acceptance criterion:** An explicit formula, its transformation law, and exact models showing when drift can and cannot be excluded. Unbounded drift must remain a countermodel to mechanism identification.
 
+**Status & Integration (2026-12-18):** **PARTIALLY CLOSED (ALGEBRAIC `J_0`/`J_delta` & LINEAR-PHASE SECOND DIFFERENCE CHECKED; `arccos` BRANCH CAVEAT).**
+- The algebraic residual $\Delta_{\kappa\kappa'}=(2P_+(\kappa)-1)^2-(2P_+(\kappa')-1)^2$ avoids branch ambiguity for $\mathcal J_0$. For equally spaced linear-phase trials, the three-point second difference $p_1+p_3-2p_2$ is shift-invariant and vanishes on $p_0+\delta k$; bounded drift with step bound $\varepsilon$ is rejected when $|R|>2\varepsilon$, while unrestricted drift reproduces any observation from any baseline.
+- **Audit caveat:** Nemotron's $\arccos$ three-point difference formula is only phase-shift invariant on the principal branch $[0,\pi]$ with visibility $V=1$ (no wrapping).
+- Rust checks (`code/tests/paper_claims.rs`): `op35_and_op09_tidal_phase_j0_and_j_delta_obstructions`, `op09_shift_invariance_and_drift_bounds`.
+- Lean checks (`lean/Paper012Claims.lean`): `op35_j0_witness_nonzero`, `op35_j_delta_k2_contradiction`, `phaseSecondDiff_shift_invariant`, `phaseSecondDiff_linear_zero`, `op09_unbounded_drift_reproduces`.
+- Open: general wrapped-phase and visibility-$V<1$ dimensionless identifiability theorem under arbitrary monotonic $\kappa$ reparametrization.
+
 ## OP-10 — One-loop transport/phase joint discriminator
 
 - **Exact question:** On one closed two-path loop, what is the smallest joint record consisting of a transported-direction mismatch and a coherent-phase table that distinguishes metric transport from fixed flat transport and from arbitrary channel drift?
 - **Existing prerequisites:** OP-03’s holonomy criterion and OP-05’s calibrated phase records.
 - **Desired theorem or counterexample:** A joint prediction linking the transport commutator to a phase residual, or a record-equivalence model reproducing both records with a flat background and adjustable transport/channel laws.
 - **Acceptance criterion:** One explicit loop with $K_{\alpha\beta}\ne I$, fixed quantum channel, and exact phase predictions, together with the flat fixed-transport and adjustable-transport alternatives. The result must state whether anything beyond kinematic compatibility—and in particular backreaction—has actually been identified.
+
+**Status & Integration (2026-12-18):** **CLOSED ON DISCRETE KINEMATIC RECORD MODEL; NO BACKREACTION IDENTIFIED.**
+- On the discrete joint record $(K_{\alpha\beta},\Delta\phi)$, the metric model $(\mathrm{Rot}_{90},\pi/4)$ is distinct from fixed flat transport $(I,0)$ and from fixed flat transport plus arbitrary channel drift $(I,\pi/4)$, because phase drift does not alter $K_{\alpha\beta}$. It is record-equivalent to adjustable flat transport choosing $Q=\nabla^g-\nabla^\eta$. Nothing beyond kinematic compatibility (and in particular no backreaction or quantized geometry) is identified.
+- Rust checks (`code/tests/paper_claims.rs`): `op10_one_loop_joint_discriminator`.
+- Lean checks (`lean/Paper012Claims.lean`): `op10_metric_ne_fixed_flat`, `op10_metric_ne_flat_drift`, `op10_metric_eq_adjustable_flat`.
+- Open: differential-geometric mechanization of the spherical-triangle $\Delta\phi=\pi/4$ geometric phase integral.
+
+---
+
+# 5. Cross-Document Reconciliation, Audit Corrections, and Machine-Check Index (2026-12-18)
+
+**AuthorityEffect:** None.
+
+## 5.1 Integration Provenance
+
+- `docs/nemotron_ultra_op35_op10_receipt.md` — audited NVIDIA Integrate run (`nvidia/nemotron-3-ultra-550b-a55b`, response `chatcmpl-dc6c9312-bd0c-4f1c-ba09-62044b574a87`, `Finish reason: stop`, `179.1s`).
+- `docs/stage6_audit_20261218.md` — audited OpenRouter Stage 6 cross-document reconciliation (`OR-NEMOTRON-ULTRA`, response `gen-1797645086-PQKJB9EDCRyLuGLrghjn`, `Finish reason: stop`, `336.4s`, `64,009` in / `15,068` out, `cost: 0`).
+- Full free Stages `1–6` transcript archived in `experiments/nvidia/toe_stages_1_6_live.md` (all `6/6` stages `Finish reason: stop`, `cost: 0`). Historical source documents were moved to `docs/historical_archive_KEEP/`.
+
+## 5.2 Stage 6 Audit Dispositions (`S6-01`–`S6-05`)
+
+| ID | Disposition | Summary | Machine Check |
+|---|---|---|---|
+| `S6-01` | **CONFIRMED** | Agreement across `A-20`/`A-21`/`CM-P-03`/`A-28`–`A-30`, including exact PR-box signed weights $3/16$ ($8\times$) and $-1/16$ ($8\times$), sum $1$, $N^*=1/2$, and exact correlators $(1,1,1,-1)$. | Rust `op35_pr_box_no_signaling_and_signed_weights`; Lean `prSignedWeight16_values`, `prSignedWeight16_sum_and_neg_mass` |
+| `S6-02` | **REJECTED (formula)** | Stage 6 Countermodel #4 wrote round-trip delay $L(s)=\frac98 s+\frac{15}8\sqrt{s^2+16}$, which gives $102/8\ne 48/8$ at $s=\pm 3$ and conflates asymmetric directed $F(e)$ with the symmetric centered round-trip delay $L(m)=2\sqrt{v^2m^2+b^2}$. The qualitative projection-obstruction point ($\Delta^2\|\mathbf d\|\ne\|\Delta^2\mathbf d\|$) is retained. | Rust `op07_bearing_separation_and_stage6_cm4_symmetry_check`; Lean `stage6_cm4_asymmetry_witness` |
+| `S6-03` | **HELD (unverified extension)** | Stage 6 assertions that Rindler $S_{ij}$ equals hyperbolic distance in $\mathbb H^2$ with signature $(2,1)$ and that Schwarzschild spatial slices give $B^{(1)}$ signature $(2,1)$ locally go beyond `paper.md` `EXP-06`/`A-15` (1D optical-delay expansion only). | — (prose hold) |
+| `S6-04` | **CORRECTED** | Origin-gauge shift on stationary $(R,S,W)$ graphs uses normalized shifts $u_i=h_i/a_i$: $b_{ij}'=b_{ij}+a_j(u_j-u_i)$, $b_{ji}'=b_{ji}+a_i(u_i-u_j)$, preserving $R_{ij}$, $S_{ij}$, and cycle sums of $W_{ij}$. | Rust `op06_origin_gauge_preserves_r_s_and_cycle_holonomy`, `op06_incomplete_four_cycle_gauge_invariance`; Lean `cycleSum3_gauge_invariant`, `cycleSum4_gauge_invariant` |
+| `S6-05` | **DOWNGRADED** | Stage 6 grouped obstructions into $\{O_1\text{ (cycle/holonomy)}, O_2\text{ (cone/positivity)}, O_3\text{ (gauge/forget)}\}$ and labeled them "smallest" and "independent" without proof; retained as an organizing taxonomy, not a minimality theorem. | — (prose downgrade) |
+
+## 5.3 Machine-Check Scope Boundary
+
+- **Rust crate (`code/`):** `std` only, offline (`cargo test --offline`: `14` passed, `0` failed).
+- **Lean 4 module (`lean/Paper012Claims.lean`):** `import Init` only, Lean `4.33.0`, `26` theorems, exit `0`, zero `sorry`/`admit`/custom axioms.
+- These checks cover finite rational/integer witnesses and discrete algebraic models only. They do not verify continuum differential geometry, empirical physical laws, quantum-gravity backreaction, or Stage 6/7 prose outside the explicitly mapped ledger items in `paper_claim_ledger.md`.
 
 ---
