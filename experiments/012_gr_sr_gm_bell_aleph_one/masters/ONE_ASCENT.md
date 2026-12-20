@@ -19,3 +19,5 @@ GR: local transport is not metric soldering; Einstein dynamics OPEN.
 Dynamics: quadratic cost is admitted, not selected by endpoint obstruction.
 
 Remaining One implementations are staging, not certified shims. Existing reverse source registration OneIrLedgerSources in fm/lean/lakefile.toml needs separate migration. Lean build and axiom audit UNEXECUTED.
+
+Phase 0: `9.0.PhysicsAscent.lean` contains no local proofs; repository-wide `|ImplementationOwners(t)| = 1` remains OPEN pending Phase 1 (`One` shims) and `VirtualWork.lean` vs `HamiltonJacobi.lean` reconciliation.
