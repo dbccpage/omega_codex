@@ -1,0 +1,37 @@
+import CliffordReconstruction
+import PauliCliffordEquivalence
+import PauliModuleClassification
+import GaussianRationalMixer
+import BellSumOfSquares
+import LorentzCartanReconstruction
+
+/-! Axiom replay for the conditional reconstruction. -/
+
+#print axioms TFQM.CliffordReconstruction.volume_relations
+#print axioms TFQM.PauliCliffordEquivalence.pauliEquivalence
+#print axioms TFQM.PauliCliffordEquivalence.representation
+#print axioms TFQM.PauliCliffordEquivalence.pauliHom_volume
+#print axioms TFQM.PauliModuleClassification.split_action
+#print axioms TFQM.PauliModuleClassification.commuting_action_in_coordinates
+#print axioms TFQM.PauliModuleClassification.multiplicity_pos
+#print axioms TFQM.PauliModuleClassification.blockCoordinates
+#print axioms TFQM.GaussianRationalMixer.mixer_identities
+#print axioms TFQM.GaussianRationalMixer.mixer_cycle
+#print axioms TFQM.GaussianRationalMixer.rotate_equator
+#print axioms TFQM.GaussianRationalMixer.orbit_volume_ne_zero
+#print axioms TFQM.GaussianRationalMixer.reconstructed_involutions
+#print axioms TFQM.BellSumOfSquares.chsh_sos
+#print axioms TFQM.LorentzCartanReconstruction.hermitian_determinant
+#print axioms TFQM.LorentzCartanReconstruction.determinant_preserved_iff
+#print axioms TFQM.LorentzCartanReconstruction.positive_scalar_square_iff
+#print axioms TFQM.LorentzCartanReconstruction.rescale_spin_matrix
+#print axioms TFQM.LorentzCartanReconstruction.middle_degree_iff
+#print axioms TFQM.LorentzCartanReconstruction.hodge_defining_identity
+#print axioms TFQM.LorentzCartanReconstruction.hodge_square
+#print axioms TFQM.LorentzCartanReconstruction.spinBivector_hodge
+#print axioms TFQM.LorentzCartanReconstruction.bivectorCoordinates_spinBivector
+#print axioms TFQM.LorentzCartanReconstruction.spinBivector_bivectorCoordinates
+#print axioms TFQM.LorentzCartanReconstruction.spinAlternating_hermitian
+#print axioms TFQM.LorentzCartanReconstruction.spinAlternating_equivariant
+#print axioms TFQM.LorentzCartanReconstruction.compatible_comp
+#print axioms TFQM.LorentzCartanReconstruction.central_sign_forgotten

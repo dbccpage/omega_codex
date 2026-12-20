@@ -4,6 +4,33 @@
 
 ---
 
+## Conditional Clifford–Cartan reconstruction — 2026-12-20
+
+Added TFQM-81–86 within the existing chapter numbering. Reviewed the uploaded investigation against baseline `f3a7105a67b378b121fae497447e809b94d9e280`, especially its equal-weight mixer, CHSH sum of squares and qubit adjoint pairing. The new slice uses the existing Gaussian-rational, Cayley and Pauli carriers. The signed/tensor completion and observer/Hermitian pairing remain upstream terms, and the existing Born effect-valuation and classical Bell joint-extension results carry their stated assumptions.
+
+- Sections 2.5–2.6 add the ternary Clifford algebra equivalence, a universal action on supplied triples, the two matrix-unit blocks of a finite scalar-field module, and the oriented Bloch orbit. The commutant restriction and finite multiplicity are checked in Lean. The order-six mixer, the distinct order-24 group after adjoining the quaternion subgroup, and the generic failure of raw three-way anticommutation are scoped separately.
+- Section 5.2.2 adds the rational, coefficient-cleared CHSH certificate. The investigation's commutator difference is correct. The sign-reversed variant fails on a two-qubit Pauli control. The PR witness separates signed no-signalling gluing from the nonnegative and quantum-positive extensions.
+- Sections 6.3–6.5 add determinant congruence and scalar rescaling, rational square/norm image restrictions, the positive Cartan pairing argument, the oriented spin–Hodge map, and finite pairing transport. Lean checks the determinant, scalar criteria, metric Hodge, both Pauli-coordinate inverses, spin equivariance for determinant-one lifts, and transport composition. The global rational Lorentz image, positive Cartan pairing, full commutant identification, and gravitational interface are argued in the manuscript.
+- [GR source assessment](docs/clifford_cartan_gr_assessment.md) records the six dispositions and the Lean 4.33.0 to 4.35.0 boundary. The manuscript distinguishes a metric hinge return from additive or arbitrary comparison holonomy. The entrance demand selecting the positive mixer and the passage to a glued gravitational connection remain open.
+- The equation registry was resynchronized with Pandoc 3.1.11.1. The baseline registry already had a formula-occurrence mismatch. All 866 existing equation IDs were preserved, and appended entries through E1034 register previously unbound and new manuscript expressions. Historical deposit hashes remain historical.
+
+### Verification for this slice
+
+| Command | Observed result |
+| --- | --- |
+| `lean --version` | Lean 4.35.0, commit `eb6cafb7290e8bd5f2937522d8d804f58f02bafc`. |
+| `lake build CliffordCartanReconstruction` from `lean4` | Passed. 2,157 jobs in the scoped target with pinned Mathlib. |
+| `lake env lean CliffordCartanAxioms.lean` from `lean4` | Passed for 28 declarations. `hodge_square` is axiom-free. `volume_relations`, `middle_degree_iff` and `hodge_defining_identity` use `propext`. The other declarations use `propext`, `Classical.choice` and `Quot.sound`. |
+| `python3 code/python/clifford_cartan_control.py` | Passed. Exact arithmetic for 81 pairs of equal-weight mixers, both groups, the CHSH sign, all PR pair marginals, the oriented spin–Hodge basis, rational congruence fixtures, a Cartan Gram matrix and a central return. |
+| `PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python3 -m pytest code/tests/test_everett_double_slit_wdp.py -o addopts= -q` | 13 passed using pytest installed in the task environment. |
+| `PYTEST_DISABLE_PLUGIN_AUTOLOAD=1 python3 -m pytest code/tests -q` | Baseline collection fails. `test_finite_qm_package.py` requires `apps/codex_papers` in its repository-root sentinel, which the baseline Git tree does not contain. |
+| `python3 scripts/paper_spine.py sync` and `python3 scripts/paper_spine.py check` | Both passed. |
+| `git diff --check` | Passed. |
+
+Rust replay was not executed. This checkout did not provide a Rust toolchain, and the new independent finite controls use the package's stdlib Python carrier.
+
+---
+
 ## Version 1.2.0 — 2026-12-09
 
 Package-local witnesses for field classification, slit complementarity, the eraser, and the generator crosswalk. Claims [TFQM-68] through [TFQM-80] are added. [TFQM-01] through [TFQM-67] are unchanged.
