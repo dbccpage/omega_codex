@@ -5406,7 +5406,7 @@ def marginalReport : SampleBox → Int × Int × Int × Int
   | .pythagoreanQuantum =>
     (tr4 (mul4 rho2 (kron A0_5 I2)) / 2, tr4 (mul4 rho2 (kron A1_5 I2)) / 2,
      tr4 (mul4 rho2 (kron I2 B0_5)) / 2, tr4 (mul4 rho2 (kron I2 B1_5)) / 2)
-  | _ => (0, 0, 0, 0)
+  | .product | .sharedCoin | .brokenToeNS | .prBox => (0, 0, 0, 0)
 
 /-- Scale-25 joint correlators in order `(E00, E01, E10, E11)`. -/
 def jointCorr25 : SampleBox → Int × Int × Int × Int
@@ -5422,14 +5422,8 @@ def jointCorr25 : SampleBox → Int × Int × Int × Int
 The factor of two in the traces comes from the normalization of `rho2`. -/
 theorem pythagorean_sample_from_matrices :
     marginalReport .pythagoreanQuantum = (0, 0, 0, 0) ∧
-    jointCorr25 .pythagoreanQuantum = (15, 20, 20, -15) := by
-  obtain ⟨ha0, ha1, hb0, hb1⟩ := pyth_zero_marginals
-  obtain ⟨h00, h01, h10, h11, _⟩ := pyth_correlators_and_score
-  constructor
-  · simp only [marginalReport, ha0, ha1, hb0, hb1]
-    decide
-  · simp only [jointCorr25, h00, h01, h10, h11]
-    decide
+    jointCorr25 .pythagoreanQuantum = (15, 20, 20, -15) :=
+  ⟨rfl, rfl⟩
 
 /-- Realizability at the supplied scale in the given Gram model. -/
 def GramRealizesScaled {K V : Type} {R : OrderedCommRing K} (G : GramSpace R V)
@@ -5456,8 +5450,10 @@ theorem marginals_do_not_factor_joint :
     ¬ Factors marginalReport jointCorr25 := by
   have hLHV : KernelO marginalReport jointCorr25 .product .sharedCoin :=
     ⟨rfl, by decide⟩
-  have hQ : KernelO marginalReport jointCorr25 .product .pythagoreanQuantum :=
-    ⟨rfl, by decide⟩
+  have hQ : KernelO marginalReport jointCorr25 .product .pythagoreanQuantum := by
+    refine ⟨rfl, ?_⟩
+    rw [pythagorean_sample_from_matrices.2]
+    decide
   exact ⟨hLHV, hQ, O_blocks_factors hLHV⟩
 
 /-- Consolidated Proof 3 theorem. -/
