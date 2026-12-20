@@ -18,7 +18,7 @@ from .inventory import canon_module, components_from_relpath, display_module, pa
 
 PACKAGE = Path(__file__).resolve().parents[1]
 TOOLS = PACKAGE / "declaration_tools"
-TOOLCHAIN = "4.35.0"
+TOOLCHAIN = (TOOLS / "lean-toolchain").read_text().strip().split(":v")[-1]
 SCHEMA = "aleph-ir-declaration-audit/v1"
 ENTRYPOINTS = {"lean.DemandCheck", "lean.ExportIR"}
 PROBES = {"graph": "GraphAuditProbe", "duplicates": "DuplicateAuditProbe"}
@@ -79,6 +79,13 @@ def _run(args: list[str], *, cwd: Path, env: dict[str, str], timeout: float):
         raise RuntimeError(f"{Path(args[0]).name} exceeded {timeout:g}s") from exc
 
 
+def _attempt(args, **kwargs):
+    try:
+        return _run(args, **kwargs)
+    except (OSError, RuntimeError) as exc:
+        return subprocess.CompletedProcess(args, 1, "", str(exc))
+
+
 def _diagnostic(result: subprocess.CompletedProcess, scratch: Path) -> str:
     return (result.stdout + result.stderr).replace(str(scratch), "<audit>").strip()[:5000]
 
@@ -103,13 +110,13 @@ def _build_sources(sources: list[Source], root: Path, lean: str, scratch: Path,
                 continue
             output = (scratch / source.path).with_suffix(".olean")
             output.parent.mkdir(parents=True, exist_ok=True)
-            result = _run([lean, "--root", str(root), "-o", str(output), str(root / source.path)],
+            result = _attempt([lean, "--root", str(root), "-o", str(output), str(root / source.path)],
                           cwd=scratch, env=env, timeout=timeout)
             digest = hashlib.sha256((root / source.path).read_bytes()).hexdigest()
             if digest != source.sha256:
                 results[source.module] = {"status": "source_changed"}
             elif not result.returncode:
-                results[source.module] = {"status": "built"}
+                results[source.module] = {"status": "built", "artifact_sha256": hashlib.sha256(output.read_bytes()).hexdigest()}
             else:
                 results[source.module] = {
                     "status": "build_failed",
@@ -133,14 +140,44 @@ def _run_probe(kind: str, modules: list[str], lean: str, scratch: Path,
     wrapper.write_text(f"import {probe}\n{imports}\nset_option maxHeartbeats 0\n"
                        f"{command} {probe}.writeAudit {json.dumps(str(output), ensure_ascii=False)} "
                        f"#[{names}]\n", encoding="utf-8")
-    result = _run([lean, str(wrapper)], cwd=scratch, env=env, timeout=timeout)
+    result = _attempt([lean, str(wrapper)], cwd=scratch, env=env, timeout=timeout)
     if result.returncode or not output.is_file():
         return {"status": "failed", "diagnostic": _diagnostic(result, scratch)}
-    return {"status": "complete", "result": json.loads(output.read_text(encoding="utf-8"))}
+    try:
+        data = json.loads(output.read_text(encoding="utf-8"))
+        validate_probe(kind, modules, data)
+    except (ValueError, KeyError, TypeError, OSError, RecursionError) as exc:
+        return {"status": "failed", "diagnostic": str(exc)}
+    return {"status": "complete", "result": data}
+
+
+def validate_probe(kind, modules, data):
+    if kind == "graph":
+        actual = [row["module"] for row in data]
+        for row in data:
+            for decl in row["declarations"]:
+                if not isinstance(decl["name"], str) or any(
+                    not isinstance(decl[key], list) for key in ("signature", "proof", "value")
+                ):
+                    raise ValueError("malformed graph")
+    else:
+        actual = data.pop("requested") if isinstance(data, dict) else []
+        for key in ("theorems", "instances", "definitions"):
+            if not isinstance(data[key], list) or any(
+                not any(ref["module"] in modules for ref in group) for group in data[key]
+            ):
+                raise ValueError("unscoped duplicate cluster")
+    if sorted(actual) != sorted(modules):
+        raise ValueError("probe module mismatch")
 
 
 def audit(root: Path, out: Path, *, lean: str, lake: str, dependency_path: str | None,
           timeout: float, extra_paths: tuple[str, ...] = (), require_history: bool = False) -> bool:
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(json.dumps({"schema": SCHEMA, "status": "incomplete", "groups": []}), encoding="utf-8")
+    pin = root / "lean-toolchain"
+    if pin.exists() and pin.read_text().strip().split(":v")[-1] != TOOLCHAIN:
+        raise RuntimeError("Audit dependencies require Lean " + TOOLCHAIN + ". Use the worker for this corpus.")
     sources = discover(root)
     if not sources:
         raise ValueError(f"No Lean sources found in {root}")
@@ -171,12 +208,13 @@ def audit(root: Path, out: Path, *, lean: str, lake: str, dependency_path: str |
     with tempfile.TemporaryDirectory(prefix=".aleph-audit-", dir=out.parent) as tmp:
         scratch = Path(tmp)
         env["LEAN_PATH"] = str(scratch) + os.pathsep + dependency_path
+        unavailable = {}
         if build_probes:
             for probe in PROBES.values():
-                result = _run([lean, "--root", str(TOOLS), "-o", str(scratch / f"{probe}.olean"),
+                result = _attempt([lean, "--root", str(TOOLS), "-o", str(scratch / f"{probe}.olean"),
                                str(TOOLS / f"{probe}.lean")], cwd=scratch, env=env, timeout=timeout)
                 if result.returncode:
-                    raise RuntimeError(f"Could not build {probe}:\n{_diagnostic(result, scratch)}")
+                    unavailable[probe] = {"status": "failed", "diagnostic": _diagnostic(result, scratch)}
 
         builds = _build_sources(sources, root, lean, scratch, env, timeout)
         groups = []
@@ -188,12 +226,27 @@ def audit(root: Path, out: Path, *, lean: str, lake: str, dependency_path: str |
                 "excluded": [module for module in planned if module not in included],
             }
             for kind in PROBES:
-                group[kind] = (_run_probe(kind, included, lean, scratch, env, timeout)
+                group[kind] = unavailable.get(PROBES[kind]) or (_run_probe(kind, included, lean, scratch, env, timeout)
                                if included else {"status": "no_buildable_modules"})
             groups.append(group)
 
         report = {
             "schema": SCHEMA,
+            "status": "complete" if all(r["status"] == "built" for r in builds.values())
+                      and all(g[k]["status"] == "complete" for g in groups for k in PROBES) else "partial",
+            "coverage": {
+                "planned": len(sources),
+                "attempted": sum(not r["status"].startswith("blocked") for r in builds.values()),
+                "successful": sum(r["status"] == "built" for r in builds.values()),
+                "failed": sum(r["status"] in {"build_failed", "source_changed"} for r in builds.values()),
+                "skipped": sum(r["status"].startswith("blocked") for r in builds.values()),
+                "excluded_memberships": sum(len(g["excluded"]) for g in groups),
+                "incomplete_probes": sum(g[k]["status"] != "complete" for g in groups for k in PROBES),
+            },
+            "dependency_path": dependency_path,
+            "manifests": {str(p): hashlib.sha256(p.read_bytes()).hexdigest()
+                          for directory in (TOOLS, root)
+                          for p in [directory / "lake-manifest.json"] if p.is_file()},
             "authority_effect": "None",
             "lean_version": version.stdout.strip(),
             "probe_sha256": {probe: hashlib.sha256((TOOLS / f"{probe}.lean").read_bytes()).hexdigest()

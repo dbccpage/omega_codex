@@ -4,7 +4,7 @@ fixedToolchain = true
 
 [[require]]
 name = "leanGraph"
-git = "https://github.com/aurasoph/lean-graph.git"
+git = "https://github.com/uw-math-ai/lean-graph.git"
 rev = "829218d7c43156eb583185e2b6476c781787fa90"
 
 [[require]]

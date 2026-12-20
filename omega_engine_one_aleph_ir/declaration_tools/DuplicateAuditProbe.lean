@@ -36,6 +36,6 @@ public meta def writeAudit (path : System.FilePath) (modules : Array Name) : Cor
       cluster.any fun decl => (env.getModuleFor? decl).any modules.contains
     let ordered := (selected.map (·.qsort Name.lt)).qsort fun a b => Name.lt a[0]! b[0]!
     groups := groups.push (label, toJson (ordered.map (references env)))
-  IO.FS.writeFile path ((Json.mkObj groups.toList).compress ++ "\n")
+  IO.FS.writeFile path ((Json.mkObj (("requested", toJson (modules.map Name.toString)) :: groups.toList)).compress ++ "\n")
 
 end DuplicateAuditProbe
