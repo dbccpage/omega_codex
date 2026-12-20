@@ -4,14 +4,14 @@
   Zero Mathlib, zero `sorry`, zero `admit`, zero custom axioms.
 -/
 
-import Aleph.Foundation.PortGluing
-import Aleph.Foundation.Contraction
-import Aleph.Exhaustion.Spectrum
-import Aleph.Exhaustion.ExtremalQuotient
-import Aleph.Comparison.WitnessRelation
-import Aleph.Comparison.Transport
-import Aleph.IR.ContextualCongruence
-import Aleph.IR.SemanticQuotient
-import Aleph.IR.NormalForm
-import Aleph.IR.LiftReceipt
+import Aleph.PortGluing
+import Aleph.Contraction
+import Aleph.Spectrum
+import Aleph.ExtremalQuotient
+import Aleph.WitnessRelation
+import Aleph.Transport
+import Aleph.ContextualCongruence
+import Aleph.SemanticQuotient
+import Aleph.NormalForm
+import Aleph.LiftReceipt
 import Aleph.Counterexamples
