@@ -36,12 +36,12 @@ CONSTRUCTIONS = {
     "exchange-left": Construction(
         "op a (op b c) = op b (op a c)",
         ("one homogeneous binary operation", "associativity of op", "commutativity of op"),
-        "apply AlephIR.Reconstruct.exchangeLeft\n  · first {assoc}\n  · first {comm}",
+        "apply AlephIR.Reconstruct.exchangeLeft\n  · {assoc}\n  · {comm}",
     ),
     "exchange-right": Construction(
         "op (op a b) c = op (op a c) b",
         ("one homogeneous binary operation", "associativity of op", "commutativity of op"),
-        "apply AlephIR.Reconstruct.exchangeRight\n  · first {assoc}\n  · first {comm}",
+        "apply AlephIR.Reconstruct.exchangeRight\n  · {assoc}\n  · {comm}",
     ),
     "composition": Construction(
         "equality by reduction of composed functions at the given arguments",
@@ -50,12 +50,12 @@ CONSTRUCTIONS = {
     "symmetry": Construction(
         "reverse an equality or equivalence supplied as a local witness",
         ("a witness for the reversed relation",),
-        "first | exact Eq.symm (by assumption) | exact Iff.symm (by assumption)",
+        "exact {relation}.symm (by assumption)",
     ),
     "transitivity": Construction(
         "compose two local equality or equivalence witnesses with a common middle term",
         ("two composable witnesses",),
-        "first | apply Eq.trans <;> assumption | apply Iff.trans <;> assumption",
+        "apply {relation}.trans <;> assumption",
     ),
     "quotient-soundness": Construction(
         "related representatives have equal quotient images",
@@ -226,20 +226,28 @@ def _replay(spec, pair, jobs, out):
     env["LEAN_PATH"] = os.pathsep.join(str(Path(p).resolve()) for p in spec.get("lean_path", []))
     base = f"import {pair.module}\n" + CHECKER_SOURCE + "\nset_option maxHeartbeats 100000\n"
     artifact = json.dumps(str(pair.olean_path.resolve()), ensure_ascii=False)
-    source = {}
-    for job in jobs:
+    def render(theorem, job, used=None):
         name = job["original"]["name"]
-        rule = CONSTRUCTIONS[job["construction"]]
-        theorem = f"alephReconstructed_{job['original']['id']}"
-        tactic = rule.lowering.format(**{
-            role: " ".join(f"| exact _root_.{option['name']}" for option in options)
-            for role, options in job["parameters"].items()
-        })
-        source[theorem] = (
+        term = {}
+        if job["construction"] in {"symmetry", "transitivity"}:
+            term["relation"] = job["relation"]
+        for role, options in job["parameters"].items():
+            names = [option["name"] for option in options]
+            if used is not None:
+                names = [name for name in names if name in used]
+                if len(names) != 1:
+                    return None
+            exact = [f"exact _root_.{item}" for item in names]
+            term[role] = exact[0] if len(exact) == 1 else "first | " + " | ".join(exact)
+        tactic = CONSTRUCTIONS[job["construction"]].lowering.format(**term)
+        return (
             f"\ntheorem {theorem} : type_of% @_root_.{name} := by\n"
             f"  intros\n  {tactic}\n"
             f"run_cmd AlephIR.Reconstruct.audit `{theorem} `{name} `{pair.module} {artifact}\n"
         )
+
+    planned = {f"alephReconstructed_{job['original']['id']}": job for job in jobs}
+    source = {name: render(name, job) for name, job in planned.items()}
 
     def check(entries, filename):
         path = out / filename
@@ -261,7 +269,13 @@ def _replay(spec, pair, jobs, out):
         _, trial, _ = check(source, "Trial.lean")
         if not trial:
             return {}, "search_failure"
-        clean = {name: code for name, code in source.items() if name in trial}
+        clean = {}
+        for name, evidence in trial.items():
+            code = render(name, planned[name], set(evidence["proof_terms"]))
+            if code is not None:
+                clean[name] = code
+        if not clean:
+            return {}, "representation_failure"
         rc, replay, source_sha = check(clean, "Checked.lean")
     except (OSError, subprocess.TimeoutExpired):
         return {}, "verification_environment_failure"
@@ -394,6 +408,7 @@ def reconstruct_shard(db_path, spec, build, work_dir, *, limit_per_construction=
                     "package": spec["package"], "toolchain": env_info["compiler"],
                 },
                 "construction": rule,
+                "relation": _application(goal)[0],
                 "terms": list(CONSTRUCTIONS[rule].terms),
                 "parameters": params,
                 "type_bytes_retained": len(_canonical_json(rec["type_tree"]).encode()),
