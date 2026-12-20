@@ -33,3 +33,7 @@ roots = [
   "One.«8.0.WitnessedDifference»",
   "One.«8.1.CodaPrimitiveAxiomatics»",
 ]
+
+[[require]]
+name = "Eschaton"
+path = "../../../../../fm/lean"

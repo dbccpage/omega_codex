@@ -1860,3 +1860,9 @@ lean_lib WdpWdpBatch9 where
 
 lean_lib WdpWdpBatch9Rep where
   roots := #[`Imported.WitnessedDifference.WitnessedDifference.WdpBatch9Rep]
+
+-- Conditional Clifford, Bell and Lorentzian reconstruction from exact carriers.
+lean_lib CliffordCartanReconstruction where
+  roots := #[`CliffordReconstruction, `PauliCliffordEquivalence, `PauliModuleClassification,
+    `GaussianRationalMixer, `BellSumOfSquares,
+    `LorentzCartanReconstruction]

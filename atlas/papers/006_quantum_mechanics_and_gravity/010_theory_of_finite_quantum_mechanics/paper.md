@@ -24,6 +24,8 @@ We consolidate the **Theory of Finite Quantum Mechanics (TFQM)** inside **Band 0
 | Where do all live Lean 4, Rust, and Python files reside on disk? | [§8](#8-connected-repository-architecture-and-reproduction-map) | Verified paths across package-local `lean4/finite_qm_core` & `code/rust/finite_qm`, `fm/lean/`, `code/rust/`, relocated `code/python/` & `code/rust/`, and exact reproduction scope. |
 | Which claims are refuted, conditional, or open? | [§9](#9-consolidated-open-problems-refuted-claims-and-boundaries) | Lists the 7 continuum boundaries, 12 refuted DAG claims, 14+ open Born/readout questions (`FQ-I3-DEBT`), 16 open dynamics/action questions, Stage 8–10 gates, the 5-pillar containerless synthesis (`[TFQM-63]`–`[TFQM-67]`), and the still-open items OWE-3885, OWE-3008, OWE-3067, OWE-3135, OWE-3513, and OWE-4851. |
 
+The conditional reconstruction follows signed comparison in §§2.5–2.6, positive Bell constraints in §5.2.2, and determinant geometry, Hodge reciprocity and transport in §§6.3–6.5.
+
 ## Mechanism inventory
 
 | Mechanism | Mathematical evidence | Executable scope |
@@ -129,6 +131,42 @@ The integrated `U0 → L1–Hilbert → WDP` reading chains ([`u0_to_l1_hilbert.
 2. **Signed mixing witness and scale boundary (`QM_122` §3.2 & §4):** On integer pairs, $r(a, b) = (a^2, b^2)$ and $M(a, b) = (a+b, a-b)$ give $r(1, 1) = r(1, -1) = (1, 1)$ while $r(M(1, 1)) = (4, 0)$ and $r(M(1, -1)) = (0, 4)$, so no function $F$ satisfies $r \circ M = F \circ r$ (equivalently, $\psi_\pm = (3, \pm 4)/5$ share squares $(9/25, 16/25)$ yet separate under $U = ((3, 4), (-4, 3))/5$ to $1$ vs. $49/625$). Because $M^\top M = 2I$, $M$ is an addition/mixing construction, not a norm-preserving evolution unless $1/\sqrt{2}$ is supplied, and the square report $r$ is declared rather than derived as unique Born probability.
 3. **Discrete balance vs. Noether's theorem (`WDP §5.12`):** The vertex update $z_{k+1} = z_k + d_0^* j_k$ preserves $\sum_v z_k(v)$ because internal edges contribute opposite signs, and closed cycles $\gamma$ ($\partial\gamma=0$) obey $\langle A + d_0 \lambda, \gamma\rangle = \langle A, \gamma\rangle$; these are static balance and repair-invariance identities, strictly distinct from Noether's symmetry/action theorem (and open boundary edges require the omitted endpoint).
 4. **Source-custody and Paper 080 boundaries (`QM_122`, `QM_035`, `QM_080`):** Two `QM_122` versions carry distinct bodies and SHA-256 digests (`v0.1.16` `f4ef85f405ba846ddf92fd6bbd8fc7aaa86d658c4678b4b841989f2cb97ee004` vs. `v0.2.0` `b9fbb3fe96d51eeffa65d4b5fb4bab27ab1a390b0b10a8e11058112f39683938`), and `QM_122` requires §3.1's orthonormal report basis (a swap fails for unequal diagonal Gram weights). `QM_035` remains an internal stub that does not supply a Hamiltonian generator derivation, while later finite-QM resolutions (`FQM §11.2–11.3`) address the two Paper 080 review issues by separating scalar-identity vertex divergence for trace-zero repairs from literal zero divergence (`TFQM-07`) and showing that all-dimensional CPTP contractivity plus homogeneity selects the trace norm up to scale (`TFQM-08`).
+### 2.5 Conditional Clifford reconstruction
+
+**Statement** [TFQM-81]. Let $V$ be a nonzero finite-dimensional rational vector space and let $a,b,c$ be involutions that anticommute in pairs. The ordered product $J=abc$ commutes with every generator and satisfies $J^2=-I$. The generated unital rational algebra is $C\ell_{3,0}(\mathbb Q)\cong M_2(\mathbb Q(i))$, and its module is $V\cong(\mathbb Q(i)^2)^{\oplus r}$ for $r\ge 1$. Its minimal nonzero representation has $r=1$.
+
+**Holds On (Terms)** Rational linearity, pairwise anticommutation, squares $+I$, and nonzero $V$. Finite dimension is used to make the multiplicity finite.
+
+**Discharges / Extends** Signed completion and additive observer pairing in §2.4 provide a setting for linear comparisons. Moving a generator through the other two proves commutation with $J$. The square has one minus sign for each of three swaps. These identities hold in any unital ring and are **PROVED** in Lean. For the algebra identification, order Clifford monomials to get a spanning set of size eight. Send the generators to the Pauli matrices $X,Y,Z$, with upper entry $-i$ in $Y$. Their ordered product is $iI$, so the images include $I,X,Y,Z$ and their $i$-multiples, a rational basis of $M_2(\mathbb Q(i))$. The resulting surjective homomorphism is bijective by the spanning bound. Lean proves the universal algebra equivalence and the existence of the representation map under the three operator relations. The target algebra is simple, so the unital action on nonzero $V$ is faithful. With its matrix units $E_{jk}$, decompose $V=E_{11}V\oplus E_{22}V$. The maps $E_{21}$ and $E_{12}$ give inverse identifications between the summands. Choosing a $K=\mathbb Q(i)$ basis of $E_{11}V$ yields the module decomposition. Lean proves the matrix-unit coordinates, their compatibility with the matrix action and positivity of the finite multiplicity for a nonzero module, using the supplied scalar-field action.
+
+An endomorphism in the commutant preserves the two summands and acts by the same $K$-linear map on each. The commutant is therefore $M_r(K)$. Its center and the center of the generated algebra act by the same field $\mathbb Q[J]$. At $r=1$ the whole commutant is this field. Reversing the order of two generators conjugates the identification of the scalar field by changing the sign of $J$. The identification of the full commutant is **Derived [prose]** from the matrix-unit classification. In Lean, `cornerEnd` constructs the restriction to the corner and `commuting_action_in_coordinates` proves that the same restriction acts in both blocks.
+
+**Counterexample / excluded scope.** The permutation swaps $(12),(23)$ act as noncommuting involutions on $\mathbb Q^3$. Their products are distinct permutation matrices, so neither can be the negative of the other. This obstructs deriving anticommutation from noncommutation. A comparison demand selecting the three involutions and a positive pairing from primitive difference remains **OPEN**.
+
+**Lean / replay pointers.** [Volume identities](lean4/CliffordReconstruction.lean) · [Universal Pauli algebra equivalence and representation](lean4/PauliCliffordEquivalence.lean) · [Matrix action and multiplicity](lean4/PauliModuleClassification.lean) · [Existing Hermitianization](lean4/FiniteHermitianization.lean).
+
+### 2.6 Equal-weight mixing as a finite comparison
+
+**Statement** [TFQM-82]. Let $K=\mathbb Q(i)$ and supply $U=\begin{pmatrix}a&-\bar b\\ b&\bar a\end{pmatrix}$ with $N(a)=N(b)=1/2$. Write $Z_j=U^j Z(U^\dagger)^j$ with Bloch vector $n_j$ in the order $(X,Y,Z)$, and write $a=r+is$. Then $n_0=(0,0,1)$, the upper entry of $Z_1$ is $2a\bar b$, and
+$$
+n_2=(1-4r^2)n_0-4rs(n_0\times n_1),\qquad
+\det(n_0,n_1,n_2)=-4rs\ne0 .
+$$
+In particular the consecutive pairs anticommute and the pair $Z_0,Z_2$ anticommutes exactly when $4r^2=1$. The orientation-corrected involution is
+$$
+Z_\perp=\frac{(1-4r^2)Z_0-Z_2}{4rs}=-i Z_0Z_1,\qquad Z_0Z_1Z_\perp=iI.
+$$
+
+**Holds On (Terms)** Standard Pauli orientation, the standard positive pairing, and an equal-weight determinant-one unitary over $K$. The special-unitary form used here follows by taking the orthogonal unit complement to the first column with determinant one.
+
+**Discharges / Extends** The two norm equations give unit determinant and unitarity. The identity $U^2=2rU-I$ gives the diagonal entry $1-4r^2$ and upper entry $4irs(2a\bar b)$ for $Z_2$. Multiplying an upper entry by $i$ rotates its equatorial Bloch coordinates by a negative quarter-turn. The vector $n_1$ has unit length, and rationality forces $r,s\ne0$ since $1/2$ has no rational square root. Hence the orbit spans the traceless Hermitian space. The Pauli product formula gives the involution and anticommutation identities for $Z_\perp$.
+
+For $a=b=(1+i)/2$, the exact identities are $U^\dagger U=I$, $\det U=1$, $U^2-U+I=0$, $U^3=-I$ and $U^6=I$. The action cycles $Z,X,-Y$. Consequently the spinor subgroup is $C_6$ and its action on these axes is $C_3$. Adjoin $Q_8=\{\pm I,\pm iX,\pm iY,\pm iZ\}$. Conjugation by $U$ normalizes $Q_8$ and cyclically permutes its three noncentral pairs. Since $U^3=-I$, the distinct cosets $Q_8,Q_8U,Q_8U^2$ form a group of order 24. Their image modulo $\{\pm I\}$ is $V_4\rtimes C_3$, the rotational tetrahedral group. The spinor group is its binary tetrahedral lift.
+
+**Counterexample / excluded scope.** With $a=(7+i)/10,\ b=(1+7i)/10$, the $Z$-coefficient of $Z_2$ is $-24/25$. The raw orbit spans, with a nonzero anticommutator in the pair $Z_0,Z_2$. The equal-weight comparison demand remains supplied. Born readout still needs the effect-valuation terms in §4.
+
+**Lean / replay pointers.** [Special-unitary and Bloch identities](lean4/GaussianRationalMixer.lean) · [Existing Cayley and Pauli carrier](lean4/U1QuadraticTowerAndCayleyStone.lean) · [81 exact mixer pairs and group closure](code/python/clifford_cartan_control.py).
+
 
 ---
 
@@ -327,6 +365,22 @@ obstructs: Treating Bell/CHSH as exhausting non-classical observer obstructions,
 
 **Lean / Rust / Receipt Pointers** [`lean4/finite_qm_core/FiniteQM/ObserverQM.lean`](lean4/finite_qm_core/FiniteQM/ObserverQM.lean) (`11` theorems: `7` axiom-free, `1` `[propext]`, `3` `[propext, Quot.sound]`, replayed in [`lean4/finite_qm_core/axiom_report.txt`](lean4/finite_qm_core/axiom_report.txt)) · [`code/python/observer_qm_witness.py`](code/python/observer_qm_witness.py) (`19/19` live exact checks) · [`docs/observer_qm_l1_l2_regimes.md`](docs/observer_qm_l1_l2_regimes.md) · [`040_bell_positive_extensions_and_projection_residuals`](../../000_anomalon_cosmos/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/README.md)
 
+#### 5.2.2 A rational certificate on the quantum-positive carrier
+
+**Statement** [TFQM-83]. Let $A_x,B_y$ be self-adjoint involutions with every cross-party commutator zero. Set $C_A=[A_0,A_1]$, $D_A=\{A_0,A_1\}$ and use the corresponding Bob definitions. For the CHSH convention of §5.2,
+$$
+2(8I-\mathcal B^2)=(C_A-C_B)^\dagger(C_A-C_B)+D_A^2+D_B^2 .
+$$
+The proof uses $\mathcal B^2=4I-C_AC_B$, $C_A^\dagger=-C_A$, and $D_A^2-C_A^2=4I$, with the same two identities on Bob's side. For a normalized positive state $\varphi$, the squares give $\varphi(\mathcal B^2)\le8$. Positivity of $(\mathcal B-\varphi(\mathcal B)I)^2$ gives $\varphi(\mathcal B)^2\le\varphi(\mathcal B^2)$.
+
+**Holds On (Terms)** The cleared identity holds in a unital star ring on the stated operator relations. The expectation bound uses a normalized positive state with values in an ordered scalar field on self-adjoint inputs. The certificate and exclusion of $S=4$ use rational coefficients. Saturation in the example in §5.2 uses its stated coefficients.
+
+**Discharges / Extends** A deterministic assignment gives score $+2$ or $-2$. A nonnegative joint law averages those assignments and gives a local hidden-variable model by using each assignment as the hidden variable. Conversely a convex mixture of local response products gives a joint law by sampling all four setting responses independently given the hidden variable. A single product is a special case. A 50/50 mixture of all-plus and all-minus assignments has unbiased correlated outputs and score 2. Local models and commuting quantum measurements are no-signalling. For quantum measurements summing a party's effects gives the identity. For binary outcomes, a normalized signed joint lift of any no-signalling table is the Fourier polynomial with constant coefficient one, the four means for the single-site coefficients and the four observed correlations for the cross coefficients, divided by 16.
+
+**Counterexample / excluded scope.** The PR box has unbiased marginals and correlations $(1,1,1,-1)$. Its signed lift has weights $(1+a_0b_0+a_0b_1+a_1b_0-a_1b_1)/16$, eight of which equal $-1/16$. Its score 4 exceeds both positivity bounds. Failure of product factorization and no-signalling can therefore hold outside quantum theory. The Pauli assignment $A_0=Z\otimes I,A_1=X\otimes I,B_0=I\otimes Z,B_1=I\otimes X$ checks the sign. In entry $(00,11)$ of the half-scaled identity the displayed right side is $4$, while the plus-sign variant gives $-4$.
+
+**Lean / replay pointers.** [Cleared certificate](lean4/BellSumOfSquares.lean) · [Classical joint law](lean4/BellClassicalJointExtension.lean) · [Norm separation](lean4/CHSHNormAdmission.lean) · [Exact sign and PR controls](code/python/clifford_cartan_control.py).
+
 ### 5.3 Three Carrier Distinctions, Measurement, and Entropy Dichotomy
 
 Measurement analysis separates **record probabilities**, **conditional post-measurement states**, and **actual single-event occurrence**, leaving definite outcome selection and preferred pointer bases **Open** (`continuous` decoherence suppresses accessible coherence without selecting a single outcome) `[TFQM-25]`:
@@ -412,6 +466,60 @@ Whenever $H = 0$, $C = 0$, and $a, E, \hbar, m$ are invertible, **a classical br
   - On connected graphs (`VarietyGraph.lean`), a graph is **Leibnizian** (every pair $(i,j)$ separated by marked neighborhood radius $K_{ij}$) iff its automorphism group is trivial. No connected Leibnizian graph exists for $2 \le N \le 5$; at $N=6$, exact census yields $8$ isomorphism classes (unique maximum $V'=6$), and at $N=7$, exact arithmetic finds $725,760$ labeled ($144$ unlabeled) Leibnizian graphs among $1,866,256$ connected graphs. Choice of variety functional (`eqs. 1, 5, 6, 7`) remains **Supplied**.
   - In Smolin (2015) over $d=1,2,3$ derivations with $\rho = a^2$ (**Derived [Lean 4]** in `Tfqm/VarietyFisher.lean` for $1,3$D Euler–Lagrange identity), the Euler–Lagrange variation of the Fisher term $k(D\rho)^2/\rho$ equals $-4k \Delta a/a$, matching $Q$ at $k = \hbar^2/8m$ and cancelling the missing term in $S[\psi] = -Q\psi$ (`ClassicalActionWave.lean`). Thus classical-action waves omit $Q$ by assuming $\Delta a = 0$, while Smolin's variety generates $Q$ only after taking the large-$N$ limit.
   - Exact rational computations on $N$ points in $\mathbb{R}^1$ (`variety_fisher`, up to $N=512$) verify the zero-cutoff identity $4(N-2)/N^3 \sum_{i<j} D_{ij}^{-2}$ (or $4(N-1)/N^3$ under the other two inner-sum readings, breaking zero potential at $N=2$ for those two readings), while across all $30$ tested cutoff series up to $N=512$ on uniform and quantile densities ($\rho = 1/(2\sqrt{x})$ on $[1,4]$, Fisher integral $7/96$), the distance to the leading terms of eq. 30 grows rather than shrinks (`Witnessed`). Passing from finite variety to the Fisher integral rests on **ten unpaid terms** (§8.5 of [finite_dynamics_and_action.md](docs/finite_dynamics_and_action.md)): continuum $\mathbb{R}^d$, sum-to-integral replacement, $C^2$ density smoothness, cutoff scaling, fixed $N\to\infty$ scaled cutoff, dropped total derivatives/$O(N^{-2/d})$, four adjustable normalizations, constant calibration $\hbar^2/8m$, phase/winding branch lift away from $\rho=0$, and unproven single-copy-to-ensemble convergence.
+### 6.3 Lorentz determinant geometry of the minimal module
+
+**Statement** [TFQM-84]. On $S=K^2$ with $K=\mathbb Q(i)$, write a Hermitian matrix as $H(t,\boldsymbol{x})=tI+\boldsymbol{x}\cdot\boldsymbol{\sigma}$. Then
+$$
+q(H)=\det H=t^2-x_1^2-x_2^2-x_3^2,\qquad q(AHA^\dagger)=N(\det A)q(H).
+$$
+The unnormalized congruence preserves the determinant exactly when $N(\det A)=1$. Lean proves these determinant identities, both effects of scalar rescaling, and the reduction of a positive Gaussian square to a rational square.
+
+**Holds On (Terms)** The Hermitian matrix space over $K$, its conjugate transpose, and the positive-definite cone as the future timelike cone. The rational image argument uses Cartan–Dieudonné over $\mathbb Q$. The global rational Lorentz image classification, lift criteria and rest-ray orbit statements below are **Derived [prose]** from the Lean identities above and the stated geometric and arithmetic results.
+
+**Discharges / Extends** Every rational proper orthochronous isometry is $L_A(H)=AHA^\dagger/d$ for some $A$ with $\det A=d\in\mathbb Q_{>0}$. Reflection in a nonisotropic Hermitian $P$ has formula $H\mapsto-P\operatorname{adj}(H)P/q(P)$ by polarization. Two reflections in $P,Q$ compose to normalized congruence by $P\operatorname{adj}(Q)$ with denominator $q(P)q(Q)$. A proper orthochronous isometry uses an even number of reflections and an even number of timelike normals, so the resulting denominator is positive. Conversely normalized congruences preserve the future cone and are proper, as the real determinant of congruence is positive by connectedness of $GL_2(\mathbb C)$. Equality of two normalized congruences implies that their spin matrices are proportional. Evaluating their relative action at $I$ and then imposing commutation with all Hermitian matrices proves this assertion.
+
+An unnormalized lift of $L_A$ exists exactly when $d=N(\lambda)$ for some $\lambda\in K^\times$. A determinant-one lift exists exactly when $d$ is a rational square, because $\det(\lambda A)=1$ requires $\lambda^2d=1$ and a Gaussian rational with positive rational square is rational. The unnormalized action has norm-one scalar kernel, and the determinant-one action has kernel $\{\pm I\}$.
+
+For positive-definite Hermitian $P$, the trace form $g_P(X,Y)=\tfrac12\operatorname{tr}(P^{-1}X^\dagger PY)$ is conjugate-linear in the first slot and positive definite. Over $\mathbb C$ it is the Hilbert–Schmidt pairing after conjugating both inputs by $P^{1/2}$, proving positivity on the rational subspace as well. From $T^\dagger P_wT=P_v$, cyclicity gives $g_{P_w}(TXT^{-1},TYT^{-1})=g_{P_v}(X,Y)$. The Gram matrix on the traceless Pauli basis is $G=\operatorname{Ad}(P)$ because that basis is orthonormal for the bilinear trace form. Hence $G^\dagger=G$ and $G^TG=I$. Writing $G=A+iB$ gives $A^T=A$, $B^T=-B$, $AB=BA$ and $A^2+B^2=I$. The real pairing in the basis $(\sigma_j,i\sigma_j)$ has matrix $H_P=\begin{pmatrix}A&-B\\B&A\end{pmatrix}$. For $W=\begin{pmatrix}0&I\\I&0\end{pmatrix}$ it satisfies $H_PW^{-1}H_P=W$. Positive rational rescaling of $P$ leaves this pairing fixed.
+
+The rational proper Lorentz orbit of the rest ray $[I]$ consists of positive Hermitian rays with square determinant class. Normalize such a target to determinant one and apply Witt extension on the timelike line, adjusting orientation in its spatial complement. The same orbit is reached by $SL_2(K)$: triangular completion of the square reduces the normalized target by determinant-one congruence to $\operatorname{diag}(a,1/a)$. The rational four-square theorem gives $a=N(u)+N(v)$. The matrix with rows $(u,v)$ and $(-\bar v/a,\bar u/a)$ has determinant one and realizes that diagonal matrix as $AA^\dagger$. The full conformal $GL_2(K)$ congruence orbit of the rest ray requires a Gaussian-norm determinant. This is sufficient because triangular reduction and rescaling give $\operatorname{diag}(1,d/a^2)$, which has a diagonal Gaussian-rational factor when $d$ is a norm.
+
+**Counterexamples / excluded scope.** The normalized congruence by $\operatorname{diag}(2,1)$ has a rational unnormalized lift since $2=N(1+i)$, and lacks a rational determinant-one lift. The normalized congruence by $\operatorname{diag}(3,1)$ lacks both lifts. If $x^2+y^2=3z^2$ in coprime integers, reduction modulo 3 first forces $3\mid x,y$ and then $3\mid z$. A merely positive-semidefinite $P$ such as $\operatorname{diag}(1,0)$ can be singular, in which case the adjoint formula is undefined.
+
+**Lean / replay pointers.** [Determinant and pairing transport](lean4/LorentzCartanReconstruction.lean) · [Rational image and Cartan fixtures](code/python/clifford_cartan_control.py).
+
+### 6.4 Oriented bivectors and Hodge reciprocity
+
+**Statement** [TFQM-85]. On an oriented nondegenerate metric space, the Hodge operator takes degree $k$ to degree $n-k$. Degree preservation at degree two requires $n=4$. In signature $(+---)$ and the ordered bivector basis $(e_{01},e_{02},e_{03},e_{23},e_{31},e_{12})$, the wedge form is $W$ of §6.3 and the induced metric is $\operatorname{diag}(-I_3,I_3)$. Thus $\star(E,M)=(M,-E)$ satisfies the defining relation and $\star^2=-I$. Via metric identification this also describes the operator on two-forms.
+
+**Holds On (Terms)** The oriented degree-two exterior space, the specified metric, and the normalized volume in the stated Pauli frame.
+
+**Discharges / Extends** Define an alternating map with rational values in $\mathfrak{sl}_2(K)$ by
+$$
+\Phi(x\wedge y)=\tfrac12\big(H(y)\operatorname{adj}(H(x))-H(x)\operatorname{adj}(H(y))\big).
+$$
+The electric basis maps to $\sigma_j$ and the complementary magnetic basis to $i\sigma_j$. Those images give a rational basis. The wedge pairing becomes the imaginary part of the bilinear trace pairing, and the metric pairing becomes minus the real part. With this chirality $\Phi(\star F)=-i\Phi(F)$. Scalar multiplication of these operator values realizes the corresponding structure on bivectors. Conjugation by the scalar spin matrix $iI$ acts trivially.
+
+For $A\in SL_2(K)$ the adjugation of $AXA^\dagger$ equals $(A^\dagger)^{-1}\operatorname{adj}(X)A^{-1}$. Substitution gives $\Phi(L_Ax\wedge L_Ay)=A\Phi(x\wedge y)A^{-1}$. The same identity holds for a normalized rational congruence of §6.3, because its two denominator factors cancel the two determinant factors from adjugation. Thus the equivariant comparison exists even when a determinant-one rational lift does not.
+
+**Counterexample / excluded scope.** An unsigned complementary swap squares to $+I$. A signed operator can square to $-I$ without any specified wedge or metric. Other middle degrees can also have Hodge square $-I$, for example $k=4,n=8$ in Lorentzian signature. A Regge hinge is codimension two, and its signed return needs compatible gluing and a metric on its transverse plane. A null hinge does not supply an orthogonal transverse complement by this argument. Metric or constitutive reconstruction from primitive difference remains **OPEN**.
+
+**Lean / replay pointers.** [Hodge pairing, inverse Pauli coordinates and spin equivariance](lean4/LorentzCartanReconstruction.lean) · [Equivariance fixture](code/python/clifford_cartan_control.py) · [GR source assessment](docs/clifford_cartan_gr_assessment.md).
+
+### 6.5 Reciprocal transport and what its return measures
+
+**Statement** [TFQM-86]. Supply positive Hermitian pairings $P_v$ and invertible oriented transports with $T_{wv}=T_{vw}^{-1}$ and $T_{vw}^\dagger P_wT_{vw}=P_v$. The ordered composite preserves its endpoint pairings. A closed history based at $v$ gives $H^\dagger P_vH=P_v$. Under frame changes $T'_{vw}=G_w^{-1}T_{vw}G_v$ and $P'_v=G_v^\dagger P_vG_v$, its return transforms as $H'=G_v^{-1}HG_v$.
+
+**Holds On (Terms)** An oriented graph, specified matrix transports and pairings, and fixed multiplication order. A curvature on a face also requires the supplied cell and its boundary word.
+
+**Discharges / Extends** Insert each pairing relation in the ordered product and cancel frame changes at intermediate vertices. The adjoint action forgets central scalars. Congruence also forgets central phases of norm one, with determinant preserved around a pairing-preserving loop. Both forget the sign in determinant-one spin transport. A coherent sum with a fixed reference spinor can retain this sign through the quadratic readout. The degree-two spin–Hodge action passes through adjoint conjugation.
+
+A face return different from identity, up to conjugacy, witnesses curvature of the discrete group connection. A graph can have a nontrivial return on a noncontractible loop even when every supplied face is flat. The WDP additive residual is an oriented sum, with cancellation of internal gauge changes as its analogous mechanism. Gravitational curvature additionally requires metric-induced Lorentz transports from consistently glued nondegenerate simplex frames, a dual loop at a hinge, and identification of its signed normal return with the metric deficit. Field equations and continuum control are separate terms.
+
+**Counterexample / excluded scope.** The exact two-presentation control has return $-I$. Its spinor changes sign and both adjoint and congruence readouts are identity. The same word on a hollow loop gives no face curvature. Existing flat-hinge and zero-cochain countermodels obstruct identifying arbitrary additive residuals with metric deficits.
+
+**Lean / replay pointers.** [Pairing transport composition and central sign](lean4/LorentzCartanReconstruction.lean) · [Cochain versus Regge countermodels](lean4/CochainCurvatureReggeDeficit.lean) · [Exact loop control](code/python/clifford_cartan_control.py) · [GR source assessment](docs/clifford_cartan_gr_assessment.md).
+
 
 ---
 
