@@ -92,7 +92,7 @@ $$
 S_t + \sup_{v \in V}\bigl(\nabla_x S \cdot v - L(t, x, v)\bigr) = 0.
 $$
 
-Where the velocity selected by the smooth Legendre branch attains the supremum, that restricted Hamiltonian agrees with $H(t, x, \nabla_x S)$ from §3. This paper calculation checks the sign and local equation of the finite update.
+Where the velocity selected by the smooth Legendre branch attains the supremum, that restricted Hamiltonian agrees with $H(t, x, \nabla_x S)$ from §3. For a globally maximizing Legendre velocity, inclusion in $V$ suffices; if the global maximizer is unique and $V$ is compact, inclusion is also necessary. A local Legendre inverse alone does not guarantee a global maximum. For $L=v^2$, $p=12/5$, $V=\{0,1\}$, the restricted maximum is $7/5<36/25$. This is local consistency, not convergence.
 
 For the 1D free-particle action $S(t, x) = m(x - x_0)^2 / (2t)$ with $L(v) = \frac{1}{2} m v^2$ and step $0 < h < t$, the finite Bellman candidate excess satisfies the exact rational identity
 
@@ -215,8 +215,8 @@ With fixed endpoints, stationarity yields $\dot p = L_q$ (or $\dot p = L_q + f$ 
 - **Recorded counterexamples (`DYN-07`):**
   - $K(a, b) = (b - a)^2$ at $a = q = b = 0$ has zero first variation yet action shift $2s^2 = 2$ at $s = 1$ (stationarity is strictly weaker than nearby action equality).
   - Restricted test families $(0, v)$ leave an unconstrained component $(1, 0)$ undetected.
-  - $L_m = m v^2 / 2$ ($m > 0$) leaves mass $m$ undetermined by position comparisons and null verdicts alone; $L = 0$ collapses $p = L_v = 0$ and blocks an open Legendre branch.
-  - Explicit Euler stepping on $(q, p)$ inflates area and energy by a factor of $2$, while non-skew linear fields fail $\partial_q u + \partial_p v = 0$; anisotropic pairings $g(Jx, y) \ne -g(x, Jy)$ block the Hermitian $\mathbb{Q}(i)$ lift.
+  - $L_m = m v^2 / 2$ ($m > 0$) leaves mass $m$ undetermined by position comparisons and null verdicts alone; any affine-in-velocity $L=c(t,q)\cdot v+f(t,q)$ collapses $p=L_v=c(t,q)$ and blocks an open Legendre branch.
+  - Explicit Euler stepping on $(q, p)$ with step $h$ scales area and oscillator energy by $1+h^2$ (factor $2$ at $h=\pm1$, or $h=1$ for positive steps), while non-skew linear fields fail $\partial_q u + \partial_p v = 0$; anisotropic pairings $g(Jx, y) \ne -g(x, Jy)$ block the Hermitian $\mathbb{Q}(i)$ lift.
 - **Explicit refusals (`DYN-08`):** This package refuses to identify the equations of motion with the Hamilton–Jacobi action equation (see [`paper.md`](paper.md)) or with the matrix-algebraic derivation $\delta = -i[H_0, \cdot]$ on $M_d(\mathbb{Q}(i))$ (see [`../../atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/sources/ana_001_to_finite_qm_wdp/paper.md`](../../atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/sources/ana_001_to_finite_qm_wdp/paper.md)). It does not derive Born probabilities, Everett's interpretation, Bell correlations, or physical laws from marks alone.
 
 

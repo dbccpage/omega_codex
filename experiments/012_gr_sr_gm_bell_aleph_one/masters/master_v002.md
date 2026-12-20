@@ -1,6 +1,9 @@
+
+> **Editorial audit (2026-12-20).** The scalar-square theorem requires the explicit hypothesis that K[T] is a field (or an integral domain). Dimension two alone is insufficient: diag(1,-1) over Q is a counterexample. All embedded Lean snippets are uncompiled unless a separate execution receipt is supplied. PROVED in prose does not mean Lean-verified.
+
 # master_v002.md
 
-One external round. Quotient averaging rejected. Degree indexing aligned with \(\mathcal P_d\) and \(K_d\). No unfinished Lean declarations.
+One external round. Quotient averaging rejected. Degree indexing aligned with \(\mathcal P_d\) and \(K_d\). Embedded Lean is not independently compiled.
 
 ---
 
@@ -16,7 +19,7 @@ Let \(K\) be a field with
 Then
 \[
 \boxed{\;
-T^2=\eta I,\quad \eta\in\{\pm1\},\quad
+K[T]\text{ is a field},\quad T^2=\eta I,\quad \eta\in\{\pm1\},\quad
 \dim_K K[T]=2
 \;\Longrightarrow\;
 T^2=-I.
@@ -120,7 +123,7 @@ B_q(u,v)=q(u+v)+q(u)+q(v),
 R=\operatorname{rad}(B_q|_K)
 =\{k\in K:B_q(k,k')=0\ \forall k'\in K\}.
 \]
-Choose \(x_0\) with \(Lx_0=y\). Define
+Choose a linear section \(x_0(y)\) with \(Lx_0(y)=y\). Define
 \[
 \psi_y(k)=B_q(x_0,k)\qquad(k\in R).
 \]
@@ -204,7 +207,7 @@ Otherwise choose \(y_0\in A\) and a linear map
 \[
 M:\mathbb F_2^m\to\operatorname{im}L,
 \qquad
-\operatorname{im}M=\ker\psi=\operatorname{im}L\ominus y_0,
+\operatorname{im}M=\ker\psi,
 \]
 with \(m=\dim\ker\psi=r-\operatorname{rank}\psi\). Then
 \[
@@ -369,9 +372,9 @@ Here \(r_2(f)=0\), \(K=V\), \(R=V\), \(\psi=0\), \(q|_R\ne0\), hence \(A=\varnot
 \[
 n=2,\qquad f(x,y)=xy.
 \]
-Then \(r_2(f)=0\), \(R=V\), \(\dim R=2\), and
+Then \(r_2(f)=0\), \(K=V\), \(R=0\), \(\dim R=0\), and
 \[
-Z_f=2^{(2+2)/2}(-1)^0=2.
+Z_f=2^{(2+0)/2}(-1)^0=2.
 \]
 \[
 \textbf{CHECKED}
@@ -387,119 +390,24 @@ f(x)=\sum_{S\subseteq[n]}c_Sx_S.
 \]
 Let \(f_j\) denote the homogeneous degree-\(j\) component.
 
-### 3.1 Exact linear characterization of \(K_d(f)\)
+### 3.1 Sparse ANF discovery — corrected boundary
 
-For every \(j\ge d+1\) and direction \(a\),
-\[
-D_af_j\in\mathcal P_{j-1}.
-\]
-If \(a\in K_d(f)\), then \(D_af_j\in\mathcal P_{d-1}\). Since \(j-1\ge d\), the top homogeneous part of \(D_af_j\) must vanish:
-\[
-\partial_af_j=0.
-\]
-Conversely, if \(\partial_af_j=0\) in the Boolean ANF, then in any basis beginning with \(a\), the variable corresponding to \(a\) does not occur in \(f_j\); hence
-\[
-D_af_j=0.
-\]
-Therefore
-\[
-\boxed{\;
-K_d(f)
-=
-\bigcap_{j=d+1}^{\deg f}
-\{a:\partial_af_j=0\}.
-\;}
-\qquad\textbf{PROVED}
-\]
-Because \(a\mapsto\partial_af_j\) is linear,
-\[
-\boxed{\;
-r_d(f)
-=
-\dim_{\mathbb F_2}
-\operatorname{span}
-\left\{
-\partial_i f_j:
-1\le i\le n,\ d<j\le\deg f
-\right\}.
-\;}
-\qquad\textbf{PROVED}
-\]
+For degree at most d+1, the degree-d component of D_a f is the contraction of the top homogeneous ANF by a. Its vanishing is equivalent to membership in K_d. Thus the rank of the matrix of partial derivatives of f_{d+1} computes r_d in polynomial time in the sparse input size in this restricted case.
 
-In particular, if \(\deg f=d+1\), then
-\[
-\boxed{\;
-K_d(f)=
-\ker\!\left(a\mapsto\partial_a f_{d+1}\right),
-\qquad
-r_d(f)
-=
-\dim_{\mathbb F_2}
-\operatorname{span}\{\partial_i f_{d+1}\}.
-\;}
-\qquad\textbf{PROVED}
-\]
+For arbitrary degree the simultaneous homogeneous derivative test is REFUTED in both directions. Set d=2, a=(1,1,1,0,0), f=(x1*x2+x1*x3+x2*x3)*x4*x5. All directional formal partials vanish but D_a f=x4*x5. Conversely g=f+(x1+x2+x3)*x4*x5 has D_a g=0 but its degree-three directional partial is x4*x5. The top-degree contraction remains a necessary condition.
 
-### 3.2 Sparse ANF algorithm
+### 3.2 Exact descending kernel algorithm (PROVED)
 
-Input:
-\[
-\operatorname{supp}(f)\subset\{(S,c_S)\}.
-\]
-For every monomial \(x_S\) with \(|S|>d\), form
-\[
-\partial_i x_S=x_{S\setminus\{i\}}\qquad(i\in S).
-\]
-Build the \(\mathbb F_2\)-matrix whose columns are the \(n\) polynomials
-\[
-\partial_i f_{>d}
-:=
-\sum_{\substack{S\ni i\\ |S|>d}}c_Sx_{S\setminus\{i\}}.
-\]
-Then
-\[
-\boxed{\;
-r_d(f)=\operatorname{rank}_{\mathbb F_2}
-\bigl(\partial_1 f_{>d},\dots,\partial_n f_{>d}\bigr).
-\;}
-\qquad\textbf{PROVED}
-\]
+For d>=1, m=deg f, start H=V. For j=m-1 down to d, maintain deg(D_a f)<=j for all a in H. The map a -> [D_a f]_j is linear on H: the cross term D_a D_b f has degree <=j-1. Evaluate on a basis of H and replace H by its kernel. At termination H=K_d(f). For m<=d the loop is empty.
 
-The number of generated monomial incidences is at most
+Exact coefficient formula:
 \[
-M_d(f)=
-\sum_{S\in\operatorname{supp}(f),\,|S|>d}|S|.
+[x_T]D_af=\sum_{S\supsetneq T}c_S\prod_{i\in S\setminus T}a_i.
 \]
-Gaussian elimination over \(\mathbb F_2\) runs in time polynomial in \(n\) and \(M_d(f)\), without truth-table expansion.
+Vanishing for all |T|>=d is equivalent to membership. Expanding sparse monomials costs at most 2^m terms each, so bounded-degree sparse discovery is polynomial; unrestricted sparse-input polynomial complexity remains OPEN. No general lower bound follows from the counterexamples.
 
-\[
-\boxed{\;
-\text{Discovery of }K_d(f),r_d(f)\text{ from sparse ANF is polynomial.}
-\;}
-\qquad\textbf{PROVED}
-\]
+Lean indexing: Kd d uses Nat subtraction and is intended only for d>=1; Kd 0 is not the mathematical zero-degree kernel. The Submodule construction, not its tautological inclusion in top, is the closure witness. The matrix square witness alone does not formalize dimension two; independence of I,T follows from diagonal and lower-left entries respectively.
 
-Distinguish:
-\[
-\boxed{\;
-\text{discovery cost}\ne\text{evaluation cost}.
-\;}
-\]
-Discovery returns the linear subspace \(K_d(f)\), its codimension \(r_d\), and a decomposition \(f=p+h\circ L\). Evaluation of \(Z_f\) still costs
-\[
-\boxed{\;
-2^{r-s}\operatorname{poly}(n,\text{evaluation of }h).
-\;}
-\]
-
-Arithmetic circuits and succinct interaction descriptions remain distinct:
-\[
-\boxed{\;
-\text{Exact discovery of }K_d(f)\text{ from arbitrary circuits is OPEN.}
-\;}
-\]
-
----
 
 ## 4. Adversarial black-box query complexity
 
@@ -871,13 +779,13 @@ n_{i+1}<n_i\iff K_2(f_i)\ne0 & \textbf{PROVED}\\
 r_2(f_{i+1})\le r_2(f_i) & \textbf{PROVED}\\
 \text{Fixed points} & K_2(f)=0\quad\textbf{PROVED}\\
 \text{Minimal fixed countermodel} & x_1x_2x_3\quad\textbf{CHECKED}\\
-K_d(f)=\cap_{j>d}\ker(\partial_a f_j) & \textbf{PROVED}\\
-r_d(f)=\dim\operatorname{span}\{\partial_i f_j:j>d\} & \textbf{PROVED}\\
-\text{Sparse-ANF discovery of }K_d,r_d\text{ is polynomial} & \textbf{PROVED}\\
+K_d(f)=\cap_{j>d}\ker(\partial_a f_j) & \textbf{REFUTED as stated}\\
+r_d(f)=\dim\operatorname{span}\{\partial_i f_j:j>d\} & \textbf{REFUTED as stated}\\
+\text{Sparse-ANF discovery of }K_d,r_d\text{ is polynomial} & \textbf{REFUTED as stated}\\
 \text{Circuit/succinct discovery} & \textbf{OPEN}\\
 \text{Black-box query complexity of }F(h)\text{ on }A & |A|\quad\textbf{PROVED}\\
 \text{Black-box lower bound}\Rightarrow\text{circuit hardness} & \textbf{REFUTED}\\
-\text{Lean }K_d\text{ subspace formalization} & \textbf{PROVED in file}\\
+\text{Lean }K_d\text{ subspace formalization} & \textbf{UNCOMPILED}\\
 \text{Lean upper rank theorem} & \textbf{OPEN}\\
 \text{Lean quadratic marginalization closure} & \textbf{OPEN}
 \end{array}
@@ -885,14 +793,7 @@ r_d(f)=\dim\operatorname{span}\{\partial_i f_j:j>d\} & \textbf{PROVED}\\
 
 ### Next obstruction
 
-The sparse-ANF discovery problem is closed:
-\[
-\boxed{\;
-K_d(f)=\text{common kernel of }\partial_a f_{>d},
-\qquad
-r_d(f)=\operatorname{rank}(\partial_i f_{>d})_{i=1}^n.
-\;}
-\]
+General sparse-ANF discovery remains OPEN; the degree-(d+1) case is established above.
 
 The next obstruction is now:
 \[
@@ -927,3 +828,233 @@ The remaining open extensions are:
 \]
 
 All three are **OPEN**.
+
+---
+
+## 8. Receipt integration: finite descent, parity and positivity
+
+Source: [Nemotron integration receipt](../nemotron_ultra_op35_op10_receipt.md), OP-08, quantum branch R-1, and FOC-035 B9–B13. Historical execution reports are not fresh build receipts.
+
+### 8.1 Exact two-coverage: close R-1
+
+Let \(G=(C,E)\) be the finite multigraph of contexts: each variable is an edge incident to exactly two distinct contexts. Over \(\mathbb F_2\), let \(D\) be its unsigned vertex-edge incidence matrix. Demands \(t\in\mathbb F_2^C\).
+
+\[
+\boxed{Dx=t\text{ solvable}\iff
+\forall H\in\pi_0(G),\ \sum_{c\in H}t_c=0.}
+\qquad\textbf{PROVED}
+\]
+
+Necessity: each edge contributes twice within its component. Sufficiency: choose a spanning tree in each component, set non-tree edges to zero, and eliminate leaves by assigning the unique parent edge the current leaf demand and adding that demand to the parent. The final root demand is the component sum, hence zero.
+
+\[
+\operatorname{rank}D=|C|-|\pi_0(G)|,\qquad
+\dim\ker D=|E|-|C|+|\pi_0(G)|.
+\]
+
+Thus the square and Cabello parity exclusions are instances of a single incidence obstruction. Global evenness alone is insufficient for disconnected graphs: two disjoint single-edge components, with one odd vertex demand in each, have even total demand but no solution. No assertion of general hypergraph sufficiency follows.
+
+### 8.2 Positivity is a separate obstruction
+
+For deterministic CHSH assignments \(a_0,a_1,b_0,b_1\in\{\pm1\}\), put
+\[
+s=a_0(b_0+b_1)+a_1(b_0-b_1)\in\{-2,2\}.
+\]
+For signed normalized weights \(q\), \(N=\sum_{q<0}|q|\),
+\[
+|S|=|\sum q s|\le2\sum|q|=2+4N.
+\]
+PR witness \(q=(1+s)/16\): eight weights \(3/16\), eight weights \(-1/16\), uniform single-site marginals, correlators \((1,1,1,-1)\). Hence \(S=4,\ N_{\min}=1/2\). The lower bound is attained here; no general equality for arbitrary empirical tables is asserted.
+
+\[
+\delta_0 e=0\ \not\Rightarrow\ e\in A\Delta,
+\]
+where \(A\Delta\) is the convex hull of deterministic marginal tables. Compatibility, parity feasibility and positivity must remain distinct tests.
+
+### 8.3 Projection and transport controls
+
+For a normalized origin shift \(u_i\), directed affine comparison \(F_{ij}(t)=a_jt/a_i+b_{ij}\) transforms by \(b'_{ij}=b_{ij}+a_j(u_j-u_i)\). Therefore normalized edge offsets \(w_{ij}=b_{ij}/a_j\) change by a coboundary, and cycle sums are invariant. No metric curvature follows from this identity alone.
+
+For independent phase errors \(|d_i|\le\epsilon\),
+\[
+|d_1-2d_2+d_3|\le4\epsilon
+\]
+with equality at \((\epsilon,-\epsilon,\epsilon)\). For unequal positive spacings \(h_1,h_2\), the sharp divided-difference error is \(2\epsilon(1/h_1+1/h_2)\). These are unwrapped phase bounds.
+
+### 8.4 Dependency boundary
+
+\[
+\text{witnessed distinction}\to\text{fiber obstruction}
+\to
+\begin{cases}
+\text{incidence/parity repair}\\
+\text{positive marginal feasibility}\\
+\text{transport/cycle repair}
+\end{cases}
+\]
+The common mechanism is demand preservation under projection, not an equivalence of the three residuals. Amplitude algebra, physical composition, metric soldering and coupled dynamics remain separate admissions or proof obligations.
+
+Status: incidence theorem and displayed elementary identities proved in prose; no new Lean build performed. R-1 is closed for finite exact two-coverage, not arbitrary hypergraphs.
+
+
+---
+
+## 9. Dynamics and Hamilton–Jacobi (HJ-01–08, DYN-01–08)
+
+Source: supplied 820-line Init-only DynamicsAndHamiltonJacobi module. Mathematical integration; source Lean not kernel checked.
+
+### 9.1 Nullity, work and descent
+
+\[
+Z(D(x,x)),\quad \neg Z(D(x,y))\Rightarrow x\ne y.
+\]
+\[
+D(x,z)=D(x,y)+D(y,z)\Rightarrow D(x,y)=D(o,y)-D(o,x).
+\]
+For residual \(r\in V^*\) and admitted variations \(W\subseteq V\),
+\[
+\forall w\in W:r(w)=0\iff r\in(\operatorname{span}W)^\perp.
+\]
+Thus full variation detects every residual; restricted variation need not. Witness \(r=(1,0),W=\{(0,v)\}\). Zero verdict loses signed residual \(+1,-1\).
+
+### 9.2 Discrete action and relational clock
+
+\[
+A(q)=(q-a)^2+(b-q)^2,\quad R=2(2q-a-b),
+\quad A(q+s)-A(q)=Rs+2s^2.
+\]
+Stationarity is not finite invariance. Integer stationary midpoint exists iff \(a+b\) is even.
+
+For positive rational clock increments \(h,k\), mass \(m>0\), displacements \(u,v\),
+\[
+\boxed{\frac m2\left(\frac{u^2}{h}+\frac{v^2}{k}-\frac{(u+v)^2}{h+k}\right)
+=\frac{m(ku-hv)^2}{2hk(h+k)}.}
+\]
+Zero defect iff equal rates. Endpoint report \((u+v,h+k)\) loses action: \(m=2,h=k=1,(u,v)=(1,1),(0,2)\) gives costs \(2,4\).
+
+General finite chain \(h_i>0\):
+\[
+H=\sum h_i,\ U=\sum u_i,\quad
+\sum_i\frac{u_i^2}{h_i}-\frac{U^2}{H}
+=\sum_i h_i(u_i/h_i-U/H)^2
+=\frac1H\sum_{i<j}\frac{(h_j u_i-h_i u_j)^2}{h_i h_j}.
+\]
+Both equalities follow by expansion. Exact endpoint descent on equal-rate histories; otherwise retain excess as receipt. This is a conditional quadratic action, not a derivation of mass or time from U0.
+
+\[
+\delta A=\sum_i(p_i^{in}-p_i^{out})\delta q_i+\text{boundary terms},
+\quad z'=z+Bj,\quad \mathbf1^TB=0\Rightarrow\mathbf1^Tz'=\mathbf1^Tz.
+\]
+
+### 9.3 Bellman descent and HJ
+
+For finite nonempty legal candidate sets, additive costs, and a state report preserving future legality and incremental costs,
+\[
+S_{k+1}(y)=\min_{x\to y}\{S_k(x)+K_k(x,y)\}.
+\]
+Unreachable states carry \(+\infty\). Proof: partition legal histories by predecessor; each attained prefix minimum can be extended by an attained legal edge minimum. A lower bound on extension cost alone does not imply attainment. Dead-end prefix cost 0 and extensible prefix cost 1 with the same report refute naive quotient minimization.
+
+For \(m>0,\ t>h>0,\ d=x-x_0\),
+\[
+S(t,x)=md^2/(2t),\quad L(v)=mv^2/2,
+\]
+\[
+S_t+S_x^2/(2m)=0,\qquad
+S(t-h,x-hv)+hL(v)-S(t,x)=\frac{mh(tv-d)^2}{2t(t-h)}.
+\]
+Equality requires admissible \(v=d/t\); not automatic on integer velocity grids.
+Crossing branches \(m(x\pm1)^2/(2t)\) coincide at \(x=0\) but have opposite slopes. At (t,x)=(1,0), the common value is m/2 and slopes are +m and -m. Their minimum is not differentiable there. Null verdicts for \(mv^2\) cannot determine positive mass. Any affine-in-velocity \(L=c(t,q)\cdot v+f(t,q)\) collapses the Legendre map.
+
+### 9.4 Hamiltonian controls and separate complex lift
+
+\[
+J=\begin{pmatrix}0&1\\-1&0\end{pmatrix},\quad
+C_s=\frac{(1-s^2)I+2sJ}{1+s^2},\quad C_s^TC_s=I,\ C_s^TJC_s=J.
+\]
+Cleared numerator scales both norm squared and symplectic form by \((1+s^2)^2\); explicit Euler \(I+hJ\) scales both by \(1+h^2\).
+Free shear \((q,p)\mapsto(q+tp,p)\) preserves symplectic form and \(p^2\), commutes with translations, preserves \(p\). Example, not a general Noether theorem.
+
+For symmetric positive definite \(g\), \(J^2=-I\), \(g(Ju,v)=-g(u,Jv)\),
+\[
+h(u,v)=g(u,v)+i g(Ju,v),\quad h(v,u)=\overline{h(u,v)}.
+\]
+With \(i\) acting as \(J\), this convention is conjugate-linear in the first argument. Anisotropic \(g=\operatorname{diag}(2,1)\) fails skew compatibility for the displayed \(J\).
+\[
+\delta(A)=-i[H,A],\quad \delta(AB)=\delta(A)B+A\delta(B),\quad
+H^\dagger=H\Rightarrow\delta(A^\dagger)=\delta(A)^\dagger.
+\]
+Associative complex star algebra assumed. Intensity-only report on \((3,\pm4)/5\) collides; first mixed intensity for normalized Hadamard is \(49/50\) versus \(1/50\). Classical nullity and HJ do not force the complex lift.
+
+### 9.5 Lean admission audit
+
+- cycle_balance_conserves_charge: explicitly bind z0', z1', z2' : Int under autoImplicit false.
+- best_append: strengthen with an attained extension at bestI and conclude existence of an actual extension, not merely equality to a supplied edgeCost.
+- algebraic_derivation_product_rule: Leibniz only; add separate involution hypotheses and theorem for Hermiticity.
+- Integer polynomial identities are not analytic differentiation proofs; normalized rational Cayley is distinct from its integer numerator.
+- All supplied declarations remain UNCOMPILED; no kernel receipt asserted.
+
+Minimal proposed Lean repair (uncompiled):
+
+```lean
+import Init
+set_option autoImplicit false
+namespace MasterDynamics
+theorem cycleBalance (z0 z1 z2 j0 j1 j2 z0' z1' z2' : Int)
+    (h0 : z0' = z0 + j2 - j0)
+    (h1 : z1' = z1 + j0 - j1)
+    (h2 : z2' = z2 + j1 - j2) :
+    z0' + z1' + z2' = z0 + z1 + z2 := by omega
+
+theorem bestAppend {I : Type} {P E : I → Type}
+    (p : (i : I) → P i → Int) (e : (i : I) → E i → Int)
+    (bp : (i : I) → P i) (be : (i : I) → E i) (b : I)
+    (hp : ∀ i x, p i (bp i) ≤ p i x)
+    (he : ∀ i x, e i (be i) ≤ e i x)
+    (hb : ∀ i, p b (bp b) + e b (be b) ≤ p i (bp i) + e i (be i)) :
+    ∀ i x y, p b (bp b) + e b (be b) ≤ p i x + e i y := by
+  intro i x y
+  have h1 := hp i x
+  have h2 := he i y
+  have h3 := hb i
+  omega
+end MasterDynamics
+```
+
+Next: characterize the minimal future-legality/cost receipt for Bellman descent; distinguish preserving all histories from preserving only optimal value. No external clock or ambient spacetime is needed for the finite recurrence.
+
+### 9.6 RGB dynamics consolidation: additional hypotheses and evidence
+
+Source: attached seven-document RGB audit, HJ-01–08 / DYN-01–08. Its reported Fraction checks and source Lean counts are historical receipts, not builds performed by this commit.
+
+For nonzero m,h,k and h+k nonzero the quadratic defect identity in §9.2 holds without positivity. Its sign is that of m/[hk(h+k)] when ku-hv is nonzero. At m=2,u=v=1,h=-1,k=2 the defect is -9/2; h=1,k=-1 is undefined. Positive m,h,k suffice for the unique intermediate minimizer y=(kx+hz)/(h+k) over rational or real positions.
+
+For compact nonempty V, uniform one-step cost h L+o(h), differentiable S and consistency to o(h):
+\[
+S_t+\sup_{v\in V}(S_x\cdot v-L)=0.
+\]
+Equality with the unrestricted Hamiltonian requires a global maximizer in V (assuming attained maxima); a local Legendre inverse is insufficient. Example L=v², p=12/5, V={0,1}: 7/5<36/25.
+
+For a smooth stationary branch with fixed initial event, moving endpoint variation gives dS=p dx-H dt. With local invertible L_v and H=pv-L, dH=v dp-L_q dq-L_t dt. The unforced equations are qdot=H_p, pdot=-H_q, Hdot=H_t. A C² action branch gives characteristics. No global smooth branch or convergence follows.
+
+For a C¹ planar field X=(u,v), area preservation implies div X=0; on a simply connected open patch u dp-v dq=dH. This is conditional on the supplied symplectic form. For a smooth discrete stationary branch defining a locally invertible endpoint momentum map, dG=-p0 dq0+pn dqn implies preservation of the endpoint symplectic form by d²G=0.
+
+Full matrix algebra M_d(Q(i)): every Q(i)-linear derivation is inner; adjoint compatibility makes its generator skew-adjoint modulo a central scalar, hence delta=-i[H0,-] with H0 Hermitian, unique modulo Q I. This does not select a physical Hamiltonian.
+
+Evidence: HJ-05/DYN-06 source logs report VirtualWork 12 public theorems (4 axiom-free), HamiltonJacobi 26 (6 axiom-free; earlier 12). Not independently replayed. Continuous calculus is PAPER. No physical laws, Born probabilities, Bell correlations or Everett interpretation follow from marks alone.
+
+Canonical source package: [010_what_is_dynamics](../010_what_is_dynamics/paper.md), [claim ledger](../010_what_is_dynamics/paper_claim_ledger.md), [relational clock](../010_what_is_dynamics/relational_clock_action.md). Retain the three separate demands: least-cost recurrence, stationary action, actual-history action recovery.
+
+
+## 10. RGB receipt corrections (December 20)
+
+PAPER: withdraw CR-21. For disjoint unit vectors f,g in L1, an isometry F into Hilbert space, translated so F(0)=0, gives a=F(f), b=F(g), c=F(f+g). Norms squared are 1,1,4; ||a-b||²=4 forces b=-a. Then ||c-a||²+||c+a||²=2, contradicting the parallelogram value 10. The linear norm counterexample 8≠4 is separate.
+
+OP-06 remains open in general; finite witnesses are source receipts. OP-02 corrected acceleration is (v²/b) sqrt(cos²θ+1/sin²θ) on the admitted domain. OP-07 full bearing vectors (0,1,0) and (sinθ,0,cosθ) always differ; cosθ≠0 is only needed for elevation separation. OP-09 per-point and stepwise drift bounds are distinct (4ε and 2ε for the second difference).
+
+Finite report order: N realized reports allow at most N−1 consecutive strict improvements. The transition entering a repeated report need not itself fail (A,B,A with A>B). Equal latency endpoints do not imply constant intermediate reports (A,B,A); alternating reports at lag two refute detection of every intermediate change. No authorized-step bound follows from staleness alone. A budget bound requires every improvement to consume a positive integer budget unit, not the converse.
+
+Joint adequacy: f factors through (q1,q2) iff constant on joint fibers; separate fiber constancy is stronger. Appending f itself is a trivial completing extension, not a minimality theorem.
+
+CHSH local boundary: eight deterministic assignments win exactly three of four constraints, and each context is won by six of those eight. Cyclic group order N must be positive, including k=1 in the reported 2k−2≤N criterion. R-1 exact two-coverage already closed in §8.1.
+
+Attached audit reports 346 exact checks and 245 mutation controls, Cabello enumeration 4^9, entropy enclosures and Q8 counts; these are SOURCE-RECEIPT for this integration, not independently executed. Raw archive preserved. No new Lean verification.
