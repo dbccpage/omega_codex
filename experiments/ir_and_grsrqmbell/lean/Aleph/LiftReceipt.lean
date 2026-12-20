@@ -1,5 +1,5 @@
 /-
-  Aleph/IR/LiftReceipt.lean
+  Aleph/LiftReceipt.lean
   Ledger IDs: A08 (Lift-Receipt Theorem), A09 (obstruction != repair),
   A10 (destructive forgetting), A11 (carrier enlargement),
   A12 (no fixed finite receipt budget — proved via pigeonhole),
@@ -9,7 +9,7 @@
   Zero `sorry`, zero `admit`, zero custom axioms.
 -/
 
-import Aleph.IR.SemanticQuotient
+import Aleph.SemanticQuotient
 
 namespace Aleph.IR
 

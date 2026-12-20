@@ -1,5 +1,5 @@
 /-
-  Aleph/IR/NormalForm.lean
+  Aleph/NormalForm.lean
   Ledger IDs: A04 (restricted-context quotient), A05 (hitting-profile NF),
   A06 (maximal saturated representative), A07 (observable-region theorem).
   Core Lean 4 only (`import Init`). Zero `sorry`, zero `admit`, zero custom axioms.
