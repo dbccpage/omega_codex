@@ -3549,7 +3549,7 @@ Thus it has exactly the same \(r(t)\) and proper clock
 so all four complete observable functions are unchanged. Nevertheless,
 \[
 \left|\ddot{\mathbf x}_{\rm tw}(t_*)\right|
-=\frac{v^2}{b}|\cot\theta|>0,
+=\frac{v^2}{b}\sqrt{\cos^2\theta+\sin^{-2}\theta}>0,
 \]
 so the trajectory is not inertial.
 
@@ -4273,12 +4273,6 @@ The coefficient $\delta$ is not representation-independent until the units and o
 - **Acceptance criterion:** Exact examples covering a complete graph, an incomplete four-cycle, $R_{ij}R_{jk}R_{ki}\ne1$, a hidden-null quadratic obstruction, and a relay-order violation. The width-based substitution (using $\omega_e$ in place of $W_{ij}$) is not accepted.
 
 **Status & Integration (2026-12-18):** **FINITE WITNESSES CHECKED; GENERAL GRAPH REALIZATION ALGORITHM NOT YET IMPLEMENTED IN CODE — OP-06 REMAINS OPEN IN GENERAL.**
-- **Audit correction (`S6-04`):** The raw Nemotron output wrote the origin-gauge shift as $b_{ij}\mapsto b_{ij}+a_j h_j-a_i h_i$, which breaks invariance of $S_{ij}$ when $a_i\ne a_j$. Under normalized shifts $u_i=h_i/a_i$, the gauge action is $b_{ij}'=b_{ij}+a_j(u_j-u_i)$ and $b_{ji}'=b_{ji}+a_i(u_i-u_j)$, leaving $R_{ij}$, $S_{ij}$, and cycle sums $\Omega(\gamma)$ invariant.
-- Rust checks (`code/tests/paper_claims.rs`): `op06_origin_gauge_preserves_r_s_and_cycle_holonomy`, `op06_incomplete_four_cycle_gauge_invariance`, `op06_slope_holonomy_and_relay_dominance_obstructions`, `op06_exp04_relay_bound_and_cm_p03_full_derivation`, `op06_hidden_null_residual_block_determinant`.
-- Lean checks (`lean/Paper012Claims.lean`): `cycleSum3_gauge_invariant`, `cycleSum4_gauge_invariant`, `exp04_relay_bound_witness`, `op06_relay_dominance_gap`, `cm_p03_five_ship_prediction`, `cm_p03_cross_residual_det_neg_one`.
-- Open: general automated graph-realization solver returning a full Farkas certificate for arbitrary graphs.
-
-**Status & Integration (2026-12-18):** **CLOSED ON FINITE WITNESSES; GENERAL GRAPH REALIZATION ALGORITHM NOT YET IMPLEMENTED IN CODE.**
 - **Audit correction (`S6-04`):** The raw Nemotron output wrote the origin-gauge shift as $b_{ij}\mapsto b_{ij}+a_j h_j-a_i h_i$, which breaks invariance of $S_{ij}$ when $a_i\ne a_j$. Under normalized shifts $u_i=h_i/a_i$, the gauge action is $b_{ij}'=b_{ij}+a_j(u_j-u_i)$ and $b_{ji}'=b_{ji}+a_i(u_i-u_j)$, leaving $R_{ij}$, $S_{ij}$, and cycle sums $\Omega(\gamma)$ invariant.
 - Rust checks (`code/tests/paper_claims.rs`): `op06_origin_gauge_preserves_r_s_and_cycle_holonomy`, `op06_incomplete_four_cycle_gauge_invariance`, `op06_slope_holonomy_and_relay_dominance_obstructions`, `op06_exp04_relay_bound_and_cm_p03_full_derivation`, `op06_hidden_null_residual_block_determinant`.
 - Lean checks (`lean/Paper012Claims.lean`): `cycleSum3_gauge_invariant`, `cycleSum4_gauge_invariant`, `exp04_relay_bound_witness`, `op06_relay_dominance_gap`, `cm_p03_five_ship_prediction`, `cm_p03_cross_residual_det_neg_one`.
