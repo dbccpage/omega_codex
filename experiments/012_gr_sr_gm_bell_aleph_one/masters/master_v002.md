@@ -3,7 +3,7 @@
 
 # master_v002.md
 
-One external round. Quotient averaging rejected. Degree indexing aligned with \(\mathcal P_d\) and \(K_d\). No unfinished Lean declarations.
+One external round. Quotient averaging rejected. Degree indexing aligned with \(\mathcal P_d\) and \(K_d\). Embedded Lean is not independently compiled.
 
 ---
 
@@ -123,7 +123,7 @@ B_q(u,v)=q(u+v)+q(u)+q(v),
 R=\operatorname{rad}(B_q|_K)
 =\{k\in K:B_q(k,k')=0\ \forall k'\in K\}.
 \]
-Choose \(x_0\) with \(Lx_0=y\). Define
+Choose a linear section \(x_0(y)\) with \(Lx_0(y)=y\). Define
 \[
 \psi_y(k)=B_q(x_0,k)\qquad(k\in R).
 \]
@@ -207,7 +207,7 @@ Otherwise choose \(y_0\in A\) and a linear map
 \[
 M:\mathbb F_2^m\to\operatorname{im}L,
 \qquad
-\operatorname{im}M=\ker\psi=\operatorname{im}L\ominus y_0,
+\operatorname{im}M=\ker\psi,
 \]
 with \(m=\dim\ker\psi=r-\operatorname{rank}\psi\). Then
 \[
@@ -815,3 +815,70 @@ The remaining open extensions are:
 \]
 
 All three are **OPEN**.
+
+---
+
+## 8. Receipt integration: finite descent, parity and positivity
+
+Source: [Nemotron integration receipt](../nemotron_ultra_op35_op10_receipt.md), OP-08, quantum branch R-1, and FOC-035 B9–B13. Historical execution reports are not fresh build receipts.
+
+### 8.1 Exact two-coverage: close R-1
+
+Let \(G=(C,E)\) be the finite multigraph of contexts: each variable is an edge incident to exactly two distinct contexts. Over \(\mathbb F_2\), let \(D\) be its unsigned vertex-edge incidence matrix. Demands \(t\in\mathbb F_2^C\).
+
+\[
+\boxed{Dx=t\text{ solvable}\iff
+\forall H\in\pi_0(G),\ \sum_{c\in H}t_c=0.}
+\qquad\textbf{PROVED}
+\]
+
+Necessity: each edge contributes twice within its component. Sufficiency: choose a spanning tree in each component, set non-tree edges to zero, and eliminate leaves by assigning the unique parent edge the current leaf demand and adding that demand to the parent. The final root demand is the component sum, hence zero.
+
+\[
+\operatorname{rank}D=|C|-|\pi_0(G)|,\qquad
+\dim\ker D=|E|-|C|+|\pi_0(G)|.
+\]
+
+Thus the square and Cabello parity exclusions are instances of a single incidence obstruction. Global evenness alone is insufficient for disconnected graphs: two disjoint single-edge components, with one odd vertex demand in each, have even total demand but no solution. No assertion of general hypergraph sufficiency follows.
+
+### 8.2 Positivity is a separate obstruction
+
+For deterministic CHSH assignments \(a_0,a_1,b_0,b_1\in\{\pm1\}\), put
+\[
+s=a_0(b_0+b_1)+a_1(b_0-b_1)\in\{-2,2\}.
+\]
+For signed normalized weights \(q\), \(N=\sum_{q<0}|q|\),
+\[
+|S|=|\sum q s|\le2\sum|q|=2+4N.
+\]
+PR witness \(q=(1+s)/16\): eight weights \(3/16\), eight weights \(-1/16\), uniform single-site marginals, correlators \((1,1,1,-1)\). Hence \(S=4,\ N_{\min}=1/2\). The lower bound is attained here; no general equality for arbitrary empirical tables is asserted.
+
+\[
+\delta_0 e=0\ \not\Rightarrow\ e\in A\Delta,
+\]
+where \(A\Delta\) is the convex hull of deterministic marginal tables. Compatibility, parity feasibility and positivity must remain distinct tests.
+
+### 8.3 Projection and transport controls
+
+For a normalized origin shift \(u_i\), directed affine comparison \(F_{ij}(t)=a_jt/a_i+b_{ij}\) transforms by \(b'_{ij}=b_{ij}+a_j(u_j-u_i)\). Therefore normalized edge offsets \(w_{ij}=b_{ij}/a_j\) change by a coboundary, and cycle sums are invariant. No metric curvature follows from this identity alone.
+
+For independent phase errors \(|d_i|\le\epsilon\),
+\[
+|d_1-2d_2+d_3|\le4\epsilon
+\]
+with equality at \((\epsilon,-\epsilon,\epsilon)\). For unequal positive spacings \(h_1,h_2\), the sharp divided-difference error is \(2\epsilon(1/h_1+1/h_2)\). These are unwrapped phase bounds.
+
+### 8.4 Dependency boundary
+
+\[
+\text{witnessed distinction}\to\text{fiber obstruction}
+\to
+\begin{cases}
+\text{incidence/parity repair}\\
+\text{positive marginal feasibility}\\
+\text{transport/cycle repair}
+\end{cases}
+\]
+The common mechanism is demand preservation under projection, not an equivalence of the three residuals. Amplitude algebra, physical composition, metric soldering and coupled dynamics remain separate admissions or proof obligations.
+
+Status: incidence theorem and displayed elementary identities proved in prose; no new Lean build performed. R-1 is closed for finite exact two-coverage, not arbitrary hypergraphs.
