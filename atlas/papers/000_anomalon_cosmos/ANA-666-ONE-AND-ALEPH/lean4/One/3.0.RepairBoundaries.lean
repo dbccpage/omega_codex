@@ -2,81 +2,13 @@ import One.«1.0.Core»
 import One.«1.1.Aleph»
 
 /-!
-# ANA-666 differential audit, Slice B completion: repair boundaries
+# Repair boundaries
 
-AuthorityEffect: None. GenesisEffect: None. No push, no dormant minting.
-
-Drop-in completion of the PR #1509 staged `RepairBoundaries.lean`
-(`lean4/One/DifferentialAudit/RepairBoundaries.lean`). Parallel owners in
-the staged module are eliminated in favour of the existing owners, or
-kept only under a substrate-specific name with a transport theorem and a
-documented distinction:
-
-* Reachability closure: owner `Aleph.Chains.Path` (generic reflexive-
-  transitive closure). `RewriteReach`/`RefusedReach` are abbrevs of it.
-  `Aleph.Models.WordModel.Reach` is NOT generic: its carrier is fixed to
-  `WordModel.Stage = List Glyph`, so it cannot own reachability on `St`;
-  that is a distinction, not a duplicate. The fm/lean owner
-  `WitnessedDifference.CarryingMapObstruction.Reach`/`Step3`/`Carries`
-  (fm/lean/Aleph/1.1.0.0.5.CarryingMapObstruction.lean, fetched
-  2026-12-17) is the no-removal system on named states `(T, A, a, b)`;
-  it lives in a different Lake project and is not importable here, so
-  `RefusedStep` below is the two-relation, unnamed, term-count substrate
-  analogue and the transport is statement-level (see REPORT.md).
-* Step: `RewriteStep`/`RefusedStep` are substrate-specific.
-  `Aleph.Erasure.Search.Step` is a machine step (goal/move/retention
-  fields) and `Aleph.Capacity.EvolutionStep` is a stage-lift step;
-  neither is a rewrite step on atom states. Renamed so no parallel
-  `Step` owner remains. Existing-One restriction check: `One.Fence.Refused`
-  is an enumeration of refused primitives (container, name, identity, …)
-  with `exposed`/`minExposure` accounting; it is not a step restriction
-  and does not own `RefusedStep`, which is a restriction of this
-  substrate's `RewriteStep` only (`fence_refused_not_step_restriction`).
-* Lift/Forget: owners `One.Dual.Words` (word algebra, `Term`, `unary`,
-  `noPair`, `sound`) and `Aleph.Capacity.LawfulLift` (embed/retract/
-  forget with `retract_iff`, `forget_rep`). The staged
-  `ContextExtension` is deleted; `LiftWitness` is rebuilt over
-  `LawfulLift`. fm `Aleph.LiftSchedules`/`ReportedLifts` are the
-  schedule/certificate owners in fm/lean; distinction in REPORT.md.
-* Obstruction/kernel: owner `One.Kernel.O`, `One.Kernel.Factors`,
-  `One.Kernel.FiberConstant` (= `Retains` = `Refines` by abbrev in the
-  owner). The staged parallel `Obstruction`/`Retains`/`Refines`/
-  `FiberConstant` definitions are deleted.
-* Authority: owner `One.AuthorityEffect`; the staged one-constructor
-  parallel inductive is deleted, so `effect = .none` is now a statement
-  about the owner's type, which also has a `.claimed` constructor that
-  no theorem here mints.
-* Distinction: owner `One.Kernel.Witnessed`/`Irrefl` (fm analogue
-  `Aleph.Relation.Witnessed`, fetched; same fields).
-* Genesis: owner `Aleph.Models.Genesis` (`ReachableStray`,
-  `antiSaturation_not_unbounded`); `no_universal_genesis` below is the
-  substrate statement and is conjoined with the owner's.
-
-Content: (F) unrestricted reachability collapse with exact hypotheses
-(`unrestricted_reach_iff_target_wf`: target WF is necessary, source WF
-is not; each of the four rewrite constructors is necessary for some
-reachability pair, §F.7b), WF and legal-state preservation,
-identification correctness, distinction persistence under refusal,
-carrying-map composition, distinct endpoints, removal destruction, the
-weakest (maximal) restriction restoring persistence, atom survival vs
-witnessed irreflexive difference vs protected atoms (§F.9b), no
-universal Genesis; (G) repair/lift/refusal/exhaustion boundaries as
-staged, re-owned, with failure-to-find separated from certified
-exhaustion and the owner's `EvolutionStep.stuck` identified as the
-certified form.
-
-What the collapse does and does not establish about One: it is a theorem
-about this substrate — two relations, unnamed terms `0..n-1`, no
-report/demand, no protected names, removal and identification admitted
-without refusal. It establishes that obstruction persistence is not a
-consequence of rewriting alone; persistence is bought by the refusal
-restriction. It does NOT refute `One.Kernel.O` persistence under
-postprocessing, does not produce a decoder, and mints no authority
-(`collapse_not_one_refutation`).
-
-Lean 4.33.0, core only (`One.Core`/`One.Aleph` import `Init` +
-`Std.Data.HashMap` from the toolchain). No sorry/admit/new axioms/
-Mathlib/floats. Exact Nat only in this module.
+Reachability reuses `Aleph.Chains.Path`. The local rewrite and refusal
+relations act on atom states; word reach, machine steps, and stage lifts
+have separate carriers. The results distinguish unrestricted collapse,
+persistence under refusal, and the scope of a repair receipt.
+See the differential-audit report for the PR #1509 source crosswalk.
 -/
 
 set_option autoImplicit false
@@ -1284,20 +1216,13 @@ theorem liftForget_loss :
     (fun x h => Nat.succ_ne_zero x h)
 
 
-/-! ## F.9b Atom vs witnessed vs protected; identification/removal/refusal
+/-!
+## Atom distinctions and refusal
 
-Four notions that the collapse and persistence theorems keep apart:
-
-* an *asserted atom* `a ∈ G.A` — substrate data, removable;
-* a *witnessed difference* `One.Kernel.Witnessed` — an irreflexive
-  relation holding of two points; survives removal of any atom;
-* a *protected atom* — an asserted apart atom under a restriction that
-  carries it with distinct endpoints (`Protects` below); protection is
-  a property of the restriction, not of the atom alone;
-* the three operations on atoms: *identification* (merges endpoints,
-  creates a loop from an apart atom), *removal* (deletes the atom,
-  preserves legality), *refusal* (the restriction excluding both for
-  asserted apart atoms, and excluding loop-adding). -/
+An asserted distinction, a witness, and a protected distinction carry
+different terms. Identification changes the presentation relation;
+removal changes the atom set; refusal restricts the available step.
+-/
 
 /-- A restriction `R` protects the atoms in `P` if every asserted apart
 atom in `P` is carried, with distinct endpoints, along every `R`-path.

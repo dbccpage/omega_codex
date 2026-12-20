@@ -12,7 +12,6 @@ Covers: C01, C03, C04, C05, C07, C08, C09 (4-vertex star tree, β = 0), C10
 (K₄ 3-coloring closed-walk survival vs no global section), C11, C15, C16, C17,
 and Part 4's minimal 3-history Clock vs Spin underdetermination witness.
 Zero Mathlib, zero sorry, zero dmit, zero custom axioms.
-AuthorityEffect: None.
 -/
 
 /-

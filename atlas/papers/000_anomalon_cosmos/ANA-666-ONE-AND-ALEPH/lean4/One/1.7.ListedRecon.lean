@@ -4,22 +4,11 @@ import One.«1.0.Core»
 set_option autoImplicit false
 
 /-!
-# One.Kernel.Listed — Choice-Free Listed Reconstruction & ReportBoundary Harvest
+# Listed reconstruction
 
-AuthorityEffect: None. GenesisEffect: None.
-
-Absorbs `PreMssnListed` (`ListedHistorySummary.lean`) and the four non-duplicate
-theorems from `Anomalon.ANA001.ReportBoundary` directly into `One.Kernel`:
-- `recon`: first-match constructive decoder on any listed carrier with `DecidableEq R`.
-- `listed_history_report_criterion`: `recon` succeeds on `xs` iff `FiberConstantOn xs pi need`.
-- `recon_eq_none_iff`: off-image reports are refused with `none`.
-- `o_blocks_recon`: any `One.Kernel.O` witness in `xs` blocks `recon`.
-- `listed_factors_iff_fiberConstant`: on a completely listed carrier with a default `q₀ : Q`,
-  `Factors pi need ↔ FiberConstant pi need` constructively (zero `Classical.choice`).
-- `shadow_quotient_descent_iff_fiber_invariance` (delegates to `realized_fiber_decode_iff`).
-- `shadow_coarsening_cannot_repair_collision` (delegates to `O_blocks_factors` + `postprocess_preserves_O`).
-- `shadow_augmentation_must_separate_collision`.
-- `shadow_derived_augmentation_cannot_repair_collision`.
+Search a supplied history list for the first matching report. Fiber constancy
+makes the selected answer independent of the representative; reports outside
+the listed image return `none`.
 -/
 
 namespace One.Kernel

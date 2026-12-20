@@ -5,17 +5,10 @@ import One.«3.1.NormalFormCountermodels»
 set_option autoImplicit false
 
 /-!
-# PR #1509 adversarial regression controls
+# Differential audit regression controls
 
-AuthorityEffect: None. These controls do not restate the audited theorems
-as their own evidence: each item instantiates on concrete tables/states,
-checks executable values with `#guard`/`decide`, and proves the negation
-of the natural false strengthening (totality, uniqueness, clause-dropping,
-receipt-carries-authority, …). Where a control is only a projection or an
-`rfl`, the comment says so; those are the merely-definitional items.
-
-Compile (Lean 4.33.0, against the staged package mirror):
-  lake env lean One/DifferentialAudit/RegressionControls.lean
+Finite controls test the boundary and failure cases of the results
+consolidated from PR #1509.
 -/
 
 namespace ClosureControls

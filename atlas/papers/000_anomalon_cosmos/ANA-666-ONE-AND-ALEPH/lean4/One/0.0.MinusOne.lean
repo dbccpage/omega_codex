@@ -1,57 +1,12 @@
 import Init
 
 /-!
-# MinusOne.lean — The Missing Primitive Beneath the Dual Triad
+# Minus One
 
-Zero-axiom constructive Lean 4 core (`Init` only, no Mathlib, no `sorry`, no `funext`,
-no `propext`, no `Classical.choice`, no `Quot.sound`, no `omega`).
-AuthorityEffect: None.
-
-## 3-Round RBG Adversarial Audit Summary
-
-* **Round 1 (Red → Blue → Green):**
-  - *Red attack on draft `CutSystem`*: (1) `CutSystem.Inc := True` was vacuous and never used
-    by the testbed theorems (`R`, `D3`, `scopeObstruction` bypassed the primitive);
-    (2) `GluePath` omitted symmetry, smuggling in a directed reachability preorder instead of
-    endpoint components; (3) pure positive-cut tokens cannot state `g3_not_transitive`
-    (`¬ D 10 11 ∧ ¬ D 11 12 ∧ D 10 12`) without either an ambient carrier or an ad hoc marker.
-  - *Blue repair*: Upgrade to **Port-Linked Polarized Confrontation** (`Confrontation`),
-    whose primitive data are exhibited confrontation tokens `Tok`, two typed static port roles
-    (`Role.adm`, `Role.dem`), an exhibited two-valued verdict (`Polarity.hit | .miss`), and an
-    explicitly declared port-gluing relation `Glue : Port Tok → Port Tok → Prop`.
-    Endpoint recovery (`LocusEq`) is explicitly priced as the reflexive-symmetric-transitive
-    closure of `Glue`, and `g3`'s middle locus (`11`) is recovered natively from the glued ports
-    of the two exhibited `miss` tokens — no container and no isolated marker hack.
-  - *Green verification*: `singleWitness`, `g3System`, `scopeSystem`, and Lawvere self-pairing
-    are all instantiated natively as `Confrontation` values.
-
-* **Round 2 (Red → Blue → Green):**
-  - *Red attack on gluing stratification & additive falsifier*:
-    (1) Must separate *wiring identity* (`LocusEq`) from *observational indistinguishability*
-    (`¬ HasHit`), and isolate the exact gluing tiers separating `singleWitness`, `scopeSystem`,
-    `g3System`, and Lawvere's diagonal;
-    (2) Draft §5.4 Falsifier 2 compared `(1, 1, 0)` vs `(1, 0, 0)`, which do NOT have identical
-    cut support (`{e0, e1}` vs `{e0}`), invalidating the equal-support falsifier.
-  - *Blue repair*:
-    (1) Prove the 4-tier gluing stratification:
-        - Tier 0 (`Unlinked`): `singleWitness` (`Δ_support = 2`, asymmetric, refutes symmetric apartness).
-        - Tier 1 (`RolePreserving`): automatically implies `IrreflHit`; hosts `scopeSystem`
-          (Projection Obstruction) and `bipartiteTable` (full cover, no Lawvere diagonal).
-        - Tier 2 (cross-role `dem ↔ adm` with `IrreflHit`): hosts `g3System` (non-transitive `¬ HasHit`).
-        - Tier 3 (`SelfPairing` + `Polarity.flip`): breaks `RolePreserving`/`IrreflHit` to unlock
-          `confrontation_lawvere_missing_image` (and categorifies to `PointedMagmoidalDiag`).
-    (2) Repair Falsifier 2 over `Z3` on the 3-cycle `C3`: `omegaExact = (z1, z2, z0)` vs
-        `omegaNonExact = (z1, z1, z0)` have **identical nonzero cut support `{i0, i1}`**, yet
-        `omegaExact` is exact (`d0`-coboundary) while `omegaNonExact` is non-exact (`d1 ≠ 0`).
-  - *Green verification*: Constructive biconditional bridge (`bridge_decidable_rep_iff`) plus
-    `constant_report_induces_projection_obstruction`, plus 3-patch LGGR (`I = 6`, All-Green)
-    and 2-edge coupled carrier soundness (nontrivial `K_e`, All-Green → `I = 0`).
-
-* **Round 3 (Red → Blue → Green):**
-  - *Red attack on kernel & axiom hygiene*: Eliminate all Mathlib tactics, `simp` over `Prop`,
-    `omega`, `funext`, and `Quot`; verify every finite case split and `Int.natAbs` elimination
-    reduces definitionally in Lean 4's core kernel.
-  - *Blue/Green lock*: Master audit theorem `minusOne_master_audit` and `#print axioms` census.
+Confrontation tokens carry two port roles, a verdict, and a declared gluing
+relation. Locus equality is the reflexive, symmetric, transitive closure of
+gluing. The examples separate that equality from observational agreement
+and show that equal cut support can conceal different cohomology classes.
 -/
 
 set_option autoImplicit false

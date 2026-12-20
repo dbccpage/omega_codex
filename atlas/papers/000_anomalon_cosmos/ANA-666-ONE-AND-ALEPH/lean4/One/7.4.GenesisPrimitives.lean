@@ -10,7 +10,6 @@ Extracted with full fidelity from 19L57G1:
 - lean4/Derivation/Apartness.lean
 
 Classification: Genesis Foundation Substrate.
-AuthorityEffect: None.
 -/
 
 
@@ -65,7 +64,6 @@ Extracted with full fidelity from 19L57G1:
 - lean4/Derivation/LadderGeneral.lean
 
 Classification: Genesis Foundation Substrate.
-AuthorityEffect: None.
 -/
 
 
@@ -101,7 +99,6 @@ Extracted with full fidelity from 19L57G1:
 - lean4/Derivation/ControllerCategory.lean
 
 Classification: Genesis Foundation Substrate.
-AuthorityEffect: None.
 -/
 
 
@@ -144,7 +141,6 @@ Extracted with full fidelity from 19L57G1:
 - lean4/Derivation/Constitution.lean
 
 Classification: Object-language core and metatheoretic apparatus.
-AuthorityEffect: None.
 -/
 
 
@@ -258,7 +254,6 @@ Extracted with full fidelity from 19L57G1:
 - lean4/Derivation/Completion.lean
 
 Classification: Autonomous tree exploration, branch quotienting, and evidence ledgers.
-AuthorityEffect: None.
 -/
 
 
@@ -320,7 +315,6 @@ Extracted with full fidelity from 19L57G1:
 - lean4/Derivation/Breaking.lean
 
 Classification: Genesis Foundation Substrate.
-AuthorityEffect: None.
 -/
 
 
@@ -353,7 +347,6 @@ Extracted with full fidelity from 19L57G1:
 - lean4/Derivation/ObsDescent.lean
 
 Classification: Genesis Foundation Substrate.
-AuthorityEffect: None.
 -/
 
 
@@ -399,7 +392,6 @@ Extracted with full fidelity from 19L57G1:
 - lean4/Derivation/PresentationNaturality.lean
 
 Classification: Genesis Foundation Substrate.
-AuthorityEffect: None.
 -/
 
 
@@ -438,7 +430,6 @@ Extracted with full fidelity from 19L57G1:
 - lean4/Derivation/ContactKernel.lean
 
 Classification: Genesis Foundation Substrate.
-AuthorityEffect: None.
 -/
 
 
@@ -493,7 +484,6 @@ Extracted with full fidelity from 19L57G1:
 - lean4/Derivation/PrimitiveCats.lean
 
 Classification: Metatheory apparatus & formal mathematical spine.
-AuthorityEffect: None.
 -/
 
 
@@ -587,7 +577,6 @@ Extracted with full fidelity from 19L57G1:
 - lean4/Derivation/DiffInterface.lean
 
 Classification: Dynamic passage apparatus & active obstruction calculus.
-AuthorityEffect: None.
 -/
 
 
@@ -693,7 +682,6 @@ Extracted with full fidelity from 19L57G1:
 - lean4/Derivation/TraceAlgebra.lean
 
 Classification: Transition monoid, trace calculus, and DDC operational alphabet.
-AuthorityEffect: None.
 -/
 
 
@@ -773,7 +761,6 @@ Extracted with full fidelity from 19L57G1:
 - lean4/Derivation/Constitution.lean
 
 Classification: Refusal semantics, world models, and metatheoretic boundaries.
-AuthorityEffect: None.
 -/
 
 
@@ -838,7 +825,6 @@ Extracted with full fidelity from 19L57G1:
 - lean4/Derivation/IsoCanon.lean
 
 Classification: Genesis Foundation Substrate.
-AuthorityEffect: None.
 -/
 
 
@@ -875,7 +861,6 @@ Extracted with full fidelity from 19L57G1:
 - lean4/Derivation/Completion.lean
 
 Classification: Genesis Foundation Substrate.
-AuthorityEffect: None.
 -/
 
 
@@ -917,7 +902,6 @@ Extracted with full fidelity from 19L57G1:
 - lean4/Derivation/BoundaryCancellation.lean
 
 Classification: Simplicial calculus and homological boundary algebra.
-AuthorityEffect: None.
 -/
 
 
@@ -970,7 +954,6 @@ Extracted with full fidelity from 19L57G1:
 - lean4/Derivation/Inertia.lean
 
 Classification: Genesis Foundation Substrate.
-AuthorityEffect: None.
 -/
 
 
@@ -998,7 +981,6 @@ Extracted with full fidelity from 19L57G1:
 - lean4/Derivation/TraceAlgebra.lean
 
 Classification: Genesis Foundation Substrate.
-AuthorityEffect: None.
 -/
 
 
@@ -1032,7 +1014,6 @@ Extracted with full fidelity from 19L57G1:
 - lean4/Derivation/CountTransport.lean
 
 Classification: Genesis Foundation Substrate.
-AuthorityEffect: None.
 -/
 
 
