@@ -1,5 +1,5 @@
 /-
-  Aleph/Foundation/PortGluing.lean
+  Aleph/PortGluing.lean
   Ledger IDs: M01 (local records do not determine incidence),
   M02 (binary port gluing represents finite chains),
   M03 (orientation obstruction separating traversal `L+` from comparison `L-`).

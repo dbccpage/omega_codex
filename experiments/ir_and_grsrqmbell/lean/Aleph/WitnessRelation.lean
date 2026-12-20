@@ -1,5 +1,5 @@
 /-
-  Aleph/Comparison/WitnessRelation.lean
+  Aleph/WitnessRelation.lean
   Ledger IDs: W06 (ordinary relational composition forgets repeated-variable identity),
   W07 (support-indexed witness composition via natural join),
   W08 (natural-join associativity),

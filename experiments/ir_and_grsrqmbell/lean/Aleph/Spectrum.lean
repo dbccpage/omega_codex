@@ -1,5 +1,5 @@
 /-
-  Aleph/Exhaustion/Spectrum.lean
+  Aleph/Spectrum.lean
   Ledger IDs: E05 (Minkowski addition of exhaustion spectra),
   E06 (additivity of minimum and maximum exhaustion depths).
   Core Lean 4 only (`import Init`). Zero `sorry`, zero `admit`, zero custom axioms.

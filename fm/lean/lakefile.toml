@@ -992,3 +992,18 @@ roots = ["GenesisAtlas.Ch01_GroundAndDiff", "GenesisAtlas.Ch02_FibersAndU1", "Ge
 name = "AnomalonRelationEvidence"
 srcDir = "ProofChecks"
 roots = ["Research.UnnamedStructure.C1.Mutants", "Research.UnnamedStructure.C2.Mutants", "Research.UnnamedStructure.C3.Mutants", "Research.UnnamedStructure.C4.Mutants", "Research.UnnamedStructure.C5.Mutants", "Research.UnnamedStructure.C6.Mutants", "Research.UnnamedStructure.C6.ReviewMutants"]
+
+# Replay the ANA-666 ledger and comparison sources in place.
+[[lean_lib]]
+name = "OneIrLedgerSources"
+srcDir = "../../atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4"
+roots = ["One.«3.3.IrLedgerCore»", "One.«3.4.IrLedgerCounterexamples»"]
+
+[[lean_lib]]
+name = "TwoShipMemorySource"
+srcDir = "../../experiments/ir_and_grsrqmbell/lean"
+roots = ["Aleph.TwoShipMemory"]
+
+[[lean_lib]]
+name = "IndependentComparison"
+roots = ["Aleph.«0.2.3.1.9.IndependentComparison»"]
