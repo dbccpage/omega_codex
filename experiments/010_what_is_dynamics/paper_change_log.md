@@ -4,6 +4,12 @@
 
 ---
 
+## Consolidation — U0, dynamics, and relational clocks
+
+- Integrated the supplied consolidated reading into the paper and claim ledger, preserving the existing claim IDs and continuous derivations. Added HJ-08 for the quadratic clock defect and endpoint collision, with positive clock increments for the rational minimization.
+- Added finite coordinate-test, restricted-direction, two-edge momentum, quadratic action, shear, and translation witnesses to the existing Lean module. The supplied coordinate proof needed two corrections for Lean 4.33.0.
+- Verified with `/workspace/work/lean-4.33.0/bin/lean HamiltonJacobi.lean` from `lean4/` (exit 0). The 26 printed public theorem audits contain no `sorryAx` or custom axioms; six are axiom-free and the others use standard Lean axioms. Continuous calculus and rational optimization remain paper-level.
+
 ## 2026-12-15 — Relational defect and image custody
 
 - The v5 sheets now live under `_images/v5/`. The recorded manifest hashes were not recomputed.
