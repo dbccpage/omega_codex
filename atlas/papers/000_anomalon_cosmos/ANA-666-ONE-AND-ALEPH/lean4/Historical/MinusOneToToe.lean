@@ -5259,8 +5259,7 @@ theorem tilted_chsh_quantum_nonneg {K V : Type} {R : OrderedCommRing K}
   rw [tilted_chsh_sos_identity Q] at hNonneg
   exact hNonneg
 
-/-- Theorem 2C (Refutation of the Broken TOE Sample `(20, 20, 20, -10)` at Scale 25):
-    No quantum CHSH realization of any dimension can satisfy `5*E = (4, 4, 4, -2)`. -/
+/-- A `QuantumCHSH` realization in a `GramSpace` cannot have `5E = (4, 4, 4, -2)`. -/
 theorem broken_toe_chsh_impossible {K V : Type} {R : OrderedCommRing K}
     {G : GramSpace R V} (Q : QuantumCHSH R G)
     (h00 : R.mul (R.ofInt 5) Q.E00 = R.ofInt 4)
@@ -5402,17 +5401,52 @@ inductive SampleBox where
   | brokenToeNS
   | prBox
 
-/-- Single-party marginal biases `(⟨A0⟩, ⟨A1⟩, ⟨B0⟩, ⟨B1⟩)` — all uniform (`0`). -/
+/-- Single-party biases at scale 5. The quantum row is computed from the matrices. -/
 def marginalReport : SampleBox → Int × Int × Int × Int
+  | .pythagoreanQuantum =>
+    (tr4 (mul4 rho2 (kron A0_5 I2)) / 2, tr4 (mul4 rho2 (kron A1_5 I2)) / 2,
+     tr4 (mul4 rho2 (kron I2 B0_5)) / 2, tr4 (mul4 rho2 (kron I2 B1_5)) / 2)
   | _ => (0, 0, 0, 0)
 
-/-- Scale-25 joint correlators `(E00, E01, E10, E11)`. -/
+/-- Scale-25 joint correlators in order `(E00, E01, E10, E11)`. -/
 def jointCorr25 : SampleBox → Int × Int × Int × Int
   | .product            => (0, 0, 0, 0)
   | .sharedCoin         => (25, 25, 25, 25)
-  | .pythagoreanQuantum => (15, 20, 20, -15)
+  | .pythagoreanQuantum =>
+    (tr4 (mul4 rho2 (kron A0_5 B0_5)) / 2, tr4 (mul4 rho2 (kron A0_5 B1_5)) / 2,
+     tr4 (mul4 rho2 (kron A1_5 B0_5)) / 2, tr4 (mul4 rho2 (kron A1_5 B1_5)) / 2)
   | .brokenToeNS        => (20, 20, 20, -10)
   | .prBox              => (25, 25, 25, -25)
+
+/-- The trace calculations give the quantum sample's two reports.
+The factor of two in the traces comes from the normalization of `rho2`. -/
+theorem pythagorean_sample_from_matrices :
+    marginalReport .pythagoreanQuantum = (0, 0, 0, 0) ∧
+    jointCorr25 .pythagoreanQuantum = (15, 20, 20, -15) := by
+  obtain ⟨ha0, ha1, hb0, hb1⟩ := pyth_zero_marginals
+  obtain ⟨h00, h01, h10, h11, _⟩ := pyth_correlators_and_score
+  constructor
+  · simp only [marginalReport, ha0, ha1, hb0, hb1]
+    decide
+  · simp only [jointCorr25, h00, h01, h10, h11]
+    decide
+
+/-- Realizability at the supplied scale in the given Gram model. -/
+def GramRealizesScaled {K V : Type} {R : OrderedCommRing K} (G : GramSpace R V)
+    (scale : Int) (corr : Int × Int × Int × Int) : Prop :=
+  let (a, b, c, d) := corr
+  ∃ Q : QuantumCHSH R G,
+    R.mul (R.ofInt scale) Q.E00 = R.ofInt a ∧
+    R.mul (R.ofInt scale) Q.E01 = R.ofInt b ∧
+    R.mul (R.ofInt scale) Q.E10 = R.ofInt c ∧
+    R.mul (R.ofInt scale) Q.E11 = R.ofInt d
+
+theorem broken_sample_not_gram_realizable {K V : Type} {R : OrderedCommRing K}
+    (G : GramSpace R V) :
+    let (a, b, c, d) := jointCorr25 .brokenToeNS
+    ¬ GramRealizesScaled G 5 (a / 5, b / 5, c / 5, d / 5) := by
+  rintro ⟨Q, h00, h01, h10, h11⟩
+  exact broken_toe_chsh_impossible Q h00 h01 h10 h11
 
 /-- Non-Cartesian composition obstruction: uniform marginals cannot factor joint correlations
     (separating Cartesian product from both LHV shared coin and two-qubit quantum box). -/
@@ -5465,6 +5499,8 @@ theorem pythagorean_two_qubit_rational_realization :
 #print axioms broken_toe_chsh_impossible
 #print axioms pythagorean_two_qubit_rational_realization
 #print axioms marginals_do_not_factor_joint
+#print axioms pythagorean_sample_from_matrices
+#print axioms broken_sample_not_gram_realizable
 
 end Target5QuantumBoundary
 
