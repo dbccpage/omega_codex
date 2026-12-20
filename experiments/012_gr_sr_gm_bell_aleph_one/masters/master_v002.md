@@ -1,3 +1,6 @@
+
+> **Editorial audit (2026-12-20).** The scalar-square theorem requires the explicit hypothesis that K[T] is a field (or an integral domain). Dimension two alone is insufficient: diag(1,-1) over Q is a counterexample. All embedded Lean snippets are uncompiled unless a separate execution receipt is supplied. PROVED in prose does not mean Lean-verified.
+
 # master_v002.md
 
 One external round. Quotient averaging rejected. Degree indexing aligned with \(\mathcal P_d\) and \(K_d\). No unfinished Lean declarations.
@@ -16,7 +19,7 @@ Let \(K\) be a field with
 Then
 \[
 \boxed{\;
-T^2=\eta I,\quad \eta\in\{\pm1\},\quad
+K[T]\text{ is a field},\quad T^2=\eta I,\quad \eta\in\{\pm1\},\quad
 \dim_K K[T]=2
 \;\Longrightarrow\;
 T^2=-I.
@@ -369,7 +372,7 @@ Here \(r_2(f)=0\), \(K=V\), \(R=V\), \(\psi=0\), \(q|_R\ne0\), hence \(A=\varnot
 \[
 n=2,\qquad f(x,y)=xy.
 \]
-Then \(r_2(f)=0\), \(R=V\), \(\dim R=2\), and
+Then \(r_2(f)=0\), \(K=V\), \(R=0\), \(\dim R=0\), and
 \[
 Z_f=2^{(2+2)/2}(-1)^0=2.
 \]
@@ -387,119 +390,11 @@ f(x)=\sum_{S\subseteq[n]}c_Sx_S.
 \]
 Let \(f_j\) denote the homogeneous degree-\(j\) component.
 
-### 3.1 Exact linear characterization of \(K_d(f)\)
+### 3.1 Sparse ANF discovery — corrected boundary
 
-For every \(j\ge d+1\) and direction \(a\),
-\[
-D_af_j\in\mathcal P_{j-1}.
-\]
-If \(a\in K_d(f)\), then \(D_af_j\in\mathcal P_{d-1}\). Since \(j-1\ge d\), the top homogeneous part of \(D_af_j\) must vanish:
-\[
-\partial_af_j=0.
-\]
-Conversely, if \(\partial_af_j=0\) in the Boolean ANF, then in any basis beginning with \(a\), the variable corresponding to \(a\) does not occur in \(f_j\); hence
-\[
-D_af_j=0.
-\]
-Therefore
-\[
-\boxed{\;
-K_d(f)
-=
-\bigcap_{j=d+1}^{\deg f}
-\{a:\partial_af_j=0\}.
-\;}
-\qquad\textbf{PROVED}
-\]
-Because \(a\mapsto\partial_af_j\) is linear,
-\[
-\boxed{\;
-r_d(f)
-=
-\dim_{\mathbb F_2}
-\operatorname{span}
-\left\{
-\partial_i f_j:
-1\le i\le n,\ d<j\le\deg f
-\right\}.
-\;}
-\qquad\textbf{PROVED}
-\]
+For degree at most d+1, the degree-d component of D_a f is the contraction of the top homogeneous ANF by a. Its vanishing is equivalent to membership in K_d. Thus the rank of the matrix of partial derivatives of f_{d+1} computes r_d in polynomial time in the sparse input size in this restricted case.
 
-In particular, if \(\deg f=d+1\), then
-\[
-\boxed{\;
-K_d(f)=
-\ker\!\left(a\mapsto\partial_a f_{d+1}\right),
-\qquad
-r_d(f)
-=
-\dim_{\mathbb F_2}
-\operatorname{span}\{\partial_i f_{d+1}\}.
-\;}
-\qquad\textbf{PROVED}
-\]
-
-### 3.2 Sparse ANF algorithm
-
-Input:
-\[
-\operatorname{supp}(f)\subset\{(S,c_S)\}.
-\]
-For every monomial \(x_S\) with \(|S|>d\), form
-\[
-\partial_i x_S=x_{S\setminus\{i\}}\qquad(i\in S).
-\]
-Build the \(\mathbb F_2\)-matrix whose columns are the \(n\) polynomials
-\[
-\partial_i f_{>d}
-:=
-\sum_{\substack{S\ni i\\ |S|>d}}c_Sx_{S\setminus\{i\}}.
-\]
-Then
-\[
-\boxed{\;
-r_d(f)=\operatorname{rank}_{\mathbb F_2}
-\bigl(\partial_1 f_{>d},\dots,\partial_n f_{>d}\bigr).
-\;}
-\qquad\textbf{PROVED}
-\]
-
-The number of generated monomial incidences is at most
-\[
-M_d(f)=
-\sum_{S\in\operatorname{supp}(f),\,|S|>d}|S|.
-\]
-Gaussian elimination over \(\mathbb F_2\) runs in time polynomial in \(n\) and \(M_d(f)\), without truth-table expansion.
-
-\[
-\boxed{\;
-\text{Discovery of }K_d(f),r_d(f)\text{ from sparse ANF is polynomial.}
-\;}
-\qquad\textbf{PROVED}
-\]
-
-Distinguish:
-\[
-\boxed{\;
-\text{discovery cost}\ne\text{evaluation cost}.
-\;}
-\]
-Discovery returns the linear subspace \(K_d(f)\), its codimension \(r_d\), and a decomposition \(f=p+h\circ L\). Evaluation of \(Z_f\) still costs
-\[
-\boxed{\;
-2^{r-s}\operatorname{poly}(n,\text{evaluation of }h).
-\;}
-\]
-
-Arithmetic circuits and succinct interaction descriptions remain distinct:
-\[
-\boxed{\;
-\text{Exact discovery of }K_d(f)\text{ from arbitrary circuits is OPEN.}
-\;}
-\]
-
----
+For arbitrary degree the proposed simultaneous homogeneous derivative test is REFUTED. For d=2 take f=x1*x2*x3*x4+x1*x3*x4 and a=(1,1,0,0) only as a candidate for testing; a concrete counterexample to the converse is f=(x1*x2+x1*x3+x2*x3)*x4*x5, a=(1,1,1,0,0). All directional formal partials cancel, but D_a f=x4*x5. For d=2 this is not degree <=1. Hence the derivative matrix does not characterize K_d in general. Exact sparse-ANF discovery beyond the degree-(d+1) case remains OPEN here. The complement proof of r_d=codim K_d is unaffected.
 
 ## 4. Adversarial black-box query complexity
 
@@ -871,13 +766,13 @@ n_{i+1}<n_i\iff K_2(f_i)\ne0 & \textbf{PROVED}\\
 r_2(f_{i+1})\le r_2(f_i) & \textbf{PROVED}\\
 \text{Fixed points} & K_2(f)=0\quad\textbf{PROVED}\\
 \text{Minimal fixed countermodel} & x_1x_2x_3\quad\textbf{CHECKED}\\
-K_d(f)=\cap_{j>d}\ker(\partial_a f_j) & \textbf{PROVED}\\
-r_d(f)=\dim\operatorname{span}\{\partial_i f_j:j>d\} & \textbf{PROVED}\\
-\text{Sparse-ANF discovery of }K_d,r_d\text{ is polynomial} & \textbf{PROVED}\\
+K_d(f)=\cap_{j>d}\ker(\partial_a f_j) & \textbf{REFUTED as stated}\\
+r_d(f)=\dim\operatorname{span}\{\partial_i f_j:j>d\} & \textbf{REFUTED as stated}\\
+\text{Sparse-ANF discovery of }K_d,r_d\text{ is polynomial} & \textbf{REFUTED as stated}\\
 \text{Circuit/succinct discovery} & \textbf{OPEN}\\
 \text{Black-box query complexity of }F(h)\text{ on }A & |A|\quad\textbf{PROVED}\\
 \text{Black-box lower bound}\Rightarrow\text{circuit hardness} & \textbf{REFUTED}\\
-\text{Lean }K_d\text{ subspace formalization} & \textbf{PROVED in file}\\
+\text{Lean }K_d\text{ subspace formalization} & \textbf{UNCOMPILED}\\
 \text{Lean upper rank theorem} & \textbf{OPEN}\\
 \text{Lean quadratic marginalization closure} & \textbf{OPEN}
 \end{array}
@@ -885,14 +780,7 @@ r_d(f)=\dim\operatorname{span}\{\partial_i f_j:j>d\} & \textbf{PROVED}\\
 
 ### Next obstruction
 
-The sparse-ANF discovery problem is closed:
-\[
-\boxed{\;
-K_d(f)=\text{common kernel of }\partial_a f_{>d},
-\qquad
-r_d(f)=\operatorname{rank}(\partial_i f_{>d})_{i=1}^n.
-\;}
-\]
+General sparse-ANF discovery remains OPEN; the degree-(d+1) case is established above.
 
 The next obstruction is now:
 \[
