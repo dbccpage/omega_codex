@@ -1,3 +1,6 @@
+
+> **Editorial audit (2026-12-20).** The scalar-square theorem requires the explicit hypothesis that K[T] is a field (or an integral domain). Dimension two alone is insufficient: diag(1,-1) over Q is a counterexample. All embedded Lean snippets are uncompiled unless a separate execution receipt is supplied. PROVED in prose does not mean Lean-verified.
+
 ## 0. Clean-up verdict
 
 The documents contain a large amount of material that is either false, imprecise, or conditional. The main corrections are:
@@ -290,7 +293,7 @@ It is not selected by Hodge degree preservation alone, not by signed middle-degr
 | $T(\ker P)\subseteq\ker P\iff PT=\bar TP$ | Descent criterion for linear readouts. |
 | $r(P,T)=\operatorname{rank}(P,PT)-\operatorname{rank}P$ | Minimal one-step readout lift cost. |
 | $T^2=(-1)^k\varepsilon I$ under $(WT)^T=WT,\ T^TWT=\varepsilon W$ | Wedge reciprocity forces square $\pm I$. |
-| $\dim_{\mathbb Q}\mathbb Q[T]=2,\ -1\notin(\mathbb Q^\times)^2\Rightarrow T^2=-I$ | Corrected cyclotomic field-extension condition. |
+| $\mathbb Q[T]\text{ is a field},\ T^2\in\{\pm I\},\ \dim_{\mathbb Q}\mathbb Q[T]=2,\ -1\notin(\mathbb Q^\times)^2\Rightarrow T^2=-I$ | Corrected cyclotomic field-extension condition. |
 | $F\wedge F=2(af-be+cd)vol$ in 4D | Plücker simplicity is one quadratic condition on bivectors. |
 | $J^TWJ=-W\Rightarrow W(JF,JF)=-W(F,F)$ | Automatic 2-hinge simplicity in four dimensions. |
 | $\star^2=(-1)^{k(n-k)+Q}I$ | Hodge-square formula; four dimensions special only after fixing $k=2$. |
@@ -588,7 +591,7 @@ Corrected statement:
 
 \[
 \boxed{\;
-T^2=\eta I,\ \eta\in\{\pm1\},
+\mathbb Q[T]\text{ field},\quad T^2=\eta I,\ \eta\in\{\pm1\},
 \quad \dim_{\mathbb Q}\mathbb Q[T]=2,
 \quad -1\notin(\mathbb Q^\times)^2
 \;\Longrightarrow\;
@@ -605,7 +608,7 @@ Status ledger:
 \begin{array}{c|c}
 \text{Claim} & \text{Status}\\ \hline
 \dim \mathbb Q[T]=2\Rightarrow T^2=-I & \textbf{REFUTED}\\
-T^2\in\{\pm I\},\ \dim\mathbb Q[T]=2,\ -1\notin\mathbb Q^{\times 2}\Rightarrow T^2=-I & \textbf{PROVED}
+\mathbb Q[T]\text{ field},\ T^2\in\{\pm I\},\ \dim\mathbb Q[T]=2,\ -1\notin\mathbb Q^{\times 2}\Rightarrow T^2=-I & \textbf{PROVED}
 \end{array}
 \]
 
@@ -680,30 +683,7 @@ and therefore
 \operatorname{rank}L\ge \operatorname{codim}K_d(f).
 \]
 
-Upper bound. Put \(K=K_d(f)\), choose any linear quotient map
-\[
-L:V\twoheadrightarrow V/K ,
-\]
-and define
-\[
-H_K(x)=\sum_{k\in K}f(x+k)\in\mathbb F_2.
-\]
-Then \(H_K(x+k_0)=H_K(x)\) for every \(k_0\in K\). Hence \(H_K=h\circ L\) for a unique \(h:V/K\to\mathbb F_2\).
-
-Let \(p=f+H_K\).
-- If \(K=\{0\}\), then \(p=0\in\mathcal P_d\).
-- If \(K\ne\{0\}\), then \(|K|\) is even and
-  \[
-  p(x)=\sum_{k\in K}D_kf(x).
-  \]
-  Each summand lies in \(\mathcal P_{d-1}\), so \(p\in\mathcal P_{d-1}\subseteq\mathcal P_d\).
-
-Thus
-\[
-f=p+h\circ L,
-\qquad
-\operatorname{rank}L=\operatorname{codim}K_d(f).
-\]
+Upper bound. Choose a linear complement \(V=K_d(f)\oplus U\). In adapted Boolean ANF coordinates \((k,u)\), each basis difference in a K-direction has degree at most \(d-1\). Hence every monomial involving a K-coordinate has degree at most d. Set \(h(u)=f(0,u)\), \(p(k,u)=f(k,u)+h(u)\), and \(L(k,u)=u\). Then \(p\in\mathcal P_d\) and rank L = codim K. The former quotient-average argument is REFUTED: for f=x1*x2*x3 on four variables, K=span(e4), the average is zero and p has degree three.
 
 ### 1.3 Filtration characterization
 
@@ -1049,7 +1029,7 @@ No general compression below \(2^{r-s}\) is proved when \(h\) is completely arbi
 
 ## 4. Lean 4
 
-Dependency: `Mathlib`. No `sorry`, no custom axioms. The file below is an uncompiled formalization source; no build receipt is claimed.
+Dependency: `Mathlib`. Historical incomplete draft: seven sorry placeholders; not a verified proof. Its K d denotes mathematical K_(d+1); the rank and upper-bound declarations are not valid receipts. See v002 for the corrected indexing and complement proof. The file below is an uncompiled formalization source; no build receipt is claimed.
 
 ```lean
 import Mathlib
@@ -1106,9 +1086,7 @@ theorem I_Tsqrt2_independent
   have h00 : (M2Q.smul a M2Q.I + M2Q.smul b Tsqrt2).a00 = 0 := by
     rw [h]; rfl
   simp [M2Q.smul, M2Q.I, Tsqrt2, M2Q.zero] at h10 h00
-  exact ⟨by
-    have : (b : Rat) = 0 := h00
-    simpa [this] using h10, h00⟩
+  exact ⟨h00, h10⟩
 
 /-! ## Finite differences over an F₂-vector space -/
 
@@ -1470,7 +1448,7 @@ T^2=2I,\quad T^2\ne -I & \textbf{CHECKED by finite matrix algebra}\\
 D_{a+b}=D_a+D_b+D_aD_b & \textbf{PROVED}\\
 K_d(f)\le V & \textbf{PROVED}\\
 r_d(f)=n-\dim K_d(f) & \textbf{PROVED in paper; Lean source supplied}\\
-\text{Quotient-average upper construction} & \textbf{PROVED in paper; Lean proof still to be compiled}\\
+\text{Quotient-average upper construction} & \textbf{REFUTED; replaced by complement proof}\\
 \text{Full Lean build} & \textbf{OPEN / uncompiled}
 \end{array}
 \]
