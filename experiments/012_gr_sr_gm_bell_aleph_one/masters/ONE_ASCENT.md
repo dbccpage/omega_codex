@@ -1,48 +1,21 @@
-# One → physics: first ascent
+# One → physics: canonical ownership
 
-Source: [One](../../../atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4/One).
-Bridge: One/9.0.PhysicsAscent.lean. Status: written, not kernel checked.
+No physical necessity claimed. Phase 0 removes the six provisional declarations from One/9.0.PhysicsAscent.lean. Its replacement exports existing canonical APIs; it does not promise signature compatibility with the provisional names.
 
-| Stage | Existing One source | Next mathematical obligation |
+| Removed declaration | Disposition | Owner or replacement |
 |---|---|---|
-| 0 | 0.0.MinusOne, 0.1.PreGenesisBridge | Oriented witness; do not assume symmetric apartness |
-| 1 | 1.0.Core, 8.0.WitnessedDifference | O(p,f;x,y) = (p(x)=p(y) and f(x)≠f(y)); joint fibers |
-| 2 | 1.6.DemandRelativeElimination | Future observational equivalence; legal updates |
-| 3 | 5.0–5.3 arithmetic | Explicit admissions for counting, signed differences, localization |
-| 4 | 2.2.Transport, 7.2.GenesisGluingAndBell | Local comparison, cycle holonomy, positive gluing obstruction |
-| 5 SR | 5.3.GaussianRationals | Hermitian matrices and determinant-preserving normalized congruence |
-| 6 QM | 6.0.MssnAlgebraAndQuantum, 7.2.GenesisGluingAndBell | Gaussian amplitudes, positive effects, tensor composition |
-| 7 GR | 2.2.Transport, 8.0.WitnessedDifference | Soldering, metric compatibility, hinge curvature, stationary action |
-| 8 | master_v001/v002 | Exact residual rank and signed aggregation; independent computational branch |
+| mark_obstruction | DELETE_DUPLICATE | fm/lean/Aleph/0.0.0.0.3.Obstruction.lean: Aleph.Obstruction.O, O_blocks_factors, occasion_obstruction (related specialization, not identical signature) |
+| joint_descent | ALREADY_OWNED | fm/lean/Aleph/0.2.3.1.3.FiberDescent.lean: Aleph.Discovery.FiberDescent.factors_iff_fiberConstant (Nonempty demand hypothesis); 0.0.0.0.4.Refinement.lean: Aleph.Refinement.Joint |
+| future_update | DELETE_DUPLICATE | fm/lean/Aleph/1.2.0.0.46.SummarySufficiency.lean: OmegaCodex.Reasoning.SummarySufficiency.summaryClosed_iter (related unary closure; exact word-update owner still OPEN) |
+| clockCost | DELETE_DUPLICATE | fm/lean/Math/MathematicalPhysics/VirtualWork.lean: HamiltonNoether.twoEdgeKineticAction |
+| clock_collision | DELETE_DUPLICATE | 010_what_is_dynamics/HamiltonJacobi.lean: endpoint_collision_unequal_quadratic_cost (staging owner, migration pending; not a canonical receipt) |
+| odd_transport | DELETE_DUPLICATE | fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean: Aleph.CyclePeriod.nonzero_period_not_exact (integer cycle obstruction, not identical Boolean signature) |
 
-## First new witness
-Coarse endpoint p(u,v)=u+v; demand A(u,v)=u²+v².
-p(1,1)=p(0,2)=2, A(1,1)=2≠4=A(0,2).
-Thus endpoint-only history cannot recover quadratic cost.
-With admitted positive durations h,k and quadratic cost:
-u²/h+v²/k−(u+v)²/(h+k)=(ku−hv)²/[hk(h+k)].
-Zero iff equal rates. This does not select the quadratic action.
+These dispositions remove redundant provisional witnesses, not prove equivalence of different signatures. No new canonical theorem is admitted in this commit.
 
-## Parallel branches
-SR: H=tI+xσx+yσy+zσz; det H=t²−x²−y²−z².
-For A over Q(i) with det A=d positive rational, H↦AHA†/d preserves determinant.
-Admission: Hermitian readout, congruence symmetry; not forced by a mark.
-QM: amplitude sum distinguishes phase collisions; positivity and composition separate.
-Existing Bell negative mass theorem is not a derivation of Born probabilities.
-GR: T_e transport; H_cycle ordered product. Nonidentity obstructs path-independent transport.
-Curvature is not yet metric curvature. Admit soldering and compatible connection before Regge action.
-In n dimensions hinge degree n−2; equality with transverse degree 2 iff n=4.
-Dimension selection conditional. Regge action S=Σ A_h ε_h; variation requires Schläfli identity and admitted geometry.
+SR: Hermitian readout and normalized congruence are admitted; canonical determinant owner audit OPEN.
+QM: amplitude composition and positivity are separate admissions; Born necessity OPEN.
+GR: local transport is not metric soldering; Einstein dynamics OPEN.
+Dynamics: quadratic cost is admitted, not selected by endpoint obstruction.
 
-## Master corrections required
-The main-branch v002 still states the false unrestricted sparse ANF derivative criterion.
-Use actual finite differences D_a f, not directional formal derivatives.
-For d=2, f=(x1x2+x1x3+x2x3)x4x5 and a=(1,1,1,0,0),
-formal derivative vanishes but D_a f=x4x5. The reverse implication also fails after adding (x1+x2+x3)x4x5.
-The scalar-square theorem requires K[T] to be a field, not merely dimension two.
-Do not import historical master Lean snippets as certified declarations.
-
-## Next executable target
-Reuse SnGaussRat operations to construct Hermitian 2×2 determinant and prove congruence identity.
-Then use the same scalar algebra for amplitude norms, and the same transport composition for local frames.
-No global carrier, continuum limit, physical law, or TOE is asserted by this bridge.
+Remaining One implementations are staging, not certified shims. Existing reverse source registration OneIrLedgerSources in fm/lean/lakefile.toml needs separate migration. Lean build and axiom audit UNEXECUTED.
