@@ -1043,3 +1043,18 @@ Full matrix algebra M_d(Q(i)): every Q(i)-linear derivation is inner; adjoint co
 Evidence: HJ-05/DYN-06 source logs report VirtualWork 12 public theorems (4 axiom-free), HamiltonJacobi 26 (6 axiom-free; earlier 12). Not independently replayed. Continuous calculus is PAPER. No physical laws, Born probabilities, Bell correlations or Everett interpretation follow from marks alone.
 
 Canonical source package: [010_what_is_dynamics](../010_what_is_dynamics/paper.md), [claim ledger](../010_what_is_dynamics/paper_claim_ledger.md), [relational clock](../010_what_is_dynamics/relational_clock_action.md). Retain the three separate demands: least-cost recurrence, stationary action, actual-history action recovery.
+
+
+## 10. RGB receipt corrections (December 20)
+
+PAPER: withdraw CR-21. For disjoint unit vectors f,g in L1, an isometry F into Hilbert space, translated so F(0)=0, gives a=F(f), b=F(g), c=F(f+g). Norms squared are 1,1,4; ||a-b||²=4 forces b=-a. Then ||c-a||²+||c+a||²=2, contradicting the parallelogram value 10. The linear norm counterexample 8≠4 is separate.
+
+OP-06 remains open in general; finite witnesses are source receipts. OP-02 corrected acceleration is (v²/b) sqrt(cos²θ+1/sin²θ) on the admitted domain. OP-07 full bearing vectors (0,1,0) and (sinθ,0,cosθ) always differ; cosθ≠0 is only needed for elevation separation. OP-09 per-point and stepwise drift bounds are distinct (4ε and 2ε for the second difference).
+
+Finite report order: N realized reports allow at most N−1 consecutive strict improvements. The transition entering a repeated report need not itself fail (A,B,A with A>B). Equal latency endpoints do not imply constant intermediate reports (A,B,A); alternating reports at lag two refute detection of every intermediate change. No authorized-step bound follows from staleness alone. A budget bound requires every improvement to consume a positive integer budget unit, not the converse.
+
+Joint adequacy: f factors through (q1,q2) iff constant on joint fibers; separate fiber constancy is stronger. Appending f itself is a trivial completing extension, not a minimality theorem.
+
+CHSH local boundary: eight deterministic assignments win exactly three of four constraints, and each context is won by six of those eight. Cyclic group order N must be positive, including k=1 in the reported 2k−2≤N criterion. R-1 exact two-coverage already closed in §8.1.
+
+Attached audit reports 346 exact checks and 245 mutation controls, Cabello enumeration 4^9, entropy enclosures and Q8 counts; these are SOURCE-RECEIPT for this integration, not independently executed. Raw archive preserved. No new Lean verification.
