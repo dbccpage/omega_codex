@@ -374,7 +374,7 @@ n=2,\qquad f(x,y)=xy.
 \]
 Then \(r_2(f)=0\), \(K=V\), \(R=0\), \(\dim R=0\), and
 \[
-Z_f=2^{(2+2)/2}(-1)^0=2.
+Z_f=2^{(2+0)/2}(-1)^0=2.
 \]
 \[
 \textbf{CHECKED}
@@ -394,7 +394,20 @@ Let \(f_j\) denote the homogeneous degree-\(j\) component.
 
 For degree at most d+1, the degree-d component of D_a f is the contraction of the top homogeneous ANF by a. Its vanishing is equivalent to membership in K_d. Thus the rank of the matrix of partial derivatives of f_{d+1} computes r_d in polynomial time in the sparse input size in this restricted case.
 
-For arbitrary degree the proposed simultaneous homogeneous derivative test is REFUTED. For d=2 take f=x1*x2*x3*x4+x1*x3*x4 and a=(1,1,0,0) only as a candidate for testing; a concrete counterexample to the converse is f=(x1*x2+x1*x3+x2*x3)*x4*x5, a=(1,1,1,0,0). All directional formal partials cancel, but D_a f=x4*x5. For d=2 this is not degree <=1. Hence the derivative matrix does not characterize K_d in general. Exact sparse-ANF discovery beyond the degree-(d+1) case remains OPEN here. The complement proof of r_d=codim K_d is unaffected.
+For arbitrary degree the simultaneous homogeneous derivative test is REFUTED in both directions. Set d=2, a=(1,1,1,0,0), f=(x1*x2+x1*x3+x2*x3)*x4*x5. All directional formal partials vanish but D_a f=x4*x5. Conversely g=f+(x1+x2+x3)*x4*x5 has D_a g=0 but its degree-three directional partial is x4*x5. The top-degree contraction remains a necessary condition.
+
+### 3.2 Exact descending kernel algorithm (PROVED)
+
+For d>=1, m=deg f, start H=V. For j=m-1 down to d, maintain deg(D_a f)<=j for all a in H. The map a -> [D_a f]_j is linear on H: the cross term D_a D_b f has degree <=j-1. Evaluate on a basis of H and replace H by its kernel. At termination H=K_d(f). For m<=d the loop is empty.
+
+Exact coefficient formula:
+\[
+[x_T]D_af=\sum_{S\supsetneq T}c_S\prod_{i\in S\setminus T}a_i.
+\]
+Vanishing for all |T|>=d is equivalent to membership. Expanding sparse monomials costs at most 2^m terms each, so bounded-degree sparse discovery is polynomial; unrestricted sparse-input polynomial complexity remains OPEN. No general lower bound follows from the counterexamples.
+
+Lean indexing: Kd d uses Nat subtraction and is intended only for d>=1; Kd 0 is not the mathematical zero-degree kernel. The Submodule construction, not its tautological inclusion in top, is the closure witness. The matrix square witness alone does not formalize dimension two; independence of I,T follows from diagonal and lower-left entries respectively.
+
 
 ## 4. Adversarial black-box query complexity
 
