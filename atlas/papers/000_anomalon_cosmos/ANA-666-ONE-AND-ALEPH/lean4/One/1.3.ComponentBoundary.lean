@@ -1,19 +1,10 @@
 import Init
 
 /-!
-# Component boundary
+# Component boundaries
 
-AuthorityEffect: None.
-
-Five module paths. `flatten` joins component text with `.` and forgets
-whether a component was quoted. `parent` drops the last component and
-fixes the empty path. On these five paths, `flatten` lands in four
-displays, and the only collision is `abc` with `aQuoted`. One application
-of `parent` separates that pair. Agreement of `flatten` on the first four
-iterates of `parent` is equality, so the stable partition has five classes.
-
-This file does not identify a Lean module resolver. Quoted components,
-package identity, search paths, and ambiguous imports stay outside it.
+Flattening module components loses the distinction between quoted dots and
+component separators. Parent selection exposes that loss.
 -/
 
 namespace AlephIR.ComponentBoundary

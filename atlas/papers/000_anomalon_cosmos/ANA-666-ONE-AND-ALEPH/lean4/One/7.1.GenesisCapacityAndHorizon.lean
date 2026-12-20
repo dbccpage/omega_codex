@@ -10,19 +10,9 @@ namespace Aleph.Models.Genesis
 
 namespace Ch03
 /-!
-# Chapter 3 — `S(n)` Witness Tower, `MSS-N` Grammar & Sharp Capacity
+# Witness towers and capacity
 
-Core Lean 4 (`Init` only, zero `sorry`, zero custom `axiom` declarations,
-zero `Classical.choice`) recomposition of:
-1. Sense (a) wire section–retraction, demand accounting, pre-repair `SnCarrier`
-   defects (`WDP-P001-019`), and `AnswerTransport` off-image bits;
-2. Sense (b) `S_2` action vs. free-monoid alphabet separation (`unequal_fin_monoids_not_iso`,
-   replacing historical `Classical.choice` constructively);
-3. Mandatory anti-inflation refutations (`TFQ-0520` Postnikov `pi0` tower mismatch,
-   `MSS-2 ≠ S(2)` & `1 + g + 3g^2` mismatch, inert `snImport`/`mssnImport` depth `0`);
-4. Hardened `Stage`, `LawfulLift` (`retract_off_image_none`, `zeroCost_surj`, `forget_rep`),
-   external `Resolves`, 3-way `EvolutionStep`, constructive `fin_pigeonhole`, sharp capacity
-   `HasCapacity` lower bound, Cantor diagonal, and exponential `pow2` backlog growth.
+Finite witness towers and sharp capacity for the declared grammar.
 -/
 
 
@@ -578,18 +568,12 @@ theorem sn_import_does_not_derive_apart (box : ImportBox) (_h : box.status = .op
     ∃ (X : Type) (A : X → X → Prop), EmptyApart A ∧ box.status = .openStatus :=
   ⟨Unit, fun _ _ => False, fun _ _ hf => hf, _h⟩
 
-/-! ## 3.4 Deduplicated Against `Aleph.Capacity` (`1.1.Aleph`) & `Aleph.Capacity.Policies` (`1.10.TowerPolicies`)
+/-!
+## Capacity owners
 
-Duplicate definitions and theorems already owned by `Aleph.Capacity` and
-`Aleph.Capacity.Policies` (`Stage`, `LawfulLift`, `Resolves`, `ExtensionClass`,
-`EvolutionStep`, `WitnessTower`, `HasCapacity`, `fin_pigeonhole`,
-`no_zeroCost_lift_unit_to_bool`, `oracle_sum_cheat_blocked_by_zeroCost_surj`,
-`rule1_elimination_nonvacuous`, `repCompat_blocks_obstruction_resolution`,
-`eliminate_not_minimalLift`, `minimalLift_rules_out_zero_cost`,
-`minimalLift_cost_unique`, `capacity_lower_bound_of_resolves`,
-`cantor_no_surjection`, `pow2`, `pow2_ge_succ`, `frugal_delta`) are imported
-from their canonical owners. Only the unique boundary witnesses from `Ch03` §3.4
-are retained below, stated directly over those owners. -/
+The general capacity and policy results are in `Aleph.Capacity` and
+`Aleph.Capacity.Policies`.
+-/
 
 open Aleph.Capacity
 open Aleph.Capacity.Policies (pow2 pow2_ge_succ)
@@ -654,17 +638,10 @@ end Ch03
 
 namespace Ch04
 /-!
-# Chapter 4 — Dynamic Horizon, One-Copy Complementarity & Endogenous Self-Improvement
+# Dynamic horizon
 
-Core Lean 4 (`Init` only, zero `sorry`, zero custom `axiom` declarations,
-zero `Classical.choice`) recomposition of:
-1. Dynamic static-predictor refusal and exact depth-`(T + 1)` adaptive lookahead separation
-   (`SameReportTree ↔ obsTrajectory`);
-2. One-copy bit-erasing complementarity (`no_adaptive_strategy_recovers_both_complementary_bits`,
-   `disturb_strategy_collision`, `disturb_no_xor_recovery`);
-3. Endogenous self-improvement unlocking legal internal actions (`endogenous_self_improvement_unlocks_A`)
-   while leaving invariant structural limits intact (`structural_limit_B_survives_all_self_improvement`)
-   and mirror pooling blind to handedness (`mirror_pooling_cannot_recover_handedness`).
+One-copy complementarity and self-improvement under the declared
+horizon and observation rules.
 -/
 
 

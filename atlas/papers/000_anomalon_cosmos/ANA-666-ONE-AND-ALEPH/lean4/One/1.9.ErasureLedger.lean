@@ -5,35 +5,11 @@ set_option autoImplicit false
 
 
 /-!
-# ANA-001 `SnAntiAdmission`: prohibition, withdrawal and readmission calculus (`Q-09`)
+# Glyph erasure and readmission (ANA-001 Q-09)
 
-Standalone `Init`-only Lean 4.35.0 module inside `SnPresentation`.
-`AuthorityEffect: None`.
-
-A glyph ledger over a finite declared universe of glyphs. Each glyph has one status:
-`absent`, `admitted`, `withdrawn`, or `prohibited`. Four events act on the ledger:
-
-| Event | Applies when | Effect |
-|---|---|---|
-| `admit g` | `g` absent and its dependencies admitted | `g` admitted, fresh stock + 1 |
-| `withdraw g` | `g` admitted, not protected, no admitted glyph depends on it | `g` withdrawn |
-| `prohibit g` | `g` absent or withdrawn | `g` prohibited |
-| `readmit g` | `g` withdrawn and its dependencies admitted | `g` admitted, fresh stock unchanged |
-
-Every other case is refused with a typed `Refusal`, and a refusal leaves the ledger unchanged.
-
-Results on these declared rules only:
-
-- `withdrawal_reversible_prohibition_permanent`: a withdrawn glyph can be readmitted at zero
-  fresh-glyph cost; a prohibited glyph stays prohibited under every event sequence.
-- `run_preserves_closed`: every admitted glyph keeps its dependencies admitted.
-- `run_keeps_protected`: an admitted protected glyph stays admitted.
-- `run_accounting`: admitted count + withdrawn count ≤ cumulative fresh stock.
-- `admit_live`, `withdraw_live`, `readmit_live`, `prohibit_live`: per-event counts, stated with
-  `Aleph.Capacity.surviving`.
-- `demand_erasure_is_not_satisfaction`: withdrawing a demand does not satisfy it.
-
-This is one declared calculus. It does not show that these are the only reasonable rules.
+Withdrawal permits readmission at zero fresh cost. Prohibition is permanent.
+The ledger tracks dependencies, protected glyphs, and cumulative stock.
+Refusals preserve the ledger, and withdrawing a demand leaves it unsatisfied.
 -/
 
 namespace Aleph.Erasure.AntiAdmission

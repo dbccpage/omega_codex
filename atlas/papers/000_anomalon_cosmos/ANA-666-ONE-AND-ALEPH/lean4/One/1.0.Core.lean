@@ -4,18 +4,9 @@ import Std.Data.HashMap
 set_option autoImplicit false
 
 /-!
-# OneAleph — Unified `One`, `Aleph`, and `AlephIR` System
+# One
 
-* `One`:     the t-shirt compression kernel (`One.Fence`, `One.Kernel` [IR-1], `One.Dual` [IR-2]).
-* `Aleph`:   the Lean 4 development laboratory (`Dynamics`, `Algebra`, `Chains`, `Capacity`,
-             `Erasure`, `Models`, `Finite`).
-* `AlephIR`: the four-facet intermediate representation and verified bridges for absorbing
-             external Lean declarations and models into `Aleph` and compressing them to `One`.
-
-Imports only Lean core (`Init` and `Std.Data.HashMap`). Zero Mathlib, zero `sorry`, zero
-custom axioms. Run executable verification with: `lake env lean --run One.lean` from `lean4/`.
-
-AuthorityEffect: None.
+Kernel factorization, cycle obstructions, and the terms that fence their use.
 -/
 
 /-! ============================================================================

@@ -2,12 +2,9 @@ import Init
 import Init.Omega
 
 /-!
-# Aleph.Models.CodaAxiomatics — CODA Primitive Axiomatics
+# CODA primitive axioms
 
-AuthorityEffect: None. GenesisEffect: None.
-
-Consolidated from `ANA-100-CODA/ANA-110-CODA-PRIM-AXIOMATICS/lean4/`
-(8 standalone modules, 33 theorems, zero Mathlib).
+Finite checks consolidated from ANA-110-CODA-PRIM-AXIOMATICS.
 -/
 
 namespace Aleph.Models.CodaAxiomatics

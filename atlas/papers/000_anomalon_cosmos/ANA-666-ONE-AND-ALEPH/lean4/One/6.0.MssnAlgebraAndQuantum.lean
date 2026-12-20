@@ -130,7 +130,6 @@ namespace Obstruction
 /-!
 # Finite obstruction predicates and a cycle-circulation example
 
-AuthorityEffect: None. GenesisEffect: None.
 The four-gate result factors the Boolean predicate defined here. Its observation
 columns are supplied lists, not a checked partition or the full Genesis passage
 state. The cycle calculation proves non-exactness relative to the displayed d0.
@@ -266,7 +265,6 @@ namespace QuantumTransfer
 /-!
 # Exact rational representation examples and a feedforward lookup table
 
-AuthorityEffect: None. GenesisEffect: None.
 This file calculates two squared norms and checks declared rational constants.
 RatVal is an unreduced numerator/positive-denominator representation; structural
 Lean equality differs from the cross-multiplication predicate RatVal.eq.

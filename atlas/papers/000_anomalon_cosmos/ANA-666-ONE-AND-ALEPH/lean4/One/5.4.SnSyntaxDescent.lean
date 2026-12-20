@@ -9,7 +9,6 @@ namespace Aleph.Models.SnPresentation
 /-!
 # S(n) Presentation Syntax & Inductive Wire Tokens (Lean 4)
 
-AuthorityEffect: None. GenesisEffect: None.
 Typed syntax corresponding to the flat S(n) presentation grammar `sn.ebnf`.
 No wire parser or Python/Lean equivalence theorem is supplied here.
 All types are constructive and Mathlib-free.
@@ -144,7 +143,6 @@ instance : ToString SnPresentation := ⟨SnPresentation.toWire⟩
 /-!
 # S(n) Inductive Carrier Types, Survivor Dynamics & Retraction Maps (Lean 4)
 
-AuthorityEffect: None. GenesisEffect: None.
 Formalizes:
 1. Declared finite example carriers, not cardinalities inferred from 19L57G1.
 2. The epistemic distinction between presentation length and carrier cardinality.
@@ -245,7 +243,6 @@ def retractionDownMap (stage : Nat) (p : SnPresentation) : RetractOutcome :=
 /-!
 # S(n) Core Theorems & Epistemic Invariants (Lean 4)
 
-AuthorityEffect: None. GenesisEffect: None.
 Formalizes under the declared constructive definitions:
 1. Ground demarcation: the supplied example carrier at index zero is empty.
 2. Dual Ledger Independence: active survivor count s_n differs from cumulative history ledger |H_n|; at S(4), s_4 = 0 while |H_4| = 5.
@@ -347,32 +344,12 @@ theorem old_image_base (n : Nat) (p : BasePresentation) :
        rw [ite_true_of (nat_beq_self n)])
 
 /-!
-# S(n) Off-Image Refusal Completeness (Lean 4)
+# Off-image refusal for the S(n) carrier
 
-AuthorityEffect: None. GenesisEffect: None.
-
-`SnTheorems.old_image_base` is the positive half of the retraction law:
-on the image of `sectionLift n`, `retractionDownMap n` is a left inverse.
-This file supplies the domain restriction that the deposit ledger row
-WDP-P001-019 names as open: `retractionDownMap n` accepts nothing except
-section images, so `nonDescent` means exactly "off the image".
-
-Scope: the pinned education `SnCarrier` model (`BasePresentation`,
-`sectionLift`, `retractionDownMap`) and nothing else. Nothing here concerns
-carrier cardinalities, OB-1, or any S(n) tower beyond the five base shapes.
-
-Statements:
-1. `accepted_only_from_section`: an accepted outcome exhibits a base
-   presentation `b` with `p = sectionLift n b` and `q = b.toPresentation`.
-2. `nonDescent_iff_off_image`: refusal exactly when `p` is no section image.
-3. `sectionLift_injective`: the witness `b` is unique.
-4. `retraction_stage_strict`: a lift at stage `m ≠ n` is refused by `r_n`.
-5. `inImage_iff`: a `Bool` image test computed from the syntax alone.
-
-Axiom note. `SnTheorems.old_image_base` is proved by `decide_eq_true`, not by
-`beq_self_eq_true` (`Nat.instLawfulBEq` was the `Classical.choice` dependency).
-`old_image_base'` below is that same argument, so these corollaries do not
-call the old proof.
+The retraction accepts exactly the section image in the five-shape
+`SnCarrier` model. It rejects other stages and gives a decidable image
+test. `old_image_base'` uses `decide_eq_true` to avoid the choice
+dependency of `Nat.instLawfulBEq`.
 -/
 
 

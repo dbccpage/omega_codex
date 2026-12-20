@@ -5,19 +5,10 @@ namespace Aleph.Models.Genesis
 
 namespace Ch05
 /-!
-# Chapter 5 — Finite Obstruction Calculus, Multi-Observer Gluing & Cyclic Monodromy
+# Finite gluing and monodromy
 
-Core Lean 4 (`Init` only, zero `sorry`, zero custom `axiom` declarations,
-zero `Classical.choice`) recomposition of:
-1. Local pairwise edge validity vs. global 3-cycle coloring failure and partial
-   translation coherence (`PartialTranslation`, `Coherent`, `PartialMatching`);
-2. Linear-code fiber shrinkage (`evenParity`), path cochain determination, and
-   sender-view conflict chromaticity (`K = 2` needing `3` tags);
-3. Multi-observer family adequacy (`JointAdequate` while each observer is locally
-   obstructed) and cyclic `+1 mod 3` monodromy collapsing inhabited carriers;
-4. Constructive common carrier quotient (`faithful_iff_noDrift`), cover-refinement
-   invariance (`cover_refinement_preserves_drift`), flat positive control, and discrete
-   `H¹(C₃; ℤ/2)` and `ℤ` coboundary exactness vs. triangle obstruction `(2, 2, 2)`.
+Local compatibility, multi-observer gluing, and cyclic transport
+obstructions on the declared finite carriers.
 -/
 
 
@@ -624,17 +615,12 @@ end Ch05
 
 namespace Ch06
 /-!
-# Chapter 6 — Signed Bell Reconstructions, PR Negative Mass & Five `14/5` Objects
+# Signed Bell reconstructions
 
-Core Lean 4 (`Init` only, zero `sorry`, zero custom `axiom` declarations,
-zero `Classical.choice`) recomposition of:
-1. Nonnegative global weight tables (`finite_chsh_bound`: `-2·W ≤ S ≤ +2·W`) and
-   local PR-box realization vs. global non-existence (`pr_box_no_global_distribution`);
-2. Tight signed negative-mass lower bound (`pr_box_signed_negative_mass_lower_bound`:
-   `W ≤ 2·N`) and constructive tightness witness (`codexSignedPR`: `W = 16`, `N = 8`);
-3. Strict five-way separation of distinct `14/5` CHSH objects (Q2 receipt tuple,
-   isotropic tuple, §19.11 tuple, Wigner tuple, and cleared `decide` integer
-   comparisons `14 > 2*5`, `14*14 < 8*25` without claiming Hilbert/Tsirelson attainment).
+The PR example has no nonnegative global distribution. Its signed
+negative-mass bound is attained by `codexSignedPR`. The five equal-score
+`14/5` examples separate report tuples and integer checks; their uses
+depend on the corresponding model terms.
 -/
 
 

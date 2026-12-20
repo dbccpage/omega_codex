@@ -1,46 +1,10 @@
 /-
-DemandRelativeElimination.lean
+# Demand-relative elimination
 
-Compiled in the aggregate `lake build` at the pinned toolchain
-(leanprover/lean4:v4.33.0); see CONSOLIDATION_LEDGER.md for the receipt.
-The earlier UNCOMPILED header was stale and has been removed.
-
-Trust base: `Init` only (no `Std`, no Mathlib). Uses Lean's standard
-classical choice / decidability axioms (`Classical.choice`, `propext`,
-`Quot.sound`) where explicitly needed for quotient representatives and
-retraction witness selection. No `sorry`, `admit`, new axioms, `unsafe`,
-or `native_decide`.
-
-Repairs incorporated over the prior Kimi draft:
-  * F01 / F02: Added `BoolTerms.NegFree`, proved `monotone_negFree`,
-    and corrected `negation_obstruction`.
-  * F03: Fixed reversed observational equality direction in
-    `finite_contractA_iff_contractB`.
-  * F04 (+ hidden predicate `∈` bugs in `Five`): Replaced all `∈`/`∉`
-    on predicates (`C → Prop`, `(Fin q → Fin q) → Prop`) with direct
-    predicate application.
-  * F05: Fixed `BoolTerms.usesX` and `BoolTerms.usesY` to inspect both
-    children of binary constructors.
-  * F06 (+ hidden precedence bug): Replaced overstated `oneEval` comment
-    with exact `oneEval_and_eq_or` theorem and parenthesized `(x && y) ≠ (x || y)`.
-  * F07: Defined `FinQuot.proj` on reachable states
-    `(x : X) → Reach step A x → Fin q`, handling empty reachable carriers
-    (`q = 0`) uniformly without uninhabited `Fin 0` projections.
-  * F08: Fixed `#eval` namespace references (`DRE.run`).
-  * F09 + Section 4: Added complete generic executable discovery engine
-    (`DRE.Exec`) with constructive exact reachability, partition refinement,
-    quotient saturation with retained-word witnesses, independent total
-    certificate verifiers, and conservative F1-F6 classification.
-  * Section 5: Formalized the compressed monoid-cardinality proof
-    (`monoid_surj_implies_quotientRealizable`) alongside the abstract
-    periodicity rigidity theorems (`membership_recovery`,
-    `closure_inv_of_local_period`, `membership_recovery_of_finite_order`).
-  * Additional hidden Lean 4 elaboration bugs fixed: `Evidence` candidate
-    coverage invariant (`possible_mem_candidates`), `Five.no_least`
-    predicate-vs-list mismatch (`LeastP`), `Five.insufficient_C`,
-    `IntegerBoundary.sufficient_recoding` / `no_retraction`,
-    `List.eq_nil_of_append_eq_nil_left`, `classical` tactic, and
-    `finite_contractA_iff_contractB` tuple projection.
+Reachability and partition refinement are executable. The quotient and
+retraction results use the standard classical axioms where they select
+witnesses. `FinQuot.proj` takes a reachability witness, which also handles
+the empty reachable carrier. See `CONSOLIDATION_LEDGER.md` for provenance.
 -/
 import Init
 

@@ -6,20 +6,10 @@ namespace Aleph.Models.Genesis
 
 namespace Ch07
 /-!
-# Chapter 7 — Authorization Incompleteness, Capability Triad & Open-Terms Depth
+# Authorization and open terms
 
-Core Lean 4 (`Init` only, zero `sorry`, zero custom `axiom` declarations,
-zero `Classical.choice`) recomposition of:
-1. Report-only authorization inadequacy (`split_fiber_blocks_total_authorization`) and
-   class-relative terminalization (`AIT-G5c`, keeping `OWE-4264` & `TFQ-0330` `OPEN`
-   alongside a positive finite closed Boolean fixture);
-2. Finite-memory arena schedules (`Arena`, `Budget`, `Schedule`), exact 4-resource
-   agent capability boundary (`agent_exact_boundary`: `2 < n ∧ gate = true ∧ 2 ≤ slots ∧ 1 ≤ t`),
-   and unanchored constant-grant replay defeat (`agent_replay_no_grant`);
-3. Open-terms history-dependent interfaces (`HistoryInterface`), permanent inability under
-   step invariants (`persistent_inability`), non-certifiability of indefinitely open alternatives,
-   and exact bounded-address exhaustion threshold (`witness_exhaustion_by_D_iff`);
-4. Three-way separation of `Know`, `Accomplish`, and `Justifiably Certify` (`CapabilityTriad`).
+Finite authorization obstructions and the capability triad under
+supplied terms.
 -/
 
 
@@ -896,20 +886,10 @@ end Ch07
 
 namespace Ch08
 /-!
-# Chapter 8 — Direct Typed Interface into the Witnessed Difference Programme (`06_wdp`)
+# Witnessed difference interface
 
-Core Lean 4 (`Init` only, zero `sorry`, zero custom `axiom` declarations,
-zero `Classical.choice`) recomposition of:
-1. `WD2` finite Moore-machine horizon equivalence (`related_refl`, `related_symm`,
-   `related_trans`, `related_mono`, `word_kernel_agreement`, `factored_report_preserves_related`,
-   `unfactored_report_splits_r0`);
-2. `WDP-CH14` / `WDP-CH15` five-field `AuthorityPacket`, single-presentation collapse
-   (`same_presentation_same_output`), and the four-step authority refusal chain;
-3. `GEN-WDP-73` bounded arena count `1 + 15 + 495 + 4 * C(22, 4) = 29771`;
-4. `TFQ-0581` `Int` affine classifier (`classifyThickenedAffine`) and exact linear
-   covering inequality `L ≤ N * (2 * eps)` (preserving the open ceiling boundary);
-5. `TFQ-0570` constant-true Boolean jurisdiction split, `TFQ-0566` irreflexive cut
-   equivalence, `TFQ-0555` four antisymmetry theorems, and the explicit open-frontier export.
+Typed transports into the witnessed difference results
+and their stated terms.
 -/
 
 

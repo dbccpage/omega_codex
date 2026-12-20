@@ -1,94 +1,13 @@
 import Init
 
 /-!
-# MinusOneToTOE.lean — Complete Constructive Synthesis:
-# `? → MinusOne → One → Aleph → PrimitiveDifference → Lift/Forget → Cohomology/LGGR → TOE`
+# Constructive synthesis
 
-Zero-axiom constructive Lean 4 core (`Init` only; zero Mathlib, zero `sorry`,
-zero `axiom`, zero `propext`, zero `funext`, zero `Classical.choice`, zero `Quot.sound`,
-zero `omega`). Every theorem reduces purely inside Lean 4's core kernel.
-
-AuthorityEffect: None. Genesis: None.
-
-## Architectural Spine & Priced Admission Ledger
-
-```text
-  ? (Sub-MinusOne)     : PreMark.Read (Yoneda before tokens), EmptyCarrier vs Mark
-        │                + 4 Joint-Minimality Ablation Theorems (F02 resolved)
-        ▼
-  MINUS ONE            : Port-Linked Polarized Confrontation (Tok, Role, Polarity, Glue)
-        │                + F01 Exclusive-Verdict Repair & 4-Way Epistemic Audit
-        │                + F03 Metalanguage Scope Fence & Rehousing Invariance
-        │                + Confrontation Representation & Uniqueness Theorem
-        ▼
-  ONE (IR-1)           : Exact Functorial Bridge (`bitConfrontation_obstruction_iff_kernelO`)
-        │                + O_blocks_factors, Joint minimal repair, AuthIncompleteness
-        │                + Lawvere MissingImage vs ProjectionObstruction & Magmoidal Diag
-        ▼
-  ALEPH (IR-3 / IR-4)  : Rule polarity (removeObstruction | addStructure),
-        │                Myhill–Nerode Future closure, SymbolGame refusal PartialSection,
-        │                Constructive fin_pigeonhole → forced minimal lift (Capacity),
-        │                ProductLoss (Algebra), Deductive Closure & Safety (Erasure)
-        ▼
-  PRIMITIVE DIFFERENCE : Pointed Initiality of d2 (from singleWitness), 9-axis separations,
-        │                Apartness Schema Prices (Cotrans ↔ WLEM, Stable ↔ DNE),
-        │                DiffObs / ZeroRel & LU non-injectivity
-        ▼
-  LIFT / FORGET &      : Free Lift–Forget Word NF (L^m ∘ F^n), noPair, lf_loss,
-  COHOMOLOGY / LGGR      Arithmetic Obstruction–Lift Ladder (Tally → Signed.Diff → Ratio),
-        │                Z3 Equal-Support Falsifier, Diff.norm C3 Exactness & IR-1 ≠ IR-2,
-        │                3-Patch LGGR (All-Green, I=6) & Coupled Soundness (All-Green → I=0)
-        ▼
-  TOE (TOEV0 + Fence)  : Relativistic path reunion (3²+4²=5², ¬ fits 10 6),
-                         Contextual CHSH excess (70 - 50 = 20), Odd-loop F2 sign defect,
-                         Noncommuting coupled operator (comm = (-80, 0)),
-                         Quantum X/Z order control (XZ = -ZX), 5-class Loss audit,
-                         Two-end floor ≠ Nat-indexed Hilbert host,
-                         Typed Physical Obligations & Certificate ≠ Authority Firewall.
-```
-
-## 3-Round RBG Adversarial Audit Summary
-
-* **Round 1 (Red → Blue → Green) — Sub-MinusOne (`?`), F01, F02, F03, & Representation:**
-  - *Red attacks*:
-    - (F01) Old `PrimitiveProjectionObstruction` allowed a single clashing locus (`HasHit ∧ HasMiss`)
-      to spoof a projection obstruction without two distinct loci.
-    - (F02) Joint minimality of `(Tok, Role, Polarity, Glue)` had never been proved.
-    - (F03) Avoiding a carrier of individuals still uses `Tok : Type u` in the host metalanguage.
-    - (Rep) Needed the Confrontation Representation Theorem to prove expressive adequacy and
-      uniqueness up to presentation equivalence.
-  - *Blue repairs*:
-    (1) Placed `PreMark.Read` + `EmptyCarrier`/`Mark` at `?` strictly below `MinusOne`, and proved
-        four ablation theorems (`ablation_no_tok`, `ablation_single_role`, `ablation_no_polarity`,
-        `ablation_no_glue`).
-    (2) Exposed F01 via `incoherent_self_clash_spoofs_raw_collision`, defined `ExclusiveHit`/`ExclusiveMiss`,
-        proved `coherent_no_clash`, and upgraded `PrimitiveProjectionObstruction` so it unconditionally
-        forces `¬ LocusEq S.Glue a₁ a₂` (`primitive_obstruction_forces_distinct_loci`).
-    (3) Formalized `ConfrontationIso` rehousing invariance (F03) and proved the constructive
-        Confrontation Representation & Uniqueness Theorem (`canonical_sound_and_complete`,
-        `canonical_covers_supported`, `confrontation_representation_unique`, `redundant_token_invisible`).
-  - *Green verification*: All 4 epistemic states, 4 gluing tiers, and uniqueness compile with zero axioms.
-
-* **Round 2 (Red → Blue → Green) — Exact Bridges `MinusOne → One → Aleph → PrimDiff → Lift/Forget → TOE`:**
-  - *Red attacks*:
-    (1) Need an exact biconditional functorial bridge between `MinusOne` and `One.Kernel`.
-    (2) `Aleph.Capacity.fin_pigeonhole` and `One.Dual.Cycle.ir1_does_not_determine_ir2` in source files
-        used `omega`, `funext`, and `Classical.choice`; rewriting on `↔` via `rw` silently introduces `propext`.
-    (3) `PointedRelations.d2_initial` used `funext` via `hom_ext`.
-  - *Blue repairs*:
-    (1) Built `bitConfrontation π q` and proved `bitConfrontation_obstruction_iff_kernelO` (zero axioms).
-    (2) Eliminated `omega`, `funext`, `Classical.choice`, and ALL `rw` over `↔` (`propext`-free!)
-        using `Iff.trans`, `dif_pos`/`dif_neg`, and canonicalized signed differences (`Diff.norm`,
-        `norm_eq_iff`, `natHalf_double`) on `C0`/`C1` triples.
-    (3) Replaced `hom_ext` with extensional `HomEq` so `singleWitnessPtd_initial` and `d2_initial`
-        require zero `funext`.
-
-* **Round 3 (Red → Blue → Green) — Kernel Hygiene, TOE Couplings, & Sovereign Firewall:**
-  - *Red attacks*: Guard against `TOEV0` pretending to derive physical GR/QM/continuum ontology or
-    laundering verification certificates into authorization.
-  - *Blue/Green lock*: Fenced `TOEV0.Target` via data-bearing `Obligation` (no default instances),
-    proved `ends_blocks_hilbert_hosts`, `certificate_gap`, `open_fiber_supplies_no_authority`,
-    and locked the entire chain in `grand_synthesis_audit` with a complete `#print axioms` census.
+This module connects witnessed distinction, projection obstruction,
+demand-relative repair, pointed initiality, and finite cohomology.
+The confrontation representation uses typed ports, explicit verdicts,
+and declared gluing. The finite TOE controls state their physical
+obligations separately from their computational certificates.
 -/
 
 set_option autoImplicit false

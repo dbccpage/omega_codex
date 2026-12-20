@@ -4,13 +4,10 @@ import One.«1.0.Core»
 set_option autoImplicit false
 
 /-!
-# Aleph.Models.WitnessedDifference — Primitive Difference, Finite Coboundary & Fiberwise Descent
+# Witnessed difference
 
-AuthorityEffect: None. GenesisEffect: None.
-
-Merged from `ANA-004-WDP/lean4/WitnessedDifference/{Difference,Descent}.lean`
-with the minimal `AddMonoid` / `AddCommGroup` dependency from
-`WitnessedDifference/Core.lean`, and bridged to `One.Kernel.{O, FiberConstant, Factors}`.
+Finite coboundary and fiberwise descent from ANA-004's
+`WitnessedDifference/Difference.lean` and `Descent.lean`.
 -/
 
 namespace Aleph.Models.WitnessedDifference
