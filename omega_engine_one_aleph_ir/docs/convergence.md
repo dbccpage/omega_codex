@@ -16,6 +16,17 @@ cargo build --locked --manifest-path src/aleph/ir/Cargo.toml
 export PYTHONPATH="$PWD/omega_engine_one_aleph_ir"
 ```
 
+Replay selects declarations by the source digest and export policy as well as
+the package, module, environment, and artifact. Standalone replay selects
+the sole matching policy per module. If several match, pass
+`--policy-sha256` from the ingestion report. Missing or mismatched inputs
+are listed by module and give a nonzero exit. Re-run ingestion once for
+older databases to record declaration-level policy membership.
+
+Replay spends its per-construction budget on unseen declarations first.
+A failed attempt is reconsidered when its evidence changes. Transient
+verification environment failures may also be retried after unseen work.
+
 A shard specification names the actual Lean executable, its pin, the source
 and compiled module roots, the ordered `LEAN_PATH` entries for proof replay,
 a source snapshot ID and the dependency snapshot. A package with external

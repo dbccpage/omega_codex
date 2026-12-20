@@ -820,8 +820,8 @@ def _artifact_hash(path: Path) -> str:
 def _module_pairs(spec: dict[str, Any]) -> list[OleanPair]:
     from .verify import _module_relpath, validate_name
 
-    sources = Path(spec["source_root"]).resolve(strict=True)
-    artifacts = Path(spec["artifact_root"]).resolve(strict=True)
+    sources = Path(spec["source_root"]).resolve()
+    artifacts = Path(spec["artifact_root"]).resolve()
     modules = spec["modules"]
     if not modules or len(modules) != len(set(modules)):
         raise ValueError("modules must be a nonempty list of unique names")
@@ -875,6 +875,34 @@ def record_build(spec: dict[str, Any], evidence: str) -> dict[str, Any]:
     }
 
 
+def _ensure_export_receipts(db: sqlite3.Connection) -> None:
+    # Older receipts did not identify policy membership at declaration level.
+    # Keep those receipts as history and certify membership by re-ingesting.
+    db.executescript("""
+        CREATE TABLE IF NOT EXISTS corpus_module_export_receipt(
+            environment_sha256 TEXT, package TEXT, module TEXT, source_sha256 TEXT,
+            artifact_sha256 TEXT, policy_sha256 TEXT, status TEXT, receipt_json TEXT,
+            PRIMARY KEY(environment_sha256,package,module,source_sha256,artifact_sha256,policy_sha256)
+        );
+        CREATE TABLE IF NOT EXISTS corpus_declaration_export(
+            decl_id INTEGER NOT NULL REFERENCES declaration(id),
+            policy_sha256 TEXT NOT NULL,
+            PRIMARY KEY(decl_id, policy_sha256)
+        );
+    """)
+
+
+def _export_member_count(db, environment, package, module, source, artifact, policy):
+    if db.execute("SELECT 1 FROM sqlite_master WHERE name='declaration'").fetchone() is None:
+        return 0
+    return db.execute("""
+        SELECT count(*) FROM declaration d JOIN module_build m ON m.id=d.module_build_id
+        JOIN corpus_declaration_export e ON e.decl_id=d.id
+        WHERE d.stale=0 AND d.superseded_by IS NULL AND d.module=? AND m.package=?
+        AND m.source_sha256=? AND m.import_closure_digest=? AND e.policy_sha256=?
+    """, (module, package, source, f"build/v1:{environment}:{artifact}", policy)).fetchone()[0]
+
+
 def ingest_shard(
     db_path: Path, spec: dict[str, Any], build: dict[str, Any], work_dir: Path,
     *, include_proofs: bool = False, max_body_nodes: int = 0, chunk_size: int = 8,
@@ -895,12 +923,7 @@ def ingest_shard(
     }
     policy = _digest(export_policy)
     with sqlite3.connect(db_path, timeout=30) as db:
-        db.execute("""CREATE TABLE IF NOT EXISTS corpus_module_receipt(
-            environment_sha256 TEXT, package TEXT, module TEXT, artifact_sha256 TEXT,
-            policy_sha256 TEXT, status TEXT, receipt_json TEXT,
-            PRIMARY KEY(environment_sha256, package, module, artifact_sha256, policy_sha256)
-        )""")
-        db.commit()
+        _ensure_export_receipts(db)
         entries = {}
         pending = []
         for pair in pairs:
@@ -924,14 +947,15 @@ def ingest_shard(
             row.update(artifact_sha256=artifact, environment_sha256=environment)
             row["stages"].append("BUILD_VERIFIED")
             prior = db.execute(
-                """SELECT receipt_json FROM corpus_module_receipt WHERE
-                   environment_sha256=? AND package=? AND module=? AND artifact_sha256=?
-                   AND policy_sha256=? AND status='INGESTED'""",
-                (environment, spec["package"], pair.module, artifact, policy),
+                """SELECT receipt_json FROM corpus_module_export_receipt WHERE
+                   environment_sha256=? AND package=? AND module=? AND source_sha256=?
+                   AND artifact_sha256=? AND policy_sha256=? AND status='INGESTED'""",
+                (environment, spec["package"], pair.module, source, artifact, policy),
             ).fetchone()
             if prior is not None:
                 cached = json.loads(prior[0])
-                if cached["source_sha256"] == source:
+                if _export_member_count(db, environment, spec["package"], pair.module,
+                                        source, artifact, policy) == cached["export"]["accepted_records"]:
                     entries[pair.module] = {**cached, "resumed": True}
                     continue
             pending.append(pair)
@@ -939,8 +963,9 @@ def ingest_shard(
         def run_batch(batch):
             provenance = {
                 pair.module: {
-                    key: entries[pair.module][key]
-                    for key in ("source_sha256", "environment_sha256", "artifact_sha256")
+                    **{key: entries[pair.module][key]
+                       for key in ("source_sha256", "environment_sha256", "artifact_sha256")},
+                    "export_policy_sha256": policy,
                 }
                 for pair in batch
             }
@@ -978,7 +1003,11 @@ def ingest_shard(
                             else:
                                 ingest_error = response.payload
                     else:
-                        ingest = {"declarations_seen": 0}
+                        response = engine_client.backfill(db_path)
+                        if response.outcome == "accepted":
+                            ingest = {"declarations_seen": 0}
+                        else:
+                            ingest_error = response.payload
                 if ingest_error is not None and len(batch) > 1:
                     for pair in batch:
                         run_batch([pair])
@@ -994,7 +1023,10 @@ def ingest_shard(
                         row["ingest_error"] = ingest_error
                     if rec["complete"]:
                         row["stages"].append("EXPORTED")
-                    if ingest and ingest["declarations_seen"] == export["records_emitted"]:
+                    member_count = _export_member_count(db, environment, spec["package"], pair.module,
+                                                        row["source_sha256"], row["artifact_sha256"], policy)
+                    if (ingest and ingest["declarations_seen"] == export["records_emitted"]
+                            and member_count == rec["accepted_records"]):
                         row["stages"].append("INGESTED")
                         row["status"] = "INGESTED"
                         row["ingest_batch"] = ingest
@@ -1003,17 +1035,17 @@ def ingest_shard(
                                    or "ingest-incomplete-or-input-changed")
                     with db:
                         db.execute(
-                            """INSERT INTO corpus_module_receipt VALUES (?,?,?,?,?,?,?)
+                            """INSERT INTO corpus_module_export_receipt VALUES (?,?,?,?,?,?,?,?)
                                ON CONFLICT DO UPDATE SET status=excluded.status,receipt_json=excluded.receipt_json
-                               WHERE corpus_module_receipt.status!='INGESTED'""",
-                            (environment, spec["package"], pair.module, row["artifact_sha256"],
-                             policy, row["status"], _canonical_json(row)),
+                               WHERE corpus_module_export_receipt.status!='INGESTED' OR excluded.status='INGESTED'""",
+                            (environment, spec["package"], pair.module, row["source_sha256"],
+                             row["artifact_sha256"], policy, row["status"], _canonical_json(row)),
                         )
 
         for start in range(0, len(pending), chunk_size):
             run_batch(pending[start:start + chunk_size])
     return {
         "package": spec["package"], "environment_sha256": environment,
-        "environment": info, "proof_policy": export_policy,
+        "environment": info, "proof_policy": export_policy, "policy_sha256": policy,
         "build_evidence": build["evidence"], "modules": list(entries.values()),
     }

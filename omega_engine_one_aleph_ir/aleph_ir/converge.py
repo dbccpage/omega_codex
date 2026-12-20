@@ -86,6 +86,8 @@ def main(argv=None):
             lane.add_argument("--include-proofs", action="store_true")
             lane.add_argument("--max-body-nodes", type=int, default=0)
             lane.add_argument("--chunk-size", type=int, default=8)
+        if command == "reconstruct":
+            lane.add_argument("--policy-sha256", help="select one recorded export policy")
         if command != "ingest":
             lane.add_argument("--limit-per-construction", type=int, default=24)
     args = parser.parse_args(argv)
@@ -107,13 +109,15 @@ def main(argv=None):
         return ingest_shard(args.db, *shard, path, include_proofs=args.include_proofs,
                             max_body_nodes=args.max_body_nodes, chunk_size=args.chunk_size)
 
-    def replay(shard, path):
-        return reconstruct_shard(args.db, *shard, path,
+    def replay(shard, path, policy_sha256=None):
+        return reconstruct_shard(args.db, *shard, path, policy_sha256=policy_sha256,
                                  limit_per_construction=args.limit_per_construction)
 
     partial = False
     if args.command == "reconstruct":
-        report = {"reconstruction": replay(shards[0], work_dir)}
+        result = replay(shards[0], work_dir, args.policy_sha256)
+        report = {"reconstruction": result}
+        partial = not result["complete"]
     else:
         reports = []
         with ThreadPoolExecutor(max_workers=1) as lane:
@@ -126,7 +130,9 @@ def main(argv=None):
                 statuses = [row["status"] for row in receipt["modules"]]
                 partial |= any(status != "INGESTED" for status in statuses)
                 if args.command == "run" and "INGESTED" in statuses:
-                    report["reconstruction"] = replay(shard, work_dir / f"shard-{i}")
+                    result = replay(shard, work_dir / f"shard-{i}", receipt["policy_sha256"])
+                    report["reconstruction"] = result
+                    partial |= not result["complete"]
                 reports.append(report)
                 if len(shards) > 1:
                     _write(args.out, {"shards": reports, "shards_requested": len(shards)})

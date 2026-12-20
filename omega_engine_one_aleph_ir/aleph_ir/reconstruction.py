@@ -13,7 +13,8 @@ import tempfile
 
 from . import engine_client
 from .corpus_pipeline import (
-    _artifact_hash, _canonical_json, _digest, _environment, _module_pairs, _sha256_file,
+    _artifact_hash, _canonical_json, _digest, _ensure_export_receipts, _environment,
+    _export_member_count, _module_pairs, _sha256_file,
 )
 from .verify import _peel_pi, _tree_const, _tree_spine, validate_name
 
@@ -203,21 +204,74 @@ def _candidate(rec, algebra):
 
 
 def _records(db, environment, package):
-    # The Rust coverage gate runs before this read. Join to the active indexed
-    # declarations and to the module-artifact list selected for this replay.
     return db.execute("""
         SELECT d.id,d.module,d.name,d.record_json,d.type_key,d.exact_key,s.coercion_stripped_key,
-               m.import_closure_digest
+               input.source_sha256,input.policy_sha256
         FROM declaration d JOIN module_build m ON m.id=d.module_build_id
         JOIN decl_structural_sig s ON s.decl_id=d.id
-        JOIN reconstruction_input input ON input.module=d.module
+        JOIN reconstruction_input input ON input.module=d.module AND input.source_sha256=m.source_sha256
+        JOIN corpus_declaration_export e ON e.decl_id=d.id AND e.policy_sha256=input.policy_sha256
+        JOIN corpus_module_export_receipt c ON c.module=input.module
+            AND c.environment_sha256=? AND c.package=m.package
+            AND c.source_sha256=input.source_sha256 AND c.artifact_sha256=input.artifact
+            AND c.policy_sha256=input.policy_sha256 AND c.status='INGESTED'
         WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind='theorem'
         AND m.package=? AND m.import_closure_digest=('build/v1:' || ? || ':' || input.artifact)
-        AND EXISTS(SELECT 1 FROM corpus_module_receipt c WHERE c.module=d.module
-            AND c.environment_sha256=? AND c.package=? AND c.artifact_sha256=input.artifact
-            AND c.status='INGESTED')
         ORDER BY d.id
-    """, (package, environment, environment, package))
+    """, (environment, package, environment))
+
+
+def _replay_inputs(db, spec, build, environment, policy_sha256):
+    accepted, rejected = {}, []
+    for pair in _module_pairs(spec):
+        module = pair.module
+        evidence = build["modules"].get(module)
+        reason = None
+        if not pair.source_path.is_file():
+            reason = "source-missing"
+        elif not pair.olean_path.is_file():
+            reason = "artifact-missing"
+        elif evidence is None:
+            reason = "build-receipt-missing"
+        else:
+            try:
+                if _sha256_file(pair.source_path) != evidence["source_sha256"]:
+                    reason = "source-digest-mismatch"
+                elif _artifact_hash(pair.olean_path) != evidence["artifact_sha256"]:
+                    reason = "artifact-digest-mismatch"
+            except OSError:
+                reason = "input-unreadable"
+        if reason is None:
+            policies = db.execute("""
+                SELECT policy_sha256,receipt_json FROM corpus_module_export_receipt
+                WHERE environment_sha256=? AND package=? AND module=? AND source_sha256=?
+                AND artifact_sha256=? AND status='INGESTED'
+                AND (? IS NULL OR policy_sha256=?)
+            """, (environment, spec["package"], module, evidence["source_sha256"],
+                  evidence["artifact_sha256"], policy_sha256, policy_sha256)).fetchall()
+            if len(policies) != 1:
+                reason = "ambiguous-export-policy" if policies else "ingest-receipt-missing"
+            else:
+                policy, receipt = policies[0]
+                members = _export_member_count(db, environment, spec["package"], module,
+                                               evidence["source_sha256"], evidence["artifact_sha256"], policy)
+                if members != json.loads(receipt)["export"]["accepted_records"]:
+                    reason = "incomplete-export-membership"
+                else:
+                    accepted[module] = (pair, evidence, policy)
+        if reason is not None:
+            rejected.append({"module": module, "status": "BLOCKED", "reason": reason})
+    return accepted, rejected
+
+
+def _attempt_priority(status, previous_evidence, current_evidence):
+    if status is None:
+        return 0
+    if status != "CHECKED" and (
+        previous_evidence != current_evidence or status == "verification_environment_failure"
+    ):
+        return 1
+    return None
 
 
 def _replay(spec, pair, jobs, out):
@@ -287,39 +341,54 @@ def _replay(spec, pair, jobs, out):
     }, "search_failure"
 
 
-def reconstruct_shard(db_path, spec, build, work_dir, *, limit_per_construction=24):
+def reconstruct_shard(db_path, spec, build, work_dir, *, limit_per_construction=24,
+                      policy_sha256=None):
     """Apply the discovered constructions and persist the proof results in the IR store."""
     if limit_per_construction < 1:
         raise ValueError("limit_per_construction must be positive")
-    coverage = engine_client.analyze_families(db_path, min_cluster=2, limit=10)
-    if coverage.outcome != "accepted":
-        raise ValueError(f"indexed inputs unavailable: {coverage.payload}")
     environment, env_info = _environment(spec)
     if build["environment_sha256"] != environment:
         raise ValueError("build manifest does not match replay environment")
-    pairs = {
-        pair.module: pair for pair in _module_pairs(spec)
-        if pair.module in build["modules"] and pair.olean_path.is_file() and pair.source_path.is_file()
-        and _artifact_hash(pair.olean_path) == build["modules"][pair.module]["artifact_sha256"]
-        and _sha256_file(pair.source_path) == build["modules"][pair.module]["source_sha256"]
-    }
     verifier = VERIFIER_SHA256
     work_dir.mkdir(parents=True, exist_ok=True)
+    db_path.parent.mkdir(parents=True, exist_ok=True)
     with closing(sqlite3.connect(db_path, timeout=30)) as db:
         db.row_factory = sqlite3.Row
+        _ensure_export_receipts(db)
+        inputs, rejected = _replay_inputs(db, spec, build, environment, policy_sha256)
+        report = {
+            "package": spec["package"], "environment_sha256": environment,
+            "verifier_sha256": verifier, "complete": not rejected,
+            "rejected_inputs": rejected,
+            "replay_inputs": [{"module": module, "source_sha256": evidence["source_sha256"],
+                               "artifact_sha256": evidence["artifact_sha256"], "policy_sha256": policy}
+                              for module, (_, evidence, policy) in inputs.items()],
+        }
+        if not inputs:
+            return dict(report, N=0, R=0, K=0, U=0, C_R=None, C_F=None, receipts=[])
+        coverage = engine_client.analyze_families(db_path, min_cluster=2, limit=10)
+        if coverage.outcome != "accepted":
+            rejected.extend({"module": module, "status": "BLOCKED", "reason": "index-incomplete"}
+                            for module in inputs)
+            return dict(report, complete=False, index_refusal=coverage.payload,
+                        N=0, R=0, K=0, U=0, C_R=None, C_F=None, receipts=[])
         db.executescript("""
-            CREATE TABLE IF NOT EXISTS reconstruction_receipt(
+            CREATE TABLE IF NOT EXISTS reconstruction_attempt(
                 verifier_sha256 TEXT, decl_id INTEGER REFERENCES declaration(id),
-                construction TEXT, status TEXT, evidence_json TEXT,
-                PRIMARY KEY(verifier_sha256, decl_id)
+                policy_sha256 TEXT NOT NULL, construction TEXT, status TEXT, evidence_json TEXT,
+                PRIMARY KEY(verifier_sha256, decl_id, policy_sha256)
             );
-            CREATE TEMP TABLE reconstruction_input(module TEXT PRIMARY KEY, artifact TEXT);
+            CREATE TEMP TABLE reconstruction_input(
+                module TEXT PRIMARY KEY, source_sha256 TEXT, artifact TEXT, policy_sha256 TEXT
+            );
         """)
-        db.executemany("INSERT INTO reconstruction_input VALUES (?,?)",
-                       [(m, build["modules"][m]["artifact_sha256"]) for m in pairs])
+        db.executemany("INSERT INTO reconstruction_input VALUES (?,?,?,?)", [
+            (module, evidence["source_sha256"], evidence["artifact_sha256"], policy)
+            for module, (_, evidence, policy) in inputs.items()
+        ])
         db.commit()
         known = {row[0] for row in db.execute(
-            """SELECT DISTINCT r.construction FROM reconstruction_receipt r
+            """SELECT DISTINCT r.construction FROM reconstruction_attempt r
                JOIN declaration d ON d.id=r.decl_id
                WHERE verifier_sha256=? AND status='CHECKED'
                AND d.stale=0 AND d.superseded_by IS NULL""", (verifier,),
@@ -352,9 +421,7 @@ def reconstruct_shard(db_path, spec, build, work_dir, *, limit_per_construction=
             if rule:
                 demand_counts[rule] += 1
 
-        jobs_by_module = defaultdict(list)
-        per_rule = Counter()
-        reused_attempts = 0
+        queued = defaultdict(lambda: ([], []))
         for row in _records(db, environment, spec["package"]):
             rec = json.loads(row["record_json"])
             telescope, goal = _peel_pi(rec["type_tree"])
@@ -373,16 +440,6 @@ def reconstruct_shard(db_path, spec, build, work_dir, *, limit_per_construction=
                                      "quotient-reduction", "quotient-soundness"}):
                 mechanisms["singleton_without_checked_construction"] += 1
                 continue
-            cached = db.execute(
-                """SELECT status FROM reconstruction_receipt
-                   WHERE verifier_sha256=? AND decl_id=?""", (verifier, row["id"]),
-            ).fetchone()
-            if cached and cached[0] == "CHECKED":
-                mechanisms["reused_receipt"] += 1
-                continue
-            if per_rule[rule] >= limit_per_construction:
-                mechanisms["attempt_budget"] += 1
-                continue
             params = {}
             if rule.startswith("exchange-"):
                 for role in ("assoc", "comm"):
@@ -395,16 +452,34 @@ def reconstruct_shard(db_path, spec, build, work_dir, *, limit_per_construction=
                 if len(params) != 2:
                     mechanisms["missing_mathematical_terms"] += 1
                     continue
-            if rule in known:
-                reused_attempts += 1
-            per_rule[rule] += 1
-            jobs_by_module[row["module"]].append({
+            fingerprint = _digest({
+                "source_sha256": row["source_sha256"],
+                "policy_sha256": row["policy_sha256"],
+                "type_and_body_key": row["exact_key"],
+                "parameters": params,
+            })
+            cached = db.execute(
+                """SELECT status, json_extract(evidence_json,'$.attempt_evidence_sha256')
+                   FROM reconstruction_attempt WHERE verifier_sha256=? AND decl_id=? AND policy_sha256=?""",
+                (verifier, row["id"], row["policy_sha256"]),
+            ).fetchone()
+            priority = _attempt_priority(*(cached or (None, None)), fingerprint)
+            if priority is None:
+                mechanisms["reused_receipt" if cached[0] == "CHECKED" else "unchanged_failure"] += 1
+                continue
+            queue = queued[rule][priority]
+            if len(queue) >= limit_per_construction:
+                mechanisms["attempt_budget"] += 1
+                continue
+            queue.append({
+                "attempt_evidence_sha256": fingerprint,
                 "original": {
                     "id": row["id"], "name": row["name"], "module": row["module"],
                     "exact_key": row["exact_key"], "type_key": row["type_key"],
                     "structural_signature": row["coercion_stripped_key"],
                     "environment_sha256": environment,
-                    "artifact_sha256": build["modules"][row["module"]]["artifact_sha256"],
+                    "artifact_sha256": inputs[row["module"]][1]["artifact_sha256"],
+                    "source_sha256": row["source_sha256"], "export_policy_sha256": row["policy_sha256"],
                     "package": spec["package"], "toolchain": env_info["compiler"],
                 },
                 "construction": rule,
@@ -417,11 +492,29 @@ def reconstruct_shard(db_path, spec, build, work_dir, *, limit_per_construction=
                 "reused_construction": rule in known,
             })
 
+        jobs_by_module = defaultdict(list)
+        per_rule = Counter()
+        reused_attempts = 0
+        for rule, (unattempted, retryable) in queued.items():
+            jobs = unattempted + retryable
+            mechanisms["attempt_budget"] += max(0, len(jobs) - limit_per_construction)
+            for job in jobs[:limit_per_construction]:
+                per_rule[rule] += 1
+                reused_attempts += job["reused_construction"]
+                jobs_by_module[job["original"]["module"]].append(job)
+
         for module, jobs in jobs_by_module.items():
             replay_dir = Path(tempfile.mkdtemp(prefix="replay-", dir=work_dir))
-            replay, failure = _replay(spec, pairs[module], jobs, replay_dir)
-            if _artifact_hash(pairs[module].olean_path) != build["modules"][module]["artifact_sha256"]:
+            pair, evidence, _ = inputs[module]
+            replay, failure = _replay(spec, pair, jobs, replay_dir)
+            try:
+                unchanged = (_artifact_hash(pair.olean_path) == evidence["artifact_sha256"]
+                             and _sha256_file(pair.source_path) == evidence["source_sha256"])
+            except OSError:
+                unchanged = False
+            if not unchanged:
                 replay, failure = {}, "verification_environment_failure"
+                rejected.append({"module": module, "status": "BLOCKED", "reason": "input-changed-during-replay"})
             with db:
                 for job in jobs:
                     original = job["original"]
@@ -436,17 +529,18 @@ def reconstruct_shard(db_path, spec, build, work_dir, *, limit_per_construction=
                             for role, options in job["parameters"].items()
                         }
                     job["replay_dir"] = str(replay_dir)
-                    db.execute("""INSERT INTO reconstruction_receipt VALUES (?,?,?,?,?)
+                    db.execute("""INSERT INTO reconstruction_attempt VALUES (?,?,?,?,?,?)
                         ON CONFLICT DO UPDATE SET status=excluded.status,evidence_json=excluded.evidence_json
-                        WHERE reconstruction_receipt.status!='CHECKED'""",
-                        (verifier, original["id"], job["construction"], job["status"], _canonical_json(job)))
+                        WHERE reconstruction_attempt.status!='CHECKED'""",
+                        (verifier, original["id"], original["export_policy_sha256"], job["construction"],
+                         job["status"], _canonical_json(job)))
         checked = []
         unresolved = []
         outcomes = Counter()
         for row in _records(db, environment, spec["package"]):
-            receipt = db.execute("""SELECT evidence_json FROM reconstruction_receipt
-                WHERE verifier_sha256=? AND decl_id=?""",
-                (verifier, row["id"])).fetchone()
+            receipt = db.execute("""SELECT evidence_json FROM reconstruction_attempt
+                WHERE verifier_sha256=? AND decl_id=? AND policy_sha256=?""",
+                (verifier, row["id"], row["policy_sha256"])).fetchone()
             if receipt:
                 result = json.loads(receipt[0])
                 outcomes[result["status"]] += 1
@@ -457,8 +551,7 @@ def reconstruct_shard(db_path, spec, build, work_dir, *, limit_per_construction=
         retained = {job["construction"] for job in checked}
         constructed = len(checked)
         return {
-            "package": spec["package"], "environment_sha256": environment,
-            "verifier_sha256": verifier, "structural_families": coverage.payload,
+            **report, "complete": not rejected, "structural_families": coverage.payload,
             "discovered_demands": dict(demand_counts), "new_attempts": dict(per_rule),
             "unattempted": dict(mechanisms), "reused_construction_attempts": reused_attempts,
             "N": examined, "R": constructed, "K": len(retained), "U": examined - constructed,

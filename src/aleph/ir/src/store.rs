@@ -143,6 +143,10 @@ CREATE TABLE IF NOT EXISTS corpus_snapshot(
   records_inserted INTEGER NOT NULL DEFAULT 0,
   status TEXT NOT NULL DEFAULT 'complete',
   UNIQUE(snapshot_digest, compiler_identity, exporter_identity));
+CREATE TABLE IF NOT EXISTS corpus_declaration_export(
+  decl_id INTEGER NOT NULL REFERENCES declaration(id),
+  policy_sha256 TEXT NOT NULL,
+  PRIMARY KEY(decl_id, policy_sha256));
 CREATE TABLE IF NOT EXISTS decl_dep(
   decl_id INTEGER NOT NULL REFERENCES declaration(id),
   target_name TEXT NOT NULL,
@@ -922,6 +926,10 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
     let mut del_dep_stmt = db.prepare("DELETE FROM decl_dep WHERE decl_id=?")?;
     let mut repair_record = db.prepare("UPDATE declaration SET record_json=? WHERE id=?")?;
 
+    let mut ins_export = db.prepare(
+        "INSERT OR IGNORE INTO corpus_declaration_export(decl_id,policy_sha256) VALUES(?,?)",
+    )?;
+
     let mut key_row_cache: std::collections::HashMap<String, i64> = std::collections::HashMap::new();
     let mut module_cache: HashMap<(String, String, String), i64> = std::collections::HashMap::new();
     let mut line_buf: Vec<u8> = Vec::new();
@@ -1119,8 +1127,8 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
             None => None,
         };
 
-        let (source_sha, build_scope) = match obj.get("build_provenance") {
-            None => (cfg.source_sha256.as_str(), String::new()),
+        let (source_sha, build_scope, export_policy) = match obj.get("build_provenance") {
+            None => (cfg.source_sha256.as_str(), String::new(), None),
             Some(v) => {
                 let source = v.get("source_sha256").and_then(Value::as_str).filter(|s| is_sha256(s));
                 let environment = v.get("environment_sha256").and_then(Value::as_str).filter(|s| is_sha256(s));
@@ -1128,7 +1136,11 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
                 let (Some(source), Some(environment), Some(artifact)) = (source, environment, artifact) else {
                     return Err(EngineError::new("malformed-record", format!("line {line_idx}: incomplete build provenance")));
                 };
-                (source, format!("{BUILD_SCOPE_PREFIX}{environment}:{artifact}"))
+                let policy = v.get("export_policy_sha256")
+                    .map(|value| value.as_str().filter(|s| is_sha256(s)).ok_or_else(|| {
+                        EngineError::new("malformed-record", format!("line {line_idx}: invalid export policy digest"))
+                    })).transpose()?;
+                (source, format!("{BUILD_SCOPE_PREFIX}{environment}:{artifact}"), policy)
             }
         };
         let module_key = (module.to_owned(), source_sha.to_owned(), build_scope);
@@ -1201,6 +1213,12 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
             }
         };
         if let Some(decl_id) = decl_id_opt {
+            if let Some(policy) = export_policy {
+                ins_export.reset()?;
+                ins_export.bind_i64(1, decl_id)?;
+                ins_export.bind_text(2, policy)?;
+                let _ = ins_export.step()?;
+            }
             let sig = compute_structural_sig(type_tree);
             ins_sig_stmt.reset()?;
             ins_sig_stmt.bind_i64(1, decl_id)?;
