@@ -121,7 +121,7 @@ The two Hamilton–Jacobi forms rely on distinct sets of terms:
   - `[propext]` (1): `finite_change_can_detect_a_stationary_variation`;
   - `[propext, Quot.sound]` (3): `cocycle_gives_anchored_coordinates`, `two_edge_momentum_match`, `best_append`;
   - `[propext, Classical.choice, Quot.sound]` (4): `stationary_iff_all_residuals_zero`, `virtual_null_iff_all_residuals_zero`, `restricted_variation_misses_residual`, `kinetic_action_change`.
-- **Package-local Lean 4.33.0 formalization ([`lean4/HamiltonJacobi.lean`](lean4/HamiltonJacobi.lean)):** Standalone Core Lean 4.33.0 library (no Mathlib, zero `sorry`, 12 public theorems in namespace `HamiltonJacobi`) mechanizing `apart_irrefl`, `witnessed_apart_has_distinct_endpoints`, `fiber_collision_precludes_readback`, `zero_report_loses_sign` (no axioms); `hj_coarse_report_countermodel`, `hj_refined_report_recovers_exact_cost` (`[propext]`); `best_append`, `layered_step_attained` (`[propext, Quot.sound]`); and `crossing_branches_distinct_slopes`, `free_particle_cleared_pde_identity`, `free_particle_discrete_bellman_cleared_identity`, `free_particle_bellman_minimality_cleared` (`[propext, Classical.choice, Quot.sound]`).
+- **Package-local Lean 4.33.0 formalization ([HamiltonJacobi.lean](lean4/HamiltonJacobi.lean)):** 26 public finite theorems cover zero-test separation, coordinate work tests, discrete momentum and quadratic action, shear and translation identities, attained recurrence, countermodels, free-particle cleared identities, and the two-clock defect. The compiler's axiom audit reports only standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`) where used; six theorems are axiom-free. Continuous calculus and rational optimization remain paper derivations.
 - **Executable Python checks ([`code/hamilton_jacobi.py`](code/hamilton_jacobi.py), [`code/tests/test_hamilton_jacobi.py`](code/tests/test_hamilton_jacobi.py)):** Exact `int`/`Fraction` dynamic programming solver (`solve_layered_hj`) with path witnesses and unreachable-node exclusion, signed-residual collision witness, coarse-report countermodel, crossing-branch witness, and exact rational verification of the 1D free-particle PDE and discrete Bellman excess identities.
 
 ---
@@ -145,7 +145,7 @@ Existence of a globally smooth branch, convergence of the finite updates, and se
 - [`virtual_work_from_difference.md`](virtual_work_from_difference.md), opening and §§1, 3, 4, and 5
 - [`paper.md`](paper.md), dynamics and Noether reading line
 - [`VirtualWork.lean`](../../fm/lean/Math/MathematicalPhysics/VirtualWork.lean), upstream Lean 4.33.0 check (`HamiltonNoether`, 12 public theorems)
-- [`lean4/HamiltonJacobi.lean`](lean4/HamiltonJacobi.lean), standalone package-local Lean 4.33.0 formalization (`HamiltonJacobi`, 12 public theorems)
+- [`lean4/HamiltonJacobi.lean`](lean4/HamiltonJacobi.lean), standalone package-local Lean 4.33.0 formalization (`HamiltonJacobi`, 26 public theorems)
 - [`ANA-003-GEN/paper.md`](../../atlas/papers/000_anomalon_cosmos/ANA-003-GEN/paper.md), Genesis §§1–2 as cited by the virtual-work note
 
 ---
@@ -218,3 +218,23 @@ With fixed endpoints, stationarity yields $\dot p = L_q$ (or $\dot p = L_q + f$ 
   - $L_m = m v^2 / 2$ ($m > 0$) leaves mass $m$ undetermined by position comparisons and null verdicts alone; $L = 0$ collapses $p = L_v = 0$ and blocks an open Legendre branch.
   - Explicit Euler stepping on $(q, p)$ inflates area and energy by a factor of $2$, while non-skew linear fields fail $\partial_q u + \partial_p v = 0$; anisotropic pairings $g(Jx, y) \ne -g(x, Jy)$ block the Hermitian $\mathbb{Q}(i)$ lift.
 - **Explicit refusals (`DYN-08`):** This package refuses to identify the equations of motion with the Hamilton–Jacobi action equation (see [`paper.md`](paper.md)) or with the matrix-algebraic derivation $\delta = -i[H_0, \cdot]$ on $M_d(\mathbb{Q}(i))$ (see [`../../atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/sources/ana_001_to_finite_qm_wdp/paper.md`](../../atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/sources/ana_001_to_finite_qm_wdp/paper.md)). It does not derive Born probabilities, Everett's interpretation, Bell correlations, or physical laws from marks alone.
+
+
+## 6. Relational clocks and quadratic defect [HJ-08]
+
+For supplied clock increments $h,k>0$, displacements $u,v$, and mass $m>0$, the cleared identity is
+
+$$
+u^2k(h+k)+v^2h(h+k)-(u+v)^2hk=(ku-hv)^2.
+$$
+
+Consequently, the excess of the two-step quadratic cost over the one-step cost is
+
+$$
+\frac{m u^2}{2h}+\frac{m v^2}{2k}-\frac{m(u+v)^2}{2(h+k)}
+=\frac{m(ku-hv)^2}{2hk(h+k)}\geq 0.
+$$
+
+It vanishes exactly when $u/h=v/k$. With $m=2$ and $h=k=1$, histories $(1,1)$ and $(0,2)$ share endpoint displacement $2$ and elapsed time $2$, yet cost $2$ and $4$. The endpoint report cannot recover the cost of the history that actually occurred. For $S_h(x,y)=m(y-x)^2/(2h)$, minimizing $S_h(x,y)+S_k(y,z)$ over $y$ selects $y=(kx+hz)/(h+k)$ and equal rates; least action is distinct from recovering an actual history's action.
+
+The Lean module proves cleared integer identities and the finite collision; it does not construct the rational quotient, a physical clock, mass, or a continuum. Its coordinate-test theorem quantifies over integer force lists, rather than proving the general displacement/force equivalence for arbitrary physical variation families. The shear and translation statements are finite algebraic shadows, not general area-preserving flow or Noether theorems.

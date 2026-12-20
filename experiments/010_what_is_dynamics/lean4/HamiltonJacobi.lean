@@ -1,10 +1,12 @@
 /-!
-# Finite Hamilton–Jacobi Recurrence, Countermodels, and Endpoint Identities
+# U0 Comparison, Finite Dynamics, Hamilton–Jacobi, and Relational Clocks
 
 Standalone Core Lean 4.33.0 formalization (zero Mathlib imports, zero `sorry`)
 for `experiments/010_what_is_dynamics`.
 
 Mechanizes:
+0. Finite coordinate tests, restricted directions, two-edge momentum and
+   quadratic action, shear determinant, and free-flow translation identities.
 1. U0 comparison `(D, Z)` and signed-residual separation (`zero_report_loses_sign`).
 2. Layered comparison system finite Hamilton–Jacobi recurrence `best_append` and
    finite predecessor list optimality (`layered_step_attained`).
@@ -59,6 +61,123 @@ theorem zero_report_loses_sign :
       decode (zeroReport (signedDifference 0 y)) = signedDifference 0 y :=
   fiber_collision_precludes_readback (fun y => zeroReport (signedDifference 0 y))
     (signedDifference 0) (x := (1 : Int)) (y := (-1 : Int)) (by decide) (by decide)
+
+/-! ## Finite virtual work: all-null coordinate test -/
+
+def allZeroList : List Int → Prop
+  | [] => True
+  | r :: rs => r = 0 ∧ allZeroList rs
+
+def dotList : List Int → List Int → Int
+  | [], _ => 0
+  | _, [] => 0
+  | r :: rs, f :: fs => r * f + dotList rs fs
+
+private theorem dotList_replicate_zero (rs : List Int) :
+    dotList rs (List.replicate rs.length 0) = 0 := by
+  induction rs with
+  | nil => simp [dotList]
+  | cons r rs ih =>
+      change dotList (r :: rs) (List.replicate (Nat.succ rs.length) 0) = 0
+      rw [List.replicate_succ]
+      simp [dotList, ih]
+
+/-- Finite integer statement: `AllNull` (every coordinate work test zero) iff every
+coordinate residual is zero. -/
+theorem allZeroList_iff_dot_all_zero (rs : List Int) :
+    allZeroList rs ↔
+      ∀ f : List Int, f.length = rs.length → dotList rs f = 0 := by
+  induction rs with
+  | nil =>
+      constructor
+      · intro _ f hf
+        cases f with
+        | nil => simp [dotList]
+        | cons _ _ => simp at hf
+      · intro _; exact trivial
+  | cons r rs ih =>
+      constructor
+      · intro h f hf
+        rcases h with ⟨hr, hrs⟩
+        cases f with
+        | nil => simp at hf
+        | cons f0 fs =>
+            have hlen : fs.length = rs.length := by simp at hf; omega
+            have htail := (ih.mp hrs) fs hlen
+            simp [dotList, hr, htail]
+      · intro h
+        constructor
+        · have hlen : ((1 : Int) :: List.replicate rs.length 0).length = (r :: rs).length := by simp
+          have h0 := h (1 :: List.replicate rs.length 0) hlen
+          simp [dotList, dotList_replicate_zero rs] at h0
+          exact h0
+        · apply ih.mpr
+          intro f hf
+          have h0 := h (0 :: f) (by simp; omega)
+          simp [dotList] at h0
+          exact h0
+
+def work2 (residual force : Int × Int) : Int :=
+  residual.1 * force.1 + residual.2 * force.2
+
+/-- Restricted direction family `(0, v)` misses residual `(1, 0)`. -/
+theorem restricted_direction_misses_residual :
+    (∀ v : Int, work2 ((1 : Int), 0) (0, v) = 0) ∧
+      ((1 : Int), 0) ≠ (0, 0) := by
+  constructor
+  · intro v
+    simp [work2]
+  · decide
+
+/-! ## Discrete momentum balance, quadratic increment, area and Noether shadows -/
+
+def edgeCost (a b : Int) : Int := (b - a) ^ 2
+
+def momentumIn (q0 q1 : Int) : Int := 2 * (q1 - q0)
+def momentumOut (q1 q2 : Int) : Int := 2 * (q2 - q1)
+
+theorem two_edge_momentum_balance_iff_midpoint (q0 q1 q2 : Int) :
+    momentumIn q0 q1 = momentumOut q1 q2 ↔ 2 * q1 = q0 + q2 := by
+  unfold momentumIn momentumOut
+  constructor <;> intro h <;> omega
+
+theorem two_edge_residual_identity (q0 q1 q2 : Int) :
+    momentumIn q0 q1 - momentumOut q1 q2 = 2 * (2 * q1 - q0 - q2) := by
+  unfold momentumIn momentumOut
+  omega
+
+def actionTwo (q0 q1 q2 : Int) : Int :=
+  edgeCost q0 q1 + edgeCost q1 q2
+
+theorem quadratic_increment_identity (s : Int) :
+    actionTwo 0 s 0 = 2 * s ^ 2 := by
+  unfold actionTwo edgeCost
+  grind
+
+theorem quadratic_action_shift_nonzero :
+    actionTwo 0 1 0 = 2 ∧ actionTwo 0 0 0 = 0 := by
+  constructor <;> decide
+
+def det2 (a b c d : Int) : Int := a * d - b * c
+
+theorem shear_area_preserving (t : Int) : det2 1 t 0 1 = 1 := by
+  simp [det2]
+
+def freeFlowPair (t : Int) (x : Int × Int) : Int × Int :=
+  (x.1 + t * x.2, x.2)
+
+def translatePair (a : Int) (x : Int × Int) : Int × Int :=
+  (x.1 + a, x.2)
+
+theorem noether_translation_commutes (t a q p : Int) :
+    freeFlowPair t (translatePair a (q, p)) =
+      translatePair a (freeFlowPair t (q, p)) := by
+  unfold freeFlowPair translatePair
+  grind
+
+theorem free_flow_preserves_momentum (t q p : Int) :
+    (freeFlowPair t (q, p)).2 = p := by
+  simp [freeFlowPair]
 
 /-- Attained least cost among choices satisfying the declared `Terms` (`allowed`). -/
 def Best {X : Type u} (allowed : X → Prop) (cost : X → Int) (value : Int) : Prop :=
@@ -351,6 +470,15 @@ theorem collision_best_append_selects_smaller_supplied_cost :
 #print axioms witnessed_apart_has_distinct_endpoints
 #print axioms fiber_collision_precludes_readback
 #print axioms zero_report_loses_sign
+#print axioms allZeroList_iff_dot_all_zero
+#print axioms restricted_direction_misses_residual
+#print axioms two_edge_momentum_balance_iff_midpoint
+#print axioms two_edge_residual_identity
+#print axioms quadratic_increment_identity
+#print axioms quadratic_action_shift_nonzero
+#print axioms shear_area_preserving
+#print axioms noether_translation_commutes
+#print axioms free_flow_preserves_momentum
 #print axioms best_append
 #print axioms layered_step_attained
 #print axioms hj_coarse_report_countermodel
