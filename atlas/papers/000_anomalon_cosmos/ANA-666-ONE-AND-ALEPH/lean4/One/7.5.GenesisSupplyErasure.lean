@@ -1,24 +1,10 @@
 import Init
 
 /-!
-# Supply erasure at the replay level (Lean 4, core only)
+# Supply erasure
 
-Replay-level form of Genesis `supply_no_op`: deleting every `supply`
-event from a history leaves the replayed regime unchanged, so two
-histories with the same non-supply subsequence replay to the same regime.
-
-Source definitions are copied byte for byte from
-`dbccpage/19L57G1`, commit `f1d56c010e6ba10a3b9418bd7cc5953c067250f2`
-(tag `sealed-derivation-v1`), file `lean4/Derivation/Basic.lean`:
-`Inst` line 21, `insertNew` lines 25 to 26, `Regime` lines 53 to 59,
-`Event` lines 134 to 141, `stepE` lines 145 to 162, `replayE` lines
-166 to 167.  The copy sits between the `BEGIN COPY` and `END COPY`
-markers; nothing inside the markers is edited here.  `supply_no_op`
-(Inertia.lean line 17) is re-proved, not imported.
-
-Classification: metatheoretic apparatus over the object-language core.
-AuthorityEffect: None.  No `sorry`, `admit`, `axiom`, `native_decide`,
-no `Classical.choice`, `propext` or `Quot.sound` (see `#print axioms`).
+Erasing supply events preserves the replay on the declared
+`supply_no_op` terms.
 -/
 
 namespace GenesisCopy

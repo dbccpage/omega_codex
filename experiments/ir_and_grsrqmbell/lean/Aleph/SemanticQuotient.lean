@@ -1,11 +1,11 @@
 /-
-  Aleph/IR/SemanticQuotient.lean
-  Ledger IDs: A01 (universal factorization through `Q_D`), A02 (exact obstruction certificate).
+  Aleph/SemanticQuotient.lean
+  Ledger IDs: A01 (factorization of `π : S → Q_D` through a sound encoder), A02 (exact obstruction certificate).
   Core Lean 4 only (`import Init` via sibling module).
   Zero `sorry`, zero `admit`, zero custom axioms.
 -/
 
-import Aleph.IR.ContextualCongruence
+import Aleph.ContextualCongruence
 
 namespace Aleph.IR
 
@@ -90,7 +90,8 @@ theorem unsound_iff_obstruction {S Op R : Type}
   · rintro ⟨r⟩ hS
     exact r.unequal_results (hS r.source_a r.source_b r.equal_encoding r.demand_idx r.context)
 
-/-- A01 (Universal Factorization): every sound surjective encoding factors uniquely through `Q_D`. -/
+/-- A01: for a surjective sound encoder `q`, the projection satisfies `π = h ∘ q`
+for a unique `h`. Soundness is `ker(q) ⊆ ≡_D`. -/
 theorem sound_surjective_factorization {S Op R : Type}
     (act : Op → S → S) (D : Demand S)
     (q : S → R) (hsurj : ∀ r : R, ∃ a : S, q a = r) (hsound : Sound act D q) :

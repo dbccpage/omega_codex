@@ -12,7 +12,6 @@ Covers: C01, C03, C04, C05, C07, C08, C09 (4-vertex star tree, β = 0), C10
 (K₄ 3-coloring closed-walk survival vs no global section), C11, C15, C16, C17,
 and Part 4's minimal 3-history Clock vs Spin underdetermination witness.
 Zero Mathlib, zero sorry, zero dmit, zero custom axioms.
-AuthorityEffect: None.
 -/
 
 /-
@@ -367,7 +366,7 @@ theorem c17_same_receipt_noniso_refinements :
   rw [h0] at h1
   cases h1
 
-/-- Part 4 Witness: Three physical histories `(G_c, G_s, G_r)` demonstrating mutual
+/-- Part 4 Witness: Three abstract history labels `(G_c, G_s, G_r)` demonstrating mutual
     underdetermination between elapsed proper time `T` and spin record `Q`
     (with `T(G_c) = T(G_s) = 2`, `T(G_r) = 3`, `Q(G_c) = false`, `Q(G_s) = Q(G_r) = true`). -/
 inductive Hist3 | Gc | Gs | Gr deriving DecidableEq

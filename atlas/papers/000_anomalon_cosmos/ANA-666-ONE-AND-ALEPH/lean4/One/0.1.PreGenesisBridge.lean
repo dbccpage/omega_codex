@@ -3,45 +3,13 @@ import Init
 set_option autoImplicit false
 
 /-!
-# Pre-Genesis `<>` -> `OWE-05` <-> `Beginning.lean` Self-Contained Bridge
+# Pre-Genesis bridge
 
-Milestone 1 Init-only Lean 4.33.0 bridge connecting the raw mark frame (`<>` / `[0x3C, 0x3E]`)
-and scoped fiber license (`OWE-05`) to the pointed one-occurrence beginning model (`oneOcc` / `d2` /
-`beginningBill`).
-
-Provenance (faithfully mirrored from pinned checkout files without Mathlib, `sorry`, or custom axioms):
-- `fm/lean/AnomalonCosmos/BoundaryReceipt.lean` (lines 8-53):
-  `Receipt`, `markBytes`, `receive`, `receive_exact`, `refused_frame_none`.
-- `fm/lean/AnomalonCosmos/Research/UnnamedStructure.lean` (lines 12-39, 119-120):
-  `Ends`, `U0`, `PairLabel`, `SamePair`, `UnorderedOccurrence`, `Ends.ofLabel`, `boolModel`.
-- `fm/lean/AnomalonCosmos/WitnessedDifference/FirstThings.lean` (lines 7-91):
-  `inscription`, `TwoPointCarrier`, `floor_has_two_ends`, `decidable_two_ends_supply_floor`,
-  `carrier_pair_has_unique_occurrence`, `inscription_underdetermines_floor`, `Denotes`,
-  `interpreted_pair_seed_has_unique_occurrence`, `literal_does_not_denote_on_bool`.
-- `fm/lean/AnomalonCosmos/WitnessedDifference/ReceiptAdmission.lean` (lines 8-73):
-  `UniqueFibers`, `Licensed`, `licensed_iff_received_scope_and_unique_fibers`,
-  `licensed_has_unique_occurrence`, `flip_preserves_license`, `acceptsIndexed`,
-  `check_indexed_iff_licensed`.
-- `fm/lean/AnomalonCosmos/loose_files/PointedInitiality.lean` (lines 99-219):
-  `PtdRel`, `Hom`, `hom_ext`, `idH`, `comp`, `Initial`, `D2`, `S2`, `d2`, `s2`, `loop`, `Irrefl`,
-  `d2_initial`, `initial_unique`, `initial_unique_endo`, `d2_unique_endo`,
-  `d2_map_injective`, `s2_no_hom_to_d2`, `d2_map_not_injective_into_loop`.
-- `fm/lean/Math/WitnessedDifference/PointingFloor.lean` (lines 215-270) &
-  `fm/lean/AnomalonCosmos/Beginning.lean` (lines 73-392):
-  `qRel`, `quiver_token`, `quiver_irrefl_iff`, `endS`, `endT`, `own_ends_noloop`, `glue`,
-  `IsEnd`, `Supported`, `oneOcc`, `twoOcc`, `oneOcc_initial`, `oneOcc_iso_d2`,
-  `twoOcc_not_initial`, `Forced`, `beginningBill`, `oneOcc_bill`, `ne_forced`,
-  `beginning_embeds`, `step_oneway`, `step_carries_beginning`.
-- `fm/lean/AnomalonCosmos/WitnessedDifference/BridgeObligationReductions.lean` (lines 915-929):
-  `indexed_unit_relation_and_profile_irrefl_obstruction`.
-
-Layer separation:
-- Formal distinction: `PtdRel`, `Hom`, `Initial`, `oneOcc`, `d2`, `beginningBill`.
-- Structural obstruction: `inscription_underdetermines_floor`, `bytes_underdetermine_occurrence`,
-  `dropping_unique_fibers_collapses_relation`.
-- Operational specification: `receive`, `acceptsIndexed`, `Licensed` (conditional on supplied `Terms`).
-- External license (`OWE-05`): supplying `(X, report, UniqueFibers report)` from raw bytes `<>`
-  remains explicitly OPEN; this file constructs the conditional bridge once those terms are supplied.
+The OWE-05 bridge takes a received literal mark and supplied unique-fiber
+terms to a pointed one-occurrence model. The literal bytes alone leave
+those terms open. Sources include `BoundaryReceipt`, `UnnamedStructure`,
+`FirstThings`, `ReceiptAdmission`, `PointedInitiality`, `PointingFloor`,
+`Beginning`, and `BridgeObligationReductions`.
 -/
 
 namespace One.PreGenesis

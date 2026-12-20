@@ -8,7 +8,6 @@ namespace SimplicialGauge
 /-!
 # Pure-gauge triangle cancellation and determinant-sign fixtures
 
-AuthorityEffect: None. GenesisEffect: None.
 The group-law theorem proves cancellation for links g(x) g(y)^{-1}.
 The determinant records below check signs of supplied integers; they do not
 compute a Cayley-Menger matrix, establish Euclidean embeddability, or prove
@@ -93,7 +92,6 @@ namespace SmithNormalForm
 /-!
 # MSS-N Smith Normal Form & Integral Torsion Extraction (Lean 4)
 
-AuthorityEffect: None. GenesisEffect: None.
 Checks on supplied Betti-number and invariant-factor fixtures.
 No boundary matrices, Smith reduction, unimodular transformations, or
 homology quotient appear here. The record names indicate intended examples,
@@ -194,7 +192,6 @@ namespace Presentation
 /-!
 # MSS-N Presentation Syntax & Inductive Wire Tokens (Lean 4)
 
-AuthorityEffect: None. GenesisEffect: None.
 Mathlib-free syntax sketches for 19 of the 22 profiles in `mssn.ebnf`.
 These structures are not a grammar recognizer: Char, Nat and String fields
 are unrestricted (for example Glyph.digit 12 renders two characters).

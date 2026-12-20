@@ -3,26 +3,11 @@ import Init
 set_option autoImplicit false
 
 /-!
-# 3.3.IrLedgerCore.lean — Consolidated IR Ledger Theorems (M, E, W, A)
+# IR ledger
 
-Canonical core-only Lean 4.33.0 formalization integrated from
-xperiments/ir_and_grsrqmbell/review.md and xperiments/ir_and_grsrqmbell/lean/.
-Zero Mathlib, zero sorry, zero dmit, zero custom axioms.
-AuthorityEffect: None.
-
-Complements (without duplicating or modifying) One.Kernel, One.FaithfulNormalization,
-AlephIR, and MinusOne:
-- One.IrLedger.Foundation: M01–M03, M05–M06 (port gluing, orientation obstruction,
-  measure termination, full Newman's Lemma, unique normal forms).
-- One.IrLedger.Exhaustion: E05–E06, E08–E09 (Minkowski spectrum extrema, exact
-  extremal monoid I_*, non-finite generation).
-- One.IrLedger.Comparison: W01–W03, W06–W09 (closed-walk survival, holonomy fixed
-  points, spanning-tree unique descent, natural-join associativity, W06 binding-loss
-  counterexample, endpoint-projection exactness).
-- One.IrLedger.IR: A01–A14 (contextual congruence — rediscovered counterpart of
-  Słomiński's syntactic congruence Θ_D = Syn(R_D) — universal factorization,
-  ObstructionReceipt, demand monotonicity, hitting profiles, maximal saturation,
-  observable-region theorem, and Lift-Receipt sufficiency with pigeonhole budget bound).
+Core Lean formalization of the measurement, evidence, witness and authority
+ledger from `experiments/ir_and_grsrqmbell`. The two-ship result compares
+alternatives on the supplied observations.
 -/
 
 
@@ -917,7 +902,7 @@ theorem unsound_iff_obstruction {S Op R : Type}
   · rintro ⟨r⟩ hS
     exact r.unequal_results (hS r.source_a r.source_b r.equal_encoding r.demand_idx r.context)
 
-/-- A01 (Universal Factorization): every sound surjective encoding factors uniquely through `Q_D`. -/
+/-- A01 (Universal Factorization): for a surjective encoder `q` with `ker(q) ⊆ ≡_D`, the projection satisfies `π = h ∘ q` for a unique `h`. -/
 theorem sound_surjective_factorization {S Op R : Type}
     (act : Op → S → S) (D : Demand S)
     (q : S → R) (hsurj : ∀ r : R, ∃ a : S, q a = r) (hsound : Sound act D q) :

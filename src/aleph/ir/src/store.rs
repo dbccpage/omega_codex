@@ -44,6 +44,7 @@ use libsqlite3_sys as ffi;
 use serde::{Deserialize, Serialize};
 use serde_json::{json, Value};
 use sha2::{Digest, Sha256};
+use std::collections::{BTreeSet, HashMap};
 use std::ffi::{CStr, CString};
 use std::io::BufRead;
 use std::os::raw::{c_char, c_int};
@@ -93,6 +94,9 @@ CREATE UNIQUE INDEX IF NOT EXISTS decl_identity_active ON declaration(
 CREATE INDEX IF NOT EXISTS decl_type_key ON declaration(type_key, id);
 CREATE INDEX IF NOT EXISTS decl_skel ON declaration(skeleton_key, id);
 CREATE INDEX IF NOT EXISTS decl_module ON declaration(module, id);
+CREATE INDEX IF NOT EXISTS decl_name ON declaration(name, id);
+CREATE INDEX IF NOT EXISTS decl_exact ON declaration(exact_key, id) WHERE body_root IS NOT NULL;
+CREATE INDEX IF NOT EXISTS decl_body_root ON declaration(body_root, id) WHERE body_root IS NOT NULL;
 CREATE TABLE IF NOT EXISTS law_candidate(
   id INTEGER PRIMARY KEY,
   decl_id INTEGER NOT NULL REFERENCES declaration(id),
@@ -139,6 +143,10 @@ CREATE TABLE IF NOT EXISTS corpus_snapshot(
   records_inserted INTEGER NOT NULL DEFAULT 0,
   status TEXT NOT NULL DEFAULT 'complete',
   UNIQUE(snapshot_digest, compiler_identity, exporter_identity));
+CREATE TABLE IF NOT EXISTS corpus_declaration_export(
+  decl_id INTEGER NOT NULL REFERENCES declaration(id),
+  policy_sha256 TEXT NOT NULL,
+  PRIMARY KEY(decl_id, policy_sha256));
 CREATE TABLE IF NOT EXISTS decl_dep(
   decl_id INTEGER NOT NULL REFERENCES declaration(id),
   target_name TEXT NOT NULL,
@@ -331,6 +339,7 @@ impl SqliteDb {
     }
 
     fn init_schema(&self) -> Result<(), RefusalOrError> {
+        let tx = self.begin_immediate().map_err(RefusalOrError::Err)?;
         let has_core = {
             let mut st = self
                 .prepare("SELECT COUNT(*) FROM sqlite_master WHERE type='table' AND name IN ('expr_node','declaration','module_build')")
@@ -369,7 +378,7 @@ impl SqliteDb {
         .map_err(RefusalOrError::Err)?;
         self.exec(&format!("PRAGMA user_version={SCHEMA_VERSION};"))
             .map_err(RefusalOrError::Err)?;
-        Ok(())
+        tx.commit().map_err(RefusalOrError::Err)
     }
 
     fn ensure_snapshot_column(&self, col_name: &str, col_def: &str) -> Result<(), EngineError> {
@@ -383,6 +392,11 @@ impl SqliteDb {
         self.exec(&format!(
             "ALTER TABLE corpus_snapshot ADD COLUMN {col_name} {col_def};"
         ))
+    }
+
+    fn begin_read(&self) -> Result<TxGuard<'_>, EngineError> {
+        self.exec("BEGIN;")?;
+        Ok(TxGuard { db: self, active: true })
     }
 
     fn begin_immediate(&self) -> Result<TxGuard<'_>, EngineError> {
@@ -592,6 +606,8 @@ pub struct FamilyCluster {
     pub count: usize,
     pub distinct_modules: usize,
     pub sample_names: Vec<String>,
+    #[serde(default)]
+    pub sample_decl_ids: Vec<i64>,
     pub classification: String,
 }
 
@@ -617,6 +633,10 @@ pub struct FamilyAnalysisReport {
     pub max_coercion_depth: usize,
     pub basis_hint_counts: std::collections::BTreeMap<String, usize>,
     pub coercion_depth_histogram: std::collections::BTreeMap<String, usize>,
+    #[serde(default)]
+    pub exact_expression_clusters: Vec<FamilyCluster>,
+    #[serde(default)]
+    pub shared_body_clusters: Vec<FamilyCluster>,
     pub exact_type_clusters: Vec<FamilyCluster>,
     pub stripped_type_clusters: Vec<FamilyCluster>,
     pub coercion_stripped_clusters: Vec<FamilyCluster>,
@@ -632,6 +652,8 @@ pub struct DepNodeInfo {
     pub module: Option<String>,
     pub package: Option<String>,
     pub checked_toolchain: Option<String>,
+    pub environment_sha256: Option<String>,
+    pub artifact_sha256: Option<String>,
 }
 
 #[derive(Clone, PartialEq, Eq, Debug, Serialize, Deserialize)]
@@ -639,6 +661,7 @@ pub struct DepEdge {
     pub from_name: String,
     pub to_name: String,
     pub slot: String,
+    pub binding: String,
 }
 
 #[derive(Clone, PartialEq, Eq, Debug, Serialize, Deserialize)]
@@ -651,6 +674,7 @@ pub struct DepQueryReport {
     pub total_active_decls: usize,
     pub index_coverage_complete: bool,
     pub boundary_edges_omitted: usize,
+    pub ambiguous_reverse_lookups: usize,
     pub nodes: Vec<String>,
     pub node_details: Vec<DepNodeInfo>,
     pub node_statuses: std::collections::BTreeMap<String, String>,
@@ -698,6 +722,12 @@ pub struct DeclarationSummary {
     pub checked_toolchain: String,
     pub package: String,
     pub source_sha256: String,
+    #[serde(default)]
+    pub module_build_id: Option<i64>,
+    #[serde(default)]
+    pub environment_sha256: Option<String>,
+    #[serde(default)]
+    pub artifact_sha256: Option<String>,
 }
 
 #[derive(Clone, PartialEq, Eq, Debug, Serialize, Deserialize)]
@@ -716,39 +746,40 @@ fn ensure_module_build(
     package: &str,
     source_sha256: &str,
     checked_toolchain: &str,
+    build_scope: &str,
 ) -> Result<i64, EngineError> {
-    {
-        let mut sel = db.prepare(
-            "SELECT id FROM module_build WHERE module=? AND package=? AND source_sha256=? AND import_closure_digest='' AND checked_toolchain=? AND evidence_version=1 ORDER BY attempt_seq DESC LIMIT 1",
-        )?;
-        sel.bind_text(1, module)?;
-        sel.bind_text(2, package)?;
-        sel.bind_text(3, source_sha256)?;
-        sel.bind_text(4, checked_toolchain)?;
-        if sel.step()? {
-            return Ok(sel.col_i64(0));
-        }
-    }
     let mut ins = db.prepare(
-        "INSERT INTO module_build(module,package,source_sha256,import_closure_digest,checked_toolchain,compile_status,extraction_status,attempt_seq,evidence_version) VALUES(?,?,?,'',?,'assumed_present','extracted',1,1)",
+        "INSERT OR IGNORE INTO module_build(module,package,source_sha256,import_closure_digest,checked_toolchain,compile_status,extraction_status,attempt_seq,evidence_version) VALUES(?,?,?,?,?,'assumed_present','extracted',1,1)",
     )?;
-    ins.bind_text(1, module)?;
-    ins.bind_text(2, package)?;
-    ins.bind_text(3, source_sha256)?;
-    ins.bind_text(4, checked_toolchain)?;
-    let _ = ins.step()?;
     let mut sel = db.prepare(
-        "SELECT id FROM module_build WHERE module=? AND package=? AND source_sha256=? AND import_closure_digest='' AND checked_toolchain=? AND evidence_version=1 ORDER BY attempt_seq DESC LIMIT 1",
+        "SELECT id FROM module_build WHERE module=? AND package=? AND source_sha256=? AND import_closure_digest=? AND checked_toolchain=? AND evidence_version=1 ORDER BY attempt_seq DESC LIMIT 1",
     )?;
-    sel.bind_text(1, module)?;
-    sel.bind_text(2, package)?;
-    sel.bind_text(3, source_sha256)?;
-    sel.bind_text(4, checked_toolchain)?;
-    if sel.step()? {
-        Ok(sel.col_i64(0))
-    } else {
-        Err(EngineError::new("sqlite-error", "failed to fetch module_build id"))
+    for st in [&mut ins, &mut sel] {
+        st.bind_text(1, module)?;
+        st.bind_text(2, package)?;
+        st.bind_text(3, source_sha256)?;
+        st.bind_text(4, build_scope)?;
+        st.bind_text(5, checked_toolchain)?;
     }
+    if sel.step()? {
+        return Ok(sel.col_i64(0));
+    }
+    let _ = ins.step()?;
+    Ok(db.last_insert_rowid())
+}
+
+fn is_sha256(s: &str) -> bool {
+    s.len() == 64 && s.bytes().all(|b| b.is_ascii_digit() || (b'a'..=b'f').contains(&b))
+}
+
+/// Version the scope encoding so existing import-closure values cannot be mistaken for it.
+const BUILD_SCOPE_PREFIX: &str = "build/v1:";
+
+fn build_scope_parts(scope: &str) -> (Option<String>, Option<String>) {
+    scope.strip_prefix(BUILD_SCOPE_PREFIX)
+        .and_then(|scope| scope.split_once(':'))
+        .map(|(env, artifact)| (Some(env.to_owned()), Some(artifact.to_owned())))
+        .unwrap_or_default()
 }
 
 const KEY_CACHE_LIMIT: usize = 32_768;
@@ -882,7 +913,7 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
         "INSERT OR IGNORE INTO declaration(module,name,kind,owner,universe_count,level_params_json,exact_key,type_key,skeleton_key,head_constant,type_root,body_root,record_json,module_build_id,evidence_version,stale) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,1,0)",
     )?;
     let mut sel_existing_decl_stmt = db.prepare(
-        "SELECT id FROM declaration WHERE module=? AND name=? AND owner=? AND exact_key=? AND COALESCE(module_build_id,0)=? AND evidence_version=1 AND stale=0 AND superseded_by IS NULL LIMIT 1",
+        "SELECT id, record_json FROM declaration WHERE module=? AND name=? AND owner=? AND exact_key=? AND COALESCE(module_build_id,0)=? AND evidence_version=1 AND stale=0 AND superseded_by IS NULL LIMIT 1",
     )?;
     let mut ins_sig_stmt = db.prepare(
         "INSERT OR IGNORE INTO decl_structural_sig(decl_id,conclusion_head,pi_depth,coercion_depth,stripped_type_key,coercion_stripped_key,basis_hint) VALUES(?,?,?,?,?,?,?)",
@@ -891,8 +922,16 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
         "INSERT OR IGNORE INTO decl_dep(decl_id,target_name,slot) VALUES(?,?,?)",
     )?;
 
+    let mut sel_indexed_deps = prepare_indexed_deps(&db)?;
+    let mut del_dep_stmt = db.prepare("DELETE FROM decl_dep WHERE decl_id=?")?;
+    let mut repair_record = db.prepare("UPDATE declaration SET record_json=? WHERE id=?")?;
+
+    let mut ins_export = db.prepare(
+        "INSERT OR IGNORE INTO corpus_declaration_export(decl_id,policy_sha256) VALUES(?,?)",
+    )?;
+
     let mut key_row_cache: std::collections::HashMap<String, i64> = std::collections::HashMap::new();
-    let mut module_cache: std::collections::HashMap<String, i64> = std::collections::HashMap::new();
+    let mut module_cache: HashMap<(String, String, String), i64> = std::collections::HashMap::new();
     let mut line_buf: Vec<u8> = Vec::new();
     let mut hasher = Sha256::new();
     let mut input_bytes_read: usize = 0;
@@ -1088,17 +1127,31 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
             None => None,
         };
 
-        let mod_build_id = if let Some(&mid) = module_cache.get(module) {
+        let (source_sha, build_scope, export_policy) = match obj.get("build_provenance") {
+            None => (cfg.source_sha256.as_str(), String::new(), None),
+            Some(v) => {
+                let source = v.get("source_sha256").and_then(Value::as_str).filter(|s| is_sha256(s));
+                let environment = v.get("environment_sha256").and_then(Value::as_str).filter(|s| is_sha256(s));
+                let artifact = v.get("artifact_sha256").and_then(Value::as_str).filter(|s| is_sha256(s));
+                let (Some(source), Some(environment), Some(artifact)) = (source, environment, artifact) else {
+                    return Err(EngineError::new("malformed-record", format!("line {line_idx}: incomplete build provenance")));
+                };
+                let policy = v.get("export_policy_sha256")
+                    .map(|value| value.as_str().filter(|s| is_sha256(s)).ok_or_else(|| {
+                        EngineError::new("malformed-record", format!("line {line_idx}: invalid export policy digest"))
+                    })).transpose()?;
+                (source, format!("{BUILD_SCOPE_PREFIX}{environment}:{artifact}"), policy)
+            }
+        };
+        let module_key = (module.to_owned(), source_sha.to_owned(), build_scope);
+        let mod_build_id = if let Some(&mid) = module_cache.get(&module_key) {
             mid
         } else {
-            let mid = ensure_module_build(
-                &db,
-                module,
-                &cfg.package,
-                &cfg.source_sha256,
-                &cfg.compiler_identity,
-            )?;
-            module_cache.insert(module.to_owned(), mid);
+            let mid = ensure_module_build(&db, module, &cfg.package, source_sha, &cfg.compiler_identity, &module_key.2)?;
+            if module_cache.len() >= KEY_CACHE_LIMIT {
+                module_cache.clear();
+            }
+            module_cache.insert(module_key, mid);
             mid
         };
 
@@ -1125,6 +1178,7 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
         ins_decl_stmt.bind_text(13, &rec_json)?;
         ins_decl_stmt.bind_i64(14, mod_build_id)?;
         let _ = ins_decl_stmt.step()?;
+        let mut deps = record_dep_pairs(&row);
         let decl_id_opt = if db.changes() > 0 {
             inserted += 1;
             Some(db.last_insert_rowid())
@@ -1138,12 +1192,33 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
             sel_existing_decl_stmt.bind_text(4, &ek)?;
             sel_existing_decl_stmt.bind_i64(5, mod_build_id)?;
             if sel_existing_decl_stmt.step()? {
-                Some(sel_existing_decl_stmt.col_i64(0))
+                let id = sel_existing_decl_stmt.col_i64(0);
+                let previous_deps = recorded_dep_pairs(&sel_existing_decl_stmt.col_text(1));
+                sel_existing_decl_stmt.reset()?;
+                if let Some(previous_deps) = previous_deps {
+                    if deps.as_ref().is_some_and(|incoming| incoming != &previous_deps) {
+                        return Err(EngineError::new("conflicting-dependency-record",
+                            format!("line {line_idx}: dependency record changed for {module}::{name}")));
+                    }
+                    deps = Some(previous_deps);
+                } else if deps.is_some() {
+                    repair_record.reset()?;
+                    repair_record.bind_text(1, &rec_json)?;
+                    repair_record.bind_i64(2, id)?;
+                    let _ = repair_record.step()?;
+                }
+                Some(id)
             } else {
                 None
             }
         };
         if let Some(decl_id) = decl_id_opt {
+            if let Some(policy) = export_policy {
+                ins_export.reset()?;
+                ins_export.bind_i64(1, decl_id)?;
+                ins_export.bind_text(2, policy)?;
+                let _ = ins_export.step()?;
+            }
             let sig = compute_structural_sig(type_tree);
             ins_sig_stmt.reset()?;
             ins_sig_stmt.bind_i64(1, decl_id)?;
@@ -1157,25 +1232,11 @@ pub fn ingest_jsonl<R: BufRead>(mut reader: R, cfg: &IngestConfig) -> EngineResu
             if db.changes() > 0 {
                 sigs_inserted += 1;
             }
-            for dep in extract_dep_names(obj.get("deps_type")) {
-                ins_dep_stmt.reset()?;
-                ins_dep_stmt.bind_i64(1, decl_id)?;
-                ins_dep_stmt.bind_text(2, &dep)?;
-                ins_dep_stmt.bind_text(3, "type")?;
-                let _ = ins_dep_stmt.step()?;
-                if db.changes() > 0 {
-                    deps_inserted += 1;
-                }
-            }
-            for dep in extract_dep_names(obj.get("deps_body")) {
-                ins_dep_stmt.reset()?;
-                ins_dep_stmt.bind_i64(1, decl_id)?;
-                ins_dep_stmt.bind_text(2, &dep)?;
-                ins_dep_stmt.bind_text(3, "body")?;
-                let _ = ins_dep_stmt.step()?;
-                if db.changes() > 0 {
-                    deps_inserted += 1;
-                }
+            if let Some(deps) = deps {
+                let actual = indexed_dep_pairs(&mut sel_indexed_deps, decl_id)?;
+                deps_inserted += reconcile_deps(
+                    &db, &mut ins_dep_stmt, &mut del_dep_stmt, decl_id, &actual, &deps,
+                )?;
             }
         }
         seen += 1;
@@ -1353,7 +1414,7 @@ pub fn query_declarations(db_path: &Path, filter: &QueryFilter) -> EngineResult<
     }
     let limit = filter.limit.clamp(1, 1000) as i64;
     let sql = format!(
-        "SELECT d.id,d.module,d.name,COALESCE(d.kind,''),d.owner,COALESCE(d.universe_count,0),COALESCE(d.exact_key,''),COALESCE(d.type_key,''),COALESCE(d.skeleton_key,''),d.head_constant,COALESCE(m.checked_toolchain,''),COALESCE(m.package,''),COALESCE(m.source_sha256,'') FROM declaration d LEFT JOIN module_build m ON m.id=d.module_build_id WHERE {} ORDER BY d.id ASC LIMIT ?",
+        "SELECT d.id,d.module,d.name,COALESCE(d.kind,''),d.owner,COALESCE(d.universe_count,0),COALESCE(d.exact_key,''),COALESCE(d.type_key,''),COALESCE(d.skeleton_key,''),d.head_constant,COALESCE(m.checked_toolchain,''),COALESCE(m.package,''),COALESCE(m.source_sha256,''),m.id,COALESCE(m.import_closure_digest,'') FROM declaration d LEFT JOIN module_build m ON m.id=d.module_build_id WHERE {} ORDER BY d.id ASC LIMIT ?",
         clauses.join(" AND ")
     );
     let mut st = db.prepare(&sql)?;
@@ -1363,6 +1424,7 @@ pub fn query_declarations(db_path: &Path, filter: &QueryFilter) -> EngineResult<
     st.bind_i64((binds.len() + 1) as c_int, limit)?;
     let mut out = Vec::new();
     while st.step()? {
+        let (environment_sha256, artifact_sha256) = build_scope_parts(&st.col_text(14));
         out.push(DeclarationSummary {
             id: st.col_i64(0),
             module: st.col_text(1),
@@ -1377,6 +1439,9 @@ pub fn query_declarations(db_path: &Path, filter: &QueryFilter) -> EngineResult<
             checked_toolchain: st.col_text(10),
             package: st.col_text(11),
             source_sha256: st.col_text(12),
+            module_build_id: st.col_opt_i64(13),
+            environment_sha256,
+            artifact_sha256,
         });
     }
     Ok(MathematicalOutcome::Accepted(out))
@@ -1393,21 +1458,21 @@ pub fn inspect_declaration(
     let db = SqliteDb::open(db_path)?;
     let mut st = if let Some(target_id) = id {
         let mut s = db.prepare(
-            "SELECT d.id,d.module,d.name,COALESCE(d.kind,''),d.owner,COALESCE(d.universe_count,0),COALESCE(d.exact_key,''),COALESCE(d.type_key,''),COALESCE(d.skeleton_key,''),d.head_constant,COALESCE(m.checked_toolchain,''),COALESCE(m.package,''),COALESCE(m.source_sha256,''),COALESCE(d.level_params_json,'[]'),d.type_root,d.body_root,COALESCE(d.record_json,'{}') FROM declaration d LEFT JOIN module_build m ON m.id=d.module_build_id WHERE d.id=? LIMIT 1",
+            "SELECT d.id,d.module,d.name,COALESCE(d.kind,''),d.owner,COALESCE(d.universe_count,0),COALESCE(d.exact_key,''),COALESCE(d.type_key,''),COALESCE(d.skeleton_key,''),d.head_constant,COALESCE(m.checked_toolchain,''),COALESCE(m.package,''),COALESCE(m.source_sha256,''),COALESCE(d.level_params_json,'[]'),d.type_root,d.body_root,COALESCE(d.record_json,'{}'),m.id,COALESCE(m.import_closure_digest,'') FROM declaration d LEFT JOIN module_build m ON m.id=d.module_build_id WHERE d.id=? LIMIT 1",
         )?;
         s.bind_i64(1, target_id)?;
         s
     } else if let Some(target_name) = name {
         if let Some(target_mod) = module {
             let mut s = db.prepare(
-                "SELECT d.id,d.module,d.name,COALESCE(d.kind,''),d.owner,COALESCE(d.universe_count,0),COALESCE(d.exact_key,''),COALESCE(d.type_key,''),COALESCE(d.skeleton_key,''),d.head_constant,COALESCE(m.checked_toolchain,''),COALESCE(m.package,''),COALESCE(m.source_sha256,''),COALESCE(d.level_params_json,'[]'),d.type_root,d.body_root,COALESCE(d.record_json,'{}') FROM declaration d LEFT JOIN module_build m ON m.id=d.module_build_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.name=? AND d.module=? ORDER BY d.id ASC LIMIT 1",
+                "SELECT d.id,d.module,d.name,COALESCE(d.kind,''),d.owner,COALESCE(d.universe_count,0),COALESCE(d.exact_key,''),COALESCE(d.type_key,''),COALESCE(d.skeleton_key,''),d.head_constant,COALESCE(m.checked_toolchain,''),COALESCE(m.package,''),COALESCE(m.source_sha256,''),COALESCE(d.level_params_json,'[]'),d.type_root,d.body_root,COALESCE(d.record_json,'{}'),m.id,COALESCE(m.import_closure_digest,'') FROM declaration d LEFT JOIN module_build m ON m.id=d.module_build_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.name=? AND d.module=? ORDER BY d.id ASC LIMIT 2",
             )?;
             s.bind_text(1, target_name)?;
             s.bind_text(2, target_mod)?;
             s
         } else {
             let mut s = db.prepare(
-                "SELECT d.id,d.module,d.name,COALESCE(d.kind,''),d.owner,COALESCE(d.universe_count,0),COALESCE(d.exact_key,''),COALESCE(d.type_key,''),COALESCE(d.skeleton_key,''),d.head_constant,COALESCE(m.checked_toolchain,''),COALESCE(m.package,''),COALESCE(m.source_sha256,''),COALESCE(d.level_params_json,'[]'),d.type_root,d.body_root,COALESCE(d.record_json,'{}') FROM declaration d LEFT JOIN module_build m ON m.id=d.module_build_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.name=? ORDER BY d.id ASC LIMIT 1",
+                "SELECT d.id,d.module,d.name,COALESCE(d.kind,''),d.owner,COALESCE(d.universe_count,0),COALESCE(d.exact_key,''),COALESCE(d.type_key,''),COALESCE(d.skeleton_key,''),d.head_constant,COALESCE(m.checked_toolchain,''),COALESCE(m.package,''),COALESCE(m.source_sha256,''),COALESCE(d.level_params_json,'[]'),d.type_root,d.body_root,COALESCE(d.record_json,'{}'),m.id,COALESCE(m.import_closure_digest,'') FROM declaration d LEFT JOIN module_build m ON m.id=d.module_build_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.name=? ORDER BY d.id ASC LIMIT 2",
             )?;
             s.bind_text(1, target_name)?;
             s
@@ -1425,6 +1490,7 @@ pub fn inspect_declaration(
             detail: "no matching declaration found".to_owned(),
         }));
     }
+    let (environment_sha256, artifact_sha256) = build_scope_parts(&st.col_text(18));
     let summary = DeclarationSummary {
         id: st.col_i64(0),
         module: st.col_text(1),
@@ -1439,11 +1505,20 @@ pub fn inspect_declaration(
         checked_toolchain: st.col_text(10),
         package: st.col_text(11),
         source_sha256: st.col_text(12),
+        module_build_id: st.col_opt_i64(17),
+        environment_sha256,
+        artifact_sha256,
     };
     let level_params: Vec<String> = serde_json::from_str(&st.col_text(13)).unwrap_or_default();
     let type_root = st.col_opt_i64(14);
     let body_root = st.col_opt_i64(15);
     let record_json = st.col_text(16);
+    if id.is_none() && st.step()? {
+        return Ok(MathematicalOutcome::Refused(RefusalReason {
+            code: "ambiguous-declaration".to_owned(),
+            detail: "more than one active declaration matches; use query and inspect by ID".to_owned(),
+        }));
+    }
     drop(st);
 
     let type_tree = match type_root {
@@ -1483,32 +1558,69 @@ fn check_existing_schema(db: &SqliteDb) -> Result<(), RefusalOrError> {
     Ok(())
 }
 
-fn recorded_dep_pairs(rec_json: &str) -> Option<std::collections::BTreeSet<(String, String)>> {
-    let row = crate::expr::parse_json_bounded(rec_json, 2048).ok()?;
-    let obj = row.as_object()?;
-    let mut set = std::collections::BTreeSet::new();
+type DependencyPairs = BTreeSet<(String, String)>;
+
+fn record_dep_pairs(row: &Value) -> Option<DependencyPairs> {
+    let mut set = DependencyPairs::new();
     for (field, slot) in [("deps_type", "type"), ("deps_body", "body")] {
-        for dep in extract_dep_names(obj.get(field)) {
+        let value = row.get(field)?;
+        let names = value.as_array()?;
+        if names.iter().any(|v| v.as_str().is_none_or(str::is_empty)) {
+            return None;
+        }
+        for dep in extract_dep_names(Some(value)) {
             set.insert((slot.to_owned(), dep));
         }
     }
     Some(set)
 }
 
-fn load_active_indexed_deps(
-    db: &SqliteDb,
-) -> Result<std::collections::HashMap<i64, std::collections::BTreeSet<(String, String)>>, EngineError> {
-    let mut map: std::collections::HashMap<i64, std::collections::BTreeSet<(String, String)>> =
-        std::collections::HashMap::new();
-    let mut st = db.prepare(
-        "SELECT dd.decl_id, dd.slot, dd.target_name FROM decl_dep dd JOIN declaration d ON d.id=dd.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL",
-    )?;
+fn recorded_dep_pairs(rec_json: &str) -> Option<DependencyPairs> {
+    record_dep_pairs(&crate::expr::parse_json_bounded(rec_json, 2048).ok()?)
+}
+
+fn prepare_indexed_deps(db: &SqliteDb) -> Result<Stmt<'_>, EngineError> {
+    db.prepare("SELECT slot, target_name FROM decl_dep WHERE decl_id=?")
+}
+
+fn indexed_dep_pairs(st: &mut Stmt<'_>, decl_id: i64) -> Result<DependencyPairs, EngineError> {
+    st.reset()?;
+    st.bind_i64(1, decl_id)?;
+    let mut pairs = DependencyPairs::new();
     while st.step()? {
-        map.entry(st.col_i64(0))
-            .or_default()
-            .insert((st.col_text(1), st.col_text(2)));
+        pairs.insert((st.col_text(0), st.col_text(1)));
     }
-    Ok(map)
+    Ok(pairs)
+}
+
+fn reconcile_deps(
+    db: &SqliteDb,
+    ins: &mut Stmt<'_>,
+    del: &mut Stmt<'_>,
+    decl_id: i64,
+    actual: &DependencyPairs,
+    expected: &DependencyPairs,
+) -> Result<usize, EngineError> {
+    if actual == expected {
+        return Ok(0);
+    }
+    let replace = actual.iter().any(|pair| !expected.contains(pair));
+    if replace {
+        del.reset()?;
+        del.bind_i64(1, decl_id)?;
+        let _ = del.step()?;
+    }
+    let mut inserted = 0;
+    let empty = DependencyPairs::new();
+    for (slot, name) in expected.difference(if replace { &empty } else { actual }) {
+        ins.reset()?;
+        ins.bind_i64(1, decl_id)?;
+        ins.bind_text(2, name)?;
+        ins.bind_text(3, slot)?;
+        let _ = ins.step()?;
+        inserted += db.changes().max(0) as usize;
+    }
+    Ok(inserted)
 }
 
 fn check_index_coverage(db: &SqliteDb) -> Result<(usize, usize, usize), RefusalOrError> {
@@ -1554,8 +1666,7 @@ fn check_index_coverage(db: &SqliteDb) -> Result<(usize, usize, usize), RefusalO
     };
     let missing_sig = total_active.saturating_sub(indexed_sig);
 
-    let indexed_deps = load_active_indexed_deps(db).map_err(RefusalOrError::Err)?;
-    let empty_deps: std::collections::BTreeSet<(String, String)> = std::collections::BTreeSet::new();
+    let mut indexed_deps = prepare_indexed_deps(db).map_err(RefusalOrError::Err)?;
     let mut dep_mismatch_decls = 0usize;
     {
         let mut st = db
@@ -1571,8 +1682,9 @@ fn check_index_coverage(db: &SqliteDb) -> Result<(usize, usize, usize), RefusalO
                     dep_mismatch_decls += 1;
                 }
                 Some(expected) => {
-                    let actual = indexed_deps.get(&decl_id).unwrap_or(&empty_deps);
-                    if actual != &expected {
+                    let actual = indexed_dep_pairs(&mut indexed_deps, decl_id)
+                        .map_err(RefusalOrError::Err)?;
+                    if actual != expected {
                         dep_mismatch_decls += 1;
                     }
                 }
@@ -1584,47 +1696,73 @@ fn check_index_coverage(db: &SqliteDb) -> Result<(usize, usize, usize), RefusalO
         return Err(RefusalOrError::Refused(RefusalReason {
             code: "incomplete-index-coverage".to_owned(),
             detail: format!(
-                "{missing_sig} missing signatures and {dep_mismatch_decls} dependency-set mismatches across {total_active} active declarations; run `aleph-ir backfill` first"
+                "{missing_sig} missing signatures and {dep_mismatch_decls} missing or mismatched dependency sets across {total_active} active declarations; run `aleph-ir backfill` first"
             ),
         }));
     }
     Ok((total_active, indexed_sig, missing_sig))
 }
 
-fn format_decl_node_id(status: &str, package: &str, toolchain: &str, module: &str, name: &str, decl_id: i64) -> String {
-    let prefix = if status == "stale" { "stale" } else { "decl" };
-    format!("{prefix}:{package}@{toolchain}::{module}::{name}#{decl_id}")
-}
+const DEP_NODE_COLUMNS: &str =
+    "d.id,d.module,d.name,COALESCE(m.package,''),COALESCE(m.checked_toolchain,''),COALESCE(m.import_closure_digest,'')";
 
-fn external_node_info(name: &str) -> DepNodeInfo {
+// The environment prefix excludes the artifact digest so modules from the
+// same explicitly supplied build environment can resolve one another.
+const DEP_ENV_COLUMNS: &str = "CASE WHEN m.import_closure_digest LIKE 'build/v1:%' THEN SUBSTR(m.import_closure_digest,10,64) ELSE '' END";
+const DEP_ENV_FILTER: &str = "COALESCE(m.checked_toolchain,'')=? AND (CASE WHEN m.import_closure_digest LIKE 'build/v1:%' THEN SUBSTR(m.import_closure_digest,10,64) ELSE '' END)=? AND (?!='' OR COALESCE(m.package,'')=?)";
+
+fn external_node_info(name: &str, origin: Option<&DepNodeInfo>, ambiguous: bool) -> DepNodeInfo {
+    let environment = origin.and_then(|node| node.environment_sha256.clone());
+    let status = if ambiguous { "ambiguous" } else { "external_or_missing" };
+    let prefix = if ambiguous { "ambiguous" } else { "external" };
+    let node_id = match (&environment, origin) {
+        (Some(env), Some(node)) => format!("{prefix}:{env}@{}::{name}", node.checked_toolchain.as_deref().unwrap_or("")),
+        _ => format!("{prefix}:{name}"),
+    };
     DepNodeInfo {
-        node_id: format!("external:{name}"),
+        node_id,
         name: name.to_owned(),
-        status: "external_or_missing".to_owned(),
+        status: status.to_owned(),
         decl_id: None,
         module: None,
-        package: None,
-        checked_toolchain: None,
+        package: origin.and_then(|node| node.package.clone()),
+        checked_toolchain: origin.and_then(|node| node.checked_toolchain.clone()),
+        environment_sha256: environment,
+        artifact_sha256: None,
     }
 }
 
-fn make_decl_node_info(
-    decl_id: i64,
-    module: String,
-    name: String,
-    package: String,
-    checked_toolchain: String,
-    status: &str,
-) -> DepNodeInfo {
+fn read_dep_node(st: &Stmt<'_>, status: &str) -> DepNodeInfo {
+    let decl_id = st.col_i64(0);
+    let module = st.col_text(1);
+    let name = st.col_text(2);
+    let package = st.col_text(3);
+    let toolchain = st.col_text(4);
+    let scope = st.col_text(5);
+    let (environment, artifact) = build_scope_parts(&scope);
+    let prefix = if status == "stale" { "stale" } else { "decl" };
     DepNodeInfo {
-        node_id: format_decl_node_id(status, &package, &checked_toolchain, &module, &name, decl_id),
+        node_id: format!("{prefix}:{package}@{toolchain}::{module}::{name}#{decl_id}"),
         name,
         status: status.to_owned(),
         decl_id: Some(decl_id),
         module: Some(module),
         package: Some(package),
-        checked_toolchain: Some(checked_toolchain),
+        checked_toolchain: Some(toolchain),
+        environment_sha256: environment,
+        artifact_sha256: artifact,
     }
+}
+
+fn bind_dep_domain(st: &mut Stmt<'_>, name: &str, node: &DepNodeInfo) -> Result<(), EngineError> {
+    let environment = node.environment_sha256.as_deref().unwrap_or("");
+    st.reset()?;
+    st.bind_text(1, name)?;
+    st.bind_text(2, node.checked_toolchain.as_deref().unwrap_or(""))?;
+    st.bind_text(3, environment)?;
+    st.bind_text(4, environment)?;
+    st.bind_text(5, node.package.as_deref().unwrap_or(""))?;
+    Ok(())
 }
 
 fn collect_clusters(
@@ -1653,14 +1791,17 @@ fn collect_clusters(
         s_stmt.reset()?;
         s_stmt.bind_text(1, &key)?;
         let mut samples = Vec::new();
+        let mut sample_decl_ids = Vec::new();
         while s_stmt.step()? {
             samples.push(s_stmt.col_text(0));
+            sample_decl_ids.push(s_stmt.col_i64(1));
         }
         out.push(FamilyCluster {
             key,
             count,
             distinct_modules,
             sample_names: samples,
+            sample_decl_ids,
             classification: classification.to_owned(),
         });
     }
@@ -1680,6 +1821,7 @@ pub fn analyze_families(
             RefusalOrError::Err(e) => Err(e),
         };
     }
+    let _snapshot = db.begin_read()?;
     let (total_active_decls, indexed_sig_decls, missing_sig_decls) =
         match check_index_coverage(&db) {
             Ok(v) => v,
@@ -1738,10 +1880,28 @@ pub fn analyze_families(
         }
     }
 
+    let exact_expression_clusters = collect_clusters(
+        &db,
+        "SELECT d.exact_key, COUNT(*), COUNT(DISTINCT d.module) FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL AND d.body_root IS NOT NULL GROUP BY d.exact_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, d.exact_key LIMIT ?",
+        "SELECT d.name,d.id FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL AND d.body_root IS NOT NULL AND d.exact_key=? ORDER BY d.name,d.id LIMIT 5",
+        min_cluster,
+        limit,
+        "exact-type-and-body-key-lead",
+    )?;
+
+    let shared_body_clusters = collect_clusters(
+        &db,
+        "SELECT n.node_key, COUNT(*), COUNT(DISTINCT d.module) FROM declaration d JOIN expr_node n ON n.id=d.body_root WHERE d.stale=0 AND d.superseded_by IS NULL GROUP BY n.node_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, n.node_key LIMIT ?",
+        "SELECT d.name,d.id FROM declaration d JOIN expr_node n ON n.id=d.body_root WHERE d.stale=0 AND d.superseded_by IS NULL AND n.node_key=? ORDER BY d.name,d.id LIMIT 5",
+        min_cluster,
+        limit,
+        "shared-body-dag-root-lead",
+    )?;
+
     let exact_type_clusters = collect_clusters(
         &db,
         "SELECT d.type_key, COUNT(*), COUNT(DISTINCT d.module) FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') GROUP BY d.type_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, d.type_key ASC LIMIT ?",
-        "SELECT d.name FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') AND d.type_key=? ORDER BY d.name ASC LIMIT 5",
+        "SELECT d.name,d.id FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') AND d.type_key=? ORDER BY d.name,d.id LIMIT 5",
         min_cluster,
         limit,
         "exact-type-key-lead",
@@ -1750,7 +1910,7 @@ pub fn analyze_families(
     let stripped_type_clusters = collect_clusters(
         &db,
         "SELECT s.stripped_type_key, COUNT(*), COUNT(DISTINCT d.module) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') GROUP BY s.stripped_type_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, s.stripped_type_key ASC LIMIT ?",
-        "SELECT d.name FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') AND s.stripped_type_key=? ORDER BY d.name ASC LIMIT 5",
+        "SELECT d.name,d.id FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') AND s.stripped_type_key=? ORDER BY d.name,d.id LIMIT 5",
         min_cluster,
         limit,
         "stripped-type-lead",
@@ -1759,7 +1919,7 @@ pub fn analyze_families(
     let coercion_stripped_clusters = collect_clusters(
         &db,
         "SELECT s.coercion_stripped_key, COUNT(*), COUNT(DISTINCT d.module) FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') GROUP BY s.coercion_stripped_key HAVING COUNT(*) >= ? ORDER BY COUNT(*) DESC, s.coercion_stripped_key ASC LIMIT ?",
-        "SELECT d.name FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') AND s.coercion_stripped_key=? ORDER BY d.name ASC LIMIT 5",
+        "SELECT d.name,d.id FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.kind IN ('theorem','def') AND s.coercion_stripped_key=? ORDER BY d.name,d.id LIMIT 5",
         min_cluster,
         limit,
         "structural-lead-only-not-equivalence",
@@ -1794,6 +1954,8 @@ pub fn analyze_families(
         max_coercion_depth,
         basis_hint_counts,
         coercion_depth_histogram,
+        exact_expression_clusters,
+        shared_body_clusters,
         exact_type_clusters,
         stripped_type_clusters,
         coercion_stripped_clusters,
@@ -1814,9 +1976,8 @@ pub fn query_deps(
 
 /// Bounded environment-qualified forward or reverse dependency traversal over `decl_dep`.
 ///
-/// Bounded discovery limitation (R08): `(package, checked_toolchain)` does not uniquely
-/// distinguish separate dependency snapshots that share both values, and unresolved external
-/// nodes (`external:<name>`) are not yet qualified by originating environment.
+/// A unique match is a name lookup within the claimed scope. These edges do not
+/// certify compiler bindings. Unscoped historical data retains package/toolchain lookup.
 #[allow(clippy::too_many_arguments)]
 pub fn query_deps_scoped(
     db_path: &Path,
@@ -1841,6 +2002,7 @@ pub fn query_deps_scoped(
             RefusalOrError::Err(e) => Err(e),
         };
     }
+    let _snapshot = db.begin_read()?;
     let (total_active_decls, indexed_sig_decls, missing_sig_decls) =
         match check_index_coverage(&db) {
             Ok(v) => v,
@@ -1857,12 +2019,14 @@ pub fn query_deps_scoped(
     let mut truncated = false;
     let mut boundary_edges_omitted: usize = 0;
 
-    // Seed root nodes with environment-qualified identities.
-    let mut seed_roots: Vec<DepNodeInfo> = Vec::new();
+    let active = "d.stale=0 AND d.superseded_by IS NULL";
+    let stale = "(d.stale!=0 OR d.superseded_by IS NOT NULL)";
+    let declarations = "declaration d LEFT JOIN module_build m ON m.id=d.module_build_id";
+    let mut roots = Vec::new();
     if let Some(target_id) = decl_id {
-        let mut st = db.prepare(
-            "SELECT d.id, d.module, d.name, COALESCE(m.package,''), COALESCE(m.checked_toolchain,''), d.stale, d.superseded_by FROM declaration d LEFT JOIN module_build m ON m.id=d.module_build_id WHERE d.id=? LIMIT 1",
-        )?;
+        let mut st = db.prepare(&format!(
+            "SELECT {DEP_NODE_COLUMNS}, {stale} FROM {declarations} WHERE d.id=?"
+        ))?;
         st.bind_i64(1, target_id)?;
         if !st.step()? {
             return Ok(MathematicalOutcome::Refused(RefusalReason {
@@ -1870,108 +2034,64 @@ pub fn query_deps_scoped(
                 detail: format!("declaration id {target_id} not found"),
             }));
         }
-        let stale = st.col_i64(5) != 0 || st.col_opt_i64(6).is_some();
-        let status = if stale { "stale" } else { "resolved" };
-        seed_roots.push(make_decl_node_info(
-            st.col_i64(0),
-            st.col_text(1),
-            st.col_text(2),
-            st.col_text(3),
-            st.col_text(4),
-            status,
-        ));
+        roots.push(read_dep_node(&st, if st.col_i64(6) != 0 { "stale" } else { "resolved" }));
     } else {
-        let mut clauses = vec!["d.name = ?", "d.stale=0", "d.superseded_by IS NULL"];
-        let mut binds: Vec<String> = vec![name.to_owned()];
+        let mut filters = vec!["d.name=?"];
+        let mut binds = vec![name];
         if let Some(pkg) = package {
-            clauses.push("COALESCE(m.package,'') = ?");
-            binds.push(pkg.to_owned());
+            filters.push("COALESCE(m.package,'')=?");
+            binds.push(pkg);
         }
         if let Some(tc) = toolchain {
-            clauses.push("COALESCE(m.checked_toolchain,'') = ?");
-            binds.push(tc.to_owned());
+            filters.push("COALESCE(m.checked_toolchain,'')=?");
+            binds.push(tc);
         }
-        let sql = format!(
-            "SELECT d.id, d.module, d.name, COALESCE(m.package,''), COALESCE(m.checked_toolchain,'') FROM declaration d LEFT JOIN module_build m ON m.id=d.module_build_id WHERE {} ORDER BY d.id ASC",
-            clauses.join(" AND ")
-        );
-        let mut st = db.prepare(&sql)?;
-        for (idx, val) in binds.iter().enumerate() {
-            st.bind_text((idx + 1) as c_int, val)?;
-        }
-        while st.step()? {
-            seed_roots.push(make_decl_node_info(
-                st.col_i64(0),
-                st.col_text(1),
-                st.col_text(2),
-                st.col_text(3),
-                st.col_text(4),
-                "resolved",
-            ));
-        }
-        if seed_roots.is_empty() {
-            let mut st_clauses = vec![
-                "d.name = ?",
-                "(d.stale!=0 OR d.superseded_by IS NOT NULL)",
-            ];
-            let mut st_binds: Vec<String> = vec![name.to_owned()];
-            if let Some(pkg) = package {
-                st_clauses.push("COALESCE(m.package,'') = ?");
-                st_binds.push(pkg.to_owned());
+        for (predicate, status) in [(active, "resolved"), (stale, "stale")] {
+            let mut st = db.prepare(&format!(
+                "SELECT {DEP_NODE_COLUMNS} FROM {declarations} WHERE {predicate} AND {} ORDER BY d.id LIMIT {}",
+                filters.join(" AND "), bound_nodes + 1,
+            ))?;
+            for (idx, val) in binds.iter().enumerate() {
+                st.bind_text((idx + 1) as c_int, val)?;
             }
-            if let Some(tc) = toolchain {
-                st_clauses.push("COALESCE(m.checked_toolchain,'') = ?");
-                st_binds.push(tc.to_owned());
+            while st.step()? {
+                roots.push(read_dep_node(&st, status));
             }
-            let st_sql = format!(
-                "SELECT d.id, d.module, d.name, COALESCE(m.package,''), COALESCE(m.checked_toolchain,'') FROM declaration d LEFT JOIN module_build m ON m.id=d.module_build_id WHERE {} ORDER BY d.id ASC",
-                st_clauses.join(" AND ")
-            );
-            let mut stale_st = db.prepare(&st_sql)?;
-            for (idx, val) in st_binds.iter().enumerate() {
-                stale_st.bind_text((idx + 1) as c_int, val)?;
-            }
-            while stale_st.step()? {
-                seed_roots.push(make_decl_node_info(
-                    stale_st.col_i64(0),
-                    stale_st.col_text(1),
-                    stale_st.col_text(2),
-                    stale_st.col_text(3),
-                    stale_st.col_text(4),
-                    "stale",
-                ));
+            if !roots.is_empty() {
+                break;
             }
         }
-        if seed_roots.is_empty() {
-            seed_roots.push(external_node_info(name));
+        if roots.is_empty() {
+            roots.push(external_node_info(name, None, false));
         }
     }
-
-    for root_info in seed_roots {
-        if visited.contains_key(&root_info.node_id) {
-            continue;
-        }
+    for root in roots {
         if visited.len() >= bound_nodes {
             truncated = true;
             break;
         }
-        visited.insert(root_info.node_id.clone(), root_info.clone());
-        frontier.push_back((root_info, 0));
+        visited.insert(root.node_id.clone(), root.clone());
+        frontier.push_back((root, 0));
     }
 
-    let mut fwd_deps_st = db.prepare(
-        "SELECT DISTINCT target_name, slot FROM decl_dep WHERE decl_id = ? ORDER BY target_name ASC, slot ASC",
-    )?;
-    let mut resolve_active_env_st = db.prepare(
-        "SELECT d.id, d.module, d.name, COALESCE(m.package,''), COALESCE(m.checked_toolchain,'') FROM declaration d LEFT JOIN module_build m ON m.id=d.module_build_id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.name=? AND COALESCE(m.package,'')=? AND COALESCE(m.checked_toolchain,'')=? ORDER BY d.id ASC",
-    )?;
-    let mut resolve_stale_env_st = db.prepare(
-        "SELECT d.id, d.module, d.name, COALESCE(m.package,''), COALESCE(m.checked_toolchain,'') FROM declaration d LEFT JOIN module_build m ON m.id=d.module_build_id WHERE (d.stale!=0 OR d.superseded_by IS NOT NULL) AND d.name=? AND COALESCE(m.package,'')=? AND COALESCE(m.checked_toolchain,'')=? ORDER BY d.id ASC",
-    )?;
-    let mut rev_env_st = db.prepare(
-        "SELECT DISTINCT d.id, d.module, d.name, COALESCE(m.package,''), COALESCE(m.checked_toolchain,''), dd.slot FROM decl_dep dd JOIN declaration d ON d.id=dd.decl_id LEFT JOIN module_build m ON m.id=d.module_build_id WHERE d.stale=0 AND d.superseded_by IS NULL AND dd.target_name=? AND COALESCE(m.package,'')=? AND COALESCE(m.checked_toolchain,'')=? ORDER BY d.id ASC, dd.slot ASC",
-    )?;
-
+    let mut fwd = db.prepare("SELECT target_name,slot FROM decl_dep WHERE decl_id=? ORDER BY target_name,slot")?;
+    let resolve = |status| db.prepare(&format!(
+        "SELECT {DEP_NODE_COLUMNS} FROM {declarations}
+         WHERE {status} AND d.name=? AND {DEP_ENV_FILTER} ORDER BY d.id LIMIT 2",
+    ));
+    let mut active_match = resolve(active)?;
+    let mut stale_match = resolve(stale)?;
+    let callers = "decl_dep dd JOIN declaration d ON d.id=dd.decl_id LEFT JOIN module_build m ON m.id=d.module_build_id";
+    let mut scoped_reverse = db.prepare(&format!(
+        "SELECT {DEP_NODE_COLUMNS},dd.slot FROM {callers}
+         WHERE {active} AND dd.target_name=? AND {DEP_ENV_FILTER} ORDER BY d.id,dd.slot",
+    ))?;
+    let mut external_reverse = db.prepare(&format!(
+        "SELECT {DEP_NODE_COLUMNS},dd.slot FROM {callers}
+         WHERE {active} AND dd.target_name=? AND ({DEP_ENV_COLUMNS})=''
+         AND (? IS NULL OR m.package=?) AND (? IS NULL OR m.checked_toolchain=?) ORDER BY d.id,dd.slot",
+    ))?;
+    let mut ambiguous_reverse_lookups = 0;
     #[allow(clippy::too_many_arguments)]
     fn admit_edge(
         direction: &str,
@@ -2000,167 +2120,68 @@ pub fn query_deps_scoped(
         } else {
             (neighbor.node_id, cur.node_id.clone())
         };
-        edges.push(DepEdge {
-            from_name,
-            to_name,
-            slot,
-        });
+        let binding = if direction == "forward" {
+            visited[&to_name].status.as_str()
+        } else {
+            cur.status.as_str()
+        };
+        let binding = match binding {
+            "resolved" => "unverified_name_match",
+            "stale" => "stale_candidate",
+            "ambiguous" => "ambiguous",
+            _ => "unresolved",
+        };
+        edges.push(DepEdge { from_name, to_name, slot, binding: binding.to_owned() });
     }
 
     while let Some((cur, depth)) = frontier.pop_front() {
         if depth >= max_depth {
             continue;
         }
+        let mut connect = |neighbor, slot| {
+            admit_edge(direction, bound_nodes, &mut visited, &mut frontier, &mut edges,
+                &mut truncated, &mut boundary_edges_omitted, &cur, neighbor, slot, depth);
+        };
         if direction == "forward" {
-            let Some(cid) = cur.decl_id else {
-                continue;
-            };
-            let cur_pkg = cur.package.as_deref().unwrap_or("");
-            let cur_tc = cur.checked_toolchain.as_deref().unwrap_or("");
-            fwd_deps_st.reset()?;
-            fwd_deps_st.bind_i64(1, cid)?;
-            let mut dep_rows: Vec<(String, String)> = Vec::new();
-            while fwd_deps_st.step()? {
-                dep_rows.push((fwd_deps_st.col_text(0), fwd_deps_st.col_text(1)));
-            }
-            for (target_name, slot) in dep_rows {
-                let mut neighbors: Vec<DepNodeInfo> = Vec::new();
-                resolve_active_env_st.reset()?;
-                resolve_active_env_st.bind_text(1, &target_name)?;
-                resolve_active_env_st.bind_text(2, cur_pkg)?;
-                resolve_active_env_st.bind_text(3, cur_tc)?;
-                while resolve_active_env_st.step()? {
-                    neighbors.push(make_decl_node_info(
-                        resolve_active_env_st.col_i64(0),
-                        resolve_active_env_st.col_text(1),
-                        resolve_active_env_st.col_text(2),
-                        resolve_active_env_st.col_text(3),
-                        resolve_active_env_st.col_text(4),
-                        "resolved",
-                    ));
-                }
-                if neighbors.is_empty() {
-                    resolve_stale_env_st.reset()?;
-                    resolve_stale_env_st.bind_text(1, &target_name)?;
-                    resolve_stale_env_st.bind_text(2, cur_pkg)?;
-                    resolve_stale_env_st.bind_text(3, cur_tc)?;
-                    while resolve_stale_env_st.step()? {
-                        neighbors.push(make_decl_node_info(
-                            resolve_stale_env_st.col_i64(0),
-                            resolve_stale_env_st.col_text(1),
-                            resolve_stale_env_st.col_text(2),
-                            resolve_stale_env_st.col_text(3),
-                            resolve_stale_env_st.col_text(4),
-                            "stale",
-                        ));
+            let Some(id) = cur.decl_id else { continue };
+            fwd.reset()?;
+            fwd.bind_i64(1, id)?;
+            while fwd.step()? {
+                let target = fwd.col_text(0);
+                let mut neighbor = None;
+                for (stmt, status) in [(&mut active_match, "resolved"), (&mut stale_match, "stale")] {
+                    bind_dep_domain(stmt, &target, &cur)?;
+                    if stmt.step()? {
+                        let found = read_dep_node(stmt, status);
+                        neighbor = Some(if stmt.step()? {
+                            external_node_info(&target, Some(&cur), true)
+                        } else {
+                            found
+                        });
+                        break;
                     }
                 }
-                if neighbors.is_empty() {
-                    neighbors.push(external_node_info(&target_name));
-                }
-                for nb in neighbors {
-                    admit_edge(
-                        direction,
-                        bound_nodes,
-                        &mut visited,
-                        &mut frontier,
-                        &mut edges,
-                        &mut truncated,
-                        &mut boundary_edges_omitted,
-                        &cur,
-                        nb,
-                        slot.clone(),
-                        depth,
-                    );
-                }
+                connect(neighbor.unwrap_or_else(|| external_node_info(&target, Some(&cur), false)), fwd.col_text(1));
             }
         } else if cur.status == "resolved" {
-            let cur_pkg = cur.package.as_deref().unwrap_or("");
-            let cur_tc = cur.checked_toolchain.as_deref().unwrap_or("");
-            rev_env_st.reset()?;
-            rev_env_st.bind_text(1, &cur.name)?;
-            rev_env_st.bind_text(2, cur_pkg)?;
-            rev_env_st.bind_text(3, cur_tc)?;
-            let mut callers: Vec<(DepNodeInfo, String)> = Vec::new();
-            while rev_env_st.step()? {
-                callers.push((
-                    make_decl_node_info(
-                        rev_env_st.col_i64(0),
-                        rev_env_st.col_text(1),
-                        rev_env_st.col_text(2),
-                        rev_env_st.col_text(3),
-                        rev_env_st.col_text(4),
-                        "resolved",
-                    ),
-                    rev_env_st.col_text(5),
-                ));
+            bind_dep_domain(&mut active_match, &cur.name, &cur)?;
+            if active_match.step()? && active_match.step()? {
+                ambiguous_reverse_lookups += 1;
+                continue;
             }
-            for (nb, slot) in callers {
-                admit_edge(
-                    direction,
-                    bound_nodes,
-                    &mut visited,
-                    &mut frontier,
-                    &mut edges,
-                    &mut truncated,
-                    &mut boundary_edges_omitted,
-                    &cur,
-                    nb,
-                    slot,
-                    depth,
-                );
+            bind_dep_domain(&mut scoped_reverse, &cur.name, &cur)?;
+            while scoped_reverse.step()? {
+                connect(read_dep_node(&scoped_reverse, "resolved"), scoped_reverse.col_text(6));
             }
-        } else {
-            let mut clauses = vec![
-                "d.stale=0",
-                "d.superseded_by IS NULL",
-                "dd.target_name=?",
-            ];
-            let mut binds: Vec<String> = vec![cur.name.clone()];
-            if let Some(pkg) = package {
-                clauses.push("COALESCE(m.package,'')=?");
-                binds.push(pkg.to_owned());
-            }
-            if let Some(tc) = toolchain {
-                clauses.push("COALESCE(m.checked_toolchain,'')=?");
-                binds.push(tc.to_owned());
-            }
-            let rev_sql = format!(
-                "SELECT DISTINCT d.id, d.module, d.name, COALESCE(m.package,''), COALESCE(m.checked_toolchain,''), dd.slot FROM decl_dep dd JOIN declaration d ON d.id=dd.decl_id LEFT JOIN module_build m ON m.id=d.module_build_id WHERE {} ORDER BY d.id ASC, dd.slot ASC",
-                clauses.join(" AND ")
-            );
-            let mut rev_st = db.prepare(&rev_sql)?;
-            for (idx, val) in binds.iter().enumerate() {
-                rev_st.bind_text((idx + 1) as c_int, val)?;
-            }
-            let mut callers: Vec<(DepNodeInfo, String)> = Vec::new();
-            while rev_st.step()? {
-                callers.push((
-                    make_decl_node_info(
-                        rev_st.col_i64(0),
-                        rev_st.col_text(1),
-                        rev_st.col_text(2),
-                        rev_st.col_text(3),
-                        rev_st.col_text(4),
-                        "resolved",
-                    ),
-                    rev_st.col_text(5),
-                ));
-            }
-            for (nb, slot) in callers {
-                admit_edge(
-                    direction,
-                    bound_nodes,
-                    &mut visited,
-                    &mut frontier,
-                    &mut edges,
-                    &mut truncated,
-                    &mut boundary_edges_omitted,
-                    &cur,
-                    nb,
-                    slot,
-                    depth,
-                );
+        } else if cur.status == "external_or_missing" && cur.environment_sha256.is_none() {
+            external_reverse.reset()?;
+            external_reverse.bind_text(1, &cur.name)?;
+            external_reverse.bind_opt_text(2, package)?;
+            external_reverse.bind_opt_text(3, package)?;
+            external_reverse.bind_opt_text(4, toolchain)?;
+            external_reverse.bind_opt_text(5, toolchain)?;
+            while external_reverse.step()? {
+                connect(read_dep_node(&external_reverse, "resolved"), external_reverse.col_text(6));
             }
         }
     }
@@ -2187,6 +2208,7 @@ pub fn query_deps_scoped(
         total_active_decls,
         index_coverage_complete: missing_sig_decls == 0,
         boundary_edges_omitted,
+        ambiguous_reverse_lookups,
         nodes,
         node_details,
         node_statuses,
@@ -2207,59 +2229,54 @@ pub fn backfill_deps_and_sigs(db_path: &Path) -> EngineResult<BackfillReport> {
             RefusalOrError::Err(e) => Err(e),
         };
     }
-    let existing_sigs: std::collections::HashSet<i64> = {
-        let mut st = db.prepare(
-            "SELECT s.decl_id FROM decl_structural_sig s JOIN declaration d ON d.id=s.decl_id WHERE d.stale=0 AND d.superseded_by IS NULL",
-        )?;
-        let mut set = std::collections::HashSet::new();
-        while st.step()? {
-            set.insert(st.col_i64(0));
-        }
-        set
-    };
-    let indexed_deps = load_active_indexed_deps(&db)?;
-    let empty_deps: std::collections::BTreeSet<(String, String)> = std::collections::BTreeSet::new();
-    let pending: Vec<(i64, String, bool, bool)> = {
-        let mut st = db.prepare(
-            "SELECT d.id, d.record_json FROM declaration d WHERE d.stale=0 AND d.superseded_by IS NULL ORDER BY d.id ASC",
-        )?;
-        let mut rows = Vec::new();
-        while st.step()? {
-            let decl_id = st.col_i64(0);
-            let rec_json = st.col_text(1);
-            let needs_sig = !existing_sigs.contains(&decl_id);
-            let needs_dep_repair = match recorded_dep_pairs(&rec_json) {
-                Some(expected) => indexed_deps.get(&decl_id).unwrap_or(&empty_deps) != &expected,
-                None => false,
-            };
-            if needs_sig || needs_dep_repair {
-                rows.push((decl_id, rec_json, needs_sig, needs_dep_repair));
-            }
-        }
-        rows
-    };
-    let tx = db.begin_immediate()?;
+    let mut scan = db.prepare(
+        "SELECT d.id,s.decl_id IS NULL FROM declaration d LEFT JOIN decl_structural_sig s ON s.decl_id=d.id WHERE d.stale=0 AND d.superseded_by IS NULL AND d.id>? ORDER BY d.id LIMIT 128",
+    )?;
+    let mut indexed_deps = prepare_indexed_deps(&db)?;
     let mut ins_sig = db.prepare(
         "INSERT OR IGNORE INTO decl_structural_sig(decl_id,conclusion_head,pi_depth,coercion_depth,stripped_type_key,coercion_stripped_key,basis_hint) VALUES(?,?,?,?,?,?,?)",
     )?;
-    let mut del_dep = db.prepare("DELETE FROM decl_dep WHERE decl_id = ?")?;
+    let mut del_dep = db.prepare("DELETE FROM decl_dep WHERE decl_id=?")?;
     let mut ins_dep = db.prepare(
         "INSERT OR IGNORE INTO decl_dep(decl_id,target_name,slot) VALUES(?,?,?)",
     )?;
-    let mut sigs_inserted = 0usize;
-    let mut deps_inserted = 0usize;
-    for (decl_id, rec_json, needs_sig, needs_dep_repair) in &pending {
-        let Ok(row) = crate::expr::parse_json_bounded(rec_json, 2048) else {
-            continue;
-        };
-        let Some(obj) = row.as_object() else {
-            continue;
-        };
-        if *needs_sig {
-            if let Some(type_tree) = obj.get("type_tree") {
+    let mut declarations_scanned = 0;
+    let mut sigs_inserted = 0;
+    let mut deps_inserted = 0;
+    let mut cursor = 0;
+    loop {
+        let tx = db.begin_immediate()?;
+        scan.reset()?;
+        scan.bind_i64(1, cursor)?;
+        // Materialize only IDs here. Updating a table joined by an active cursor can
+        // otherwise change its remaining rows.
+        let mut batch = Vec::new();
+        while scan.step()? {
+            batch.push((scan.col_i64(0), scan.col_i64(1) != 0));
+        }
+        if batch.is_empty() {
+            break;
+        }
+        let mut record = db.prepare("SELECT record_json FROM declaration WHERE id=?")?;
+        for (decl_id, needs_sig) in batch {
+            cursor = decl_id;
+            record.reset()?;
+            record.bind_i64(1, decl_id)?;
+            if !record.step()? {
+                continue;
+            }
+            let Ok(row) = crate::expr::parse_json_bounded(&record.col_text(0), 2048) else {
+                continue;
+            };
+            let expected = record_dep_pairs(&row);
+            let actual = indexed_dep_pairs(&mut indexed_deps, decl_id)?;
+            if needs_sig || expected.as_ref().is_some_and(|deps| deps != &actual) {
+                declarations_scanned += 1;
+            }
+            if let Some(type_tree) = row.get("type_tree").filter(|_| needs_sig) {
                 let sig = compute_structural_sig(type_tree);
                 ins_sig.reset()?;
-                ins_sig.bind_i64(1, *decl_id)?;
+                ins_sig.bind_i64(1, decl_id)?;
                 ins_sig.bind_opt_text(2, sig.conclusion_head.as_deref())?;
                 ins_sig.bind_i64(3, sig.pi_depth as i64)?;
                 ins_sig.bind_i64(4, sig.coercion_depth as i64)?;
@@ -2267,33 +2284,15 @@ pub fn backfill_deps_and_sigs(db_path: &Path) -> EngineResult<BackfillReport> {
                 ins_sig.bind_text(6, &sig.coercion_stripped_key)?;
                 ins_sig.bind_text(7, &sig.basis_hint)?;
                 let _ = ins_sig.step()?;
-                if db.changes() > 0 {
-                    sigs_inserted += 1;
-                }
+                sigs_inserted += db.changes().max(0) as usize;
+            }
+            if let Some(deps) = expected {
+                deps_inserted += reconcile_deps(&db, &mut ins_dep, &mut del_dep, decl_id, &actual, &deps)?;
             }
         }
-        if *needs_dep_repair {
-            if let Some(expected) = recorded_dep_pairs(rec_json) {
-                let existing = indexed_deps.get(decl_id).unwrap_or(&empty_deps);
-                if existing.iter().any(|pair| !expected.contains(pair)) {
-                    del_dep.reset()?;
-                    del_dep.bind_i64(1, *decl_id)?;
-                    let _ = del_dep.step()?;
-                }
-                for (slot, dep) in expected {
-                    ins_dep.reset()?;
-                    ins_dep.bind_i64(1, *decl_id)?;
-                    ins_dep.bind_text(2, &dep)?;
-                    ins_dep.bind_text(3, &slot)?;
-                    let _ = ins_dep.step()?;
-                    if db.changes() > 0 {
-                        deps_inserted += 1;
-                    }
-                }
-            }
-        }
+        tx.commit()?;
     }
-    tx.commit()?;
+    let _snapshot = db.begin_read()?;
     let total_active_decls = {
         let mut st = db.prepare("SELECT COUNT(*) FROM declaration WHERE stale=0 AND superseded_by IS NULL")?;
         if st.step()? { st.col_i64(0).max(0) as usize } else { 0 }
@@ -2313,7 +2312,7 @@ pub fn backfill_deps_and_sigs(db_path: &Path) -> EngineResult<BackfillReport> {
     Ok(MathematicalOutcome::Accepted(BackfillReport {
         db_path: db_path.to_string_lossy().into_owned(),
         schema_version: SCHEMA_VERSION,
-        declarations_scanned: pending.len(),
+        declarations_scanned,
         sigs_inserted,
         deps_inserted,
         total_active_decls,

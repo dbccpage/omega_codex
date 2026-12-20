@@ -3,56 +3,10 @@ import One.«1.1.Aleph»
 import One.«3.0.RepairBoundaries»
 
 /-!
-# ANA-666 differential audit, Slice B completion: normal-form countermodels
+# Normal-form countermodels
 
-AuthorityEffect: None. GenesisEffect: None. No push.
-
-Drop-in completion of the PR #1509 staged
-`NormalFormCountermodels.lean` (`lean4/One/DifferentialAudit/`).
-Parallel owners eliminated or transported:
-
-* Row equivalence closure: owner `Aleph.Chains.Path`; `RowEquivalent`
-  is the symmetric closure stated as a `Path` over
-  `RowStep M N ∨ RowStep N M`, with the staged constructors recovered
-  as theorems. No parallel closure inductive.
-* Lift/forget terms: owner `One.Dual.Words.Term`/`value`/`unary`/
-  `noPair`. The staged parallel `UTerm` grammar is deleted;
-  depends-on-one-input is transported from the owner's `unary`.
-* Apartness laws: `One.Kernel.Irrefl`/`One.Kernel.Symm` owners;
-  `Cotrans` is the third field of fm/lean `Aleph.Apartness.IsApart`
-  (fetched 2026-12-17; different Lake project, statement-level
-  transport only). Tightness is not a field of `IsApart`.
-* Saturation: owner `Aleph.Algebra.cap`/`capAdd`/`capMul`
-  (`cap r a = min (r+1) a`); the staged `min t` laws are transported
-  to the owner and back.
-* Maximal vs greatest: ordering convention declared in §H
-  (coarser = larger). `Aleph.Dynamics.largest` is the greatest
-  stable refinement inside a fixed kernel — a different family,
-  meet-closed; the separating family here is not join-closed.
-  `no_largest`/`repair_breaks_step` are the sibling module's.
-  Correction of the existing claim, no new name: `sepA`/`sepB` are
-  maximal separating *equivalences*, not congruences — `sepB` is not
-  a congruence for `f3` and not stable under it (§H2). Observational
-  separation, algebraic congruence/stability, conditional uniqueness
-  and existence are four separate obligations (§H2); certificate,
-  algorithm and checker are three more (§D1b): a certificate for one
-  input is not an algorithm, certificates for all inputs give an
-  algorithm only by uniform selection (`Classical.choice`), and
-  checker rejection is not non-existence of a certificate.
-* RREF: six separations among well-formedness, certificate,
-  row-equivalence, uniqueness, algorithm, verification (§D1b), with
-  the canonical contract stated once (`RREFContract`) and the
-  certificate transported to it. Uniqueness of the RREF result under
-  the full contract is NOT refuted and NOT proved here; what is
-  separated is exactly what each component does not give.
-
-Definitions in §D are copied (renamed namespace only) from the N1
-module in `gemini.md` lines 110–191 (RREF) and 336–590 (Boolean
-union, Nat semiring saturation), so the countermodels apply to the
-audited definitions themselves, not to paraphrases.
-
-Lean 4.33.0 core only. No Mathlib, no sorry/admit/new axioms, no
-floats. Exact Rat/Int/Nat only.
+Finite examples separate checker soundness, existence, and uniqueness for
+RREF and Boolean union closure. This consolidates the staged PR #1509 work.
 -/
 set_option autoImplicit false
 
@@ -1176,53 +1130,16 @@ theorem chsh_contract :
     ¬ (4 : Int) ≤ 2 :=
   ⟨chsh_deterministic_bound, pr_chsh_four, pr_no_signalling, by decide⟩
 
-/-! ## D1c. RREF uniqueness: row-space invariant proved; exact
-remaining obligation; five obligations kept separate
+/-!
+## RREF uniqueness obligation
 
-Final repair (PR #1509). The five RREF obligations are distinct and
-none inherits another's evidence:
-
-1. **Soundness** of the checker: `verifyRREF_sound` (acceptance ⇒
-   well-formed + shape; not row-equivalence, not uniqueness).
-2. **Completeness** of the checker (`RREFCheckerComplete` below):
-   NOT proved. No theorem here says every well-formed shape matrix
-   is accepted by `verifyRREF`, and rejection is not non-existence
-   of a certificate (`verify_rejection_not_no_cert`).
-3. **Existence** of a certificate for every well-formed source
-   (`RREFExistence` below): NOT proved. `cert_iff_contract` only
-   repackages a supplied result; `rref_certs_to_algorithm` turns a
-   ∀∃ existence hypothesis into an algorithm by choice, it does not
-   supply the hypothesis.
-4. **Uniqueness** of the result under the full contract: reduced
-   below to one exact shape lemma (`RREFUniquenessObligation`),
-   still OPEN. The row-space invariant that was missing is now
-   proved (`spanW_rowEquivalent`): row-equivalent matrices whose
-   rows are all at least `width` long have the same span of
-   width-truncated rows. What remains is pure shape: two
-   `RREFShape` matrices, well-formed at one width, same row count,
-   same truncated span, are equal. That lemma is not proved here
-   and no compact core-Lean proof was available in this pass
-   (list-indexed pivot characterization); claiming uniqueness
-   without it would repeat the error §D1b fences.
-   `rref_conditional_uniqueness` remains conditional on an invariant
-   hypothesis at least as strong as the conclusion;
-   `rref_uniqueness_of_obligation` is conditional on the strictly
-   smaller shape obligation.
-5. **Production**: no algorithm in this module produces an RREF.
-   The Python `_rref` in `docs/observation_construction.py` computes
-   one over exact `Fraction`s and is regression-checked there, but
-   it is not verified against `RREFContract` here; production ≠
-   existence ≠ uniqueness.
-
-Truncation subtlety the invariant must survive: `addScaleRow`
-truncates via `zipWith`, and `RowEquivalent` is the symmetric
-closure, so a path may pass through ragged matrices with rows
-longer than `width`. It cannot pass through rows shorter than
-`width` when an endpoint is well-formed at `width`
-(`rowStep_length_ge` in both directions), and at width-truncation
-every step is an ordinary row operation — which is why the
-truncated span is invariant. The untruncated row space is not
-stated, and not claimed, to be invariant. -/
+`verifyRREF_sound` proves well-formedness and shape from acceptance.
+`spanW_rowEquivalent` preserves the width-truncated span; intermediate
+rows may be longer than the width. Uniqueness then requires equal
+well-formed RREF shapes with the same width, row count, and truncated
+span. Checker completeness, existence, and production remain separate
+obligations.
+-/
 
 /-- Checker completeness, stated exactly and NOT proved here. -/
 def RREFCheckerComplete : Prop :=

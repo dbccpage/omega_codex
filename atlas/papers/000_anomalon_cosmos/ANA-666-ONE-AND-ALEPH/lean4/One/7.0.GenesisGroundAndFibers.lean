@@ -4,17 +4,11 @@ namespace Aleph.Models.Genesis
 
 namespace Ch01
 /-!
-# Chapter 1 — The Containerless Ground, U0 Cut, and Primitive Difference
+# Containerless ground and primitive difference
 
-Core Lean 4 (`Init` only, no Mathlib, zero `sorry`, zero custom axioms,
-zero `Classical.choice`) recomposition of Rungs 0–1 foundations:
-1. Four-state `<>` host representation split (`OWE-05` open boundary);
-2. Primitive difference `(X, D, Z)` (`noSameness_ne_local` as contrapositive of
-   diagonal zero, offer sensitivity, and dropping transitivity);
-3. Non-transitive indiscernibility blocking quotients (`Indiscern3`, `nearCm`);
-4. Black-Wall 5-mode boundary witnesses;
-5. Two-point carriers `D2` (rigid pointed initiality) vs. `S2` (involutive swap)
-   and local refusal without global irreflexivity.
+The four host readings of `<>` leave OWE-05 open. The finite controls
+separate witnessed difference, nontransitive indiscernibility, pointed
+initiality, and local refusal.
 -/
 
 
@@ -341,16 +335,11 @@ end Ch01
 
 namespace Ch02
 /-!
-# Chapter 2 — Pre-Genesis Report Fibers, Homology Retraction, U1 Minimality & Bypass Contact
+# Report fibers and minimality
 
-Core Lean 4 (`Init` only, no Mathlib, zero `sorry`, zero custom `axiom` declarations,
-zero `Classical.choice`) recomposition of Rung 1–2 bridges:
-1. Report fibers and constructive finite factorization (replacing historical
-   `Classical.choice` extraction on `Fin n` domains);
-2. Pre-Genesis 1-complex chain retraction vs. attachment erasure;
-3. `U1` 5-field `(D, F, I, U, Q)` regime, cost-2 unary mark minimum `(2, 1)`,
-   uniform-rule erasure (`TFQ-0385`), and distinct `(3, 2)` exchange task;
-4. `BypassContact` occasion-bound `Answered` warrant vs. orbit coverage.
+Finite factorization uses a supplied listing. The U1 unary mark and
+exchange tasks have different cost terms. Bypass contact guarantees
+an occasion-bound answer on its declared terms.
 -/
 
 

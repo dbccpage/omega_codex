@@ -1,5 +1,5 @@
 /-
-  Aleph/Comparison/Transport.lean
+  Aleph/Transport.lean
   Ledger IDs: W01 (global section implies closed-walk survival),
   W02 (bijective-transport holonomy fixed-point equivalence),
   W03 (spanning-tree uniqueness theorem).

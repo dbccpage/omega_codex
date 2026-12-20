@@ -7,8 +7,6 @@ set_option autoImplicit false
 /-!
 # Aleph.Capacity.Generator — Unified Certified Lift, Re-Lift Driver & `G(n)` / `S(n)` Accounting
 
-AuthorityEffect: None. GenesisEffect: None.
-
 Single-owner consolidation of `SnKernel` (§3–§7), `SnRenewal` (re-lift bridge),
 and `SnArithmetic.SnTowerData` (additive tally & scoped subset schedule) directly
 over `One.Kernel.O` and `Aleph.Capacity.{Stage, LawfulLift, Resolves, EvolutionStep}`.

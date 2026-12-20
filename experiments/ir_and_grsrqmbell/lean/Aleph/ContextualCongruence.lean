@@ -1,5 +1,5 @@
 /-
-  Aleph/IR/ContextualCongruence.lean
+  Aleph/ContextualCongruence.lean
   Ledger IDs: A01 (maximal demand-preserving congruence), A03 (demand monotonicity).
   Novelty note (Part 4 audit): coincides with Słomiński's syntactic congruence
   `Θ_D = Syn(R_D)` in universal algebra.

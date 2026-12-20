@@ -22,12 +22,136 @@ rewrites are semantically complete. See
 - [Part I: One](#part-i-one): no consequences without an entered witness.
 - [Part II: Aleph](#part-ii-aleph): mathematical kernels, witnesses and development claims.
 - [Part III: Aleph IR](#part-iii-aleph-ir): demand-sensitive normalization and evidence.
+- [Independent memory for a future comparison](#independent-memory-for-a-future-comparison).
 - [Part IV: Recovery, construction and stable use](#part-iv-recovery-construction-and-stable-use) covers the consolidated experiments.
 - [Part V: Structural admission](#part-v-structural-admission-what-the-historical-systems-became): what the historical systems became.
 - [Part VI: Pre-Genesis (`ANA-000-PREGEN`)](#part-vi-pre-genesis-ana-000-pregen): consolidated pre-genesis manuscript.
 - [Part VII: S(n) (`ANA-001-SN`)](#part-vii-sn-ana-001-sn): consolidated $S(n)$ / $S^n$ manuscript.
 - [Part VIII: MSS-N (`ANA-002-MSSN`)](#part-viii-mss-n-ana-002-mssn): consolidated `MSS-N` manuscript.
 - [Part IX: Genesis Atlas (`ANA-003-GEN`)](#part-ix-genesis-atlas-ana-003-gen): consolidated Genesis Atlas manuscript.
+
+## Independent memory for a future comparison
+
+The reunion task distinguishes two meanings of a joint report. A
+coordinator who sees both histories before encoding can compute their
+comparison profile. Two encoders working independently must also preserve
+the differences each unknown partner could reveal. This changes the
+minimum alphabet size even with a single readout and no later control.
+[Research ledger and proofs.](../../../../experiments/ir_and_grsrqmbell/review.md)
+
+### TS-01. Exact independent and joint memory
+
+1. **Statement.** For a comparison $F(a,b,k)$, the minimum numbers of
+   realized independent messages are the numbers of distinct rows
+   $(F(a,b,k))_{b,k}$ and columns $(F(a,b,k))_{a,k}$. A coordinator
+   who already has $(a,b)$ needs exactly as many messages as there are
+   profiles $(F(a,b,k))_k$. A collision between messages must leave
+   all demanded comparisons equal. Sending the profiles attains the bounds.
+2. **Holds On (Terms).** The encoders are deterministic, the decoder
+   knows the control $k$, and every partner history is possible independently.
+   The comparison class allows arbitrary code alphabets and exact decoding
+   on realized inputs. The price is realized message count.
+3. **Discharges / Extends.** The joint comparison is a specialization
+   of the existing ANA-666 contextual kernel, with the controls indexed as
+   demands, and of Aleph's realized-fiber descent. The independent bound is
+   the usual deterministic simultaneous-message row and column argument.
+   [Yao, 1979.](https://doi.org/10.1145/800135.804414)
+4. **Counterexamples / Excluded Scope.** countermodel: a known fixed
+   partner can make several rows agree on the available inputs.
+   obstructs: the unrestricted partner count cannot be applied after
+   introducing that side information.
+5. **Lean / Rust / Receipt Pointers.** LEAN_VERIFIED. The standalone
+   proof checks preservation, attainment and equality of joint profiles.
+   The Aleph target checks `joint_kernel_eq_one_context` and
+   `joint_report_decodes_iff` against the shared source. The sufficient
+   independent decoder uses a representative of a realized column.
+   [Standalone theorem.](../../../../experiments/ir_and_grsrqmbell/lean/Aleph/TwoShipMemory.lean)
+   [Native integration.](../../../../fm/lean/Aleph/0.2.3.1.9.IndependentComparison.lean)
+
+### TS-03. The finite spinorial comparison
+
+1. **Statement.** For histories $A,B\in Q_8$, the ideal reunion contrast
+   is $C_{L,R}=\operatorname{Re}(A^{-1}L^{-1}RB)$ and the probability
+   of one output is $(1+C_{L,R})/2$. There are eight necessary and
+   sufficient messages per ship in every row below.
+
+   | Left controls | Right controls | Joint messages |
+   | --- | --- | ---: |
+   | $\{1\}$ | $\{1\}$ | 3 |
+   | $\langle i\rangle$ | $\{1\}$ | 5 |
+   | $\langle i\rangle$ | $\langle j\rangle$ | 8 |
+   | $Q_8$ | $Q_8$ | 8 |
+
+2. **Holds On (Terms).** The spin input is maximally mixed and the two
+   arms reunite coherently with equal independent scalar phases. The
+   positive output has amplitude operator $(LA+RB)/2$. Taking the trace
+   against the mixed input gives the displayed probability. The controls
+   act on the left and their identities are permitted.
+3. **Discharges / Extends.** At identity controls the matching partner
+   gives contrast $1$ and every mismatch gives a different value.
+   This forces eight rows and eight columns. Jointly, trace cyclicity
+   makes the comparison depend on $d=BA^{-1}$. Putting $t=L^{-1}R$,
+   each test singles out $d=t^{-1}$ and $d=-t^{-1}$ with signs $+1$
+   and $-1$. All untested elements share the zero profile. This gives
+   the four joint counts and explains their dependence on the effective
+   controls. The ledger also derives the general translation-stabilizer
+   formula and the unbounded signed-equality family. These are
+   specializations of the standard communication and representation
+   arguments. [Proof and prior art.](../../../../experiments/ir_and_grsrqmbell/review.md#two-ship-theorem)
+4. **Counterexamples / Excluded Scope.** countermodel: $(A,B)=(1,i)$
+   and $(j,-k)$ agree in $A^{-1}B=i$ and have opposite contrasts at
+   $(L,R)=(1,i)$. obstructs: $A^{-1}B$ alone need not encode all
+   future noncommuting-control readouts.
+5. **Lean / Rust / Receipt Pointers.** LEAN_VERIFIED and FINITE_CHECKED.
+   Lean checks `Q8.relative_factor`, `Q8.joint_counts`, the
+   noncommuting-control collision and the separate finite-alphabet lower
+   bound `q8_minimum_messages`.
+   The independent checker enumerates all 64 history pairs. The exact
+   table is an abstract comparison witness. Coherence, phase control
+   and a physical reunion are supplied terms.
+   [Lean source.](../../../../experiments/ir_and_grsrqmbell/lean/Aleph/TwoShipMemory.lean)
+   [Independent checker.](../../../../experiments/ir_and_grsrqmbell/check_two_ship_memory.py)
+
+### TS-04. Rotation forgetting and the missing sign
+
+1. **Statement.** Passing from $Q_8$ to $V_4$ identifies the histories
+   $1,-1$. With partner $1$ and identity controls, these give output
+   probabilities $1,0$. Keeping the rotation and one binary distinction
+   per ship suffices to reconstruct the history and is minimal under
+   the exact all-partners terms.
+2. **Holds On (Terms).** Isolated spin observations see a conjugation
+   channel, so opposite signs agree. Reunion compares coherent lifts
+   of those rotations with a specified phase reference. Under a chosen
+   rotation section, product signs use addition modulo two with the
+   section's cocycle correction.
+3. **Discharges / Extends.** Aleph's existing obstruction API accepts
+   the sign collision as a certificate. The same integration accepts
+   both projections of the ANA-666 three-label clock/spin table as
+   separate certificates. That abstract table checks mutual
+   underdetermination and its two-label lower bound. The spinorial sign
+   effect is established interferometry.
+   [Rauch et al., 1975.](https://doi.org/10.1016/0375-9601(75)90798-7)
+   [Oi, 2003.](https://doi.org/10.1103/PhysRevLett.91.067902)
+4. **Counterexamples / Excluded Scope.** countermodel: a lift of a
+   nonidentity rotation of order two has square $-1$. obstructs: the
+   rotation projection has no homomorphic section, so the extra
+   sign cannot compose as an independent multiplicative bit. When the
+   relevant comparisons have zero contrast, sign changes are invisible
+   to that task. An untracked phase or incoherent reunion can remove
+   the observable sign distinction.
+5. **Lean / Rust / Receipt Pointers.** LEAN_VERIFIED and FINITE_CHECKED.
+   `sign_loss`, `sign_composition` and `no_homomorphic_section`
+   check the finite model. The native `IndependentComparison` Lake
+   target imports the two ANA-666 IR ledger sources and the standalone
+   comparison in place. It reuses Aleph's certificate and descent
+   definitions. The general unary ledger factorization is
+   $\pi=h\circ q$ for a surjective $q$ with $\ker q\subseteq\Theta$.
+   Its Lean theorem and the finite clock/spin table remain in their
+   ANA-666 owner files.
+   [IR core.](lean4/One/3.3.IrLedgerCore.lean)
+   [Clock and spin table.](lean4/One/3.4.IrLedgerCounterexamples.lean)
+   [Aleph integration.](../../../../fm/lean/Aleph/0.2.3.1.9.IndependentComparison.lean)
+   [Replay and novelty assessment.](../../../../experiments/ir_and_grsrqmbell/review.md#verification)
 
 ## Finite future kernels and normal-form results
 

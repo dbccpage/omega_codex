@@ -1,5 +1,5 @@
 /-
-  Aleph/Exhaustion/ExtremalQuotient.lean
+  Aleph/ExtremalQuotient.lean
   Ledger IDs: E08 (exact extremal monoid `I_*`), E09 (`I_*` is not finitely generated).
   Core Lean 4 only (`import Init`). Zero `sorry`, zero `admit`, zero custom axioms.
 -/

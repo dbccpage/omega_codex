@@ -1,0 +1,73 @@
+{
+  "schema_version": "2.0.0",
+  "proposal_id": "two-ships-aleph-consolidation-batch1",
+  "snapshot_revision": 51,
+  "target_kind": "subgraph",
+  "gate_status": "QUARANTINED_UNVERIFIED",
+  "nodes": [
+    {
+      "schema_version": "2.0.0",
+      "id": "DER-TS-ALEPH-CONSOLIDATION",
+      "code": "TS-ALEPH-CONSOLIDATION-BATCH1",
+      "title": "Two Ships consolidation batch 1: relay gauge/cycle invariance, exact layer-cake L1->L2 lift, and the Bell positive-extension LocalGlobalSystem instance",
+      "statement": "Consolidation batch 1 for experiments/012_gr_sr_gm_bell_aleph_one (Two Ships): three core-only Aleph modules — Aleph.RelayGauge (general closed-cycle origin-gauge invariance walkSum_gauge_closed, relay-excess split twoE_eq_twoDeltaS_add_twoOmega, the general relay dominance bound relay_dominance_bound with the three-minimum inequality and nonnegativity, degenerate-symmetric forcing twoOmega_zero_of_degenerate_dominance, and the corrected normalized origin shift S6-04 as twoS_originShift_invariant/twoE_originShift_invariant/twoW_originShift), Aleph.LayerCakeLift (the exact discrete layer-cake lift: lift_norm_sq, lift_isometry, lift_isometry_nat, lift_inner_eq_min, lift_inner_plus_l1_eq_mass, lift_inner_eq_mass_minus_tv, and the ordinary-L1 parallelogram obstruction l1_parallelogram_fails), and WitnessedDifference.BellPositiveExtension (bellLocalGlobal: the Bell row of the canonical LocalGlobalSystem schema with soundness bell_sound_bound scaledChsh T <= 2*D for every nonnegative joint of mass D reproducing the observed tables; chshDet4_le_two; pr_parity_unrealizable4; the isotropic eta=3/4 table scaled by 16 with full support and scaledChsh 48 > 32; chsh_violation_not_support_holonomy; bell_local_green_global_red). All exported theorems audited to {propext, Quot.sound} on Lean 4.33.0 at main commit 507f8c641d; zero sorryAx. Completeness of the instance is deliberately not claimed and is owed separately.",
+      "statement_sha256": "PENDING_REHASH_AT_GATE_VALIDATION",
+      "bucket": "DERIVED",
+      "status_detail": "LEAN4_VERIFIED",
+      "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
+      "holds_on": [],
+      "defines_terms": [],
+      "subjects": [
+        {"code": "03E", "key": "sets-and-relations", "label": "Set theory", "review_slug": "ts-aleph-consolidation-batch1", "role": "primary", "statement_sha256": "PENDING_REHASH_AT_GATE_VALIDATION", "system": "MSC2020"},
+        {"code": "60-XX", "key": "probability-theory", "label": "Probability theory", "review_slug": "ts-aleph-consolidation-batch1", "role": "secondary", "statement_sha256": "PENDING_REHASH_AT_GATE_VALIDATION", "system": "MSC2020"}
+      ],
+      "outgoing_edge_ids": ["EDGE::DER-TS-ALEPH-CONSOLIDATION::motivates_bridge::OWE-3134", "EDGE::DER-TS-ALEPH-CONSOLIDATION::motivates_bridge::OWE-3507"],
+      "incoming_edge_ids": ["EDGE::DER-14502::derives::DER-TS-ALEPH-CONSOLIDATION"],
+      "artifacts": [
+        {"kind": "lean_decl", "role": "primary_lean_proof", "file": "fm/lean/Aleph/0.4.1.12.6.RelayGauge.lean", "module": "Aleph.RelayGauge", "source_sha256": "RECOMPUTE_AT_GATE", "theorems": ["walkSum_gauge_telescope", "walkSum_gauge_closed", "twoE_eq_twoDeltaS_add_twoOmega", "twoE_reverse_eq_twoDeltaS_sub_twoOmega", "relay_dominance_bound", "twoOmega_zero_of_degenerate_dominance", "twoS_originShift_invariant", "twoW_originShift", "twoE_originShift_invariant", "twoOmega_originShift"], "allowed_axioms": ["propext", "Quot.sound"]},
+        {"kind": "lean_decl", "role": "primary_lean_proof", "file": "fm/lean/Aleph/0.6.4.2.6.LayerCakeLift.lean", "module": "Aleph.LayerCakeLift", "source_sha256": "RECOMPUTE_AT_GATE", "theorems": ["lift_norm_sq", "lift_isometry", "lift_isometry_nat", "lift_inner_eq_min", "lift_inner_plus_l1_eq_mass", "lift_inner_eq_mass_minus_tv", "l1_parallelogram_fails"], "allowed_axioms": ["propext", "Quot.sound"]},
+        {"kind": "lean_decl", "role": "primary_lean_proof", "file": "fm/lean/Aleph/1.1.0.0.206.BellPositiveExtension.lean", "module": "WitnessedDifference.BellPositiveExtension", "source_sha256": "RECOMPUTE_AT_GATE", "theorems": ["chshDet4_le_two", "pr_parity_unrealizable4", "pointMass", "part_eq_cellSign", "detTotal_eq_chshDet", "bell_sound_bound", "bell_localFine", "iso_full_support", "iso_row_mass", "iso_scaled_chsh", "chsh_violation_not_support_holonomy", "bell_local_green_global_red"], "allowed_axioms": ["propext", "Quot.sound"]},
+        {"kind": "local_disk", "role": "consolidation_crosswalk", "path": "experiments/012_gr_sr_gm_bell_aleph_one/docs/consolidation_crosswalk.md", "content_sha256": "RECOMPUTE_AT_GATE"},
+        {"kind": "local_disk", "role": "experiment_lean_module", "path": "experiments/012_gr_sr_gm_bell_aleph_one/lean/Paper012Claims.lean", "content_sha256": "RECOMPUTE_AT_GATE"}
+      ],
+      "claim_role": "characterization",
+      "taxonomy_review": {},
+      "gate_status": "QUARANTINED_UNVERIFIED",
+      "revision": 1
+    },
+    {
+      "schema_version": "2.0.0",
+      "id": "OWE-BELL-COMPLETENESS",
+      "code": "OWE-BELL-COMPLETENESS",
+      "title": "Completeness of the Bell positive-extension LocalGlobalSystem instance (LP strong duality / Farkas)",
+      "statement": "OWE-BELL-COMPLETENESS: discharge the completeness half of the Bell positive-extension LocalGlobalSystem instance WitnessedDifference.BellPositiveExtension.bellLocalGlobal — from the emptiness of the obstruction witness (no scaled CHSH value above 2*D) construct a nonnegative joint of mass D over the sixteen deterministic assignments reproducing the observed tables, i.e. LP strong duality / a Farkas construction for the marginal system on the four-setting two-outcome scenario. Discharge path: Aleph.LpBell rational LP duality (weak_duality_rat, certificate_optimal, farkas_equality_sound) combined with the finite rational dichotomy machinery of ANA-006-COGOPS/001 (ContextualDuality.contextuality_strong_duality). On discharge, promote bellLocalGlobal to a CompleteLocalGlobalSystem with global_iff_obstruction_empty and upgrade the OP-3.5 CHSH half from closed-on-bounded-models to a general statement.",
+      "statement_sha256": "PENDING_REHASH_AT_GATE_VALIDATION",
+      "bucket": "OWED",
+      "status_detail": "OPEN_PROOF_OBLIGATION",
+      "layer": "6_OWED_BRIDGES",
+      "holds_on": [],
+      "defines_terms": [],
+      "subjects": [
+        {"code": "90-XX", "key": "operations-research-mathematical-programming", "label": "Operations research; mathematical programming", "review_slug": "owe-bell-completeness", "role": "primary", "statement_sha256": "PENDING_REHASH_AT_GATE_VALIDATION", "system": "MSC2020"}
+      ],
+      "outgoing_edge_ids": [],
+      "incoming_edge_ids": ["EDGE::DER-TS-ALEPH-CONSOLIDATION::motivates_bridge::OWE-BELL-COMPLETENESS"],
+      "artifacts": [
+        {"kind": "lean_decl", "role": "obstruction_boundary", "file": "fm/lean/Aleph/1.1.0.0.206.BellPositiveExtension.lean", "module": "WitnessedDifference.BellPositiveExtension", "source_sha256": "RECOMPUTE_AT_GATE", "theorems": ["bell_sound_bound"], "allowed_axioms": ["propext", "Quot.sound"]}
+      ],
+      "claim_role": "obligation",
+      "taxonomy_review": {},
+      "gate_status": "QUARANTINED_UNVERIFIED",
+      "revision": 1
+    }
+  ],
+  "edges": [
+    {"id": "EDGE::DER-14502::derives::DER-TS-ALEPH-CONSOLIDATION", "from": "DER-14502", "to": "DER-TS-ALEPH-CONSOLIDATION", "kind": "derives", "is_deductive": true, "note": "The Bell positive-extension instance extends the unified LocalGlobalSystem schema (DER-14502) with a fourth domain instance; soundness uses the schema's sound_obstruction contract.", "premise_group_ids": [], "terms_applied": []},
+    {"id": "EDGE::DER-TS-ALEPH-CONSOLIDATION::motivates_bridge::OWE-BELL-COMPLETENESS", "from": "DER-TS-ALEPH-CONSOLIDATION", "to": "OWE-BELL-COMPLETENESS", "kind": "motivates_bridge", "is_deductive": false, "note": "The instance's soundness leaves completeness open; this obligation is created by the same batch.", "premise_group_ids": [], "terms_applied": []},
+    {"id": "EDGE::DER-TS-ALEPH-CONSOLIDATION::motivates_bridge::OWE-3134", "from": "DER-TS-ALEPH-CONSOLIDATION", "to": "OWE-3134", "kind": "motivates_bridge", "is_deductive": false, "note": "Non-deductive comparison: OWE-3134 states the finite Bell scenario LHV-extension LP; OWE-BELL-COMPLETENESS is its constructive discharge path through LpBell.", "premise_group_ids": [], "terms_applied": []},
+    {"id": "EDGE::DER-TS-ALEPH-CONSOLIDATION::motivates_bridge::OWE-3507", "from": "DER-TS-ALEPH-CONSOLIDATION", "to": "OWE-3507", "kind": "motivates_bridge", "is_deductive": false, "note": "Non-deductive comparison: OWE-3507's Farkas certificates for the isotropic family are the exact-receipt counterpart of the scaled isotropic table Tiso used here.", "premise_group_ids": [], "terms_applied": []}
+  ],
+  "terms_docs": [],
+  "created_at_utc": "2026-12-19T00:00:00Z",
+  "notes": "Staged by the 2026-12-19 Two Ships consolidation pass (directive 'Two Ships, Aleph and TOE v0.0.0.1'). IMPORTANT: statement_sha256 / source_sha256 / content_sha256 fields carry PENDING_REHASH_AT_GATE_VALIDATION / RECOMPUTE_AT_GATE sentinels — the consolidation environment could not run the Rust gate; recompute all hashes (sha256 of the statement strings and of the referenced files at the branch merge commit) before running dag_v2_gate --verify --proposal dag/v2/proposals/pending/two-ships-aleph-consolidation-batch1.json. Structural validation performed at staging: JSON shape per dag/v2/schemas/dag_v2.schema.json ProposalV2, snapshot_revision 51 == dag/v2/manifest.json.snapshot_seq, node/edge id hygiene, symmetric link fields, acyclic deductive subgraph. Source commit 507f8c641d; Lean 4.33.0."
+}

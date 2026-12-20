@@ -6,6 +6,10 @@ import Init
 Zero-axiom constructive Lean 4 core (`Init` only, no Mathlib, no `sorry`, no `funext`,
 no `propext`, no `Classical.choice`, no `Quot.sound`, no `omega`).
 
+Confrontation tokens carry two port roles, a verdict, and a declared gluing
+relation. Locus equality is the reflexive, symmetric, transitive closure of
+gluing. The examples separate that equality from observational agreement
+and show that equal cut support can conceal different cohomology classes.
 -/
 
 set_option autoImplicit false

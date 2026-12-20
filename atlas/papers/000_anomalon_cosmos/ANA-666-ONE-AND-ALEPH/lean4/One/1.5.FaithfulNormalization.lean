@@ -5,49 +5,13 @@ import One.«2.0.LocalCuts»
 set_option autoImplicit false
 
 /-!
-# ANA-666 — One.FaithfulNormalization: future-faithful normalization (canonical owner)
+# Future-faithful normalization
 
-AuthorityEffect: None. Genesis: None.
-
-This module is the canonical owner, inside the `OneReading` package, of
-the future-table normalization theory formerly staged as
-`One/DifferentialAudit/FutureKernel.lean` (PR #1509, Slice A). That
-staging module is deleted once this file lands; no shim is retained.
-`AlephIR.SymbolGame.joint_future`, the module's previous sole
-declaration, is preserved verbatim below.
-
-Owner reconciliation (unchanged from the staging module):
-`One.Kernel.Refines`/`FiberConstant`/`Factors`/`Joint` (`One/Core.lean`)
-are used, not restated; `One.LocalCuts.Context.paid` is the admitted
-decoder at identity demand (§10 transport); `Aleph.Dynamics.Future`
-(total, no refusal/cost/label) and
-`AlephIR.SymbolGame.partialAutomaton` (refusal, no cost/label) differ
-from the profile notion, with transports and a cost separation in §10.
-
-Remaining restated definitions — `FutureTable`, `Stable`, `Faithful`,
-`runWord`, `wordCost`, `profile`, `HorizonEq`, `FutureEq`,
-`refineStep`/`refineIter`/`refineReport` (shape of
-`Aleph.Discovery.Pfp`, `fm/lean/Aleph/0.2.3.1.5.FutureFaithfulCompression.lean`)
-and `dedupList`/`classCount` (shape of
-`Aleph.Discovery.ObservationalAdequacy`,
-`fm/lean/Aleph/0.2.3.1.2.ObservationalAdequacy.lean`) — are verbatim in
-shape the fm owners, which are NOT importable here: this package's
-`lakefile.toml` declares zero dependencies and lib roots
-`["One", "ComponentBoundary"]`. Transport obligation (OPEN,
-package-level): if `fm/lean` becomes a dependency, delete the local
-copies and alias the Pfp/ObservationalAdequacy owners; statements are
-shaped to survive that aliasing unchanged. `Mergeable` is defined in no
-owner; it names the right-hand side of `Pfp.mergeable_iff`.
-
-Contents: finite-family law (§1, §6), shortest separating-word
-extraction with minimality and sharp horizon (§2, §8), sharpness of
-`d = m - |im q|` for the three distinct quantities (§3, §9),
-factorization levels (§4), IR-level separations (§5), unconditional
-greatest stable equivalence via the label-augmented profile (§7),
-canonical `refineReport` and refinement-history extraction (§9),
-owner transports (§10), incremental normalization update law (§11).
-
-Core Lean only, no Mathlib, no `sorry`/`axiom`. Exact `Rat`/`Int`.
+Future reports include endpoint readouts, refusal, labels, and word costs.
+The local table and refinement operations follow `Aleph.Discovery.Pfp`;
+finite class counting follows `Aleph.Discovery.ObservationalAdequacy`.
+The pullbacks to `Aleph.Dynamics.Future` and
+`AlephIR.SymbolGame.partialAutomaton` state the preserved fields explicitly.
 -/
 
 /-! Joint protected observations for ONE's partial-action interface.
@@ -544,18 +508,12 @@ theorem disabled_cost_no_separation :
   | cons a t => rfl
 
 
-/-! ## 3. Sharpness of the bound `d = m - |im q|`
+/-!
+## Sharpness of the refinement bound
 
-Bound accounting (existing owners): strict refinements each add a class
-(`strict_refinement_increases_classes`), so at most `d` strict steps
-before the class cap `m`; detection iterate is `d` (`finite_fixed`:
-kernels at `d` and `d+1` agree); distinguishing length is `≤ d` under
-label coverage (`horizon_complete` + extraction above). These are three
-different quantities bounded by the same `d`. Below: distinguishing
-length and horizon detection are sharp in general (countdown family;
-Aleph.md §6 had only the 3-state Lean instance and a paper argument).
-Sharpness of the strict-refinement count for the concrete iterates is
-NOT proved here. -/
+Each strict refinement adds a class. A chain of length
+`m - |im q|` attains the bound.
+-/
 
 /-- Distinct values of a report, shape of
 `ObservationalAdequacy.classCount` (core `List.dedup`). -/
@@ -2392,32 +2350,12 @@ theorem futureEq_iff_dynamics_future_of_total_zero {X A L W : Type}
     rw [hrun w x, hrun w y]
     simp [h w]
 
-/-! ## 11. Incremental normalization update law (Aleph IR)
+/-!
+## Adding a demand
 
-The update law is the finite-family law read incrementally: adjoining
-one new demand `p` to an already-normalized demand `q` intersects the
-two normalizations, `N_T(Joint q p) = N_T(q) ∩ N_T(p)`
-(`mergeable_joint`, §1; family cons/append forms §6). It therefore
-*follows* from the finite-family law — no new normalization pass over
-the old demands is needed, and sequential updates associate. The four
-boundary regimes are distinct and are not identified:
-
-* **Empty family / constant demand:** `N_T(const)` is the base term,
-  not the total relation — it still splits by label, refusal, enabled
-  cost and continuations (`mergeable_const_not_total`,
-  `mergeable_empty_family_not_total`). Adjoining a constant demand to
-  an existing normalization is nevertheless a no-op
-  (`mergeable_update_const`).
-* **Universal (injective) demand:** normalization collapses to the
-  diagonal (`mergeable_universal`); adjoining it to anything yields
-  the diagonal (`mergeable_update_universal`).
-* **Stable-partial demand:** if the adjoined demand is already stable,
-  it needs no further normalization — the update is intersection with
-  its kernel exactly (`mergeable_stable_partial_update`), via
-  `mergeable_of_stable`. This is strictly weaker than universality:
-  a stable non-injective demand keeps its nontrivial kernel.
-* **Self-update:** re-adjoining the same demand changes nothing
-  (`mergeable_update_self`, cf. duplicate idempotence §6). -/
+At a fixed table, the future kernel for a joint demand is the intersection
+of the two future kernels. Stability and faithfulness supply the update law.
+-/
 
 /-- Sequential incremental updates associate: normalizing after two
 successive adjunctions is the triple intersection. -/
@@ -2501,72 +2439,15 @@ theorem mergeable_family_update_one {X A L : Type}
   rw [mergeable_family_append, mergeable_family_singleton]
 
 
-/-! ## 12. Final repair (PR #1509): greatest ≠ intersection closure;
-degenerate cases; canonical fm correspondence
+/-!
+## Greatest stable kernel
 
-**Why the greatest stable kernel is not an intersection closure.**
-Three different intersections must not be conflated.
-
-1. *Intersection over demands* (joint law, §1/§6): adjoining a demand
-   intersects the normalizations, `N_T(q ⊔ p) = N_T(q) ∩ N_T(p)`.
-   This shrinks the relation; it says nothing about greatestness.
-2. *Intersection over candidate equivalences*: intersecting the
-   kernels of all stable refinements of `q` gives a relation
-   contained in every one of them — the finest end of the family, not
-   the greatest. (The identity report is always a stable refinement,
-   so that intersection is contained in equality.) Closing a family
-   of equivalences under intersection therefore cannot produce the
-   greatest stable equivalence; the order direction is wrong.
-3. *Intersection over observations* (the actual construction):
-   `futureReport T q` is one map, and its kernel is the intersection,
-   over all words `w`, of the pulled-back kernels of the readouts
-   `x ↦ profile T q x w` and `x ↦ labelProfile T x w`, together with
-   the current label. Greatestness is proved for that kernel
-   (`futureReport_greatest_five` below): every stable refinement's
-   kernel is contained in it, because stability propagates along
-   words (`stable_word_all`), and it is itself stable
-   (`futureReport_faithful`). The existential `Mergeable` is then
-   *equal* to this kernel (`mergeable_eq_futureReport`); transitivity
-   comes from the construction, not from pairing existential
-   witnesses and not from any closure operation on equivalences.
-
-**Greatest in a fixed kernel vs maximal separating pair.** The
-greatest element here is greatest *inside the fixed demand kernel*
-`K(q)` at a fixed table `T`, among stable refinements of `q`. That is
-a different poset from the separating family of DA-07
-(`One.DifferentialAudit.maximal_vs_greatest_contract`): maximal
-separating equivalences on three elements can be incomparable with
-no greatest separating element, because separation imposes a
-distinction that stability at a fixed table does not. Neither result
-contradicts the other; the demand differs.
-
-**Canonical `One.FaithfulNormalization` ↔ fm correspondence.** This module is the
-canonical owner in this package. The fm owners
-(`Aleph.Discovery.Pfp`, `fm/lean/Aleph/0.2.3.1.5.FutureFaithfulCompression.lean`;
-`Aleph.Discovery.ObservationalAdequacy`,
-`fm/lean/Aleph/0.2.3.1.2.ObservationalAdequacy.lean`) are not
-importable here (zero-dependency lakefile), so the correspondence is
-shape-level and documented, not an import: `FutureTable`/`Stable`/
-`Faithful`/`runWord`/`wordCost`/`profile`/`HorizonEq`/`FutureEq`/
-`refineStep`/`refineIter`/`refineReport` mirror the Pfp shapes;
-`dedupList`/`classCount` mirror ObservationalAdequacy; `Mergeable`
-names the right-hand side of `Pfp.mergeable_iff` and is defined in no
-fm owner. In-package transports are proved in §10
-(`partialAutomaton_equiv_iff`: endpoint-report agreement only, no
-cost; `futureEq_iff_dynamics_future_of_total_zero`: total zero-cost
-case is `Aleph.Dynamics.Future`). Open obligation, unchanged: if
-`fm/lean` becomes a dependency, delete the local copies and alias the
-fm owners; no shim is to be left behind.
-
-**Collapse/persistence atom vs endpoints; no Genesis promotion.**
-The collapse/persistence atom (DA-08: unrestricted reachability
-collapses, persistence is bought by refusal terms,
-`One.DifferentialAudit.unrestricted_reach_iff`/`weakest_restriction`)
-and the endpoint readouts of this module (profile endpoint report,
-refusal, accumulated cost) are separate statements at separate
-layers. Neither is promoted to a Genesis claim: the origin of the
-first distinction or demand is not derived here.
-AuthorityEffect: None. Genesis: None. -/
+The future report meets the readouts over words. Its kernel is stable and
+contains every stable refinement of the fixed demand. Intersecting all
+candidate kernels instead gives their finest common refinement.
+The greatest kernel here concerns a fixed table and fixed demand;
+the separating examples in DA-07 impose different terms.
+-/
 
 /-- **Greatest stable equivalence, five properties** (final-repair
 packaging of §7): the future-profile kernel (1) is an equivalence,
