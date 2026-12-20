@@ -1,6 +1,0 @@
-name = "HamiltonJacobi"
-version = "0.1.0"
-defaultTargets = ["HamiltonJacobi"]
-
-[[lean_lib]]
-name = "HamiltonJacobi"
