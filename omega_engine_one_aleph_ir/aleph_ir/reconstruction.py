@@ -134,6 +134,37 @@ def _algebra_pattern(conclusion):
     return None
 
 
+def exchange_basis(tree):
+    """Recognize a closed exchange statement without consulting the declaration name."""
+    binders, goal = _peel_pi(tree)
+    pattern = _algebra_pattern(goal)
+    if not pattern or not pattern[0].startswith("exchange-"):
+        return None
+    law, operator, carrier, _ = pattern
+    if binders != [(0, carrier)] * 3:
+        return None
+    # The kernel checks the actual instances and operand order against the target.
+    for sort, op, symbol in (("Nat", "HAdd.hAdd", "+"), ("Nat", "HMul.hMul", "*"),
+                             ("Bool", "Bool.xor", "Bool.xor")):
+        if carrier == ["c", [None, sort], []] and operator == op:
+            return {"law": law, "carrier": sort, "operation": symbol}
+    return None
+
+
+def exchange_statement(basis):
+    """Regenerate both sides from the operation and direction alone."""
+    op = basis["operation"]
+    def apply(x, y):
+        return f"(Bool.xor {x} {y})" if op == "Bool.xor" else f"({x} {op} {y})"
+
+    if basis["law"] == "exchange-left":
+        left, right = apply("a", apply("b", "c")), apply("b", apply("a", "c"))
+    else:
+        left, right = apply(apply("a", "b"), "c"), apply(apply("a", "c"), "b")
+    equation = f"{left} = {right}"
+    return f"∀ a b c : {basis['carrier']}, {equation}"
+
+
 def _outer_terms(tree, n):
     if not isinstance(tree, list):
         return tree
@@ -294,8 +325,10 @@ def _replay(spec, pair, jobs, out):
             exact = [f"exact _root_.{item}" for item in names]
             term[role] = exact[0] if len(exact) == 1 else "first | " + " | ".join(exact)
         tactic = CONSTRUCTIONS[job["construction"]].lowering.format(**term)
+        basis = job.get("statement_basis")
+        statement = exchange_statement(basis) if basis else f"type_of% @_root_.{name}"
         return (
-            f"\ntheorem {theorem} : type_of% @_root_.{name} := by\n"
+            f"\ntheorem {theorem} : {statement} := by\n"
             f"  intros\n  {tactic}\n"
             f"run_cmd AlephIR.Reconstruct.audit `{theorem} `{name} `{pair.module} {artifact}\n"
         )
@@ -436,6 +469,7 @@ def reconstruct_shard(db_path, spec, build, work_dir, *, limit_per_construction=
                 mechanisms["missing_implementation"] += 1
                 continue
             if (rule not in known and demand_counts[rule] < 2
+                    and not rule.startswith("exchange-")
                     and rule not in {"equivalence-closure", "closure-idempotence", "closure-extensivity",
                                      "quotient-reduction", "quotient-soundness"}):
                 mechanisms["singleton_without_checked_construction"] += 1
@@ -482,6 +516,7 @@ def reconstruct_shard(db_path, spec, build, work_dir, *, limit_per_construction=
                     "source_sha256": row["source_sha256"], "export_policy_sha256": row["policy_sha256"],
                     "package": spec["package"], "toolchain": env_info["compiler"],
                 },
+                "statement_basis": exchange_basis(rec["type_tree"]) if rule.startswith("exchange-") else None,
                 "construction": rule,
                 "relation": _application(goal)[0],
                 "terms": list(CONSTRUCTIONS[rule].terms),
