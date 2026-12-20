@@ -882,3 +882,129 @@ with equality at \((\epsilon,-\epsilon,\epsilon)\). For unequal positive spacing
 The common mechanism is demand preservation under projection, not an equivalence of the three residuals. Amplitude algebra, physical composition, metric soldering and coupled dynamics remain separate admissions or proof obligations.
 
 Status: incidence theorem and displayed elementary identities proved in prose; no new Lean build performed. R-1 is closed for finite exact two-coverage, not arbitrary hypergraphs.
+
+
+---
+
+## 9. Dynamics and Hamilton–Jacobi (HJ-01–08, DYN-01–08)
+
+Source: supplied 820-line Init-only DynamicsAndHamiltonJacobi module. Mathematical integration; source Lean not kernel checked.
+
+### 9.1 Nullity, work and descent
+
+\[
+Z(D(x,x)),\quad \neg Z(D(x,y))\Rightarrow x\ne y.
+\]
+\[
+D(x,z)=D(x,y)+D(y,z)\Rightarrow D(x,y)=D(o,y)-D(o,x).
+\]
+For residual \(r\in V^*\) and admitted variations \(W\subseteq V\),
+\[
+\forall w\in W:r(w)=0\iff r\in(\operatorname{span}W)^\perp.
+\]
+Thus full variation detects every residual; restricted variation need not. Witness \(r=(1,0),W=\{(0,v)\}\). Zero verdict loses signed residual \(+1,-1\).
+
+### 9.2 Discrete action and relational clock
+
+\[
+A(q)=(q-a)^2+(b-q)^2,\quad R=2(2q-a-b),
+\quad A(q+s)-A(q)=Rs+2s^2.
+\]
+Stationarity is not finite invariance. Integer stationary midpoint exists iff \(a+b\) is even.
+
+For positive rational clock increments \(h,k\), mass \(m>0\), displacements \(u,v\),
+\[
+\boxed{\frac m2\left(\frac{u^2}{h}+\frac{v^2}{k}-\frac{(u+v)^2}{h+k}\right)
+=\frac{m(ku-hv)^2}{2hk(h+k)}.}
+\]
+Zero defect iff equal rates. Endpoint report \((u+v,h+k)\) loses action: \(m=2,h=k=1,(u,v)=(1,1),(0,2)\) gives costs \(2,4\).
+
+General finite chain \(h_i>0\):
+\[
+H=\sum h_i,\ U=\sum u_i,\quad
+\sum_i\frac{u_i^2}{h_i}-\frac{U^2}{H}
+=\sum_i h_i(u_i/h_i-U/H)^2
+=\frac1H\sum_{i<j}\frac{(h_j u_i-h_i u_j)^2}{h_i h_j}.
+\]
+Both equalities follow by expansion. Exact endpoint descent on equal-rate histories; otherwise retain excess as receipt. This is a conditional quadratic action, not a derivation of mass or time from U0.
+
+\[
+\delta A=\sum_i(p_i^{in}-p_i^{out})\delta q_i+\text{boundary terms},
+\quad z'=z+Bj,\quad \mathbf1^TB=0\Rightarrow\mathbf1^Tz'=\mathbf1^Tz.
+\]
+
+### 9.3 Bellman descent and HJ
+
+For finite nonempty legal candidate sets, additive costs, and a state report preserving future legality and incremental costs,
+\[
+S_{k+1}(y)=\min_{x\to y}\{S_k(x)+K_k(x,y)\}.
+\]
+Unreachable states carry \(+\infty\). Proof: partition legal histories by predecessor; each attained prefix minimum can be extended by an attained legal edge minimum. A lower bound on extension cost alone does not imply attainment. Dead-end prefix cost 0 and extensible prefix cost 1 with the same report refute naive quotient minimization.
+
+For \(m>0,\ t>h>0,\ d=x-x_0\),
+\[
+S(t,x)=md^2/(2t),\quad L(v)=mv^2/2,
+\]
+\[
+S_t+S_x^2/(2m)=0,\qquad
+S(t-h,x-hv)+hL(v)-S(t,x)=\frac{mh(tv-d)^2}{2t(t-h)}.
+\]
+Equality requires admissible \(v=d/t\); not automatic on integer velocity grids.
+Crossing branches \(m(x\pm1)^2/(2t)\) coincide at \(x=0\) but have opposite slopes. Their minimum need not be differentiable. Null verdicts for \(mv^2\) cannot determine positive mass. \(L=0\) collapses the Legendre map.
+
+### 9.4 Hamiltonian controls and separate complex lift
+
+\[
+J=\begin{pmatrix}0&1\\-1&0\end{pmatrix},\quad
+C_s=\frac{(1-s^2)I+2sJ}{1+s^2},\quad C_s^TC_s=I,\ C_s^TJC_s=J.
+\]
+Cleared numerator scales both norm squared and symplectic form by \((1+s^2)^2\); explicit Euler \(I+J\) scales both by 2.
+Free shear \((q,p)\mapsto(q+tp,p)\) preserves symplectic form and \(p^2\), commutes with translations, preserves \(p\). Example, not a general Noether theorem.
+
+For symmetric positive definite \(g\), \(J^2=-I\), \(g(Ju,v)=-g(u,Jv)\),
+\[
+h(u,v)=g(u,v)+i g(Ju,v),\quad h(v,u)=\overline{h(u,v)}.
+\]
+With \(i\) acting as \(J\), this convention is conjugate-linear in the first argument. Anisotropic \(g=\operatorname{diag}(2,1)\) fails skew compatibility for the displayed \(J\).
+\[
+\delta(A)=-i[H,A],\quad \delta(AB)=\delta(A)B+A\delta(B),\quad
+H^\dagger=H\Rightarrow\delta(A^\dagger)=\delta(A)^\dagger.
+\]
+Associative complex star algebra assumed. Intensity-only report on \((3,\pm4)/5\) collides; first mixed intensity for normalized Hadamard is \(49/50\) versus \(1/50\). Classical nullity and HJ do not force the complex lift.
+
+### 9.5 Lean admission audit
+
+- cycle_balance_conserves_charge: explicitly bind z0', z1', z2' : Int under autoImplicit false.
+- best_append: strengthen with an attained extension at bestI and conclude existence of an actual extension, not merely equality to a supplied edgeCost.
+- algebraic_derivation_product_rule: Leibniz only; add separate involution hypotheses and theorem for Hermiticity.
+- Integer polynomial identities are not analytic differentiation proofs; normalized rational Cayley is distinct from its integer numerator.
+- All supplied declarations remain UNCOMPILED; no kernel receipt asserted.
+
+Minimal proposed Lean repair (uncompiled):
+
+```lean
+import Init
+set_option autoImplicit false
+namespace MasterDynamics
+theorem cycleBalance (z0 z1 z2 j0 j1 j2 z0' z1' z2' : Int)
+    (h0 : z0' = z0 + j2 - j0)
+    (h1 : z1' = z1 + j0 - j1)
+    (h2 : z2' = z2 + j1 - j2) :
+    z0' + z1' + z2' = z0 + z1 + z2 := by omega
+
+theorem bestAppend {I : Type} {P E : I → Type}
+    (p : (i : I) → P i → Int) (e : (i : I) → E i → Int)
+    (bp : (i : I) → P i) (be : (i : I) → E i) (b : I)
+    (hp : ∀ i x, p i (bp i) ≤ p i x)
+    (he : ∀ i x, e i (be i) ≤ e i x)
+    (hb : ∀ i, p b (bp b) + e b (be b) ≤ p i (bp i) + e i (be i)) :
+    ∀ i x y, p b (bp b) + e b (be b) ≤ p i x + e i y := by
+  intro i x y
+  have h1 := hp i x
+  have h2 := he i y
+  have h3 := hb i
+  omega
+end MasterDynamics
+```
+
+Next: characterize the minimal future-legality/cost receipt for Bellman descent; distinguish preserving all histories from preserving only optimal value. No external clock or ambient spacetime is needed for the finite recurrence.
