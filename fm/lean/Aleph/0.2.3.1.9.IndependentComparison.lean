@@ -1,6 +1,6 @@
 import Aleph.«0.0.0.0.3.Obstruction»
 import Aleph.TwoShipMemory
-import One.«3.4.IrLedgerCounterexamples»
+import Aleph.IrLedgerCounterexamples
 
 /-!
 # Independent comparison in Aleph
