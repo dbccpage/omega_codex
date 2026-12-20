@@ -56,6 +56,11 @@ def audit (generated original owner : Name) (artifact : String) : CommandElabM U
   let canonical ← liftIO <| IO.FS.realPath loaded
   unless canonical.toString == artifact do
     throwError "imported artifact disagrees with the corpus build receipt"
+  let some target := env.find? original
+    | throwError "missing target type"
+  if info.levelParams.isEmpty && target.levelParams.isEmpty then
+    unless info.type == target.type do
+      throwError "regenerated statement differs from indexed target"
   let ax ← collectAxioms generated
   let originalAx ← collectAxioms original
   for name in ax do

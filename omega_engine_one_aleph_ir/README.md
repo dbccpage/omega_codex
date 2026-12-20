@@ -106,6 +106,9 @@ Python 3.12, standard library only.
 
 ## Run
 
+For the optional LeanGraph, Mathlib duplicate-declaration and LeanExplore
+workflow, see [Declaration audit and discovery](docs/declaration_audit.md).
+
 ```sh
 cd omega_engine_one_aleph_ir
 python3 -m unittest discover -s tests          # includes Lean replay tests
