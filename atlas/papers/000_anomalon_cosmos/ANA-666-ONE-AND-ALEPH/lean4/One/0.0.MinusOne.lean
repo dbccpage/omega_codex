@@ -1,7 +1,10 @@
 import Init
 
 /-!
-# Minus One
+# MinusOne.lean — The Missing Primitive Beneath the Dual Triad
+
+Zero-axiom constructive Lean 4 core (`Init` only, no Mathlib, no `sorry`, no `funext`,
+no `propext`, no `Classical.choice`, no `Quot.sound`, no `omega`).
 
 Confrontation tokens carry two port roles, a verdict, and a declared gluing
 relation. Locus equality is the reflexive, symmetric, transitive closure of
