@@ -963,7 +963,7 @@ S_t+S_x^2/(2m)=0,\qquad
 S(t-h,x-hv)+hL(v)-S(t,x)=\frac{mh(tv-d)^2}{2t(t-h)}.
 \]
 Equality requires admissible \(v=d/t\); not automatic on integer velocity grids.
-Crossing branches \(m(x\pm1)^2/(2t)\) coincide at \(x=0\) but have opposite slopes. Their minimum need not be differentiable. Null verdicts for \(mv^2\) cannot determine positive mass. \(L=0\) collapses the Legendre map.
+Crossing branches \(m(x\pm1)^2/(2t)\) coincide at \(x=0\) but have opposite slopes. At (t,x)=(1,0), the common value is m/2 and slopes are +m and -m. Their minimum is not differentiable there. Null verdicts for \(mv^2\) cannot determine positive mass. Any affine-in-velocity \(L=c(t,q)\cdot v+f(t,q)\) collapses the Legendre map.
 
 ### 9.4 Hamiltonian controls and separate complex lift
 
@@ -971,7 +971,7 @@ Crossing branches \(m(x\pm1)^2/(2t)\) coincide at \(x=0\) but have opposite slop
 J=\begin{pmatrix}0&1\\-1&0\end{pmatrix},\quad
 C_s=\frac{(1-s^2)I+2sJ}{1+s^2},\quad C_s^TC_s=I,\ C_s^TJC_s=J.
 \]
-Cleared numerator scales both norm squared and symplectic form by \((1+s^2)^2\); explicit Euler \(I+J\) scales both by 2.
+Cleared numerator scales both norm squared and symplectic form by \((1+s^2)^2\); explicit Euler \(I+hJ\) scales both by \(1+h^2\).
 Free shear \((q,p)\mapsto(q+tp,p)\) preserves symplectic form and \(p^2\), commutes with translations, preserves \(p\). Example, not a general Noether theorem.
 
 For symmetric positive definite \(g\), \(J^2=-I\), \(g(Ju,v)=-g(u,Jv)\),
@@ -1021,3 +1021,25 @@ end MasterDynamics
 ```
 
 Next: characterize the minimal future-legality/cost receipt for Bellman descent; distinguish preserving all histories from preserving only optimal value. No external clock or ambient spacetime is needed for the finite recurrence.
+
+### 9.6 RGB dynamics consolidation: additional hypotheses and evidence
+
+Source: attached seven-document RGB audit, HJ-01–08 / DYN-01–08. Its reported Fraction checks and source Lean counts are historical receipts, not builds performed by this commit.
+
+For nonzero m,h,k and h+k nonzero the quadratic defect identity in §9.2 holds without positivity. Its sign is that of m/[hk(h+k)] when ku-hv is nonzero. At m=2,u=v=1,h=-1,k=2 the defect is -9/2; h=1,k=-1 is undefined. Positive m,h,k suffice for the unique intermediate minimizer y=(kx+hz)/(h+k) over rational or real positions.
+
+For compact nonempty V, uniform one-step cost h L+o(h), differentiable S and consistency to o(h):
+\[
+S_t+\sup_{v\in V}(S_x\cdot v-L)=0.
+\]
+Equality with the unrestricted Hamiltonian requires a global maximizer in V (assuming attained maxima); a local Legendre inverse is insufficient. Example L=v², p=12/5, V={0,1}: 7/5<36/25.
+
+For a smooth stationary branch with fixed initial event, moving endpoint variation gives dS=p dx-H dt. With local invertible L_v and H=pv-L, dH=v dp-L_q dq-L_t dt. The unforced equations are qdot=H_p, pdot=-H_q, Hdot=H_t. A C² action branch gives characteristics. No global smooth branch or convergence follows.
+
+For a C¹ planar field X=(u,v), area preservation implies div X=0; on a simply connected open patch u dp-v dq=dH. This is conditional on the supplied symplectic form. For a smooth discrete stationary branch defining a locally invertible endpoint momentum map, dG=-p0 dq0+pn dqn implies preservation of the endpoint symplectic form by d²G=0.
+
+Full matrix algebra M_d(Q(i)): every Q(i)-linear derivation is inner; adjoint compatibility makes its generator skew-adjoint modulo a central scalar, hence delta=-i[H0,-] with H0 Hermitian, unique modulo Q I. This does not select a physical Hamiltonian.
+
+Evidence: HJ-05/DYN-06 source logs report VirtualWork 12 public theorems (4 axiom-free), HamiltonJacobi 26 (6 axiom-free; earlier 12). Not independently replayed. Continuous calculus is PAPER. No physical laws, Born probabilities, Bell correlations or Everett interpretation follow from marks alone.
+
+Canonical source package: [010_what_is_dynamics](../010_what_is_dynamics/paper.md), [claim ledger](../010_what_is_dynamics/paper_claim_ledger.md), [relational clock](../010_what_is_dynamics/relational_clock_action.md). Retain the three separate demands: least-cost recurrence, stationary action, actual-history action recovery.
