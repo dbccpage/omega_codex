@@ -15,3 +15,4 @@ import Aleph.SemanticQuotient
 import Aleph.NormalForm
 import Aleph.LiftReceipt
 import Aleph.Counterexamples
+import Aleph.TwoShipMemory

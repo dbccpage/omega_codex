@@ -917,7 +917,7 @@ theorem unsound_iff_obstruction {S Op R : Type}
   · rintro ⟨r⟩ hS
     exact r.unequal_results (hS r.source_a r.source_b r.equal_encoding r.demand_idx r.context)
 
-/-- A01 (Universal Factorization): every sound surjective encoding factors uniquely through `Q_D`. -/
+/-- A01 (Universal Factorization): for a surjective encoder `q` with `ker(q) ⊆ ≡_D`, the projection satisfies `π = h ∘ q` for a unique `h`. -/
 theorem sound_surjective_factorization {S Op R : Type}
     (act : Op → S → S) (D : Demand S)
     (q : S → R) (hsurj : ∀ r : R, ∃ a : S, q a = r) (hsound : Sound act D q) :

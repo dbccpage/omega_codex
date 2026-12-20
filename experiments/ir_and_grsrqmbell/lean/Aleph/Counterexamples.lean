@@ -7,12 +7,12 @@
   Zero `sorry`, zero `admit`, zero custom axioms.
 -/
 
-import Aleph.Foundation.PortGluing
-import Aleph.Exhaustion.Spectrum
-import Aleph.Exhaustion.ExtremalQuotient
-import Aleph.Comparison.Transport
-import Aleph.IR.NormalForm
-import Aleph.IR.LiftReceipt
+import Aleph.PortGluing
+import Aleph.Spectrum
+import Aleph.ExtremalQuotient
+import Aleph.Transport
+import Aleph.NormalForm
+import Aleph.LiftReceipt
 
 namespace Aleph.Counterexamples
 
@@ -356,7 +356,7 @@ theorem c17_same_receipt_noniso_refinements :
   rw [h0] at h1
   cases h1
 
-/-- Part 4 Witness: Three physical histories `(G_c, G_s, G_r)` demonstrating mutual
+/-- Part 4 Witness: Three abstract history labels `(G_c, G_s, G_r)` demonstrating mutual
     underdetermination between elapsed proper time `T` and spin record `Q`
     (with `T(G_c) = T(G_s) = 2`, `T(G_r) = 3`, `Q(G_c) = false`, `Q(G_s) = Q(G_r) = true`). -/
 inductive Hist3 | Gc | Gs | Gr deriving DecidableEq

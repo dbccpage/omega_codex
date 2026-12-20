@@ -1,6 +1,10 @@
 name = "AlephIRLedger"
 version = "0.1.0"
-defaultTargets = ["Aleph"]
+defaultTargets = ["Aleph", "AxiomAudit"]
 
 [[lean_lib]]
 name = "Aleph"
+
+[[lean_lib]]
+name = "AxiomAudit"
+roots = ["Aleph.AxiomAudit"]

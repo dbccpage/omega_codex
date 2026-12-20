@@ -1,5 +1,5 @@
 /-
-  Aleph/Foundation/Contraction.lean
+  Aleph/Contraction.lean
   Ledger IDs: M05 (termination of exclusive coherent contraction via decreasing measure),
   M06 (unique normal form up to equivalence via full proof of Newman's Lemma).
   Core Lean 4 only (`import Init`). Zero `sorry`, zero `admit`, zero custom axioms.
