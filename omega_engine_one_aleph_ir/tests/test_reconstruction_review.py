@@ -90,6 +90,21 @@ class TestReconstructionReview(unittest.TestCase):
         self.assertEqual(result["rejected_inputs"][0]["reason"], "source-missing")
         self.assertFalse(result["complete"])
 
+    def test_missing_artifact_root_is_reported_when_it_is_on_lean_path(self):
+        root = self.root / "missing-build"
+        spec = dict(self.spec, artifact_root=str(root), lean_path=[str(root)],
+                    lean_bin=__file__, toolchain="leanprover/lean4:v4.33.0", snapshot="fixture")
+        with patch.object(corpus_pipeline.subprocess, "check_output",
+                          side_effect=["Lean (version 4.33.0, fixture)", str(self.root)]):
+            environment, info = corpus_pipeline._environment(spec)
+        build = dict(self.build, environment_sha256=environment)
+        with patch.object(reconstruction, "_environment", return_value=(environment, info)):
+            result = reconstruction.reconstruct_shard(self.db, spec, build, self.root)
+        self.assertFalse(result["complete"])
+        self.assertEqual(result["rejected_inputs"], [
+            {"module": "M", "status": "BLOCKED", "reason": "artifact-missing"},
+        ])
+
     def test_persistent_failures_yield_budget_to_unattempted_declarations(self):
         self.ingest(["M.t1", "M.t2", "M.t3"])
         attempted = []

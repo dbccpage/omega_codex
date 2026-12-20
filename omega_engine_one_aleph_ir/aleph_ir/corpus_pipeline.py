@@ -850,7 +850,7 @@ def _environment(spec: dict[str, Any]) -> tuple[str, dict[str, Any]]:
         "runtime_sha256": _sha256_file(runtime) if runtime.is_file() else None,
         "snapshot": spec["snapshot"],
         "dependency_snapshot": spec.get("dependency_snapshot", {}),
-        "lean_path": [str(Path(root).resolve(strict=True)) for root in spec.get("lean_path", [])],
+        "lean_path": [str(Path(root).resolve()) for root in spec.get("lean_path", [])],
     }
     return _digest(info), info
 

@@ -172,7 +172,8 @@ lake build PhaseKernels.CayleyStep PhaseKernels.PointSourceCurvature \
 
 cargo test --locked --offline --manifest-path src/aleph/ir/Cargo.toml
 python3 -m unittest -v omega_engine_one_aleph_ir/tests/test_dual_vertical_v1.py \
-  omega_engine_one_aleph_ir/tests/test_store_compat_and_recovery.py
+  omega_engine_one_aleph_ir/tests/test_store_compat_and_recovery.py \
+  omega_engine_one_aleph_ir/tests/test_reconstruction_review.py
 lake --dir atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4 build \
   'One.«8.0.WitnessedDifference»' 'One.«8.1.CodaPrimitiveAxiomatics»'
 ```
@@ -240,7 +241,7 @@ sources are retained.
 | V1-08 external reconstruction | **CHECKED.** Thirty-seven Mathlib proofs passed a clean Lean replay. |
 | V1-09 verified reuse | **CHECKED.** A later shard reuses checked rules from the same verifier version. |
 | V1-10 compression accounting | **CHECKED at the proof level.** The report counts retained types, parameters, rules and supporting code. A minimum generative mathematical basis remains **OPEN**. |
-| V1-11 convergence loop | **CHECKED.** The seven-shard run exited 0 with per-shard checkpoints and overlapping ingestion and replay. |
+| V1-11 convergence loop | **CHECKED.** The seven-shard run exited 0 with per-shard checkpoints. The runner now sequences ingestion and replay within each shard to avoid simultaneous SQLite writes. |
 | V1-12 reproducible evidence | **CHECKED.** Commands, versioned inputs, the machine receipt, and tests are in the repository. |
 
 Thirty-three Rust tests and 20 targeted Python tests passed. The historical

@@ -3,7 +3,6 @@ from __future__ import annotations
 
 import argparse
 from collections import Counter
-from concurrent.futures import ThreadPoolExecutor
 import json
 from pathlib import Path
 import subprocess
@@ -120,22 +119,20 @@ def main(argv=None):
         partial = not result["complete"]
     else:
         reports = []
-        with ThreadPoolExecutor(max_workers=1) as lane:
-            future = lane.submit(ingest, shards[0], work_dir / "shard-0")
-            for i, shard in enumerate(shards):
-                receipt = future.result()
-                if i + 1 < len(shards):
-                    future = lane.submit(ingest, shards[i + 1], work_dir / f"shard-{i + 1}")
-                report = {"ingestion": receipt}
-                statuses = [row["status"] for row in receipt["modules"]]
-                partial |= any(status != "INGESTED" for status in statuses)
-                if args.command == "run" and "INGESTED" in statuses:
-                    result = replay(shard, work_dir / f"shard-{i}", receipt["policy_sha256"])
-                    report["reconstruction"] = result
-                    partial |= not result["complete"]
-                reports.append(report)
-                if len(shards) > 1:
-                    _write(args.out, {"shards": reports, "shards_requested": len(shards)})
+        # Ingestion and replay both write to the shared SQLite store.
+        for i, shard in enumerate(shards):
+            shard_dir = work_dir / f"shard-{i}"
+            receipt = ingest(shard, shard_dir)
+            report = {"ingestion": receipt}
+            statuses = [row["status"] for row in receipt["modules"]]
+            partial |= any(status != "INGESTED" for status in statuses)
+            if args.command == "run" and "INGESTED" in statuses:
+                result = replay(shard, shard_dir, receipt["policy_sha256"])
+                report["reconstruction"] = result
+                partial |= not result["complete"]
+            reports.append(report)
+            if len(shards) > 1:
+                _write(args.out, {"shards": reports, "shards_requested": len(shards)})
         report = reports[0] if len(reports) == 1 else {"shards": reports}
     _write(args.out, report)
     return int(partial)
