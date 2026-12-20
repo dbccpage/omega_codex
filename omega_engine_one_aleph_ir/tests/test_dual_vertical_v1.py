@@ -50,6 +50,63 @@ MATHLIB_GROUP_DEFS = (
 
 
 class TestDualVerticalV1(unittest.TestCase):
+    def test_build_qualified_lookup_never_binds_ambiguity(self) -> None:
+        def row(name, environment, artifact, deps=()):
+            return {
+                "name": name, "module": "M", "kind": "def",
+                "type_tree": ["c", [None, "Nat"], []],
+                "deps_type": list(deps), "deps_body": [],
+                "build_provenance": {
+                    "source_sha256": "d" * 64,
+                    "environment_sha256": environment * 64,
+                    "artifact_sha256": artifact * 64,
+                },
+            }
+
+        with tempfile.TemporaryDirectory() as td:
+            db_path = Path(td) / "scopes.sqlite"
+            entities = [
+                row("M.root", "a", "1", ["M.target", "external"]),
+                row("M.root", "b", "1", ["M.target", "external"]),
+                row("M.target", "a", "1"),
+                row("M.target", "b", "1"),
+                row("M.target", "b", "2"),
+            ]
+            data = "".join(json.dumps(r) + "\n" for r in entities).encode()
+            ingest = engine_client.ingest(db_path, jsonl_bytes=data, package="p", compiler="4.33.0")
+            self.assertEqual(ingest.payload["declarations_inserted"], 5)
+            self.assertEqual(engine_client.inspect_declaration(db_path, name="M.target").outcome, "refused")
+            roots = engine_client.query(db_path, name="M.root").payload
+            self.assertEqual({r["environment_sha256"] for r in roots}, {"a" * 64, "b" * 64})
+            for root in roots:
+                env = root["environment_sha256"]
+                deps = engine_client.query_deps(db_path, "M.root", decl_id=root["id"], depth=1).payload
+                targets = {n["name"]: n for n in deps["node_details"]}
+                self.assertIn(env, targets["external"]["node_id"])
+                self.assertEqual(targets["M.target"]["environment_sha256"], env)
+                if env == "a" * 64:
+                    self.assertEqual(targets["M.target"]["status"], "resolved")
+                    self.assertIn("unverified_name_match", {e["binding"] for e in deps["edges"]})
+                else:
+                    self.assertEqual(targets["M.target"]["status"], "ambiguous")
+                    self.assertIsNone(targets["M.target"]["decl_id"])
+                    self.assertIn("ambiguous", {e["binding"] for e in deps["edges"]})
+
+    def test_missing_dependency_metadata_is_not_empty_and_reingest_repairs_it(self) -> None:
+        row = {"name": "M.t", "module": "M", "kind": "axiom",
+               "type_tree": ["sort", ["0"]], "deps_body": []}
+        with tempfile.TemporaryDirectory() as td:
+            db_path = Path(td) / "metadata.sqlite"
+
+            def ingest(record):
+                return engine_client.ingest(db_path, jsonl_bytes=(json.dumps(record) + "\n").encode())
+
+            self.assertEqual(ingest(row).outcome, "accepted")
+            self.assertEqual(engine_client.analyze_families(db_path).outcome, "refused")
+            self.assertFalse(engine_client.backfill(db_path).payload["index_coverage_complete"])
+            self.assertEqual(ingest({**row, "deps_type": []}).payload["declarations_duplicate"], 1)
+            self.assertTrue(engine_client.analyze_families(db_path).payload["index_coverage_complete"])
+
     def test_export_ir_v436_merges_olean_private(self) -> None:
         if not MATHLIB_GROUP_DEFS.is_file():
             self.skipTest("precompiled Mathlib Group/Defs.olean unavailable")
@@ -558,7 +615,7 @@ class TestDualVerticalV1(unittest.TestCase):
                 returncode = 1
                 _handle = 0
 
-                def communicate(self, timeout: float | None = None) -> tuple[bytes, bytes]:
+                def __init__(self, _cmd, *, stdout, stderr):
                     valid = json.dumps({
                         "module": "Bad",
                         "source_file": str(olean),
@@ -567,14 +624,13 @@ class TestDualVerticalV1(unittest.TestCase):
                         "type_tree": ["c", [None, "Nat"], []],
                         "body_tree": None,
                     }).encode("utf-8")
-                    out = valid + b"\n{truncated-json\n"
-                    err = b"simulated batch failure\n"
-                    return out, err
+                    stdout.write(valid + b"\n{truncated-json\n")
+                    stderr.write(b"simulated batch failure\n")
 
-                def kill(self) -> None:
-                    pass
+                def wait(self, timeout=None):
+                    return self.returncode
 
-            with mock.patch("aleph_ir.corpus_pipeline.subprocess.Popen", return_value=_FakeProc()):
+            with mock.patch("aleph_ir.corpus_pipeline.subprocess.Popen", _FakeProc):
                 summary = corpus_pipeline.export_oleans_batched(
                     [pair], out_jsonl, toolchain="leanprover/lean4:v4.36.0", chunk_size=1
                 )
