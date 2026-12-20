@@ -1,3 +1,6 @@
+
+> **Editorial audit (2026-12-20).** The scalar-square theorem requires the explicit hypothesis that K[T] is a field (or an integral domain). Dimension two alone is insufficient: diag(1,-1) over Q is a counterexample. All embedded Lean snippets are uncompiled unless a separate execution receipt is supplied. PROVED in prose does not mean Lean-verified.
+
 ## 0. Clean-up verdict
 
 The documents contain a large amount of material that is either false, imprecise, or conditional. The main corrections are:
@@ -290,7 +293,7 @@ It is not selected by Hodge degree preservation alone, not by signed middle-degr
 | $T(\ker P)\subseteq\ker P\iff PT=\bar TP$ | Descent criterion for linear readouts. |
 | $r(P,T)=\operatorname{rank}(P,PT)-\operatorname{rank}P$ | Minimal one-step readout lift cost. |
 | $T^2=(-1)^k\varepsilon I$ under $(WT)^T=WT,\ T^TWT=\varepsilon W$ | Wedge reciprocity forces square $\pm I$. |
-| $\dim_{\mathbb Q}\mathbb Q[T]=2,\ -1\notin(\mathbb Q^\times)^2\Rightarrow T^2=-I$ | Corrected cyclotomic field-extension condition. |
+| $\mathbb Q[T]\text{ is a field},\ \dim_{\mathbb Q}\mathbb Q[T]=2,\ -1\notin(\mathbb Q^\times)^2\Rightarrow T^2=-I$ | Corrected cyclotomic field-extension condition. |
 | $F\wedge F=2(af-be+cd)vol$ in 4D | Plücker simplicity is one quadratic condition on bivectors. |
 | $J^TWJ=-W\Rightarrow W(JF,JF)=-W(F,F)$ | Automatic 2-hinge simplicity in four dimensions. |
 | $\star^2=(-1)^{k(n-k)+Q}I$ | Hodge-square formula; four dimensions special only after fixing $k=2$. |
