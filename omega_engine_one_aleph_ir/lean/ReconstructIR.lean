@@ -44,7 +44,7 @@ def support (env : Environment) (original : Name) (roots : Array Name) :
   return visited.size
 
 /-- The caller generates a theorem at the exact original type and then audits it. -/
-def audit (generated original owner : Name) (artifact : String) : CommandElabM Unit := do
+def audit (generated original owner : Name) (artifact : String) (regenerated : Bool := false) : CommandElabM Unit := do
   let env := (← getEnv).setExporting false
   let some (.thmInfo info) := env.find? generated
     | throwError "no generated theorem"
@@ -58,8 +58,11 @@ def audit (generated original owner : Name) (artifact : String) : CommandElabM U
     throwError "imported artifact disagrees with the corpus build receipt"
   let some target := env.find? original
     | throwError "missing target type"
-  if info.levelParams.isEmpty && target.levelParams.isEmpty then
-    unless info.type == target.type do
+  if regenerated || (info.levelParams.isEmpty && target.levelParams.isEmpty) then
+    unless info.levelParams.length == target.levelParams.length do
+      throwError "universe count changed"
+    let expected := target.type.instantiateLevelParams target.levelParams (info.levelParams.map Level.param)
+    unless info.type == expected do
       throwError "regenerated statement differs from indexed target"
   let ax ← collectAxioms generated
   let originalAx ← collectAxioms original

@@ -32,3 +32,9 @@ The six focused checks above passed on Lean 4.35.0 with no axiom dependencies. T
 
 1. Weichen Winston Yin, *Quiver: A Knowledge-Graph Extraction Pipeline for Lean Libraries*, AITP 2026 paper 19, pp. 1–3 (supplied PDF).
 2. Samuel Leßmann, Simon Henniger, Gabriel Poesia, and Nada Amin, *Hashing Theorems Modulo Rewrites and Binder Permutation Enables Equivalence Search over 200k Mathlib Theorems*, especially Fig. 5 and Table 1. [Paper](https://arxiv.org/abs/2611.29603) · [Reproduction artifact](https://doi.org/10.5281/zenodo.23064352)
+
+## Run AlephIR unattended
+
+Use the [worker runbook](../../../omega_engine_one_aleph_ir/docs/declaration_audit.md#offline-worker) for PowerShell setup, recovery and query commands. The scan root is `fm/lean` and the scope is `Aleph`. Keeping that distinction makes `Aleph.«0.0.0.0.0.MinusOne»` one module with two name components. Keep the database and build output outside the source tree. Only watch trusted projects. Lean can execute code during elaboration.
+
+The worker respects source imports. In particular, PreMark supplies a reader on its own terms. There is no inference from confrontation to that reader. The [experiment record](../../../omega_engine_one_aleph_ir/research/reconstruction_experiment_001.md#autonomous-replay-controls) separates regenerated statements, replayed proofs and residuals. Do not remove a public statement on the strength of a shared normal form.

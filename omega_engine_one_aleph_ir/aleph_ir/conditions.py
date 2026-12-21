@@ -1,9 +1,10 @@
 """Versioned structural condition index and proof-free transport for a closed fragment."""
 
 import json
+import os
 import subprocess
-from collections import defaultdict
 from itertools import permutations
+from pathlib import Path
 
 from .corpus_pipeline import _canonical_json as encode
 from .corpus_pipeline import _digest, _sha256_file
@@ -119,10 +120,70 @@ def certify(left, right, compiler, path):
         code = certificate(left, right)
     except ValueError as exc:
         return {"status": "unsupported", "reason": str(exc)}
+    return check_transport(code, compiler, path)
+
+
+def certify_identity(db, lhs, rhs, receipt, path):
+    """Transport identical monomorphic types through the current imported closure."""
+    from .reconstruction import CHECKER_SOURCE
+    from .verify import _module_relpath, validate_name
+
+    rows = db.execute(
+        """SELECT d.name,d.module,d.record_json,d.universe_count,j.result
+        FROM current_declaration d JOIN current_job j ON j.fingerprint=d.fingerprint
+        WHERE j.stage='INDEX' AND d.id IN (?,?) ORDER BY d.id""",
+        (lhs, rhs),
+    ).fetchall()
+    if (
+        len(rows) != 2
+        or any(r["universe_count"] for r in rows)
+        or json.loads(rows[0]["record_json"])["type_tree"]
+        != json.loads(rows[1]["record_json"])["type_tree"]
+    ):
+        return {"status": "unsupported", "reason": "requires two identical closed types"}
+    spec = receipt["spec"]
+    try:
+        module = validate_name(spec["modules"][0])
+        names = [validate_name(row["name"]) for row in rows]
+        owners = [validate_name(row["module"]) for row in rows]
+    except ValueError as exc:
+        return {"status": "unsupported", "reason": str(exc)}
+    for row, owner in zip(rows, owners):
+        member = json.loads(row["result"])
+        imported = Path(spec["artifact_root"]) / _module_relpath(owner, ".olean")
+        if receipt["artifacts"].get(str(imported)) != member["artifacts"][member["artifact"]]:
+            return {"status": "unsupported", "reason": "different build closures"}
+    # The proof is fixed. It does not specialize on either declaration value.
+    code = f"""import {module}
+{CHECKER_SOURCE}
+theorem transported : (type_of% @_root_.{names[0]}) ↔ (type_of% @_root_.{names[1]}) := Iff.rfl
+run_cmd do
+  let env := (← getEnv).setExporting false
+  let some (.thmInfo proof) := env.find? `transported | throwError "missing proof"
+  let mut target := none
+  for (name, owner) in #[(`{names[0]}, `{owners[0]}), (`{names[1]}, `{owners[1]})] do
+    let some (.thmInfo t) := env.find? name | throwError "missing target"
+    let some idx := env.getModuleIdxFor? name | throwError "missing owner"
+    unless env.header.moduleNames[idx.toNat]? == some owner do throwError "wrong owner"
+    unless t.levelParams.isEmpty do throwError "open universes"
+    if let some prior := target then
+      unless t.type == prior do throwError "different types"
+    target := some t.type
+    let roots := proof.value.getUsedConstants ++ proof.type.getUsedConstants
+    if let .error msg := AlephIR.Reconstruct.support env name roots then throwError msg
+#print axioms transported
+"""
+    return check_transport(
+        code, spec["lean_bin"], path, dict(os.environ, LEAN_PATH=os.pathsep.join(spec["lean_path"]))
+    )
+
+
+def check_transport(code, compiler, path, env=None):
     path.write_text(code, encoding="utf-8")
     proc = subprocess.run(
         [compiler, "-DwarningAsError=true", str(path)],
         cwd=path.parent,
+        env=env,
         capture_output=True,
         text=True,
         timeout=30,
@@ -139,7 +200,6 @@ def certify(left, right, compiler, path):
 
 def normalize(db, fp, receipt, work):
     db.executescript(SCHEMA)
-    groups = defaultdict(list)
     skeletons = {}
     pairs = []
     with db:
@@ -164,11 +224,18 @@ def normalize(db, fp, receipt, work):
                 key, mapping = canonical(tree, u)
                 bucket = _digest(key)
                 error = None
-                if groups[bucket]:
-                    j, other, actual = groups[bucket][0]
-                    if key == actual:
-                        pairs.append((j, i, other, tree))
-                groups[bucket].append((i, tree, key))
+                # Use one representative, including earlier completed shards.
+                # A bucket hit alone can never qualify a pair.
+                match = db.execute(
+                    """SELECT d.id,d.record_json FROM worker_normal n
+                     JOIN current_declaration d ON d.id=n.decl_id
+                     WHERE n.bucket=? AND n.normal=? AND d.id!=?
+                     AND (d.fingerprint!=? OR d.id<?)
+                     ORDER BY d.id LIMIT 1""",
+                    (bucket, key, i, fp, i),
+                ).fetchone()
+                if match:
+                    pairs.append((match[0], i, json.loads(match[1])["type_tree"], tree))
             except ValueError as exc:
                 key = mapping = bucket = None
                 error = str(exc)
@@ -189,6 +256,8 @@ def normalize(db, fp, receipt, work):
             if n < 12
             else {"status": "budget"}
         )
+        if result["status"] == "unsupported" and left == right:
+            result = certify_identity(db, j, i, receipt, work / f"Pair{n}.lean")
         with db:
             db.execute(
                 "INSERT OR REPLACE INTO worker_pair VALUES (?,?,?,?)",

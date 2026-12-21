@@ -165,6 +165,53 @@ def exchange_statement(basis):
     return f"∀ a b c : {basis['carrier']}, {equation}"
 
 
+def statement_basis(rec, rule):
+    """Select by operation, telescope and argument shape. Lean checks every proposal."""
+    tree = rec["type_tree"]
+    if rule.startswith("exchange-"):
+        return exchange_basis(tree)
+    if rule not in {"composition", "quotient-reduction"} or len(rec["level_params"]) != 2:
+        return None
+    telescope, goal = _peel_pi(tree)
+    kinds = [kind for kind, _ in telescope]
+    _, _, terms = _application(goal)
+    if len(terms) != 3:
+        return None
+    head, _, args = _application(terms[-2])
+    if (
+        rule == "composition"
+        and head == "Function.comp"
+        and len(args) == 5
+        and kinds == [1, 1, 0]
+        and terms[-1] == ["v", 0]
+    ):
+        for position in (0, 1):
+            if _application(args[3 + position])[0] == "id" and args[4 - position] == ["v", 0]:
+                return {"law": "compose-identity", "side": position}
+    if (
+        rule == "quotient-reduction"
+        and head == "Quot.lift"
+        and len(args) == 6
+        and kinds == [1, 1, 1, 0, 0, 0]
+        and _application(args[-1])[0] == "Quot.mk"
+    ):
+        return {"law": "lift-representative"}
+    return None
+
+
+def regenerate(basis):
+    """Return explicit universes and a generated proposition without a target reference."""
+    if basis["law"] == "compose-identity":
+        lhs = ("id ∘ f", "f ∘ id")[basis["side"]]
+        return ".{u,v}", f"∀ {{A : Sort u}} {{B : Sort v}} (f : A → B), {lhs} = f"
+    if basis["law"] == "lift-representative":
+        return ".{u,v}", (
+            "∀ {A : Sort u} {r : A → A → Prop} {B : Sort v} (f : A → B) "
+            "(c : ∀ a b, r a b → f a = f b) (a : A), Quot.lift f c (Quot.mk r a) = f a"
+        )
+    return "", exchange_statement(basis)
+
+
 def _outer_terms(tree, n):
     if not isinstance(tree, list):
         return tree
@@ -326,11 +373,11 @@ def _replay(spec, pair, jobs, out):
             term[role] = exact[0] if len(exact) == 1 else "first | " + " | ".join(exact)
         tactic = CONSTRUCTIONS[job["construction"]].lowering.format(**term)
         basis = job.get("statement_basis")
-        statement = exchange_statement(basis) if basis else f"type_of% @_root_.{name}"
+        levels, statement = regenerate(basis) if basis else ("", f"type_of% @_root_.{name}")
         return (
-            f"\ntheorem {theorem} : {statement} := by\n"
+            f"\ntheorem {theorem}{levels} : {statement} := by\n"
             f"  intros\n  {tactic}\n"
-            f"run_cmd AlephIR.Reconstruct.audit `{theorem} `{name} `{pair.module} {artifact}\n"
+            f"run_cmd AlephIR.Reconstruct.audit `{theorem} `{name} `{pair.module} {artifact} {str(bool(basis)).lower()}\n"
         )
 
     planned = {f"alephReconstructed_{job['original']['id']}": job for job in jobs}
@@ -516,7 +563,7 @@ def reconstruct_shard(db_path, spec, build, work_dir, *, limit_per_construction=
                     "source_sha256": row["source_sha256"], "export_policy_sha256": row["policy_sha256"],
                     "package": spec["package"], "toolchain": env_info["compiler"],
                 },
-                "statement_basis": exchange_basis(rec["type_tree"]) if rule.startswith("exchange-") else None,
+                "statement_basis": statement_basis(rec, rule),
                 "construction": rule,
                 "relation": _application(goal)[0],
                 "terms": list(CONSTRUCTIONS[rule].terms),

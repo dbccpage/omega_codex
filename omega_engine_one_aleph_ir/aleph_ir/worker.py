@@ -100,7 +100,7 @@ def environment(args):
                 VERIFIER_SHA256,
                 args.body_nodes,
                 args.proofs,
-                [(p.name, _sha256_file(p)) for p in sorted(files)],
+                sorted((p.name, _sha256_file(p)) for p in files),
             ]
         ),
     }
@@ -165,6 +165,15 @@ def scan(db, args):
             result = json.loads(row["result"])
             if not intact(result):
                 invalid.append(row["module"])
+        for row in db.execute("SELECT * FROM current_job WHERE stage='REPLAY' AND status='done'"):
+            result = json.loads(row["result"])
+            path = Path(result["report"])
+            if not path.exists() or _sha256_file(path) != result.get("report_sha256"):
+                db.execute(
+                    """UPDATE worker_job SET status='pending',attempts=0,result=NULL
+                            WHERE fingerprint=? AND stage='REPLAY'""",
+                    (row["fingerprint"],),
+                )
         for module in invalid:
             invalidate(db, module)
     return len(rows), changed
@@ -187,19 +196,21 @@ def intact(receipt):
 
 
 def claim(db, lease, retries, ingest_only=False):
-    now = time.time()
     with db:
         db.execute("BEGIN IMMEDIATE")
+        now = time.time()
         db.execute(
             """UPDATE worker_job SET status=CASE WHEN attempts>=? THEN 'failed' ELSE 'pending' END,
                    token=NULL,error='lease expired' WHERE status='running' AND expires<?""",
             (retries, now),
         )
-        db.execute("""UPDATE worker_job SET status='blocked',error='failed prerequisite'
-                   WHERE status='pending' AND stage='INDEX' AND fingerprint IN (
-                     SELECT f.fingerprint FROM worker_file f,json_each(f.imports) i
-                     JOIN current_job d ON d.module=i.value AND d.stage='INDEX'
-                     WHERE d.status IN ('blocked','failed'))""")
+        db.execute("""WITH RECURSIVE failed(module) AS (
+                 SELECT module FROM current_job WHERE stage='INDEX' AND status IN ('failed','blocked')
+                 UNION SELECT f.module FROM worker_file f,json_each(f.imports) i
+                   JOIN failed d ON d.module=i.value)
+              UPDATE worker_job SET status='blocked',error='failed prerequisite'
+              WHERE status='pending' AND fingerprint IN (
+                SELECT fingerprint FROM worker_file JOIN failed USING(module))""")
         row = db.execute(
             """SELECT * FROM current_job j WHERE status='pending'
           AND (stage='INDEX' OR ?=0)
@@ -311,6 +322,8 @@ def index(db, args, job, config, work):
 def execute(db, args, job, work):
     config = state(db, "config")
     check_inputs(db, job, config)
+    if config != environment(args):
+        raise RuntimeError("configuration changed since inventory")
     if job["stage"] == "INDEX":
         result = index(db, args, job, config, work)
     else:
@@ -335,7 +348,11 @@ def execute(db, args, job, work):
         result = {
             k: report.get(k) for k in ("N", "R", "U", "attempt_outcomes", "reused_construction_attempts")
         }
-        result.update(conditions=conditions, report=str(work / "reconstruction.json"))
+        result.update(
+            conditions=conditions,
+            report=str(work / "reconstruction.json"),
+            report_sha256=_sha256_file(work / "reconstruction.json"),
+        )
     check_inputs(db, job, config)
     return result
 
@@ -457,6 +474,8 @@ def status(db):
         "snapshot": state(db, "snapshot"),
         "last_change_count": state(db, "changed"),
         "resources": state(db, "resources"),
+        "stopped": state(db, "stop", False),
+        "inventory_error": state(db, "inventory_error"),
     }
     for row in db.execute("SELECT stage,status,result,checkpoint FROM current_job"):
         counts[row["stage"] + "." + row["status"]] += 1
@@ -596,8 +615,7 @@ def main():
     else:
         import psutil
 
-        if not psutil.pid_exists(os.getpid()):
-            raise RuntimeError("process monitoring unavailable")
+        psutil.Process().memory_info()
         with db:
             save(db, "stop", False)
 
@@ -612,7 +630,21 @@ def main():
         deadline = 0
         while not stopping and not state(db, "stop"):
             if deadline <= time.monotonic():
-                scan(db, args)
+                try:
+                    scan(db, args)
+                except (OSError, ValueError, RuntimeError, subprocess.SubprocessError) as exc:
+                    with db:
+                        save(db, "inventory_error", str(exc))
+                    if not args.continuous:
+                        raise
+                    print(json.dumps({"stage": "INVENTORY", "error": str(exc)}), flush=True)
+                    for _ in range(args.interval):
+                        if stopping or state(db, "stop"):
+                            break
+                        time.sleep(1)
+                    continue
+                with db:
+                    save(db, "inventory_error", None)
                 deadline = time.monotonic() + args.interval if args.continuous else float("inf")
             if shutil.disk_usage(args.db.parent).free < args.reserve * 2**20:
                 if not args.continuous:
@@ -623,7 +655,13 @@ def main():
             if not args.continuous:
                 break
             time.sleep(1)
-        print(json.dumps(status(db)))
+        summary = status(db)
+        print(json.dumps(summary))
+        if not args.continuous and any(
+            n and k.endswith((".failed", ".blocked")) and (cmd != "ingest" or k.startswith("INDEX."))
+            for k, n in summary["counts"].items()
+        ):
+            raise SystemExit(1)
 
 
 if __name__ == "__main__":

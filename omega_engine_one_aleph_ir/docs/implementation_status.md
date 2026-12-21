@@ -192,3 +192,11 @@ Full experimental report: [reconstruction_experiment_001.md](../research/reconst
 - **A03–A07 (`CHECKED`):** Added explicit `completeness` block & per-process RSS fields in `corpus_pipeline.py`; added idempotent `backfill_deps_and_sigs` (`A04`) and `node_statuses`/`status_counts` (`A05`) in `src/aleph/ir/src/store.rs`; added adversarial capture/collision/under-application/`mdata` tests (`A06`) in `src/aleph/ir/src/expr.rs`. `cargo test --offline` `24/24 OK`; Python suite `11/11 OK`.
 - **DV-03 (`CHECKED`, structural only):** Mechanical anti-unification on `4,026` `Mathlib.Algebra.Group.*` theorems yielded `K=340`, `R=742` (`0` round-trip failures), `C_R=0.1843`, `C_F=2.1824`, `1.911×` net byte ratio (counting `template + params`), `E_eliminated_lean_verified=0`.
 - **Benchmark classification:** `fm/lean/Aleph/0.0.0.0.8.GenerativeReconstruction.lean` is retained as a benchmark artifact only, not a permanent foundational layer.
+
+## PR 1581 worker follow-up
+
+Base a2752f87bfc1dbec3a0f5c3dba8a2cc61a15292e includes PR 1575. The [operator guide](declaration_audit.md#offline-worker) covers the two durable stages. The [experiment](../research/reconstruction_experiment_001.md#autonomous-replay-controls) records the external replay terms. Use separate databases for Lean versions.
+
+CHECKED at 3e7c57335865d1b72deafb99655f7fe282b598b3 with Lean 4.33.0 on the eleven Aleph 0.0.0 modules plus 0.2.1.0.0.Collision. All twelve completed indexing and replay. There were 898 declarations, 287 theorem bodies, 2,429 condition identities, five checked axiom-free identity transports, 37 checked reconstructions and 251 residual theorems. The unchanged restart ran no jobs in 0.235 s. This sample predates the Lean 4.35 migration on main.
+
+The earlier 154/275 and subsequent 272/272 Mathlib runs lack comparable input manifests. Neither the three-module difference nor the exporter crash cause is resolved. Full semantic coverage, general binder rewriting, full tactic and instance histories, Windows verification and 1/8/24-hour soaks are PENDING.
