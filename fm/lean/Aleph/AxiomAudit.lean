@@ -1,4 +1,4 @@
-import Aleph
+import Aleph.IRSource
 import Lean
 
 #print axioms Aleph.Foundation.local_records_do_not_determine_incidence

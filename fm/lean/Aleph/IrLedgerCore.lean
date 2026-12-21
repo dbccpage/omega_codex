@@ -6,7 +6,7 @@ set_option autoImplicit false
 # IR ledger
 
 Core Lean formalization of the measurement, evidence, witness and authority
-ledger from `experiments/ir_and_grsrqmbell`. The two-ship result compares
+ledger from `atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/ir`. The two-ship result compares
 alternatives on the supplied observations.
 -/
 

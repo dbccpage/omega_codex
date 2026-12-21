@@ -784,3 +784,14 @@ Reconstructing finite quantum mechanics directly from the two-element distinctio
 65. M. P. Müller, law-without-law constructions (2021). Full text not ingested; Supplied.
 66. D. Deutsch and C. Marletto (2026). Full text not ingested; Supplied.
 67. Jaswal (2026). Full text not ingested; Supplied.
+
+
+## Which records survive composition?
+
+Consider the integer gate K of [007](../007_quantum_computing/paper.md). The vectors (1,1) and (1,−1) have the same normalized basis weights. Applying K gives (2,0) and (0,2). Thus a report that is exact for the first basis measurement loses a distinction required by the next gate. The example uses a supplied readout and KᵀK = 2I. It gives no uniqueness argument for the Born rule.
+
+The [IR ledger](docs/ir/review.md) asks for the same comparison over every permitted continuation. A ship that forgets a sign can still report a rotation but can fail a later contrast test. For a pair of independent encoders, each report must work against all allowed partners. For the [dynamics recurrence](docs/dynamics/paper.md), the continuation is an edge extension and the demanded value is an optimum. Keeping an endpoint while discarding accumulated cost can invalidate the update. These are concrete reasons to specify the future tests before compressing a record.
+
+There is a separate question about positivity. The [Two Ships ledger](../000_general_relativity/docs/two_ships/paper_claim_ledger.md) distinguishes embedding distances from extending correlations. In finite integer units the layer-cake map sends each entry to its occupied levels. Counting disagreeing levels makes the squared Euclidean distance equal the original L¹ distance. This supplies a square-root metric embedding. It does not turn ordinary L¹ into a Hilbert norm or produce a positive joint law for all settings. The full-support Bell example has row mass 16 and scaled CHSH 48, exceeding the positive-joint bound 32.
+
+For a [relativistic comparison](../000_general_relativity/paper.md#two-ships-and-the-limits-of-reconstruction), the joint experiment must also retain clock calibration, transport and the control menu. A bounded model that fits the table establishes compatibility on those terms. It leaves the dynamics of the apparatus and its gravitational response open. The [shared replay](ONE_PHYSICS.md) lists the schedule, oracle, memory and phase tests separately so their different costs cannot be substituted for one another.

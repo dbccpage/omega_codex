@@ -1,8 +1,8 @@
 /-!
 # U0 Comparison, Finite Dynamics, Hamilton–Jacobi, and Relational Clocks
 
-Standalone Core Lean 4.33.0 formalization (zero Mathlib imports, zero `sorry`)
-for `experiments/010_what_is_dynamics`.
+Standalone Core Lean 4.35.0 formalization (zero Mathlib imports, zero `sorry`)
+for `atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/dynamics`.
 
 Mechanizes:
 0. Finite coordinate tests, restricted directions, two-edge momentum and

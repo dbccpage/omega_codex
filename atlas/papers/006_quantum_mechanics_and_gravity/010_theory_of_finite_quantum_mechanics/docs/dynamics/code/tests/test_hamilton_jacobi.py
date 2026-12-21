@@ -1,4 +1,4 @@
-"""Exact verification tests for `experiments/010_what_is_dynamics/code`."""
+"""Exact verification tests for `atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/dynamics/code`."""
 
 from __future__ import annotations
 

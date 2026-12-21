@@ -1,5 +1,7 @@
 # General relativity
 
+Read the [integrated section](paper.md#two-ships-and-the-limits-of-reconstruction), the [Two Ships crosswalk](docs/two_ships/consolidation_crosswalk.md) and the [finite QM and computing replay](../010_theory_of_finite_quantum_mechanics/ONE_PHYSICS.md).
+
 [**What a Repair Must Preserve**](paper.md) is the consolidated monograph by Jeremy H. Carroll. The [reading route](paper.md#a-reading-route-from-comparisons-to-geometry) starts with paired observations, follows finite repair and metric hinge transport to an action with fixed boundary, and ends with the [quantum construction question](paper.md#111-what-would-a-quantum-construction-have-to-preserve).
 
 The [claim ledger](paper_claim_ledger.md#24-statement-level-alignment) links P01–P29 to their exact statements, formal counterparts, executable checks, and remaining gaps. The [source inventory](paper_claim_ledger.md#7-source-inventory-and-edition-fingerprints) preserves the 18 original inputs. The standalone edition adds [Hector’s Bucket 001](ideas/hectors_bucket_001_comparison_of_comparisons.md), [Carlo Rovelli’s paper](ideas/sources/partial_observables.pdf), and [source-level provenance](evidence/standalone_sources.json). [Venkatesa Chandrasekaran’s paper](algebraic_quantization_of_gravity_from_the_null_cone/3_paper.pdf) supplies the physical construction in [§9.3](paper.md#null-cone). The chapter follows the optical clock and quantum state preparation to the two-boundary overlap in v1 equation (5.71).
@@ -16,13 +18,13 @@ To build a portable source archive with the Rust crate, its license, the Python 
 python algebraic_quantization_of_gravity_from_the_null_cone/scripts/package_rust_replay.py null-cone-rust-companion.zip
 ```
 
-## Standalone replay
+## Replay from a checkout
 
-Copy this entire folder, keeping its subdirectories together. Start with Python 3.12, a Rust toolchain with Cargo and a native linker, and Elan. From the copy, install the pinned Python dependencies, install Lean, and fetch the locked Cargo dependencies once.
+Keep this paper in its repository checkout so Lake can find the shared Aleph package under `fm/lean`. Start with Python 3.12, a Rust toolchain with Cargo and a native linker, and Elan. From this directory, install the pinned Python dependencies, install Lean, and fetch the locked Cargo dependencies once.
 
 ```sh
 python -m pip install -r requirements-replay.txt
-elan toolchain install leanprover/lean4:v4.33.0
+elan toolchain install leanprover/lean4:v4.35.0
 cargo fetch --locked --manifest-path rust/Cargo.toml
 ```
 

@@ -8,12 +8,10 @@ spinorial model gives an exact application of that argument and of
 standard interferometry. The sprint supports a repository research
 report. The novelty audit does not support a standalone discovery submission.
 
-The [historical discussion](ir_discussion_v001.md) retains the
-[primitive relay](ir_discussion_v001.md#part-1--sprint-1-three-model-research-relay-rounds-15),
-[arithmetic relay](ir_discussion_v001.md#part-2--sprint-2-arithmetic-as-an-obstruction-to-forgetting-rounds-610),
-[polynomial-context argument](ir_discussion_v001.md#general-theorem-the-least-compositional-semantic-memory-of-an-arbitrary-finite-algebra),
-[Lift-Receipt proof](ir_discussion_v001.md#theorem-the-lift-receipt-theorem)
-and [physics continuation](ir_discussion_v001.md#part-4--novelty-audit--relativistic-quantum--dirac-compatibility-investigation).
+The [condensed research record](#condensed-research-record) preserves the
+available relay and its truncation notice. The [full prompts and responses](prompts_and_responses.md)
+are a separate record. See the [current build and replay instructions](../../ONE_PHYSICS.md).
+The commands in the verification table below describe the historical checkout.
 The [previous review](https://github.com/dbccpage/omega_codex/blob/62ffb7738c6aba56a12df6ef33000fb9eb080625/experiments/ir_and_grsrqmbell/review.md)
 retains the extended synthesis at the base revision.
 
@@ -46,7 +44,7 @@ profiles can be enumerated. Fixed-length binary costs are the ceilings of
 the base-two logarithms for nonempty message sets.
 [Aleph.TwoShipMemory, `left_profile_preserved`, `right_profile_preserved`,
 `separate_profiles_exact`, `joint_message_eq_iff`,
-`joint_profile_preserved` and `joint_message_exact`.](lean/Aleph/TwoShipMemory.lean)
+`joint_profile_preserved` and `joint_message_exact`.](../../../../../../fm/lean/Aleph/TwoShipMemory.lean)
 
 **TS-02 — PAPER_PROOF / SPECIALIZATION.** Let finite $G$ be the complete
 history space for both parties and let
@@ -79,7 +77,7 @@ $(L,R)$ is then the test $(LL_0,RR_0)$. On relative states this
 preapplication acts as $d\mapsto R_0dL_0^{-1}$. In $Q_8$, for
 example, $(1,i)$ and $(j,-k)$ have the same $a^{-1}b=i$ and give
 opposite contrasts at $(L,R)=(1,i)$. Lean checks the collision in
-[`Aleph.TwoShipMemory.Q8.opposite_contrast_same_right_relative`.](lean/Aleph/TwoShipMemory.lean)
+[`Aleph.TwoShipMemory.Q8.opposite_contrast_same_right_relative`.](../../../../../../fm/lean/Aleph/TwoShipMemory.lean)
 
 A comparison function can be arbitrary. A character is the trace of a
 representation. For the normalized real trace
@@ -112,9 +110,9 @@ eight messages per ship and sending the histories attains eight.
 The formula for arbitrary $T$ is a paper proof. Lean checks the four
 finite counts, relative factorization and both injections in
 [`Aleph.TwoShipMemory.Q8.joint_counts`, `relative_factor` and
-`local_encoders_injective`.](lean/Aleph/TwoShipMemory.lean)
+`local_encoders_injective`.](../../../../../../fm/lean/Aleph/TwoShipMemory.lean)
 It gives the finite-alphabet bound in
-[`Aleph.IndependentComparison.q8_minimum_messages`.](../../fm/lean/Aleph/0.2.3.1.9.IndependentComparison.lean)
+[`Aleph.IndependentComparison.q8_minimum_messages`.](../../../../../../fm/lean/Aleph/0.2.3.1.9.IndependentComparison.lean)
 
 **TS-04 — LEAN_VERIFIED and FINITE_CHECKED / SPECIALIZATION.** Separate
 spin observations of $a$ and $-a$ see the same channel
@@ -136,9 +134,9 @@ sufficient in the chosen section and its composition requires the
 correction. Lean checks the collision, correction and section
 obstruction in
 [`Aleph.TwoShipMemory.Q8.sign_loss`, `sign_composition` and
-`no_homomorphic_section`.](lean/Aleph/TwoShipMemory.lean)
+`no_homomorphic_section`.](../../../../../../fm/lean/Aleph/TwoShipMemory.lean)
 The native Aleph certificate is
-[`Aleph.IndependentComparison.rotationToContrastCollision`.](../../fm/lean/Aleph/0.2.3.1.9.IndependentComparison.lean)
+[`Aleph.IndependentComparison.rotationToContrastCollision`.](../../../../../../fm/lean/Aleph/0.2.3.1.9.IndependentComparison.lean)
 The Python replay checks all correction triples.
 
 **TS-05 — PAPER_PROOF / SPECIALIZATION.** The separation can grow
@@ -187,79 +185,79 @@ without the signed distinction.
 ## Stable claim ledger
 
 Each row gives the evidence level of the stated claim. For mixed rows, the linked declaration covers the part identified as Lean-verified. The other parts trace to the original arguments. ANA-666 shares the matching
-[`One.IrLedger` definitions and theorems](../../atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4/One/3.3.IrLedgerCore.lean)
-and [`One.IrLedgerCounterexamples` witnesses](../../atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4/One/3.4.IrLedgerCounterexamples.lean). The ANA-666 counterexamples are the source used by the native Aleph bridge.
+[`One.IrLedger` definitions and theorems](../../../../../../atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4/One/3.3.IrLedgerCore.lean)
+and [`One.IrLedgerCounterexamples` witnesses](../../../../../../atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4/One/3.4.IrLedgerCounterexamples.lean). The ANA-666 counterexamples are the source used by the native Aleph bridge.
 
 | ID | Validity | Novelty | Result and boundary | Standalone Lean |
 | --- | --- | --- | --- | --- |
-| M01 | LEAN_VERIFIED | SPECIALIZATION | Identical local records can have different trace incidence. | [`Aleph.Foundation.local_records_do_not_determine_incidence`](lean/Aleph/PortGluing.lean) |
-| M02 | LEAN_VERIFIED | SPECIALIZATION | Binary port gluing represents the specified finite record chain. | [`Aleph.Foundation.gluing_represents_finite_chain`](lean/Aleph/PortGluing.lean) |
-| M03 | LEAN_VERIFIED | SPECIALIZATION | Forgetting orientation identifies the two port-loop observations, while role-preserving isomorphism distinguishes them. | [`Aleph.Foundation.orientation_forget_obstruction`](lean/Aleph/PortGluing.lean), [`Aleph.Foundation.forget_orientation_equal`](lean/Aleph/PortGluing.lean) |
+| M01 | LEAN_VERIFIED | SPECIALIZATION | Identical local records can have different trace incidence. | [`Aleph.Foundation.local_records_do_not_determine_incidence`](../../../../../../fm/lean/Aleph/PortGluing.lean) |
+| M02 | LEAN_VERIFIED | SPECIALIZATION | Binary port gluing represents the specified finite record chain. | [`Aleph.Foundation.gluing_represents_finite_chain`](../../../../../../fm/lean/Aleph/PortGluing.lean) |
+| M03 | LEAN_VERIFIED | SPECIALIZATION | Forgetting orientation identifies the two port-loop observations, while role-preserving isomorphism distinguishes them. | [`Aleph.Foundation.orientation_forget_obstruction`](../../../../../../fm/lean/Aleph/PortGluing.lean), [`Aleph.Foundation.forget_orientation_equal`](../../../../../../fm/lean/Aleph/PortGluing.lean) |
 | M04 | PAPER_PROOF | SPECIALIZATION | Independent polarity can be dropped in the declared two-record witness. | |
-| M05 | LEAN_VERIFIED / PAPER_PROOF | ESTABLISHED | Lean proves termination from a decreasing natural measure. For the concrete port-gluing rules, the source argues that contraction lowers the record count. | [`Aleph.Foundation.contraction_terminates_of_measure`](lean/Aleph/Contraction.lean) |
-| M06 | LEAN_VERIFIED / PAPER_PROOF | ESTABLISHED | Lean proves Newman's lemma and uniqueness for a confluent relation. For the concrete exclusive rule, the source argues local confluence by disjointness and overlap under its locked rules. | [`Aleph.Foundation.newman_confluent`](lean/Aleph/Contraction.lean), [`Aleph.Foundation.unique_normal_form_of_confluent`](lean/Aleph/Contraction.lean) |
+| M05 | LEAN_VERIFIED / PAPER_PROOF | ESTABLISHED | Lean proves termination from a decreasing natural measure. For the concrete port-gluing rules, the source argues that contraction lowers the record count. | [`Aleph.Foundation.contraction_terminates_of_measure`](../../../../../../fm/lean/Aleph/Contraction.lean) |
+| M06 | LEAN_VERIFIED / PAPER_PROOF | ESTABLISHED | Lean proves Newman's lemma and uniqueness for a confluent relation. For the concrete exclusive rule, the source argues local confluence by disjointness and overlap under its locked rules. | [`Aleph.Foundation.newman_confluent`](../../../../../../fm/lean/Aleph/Contraction.lean), [`Aleph.Foundation.unique_normal_form_of_confluent`](../../../../../../fm/lean/Aleph/Contraction.lean) |
 | M07 | PAPER_PROOF | SPECIALIZATION | For independently subdividable homogeneous chains, subdivision invariance prevents recovering arbitrary raw record-count ratios. Ratios of preserved invariants are outside the obstruction. | |
-| M08 / E01 | LEAN_VERIFIED | ESTABLISHED | Boolean blocking can saturate and fails to force unbounded counting. | [`Aleph.Counterexamples.c04_boolean_blocking_quotient`](lean/Aleph/Counterexamples.lean) |
+| M08 / E01 | LEAN_VERIFIED | ESTABLISHED | Boolean blocking can saturate and fails to force unbounded counting. | [`Aleph.Counterexamples.c04_boolean_blocking_quotient`](../../../../../../fm/lean/Aleph/Counterexamples.lean) |
 | M09 | PAPER_PROOF | ESTABLISHED | Cycle rank survives subdivision. Joining two connected disjoint traces by k distinct cross-edges gives k−1 independent cycles for k≥1, including parallel cross-edges. | |
 | M10 | PAPER_PROOF | SPECIALIZATION | The same-role gluing count survives the specified subdivision and distinguishes the two loop patterns. | |
 | M11 | PAPER_PROOF | SPECIALIZATION | The source's raw relative-ratio demand requires coupled refinement and comparison closure in its grammar. | |
-| E01b | PAPER_PROOF / LEAN_VERIFIED | SPECIALIZATION | The coherent blocking minimum of two is grammar-relative. A single role-reversing gluing refutes a universal two-edge bound for ordinary blocking. | [`Aleph.Counterexamples.c05_single_role_reversing_gluing_irreducible`](lean/Aleph/Counterexamples.lean) |
+| E01b | PAPER_PROOF / LEAN_VERIFIED | SPECIALIZATION | The coherent blocking minimum of two is grammar-relative. A single role-reversing gluing refutes a universal two-edge bound for ordinary blocking. | [`Aleph.Counterexamples.c05_single_role_reversing_gluing_irreducible`](../../../../../../fm/lean/Aleph/Counterexamples.lean) |
 | E02 | PAPER_PROOF | ESTABLISHED | Idempotent saturation merges repeated parallel contributions. | |
 | E03 / E03b | PAPER_PROOF | REDISCOVERED | Repeated supplied decrement and the exhaustion flag distinguish arbitrary finite depths. The repetition operation is part of the task. | |
 | E04 | PAPER_PROOF | SPECIALIZATION | Paired deterministic exhaustion tests equality of the two depths when synchronized. | |
-| E05 | PAPER_PROOF / LEAN_VERIFIED | ESTABLISHED | The disjoint-trace theorem requires projecting each complete trace to complete component traces and interleaving any such component traces. Lean proves the resulting set addition identities, with trace projection and interleaving supplied in prose. | [`Aleph.Exhaustion.minkowski_assoc`](lean/Aleph/Spectrum.lean) |
+| E05 | PAPER_PROOF / LEAN_VERIFIED | ESTABLISHED | The disjoint-trace theorem requires projecting each complete trace to complete component traces and interleaving any such component traces. Lean proves the resulting set addition identities, with trace projection and interleaving supplied in prose. | [`Aleph.Exhaustion.minkowski_assoc`](../../../../../../fm/lean/Aleph/Spectrum.lean) |
 | E05b | PAPER_PROOF | SPECIALIZATION | The Round 8 corrected path spectrum is all integers from floor(n/2) through n−1 under its path contraction rule. | |
-| E06 | LEAN_VERIFIED | ESTABLISHED | Minima and maxima add for supplied spectra and extrema. Applying this to discharge traces uses E05. | [`Aleph.Exhaustion.isMin_minkowski`](lean/Aleph/Spectrum.lean), [`Aleph.Exhaustion.isMax_minkowski`](lean/Aleph/Spectrum.lean) |
+| E06 | LEAN_VERIFIED | ESTABLISHED | Minima and maxima add for supplied spectra and extrema. Applying this to discharge traces uses E05. | [`Aleph.Exhaustion.isMin_minkowski`](../../../../../../fm/lean/Aleph/Spectrum.lean), [`Aleph.Exhaustion.isMax_minkowski`](../../../../../../fm/lean/Aleph/Spectrum.lean) |
 | E07 | PAPER_PROOF | SPECIALIZATION | Minimum and maximum exhaustion values define different scalar quotients in the source fixtures. | |
-| E08 | PAPER_PROOF / LEAN_VERIFIED | SPECIALIZATION | The identification with the joint extremal quotient uses the source realizability argument. Lean checks closure, indecomposability and a forbidden pair in the explicit arithmetic monoid. | [`Aleph.Exhaustion.Istar_add_closed`](lean/Aleph/ExtremalQuotient.lean), [`Aleph.Exhaustion.Istar_indecomposable`](lean/Aleph/ExtremalQuotient.lean), [`Aleph.Counterexamples.c08_zero_one_not_in_Istar`](lean/Aleph/Counterexamples.lean) |
-| E09 | LEAN_VERIFIED | SPECIALIZATION | The explicit extremal monoid is not finitely generated. Its proof does not use interval saturation. | [`Aleph.Exhaustion.extremal_monoid_not_finitely_generated`](lean/Aleph/ExtremalQuotient.lean) |
+| E08 | PAPER_PROOF / LEAN_VERIFIED | SPECIALIZATION | The identification with the joint extremal quotient uses the source realizability argument. Lean checks closure, indecomposability and a forbidden pair in the explicit arithmetic monoid. | [`Aleph.Exhaustion.Istar_add_closed`](../../../../../../fm/lean/Aleph/ExtremalQuotient.lean), [`Aleph.Exhaustion.Istar_indecomposable`](../../../../../../fm/lean/Aleph/ExtremalQuotient.lean), [`Aleph.Counterexamples.c08_zero_one_not_in_Istar`](../../../../../../fm/lean/Aleph/Counterexamples.lean) |
+| E09 | LEAN_VERIFIED | SPECIALIZATION | The explicit extremal monoid is not finitely generated. Its proof does not use interval saturation. | [`Aleph.Exhaustion.extremal_monoid_not_finitely_generated`](../../../../../../fm/lean/Aleph/ExtremalQuotient.lean) |
 | E10 | CONJECTURE | UNKNOWN | All discharge spectra are intervals. The historical 4,800-case study is bounded evidence and was not rerun. | |
 | E11 | OPEN | UNKNOWN | Multiplication forced by the primitive remains unresolved. | |
-| W01 | LEAN_VERIFIED | ESTABLISHED | A supplied global section yields closed-walk survival. | [`Aleph.Comparison.global_section_implies_closed_walk_survival`](lean/Aleph/Transport.lean) |
-| W02 | LEAN_VERIFIED / PAPER_PROOF | ESTABLISHED | Bijective transport yields the fixed-point characterization in Lean. Counting its complement is the finite cardinality consequence. | [`Aleph.Comparison.bijective_holonomy_fixed_point_equiv`](lean/Aleph/Transport.lean) |
-| W03 | LEAN_VERIFIED | ESTABLISHED | Unique descent from any root state, plus the stated consistency terms, suffices for a section. | [`Aleph.Comparison.spanning_tree_unique_descent`](lean/Aleph/Transport.lean) |
-| W04 | LEAN_VERIFIED | SPECIALIZATION | Closed-walk survival alone cannot glue general relations, even on the four-vertex star. | [`Aleph.Counterexamples.c09_four_vertex_tree_no_global_section`](lean/Aleph/Counterexamples.lean), [`Aleph.Counterexamples.c10_k4_three_color_closed_walk_no_global`](lean/Aleph/Counterexamples.lean) |
+| W01 | LEAN_VERIFIED | ESTABLISHED | A supplied global section yields closed-walk survival. | [`Aleph.Comparison.global_section_implies_closed_walk_survival`](../../../../../../fm/lean/Aleph/Transport.lean) |
+| W02 | LEAN_VERIFIED / PAPER_PROOF | ESTABLISHED | Bijective transport yields the fixed-point characterization in Lean. Counting its complement is the finite cardinality consequence. | [`Aleph.Comparison.bijective_holonomy_fixed_point_equiv`](../../../../../../fm/lean/Aleph/Transport.lean) |
+| W03 | LEAN_VERIFIED | ESTABLISHED | Unique descent from any root state, plus the stated consistency terms, suffices for a section. | [`Aleph.Comparison.spanning_tree_unique_descent`](../../../../../../fm/lean/Aleph/Transport.lean) |
+| W04 | LEAN_VERIFIED | SPECIALIZATION | Closed-walk survival alone cannot glue general relations, even on the four-vertex star. | [`Aleph.Counterexamples.c09_four_vertex_tree_no_global_section`](../../../../../../fm/lean/Aleph/Counterexamples.lean), [`Aleph.Counterexamples.c10_k4_three_color_closed_walk_no_global`](../../../../../../fm/lean/Aleph/Counterexamples.lean) |
 | W05 | PAPER_PROOF | SPECIALIZATION | Path dependence and nonrealizability are independent. See C09 and C11. | |
-| W06 | LEAN_VERIFIED | ESTABLISHED | Ordinary binary composition can lose the identity of a repeated variable. | [`Aleph.Comparison.naive_does_not_enforce_binding_equality`](lean/Aleph/WitnessRelation.lean) |
-| W07 / W08 | LEAN_VERIFIED | ESTABLISHED | Support-indexed witnesses compose by natural join, which is associative. | [`Aleph.Comparison.W_concat`](lean/Aleph/WitnessRelation.lean), [`Aleph.Comparison.natural_join_assoc`](lean/Aleph/WitnessRelation.lean) |
-| W09 | LEAN_VERIFIED | ESTABLISHED | Endpoint projection is exact precisely when compatible overlap witnesses exist. | [`Aleph.Comparison.endpoint_projection_exact_iff`](lean/Aleph/WitnessRelation.lean), [`Aleph.Comparison.endpoint_projection_shared_overlap_exact_iff`](lean/Aleph/WitnessRelation.lean) |
+| W06 | LEAN_VERIFIED | ESTABLISHED | Ordinary binary composition can lose the identity of a repeated variable. | [`Aleph.Comparison.naive_does_not_enforce_binding_equality`](../../../../../../fm/lean/Aleph/WitnessRelation.lean) |
+| W07 / W08 | LEAN_VERIFIED | ESTABLISHED | Support-indexed witnesses compose by natural join, which is associative. | [`Aleph.Comparison.W_concat`](../../../../../../fm/lean/Aleph/WitnessRelation.lean), [`Aleph.Comparison.natural_join_assoc`](../../../../../../fm/lean/Aleph/WitnessRelation.lean) |
+| W09 | LEAN_VERIFIED | ESTABLISHED | Endpoint projection is exact precisely when compatible overlap witnesses exist. | [`Aleph.Comparison.endpoint_projection_exact_iff`](../../../../../../fm/lean/Aleph/WitnessRelation.lean), [`Aleph.Comparison.endpoint_projection_shared_overlap_exact_iff`](../../../../../../fm/lean/Aleph/WitnessRelation.lean) |
 | W10 | PAPER_PROOF | UNKNOWN | The source's unbounded witness-memory claim concerns its specified hierarchy. Its relation to consistency-width bounds remains to be resolved. | |
 | W11 | REFUTED (universal form) | SPECIALIZATION | An unweighted finite witness network composes coherently without amplitudes. See C14. | |
-| A01 | LEAN_VERIFIED / PAPER_PROOF | REDISCOVERED | Lean proves the largest observation-preserving equivalence stable under unary generators. For arbitrary arities use the parameterized sections argument below. | [`Aleph.IR.equivD_equivalence`](lean/Aleph/ContextualCongruence.lean), [`Aleph.IR.equivD_congr`](lean/Aleph/ContextualCongruence.lean), [`Aleph.IR.equivD_maximal`](lean/Aleph/ContextualCongruence.lean), [`Aleph.IR.quotient_sound`](lean/Aleph/SemanticQuotient.lean), [`Aleph.IR.sound_surjective_factorization`](lean/Aleph/SemanticQuotient.lean) |
-| A02 | LEAN_VERIFIED | ESTABLISHED | Unsoundness is equivalent to an equal-encoding, unequal-demand witness in a supplied context. | [`Aleph.IR.unsound_iff_obstruction`](lean/Aleph/SemanticQuotient.lean) |
-| A03 | LEAN_VERIFIED | ESTABLISHED | Combining demands intersects the contextual equivalences. | [`Aleph.IR.equivD_union`](lean/Aleph/ContextualCongruence.lean) |
-| A04 / A05 | LEAN_VERIFIED | SPECIALIZATION | Restricted predicates are classified by their tested hitting profiles. | [`Aleph.IR.profile_complete_invariant`](lean/Aleph/NormalForm.lean) |
-| A06 | LEAN_VERIFIED | SPECIALIZATION | Saturation preserves each profile and is its largest representative under inclusion. | [`Aleph.IR.subset_sat`](lean/Aleph/NormalForm.lean), [`Aleph.IR.profile_sat`](lean/Aleph/NormalForm.lean), [`Aleph.IR.sat_idem`](lean/Aleph/NormalForm.lean), [`Aleph.IR.sat_unique_maximal`](lean/Aleph/NormalForm.lean) |
-| A07 | LEAN_VERIFIED | SPECIALIZATION | Unrestricted tests recover exactly the part in the observable region. A proper region can hide distinctions. | [`Aleph.IR.equivL_unrestricted`](lean/Aleph/NormalForm.lean), [`Aleph.IR.full_recovery_iff`](lean/Aleph/NormalForm.lean) |
-| A08 | LEAN_VERIFIED | ESTABLISHED | A decoder for the target exists exactly when the target is constant on the joint report-and-receipt fibers, with a nonempty codomain for extension off the image. | [`Aleph.IR.lift_exists_iff_receipt_sufficient`](lean/Aleph/LiftReceipt.lean) |
-| A09 | LEAN_VERIFIED | SPECIALIZATION | An obstruction witness can block the base decoder and still provide no lift decoder. | [`Aleph.IR.obstruction_does_not_imply_repair`](lean/Aleph/LiftReceipt.lean) |
-| A10 | LEAN_VERIFIED | ESTABLISHED | Coarsening a sufficient receipt can destroy decodability. | [`Aleph.IR.receipt_coarsening_can_destroy_lift`](lean/Aleph/LiftReceipt.lean) |
-| A11 | LEAN_VERIFIED | ESTABLISHED | A lift that restores an erased distinction can require a larger carrier. | [`Aleph.IR.lift_requires_larger_carrier`](lean/Aleph/LiftReceipt.lean) |
-| A12 | LEAN_VERIFIED | ESTABLISHED | No fixed finite receipt alphabet recovers arbitrary demands on unbounded carriers with a constant report. | [`Aleph.IR.pigeonhole`](lean/Aleph/LiftReceipt.lean), [`Aleph.IR.no_fixed_finite_receipt_budget`](lean/Aleph/LiftReceipt.lean) |
-| A13 | LEAN_VERIFIED | SPECIALIZATION | Being reduced for one demand does not establish adequacy for an enlarged demand. | [`Aleph.IR.internal_reducedness_not_external_adequacy`](lean/Aleph/LiftReceipt.lean) |
-| A14 | LEAN_VERIFIED | ESTABLISHED | Receipt equivalence is relative to the supplied demand family. | [`Aleph.IR.receipt_equiv_characterizes_sufficiency`](lean/Aleph/LiftReceipt.lean) |
+| A01 | LEAN_VERIFIED / PAPER_PROOF | REDISCOVERED | Lean proves the largest observation-preserving equivalence stable under unary generators. For arbitrary arities use the parameterized sections argument below. | [`Aleph.IR.equivD_equivalence`](../../../../../../fm/lean/Aleph/ContextualCongruence.lean), [`Aleph.IR.equivD_congr`](../../../../../../fm/lean/Aleph/ContextualCongruence.lean), [`Aleph.IR.equivD_maximal`](../../../../../../fm/lean/Aleph/ContextualCongruence.lean), [`Aleph.IR.quotient_sound`](../../../../../../fm/lean/Aleph/SemanticQuotient.lean), [`Aleph.IR.sound_surjective_factorization`](../../../../../../fm/lean/Aleph/SemanticQuotient.lean) |
+| A02 | LEAN_VERIFIED | ESTABLISHED | Unsoundness is equivalent to an equal-encoding, unequal-demand witness in a supplied context. | [`Aleph.IR.unsound_iff_obstruction`](../../../../../../fm/lean/Aleph/SemanticQuotient.lean) |
+| A03 | LEAN_VERIFIED | ESTABLISHED | Combining demands intersects the contextual equivalences. | [`Aleph.IR.equivD_union`](../../../../../../fm/lean/Aleph/ContextualCongruence.lean) |
+| A04 / A05 | LEAN_VERIFIED | SPECIALIZATION | Restricted predicates are classified by their tested hitting profiles. | [`Aleph.IR.profile_complete_invariant`](../../../../../../fm/lean/Aleph/NormalForm.lean) |
+| A06 | LEAN_VERIFIED | SPECIALIZATION | Saturation preserves each profile and is its largest representative under inclusion. | [`Aleph.IR.subset_sat`](../../../../../../fm/lean/Aleph/NormalForm.lean), [`Aleph.IR.profile_sat`](../../../../../../fm/lean/Aleph/NormalForm.lean), [`Aleph.IR.sat_idem`](../../../../../../fm/lean/Aleph/NormalForm.lean), [`Aleph.IR.sat_unique_maximal`](../../../../../../fm/lean/Aleph/NormalForm.lean) |
+| A07 | LEAN_VERIFIED | SPECIALIZATION | Unrestricted tests recover exactly the part in the observable region. A proper region can hide distinctions. | [`Aleph.IR.equivL_unrestricted`](../../../../../../fm/lean/Aleph/NormalForm.lean), [`Aleph.IR.full_recovery_iff`](../../../../../../fm/lean/Aleph/NormalForm.lean) |
+| A08 | LEAN_VERIFIED | ESTABLISHED | A decoder for the target exists exactly when the target is constant on the joint report-and-receipt fibers, with a nonempty codomain for extension off the image. | [`Aleph.IR.lift_exists_iff_receipt_sufficient`](../../../../../../fm/lean/Aleph/LiftReceipt.lean) |
+| A09 | LEAN_VERIFIED | SPECIALIZATION | An obstruction witness can block the base decoder and still provide no lift decoder. | [`Aleph.IR.obstruction_does_not_imply_repair`](../../../../../../fm/lean/Aleph/LiftReceipt.lean) |
+| A10 | LEAN_VERIFIED | ESTABLISHED | Coarsening a sufficient receipt can destroy decodability. | [`Aleph.IR.receipt_coarsening_can_destroy_lift`](../../../../../../fm/lean/Aleph/LiftReceipt.lean) |
+| A11 | LEAN_VERIFIED | ESTABLISHED | A lift that restores an erased distinction can require a larger carrier. | [`Aleph.IR.lift_requires_larger_carrier`](../../../../../../fm/lean/Aleph/LiftReceipt.lean) |
+| A12 | LEAN_VERIFIED | ESTABLISHED | No fixed finite receipt alphabet recovers arbitrary demands on unbounded carriers with a constant report. | [`Aleph.IR.pigeonhole`](../../../../../../fm/lean/Aleph/LiftReceipt.lean), [`Aleph.IR.no_fixed_finite_receipt_budget`](../../../../../../fm/lean/Aleph/LiftReceipt.lean) |
+| A13 | LEAN_VERIFIED | SPECIALIZATION | Being reduced for one demand does not establish adequacy for an enlarged demand. | [`Aleph.IR.internal_reducedness_not_external_adequacy`](../../../../../../fm/lean/Aleph/LiftReceipt.lean) |
+| A14 | LEAN_VERIFIED | ESTABLISHED | Receipt equivalence is relative to the supplied demand family. | [`Aleph.IR.receipt_equiv_characterizes_sufficiency`](../../../../../../fm/lean/Aleph/LiftReceipt.lean) |
 
 ### Countermodels
 
 | ID | Validity | Novelty | Result and boundary | Standalone Lean |
 | --- | --- | --- | --- | --- |
-| C01 | LEAN_VERIFIED | SPECIALIZATION | Equal local records with different gluing defeat incidence recovery. | [`Aleph.Counterexamples.c01_local_records_not_composition`](lean/Aleph/Counterexamples.lean) |
+| C01 | LEAN_VERIFIED | SPECIALIZATION | Equal local records with different gluing defeat incidence recovery. | [`Aleph.Counterexamples.c01_local_records_not_composition`](../../../../../../fm/lean/Aleph/Counterexamples.lean) |
 | C02 | PAPER_PROOF | ESTABLISHED | An ordinary shared variable defeats universal necessity of ternary incidence. | |
-| C03 | LEAN_VERIFIED | SPECIALIZATION | The coherent and comparison port loops defeat forgetting all orientation. | [`Aleph.Counterexamples.c03_orientation_obstruction`](lean/Aleph/Counterexamples.lean) |
-| C04 | LEAN_VERIFIED | ESTABLISHED | The Boolean quotient defeats the claim that blocking forces arithmetic. | [`Aleph.Counterexamples.c04_boolean_blocking_quotient`](lean/Aleph/Counterexamples.lean) |
-| C05 | LEAN_VERIFIED | SPECIALIZATION | One same-role gluing defeats a universal two-gluing minimum. | [`Aleph.Counterexamples.c05_single_role_reversing_gluing_irreducible`](lean/Aleph/Counterexamples.lean) |
+| C03 | LEAN_VERIFIED | SPECIALIZATION | The coherent and comparison port loops defeat forgetting all orientation. | [`Aleph.Counterexamples.c03_orientation_obstruction`](../../../../../../fm/lean/Aleph/Counterexamples.lean) |
+| C04 | LEAN_VERIFIED | ESTABLISHED | The Boolean quotient defeats the claim that blocking forces arithmetic. | [`Aleph.Counterexamples.c04_boolean_blocking_quotient`](../../../../../../fm/lean/Aleph/Counterexamples.lean) |
+| C05 | LEAN_VERIFIED | SPECIALIZATION | One same-role gluing defeats a universal two-gluing minimum. | [`Aleph.Counterexamples.c05_single_role_reversing_gluing_irreducible`](../../../../../../fm/lean/Aleph/Counterexamples.lean) |
 | C06 | PAPER_PROOF | ESTABLISHED | Parallel multiplicity saturation defeats unrestricted monotone counting. | |
-| C07 | LEAN_VERIFIED / PAPER_PROOF | SPECIALIZATION | The spectrum {1,2} defeats unique depth. Lean checks the abstract spectrum. Its trace realization is in the source. | [`Aleph.Counterexamples.c07_non_unique_exhaustion_depth`](lean/Aleph/Counterexamples.lean) |
-| C08 | LEAN_VERIFIED | SPECIALIZATION | The absent pair (0,1) defeats the claim that every ordered extremal pair occurs. | [`Aleph.Counterexamples.c08_zero_one_not_in_Istar`](lean/Aleph/Counterexamples.lean) |
-| C09 | LEAN_VERIFIED | SPECIALIZATION | A four-vertex star has pairwise-compatible restrictions without a global section, defeating a cycle-only obstruction criterion. | [`Aleph.Counterexamples.c09_four_vertex_tree_no_global_section`](lean/Aleph/Counterexamples.lean) |
-| C10 | LEAN_VERIFIED | SPECIALIZATION | Three-color inequality on K₄ allows closed-walk survival and defeats global patching. | [`Aleph.Counterexamples.c10_k4_three_color_closed_walk_no_global`](lean/Aleph/Counterexamples.lean) |
-| C11 | LEAN_VERIFIED | SPECIALIZATION | A complete two-vertex relation has ambiguous transport and a global section. | [`Aleph.Counterexamples.c11_ambiguous_transport_globally_realizable`](lean/Aleph/Counterexamples.lean) |
+| C07 | LEAN_VERIFIED / PAPER_PROOF | SPECIALIZATION | The spectrum {1,2} defeats unique depth. Lean checks the abstract spectrum. Its trace realization is in the source. | [`Aleph.Counterexamples.c07_non_unique_exhaustion_depth`](../../../../../../fm/lean/Aleph/Counterexamples.lean) |
+| C08 | LEAN_VERIFIED | SPECIALIZATION | The absent pair (0,1) defeats the claim that every ordered extremal pair occurs. | [`Aleph.Counterexamples.c08_zero_one_not_in_Istar`](../../../../../../fm/lean/Aleph/Counterexamples.lean) |
+| C09 | LEAN_VERIFIED | SPECIALIZATION | A four-vertex star has pairwise-compatible restrictions without a global section, defeating a cycle-only obstruction criterion. | [`Aleph.Counterexamples.c09_four_vertex_tree_no_global_section`](../../../../../../fm/lean/Aleph/Counterexamples.lean) |
+| C10 | LEAN_VERIFIED | SPECIALIZATION | Three-color inequality on K₄ allows closed-walk survival and defeats global patching. | [`Aleph.Counterexamples.c10_k4_three_color_closed_walk_no_global`](../../../../../../fm/lean/Aleph/Counterexamples.lean) |
+| C11 | LEAN_VERIFIED | SPECIALIZATION | A complete two-vertex relation has ambiguous transport and a global section. | [`Aleph.Counterexamples.c11_ambiguous_transport_globally_realizable`](../../../../../../fm/lean/Aleph/Counterexamples.lean) |
 | C12 | PAPER_PROOF | ESTABLISHED | Galilean comparison defeats forcing Lorentz symmetry from comparison alone. | |
 | C13 | PAPER_PROOF | ESTABLISHED | Euclidean comparison defeats forcing Minkowski signature from comparison alone. | |
 | C14 | PAPER_PROOF | ESTABLISHED | The finite unweighted relation model defeats forcing amplitudes from coherent witness joins. | |
-| C15 | LEAN_VERIFIED | SPECIALIZATION | A proper observable region defeats unrestricted recovery. | [`Aleph.Counterexamples.c15_incomplete_observable_region`](lean/Aleph/Counterexamples.lean) |
-| C16 | LEAN_VERIFIED | SPECIALIZATION | Distinct minimal generators defeat uniqueness of smallest representatives. | [`Aleph.Counterexamples.c16_non_unique_minimal_generators`](lean/Aleph/Counterexamples.lean) |
-| C17 | LEAN_VERIFIED | SPECIALIZATION | The same receipt with incompatible refinements defeats reconstruction from obstruction alone. | [`Aleph.Counterexamples.c17_same_receipt_noniso_refinements`](lean/Aleph/Counterexamples.lean) |
+| C15 | LEAN_VERIFIED | SPECIALIZATION | A proper observable region defeats unrestricted recovery. | [`Aleph.Counterexamples.c15_incomplete_observable_region`](../../../../../../fm/lean/Aleph/Counterexamples.lean) |
+| C16 | LEAN_VERIFIED | SPECIALIZATION | Distinct minimal generators defeat uniqueness of smallest representatives. | [`Aleph.Counterexamples.c16_non_unique_minimal_generators`](../../../../../../fm/lean/Aleph/Counterexamples.lean) |
+| C17 | LEAN_VERIFIED | SPECIALIZATION | The same receipt with incompatible refinements defeats reconstruction from obstruction alone. | [`Aleph.Counterexamples.c17_same_receipt_noniso_refinements`](../../../../../../fm/lean/Aleph/Counterexamples.lean) |
 
 ### What the ledger proofs cover
 
@@ -296,11 +294,11 @@ semiclassical phase calculations retain their original scope. Neither
 the table nor the new $Q_8$ model establishes a spacetime geometry or
 the curved-spacetime propagator. The compatibility of phase, spin and
 clock records outside those supplied models remains open.
-[`Aleph.Counterexamples.p4_three_history_clock_spin_underdetermination`.](lean/Aleph/Counterexamples.lean)
+[`Aleph.Counterexamples.p4_three_history_clock_spin_underdetermination`.](../../../../../../fm/lean/Aleph/Counterexamples.lean)
 
 ### One and Aleph ownership
 
-The [ANA-666 paper](../../atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/paper.md#independent-memory-for-a-future-comparison)
+The [ANA-666 paper](../../../../../../atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/paper.md#independent-memory-for-a-future-comparison)
 records the sprint beside the existing One and Aleph account. All 40
 One modules remain in the paper's Lean package. The integration uses
 the ANA-666 IR ledger files in place as the source of contextual
@@ -316,9 +314,9 @@ matrix-embedding owner remains the Mathlib-backed
 `QuaternionQ8GaugeShadow`. The core-only comparison witness uses
 signed axis labels for the finite readout and makes no second
 matrix-embedding claim.
-[Integration module](../../fm/lean/Aleph/0.2.3.1.9.IndependentComparison.lean) ·
-[Aleph obstruction owner](../../fm/lean/Aleph/0.0.0.0.3.Obstruction.lean) ·
-[Quaternion matrix owner](../../fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/QuaternionQ8GaugeShadow.lean)
+[Integration module](../../../../../../fm/lean/Aleph/0.2.3.1.9.IndependentComparison.lean) ·
+[Aleph obstruction owner](../../../../../../fm/lean/Aleph/0.0.0.0.3.Obstruction.lean) ·
+[Quaternion matrix owner](../../../../../../fm/lean/Aleph/AlephExternal/Sciences/Physics/Quantum/QuaternionQ8GaugeShadow.lean)
 
 ## Verification
 
@@ -347,7 +345,7 @@ scoped Lean files. The older `admit` occurrences are the unchanged
 `Action.admit` constructor and its uses in `1.9.ErasureLedger.lean`.
 The two supplemental sweeps were local scripts using the same
 dependency check as the standalone audit. The `fm/lean` replay covers the named target and its dependencies. The full aggregate was outside this replay.
-[Standalone audit.](lean/Aleph/AxiomAudit.lean)
+[Standalone audit.](../../../../../../fm/lean/Aleph/AxiomAudit.lean)
 
 The local research packet used committed DAG statements and their links
 at the base revision because the local PostgreSQL cache was unavailable.

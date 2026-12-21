@@ -1,7 +1,7 @@
 """Exact finite Hamilton-Jacobi dynamic programming, countermodels, and witnesses.
 
 Implements the finite-cost comparison and recurrence constructions for
-`experiments/010_what_is_dynamics`:
+`atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/dynamics`:
 1. `HJ-01`: U0 comparison `(D, Z)` and signed-residual vs. zero-verdict collision.
 2. `HJ-02`: Finite layered DAG least-action recurrence `best_append` with exact
    rational/integer arithmetic, path witnesses, and unreachable-node exclusion.

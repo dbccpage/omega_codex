@@ -60,7 +60,7 @@ _MARKERS: dict[str, str] = {
     "tier4": "Tier 4: Real-world multi-step application workflow E2E tests",
     "f1": "Feature area F1: GR prose, claim ledgers, and workspace docs",
     "f2": "Feature area F2: Null-cone critique, DAG, Rust validation, and 8_proofs.lean",
-    "f3": "Feature area F3: GR lean4 Core Lean 4.33.0 formalizations",
+    "f3": "Feature area F3: GR lean4 Core Lean 4.35.0 formalizations",
     "f4": "Feature area F4: Nonlinear Regge residual, exact LP, and dual certificates",
     "f5": "Feature area F5: Freudenthal Bianchi, metric returns, Spin(2), Lorentz no-go",
     "f6": "Feature area F6: Gram Schur, relative/loss/SNF, Kasner, alpha-wall, PR/Schlafli",

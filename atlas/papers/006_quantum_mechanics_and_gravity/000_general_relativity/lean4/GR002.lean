@@ -26,9 +26,9 @@ import GR002.ObserverRefinementAndLGGR
 import GR002.WittenSpectralPairing
 
 /-!
-# GR002: Standalone Core Lean 4.33.0 Formalization Package
+# GR002: Standalone Core Lean 4.35.0 Formalization Package
 
-Zero external dependencies (Core Lean 4 `v4.33.0` only; no `Mathlib`, no `Std`),
+Zero external dependencies (Core Lean 4 `v4.35.0` only; no `Mathlib`, no `Std`),
 zero `sorry`, zero custom axioms. Covers the repaired GR-002 modules
 (`HodgeDiracSUSY`, `HodgeSplitC3`, `LinearEnergy`, `PonzanoRegge6j`,
 `ReggeDeficit`, `TopDimensionVanishing`), the §5 finite extensions (`ExactRat`,
