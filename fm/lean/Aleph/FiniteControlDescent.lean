@@ -226,4 +226,122 @@ theorem liftKernel_unchanged_iff {S Op R : Type} (act : Op → S → S)
 #print axioms liftKernel_maximal
 #print axioms liftKernel_unchanged_iff
 
+
+theorem eqUpTo_equivalence {S Op : Type} (act : Op → S → S)
+    (D : Demand S) (n : Nat) : Equivalence (EqUpTo act D n) where
+  refl _ _ _ _ := rfl
+  symm h i w hw := (h i w hw).symm
+  trans h k i w hw := (h i w hw).trans (k i w hw)
+
+theorem liftKernel_no_obstruction {S Op R : Type} (act : Op → S → S)
+    (D : Demand S) (q : S → R) (x y : S) :
+    ¬ (liftKernel act D q x y ∧ ¬ equivD act D x y) :=
+  fun h => h.2 h.1.2
+
+theorem liftKernel_witness_iff {S Op R : Type} (act : Op → S → S)
+    (D : Demand S) (q : S → R) (x y : S) :
+    (q x = q y ∧ ¬ liftKernel act D q x y) ↔
+      (q x = q y ∧ ¬ equivD act D x y) :=
+  ⟨fun h => ⟨h.1, fun e => h.2 ⟨h.1, e⟩⟩,
+   fun h => ⟨h.1, fun e => h.2 e.2⟩⟩
+
+theorem liftKernel_idempotent {S Op R : Type} (act : Op → S → S)
+    (D : Demand S) (q : S → R) (x y : S) :
+    (liftKernel act D q x y ∧ equivD act D x y) ↔
+      liftKernel act D q x y :=
+  ⟨And.left, fun h => ⟨h, h.2⟩⟩
+
+/-- Three-state countermodel: adequacy does not require report stability. -/
+def smallStep (_ : Unit) (x : Fin 3) : Fin 3 :=
+  if x.val = 0 then 0 else 2
+
+def smallReport (x : Fin 3) : Nat := if x.val = 2 then 1 else 0
+
+def smallDemand : Demand (Fin 3) where
+  idx := Unit
+  out := fun _ => Bool
+  obs := fun _ _ => false
+
+theorem small_sound_not_stable :
+    Sound smallStep smallDemand smallReport ∧
+      ¬ KernelStable smallStep smallReport := by
+  refine ⟨fun _ _ _ _ _ => rfl, ?_⟩
+  intro h
+  exact (by decide : smallReport (smallStep () 0) ≠
+    smallReport (smallStep () 1)) (h () 0 1 rfl)
+
+/-- Closed real projective rays, not unnormalized amplitude vectors. -/
+inductive Ray4 where
+  | r10 | r01 | r11 | r1m
+  deriving DecidableEq
+
+def rayVector : Ray4 → Int × Int
+  | .r10 => (1,0)
+  | .r01 => (0,1)
+  | .r11 => (1,1)
+  | .r1m => (1,-1)
+
+def rayH : Ray4 → Ray4
+  | .r10 => .r11
+  | .r01 => .r1m
+  | .r11 => .r10
+  | .r1m => .r01
+
+def rayX : Ray4 → Ray4
+  | .r10 => .r01
+  | .r01 => .r10
+  | .r11 => .r11
+  | .r1m => .r1m
+
+def rayZ : Ray4 → Ray4
+  | .r10 => .r10
+  | .r01 => .r01
+  | .r11 => .r1m
+  | .r1m => .r11
+
+def rayRead : Ray4 → Nat
+  | .r10 => 2
+  | .r01 => 0
+  | .r11 => 1
+  | .r1m => 1
+
+def rayCross (u v : Int × Int) : Prop := u.1 * v.2 = u.2 * v.1
+
+theorem ray_controls_closed (r : Ray4) :
+    rayCross ((rayVector r).1 + (rayVector r).2,
+      (rayVector r).1 - (rayVector r).2) (rayVector (rayH r)) ∧
+    rayCross ((rayVector r).2, (rayVector r).1) (rayVector (rayX r)) ∧
+    rayCross ((rayVector r).1, -(rayVector r).2) (rayVector (rayZ r)) := by
+  cases r <;> decide
+
+def rayDemand : Demand Ray4 where
+  idx := Unit
+  out := fun _ => Nat
+  obs := fun _ => rayRead
+
+def rayZX (c : Bool) : Ray4 → Ray4 := if c then rayX else rayZ
+
+theorem rayZX_stable : KernelStable rayZX rayRead := by
+  intro c x y h
+  cases c <;> cases x <;> cases y <;>
+    first | rfl | exact False.elim ((by decide : rayRead _ ≠ rayRead _) h)
+
+theorem rayZX_sound : Sound rayZX rayDemand rayRead :=
+  kernelStable_and_readout_constant_sound rayZX rayDemand rayRead
+    rayZX_stable (fun _ _ _ h => h)
+
+theorem rayH_unsound :
+    ¬ Sound (fun (_ : Unit) => rayH) rayDemand rayRead := by
+  intro h
+  exact (by decide : rayRead (rayH .r11) ≠ rayRead (rayH .r1m))
+    (h .r11 .r1m rfl () [()])
+
+#print axioms eqUpTo_equivalence
+#print axioms liftKernel_witness_iff
+#print axioms liftKernel_idempotent
+#print axioms small_sound_not_stable
+#print axioms ray_controls_closed
+#print axioms rayZX_sound
+#print axioms rayH_unsound
+
 end Aleph.FiniteControlDescent
