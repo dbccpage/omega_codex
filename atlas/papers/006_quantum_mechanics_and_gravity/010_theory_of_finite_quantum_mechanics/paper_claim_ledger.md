@@ -214,3 +214,18 @@ Read the [integrated section](paper.md#which-records-survive-composition), the [
 | [TS and IR](docs/ir/review.md) | Exact independent Q8 comparison with all partners and identity control requires at least eight messages per side. | Lean lower bound and finite Python replay. Restricted partners change the bound. |
 | [DYN and HJ](docs/dynamics/paper_claim_ledger.md) | Equal endpoints can lose quadratic cost. The recurrence uses supplied costs and attained optima. | Finite identities and executable controls. No derivation of the action or smooth limit. |
 | [QC families](../007_quantum_computing/paper_claim_ledger.md) | Gate, terminal pairs and miss-only recursion have separate resource terms. | Three Lean modules and finite replay. Missing witnesses retain the original refusals. |
+
+
+## ONE–ALEPH finite-word adequacy (new claim receipt)
+
+**Source:** [finite-control Lean candidate](../../../../fm/lean/Aleph/FiniteControlDescent.lean), [existing IR soundness quotient](../../../../fm/lean/Aleph/SemanticQuotient.lean), [Q8 memory model](../../../../fm/lean/Aleph/TwoShipMemory.lean), [summary H₂ countermodel](../../../../fm/lean/Aleph/1.2.0.0.46.SummarySufficiency.lean), [Bell local/global model](../../../../fm/lean/Aleph/1.1.0.0.206.BellPositiveExtension.lean).
+
+**Terms:** Supplied deterministic controls, all finite words of those controls, declared readout indices and a realized report image. The Q8 test fixes a partner and identity control; the all-partner message bound has stronger comparison terms. H₂ is an unnormalized integer gate, not a quantum instrument.
+
+**Claim:** Decoder existence on the realized image for every finite-word demand iff `Aleph.IR.Sound` (kernel inclusion in contextual equivalence). A one-step report-congruence law suffices with instantaneous readout descent. Two explicit same-report/different-demand fixtures refute the claims for sign- or phase-erasing reports. Positive Bell extension is an additional independent global constraint.
+
+**Checks:** New Lean code committed but **not compiled or axiom-audited in this session**; actual #print declarations have been added. Historical PR #1582 Lean 4.35.0 receipts are **SOURCE-RECEIPT**, not a replay of this new commit. No TFQM Mathlib build claimed.
+
+**Open:** Full comparison of the `One.IrLedger.IR` versus `Aleph.IR` exported signatures and any remaining public-name/constructor compatibility, conditional SR/GR physical interpretations, and **TOE OPEN**.
+
+**Countermodels:** Q8 same rotation/different contrast, H₂ same pre-magnitude/different post-intensity, Bell local consistency without positive joint extension. The last is not a proof of the first two nor conversely.
