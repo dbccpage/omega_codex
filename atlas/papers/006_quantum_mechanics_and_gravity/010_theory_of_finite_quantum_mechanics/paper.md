@@ -811,3 +811,12 @@ This is exactly `Aleph.IR.Sound`; the new [realized-report decoder equivalence](
 Two exact falsifiers remain distinct. For signed quaternion memory, `Q8.rotation` identifies (1) with (-1), while the supplied fixed-partner identity-control contrast distinguishes them. The eight-message *independent* bounds additionally require all partner histories and an identity control; they are not inferred from this pair alone. For the unnormalized integer Hadamard transform (H_2(a,b)=(a+b,a-b)), equal pre-gate sector magnitudes can give post-gate first-sector energies (4) and (0). This is a phase-sensitive readout obstruction, not a derivation of Born's rule. The [BellPositiveExtension](../../../../fm/lean/Aleph/1.1.0.0.206.BellPositiveExtension.lean) counterexample separately shows that consistent local data need not admit a positive global extension. SR transport and GR closed-loop holonomy require specified comparison and gauge terms from the [GR manuscript](../000_general_relativity/paper.md#finite-control-descent-interface-onealephgr-candidate-slice).
 
 The new source and axiom-print commands are **not yet executed**. The mathematical and physical results outside these finite interfaces, including norm-selection necessity, gauge dynamics, spacetime dynamics, and **TOE unification, remain OPEN**.
+
+
+## Contextual Lift and bounded refinement
+
+For the existing report kernel K and canonical contextual equivalence E = equivD, the least adequate refinement retaining the original report distinctions is K ∩ E. Once K ⊆ E, maximal safe Forget is E, represented by the existing semantic quotient Q. Strict refinement alone need not repair an obstruction. The lifted relation need not itself be a control congruence if K is not stable.
+
+Bounded equivalence E_n compares all demanded readouts after words of length at most n. E_(n+1) = E_n ∩ ⋂c step_c⁻¹(E_n). If a refinement step is stationary, canonical congruence maximality implies E_n = E. For a nonempty finite n-state carrier with m initial observation blocks, each strict refinement increases the block count, giving a paper-level bound n−m on distinguishing word length. The finite counting proof and executable discovery remain OPEN.
+
+Canonical source: `fm/lean/Aleph/FiniteControlDescent.lean` (EqUpTo, eqUpTo_succ_iff, eqUpTo_stable, liftKernel_equivalence, liftKernel_maximal, liftKernel_unchanged_iff). Lean 4.35 compilation and axiom audits UNEXECUTED for this revision. These are demand-relative mathematical statements, not a derivation of physical controls or TOE.
