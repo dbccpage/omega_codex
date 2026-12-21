@@ -1,4 +1,5 @@
 import Aleph.AxiomAudit
+import Aleph.FiniteControlDescent
 import Aleph.HamiltonJacobi
 import Aleph.HadamardGate
 import Aleph.UniqueMarkQuery
@@ -14,3 +15,11 @@ import Aleph.«1.1.0.0.206.BellPositiveExtension»
 #print axioms HadamardGate.K_gram_is_two_identity
 #print axioms UniqueMarkQuery.searchWins_matches_counting_criterion
 #print axioms UnorderedPairs.unordered_pairs_pos
+
+-- Finite-word demand preservation (new standalone Core Lean owner).
+#print axioms Aleph.FiniteControlDescent.canDecodeAll_iff_sound
+#print axioms Aleph.FiniteControlDescent.kernelStable_all_words
+#print axioms Aleph.FiniteControlDescent.kernelStable_and_readout_constant_sound
+#print axioms Aleph.FiniteControlDescent.q8_rotation_unsound
+#print axioms Aleph.FiniteControlDescent.gate_magnitude_unsound
+#print axioms Aleph.FiniteControlDescent.cycle_period_loss_unsound

@@ -47,3 +47,31 @@ PYTHONPATH="$dyn/code:$qc/code:$band/005_majorana/code/python" python -m pytest 
 > Continue One → Aleph → GR/SR/Bell/QM on Lean 4.35.0. Start with a local atlas packet for the report-fiber and continuation claims. Read the terms, warnings and counterexamples. Inventory tracked Lean files under the papers' lean4 directories, classify imports, declarations and audits, and map each implementation to its owner. Start with the dependency closure of One.PhysicsAscent and the two IR namespaces. Compare signatures and axiom dependencies before consolidating equivalent declarations in fm/lean/Aleph. Keep distinct hypotheses explicit, preserve public names in Aleph and leave migrated paper files as direct imports only. Reject reverse dependencies and cycles.
 >
 > For the first new result, state exactly when a report supports repeated updates by every finite word of permitted controls. Prove the factorization criterion on realized reports or exhibit the missing term. Test it on the two-gate sign collision and the Q8 restricted-partner control. Compare what survives for an SR bearing, a GR loop and a Bell positive-extension test. Keep the choice of dynamics, metric reconstruction, Born necessity and backreaction open unless independently established. Update both ledgers, rerun the scoped builds, axiom audits and Python controls, and report the remaining non-shim count and next smallest dependency closure. Treat a TOE as an open objective.
+
+
+## Finite-control descent: first follow-on slice after PR #1582
+
+**Canonical owner:** [`Aleph.FiniteControlDescent`](../../../../fm/lean/Aleph/FiniteControlDescent.lean) extends the existing [`Aleph.IR.Sound`](../../../../fm/lean/Aleph/SemanticQuotient.lean). For a supplied family of readouts (d_i), controls (α) and report (q), the exact adequacy criterion is
+
+```text
+forall x y, q x = q y ->
+  forall demanded readout i and finite control word w,
+    d_i (run w x) = d_i (run w y).
+```
+
+This is equivalent to the existence of a separate decoder for every `(i,w)` on the **realized** report image. An empty context is included; no output outside the realized image or physical action is inferred. One-step report-kernel congruence plus current readout constancy suffices, but is not necessary absent report-separating demands. The new Lean file supplies exact finite falsifiers for Q8 sign-erasure, H₂ energy-after-gate, and three-edge cycle-period erasure. Each fixture declares the readout and controls; none establishes dynamics or the existence of a privileged clock.
+
+**IR proof-ownership slice:** The 10 source blocks in [`IrLedgerCore`](../../../../fm/lean/Aleph/IrLedgerCore.lean) were compared with the corresponding [PortGluing](../../../../fm/lean/Aleph/PortGluing.lean), Contraction, Spectrum, ExtremalQuotient, WitnessRelation, Transport, [ContextualCongruence](../../../../fm/lean/Aleph/ContextualCongruence.lean), [SemanticQuotient](../../../../fm/lean/Aleph/SemanticQuotient.lean), NormalForm and [LiftReceipt](../../../../fm/lean/Aleph/LiftReceipt.lean) modules. The proof bodies match after translating the declared namespaces and removing comments; **this is a static comparison, not a Lean equivalence theorem**. The eight A08–A14/`pigeonhole` declarations in the last block now re-export the canonical LiftReceipt proofs. Nine source blocks and the 23-declaration counterexample mirror still require interface-by-interface migration and compilation; do not blanket-delete them.
+
+**Inventory:** A read-only script at [`fm/lean/paper_local_lean_inventory.py`](../../../../fm/lean/paper_local_lean_inventory.py) walks **every** `atlas/papers/**/*.lean` file in a local checkout, classifies strict import-only shims separately from re-export interfaces, audits and implementations, and emits a file-by-file ownership candidate ledger. Ambiguous owners remain OPEN; filename equality is not proof equivalence. The GitHub-only snapshot enumerated 41 numbered One modules, 62 GR paper-local Lean files, 1,805 TFQM files (1,803 under its top-level `lean4` and two dynamics files), and three QC shims; plus One's root and historical modules. These are **scope inventory counts, not a certified repository-wide non-shim count**. Run the script for the full, exact census.
+
+```sh
+python fm/lean/paper_local_lean_inventory.py --csv paper_local_lean_inventory.csv
+lake -d fm/lean build IndependentComparison
+lake -d atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4 build One
+lake -d atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/lean4 build TwoShips
+lake -d atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/dynamics/lean4 build OnePhysics
+lake -d fm/lean env lean Aleph/FiniteControlDescent.lean
+```
+
+**Verification status on this follow-on branch:** Static source check only; Lean and Lake commands **NOT EXECUTED here** (no Lean binary). The Lean 4.35.0 receipts in PR #1582 predate this new module and the proof-alias change. Positive Bell extension remains a separate global feasibility demand from report-kernel adequacy; SR bearings, GR metric holonomy, physical quantum gate selection, and **TOE unification remain OPEN** until separately supplied and checked.
