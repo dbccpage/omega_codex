@@ -344,4 +344,45 @@ theorem rayH_unsound :
 #print axioms rayZX_sound
 #print axioms rayH_unsound
 
+
+/-- Exact repair invariant: preserve the original adequate pairs, not all E pairs. -/
+theorem repair_exact {S : Type} (K E G : S → S → Prop)
+    (preserve : ∀ x y, K x y → E x y → G x y)
+    (adequate : ∀ x y, K x y → G x y → E x y)
+    (x y : S) : (K x y ∧ G x y) ↔ (K x y ∧ E x y) :=
+  ⟨fun h => ⟨h.1, adequate x y h.1 h.2⟩,
+   fun h => ⟨h.1, preserve x y h.1 h.2⟩⟩
+
+/-- Enumerate candidate words by length. No completeness assumption is hidden. -/
+def wordsExact {C : Type} (cs : List C) : Nat → List (List C)
+  | 0 => [[]]
+  | n+1 => cs.flatMap (fun c => (wordsExact cs n).map (fun w => c :: w))
+
+def wordsBounded {C : Type} (cs : List C) : Nat → List (List C)
+  | 0 => [[]]
+  | n+1 => wordsBounded cs n ++ wordsExact cs (n+1)
+
+/-- Bounded executable search, ordered by word length. Certification pending. -/
+def searchDistinction {S C : Type} (act : C → S → S) (D : Demand S)
+    [∀ i : D.idx, DecidableEq (D.out i)]
+    (cs : List C) (is : List D.idx) (n : Nat) (x y : S) :
+    Option (List C × D.idx) :=
+  ((wordsBounded cs n).flatMap (fun w => is.map (fun i => (w,i)))).find?
+    (fun p => decide (D.obs p.2 (evalWord act p.1 x) ≠
+      D.obs p.2 (evalWord act p.1 y)))
+
+/-- Sandwich fixture reuses the existing three-state transition. -/
+def sandwichDemand : Demand (Fin 3) where
+  idx := Unit
+  out := fun _ => Nat
+  obs := fun _ => smallReport
+
+theorem sandwich_obstruction : ¬ Sound smallStep sandwichDemand smallReport := by
+  intro h
+  exact (by decide : smallReport (smallStep () 0) ≠ smallReport (smallStep () 1))
+    (h 0 1 rfl () [()])
+
+#print axioms repair_exact
+#print axioms sandwich_obstruction
+
 end Aleph.FiniteControlDescent
