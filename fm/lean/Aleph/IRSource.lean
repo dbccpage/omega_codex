@@ -1,6 +1,6 @@
 /-
   Aleph.lean
-  Umbrella root for the hermetic core Lean 4.33.0 formalization of `review.md`.
+  Umbrella root for the hermetic core Lean 4.35.0 formalization of `review.md`.
   Zero Mathlib, zero `sorry`, zero `admit`, zero custom axioms.
 -/
 

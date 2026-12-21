@@ -9,7 +9,7 @@ This is a reading line over the folder as it stands. It does not edit the histor
 
 The U0 comparison in [virtual work from primitive difference](virtual_work_from_difference.md) is two maps, D: X → X → R and Z: R → Prop. They test whether a comparison registers as zero: N(x, y) := Z(D(x, y)), and A(x, y) := ¬N(x, y). The note's opening says that once one also specifies what varies, what is held fixed, and how a variation gives a signed scalar response, the same terms support two Hamilton–Jacobi forms. One composes attained finite costs. The other differentiates the action of a smooth family of trajectories.
 
-The source reading named in that note uses the two archives at checkout `390666474738618844c1e81340a08f6ebf44ee05`. Genesis §§1–2, as cited there, distinguish a missing input, an empty word, a mark, and a supplied carrier, and record the comparison, zero predicate, and equivalence terms used for a report quotient. See [Genesis §§1–2](../../atlas/papers/000_anomalon_cosmos/ANA-003-GEN/paper.md).
+The source reading named in that note uses the two archives at checkout `390666474738618844c1e81340a08f6ebf44ee05`. Genesis §§1–2, as cited there, distinguish a missing input, an empty word, a mark, and a supplied carrier, and record the comparison, zero predicate, and equivalence terms used for a report quotient. See Genesis §§1–2 (historical source).
 
 ## Steps
 
@@ -45,7 +45,7 @@ Parties to the continuous endpoint equation agree on the unforced smooth terms a
 
 The continuous endpoint equation is a paper derivation. The moving-endpoint calculation, the characteristic equations, and the one-step consistency calculation are on paper. The note says no physical trial of a force or virtual displacement was performed.
 
-The finite least-cost edge-append recurrence is the part the note says Lean checks. Lean proves `best_append` for integer costs and arbitrary indexed history types with attained witnesses. That check lower-bounds every eligible continuation and produces an attaining continuation. The file is [VirtualWork.lean](../../fm/lean/Math/MathematicalPhysics/VirtualWork.lean). The note's reproduce-the-finite-checks paragraph names the pinned Lean 4.33.0 toolchain and twelve public theorems in that file. This program does not rerun that check and does not call the continuous form Lean-proved.
+The finite least-cost edge-append recurrence is the part the note says Lean checks. Lean proves `best_append` for integer costs and arbitrary indexed history types with attained witnesses. That check lower-bounds every eligible continuation and produces an attaining continuation. The file is [VirtualWork.lean](../../../../../../fm/lean/Math/MathematicalPhysics/VirtualWork.lean). The note's reproduce-the-finite-checks paragraph names the pinned Lean 4.33.0 toolchain and twelve public theorems in that file. This program does not rerun that check and does not call the continuous form Lean-proved.
 
 ## Counterexamples
 
@@ -62,5 +62,5 @@ That sentence is the package bound: the v5 work sits outside the shared reposito
 ## Sources
 
 - [virtual_work_from_difference.md](virtual_work_from_difference.md), opening and §§1, 3, and 5
-- [VirtualWork.lean](../../fm/lean/Math/MathematicalPhysics/VirtualWork.lean), cited finite check
-- [Genesis paper §§1–2](../../atlas/papers/000_anomalon_cosmos/ANA-003-GEN/paper.md), as cited by the virtual-work note
+- [VirtualWork.lean](../../../../../../fm/lean/Math/MathematicalPhysics/VirtualWork.lean), cited finite check
+- Genesis paper §§1–2 (historical source), as cited by the virtual-work note

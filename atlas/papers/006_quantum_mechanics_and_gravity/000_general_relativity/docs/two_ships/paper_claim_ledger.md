@@ -2,9 +2,11 @@
 
 **AuthorityEffect:** None.
 **Primary source:** [paper.md](paper.md)
-**Rust verifier crate:** [code/src/lib.rs](code/src/lib.rs), [code/tests/paper_claims.rs](code/tests/paper_claims.rs) (`cargo test --offline`: `14` passed, `0` failed, `std` only)
-**Lean 4 module:** [lean/Paper012Claims.lean](lean/Paper012Claims.lean) (`lean` `4.33.0`, `import Init` only, `28` theorems, zero `sorry`/`admit`/custom axioms, exit `0`)
-**Integrated receipts:** [docs/nemotron_ultra_op35_op10_receipt.md](docs/nemotron_ultra_op35_op10_receipt.md) (`chatcmpl-dc6c9312-bd0c-4f1c-ba09-62044b574a87`), [docs/stage6_audit_20261218.md](docs/stage6_audit_20261218.md) (`gen-1797645086-PQKJB9EDCRyLuGLrghjn`)
+The following historical build counts are source receipts. The original Rust crate, Paper012Claims module and separate stage audits were absent at migration. See [current coverage](consolidation_crosswalk.md).
+
+**Rust verifier crate:** code/src/lib.rs (historical source), code/tests/paper_claims.rs (historical source) (`cargo test --offline`: `14` passed, `0` failed, `std` only)
+**Lean 4 module:** lean/Paper012Claims.lean (historical source) (`lean` `4.33.0`, `import Init` only, `28` theorems, zero `sorry`/`admit`/custom axioms, exit `0`)
+**Integrated receipts:** [docs/nemotron_ultra_op35_op10_receipt.md](nemotron_ultra_op35_op10_receipt.md) (`chatcmpl-dc6c9312-bd0c-4f1c-ba09-62044b574a87`), docs/stage6_audit_20261218.md (historical source) (`gen-1797645086-PQKJB9EDCRyLuGLrghjn`)
 
 Status labels follow `paper.md` §0: `PROVED`, `CHECKED`, `CONDITIONAL`, `ASSUMED`, `CONJECTURE`, `REFUTED`, `NOT DERIVED`. The `Rust / Lean` column lists only executed checks in this directory; `—` means prose-only in `paper.md`.
 
@@ -45,7 +47,7 @@ Status labels follow `paper.md` §0: `PROVED`, `CHECKED`, `CONDITIONAL`, `ASSUME
 
 ## 2. Integrated Open-Problem Claims (`OP-3.5`, `OP-06`–`OP-10`, `paper.md` §4)
 
-Source: [docs/nemotron_ultra_op35_op10_receipt.md](docs/nemotron_ultra_op35_op10_receipt.md) and [paper.md](paper.md) §4 (audited; LLM prose alone is not treated as proof).
+Source: [docs/nemotron_ultra_op35_op10_receipt.md](nemotron_ultra_op35_op10_receipt.md) and [paper.md](paper.md) §4 (audited; LLM prose alone is not treated as proof).
 
 | ID | Claim | Status after Audit | Evidence / Rust & Lean Checks |
 |---|---|---|---|
@@ -58,7 +60,7 @@ Source: [docs/nemotron_ultra_op35_op10_receipt.md](docs/nemotron_ultra_op35_op10
 
 ## 3. Stage 6 Audit & Reconciliation Claims (`S6-01`–`S6-05`, `paper.md` §5)
 
-Source: [docs/stage6_audit_20261218.md](docs/stage6_audit_20261218.md) and [paper.md](paper.md) §5.
+Source: docs/stage6_audit_20261218.md (historical source) and [paper.md](paper.md) §5.
 
 | ID | Disposition | Summary | Rust / Lean Check |
 |---|---|---|---|

@@ -11,6 +11,8 @@ from omega_engine_majorana.engines.finite_readout import (
     sixteenth,
 )
 from qc_computation import (
+    _HADAMARD_K,
+    _born,
     H2Account,
     NotDerived,
     barrier_status,
@@ -246,3 +248,15 @@ def test_refusals_are_reached():
         regime_row((None, None, "supplied"))
     assert supplied_regime.value.reason == "str"
     assert regime_row((None, None, None)) == ("OPEN", "OPEN", "OPEN")
+
+
+def test_equal_basis_reports_can_diverge_after_the_same_gate():
+    """The TFQM continuation test needs the relative sign discarded at readout."""
+    plus, minus = (1, 1), (1, -1)
+    assert _born(plus) == _born(minus) == (Fraction(1, 2), Fraction(1, 2))
+
+    def after_gate(vector):
+        return _born(tuple(a * vector[0] + b * vector[1] for a, b in _HADAMARD_K))
+
+    assert after_gate(plus) == (1, 0)
+    assert after_gate(minus) == (0, 1)

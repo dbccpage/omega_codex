@@ -995,7 +995,6 @@ roots = ["Research.UnnamedStructure.C1.Mutants", "Research.UnnamedStructure.C2.M
 
 [[lean_lib]]
 name = "TwoShipMemorySource"
-srcDir = "../../experiments/ir_and_grsrqmbell/lean"
 roots = ["Aleph.TwoShipMemory"]
 
 [[lean_lib]]

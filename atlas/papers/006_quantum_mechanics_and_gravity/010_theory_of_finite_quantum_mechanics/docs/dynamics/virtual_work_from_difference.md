@@ -6,9 +6,9 @@ The source reading uses only the two requested archives, at checkout revision `3
 
 | Source | What enters the reconstruction |
 | --- | --- |
-| U0 and early Genesis | The U0 Eschaton directory is a reserved slot in this edition. Genesis §1 distinguishes a missing input, an empty word, a mark and a supplied carrier. I use that boundary as the U0 reading here. Genesis §2 records the comparison, zero predicate and equivalence terms used for a report quotient. [Archive inventory](https://github.com/dbccpage/omega_codex/blob/390666474738618844c1e81340a08f6ebf44ee05/atlas/archive/000_genesis/README.md#L7-L20) · [Genesis §§1–2](../../atlas/papers/000_genesis/paper.md) |
-| U1 Genesis | An irreflexive asserted relation and one exhibited edge yield distinct endpoints. The oriented two-point fixture tests reversal separately. The later regime supplies forms, instances and contexts to make a distinction operationally available. [Irreflexivity and soundness](../../atlas/papers/000_genesis/lean4/GenesisAtlas/Ch02_FibersAndU1.lean) · [Oriented edge](../../atlas/papers/000_genesis/lean4/GenesisAtlas/Ch02_FibersAndU1.lean) · [Finite Genesis](../../atlas/papers/000_genesis/paper.md) |
-| Witnessed Difference Programme | Primitive difference and the carrier's comparison structure enter together. An oriented carrier and algebraic subtraction are separately supplied. The source's integer coboundaries telescope on paths, an algebraic precedent for additive comparison. [Programme §§1.1–1.4](../../atlas/archive/001_witnessed_difference_programme/witnessed_difference_programme.md#L369-L452) · [Integer coboundaries](../../atlas/archive/001_witnessed_difference_programme/lean4/WitnessedDifference/SemiringTransport.lean#L45-L76) |
+| U0 and early Genesis | The U0 Eschaton directory is a reserved slot in this edition. Genesis §1 distinguishes a missing input, an empty word, a mark and a supplied carrier. I use that boundary as the U0 reading here. Genesis §2 records the comparison, zero predicate and equivalence terms used for a report quotient. Archive inventory (historical source) · Genesis §§1–2 (historical source) |
+| U1 Genesis | An irreflexive asserted relation and one exhibited edge yield distinct endpoints. The oriented two-point fixture tests reversal separately. The later regime supplies forms, instances and contexts to make a distinction operationally available. Irreflexivity and soundness (historical source) · Oriented edge (historical source) · Finite Genesis (historical source) |
+| Witnessed Difference Programme | Primitive difference and the carrier's comparison structure enter together. An oriented carrier and algebraic subtraction are separately supplied. The source's integer coboundaries telescope on paths, an algebraic precedent for additive comparison. [Programme §§1.1–1.4](../../../../../../atlas/papers/000_anomalon_cosmos/ANA-004-WDP/witnessed_difference_programme.md#L369-L452) · [Integer coboundaries](../../../../../../atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/SemiringTransport.lean#L45-L76) |
 
 The atlas packets for `DER-01` and `DER-103` served as claim-routing checks. They distinguish formal endpoint inequality from reporting or performing a witness. Their warnings flag missing current Rust receipts for `DER-01` and the related `DER-705`. The archive passages in the table supply the source evidence for this reconstruction.
 
@@ -26,7 +26,7 @@ $$
 
 - The parties agree which records constitute $X$, which residuals constitute $R$, and which residuals pass $Z$. A rest comparison passes $Z$ if the diagonal law is supplied.
 - The alternatives are paired with the same base and agree on the observations held fixed. For a path this normally includes the fixed endpoints. For an instantaneous configuration variation it includes the time. An experiment would require a way to supply or recognize those alternatives.
-- If a quotient is needed, supply reflexivity, symmetry and transitivity for its sameness relation. A response can be read from the quotient precisely when it is constant on the realized report fibers. [Genesis §2](../../atlas/papers/000_genesis/paper.md)
+- If a quotient is needed, supply reflexivity, symmetry and transitivity for its sameness relation. A response can be read from the quotient precisely when it is constant on the realized report fibers. Genesis §2 (historical source)
 
 **Discharges / Extends**
 
@@ -50,7 +50,7 @@ With $D(x,y)=y-x$ and $Z(r)\iff r=0$, changes from $0$ to $1$ and from $0$ to $-
 
 **Lean / Rust / Receipt Pointers**
 
-Lean checks the diagonal argument, the report-fiber obstruction, the two signed alternatives and the anchored-coordinate identity. [VirtualWork.lean](../../fm/lean/Math/MathematicalPhysics/VirtualWork.lean)
+Lean checks the diagonal argument, the report-fiber obstruction, the two signed alternatives and the anchored-coordinate identity. [VirtualWork.lean](../../../../../../fm/lean/Math/MathematicalPhysics/VirtualWork.lean)
 
 ## 2. First variation and discrete Lagrangian mechanics
 
@@ -87,7 +87,7 @@ At $a=q=b=0$, the first-order work vanishes in every direction but the shift $s=
 
 **Lean / Rust / Receipt Pointers**
 
-Lean proves that `AllNull` for the integer work comparison is equivalent to vanishing of every coordinate residual. It also checks the restricted-direction counterexample, the two-edge momentum test and the quadratic increment identity. The real derivative and symplectic statements have the derivations above. [VirtualWork.lean](../../fm/lean/Math/MathematicalPhysics/VirtualWork.lean)
+Lean proves that `AllNull` for the integer work comparison is equivalent to vanishing of every coordinate residual. It also checks the restricted-direction counterexample, the two-edge momentum test and the quadratic increment identity. The real derivative and symplectic statements have the derivations above. [VirtualWork.lean](../../../../../../fm/lean/Math/MathematicalPhysics/VirtualWork.lean)
 
 ## 3. Finite Hamilton–Jacobi by appending an edge
 
@@ -113,7 +113,7 @@ Suppose two prefixes give the same report $x$ with costs $0$ and $1$, but only t
 
 **Lean / Rust / Receipt Pointers**
 
-Lean proves `best_append` for integer costs and arbitrary indexed history types with attained witnesses. This formalizes lower-bounding every eligible continuation and producing an attaining continuation. [VirtualWork.lean](../../fm/lean/Math/MathematicalPhysics/VirtualWork.lean)
+Lean proves `best_append` for integer costs and arbitrary indexed history types with attained witnesses. This formalizes lower-bounding every eligible continuation and producing an attaining continuation. [VirtualWork.lean](../../../../../../fm/lean/Math/MathematicalPhysics/VirtualWork.lean)
 
 ## 4. Continuous Lagrange and Hamilton on smooth terms
 
@@ -146,7 +146,7 @@ The same ordered comparison of positions and the same null predicate work with $
 
 **Lean / Rust / Receipt Pointers**
 
-The derivation here is on paper. The integer coordinate tests in §2 check the finite analogue of isolating a residual. [VirtualWork.lean](../../fm/lean/Math/MathematicalPhysics/VirtualWork.lean)
+The derivation here is on paper. The integer coordinate tests in §2 check the finite analogue of isolating a residual. [VirtualWork.lean](../../../../../../fm/lean/Math/MathematicalPhysics/VirtualWork.lean)
 
 ## 5. Continuous Hamilton–Jacobi from endpoint comparison
 
@@ -184,7 +184,7 @@ Distinct stationary paths can reach the same endpoint with different momenta and
 
 **Lean / Rust / Receipt Pointers**
 
-The moving-endpoint calculation, the characteristic equations and the consistency calculation are on paper. The checked finite part is §3. No physical trial of a force or virtual displacement was performed. [VirtualWork.lean](../../fm/lean/Math/MathematicalPhysics/VirtualWork.lean)
+The moving-endpoint calculation, the characteristic equations and the consistency calculation are on paper. The checked finite part is §3. No physical trial of a force or virtual displacement was performed. [VirtualWork.lean](../../../../../../fm/lean/Math/MathematicalPhysics/VirtualWork.lean)
 
 ## Reproduce the finite checks
 

@@ -9,6 +9,7 @@ defaultTargets = [
   "ReggeDeficit",
   "TopDimensionVanishing",
   "GR090",
+  "TwoShips",
 ]
 
 [[lean_lib]]
@@ -79,3 +80,10 @@ roots = [
   "GR090",
   "GR090.AxiomAudit",
 ]
+
+[[require]]
+name = "Eschaton"
+path = "../../../../../fm/lean"
+
+[[lean_lib]]
+name = "TwoShips"

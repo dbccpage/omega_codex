@@ -2751,9 +2751,9 @@ def test_t4_03_discrete_kasner_pinch_continuation_and_minimal_scale_terms(e2e: A
 def test_t4_04_core_lean4_gr002_m1_m3_compilation_and_axiom_hygiene(
     e2e: Any, gr_lean4_dir: Path, tmp_path: Path
 ) -> None:
-    """T4-04 (Core Lean 4 E2E): Toolchain v4.33.0 & 5 M1-M3 GR002 modules pass axiom audit."""
+    """T4-04 (Core Lean 4 E2E): Toolchain v4.35.0 & 5 M1-M3 GR002 modules pass axiom audit."""
     tc = (gr_lean4_dir / "lean-toolchain").read_text(encoding="utf-8").strip()
-    assert "4.33.0" in tc, f"Unexpected lean-toolchain: {tc!r}"
+    assert "4.35.0" in tc, f"Unexpected lean-toolchain: {tc!r}"
     targets = (
         (
             "StrongLPDuality",

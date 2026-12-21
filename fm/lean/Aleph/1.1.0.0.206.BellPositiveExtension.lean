@@ -5,7 +5,7 @@ import Aleph.«1.1.0.0.114.LocalGlobalObstructionSchema»
 /-!
 # BellPositiveExtension: the Bell positive-extension obstruction as a LocalGlobalSystem instance
 
-Consolidation pass for `experiments/012_gr_sr_gm_bell_aleph_one` (Two Ships), paper
+Consolidation pass for `atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/docs/two_ships` (Two Ships), paper
 Part IV.2 (T-Q-01), Part V.1-V.4 (shared extension schema, local-green/global-red,
 non-equivalence #2 "General CHSH is not support holonomy"), and `OP-3.5` / `A-20` /
 `A-21`. Survey classification of the missing piece: **NEW** — the umbrella schema

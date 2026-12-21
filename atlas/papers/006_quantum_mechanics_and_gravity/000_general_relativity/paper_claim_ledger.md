@@ -835,3 +835,15 @@ files not named above. Duplicate-owner questions flagged in the
 crosswalk (root vs domain `quantum_presheaf.py`, three LP/dual owners,
 two rational-field Lean owners) are separate censuses, not settled
 here.
+
+
+## Cross-paper evidence on the original terms
+
+Read the [integrated section](paper.md#two-ships-and-the-limits-of-reconstruction), the [Two Ships crosswalk](docs/two_ships/consolidation_crosswalk.md) and the [finite QM and computing replay](../010_theory_of_finite_quantum_mechanics/ONE_PHYSICS.md). This supplement keeps the numbered edition unchanged.
+
+| Source IDs | Terms and result | Evidence and limit |
+|---|---|---|
+| [A-01–30 and OP series](docs/two_ships/paper_claim_ledger.md) | Closed additive walks cancel origin shifts. A full-support Bell table can lack a positive global extension. | Finite Lean instances and paper countermodels. Metric reconstruction and backreaction remain open. |
+| [TS and IR](../010_theory_of_finite_quantum_mechanics/docs/ir/review.md) | Exact independent Q8 comparison with all partners and identity control requires at least eight messages per side. | Lean lower bound and finite Python replay. Restricted partners change the bound. |
+| [DYN and HJ](../010_theory_of_finite_quantum_mechanics/docs/dynamics/paper_claim_ledger.md) | Equal endpoints can lose quadratic cost. The recurrence uses supplied costs and attained optima. | Finite identities and executable controls. No derivation of the action or smooth limit. |
+| [QC families](../007_quantum_computing/paper_claim_ledger.md) | Gate, terminal pairs and miss-only recursion have separate resource terms. | Three Lean modules and finite replay. Missing witnesses retain the original refusals. |

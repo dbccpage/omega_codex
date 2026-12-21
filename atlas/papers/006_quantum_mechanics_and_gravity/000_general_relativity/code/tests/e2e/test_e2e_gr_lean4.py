@@ -1,4 +1,4 @@
-"""Opaque-box E2E tests for Feature Area F3: GR ``lean4/`` Core Lean 4.33.0 formalizations.
+"""Opaque-box E2E tests for Feature Area F3: GR ``lean4/`` Core Lean 4.35.0 formalizations.
 
 Derived from ``GR_REVIEW_2026-11-26.md`` §§3.3–3.4, §§5.1–5.5 and ``PROJECT.md`` Feature 10.
 AuthorityEffect: None.
@@ -93,12 +93,12 @@ def _compile_all_lean(e2e: Any, gr_lean4_dir: Path) -> list[tuple[Path, str, str
 
 @pytest.mark.tier1
 @pytest.mark.f3
-def test_f3_t1_lean_toolchain_4_33_0_and_all_modules_compile(
+def test_f3_t1_lean_toolchain_4_35_0_and_all_modules_compile(
     e2e: Any, gr_lean4_dir: Path, repo_root: Path
 ) -> None:
-    """Root ``lean-toolchain`` is v4.33.0 and all ``lean4/`` modules compile cleanly."""
+    """Root ``lean-toolchain`` is v4.35.0 and all ``lean4/`` modules compile cleanly."""
     toolchain = (repo_root / "lean-toolchain").read_text(encoding="utf-8").strip()
-    assert "4.33.0" in toolchain, f"Expected Lean 4.33.0 toolchain, got {toolchain!r}"
+    assert "4.35.0" in toolchain, f"Expected Lean 4.35.0 toolchain, got {toolchain!r}"
     lean_files = _all_lean_files(gr_lean4_dir)
     assert len(lean_files) >= 7, f"Expected at least 7 Lean modules, found {len(lean_files)}"
     _compile_all_lean(e2e, gr_lean4_dir)

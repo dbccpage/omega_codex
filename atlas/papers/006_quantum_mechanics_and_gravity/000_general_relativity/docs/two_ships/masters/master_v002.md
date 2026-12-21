@@ -1042,7 +1042,7 @@ Full matrix algebra M_d(Q(i)): every Q(i)-linear derivation is inner; adjoint co
 
 Evidence: HJ-05/DYN-06 source logs report VirtualWork 12 public theorems (4 axiom-free), HamiltonJacobi 26 (6 axiom-free; earlier 12). Not independently replayed. Continuous calculus is PAPER. No physical laws, Born probabilities, Bell correlations or Everett interpretation follow from marks alone.
 
-Canonical source package: [010_what_is_dynamics](../010_what_is_dynamics/paper.md), [claim ledger](../010_what_is_dynamics/paper_claim_ledger.md), [relational clock](../010_what_is_dynamics/relational_clock_action.md). Retain the three separate demands: least-cost recurrence, stationary action, actual-history action recovery.
+Canonical source package: [010_what_is_dynamics](../../../../010_theory_of_finite_quantum_mechanics/docs/dynamics/paper.md), [claim ledger](../../../../010_theory_of_finite_quantum_mechanics/docs/dynamics/paper_claim_ledger.md), [relational clock](../../../../010_theory_of_finite_quantum_mechanics/docs/dynamics/relational_clock_action.md). Retain the three separate demands: least-cost recurrence, stationary action, actual-history action recovery.
 
 
 ## 10. RGB receipt corrections (December 20)
