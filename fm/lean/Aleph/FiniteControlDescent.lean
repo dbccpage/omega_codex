@@ -385,4 +385,83 @@ theorem sandwich_obstruction : ¬ Sound smallStep sandwichDemand smallReport := 
 #print axioms repair_exact
 #print axioms sandwich_obstruction
 
+
+/-- Membership in an exact-length enumeration certifies length and alphabet. -/
+theorem wordsExact_valid {C : Type} (cs : List C) (k : Nat)
+    (w : List C) (h : w ∈ wordsExact cs k) :
+    w.length = k ∧ ∀ c ∈ w, c ∈ cs := by
+  induction k generalizing w with
+  | zero =>
+    simp [wordsExact] at h
+    subst w
+    simp
+  | succ k ih =>
+    simp only [wordsExact, List.mem_flatMap, List.mem_map] at h
+    obtain ⟨c, hc, v, hv, rfl⟩ := h
+    obtain ⟨hl, ha⟩ := ih v hv
+    refine ⟨congrArg Nat.succ hl, ?_⟩
+    intro a hmem
+    rcases List.mem_cons.mp hmem with rfl | ht
+    · exact hc
+    · exact ha a ht
+
+theorem wordsBounded_valid {C : Type} (cs : List C) (n : Nat)
+    (w : List C) (h : w ∈ wordsBounded cs n) :
+    w.length ≤ n ∧ ∀ c ∈ w, c ∈ cs := by
+  induction n with
+  | zero =>
+    obtain ⟨hl, ha⟩ := wordsExact_valid cs 0 w h
+    exact ⟨Nat.le_of_eq hl, ha⟩
+  | succ n ih =>
+    simp only [wordsBounded, List.mem_append] at h
+    rcases h with h | h
+    · exact ⟨Nat.le_trans (ih h).1 (Nat.le_succ n), (ih h).2⟩
+    · obtain ⟨hl, ha⟩ := wordsExact_valid cs (n+1) w h
+      exact ⟨Nat.le_of_eq hl, ha⟩
+
+private theorem search_find_valid {A : Type} (p : A → Bool)
+    (xs : List A) (a : A) (h : xs.find? p = some a) :
+    a ∈ xs ∧ p a = true := by
+  induction xs with
+  | nil => simp at h
+  | cons b bs ih =>
+    cases hb : p b with
+    | false =>
+      have ht : bs.find? p = some a := by simpa [List.find?, hb] using h
+      exact ⟨List.mem_cons.mpr (Or.inr (ih ht).1), (ih ht).2⟩
+    | true =>
+      have he : b = a := by simpa [List.find?, hb] using h
+      subst a
+      exact ⟨List.mem_cons.mpr (Or.inl rfl), hb⟩
+
+theorem searchDistinction_sound {S C : Type}
+    (act : C → S → S) (D : Demand S)
+    [∀ i : D.idx, DecidableEq (D.out i)]
+    (cs : List C) (is : List D.idx)
+    (n : Nat) (x y : S) (w : List C) (i : D.idx)
+    (h : searchDistinction act D cs is n x y = some (w,i)) :
+    w.length ≤ n ∧ (∀ c ∈ w, c ∈ cs) ∧ i ∈ is ∧
+      D.obs i (evalWord act w x) ≠ D.obs i (evalWord act w y) := by
+  unfold searchDistinction at h
+  obtain ⟨hm, hp⟩ := search_find_valid _ _ _ h
+  simp only [List.mem_flatMap, List.mem_map, Prod.mk.injEq] at hm
+  obtain ⟨v, hv, j, hj, he, hi⟩ := hm
+  subst v
+  subst j
+  obtain ⟨hl, ha⟩ := wordsBounded_valid cs n w hv
+  exact ⟨hl, ha, hj, of_decide_eq_true hp⟩
+
+theorem sandwich_bound_zero :
+    searchDistinction smallStep sandwichDemand [()] [()] 0 0 1 = none := by decide
+
+theorem sandwich_bound_one :
+    searchDistinction smallStep sandwichDemand [()] [()] 1 0 1 =
+      some ([()], ()) := by decide
+
+#print axioms wordsExact_valid
+#print axioms wordsBounded_valid
+#print axioms searchDistinction_sound
+#print axioms sandwich_bound_zero
+#print axioms sandwich_bound_one
+
 end Aleph.FiniteControlDescent
