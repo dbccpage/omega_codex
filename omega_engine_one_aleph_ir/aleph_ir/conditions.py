@@ -2,7 +2,6 @@
 
 import json
 import subprocess
-from collections import defaultdict
 from itertools import permutations
 
 from .corpus_pipeline import _canonical_json as encode
@@ -139,7 +138,6 @@ def certify(left, right, compiler, path):
 
 def normalize(db, fp, receipt, work):
     db.executescript(SCHEMA)
-    groups = defaultdict(list)
     skeletons = {}
     pairs = []
     with db:
@@ -164,11 +162,18 @@ def normalize(db, fp, receipt, work):
                 key, mapping = canonical(tree, u)
                 bucket = _digest(key)
                 error = None
-                if groups[bucket]:
-                    j, other, actual = groups[bucket][0]
-                    if key == actual:
-                        pairs.append((j, i, other, tree))
-                groups[bucket].append((i, tree, key))
+                # Use one representative, including earlier completed shards.
+                # A bucket hit alone can never qualify a pair.
+                match = db.execute(
+                    """SELECT d.id,d.record_json FROM worker_normal n
+                     JOIN current_declaration d ON d.id=n.decl_id
+                     WHERE n.bucket=? AND n.normal=? AND d.id!=?
+                     AND (d.fingerprint!=? OR d.id<?)
+                     ORDER BY d.id LIMIT 1""",
+                    (bucket, key, i, fp, i),
+                ).fetchone()
+                if match:
+                    pairs.append((match[0], i, json.loads(match[1])["type_tree"], tree))
             except ValueError as exc:
                 key = mapping = bucket = None
                 error = str(exc)

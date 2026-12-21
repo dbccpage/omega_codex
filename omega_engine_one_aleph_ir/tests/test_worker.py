@@ -206,7 +206,10 @@ class ContinuousTest(unittest.TestCase):
                     w.save(conn, "stop", True)
                 self.assertEqual(proc.wait(timeout=15), 0)
                 checkpoint = w.status(conn)["checkpoint"]
-                subprocess.run([*cmd, "--once"], env=env, stdout=log, stderr=log, check=True, timeout=30)
+                restart = subprocess.run(
+                    [*cmd, "--once"], env=env, stdout=log, stderr=log, check=False, timeout=30
+                )
+                self.assertEqual(restart.returncode, 1)  # Broken remains quarantined.
                 self.assertEqual(w.status(conn)["checkpoint"], checkpoint)
                 print("recovery", json.dumps(w.status(conn)))
             finally:
