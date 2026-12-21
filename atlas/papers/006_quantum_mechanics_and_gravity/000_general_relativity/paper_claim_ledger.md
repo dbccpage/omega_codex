@@ -847,3 +847,18 @@ Read the [integrated section](paper.md#two-ships-and-the-limits-of-reconstructio
 | [TS and IR](../010_theory_of_finite_quantum_mechanics/docs/ir/review.md) | Exact independent Q8 comparison with all partners and identity control requires at least eight messages per side. | Lean lower bound and finite Python replay. Restricted partners change the bound. |
 | [DYN and HJ](../010_theory_of_finite_quantum_mechanics/docs/dynamics/paper_claim_ledger.md) | Equal endpoints can lose quadratic cost. The recurrence uses supplied costs and attained optima. | Finite identities and executable controls. No derivation of the action or smooth limit. |
 | [QC families](../007_quantum_computing/paper_claim_ledger.md) | Gate, terminal pairs and miss-only recursion have separate resource terms. | Three Lean modules and finite replay. Missing witnesses retain the original refusals. |
+
+
+## ONE–ALEPH finite-control bridge — claim receipt (new slice)
+
+**Source:** [Aleph.FiniteControlDescent](../../../../fm/lean/Aleph/FiniteControlDescent.lean), [Aleph.IR.SemanticQuotient](../../../../fm/lean/Aleph/SemanticQuotient.lean), [cycle period](../../../../fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean), [relay gauge](../../../../fm/lean/Aleph/0.4.1.12.6.RelayGauge.lean).
+
+**Terms:** Total deterministic control actions; all finite words in the supplied alphabet; declared indexed readouts; decoders defined on realized report values only. No privileged global clock, metric or coordinate index.
+
+**Claim:** Report fibers preserve all future demanded readouts iff they refine contextual equivalence. One-step report congruence plus readout descent is sufficient but not generally necessary. Additive closed-walk gauge cancellation and nonzero-cycle obstruction are separate finite physical examples, not proofs of Einstein's equations.
+
+**Checks:** The finite-word criterion and Q8/H₂ falsifiers were added in Lean 4.35 Core source; **UNEXECUTED in this integration session**. PR #1582's earlier passing checks refer to different source revisions and do not certify these edits. The existing SR and GR sources were inspected, not rebuilt.
+
+**Open:** SR bearing propagation with explicit admissible transport; full GR holonomy readout, metric reconstruction, curvature coupling and backreaction; exact preservation of paper-to-Aleph public interfaces after further alias migration. **TOE OPEN.**
+
+**Countermodel:** A forgotten report distinction may reappear after a permitted control: the Q8 rotation report merges opposite signs, and the H₂ magnitude report merges inputs with different post-gate intensity. No universal descent without the named demands.
