@@ -158,4 +158,72 @@ theorem cycle_period_loss_unsound :
 #print axioms gate_magnitude_unsound
 #print axioms cycle_period_loss_unsound
 
+
+/-- Bounded contextual equivalence, using the canonical word evaluator. -/
+def EqUpTo {S Op : Type} (act : Op → S → S) (D : Demand S)
+    (n : Nat) (x y : S) : Prop :=
+  ∀ i w, w.length ≤ n → D.obs i (evalWord act w x) = D.obs i (evalWord act w y)
+
+theorem eqUpTo_succ_iff {S Op : Type} (act : Op → S → S) (D : Demand S)
+    (n : Nat) (x y : S) :
+    EqUpTo act D (n+1) x y ↔
+      EqUpTo act D n x y ∧ ∀ c, EqUpTo act D n (act c x) (act c y) := by
+  constructor
+  · intro h
+    refine ⟨fun i w hw => h i w (Nat.le_trans hw (Nat.le_succ n)), ?_⟩
+    intro c i w hw
+    exact h i (c :: w) (Nat.succ_le_succ hw)
+  · intro ⟨h, hs⟩ i w hw
+    cases w with
+    | nil => exact h i [] (Nat.zero_le n)
+    | cons c ws => exact hs c i ws (Nat.le_of_succ_le_succ hw)
+
+theorem eqUpTo_stable {S Op : Type} (act : Op → S → S) (D : Demand S)
+    (n : Nat)
+    (stable : ∀ x y, EqUpTo act D n x y → EqUpTo act D (n+1) x y)
+    (x y : S) : EqUpTo act D n x y ↔ equivD act D x y := by
+  constructor
+  · intro h
+    apply equivD_maximal act D (EqUpTo act D n) _ _ h
+    · intro c a b hab
+      exact ((eqUpTo_succ_iff act D n a b).mp (stable a b hab)).2 c
+    · intro i a b hab
+      exact hab i [] (Nat.zero_le n)
+  · intro h i w _
+    exact h i w
+
+/-- Least adequate refinement retaining the original report distinctions.
+This is a relation-level construction, not a finite search algorithm. -/
+def liftKernel {S Op R : Type} (act : Op → S → S) (D : Demand S)
+    (q : S → R) (x y : S) : Prop :=
+  q x = q y ∧ equivD act D x y
+
+theorem liftKernel_equivalence {S Op R : Type} (act : Op → S → S)
+    (D : Demand S) (q : S → R) : Equivalence (liftKernel act D q) where
+  refl x := ⟨rfl, equivD_refl act D x⟩
+  symm h := ⟨h.1.symm, equivD_symm act D h.2⟩
+  trans h k := ⟨h.1.trans k.1, equivD_trans act D h.2 k.2⟩
+
+theorem liftKernel_maximal {S Op R : Type} (act : Op → S → S)
+    (D : Demand S) (q : S → R) (K : S → S → Prop)
+    (preserve : ∀ x y, K x y → q x = q y)
+    (adequate : ∀ x y, K x y → equivD act D x y)
+    (x y : S) (h : K x y) : liftKernel act D q x y :=
+  ⟨preserve x y h, adequate x y h⟩
+
+theorem liftKernel_unchanged_iff {S Op R : Type} (act : Op → S → S)
+    (D : Demand S) (q : S → R) :
+    (∀ x y, q x = q y ↔ liftKernel act D q x y) ↔ Sound act D q := by
+  constructor
+  · intro h x y hq
+    exact ((h x y).mp hq).2
+  · intro h x y
+    exact ⟨fun hq => ⟨hq, h x y hq⟩, fun hk => hk.1⟩
+
+#print axioms eqUpTo_succ_iff
+#print axioms eqUpTo_stable
+#print axioms liftKernel_equivalence
+#print axioms liftKernel_maximal
+#print axioms liftKernel_unchanged_iff
+
 end Aleph.FiniteControlDescent
