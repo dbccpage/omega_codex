@@ -10,10 +10,12 @@ import os
 from pathlib import Path
 import re
 import shutil
+import sqlite3
 import subprocess
 import sys
 import tempfile
 
+from .corpus_pipeline import _artifact_hash, _sha256_file
 from .inventory import canon_module, components_from_relpath, display_module, parse_imports
 
 PACKAGE = Path(__file__).resolve().parents[1]
@@ -112,11 +114,14 @@ def _build_sources(sources: list[Source], root: Path, lean: str, scratch: Path,
             output.parent.mkdir(parents=True, exist_ok=True)
             result = _attempt([lean, "--root", str(root), "-o", str(output), str(root / source.path)],
                           cwd=scratch, env=env, timeout=timeout)
-            digest = hashlib.sha256((root / source.path).read_bytes()).hexdigest()
+            try:
+                digest = _sha256_file(root / source.path)
+            except OSError:
+                digest = None
             if digest != source.sha256:
                 results[source.module] = {"status": "source_changed"}
-            elif not result.returncode:
-                results[source.module] = {"status": "built", "artifact_sha256": hashlib.sha256(output.read_bytes()).hexdigest()}
+            elif not result.returncode and output.is_file():
+                results[source.module] = {"status": "built", "artifact_sha256": _artifact_hash(output)}
             else:
                 results[source.module] = {
                     "status": "build_failed",
@@ -232,6 +237,7 @@ def audit(root: Path, out: Path, *, lean: str, lake: str, dependency_path: str |
 
         report = {
             "schema": SCHEMA,
+            "source_root": str(root.resolve()),
             "status": "complete" if all(r["status"] == "built" for r in builds.values())
                       and all(g[k]["status"] == "complete" for g in groups for k in PROBES) else "partial",
             "coverage": {
@@ -272,9 +278,68 @@ def audit(root: Path, out: Path, *, lean: str, lake: str, dependency_path: str |
     return not incomplete
 
 
+def persist_audit(db_path: Path, report: dict) -> int:
+    """Keep scoped probe history. Only link an exact live source, compiler and artifact."""
+    payload = json.dumps(report, sort_keys=True, ensure_ascii=False)
+    key = hashlib.sha256(payload.encode()).hexdigest()
+    with sqlite3.connect(db_path, timeout=30) as db:
+        db.executescript("""
+            CREATE TABLE IF NOT EXISTS declaration_audit_run(
+              digest TEXT PRIMARY KEY, report_json TEXT NOT NULL);
+            CREATE TABLE IF NOT EXISTS declaration_audit_member(
+              digest TEXT REFERENCES declaration_audit_run(digest),
+              decl_id INTEGER REFERENCES declaration(id),
+              group_name TEXT, PRIMARY KEY(digest,decl_id,group_name));
+        """)
+        db.execute("INSERT OR IGNORE INTO declaration_audit_run VALUES (?,?)", (key, payload))
+        if not db.execute("SELECT 1 FROM sqlite_master WHERE name='current_declaration'").fetchone():
+            return 0
+        sources = {
+            s["module"]: s
+            for s in report["sources"]
+            if s["category"] == "live" and s["status"] == "built"
+        }
+        for group in report["groups"]:
+            if not group["name"].startswith("live") or group["graph"]["status"] != "complete":
+                continue
+            for module in group["graph"]["result"]:
+                source = sources.get(module["module"])
+                if source is None:
+                    continue
+                row = db.execute(
+                    """SELECT result FROM current_job WHERE module=? AND source=?
+                               AND stage='INDEX' AND status='done'""",
+                    (module["module"], source["sha256"]),
+                ).fetchone()
+                if not row:
+                    continue
+                receipt = json.loads(row[0])
+                if (
+                    receipt["spec"]["version"] != report["lean_version"]
+                    or receipt["spec"]["source_root"] != report["source_root"]
+                ):
+                    continue
+                artifact = Path(receipt["artifact"])
+                if (
+                    not artifact.exists()
+                    or _artifact_hash(artifact) != source["artifact_sha256"]
+                    or _artifact_hash(artifact) != receipt["artifacts"][str(artifact)]
+                ):
+                    continue
+                db.executemany(
+                    """INSERT OR IGNORE INTO declaration_audit_member
+                    SELECT ?,id,? FROM current_declaration WHERE module=? AND name=?""",
+                    [(key, group["name"], module["module"], d["name"]) for d in module["declarations"]],
+                )
+        return db.execute(
+            "SELECT count(*) FROM declaration_audit_member WHERE digest=?", (key,)
+        ).fetchone()[0]
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=PACKAGE)
+    parser.add_argument("--db", type=Path, help="Persist probe history and exact live IR links")
     parser.add_argument("--out", required=True, type=Path)
     parser.add_argument("--lean", default="lean")
     parser.add_argument("--lake", default="lake")
@@ -291,7 +356,10 @@ def main(argv: list[str] | None = None) -> int:
         complete = audit(args.root.resolve(), args.out.resolve(), lean=args.lean, lake=args.lake,
                          dependency_path=args.lean_path, timeout=args.timeout,
                          extra_paths=tuple(args.extra_lean_path), require_history=args.require_history)
-    except (OSError, RuntimeError, ValueError) as exc:
+        if args.db:
+            linked = persist_audit(args.db,json.loads(args.out.read_text(encoding="utf-8")))
+            print(f"Linked {linked} live declaration memberships")
+    except (OSError, RuntimeError, ValueError, sqlite3.Error) as exc:
         print(str(exc), file=sys.stderr)
         return 2
     return 0 if complete else 1
