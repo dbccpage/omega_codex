@@ -182,7 +182,7 @@ class ContinuousTest(unittest.TestCase):
 
             a = root / "A.lean"
             a.write_text(
-                "theorem one (n : Nat) : n = n := rfl\ntheorem two (h : True) (n : Nat) : n = n := rfl\n"
+                "def point : Nat := 0\ntheorem localPoint : point = point := rfl\ntheorem one (n : Nat) : n = n := rfl\ntheorem two (h : True) (n : Nat) : n = n := rfl\n"
             )
             proc = start()
             try:
@@ -193,11 +193,13 @@ class ContinuousTest(unittest.TestCase):
                 proc = start()
                 done = "SELECT count(*) FROM current_job WHERE stage='REPLAY' AND status='done'"
                 wait(done, 1)
-                (root / "New.lean").write_text("import A\ntheorem three (x : Bool) : x = x := rfl\n")
+                (root / "New.lean").write_text(
+                    "import A\ntheorem newPoint : point = point := rfl\ntheorem three (x : Bool) : x = x := rfl\n"
+                )
                 wait(done, 2)
                 wait("SELECT count(*) FROM current_job WHERE status='failed'", 1)
                 before = w.status(conn)
-                self.assertEqual(before["counts"]["certified_pairs"], 1)
+                self.assertEqual(before["counts"]["certified_pairs"], 2)
                 self.assertGreaterEqual(before["counts"]["reconstructed"], 3)
                 a.write_text(a.read_text() + "-- revision\n")
                 wait("SELECT count(*) FROM worker_job WHERE stage='REPLAY' AND status='done'", 4)
@@ -278,3 +280,8 @@ class ReleaseTest(unittest.TestCase):
                         {j["construction"] for j in jobs}, {"exchange-left", "exchange-right"}
                     )
                     self.assertTrue(all(j["reused_construction"] for j in jobs))
+                if group == modules[2:]:
+                    self.assertEqual(
+                        {j["statement_basis"]["law"] for j in jobs},
+                        {"compose-identity", "lift-representative"},
+                    )
