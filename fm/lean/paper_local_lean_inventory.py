@@ -20,15 +20,15 @@ ALEPH = ROOT / "fm" / "lean" / "Aleph"
 
 # Source-checked explicit owners, not heuristic filename matches.
 OWNERS = {
-    "One/9.0.PhysicsAscent.lean": "fm/lean/Aleph/PhysicsAscent.lean",
-    "One/3.3.IrLedgerCore.lean": "fm/lean/Aleph/IrLedgerCore.lean",
-    "One/3.4.IrLedgerCounterexamples.lean": "fm/lean/Aleph/IrLedgerCounterexamples.lean",
-    "docs/dynamics/lean4/HamiltonJacobi.lean": "fm/lean/Aleph/HamiltonJacobi.lean",
-    "docs/dynamics/lean4/OnePhysics.lean": "fm/lean/Aleph/OnePhysics.lean",
-    "lean4/TwoShips.lean": "fm/lean/Aleph/TwoShipMemory.lean (interface imports multiple owners)",
-    "lean4/HadamardGate.lean": "fm/lean/Aleph/HadamardGate.lean",
-    "lean4/UniqueMarkQuery.lean": "fm/lean/Aleph/UniqueMarkQuery.lean",
-    "lean4/UnorderedPairs.lean": "fm/lean/Aleph/UnorderedPairs.lean",
+    "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4/One/9.0.PhysicsAscent.lean": "fm/lean/Aleph/PhysicsAscent.lean",
+    "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4/One/3.3.IrLedgerCore.lean": "fm/lean/Aleph/IrLedgerCore.lean",
+    "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4/One/3.4.IrLedgerCounterexamples.lean": "fm/lean/Aleph/IrLedgerCounterexamples.lean",
+    "atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/dynamics/lean4/HamiltonJacobi.lean": "fm/lean/Aleph/HamiltonJacobi.lean",
+    "atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/dynamics/lean4/OnePhysics.lean": "fm/lean/Aleph/OnePhysics.lean",
+    "atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/lean4/TwoShips.lean": "fm/lean/Aleph/TwoShipMemory.lean (interface imports multiple owners)",
+    "atlas/papers/006_quantum_mechanics_and_gravity/007_quantum_computing/lean4/HadamardGate.lean": "fm/lean/Aleph/HadamardGate.lean",
+    "atlas/papers/006_quantum_mechanics_and_gravity/007_quantum_computing/lean4/UniqueMarkQuery.lean": "fm/lean/Aleph/UniqueMarkQuery.lean",
+    "atlas/papers/006_quantum_mechanics_and_gravity/007_quantum_computing/lean4/UnorderedPairs.lean": "fm/lean/Aleph/UnorderedPairs.lean",
 }
 
 
@@ -87,10 +87,8 @@ def classify(src: str) -> tuple[str, list[str]]:
 
 def candidate_owner(path: Path, imports: list[str]) -> tuple[str, str]:
     relative = path.relative_to(ROOT).as_posix()
-    for suffix, owner in OWNERS.items():
-        if relative.endswith(suffix):
-            if "TwoShips" not in suffix or relative.endswith("000_general_relativity/lean4/TwoShips.lean"):
-                return owner, "PINNED_SOURCE_CROSSWALK"
+    if relative in OWNERS:
+        return OWNERS[relative], "PINNED_SOURCE_CROSSWALK"
     if any(name == "Mathlib" or name.startswith("Mathlib.") for name in imports):
         return "fm/lean/Math/ (specialized, exact owner OPEN)", "MATHLIB_SEPARATION_REQUIRED"
     proposed = ALEPH / path.name
