@@ -1,5 +1,6 @@
 import Aleph.SemanticQuotient
 import Aleph.TwoShipMemory
+import Aleph.«0.4.0.0.0.CyclePeriod»
 import Aleph.«1.2.0.0.46.SummarySufficiency»
 
 /-!
@@ -128,10 +129,33 @@ theorem gate_magnitude_unsound :
   exact (by decide :
     firstSectorEnergy (h2Step a) ≠ firstSectorEnergy (h2Step b)) henergy
 
+
+/-- Losing the loop period makes a constant report inadequate even with no
+nontrivial controls. This is a finite additive-cycle test, not a Regge metric. -/
+def cycleDemand : Demand Aleph.CyclePeriod.C1 where
+  idx := Unit
+  out := fun _ => Int
+  obs := fun _ g => Aleph.CyclePeriod.period g
+
+theorem cycle_period_loss_unsound :
+    ¬ Sound (fun (_ : Unit) (g : Aleph.CyclePeriod.C1) => g)
+      cycleDemand (fun _ => ()) := by
+  intro h
+  let zeroCycle : Aleph.CyclePeriod.C1 := fun _ => 0
+  have heq := h zeroCycle Aleph.CyclePeriod.twistedOneCochain rfl () []
+  have hperiod : Aleph.CyclePeriod.period zeroCycle =
+      Aleph.CyclePeriod.period Aleph.CyclePeriod.twistedOneCochain := by
+    simpa [cycleDemand, evalWord] using heq
+  have hzero : Aleph.CyclePeriod.period zeroCycle = 0 := by decide
+  have hone := Aleph.CyclePeriod.twisted_period_is_one.1
+  rw [hzero, hone] at hperiod
+  exact (by decide : (0 : Int) ≠ 1) hperiod
+
 #print axioms canDecodeAll_iff_sound
 #print axioms kernelStable_all_words
 #print axioms kernelStable_and_readout_constant_sound
 #print axioms q8_rotation_unsound
 #print axioms gate_magnitude_unsound
+#print axioms cycle_period_loss_unsound
 
 end Aleph.FiniteControlDescent
