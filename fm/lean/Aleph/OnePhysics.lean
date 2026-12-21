@@ -22,3 +22,4 @@ import Aleph.«1.1.0.0.206.BellPositiveExtension»
 #print axioms Aleph.FiniteControlDescent.kernelStable_and_readout_constant_sound
 #print axioms Aleph.FiniteControlDescent.q8_rotation_unsound
 #print axioms Aleph.FiniteControlDescent.gate_magnitude_unsound
+#print axioms Aleph.FiniteControlDescent.cycle_period_loss_unsound
