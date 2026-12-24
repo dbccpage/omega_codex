@@ -7,6 +7,15 @@ set_option autoImplicit false
 # One
 
 Kernel factorization, cycle obstructions, and the terms that fence their use.
+
+Terms (host, priced): this is the canonical kernel owner, not a bottom
+and not `Init`-only. It imports `Std.Data.HashMap`; the classical
+completion (`total_factorization`, `free_or_paid`) uses
+`Classical.choice`, and report fibers use `Quotient`/`Quotient.sound`
+— compiled axiom set `[propext, Classical.choice, Quot.sound]` for both
+named results, against zero axioms for `Kernel.O_blocks_factors`
+(census at end of file). Constructive and classical results stay
+separate; neither class promotes the other.
 -/
 
 /-! ============================================================================
@@ -799,3 +808,8 @@ end Cycle
 end Dual
 end One
 
+/-! ## Axiom census (named subset; see header Terms) -/
+
+#print axioms One.Kernel.O_blocks_factors
+#print axioms One.Kernel.total_factorization
+#print axioms One.Kernel.free_or_paid

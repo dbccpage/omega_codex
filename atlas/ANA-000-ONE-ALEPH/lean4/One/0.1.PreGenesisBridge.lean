@@ -10,6 +10,18 @@ terms to a pointed one-occurrence model. The literal bytes alone leave
 those terms open. Sources include `BoundaryReceipt`, `UnnamedStructure`,
 `FirstThings`, `ReceiptAdmission`, `PointedInitiality`, `PointingFloor`,
 `Beginning`, and `BridgeObligationReductions`.
+
+Terms (host, priced; this module is a Lean-internal bridge, not a
+pre-Lean bottom): Lean `Type`/`Prop`, dependent functions, identity,
+inductives including `Bool` (the two-point report carrier in
+`UniqueFibers`, `d2`/`s2`, `oneOcc`), `List UInt8`/`String` literal
+bytes, `Quot` with `Quot.sound` (`UnorderedOccurrence`,
+`carrier_pair_has_unique_occurrence`), and `funext` (`d2_initial`,
+`oneOcc_initial`, `licensed_induced_initial`). This module therefore
+makes no zero-axiom and no no-quotient claim: the census below shows
+`Quot.sound` on the licensed-occurrence results and `propext` on two of
+them. The census is a named subset, not every declaration in the file;
+absence from it establishes nothing.
 -/
 
 namespace One.PreGenesis
@@ -654,8 +666,16 @@ theorem pregenesis_running_pair :
 
 end One.PreGenesis
 
-/-! ## Axiom Audit (`#print axioms`) -/
+/-! ## Axiom Audit (`#print axioms`)
 
+Named subset only (see header Terms): the `Quot.sound`/`propext`
+dependence below is the compiled receipt that this bridge is not a
+zero-axiom bottom. -/
+
+#print axioms One.PreGenesis.receive
+#print axioms One.PreGenesis.carrier_pair_has_unique_occurrence
+#print axioms One.PreGenesis.d2_initial
+#print axioms One.PreGenesis.oneOcc_initial
 #print axioms One.PreGenesis.receive_exact
 #print axioms One.PreGenesis.inscription_underdetermines_floor
 #print axioms One.PreGenesis.licensed_has_unique_occurrence

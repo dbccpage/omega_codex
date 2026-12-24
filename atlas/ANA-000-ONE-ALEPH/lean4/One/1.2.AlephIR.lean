@@ -6,7 +6,14 @@ set_option autoImplicit false
 
 /-! ============================================================================
     LAYER III : `AlephIR` — ABSORBING ALL HUMAN LEAN INTO `Aleph` & `One`
-============================================================================ -/
+============================================================================
+
+Terms: downstream of `One.«1.0.Core»` and `One.«1.1.Aleph»` inside Lean;
+this module is a Lean-internal model of the IR facets, not the pre-Lean
+system itself and not a bottom. The pre-Lean occurrence/confrontation
+calculus and corpus absorption live in `omega_engine_one_aleph_ir/`
+(reference only here; see paper Part XI).
+-/
 
 namespace AlephIR
 
