@@ -33,7 +33,7 @@ The eight-state coordinate is φ when a equals x and φ+4 otherwise. Its reducti
 ## Replay and proof dependencies
 
 ```sh
-lake env lean lean4/FiniteToContinuum/C4ReachableLifts.lean
+lake env lean ../../../fm/lean/Math/FiniteToContinuum/C4ReachableLifts.lean
 ```
 
 Lean 4.33.0 checked all fourteen declarations. `settings_table`, `settings_repeat`, `unique_overlap_successor`, `local_state_supported` and `inert_bit_control` use no axioms. `setting_readings`, `phase_forced`, `two_steps_exchange_lifts`, `first_visit` and `no_setting_clock_eight` use `propext`. `words_for_both_lifts`, `local_clock`, `reaches_eight_local_phases` and `no_factor_through_settings` use `propext` and `Quot.sound`. [Checked module](../../../fm/lean/Math/FiniteToContinuum/C4ReachableLifts.lean)

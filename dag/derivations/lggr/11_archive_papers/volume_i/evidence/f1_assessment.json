@@ -18,12 +18,12 @@
   "publication_sources": [
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
-      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "destination": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.md",
       "sha256_raw": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec"
     },
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
-      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "destination": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels_claim_ledger.md",
       "sha256_raw": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7"
     }
   ],
@@ -43,7 +43,7 @@
     "changed_file_count": 7,
     "changed_files": [
       {
-        "path": "atlas/atlas.md",
+        "path": "atlas/documentation/claims_and_dag/atlas.md",
         "status": "modified",
         "blob": "c51cb41dd55edbb62c739780584f9f3d715e27de",
         "tree_blob": "c51cb41dd55edbb62c739780584f9f3d715e27de",
@@ -51,7 +51,7 @@
         "matches": true
       },
       {
-        "path": "atlas/atlas_change_log.md",
+        "path": "atlas/documentation/claims_and_dag/atlas_change_log.md",
         "status": "modified",
         "blob": "bbe5ec781d5343038e9a8efb00c5766084a52b7f",
         "tree_blob": "bbe5ec781d5343038e9a8efb00c5766084a52b7f",
@@ -59,7 +59,7 @@
         "matches": true
       },
       {
-        "path": "atlas/atlas_claim_ledger.md",
+        "path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
         "status": "modified",
         "blob": "b6bbd7fd102ed6307ad47723c480d0c76f9da931",
         "tree_blob": "b6bbd7fd102ed6307ad47723c480d0c76f9da931",

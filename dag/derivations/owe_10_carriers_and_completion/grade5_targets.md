@@ -28,7 +28,7 @@ Identify an operation that selects the dyadic stages and bonding maps for all de
 
 ## Rank 17
 
-**Does the original four-setting cycle perform both lifts?** Trace the C4 successor `prNext` from one agreed starting setting. Compare its two-step handoff with the two lifts from order 2 to 4. [C4 owner](../../../lean4/Research/UnnamedStructure/C4/ContextualModels.lean) · [Dyadic histories](reachable_dyadic_growth.md)
+**Does the original four-setting cycle perform both lifts?** Trace the C4 successor `prNext` from one agreed starting setting. Compare its two-step handoff with the two lifts from order 2 to 4. [C4 owner](../../../fm/lean/Math/Contextuality/ContextualModels.lean) · [Dyadic histories](reachable_dyadic_growth.md)
 
 **Acceptance test.** Produce the four-state transition and readout table. For both coarse readings give words reaching the proposed lifts and check reduction on all four fine readings. Identify who supplies the cyclic coordinate and coarse readout. Test whether the same source contains a command to leave this orbit for order 8.
 

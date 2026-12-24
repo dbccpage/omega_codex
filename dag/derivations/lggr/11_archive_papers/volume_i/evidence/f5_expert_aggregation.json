@@ -42,19 +42,19 @@
       "bytes": 17511
     },
     {
-      "path": "atlas/atlas.md",
+      "path": "atlas/documentation/claims_and_dag/atlas.md",
       "git_blob_sha1": "00272cf797ac18c9ae3d1e011a9a5cc33f495fa2",
       "sha256": "fa335f02f595314f07350f5b7e1667039ff210fc8c5f7dfc0b10bbb666eba20e",
       "bytes": 456824
     },
     {
-      "path": "atlas/atlas_change_log.md",
+      "path": "atlas/documentation/claims_and_dag/atlas_change_log.md",
       "git_blob_sha1": "91c59e209f5582c77bb19fb02710b0c025c8db29",
       "sha256": "7e58235d0e28a76ce05a4518547987369f0e9315cadf9815ab0593966caf0fd3",
       "bytes": 96032
     },
     {
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
       "git_blob_sha1": "3b186da3dada358954f7a6d7bfe69591767e79d1",
       "sha256": "b293138d07304cc5f63e609e50b4701fb162e04a8daf03f4031687b5a5acd362",
       "bytes": 1873864
@@ -114,13 +114,13 @@
       "bytes": 14626
     },
     {
-      "path": "code/rust/checks/checks_g09/src/expert_aggregation.rs",
+      "path": "code/rust/checks/checks_g09/expert_aggregation.rs",
       "git_blob_sha1": "1204fa70f9e45b0a068204c5fcb6956e6681ba68",
       "sha256": "50de9c2e320bd1bac73a7e7dc4d6acca8c871c01f323101edba0163e88cf277e",
       "bytes": 2588
     },
     {
-      "path": "code/rust/checks/checks_g09/src/lib.rs",
+      "path": "code/rust/checks/checks_g09/lib.rs",
       "git_blob_sha1": "fad06c98581b1a6431d70d19eb0be8d1067ed6b7",
       "sha256": "69df519a576c20001918fd1f104d5520e27af6589ee2cbc43aef0b7f8b2fb07f",
       "bytes": 1057
@@ -390,19 +390,19 @@
       "bytes": 1744794
     },
     {
-      "path": "docs/codex_spine.md",
+      "path": "../../../../08_spine/codex_spine.md",
       "git_blob_sha1": "d34fb08aab9420cae490768d7897dca55c73ab5f",
       "sha256": "0b0fcade70d67b1be4df1fd05bdc843e2cb37588ffc642567024af028e7d93ae",
       "bytes": 19290
     },
     {
-      "path": "docs/gated_execution_receipts/test_expert_aggregation.json",
+      "path": "../../../../integration/verification/evidence/gated_execution_receipts/test_expert_aggregation.json",
       "git_blob_sha1": "cea7915d4ba119d8a9b3b08e76892be6ddc96f0f",
       "sha256": "a9a734504d0baf23e483797af9dd8374451b3c46da627090de3013569ed8d33a",
       "bytes": 2222
     },
     {
-      "path": "docs/lean_receipt_modules.json",
+      "path": "../../../../integration/verification/lean_receipt_modules.json",
       "git_blob_sha1": "65bc6b075fbea84cde7dfdc7f26bc7cbc2c926f9",
       "sha256": "e5f4ab2b0e81d8f536832bfb96a4bce73f6ce10223e64de527179b5675271d84",
       "bytes": 134337
@@ -420,19 +420,19 @@
       "bytes": 7731
     },
     {
-      "path": "research/products/2026-11-13_omega_products/s4/review/f5_expert_aggregation/README.md",
+      "path": "../../../../integration/omega_products_2026-11-13/s4/review/f5_expert_aggregation/README.md",
       "git_blob_sha1": "9f125fbae26ad1dee885b8ae4a81b69b814312f5",
       "sha256": "fd3293ba202eb3d898966ce072bbb78f69363528275a34ed92c9086239e3dee3",
       "bytes": 254
     },
     {
-      "path": "research/products/2026-11-13_omega_products/s4/review/f5_expert_aggregation/circuit_lean_receipt.json",
+      "path": "../../../../integration/omega_products_2026-11-13/s4/review/f5_expert_aggregation/circuit_lean_receipt.json",
       "git_blob_sha1": "fb7643dd8187a035a7a2d92bd9926ea9e4fbfde1",
       "sha256": "e9773fc6f914dfe99903936055d792ad7f25bbe9ebf090c1598a5848f372f552",
       "bytes": 7303
     },
     {
-      "path": "research/products/2026-11-13_omega_products/s4/review/f5_expert_aggregation/s3_regression_lean_receipt.json",
+      "path": "../../../../integration/omega_products_2026-11-13/s4/review/f5_expert_aggregation/s3_regression_lean_receipt.json",
       "git_blob_sha1": "cdb245891438465265b01e9b27ec09cf0f0afd1f",
       "sha256": "ce9082610f1763203999fafdc6ff94a9cccac679231eea6d372a5de8976672a2",
       "bytes": 28544
@@ -446,7 +446,7 @@
       "verified": true
     },
     {
-      "path": "code/rust/checks/checks_g09/src/expert_aggregation.rs",
+      "path": "code/rust/checks/checks_g09/expert_aggregation.rs",
       "sha256": "50de9c2e320bd1bac73a7e7dc4d6acca8c871c01f323101edba0163e88cf277e",
       "bytes": 2588,
       "verified": true
@@ -482,7 +482,7 @@
       "verified": true
     },
     {
-      "path": "docs/gated_execution_receipts/test_expert_aggregation.json",
+      "path": "../../../../integration/verification/evidence/gated_execution_receipts/test_expert_aggregation.json",
       "sha256": "a9a734504d0baf23e483797af9dd8374451b3c46da627090de3013569ed8d33a",
       "bytes": 2222,
       "verified": true
@@ -508,13 +508,13 @@
       "verified": true
     },
     {
-      "path": "fm/lean/ConstructiveOrderedField.lean",
+      "path": "fm/lean/Math/Algebra/ConstructiveOrderedField.lean",
       "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
       "git_blob_sha1": "5e5968dad3dd0c1199420aa1f2498e07f414fbbb",
       "verified": true
     },
     {
-      "path": "fm/lean/ConstructiveRationalHost.lean",
+      "path": "fm/lean/Math/Algebra/ConstructiveRationalHost.lean",
       "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
       "git_blob_sha1": "a7b7eba78076a6b31a1a96bb6ff7ed493f87de7e",
       "verified": true
@@ -532,7 +532,7 @@
       "verified": true
     },
     {
-      "path": "code/rust/checks/checks_g09/src/expert_aggregation.rs",
+      "path": "code/rust/checks/checks_g09/expert_aggregation.rs",
       "sha256": "50de9c2e320bd1bac73a7e7dc4d6acca8c871c01f323101edba0163e88cf277e",
       "git_blob_sha1": "1204fa70f9e45b0a068204c5fcb6956e6681ba68",
       "verified": true
@@ -568,25 +568,25 @@
       "verified": true
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "path": "atlas/ANA-090-LGGR-I/code/epk_core.py",
       "sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
       "git_blob_sha1": "b54b939befe91bde489cb50e614d1bf449e62007",
       "verified": true
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
       "sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
       "git_blob_sha1": "a01ab2c243c62504e3679ab337091f6374dad996",
       "verified": true
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.md",
       "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
       "git_blob_sha1": "bdfb01be230816d7d5fd635868c67646e4ced123",
       "verified": true
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels_claim_ledger.md",
       "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
       "git_blob_sha1": "37cbb4dece3f463619d2422abbc32b9114c49a54",
       "verified": true
@@ -606,25 +606,25 @@
     "published_source_comparison": [
       {
         "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
-        "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
+        "omega_path": "atlas/ANA-090-LGGR-I/code/epk_core.py",
         "sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
         "matches": true
       },
       {
         "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
-        "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+        "omega_path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
         "sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
         "matches": true
       },
       {
         "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
-        "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "omega_path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.md",
         "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
         "matches": true
       },
       {
         "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
-        "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "omega_path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels_claim_ledger.md",
         "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
         "matches": true
       }
@@ -735,12 +735,12 @@
     "s2_ignored_test": "The one ignored test was explicitly run by the passing S3 gate with zero ignored tests.",
     "integration_receipts": [
       {
-        "path": "research/products/2026-11-13_omega_products/s4/review/f5_expert_aggregation/s3_regression_lean_receipt.json",
+        "path": "../../../../integration/omega_products_2026-11-13/s4/review/f5_expert_aggregation/s3_regression_lean_receipt.json",
         "sha256": "ce9082610f1763203999fafdc6ff94a9cccac679231eea6d372a5de8976672a2",
         "historical_receipts_unchanged": true
       },
       {
-        "path": "research/products/2026-11-13_omega_products/s4/review/f5_expert_aggregation/circuit_lean_receipt.json",
+        "path": "../../../../integration/omega_products_2026-11-13/s4/review/f5_expert_aggregation/circuit_lean_receipt.json",
         "sha256": "e9773fc6f914dfe99903936055d792ad7f25bbe9ebf090c1598a5848f372f552",
         "historical_receipts_unchanged": true
       }
@@ -769,7 +769,7 @@
       }
     ],
     "execution_registry": {
-      "path": "docs/gated_execution_receipts/test_expert_aggregation.json",
+      "path": "../../../../integration/verification/evidence/gated_execution_receipts/test_expert_aggregation.json",
       "sha256": "a9a734504d0baf23e483797af9dd8374451b3c46da627090de3013569ed8d33a",
       "result": "PASS",
       "tests_run": 5,

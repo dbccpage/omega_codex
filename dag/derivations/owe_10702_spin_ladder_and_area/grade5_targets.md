@@ -16,7 +16,7 @@ Connect an actual spin-labelled hit or miss to an independently defined geometri
 
 ## Rank 18
 
-**Can the finite model identify spin before being told the area?** Use the existing integer Casimir action on a nonzero one-site state and a nonzero six-site symmetric state. [Casimir owner](../../../lean4/WitnessedDifference/SpinSubsetArea.lean) · [Panel comparison](measurement_comparison.md)
+**Can the finite model identify spin before being told the area?** Use the existing integer Casimir action on a nonzero one-site state and a nonzero six-site symmetric state. [Casimir owner](../../../fm/lean/Math/WitnessedDifference/SpinSubsetArea.lean) · [Panel comparison](measurement_comparison.md)
 
 **Acceptance test.** Build a finite check from the state amplitudes and the operator. It should recover normalized Casimir values 3 and 48 for spin ½ and 3, respectively, without reading an area value or an asserted spin label. Reject the zero vector as an ambiguous input and challenge a label inferred solely from the number of sites with a two-site singlet. State which preparation and sector terms the model supplies.
 

@@ -4,7 +4,7 @@
 
 ## Terms and results
 
-The unary control has one rewrite, [0] → [0]. The source and target are both [0]. The only possible accepted move is rule 0 at offset 0. The carrier action assigned to that move is an additional term. One interpretation gives the XOR flip and another gives identity. Both preserve the full presentation structure and compose. For the flip interpretation, two successive copies cancel as a **supplied syntactic relation**. The derivation below checks what follows from these terms. [Reach checker](../../../fm/lean/Math/Computation/ReachCertificate.lean) · [XOR path classification](../../../lean4/WitnessedDifference/WitnessedUnivalencePrice.lean)
+The unary control has one rewrite, [0] → [0]. The source and target are both [0]. The only possible accepted move is rule 0 at offset 0. The carrier action assigned to that move is an additional term. One interpretation gives the XOR flip and another gives identity. Both preserve the full presentation structure and compose. For the flip interpretation, two successive copies cancel as a **supplied syntactic relation**. The derivation below checks what follows from these terms. [Reach checker](../../../fm/lean/Math/Computation/ReachCertificate.lean) · [XOR path classification](../../../fm/lean/Math/WitnessedDifference/WitnessedUnivalencePrice.lean)
 
 | Task | Evidence | Remaining term or scope |
 | --- | --- | --- |
@@ -41,7 +41,7 @@ The three enumerated automorphism groups are commutative. A fourth control check
 
 For a raw move list, use `acceptedAction`, which checks the fixed rules and endpoints before returning a transport. `acceptedAction_some_iff` characterizes every successful result, and `acceptedAction_roundtrip` returns the input XOR path. For the nonexistent rule index in [(1,0)], the auxiliary length calculation alone yields the flip, but the interpreter returns `none` (`absent_rule_rejected`).
 
-The independent Rust wire replay constructed five different accepted inputs with generator counts 0 through 4 and decoded all fields. An invalid rule index and an invalid offset both failed. The endpoint pair [0], [1,1] failed under the fixed rules and passed after replacing them with the target-specific rule. That injection concerns arbitrary **words**. To exhibit a specific pair of nonisomorphic presentations as an end-to-end encoding fixture, one must also supply an encoder and establish which presentations those two words denote. [Rust tests](../../../code/rust/src/checks/checks_g07/tests/test_witnessed_identity_stage3.rs) · [Agda comparison](../../../fm/agda/ObserverIdentity.agda)
+The independent Rust wire replay constructed five different accepted inputs with generator counts 0 through 4 and decoded all fields. An invalid rule index and an invalid offset both failed. The endpoint pair [0], [1,1] failed under the fixed rules and passed after replacing them with the target-specific rule. That injection concerns arbitrary **words**. To exhibit a specific pair of nonisomorphic presentations as an end-to-end encoding fixture, one must also supply an encoder and establish which presentations those two words denote. [Rust tests](../../../code/rust/checks/checks_g07/tests/test_witnessed_identity_stage3.rs) · [Agda comparison](../../../fm/agda/ObserverIdentity.agda)
 
 ## Replay
 
@@ -52,4 +52,4 @@ cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g07
   --features grp_c --test test_witnessed_identity_stage3 presentation_transport_boundary
 ```
 
-The finite module also checked directly with `lake env lean lean4/Computation/FiniteRelabelingWords.lean` once its imports are built. Its eight audited declarations use at most `propext` and `Quot.sound`. The three selected Rust tests passed. The Rust results concern these finite instances. The Lean round trips quantify over all accepted words of the named grammar. [Six-month decision](README.md#six-month-decision)
+The finite module also checked directly with `lake env lean ../../../fm/lean/Math/Computation/FiniteRelabelingWords.lean` once its imports are built. Its eight audited declarations use at most `propext` and `Quot.sound`. The three selected Rust tests passed. The Rust results concern these finite instances. The Lean round trips quantify over all accepted words of the named grammar. [Six-month decision](README.md#six-month-decision)

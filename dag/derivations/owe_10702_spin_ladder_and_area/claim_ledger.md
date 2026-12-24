@@ -3,7 +3,7 @@
 - **Folder Path**: `dag/derivations/owe_10702_spin_ladder_and_area/`
 - **Place in the Derivation**: Rung 7 Milestone 7 gravity open obligation dossier (`OWE-10702`)
 - **Canonical Reading Entry**: [`dag/derivations/owe_10702_spin_ladder_and_area/README.md`](README.md)
-- **Naming Rule**: Open-obligation dossier directory `owe_<id>_<subject_slug>/README.md` (for example, `owe_10702_spin_ladder_and_area/README.md` for `OWE-10702`), keeping the obligation statement, candidate terms, and discharge criteria in one canonical dossier. (concrete example: `campaign.md`)
+- **Naming Rule**: Open-obligation dossier directory `owe_<id>_<subject_slug>/README.md` (for example, `README.md` for `OWE-10702`), keeping the obligation statement, candidate terms, and discharge criteria in one canonical dossier. (concrete example: `campaign.md`)
 - **Primary DAG Claims Covered**: 1 (`OWED`: 1; status details: `OPEN_PROOF_OBLIGATION`: 1)
 
 ## File Inventory Summary
