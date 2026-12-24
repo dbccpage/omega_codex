@@ -1,49 +1,49 @@
 # TFQM migration
 
-The [complete Atlas and DAG landing](../dag/derivations/integration/tfqm/atlas_landing/README.md) accounts for all 5,372 source entries, the integrated Atlas texts and the TFQM section of the canonical graph.
+The [complete Atlas and DAG landing](../../../dag/derivations/integration/tfqm/atlas_landing/README.md) accounts for all 5,372 source entries, the integrated Atlas texts and the TFQM section of the canonical graph.
 
 The integrated [TFQM Atlas](atlas.md#tfqm-edition) and [claim ledger](atlas_claim_ledger.md#tfqm-edition) index the original 36 stages and retain the route and claim registers. The archive copies under `archive/tfqm/` are removed.
 
 Omega Codex is the intended home for the Rust derivations and formal proofs.
 Anomalon owns the Omega Engine runtime and the applications that consume it.
 
-- [Everett measurement and printable classroom sheets](../dag/derivations/integration/tfqm/everett_measurement_archive.md) connects the papers to the finite dephasing, record-reversal and conjugate-weight checks.
-- The CHSH comparison connects three norm geometries to the original Lean module and the enforced Rust replay. [Bounds, witnesses and evidence](../dag/derivations/integration/tfqm/chsh_norm_geometry.md)
-- [Finite carriers, Born readout and dynamics](../dag/derivations/integration/tfqm/readout_and_dynamics_archive.md) collects the two papers, their 175 cited records and the exact Rust controls.
-- [The fermion sign on finite graphs](../dag/derivations/integration/tfqm/fermion_sign_archive.md) archives the seven-file TFQM paper and its 26-check Rust replay.
+- [Everett measurement and printable classroom sheets](../../../dag/derivations/integration/tfqm/everett_measurement_archive.md) connects the papers to the finite dephasing, record-reversal and conjugate-weight checks.
+- The CHSH comparison connects three norm geometries to the original Lean module and the enforced Rust replay. [Bounds, witnesses and evidence](../../../dag/derivations/integration/tfqm/chsh_norm_geometry.md)
+- [Finite carriers, Born readout and dynamics](../../../dag/derivations/integration/tfqm/readout_and_dynamics_archive.md) collects the two papers, their 175 cited records and the exact Rust controls.
+- [The fermion sign on finite graphs](../../../dag/derivations/integration/tfqm/fermion_sign_archive.md) archives the seven-file TFQM paper and its 26-check Rust replay.
 
-- [Stage 08 records and routes](../dag/derivations/integration/tfqm/l1_to_l2_records.md) preserves the L1-to-L2 registry and replays a population report that loses the update.
-- [Conditional finite Hilbert lift](../dag/derivations/integration/tfqm/conditional_hilbert_lift.md) connects TFQ-0006 to the seven extra terms and the finite Gaussian matrix checks.
-- [Finite Hilbert records](../dag/derivations/integration/tfqm/finite_hilbert.md) preserves 15 registry records and replays the finite operator and density examples in Rust.
-- [Stage 03 finite obstruction](../dag/derivations/integration/tfqm/stage_03_finite_obstruction.md)
+- [Stage 08 records and routes](../../../dag/derivations/integration/tfqm/l1_to_l2_records.md) preserves the L1-to-L2 registry and replays a population report that loses the update.
+- [Conditional finite Hilbert lift](../../../dag/derivations/integration/tfqm/conditional_hilbert_lift.md) connects TFQ-0006 to the seven extra terms and the finite Gaussian matrix checks.
+- [Finite Hilbert records](../../../dag/derivations/integration/tfqm/finite_hilbert.md) preserves 15 registry records and replays the finite operator and density examples in Rust.
+- [Stage 03 finite obstruction](../../../dag/derivations/integration/tfqm/stage_03_finite_obstruction.md)
   carries the two-complex signature, the two-mark receipt witness, and the
   projection-fiber proofs. The crosswalk accounts for the source and destination
   statements of all nine shared Stage 03 identifiers.
-- [Tensor composition](../dag/derivations/integration/tfqm/tensor_composition.md)
+- [Tensor composition](../../../dag/derivations/integration/tfqm/tensor_composition.md)
   carries the Rust witness crate and reconstructs the controlled shift on
   finite indices in Lean.
-- [Computation, complexity and quantum circuits](../dag/derivations/integration/tfqm/computation.md) follows the C1–C8 rewriting chain, its finite Rust census and the open complexity and circuit questions.
-- [Authorization proofs](../dag/derivations/integration/tfqm/authorization_formal.md) include the concrete computable halting obstruction and its Omega comparison on report, quotient and reduction terms.
-- [Graph variety](../dag/derivations/integration/tfqm/variety_graph.md) brings
+- [Computation, complexity and quantum circuits](../../../dag/derivations/integration/tfqm/computation.md) follows the C1–C8 rewriting chain, its finite Rust census and the open complexity and circuit questions.
+- [Authorization proofs](../../../dag/derivations/integration/tfqm/authorization_formal.md) include the concrete computable halting obstruction and its Omega comparison on report, quotient and reduction terms.
+- [Graph variety](../../../dag/derivations/integration/tfqm/variety_graph.md) brings
   over the labelled-graph census and registers the small-graph proofs in
   DER-15100. The Lean port checks that TFQM and DER-332 use equivalent
   marked-neighbourhood isomorphism predicates.
 - [MUB fixture custody and Rust quality tools](../dag/derivations/integration/tfqm/mub_fixture_register.md) verifies 20 historical receipts and runs the original Rust source-metrics package.
-- [TFQM Rust library and command-line programs](../dag/derivations/integration/tfqm/rust_entrypoints.md) restores the aggregate package and its original root test suites.
-- [Q01–Q65 question and proof atlas](../dag/derivations/integration/tfqm/question_atlas.md) connects the original questions to their exact Rust, Lean and manuscript sources.
-- [Exact Lie-theory crate](../dag/derivations/integration/tfqm/engine_lie_theory.md) runs the native unit tests and all 17 Anomalon integration suites.
+- [TFQM Rust library and command-line programs](../../../dag/derivations/integration/tfqm/rust_entrypoints.md) restores the aggregate package and its original root test suites.
+- [Q01–Q65 question and proof atlas](../../../dag/derivations/integration/tfqm/question_atlas.md) connects the original questions to their exact Rust, Lean and manuscript sources.
+- [Exact Lie-theory crate](../../../dag/derivations/integration/tfqm/engine_lie_theory.md) runs the native unit tests and all 17 Anomalon integration suites.
 - [Stage 07 L1 emergence](../dag/derivations/integration/tfqm/l1_emergence.md) maps the two-coordinate gauge and replica results to their proofs, historical receipts and Rust checks.
-- [Stage 05 demand, tags and recovery](../dag/derivations/integration/tfqm/stage_05_demand_and_recovery.md) connects TFQ-0333 through TFQ-0335 to the existing Paper 001 proofs.
-- [Classical-action waves](../dag/derivations/integration/tfqm/classical_action_wave.md)
+- [Stage 05 demand, tags and recovery](../../../dag/derivations/integration/tfqm/stage_05_demand_and_recovery.md) connects TFQ-0333 through TFQ-0335 to the existing Paper 001 proofs.
+- [Classical-action waves](../../../dag/derivations/integration/tfqm/classical_action_wave.md)
   brings over the exact Laurent-polynomial engine and registers its accompanying
   Lean finite branch-sum identities in DER-15101.
-- [Ravera dressing field](../dag/derivations/integration/tfqm/ravera_dfm_tree.md)
+- [Ravera dressing field](../../../dag/derivations/integration/tfqm/ravera_dfm_tree.md)
   brings over the exact Rust dossier and registers the rooted rational
   matrix triangle proof in DER-15102.
-- [Authorization replay](../dag/derivations/integration/tfqm/authorization_replay.md) checks the four-configuration packet, its open terminal and the four unselected carrier candidates.
+- [Authorization replay](../../../dag/derivations/integration/tfqm/authorization_replay.md) checks the four-configuration packet, its open terminal and the four unselected carrier candidates.
 - [Majorana parity and pairing](../dag/derivations/28_majorana/README.md) connects 46 Stage 28 records to the paper, proof sources and historical replays.
 - [Noisy computation and repair](../dag/derivations/integration/tfqm/computation_viability.md) connects the 14 viability records to their historical proof evidence and executable Rust examples.
-- [Finite fermion-sign checks](../code/rust/src/fsp/README.md) cover the FSP library and its Euler-path, hinge and Jordan–Wigner tests.
+- [Finite fermion-sign checks](../../../code/rust/sciences/physics/quantum_physics/fermion_sign_problem/README.md) cover the FSP library and its Euler-path, hinge and Jordan–Wigner tests.
 
 ## Source inventory
 
@@ -119,4 +119,4 @@ Registering the three workspace crates changes the Cargo manifest used by the
 kernel and firmware checks. The four kernel suites passed all 11 tests in both
 debug and release. The S3 and S4 replays retained the same theorem and axiom
 records. The Arm firmware was rebuilt and its UF2 fingerprint checked offline.
-[Kernel receipt](../dag/derivations/integration/verification/rust_kernels_verification.json) · [S3, S4 and firmware receipts](../dag/derivations/integration/omega_products_2026-11-13/s4/review/tfqm_migration/)
+[Kernel receipt](../../../dag/derivations/integration/verification/rust_kernels_verification.json) · [S3, S4 and firmware receipts](../../../dag/derivations/integration/omega_products_2026-11-13/s4/review/tfqm_migration/)

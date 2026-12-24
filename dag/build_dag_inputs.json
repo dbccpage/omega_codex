@@ -3,23 +3,23 @@
   "receipts": [
     [
       "OccurrenceLadder",
-      "dag/derivations/01_pregenesis/lean_receipts/occurrence_ladder_verification.json"
+      "dag/derivations/01_pregenesis/lean_receipts_occurrence_ladder_verification.json"
     ],
     [
       "PrimitiveDifference",
-      "dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json"
+      "dag/derivations/01_pregenesis/lean_receipts_primitive_difference_verification.json"
     ],
     [
       "MirrorNonIdentification",
-      "dag/derivations/01_pregenesis/lean_receipts/mirror_non_identification_verification.json"
+      "dag/derivations/01_pregenesis/lean_receipts_mirror_non_identification_verification.json"
     ],
     [
       "ZeroEquivalence",
-      "dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json"
+      "dag/derivations/01_pregenesis/lean_receipts_zero_equivalence_verification.json"
     ],
     [
       "TorsorAndOperations",
-      "dag/derivations/01_pregenesis/evidence/lean_receipts/torsor_and_operations_verification.json"
+      "dag/derivations/01_pregenesis/evidence_lean_receipts_torsor_and_operations_verification.json"
     ],
     [
       "MinimalSeparation",
@@ -36,7 +36,7 @@
     ],
     [
       "LocalGlobalObstruction",
-      "dag/derivations/01_pregenesis/evidence/lean_receipts/local_global_obstruction_verification.json"
+      "dag/derivations/01_pregenesis/evidence_lean_receipts_local_global_obstruction_verification.json"
     ],
     [
       "InternalMetatheory",
@@ -49,7 +49,7 @@
     ],
     [
       "ProfilePreorderAndGenerator",
-      "dag/derivations/01_pregenesis/evidence/lean_receipts/profile_preorder_and_generator_verification.json"
+      "dag/derivations/01_pregenesis/evidence_lean_receipts_profile_preorder_and_generator_verification.json"
     ],
     [
       "WitnessedDifference.GenerativeHistoryCompression",
@@ -649,7 +649,7 @@
     ],
     [
       "WitnessedDifference.IdentificationObstruction",
-      "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_identification_obstruction_verification.json"
+      "dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_identification_obstruction_verification.json"
     ],
     [
       "WitnessedDifference.PairExcessCost",
@@ -661,7 +661,7 @@
     ],
     [
       "WitnessedDifference.ApartnessSchemaPrices",
-      "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_apartness_schema_prices_verification.json"
+      "dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_apartness_schema_prices_verification.json"
     ],
     [
       "WitnessedDifference.GeneralBoundaryCancellation",
@@ -714,11 +714,11 @@
     ],
     [
       "WitnessedDifference.PointedInitiality",
-      "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_pointed_initiality_verification.json"
+      "dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_pointed_initiality_verification.json"
     ],
     [
       "WitnessedDifference.NineReadings",
-      "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_nine_readings_verification.json"
+      "dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_nine_readings_verification.json"
     ],
     [
       "RuleCoverageBlindness",
@@ -764,7 +764,7 @@
     ],
     [
       "HornSoundnessTransfer",
-      "dag/derivations/01_pregenesis/evidence/lean_receipts/horn_soundness_transfer_verification.json"
+      "dag/derivations/01_pregenesis/evidence_lean_receipts_horn_soundness_transfer_verification.json"
     ],
     [
       "WitnessedDifference.FiniteCommutatorTrace",
@@ -1072,7 +1072,7 @@
     ],
     [
       "WitnessedDifference.ExchangeSignCharacter",
-      "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_exchange_sign_character_verification.json"
+      "dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_exchange_sign_character_verification.json"
     ],
     [
       "ProjectionObstruction.Curvature.GroupPlaquetteHolonomy",
@@ -1196,15 +1196,15 @@
     ],
     [
       "WitnessedDifference.PointingFloor",
-      "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_pointing_floor_verification.json"
+      "dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_pointing_floor_verification.json"
     ],
     [
       "WitnessedDifference.MorphismClasses",
-      "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_morphism_classes_verification.json"
+      "dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_morphism_classes_verification.json"
     ],
     [
       "WitnessedDifference.Beginning",
-      "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_beginning_verification.json"
+      "dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_beginning_verification.json"
     ],
     [
       "WitnessedDifference.TsirelsonOperatorSOS",
