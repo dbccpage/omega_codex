@@ -309,6 +309,9 @@ def rayRead : Ray4 → Nat
 
 def rayCross (u v : Int × Int) : Prop := u.1 * v.2 = u.2 * v.1
 
+instance (u v : Int × Int) : Decidable (rayCross u v) :=
+  inferInstanceAs (Decidable (u.1 * v.2 = u.2 * v.1))
+
 theorem ray_controls_closed (r : Ray4) :
     rayCross ((rayVector r).1 + (rayVector r).2,
       (rayVector r).1 - (rayVector r).2) (rayVector (rayH r)) ∧
@@ -378,6 +381,9 @@ def sandwichDemand : Demand (Fin 3) where
   idx := Unit
   out := fun _ => Nat
   obs := fun _ => smallReport
+
+instance : ∀ i : sandwichDemand.idx, DecidableEq (sandwichDemand.out i) :=
+  fun _ => inferInstanceAs (DecidableEq Nat)
 
 theorem sandwich_obstruction : ¬ Sound smallStep sandwichDemand smallReport := by
   intro h
@@ -458,7 +464,7 @@ theorem sandwich_bound_zero :
 
 theorem sandwich_bound_one :
     searchDistinction smallStep sandwichDemand [()] [()] 1 0 1 =
-      some ([()], ()) := by decide
+      some ([()], ()) := rfl
 
 #print axioms wordsExact_valid
 #print axioms wordsBounded_valid
@@ -535,14 +541,14 @@ theorem searchDistinction_complete {S C : Type}
 
 theorem search_empty_controls :
     searchDistinction smallStep sandwichDemand [] [()] 2 0 2 =
-      some ([], ()) := by decide
+      some ([], ()) := rfl
 
 theorem search_empty_demands :
     searchDistinction smallStep sandwichDemand [()] [] 2 0 1 = none := by decide
 
 theorem search_duplicate_entries :
     searchDistinction smallStep sandwichDemand [(),()] [(),()] 1 0 1 =
-      some ([()], ()) := by decide
+      some ([()], ()) := rfl
 
 #print axioms mem_wordsExact
 #print axioms mem_wordsBounded_of_wordsExact
@@ -623,7 +629,7 @@ private def minStep (c : Bool) (x : Fin 3) : Fin 3 :=
 
 theorem searchDistinction_minimal_fixture :
     searchDistinction minStep sandwichDemand [false, true] [()] 2 0 1 =
-      some ([true], ()) := by decide
+      some ([true], ()) := rfl
 
 #print axioms searchDistinction_minimal
 #print axioms searchDistinction_minimal_fixture

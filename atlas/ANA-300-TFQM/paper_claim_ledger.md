@@ -229,3 +229,12 @@ Read the [integrated section](paper.md#which-records-survive-composition), the [
 **Open:** Full comparison of the `One.IrLedger.IR` versus `Aleph.IR` exported signatures and any remaining public-name/constructor compatibility, conditional SR/GR physical interpretations, and **TOE OPEN**.
 
 **Countermodels:** Q8 same rotation/different contrast, H₂ same pre-magnitude/different post-intensity, Bell local consistency without positive joint extension. The last is not a proof of the first two nor conversely.
+
+
+## Contextual Lift and bounded refinement
+
+For the existing report kernel K and canonical contextual equivalence E = equivD, the least adequate refinement retaining the original report distinctions is K ∩ E. Once K ⊆ E, maximal safe Forget is E, represented by the existing semantic quotient Q. Strict refinement alone need not repair an obstruction. The lifted relation need not itself be a control congruence if K is not stable; `stableLiftKernel` is the separate transition-stable refinement, strict in general (three-state fixture). Static adequacy ≠ transition-stable refinement.
+
+Bounded equivalence E_n compares all demanded readouts after words of length at most n. E_(n+1) = E_n ∩ ⋂c step_c⁻¹(E_n). Stationarity implies E_n = E by canonical congruence maximality. Bounded search sound/complete relative to supplied finite lists; `none` ↔ E_n only under exhaustive command and demand enumeration (explicit hypotheses). Paper-level n−m distinguishing-length bound: counting proof in this form OPEN.
+
+Canonical source: `fm/lean/Aleph/FiniteControlDescent.lean`. Compiled 2026-12-24, Lean v4.35.0 pinned, core-only closure, exit 0, 40 axiom audits, no `sorryAx`. Demand-relative statements only; no physical-control or TOE derivation.
