@@ -324,7 +324,7 @@ def rayZX (c : Bool) : Ray4 → Ray4 := if c then rayX else rayZ
 theorem rayZX_stable : KernelStable rayZX rayRead := by
   intro c x y h
   cases c <;> cases x <;> cases y <;>
-    first | rfl | exact False.elim ((by decide : rayRead _ ≠ rayRead _) h)
+    simp_all [rayZX, rayRead, rayX, rayZ]
 
 theorem rayZX_sound : Sound rayZX rayDemand rayRead :=
   kernelStable_and_readout_constant_sound rayZX rayDemand rayRead
@@ -487,9 +487,10 @@ theorem mem_wordsBounded_of_wordsExact {C : Type} (cs : List C)
     exact hw
   | succ n ih =>
     simp only [wordsBounded, List.mem_append]
-    by_cases h : k ≤ n
-    · exact Or.inl (ih h)
-    · have he : k = n + 1 := by omega
+    if h : k ≤ n then
+      exact Or.inl (ih h)
+    else
+      have he : k = n + 1 := by omega
       subst k
       exact Or.inr hw
 
@@ -547,5 +548,82 @@ theorem search_duplicate_entries :
 #print axioms search_empty_controls
 #print axioms search_empty_demands
 #print axioms search_duplicate_entries
+
+
+private theorem search_find_append_left {A : Type} (p : A → Bool)
+    (xs ys : List A) (a : A) (ha : a ∈ xs) (hp : p a = true) :
+    (xs ++ ys).find? p = xs.find? p := by
+  induction xs with
+  | nil => simp at ha
+  | cons b bs ih =>
+    cases hb : p b with
+    | true => simp [List.find?, hb]
+    | false =>
+      rcases List.mem_cons.mp ha with rfl | ht
+      · simp [hb] at hp
+      · simpa [List.find?, hb] using ih ht
+
+private theorem wordsBounded_prefix {C : Type} (cs : List C)
+    (k n : Nat) (hkn : k ≤ n) :
+    ∃ rest : List (List C), wordsBounded cs n = wordsBounded cs k ++ rest := by
+  induction n with
+  | zero =>
+    have hk : k = 0 := Nat.eq_zero_of_le_zero hkn
+    subst k
+    exact ⟨[], (List.append_nil _).symm⟩
+  | succ n ih =>
+    if h : k ≤ n then
+      obtain ⟨rest, hrest⟩ := ih h
+      refine ⟨rest ++ wordsExact cs (n + 1), ?_⟩
+      change wordsBounded cs n ++ wordsExact cs (n + 1) = _
+      rw [hrest, List.append_assoc]
+    else
+      have he : k = n + 1 := by omega
+      subst k
+      exact ⟨[], (List.append_nil _).symm⟩
+
+/-- Shortest witness relative to the supplied control and demand lists. -/
+theorem searchDistinction_minimal {S C : Type}
+    (act : C → S → S) (D : Demand S)
+    [∀ i : D.idx, DecidableEq (D.out i)]
+    (cs : List C) (is : List D.idx)
+    (n : Nat) (x y : S) (wf : List C) (jf : D.idx)
+    (hf : searchDistinction act D cs is n x y = some (wf, jf))
+    (w : List C) (i : D.idx)
+    (hw : ∀ c ∈ w, c ∈ cs) (hi : i ∈ is)
+    (hdiff : D.obs i (evalWord act w x) ≠ D.obs i (evalWord act w y)) :
+    wf.length ≤ w.length := by
+  if hwn : w.length ≤ n then
+    obtain ⟨rest, hpref⟩ := wordsBounded_prefix cs w.length n hwn
+    let f : List C → List (List C × D.idx) := fun v => is.map (fun j => (v,j))
+    let p : List C × D.idx → Bool := fun z =>
+      decide (D.obs z.2 (evalWord act z.1 x) ≠ D.obs z.2 (evalWord act z.1 y))
+    have hb := mem_wordsBounded_of_wordsExact cs w.length w.length
+      (Nat.le_refl _) w (mem_wordsExact cs w hw)
+    have hm : (w,i) ∈ (wordsBounded cs w.length).flatMap f := by
+      simp only [f, List.mem_flatMap, List.mem_map]
+      exact ⟨w, hb, i, hi, rfl⟩
+    have hp : p (w,i) = true := decide_eq_true hdiff
+    have he : searchDistinction act D cs is n x y =
+        searchDistinction act D cs is w.length x y := by
+      change ((wordsBounded cs n).flatMap f).find? p =
+        ((wordsBounded cs w.length).flatMap f).find? p
+      rw [hpref, List.flatMap_append]
+      exact search_find_append_left p _ _ (w,i) hm hp
+    exact (searchDistinction_sound act D cs is w.length x y wf jf
+      (he.symm.trans hf)).1
+  else
+    have hl := (searchDistinction_sound act D cs is n x y wf jf hf).1
+    omega
+
+private def minStep (c : Bool) (x : Fin 3) : Fin 3 :=
+  if c then smallStep () x else x
+
+theorem searchDistinction_minimal_fixture :
+    searchDistinction minStep sandwichDemand [false, true] [()] 2 0 1 =
+      some ([true], ()) := by decide
+
+#print axioms searchDistinction_minimal
+#print axioms searchDistinction_minimal_fixture
 
 end Aleph.FiniteControlDescent
