@@ -86,7 +86,7 @@
         "contracts/nf.derivation.pdnf.yaml",
         "contracts/nf.derivation.obnf.yaml",
         "contracts/nf.derivation.scnf.yaml",
-        "education/8_witnessed_difference_programme/normal_forms/README.md"
+        "../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/README.md"
       ],
       "assumptions": [
         "An audit of metadata grants no mathematical or operational authority.",
@@ -516,12 +516,12 @@
     "scope_boundary": "The close review does not establish that all relevant candidates have been semantically reviewed.",
     "additional_salvage_candidates": [
       {
-        "source": "normal_forms/catalog.py",
+        "source": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/catalog.py",
         "decision": "adapt reporting pattern only if needed",
         "reason": "Typed decision subject/mode and declared qualification are useful; duplicate-key and evidence-binding checks must be strengthened. Do not copy the package."
       },
       {
-        "source": "normal_forms/domain/bqnf_fsign.py and contracts/nf.fsp.micnf.yaml",
+        "source": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/bqnf_fsign.py and contracts/nf.fsp.micnf.yaml",
         "decision": "consider a finite involution certificate example within existing Omega ownership",
         "reason": "Explicit finite domain, fixed-point freedom, paired opposite signs and equal weights are useful; check duplicate identities, positive weights, survivor semantics and complete domain binding before adaptation."
       },
@@ -532,8 +532,8 @@
       }
     ],
     "do_not_wholesale_import": [
-      "simplex normal_forms/ir_kernel.py",
-      "simplex normal_forms/domain/tower_forms.py",
+      "simplex ../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/ir_kernel.py",
+      "simplex ../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/tower_forms.py",
       "legacy homology i128 Smith kernel",
       "deprecated ACNF contract",
       "full legacy governance catalog/schema"

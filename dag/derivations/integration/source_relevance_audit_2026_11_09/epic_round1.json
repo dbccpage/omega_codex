@@ -85,7 +85,7 @@
         "contracts/nf.derivation.pdnf.yaml",
         "contracts/nf.derivation.obnf.yaml",
         "contracts/nf.derivation.scnf.yaml",
-        "education/8_witnessed_difference_programme/normal_forms/README.md"
+        "../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/README.md"
       ],
       "assumptions": [
         "An audit of metadata grants no mathematical or operational authority.",

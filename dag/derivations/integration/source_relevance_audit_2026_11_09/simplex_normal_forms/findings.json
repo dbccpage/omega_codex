@@ -52,7 +52,7 @@
     },
     {
       "id": "SNF-08",
-      "source_file": "Omega education/8_witnessed_difference_programme/normal_forms/README.md",
+      "source_file": "Omega ../../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/README.md",
       "contents": "Index prose claims twelve contracts and nine executable checks, while its displayed table has twenty contract rows.",
       "relevance": "Existing local inventory needs a bounded reconciliation before adding another parallel index.",
       "limit": "Displayed rows were compared with prose; actual complete contract counts and verification statuses still require an inventory check. Existing README was preserved unchanged."
