@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): R2L has 6 valid responses in 3 iso classes; R2F has 10 in 5 (|delta|<=2, arity<=2) Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_frozen_checks.py (sha256 59d7c5d8ea93), enumeration. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): R2L has 6 valid responses in 3 iso classes; R2F has 10 in 5 (|delta|<=2, arity<=2) Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_4_frozen_checks.py (sha256 59d7c5d8ea93), enumeration. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "9fd9cff4b64370a7fb04d28379a96202e4dc16f90d647eb71df0f7e50811e0bb",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

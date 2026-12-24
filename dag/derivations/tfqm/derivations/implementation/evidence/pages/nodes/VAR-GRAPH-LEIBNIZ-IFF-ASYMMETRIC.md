@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Rust: `code/rust/src/variety_graph/lib.rs`
+### Rust: `code/rust/variety_fisher/lib.rs`
 
-- file: [code/rust/src/variety_graph/lib.rs](../../../../../../code/rust/src/variety_graph/lib.rs)
+- file: [code/rust/variety_fisher/lib.rs](../../../../../../../../code/rust/variety_fisher/lib.rs)
 - sha256 (`bytes`): `4ab4c1754d072cb736cdcc87a18046e67dd22887a56527dcfa1cabef43a4c9d7`
 - cited in: node.rust, record TFQ-2640
 - check: `cd code/rust && cargo test -p tfqm_variety_graph six_points_variety_distribution_has_a_unique_maximizer`

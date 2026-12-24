@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Over Rat/Real, w=(1,2,2) and (2,1,2) still give unique minimum-weighted-L1 repairs (1,0,0)/(0,1,0) of cost 1, but the integer next-best gap >=2 fails (v=(1/2,1/2,0) costs 3/2) Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md (sha256 51bed5c207b4), A.3 item 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): Over Rat/Real, w=(1,2,2) and (2,1,2) still give unique minimum-weighted-L1 repairs (1,0,0)/(0,1,0) of cost 1, but the integer next-best gap >=2 fails (v=(1/2,1/2,0) costs 3/2) Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_12_post_seal_adversary_and_roadmap.md (sha256 51bed5c207b4), A.3 item 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "ea5032a1a04aadfdc15289d7d4bc9a7e16ea3ed954d31a75e908a2a81c4027bd",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

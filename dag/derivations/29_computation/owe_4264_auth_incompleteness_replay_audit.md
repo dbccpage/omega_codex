@@ -17,10 +17,10 @@ All 42 files in `C:\.ana\authorization_an_incompleteness_theory` were hashed (LF
 
 ## 2. Repair of `tfqm_auth_incompleteness` (`AIT-G3` SHA-256 Replay Packet)
 
-The existing Rust workspace member `code/rust/src/auth_incompleteness/` (`tfqm_auth_incompleteness`) failed prior to repair for two concrete reasons:
+The existing Rust workspace member `code/rust/auth_incompleteness/` (`tfqm_auth_incompleteness`) failed prior to repair for two concrete reasons:
 
 1. Four Rust source/test files (`replay_packet.rs`, `carrier_candidates.rs`, `lib.rs`, `tests/replay_packet.rs`) still pointed to pre-consolidation `atlas/archive/papers/foundations/authorization_incompleteness/` instead of `atlas/archive/quantum_like_files/fsp/authorization_incompleteness/`.
-2. `atlas/archive/quantum_like_files/fsp/authorization_incompleteness/evidence/reconstructed/lean-toolchain` (exact bytes `leanprover/lean4:v4.32.2\n`, SHA-256 `2bdc48adfa58d0017e538a0ad117c5d73d35deec879978f909406a80c8037273`) had been dropped in commit `f12fe4721`.
+2. `atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/reconstructed/lean-toolchain` (exact bytes `leanprover/lean4:v4.32.2\n`, SHA-256 `2bdc48adfa58d0017e538a0ad117c5d73d35deec879978f909406a80c8037273`) had been dropped in commit `f12fe4721`.
 
 Updating those four Rust paths and restoring the exact LF `lean-toolchain` restored the full offline test suite:
 
@@ -33,4 +33,4 @@ Updating those four Rust paths and restoring the exact LF `lean-toolchain` resto
 
 ## 3. Why `OWE-4264` Remains Open Under `validate_derivation_dag`
 
-Under `code/rust/src/checks/checks_g03/src/validate.rs` (line 860), marking an `OWED` node `DISCHARGED_PROOF_OBLIGATION` requires an incoming `extends_to` edge from a `DERIVED` node carrying verified Lean theorems, and `resolve_runner` does not yet wire `code/rust/src/auth_incompleteness/tests/replay_packet.rs`. Rather than weakening that gate or overclaiming that `DER-190`'s abstract Lean replay theorems check concrete SHA-256 bytes, `OWE-4264` stays `OPEN_PROOF_OBLIGATION` with its repaired Rust replay packet and audit receipt linked here.
+Under `code/rust/checks/checks_g03/validate.rs` (line 860), marking an `OWED` node `DISCHARGED_PROOF_OBLIGATION` requires an incoming `extends_to` edge from a `DERIVED` node carrying verified Lean theorems, and `resolve_runner` does not yet wire `code/rust/auth_incompleteness/tests/replay_packet.rs`. Rather than weakening that gate or overclaiming that `DER-190`'s abstract Lean replay theorems check concrete SHA-256 bytes, `OWE-4264` stays `OPEN_PROOF_OBLIGATION` with its repaired Rust replay packet and audit receipt linked here.

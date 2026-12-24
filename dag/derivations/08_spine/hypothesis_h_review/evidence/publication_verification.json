@@ -8,7 +8,7 @@
   "prior_checked_checkpoint": {
     "local_branch": "codex/hypothesis-h-checked-before-lggr-relocation",
     "commit": "06fafae40781078d4a1f8ac02dbd928444c5a47f",
-    "record": "dag/derivations/08_spine/hypothesis_h_review/workspace_completion.json",
+    "record": "dag/derivations/08_spine/hypothesis_h_review/evidence/workspace_completion.json",
     "sha256": "52dfb82c07bb0afa18e8ec30c1df5f2e086ae0cb0f5d6b3485919a8530d178f6"
   },
   "full_workspace": {
@@ -38,7 +38,7 @@
     "scope": "Completed before the user requested Lean deferral; no further Lean build was run afterward."
   },
   "clean_h_correspondence": {
-    "receipt": "dag/derivations/integration/verification/gated_execution_receipts/current/test_engine_certificate_boundary.json",
+    "receipt": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_engine_certificate_boundary.json",
     "sha256": "6a1570b8727e2e848931895fcd9ca6d713add9807584f595c3df2bb4d57ca905",
     "commit": "479fea01b95e5edde722f5d11f9255056ebd9a01",
     "tests": 3,
@@ -92,7 +92,7 @@
     }
   },
   "predecessor_required_product_gates": {
-    "record": "dag/derivations/08_spine/hypothesis_h_review/workspace_completion.json",
+    "record": "dag/derivations/08_spine/hypothesis_h_review/evidence/workspace_completion.json",
     "all_passed": true,
     "input_closure_unchanged": true,
     "gate_commands_unchanged": true,
@@ -147,7 +147,7 @@
           "status": "VERIFIED",
           "module": "WitnessedDifference.EngineCertificateBoundary",
           "source_file": "fm/lean/WitnessedDifference/EngineCertificateBoundary.lean",
-          "receipt_file": "dag/derivations/08_spine/lean_receipts/wdp_engine_certificate_boundary_verification.json",
+          "receipt_file": "dag/derivations/08_spine/evidence/lean_receipts/wdp_engine_certificate_boundary_verification.json",
           "receipt_verified": true,
           "theorems_count": 9,
           "theorems": [
@@ -194,7 +194,7 @@
               "gate_env": [
                 "OMEGA_TEST_LEAN_MUTATIONS"
               ],
-              "receipt": "dag/derivations/integration/verification/gated_execution_receipts/current/test_engine_certificate_boundary.json",
+              "receipt": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_engine_certificate_boundary.json",
               "skipped": 0,
               "status": "MUTATION_EXECUTION_VERIFIED",
               "tests_run": 3
@@ -206,7 +206,7 @@
           "ungated_execution_evidence": "NONE_RECORDED",
           "rust_mechanization": {
             "rust_modules": [
-              "code/rust/src/spine/information/engine_obstruction_gate.rs"
+              "code/rust/math/information_theory/information/engine_obstruction_gate.rs"
             ]
           }
         },
@@ -240,21 +240,21 @@
     "all_owe_records_unchanged": true,
     "original_h_module_and_receipt_sha256": {
       "fm/lean/WitnessedDifference/FiniteCorrespondenceGate.lean": "44c5f1002333dbb269c3a08e7f944f4455a9438258727ef3588ce7c54d1c6ad7",
-      "dag/derivations/08_spine/lean_receipts/wdp_finite_correspondence_gate_verification.json": "cfbd0f6cd092349bd507c7c43f0ae66254d4202fff8d9c205cf3a51c86a09311",
+      "dag/derivations/08_spine/evidence/lean_receipts/wdp_finite_correspondence_gate_verification.json": "cfbd0f6cd092349bd507c7c43f0ae66254d4202fff8d9c205cf3a51c86a09311",
       "fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean": "e7d8e3a7b759057049bbaea97a427423810e7c7db6d0d02a4f97d5d6a41e2e8e",
-      "dag/derivations/08_spine/lean_receipts/wdp_discrete_schrodinger_refinement_verification.json": "79b9072cbac78cc8ee06c3fc644342afc7a6c7c0098297f51d02d35419e5173f",
-      "fm/lean/CayleyMengerSchlafli.lean": "1ddab1dd12a8435e066676c9ba09aa42e7ac0ce6f764f56fb0f8d57461247737",
-      "dag/derivations/08_spine/lean_receipts/wdp_cayley_menger_schlafli_verification.json": "bbe4265895be5e39c983b66c20701420cf5dabc32d41c434f6814ab4b41e7891",
+      "dag/derivations/08_spine/evidence/lean_receipts/wdp_discrete_schrodinger_refinement_verification.json": "79b9072cbac78cc8ee06c3fc644342afc7a6c7c0098297f51d02d35419e5173f",
+      "fm/lean/Math/Geometry/CayleyMengerSchlafli.lean": "1ddab1dd12a8435e066676c9ba09aa42e7ac0ce6f764f56fb0f8d57461247737",
+      "dag/derivations/08_spine/evidence/lean_receipts/wdp_cayley_menger_schlafli_verification.json": "bbe4265895be5e39c983b66c20701420cf5dabc32d41c434f6814ab4b41e7891",
       "fm/lean/Math/WitnessedDifference/CurvatureRefinement.lean": "839e80746a551a7b45a8e3aca3067e8227e79343283dd7bb9c7575c77f555900",
-      "dag/derivations/08_spine/lean_receipts/wdp_curvature_refinement_verification.json": "840bd9584731f144a324c9466c0fdac7dfba03a552e9c2d5ad1566610cc2b896",
+      "dag/derivations/08_spine/evidence/lean_receipts/wdp_curvature_refinement_verification.json": "840bd9584731f144a324c9466c0fdac7dfba03a552e9c2d5ad1566610cc2b896",
       "fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean": "c1bb13e47f80a94d29681bc703c0d54fefb8ab093cf888c54d44343bbd1ef75a",
-      "dag/derivations/08_spine/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json": "8957286fb53233a7c06254d39c5158f68b3fdfd62e1b1576ef9109dd69476283",
+      "dag/derivations/08_spine/evidence/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json": "8957286fb53233a7c06254d39c5158f68b3fdfd62e1b1576ef9109dd69476283",
       "fm/lean/WitnessedDifference/ResidueRefinement.lean": "c76a269f227e7911849ec4319b4547e37b0e98187148a67b0cc277d40c0acb08",
-      "dag/derivations/08_spine/lean_receipts/wdp_residue_refinement_verification.json": "9b54a30f68dedc40deb1f27d08ddc12151f64709112973da02405ca389ebf8e2",
-      "fm/lean/BlackHoles/HappyThreeReadings.lean": "40985534f0be7be5c6ae175dbf10db2f91ddd3ea60ea68d866b45400a336f408",
-      "dag/derivations/12_black_holes/lean_receipts/happy_three_readings_verification.json": "9e9c50b8d196af3e039a82f6b897f599902ac6d052e8e295b6e3f85882805a6c",
+      "dag/derivations/08_spine/evidence/lean_receipts/wdp_residue_refinement_verification.json": "9b54a30f68dedc40deb1f27d08ddc12151f64709112973da02405ca389ebf8e2",
+      "fm/lean/Derivations/BlackHoles/HappyThreeReadings.lean": "40985534f0be7be5c6ae175dbf10db2f91ddd3ea60ea68d866b45400a336f408",
+      "dag/derivations/12_black_holes/evidence/lean_receipts/happy_three_readings_verification.json": "9e9c50b8d196af3e039a82f6b897f599902ac6d052e8e295b6e3f85882805a6c",
       "fm/lean/WitnessedDifference/EngineObstructionGate.lean": "7ba6d32ea1f77bf257a32f17a892f692f446e40e9367f335795f5437e635df6d",
-      "dag/derivations/08_spine/lean_receipts/wdp_engine_obstruction_gate_verification.json": "dd94a1bc74751f01f914a7312f7dc7a2eabde0e654e5bb9b6fe2c525283aa5f4"
+      "dag/derivations/08_spine/evidence/lean_receipts/wdp_engine_obstruction_gate_verification.json": "dd94a1bc74751f01f914a7312f7dc7a2eabde0e654e5bb9b6fe2c525283aa5f4"
     },
     "five_notebook_variants_preserved": [
       {
@@ -428,7 +428,7 @@
     "code/rust/atpu_c5/tests/firmware_bundle.rs": "4cbe86c50b73c5da0d2e0802d71f54596b6b2092a23c22c0ae69344d97455d75",
     "code/rust/atpu_c5/tests/lean.rs": "915e463a95cb97304cba61d23b878c1320d70fbbf489742c414e03d70a22d645",
     "code/rust/autop_s2/tests/s3_support/mod.rs": "edf0640109f859b039ed8fbcb748cd72921a565726bc81074152e4956afef29f",
-    "code/rust/checks/checks_g03/src/snf_retirement.rs": "4742b59118a7aee2786db861969cb136ec207d3b327964f9689944e475d8434d",
+    "code/rust/checks/checks_g03/snf_retirement.rs": "4742b59118a7aee2786db861969cb136ec207d3b327964f9689944e475d8434d",
     "code/rust/checks/checks_g03/tests/common/mod.rs": "2138e864ffdbf6a141c0482f6c15491202ba856987d60f132b2ddb76cefcec57",
     "code/rust/checks/checks_g03/tests/test_dag_mutations.rs": "a2beb2291b7931f3e2d3833dfa95f0246921c4abda5d3e21275cab6b372804b8",
     "code/rust/checks/checks_g03/tests/test_e2e_wdp_suite.rs": "47b67fc7eda6e7f66407234aa828be2d0a614c5f37fe56921a2a5b6ec95aa0ed",
@@ -477,14 +477,14 @@
     "code/rust/checks/checks_g09/tests/test_tripartite_correspondence_audit.rs": "45634a70f7330440abc10ba33bb42703f328ca83b7d68d936e8fbe942e52b972",
     "code/rust/checks/normal_forms/tests/cochain_fixtures.rs": "60cea81d7dbf2b70186ba8e3682d6889ded70030f3db1e7874cca08c1108b86f",
     "code/rust/checks/normal_forms/tests/domain_contracts.rs": "9e4170ec1f67d8811b158ea4ce5bb8ef9269f59ffa5a835c6fd389eeb9e47cfd",
-    "code/rust/src/spine/information/engine_obstruction_gate.rs": "a4def0979d0824a59a267d3a1da4f900402b2b38b25d67a0b28dce60a1e204a1",
+    "code/rust/math/information_theory/information/engine_obstruction_gate.rs": "a4def0979d0824a59a267d3a1da4f900402b2b38b25d67a0b28dce60a1e204a1",
     "code/rust/tests/m1_starting_point_audit.rs": "142ad25ab1762ee6764f087ec941a054175b91c47bc7a2a0fc74fa16fc5a2cd8",
     "lakefile.toml": "843949152f8fbd50794d0703a1d1fa14d1e7f8e12d77cb0ffc3154279a757e85",
     "fm/lean/WitnessedDifference/EngineCertificateBoundary.lean": "aa39c6b5a6741e19e21ecc016a3d528d23e5d0e693e164101528309e1ead2f05"
   },
   "current_artifact_sha256": {
     "dag/derivation_dag.json": "2af0d22c62d39fe4a4e10d3fb16f2f04d64279cea7b3852c327e5466541d5b8d",
-    "dag/derivations/integration/verification/gated_execution_receipts/current/test_engine_certificate_boundary.json": "b45c6a6384aa4b266f3e53c4f1183ff871f079947d7dbf0095accbf3e7106ae8",
+    "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_engine_certificate_boundary.json": "b45c6a6384aa4b266f3e53c4f1183ff871f079947d7dbf0095accbf3e7106ae8",
     "dag/terms_ledger.md": "408e4ffed85bc3242ce18c2eb52cf03b51ae9a5006b0f67c4ef7a26cf2deb05f",
     "dag/test_gap_catalog.json": "62945b046475f1b04ef1dfb585b2d27a9259de2191fc6d646b21c64921dd6e5f",
     "dag/test_gap_catalog.md": "043a11eb11ce31cdf55670ccf2a9a22dcce050edcfaa82ee28437210f7c76db4",

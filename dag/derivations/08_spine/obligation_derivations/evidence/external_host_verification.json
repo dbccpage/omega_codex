@@ -18,12 +18,12 @@
   },
   "core_import_sha256": {
     "fm/lean/Math/WitnessedDifference/SingleCrossing.lean": "eb8e6f56bb8f7f2904adc90feab337ae6bf03c8eebacb6f0cf0765fe55eb8a2e",
-    "lean4/Computation/CanonicalStartWord.lean": "c2a4982e9790a2582dde2ee9ce778eb5dd327fa60190fe5f938d4430fa0f100c",
-    "lean4/Computation/KleeneDeciders.lean": "39e0d6c7a698134b56aa419284421ba6219e7dc11341f3702e608d8f449a17f3"
+    "../../../../../fm/lean/Math/Computation/CanonicalStartWord.lean": "c2a4982e9790a2582dde2ee9ce778eb5dd327fa60190fe5f938d4430fa0f100c",
+    "../../../../../fm/lean/Math/Computation/KleeneDeciders.lean": "39e0d6c7a698134b56aa419284421ba6219e7dc11341f3702e608d8f449a17f3"
   },
   "modules": {
     "ActivationReal": {
-      "source": "fm/lean/ExternalHosts/ActivationReal.lean",
+      "source": "fm/lean/Aleph/0.6.3.0.3.ActivationReal.lean",
       "sha256": "70483e54061c8cebbf4276465cca226f8a983857434fd71f079a9b1ff595647b",
       "theorem_dependencies": {
         "default_unclipped": [
@@ -97,7 +97,7 @@
       }
     },
     "FixedInterpreter": {
-      "source": "fm/lean/ExternalHosts/FixedInterpreter.lean",
+      "source": "fm/lean/Aleph/0.8.4.0.2.FixedInterpreter.lean",
       "sha256": "65f962f15c43af9d27c8a66332508a168f020857bbbccb2e2d218525ad7b6b34",
       "theorem_dependencies": {
         "machine_none": [

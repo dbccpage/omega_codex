@@ -42,17 +42,17 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Rust: `code/rust/src/three_role_gate/lib.rs`
+### Rust: `code/rust/three_role_gate/lib.rs`
 
-- file: [code/rust/src/three_role_gate/lib.rs](../../../../../../code/rust/src/three_role_gate/lib.rs)
+- file: [code/rust/three_role_gate/lib.rs](../../../../../../../../code/rust/three_role_gate/lib.rs)
 - sha256 (`bytes`): `8dd3e0d9d3cf1c30d20dfd4d86c864c2a400fd5193889dacfa56f38ebc114e2c`
 - cited in: node.source, record TFQ-2522
 - note: no test is cited for this symbol; its crate is tfqm_three_role_gate
 - counts toward the grade: yes
 
-### Rust: `code/rust/src/three_role_gate/tests/gate.rs`
+### Rust: `code/rust/three_role_gate/tests/gate.rs`
 
-- file: [code/rust/src/three_role_gate/tests/gate.rs](../../../../../../code/rust/src/three_role_gate/tests/gate.rs)
+- file: [code/rust/three_role_gate/tests/gate.rs](../../../../../../../../code/rust/three_role_gate/tests/gate.rs)
 - sha256 (`bytes`): `581bef6bbc2e12a90a351efc62e304793d0b33c32a1c29cf994c1b9099737adc`
 - cited in: node.rust, node.source, record TFQ-2522
 - check: `cd code/rust && cargo test -p tfqm_three_role_gate self_certification_sentence_is_rejected_on_three_counts`
@@ -77,9 +77,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - cited in: node.source
 - counts toward the grade: no
 
-### Documents and data: `code/rust/src/three_role_gate/fixtures/three_role_provenance_fixtures.json`
+### Documents and data: `code/rust/three_role_gate/fixtures/three_role_provenance_fixtures.json`
 
-- file: [code/rust/src/three_role_gate/fixtures/three_role_provenance_fixtures.json](../../../../../../code/rust/src/three_role_gate/fixtures/three_role_provenance_fixtures.json)
+- file: [code/rust/three_role_gate/fixtures/three_role_provenance_fixtures.json](../../../../../../../../code/rust/three_role_gate/fixtures/three_role_provenance_fixtures.json)
 - sha256 (`lf-normalised`): `bea22cced6a7a851f67ecaab5e5adbe6472a9c35e88ccd937fd0be4936793287`
 - cited in: node.source
 - counts toward the grade: yes

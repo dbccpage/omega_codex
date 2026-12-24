@@ -16,7 +16,7 @@ lean_module: "WitnessedDifference.LocalObservationCompletion"
 lean_theorems:
   - "WitnessedDifference.LocalObservationCompletion.decoder_iff"
   - "WitnessedDifference.LocalObservationCompletion.blind_observer_collision"
-rust_oracle: "code/rust/src/wdp_genesis_bridges/local_observation.rs"
+rust_oracle: "code/rust/wdp/genesis_bridges/local_observation.rs"
 test_tiers:
   unit: "code/rust/tests/port/genesis_bridges.rs"
   integration: "code/rust/tests/port/genesis_bridges.rs"

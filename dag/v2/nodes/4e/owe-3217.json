@@ -39,7 +39,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (medium value): Omega_r necessity: observation forces TwoPt iff w in {FT, TF}. Read in dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md (sha256 66f4c7706c62), sec 2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (medium value): Omega_r necessity: observation forces TwoPt iff w in {FT, TF}. Read in dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-foundation-fable.answer.md (sha256 66f4c7706c62), sec 2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "dba7239e19f050576a5fd9dee922833ca6eea2aeb5902e7efe174e3bd9fe8fa0",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

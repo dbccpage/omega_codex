@@ -115,7 +115,7 @@
     "failure_policy": "Exact input/schema gates admit positions, unit hops, matrices, flags and scalar traces before dependent operations. Paths own detached snapshots; mathematical no-witness/invalid order is distinct from malformed description and undefined parity. Cases rejects malformed/duplicate status rows. Expected input/resource/check/duplicate failures pass through evaluate/Outcome to nonzero CLI diagnostics. Cancellation and unexpected programming errors propagate; test captures/mocks restore state.",
     "operational_cost": "Positions and rational input components <=4096 bits; <=4096 simultaneous hops or trajectory samples; O(n) validation and order/witness scans, intermediate positions need at most 4097 bits. Exact holonomy is fixed 2x2 with bounded shared Gaussian components. Symbolic curvature constructs one unevaluated acos or returns a fixed integral value. Default receipt has 77 obligations.",
     "origin": {
-      "path": "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean",
+      "path": "fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean",
       "sha256": "94233fe48aa785080384879d7b92735fd6a03e7f4b90973f853c0a04b41c0bc9"
     },
     "owned_invariants": [
@@ -597,7 +597,7 @@
         "failure_policy": "Exact input/schema gates admit positions, unit hops, matrices, flags and scalar traces before dependent operations. Paths own detached snapshots; mathematical no-witness/invalid order is distinct from malformed description and undefined parity. Cases rejects malformed/duplicate status rows. Expected input/resource/check/duplicate failures pass through evaluate/Outcome to nonzero CLI diagnostics. Cancellation and unexpected programming errors propagate; test captures/mocks restore state.",
         "operational_cost": "Positions and rational input components <=4096 bits; <=4096 simultaneous hops or trajectory samples; O(n) validation and order/witness scans, intermediate positions need at most 4097 bits. Exact holonomy is fixed 2x2 with bounded shared Gaussian components. Symbolic curvature constructs one unevaluated acos or returns a fixed integral value. Default receipt has 77 obligations.",
         "origin": {
-          "path": "lean4/FoliatedFracton2Gauge.lean",
+          "path": "../../../../../../fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean",
           "sha256": "94233fe48aa785080384879d7b92735fd6a03e7f4b90973f853c0a04b41c0bc9"
         },
         "owned_invariants": [
@@ -840,7 +840,7 @@
         "failure_policy": "Exact input/schema gates admit positions, unit hops, matrices, flags and scalar traces before dependent operations. Paths own detached snapshots; mathematical no-witness/invalid order is distinct from malformed description and undefined parity. Cases rejects malformed/duplicate status rows. Expected input/resource/check/duplicate failures pass through evaluate/Outcome to nonzero CLI diagnostics. Cancellation and unexpected programming errors propagate; test captures/mocks restore state.",
         "operational_cost": "Positions and rational input components <=4096 bits; <=4096 simultaneous hops or trajectory samples; O(n) validation and order/witness scans, intermediate positions need at most 4097 bits. Exact holonomy is fixed 2x2 with bounded shared Gaussian components. Symbolic curvature constructs one unevaluated acos or returns a fixed integral value. Default receipt has 77 obligations.",
         "origin": {
-          "path": "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean",
+          "path": "fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean",
           "sha256": "94233fe48aa785080384879d7b92735fd6a03e7f4b90973f853c0a04b41c0bc9"
         },
         "owned_invariants": [

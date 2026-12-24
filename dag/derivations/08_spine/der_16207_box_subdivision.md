@@ -4,7 +4,7 @@
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** OWE-10706 is the historical obligation extended on its stated terms by the Lean module. This note records the finite census. It does not replace `locate_child`, `child_locate`, or `volume_conservation`. It does not supply a smooth metric.
 - **Counterexamples / Excluded Scope** countermodel: parent level 4 or greater. obstructs: reading the cell census as every level. countermodel: volume exponent 13 or greater. obstructs: reading the power check as every exponent. countermodel: a coordinate equal to \(2^n\). obstructs: reading an index outside the level-n grid as a cell. countermodel: an octant coordinate equal to 2. obstructs: reading a bit outside \{0, 1\} as an octant. countermodel: a limit of these refinements toward a smooth metric. obstructs: reading the integer volume identity as that limit.
-- **Lean / Rust / Receipt Pointers** [Lean](../../../lean4/WitnessedDifference/BoxSubdivision.lean) · [Rust census](../../../code/rust/src/spine/succession/box_subdivision.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/BoxSubdivision.json)
+- **Lean / Rust / Receipt Pointers** [Lean](../../../lean4/WitnessedDifference/BoxSubdivision.lean) · [Rust census](../../../code/rust/math/information_theory/succession/box_subdivision.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/BoxSubdivision.json)
 
 ## Census
 
@@ -71,11 +71,11 @@ The receipt `BoxSubdivision.json` records Lean 4.33.0. It allows `propext` and `
 
 ## Atlas summary
 
-Source: [der_16207_box_subdivision.md](../../../atlas/der_16207_box_subdivision.md).
+Source: [der_16207_box_subdivision.md](atlas_summaries/der_16207_box_subdivision.md).
 
 The Lean module `WitnessedDifference.BoxSubdivision` is unchanged. A cell at level \(n\) is a triple of coordinates in \(\mathrm{Fin}(2^n)\). An octant is a triple in \(\mathrm{Fin}\,2\). On one axis, \(\mathrm{split}(i,b)=2i+b\), the parent coordinate is the integer quotient by \(2\), and the octant bit is the remainder modulo \(2\). `locate_child` says `locate(child(parent, octant)) = (parent, octant)`. `child_locate` says `child(locate(cell)) = cell`. `volume_conservation` says \(8\cdot 8^n=8^{n+1}\), where the volume denominator is \(8^n\). The receipt allows only `propext` and `Quot.sound`.
 
-The Rust census is `code/rust/src/spine/succession/box_subdivision.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`. Coordinates, quotients, remainders, and powers stay integers. No floating value is formed. No second grid is stored.
+The Rust census is `code/rust/math/information_theory/succession/box_subdivision.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`. Coordinates, quotients, remainders, and powers stay integers. No floating value is formed. No second grid is stored.
 
 - Task: check the two round trips. Comparison class: parent levels \(n\) from \(0\) through \(3\); every coordinate triple strictly below \(2^n\); every octant in \(\{0,1\}^3\). That is \(585\) parents (\(1+8+64+512\)) and \(4680\) pairs (\(8+64+512+4096\)). The cells at levels \(1\) through \(4\) are the same count, \(4680\). Cost: one child and one locate on each pair, and one locate and one child on each of those cells. Parent level \(4\) is not a row. A coordinate equal to \(2^n\) is not a cell at level \(n\). An octant coordinate \(2\) is not an octant.
 - Task: check \(8\cdot 8^n=8^{n+1}\). Comparison class: exponents \(n\) from \(0\) through \(12\) (\(13\) exponents). Cost: one power \(8^n\), one multiplication by \(8\), one power \(8^{n+1}\), and one equality on each exponent. Exponent \(13\) is not a row.

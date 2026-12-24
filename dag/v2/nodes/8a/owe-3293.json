@@ -40,7 +40,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16810. Recovered claim (medium value): K9 L1 cochain optimum 61/12 Read in dag/derivations/integration/legacy_2026-11-10/WAVEB_REPORT.md (sha256 649ccd4638a9), B14. A check exists (code/rust/src/checks/checks_g05/src/l1_cochain_classifier.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16810. Recovered claim (medium value): K9 L1 cochain optimum 61/12 Read in dag/derivations/integration/legacy_2026-11-10/WAVEB_REPORT.md (sha256 649ccd4638a9), B14. A check exists (code/rust/checks/checks_g05/l1_cochain_classifier.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "ea441bba4d865dea1ee8d722c8a3ded26234811d80b6d0e5d5ab55353ac56e49",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

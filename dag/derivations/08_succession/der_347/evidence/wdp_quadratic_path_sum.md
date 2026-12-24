@@ -2,8 +2,8 @@
 
 Node DER-347. Lean module `WitnessedDifference.QuadraticPathSum`
 (`fm/lean/Math/WitnessedDifference/QuadraticPathSum.lean`, 18 theorems, receipt
-`dag/derivations/08_succession/lean_receipts/wdp_quadratic_path_sum_verification.json`). Rust mirror
-`code/rust/src/spine/succession/quadratic_path_sum.rs`. Spine rung 3 (Succession).
+`dag/derivations/08_succession/evidence/lean_receipts/wdp_quadratic_path_sum_verification.json`). Rust mirror
+`code/rust/math/information_theory/succession/quadratic_path_sum.rs`. Spine rung 3 (Succession).
 
 Tags used on this page: Witnessed (a Lean statement, checked in core Lean 4.33.0),
 Derived (follows from witnessed statements by a written step), Supplied (taken as input),

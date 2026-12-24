@@ -15,7 +15,7 @@ the smallest number family: `Z/n` with reduction maps.
 | Readouts | `x -> x mod d`, `1 <= d <= n` |
 | Terms | `m | n` (the reduction is a map of the family), `d | n` (the readout belongs to `Z/n`), decidable equality of readouts |
 | Resource model | table lookups per claim, cap 1,000,000; exhaustion is `unresolved`, never a pass |
-| Checker | `code/rust/src/presentation/maps_test.rs`; runner `checks_g07 --bin run_maps_test` |
+| Checker | `code/rust/presentation/maps_test.rs`; runner `checks_g07 --bin run_maps_test` |
 | Source | `fm/lean/Math/OmegaCodex/ReadoutDescent.lean` (core only, `propext` only) |
 
 A packet is refused without a negative control, without terms, with a claim not bound to a

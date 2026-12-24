@@ -4,7 +4,7 @@
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** OWE-24 is the historical obligation discharged on its stated terms by the Lean module. This note records the finite census. It does not replace `simulation_refl`, `simulation_trans`, `e1_quiet`, or `initial_prefix`.
 - **Counterexamples / Excluded Scope** countermodel: a continuation of growth, switch, or growth-and-switch. obstructs: reading the empty prefix as the only prefix of every one of the 144. countermodel: genesis mode true with the pair held, on either separated bit. obstructs: `e1_quiet` at a flip other than false. countermodel: any host event other than the empty list, and any triple of declarations. obstructs: reading this census as a list of every host's traces, and as a check of `simulation_trans` on every triple. countermodel: index 144. obstructs: a declaration outside the product enumerated by `stake_menu_transport`.
-- **Lean / Rust / Receipt Pointers** [Lean](../../../lean4/WitnessedDifference/EnginePrefixSimulation.lean) · [Rust census](../../../code/rust/src/spine/succession/engine_prefix_simulation.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/EnginePrefixSimulation.json)
+- **Lean / Rust / Receipt Pointers** [Lean](../../../lean4/WitnessedDifference/EnginePrefixSimulation.lean) · [Rust census](../../../code/rust/math/information_theory/succession/engine_prefix_simulation.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/EnginePrefixSimulation.json)
 
 ## Census
 
@@ -41,11 +41,11 @@ The receipt `EnginePrefixSimulation.json` records Lean 4.33.0 and allows `propex
 
 ## Atlas summary
 
-Source: [der_16201_engine_prefix_simulation.md](../../../atlas/der_16201_engine_prefix_simulation.md).
+Source: [der_16201_engine_prefix_simulation.md](atlas_summaries/der_16201_engine_prefix_simulation.md).
 
 The Lean module `WitnessedDifference.EnginePrefixSimulation` is unchanged. `simulation_refl` is the identity on finite event traces at each plain genesis reading. `simulation_trans` composes two such inclusions. `e1_quiet` says E1 demand of `minEngineE1` fails at mode false. `initial_prefix` says that declaration lies in the 144 and simulates into every member, because its only trace from either plain genesis root at mode false is the empty list. The Rust census does not list host event traces, and it does not scan triples, so it does not show those two statements as host-wide theorems.
 
-The Rust census is `code/rust/src/spine/succession/engine_prefix_simulation.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`. It reads the 144 declarations from `stake_menu_transport` and does not build a second engine list.
+The Rust census is `code/rust/math/information_theory/succession/engine_prefix_simulation.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`. It reads the 144 declarations from `stake_menu_transport` and does not build a second engine list.
 
 - Task: place `minEngineE1` in that product and classify its continuation. Comparison class: the 144 declarations and the four continuation modes. Cost: 144 membership comparisons and four continuation rows. The declaration occurs once, at index 0 of that order: rule E1, measure false, validity false, halt. Halt is neither a growth continuation nor a switch continuation. Index 144 is not a row.
 - Task: decide E1 demand at genesis mode false. Comparison class: both separated bits, both held-pair bits, and both plain genesis roots. Cost: four demand reads and four root-bit pairings. The label is Same on the false bit and Apart on the true bit, and neither agrees with mode false, so demand fails whether or not the pair is held. No response, growth, or switch step starts. The only prefix on those four pairings is the empty trace. The guards do not read the root.

@@ -99,7 +99,7 @@
     "failure_policy": "Cases rejects malformed status/identity and duplicate IDs. The CLI maps expected input/resource/check/duplicate failures to nonzero typed diagnostics; false mathematical cases remain named failures in the receipt. Unexpected programming errors and cancellation propagate. No persistent mutable case state or external resource is owned by the checker; test mocks/captures are context-managed.",
     "operational_cost": "Fixed 110 obligations: 92 chiral/link/onsite and 18 determinant/matrix cases. The imported support admits bounded exact rationals, fixed 8x8 determinants and one finite four-spin/two-color operator; there is no external input or unbounded search.",
     "origin": {
-      "path": "fm/lean/Math/FermionSign/FermionSignWilsonDiracGamma5.lean",
+      "path": "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignWilsonDiracGamma5.lean",
       "sha256": "ff846e497a572038d084022f188dfb1ec05affba46ff2c8c652a2c4f1cd3664e"
     },
     "owned_invariants": [
@@ -489,7 +489,7 @@
         "failure_policy": "Cases rejects malformed status/identity and duplicate IDs. The CLI maps expected input/resource/check/duplicate failures to nonzero typed diagnostics; false mathematical cases remain named failures in the receipt. Unexpected programming errors and cancellation propagate. No persistent mutable case state or external resource is owned by the checker; test mocks/captures are context-managed.",
         "operational_cost": "Fixed 110 obligations: 92 chiral/link/onsite and 18 determinant/matrix cases. The imported support admits bounded exact rationals, fixed 8x8 determinants and one finite four-spin/two-color operator; there is no external input or unbounded search.",
         "origin": {
-          "path": "lean4/FermionSignWilsonDiracGamma5.lean",
+          "path": "../../../../../../fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignWilsonDiracGamma5.lean",
           "sha256": "ff846e497a572038d084022f188dfb1ec05affba46ff2c8c652a2c4f1cd3664e"
         },
         "owned_invariants": [
@@ -661,7 +661,7 @@
         "failure_policy": "Cases rejects malformed status/identity and duplicate IDs. The CLI maps expected input/resource/check/duplicate failures to nonzero typed diagnostics; false mathematical cases remain named failures in the receipt. Unexpected programming errors and cancellation propagate. No persistent mutable case state or external resource is owned by the checker; test mocks/captures are context-managed.",
         "operational_cost": "Fixed 110 obligations: 92 chiral/link/onsite and 18 determinant/matrix cases. The imported support admits bounded exact rationals, fixed 8x8 determinants and one finite four-spin/two-color operator; there is no external input or unbounded search.",
         "origin": {
-          "path": "fm/lean/Math/FermionSign/FermionSignWilsonDiracGamma5.lean",
+          "path": "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignWilsonDiracGamma5.lean",
           "sha256": "ff846e497a572038d084022f188dfb1ec05affba46ff2c8c652a2c4f1cd3664e"
         },
         "owned_invariants": [

@@ -3,7 +3,7 @@
     {
       "content_sha256": "c2ec0c7af57953ab3c7f31d31391b465fbfe8030a1145f9dc9b5bed9dd09a81a",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/involution_primitive_WIR_PRIMITIVE_ANSWER_fable.md",
+      "path": "dag/derivations/01_pregenesis/involution_primitive_wir_primitive_answer_fable.md",
       "role": "document_reference"
     }
   ],
@@ -28,7 +28,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-704. With unordered pointings, no class containing s2 has an initial object (no_initial_unordered). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N15.",
+  "statement": "Discharged by DER-704. With unordered pointings, no class containing s2 has an initial object (no_initial_unordered). Source: dag/derivations/01_pregenesis/involution_primitive_wir_primitive_answer_fable.md (sha256 294f93197103), N15.",
   "statement_sha256": "c1eae23bc96a72748853cc86c968db67219c4acc763e684c75a48c8568d6ca73",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

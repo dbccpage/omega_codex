@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Boundary matrices alone do not determine a cup product; without a supplied cellular diagonal the Pontryagin pairing is UNSUPPORTED_MISSING_CUP_PRODUCT_CARRIER and stays absent. Legacy source: workflows/wf18_dossier_replay_campaign/pilots/pilot_0000191/misc/source/notes/demo_9/9_demo.md. Listed in the legacy claim map legacy_2026-11-10/PFP-54.map.json as PFP-54/cup-product-not-determined; main carries only a special case or weaker form (code/rust/src/checks/checks_g06/src/dossier_homology.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): Boundary matrices alone do not determine a cup product; without a supplied cellular diagonal the Pontryagin pairing is UNSUPPORTED_MISSING_CUP_PRODUCT_CARRIER and stays absent. Legacy source: workflows/wf18_dossier_replay_campaign/pilots/pilot_0000191/misc/source/notes/demo_9/9_demo.md. Listed in the legacy claim map legacy_2026-11-10/PFP-54.map.json as PFP-54/cup-product-not-determined; main carries only a special case or weaker form (code/rust/checks/checks_g06/dossier_homology.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "629eaa087a6e63d79d94cd686f26507ceb0b1d184cff9fb3cba5fa6c46295995",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

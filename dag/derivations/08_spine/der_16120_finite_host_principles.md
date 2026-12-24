@@ -4,7 +4,7 @@
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** DER-400 supplies the excluded-middle and Boolean-comprehension prices. DER-402 supplies unique choice and the enumerated Boolean table. This node records finite selection, the three-world fork, and the diagonal on the census below. It does not discharge OWE-200.
 - **Counterexamples / Excluded Scope** countermodel: the empty relation on `Fin 1` relates the only index to no value, so the least-index search stops. obstructs: `finite_selection` without totality. countermodel: `n = 5`, and any codomain other than `Fin n`, is outside the listed relations. obstructs: reading the census as `finite_selection` for every `n` and every codomain. countermodel: a decided bit on `Fin n` already has a Boolean table. obstructs: `finite_comprehension_iff_em` for every proposition. countermodel: the atom holds at `left` and fails at `right`, and access from `left` does not reach `root`. obstructs: a persistent Boolean reading of the atom, and both excluded middle and weak excluded middle at `root`. countermodel: program index `8` is not a row of the table, and the eight cells are concrete bits. obstructs: `diagonal_untracked` for every program, and `diagonal_total_unique` without its excluded-middle premise. The sound interpretation in the relevant separating models is not supplied. obstructs: closing OWE-200.
-- **Lean / Rust / Receipt Pointers** [Lean](../../../lean4/WitnessedDifference/FiniteHostPrinciples.lean) · [Rust census](../../../code/rust/src/spine/succession/finite_host_principles.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](evidence/lean_receipts/der_16120.json)
+- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/Math/WitnessedDifference/FiniteHostPrinciples.lean) · [Rust census](../../../code/rust/math/information_theory/succession/finite_host_principles.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](evidence/lean_receipts/der_16120.json)
 
 ## Census
 
@@ -22,7 +22,7 @@ The receipt `der_16120.json` records Lean 4.33.0, allows `propext` and `Quot.sou
 
 ## Atlas summary
 
-Source: [der_16120_finite_host_principles.md](../../../atlas/der_16120_finite_host_principles.md).
+Source: [der_16120_finite_host_principles.md](atlas_summaries/der_16120_finite_host_principles.md).
 
 The Lean module `WitnessedDifference.FiniteHostPrinciples` states ten results and no others. The Lean file is unchanged.
 
@@ -34,7 +34,7 @@ The Lean module `WitnessedDifference.FiniteHostPrinciples` states ten results an
 
 `diagonal_untracked` says that no tracked Boolean function graphs the diagonal of `returnsTrue`. `diagonal_total_unique` says that excluded middle makes that diagonal total and single-valued at each input. The census does not take that premise and does not range over every program.
 
-The Rust census is `code/rust/src/spine/succession/finite_host_principles.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
+The Rust census is `code/rust/math/information_theory/succession/finite_host_principles.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
 
 - Task: decide whether a total relation on `Fin n` has a section. Comparison class: every subset of `Fin n × Fin n`, for `n` from `0` through `4`. Cost: the number of domain indices read while building one least-index section. There are `2^{n^2}` relations and `(2^n - 1)^n` total ones: `1`, `1`, `9`, `343`, and `50625`. Each total relation gets the least related value at each index. A row with no value does not get a section. `n = 5` is not scanned, and neither is an arbitrary codomain. The Lean statement for every `n` and every codomain stays with Lean.
 - Task: decide access, atom monotonicity, excluded middle at the root, weak excluded middle at the root, and whether one Boolean reading of the atom persists. Comparison class: `root`, `left`, and `right`, all nine access pairs, and both Boolean values. Cost: three worlds. Access holds when the source is the root or the two worlds are equal. The atom holds only at `left`. It stays at `left` and does not move to `root` or `right`. Negation of the atom fails at the root and at the left leaf, and holds at the right leaf, so both excluded middle and weak excluded middle fail at the root. `true` disagrees with the atom at `right`. `false` disagrees at `left`.

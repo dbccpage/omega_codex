@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24556. Recovered claim (low value): The hint step preserves the protected boundary and is admitted; no second hint step applies and the result is normal (step_is_admitted, no_second_step, hint_normal_after_step). Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean (sha256 9b72555b1c3d), step_is_admitted, no_second_step. A check exists (woland/ConcretePromptRewrite.lean:no_second_step) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-24556. Recovered claim (low value): The hint step preserves the protected boundary and is admitted; no second hint step applies and the result is normal (step_is_admitted, no_second_step, hint_normal_after_step). Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean (sha256 9b72555b1c3d), step_is_admitted, no_second_step. A check exists (woland/ConcretePromptRewrite.lean:no_second_step) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "e39275fd2686d4d1bc6d03322d1065dd4e6ea4433e8e5d821cfdec4d5d833592",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

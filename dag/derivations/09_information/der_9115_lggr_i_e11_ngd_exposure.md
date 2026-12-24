@@ -16,7 +16,7 @@ A separate bridge transports the existing Omega `ngd_le_local_passes` theorem th
 
 ## Independent Rust and actual Lean execution
 
-The [Rust kernel](../../../code/rust/src/spine/information/lggr_ngd_exposure.rs) counts local, LGG and NGD by separate Boolean predicates. It checks local count against list size, additive decomposition and arithmetic overflow for supplied count records. These arithmetic checks alone do not identify an actual trace list; a balanced but false record is explicitly retained as a negative example for that inference.
+The [Rust kernel](../../../code/rust/math/information_theory/information/lggr_ngd_exposure.rs) counts local, LGG and NGD by separate Boolean predicates. It checks local count against list size, additive decomposition and arithmetic overflow for supplied count records. These arithmetic checks alone do not identify an actual trace list; a balanced but false record is explicitly retained as a negative example for that inference.
 
 Conditional NGD returns no rate when the local count is zero. Positive local counts yield an exact rational NGD/local value in [0,1]. These values are cross-checked against E1 on every nonempty sample. Tests cover all eight Boolean triples, empty input, positive/zero exposure, the distinction between undefined and zero rate, cancellation, reversal, duplicate multiplicity, invalid records and machine extrema.
 

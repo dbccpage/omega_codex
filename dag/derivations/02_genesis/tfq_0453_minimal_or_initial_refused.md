@@ -30,8 +30,8 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean::WitnessedDifference.WdpBatch7.no_hom_from_self_loop_to_strict_clock`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean::WitnessedDifference.WdpBatch7.stuttered_adequate_process_not_state_minimal`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch7.lean::WitnessedDifference.WdpBatch7.no_hom_from_self_loop_to_strict_clock`](../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch7.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch7.lean::WitnessedDifference.WdpBatch7.stuttered_adequate_process_not_state_minimal`](../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch7.lean)
 - [`lean4/GenesisProcessComparison.lean::GenesisProcessComparison.all_words_agree`](../../../lean4/GenesisProcessComparison.lean)
 - [`lean4/GenesisProcessComparison.lean::GenesisProcessComparison.all_words_minimum_size`](../../../lean4/GenesisProcessComparison.lean)
 - [`lean4/GenesisProcessComparison.lean::GenesisProcessComparison.no_clock_hom_of_self_loop`](../../../lean4/GenesisProcessComparison.lean)

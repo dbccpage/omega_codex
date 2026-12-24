@@ -14,7 +14,7 @@ ledger_rows:
 lean_module: "WitnessedDifference.BehavioralQuotient"
 lean_theorems:
   - "WitnessedDifference.BehavioralQuotient.greatest_invariant_relation"
-rust_oracle: "code/rust/src/presentation/observers/behavioral.rs"
+rust_oracle: "code/rust/presentation/observers/behavioral.rs"
 test_tiers:
   unit: "code/rust/tests/presentation/observers.rs"
   integration: "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
@@ -29,14 +29,14 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **UUID**: `6a969a37-34b0-5ebb-afd4-2c1b3e6ae684`  
 > **Parent Derivation(s)**: TFQ-0540  
 > **Lean 4 Correspondence**: `WitnessedDifference.BehavioralQuotient` (`fm/lean/BehavioralQuotient.lean`)  
-> **Rust mirror**: [behavioral.rs](../../../code/rust/src/presentation/observers/behavioral.rs)
+> **Rust mirror**: [behavioral.rs](../../../code/rust/presentation/observers/behavioral.rs)
 
 ---
 
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope
-This source record maps the greatest-invariant-relation clause of WDP-CH03-O01 to `greatest_invariant_relation`. [Archived Appendix I.1](../../../atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/witnessed_difference_programme.md#i1-greatest-behavioral-congruence-and-minimal-quotient)
+This source record maps the greatest-invariant-relation clause of WDP-CH03-O01 to `greatest_invariant_relation`. [Archived Appendix I.1](../../../atlas/ANA-004-WDP/paper.md#i1-greatest-behavioral-congruence-and-minimal-quotient)
 
 ### 1.2 Formal Mathematical Statement
 This retention packet traces the greatest-relation clause of WDP-CH03-O01. With supplied total labelled updates and an exact readout, agreement after every finite word is the greatest readout-respecting update-invariant relation, by WitnessedDifference.BehavioralQuotient.greatest_invariant_relation. DER-39 records the associated minimal quotient and comparison theorems.
@@ -69,7 +69,7 @@ The [Lean verification receipt](evidence/lean_receipts/wdp_behavioral_quotient_v
 ## §3. Computational Complexity / Mechanics
 
 ### 3.1 Implementation
-[The Rust Moore machine](../../../code/rust/src/presentation/observers/behavioral.rs) uses exact readouts and dense deterministic transition tables. It constructs the stable partition, quotient and comparison map.
+[The Rust Moore machine](../../../code/rust/presentation/observers/behavioral.rs) uses exact readouts and dense deterministic transition tables. It constructs the stable partition, quotient and comparison map.
 
 ### 3.2 Algorithmic Complexity
 Each implemented round groups states by their exact readout and the blocks of their successors under the supplied contexts. Strict refinements in the finite Rust table can only increase the block count. The Lean stabilization-correctness theorem takes one-step stability as a premise.

@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Legacy reifyUntagged_eq_occurrence does not transfer to the new ladder. Read in dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md (sha256 82e5724d99e5), body. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): Legacy reifyUntagged_eq_occurrence does not transfer to the new ladder. Read in dag/derivations/01_pregenesis/foundation_notes_occurrence_ladder.md (sha256 82e5724d99e5), body. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "166df50e4af89796b6f94d64b0ade54245ce571565271b750a6901598f3d25fe",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

@@ -37,13 +37,13 @@ Cited KitaevHoneycombCore.lean::kitaev_honeycomb_exact_majorana_solution does no
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.flux_involution`
-- `fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.hopping_involution`
-- `fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.flux_commutes_hopping`
-- `fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.project_commutes_hopping`
-- `fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.sector_decomposition`
-- `fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.restricted_hopping`
-- `fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.sectors_distinct`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.flux_involution`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.hopping_involution`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.flux_commutes_hopping`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.project_commutes_hopping`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.sector_decomposition`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.restricted_hopping`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.sectors_distinct`
 
 ### Rust Certifiers
 - *none*

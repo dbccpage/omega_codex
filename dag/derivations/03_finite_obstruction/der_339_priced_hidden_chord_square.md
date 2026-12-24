@@ -13,7 +13,7 @@ lean_theorems:
   - "cheapest_adaptive_policy"
   - "adaptiveOpt_eq_cheapest"
   - "equal_unit_total_optimum"
-rust_oracle: "code/rust/checks/checks_g08/src/chord_square.rs"
+rust_oracle: "code/rust/checks/checks_g08/chord_square.rs"
 test_tiers:
   unit: "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs"
   integration: "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs"

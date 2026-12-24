@@ -29,7 +29,7 @@ In accordance with strict constructive principles:
 - [`lean4/EffectFrameBusch.lean`](../../lean4/)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`code/rust/src/wdp/lib.rs`](../../code/rust/src/)
+- [`code/rust/wdp/lib.rs`](../../code/rust/src/)
 - [`absent: no local rust twin located for external:sha256:e7de14f3a7ac549411872b110b09968dc2178ab76ed8099b8871e949a9d69b7a`](../../code/rust/src/)
 
 ---

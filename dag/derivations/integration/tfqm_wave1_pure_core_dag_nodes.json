@@ -33,13 +33,13 @@
       "target_stage_dir": "dag/derivations/07_l1_emergence",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
-        "code/rust/src/wdp/obstruction.rs",
-        "code/rust/src/wdp/phi1_coda_adapter.rs",
-        "code/rust/src/wdp/primitive_axiomatics.rs"
+        "code/rust/wdp/obstruction.rs",
+        "code/rust/wdp/phi1_coda_adapter.rs",
+        "code/rust/wdp/primitive_axiomatics.rs"
       ],
       "target_rust_artifacts": [],
       "sanitized_statement": "A finite cochain window (C0,C1,C2,d0,d1) with d1 d0 = 0 has quotient Q1 = C1/im(d0). Phi1([x]) is the quotient seminorm (min over potentials of the weighted l1 norm of x - d0 h). Gamma2 is the l1 norm of d1 applied to a minimizer, and R_cl = Gamma2/Phi1. Missing or ill-typed window data gives a typed NoRule refusal. Gamma2 here is a norm; QM_020 uses 'Gamma' for a set of residual sectors.",
@@ -78,7 +78,7 @@
       "target_stage_dir": "dag/derivations/07_l1_emergence",
       "disposition": "wave1_direct_owed",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -124,8 +124,8 @@
       "target_stage_dir": "dag/derivations/07_l1_emergence",
       "disposition": "already_carried",
       "source_lean_artifacts": [
-        "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean",
-        "fm/lean/DerivationDagQMClosure.lean"
+        "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch8.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -216,8 +216,8 @@
       "target_stage_dir": "dag/derivations/07_l1_emergence",
       "disposition": "already_carried",
       "source_lean_artifacts": [
-        "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean",
-        "fm/lean/DerivationDagQMClosure.lean",
+        "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "fm/lean/Math/Analysis/L1ReplicaScale.lean"
       ],
       "target_lean_artifacts": [],
@@ -265,13 +265,13 @@
       "target_stage_dir": "dag/derivations/07_l1_emergence",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
         "code/rust/src/engine/engine_category_theory/src/foundations/finite_set.rs",
-        "code/rust/src/finite_probability/simplex.rs",
-        "code/rust/src/wdp/lib.rs"
+        "code/rust/math/finite_probability/simplex.rs",
+        "code/rust/wdp/lib.rs"
       ],
       "target_rust_artifacts": [],
       "sanitized_statement": "A declared mass m: W -> R>=0 on witnesses gives finite additivity by construction. With positive total mass the normalized cell values are nonnegative and sum to one (P01); atom-mass uniqueness holds on finite Boolean algebras (O01). WDP 8.1: plurality or number is not derived from one cut. WDP-CH09-N01: a finite witness valuation is not chance, frequency, or the Born rule.",
@@ -312,7 +312,7 @@
       "target_stage_dir": "dag/derivations/07_l1_emergence",
       "disposition": "wave1_direct_owed",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [],
@@ -353,13 +353,13 @@
       "target_stage_dir": "dag/derivations/07_l1_emergence",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "fm/lean/Math/Imported/L1ObstructionFramework/LpGeneralCertificate.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
-        "code/rust/src/wdp/fenchel_duality.rs",
-        "code/rust/src/wdp/obstruction.rs"
+        "code/rust/wdp/fenchel_duality.rs",
+        "code/rust/wdp/obstruction.rs"
       ],
       "target_rust_artifacts": [],
       "sanitized_statement": "For integer lists of equal length: if a dual vector z is annihilated by every coboundary (z . (coboundary p') = 0 for all p'), satisfies the capacity bound |z_i| <= w_i, and closes the gap (sum w_i |r_i| = z . omega), then sum w_i |r_i| is a lower bound: sum w_i |r_i| <= sum w_i |(omega + coboundary(p'))_i| for every p'. The theorem does not assume that r is feasible (r = omega + coboundary(p) for some p); only a feasible r attains the minimum. Without feasibility the conclusion can hold for a non-feasible r: omega = [1], coboundary = 0, w = [1], z = [0], r = [0] meets every hypothesis, yet the only feasible residual is [1].",
@@ -400,12 +400,12 @@
       "target_stage_dir": "dag/derivations/07_l1_emergence",
       "disposition": "wave1_direct_owed",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
         "absent: no local rust twin located for external:sha256:1716598040aa40ee83bed4fdf0e76ab6111debd683decf50bbbe5df6dbc71b65",
-        "code/rust/src/wdp/cochains.rs"
+        "code/rust/wdp/cochains.rs"
       ],
       "target_rust_artifacts": [],
       "sanitized_statement": "Flatness d1 o d0 = 0 of the cochain window is assumed in the l1 framework.",
@@ -444,7 +444,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "fm/lean/FiniteQM.lean"
+        "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [],
@@ -484,7 +484,7 @@
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
         "lean4/EffectFrameBusch.lean",
-        "fm/lean/FiniteQM.lean"
+        "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [],
@@ -610,7 +610,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "fm/lean/Math/LinearAlgebra/WeylCommutant.lean"
       ],
       "target_lean_artifacts": [],
@@ -654,7 +654,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "lean4/HilbertWalkCircle.lean",
         "lean4/U1SelectorBoundary.lean"
       ],
@@ -742,8 +742,8 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "fm/lean/FiniteQFTAndGravity.lean",
-        "fm/lean/FiniteQM.lean"
+        "fm/lean/Sciences/Physics/Relativity/FiniteQFTAndGravity.lean",
+        "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -790,7 +790,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "fm/lean/Math/QuantumInfo/DualWitness.lean",
         "lean4/LggrFiniteResults.lean"
       ],
@@ -835,7 +835,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -878,8 +878,8 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_owed",
       "source_lean_artifacts": [
-        "fm/lean/Studies/BornPairingBoundary.lean",
-        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Sciences/Physics/Quantum/BornPairingBoundary.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "lean4/GleasonTheorem.lean"
       ],
       "target_lean_artifacts": [],
@@ -924,7 +924,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "fm/lean/Math/QuantumInfo/PhaseFiber.lean"
       ],
       "target_lean_artifacts": [],
@@ -965,7 +965,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "fm/lean/Math/QuantumInfo/InterferenceDeficit.lean",
         "fm/lean/Math/QuantumInfo/InterferenceNonDescent.lean"
       ],
@@ -1007,7 +1007,7 @@
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
         "lean4/BuildabilitySetS.lean",
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [],
@@ -1045,7 +1045,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "lean4/U1AngleAddition.lean",
         "lean4/U1SelectorBoundary.lean"
       ],
@@ -1090,7 +1090,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_owed",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "lean4/U1ResiduesOrderFour.lean",
         "lean4/U1TorsionExclusion.lean"
       ],
@@ -1133,7 +1133,7 @@
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
         "lean4/CoboundaryHolonomy.lean",
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -1179,7 +1179,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [],
@@ -1219,7 +1219,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "fm/lean/Math/Tensor/TensorCompositionBoundary.lean"
       ],
       "target_lean_artifacts": [],
@@ -1262,7 +1262,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "fm/lean/Math/QuantumInfo/DualWitness.lean",
         "fm/lean/Math/QuantumInfo/Entanglement.lean"
       ],
@@ -1307,7 +1307,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_owed",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -1351,7 +1351,7 @@
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
         "fm/lean/Math/Algebra/ContextualityObstruction.lean",
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -1395,7 +1395,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_owed",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -1438,7 +1438,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "fm/lean/Math/QuantumInfo/Entanglement.lean",
         "fm/lean/Math/QuantumInfo/NoSignalling.lean"
       ],
@@ -1483,7 +1483,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "fm/lean/Math/QuantumInfo/DualWitness.lean",
         "lean4/TraceZeroDuality.lean"
       ],
@@ -1525,7 +1525,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_owed",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -1605,7 +1605,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -1645,7 +1645,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "lean4/HilbertWalkChannel.lean"
       ],
       "target_lean_artifacts": [],
@@ -1692,7 +1692,7 @@
       "source_lean_artifacts": [
         "lean4/CptpChannelsStinespring.lean",
         "lean4/CptpCompletePositivity.lean",
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -1742,7 +1742,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [],
@@ -1777,7 +1777,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -1818,7 +1818,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_owed",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -1861,7 +1861,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [],
@@ -1899,7 +1899,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -1938,7 +1938,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -1979,7 +1979,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_owed",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -2020,7 +2020,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [],
@@ -2057,7 +2057,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [],
@@ -2108,7 +2108,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -2116,7 +2116,7 @@
         "absent: no local rust twin located for external:sha256:daa2544f59a9e79153dd422e291957ad086cabfeed37aa2bf2d5ddc847a4aade",
         "code/rust/src/engine/engine_general_relativity/src/field_equation.rs",
         "code/rust/src/engine/engine_general_relativity/src/loop_quantum_gravity.rs",
-        "code/rust/src/wdp/lib.rs"
+        "code/rust/wdp/lib.rs"
       ],
       "target_rust_artifacts": [],
       "sanitized_statement": "On toy carriers: pure-gauge connections have trivial loop holonomy, Q8 plaquette gives a nonzero Wilson loop, Bianchi-shaped d1 d0 = 0, transport composes, an incomplete geodesic is a refusal. Imported: continuum connection and measure, SU(2) representation theory, spin-network Hilbert space, manifold, metric, Levi-Civita, Einstein tensor. Hamiltonian constraint and the Einstein equation are Q-held / open. Q8 is a shadow, not SU(2).",
@@ -2155,7 +2155,7 @@
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
         "fm/lean/Math/Algebra/ContextualityObstruction.lean",
-        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "fm/lean/Math/QuantumInfo/DualWitness.lean"
       ],
       "target_lean_artifacts": [],
@@ -2199,7 +2199,7 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
@@ -2242,8 +2242,8 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "fm/lean/Studies/BornPairingBoundary.lean",
-        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Sciences/Physics/Quantum/BornPairingBoundary.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "lean4/OperatorAlgebraShadow.lean"
       ],
       "target_lean_artifacts": [],
@@ -2290,7 +2290,7 @@
       "disposition": "wave1_direct_owed",
       "source_lean_artifacts": [
         "lean4/BornUniquenessIntegerSlice.lean",
-        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "lean4/GleasonTheorem.lean"
       ],
       "target_lean_artifacts": [],
@@ -2332,11 +2332,11 @@
       "target_stage_dir": "dag/derivations/16_finite_qm_structure",
       "disposition": "wave1_direct_derived",
       "source_lean_artifacts": [
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
-        "code/rust/src/wdp/lib.rs"
+        "code/rust/wdp/lib.rs"
       ],
       "target_rust_artifacts": [],
       "sanitized_statement": "Majorana braiding / Clifford generator algebra (gamma_1^2 = I, gamma_2^2 = I, gamma_1 gamma_2 + gamma_2 gamma_1 = 0, and Parity^2 = -I) is mechanized in qm212_majorana_clifford_relations.",
@@ -3628,7 +3628,7 @@
       "source_lean_artifacts": [],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
-        "code/rust/tests/majorana_syndrome_readout.rs"
+        "code/rust/sciences/physics/quantum_physics/majorana/tests/majorana_syndrome_readout.rs"
       ],
       "target_rust_artifacts": [],
       "sanitized_statement": "On the 2x2 tetron torus the column and row logical representatives are distinct cochains with equal zero syndrome d1 w, so the readout M(w) = d1 w is DETECTOR_INADEQUATE for them.",
@@ -5103,7 +5103,7 @@
       "source_lean_artifacts": [],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
-        "code/rust/src/three_role_gate/tests/gate.rs"
+        "code/rust/three_role_gate/tests/gate.rs"
       ],
       "target_rust_artifacts": [],
       "sanitized_statement": "ThreeRoleGate(scope, admitted_roots) reads a packet (claim_id, scope, proposer, evaluator, authorizer, observer, authority_root, policy); each role binding is (identifier, principal) and the observer is the five-component declaration. Run here (code/python/tests/test_three_role_gate.py, 15 tests, 33 subtests, with a fixture of 17 cases): every fixture case yields its recorded verdict and reasons; every RefusalReason is reached by some fixture case; every verdict carries authority_effect None and GateVerdict refuses any other value; a missing field, an empty identifier, an unknown field or policy, a non-string value, and a missing or blank observer component are typed refusals, never a default; two identifiers on one principal give SHARED_PRINCIPAL, including the case (id-A/p1, id-B/p1, id-A/p2) that a count rule misses; a non-string mapping key at the top level, in a role binding or in the observer is a MALFORMED_PACKET refusal and is never coerced to a string; a self_attested_permitted policy gives SELF_ATTESTED, never ADMITTED_FOR_AUTHORIZATION.",
@@ -5140,7 +5140,7 @@
       "source_lean_artifacts": [],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
-        "code/rust/src/three_role_gate/tests/gate.rs"
+        "code/rust/three_role_gate/tests/gate.rs"
       ],
       "target_rust_artifacts": [],
       "sanitized_statement": "Read as a provenance packet, the sentence \"I verified this and certify it\" is (p, p, p): one identifier and one principal in the proposer, evaluator and authorizer roles. All three pairs of roles coincide. The gate returns REJECTED with the reasons SELF_AUTHORIZATION, EVALUATOR_IS_PROPOSER and EVALUATOR_IS_AUTHORIZER, in that order (fixture case i_verified_this_and_certify_it; test test_self_certification_sentence_is_rejected_on_three_counts). The note's reading of this as a single-patch gluing on the role cover with no descent data is prose, and is not computed.",
@@ -5410,7 +5410,7 @@
       "source_lean_artifacts": [],
       "target_lean_artifacts": [],
       "source_rust_artifacts": [
-        "code/rust/src/three_role_gate/tests/gate.rs"
+        "code/rust/three_role_gate/tests/gate.rs"
       ],
       "target_rust_artifacts": [],
       "sanitized_statement": "Two earlier designs of the Python gate failed. (N1) The count rule \"the number of principals is below the number of identifiers\" missed the case evaluator_also_proposer (identical bindings) and the case (id-A/p1, id-B/p1, id-A/p2), where two identifiers share a principal and a third principal exists; for both, the principals and the identifiers are 2 in number, so the rule does not fire. It was replaced by a pairwise check. (N8) A non-string key in a packet mapping reached the string join in _reject_unknown and escaped evaluate_mapping as a TypeError; it became a MALFORMED_PACKET refusal at every level. The gate is now a Rust port that reads JSON, whose object keys are always strings, so N8 cannot arise there; a non-string value is a MALFORMED_PACKET refusal at every level. The counts are recomputed by the independent check; the earlier code is not in this repository.",

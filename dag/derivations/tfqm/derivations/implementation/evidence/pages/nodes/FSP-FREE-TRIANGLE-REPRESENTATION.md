@@ -42,14 +42,14 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `atlas/archive/papers/core/fsp/lean4/FrustratedSpectrumObstruction.lean`
+### Lean: `atlas/ANA-320-FSP/lean4/FrustratedSpectrumObstruction.lean`
 
-- file: [atlas/archive/papers/core/fsp/lean4/FrustratedSpectrumObstruction.lean](../../../../../../atlas/archive/papers/core/fsp/lean4/FrustratedSpectrumObstruction.lean)
+- file: [atlas/ANA-320-FSP/lean4/FrustratedSpectrumObstruction.lean](../../../../../../../../atlas/ANA-320-FSP/lean4/FrustratedSpectrumObstruction.lean)
 - sha256 (`bytes`): `85c88263bbce28035a35b9282b747a7e97959c514a66c3c49fa770d5db49f6cd`
 - cited in: node.lean, record TFQ-1191
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_fermion_sign.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_fermion_sign.json) (module `papers.core.fsp.lean4.FrustratedSpectrumObstruction`): recorded sha256 `85c88263bbce28035a35b9282b747a7e97959c514a66c3c49fa770d5db49f6cd` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
-- check: `cd lean4 && lake build   # the library that contains atlas/archive/papers/core/fsp/lean4/FrustratedSpectrumObstruction.lean`
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_fermion_sign.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_fermion_sign.json) (module `papers.core.fsp.lean4.FrustratedSpectrumObstruction`): recorded sha256 `85c88263bbce28035a35b9282b747a7e97959c514a66c3c49fa770d5db49f6cd` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
+- check: `cd lean4 && lake build   # the library that contains atlas/ANA-320-FSP/lean4/FrustratedSpectrumObstruction.lean`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
 |---|---|---|---|---|---|
@@ -60,7 +60,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Rust: `code/rust/tests/fsp_euler_paths.rs`
 
-- file: [code/rust/tests/fsp_euler_paths.rs](../../../../../../code/rust/tests/fsp_euler_paths.rs)
+- file: [code/rust/tests/fsp_euler_paths.rs](../../../../../../../../code/rust/tests/fsp_euler_paths.rs)
 - sha256 (`bytes`): `d5ae9ab016d0ae8d3bc9d139ab844b8a6ab882922a41133699d569b8957db8dd`
 - cited in: node.rust, record TFQ-1191
 - check: `cd code/rust && cargo test -p theory_of_finite_qm --test fsp_euler_paths free_triangle_has_six_unpairable_negative_paths`
@@ -87,7 +87,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1191_fsp_free_triangle_representation.md`
 
-- file: [dag/derivations/26_fsp/tfq_1191_fsp_free_triangle_representation.md](../../../../../../dag/derivations/26_fsp/tfq_1191_fsp_free_triangle_representation.md)
+- file: [dag/derivations/26_fsp/tfq_1191_fsp_free_triangle_representation.md](../../../../../../26_fsp/tfq_1191_fsp_free_triangle_representation.md)
 - sha256 (`lf-normalised`): `7ee935442034b20fc42963ae9edd42b92b62c94e0949ece2d713378590ec39b2`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1191

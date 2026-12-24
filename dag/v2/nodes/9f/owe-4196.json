@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Rust: Hopcroft uses 0.36% of radix ops at N=1024 on deep chains Read in dag/derivations/integration/benchmarks/2026-11-14_hyp_b1_quotient/README.md (sha256 40c94d3f2b17), results. A check exists (code/rust/src/checks/checks_g07/src/bin/bench_behavioral_quotient.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): Rust: Hopcroft uses 0.36% of radix ops at N=1024 on deep chains Read in dag/derivations/integration/benchmarks/2026-11-14_hyp_b1_quotient/README.md (sha256 40c94d3f2b17), results. A check exists (code/rust/checks/checks_g07/bin/bench_behavioral_quotient.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "7d2de5f124f1227e7e1cfeecf1f5a20ae20aa3da2dfe41297cb5b93521becac4",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

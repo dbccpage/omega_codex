@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16732. Recovered claim (low value): multi_loop_two_complex_cup_product_and_hodge_harmonic_kernel_audit: Multi-loop 2-complex 2-cochain cup-product and discrete Hodge-Laplacian harmonic kernel audit: 1. Multi-loop Hodge orthogonality and zero right-factor cup annihilation: - On K = T_filled ⊔ T_unfilled, any exact gradient g = (g0, g1, Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L3401. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.multi_loop_two_complex_cup_product_and_hodge_harmonic_kernel_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16732. Recovered claim (low value): multi_loop_two_complex_cup_product_and_hodge_harmonic_kernel_audit: Multi-loop 2-complex 2-cochain cup-product and discrete Hodge-Laplacian harmonic kernel audit: 1. Multi-loop Hodge orthogonality and zero right-factor cup annihilation: - On K = T_filled ⊔ T_unfilled, any exact gradient g = (g0, g1, Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L3401. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.multi_loop_two_complex_cup_product_and_hodge_harmonic_kernel_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "a2d8be5dd2ed8440ea6643bfdd4c49e5201a84fcee5641f81d458f7539079ff9",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

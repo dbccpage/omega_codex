@@ -1,7 +1,7 @@
 [
   {
     "identity": "matrix-frozen",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "@dataclass(frozen=True, slots=True, init=False)",
     "after": "@dataclass(frozen=False, slots=True, init=False)",
     "tests": [
@@ -10,7 +10,7 @@
   },
   {
     "identity": "matrix-row-limit",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "sequence(value, \"matrix\", maximum=64)",
     "after": "sequence(value, \"matrix\", maximum=65)",
     "tests": [
@@ -19,7 +19,7 @@
   },
   {
     "identity": "matrix-column-limit",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "sequence(outer[0], \"matrix row\", maximum=64)",
     "after": "sequence(outer[0], \"matrix row\", maximum=65)",
     "tests": [
@@ -28,7 +28,7 @@
   },
   {
     "identity": "matrix-entry-admission",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "rational(x, \"matrix entry\")",
     "after": "Fraction(x)",
     "tests": [
@@ -37,7 +37,7 @@
   },
   {
     "identity": "matrix-row-snapshot",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "object.__setattr__(self, \"rows\", rows)",
     "after": "object.__setattr__(self, \"rows\", value)",
     "tests": [
@@ -46,7 +46,7 @@
   },
   {
     "identity": "matrix-integer-admission",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "return cls(integer_matrix(value))",
     "after": "return cls(value)",
     "tests": [
@@ -55,7 +55,7 @@
   },
   {
     "identity": "matrix-flat-order",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "return cls(((a, b), (c, d)))",
     "after": "return cls(((a, c), (b, d)))",
     "tests": [
@@ -64,7 +64,7 @@
   },
   {
     "identity": "identity-diagonal",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "int(i == j)",
     "after": "int(i != j)",
     "tests": [
@@ -73,7 +73,7 @@
   },
   {
     "identity": "identity-size-domain",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "integer(dimension, \"matrix dimension\", 1, 64)",
     "after": "int(dimension)",
     "tests": [
@@ -82,7 +82,7 @@
   },
   {
     "identity": "matrix-shape-fence",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "if self.shape != expected:",
     "after": "if False:",
     "tests": [
@@ -91,7 +91,7 @@
   },
   {
     "identity": "integer-export-domain",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "if any(x.denominator != 1 for row in self.rows for x in row):",
     "after": "if False:",
     "tests": [
@@ -100,7 +100,7 @@
   },
   {
     "identity": "integer-export-value",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "tuple(x.numerator for x in row)",
     "after": "tuple(x.denominator for x in row)",
     "tests": [
@@ -109,7 +109,7 @@
   },
   {
     "identity": "matrix-add-sign",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "tuple(a + b for a, b in zip(left, right))",
     "after": "tuple(a - b for a, b in zip(left, right))",
     "tests": [
@@ -118,7 +118,7 @@
   },
   {
     "identity": "matrix-negation",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "tuple(-x for x in row)",
     "after": "tuple(x for x in row)",
     "tests": [
@@ -127,7 +127,7 @@
   },
   {
     "identity": "matrix-transpose",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "return RationalMatrix(tuple(zip(*self.rows)))",
     "after": "return RationalMatrix(self.rows)",
     "tests": [
@@ -136,7 +136,7 @@
   },
   {
     "identity": "multiply-right-transpose",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "columns = tuple(zip(*rhs.rows))",
     "after": "columns = rhs.rows",
     "tests": [
@@ -145,7 +145,7 @@
   },
   {
     "identity": "multiply-dimension-fence",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "if self.shape[1] != rhs.shape[0]:",
     "after": "if False:",
     "tests": [
@@ -154,7 +154,7 @@
   },
   {
     "identity": "dot-product-addition",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "rational(a * b, \"matrix product\")",
     "after": "rational(a + b, \"matrix product\")",
     "tests": [
@@ -163,7 +163,7 @@
   },
   {
     "identity": "dot-intermediate-budget",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "total = rational(total + rational(a * b, \"matrix product\"), \"matrix dot sum\")",
     "after": "total = total + a * b",
     "tests": [
@@ -172,7 +172,7 @@
   },
   {
     "identity": "tensor-row-preflight",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "integer(self.shape[0] * rhs.shape[0], \"tensor row count\", 1, 64)",
     "after": "pass",
     "tests": [
@@ -181,7 +181,7 @@
   },
   {
     "identity": "tensor-column-preflight",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "integer(self.shape[1] * rhs.shape[1], \"tensor column count\", 1, 64)",
     "after": "pass",
     "tests": [
@@ -190,7 +190,7 @@
   },
   {
     "identity": "tensor-block-order",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "for a in left for b in right",
     "after": "for b in right for a in left",
     "tests": [
@@ -199,7 +199,7 @@
   },
   {
     "identity": "tensor-row-order",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "for left in self.rows for right in rhs.rows",
     "after": "for right in rhs.rows for left in self.rows",
     "tests": [
@@ -208,7 +208,7 @@
   },
   {
     "identity": "determinant-sign",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "rational(rational(a * d) - rational(b * c), \"determinant\")",
     "after": "rational(rational(a * d) + rational(b * c), \"determinant\")",
     "tests": [
@@ -217,7 +217,7 @@
   },
   {
     "identity": "determinant-intermediate-budget",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "rational(rational(a * d) - rational(b * c), \"determinant\")",
     "after": "rational(a * d - b * c, \"determinant\")",
     "tests": [
@@ -226,7 +226,7 @@
   },
   {
     "identity": "inverse-offdiag-sign",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "(-c / determinant, a / determinant)",
     "after": "(c / determinant, a / determinant)",
     "tests": [
@@ -235,7 +235,7 @@
   },
   {
     "identity": "inverse-scale",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "((d / determinant, -b / determinant), (-c / determinant, a / determinant))",
     "after": "((d, -b), (-c, a))",
     "tests": [
@@ -244,7 +244,7 @@
   },
   {
     "identity": "matrix-complete-column-limit",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "def __init__(self, value: object) -> None:\n        outer = sequence(value, \"matrix\", maximum=64)\n        if not outer:\n            raise Violation(\"input\", \"matrix must have at least one row\")\n        first = sequence(outer[0], \"matrix row\", maximum=64)\n        if not first:\n            raise Violation(\"input\", \"matrix must have at least one column\")\n        rows = tuple(tuple(rational(x, \"matrix entry\") for x in sequence(row, \"matrix row\", len(first), 64))\n                     for row in outer)\n        object.__setattr__(self, \"rows\", rows)",
     "after": "def __init__(self, value: object) -> None:\n        outer = sequence(value, \"matrix\", maximum=64)\n        if not outer:\n            raise Violation(\"input\", \"matrix must have at least one row\")\n        first = sequence(outer[0], \"matrix row\", maximum=65)\n        if not first:\n            raise Violation(\"input\", \"matrix must have at least one column\")\n        rows = tuple(tuple(rational(x, \"matrix entry\") for x in sequence(row, \"matrix row\", len(first), 65))\n                     for row in outer)\n        object.__setattr__(self, \"rows\", rows)",
     "tests": [

@@ -34,7 +34,7 @@ lean_theorems:
   - "symmetry_forces_orbit_equal_weights_general"
   - "uniform_weights_factor_l1_general"
   - "transitive_action_forces_uniform_weights_general"
-rust_oracle: "code/rust/src/wdp/obstruction.rs"
+rust_oracle: "code/rust/wdp/obstruction.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -53,7 +53,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Counterexamples / Excluded Scope** Whenever an automorphism subgroup acts non-transitively on `{0, ..., n - 1}` (e.g. `{id, swap23}` on 3 edges), distinct orbits retain independent positive weights without forcing uniform L1 norms (`three_edge_symmetry_weight_hierarchy`). Overall positive scale `w0` remains an unforced degree of freedom.
 
-- **Lean / Rust / Receipt Pointers** [LocalGlobalObstruction Lean](../../../fm/lean/Math/Algebra/LocalGlobalObstruction.lean) · [Lean receipt](evidence/lean_receipts/local_global_obstruction_verification.json) · [Rust obstruction module](../../../code/rust/wdp/obstruction.rs) · [Rust WDP chapter tests](../../../code/rust/tests/port/wdp/chapters.rs)
+- **Lean / Rust / Receipt Pointers** [LocalGlobalObstruction Lean](../../../fm/lean/Math/Algebra/LocalGlobalObstruction.lean) · [Lean receipt](evidence_lean_receipts_local_global_obstruction_verification.json) · [Rust obstruction module](../../../code/rust/wdp/obstruction.rs) · [Rust WDP chapter tests](../../../code/rust/tests/port/wdp/chapters.rs)
 
 countermodel: A 1-generator involution swapping only two of three edges preserves a two-parameter weight family (`w.1 != w.2.1 = w.2.2`), failing uniform weight forcing (`three_edge_symmetry_weight_hierarchy`).
 
@@ -87,7 +87,7 @@ Establish and check the invariant declarations in `LocalGlobalObstruction` (`fm/
 ### 2.1 Lean 4 Module
 - **Module**: `LocalGlobalObstruction`
 - **Source File**: `fm/lean/Math/Algebra/LocalGlobalObstruction.lean`
-- **Verification Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/local_global_obstruction_verification.json`
+- **Verification Receipt**: `dag/derivations/01_pregenesis/evidence_lean_receipts_local_global_obstruction_verification.json`
 
 ### 2.2 Primary Declarations & Theorems
 - `swap23_invariant_iff_orbit_constant`
@@ -110,7 +110,7 @@ All declarations in `LocalGlobalObstruction` are compiled under Lean 4.33.0 core
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/obstruction.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).
@@ -123,7 +123,7 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `LocalGlobalObstruction` for which the target invariant fails in `code/python/src/wdp/obstruction.py`, or by a receipt hash mismatch in `dag/derivations/01_pregenesis/evidence/lean_receipts/local_global_obstruction_verification.json`.
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `LocalGlobalObstruction` for which the target invariant fails in `code/python/src/wdp/obstruction.py`, or by a receipt hash mismatch in `dag/derivations/01_pregenesis/evidence_lean_receipts_local_global_obstruction_verification.json`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.

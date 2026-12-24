@@ -29,10 +29,10 @@ In accordance with strict constructive principles:
 - [`lean4/CoboundaryHolonomy.lean`](../../lean4/)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`code/rust/src/wdp/lib.rs`](../../code/rust/src/)
+- [`code/rust/wdp/lib.rs`](../../code/rust/src/)
 - [`code/rust/src/engine/engine_majorana/src/holonomy.rs`](../../code/rust/src/)
 - [`code/rust/src/engine/engine_general_relativity/src/exact_regge/connection.rs`](../../code/rust/src/)
-- [`code/rust/src/holonomy/graph.rs`](../../code/rust/src/)
+- [`code/rust/math/holonomy/graph.rs`](../../code/rust/src/)
 
 ---
 

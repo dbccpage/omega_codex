@@ -182,7 +182,7 @@
       "state": "editorial",
       "holds_on": [],
       "source_refs": [
-        "dag/derivations/01_pregenesis/owe_05/first_things_scenario.md:7",
+        "dag/derivations/01_pregenesis/owe_05_first_things_scenario.md:7",
         "atlas/archive/000_eschaton/paper.md:30"
       ],
       "limit": "There is no formal assertion about the inscription at this node.",
@@ -203,7 +203,7 @@
         "T-reading"
       ],
       "source_refs": [
-        "dag/derivations/01_pregenesis/owe_05/first_things_scenario.md:7"
+        "dag/derivations/01_pregenesis/owe_05_first_things_scenario.md:7"
       ],
       "limit": "A criterion for the reading is proposed. A statement that witnessing holds is still owed.",
       "stage": "boundary",
@@ -409,8 +409,8 @@
         "T-reading"
       ],
       "source_refs": [
-        "dag/derivations/01_pregenesis/owe_05/der_9143_first_things.md:13",
-        "dag/derivations/01_pregenesis/owe_05/review.md:3",
+        "dag/derivations/01_pregenesis/owe_05_der_9143_first_things.md:13",
+        "dag/derivations/01_pregenesis/owe_05_review.md:3",
         "dag/derivation_dag.json:13661",
         "dag/derivations/08_spine/der_14100_left_tail_stage1.md:20",
         "dag/derivations/owe_05_occurrence_license/chart_gluing.md:18"
@@ -427,8 +427,8 @@
           "pg_r_gap_diamond_to_root_terms"
         ],
         "docs": [
-          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md"
+          "dag/derivations/01_pregenesis/foundation_notes_research_map.md",
+          "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_1_admission_ledger.md"
         ]
       },
       "lean": [
@@ -438,7 +438,7 @@
           "imports": [
             "Research.UnnamedStructure.C2.UnnamedStructure"
           ],
-          "recorded_receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/relocation/first_things_verification.replay-2026-11-24.json",
+          "recorded_receipt": "dag/derivations/01_pregenesis/evidence_lean_receipts_relocation_first_things_verification.replay-2026-11-24.json",
           "recorded_review_axiom_allowlist": [
             "Quot.sound"
           ],
@@ -488,9 +488,9 @@
         "T-endpoint-function"
       ],
       "source_refs": [
-        "dag/derivations/01_pregenesis/owe_05/der_9148_boundary_receipt.md:1",
-        "dag/derivations/01_pregenesis/owe_05/der_9149_receipt_admission.md:1",
-        "dag/derivations/01_pregenesis/owe_05/der_9150_receipt_partner_incidence.md:5",
+        "dag/derivations/01_pregenesis/owe_05_der_9148_boundary_receipt.md:1",
+        "dag/derivations/01_pregenesis/owe_05_der_9149_receipt_admission.md:1",
+        "dag/derivations/01_pregenesis/owe_05_der_9150_receipt_partner_incidence.md:5",
         "dag/derivations/owe_05_occurrence_license/mark_byte_positions.md:14",
         "dag/derivations/owe_05_occurrence_license/chart_gluing.md:7"
       ],
@@ -506,7 +506,7 @@
           "S0_lean_core_host"
         ],
         "docs": [
-          "dag/derivations/01_pregenesis/owe_05/der_9150_receipt_partner_incidence.md"
+          "dag/derivations/01_pregenesis/owe_05_der_9150_receipt_partner_incidence.md"
         ]
       },
       "lean": [
@@ -517,7 +517,7 @@
             "WitnessedDifference.ReceiptAdmission",
             "IncidenceIdentity"
           ],
-          "recorded_receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/receipt_partner_incidence_verification.replay-2026-11-24.json",
+          "recorded_receipt": "dag/derivations/01_pregenesis/evidence_lean_receipts_receipt_partner_incidence_verification.replay-2026-11-24.json",
           "recorded_review_axiom_allowlist": [
             "Quot.sound",
             "propext"
@@ -581,7 +581,7 @@
         "T-partner"
       ],
       "source_refs": [
-        "dag/derivations/01_pregenesis/owe_05/der_9143_first_things.md:9",
+        "dag/derivations/01_pregenesis/owe_05_der_9143_first_things.md:9",
         "lean4/OmegaCodexEschaton/PointedOccurrence.lean:18"
       ],
       "limit": "The empty involution and the four-element two-orbit involution rule out replacing coverage with freeness.",
@@ -597,13 +597,13 @@
           "U0_free_single_orbit"
         ],
         "docs": [
-          "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
-          "dag/derivations/08_spine/unnamed_structure/record/C2/REPORT.md"
+          "dag/derivations/08_spine/unnamed_structure/record/registration.md",
+          "dag/derivations/08_spine/unnamed_structure/record/C2/report.md"
         ]
       },
       "lean": [
         {
-          "source": "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean",
+          "source": "../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean",
           "git_blob": "d000dea95ebe4dc52ae1c681b148db5a8bbb6c49",
           "imports": [
             "WitnessedDifference.Beginning",
@@ -753,8 +753,8 @@
           "U0_free_single_orbit"
         ],
         "docs": [
-          "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
-          "dag/derivations/08_spine/unnamed_structure/record/C2/REPORT.md"
+          "dag/derivations/08_spine/unnamed_structure/record/registration.md",
+          "dag/derivations/08_spine/unnamed_structure/record/C2/report.md"
         ]
       },
       "review_evidence": [
@@ -831,8 +831,8 @@
           "U0_free_single_orbit"
         ],
         "docs": [
-          "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
-          "dag/derivations/08_spine/unnamed_structure/record/C6/REPORT.md"
+          "dag/derivations/08_spine/unnamed_structure/record/registration.md",
+          "dag/derivations/08_spine/unnamed_structure/record/C6/report.md"
         ]
       },
       "review_evidence": [
@@ -1007,8 +1007,8 @@
           "U0_free_single_orbit"
         ],
         "docs": [
-          "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
-          "dag/derivations/08_spine/unnamed_structure/record/C4/REPORT.md"
+          "dag/derivations/08_spine/unnamed_structure/record/registration.md",
+          "dag/derivations/08_spine/unnamed_structure/record/C4/report.md"
         ]
       },
       "review_evidence": [
@@ -1041,8 +1041,8 @@
           "S1_off_diagonal_pair_witness"
         ],
         "docs": [
-          "dag/derivations/01_pregenesis/der_01/evidence/symmetric_primitive_difference.md",
-          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md",
+          "dag/derivations/01_pregenesis/der_01_evidence_symmetric_primitive_difference.md",
+          "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_2_mark_alone.md",
           "dag/derivations/01_pregenesis/der_01_n03_n09_primitive_difference.md",
           "dag/derivations/integration/mark_i_mark_ii_witness/README.md",
           "education/4_genesis_primitives/omega_codex_eschaton/Primitive_Witness.md",
@@ -1221,7 +1221,7 @@
         "T-unordered"
       ],
       "source_refs": [
-        "dag/derivations/01_pregenesis/owe_05/der_9143_first_things.md:5",
+        "dag/derivations/01_pregenesis/owe_05_der_9143_first_things.md:5",
         "lean4/OmegaCodexEschaton/PointedOccurrence.lean:13"
       ],
       "limit": "Propositional existence and exchange do not give an endpoint as executable data.",
@@ -1237,9 +1237,9 @@
           "U0_free_single_orbit"
         ],
         "docs": [
-          "dag/derivations/01_pregenesis/owe_05/der_9143_first_things.md",
-          "dag/derivations/01_pregenesis/owe_05/review.md",
-          "dag/derivations/01_pregenesis/owe_05/evidence/floor_census.json"
+          "dag/derivations/01_pregenesis/owe_05_der_9143_first_things.md",
+          "dag/derivations/01_pregenesis/owe_05_review.md",
+          "dag/derivations/01_pregenesis/owe_05_evidence_floor_census.json"
         ]
       },
       "lean": [
@@ -1249,7 +1249,7 @@
           "imports": [
             "Research.UnnamedStructure.C2.UnnamedStructure"
           ],
-          "recorded_receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/relocation/first_things_verification.replay-2026-11-24.json",
+          "recorded_receipt": "dag/derivations/01_pregenesis/evidence_lean_receipts_relocation_first_things_verification.replay-2026-11-24.json",
           "recorded_review_axiom_allowlist": [
             "Quot.sound"
           ],
@@ -1309,7 +1309,7 @@
       "contend": "Show a term-preserving reason to select Q(i), or treat it as a declared branch. Later completeness is a different term.",
       "lean": [
         {
-          "source": "lean4/PhaseKernels/QiMatrixCayley.lean",
+          "source": "../../../fm/lean/Math/PhaseKernels/QiMatrixCayley.lean",
           "git_blob": "cd720c2970f945cfd5732ae793246d00d9107fad",
           "imports": [
             "WitnessedDifference.FiniteHermitianization",
@@ -1393,7 +1393,7 @@
       "source_refs": [
         "atlas/archive/030_genesis/lean4/Derivation/DiffInterface.lean:33",
         "atlas/archive/030_genesis/lean4/Derivation/ObsDescent.lean:119",
-        "lean4/OmegaCodexEschaton/FactorDomains.lean:17"
+        "../../../fm/lean/Math/InformationTheory/FactorDomains.lean:17"
       ],
       "limit": "Equal reports with unequal task values block recovery. Quotient, report image and a chosen section carry different terms.",
       "stage": "frozen continuation",
@@ -1407,12 +1407,12 @@
           "S0_lean_core_host"
         ],
         "docs": [
-          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
-          "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+          "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_8_open.md",
+          "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_12_post_seal_adversary_and_roadmap.md",
           "dag/derivations/01_pregenesis/der_11_oq_06_rt_05_rt_10_choice_free_report_factorization.md",
           "dag/derivations/09_information/lggr_finite_decoder_recovery/README.md",
           "dag/derivations/09_information/lggr_finite_decoder_recovery/recovery.json",
-          "lean4/DerivationSources/N09Information/LggrFiniteDecoderRecovery/DecoderRecovery.lean",
+          "../../../fm/lean/Derivations/Studies/N09Information/LggrFiniteDecoderRecovery/DecoderRecovery.lean",
           "lean4/DerivationSources/N09Information/LggrFiniteDecoderRecovery/Oracle.lean",
           "education/4_genesis_primitives/omega_codex_eschaton/Factor_Domains.md",
           "education/4_genesis_primitives/omega_codex_eschaton/verification/factor_domains.json",
@@ -1421,7 +1421,7 @@
       },
       "lean": [
         {
-          "source": "lean4/OmegaCodexEschaton/FactorDomains.lean",
+          "source": "../../../fm/lean/Math/InformationTheory/FactorDomains.lean",
           "git_blob": "41bf7405c538cdf7297b8d7aa680689671283ebe",
           "imports": [
             "OmegaCodexEschaton.Observation",
@@ -1477,7 +1477,7 @@
       "contend": "Check prefix-free and uniquely decodable as different classes. A bound stated for one class needs a theorem before transfer.",
       "lean": [
         {
-          "source": "lean4/Computation/SourceCoding.lean",
+          "source": "../../../fm/lean/Math/Computation/SourceCoding.lean",
           "git_blob": "a8b467b763a20489dddd2a3b1e6cc1b2b5b111f1",
           "imports": [
             "Computation.BinaryCoding"
@@ -1558,7 +1558,7 @@
         "T-incidence"
       ],
       "source_refs": [
-        "dag/derivations/01_pregenesis/owe_05/der_9150_receipt_partner_incidence.md:13",
+        "dag/derivations/01_pregenesis/owe_05_der_9150_receipt_partner_incidence.md:13",
         "dag/derivations/09_information/der_9140_incidence_identity.md:1",
         "dag/derivations/owe_05_occurrence_license/chart_gluing.md:24"
       ],
@@ -1720,7 +1720,7 @@
       "contend": "Check the promised-class-count change before applying the unpromised n(n-1)/2 bound.",
       "lean": [
         {
-          "source": "lean4/WitnessedDifference/ProbeAcquisition.lean",
+          "source": "../../../fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean",
           "git_blob": "0b71f73992cc0f5e303dd92904c67955b36a3c70",
           "imports": [
             "WitnessedDifference.FamilyKnowledge"
@@ -1786,7 +1786,7 @@
           "S5_additive_cost_target"
         ],
         "docs": [
-          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes_research_map.md",
           "dag/derivations/09_information/der_122_probe_acquisition_cost_exact.md"
         ]
       },
@@ -1805,7 +1805,7 @@
       "contend": "Test whether differing finite-state systems have the same observations and whether a distinguishing word exists within the stated bound.",
       "lean": [
         {
-          "source": "lean4/OmegaCodex/Presentation.lean",
+          "source": "../../../fm/lean/Math/OmegaCodex/Presentation.lean",
           "git_blob": "3e4afc16c1dff78163649e828711eafb749c77e5",
           "imports": [
             "WitnessedDifference.BehavioralQuotient",
@@ -1969,7 +1969,7 @@
       "contend": "Attempt to distinguish the real invisible Y⊗Y direction by product expectations. A dimension equality by itself does not implement a reconstruction.",
       "lean": [
         {
-          "source": "lean4/WitnessedDifference/LocalTomographyTensor.lean",
+          "source": "../../../fm/lean/Math/WitnessedDifference/LocalTomographyTensor.lean",
           "git_blob": "3284f7aa16afaa7383910012f2e4654385337492",
           "imports": [
             "WitnessedDifference.WdpBatch10"
@@ -2027,7 +2027,7 @@
           "S0_lean_core_host"
         ],
         "docs": [
-          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes_research_map.md",
           "dag/derivations/integration/tfqm/tensor_composition.md"
         ]
       },
@@ -2109,7 +2109,7 @@
           "S0_lean_core_host"
         ],
         "docs": [
-          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes_research_map.md"
         ]
       },
       "review_evidence": [
@@ -2127,7 +2127,7 @@
       "contend": "Change the input family or admissible storage map to see which bound is still justified.",
       "lean": [
         {
-          "source": "lean4/WitnessedDifference/NoCloningStorage.lean",
+          "source": "../../../fm/lean/Math/WitnessedDifference/NoCloningStorage.lean",
           "git_blob": "df8b3b500c040c712d329a4d1f6472bc67e58ae0",
           "imports": [
             "WitnessedDifference.GaussianIntQuantumReadout"
@@ -2192,7 +2192,7 @@
           "S0_lean_core_host"
         ],
         "docs": [
-          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes_research_map.md"
         ]
       },
       "review_evidence": [
@@ -2217,7 +2217,7 @@
         "bridge_reconciliation.json#/edge_comparisons/F2|D4|bridge_owed"
       ],
       "source_refs": [
-        "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean:172",
+        "../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean:172",
         "atlas/archive/030_genesis/lean4/Derivation/Basic.lean:53",
         "atlas/archive/030_genesis/lean4/Derivation/Basic.lean:85",
         "atlas/archive/030_genesis/lean4/Derivation/Basic.lean:123",
@@ -2409,9 +2409,9 @@
       ],
       "source_refs": [
         "lean4/Computation/BooleFromDifference.lean:310",
-        "lean4/WitnessedDifference/SuccessionNaturals.lean:176",
-        "lean4/WitnessedDifference/SuccessionNaturals.lean:60",
-        "lean4/WitnessedDifference/SuccessionNaturals.lean:64"
+        "../../../fm/lean/Math/WitnessedDifference/SuccessionNaturals.lean:176",
+        "../../../fm/lean/Math/WitnessedDifference/SuccessionNaturals.lean:60",
+        "../../../fm/lean/Math/WitnessedDifference/SuccessionNaturals.lean:64"
       ]
     },
     {
@@ -2425,7 +2425,7 @@
       "contend": "Try the folding step, cycle, and two-chain controls against respectively injectivity, freshness and coverage.",
       "lean": [
         {
-          "source": "lean4/WitnessedDifference/SuccessionNaturals.lean",
+          "source": "../../../fm/lean/Math/WitnessedDifference/SuccessionNaturals.lean",
           "git_blob": "2aa97859187d9b258e889aa922b829c1a2f00659",
           "imports": [
             "WitnessedDifference.Succession"
@@ -2565,7 +2565,7 @@
       "contend": "Finite compatible prefixes alone do not pick the topology. Compare the discrete and circle-continuous character classes.",
       "lean": [
         {
-          "source": "lean4/WitnessedDifference/DyadicCircleCharacters.lean",
+          "source": "../../../fm/lean/Math/WitnessedDifference/DyadicCircleCharacters.lean",
           "git_blob": "8ff7de0f4d27b8d83341ad08fe19a051b092bdf4",
           "imports": [
             "WitnessedDifference.DyadicThreadTopologyPrices"
@@ -2642,7 +2642,7 @@
       "contend": "Do not read a real logarithm, a channel coding theorem or an optimal Huffman algorithm into the integer inequality.",
       "lean": [
         {
-          "source": "lean4/Computation/SourceCoding.lean",
+          "source": "../../../fm/lean/Math/Computation/SourceCoding.lean",
           "git_blob": "a8b467b763a20489dddd2a3b1e6cc1b2b5b111f1",
           "imports": [
             "Computation.BinaryCoding"
@@ -2854,7 +2854,7 @@
       "contend": "Supply a nontrivial self-automorphism to test any upgrade from witnessed paths or quotient equality to host equality.",
       "lean": [
         {
-          "source": "lean4/WitnessedDifference/PresentationIdentity.lean",
+          "source": "../../../fm/lean/Math/WitnessedDifference/PresentationIdentity.lean",
           "git_blob": "2a019387ea490980bc19ef175de07d7f27f02580",
           "imports": [
             "WitnessedDifference.FamilyClosureNaturality"
@@ -2963,7 +2963,7 @@
       "contend": "Test the dependence on orientation conventions and chosen forest. Distinguish re-presentation from a new adjacency or topology.",
       "lean": [
         {
-          "source": "lean4/WitnessedDifference/GraphTallyCohomology.lean",
+          "source": "../../../fm/lean/Math/WitnessedDifference/GraphTallyCohomology.lean",
           "git_blob": "f904b3cc5825488698fc0ae35b83d2ac337a0dbc",
           "imports": [
             "Reasoning.WalkHolonomy",
@@ -3047,7 +3047,7 @@
       "contend": "Check the loop action on the candidate value. Triviality of every loop action on the whole fiber is a stronger requirement.",
       "lean": [
         {
-          "source": "lean4/WitnessedDifference/ComponentHolonomy.lean",
+          "source": "../../../fm/lean/Math/WitnessedDifference/ComponentHolonomy.lean",
           "git_blob": "68066a8b5a30ab8d7a97185f0d5cb85b954ea110",
           "imports": [
             "WitnessedDifference.NaturalSectionHolonomy"
@@ -3123,7 +3123,7 @@
       "contend": "Equality of loop phase data and equality of all amplitudes need separate observation terms.",
       "lean": [
         {
-          "source": "lean4/WitnessedDifference/QuadraticPathHolonomy.lean",
+          "source": "../../../fm/lean/Math/WitnessedDifference/QuadraticPathHolonomy.lean",
           "git_blob": "94173d0282ad1501cf514ca7f76c36cd05e5e20a",
           "imports": [
             "WitnessedDifference.QuadraticPathSum",
@@ -3282,8 +3282,8 @@
           "S0_lean_core_host"
         ],
         "docs": [
-          "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
-          "dag/derivations/08_spine/unnamed_structure/record/C4/REPORT.md"
+          "dag/derivations/08_spine/unnamed_structure/record/registration.md",
+          "dag/derivations/08_spine/unnamed_structure/record/C4/report.md"
         ]
       },
       "review_evidence": [
@@ -3309,7 +3309,7 @@
       "contend": "Compare holonomies in the same abelian fiber. Require a Weyl, metric or gauge correspondence before giving it a physical reading.",
       "lean": [
         {
-          "source": "lean4/WitnessedDifference/NonabelianCurvatureShadow.lean",
+          "source": "../../../fm/lean/Math/WitnessedDifference/NonabelianCurvatureShadow.lean",
           "git_blob": "f4cdcd86476f2d0af816a537d9c9894eba4cabf8",
           "imports": [
             "WitnessedDifference.RulerTransport",
@@ -3395,7 +3395,7 @@
       "contend": "Challenge any extension from the parity setup to arbitrary probabilistic contextuality or quantum realization.",
       "lean": [
         {
-          "source": "lean4/WitnessedDifference/CechContextCohomology.lean",
+          "source": "../../../fm/lean/Math/WitnessedDifference/CechContextCohomology.lean",
           "git_blob": "7e5eb9da2512e2e79dddc271c0fd90b9e400bec8",
           "imports": [
             "WitnessedDifference.ContextParityCertificates",
@@ -3479,7 +3479,7 @@
       "contend": "Separate induced hinge holonomy from an arbitrary chosen cochain curvature and from a Lorentzian metric reconstruction.",
       "lean": [
         {
-          "source": "lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean",
+          "source": "../../../fm/lean/Math/WitnessedDifference/MetricInducedReggeHolonomy.lean",
           "git_blob": "b74b92efa3f58530da97466a2c8024458ebfccd3",
           "imports": [
             "WitnessedDifference.FiniteHermitianization",
@@ -3553,7 +3553,7 @@
         ],
         "docs": [
           "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md",
-          "experiments/chalmers/docs/five_omega_codex_unification_paths.md"
+          "atlas/ANA-669-CHALMERS/docs/five_omega_codex_unification_paths.md"
         ]
       },
       "review_evidence": [
@@ -3636,7 +3636,7 @@
         ],
         "docs": [
           "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md",
-          "experiments/chalmers/docs/five_omega_codex_unification_paths.md"
+          "atlas/ANA-669-CHALMERS/docs/five_omega_codex_unification_paths.md"
         ]
       },
       "review_evidence": [
@@ -3795,7 +3795,7 @@
         ],
         "docs": [
           "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md",
-          "experiments/chalmers/docs/five_omega_codex_unification_paths.md"
+          "atlas/ANA-669-CHALMERS/docs/five_omega_codex_unification_paths.md"
         ]
       },
       "review_evidence": [
@@ -3820,10 +3820,10 @@
         "bridge_reconciliation.json#/edge_comparisons/I2|Q1|bridge_owed"
       ],
       "source_refs": [
-        "lean4/Computation/SourceCoding.lean:745",
-        "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean:176",
-        "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean:224",
-        "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean:264"
+        "../../../fm/lean/Math/Computation/SourceCoding.lean:745",
+        "../../../fm/lean/Math/WitnessedDifference/InnerSeparabilityCountermodel.lean:176",
+        "../../../fm/lean/Math/WitnessedDifference/InnerSeparabilityCountermodel.lean:224",
+        "../../../fm/lean/Math/WitnessedDifference/InnerSeparabilityCountermodel.lean:264"
       ]
     },
     {
@@ -3837,7 +3837,7 @@
       "contend": "Try the coupled positive form m² − mn + 2n². Locate which separability clause excludes it and which assumptions force equal coefficients.",
       "lean": [
         {
-          "source": "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+          "source": "../../../fm/lean/Math/WitnessedDifference/InnerSeparabilityCountermodel.lean",
           "git_blob": "b1e95f086eef5ae812a87368cff5b234b0202230",
           "imports": [
             "WitnessedDifference.UnitCalibration",
@@ -3930,7 +3930,7 @@
       "contend": "Drop one pillar and check the corresponding countermodel rather than inferring Born weights from frequency alone.",
       "lean": [
         {
-          "source": "lean4/WitnessedDifference/BornReadoutCharacterization.lean",
+          "source": "../../../fm/lean/Math/WitnessedDifference/BornReadoutCharacterization.lean",
           "git_blob": "1adff821ede9b6ec5c8a9f349ae8d629218b6ebb",
           "imports": [
             "BornObserver.DiagonalRetraction",
@@ -4099,8 +4099,8 @@
         "bridge_reconciliation.json#/edge_comparisons/Q2|Q4|bridge_owed"
       ],
       "source_refs": [
-        "lean4/PhaseKernels/QiMatrixCayley.lean:235",
-        "lean4/PhaseKernels/QiMatrixCayley.lean:242",
+        "../../../fm/lean/Math/PhaseKernels/QiMatrixCayley.lean:235",
+        "../../../fm/lean/Math/PhaseKernels/QiMatrixCayley.lean:242",
         "lean4/WitnessedDifference/FiniteStateEffectReadout.lean:25",
         "lean4/WitnessedDifference/FiniteStateEffectReadout.lean:185"
       ]
@@ -4123,7 +4123,7 @@
         "bridge_reconciliation.json#/edge_comparisons/Q3|Q4|bridge_owed"
       ],
       "source_refs": [
-        "lean4/WitnessedDifference/BornReadoutCharacterization.lean:187",
+        "../../../fm/lean/Math/WitnessedDifference/BornReadoutCharacterization.lean:187",
         "lean4/WitnessedDifference/FiniteStateEffectReadout.lean:132",
         "lean4/WitnessedDifference/FiniteStateEffectReadout.lean:148",
         "lean4/WitnessedDifference/FiniteStateEffectReadout.lean:215"
@@ -4205,7 +4205,7 @@
           "S0_lean_core_host"
         ],
         "docs": [
-          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes_research_map.md",
           "dag/derivations/06_wdp/tfq_0619_wdp_qs05_finite_state_effect_readout_trace_bounds.md"
         ]
       },
@@ -4232,7 +4232,7 @@
       "contend": "Keep conditional postselection distinct from a normalized instrument with a supplied outcome index and from all quantum channels.",
       "lean": [
         {
-          "source": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+          "source": "../../../fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean",
           "git_blob": "e7a3c8ce4a45b89ee9c1e772a248dcee34dd461d",
           "imports": [
             "WitnessedDifference.FiniteStateEffectReadout"
@@ -4290,7 +4290,7 @@
           "S0_lean_core_host"
         ],
         "docs": [
-          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes_research_map.md",
           "dag/derivations/06_wdp/tfq_0650_wdp_sc03_finite_process_composition_unitary_reversal.md"
         ]
       },
@@ -4380,7 +4380,7 @@
       "contend": "Exhibit two inputs with the same population and different next populations to refute a proposed descended dynamics.",
       "lean": [
         {
-          "source": "lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean",
+          "source": "../../../fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean",
           "git_blob": "d5d75b4de3d122e9aca524537df5b0dfb43800fb",
           "imports": [
             "WitnessedDifference.ClassicalCorner"
@@ -4445,7 +4445,7 @@
           "S0_lean_core_host"
         ],
         "docs": [
-          "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
+          "dag/derivations/01_pregenesis/foundation_notes_research_map.md"
         ]
       },
       "review_evidence": [
@@ -4463,7 +4463,7 @@
       "contend": "A finite telescoping error bound leaves approximation of every gate and any continuum limit as separate obligations.",
       "lean": [
         {
-          "source": "lean4/Computation/RationalCircuitError.lean",
+          "source": "../../../fm/lean/Math/Computation/RationalCircuitError.lean",
           "git_blob": "1e073ad7c7319149b5a854eefd35545a0a93e6a9",
           "imports": [
             "PhaseKernels.QiMatrixCayley",
@@ -4635,7 +4635,7 @@
       "contend": "Challenge any universal spin statement with the exact one-component hypotheses and periodic cases.",
       "lean": [
         {
-          "source": "lean4/WitnessedDifference/ScalarWalkStepCohomology.lean",
+          "source": "../../../fm/lean/Math/WitnessedDifference/ScalarWalkStepCohomology.lean",
           "git_blob": "f6acefed41635fd689085517a38e816ad335589b",
           "imports": [
             "WitnessedDifference.ScalarWalkNoMixing",
@@ -4706,7 +4706,7 @@
       "contend": "Check the time and space doubling constants, the restriction loss and the initialization map before identifying the coarse and projected limits.",
       "lean": [
         {
-          "source": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+          "source": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
           "git_blob": "a392549984971b7a14705246539a63ac679bc845",
           "imports": [
             "WitnessedDifference.ConstructiveRationalHost",
@@ -4852,7 +4852,7 @@
         "bridge_reconciliation.json#/edge_comparisons/Q10|Q12|bridge_owed"
       ],
       "source_refs": [
-        "lean4/WitnessedDifference/LocalTomographyTensor.lean:173",
+        "../../../fm/lean/Math/WitnessedDifference/LocalTomographyTensor.lean:173",
         "lean4/WitnessedDifference/NoSignallingCore.lean:98",
         "lean4/WitnessedDifference/NoSignallingCore.lean:114",
         "lean4/BornHermitianPsdDecomposition.lean:272"
@@ -4953,7 +4953,7 @@
       "contend": "Check each inequality against its required normalization and isotropic direction. Do not identify no-signalling, quantum and local sets.",
       "lean": [
         {
-          "source": "lean4/WitnessedDifference/ChshRepairFloor.lean",
+          "source": "../../../fm/lean/Math/WitnessedDifference/ChshRepairFloor.lean",
           "git_blob": "decae9d67d4db16824b8000b06ee4d0c3b056ac0",
           "imports": [
             "WitnessedDifference.EmpiricalModel",
@@ -5019,7 +5019,7 @@
           "S0_lean_core_host"
         ],
         "docs": [
-          "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+          "dag/derivations/01_pregenesis/foundation_notes_research_map.md",
           "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md"
         ]
       },
@@ -5118,7 +5118,7 @@
         "lean4/WitnessedDifference/FiniteStateEffectReadout.lean:176",
         "lean4/BornHermitianPsdDecomposition.lean:257",
         "lean4/BornHermitianTraceRepresentation.lean:253",
-        "lean4/WitnessedDifference/FiniteProcessComposition.lean:52"
+        "../../../fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean:52"
       ],
       "incoming_scope": {
         "sources": [
@@ -5194,10 +5194,10 @@
         "bridge_reconciliation.json#/edge_comparisons/P3|P5|bridge_owed"
       ],
       "source_refs": [
-        "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean:2549",
-        "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean:3034",
-        "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean:3202",
-        "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean:8511"
+        "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean:2549",
+        "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean:3034",
+        "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean:3202",
+        "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean:8511"
       ]
     },
     {
@@ -5218,9 +5218,9 @@
         "bridge_reconciliation.json#/edge_comparisons/P4|P5|bridge_owed"
       ],
       "source_refs": [
-        "lean4/WitnessedDifference/DyadicCircleCharacters.lean:16",
-        "lean4/WitnessedDifference/DyadicCircleCharacters.lean:38",
-        "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean:2686"
+        "../../../fm/lean/Math/WitnessedDifference/DyadicCircleCharacters.lean:16",
+        "../../../fm/lean/Math/WitnessedDifference/DyadicCircleCharacters.lean:38",
+        "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean:2686"
       ]
     },
     {
@@ -5317,7 +5317,7 @@
         ],
         "docs": [
           "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md",
-          "experiments/chalmers/docs/five_omega_codex_unification_paths.md"
+          "atlas/ANA-669-CHALMERS/docs/five_omega_codex_unification_paths.md"
         ]
       },
       "review_evidence": [
@@ -5398,7 +5398,7 @@
         ],
         "docs": [
           "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md",
-          "experiments/chalmers/docs/five_omega_codex_unification_paths.md"
+          "atlas/ANA-669-CHALMERS/docs/five_omega_codex_unification_paths.md"
         ]
       },
       "review_evidence": [
@@ -5424,7 +5424,7 @@
       "contend": "Check that the causality, spin and geometry share the intended carrier and what survives outside the specified finite complex.",
       "lean": [
         {
-          "source": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+          "source": "../../../fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean",
           "git_blob": "6900db871ce21515a46cb18b1f81acce7e1c679f",
           "imports": [],
           "recorded_receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_joint_lorentzian_causal_spinor_verification.json",
@@ -5550,9 +5550,9 @@
         "bridge_reconciliation.json#/edge_comparisons/P11|P16|bridge_owed"
       ],
       "source_refs": [
-        "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean:942",
-        "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean:972",
-        "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean:982"
+        "../../../fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean:942",
+        "../../../fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean:972",
+        "../../../fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean:982"
       ]
     },
     {
@@ -5577,8 +5577,8 @@
       "source_refs": [
         "lean4/WitnessedDifference/DyadicEncounterHandover.lean:160",
         "lean4/WitnessedDifference/DyadicEncounterHandover.lean:188",
-        "atlas/archive/100_cognitive_warfare/090_carrier_relative_first_contact/lean/CarrierBridge.lean:108",
-        "atlas/archive/100_cognitive_warfare/090_carrier_relative_first_contact/lean/CarrierBridge.lean:133",
+        "atlas/ANA-006-COGOPS/004_carrier_relative_first_contact/lean/CarrierBridge.lean:108",
+        "atlas/ANA-006-COGOPS/004_carrier_relative_first_contact/lean/CarrierBridge.lean:133",
         "atlas/archive/100_cognitive_warfare/110_situated_inquiry_coupling_feedback_and_retained_distinctions/lean/SituatedInquiry.lean:38"
       ]
     },
@@ -5682,8 +5682,8 @@
         "bridge_reconciliation.json#/edge_comparisons/Q5|Q16|bridge_owed"
       ],
       "source_refs": [
-        "lean4/WitnessedDifference/FiniteProcessComposition.lean:52",
-        "lean4/WitnessedDifference/FiniteProcessComposition.lean:74",
+        "../../../fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean:52",
+        "../../../fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean:74",
         "lean4/WitnessedDifference/FiniteStateEffectReadout.lean:215",
         "lean4/Reasoning/GradeTwo/QuantumReadouts.lean:281"
       ]
@@ -5950,7 +5950,7 @@
         "docs": [
           "dag/derivations/integration/grade2_agent4/RESULTS.md",
           "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_14.md",
-          "code/rust/src/quantum_physics/src/campaigns/channel_census.rs"
+          "code/rust/sciences/physics/quantum_physics/verification/campaigns/channel_census.rs"
         ]
       },
       "review_evidence": [
@@ -6094,7 +6094,7 @@
         "lean4/FiniteQFTAndGravity.lean:11",
         "lean4/FiniteQFTAndGravity.lean:28",
         "lean4/FiniteQFTAndGravity.lean:68",
-        "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean:1874"
+        "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean:1874"
       ]
     },
     {
@@ -6181,7 +6181,7 @@
         "bridge_reconciliation.json#/edge_comparisons/P5|P16|bridge_owed"
       ],
       "source_refs": [
-        "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean:3202",
+        "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean:3202",
         "atlas/archive/100_cognitive_warfare/110_situated_inquiry_coupling_feedback_and_retained_distinctions/lean/SituatedInquiry.lean:84"
       ]
     },

@@ -14,7 +14,7 @@ An exact Rust enumeration (integers and exact fractions, no floating point) of e
 
 ## Evidence
 
-code/rust/src/variety_graph (crate tfqm_variety_graph): cargo test passes (27 tests, one of which asserts the N = 6 distribution {4: 1, 5: 6, 6: 1} with one graph at the maximum; the N = 7 census is an ignored release test that compares the counts, the V' multiset and the rendered report with dag/derivations/evidence/least_action/variety_graph_engine/n7_output.txt). An adversarial review reran the N = 7 test, compared the N <= 6 output with the Python script byte for byte, and killed 17 of 19 mutants (the two survivors change no result). The count 144 agrees with the published count of asymmetric connected graphs on seven points (OEIS A124059, Supplied). The replay harness (code/rust/src/least_action_replay/lib.rs) reran the default and ignored tests of this crate on 2026-11-11, all passing, and recorded the run, the toolchain, and the hashes of the crate sources, the expected outputs and the build inputs (the workspace Cargo.toml and Cargo.lock and the sources of the local governance crate) in dag/derivations/evidence/least_action/verification.json.
+code/rust/variety_graph (crate tfqm_variety_graph): cargo test passes (27 tests, one of which asserts the N = 6 distribution {4: 1, 5: 6, 6: 1} with one graph at the maximum; the N = 7 census is an ignored release test that compares the counts, the V' multiset and the rendered report with dag/derivations/evidence/least_action/variety_graph_engine/n7_output.txt). An adversarial review reran the N = 7 test, compared the N <= 6 output with the Python script byte for byte, and killed 17 of 19 mutants (the two survivors change no result). The count 144 agrees with the published count of asymmetric connected graphs on seven points (OEIS A124059, Supplied). The replay harness (code/rust/sciences/physics/verification/least_action_replay/lib.rs) reran the default and ignored tests of this crate on 2026-11-11, all passing, and recorded the run, the toolchain, and the hashes of the crate sources, the expected outputs and the build inputs (the workspace Cargo.toml and Cargo.lock and the sources of the local governance crate) in dag/derivations/evidence/least_action/verification.json.
 
 Lean:
 
@@ -22,16 +22,16 @@ Lean:
 
 Rust:
 
-- `code/rust/src/variety_graph/lib.rs::census`
-- `code/rust/src/variety_graph/lib.rs::render_census_report`
-- `code/rust/src/variety_graph/lib.rs::leibnizian_iff_trivial_automorphisms_up_to_five`
-- `code/rust/src/variety_graph/lib.rs::six_points_matches_the_record`
-- `code/rust/src/variety_graph/lib.rs::leibniz_report_matches_the_python_output`
-- `code/rust/src/variety_graph/lib.rs::seven_points_pinned`
+- `code/rust/variety_fisher/lib.rs::census`
+- `code/rust/variety_fisher/lib.rs::render_census_report`
+- `code/rust/variety_fisher/lib.rs::leibnizian_iff_trivial_automorphisms_up_to_five`
+- `code/rust/variety_fisher/lib.rs::six_points_matches_the_record`
+- `code/rust/variety_fisher/lib.rs::leibniz_report_matches_the_python_output`
+- `code/rust/variety_fisher/lib.rs::seven_points_pinned`
 
 Files:
 
-- Rust crate `code/rust/src/variety_graph` (`census`, `render_census_report`)
+- Rust crate `code/rust/variety_graph` (`census`, `render_census_report`)
 - expected outputs `dag/derivations/evidence/least_action/variety_graph_engine/n6_output.txt` and `dag/derivations/evidence/least_action/variety_graph_engine/n7_output.txt`
 - mutation receipt `dag/derivations/evidence/least_action/variety_graph_engine/mutation_receipt.json`
 

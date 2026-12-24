@@ -28,5 +28,5 @@ Compose the existing forward/backward rewriting simulation with the fixed evalua
 
 ## Evidence
 
-[Combined source and derivation](../../../experiments/computation/from_first_mark_to_quantum_computing.md#1-inscription-admission-and-a-machine-that-interprets-programs).
+[Combined source and derivation](../../../atlas/ANA-670-MARK-TO-COMPUTATION/papers/from_first_mark_to_quantum_computing_frozen.md#1-inscription-admission-and-a-machine-that-interprets-programs).
 No new Lean theorem or execution receipt is claimed by this paper.

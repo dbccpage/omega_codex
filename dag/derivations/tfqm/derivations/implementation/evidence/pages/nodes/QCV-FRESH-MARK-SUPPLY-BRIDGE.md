@@ -44,7 +44,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/Computation/QcRepairQueue.lean`
 
-- file: [fm/lean/Math/Computation/QcRepairQueue.lean](../../../../../../lean4/QcRepairQueue.lean)
+- file: [fm/lean/Math/Computation/QcRepairQueue.lean](../../../../../../../../fm/lean/Math/Computation/QcRepairQueue.lean)
 - sha256 (`bytes`): `8dfb92005317d793979869da1eb38b11ac86a4bb1cdd0b44cef0c435cacd1267`
 - cited in: node.lean, record TFQ-1327
 - replay: `verified`
@@ -72,14 +72,14 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/quantum_computation_self_obstruction.md`
 
-- file: [dag/derivations/29_computation/quantum_computation_self_obstruction.md](../../../../../../dag/derivations/29_computation/quantum_computation_self_obstruction.md)
+- file: [dag/derivations/29_computation/quantum_computation_self_obstruction.md](../../../../../../29_computation/quantum_computation_self_obstruction.md)
 - sha256 (`lf-normalised`): `f57270ed9e471cca900e4eb66f415f7204fa6eb5b924d9f768d21b88867d88c1`
 - cited in: node.source
 - counts toward the grade: yes
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1327_qcv_fresh_mark_supply_bridge.md`
 
-- file: [dag/derivations/29_computation/tfq_1327_qcv_fresh_mark_supply_bridge.md](../../../../../../dag/derivations/29_computation/tfq_1327_qcv_fresh_mark_supply_bridge.md)
+- file: [dag/derivations/29_computation/tfq_1327_qcv_fresh_mark_supply_bridge.md](../../../../../../29_computation/tfq_1327_qcv_fresh_mark_supply_bridge.md)
 - sha256 (`lf-normalised`): `a13629e8a937552e3cf97e4e61df0359dbacbe72400684f7d1e102b08cb347c1`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1327
@@ -87,7 +87,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt`
 
-- file: [dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt](../../../../../../dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt)
+- file: [dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt](../../../../../../evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt)
 - sha256 (`lf-normalised`): `b4c803ee2b1a4fe8af1d9d92a351fb11c61d2791bea01a5b7cd3dd7c1623af81`
 - cited in: node.source
 - counts toward the grade: yes

@@ -32,7 +32,7 @@ Only decode after encode is stated; injectivity of decode on arbitrary lists and
 
 ## Source status
 
-atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record decodeMachine_encodeMachine claims PROVED_LEAN; audited status PROVED_LEAN
+atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record decodeMachine_encodeMachine claims PROVED_LEAN; audited status PROVED_LEAN
 
 ## Review
 
@@ -62,7 +62,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1344_authf_dtm1_roundtrip.md`
 
-- file: [dag/derivations/29_computation/tfq_1344_authf_dtm1_roundtrip.md](../../../../../../dag/derivations/29_computation/tfq_1344_authf_dtm1_roundtrip.md)
+- file: [dag/derivations/29_computation/tfq_1344_authf_dtm1_roundtrip.md](../../../../../../29_computation/tfq_1344_authf_dtm1_roundtrip.md)
 - sha256 (`lf-normalised`): `1384b1fee81dd1437e6310c0793de7c301e77b9285d7a52eb19e3584264cb760`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1344

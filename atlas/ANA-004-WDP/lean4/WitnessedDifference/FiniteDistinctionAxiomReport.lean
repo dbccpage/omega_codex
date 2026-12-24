@@ -1,4 +1,4 @@
-import WitnessedDifference.FiniteDistinction
+import Aleph.«1.1.0.0.198.FiniteDistinction»
 
 open Wd2
 

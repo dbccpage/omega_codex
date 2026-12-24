@@ -32,7 +32,7 @@ Four named inputs only; no theorem characterizes the full domain of decodeMachin
 
 ## Source status
 
-atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record invalid_symbol_tag_is_rejected claims PROVED_LEAN; audited status COMPUTATIONALLY_CHECKED
+atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record invalid_symbol_tag_is_rejected claims PROVED_LEAN; audited status COMPUTATIONALLY_CHECKED
 
 ## Review
 
@@ -62,7 +62,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1345_authf_dtm1_malformed_codes.md`
 
-- file: [dag/derivations/29_computation/tfq_1345_authf_dtm1_malformed_codes.md](../../../../../../dag/derivations/29_computation/tfq_1345_authf_dtm1_malformed_codes.md)
+- file: [dag/derivations/29_computation/tfq_1345_authf_dtm1_malformed_codes.md](../../../../../../29_computation/tfq_1345_authf_dtm1_malformed_codes.md)
 - sha256 (`lf-normalised`): `cba9a662d5957ecc37aec64d01a28eee59d17fff29baf35303cbb8e32b16d5a4`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1345

@@ -21,5 +21,5 @@ A proof must quantify over uniform algorithms and unbounded input lengths. An up
 
 ## Evidence
 
-[Combined source and derivation](../../../experiments/computation/from_first_mark_to_quantum_computing.md#4-p-versus-np-encodings-and-search).
+[Combined source and derivation](../../../atlas/ANA-670-MARK-TO-COMPUTATION/papers/from_first_mark_to_quantum_computing_frozen.md#4-p-versus-np-encodings-and-search).
 No new Lean theorem or execution receipt is claimed by this paper.

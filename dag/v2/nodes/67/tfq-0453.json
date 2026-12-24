@@ -68,7 +68,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/rejection_and_compression.rs",
+      "path": "code/rust/wdp/rejection_and_compression.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -94,7 +94,7 @@
     "parents": [
       "TFQ-0452"
     ],
-    "primary_rust_module": "code/rust/src/wdp/rejection_and_compression.rs",
+    "primary_rust_module": "code/rust/wdp/rejection_and_compression.rs",
     "stage": "06_wdp",
     "uuid": "677ff5ab-6652-5c00-bbf4-9c8d2c9479d7"
   },

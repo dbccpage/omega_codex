@@ -3,10 +3,10 @@
   "source": "fm/lean/Math/Reasoning/EncounterClocks.lean",
   "source_sha256": "27c6a2ad529ec932354f83e4f5a181aa9da68c3986e973225d44d4d194f1a23a",
   "direct_imports": {
-    "fm/lean/WalkHolonomy.lean": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9"
+    "fm/lean/Math/Probability/WalkHolonomy.lean": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9"
   },
   "import_closure": {
-    "fm/lean/WalkHolonomy.lean": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9"
+    "fm/lean/Math/Probability/WalkHolonomy.lean": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

@@ -20,7 +20,7 @@ ledger_rows:
   - "N08"
 lean_module: "WitnessedDifference.IdentificationObstruction"
 lean_file: "fm/lean/Math/WitnessedDifference/IdentificationObstruction.lean"
-receipt: "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_identification_obstruction_verification.json"
+receipt: "dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_identification_obstruction_verification.json"
 lean_theorems:
   - "image_loop_iff"
   - "legal_image_iff"
@@ -36,10 +36,10 @@ lean_theorems:
   - "fixtureA"
   - "fixtureB"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g10/tests/test_identification_obstruction_mutations.rs"
   - "code/rust/tests/spine/floor.rs"
-rust_oracle: "code/rust/src/spine/floor.rs"
+rust_oracle: "code/rust/math/information_theory/floor.rs"
 test_tiers:
   unit: "code/rust/tests/spine/floor.rs"
   integration: "code/rust/tests/spine/floor.rs"
@@ -58,7 +58,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Counterexamples / Excluded Scope** Whenever merged ends coincide on a vertex (`merge_self_left`), replacing labels or adding extra edges leaves the self-loop intact (`loop_survives_replacement`, `loop_survives_additions`). No operational repair schedule or performed witness is supplied here.
 
-- **Lean / Rust / Receipt Pointers** [IdentificationObstruction Lean](../../../fm/lean/Math/WitnessedDifference/IdentificationObstruction.lean) · [Lean receipt](evidence/lean_receipts/wdp_identification_obstruction_verification.json) · [Rust primitive check](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs) · [Rust mutation tests](../../../code/rust/checks/checks_g10/tests/test_identification_obstruction_mutations.rs) · [Rust spine floor tests](../../../code/rust/tests/spine/floor.rs)
+- **Lean / Rust / Receipt Pointers** [IdentificationObstruction Lean](../../../fm/lean/Math/WitnessedDifference/IdentificationObstruction.lean) · [Lean receipt](evidence_lean_receipts_wdp_identification_obstruction_verification.json) · [Rust primitive check](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs) · [Rust mutation tests](../../../code/rust/checks/checks_g10/tests/test_identification_obstruction_mutations.rs) · [Rust spine floor tests](../../../code/rust/tests/spine/floor.rs)
 
 countermodel: Merging the source and target vertices of a live edge yields a reflexive loop `(v, v)` that persists across all vertex relabelings and edge additions (`loop_survives_replacement`, `loop_survives_additions`).
 
@@ -68,7 +68,7 @@ obstructs: Vertex-identification quotient maps cannot remain legal (irreflexive)
 
 ### 1.1 Scope, source and layer
 
-Node `DER-87` (`H3V-IDENTIFICATION-OBSTRUCTION-CRITERION`), bucket `DERIVED`, status `LEAN4_AND_PYTHON_VERIFIED`, DAG layer `1_MINIMAL_CHAIN_CORE`. In `docs/codex_spine.md` it is a derived node of rung 1 (Floor).
+Node `DER-87` (`H3V-IDENTIFICATION-OBSTRUCTION-CRITERION`), bucket `DERIVED`, status `LEAN4_AND_PYTHON_VERIFIED`, DAG layer `1_MINIMAL_CHAIN_CORE`. In `../08_spine/codex_spine.md` it is a derived node of rung 1 (Floor).
 
 - **Layer of the claim**: formal distinction only (the layer named in the DAG statement). No operational specification and no performed witnessing is stated.
 - **Source**: Core-only reconstruction of `H3V7N5QF@e38945d:lean4/H3V7N5QF/Basic.lean`. The legacy repository is a read-only reference; nothing is imported from it.
@@ -127,7 +127,7 @@ For types `T`, `U` and a relation `R : T → T → Prop`:
 
 - **Module**: `WitnessedDifference.IdentificationObstruction`, file `fm/lean/Math/WitnessedDifference/IdentificationObstruction.lean`.
 - **Imports**: none (Lean core only). No Mathlib.
-- **Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_identification_obstruction_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
+- **Receipt**: `dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_identification_obstruction_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
 - **Source hash in the receipt**: `36b5ce3e579fbfee2c6b1975f53d085ca853de57278d70d7ff17dee9661e5a13` (equal to the SHA-256 of the file when this paper was written).
 - **Theorems**: the receipt checks 13 theorems of the module; 13 are bound to this node in the DAG.
 

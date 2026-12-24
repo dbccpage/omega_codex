@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24670. Recovered claim (low value): Nat residual authority set is empty Read in fm/lean/Studies/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4/ResidualNonCreation.lean (sha256 cfa5690056db), nat_residual_auth_empty. A check exists (papers_lean_recovery/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/ResidualNonCreation.lean:nat_residual_auth_empty) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-24670. Recovered claim (low value): Nat residual authority set is empty Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4/ResidualNonCreation.lean (sha256 cfa5690056db), nat_residual_auth_empty. A check exists (papers_lean_recovery/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/ResidualNonCreation.lean:nat_residual_auth_empty) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "d30aba4fe923e80a40df7bc8b3b4185e223cf893b1f4cefea36d0298e21be355",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

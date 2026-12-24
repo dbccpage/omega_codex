@@ -1,6 +1,6 @@
 # C4 statement mutations
 
-Lean 4.33.0 compiled all 19 refutations in [Mutants.lean](../../../../../../lean4/Research/UnnamedStructure/C4/Mutants.lean).
+Lean 4.33.0 compiled all 19 refutations in [Mutants.lean](../../../../../../fm/lean/ProofChecks/Research/UnnamedStructure/C4/Mutants.lean).
 Assigning all the original theorems to the corresponding `Mnn` types in a scratch
 file returned exit 1 with exactly 19 type mismatches.
 

@@ -1,6 +1,6 @@
 # DER-9162 · Generator freedom and calibrated transport identifiability
 
-[Atlas claim](../../../../atlas/atlas_claim_ledger.md#der-9162) → [DAG DER-9162](../../../derivation_dag.json) → this derivation → [Lean](../../../../lean4/WitnessedDifference/TransportIdentifiability.lean) and [Rust checks](../../../../code/rust/checks/checks_g09/tests/test_transport_identifiability.rs).
+[Atlas claim](../../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#der-9162) → [DAG DER-9162](../../../derivation_dag.json) → this derivation → [Lean](../../../../fm/lean/Math/WitnessedDifference/TransportIdentifiability.lean) and [Rust checks](../../../../code/rust/checks/checks_g09/tests/test_transport_identifiability.rs).
 
 ## Source and reconstruction
 
@@ -40,7 +40,7 @@ For the supplied plus branch, the total-2 and total-3 first columns are (-7/25,2
 
 ## Exact Lean and Rust correspondence
 
-The namespace is `WitnessedDifference.TransportIdentifiability`. The [source-bound receipt](evidence/lean.json) covers all 38 named theorems, including algebraic helpers. The statement census is recorded in [execution/lean_census.txt](evidence/execution/lean_census.txt). The allowed axiom set is `propext` and `Quot.sound`; no `Classical.choice`, `sorryAx`, new axiom or unproved proposition is used to discharge a theorem.
+The namespace is `WitnessedDifference.TransportIdentifiability`. The [source-bound receipt](evidence/lean.json) covers all 38 named theorems, including algebraic helpers. The statement census is recorded in [evidence/execution/lean_census.txt](evidence/execution/lean_census.txt). The allowed axiom set is `propext` and `Quot.sound`; no `Classical.choice`, `sorryAx`, new axiom or unproved proposition is used to discharge a theorem.
 
 | Claim | Lean theorem(s) | Rust test(s) |
 |---|---|---|

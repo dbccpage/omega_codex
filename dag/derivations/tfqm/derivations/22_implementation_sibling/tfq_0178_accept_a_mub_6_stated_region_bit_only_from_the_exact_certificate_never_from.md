@@ -30,7 +30,7 @@ In accordance with strict constructive principles:
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - [`code/rust/src/mub/native/mub6_firewall.rs`](../../code/rust/src/)
-- [`code/rust/src/mub/native/mub6_claim_gate.rs`](../../code/rust/src/)
+- [`code/rust/math/mub/src/mub6_claim_gate.rs`](../../code/rust/src/)
 
 ---
 

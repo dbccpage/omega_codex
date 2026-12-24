@@ -32,7 +32,7 @@ This fixes what a declared halt means in DTM0; it is not a statement about halti
 
 ## Source status
 
-atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record step_halted_iff_declared_halt claims PROVED_LEAN; audited status PROVED_LEAN
+atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record step_halted_iff_declared_halt claims PROVED_LEAN; audited status PROVED_LEAN
 
 ## Review
 
@@ -60,7 +60,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1341_authf_dtm0_halt_iff_state.md`
 
-- file: [dag/derivations/29_computation/tfq_1341_authf_dtm0_halt_iff_state.md](../../../../../../dag/derivations/29_computation/tfq_1341_authf_dtm0_halt_iff_state.md)
+- file: [dag/derivations/29_computation/tfq_1341_authf_dtm0_halt_iff_state.md](../../../../../../29_computation/tfq_1341_authf_dtm0_halt_iff_state.md)
 - sha256 (`lf-normalised`): `fae8c95a1e41a476c21a97a68ecb3c0aa20c3f87e0c0d73ebd9a674377cac3b1`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1341

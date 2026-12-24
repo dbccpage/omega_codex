@@ -15,8 +15,8 @@ Checks:
    octet/decuplet mass relations from FiniteQFTAndGravity.lean.
 5. Tri-language twin coverage audit across QM-221, QM-213, Lattice Dirac doubling, Gribov diamond,
    and Hopf/su3_level.rs, plus F002.S001 open-bridge and float-print rejection fences.
-6. Repository source and Lean 4 theorem anchors in `fm/lean/FiniteQM.lean`,
-   `fm/lean/FiniteQFTAndGravity.lean`, and `lean4/ColorTwinCoverage.lean`.
+6. Repository source and Lean 4 theorem anchors in `fm/lean/Sciences/Physics/Quantum/FiniteQM.lean`,
+   `fm/lean/Sciences/Physics/Relativity/FiniteQFTAndGravity.lean`, and `lean4/ColorTwinCoverage.lean`.
 """
 
 from __future__ import annotations
@@ -157,12 +157,12 @@ def run_all_checks() -> dict[str, Any]:
     # Family 5: Repo source and Lean file verification
     # -------------------------------------------------------------------------
     repo_root = Path(__file__).resolve().parents[4]
-    fqm = repo_root / "fm/lean/FiniteQM.lean"
-    fqft = repo_root / "fm/lean/FiniteQFTAndGravity.lean"
+    fqm = repo_root / "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean"
+    fqft = repo_root / "fm/lean/Sciences/Physics/Relativity/FiniteQFTAndGravity.lean"
     lean_file = repo_root / "lean4/ColorTwinCoverage.lean"
 
-    record(fqm.exists(), "fm/lean/FiniteQM.lean exists")
-    record(fqft.exists(), "fm/lean/FiniteQFTAndGravity.lean exists")
+    record(fqm.exists(), "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean exists")
+    record(fqft.exists(), "fm/lean/Sciences/Physics/Relativity/FiniteQFTAndGravity.lean exists")
     record(lean_file.exists(), "lean4/ColorTwinCoverage.lean exists")
 
     fqm_src = fqm.read_text(encoding="utf-8")

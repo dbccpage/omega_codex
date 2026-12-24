@@ -1,0 +1,306 @@
+source	line	occ_in_line	id	kind	char_offset	excerpt_pm60
+paper.md	9	1	TFQ-0044	TFQ	4940	s, $\mathrm{SU}(2)_k$ $q$-Racah weighted-metric unitarity (`TFQ-0044`, strictly separated from $\mathrm{SU}(3)_c$), $\mathrm{MUB
+paper.md	9	2	TFQ-0106	TFQ	5095	l gravity-bridge and indefinite DeWitt constraint replays (`TFQ-0106`, `TFQ-0107`, `tfq_1213`, `null_cone_replay`), Stage 8–10 c
+paper.md	9	3	TFQ-0107	TFQ	5107	idge and indefinite DeWitt constraint replays (`TFQ-0106`, `TFQ-0107`, `tfq_1213`, `null_cone_replay`), Stage 8–10 constructive
+paper.md	9	4	TFQM-68	TFQM	5658	ion, slit and eraser witnesses, and generator crosswalk as [TFQM-68], [TFQM-69], [TFQM-70], [TFQM-71], [TFQM-72], [TFQM-73], [T
+paper.md	9	5	TFQM-69	TFQM	5669	nd eraser witnesses, and generator crosswalk as [TFQM-68], [TFQM-69], [TFQM-70], [TFQM-71], [TFQM-72], [TFQM-73], [TFQM-74], [T
+paper.md	9	6	TFQM-70	TFQM	5680	itnesses, and generator crosswalk as [TFQM-68], [TFQM-69], [TFQM-70], [TFQM-71], [TFQM-72], [TFQM-73], [TFQM-74], [TFQM-75], [T
+paper.md	9	7	TFQM-71	TFQM	5691	nd generator crosswalk as [TFQM-68], [TFQM-69], [TFQM-70], [TFQM-71], [TFQM-72], [TFQM-73], [TFQM-74], [TFQM-75], [TFQM-76], [T
+paper.md	9	8	TFQM-72	TFQM	5702	r crosswalk as [TFQM-68], [TFQM-69], [TFQM-70], [TFQM-71], [TFQM-72], [TFQM-73], [TFQM-74], [TFQM-75], [TFQM-76], [TFQM-77], [T
+paper.md	9	9	TFQM-73	TFQM	5713	as [TFQM-68], [TFQM-69], [TFQM-70], [TFQM-71], [TFQM-72], [TFQM-73], [TFQM-74], [TFQM-75], [TFQM-76], [TFQM-77], [TFQM-78], [T
+paper.md	9	10	TFQM-74	TFQM	5724	8], [TFQM-69], [TFQM-70], [TFQM-71], [TFQM-72], [TFQM-73], [TFQM-74], [TFQM-75], [TFQM-76], [TFQM-77], [TFQM-78], [TFQM-79], an
+paper.md	9	11	TFQM-75	TFQM	5735	9], [TFQM-70], [TFQM-71], [TFQM-72], [TFQM-73], [TFQM-74], [TFQM-75], [TFQM-76], [TFQM-77], [TFQM-78], [TFQM-79], and [TFQM-80]
+paper.md	9	12	TFQM-76	TFQM	5746	0], [TFQM-71], [TFQM-72], [TFQM-73], [TFQM-74], [TFQM-75], [TFQM-76], [TFQM-77], [TFQM-78], [TFQM-79], and [TFQM-80].
+paper.md	9	13	TFQM-77	TFQM	5757	1], [TFQM-72], [TFQM-73], [TFQM-74], [TFQM-75], [TFQM-76], [TFQM-77], [TFQM-78], [TFQM-79], and [TFQM-80].
+paper.md	9	14	TFQM-78	TFQM	5768	2], [TFQM-73], [TFQM-74], [TFQM-75], [TFQM-76], [TFQM-77], [TFQM-78], [TFQM-79], and [TFQM-80].
+paper.md	9	15	TFQM-79	TFQM	5779	3], [TFQM-74], [TFQM-75], [TFQM-76], [TFQM-77], [TFQM-78], [TFQM-79], and [TFQM-80].
+paper.md	9	16	TFQM-80	TFQM	5794	[TFQM-75], [TFQM-76], [TFQM-77], [TFQM-78], [TFQM-79], and [TFQM-80].
+paper.md	19	1	TFQM-09	TFQM	226	The $C_4$ repair class does not determine sector weights (`TFQM-09`). Probability redundancy, interference, `FQ-CHANNEL-ISO`,
+paper.md	19	2	TFQ-0006	TFQ	325	rference, `FQ-CHANNEL-ISO`, `FQ-POP-TABLE`, seven imports (`TFQ-0006`), `QM_062` / `QM_061`, `DER-12310`–`DER-12312`, and `Suppo
+paper.md	23	1	TFQ-0044	TFQ	277	a_mub`, `null_cone_replay`, `quantum_import_finite_maps`), `TFQ-0044`, `TFQ-0106`–`TFQ-0107`, Four-Wall boundary, 24 Python modu
+paper.md	23	2	TFQ-0106	TFQ	289	l_cone_replay`, `quantum_import_finite_maps`), `TFQ-0044`, `TFQ-0106`–`TFQ-0107`, Four-Wall boundary, 24 Python modules of which
+paper.md	23	3	TFQ-0107	TFQ	300	ay`, `quantum_import_finite_maps`), `TFQ-0044`, `TFQ-0106`–`TFQ-0107`, Four-Wall boundary, 24 Python modules of which 10 are std
+paper.md	25	1	TFQM-63	TFQM	318	, Stage 8–10 gates, the 5-pillar containerless synthesis (`[TFQM-63]`–`[TFQM-67]`), and the still-open items OWE-3885, OWE-3008
+paper.md	25	2	TFQM-67	TFQM	330	gates, the 5-pillar containerless synthesis (`[TFQM-63]`–`[TFQM-67]`), and the still-open items OWE-3885, OWE-3008, OWE-3067,
+paper.md	33	1	TFQM-04	TFQM	217	`LpGeneralCertificate.lean`, $K_{2,3}$ trace-zero duality (`TFQM-04`–`TFQM-08`, `TFQM-54`) | Package-local `code/rust/review_co
+paper.md	33	2	TFQM-08	TFQM	227	Certificate.lean`, $K_{2,3}$ trace-zero duality (`TFQM-04`–`TFQM-08`, `TFQM-54`) | Package-local `code/rust/review_controls.rs`
+paper.md	33	3	TFQM-54	TFQM	238	.lean`, $K_{2,3}$ trace-zero duality (`TFQM-04`–`TFQM-08`, `TFQM-54`) | Package-local `code/rust/review_controls.rs` (`r=(0)` f
+paper.md	34	1	TFQM-09	TFQM	315	-RIVAL` `I_3=-1` countermodel (`FiniteQM/Witnesses.lean`) (`TFQM-09`–`TFQM-15`, `TFQM-55`, `TFQM-57`) | `code/rust/finite_qm/`
+paper.md	34	2	TFQM-15	TFQM	325	_3=-1` countermodel (`FiniteQM/Witnesses.lean`) (`TFQM-09`–`TFQM-15`, `TFQM-55`, `TFQM-57`) | `code/rust/finite_qm/` (`finite_q
+paper.md	34	3	TFQM-55	TFQM	336	termodel (`FiniteQM/Witnesses.lean`) (`TFQM-09`–`TFQM-15`, `TFQM-55`, `TFQM-57`) | `code/rust/finite_qm/` (`finite_qm_witness`,
+paper.md	34	4	TFQM-57	TFQM	347	FiniteQM/Witnesses.lean`) (`TFQM-09`–`TFQM-15`, `TFQM-55`, `TFQM-57`) | `code/rust/finite_qm/` (`finite_qm_witness`, `dag_check
+paper.md	35	1	TFQM-16	TFQM	310	e KS, uniform ray completion, Cabello 146-vertex polytope (`TFQM-16`–`TFQM-20`, `TFQM-58`) | `code/rust/review_controls.rs`, `c
+paper.md	35	2	TFQM-20	TFQM	320	orm ray completion, Cabello 146-vertex polytope (`TFQM-16`–`TFQM-20`, `TFQM-58`) | `code/rust/review_controls.rs`, `code/rust/s
+paper.md	35	3	TFQM-58	TFQM	331	pletion, Cabello 146-vertex polytope (`TFQM-16`–`TFQM-20`, `TFQM-58`) | `code/rust/review_controls.rs`, `code/rust/sciences/phy
+paper.md	36	1	TFQM-21	TFQM	378	mathcal{W}\notin\operatorname{args}(\operatorname{Pred})$ (`TFQM-21`–`TFQM-27`, `TFQM-56`, `TFQM-62`–`TFQM-63`) | `code/rust/fi
+paper.md	36	2	TFQM-27	TFQM	388	\notin\operatorname{args}(\operatorname{Pred})$ (`TFQM-21`–`TFQM-27`, `TFQM-56`, `TFQM-62`–`TFQM-63`) | `code/rust/finite_qm/sr
+paper.md	36	3	TFQM-56	TFQM	399	atorname{args}(\operatorname{Pred})$ (`TFQM-21`–`TFQM-27`, `TFQM-56`, `TFQM-62`–`TFQM-63`) | `code/rust/finite_qm/src/lib.rs` (
+paper.md	36	4	TFQM-62	TFQM	410	gs}(\operatorname{Pred})$ (`TFQM-21`–`TFQM-27`, `TFQM-56`, `TFQM-62`–`TFQM-63`) | `code/rust/finite_qm/src/lib.rs` (`NotAChanne
+paper.md	36	5	TFQM-63	TFQM	420	torname{Pred})$ (`TFQM-21`–`TFQM-27`, `TFQM-56`, `TFQM-62`–`TFQM-63`) | `code/rust/finite_qm/src/lib.rs` (`NotAChannel`, `NotAn
+paper.md	37	1	TFQM-28	TFQM	281	icalActionWave.lean` ($\Delta a=0$), `VarietyFisher.lean` (`TFQM-28`–`TFQM-32`, `TFQM-54`, `TFQM-60`) | `code/rust/tests/tfqm_d
+paper.md	37	2	TFQM-32	TFQM	291	Wave.lean` ($\Delta a=0$), `VarietyFisher.lean` (`TFQM-28`–`TFQM-32`, `TFQM-54`, `TFQM-60`) | `code/rust/tests/tfqm_dynamics_re
+paper.md	37	3	TFQM-54	TFQM	302	($\Delta a=0$), `VarietyFisher.lean` (`TFQM-28`–`TFQM-32`, `TFQM-54`, `TFQM-60`) | `code/rust/tests/tfqm_dynamics_review/paper_
+paper.md	37	4	TFQM-60	TFQM	313	0$), `VarietyFisher.lean` (`TFQM-28`–`TFQM-32`, `TFQM-54`, `TFQM-60`) | `code/rust/tests/tfqm_dynamics_review/paper_controls.rs
+paper.md	38	1	TFQ-0044	TFQ	241	.lean`, `MajoranaCore.lean`, `AnyonRibbonRacahGauge.lean` (`TFQ-0044`), `Ref_AuditMub6Axioms.lean`, `CosmologicalCouplingReplay.
+paper.md	38	2	TFQM-33	TFQM	491	`, `ObserverQM.lean`, `ContainerlessFactoringKernel.lean` (`TFQM-33`–`TFQM-51`, `TFQM-59`, `TFQM-61`, `TFQM-64`–`TFQM-67`) | `c
+paper.md	38	3	TFQM-51	TFQM	501	erQM.lean`, `ContainerlessFactoringKernel.lean` (`TFQM-33`–`TFQM-51`, `TFQM-59`, `TFQM-61`, `TFQM-64`–`TFQM-67`) | `code/rust/s
+paper.md	38	4	TFQM-59	TFQM	512	`ContainerlessFactoringKernel.lean` (`TFQM-33`–`TFQM-51`, `TFQM-59`, `TFQM-61`, `TFQM-64`–`TFQM-67`) | `code/rust/sign_control
+paper.md	38	5	TFQM-61	TFQM	523	lessFactoringKernel.lean` (`TFQM-33`–`TFQM-51`, `TFQM-59`, `TFQM-61`, `TFQM-64`–`TFQM-67`) | `code/rust/sign_controls.rs` (26 c
+paper.md	38	6	TFQM-64	TFQM	534	ngKernel.lean` (`TFQM-33`–`TFQM-51`, `TFQM-59`, `TFQM-61`, `TFQM-64`–`TFQM-67`) | `code/rust/sign_controls.rs` (26 checks), `co
+paper.md	38	7	TFQM-67	TFQM	544	ean` (`TFQM-33`–`TFQM-51`, `TFQM-59`, `TFQM-61`, `TFQM-64`–`TFQM-67`) | `code/rust/sign_controls.rs` (26 checks), `code/rust/sc
+paper.md	46	1	TFQM-01	TFQM	80	aim in this monograph carries an inline ledger identifier `[TFQM-01]` through `[TFQM-80]` and one evidentiary tag:
+paper.md	46	2	TFQM-80	TFQM	100	h carries an inline ledger identifier `[TFQM-01]` through `[TFQM-80]` and one evidentiary tag:
+paper.md	59	1	TFQM-01	TFQM	407	tion baseline `f80d98a507de34edfb3e77527ffd59ffc73ae73b`) `[TFQM-01]`.
+paper.md	70	1	TFQM-01	TFQM	588	tabulates every single one of the `36` stages explicitly `[TFQM-01]`. Note carefully that on the 177-node pre-genesis to finit
+paper.md	70	2	TFQM-44	TFQM	922	NDITIONAL_ON_IMPORT + 11 GAP_NO_DERIVATION = 172` routes) `[TFQM-44]`, whereas nine overlapping TFQM identifiers (`TFQ-0003`, `
+paper.md	70	3	TFQ-0003	TFQ	977	s) `[TFQM-44]`, whereas nine overlapping TFQM identifiers (`TFQ-0003`, `TFQ-0319`–`TFQ-0326`) coexist in Omega's `4,802`-node v2
+paper.md	70	4	TFQ-0319	TFQ	989	]`, whereas nine overlapping TFQM identifiers (`TFQ-0003`, `TFQ-0319`–`TFQ-0326`) coexist in Omega's `4,802`-node v2 store under
+paper.md	70	5	TFQ-0326	TFQ	1000	nine overlapping TFQM identifiers (`TFQ-0003`, `TFQ-0319`–`TFQ-0326`) coexist in Omega's `4,802`-node v2 store under independen
+paper.md	72	1	TFQM-02	TFQM	226	[Lean 4]** in `FiniteFieldFamily.lean` and `Carrier.rs`) `[TFQM-02]`:
+paper.md	82	1	TFQM-03	TFQM	174	rungs separating finite consequences from supplied terms `[TFQM-03]`:
+paper.md	103	1	TFQM-04	TFQM	129	ESIS` / `GENESIS`), never claimed as derived from nothing `[TFQM-04]`:
+paper.md	113	1	TFQM-05	TFQM	149	all/finite cases; **Derived, conditional on** stated laws `[TFQM-05]`):
+paper.md	117	1	TFQM-06	TFQM	796	re-verified live in this session by `review_controls.rs`) `[TFQM-06]`. Note also that equivalence of $\Phi_1$ with a Banach quo
+paper.md	121	1	TFQM-07	TFQM	208	el monotonicity brings $\ell^1$ back on state differences `[TFQM-07]`, `[TFQM-08]`:
+paper.md	121	2	TFQM-08	TFQM	221	ty brings $\ell^1$ back on state differences `[TFQM-07]`, `[TFQM-08]`:
+paper.md	128	1	TFQM-54	TFQM	410	Z(D(x,y))`) while keeping every extra hypothesis visible `[TFQM-54]`:
+paper.md	133	1	TFQM-07	TFQM	693	gence for trace-zero repairs from literal zero divergence (`TFQM-07`) and showing that all-dimensional CPTP contractivity plus
+paper.md	133	2	TFQM-08	TFQM	809	ivity plus homogeneity selects the trace norm up to scale (`TFQM-08`).
+paper.md	136	1	TFQM-81	TFQM	15	**Statement** [TFQM-81]. Let $V$ be a nonzero finite-dimensional rational vector s
+paper.md	150	1	TFQM-82	TFQM	15	**Statement** [TFQM-82]. Let $K=\mathbb Q(i)$ and supply $U=\begin{pmatrix}a&-\bar
+paper.md	177	1	TFQM-09	TFQM	67	l cochain values do not determine positive sector weights `[TFQM-09]`. On the directed 4-cycle, $(1,1,0,0) - (0,0,1,1) = d_0(0,
+paper.md	183	1	TFQM-10	TFQM	117	des $c_i$ satisfying $|c_i|^2 = w_i$ on sectors $i$. Then `[TFQM-10]`
+paper.md	191	1	TFQM-11	TFQM	118	mard mixing occurs (**Derived [Lean 4]** + **Witnessed**) `[TFQM-11]`:
+paper.md	208	1	TFQM-11	TFQM	919	scharge a section-free uniqueness statement off the image `[TFQM-11]`.
+paper.md	211	1	TFQM-56	TFQM	1262	/ `grants_authority = false` on any structure certificate `[TFQM-56]`.
+paper.md	221	1	TFQ-0006	TFQ	37	### 3.3 The Seven Priced Imports of `TFQ-0006` and Conditional Completion
+paper.md	223	1	TFQ-0006	TFQ	113	bert carrier consumes **seven explicitly priced imports** (`TFQ-0006`, kept **Open** by design rather than silently absorbed) `[
+paper.md	223	2	TFQM-12	TFQM	181	`, kept **Open** by design rather than silently absorbed) `[TFQM-12]`:
+paper.md	235	1	TFQ-0313	TFQ	911	remain isolated examples (`Z4ModuleOperatorAlgebra.lean`, `TFQ-0313` **Open**).
+paper.md	237	1	TFQM-54	TFQM	60	Under the `ana_001` reading chain (`QM_062`, `QM_061 §6`, `[TFQM-54]`), the quarter-turn $J(x,y)=(-y,x)$ ($J^2=-I$) together wi
+paper.md	241	1	TFQM-57	TFQM	1943	derive cross-sector additivity (`separable_iff_axis_sum`) `[TFQM-57]`.
+paper.md	242	1	TFQM-58	TFQM	852	(`MatrixFiniteRecovery.lean`, `ComplexFieldImport.lean`) `[TFQM-58]`.
+paper.md	244	1	TFQM-13	TFQM	365	for real bounded $\mathbb{Q}$-linear operator extension) `[TFQM-13]`. Crucially, $\mathbb{Q}$-linear real-vector agreement fai
+paper.md	254	1	TFQM-14	TFQM	513	t monotonicity, **Witnessed** in Rust for integer powers) `[TFQM-14]`.
+paper.md	255	1	TFQM-15	TFQM	993	(\zeta_{12})=\zeta_{12}^5$ forces $B=0 \iff \alpha=\beta$ `[TFQM-15]`. Independently, the two-sector Gaussian-integer paper rou
+paper.md	255	2	TFQM-57	TFQM	1547	{2^k}$ / $C_4$ classification of `DER-12310`–`DER-12312` (`[TFQM-57]`). Dropping `FQ-I3-LAW` admits the explicit gate-surviving
+paper.md	255	3	TFQM-55	TFQM	2293	(0,1)+(0,i)` (`2` with $I_3 = -1$ vs. `3` with $I_3 = 0$) `[TFQM-55]`.
+paper.md	256	1	TFQM-16	TFQM	498	with $v(E) = \operatorname{Re}\operatorname{Tr}(\rho E)$ `[TFQM-16]`. Every hypothesis is load-bearing: dropping normalization
+paper.md	260	1	TFQM-55	TFQM	16	**Statement** `[TFQM-55]` (**Derived [prose] on the following terms**). On the addi
+paper.md	278	1	TFQM-17	TFQM	299	S`, **Refuted** via **Derived [Lean 4]** countermodels)** `[TFQM-17]`:
+paper.md	282	1	TFQM-17	TFQM	641	rigidity on $\mathbb{Q}(i)^3$ is definitively **Refuted** `[TFQM-17]`.
+paper.md	283	1	TFQM-18	TFQM	400	l admitting the non-quadratic nonnegative map $(1+s_3)/3$ `[TFQM-18]`.
+paper.md	285	1	TFQM-68	TFQM	102	fication witness beside those frame-function countermodels [TFQM-68], [TFQM-69]. The element a = (−3 − 8√2)/17 has square (137
+paper.md	285	2	TFQM-69	TFQM	113	tness beside those frame-function countermodels [TFQM-68], [TFQM-69]. The element a = (−3 − 8√2)/17 has square (137 + 48√2)/289
+paper.md	289	1	TFQM-19	TFQM	171	[Lean 4], conditional on** continuity & completeness):** `[TFQM-19]`
+paper.md	297	1	TFQM-20	TFQM	135	contextual assignments and from positive semidefiniteness `[TFQM-20]`:
+paper.md	299	1	TFQM-20	TFQM	1033	inite ray-positivity from the full PSD Bloch/Hilbert cone `[TFQM-20]`.
+paper.md	308	1	TFQM-21	TFQM	771	ts.rs` / `heisenberg_unique.rs` verifies the intertwiner) `[TFQM-21]`. Seed existence/normalization is not free over arbitrary
+paper.md	310	1	TFQM-22	TFQM	750	y; calibrated controlled shift in `TfqmTensorShift.lean`) `[TFQM-22]`. Notice that operational local tomography is equivalent t
+paper.md	314	1	TFQM-22	TFQM	50	**Statement** Under the tensor-product terms of `[TFQM-22]`, the five real Tiles product rays give a rational mixed s
+paper.md	335	1	TFQM-23	TFQM	207	ll regimes exactly (**Derived [Lean 4]** + **Witnessed**) `[TFQM-23]`:
+paper.md	344	1	TFQM-54	TFQM	338	cross source sections agree under a local sign relabeling `[TFQM-54]`).
+paper.md	346	1	TFQM-24	TFQM	554	plies |S| \le 2$ or $\gamma_{\text{Čech}} = |\epsilon_h|$ `[TFQM-24]`.
+paper.md	350	1	TFQM-62	TFQM	16	**Statement** `[TFQM-62]` (**Derived [Lean 4] + Witnessed + Scope Fence**). Across
+paper.md	358	1	TFQM-05	TFQM	46	**Discharges / Extends** Unifies §2.2–§2.3 (`[TFQM-05]`–`[TFQM-07]`), §3.2 (`[TFQM-11]`), §5.2–§5.3 (`[TFQM-23]`,
+paper.md	358	2	TFQM-07	TFQM	58	**Discharges / Extends** Unifies §2.2–§2.3 (`[TFQM-05]`–`[TFQM-07]`), §3.2 (`[TFQM-11]`), §5.2–§5.3 (`[TFQM-23]`, `[TFQM-25]`
+paper.md	358	3	TFQM-11	TFQM	78	ends** Unifies §2.2–§2.3 (`[TFQM-05]`–`[TFQM-07]`), §3.2 (`[TFQM-11]`), §5.2–§5.3 (`[TFQM-23]`, `[TFQM-25]`), and §6.1 (`[TFQM-
+paper.md	358	4	TFQM-23	TFQM	103	(`[TFQM-05]`–`[TFQM-07]`), §3.2 (`[TFQM-11]`), §5.2–§5.3 (`[TFQM-23]`, `[TFQM-25]`), and §6.1 (`[TFQM-28]`) under a single rung
+paper.md	358	5	TFQM-25	TFQM	116	`[TFQM-07]`), §3.2 (`[TFQM-11]`), §5.2–§5.3 (`[TFQM-23]`, `[TFQM-25]`), and §6.1 (`[TFQM-28]`) under a single rung-indexed Term
+paper.md	358	6	TFQM-28	TFQM	140	QM-11]`), §5.2–§5.3 (`[TFQM-23]`, `[TFQM-25]`), and §6.1 (`[TFQM-28]`) under a single rung-indexed Terms ledger (`Q-01`–`Q-36`)
+paper.md	370	1	TFQM-83	TFQM	15	**Statement** [TFQM-83]. Let $A_x,B_y$ be self-adjoint involutions with every cros
+paper.md	386	1	TFQM-25	TFQM	306	accessible coherence without selecting a single outcome) `[TFQM-25]`:
+paper.md	391	1	TFQM-26	TFQM	380	erver variables (`WorldObserverDirectedColimitNoGo.lean`) `[TFQM-26]`.
+paper.md	392	1	TFQM-27	TFQM	679	h $\le 2^{-k}$ replace exact entropy inside finite hosts) `[TFQM-27]`.
+paper.md	393	1	TFQM-63	TFQM	1817	constraints are *not needed, not excluded* on finite data `[TFQM-63]`.
+paper.md	401	1	TFQM-68	TFQM	26	**Field classification** [TFQM-68], [TFQM-69]. `deutsch_wallace_counterexample`, `dw_galois_c
+paper.md	401	2	TFQM-69	TFQM	37	**Field classification** [TFQM-68], [TFQM-69]. `deutsch_wallace_counterexample`, `dw_galois_counterexamp
+paper.md	403	1	TFQM-70	TFQM	18	**Slit duality** [TFQM-70], [TFQM-71]. Visibility is the interference weight. For pri
+paper.md	403	2	TFQM-71	TFQM	29	**Slit duality** [TFQM-70], [TFQM-71]. Visibility is the interference weight. For priors w1 and
+paper.md	413	1	TFQM-72	TFQM	14	**Dilation** [TFQM-72]. `dilation_block` is the block sum of the 2 by 2 identity
+paper.md	415	1	TFQM-73	TFQM	25	**Eraser and reversal** [TFQM-73], [TFQM-74]. `eraser_marginals_sum_flat` and `quantum_erase
+paper.md	415	2	TFQM-74	TFQM	36	**Eraser and reversal** [TFQM-73], [TFQM-74]. `eraser_marginals_sum_flat` and `quantum_eraser_flat_sum`
+paper.md	423	1	TFQM-75	TFQM	24	**Non-establishments** [TFQM-75]. DS-05: the overlap formula has no consciousness parameter
+paper.md	425	1	TFQM-63	TFQM	22	**Relative records** [TFQM-63]. With the measurement rule held fixed, a relative record p
+paper.md	427	1	TFQM-76	TFQM	15	**Generator** [TFQM-76], [TFQM-77]. `leibniz_holds` checks δ(AB) = δ(A) B + A δ(B)
+paper.md	427	2	TFQM-77	TFQM	26	**Generator** [TFQM-76], [TFQM-77]. `leibniz_holds` checks δ(AB) = δ(A) B + A δ(B) for the qu
+paper.md	429	1	TFQM-78	TFQM	25	**Supplied literature** [TFQM-78], [TFQM-79]. Lamperti (1958) and Li and So (1994) remain Su
+paper.md	429	2	TFQM-79	TFQM	36	**Supplied literature** [TFQM-78], [TFQM-79]. Lamperti (1958) and Li and So (1994) remain Supplied: the
+paper.md	429	3	TFQM-77	TFQM	147	in Supplied: the in-repo check is only the power family of [TFQM-77]. Paper 080 is two issues, scalar-identity vertex divergenc
+paper.md	431	1	TFQM-80	TFQM	22	**Open obligations** [TFQM-80]. OWE-3885, OWE-3008, OWE-3067, OWE-3135, OWE-3513, and OWE
+paper.md	439	1	TFQM-28	TFQM	166	`FINITE_QM_DYNAMICS` + `CONTINUUM_INTERFACE`, 70 records) `[TFQM-28]`, `[TFQM-29]`:
+paper.md	439	2	TFQM-29	TFQM	179	NAMICS` + `CONTINUUM_INTERFACE`, 70 records) `[TFQM-28]`, `[TFQM-29]`:
+paper.md	443	1	TFQM-60	TFQM	1428	`resolution_gap_008` (`stone_continuum_interface_priced`) `[TFQM-60]`. Similarly, non-trivial causal partial order among events
+paper.md	444	1	TFQM-54	TFQM	702	). On $M_d(\mathbb{Q}(i))$ (`WDP §19A.6` / `Proofs §4.3`, `[TFQM-54]`), supplying the full matrix algebra, conjugate-linear adj
+paper.md	445	1	TFQM-54	TFQM	697	t{5})/10`, obstructing finite equal-weight representation `[TFQM-54]`, leaving records without many-worlds selection). Moreover
+paper.md	449	1	TFQM-30	TFQM	242	ssicalBranchResidual.lean`) exposes the exact gap of both `[TFQM-30]`, `[TFQM-31]`, `[TFQM-32]`:
+paper.md	449	2	TFQM-31	TFQM	255	esidual.lean`) exposes the exact gap of both `[TFQM-30]`, `[TFQM-31]`, `[TFQM-32]`:
+paper.md	449	3	TFQM-32	TFQM	268	) exposes the exact gap of both `[TFQM-30]`, `[TFQM-31]`, `[TFQM-32]`:
+paper.md	451	1	TFQM-30	TFQM	558	(**Derived [Lean 4]** in 1D and 3D; constant scalar mass) `[TFQM-30]`:
+paper.md	459	1	TFQM-31	TFQM	151	* in rings & **Witnessed** in `classical_action_wave`):** `[TFQM-31]`
+paper.md	465	1	TFQM-32	TFQM	191	variety_fisher`, **Derived [Lean 4]** + **Witnessed**):** `[TFQM-32]`
+paper.md	471	1	TFQM-84	TFQM	15	**Statement** [TFQM-84]. On $S=K^2$ with $K=\mathbb Q(i)$, write a Hermitian matri
+paper.md	493	1	TFQM-85	TFQM	15	**Statement** [TFQM-85]. On an oriented nondegenerate metric space, the Hodge oper
+paper.md	511	1	TFQM-86	TFQM	15	**Statement** [TFQM-86]. Supply positive Hermitian pairings $P_v$ and invertible o
+paper.md	532	1	TFQM-33	TFQM	212	antum/FermionSign/FermionSignOrbits.lean`, `tfqm_fsp`):** `[TFQM-33]`
+paper.md	533	1	TFQM-34	TFQM	437	UTED` (**Refuted**, `FrustratedSpectrumObstruction.lean`) `[TFQM-34]`.
+paper.md	534	1	TFQM-64	TFQM	1345	est witness: $4$-site star with an odd-parity pair cycle) `[TFQM-64]`.
+paper.md	536	1	TFQM-35	TFQM	172	`, `MajoranaCore.lean`, `MajoranaCliffordParity.lean`):** `[TFQM-35]`
+paper.md	538	1	TFQ-0044	TFQ	83	h weighted-metric unitarity and `SU(3)_c` non-equivalence (`TFQ-0044`, [`AnyonRibbonRacahGauge.lean`](../../../../fm/lean/Scienc
+paper.md	538	2	TFQM-59	TFQM	226	tum/AnyonRibbonRacahGauge.lean), **Derived [Lean 4]**):** `[TFQM-59]`
+paper.md	540	1	TFQM-36	TFQM	151	ga_mub_math`, `omega_mub`, `Ref_AuditMub6Axioms.lean`):** `[TFQM-36]`
+paper.md	545	1	TFQM-52	TFQM	16	**Statement** `[TFQM-52]` (**Derived [prose]**). Identify an occupation state with
+paper.md	569	1	TFQM-37	TFQM	768	ntum_physics/verification/quantum_import_finite_maps.rs) (`[TFQM-37]`–`[TFQM-43]`):
+paper.md	569	2	TFQM-43	TFQM	780	/verification/quantum_import_finite_maps.rs) (`[TFQM-37]`–`[TFQM-43]`):
+paper.md	574	1	TFQM-37	TFQM	462	athbb{Q}(i))$ Ward identity $Z_1 = Z_2$ & IR cancellation `[TFQM-37]`, `[TFQM-38]`. | `nonabelian_dfm_control.py` & `symanzik_t
+paper.md	574	2	TFQM-38	TFQM	475	Ward identity $Z_1 = Z_2$ & IR cancellation `[TFQM-37]`, `[TFQM-38]`. | `nonabelian_dfm_control.py` & `symanzik_two_forest_bph
+paper.md	575	1	TFQM-39	TFQM	454	eneracies $n^2$, Balmer $-1/n^2$, fine structure $-5/128$ `[TFQM-39]`. | `vacuum_polarization_lamb_shift_control.py`, `algebrai
+paper.md	576	1	TFQM-15	TFQM	331	mes 5$ proxy matrix, $\mathbb{Z}[\zeta_{12}]$ Sorkin cone `[TFQM-15]`, `[TFQM-26]`. | `page_wootters_tsirelson_wigner_control.p
+paper.md	576	2	TFQM-26	TFQM	344	matrix, $\mathbb{Z}[\zeta_{12}]$ Sorkin cone `[TFQM-15]`, `[TFQM-26]`. | `page_wootters_tsirelson_wigner_control.py`, `foundati
+paper.md	577	1	TFQM-40	TFQM	503	s $1/302$, Creutz confinement witness on $3\times 3$ grid `[TFQM-40]`. | `electroweak_dfm_weinberg_control.py` **executed live*
+paper.md	578	1	TFQM-41	TFQM	661	{2,8,18,32\}$, noble gases $Z\in\{2,10,18,36,54,86,118\}$ `[TFQM-41]`. | `pauli_spin_statistics_graph_control.py` **executed li
+paper.md	579	1	TFQM-42	TFQM	512	c^2=9$ ratio & Gell-Mann–Okubo octet/decuplet polynomials `[TFQM-42]`. | `atomic_dirac_lamb_hartree_fock_control.py`, `qed_weak
+paper.md	580	1	TFQM-43	TFQM	337	C_1(m)\in\{2,-2,0,0\}$ & Haldane $M^2$ vs. $27 t_2^2 s^2$ `[TFQM-43]`. | `regge_gravity_ghz_chern_control.py`, `gravity/regge_g
+paper.md	582	1	TFQM-61	TFQM	176	g identification with continuum quantum gravity (`FQ-QG`) `[TFQM-61]`: [`CosmologicalCouplingReplay.lean`](../../../../fm/lean/
+paper.md	582	2	TFQ-0106	TFQ	306	ences/Physics/Relativity/CosmologicalCouplingReplay.lean) (`TFQ-0106`, `12` theorems) replays `evaluate_action(K,V)` and `effect
+paper.md	582	3	TFQ-0107	TFQ	802	es/Physics/Relativity/FieldEquationConstraintReplay.lean) (`TFQ-0107`, `10` theorems) replays 4D Regge edge residuals and the si
+paper.md	583	1	TFQ-1213	TFQ	668	es U_S$ with discrete simplicial Regge vertex constraints (`TFQ-1213`). The discrete DeWitt kinetic bilinear form $G(\pi) = \sum
+paper.md	583	2	TFQM-65	TFQM	1746	etime while blocking non-unique continuum identifications `[TFQM-65]`.
+paper.md	587	1	TFQM-44	TFQM	423	ement_control.py)) summarizes all non-closable boundaries `[TFQM-44]`:
+paper.md	594	1	TFQM-45	TFQM	823	ase $\pi/4$, and short-time decay vs. exact bath revival) `[TFQM-45]`, `[TFQM-46]`, `[TFQM-47]`.
+paper.md	594	2	TFQM-46	TFQM	836	and short-time decay vs. exact bath revival) `[TFQM-45]`, `[TFQM-46]`, `[TFQM-47]`.
+paper.md	594	3	TFQM-47	TFQM	849	e decay vs. exact bath revival) `[TFQM-45]`, `[TFQM-46]`, `[TFQM-47]`.
+paper.md	602	1	TFQM-48	TFQM	70	listed below was verified present on disk (`2026-12-08`) `[TFQM-48]`:
+paper.md	606	1	TFQM-55	TFQM	1418	monograph_fq.md`](docs/sources/finite_qm_monograph_fq.md) `[TFQM-55]`, `[TFQM-56]`, `[TFQM-62]`.
+paper.md	606	2	TFQM-56	TFQM	1431	md`](docs/sources/finite_qm_monograph_fq.md) `[TFQM-55]`, `[TFQM-56]`, `[TFQM-62]`.
+paper.md	606	3	TFQM-62	TFQM	1444	rces/finite_qm_monograph_fq.md) `[TFQM-55]`, `[TFQM-56]`, `[TFQM-62]`.
+paper.md	616	1	TFQ-0044	TFQ	1140	lean/Sciences/Physics/Quantum/AnyonRibbonRacahGauge.lean) (`TFQ-0044`), [`fm/lean/Math/PhaseKernels/CayleyStep.lean`](../../../.
+paper.md	616	2	TFQ-0106	TFQ	1833	ences/Physics/Relativity/CosmologicalCouplingReplay.lean) (`TFQ-0106`), [`fm/lean/Sciences/Physics/Relativity/FieldEquationConst
+paper.md	616	3	TFQ-0107	TFQ	2006	es/Physics/Relativity/FieldEquationConstraintReplay.lean) (`TFQ-0107`), and [`code/rust/sciences/physics/relativity/null_cone_re
+paper.md	664	1	TFQ-0006	TFQ	629	ON-QI3-POINTWISE-TO-UNIFORM`), discharge of the 7 imports (`TFQ-0006`), update descent criterion (`TFQ-0284`), quantum-ingredien
+paper.md	664	2	TFQ-0284	TFQ	668	e of the 7 imports (`TFQ-0006`), update descent criterion (`TFQ-0284`), quantum-ingredient census uniqueness (`TFQ-0286`), secon
+paper.md	664	3	TFQ-0286	TFQ	719	terion (`TFQ-0284`), quantum-ingredient census uniqueness (`TFQ-0286`), second Gram-form failure (`TFQ-0297`), declared ray sect
+paper.md	664	4	TFQ-0297	TFQ	758	census uniqueness (`TFQ-0286`), second Gram-form failure (`TFQ-0297`), declared ray section (`TFQ-0298`), redundancy vs. unique
+paper.md	664	5	TFQ-0298	TFQ	793	cond Gram-form failure (`TFQ-0297`), declared ray section (`TFQ-0298`), redundancy vs. uniqueness certificate (`TFQ-0308`), fini
+paper.md	664	6	TFQ-0308	TFQ	845	ction (`TFQ-0298`), redundancy vs. uniqueness certificate (`TFQ-0308`), finite-module operator shadows (`TFQ-0313`), and the thr
+paper.md	664	7	TFQ-0313	TFQ	890	certificate (`TFQ-0308`), finite-module operator shadows (`TFQ-0313`), and the three-path participant warrant for all-triples $
+paper.md	666	1	TFQM-66	TFQM	2161	`CLAIM_LEDGER.md` `OWE-3000` intake queue explicitly open `[TFQM-66]`.
+paper.md	668	1	TFQM-80	TFQM	74	adds the following obligations and does not discharge them [TFQM-80]. OWE-3885 is the Deutsch–Wallace Galois datum (conductor 8
+paper.md	668	2	TFQM-68	TFQM	202	and the off-diagonal value √2 − 1); the local conjugate in [TFQM-68] sits beside it and does not close it. OWE-3008 is Gleason
+paper.md	668	3	TFQM-77	TFQM	399	nents in {1, 3, 4} beyond the four-point family checked in [TFQM-77]. OWE-3135 is the Hadamard-symmetric rival. OWE-3513 and OW
+paper.md	674	1	TFQM-49	TFQM	6	- **`[TFQM-49]` Exact dyadic quantum factoring without continuous rotatio
+paper.md	674	2	TFQ-0006	TFQ	347	c registers $Q = 2^{16n}$ (`279-01`, Theorem 1.1) sharpens `TFQ-0006` Import #3: continuous $U(1)$ rotations are required for co
+paper.md	675	1	TFQM-50	TFQM	6	- **`[TFQM-50]` Signed pushforwards unify Majorana readout obstructions a
+paper.md	676	1	TFQM-51	TFQM	6	- **`[TFQM-51]` Uniform classical factoring and `OWE-51` (`P` vs `NP`) re
+paper.md	681	1	TFQM-53	TFQM	16	**Statement** `[TFQM-53]` (**Derived [prose]**). Sample a finite real signed ensemb
+paper.md	703	1	TFQM-50	TFQM	215	and 006 guide, commit `4cfb3f08~1`). The TFQM analogue in `[TFQM-50]` is a pair of finite rings with identical single-particle
+paper.md	708	1	TFQM-67	TFQM	245	assical physics foundations under explicit finite `Terms` `[TFQM-67]`:
+paper_claim_ledger.md	17	1	TFQM-81	TFQM	4	For TFQM-81–86, **PROVED** names a cited Lean result at its stated scop
+paper_claim_ledger.md	22	1	TFQ-0006	TFQ	116	en declared input terms or external mathematical premises (`TFQ-0006`, Gleason continuity, Baker's theorem, tensor local tomogra
+paper_claim_ledger.md	28	1	TFQM-01	TFQM	33	## Part 1 — Master Claim Table (`TFQM-01` through `TFQM-86`)
+paper_claim_ledger.md	28	2	TFQM-86	TFQM	51	## Part 1 — Master Claim Table (`TFQM-01` through `TFQM-86`)
+paper_claim_ledger.md	32	1	TFQM-01	TFQM	3	| `TFQM-01` | §1.1–1.2 | Witnessed | The pinned TFQM corpus carries `1
+paper_claim_ledger.md	33	1	TFQM-02	TFQM	3	| `TFQM-02` | §1.2 | Derived [Lean 4] + Derived [prose] | Five meaning
+paper_claim_ledger.md	34	1	TFQM-03	TFQM	3	| `TFQM-03` | §1.3 | Derived [prose] + Witnessed | The 8-rung audit se
+paper_claim_ledger.md	35	1	TFQM-04	TFQM	3	| `TFQM-04` | §2.1 | Derived [Lean 4] + Supplied | Root `Real0` coprod
+paper_claim_ledger.md	36	1	TFQM-05	TFQM	3	| `TFQM-05` | §2.2 | Derived [Lean 4] (cases) + Derived, conditional o
+paper_claim_ledger.md	37	1	TFQM-06	TFQM	3	| `TFQM-06` | §2.2 | Derived [Lean 4] + Witnessed (live) | Cochain dua
+paper_claim_ledger.md	38	1	TFQM-07	TFQM	3	| `TFQM-07` | §2.3 | Derived [prose] + Witnessed | On $\operatorname{H
+paper_claim_ledger.md	39	1	TFQM-08	TFQM	3	| `TFQM-08` | §2.3 | Derived [Lean 4], conditional on CPTP over $M_n(\
+paper_claim_ledger.md	40	1	TFQM-09	TFQM	3	| `TFQM-09` | §3.1 | Derived [Lean 4] | Even cycles $C_4$ admit non-un
+paper_claim_ledger.md	41	1	TFQM-10	TFQM	3	| `TFQM-10` | §3.2 | Derived [prose] + Derived [Lean 4] | Given $|c_i|
+paper_claim_ledger.md	42	1	TFQM-11	TFQM	3	| `TFQM-11` | §3.2 | Derived [Lean 4] + Witnessed (live) | Over $\math
+paper_claim_ledger.md	43	1	TFQM-12	TFQM	3	| `TFQM-12` | §3.3 | Derived [Lean 4] + Derived, conditional on import
+paper_claim_ledger.md	43	2	TFQ-0006	TFQ	146	$\ell^1$ weights to Hilbert readout prices 7 named terms (`TFQ-0006`): $\sqrt{w_i}$, $\mathbb{C}$ ($K_d(nm)=K_d(n)K_d(m)\implie
+paper_claim_ledger.md	43	3	TFQ-0006	TFQ	1216	hysics/verification/quantum_import_finite_maps.rs` | Keeps `TFQ-0006` Open; recovers $M_n(\mathbb{Z}[i])$, not $M_n(\mathbb{C})$
+paper_claim_ledger.md	44	1	TFQM-13	TFQM	3	| `TFQM-13` | §3.3 | Derived [Lean 4], conditional on $k\in\{\mathbb{R
+paper_claim_ledger.md	45	1	TFQM-14	TFQM	3	| `TFQM-14` | §4.1 | Derived [Lean 4] (on $(3,4,5)$) + Derived [prose]
+paper_claim_ledger.md	46	1	TFQM-15	TFQM	3	| `TFQM-15` | §4.1 | Derived [Lean 4] + Witnessed | Sorkin $I_3$ vanis
+paper_claim_ledger.md	47	1	TFQM-16	TFQM	3	| `TFQM-16` | §4.1 | Derived [Lean 4], conditional on carrier & effect
+paper_claim_ledger.md	48	1	TFQM-17	TFQM	3	| `TFQM-17` | §4.2 | Refuted (`FQ-GLEASON-QI3-FRAME-FUNCTIONS`) via De
+paper_claim_ledger.md	49	1	TFQM-18	TFQM	3	| `TFQM-18` | §4.2 | Derived [Lean 4] + Witnessed (live) | Over $\math
+paper_claim_ledger.md	50	1	TFQM-19	TFQM	3	| `TFQM-19` | §4.2 | Derived [Lean 4], conditional on uniform ray cont
+paper_claim_ledger.md	51	1	TFQM-20	TFQM	3	| `TFQM-20` | §4.3 | Derived [Lean 4] + Witnessed | Cabello's 18 rays
+paper_claim_ledger.md	52	1	TFQM-21	TFQM	3	| `TFQM-21` | §5.1 | Derived [prose] + Derived [Lean 4] (commutant) +
+paper_claim_ledger.md	53	1	TFQM-22	TFQM	3	| `TFQM-22` | §5.1 | Derived [Lean 4], conditional on local tomography
+paper_claim_ledger.md	54	1	TFQM-23	TFQM	3	| `TFQM-23` | §5.2 | Derived [Lean 4] + Witnessed | Exact four-tier CH
+paper_claim_ledger.md	55	1	TFQM-24	TFQM	3	| `TFQM-24` | §5.2 | Scope Fence / Refuted proposal | Čech $0$-cocycle
+paper_claim_ledger.md	56	1	TFQM-25	TFQM	3	| `TFQM-25` | §5.3 | Derived [prose] + Witnessed | Coherent CNOT pre-m
+paper_claim_ledger.md	57	1	TFQM-26	TFQM	3	| `TFQM-26` | §5.3 | Derived [Lean 4] + Witnessed | Two-laboratory Wig
+paper_claim_ledger.md	58	1	TFQM-27	TFQM	3	| `TFQM-27` | §5.3 | Derived [Lean 4], conditional on Baker's theorem
+paper_claim_ledger.md	59	1	TFQM-28	TFQM	3	| `TFQM-28` | §6.1 | Witnessed + Derived [Lean 4] (cases) + Derived [p
+paper_claim_ledger.md	60	1	TFQM-29	TFQM	3	| `TFQM-29` | §6.1 | Derived [Lean 4] + Derived [prose] + Witnessed |
+paper_claim_ledger.md	61	1	TFQM-30	TFQM	3	| `TFQM-30` | §6.2 | Derived [Lean 4] (1D & 3D rings) | Over commutati
+paper_claim_ledger.md	62	1	TFQM-31	TFQM	3	| `TFQM-31` | §6.2 | Refuted (`CAW-*`, 5 nodes) via Derived [Lean 4] +
+paper_claim_ledger.md	63	1	TFQM-32	TFQM	3	| `TFQM-32` | §6.2 | Derived [Lean 4] + Witnessed (exact rational up t
+paper_claim_ledger.md	64	1	TFQM-33	TFQM	3	| `TFQM-33` | §7.1 | Derived [Lean 4] + Witnessed (live, 26/26) | On f
+paper_claim_ledger.md	65	1	TFQM-34	TFQM	3	| `TFQM-34` | §7.1 | Refuted (`FSP-MASTER-DICHOTOMY-REFUTED`) via Deri
+paper_claim_ledger.md	66	1	TFQM-35	TFQM	3	| `TFQM-35` | §7.1 | Derived [Lean 4] + Witnessed | Majorana CAR ident
+paper_claim_ledger.md	67	1	TFQM-36	TFQM	3	| `TFQM-36` | §7.1 | Derived [Lean 4] + Witnessed + Refuted (`MUB6-AFF
+paper_claim_ledger.md	68	1	TFQM-37	TFQM	3	| `TFQM-37` | §7.2 | Witnessed (`QM-212`, `QM-213`, live Python on `QM
+paper_claim_ledger.md	69	1	TFQM-38	TFQM	3	| `TFQM-38` | §7.2 | Witnessed (`QM-214`, `QM-215`, live Python on `QM
+paper_claim_ledger.md	70	1	TFQM-39	TFQM	3	| `TFQM-39` | §7.2 | Witnessed (`QM-216`, `QM-217`) + Derived [Lean 4]
+paper_claim_ledger.md	71	1	TFQM-40	TFQM	3	| `TFQM-40` | §7.2 | Witnessed (live Python on `QM-220`) + Derived [Le
+paper_claim_ledger.md	72	1	TFQM-41	TFQM	3	| `TFQM-41` | §7.2 | Witnessed (live Python on `QM-223`) + Derived [Le
+paper_claim_ledger.md	73	1	TFQM-42	TFQM	3	| `TFQM-42` | §7.2 | Derived [Lean 4] (fragments) + Witnessed | `QM-22
+paper_claim_ledger.md	74	1	TFQM-43	TFQM	3	| `TFQM-43` | §7.2 | Witnessed + Derived [Lean 4] (single-site / Mermi
+paper_claim_ledger.md	75	1	TFQM-44	TFQM	3	| `TFQM-44` | §1.2, §7.3 | Derived [Lean 4] + Witnessed (live Python)
+paper_claim_ledger.md	76	1	TFQM-45	TFQM	3	| `TFQM-45` | §7.3 | Derived [Lean 4] + Witnessed | Stage 29 computati
+paper_claim_ledger.md	77	1	TFQM-46	TFQM	3	| `TFQM-46` | §7.3 | Derived [Lean 4] + Witnessed | Noisy computation
+paper_claim_ledger.md	78	1	TFQM-47	TFQM	3	| `TFQM-47` | §7.3 | Derived [Lean 4] + Witnessed | Complete `Q01`–`Q6
+paper_claim_ledger.md	79	1	TFQM-48	TFQM	3	| `TFQM-48` | §8.1–8.2 | Witnessed (live partial) | Relocation and on-
+paper_claim_ledger.md	80	1	TFQM-49	TFQM	3	| `TFQM-49` | §9.4 | Derived [Lean 4] + Witnessed + Supplied | Exact p
+paper_claim_ledger.md	80	2	TFQ-0006	TFQ	270	out continuous $U(1)$ gates (`279-01` Thm 1.1), sharpening `TFQ-0006` Import #3; Lean establishes Lemma 3.2 ramp overlap, reflec
+paper_claim_ledger.md	81	1	TFQM-50	TFQM	3	| `TFQM-50` | §9.4 | Derived [Lean 4] + Witnessed + Supplied | Signed
+paper_claim_ledger.md	82	1	TFQM-51	TFQM	3	| `TFQM-51` | §9.4 | Derived [Lean 4] + Witnessed + Derived [prose] +
+paper_claim_ledger.md	83	1	TFQM-52	TFQM	3	| `TFQM-52` | [§7.1.1](paper.md#711-one-fermion-hop-in-two-representat
+paper_claim_ledger.md	84	1	TFQM-53	TFQM	3	| `TFQM-53` | §9.4.1 | Derived [prose] | A centered control preserves
+paper_claim_ledger.md	85	1	TFQM-54	TFQM	3	| `TFQM-54` | §2.4, §3.3, §6.1 | Derived [prose] + Witnessed + Supplie
+paper_claim_ledger.md	86	1	TFQM-55	TFQM	3	| `TFQM-55` | §3.2, §4.1 | Derived [Lean 4] + Witnessed + Conditional
+paper_claim_ledger.md	87	1	TFQM-56	TFQM	3	| `TFQM-56` | §3.2, §5.1, §5.3, §8.1 | Derived [Lean 4] + Witnessed |
+paper_claim_ledger.md	88	1	TFQM-57	TFQM	3	| `TFQM-57` | §3.3, §4.1 | Derived [Lean 4] + Witnessed | `DER-12310`–
+paper_claim_ledger.md	89	1	TFQM-58	TFQM	3	| `TFQM-58` | §3.3, §4.2 | Derived [Lean 4] + Supplied | Calibrated Eu
+paper_claim_ledger.md	90	1	TFQM-59	TFQM	3	| `TFQM-59` | §7.1 | Derived [Lean 4] | `TFQ-0044`: `SU(2)_k` ($1 \le
+paper_claim_ledger.md	90	2	TFQ-0044	TFQ	41	| `TFQM-59` | §7.1 | Derived [Lean 4] | `TFQ-0044`: `SU(2)_k` ($1 \le k \le 6$) $q$-Racah level family (`su2_
+paper_claim_ledger.md	91	1	TFQM-60	TFQM	3	| `TFQM-60` | §6.1 | Derived [Lean 4] + Supplied | Discrete Stone half
+paper_claim_ledger.md	92	1	TFQM-61	TFQM	3	| `TFQM-61` | §7.2 | Derived [Lean 4] + Witnessed + Scope Fence | Fini
+paper_claim_ledger.md	92	2	TFQ-0106	TFQ	103	nessed + Scope Fence | Finite-QM / gravity-bridge replays (`TFQ-0106`, `TFQ-0107`, `null_cone_replay`): exact rational action/co
+paper_claim_ledger.md	92	3	TFQ-0107	TFQ	115	pe Fence | Finite-QM / gravity-bridge replays (`TFQ-0106`, `TFQ-0107`, `null_cone_replay`): exact rational action/constraint rep
+paper_claim_ledger.md	93	1	TFQM-62	TFQM	3	| `TFQM-62` | §5.2.1 | Derived [Lean 4] + Witnessed + Scope Fence | Ob
+paper_claim_ledger.md	94	1	TFQM-63	TFQM	3	| `TFQM-63` | §5.3 | Witnessed + Derived [prose] + Scope Fence | Conta
+paper_claim_ledger.md	95	1	TFQM-64	TFQM	3	| `TFQM-64` | §7.1 | Derived [Lean 4] + Witnessed | Pre-metric exchang
+paper_claim_ledger.md	96	1	TFQM-65	TFQM	3	| `TFQM-65` | §7.2 | Derived [Lean 4] + Scope Fence | Containerless Wh
+paper_claim_ledger.md	96	2	TFQ-1213	TFQ	119	inerless Wheeler–DeWitt & discrete Hamilton–Jacobi bridge (`TFQ-1213`, `HJ-02`/`HJ-04`/`HJ-07`): timeless $H_\perp\Psi=0$ Page–W
+paper_claim_ledger.md	97	1	TFQM-66	TFQM	3	| `TFQM-66` | §9.3 | Derived [Lean 4] + Scope Fence | Broader `dag/der
+paper_claim_ledger.md	98	1	TFQM-67	TFQM	3	| `TFQM-67` | [§9.5](paper.md#95-containerless-world-synthesis-five-ph
+paper_claim_ledger.md	98	2	TFQM-01	TFQM	712	models vs. unfactored continuum complexity). | Synthesizes `TFQM-01`–`TFQM-66` Lean 4 evidence across [`paper.md`](paper.md) §2
+paper_claim_ledger.md	98	3	TFQM-66	TFQM	722	unfactored continuum complexity). | Synthesizes `TFQM-01`–`TFQM-66` Lean 4 evidence across [`paper.md`](paper.md) §2–§9.5 | Cr
+paper_claim_ledger.md	99	1	TFQM-68	TFQM	3	| `TFQM-68` | §4.2, §5.4 | Derived [Lean 4] | Conjugation on the ring
+paper_claim_ledger.md	100	1	TFQM-69	TFQM	3	| `TFQM-69` | §4.2, §5.4 | Witnessed [Python] | The golden weight (5 +
+paper_claim_ledger.md	101	1	TFQM-70	TFQM	3	| `TFQM-70` | §5.4 | Derived [Lean 4] | The integer identity 4·w1·w2·g
+paper_claim_ledger.md	102	1	TFQM-71	TFQM	3	| `TFQM-71` | §5.4 | Witnessed [Python] | Priors 9/10 and 1/10, detect
+paper_claim_ledger.md	103	1	TFQM-72	TFQM	3	| `TFQM-72` | §5.4 | Witnessed [Python] | The rational dilation is the
+paper_claim_ledger.md	104	1	TFQM-73	TFQM	3	| `TFQM-73` | §5.4 | Derived [Lean 4] | Eraser marginals satisfy (a +
+paper_claim_ledger.md	105	1	TFQM-74	TFQM	3	| `TFQM-74` | §5.4 | Derived [Lean 4] | On amplitudes (3, 0, 4, 0) the
+paper_claim_ledger.md	106	1	TFQM-75	TFQM	3	| `TFQM-75` | §5.4 | Derived [prose] | DS-05: the overlap formula has
+paper_claim_ledger.md	107	1	TFQM-76	TFQM	3	| `TFQM-76` | §5.4 | Witnessed [Python] | On the quarter-turn H with r
+paper_claim_ledger.md	108	1	TFQM-77	TFQM	3	| `TFQM-77` | §5.4 | Witnessed [Python] | The defect 3 to the p + 4 to
+paper_claim_ledger.md	109	1	TFQM-78	TFQM	3	| `TFQM-78` | §5.4 | Derived [prose] | Lamperti (1958) and Li and So (
+paper_claim_ledger.md	109	2	TFQM-77	TFQM	239	ce only at q = 2. The in-repo check is the power family of [TFQM-77], zero only at p = 2 inside {1, 2, 3, 4}. Paper 080 has two
+paper_claim_ledger.md	110	1	TFQM-79	TFQM	3	| `TFQM-79` | §5.4 | Derived [prose] | Sakana routes are Supplied and
+paper_claim_ledger.md	110	2	TFQM-68	TFQM	259	sification without continuity; the Q(sqrt(2)) conjugate of [TFQM-68] is the local non-Born value inside the unit interval. Rout
+paper_claim_ledger.md	110	3	TFQM-68	TFQM	901	theorems except the conjugate witness already recorded as [TFQM-68]. |
+paper_claim_ledger.md	111	1	TFQM-80	TFQM	3	| `TFQM-80` | §9.3 | Derived [prose] | Open, and not discharged: OWE-3
+paper_claim_ledger.md	113	1	TFQM-81	TFQM	3	| `TFQM-81` | §2.5 | PROVED + Derived [prose] + ASSUMED + OPEN | Under
+paper_claim_ledger.md	114	1	TFQM-82	TFQM	3	| `TFQM-82` | §2.6 | PROVED + CHECKED + REFUTED | Equal-weight special
+paper_claim_ledger.md	115	1	TFQM-83	TFQM	3	| `TFQM-83` | §5.2.2 | PROVED + CHECKED | The CHSH certificate uses th
+paper_claim_ledger.md	116	1	TFQM-84	TFQM	3	| `TFQM-84` | §6.3 | PROVED + Derived [prose] + CHECKED | Lean proves
+paper_claim_ledger.md	117	1	TFQM-85	TFQM	3	| `TFQM-85` | §6.4 | PROVED + CHECKED + OPEN | For oriented signature
+paper_claim_ledger.md	118	1	TFQM-86	TFQM	3	| `TFQM-86` | §6.5 | PROVED + CHECKED + OPEN | Pairing-preserving tran
+paper_claim_ledger.md	202	1	TFQ-0006	TFQ	329	ANCH-LOCALIZATION`, `FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM`, `TFQ-0006`, `TFQ-0284`, `TFQ-0286`, `TFQ-0297`, `TFQ-0298`, `TFQ-0308
+paper_claim_ledger.md	202	2	TFQ-0284	TFQ	341	ATION`, `FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM`, `TFQ-0006`, `TFQ-0284`, `TFQ-0286`, `TFQ-0297`, `TFQ-0298`, `TFQ-0308`, `TFQ-0313
+paper_claim_ledger.md	202	3	TFQ-0286	TFQ	353	GLEASON-QI3-POINTWISE-TO-UNIFORM`, `TFQ-0006`, `TFQ-0284`, `TFQ-0286`, `TFQ-0297`, `TFQ-0298`, `TFQ-0308`, `TFQ-0313`, `FQ-SELEC
+paper_claim_ledger.md	202	4	TFQ-0297	TFQ	365	POINTWISE-TO-UNIFORM`, `TFQ-0006`, `TFQ-0284`, `TFQ-0286`, `TFQ-0297`, `TFQ-0298`, `TFQ-0308`, `TFQ-0313`, `FQ-SELECTOR` / `FQ-I
+paper_claim_ledger.md	202	5	TFQ-0298	TFQ	377	-UNIFORM`, `TFQ-0006`, `TFQ-0284`, `TFQ-0286`, `TFQ-0297`, `TFQ-0298`, `TFQ-0308`, `TFQ-0313`, `FQ-SELECTOR` / `FQ-I3-DEBT` (unp
+paper_claim_ledger.md	202	6	TFQ-0308	TFQ	389	TFQ-0006`, `TFQ-0284`, `TFQ-0286`, `TFQ-0297`, `TFQ-0298`, `TFQ-0308`, `TFQ-0313`, `FQ-SELECTOR` / `FQ-I3-DEBT` (unpaid three-pa
+paper_claim_ledger.md	202	7	TFQ-0313	TFQ	401	TFQ-0284`, `TFQ-0286`, `TFQ-0297`, `TFQ-0298`, `TFQ-0308`, `TFQ-0313`, `FQ-SELECTOR` / `FQ-I3-DEBT` (unpaid three-path participa

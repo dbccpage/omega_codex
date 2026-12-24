@@ -18,7 +18,7 @@ children:
   - "DER-167"
   - "OWE-43"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g08/tests/test_local_strategy_capacity_mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---

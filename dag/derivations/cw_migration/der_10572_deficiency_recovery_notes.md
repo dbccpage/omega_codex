@@ -74,7 +74,7 @@ Inline prefix: `../../../lean4/`. Port directory: `lean4/CognitiveWarfare/Source
 
 ## Rust source partition
 
-Inline prefix: `../../../code/rust/src/`. Port directory: `code/rust/src/cognitive_warfare/src/`.
+Inline prefix: `../../../code/rust/src/`. Port directory: `code/rust/cognitive_warfare/`.
 
 | Key | File | Links |
 |---|---|---:|
@@ -90,7 +90,7 @@ Inline prefix: `../../../code/rust/src/`. Port directory: `code/rust/src/cogniti
 
 ## Rust test partition
 
-Inline prefix: `../../../code/rust/tests/`. Port directory: `code/rust/src/cognitive_warfare/tests/`.
+Inline prefix: `../../../code/rust/tests/`. Port directory: `code/rust/cognitive_warfare/tests/`.
 Count each suite's historical cases once, not once per link.
 
 | File | README links | Cases recorded as passed on 2026-11-17 |
@@ -134,7 +134,7 @@ Count each suite's historical cases once, not once per link.
 ## Replay from the repository root
 
 ```powershell
-cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module CognitiveWarfare.Source.DeficiencyRecoveryNotes --verify-receipt dag/derivations/cw_migration/lean_receipts/deficiency_recovery_notes_verification.json
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module CognitiveWarfare.Source.DeficiencyRecoveryNotes --verify-receipt dag/derivations/cw_migration/evidence/lean_receipts/deficiency_recovery_notes_verification.json
 $env:CARGO_INCREMENTAL = "0"; $env:CARGO_PROFILE_DEV_DEBUG = "0"
 cargo test --offline --manifest-path code/rust/Cargo.toml -p inquiry-boundary --test m21_deficiency_recovery_notes
 ```
@@ -152,7 +152,7 @@ cargo test --offline --manifest-path code/rust/Cargo.toml -p inquiry-boundary --
    have the pinned bytes and listed bindings. The integer results hold on
    their stated inputs. DER-10576 retains its own proof record, and the Lean
    verification receipt is stored in
-   `dag/derivations/cw_migration/lean_receipts/deficiency_recovery_notes_verification.json`.
+   `dag/derivations/cw_migration/evidence/lean_receipts/deficiency_recovery_notes_verification.json`.
 4. **Next test needed.** Re-run `validate_derivation_dag.exe` and
    `next_owed.exe --write` after edits; rational `WeightedProfileDefect`
    porting stays tracked under `OWE-8032`.

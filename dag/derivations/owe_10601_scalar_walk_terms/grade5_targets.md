@@ -34,7 +34,7 @@ Produce the phase-flipped return state by a word of authorized preparations and 
 
 ## Rank 26
 
-**How many future observations suffice for the fixed coin?** Start with the five site-mass forms on the ten component coordinates. Close their rational linear span under conjugation by the walk and its inverse. [Allowed words and site readings](../../../lean4/WitnessedDifference/WalkReachableObservations.lean)
+**How many future observations suffice for the fixed coin?** Start with the five site-mass forms on the ten component coordinates. Close their rational linear span under conjugation by the walk and its inverse. [Allowed words and site readings](../../../fm/lean/Math/WitnessedDifference/WalkReachableObservations.lean)
 
 **Acceptance test.** Report the exact rank and first depth at which the span stabilizes, with an exact-arithmetic certificate of closure under both steps. Prove that equality on a basis decides equality of site readings after every allowed word for a pair of supplied states. Replay the return and its phase flip as a separating pair, retaining the flip's unreachable status.
 

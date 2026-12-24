@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16705. Recovered claim (low value): non_preemptible_simultaneous_budget_split_vs_priority_queueing: Non-preemptible simultaneous incidents under fractional budget-splitting vs. priority queueing: 1. For any simultaneous weighted allocations c1, c2, c3 : Int and minimum Pareto floors f1, f2, f3 : Int under horizon ceiling tau_hor : Int Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L1957. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.non_preemptible_simultaneous_budget_split_vs_priority_queueing) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16705. Recovered claim (low value): non_preemptible_simultaneous_budget_split_vs_priority_queueing: Non-preemptible simultaneous incidents under fractional budget-splitting vs. priority queueing: 1. For any simultaneous weighted allocations c1, c2, c3 : Int and minimum Pareto floors f1, f2, f3 : Int under horizon ceiling tau_hor : Int Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L1957. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.non_preemptible_simultaneous_budget_split_vs_priority_queueing) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "c3d4a06f5eab3a5d6ad67549605af02d21e4cae58eaf347787b409269a34f364",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

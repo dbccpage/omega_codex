@@ -46,7 +46,7 @@
   "axioms": [],
   "input_pins": [
     [
-      "dag/derivations/09_information/lggr_finite_decoder_recovery/DecoderRecovery.lean",
+      "fm/lean/Derivations/Studies/N09Information/LggrFiniteDecoderRecovery/DecoderRecovery.lean",
       "04342053b47efa5337495ad2961cc97d9611d3e06bbcfec17cb8ee85eea2cbfb"
     ],
     [
@@ -66,15 +66,15 @@
       "54dd04969ae61904bea080dc992edb96b49072cf876fa2b5d72183952a79dc6f"
     ],
     [
-      "code/rust/src/presentation/observers/kernels.rs",
+      "code/rust/presentation/observers/kernels.rs",
       "47b8495522f84b18f01269b39dc70085fa35750100b3e3fa99cd3abfc8c982b3"
     ],
     [
-      "code/rust/src/presentation/observers/finite.rs",
+      "code/rust/presentation/observers/finite.rs",
       "689bb88f6868518118c3c3d0550d3e7fb57efbf68ca0895a4cf6af759a0c6f24"
     ],
     [
-      "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs",
+      "code/rust/wdp/standalone_calculi/witnessed_reasoning.rs",
       "93fec7f3d2b1f4c0df66799c9fa791d0de094d97bc1fa27bdde09457ba7d3bf2"
     ],
     [
@@ -96,7 +96,7 @@
     "execution": "dag/derivations/09_information/lggr_finite_decoder_recovery/execution/first-replay.txt",
     "execution_sha256": "803d65578e17400746ec9a3d9a343cde3502cd2946da8430b2078868c0663bcc",
     "receipt": {
-      "path": "docs/gated_execution_receipts/test_lggr_finite_decoder_recovery.json",
+      "path": "../../integration/verification/evidence/gated_execution_receipts/test_lggr_finite_decoder_recovery.json",
       "sha256": "943c25ec6cfde8ace89d5f31e03f990aa40aa0910a28264961ed8856bf087fac",
       "commit": "b880fe0ea6caa261429d3edfaa4d5919be3eb1e8",
       "result": "PASS",

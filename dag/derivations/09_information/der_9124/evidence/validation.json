@@ -67,13 +67,13 @@
       "integer_powers": 147,
       "corrupted_tables_rejected": 19,
       "numerical_receipt": "dag/derivations/09_information/der_9124/evidence/numerical_execution.json",
-      "gated_receipt": "docs/gated_execution_receipts/test_constructive_rational_host.json",
+      "gated_receipt": "../../../integration/verification/evidence/gated_execution_receipts/test_constructive_rational_host.json",
       "binding_commit": "3f1ba0c73651f7841369f1adab44772ddcdd33a2",
       "bound_files": [
         "code/rust/checks/checks_g09/tests/test_constructive_rational_host.rs",
         "dag/derivations/09_information/der_9124/evidence/lean.json",
         "fm/lean/AdditiveTensorCompletion.lean",
-        "fm/lean/ConstructiveRationalHost.lean",
+        "fm/lean/Math/Algebra/ConstructiveRationalHost.lean",
         "fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean",
         "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean"
       ],

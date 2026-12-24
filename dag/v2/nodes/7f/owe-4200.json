@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Rust: coupled (D0,D1) parity with zero failures; incremental cost ratio 0.32% at N=512 Read in dag/derivations/integration/benchmarks/2026-11-14_hyp_b2_p1/README.md (sha256 97e49d196a29), results. A check exists (code/rust/src/checks/checks_g04/src/bin/bench_incremental_repair.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): Rust: coupled (D0,D1) parity with zero failures; incremental cost ratio 0.32% at N=512 Read in dag/derivations/integration/benchmarks/2026-11-14_hyp_b2_p1/README.md (sha256 97e49d196a29), results. A check exists (code/rust/checks/checks_g04/bin/bench_incremental_repair.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "e41c3b578dd132b357e8337c0855db817e66dca0cdac82dfe6b5620991b1f2ee",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

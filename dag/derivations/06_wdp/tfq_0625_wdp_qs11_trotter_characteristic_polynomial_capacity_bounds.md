@@ -16,7 +16,7 @@ lean_module: "WitnessedDifference.TrotterCharPoly"
 lean_theorems:
   - "WitnessedDifference.TrotterCharPoly.m1_dim_eq_8m"
   - "WitnessedDifference.TrotterCharPoly.m1_zero_mode_law"
-rust_oracle: "code/rust/src/wdp_quantum_supplements/trotter_poly.rs"
+rust_oracle: "code/rust/sciences/physics/quantum_physics/supplements/trotter_poly.rs"
 test_tiers:
   unit: "code/rust/tests/port/quantum_supplements.rs"
   integration: "code/rust/tests/port/quantum_supplements.rs"

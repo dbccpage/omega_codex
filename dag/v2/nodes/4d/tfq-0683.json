@@ -63,7 +63,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/po/relational_spacetime.rs",
+      "path": "code/rust/po/relational_spacetime.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -89,7 +89,7 @@
     "parents": [
       "TFQ-0682"
     ],
-    "primary_rust_module": "code/rust/src/po/relational_spacetime.rs",
+    "primary_rust_module": "code/rust/po/relational_spacetime.rs",
     "stage": "03_finite_obstruction",
     "uuid": "c3210fdc-f699-5071-930f-4e2e5fc61288"
   },

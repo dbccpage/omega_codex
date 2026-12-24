@@ -45,9 +45,9 @@ QM_122 ledger LEAN4_PROOF; file headers: 'Candidate only. Not PROVEN' (H013 head
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `fm/lean/Studies/FiniteHilbertBoundary.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/FiniteHilbertBoundary.lean`
 
-- file: [fm/lean/Studies/FiniteHilbertBoundary.lean](../../../../../../lean4/FiniteHilbertBoundary.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/FiniteHilbertBoundary.lean](../../../../../../../../fm/lean/Sciences/Physics/Quantum/FiniteHilbertBoundary.lean)
 - sha256 (`bytes`): `1b1b4d1524dfbd66dc8b509f589469ba4ca6529b579e62935fb25f09187597b5`
 - cited in: node.lean, record TFQ-0310
 - replay: `none`
@@ -61,13 +61,13 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `fm/lean/Studies/GaussianMatrixRecoveryLift.lean`
+### Lean: `fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean`
 
-- file: [fm/lean/Studies/GaussianMatrixRecoveryLift.lean](../../../../../../lean4/GaussianMatrixRecoveryLift.lean)
+- file: [fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean](../../../../../../../../fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean)
 - sha256 (`bytes`): `813949e4c8c6527c7aff48899a2fc00917b4af143d929d3b5161208973a6bb34`
 - cited in: node.lean, record TFQ-0310
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_tfq-0006_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_tfq-0006_lean_replay.json) (module `GaussianMatrixRecoveryLift`): recorded sha256 `813949e4c8c6527c7aff48899a2fc00917b4af143d929d3b5161208973a6bb34` matches the current file; exit code 0; Lean None; Mathlib `-`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_tfq-0006_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_tfq-0006_lean_replay.json) (module `GaussianMatrixRecoveryLift`): recorded sha256 `813949e4c8c6527c7aff48899a2fc00917b4af143d929d3b5161208973a6bb34` matches the current file; exit code 0; Lean None; Mathlib `-`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build GaussianMatrixRecoveryLift`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -81,11 +81,11 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/QuantumInfo/HilbertWalkPhaseBlindPresentation.lean`
 
-- file: [fm/lean/Math/QuantumInfo/HilbertWalkPhaseBlindPresentation.lean](../../../../../../lean4/HilbertWalkPhaseBlindPresentation.lean)
+- file: [fm/lean/Math/QuantumInfo/HilbertWalkPhaseBlindPresentation.lean](../../../../../../../../fm/lean/Math/QuantumInfo/HilbertWalkPhaseBlindPresentation.lean)
 - sha256 (`bytes`): `e7ca49b4ca6cd26239b024ee0f171bba8b978d4d0b3eebb8ab99f9068b8cee04`
 - cited in: node.lean
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `HilbertWalkPhaseBlindPresentation`): recorded sha256 `e7ca49b4ca6cd26239b024ee0f171bba8b978d4d0b3eebb8ab99f9068b8cee04` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `HilbertWalkPhaseBlindPresentation`): recorded sha256 `e7ca49b4ca6cd26239b024ee0f171bba8b978d4d0b3eebb8ab99f9068b8cee04` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build HilbertWalkPhaseBlindPresentation`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -96,11 +96,11 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/QuantumInfo/InterferenceNonDescent.lean`
 
-- file: [fm/lean/Math/QuantumInfo/InterferenceNonDescent.lean](../../../../../../lean4/InterferenceNonDescent.lean)
+- file: [fm/lean/Math/QuantumInfo/InterferenceNonDescent.lean](../../../../../../../../fm/lean/Math/QuantumInfo/InterferenceNonDescent.lean)
 - sha256 (`bytes`): `a7247e052643452607f54ef0efa5ea98df3dc763e0620558ca81080fa73eca94`
 - cited in: node.lean
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `InterferenceNonDescent`): recorded sha256 `a7247e052643452607f54ef0efa5ea98df3dc763e0620558ca81080fa73eca94` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `InterferenceNonDescent`): recorded sha256 `a7247e052643452607f54ef0efa5ea98df3dc763e0620558ca81080fa73eca94` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound; only standard axioms: yes
 - check: `cd lean4 && lake build InterferenceNonDescent`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -112,11 +112,11 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/QuantumInfo/PhaseBlindFiber.lean`
 
-- file: [fm/lean/Math/QuantumInfo/PhaseBlindFiber.lean](../../../../../../lean4/PhaseBlindFiber.lean)
+- file: [fm/lean/Math/QuantumInfo/PhaseBlindFiber.lean](../../../../../../../../fm/lean/Math/QuantumInfo/PhaseBlindFiber.lean)
 - sha256 (`bytes`): `302e3a2da088ad7de12570522d30a4bbd1f5c03099a22d4b7ff6be6baa75ad6d`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json (PhaseBlindFiber)
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json) (module `PhaseBlindFiber`): recorded sha256 `302e3a2da088ad7de12570522d30a4bbd1f5c03099a22d4b7ff6be6baa75ad6d` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json](../../../../../../evidence/lean_receipts/pfp_batch01_lean_replay.json) (module `PhaseBlindFiber`): recorded sha256 `302e3a2da088ad7de12570522d30a4bbd1f5c03099a22d4b7ff6be6baa75ad6d` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build PhaseBlindFiber`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -136,7 +136,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/09_finite_hilbert/tfq_0310_finite_hilbert_boundary_from_a_presented_carrier.md`
 
-- file: [dag/derivations/09_finite_hilbert/tfq_0310_finite_hilbert_boundary_from_a_presented_carrier.md](../../../../../../dag/derivations/09_finite_hilbert/tfq_0310_finite_hilbert_boundary_from_a_presented_carrier.md)
+- file: [dag/derivations/09_finite_hilbert/tfq_0310_finite_hilbert_boundary_from_a_presented_carrier.md](../../../../../../09_finite_hilbert/tfq_0310_finite_hilbert_boundary_from_a_presented_carrier.md)
 - sha256 (`lf-normalised`): `3c608bb9aaa1628064e37bde68994d33e4334f5082acbab146ae61bf58d97ea8`
 - generated view: listed, not counted
 - cited in: record TFQ-0310

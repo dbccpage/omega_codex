@@ -16,7 +16,7 @@ lean_module: "WitnessedDifference.CARResponseWitness"
 lean_theorems:
   - "WitnessedDifference.CARResponseWitness.eigenvector_equations"
   - "WitnessedDifference.CARResponseWitness.full_orthogonal_basis"
-rust_oracle: "code/rust/src/wdp_quantum_supplements/small_checks.rs"
+rust_oracle: "code/rust/sciences/physics/quantum_physics/supplements/small_checks.rs"
 test_tiers:
   unit: "code/rust/tests/port/quantum_supplements.rs"
   integration: "code/rust/tests/port/quantum_supplements.rs"

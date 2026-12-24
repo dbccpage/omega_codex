@@ -70,7 +70,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp_genesis_bridges/local_observation.rs",
+      "path": "code/rust/wdp/genesis_bridges/local_observation.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -96,7 +96,7 @@
     "parents": [
       "TFQ-0645"
     ],
-    "primary_rust_module": "code/rust/src/wdp_genesis_bridges/local_observation.rs",
+    "primary_rust_module": "code/rust/wdp/genesis_bridges/local_observation.rs",
     "stage": "06_wdp",
     "uuid": "f83790e3-ffe1-5a7e-be51-843b5f8776ec"
   },

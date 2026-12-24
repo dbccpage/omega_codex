@@ -17,7 +17,7 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch6.thickened_affine_boundary_abstains"
   - "WitnessedDifference.WdpBatch6.thickened_affine_no_false_verdict"
   - "WitnessedDifference.WdpBatch6.thickened_affine_dyadic_covering_bound"
-rust_oracle: "code/rust/src/wdp/discrete_gauge_and_topology.rs"
+rust_oracle: "code/rust/wdp/discrete_gauge_and_topology.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/cochains_obstruction.rs"
   integration: "code/rust/tests/port/wdp.rs"

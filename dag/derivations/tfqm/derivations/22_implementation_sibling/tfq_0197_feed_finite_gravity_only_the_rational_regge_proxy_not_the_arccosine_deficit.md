@@ -26,10 +26,10 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`fm/lean/FiniteQFTAndGravity.lean`](../../lean4/)
+- [`fm/lean/Sciences/Physics/Relativity/FiniteQFTAndGravity.lean`](../../lean4/)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`code/rust/src/wdp/lib.rs`](../../code/rust/src/)
+- [`code/rust/wdp/lib.rs`](../../code/rust/src/)
 - [`code/rust/src/engine/engine_category_theory/src/monoidal/mod.rs`](../../code/rust/src/)
 - [`code/rust/src/engine/engine_general_relativity/src/discrete_spacetime.rs`](../../code/rust/src/)
 

@@ -38,21 +38,21 @@
       "bytes": 17508
     },
     {
-      "path": "atlas/atlas.md",
+      "path": "atlas/documentation/claims_and_dag/atlas.md",
       "sha": "20f10fc94bd6ce9bea95c4cd30e810e9cc5397cc",
       "status": "modified",
       "sha256": "6ed50f822002666fc6872d84fd89131490e2b46b5db1631f4d3a180425fcaa29",
       "bytes": 456075
     },
     {
-      "path": "atlas/atlas_change_log.md",
+      "path": "atlas/documentation/claims_and_dag/atlas_change_log.md",
       "sha": "e6767f4425e135ccc1750a7628329cef96a7225f",
       "status": "modified",
       "sha256": "105f5350ea2b21390e5ded4a95fde204c9042b070e191e25fc0a00ee13030ece",
       "bytes": 95668
     },
     {
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
       "sha": "77965280265a95715ddf47c1fb0085b23364318b",
       "status": "modified",
       "sha256": "220c471d4ea691f59be54e5a0c6597736aabe74b544cdd982cc522eba0790f8a",
@@ -129,14 +129,14 @@
       "bytes": 14626
     },
     {
-      "path": "code/rust/checks/checks_g09/src/lib.rs",
+      "path": "code/rust/checks/checks_g09/lib.rs",
       "sha": "43eeafdd41eeb8aa1e6d5f5489dea59ee363e238",
       "status": "modified",
       "sha256": "27d9c24b7a3910140fdc7cb47a69a1cea77f7deaaadc1ba1ef36dbb42676c1e0",
       "bytes": 1028
     },
     {
-      "path": "code/rust/checks/checks_g09/src/product_of_experts.rs",
+      "path": "code/rust/checks/checks_g09/product_of_experts.rs",
       "sha": "9db307c7160bb17c68cee92d2c049dd41476de1c",
       "status": "added",
       "sha256": "f90d1abfe68292418e25587d2abe57d07e8be7ab56f26f1c91ce550b2f4013c0",
@@ -472,21 +472,21 @@
       "bytes": 1741779
     },
     {
-      "path": "docs/codex_spine.md",
+      "path": "../../../../08_spine/codex_spine.md",
       "sha": "7da698e42642e0e5cb9bee777f7dfe2fefa1381b",
       "status": "modified",
       "sha256": "9e46e87ae51fb4a0e84526ef0b83ff2e85c29d0edb36fd47635304b48e42a0e9",
       "bytes": 19280
     },
     {
-      "path": "docs/gated_execution_receipts/test_product_of_experts.json",
+      "path": "../../../../integration/verification/evidence/gated_execution_receipts/test_product_of_experts.json",
       "sha": "c435196e9d70f172f8b940102c6786c233fd9801",
       "status": "added",
       "sha256": "04cbf29939a897c8adcd013e7bc5189ce175a800c2f5ea351cb902da8845cbd7",
       "bytes": 2098
     },
     {
-      "path": "docs/lean_receipt_modules.json",
+      "path": "../../../../integration/verification/lean_receipt_modules.json",
       "sha": "d0f433d1d5520558bc765abb199778e9806f674d",
       "status": "modified",
       "sha256": "15909c951af1bae08b21c07f95a0b1aef1268ced708f53ac1a9be70bbf11bbcf",
@@ -507,21 +507,21 @@
       "bytes": 14299
     },
     {
-      "path": "research/products/2026-11-13_omega_products/s4/review/f4_product_experts/README.md",
+      "path": "../../../../integration/omega_products_2026-11-13/s4/review/f4_product_experts/README.md",
       "sha": "904eccbeb79142b0d8c441cda46054bd35748a9f",
       "status": "added",
       "sha256": "924b134f1a75865c197c583db9bb182f27f234b640397d8c1f6c8526030e9987",
       "bytes": 648
     },
     {
-      "path": "research/products/2026-11-13_omega_products/s4/review/f4_product_experts/circuit_lean_receipt.json",
+      "path": "../../../../integration/omega_products_2026-11-13/s4/review/f4_product_experts/circuit_lean_receipt.json",
       "sha": "b9808d3677d07741ec77065fa85d1b2c727f25a1",
       "status": "added",
       "sha256": "8b0c44bfaa37a26326bd2fd6d9105867c1d88841d4ee755132bfdb4b939512eb",
       "bytes": 7303
     },
     {
-      "path": "research/products/2026-11-13_omega_products/s4/review/f4_product_experts/s3_regression_lean_receipt.json",
+      "path": "../../../../integration/omega_products_2026-11-13/s4/review/f4_product_experts/s3_regression_lean_receipt.json",
       "sha": "1872f7e677fc55f0c2354ef50eadd0e1227968e7",
       "status": "added",
       "sha256": "8d5792fa9c9f8bc33f29fd9ee443ddaaba973192319e74a30ddd404414262508",
@@ -536,13 +536,13 @@
       "bytes": 30314
     },
     {
-      "path": "fm/lean/ConstructiveOrderedField.lean",
+      "path": "fm/lean/Math/Algebra/ConstructiveOrderedField.lean",
       "git_blob": "5e5968dad3dd0c1199420aa1f2498e07f414fbbb",
       "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
       "bytes": 5205
     },
     {
-      "path": "fm/lean/ConstructiveRationalHost.lean",
+      "path": "fm/lean/Math/Algebra/ConstructiveRationalHost.lean",
       "git_blob": "a7b7eba78076a6b31a1a96bb6ff7ed493f87de7e",
       "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
       "bytes": 5535
@@ -566,25 +566,25 @@
       "bytes": 25
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "path": "atlas/ANA-090-LGGR-I/code/epk_core.py",
       "git_blob": "b54b939befe91bde489cb50e614d1bf449e62007",
       "sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
       "bytes": 48315
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
       "git_blob": "a01ab2c243c62504e3679ab337091f6374dad996",
       "sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
       "bytes": 61527
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.md",
       "git_blob": "bdfb01be230816d7d5fd635868c67646e4ced123",
       "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
       "bytes": 15921
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels_claim_ledger.md",
       "git_blob": "37cbb4dece3f463619d2422abbc32b9114c49a54",
       "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
       "bytes": 14519
@@ -596,7 +596,7 @@
       "bytes": 14299
     },
     {
-      "path": "code/rust/checks/checks_g09/src/product_of_experts.rs",
+      "path": "code/rust/checks/checks_g09/product_of_experts.rs",
       "git_blob": "9db307c7160bb17c68cee92d2c049dd41476de1c",
       "sha256": "f90d1abfe68292418e25587d2abe57d07e8be7ab56f26f1c91ce550b2f4013c0",
       "bytes": 2070
@@ -638,12 +638,12 @@
       "git_blob": "af256527c36428068105ffaf3e6324f63b221f71"
     },
     {
-      "path": "fm/lean/ConstructiveOrderedField.lean",
+      "path": "fm/lean/Math/Algebra/ConstructiveOrderedField.lean",
       "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
       "git_blob": "5e5968dad3dd0c1199420aa1f2498e07f414fbbb"
     },
     {
-      "path": "fm/lean/ConstructiveRationalHost.lean",
+      "path": "fm/lean/Math/Algebra/ConstructiveRationalHost.lean",
       "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
       "git_blob": "a7b7eba78076a6b31a1a96bb6ff7ed493f87de7e"
     },
@@ -658,7 +658,7 @@
       "git_blob": "d9f36e46f32d076fcf42f4da3eb1c4a2ebd7ba0e"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/product_of_experts.rs",
+      "path": "code/rust/checks/checks_g09/product_of_experts.rs",
       "sha256": "f90d1abfe68292418e25587d2abe57d07e8be7ab56f26f1c91ce550b2f4013c0",
       "git_blob": "9db307c7160bb17c68cee92d2c049dd41476de1c"
     },
@@ -688,22 +688,22 @@
       "git_blob": "025e59548e48cf71f2744154e2890beefe30a258"
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "path": "atlas/ANA-090-LGGR-I/code/epk_core.py",
       "sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
       "git_blob": "b54b939befe91bde489cb50e614d1bf449e62007"
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
       "sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
       "git_blob": "a01ab2c243c62504e3679ab337091f6374dad996"
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.md",
       "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
       "git_blob": "bdfb01be230816d7d5fd635868c67646e4ced123"
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels_claim_ledger.md",
       "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
       "git_blob": "37cbb4dece3f463619d2422abbc32b9114c49a54"
     }
@@ -721,25 +721,25 @@
     "published_source_comparison": [
       {
         "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
-        "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
+        "omega_path": "atlas/ANA-090-LGGR-I/code/epk_core.py",
         "sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
         "matches": true
       },
       {
         "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
-        "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+        "omega_path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
         "sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
         "matches": true
       },
       {
         "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
-        "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "omega_path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.md",
         "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
         "matches": true
       },
       {
         "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
-        "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "omega_path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels_claim_ledger.md",
         "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
         "matches": true
       }
@@ -920,12 +920,12 @@
     "s2_ignored_test": "The one ignored test is explicitly run by S3, which passes with no ignored tests.",
     "integration_receipts": [
       {
-        "path": "research/products/2026-11-13_omega_products/s4/review/f4_product_experts/s3_regression_lean_receipt.json",
+        "path": "../../../../integration/omega_products_2026-11-13/s4/review/f4_product_experts/s3_regression_lean_receipt.json",
         "sha256": "8d5792fa9c9f8bc33f29fd9ee443ddaaba973192319e74a30ddd404414262508",
         "historical_receipts_unchanged": true
       },
       {
-        "path": "research/products/2026-11-13_omega_products/s4/review/f4_product_experts/circuit_lean_receipt.json",
+        "path": "../../../../integration/omega_products_2026-11-13/s4/review/f4_product_experts/circuit_lean_receipt.json",
         "sha256": "8b0c44bfaa37a26326bd2fd6d9105867c1d88841d4ee755132bfdb4b939512eb",
         "historical_receipts_unchanged": true
       }
@@ -936,7 +936,7 @@
       "path": "dag/derivations/09_information/der_9128/evidence/author_review.md"
     },
     "execution_registry": {
-      "path": "docs/gated_execution_receipts/test_product_of_experts.json",
+      "path": "../../../../integration/verification/evidence/gated_execution_receipts/test_product_of_experts.json",
       "sha256": "04cbf29939a897c8adcd013e7bc5189ce175a800c2f5ea351cb902da8845cbd7",
       "result": "PASS",
       "tests_run": 5,

@@ -3,10 +3,10 @@
   "source": "fm/lean/Math/WitnessedDifference/SignMatrixClassification.lean",
   "source_sha256": "b415fe728c600f896bbb45d7bbf009c6ded51045d34d03495dfb8900cb8640c2",
   "direct_imports": {
-    "fm/lean/MixingClassification.lean": "a9aea527d2bca27b163dfee05fcf185bfe7159319b47837618ff17cf3da0c839"
+    "fm/lean/Math/Probability/MixingClassification.lean": "a9aea527d2bca27b163dfee05fcf185bfe7159319b47837618ff17cf3da0c839"
   },
   "import_closure": {
-    "fm/lean/MixingClassification.lean": "a9aea527d2bca27b163dfee05fcf185bfe7159319b47837618ff17cf3da0c839"
+    "fm/lean/Math/Probability/MixingClassification.lean": "a9aea527d2bca27b163dfee05fcf185bfe7159319b47837618ff17cf3da0c839"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

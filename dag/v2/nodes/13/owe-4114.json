@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16715. Recovered claim (low value): boundary_mixing_and_quorum_masking_interface_schema_audit: Multi-agent interface schema audit: pass-flag carrier mixing and k-of-n quorum masking vs. full boundary payload and strict product governance: 1. general carrier-mixing & quorum-inflation laws: - If two composite traces c_good, c_bad map Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L2533. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.boundary_mixing_and_quorum_masking_interface_schema_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16715. Recovered claim (low value): boundary_mixing_and_quorum_masking_interface_schema_audit: Multi-agent interface schema audit: pass-flag carrier mixing and k-of-n quorum masking vs. full boundary payload and strict product governance: 1. general carrier-mixing & quorum-inflation laws: - If two composite traces c_good, c_bad map Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L2533. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.boundary_mixing_and_quorum_masking_interface_schema_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "74c98b26ef3e83dba954baefc658ae732a9c5e4b9240cfb562cecda329b3ecfb",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

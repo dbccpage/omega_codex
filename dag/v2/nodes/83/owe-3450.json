@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16502. Recovered claim (medium value): A nonzero obstruction cannot pass truthful guards Read in fm/lean/Studies/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4/ResidualNonCreation.lean (sha256 cfa5690056db), obstruction_cannot_pass_truthful_guards. A check exists (papers_lean_recovery/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/ResidualNonCreation.lean:obstruction_cannot_pass_truthful_guards) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16502. Recovered claim (medium value): A nonzero obstruction cannot pass truthful guards Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4/ResidualNonCreation.lean (sha256 cfa5690056db), obstruction_cannot_pass_truthful_guards. A check exists (papers_lean_recovery/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/ResidualNonCreation.lean:obstruction_cannot_pass_truthful_guards) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "bd479e5fe45669978069b6ce3625a689506107e542d7e877663e7a5bdfed6e75",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

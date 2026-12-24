@@ -85,7 +85,7 @@ Over Nat, WitnessedDifference.SparseChainTransportBounds bounds geometric sums, 
 
 ## §2. Formal Proof Correspondence
 
-The proofs iterate natural-number recurrences and sum finite lists. `sparse_transport_bound` takes an initial bound, a recurrence bound, and a rank bound. `column_cost_sum_bound` takes a bound on every column cost. `composed_map_degree_bound` combines explicit bounds for the component degrees. The linked receipt records all 45 declarations. [Lean source](../../../lean4/WitnessedDifference/SparseChainTransportBounds.lean) · [Verification receipt](evidence/lean_receipts/wdp_sparse_chain_transport_bounds_verification.json).
+The proofs iterate natural-number recurrences and sum finite lists. `sparse_transport_bound` takes an initial bound, a recurrence bound, and a rank bound. `column_cost_sum_bound` takes a bound on every column cost. `composed_map_degree_bound` combines explicit bounds for the component degrees. The linked receipt records all 45 declarations. [Lean source](../../../fm/lean/Math/WitnessedDifference/SparseChainTransportBounds.lean) · [Verification receipt](evidence/lean_receipts/wdp_sparse_chain_transport_bounds_verification.json).
 
 ## §3. Computational Complexity / Mechanics
 
@@ -95,4 +95,4 @@ The proofs iterate natural-number recurrences and sum finite lists. `sparse_tran
 
 The recurrence and coefficient-mass hypotheses are supplied. A changed recurrence, missing mass premise, or source hash mismatch is grounds for refusing the corresponding claim.
 
-[DAG](../../derivation_dag.json) · [Atlas claim](../../../atlas/atlas_claim_ledger.md#der-48).
+[DAG](../../derivation_dag.json) · [Atlas claim](../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#der-48).

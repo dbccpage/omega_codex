@@ -11,14 +11,14 @@
     },
     {
       "source": "lean4/LggrVII.lean",
-      "destination": "dag/derivations/09_information/lggr_collision_recovery/source/lean4/LggrVII.lean",
+      "destination": "fm/lean/Math/LGGR/LggrVII.lean",
       "sha256": "bfa2af7f8da648ea0bd4e0a735f1f13ada50e6f25ece0ddf79fe1b2be19bfd6d",
       "source_git_blob": "ebe6139075d3494ab2a4227af2a8cf11ebee83e5",
       "mode": "reuse_existing_byte_preserved_copy"
     },
     {
       "source": "lean4/LggrVIII.lean",
-      "destination": "dag/derivations/09_information/lggr_collision_recovery/source/lean4/LggrVIII.lean",
+      "destination": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "source_git_blob": "2cc19f21d69dae4714f801dd544294b33516e3ab",
       "mode": "reuse_existing_byte_preserved_copy"

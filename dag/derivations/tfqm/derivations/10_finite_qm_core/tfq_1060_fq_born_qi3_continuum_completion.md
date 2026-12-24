@@ -16,7 +16,7 @@ Package a unique continuous extension of a uniformly ray-continuous nonnegative 
 The quantitative square-root continuity estimate (abs_quadRay_sub_le_sqrt) and explicit rational modulus rationalRayModulus (isUniformlyRayContinuous_quadRay_constructive) are formalized in GleasonContinuumShadow; factorized Gaussian-rational density-matrix approximation on C^3 (factorizedState3_born_prob_error_le), d >= 3 three-dimensional subspace restriction and principal submatrix overlap compatibility (isFrameFunctionC_restrict3D_of_basis, compat_submatrix3D_overlap, gleason_subspace3D_of_continuousD), and infinite-dimensional l^2(N) tightness vs. basis escape (tail_weight_le_of_tight, basisEscapeState_escapes_to_zero_without_tightness) are formalized in GleasonContinuumDevelopment. Uniform ray continuity on Q(i)^3, R/C Cauchy completion, and finite-rank tightness in infinite dimensions remain explicit continuum imports; pointwise-to-uniform on Q(i)^3 remains FQ-GLEASON-QI3-POINTWISE-TO-UNIFORM (OPEN).
 
 ### Source Status
-Kernel-checked across fm/lean/GleasonBornCompletion.lean, fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean, fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean, and lean4/ContinuumDerivationSpine.lean. born_density_matrix_of_uniformlyRayContinuous packages the extension F f of a nonnegative uniformly ray-continuous frame function as Re <v, rhoC v>/<v, v> on C^3 \ {0} for the unique positive semidefinite trace-one matrix rhoC = toMatrix (tomographyForm f) (eq_of_re_dotC_mulVec_self, F_eq_QcRay), and uniformlyRayContinuous_frameFunction_iff characterizes uniformly ray-continuous frame functions on Q(i)^3 as trace-one rational Hermitian Rayleigh quotients. GleasonContinuumShadow adds the quantitative bound abs_quadRay_sub_le_sqrt, sq_quadRay_sub_le, the explicit rational modulus rationalRayModulus (isUniformlyRayContinuous_quadRay_constructive), and 9-ray tomography stability (tomography_quadRay_error_le). GleasonContinuumDevelopment adds factorized Gaussian-rational density-matrix approximation on C^3 (toMatrix_factorizedState3_posSemidef_and_trace_one, factorizedState3_born_prob_error_le, complex_hermitian_unique_of_rayleigh_eq), d >= 3 principal submatrix overlap compatibility and 3D subspace restriction (compat_submatrix3D_overlap, eq_of_complexQuadFormD_eq, isFrameFunctionC_restrict3D_of_basis, gleason_subspace3D_of_continuousD), and l^2(N) finite-rank tightness vs. rank-one basis escape (tail_weight_le_of_tight, basisEscapeState_escapes_to_zero_without_tightness). All 1078 named declarations across the nine Gleason modules carry #print axioms reports with only propext, Classical.choice and Quot.sound (dag/derivations/evidence/lean_receipts/gleason_lean_audit.json; verified fail-closed on 2026-11-12 by the Python audit, run record dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_12.json, and on 2026-11-17 by gleason-checks lean-audit in code/rust/src/gleason_checks, which replaces it, run record dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17.json). The declared uniform continuity and completion premises are retained, so the node is CONDITIONAL.
+Kernel-checked across fm/lean/Sciences/Physics/Quantum/GleasonBornCompletion.lean, fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean, fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean, and lean4/ContinuumDerivationSpine.lean. born_density_matrix_of_uniformlyRayContinuous packages the extension F f of a nonnegative uniformly ray-continuous frame function as Re <v, rhoC v>/<v, v> on C^3 \ {0} for the unique positive semidefinite trace-one matrix rhoC = toMatrix (tomographyForm f) (eq_of_re_dotC_mulVec_self, F_eq_QcRay), and uniformlyRayContinuous_frameFunction_iff characterizes uniformly ray-continuous frame functions on Q(i)^3 as trace-one rational Hermitian Rayleigh quotients. GleasonContinuumShadow adds the quantitative bound abs_quadRay_sub_le_sqrt, sq_quadRay_sub_le, the explicit rational modulus rationalRayModulus (isUniformlyRayContinuous_quadRay_constructive), and 9-ray tomography stability (tomography_quadRay_error_le). GleasonContinuumDevelopment adds factorized Gaussian-rational density-matrix approximation on C^3 (toMatrix_factorizedState3_posSemidef_and_trace_one, factorizedState3_born_prob_error_le, complex_hermitian_unique_of_rayleigh_eq), d >= 3 principal submatrix overlap compatibility and 3D subspace restriction (compat_submatrix3D_overlap, eq_of_complexQuadFormD_eq, isFrameFunctionC_restrict3D_of_basis, gleason_subspace3D_of_continuousD), and l^2(N) finite-rank tightness vs. rank-one basis escape (tail_weight_le_of_tight, basisEscapeState_escapes_to_zero_without_tightness). All 1078 named declarations across the nine Gleason modules carry #print axioms reports with only propext, Classical.choice and Quot.sound (dag/derivations/evidence/lean_receipts/gleason_lean_audit.json; verified fail-closed on 2026-11-12 by the Python audit, run record dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_12.json, and on 2026-11-17 by gleason-checks lean-audit in code/rust/src/gleason_checks, which replaces it, run record dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17.json). The declared uniform continuity and completion premises are retained, so the node is CONDITIONAL.
 
 ---
 
@@ -41,18 +41,18 @@ Kernel-checked across fm/lean/GleasonBornCompletion.lean, fm/lean/Sciences/Physi
 - `fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean::BornFinite.GleasonBridge.continuousOn_F`
 - `fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean::BornFinite.GleasonBridge.isFrameFunctionC_F`
 - `fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean::BornFinite.GleasonBridge.born_of_uniformlyRayContinuous`
-- `fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.tomography_trace_one`
-- `fm/lean/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.tomography_unique`
-- `fm/lean/GleasonBornCompletion.lean::BornFinite.BornCompletion.toMatrix`
-- `fm/lean/GleasonBornCompletion.lean::BornFinite.BornCompletion.toMatrix_isHermitian`
-- `fm/lean/GleasonBornCompletion.lean::BornFinite.BornCompletion.trace_toMatrix`
-- `fm/lean/GleasonBornCompletion.lean::BornFinite.BornCompletion.toMatrix_posSemidef`
-- `fm/lean/GleasonBornCompletion.lean::BornFinite.BornCompletion.eq_on_nonzero_of_eq_on_ι`
-- `fm/lean/GleasonBornCompletion.lean::BornFinite.BornCompletion.F_eq_QcRay`
-- `fm/lean/GleasonBornCompletion.lean::BornFinite.BornCompletion.eq_of_re_dotC_mulVec_self`
-- `fm/lean/GleasonBornCompletion.lean::BornFinite.BornCompletion.born_density_matrix_of_uniformlyRayContinuous`
-- `fm/lean/GleasonBornCompletion.lean::BornFinite.BornCompletion.isUniformlyRayContinuous_quadRay`
-- `fm/lean/GleasonBornCompletion.lean::BornFinite.BornCompletion.uniformlyRayContinuous_frameFunction_iff`
+- `fm/lean/Sciences/Physics/Quantum/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.tomography_trace_one`
+- `fm/lean/Sciences/Physics/Quantum/BornGaussianTomographyReduction.lean::BornFinite.GaussianTomography.tomography_unique`
+- `fm/lean/Sciences/Physics/Quantum/GleasonBornCompletion.lean::BornFinite.BornCompletion.toMatrix`
+- `fm/lean/Sciences/Physics/Quantum/GleasonBornCompletion.lean::BornFinite.BornCompletion.toMatrix_isHermitian`
+- `fm/lean/Sciences/Physics/Quantum/GleasonBornCompletion.lean::BornFinite.BornCompletion.trace_toMatrix`
+- `fm/lean/Sciences/Physics/Quantum/GleasonBornCompletion.lean::BornFinite.BornCompletion.toMatrix_posSemidef`
+- `fm/lean/Sciences/Physics/Quantum/GleasonBornCompletion.lean::BornFinite.BornCompletion.eq_on_nonzero_of_eq_on_ι`
+- `fm/lean/Sciences/Physics/Quantum/GleasonBornCompletion.lean::BornFinite.BornCompletion.F_eq_QcRay`
+- `fm/lean/Sciences/Physics/Quantum/GleasonBornCompletion.lean::BornFinite.BornCompletion.eq_of_re_dotC_mulVec_self`
+- `fm/lean/Sciences/Physics/Quantum/GleasonBornCompletion.lean::BornFinite.BornCompletion.born_density_matrix_of_uniformlyRayContinuous`
+- `fm/lean/Sciences/Physics/Quantum/GleasonBornCompletion.lean::BornFinite.BornCompletion.isUniformlyRayContinuous_quadRay`
+- `fm/lean/Sciences/Physics/Quantum/GleasonBornCompletion.lean::BornFinite.BornCompletion.uniformlyRayContinuous_frameFunction_iff`
 - `fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean::BornFinite.ContinuumShadow.sq_quadRay_sub_le`
 - `fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean::BornFinite.ContinuumShadow.abs_quadRay_sub_le_sqrt`
 - `fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean::BornFinite.ContinuumShadow.rationalRayModulus`
@@ -68,7 +68,7 @@ Kernel-checked across fm/lean/GleasonBornCompletion.lean, fm/lean/Sciences/Physi
 - `fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean::BornFinite.ContinuumDevelopment.gleason_subspace3D_of_continuousD`
 - `fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean::BornFinite.ContinuumDevelopment.tail_weight_le_of_tight`
 - `fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean::BornFinite.ContinuumDevelopment.basisEscapeState_escapes_to_zero_without_tightness`
-- `fm/lean/Studies/ContinuumDerivationSpine.lean::BornFinite.ContinuumDerivationSpine.five_node_gleason_and_born_spine_synthesis`
+- `fm/lean/Sciences/Physics/Quantum/ContinuumDerivationSpine.lean::BornFinite.ContinuumDerivationSpine.five_node_gleason_and_born_spine_synthesis`
 
 ### Rust Certifiers
 - `code/rust/src/qm/hilbert_lift_completion.rs::modulus_holds`
@@ -91,13 +91,13 @@ Kernel-checked across fm/lean/GleasonBornCompletion.lean, fm/lean/Sciences/Physi
 - **Cited Sources**:
   - `dag/derivations/evidence/reviews/pr500/review.md`
   - `fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean`
-  - `fm/lean/BornGaussianTomographyReduction.lean`
+  - `fm/lean/Sciences/Physics/Quantum/BornGaussianTomographyReduction.lean`
   - `dag/derivations/evidence/reviews/pr500/manifest.json`
-  - `fm/lean/GleasonBornCompletion.lean`
+  - `fm/lean/Sciences/Physics/Quantum/GleasonBornCompletion.lean`
   - `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean`
   - `fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean`
   - `fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean`
-  - `fm/lean/Studies/ContinuumDerivationSpine.lean`
+  - `fm/lean/Sciences/Physics/Quantum/ContinuumDerivationSpine.lean`
   - `dag/derivations/evidence/lean_receipts/campaign_fq-born-qi3-continuum-completion_lean_replay.json`
   - `dag/derivations/evidence/lean_receipts/gleason_lean_audit.json`
   - `dag/derivations/10_finite_qm_core/pointwise_vs_uniform_note.md`

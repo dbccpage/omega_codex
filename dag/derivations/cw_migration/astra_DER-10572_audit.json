@@ -117,7 +117,7 @@
           "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
           "corpus": "omega_codex",
           "converted_to_md": false,
-          "repo_path": "dag/derivations/cw_migration/PROGRESS.md"
+          "repo_path": "dag/derivations/cw_migration/progress.md"
         }
       },
       {
@@ -132,7 +132,7 @@
           "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
           "corpus": "omega_codex",
           "converted_to_md": false,
-          "repo_path": "atlas/atlas_claim_ledger.md"
+          "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md"
         }
       },
       {
@@ -147,7 +147,7 @@
           "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
           "corpus": "omega_codex",
           "converted_to_md": false,
-          "repo_path": "atlas/atlas.md"
+          "repo_path": "atlas/documentation/claims_and_dag/atlas.md"
         }
       },
       {
@@ -162,7 +162,7 @@
           "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
           "corpus": "omega_codex",
           "converted_to_md": false,
-          "repo_path": "atlas/archive/040_lggr/papers/050_lggr_v_local_green_global_red/lggr_v_local_green_global_red.md"
+          "repo_path": "atlas/ANA-094-LGGR-V/lggr_v_local_green_global_red.md"
         }
       }
     ]
@@ -189,7 +189,7 @@
           "store_id": null,
           "score": 0.4788,
           "attributes": {
-            "repo_path": "dag/derivations/cw_migration/PROGRESS.md",
+            "repo_path": "dag/derivations/cw_migration/progress.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "dag_derivations",
@@ -197,7 +197,7 @@
             "sha256": "febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/PROGRESS.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/progress.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
         },
         {
           "result_index": 1,
@@ -291,7 +291,7 @@
           "store_id": null,
           "score": 0.3142,
           "attributes": {
-            "repo_path": "fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean",
+            "repo_path": "fm/lean/Aleph/0.2.4.19.0.BoundedLoss.lean",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "lean4",
@@ -299,7 +299,7 @@
             "sha256": "a46a22cf29ca442181400a7f440066e7b95db3b4b09a5e3cfeb1dcd95211c27d",
             "orig_ext": ".lean"
           },
-          "text_preview": "# `fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean`\n- **Original Extension:** `.lean`\n- **Original SHA-256:** `a46a22cf29ca442181400a7f440066e7b95db3b4b09a5e3cfeb1dcd95211c27d`\n\n```lean\n/-! Sharp finite loss transfer using exact integer units."
+          "text_preview": "# `fm/lean/Aleph/0.2.4.19.0.BoundedLoss.lean`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `fm/lean/Aleph/0.2.4.19.0.BoundedLoss.lean`\n- **Original Extension:** `.lean`\n- **Original SHA-256:** `a46a22cf29ca442181400a7f440066e7b95db3b4b09a5e3cfeb1dcd95211c27d`\n\n```lean\n/-! Sharp finite loss transfer using exact integer units."
         },
         {
           "result_index": 7,
@@ -308,7 +308,7 @@
           "store_id": null,
           "score": 0.3117,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -316,7 +316,7 @@
             "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
             "orig_ext": ".md"
           },
-          "text_preview": "code/cognitive_warfare/tests/least_favorable.rs (3 tests), code/cognitive_warfare/tests/prior_deficiency.rs (3 tests), and code/cognitive_warfare/tests/task_compression.rs (39 tests) passed on 2026-11-17. These crate tests are this node's Rust checks. The weighted profile defect Lean of the same milestone is OWE-8032.\n\n- Lean: `CognitiveWarfare.Source.BoundedLoss`\n- Rust modules: [code/cognitive_w"
+          "text_preview": "code/rust/cognitive_warfare/tests/least_favorable.rs (3 tests), code/rust/cognitive_warfare/tests/prior_deficiency.rs (3 tests), and code/rust/cognitive_warfare/tests/task_compression.rs (39 tests) passed on 2026-11-17. These crate tests are this node's Rust checks. The weighted profile defect Lean of the same milestone is OWE-8032.\n\n- Lean: `CognitiveWarfare.Source.BoundedLoss`\n- Rust modules: [code/cognitive_w"
         },
         {
           "result_index": 8,
@@ -342,7 +342,7 @@
           "store_id": null,
           "score": 0.305,
           "attributes": {
-            "repo_path": "dag/derivations/cw_migration/PROGRESS.md",
+            "repo_path": "dag/derivations/cw_migration/progress.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "dag_derivations",
@@ -359,7 +359,7 @@
           "store_id": null,
           "score": 0.3039,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -367,7 +367,7 @@
             "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
             "orig_ext": ".md"
           },
-          "text_preview": "They run the named modules on finite cases written in the tests and do not read the notes. So they are not this node's Rust checks. The node stays owed. Lean modules that the notes name are registered at DER-10575, DER-10588, DER-10590, DER-10591, DER-10594, and DER-10595. The query budget stays at DER-152.\n\n- Rust modules: [code/cognitive_warfare/src/adaptive_queries.rs](../code/cognitive_warfare"
+          "text_preview": "They run the named modules on finite cases written in the tests and do not read the notes. So they are not this node's Rust checks. The node stays owed. Lean modules that the notes name are registered at DER-10575, DER-10588, DER-10590, DER-10591, DER-10594, and DER-10595. The query budget stays at DER-152.\n\n- Rust modules: [code/rust/cognitive_warfare/adaptive_queries.rs](../code/cognitive_warfare"
         },
         {
           "result_index": 11,
@@ -502,7 +502,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "py | 89e84d62a9037f92a1288c4b40eab1bef3ccd4c75c4d4acdf28d9fa51bcb93ba | 755df349a3620212e26a5d7a7e619e871b80f8de | 2026-11-16 | Replay the Lean modules, finite censuses, and blind experiment of papers 009-011. | none: Python, not carried (no Python in omega_codex); ported to Rust at code/cognitive_warfare/src/bin/replay_papers_009_011.rs (OWE-8033, 2026-11-17; checked by crate tests, which the DAG"
+          "text_preview": "py | 89e84d62a9037f92a1288c4b40eab1bef3ccd4c75c4d4acdf28d9fa51bcb93ba | 755df349a3620212e26a5d7a7e619e871b80f8de | 2026-11-16 | Replay the Lean modules, finite censuses, and blind experiment of papers 009-011. | none: Python, not carried (no Python in omega_codex); ported to Rust at code/rust/cognitive_warfare/bin/replay_papers_009_011.rs (OWE-8033, 2026-11-17; checked by crate tests, which the DAG"
         },
         {
           "result_index": 6,
@@ -528,7 +528,7 @@
           "store_id": null,
           "score": 0.3078,
           "attributes": {
-            "repo_path": "code/rust/checks/checks_g04/src/gamma_reconciliation.rs",
+            "repo_path": "code/rust/checks/checks_g04/gamma_reconciliation.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -536,7 +536,7 @@
             "sha256": "8a4181f4a162a3f379025a3ff69e7403a9004bb07951f7d37d0991f09721904c",
             "orig_ext": ".rs"
           },
-          "text_preview": "# `code/rust/checks/checks_g04/src/gamma_reconciliation.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/checks/checks_g04/src/gamma_reconciliation.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `8a4181f4a162a3f379025a3ff69e7403a9004bb07951f7d37d0991f09721904c`\n\n```rust\n//! Exact certificate checks for Gamma re"
+          "text_preview": "# `code/rust/checks/checks_g04/gamma_reconciliation.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/checks/checks_g04/gamma_reconciliation.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `8a4181f4a162a3f379025a3ff69e7403a9004bb07951f7d37d0991f09721904c`\n\n```rust\n//! Exact certificate checks for Gamma re"
         },
         {
           "result_index": 8,
@@ -545,7 +545,7 @@
           "store_id": null,
           "score": 0.3078,
           "attributes": {
-            "repo_path": "dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics_source_notes.md",
+            "repo_path": "dag/derivations/10_finite_qm_core/finite_quantum_mechanics_source_notes.md",
             "converted_to_md": false,
             "corpus": "tfqm",
             "section": "dag_derivations",
@@ -596,7 +596,7 @@
           "store_id": null,
           "score": 0.3025,
           "attributes": {
-            "repo_path": "atlas/atlas.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -827,7 +827,7 @@
           "store_id": null,
           "score": 0.3015,
           "attributes": {
-            "repo_path": "code/rust/checks/checks_g07/src/check_complexity_small_instances.rs",
+            "repo_path": "code/rust/checks/checks_g07/check_complexity_small_instances.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -861,7 +861,7 @@
           "store_id": null,
           "score": 0.283,
           "attributes": {
-            "repo_path": "atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/docs/mechanization_map.md",
+            "repo_path": "atlas/ANA-006-COGOPS/001_contextual_prediction_and_self_certification/docs/mechanization_map.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -869,7 +869,7 @@
             "sha256": "040e7724f33f0784827cffd36f5945362f5416ae0b6942f91333a18e91631032",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/docs/mechanization_map.md` | **SHA-256:** `040e7724f33f0784827cffd36f5945362f5416ae0b6942f91333a18e91631032`\n\n# Current statement-to-proof map\r\n\r\nThis map, its embedded-research extension below, and the root version 1.7.0 man"
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/ANA-006-COGOPS/001_contextual_prediction_and_self_certification/docs/mechanization_map.md` | **SHA-256:** `040e7724f33f0784827cffd36f5945362f5416ae0b6942f91333a18e91631032`\n\n# Current statement-to-proof map\r\n\r\nThis map, its embedded-research extension below, and the root version 1.7.0 man"
         },
         {
           "result_index": 3,
@@ -929,7 +929,7 @@
           "store_id": null,
           "score": 0.2713,
           "attributes": {
-            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/03_deletion_and_archive/superseded_swarms/swarm_empirical_repair.md",
+            "repo_path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/superseded_swarms/swarm_empirical_repair.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -1014,7 +1014,7 @@
           "store_id": null,
           "score": 0.2646,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -1044,7 +1044,7 @@
           "store_id": null,
           "score": 0.4438,
           "attributes": {
-            "repo_path": "fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean",
+            "repo_path": "fm/lean/Aleph/0.2.4.19.0.BoundedLoss.lean",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "lean4",
@@ -1061,7 +1061,7 @@
           "store_id": null,
           "score": 0.3569,
           "attributes": {
-            "repo_path": "fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean",
+            "repo_path": "fm/lean/Aleph/0.2.4.19.0.BoundedLoss.lean",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "lean4",
@@ -1078,7 +1078,7 @@
           "store_id": null,
           "score": 0.3321,
           "attributes": {
-            "repo_path": "fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean",
+            "repo_path": "fm/lean/Aleph/0.2.4.19.0.BoundedLoss.lean",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "lean4",
@@ -1095,7 +1095,7 @@
           "store_id": null,
           "score": 0.3315,
           "attributes": {
-            "repo_path": "fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean",
+            "repo_path": "fm/lean/Aleph/0.2.4.19.0.BoundedLoss.lean",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "lean4",
@@ -1103,7 +1103,7 @@
             "sha256": "a46a22cf29ca442181400a7f440066e7b95db3b4b09a5e3cfeb1dcd95211c27d",
             "orig_ext": ".lean"
           },
-          "text_preview": "# `fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean`\n- **Original Extension:** `.lean`\n- **Original SHA-256:** `a46a22cf29ca442181400a7f440066e7b95db3b4b09a5e3cfeb1dcd95211c27d`\n\n```lean\n/-! Sharp finite loss transfer using exact integer units."
+          "text_preview": "# `fm/lean/Aleph/0.2.4.19.0.BoundedLoss.lean`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `fm/lean/Aleph/0.2.4.19.0.BoundedLoss.lean`\n- **Original Extension:** `.lean`\n- **Original SHA-256:** `a46a22cf29ca442181400a7f440066e7b95db3b4b09a5e3cfeb1dcd95211c27d`\n\n```lean\n/-! Sharp finite loss transfer using exact integer units."
         },
         {
           "result_index": 4,
@@ -1128,7 +1128,7 @@
           "store_id": null,
           "score": 0.3081,
           "attributes": {
-            "repo_path": "fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean",
+            "repo_path": "fm/lean/Aleph/0.2.4.19.0.BoundedLoss.lean",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "lean4",
@@ -1145,7 +1145,7 @@
           "store_id": null,
           "score": 0.2975,
           "attributes": {
-            "repo_path": "fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean",
+            "repo_path": "fm/lean/Aleph/0.2.4.19.0.BoundedLoss.lean",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "lean4",
@@ -1179,7 +1179,7 @@
           "store_id": null,
           "score": 0.275,
           "attributes": {
-            "repo_path": "fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean",
+            "repo_path": "fm/lean/Aleph/0.2.4.19.0.BoundedLoss.lean",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "lean4",
@@ -1196,7 +1196,7 @@
           "store_id": null,
           "score": 0.2681,
           "attributes": {
-            "repo_path": "fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean",
+            "repo_path": "fm/lean/Aleph/0.2.4.19.0.BoundedLoss.lean",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "lean4",
@@ -1213,7 +1213,7 @@
           "store_id": null,
           "score": 0.2681,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -1221,7 +1221,7 @@
             "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
             "orig_ext": ".md"
           },
-          "text_preview": "md), [dag/derivations/06_wdp/tfq_0657_wdp_sc10_generative_history_compression_path_composition.md](../dag/derivations/06_wdp/tfq_0657_wdp_sc10_generative_history_compression_path_composition.md)\n\n<a id=\"tfq-0658\"></a>\n\n## TFQ-0658 \u00b7 Wdp Sc11 Component Completion Rational Bisection\n\n**DERIVED** \u00b7 `LEAN4_AND_RUST_VERIFIED` \u00b7 Presentation\n\nInteger-scaled bisection for sqrt(a) keeps l^2 <= a*s^2 <= u^"
+          "text_preview": "md), [dag/derivations/06_wdp/tfq_0657_wdp_sc10_generative_history_compression_path_composition.md](../06_wdp/tfq_0657_wdp_sc10_generative_history_compression_path_composition.md)\n\n<a id=\"tfq-0658\"></a>\n\n## TFQ-0658 \u00b7 Wdp Sc11 Component Completion Rational Bisection\n\n**DERIVED** \u00b7 `LEAN4_AND_RUST_VERIFIED` \u00b7 Presentation\n\nInteger-scaled bisection for sqrt(a) keeps l^2 <= a*s^2 <= u^"
         },
         {
           "result_index": 11,
@@ -1230,7 +1230,7 @@
           "store_id": null,
           "score": 0.268,
           "attributes": {
-            "repo_path": "dag/derivations/06_wdp/lggr_cochain_recovery/RationalCycle.lean",
+            "repo_path": "fm/lean/Math/AlgebraicTopology/RationalCycle.lean",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "dag_derivations",
@@ -1238,7 +1238,7 @@
             "sha256": "9626e1b365979e99974fad2fc3c4f2645b64cbe3fed059a007f9fec235a93917",
             "orig_ext": ".lean"
           },
-          "text_preview": "# `dag/derivations/06_wdp/lggr_cochain_recovery/RationalCycle.lean`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `dag/derivations/06_wdp/lggr_cochain_recovery/RationalCycle.lean`\n- **Original Extension:** `.lean`\n- **Original SHA-256:** `9626e1b365979e99974fad2fc3c4f2645b64cbe3fed059a007f9fec235a93917`\n\n```lean\nimport WitnessedDiffere"
+          "text_preview": "# `fm/lean/Math/AlgebraicTopology/RationalCycle.lean`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `fm/lean/Math/AlgebraicTopology/RationalCycle.lean`\n- **Original Extension:** `.lean`\n- **Original SHA-256:** `9626e1b365979e99974fad2fc3c4f2645b64cbe3fed059a007f9fec235a93917`\n\n```lean\nimport WitnessedDiffere"
         }
       ]
     },
@@ -1259,7 +1259,7 @@
           "store_id": null,
           "score": 0.3201,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -1293,7 +1293,7 @@
           "store_id": null,
           "score": 0.2835,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -1361,7 +1361,7 @@
           "store_id": null,
           "score": 0.2692,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -1492,7 +1492,7 @@
           "store_id": null,
           "score": 0.3157,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing.rs",
+            "repo_path": "code/rust/cognitive_warfare/deficiency_lp/probabilistic_gluing.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -1500,7 +1500,7 @@
             "sha256": "f21b819b655e6aa92d74df9544382562c8067173be392949601532d78e1e7734",
             "orig_ext": ".rs"
           },
-          "text_preview": "# `code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `f21b819b655e6aa92d74df9544382562c8067173be392949601532d78e1e7734`\n\n```rust\n//! Exact L1 repair to "
+          "text_preview": "# `code/rust/cognitive_warfare/deficiency_lp/probabilistic_gluing.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/cognitive_warfare/deficiency_lp/probabilistic_gluing.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `f21b819b655e6aa92d74df9544382562c8067173be392949601532d78e1e7734`\n\n```rust\n//! Exact L1 repair to "
         },
         {
           "result_index": 2,
@@ -1526,7 +1526,7 @@
           "store_id": null,
           "score": 0.2922,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/src/deficiency_lp/support_erasure.rs",
+            "repo_path": "code/rust/cognitive_warfare/deficiency_lp/support_erasure.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -1534,7 +1534,7 @@
             "sha256": "623959e4da706da568ff0e554e1ce465f919a3916dc718dadbaab1df14189492",
             "orig_ext": ".rs"
           },
-          "text_preview": "# `code/cognitive_warfare/src/deficiency_lp/support_erasure.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/cognitive_warfare/src/deficiency_lp/support_erasure.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `623959e4da706da568ff0e554e1ce465f919a3916dc718dadbaab1df14189492`\n\n```rust\nuse super::compression::{support_"
+          "text_preview": "# `code/rust/cognitive_warfare/deficiency_lp/support_erasure.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/cognitive_warfare/deficiency_lp/support_erasure.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `623959e4da706da568ff0e554e1ce465f919a3916dc718dadbaab1df14189492`\n\n```rust\nuse super::compression::{support_"
         },
         {
           "result_index": 4,
@@ -1585,7 +1585,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "| biased closing carried by DER-10550; copy at code/cognitive_warfare/src/deficiency_lp/probabilistic_gluing/biased_cycle.rs |\n| code/rust/src/deficiency_lp/probabilistic_gluing/common_separator.rs | d0ede56b27b4bdd15c206c3333fae16a07a5ab5078d479090c99b76b48e8138c | 16c5d9924322a21b3a60d294e7d7cb3fd94aceb3 | 2026-11-16 | Exact weighted repair on covers with disjoint private scopes. | separator cos"
+          "text_preview": "| biased closing carried by DER-10550; copy at code/rust/cognitive_warfare/deficiency_lp/probabilistic_gluing/biased_cycle.rs |\n| code/rust/src/deficiency_lp/probabilistic_gluing/common_separator.rs | d0ede56b27b4bdd15c206c3333fae16a07a5ab5078d479090c99b76b48e8138c | 16c5d9924322a21b3a60d294e7d7cb3fd94aceb3 | 2026-11-16 | Exact weighted repair on covers with disjoint private scopes. | separator cos"
         },
         {
           "result_index": 7,
@@ -1628,7 +1628,7 @@
           "store_id": null,
           "score": 0.2633,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/src/deficiency_lp/decision.rs",
+            "repo_path": "code/rust/cognitive_warfare/deficiency_lp/decision.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -1636,7 +1636,7 @@
             "sha256": "9ad8ae1f17e80ba98acda803eea44943db81ba26424b480199d300f3134a126c",
             "orig_ext": ".rs"
           },
-          "text_preview": "# `code/cognitive_warfare/src/deficiency_lp/decision.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/cognitive_warfare/src/deficiency_lp/decision.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `9ad8ae1f17e80ba98acda803eea44943db81ba26424b480199d300f3134a126c`\n\n```rust\nuse super::{Certificate, CertificateError, Defi"
+          "text_preview": "# `code/rust/cognitive_warfare/deficiency_lp/decision.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/cognitive_warfare/deficiency_lp/decision.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `9ad8ae1f17e80ba98acda803eea44943db81ba26424b480199d300f3134a126c`\n\n```rust\nuse super::{Certificate, CertificateError, Defi"
         },
         {
           "result_index": 10,
@@ -1645,7 +1645,7 @@
           "store_id": null,
           "score": 0.26,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/src/deficiency_lp/compression.rs",
+            "repo_path": "code/rust/cognitive_warfare/deficiency_lp/compression.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -1653,7 +1653,7 @@
             "sha256": "03dbd09dee37c04117a8c939f68c60d1133fa5f026a634d6c601754222279285",
             "orig_ext": ".rs"
           },
-          "text_preview": "# `code/cognitive_warfare/src/deficiency_lp/compression.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/cognitive_warfare/src/deficiency_lp/compression.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `03dbd09dee37c04117a8c939f68c60d1133fa5f026a634d6c601754222279285`\n\n```rust\nuse super::decision::{optimal_rule, Decis"
+          "text_preview": "# `code/rust/cognitive_warfare/deficiency_lp/compression.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/cognitive_warfare/deficiency_lp/compression.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `03dbd09dee37c04117a8c939f68c60d1133fa5f026a634d6c601754222279285`\n\n```rust\nuse super::decision::{optimal_rule, Decis"
         },
         {
           "result_index": 11,
@@ -1662,7 +1662,7 @@
           "store_id": null,
           "score": 0.2588,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",

@@ -29,7 +29,7 @@ lean_theorems:
   - "third_thread_not_integer"
   - "prefix_agrees_with_natural"
   - "third_prefix_is_natural"
-rust_oracle: "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+rust_oracle: "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
 test_tiers:
   unit: null
   integration: "code/rust/checks/checks_g02/tests/test_lean_receipts.rs"
@@ -45,12 +45,12 @@ claim_hygiene: "STRICT_COMPLIANT"
 **Reading for presentations.** A thread is a compatible family of finite presentations: one character index below `2^n` at each level `n` of the dyadic tower, each level reducing to the one below. Every integer gives a thread. This node states that the finite presentations do not decide whether a thread is an integer's. The inverse-of-three thread, with `3 t n = 1` modulo `2^n` at every level, is a thread, and it is the thread of no integer; yet every finite prefix of every thread, this one included, agrees with the thread of a natural number. So at no finite level can the integer threads be told from the others, and treating the dual of the tower as the integers is a further choice. The price is named, not paid: selecting the integer threads is owed in OWE-47, together with a second, separate admission about the topology on them.
 
 ### 1.1 Context & Scope
-This derivation manuscript records the formal statement, the Lean 4.33.0 correspondence, the executable checks and the falsification boundary for node `DER-177` (`FTC-DYADIC-DUAL-THREADS-AND-INTEGER-NONSELECTION`), stage `08_finite_to_continuum`, DAG layer `6_WDP_CANONICAL_REPLAY_AND_BRIDGE`, bucket `DERIVED`, status detail `LEAN4_AND_PYTHON_VERIFIED`. It belongs to rung 5 (Presentation) of `docs/codex_spine.md`. The module imports `WitnessedDifference.DyadicPresentation` (DER-67) and uses its `order`, `tower_pairing` and `pairing_restriction`. The tower is Z/2^n → Z/2^(n+1), `m ↦ 2m`.
+This derivation manuscript records the formal statement, the Lean 4.33.0 correspondence, the executable checks and the falsification boundary for node `DER-177` (`FTC-DYADIC-DUAL-THREADS-AND-INTEGER-NONSELECTION`), stage `08_finite_to_continuum`, DAG layer `6_WDP_CANONICAL_REPLAY_AND_BRIDGE`, bucket `DERIVED`, status detail `LEAN4_AND_PYTHON_VERIFIED`. It belongs to rung 5 (Presentation) of `../08_spine/codex_spine.md`. The module imports `WitnessedDifference.DyadicPresentation` (DER-67) and uses its `order`, `tower_pairing` and `pairing_restriction`. The tower is Z/2^n → Z/2^(n+1), `m ↦ 2m`.
 
 ### 1.2 Formal Mathematical Statement
 The node statement, as recorded in `dag/derivation_dag.json`:
 
-> In lean4/FiniteToContinuum/DyadicDualThreads.lean (new statements for stage 2 of atlas/finite_to_continuum/code/pontryagin_duality.py, which records the passage to an unbounded period as a modelling choice, and for the first point of section 4 of atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/cs_q_presentation_completion.md, that no finite prefix separates integer threads from the others, written there and not mechanized; section 3 there, the topology argument, and the family sum_{2r<n} 4^r of section 4, which is -1/3, are not carried). Along the dyadic tower Z/2^n -> Z/2^(n+1), m -> 2m of DER-67, restricting the character of index k at level n+1 gives the character of index k mod 2^n at level n (restriction_is_reduction, order_eq_pow, from tower_pairing and pairing_restriction of DER-67). A compatible choice of one index per level is a Thread. Every integer, negative ones included, gives a thread (integer_thread_compat, integer_thread_bounds, intThread). The inverse-of-three thread, 3 t n = 1 mod 2^n at every level, is a thread (third_spec, with the helpers fiber and two_pow_succ), and it is the thread of no integer (eq_zero_of_all_pow_dvd, third_not_integer, third_thread_not_integer); yet each finite prefix of every thread, this one included, agrees with the thread of a natural number (prefix_agrees_with_natural, third_prefix_is_natural). So the finite tower does not single out the integers among its dual threads, and reading the dual as Z, hence its dual as the circle, is a further choice. Admissions: S0_lean_core_host. OPEN/OWED, not carried: the 2-adic integers as a completed object, the topology on Z[1/2]/Z, the selection of integer threads, and the discrete topology on them, two separate admissions (OWED OWE-47).
+> In ../../../fm/lean/Math/FiniteToContinuum/DyadicDualThreads.lean (new statements for stage 2 of atlas/finite_to_continuum/code/pontryagin_duality.py, which records the passage to an unbounded period as a modelling choice, and for the first point of section 4 of atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/cs_q_presentation_completion.md, that no finite prefix separates integer threads from the others, written there and not mechanized; section 3 there, the topology argument, and the family sum_{2r<n} 4^r of section 4, which is -1/3, are not carried). Along the dyadic tower Z/2^n -> Z/2^(n+1), m -> 2m of DER-67, restricting the character of index k at level n+1 gives the character of index k mod 2^n at level n (restriction_is_reduction, order_eq_pow, from tower_pairing and pairing_restriction of DER-67). A compatible choice of one index per level is a Thread. Every integer, negative ones included, gives a thread (integer_thread_compat, integer_thread_bounds, intThread). The inverse-of-three thread, 3 t n = 1 mod 2^n at every level, is a thread (third_spec, with the helpers fiber and two_pow_succ), and it is the thread of no integer (eq_zero_of_all_pow_dvd, third_not_integer, third_thread_not_integer); yet each finite prefix of every thread, this one included, agrees with the thread of a natural number (prefix_agrees_with_natural, third_prefix_is_natural). So the finite tower does not single out the integers among its dual threads, and reading the dual as Z, hence its dual as the circle, is a further choice. Admissions: S0_lean_core_host. OPEN/OWED, not carried: the 2-adic integers as a completed object, the topology on Z[1/2]/Z, the selection of integer threads, and the discrete topology on them, two separate admissions (OWED OWE-47).
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: `S0_lean_core_host`
@@ -58,7 +58,7 @@ The node statement, as recorded in `dag/derivation_dag.json`:
 - **Carrier Domain**: Natural-number residues below `2^n` at each level; `Int` for the integer threads; no 2-adic integers, no topology on Z[1/2]/Z and no circle are constructed.
 
 ### 1.4 Governing Obligation
-Keep the 12 theorems of `FiniteToContinuum.DyadicDualThreads` (`lean4/FiniteToContinuum/DyadicDualThreads.lean`) checked by `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` against the receipt `dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_dyadic_dual_threads_verification.json`, with every axiom dependency inside the receipt's allowed set (`Quot.sound`, `propext`), no `sorry` and no `Classical.choice`.
+Keep the 12 theorems of `FiniteToContinuum.DyadicDualThreads` (`../../../fm/lean/Math/FiniteToContinuum/DyadicDualThreads.lean`) checked by `code/rust/checks/checks_g02/bin/check_primitive_difference.rs` against the receipt `dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_dyadic_dual_threads_verification.json`, with every axiom dependency inside the receipt's allowed set (`Quot.sound`, `propext`), no `sorry` and no `Classical.choice`.
 
 ### 1.5 Claim Hygiene Scope
 - **Kind of claim**: The node record and the Lean header do not name one of the four kinds (formal distinction, structural obstruction, operational specification, performed witnessing). Read by content, and this is a reading of this manuscript and not a recorded label: formal distinction (threads and their restriction law) together with a structural obstruction, `third_not_integer`: no integer has the residues of the inverse-of-three thread at every level. It is not an operational specification and not a performed witnessing. The DAG gives it `evidence_class` `FORMALLY_CORRESPONDENT`.
@@ -74,13 +74,13 @@ Keep the 12 theorems of `FiniteToContinuum.DyadicDualThreads` (`lean4/FiniteToCo
 
 ### 2.1 Lean 4 Module
 - **Module**: `FiniteToContinuum.DyadicDualThreads`
-- **Source File**: `lean4/FiniteToContinuum/DyadicDualThreads.lean`
+- **Source File**: `../../../fm/lean/Math/FiniteToContinuum/DyadicDualThreads.lean`
 - **Verification Receipt**: `dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_dyadic_dual_threads_verification.json` (`verified`: true; `theorems_checked`: 12; toolchain `leanprover/lean4:v4.33.0`; `source_sha256`: `1b139ffd8177a4aaf80dac3ca112f917669b527b95d28e1ecd095db6f3924ef6`)
 - **Direct imports recorded in the receipt**: `fm/lean/WitnessedDifference/DyadicPresentation.lean`
 - **Legacy source and differences**: Per the node statement and the Lean header, new statements for stage 2 of `atlas/finite_to_continuum/code/pontryagin_duality.py`, which records the passage to an unbounded period as a modelling choice, and for the first point of section 4 of `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/cs_q_presentation_completion.md`, written there and not mechanized. The note is present in this checkout; `pontryagin_duality.py` is not.
 
 ### 2.2 Primary Declarations & Theorems
-Main statements, quoted from `lean4/FiniteToContinuum/DyadicDualThreads.lean`; theorem statements have their line breaks collapsed and stop before the proof, definitions and structures are as written:
+Main statements, quoted from `../../../fm/lean/Math/FiniteToContinuum/DyadicDualThreads.lean`; theorem statements have their line breaks collapsed and stop before the proof, definitions and structures are as written:
 
 ```lean
 structure Thread where
@@ -115,14 +115,14 @@ All 12 theorems bound to this node, with the axiom dependencies the receipt reco
 - `third_prefix_is_natural`: `Quot.sound`, `propext`
 
 ### 2.3 Axiom Audit & Proof Tactics
-The receipt `dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_dyadic_dual_threads_verification.json` records the axiom dependencies of each theorem under Lean core 4.33.0, no Mathlib. Tally over the 12 theorems: Quot.sound, propext: 7; none: 1; propext: 4. Allowed set in the receipt: `Quot.sound`, `propext`. No theorem depends on `sorryAx` or `Classical.choice`. The argument recorded in `docs/ftc_finite_to_continuum.md` for `third_not_integer`: if an integer `m` had `m mod 2^n = third n` for all `n`, then `3 m - 1` would be divisible by every `2^n`, hence zero (`eq_zero_of_all_pow_dvd`), and 3 does not divide 1.
+The receipt `dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_dyadic_dual_threads_verification.json` records the axiom dependencies of each theorem under Lean core 4.33.0, no Mathlib. Tally over the 12 theorems: Quot.sound, propext: 7; none: 1; propext: 4. Allowed set in the receipt: `Quot.sound`, `propext`. No theorem depends on `sorryAx` or `Classical.choice`. The argument recorded in `ftc_finite_to_continuum.md` for `third_not_integer`: if an integer `m` had `m mod 2^n = third n` for all `n`, then `3 m - 1` would be divisible by every `2^n`, hence zero (`eq_zero_of_all_pow_dvd`), and 3 does not divide 1.
 
 ---
 
 ## §3. Computational Complexity / Mechanics
 
 ### 3.1 Implementation
-- **Primary Rust Oracle / Check Program**: `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` (builds the scoped Lean module and takes the census of each theorem's axiom dependencies; it is the first entry of this node's `python_checks`)
+- **Primary Rust Oracle / Check Program**: `code/rust/checks/checks_g02/bin/check_primitive_difference.rs` (builds the scoped Lean module and takes the census of each theorem's axiom dependencies; it is the first entry of this node's `python_checks`)
 - **Second registered check**: `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs` (statement mutations of the Lean source that must fail to compile; gated by `OMEGA_TEST_LEAN_MUTATIONS=1`)
 - **Rust Kernel Workspace**: none bound to this node in the DAG record.
 - **Separate model of the mathematics**: the Rust kernels listed in the node's `artifacts.rust_modules` (finite checks only); the two checks above act on the Lean source.
@@ -138,7 +138,7 @@ All arithmetic is exact `Nat` and `Int` arithmetic with `%`. No limit is taken a
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-The node would be falsified by a Lean core derivation of `False` from the stated hypotheses, by a receipt whose `source_sha256` no longer matches `lean4/FiniteToContinuum/DyadicDualThreads.lean`, by an axiom outside `propext` and `Quot.sound` appearing in the census, or by one of the mutations of §4.2 compiling. An integer `m` with `m % 2^n = third n` at every level would contradict `third_not_integer`.
+The node would be falsified by a Lean core derivation of `False` from the stated hypotheses, by a receipt whose `source_sha256` no longer matches `../../../fm/lean/Math/FiniteToContinuum/DyadicDualThreads.lean`, by an axiom outside `propext` and `Quot.sound` appearing in the census, or by one of the mutations of §4.2 compiling. An integer `m` with `m % 2^n = third n` at every level would contradict `third_not_integer`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 - `third_not_integer` and `third_thread_not_integer` are the countermodel to reading every thread as an integer; `prefix_agrees_with_natural` and `third_prefix_is_natural` are the matching positive statements at finite levels.
@@ -146,7 +146,7 @@ The node would be falsified by a Lean core derivation of `False` from the stated
 
 ### 4.3 Test Suite Integration
 - **Unit Tier**: none bound to this node.
-- **Integration Tier**: `code/rust/checks/checks_g02/tests/test_lean_receipts.rs` (every registered receipt matches its Lean source hash and schema; this module is registered in `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs`).
+- **Integration Tier**: `code/rust/checks/checks_g02/tests/test_lean_receipts.rs` (every registered receipt matches its Lean source hash and schema; this module is registered in `code/rust/checks/checks_g02/bin/check_primitive_difference.rs`).
 - **End-to-End Tier**: none bound to this node.
 - **Mutation Tier**: `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`
 

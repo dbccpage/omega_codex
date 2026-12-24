@@ -122,7 +122,7 @@
           "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
           "corpus": "omega_codex",
           "converted_to_md": false,
-          "repo_path": "atlas/atlas_claim_ledger.md"
+          "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md"
         }
       },
       {
@@ -351,7 +351,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "py | 89e84d62a9037f92a1288c4b40eab1bef3ccd4c75c4d4acdf28d9fa51bcb93ba | 755df349a3620212e26a5d7a7e619e871b80f8de | 2026-11-16 | Replay the Lean modules, finite censuses, and blind experiment of papers 009-011. | none: Python, not carried (no Python in omega_codex); ported to Rust at code/cognitive_warfare/src/bin/replay_papers_009_011.rs (OWE-8033, 2026-11-17; checked by crate tests, which the DAG"
+          "text_preview": "py | 89e84d62a9037f92a1288c4b40eab1bef3ccd4c75c4d4acdf28d9fa51bcb93ba | 755df349a3620212e26a5d7a7e619e871b80f8de | 2026-11-16 | Replay the Lean modules, finite censuses, and blind experiment of papers 009-011. | none: Python, not carried (no Python in omega_codex); ported to Rust at code/rust/cognitive_warfare/bin/replay_papers_009_011.rs (OWE-8033, 2026-11-17; checked by crate tests, which the DAG"
         },
         {
           "result_index": 8,
@@ -394,7 +394,7 @@
           "store_id": null,
           "score": 0.3303,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -478,7 +478,7 @@
           "store_id": null,
           "score": 0.4391,
           "attributes": {
-            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
+            "repo_path": "atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -520,7 +520,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "| copied to code/cognitive_warfare/src/bin/ranking_worker.rs (M16) |\n| code/rust/src/bin/replay_inquiry_boundary.rs | c5df610c943ee3299ed0395cec6d54f0200240648934f50af689b0cf522d846c | 9b95d71c1885994f7d01eaab0e3973b41a887ed3 | 2026-11-16 | Check the conditional Lean proofs and the Rust inquiry fixtures separately. | choice-bearing replay harness owed at OWE-8029; copy at code/cognitive_warfare/sr"
+          "text_preview": "| copied to code/rust/cognitive_warfare/bin/ranking_worker.rs (M16) |\n| code/rust/src/bin/replay_inquiry_boundary.rs | c5df610c943ee3299ed0395cec6d54f0200240648934f50af689b0cf522d846c | 9b95d71c1885994f7d01eaab0e3973b41a887ed3 | 2026-11-16 | Check the conditional Lean proofs and the Rust inquiry fixtures separately. | choice-bearing replay harness owed at OWE-8029; copy at code/cognitive_warfare/sr"
         },
         {
           "result_index": 5,
@@ -851,7 +851,7 @@
           "store_id": null,
           "score": 0.3314,
           "attributes": {
-            "repo_path": "atlas/atlas.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -1692,7 +1692,7 @@
           "store_id": null,
           "score": 0.3864,
           "attributes": {
-            "repo_path": "dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics.md",
+            "repo_path": "dag/derivations/10_finite_qm_core/finite_quantum_mechanics.md",
             "converted_to_md": false,
             "corpus": "tfqm",
             "section": "dag_derivations",
@@ -1824,7 +1824,7 @@
           "store_id": null,
           "score": 0.3162,
           "attributes": {
-            "repo_path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+            "repo_path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_12_post_seal_adversary_and_roadmap.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "dag_derivations",
@@ -1943,7 +1943,7 @@
           "store_id": null,
           "score": 0.2993,
           "attributes": {
-            "repo_path": "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/residual_error_budget/claim.md",
+            "repo_path": "atlas/ANA-008-PROJ-OBS/000_projection_obstruction/docs/residual_error_budget/claim.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -1951,7 +1951,7 @@
             "sha256": "6e8d38581ea1ebc96b2d81123ae9f357082b1ba1cb171958d5ffbf579d7c7db6",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/residual_error_budget/claim.md` | **SHA-256:** `6e8d38581ea1ebc96b2d81123ae9f357082b1ba1cb171958d5ffbf579d7c7db6`\n\n# Residual uncertainty and correction budgets\n\nThe manuscript derives conditional analytic consequences of supplied physic"
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/ANA-008-PROJ-OBS/000_projection_obstruction/docs/residual_error_budget/claim.md` | **SHA-256:** `6e8d38581ea1ebc96b2d81123ae9f357082b1ba1cb171958d5ffbf579d7c7db6`\n\n# Residual uncertainty and correction budgets\n\nThe manuscript derives conditional analytic consequences of supplied physic"
         }
       ]
     },
@@ -2142,7 +2142,7 @@
           "store_id": null,
           "score": 0.2846,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -2423,7 +2423,7 @@
           "store_id": null,
           "score": 0.3076,
           "attributes": {
-            "repo_path": "code/rust/checks/checks_g04/src/bin/generate_all_missing_derivation_papers.rs",
+            "repo_path": "code/rust/checks/checks_g04/bin/generate_all_missing_derivation_papers.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -2431,7 +2431,7 @@
             "sha256": "2c85f15534e29cb2358b973981ee51cde94b9bab8e2ee9e7f4b9cd7cedf8d5a9",
             "orig_ext": ".rs"
           },
-          "text_preview": "# `code/rust/checks/checks_g04/src/bin/generate_all_missing_derivation_papers.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/checks/checks_g04/src/bin/generate_all_missing_derivation_papers.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `2c85f15534e29cb2358b973981ee51cde94b9bab8e2ee9e7f4b9cd7cedf8d5a9`\n\n```ru"
+          "text_preview": "# `code/rust/checks/checks_g04/bin/generate_all_missing_derivation_papers.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/checks/checks_g04/bin/generate_all_missing_derivation_papers.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `2c85f15534e29cb2358b973981ee51cde94b9bab8e2ee9e7f4b9cd7cedf8d5a9`\n\n```ru"
         },
         {
           "result_index": 2,
@@ -2491,7 +2491,7 @@
           "store_id": null,
           "score": 0.285,
           "attributes": {
-            "repo_path": "code/rust/checks/checks_g03/src/snf_retirement.rs",
+            "repo_path": "code/rust/checks/checks_g03/snf_retirement.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -2499,7 +2499,7 @@
             "sha256": "86004c22dfd8013c6316a30262a8bbc3e5d4aba3ca1c1c965b96554c62b04b34",
             "orig_ext": ".rs"
           },
-          "text_preview": "# `code/rust/checks/checks_g03/src/snf_retirement.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/checks/checks_g03/src/snf_retirement.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `86004c22dfd8013c6316a30262a8bbc3e5d4aba3ca1c1c965b96554c62b04b34`\n\n```rust\n//! Shared helpers for the simplex-normal-forms retir"
+          "text_preview": "# `code/rust/checks/checks_g03/snf_retirement.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/checks/checks_g03/snf_retirement.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `86004c22dfd8013c6316a30262a8bbc3e5d4aba3ca1c1c965b96554c62b04b34`\n\n```rust\n//! Shared helpers for the simplex-normal-forms retir"
         },
         {
           "result_index": 6,
@@ -2508,7 +2508,7 @@
           "store_id": null,
           "score": 0.2848,
           "attributes": {
-            "repo_path": "atlas/archive/060_projection_obstruction/040_so_k_invariant_gauge_classification/docs/descriptions.md",
+            "repo_path": "atlas/ANA-008-PROJ-OBS/040_so_k_invariant_gauge_classification/docs/descriptions.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -2516,7 +2516,7 @@
             "sha256": "8379ab3601eeaf8092c5fb7387b51722c19f931deed06ef420d79e2e9a94d7d0",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/060_projection_obstruction/040_so_k_invariant_gauge_classification/docs/descriptions.md` | **SHA-256:** `8379ab3601eeaf8092c5fb7387b51722c19f931deed06ef420d79e2e9a94d7d0`\n\n# SO(k)-Invariant Gauge Rigidity for Declared Euclidean Stalks: Local \u2113\u00b2 Selection and Outer \u2113\u00b9 Aggregation (GS-002)\n\nSubtit"
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/ANA-008-PROJ-OBS/040_so_k_invariant_gauge_classification/docs/descriptions.md` | **SHA-256:** `8379ab3601eeaf8092c5fb7387b51722c19f931deed06ef420d79e2e9a94d7d0`\n\n# SO(k)-Invariant Gauge Rigidity for Declared Euclidean Stalks: Local \u2113\u00b2 Selection and Outer \u2113\u00b9 Aggregation (GS-002)\n\nSubtit"
         },
         {
           "result_index": 7,

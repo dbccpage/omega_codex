@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "lean4/Computation/LocalTableau.lean",
+  "source": "../../../../../fm/lean/Math/Computation/LocalTableau.lean",
   "source_sha256": "58fa1b5ac538c78448d41aab4d42a4c1295f4875475d9a49ba8550a668f523ec",
   "direct_imports": {},
   "import_closure": {},

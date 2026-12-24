@@ -51,7 +51,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `1dc256ecbad36c8d1a3cb128ba67fab5efc37880d9a58d58698dfc4765646b0e`
 - cited in: node.lean, record TFQ-1015
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `EverettForkingTree`): recorded sha256 `1dc256ecbad36c8d1a3cb128ba67fab5efc37880d9a58d58698dfc4765646b0e` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `EverettForkingTree`): recorded sha256 `1dc256ecbad36c8d1a3cb128ba67fab5efc37880d9a58d58698dfc4765646b0e` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build EverettForkingTree`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -66,7 +66,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88`
 - cited in: node.lean, record TFQ-1015
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `GleasonCyclotomicObstruction`): recorded sha256 `1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `GleasonCyclotomicObstruction`): recorded sha256 `1d1e388e88865166cb0d2aa45032dfe400d193d5517abae81060743bc6626c88` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build GleasonCyclotomicObstruction`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -109,9 +109,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - cited in: node.source
 - counts toward the grade: yes
 
-### Documents and data: `atlas/archive/finite_quantum_mechanics/finite_quantum_mechanics_claim_ledger.md`
+### Documents and data: `atlas/ANA-300-TFQM/docs/finite_quantum_mechanics_claim_ledger.md`
 
-- file: [atlas/archive/finite_quantum_mechanics/finite_quantum_mechanics_claim_ledger.md](../../../../../../atlas/archive/finite_quantum_mechanics/finite_quantum_mechanics_claim_ledger.md)
+- file: [atlas/ANA-300-TFQM/docs/finite_quantum_mechanics_claim_ledger.md](../../../../../../../../atlas/ANA-300-TFQM/docs/finite_quantum_mechanics_claim_ledger.md)
 - sha256 (`lf-normalised`): `0ec068458cb98411a43fd5ca8f50797bfcf3563185b7a1fbe8348b1a9616fa44`
 - cited in: node.source
 - counts toward the grade: yes

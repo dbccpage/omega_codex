@@ -8,96 +8,96 @@
       "receipt": "dag/derivations/integration/ready_intake_50/odd_characteristic/campaign_mub-prime-power-construction-odd_lean_replay.json",
       "receipt_sha256": "c6ffea0c7c63b8026e7862b5b74364f234970dce759dde850517ba6cbfa35641",
       "sources": {
-        "dag/derivations/integration/ready_intake_50/odd_characteristic/MubPrimePowerOddCharacteristic.lean": "lean4/MubPrimePowerOddCharacteristic.lean"
+        "fm/lean/Math/MUB/MubPrimePowerOddCharacteristic.lean": "lean4/MubPrimePowerOddCharacteristic.lean"
       }
     },
     "readouts": {
       "receipt": "dag/derivations/evidence/chsh_norm_admission/verification.json",
       "receipt_sha256": "9cb92155414e233b6c4098df3b5f0eb5638d939bfe6a8f9269ac3f50a19bff84",
       "sources": {
-        "fm/lean/CHSHNormAdmission.lean": "fm/lean/CHSHNormAdmission.lean"
+        "fm/lean/Sciences/Physics/Quantum/CHSHNormAdmission.lean": "fm/lean/Sciences/Physics/Quantum/CHSHNormAdmission.lean"
       }
     },
     "bell": {
-      "receipt": "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/axiom_census.json",
+      "receipt": "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/axiom_census.json",
       "receipt_sha256": "3d5bac06bc4dd31c87c9080b558da5e6b12a3d50da04e2e99751b3f8bdfb15af",
       "sources": {
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Averaging.lean": "lean4/Bell/Averaging.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/BinaryScenarios.lean": "lean4/Bell/BinaryScenarios.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainAnalysis.lean": "lean4/Bell/ChainAnalysis.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainAsymptotic.lean": "lean4/Bell/ChainAsymptotic.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainedComparison.lean": "lean4/Bell/ChainedComparison.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainedData.lean": "lean4/Bell/ChainedData.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainedQuantum.lean": "lean4/Bell/ChainedQuantum.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainWitness.lean": "lean4/Bell/ChainWitness.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/CHSH.lean": "lean4/Bell/CHSH.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Clifford.lean": "lean4/Bell/Clifford.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/CliffordObservables.lean": "lean4/Bell/CliffordObservables.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Comparison.lean": "lean4/Bell/Comparison.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ComparisonData.lean": "lean4/Bell/ComparisonData.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/CompleteQuantumUnbounded.lean": "lean4/Bell/CompleteQuantumUnbounded.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ContextualFraction.lean": "lean4/Bell/ContextualFraction.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ContinuumShadows.lean": "lean4/Bell/ContinuumShadows.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ConvexDistance.lean": "lean4/Bell/ConvexDistance.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/CycleLifting.lean": "lean4/Bell/CycleLifting.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/CycleLimits.lean": "lean4/Bell/CycleLimits.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/CycleParity.lean": "lean4/Bell/CycleParity.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/CyclicProfile.lean": "lean4/Bell/CyclicProfile.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Dynamics.lean": "lean4/Bell/Dynamics.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Extension.lean": "lean4/Bell/Extension.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/FiveComparison.lean": "lean4/Bell/FiveComparison.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/FiveData.lean": "lean4/Bell/FiveData.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/FiveQuantum.lean": "lean4/Bell/FiveQuantum.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/FullChainBounds.lean": "lean4/Bell/FullChainBounds.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/GHZEvolution.lean": "lean4/Bell/GHZEvolution.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/GramQuantum.lean": "lean4/Bell/GramQuantum.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Integral.lean": "lean4/Bell/Integral.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/LinearProgramming.lean": "lean4/Bell/LinearProgramming.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/LocalGram.lean": "lean4/Bell/LocalGram.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/MaximallyEntangled.lean": "lean4/Bell/MaximallyEntangled.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/NegativeMassFamilies.lean": "lean4/Bell/NegativeMassFamilies.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Observer.lean": "lean4/Bell/Observer.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/PlanarQuantum.lean": "lean4/Bell/PlanarQuantum.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Polyhedral.lean": "lean4/Bell/Polyhedral.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/PolyhedralProjection.lean": "lean4/Bell/PolyhedralProjection.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Quantum.lean": "lean4/Bell/Quantum.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumComparisons.lean": "lean4/Bell/QuantumComparisons.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumExample.lean": "lean4/Bell/QuantumExample.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumMeasurement.lean": "lean4/Bell/QuantumMeasurement.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumState.lean": "lean4/Bell/QuantumState.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumTrace.lean": "lean4/Bell/QuantumTrace.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumWindows.lean": "lean4/Bell/QuantumWindows.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/RampSums.lean": "lean4/Bell/RampSums.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Repair.lean": "lean4/Bell/Repair.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/RepairGeometry.lean": "lean4/Bell/RepairGeometry.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ScenarioRestriction.lean": "lean4/Bell/ScenarioRestriction.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Separable.lean": "lean4/Bell/Separable.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/SignedDuality.lean": "lean4/Bell/SignedDuality.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/SmoothedComparison.lean": "lean4/Bell/SmoothedComparison.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/SmoothedFamily.lean": "lean4/Bell/SmoothedFamily.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/SparseCertificates.lean": "lean4/Bell/SparseCertificates.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/TangentCone.lean": "lean4/Bell/TangentCone.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Bell.lean": "lean4/Bell.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/Census.lean": "lean4/Census.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/lakefile.lean": "lean4/lakefile.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/lean-toolchain": "lean4/lean-toolchain",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/vendor/lakefile.lean": "lean4/vendor/lakefile.lean",
-        "atlas/sources/cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/lean4/vendor/manifest.json": "lean4/vendor/manifest.json"
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Averaging.lean": "lean4/Bell/Averaging.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/BinaryScenarios.lean": "lean4/Bell/BinaryScenarios.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainAnalysis.lean": "lean4/Bell/ChainAnalysis.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainAsymptotic.lean": "lean4/Bell/ChainAsymptotic.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainedComparison.lean": "lean4/Bell/ChainedComparison.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainedData.lean": "lean4/Bell/ChainedData.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainedQuantum.lean": "lean4/Bell/ChainedQuantum.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainWitness.lean": "lean4/Bell/ChainWitness.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/CHSH.lean": "lean4/Bell/CHSH.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Clifford.lean": "lean4/Bell/Clifford.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/CliffordObservables.lean": "lean4/Bell/CliffordObservables.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Comparison.lean": "lean4/Bell/Comparison.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ComparisonData.lean": "lean4/Bell/ComparisonData.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/CompleteQuantumUnbounded.lean": "lean4/Bell/CompleteQuantumUnbounded.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ContextualFraction.lean": "lean4/Bell/ContextualFraction.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ContinuumShadows.lean": "lean4/Bell/ContinuumShadows.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ConvexDistance.lean": "lean4/Bell/ConvexDistance.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/CycleLifting.lean": "lean4/Bell/CycleLifting.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/CycleLimits.lean": "lean4/Bell/CycleLimits.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/CycleParity.lean": "lean4/Bell/CycleParity.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/CyclicProfile.lean": "lean4/Bell/CyclicProfile.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Dynamics.lean": "lean4/Bell/Dynamics.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Extension.lean": "lean4/Bell/Extension.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/FiveComparison.lean": "lean4/Bell/FiveComparison.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/FiveData.lean": "lean4/Bell/FiveData.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/FiveQuantum.lean": "lean4/Bell/FiveQuantum.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/FullChainBounds.lean": "lean4/Bell/FullChainBounds.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/GHZEvolution.lean": "lean4/Bell/GHZEvolution.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/GramQuantum.lean": "lean4/Bell/GramQuantum.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Integral.lean": "lean4/Bell/Integral.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/LinearProgramming.lean": "lean4/Bell/LinearProgramming.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/LocalGram.lean": "lean4/Bell/LocalGram.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/MaximallyEntangled.lean": "lean4/Bell/MaximallyEntangled.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/NegativeMassFamilies.lean": "lean4/Bell/NegativeMassFamilies.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Observer.lean": "lean4/Bell/Observer.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/PlanarQuantum.lean": "lean4/Bell/PlanarQuantum.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Polyhedral.lean": "lean4/Bell/Polyhedral.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/PolyhedralProjection.lean": "lean4/Bell/PolyhedralProjection.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Quantum.lean": "lean4/Bell/Quantum.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumComparisons.lean": "lean4/Bell/QuantumComparisons.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumExample.lean": "lean4/Bell/QuantumExample.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumMeasurement.lean": "lean4/Bell/QuantumMeasurement.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumState.lean": "lean4/Bell/QuantumState.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumTrace.lean": "lean4/Bell/QuantumTrace.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumWindows.lean": "lean4/Bell/QuantumWindows.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/RampSums.lean": "lean4/Bell/RampSums.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Repair.lean": "lean4/Bell/Repair.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/RepairGeometry.lean": "lean4/Bell/RepairGeometry.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/ScenarioRestriction.lean": "lean4/Bell/ScenarioRestriction.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Separable.lean": "lean4/Bell/Separable.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/SignedDuality.lean": "lean4/Bell/SignedDuality.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/SmoothedComparison.lean": "lean4/Bell/SmoothedComparison.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/SmoothedFamily.lean": "lean4/Bell/SmoothedFamily.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/SparseCertificates.lean": "lean4/Bell/SparseCertificates.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/TangentCone.lean": "lean4/Bell/TangentCone.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Bell.lean": "lean4/Bell.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/Census.lean": "lean4/Census.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/lakefile.lean": "lean4/lakefile.lean",
+        "atlas/ANA-007-FIN-OBS-CALC/008_role_non_impersonation_and_authority_preservation/lean4/lean-toolchain": "lean4/lean-toolchain",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/vendor/lakefile.lean": "lean4/vendor/lakefile.lean",
+        "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/lean4/vendor/manifest.json": "lean4/vendor/manifest.json"
       }
     },
     "parity_dga": {
-      "receipt": "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/operator_incidence_verification.json",
+      "receipt": "atlas/ANA-008-PROJ-OBS/060_covering_edge_descent_to_functorial_presheaves/code/operator_incidence_verification.json",
       "receipt_sha256": "9369449e15db27a3691e939214b1ac81bdd456bebbae416c8a74de83f937c1d3",
       "sources": {
-        "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4/AllDegreeCurvature.lean": "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/AllDegreeCurvature.lean"
+        "atlas/ANA-008-PROJ-OBS/060_covering_edge_descent_to_functorial_presheaves/lean4/AllDegreeCurvature.lean": "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/AllDegreeCurvature.lean"
       }
     },
     "incidence": {
-      "receipt": "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json",
+      "receipt": "atlas/ANA-008-PROJ-OBS/060_covering_edge_descent_to_functorial_presheaves/code/five_derivations_verification.json",
       "receipt_sha256": "8bc5ffb291611f94a67d1f06cf4e8b4bfdd842626c7733453906c6a3782f6f37",
       "sources": {
-        "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4/ConcreteIncidence.lean": "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/ConcreteIncidence.lean",
-        "atlas/archive/080_projection_obstruction/060_covering_edge_descent_to_functorial_presheaves/lean4/HeterogeneousIncidence.lean": "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/HeterogeneousIncidence.lean"
+        "atlas/ANA-008-PROJ-OBS/060_covering_edge_descent_to_functorial_presheaves/lean4/ConcreteIncidence.lean": "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/ConcreteIncidence.lean",
+        "atlas/ANA-008-PROJ-OBS/060_covering_edge_descent_to_functorial_presheaves/lean4/HeterogeneousIncidence.lean": "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/HeterogeneousIncidence.lean"
       }
     }
   },
@@ -110,7 +110,7 @@
       ],
       "statement": "For exact deterministic parity on two bits, the raw pair needs two probes. Supplying the reversible presentation (x xor y, y) lowers the online optimum to one. Producing its parity coordinate from the raw input still needs two probes.",
       "method": "native_lean",
-      "receipt": "dag/derivations/integration/ready_intake_50/ReadyIntake.json",
+      "receipt": "dag/derivations/integration/ready_intake_50/evidence/ReadyIntake.json",
       "declarations": [
         "raw_parity_lower",
         "presented_parity"
@@ -126,7 +126,7 @@
       ],
       "statement": "For the half-coefficient convention over the Eisenstein integers, the 144 ordered Gram entries give four orthogonal bases of complex dimension three. Every normalized cross-basis squared overlap is 1/3.",
       "method": "native_lean",
-      "receipt": "dag/derivations/integration/ready_intake_50/ReadyIntake.json",
+      "receipt": "dag/derivations/integration/ready_intake_50/evidence/ReadyIntake.json",
       "declarations": [
         "half_chirp_bases"
       ],
@@ -141,7 +141,7 @@
       ],
       "statement": "For the unit-coefficient chirps, conjugate multiplication on integer pairs gives diagonal Gram entries 1 or 3 and cross-basis squared norms 1 or 3. Normalization gives 1/3 for every pair from distinct bases.",
       "method": "native_lean",
-      "receipt": "dag/derivations/integration/ready_intake_50/ReadyIntake.json",
+      "receipt": "dag/derivations/integration/ready_intake_50/evidence/ReadyIntake.json",
       "declarations": [
         "chirp_bases"
       ],
@@ -174,7 +174,7 @@
       ],
       "statement": "Displaced parity matrices give the qutrit Born pairing and Fourier covariance. All twelve affine lines have stabilizer tables. The sign state (1,1,\u22121) has W(0,0)=\u22121/9, negative mass 2/9 and excess of the \u2113\u00b9 norm over one of 4/9.",
       "method": "native_lean",
-      "receipt": "dag/derivations/integration/ready_intake_50/ReadyIntake.json",
+      "receipt": "dag/derivations/integration/ready_intake_50/evidence/ReadyIntake.json",
       "declarations": [
         "phase_point_completeness",
         "fourier_phase_points",
@@ -192,7 +192,7 @@
       ],
       "statement": "Two disjoint sectors with amplitudes 1 and 2 have additive normalized linear weights (1/3,2/3). Squaring the same amplitudes gives (1/5,4/5). Thus disjoint additivity alone admits a different probability assignment.",
       "method": "native_lean",
-      "receipt": "dag/derivations/integration/ready_intake_50/ReadyIntake.json",
+      "receipt": "dag/derivations/integration/ready_intake_50/evidence/ReadyIntake.json",
       "declarations": [
         "additive_weights_need_not_be_born"
       ],
@@ -207,7 +207,7 @@
       ],
       "statement": "For a Boolean observation of a list context, changing all holes one at a time gives a one-hole context of the same arity at the first change of observation. The arbitrary-hole family includes every one-hole context.",
       "method": "native_lean",
-      "receipt": "dag/derivations/integration/ready_intake_50/ReadyIntake.json",
+      "receipt": "dag/derivations/integration/ready_intake_50/evidence/ReadyIntake.json",
       "declarations": [
         "one_hole"
       ],
@@ -286,7 +286,7 @@
       ],
       "statement": "All 48 LGGR obligations tagged closed_at_type resolve to named Lean theorems in five already registered owners. Each source and its receipt agree at the recorded digest.",
       "method": "registered_lean",
-      "accounting": "dag/derivations/integration/lggr_recovery_batch_01/accounting.json",
+      "accounting": "dag/derivations/integration/lggr_recovery_batch_01/evidence/accounting.json",
       "owners": [
         "DER-9711",
         "DER-9712",
@@ -302,7 +302,7 @@
       ],
       "statement": "A datum renaming transports the whole impose-and-respond transition. Every transition of the renamed regime is in its image.",
       "method": "native_lean",
-      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "receipt": "dag/derivations/integration/ready_intake_50/evidence/RecoveredPassages.json",
       "declarations": [
         "transStep_rename_fwd",
         "transStep_image_total"
@@ -323,7 +323,7 @@
       ],
       "statement": "For the left sums of x\u00b2 on [0,1] with n=2\u1d4f and k\u22651, the absolute error is at most 1/(2n). The coefficient 1/3 fails at n=2 and 49/100 fails at n=32.",
       "method": "native_lean",
-      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "receipt": "dag/derivations/integration/ready_intake_50/evidence/RecoveredPassages.json",
       "declarations": [
         "pos_every_depth",
         "pos_sums_exact",
@@ -351,14 +351,14 @@
       ],
       "statement": "The hint square has a pushout mediator for every matching cocone. Its host and rule restrictions determine it uniquely.",
       "method": "native_lean",
-      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "receipt": "dag/derivations/integration/ready_intake_50/evidence/RecoveredPassages.json",
       "declarations": [
         "hint_pushout",
         "mediator_host",
         "mediator_rule",
         "mediator_unique"
       ],
-      "recovered_source": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcreteHintDPO.lean",
+      "recovered_source": "fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean",
       "original_declarations": [
         "Woland.ConcreteHintDPO.hint_pushout",
         "Woland.ConcreteHintDPO.mediator_host",
@@ -376,12 +376,12 @@
       ],
       "statement": "The selected hint rewrite has two commuting pushout squares, giving the specified double-pushout step.",
       "method": "native_lean",
-      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "receipt": "dag/derivations/integration/ready_intake_50/evidence/RecoveredPassages.json",
       "declarations": [
         "selected_hint_dpo",
         "selected_square_commutes"
       ],
-      "recovered_source": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcreteHintDPO.lean",
+      "recovered_source": "fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean",
       "original_declarations": [
         "Woland.ConcreteHintDPO.selected_hint_dpo",
         "Woland.ConcreteHintDPO.selected_square_commutes"
@@ -397,12 +397,12 @@
       ],
       "statement": "Grafting into two distinct slots commutes after shifting the later slot by the first graft\u2019s arity minus one.",
       "method": "native_lean",
-      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "receipt": "dag/derivations/integration/ready_intake_50/evidence/RecoveredPassages.json",
       "declarations": [
         "graft_disjoint",
         "graft_disjoint_ordered"
       ],
-      "recovered_source": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitGraftLaws.lean",
+      "recovered_source": "fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean",
       "original_declarations": [
         "Woland.InputAction.ExplicitTree.graft_disjoint",
         "Woland.InputAction.ExplicitTree.graft_disjoint_ordered"
@@ -418,12 +418,12 @@
       ],
       "statement": "The identity tree is a left and a right unit for explicit graft.",
       "method": "native_lean",
-      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "receipt": "dag/derivations/integration/ready_intake_50/evidence/RecoveredPassages.json",
       "declarations": [
         "graft_left_unit",
         "graft_right_unit"
       ],
-      "recovered_source": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitGraftLaws.lean",
+      "recovered_source": "fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean",
       "original_declarations": [
         "Woland.InputAction.ExplicitTree.graft_left_unit",
         "Woland.InputAction.ExplicitTree.graft_right_unit"
@@ -439,11 +439,11 @@
       ],
       "statement": "Nested explicit graft is associative at the shifted inner slot i+j.",
       "method": "native_lean",
-      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "receipt": "dag/derivations/integration/ready_intake_50/evidence/RecoveredPassages.json",
       "declarations": [
         "graft_nested"
       ],
-      "recovered_source": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitGraftLaws.lean",
+      "recovered_source": "fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean",
       "original_declarations": [
         "Woland.InputAction.ExplicitTree.graft_nested"
       ],
@@ -458,11 +458,11 @@
       ],
       "statement": "Splicing at disjoint positions in either order produces the same coordinate list after index adjustment.",
       "method": "native_lean",
-      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "receipt": "dag/derivations/integration/ready_intake_50/evidence/RecoveredPassages.json",
       "declarations": [
         "splice_disjoint"
       ],
-      "recovered_source": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitGraftLaws.lean",
+      "recovered_source": "fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean",
       "original_declarations": [
         "Woland.InputAction.splice_disjoint"
       ],
@@ -477,7 +477,7 @@
       ],
       "statement": "Nested splice agrees with splicing the composite. The coordinate witnesses agree, are natural under relabeling and have the stated surjective cover.",
       "method": "native_lean",
-      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "receipt": "dag/derivations/integration/ready_intake_50/evidence/RecoveredPassages.json",
       "declarations": [
         "splice_nested",
         "nested_coordinate",
@@ -485,7 +485,7 @@
         "nestedRight_natural",
         "nestedLeft_surjective"
       ],
-      "recovered_source": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitGraftLaws.lean",
+      "recovered_source": "fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean",
       "original_declarations": [
         "Woland.InputAction.splice_nested",
         "Woland.InputAction.nested_coordinate",
@@ -504,12 +504,12 @@
       ],
       "statement": "Permuting the outer or inner tree transports graft through the corresponding block permutation.",
       "method": "native_lean",
-      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "receipt": "dag/derivations/integration/ready_intake_50/evidence/RecoveredPassages.json",
       "declarations": [
         "graft_outer_action",
         "graft_inner_action"
       ],
-      "recovered_source": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitInputAction.lean",
+      "recovered_source": "fm/lean/Math/CategoryTheory/ExplicitInputAction.lean",
       "original_declarations": [
         "Woland.InputAction.ExplicitTree.graft_outer_action",
         "Woland.InputAction.ExplicitTree.graft_inner_action"
@@ -525,12 +525,12 @@
       ],
       "statement": "A term projects to bottom exactly when rejected. Two surviving terms have the same image exactly when they are equal.",
       "method": "native_lean",
-      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "receipt": "dag/derivations/integration/ready_intake_50/evidence/RecoveredPassages.json",
       "declarations": [
         "project_eq_bottom_iff",
         "project_eq_project_iff"
       ],
-      "recovered_source": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/GateIdeal.lean",
+      "recovered_source": "fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean",
       "original_declarations": [
         "Woland.GateIdeal.project_eq_bottom_iff",
         "Woland.GateIdeal.project_eq_project_iff"
@@ -546,13 +546,13 @@
       ],
       "statement": "Projection through the gate ideal commutes with substitution. Bottom in either participating input is absorbing.",
       "method": "native_lean",
-      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "receipt": "dag/derivations/integration/ready_intake_50/evidence/RecoveredPassages.json",
       "declarations": [
         "project_substitution",
         "bottom_outer_absorbs",
         "bottom_inner_absorbs"
       ],
-      "recovered_source": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/GateIdeal.lean",
+      "recovered_source": "fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean",
       "original_declarations": [
         "Woland.GateIdeal.project_substitution",
         "Woland.GateIdeal.bottom_outer_absorbs",
@@ -569,14 +569,14 @@
       ],
       "statement": "The action respects the Rees relation and descends to the quotient, preserving identity, composition and inverses.",
       "method": "native_lean",
-      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "receipt": "dag/derivations/integration/ready_intake_50/evidence/RecoveredPassages.json",
       "declarations": [
         "action_respects_rees",
         "quotientAction_identity",
         "quotientAction_comp",
         "quotientAction_inverse"
       ],
-      "recovered_source": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean",
+      "recovered_source": "fm/lean/Math/CategoryTheory/SymmetricGateQuotient.lean",
       "original_declarations": [
         "Woland.SymmetricGateQuotient.action_respects_rees",
         "Woland.SymmetricGateQuotient.quotientAction_identity",
@@ -594,12 +594,12 @@
       ],
       "statement": "The external typed action commutes with composition. Quotient substitution is equivariant under its composite block action.",
       "method": "native_lean",
-      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "receipt": "dag/derivations/integration/ready_intake_50/evidence/RecoveredPassages.json",
       "declarations": [
         "compose_action",
         "quotientSubstitute_action"
       ],
-      "recovered_source": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean",
+      "recovered_source": "fm/lean/Math/CategoryTheory/SymmetricGateQuotient.lean",
       "original_declarations": [
         "Woland.SymmetricGateQuotient.TypedExternal.compose_action",
         "Woland.SymmetricGateQuotient.quotientSubstitute_action"
@@ -615,12 +615,12 @@
       ],
       "statement": "Left and right unit laws descend to quotient substitution.",
       "method": "native_lean",
-      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "receipt": "dag/derivations/integration/ready_intake_50/evidence/RecoveredPassages.json",
       "declarations": [
         "quotient_left_unit",
         "quotient_right_unit"
       ],
-      "recovered_source": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean",
+      "recovered_source": "fm/lean/Math/CategoryTheory/SymmetricGateQuotient.lean",
       "original_declarations": [
         "Woland.SymmetricGateQuotient.quotient_left_unit",
         "Woland.SymmetricGateQuotient.quotient_right_unit"
@@ -636,12 +636,12 @@
       ],
       "statement": "Nested associativity and disjoint interchange descend to the quotient, completing those symmetric coloured operad laws.",
       "method": "native_lean",
-      "receipt": "dag/derivations/integration/ready_intake_50/RecoveredPassages.json",
+      "receipt": "dag/derivations/integration/ready_intake_50/evidence/RecoveredPassages.json",
       "declarations": [
         "quotient_nested",
         "quotient_disjoint"
       ],
-      "recovered_source": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean",
+      "recovered_source": "fm/lean/Math/CategoryTheory/SymmetricGateQuotient.lean",
       "original_declarations": [
         "Woland.SymmetricGateQuotient.quotient_nested",
         "Woland.SymmetricGateQuotient.quotient_disjoint"
@@ -882,7 +882,7 @@
       ],
       "statement": "Exhausting Pauli weight in increasing order and testing logical witnesses gives [[9,1,3]], [[4,2,2]], [[7,1,3]] and [[5,1,3]]. A distance-one code and a redundant-generator presentation also pass.",
       "method": "exact_rust",
-      "source": "code/rust/src/quantum_physics/src/stabilizer_code_distance.rs",
+      "source": "code/rust/sciences/physics/quantum_physics/error_correction/stabilizer_code_distance.rs",
       "source_sha256": "7731e62eaf2f16a8a16121317394e7ed606e1afba8cb57631326a9a448c0bc80",
       "test": "stabilizer_distance",
       "test_file": "code/rust/tests/ready_intake.rs",
@@ -897,7 +897,7 @@
       ],
       "statement": "Every gradient pushes forward to a gradient precisely when there are at most two target vertices, at most one occupied fibre, or equal fibre sizes. Otherwise a three-cycle certifies obstruction.",
       "method": "exact_rust",
-      "source": "code/rust/src/linear_algebra/src/gauge_pair_transport.rs",
+      "source": "code/rust/math/linear_algebra/gauge_pair_transport.rs",
       "source_sha256": "dc97426a64fd18de652a9e08da27ff5b95357d94792da44df387712d87681d68",
       "test": "gradient_descent_criterion",
       "test_file": "code/rust/tests/ready_intake.rs",
@@ -927,7 +927,7 @@
       ],
       "statement": "The Peres 33 rays have 72 orthogonal pairs and 16 triads. Their joint Boolean constraint system is unsatisfiable.",
       "method": "exact_rust",
-      "source": "code/rust/src/quantum_physics/src/kochen_specker.rs",
+      "source": "code/rust/sciences/physics/quantum_physics/foundations/contextuality/kochen_specker.rs",
       "source_sha256": "cc0a7449605c147cff37569a3dfbe847d5b782270e07bf5c5ed4a524248dfbaf",
       "test": "peres_and_cabello",
       "test_file": "code/rust/tests/ready_intake.rs",

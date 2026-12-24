@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Campaign 1: Post-Seal Researcher & Deletion Auditor - Finite Model Checks
-File: audit/2026-11-05_minimal_chain/10_post_seal_checks.py
+File: der_19_evidence_minimal_chain_10_post_seal_checks.py
 
 Pinned Commits:
 - A (19L57G1): 45bb09864f9b52ed5ecf66e977ca81f0ed623de7

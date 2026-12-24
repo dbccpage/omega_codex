@@ -1,7 +1,7 @@
 /- Independent import spine for the finite derivation supplements.
    This does not alter the historical Mathlib AxiomReport census. -/
 import WitnessedDifference.RefinementFactorization
-import WitnessedDifference.BehavioralQuotient
+import Aleph.«1.1.0.0.204.BehavioralQuotient»
 import WitnessedDifference.SemiringCoarseGraining
 import WitnessedDifference.ContextReflection
 import WitnessedDifference.RelationalRetention
@@ -50,7 +50,7 @@ import WitnessedDifference.DistinctImageCompletion
 import WitnessedDifference.ToricSyndromeCorrespondence
 import WitnessedDifference.GuardedHistoryCoherence
 import WitnessedDifference.NativeFutureCompression
-import WitnessedDifference.FiniteDistinction
+import Aleph.«1.1.0.0.198.FiniteDistinction»
 import WitnessedDifference.WdpBatch2
 import WitnessedDifference.WdpBatch3
 import WitnessedDifference.WdpBatch4

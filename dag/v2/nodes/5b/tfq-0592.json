@@ -66,7 +66,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/chapters/ch15_authority_isolation.rs",
+      "path": "code/rust/wdp/chapters/ch15_authority_isolation.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -92,7 +92,7 @@
     "parents": [
       "TFQ-0591"
     ],
-    "primary_rust_module": "code/rust/src/wdp/chapters/ch15_authority_isolation.rs",
+    "primary_rust_module": "code/rust/wdp/chapters/ch15_authority_isolation.rs",
     "stage": "06_wdp",
     "uuid": "237845e8-d091-5e0a-a268-9e4a89500a20"
   },

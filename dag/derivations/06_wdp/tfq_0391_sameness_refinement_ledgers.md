@@ -19,7 +19,7 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch4.same23_preserves_around"
   - "WitnessedDifference.WdpBatch4.same24_balances_iff"
   - "WitnessedDifference.WdpBatch4.same25_balances_iff"
-rust_oracle: "code/rust/src/wdp/sameness_and_refinement.rs"
+rust_oracle: "code/rust/wdp/sameness_and_refinement.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/cochains_obstruction.rs"
   integration: "code/rust/tests/port/wdp.rs"

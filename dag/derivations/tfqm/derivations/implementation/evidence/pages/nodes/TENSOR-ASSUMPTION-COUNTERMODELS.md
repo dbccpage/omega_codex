@@ -52,7 +52,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `00bb1a1bb491e342fa6aa91f2e55e2827d1d3d52eea5459370f85150cb14a5bd`
 - cited in: node.lean, record TFQ-0413
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json](../../../../../../dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json) (module `TensorCountermodelCones`): recorded sha256 `00bb1a1bb491e342fa6aa91f2e55e2827d1d3d52eea5459370f85150cb14a5bd` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json](../../../../../../evidence/lean_receipts/tensor_countermodel_validation.json) (module `TensorCountermodelCones`): recorded sha256 `00bb1a1bb491e342fa6aa91f2e55e2827d1d3d52eea5459370f85150cb14a5bd` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build TensorCountermodelCones`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -77,7 +77,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `c9186b3d5bf366ee248f398fff26ecea37b48f828fff7fafdcfe297c64581ae7`
 - cited in: node.lean, record TFQ-0413
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json](../../../../../../dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json) (module `TensorCountermodelEmbeddings`): recorded sha256 `c9186b3d5bf366ee248f398fff26ecea37b48f828fff7fafdcfe297c64581ae7` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json](../../../../../../evidence/lean_receipts/tensor_countermodel_validation.json) (module `TensorCountermodelEmbeddings`): recorded sha256 `c9186b3d5bf366ee248f398fff26ecea37b48f828fff7fafdcfe297c64581ae7` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build TensorCountermodelEmbeddings`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -92,7 +92,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `252376bed56d7ca7eae9e7edc23b64006a5fbdbd01ec640cee956133a8e0a37c`
 - cited in: node.lean, record TFQ-0413
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json](../../../../../../dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json) (module `TensorCountermodelWitnesses`): recorded sha256 `252376bed56d7ca7eae9e7edc23b64006a5fbdbd01ec640cee956133a8e0a37c` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json](../../../../../../evidence/lean_receipts/tensor_countermodel_validation.json) (module `TensorCountermodelWitnesses`): recorded sha256 `252376bed56d7ca7eae9e7edc23b64006a5fbdbd01ec640cee956133a8e0a37c` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build TensorCountermodelWitnesses`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -117,7 +117,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `9dd11ca5ef7eacf97d9ed9f5ea1125a5fb146724ac34eb8bc10fdb4fbef67e27`
 - cited in: node.lean, record TFQ-0413
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json](../../../../../../dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json) (module `TensorHiddenCoordinates`): recorded sha256 `9dd11ca5ef7eacf97d9ed9f5ea1125a5fb146724ac34eb8bc10fdb4fbef67e27` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json](../../../../../../evidence/lean_receipts/tensor_countermodel_validation.json) (module `TensorHiddenCoordinates`): recorded sha256 `9dd11ca5ef7eacf97d9ed9f5ea1125a5fb146724ac34eb8bc10fdb4fbef67e27` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build TensorHiddenCoordinates`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -137,7 +137,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `b1b8ad92013a3edbb5ddf3700beabf705b411a82632f0a50cedcd525eb06580d`
 - cited in: node.lean, record TFQ-0413
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json](../../../../../../dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json) (module `TensorPartialTranspose`): recorded sha256 `b1b8ad92013a3edbb5ddf3700beabf705b411a82632f0a50cedcd525eb06580d` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json](../../../../../../evidence/lean_receipts/tensor_countermodel_validation.json) (module `TensorPartialTranspose`): recorded sha256 `b1b8ad92013a3edbb5ddf3700beabf705b411a82632f0a50cedcd525eb06580d` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build TensorPartialTranspose`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -172,7 +172,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/27_tensor_composition/tfq_0413_tensor_assumption_countermodels.md`
 
-- file: [dag/derivations/27_tensor_composition/tfq_0413_tensor_assumption_countermodels.md](../../../../../../dag/derivations/27_tensor_composition/tfq_0413_tensor_assumption_countermodels.md)
+- file: [dag/derivations/27_tensor_composition/tfq_0413_tensor_assumption_countermodels.md](../../../../../../27_tensor_composition/tfq_0413_tensor_assumption_countermodels.md)
 - sha256 (`lf-normalised`): `ff5b2eb39a2dc0ae92ac5de81a7ca4512e71a58025dfd1ce6e401e7980599908`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-0413
@@ -180,7 +180,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json`
 
-- file: [dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json](../../../../../../dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json)
+- file: [dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json](../../../../../../evidence/lean_receipts/tensor_countermodel_validation.json)
 - sha256 (`lf-normalised`): `b0719f4cfbb4c04a3e00193a8f17c090dc931a70d8dc9f5af6b7ab69c8127d1e`
 - cited in: node.source
 - counts toward the grade: yes

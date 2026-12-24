@@ -16,7 +16,7 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch4.nat_two_mul_sq_ne_sq"
   - "WitnessedDifference.WdpBatch4.int_two_mul_sq_ne_sq"
   - "WitnessedDifference.WdpBatch4.exact_scalar_hadamard_and_t_obstruction"
-rust_oracle: "code/rust/src/wdp/quantum_foundations.rs"
+rust_oracle: "code/rust/wdp/quantum_foundations.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/modules.rs"
   integration: "code/rust/tests/port/wdp.rs"

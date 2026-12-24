@@ -73,7 +73,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp_quantum_supplements/small_checks.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/supplements/small_checks.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -99,7 +99,7 @@
     "parents": [
       "TFQ-0618"
     ],
-    "primary_rust_module": "code/rust/src/wdp_quantum_supplements/small_checks.rs",
+    "primary_rust_module": "code/rust/sciences/physics/quantum_physics/supplements/small_checks.rs",
     "stage": "06_wdp",
     "uuid": "ce295e24-fcae-5abd-91a6-365b855a373c"
   },

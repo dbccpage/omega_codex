@@ -1,7 +1,7 @@
 # DER-9701: Born normalization laws
 
 Node DER-9701 registers `WitnessedDifference.BornNormalizationLaws`
-([Lean](../../../../lean4/WitnessedDifference/BornNormalizationLaws.lean)), a core-only
+([Lean](../../../../fm/lean/Math/WitnessedDifference/BornNormalizationLaws.lean)), a core-only
 reconstruction of TFQM QM-020 Theorems 1, 2a and 7 and the 2026-10-20 supplement: the
 normalization laws over the constructive rationals, the finite ℓ¹ additivity defect, the
 natural-power identity and witness-root strict step, the parametric Hadamard witness, and the

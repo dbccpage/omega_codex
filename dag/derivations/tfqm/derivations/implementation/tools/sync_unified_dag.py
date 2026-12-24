@@ -56,7 +56,7 @@ OWNED_TAG_PREFIXES = ('alias:', 'packet:')
 UUID_NAMESPACE = uuid.uuid5(
     uuid.NAMESPACE_URL,
     'https://github.com/dbccpage/theory_of_finite_quantum_mechanics/dag/theory_of_finite_qm.jsonl')
-APP_MARKER = '<!-- application-branches: generated from fragments/application_branches.json -->'
+APP_MARKER = '<!-- application-branches: generated from ../fragments/application_branches.json -->'
 STAGE_FOLDERS = {
     'PREGENESIS': '01_pregenesis', 'GENESIS': '02_genesis', 'FINITE_OBSTRUCTION': '03_finite_obstruction',
     'AUTHORIZATION': '04_authorization', 'MSSN_SN': '05_mssn_sn', 'WDP': '06_wdp',
@@ -321,10 +321,10 @@ def render_domain_paper(d, record, paper, parent_paper, kids):
 
 def generated_files(root: Path = ROOT):
     folder = root / 'dag'
-    fragment = json.loads((folder / 'derivations/implementation/fragments/unified_dag.json').read_text(encoding='utf-8'))
-    app_path = folder / 'derivations/implementation/fragments/application_branches.json'
+    fragment = json.loads((folder / '../fragments/unified_dag.json').read_text(encoding='utf-8'))
+    app_path = folder / '../fragments/application_branches.json'
     app = json.loads(app_path.read_text(encoding='utf-8'))
-    pgw_path = folder / 'derivations/implementation/fragments/pregenesis_to_wdp.json'
+    pgw_path = folder / '../fragments/pregenesis_to_wdp.json'
     pgw = json.loads(pgw_path.read_text(encoding='utf-8'))
     dag = views.load_dag(root)
     records = strip_owned(dag, dag['records'], fragment, app)

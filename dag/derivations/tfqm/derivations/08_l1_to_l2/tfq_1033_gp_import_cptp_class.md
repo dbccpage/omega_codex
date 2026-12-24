@@ -35,7 +35,7 @@ imported; no channel class defined on the finite host
 
 ### Lean 4 Theorems
 - `lean4/CollapseDilations.lean::four_reversible_dilations_of_collapse`
-- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.gp_and_l1_imported_field_circle_dilation_and_time_interpolation_boundaries`
+- `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.gp_and_l1_imported_field_circle_dilation_and_time_interpolation_boundaries`
 - `fm/lean/Math/QuantumInfo/CptpClassImport.lean::collapse_both_false`
 - `fm/lean/Math/QuantumInfo/CptpClassImport.lean::collapse_labels_agree`
 - `fm/lean/Math/QuantumInfo/CptpClassImport.lean::collapse_no_two_sided_inverse`

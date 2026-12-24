@@ -27,8 +27,8 @@ Narrow hypothesis inventory for the Gleason proof chain, separating carrier and 
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `fm/lean/BornGaussianRationalFrameObstruction.lean::BornFinite.GaussianFrames.GVec`
-- `fm/lean/BornGaussianRationalFrameObstruction.lean::BornFinite.GaussianFrames.IsFrameFunction`
+- `fm/lean/Sciences/Physics/Quantum/BornGaussianRationalFrameObstruction.lean::BornFinite.GaussianFrames.GVec`
+- `fm/lean/Sciences/Physics/Quantum/BornGaussianRationalFrameObstruction.lean::BornFinite.GaussianFrames.IsFrameFunction`
 - `lean4/GleasonRealSphere.lean::GleasonReal.IsFrameFunction`
 - `lean4/GleasonComplexSphere.lean::GleasonComplex.IsFrameFunctionC`
 
@@ -51,7 +51,7 @@ Narrow hypothesis inventory for the Gleason proof chain, separating carrier and 
 
 - **Cited Sources**:
   - `dag/derivations/evidence/reviews/pr500/review.md`
-  - `fm/lean/BornGaussianRationalFrameObstruction.lean`
+  - `fm/lean/Sciences/Physics/Quantum/BornGaussianRationalFrameObstruction.lean`
   - `lean4/GleasonRealSphere.lean`
   - `lean4/GleasonComplexSphere.lean`
   - `dag/derivations/evidence/reviews/pr500/manifest.json`

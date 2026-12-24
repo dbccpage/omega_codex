@@ -35,7 +35,7 @@ In accordance with strict constructive principles:
 - `missing obligation: no Lean statement of E19; MssnSmithNormalForm.lean checks supplied invariant-factor records only`
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- `education/003_mssn/code/rust/src/smith_normal_form.rs::compute_integral_homology` (private upstream source, not in this repository)
+- `../../../atlas/ANA-000-ONE-ALEPH/code/rust/src/smith_normal_form.rs::compute_integral_homology` (private upstream source, not in this repository)
 
 ---
 

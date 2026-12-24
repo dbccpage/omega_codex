@@ -44,7 +44,7 @@
     {
       "content_sha256": "0712df2dcb0823e4b1cdd9f8f6f7bed47f03cfc300d3afadf157f25faf70e761",
       "kind": "local_disk",
-      "path": "atlas/papers/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md",
+      "path": "atlas/ANA-670-MARK-TO-COMPUTATION/papers/witnessed_difference_erasure_paper.md",
       "role": "document_reference"
     }
   ],
@@ -76,7 +76,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "In lean4/Computation/ErasureCountingAndBarriers.lean (core-only Lean 4.33.0, 17 public theorems, 2 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): global pole negation flipVec is a fixed-point-free involution preserving AllMixed, yielding totalCountHead = 2 * halfCount, vanishing signed sums via DER-12901, mod-2 and sealed-interior mod-5 blindness countermodels, and fano_unsealed_interior_breaks_mod5 showing that touching an interior port can break mod-5 divisibility (7-report halfCount = 4 and 14-vertex strictly linear halfCount = 1). Scope: finite symmetry/modular barriers without settling OWE-51.",
+  "statement": "In ../../../../fm/lean/Math/Computation/ErasureCountingAndBarriers.lean (core-only Lean 4.33.0, 17 public theorems, 2 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): global pole negation flipVec is a fixed-point-free involution preserving AllMixed, yielding totalCountHead = 2 * halfCount, vanishing signed sums via DER-12901, mod-2 and sealed-interior mod-5 blindness countermodels, and fano_unsealed_interior_breaks_mod5 showing that touching an interior port can break mod-5 divisibility (7-report halfCount = 4 and 14-vertex strictly linear halfCount = 1). Scope: finite symmetry/modular barriers without settling OWE-51.",
   "statement_sha256": "d37b40aabe3c9897f02cc142a107f627d9bebfaefee1c106ab0544439dfaf61d",
   "status_detail": "LEAN4_VERIFIED",
   "subjects": [

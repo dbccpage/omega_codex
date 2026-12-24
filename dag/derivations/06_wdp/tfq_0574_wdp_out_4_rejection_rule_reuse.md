@@ -18,7 +18,7 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch3.reuse_soundness_iff"
   - "WitnessedDifference.WdpBatch3.reuse_coverage_iff"
   - "WitnessedDifference.WdpBatch3.reuse_scan_thresholds_and_task2_trap"
-rust_oracle: "code/rust/src/wdp/rejection_and_compression.rs"
+rust_oracle: "code/rust/wdp/rejection_and_compression.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/modules.rs"
   integration: "code/rust/tests/port/wdp.rs"

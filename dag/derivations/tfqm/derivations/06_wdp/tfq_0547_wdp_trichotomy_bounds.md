@@ -33,11 +33,11 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/Obstruction.lean::WitnessedDifference.closure_charge_le_opnorm_mul_phi`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/Obstruction.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean::WitnessedDifference.WdpBatch2.diagnostic_trichotomy_exclusive_exhaustive`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean::WitnessedDifference.WdpBatch2.gamma2_quotient_norm_laws`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean::WitnessedDifference.WdpBatch2.irrational_weight_accumulation_violates_trichotomy`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean::WitnessedDifference.WdpBatch2.no_reverse_bound_when_h1_nontrivial`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/Obstruction.lean::WitnessedDifference.closure_charge_le_opnorm_mul_phi`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/Obstruction.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean::WitnessedDifference.WdpBatch2.diagnostic_trichotomy_exclusive_exhaustive`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean::WitnessedDifference.WdpBatch2.gamma2_quotient_norm_laws`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean::WitnessedDifference.WdpBatch2.irrational_weight_accumulation_violates_trichotomy`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean::WitnessedDifference.WdpBatch2.no_reverse_bound_when_h1_nontrivial`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `external:sha256:3301e36106cfe1fb4415d4f6218951cd83516f0a714d773fcb477ea3dce63814::TriadSignature` (private upstream source, not in this repository)
@@ -53,6 +53,6 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md:1543-1593`
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md:1505-1516`
+  - `atlas/ANA-004-WDP/paper.md:1543-1593`
+  - `atlas/ANA-004-WDP/paper.md:1505-1516`
   - `external:sha256:f444bcaa3ae162d185a3a8a21cf0b59606958107ac5510e84015090750d5c3cc:309-312`

@@ -10,7 +10,7 @@ All seven cited Lean modules and their source companions match the pinned TFQM b
 
 ## Replaying the finite examples
 
-The existing Rust campaign supplies 23 exact-arithmetic tests for backlog regimes, supply thresholds, concatenation overhead, finite noisy histories and squared-distance contraction. The test manifest compiles the original imported file directly. All 23 passed in a locked offline run with one build job. [Rust campaign](../../../../code/rust/src/tfqm_import/qm/campaigns/qc_self_obstruction.rs) · [Test manifest](../../../../code/rust/tests/tfqm_qc_viability/Cargo.toml)
+The existing Rust campaign supplies 23 exact-arithmetic tests for backlog regimes, supply thresholds, concatenation overhead, finite noisy histories and squared-distance contraction. The test manifest compiles the original imported file directly. All 23 passed in a locked offline run with one build job. [Rust campaign](../../../../code/rust/sciences/physics/quantum_physics/verification/campaigns/qc_self_obstruction.rs) · [Test manifest](../../../../code/rust/tests/tfqm_qc_viability/Cargo.toml)
 
 ```powershell
 cargo test --offline --locked --jobs 1 --manifest-path code/rust/tests/tfqm_qc_viability/Cargo.toml -- --test-threads=1

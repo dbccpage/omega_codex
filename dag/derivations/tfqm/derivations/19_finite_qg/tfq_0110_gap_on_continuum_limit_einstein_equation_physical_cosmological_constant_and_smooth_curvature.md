@@ -38,7 +38,7 @@ In accordance with strict constructive principles:
 - [`absent: no local lean twin located for atlas/archive/papers/core/constraint_closure/lean4/GR002.lean`](../../lean4/)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`code/rust/src/wdp/lib.rs`](../../code/rust/src/)
+- [`code/rust/wdp/lib.rs`](../../code/rust/src/)
 
 ---
 

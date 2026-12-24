@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Without Q in Iso, inst[0] and inst[1] are isomorphic yet separate differently on R2F Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_fields.md (sha256 857bac9b52cd), Iso section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): Without Q in Iso, inst[0] and inst[1] are isomorphic yet separate differently on R2F Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_3_regime_fields.md (sha256 857bac9b52cd), Iso section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "f576e51f536c01402008b58526739221b2debbc25802f17a7e53186935dcc586",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

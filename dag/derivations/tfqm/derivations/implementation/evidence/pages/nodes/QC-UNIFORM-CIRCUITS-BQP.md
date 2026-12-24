@@ -55,7 +55,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/tfq_2614_qc_uniform_circuits_bqp.md`
 
-- file: [dag/derivations/29_computation/tfq_2614_qc_uniform_circuits_bqp.md](../../../../../../dag/derivations/29_computation/tfq_2614_qc_uniform_circuits_bqp.md)
+- file: [dag/derivations/29_computation/tfq_2614_qc_uniform_circuits_bqp.md](../../../../../../29_computation/tfq_2614_qc_uniform_circuits_bqp.md)
 - sha256 (`lf-normalised`): `6b3564b7bff4f07fd17c40e0031400f48d8fb4a2be09636b1d012ea9dc2e13ea`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-2614

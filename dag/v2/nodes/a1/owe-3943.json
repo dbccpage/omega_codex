@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Resolved by DER-31730 (indexed_steps). Recovered claim (low value): OQ-01 census: indexed step Idx x Fin1 -> Fin2 witnesses R in 0/2/6 of 2/4/8 maps for |Idx|=1/2/3 Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md (sha256 51bed5c207b4), A.1 receipt 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Resolved by DER-31730 (indexed_steps). Recovered claim (low value): OQ-01 census: indexed step Idx x Fin1 -> Fin2 witnesses R in 0/2/6 of 2/4/8 maps for |Idx|=1/2/3 Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_12_post_seal_adversary_and_roadmap.md (sha256 51bed5c207b4), A.1 receipt 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "dd58c3ead7bda0d98fdf4437bec4687dd56b8c1e8e871ea77e06d0e7ab7f084a",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

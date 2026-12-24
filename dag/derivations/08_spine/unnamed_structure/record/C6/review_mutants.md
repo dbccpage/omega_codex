@@ -1,6 +1,6 @@
 # Review statement mutations
 
-[ReviewMutants.lean](../../../../../../lean4/Research/UnnamedStructure/C6/ReviewMutants.lean) gives a proof of falsity for each
+[ReviewMutants.lean](../../../../../../fm/lean/ProofChecks/Research/UnnamedStructure/C6/ReviewMutants.lean) gives a proof of falsity for each
 amended statement. The combined replay checks the proofs and asks Lean
 to accept the original declaration at each amended type. All 18
 assignments must be rejected with a type mismatch.

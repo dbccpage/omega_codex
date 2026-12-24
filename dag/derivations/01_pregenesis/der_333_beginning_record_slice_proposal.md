@@ -109,9 +109,9 @@ statements and proofs, is in the draft file.
 
 ### Prose
 
-- `docs/wdp_beginning.md`, in the shape of `docs/wdp_pointing_floor.md`: what the node says,
+- `../06_wdp/notes/wdp_beginning.md`, in the shape of `../06_wdp/notes/wdp_pointing_floor.md`: what the node says,
   what is supplied, what is not claimed.
-- `research/cosmos_beginning/FIRST_50_STEPS.md` with the check file, as a research note. Its
+- `der_333_beginning_record_first_50_steps.md` with the check file, as a research note. Its
   Lean names are updated to the registered module. It adds no edges between existing nodes:
   the order of the 50 steps is the order of the telling. Steps 1 to 13 are the one-way pair,
   step 14 is the tie, step 15 admits the both-ways pair (S2, OWE-03).
@@ -128,7 +128,7 @@ statements and proofs, is in the draft file.
 
 ## 4. Checks
 
-1. `lake build WitnessedDifference.Beginning`; receipt `docs/wdp_beginning_verification.json`
+1. `lake build WitnessedDifference.Beginning`; receipt `evidence_lean_receipts_wdp_beginning_verification.json`
    with per-statement axioms and the import closure. Allowed set: `propext`, `Quot.sound`,
    each statement pinned to what it uses now.
 2. `tests/test_beginning_mutations.py`: for every statement at least one mutant that must

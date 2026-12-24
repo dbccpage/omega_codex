@@ -32,7 +32,7 @@ In accordance with strict constructive principles:
 - [`lean4/CompositionTensorMub.lean`](../../lean4/)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`code/rust/src/wdp/lib.rs`](../../code/rust/src/)
+- [`code/rust/wdp/lib.rs`](../../code/rust/src/)
 
 ---
 

@@ -20,7 +20,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
-LEAN_SOURCE = ROOT / "fm/lean/CHSHNormAdmission.lean"
+LEAN_SOURCE = ROOT / "fm/lean/Sciences/Physics/Quantum/CHSHNormAdmission.lean"
 THEOREMS = """unitEffect_iff_dual_bound correlator_bound dual_sum_difference_bound algebraic_bound
 chsh_sq_le_eight chsh_le_two_sqrt_two reconstructed_polarization
 inner_product_implies_parallelogram probability_nonnegative probability_normalized
@@ -121,7 +121,7 @@ def main():
     tracked_inputs = [LEAN_SOURCE, crate / "lib.rs", crate / "main.rs", Path(__file__),
         crate / "tests/replay.rs", ROOT / "code/rust/tests/qm_atlas_loc.rs",
         ROOT / "docs/QM_PROBLEM_AND_PROOF_ATLAS.md",
-        ROOT / "lean4/lean-toolchain", ROOT / "lean4/lake-manifest.json",
+        ROOT / "lean4/lean-toolchain", ROOT / "../../../../../../fm/lean/lake-manifest.json",
         ROOT / "lean4/lakefile.lean", ROOT / "dag/derivation_dag.json",
         ROOT / "dag/derivations/10_finite_qm_core/tfq_2621_chsh_norm_admission_comparison.md",
         *sorted((HERE / "checks").glob("*.py"))]

@@ -51,13 +51,13 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - check: `cd lean4 && lake build   # the library that contains dag/derivations/evidence/results/IMPL-FSP-SWITCHING-NORMAL-FORM-NF002/runs/20261019T215447Z_staged/inputs/the_symbol_game/omega_engine_atlas/coda_atlas/proposals/008_fsp_switching_normal_form/SwitchingNormalForm.lean`
 - counts toward the grade: yes
 
-### Lean: `fm/lean/Math/Combinatorics/SwitchingNormalForm.lean`
+### Lean: `atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean`
 
-- file: [fm/lean/Math/Combinatorics/SwitchingNormalForm.lean](../../../../../../lean4/SwitchingNormalForm.lean)
+- file: [atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean](../../../../../../../../atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean)
 - sha256 (`bytes`): `e83ec8c3651888fd3ae7c2abba9e2b5216c5b0c027dd02308280f9bcaec09d05`
 - cited in: node.lean, node.source, record TFQ-0406
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json](../../../../../../dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json) (module `SwitchingNormalForm`): recorded sha256 `e83ec8c3651888fd3ae7c2abba9e2b5216c5b0c027dd02308280f9bcaec09d05` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json](../../../../../../evidence/lean_receipts/tensor_measurement_validation.json) (module `SwitchingNormalForm`): recorded sha256 `e83ec8c3651888fd3ae7c2abba9e2b5216c5b0c027dd02308280f9bcaec09d05` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build SwitchingNormalForm`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -73,7 +73,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_0406_fsp_switching_normal_form.md`
 
-- file: [dag/derivations/26_fsp/tfq_0406_fsp_switching_normal_form.md](../../../../../../dag/derivations/26_fsp/tfq_0406_fsp_switching_normal_form.md)
+- file: [dag/derivations/26_fsp/tfq_0406_fsp_switching_normal_form.md](../../../../../../26_fsp/tfq_0406_fsp_switching_normal_form.md)
 - sha256 (`lf-normalised`): `031e54f02756babb1c7588a518c4ca1e9408b5e99d3b461e1892fb7990067b72`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-0406

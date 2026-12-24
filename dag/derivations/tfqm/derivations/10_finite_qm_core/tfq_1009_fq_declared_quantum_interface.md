@@ -35,8 +35,8 @@ paper s7 / s13.1: complex structure, Hilbert space, tensor factorization, Born r
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm062_u1_selector_layers_and_ring_iso`
-- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_and_ds_imported_assumption_separation_certificates`
+- `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm062_u1_selector_layers_and_ring_iso`
+- `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_and_ds_imported_assumption_separation_certificates`
 
 ### Rust Certifiers
 - `code/rust/src/qm/campaigns/axiom_selection.rs::evaluate_local_tomography_typed`
@@ -47,8 +47,8 @@ paper s7 / s13.1: complex structure, Hilbert space, tensor factorization, Born r
 - `external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche10_chsh_tsirelson_pr_box_tier3_uniqueness_edgewise_l1_and_import_boundaries_witness`
 
 ### Python Checks
-- `code/rust/src/finite_probability/declared_interface.rs::certify`
-- `code/rust/src/finite_probability/declared_interface.rs::actual_trace_and_Born`
+- `code/rust/math/finite_probability/declared_interface.rs::certify`
+- `code/rust/math/finite_probability/declared_interface.rs::actual_trace_and_Born`
 
 ---
 

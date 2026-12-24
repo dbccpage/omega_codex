@@ -58,7 +58,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/28_majorana/tfq_1183_maj_open_poisson_schrodinger.md`
 
-- file: [dag/derivations/28_majorana/tfq_1183_maj_open_poisson_schrodinger.md](../../../../../../dag/derivations/28_majorana/tfq_1183_maj_open_poisson_schrodinger.md)
+- file: [dag/derivations/28_majorana/tfq_1183_maj_open_poisson_schrodinger.md](../../../../../../28_majorana/tfq_1183_maj_open_poisson_schrodinger.md)
 - sha256 (`lf-normalised`): `be3e93e1a36dfabb982e183539bc0f31940df091b4110a6ade9c754592cfd11c`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1183

@@ -40,7 +40,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24254. Recovered claim (low value): Three concrete wiring mutations have finite counterexamples and fail the generated Lean netlist equality Read in dag/derivations/integration/omega_products_2026-11-13/s4/RESULTS.md (sha256 2e6dc999b38a), What the S4 checks established. A check exists (code/rust/src/atpu/atpu_c5/tests/lean.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-24254. Recovered claim (low value): Three concrete wiring mutations have finite counterexamples and fail the generated Lean netlist equality Read in dag/derivations/integration/omega_products_2026-11-13/s4/RESULTS.md (sha256 2e6dc999b38a), What the S4 checks established. A check exists (code/rust/atpu/atpu_c5/tests/lean.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "6d8cace4eeadc671801dc5ff0bf1c7c4abbb43abfcf8a5c530bb15d4409980f5",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

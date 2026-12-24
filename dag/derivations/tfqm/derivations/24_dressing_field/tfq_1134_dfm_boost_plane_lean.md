@@ -34,14 +34,14 @@ Both declarations use Mat2Rat with eta_2 = diag(1, -1); they establish the boost
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::lorentz_boost_preserves_minkowski_and_det_one`
-- `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::cartan_regge_tetrad_dressed_metric_invariance`
+- `fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean::lorentz_boost_preserves_minkowski_and_det_one`
+- `fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean::cartan_regge_tetrad_dressed_metric_invariance`
 
 ### Rust Certifiers
 - *none*
 
 ### Python Checks
-- `code/rust/src/ravera_dfm/lib.rs::pillar9`
+- `code/rust/sciences/physics/quantum_physics/field_theory/dressing_field_method/lib.rs::pillar9`
 
 ### Cited by the source, not in this checkout
 - *none*
@@ -58,4 +58,4 @@ Both declarations use Mat2Rat with eta_2 = diag(1, -1); they establish the boost
 
 - **Cited Sources**:
   - `dag/derivations/24_dressing_field/ravera_dfm_dossier.md:241-249`
-  - `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean:334-363`
+  - `fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean:334-363`

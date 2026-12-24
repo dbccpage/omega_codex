@@ -4,7 +4,7 @@ Status: AI-drafted, awaiting human review.
 
 AuthorityEffect: None.
 
-The node `FSP-SU2-ADJOINT-REAL-DET` (`TFQ-1200`) remains `IMPORTED_ASSUMPTION` (`Narrowed`), while its finite algebraic core—the explicit $3 \times 3$ real adjoint representation $R(a,b,c,d)$ of $SU(2)$ parameters, $\mathbb{Z}_2$ center blindness $R(-q) = R(q)$, the general antiunitary intertwiner determinant reality theorem, the 4D Euclidean charge-conjugation intertwiner $C_4$ and 4D lattice adjoint Wilson–Dirac reality theorem, reality-without-positivity witnesses ($\det < 0$), and the $2 \times 2$ and $4 \times 4$ skew-symmetric Majorana Pfaffian square identities and sign-flip pairs—is formalized in `fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean` and checked in `dag/derivations/26_fsp/checks/fsp-su2-adjoint-real-det.py`.
+The node `FSP-SU2-ADJOINT-REAL-DET` (`TFQ-1200`) remains `IMPORTED_ASSUMPTION` (`Narrowed`), while its finite algebraic core—the explicit $3 \times 3$ real adjoint representation $R(a,b,c,d)$ of $SU(2)$ parameters, $\mathbb{Z}_2$ center blindness $R(-q) = R(q)$, the general antiunitary intertwiner determinant reality theorem, the 4D Euclidean charge-conjugation intertwiner $C_4$ and 4D lattice adjoint Wilson–Dirac reality theorem, reality-without-positivity witnesses ($\det < 0$), and the $2 \times 2$ and $4 \times 4$ skew-symmetric Majorana Pfaffian square identities and sign-flip pairs—is formalized in `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean` and checked in `dag/derivations/26_fsp/checks/fsp-su2-adjoint-real-det.py`.
 
 ## Setting
 
@@ -25,7 +25,7 @@ The node `FSP-SU2-ADJOINT-REAL-DET` (`TFQ-1200`) remains `IMPORTED_ASSUMPTION` (
    - Reality of $\det D$ does not force $\det D \ge 0$: on $\text{Fin } 3$, $D = -I_3$ intertwined by $C = I_3$ has $\text{Im}(\det D) = 0$ and $\text{Re}(\det D) = -1 < 0$ (`reality_not_positivity_witness`).
    - For $2 \times 2$ and $4 \times 4$ skew-symmetric Majorana matrices $\text{skew2}(p)$ and $\text{skew4}(a,b,c,d,e,f)$, $\det M = (\text{Pf } M)^2$ (`skew2_det_eq_pfaffian2_sq`, `skew4_det_eq_pfaffian4_sq`), while explicit configuration pairs have $\text{Pf}(M_+) = +1$ and $\text{Pf}(M_-) = -1$ at identical positive determinant $\det M_+ = \det M_- = 1$ (`majorana_pfaffian2_sign_flip`, `majorana_pfaffian4_sign_flip`).
 
-## Lean 4 Declarations (`fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean`)
+## Lean 4 Declarations (`fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean`)
 
 Built via `cd lean4 && lake build FermionSignSu2AdjointRealDet` using only standard axioms (`propext`, `Classical.choice`, `Quot.sound`):
 - `FermionSignSu2AdjointRealDet.su2AdjointMatrix_one`

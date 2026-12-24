@@ -50,7 +50,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/QuantumInfo/ContinuousDynamicsFork.lean`
 
-- file: [fm/lean/Math/QuantumInfo/ContinuousDynamicsFork.lean](../../../../../../lean4/ContinuousDynamicsFork.lean)
+- file: [fm/lean/Math/QuantumInfo/ContinuousDynamicsFork.lean](../../../../../../../../fm/lean/Math/QuantumInfo/ContinuousDynamicsFork.lean)
 - sha256 (`bytes`): `135a00f4b383fbdc849d9acd1cd61ee738bfd656be50fe2b490db89041c8e36b`
 - cited in: node.lean, record TFQ-1034
 - replay: `none`
@@ -65,11 +65,11 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean`
 
-- file: [fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean](../../../../../../lean4/ContinuousTimeImport.lean)
+- file: [fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean](../../../../../../../../fm/lean/Math/QuantumInfo/ContinuousTimeImport.lean)
 - sha256 (`bytes`): `0e012ae91f849150a046474fd241229c1fa78fc5dec8d71bfc000944fe90b68d`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_gp-import-continuous-time_lean_replay.json (ContinuousTimeImport), record TFQ-1034
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_gp-import-continuous-time_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_gp-import-continuous-time_lean_replay.json) (module `ContinuousTimeImport`): recorded sha256 `0e012ae91f849150a046474fd241229c1fa78fc5dec8d71bfc000944fe90b68d` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_gp-import-continuous-time_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_gp-import-continuous-time_lean_replay.json) (module `ContinuousTimeImport`): recorded sha256 `0e012ae91f849150a046474fd241229c1fa78fc5dec8d71bfc000944fe90b68d` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build ContinuousTimeImport`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -99,13 +99,13 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `fm/lean/DerivationDagQMClosure.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean`
 
-- file: [fm/lean/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
 - sha256 (`bytes`): `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154`
 - cited in: node.lean, record TFQ-1034
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json) (module `DerivationDagQMClosure`): recorded sha256 `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json) (module `DerivationDagQMClosure`): recorded sha256 `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build DerivationDagQMClosure`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -116,7 +116,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/08_l1_to_l2/tfq_1034_gp_import_continuous_time.md`
 
-- file: [dag/derivations/08_l1_to_l2/tfq_1034_gp_import_continuous_time.md](../../../../../../dag/derivations/08_l1_to_l2/tfq_1034_gp_import_continuous_time.md)
+- file: [dag/derivations/08_l1_to_l2/tfq_1034_gp_import_continuous_time.md](../../../../../../08_l1_to_l2/tfq_1034_gp_import_continuous_time.md)
 - sha256 (`lf-normalised`): `d41bdfa2dbd28923f3546da4f45a432b41a21361077da215c5d6fbad1eb378e7`
 - generated view: listed, not counted
 - cited in: record TFQ-1034

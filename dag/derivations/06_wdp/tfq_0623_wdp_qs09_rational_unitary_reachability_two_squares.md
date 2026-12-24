@@ -18,7 +18,7 @@ lean_theorems:
   - "WitnessedDifference.RationalUnitaryReachability.ray_reachable_iff_gaussian_norm"
   - "WitnessedDifference.RationalUnitaryReachability.reachability_from_two_squares"
   - "WitnessedDifference.RationalUnitaryReachability.pythagorean_rotation_maps_5_0_to_3_4"
-rust_oracle: "code/rust/src/wdp_quantum_supplements/unitary_dynamics.rs"
+rust_oracle: "code/rust/sciences/physics/quantum_physics/supplements/unitary_dynamics.rs"
 test_tiers:
   unit: "code/rust/tests/port/quantum_supplements.rs"
   integration: "code/rust/tests/port/quantum_supplements.rs"

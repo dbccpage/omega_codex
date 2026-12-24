@@ -52,7 +52,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `1780f3c3039fcf145a0e05c4521be94eca2db8f76c4f0f588507efd776a9655a`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_gp-import-gleason_lean_replay.json (GleasonImport), record TFQ-1031
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_gp-import-gleason_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_gp-import-gleason_lean_replay.json) (module `GleasonImport`): recorded sha256 `1780f3c3039fcf145a0e05c4521be94eca2db8f76c4f0f588507efd776a9655a` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_gp-import-gleason_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_gp-import-gleason_lean_replay.json) (module `GleasonImport`): recorded sha256 `1780f3c3039fcf145a0e05c4521be94eca2db8f76c4f0f588507efd776a9655a` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
 - check: `cd lean4 && lake build GleasonImport`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -74,7 +74,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/08_l1_to_l2/tfq_1031_gp_import_gleason.md`
 
-- file: [dag/derivations/08_l1_to_l2/tfq_1031_gp_import_gleason.md](../../../../../../dag/derivations/08_l1_to_l2/tfq_1031_gp_import_gleason.md)
+- file: [dag/derivations/08_l1_to_l2/tfq_1031_gp_import_gleason.md](../../../../../../08_l1_to_l2/tfq_1031_gp_import_gleason.md)
 - sha256 (`lf-normalised`): `b28b9b6c8c0b96297787d4652ddcd91eecb1ee98cceea8343deee7d6de658ef8`
 - generated view: listed, not counted
 - cited in: record TFQ-1031

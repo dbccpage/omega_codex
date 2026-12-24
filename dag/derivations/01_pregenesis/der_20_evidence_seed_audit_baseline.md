@@ -33,7 +33,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Counterexamples / Excluded Scope** Hash custody relative to a historical publication commit does not validate mathematical soundness or mathematical completeness of the embedded informal dialogues, and modifying any manifest entry or chat file breaks the verified digest check.
 
-- **Lean / Rust / Receipt Pointers** [Frozen archive](der_20_seed_audit/seed_audit_2026-11-01/README.md) · [Publication inventory](der_20_seed_audit/migration_inventory.json) · [Migration record](der_20_seed_audit/migration.md) · [Rust verifier](../../../code/rust/checks/checks_g08/genesis_record.rs) · [Rust verifier tests](../../../code/rust/checks/checks_g08/tests/test_verify_genesis_record.rs)
+- **Lean / Rust / Receipt Pointers** [Frozen archive](der_20_seed_audit_seed_audit_2026-11-01_readme.md) · [Publication inventory](der_20_seed_audit_migration_inventory.json) · [Migration record](der_20_seed_audit_migration.md) · [Rust verifier](../../../code/rust/checks/checks_g08/genesis_record.rs) · [Rust verifier tests](../../../code/rust/checks/checks_g08/tests/test_verify_genesis_record.rs)
 
 countermodel: Any byte alteration in the 76 archived seed files or missing conversation log breaks the SHA-256 custody manifest check in `test_verify_genesis_record.rs`.
 
@@ -56,8 +56,8 @@ original scope.
 
 ## §3. Computational Complexity / Mechanics
 
-- [Frozen archive](der_20_seed_audit/seed_audit_2026-11-01/README.md) and its two SHA-256 manifests.
-- [Publication inventory](der_20_seed_audit/migration_inventory.json) and [migration record](der_20_seed_audit/migration.md).
+- [Frozen archive](der_20_seed_audit_seed_audit_2026-11-01_readme.md) and its two SHA-256 manifests.
+- [Publication inventory](der_20_seed_audit_migration_inventory.json) and [migration record](der_20_seed_audit_migration.md).
 - [Rust verifier](../../../code/rust/checks/checks_g08/genesis_record.rs) and [CLI](../../../code/rust/checks/checks_g08/bin/verify_genesis_record.rs).
 
 The verifier checks the inventory against the anchored Git snapshot and maps

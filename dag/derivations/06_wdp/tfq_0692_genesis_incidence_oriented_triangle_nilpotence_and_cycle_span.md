@@ -37,7 +37,7 @@ lean_theorems:
   - "reversed_endpoint_refused"
   - "missing_face_refused"
   - "duplicate_cell_refused"
-rust_oracle: "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs"
+rust_oracle: "code/rust/wdp/standalone_calculi/witnessed_reasoning.rs"
 test_tiers:
   unit: "code/rust/tests/port/standalone_calculi.rs"
   integration: "code/rust/tests/port/standalone_calculi.rs"
@@ -113,7 +113,7 @@ All declarations in `WitnessedDifference.GenesisIncidence` are compiled under Le
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/standalone_calculi/witnessed_reasoning.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

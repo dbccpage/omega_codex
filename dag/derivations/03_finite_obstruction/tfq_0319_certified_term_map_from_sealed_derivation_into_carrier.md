@@ -15,7 +15,7 @@ lean_module: "ProjectionObstruction.Factorization.AuthorizationBoundary"
 lean_theorems:
   - "ProjectionObstruction.Factorization.no_report_decision"
   - "ProjectionObstruction.Factorization.negative_fiber"
-rust_oracle: "code/rust/src/po/receipts.rs"
+rust_oracle: "code/rust/po/receipts.rs"
 test_tiers:
   unit: "code/rust/tests/port/po/unit.rs"
   integration: "code/rust/tests/port/po/integration.rs"
@@ -31,7 +31,7 @@ The [two-mark receipt crosswalk](../integration/tfqm/stage_03_finite_obstruction
 > **Stage**: `03_finite_obstruction` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `c34f2334-02b2-58fa-a470-5ff473e457ac`  
 > **Parent Derivation(s)**: TFQ-0003  
-> **Lean 4 Correspondence**: `ProjectionObstruction.Factorization.AuthorizationBoundary` (`lean4/ProjectionObstruction/Factorization/AuthorizationBoundary.lean`)  
+> **Lean 4 Correspondence**: `ProjectionObstruction.Factorization.AuthorizationBoundary` (`../../../fm/lean/Math/ProjectionObstruction/Factorization/AuthorizationBoundary.lean`)  
 > **Rust Mechanization**: [Two-mark receipt fixture](../../../code/rust/tests/port/po/two_mark_receipt.rs)
 
 ---
@@ -62,7 +62,7 @@ Supply a certified term map into the carrier while isolating authorization from 
 
 ### 2.1 Lean 4 Module
 - **Module**: `ProjectionObstruction.Factorization.AuthorizationBoundary`
-- **Source File**: `lean4/ProjectionObstruction/Factorization/AuthorizationBoundary.lean`
+- **Source File**: `../../../fm/lean/Math/ProjectionObstruction/Factorization/AuthorizationBoundary.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `ProjectionObstruction.Factorization.no_report_decision`

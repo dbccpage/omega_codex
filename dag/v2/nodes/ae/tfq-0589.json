@@ -52,7 +52,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/chapters/ch12_observation_ladder.rs",
+      "path": "code/rust/wdp/chapters/ch12_observation_ladder.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -78,7 +78,7 @@
     "parents": [
       "TFQ-0588"
     ],
-    "primary_rust_module": "code/rust/src/wdp/chapters/ch12_observation_ladder.rs",
+    "primary_rust_module": "code/rust/wdp/chapters/ch12_observation_ladder.rs",
     "stage": "06_wdp",
     "uuid": "025f6453-efc0-5322-b953-e20d0d6e52b8"
   },

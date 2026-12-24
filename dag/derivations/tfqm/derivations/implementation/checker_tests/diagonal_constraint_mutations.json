@@ -1,7 +1,7 @@
 [
   {
     "identity": "rational-admission",
-    "source": "checker_support/diagonal_constraint.py",
+    "source": "../checker_support/diagonal_constraint.py",
     "before": "rational(entry, \"constraint coordinate\")",
     "after": "Q(entry)",
     "tests": [
@@ -10,7 +10,7 @@
   },
   {
     "identity": "vector-shape-preflight",
-    "source": "checker_support/diagonal_constraint.py",
+    "source": "../checker_support/diagonal_constraint.py",
     "before": "sequence(value, \"three coordinates\", 3, 3)",
     "after": "sequence(value, \"three coordinates\", maximum=3)",
     "tests": [
@@ -19,7 +19,7 @@
   },
   {
     "identity": "coordinate-order",
-    "source": "checker_support/diagonal_constraint.py",
+    "source": "../checker_support/diagonal_constraint.py",
     "before": "return x, y, z",
     "after": "return z, y, x",
     "tests": [
@@ -28,7 +28,7 @@
   },
   {
     "identity": "column-orientation",
-    "source": "checker_support/diagonal_constraint.py",
+    "source": "../checker_support/diagonal_constraint.py",
     "before": "RationalMatrix(tuple((entry,) for entry in _vector(value)))",
     "after": "RationalMatrix((_vector(value),))",
     "tests": [
@@ -37,7 +37,7 @@
   },
   {
     "identity": "result-coordinate-order",
-    "source": "checker_support/diagonal_constraint.py",
+    "source": "../checker_support/diagonal_constraint.py",
     "before": "return column.rows[0][0], column.rows[1][0], column.rows[2][0]",
     "after": "return column.rows[2][0], column.rows[1][0], column.rows[0][0]",
     "tests": [
@@ -46,7 +46,7 @@
   },
   {
     "identity": "diagonal-off-diagonal",
-    "source": "checker_support/diagonal_constraint.py",
+    "source": "../checker_support/diagonal_constraint.py",
     "before": "values[i] if i == j else Q(0)",
     "after": "values[i] if i == j else Q(1)",
     "tests": [
@@ -55,7 +55,7 @@
   },
   {
     "identity": "coefficient-ownership",
-    "source": "checker_support/diagonal_constraint.py",
+    "source": "../checker_support/diagonal_constraint.py",
     "before": "object.__setattr__(self, \"diagonal\", _vector(diagonal))",
     "after": "object.__setattr__(self, \"diagonal\", diagonal)",
     "tests": [
@@ -64,7 +64,7 @@
   },
   {
     "identity": "kernel-projector-mask",
-    "source": "checker_support/diagonal_constraint.py",
+    "source": "../checker_support/diagonal_constraint.py",
     "before": "int(value == 0)",
     "after": "int(value != 0)",
     "tests": [
@@ -73,7 +73,7 @@
   },
   {
     "identity": "kernel-basis-selection",
-    "source": "checker_support/diagonal_constraint.py",
+    "source": "../checker_support/diagonal_constraint.py",
     "before": "if self.diagonal[i] == 0",
     "after": "if self.diagonal[i] != 0",
     "tests": [
@@ -82,7 +82,7 @@
   },
   {
     "identity": "rank-counts-zeros",
-    "source": "checker_support/diagonal_constraint.py",
+    "source": "../checker_support/diagonal_constraint.py",
     "before": "sum(value != 0 for value in self.diagonal)",
     "after": "sum(value == 0 for value in self.diagonal)",
     "tests": [
@@ -91,7 +91,7 @@
   },
   {
     "identity": "nullity-equals-rank",
-    "source": "checker_support/diagonal_constraint.py",
+    "source": "../checker_support/diagonal_constraint.py",
     "before": "return 3-self.rank",
     "after": "return self.rank",
     "tests": [
@@ -100,7 +100,7 @@
   },
   {
     "identity": "spectral-multiplicity",
-    "source": "checker_support/diagonal_constraint.py",
+    "source": "../checker_support/diagonal_constraint.py",
     "before": "tuple(sorted(Counter(self.diagonal).items()))",
     "after": "tuple((value, 1) for value in sorted(set(self.diagonal)))",
     "tests": [
@@ -109,7 +109,7 @@
   },
   {
     "identity": "projector-unit-eigenvalue",
-    "source": "checker_support/diagonal_constraint.py",
+    "source": "../checker_support/diagonal_constraint.py",
     "before": "all(value in (0, 1) for value in self.diagonal)",
     "after": "all(value == 0 for value in self.diagonal)",
     "tests": [
@@ -118,7 +118,7 @@
   },
   {
     "identity": "semidefinite-strict",
-    "source": "checker_support/diagonal_constraint.py",
+    "source": "../checker_support/diagonal_constraint.py",
     "before": "all(value >= 0 for value in self.diagonal)",
     "after": "all(value > 0 for value in self.diagonal)",
     "tests": [
@@ -127,7 +127,7 @@
   },
   {
     "identity": "indefinite-disjunction",
-    "source": "checker_support/diagonal_constraint.py",
+    "source": "../checker_support/diagonal_constraint.py",
     "before": "any(value > 0 for value in self.diagonal) and any(value < 0 for value in self.diagonal)",
     "after": "any(value > 0 for value in self.diagonal) or any(value < 0 for value in self.diagonal)",
     "tests": [
@@ -136,7 +136,7 @@
   },
   {
     "identity": "apply-uses-projector",
-    "source": "checker_support/diagonal_constraint.py",
+    "source": "../checker_support/diagonal_constraint.py",
     "before": "return _entries(self.matrix.mul(column))",
     "after": "return _entries(self.kernel_projector.mul(column))",
     "tests": [
@@ -145,7 +145,7 @@
   },
   {
     "identity": "project-uses-constraint",
-    "source": "checker_support/diagonal_constraint.py",
+    "source": "../checker_support/diagonal_constraint.py",
     "before": "return _entries(self.kernel_projector.mul(column))",
     "after": "return _entries(self.matrix.mul(column))",
     "tests": [
@@ -154,7 +154,7 @@
   },
   {
     "identity": "kernel-membership-conjunction",
-    "source": "checker_support/diagonal_constraint.py",
+    "source": "../checker_support/diagonal_constraint.py",
     "before": "coefficient == 0 or coordinate == 0",
     "after": "coefficient == 0 and coordinate == 0",
     "tests": [
@@ -163,7 +163,7 @@
   },
   {
     "identity": "membership-admission",
-    "source": "checker_support/diagonal_constraint.py",
+    "source": "../checker_support/diagonal_constraint.py",
     "before": "coordinates = _vector(vector)",
     "after": "coordinates = vector",
     "tests": [
@@ -172,7 +172,7 @@
   },
   {
     "identity": "quadratic-squares-constraint",
-    "source": "checker_support/diagonal_constraint.py",
+    "source": "../checker_support/diagonal_constraint.py",
     "before": "return column.transpose().mul(weighted).rows[0][0]",
     "after": "return weighted.transpose().mul(weighted).rows[0][0]",
     "tests": [
@@ -181,7 +181,7 @@
   },
   {
     "identity": "quadratic-linear-result",
-    "source": "checker_support/diagonal_constraint.py",
+    "source": "../checker_support/diagonal_constraint.py",
     "before": "return column.transpose().mul(weighted).rows[0][0]",
     "after": "return weighted.rows[0][0]",
     "tests": [
@@ -190,7 +190,7 @@
   },
   {
     "identity": "public-apply-dispatch",
-    "source": "checker_support/diagonal_constraint.py",
+    "source": "../checker_support/diagonal_constraint.py",
     "before": "return evaluate(self._apply, vector)",
     "after": "return evaluate(self._project, vector)",
     "tests": [
@@ -199,7 +199,7 @@
   },
   {
     "identity": "untranslated-project-refusal",
-    "source": "checker_support/diagonal_constraint.py",
+    "source": "../checker_support/diagonal_constraint.py",
     "before": "return evaluate(self._project, vector)",
     "after": "return Outcome(value=self._project(vector))",
     "tests": [
@@ -361,7 +361,7 @@
   },
   {
     "identity": "dependency-term-budget",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "total = rational(total + rational(a * b, \"matrix product\"), \"matrix dot sum\")",
     "after": "total = rational(total + a*b, \"matrix dot sum\")",
     "tests": [
@@ -370,7 +370,7 @@
   },
   {
     "identity": "dependency-prefix-budget",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "total = rational(total + rational(a * b, \"matrix product\"), \"matrix dot sum\")",
     "after": "total = total + rational(a*b, \"matrix product\")",
     "tests": [

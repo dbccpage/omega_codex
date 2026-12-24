@@ -16,9 +16,9 @@ parents:
   - "OWE-01"
 children: []
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g09/tests/test_cancellation_certificate_mutations.rs"
-  - "code/rust/checks/checks_g07/src/bin/check_certificate_refusal.rs"
+  - "code/rust/checks/checks_g07/bin/check_certificate_refusal.rs"
   - "code/rust/checks/checks_g07/tests/test_check_certificate_refusal.rs"
 ledger_rows:
   - "N26"

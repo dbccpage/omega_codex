@@ -21,7 +21,7 @@ A necessary or minimal extension still needs the six section-15 checks, and a bu
    - `FailedPredicate`: names the exact predicate failing on the current carrier/regime (e.g., `PreMssn.collapsed_observation_barrier` in `lean4/Imported/PreGenesisToMssn/Paper.lean` or `ChainRetraction.TwoPoints.no_chain_retraction` in `lean4/ChainRetraction.lean`).
    - `AdmissibleRepairs`: enumerates the admissible repair operations inside the declared repair space.
    - `ExtensionClass`: specifies the declared extension class $\mathcal{E}$ over which candidate lifts are drawn.
-   - `CostOrder`: specifies the cost valuation / preorder comparing candidate extensions (`FiniteCostReport` in `code/rust/src/wdp/finite_cost_report.rs`).
+   - `CostOrder`: specifies the cost valuation / preorder comparing candidate extensions (`FiniteCostReport` in `code/rust/wdp/finite_cost_report.rs`).
    - `TiedMinima`: records the full set and cardinality of tied minimal-cost repairs in $\mathcal{E}$ (`tiedMinimaCount`).
    - `SearchCompleteness`: distinguishes `ExhaustiveOnDeclaredDomain(domainSize)` from `BudgetStoppedIncomplete(domainSize, checkedCount)` (`checkedCount < domainSize`), mirroring `CombinatoricsError::BudgetExceeded` in `code/rust/src/engine/engine_combinatorics/src/enumeration.rs` and `code/rust/src/engine/engine_combinatorics/src/color_constraints.rs`.
 2. **Stage Separation (`TransitionStage`: `Successor`, `ProposedLift`, `LicensedTransition`)**:
@@ -43,8 +43,8 @@ A necessary or minimal extension still needs the six section-15 checks, and a bu
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - [`code/rust/src/engine/engine_combinatorics/src/enumeration.rs`](../../../code/rust/src/engine/engine_combinatorics/src/enumeration.rs) (`CombinatoricsError::violated_invariant`)
 - [`code/rust/src/engine/engine_combinatorics/src/color_constraints.rs`](../../../code/rust/src/engine/engine_combinatorics/src/color_constraints.rs) (`minimum_color_violations`)
-- [`code/rust/src/wdp/wdp_lggr_chromatic.rs`](../../../code/rust/src/wdp/wdp_lggr_chromatic.rs) (`ChromaticConstraintSystem::evaluate`, `triangle_two_color`)
-- [`code/rust/src/wdp/finite_cost_report.rs`](../../../code/rust/src/wdp/finite_cost_report.rs) (`FiniteCostReport::new`)
+- [`code/rust/wdp/wdp_lggr_chromatic.rs`](../../../code/rust/wdp/wdp_lggr_chromatic.rs) (`ChromaticConstraintSystem::evaluate`, `triangle_two_color`)
+- [`code/rust/wdp/finite_cost_report.rs`](../../../code/rust/wdp/finite_cost_report.rs) (`FiniteCostReport::new`)
 
 ---
 

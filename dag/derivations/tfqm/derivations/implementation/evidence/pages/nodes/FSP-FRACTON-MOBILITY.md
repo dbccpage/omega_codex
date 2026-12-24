@@ -58,7 +58,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1218_fsp_fracton_mobility.md`
 
-- file: [dag/derivations/26_fsp/tfq_1218_fsp_fracton_mobility.md](../../../../../../dag/derivations/26_fsp/tfq_1218_fsp_fracton_mobility.md)
+- file: [dag/derivations/26_fsp/tfq_1218_fsp_fracton_mobility.md](../../../../../../26_fsp/tfq_1218_fsp_fracton_mobility.md)
 - sha256 (`lf-normalised`): `5ba913f428b2ce3c8f5dc7431a44acf554d1bd10346508f84224da2bc110b732`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1218

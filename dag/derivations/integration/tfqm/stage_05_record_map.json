@@ -291,7 +291,7 @@
       "source_reference": "lean4/quantum_mechanics/DerivationDagQMClosure.lean",
       "symbol": "QuantumMechanics.DerivationDagQMClosure.pg_to_sn_and_wdp_route_chain_composition",
       "location": "tfqm",
-      "path": "fm/lean/DerivationDagQMClosure.lean",
+      "path": "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
       "declaration_line": 1257,
       "blob": "b5f92cab287081de20296363deccf49df65ad61e",
       "source_ids": [
@@ -413,7 +413,7 @@
       "source_reference": "lean4/quantum_mechanics/DerivationDagQMClosure.lean",
       "symbol": "QuantumMechanics.DerivationDagQMClosure.master_dag_177_node_10_stage_and_172_route_partition_conservation",
       "location": "tfqm",
-      "path": "fm/lean/DerivationDagQMClosure.lean",
+      "path": "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
       "declaration_line": 1320,
       "blob": "b5f92cab287081de20296363deccf49df65ad61e",
       "source_ids": [
@@ -425,7 +425,7 @@
       "source_reference": "lean4/quantum_mechanics/DerivationDagQMClosure.lean",
       "symbol": "QuantumMechanics.DerivationDagQMClosure.master_operad_25_family_composition_and_end_to_end_chain_closure",
       "location": "tfqm",
-      "path": "fm/lean/DerivationDagQMClosure.lean",
+      "path": "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
       "declaration_line": 1327,
       "blob": "b5f92cab287081de20296363deccf49df65ad61e",
       "source_ids": [
@@ -518,7 +518,7 @@
       "source_reference": "lean4/quantum_mechanics/DerivationDagQMClosure.lean",
       "symbol": "QuantumMechanics.DerivationDagQMClosure.declare_then_assert_cost_floor",
       "location": "tfqm",
-      "path": "fm/lean/DerivationDagQMClosure.lean",
+      "path": "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
       "declaration_line": 52,
       "blob": "b5f92cab287081de20296363deccf49df65ad61e",
       "source_ids": [
@@ -529,7 +529,7 @@
       "source_reference": "lean4/quantum_mechanics/DerivationDagQMClosure.lean",
       "symbol": "QuantumMechanics.DerivationDagQMClosure.pg_root_coproduct_inert_diamond_and_six_operation_separation",
       "location": "tfqm",
-      "path": "fm/lean/DerivationDagQMClosure.lean",
+      "path": "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
       "declaration_line": 1111,
       "blob": "b5f92cab287081de20296363deccf49df65ad61e",
       "source_ids": [
@@ -540,7 +540,7 @@
       "source_reference": "lean4/quantum_mechanics/DerivationDagQMClosure.lean",
       "symbol": "QuantumMechanics.DerivationDagQMClosure.traceObligation_append",
       "location": "tfqm",
-      "path": "fm/lean/DerivationDagQMClosure.lean",
+      "path": "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
       "declaration_line": 39,
       "blob": "b5f92cab287081de20296363deccf49df65ad61e",
       "source_ids": [
@@ -725,10 +725,10 @@
       ]
     },
     {
-      "source_reference": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean",
+      "source_reference": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch7.lean",
       "symbol": "WitnessedDifference.WdpBatch7.complete_graph_cycle_rank_identity",
       "location": "omega",
-      "path": "atlas/archive/070_witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean",
+      "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch7.lean",
       "declaration_line": 202,
       "blob": "6d24403a0c8d1be97ead12b2f450836dfdff0beb",
       "source_ids": [
@@ -736,10 +736,10 @@
       ]
     },
     {
-      "source_reference": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean",
+      "source_reference": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch7.lean",
       "symbol": "WitnessedDifference.WdpBatch7.sn4_terminal_demand_empty_with_retained_history",
       "location": "omega",
-      "path": "atlas/archive/070_witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean",
+      "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch7.lean",
       "declaration_line": 189,
       "blob": "6d24403a0c8d1be97ead12b2f450836dfdff0beb",
       "source_ids": [
@@ -978,10 +978,10 @@
       ]
     },
     {
-      "source_reference": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean",
+      "source_reference": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch8.lean",
       "symbol": "WitnessedDifference.WdpBatch8.postnikov_preserves_pi0_refutes_sn_tower",
       "location": "omega",
-      "path": "atlas/archive/070_witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean",
+      "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch8.lean",
       "declaration_line": 40,
       "blob": "bc40ef72283556ad01ff9c47c3adafda2e4d4cd8",
       "source_ids": [
@@ -989,10 +989,10 @@
       ]
     },
     {
-      "source_reference": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean",
+      "source_reference": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch8.lean",
       "symbol": "WitnessedDifference.WdpBatch8.sn_stage_and_postnikov_depth_independent",
       "location": "omega",
-      "path": "atlas/archive/070_witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean",
+      "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch8.lean",
       "declaration_line": 56,
       "blob": "bc40ef72283556ad01ff9c47c3adafda2e4d4cd8",
       "source_ids": [
@@ -1003,7 +1003,7 @@
       "source_reference": "lean4/Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean",
       "symbol": "balance_kernel_iff",
       "location": "omega_original",
-      "path": "atlas/archive/070_witnessed_difference_programme/lean4/WitnessedDifference/ComplexTensorBalancing.lean",
+      "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/ComplexTensorBalancing.lean",
       "declaration_line": 52,
       "blob": "b4fc469506baca254774f29d4a4990ef939a5960",
       "source_ids": [
@@ -1014,7 +1014,7 @@
       "source_reference": "lean4/Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean",
       "symbol": "balance_section",
       "location": "omega_original",
-      "path": "atlas/archive/070_witnessed_difference_programme/lean4/WitnessedDifference/ComplexTensorBalancing.lean",
+      "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/ComplexTensorBalancing.lean",
       "declaration_line": 41,
       "blob": "b4fc469506baca254774f29d4a4990ef939a5960",
       "source_ids": [
@@ -1025,7 +1025,7 @@
       "source_reference": "lean4/Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean",
       "symbol": "twice_project_square",
       "location": "omega_original",
-      "path": "atlas/archive/070_witnessed_difference_programme/lean4/WitnessedDifference/ComplexTensorBalancing.lean",
+      "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/ComplexTensorBalancing.lean",
       "declaration_line": 46,
       "blob": "b4fc469506baca254774f29d4a4990ef939a5960",
       "source_ids": [
@@ -1217,7 +1217,7 @@
         "S0_lean_core_host"
       ],
       "omega_statement": "The cycle space rank of complete graphs governs the dimension of closed difference constraints in S(n) closure. The cycle rank of complete graph $K_n$ is $(n-1)(n-2)/2$, equaling 3 for $K_4$.",
-      "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_batch7_verification.json",
+      "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch7_verification.json",
       "receipt_blob": "43446612adc46254780a2ba3cc31f0780189d531",
       "source_sha256": "325cb7b3dd05bf6b4c4f5081935af36bbddc9493b7404f2bb3cce46bc0e32fc5",
       "import_closure_sha256": {
@@ -1239,7 +1239,7 @@
         "S0_lean_core_host"
       ],
       "omega_statement": "The sequence S(n) cannot be interpreted as the Postnikov truncation tower of a single topological space. Postnikov towers preserve $\\pi_0$; differing $\\pi_0$ between $S(0)$ and $S(1)$ refutes the Postnikov tower hypothesis.",
-      "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_batch8_verification.json",
+      "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch8_verification.json",
       "receipt_blob": "08c8e342eda97368e3e0bdb3b7d09034fbdb7243",
       "source_sha256": "89ad84fa8533034199c972967603c6f1e9c96f52162dd7abf1d74e5147aa8fa0",
       "import_closure_sha256": {

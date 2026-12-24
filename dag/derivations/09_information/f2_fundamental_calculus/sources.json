@@ -8,11 +8,11 @@
   "theorem_count": 70,
   "inputs": [
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.md",
       "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/lean_mutation.rs",
+      "path": "code/rust/checks/checks_g09/lean_mutation.rs",
       "sha256": "741c95f9d335315fab81f7c3fbb15bd72ef5b86c75712cbe5f6fdc28521ec13e"
     },
     {
@@ -64,11 +64,11 @@
       "sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f"
     },
     {
-      "path": "fm/lean/ConstructiveOrderedField.lean",
+      "path": "fm/lean/Math/Algebra/ConstructiveOrderedField.lean",
       "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
     },
     {
-      "path": "fm/lean/ConstructiveRationalHost.lean",
+      "path": "fm/lean/Math/Algebra/ConstructiveRationalHost.lean",
       "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f"
     },
     {

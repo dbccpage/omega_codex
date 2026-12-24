@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): H05: under parallel delta evaluation no 2-item separating response exists Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md (sha256 9ab54ec9a3d7), H05. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): H05: under parallel delta evaluation no 2-item separating response exists Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_1_admission_ledger.md (sha256 9ab54ec9a3d7), H05. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "61656c90b5533d4b4ab1de4f72919c0e3558a60d4ef7521df43b65a008a2a0f8",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

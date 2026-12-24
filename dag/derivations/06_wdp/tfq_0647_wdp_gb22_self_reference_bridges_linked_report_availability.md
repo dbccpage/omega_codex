@@ -16,7 +16,7 @@ lean_module: "WitnessedDifference.SelfReferenceBridges"
 lean_theorems:
   - "WitnessedDifference.SelfReferenceBridges.linked_report_available"
   - "WitnessedDifference.SelfReferenceBridges.deterministic_link_fiber_constancy"
-rust_oracle: "code/rust/src/wdp_genesis_bridges/self_reference.rs"
+rust_oracle: "code/rust/wdp/genesis_bridges/self_reference.rs"
 test_tiers:
   unit: "code/rust/tests/port/genesis_bridges.rs"
   integration: "code/rust/tests/port/genesis_bridges.rs"

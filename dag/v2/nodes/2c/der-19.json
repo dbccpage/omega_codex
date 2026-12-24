@@ -22,7 +22,7 @@
     {
       "content_sha256": "73c22b37376099095c10969254d7fd3abde6bf7575304057b3215dde5bdbf8d5",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_0_README.md",
+      "path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_0_readme.md",
       "role": "document_reference"
     },
     {

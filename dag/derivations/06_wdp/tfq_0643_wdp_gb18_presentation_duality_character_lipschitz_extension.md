@@ -16,7 +16,7 @@ lean_module: "WitnessedDifference.PresentationDuality"
 lean_theorems:
   - "WitnessedDifference.PresentationDuality.character_pc_of_lipschitz"
   - "WitnessedDifference.PresentationDuality.unique_character_extension_to_completion"
-rust_oracle: "code/rust/src/wdp_genesis_bridges/presentation_duality.rs"
+rust_oracle: "code/rust/wdp/genesis_bridges/presentation_duality.rs"
 test_tiers:
   unit: "code/rust/tests/port/genesis_bridges.rs"
   integration: "code/rust/tests/port/genesis_bridges.rs"

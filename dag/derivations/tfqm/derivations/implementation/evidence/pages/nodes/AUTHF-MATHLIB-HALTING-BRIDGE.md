@@ -32,7 +32,7 @@ Halting is the only source predicate instantiated; no Rice instance, no extensio
 
 ## Source status
 
-atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record no_computable_authorizer_of_computable_reduction claims PROVED_LEAN; audited status PROVED_LEAN
+atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record no_computable_authorizer_of_computable_reduction claims PROVED_LEAN; audited status PROVED_LEAN
 
 ## Review
 
@@ -69,7 +69,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1348_authf_mathlib_halting_bridge.md`
 
-- file: [dag/derivations/29_computation/tfq_1348_authf_mathlib_halting_bridge.md](../../../../../../dag/derivations/29_computation/tfq_1348_authf_mathlib_halting_bridge.md)
+- file: [dag/derivations/29_computation/tfq_1348_authf_mathlib_halting_bridge.md](../../../../../../29_computation/tfq_1348_authf_mathlib_halting_bridge.md)
 - sha256 (`lf-normalised`): `a9bc088b730468ee8845860ca82181f8e852a0cf0c124fe1a72dc40ffe26ecd9`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1348

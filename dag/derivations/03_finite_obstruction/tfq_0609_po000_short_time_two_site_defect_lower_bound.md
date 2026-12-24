@@ -40,7 +40,7 @@ lean_theorems:
   - "ProjectionObstruction.Factorization.multi_edge_adjacent_commutator_degree_factor_bound"
   - "ProjectionObstruction.Factorization.concrete_8x8_multi_edge_partial_trace_and_degree_witness"
   - "ProjectionObstruction.Factorization.concrete_8x8_multi_edge_defect_certified"
-rust_oracle: "code/rust/src/po/caqd.rs"
+rust_oracle: "code/rust/po/caqd.rs"
 test_tiers:
   unit: "code/rust/tests/port/po/unit.rs"
   integration: "code/rust/tests/port/po/integration.rs"
@@ -54,7 +54,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `03_finite_obstruction` | **Status**: `PROVED_LEAN`  
 > **UUID**: `af52b6c1-5a2a-5ddf-93b5-c6a1300fd5b6`  
 > **Parent Derivation(s)**: TFQ-0600  
-> **Lean 4 Correspondence**: `ProjectionObstruction.Factorization.ShortTimeJets` (`lean4/ProjectionObstruction/Factorization/ShortTimeJets.lean`)  
+> **Lean 4 Correspondence**: `ProjectionObstruction.Factorization.ShortTimeJets` (`../../../fm/lean/Math/ProjectionObstruction/Factorization/ShortTimeJets.lean`)  
 > **Python Mechanization**: `code/python/src/po/caqd.py` (`certify_hamiltonian_short_time_defect`)  
 
 ---
@@ -85,7 +85,7 @@ Verify the exact jet remainder coefficient $\mathrm{remainderFactor}\ 1 = 24$, t
 
 ### 2.1 Lean 4 Module
 - **Module**: `ProjectionObstruction.Factorization.ShortTimeJets`
-- **Source File**: `lean4/ProjectionObstruction/Factorization/ShortTimeJets.lean`
+- **Source File**: `../../../fm/lean/Math/ProjectionObstruction/Factorization/ShortTimeJets.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `ProjectionObstruction.Factorization.first_remainder`

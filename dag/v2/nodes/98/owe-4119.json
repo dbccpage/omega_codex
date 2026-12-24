@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16720. Recovered claim (low value): adversarial_prompt_injection_schema_and_side_channel_audit: Autonomous swarm dynamic boundary schema synthesis and side-channel bit allocation under adversarial prompt injection: 1. general spoofed-metadata collision & side-channel bit-underallocation lower bounds: - If an adversarial prompt injec Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L2812. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.adversarial_prompt_injection_schema_and_side_channel_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16720. Recovered claim (low value): adversarial_prompt_injection_schema_and_side_channel_audit: Autonomous swarm dynamic boundary schema synthesis and side-channel bit allocation under adversarial prompt injection: 1. general spoofed-metadata collision & side-channel bit-underallocation lower bounds: - If an adversarial prompt injec Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L2812. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.adversarial_prompt_injection_schema_and_side_channel_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "bcf5ccb3101a43d2b64b8740e0552ddfe24a742230145ff02b54c0d334e41759",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

@@ -2,7 +2,7 @@
 
 - **Folder Path**: `dag/derivations/01_pregenesis/`
 - **Place in the Derivation**: Rung 0–1 (Initial Mark `<>`, Primitive Difference, Mirror Non-Identification, Zero Equivalence, Torsor/Operations, Minimal Separation, Retention/Refusal, and Local-Global Obstruction)
-- **Canonical Reading Entry**: [`dag/derivations/01_pregenesis/foundation_notes/research_map.md`](foundation_notes/research_map.md)
+- **Canonical Reading Entry**: [`dag/derivations/01_pregenesis/foundation_notes_research_map.md`](foundation_notes_research_map.md)
 - **Primary DAG Claims**: 522 (`DERIVED`: 405, `IMAGINED`: 10, `OWED`: 107)
 - **Total Referencing DAG Claims**: 524
 
@@ -37,7 +37,7 @@ Historical TFQ cards can refer to another repository or edition. A digest
 identifies a source version when the bytes and provenance are supplied.
 A generic source-directory link carries no theorem or execution evidence.
 
-The [DER-19 minimal-chain audit](der_19/evidence/minimal_chain/13_slices_and_dag_verification.md)
+The [DER-19 minimal-chain audit](der_19_evidence_minimal_chain_13_slices_and_dag_verification.md)
 is the preserved Campaign 3 Stage B report. Its ten internal links to the old
 source layout and its counts belong to that historical report. Use the
 current claim and receipt paths in the ledger below for present-day checks.
@@ -81,4 +81,4 @@ Across `321` tracked files in `dag/derivations/01_pregenesis/` (prior to adding 
 
 This folder is the primary home for **522** DAG claims (`DERIVED`: 405, `IMAGINED`: 10, `OWED`: 107; status breakdown: `DERIVED_CONDITIONALLY`: 4, `DISCHARGED_PROOF_OBLIGATION`: 63, `LEAN4_AND_RUST_VERIFIED`: 398, `LEAN4_VERIFIED`: 2, `OPEN_PROOF_OBLIGATION`: 35, `PLANNED_STAGE`: 10, `PRICED_PROOF_OBLIGATION`: 5, `RUST_VERIFIED`: 1, `SUPPLIED_HOST_TERMS`: 3, `UNFREEZING_CHOICE`: 1) and is referenced by **524** total DAG claims.
 
-To keep this folder overview fast to scan while providing the complete five-question canonical derivation record (statement and `holds_on` terms, typed input edges, constructive argument or discharging result, Lean/Rust verification and receipts, and conditional/open/discharged scope) for every claim, see the companion ledger [`CLAIM_LEDGER.md`](CLAIM_LEDGER.md).
+To keep this folder overview fast to scan while providing the complete five-question canonical derivation record (statement and `holds_on` terms, typed input edges, constructive argument or discharging result, Lean/Rust verification and receipts, and conditional/open/discharged scope) for every claim, see the companion ledger [`CLAIM_LEDGER.md`](claim_ledger.md).

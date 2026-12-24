@@ -16,7 +16,7 @@ lean_module: "WitnessedDifference.PolicyObserverAdapter"
 lean_theorems:
   - "WitnessedDifference.PolicyObserverAdapter.lowerBound_reindex_iff"
   - "WitnessedDifference.PolicyObserverAdapter.infimum_reindex_iff"
-rust_oracle: "code/rust/src/wdp_genesis_bridges/policy_adapter.rs"
+rust_oracle: "code/rust/wdp/genesis_bridges/policy_adapter.rs"
 test_tiers:
   unit: "code/rust/tests/port/genesis_bridges.rs"
   integration: "code/rust/tests/port/genesis_bridges.rs"

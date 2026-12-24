@@ -2,7 +2,7 @@
   {
     "id": "E-PRES",
     "statement": "Each engine case presents a function by generators, a derivation table and relations, not by the function itself; that the presentation is realized by the intended real function is supplied. The engine reproduces the flags of 12 of the 27 Python checks from hand-derived derivative tables.",
-    "source": "code/rust/src/classical_action_wave/cases.rs; evidence/classical_action_wave/checks/classical_action_wave_check.py",
+    "source": "code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/cases.rs; ../../classical_action_wave/checks/classical_action_wave_check.py",
     "coda_layer": "CS",
     "budget": null,
     "mark": "OPEN",
@@ -12,7 +12,7 @@
   {
     "id": "E-NOTPORTED",
     "statement": "Scope exclusion: 15 of the 27 Python checks are not reproduced by this engine (listed in lib.rs with reasons): identity_1d, identity_3d (arbitrary functions, in Lean), the two *_density_is_path_integral_2_6 checks (integrals), composed_time_chain_rule (arbitrary functions), the two spreading_gaussian_* checks (complex square root, absolute value), the four step_* checks (sp.solve), the two Example 3.7 reflection-branch checks (trigonometric sum-to-product), the two quaternion_* checks (quaternions).",
-    "source": "evidence/classical_action_wave/checks/classical_action_wave_check.py",
+    "source": "../../classical_action_wave/checks/classical_action_wave_check.py",
     "coda_layer": null,
     "budget": null,
     "mark": "OPEN",

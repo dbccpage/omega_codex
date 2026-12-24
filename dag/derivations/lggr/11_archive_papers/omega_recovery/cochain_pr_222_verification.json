@@ -27,7 +27,7 @@
   "new_derivation_nodes": 0,
   "new_dependency_edges": 4,
   "native": {
-    "receipt": "docs/gated_execution_receipts/current/test_lggr_cochain_recovery.json",
+    "receipt": "../../../integration/verification/evidence/gated_execution_receipts/current/test_lggr_cochain_recovery.json",
     "executed_commit": "dbf2a57f018681e45b9e9a05c3e04ca92c3418a6",
     "result": "PASS",
     "tests": 2,
@@ -69,7 +69,7 @@
       "match": true
     },
     {
-      "filename": "atlas/atlas_claim_ledger.md",
+      "filename": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
       "sha": "823b346aeef305b2eeb859246dfcc2a7c2b70170",
       "status": "modified",
       "local_git_blob": "823b346aeef305b2eeb859246dfcc2a7c2b70170",
@@ -111,7 +111,7 @@
       "match": true
     },
     {
-      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/CochainRecovery.lean",
+      "filename": "fm/lean/Derivations/Studies/N06Wdp/LggrCochainRecovery/CochainRecovery.lean",
       "sha": "f40f8dde6e917d9ab457326da277b6479559a4a1",
       "status": "added",
       "local_git_blob": "f40f8dde6e917d9ab457326da277b6479559a4a1",
@@ -132,14 +132,14 @@
       "match": true
     },
     {
-      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/RationalCycle.lean",
+      "filename": "fm/lean/Math/AlgebraicTopology/RationalCycle.lean",
       "sha": "1167896df5596fc439769d51cd9150ac36f98100",
       "status": "added",
       "local_git_blob": "1167896df5596fc439769d51cd9150ac36f98100",
       "match": true
     },
     {
-      "filename": "dag/derivations/06_wdp/lggr_cochain_recovery/RationalForest.lean",
+      "filename": "fm/lean/Math/AlgebraicTopology/RationalForest.lean",
       "sha": "6bcf521741c6fc2e927a666d462759f8d5262b29",
       "status": "added",
       "local_git_blob": "6bcf521741c6fc2e927a666d462759f8d5262b29",
@@ -650,14 +650,14 @@
       "match": true
     },
     {
-      "filename": "docs/gated_execution_receipts/current/test_lggr_cochain_recovery.json",
+      "filename": "../../../integration/verification/evidence/gated_execution_receipts/current/test_lggr_cochain_recovery.json",
       "sha": "4dbe14550d07b279818a2700ae4033041d649134",
       "status": "added",
       "local_git_blob": "4dbe14550d07b279818a2700ae4033041d649134",
       "match": true
     },
     {
-      "filename": "docs/gated_execution_receipts/test_lggr_cochain_recovery.json",
+      "filename": "../../../integration/verification/evidence/gated_execution_receipts/test_lggr_cochain_recovery.json",
       "sha": "eb3da8e810d222e8bfd1488b4904c7d7ae00b2c9",
       "status": "added",
       "local_git_blob": "eb3da8e810d222e8bfd1488b4904c7d7ae00b2c9",

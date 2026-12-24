@@ -15,7 +15,7 @@ lean_module: "WitnessedDifference.Difference"
 lean_theorems:
   - "WitnessedDifference.PrimitiveDifference.parity_left"
   - "WitnessedDifference.PrimitiveDifference.parity_right"
-rust_oracle: "code/rust/src/wdp/chapters/ch01_admitted_cut.rs"
+rust_oracle: "code/rust/wdp/chapters/ch01_admitted_cut.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"

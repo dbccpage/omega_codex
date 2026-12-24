@@ -12,7 +12,7 @@ Relative links inside them still name the previous layout (`sources/…`, `READM
 | `fugu_cross_incidence_identity.txt` | `50ce4786f1e98511b3072c76c9b04f36a7f91599d7fc0d4aed12160a7d87f034` | Later note on cross-incidence sameness. The incidence-identity note records this hash. |
 | `contrast_and_reciprocity_discussion.md` | `82a1b84d7b02661d80ee7b634dffeef8c53f1468d174f9cb1795da787df57492` | Discussion record of 2026-11-13. It includes a normalized copy of the bounded response, which the record itself says is not a byte-for-byte attachment. |
 | `readme_as_received.md` | `2290db1f0ca0b22fc8066b43246e08b64f25bccadd484d04ba457cf48c6609e4` | The paper's previous README. |
-| `provenance.json` | `a1317b6078cdbde29da0423d00d4b3520f7ec618366413d7c1429f1a2dade4a4` | Machine-readable provenance. Its `snapshot` field names `atlas/archive/010_mark_i_mark_ii_witness/original/mark_semantics_note.md`. The bytes it hashed are `mark_semantics_note.md` in this folder. |
+| `provenance.json` | `a1317b6078cdbde29da0423d00d4b3520f7ec618366413d7c1429f1a2dade4a4` | Machine-readable provenance. Its `snapshot` field names `dag/derivations/integration/mark_i_mark_ii_witness/original/mark_semantics_note.md`. The bytes it hashed are `mark_semantics_note.md` in this folder. |
 
 `provenance.json` sets `authority_effect` to `NONE`, `new_nodes` to an empty list, and the historical registry verdict to `SKIP` / `prose_only`. This layer does not change that record.
 

@@ -57,13 +57,13 @@ In accordance with strict constructive principles:
   - `HilbertWalk.Rationals.qrel_equivalence`
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- `code/rust/src/finite_probability/finite_valuation.rs`:
+- `code/rust/math/finite_probability/finite_valuation.rs`:
   - `BooleanValuation::try_new`
-- `code/rust/src/finite_probability/signed_representation.rs`:
+- `code/rust/math/finite_probability/signed_representation.rs`:
   - `SignedValuation::from_weights`
-- `code/rust/src/finite_probability/local_deterministic.rs`:
+- `code/rust/math/finite_probability/local_deterministic.rs`:
   - `binary_local_vertices`
-- `code/rust/src/finite_probability/marginal_compatibility.rs`:
+- `code/rust/math/finite_probability/marginal_compatibility.rs`:
   - `MarginalScenario::validate_probabilities`
 
 ### Independent Python Verification
@@ -86,5 +86,5 @@ In accordance with strict constructive principles:
   - `lean4/HilbertWalkRationals.lean`
   - `lean4/BooleanValuationVsSimplex.lean`
   - `lean4/PositivePairMass.lean`
-  - `code/rust/src/finite_probability/finite_valuation.rs`
+  - `code/rust/math/finite_probability/finite_valuation.rs`
   - `dag/derivations/22_implementation_sibling/checks/tfq-0171.py`

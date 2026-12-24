@@ -551,7 +551,7 @@
       "repository": "anomalon",
       "source": "lean4/ConfluenceFlip.lean",
       "sha256": "34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/ConfluenceFlip.lean",
+      "research_path": "../../../../../fm/lean/Math/Computability/ConfluenceFlip.lean",
       "copied": true
     },
     {
@@ -572,35 +572,35 @@
       "repository": "anomalon",
       "source": "lean4/ExactRat.lean",
       "sha256": "1912213af10f74b3687d3d78d04bb4b5b031aad25710c4a02713e99f700c50cf",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/ExactRat.lean",
+      "research_path": "../../../../../fm/lean/Math/Algebra/ExactRat.lean",
       "copied": true
     },
     {
       "repository": "anomalon",
       "source": "lean4/ExactRat/Basic.lean",
       "sha256": "0589343819d4cef8a4e6f73e3446337e7169d52868382582152aa112d10abd27",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/ExactRat/Basic.lean",
+      "research_path": "../../../../../fm/lean/Math/Algebra/ExactRat/Basic.lean",
       "copied": true
     },
     {
       "repository": "anomalon",
       "source": "lean4/ExactRat/Laws.lean",
       "sha256": "f2a045283f58a01b2ff134fc7f87e53be04e04feac09a991942448fe7a76427c",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/ExactRat/Laws.lean",
+      "research_path": "../../../../../fm/lean/Math/Algebra/ExactRat/Laws.lean",
       "copied": true
     },
     {
       "repository": "anomalon",
       "source": "lean4/ExactRat/Linear.lean",
       "sha256": "97c308cfdd71e145fe15617787cebbf5cac780048d9c5be64828c1f87b4ad373",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/ExactRat/Linear.lean",
+      "research_path": "../../../../../fm/lean/Math/Algebra/ExactRat/Linear.lean",
       "copied": true
     },
     {
       "repository": "anomalon",
       "source": "lean4/ExactRat/Poly.lean",
       "sha256": "26721952f7165470a23590b9e824b6bdc361170ea0fb920e23fa576dd2781432",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/ExactRat/Poly.lean",
+      "research_path": "../../../../../fm/lean/Math/Algebra/ExactRat/Poly.lean",
       "copied": true
     },
     {
@@ -635,7 +635,7 @@
       "repository": "anomalon",
       "source": "lean4/FidelityAdequacy.lean",
       "sha256": "7aafb24c08769aecd7aa0b407307b6ff367c00500e8762ccfa4f2f6a5e1f5aa5",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/FidelityAdequacy.lean",
+      "research_path": "../../../../../fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/FidelityAdequacy.lean",
       "copied": true
     },
     {
@@ -656,7 +656,7 @@
       "repository": "anomalon",
       "source": "lean4/GrammarDepthCeiling.lean",
       "sha256": "eb8e353420d8a745725b8fa22fbdccb6f27e78f8fbb1efba02f08f7932f3f62a",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/GrammarDepthCeiling.lean",
+      "research_path": "../../../../../fm/lean/Aleph/0.8.4.1.1.GrammarDepthCeiling.lean",
       "copied": true
     },
     {
@@ -740,7 +740,7 @@
       "repository": "anomalon",
       "source": "lean4/NormalFormsCore.lean",
       "sha256": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/NormalFormsCore.lean",
+      "research_path": "../../../../../atlas/ANA-005-SMPLX/000_normal_forms/lean4/NormalFormsCore.lean",
       "copied": true
     },
     {
@@ -775,7 +775,7 @@
       "repository": "anomalon",
       "source": "lean4/SLevel.lean",
       "sha256": "4fededd39a87ef2d5a38db30305fcdb7f86e56c45269cbbeec0ed2f68eb3db88",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/SLevel.lean",
+      "research_path": "../../../../../fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/SLevel.lean",
       "copied": true
     },
     {
@@ -887,21 +887,21 @@
       "repository": "anomalon",
       "source": "lean4/quantum_mechanics/C750Definitions.lean",
       "sha256": "ec4b5008fc003236e4e42f326f6b8b34556cadd4c9b79fc95664b630d8f417c6",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/C750Definitions.lean",
+      "research_path": "../../../../../fm/lean/Math/QuantumInfo/C750Definitions.lean",
       "copied": true
     },
     {
       "repository": "anomalon",
       "source": "lean4/quantum_mechanics/C750Purity.lean",
       "sha256": "43bbd574a2d674e3f7938943da4fd1f0f04a87a003a2560776c4fafaf930b471",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/C750Purity.lean",
+      "research_path": "../../../../../fm/lean/Math/QuantumInfo/C750Purity.lean",
       "copied": true
     },
     {
       "repository": "anomalon",
       "source": "lean4/quantum_mechanics/C750Reduction.lean",
       "sha256": "ce9554012ab905acc827cf58f7c4487724e54096bc6e1f2dfb7f953887e43f93",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/C750Reduction.lean",
+      "research_path": "../../../../../fm/lean/Math/QuantumInfo/C750Reduction.lean",
       "copied": true
     },
     {
@@ -929,7 +929,7 @@
       "repository": "anomalon",
       "source": "lean4/research_programs/higher_category_theory/Bicategory.lean",
       "sha256": "d4fbee0e7ce6288cfbde7042569ebd06401e4cb9200885ebe20017ae607b8a62",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Bicategory.lean",
+      "research_path": "../../../../../fm/lean/Math/CategoryTheory/Bicategory.lean",
       "copied": true
     },
     {
@@ -964,7 +964,7 @@
       "repository": "anomalon",
       "source": "lean4/research_programs/higher_category_theory/DGCategory.lean",
       "sha256": "2db5ed1fcd3e5e8c314383e24d4261dedd8ac26c7e29fcc7180e8acdf7efbfe9",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/DGCategory.lean",
+      "research_path": "../../../../../fm/lean/Math/CategoryTheory/DGCategory.lean",
       "copied": true
     },
     {
@@ -978,7 +978,7 @@
       "repository": "anomalon",
       "source": "lean4/research_programs/higher_category_theory/DerivedCategory.lean",
       "sha256": "4a411cc41b32f12f333e451895bfc8aea861d3cf5dda9b8e1563235b8f9c37d9",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/DerivedCategory.lean",
+      "research_path": "../../../../../fm/lean/Math/CategoryTheory/DerivedCategory.lean",
       "copied": true
     },
     {
@@ -999,14 +999,14 @@
       "repository": "anomalon",
       "source": "lean4/research_programs/higher_category_theory/HigherFunctor.lean",
       "sha256": "ce048f51b0fde6fb1e5e578f8bf76a4219feb29d114a48ce8eed6605037f19ea",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/HigherFunctor.lean",
+      "research_path": "../../../../../fm/lean/Math/CategoryTheory/HigherFunctor.lean",
       "copied": true
     },
     {
       "repository": "anomalon",
       "source": "lean4/research_programs/higher_category_theory/HigherNaturalTransformation.lean",
       "sha256": "1da9a426a8285ad612f032f69a4ea567608575da76f661d98875cb915069c18c",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/HigherNaturalTransformation.lean",
+      "research_path": "../../../../../fm/lean/Math/CategoryTheory/HigherNaturalTransformation.lean",
       "copied": true
     },
     {
@@ -1027,7 +1027,7 @@
       "repository": "anomalon",
       "source": "lean4/research_programs/higher_category_theory/Monoidal.lean",
       "sha256": "63847acd16dfff482a97d97ff4734e14537d8546fa852828ef7e9d7d5f611554",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Monoidal.lean",
+      "research_path": "../../../../../fm/lean/Math/CategoryTheory/Monoidal.lean",
       "copied": true
     },
     {
@@ -1041,7 +1041,7 @@
       "repository": "anomalon",
       "source": "lean4/research_programs/higher_category_theory/Regression.lean",
       "sha256": "eb10852868d314ee3143ed9cd9e7374015e59de9fd94d0a203afadc0a4c90120",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Regression.lean",
+      "research_path": "../../../../../fm/lean/Math/CategoryTheory/Regression.lean",
       "copied": true
     },
     {
@@ -1069,14 +1069,14 @@
       "repository": "anomalon",
       "source": "lean4/research_programs/higher_category_theory/Triangulated.lean",
       "sha256": "d943958f408d9f86522238555d1c67166bf838fd8edd703bcf215cf9630fd501",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/Triangulated.lean",
+      "research_path": "../../../../../fm/lean/Math/CategoryTheory/Triangulated.lean",
       "copied": true
     },
     {
       "repository": "anomalon",
       "source": "lean4/research_programs/higher_category_theory/TwoCategory.lean",
       "sha256": "670e4493baa6345a265ec54a489e096b6839d070a773c7c16e8d120811fbc271",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/research_programs/higher_category_theory/TwoCategory.lean",
+      "research_path": "../../../../../fm/lean/Math/CategoryTheory/TwoCategory.lean",
       "copied": true
     },
     {
@@ -1454,7 +1454,7 @@
       "repository": "anomalon",
       "source": "lean4/research_programs/normal_forms/BQNF.lean",
       "sha256": "655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/research_programs/normal_forms/BQNF.lean",
+      "research_path": "../../../../../atlas/ANA-005-SMPLX/000_normal_forms/lean4/SimplexNf/ExternalBqnf.lean",
       "copied": true
     },
     {
@@ -1496,35 +1496,35 @@
       "repository": "anomalon",
       "source": "lean4/research_programs/woland/ConcreteHintDPO.lean",
       "sha256": "c19b44ebc34e99eae57a5fdaa5172a29dff1cf9466928ed14ac89f8adadf3dfb",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcreteHintDPO.lean",
+      "research_path": "../../../../../fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean",
       "copied": true
     },
     {
       "repository": "anomalon",
       "source": "lean4/research_programs/woland/ConcretePromptRewrite.lean",
       "sha256": "9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ConcretePromptRewrite.lean",
+      "research_path": "../../../../../fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean",
       "copied": true
     },
     {
       "repository": "anomalon",
       "source": "lean4/research_programs/woland/ExplicitGraftLaws.lean",
       "sha256": "1ce2525f64009e0a44cefbc16a36719a7e50c48d6d511bad54bf9e6004128990",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitGraftLaws.lean",
+      "research_path": "../../../../../fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean",
       "copied": true
     },
     {
       "repository": "anomalon",
       "source": "lean4/research_programs/woland/ExplicitInputAction.lean",
       "sha256": "195a6938d62120ee3891ce6193fa57f6783e395530fedba9e238343768e27d70",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ExplicitInputAction.lean",
+      "research_path": "../../../../../fm/lean/Math/CategoryTheory/ExplicitInputAction.lean",
       "copied": true
     },
     {
       "repository": "anomalon",
       "source": "lean4/research_programs/woland/GateIdeal.lean",
       "sha256": "502c29a079f2392e45a227407cf294c8e2eef41641ff174c77c8807c3181e35b",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/GateIdeal.lean",
+      "research_path": "../../../../../fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean",
       "copied": true
     },
     {
@@ -1538,28 +1538,28 @@
       "repository": "anomalon",
       "source": "lean4/research_programs/woland/PlanarTree.lean",
       "sha256": "fcc2a3d5a2f56b04e07e69e5afa1c55a01446d316a2ebcc15ac142c480b4332d",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/PlanarTree.lean",
+      "research_path": "../../../../../fm/lean/Math/CategoryTheory/PlanarTree.lean",
       "copied": true
     },
     {
       "repository": "anomalon",
       "source": "lean4/research_programs/woland/ProtectedRewrite.lean",
       "sha256": "2ed294751b426f470e0a4f8a511a6557673d8ebfe0651b3af1b5bce59ca03b68",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/ProtectedRewrite.lean",
+      "research_path": "../../../../../fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean",
       "copied": true
     },
     {
       "repository": "anomalon",
       "source": "lean4/research_programs/woland/SlotSelection.lean",
       "sha256": "9c89c489c62a85c3a7cd70485d79ae952bf81237f5acccc5a823dce4a8176ce6",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SlotSelection.lean",
+      "research_path": "../../../../../fm/lean/Math/CategoryTheory/SlotSelection.lean",
       "copied": true
     },
     {
       "repository": "anomalon",
       "source": "lean4/research_programs/woland/SymmetricGateQuotient.lean",
       "sha256": "8710d95814efec77fa6a4ce30537c6ea489e323aa390c4924f741f04c50cc837",
-      "research_path": "research/recovered_sources/external_sources/anomalon/lean4/research_programs/woland/SymmetricGateQuotient.lean",
+      "research_path": "../../../../../fm/lean/Math/CategoryTheory/SymmetricGateQuotient.lean",
       "copied": true
     },
     {
@@ -1755,7 +1755,7 @@
       "repository": "proposal_fidelity_protocol_pfp",
       "source": "papers/002_l1_native_cohomology/lean4/l1c_general_certificate.lean",
       "sha256": "525ed2de5d841e32e5e68fbeba4aa2449603b60de6c61b7c02bf99472da098fa",
-      "research_path": "research/recovered_sources/l1_native_cohomology/l1c_general_certificate.lean",
+      "research_path": "../../../../../fm/lean/Math/AlgebraicTopology/L1cGeneralCertificate.lean",
       "copied": false
     },
     {
@@ -1804,7 +1804,7 @@
       "repository": "proposal_fidelity_protocol_pfp",
       "source": "papers/002_l1_native_cohomology/lean4/l1c_t03_weak_duality.lean",
       "sha256": "e224ec2cbb86e04e5273fe4cc0c878ebc318b0f47bbaca9766db3ef79ace78db",
-      "research_path": "research/recovered_sources/l1_native_cohomology/l1c_t03_weak_duality.lean",
+      "research_path": "../../../../../fm/lean/Math/AlgebraicTopology/L1cT03WeakDuality.lean",
       "copied": false
     },
     {
@@ -1923,7 +1923,7 @@
       "repository": "proposal_fidelity_protocol_pfp",
       "source": "papers/004_degree_wise_dsl/lean4/DegreeSeparation.lean",
       "sha256": "b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc",
-      "research_path": "research/recovered_sources/papers_lean_recovery/004_degree_wise_dsl/lean4/DegreeSeparation.lean",
+      "research_path": "../../../../../fm/lean/Math/AlgebraicTopology/DegreeSeparation.lean",
       "copied": false
     },
     {

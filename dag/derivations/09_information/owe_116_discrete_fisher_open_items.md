@@ -52,7 +52,7 @@ A condition stated in the node: supplying a limit, a continuum identity, or the 
 
 ## §3. What Would Discharge It
 
-The node gives an explicit discharge for item 1 only: the exact quotations of eqs. (31) and (52) recorded in `docs/wdp_discrete_fisher.md`.
+The node gives an explicit discharge for item 1 only: the exact quotations of eqs. (31) and (52) recorded in `../06_wdp/notes/wdp_discrete_fisher.md`.
 
 For the other items the node states what is missing; a discharge would be the missing object itself:
 
@@ -76,7 +76,7 @@ Edges:
 
 ## §5. Source Provenance and Differences from the Source
 
-Recorded in the node: the source is L. Smolin, arXiv:1506.02938 v1, eqs. (31) and (52), with eqs. 6 to 9 for the particle form. The record of what was read is `docs/wdp_discrete_fisher.md`. This node has no legacy-repository source; it was created with DER-336 in the study "Three action principles, one witness?" of 2026-11-12.
+Recorded in the node: the source is L. Smolin, arXiv:1506.02938 v1, eqs. (31) and (52), with eqs. 6 to 9 for the particle form. The record of what was read is `../06_wdp/notes/wdp_discrete_fisher.md`. This node has no legacy-repository source; it was created with DER-336 in the study "Three action principles, one witness?" of 2026-11-12.
 
 ## §6. Limits and What Is Not Claimed
 

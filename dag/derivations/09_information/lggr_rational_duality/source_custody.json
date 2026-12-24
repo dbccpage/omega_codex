@@ -8,7 +8,7 @@
       "sha256": "19e5ab3896d9e5bc69031a2c15ad54ce87f6f0e4a2410df7da93dd5a4cf2afd2"
     },
     {
-      "source": "code/rust/src/lib.rs",
+      "source": "code/rust/lib.rs",
       "destination": "dag/derivations/09_information/lggr_rational_duality/source/rust/lib.rs",
       "sha256": "2a23ebc465ac45584bbdf1aebe9ee8dc7cc5365547f13dee77f2dd371ed9b55a"
     }

@@ -21,5 +21,5 @@ Applying the map twice cancels the two XOR copies of f(x). A permutation matrix 
 
 ## Evidence
 
-[Combined source and derivation](../../../experiments/computation/from_first_mark_to_quantum_computing.md#5-reversible-classical-gates-meet-an-admitted-quantum-model).
+[Combined source and derivation](../../../atlas/ANA-670-MARK-TO-COMPUTATION/papers/from_first_mark_to_quantum_computing_frozen.md#5-reversible-classical-gates-meet-an-admitted-quantum-model).
 This proof sketch awaits independent replay or Lean formalization. No new Lean theorem or execution receipt is claimed by this paper.

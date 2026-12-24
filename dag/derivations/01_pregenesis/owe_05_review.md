@@ -32,8 +32,8 @@ The first two requests per provider used [the combined brief](first_things_scena
 Build or run the Rust client below. Substitute the path of a local credential file and a fresh destination outside the repository. Replace `floor_review_prompt.md` with `extension_review_prompt.md` to replay the second part. These commands make paid API requests. Credentials are read in the client and sent to the respective provider over HTTPS. The receipts omit credential paths and private reasoning text.
 
 ```powershell
-cargo run --offline --locked --manifest-path code/rust/src/tools/first_things_review/Cargo.toml --bin first_things_review -- anthropic "<LOCAL_ENV>" claude-fable-5-2 dag/derivations/01_pregenesis/owe_05/floor_review_prompt.md "<FRESH_FABLE_RECEIPT>" 128000 medium
-cargo run --offline --locked --manifest-path code/rust/src/tools/first_things_review/Cargo.toml --bin first_things_review -- openai "<LOCAL_ENV>" gpt-5.3-codex dag/derivations/01_pregenesis/owe_05/floor_review_prompt.md "<FRESH_CODEX_RECEIPT>" 128000 high
+cargo run --offline --locked --manifest-path code/rust/tools/first_things_review/Cargo.toml --bin first_things_review -- anthropic "<LOCAL_ENV>" claude-fable-5-2 dag/derivations/01_pregenesis/owe_05_floor_review_prompt.md "<FRESH_FABLE_RECEIPT>" 128000 medium
+cargo run --offline --locked --manifest-path code/rust/tools/first_things_review/Cargo.toml --bin first_things_review -- openai "<LOCAL_ENV>" gpt-5.3-codex dag/derivations/01_pregenesis/owe_05_floor_review_prompt.md "<FRESH_CODEX_RECEIPT>" 128000 high
 ```
 
 [Rust review client](../../../../code/rust/tools/first_things_review/main.rs) · [Claude model specification](https://platform.claude.com/docs/en/models/fable-5-2/overview) · [Codex model specification](https://developers.openai.com/api/docs/models/gpt-5.3-codex).

@@ -17,7 +17,7 @@ ledger_rows:
   - "N05"
 lean_module: "WitnessedDifference.MorphismClasses"
 lean_file: "fm/lean/Math/WitnessedDifference/MorphismClasses.lean"
-receipt: "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_morphism_classes_verification.json"
+receipt: "dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_morphism_classes_verification.json"
 lean_theorems:
   - "not_both"
   - "injective_of_ne"
@@ -54,12 +54,12 @@ lean_theorems:
   - "d2_initial_iff_P_E_cell"
   - "s2_no_hom_iff_P_E_cell"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
-  - "code/rust/checks/checks_g08/src/bin/check_morphism_classes.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g08/bin/check_morphism_classes.rs"
   - "code/rust/checks/checks_g08/tests/test_check_morphism_classes.rs"
   - "code/rust/checks/checks_g08/tests/test_morphism_classes_mutations.rs"
   - "code/rust/tests/spine/floor.rs"
-rust_oracle: "code/rust/src/spine/floor.rs"
+rust_oracle: "code/rust/math/information_theory/floor.rs"
 test_tiers:
   unit: "code/rust/tests/spine/floor.rs"
   integration: "code/rust/tests/spine/floor.rs"
@@ -78,7 +78,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Counterexamples / Excluded Scope** Under combined `(P, E, NE)`, targets like `D2` vs `S2` exclude mutual maps (`S2_not_P_E_into_D2`, `D2_not_P_NE_into_S2`, `not_initial_P_E_NE`), while `two_copies_not_unique` and `no_surjection_onto_three` refute alternative candidates across the remaining classes.
 
-- **Lean / Rust / Receipt Pointers** [MorphismClasses Lean](../../../fm/lean/Math/WitnessedDifference/MorphismClasses.lean) · [Lean receipt](evidence/lean_receipts/wdp_morphism_classes_verification.json) · [Rust primitive check](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs) · [Rust mutation tests](../../../code/rust/checks/checks_g08/tests/test_morphism_classes_mutations.rs) · [Rust spine floor tests](../../../code/rust/tests/spine/floor.rs)
+- **Lean / Rust / Receipt Pointers** [MorphismClasses Lean](../../../fm/lean/Math/WitnessedDifference/MorphismClasses.lean) · [Lean receipt](evidence_lean_receipts_wdp_morphism_classes_verification.json) · [Rust primitive check](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs) · [Rust mutation tests](../../../code/rust/checks/checks_g08/tests/test_morphism_classes_mutations.rs) · [Rust spine floor tests](../../../code/rust/tests/spine/floor.rs)
 
 countermodel: Requiring simultaneous edge and non-edge preservation `(P, E, NE)` renders `D2` and `S2` incompatible (`not_initial_P_E_NE`); similarly, `diagonal_candidate_not_pointed_into_D2` and `two_irrefl_copies_not_unique` fail point-preservation or uniqueness.
 
@@ -88,7 +88,7 @@ obstructs: Two-element initiality cannot survive arbitrary weakening or simultan
 
 ### 1.1 Scope, source and layer
 
-Node `DER-335` (`L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES`), bucket `DERIVED`, status `LEAN4_AND_PYTHON_VERIFIED`, DAG layer `1_PRE_SEAL_MARK_AND_TORSOR`. In `docs/codex_spine.md` it is a derived node of rung 1 (Floor).
+Node `DER-335` (`L57-MORPHISM-CLASSES-INITIALITY-OVER-32-CLASSES`), bucket `DERIVED`, status `LEAN4_AND_PYTHON_VERIFIED`, DAG layer `1_PRE_SEAL_MARK_AND_TORSOR`. In `../08_spine/codex_spine.md` it is a derived node of rung 1 (Floor).
 
 - **Layer of the claim**: formal distinctions only; none is an operational specification or a performed witnessing.
 - **Source**: Core-only reconstruction of 19L57G1 at revision `217130a61a1c591d42f746f7508ffa27b6f7b03b`, file `research/s9_obligations/lean/S9Obligations/MorphismClasses.lean`, claim registry unit L57-research-18. The module imports `WitnessedDifference.PointedInitiality` (DER-102).
@@ -150,7 +150,7 @@ Supplied in the statements themselves, without a catalog key:
 
 - **Module**: `WitnessedDifference.MorphismClasses`, file `fm/lean/Math/WitnessedDifference/MorphismClasses.lean`.
 - **Imports**: `WitnessedDifference.PointedInitiality`. No Mathlib.
-- **Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_morphism_classes_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
+- **Receipt**: `dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_morphism_classes_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
 - **Source hash in the receipt**: `5d3f6b92065efb8885b492b1577dced8fb21f9b1a31201e39877510fba4e41fa` (equal to the SHA-256 of the file when this paper was written).
 - **Theorems**: the receipt checks 34 theorems of the module; 34 are bound to this node in the DAG.
 

@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Single additions G6-G8 each fail to separate from an empty regime Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md (sha256 7fb55c20bcba), G6-G8. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): Single additions G6-G8 each fail to separate from an empty regime Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_2_mark_alone.md (sha256 7fb55c20bcba), G6-G8. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "43d9f1cb530d3f04ede57a4e43fb4b4c62abf0dfcb7b15fe638c3f3c7d387701",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

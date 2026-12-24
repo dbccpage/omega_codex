@@ -35,7 +35,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-11515 (exact zero-float Rust GF(q) irreducible-polynomial checks for q in {3,5,7,9,11,13,25,27,49} in code/rust/src/spine/information/phase_kernels/finite_field_gauss_norm.rs and core-Lean 4.33.0 module PhaseKernels.FiniteFieldGaussNorm). Covers legacy recovered claim mub_numbertheory-2/odd-prime-power-weil-sum-check (tfqm_pfprust_2026-11-11/mub_numbertheory-2.map.json): GF(q) built from explicit irreducible polynomials with psi(t) = zeta_p^{Tr(t)} in Z[zeta_p]/Phi_p, checking unitarity and nontriviality of psi, orthogonality within each family with norm q, |<v_{a,b}, v_{a',b'}>|^2 = q for a != a', |<e_y, v_{a,b}>|^2 = 1, and q + 1 families (with R-basis spanning after inverting q, e.g., in Q(zeta_p)).",
+  "statement": "Discharged by DER-11515 (exact zero-float Rust GF(q) irreducible-polynomial checks for q in {3,5,7,9,11,13,25,27,49} in code/rust/math/information_theory/information/phase_kernels/finite_field_gauss_norm.rs and core-Lean 4.33.0 module PhaseKernels.FiniteFieldGaussNorm). Covers legacy recovered claim mub_numbertheory-2/odd-prime-power-weil-sum-check (tfqm_pfprust_2026-11-11/mub_numbertheory-2.map.json): GF(q) built from explicit irreducible polynomials with psi(t) = zeta_p^{Tr(t)} in Z[zeta_p]/Phi_p, checking unitarity and nontriviality of psi, orthogonality within each family with norm q, |<v_{a,b}, v_{a',b'}>|^2 = q for a != a', |<e_y, v_{a,b}>|^2 = 1, and q + 1 families (with R-basis spanning after inverting q, e.g., in Q(zeta_p)).",
   "statement_sha256": "df58c00665d35898a0c422ed011c7552ef931d4605d5cb8091582908967f2457",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

@@ -3,7 +3,7 @@
 Directory: `booked_phase_round0`. This folder was rebuilt today after it was deleted from the laptop
 between sessions; there is now a local git snapshot. Lean 4.33.0, core only. Every theorem below
 depends on ⊆ {propext, Quot.sound}: no Classical.choice, sorry or native_decide (see
-`report/lean_axioms_all.txt`, `_choiccz.txt`, `_unitarity.txt`).
+`lean_axioms_all.txt`, `_choiccz.txt`, `_unitarity.txt`).
 
 ## Item 1: the normalised semantics bridge (`Normalised.lean`)
 `projEquivU_correct`. The procedure accepts iff a·run C1 = b·run C2 on all basis inputs and outputs,

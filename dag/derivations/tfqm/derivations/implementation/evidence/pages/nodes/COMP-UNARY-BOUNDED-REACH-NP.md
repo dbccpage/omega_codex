@@ -53,7 +53,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/tfq_2605_comp_unary_bounded_reach_np.md`
 
-- file: [dag/derivations/29_computation/tfq_2605_comp_unary_bounded_reach_np.md](../../../../../../dag/derivations/29_computation/tfq_2605_comp_unary_bounded_reach_np.md)
+- file: [dag/derivations/29_computation/tfq_2605_comp_unary_bounded_reach_np.md](../../../../../../29_computation/tfq_2605_comp_unary_bounded_reach_np.md)
 - sha256 (`lf-normalised`): `18f0b0c692ebef6f6fa4f339580865ad1f61ac8e77b92caaa0c9ba8e4e47a92b`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-2605

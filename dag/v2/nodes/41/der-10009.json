@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/nf/SnfRetirement/ExternalBqnf.lean",
+      "file": "fm/lean/NormalForms/SnfRetirement/ExternalBqnf.lean",
       "kind": "lean_decl",
       "module": "SnfRetirement.ExternalBqnf",
       "receipt_path": "dag/derivations/10_snf_retirement/evidence/lean_receipts/external_bqnf_verification.json",

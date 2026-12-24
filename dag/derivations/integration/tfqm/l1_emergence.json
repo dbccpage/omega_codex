@@ -28,7 +28,7 @@
       ],
       "statement": "Extensivity across disjoint replicas gives the weighted L1 gauges: a gauge with disjoint additivity and degree-1 homogeneity on each axis is a weighted L1, and it is the unweighted L1 when every unit vector has gauge 1 (DER-11040). The text of this node before 2026-11-17 said the two properties isolate L1 as the one such norm; its Lean file does not state that. L1 satisfies disjoint additivity and degree-1 homogeneity; squared L2 violates scaling and unsquared L2 violates disjoint additivity.",
       "lean": "fm/lean/WitnessedDifference/WdpBatch5.lean",
-      "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_batch5_verification.json"
+      "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch5_verification.json"
     },
     {
       "id": "TFQ-0353",
@@ -42,7 +42,7 @@
       ],
       "statement": "Under admitted observer hypotheses H1 through H5, edgewise weighted L1 emerges as the unique admissible difference aggregator. Under H1–H5, edgewise weighted L1 satisfies scaling and additivity, collapsing on orbit-constant weights.",
       "lean": "fm/lean/WitnessedDifference/WdpBatch8.lean",
-      "receipt": "dag/derivations/06_wdp/lean_receipts/wdp_batch8_verification.json"
+      "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch8_verification.json"
     }
   ],
   "records": [
@@ -102,9 +102,9 @@
       "python": [],
       "record_status": "SOURCE_RECORD",
       "rust": [
-        "code/rust/src/wdp/primitive_axiomatics.rs",
-        "code/rust/src/wdp/obstruction.rs",
-        "code/rust/src/wdp/phi1_coda_adapter.rs"
+        "code/rust/wdp/primitive_axiomatics.rs",
+        "code/rust/wdp/obstruction.rs",
+        "code/rust/wdp/phi1_coda_adapter.rs"
       ],
       "source_slice": "02",
       "stage": "L1_EMERGENCE",
@@ -135,7 +135,7 @@
       "python": [],
       "record_status": "OPEN_OBLIGATION",
       "rust": [
-        "code/rust/src/wdp/cochains.rs"
+        "code/rust/wdp/cochains.rs"
       ],
       "source_slice": "02",
       "stage": "L1_EMERGENCE",
@@ -168,8 +168,8 @@
       "python": [],
       "record_status": "SOURCE_RECORD",
       "rust": [
-        "code/rust/src/wdp/fenchel_duality.rs",
-        "code/rust/src/wdp/obstruction.rs"
+        "code/rust/wdp/fenchel_duality.rs",
+        "code/rust/wdp/obstruction.rs"
       ],
       "source_slice": "02",
       "stage": "L1_EMERGENCE",
@@ -200,7 +200,7 @@
       "python": [],
       "record_status": "OPEN_OBLIGATION",
       "rust": [
-        "code/rust/src/wdp/gauge_classification.rs"
+        "code/rust/wdp/gauge_classification.rs"
       ],
       "source_slice": "02",
       "stage": "L1_EMERGENCE",
@@ -221,9 +221,9 @@
       ],
       "id": "TFQ-0353",
       "lean4": [
-        "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean::WitnessedDifference.WdpBatch8.edgewise_weighted_l1_scaling_and_disjoint_additivity",
-        "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean::WitnessedDifference.WdpBatch8.orbit_constant_weights_collapse_to_unweighted_l1",
-        "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean::WitnessedDifference.WdpBatch8.gs000_counterexamples_ce1_to_ce5"
+        "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch8.lean::WitnessedDifference.WdpBatch8.edgewise_weighted_l1_scaling_and_disjoint_additivity",
+        "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch8.lean::WitnessedDifference.WdpBatch8.orbit_constant_weights_collapse_to_unweighted_l1",
+        "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch8.lean::WitnessedDifference.WdpBatch8.gs000_counterexamples_ce1_to_ce5"
       ],
       "local_id": "A02-034",
       "name": "Under admitted H1-H5, record an edgewise weighted l1 aggregate, orbit-constant weights, and",
@@ -237,7 +237,7 @@
       ],
       "record_status": "PROVED_LEAN",
       "rust": [
-        "code/rust/src/wdp/gauge_classification.rs"
+        "code/rust/wdp/gauge_classification.rs"
       ],
       "source_slice": "02",
       "stage": "L1_EMERGENCE",
@@ -273,7 +273,7 @@
       "python": [],
       "record_status": "GAP",
       "rust": [
-        "code/rust/src/wdp/obstruction.rs"
+        "code/rust/wdp/obstruction.rs"
       ],
       "source_slice": "02",
       "stage": "L1_EMERGENCE",
@@ -292,7 +292,7 @@
       ],
       "f004_refs": [
         "external:sha256:092d7c8bb16b66becac872e5e25f6a6be7203c240b36f25393d960fdec870e7b",
-        "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
+        "atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
         "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/five_outstanding_derivations.md"
       ],
       "id": "TFQ-0355",
@@ -340,7 +340,7 @@
       ],
       "record_status": "SOURCE_RECORD",
       "rust": [
-        "code/rust/src/wdp/gauge_classification.rs"
+        "code/rust/wdp/gauge_classification.rs"
       ],
       "source_slice": "02",
       "stage": "L1_EMERGENCE",
@@ -361,10 +361,10 @@
       ],
       "id": "TFQ-0357",
       "lean4": [
-        "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.l1_and_l2sq_disjoint_replica_additive",
-        "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.l1_degree_one_homogeneous",
-        "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.l2sq_fails_degree_one_homogeneity",
-        "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.unsquared_l2_fails_disjoint_additivity"
+        "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.l1_and_l2sq_disjoint_replica_additive",
+        "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.l1_degree_one_homogeneous",
+        "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.l2sq_fails_degree_one_homogeneity",
+        "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.unsquared_l2_fails_disjoint_additivity"
       ],
       "local_id": "A02-036",
       "name": "Record replica extensivity as a reason l1 appears, and keep squared l2",
@@ -376,7 +376,7 @@
       "python": [],
       "record_status": "PROVED_LEAN",
       "rust": [
-        "code/rust/src/wdp/gauge_classification.rs"
+        "code/rust/wdp/gauge_classification.rs"
       ],
       "source_slice": "02",
       "stage": "L1_EMERGENCE",
@@ -451,11 +451,11 @@
       "statement": "A finite cochain window (C0,C1,C2,d0,d1) with d1 d0 = 0 has quotient Q1 = C1/im(d0). Phi1([x]) is the quotient seminorm (min over potentials of the weighted l1 norm of x - d0 h). Gamma2 is the l1 norm of d1 applied to a minimizer, and R_cl = Gamma2/Phi1. Missing or ill-typed window data gives a typed NoRule refusal. Gamma2 here is a norm; QM_020 uses 'Gamma' for a set of residual sectors.",
       "source": [
         "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md#WDP-CH04-D02",
-        "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md:972"
+        "atlas/ANA-004-WDP/paper.md:972"
       ],
       "lean": [
-        "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gs001_replica_and_phi1_quotient_invariance",
-        "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_observer_h1_h5_cochain_flatness_and_wdp_window_mass_realification"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gs001_replica_and_phi1_quotient_invariance",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_observer_h1_h5_cochain_flatness_and_wdp_window_mass_realification"
       ],
       "rust": [
         "external:sha256:67f95afb329218e2db037b98e7b7d632e0ee073156f58a6c3b03ff9a386b4702::Cochain1",
@@ -503,9 +503,9 @@
         "atlas/projection_obstruction/coordinate_wise_additivity/coordinate_wise_additivity_claim_ledger.md#H1-H5"
       ],
       "lean": [
-        "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_observer_h1_h5_cochain_flatness_and_wdp_window_mass_realification",
-        "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.gs003_coordinate_l1_weighted_sum_and_orbit_collapse",
-        "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.gs003_coordinate_l1_weighted_sum_and_orbit_collapse"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_observer_h1_h5_cochain_flatness_and_wdp_window_mass_realification",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.gs003_coordinate_l1_weighted_sum_and_orbit_collapse",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.gs003_coordinate_l1_weighted_sum_and_orbit_collapse"
       ],
       "rust": [
         "external:sha256:97b89a12d973cc3fa80d33c83b782f78b54982645db2d58ab9c4ac58c98aed40::standard_l1",
@@ -550,13 +550,13 @@
         "fm/lean/Math/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean:255"
       ],
       "lean": [
-        "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gs000_edgewise_l1_and_symmetry_collapse",
-        "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gs000_edgewise_l1_weighted_anisotropy_and_l_inf_countermodels",
-        "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.gs003_coordinate_l1_weighted_sum_and_orbit_collapse",
-        "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.gs003_coordinate_l1_weighted_sum_and_orbit_collapse",
-        "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean::WitnessedDifference.WdpBatch8.edgewise_weighted_l1_scaling_and_disjoint_additivity",
-        "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean::WitnessedDifference.WdpBatch8.orbit_constant_weights_collapse_to_unweighted_l1",
-        "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean::WitnessedDifference.WdpBatch8.gs000_counterexamples_ce1_to_ce5"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gs000_edgewise_l1_and_symmetry_collapse",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gs000_edgewise_l1_weighted_anisotropy_and_l_inf_countermodels",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.gs003_coordinate_l1_weighted_sum_and_orbit_collapse",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.gs003_coordinate_l1_weighted_sum_and_orbit_collapse",
+        "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch8.lean::WitnessedDifference.WdpBatch8.edgewise_weighted_l1_scaling_and_disjoint_additivity",
+        "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch8.lean::WitnessedDifference.WdpBatch8.orbit_constant_weights_collapse_to_unweighted_l1",
+        "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch8.lean::WitnessedDifference.WdpBatch8.gs000_counterexamples_ce1_to_ce5"
       ],
       "rust": [
         "external:sha256:97b89a12d973cc3fa80d33c83b782f78b54982645db2d58ab9c4ac58c98aed40::standard_l1",
@@ -649,13 +649,13 @@
       "statement": "l1 appears when aggregation over independent replicas is required to be extensive. WDP 8.5 states that l2 is not excluded by this argument.",
       "source": [
         "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md#WDP-CH08-C01",
-        "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md:2598"
+        "atlas/ANA-004-WDP/paper.md:2598"
       ],
       "lean": [
-        "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gs001_replica_and_phi1_quotient_invariance",
-        "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gs001_and_wdp_ch08_replica_extensivity_vs_homogeneity",
-        "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.wdp_ch08_c01_replica_extensivity_homogeneity_and_l2_separation",
-        "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.wdp_ch08_c01_replica_extensivity_homogeneity_and_l2_separation",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gs001_replica_and_phi1_quotient_invariance",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gs001_and_wdp_ch08_replica_extensivity_vs_homogeneity",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.wdp_ch08_c01_replica_extensivity_homogeneity_and_l2_separation",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.wdp_ch08_c01_replica_extensivity_homogeneity_and_l2_separation",
         "fm/lean/Math/Analysis/L1ReplicaScale.lean::L1ReplicaScale.scaleSum",
         "fm/lean/Math/Analysis/L1ReplicaScale.lean::L1ReplicaScale.scaleSquares",
         "fm/lean/Math/Analysis/L1ReplicaScale.lean::L1ReplicaScale.sampleSum",
@@ -667,10 +667,10 @@
         "fm/lean/Math/Analysis/L1ReplicaScale.lean::L1ReplicaScale.sampleScaledSquares",
         "fm/lean/Math/Analysis/L1ReplicaScale.lean::L1ReplicaScale.sampleLinearScale",
         "fm/lean/Math/Analysis/L1ReplicaScale.lean::L1ReplicaScale.sampleScaledNeLinear",
-        "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.l1_and_l2sq_disjoint_replica_additive",
-        "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.l1_degree_one_homogeneous",
-        "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.l2sq_fails_degree_one_homogeneity",
-        "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.unsquared_l2_fails_disjoint_additivity"
+        "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.l1_and_l2sq_disjoint_replica_additive",
+        "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.l1_degree_one_homogeneous",
+        "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.l2sq_fails_degree_one_homogeneity",
+        "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.unsquared_l2_fails_disjoint_additivity"
       ],
       "rust": [
         "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche3_emergence_dynamics_heisenberg_and_qec_witness",
@@ -707,13 +707,13 @@
       "source_status": "WDP 8.2 declared mass; WDP-CH08-D01, P01, O01; 8.1 'matching before number'",
       "statement": "A declared mass m: W -> R>=0 on witnesses gives finite additivity by construction. With positive total mass the normalized cell values are nonnegative and sum to one (P01); atom-mass uniqueness holds on finite Boolean algebras (O01). WDP 8.1: plurality or number is not derived from one cut. WDP-CH09-N01: a finite witness valuation is not chance, frequency, or the Born rule.",
       "source": [
-        "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md:2520",
-        "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md:2541",
+        "atlas/ANA-004-WDP/paper.md:2520",
+        "atlas/ANA-004-WDP/paper.md:2541",
         "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md#WDP-CH08-P01"
       ],
       "lean": [
-        "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.sector_weights_sum_to_phi1",
-        "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_observer_h1_h5_cochain_flatness_and_wdp_window_mass_realification"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.sector_weights_sum_to_phi1",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_observer_h1_h5_cochain_flatness_and_wdp_window_mass_realification"
       ],
       "rust": [
         "external:sha256:10accdc18b88414a6a931a9e7fc887c41090315925cc258605a210ae3a97c286::try_from_weights",
@@ -755,8 +755,8 @@
         "external:sha256:0c0765fc5764c70a5288d29e18459286d32fe55a9848613a7092505ecd0e3526#O022a"
       ],
       "lean": [
-        "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gs001_replica_and_phi1_quotient_invariance",
-        "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gs001_replica_and_phi1_quotient_invariance",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed"
       ],
       "rust": [
         "external:sha256:0afca57b5b9d44930fdafc79b2199989c1617b63981a2718bcfd3960a957dfd0",
@@ -805,7 +805,7 @@
       ],
       "lean": [
         "fm/lean/Math/Imported/L1ObstructionFramework/LpGeneralCertificate.lean::general_finite_certificate_optimality",
-        "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed"
       ],
       "rust": [
         "external:sha256:67f95afb329218e2db037b98e7b7d632e0ee073156f58a6c3b03ff9a386b4702::DualWitnessCertificate",
@@ -844,8 +844,8 @@
         "external:sha256:fd65bc148e80462c1c467b0b5a483e5691a901b95d2789ac25425bb5da64eb19#C18"
       ],
       "lean": [
-        "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.qm093_cochain_d1_d0_zero",
-        "fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_observer_h1_h5_cochain_flatness_and_wdp_window_mass_realification"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.qm093_cochain_d1_d0_zero",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_observer_h1_h5_cochain_flatness_and_wdp_window_mass_realification"
       ],
       "rust": [
         "external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness",
@@ -885,7 +885,7 @@
       "status": "DERIVED_LEAN",
       "source": [
         "atlas/projection_obstruction/coordinate_wise_additivity/coordinate_wise_additivity_claim_ledger.md",
-        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "dag/derivation_dag_operads.binding.yaml"
       ]
     },
@@ -898,9 +898,9 @@
       "status": "GAP_NO_DERIVATION",
       "source": [
         "atlas/projection_obstruction/m_compatible_gauge_classification",
-        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "dag/derivation_dag_operads.binding.yaml",
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ]
     },
     {
@@ -911,10 +911,10 @@
       "output": "L1-WDP-CH08-C01-REPLICA-L1",
       "status": "DERIVED_LEAN",
       "source": [
-        "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md:2598",
-        "fm/lean/DerivationDagQMClosure.lean",
+        "atlas/ANA-004-WDP/paper.md:2598",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "dag/derivation_dag_operads.binding.yaml",
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ]
     },
     {
@@ -927,7 +927,7 @@
       "status": "GAP_NO_DERIVATION",
       "source": [
         "external:sha256:0c0765fc5764c70a5288d29e18459286d32fe55a9848613a7092505ecd0e3526#O022a",
-        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "dag/derivation_dag_operads.binding.yaml"
       ]
     },
@@ -941,7 +941,7 @@
       "status": "DERIVED_LEAN",
       "source": [
         "fm/lean/Math/Imported/L1ObstructionFramework/LpGeneralCertificate.lean:123",
-        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "dag/derivation_dag_operads.binding.yaml"
       ]
     },
@@ -954,9 +954,9 @@
       "output": "L1-RESIDUAL-SECTOR-WEIGHTS-DECLARED",
       "status": "DERIVED_LEAN",
       "source": [
-        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "dag/derivation_dag_operads.binding.yaml",
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ],
       "mechanism": "Sector weights sum to Phi_1 on any fixed minimizer r* (sector_weights_sum_to_phi1); unique sector weights on even cycles are conditional on a canonical minimizer or symmetry-orbit selector (even_cycle_sector_weights_require_selector)."
     },
@@ -969,7 +969,7 @@
       "status": "DERIVED_LEAN",
       "source": [
         "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md#WDP-CH08-P01",
-        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "dag/derivation_dag_operads.binding.yaml"
       ]
     },
@@ -984,7 +984,7 @@
       "status": "GAP_NO_DERIVATION",
       "source": [
         "external:sha256:39b240b2592290928123eb7f457c8e0ceacfb513a59042eba77418841a6bdb37::omega_codex/atlas/archive/finite_obstruction_calculus/conditional_density_lift_and_dual_witness_xi_functional/density_lift.md",
-        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "dag/derivation_dag_operads.binding.yaml"
       ]
     },
@@ -997,7 +997,7 @@
       "output": "L1-IMP-ORTHOGONAL-ADDITIVITY",
       "status": "GAP_NO_DERIVATION",
       "source": [
-        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "dag/derivation_dag_operads.binding.yaml"
       ]
     },
@@ -1010,7 +1010,7 @@
       "status": "COMPUTED",
       "source": [
         "external:sha256:a2f7562df5b5aeb03fb8dbd451d2007e85bf133ddf4d625c5b59f92b37ab489e#QM-093-C16",
-        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "dag/derivation_dag_operads.binding.yaml"
       ]
     },
@@ -1023,7 +1023,7 @@
       "status": "DERIVED_LEAN",
       "source": [
         "external:sha256:de93b23ad139457f3078b29a144f8f775421734fdf702c85dc6141e40049b71f#QM-120-C11",
-        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "dag/derivation_dag_operads.binding.yaml"
       ]
     },
@@ -1036,7 +1036,7 @@
       "status": "COMPUTED",
       "source": [
         "external:sha256:a1b05e0aea6beef6d9ccc993952ce0d4c00dc695716e48d1800112e2b77284f8#QM-090-C9",
-        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "dag/derivation_dag_operads.binding.yaml"
       ]
     },
@@ -1049,7 +1049,7 @@
       "status": "COMPUTED",
       "source": [
         "external:sha256:a2f7562df5b5aeb03fb8dbd451d2007e85bf133ddf4d625c5b59f92b37ab489e#QM-093-C16",
-        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "dag/derivation_dag_operads.binding.yaml"
       ]
     },
@@ -1063,7 +1063,7 @@
       "source": [
         "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md#WDP-CH04-D01",
         "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md#WDP-CH04-D02",
-        "fm/lean/DerivationDagQMClosure.lean",
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
         "dag/derivation_dag_operads.binding.yaml"
       ],
       "note": "The L1 segment restates the WDP degree-1 window definition; no new construction is claimed."
@@ -1079,7 +1079,7 @@
       "source": [
         "lean4/LggrFiniteResults.lean",
         "dag/derivation_dag_operads.binding.yaml",
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ]
     },
     {
@@ -1386,9 +1386,9 @@
     "SOURCE_RECORD": "a step the cited source records, or a fence label from a TFQ source slice; the DAG assigns it no derivation status"
   },
   "files": {
-    "fm/lean/DerivationDagQMClosure.lean": {
+    "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean": {
       "source_blob": "b5f92cab287081de20296363deccf49df65ad61e",
-      "destination": "fm/lean/DerivationDagQMClosure.lean",
+      "destination": "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
       "destination_blob": "b5f92cab287081de20296363deccf49df65ad61e"
     },
     "lean4/DerivationDagQMClosure.contract.score.yaml": {
@@ -1501,32 +1501,32 @@
       "destination": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_emergence.json",
       "destination_blob": "cbbcfcd9c1f5e72c5fb4d44bb9c764301d91d4c1"
     },
-    "code/rust/src/wdp/primitive_axiomatics.rs": {
+    "code/rust/wdp/primitive_axiomatics.rs": {
       "source_blob": "246b382d104fc2cc626d4a32b5575f0c17464ddc",
       "destination": "code/rust/src/tfqm_import/wdp/primitive_axiomatics.rs",
       "destination_blob": "246b382d104fc2cc626d4a32b5575f0c17464ddc"
     },
-    "code/rust/src/wdp/obstruction.rs": {
+    "code/rust/wdp/obstruction.rs": {
       "source_blob": "2e2691e6eb82cf34799f3f9921586ce2d67cc433",
       "destination": "code/rust/src/tfqm_import/wdp/obstruction.rs",
       "destination_blob": "2e2691e6eb82cf34799f3f9921586ce2d67cc433"
     },
-    "code/rust/src/wdp/phi1_coda_adapter.rs": {
+    "code/rust/wdp/phi1_coda_adapter.rs": {
       "source_blob": "6bd4e994e1486e7f4cab38a47d21a86267c942a4",
       "destination": "code/rust/src/tfqm_import/wdp/phi1_coda_adapter.rs",
       "destination_blob": "6bd4e994e1486e7f4cab38a47d21a86267c942a4"
     },
-    "code/rust/src/wdp/cochains.rs": {
+    "code/rust/wdp/cochains.rs": {
       "source_blob": "c4940c0db4431f8c89663dbf447e93a061087842",
       "destination": "code/rust/src/tfqm_import/wdp/cochains.rs",
       "destination_blob": "c4940c0db4431f8c89663dbf447e93a061087842"
     },
-    "code/rust/src/wdp/fenchel_duality.rs": {
+    "code/rust/wdp/fenchel_duality.rs": {
       "source_blob": "b706dcce5b5c6d459975f8af88a915ac6c85e71c",
       "destination": "code/rust/src/tfqm_import/wdp/fenchel_duality.rs",
       "destination_blob": "b706dcce5b5c6d459975f8af88a915ac6c85e71c"
     },
-    "code/rust/src/wdp/gauge_classification.rs": {
+    "code/rust/wdp/gauge_classification.rs": {
       "source_blob": "488ba9a0877cc749f329a7425b6b8df712835f8f",
       "destination": "code/rust/src/tfqm_import/wdp/gauge_classification.rs",
       "destination_blob": "488ba9a0877cc749f329a7425b6b8df712835f8f"
@@ -1594,7 +1594,7 @@
   },
   "lean": {
     "direct": [
-      "fm/lean/DerivationDagQMClosure.lean",
+      "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
       "fm/lean/Math/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean",
       "fm/lean/Math/Imported/L1ObstructionFramework/LpGeneralCertificate.lean",
       "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/WdpBatch5.lean",
@@ -1603,7 +1603,7 @@
       "fm/lean/Math/Analysis/L1SignedPermutationGauge.lean"
     ],
     "closure": [
-      "fm/lean/DerivationDagQMClosure.lean",
+      "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
       "fm/lean/Math/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean",
       "fm/lean/Math/Imported/CoordinateWiseAdditivity/PrimitiveDifference.lean",
       "fm/lean/Math/Imported/L1ObstructionFramework/LpCochains.lean",
@@ -1615,8 +1615,8 @@
       "fm/lean/Math/Analysis/L1SignedPermutationGauge.lean"
     ],
     "historical_path_bindings": {
-      "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean": "fm/lean/WitnessedDifference/WdpBatch8Rat.lean",
-      "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean": "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/WdpBatch5.lean"
+      "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch8.lean": "fm/lean/WitnessedDifference/WdpBatch8Rat.lean",
+      "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean": "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/WdpBatch5.lean"
     },
     "retained_receipts": [
       {

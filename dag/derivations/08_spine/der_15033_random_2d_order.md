@@ -4,7 +4,7 @@ Test 2 (`H_lorentz`, part 4 — exact finite positive) of the Hypothesis `H` rec
 
 ## 1. Record
 
-- **Lean 4.33.0 core module:** [`fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean`](../../../lean4/WitnessedDifference/LorentzSprinklingObstruction.lean) (`WitnessedDifference.LorentzSprinklingObstruction`).
+- **Lean 4.33.0 core module:** [`fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean`](../../../fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean) (`WitnessedDifference.LorentzSprinklingObstruction`).
 - **Primary theorems:**
   - `boost_preserves_rank_pairs` (explicit `(t, x)` coordinates) & `nullRescale_preserves_rank_pairs` (explicit `(u, v)` coordinates)
   - `relabel_bijection_preserves_relCount_and_dist`
@@ -12,7 +12,7 @@ Test 2 (`H_lorentz`, part 4 — exact finite positive) of the Hypothesis `H` rec
   - `random2d_expected_relCount_and_frac`
   - `random2d_exact_variance`
 - **Lean `#print axioms` scope:** `{propext, Quot.sound}` only (zero Mathlib, zero `sorry`, zero `Classical.choice`, zero `native_decide`).
-- **Executable finite replay:** [`code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs`](../../../code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs) (`enumerate_random_2d_order`, `rank_pair_of_events`, `audit_no_tie_grid_to_rank_fibres`) and [`code/rust/checks/checks_g07/tests/test_lorentz_sprinkling_obstruction.rs`](../../../code/rust/checks/checks_g07/tests/test_lorentz_sprinkling_obstruction.rs) (`der15033_random_2d_order_exhaustive_sn_enumeration_n2_to_n5`, `killed_semantic_mutations_and_typed_refusals`).
+- **Executable finite replay:** [`code/rust/math/information_theory/information/lorentz_sprinkling_obstruction.rs`](../../../code/rust/math/information_theory/information/lorentz_sprinkling_obstruction.rs) (`enumerate_random_2d_order`, `rank_pair_of_events`, `audit_no_tie_grid_to_rank_fibres`) and [`code/rust/checks/checks_g07/tests/test_lorentz_sprinkling_obstruction.rs`](../../../code/rust/checks/checks_g07/tests/test_lorentz_sprinkling_obstruction.rs) (`der15033_random_2d_order_exhaustive_sn_enumeration_n2_to_n5`, `killed_semantic_mutations_and_typed_refusals`).
 - **Statement mutations:** `M07_der15033_expected_mean_claims_biased` and `M08_der15033_variance_drops_overlap_term` in [`code/rust/checks/checks_g09/tests/test_lorentz_sprinkling_obstruction_mutations.rs`](../../../code/rust/checks/checks_g09/tests/test_lorentz_sprinkling_obstruction_mutations.rs) (2 mutated source files rejected by the compiler under `OMEGA_TEST_LEAN_MUTATIONS=1`).
 - **Executable finite no-tie grid-to-rank check:** `audit_no_tie_grid_to_rank_fibres` checks on `(A, B, N) in {(2,2,2), (3,3,2), (3,4,2), (3,3,3), (4,4,3)}` that restricting `(Fin A x Fin B)^N` to tuples with no repeated first or second coordinate partitions into equal fibres of exact size `C(A, N) * C(B, N)` over `S_N x S_N`, with discarded tie fraction `<= min(1, C(N, 2) * (1/A + 1/B))`; a general Lean proof remains proposed downstream development.
 - **Terms (`holds_on`):** `S0_lean_core_host` (`OWE-01`), over the finite carrier `S_N × S_N` (`(N!)^2` equal-weight permutation pairs `(σ, τ)`).

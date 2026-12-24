@@ -13,8 +13,8 @@ can repair it: some state stays off by at least ⌈3/2⌉ = 2 orders of magnitud
 | Artefact | Path | Check |
 |---|---|---|
 | Lean statements, 15 theorems, no `sorry` | [`lean4/Divergence.lean`](../../lean4/Divergence.lean) | `lean lean4/Divergence.lean` |
-| Rust crate, std-only, 12 tests | [`code/divergence`](../../code/divergence/src/lib.rs) | `cargo test --manifest-path code/divergence/Cargo.toml` |
-| Challenger report (JSON) | [`bin/divergence.rs`](../../code/divergence/src/bin/divergence.rs) | `cargo run --manifest-path code/divergence/Cargo.toml --bin divergence` |
+| Rust crate, std-only, 12 tests | [`code/divergence`](../../../../../../code/rust/divergence/lib.rs) | `cargo test --manifest-path code/divergence/Cargo.toml` |
+| Challenger report (JSON) | [`bin/divergence.rs`](../../../../../../code/rust/divergence/bin/divergence.rs) | `cargo run --manifest-path code/divergence/Cargo.toml --bin divergence` |
 
 Both checks run in [the Rust repository verifier](../../code/rust/src/bin/verify_repository/main.rs).
 
@@ -124,7 +124,7 @@ if all five privately doubt. One more actor with threshold 2 tips the room to 6/
 Axioms: only `propext`, `Classical.choice`, `Quot.sound` (choice used only to build the
 decoder in `zero_residual_iff`).
 
-**Rust** ([`code/divergence`](../../code/divergence/src/lib.rs), std-only, no dependencies).
+**Rust** ([`code/divergence`](../../../../../../code/rust/divergence/lib.rs), std-only, no dependencies).
 `Dag::validate` (ranges, acyclic, actors are sources), `evaluate`, `residuals`,
 `local_checks`, `descent` (decoder or collision certificate by bounded enumeration,
 `k^actors ≤ 2^22`), `irreducible` (⌈spread/2⌉), `normalize`, plus `kuran` and `bhw`

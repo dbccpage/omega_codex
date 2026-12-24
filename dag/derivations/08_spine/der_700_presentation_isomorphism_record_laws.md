@@ -14,8 +14,8 @@ parents:
 children:
   - "DER-701"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
-  - "code/rust/checks/checks_g08/src/bin/check_presentation_identity.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g08/bin/check_presentation_identity.rs"
   - "code/rust/checks/checks_g08/tests/test_check_presentation_identity.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
@@ -65,7 +65,7 @@ No `Classical.choice`, no `sorry`, no Mathlib. Imports `WitnessedDifference.Fami
 
 ## §3. Executable checks
 
-`code/rust/src/spine/identity.rs` (test `readout_free_off_the_image`) and
+`code/rust/math/information_theory/identity.rs` (test `readout_free_off_the_image`) and
 the independent census `check_presentation_identity` in `code/rust/checks/checks_g08`
 (the off-image fixture) find the second
 automorphism of the one-point presentation with four readout codes. The census in both checks

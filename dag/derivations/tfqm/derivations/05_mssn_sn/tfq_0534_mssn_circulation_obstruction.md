@@ -43,8 +43,8 @@ In accordance with strict constructive principles:
 - [`lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean::obst_of_gates`](../../../lean4/Imported/MinimalSymbolSystems/MssnObstructionDetector.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- `education/3_minimal_symbol_systems/code/rust/src/obstruction_detector.rs::audit_layer_2_circulation_flux` (private upstream source, not in this repository)
-- `education/3_minimal_symbol_systems/code/rust/src/obstruction_detector.rs::verify_four_gate_factorization` (private upstream source, not in this repository)
+- `../../../../../atlas/ANA-000-ONE-ALEPH/code/rust/src/obstruction_detector.rs::audit_layer_2_circulation_flux` (private upstream source, not in this repository)
+- `../../../../../atlas/ANA-000-ONE-ALEPH/code/rust/src/obstruction_detector.rs::verify_four_gate_factorization` (private upstream source, not in this repository)
 
 ---
 

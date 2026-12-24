@@ -4,7 +4,7 @@
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** OWE-08 and OWE-28 are the historical obligations discharged on their stated terms by the Lean module. DER-56, DER-361 and DER-14851 supply the bridge, holonomy, and demand imports. This note records the finite census below. It does not replace the trace comparison at every horizon, the equivalence of independent writes with injectivity for every slot map, or the gluing theorems. Endogenous terms forcing the hidden distinction and the independent allocation remain open. No equivalence between unrestricted gluing and excluded middle is asserted.
 - **Counterexamples / Excluded Scope** countermodel: a horizon above 8, and any lift other than the sheet and the trivial lift. obstructs: reading the 36 visible agreements as every horizon and every lift, and `no_trace_classifier` as a host-wide trace predicate. countermodel: the shared cell `window(0, 1) = window(1, 0) = 1` on the six-slot board. obstructs: independent Boolean writes of the nine probe positions and the anchor on those six slots. countermodel: each carrier `0..n` for `n` below ten, whose listed ids number `n`. obstructs: an injection of ten labels into fewer than ten slots. The census does not list the maps. countermodel: the middle element of the three-element chain, where the maximum of 1 and its negation is 1 rather than 2, while weak excluded middle holds at every element. obstructs: reading the chain as excluded middle, and reading the separation as an equivalence between unrestricted gluing and excluded middle. countermodel: a choice operation and an arbitrary family are not rows of this census. obstructs: `unrestricted_gluing_of_choice`, `forget_transport`, `classFamily_local`, `gluing_selects_classes`, and `unrestricted_gluing_implies_em`.
-- **Lean / Rust / Receipt Pointers** [Lean](../../../lean4/WitnessedDifference/TraceAndGluing.lean) · [Rust census](../../../code/rust/src/spine/succession/trace_and_gluing.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](evidence/lean_receipts/trace_and_gluing_verification.json)
+- **Lean / Rust / Receipt Pointers** [Lean](../../../lean4/WitnessedDifference/TraceAndGluing.lean) · [Rust census](../../../code/rust/math/information_theory/succession/trace_and_gluing.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](evidence/lean_receipts/trace_and_gluing_verification.json)
 
 ## Census
 
@@ -51,7 +51,7 @@ Choice, transport of tagged representatives, local loop pairs, selection of clas
 
 ## Atlas summary
 
-Source: [der_16040_trace_and_gluing.md](../../../atlas/der_16040_trace_and_gluing.md).
+Source: [der_16040_trace_and_gluing.md](atlas_summaries/der_16040_trace_and_gluing.md).
 
 The Lean module `WitnessedDifference.TraceAndGluing` states ten results and no others. The Lean file is unchanged.
 
@@ -59,7 +59,7 @@ The Lean module `WitnessedDifference.TraceAndGluing` states ten results and no o
 
 `unrestricted_gluing_of_choice`, `forget_transport`, `classFamily_local`, `gluing_selects_classes`, and `unrestricted_gluing_implies_em` stay in Lean. The census does not instantiate choice, does not glue an arbitrary family, and does not assert an equivalence between unrestricted gluing and excluded middle. `chain_separates_wlem_em` is the finite chain check below.
 
-The Rust census is `code/rust/src/spine/succession/trace_and_gluing.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
+The Rust census is `code/rust/math/information_theory/succession/trace_and_gluing.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
 
 - Task: compare the visible traces of the two named lifts. Comparison class: the sheet and trivial lifts on the four states of `Bool × Bool`, horizons 0 through 8. Cost: 72 visible reads. Both lifts flip the visible bit, so at each of the 36 state-horizon pairs the two traces agree, and the bit is the initial bit on an even horizon and its complement on an odd horizon. The sheet lift moves all four states in two steps. The trivial lift returns all four to themselves. At horizon 2 the hidden bits differ on all four states. From `(false, false)`, the sheet state at horizon 2 is `(false, true)` and the trivial state is `(false, false)`. A horizon above 8 is not read. The other base-intertwining lifts are not rows. This does not list every lift. Endogenous terms forcing the hidden distinction remain open.
 - Task: place three overlapping three-slot windows and a separate anchor on six slots. Comparison class: the nine pairs from `Fin 3 × Fin 3`, and slot 5. Cost: one sum per pair. The rows are `0,1,2`, `1,2,3`, and `2,3,4`. Each row is injective, the starts `0,1,2` are distinct, and slot 5 is unread by every window. The shared cell is slot 1, where window `(0, 1)` and window `(1, 0)` meet. A fourth probe is not a row.

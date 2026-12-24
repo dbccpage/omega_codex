@@ -16,8 +16,8 @@ What is not shown: no real-analysis instance in Lean (the ring, derivations and 
 ## Reproduce
 
 ```
-python evidence/classical_action_wave/verify.py --lean-bin PATH/TO/lean
-python -I evidence/classical_action_wave/checks/gaussian_normalised_counterexample_check.py --check-receipt evidence/classical_action_wave/gaussian_normalised_counterexample_receipt.json
+python verify.py --lean-bin PATH/TO/lean
+python -I checks/gaussian_normalised_counterexample_check.py --check-receipt gaussian_normalised_counterexample_receipt.json
 ```
 
 Lean 4.35.0 (`lean4/lean-toolchain`) and SymPy are needed; Mathlib is not.

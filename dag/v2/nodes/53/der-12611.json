@@ -79,7 +79,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "In fm/lean/NoSignallingCore.lean, formalizes unnormalized integer bipartite correlation boxes with uniform setting total D > 0, checks that local product strategies satisfy Alice and Bob marginal no-signalling and obey CHSH <= 2 D across all 16 deterministic tables, checks that the Popescu-Rohrlich box satisfies no-signalling while attaining CHSH = 4 D, and exhibits an explicit signalling box violating Alice marginal independence.",
+  "statement": "In fm/lean/Sciences/Physics/Quantum/NoSignallingCore.lean, formalizes unnormalized integer bipartite correlation boxes with uniform setting total D > 0, checks that local product strategies satisfy Alice and Bob marginal no-signalling and obey CHSH <= 2 D across all 16 deterministic tables, checks that the Popescu-Rohrlich box satisfies no-signalling while attaining CHSH = 4 D, and exhibits an explicit signalling box violating Alice marginal independence.",
   "statement_sha256": "8cb91d419dcc3e8ba1a22f122f10633091c14cf24bc50d61e0dc0f263dbd6c7c",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [

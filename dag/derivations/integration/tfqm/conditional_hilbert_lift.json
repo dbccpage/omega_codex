@@ -17,14 +17,14 @@
       "dag/derivations/08_l1_to_l2/tfq_0006_conditional_finite_hilbert_lift.md",
       "dag/derivations/independent/tfq-0006.md",
       "dag/derivations/08_l1_to_l2/checks/tfq-0006.py",
-      "fm/lean/Studies/GaussianMatrixRecoveryLift.lean",
+      "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean",
       "dag/derivations/evidence/lean_receipts/campaign_tfq-0006_lean_replay.json",
       "dag/derivations/evidence/lean_receipts/campaign_tfq-0006_lean_mutation.json",
       "dag/derivations/evidence/lean_receipts/campaign_tfq-0006_independent.json"
     ],
     "id": "TFQ-0006",
     "lean4": [
-      "fm/lean/Studies/GaussianMatrixRecoveryLift.lean"
+      "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean"
     ],
     "local_id": "HILBERT_LIFT",
     "name": "Conditional finite Hilbert lift",
@@ -50,13 +50,13 @@
       "dag/derivations/08_l1_to_l2/tfq_0006_conditional_finite_hilbert_lift.md",
       "dag/derivations/independent/tfq-0006.md",
       "dag/derivations/08_l1_to_l2/checks/tfq-0006.py",
-      "fm/lean/Studies/GaussianMatrixRecoveryLift.lean",
+      "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean",
       "dag/derivations/evidence/lean_receipts/campaign_tfq-0006_lean_replay.json",
       "dag/derivations/evidence/lean_receipts/campaign_tfq-0006_lean_mutation.json",
       "dag/derivations/evidence/lean_receipts/campaign_tfq-0006_independent.json"
     ],
     "lean": [
-      "fm/lean/Studies/GaussianMatrixRecoveryLift.lean"
+      "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean"
     ],
     "rust": [],
     "imported_structure": [],
@@ -107,7 +107,7 @@
     ]
   },
   "lean_source": {
-    "path": "fm/lean/Studies/GaussianMatrixRecoveryLift.lean",
+    "path": "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean",
     "sha256": "813949e4c8c6527c7aff48899a2fc00917b4af143d929d3b5161208973a6bb34"
   },
   "native_replay": {

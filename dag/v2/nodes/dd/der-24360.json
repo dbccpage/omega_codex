@@ -24,7 +24,7 @@
     {
       "content_sha256": "eb8e353420d8a745725b8fa22fbdccb6f27e78f8fbb1efba02f08f7932f3f62a",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/GrammarDepthCeiling.lean",
+      "path": "fm/lean/Aleph/0.8.4.1.1.GrammarDepthCeiling.lean",
       "role": "document_reference"
     }
   ],

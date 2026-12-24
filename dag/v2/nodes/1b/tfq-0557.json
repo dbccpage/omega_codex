@@ -95,7 +95,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/chapters/ch22_synthesis_calculus.rs",
+      "path": "code/rust/wdp/chapters/ch22_synthesis_calculus.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -121,7 +121,7 @@
     "parents": [
       "TFQ-0554"
     ],
-    "primary_rust_module": "code/rust/src/wdp/chapters/ch22_synthesis_calculus.rs",
+    "primary_rust_module": "code/rust/wdp/chapters/ch22_synthesis_calculus.rs",
     "stage": "06_wdp",
     "uuid": "33121e43-8366-5ef7-8e64-692c97750bbb"
   },

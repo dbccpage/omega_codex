@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24559. Recovered claim (low value): Identities survive projection when not rejected (identity_survives); repair does not rewrite a rejection (repair_does_not_rewrite_rejection). Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean (sha256 502c29a079f2), identity_survives, repair_does_not_rewrite_rejection. A check exists (woland/GateIdeal.lean:identity_survives) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-24559. Recovered claim (low value): Identities survive projection when not rejected (identity_survives); repair does not rewrite a rejection (repair_does_not_rewrite_rejection). Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean (sha256 502c29a079f2), identity_survives, repair_does_not_rewrite_rejection. A check exists (woland/GateIdeal.lean:identity_survives) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "8f1b6e6448100c31795769a7c9a2ac8bcf18d499f7f598f997c5848bc559d905",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

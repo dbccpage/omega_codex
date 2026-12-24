@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16781. Recovered claim (low value): product_retraction_codebase_non_injective_projection_and_section_lift_audit: Whenever `prod_res + 2 * collapsed_deficit ≥ 4`, the net settlement payout `873 - (prod_res + 2 * collap Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L6421. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.product_retraction_codebase_non_injective_projection_and_section_lift_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16781. Recovered claim (low value): product_retraction_codebase_non_injective_projection_and_section_lift_audit: Whenever `prod_res + 2 * collapsed_deficit ≥ 4`, the net settlement payout `873 - (prod_res + 2 * collap Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L6421. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.product_retraction_codebase_non_injective_projection_and_section_lift_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "b70c03b63e2f1d5f89615b4f3486a4ba744010e77f777a83d44e5cb14038bc6c",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

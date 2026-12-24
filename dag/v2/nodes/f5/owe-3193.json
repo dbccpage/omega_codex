@@ -39,7 +39,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (medium value): F7 countermodel: from r=(3,[2],[(0,[0,2])],[],[]), Delta1=[newInst(0,[0,1])] costs (1,19) vs Delta2 at (2,6); lexicographic order not redundant on general regimes Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/7_adversary.md (sha256 7da43657c2e0), F7. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (medium value): F7 countermodel: from r=(3,[2],[(0,[0,2])],[],[]), Delta1=[newInst(0,[0,1])] costs (1,19) vs Delta2 at (2,6); lexicographic order not redundant on general regimes Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_7_adversary.md (sha256 7da43657c2e0), F7. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "8ce4d6a7d16d107a8013155e07f61a3a6b1e3bb17a9c262978a8597738d67e2a",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

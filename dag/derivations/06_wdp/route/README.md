@@ -6,11 +6,11 @@ The seven files moved here from `research/route/` retain the bytes from the [pre
 - [Implementation report](2026-11-06-admission-replay-report.md), [historical verification record](evidence/2026-11-06-admission-replay-verification.json), and [recorded Lean walk](evidence/2026-11-06-admission-replay-run.json)
 - [Source custody manifest](evidence/2026-11-06-admission-replay-source-custody.json) used by the current Rust checker
 
-The current DAG registers the [Lean receipt](../evidence/lean_receipts/admission_replay_verification.json) for [AdmissionReplay.lean](../../../../lean4/AdmissionReplay.lean). The archived verification record describes the original 25-theorem run. The current checker reads the relocated custody manifest, verifies the source hashes and blob IDs of the two imported Lean modules, then writes its embedded Lean driver to a temporary file and runs it against the Rust oracle. The Rust checker source binds the driver in fresh reports.
+The current DAG registers the [Lean receipt](../evidence/lean_receipts/admission_replay_verification.json) for [AdmissionReplay.lean](../../../../fm/lean/Derivations/Studies/AdmissionReplay.lean). The archived verification record describes the original 25-theorem run. The current checker reads the relocated custody manifest, verifies the source hashes and blob IDs of the two imported Lean modules, then writes its embedded Lean driver to a temporary file and runs it against the Rust oracle. The Rust checker source binds the driver in fresh reports.
 
 The archived walk matches the hash in the historical verification record. At the package's first commit, `6f99648f`, 12 of the 13 source hashes match after mapping the recorded `lean4/` paths to their former `lean/` paths. The recorded `lakefile.toml` hash differs from that commit, so the complete historical source set remains unverified.
 
-The current claims are [DER-31](../../../../atlas/atlas_claim_ledger.md#der-31), [DER-32](../../../../atlas/atlas_claim_ledger.md#der-32), and [DER-33](../../../../atlas/atlas_claim_ledger.md#der-33).
+The current claims are [DER-31](../../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#der-31), [DER-32](../../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#der-32), and [DER-33](../../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#der-33).
 
 Run from the repository root:
 

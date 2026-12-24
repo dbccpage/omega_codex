@@ -2878,3 +2878,83 @@ Chapter 8 specifies the machine-checked typed boundary handed from the reconstru
 2. **What it does not support:** Modifying or deleting any of the `2,537` legacy files or `354` `editable_active` external callers before explicit human PR review/cutover approval, Hilbert/Tsirelson attainment in Chapter 6, CH11 Lean credit for `(0, 6, 4)`, `TFQ-0581` ceiling capacity, treating `markedAlpha`/`markedOmega` as the foundational `U₀ → U₁` passage, treating `NonZeroHomology1` as ordinary nonzero homology, treating `glyphCount` as a spelled glyph minimum, treating `WitnessTower` as forced progress, equating `eliminate` with folding/collapse, or discharging any `13` typed `.openObligation` frontier items (`owe05`, `glyphSpellingBridge`, `seeds15Partial`, `genWdpO01..O05`, `owe06Window`, `owe4264`, `tfq0330`, `owe350`, `r7Img10`) or the `ANA-000` admission/folding contract.
 3. **Narrowest defensible claim:** On their stated `Terms`, the atlas establishes `GCA-C1-01..06` through `GCA-C8-01..06` across `255` Lean theorems (`0 Classical.choice` on pinned `v4.33.0`) and `18` Atlas Python unit tests — with Chapters 1–3 as the active core foundation (including four explicit boundary witnesses) and Chapters 4–8 in deferred scope — while preserving all `2,537` baseline legacy files untouched and keeping all open obligations and refutations intact.
 4. **Next test needed:** Draft and test the `ANA-000` admission/folding contract (one explicit judgment, one transformation, and a witness of what survives or fails) before connecting `EvolutionStep` certificates into the first justified `S(n)` tower step.
+
+## Part X: WDP absorption (ANA-004-WDP → One–Aleph, PR #1584)
+
+ANA-004-WDP is retired as a separate mathematical programme for the
+modules consolidated here; its manuscript and historical claim IDs
+(`GEN-WDP-01`…`GEN-WDP-75`, `WD2-L1`, `WD2-T1`…`WD2-T6`) are preserved
+in place as provenance, with surviving content owned as follows.
+Conditional downstream mathematics is not presented as a consequence of
+primitive difference without its admissions.
+
+### Primitive witnessed distinction
+Canonical owner `fm/lean/Aleph/1.1.0.0.11.Difference.lean`
+(`WitnessedDifference.PrimitiveDifference`, parity as an admitted
+decidable-equality readout into `Option Bool`). MinusOne unique content
+(scope system, bipartite escape, Lawvere/projection-obstruction
+separation, magmoidal diagonal, kernel/image incidence, coupled
+two-edge kernels) migrated into
+`fm/lean/Aleph/0.0.0.0.0.MinusOne.lean`; paper-local
+`One/0.0.MinusOne.lean` deleted.
+
+### Relations and comparison
+Apartness owners remain `0.0.1.2.0.Apartness`,
+`0.0.2.1.3.PositiveApartness` (cotransitivity, non-apartness
+transitivity, Fin 3 symmetric non-cotransitive countermodel),
+`0.0.2.5.1.ApartFirst` (tightness). A general witnessed irreflexive
+relation is not apartness.
+
+### Functional obstruction and descent
+Canonical owner `Aleph.Discovery.FiberDescent`
+(`0.2.3.1.3.FiberDescent.lean`), now including surjective presentation
+descent, section factorization, factor uniqueness under surjectivity,
+and the retraction-defect package absorbed from
+`One/8.0.WitnessedDifference.lean` (deleted). Choice-free realized-
+quotient descent, classical total descent, supplied-section
+factorization, and image-vs-whole-type uniqueness remain distinct.
+
+### Refinement, Lift and Forget
+`fm/lean/Aleph/FiniteControlDescent.lean`: `EqUpTo`, `liftKernel`
+(static adequacy), `stableLiftKernel` (transition-stable, strict in
+general), bounded distinction search. See TFQM-87.
+
+### Authorization boundaries
+Owners unchanged: `0.0.0.0.5.AuthIncompleteness`,
+`0.0.0.0.7.CriterionRetention`, `0.0.0.0.8.GenerativeReconstruction`.
+Executable separation extraction remains `extractSep_*` in
+`One/1.5.FaithfulNormalization.lean`.
+
+### Finite distinction carriers and history escape
+WD2 owners are the fm copies `1.1.0.0.198.FiniteDistinction`
+(superset: sharp stabilization `m-2`, no-escape, shortest witnesses)
+and `1.1.0.0.204.BehavioralQuotient`; WDP copies deleted, importers
+rewired. Checked-through-horizon, verified-stable-partition, and
+proven-for-all-words remain distinct; upper bound and sharp witness
+are separate results. The literal `H+3` countdown form was not found;
+nearest formalized families are depth `m-2` (WD2, 2-class readout) and
+depth `m-1` (One countdown, constant report + refusal).
+
+### Conditional additive/cohomological structure
+WDP Core/Difference/Descent/Obstruction/Observer/Measurement modules
+were exact duplicates of fm owners and were deleted (128 declarations
+censused; importers rewired). Cohomological obstruction (exactness,
+closedness, gauge-class closure, residual mass in
+`1.1.2.0.0.Obstruction`) is not pre-linear functional obstruction.
+Raw mass of an exact cochain need not vanish; quotient residual mass
+is the separate quantity. `l1Mass`/`closureMass`/`CochainComplex2`/
+`int_triangle_d1_d0` do not exist at this head.
+
+### Conditional measurement and observer results
+Discrete ℓ¹ characterizations already exist in Aleph
+(`0.4.1.3.0.CoordinateWiseGauge`, `0.4.1.6.0.SignedCoordinateGauge`,
+`0.4.1.11.3.GaugeCountermodels`) under disjoint-support additivity,
+basis symmetry/equality, homogeneity, normalization, with independence
+countermodels. The real ℓ¹ characterization (positive finite
+dimension, disjoint additivity, signed permutation symmetry, unit
+normalization, scalar subadditivity, dyadic scaling, local upper
+boundedness; scalar reduction, continuity at zero, midpoint convexity,
+slope monotonicity + dyadic invariance forcing linearity; Lipschitz
+bound relative to ℓ¹ metric) is OPEN FOR FORMALIZATION in the external
+dependency layer. Neither discrete nor real ℓ¹ is derived from
+primitive difference alone.

@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16770. Recovered claim (low value): skew_repair_codebase_norm_attainment_divergence_audit: Skew coboundary norm-minimizer divergence & `ℓ^1` excess surcharge floor law: - On the skew non-diagonal exact subspace `S = {(-α, -2α)}` for cochain `ω = (10, -10)` with skew discrepancy `Δ_skew = 2a - b = 30`, the three norm minimizers `α_∞ = Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L5725. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.skew_repair_codebase_norm_attainment_divergence_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16770. Recovered claim (low value): skew_repair_codebase_norm_attainment_divergence_audit: Skew coboundary norm-minimizer divergence & `ℓ^1` excess surcharge floor law: - On the skew non-diagonal exact subspace `S = {(-α, -2α)}` for cochain `ω = (10, -10)` with skew discrepancy `Δ_skew = 2a - b = 30`, the three norm minimizers `α_∞ = Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L5725. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.skew_repair_codebase_norm_attainment_divergence_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "f6ecb24cf7b3a0a28ad46b79c8af685326308f2a2da66c2ad7f8d6589870190e",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

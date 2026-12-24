@@ -23,5 +23,5 @@ With c the largest right-hand-side length, each intermediate word has length at 
 
 ## Evidence
 
-[Combined source and derivation](../../../experiments/computation/from_first_mark_to_quantum_computing.md#3-where-np-appears-in-the-admitted-rewriting-model).
+[Combined source and derivation](../../../atlas/ANA-670-MARK-TO-COMPUTATION/papers/from_first_mark_to_quantum_computing_frozen.md#3-where-np-appears-in-the-admitted-rewriting-model).
 This proof sketch awaits independent replay or Lean formalization. No new Lean theorem or execution receipt is claimed by this paper.

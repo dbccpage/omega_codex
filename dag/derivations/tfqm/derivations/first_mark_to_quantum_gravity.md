@@ -16,7 +16,7 @@ Existing proof statuses are inherited from the graph; this edit did not rebuild 
 
 | Step | Read | What it supplies | What is still paid for |
 |---|---|---|---|
-| 1 | [Admission and reports](01_pregenesis/admission_and_reports.md) | Separability, report fibres, stated retention contracts | Carrier, comparison, logic, admission rules |
+| 1 | [Admission and reports](../../01_pregenesis/admission_and_reports.md) | Separability, report fibres, stated retention contracts | Carrier, comparison, logic, admission rules |
 | 2 | [Repair, weights and Hilbert structure](08_l1_to_l2/repair_to_hilbert.md) | Quotient repair; phase-sensitive counterexamples; conditional lifts | Positive weights, scalar field, inner product, readout |
 | 3 | [Finite quantum states and structure](10_finite_qm_core/finite_quantum_states.md) | Declared states, effects, correlations and composition | Physical model selection and operational availability |
 | 4 | [Dynamics, Hamilton and Noether](11_finite_qm_dynamics/dynamics_hamilton_noether.md) | Finite transport and two distinct generator arguments | Time, regularity, symplectic or matrix algebra structure |

@@ -30,11 +30,11 @@ paper s11.5: exact enumeration and exact characteristic-polynomial certificates 
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.cabello_18_9_two_regular_and_146_census`
-- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_power_p2_cabello_146_and_weyl_commutant_irreducibility`
+- `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.cabello_18_9_two_regular_and_146_census`
+- `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_power_p2_cabello_146_and_weyl_commutant_irreducibility`
 
 ### Rust Certifiers
-- `code/rust/src/finite_probability/frame_polytope.rs::is_vertex`
+- `code/rust/math/finite_probability/frame_polytope.rs::is_vertex`
 - `code/rust/src/qm/dag_witnesses.rs::verify_fq_core_and_k23_duality_witness`
 - `external:sha256:ae888a69f68011cf2bdbe26b173cbe6cf818f2a9c044b25aa7b39f5592b688c5::FrameSystem::vertices`
 - `external:sha256:ae888a69f68011cf2bdbe26b173cbe6cf818f2a9c044b25aa7b39f5592b688c5::FrameSystem::is_vertex`

@@ -57,4 +57,4 @@ LEAN PROVED (RECEIPTED) per ledger; Lean header for the H000..H018 family says C
 
 - **Cited Sources**:
   - `atlas/archive/finite_quantum_mechanics/finite_quantum_mechanics.md:1332`
-  - `atlas/archive/finite_quantum_mechanics/finite_quantum_mechanics_claim_ledger.md#SRC-122`
+  - `atlas/ANA-300-TFQM/docs/finite_quantum_mechanics_claim_ledger.md#SRC-122`

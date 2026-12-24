@@ -44,7 +44,7 @@ lean_theorems:
   - "collapseMap_injective_iff_reverse_refinement"
   - "symmetry_failure_retains_multiplicity"
   - "coarse_zero_coexists_with_fine_nonzero"
-rust_oracle: "code/rust/src/wdp/genesis_and_sn.rs"
+rust_oracle: "code/rust/wdp/genesis_and_sn.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/modules.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -63,7 +63,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Counterexamples / Excluded Scope** Without reflexivity (`D2` on `Bool`), `MutualComp` fails equivalence while `ProfileEquiv` still succeeds (`profileEquiv_strictly_generalizes_mutualComp_without_refl`). On a strict coarsening (`boolLeq` / `RelationRefinement`), `collapseMap` loses injectivity and hides fine nonzero kernel defects inside coarse zero classes.
 
-- **Lean / Rust / Receipt Pointers** [ProfilePreorderAndGenerator Lean](../../../fm/lean/AnomalonCosmos/ProfilePreorderAndGenerator.lean) · [Lean receipt](evidence/lean_receipts/profile_preorder_and_generator_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
+- **Lean / Rust / Receipt Pointers** [ProfilePreorderAndGenerator Lean](../../../fm/lean/AnomalonCosmos/ProfilePreorderAndGenerator.lean) · [Lean receipt](evidence_lean_receipts_profile_preorder_and_generator_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
 
 countermodel: Under `D2` on `Bool` (non-reflexive), `MutualComp` fails reflexivity; under strict relation coarsening (`coarse_zero_coexists_with_fine_nonzero`), two distinct fine classes map to the same coarse class under `collapseMap`.
 
@@ -97,7 +97,7 @@ Establish and check the invariant declarations in `ProfilePreorderAndGenerator` 
 ### 2.1 Lean 4 Module
 - **Module**: `ProfilePreorderAndGenerator`
 - **Source File**: `fm/lean/Studies/ProfilePreorderAndGenerator.lean`
-- **Verification Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/profile_preorder_and_generator_verification.json`
+- **Verification Receipt**: `dag/derivations/01_pregenesis/evidence_lean_receipts_profile_preorder_and_generator_verification.json`
 
 ### 2.2 Primary Declarations & Theorems
 - `profileEquiv_refl`
@@ -130,7 +130,7 @@ All declarations in `ProfilePreorderAndGenerator` are compiled under Lean 4.33.0
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/genesis_and_sn.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).
@@ -143,7 +143,7 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `ProfilePreorderAndGenerator` for which the target invariant fails in `code/python/src/wdp/genesis_and_sn.py`, or by a receipt hash mismatch in `dag/derivations/01_pregenesis/evidence/lean_receipts/profile_preorder_and_generator_verification.json`.
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `ProfilePreorderAndGenerator` for which the target invariant fails in `code/python/src/wdp/genesis_and_sn.py`, or by a receipt hash mismatch in `dag/derivations/01_pregenesis/evidence_lean_receipts_profile_preorder_and_generator_verification.json`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.

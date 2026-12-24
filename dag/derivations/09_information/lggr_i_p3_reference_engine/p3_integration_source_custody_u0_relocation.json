@@ -4,87 +4,87 @@
   "source_claim": "LGGR-PI-P3",
   "files": [
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "path": "atlas/ANA-090-LGGR-I/code/epk_core.py",
       "bytes": 48315,
       "sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3"
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_carrier_kernel_census.py",
+      "path": "atlas/ANA-090-LGGR-I/code/tests/test_carrier_kernel_census.py",
       "bytes": 4847,
       "sha256": "f9fc845909961b87d6d2c7e0fec43a408c04ac58b51ec9e44a720cd764af128f"
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
       "bytes": 61527,
       "sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9"
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_v121_regressions.py",
+      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_v121_regressions.py",
       "bytes": 8973,
       "sha256": "e1e606f35ef59a0b5e515e908e586f5bac26b6055a39d8c7670fefaaa15e0e63"
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
+      "path": "atlas/ANA-090-LGGR-I/code/tests/test_finite_theorem_witnesses.py",
       "bytes": 5020,
       "sha256": "b59a6ccc8ea389f0562e99d079ae863d924cda03e4d689fe0fbf251b456b9ac0"
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
+      "path": "atlas/ANA-090-LGGR-I/code/tests/test_invasive_injections.py",
       "bytes": 24581,
       "sha256": "cf27e616cb11f00579e3c639d916911e4298f600b93631cfc3c709c1dcd30ec8"
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
+      "path": "atlas/ANA-090-LGGR-I/code/tests/test_notebooks.py",
       "bytes": 13421,
       "sha256": "b94b859f52d22b2f173a6007fdc1aea2c33ba0c7394455f2a0866fcfcc34c3b0"
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
+      "path": "atlas/ANA-090-LGGR-I/code/tests/test_release_surface.py",
       "bytes": 10294,
       "sha256": "73530b1a27be9a2de076916d5ac405bb7e3be8a84f253169f6a168a9f9877ddc"
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels_claim_ledger.md",
       "bytes": 14519,
       "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7"
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.tex",
+      "path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.tex",
       "bytes": 32814,
       "sha256": "6be7f5194d4cc188852ecd8e785165a78b766019873a63a4aa7149540ad999a7"
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.pdf",
+      "path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.pdf",
       "bytes": 844451,
       "sha256": "097157ac3e4648090259250f9efd76d8bf26c50920193862cd7fcf5d339d0776"
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/docs/lean_claim_map.md",
+      "path": "atlas/ANA-090-LGGR-I/docs/lean_claim_map.md",
       "bytes": 5907,
       "sha256": "1a2b00097c50738c5a43980b23dad741b2d27fdb7c4e95afb57f412db593ac98"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/lggr_epk/mod.rs",
+      "path": "code/rust/checks/checks_g09/lggr_epk/mod.rs",
       "bytes": 3654,
       "sha256": "eaee7ca01fb914266a59b83b74c4d27e543da380fda5785151bd935e67a59e66"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
+      "path": "code/rust/checks/checks_g09/lggr_epk/data.rs",
       "bytes": 15571,
       "sha256": "93ecce31223a9725f23f3a35a72565f359462ebe15182416eb4a76da96253cf6"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/lggr_epk/kernel.rs",
+      "path": "code/rust/checks/checks_g09/lggr_epk/kernel.rs",
       "bytes": 9820,
       "sha256": "353452889e4cf556a68d09004a365228611da213dcab315a4b8ab17b438b0dc8"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
+      "path": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
       "bytes": 12878,
       "sha256": "c50661789474b0115318306598a0b7c5c1810ee6900c80989ef50f30c0ed0d92"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/lib.rs",
+      "path": "code/rust/checks/checks_g09/lib.rs",
       "bytes": 1166,
       "sha256": "22863759034ff687de16231905d695f17502bd44fd50a478889de1a11ed2031f"
     },
@@ -94,17 +94,17 @@
       "sha256": "6d8724d122136c9978175f36a05f9d28f40f1775016d8e36af53fd1973b2a580"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/activation_density.rs",
+      "path": "code/rust/checks/checks_g09/activation_density.rs",
       "bytes": 3003,
       "sha256": "2358d642c937922fb82ff894f8120d845106575d1d2c5d560fa8fc7f869f0c9c"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/product_of_experts.rs",
+      "path": "code/rust/checks/checks_g09/product_of_experts.rs",
       "bytes": 2070,
       "sha256": "f90d1abfe68292418e25587d2abe57d07e8be7ab56f26f1c91ce550b2f4013c0"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/expert_aggregation.rs",
+      "path": "code/rust/checks/checks_g09/expert_aggregation.rs",
       "bytes": 2588,
       "sha256": "50de9c2e320bd1bac73a7e7dc4d6acca8c871c01f323101edba0163e88cf277e"
     },
@@ -232,7 +232,7 @@
   "original_lggr_comparison": [
     {
       "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
-      "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "omega_path": "atlas/ANA-090-LGGR-I/code/epk_core.py",
       "lggr_bytes": 48315,
       "lggr_sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
       "omega_sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
@@ -240,7 +240,7 @@
     },
     {
       "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_carrier_kernel_census.py",
-      "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_carrier_kernel_census.py",
+      "omega_path": "atlas/ANA-090-LGGR-I/code/tests/test_carrier_kernel_census.py",
       "lggr_bytes": 4847,
       "lggr_sha256": "f9fc845909961b87d6d2c7e0fec43a408c04ac58b51ec9e44a720cd764af128f",
       "omega_sha256": "f9fc845909961b87d6d2c7e0fec43a408c04ac58b51ec9e44a720cd764af128f",
@@ -248,7 +248,7 @@
     },
     {
       "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
-      "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "omega_path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
       "lggr_bytes": 61527,
       "lggr_sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
       "omega_sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
@@ -256,7 +256,7 @@
     },
     {
       "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_v121_regressions.py",
-      "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_v121_regressions.py",
+      "omega_path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_v121_regressions.py",
       "lggr_bytes": 8973,
       "lggr_sha256": "e1e606f35ef59a0b5e515e908e586f5bac26b6055a39d8c7670fefaaa15e0e63",
       "omega_sha256": "e1e606f35ef59a0b5e515e908e586f5bac26b6055a39d8c7670fefaaa15e0e63",
@@ -264,7 +264,7 @@
     },
     {
       "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
-      "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
+      "omega_path": "atlas/ANA-090-LGGR-I/code/tests/test_finite_theorem_witnesses.py",
       "lggr_bytes": 5020,
       "lggr_sha256": "b59a6ccc8ea389f0562e99d079ae863d924cda03e4d689fe0fbf251b456b9ac0",
       "omega_sha256": "b59a6ccc8ea389f0562e99d079ae863d924cda03e4d689fe0fbf251b456b9ac0",
@@ -272,7 +272,7 @@
     },
     {
       "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
-      "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
+      "omega_path": "atlas/ANA-090-LGGR-I/code/tests/test_invasive_injections.py",
       "lggr_bytes": 24581,
       "lggr_sha256": "cf27e616cb11f00579e3c639d916911e4298f600b93631cfc3c709c1dcd30ec8",
       "omega_sha256": "cf27e616cb11f00579e3c639d916911e4298f600b93631cfc3c709c1dcd30ec8",
@@ -280,7 +280,7 @@
     },
     {
       "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
-      "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
+      "omega_path": "atlas/ANA-090-LGGR-I/code/tests/test_notebooks.py",
       "lggr_bytes": 13421,
       "lggr_sha256": "b94b859f52d22b2f173a6007fdc1aea2c33ba0c7394455f2a0866fcfcc34c3b0",
       "omega_sha256": "b94b859f52d22b2f173a6007fdc1aea2c33ba0c7394455f2a0866fcfcc34c3b0",
@@ -288,7 +288,7 @@
     },
     {
       "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
-      "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
+      "omega_path": "atlas/ANA-090-LGGR-I/code/tests/test_release_surface.py",
       "lggr_bytes": 10294,
       "lggr_sha256": "73530b1a27be9a2de076916d5ac405bb7e3be8a84f253169f6a168a9f9877ddc",
       "omega_sha256": "73530b1a27be9a2de076916d5ac405bb7e3be8a84f253169f6a168a9f9877ddc",
@@ -296,7 +296,7 @@
     },
     {
       "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
-      "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "omega_path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels_claim_ledger.md",
       "lggr_bytes": 14519,
       "lggr_sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
       "omega_sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
@@ -304,7 +304,7 @@
     },
     {
       "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.tex",
-      "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.tex",
+      "omega_path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.tex",
       "lggr_bytes": 32814,
       "lggr_sha256": "6be7f5194d4cc188852ecd8e785165a78b766019873a63a4aa7149540ad999a7",
       "omega_sha256": "6be7f5194d4cc188852ecd8e785165a78b766019873a63a4aa7149540ad999a7",
@@ -312,7 +312,7 @@
     },
     {
       "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.pdf",
-      "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.pdf",
+      "omega_path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.pdf",
       "lggr_bytes": 844451,
       "lggr_sha256": "097157ac3e4648090259250f9efd76d8bf26c50920193862cd7fcf5d339d0776",
       "omega_sha256": "097157ac3e4648090259250f9efd76d8bf26c50920193862cd7fcf5d339d0776",
@@ -320,7 +320,7 @@
     },
     {
       "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/docs/lean_claim_map.md",
-      "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/docs/lean_claim_map.md",
+      "omega_path": "atlas/ANA-090-LGGR-I/docs/lean_claim_map.md",
       "lggr_bytes": 5907,
       "lggr_sha256": "1a2b00097c50738c5a43980b23dad741b2d27fdb7c4e95afb57f412db593ac98",
       "omega_sha256": "1a2b00097c50738c5a43980b23dad741b2d27fdb7c4e95afb57f412db593ac98",

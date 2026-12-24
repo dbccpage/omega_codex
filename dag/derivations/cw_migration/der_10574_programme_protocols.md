@@ -31,9 +31,9 @@ Lengths, first H1 headings, and SHA-256 digests reflect raw repository octets.
 
 ## Archive references
 
-Three modules of `code/rust/src/cognitive_warfare/src/` declare four M23 documents as native hashed inputs:
+Three modules of `code/rust/cognitive_warfare/` declare four M23 documents as native hashed inputs:
 
-| Source under `code/rust/src/cognitive_warfare/src/` | Declaration | M23 paths | Count |
+| Source under `code/rust/cognitive_warfare/` | Declaration | M23 paths | Count |
 |---|---|---|---:|
 | `economics_benchmark/files.rs` | `PROTOCOL` | `experiments/protocols/economics_protocol.md` | 1 |
 | `longitudinal/archive.rs` | `NATIVE_SOURCES` | `experiments/protocols/longitudinal_protocol.md`, `programme/README.md` | 2 |
@@ -70,7 +70,7 @@ native M23 path checks.
 ## Replay from the repository root
 
 ```powershell
-cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module CognitiveWarfare.Source.ProgrammeProtocols --verify-receipt dag/derivations/cw_migration/lean_receipts/programme_protocols_verification.json
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module CognitiveWarfare.Source.ProgrammeProtocols --verify-receipt dag/derivations/cw_migration/evidence/lean_receipts/programme_protocols_verification.json
 $env:CARGO_INCREMENTAL = "0"; $env:CARGO_PROFILE_DEV_DEBUG = "0"
 cargo test --offline --manifest-path code/rust/Cargo.toml -p inquiry-boundary --test m23_programme_protocols
 ```
@@ -89,7 +89,7 @@ cargo test --offline --manifest-path code/rust/Cargo.toml -p inquiry-boundary --
    keys, the three archive modules contain the four native M23 path bindings,
    and `CognitiveWarfare.Source.ProgrammeProtocols` formalizes the custody vs
    semantic-truth boundary with receipt in
-   `dag/derivations/cw_migration/lean_receipts/programme_protocols_verification.json`.
+   `dag/derivations/cw_migration/evidence/lean_receipts/programme_protocols_verification.json`.
 4. **Next test needed:** Re-run `validate_derivation_dag.exe` and
    `next_owed.exe --write` after promoting `DER-10574`. Individual prose
    sentences that state quantitative experimental outcomes remain bound to

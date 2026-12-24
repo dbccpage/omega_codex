@@ -36,13 +36,13 @@ The Lean bianchi_loop is h1 h2 h2^{-1} h1^{-1} = I in the 2x2 boost plane, true 
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::cartan_regge_hinge_holonomy_and_bianchi_witness`
+- `fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean::cartan_regge_hinge_holonomy_and_bianchi_witness`
 
 ### Rust Certifiers
 - `code/rust/src/qm/campaigns/ravera_dfm.rs::test_cartan_regge_lorentz_tetrad_dfm_control`
 
 ### Python Checks
-- `code/rust/src/ravera_dfm/lib.rs::pillar9`
+- `code/rust/sciences/physics/quantum_physics/field_theory/dressing_field_method/lib.rs::pillar9`
 
 ### Cited by the source, not in this checkout
 - `external:external:sha256:ffb1e75bcae5b8a374ff28751a7417535a65fb6b6f58a9600dd8af6818322aa8 (implementation behind the local re-export shim code/rust/src/qm/campaigns/ravera_dfm.rs; not in this checkout)`
@@ -59,5 +59,5 @@ The Lean bianchi_loop is h1 h2 h2^{-1} h1^{-1} = I in the 2x2 boost plane, true 
 
 - **Cited Sources**:
   - `dag/derivations/24_dressing_field/ravera_dfm_dossier.md:258-260`
-  - `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean:365-385`
-  - `code/rust/src/ravera_dfm/lib.rs`
+  - `fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean:365-385`
+  - `code/rust/sciences/physics/quantum_physics/field_theory/dressing_field_method/lib.rs`

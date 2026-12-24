@@ -27,10 +27,10 @@ lean_theorems:
   - "odd_closed_walk_no_gauge"
   - "even_of_gauge"
 rust_checks:
-  - "code/rust/checks/checks_g06/src/bin/check_exchange_sign_index.rs"
+  - "code/rust/checks/checks_g06/bin/check_exchange_sign_index.rs"
   - "code/rust/checks/checks_g06/tests/test_check_exchange_sign_index.rs"
   - "code/rust/tests/spine/distinction.rs"
-rust_oracle: "code/rust/src/spine/distinction.rs"
+rust_oracle: "code/rust/math/information_theory/distinction.rs"
 test_tiers:
   unit: "code/rust/tests/spine/distinction.rs"
   integration: "code/rust/tests/spine/distinction.rs"
@@ -45,7 +45,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 ### 1.1 Scope, source and layer
 
-Node `DER-166` (`FINITE-COMPUTATION-TWO-OCCUPANT-EXCHANGE-SIGN-INDEX`), bucket `DERIVED`, status `LEAN4_AND_PYTHON_VERIFIED`, DAG layer `3_FINITE_OBSTRUCTION_AND_GAUGE`. In `docs/codex_spine.md` it is a derived node of rung 2 (Distinction).
+Node `DER-166` (`FINITE-COMPUTATION-TWO-OCCUPANT-EXCHANGE-SIGN-INDEX`), bucket `DERIVED`, status `LEAN4_AND_PYTHON_VERIFIED`, DAG layer `3_FINITE_OBSTRUCTION_AND_GAUGE`. In `../08_spine/codex_spine.md` it is a derived node of rung 2 (Distinction).
 
 - **Layer of the claim**: FINITE_COMPUTATION: a bounded census with re-verified certificates, together with two Lean statements of DER-155 that the certificates instantiate. It is not a general theorem, not an operational specification and not a performed witnessing of any physical exchange.
 - **Source**: `research/exchange_coefficients/` (`bipartite_index.py`, `EXCHANGE_SIGN_INDEX.md`) at `19L57G1@217130a`. The check script is written anew from what those files state and compute. The Lean module is the one of DER-155; this node adds no Lean statement.

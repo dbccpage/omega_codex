@@ -8,7 +8,7 @@
 **Version:** 1.0.0  
 **License:** Creative Commons Attribution 4.0 International (CC-BY-4.0)  
 **Corpus Root:** [`dag/derivations/`](file:///c:/Users/a343o/source/repos/theory_of_finite_quantum_mechanics/atlas/papers/foundations)  
-**Parent Monograph:** [`dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics.md`](file:///c:/Users/a343o/source/repos/theory_of_finite_quantum_mechanics/atlas/papers/core/finite_quantum_mechanics.md)  
+**Parent Monograph:** [`dag/derivations/10_finite_qm_core/finite_quantum_mechanics.md`](file:///c:/Users/a343o/source/repos/theory_of_finite_quantum_mechanics/atlas/papers/core/finite_quantum_mechanics.md)  
 **Traceability Atlas:** [`dag/derivations/qm_problem_and_proof_atlas.md`](file:///c:/Users/a343o/source/repos/theory_of_finite_quantum_mechanics/docs/QM_PROBLEM_AND_PROOF_ATLAS.md) (`Q01`–`Q65`)  
 
 ---

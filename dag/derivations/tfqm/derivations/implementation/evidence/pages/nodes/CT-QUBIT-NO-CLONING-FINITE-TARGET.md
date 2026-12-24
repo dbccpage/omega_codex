@@ -46,7 +46,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/QuantumInfo/Entanglement.lean`
 
-- file: [fm/lean/Math/QuantumInfo/Entanglement.lean](../../../../../../lean4/Entanglement.lean)
+- file: [fm/lean/Math/QuantumInfo/Entanglement.lean](../../../../../../../../fm/lean/Math/QuantumInfo/Entanglement.lean)
 - sha256 (`bytes`): `bccd871b9f8db03c35b564c1a3e41d10d51095a936f2ff4c8980a4bc1195f79d`
 - cited in: node.source
 - replay: `verified`

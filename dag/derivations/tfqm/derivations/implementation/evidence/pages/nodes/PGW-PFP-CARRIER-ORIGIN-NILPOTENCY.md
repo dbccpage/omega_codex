@@ -60,7 +60,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/04_authorization/tfq_0507_pfp_carrier_origin_nilpotency.md`
 
-- file: [dag/derivations/04_authorization/tfq_0507_pfp_carrier_origin_nilpotency.md](../../../../../../dag/derivations/04_authorization/tfq_0507_pfp_carrier_origin_nilpotency.md)
+- file: [dag/derivations/04_authorization/tfq_0507_pfp_carrier_origin_nilpotency.md](../../../../../../04_authorization/tfq_0507_pfp_carrier_origin_nilpotency.md)
 - sha256 (`lf-normalised`): `6b4e1e34a39d6b406940cb72b207ab2a800d133a20348fdfa9d456f0049d4718`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-0507

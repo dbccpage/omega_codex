@@ -16,7 +16,7 @@ children:
   - "DER-173"
   - "DER-195"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g02/tests/test_phase_multiplicity_mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---

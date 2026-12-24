@@ -76,7 +76,7 @@ Printed axiom lines from the second adapter build:
 
 This section does not replace the 56-row receipt above. The reviewed pin `54c189efa68be4c4c8917a0910c47b0aa08c091c` is not in this clone. The rows were checked against `bc514db18c3e89eb996f310830e5a048451e6eeb`. No Lean build was run for these rows. `axiom_footprint` on the new rows is `not-printed`. None of the new rows is `EXACT`.
 
-`py -3.12 atlas/papers/000_anomalon_cosmos/check_canonical_aleph_alignment.py --self-test` exited 1. The file then held 88 data rows, 19 of them `CODA-*`. Phrase checks returned no errors. The 19 CODA rows produced no validation errors. The 15 failures were already present in the HEAD crosswalk:
+`py -3.12 atlas/documentation/anomalon_cosmos/check_canonical_aleph_alignment.py --self-test` exited 1. The file then held 88 data rows, 19 of them `CODA-*`. Phrase checks returned no errors. The 19 CODA rows produced no validation errors. The 15 failures were already present in the HEAD crosswalk:
 
 - `ANA001-TALLY`, `ANA001-HERON`, `ANA001-ZIP`: missing `ANA-001-SN/docs/ANA-001_Sn_Suite.zip`
 - `ANA001-BOUNDED`: missing `fm/lean/Aleph/CampaignRecord.md`

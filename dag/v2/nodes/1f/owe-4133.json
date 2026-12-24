@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16734. Recovered claim (low value): shared_chord_bicyclic_diamond_hodge_and_mayer_vietoris_audit: Shared-chord bicyclic diamond Hodge decomposition and Mayer-Vietoris coupling audit: 1. Shared-chord perturbation coupling and outer-diamond boundary invariance: - On K = T_filled ∪_{e01} T_unfilled with shared chord e0 = (v0, v1), pertur Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L3511. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.shared_chord_bicyclic_diamond_hodge_and_mayer_vietoris_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16734. Recovered claim (low value): shared_chord_bicyclic_diamond_hodge_and_mayer_vietoris_audit: Shared-chord bicyclic diamond Hodge decomposition and Mayer-Vietoris coupling audit: 1. Shared-chord perturbation coupling and outer-diamond boundary invariance: - On K = T_filled ∪_{e01} T_unfilled with shared chord e0 = (v0, v1), pertur Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L3511. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.shared_chord_bicyclic_diamond_hodge_and_mayer_vietoris_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "0a40d976f77bc3d1790da001026e4a44ff92c6c8090dd206faf27741ecbc8137",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

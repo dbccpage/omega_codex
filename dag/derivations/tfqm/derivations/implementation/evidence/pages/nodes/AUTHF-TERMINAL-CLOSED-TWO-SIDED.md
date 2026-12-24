@@ -32,7 +32,7 @@ The result leaves three options (an unsound acceptance, an unsound rejection, or
 
 ## Source status
 
-atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record closed_two_sided_terminalization_is_acceptance_complete claims PROVED_LEAN; audited status PROVED_LEAN
+atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record closed_two_sided_terminalization_is_acceptance_complete claims PROVED_LEAN; audited status PROVED_LEAN
 
 ## Review
 
@@ -60,7 +60,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1350_authf_terminal_closed_two_sided.md`
 
-- file: [dag/derivations/29_computation/tfq_1350_authf_terminal_closed_two_sided.md](../../../../../../dag/derivations/29_computation/tfq_1350_authf_terminal_closed_two_sided.md)
+- file: [dag/derivations/29_computation/tfq_1350_authf_terminal_closed_two_sided.md](../../../../../../29_computation/tfq_1350_authf_terminal_closed_two_sided.md)
 - sha256 (`lf-normalised`): `6526d5a8f986e93b8e4d606959b8a5ee996b340affbf977e61010cf5d52fa642`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1350

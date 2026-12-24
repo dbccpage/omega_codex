@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Math/CognitiveWarfare/Source/FiniteSupportGluing.lean",
+      "file": "fm/lean/Aleph/0.4.1.13.6.FiniteSupportGluing.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.FiniteSupportGluing",
       "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/finite_support_gluing_verification.json",
@@ -58,7 +58,7 @@
     {
       "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/documentation/atlas_claim_ledger.md",
+      "path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -82,7 +82,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "In CognitiveWarfare.Source.FiniteSupportGluing, 18 theorems check the following. The overlap cost of two sections is zero exactly when they agree, the defect of a selection is zero exactly when it agrees pairwise, and a pairwise-agreeing selection assembles to a common extension, unique on its cover. A global function is supported exactly when some family of local supports extends to it. The solver returns none exactly when some context has empty support, and otherwise attains the minimum defect, which is zero exactly when a global supported function exists. Two overlapping pair contexts with full support have a zero-defect solution and also a selection of positive defect. On a running-intersection order, a row appended to supported earlier contexts keeps support, and join-ready contexts have a global support and a zero minimum. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/finite_support_gluing.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/finite_support_gluing.rs (9 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
+  "statement": "In CognitiveWarfare.Source.FiniteSupportGluing, 18 theorems check the following. The overlap cost of two sections is zero exactly when they agree, the defect of a selection is zero exactly when it agrees pairwise, and a pairwise-agreeing selection assembles to a common extension, unique on its cover. A global function is supported exactly when some family of local supports extends to it. The solver returns none exactly when some context has empty support, and otherwise attains the minimum defect, which is zero exactly when a global supported function exists. Two overlapping pair contexts with full support have a zero-defect solution and also a selection of positive defect. On a running-intersection order, a row appended to supported earlier contexts keeps support, and join-ready contexts have a global support and a zero minimum. Axioms used are within propext and Quot.sound. The Rust port code/rust/cognitive_warfare/finite_support_gluing.rs is listed under rust_modules, and its crate tests code/rust/cognitive_warfare/tests/finite_support_gluing.rs (9 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
   "statement_sha256": "e164b8108ad3b9086cd6b1ec08c2cb66c3d1077eaceb1f0b6e8f0137746a469f",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [

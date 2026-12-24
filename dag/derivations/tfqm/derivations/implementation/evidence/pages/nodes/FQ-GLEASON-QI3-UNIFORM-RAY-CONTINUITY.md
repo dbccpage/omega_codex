@@ -44,9 +44,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `fm/lean/BornGaussianParallelogramRigidity.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/BornGaussianParallelogramRigidity.lean`
 
-- file: [fm/lean/BornGaussianParallelogramRigidity.lean](../../../../../../lean4/BornGaussianParallelogramRigidity.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/BornGaussianParallelogramRigidity.lean](../../../../../../lean4/BornGaussianParallelogramRigidity.lean)
 - sha256 (`bytes`): `58d5caf7a34808fddd8abd67eee6c8ae659f942ccaa7febf1cfdcb0da24be6d2`
 - cited in: node.lean, node.source, receipt dag/derivations/evidence/lean_receipts/campaign_fq-born-qi3-continuum-completion_lean_replay.json (BornGaussianParallelogramRigidity), record TFQ-1056
 - replay: `verified`
@@ -61,9 +61,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `fm/lean/GleasonBornCompletion.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/GleasonBornCompletion.lean`
 
-- file: [fm/lean/GleasonBornCompletion.lean](../../../../../../lean4/GleasonBornCompletion.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/GleasonBornCompletion.lean](../../../../../../lean4/GleasonBornCompletion.lean)
 - sha256 (`bytes`): `e5cf793ba4626826123d8d8b0207b01dcca765e316e0c602985769c07b971646`
 - cited in: node.lean, node.source, record TFQ-1056
 - replay: `verified`
@@ -99,7 +99,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean`
 
-- file: [fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean](../../../../../../lean4/GleasonGaussianBridge.lean)
+- file: [fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean](../../../../../../../../fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean)
 - sha256 (`bytes`): `14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f`
 - cited in: node.lean, node.source, receipt dag/derivations/evidence/lean_receipts/campaign_fq-born-qi3-continuum-completion_lean_replay.json (GleasonGaussianBridge), record TFQ-1056
 - replay: `verified`

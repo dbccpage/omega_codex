@@ -552,4 +552,433 @@ theorem bitConfrontation_obstruction_iff_kernelO {X : Type u} {R : Type v}
 #print axioms bitConfrontation_coherent
 #print axioms bitConfrontation_obstruction_iff_kernelO
 
+
+/-! ## Section 6: Recovered paper-local MinusOne content (PR #1584)
+
+Migrated from `atlas/ANA-000-ONE-ALEPH/lean4/One/0.0.MinusOne.lean`
+(namespace `MinusOne`) after declaration-level census: scope system,
+bipartite escape, Lawvere/projection-obstruction separation, magmoidal
+diagonal, kernel/image incidence, and coupled two-edge kernels were
+absent from canonical Aleph. `scope_primitive_obstruction` is upgraded
+to the canonical exclusive-verdict `PrimitiveProjectionObstruction`
+via coherence. Duplicate blocks (Factors/O_blocks_factors, ctx/Z3/patch
+families owned by GenerativeReconstruction) were not copied. -/
+
+/-! ### 2.3 Testbed 3: `scope_obstruction` (Native `Confrontation` + Functional `One.Kernel`) -/
+
+inductive ScopeTok where
+  | s0_content | s1_content | s0_scope | s1_scope
+  deriving DecidableEq, Repr
+
+def scopeVerdict : ScopeTok → Polarity
+  | .s0_content => .miss
+  | .s1_content => .miss
+  | .s0_scope   => .miss
+  | .s1_scope   => .hit
+
+inductive ScopeGlue : Port ScopeTok → Port ScopeTok → Prop where
+  | shareS0      : ScopeGlue ⟨.s0_content, .adm⟩ ⟨.s0_scope, .adm⟩
+  | shareS1      : ScopeGlue ⟨.s1_content, .adm⟩ ⟨.s1_scope, .adm⟩
+  | shareContent : ScopeGlue ⟨.s0_content, .dem⟩ ⟨.s1_content, .dem⟩
+  | shareScope   : ScopeGlue ⟨.s0_scope, .dem⟩ ⟨.s1_scope, .dem⟩
+
+def scopeSystem : Confrontation where
+  Tok     := ScopeTok
+  verdict := scopeVerdict
+  Glue    := ScopeGlue
+
+inductive ScopeLocus where
+  | st0 | st1 | repContent | demScope
+  deriving DecidableEq, Repr
+
+def scopeLocus : Port ScopeTok → ScopeLocus
+  | ⟨.s0_content, .adm⟩ => .st0
+  | ⟨.s0_scope,   .adm⟩ => .st0
+  | ⟨.s1_content, .adm⟩ => .st1
+  | ⟨.s1_scope,   .adm⟩ => .st1
+  | ⟨.s0_content, .dem⟩ => .repContent
+  | ⟨.s1_content, .dem⟩ => .repContent
+  | ⟨.s0_scope,   .dem⟩ => .demScope
+  | ⟨.s1_scope,   .dem⟩ => .demScope
+
+theorem scopeSystem_rolePreserving : RolePreserving scopeSystem := by
+  intro p q h
+  cases h <;> rfl
+
+theorem scopeGlue_respects_locus (p q : Port ScopeTok) (h : ScopeGlue p q) :
+    scopeLocus p = scopeLocus q := by
+  cases h <;> rfl
+
+theorem scopeSystem_coherent : Coherent scopeSystem := by
+  intro t₁ t₂ ha hd
+  have ha' := locusEq_invariant ScopeGlue scopeLocus scopeGlue_respects_locus ha
+  have hd' := locusEq_invariant ScopeGlue scopeLocus scopeGlue_respects_locus hd
+  cases t₁ <;> cases t₂ <;> first | rfl | (cases ha'; done) | (cases hd'; done)
+
+def ScopeRep (p : Port ScopeTok) : Prop :=
+  scopeLocus p = .repContent
+
+private theorem scope_rep_glued_s0 (r : Port ScopeTok) (hr : ScopeRep r) :
+    LocusEq ScopeGlue ⟨.s0_content, .dem⟩ r := by
+  cases r with
+  | mk tok role =>
+    cases tok <;> cases role <;> first | exact .refl _ | exact .fwd .shareContent | cases hr
+
+private theorem scope_rep_glued_s1 (r : Port ScopeTok) (hr : ScopeRep r) :
+    LocusEq ScopeGlue ⟨.s1_content, .dem⟩ r := by
+  cases r with
+  | mk tok role =>
+    cases tok <;> cases role <;> first | exact .refl _ | exact .bwd .shareContent | cases hr
+
+/-- Native MinusOne witness of `scope_obstruction` at Tier 1 (`RolePreserving`):
+    no cross-role gluing, no diagonal, no maps, no equality assumed. -/
+theorem scope_primitive_obstruction :
+    PrimitiveProjectionObstruction scopeSystem ScopeRep ⟨.s1_scope, .dem⟩ := by
+  refine ⟨⟨.s1_scope, .adm⟩, ⟨.s0_scope, .adm⟩, ?_,
+          coherent_hasHit_to_exclusive scopeSystem_coherent
+            ⟨.s1_scope, rfl, .refl _, .refl _⟩,
+          coherent_hasMiss_to_exclusive scopeSystem_coherent
+            ⟨.s0_scope, rfl, .refl _, .fwd .shareScope⟩⟩
+  intro r hr
+  constructor
+  · constructor
+    · intro h
+      cases h with
+      | intro t ht =>
+        have hd := locusEq_invariant ScopeGlue scopeLocus scopeGlue_respects_locus ht.2.2
+        cases t with
+        | s0_content => cases ht.1
+        | s1_content => cases ht.1
+        | s0_scope   => cases ht.1
+        | s1_scope   =>
+          have hbad : ScopeLocus.demScope = ScopeLocus.repContent := Eq.trans hd hr
+          cases hbad
+    · intro h
+      cases h with
+      | intro t ht =>
+        have hd := locusEq_invariant ScopeGlue scopeLocus scopeGlue_respects_locus ht.2.2
+        cases t with
+        | s0_content => cases ht.1
+        | s1_content => cases ht.1
+        | s0_scope   => cases ht.1
+        | s1_scope   =>
+          have hbad : ScopeLocus.demScope = ScopeLocus.repContent := Eq.trans hd hr
+          cases hbad
+  · constructor
+    · intro _
+      exact ⟨.s0_content, rfl, .fwd .shareS0, scope_rep_glued_s0 r hr⟩
+    · intro _
+      exact ⟨.s1_content, rfl, .fwd .shareS1, scope_rep_glued_s1 r hr⟩
+
+
+def contentOnly (s : Nat × Bool) : Bool := s.2
+def scopeOf (s : Nat × Bool) : Nat := s.1
+
+theorem scope_obstruction : KernelO contentOnly scopeOf (0, false) (1, false) :=
+  ⟨rfl, fun h => by cases h⟩
+
+/-- No decoder from content alone recovers scope (functional form of
+`Aleph.Obstruction.O_blocks_factors`, stated without importing that owner). -/
+theorem scope_not_decodable :
+    ¬ ∃ decode : Bool → Nat, ∀ s : Nat × Bool, decode (contentOnly s) = scopeOf s := by
+  rintro ⟨decode, hdec⟩
+  exact scope_obstruction.2
+    (Eq.trans (hdec (0, false)).symm (hdec (1, false)))
+
+
+inductive Row4 where | r0 | r1 | r2 | r3 deriving DecidableEq, Repr
+inductive Col2 where | c0 | c1 deriving DecidableEq, Repr
+
+def bipartiteTable : Row4 → Col2 → Polarity
+  | .r0, .c0 => .miss
+  | .r0, .c1 => .miss
+  | .r1, .c0 => .miss
+  | .r1, .c1 => .hit
+  | .r2, .c0 => .hit
+  | .r2, .c1 => .miss
+  | .r3, .c0 => .hit
+  | .r3, .c1 => .hit
+
+/-- Separating admitted rows from demanded columns removes diagonal self-pairing,
+    allowing 100% surjective cover alongside fixed-point-free `Polarity.flip`. -/
+theorem bipartite_full_cover_without_diagonal_reuse :
+    ∀ g : Col2 → Polarity, ∃ r : Row4, ∀ c : Col2, bipartiteTable r c = g c := by
+  intro g
+  cases h0 : g .c0 with
+  | miss =>
+    cases h1 : g .c1 with
+    | miss =>
+      refine ⟨.r0, fun c => ?_⟩
+      cases c
+      · exact h0.symm
+      · exact h1.symm
+    | hit =>
+      refine ⟨.r1, fun c => ?_⟩
+      cases c
+      · exact h0.symm
+      · exact h1.symm
+  | hit =>
+    cases h1 : g .c1 with
+    | miss =>
+      refine ⟨.r2, fun c => ?_⟩
+      cases c
+      · exact h0.symm
+      · exact h1.symm
+    | hit =>
+      refine ⟨.r3, fun c => ?_⟩
+      cases c
+      · exact h0.symm
+      · exact h1.symm
+
+/-! ### 3.3 Functional Specialization: Separation Countermodels & Exact Bridge Theorem -/
+
+
+def MissingImage {A Y : Type} (E : A → A → Y) (g : A → Y) : Prop :=
+  ¬ (∃ a : A, ∀ x : A, E a x = g x)
+
+def ProjectionObstruction {X R Z : Type} (π : X → R) (q : X → Z) : Prop :=
+  ∃ x y : X, π x = π y ∧ q x ≠ q y
+
+theorem diagonal_not_represented {A Y : Type} (E : A → A → Y) (t : Y → Y)
+    (free : ∀ y : Y, t y ≠ y) :
+    MissingImage E (fun x => t (E x x)) := by
+  intro h
+  cases h with
+  | intro a ha =>
+    exact free (E a a) (ha a).symm
+
+/-- Countermodel 1: Missing diagonal representation with ZERO projection obstruction
+    under the lossless report `π = id`. -/
+theorem missing_image_without_projection_obstruction :
+    let E : Bool → Bool → Bool := fun _ _ => false
+    let d : Bool → Bool := fun x => !(E x x)
+    MissingImage E d ∧
+      ¬ ProjectionObstruction (fun g : Bool → Bool => g) (fun g => g false) := by
+  refine ⟨diagonal_not_represented (fun _ _ => false) (fun b => !b)
+            (fun b => by cases b <;> intro h <;> cases h), ?_⟩
+  intro h
+  cases h with
+  | intro x h1 =>
+    cases h1 with
+    | intro y h2 =>
+      exact h2.2 (congrArg (fun g => g false) h2.1)
+
+/-- Countermodel 2: Nontrivial projection obstruction with ZERO missing image
+    (on `Y = Unit`, every `Bool → Unit` is represented). -/
+theorem projection_obstruction_without_missing_image :
+    let E : Bool → Bool → Unit := fun _ _ => ()
+    (∀ g : Bool → Unit, ¬ MissingImage E g) ∧
+      ProjectionObstruction (fun _ : Bool => ()) (fun b : Bool => b) := by
+  refine ⟨?_, ⟨false, true, rfl, fun h => by cases h⟩⟩
+  intro g hmiss
+  exact hmiss ⟨false, fun x => by cases g x; rfl⟩
+
+/-- General Bridge (Sufficiency): Missing image becomes a projection obstruction
+    precisely when a represented row collides with the missing diagonal under `π`
+    and separates from it under demand `q`. -/
+theorem missing_image_collision_induces_projection_obstruction
+    {A Y R Z : Type} (E : A → A → Y) (t : Y → Y)
+    (π : (A → Y) → R) (q : (A → Y) → Z) (a₀ : A)
+    (hcoll : π (E a₀) = π (fun x => t (E x x)))
+    (hsep  : q (E a₀) ≠ q (fun x => t (E x x))) :
+    ProjectionObstruction π q :=
+  ⟨E a₀, (fun x => t (E x x)), hcoll, hsep⟩
+
+/-- Exact Constructive Bridge (Biconditional): For any decidable representability
+    demand `repBool`, `ProjectionObstruction π repBool` holds IF AND ONLY IF some
+    represented function collides under `π` with some missing-image function. -/
+theorem bridge_decidable_rep_iff
+    {A Y R : Type} (E : A → A → Y) (π : (A → Y) → R)
+    (repBool : (A → Y) → Bool)
+    (hSpec : ∀ g : A → Y, repBool g = true ↔ ∃ a : A, ∀ x : A, E a x = g x) :
+    ProjectionObstruction π repBool ↔
+      ∃ f g : A → Y, (∃ a : A, ∀ x : A, E a x = f x) ∧ MissingImage E g ∧ π f = π g := by
+  constructor
+  · intro h
+    cases h with
+    | intro x h1 =>
+      cases h1 with
+      | intro y h2 =>
+        cases hx : repBool x with
+        | true =>
+          cases hy : repBool y with
+          | true =>
+            exact False.elim (h2.2 (Eq.trans hx hy.symm))
+          | false =>
+            refine ⟨x, y, (hSpec x).mp hx, ?_, h2.1⟩
+            intro hrep
+            have ht : repBool y = true := (hSpec y).mpr hrep
+            have hft : false = true := Eq.trans hy.symm ht
+            cases hft
+        | false =>
+          cases hy : repBool y with
+          | true =>
+            refine ⟨y, x, (hSpec y).mp hy, ?_, h2.1.symm⟩
+            intro hrep
+            have ht : repBool x = true := (hSpec x).mpr hrep
+            have hft : false = true := Eq.trans hx.symm ht
+            cases hft
+          | false =>
+            exact False.elim (h2.2 (Eq.trans hx hy.symm))
+  · intro h
+    cases h with
+    | intro f h1 =>
+      cases h1 with
+      | intro g h2 =>
+        refine ⟨f, g, h2.2.2, ?_⟩
+        intro heq
+        have hf : repBool f = true := (hSpec f).mpr h2.1
+        have hg : repBool g = true := Eq.trans heq.symm hf
+        exact h2.2.1 ((hSpec g).mp hg)
+
+/-- Exact recovery of `constant_report_induces_projection_obstruction` (zero axioms). -/
+theorem constant_report_induces_projection_obstruction
+    {A Y : Type} (E : A → A → Y) (a₀ : A) (t : Y → Y) (free : ∀ y : Y, t y ≠ y) :
+    ProjectionObstruction
+      (fun _ : (A → Y) => ())
+      (fun g : (A → Y) => ∃ a : A, ∀ x : A, E a x = g x) := by
+  refine ⟨E a₀, (fun x => t (E x x)), rfl, ?_⟩
+  intro heq
+  have hrep : ∃ a : A, ∀ x : A, E a x = E a₀ x := ⟨a₀, fun _ => rfl⟩
+  have hdiag : ∃ a : A, ∀ x : A, E a x = t (E x x) := Eq.mp heq hrep
+  exact diagonal_not_represented E t free hdiag
+
+/-! ### 3.4 Substructural Contrast: Pointed Magmoidal Category with Local Comagma Diagonals -/
+
+set_option linter.checkUnivs false in
+/-- Davydov–Selinger–Street minimal categorical layer for Lawvere's fixed-point theorem:
+    no Cartesian projections, no terminal `bang`, no monoidal coherence — ONLY
+    composition, a binary magma `#`, a designated point `pt`, and a local diagonal
+    comagma `diag` natural on `pt`-points (categorical counterpart of Tier-3 `SelfPairing`). -/
+structure PointedMagmoidalDiag where
+  Obj         : Type u
+  Hom         : Obj → Obj → Type v
+  comp        : {A B C : Obj} → Hom B C → Hom A B → Hom A C
+  comp_assoc  : ∀ {A B C D : Obj} (h : Hom C D) (g : Hom B C) (f : Hom A B),
+                  comp (comp h g) f = comp h (comp g f)
+  tensorObj   : Obj → Obj → Obj
+  tensorHom   : {A B C D : Obj} → Hom A B → Hom C D → Hom (tensorObj A C) (tensorObj B D)
+  pt          : Obj
+  diag        : (A : Obj) → Hom A (tensorObj A A)
+  diag_pt_nat : ∀ {A : Obj} (a : Hom pt A),
+                  comp (diag A) a = comp (tensorHom a a) (diag pt)
+
+theorem magmoidal_lawvere_fixed_point (M : PointedMagmoidalDiag.{u, v})
+    {A C : M.Obj} (F : M.Hom (M.tensorObj A A) C)
+    (weakRowSurj : ∀ g : M.Hom A C, ∃ a : M.Hom M.pt A,
+      ∀ x : M.Hom M.pt A, M.comp F (M.comp (M.tensorHom a x) (M.diag M.pt)) = M.comp g x)
+    (t : M.Hom C C) :
+    ∃ y : M.Hom M.pt C, M.comp t y = y := by
+  let g : M.Hom A C := M.comp t (M.comp F (M.diag A))
+  cases weakRowSurj g with
+  | intro a ha =>
+    refine ⟨M.comp F (M.comp (M.diag A) a), ?_⟩
+    have h1 : M.comp (M.comp t (M.comp F (M.diag A))) a =
+        M.comp t (M.comp F (M.comp (M.diag A) a)) :=
+      Eq.trans (M.comp_assoc t (M.comp F (M.diag A)) a)
+        (congrArg (M.comp t) (M.comp_assoc F (M.diag A) a))
+    exact Eq.trans h1.symm
+      (Eq.trans (ha a).symm (congrArg (M.comp F) (M.diag_pt_nat a).symm))
+
+/-! ## Section 4: Deriving the Dual Triad as Strictly Higher-Cost Layers -/
+
+/-! ### 4.1 Layer A: Kernel / Image from Total Functional Incidence -/
+
+def Ker {A B : Type} (f : A → B) (a₁ a₂ : A) : Prop := f a₁ = f a₂
+def Im  {A B : Type} (f : A → B) (b : B) : Prop := ∃ a : A, f a = b
+
+/-- Once functionality and totality are paid for (`f : A → B`), `Ker f` is exact
+    graph-incidence equivalence and `¬ Im f` is an empty admitted fiber. -/
+theorem ker_iff_incidence_profile_eq {A B : Type} (f : A → B) (a₁ a₂ : A) :
+    Ker f a₁ a₂ ↔ ∀ b : B, (f a₁ = b ↔ f a₂ = b) := by
+  constructor
+  · intro h b
+    rw [h]
+  · intro h
+    exact (h (f a₁)).mp rfl |>.symm
+
+theorem not_im_iff_empty_fiber {A B : Type} (f : A → B) (b : B) :
+    ¬ Im f b ↔ ∀ a : A, f a ≠ b := by
+  constructor
+  · intro h a ha
+    exact h ⟨a, ha⟩
+  · intro h hi
+    cases hi with
+    | intro a ha => exact h a ha
+
+theorem projectionObstruction_iff_ker_split {X R Z : Type} (π : X → R) (q : X → Z) :
+    ProjectionObstruction π q ↔ ∃ x y : X, Ker π x y ∧ q x ≠ q y :=
+  ⟨fun h => h, fun h => h⟩
+
+/-! ### 4.2 Layer B: Quotient / Residual & Contextual Congruence Falsifier (Nixon / GTOC) -/
+
+/-- Paying for a total report `π : X → R` upgrades bare non-apartness into a genuine
+    equivalence relation (`ReportEq`), unlike bare `¬ HasHit` in `g3_not_transitive`. -/
+def ReportEq {X R : Type} (π : X → R) (x y : X) : Prop := π x = π y
+
+theorem reportEq_refl  {X R : Type} (π : X → R) (x : X) : ReportEq π x x := rfl
+theorem reportEq_symm  {X R : Type} (π : X → R) {x y : X} (h : ReportEq π x y) :
+    ReportEq π y x := h.symm
+theorem reportEq_trans {X R : Type} (π : X → R) {x y z : X}
+    (h1 : ReportEq π x y) (h2 : ReportEq π y z) : ReportEq π x z := Eq.trans h1 h2
+
+
+
+theorem int_eq_zero_of_neg_natAbs_eq_zero (x : Int) (h : (-x).natAbs = 0) : x = 0 := by
+  cases x with
+  | ofNat n =>
+    cases n with
+    | zero => rfl
+    | succ _ => cases h
+  | negSucc _ =>
+    cases h
+
+
+structure CoupledSection where
+  atX  : Int × Int
+  atU1 : Int × Int
+  atU2 : Int × Int
+
+def coupledDefect (s : CoupledSection) : Int × Int := (-s.atX.1, -s.atX.2)
+def coupledQ1 (v : Int × Int) : Int := v.2
+def coupledQ2 (v : Int × Int) : Int := v.1
+def coupledJ1 (s : CoupledSection) : Nat := (coupledQ1 (coupledDefect s)).natAbs
+def coupledJ2 (s : CoupledSection) : Nat := (coupledQ2 (coupledDefect s)).natAbs
+def coupledI  (s : CoupledSection) : Nat :=
+  (coupledDefect s).1.natAbs + (coupledDefect s).2.natAbs +
+  ((coupledDefect s).1.natAbs + (coupledDefect s).2.natAbs)
+
+/-- Proposition 7.4.7-B (Non-necessity of joint-kernel triviality on coupled carriers):
+    Every edge has a nontrivial watcher kernel (`K_1 ∋ (1,0)`, `K_2 ∋ (0,1)`), yet
+    shared-fiber coboundary coupling forces All-Green → `I(s) = 0 ∧ s(x) = (0,0)`. -/
+theorem coupled_two_edge_nontrivial_kernels_sound :
+    (∃ v : Int × Int, v ≠ (0, 0) ∧ coupledQ1 v = 0) ∧
+    (∃ v : Int × Int, v ≠ (0, 0) ∧ coupledQ2 v = 0) ∧
+    (∀ s : CoupledSection, coupledJ1 s = 0 → coupledJ2 s = 0 →
+      coupledI s = 0 ∧ s.atX = (0, 0)) := by
+  refine ⟨⟨(1, 0), (fun h => by cases h), rfl⟩,
+          ⟨(0, 1), (fun h => by cases h), rfl⟩, ?_⟩
+  intro s h1 h2
+  constructor
+  · unfold coupledI coupledDefect
+    change (-s.atX.fst).natAbs + (-s.atX.snd).natAbs +
+           ((-s.atX.fst).natAbs + (-s.atX.snd).natAbs) = 0
+    change (-s.atX.snd).natAbs = 0 at h1
+    change (-s.atX.fst).natAbs = 0 at h2
+    rw [h2, h1]
+  · cases s with
+    | mk atX u1 u2 =>
+      cases atX with
+      | mk a b =>
+        have ha : a = 0 := int_eq_zero_of_neg_natAbs_eq_zero a h2
+        have hb : b = 0 := int_eq_zero_of_neg_natAbs_eq_zero b h1
+        rw [ha, hb]
+
+/-! ## Section 5: Master Audit & Zero-Axiom Census -/
+
+#print axioms scope_primitive_obstruction
+#print axioms scope_not_decodable
+#print axioms bipartite_full_cover_without_diagonal_reuse
+#print axioms coupled_two_edge_nontrivial_kernels_sound
+
 end Aleph.MinusOne

@@ -17,7 +17,7 @@ ROOTS = [
     "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/lean4",
 ]
 
-OUT = "atlas/papers/000_anomalon_cosmos/ana_education_classification.tsv"
+OUT = "atlas/documentation/anomalon_cosmos/ana_education_classification.tsv"
 
 
 def repo_root(start: Path) -> Path:

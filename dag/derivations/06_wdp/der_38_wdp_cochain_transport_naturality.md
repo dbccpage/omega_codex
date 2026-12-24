@@ -28,7 +28,7 @@ lean_theorems:
   - "composed_square"
   - "retraction_reflects_repair"
   - "homotopy_agrees_on_closed_classes"
-rust_oracle: "code/rust/src/wdp/linalg.rs"
+rust_oracle: "code/rust/wdp/linalg.rs"
 rust_oracle_gap: "Finite LGGR transport and retraction slice only; no executable coverage is asserted for all four generic declarations."
 test_tiers:
   unit: "code/rust/checks/checks_g05/tests/test_lggr_transport_recovery.rs"

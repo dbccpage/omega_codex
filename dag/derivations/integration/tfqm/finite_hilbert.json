@@ -133,7 +133,7 @@
       ],
       "id": "TFQ-0307",
       "lean4": [
-        "fm/lean/FiniteQM.lean",
+        "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean",
         "fm/lean/Math/QuantumInfo/BornNormalization.lean"
       ],
       "local_id": "A03-029",
@@ -173,7 +173,7 @@
       ],
       "id": "TFQ-0308",
       "lean4": [
-        "fm/lean/FiniteQM.lean"
+        "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean"
       ],
       "local_id": "A03-030",
       "name": "Born-uniqueness band slot is still a stub",
@@ -209,11 +209,11 @@
       ],
       "id": "TFQ-0309",
       "lean4": [
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.vecN_inner_conj_symm",
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.vecN_normSq_nonneg",
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.vecN_born_sum_one",
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.vecN_born_scale_invariant",
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.stage09_finite_hilbert_operator_price_synthesis"
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.vecN_inner_conj_symm",
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.vecN_normSq_nonneg",
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.vecN_born_sum_one",
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.vecN_born_scale_invariant",
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.stage09_finite_hilbert_operator_price_synthesis"
       ],
       "local_id": "A03-031",
       "name": "Ingredient ladder stops before the imported ceiling",
@@ -253,13 +253,13 @@
       ],
       "id": "TFQ-0310",
       "lean4": [
-        "fm/lean/Studies/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.row_monomial_intensity_descent",
-        "fm/lean/Studies/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.row_two_nonzero_cross_term_obstruction",
-        "fm/lean/Studies/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.dim3_projective_readout_non_descent",
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_add",
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_mul",
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_conj",
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_normSq"
+        "fm/lean/Sciences/Physics/Quantum/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.row_monomial_intensity_descent",
+        "fm/lean/Sciences/Physics/Quantum/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.row_two_nonzero_cross_term_obstruction",
+        "fm/lean/Sciences/Physics/Quantum/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.dim3_projective_readout_non_descent",
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_add",
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_mul",
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_conj",
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_normSq"
       ],
       "local_id": "A03-032",
       "name": "Finite Hilbert boundary from a presented carrier",
@@ -302,16 +302,16 @@
       ],
       "id": "TFQ-0311",
       "lean4": [
-        "fm/lean/FiniteQM.lean",
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.gaussHadamardRat_unitary_over_Q_i",
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.gaussHadamardRat_co_unitary_over_Q_i",
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.no_rat_sq_eq_two",
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.no_gaussRat_sq_eq_two",
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.notSpectral_no_gaussRat_eigenvalue",
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.matNAdj_involutive",
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.matUnit_adj",
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.matUnit_mul",
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.stage09_finite_hilbert_operator_price_synthesis"
+        "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean",
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.gaussHadamardRat_unitary_over_Q_i",
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.gaussHadamardRat_co_unitary_over_Q_i",
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.no_rat_sq_eq_two",
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.no_gaussRat_sq_eq_two",
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.notSpectral_no_gaussRat_eigenvalue",
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.matNAdj_involutive",
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.matUnit_adj",
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.matUnit_mul",
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.stage09_finite_hilbert_operator_price_synthesis"
       ],
       "local_id": "A03-033",
       "name": "Ordinary matrix algebra over C is not recovered",
@@ -350,9 +350,9 @@
       ],
       "id": "TFQ-0312",
       "lean4": [
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.no_gaussRat_sq_eq_two",
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.notSpectral_no_gaussRat_eigenvalue",
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.stage09_finite_hilbert_operator_price_synthesis"
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.no_gaussRat_sq_eq_two",
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.notSpectral_no_gaussRat_eigenvalue",
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.stage09_finite_hilbert_operator_price_synthesis"
       ],
       "local_id": "A03-034",
       "name": "Four necessity verdicts stay open beside the matrix gap",
@@ -491,11 +491,11 @@
       "id": "TFQ-0315",
       "lean4": [
         "fm/lean/Math/QuantumInfo/FiniteDensity.lean",
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_hermitian",
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_trace_one",
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_coherence_norm_identity",
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_idempotent",
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_purity_exceeds_diagonal_shadow"
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_hermitian",
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_trace_one",
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_coherence_norm_identity",
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_idempotent",
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_purity_exceeds_diagonal_shadow"
       ],
       "local_id": "A03-037",
       "name": "Exact density, ray, and population shadow",
@@ -578,7 +578,7 @@
       "lean4": [
         "fm/lean/Math/QuantumInfo/BornRedundancy.lean",
         "fm/lean/Math/QuantumInfo/BornNormalization.lean",
-        "fm/lean/FiniteQM.lean"
+        "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean"
       ],
       "local_id": "A03-039",
       "name": "Three Lean files stay on a narrow carrier",
@@ -723,7 +723,7 @@
         "external:unlocated"
       ],
       "lean": [
-        "fm/lean/FiniteQM.lean"
+        "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean"
       ],
       "rust": [],
       "imported_structure": [],
@@ -817,11 +817,11 @@
       ],
       "lean": [
         "fm/lean/Math/QuantumInfo/FiniteDensity.lean",
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_hermitian",
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_trace_one",
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_coherence_norm_identity",
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_idempotent",
-        "fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_purity_exceeds_diagonal_shadow"
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_hermitian",
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_trace_one",
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_coherence_norm_identity",
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_idempotent",
+        "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.pureDensity2Q_purity_exceeds_diagonal_shadow"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/density_matrix.rs"
@@ -1184,12 +1184,12 @@
     },
     "code/rust/src/qm/campaigns/density_matrix.rs": {
       "source_blob": "32e50477dba1de0a16507a343a95200f1b590500",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/density_matrix.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/density_matrix.rs",
       "destination_blob": "32e50477dba1de0a16507a343a95200f1b590500"
     },
     "code/rust/src/qm/exact_token.rs": {
       "source_blob": "570df7c82d239b5e20daf13c0fefbe76285a2e82",
-      "destination": "code/rust/src/tfqm_import/qm/exact_token.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/entrypoints/exact_token.rs",
       "destination_blob": "570df7c82d239b5e20daf13c0fefbe76285a2e82"
     },
     "fm/lean/Math/QuantumInfo/BornNormalization.lean": {
@@ -1232,9 +1232,9 @@
       "destination": "lean4/FiniteDensity.contract.score.yaml",
       "destination_blob": "64c535de41bbaa94e2fee3440a34598fb3d11690"
     },
-    "fm/lean/Studies/FiniteHilbertBoundary.lean": {
+    "fm/lean/Sciences/Physics/Quantum/FiniteHilbertBoundary.lean": {
       "source_blob": "f77a84aa275a2326545166eb71f82b0163a4d460",
-      "destination": "fm/lean/Studies/FiniteHilbertBoundary.lean",
+      "destination": "fm/lean/Sciences/Physics/Quantum/FiniteHilbertBoundary.lean",
       "destination_blob": "f77a84aa275a2326545166eb71f82b0163a4d460"
     },
     "lean4/FiniteHilbertBoundary.contract.score.yaml": {
@@ -1242,9 +1242,9 @@
       "destination": "lean4/FiniteHilbertBoundary.contract.score.yaml",
       "destination_blob": "d7b3c8f8382959358e6ae8e9e461ab8e54ce9f97"
     },
-    "fm/lean/FiniteQM.lean": {
+    "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean": {
       "source_blob": "3cf8406508e3e76bc6c2de3fa3a7487c26e44f6b",
-      "destination": "fm/lean/FiniteQM.lean",
+      "destination": "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean",
       "destination_blob": "3cf8406508e3e76bc6c2de3fa3a7487c26e44f6b"
     },
     "lean4/FiniteQM.contract.score.yaml": {
@@ -1252,9 +1252,9 @@
       "destination": "lean4/FiniteQM.contract.score.yaml",
       "destination_blob": "f876aae94d97905c9eada44438828bc36bf63d71"
     },
-    "fm/lean/Studies/GaussianMatrixRecoveryLift.lean": {
+    "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean": {
       "source_blob": "1350a6451c6ebf1ec23f156063f232fb2d91155c",
-      "destination": "fm/lean/Studies/GaussianMatrixRecoveryLift.lean",
+      "destination": "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean",
       "destination_blob": "1350a6451c6ebf1ec23f156063f232fb2d91155c"
     },
     "lean4/GaussianMatrixRecoveryLift.contract.score.yaml": {
@@ -1362,9 +1362,9 @@
       "destination": "lean4/InterferenceNonDescent.contract.score.yaml",
       "destination_blob": "9b4e7340c5134fed6bb2887880dcbc7d5ef530f0"
     },
-    "fm/lean/Studies/BornPairingBoundary.lean": {
+    "fm/lean/Sciences/Physics/Quantum/BornPairingBoundary.lean": {
       "source_blob": "a7af439a6e2eee855cb7bd85b39595e3e48aece6",
-      "destination": "fm/lean/Studies/BornPairingBoundary.lean",
+      "destination": "fm/lean/Sciences/Physics/Quantum/BornPairingBoundary.lean",
       "destination_blob": "a7af439a6e2eee855cb7bd85b39595e3e48aece6"
     },
     "lean4/BornPairingBoundary.contract.score.yaml": {
@@ -1414,9 +1414,9 @@
       "fm/lean/Math/QuantumInfo/BornRedundancy.lean",
       "fm/lean/Math/QuantumInfo/DualWitness.lean",
       "fm/lean/Math/QuantumInfo/FiniteDensity.lean",
-      "fm/lean/Studies/FiniteHilbertBoundary.lean",
-      "fm/lean/FiniteQM.lean",
-      "fm/lean/Studies/GaussianMatrixRecoveryLift.lean",
+      "fm/lean/Sciences/Physics/Quantum/FiniteHilbertBoundary.lean",
+      "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean",
+      "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean",
       "fm/lean/Math/Algebra/Z4ModuleOperatorAlgebra.lean"
     ],
     "closure": [
@@ -1518,7 +1518,7 @@
         }
       },
       {
-        "module": "fm/lean/Studies/GaussianMatrixRecoveryLift.lean",
+        "module": "fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean",
         "sha256": "813949e4c8c6527c7aff48899a2fc00917b4af143d929d3b5161208973a6bb34",
         "receipt": "dag/derivations/evidence/lean_receipts/campaign_tfq-0006_lean_replay.json",
         "receipt_blob": "d41f463e7a7dc5dab24e1ba4b8a5589a73df3c3c",
@@ -1562,7 +1562,7 @@
         }
       },
       {
-        "module": "fm/lean/FiniteQM.lean",
+        "module": "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean",
         "sha256": "597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726",
         "receipt": "dag/derivations/evidence/lean_receipts/campaign_tfq-0008_lean_replay.json",
         "receipt_blob": "f6e11136d873b2aa532bd869c6b45ca08400c5b5",
@@ -1645,7 +1645,7 @@
         }
       },
       {
-        "module": "fm/lean/FiniteQM.lean",
+        "module": "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean",
         "sha256": "597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726",
         "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json",
         "receipt_blob": "84d6124b983164ee37d513f447cf40b1c24d1d94",
@@ -1906,7 +1906,7 @@
         }
       },
       {
-        "module": "fm/lean/Studies/BornPairingBoundary.lean",
+        "module": "fm/lean/Sciences/Physics/Quantum/BornPairingBoundary.lean",
         "sha256": "1a25c045a339b3b72e372dec8ea59683a40558820e302ab6f44bd0d8b518ee29",
         "receipt": "dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json",
         "receipt_blob": "b7b10dcb06659e33137ab31bd91bdd93402c082e",
@@ -2239,7 +2239,7 @@
     {
       "file": "dag/derivations/09_finite_hilbert/tfq_0289_diagonal_density_with_coherences_unfixed.md",
       "label": "TFQ-0288",
-      "from": "../08_l1_to_l2/tfq_0288_pairing_audit_does_not_select_the_born_row.md",
+      "from": "../../08_l1_to_l2/tfq_0288_pairing_audit_does_not_select_the_born_row.md",
       "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations/08_l1_to_l2/tfq_0288_pairing_audit_does_not_select_the_born_row.md"
     },
     {
@@ -2257,13 +2257,13 @@
     {
       "file": "dag/derivations/09_finite_hilbert/tfq_0289_diagonal_density_with_coherences_unfixed.md",
       "label": "TFQ-0290",
-      "from": "../08_l1_to_l2/tfq_0290_direct_normalization_of_sector_weights.md",
+      "from": "../../08_l1_to_l2/tfq_0290_direct_normalization_of_sector_weights.md",
       "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations/08_l1_to_l2/tfq_0290_direct_normalization_of_sector_weights.md"
     },
     {
       "file": "dag/derivations/09_finite_hilbert/tfq_0297_inner_product_admission_slot_is_still_a_stub.md",
       "label": "TFQ-0296",
-      "from": "../08_l1_to_l2/tfq_0296_hilbert_inner_product_is_admitted_structure.md",
+      "from": "../../08_l1_to_l2/tfq_0296_hilbert_inner_product_is_admitted_structure.md",
       "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations/08_l1_to_l2/tfq_0296_hilbert_inner_product_is_admitted_structure.md"
     },
     {
@@ -2281,13 +2281,13 @@
     {
       "file": "dag/derivations/09_finite_hilbert/tfq_0298_bra_ket_section_remains_non_canonical.md",
       "label": "TFQ-0299",
-      "from": "../08_l1_to_l2/tfq_0299_orthogonal_additivity_is_an_extra_frame_law.md",
+      "from": "../../08_l1_to_l2/tfq_0299_orthogonal_additivity_is_an_extra_frame_law.md",
       "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations/08_l1_to_l2/tfq_0299_orthogonal_additivity_is_an_extra_frame_law.md"
     },
     {
       "file": "dag/derivations/09_finite_hilbert/tfq_0307_gleason_route_for_dimension_at_least_three.md",
       "label": "TFQ-0306",
-      "from": "../08_l1_to_l2/tfq_0306_born_uniqueness_stays_an_imported_boundary.md",
+      "from": "../../08_l1_to_l2/tfq_0306_born_uniqueness_stays_an_imported_boundary.md",
       "to": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations/08_l1_to_l2/tfq_0306_born_uniqueness_stays_an_imported_boundary.md"
     },
     {
@@ -2442,43 +2442,43 @@
     },
     {
       "file": "dag/derivations/09_finite_hilbert/tfq_0310_finite_hilbert_boundary_from_a_presented_carrier.md",
-      "label": "`fm/lean/Studies/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.row_monomial_intensity_descent`",
+      "label": "`fm/lean/Sciences/Physics/Quantum/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.row_monomial_intensity_descent`",
       "from": "../../lean4/",
       "to": "../../../lean4/FiniteHilbertBoundary.lean"
     },
     {
       "file": "dag/derivations/09_finite_hilbert/tfq_0310_finite_hilbert_boundary_from_a_presented_carrier.md",
-      "label": "`fm/lean/Studies/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.row_two_nonzero_cross_term_obstruction`",
+      "label": "`fm/lean/Sciences/Physics/Quantum/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.row_two_nonzero_cross_term_obstruction`",
       "from": "../../lean4/",
       "to": "../../../lean4/FiniteHilbertBoundary.lean"
     },
     {
       "file": "dag/derivations/09_finite_hilbert/tfq_0310_finite_hilbert_boundary_from_a_presented_carrier.md",
-      "label": "`fm/lean/Studies/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.dim3_projective_readout_non_descent`",
+      "label": "`fm/lean/Sciences/Physics/Quantum/FiniteHilbertBoundary.lean::HilbertWalk.FiniteHilbertBoundary.dim3_projective_readout_non_descent`",
       "from": "../../lean4/",
       "to": "../../../lean4/FiniteHilbertBoundary.lean"
     },
     {
       "file": "dag/derivations/09_finite_hilbert/tfq_0310_finite_hilbert_boundary_from_a_presented_carrier.md",
-      "label": "`fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_add`",
+      "label": "`fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_add`",
       "from": "../../lean4/",
       "to": "../../../lean4/GaussianMatrixRecoveryLift.lean"
     },
     {
       "file": "dag/derivations/09_finite_hilbert/tfq_0310_finite_hilbert_boundary_from_a_presented_carrier.md",
-      "label": "`fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_mul`",
+      "label": "`fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_mul`",
       "from": "../../lean4/",
       "to": "../../../lean4/GaussianMatrixRecoveryLift.lean"
     },
     {
       "file": "dag/derivations/09_finite_hilbert/tfq_0310_finite_hilbert_boundary_from_a_presented_carrier.md",
-      "label": "`fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_conj`",
+      "label": "`fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_conj`",
       "from": "../../lean4/",
       "to": "../../../lean4/GaussianMatrixRecoveryLift.lean"
     },
     {
       "file": "dag/derivations/09_finite_hilbert/tfq_0310_finite_hilbert_boundary_from_a_presented_carrier.md",
-      "label": "`fm/lean/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_normSq`",
+      "label": "`fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean::GaussianMatrixRecoveryLift.toGaussRat_normSq`",
       "from": "../../lean4/",
       "to": "../../../lean4/GaussianMatrixRecoveryLift.lean"
     },

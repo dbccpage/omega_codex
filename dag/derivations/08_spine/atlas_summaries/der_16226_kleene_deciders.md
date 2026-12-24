@@ -2,7 +2,7 @@
 
 The Lean module `Computation.KleeneDeciders` is unchanged. It imports `Computation.DiagonalHalting`. This census does not redo `realises`, `negation`, or `precompose`, and it does not decide self-halting. Those four stay in Lean. The receipt allows only `propext` and `Quot.sound`. No agreement with `Nat.Partrec` is claimed. Codes, pair values, and bounds are integers. No floating value is formed.
 
-The Rust census is `code/rust/src/spine/succession/kleene_deciders.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
+The Rust census is `code/rust/math/information_theory/succession/kleene_deciders.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
 
 - Task: for \(a\) and \(b\) from 0 through 8, check the shell \(\max(a,b)^2 \le \mathrm{pair}(a,b) < (\max(a,b)+1)^2\) and that the 81 pair values are pairwise distinct. Check that the 56 codes have pairwise distinct encodings. A code of depth 2 is not a row of that class. For \(x\) from 0 through 8, check that zero returns 0 and succ returns \(x+1\), and that no other value at most 8 is returned. Check left and right on \(\mathrm{pair}(a,b)\), pair of zero and succ, and comp of succ after succ. Check flip at 0 and at 1, comp of flip after zero, and comp of flip after comp of succ after zero on \(x\) from 0 through 4. Check right of \(\mathrm{pair}(0,n)\) for \(n\) from 0 through 8. Check that search of right at \(\mathrm{pair}(0,0)\) returns 0, and that input 1 has no output \(k \le 8\). Comparison class: the 81 pairs, the 56 codes, and those evaluation rows. Cost: 355 checked rows. The bound 8 is not a bound on every returned integer.
 

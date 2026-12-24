@@ -46,7 +46,7 @@ lean_theorems:
   - "missing_memory_update_countermodel"
   - "missing_terminalizer_countermodel"
   - "missing_policy_countermodel"
-rust_oracle: "code/rust/src/wdp_genesis_bridges/adapter_completeness.rs"
+rust_oracle: "code/rust/wdp/genesis_bridges/adapter_completeness.rs"
 test_tiers:
   unit: "code/rust/tests/port/genesis_bridges.rs"
   integration: "code/rust/tests/port/genesis_bridges.rs"
@@ -125,7 +125,7 @@ All declarations in `WitnessedDifference.ObserverAdapterCompleteness` are compil
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/genesis_bridges/adapter_completeness.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

@@ -9,9 +9,9 @@
       "destination_blob": "aa0c16f9299efcac1ac53f3e5b82c1603dd28056"
     },
     {
-      "source": "atlas/archive/education/hamilton_noether_sources/everett/pictures.png",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/pictures.png",
       "source_blob": "f77867f1ec65c1528c106fdb0cb5c6ec762d3335",
-      "destination": "atlas/archive/education/hamilton_noether_sources/everett/pictures.png",
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/pictures.png",
       "destination_blob": "f77867f1ec65c1528c106fdb0cb5c6ec762d3335"
     },
     {
@@ -21,15 +21,15 @@
       "destination_blob": "77a7a10bd1afadb3b1d5ec54d709f101708f3437"
     },
     {
-      "source": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/review.md",
       "source_blob": "aa4f3008b1ad87f957f3cf903de008544cb58c15",
-      "destination": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/review.md",
       "destination_blob": "aa4f3008b1ad87f957f3cf903de008544cb58c15"
     },
     {
-      "source": "atlas/archive/education/hamilton_noether_sources/everett/two_sheets.pdf",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/two_sheets.pdf",
       "source_blob": "ebf352fff312ef03a12fefd92f7d9306ed98c33f",
-      "destination": "atlas/archive/education/hamilton_noether_sources/everett/two_sheets.pdf",
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/two_sheets.pdf",
       "destination_blob": "ebf352fff312ef03a12fefd92f7d9306ed98c33f"
     },
     {
@@ -39,69 +39,69 @@
       "destination_blob": "4f80931d774861726dbb43a59c6fe60d7124f404"
     },
     {
-      "source": "atlas/archive/everett_mw/double_slit_measurement_and_interpretation.md",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_double_slit/double_slit_measurement_and_interpretation.md",
       "source_blob": "b5ab6b002ed3343d9e4c39b83888fe5cf325dbd7",
-      "destination": "atlas/archive/everett_mw/double_slit_measurement_and_interpretation.md",
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_double_slit/double_slit_measurement_and_interpretation.md",
       "destination_blob": "b5ab6b002ed3343d9e4c39b83888fe5cf325dbd7"
     },
     {
-      "source": "atlas/archive/everett_mw/double_slit_research_receipt.md",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_double_slit/double_slit_research_receipt.md",
       "source_blob": "87b83b77da9103e8917dbdd5e563371d0d65646f",
-      "destination": "atlas/archive/everett_mw/double_slit_research_receipt.md",
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_double_slit/double_slit_research_receipt.md",
       "destination_blob": "87b83b77da9103e8917dbdd5e563371d0d65646f"
     },
     {
-      "source": "atlas/archive/everett_mw/everett_draft_audit.md",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/everett_draft_audit.md",
       "source_blob": "7ffd9d02a28a9ac656faa3da0e42d1913afb6ed9",
-      "destination": "atlas/archive/everett_mw/everett_draft_audit.md",
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/everett_draft_audit.md",
       "destination_blob": "7ffd9d02a28a9ac656faa3da0e42d1913afb6ed9"
     },
     {
-      "source": "atlas/archive/everett_mw/everett_from_weights_math_only.md",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/everett_from_weights_math_only.md",
       "source_blob": "6591664b116d4121e3d4ce5c7590c3320a411e0f",
-      "destination": "atlas/archive/everett_mw/everett_from_weights_math_only.md",
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/everett_from_weights_math_only.md",
       "destination_blob": "6591664b116d4121e3d4ce5c7590c3320a411e0f"
     },
     {
-      "source": "atlas/archive/everett_mw/marbles_to_everett.md",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/marbles_to_everett.md",
       "source_blob": "26f7a938855492eed08750b146e0880251fa63c5",
-      "destination": "atlas/archive/everett_mw/marbles_to_everett.md",
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/marbles_to_everett.md",
       "destination_blob": "26f7a938855492eed08750b146e0880251fa63c5"
     },
     {
-      "source": "atlas/archive/everett_mw/referee_report_2026-11-02.md",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/referee_report_2026-11-02.md",
       "source_blob": "cd18b391023faf93b825e24c1763df7d0df757d6",
-      "destination": "atlas/archive/everett_mw/referee_report_2026-11-02.md",
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/referee_report_2026-11-02.md",
       "destination_blob": "cd18b391023faf93b825e24c1763df7d0df757d6"
     },
     {
-      "source": "atlas/archive/everett_mw/refuting_everett_assessment.md",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/refuting_everett_assessment.md",
       "source_blob": "9a9f87f367b3cd2e8457bdabb1de986c951fe306",
-      "destination": "atlas/archive/everett_mw/refuting_everett_assessment.md",
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/refuting_everett_assessment.md",
       "destination_blob": "9a9f87f367b3cd2e8457bdabb1de986c951fe306"
     },
     {
-      "source": "atlas/archive/everett_mw/review_2026-11-02.md",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/review_2026-11-02.md",
       "source_blob": "76d99bbab77ecc5d74bab791b3feb67ce4a651a9",
-      "destination": "atlas/archive/everett_mw/review_2026-11-02.md",
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/review_2026-11-02.md",
       "destination_blob": "76d99bbab77ecc5d74bab791b3feb67ce4a651a9"
     },
     {
-      "source": "atlas/archive/everett_mw/threads_many_worlds.md",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/threads_many_worlds.md",
       "source_blob": "657904149bb2360a85d0684742543e5ed03e8f96",
-      "destination": "atlas/archive/everett_mw/threads_many_worlds.md",
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/threads_many_worlds.md",
       "destination_blob": "657904149bb2360a85d0684742543e5ed03e8f96"
     },
     {
-      "source": "atlas/archive/everett_mw/threads_replies.md",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_double_slit/threads_replies.md",
       "source_blob": "40bb231df391c0a85ac03ede5344766f59c874be",
-      "destination": "atlas/archive/everett_mw/threads_replies.md",
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_double_slit/threads_replies.md",
       "destination_blob": "40bb231df391c0a85ac03ede5344766f59c874be"
     },
     {
-      "source": "atlas/archive/everett_mw/where_to_contest_multiverse_realism.md",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/where_to_contest_multiverse_realism.md",
       "source_blob": "9748fd7ece4eeecb365f8ed3a4385046122632eb",
-      "destination": "atlas/archive/everett_mw/where_to_contest_multiverse_realism.md",
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/where_to_contest_multiverse_realism.md",
       "destination_blob": "9748fd7ece4eeecb365f8ed3a4385046122632eb"
     },
     {
@@ -113,45 +113,45 @@
   ],
   "original_scripts": [
     {
-      "source": "atlas/archive/education/hamilton_noether_sources/everett/render.py",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/render.py",
       "blob": "6fd0ed738f21ba1780aad81d62d48498fccc84d0"
     },
     {
-      "source": "atlas/archive/everett_mw/check_conjugate_measure.py",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/check_conjugate_measure.py",
       "blob": "cb870d63abc44d5f05b45ea210aebabc98fa41ee"
     },
     {
-      "source": "atlas/archive/everett_mw/check_everett.py",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/check_everett.py",
       "blob": "23dea9a88b414bace3d889e61e9fad059940f8dc"
     },
     {
-      "source": "atlas/archive/everett_mw/check_math.py",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_double_slit/check_math.py",
       "blob": "886143f0651e74b87bc61a8060a1fef2d874a104"
     },
     {
-      "source": "atlas/archive/everett_mw/count_many_worlds.py",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/count_many_worlds.py",
       "blob": "66295170d3cb6e115119aabac3950139fbe72cbf"
     },
     {
-      "source": "atlas/archive/everett_mw/count_replies.py",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_double_slit/count_replies.py",
       "blob": "6a0b5d873f6f44c701ae59ced37f9afd0f76ed6a"
     },
     {
-      "source": "atlas/archive/everett_mw/count_threads_safe.py",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/count_threads_safe.py",
       "blob": "c228a158ef5f8a2df16691f6050e2d68553795ff"
     },
     {
-      "source": "atlas/archive/everett_mw/test_measurement_boundaries.py",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/test_measurement_boundaries.py",
       "blob": "689ed4b05cce88bd6ee8309ad4298aa9befef2b2"
     },
     {
-      "source": "atlas/archive/everett_mw/test_post_counters.py",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/test_post_counters.py",
       "blob": "5485524df1d0b71f744f2dc28d40ce1a058d85c3"
     }
   ],
   "original_replays": [
     {
-      "source": "atlas/archive/everett_mw/check_conjugate_measure.py",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/check_conjugate_measure.py",
       "source_blob": "cb870d63abc44d5f05b45ea210aebabc98fa41ee",
       "exit": 0,
       "output": [
@@ -159,7 +159,7 @@
       ]
     },
     {
-      "source": "atlas/archive/everett_mw/check_everett.py",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/check_everett.py",
       "source_blob": "23dea9a88b414bace3d889e61e9fad059940f8dc",
       "exit": 0,
       "output": [
@@ -189,7 +189,7 @@
       ]
     },
     {
-      "source": "atlas/archive/everett_mw/check_math.py",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_double_slit/check_math.py",
       "source_blob": "886143f0651e74b87bc61a8060a1fef2d874a104",
       "exit": 0,
       "output": [
@@ -212,7 +212,7 @@
       ]
     },
     {
-      "source": "atlas/archive/everett_mw/count_many_worlds.py",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/count_many_worlds.py",
       "source_blob": "66295170d3cb6e115119aabac3950139fbe72cbf",
       "exit": 0,
       "output": [
@@ -223,7 +223,7 @@
       ]
     },
     {
-      "source": "atlas/archive/everett_mw/count_replies.py",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_double_slit/count_replies.py",
       "source_blob": "6a0b5d873f6f44c701ae59ced37f9afd0f76ed6a",
       "exit": 0,
       "output": [
@@ -232,7 +232,7 @@
       ]
     },
     {
-      "source": "atlas/archive/everett_mw/count_threads_safe.py",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/count_threads_safe.py",
       "source_blob": "c228a158ef5f8a2df16691f6050e2d68553795ff",
       "exit": 0,
       "output": [
@@ -241,13 +241,13 @@
       ]
     },
     {
-      "source": "atlas/archive/everett_mw/test_measurement_boundaries.py",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/test_measurement_boundaries.py",
       "source_blob": "689ed4b05cce88bd6ee8309ad4298aa9befef2b2",
       "exit": 0,
       "output": "Ran 7 tests"
     },
     {
-      "source": "atlas/archive/everett_mw/test_post_counters.py",
+      "source": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/test_post_counters.py",
       "source_blob": "5485524df1d0b71f744f2dc28d40ce1a058d85c3",
       "exit": 0,
       "output": "Ran 13 tests"
@@ -257,7 +257,7 @@
     {
       "page": "atlas/archive/education/hamilton_noether_sources/everett/README.md",
       "target": "two_sheets.pdf",
-      "destination": "atlas/archive/education/hamilton_noether_sources/everett/two_sheets.pdf"
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/two_sheets.pdf"
     },
     {
       "page": "atlas/archive/education/hamilton_noether_sources/everett/README.md",
@@ -282,7 +282,7 @@
     {
       "page": "atlas/archive/education/hamilton_noether_sources/everett/README.md",
       "target": "review.md",
-      "destination": "atlas/archive/education/hamilton_noether_sources/everett/review.md"
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/review.md"
     },
     {
       "page": "atlas/archive/education/hamilton_noether_sources/everett/README.md",
@@ -292,7 +292,7 @@
     {
       "page": "atlas/archive/education/hamilton_noether_sources/everett/response.md",
       "target": "review.md",
-      "destination": "atlas/archive/education/hamilton_noether_sources/everett/review.md"
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/review.md"
     },
     {
       "page": "atlas/archive/education/hamilton_noether_sources/everett/response.md",
@@ -300,104 +300,104 @@
       "historical_object": "793c745afbee9a95132b1277c5ac532df5eb66bd"
     },
     {
-      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "page": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/review.md",
       "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/atlas/papers/everett_mw/marbles_to_everett.md#L20-L36",
       "historical_object": "18bcaeaaa74a1747a622e28ca8f0bf8d6115cc1a"
     },
     {
-      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "page": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/review.md",
       "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/atlas/papers/everett_mw/marbles_to_everett.md#L54-L64",
       "historical_object": "18bcaeaaa74a1747a622e28ca8f0bf8d6115cc1a"
     },
     {
-      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "page": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/review.md",
       "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/atlas/papers/everett_mw/marbles_to_everett.md#L48-L64",
       "historical_object": "18bcaeaaa74a1747a622e28ca8f0bf8d6115cc1a"
     },
     {
-      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "page": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/review.md",
       "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/atlas/papers/everett_mw/marbles_to_everett.md#L89-L101",
       "historical_object": "18bcaeaaa74a1747a622e28ca8f0bf8d6115cc1a"
     },
     {
-      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "page": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/review.md",
       "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/atlas/papers/everett_mw/marbles_to_everett.md#L8",
       "historical_object": "18bcaeaaa74a1747a622e28ca8f0bf8d6115cc1a"
     },
     {
-      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "page": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/review.md",
       "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/atlas/papers/everett_mw/marbles_to_everett.md#L76-L97",
       "historical_object": "18bcaeaaa74a1747a622e28ca8f0bf8d6115cc1a"
     },
     {
-      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "page": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/review.md",
       "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/atlas/papers/everett_mw/threads_many_worlds.md#L13-L15",
       "historical_object": "657904149bb2360a85d0684742543e5ed03e8f96"
     },
     {
-      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "page": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/review.md",
       "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/atlas/papers/everett_mw/marbles_to_everett.md#L62-L81",
       "historical_object": "18bcaeaaa74a1747a622e28ca8f0bf8d6115cc1a"
     },
     {
-      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "page": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/review.md",
       "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/education/l1_to_many_worlds/codex_primitive_to_hamilton_noether/everett/render.py#L28-L53",
       "historical_object": "c73c2477b83f54ba0bfd25163b783ec6add6ef85"
     },
     {
-      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "page": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/review.md",
       "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/atlas/papers/everett_mw/marbles_to_everett.md#L10-L16",
       "historical_object": "18bcaeaaa74a1747a622e28ca8f0bf8d6115cc1a"
     },
     {
-      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "page": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/review.md",
       "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/education/l1_to_many_worlds/codex_primitive_to_hamilton_noether/everett/render.py#L88-L91",
       "historical_object": "c73c2477b83f54ba0bfd25163b783ec6add6ef85"
     },
     {
-      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "page": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/review.md",
       "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/atlas/papers/everett_mw/marbles_to_everett.md#L22-L26",
       "historical_object": "18bcaeaaa74a1747a622e28ca8f0bf8d6115cc1a"
     },
     {
-      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "page": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/review.md",
       "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/atlas/papers/everett_mw/marbles_to_everett.md#L109-L114",
       "historical_object": "18bcaeaaa74a1747a622e28ca8f0bf8d6115cc1a"
     },
     {
-      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "page": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/review.md",
       "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/education/l1_to_many_worlds/codex_primitive_to_hamilton_noether/everett/README.md#L3-L7",
       "historical_object": "e425a47ef511396951a7d562021b537b419cede6"
     },
     {
-      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "page": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/review.md",
       "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/education/l1_to_many_worlds/codex_primitive_to_hamilton_noether/everett/three_tweets.txt",
       "historical_object": "4cccae68e2e8b05ed42455752ec1f74ee4f6fc24"
     },
     {
-      "page": "atlas/archive/education/hamilton_noether_sources/everett/review.md",
+      "page": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/review.md",
       "target": "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/446fa049/education/l1_to_many_worlds/codex_primitive_to_hamilton_noether/everett/render.py#L88-L95",
       "historical_object": "c73c2477b83f54ba0bfd25163b783ec6add6ef85"
     },
     {
       "page": "atlas/archive/everett_mw/README.md",
       "target": "double_slit_measurement_and_interpretation.md",
-      "destination": "atlas/archive/everett_mw/double_slit_measurement_and_interpretation.md"
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_double_slit/double_slit_measurement_and_interpretation.md"
     },
     {
       "page": "atlas/archive/everett_mw/README.md",
       "target": "double_slit_research_receipt.md",
-      "destination": "atlas/archive/everett_mw/double_slit_research_receipt.md"
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_double_slit/double_slit_research_receipt.md"
     },
     {
       "page": "atlas/archive/everett_mw/README.md",
       "target": "everett_from_weights_math_only.md",
-      "destination": "atlas/archive/everett_mw/everett_from_weights_math_only.md"
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/everett_from_weights_math_only.md"
     },
     {
       "page": "atlas/archive/everett_mw/README.md",
       "target": "everett_draft_audit.md",
-      "destination": "atlas/archive/everett_mw/everett_draft_audit.md"
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/everett_draft_audit.md"
     },
     {
       "page": "atlas/archive/everett_mw/README.md",
@@ -407,37 +407,37 @@
     {
       "page": "atlas/archive/everett_mw/README.md",
       "target": "marbles_to_everett.md",
-      "destination": "atlas/archive/everett_mw/marbles_to_everett.md"
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/marbles_to_everett.md"
     },
     {
       "page": "atlas/archive/everett_mw/README.md",
       "target": "where_to_contest_multiverse_realism.md",
-      "destination": "atlas/archive/everett_mw/where_to_contest_multiverse_realism.md"
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/where_to_contest_multiverse_realism.md"
     },
     {
       "page": "atlas/archive/everett_mw/README.md",
       "target": "refuting_everett_assessment.md",
-      "destination": "atlas/archive/everett_mw/refuting_everett_assessment.md"
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/refuting_everett_assessment.md"
     },
     {
       "page": "atlas/archive/everett_mw/README.md",
       "target": "referee_report_2026-11-02.md",
-      "destination": "atlas/archive/everett_mw/referee_report_2026-11-02.md"
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/referee_report_2026-11-02.md"
     },
     {
       "page": "atlas/archive/everett_mw/README.md",
       "target": "threads_replies.md",
-      "destination": "atlas/archive/everett_mw/threads_replies.md"
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_double_slit/threads_replies.md"
     },
     {
       "page": "atlas/archive/everett_mw/README.md",
       "target": "threads_many_worlds.md",
-      "destination": "atlas/archive/everett_mw/threads_many_worlds.md"
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/threads_many_worlds.md"
     },
     {
       "page": "atlas/archive/everett_mw/README.md",
       "target": "review_2026-11-02.md",
-      "destination": "atlas/archive/everett_mw/review_2026-11-02.md"
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/review_2026-11-02.md"
     },
     {
       "page": "atlas/archive/everett_mw/README.md",
@@ -460,24 +460,24 @@
       "historical_object": "f8bf2b389eff05423b24a2097e941ebb0ba9beed"
     },
     {
-      "page": "atlas/archive/everett_mw/referee_report_2026-11-02.md",
+      "page": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/referee_report_2026-11-02.md",
       "target": "refuting_everett_assessment.md",
-      "destination": "atlas/archive/everett_mw/refuting_everett_assessment.md"
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/refuting_everett_assessment.md"
     },
     {
-      "page": "atlas/archive/everett_mw/referee_report_2026-11-02.md",
+      "page": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/referee_report_2026-11-02.md",
       "target": "everett_from_weights_math_only.md",
-      "destination": "atlas/archive/everett_mw/everett_from_weights_math_only.md"
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/everett_from_weights_math_only.md"
     },
     {
-      "page": "atlas/archive/everett_mw/refuting_everett_assessment.md",
+      "page": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/refuting_everett_assessment.md",
       "target": "referee_report_2026-11-02.md",
-      "destination": "atlas/archive/everett_mw/referee_report_2026-11-02.md"
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/referee_report_2026-11-02.md"
     },
     {
-      "page": "atlas/archive/everett_mw/refuting_everett_assessment.md",
+      "page": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/refuting_everett_assessment.md",
       "target": "everett_from_weights_math_only.md",
-      "destination": "atlas/archive/everett_mw/everett_from_weights_math_only.md"
+      "destination": "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/everett_from_weights_math_only.md"
     }
   ],
   "active_registry_dependency_checksums": 26

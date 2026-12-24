@@ -4,7 +4,7 @@
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** OWE-52 is the historical obligation discharged on its stated terms by the Lean module. This note records the finite census. It does not replace `gate_iff`, `tableau_iff`, or `polynomial_tableau_size`.
 - **Counterexamples / Excluded Scope** countermodel: an input list of length 3 or more. obstructs: reading the counts \(1, 2, 4\) and the widths \(1, 2, 3\) as every gate. countermodel: a machine whose width is above 2, a tap list longer than 1, or a clock above 2. obstructs: reading the twelve rows as `tableau_iff` for every machine, and reading \(3, 9, 15 \le 3, 11, 19\) as `polynomial_tableau_size` for every tap bound.
-- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/Math/Computation/LocalTableau.lean) · [Rust census](../../../code/rust/src/spine/succession/local_tableau.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/LocalTableau.json)
+- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/Math/Computation/LocalTableau.lean) · [Rust census](../../../code/rust/math/information_theory/succession/local_tableau.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/LocalTableau.json)
 
 ## Census
 
@@ -44,11 +44,11 @@ The receipt `LocalTableau.json` records Lean 4.33.0 and allows `propext` and `Qu
 
 ## Atlas summary
 
-Source: [der_16200_local_tableau.md](../../../atlas/der_16200_local_tableau.md).
+Source: [der_16200_local_tableau.md](atlas_summaries/der_16200_local_tableau.md).
 
 The Lean module `Computation.LocalTableau` is unchanged. `gate_iff` says a gate CNF is modeled exactly when the output bit equals the Boolean function on the input bits. `gate_clauses` counts \(2^n\) clauses on an input list of length \(n\). `gate_width` says each of those clauses has width \(n+1\). `tableau_iff` says the compiled CNF of a clocked machine has a model exactly when some branch sequence accepts. `polynomial_tableau_size` bounds the clause count by \(w + t \cdot w \cdot 2^{k+1} + 1\) when every tap list has length at most \(k\), and each gate clause then has width at most \(k+2\). The Rust census does not range over every machine, so it does not show those three statements as host-wide theorems.
 
-The Rust census is `code/rust/src/spine/succession/local_tableau.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
+The Rust census is `code/rust/math/information_theory/succession/local_tableau.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
 
 - Task: count gate clauses and read their widths. Comparison class: input lists of length \(0\), \(1\), and \(2\), and every Boolean function on those lists. Cost: one clause per input pattern. The counts are \(2^0 = 1\), \(2^1 = 2\), and \(2^2 = 4\), so the widths are \(1\), \(2\), and \(3\). Across \(2\), \(4\), and \(16\) functions that is \(74\) clauses. The same \(148\) assignments of inputs and output match the gate equation. A list longer than \(2\) is not a row.
 - Task: compare models of one compiled CNF with accepting branch sequences. Comparison class: one machine of width \(2\), tap length at most \(1\), clocks \(0\), \(1\), and \(2\), and all four start rows. Site \(0\) reads itself and returns the XOR of the branch and that bit. Site \(1\) copies the branch. The accepted cell is site \(0\). Cost: \(1168\) assignments of the formula variables and \(28\) branch runs. The clause counts are \(3\), \(9\), and \(15\), and the stated bound at \(k = 1\) is \(3\), \(11\), and \(19\). The longest gate clause has width \(3 = k+2\). A model exists exactly when some branch sequence accepts. Two of the twelve rows reject, both at clock \(0\) with site \(0\) false. No other machine is read.

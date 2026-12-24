@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24248. Recovered claim (low value): Six-binding source with eight-way type sharing expands inferred schema to 299,593 nodes (resource-bound counterexample, fixed) Read in dag/derivations/integration/omega_products_2026-11-13/s2/review/REPORT.md (sha256 6a8514100412), Fixed findings P1. A check exists (code/rust/src/autop/autop_s2/tests/review_regressions.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-24248. Recovered claim (low value): Six-binding source with eight-way type sharing expands inferred schema to 299,593 nodes (resource-bound counterexample, fixed) Read in dag/derivations/integration/omega_products_2026-11-13/s2/review/REPORT.md (sha256 6a8514100412), Fixed findings P1. A check exists (code/rust/autop/autop_s2/tests/review_regressions.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "b007e93bcf4b371eac7346e78f03d9ebed1dc7c3c174700d4b84e1ea1c65f448",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

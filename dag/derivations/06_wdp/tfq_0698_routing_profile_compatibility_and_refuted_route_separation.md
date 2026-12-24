@@ -15,7 +15,7 @@ lean_module: "WitnessedDifference.Routing"
 lean_theorems:
   - "outside_profile_ne_refuted"
   - "refuted_route_requires_profile"
-rust_oracle: "code/rust/src/wdp_standalone_calculi/prime_triad_router.rs"
+rust_oracle: "code/rust/wdp/standalone_calculi/prime_triad_router.rs"
 test_tiers:
   unit: "code/rust/tests/port/standalone_calculi.rs"
   integration: "code/rust/tests/port/standalone_calculi.rs"
@@ -69,7 +69,7 @@ All declarations in `WitnessedDifference.Routing` are compiled under Lean 4.33.0
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/standalone_calculi/prime_triad_router.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

@@ -29,9 +29,9 @@ In accordance with strict constructive principles:
 - [`absent: not located`](../../lean4/)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`code/rust/src/finite_probability/majorization.rs`](../../code/rust/src/)
-- [`code/rust/src/finite_probability/markov_chain.rs`](../../code/rust/src/)
-- [`code/rust/src/finite_probability/stochastic_map.rs`](../../code/rust/src/)
+- [`code/rust/math/finite_probability/majorization.rs`](../../code/rust/src/)
+- [`code/rust/math/finite_probability/markov_chain.rs`](../../code/rust/src/)
+- [`code/rust/math/finite_probability/stochastic_map.rs`](../../code/rust/src/)
 
 ---
 

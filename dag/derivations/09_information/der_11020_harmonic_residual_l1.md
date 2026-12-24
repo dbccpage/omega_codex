@@ -11,7 +11,7 @@ the residual on an edge `a → b` is `ω - (u b - u a)`.
   the residual usually called harmonic.
 - **Cost.** The sum of the absolute values of the residual, with unit weights.
 
-Checked in `fm/lean/HarmonicResidualL1.lean` (core only, no imports, axioms
+Checked in `fm/lean/Math/Analysis/HarmonicResidualL1.lean` (core only, no imports, axioms
 within propext and Quot.sound, 15 theorems), for every integer scale `c`:
 
 | Graph and claim | Balanced residual | Its cost | Least cost over every potential |
@@ -51,7 +51,7 @@ other claims or other weights.
 
 ## §4. Rust check
 
-`code/rust/src/spine/information/harmonic_residual_l1.rs` holds residual, balance and cost for a
+`code/rust/math/information_theory/information/harmonic_residual_l1.rs` holds residual, balance and cost for a
 graph given as an edge list. `code/rust/checks/checks_g07/tests/test_harmonic_residual_l1.rs`
 (5 tests), for every `c` in `-3..=3`:
 

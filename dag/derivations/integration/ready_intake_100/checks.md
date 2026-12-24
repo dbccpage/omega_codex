@@ -29,9 +29,9 @@ cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p tfqm_finit
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p theory_of_finite_qm --lib
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p theory_of_finite_qm --test ready_intake --test ready_followup --test queue_contextuality
 python dag/derivations/integration/ready_intake_100/replay.py
-python -B dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_deletions.py
-python -B dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py
-python -B dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py
+python -B dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_3_regime_deletions.py
+python -B dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_5_forcing_checks.py
+python -B dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_10_post_seal_checks.py
 ```
 
 The frame replay enumerates unordered residue triples **with replacement**. Distinct integer rays can have the same residue. For the Cabello calculation, the support argument in OWE-3166 reduces all real vertices to a finite search. The replay then reconstructs and checks every symmetric matrix against all 18 ray values before computing its characteristic polynomial.

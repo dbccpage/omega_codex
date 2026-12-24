@@ -64,43 +64,43 @@
       ],
       "sources": [
         {
-          "path": "code/rust/src/classical_action_wave/Cargo.toml",
+          "path": "code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/Cargo.toml",
           "sha256": "7b779ab26f98cb7f2dd62e1be934e93ab20eed264312114a090acecd9def346c"
         },
         {
-          "path": "code/rust/src/classical_action_wave/build.rs",
+          "path": "code/rust/genesis_tm/build.rs",
           "sha256": "1de89c670397df868c84f607922b9c4767b66a376c48f251070f117eb862fd13"
         },
         {
-          "path": "code/rust/src/classical_action_wave/cases.rs",
+          "path": "code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/cases.rs",
           "sha256": "5b3e10e54eed759abd3c20b2a443060fd54a2df632fb6f5ed25b54fc4da47a6f"
         },
         {
-          "path": "code/rust/src/classical_action_wave/laurent.rs",
+          "path": "code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/laurent.rs",
           "sha256": "07ff084629f43b5a8198f1a7d001004f4359187ee68d2eadfb020080a36e170e"
         },
         {
-          "path": "code/rust/src/classical_action_wave/lib.rs",
+          "path": "code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/lib.rs",
           "sha256": "e3da9251be740d472c8ecdaa6e4270ce451fecf185507c90bf77cdd7440a32d0"
         },
         {
-          "path": "code/rust/src/classical_action_wave/tests/case_tests.rs",
+          "path": "code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/tests/case_tests.rs",
           "sha256": "47c8141806a93113616679c064f2aa5884792cabcfa596dfc76d879ce54a27c1"
         },
         {
-          "path": "code/rust/src/classical_action_wave/tests/mutation_campaign.rs",
+          "path": "code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/tests/mutation_campaign.rs",
           "sha256": "3699bd1a518a55cf53ec7df1c981bdd677332e3684d003c690789c4bbda22a10"
         },
         {
-          "path": "code/rust/src/classical_action_wave/tests/properties.rs",
+          "path": "code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/tests/properties.rs",
           "sha256": "9922218fa6edd3c749eb624865c8a1b0258c223b959b1318e75f482b961a6a99"
         },
         {
-          "path": "code/rust/src/classical_action_wave/tests/reference_agreement.rs",
+          "path": "code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/tests/reference_agreement.rs",
           "sha256": "8b4d0f076f9bf481d6af898ef3b34a575d9dcff2ac84e7b42e149444a05e5e69"
         },
         {
-          "path": "code/rust/src/classical_action_wave/wave.rs",
+          "path": "code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/wave.rs",
           "sha256": "f2c6fb6c49351902ec83dc9c5c92d7b024c77938f79fb646005eebfdf6e4a12c"
         }
       ],
@@ -119,7 +119,7 @@
         }
       ],
       "local_dependencies": [
-        "code/rust/src/governance"
+        "code/rust/governance"
       ],
       "build_inputs": [
         {
@@ -131,39 +131,39 @@
           "sha256": "a0811bda9d85a5c5999a84cbef9a099e7098ee21543c8ba900e69ed05cd2594f"
         },
         {
-          "path": "code/rust/src/governance/Cargo.toml",
+          "path": "code/rust/governance/Cargo.toml",
           "sha256": "b7ae08ddd0c7c53b4a01934d108544cbca38665948820c0d050fb4f7c2eaf8aa"
         },
         {
-          "path": "code/rust/src/governance/src/bin/governance-check.rs",
+          "path": "code/rust/governance/bin/governance-check.rs",
           "sha256": "0d3e61604da22ef5af2602107d09f37cc6063ff32686175610604e55c70295d9"
         },
         {
-          "path": "code/rust/src/governance/src/buildtime.rs",
+          "path": "code/rust/governance/buildtime.rs",
           "sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54"
         },
         {
-          "path": "code/rust/src/governance/src/descriptor.rs",
+          "path": "code/rust/governance/descriptor.rs",
           "sha256": "259c44a1ead93a358d416fd6901377b0dea93c93c8a178711795e14ebadf8055"
         },
         {
-          "path": "code/rust/src/governance/src/lib.rs",
+          "path": "code/rust/governance/lib.rs",
           "sha256": "711c4706ce6b52a0c88b5592c42b9e1ac5431e0d995d8b1398329fc50f9b4081"
         },
         {
-          "path": "code/rust/src/governance/src/policy.rs",
+          "path": "code/rust/governance/policy.rs",
           "sha256": "e859abdf9b1c494c75dca2d5d503fca3db0bc14ae746fa0ef7dadf848050cd02"
         },
         {
-          "path": "code/rust/src/governance/src/repo.rs",
+          "path": "code/rust/governance/repo.rs",
           "sha256": "3cd394747f97ae637f5d53ed2f05d0bf1ca386f0c743261d298631628913bfc2"
         },
         {
-          "path": "code/rust/src/governance/src/score.rs",
+          "path": "code/rust/governance/score.rs",
           "sha256": "840c01413306730286cf7c219fe548bd388760a0e1deadb86479275190c75382"
         },
         {
-          "path": "code/rust/src/governance/src/verify.rs",
+          "path": "code/rust/governance/verify.rs",
           "sha256": "a99fe98135e6594e49d5d636da52df40e94c04b382b2802fa5778e283d270abb"
         }
       ]
@@ -216,15 +216,15 @@
       ],
       "sources": [
         {
-          "path": "code/rust/src/variety_graph/Cargo.toml",
+          "path": "code/rust/variety_graph/Cargo.toml",
           "sha256": "1ba4e2b341bdf262470b1822110934fb929421487fd4455f2fc6e8e5bba8a621"
         },
         {
-          "path": "code/rust/src/variety_graph/build.rs",
+          "path": "code/rust/variety_fisher/build.rs",
           "sha256": "1de89c670397df868c84f607922b9c4767b66a376c48f251070f117eb862fd13"
         },
         {
-          "path": "code/rust/src/variety_graph/lib.rs",
+          "path": "code/rust/variety_fisher/lib.rs",
           "sha256": "cb8665c9f387b8a02c283a954bd9bbdc6ef8e3fc29ce34a5e810ba3b60989d0a"
         }
       ],
@@ -243,7 +243,7 @@
         }
       ],
       "local_dependencies": [
-        "code/rust/src/governance"
+        "code/rust/governance"
       ],
       "build_inputs": [
         {
@@ -255,39 +255,39 @@
           "sha256": "a0811bda9d85a5c5999a84cbef9a099e7098ee21543c8ba900e69ed05cd2594f"
         },
         {
-          "path": "code/rust/src/governance/Cargo.toml",
+          "path": "code/rust/governance/Cargo.toml",
           "sha256": "b7ae08ddd0c7c53b4a01934d108544cbca38665948820c0d050fb4f7c2eaf8aa"
         },
         {
-          "path": "code/rust/src/governance/src/bin/governance-check.rs",
+          "path": "code/rust/governance/bin/governance-check.rs",
           "sha256": "0d3e61604da22ef5af2602107d09f37cc6063ff32686175610604e55c70295d9"
         },
         {
-          "path": "code/rust/src/governance/src/buildtime.rs",
+          "path": "code/rust/governance/buildtime.rs",
           "sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54"
         },
         {
-          "path": "code/rust/src/governance/src/descriptor.rs",
+          "path": "code/rust/governance/descriptor.rs",
           "sha256": "259c44a1ead93a358d416fd6901377b0dea93c93c8a178711795e14ebadf8055"
         },
         {
-          "path": "code/rust/src/governance/src/lib.rs",
+          "path": "code/rust/governance/lib.rs",
           "sha256": "711c4706ce6b52a0c88b5592c42b9e1ac5431e0d995d8b1398329fc50f9b4081"
         },
         {
-          "path": "code/rust/src/governance/src/policy.rs",
+          "path": "code/rust/governance/policy.rs",
           "sha256": "e859abdf9b1c494c75dca2d5d503fca3db0bc14ae746fa0ef7dadf848050cd02"
         },
         {
-          "path": "code/rust/src/governance/src/repo.rs",
+          "path": "code/rust/governance/repo.rs",
           "sha256": "3cd394747f97ae637f5d53ed2f05d0bf1ca386f0c743261d298631628913bfc2"
         },
         {
-          "path": "code/rust/src/governance/src/score.rs",
+          "path": "code/rust/governance/score.rs",
           "sha256": "840c01413306730286cf7c219fe548bd388760a0e1deadb86479275190c75382"
         },
         {
-          "path": "code/rust/src/governance/src/verify.rs",
+          "path": "code/rust/governance/verify.rs",
           "sha256": "a99fe98135e6594e49d5d636da52df40e94c04b382b2802fa5778e283d270abb"
         }
       ]
@@ -338,19 +338,19 @@
       ],
       "sources": [
         {
-          "path": "code/rust/src/variety_fisher/Cargo.toml",
+          "path": "code/rust/variety_fisher/Cargo.toml",
           "sha256": "a38de7c74e49c34d7e0da1cab614ccc30df94422a7118c93d508c321cad36da3"
         },
         {
-          "path": "code/rust/src/variety_fisher/build.rs",
+          "path": "code/rust/sciences/physics/quantum_physics/verification/gleason_checks/build.rs",
           "sha256": "1de89c670397df868c84f607922b9c4767b66a376c48f251070f117eb862fd13"
         },
         {
-          "path": "code/rust/src/variety_fisher/lib.rs",
+          "path": "code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lib.rs",
           "sha256": "b80ed300d27055bf6c72bed7ba5518cec07ed1c060defe87f7bc9a32da7e8095"
         },
         {
-          "path": "code/rust/src/variety_fisher/tests/fisher_q_identities.rs",
+          "path": "code/rust/variety_fisher/tests/fisher_q_identities.rs",
           "sha256": "498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c"
         }
       ],
@@ -365,7 +365,7 @@
         }
       ],
       "local_dependencies": [
-        "code/rust/src/governance"
+        "code/rust/governance"
       ],
       "build_inputs": [
         {
@@ -377,39 +377,39 @@
           "sha256": "a0811bda9d85a5c5999a84cbef9a099e7098ee21543c8ba900e69ed05cd2594f"
         },
         {
-          "path": "code/rust/src/governance/Cargo.toml",
+          "path": "code/rust/governance/Cargo.toml",
           "sha256": "b7ae08ddd0c7c53b4a01934d108544cbca38665948820c0d050fb4f7c2eaf8aa"
         },
         {
-          "path": "code/rust/src/governance/src/bin/governance-check.rs",
+          "path": "code/rust/governance/bin/governance-check.rs",
           "sha256": "0d3e61604da22ef5af2602107d09f37cc6063ff32686175610604e55c70295d9"
         },
         {
-          "path": "code/rust/src/governance/src/buildtime.rs",
+          "path": "code/rust/governance/buildtime.rs",
           "sha256": "dadf86ee7dd440fa412ebfb97e8424ca7a589bcfb16133a9fb8e4ce5a62fdb54"
         },
         {
-          "path": "code/rust/src/governance/src/descriptor.rs",
+          "path": "code/rust/governance/descriptor.rs",
           "sha256": "259c44a1ead93a358d416fd6901377b0dea93c93c8a178711795e14ebadf8055"
         },
         {
-          "path": "code/rust/src/governance/src/lib.rs",
+          "path": "code/rust/governance/lib.rs",
           "sha256": "711c4706ce6b52a0c88b5592c42b9e1ac5431e0d995d8b1398329fc50f9b4081"
         },
         {
-          "path": "code/rust/src/governance/src/policy.rs",
+          "path": "code/rust/governance/policy.rs",
           "sha256": "e859abdf9b1c494c75dca2d5d503fca3db0bc14ae746fa0ef7dadf848050cd02"
         },
         {
-          "path": "code/rust/src/governance/src/repo.rs",
+          "path": "code/rust/governance/repo.rs",
           "sha256": "3cd394747f97ae637f5d53ed2f05d0bf1ca386f0c743261d298631628913bfc2"
         },
         {
-          "path": "code/rust/src/governance/src/score.rs",
+          "path": "code/rust/governance/score.rs",
           "sha256": "840c01413306730286cf7c219fe548bd388760a0e1deadb86479275190c75382"
         },
         {
-          "path": "code/rust/src/governance/src/verify.rs",
+          "path": "code/rust/governance/verify.rs",
           "sha256": "a99fe98135e6594e49d5d636da52df40e94c04b382b2802fa5778e283d270abb"
         }
       ]

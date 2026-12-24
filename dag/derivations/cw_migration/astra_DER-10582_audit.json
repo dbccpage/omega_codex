@@ -129,7 +129,7 @@
           "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
           "corpus": "omega_codex",
           "converted_to_md": false,
-          "repo_path": "atlas/atlas_claim_ledger.md"
+          "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md"
         }
       },
       {
@@ -248,7 +248,7 @@
           "store_id": null,
           "score": 0.4544,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -299,7 +299,7 @@
           "store_id": null,
           "score": 0.4293,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -316,7 +316,7 @@
           "store_id": null,
           "score": 0.361,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -807,7 +807,7 @@
           "store_id": null,
           "score": 0.3127,
           "attributes": {
-            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md",
+            "repo_path": "atlas/ANA-004-WDP/witnessed_difference_programme_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -925,7 +925,7 @@
           "store_id": null,
           "score": 0.4477,
           "attributes": {
-            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
+            "repo_path": "atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -1111,7 +1111,7 @@
           "store_id": null,
           "score": 0.5015,
           "attributes": {
-            "repo_path": "fm/lean/HarmonicResidualL1.lean",
+            "repo_path": "fm/lean/Math/Analysis/HarmonicResidualL1.lean",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "lean4",
@@ -1330,7 +1330,7 @@
           "store_id": null,
           "score": 0.4252,
           "attributes": {
-            "repo_path": "code/rust/checks/checks_g05/src/bin/check_cycle_balance_phi1.rs",
+            "repo_path": "code/rust/checks/checks_g05/bin/check_cycle_balance_phi1.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -1338,7 +1338,7 @@
             "sha256": "50d5d2eb17f87911d5ac64d741d1deb8d65b3b109427f2854d9032e4e8c23657",
             "orig_ext": ".rs"
           },
-          "text_preview": "# `code/rust/checks/checks_g05/src/bin/check_cycle_balance_phi1.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/checks/checks_g05/src/bin/check_cycle_balance_phi1.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `50d5d2eb17f87911d5ac64d741d1deb8d65b3b109427f2854d9032e4e8c23657`\n\n```rust\n//! `check_cycle_balance_"
+          "text_preview": "# `code/rust/checks/checks_g05/bin/check_cycle_balance_phi1.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/checks/checks_g05/bin/check_cycle_balance_phi1.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `50d5d2eb17f87911d5ac64d741d1deb8d65b3b109427f2854d9032e4e8c23657`\n\n```rust\n//! `check_cycle_balance_"
         },
         {
           "result_index": 1,
@@ -1703,7 +1703,7 @@
           "store_id": null,
           "score": 0.3182,
           "attributes": {
-            "repo_path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/docs/mutation_audit.md",
+            "repo_path": "atlas/ANA-090-LGGR-I/docs/mutation_audit.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -1711,7 +1711,7 @@
             "sha256": "e7f43f9bc9b5150f6b2ec6f2ca2bdaf194fdf1134e23b00e8eeeb09d77e56fce",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/docs/mutation_audit.md` | **SHA-256:** `e7f43f9bc9b5150f6b2ec6f2ca2bdaf194fdf1134e23b00e8eeeb09d77e56fce`\n\n# Mutation and falsifier audit\n\nVersion 1.2.4 \u2014 2026-10-15\n\nThe tests do more than replay successful examples. They first inject an invalid"
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/ANA-090-LGGR-I/docs/mutation_audit.md` | **SHA-256:** `e7f43f9bc9b5150f6b2ec6f2ca2bdaf194fdf1134e23b00e8eeeb09d77e56fce`\n\n# Mutation and falsifier audit\n\nVersion 1.2.4 \u2014 2026-10-15\n\nThe tests do more than replay successful examples. They first inject an invalid"
         },
         {
           "result_index": 10,
@@ -1866,7 +1866,7 @@
           "store_id": null,
           "score": 0.3191,
           "attributes": {
-            "repo_path": "atlas/archive/finite_quantum_mechanics/finite_quantum_mechanics_claim_ledger.md",
+            "repo_path": "atlas/ANA-300-TFQM/docs/finite_quantum_mechanics_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "tfqm",
             "section": "atlas_archive",
@@ -1932,7 +1932,7 @@
           "store_id": null,
           "score": 0.314,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -1940,7 +1940,7 @@
             "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
             "orig_ext": ".md"
           },
-          "text_preview": "json)\n- Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs](../code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs)\n- Document references: [dag/derivations/01_pregenesis/foundation_notes/research_map.md](../dag/derivations/01_pregenes"
+          "text_preview": "json)\n- Rust checks: [code/rust/checks/checks_g02/bin/check_primitive_difference.rs](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs), [code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs](../code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs)\n- Document references: [dag/derivations/01_pregenesis/foundation_notes_research_map.md](../dag/derivations/01_pregenes"
         },
         {
           "result_index": 11,

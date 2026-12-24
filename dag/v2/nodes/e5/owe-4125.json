@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16726. Recovered claim (low value): asynchronous_replay_order_prefix_peak_envelope_and_robustness: Asynchronous arrival-order permutation prefix-peak envelope and robustness audit: 1. general commutative endpoint invariance vs. positive-mass prefix envelope laws: - For any 3-step multiset (d1, d2, d3), the endpoint sum d1 + d2 + d3 Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L3110. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.asynchronous_replay_order_prefix_peak_envelope_and_robustness) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16726. Recovered claim (low value): asynchronous_replay_order_prefix_peak_envelope_and_robustness: Asynchronous arrival-order permutation prefix-peak envelope and robustness audit: 1. general commutative endpoint invariance vs. positive-mass prefix envelope laws: - For any 3-step multiset (d1, d2, d3), the endpoint sum d1 + d2 + d3 Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L3110. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.asynchronous_replay_order_prefix_peak_envelope_and_robustness) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "af1ca0d679c5be33b17b4dc1028eebce090bb12fb31e25b074f49e23dc152cd5",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Closure agreement over 4,096 cross-incidence link sets: 243 consistent, 2,916 forced and 49,152 possible comparisons; all 8 three-link subsets tested. Read in dag/derivations/01_pregenesis/owe_05/review.md (sha256 ce6497f075b7), First extension. The reader could not decide whether a node carries it (code/rust/tests/spine/distinction.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): Closure agreement over 4,096 cross-incidence link sets: 243 consistent, 2,916 forced and 49,152 possible comparisons; all 8 three-link subsets tested. Read in dag/derivations/01_pregenesis/owe_05_review.md (sha256 ce6497f075b7), First extension. The reader could not decide whether a node carries it (code/rust/tests/spine/distinction.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "5bf8974469ff87200b86b9a98fa18f8cab5f18b51eb9f6f4d0f0a756272007ae",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

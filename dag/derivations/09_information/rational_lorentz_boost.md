@@ -9,7 +9,7 @@ comparison. For rational coefficients `a` and `b`, the map
 every rational displacement. The second theorem instantiates this with
 `a = 5/4` and `b = 3/4` and checks the exact formula
 `((5t − 3x)/4, (5x − 3t)/4)`. Both theorems use only `propext` and
-`Quot.sound`. [Lean proof](../lean4/WitnessedDifference/RationalLorentzBoost.lean)
+`Quot.sound`. [Lean proof](../../../fm/lean/Math/WitnessedDifference/RationalLorentzBoost.lean)
 
 The Rust check covers 169 exact rational displacements and checks the specific
 transformation `(0, 4) ↦ (−3, 5)`, with squared interval `−16`. The
@@ -29,8 +29,8 @@ The physical inputs are a calibrated Lorentzian interval and the ideal clock
 law. The example uses legs with positive rational roots. Extending it to
 arbitrary rational timelike legs would require a representation for roots
 that are irrational or a restriction on the admitted legs.
-[Finite clock comparison](../dag/derivations/06_wdp/clock_comparison/README.md)
-· [Rust checks](../code/rust/tests/rational_lorentz_boost.rs)
+[Finite clock comparison](../06_wdp/clock_comparison/README.md)
+· [Rust checks](../../../code/rust/tests/rational_lorentz_boost.rs)
 
 ```powershell
 lake build WitnessedDifference.FiniteHermitianization

@@ -36,10 +36,10 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`lean4/quantum_mechanics/BornRedundancy.lean`](../../../lean4/BornRedundancy.lean)
-- [`lean4/quantum_mechanics/BornRedundancy.lean::listSum_normalize`](../../../lean4/BornRedundancy.lean)
-- [`lean4/quantum_mechanics/BornRedundancy.lean::normalize_idempotent`](../../../lean4/BornRedundancy.lean)
-- [`lean4/quantum_mechanics/BornRedundancy.lean::ray_quotient_classification`](../../../lean4/BornRedundancy.lean)
+- [`lean4/quantum_mechanics/BornRedundancy.lean`](../../../fm/lean/Math/QuantumInfo/BornRedundancy.lean)
+- [`lean4/quantum_mechanics/BornRedundancy.lean::listSum_normalize`](../../../fm/lean/Math/QuantumInfo/BornRedundancy.lean)
+- [`lean4/quantum_mechanics/BornRedundancy.lean::normalize_idempotent`](../../../fm/lean/Math/QuantumInfo/BornRedundancy.lean)
+- [`lean4/quantum_mechanics/BornRedundancy.lean::ray_quotient_classification`](../../../fm/lean/Math/QuantumInfo/BornRedundancy.lean)
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_core_phase_sorkin_gleason_busch_tsirelson_dynamics_route_composition`](../../../lean4/DerivationDagQMClosure.lean)
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_to_l2_and_cross_fragment_route_composition`](../../../lean4/DerivationDagQMClosure.lean)
 

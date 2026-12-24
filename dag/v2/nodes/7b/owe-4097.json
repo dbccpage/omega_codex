@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Resolved by DER-32062 (filled_triangle_closure_vs_budget_exactness). Recovered claim (low value): filled_triangle_closure_vs_budget_exactness: D1 o D0=0; D1(1,1,1)=1; budget drift (1,1,2)=D0(0,1,2) with zero residual. Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVII.lean (sha256 bfa2af7f8da6), Thm 3.2. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVII.lean:LggrVII.filled_triangle_closure_vs_budget_exactness) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Resolved by DER-32062 (filled_triangle_closure_vs_budget_exactness). Recovered claim (low value): filled_triangle_closure_vs_budget_exactness: D1 o D0=0; D1(1,1,1)=1; budget drift (1,1,2)=D0(0,1,2) with zero residual. Read in ../../../../fm/lean/Math/LGGR/LggrVII.lean (sha256 bfa2af7f8da6), Thm 3.2. A check exists (../../../../fm/lean/Math/LGGR/LggrVII.lean:LggrVII.filled_triangle_closure_vs_budget_exactness) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "8af9e314a596e97ab91be5b4e15aac00e832d23d14fef753c458aa24415cccfb",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16722. Recovered claim (low value): multi_cycle_catalyst_wear_vs_periodic_rejuvenation_schedule: Multi-cycle constructor catalyst wear and periodic rejuvenation schedule audit: 1. general uniform-wear ceiling breach vs. bounded rejuvenation laws: - For any integer-scaled wear delta ≥ 1 and global tolerance tau_cat ≥ 0, whenever n * Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L2922. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.multi_cycle_catalyst_wear_vs_periodic_rejuvenation_schedule) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16722. Recovered claim (low value): multi_cycle_catalyst_wear_vs_periodic_rejuvenation_schedule: Multi-cycle constructor catalyst wear and periodic rejuvenation schedule audit: 1. general uniform-wear ceiling breach vs. bounded rejuvenation laws: - For any integer-scaled wear delta ≥ 1 and global tolerance tau_cat ≥ 0, whenever n * Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L2922. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.multi_cycle_catalyst_wear_vs_periodic_rejuvenation_schedule) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "523998063a301573d7eb0808e7b026c4868c49afe1c7325c7a7394d968ee1154",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

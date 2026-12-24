@@ -4,7 +4,7 @@
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** OWE-4378, OWE-7115, and OWE-50 are the historical obligations discharged on their stated terms by the Lean module. This note records the finite census. It does not replace `equal_history_replay`, `bcnf_implies_3nf`, or `axis_energy_quadrature`.
 - **Counterexamples / Excluded Scope** countermodel: grid 0, where the strict comparison is not stated, and any grid of size 9 or greater. obstructs: reading the census as every grid. countermodel: an attribute other than 0 or 1, a side that repeats an attribute or uses another order, and a dependency list of length 4 or greater. obstructs: reading the census as every attribute type. countermodel: a right side contained in its left side. obstructs: feeding the checkers an input the stated nontrivial lists exclude. countermodel: a determinant that fails the supplied superkey test. obstructs: reading the rows as acceptance of every dependency list. countermodel: an event outside the 14-event alphabet, a list of length 5 or greater, and a start state other than `genesisP`. obstructs: reading the census as every event list.
-- **Lean / Rust / Receipt Pointers** [Lean](../../../lean4/WitnessedDifference/ContractCorrespondence.lean) · [Rust census](../../../code/rust/src/spine/succession/contract_correspondence.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/ContractCorrespondence.json)
+- **Lean / Rust / Receipt Pointers** [Lean](../../../lean4/WitnessedDifference/ContractCorrespondence.lean) · [Rust census](../../../code/rust/math/information_theory/succession/contract_correspondence.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/ContractCorrespondence.json)
 
 ## Census
 
@@ -42,11 +42,11 @@ The receipt `ContractCorrespondence.json` records Lean 4.33.0 and allows `propex
 
 ## Atlas summary
 
-Source: [der_16203_contract_correspondence.md](../../../atlas/der_16203_contract_correspondence.md).
+Source: [der_16203_contract_correspondence.md](atlas_summaries/der_16203_contract_correspondence.md).
 
 The Lean module `WitnessedDifference.ContractCorrespondence` is unchanged. `equal_history_replay` rewrites either event list by the given equality, so the same `replayP` result holds at every common state. `bcnf_implies_3nf` says that a list on which every determinant passes the supplied superkey test also passes the supplied superkey-or-prime test. `axis_energy_quadrature` identifies `E(i, 0)` with `sq` and, for every positive grid, checks `3 * trapScaled(sq, n) = 2 n^3 + n` and `6 * trapScaled(sq, n) - n > 4 n^3`. The receipt allows only `propext` and `Quot.sound`.
 
-The Rust census is `code/rust/src/spine/succession/contract_correspondence.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`. It calls `replay` from the passage mirror and evaluates `trapScaled` and `sq` as integer recursions. No second stepper and no floating quotient are built.
+The Rust census is `code/rust/math/information_theory/succession/contract_correspondence.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`. It calls `replay` from the passage mirror and evaluates `trapScaled` and `sq` as integer recursions. No second stepper and no floating quotient are built.
 
 - Task: check the named axis square on a finite grid range. Comparison class: `n` from 1 through 8, and the marks `i` from 0 through 8 that those grids read. Cost: nine comparisons of `E(i, 0) = i^2 + 0^2` with `sq(i) = i^2`, then eight values of `trapScaled(sq, n) = n^2 + 2 \sum_{i=1}^{n-1} i^2`. On these grids that value is 1, 6, 19, 44, 85, 146, 231, 344, the cleared equality holds, and the cleared strict comparison holds. Grid 0 is not a row. Grid 9 is not a row.
 - Task: check the superkey test against the superkey-or-prime test. Comparison class: the attribute set `{0, 1}`, sides the four subsets written in increasing order, and the 7 dependencies whose right side is not contained in the left side. Lists of those dependencies of length 0 through 3: 400 lists. Superkey tables on the four sides: 16. Prime tables on the two attributes: 4. Cost: 25600 scans, of which 6944 meet the superkey hypothesis, and those 6944 are accepted by the superkey-or-prime checker. A repeated attribute, another order, an attribute outside `{0, 1}`, and a list of length 4 are not rows. A determinant that fails the superkey test is not a hypothesis row.

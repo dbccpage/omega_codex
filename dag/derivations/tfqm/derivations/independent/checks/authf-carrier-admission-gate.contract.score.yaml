@@ -87,7 +87,7 @@
     "failure_policy": "Token/table/record boundaries validate before dependent operations; typed input/resource/check/duplicate failures pass through Outcome/evaluate and CLI. File reads and JSON nesting are bounded and handles close before validation. Unexpected programming errors and cancellation propagate; invocation and test resources have explicit ownership.",
     "operational_cost": "Reads at most 1 MiB plus one overflow byte exactly once and scans O(bytes) with constant scanner state. JSON is bounded to 128 nested containers before parsing; candidate selection visits at most 64 entries. File handles close before record verification. SHA-256 binds the same bytes parsed, not a later file reread.",
     "origin": {
-      "path": "fm/lean/Studies/CarrierAdmissionGate.lean",
+      "path": "fm/lean/Derivations/Studies/CarrierAdmissionGate.lean",
       "sha256": "b46343a865ba097ebb45a6bbfe291846b510a69259bd4d98a5c5e64e39cc59be"
     },
     "owned_invariants": [
@@ -411,7 +411,7 @@
         "failure_policy": "Token/table/record boundaries validate before dependent operations; typed input/resource/check/duplicate failures pass through Outcome/evaluate and CLI. File reads and JSON nesting are bounded and handles close before validation. Unexpected programming errors and cancellation propagate; invocation and test resources have explicit ownership.",
         "operational_cost": "Reads at most 1 MiB plus one overflow byte exactly once and scans O(bytes) with constant scanner state. JSON is bounded to 128 nested containers before parsing; candidate selection visits at most 64 entries. File handles close before record verification. SHA-256 binds the same bytes parsed, not a later file reread.",
         "origin": {
-          "path": "lean4/CarrierAdmissionGate.lean",
+          "path": "../../../../../../fm/lean/Derivations/Studies/CarrierAdmissionGate.lean",
           "sha256": "b46343a865ba097ebb45a6bbfe291846b510a69259bd4d98a5c5e64e39cc59be"
         },
         "owned_invariants": [
@@ -596,7 +596,7 @@
         "failure_policy": "Token/table/record boundaries validate before dependent operations; typed input/resource/check/duplicate failures pass through Outcome/evaluate and CLI. File reads and JSON nesting are bounded and handles close before validation. Unexpected programming errors and cancellation propagate; invocation and test resources have explicit ownership.",
         "operational_cost": "Reads at most 1 MiB plus one overflow byte exactly once and scans O(bytes) with constant scanner state. JSON is bounded to 128 nested containers before parsing; candidate selection visits at most 64 entries. File handles close before record verification. SHA-256 binds the same bytes parsed, not a later file reread.",
         "origin": {
-          "path": "lean4/CarrierAdmissionGate.lean",
+          "path": "../../../../../../fm/lean/Derivations/Studies/CarrierAdmissionGate.lean",
           "sha256": "b46343a865ba097ebb45a6bbfe291846b510a69259bd4d98a5c5e64e39cc59be"
         },
         "owned_invariants": [
@@ -785,7 +785,7 @@
         "failure_policy": "Token/table/record boundaries validate before dependent operations; typed input/resource/check/duplicate failures pass through Outcome/evaluate and CLI. File reads and JSON nesting are bounded and handles close before validation. Unexpected programming errors and cancellation propagate; invocation and test resources have explicit ownership.",
         "operational_cost": "Reads at most 1 MiB plus one overflow byte exactly once and scans O(bytes) with constant scanner state. JSON is bounded to 128 nested containers before parsing; candidate selection visits at most 64 entries. File handles close before record verification. SHA-256 binds the same bytes parsed, not a later file reread.",
         "origin": {
-          "path": "fm/lean/Studies/CarrierAdmissionGate.lean",
+          "path": "fm/lean/Derivations/Studies/CarrierAdmissionGate.lean",
           "sha256": "b46343a865ba097ebb45a6bbfe291846b510a69259bd4d98a5c5e64e39cc59be"
         },
         "owned_invariants": [

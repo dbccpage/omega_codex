@@ -4,7 +4,7 @@
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** The Lean module is the shortest unit-edit clock on its stated carrier. This note records the finite census. It does not replace `shortest` or `two_cycle_calibration`. It does not replace `elapsed_bound`. It does not reopen `calibrated_scale`. It does not close DER-16223.
 - **Counterexamples / Excluded Scope** countermodel: a profile of length 3, including [0,0,0]. It is not a row. obstructs: reading the census as `shortest` for every profile. countermodel: an entry of 3, including [3] and [2,3]. It is not a target row. obstructs: reading every natural count as a target row. countermodel: an entry of 4. It is not a search state. obstructs: reading the box search as every edit path, including paths that leave the box. countermodel: the entry 2 in [2,1]. It is a count. obstructs: reading that coordinate as the cycle price. countermodel: an integer price other than the two sums 2 and 3 solved by a = 3 - 2 and b = 2 - a. obstructs: reading a = 1 and b = 1 as every integer price. countermodel: `elapsed_bound`. It stays in Lean. obstructs: reading the finite search as a bound on every path. countermodel: `calibrated_scale`. It stays in `OrbitCalibration`. obstructs: reading this census as that identity. countermodel: DER-16223. It is not a row. obstructs: reading this census as the sequencing cost model.
-- **Lean / Rust / Receipt Pointers** [Lean](../../../lean4/WitnessedDifference/OrbitEditClock.lean) · [Rust census](../../../code/rust/src/spine/succession/orbit_edit_clock.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/OrbitEditClock.json) · [readout note](obligation_derivations/readout.md)
+- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/Math/WitnessedDifference/OrbitEditClock.lean) · [Rust census](../../../code/rust/math/information_theory/succession/orbit_edit_clock.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/OrbitEditClock.json) · [readout note](obligation_derivations/readout.md)
 
 ## Source, assumptions, result, checks, unresolved
 
@@ -40,11 +40,11 @@ have lengths 2 and 3. Those are the two prices. The receipt `OrbitEditClock.json
 
 ## Atlas summary
 
-Source: [der_16225_orbit_edit_clock.md](../../../atlas/der_16225_orbit_edit_clock.md).
+Source: [der_16225_orbit_edit_clock.md](atlas_summaries/der_16225_orbit_edit_clock.md).
 
 The Lean module `WitnessedDifference.OrbitEditClock` is unchanged. It imports `WitnessedDifference.OrbitCalibration`. This census does not redo that census. `calibrated_scale` stays in Lean. The receipt allows only `propext` and `Quot.sound`. `elapsed_bound`, for every path, stays in Lean. DER-16223 is not a row. Counts, edit lengths, and the two prices are integers. No floating value is formed.
 
-The Rust census is `code/rust/src/spine/succession/orbit_edit_clock.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
+The Rust census is `code/rust/math/information_theory/succession/orbit_edit_clock.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
 
 - Task: for every profile of length 0, 1, or 2 with entries in \(\{0,1,2\}\), check the head-first increment path from the zero list of that length. It has one edit per added occurrence, ends at the profile, and has length equal to the sum. Search profiles of the same length with entries in \(\{0,1,2,3\}\), from zero, through depth equal to the sum, and check that the target first appears at that depth. Check that every one-step edit from these profiles changes the sum by \(+1\) or by \(-1\). From \([0,0]\), one add followed by the matching remove returns in 2 steps, which is longer than the zero-length stay. Check \(a=3-2=1\) and \(b=2-a=1\), with a path of length 2 from \([0,0]\) to \([1,1]\) and a path of length 3 from \([0,0]\) to \([2,1]\). Comparison class: those 13 profiles. A length of 3 is not a row. An entry of 3 is not a target row. An entry of 4 is not a search state. Cost: the edit count. On each of these profiles it equals the sum. The prices of the two cycles are the integers 2 and 3. The entry 2 in \([2,1]\) is a count, not a second price. The census does not claim every profile or every integer price outside this arithmetic.
 

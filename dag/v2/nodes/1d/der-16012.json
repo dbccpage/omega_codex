@@ -17,7 +17,7 @@
     {
       "content_sha256": "bdcf64756e3041020be9a58f3e1895f0429a2330a1b63ab73960946fa6751110",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/README.md",
+      "path": "atlas/ANA-005-LGGR/README.md",
       "role": "document_reference"
     }
   ],

@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Restates R5C7 inclusion-minimality (see audit.md). Read in dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/answers.md (sha256 190a0023b32a), answers. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): Restates R5C7 inclusion-minimality (see audit.md). Read in dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_run_answers.md (sha256 190a0023b32a), answers. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "87dba9846b2a88e28918597338cbb77cb477428acafc6459fd1aeeab0e001cae",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

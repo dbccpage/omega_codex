@@ -31,7 +31,7 @@ Each standalone row must have `member_ids == [source_group]`. There are also
 ## Checks and their scope
 
 Lean module: `CognitiveWarfare.Source.UnitCatalogue` (namespace `UnitCatalogue`).  
-Rust target: `code/rust/src/cognitive_warfare/tests/unit_catalogue.rs`.
+Rust target: `code/rust/cognitive_warfare/tests/unit_catalogue.rs`.
 
 | Layer | Theorem or test | Scope |
 |---|---|---|
@@ -50,7 +50,7 @@ Rust target: `code/rust/src/cognitive_warfare/tests/unit_catalogue.rs`.
 The DER-10535 atlas-spine series uses 27,109 as the reviewed-node numeral.
 Specifically, DER-10538 carries the ledger arithmetic in
 `CognitiveWarfare.AtlasSpineLinks`; individual ledger rows remain separate
-at OWE-8022 (`atlas/atlas_claim_ledger.md`, file_id
+at OWE-8022 (`atlas/documentation/claims_and_dag/atlas_claim_ledger.md`, file_id
 `file-RuFRCgPM5xSJwqBmrAAsDw`). This catalogue counts 27,073 distinct
 listed member IDs. The difference in cardinality is 36:
 `27073 + 36 = 27109`. No reviewed-node ID list is joined to the catalogue.
@@ -76,7 +76,7 @@ omissions. No DER-10535 series numeral changes.
 ## Replay from the repository root
 
 ```powershell
-cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module CognitiveWarfare.Source.UnitCatalogue --verify-receipt dag/derivations/cw_migration/lean_receipts/unit_catalogue_verification.json
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module CognitiveWarfare.Source.UnitCatalogue --verify-receipt dag/derivations/cw_migration/evidence/lean_receipts/unit_catalogue_verification.json
 $env:CARGO_INCREMENTAL = "0"; $env:CARGO_PROFILE_DEV_DEBUG = "0"
 cargo test --offline --manifest-path code/rust/Cargo.toml -p inquiry-boundary --test unit_catalogue
 ```

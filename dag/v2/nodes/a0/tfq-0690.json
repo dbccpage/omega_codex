@@ -67,7 +67,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/chapters/ch19_unpaid_interfaces.rs",
+      "path": "code/rust/wdp/chapters/ch19_unpaid_interfaces.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -93,7 +93,7 @@
     "parents": [
       "TFQ-0689"
     ],
-    "primary_rust_module": "code/rust/src/wdp/chapters/ch19_unpaid_interfaces.rs",
+    "primary_rust_module": "code/rust/wdp/chapters/ch19_unpaid_interfaces.rs",
     "stage": "06_wdp",
     "uuid": "1329b6e5-6327-5f69-b781-d5f3c168f036"
   },

@@ -3,8 +3,8 @@
   "earlier_dag_revision": "c5e4369d37e9126559efeeac047ce3a550c8a140",
   "dag": "dag/derivation_dag.json",
   "papers": [
-    "atlas/archive/everett_mw/double_slit_research_receipt.md",
-    "atlas/archive/everett_mw/everett_from_weights_math_only.md"
+    "atlas/ANA-300-TFQM/docs/ana_001_to_double_slit/double_slit_research_receipt.md",
+    "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/everett_from_weights_math_only.md"
   ],
   "manuscripts": [
     {
@@ -61,7 +61,7 @@
       "spelling": "DS-QM060-SUPERPOSITION-QUOTIENT-FIBER",
       "node": "DS-QM060-SUPERPOSITION-QUOTIENT-FIBER",
       "cited_in": [
-        "atlas/archive/everett_mw/double_slit_research_receipt.md"
+        "atlas/ANA-300-TFQM/docs/ana_001_to_double_slit/double_slit_research_receipt.md"
       ],
       "earlier_snapshot": {
         "stage": "FINITE_QM_STRUCTURE",
@@ -88,7 +88,7 @@
       "spelling": "DS-QM061-L1-CANNOT-COMPUTE-INTERFERENCE",
       "node": "DS-QM061-L1-CANNOT-COMPUTE-INTERFERENCE",
       "cited_in": [
-        "atlas/archive/everett_mw/double_slit_research_receipt.md"
+        "atlas/ANA-300-TFQM/docs/ana_001_to_double_slit/double_slit_research_receipt.md"
       ],
       "earlier_snapshot": {
         "stage": "FINITE_QM_STRUCTURE",
@@ -113,7 +113,7 @@
       "spelling": "L1-QM122-PHASE-BLIND-FIBER-INTERFERENCE",
       "node": "L1-QM122-PHASE-BLIND-FIBER-INTERFERENCE",
       "cited_in": [
-        "atlas/archive/everett_mw/double_slit_research_receipt.md"
+        "atlas/ANA-300-TFQM/docs/ana_001_to_double_slit/double_slit_research_receipt.md"
       ],
       "earlier_snapshot": {
         "stage": "L1_TO_L2",
@@ -138,7 +138,7 @@
       "spelling": "DS-QM043-DECOHERENCE-FUNCTIONAL-IMPORT",
       "node": "DS-QM043-DECOHERENCE-FUNCTIONAL-IMPORT",
       "cited_in": [
-        "atlas/archive/everett_mw/double_slit_research_receipt.md"
+        "atlas/ANA-300-TFQM/docs/ana_001_to_double_slit/double_slit_research_receipt.md"
       ],
       "earlier_snapshot": {
         "stage": "FINITE_QM_DYNAMICS",
@@ -167,7 +167,7 @@
       "spelling": "DS-QM090-092-AUTHORITY-FIREWALL",
       "node": "DS-QM090-092-AUTHORITY-FIREWALL",
       "cited_in": [
-        "atlas/archive/everett_mw/double_slit_research_receipt.md"
+        "atlas/ANA-300-TFQM/docs/ana_001_to_double_slit/double_slit_research_receipt.md"
       ],
       "earlier_snapshot": {
         "stage": "FINITE_QM_STRUCTURE",
@@ -188,8 +188,8 @@
       "spelling": "DS-QM094-EVERETT-RELATIVE-STATE-CONTACT",
       "node": "DS-QM094-EVERETT-RELATIVE-STATE-CONTACT",
       "cited_in": [
-        "atlas/archive/everett_mw/double_slit_research_receipt.md",
-        "atlas/archive/everett_mw/everett_from_weights_math_only.md"
+        "atlas/ANA-300-TFQM/docs/ana_001_to_double_slit/double_slit_research_receipt.md",
+        "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/everett_from_weights_math_only.md"
       ],
       "earlier_snapshot": {
         "stage": "FINITE_QM_STRUCTURE",
@@ -210,8 +210,8 @@
       "spelling": "FQ-GAP-BORN-UNIQUENESS-GLEASON",
       "node": "FQ-GAP-BORN-UNIQUENESS-GLEASON",
       "cited_in": [
-        "atlas/archive/everett_mw/double_slit_research_receipt.md",
-        "atlas/archive/everett_mw/everett_from_weights_math_only.md"
+        "atlas/ANA-300-TFQM/docs/ana_001_to_double_slit/double_slit_research_receipt.md",
+        "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/everett_from_weights_math_only.md"
       ],
       "earlier_snapshot": {
         "stage": "FINITE_QM_CORE",
@@ -244,7 +244,7 @@
       "spelling": "L1-IMP-COMPLEX-FIELD",
       "node": "L1-IMP-COMPLEX-FIELD",
       "cited_in": [
-        "atlas/archive/everett_mw/double_slit_research_receipt.md"
+        "atlas/ANA-300-TFQM/docs/ana_001_to_double_slit/double_slit_research_receipt.md"
       ],
       "earlier_snapshot": {
         "stage": "L1_TO_L2",
@@ -277,7 +277,7 @@
       "spelling": "L1-IMP-HILBERT-INNER-PRODUCT",
       "node": "L1-IMP-HILBERT-INNER-PRODUCT",
       "cited_in": [
-        "atlas/archive/everett_mw/double_slit_research_receipt.md"
+        "atlas/ANA-300-TFQM/docs/ana_001_to_double_slit/double_slit_research_receipt.md"
       ],
       "earlier_snapshot": {
         "stage": "L1_TO_L2",
@@ -308,7 +308,7 @@
       "spelling": "DS-QM094",
       "node": "DS-QM094-EVERETT-RELATIVE-STATE-CONTACT",
       "cited_in": [
-        "atlas/archive/everett_mw/double_slit_research_receipt.md"
+        "atlas/ANA-300-TFQM/docs/ana_001_to_double_slit/double_slit_research_receipt.md"
       ],
       "earlier_snapshot": {
         "stage": "FINITE_QM_STRUCTURE",
@@ -329,7 +329,7 @@
       "spelling": "GP-IMPORT-GLEASON",
       "node": "GP-IMPORT-GLEASON",
       "cited_in": [
-        "atlas/archive/everett_mw/everett_from_weights_math_only.md"
+        "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/everett_from_weights_math_only.md"
       ],
       "earlier_snapshot": {
         "stage": "L1_TO_L2",
@@ -356,7 +356,7 @@
       "spelling": "FQ-EVERETT-RATIONAL-SECTOR-BOUNDARY",
       "node": "FQ-EVERETT-RATIONAL-SECTOR-BOUNDARY",
       "cited_in": [
-        "atlas/archive/everett_mw/everett_from_weights_math_only.md"
+        "atlas/ANA-300-TFQM/docs/ana_001_to_everettian_qm/everett_from_weights_math_only.md"
       ],
       "earlier_snapshot": {
         "stage": "FINITE_QM_DYNAMICS",
@@ -495,7 +495,7 @@
     },
     {
       "module": "FiniteQFTAndGravity",
-      "path": "fm/lean/FiniteQFTAndGravity.lean",
+      "path": "fm/lean/Sciences/Physics/Relativity/FiniteQFTAndGravity.lean",
       "sha256": "74e9ff5ac26167de3efcf46a7ce29be7c9fac106d6fe3b61a848f75ce28610d1",
       "imports": [],
       "already_on_archive_base": false,
@@ -738,7 +738,7 @@
       }
     },
     {
-      "module": "fm/lean/FiniteQFTAndGravity.lean",
+      "module": "fm/lean/Sciences/Physics/Relativity/FiniteQFTAndGravity.lean",
       "declaration": "FiniteQFTAndGravity.phase_damping_coherence_three_steps",
       "line": 524,
       "statement": "theorem phase_damping_coherence_three_steps :\n    2 * (dampStep (dampStep (dampStep rhoPlus))).a01.re = (3 / 5) * (3 / 5) * (3 / 5)",

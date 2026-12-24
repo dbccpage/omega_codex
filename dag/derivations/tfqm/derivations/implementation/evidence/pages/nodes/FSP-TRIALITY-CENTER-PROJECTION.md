@@ -65,7 +65,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1202_fsp_triality_center_projection.md`
 
-- file: [dag/derivations/26_fsp/tfq_1202_fsp_triality_center_projection.md](../../../../../../dag/derivations/26_fsp/tfq_1202_fsp_triality_center_projection.md)
+- file: [dag/derivations/26_fsp/tfq_1202_fsp_triality_center_projection.md](../../../../../../26_fsp/tfq_1202_fsp_triality_center_projection.md)
 - sha256 (`lf-normalised`): `5a75714296298621e27f4388a80e34a67a7287d591f981581349bc972811688b`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1202

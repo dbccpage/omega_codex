@@ -14,7 +14,7 @@ lean_module: "AdmissionReplay"
 lean_theorems:
   - "OmegaCodex.AdmissionReplay.rooted_accepted_history"
   - "OmegaCodex.AdmissionReplay.replay_eq_applyDelta"
-rust_oracle: "code/rust/src/wdp/chapters/ch22_synthesis_calculus.rs"
+rust_oracle: "code/rust/wdp/chapters/ch22_synthesis_calculus.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -59,7 +59,7 @@ Demonstrate end-to-end tripartite closure across all 22 chapters.
 
 ### 2.1 Lean 4 Module
 - **Module**: `AdmissionReplay`
-- **Source File**: `fm/lean/Studies/AdmissionReplay.lean`
+- **Source File**: `fm/lean/Derivations/Studies/AdmissionReplay.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `OmegaCodex.AdmissionReplay.rooted_accepted_history`

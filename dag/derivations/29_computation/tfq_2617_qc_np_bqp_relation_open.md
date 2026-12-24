@@ -20,5 +20,5 @@ Supply a polynomial-time bounded-error algorithm for an NP-complete language to 
 
 ## Evidence
 
-[Combined source and derivation](../../../experiments/computation/from_first_mark_to_quantum_computing.md#6-quantum-circuits-and-bqp).
+[Combined source and derivation](../../../atlas/ANA-670-MARK-TO-COMPUTATION/papers/from_first_mark_to_quantum_computing_frozen.md#6-quantum-circuits-and-bqp).
 No new Lean theorem or execution receipt is claimed by this paper.

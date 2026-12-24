@@ -17,7 +17,7 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch5.antisym_excess_skew"
   - "WitnessedDifference.WdpBatch5.antisym_excess_raising_is_coboundary"
   - "WitnessedDifference.WdpBatch5.carrier_identification_breaks_same23_loop"
-rust_oracle: "code/rust/src/wdp/sameness_and_refinement.rs"
+rust_oracle: "code/rust/wdp/sameness_and_refinement.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/cochains_obstruction.rs"
   integration: "code/rust/tests/port/wdp.rs"

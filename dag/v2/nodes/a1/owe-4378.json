@@ -3,7 +3,7 @@
     {
       "content_sha256": "4601cd3e07bf7643186f9a827c9d5f8ea32b091f335c67dce27adc146386dae9",
       "kind": "local_disk",
-      "path": "fm/lean/nf/NormalFormsCore.lean",
+      "path": "fm/lean/NormalForms/NormalFormsCore.lean",
       "role": "document_reference"
     },
     {
@@ -36,7 +36,7 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): A dependency list passing the BCNF checker (all determinants superkeys) passes the 3NF checker (bcnf_implies_3nf) Read in fm/lean/Math/Computability/NormalFormsCore.lean (sha256 41d66f85238b), lines 60-69. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed. Reconstruction: DER-16203 checks the following result. On lists of nontrivial dependencies, the superkey test implies the superkey-or-prime test. Equal event lists replay identically from each common state. For the named axis energy the quadratic trapezoid curvature budget 2 works on every grid and 1 fails.",
+  "statement": "Recovered claim (low value): A dependency list passing the BCNF checker (all determinants superkeys) passes the 3NF checker (bcnf_implies_3nf) Read in atlas/ANA-005-SMPLX/000_normal_forms/lean4/NormalFormsCore.lean (sha256 41d66f85238b), lines 60-69. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed. Reconstruction: DER-16203 checks the following result. On lists of nontrivial dependencies, the superkey test implies the superkey-or-prime test. Equal event lists replay identically from each common state. For the named axis energy the quadratic trapezoid curvature budget 2 works on every grid and 1 fails.",
   "statement_sha256": "87d7cac385c38558053a9a751791c597d5cc6cc2f9ea18456c724abb15e1fa43",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

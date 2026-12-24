@@ -112,6 +112,6 @@ if __name__ == "__main__":
     expected = json.loads(Path(__file__).with_name("challenge_replay.json").read_bytes())
     if actual != expected:
         raise SystemExit("Source hashes, case set or checker observations differ from the pinned receipt")
-    lean = Path(__file__).resolve().parents[4] / "fm/lean/Reasoning/GradeTwo/SourceChecks.lean"
+    lean = Path(__file__).resolve().parents[4] / "fm/lean/Derivations/Reasoning/GradeTwo/SourceChecks.lean"
     verify_lean_inputs(actual["cases"], lean.read_text(encoding="utf-8"))
     print(f"{len(actual['cases'])} case replays and {len(actual['sources'])} pinned source hashes match")

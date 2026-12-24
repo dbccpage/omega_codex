@@ -20,7 +20,7 @@
       "sha256": "a0488e04f893e6b19199f68e3033eda81613f85d763051e8a87cfcc71ea1a853"
     },
     "rust": {
-      "path": "code/rust/src/lggr_recovery/batch01/reports.rs",
+      "path": "code/rust/lggr/recovery/batch01/reports.rs",
       "sha256": "1ae490d229dbe70504d9f2c8238a061f5b601f4c3ab7627405deeea19792a253"
     },
     "test": {
@@ -28,7 +28,7 @@
       "sha256": "1ba050037669905ccfe93b6ec82fc91c6bb33d80eb0b756acb94969437bb549d"
     },
     "lean_receipt": {
-      "path": "dag/derivations/integration/lggr_recovery_batch_01/reports/execution/lean_receipt.json",
+      "path": "dag/derivations/integration/lggr_recovery_batch_01/reports/evidence/execution/lean_receipt.json",
       "sha256": "7c2bbb74f31a1ace269bb4006cf01e3558cdff1af9c39d2f77020be97023b571"
     }
   },

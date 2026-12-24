@@ -1,5 +1,5 @@
 import WitnessedDifference.EmpiricalModel
-import WitnessedDifference.Measurement
+import Aleph.«1.1.0.0.117.Measurement»
 
 /-!
 # Measurement packets into empirical models

@@ -3,7 +3,7 @@
     {
       "content_sha256": "1df5b60bc23a975e0750316865f3b6b3b21f83a9705e7e3e797e5af6a170df51",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_333_beginning_record_FIRST_50_STEPS.md",
+      "path": "dag/derivations/01_pregenesis/der_333_beginning_record_first_50_steps.md",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Resolved by DER-31959 (genesis_inertia). Recovered claim (low value): Genesis inertia: nothing derivable at genesis; supply is a no-op (genesis_underivable, supply_no_op, underivable_of_empty). Read in dag/derivations/01_pregenesis/der_333/beginning_record/FIRST_50_STEPS.md (sha256 accd9dfe471c), genesis steps. A check exists (lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Inertia.lean:genesis_underivable) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Resolved by DER-31959 (genesis_inertia). Recovered claim (low value): Genesis inertia: nothing derivable at genesis; supply is a no-op (genesis_underivable, supply_no_op, underivable_of_empty). Read in dag/derivations/01_pregenesis/der_333_beginning_record_first_50_steps.md (sha256 accd9dfe471c), genesis steps. A check exists (lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Inertia.lean:genesis_underivable) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "5c5ef76828021d4843c66df7e52abc2ea676b79a740beebb589c3aa16b6f220c",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

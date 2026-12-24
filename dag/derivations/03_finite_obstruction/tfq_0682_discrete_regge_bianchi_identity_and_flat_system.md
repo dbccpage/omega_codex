@@ -15,7 +15,7 @@ lean_module: "ProjectionObstruction.Curvature.ReggeBianchi"
 lean_theorems:
   - "regge_bianchi_identity_unconditional"
   - "regge_bianchi_flat_system"
-rust_oracle: "code/rust/src/po/relational_spacetime.rs"
+rust_oracle: "code/rust/po/relational_spacetime.rs"
 test_tiers:
   unit: "code/rust/tests/port/po/unit.rs"
   integration: "code/rust/tests/port/po/integration.rs"
@@ -53,7 +53,7 @@ Unconditional discrete Regge-Bianchi conservation identity and flat hinge system
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `ProjectionObstruction.Curvature.ReggeBianchi`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `ProjectionObstruction.Curvature.ReggeBianchi` (`lean4/ProjectionObstruction/Curvature/ReggeBianchi.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/po/relational_spacetime.py`.
+Establish and check the invariant declarations in `ProjectionObstruction.Curvature.ReggeBianchi` (`../../../fm/lean/Math/ProjectionObstruction/Curvature/ReggeBianchi.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/po/relational_spacetime.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `ProjectionObstruction.Curvature.ReggeBianchi` (`2` checked declaration(s)) and the executable checks in `code/python/src/po/relational_spacetime.py` within the declared finite discrete model.
@@ -67,7 +67,7 @@ Establish and check the invariant declarations in `ProjectionObstruction.Curvatu
 
 ### 2.1 Lean 4 Module
 - **Module**: `ProjectionObstruction.Curvature.ReggeBianchi`
-- **Source File**: `lean4/ProjectionObstruction/Curvature/ReggeBianchi.lean`
+- **Source File**: `../../../fm/lean/Math/ProjectionObstruction/Curvature/ReggeBianchi.lean`
 - **Verification Receipt**: `dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_curvature_regge_bianchi_verification.json`
 
 ### 2.2 Primary Declarations & Theorems
@@ -83,7 +83,7 @@ All declarations in `ProjectionObstruction.Curvature.ReggeBianchi` are compiled 
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/po/relational_spacetime.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

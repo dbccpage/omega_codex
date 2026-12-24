@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24765. Recovered claim (low value): Smith normal form checked on all 729 2x3 matrices with entries in {-1,0,1}, det U=±1, det V=±1 Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_13.md (sha256 ca5bee82da91), snf row. A check exists (code/rust/src/checks/checks_g05/src/snf_certificates.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-24765. Recovered claim (low value): Smith normal form checked on all 729 2x3 matrices with entries in {-1,0,1}, det U=±1, det V=±1 Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_13.md (sha256 ca5bee82da91), snf row. A check exists (code/rust/checks/checks_g05/snf_certificates.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "56da05b8db9a3bb80dd139ec0a5cc9752dd91a72e85d081c286d687d300e7192",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

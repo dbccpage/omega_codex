@@ -46,7 +46,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16819. Recovered claim (medium value): D2 and S2 have the same collapse-collision profile for maps from Bool (D2_S2_collapse_equiv). Read in dag/derivations/01_pregenesis/foundation_notes/zero_equivalence.md (sha256 de0bdcc7466a), legacy anchors. A check exists (lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimDiff.lean:299 D2_S2_collapse_equiv) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16819. Recovered claim (medium value): D2 and S2 have the same collapse-collision profile for maps from Bool (D2_S2_collapse_equiv). Read in dag/derivations/01_pregenesis/foundation_notes_zero_equivalence.md (sha256 de0bdcc7466a), legacy anchors. A check exists (lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/PrimDiff.lean:299 D2_S2_collapse_equiv) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "854b13c3e0a070e567bb902b269b31d1bd45ae9740d7dd9ba343ff202e37119f",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

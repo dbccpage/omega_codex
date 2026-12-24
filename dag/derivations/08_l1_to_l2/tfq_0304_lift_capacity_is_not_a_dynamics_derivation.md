@@ -34,7 +34,7 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`lean4/quantum_mechanics/BornRedundancy.lean`](../../../lean4/BornRedundancy.lean)
+- [`lean4/quantum_mechanics/BornRedundancy.lean`](../../../fm/lean/Math/QuantumInfo/BornRedundancy.lean)
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_qm020_thm5_thm7_and_qm121_ladder_rungs_2_to_6_separation`](../../../lean4/DerivationDagQMClosure.lean)
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.qm020_thm7_representation_capacity`](../../../lean4/DerivationDagQMClosure.lean)
 

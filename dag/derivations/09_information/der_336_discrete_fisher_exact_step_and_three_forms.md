@@ -14,8 +14,8 @@ parents:
 children:
   - "OWE-116"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
-  - "code/rust/checks/checks_g07/src/bin/check_discrete_fisher.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g07/bin/check_discrete_fisher.rs"
   - "code/rust/checks/checks_g07/tests/test_check_discrete_fisher.rs"
   - "code/rust/checks/checks_g09/tests/test_discrete_fisher_mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
@@ -120,7 +120,7 @@ Edges:
 
 Recorded in the node and the module header: new statements for the fourth slice of the study "Three action principles, one witness?" of 2026-11-12. Nothing is copied from a legacy repository and no other module is imported.
 
-Literature source: L. Smolin, "Quantum mechanics and the principle of maximal variety", arXiv:1506.02938, version 1, eq. (31) (the term `ρ((1/ρ) dρ)²` integrated over positions) and eq. (52) (the potential written as the second derivative of `√ρ` over `√ρ`). Both equations are Supplied as read from a text extraction and are recorded in `docs/wdp_discrete_fisher.md`. They have not been checked against the published text word for word (OWE-116, item 1). In the labels of this paper the source equations are IMPORTED and not carried.
+Literature source: L. Smolin, "Quantum mechanics and the principle of maximal variety", arXiv:1506.02938, version 1, eq. (31) (the term `ρ((1/ρ) dρ)²` integrated over positions) and eq. (52) (the potential written as the second derivative of `√ρ` over `√ρ`). Both equations are Supplied as read from a text extraction and are recorded in `../06_wdp/notes/wdp_discrete_fisher.md`. They have not been checked against the published text word for word (OWE-116, item 1). In the labels of this paper the source equations are IMPORTED and not carried.
 
 Named modelling inputs (not Lean axioms): the declared presentation (an integer table for the square roots; `pair`, `energy`, `bump` as defined).
 

@@ -40,7 +40,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16811. Recovered claim (medium value): 6x6 torus L1 cochain optimum 29/20 Read in dag/derivations/integration/legacy_2026-11-10/WAVEB_REPORT.md (sha256 649ccd4638a9), B14. A check exists (code/rust/src/checks/checks_g05/src/l1_cochain_classifier.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16811. Recovered claim (medium value): 6x6 torus L1 cochain optimum 29/20 Read in dag/derivations/integration/legacy_2026-11-10/WAVEB_REPORT.md (sha256 649ccd4638a9), B14. A check exists (code/rust/checks/checks_g05/l1_cochain_classifier.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "7aeb32f360d44556a657cd68947a2e4ad8c7608529852b3ff11fa7d0aeb8a262",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

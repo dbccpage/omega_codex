@@ -46,4 +46,4 @@ The DAG discharges 31 obligations and records eight supplied host or interpretat
 
 The 40 core Lean modules in this batch have 428 checked theorems. Each JSON receipt binds the source, its imports and the dependencies of each theorem. Three additional Lean modules check 26 declarations for real analysis and computability against pinned dependencies. [External verification](external_hosts.md)
 
-The forest handoff was checked separately from its preserved source tree. The Rust integration tests exercise finite graph repair, rational circuits, prime orbits and the seven-site reversal. [Rust checks](../../../../code/rust/src/checks/checks_g07/tests/test_obligation_derivations.rs)
+The forest handoff was checked separately from its preserved source tree. The Rust integration tests exercise finite graph repair, rational circuits, prime orbits and the seven-site reversal. [Rust checks](../../../../code/rust/checks/checks_g07/tests/test_obligation_derivations.rs)

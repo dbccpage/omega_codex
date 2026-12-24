@@ -48,7 +48,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `e45c6ff6876596edb3c629299079c5a0c9007299e2972eddc183447f7e2bfc64`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_maj-open-evidence-adequacy_lean_replay.json (MajoranaOpenEvidenceAdequacy), receipt dag/derivations/evidence/lean_receipts/pr_361_review_replay.json (MajoranaOpenEvidenceAdequacy), record TFQ-1182
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_maj-open-evidence-adequacy_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_maj-open-evidence-adequacy_lean_replay.json) (module `MajoranaOpenEvidenceAdequacy`): recorded sha256 `e45c6ff6876596edb3c629299079c5a0c9007299e2972eddc183447f7e2bfc64` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_maj-open-evidence-adequacy_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_maj-open-evidence-adequacy_lean_replay.json) (module `MajoranaOpenEvidenceAdequacy`): recorded sha256 `e45c6ff6876596edb3c629299079c5a0c9007299e2972eddc183447f7e2bfc64` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
   - receipt [dag/derivations/evidence/lean_receipts/pr_361_review_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/pr_361_review_replay.json) (module `MajoranaOpenEvidenceAdequacy`): recorded sha256 `e45c6ff6876596edb3c629299079c5a0c9007299e2972eddc183447f7e2bfc64` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
 - check: `cd lean4 && lake build MajoranaOpenEvidenceAdequacy`
 
@@ -76,7 +76,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/28_majorana/tfq_1182_maj_open_evidence_adequacy.md`
 
-- file: [dag/derivations/28_majorana/tfq_1182_maj_open_evidence_adequacy.md](../../../../../../dag/derivations/28_majorana/tfq_1182_maj_open_evidence_adequacy.md)
+- file: [dag/derivations/28_majorana/tfq_1182_maj_open_evidence_adequacy.md](../../../../../../28_majorana/tfq_1182_maj_open_evidence_adequacy.md)
 - sha256 (`lf-normalised`): `fe0c57c0db81d3c3ed54c0fe6cf9e0e346c747443a17f699316352b13a9cf930`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1182
@@ -84,7 +84,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/evidence/lean_receipts/campaign_maj-open-evidence-adequacy_lean_replay.json`
 
-- file: [dag/derivations/evidence/lean_receipts/campaign_maj-open-evidence-adequacy_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_maj-open-evidence-adequacy_lean_replay.json)
+- file: [dag/derivations/evidence/lean_receipts/campaign_maj-open-evidence-adequacy_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_maj-open-evidence-adequacy_lean_replay.json)
 - sha256 (`lf-normalised`): `ac9a8bc4a2a09f521c43e6afa331c699120cd9fe5b4ee5bb7c032036136a375b`
 - cited in: node.source
 - counts toward the grade: yes

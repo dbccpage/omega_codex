@@ -102,7 +102,7 @@
     "kernel_receipt_replay": {
       "debug_tests": 9,
       "release_tests": 9,
-      "earlier_receipt_preserved": "docs/rust_kernels_verification_history/pre_c1_s4_manifest.json",
+      "earlier_receipt_preserved": "../../../integration/verification/rust_kernels_verification_history/pre_c1_s4_manifest.json",
       "c1_replay_record": "dag/derivations/09_information/der_9101/evidence/kernel_replay_before_second_integration.json",
       "note": "The final integration retains the independently refreshed upstream active kernel receipt; all six bound hashes match."
     },

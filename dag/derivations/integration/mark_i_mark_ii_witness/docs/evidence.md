@@ -24,7 +24,7 @@ These links are documentation context. They are not derivation edges, and this p
 
 ## Owed items that are not new nodes
 
-O1–O32 are missing from the graph on purpose. `original/provenance.json` says `new_nodes` is empty and the authority effect is none. The discussion says it does not amend the graph. Inserting an owed node from this pass would be a self-granted change of that record. The rows stay in `claims.md` until a later amendment is authorized.
+O1–O32 are missing from the graph on purpose. `../original/provenance.json` says `new_nodes` is empty and the authority effect is none. The discussion says it does not amend the graph. Inserting an owed node from this pass would be a self-granted change of that record. The rows stay in `claims.md` until a later amendment is authorized.
 
 The historical registry entry `L57-research-13/notes-mark-peirce` remains `prose_only` / `SKIP`. This paper does not promote it.
 

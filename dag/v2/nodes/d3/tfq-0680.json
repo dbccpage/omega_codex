@@ -47,7 +47,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/po/caqd.rs",
+      "path": "code/rust/po/caqd.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -73,7 +73,7 @@
     "parents": [
       "TFQ-0679"
     ],
-    "primary_rust_module": "code/rust/src/po/caqd.rs",
+    "primary_rust_module": "code/rust/po/caqd.rs",
     "stage": "03_finite_obstruction",
     "uuid": "eede0f0c-9cb9-53a3-a7cf-e39d3522e910"
   },

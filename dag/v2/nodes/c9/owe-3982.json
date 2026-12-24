@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16785. Recovered claim (low value): Crossed links A0~B1, A1~B0: partner descends, supplied readout does not. Read in dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md (sha256 28ea5159b5c5), sec 2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16785. Recovered claim (low value): Crossed links A0~B1, A1~B0: partner descends, supplied readout does not. Read in dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-wave1-sol-adversary.answer.md (sha256 28ea5159b5c5), sec 2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "95826e6b878dfc5b8c76a567a6325445537845f00b4f49f7b7086d23a9be5d10",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

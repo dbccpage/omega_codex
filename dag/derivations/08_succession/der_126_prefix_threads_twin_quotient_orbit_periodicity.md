@@ -19,7 +19,7 @@ parents:
 children:
   - "DER-168"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g10/tests/test_prefix_threads_mutations.rs"
 ledger_rows:
   - "N23"

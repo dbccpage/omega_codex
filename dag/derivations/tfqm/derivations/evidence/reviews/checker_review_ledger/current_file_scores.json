@@ -14,13 +14,13 @@
   },
   "files": [
     {
-      "path": "atlas/PROVENANCE.json",
+      "path": "atlas/documentation/claims_and_dag/PROVENANCE.json",
       "sha256": "0ecd674a9fa137de2848283d0d3ae54d1a17fb6e91da3e633eb771b8800ec016",
       "retention_score": 3,
       "status": "reviewed_archive_index_or_custody_metadata"
     },
     {
-      "path": "atlas/README.md",
+      "path": "atlas/documentation/claims_and_dag/README.md",
       "sha256": "4c75c0918d2934c3461ba16349dbd04cd8b78f30ee236ce89bc040e0d7903457",
       "retention_score": 5,
       "status": "reviewed_archive_index_or_custody_metadata"
@@ -1972,7 +1972,7 @@
       "status": "pending_current_review"
     },
     {
-      "path": "dag/derivations/01_pregenesis/checks/pgw-context-fidelity.contract.score.yaml",
+      "path": "dag/derivations/01_pregenesis/checks_pgw-context-fidelity.contract.score.yaml",
       "starting_sha256": "9fdec1d21c60a26ccdc3284e04ed4caed7f96352df2d7de9798952faf5004e28",
       "retention_score": null,
       "status": "pending_current_review"
@@ -2020,7 +2020,7 @@
       "status": "pending_current_review"
     },
     {
-      "path": "dag/derivations/01_pregenesis/checks/pgw-identity-convention-undecidable.contract.score.yaml",
+      "path": "dag/derivations/01_pregenesis/checks_pgw-identity-convention-undecidable.contract.score.yaml",
       "starting_sha256": "a67890338154319a373745ee930430e8b90021640aaca7081965502efbefcecd",
       "retention_score": null,
       "status": "pending_current_review"
@@ -2434,7 +2434,7 @@
       "status": "pending_current_review"
     },
     {
-      "path": "dag/derivations/01_pregenesis/checks/tfq-0374.contract.score.yaml",
+      "path": "dag/derivations/01_pregenesis/checks_tfq-0374.contract.score.yaml",
       "starting_sha256": "5bc42effc8f649c08b3cc894dd3a1e3658852f64df8300bdf2c38f667ca6f65c",
       "retention_score": null,
       "status": "pending_current_review"

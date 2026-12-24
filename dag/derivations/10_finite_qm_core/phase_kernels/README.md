@@ -5,7 +5,7 @@ far the finite chain gets toward the Schrödinger step ([write-up](../schrodinge
 This folder registers its finite core: the five phase-kernel results of the swarm and review
 of PR #293 (5.1), the Gauss-sum norm (5.2), site-dependent costs with a potential (5.4) and
 the Euler step against the Cayley step with signed transfer sums (5.6), as DAG nodes. The Lean moved from
-`phase_kernels_swarm/` to [`lean4/PhaseKernels/`](../../../../lean4/PhaseKernels) (names and
+`phase_kernels_swarm/` to [`lean4/PhaseKernels/`](../../../../fm/lean/Math/PhaseKernels) (names and
 statements unchanged; two files gained a namespace and one fixture namespace was renamed so
 the modules build together). The Rust moved into the kernels crate,
 [`code/rust/src/spine/information/phase_kernels/`](../../../../code/rust/src/spine/information/phase_kernels),

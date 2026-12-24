@@ -1,6 +1,6 @@
 # Finite to continuum: derivations of the eight carried slices
 
-Start with the **[Finite to Continuum monograph](../../../experiments/ana_000_to_continuum/paper.md)** for the connected derivation and the [claim ledger](../../../experiments/ana_000_to_continuum/paper_claim_ledger.md#graph-records) for the current status on stated terms. The November integration account below records the original eight slices. Its then-open G3 and G4 now have scoped discharges through DER-16216 (primitive dyadic roots) and DER-16203 (the axis square readout). OWE-10 and OWE-48 remain open. [Realization test](../../../experiments/ana_000_to_continuum/paper.md#owe-10)
+Start with the **[Finite to Continuum monograph](../../../experiments/007_one_aleph_to_continuum/paper.md)** for the connected derivation and the [claim ledger](../../../experiments/007_one_aleph_to_continuum/paper_claim_ledger.md#graph-records) for the current status on stated terms. The November integration account below records the original eight slices. Its then-open G3 and G4 now have scoped discharges through DER-16216 (primitive dyadic roots) and DER-16203 (the axis square readout). OWE-10 and OWE-48 remain open. [Realization test](../../../experiments/007_one_aleph_to_continuum/paper.md#owe-10)
 
 Source folder: `atlas/archive/030_finite_to_continuum` (code/, lean4/). This note states, for each carried
 slice, what is derived, from what, and where the finite statement stops. Node ids are listed in
@@ -8,7 +8,7 @@ slice, what is derived, from what, and where the finite statement stops. Node id
 G4 are used below so that the text survives a renumbering.
 
 All Lean is core-only Lean 4.33 (no Mathlib, no `Classical.choice`, no `sorry`; axioms
-`propext` and `Quot.sound` only), checked by `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` with
+`propext` and `Quot.sound` only), checked by `code/rust/checks/checks_g02/bin/check_primitive_difference.rs` with
 receipts `docs/ftc_*_verification.json` (6 modules, 103 theorems). The 49 statement mutants in
 `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs` must fail to compile, and a mutant that fails only by name
 resolution (an unknown identifier or field) counts as a test failure.
@@ -104,7 +104,7 @@ invertibility of the legacy linear equivalences play no part and are dropped. Fi
 vertex reflection of the triangle is a symmetry; a map that zeroes the third edge does not
 commute with `d1` and breaks a cocycle.
 
-## F6 Certified interval enclosures (`code/rust/checks/checks_g08/src/bin/check_ftc_interval_calculus.rs`; Lean anchor `FiniteToContinuum.EnclosureAlgebra`)
+## F6 Certified interval enclosures (`code/rust/checks/checks_g08/bin/check_ftc_interval_calculus.rs`; Lean anchor `FiniteToContinuum.EnclosureAlgebra`)
 
 The interval library is exact (Fractions, floats refused). Lean carries the algebra the library
 relies on, over Int with cleared denominators: sum, negation, difference, product of nonnegative
@@ -118,7 +118,7 @@ point: the Archimedes bracket and the published digits of pi (a reference bracke
 which raised on points and gave a false enclosure on intervals such as `[-1/2, 1/2]`, now
 checked.
 
-## F7 Discretization defect carriers (`code/rust/checks/checks_g03/src/bin/check_ftc_discretization_defect.rs`; Lean anchor)
+## F7 Discretization defect carriers (`code/rust/checks/checks_g03/bin/check_ftc_discretization_defect.rs`; Lean anchor)
 
 A carrier is a discrete interval, a spacing `a`, an order `p`, and a declared constant `C`; its
 enclosure widens by `C a^p`. Soundness is conditional: if `|E(a)| <= C a^p` the enclosure
@@ -144,7 +144,7 @@ integrate the same polynomial. The counterexample this closes: `x^2` at `N = 1` 
 mandatory (an anonymous function is refused), `n` must be an int at least 1 and `M2` exact and
 non-negative, so `M2 = 0.1`, `n = True` and `n = 4.0` are refused before any arithmetic.
 
-## F8 Neville extrapolation (`code/rust/checks/checks_g08/src/bin/check_ftc_neville_extrapolation.rs`; Lean anchor)
+## F8 Neville extrapolation (`code/rust/checks/checks_g08/bin/check_ftc_neville_extrapolation.rs`; Lean anchor)
 
 With `x = L^-p`, Neville's tableau at `x = 0` is exact on data that are polynomials of degree
 less than the number of nodes. The two-node case, `(A2 g2 - A1 g1)/(A2 - A1) = f` when

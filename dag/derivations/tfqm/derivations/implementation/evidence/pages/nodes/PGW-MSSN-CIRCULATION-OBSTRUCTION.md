@@ -61,16 +61,16 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Rust: `education/3_minimal_symbol_systems/code/rust/src/obstruction_detector.rs`
+### Rust: `../../../../../../../../atlas/ANA-000-ONE-ALEPH/code/rust/src/obstruction_detector.rs`
 
-- file: `education/3_minimal_symbol_systems/code/rust/src/obstruction_detector.rs`
+- file: `../../../../../../../../atlas/ANA-000-ONE-ALEPH/code/rust/src/obstruction_detector.rs`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: node.rust
 - counts toward the grade: no
 
 ### Documents and data: `dag/derivations/05_mssn_sn/tfq_0534_mssn_circulation_obstruction.md`
 
-- file: [dag/derivations/05_mssn_sn/tfq_0534_mssn_circulation_obstruction.md](../../../../../../dag/derivations/05_mssn_sn/tfq_0534_mssn_circulation_obstruction.md)
+- file: [dag/derivations/05_mssn_sn/tfq_0534_mssn_circulation_obstruction.md](../../../../../../05_mssn_sn/tfq_0534_mssn_circulation_obstruction.md)
 - sha256 (`lf-normalised`): `be36d57e759ebf070bcdfeac43f42c046bd76ed81b2fdb22078ba20014664021`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-0534

@@ -60,7 +60,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/chapters/ch17_weighted_histories.rs",
+      "path": "code/rust/wdp/chapters/ch17_weighted_histories.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -86,7 +86,7 @@
     "parents": [
       "TFQ-0692"
     ],
-    "primary_rust_module": "code/rust/src/wdp/chapters/ch17_weighted_histories.rs",
+    "primary_rust_module": "code/rust/wdp/chapters/ch17_weighted_histories.rs",
     "stage": "06_wdp",
     "uuid": "a1abddd5-af7b-50a3-afb1-8c82f95f7a55"
   },

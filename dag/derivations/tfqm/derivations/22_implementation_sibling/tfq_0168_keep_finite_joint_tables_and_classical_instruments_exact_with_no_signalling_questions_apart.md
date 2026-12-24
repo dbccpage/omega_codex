@@ -29,9 +29,9 @@ In accordance with strict constructive principles:
 - [`absent: not located`](../../lean4/)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`code/rust/src/wdp/lib.rs`](../../code/rust/src/)
-- [`code/rust/src/finite_probability/joint_table.rs`](../../code/rust/src/)
-- [`code/rust/src/finite_probability/classical_instrument.rs`](../../code/rust/src/)
+- [`code/rust/wdp/lib.rs`](../../code/rust/src/)
+- [`code/rust/math/finite_probability/joint_table.rs`](../../code/rust/src/)
+- [`code/rust/math/finite_probability/classical_instrument.rs`](../../code/rust/src/)
 
 ---
 

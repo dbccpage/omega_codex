@@ -32,7 +32,7 @@ E-PRES (open, layer CS): each case is a presentation, not the function itself; t
 
 ## Source status
 
-code/rust/src/classical_action_wave (crate tfqm_classical_action_wave): cargo test passes in debug and release (95 tests; two ignored tests regenerate the recorded rows and the mutation receipt), clippy reports no warnings. The rows in dag/derivations/evidence/least_action/classical_action_wave_engine/rust_rows.jsonl are compared byte for byte with fresh output, and their flags with dag/derivations/evidence/least_action/classical_action_wave_engine/python_reference.json, the output of dag/derivations/evidence/classical_action_wave/checks/classical_action_wave_check.py. An adversarial review over five rounds recomputed the witness values and 18/125 with its own SymPy code; its last findings (two false passes on malformed presentations, a poison leak in pow, unbounded power cost, five surviving mutants) were fixed with a test each. Grade L4D. The replay harness (code/rust/src/least_action_replay/lib.rs) reran the default and ignored tests of this crate on 2026-11-11, all passing, and recorded the run, the toolchain, and the hashes of the crate sources, the expected outputs and the build inputs (the workspace Cargo.toml and Cargo.lock and the sources of the local governance crate) in dag/derivations/evidence/least_action/verification.json.
+code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave (crate tfqm_classical_action_wave): cargo test passes in debug and release (95 tests; two ignored tests regenerate the recorded rows and the mutation receipt), clippy reports no warnings. The rows in dag/derivations/evidence/least_action/classical_action_wave_engine/rust_rows.jsonl are compared byte for byte with fresh output, and their flags with dag/derivations/evidence/least_action/classical_action_wave_engine/python_reference.json, the output of dag/derivations/evidence/classical_action_wave/checks/classical_action_wave_check.py. An adversarial review over five rounds recomputed the witness values and 18/125 with its own SymPy code; its last findings (two false passes on malformed presentations, a poison leak in pow, unbounded power cost, five surviving mutants) were fixed with a test each. Grade L4D. The replay harness (code/rust/sciences/physics/verification/least_action_replay/lib.rs) reran the default and ignored tests of this crate on 2026-11-11, all passing, and recorded the run, the toolchain, and the hashes of the crate sources, the expected outputs and the build inputs (the workspace Cargo.toml and Cargo.lock and the sources of the local governance crate) in dag/derivations/evidence/least_action/verification.json.
 
 ## Review
 
@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Rust: `code/rust/src/classical_action_wave/cases.rs`
+### Rust: `code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/cases.rs`
 
-- file: [code/rust/src/classical_action_wave/cases.rs](../../../../../../code/rust/src/classical_action_wave/cases.rs)
+- file: [code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/cases.rs](../../../../../../../../code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/cases.rs)
 - sha256 (`bytes`): `4d21d1e02cbc3d7033c4930a96c9ce9e0292f33d8c2303217141ccf5df57f409`
 - cited in: node.rust, node.source, record TFQ-2652
 
@@ -56,25 +56,25 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Rust: `code/rust/src/classical_action_wave/laurent.rs`
+### Rust: `code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/laurent.rs`
 
-- file: [code/rust/src/classical_action_wave/laurent.rs](../../../../../../code/rust/src/classical_action_wave/laurent.rs)
+- file: [code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/laurent.rs](../../../../../../../../code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/laurent.rs)
 - sha256 (`bytes`): `bc594104dda98de5161566dd2acbf34f97775e7ee333eed258c7817192efb071`
 - cited in: node.source
 - note: no test is cited for this symbol; its crate is tfqm_classical_action_wave
 - counts toward the grade: yes
 
-### Rust: `code/rust/src/classical_action_wave/lib.rs`
+### Rust: `code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/lib.rs`
 
-- file: [code/rust/src/classical_action_wave/lib.rs](../../../../../../code/rust/src/classical_action_wave/lib.rs)
+- file: [code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/lib.rs](../../../../../../../../code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/lib.rs)
 - sha256 (`bytes`): `58a453412e10c5b87ae16939e465f47920dc848d03b113203e41ebdc75b88aae`
 - cited in: node.source
 - note: no test is cited for this symbol; its crate is tfqm_classical_action_wave
 - counts toward the grade: yes
 
-### Rust: `code/rust/src/classical_action_wave/tests/reference_agreement.rs`
+### Rust: `code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/tests/reference_agreement.rs`
 
-- file: [code/rust/src/classical_action_wave/tests/reference_agreement.rs](../../../../../../code/rust/src/classical_action_wave/tests/reference_agreement.rs)
+- file: [code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/tests/reference_agreement.rs](../../../../../../../../code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/tests/reference_agreement.rs)
 - sha256 (`bytes`): `ae991889007db99e528b876336edff3736d286852afac396545f1fc8c446f417`
 - cited in: node.rust, record TFQ-2652
 
@@ -85,9 +85,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Rust: `code/rust/src/classical_action_wave/wave.rs`
+### Rust: `code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/wave.rs`
 
-- file: [code/rust/src/classical_action_wave/wave.rs](../../../../../../code/rust/src/classical_action_wave/wave.rs)
+- file: [code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/wave.rs](../../../../../../../../code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/wave.rs)
 - sha256 (`bytes`): `0ebf47b981869ec80369b5df11397ff134cab67b62bcd4aabfcb7513d03839ad`
 - cited in: node.rust, node.source, record TFQ-2652
 
@@ -97,9 +97,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Rust: `code/rust/src/least_action_replay/lib.rs`
+### Rust: `code/rust/sciences/physics/verification/least_action_replay/lib.rs`
 
-- file: [code/rust/src/least_action_replay/lib.rs](../../../../../../code/rust/src/least_action_replay/lib.rs)
+- file: [code/rust/sciences/physics/verification/least_action_replay/lib.rs](../../../../../../../../code/rust/sciences/physics/verification/least_action_replay/lib.rs)
 - sha256 (`bytes`): `6ebddbd42120318140cd4b0cc6fb086b8002af99477a9b7a0d469e6b81956155`
 - cited in: node.source
 - note: no test is cited for this symbol; its crate is least_action_replay
@@ -129,14 +129,14 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/evidence/least_action/classical_action_wave_engine/mutation_receipt.json`
 
-- file: [dag/derivations/evidence/least_action/classical_action_wave_engine/mutation_receipt.json](../../../../../../dag/derivations/evidence/least_action/classical_action_wave_engine/mutation_receipt.json)
+- file: [dag/derivations/evidence/least_action/classical_action_wave_engine/mutation_receipt.json](../../../../../../evidence/least_action/classical_action_wave_engine/mutation_receipt.json)
 - sha256 (`lf-normalised`): `6e40dfb74e61e26c0360db750b998ee388b51c15f14ddc0c58d32e6101c95612`
 - cited in: node.source
 - counts toward the grade: yes
 
 ### Documents and data: `dag/derivations/evidence/least_action/classical_action_wave_engine/python_reference.json`
 
-- file: [dag/derivations/evidence/least_action/classical_action_wave_engine/python_reference.json](../../../../../../dag/derivations/evidence/least_action/classical_action_wave_engine/python_reference.json)
+- file: [dag/derivations/evidence/least_action/classical_action_wave_engine/python_reference.json](../../../../../../evidence/least_action/classical_action_wave_engine/python_reference.json)
 - sha256 (`lf-normalised`): `846c4b6bdb12c5f1edd8c9629b902cd30adfbd1d1d9c129a99b6ddd7c48df822`
 - cited in: node.source
 - counts toward the grade: yes
@@ -150,7 +150,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/evidence/least_action/classical_action_wave_engine/rust_rows.jsonl`
 
-- file: [dag/derivations/evidence/least_action/classical_action_wave_engine/rust_rows.jsonl](../../../../../../dag/derivations/evidence/least_action/classical_action_wave_engine/rust_rows.jsonl)
+- file: [dag/derivations/evidence/least_action/classical_action_wave_engine/rust_rows.jsonl](../../../../../../evidence/least_action/classical_action_wave_engine/rust_rows.jsonl)
 - sha256 (`lf-normalised`): `f323052bb3965498759e90b3977e71585713a53ed7fc4e3270854b3a42dcff07`
 - cited in: node.source
 - counts toward the grade: yes

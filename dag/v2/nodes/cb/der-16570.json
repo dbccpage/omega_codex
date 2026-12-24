@@ -28,7 +28,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "experiments/chalmers/sources/gerunds_reunion_astra/docs/tally_and_experience.md",
+      "path": "atlas/ANA-669-CHALMERS/sources/gerunds_reunion_astra/docs/tally_and_experience.md",
       "role": "document_reference"
     }
   ],

@@ -59,7 +59,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1192_fsp_troyer_wiese_reduction.md`
 
-- file: [dag/derivations/26_fsp/tfq_1192_fsp_troyer_wiese_reduction.md](../../../../../../dag/derivations/26_fsp/tfq_1192_fsp_troyer_wiese_reduction.md)
+- file: [dag/derivations/26_fsp/tfq_1192_fsp_troyer_wiese_reduction.md](../../../../../../26_fsp/tfq_1192_fsp_troyer_wiese_reduction.md)
 - sha256 (`lf-normalised`): `640c7b6ff67d431b763ed279bedb715b114334ed7378414b5ef427e13543094b`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1192

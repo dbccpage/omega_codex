@@ -16,7 +16,7 @@
       "sha256_lf": "95cef9d62aa1921914f7c746645b23d1a7fbdc6880d76c82c6c3494e4c07159d"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/lean_mutation.rs",
+      "path": "code/rust/checks/checks_g09/lean_mutation.rs",
       "sha256_lf": "741c95f9d335315fab81f7c3fbb15bd72ef5b86c75712cbe5f6fdc28521ec13e"
     },
     {

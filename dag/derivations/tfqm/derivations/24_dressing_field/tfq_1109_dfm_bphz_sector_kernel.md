@@ -40,7 +40,7 @@ bphz_uv_boundary_regular_value_at_zero is computed as z_ext*z_ext, not as a limi
 - *none*
 
 ### Python Checks
-- `code/rust/src/ravera_dfm/lib.rs::pillar3`
+- `code/rust/sciences/physics/quantum_physics/field_theory/dressing_field_method/lib.rs::pillar3`
 
 ### Cited by the source, not in this checkout
 - *none*
@@ -57,4 +57,4 @@ bphz_uv_boundary_regular_value_at_zero is computed as z_ext*z_ext, not as a limi
 
 - **Cited Sources**:
   - `dag/derivations/24_dressing_field/ravera_dfm_dossier.md:122-124`
-  - `code/rust/src/ravera_dfm/lib.rs`
+  - `code/rust/sciences/physics/quantum_physics/field_theory/dressing_field_method/lib.rs`

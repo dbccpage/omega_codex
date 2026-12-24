@@ -19,7 +19,7 @@ parents:
 children:
   - "OWE-27"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g09/tests/test_two_ness_floor_mutations.rs"
 ledger_rows:
   - "N26"

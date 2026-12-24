@@ -73,7 +73,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/chapters/ch01_admitted_cut.rs",
+      "path": "code/rust/wdp/chapters/ch01_admitted_cut.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -99,7 +99,7 @@
     "parents": [
       "DER-06"
     ],
-    "primary_rust_module": "code/rust/src/wdp/chapters/ch01_admitted_cut.rs",
+    "primary_rust_module": "code/rust/wdp/chapters/ch01_admitted_cut.rs",
     "stage": "06_wdp",
     "uuid": "2048523c-d29b-5a9b-bf70-5fb66f0dcbaa"
   },

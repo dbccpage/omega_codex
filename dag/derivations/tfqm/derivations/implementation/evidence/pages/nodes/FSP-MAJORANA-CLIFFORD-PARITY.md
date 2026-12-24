@@ -43,13 +43,13 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `fm/lean/Math/FermionSign/MajoranaCliffordParity.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/FermionSign/MajoranaCliffordParity.lean`
 
-- file: [fm/lean/Math/FermionSign/MajoranaCliffordParity.lean](../../../../../../lean4/MajoranaCliffordParity.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/FermionSign/MajoranaCliffordParity.lean](../../../../../../../../fm/lean/Sciences/Physics/Quantum/FermionSign/MajoranaCliffordParity.lean)
 - sha256 (`bytes`): `fc18f654b974824154b0f93102d48073b0c6a2b2e2141b94280a4b05b0a69f04`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_fsp-majorana-clifford-parity_lean_replay.json (MajoranaCliffordParity), record TFQ-1186
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-majorana-clifford-parity_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_fsp-majorana-clifford-parity_lean_replay.json) (module `MajoranaCliffordParity`): recorded sha256 `fc18f654b974824154b0f93102d48073b0c6a2b2e2141b94280a4b05b0a69f04` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-majorana-clifford-parity_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_fsp-majorana-clifford-parity_lean_replay.json) (module `MajoranaCliffordParity`): recorded sha256 `fc18f654b974824154b0f93102d48073b0c6a2b2e2141b94280a4b05b0a69f04` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build MajoranaCliffordParity`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -105,7 +105,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1186_fsp_majorana_clifford_parity.md`
 
-- file: [dag/derivations/26_fsp/tfq_1186_fsp_majorana_clifford_parity.md](../../../../../../dag/derivations/26_fsp/tfq_1186_fsp_majorana_clifford_parity.md)
+- file: [dag/derivations/26_fsp/tfq_1186_fsp_majorana_clifford_parity.md](../../../../../../26_fsp/tfq_1186_fsp_majorana_clifford_parity.md)
 - sha256 (`lf-normalised`): `dec2ad075db909c8ab3e7d0ae5a6fc6749ab3750c5f136f8ac5521e90ed6df5a`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1186

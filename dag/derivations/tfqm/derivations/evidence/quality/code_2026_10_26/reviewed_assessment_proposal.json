@@ -264,17 +264,17 @@
           "git_ref": "fba57896d52eaa749b9cd76d1160a94601b4618c"
         },
         {
-          "path": "evidence/quality/code_2026_10_26/rust-fixture-after.log",
+          "path": "rust-fixture-after.log",
           "sha256": "bebc9e4d4c75f1a7a2dc23d1831abecf8fc06f75b74079a2df37c713390ad80b",
           "git_ref": "fba57896d52eaa749b9cd76d1160a94601b4618c"
         },
         {
-          "path": "evidence/quality/code_2026_10_26/rust-fixture-release.log",
+          "path": "rust-fixture-release.log",
           "sha256": "f9bf1a2b4a3deed5e0ca51288b621afa61a46c0dd54556e6c9a05d3362aedf80",
           "git_ref": "fba57896d52eaa749b9cd76d1160a94601b4618c"
         },
         {
-          "path": "evidence/quality/code_2026_10_26/rust-fixture-clippy.log",
+          "path": "rust-fixture-clippy.log",
           "sha256": "745d14512dc62df289b5bfb49b781ea082fd291504cffa93901a64cb0d497c1b",
           "git_ref": "fba57896d52eaa749b9cd76d1160a94601b4618c"
         },
@@ -388,17 +388,17 @@
           "git_ref": "fba57896d52eaa749b9cd76d1160a94601b4618c"
         },
         {
-          "path": "evidence/quality/code_2026_10_26/rust-fixture-after.log",
+          "path": "rust-fixture-after.log",
           "sha256": "bebc9e4d4c75f1a7a2dc23d1831abecf8fc06f75b74079a2df37c713390ad80b",
           "git_ref": "fba57896d52eaa749b9cd76d1160a94601b4618c"
         },
         {
-          "path": "evidence/quality/code_2026_10_26/rust-fixture-release.log",
+          "path": "rust-fixture-release.log",
           "sha256": "f9bf1a2b4a3deed5e0ca51288b621afa61a46c0dd54556e6c9a05d3362aedf80",
           "git_ref": "fba57896d52eaa749b9cd76d1160a94601b4618c"
         },
         {
-          "path": "evidence/quality/code_2026_10_26/rust-fixture-clippy.log",
+          "path": "rust-fixture-clippy.log",
           "sha256": "745d14512dc62df289b5bfb49b781ea082fd291504cffa93901a64cb0d497c1b",
           "git_ref": "fba57896d52eaa749b9cd76d1160a94601b4618c"
         },
@@ -580,17 +580,17 @@
           "git_ref": "fba57896d52eaa749b9cd76d1160a94601b4618c"
         },
         {
-          "path": "evidence/quality/code_2026_10_26/rust-fixture-after.log",
+          "path": "rust-fixture-after.log",
           "sha256": "bebc9e4d4c75f1a7a2dc23d1831abecf8fc06f75b74079a2df37c713390ad80b",
           "git_ref": "fba57896d52eaa749b9cd76d1160a94601b4618c"
         },
         {
-          "path": "evidence/quality/code_2026_10_26/rust-fixture-release.log",
+          "path": "rust-fixture-release.log",
           "sha256": "f9bf1a2b4a3deed5e0ca51288b621afa61a46c0dd54556e6c9a05d3362aedf80",
           "git_ref": "fba57896d52eaa749b9cd76d1160a94601b4618c"
         },
         {
-          "path": "evidence/quality/code_2026_10_26/rust-fixture-clippy.log",
+          "path": "rust-fixture-clippy.log",
           "sha256": "745d14512dc62df289b5bfb49b781ea082fd291504cffa93901a64cb0d497c1b",
           "git_ref": "fba57896d52eaa749b9cd76d1160a94601b4618c"
         },
@@ -2664,7 +2664,7 @@
     },
     {
       "artifact": {
-        "path": "code/rust/quality/fixture_register/src/validator_tests.rs",
+        "path": "code/rust/tests/validator_tests.rs",
         "sha256": "bcdbef01e0fb6b2f16e2f2768dbc08733fb5f9ad55bcda0590d333222f9db603"
       },
       "reviewed_pr_head": "fba57896d52eaa749b9cd76d1160a94601b4618c",
@@ -2718,12 +2718,12 @@
           "git_ref": "fba57896d52eaa749b9cd76d1160a94601b4618c"
         },
         {
-          "path": "evidence/quality/code_2026_10_26/rust-fixture-after.log",
+          "path": "rust-fixture-after.log",
           "sha256": "bebc9e4d4c75f1a7a2dc23d1831abecf8fc06f75b74079a2df37c713390ad80b",
           "git_ref": "fba57896d52eaa749b9cd76d1160a94601b4618c"
         },
         {
-          "path": "evidence/quality/code_2026_10_26/rust-fixture-release.log",
+          "path": "rust-fixture-release.log",
           "sha256": "f9bf1a2b4a3deed5e0ca51288b621afa61a46c0dd54556e6c9a05d3362aedf80",
           "git_ref": "fba57896d52eaa749b9cd76d1160a94601b4618c"
         },
@@ -2748,17 +2748,17 @@
           "git_ref": "fba57896d52eaa749b9cd76d1160a94601b4618c"
         },
         {
-          "path": "evidence/quality/code_2026_10_26/rust-fixture-after.log",
+          "path": "rust-fixture-after.log",
           "sha256": "bebc9e4d4c75f1a7a2dc23d1831abecf8fc06f75b74079a2df37c713390ad80b",
           "git_ref": "fba57896d52eaa749b9cd76d1160a94601b4618c"
         },
         {
-          "path": "evidence/quality/code_2026_10_26/rust-fixture-release.log",
+          "path": "rust-fixture-release.log",
           "sha256": "f9bf1a2b4a3deed5e0ca51288b621afa61a46c0dd54556e6c9a05d3362aedf80",
           "git_ref": "fba57896d52eaa749b9cd76d1160a94601b4618c"
         },
         {
-          "path": "evidence/quality/code_2026_10_26/rust-fixture-clippy.log",
+          "path": "rust-fixture-clippy.log",
           "sha256": "745d14512dc62df289b5bfb49b781ea082fd291504cffa93901a64cb0d497c1b",
           "git_ref": "fba57896d52eaa749b9cd76d1160a94601b4618c"
         },

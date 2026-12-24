@@ -32,7 +32,7 @@ Two supplied Boolean contracts on one finite table; nothing is said about transi
 
 ## Source status
 
-atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record transition_preserves_clean_terminal_contract claims PROVED_LEAN; audited status PROVED_LEAN
+atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record transition_preserves_clean_terminal_contract claims PROVED_LEAN; audited status PROVED_LEAN
 
 ## Review
 
@@ -60,16 +60,16 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Documents and data: `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md`
+### Documents and data: `atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md`
 
-- file: [atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md](../../../../../../atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md)
+- file: [atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md](../../../../../../../../atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md)
 - sha256 (`lf-normalised`): `50b2673ad6e6ce3e8f3cba55fbcc848fac64db21600db6e8d1a9e63e96b7f915`
 - cited in: node.source
 - counts toward the grade: yes
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1354_authf_transition_invariants.md`
 
-- file: [dag/derivations/29_computation/tfq_1354_authf_transition_invariants.md](../../../../../../dag/derivations/29_computation/tfq_1354_authf_transition_invariants.md)
+- file: [dag/derivations/29_computation/tfq_1354_authf_transition_invariants.md](../../../../../../29_computation/tfq_1354_authf_transition_invariants.md)
 - sha256 (`lf-normalised`): `d8765decdc2a339f2e4748d2246029c1f758b83cabd0496bfc31fb73628b5a00`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1354

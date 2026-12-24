@@ -29,11 +29,11 @@ In accordance with strict constructive principles:
 - [`absent: not located`](../../lean4/)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`code/rust/src/holonomy/laplacian.rs`](../../code/rust/src/)
-- [`code/rust/src/holonomy/gauge_fixing.rs`](../../code/rust/src/)
-- [`code/rust/src/holonomy/gauge_quotient.rs`](../../code/rust/src/)
-- [`code/rust/src/holonomy/signed_transport.rs`](../../code/rust/src/)
-- [`code/rust/src/holonomy/functional_graph.rs`](../../code/rust/src/)
+- [`code/rust/math/holonomy/laplacian.rs`](../../code/rust/src/)
+- [`code/rust/math/holonomy/gauge_fixing.rs`](../../code/rust/src/)
+- [`code/rust/math/holonomy/gauge_quotient.rs`](../../code/rust/src/)
+- [`code/rust/math/holonomy/signed_transport.rs`](../../code/rust/src/)
+- [`code/rust/math/holonomy/functional_graph.rs`](../../code/rust/src/)
 
 ---
 

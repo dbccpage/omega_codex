@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (medium value): Observation cost: fixed 7, adaptive 4; Fano bound 3, LP 7/3 Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_02_anom_tests_b.md (sha256 f682a691d018), cost row. The reader could not decide whether a node carries it (code/rust/src/checks/checks_g09/src/priced_observation_digests.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (medium value): Observation cost: fixed 7, adaptive 4; Fano bound 3, LP 7/3 Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_02_anom_tests_b.md (sha256 f682a691d018), cost row. The reader could not decide whether a node carries it (code/rust/checks/checks_g09/priced_observation_digests.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "515491fcc80458304b48674b0ffb4b842e62a6b57e9c3edab26b90a9a9e0902c",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

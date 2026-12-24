@@ -4,7 +4,7 @@
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** OWE-8109 is the historical obligation extended on its stated terms by the Lean module. This note records the finite census. It does not replace `positive_obstructs`, `centre_fits`, `radius_lower`, or `finite_fibre_minimax`.
 - **Counterexamples / Excluded Scope** countermodel: a report table of length 4 or greater. obstructs: reading the census as every report table. countermodel: a rational pair other than the seven reduced weights -2/1, -1/1, -1/2, 0/1, 1/2, 1/1, and 2/1, including the unreduced spelling 2/2. obstructs: reading the census as every rational entry. countermodel: the budget equal to the radius on a positive-width table. obstructs: reading "no smaller" as "the radius itself fails". countermodel: a family of two or more report tables other than the one named pair below. obstructs: reading the census as every finite family in `finite_fibre_minimax`. countermodel: a rational matrix. obstructs: reading this census as a witness for `positive_obstructs`. The imported fixture `rp2_torsion_q_vs_z_gap` has dual value 0 and is not that witness.
-- **Lean / Rust / Receipt Pointers** [Lean](../../../lean4/WitnessedDifference/FibreRadius.lean) · [Rust census](../../../code/rust/src/spine/succession/fibre_radius.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/FibreRadius.json)
+- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/Math/WitnessedDifference/FibreRadius.lean) · [Rust census](../../../code/rust/math/information_theory/succession/fibre_radius.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/FibreRadius.json)
 
 ## Census
 
@@ -40,13 +40,13 @@ The receipt `FibreRadius.json` records Lean 4.33.0 and allows `propext` and `Quo
 
 ## Atlas summary
 
-Source: [der_16205_fibre_radius.md](../../../atlas/der_16205_fibre_radius.md).
+Source: [der_16205_fibre_radius.md](atlas_summaries/der_16205_fibre_radius.md).
 
 The Lean module `WitnessedDifference.FibreRadius` is unchanged. `centre` is the midpoint of the least and greatest entry, and the empty table is `0`. `radius` is half that width, and the empty table is `0`. `centre_fits` says this centre meets `fits`: every entry `t` satisfies `centre ≤ t + radius` and `t ≤ centre + radius`. `radius_lower` says that a nonnegative budget which fits some centre is at least this radius. `finite_fibre_minimax` says the least nonnegative budget that fits every report in a finite family is the largest of those radii, attained by taking the midpoint on each report. The receipt allows only `propext` and `Quot.sound`.
 
 `positive_obstructs` has no numeric matrix in the Lean file. The imported fixture `rp2_torsion_q_vs_z_gap` uses the dual witness that is constantly `0`, so its dual value is `0`. It does not witness a positive obstruction. The Rust census does not rebuild that fixture and does not claim the obstruction for every rational matrix. The obstruction stays the Lean theorem.
 
-The Rust census is `code/rust/src/spine/succession/fibre_radius.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`. It uses reduced rational pairs. No floating quotient is built.
+The Rust census is `code/rust/math/information_theory/succession/fibre_radius.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`. It uses reduced rational pairs. No floating quotient is built.
 
 - Task: check the centre and the radius on a finite set of report tables. Comparison class: ordered lists of length `0` through `3` whose entries are the seven reduced weights `-2/1`, `-1/1`, `-1/2`, `0/1`, `1/2`, `1/1`, and `2/1`. That is `400` tables. Cost: one least-and-greatest pass over the `1134` entries, then one midpoint and one half-width per table. The empty table has centre `0` and radius `0`. A constant table has radius `0` and centre equal to that constant. There are `22` tables of radius `0` and `378` of positive width. Length `4` is not a row. The unreduced spelling `2/2` is not a row. Denominator `3` is not a row. Numerator `3` is not a row.
 - Task: check that the centre fits. Comparison class: the same `400` tables. Cost: one fit comparison per entry (`1134` comparisons). Each comparison is `centre ≤ t + radius` and `t ≤ centre + radius`. All `400` centres fit. A centre may leave the weight table: the midpoint of `1/2` and `1` is `3/4`, and the radius is `1/4`. Neither `3/4` nor `1/4` is one of the seven weights.

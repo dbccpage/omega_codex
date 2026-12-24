@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16315. Recovered claim (high value): The selected hint rewrite is a concrete DPO step: both squares commute and are pushouts (selected_hint_dpo). Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean (sha256 c19b44ebc34e), selected_hint_dpo, selected_square_commutes. A check exists (woland/ConcreteHintDPO.lean:selected_hint_dpo) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16315. Recovered claim (high value): The selected hint rewrite is a concrete DPO step: both squares commute and are pushouts (selected_hint_dpo). Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean (sha256 c19b44ebc34e), selected_hint_dpo, selected_square_commutes. A check exists (woland/ConcreteHintDPO.lean:selected_hint_dpo) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "b073c65164eace17bd86aafea54b796289bd105401591540aed3b466aaf74395",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16478. Recovered claim (medium value): The concrete occurrence ideal is nonempty and proper, retains failures, and a failed child cannot be erased by substitution (generated_occurrence_proper, failed_child_cannot_be_erased). Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean (sha256 502c29a079f2), generated_occurrence_*, failed_child_cannot_be_erased. A check exists (woland/GateIdeal.lean:failed_child_cannot_be_erased) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16478. Recovered claim (medium value): The concrete occurrence ideal is nonempty and proper, retains failures, and a failed child cannot be erased by substitution (generated_occurrence_proper, failed_child_cannot_be_erased). Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean (sha256 502c29a079f2), generated_occurrence_*, failed_child_cannot_be_erased. A check exists (woland/GateIdeal.lean:failed_child_cannot_be_erased) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "97be1ea3877542518627352f414787ca145abcc0fd927494dfe55982d7448f26",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24384. Recovered claim (low value): A LicensedLift forces next level, consumes budget and changes declared mass (licensed_lift_not_silent_on_declared_structure); projections of structure fields Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/SLevel.lean (sha256 4fededd39a87), lines 33-50. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-24384. Recovered claim (low value): A LicensedLift forces next level, consumes budget and changes declared mass (licensed_lift_not_silent_on_declared_structure); projections of structure fields Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/SLevel.lean (sha256 4fededd39a87), lines 33-50. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "92ed67b7e54ef5459b1b14c63b0502e831218d353b817039748e5215209befb6",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

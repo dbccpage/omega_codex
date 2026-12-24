@@ -53,7 +53,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `9cd7c2e1e7fee5a2878cdf6cbf1603b4cef4b3e0654b9261f2c087e36b027695`
 - cited in: node.lean, record TFQ-1006
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `CyclotomicTowerDirected`): recorded sha256 `9cd7c2e1e7fee5a2878cdf6cbf1603b4cef4b3e0654b9261f2c087e36b027695` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `CyclotomicTowerDirected`): recorded sha256 `9cd7c2e1e7fee5a2878cdf6cbf1603b4cef4b3e0654b9261f2c087e36b027695` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
 - check: `cd lean4 && lake build CyclotomicTowerDirected`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -68,7 +68,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `584e51cd0f1ed41d0f3b7fad0b4d235a6ce77e0d1ff41040379d1de748d124bc`
 - cited in: node.lean, record TFQ-1006
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `HigherDimConductorBounds`): recorded sha256 `584e51cd0f1ed41d0f3b7fad0b4d235a6ce77e0d1ff41040379d1de748d124bc` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `HigherDimConductorBounds`): recorded sha256 `584e51cd0f1ed41d0f3b7fad0b4d235a6ce77e0d1ff41040379d1de748d124bc` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: propext; only standard axioms: yes
 - check: `cd lean4 && lake build HigherDimConductorBounds`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |

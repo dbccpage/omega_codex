@@ -30,9 +30,9 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch13.lean::WitnessedDifference.WdpBatch13.binary_spin_fourth_cumulant_neg_two`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch13.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch13.lean::WitnessedDifference.WdpBatch13.wdp_meron_m2_scoped_fourth_cumulant_nonselection`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch13.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch13Rep.lean::WitnessedDifference.WdpBatch13Rep.wdp_meron_m2_scoped_fourth_cumulant_nonselection`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch13Rep.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch13.lean::WitnessedDifference.WdpBatch13.binary_spin_fourth_cumulant_neg_two`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch13.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch13.lean::WitnessedDifference.WdpBatch13.wdp_meron_m2_scoped_fourth_cumulant_nonselection`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch13.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch13Rep.lean::WitnessedDifference.WdpBatch13Rep.wdp_meron_m2_scoped_fourth_cumulant_nonselection`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch13Rep.lean)
 - `missing obligation: continuum Gaussian cumulant decay is open`
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
@@ -49,4 +49,4 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/meron_field_limit_derivations/README.md:28-29`
+  - `atlas/ANA-004-WDP/docs/02_requiring_derivation/meron_field_limit_derivations/README.md:28-29`

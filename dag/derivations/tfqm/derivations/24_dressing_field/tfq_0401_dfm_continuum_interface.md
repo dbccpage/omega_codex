@@ -37,7 +37,7 @@ not supply a refinement family, a topology, or a convergence theorem.
 ## Evidence and next obligation
 
 - [dag/derivations/24_dressing_field/electroweak_dfm_weinberg_finite_map.md](../../../dag/derivations/24_dressing_field/electroweak_dfm_weinberg_finite_map.md)
-- [dag/derivations/24_dressing_field/ravera_dfm_dossier.md](../../../dag/derivations/24_dressing_field/ravera_dfm_dossier.md)
+- [dag/derivations/24_dressing_field/ravera_dfm_dossier.md](../../../24_dressing_field/ravera_dfm_dossier.md)
 - [lean4/DressingFieldContinuumInterface.lean](../../../lean4/DressingFieldContinuumInterface.lean)
 - [dag/derivations/24_dressing_field/checks/dfm-continuum-interface.py](checks/dfm-continuum-interface.py)
 

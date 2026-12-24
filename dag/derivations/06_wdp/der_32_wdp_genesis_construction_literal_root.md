@@ -26,7 +26,7 @@ lean_theorems:
   - "rootedHistory_events"
   - "literal_supply_replay"
   - "literal_root_construction"
-rust_oracle: "code/rust/src/wdp_genesis_bridges/vacuum_inscription.rs"
+rust_oracle: "code/rust/wdp/genesis_bridges/vacuum_inscription.rs"
 test_tiers:
   unit: "code/rust/tests/port/genesis_bridges.rs"
   integration: "code/rust/tests/port/genesis_bridges.rs"
@@ -85,7 +85,7 @@ All declarations in `WitnessedDifference.GenesisConstruction` are compiled under
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/genesis_bridges/genesis_construction.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

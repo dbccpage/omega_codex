@@ -12,7 +12,7 @@ lean_theorems:
   - "no_common_edit"
   - "observation_resolves_iff"
   - "one_bit_observations"
-rust_oracle: "code/rust/checks/checks_g08/src/chord_square.rs"
+rust_oracle: "code/rust/checks/checks_g08/chord_square.rs"
 test_tiers:
   unit: "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs"
   integration: "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs"

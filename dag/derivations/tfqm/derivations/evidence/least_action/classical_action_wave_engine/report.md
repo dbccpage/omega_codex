@@ -6,7 +6,7 @@ Status: AI-drafted, awaiting human review.
 
 ## What was built
 
-The crate `tfqm_classical_action_wave` (`code/rust/src/classical_action_wave/lib.rs`) reproduces 12 of the 27 checks of `evidence/classical_action_wave/checks/classical_action_wave_check.py`, from Lohmiller and Slotine, "On computing quantum waves exactly from classical action", Proc. R. Soc. A 482: 20250413 (2026), Lemma 3.1 and Theorem 3.2. It works with exact rationals only. A case presents a function by generators (with negative exponents allowed), a derivation table and rewrite relations. A validated presentation is a type with private fields and fixed limits. The engine computes the doubled residuals S/E (Schroedinger, with the phase factor divided out), H (Hamilton-Jacobi) and C (continuity), and reports zero only when the normal form is literally the empty sum. A step limit, a term limit, an exponent overflow or the work budget is a typed outcome (Undecided, ResourceLimit, Overflow), never a verdict.
+The crate `tfqm_classical_action_wave` (`code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/lib.rs`) reproduces 12 of the 27 checks of `../../classical_action_wave/checks/classical_action_wave_check.py`, from Lohmiller and Slotine, "On computing quantum waves exactly from classical action", Proc. R. Soc. A 482: 20250413 (2026), Lemma 3.1 and Theorem 3.2. It works with exact rationals only. A case presents a function by generators (with negative exponents allowed), a derivation table and rewrite relations. A validated presentation is a type with private fields and fixed limits. The engine computes the doubled residuals S/E (Schroedinger, with the phase factor divided out), H (Hamilton-Jacobi) and C (continuity), and reports zero only when the normal form is literally the empty sum. A step limit, a term limit, an exponent overflow or the work budget is a typed outcome (Undecided, ResourceLimit, Overflow), never a verdict.
 
 Changes after the final review:
 
@@ -63,7 +63,7 @@ The same runs in a debug build: 3.8 ms, 2.3 ms, 4.6 s, 102 ms, 115 ms, 136 ms.
 | `mutation_receipt.json` | The recorded case-data campaign; a test compares it byte for byte. |
 | `report.md` | This report. |
 
-Code: `code/rust/src/classical_action_wave/` (`lib.rs`, `laurent.rs`, `wave.rs`, `cases.rs`, `tests/`).
+Code: `code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/` (`lib.rs`, `laurent.rs`, `wave.rs`, `cases.rs`, `tests/`).
 
 ## Rerun
 
@@ -76,7 +76,7 @@ cargo test --offline -p tfqm_classical_action_wave --test reference_agreement --
 cargo test --offline -p tfqm_classical_action_wave --test mutation_campaign -- --ignored     # rewrites mutation_receipt.json
 ```
 
-The Python reference: copy `evidence/classical_action_wave/checks/classical_action_wave_check.py` to a scratch directory and run `python3 -I classical_action_wave_check.py`.
+The Python reference: copy `../../classical_action_wave/checks/classical_action_wave_check.py` to a scratch directory and run `python3 -I classical_action_wave_check.py`.
 
 ## Review
 

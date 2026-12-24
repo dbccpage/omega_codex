@@ -272,9 +272,9 @@ The historical backlog items associated with QM_071 are resolved as follows:
 
 | Mathematical Object | Sovereign Implementation | Test Suite |
 | --- | --- | --- |
-| Joint table, product defect $\delta_{\mathrm{prod}}$, $\ell^1$ mass $\Phi(w)$ | [`omega_finite_probability::joint_table`](../../../../code/rust/src/finite_probability/joint_table.rs) | [`tests/entanglement/product_non_factorization.rs`](../../../../code/rust/tests/tfqm_tensor_entanglement/product_non_factorization.rs) |
-| Independent stochastic map contraction | [`JointTable::apply_local_maps`](../../../../code/rust/src/finite_probability/joint_table.rs) | `product_non_factorization::test_stochastic_contraction` |
-| Finite convex-hull LP solver and certifier | [`omega_solvers::solver_convex_finite_hull`](../../../../code/rust/src/tfqm_import/engine/engine_solvers/src/solver_convex_finite_hull.rs) | [`tests/entanglement/separability_witness.rs`](../../../../code/rust/tests/tfqm_tensor_entanglement/separability_witness.rs) |
+| Joint table, product defect $\delta_{\mathrm{prod}}$, $\ell^1$ mass $\Phi(w)$ | [`omega_finite_probability::joint_table`](../../../../code/rust/math/finite_probability/joint_table.rs) | [`tests/entanglement/product_non_factorization.rs`](../../../../code/rust/tests/tfqm_tensor_entanglement/product_non_factorization.rs) |
+| Independent stochastic map contraction | [`JointTable::apply_local_maps`](../../../../code/rust/math/finite_probability/joint_table.rs) | `product_non_factorization::test_stochastic_contraction` |
+| Finite convex-hull LP solver and certifier | [`omega_solvers::solver_convex_finite_hull`](../../../../code/rust/solvers/solver_convex_finite_hull.rs) | [`tests/entanglement/separability_witness.rs`](../../../../code/rust/tests/tfqm_tensor_entanglement/separability_witness.rs) |
 | Universal Bell witness $F = Q^{T_B}$ | [`omega_quantum_physics::bipartite_operator`](../../../../code/rust/src/quantum_physics/src/bipartite_operator.rs) | `product_non_factorization::test_bell_vs_separable_mixture` |
 | Rational counterexample $\|++\rangle\langle++\|$ | `separability_witness.rs` | `separability_witness::test_declared_family_counterexample` |
 

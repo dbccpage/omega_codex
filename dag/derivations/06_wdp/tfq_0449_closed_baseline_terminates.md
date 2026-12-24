@@ -15,7 +15,7 @@ lean_module: "WitnessedDifference.WdpBatch8"
 lean_theorems:
   - "WitnessedDifference.WdpBatch8.closed_baseline_reading_l_and_f_tree_census"
   - "WitnessedDifference.WdpBatch8.all_branches_terminate_iff_zero_cut_or_open"
-rust_oracle: "code/rust/src/wdp/genesis_and_sn.rs"
+rust_oracle: "code/rust/wdp/genesis_and_sn.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/modules.rs"
   integration: "code/rust/tests/port/wdp.rs"

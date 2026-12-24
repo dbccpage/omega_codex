@@ -51,7 +51,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/28_majorana/tfq_1142_maj_trichotomy_exhaustive.md`
 
-- file: [dag/derivations/28_majorana/tfq_1142_maj_trichotomy_exhaustive.md](../../../../../../dag/derivations/28_majorana/tfq_1142_maj_trichotomy_exhaustive.md)
+- file: [dag/derivations/28_majorana/tfq_1142_maj_trichotomy_exhaustive.md](../../../../../../28_majorana/tfq_1142_maj_trichotomy_exhaustive.md)
 - sha256 (`lf-normalised`): `5283288059d781ff90f1ebd65b35e40e5bcb0bb27b371c973434ee879a9d4fe4`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1142

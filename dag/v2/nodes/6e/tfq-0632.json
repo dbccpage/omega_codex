@@ -60,7 +60,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp_genesis_bridges/gauge_and_transport.rs",
+      "path": "code/rust/wdp/genesis_bridges/gauge_and_transport.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -86,7 +86,7 @@
     "parents": [
       "TFQ-0631"
     ],
-    "primary_rust_module": "code/rust/src/wdp_genesis_bridges/gauge_and_transport.rs",
+    "primary_rust_module": "code/rust/wdp/genesis_bridges/gauge_and_transport.rs",
     "stage": "06_wdp",
     "uuid": "c13f2889-7712-5a8d-9548-e2afb46f90eb"
   },

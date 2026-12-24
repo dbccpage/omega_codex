@@ -18,7 +18,7 @@ that an unobserved physical comparison family satisfies these premises.
   `FiniteHermitianization.lean`. Their integer observer/sum-of-squares and
   supplied-complex-structure constructions do not prove this arbitrary rational
   PSD kernel propagation theorem. No theorem was relabelled as doing so.
-- Reused `code/rust/src/po/core_types.rs::RationalMatrix` for exact RREF, rank,
+- Reused `code/rust/po/core_types.rs::RationalMatrix` for exact RREF, rank,
   nullspace and matrix multiplication after inspecting those implementations.
   Arithmetic uses the existing `num_bigint::BigInt` and
   `num_rational::BigRational` dependencies. No new dependencies or Python.
@@ -95,7 +95,7 @@ claimed missing hypotheses. Fixtures C and D provide the required failures.
 
 ## Implemented API and certificates
 
-`code/rust/src/comparison_propagation.rs` exposes `check(&Input) -> Receipt`.
+`code/rust/comparison_propagation.rs` exposes `check(&Input) -> Receipt`.
 `Input` has a square matrix of numerator/denominator `Fraction`s, one optional
 successor index per label, a `Scope`, and an optional proposed nullspace basis.
 Zero denominators are rejected before constructing a rational; negative
@@ -252,7 +252,7 @@ Source SHA-256 values for this run:
 
 | File | SHA-256 |
 |---|---|
-| `code/rust/src/comparison_propagation.rs` | `94645fd8b59da570b9188a126f7c4b96111be1388a842b3a9b0e703b1685cc39` |
+| `code/rust/comparison_propagation.rs` | `94645fd8b59da570b9188a126f7c4b96111be1388a842b3a9b0e703b1685cc39` |
 | `code/rust/tests/comparison_propagation.rs` | `1cae24a7e234e6404aee6370d22ce517060b93c3d6f0f934fb0da2ff842e0e39` |
 | `fm/lean/Math/WitnessedDifference/ComparisonPropagation.lean` | `04c0c247f25ef95da4f4c19e613d08a1833c60ed493570894cbebc5b6275a085` |
 

@@ -30,7 +30,7 @@
       "tests_passed": 4,
       "false_variants_rejected": 9,
       "original_compiles": true,
-      "receipt": "docs/gated_execution_receipts/test_lggr_local_quotient.json",
+      "receipt": "../../../integration/verification/evidence/gated_execution_receipts/test_lggr_local_quotient.json",
       "commit": "c991fbe3ec8418be4df364860ec028a941caa350"
     },
     "lake_build": {

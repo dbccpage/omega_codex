@@ -94,7 +94,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/sameness_and_refinement.rs",
+      "path": "code/rust/wdp/sameness_and_refinement.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -120,7 +120,7 @@
     "parents": [
       "TFQ-0557"
     ],
-    "primary_rust_module": "code/rust/src/wdp/sameness_and_refinement.rs",
+    "primary_rust_module": "code/rust/wdp/sameness_and_refinement.rs",
     "stage": "06_wdp",
     "uuid": "61c77f02-bd23-5f87-afe7-7d7010ba31b3"
   },

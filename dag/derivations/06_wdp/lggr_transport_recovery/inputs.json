@@ -19,17 +19,17 @@
       "sha256": "15ab206e74dd55952dfbb7d9b20d4cbc18cd9e43cdd8cbb1e6461ca1857e310a"
     },
     {
-      "path": "code/rust/src/spine/succession/prefix_endpoint.rs",
+      "path": "code/rust/math/information_theory/succession/prefix_endpoint.rs",
       "raw": false,
       "sha256": "da647e27b38df8937d1187e8e6b33783b057f6dd2c7fa92e68ac91ada52342fa"
     },
     {
-      "path": "code/rust/src/wdp/core_types.rs",
+      "path": "code/rust/wdp/core_types.rs",
       "raw": false,
       "sha256": "e414e869cd04a30dd16d85ad3aac86f40d11daab2fe6294759f4655a55cc18c7"
     },
     {
-      "path": "code/rust/src/wdp/linalg.rs",
+      "path": "code/rust/wdp/linalg.rs",
       "raw": false,
       "sha256": "009b9076d1fe666834483ef2b4e3ec759d12ec7ed58018559974adc53f0b83d7"
     },
@@ -44,7 +44,7 @@
       "sha256": "6c1a6fba8a6a30fc13f3b648234896f572f361744989b6b2c92ea59be54c6d40"
     },
     {
-      "path": "dag/derivations/06_wdp/lggr_transport_recovery/TransportRecovery.lean",
+      "path": "fm/lean/Derivations/Studies/N06Wdp/LggrTransportRecovery/TransportRecovery.lean",
       "raw": false,
       "sha256": "d17a12fcec95282938d87f1103381ae2d66991396949d4f50b75d33b357b717e"
     },
@@ -84,12 +84,12 @@
       "sha256": "78d430850e29228f33758f63df85047d1016367557b02238159a67e8b44b212b"
     },
     {
-      "path": "dag/derivations/09_information/lggr_collision_recovery/source/lean4/LggrVII.lean",
+      "path": "fm/lean/Math/LGGR/LggrVII.lean",
       "raw": true,
       "sha256": "bfa2af7f8da648ea0bd4e0a735f1f13ada50e6f25ece0ddf79fe1b2be19bfd6d"
     },
     {
-      "path": "dag/derivations/09_information/lggr_collision_recovery/source/lean4/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "raw": true,
       "sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f"
     },

@@ -4,7 +4,7 @@ LGGR C02 says a supplied finite table either decodes consistently on every occup
 
 ## Exact recovery and admissions
 
-[DecoderRecovery.lean](../../../../lean4/DerivationSources/N09Information/LggrFiniteDecoderRecovery/DecoderRecovery.lean) applies existing fiber_const_implies_decodeFin_exact, rt10_decodeFin_off_image_eq_default and decode_implies_fiber_const. It instantiates the result type with Option B and the fallback with None. Consequently, the decoder returns some (q x) at every observed report and returns None exactly outside the report image. This avoids assuming an inhabited B, including the empty table/output case. The second theorem excludes simultaneous exact decoding and collision.
+[DecoderRecovery.lean](../../../../fm/lean/Derivations/Studies/N09Information/LggrFiniteDecoderRecovery/DecoderRecovery.lean) applies existing fiber_const_implies_decodeFin_exact, rt10_decodeFin_off_image_eq_default and decode_implies_fiber_const. It instantiates the result type with Option B and the fallback with None. Consequently, the decoder returns some (q x) at every observed report and returns None exactly outside the report image. This avoids assuming an inhabited B, including the empty table/output case. The second theorem excludes simultaneous exact decoding and collision.
 
 Both statements are axiom-free. Admissions are Lean core, a supplied finite list, fixed report/query functions and decidable equality on reports and answers. The collision branch is an existential proposition; this is not a proof that a particular Rust witness-extraction algorithm is correct on all inputs. No original classical proof is used and no report-decoding principle is re-derived.
 

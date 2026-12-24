@@ -31,14 +31,14 @@ Cited ChiralAnomalyInflow.lean::chiral_anomaly_inflow_cancellation does not exis
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.hopping_covariant`
-- `fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.det_transport`
-- `fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.chiral_fixed_basis_det`
-- `fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.schur_covariant`
-- `fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.cs_chain_variation`
-- `fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.slab_three_cs`
-- `fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.slab_four_cs`
-- `fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.phase_times_det_ne`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.hopping_covariant`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.det_transport`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.chiral_fixed_basis_det`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.schur_covariant`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.cs_chain_variation`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.slab_three_cs`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.slab_four_cs`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.phase_times_det_ne`
 
 ### Rust Certifiers
 - *none*

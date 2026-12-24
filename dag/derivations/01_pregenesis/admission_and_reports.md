@@ -26,7 +26,7 @@ Those gaps are prior to assigning probabilities or Hilbert coordinates.
 
 For computation, admitting separated marks permits finite alphabets. Words,
 rewriting, machine simulation and unbounded supply are further declarations.
-See [the computation route](../../../atlas/papers/007_computation_and_information/000_from_u0_to_computation/papers/from_first_mark_to_quantum_computing.md)
+See [the computation route](../../../atlas/ANA-670-MARK-TO-COMPUTATION/papers/from_first_mark_to_quantum_computing.md)
 and the existing `COMP-C1` through `COMP-C8` records.
 
 Supporting sources: [the existing pregenesis-to-WDP route](../tfqm/derivations/pregenesis_to_wdp_route.md),

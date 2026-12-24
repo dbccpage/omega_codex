@@ -74,7 +74,7 @@ square roots, local Born probabilities, or the local quantum state spaces from
 primitive difference. The dimension argument relies on operational separation,
 not an assumed joint carrier.
 
-The [exact witness code](../../../code/rust/src/tfqm_tensor_composition/lib.rs) checks
+The [exact witness code](../../../code/rust/sciences/physics/quantum_physics/states/tensor_composition/lib.rs) checks
 the projector bases and their products on retained small dimensions. It is not
 the all-dimension proof. Continue with the
 [cone-selection kernel](tfq_0411_tensor_cone_orbit_kernel.md) and
@@ -82,7 +82,7 @@ the all-dimension proof. Continue with the
 
 ## Verified Lean boundary
 
-[TensorTomography](../../../lean4/TensorTomography.lean) proves the real span of
+[TensorTomography](../../../fm/lean/Math/Tensor/TensorTomography.lean) proves the real span of
 Hermitian products using matrix units and real/imaginary Hermitian parts, and
 proves nondegeneracy of the trace pairing. Thus the formal proof does not assume
 the dimension of a joint carrier.

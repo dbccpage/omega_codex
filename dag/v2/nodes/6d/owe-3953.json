@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Inferring F from I lowers response cost to 1 Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_fields.md (sha256 857bac9b52cd), F section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): Inferring F from I lowers response cost to 1 Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_3_regime_fields.md (sha256 857bac9b52cd), F section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "a7042fe9e5fd1101fa4a54b95c3d31e4884399a572fd1a3f7237ceca05dab12b",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

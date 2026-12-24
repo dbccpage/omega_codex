@@ -33,10 +33,10 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean::WitnessedDifference.WdpBatch2.degree_k_window_exact_and_bounded`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean::WitnessedDifference.WdpBatch2.finite_graph_divergence_sum_zero`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean::WitnessedDifference.WdpBatch2.rp2_no_integral_repair_for_single_triangle`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean::WitnessedDifference.WdpBatch2.tetrahedron_d2_d1_zero`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean::WitnessedDifference.WdpBatch2.degree_k_window_exact_and_bounded`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean::WitnessedDifference.WdpBatch2.finite_graph_divergence_sum_zero`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean::WitnessedDifference.WdpBatch2.rp2_no_integral_repair_for_single_triangle`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean::WitnessedDifference.WdpBatch2.tetrahedron_d2_d1_zero`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `missing obligation: no Rust binding for the degree-k window, the RP2 torsion witness or the balance identities`
@@ -52,6 +52,6 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md:2277-2292`
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md:2306-2327`
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md:2331-2350`
+  - `atlas/ANA-004-WDP/paper.md:2277-2292`
+  - `atlas/ANA-004-WDP/paper.md:2306-2327`
+  - `atlas/ANA-004-WDP/paper.md:2331-2350`

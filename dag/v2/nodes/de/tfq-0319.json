@@ -51,7 +51,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/po/receipts.rs",
+      "path": "code/rust/po/receipts.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -77,7 +77,7 @@
     "parents": [
       "TFQ-0003"
     ],
-    "primary_rust_module": "code/rust/src/po/receipts.rs",
+    "primary_rust_module": "code/rust/po/receipts.rs",
     "stage": "03_finite_obstruction",
     "uuid": "c34f2334-02b2-58fa-a470-5ff473e457ac"
   },

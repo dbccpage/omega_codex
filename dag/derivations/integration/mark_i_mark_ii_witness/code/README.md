@@ -7,7 +7,7 @@ The library names the finite relations. The tests in `tests/finite_claims.rs` re
 From the repository root:
 
 ```powershell
-cargo test --offline --manifest-path atlas/archive/010_mark_i_mark_ii_witness/code/Cargo.toml
+cargo test --offline --manifest-path dag/derivations/integration/mark_i_mark_ii_witness/code/Cargo.toml
 ```
 
 This package is not a member of `code/rust`. It does not discharge a DAG node.

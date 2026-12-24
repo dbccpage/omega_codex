@@ -773,4 +773,178 @@ Output captured in `Discovery/ProjectionObstruction/TRACK_D_AXIOM_AUDIT.txt`.
 #print axioms joint_residual_psd_forces_zero_cross
 #print axioms joint_residual_not_psd_of_cross_ne_zero
 
+
+/-! ## Surjective presentation descent, section factorization, retraction defect
+
+Migrated from `One/8.0.WitnessedDifference.lean` (PR #1584 census):
+the surjective-hypothesis descent iff (incomparable with the
+`[Nonempty Q]` form above; classical total descent), factor uniqueness
+on the whole presentation type under surjectivity, explicitly supplied
+section factorization, and the retraction-defect package were absent
+from this canonical owner. Choice-free realized-quotient descent remains
+`Aleph.Obstruction.realized_fiber_decode_iff`; uniqueness here is on
+the entire report type only under surjectivity. -/
+
+theorem function_descends_iff_fiber_constant
+    {State Presentation Output : Type _}
+    (present : State → Presentation) (target : State → Output)
+    (hsurjective : Function.Surjective present) :
+    Factors present target ↔ FiberConstant present target := by
+  constructor
+  · rintro ⟨descended, hagree⟩ left right hsame
+    rw [← hagree left, ← hagree right, hsame]
+  · intro hfiber
+    let preimage (value : Presentation) : State :=
+      Classical.choose (hsurjective value)
+    have hpreimage (value : Presentation) : present (preimage value) = value :=
+      Classical.choose_spec (hsurjective value)
+    refine ⟨fun value => target (preimage value), ?_⟩
+    intro state
+    exact hfiber _ _ (hpreimage (present state))
+
+section PresentationObstruction
+
+variable {State Presentation Output : Type _}
+
+/-- An empty `O` obstruction predicate is fiber constancy. -/
+theorem obstruction_empty_iff_fiber_constant
+    (present : State → Presentation) (target : State → Output) :
+    (¬ ∃ x y, O present target x y) ↔
+      FiberConstant present target := by
+  constructor
+  · intro hempty left right hsame
+    exact Classical.byContradiction fun hne => hempty ⟨left, right, hsame, hne⟩
+  · rintro hfiber ⟨x, y, hsame, hne⟩
+    exact hne (hfiber _ _ hsame)
+
+/-- The obstruction set of pairs with equal presentation and unequal target is
+empty exactly when the target factors through the surjective presentation. -/
+theorem obstruction_empty_iff_factors
+    (present : State → Presentation) (target : State → Output)
+    (hsurjective : Function.Surjective present) :
+    (¬ ∃ x y, O present target x y) ↔
+      Factors present target := by
+  rw [obstruction_empty_iff_fiber_constant,
+    function_descends_iff_fiber_constant present target hsurjective]
+
+/-- A factor through a surjective presentation is unique. -/
+theorem factor_unique_of_surjective
+    (present : State → Presentation) (target : State → Output)
+    (hsurjective : Function.Surjective present)
+    (first second : Presentation → Output)
+    (hfirst : ∀ state, first (present state) = target state)
+    (hsecond : ∀ state, second (present state) = target state) :
+    first = second := by
+  funext value
+  obtain ⟨state, rfl⟩ := hsurjective value
+  rw [hfirst state, hsecond state]
+
+/-- For a section `i` of the presentation (`q ∘ i = id`), the target equals
+`F ∘ i ∘ q` exactly when the obstruction set is empty. -/
+theorem section_factorization_iff
+    (present : State → Presentation) (target : State → Output)
+    (sect : Presentation → State)
+    (hsection : ∀ value, present (sect value) = value) :
+    target = target ∘ sect ∘ present ↔
+      ¬ ∃ x y, O present target x y := by
+  rw [obstruction_empty_iff_fiber_constant]
+  constructor
+  · intro heq left right hsame
+    have hleft := congrFun heq left
+    have hright := congrFun heq right
+    simp only [Function.comp] at hleft hright
+    rw [hleft, hright, hsame]
+  · intro hfiber
+    funext state
+    simp only [Function.comp]
+    exact (hfiber _ _ (hsection (present state))).symm
+
+/-- If the target equals `F ∘ i ∘ q` for one section `i`, the equality holds
+for every section. -/
+theorem section_factorization_all_sections
+    (present : State → Presentation) (target : State → Output)
+    (sect : Presentation → State)
+    (hsection : ∀ value, present (sect value) = value)
+    (heq : target = target ∘ sect ∘ present) :
+    ∀ other : Presentation → State,
+      (∀ value, present (other value) = value) →
+        target = target ∘ other ∘ present := by
+  intro other hother
+  have hempty := (section_factorization_iff present target sect hsection).mp heq
+  exact (section_factorization_iff present target other hother).mpr hempty
+
+/-- The presentation-descent signature for a surjective presentation `q` and
+a target `F`. -/
+theorem presentation_descent_signature
+    (present : State → Presentation) (target : State → Output)
+    (hsurjective : Function.Surjective present) :
+    ((¬ ∃ x y, O present target x y) ↔
+        Factors present target)
+      ∧ (∀ first second : Presentation → Output,
+          (∀ state, first (present state) = target state) →
+          (∀ state, second (present state) = target state) →
+            first = second)
+      ∧ (∀ sect : Presentation → State,
+          (∀ value, present (sect value) = value) →
+            (target = target ∘ sect ∘ present ↔
+              ¬ ∃ x y, O present target x y))
+      ∧ ((¬ ∃ x y, O present target x y) →
+          ∀ sect : Presentation → State,
+            (∀ value, present (sect value) = value) →
+              target = target ∘ sect ∘ present) := by
+  refine ⟨obstruction_empty_iff_factors present target hsurjective,
+    factor_unique_of_surjective present target hsurjective,
+    fun sect hsection => section_factorization_iff present target sect hsection,
+    ?_⟩
+  intro hempty sect hsection
+  exact (section_factorization_iff present target sect hsection).mpr hempty
+
+end PresentationObstruction
+
+section RetractionDefect
+
+variable {C D : Type _}
+
+/-- The retraction defect `ε = 1 - i ∘ r`, pointwise. -/
+def retractionDefect [Sub C] (incl : D → C) (retr : C → D) (x : C) : C :=
+  x - incl (retr x)
+
+/-- The retraction defect commutes with the differential. -/
+theorem retraction_defect_commutes [Sub C]
+    (d : C → C) (dD : D → D) (incl : D → C) (retr : C → D)
+    (d_sub : ∀ x y, d (x - y) = d x - d y)
+    (d_incl : ∀ z, d (incl z) = incl (dD z))
+    (dD_retr : ∀ x, dD (retr x) = retr (d x))
+    (x : C) :
+    d (x - incl (retr x)) = d x - incl (retr (d x)) := by
+  rw [d_sub, d_incl, dD_retr]
+
+/-- The function form of `retraction_defect_commutes`: `d ∘ ε = ε ∘ d`. -/
+theorem retraction_defect_comp_eq [Sub C]
+    (d : C → C) (dD : D → D) (incl : D → C) (retr : C → D)
+    (d_sub : ∀ x y, d (x - y) = d x - d y)
+    (d_incl : ∀ z, d (incl z) = incl (dD z))
+    (dD_retr : ∀ x, dD (retr x) = retr (d x)) :
+    d ∘ retractionDefect incl retr = retractionDefect incl retr ∘ d := by
+  funext x
+  exact retraction_defect_commutes d dD incl retr d_sub d_incl dD_retr x
+
+/-- When `r ∘ i` is the identity, `i ∘ r` is idempotent. -/
+theorem ir_idempotent (incl : D → C) (retr : C → D)
+    (hretract : ∀ z, retr (incl z) = z) :
+    (incl ∘ retr) ∘ (incl ∘ retr) = incl ∘ retr := by
+  funext x
+  simp only [Function.comp, hretract]
+
+end RetractionDefect
+
+
+#print axioms function_descends_iff_fiber_constant
+#print axioms factor_unique_of_surjective
+#print axioms section_factorization_iff
+#print axioms section_factorization_all_sections
+#print axioms presentation_descent_signature
+#print axioms retraction_defect_comp_eq
+#print axioms ir_idempotent
+
 end Aleph.Discovery.FiberDescent

@@ -29,7 +29,7 @@ In accordance with strict constructive principles:
 - [`absent: no local lean twin located for external:sha256:19e794086b88a7edc2c69799cb7d3c3339abc6c5801043d311a13333cd0b2881`](../../lean4/)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`code/rust/src/wdp/lib.rs`](../../code/rust/src/)
+- [`code/rust/wdp/lib.rs`](../../code/rust/src/)
 - [`absent: no local rust twin located for external:sha256:02639231a7e2985fb581adedc4455415ce6ad641e736b98ca20063edb6beff98`](../../code/rust/src/)
 - [`absent: no local rust twin located for external:sha256:d607354d8f84e955b89d65e58983964ef43675f69b92bfdf8a16da4b21f3b1ec`](../../code/rust/src/)
 

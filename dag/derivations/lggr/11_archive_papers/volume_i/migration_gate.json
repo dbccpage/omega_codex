@@ -12,7 +12,7 @@
     "status": "PACKAGE_CANDIDATE_FOUND",
     "search_scope": "All paths of the pinned Omega Git tree, exact manuscript basename; absence is not proof of absent equivalent content.",
     "omega_directory": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels",
-    "manuscript": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+    "manuscript": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.md",
     "manuscript_sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
     "manuscript_identical": true,
     "identical": 80,

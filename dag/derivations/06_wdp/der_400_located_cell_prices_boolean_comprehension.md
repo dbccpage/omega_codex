@@ -60,10 +60,10 @@ lean_theorems:
   - "located_schema_iff"
   - "negBoolComp_of_boolComp"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g09/tests/test_located_cell_prices_mutations.rs"
   - "code/rust/tests/spine/supply.rs"
-rust_oracle: "code/rust/src/spine/supply.rs"
+rust_oracle: "code/rust/math/information_theory/supply.rs"
 test_tiers:
   unit: "code/rust/tests/spine/supply.rs"
   integration: "code/rust/tests/spine/supply.rs"
@@ -78,11 +78,11 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 ### 1.1 Scope, source and layer
 
-Node `DER-400` (`LOCATED-CELL-PRICES-BOOLEAN-COMPREHENSION`), proposed bucket `DERIVED`, proposed status `LEAN4_AND_PYTHON_VERIFIED`, proposed DAG layer `1_PRE_SEAL_MARK_AND_TORSOR`. Proposed place in `docs/codex_spine.md`: rung 2 (Distinction). Registered in `dag/derivation_dag.json` on 2026-11-12.
+Node `DER-400` (`LOCATED-CELL-PRICES-BOOLEAN-COMPREHENSION`), proposed bucket `DERIVED`, proposed status `LEAN4_AND_PYTHON_VERIFIED`, proposed DAG layer `1_PRE_SEAL_MARK_AND_TORSOR`. Proposed place in `../08_spine/codex_spine.md`: rung 2 (Distinction). Registered in `dag/derivation_dag.json` on 2026-11-12.
 
 - **Result kind**: PRICED.
 - **Layer of the claim**: formal distinction. No operational specification and no performed witnessing is stated.
-- **Source**: Section A of `lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean` and its statements `edge_located_iff`, `edge_located_schema_em` (check file of the referee answer `dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md`, 2026-11-11), taken over with their proofs. Added and not in the check file: `open_cells_priced`, `boolComp_of_decision`, `uniqueChoiceBool_iff_decided_readout`, `bl_iff_located_of_a`, and the block on the schema of DER-90 (`located_schema_iff_negBoolComp`, `negBoolComp_iff`, `located_schema_iff`). No legacy Lean is reconstructed.
+- **Source**: Section A of `lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean` and its statements `edge_located_iff`, `edge_located_schema_em` (check file of the referee answer `dag/derivations/01_pregenesis/involution_primitive_wir_primitive_answer_fable.md`, 2026-11-11), taken over with their proofs. Added and not in the check file: `open_cells_priced`, `boolComp_of_decision`, `uniqueChoiceBool_iff_decided_readout`, `bl_iff_located_of_a`, and the block on the schema of DER-90 (`located_schema_iff_negBoolComp`, `negBoolComp_iff`, `located_schema_iff`). No legacy Lean is reconstructed.
 - **Owed node addressed**: OWE-44, by its second discharge route: a core-only Lean theorem relating each cell to a named logical principle. Whether the route's clause "whose status is itself carried" is met is for the DAG owner to rule: the status carried here is the equivalence `boolComp_iff` and nothing about derivability in the host.
 
 ### 1.2 Statement proposed for the DAG
@@ -201,7 +201,7 @@ Allowed axioms for the module in the receipt: `propext`. The receipt lists, for 
 
 - `scripts/check_primitive_difference.py --module WitnessedDifference.LocatedCellPrices`: builds the scoped Lean module with the pinned toolchain and records every theorem's axiom dependencies; it produces the receipt of §2.
 - `tests/test_located_cell_prices_mutations.py`: statement mutations of the Lean module; each mutant must fail to compile. Gated by `OMEGA_TEST_LEAN_MUTATIONS=1`. Run on 2026-11-12: the original compiles and every mutant fails.
-- Rust, finite instances only: `der_400` in `code/rust/src/spine/supply.rs`, tests `der_400_*` in `code/rust/tests/spine/supply.rs`: the four cells and locatedness on every setting with at most 3 points; the encodings `encO`, `encS`, `encTwo` and the read-back of a predicate from a locating table for predicates on at most 4 points; a finite instance of unique choice into `Bool`; `edge_located_iff` on at most 4 points. Run with `cargo test --test spine_supply`. On a finite carrier every relation is decidable, so these checks say nothing about the logical principles over arbitrary types; the Lean module is the derivation.
+- Rust, finite instances only: `der_400` in `code/rust/math/information_theory/supply.rs`, tests `der_400_*` in `code/rust/tests/spine/supply.rs`: the four cells and locatedness on every setting with at most 3 points; the encodings `encO`, `encS`, `encTwo` and the read-back of a predicate from a locating table for predicates on at most 4 points; a finite instance of unique choice into `Bool`; `edge_located_iff` on at most 4 points. Run with `cargo test --test spine_supply`. On a finite carrier every relation is decidable, so these checks say nothing about the logical principles over arbitrary types; the Lean module is the derivation.
 
 The Python checks use the standard library only. The Lean statements are checked by the Lean kernel; the Rust computations are exhaustive over the finite sets they state, in exact integer or Boolean arithmetic.
 

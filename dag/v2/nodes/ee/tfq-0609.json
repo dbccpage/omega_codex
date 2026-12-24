@@ -126,24 +126,24 @@
     {
       "content_sha256": "02c9b972404a291a1b2eddb62ef10769344334de25431dac3712fe757162c0ab",
       "kind": "local_disk",
-      "path": "atlas/papers/003_projection_obstruction/010_projection_obstruction/docs/republication_evidence/README.md",
+      "path": "atlas/ANA-008-PROJ-OBS/000_projection_obstruction/docs/republication_evidence/README.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "bf4bf10436aebaf714b44113d3794a80f1a589bcfb0181c1525cf5860f228263",
       "kind": "local_disk",
-      "path": "atlas/papers/003_projection_obstruction/010_projection_obstruction/docs/republication_evidence/critical_window.json",
+      "path": "atlas/ANA-008-PROJ-OBS/000_projection_obstruction/docs/republication_evidence/critical_window.json",
       "role": "document_reference"
     },
     {
       "content_sha256": "d2ba67aaf934b87c19cc38c929be27bd5f7585256c327fa35109007cd482f25e",
       "kind": "local_disk",
-      "path": "atlas/papers/003_projection_obstruction/010_projection_obstruction/code/rust/README.md",
+      "path": "atlas/ANA-008-PROJ-OBS/000_projection_obstruction/code/rust/README.md",
       "role": "document_reference"
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/po/core_types.rs",
+      "path": "code/rust/po/core_types.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -167,7 +167,7 @@
     "parents": [
       "TFQ-0600"
     ],
-    "primary_rust_module": "code/rust/src/po/core_types.rs",
+    "primary_rust_module": "code/rust/po/core_types.rs",
     "stage": "03_finite_obstruction",
     "uuid": "af52b6c1-5a2a-5ddf-93b5-c6a1300fd5b6"
   },

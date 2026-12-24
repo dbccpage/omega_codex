@@ -3,7 +3,7 @@
   "source_root": "C:\\Users\\a343o\\source\\repos\\anomalon\\omega_engine_cognitive_operations\\documentation",
   "source_revision": "159abc216f9e25d29409569a7c3c2b47da30019e",
   "source_revision_evidence": "Read-only git rev-parse HEAD; command-scoped safe.directory; escalation required because sandbox git -C denied access.",
-  "source_status_evidence": "Read-only git status --short -- omega_engine_cognitive_operations/documentation returned empty; this does not identify untracked/ignored file custody individually.",
+  "source_status_evidence": "Read-only git status --short -- omega_engine/moscow/govt/intelligence_community/special_access_programs/cognitive_warfare/documentation returned empty; this does not identify untracked/ignored file custody individually.",
   "scope": "All files encountered below source root after explicit environment/build exclusions, decoded and screened in full; selected documents/records semantically inspected. This is not a semantic reading of every file.",
   "decision_meaning": {
     "1": "Worth retaining as a source/reference candidate for a concrete Omega use, subject to per-record limits; not certification or an instruction to import.",

@@ -51,4 +51,4 @@ Across `1024` tracked files in `dag/derivations/09_information/` (prior to addin
 
 This folder is the primary home for **181** DAG claims (`DERIVED`: 57, `OWED`: 124; status breakdown: `DERIVED_CONDITIONALLY`: 5, `DISCHARGED_PROOF_OBLIGATION`: 112, `LEAN4_AND_RUST_VERIFIED`: 48, `LEAN4_VERIFIED`: 2, `OPEN_PROOF_OBLIGATION`: 12, `RUST_VERIFIED`: 2) and is referenced by **223** total DAG claims.
 
-To keep this folder overview fast to scan while providing the complete five-question canonical derivation record (statement and `holds_on` terms, typed input edges, constructive argument or discharging result, Lean/Rust verification and receipts, and conditional/open/discharged scope) for every claim, see the companion ledger [`CLAIM_LEDGER.md`](CLAIM_LEDGER.md).
+To keep this folder overview fast to scan while providing the complete five-question canonical derivation record (statement and `holds_on` terms, typed input edges, constructive argument or discharging result, Lean/Rust verification and receipts, and conditional/open/discharged scope) for every claim, see the companion ledger [`CLAIM_LEDGER.md`](claim_ledger.md).

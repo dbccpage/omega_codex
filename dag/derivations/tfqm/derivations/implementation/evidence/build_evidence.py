@@ -775,7 +775,7 @@ def build_map() -> dict:
     receipts_public = [{k: v for k, v in r.items() if not k.startswith("_")} for r in b.receipts]
     summary = summarize(node_rows, mismatches, len(b.receipts))
     dag_info = b.files.info(DAG_REL)
-    manifest = json.loads(b.files.text("lean4/lake-manifest.json"))
+    manifest = json.loads(b.files.text("../../../../../../fm/lean/lake-manifest.json"))
     document = {
         "schema_version": SCHEMA,
         "authority_effect": "None",

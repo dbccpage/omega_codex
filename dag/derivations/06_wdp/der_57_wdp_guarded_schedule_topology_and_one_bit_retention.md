@@ -50,7 +50,7 @@ lean_theorems:
   - "injective_rank_intervals_disjoint"
   - "early_finish_does_not_suffice_at_lower_capacity"
   - "empty_replay_does_not_validate_source"
-rust_oracle: "code/rust/src/wdp_genesis_bridges/schedule_topology.rs"
+rust_oracle: "code/rust/wdp/genesis_bridges/schedule_topology.rs"
 test_tiers:
   unit: "code/rust/tests/port/genesis_bridges.rs"
   integration: "code/rust/tests/port/genesis_bridges.rs"
@@ -131,7 +131,7 @@ All declarations in `WitnessedDifference.GuardedScheduleTopology` are compiled u
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/genesis_bridges/schedule_topology.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

@@ -61,7 +61,7 @@ This folder is the primary home for **5** DAG claims (`OWED`: 5; status breakdow
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md`, `dag/derivations/08_spine/der_14700_relativity_stage7.md`, `dag/derivations/08_spine/ready_obligations_2026_11_20.md`
+  - **Dossier / source references**: `dag/derivations/08_finite_to_continuum/integration_2026-11-11/ftc_owed.md`, `dag/derivations/08_spine/der_14700_relativity_stage7.md`, `dag/derivations/08_spine/ready_obligations_2026_11_20.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Priced bridge obligation (`bucket: OWED`, `status_detail: PRICED_PROOF_OBLIGATION`). Supplies the priced term(s) (`dyadic_integer_thread_selection_terms`, `integer_thread_discrete_topology_terms`) to conditional downstream derivations; discharging the bridge unconditionally requires a constructive derivation of `dyadic_integer_thread_selection_terms`, `integer_thread_discrete_topology_terms` from weaker upstream terms.
 
@@ -86,7 +86,7 @@ This folder is the primary home for **5** DAG claims (`OWED`: 5; status breakdow
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md`
+  - **Dossier / source references**: `dag/derivations/08_finite_to_continuum/integration_2026-11-11/ftc_owed.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`circle_haar_integral_terms`) plus a source-bound verification receipt.
 
@@ -111,7 +111,7 @@ This folder is the primary home for **5** DAG claims (`OWED`: 5; status breakdow
   - **Lean verification receipt**: `see discharging node(s) `DER-16216``
   - **Executable Rust checks (0)**: see discharging node(s) `DER-16216`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md`, `dag/derivations/08_spine/obligation_derivations/algebra.md`
+  - **Dossier / source references**: `dag/derivations/08_finite_to_continuum/integration_2026-11-11/ftc_owed.md`, `dag/derivations/08_spine/obligation_derivations/algebra.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`primitive_dyadic_root_tower_terms`) by `DER-16216`. Retrieve `DER-16216` for its exact statement, terms, and evidence.
 
@@ -134,7 +134,7 @@ This folder is the primary home for **5** DAG claims (`OWED`: 5; status breakdow
   - **Lean verification receipt**: `see discharging node(s) `DER-16203``
   - **Executable Rust checks (0)**: see discharging node(s) `DER-16203`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md`, `dag/derivations/08_spine/obligation_derivations/geometry.md`
+  - **Dossier / source references**: `dag/derivations/08_finite_to_continuum/integration_2026-11-11/ftc_owed.md`, `dag/derivations/08_spine/obligation_derivations/geometry.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`declared_regularity_constant_terms`) by `DER-16203`. Retrieve `DER-16203` for its exact statement, terms, and evidence.
 
@@ -144,7 +144,7 @@ This folder is the primary home for **5** DAG claims (`OWED`: 5; status breakdow
 
 - **Code**: `INTAKE-3262` · **Bucket**: `OWED` · **Status Detail**: `DISCHARGED_PROOF_OBLIGATION` · **Discharged By**: `DER-16382` · **Holds On (`holds_on`)**: `recovered_claim_intake_2026_11_16`
 - **1. Statement and Terms (`holds_on`)**:
-  Discharged by DER-16382. Recovered claim (medium value): Certified M2 bound for polynomial integrands on [0,1]: m2_bound = sum_{j>=2} j(j-1)|c_j|; certified trapezoid carriers enclose exact integral for N=1..64 on x^2,x^3,x^4,x^3-x^2 (256 checks) Read in dag/derivations/08_finite_to_continuum/integration_2026-11-11/REPORT.md (sha256 5bd23d8f7211), Fourth review, Certified M2. A check exists (code/rust/src/checks/checks_g03/src/ftc_defect.rs:m2_bound/trapezoid_certified) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
+  Discharged by DER-16382. Recovered claim (medium value): Certified M2 bound for polynomial integrands on [0,1]: m2_bound = sum_{j>=2} j(j-1)|c_j|; certified trapezoid carriers enclose exact integral for N=1..64 on x^2,x^3,x^4,x^3-x^2 (256 checks) Read in dag/derivations/08_finite_to_continuum/integration_2026-11-11/report.md (sha256 5bd23d8f7211), Fourth review, Certified M2. A check exists (code/rust/checks/checks_g03/ftc_defect.rs:m2_bound/trapezoid_certified) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.
   *Terms required*: `recovered_claim_intake_2026_11_16`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-3000` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Registered by the claim intake of 2026-11-16.*
@@ -157,7 +157,7 @@ This folder is the primary home for **5** DAG claims (`OWED`: 5; status breakdow
   - **Lean verification receipt**: `see discharging node(s) `DER-16382``
   - **Executable Rust checks (0)**: see discharging node(s) `DER-16382`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/08_finite_to_continuum/integration_2026-11-11/REPORT.md`, `dag/derivations/integration/shortlist_44/README.md`
+  - **Dossier / source references**: `dag/derivations/08_finite_to_continuum/integration_2026-11-11/report.md`, `dag/derivations/integration/shortlist_44/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Historical obligation (`bucket: OWED`, `status_detail: DISCHARGED_PROOF_OBLIGATION`), discharged on the stated terms (`recovered_claim_intake_2026_11_16`) by `DER-16382`. Retrieve `DER-16382` for its exact statement, terms, and evidence.
 

@@ -51,6 +51,6 @@ This note records the finite-to-continuum decomposition of canonical textbook bo
 
 ## Verification Anchors
 
-- **Python reference use case:** `atlas/archive/finite_quantum_mechanics/python/finite_qm/use_cases/algebraic_bound_state_spectra_control.py` (`evaluate_algebraic_bound_state_spectra_control`)
+- **Python reference use case:** `atlas/ANA-300-TFQM/code/python/algebraic_bound_state_spectra_control.py` (`evaluate_algebraic_bound_state_spectra_control`)
 - **Python e2e test suite:** `atlas/archive/finite_quantum_mechanics/tests/e2e/test_e2e_algebraic_bound_state_spectra_control.py` (`6 passed`)
 - **Rust compiled implementation & unit test:** `external:sha256:a10da92df13ef926419410d2e5c98c7366f31aa5dd28fa48718916ad8f904b62` (`evaluate_qm217_algebraic_bound_state_spectra`, `test_qm217_algebraic_bound_state_spectra_control`), re-exported from `quantum_import_finite_maps`

@@ -42,7 +42,7 @@ In accordance with strict constructive principles:
   - `HilbertWalk.EffectFrameBusch.rat_add_le_add`
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- `code/rust/src/wdp/lib.rs`:
+- `code/rust/wdp/lib.rs`:
   - `evaluate_exactness_fraud_criterion`
 
 ### Independent Python Verification
@@ -63,5 +63,5 @@ In accordance with strict constructive principles:
 - **Primary Source Paths**:
   - `lean4/IntervalMeasurementEvidence.lean`
   - `lean4/EffectFrameBusch.lean`
-  - `code/rust/src/wdp/lib.rs`
+  - `code/rust/wdp/lib.rs`
   - `dag/derivations/22_implementation_sibling/checks/tfq-0191.py`

@@ -46,7 +46,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16818. Recovered claim (medium value): WDP-CH06-O01: for |M|>=2, no nonempty Sym(M)-invariant strict partial order on M exists (Sym(M) transitive on off-diagonal pairs); only Bool case covered by DER-03 Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md (sha256 71b6b8059a7d), 2.6 Chapter 6. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16818. Recovered claim (medium value): WDP-CH06-O01: for |M|>=2, no nonempty Sym(M)-invariant strict partial order on M exists (Sym(M) transitive on off-diagonal pairs); only Bool case covered by DER-03 Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_10_post_seal_inventory.md (sha256 71b6b8059a7d), 2.6 Chapter 6. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "d68f905628afb51a1f952776d2636f5b92c38f0713e7c94b1f9de591d216ca1a",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

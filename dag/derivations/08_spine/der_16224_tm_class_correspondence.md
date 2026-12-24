@@ -4,11 +4,11 @@
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** The Lean module is the correspondence for every language. This note records the finite census. It does not replace `padded_run`, `initial_pad`, `padded_io`, `p_iff`, or `np_iff`. It does not close DER-16223.
 - **Counterexamples / Excluded Scope** countermodel: a word of length 7. It is not a row. obstructs: reading the census as ready output, a padded run, or the table for every word. countermodel: a pad of 4. It is not a row. obstructs: reading the census as every blank padding. countermodel: a second machine. It is not a row. obstructs: reading the census as every program. countermodel: the 127-row record of whether the output equals \([\mathsf{true}]\). It is one table. obstructs: reading the table as `p_iff` or as membership of a language in P. countermodel: a certificate search. None is performed. obstructs: reading the table as `np_iff` or as membership of a language in NP. countermodel: DER-16223, including `left_step`, `switch`, `chain_run`, and `model_composition_cost`. They are not census rows. obstructs: reading this census as the sequencing cost model.
-- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/Math/Computation/TMClassCorrespondence.lean) · [Rust census](../../../code/rust/src/spine/succession/tm_class_correspondence.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/TMClassCorrespondence.json) · [computation note](obligation_derivations/computation.md)
+- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/Math/Computation/TMClassCorrespondence.lean) · [Rust census](../../../code/rust/math/information_theory/succession/tm_class_correspondence.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/TMClassCorrespondence.json) · [computation note](obligation_derivations/computation.md)
 
 ## Source, assumptions, result, checks, unresolved
 
-The source is `lean4/Computation/TMClassCorrespondence.lean`. The ready configuration is imported from `Computation.TMSequencing`. The receipt allows only `propext` and `Quot.sound`. The census assumes the eight-state transition table of DER-16222, `TuringRewriting.step`, and exact integer arithmetic. The intended result is the finite census in the statement, not a decision of `p_iff` or `np_iff`. The check is the Rust test target above. Unresolved here, and left in Lean: every language, every program, words of length 7, pads of 4, and DER-16223. The step bounds are the budgets on these rows. They are not minima over machines.
+The source is `../../../fm/lean/Math/Computation/TMClassCorrespondence.lean`. The ready configuration is imported from `Computation.TMSequencing`. The receipt allows only `propext` and `Quot.sound`. The census assumes the eight-state transition table of DER-16222, `TuringRewriting.step`, and exact integer arithmetic. The intended result is the finite census in the statement, not a decision of `p_iff` or `np_iff`. The check is the Rust test target above. Unresolved here, and left in Lean: every language, every program, words of length 7, pads of 4, and DER-16223. The step bounds are the budgets on these rows. They are not minima over machines.
 
 ## Census
 
@@ -40,11 +40,11 @@ The receipt `TMClassCorrespondence.json` records Lean 4.33.0. It allows `propext
 
 ## Atlas summary
 
-Source: [der_16224_tm_class_correspondence.md](../../../atlas/der_16224_tm_class_correspondence.md).
+Source: [der_16224_tm_class_correspondence.md](atlas_summaries/der_16224_tm_class_correspondence.md).
 
 The Lean module `Computation.TMClassCorrespondence` is unchanged. It imports `Computation.TMSequencing` for the ready configuration. The receipt allows only `propext` and `Quot.sound`. This census uses the same eight-state `fstMachine` and the same `TuringRewriting.step` as DER-16222. It does not build a second machine. The cells are bits or blank, and the step count is an integer, not a float.
 
-The Rust census is `code/rust/src/spine/succession/tm_class_correspondence.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
+The Rust census is `code/rust/math/information_theory/succession/tm_class_correspondence.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
 
 - Task: check `ready_output` on every word of length 0 through 6 and every left and right pad from 0 through 3. On every word of length 0 through 4, run `fstMachine` from the unpadded ready configuration and from every left and right pad in 0 through 2, at budget \(3|w|+1\). Each run halts, the transition count is at most that budget, and every padded run has the same output word and the same transition count as the unpadded run. On the 127 unpadded words of length 0 through 6, record whether the output equals the one-bit list true, and record that the observed count is at most \(3(|w|+1)\). Comparison class: those words and those pads of this one machine. A word of length 7 is not a row. A pad of 4 is not a row. A second machine is not a row. Cost: the transition count \(k\) against \(3|w|+1\) on the runs, and against \(3(|w|+1)\) on the recorded table. Neither bound is a minimum over machines. The table does not place a language in P or NP.
 

@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Resolved by DER-31746 (signed_packets). Recovered claim (low value): Packet admission over 256 signed i8 deltas times 16 flag combinations accepts exactly the three legal packet patterns. Read in dag/derivations/09_information/der_9117_lggr_i_e13_packet_insufficiency.md (sha256 d0c401ae992b), Executable correspondence. A check exists (code/rust/src/spine/information/lggr_packet_insufficiency.rs (packet admission test)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Resolved by DER-31746 (signed_packets). Recovered claim (low value): Packet admission over 256 signed i8 deltas times 16 flag combinations accepts exactly the three legal packet patterns. Read in dag/derivations/09_information/der_9117_lggr_i_e13_packet_insufficiency.md (sha256 d0c401ae992b), Executable correspondence. A check exists (code/rust/math/information_theory/information/lggr_packet_insufficiency.rs (packet admission test)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "0106898875967c5fae5aa36bc8e732596e568c20be2b99bcbece16f1875f4592",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

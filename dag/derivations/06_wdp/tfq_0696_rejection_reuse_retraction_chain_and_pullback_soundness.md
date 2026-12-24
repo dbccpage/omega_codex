@@ -43,7 +43,7 @@ lean_theorems:
   - "fuel_reset_excess"
   - "fixed_rule_blocks_task2"
   - "installation_unnecessary_witness"
-rust_oracle: "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs"
+rust_oracle: "code/rust/wdp/standalone_calculi/witnessed_reasoning.rs"
 test_tiers:
   unit: "code/rust/tests/port/standalone_calculi.rs"
   integration: "code/rust/tests/port/standalone_calculi.rs"
@@ -125,7 +125,7 @@ All declarations in `WitnessedDifference.RejectionReuse` are compiled under Lean
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/standalone_calculi/witnessed_reasoning.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

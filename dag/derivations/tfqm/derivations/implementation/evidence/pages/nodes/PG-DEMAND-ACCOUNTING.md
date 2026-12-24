@@ -51,7 +51,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `caa7cae003a1790f98cbc16d56af7ee2d50116c8d2b56b3c5d734da5185ec14c`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json (DemandAccounting)
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json) (module `DemandAccounting`): recorded sha256 `caa7cae003a1790f98cbc16d56af7ee2d50116c8d2b56b3c5d734da5185ec14c` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json](../../../../../../evidence/lean_receipts/pfp_batch01_lean_replay.json) (module `DemandAccounting`): recorded sha256 `caa7cae003a1790f98cbc16d56af7ee2d50116c8d2b56b3c5d734da5185ec14c` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build DemandAccounting`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -127,7 +127,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/05_mssn_sn/tfq_0333_account_finite_demand_by_s_next_s_d_b_only.md`
 
-- file: [dag/derivations/05_mssn_sn/tfq_0333_account_finite_demand_by_s_next_s_d_b_only.md](../../../../../../dag/derivations/05_mssn_sn/tfq_0333_account_finite_demand_by_s_next_s_d_b_only.md)
+- file: [dag/derivations/05_mssn_sn/tfq_0333_account_finite_demand_by_s_next_s_d_b_only.md](../../../../../../05_mssn_sn/tfq_0333_account_finite_demand_by_s_next_s_d_b_only.md)
 - sha256 (`lf-normalised`): `2c7a28edf6c97ed86c6156896eb174a09d685c14c83c9e824a74b87fc29d26df`
 - generated view: listed, not counted
 - cited in: record TFQ-0333

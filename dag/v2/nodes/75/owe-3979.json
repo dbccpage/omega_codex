@@ -28,7 +28,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-708. One incidence is (2, 1, 1) and two incidences are (64, 7, 2). Three incidences have 15 unordered pairs, so 32768 presentations. The Rust loop link_census returns (32768, 243, 64) for three incidences. Source: dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md (sha256 66f4c7706c62), section 9.",
+  "statement": "Discharged by DER-708. One incidence is (2, 1, 1) and two incidences are (64, 7, 2). Three incidences have 15 unordered pairs, so 32768 presentations. The Rust loop link_census returns (32768, 243, 64) for three incidences. Source: dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-foundation-fable.answer.md (sha256 66f4c7706c62), section 9.",
   "statement_sha256": "bf4e585a25b8dd87612dc74ad5a985a74dd8ea59faa05bd252c52aad8a3135c3",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

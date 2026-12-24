@@ -2,7 +2,7 @@
 
 The Lean module `WitnessedDifference.DisjointMatrix` is unchanged. A finite integer matrix preserves disjointness exactly when each row has at most one nonzero entry. On that sparse class, the map is lossless exactly when every column is nonzero. `calibrated_scale` gives one common scale from common weighted singleton calibration, and it stays in Lean. `pair_fixed_point_obstruction` says no natural number squares to \(2(0\cdot 0+2\cdot 2)=8\). The receipt allows only `propext` and `Quot.sound`. This census does not claim every integer matrix or every natural number.
 
-The Rust census is `code/rust/src/spine/succession/disjoint_matrix.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`. Entries and dimensions stay integers. No floating value is formed.
+The Rust census is `code/rust/math/information_theory/succession/disjoint_matrix.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`. Entries and dimensions stay integers. No floating value is formed.
 
 - Task: check preservation against sparsity, the column condition against losslessness, and the fixed-count obstruction. Comparison class: row counts \(0\) through \(2\), column counts \(0\) through \(2\), entries in \(\{-1,0,1\}\). That is \(\sum_{r=0}^{2}\sum_{c=0}^{2} 3^{rc}=107\) matrices. Inputs used for the finite lossless and preservation checks have the same entries. Fixed counts run from \(0\) through \(8\), nine rows. Cost: each matrix contributes \(rc\le 4\) entry slots, and the class has \(363\) of them; each fixed row is one product compared with \(8\). A third row is not a row. A third column is not a row. An entry of \(2\) is not a row. A fixed count of \(9\) is not a row.
 

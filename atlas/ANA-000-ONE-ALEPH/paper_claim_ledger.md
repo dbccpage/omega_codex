@@ -703,3 +703,25 @@ All Chapter 8 Lean claims reside in [lean4/GenesisAtlas/Ch08_WdpInterface.lean](
 2. **What it does not support:** Machine-checked `1-to-1` claim-ledger/Lean/Python binding script (`Chunk 5`), legacy cleanup (`Chunk 6`+ explicit review), Hilbert/Tsirelson attainment in Chapter 6, CH11 Lean credit for `(0, 6, 4)`, or discharge of any `13` typed `.openObligation` frontier items (`owe05`, `glyphSpellingBridge`, `seeds15Partial`, `genWdpO01..O05`, `owe06Window`, `owe4264`, `tfq0330`, `owe350`, `r7Img10`).
 3. **Narrowest defensible claim:** All `48` canonical Chapters 1–8 claim rows hold strictly on their stated `Terms`, verified theorem lists, and Python witnesses, with zero `Classical.choice` on pinned `v4.33.0` and all refutations/`OPEN` obligations intact.
 4. **Next test needed:** Commit Chunk 4 after custody & unittest checks, then run Chunk 5 (`verify_atlas_bindings.py` + permanent dual-toolchain Lean CI runner) and Chunk 6 (`docs/` worked appendices + `354`-caller cutover runbook + final `--check-callers` sweep).
+
+## Part X — WDP absorption correspondence (PR #1584)
+
+Historical IDs preserved, not renumbered: `GEN-WDP-01`…`GEN-WDP-75`
+(register `atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md`),
+`WD2-L1`, `WD2-T1`…`WD2-T6`
+(`atlas/ANA-004-WDP/docs/01_substantiated/wd2_claim_ledger.md`).
+No bare `WDP-001`/`WDP-005`…`WDP-009` claim IDs exist; those strings
+occur only inside `GEN-WDP-*`. Surviving owners: primitive difference
+`fm/lean/Aleph/1.1.0.0.11.Difference.lean`; MinusOne
+`fm/lean/Aleph/0.0.0.0.0.MinusOne.lean`; descent/retraction
+`Aleph.Discovery.FiberDescent`; Lift/search
+`fm/lean/Aleph/FiniteControlDescent.lean` (TFQM-87); WD2
+`1.1.0.0.198.FiniteDistinction`, `1.1.0.0.204.BehavioralQuotient`;
+cochain/residual `1.1.2.0.0.Obstruction`; discrete ℓ¹
+`0.4.1.3.0`/`0.4.1.6.0`/`0.4.1.11.3` gauge modules. Real ℓ¹
+characterization: OPEN FOR FORMALIZATION. Deleted duplicates:
+WDP Core/Difference/Descent/Obstruction/Observer/Measurement/
+FiniteDistinction/BehavioralQuotient, One 0.0.MinusOne,
+One 8.0.WitnessedDifference. Remaining ANA-004-WDP tree (manuscript,
+code, other Lean modules, DAG derivations) is UNREVIEWED for deletion
+and retained.

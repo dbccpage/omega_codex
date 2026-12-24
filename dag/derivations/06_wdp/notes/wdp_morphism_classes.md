@@ -1,14 +1,14 @@
 # Morphism classes and initiality of two-element candidates (19L57G1 S9.2)
 
 Module: `fm/lean/Math/WitnessedDifference/MorphismClasses.lean`, DAG node DER-335.
-Receipt: `dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_morphism_classes_verification.json` (34 theorems; 25 use no axiom, 8 use
+Receipt: `dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_morphism_classes_verification.json` (34 theorems; 25 use no axiom, 8 use
 `propext` and `Quot.sound`, through `decide` on `Fin 3`, `simp_all` on `Bool` cases, and the
 statements that depend on them, and 1 uses `Quot.sound` alone, through function
 extensionality).
 Mutations: `code/rust/checks/checks_g08/tests/test_morphism_classes_mutations.rs` (30 statement mutants that must fail
 to compile; each mutated statement is also refuted inside the mutant by a named
 counterexample, and a witness that uses a placeholder is rejected).
-Finite check: `code/rust/checks/checks_g08/src/bin/check_morphism_classes.rs`, label FINITE_COMPUTATION, with
+Finite check: `code/rust/checks/checks_g08/bin/check_morphism_classes.rs`, label FINITE_COMPUTATION, with
 `code/rust/checks/checks_g08/tests/test_check_morphism_classes.rs`. It enumerates all 32 candidates, all 32 classes and
 all objects of carrier size at most 3 in Rust, independently of Lean and of the legacy
 sweep.

@@ -42,13 +42,13 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeAnomalyInflow.lean`
 
-- file: [fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean](../../../../../../lean4/FermionSignLatticeAnomalyInflow.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeAnomalyInflow.lean](../../../../../../../../fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeAnomalyInflow.lean)
 - sha256 (`bytes`): `cc2e2d8e2b63de8c4fe5f349ba20e6a3bf75a48be27f1f81957668c4f48da1a1`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_fsp-lattice-anomaly-inflow_lean_replay.json (FermionSignLatticeAnomalyInflow), record TFQ-1199
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-lattice-anomaly-inflow_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_fsp-lattice-anomaly-inflow_lean_replay.json) (module `FermionSignLatticeAnomalyInflow`): recorded sha256 `cc2e2d8e2b63de8c4fe5f349ba20e6a3bf75a48be27f1f81957668c4f48da1a1` matches the current file; exit code 0; Lean Lean 4.35.0 (eb6cafb7290e8bd5f2937522d8d804f58f02bafc); Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-lattice-anomaly-inflow_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_fsp-lattice-anomaly-inflow_lean_replay.json) (module `FermionSignLatticeAnomalyInflow`): recorded sha256 `cc2e2d8e2b63de8c4fe5f349ba20e6a3bf75a48be27f1f81957668c4f48da1a1` matches the current file; exit code 0; Lean Lean 4.35.0 (eb6cafb7290e8bd5f2937522d8d804f58f02bafc); Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build FermionSignLatticeAnomalyInflow`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -109,7 +109,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1199_fsp_lattice_anomaly_inflow.md`
 
-- file: [dag/derivations/26_fsp/tfq_1199_fsp_lattice_anomaly_inflow.md](../../../../../../dag/derivations/26_fsp/tfq_1199_fsp_lattice_anomaly_inflow.md)
+- file: [dag/derivations/26_fsp/tfq_1199_fsp_lattice_anomaly_inflow.md](../../../../../../26_fsp/tfq_1199_fsp_lattice_anomaly_inflow.md)
 - sha256 (`lf-normalised`): `2c49f0e48b70cc9a492aa46ee73f20a163594f25fe22647a51af0a17706026de`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1199

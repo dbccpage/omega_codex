@@ -57,23 +57,23 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Python: `atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/symmetry.py`
+### Python: `atlas/ANA-004-WDP/code/witnessed_difference/symmetry.py`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/symmetry.py`
+- file: `atlas/ANA-004-WDP/code/witnessed_difference/symmetry.py`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: record TFQ-0540
 - counts toward the grade: no
 
-### Documents and data: `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md`
+### Documents and data: `atlas/ANA-004-WDP/paper.md`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md`
+- file: `atlas/ANA-004-WDP/paper.md`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: node.source
 - counts toward the grade: no
 
 ### Documents and data: `dag/derivations/06_wdp/tfq_0540_wdp_asymmetry_injection_ledger.md`
 
-- file: [dag/derivations/06_wdp/tfq_0540_wdp_asymmetry_injection_ledger.md](../../../../../../dag/derivations/06_wdp/tfq_0540_wdp_asymmetry_injection_ledger.md)
+- file: [dag/derivations/06_wdp/tfq_0540_wdp_asymmetry_injection_ledger.md](../../../../../../06_wdp/tfq_0540_wdp_asymmetry_injection_ledger.md)
 - sha256 (`lf-normalised`): `e46d712aec04879f952756dadd08b9d7e1d6b8400db6e3178e45047e335a3bff`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-0540

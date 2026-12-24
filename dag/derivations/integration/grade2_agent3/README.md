@@ -14,7 +14,7 @@ The seven supplied survivor bits give (0,1,1,1,0,1,1) and prefix sums (0,1,2,3,3
 
 Sources. [CoupledRelationalProjectors.lean](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/CoupledRelationalProjectors.lean)
 
-Lean declarations and axiom dependencies. [stage1_survivor_tower_and_retraction_eq](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L10) (none). [Receipt](RouteBridges.json)
+Lean declarations and axiom dependencies. [stage1_survivor_tower_and_retraction_eq](../../../../fm/lean/Derivations/Reasoning/GradeTwo/RouteBridges.lean#L10) (none). [Receipt](RouteBridges.json)
 
 ## OWE-4407
 
@@ -24,7 +24,7 @@ On the declared four vertices and five edges, b₁ = 5−4+1 = 2. Enumerating th
 
 Sources. [CoupledRelationalProjectors.lean](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/CoupledRelationalProjectors.lean)
 
-Lean declarations and axiom dependencies. [stage3_diamond_coboundary_vs_chord_holonomy_eq](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L14) (none), [diamond_trees_and_gradients](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L80) (propext, Quot.sound). [Receipt](RouteBridges.json)
+Lean declarations and axiom dependencies. [stage3_diamond_coboundary_vs_chord_holonomy_eq](../../../../fm/lean/Derivations/Reasoning/GradeTwo/RouteBridges.lean#L14) (none), [diamond_trees_and_gradients](../../../../fm/lean/Derivations/Reasoning/GradeTwo/RouteBridges.lean#L80) (propext, Quot.sound). [Receipt](RouteBridges.json)
 
 ## OWE-4408
 
@@ -34,7 +34,7 @@ The root supplies distinct coproduct constructors. Cross-channel equality is imp
 
 Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean)
 
-Lean declarations and axiom dependencies. [pg_root_coproduct_inert_diamond_and_six_operation_separation](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L18) (propext, Quot.sound), [tagged_channels_disjoint](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L85) (none). [Receipt](RouteBridges.json)
+Lean declarations and axiom dependencies. [pg_root_coproduct_inert_diamond_and_six_operation_separation](../../../../fm/lean/Derivations/Reasoning/GradeTwo/RouteBridges.lean#L18) (propext, Quot.sound), [tagged_channels_disjoint](../../../../fm/lean/Derivations/Reasoning/GradeTwo/RouteBridges.lean#L85) (none). [Receipt](RouteBridges.json)
 
 ## OWE-4409
 
@@ -46,7 +46,7 @@ The three explicit failures concern H2, H3 and H5. Equalities a=d and b=−c des
 
 Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean)
 
-Lean declarations and axiom dependencies. [l1_observer_h1_h5_cochain_flatness_and_wdp_window_mass_realification](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L22) (propext, Quot.sound), [complex_commutant](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L95) (propext, Quot.sound), [scalar_commutant](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L107) (none). [Receipt](RouteBridges.json)
+Lean declarations and axiom dependencies. [l1_observer_h1_h5_cochain_flatness_and_wdp_window_mass_realification](../../../../fm/lean/Derivations/Reasoning/GradeTwo/RouteBridges.lean#L22) (propext, Quot.sound), [complex_commutant](../../../../fm/lean/Derivations/Reasoning/GradeTwo/RouteBridges.lean#L95) (propext, Quot.sound), [scalar_commutant](../../../../fm/lean/Derivations/Reasoning/GradeTwo/RouteBridges.lean#L107) (none). [Receipt](RouteBridges.json)
 
 ## OWE-4410
 
@@ -58,7 +58,7 @@ Dividing either displayed Gaussian matrix by 2 gives an actual square root over 
 
 Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean)
 
-Lean declarations and axiom dependencies. [gp_and_l1_imported_field_circle_dilation_and_time_interpolation_boundaries](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L33) (propext, Quot.sound), [four_reset_dilations](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L123) (propext), [gaussian_swap_roots](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L125) (none), [swap_has_no_ordered_square_root](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L136) (propext, Quot.sound). [Receipt](RouteBridges.json)
+Lean declarations and axiom dependencies. [gp_and_l1_imported_field_circle_dilation_and_time_interpolation_boundaries](../../../../fm/lean/Derivations/Reasoning/GradeTwo/RouteBridges.lean#L33) (propext, Quot.sound), [four_reset_dilations](../../../../fm/lean/Derivations/Reasoning/GradeTwo/RouteBridges.lean#L123) (propext), [gaussian_swap_roots](../../../../fm/lean/Derivations/Reasoning/GradeTwo/RouteBridges.lean#L125) (none), [swap_has_no_ordered_square_root](../../../../fm/lean/Derivations/Reasoning/GradeTwo/RouteBridges.lean#L136) (propext, Quot.sound). [Receipt](RouteBridges.json)
 
 ## OWE-4412
 
@@ -68,7 +68,7 @@ A constant projection of Bool followed by any g has equal outputs. The swap of t
 
 Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean)
 
-Lean declarations and axiom dependencies. [pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L37) (propext, Quot.sound). [Receipt](RouteBridges.json)
+Lean declarations and axiom dependencies. [pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed](../../../../fm/lean/Derivations/Reasoning/GradeTwo/RouteBridges.lean#L37) (propext, Quot.sound). [Receipt](RouteBridges.json)
 
 ## OWE-4413
 
@@ -78,7 +78,7 @@ For two integer amplitudes the four Gaussian phases cancel the cross term in the
 
 Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean)
 
-Lean declarations and axiom dependencies. [l1_qm020_thm5_thm7_and_qm121_ladder_rungs_2_to_6_separation](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L41) (propext, Quot.sound). [Receipt](RouteBridges.json)
+Lean declarations and axiom dependencies. [l1_qm020_thm5_thm7_and_qm121_ladder_rungs_2_to_6_separation](../../../../fm/lean/Derivations/Reasoning/GradeTwo/RouteBridges.lean#L41) (propext, Quot.sound). [Receipt](RouteBridges.json)
 
 ## OWE-4414
 
@@ -88,7 +88,7 @@ Lean declarations and axiom dependencies. [l1_qm020_thm5_thm7_and_qm121_ladder_r
 
 Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean)
 
-Lean declarations and axiom dependencies. [fq_impl_wdp_amplitude_realification_pairing_and_gauss_matrix_algebra](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L45) (propext, Quot.sound), [gaussian_coordinates](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L179) (propext, Quot.sound), [coordinate_inverses](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L192) (Quot.sound). [Receipt](RouteBridges.json)
+Lean declarations and axiom dependencies. [fq_impl_wdp_amplitude_realification_pairing_and_gauss_matrix_algebra](../../../../fm/lean/Derivations/Reasoning/GradeTwo/RouteBridges.lean#L45) (propext, Quot.sound), [gaussian_coordinates](../../../../fm/lean/Derivations/Reasoning/GradeTwo/RouteBridges.lean#L179) (propext, Quot.sound), [coordinate_inverses](../../../../fm/lean/Derivations/Reasoning/GradeTwo/RouteBridges.lean#L192) (Quot.sound). [Receipt](RouteBridges.json)
 
 ## OWE-4415
 
@@ -98,7 +98,7 @@ For any two integer 2×2 transfer matrices, each product entry sums exactly the 
 
 Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean)
 
-Lean declarations and axiom dependencies. [ds_qm030_032_graded_pathsum_overcount_transfer_and_feynman_shadow](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L49) (propext, Quot.sound), [graded_paths](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L204) (none). [Receipt](RouteBridges.json)
+Lean declarations and axiom dependencies. [ds_qm030_032_graded_pathsum_overcount_transfer_and_feynman_shadow](../../../../fm/lean/Derivations/Reasoning/GradeTwo/RouteBridges.lean#L49) (propext, Quot.sound), [graded_paths](../../../../fm/lean/Derivations/Reasoning/GradeTwo/RouteBridges.lean#L204) (none). [Receipt](RouteBridges.json)
 
 ## OWE-4416
 
@@ -108,7 +108,7 @@ For every pair of 2×2 matrices over a commutative ring the swap-conjugated stat
 
 Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean)
 
-Lean declarations and axiom dependencies. [ds_qm021_040_041_043_commutator_heisenberg_global_weight_and_conditioning](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L53) (propext, Quot.sound), [swap_pictures](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L216) (propext), [pinching_idempotent](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L222) (none). [Receipt](RouteBridges.json)
+Lean declarations and axiom dependencies. [ds_qm021_040_041_043_commutator_heisenberg_global_weight_and_conditioning](../../../../fm/lean/Derivations/Reasoning/GradeTwo/RouteBridges.lean#L53) (propext, Quot.sound), [swap_pictures](../../../../fm/lean/Derivations/Reasoning/GradeTwo/RouteBridges.lean#L216) (propext), [pinching_idempotent](../../../../fm/lean/Derivations/Reasoning/GradeTwo/RouteBridges.lean#L222) (none). [Receipt](RouteBridges.json)
 
 ## OWE-4417
 
@@ -118,7 +118,7 @@ The equal-weight average kills (1,−1). Conjugation by Z and the identity have 
 
 Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean)
 
-Lean declarations and axiom dependencies. [ds_qm081_082_090_093_stochastic_contraction_channel_shadow_firewall_and_cochain](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L57) (propext, Quot.sound), [channel_shadows](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L224) (propext). [Receipt](RouteBridges.json)
+Lean declarations and axiom dependencies. [ds_qm081_082_090_093_stochastic_contraction_channel_shadow_firewall_and_cochain](../../../../fm/lean/Derivations/Reasoning/GradeTwo/RouteBridges.lean#L57) (propext, Quot.sound), [channel_shadows](../../../../fm/lean/Derivations/Reasoning/GradeTwo/RouteBridges.lean#L224) (propext). [Receipt](RouteBridges.json)
 
 ## OWE-4418
 
@@ -128,7 +128,7 @@ On the given accounting rules two term additions give two sites. Strictly increa
 
 Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean)
 
-Lean declarations and axiom dependencies. [pg_to_sn_and_wdp_route_chain_composition](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L61) (propext, Quot.sound). [Receipt](RouteBridges.json)
+Lean declarations and axiom dependencies. [pg_to_sn_and_wdp_route_chain_composition](../../../../fm/lean/Derivations/Reasoning/GradeTwo/RouteBridges.lean#L61) (propext, Quot.sound). [Receipt](RouteBridges.json)
 
 ## OWE-4419
 
@@ -138,7 +138,7 @@ The squared-intensity expansion adds the two weights exactly iff twice the real 
 
 Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean)
 
-Lean declarations and axiom dependencies. [l1_to_l2_and_cross_fragment_route_composition](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L65) (propext, Quot.sound). [Receipt](RouteBridges.json)
+Lean declarations and axiom dependencies. [l1_to_l2_and_cross_fragment_route_composition](../../../../fm/lean/Derivations/Reasoning/GradeTwo/RouteBridges.lean#L65) (propext, Quot.sound). [Receipt](RouteBridges.json)
 
 ## OWE-4421
 
@@ -148,7 +148,7 @@ For every pair of Boolean inputs the route passes iff both its shadow and its im
 
 Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean)
 
-Lean declarations and axiom dependencies. [conditional_route_bridges_pg_l1_fq_ds_sixteen_route_closure](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L69) (none). [Receipt](RouteBridges.json)
+Lean declarations and axiom dependencies. [conditional_route_bridges_pg_l1_fq_ds_sixteen_route_closure](../../../../fm/lean/Derivations/Reasoning/GradeTwo/RouteBridges.lean#L69) (none). [Receipt](RouteBridges.json)
 
 ## OWE-4423
 
@@ -158,7 +158,7 @@ Z pinching cancels both off-diagonal entries for arbitrary b,c. The two unnormal
 
 Sources. [DerivationDagQMClosure.lean](../../../../lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean)
 
-Lean declarations and axiom dependencies. [l1_qm020_c10_branch_pinching_and_residual_sector_orbit_closure](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L73) (propext, Quot.sound), [pinching_idempotent](../../../../lean4/Reasoning/GradeTwo/RouteBridges.lean#L222) (none). [Receipt](RouteBridges.json)
+Lean declarations and axiom dependencies. [l1_qm020_c10_branch_pinching_and_residual_sector_orbit_closure](../../../../fm/lean/Derivations/Reasoning/GradeTwo/RouteBridges.lean#L73) (propext, Quot.sound), [pinching_idempotent](../../../../fm/lean/Derivations/Reasoning/GradeTwo/RouteBridges.lean#L222) (none). [Receipt](RouteBridges.json)
 
 ## OWE-4825
 
@@ -168,7 +168,7 @@ Enumerate the 225 rectangles using increasing row and column pairs. At exponents
 
 Sources. [slice_06_mub.md](../rust_source_review_2026-11-12/slice_06_mub.md)
 
-Lean declarations and axiom dependencies. [tao_spectrum](../../../../lean4/Reasoning/GradeTwo/SourceChecks.lean#L30) (propext), [two_circulant_spectrum](../../../../lean4/Reasoning/GradeTwo/SourceChecks.lean#L34) (none). [Receipt](SourceChecks.json)
+Lean declarations and axiom dependencies. [tao_spectrum](../../../../fm/lean/Derivations/Reasoning/GradeTwo/SourceChecks.lean#L30) (propext), [two_circulant_spectrum](../../../../fm/lean/Derivations/Reasoning/GradeTwo/SourceChecks.lean#L34) (none). [Receipt](SourceChecks.json)
 
 Independent Rust check. [Test source](../../../../code/rust/src/tfqm_import/tests/grade2_cross_ratios.rs)
 
@@ -180,13 +180,13 @@ Use the original transpositions, their two products and K=R−R⁻¹. The intege
 
 Sources. [slice_07_symbol_game_woland.md](../rust_source_review_2026-11-12/slice_07_symbol_game_woland.md)
 
-DER-16435 uses [stage4_d3_swap_commutator_and_cyclotomic_w0_eq](../../../../lean4/Reasoning/ProjectorSectors.lean#L27) (none). [Receipt](../next_50_easy/evidence/ProjectorSectors.json)
+DER-16435 uses [stage4_d3_swap_commutator_and_cyclotomic_w0_eq](../../../../fm/lean/Derivations/Reasoning/ProjectorSectors.lean#L27) (none). [Receipt](../next_50_easy/evidence/ProjectorSectors.json)
 
-DER-16436 uses [stage5_graph_and_holonomy_eq](../../../../lean4/Reasoning/ProjectorSectors.lean#L32) (none), [stage5_projector_and_commutator_eq](../../../../lean4/Reasoning/ProjectorSectors.lean#L35) (none), [prism_tree_count](../../../../lean4/Reasoning/ProjectorSectors.lean#L51) (propext), [prism_without_rungs](../../../../lean4/Reasoning/ProjectorSectors.lean#L54) (propext). [Receipt](../next_50_easy/evidence/ProjectorSectors.json)
+DER-16436 uses [stage5_graph_and_holonomy_eq](../../../../fm/lean/Derivations/Reasoning/ProjectorSectors.lean#L32) (none), [stage5_projector_and_commutator_eq](../../../../fm/lean/Derivations/Reasoning/ProjectorSectors.lean#L35) (none), [prism_tree_count](../../../../fm/lean/Derivations/Reasoning/ProjectorSectors.lean#L51) (propext), [prism_without_rungs](../../../../fm/lean/Derivations/Reasoning/ProjectorSectors.lean#L54) (propext). [Receipt](../next_50_easy/evidence/ProjectorSectors.json)
 
-DER-16437 uses [stage6_d3_x_d3_five_sector_ranks_and_rational_involution](../../../../lean4/Reasoning/ProjectorSectors.lean#L58) (none). [Receipt](../next_50_easy/evidence/ProjectorSectors.json)
+DER-16437 uses [stage6_d3_x_d3_five_sector_ranks_and_rational_involution](../../../../fm/lean/Derivations/Reasoning/ProjectorSectors.lean#L58) (none). [Receipt](../next_50_easy/evidence/ProjectorSectors.json)
 
-DER-16438 uses [stage7_binomial_ranks_eq](../../../../lean4/Reasoning/ProjectorSectors.lean#L63) (none), [stage7_schur_weyl_ranks_eq](../../../../lean4/Reasoning/ProjectorSectors.lean#L66) (none), [stage7_levi_civita_pin_eq](../../../../lean4/Reasoning/ProjectorSectors.lean#L69) (none). [Receipt](../next_50_easy/evidence/ProjectorSectors.json)
+DER-16438 uses [stage7_binomial_ranks_eq](../../../../fm/lean/Derivations/Reasoning/ProjectorSectors.lean#L63) (none), [stage7_schur_weyl_ranks_eq](../../../../fm/lean/Derivations/Reasoning/ProjectorSectors.lean#L66) (none), [stage7_levi_civita_pin_eq](../../../../fm/lean/Derivations/Reasoning/ProjectorSectors.lean#L69) (none). [Receipt](../next_50_easy/evidence/ProjectorSectors.json)
 
 ## OWE-6342
 
@@ -198,9 +198,9 @@ A concrete repair to the mathematical example adds `+ZZIIIIII` as a sixth genera
 
 Sources. [PFP-45.map.json](../legacy_2026-11-10/units/PFP-45.map.json) · [challenge_replay.json](challenge_replay.json) · [Pinned specification and checkers](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/tree/8050c66900899771766f33e8f5fdd200b7dd9120/workflows/tasks/certified_challenges/c022_stabilizer_code_distance)
 
-Lean declarations and axiom dependencies. [fiveQubit_certificate](../../../../lean4/Reasoning/GradeTwo/SourceChecks.lean#L70) (propext), [steane_certificate](../../../../lean4/Reasoning/GradeTwo/SourceChecks.lean#L78) (propext), [shor_certificate](../../../../lean4/Reasoning/GradeTwo/SourceChecks.lean#L86) (propext), [eightQubit_certificate](../../../../lean4/Reasoning/GradeTwo/SourceChecks.lean#L94) (propext), [shor_weight_two_stabilizer](../../../../lean4/Reasoning/GradeTwo/SourceChecks.lean#L99) (propext). [Receipt](SourceChecks.json)
+Lean declarations and axiom dependencies. [fiveQubit_certificate](../../../../fm/lean/Derivations/Reasoning/GradeTwo/SourceChecks.lean#L70) (propext), [steane_certificate](../../../../fm/lean/Derivations/Reasoning/GradeTwo/SourceChecks.lean#L78) (propext), [shor_certificate](../../../../fm/lean/Derivations/Reasoning/GradeTwo/SourceChecks.lean#L86) (propext), [eightQubit_certificate](../../../../fm/lean/Derivations/Reasoning/GradeTwo/SourceChecks.lean#L94) (propext), [shor_weight_two_stabilizer](../../../../fm/lean/Derivations/Reasoning/GradeTwo/SourceChecks.lean#L99) (propext). [Receipt](SourceChecks.json)
 
-Independent Rust check. [Test source](../../../../code/rust/src/checks/checks_g05/tests/test_grade2_agent3.rs)
+Independent Rust check. [Test source](../../../../code/rust/checks/checks_g05/tests/test_grade2_agent3.rs)
 
 ## OWE-6343
 
@@ -210,9 +210,9 @@ The specification promises a Bouchet/Van den Nest F₂ system. The pinned implem
 
 Sources. [PFP-46.map.json](../legacy_2026-11-10/units/PFP-46.map.json) · [challenge_replay.json](challenge_replay.json) · [Pinned specification and checkers](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/tree/8050c66900899771766f33e8f5fdd200b7dd9120/workflows/tasks/certified_challenges/c024_local_clifford_graph_state_equivalence)
 
-Lean declarations and axiom dependencies. [fourteen_labelled_separations](../../../../lean4/Reasoning/GradeTwo/SourceChecks.lean#L131) (propext). [Receipt](SourceChecks.json)
+Lean declarations and axiom dependencies. [fourteen_labelled_separations](../../../../fm/lean/Derivations/Reasoning/GradeTwo/SourceChecks.lean#L131) (propext). [Receipt](SourceChecks.json)
 
-Independent Rust check. [Test source](../../../../code/rust/src/checks/checks_g05/tests/test_grade2_agent3.rs)
+Independent Rust check. [Test source](../../../../code/rust/checks/checks_g05/tests/test_grade2_agent3.rs)
 
 ## OWE-6352
 
@@ -224,9 +224,9 @@ An independent finite check of the six refused inputs gives an explicit comparis
 
 Sources. [PFP-46.map.json](../legacy_2026-11-10/units/PFP-46.map.json) · [challenge_replay.json](challenge_replay.json) · [Pinned specification and checkers](https://github.com/dbccpage/proposal_fidelity_protocol_pfp/tree/8050c66900899771766f33e8f5fdd200b7dd9120/workflows/tasks/certified_challenges/c027_kochen_specker_contextuality)
 
-Lean declarations and axiom dependencies. [odd_triples_cannot_have_even_degrees](../../../../lean4/Reasoning/GradeTwo/SourceChecks.lean#L137) (propext, Quot.sound). [Receipt](SourceChecks.json)
+Lean declarations and axiom dependencies. [odd_triples_cannot_have_even_degrees](../../../../fm/lean/Derivations/Reasoning/GradeTwo/SourceChecks.lean#L137) (propext, Quot.sound). [Receipt](SourceChecks.json)
 
-Independent Rust check. [Test source](../../../../code/rust/src/checks/checks_g05/tests/test_grade2_agent3.rs)
+Independent Rust check. [Test source](../../../../code/rust/checks/checks_g05/tests/test_grade2_agent3.rs)
 
 ## OWE-4869
 
@@ -238,7 +238,7 @@ Collateral minima over satisfying one-step points are 2 under U and 3 under O. A
 
 Sources. [2026-11-10-19L57G1-reconciliation.md](../source_reviews/2026-11-10-19L57G1-reconciliation.md) · [boundary_replay.json](boundary_replay.json) · [Pinned model and original receipts](https://github.com/dbccpage/19L57G1/tree/217130a61a1c591d42f746f7508ffa27b6f7b03b/research/boundary_seed)
 
-Lean declarations and axiom dependencies. [exchanged_wholes](../../../../lean4/Reasoning/GradeTwo/SourceChecks.lean#L142) (none). [Receipt](SourceChecks.json)
+Lean declarations and axiom dependencies. [exchanged_wholes](../../../../fm/lean/Derivations/Reasoning/GradeTwo/SourceChecks.lean#L142) (none). [Receipt](SourceChecks.json)
 
 ## OWE-4870
 
@@ -250,7 +250,7 @@ Agreement on the caller with a disagreement on another inscription rules out equ
 
 Sources. [2026-11-10-19L57G1-reconciliation.md](../source_reviews/2026-11-10-19L57G1-reconciliation.md) · [boundary_replay.json](boundary_replay.json) · [Pinned model and original receipts](https://github.com/dbccpage/19L57G1/tree/217130a61a1c591d42f746f7508ffa27b6f7b03b/research/boundary_seed)
 
-Lean declarations and axiom dependencies. [policies_separate_elsewhere](../../../../lean4/Reasoning/GradeTwo/SourceChecks.lean#L148) (none). [Receipt](SourceChecks.json)
+Lean declarations and axiom dependencies. [policies_separate_elsewhere](../../../../fm/lean/Derivations/Reasoning/GradeTwo/SourceChecks.lean#L148) (none). [Receipt](SourceChecks.json)
 
 ## Replay
 

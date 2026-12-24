@@ -82,7 +82,7 @@ the all-dimension proof. Continue with the
 
 ## Verified Lean boundary
 
-[TensorTomography](../../../lean4/TensorTomography.lean) proves the real span of
+[TensorTomography](../../../../../fm/lean/Math/Tensor/TensorTomography.lean) proves the real span of
 Hermitian products using matrix units and real/imaginary Hermitian parts, and
 proves nondegeneracy of the trace pairing. Thus the formal proof does not assume
 the dimension of a joint carrier.

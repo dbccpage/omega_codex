@@ -265,7 +265,7 @@ status are not claimed as proved and have no proof section.
 |---|---|---|
 | `FQ-IMPL-REALIFICATION-ADAPTER` | PROVED_LEAN | *none yet* |
 | `FQ-IMPL-WDP-AMPLITUDE-BRIDGE` | PROVED_LEAN | *none yet* |
-| `IMPL-FSP-SWITCHING-NORMAL-FORM-NF002` | PROVED_LEAN | [fermion_sign_and_majorana_proofs: 1.1 The switching normal form of an edge signing](../../../dag/derivations/26_fsp/sources/fermion_sign_and_majorana_proofs.md#11-the-switching-normal-form-of-an-edge-signing) |
+| `IMPL-FSP-SWITCHING-NORMAL-FORM-NF002` | PROVED_LEAN | [fermion_sign_and_majorana_proofs: 1.1 The switching normal form of an edge signing](../../../26_fsp/sources/fermion_sign_and_majorana_proofs.md#11-the-switching-normal-form-of-an-edge-signing) |
 | `IMPL-LGGR-FINITE-RESULTS-LEAN` | PROVED_LEAN | [frontier_finite_targets_proofs: 5.2 Parity cycles: holonomy, sections and joint measures](../../../dag/derivations/19_finite_qg/sources/frontier_finite_targets_proofs.md#52-parity-cycles-holonomy-sections-and-joint-measures) |
 | `IMPL-THYMUS-SCREENING-SOUNDNESS` | PROVED_LEAN | *none yet* |
 | `PGW-PFP-CARRIER-ORIGIN-NILPOTENCY` | PROVED_LEAN | *none yet* |
@@ -318,11 +318,11 @@ status are not claimed as proved and have no proof section.
 
 | Node | Status | Prose proof |
 |---|---|---|
-| `FSP-INVOLUTION-PAIR-CANCELLATION` | PROVED_LEAN | [fermion_sign_and_majorana_proofs: 1.3 Sign-reversing involutions](../../../dag/derivations/26_fsp/sources/fermion_sign_and_majorana_proofs.md#13-sign-reversing-involutions) |
-| `FSP-MERON-CHARACTER-CANCELLATION` | PROVED_LEAN | [fermion_sign_and_majorana_proofs: 1.2 Meron flips: the orbit sign sum](../../../dag/derivations/26_fsp/sources/fermion_sign_and_majorana_proofs.md#12-meron-flips-the-orbit-sign-sum) |
-| `FSP-PACHNER-INVARIANCE-CLAIM` | PROVED_LEAN | [fermion_sign_and_majorana_proofs: 1.5 Flat-connection counts under the 4D Pachner moves](../../../dag/derivations/26_fsp/sources/fermion_sign_and_majorana_proofs.md#15-flat-connection-counts-under-the-4d-pachner-moves) |
-| `FSP-SWITCHING-NORMAL-FORM` | PROVED_LEAN | [fermion_sign_and_majorana_proofs: 1.1 The switching normal form of an edge signing](../../../dag/derivations/26_fsp/sources/fermion_sign_and_majorana_proofs.md#11-the-switching-normal-form-of-an-edge-signing) |
-| `FSP-U1-WILSON-ACTION` | PROVED_LEAN | [fermion_sign_and_majorana_proofs: 1.4 The U(1) Wilson action](../../../dag/derivations/26_fsp/sources/fermion_sign_and_majorana_proofs.md#14-the-u1-wilson-action) |
+| `FSP-INVOLUTION-PAIR-CANCELLATION` | PROVED_LEAN | [fermion_sign_and_majorana_proofs: 1.3 Sign-reversing involutions](../../../26_fsp/sources/fermion_sign_and_majorana_proofs.md#13-sign-reversing-involutions) |
+| `FSP-MERON-CHARACTER-CANCELLATION` | PROVED_LEAN | [fermion_sign_and_majorana_proofs: 1.2 Meron flips: the orbit sign sum](../../../26_fsp/sources/fermion_sign_and_majorana_proofs.md#12-meron-flips-the-orbit-sign-sum) |
+| `FSP-PACHNER-INVARIANCE-CLAIM` | PROVED_LEAN | [fermion_sign_and_majorana_proofs: 1.5 Flat-connection counts under the 4D Pachner moves](../../../26_fsp/sources/fermion_sign_and_majorana_proofs.md#15-flat-connection-counts-under-the-4d-pachner-moves) |
+| `FSP-SWITCHING-NORMAL-FORM` | PROVED_LEAN | [fermion_sign_and_majorana_proofs: 1.1 The switching normal form of an edge signing](../../../26_fsp/sources/fermion_sign_and_majorana_proofs.md#11-the-switching-normal-form-of-an-edge-signing) |
+| `FSP-U1-WILSON-ACTION` | PROVED_LEAN | [fermion_sign_and_majorana_proofs: 1.4 The U(1) Wilson action](../../../26_fsp/sources/fermion_sign_and_majorana_proofs.md#14-the-u1-wilson-action) |
 
 ## TENSOR_COMPOSITION
 
@@ -330,13 +330,13 @@ status are not claimed as proved and have no proof section.
 
 | Node | Status | Prose proof |
 |---|---|---|
-| `TENSOR-ASSUMPTION-COUNTERMODELS` | PROVED_LEAN | [tensor_composition_proofs: 4.1 Countermodels](../../../dag/derivations/27_tensor_composition/sources/tensor_composition_proofs.md#41-countermodels) |
-| `TENSOR-BINARY-EFFECT-INTERVAL` | PROVED_LEAN | [tensor_composition_proofs: 3.1 Valid effects are the interval $[0,I]$](../../../dag/derivations/27_tensor_composition/sources/tensor_composition_proofs.md#31-valid-effects-are-the-interval-0i) |
-| `TENSOR-CONE-ORBIT-KERNEL` | PROVED_LEAN | [tensor_composition_proofs: 2.1 A cone fixed by seeds and transports](../../../dag/derivations/27_tensor_composition/sources/tensor_composition_proofs.md#21-a-cone-fixed-by-seeds-and-transports) |
-| `TENSOR-CONTROLLED-SHIFT-RECONSTRUCTION` | PROVED_LEAN | [tensor_composition_proofs: 2.2 One calibrated controlled shift forces PSD](../../../dag/derivations/27_tensor_composition/sources/tensor_composition_proofs.md#22-one-calibrated-controlled-shift-forces-psd) |
-| `TENSOR-FINITE-POVM-AVAILABILITY` | PROVED_LEAN | [tensor_composition_proofs: 3.3 Finite tests are POVMs](../../../dag/derivations/27_tensor_composition/sources/tensor_composition_proofs.md#33-finite-tests-are-povms) |
-| `TENSOR-GENERATED-EFFECT-CONE` | PROVED_LEAN | [tensor_composition_proofs: 3.2 The generated effect cone is PSD](../../../dag/derivations/27_tensor_composition/sources/tensor_composition_proofs.md#32-the-generated-effect-cone-is-psd) |
-| `TENSOR-TOMOGRAPHIC-COORDINATES` | PROVED_LEAN | [tensor_composition_proofs: 1.1 Tomographic coordinates for the composite](../../../dag/derivations/27_tensor_composition/sources/tensor_composition_proofs.md#11-tomographic-coordinates-for-the-composite) |
+| `TENSOR-ASSUMPTION-COUNTERMODELS` | PROVED_LEAN | [tensor_composition_proofs: 4.1 Countermodels](../../../27_tensor_composition/sources/tensor_composition_proofs.md#41-countermodels) |
+| `TENSOR-BINARY-EFFECT-INTERVAL` | PROVED_LEAN | [tensor_composition_proofs: 3.1 Valid effects are the interval $[0,I]$](../../../27_tensor_composition/sources/tensor_composition_proofs.md#31-valid-effects-are-the-interval-0i) |
+| `TENSOR-CONE-ORBIT-KERNEL` | PROVED_LEAN | [tensor_composition_proofs: 2.1 A cone fixed by seeds and transports](../../../27_tensor_composition/sources/tensor_composition_proofs.md#21-a-cone-fixed-by-seeds-and-transports) |
+| `TENSOR-CONTROLLED-SHIFT-RECONSTRUCTION` | PROVED_LEAN | [tensor_composition_proofs: 2.2 One calibrated controlled shift forces PSD](../../../27_tensor_composition/sources/tensor_composition_proofs.md#22-one-calibrated-controlled-shift-forces-psd) |
+| `TENSOR-FINITE-POVM-AVAILABILITY` | PROVED_LEAN | [tensor_composition_proofs: 3.3 Finite tests are POVMs](../../../27_tensor_composition/sources/tensor_composition_proofs.md#33-finite-tests-are-povms) |
+| `TENSOR-GENERATED-EFFECT-CONE` | PROVED_LEAN | [tensor_composition_proofs: 3.2 The generated effect cone is PSD](../../../27_tensor_composition/sources/tensor_composition_proofs.md#32-the-generated-effect-cone-is-psd) |
+| `TENSOR-TOMOGRAPHIC-COORDINATES` | PROVED_LEAN | [tensor_composition_proofs: 1.1 Tomographic coordinates for the composite](../../../27_tensor_composition/sources/tensor_composition_proofs.md#11-tomographic-coordinates-for-the-composite) |
 
 ## MAJORANA
 
@@ -345,10 +345,10 @@ status are not claimed as proved and have no proof section.
 | Node | Status | Prose proof |
 |---|---|---|
 | `MAJ-ENVELOPE-NAT-ARITHMETIC` | PROVED_LEAN | *none yet* |
-| `MAJ-GIN-INVOLUTION-PAIR-CANCEL` | PROVED_LEAN | [fermion_sign_and_majorana_proofs: 1.3 Sign-reversing involutions](../../../dag/derivations/26_fsp/sources/fermion_sign_and_majorana_proofs.md#13-sign-reversing-involutions) |
-| `MAJ-KITAEV-EDGE-INDEX-DISJOINT` | PROVED_LEAN | [fermion_sign_and_majorana_proofs: 2.2 Edge Majorana indices of the Kitaev chain](../../../dag/derivations/26_fsp/sources/fermion_sign_and_majorana_proofs.md#22-edge-majorana-indices-of-the-kitaev-chain) |
-| `MAJ-TRICHOTOMY-PAIRWISE-EXCLUSION` | PROVED_LEAN | [fermion_sign_and_majorana_proofs: 2.1 The residual trichotomy](../../../dag/derivations/26_fsp/sources/fermion_sign_and_majorana_proofs.md#21-the-residual-trichotomy) |
-| `MAJ-TRIVIAL-H1-NO-CLOSED` | PROVED_LEAN | [fermion_sign_and_majorana_proofs: 2.1 The residual trichotomy](../../../dag/derivations/26_fsp/sources/fermion_sign_and_majorana_proofs.md#21-the-residual-trichotomy) |
+| `MAJ-GIN-INVOLUTION-PAIR-CANCEL` | PROVED_LEAN | [fermion_sign_and_majorana_proofs: 1.3 Sign-reversing involutions](../../../26_fsp/sources/fermion_sign_and_majorana_proofs.md#13-sign-reversing-involutions) |
+| `MAJ-KITAEV-EDGE-INDEX-DISJOINT` | PROVED_LEAN | [fermion_sign_and_majorana_proofs: 2.2 Edge Majorana indices of the Kitaev chain](../../../26_fsp/sources/fermion_sign_and_majorana_proofs.md#22-edge-majorana-indices-of-the-kitaev-chain) |
+| `MAJ-TRICHOTOMY-PAIRWISE-EXCLUSION` | PROVED_LEAN | [fermion_sign_and_majorana_proofs: 2.1 The residual trichotomy](../../../26_fsp/sources/fermion_sign_and_majorana_proofs.md#21-the-residual-trichotomy) |
+| `MAJ-TRIVIAL-H1-NO-CLOSED` | PROVED_LEAN | [fermion_sign_and_majorana_proofs: 2.1 The residual trichotomy](../../../26_fsp/sources/fermion_sign_and_majorana_proofs.md#21-the-residual-trichotomy) |
 
 ## MUTUALLY_UNBIASED_BASES
 

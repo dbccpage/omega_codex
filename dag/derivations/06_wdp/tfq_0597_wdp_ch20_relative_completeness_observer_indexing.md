@@ -15,7 +15,7 @@ lean_module: "WitnessedDifference.FaithfulRepresentation"
 lean_theorems:
   - "WitnessedDifference.FaithfulRepresentation.transported_sound"
   - "WitnessedDifference.FaithfulRepresentation.solution_iff_certificate"
-rust_oracle: "code/rust/src/wdp/chapters/ch20_relative_completeness.rs"
+rust_oracle: "code/rust/wdp/chapters/ch20_relative_completeness.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"

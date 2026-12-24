@@ -63,7 +63,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/quantum_foundations.rs",
+      "path": "code/rust/wdp/quantum_foundations.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -89,7 +89,7 @@
     "parents": [
       "TFQ-0558"
     ],
-    "primary_rust_module": "code/rust/src/wdp/quantum_foundations.rs",
+    "primary_rust_module": "code/rust/wdp/quantum_foundations.rs",
     "stage": "06_wdp",
     "uuid": "e539275b-9f8c-5840-8f4d-f4adab3eeb1b"
   },

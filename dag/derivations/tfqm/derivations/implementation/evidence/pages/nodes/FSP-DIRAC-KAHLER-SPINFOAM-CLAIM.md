@@ -60,7 +60,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1216_fsp_dirac_kahler_spinfoam_claim.md`
 
-- file: [dag/derivations/26_fsp/tfq_1216_fsp_dirac_kahler_spinfoam_claim.md](../../../../../../dag/derivations/26_fsp/tfq_1216_fsp_dirac_kahler_spinfoam_claim.md)
+- file: [dag/derivations/26_fsp/tfq_1216_fsp_dirac_kahler_spinfoam_claim.md](../../../../../../26_fsp/tfq_1216_fsp_dirac_kahler_spinfoam_claim.md)
 - sha256 (`lf-normalised`): `be8719410004595e527dfe25298fa2fcb4449912587d40f03556ad897877bd44`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1216

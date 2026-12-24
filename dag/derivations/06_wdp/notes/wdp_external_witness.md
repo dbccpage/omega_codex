@@ -126,7 +126,7 @@ floor.
 edits of the module. Each makes a definition or a theorem statement false, and each must fail
 to compile against the module's own proofs. The compiling tests run with
 `OMEGA_TEST_LEAN_MUTATIONS=1` after `lake build`; the run of 2026-11-13 is recorded in
-`docs/gated_execution_receipts/test_external_witness_mutations.json`.
+`../../integration/verification/evidence/gated_execution_receipts/test_external_witness_mutations.json`.
 
 | Mutant | What it claims |
 |---|---|
