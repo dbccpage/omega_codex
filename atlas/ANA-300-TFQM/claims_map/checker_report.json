@@ -1,0 +1,4150 @@
+{
+  "tool": "check_claims_map.py (dry run; AuthorityEffect: None)",
+  "denominators": {
+    "ledger_rows": 86,
+    "ledger_unique_claims": 86,
+    "dag_node_rows": 700,
+    "dag_unique_nodes": 700,
+    "mapping_rows": 253,
+    "valid_mapping_rows": 253
+  },
+  "mapping_counts": {
+    "by_review_status": {
+      "candidate": 253
+    },
+    "by_shape": {
+      "alternative": 253
+    }
+  },
+  "disposition_counts": {
+    "mapped_exact": 0,
+    "mapped_joint": 0,
+    "mapped_alternative": 0,
+    "mapped_bundle": 0,
+    "explicitly_unmapped": 0,
+    "incomplete_target": 0,
+    "stale_only": 0,
+    "candidate_only": 86,
+    "rejected_only": 0,
+    "undispositioned": 0
+  },
+  "dispositioned_claims": 0,
+  "undispositioned_claims": [
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-01",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-02",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-03",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-04",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-05",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-06",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-07",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-08",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-09",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-10",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-11",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-12",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-13",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-14",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-15",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-16",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-17",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-18",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-19",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-20",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-21",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-22",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-23",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-24",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-25",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-26",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-27",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-28",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-29",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-30",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-31",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-32",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-33",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-34",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-35",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-36",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-37",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-38",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-39",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-40",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-41",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-42",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-43",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-44",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-45",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-46",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-47",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-48",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-49",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-50",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-51",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-52",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-53",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-54",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-55",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-56",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-57",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-58",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-59",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-60",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-61",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-62",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-63",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-64",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-65",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-66",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-67",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-68",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-69",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-70",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-71",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-72",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-73",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-74",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-75",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-76",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-77",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-78",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-79",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-80",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-81",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-82",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-83",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-84",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-85",
+      "reason": "candidate_only"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-86",
+      "reason": "candidate_only"
+    }
+  ],
+  "undispositioned_count": 86,
+  "candidate_only_claims": [
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-01"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-02"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-03"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-04"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-05"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-06"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-07"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-08"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-09"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-10"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-11"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-12"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-13"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-14"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-15"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-16"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-17"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-18"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-19"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-20"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-21"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-22"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-23"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-24"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-25"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-26"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-27"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-28"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-29"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-30"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-31"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-32"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-33"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-34"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-35"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-36"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-37"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-38"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-39"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-40"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-41"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-42"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-43"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-44"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-45"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-46"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-47"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-48"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-49"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-50"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-51"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-52"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-53"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-54"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-55"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-56"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-57"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-58"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-59"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-60"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-61"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-62"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-63"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-64"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-65"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-66"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-67"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-68"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-69"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-70"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-71"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-72"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-73"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-74"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-75"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-76"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-77"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-78"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-79"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-80"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-81"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-82"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-83"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-84"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-85"
+    },
+    {
+      "paper_id": "ANA-300",
+      "claim_id": "TFQM-86"
+    }
+  ],
+  "explicitly_unmapped_by_reason": {},
+  "incomplete_groups": [],
+  "stale_mappings": [],
+  "dag_side": {
+    "nodes_with_accepted_mapping": 0,
+    "nodes_without_accepted_mapping": [
+      {
+        "dag_version": "v2",
+        "node_id": "DER-11020"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-12702"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-12801"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-12901"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-15009"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-15042"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-15100"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-15101"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-15102"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-16341"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-16342"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-16343"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-16344"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-16345"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-16346"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-16347"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-16348"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-16349"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-16351"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-16352"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-16353"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-16354"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-16356"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-16357"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-16362"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-16363"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-16364"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-16365"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-16366"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-16367"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-16370"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-16371"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-16372"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-16373"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-16374"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-16375"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-17103"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-17107"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-17108"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-17109"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-17110"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-17111"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-17115"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-17116"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-17117"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-182"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-184"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-185"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-186"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-187"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-188"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-189"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-190"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-191"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-192"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-193"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-194"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-24361"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-24366"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-24385"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-24386"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-24387"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-24388"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-24389"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-24640"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-24643"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-24644"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-24645"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-24677"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-24678"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-24679"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-24680"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-24681"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-24682"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-24685"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-24686"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-24687"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-24797"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-24836"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-24837"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-250"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-251"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-252"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-253"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-254"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-255"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-256"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-257"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-258"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-259"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-260"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-261"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-262"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-263"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-44934"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-501"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-9700"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-9701"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3001"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3002"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3003"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3004"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3005"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3006"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3007"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3008"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3013"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3014"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3015"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3016"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3017"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3018"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3055"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3068"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3075"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3081"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3082"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3083"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3084"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3085"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3086"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3087"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3088"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3089"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3090"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3091"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3092"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3093"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3094"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3095"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3096"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3097"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3098"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3099"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3100"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3101"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3102"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3103"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3104"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3105"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3106"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3107"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3108"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3109"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3110"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3111"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3112"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3113"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3114"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3115"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3116"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3117"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3118"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3119"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3120"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3121"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3122"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3123"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3124"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3125"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3126"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3127"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3128"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3129"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3130"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3131"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3132"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3133"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3134"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3135"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3136"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3137"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3138"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3139"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3140"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3141"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3142"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3143"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3144"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3145"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3146"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3147"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3148"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3149"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3150"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3151"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3152"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3153"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3154"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3155"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3156"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3157"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3158"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3159"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3160"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3161"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3162"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3163"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3164"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3165"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3166"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3167"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3168"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3169"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3170"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3171"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3172"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3173"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3174"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3175"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3176"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3180"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3181"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3182"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3183"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3242"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3243"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3244"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3245"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3246"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3247"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3451"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3452"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3453"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3454"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3455"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3456"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3457"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3458"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3459"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3460"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3461"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3462"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3463"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3464"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3465"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3466"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3564"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3565"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3566"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3567"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3568"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3569"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3570"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3571"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3572"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3573"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3574"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3575"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3576"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3577"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3578"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3579"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3580"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3581"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3582"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3583"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3584"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3585"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3586"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3587"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3588"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3589"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3590"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3591"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3592"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3741"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3742"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3743"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3744"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3745"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3746"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3747"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3748"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3749"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3750"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3751"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3752"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3753"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3754"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3755"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3756"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3757"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3758"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3759"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3760"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3761"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3762"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3763"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3764"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3765"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3766"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3767"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3768"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3769"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3770"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3771"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3772"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3773"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3774"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3775"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3776"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3777"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3778"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3779"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3780"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3781"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3782"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3783"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3784"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3785"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3786"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3787"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3788"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3789"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3790"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3791"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3792"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3793"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3794"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3795"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3796"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3797"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3798"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3799"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3800"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3801"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3802"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3803"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3804"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3805"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3806"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3807"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3808"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3809"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3810"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3811"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3812"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3813"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3814"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3815"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3816"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3817"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3818"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3819"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3820"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3821"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3822"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3823"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3824"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3825"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3826"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3827"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3828"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3829"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3830"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3831"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3832"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3833"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3834"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3835"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3836"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3837"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3838"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3839"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3840"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3841"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3842"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3843"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3844"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3845"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3846"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3847"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3848"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3849"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3850"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3851"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3852"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3853"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3854"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3855"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3856"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3857"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3858"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3859"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3860"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3861"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3862"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3863"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3864"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3865"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3866"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3867"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3868"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3869"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3870"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3871"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3872"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3873"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3874"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3875"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3876"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3877"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3878"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3879"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3880"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3881"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3882"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3883"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3884"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3885"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3886"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3887"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3888"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3889"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3890"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3891"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3892"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3893"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3894"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3895"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3896"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3897"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3898"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3899"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3900"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3901"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3902"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3903"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3904"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3905"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3906"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3907"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3908"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3909"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3910"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3911"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3912"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3913"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3914"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3915"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3916"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3917"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3918"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3919"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3920"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3921"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3922"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3923"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3924"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3925"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3926"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3927"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3928"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3929"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3930"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3931"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3932"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3933"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4016"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4017"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4018"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4019"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4020"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4063"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4064"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4677"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4678"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4679"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4680"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4681"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4682"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4683"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4684"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4685"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4686"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4687"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4797"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4849"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4850"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4851"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4852"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4907"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4908"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4909"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4910"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4911"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4912"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4913"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4914"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4915"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4916"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4917"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4918"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4919"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4920"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4921"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4922"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4923"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4924"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4925"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4926"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4927"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4928"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4929"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4930"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4931"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4932"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4933"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4934"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4935"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4936"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4937"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4938"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4939"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4940"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4941"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4942"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4943"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4944"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4945"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4946"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4947"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-55"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-57"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-61"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-63"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0003"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0293"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0319"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0320"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0321"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0322"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0323"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0324"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0325"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0326"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0353"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0357"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0381"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0391"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0449"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0451"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0452"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0453"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0454"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0516"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0520"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0536"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0537"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0538"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0539"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0540"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0541"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0542"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0543"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0544"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0545"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0546"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0547"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0548"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0549"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0550"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0551"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0552"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0553"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0554"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0555"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0556"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0557"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0558"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0566"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0567"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0568"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0570"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0571"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0572"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0573"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0574"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0575"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0579"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0580"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0581"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0585"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0586"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0588"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0589"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0590"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0591"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0592"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0593"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0594"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0595"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0596"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0597"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0600"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0601"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0602"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0603"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0604"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0605"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0606"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0607"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0608"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0609"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0610"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0611"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0612"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0613"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0614"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0615"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0616"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0617"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0618"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0619"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0620"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0621"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0622"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0623"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0624"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0625"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0626"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0627"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0628"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0629"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0630"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0631"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0632"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0633"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0634"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0635"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0636"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0637"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0638"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0639"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0640"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0641"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0642"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0643"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0644"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0645"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0646"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0647"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0648"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0649"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0650"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0651"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0652"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0653"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0654"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0655"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0656"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0657"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0658"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0659"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0660"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0661"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0662"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0663"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0664"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0665"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0666"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0667"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0668"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0669"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0670"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0671"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0672"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0673"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0674"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0675"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0676"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0677"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0678"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0679"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0680"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0681"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0682"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0683"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0684"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0685"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0686"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0687"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0688"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0689"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0690"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0691"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0692"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0693"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0694"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0695"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0696"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0697"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0698"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0699"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0700"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0701"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0702"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-1026"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-1027"
+      }
+    ],
+    "nodes_without_accepted_mapping_count": 700,
+    "nodes_without_by_node_kind": {
+      "bound": 22,
+      "catalogue-record": 1,
+      "characterization": 63,
+      "construction": 11,
+      "countermodel": 38,
+      "finite-census": 11,
+      "impossibility": 11,
+      "obligation-record": 116,
+      "open-obligation": 313,
+      "projection-of-terms": 6,
+      "representation": 1,
+      "theorem": 87,
+      "verification": 20
+    },
+    "candidate_only_nodes": [
+      {
+        "dag_version": "v2",
+        "node_id": "DER-12702"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-12901"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-15042"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-15100"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-15101"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-15102"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-186"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-188"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-189"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-192"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-193"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-194"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-251"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-252"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-253"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-255"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-257"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-258"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-259"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-260"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-261"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-262"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-263"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-501"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "DER-9701"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3006"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3007"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3008"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3124"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3180"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3182"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3183"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-3929"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4063"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-4064"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-57"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "OWE-61"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0003"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0293"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0321"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0322"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0323"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0324"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0325"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0326"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0353"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0357"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0381"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0391"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0449"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0451"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0453"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0516"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0520"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0536"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0538"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0542"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0543"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0544"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0545"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0548"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0549"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0550"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0552"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0557"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0558"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0570"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0572"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0579"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0580"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0581"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0585"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0586"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0588"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0589"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0592"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0594"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0595"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0600"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0601"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0602"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0603"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0604"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0605"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0607"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0611"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0612"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0613"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0614"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0615"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0618"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0619"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0620"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0621"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0623"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0625"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0631"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0633"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0638"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0639"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0642"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0643"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0644"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0646"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0649"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0656"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0658"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0661"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0663"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0666"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0670"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0673"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0676"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0677"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0682"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0683"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0690"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0692"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0693"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0695"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0696"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0698"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0700"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-0701"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-1026"
+      },
+      {
+        "dag_version": "v2",
+        "node_id": "TFQ-1027"
+      }
+    ],
+    "note": "DAG surplus is expected (DESIGN sec. 1.4) and is classification, not a defect count."
+  },
+  "duplicates": {
+    "ledger_claim_ids": [],
+    "claim_ids_across_papers": [],
+    "dag_node_ids": [],
+    "mapping_ids": [],
+    "mapping_assertions": []
+  },
+  "integrity_findings": []
+}
