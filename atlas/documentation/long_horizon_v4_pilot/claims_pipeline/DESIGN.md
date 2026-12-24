@@ -570,10 +570,11 @@ row, a credit, or a historical reference.
 
 ## 9. Open decisions / fences
 
-- Live DB schema still BLOCKED (M0): which of `codex_derivations`,
-  `omega_memory`, `codex_studio` already carry ledger/mapping distinctions
-  decides table-vs-view for every §6 relation. Do not apply DDL before
-  isolated-DB test; M1 SQL likewise unexecuted, finite-model-checked only.
+- Live DB schema observed read-only 2026-12-24 (m0/DB_LIVE_INSPECTION.md):
+  which of `codex_derivations`, `omega_memory`, `codex_studio` already carry
+  ledger/mapping distinctions decides table-vs-view for every §6 relation —
+  that crosswalk against observed relations is still owed. Do not apply DDL
+  before isolated-DB test; M1 SQL likewise unexecuted, finite-model-checked only.
 - DAG node identity/kind fields assumed from v2 layout + supplied manifest;
   no node body was read for this draft. Confirm `node_id` stability across
   v1→v2 migration before binding mappings to v1 IDs.

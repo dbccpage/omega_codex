@@ -1,8 +1,9 @@
-# M1 — Schema crosswalk (additive only; live state BLOCKED)
+# M1 — Schema crosswalk (additive only; live state observed 2026-12-24, cells unreconciled)
 
 Existing-relation names below are taken from prompt §2 (M0 inventory
-leads) and §3. **None was inspected live in this staging task** — no
-database access, no checkout audit. Every "existing" cell is
+leads) and §3. Live schema was later observed read-only 2026-12-24
+(../m0/DB_LIVE_INSPECTION.md, ../m0/db_catalog_counts.tsv), but **no cell
+below has been reconciled against those observed relations yet**. Every "existing" cell is
 therefore a hypothesis to verify at M0 (documented / migrated /
 deployed / accessible / populated / actively written are distinct
 states, §2.5). The candidate delta is additive: new schema

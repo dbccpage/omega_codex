@@ -1,6 +1,8 @@
-schema	documented_evidence	migrated	deployed_accessible	populated	actively_written	notes
-codex_studio	documented+code_search_45_hits	BLOCKED	BLOCKED	BLOCKED	BLOCKED	alembic 0001/0002 per appendix; FK lead supplied
-omega_memory	documented+58_hits; supplied 23 tables	BLOCKED	BLOCKED	BLOCKED	BLOCKED	claim_versions etc supplied names only
-codex_derivations	appendix SQL file; supplied 15 tables	BLOCKED	BLOCKED	BLOCKED	BLOCKED	objects/sections/morphisms/relocations supplied
-eschaton_lean	supplied 9 tables; 0 code-search hits at main for exact term	BLOCKED	BLOCKED	BLOCKED	BLOCKED	source/decl/disposition supplied; term may differ in code
-omega_library	31 search hits (notes/docs sample)	BLOCKED	BLOCKED	BLOCKED	BLOCKED	separate paper library candidate
+schema	documented_evidence	migrated	deployed_accessible	populated	actively_written	evidence_class	observed_at	notes
+codex_studio	documented+code_search_45_hits	observed_alembic_0002_corpus_and_atlas	observed_read_only_arlo_ro	observed_populated	not_evidenced_at_observation_last_writes_2026-12-07	observed_live	2026-12-24T11:01Z	36 tables +1 partitioned receipt (5 partitions), 6 views, 2 functions; exact counts in db_catalog_counts.tsv
+omega_memory	documented+58_hits; supplied 23 tables	observed	observed_after_BYPASSRLS_grant	observed_populated	not_evidenced_at_observation_last_writes_2026-12-07	observed_live	2026-12-24T11:16Z	23 tables; 19 RLS-enabled zero-policy tables were invisible pre-BYPASSRLS; physical rows are snapshot accumulation
+codex_derivations	appendix SQL file; supplied 15 tables	observed	observed_read_only_arlo_ro	observed_populated	not_evidenced_at_observation	observed_live	2026-12-24T11:01Z	15 tables, 2 search functions; dag_claim_object 4802, dag_morphism 11231 exact
+eschaton_lean	supplied 9 tables; 0 code-search hits at main for exact term	observed	observed_read_only_arlo_ro	observed_populated	not_evidenced_at_observation	observed_live	2026-12-24T11:01Z	9 tables; decl 4118393 exact; kernel_record 0
+omega_library	31 search hits (notes/docs sample)	observed	observed_read_only_arlo_ro	observed_populated	not_evidenced_at_observation	observed_live	2026-12-24T11:01Z	9 tables, 1 view, 4 functions; work 11493 exact
+codex_search	not in supplied catalog	observed_functions_only	observed_read_only_arlo_ro	no_tables	not_evidenced_at_observation	observed_live	2026-12-24T11:01Z	0 tables, 6 fused/lane search functions
+public	not in supplied catalog	observed_empty	observed_read_only_arlo_ro	empty	not_evidenced_at_observation	observed_live	2026-12-24T11:01Z	0 tables

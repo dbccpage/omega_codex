@@ -1,13 +1,20 @@
--- M0 DB inspection: READ-ONLY. Live results: BLOCKED (no DB access in this run).
+-- M0 DB inspection: READ-ONLY. Original run BLOCKED; live inspection later
+-- executed read-only 2026-12-24 (see DB_LIVE_INSPECTION.md). This corrected
+-- script as a file has NOT been re-run live; catalog counts are observed
+-- evidence from that session, not output of this exact file.
 -- Run only in a read-only transaction on an authorized replica/snapshot.
 -- Supplied catalog (historical, Appendix A): SHA-256 8324c54f9d130d4f2bec7a2b49de6a310261072938e58c6b3ce951ab950ffbb5
--- Reported (supplied, unverified live): 15 codex_derivations, 23 omega_memory, 9 eschaton_lean tables.
+-- Supplied catalog said 15 codex_derivations, 23 omega_memory, 9 eschaton_lean
+-- tables; all three verified exact live 2026-12-24 (DB_LIVE_INSPECTION.md).
 BEGIN TRANSACTION READ ONLY;
 SET LOCAL statement_timeout = '60s';
 SELECT version() AS server_version, current_database() AS db, current_user AS role,
        pg_is_in_recovery() AS in_recovery, now() AS observed_at;
 SELECT extname, extversion FROM pg_extension ORDER BY 1;
--- Schemas of interest: documented vs deployed
+-- Schemas of interest: documented vs deployed. Observed live 2026-12-24:
+-- codex_derivations 15 tables, codex_studio 36+1 partitioned, eschaton_lean 9,
+-- omega_library 9, omega_memory 23; codex_search 0 tables/6 functions (not in
+-- table queries below), public empty.
 SELECT nspname FROM pg_namespace
  WHERE nspname IN ('codex_studio','omega_memory','codex_derivations','eschaton_lean','omega_library')
  ORDER BY 1;
@@ -15,8 +22,9 @@ SELECT nspname FROM pg_namespace
 SELECT table_schema, table_name, table_type FROM information_schema.tables
  WHERE table_schema IN ('codex_studio','omega_memory','codex_derivations','eschaton_lean','omega_library')
  ORDER BY 1,2;
-SELECT schemaname, tablename, reltuples::bigint AS est_rows_label_estimate_only
-  FROM pg_class c JOIN pg_namespace n ON n.oid=c.relnamespace
+SELECT n.nspname AS schemaname, c.relname AS tablename,
+       c.reltuples::bigint AS est_rows_label_estimate_only
+  FROM pg_class c JOIN pg_namespace n ON n.oid = c.relnamespace
  WHERE n.nspname IN ('codex_studio','omega_memory','codex_derivations','eschaton_lean','omega_library')
    AND c.relkind IN ('r','p') ORDER BY 1,2;
 -- Constraints incl. FK to Studio lead; indexes; triggers; RLS/permissions

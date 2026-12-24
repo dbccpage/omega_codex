@@ -13,7 +13,7 @@ no alteration of any existing relation.
 | `01_relational_contract.md` | Every required distinction: two states that collapse without it + the §9 query that then answers incorrectly |
 | `02_keys_dependencies_constraints.md` | Candidate keys, FDs/MVDs, update rules, lossless/dependency-preservation argument, 3NF/BCNF deviations, enforcement-layer matrix |
 | `03_evidence_trust_compression.md` | Witness-scoped evidence, route evaluation, three compression guarantees, AIR-C01/AIR-C02 counterexamples |
-| `04_schema_crosswalk.md` | Prompt-named existing relations → candidate; additive delta only; live state BLOCKED/unverified |
+| `04_schema_crosswalk.md` | Prompt-named existing relations → candidate; additive delta only; live state observed 2026-12-24; crosswalk cells still hypotheses until checked against observed relations |
 | `05_acceptance_mapping.md` | Q01–Q16 → distinction, constraint/query, failing witness, responsible layer, cost status |
 | `sql/001_candidate_additive.sql` | PostgreSQL candidate DDL: new schema `m1_candidate` only; no `ALTER`/`DROP` of existing objects |
 | `sql/002_queries.sql` | Antijoin (simple + composite), coverage, route-obligation, alias-resolution queries as functions/views |
@@ -27,10 +27,11 @@ no alteration of any existing relation.
 - CHECKED (finite): the Python model in `tests/` — it checks the
   *logic* of the antijoin/composite rule and the counterexamples on
   the stated finite instances only.
-- OPEN / BLOCKED: live schema state (no database access in this
-  staging task; existing-relation names are taken from the prompt
-  §2/§3, not inspected), PostgreSQL execution of the candidate DDL
-  (no server available here), and every M0/M2a/M3 fact.
+- OPEN: crosswalk cells vs live schema observed read-only 2026-12-24
+  (../m0/DB_LIVE_INSPECTION.md; names below were taken from prompt §2/§3
+  before inspection and are not yet reconciled cell-by-cell), PostgreSQL
+  execution of the candidate DDL (no server available here; exact owed
+  command in RECEIPT.md), and every M2a/M3 fact beyond its stated scope.
 - Nothing here certifies registration, coverage, or verification of
   any real claim. A filled status column is not extraction (§5) and
   a shape-complete record is not a checker (standing rule).

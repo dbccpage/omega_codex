@@ -8,14 +8,14 @@ AuthorityEffect: None. GenesisEffect: None. No production DB writes, no merge, n
 - Occurrence/unit/claim-revision/binding/release distinctions; composite antijoin; witness-scoped evidence; three compression guarantees.
 
 ## MODIFY
-- Candidate additive schema only (m1_candidate), shrink to views after M0 live-schema confirmation; SQL unexecuted BLOCKED.
+- Candidate additive schema only (m1_candidate); live schema observed read-only 2026-12-24 (DB_LIVE_INSPECTION.md), candidate SQL still unexecuted — shrink to views only after disposable-PostgreSQL execution.
 - Reference repair: only 8 verified active previews; 385 dag atlas/papers hits likely hash-bound — preserve+alias, never launder.
 
 ## REJECT
 - DB-primary cutover, DAG v3, global string substitution, pooling evidence attributes, status promotion from relocation.
 
 ## DEFER
-- Live DB inspection, aggregate/full-tree census, M2b/M4+, generator ownership for claims_and_dag/dag.
+- Aggregate/full-tree census beyond scoped exhaustive tree verification, M2b/M4+, generator ownership for claims_and_dag/dag, disposable-PostgreSQL execution of candidate SQL.
 
 Strongest counterexamples: AIR-C01 flattening loses parent; AIR-C02 future-observation agreement with no induced update; TS-01/03/04 no exact ledger row.
 Smallest adequate change: this staged pilot package + dry-run demo; owner decisions: live DB access, repair authorization beyond previews, schema namespace.

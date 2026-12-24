@@ -103,3 +103,15 @@ BLOCKED by row security with zero policies (19/23 tables invisible
 to non-owner roles). Nodes 4,802 and edges 11,231 reconciled exact;
 studio dag_edge 11,233 = +2 rev-13 derives edges. Lean-check
 23,661/23,668 not present in DB, still unreconciled.
+
+## HOLD repair supplement (2026-12-24)
+
+Exhaustive Git-tree verification at pinned commits: relocation
+UNCHANGED 66/66, anchors 11/11, source manifest 141/141;
+atlas/documentation reference grep exhaustive at abd3e183
+(atlas/papers 14 files, ANA-666 2) with dispositions in
+`broken_historical_refs_scoped.tsv`. dag/ reference counts remain
+search-sampled (exhaustive grep incomplete, promisor timeout) and
+are labelled PARTIAL. db_inventory/db_catalog_counts carry per-row
+observed provenance; inspection SQL P0 catalog columns fixed with
+static control in `m0/tests/check_m0_static.py`. See REPAIR_NOTES.md.

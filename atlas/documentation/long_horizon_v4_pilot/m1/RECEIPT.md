@@ -116,9 +116,17 @@ separate:
   or not a binder discharges them (as before); loosening is policy.
 - `fidelity_admissibility_policy` is writable data: who may change
   policy rows (grants/roles) is unaddressed in the candidate schema.
-- Existing-schema state remains **BLOCKED/unverified** as in the
-  original receipt (crosswalk names from the prompt, not
-  inspection); named gaps there (Q13 license/origin, temporal
-  exclusion, `authority:%` convention, span-interval completeness)
-  are unchanged by this repair.
+- Existing-schema state was observed read-only 2026-12-24
+  (../m0/DB_LIVE_INSPECTION.md); crosswalk names came from the prompt
+  and remain unreconciled cell-by-cell against observed relations.
+  Named gaps there (Q13 license/origin, temporal exclusion,
+  `authority:%` convention, span-interval completeness) are unchanged.
+- Disposable-PostgreSQL execution owed, exact command (isolated DB only,
+  never production): `createdb m1_candidate_test && psql -v ON_ERROR_STOP=1
+  -d m1_candidate_test -f sql/001_candidate_additive.sql -f sql/002_queries.sql`
+  then exercise delete-last-target commit failure, delete+replace success,
+  composite-FK mismatch, specialization-vs-exact antijoin, retraction
+  closure; also run `../m0/db_staging_fixture.sql` and the corrected
+  `../m0/db_inspection_readonly.sql` there. No psql/postgres/docker in
+  this environment 2026-12-24, so none of that ran here.
 - Nothing here registers, verifies, or covers any real claim.

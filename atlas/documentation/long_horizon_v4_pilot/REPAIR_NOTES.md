@@ -93,11 +93,63 @@ against `gates.json` explicitly — it is not assumed here.
 - That the sibling demo/SQL repairs are correct (referenced, not
   re-verified here).
 - That any candidate SQL has executed anywhere, or that the live schema
-  matches the candidate schema (M0 live inspection was BLOCKED in the
-  original run; `omega_memory` table counts in the staged docs are
-  supplied, not recomputed).
+  matches the candidate schema. Live inspection did execute read-only
+  2026-12-24 (m0/DB_LIVE_INSPECTION.md; exact counts with per-row
+  provenance in m0/db_catalog_counts.tsv, omega_memory after BYPASSRLS);
+  candidate DDL execution on disposable PostgreSQL remains owed (exact
+  command in m1/RECEIPT.md; no psql/postgres/docker here).
 - Any cause for the Vercel failure.
 - Any change to the 526 unreviewed units, the Q15 PASS, or the PARTIAL
   gates.
 - Any DB state: the `BYPASSRLS` recommendation is a document for Jeremy
   to execute; Arlo made no DB writes.
+
+## HOLD review repair (2026-12-24, head 60fe31c4)
+
+Pilot stays a pilot; no gate promoted. Dispositions, verified against
+source at 60fe31c4 before fixing:
+
+- **P0 SQL**: confirmed — `m0/db_inspection_readonly.sql` selected bare
+  `schemaname, tablename` from `pg_class`/`pg_namespace`, where neither
+  column exists. Fixed to `n.nspname AS schemaname, c.relname AS
+  tablename`, `reltuples` still labelled estimate-only, schema list
+  reconciled to observed live schemas (codex_search functions-only noted).
+  Static control `m0/tests/check_m0_static.py` catches the defect class
+  (positive-detection control included). Corrected script as a file has
+  not been re-run live; counts are observed session evidence.
+- **P1 evidence classes**: `m0/db_inventory.tsv` BLOCKED rows rewritten
+  from observed live inspection (evidence_class/observed_at per row,
+  codex_search/public added); `m0/db_catalog_counts.tsv` gained
+  evidence_class/observed_at/source on all 99 rows (omega_memory
+  2026-12-24T11:16Z post-BYPASSRLS, rest 11:01Z). Stale BLOCKED prose
+  reconciled in DECISION_MEMO, claims_pipeline/DESIGN, m1 README/
+  crosswalk/RECEIPT, writers_matrix db_schemas row. Crosswalk cells vs
+  observed relations remain unreconciled — stated, not flipped.
+- **P1 526 units**: extraction is not registration on any surface —
+  assertions.jsonl 526/526 `disposition=unreviewed`,
+  `reviewed_resolution=null`; demo `accepted_registrations=0`; static
+  control asserts it. PR description updated to say so explicitly.
+- **P1 relocation coverage**: exhaustive Git-tree verification at pinned
+  commits 2026-12-24 — relocation UNCHANGED 66/66 blob-equal at both
+  pins, anchors 11/11 ls-tree exact, source manifest 141/141 blob/tree
+  verified at abd3e183; ANA-666 old paper blob
+  f37c1e8b6b112deb7ea1f9e657abffddfab5f84e verified at a70bfa18, identity
+  to ANA-000 still AMBIGUOUS, no byte-identity claim. Reference counts
+  in dag/ (385 atlas/papers) remain search-sampled: exhaustive git grep
+  over dag/ did not complete (promisor fetch timeout) and is labelled
+  PARTIAL in the TSV, not claimed exhaustive.
+- **P1 historical refs**: atlas/documentation now exhaustive
+  (git grep at abd3e183: atlas/papers 14 files, ANA-666 2 files) with a
+  disposition column — broken-active (anomalon README current-path
+  claim), generator/generated (repair at generator, regenerate),
+  intentional-historical (preserve), historical locator (preserve +
+  alias). dag/v2 rows: preserve hash-bound, never launder; other dag
+  rows unresolved sampled, line context owed.
+- **P2 disposable PostgreSQL**: not available here (no psql/postgres/
+  docker/podman 2026-12-24); candidate migrations and staging fixture
+  remain unexecuted, exact owed command in m1/RECEIPT.md. Synthetic
+  fixture stays labelled synthetic, not staging parity.
+- **P2 gates**: Q15 PASS on its interrupt/resume denominator only;
+  Q01–Q14/Q16 PARTIAL on stated missing witnesses. PR description
+  previously also carried stale "Live DB BLOCKED" — both reconciled in
+  the updated description. Pilot not promoted to completed pipeline.
