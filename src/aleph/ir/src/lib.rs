@@ -5,7 +5,7 @@
 //! `display` joins component text with `.` and forgets quoting.
 //! `parent` drops the last component and fixes the empty path.
 //! The five-path witness is the finite check in
-//! `atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4/ComponentBoundary.lean`.
+//! `atlas/ANA-000-ONE-ALEPH/lean4/ComponentBoundary.lean`.
 //! This crate does not score an MDL proxy and does not read Mathlib.
 
 #![deny(unsafe_code)]
