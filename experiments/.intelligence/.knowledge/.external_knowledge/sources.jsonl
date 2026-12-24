@@ -1,0 +1,4 @@
+{"source_id": 1, "source_name": "Quran", "arabic_term": "القرآن", "priority": 1, "description": "Direct word of God, primary source", "methodology": null, "acceptance": "All schools", "h_weight": 0.9, "f_weight": 0.5, "s_weight": 0.7}
+{"source_id": 2, "source_name": "Sunnah", "arabic_term": "السنة", "priority": 2, "description": "Prophetic example and hadith", "methodology": null, "acceptance": "All schools", "h_weight": 0.8, "f_weight": 0.5, "s_weight": 0.7}
+{"source_id": 3, "source_name": "Consensus", "arabic_term": "إجماع", "priority": 3, "description": "Scholarly consensus", "methodology": null, "acceptance": "Most schools, varying definitions", "h_weight": 0.6, "f_weight": 0.7, "s_weight": 0.6}
+{"source_id": 4, "source_name": "Analogical Reasoning", "arabic_term": "قياس", "priority": 4, "description": "Reasoning by analogy", "methodology": null, "acceptance": "Most Sunni schools", "h_weight": 0.7, "f_weight": 0.5, "s_weight": 0.4}

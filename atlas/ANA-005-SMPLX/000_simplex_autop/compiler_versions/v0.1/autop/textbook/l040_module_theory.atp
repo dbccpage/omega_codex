@@ -1,0 +1,46 @@
+// L040: Module Theory (Graph Theory)
+// Domain: Discrete Mathematics — Connectivity, coloring, matchings, flows, Laplacian
+// Dependency: L020 (Sets), L034 (Commutative Algebra)
+//
+// Mapping:
+//   manifold GraphSpace        -> vertices and edges
+//   operator graph_laplacian   -> L = D - A, spectral properties
+//   morphism chromatic_map     -> vertex coloring satisfying constraints
+//   category GraphProperties   -> connectivity, planarity, matchings
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Graph Space — Vertices and Edges
+// ////////////////////////////////////////////////////////////////////////////
+manifold GraphSpace : Dim(1) where
+  section adjacency_matrix : GraphSpace
+  section incidence_matrix : GraphSpace
+  proof handshaking_lemma : forall G, sum_degrees_equals_twice_edges
+  proof edge_bound : forall simple_G, edges_leq_n_choose_2
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Graph Laplacian — Spectral Structure
+// ////////////////////////////////////////////////////////////////////////////
+operator graph_laplacian : GraphSpace -> GraphSpace where
+  graph_laplacian(G) = L_eq_D_minus_A
+  proof positive_semidefinite : forall G, all_eigenvalues_nonneg
+  proof zero_eigenvalue_multiplicity : forall G, multiplicity_equals_connected_components
+  proof cheeger_inequality : forall G, second_eigenvalue_bounds_expansion
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Chromatic Map — Vertex Coloring
+// ////////////////////////////////////////////////////////////////////////////
+morphism chromatic_map : GraphSpace -> Real where
+  chromatic_map(G) = chi_G
+  proof four_color : forall planar_G, chi_leq_4
+  proof deletion_contraction : forall e, P_G_eq_P_G_minus_e_minus_P_G_slash_e
+  proof brooks_theorem : forall connected_G_not_complete_not_odd_cycle, chi_leq_delta
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Graph Properties
+// ////////////////////////////////////////////////////////////////////////////
+category GraphProperties where
+  object Tree
+  object BipartiteGraph
+  object PlanarGraph
+  proof tree_characterization : forall T, connected_and_n_minus_1_edges
+  proof konig_theorem : forall bipartite, max_matching_eq_min_vertex_cover

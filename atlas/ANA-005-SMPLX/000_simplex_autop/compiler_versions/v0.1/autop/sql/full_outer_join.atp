@@ -1,0 +1,177 @@
+--- yaml
+title: full_outer_join_pushout
+lambda: SQL-005
+tier: 1
+status: Coal
+logic_system: Relational Algebra - Pushout (Coproduct with Identification)
+substrate: AutoP
+version: 1
+---
+
+# FULL OUTER JOIN - Pushout
+
+## SQL Syntax
+```sql
+R FULL OUTER JOIN S ON R.key = S.key
+```
+
+## Categorical Definition
+
+FULL OUTER JOIN is the **pushout** of R and S over their intersection:
+
+Let:
+- I = R ∩ S = R ×_key S (inner join - the intersection)
+- i_R: I ↪ R (inclusion of matched R rows)
+- i_S: I ↪ S (inclusion of matched S rows)
+
+The pushout is the colimit:
+
+```text
+    R ←─i_R── I ──i_S─→ S
+    |                   |
+   j_R                 j_S
+    ↓                   ↓
+    R ⊔_I S  (pushout)
+```
+
+### Universal Property
+
+For any relation T with morphisms f: R → T and g: S → T satisfying f∘i_R = g∘i_S,
+there exists a **unique** morphism h: R ⊔_I S → T such that:
+- h ∘ j_R = f
+- h ∘ j_S = g
+
+## Result Structure
+
+The pushout R ⊔_I S contains:
+1. **Matched rows** from I (appear in both R and S)
+2. **Unmatched R rows** (R - I), padded with NULL for S columns
+3. **Unmatched S rows** (S - I), padded with NULL for R columns
+
+```text
+R ⊔_I S = { matched rows }
+        ∪ { (r, NULL) | r ∈ R, r ∉ I }
+        ∪ { (NULL, s) | s ∈ S, s ∉ I }
+```
+
+## AutoP Operator Signature
+
+```atp
+operator FULL_OUTER<R: Relation, S: Relation, key: Attribute> : (R, S) → R ⊔_I S
+
+morphism pushout : (R, S, key) → FullJoin
+  where
+    I = pullback(R, S, key)  (inner join first)
+    FullJoin = R ∪ S / ~     (quotient by identification on I)
+
+    tuples(FullJoin) =
+      { (r, s) | (r,s) ∈ I }                    (matched)
+      ∪ { (r, ∅) | r ∈ R, ¬∃s: (r,s) ∈ I }     (left unmatched)
+      ∪ { (∅, s) | s ∈ S, ¬∃r: (r,s) ∈ I }     (right unmatched)
+
+  proof coequalizing :
+    j_R ∘ i_R = j_S ∘ i_S  (matched rows identified)
+
+  proof universal :
+    ∀ T, f: R → T, g: S → T where (f∘i_R = g∘i_S) :
+      ∃! h : R⊔_I S → T such that
+        h ∘ j_R = f ∧ h ∘ j_S = g
+```
+
+## Rust Primitive
+
+```rust
+// Pushout lives in L020 (not L050!)
+crate::ascent::algebra::lambdas::l020::pushout_vecs
+
+// Full OUTER JOIN implementation (wraps pushout)
+// Should add to L040/relational_primitives.rs
+```
+
+## Relationship to Other Joins
+
+```text
+INNER JOIN       = pullback (limit)
+LEFT OUTER JOIN  = partial map R → S + 1 (Maybe monad)
+RIGHT OUTER JOIN = partial map S → R + 1
+FULL OUTER JOIN  = pushout (colimit) = LEFT ∪ RIGHT identified on INNER
+```
+
+Categorically:
+- **LEFT/RIGHT** are Kleisli arrows (partial functions, Maybe monad)
+- **FULL OUTER** is the **coproduct** of LEFT and RIGHT, identified on INNER
+
+## Example
+
+```sql
+-- SQL
+SELECT *
+FROM orders o
+FULL OUTER JOIN shipments s ON o.order_id = s.order_id
+```
+
+```atp
+morphism FullOuterJoin_OS : (Orders, Shipments) → Orders ⊔_I Shipments
+  where
+    I = Orders ×_order_id Shipments
+  implement:
+    let inner = pullback(Orders, Shipments, "order_id")
+    let unmatched_orders = Orders - π_Orders(inner)
+    let unmatched_shipments = Shipments - π_Shipments(inner)
+    coproduct([inner, pad_right(unmatched_orders), pad_left(unmatched_shipments)])
+```
+
+## NULL as Terminal Injection
+
+In the pushout, NULL (∅) is the injection from the **terminal object 1**:
+
+```text
+1 ──!──→ Attribute  (! is unique morphism to terminal)
+∅ := terminal_injection  (NULL in SQL)
+```
+
+LEFT OUTER pads with `(∅, ∅, ...)` for missing S columns.
+
+## Tower Bridges
+
+```text
+down → L020 (Coproduct/Pushout - the colimit dual of pullback)
+       L040 (Pullback - compute inner join I first)
+       L003 (Set difference - R - I for unmatched rows)
+up   → L060 (Kan Extensions - LEFT OUTER is Lan, RIGHT is Ran)
+       L071 (Topos - NULL as terminal object 1)
+```
+
+## Key Theorem: LEFT ∪ RIGHT = FULL (via Pushout)
+
+```text
+LEFT OUTER  = R ∪ (matched pairs)        (keep all R, pad S)
+RIGHT OUTER = S ∪ (matched pairs)        (keep all S, pad R)
+FULL OUTER  = pushout(R, S, I)           (colimit gluing LEFT and RIGHT on I)
+```
+
+Therefore:
+```text
+FULL OUTER JOIN = (LEFT OUTER) ∪_I (RIGHT OUTER)
+```
+
+## Tests
+
+```atp
+proof test_full_outer_contains_inner :
+  let R, S : Relation
+  let I = pullback(R, S, key)
+  let F = full_outer(R, S, key)
+  assert I ⊆ F  (inner join is subobject of full outer)
+
+proof test_full_outer_cardinality :
+  let R, S : Relation
+  let I = pullback(R, S, key)
+  let F = full_outer(R, S, key)
+  assert |F| = |R| + |S| - |I|  (inclusion-exclusion)
+
+proof test_full_outer_symmetry :
+  let F1 = full_outer(R, S, key)
+  let F2 = full_outer(S, R, key)
+  assert F1 ≅ F2  (pushout is symmetric)
+```

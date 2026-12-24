@@ -1,0 +1,46 @@
+// L084: Verdict Gates (Type Verification)
+// Domain: Computational Logic — Acceptance gates, curator verdicts, crystallization
+// Dependency: L046 (Type Theory), L033 (Logic)
+//
+// Mapping:
+//   operator verdict_gate        -> decision functor: Artifact -> Verdict
+//   category CuratorVerdict     -> Accept, Reject, Crystallized, Composted, Deferred
+//   morphism crystallize        -> artifact passes all gates -> immutable Diamond
+//   operator superposition      -> verdict undetermined pending further analysis
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Verdict Gate — Decision Functor
+// ////////////////////////////////////////////////////////////////////////////
+operator verdict_gate : HilbertSpace -> HilbertSpace where
+  verdict_gate(artifact) = verdict
+  proof total : forall artifact, exactly_one_verdict_assigned
+  proof idempotent : forall crystallized_artifact, re_evaluation_yields_same_verdict
+  proof monotone : forall artifact refinement, verdict_only_improves_or_stays
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Curator Verdict — Classification
+// ////////////////////////////////////////////////////////////////////////////
+category CuratorVerdict where
+  object Accept
+  object Reject
+  object Crystallized
+  object Composted
+  proof lattice : forall verdicts, Composted_lt_Reject_lt_Deferred_lt_Accept_lt_Crystallized
+  proof irreversible : forall Crystallized, cannot_transition_to_Composted
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Crystallize — Diamond Formation
+// ////////////////////////////////////////////////////////////////////////////
+morphism crystallize : HilbertSpace -> HilbertSpace where
+  crystallize(artifact) = diamond
+  proof all_gates_pass : forall artifact, crystallized_iff_all_quality_gates_pass
+  proof immutable : forall diamond, no_further_mutation_allowed
+  proof hash_sealed : forall diamond, content_hash_locked_at_crystallization
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Superposition — Deferred Verdict
+// ////////////////////////////////////////////////////////////////////////////
+operator superposition : HilbertSpace -> HilbertSpace where
+  superposition(artifact) = pending_verdict
+  proof collapses : forall new_evidence, superposition_resolves_to_definite_verdict
+  proof timeout : forall max_wait, superposition_defaults_to_Deferred_after_timeout
