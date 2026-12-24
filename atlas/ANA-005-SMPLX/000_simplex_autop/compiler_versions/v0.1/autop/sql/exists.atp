@@ -1,0 +1,210 @@
+--- yaml
+title: exists_existential_quantifier
+lambda: SQL-008
+tier: 2
+status: Coal
+logic_system: Topos Theory - Beck-Chevalley Condition (∃ Left Adjoint)
+substrate: AutoP
+version: 1
+---
+
+# EXISTS - Existential Quantifier (∃ Left Adjoint)
+
+## SQL Syntax
+```sql
+WHERE EXISTS (SELECT 1 FROM S WHERE S.fk = R.id)
+WHERE r.id IN (SELECT fk FROM S)
+```
+
+## Categorical Definition
+
+EXISTS is the **existential quantifier** ∃_f (left adjoint to pullback f*):
+
+Given morphism f: R → S (foreign key reference), we have adjunction:
+
+```text
+∃_f ⊣ f*  (exists is left adjoint to pullback)
+```
+
+Where:
+- **f*** (pullback): Sub(S) → Sub(R)  (inverse image functor)
+- **∃_f** (exists): Sub(R) → Sub(S)  (direct image functor)
+
+### In Topos Language
+
+For subobject A ↪ R, the existential image ∃_f(A) is the **smallest** subobject of S such that:
+
+```text
+A ⊆ f*(∃_f(A))
+```
+
+Computationally:
+```text
+∃_f(A) = { s ∈ S | ∃ a ∈ A : f(a) = s }
+       = image of f|_A  (restriction of f to A)
+```
+
+### Beck-Chevalley Condition
+
+For pullback square:
+
+```text
+  P ──g'──→ R
+  |         |
+  f'        f
+  ↓         ↓
+  S ──g───→ T
+```
+
+The Beck-Chevalley condition states:
+```text
+∃_f' ∘ g'* = g* ∘ ∃_f
+```
+
+This ensures EXISTS commutes with JOIN (quantifier pushdown works!).
+
+## AutoP Operator Signature
+
+```atp
+operator EXISTS<R: Relation, S: Relation, f: R → S> : Predicate on R
+
+predicate exists_in_S : R → Ω
+  where
+    exists_in_S(r) = ⊤  ⟺  ∃ s ∈ S : f(r) = s
+
+    Equivalently:
+    exists_in_S(r) = ⊤  ⟺  r ∈ f*(S)  (r is in inverse image)
+
+morphism filter_exists : R → σ_exists(R)
+  where
+    σ_exists(R) = { r ∈ R | ∃_f({r}) ∩ S ≠ ∅ }
+  implement:
+    let χ_exists : R → Ω = exists_in_S
+    pullback_along_true(χ_exists)  (WHERE via Ω)
+```
+
+## NOT EXISTS (Universal Quantifier ∀)
+
+NOT EXISTS is the **universal quantifier** ∀_f (right adjoint to pullback):
+
+```text
+f* ⊣ ∀_f  (pullback is left adjoint to forall)
+```
+
+```sql
+WHERE NOT EXISTS (SELECT 1 FROM S WHERE S.fk = R.id)
+```
+
+```atp
+predicate not_exists_in_S : R → Ω
+  where
+    not_exists_in_S(r) = ⊤  ⟺  ¬∃ s ∈ S : f(r) = s
+
+    Equivalently (via adjunction):
+    not_exists_in_S = ¬exists_in_S  (Ω negation)
+```
+
+## Rust Primitives
+
+```rust
+// Subobject classifier (Ω)
+crate::ascent::algebra::lambdas::l071::topos::SubobjClassifier
+
+// Existential quantifier (direct image)
+// Should add to L071 or L060
+
+// NOT (Heyting negation)
+crate::ascent::algebra::lambdas::l071::topos::SubobjClassifier::not
+```
+
+## Example: Correlated Subquery
+
+```sql
+-- SQL
+SELECT *
+FROM orders o
+WHERE EXISTS (
+  SELECT 1
+  FROM items i
+  WHERE i.order_id = o.id AND i.price > 100
+)
+```
+
+```atp
+morphism ExpensiveOrders : Orders → σ_has_expensive_item(Orders)
+  where
+    has_expensive_item(o) :=
+      ∃ i ∈ Items : (i.order_id = o.id) ∧ (i.price > 100)
+
+    χ_exists : Orders → Ω = has_expensive_item
+
+  implement:
+    let predicate = λ(o). exists(Items, λ(i). i.order_id = o.id ∧ i.price > 100)
+    pullback_along_true(predicate)
+```
+
+## IN as EXISTS
+
+```sql
+WHERE r.dept_id IN (SELECT id FROM departments WHERE location = 'NYC')
+```
+
+Is equivalent to:
+
+```sql
+WHERE EXISTS (SELECT 1 FROM departments WHERE id = r.dept_id AND location = 'NYC')
+```
+
+Both are **∃_f** for morphism f: depts → dept_ids.
+
+## Tower Bridges
+
+```text
+down → L071 (Topos - ∃ and ∀ as adjoints to f*)
+       L040 (Pullback - f* is pullback functor)
+       L003 (Predicates - evaluating existence)
+up   → Beck-Chevalley condition relates EXISTS to JOIN
+       Quantifier pushdown is naturality of ∃_f
+```
+
+## Beck-Chevalley Example
+
+```sql
+-- Query 1: EXISTS then JOIN
+SELECT * FROM R
+WHERE EXISTS (SELECT 1 FROM S WHERE S.key = R.id)
+INNER JOIN T ON R.t_id = T.id
+
+-- Query 2: JOIN then EXISTS (pushed down)
+SELECT * FROM R INNER JOIN T ON R.t_id = T.id
+WHERE EXISTS (SELECT 1 FROM S WHERE S.key = R.id)
+```
+
+If the subquery S doesn't reference T, these are **equivalent** (Beck-Chevalley commutation):
+
+```text
+∃_f ∘ (R ×_T T) = (S ×_T T) ∘ ∃_f
+```
+
+## Tests
+
+```atp
+proof test_exists_true_when_present :
+  let R : Relation { (id=1), (id=2) }
+  let S : Relation { (fk=1), (fk=3) }
+  let filtered = where_exists(R, S, λ(r,s). s.fk = r.id)
+  assert |filtered| = 1  (only id=1 has match in S)
+
+proof test_not_exists_complement :
+  let R, S : Relation
+  let E = where_exists(R, S, f)
+  let NE = where_not_exists(R, S, f)
+  assert E ∪ NE = R  (partition)
+  assert E ∩ NE = ∅  (disjoint)
+
+proof test_exists_is_left_adjoint :
+  -- Beck-Chevalley: ∃_f ⊣ f*
+  let f : R → S
+  let A ↪ R, B ↪ S  (subobjects)
+  assert (∃_f(A) ⊆ B) ⟺ (A ⊆ f*(B))  (adjunction)
+```

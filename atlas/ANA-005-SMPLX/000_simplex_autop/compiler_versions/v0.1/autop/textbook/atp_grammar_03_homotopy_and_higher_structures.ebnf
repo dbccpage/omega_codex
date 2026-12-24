@@ -1,0 +1,163 @@
+(* ================================================================== *)
+(* AutoP (.atp) Formal Grammar — EBNF Specification                   *)
+(* Part 3 of 5: Homotopy Type Theory & Higher Structures (§5–§7)      *)
+(*   Synthetic Homotopy, Univalence, and (∞,1)-Categorical Reasoning  *)
+(* ================================================================== *)
+(* Series:                                                             *)
+(*   01 — Lexical Grammar & Syntactic Skeleton (§1–§2)                 *)
+(*   02 — Core Declarations (§3–§4)                                    *)
+(*   03 — Homotopy & Higher Structures (§5–§7)     [this file]         *)
+(*   04 — Body Productions, Types, Expressions (§9–§14)               *)
+(*   05 — Quarantine, Status Matrix, Roadmap (§15–§18)                *)
+(* ================================================================== *)
+
+(* ================================================================== *)
+(* 5. Phase 3: Homotopy Type Theory Layer                             *)
+(* ================================================================== *)
+
+(* 5.1 Universe Declaration *)
+(* Declares a universe à la Russell. Supports cumulative universes.   *)
+(* Markers: univalent, fibrant, support_HITs.                         *)
+universe_decl = "universe" , [ universe_level ] , ident ,
+                [ "extends" , ident ] ,
+                [ "where" ,
+                  { "closed_under" , type_constructor
+                  | "fibrant"
+                  | "univalent"
+                  | "cumulative"
+                  | "support_HITs"
+                  }
+                ] ;
+
+universe_level = "(" , [ "level" ] , int_lit , ")" ;
+type_constructor = "Pi" | "Sigma" | "Id" | "W" | "Univ" | "Nat" | "Circle" | "Suspension" ;
+
+(* Example:                                                            *)
+(*   universe (level 1) Type where                                     *)
+(*     closed_under Pi, Sigma, Id                                      *)
+(*     univalent                                                       *)
+(*     cumulative                                                      *)
+
+(* 5.2 Path Type Declaration *)
+(* Implements Martin-Löf identity types with path interpretation.      *)
+path_type_decl = "path" , ident , ":" , expr , "=" , expr , [ "in" , type_expr ] ,
+                 [ "at" , { ident } ] ,
+                 [ "where" , { path_constructor | path_law } ] ;
+
+path_constructor = "refl" , [ ":" , "forall" , ident , ":" , type_expr , "." , ident , "=" , ident ] ;
+path_law = "ap" , ":" , expr , "->" , path_expr
+         | "concat" , ":" , path_expr , "->" , path_expr , "->" , path_expr
+         | "inv" , ":" , path_expr , "->" , path_expr ;
+
+(* 5.3 Higher Inductive Types (HITs) *)
+(* Generalizes inductive types with path constructors.                *)
+hitype_decl = "hitype" , ident , [ param_list ] , ":=" , "{" ,
+              { point_constructor | path_constructor | homotopy_constructor } ,
+              "}" ,
+              [ "where" , { induction_principle | recursion_principle | proof_decl } ] ;
+
+point_constructor     = "point" , ident , ":" , type_expr ;
+path_constructor      = "path" , ident , ":" , expr , "=" , expr , [ "in" , type_expr ] ;
+homotopy_constructor  = "homotopy" , ident , ":" , "Square" , "(" , expr , "," , expr , "," , expr , "," , expr , ")" ;
+
+induction_principle   = "induction" , ":" , expr ;
+recursion_principle   = "recursion" , ":" , expr ;
+
+(* 5.4 Truncation Levels *)
+(* Forces all (n+1)-paths to be trivial.                               *)
+truncation_decl = "trunc" , [ trunc_level ] , "of" , type_expr , "->" , ident ,
+                  [ "where" , { proof_decl } ] ;
+
+trunc_level = "-1" | "0" | "1" | "2" | "n" | "hProp" | "hSet" ;
+
+
+(* ================================================================== *)
+(* 6. Phase 4: (∞,1)-Categorical & Directed Structures                 *)
+(* ================================================================== *)
+
+(* 6.1 Directed Type Declaration *)
+(* Represents objects in an (∞,1)-category where morphisms are not     *)
+(* necessarily invertible.                                             *)
+directed_type_decl = "dtype" , ident , [ param_list ] , "where" ,
+                     { object_decl
+                     | morphism_decl
+                     | coherence_cell
+                     | "weak_composition" , ":" , composition_rule
+                     | "fibrant" | "cofibrant"
+                     } ;
+
+object_decl      = "object" , ident , ":" , type_expr ;
+morphism_decl    = "morphism" , ident , ":" , type_expr ;
+coherence_cell   = "cell" , ident , ":" , expr , "=>" , expr , [ "over" , expr ] ;
+composition_rule = "assoc_up_to" , type_expr
+                 | "unitors_up_to" , type_expr
+                 | "pentagon" , ":" , proof_statement ;
+
+(* 6.2 (∞,1)-Category Declaration *)
+(* Formalizes (∞,1)-categories using quasi-categories, Segal spaces.   *)
+infinity_category_decl = "infcat" , ident , [ "extends" , "dtype" ] ,
+                         [ "with" , "model" , ( "simplicial" | "segal" | "quasi" ) ] ,
+                         "where" ,
+                         { "objects" , type_expr
+                         | "hom" , ident , ":" , type_expr , "->" , type_expr , "->" , "hSet"
+                         | "comp" , ":" , "partial" , expr
+                         | "unital" , ":" , proof_statement
+                         | "associative_up_to_homotopy" , ":" , proof_statement
+                         } ;
+
+(* 6.3 Weak Functor *)
+weak_functor_decl = "wf" , ident , ":" , ident , "-~>" , ident , "where" ,
+                    { "obj_map" , ":" , expr
+                    | "mor_map" , ":" , expr
+                    | "preserves_id_up_to" , path_expr
+                    | "preserves_comp_up_to" , path_expr
+                    | coherence_cell
+                    } ;
+
+(* 6.4 Natural Homotopy *)
+natural_homotopy_decl = "nh" , ident , ":" , ident , "-~=>" , ident , "where" ,
+                        { "component" , ident , ":" , expr } ,
+                        [ "coherence_square" , ":" , proof_statement ] ,
+                        [ "higher_coherence" , ":" , hitype_expr ] ;
+
+
+(* ================================================================== *)
+(* 7. Phase 5: Univalent Foundations & Global Structure                *)
+(* ================================================================== *)
+
+(* 7.1 Univalence Axiom *)
+univalence_axiom = "univalence" , "on" , ident , ":" , type_expr ,
+                   [ "where" ,
+                     "equiv_to_path" , ":" , expr ,
+                     "transport_along" , ":" , expr ,
+                     "canonical_universe" , ":" , ident
+                   ] ;
+
+(* 7.2 Glue Types *)
+(* Equivalence extension operation from cubical type theory.           *)
+glue_type_decl = "glue" , ident , ":" , type_expr , "[" , expr , "~" , expr , "]" ,
+                 "via" , expr ,
+                 [ "where" , "partial" , ":" , expr ] ;
+
+(* 7.3 Cubical Structure *)
+cubical_structure = "cubical" , "with" ,
+                    { "dim" , ":" , ident
+                    | "path" , ":" , ident , "->" , ident , "[" , ident , "]"
+                    | "filler" , ":" , expr
+                    | "connection" , ":" , expr
+                    } ;
+
+(* 7.4 TQFT Declaration *)
+(* Formalizes Atiyah-Segal axiomatic TQFT.                             *)
+tqft_decl = "tqft" , ident , "from" , cobordism_category , "to" , target_category ,
+            [ "where" ,
+              { "on_objects" , ident , "->" , expr
+              | "on_morphisms" , ident , "->" , expr
+              | "monoidal" , ":" , proof_statement
+              | "invariant_under_diffeo" , ":" , proof_statement
+              | "satisfies_segal" , ":" , proof_statement
+              }
+            ] ;
+
+cobordism_category = "Cob" , "(" , int_lit , ")" ;
+target_category = "Vect" | "Hilb" | "Sp" | ident ;

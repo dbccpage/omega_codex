@@ -1,0 +1,50 @@
+(* ================================================================== *)
+(* AutoP Evaluator (.eval) Formal Grammar — EBNF Specification        *)
+(* Target: The Witten Solver and Descent Evaluator over the Omega IR  *)
+(* ================================================================== *)
+(* Sprint 326+                                                        *)
+
+query_document = { statement } ;
+
+statement = assertion
+          | synthesis_query
+          | unification_check ;
+
+assertion = "assert" , predicate_expr , ";" ;
+
+synthesis_query = "synthesize" , hole , [ "with" , constraint_list ] , ";" ;
+
+unification_check = "unify" , term , "==" , term , ";" ;
+
+constraint_list = predicate_expr , { "&&" , predicate_expr } ;
+
+predicate_expr = identifier , "(" , argument_list , ")"
+               | term , binary_op , term 
+               | "!" , predicate_expr ;
+
+argument_list = [ term , { "," , term } ] ;
+
+term = hole
+     | variable
+     | constant
+     | apply_expr ;
+
+hole = "?" , identifier ;
+
+variable = identifier ;
+
+constant = integer_literal | float_literal | string_literal | boolean_literal ;
+
+apply_expr = identifier , "(" , argument_list , ")" ;
+
+binary_op = "==" | "!=" | "<" | ">" | "<=" | ">=" ;
+
+integer_literal = [ "-" ] , digit , { digit } ;
+float_literal = integer_literal , "." , { digit } ;
+boolean_literal = "true" | "false" ;
+string_literal = '"' , { any_char - '"' } , '"' ;
+
+identifier = letter , { letter | digit | "_" } ;
+letter = "a".."z" | "A".."Z" ;
+digit = "0".."9" ;
+any_char = ? any character ? ;

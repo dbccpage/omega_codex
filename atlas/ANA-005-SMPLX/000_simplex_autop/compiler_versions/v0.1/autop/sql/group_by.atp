@@ -1,0 +1,173 @@
+--- yaml
+title: group_by_coequalizer
+lambda: SQL-004
+tier: 1
+status: Coal
+logic_system: Relational Algebra - Quotient by Equivalence (Coequalizer)
+substrate: AutoP
+version: 1
+---
+
+# GROUP BY - Coequalizer (Quotient Topology)
+
+## SQL Syntax
+```sql
+SELECT key_cols, AGG(value_cols)
+FROM R
+GROUP BY key_cols
+```
+
+## Categorical Definition
+
+GROUP BY is the **coequalizer** (quotient by equivalence relation):
+
+Given relation R and grouping keys K ⊆ schema(R), define equivalence:
+```text
+r₁ ~ r₂  ⟺  r₁[K] = r₂[K]  (same key values)
+```
+
+The quotient R/~ is the coequalizer:
+
+```text
+R ×_K R ⇉ R ──q──→ R/~
+        r₁
+        r₂
+
+where (r₁, r₂) maps to same group iff r₁[K] = r₂[K]
+```
+
+### Universal Property
+
+For any morphism f: R → T that identifies equivalent rows (f(r₁) = f(r₂) when r₁ ~ r₂),
+there exists a **unique** morphism f̄: R/~ → T such that f̄ ∘ q = f.
+
+```text
+    R ──q──→ R/~
+     \       ∃! f̄
+      f      ↓
+       ↘     T
+```
+
+## AutoP Operator Signature
+
+```atp
+operator GROUP_BY<R: Relation, keys: [Attribute], aggs: [Aggregation]> : R → R/~_keys
+
+morphism quotient : (R, keys) → Groups
+  where
+    equiv := λ(r₁, r₂). r₁[keys] = r₂[keys]
+    Groups = R / equiv  (equivalence classes)
+    tuples(Groups) = { representative(class) | class ∈ R/~ }
+
+  proof coequalizer :
+    let ker_pair = { (r₁, r₂) | r₁ ~ r₂ }  (kernel pair)
+    quotient ∘ π₁ = quotient ∘ π₂  (identifies equivalent rows)
+
+  proof universal :
+    ∀ f: R → T where (r₁ ~ r₂ ⟹ f(r₁) = f(r₂)) :
+      ∃! f̄: R/~ → T such that f̄ ∘ quotient = f
+```
+
+## Aggregation as F-Algebra
+
+Each aggregate function (SUM, COUNT, AVG, MAX, MIN) is a **catamorphism** (F-algebra fold):
+
+```text
+SUM   = cata(+, 0)   : [A] → A       (fold with addition)
+COUNT = cata(+1, 0)  : [A] → ℕ       (fold with counting)
+MAX   = cata(max, -∞): [A] → A       (fold with supremum)
+AVG   = SUM / COUNT  : [A] → A       (derived from SUM and COUNT)
+```
+
+After grouping, each equivalence class is a list [A], and the aggregate is `cata: [A] → A`.
+
+## Rust Primitives
+
+```rust
+// Quotient (GROUP BY logic)
+crate::ascent::algebra::lambdas::l060::quotient  // If exists
+// Or implement in L040/relational_primitives.rs
+
+// Catamorphism (aggregation fold)
+crate::ascent::algebra::lambdas::l000::comp::iterate  // Fold is iterated composition
+```
+
+## Example
+
+```sql
+-- SQL
+SELECT dept, SUM(salary), COUNT(*)
+FROM employees
+GROUP BY dept
+```
+
+```atp
+morphism GroupByDept : Employees → Employees/~_dept
+  where
+    equiv := λ(e₁, e₂). e₁.dept = e₂.dept
+
+morphism Aggregate : Employees/~_dept → (Dept ⊗ TotalSalary ⊗ Count)
+  where
+    ∀ group ∈ Employees/~ :
+      group.total_salary = cata(+, 0, group.salaries)
+      group.count = cata(+1, 0, group.rows)
+
+morphism Query := Aggregate ∘ GroupByDept
+```
+
+## HAVING: Filter on Quotient
+
+HAVING is WHERE applied **after** GROUP BY:
+
+```sql
+SELECT dept, AVG(salary)
+FROM employees
+GROUP BY dept
+HAVING AVG(salary) > 50000
+```
+
+```atp
+morphism Query := σ[avg_salary > 50000] ∘ Aggregate ∘ GroupByDept
+  where
+    σ on R/~ is pullback on the quotient
+```
+
+Categorically: **HAVING = subobject of the coequalizer**.
+
+## Tower Bridges
+
+```text
+down → L060 (Category Theory - coequalizer definition)
+       L000 (Composition - catamorphism as iterated morphism)
+up   → L071 (Topos - quotient objects in topos)
+       HAVING combines quotient with Ω filtering
+```
+
+## Invariant
+
+**Quotient is universal:** Every aggregation that identifies equivalent rows factors through GROUP BY.
+
+## Tests
+
+```atp
+proof test_group_by_quotient_property :
+  let R : Relation
+  let keys : [Attribute]
+  let Groups = group_by(R, keys)
+  ∀ g ∈ Groups :
+    let class = { r ∈ R | r[keys] = g[keys] }
+    assert |class| ≥ 1  (every group is non-empty)
+
+proof test_aggregation_catamorphism :
+  let vals = [1, 2, 3, 4]
+  let sum = cata(+, 0, vals)
+  assert sum = 10
+
+proof test_having_is_where_on_quotient :
+  let R : Relation
+  let Groups = group_by(R, ["dept"])
+  let Aggregated = aggregate(Groups, [SUM(salary)])
+  let H1 = where_clause(Aggregated, sum_salary > 50000)  // HAVING
+  let H2 = σ[sum_salary > 50000](Aggregated)
+  assert H1 ≅ H2  (HAVING is σ on R/~)
+```

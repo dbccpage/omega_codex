@@ -1,0 +1,76 @@
+{
+  "catalog_version": "1.0.0",
+  "updated_at": "2026-04-07T00:00:00Z",
+  "domains": {
+    "computational": {
+      "anti_morphisms": [
+        {
+          "anti_morphism_id": "am_comp_parse_error_v1",
+          "display_name": "Parse Error",
+          "domain": "computational",
+          "subdomain": "deserialization",
+          "failure_class": "parse_error",
+          "failure_code": "COMP_PARSE_ERROR",
+          "description": "Output deviates from expected syntactic grammar, causing deterministic parser failure.",
+          "times_seen": 15,
+          "distinct_runs": 12,
+          "distinct_traces": 14,
+          "severity_summary": {
+            "avg": 4.8,
+            "max": 5
+          },
+          "score": 86.4,
+          "minimum_recurrence_required": 3,
+          "operatorizability": "offline_synthesis_only",
+          "candidate_operator_ids": [],
+          "runtime_action": "block",
+          "pharmacy_status": "not_operatorizable"
+        },
+        {
+          "anti_morphism_id": "am_comp_numerical_instability_v1",
+          "display_name": "Numerical Instability",
+          "domain": "computational",
+          "subdomain": "precision",
+          "failure_class": "numerical_instability",
+          "failure_code": "COMP_NUMERIC_INSTAB",
+          "description": "Floating point operations diverge significantly over linear sequence.",
+          "times_seen": 4,
+          "distinct_runs": 3,
+          "distinct_traces": 4,
+          "severity_summary": {
+            "avg": 3.7,
+            "max": 4
+          },
+          "score": 17.7,
+          "minimum_recurrence_required": 3,
+          "operatorizability": "diagnostic_only",
+          "candidate_operator_ids": [],
+          "runtime_action": "block",
+          "pharmacy_status": "observe_only"
+        },
+        {
+          "anti_morphism_id": "am_comp_computational_infeasibility_v1",
+          "display_name": "Computational Infeasibility",
+          "domain": "computational",
+          "subdomain": "complexity",
+          "failure_class": "computational_infeasibility",
+          "failure_code": "COMP_INFEASIBLE",
+          "description": "A node proposes an evaluation requiring an unbounded or computationally explosive iteration limit.",
+          "times_seen": 9,
+          "distinct_runs": 8,
+          "distinct_traces": 8,
+          "severity_summary": {
+            "avg": 5.0,
+            "max": 5
+          },
+          "score": 54.0,
+          "minimum_recurrence_required": 3,
+          "operatorizability": "offline_synthesis_only",
+          "candidate_operator_ids": [],
+          "runtime_action": "compost",
+          "pharmacy_status": "not_operatorizable"
+        }
+      ]
+    }
+  }
+}

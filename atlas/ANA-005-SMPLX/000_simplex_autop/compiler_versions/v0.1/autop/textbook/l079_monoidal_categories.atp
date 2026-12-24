@@ -1,0 +1,45 @@
+// L079: Monoidal Categories
+// Domain: Category Theory — Bifunctor tensor, associator, braiding, coherence
+// Dependency: L060 (Category Theory), L044 (Tensor Products)
+//
+// Mapping:
+//   category MonoidalCategory    -> (C, ⊗, I, α, λ, ρ): tensor + unit + coherence
+//   operator associator          -> α_{A,B,C}: (A ⊗ B) ⊗ C ≅ A ⊗ (B ⊗ C)
+//   operator braiding            -> σ_{A,B}: A ⊗ B ≅ B ⊗ A
+//   morphism unitor              -> λ_A: I ⊗ A ≅ A, ρ_A: A ⊗ I ≅ A
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Monoidal Category — Tensor Structure
+// ////////////////////////////////////////////////////////////////////////////
+category MonoidalCategory where
+  object TensorUnit
+  object TensorProduct
+  proof bifunctor : forall f g, tensor_f_g_is_functorial_in_both_arguments
+  proof pentagon : forall A B C D, pentagon_identity_for_associator
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Associator — Rebracketing
+// ////////////////////////////////////////////////////////////////////////////
+operator associator : MonoidalCategory -> MonoidalCategory where
+  associator(A, B, C) = alpha_ABC
+  proof natural : forall f g h, alpha_naturality_square_commutes
+  proof pentagon : forall A B C D, two_paths_equal_in_pentagon_diagram
+  proof coherence : forall mac_lane, all_diagrams_of_associators_commute
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Braiding — Symmetric Monoidal
+// ////////////////////////////////////////////////////////////////////////////
+operator braiding : MonoidalCategory -> MonoidalCategory where
+  braiding(A, B) = sigma_AB
+  proof hexagon : forall A B C, hexagon_identity_for_braiding
+  proof symmetry : forall A B, sigma_BA_compose_sigma_AB_eq_id
+  proof natural : forall f g, braiding_naturality_square_commutes
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Unitors — Unit Coherence
+// ////////////////////////////////////////////////////////////////////////////
+morphism unitor : MonoidalCategory -> MonoidalCategory where
+  unitor(A) = lambda_A_rho_A
+  proof left_unit : forall A, lambda_A_I_tensor_A_to_A
+  proof right_unit : forall A, rho_A_A_tensor_I_to_A
+  proof triangle : forall A B, triangle_identity_alpha_rho_lambda

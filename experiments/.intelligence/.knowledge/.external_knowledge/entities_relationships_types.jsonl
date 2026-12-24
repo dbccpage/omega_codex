@@ -1,0 +1,11 @@
+{"type_code": "requires", "type_name": "Requires", "type_description": "Source requires target as prerequisite", "is_symmetric": false, "inverse_type_code": null}
+{"type_code": "synergizes", "type_name": "Synergizes With", "type_description": "Source enhances effectiveness of target", "is_symmetric": true, "inverse_type_code": null}
+{"type_code": "antagonizes", "type_name": "Antagonizes", "type_description": "Source reduces effectiveness of target", "is_symmetric": true, "inverse_type_code": null}
+{"type_code": "derives_from", "type_name": "Derives From", "type_description": "Source is derived from target", "is_symmetric": false, "inverse_type_code": null}
+{"type_code": "contains", "type_name": "Contains", "type_description": "Source contains/includes target", "is_symmetric": false, "inverse_type_code": null}
+{"type_code": "similar_to", "type_name": "Similar To", "type_description": "Source is semantically similar to target", "is_symmetric": true, "inverse_type_code": null}
+{"type_code": "opposes", "type_name": "Opposes", "type_description": "Source is conceptually opposite to target", "is_symmetric": true, "inverse_type_code": null}
+{"type_code": "exploits", "type_name": "Exploits", "type_description": "Source exploits/leverages target vulnerability", "is_symmetric": false, "inverse_type_code": "exploits"}
+{"type_code": "counters", "type_name": "Counters", "type_description": "Source is countermeasure against target", "is_symmetric": false, "inverse_type_code": "counters"}
+{"type_code": "EXPLAINS", "type_name": "Explains", "type_description": "Auto-created from existing relationship", "is_symmetric": false, "inverse_type_code": null}
+{"type_code": "EXPLOITS", "type_name": "Exploits", "type_description": "Auto-created from existing relationship", "is_symmetric": false, "inverse_type_code": null}

@@ -1,0 +1,45 @@
+// L050: Information Geometry
+// Domain: Statistics / Geometry — Fisher metric, KL divergence, natural gradient
+// Dependency: L018 (Probability), L022 (Differential Geometry)
+//
+// Mapping:
+//   manifold StatisticalManifold -> parametric family of probability distributions
+//   operator fisher_metric       -> g_ij = E[(∂ log p / ∂θ_i)(∂ log p / ∂θ_j)]
+//   morphism natural_gradient    -> steepest descent in Fisher geometry
+//   sheaf DivergenceFunctions    -> KL, Hellinger, alpha-divergences
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Statistical Manifold — Parametric Families
+// ////////////////////////////////////////////////////////////////////////////
+manifold StatisticalManifold : Dim(100) where
+  section exponential_family : StatisticalManifold
+  section mixture_family : StatisticalManifold
+  proof coordinate_chart : forall theta, maps_to_distribution_p_theta
+  proof positive_definite : forall non_degenerate_family, fisher_matrix_is_pd
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Fisher Information Metric — Riemannian Structure
+// ////////////////////////////////////////////////////////////////////////////
+operator fisher_metric : StatisticalManifold -> StatisticalManifold where
+  fisher_metric(theta) = g_ij
+  proof definition : forall i j, g_ij_eq_expectation_score_i_score_j
+  proof cramer_rao : forall unbiased_estimator, variance_geq_inverse_fisher
+  proof reparametrization_covariance : forall phi, g_transforms_as_tensor
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Natural Gradient — Fisher-Aware Optimization
+// ////////////////////////////////////////////////////////////////////////////
+morphism natural_gradient : StatisticalManifold -> StatisticalManifold where
+  natural_gradient(theta) = g_inv_grad_L
+  proof steepest_descent : forall L, natural_grad_is_steepest_in_fisher_metric
+  proof invariance : forall reparametrization, natural_gradient_is_coordinate_free
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Divergence Functions — Distance-Like Measures
+// ////////////////////////////////////////////////////////////////////////////
+sheaf DivergenceFunctions(StatisticalManifold) where
+  section kl_divergence : DivergenceFunctions(StatisticalManifold)
+  section hellinger_distance : DivergenceFunctions(StatisticalManifold)
+  proof kl_nonneg : forall p q, D_KL_p_q_geq_0_with_equality_iff_p_eq_q
+  proof fisher_from_kl : forall p_theta, g_ij_eq_hessian_KL_at_theta_theta
+  proof hellinger_metric : forall p q, d_H_sq_eq_sum_sqrt_p_minus_sqrt_q_sq
