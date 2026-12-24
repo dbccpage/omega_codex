@@ -2,7 +2,7 @@
 
 Please independently review the findings and proposed import decisions in this package, correct unsupported conclusions, and return a prioritized report for discussion with the user and Codex. The main question is which existing mechanisms Omega should reuse, which small adaptations are justified, and which sources should remain references. The current recommendation is to repair a concrete certificate-input defect within its existing owner before considering a new joint-table normalizer.
 
-The package contains source-discovery records, close reviews, a proposed epic, four verbatim simplex YAML references with their source license, and one executable diagnostic. It adds no mathematical implementation. Follow the repository's [AGENTS.md](../../AGENTS.md) and [CONTRIBUTING.md](../../CONTRIBUTING.md): agree the source, assumptions, intended result, checks and open questions before a new reconstruction slice; preserve archives and manifests; do not merge without the user's instruction. This handoff does not approve a reconstruction slice.
+The package contains source-discovery records, close reviews, a proposed epic, four verbatim simplex YAML references with their source license, and one executable diagnostic. It adds no mathematical implementation. Follow the repository's [AGENTS.md](../../../../AGENTS.md) and [CONTRIBUTING.md](../../../../CONTRIBUTING.md): agree the source, assumptions, intended result, checks and open questions before a new reconstruction slice; preserve archives and manifests; do not merge without the user's instruction. This handoff does not approve a reconstruction slice.
 
 **Read these first, in order:**
 
@@ -32,7 +32,7 @@ Two corrections and data-reading cautions matter:
 |---|---|---|
 | Omega baseline | `23625844698e11754968b147eaed837790862152` | This repository |
 | Simplex normal forms | `e7320e8286ae761a2475ddbdccdfdd98ff9c75f8` | `C:\Users\a343o\source\repos\simplex-normal-forms` |
-| Anomalon | `159abc216f9e25d29409569a7c3c2b47da30019e` | `lean4`, `omega_engine/crates_rs`, `omega_engine_cognitive_operations/documentation`, and `omega_engine_library/coda_library/markdown` under `C:\Users\a343o\source\repos\anomalon` |
+| Anomalon | `159abc216f9e25d29409569a7c3c2b47da30019e` | `lean4`, `omega_engine/crates_rs`, `omega_engine/moscow/govt/intelligence_community/special_access_programs/cognitive_warfare/documentation`, and `omega_engine_library/coda_library/markdown` under `C:\Users\a343o\source\repos\anomalon` |
 | Additional library | Unversioned; per-file SHA-256 | `C:\.ana\library` |
 
 The two source repositories had clean tracked-file status at audit start; untracked cleanliness was not checked. Per-file hashes identify the bytes actually reviewed. Most legacy sources are **not** bundled here. If they are unavailable in your environment, mark source verification unavailable rather than treating our summary as an independent reread. The libraries contain local transcriptions whose publication metadata and claims require primary-source verification before use in a reconstruction.
