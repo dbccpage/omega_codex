@@ -351,6 +351,46 @@ mod tests {
     }
 
     #[test]
+    fn empty_duplicate_and_self_dependency_refused() {
+        assert_eq!(
+            validate_stage_graph(&[]).unwrap_err().code(),
+            "STAGE_GRAPH_SHAPE"
+        );
+        let dup = vec![
+            Stage::host("a", "a", "h", &[]),
+            Stage::host("a", "a2", "h", &[]),
+        ];
+        assert_eq!(
+            validate_stage_graph(&dup).unwrap_err().code(),
+            "DUPLICATE_STAGE"
+        );
+        let self_dep = vec![Stage::host("a", "a", "h", &["a"])];
+        assert_eq!(
+            validate_stage_graph(&self_dep).unwrap_err().code(),
+            "STAGE_CYCLE"
+        );
+    }
+
+    #[test]
+    fn diamond_executes_each_stage_once() {
+        let stages = vec![
+            Stage::host("d", "d", "h", &["b", "c"]),
+            Stage::host("b", "b", "h", &["a"]),
+            Stage::host("c", "c", "h", &["a"]),
+            Stage::host("a", "a", "h", &[]),
+        ];
+        let mut dispatched: Vec<String> = Vec::new();
+        let done = execute_stage_graph(&stages, |s| {
+            dispatched.push(s.id.clone());
+            Ok(())
+        })
+        .unwrap();
+        assert_eq!(done.len(), 4);
+        dispatched.sort();
+        assert_eq!(dispatched, vec!["a", "b", "c", "d"]);
+    }
+
+    #[test]
     fn cycle_and_missing_dependency_are_distinct_refusals() {
         let cyc = vec![
             Stage::host("a", "a", "h", &["b"]),

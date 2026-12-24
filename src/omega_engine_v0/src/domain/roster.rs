@@ -7,7 +7,9 @@
 //! Enforces: family separation (`constructor.family != consolidator.family`),
 //! `short_seats_only` blocked on long seats, `unavailable` refused, ambiguous bare
 //! IDs refused, and paid models refused pre-invocation without `allow_paid`.
-//! No API keys are ever read or stored here.
+//! No API keys are ever read or stored here. Family inequality is a
+//! declared-configuration distinction only: it does not establish
+//! model independence or independent evidence sources.
 
 use std::collections::BTreeMap;
 use std::fmt;
