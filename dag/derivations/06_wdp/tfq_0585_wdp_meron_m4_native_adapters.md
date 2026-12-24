@@ -16,7 +16,7 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch6.meron_plaquette_syndrome_adapter_sound"
   - "WitnessedDifference.WdpBatch6.meron_single_bond_exact_recovery"
   - "WitnessedDifference.WdpBatch6.meron_quotient_class_ne_physical_operator"
-rust_oracle: "code/rust/src/wdp/discrete_gauge_and_topology.rs"
+rust_oracle: "code/rust/wdp/discrete_gauge_and_topology.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/cochains_obstruction.rs"
   integration: "code/rust/tests/port/wdp.rs"

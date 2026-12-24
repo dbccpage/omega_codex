@@ -16,7 +16,7 @@ lean_module: "WitnessedDifference.AdmissionCount"
 lean_theorems:
   - "WitnessedDifference.AdmissionCount.every_step_potential_upper"
   - "WitnessedDifference.AdmissionCount.every_step_mass_monotone"
-rust_oracle: "code/rust/src/wdp_genesis_bridges/admission_count.rs"
+rust_oracle: "code/rust/wdp/genesis_bridges/admission_count.rs"
 test_tiers:
   unit: "code/rust/tests/port/genesis_bridges.rs"
   integration: "code/rust/tests/port/genesis_bridges.rs"

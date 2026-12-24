@@ -48,10 +48,10 @@ lean_theorems:
   - "visible_needs_admitted"
   - "visible_needs_admitted_rev"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g09/tests/test_binary_visibility_mutations.rs"
   - "code/rust/tests/spine/distinction.rs"
-rust_oracle: "code/rust/src/spine/distinction.rs"
+rust_oracle: "code/rust/math/information_theory/distinction.rs"
 test_tiers:
   unit: "code/rust/tests/spine/distinction.rs"
   integration: "code/rust/tests/spine/distinction.rs"
@@ -66,7 +66,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 ### 1.1 Scope, source and layer
 
-Node `DER-140` (`L57-BINARY-VISIBILITY-ROWS-COLUMNS`), bucket `DERIVED`, status `LEAN4_AND_PYTHON_VERIFIED`, DAG layer `6_WDP_CANONICAL_REPLAY_AND_BRIDGE`. In `docs/codex_spine.md` it is a derived node of rung 2 (Distinction).
+Node `DER-140` (`L57-BINARY-VISIBILITY-ROWS-COLUMNS`), bucket `DERIVED`, status `LEAN4_AND_PYTHON_VERIFIED`, DAG layer `6_WDP_CANONICAL_REPLAY_AND_BRIDGE`. In `../08_spine/codex_spine.md` it is a derived node of rung 2 (Distinction).
 
 - **Layer of the claim**: formal distinction (the layer named in the DAG statement). No operational specification and no performed witnessing is stated.
 - **Source**: Core-only reconstruction of `19L57G1@217130a:research/setting_translation/lean/Visible.lean`. The module imports `WitnessedDifference.RungIso` (DER-106). The exhibits are stated on regimes, not on the legacy encoded setting.

@@ -16,7 +16,7 @@ lean_module: "WitnessedDifference.FoundationalBridges"
 lean_theorems:
   - "WitnessedDifference.FoundationalBridges.inscription_distinct_marks_apart"
   - "WitnessedDifference.FoundationalBridges.binary_triangle_coboundary_zero"
-rust_oracle: "code/rust/src/wdp_genesis_bridges/foundational_bridges.rs"
+rust_oracle: "code/rust/wdp/genesis_bridges/foundational_bridges.rs"
 test_tiers:
   unit: "code/rust/tests/port/genesis_bridges.rs"
   integration: "code/rust/tests/port/genesis_bridges.rs"

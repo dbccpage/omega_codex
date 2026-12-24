@@ -15,7 +15,7 @@ lean_module: "ProjectionObstruction.Factorization.ProjectionFactor"
 lean_theorems:
   - "ProjectionObstruction.Factorization.retract_lands_on_slice"
   - "ProjectionObstruction.Factorization.projected_identity"
-rust_oracle: "code/rust/src/po/core_types.rs"
+rust_oracle: "code/rust/po/core_types.rs"
 test_tiers:
   unit: "code/rust/tests/port/po/unit.rs"
   integration: "code/rust/tests/port/po/integration.rs"
@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `03_finite_obstruction` | **Status**: `PROVED_LEAN`  
 > **UUID**: `7bf275bd-6645-55e9-a6a6-86612b1d88d3`  
 > **Parent Derivation(s)**: TFQ-0600  
-> **Lean 4 Correspondence**: `ProjectionObstruction.Factorization.ProjectionFactor` (`lean4/ProjectionObstruction/Factorization/ProjectionFactor.lean`)  
+> **Lean 4 Correspondence**: `ProjectionObstruction.Factorization.ProjectionFactor` (`../../../fm/lean/Math/ProjectionObstruction/Factorization/ProjectionFactor.lean`)  
 > **Python Mechanization**: `code/python/src/po/core.py` (`solve_projection_obstruction`)  
 
 ---
@@ -62,7 +62,7 @@ Formalize the Jordan-Lie operator geometry of density matrix manifolds.
 
 ### 2.1 Lean 4 Module
 - **Module**: `ProjectionObstruction.Factorization.ProjectionFactor`
-- **Source File**: `lean4/ProjectionObstruction/Factorization/ProjectionFactor.lean`
+- **Source File**: `../../../fm/lean/Math/ProjectionObstruction/Factorization/ProjectionFactor.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `ProjectionObstruction.Factorization.retract_lands_on_slice`

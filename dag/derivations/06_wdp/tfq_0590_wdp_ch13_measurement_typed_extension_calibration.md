@@ -15,7 +15,7 @@ lean_module: "WitnessedDifference.Measurement"
 lean_theorems:
   - "WitnessedDifference.MeasurementPacket.calibration_chain_nonempty"
   - "WitnessedDifference.MeasurementPacket.every_calibration_step_documented"
-rust_oracle: "code/rust/src/wdp/chapters/ch13_measurement_extension.rs"
+rust_oracle: "code/rust/wdp/chapters/ch13_measurement_extension.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"

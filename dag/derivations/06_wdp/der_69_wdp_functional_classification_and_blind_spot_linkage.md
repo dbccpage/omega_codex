@@ -30,7 +30,7 @@ lean_theorems:
   - "inactive_behavior_iff_report"
   - "singleton_identity"
   - "singleton_no_blind_spot"
-rust_oracle: "code/rust/src/wdp/witness.rs"
+rust_oracle: "code/rust/wdp/witness.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/core_witness.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -93,7 +93,7 @@ All declarations in `WitnessedDifference.FunctionalClassification` are compiled 
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/witness.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

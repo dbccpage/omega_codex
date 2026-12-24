@@ -51,7 +51,7 @@
     },
     {
       "source_path": "lean4/LggrVII.lean",
-      "omega_path": "dag/derivations/09_information/lggr_collision_recovery/source/lean4/LggrVII.lean",
+      "omega_path": "fm/lean/Math/LGGR/LggrVII.lean",
       "source_sha256": "bfa2af7f8da648ea0bd4e0a735f1f13ada50e6f25ece0ddf79fe1b2be19bfd6d",
       "target_sha256": "bfa2af7f8da648ea0bd4e0a735f1f13ada50e6f25ece0ddf79fe1b2be19bfd6d",
       "bytes": 13620,
@@ -59,7 +59,7 @@
     },
     {
       "source_path": "lean4/LggrVIII.lean",
-      "omega_path": "dag/derivations/09_information/lggr_collision_recovery/source/lean4/LggrVIII.lean",
+      "omega_path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "source_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "target_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "bytes": 429590,

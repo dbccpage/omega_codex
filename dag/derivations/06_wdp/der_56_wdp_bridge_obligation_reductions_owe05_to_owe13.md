@@ -84,7 +84,7 @@ lean_theorems:
   - "dyadic_projective_step_fiber_dichotomy_and_selection"
   - "projective_tower_truncation_cannot_separate_subgrid_shifts"
   - "simplicial_dimension_carrier_threshold_vs_two_point_obstruction"
-rust_oracle: "code/rust/src/wdp/chapters/ch21_open_obligations.rs"
+rust_oracle: "code/rust/wdp/chapters/ch21_open_obligations.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -184,7 +184,7 @@ All declarations in `WitnessedDifference.BridgeObligationReductions` are compile
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/chapters/ch21_open_obligations.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

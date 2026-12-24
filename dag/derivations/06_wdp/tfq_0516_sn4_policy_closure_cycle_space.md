@@ -15,7 +15,7 @@ lean_module: "WitnessedDifference.WdpBatch7"
 lean_theorems:
   - "WitnessedDifference.WdpBatch7.sn4_terminal_demand_empty_with_retained_history"
   - "WitnessedDifference.WdpBatch7.complete_graph_cycle_rank_identity"
-rust_oracle: "code/rust/src/wdp/cochains.rs"
+rust_oracle: "code/rust/wdp/cochains.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"

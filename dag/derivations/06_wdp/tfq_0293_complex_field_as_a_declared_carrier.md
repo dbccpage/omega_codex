@@ -18,7 +18,7 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch5.gaussian_int_one_plus_i_not_invertible"
   - "WitnessedDifference.WdpBatch5.gaussian_rat_one_plus_i_inverse"
   - "WitnessedDifference.WdpBatch5.skew_complex_structure_two_orientations"
-rust_oracle: "code/rust/src/wdp/chapters/ch05_quantum_carriers.rs"
+rust_oracle: "code/rust/wdp/chapters/ch05_quantum_carriers.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"

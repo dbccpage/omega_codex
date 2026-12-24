@@ -20,7 +20,7 @@ lean_theorems:
   - "WitnessedDifference.PointedRelation.pointed_relation_independence"
   - "WitnessedDifference.PointedRelation.self_loop_countermodel"
   - "WitnessedDifference.PointedRelation.empty_two_countermodel"
-rust_oracle: "code/rust/src/wdp/chapters/ch01_admitted_cut.rs"
+rust_oracle: "code/rust/wdp/chapters/ch01_admitted_cut.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -31,10 +31,10 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # TFQ-0537 · Relatedness and distinctness of a pointed pair
 
-The [Atlas claim](../../../atlas/atlas_claim_ledger.md#tfq-0537) corresponds
+The [Atlas claim](../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#tfq-0537) corresponds
 to node TFQ-0537 in the [DAG JSON](../../derivation_dag.json). The archived
-source is WDP-CH01-P02 in the [claim ledger](../../../atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md)
-and [Chapter 1, §1.4](../../../atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/witnessed_difference_programme.md#chapter-01)
+source is WDP-CH01-P02 in the [claim ledger](../../../atlas/ANA-004-WDP/witnessed_difference_programme_claim_ledger.md)
+and [Chapter 1, §1.4](../../../atlas/ANA-004-WDP/paper.md#chapter-01)
 at Omega Codex revision `a3bf192c1471f4ac98f5b65a3b144a76bce3c269`.
 
 ## §1. Mathematical Statement
@@ -49,7 +49,7 @@ at Omega Codex revision `a3bf192c1471f4ac98f5b65a3b144a76bce3c269`.
 
 ## §2. Formal Proof Correspondence
 
-[Lean](../../../lean4/WitnessedDifference/PointedRelation.lean) packages these
+[Lean](../../../fm/lean/Math/WitnessedDifference/PointedRelation.lean) packages these
 three clauses as `pointed_relation_independence_fin`. The same module
 establishes the third clause separately as `irreflexive_related_implies_distinct`
 on any sort. It gives universe-polymorphic non-implications in
@@ -61,7 +61,7 @@ six declarations.
 
 ## §3. Computational Complexity / Mechanics
 
-[The Rust implementation](../../../code/rust/src/wdp/chapters/ch01_admitted_cut.rs)
+[The Rust implementation](../../../code/rust/wdp/chapters/ch01_admitted_cut.rs)
 runs the self-loop, the empty two-point relation, and an irreflexive related
 pair in `evaluate_ch01`. The [census test](../../../code/rust/tests/port/wdp/chapters.rs)
 in the `port_wdp` target runs those fixtures and enumerates all 4,674

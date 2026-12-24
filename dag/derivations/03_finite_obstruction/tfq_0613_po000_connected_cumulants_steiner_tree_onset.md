@@ -16,7 +16,7 @@ lean_theorems:
   - "ProjectionObstruction.Factorization.sum_of_two_equal_bounds"
   - "ProjectionObstruction.Factorization.two_site_rising"
   - "ProjectionObstruction.Factorization.connected_cumulant_steiner_onset_factor"
-rust_oracle: "code/rust/src/po/core_types.rs"
+rust_oracle: "code/rust/po/core_types.rs"
 test_tiers:
   unit: "code/rust/tests/port/po/unit.rs"
   integration: "code/rust/tests/port/po/integration.rs"
@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `03_finite_obstruction` | **Status**: `PROVED_LEAN`  
 > **UUID**: `12072112-5bb6-5903-81d2-abf785af6696`  
 > **Parent Derivation(s)**: TFQ-0600  
-> **Lean 4 Correspondence**: `ProjectionObstruction.Factorization.ShortTimeJets` (`lean4/ProjectionObstruction/Factorization/ShortTimeJets.lean`)  
+> **Lean 4 Correspondence**: `ProjectionObstruction.Factorization.ShortTimeJets` (`../../../fm/lean/Math/ProjectionObstruction/Factorization/ShortTimeJets.lean`)  
 > **Python Mechanization**: `code/python/src/po/core.py` (`solve_exact_l1_lp`)  
 
 ---
@@ -61,7 +61,7 @@ Verify the exact combinatorial jet normalization $\mathrm{jetFactor}\ L = 2^{L+1
 
 ### 2.1 Lean 4 Module
 - **Module**: `ProjectionObstruction.Factorization.ShortTimeJets`
-- **Source File**: `lean4/ProjectionObstruction/Factorization/ShortTimeJets.lean`
+- **Source File**: `../../../fm/lean/Math/ProjectionObstruction/Factorization/ShortTimeJets.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `ProjectionObstruction.Factorization.sum_of_two_equal_bounds`

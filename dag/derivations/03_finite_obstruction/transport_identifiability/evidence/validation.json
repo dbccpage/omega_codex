@@ -73,11 +73,11 @@
     "fm/lean/Math/WitnessedDifference/TransportIdentifiability.lean": "266160f8bf4a4cecbfcbe29416564fcb81c03e643d4443632e54f663fae1da57",
     "code/rust/checks/checks_g09/tests/test_transport_identifiability.rs": "bca6b16e6ed72e6269afb1af2a1a7faa4169ef652f036e5c94d39d1d91a0b2dc",
     "dag/derivation_dag.json": "2bb07e1ee56ea4a6196a16e6b9b01b8065742002fc2d5e15941f2b1c0c272b8f",
-    "atlas/atlas.md": "7c9a8fbfe50a3c43c4a04c903eb977974707dd6be8f9ca8b7f7cabe1727fb99c",
-    "atlas/atlas_claim_ledger.md": "6a74acd357da33684799361504a4895038e18dc93480f7f6304f73f6d0759bd7",
+    "atlas/documentation/claims_and_dag/atlas.md": "7c9a8fbfe50a3c43c4a04c903eb977974707dd6be8f9ca8b7f7cabe1727fb99c",
+    "atlas/documentation/claims_and_dag/atlas_claim_ledger.md": "6a74acd357da33684799361504a4895038e18dc93480f7f6304f73f6d0759bd7",
     "dag/derivations/03_finite_obstruction/transport_identifiability/README.md": "7eb5fb0bbbae6aa393dc5dfb1f472ec964fa5c9aa00ffb1326ac393ac6dd2a7a",
     "dag/derivations/03_finite_obstruction/der_9162_transport_identifiability.md": "deeb11faa4b12b4e27383a183cd85136e5fc5c81283bc49c51a3e06aab362a36",
-    "dag/derivations/03_finite_obstruction/transport_identifiability/lean.json": "a85e480378c7c78c3f5ba13b76cfe9d867498eaa9f0a5f87bb31ff4bd0989fad",
+    "dag/derivations/03_finite_obstruction/transport_identifiability/evidence/lean.json": "a85e480378c7c78c3f5ba13b76cfe9d867498eaa9f0a5f87bb31ff4bd0989fad",
     "dag/derivations/03_finite_obstruction/transport_identifiability/sources/manifest.json": "81cb5c8134729a7a9344b656361aab496aaa9fbba1483d81be8391e590f24f02"
   },
   "execution_hashes": {

@@ -38,10 +38,10 @@ lean_theorems:
   - "firstEdge_finds"
   - "firstEdge_is_pointing"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g09/tests/test_pointing_extraction_mutations.rs"
   - "code/rust/tests/spine/supply.rs"
-rust_oracle: "code/rust/src/spine/supply.rs"
+rust_oracle: "code/rust/math/information_theory/supply.rs"
 test_tiers:
   unit: "code/rust/tests/spine/supply.rs"
   integration: "code/rust/tests/spine/supply.rs"
@@ -56,7 +56,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 ### 1.1 Scope, source and layer
 
-Node `DER-402` (`POINTING-EXTRACTION-UNIQUE-CHOICE`), proposed bucket `DERIVED`, proposed status `LEAN4_AND_PYTHON_VERIFIED`, proposed DAG layer `1_PRE_SEAL_MARK_AND_TORSOR`. Proposed place in `docs/codex_spine.md`: rung 1 (Floor). Registered in `dag/derivation_dag.json` on 2026-11-12.
+Node `DER-402` (`POINTING-EXTRACTION-UNIQUE-CHOICE`), proposed bucket `DERIVED`, proposed status `LEAN4_AND_PYTHON_VERIFIED`, proposed DAG layer `1_PRE_SEAL_MARK_AND_TORSOR`. Proposed place in `../08_spine/codex_spine.md`: rung 1 (Floor). Registered in `dag/derivation_dag.json` on 2026-11-12.
 
 - **Result kind**: PRICED.
 - **Layer of the claim**: formal distinction. No operational specification and no performed witnessing is stated.
@@ -168,7 +168,7 @@ Allowed axioms for the module in the receipt: `Quot.sound`, `propext`. The recei
 
 - `scripts/check_primitive_difference.py --module WitnessedDifference.PointingExtraction`: builds the scoped Lean module with the pinned toolchain and records every theorem's axiom dependencies; it produces the receipt of §2.
 - `tests/test_pointing_extraction_mutations.py`: statement mutations of the Lean module; each mutant must fail to compile. Gated by `OMEGA_TEST_LEAN_MUTATIONS=1`. Run on 2026-11-12: the original compiles and every mutant fails.
-- Rust, finite instances only: `der_402` in `code/rust/src/spine/supply.rs`, tests `der_402_*`: `firstEdge` on every relation with at most 3 points under every enumeration order; one-occurrence quivers on at most 4 points; the `optR` and `getSome` construction on rows over at most 4 values. The equivalence with unique choice is over every type and is not mirrored. Run with `cargo test --test spine_supply`. On a finite carrier every relation is decidable, so these checks say nothing about the logical principles over arbitrary types; the Lean module is the derivation.
+- Rust, finite instances only: `der_402` in `code/rust/math/information_theory/supply.rs`, tests `der_402_*`: `firstEdge` on every relation with at most 3 points under every enumeration order; one-occurrence quivers on at most 4 points; the `optR` and `getSome` construction on rows over at most 4 values. The equivalence with unique choice is over every type and is not mirrored. Run with `cargo test --test spine_supply`. On a finite carrier every relation is decidable, so these checks say nothing about the logical principles over arbitrary types; the Lean module is the derivation.
 
 The Python checks use the standard library only. The Lean statements are checked by the Lean kernel; the Rust computations are exhaustive over the finite sets they state, in exact integer or Boolean arithmetic.
 

@@ -20,12 +20,12 @@ composition. Constrained observer descent builds a pointwise union when
 sections already agree, then checks target admissibility. Clock comparison
 instead allows a separate additive correction for each local reading scale.
 Pairwise solvability by independently chosen corrections supplies no agreement
-at the shared clock. Sources are [U0](../../../../lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean),
-[U0 registration](../../08_spine/unnamed_structure/record/REGISTRATION.md),
-[incidence identity](../../../../docs/incidence_identity.md),
+at the shared clock. Sources are [U0](../../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean),
+[U0 registration](../../08_spine/unnamed_structure/record/registration.md),
+[incidence identity](../../09_information/incidence_identity.md),
 [retention](../../../../lean4/WitnessedDifference/Observer.lean),
-[observer descent](../../../../lean4/WitnessedDifference/ObserverDescent.lean)
-and [finite contextual gluing](../../08_spine/unnamed_structure/record/C4/REPORT.md).
+[observer descent](../../../../fm/lean/Math/WitnessedDifference/ObserverDescent.lean)
+and [finite contextual gluing](../../08_spine/unnamed_structure/record/C4/report.md).
 
 ## The finite result
 
@@ -48,12 +48,12 @@ adding a common constant gives another potential. The finite proof takes
 each root path's existence in `Prop` and uses finite selection into `Prop`.
 Sources are [Succession](../../../../lean4/WitnessedDifference/Succession.lean),
 [root gauge normalization](../../../../lean4/WitnessedDifference/RootGaugeNormalization.lean)
-and [chapter 7](../../../../code/rust/src/wdp/chapters/ch07_duration_clocks.rs).
+and [chapter 7](../../../../code/rust/wdp/chapters/ch07_duration_clocks.rs).
 The existing observer holonomy criterion likewise glues root choices fixed by
 closed transports. For offset comparisons, transport is addition by the stored
 offset, and a rational translation fixes a reading exactly when it adds zero.
 The clock proof reuses the typed path duration laws directly.
-[Observer holonomy](../../../../lean4/WitnessedDifference/NaturalSectionHolonomy.lean#L257)
+[Observer holonomy](../../../../fm/lean/Math/WitnessedDifference/NaturalSectionHolonomy.lean#L257)
 
 An independent shift `k(v)` in the raw reading of each clock changes its
 offset to `d(a,b)+k(a)-k(b)` and the correction to `p(v)-k(v)`. Only the
@@ -84,8 +84,8 @@ the observer-window and local-clock construction as planned. A physical
 claim also needs a common invariant signal speed, a physically justified
 calibration and a Lorentzian interval law. Sources are
 [DER-53](../../../../dag/derivations/06_wdp/der_53_wdp_discrete_gauss_bonnet_and_regge_curvature_split.md),
-[its Lean statements](../../../../lean4/WitnessedDifference/DiscreteGaussBonnet.lean)
-and [IMG-02](../../../../atlas/atlas_claim_ledger.md#img-02).
+[its Lean statements](../../../../fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean)
+and [IMG-02](../../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#img-02).
 
 A **reference frame** would be a calibrated finite family of reference
 histories with a rule for assigning time and spatial coordinates to events.
@@ -119,8 +119,8 @@ with boundary and matter assumptions, and a clock and free-fall law tied to
 the resulting geometry. Those premises can be stated before any continuum
 reconstruction. Sources are
 [TFQ-0682](../../../../dag/derivations/03_finite_obstruction/tfq_0682_discrete_regge_bianchi_identity_and_flat_system.md),
-[chapter 16](../../../../code/rust/src/wdp/chapters/ch16_spatial_curvature.rs)
-and [IMG-08](../../../../atlas/atlas_claim_ledger.md#img-08).
+[chapter 16](../../../../code/rust/wdp/chapters/ch16_spatial_curvature.rs)
+and [IMG-08](../../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#img-08).
 
 ## Verification
 

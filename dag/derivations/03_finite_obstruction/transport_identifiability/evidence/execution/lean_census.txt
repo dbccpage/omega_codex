@@ -18,7 +18,7 @@ warning: function `gcd` is never used
 
 warning: `omega_codex_kernels` (lib) generated 1 warning
     Finished `dev` profile [unoptimized] target(s) in 0.21s
-     Running `code\rust\target\debug\check_primitive_difference.exe --module WitnessedDifference.TransportIdentifiability --receipt dag/derivations/03_finite_obstruction/transport_identifiability/lean.json`
+     Running `code\rust\target\debug\check_primitive_difference.exe --module WitnessedDifference.TransportIdentifiability --receipt dag/derivations/03_finite_obstruction/transport_identifiability/evidence/lean.json`
 {
   "verified": true,
   "source": "fm/lean/Math/WitnessedDifference/TransportIdentifiability.lean",

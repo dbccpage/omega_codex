@@ -33,10 +33,10 @@ lean_theorems:
   - "transfers_above_point_iff_entails_forces_singleton"
   - "predicate_carrier_instance"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g09/tests/test_horn_above_point_converse_mutations.rs"
   - "code/rust/tests/spine/supply.rs"
-rust_oracle: "code/rust/src/spine/supply.rs"
+rust_oracle: "code/rust/math/information_theory/supply.rs"
 test_tiers:
   unit: "code/rust/tests/spine/supply.rs"
   integration: "code/rust/tests/spine/supply.rs"
@@ -51,7 +51,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 ### 1.1 Scope, source and layer
 
-Node `DER-403` (`HORN-ABOVE-POINT-CONVERSE-EVERY-CARRIER`), proposed bucket `DERIVED`, proposed status `LEAN4_AND_PYTHON_VERIFIED`, proposed DAG layer `1_PRE_SEAL_MARK_AND_TORSOR`. Proposed place in `docs/codex_spine.md`: rung 2 (Distinction). Registered in `dag/derivation_dag.json` on 2026-11-12.
+Node `DER-403` (`HORN-ABOVE-POINT-CONVERSE-EVERY-CARRIER`), proposed bucket `DERIVED`, proposed status `LEAN4_AND_PYTHON_VERIFIED`, proposed DAG layer `1_PRE_SEAL_MARK_AND_TORSOR`. Proposed place in `../08_spine/codex_spine.md`: rung 2 (Distinction). Registered in `dag/derivation_dag.json` on 2026-11-12.
 
 - **Result kind**: DERIVED.
 - **Layer of the claim**: formal distinction. No operational specification and no performed witnessing is stated.
@@ -171,7 +171,7 @@ Allowed axioms for the module in the receipt: `Quot.sound`, `propext`. The recei
 
 - `scripts/check_primitive_difference.py --module WitnessedDifference.HornAbovePointConverse`: builds the scoped Lean module with the pinned toolchain and records every theorem's axiom dependencies; it produces the receipt of §2.
 - `tests/test_horn_above_point_converse_mutations.py`: statement mutations of the Lean module; each mutant must fail to compile. Gated by `OMEGA_TEST_LEAN_MUTATIONS=1`. Run on 2026-11-12: the original compiles and every mutant fails.
-- Rust, finite instances only: `der_403` in `code/rust/src/spine/supply.rs`, tests `der_403_*`: the 192-clause grammar (bodies as sets); for every single clause and every unordered pair of distinct clauses (18,528 sets) the search stops with at most 4 entries in at most 4 rounds, the bound 4 is attained, and it stops at a head exactly when the set transfers on the two-point carrier; for the same sets, transfer on the two-point carrier holds exactly when every model on 1, 2 and 3 points satisfies `r x x -> x = y`; tables stay below every model on at most 2 points. Sets of three or more clauses are not enumerated. Run with `cargo test --test spine_supply`. On a finite carrier every relation is decidable, so these checks say nothing about the logical principles over arbitrary types; the Lean module is the derivation.
+- Rust, finite instances only: `der_403` in `code/rust/math/information_theory/supply.rs`, tests `der_403_*`: the 192-clause grammar (bodies as sets); for every single clause and every unordered pair of distinct clauses (18,528 sets) the search stops with at most 4 entries in at most 4 rounds, the bound 4 is attained, and it stops at a head exactly when the set transfers on the two-point carrier; for the same sets, transfer on the two-point carrier holds exactly when every model on 1, 2 and 3 points satisfies `r x x -> x = y`; tables stay below every model on at most 2 points. Sets of three or more clauses are not enumerated. Run with `cargo test --test spine_supply`. On a finite carrier every relation is decidable, so these checks say nothing about the logical principles over arbitrary types; the Lean module is the derivation.
 
 The Python checks use the standard library only. The Lean statements are checked by the Lean kernel; the Rust computations are exhaustive over the finite sets they state, in exact integer or Boolean arithmetic.
 

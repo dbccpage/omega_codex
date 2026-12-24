@@ -33,7 +33,7 @@ The module also records complementary slackness for integer cochains and a suppl
 
 Expanding the determinant produces st − d² plus an additional quadratic term. For t > 0, multiplying the latter by t gives (xt − yd)² + y²(st − d²). Both summands are nonnegative, so the additional term is nonnegative. For t = 0 the determinant premise forces d = 0 and the additional term reduces to sy². Applying the determinant step inductively gives `cauchy_gap_nonneg` for cochains on a shared edge list.
 
-The active `cross_nonneg` has the same hypotheses and conclusion as its archived counterpart. The [Codex Lean receipt](../integration/evidence/lean_receipts/wdp_forced_sign_slackness_verification.json) records `propext` and `Quot.sound` for this declaration. The archived report additionally lists `Classical.choice`. [Lean source](../../../lean4/WitnessedDifference/ForcedSignSlackness.lean#L370)
+The active `cross_nonneg` has the same hypotheses and conclusion as its archived counterpart. The [Codex Lean receipt](../integration/evidence/lean_receipts/wdp_forced_sign_slackness_verification.json) records `propext` and `Quot.sound` for this declaration. The archived report additionally lists `Classical.choice`. [Lean source](../../../fm/lean/Math/WitnessedDifference/ForcedSignSlackness.lean#L370)
 
 ## §3. Computational Complexity / Mechanics
 

@@ -42,7 +42,7 @@ lean_theorems:
   - "pair2_mod"
   - "character2_is_bounded_pairing"
   - "index2_injective"
-rust_oracle: "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+rust_oracle: "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
 test_tiers:
   unit: null
   integration: "code/rust/checks/checks_g02/tests/test_lean_receipts.rs"
@@ -58,12 +58,12 @@ claim_hygiene: "STRICT_COMPLIANT"
 **Reading for presentations.** The finite group Z/N can be presented by its points or by its characters. This node states that the two presentations match exactly at the finite stage. Every additive map from the naturals into residues mod `N` is the pairing with one index, `x ↦ k x mod N` with `k` the value at 1, so characters are presented by indices below `N`, and distinct indices below `N` give distinct characters. In the other direction characters separate points: two residues below `N` on which every character agrees are equal. Sameness of two points is therefore decided by their character values, and sameness of two characters by their index. The same is stated for Z/N1 × Z/N2 with index pairs. What is not paid for is the target of a character: values are residues `j < N` standing for the turns `j/N`, and the circle itself is not constructed (owed in OWE-48). Surjectivity of the evaluation into the double dual is not stated.
 
 ### 1.1 Context & Scope
-This derivation manuscript records the formal statement, the Lean 4.33.0 correspondence, the executable checks and the falsification boundary for node `DER-174` (`FTC-FINITE-CYCLIC-PONTRYAGIN-DUALITY`), stage `08_finite_to_continuum`, DAG layer `3_FINITE_OBSTRUCTION_AND_GAUGE`, bucket `DERIVED`, status detail `LEAN4_AND_PYTHON_VERIFIED`. It belongs to rung 5 (Presentation) of `docs/codex_spine.md`. The module has no imports. It gives new statements for the finite stages 0 and 1 named in the node statement; residues are natural numbers with explicit bounds.
+This derivation manuscript records the formal statement, the Lean 4.33.0 correspondence, the executable checks and the falsification boundary for node `DER-174` (`FTC-FINITE-CYCLIC-PONTRYAGIN-DUALITY`), stage `08_finite_to_continuum`, DAG layer `3_FINITE_OBSTRUCTION_AND_GAUGE`, bucket `DERIVED`, status detail `LEAN4_AND_PYTHON_VERIFIED`. It belongs to rung 5 (Presentation) of `../08_spine/codex_spine.md`. The module has no imports. It gives new statements for the finite stages 0 and 1 named in the node statement; residues are natural numbers with explicit bounds.
 
 ### 1.2 Formal Mathematical Statement
 The node statement, as recorded in `dag/derivation_dag.json`:
 
-> In lean4/FiniteToContinuum/FiniteCyclicDuality.lean (new statements for the finite stages 0 and 1 of atlas/finite_to_continuum/code/pontryagin_duality.py and of atlas/finite_to_continuum/code/coda_2d_pontryagin.py, whose classes DiscreteLatticeFourier and Discrete2DTorusFourier loop without evaluating a character). A character of Z/N takes values in the turns j/N of the circle, written as the residue j < N; the circle is not constructed. The pairing pair N k x = k x mod N is bounded, symmetric, additive in each argument, invariant under reducing either argument mod N, and nondegenerate (pair_lt, pair_symm, pair_add_left, pair_add_right, pair_mod_left, pair_mod_right, pair_one, pair_period, nondegenerate). A character is an additive map Nat -> Z/N (structure Character); it kills the period, so it factors through Z/N (Character.period), and it equals pair N (chi 1), so the index map Z/N -> Hom(Z/N, Z/N) is an additive bijection (Character.map_zero, Character.eq_pair, character_is_index, index_injective, index_additive); characters separate points, i.e. the bidual evaluation is injective, its surjectivity is not stated (points_separated). For Z/N1 x Z/N2 the circle-valued pairing k1 x1/N1 + k2 x2/N2 mod 1, written as a residue mod N1 N2, restricts to each axis, is symmetric in index and point, nondegenerate and separates points (pair2_axis1, pair2_axis2, pair2_symm, nondegenerate2, points_separated2); every additive map on Nat x Nat that kills both periods is the pairing with an index pair, which may be reduced below the periods, every index pair gives such a character, and index pairs below the periods give distinct characters, so these characters correspond one to one to index pairs below the periods (split_axes, period_forces_multiple, character2_is_pairing, pair2_mod, character2_is_bounded_pairing, ofIndex2, index2_injective). Admissions: S0_lean_core_host; chosen carrier: residues as Nat with explicit bounds. OPEN/OWED, not carried: the circle group itself and characters valued in it (OWED OWE-48); finite abelian groups other than one or two cyclic factors.
+> In ../../../fm/lean/Math/FiniteToContinuum/FiniteCyclicDuality.lean (new statements for the finite stages 0 and 1 of atlas/finite_to_continuum/code/pontryagin_duality.py and of atlas/finite_to_continuum/code/coda_2d_pontryagin.py, whose classes DiscreteLatticeFourier and Discrete2DTorusFourier loop without evaluating a character). A character of Z/N takes values in the turns j/N of the circle, written as the residue j < N; the circle is not constructed. The pairing pair N k x = k x mod N is bounded, symmetric, additive in each argument, invariant under reducing either argument mod N, and nondegenerate (pair_lt, pair_symm, pair_add_left, pair_add_right, pair_mod_left, pair_mod_right, pair_one, pair_period, nondegenerate). A character is an additive map Nat -> Z/N (structure Character); it kills the period, so it factors through Z/N (Character.period), and it equals pair N (chi 1), so the index map Z/N -> Hom(Z/N, Z/N) is an additive bijection (Character.map_zero, Character.eq_pair, character_is_index, index_injective, index_additive); characters separate points, i.e. the bidual evaluation is injective, its surjectivity is not stated (points_separated). For Z/N1 x Z/N2 the circle-valued pairing k1 x1/N1 + k2 x2/N2 mod 1, written as a residue mod N1 N2, restricts to each axis, is symmetric in index and point, nondegenerate and separates points (pair2_axis1, pair2_axis2, pair2_symm, nondegenerate2, points_separated2); every additive map on Nat x Nat that kills both periods is the pairing with an index pair, which may be reduced below the periods, every index pair gives such a character, and index pairs below the periods give distinct characters, so these characters correspond one to one to index pairs below the periods (split_axes, period_forces_multiple, character2_is_pairing, pair2_mod, character2_is_bounded_pairing, ofIndex2, index2_injective). Admissions: S0_lean_core_host; chosen carrier: residues as Nat with explicit bounds. OPEN/OWED, not carried: the circle group itself and characters valued in it (OWED OWE-48); finite abelian groups other than one or two cyclic factors.
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: `S0_lean_core_host`
@@ -71,7 +71,7 @@ The node statement, as recorded in `dag/derivation_dag.json`:
 - **Carrier Domain**: Residues as `Nat` with explicit bounds; characters as maps on `Nat` (and `Nat × Nat`) that vanish on the periods, so that they factor through the finite groups (`Character.period`).
 
 ### 1.4 Governing Obligation
-Keep the 27 theorems of `FiniteToContinuum.FiniteCyclicDuality` (`lean4/FiniteToContinuum/FiniteCyclicDuality.lean`) checked by `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` against the receipt `dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_finite_cyclic_duality_verification.json`, with every axiom dependency inside the receipt's allowed set (`Quot.sound`, `propext`), no `sorry` and no `Classical.choice`.
+Keep the 27 theorems of `FiniteToContinuum.FiniteCyclicDuality` (`../../../fm/lean/Math/FiniteToContinuum/FiniteCyclicDuality.lean`) checked by `code/rust/checks/checks_g02/bin/check_primitive_difference.rs` against the receipt `dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_finite_cyclic_duality_verification.json`, with every axiom dependency inside the receipt's allowed set (`Quot.sound`, `propext`), no `sorry` and no `Classical.choice`.
 
 ### 1.5 Claim Hygiene Scope
 - **Kind of claim**: The node record and the Lean header do not name one of the four kinds (formal distinction, structural obstruction, operational specification, performed witnessing). Read by content, and this is a reading of this manuscript and not a recorded label: formal distinction on declared finite carriers, namely an exact correspondence between indices and additive maps and a separation statement. It is not an operational specification and not a performed witnessing. The DAG gives it `evidence_class` `FORMALLY_CORRESPONDENT`.
@@ -87,13 +87,13 @@ Keep the 27 theorems of `FiniteToContinuum.FiniteCyclicDuality` (`lean4/FiniteTo
 
 ### 2.1 Lean 4 Module
 - **Module**: `FiniteToContinuum.FiniteCyclicDuality`
-- **Source File**: `lean4/FiniteToContinuum/FiniteCyclicDuality.lean`
+- **Source File**: `../../../fm/lean/Math/FiniteToContinuum/FiniteCyclicDuality.lean`
 - **Verification Receipt**: `dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_finite_cyclic_duality_verification.json` (`verified`: true; `theorems_checked`: 27; toolchain `leanprover/lean4:v4.33.0`; `source_sha256`: `afd55be5b7fa846cd15327326f8c985352fb953b5de922ed4b6132ee400bca5f`)
 - **Direct imports recorded in the receipt**: none
 - **Legacy source and differences**: New statements for stages 0 and 1 of `atlas/finite_to_continuum/code/pontryagin_duality.py` and of `atlas/finite_to_continuum/code/coda_2d_pontryagin.py`; the node statement says the classes `DiscreteLatticeFourier` and `Discrete2DTorusFourier` there loop without evaluating a character. Those two Python files are not present at these paths in this checkout, so the comparison is taken from the node statement and the Lean header.
 
 ### 2.2 Primary Declarations & Theorems
-Main statements, quoted from `lean4/FiniteToContinuum/FiniteCyclicDuality.lean`; theorem statements have their line breaks collapsed and stop before the proof, definitions and structures are as written:
+Main statements, quoted from `../../../fm/lean/Math/FiniteToContinuum/FiniteCyclicDuality.lean`; theorem statements have their line breaks collapsed and stop before the proof, definitions and structures are as written:
 
 ```lean
 def pair (N k x : Nat) : Nat := (k * x) % N
@@ -160,7 +160,7 @@ The receipt `dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_f
 ## §3. Computational Complexity / Mechanics
 
 ### 3.1 Implementation
-- **Primary Rust Oracle / Check Program**: `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` (builds the scoped Lean module and takes the census of each theorem's axiom dependencies; it is the first entry of this node's `python_checks`)
+- **Primary Rust Oracle / Check Program**: `code/rust/checks/checks_g02/bin/check_primitive_difference.rs` (builds the scoped Lean module and takes the census of each theorem's axiom dependencies; it is the first entry of this node's `python_checks`)
 - **Second registered check**: `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs` (statement mutations of the Lean source that must fail to compile; gated by `OMEGA_TEST_LEAN_MUTATIONS=1`)
 - **Rust Kernel Workspace**: none bound to this node in the DAG record.
 - **Separate model of the mathematics**: the Rust kernels listed in the node's `artifacts.rust_modules` (finite checks only); the two checks above act on the Lean source.
@@ -176,7 +176,7 @@ All arithmetic is exact natural-number arithmetic with `%`. No floating point en
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-The node would be falsified by a Lean core derivation of `False` from the stated hypotheses, by a receipt whose `source_sha256` no longer matches `lean4/FiniteToContinuum/FiniteCyclicDuality.lean`, by an axiom outside `propext` and `Quot.sound` appearing in the census, or by one of the mutations of §4.2 compiling. A pair of distinct residues below `N` with equal pairings against every index would contradict `points_separated`.
+The node would be falsified by a Lean core derivation of `False` from the stated hypotheses, by a receipt whose `source_sha256` no longer matches `../../../fm/lean/Math/FiniteToContinuum/FiniteCyclicDuality.lean`, by an axiom outside `propext` and `Quot.sound` appearing in the census, or by one of the mutations of §4.2 compiling. A pair of distinct residues below `N` with equal pairings against every index would contradict `points_separated`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 - The module carries no negative fixture of its own; the bounds in `index_injective`, `points_separated`, `index2_injective` and `character2_is_bounded_pairing` are the hypotheses the mutations remove.
@@ -184,7 +184,7 @@ The node would be falsified by a Lean core derivation of `False` from the stated
 
 ### 4.3 Test Suite Integration
 - **Unit Tier**: none bound to this node.
-- **Integration Tier**: `code/rust/checks/checks_g02/tests/test_lean_receipts.rs` (every registered receipt matches its Lean source hash and schema; this module is registered in `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs`).
+- **Integration Tier**: `code/rust/checks/checks_g02/tests/test_lean_receipts.rs` (every registered receipt matches its Lean source hash and schema; this module is registered in `code/rust/checks/checks_g02/bin/check_primitive_difference.rs`).
 - **End-to-End Tier**: none bound to this node.
 - **Mutation Tier**: `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`
 

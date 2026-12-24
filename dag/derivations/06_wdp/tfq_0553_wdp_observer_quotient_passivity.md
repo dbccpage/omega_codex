@@ -15,7 +15,7 @@ lean_module: "WitnessedDifference.ObserverResolution"
 lean_theorems:
   - "WitnessedDifference.ObserverResolution.grammar_resolution_bound"
   - "WitnessedDifference.ObserverResolution.declared_family_order"
-rust_oracle: "code/rust/src/wdp/chapters/ch10_layered_observer.rs"
+rust_oracle: "code/rust/wdp/chapters/ch10_layered_observer.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"

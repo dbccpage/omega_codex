@@ -19,7 +19,7 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch4.readout_quadratic_phase_invariant"
   - "WitnessedDifference.WdpBatch4.gintPow34_mod5"
   - "WitnessedDifference.WdpBatch4.gintPow34_im_ne_zero"
-rust_oracle: "code/rust/src/wdp/quantum_foundations.rs"
+rust_oracle: "code/rust/wdp/quantum_foundations.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/modules.rs"
   integration: "code/rust/tests/port/wdp.rs"

@@ -1,4 +1,4 @@
-dag/derivations/06_wdp/lggr_cochain_recovery/CochainRecovery.lean:21:4: error: Type mismatch: After simplification, term
+fm/lean/Derivations/Studies/N06Wdp/LggrCochainRecovery/CochainRecovery.lean:21:4: error: Type mismatch: After simplification, term
   cert
  has type
   1 ≤
@@ -10,7 +10,7 @@ but is expected to have type
     (if x1 - x0 ≤ 1 then 1 - (x1 - x0) else -(1 - (x1 - x0))) +
       ((if x2 - x1 ≤ 1 then 1 - (x2 - x1) else -(1 - (x2 - x1))) +
         if x2 - x0 ≤ 1 then 1 - (x2 - x0) else -(1 - (x2 - x0)))
-dag/derivations/06_wdp/lggr_cochain_recovery/CochainRecovery.lean:44:6: error: Type mismatch: After simplification, term
+fm/lean/Derivations/Studies/N06Wdp/LggrCochainRecovery/CochainRecovery.lean:44:6: error: Type mismatch: After simplification, term
   lb
  has type
   (if h1 + (h2 + h3) < 0 then -(h1 + (h2 + h3)) else h1 + (h2 + h3)) ≤

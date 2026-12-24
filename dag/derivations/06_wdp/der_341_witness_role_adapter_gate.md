@@ -12,7 +12,7 @@ lean_theorems:
   - "same_role_passes_gate"
   - "cross_role_passes_gate_iff_declared"
   - "undeclared_cross_role_refuses"
-rust_oracle: "code/rust/src/wdp/chapters/ch02_residuals_witness.rs"
+rust_oracle: "code/rust/wdp/chapters/ch02_residuals_witness.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -23,11 +23,11 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-341 · Adapter gate for the seven Rust witness tags
 
-The [Atlas claim](../../../atlas/atlas_claim_ledger.md#der-341)
+The [Atlas claim](../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#der-341)
 corresponds to DER-341 in the [DAG JSON](../../derivation_dag.json).
 Its source is WDP-CH02-P01 in the
-[archived ledger](../../../atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md)
-and [Chapter 2, §2.2](../../../atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/witnessed_difference_programme.md#chapter-02)
+[archived ledger](../../../atlas/ANA-004-WDP/witnessed_difference_programme_claim_ledger.md)
+and [Chapter 2, §2.2](../../../atlas/ANA-004-WDP/paper.md#chapter-02)
 at Omega Codex revision `a3bf192c1471f4ac98f5b65a3b144a76bce3c269`.
 The archive supplies the nominal adapter rule. The reconstruction fixes the
 carrier to the Rust tags. TFQ-0539 retains its existing retention and refusal
@@ -55,7 +55,7 @@ records `propext` for all three theorems.
 
 ## §3. Computational Complexity / Mechanics
 
-The [Rust gate](../../../code/rust/src/wdp/chapters/ch02_residuals_witness.rs)
+The [Rust gate](../../../code/rust/wdp/chapters/ch02_residuals_witness.rs)
 returns the original token for an equal target. For unequal tags it searches
 the declared names by exact string equality. Each of the seven uppercase tag
 names is distinct and contains no underscores. The prefix and the `_TO_`

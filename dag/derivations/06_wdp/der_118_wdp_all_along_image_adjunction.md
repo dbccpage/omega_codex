@@ -32,7 +32,7 @@ lean_theorems:
   - "offImage_vacuous"
   - "mixed_fiber_exact_fails"
   - "disjunction_not_distributed"
-rust_oracle: "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+rust_oracle: "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
 test_tiers:
   unit: null
   integration: "code/rust/checks/checks_g02/tests/test_lean_receipts.rs"
@@ -48,7 +48,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 **Reading for presentations.** A report map `q : X → Y` presents each state `x` by its report `q x`, and several states may share one report. Given a predicate `A` on states, `allAlong q A y` says that `A` holds at every state reported as `y`; it is the greatest predicate on reports that is sound for `A`. This node states when the presentation decides `A`: the exact form `allAlong q A (q x) ↔ A x` holds for all `x` exactly when `A` is constant on the fibres of `q` (`PropFiberConstant`). When a fibre is mixed, the price of working on reports is stated too: only the sound part survives, and it is false at the report of a mixed fibre even for a state where `A` holds. Reporting in two stages `r ∘ q` gives the same predicate as reporting once and then again. Off the image of `q` the predicate holds vacuously, so it says nothing about a report that no state produces.
 
 ### 1.1 Context & Scope
-This derivation manuscript records the formal statement, the Lean 4.33.0 correspondence, the executable checks and the falsification boundary for node `DER-118` (`WDP-ALL-ALONG-IMAGE-ADJUNCTION`), stage `06_wdp`, DAG layer `6_WDP_CANONICAL_CHAPTER`, bucket `DERIVED`, status detail `LEAN4_AND_PYTHON_VERIFIED`. It belongs to rung 5 (Presentation) of `docs/codex_spine.md`. The module imports `WitnessedDifference.Descent` and uses its `FiberConstant` in one bridge theorem. It is an order-theoretic statement about predicates along a given map; the Lean header states that it carries no authority, permission or institutional reading.
+This derivation manuscript records the formal statement, the Lean 4.33.0 correspondence, the executable checks and the falsification boundary for node `DER-118` (`WDP-ALL-ALONG-IMAGE-ADJUNCTION`), stage `06_wdp`, DAG layer `6_WDP_CANONICAL_CHAPTER`, bucket `DERIVED`, status detail `LEAN4_AND_PYTHON_VERIFIED`. It belongs to rung 5 (Presentation) of `../08_spine/codex_spine.md`. The module imports `WitnessedDifference.Descent` and uses its `FiberConstant` in one bridge theorem. It is an order-theoretic statement about predicates along a given map; the Lean header states that it carries no authority, permission or institutional reading.
 
 ### 1.2 Formal Mathematical Statement
 The node statement, as recorded in `dag/derivation_dag.json`:
@@ -61,7 +61,7 @@ The node statement, as recorded in `dag/derivation_dag.json`:
 - **Carrier Domain**: Arbitrary types `X : Type u`, `Y : Type v`, `Z : Type w`. Fixtures: `onePoint : Unit → Bool` and `collapse : Bool → Unit`.
 
 ### 1.4 Governing Obligation
-Keep the 12 theorems of `WitnessedDifference.UniversalImageDescent` (`fm/lean/Math/WitnessedDifference/UniversalImageDescent.lean`) checked by `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` against the receipt `dag/derivations/06_wdp/evidence/lean_receipts/wdp_universal_image_descent_verification.json`, with every axiom dependency inside the receipt's allowed set (`Quot.sound`, `propext`), no `sorry` and no `Classical.choice`.
+Keep the 12 theorems of `WitnessedDifference.UniversalImageDescent` (`fm/lean/Math/WitnessedDifference/UniversalImageDescent.lean`) checked by `code/rust/checks/checks_g02/bin/check_primitive_difference.rs` against the receipt `dag/derivations/06_wdp/evidence/lean_receipts/wdp_universal_image_descent_verification.json`, with every axiom dependency inside the receipt's allowed set (`Quot.sound`, `propext`), no `sorry` and no `Classical.choice`.
 
 ### 1.5 Claim Hygiene Scope
 - **Kind of claim**: Formal distinction, as named in the Lean header and the node statement. The mixed-fibre obstruction in general form is cited from `ZeroEquivalence.unary_no_factor_of_witness` and is not restated here; what is carried is its effect on `allAlong` in one fixture. Not an operational specification and not a performed witnessing.
@@ -126,7 +126,7 @@ The receipt `dag/derivations/06_wdp/evidence/lean_receipts/wdp_universal_image_d
 ## §3. Computational Complexity / Mechanics
 
 ### 3.1 Implementation
-- **Primary Rust Oracle / Check Program**: `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` (builds the scoped Lean module and takes the census of each theorem's axiom dependencies; it is the first entry of this node's `python_checks`)
+- **Primary Rust Oracle / Check Program**: `code/rust/checks/checks_g02/bin/check_primitive_difference.rs` (builds the scoped Lean module and takes the census of each theorem's axiom dependencies; it is the first entry of this node's `python_checks`)
 - **Second registered check**: `code/rust/checks/checks_g10/tests/test_universal_image_descent_mutations.rs` (statement mutations of the Lean source that must fail to compile; gated by `OMEGA_TEST_LEAN_MUTATIONS=1`)
 - **Rust Kernel Workspace**: none bound to this node in the DAG record.
 - **Separate model of the mathematics**: the Rust kernels listed in the node's `artifacts.rust_modules` (finite checks only); the two checks above act on the Lean source.
@@ -152,7 +152,7 @@ The node would be falsified by a Lean core derivation of `False` from the stated
 
 ### 4.3 Test Suite Integration
 - **Unit Tier**: none bound to this node.
-- **Integration Tier**: `code/rust/checks/checks_g02/tests/test_lean_receipts.rs` (every registered receipt matches its Lean source hash and schema; this module is registered in `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs`).
+- **Integration Tier**: `code/rust/checks/checks_g02/tests/test_lean_receipts.rs` (every registered receipt matches its Lean source hash and schema; this module is registered in `code/rust/checks/checks_g02/bin/check_primitive_difference.rs`).
 - **End-to-End Tier**: none bound to this node.
 - **Mutation Tier**: `code/rust/checks/checks_g10/tests/test_universal_image_descent_mutations.rs`
 

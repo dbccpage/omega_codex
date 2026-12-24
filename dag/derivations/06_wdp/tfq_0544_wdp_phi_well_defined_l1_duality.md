@@ -17,7 +17,7 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch4.dual_pairing_coboundary_invariant"
   - "WitnessedDifference.WdpBatch4.weighted_l1_weak_duality_triangle"
   - "WitnessedDifference.WdpBatch4.certified_primal_dual_optimality"
-rust_oracle: "code/rust/src/wdp/obstruction.rs"
+rust_oracle: "code/rust/wdp/obstruction.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"

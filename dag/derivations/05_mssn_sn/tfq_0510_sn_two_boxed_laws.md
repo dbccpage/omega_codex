@@ -42,7 +42,7 @@ In accordance with strict constructive principles:
 - `missing obligation: no Lean statement of the boxed laws; they are declared design rules`
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- `education/003_mssn/code/rust/src/obstruction_detector.rs::evaluate_two_boxed_laws_gate` (private upstream source, not in this repository)
+- `../../../atlas/ANA-000-ONE-ALEPH/code/rust/src/obstruction_detector.rs::evaluate_two_boxed_laws_gate` (private upstream source, not in this repository)
 
 ---
 

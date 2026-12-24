@@ -1,7 +1,7 @@
 [
   {
     "name": "autop_s1",
-    "output": "execution/autop_s1.txt",
+    "output": "autop_s1.txt",
     "exit_code": 0,
     "command": [
       "cargo",
@@ -18,7 +18,7 @@
   },
   {
     "name": "autop_s2",
-    "output": "execution/autop_s2.txt",
+    "output": "autop_s2.txt",
     "exit_code": 0,
     "command": [
       "cargo",
@@ -33,7 +33,7 @@
   },
   {
     "name": "autop_s3",
-    "output": "execution/autop_s3.txt",
+    "output": "autop_s3.txt",
     "exit_code": 0,
     "command": [
       "cargo",
@@ -53,7 +53,7 @@
   },
   {
     "name": "atpu_s4",
-    "output": "execution/atpu_s4.txt",
+    "output": "atpu_s4.txt",
     "exit_code": 101,
     "command": [
       "cargo",

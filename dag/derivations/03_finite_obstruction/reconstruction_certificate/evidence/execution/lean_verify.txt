@@ -137,4 +137,4 @@
   },
   "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim."
 }
-Verified reviewed receipt: C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\dag/derivations/03_finite_obstruction/reconstruction_certificate/lean.json
+Verified reviewed receipt: C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\dag/derivations/03_finite_obstruction/reconstruction_certificate/evidence/lean.json

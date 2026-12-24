@@ -29,7 +29,7 @@ lean_theorems:
   - "persistent_separation_iff_requirement_cover"
   - "empty_tuple_separates_no_distinct_pair"
   - "unary_witness_only_separates_pairs_touching_its_datum"
-rust_oracle: "code/rust/src/wdp_genesis_bridges/context_floor.rs"
+rust_oracle: "code/rust/wdp/genesis_bridges/context_floor.rs"
 test_tiers:
   unit: "code/rust/tests/port/genesis_bridges.rs"
   integration: "code/rust/tests/port/genesis_bridges.rs"
@@ -92,7 +92,7 @@ All declarations in `WitnessedDifference.PrimitiveContextFloor` are compiled und
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/genesis_bridges/context_floor.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

@@ -40,7 +40,7 @@ warning: `omega_codex_kernels` (lib) generated 1 warning
     "propext"
   ],
   "dependencies": {
-Verified reviewed receipt: C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\dag/derivations/03_finite_obstruction/transport_identifiability/lean.json
+Verified reviewed receipt: C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\dag/derivations/03_finite_obstruction/transport_identifiability/evidence/lean.json
     "rotation_ext": [
       "propext",
       "Quot.sound"

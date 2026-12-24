@@ -15,7 +15,7 @@ lean_module: "WitnessedDifference.ProtectedCharacterQuotient"
 lean_theorems:
   - "WitnessedDifference.ProtectedCharacterQuotient.subgroup_le_doubleAnnihilator"
   - "WitnessedDifference.ProtectedCharacterQuotient.character_vanishes_closure_iff"
-rust_oracle: "code/rust/src/wdp_genesis_bridges/character_quotient.rs"
+rust_oracle: "code/rust/wdp/genesis_bridges/character_quotient.rs"
 test_tiers:
   unit: "code/rust/tests/port/genesis_bridges.rs"
   integration: "code/rust/tests/port/genesis_bridges.rs"

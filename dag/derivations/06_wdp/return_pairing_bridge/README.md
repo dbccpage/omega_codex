@@ -5,7 +5,7 @@ are [DER-9144, paired repair minima](../paired_cycle_repair/README.md),
 [DER-9145, four-return Parseval](../four_return_repair/README.md),
 [DER-9147, exact four-step orbit](../return_orbit/README.md),
 [DER-9203, resolved repair capacity](../resolved_repair_capacity/README.md)
-and [DER-263, Gaussian-integer norm descent](../../../../lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean).
+and [DER-263, Gaussian-integer norm descent](../../../../fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean).
 The constructed order uses the attained case from this campaign's
 [DER-9151](../paired_partner_return/README.md). The inherited results supply
 the minimum-repair comparison and the Gaussian-integer descent criterion.
@@ -61,7 +61,7 @@ or carrier selection open.
 
 ## Checks
 
-The [Lean module](../../../../lean4/WitnessedDifference/ReturnPairingBridge.lean)
+The [Lean module](../../../../fm/lean/Math/WitnessedDifference/ReturnPairingBridge.lean)
 checks eleven public theorems. `returnRow_advances_by_turn` is axiom-free.
 The three charge results, the common staging theorem, the constructed
 return theorem, the three anchor results, and the two Gaussian-rational
@@ -83,7 +83,7 @@ lake env lean fm/lean/Math/WitnessedDifference/ReturnPairingBridge.lean
 cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_return_pairing_bridge
 ```
 
-[Atlas](../../../../atlas/atlas_claim_ledger.md#der-9153) · [DAG](../../../derivation_dag.json) · [Lean](../../../../lean4/WitnessedDifference/ReturnPairingBridge.lean) · [Lean receipt](evidence/lean.json) · [Rust](../../../../code/rust/checks/checks_g09/tests/test_return_pairing_bridge.rs).
+[Atlas](../../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#der-9153) · [DAG](../../../derivation_dag.json) · [Lean](../../../../fm/lean/Math/WitnessedDifference/ReturnPairingBridge.lean) · [Lean receipt](evidence/lean.json) · [Rust](../../../../code/rust/checks/checks_g09/tests/test_return_pairing_bridge.rs).
 
 ## Model review
 

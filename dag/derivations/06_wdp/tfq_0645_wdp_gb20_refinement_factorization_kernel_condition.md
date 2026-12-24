@@ -16,7 +16,7 @@ lean_module: "WitnessedDifference.RefinementFactorization"
 lean_theorems:
   - "WitnessedDifference.RefinementFactorization.factorization_requires_kernel"
   - "WitnessedDifference.RefinementFactorization.section_factorization"
-rust_oracle: "code/rust/src/wdp_genesis_bridges/refinement_factorization.rs"
+rust_oracle: "code/rust/wdp/genesis_bridges/refinement_factorization.rs"
 test_tiers:
   unit: "code/rust/tests/port/genesis_bridges.rs"
   integration: "code/rust/tests/port/genesis_bridges.rs"

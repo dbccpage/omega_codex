@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `3f03057e-bd13-5754-aeb9-42600618b27d`  
 > **Parent Derivation(s)**: TFQ-0669  
-> **Lean 4 Correspondence**: `WitnessedDifference.ComplexTensorBalancing` (`fm/lean/ComplexTensorBalancing.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.ComplexTensorBalancing` (`fm/lean/Math/Tensor/ComplexTensorBalancing.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/complex_balancing.py`  
 
 ---
@@ -61,7 +61,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.ComplexTensorBalancing`
-- **Source File**: `fm/lean/ComplexTensorBalancing.lean`
+- **Source File**: `fm/lean/Math/Tensor/ComplexTensorBalancing.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.ComplexTensorBalancing.balance_section`

@@ -17,7 +17,7 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch2.degree_k_window_exact_and_bounded"
   - "WitnessedDifference.WdpBatch2.finite_graph_divergence_sum_zero"
   - "WitnessedDifference.WdpBatch2.rp2_no_integral_repair_for_single_triangle"
-rust_oracle: "code/rust/src/wdp/cochains.rs"
+rust_oracle: "code/rust/wdp/cochains.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"

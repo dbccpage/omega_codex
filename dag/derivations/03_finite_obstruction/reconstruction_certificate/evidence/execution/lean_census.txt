@@ -23,7 +23,7 @@ warning: `omega_codex_kernels` (lib) generated 1 warning
    Compiling checks_g05 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\code\rust\checks\checks_g05)
    Compiling checks_g02 v0.1.0 (C:\Users\a343o\.codex\worktrees\omega-architecture-review\omega_codex\code\rust\checks\checks_g02)
     Finished `dev` profile [unoptimized] target(s) in 35.44s
-     Running `code\rust\target\debug\check_primitive_difference.exe --module WitnessedDifference.ReconstructionCertificate --receipt dag/derivations/03_finite_obstruction/reconstruction_certificate/lean.json`
+     Running `code\rust\target\debug\check_primitive_difference.exe --module WitnessedDifference.ReconstructionCertificate --receipt dag/derivations/03_finite_obstruction/reconstruction_certificate/evidence/lean.json`
 {
   "verified": true,
   "source": "fm/lean/Math/WitnessedDifference/ReconstructionCertificate.lean",

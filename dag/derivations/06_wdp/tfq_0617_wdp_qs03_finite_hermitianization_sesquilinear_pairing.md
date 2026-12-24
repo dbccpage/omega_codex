@@ -16,7 +16,7 @@ lean_module: "WitnessedDifference.FiniteHermitianization"
 lean_theorems:
   - "WitnessedDifference.FiniteHermitianization.hermitian_conjugate_symmetry"
   - "WitnessedDifference.FiniteHermitianization.hermitian_radical_iff_form_radical"
-rust_oracle: "code/rust/src/wdp_quantum_supplements/small_checks.rs"
+rust_oracle: "code/rust/sciences/physics/quantum_physics/supplements/small_checks.rs"
 test_tiers:
   unit: "code/rust/tests/port/quantum_supplements.rs"
   integration: "code/rust/tests/port/quantum_supplements.rs"

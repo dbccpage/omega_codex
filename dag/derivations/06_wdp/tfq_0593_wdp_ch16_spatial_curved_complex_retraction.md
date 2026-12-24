@@ -15,7 +15,7 @@ lean_module: "WitnessedDifference.Descent"
 lean_theorems:
   - "WitnessedDifference.Descent.function_descends_iff_fiber_constant"
   - "WitnessedDifference.Descent.obstruction_empty_iff_factors"
-rust_oracle: "code/rust/src/wdp/chapters/ch16_spatial_curvature.rs"
+rust_oracle: "code/rust/wdp/chapters/ch16_spatial_curvature.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"

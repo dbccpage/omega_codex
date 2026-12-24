@@ -4,7 +4,7 @@
   "omega_base": "e0783debb165836e5783b1e567ae046e5075ca70",
   "integrated_main": "9a620f238297f02bc03b96c72775a26ddec8db12",
   "executed_commit": "dbf2a57f018681e45b9e9a05c3e04ca92c3418a6",
-  "receipt": "docs/gated_execution_receipts/current/test_lggr_cochain_recovery.json",
+  "receipt": "../../../integration/verification/evidence/gated_execution_receipts/current/test_lggr_cochain_recovery.json",
   "result": "PASS",
   "native_tests": {
     "run": 2,
@@ -142,5 +142,5 @@
     }
   ],
   "lggr_deletion_enabled": false,
-  "previous_receipt": "docs/gated_execution_receipts/test_lggr_cochain_recovery.json"
+  "previous_receipt": "../../../integration/verification/evidence/gated_execution_receipts/test_lggr_cochain_recovery.json"
 }

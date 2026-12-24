@@ -40,7 +40,7 @@ lean_theorems:
   - "comparison_surjective"
   - "comparison_unique"
   - "quotient_is_observable"
-rust_oracle: "code/rust/src/presentation/observers/behavioral.rs"
+rust_oracle: "code/rust/presentation/observers/behavioral.rs"
 test_tiers:
   unit: "code/rust/tests/presentation/observers.rs"
   integration: "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
@@ -54,7 +54,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope
-This node traces the greatest behavioral congruence and minimal quotient of the exact-readout case of WDP-CH03-O01. [Archived Appendix I.1](../../../atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/witnessed_difference_programme.md#i1-greatest-behavioral-congruence-and-minimal-quotient)
+This node traces the greatest behavioral congruence and minimal quotient of the exact-readout case of WDP-CH03-O01. [Archived Appendix I.1](../../../atlas/ANA-004-WDP/paper.md#i1-greatest-behavioral-congruence-and-minimal-quotient)
 
 ### 1.2 Formal Mathematical Statement
 For total labelled actions and exact readout equality, BehavioralEq is the greatest readout-respecting action-invariant relation. Bounded word agreement equals BehavioralEq at any supplied stable depth. The behavioral quotient preserves word readouts, is observable, and receives a unique surjective comparison preserving readouts and actions from every compatible quotient of the same machine. This covers the greatest-relation and minimal-quotient clauses of WDP-CH03-O01. The finite termination bound and the two-machine classification by quotient isomorphism are separate Lean obligations.
@@ -105,7 +105,7 @@ The [Lean verification receipt](evidence/lean_receipts/wdp_behavioral_quotient_v
 ## §3. Computational Complexity / Mechanics
 
 ### 3.1 Implementation
-[The Rust Moore machine](../../../code/rust/src/presentation/observers/behavioral.rs) uses exact readouts and dense deterministic transition tables. It constructs the stable partition, quotient and comparison map.
+[The Rust Moore machine](../../../code/rust/presentation/observers/behavioral.rs) uses exact readouts and dense deterministic transition tables. It constructs the stable partition, quotient and comparison map.
 
 ### 3.2 Algorithmic Complexity
 Each implemented round groups states by their exact readout and the blocks of their successors under the supplied contexts. Strict refinements in the finite Rust table can only increase the block count. The Lean stabilization-correctness theorem takes one-step stability as a premise.

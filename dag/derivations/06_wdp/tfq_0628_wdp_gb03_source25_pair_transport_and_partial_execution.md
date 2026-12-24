@@ -16,7 +16,7 @@ lean_module: "WitnessedDifference.Source25PairTransport"
 lean_theorems:
   - "WitnessedDifference.Source25PairTransport.sum_congr"
   - "WitnessedDifference.Source25PairTransport.sum_add"
-rust_oracle: "code/rust/src/wdp_genesis_bridges/source25_transport.rs"
+rust_oracle: "code/rust/wdp/genesis_bridges/source25_transport.rs"
 test_tiers:
   unit: "code/rust/tests/port/genesis_bridges.rs"
   integration: "code/rust/tests/port/genesis_bridges.rs"

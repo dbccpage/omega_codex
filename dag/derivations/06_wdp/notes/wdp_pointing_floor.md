@@ -1,20 +1,20 @@
 # The pointing floor: what one supplied pair, or one supplied token, already gives
 
 Module: `fm/lean/Math/WitnessedDifference/PointingFloor.lean`, DAG node DER-331.
-Receipt: `dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_pointing_floor_verification.json` (41 theorems; 29 use no axiom, 12 use
+Receipt: `dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_pointing_floor_verification.json` (41 theorems; 29 use no axiom, 12 use
 `propext` only, all of those through `decide` on `Fin 2` or `Fin 3` or through `D_iff_ne`).
 The checker's allowed set for this module is `propext` alone, so a later use of `Quot.sound`
 fails the receipt.
 Mutations: `code/rust/checks/checks_g08/tests/test_pointing_floor_mutations.rs` (37 statement mutants that must fail to
 compile; each mutated statement is also refuted inside the mutant by a named counterexample,
 and a witness that uses a placeholder is rejected).
-Finite check: `code/rust/checks/checks_g07/src/bin/check_pointing_floor.rs`, label FINITE_COMPUTATION, with
+Finite check: `code/rust/checks/checks_g07/bin/check_pointing_floor.rs`, label FINITE_COMPUTATION, with
 `code/rust/checks/checks_g07/tests/test_check_pointing_floor.rs`. It enumerates relations, maps, quivers and partner maps
 on carriers of size at most 3 in Rust, independently of Lean.
 
 Source: sections C, D and F of `lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean` and
 its statement `k5_padoa`, the check file of
-`dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md` (2026-11-11, on main since
+`dag/derivations/01_pregenesis/involution_primitive_wir_primitive_answer_fable.md` (2026-11-11, on main since
 PR #56, reviewed in PR #58). No legacy Lean is reconstructed in this node.
 
 ## What the node says

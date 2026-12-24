@@ -14,7 +14,7 @@ ledger_rows:
 lean_module: "WitnessedDifference.WdpBatch7"
 lean_theorems:
   - "WitnessedDifference.WdpBatch7.sealed_terminal_clauses_a_to_f_bundle"
-rust_oracle: "code/rust/src/wdp/genesis_and_sn.rs"
+rust_oracle: "code/rust/wdp/genesis_and_sn.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/modules.rs"
   integration: "code/rust/tests/port/wdp.rs"

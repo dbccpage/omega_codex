@@ -33,7 +33,7 @@ lean_theorems:
   - "matrix_operator_equals_fiber_operator"
   - "all_declared_steps_preserved_and_reflected"
   - "every_partial_run_and_paid_trace_preserved"
-rust_oracle: "code/rust/src/wdp_genesis_bridges/source25_transport.rs"
+rust_oracle: "code/rust/wdp/genesis_bridges/source25_transport.rs"
 test_tiers:
   unit: "code/rust/tests/port/genesis_bridges.rs"
   integration: "code/rust/tests/port/genesis_bridges.rs"
@@ -95,7 +95,7 @@ All declarations in `WitnessedDifference.Source25PairTransport` are compiled und
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/genesis_bridges/source25_transport.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

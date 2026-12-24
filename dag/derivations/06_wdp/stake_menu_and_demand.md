@@ -16,4 +16,4 @@ DER-16039 addresses OWE-23, OWE-25 and OWE-39. The source is the second stake me
 
 **OWE-39.** Demand inspects increasing pairs. A stake constant on those pairs transports demand in both directions. The stake assigning Apart when `i < j` and Free otherwise meets this condition and violates uniformity on distinct ordered pairs. Thus the implication from transport for every isomorphism to full uniformity is false.
 
-[Lean statements](../../../lean4/WitnessedDifference/StakeMenuTransport.lean) · [Lean receipt](evidence/lean_receipts/stake_menu_transport_verification.json) · [Rust controls](../../../code/rust/src/checks/checks_g07/src/bin/check_obligation_models.rs)
+[Lean statements](../../../lean4/WitnessedDifference/StakeMenuTransport.lean) · [Lean receipt](evidence/lean_receipts/stake_menu_transport_verification.json) · [Rust controls](../../../code/rust/checks/checks_g07/bin/check_obligation_models.rs)

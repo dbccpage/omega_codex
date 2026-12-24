@@ -3,7 +3,7 @@
 Module: `fm/lean/Math/WitnessedDifference/RelativeHolonomyBridge.lean`, DAG node DER-195.
 Receipt: `dag/derivations/integration/evidence/lean_receipts/wdp_relative_holonomy_bridge_verification.json` (43 theorems; axioms used
 are `propext` and `Quot.sound` only).
-Finite check: `code/rust/checks/checks_g05/src/bin/check_relative_holonomy_bridge.rs`, label FINITE_COMPUTATION.
+Finite check: `code/rust/checks/checks_g05/bin/check_relative_holonomy_bridge.rs`, label FINITE_COMPUTATION.
 
 This is the second slice of the study "Three action principles, one witness?"
 (2026-11-11). The first slice, `RelativePhaseWitness` (DER-173), states cost bounds and

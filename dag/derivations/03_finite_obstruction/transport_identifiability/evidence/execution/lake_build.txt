@@ -580,21 +580,21 @@ info: fm/lean/Math/WitnessedDifference/NativeFutureCompression.lean:479:0: 'Witn
 info: fm/lean/Math/WitnessedDifference/NativeFutureCompression.lean:480:0: 'WitnessedDifference.NativeFutureCompression.occurrence_count_composes' depends on axioms: [propext]
 info: fm/lean/Math/WitnessedDifference/NativeFutureCompression.lean:481:0: 'WitnessedDifference.NativeFutureCompression.horizon_two_composition_bound' depends on axioms: [propext, Quot.sound]
 ℹ [173/389] Replayed research.unnamed_structure.C2.UnnamedStructure
-info: research/unnamed_structure/C2/UnnamedStructure.lean:366:0: 'Unnamed.occurrence_forgets_labels' depends on axioms: [Quot.sound]
-info: research/unnamed_structure/C2/UnnamedStructure.lean:367:0: 'Unnamed.occurrence_iff_ends' does not depend on any axioms
-info: research/unnamed_structure/C2/UnnamedStructure.lean:368:0: 'Unnamed.relation_iff_ends' depends on axioms: [propext, Quot.sound]
-info: research/unnamed_structure/C2/UnnamedStructure.lean:369:0: 'Unnamed.unique_occurrence' depends on axioms: [Quot.sound]
-info: research/unnamed_structure/C2/UnnamedStructure.lean:370:0: 'Unnamed.raw_maps_not_unique' does not depend on any axioms
-info: research/unnamed_structure/C2/UnnamedStructure.lean:371:0: 'Unnamed.unique_map_class' depends on axioms: [Quot.sound]
-info: research/unnamed_structure/C2/UnnamedStructure.lean:372:0: 'Unnamed.no_invariant_selection' does not depend on any axioms
-info: research/unnamed_structure/C2/UnnamedStructure.lean:373:0: 'Unnamed.orient_initial' depends on axioms: [Quot.sound]
-info: research/unnamed_structure/C2/UnnamedStructure.lean:374:0: 'Unnamed.oriented_iso_oneOcc' depends on axioms: [Quot.sound]
-info: research/unnamed_structure/C2/UnnamedStructure.lean:375:0: 'Unnamed.extraction_iff_binary_selection' does not depend on any axioms
-info: research/unnamed_structure/C2/UnnamedStructure.lean:376:0: 'Unnamed.binary_selection_implies_unique_choice' does not depend on any axioms
-info: research/unnamed_structure/C2/UnnamedStructure.lean:377:0: 'Unnamed.partner_supported' does not depend on any axioms
-info: research/unnamed_structure/C2/UnnamedStructure.lean:378:0: 'Unnamed.rehouse_partner' does not depend on any axioms
-info: research/unnamed_structure/C2/UnnamedStructure.lean:379:0: 'Unnamed.iso_bool' does not depend on any axioms
-info: research/unnamed_structure/C2/UnnamedStructure.lean:380:0: 'Unnamed.selection_orients' depends on axioms: [Quot.sound]
+info: ../../../../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean:366:0: 'Unnamed.occurrence_forgets_labels' depends on axioms: [Quot.sound]
+info: ../../../../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean:367:0: 'Unnamed.occurrence_iff_ends' does not depend on any axioms
+info: ../../../../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean:368:0: 'Unnamed.relation_iff_ends' depends on axioms: [propext, Quot.sound]
+info: ../../../../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean:369:0: 'Unnamed.unique_occurrence' depends on axioms: [Quot.sound]
+info: ../../../../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean:370:0: 'Unnamed.raw_maps_not_unique' does not depend on any axioms
+info: ../../../../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean:371:0: 'Unnamed.unique_map_class' depends on axioms: [Quot.sound]
+info: ../../../../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean:372:0: 'Unnamed.no_invariant_selection' does not depend on any axioms
+info: ../../../../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean:373:0: 'Unnamed.orient_initial' depends on axioms: [Quot.sound]
+info: ../../../../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean:374:0: 'Unnamed.oriented_iso_oneOcc' depends on axioms: [Quot.sound]
+info: ../../../../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean:375:0: 'Unnamed.extraction_iff_binary_selection' does not depend on any axioms
+info: ../../../../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean:376:0: 'Unnamed.binary_selection_implies_unique_choice' does not depend on any axioms
+info: ../../../../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean:377:0: 'Unnamed.partner_supported' does not depend on any axioms
+info: ../../../../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean:378:0: 'Unnamed.rehouse_partner' does not depend on any axioms
+info: ../../../../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean:379:0: 'Unnamed.iso_bool' does not depend on any axioms
+info: ../../../../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean:380:0: 'Unnamed.selection_orients' depends on axioms: [Quot.sound]
 ℹ [174/389] Replayed WitnessedDifference.FirstThings
 info: fm/lean/WitnessedDifference/FirstThings.lean:94:0: 'WitnessedDifference.FirstThings.floor_has_two_ends' does not depend on any axioms
 info: fm/lean/WitnessedDifference/FirstThings.lean:95:0: 'WitnessedDifference.FirstThings.decidable_two_ends_supply_floor' does not depend on any axioms
@@ -1190,19 +1190,19 @@ info: fm/lean/OmegaCodex/WitnessedPackageComposition.lean:10039:0: 'OmegaCodex.W
 info: fm/lean/OmegaCodex/WitnessedPackageComposition.lean:10040:0: 'OmegaCodex.WitnessedPackageComposition.promisedProto_acquires_atMostN' depends on axioms: [propext, Quot.sound]
 info: fm/lean/OmegaCodex/WitnessedPackageComposition.lean:10041:0: 'OmegaCodex.WitnessedPackageComposition.atMostTwo_acquisition_cost_exact' depends on axioms: [propext, Quot.sound]
 ℹ [432/475] Replayed NumberTheory.FermatPrimes
-info: lean4/NumberTheory/FermatPrimes.lean:1447:0: 'OmegaCodex.NumberTheory.FermatPrimes.fermatProd_add_two' depends on axioms: [propext, Quot.sound]
-info: lean4/NumberTheory/FermatPrimes.lean:1448:0: 'OmegaCodex.NumberTheory.FermatPrimes.fermat_coprime' depends on axioms: [propext, Quot.sound]
-info: lean4/NumberTheory/FermatPrimes.lean:1449:0: 'OmegaCodex.NumberTheory.FermatPrimes.euclid_prime_dvd_mul' depends on axioms: [propext, Quot.sound]
-info: lean4/NumberTheory/FermatPrimes.lean:1450:0: 'OmegaCodex.NumberTheory.FermatPrimes.pow_prime_mod_eq' depends on axioms: [propext, Quot.sound]
-info: lean4/NumberTheory/FermatPrimes.lean:1451:0: 'OmegaCodex.NumberTheory.FermatPrimes.fermat_little_one' depends on axioms: [propext, Quot.sound]
-info: lean4/NumberTheory/FermatPrimes.lean:1452:0: 'OmegaCodex.NumberTheory.FermatPrimes.order_pow_two_dvd' depends on axioms: [propext, Quot.sound]
-info: lean4/NumberTheory/FermatPrimes.lean:1453:0: 'OmegaCodex.NumberTheory.FermatPrimes.fermat_factor_euler' depends on axioms: [propext, Quot.sound]
-info: lean4/NumberTheory/FermatPrimes.lean:1454:0: 'OmegaCodex.NumberTheory.FermatPrimes.fermat_factor_lucas' depends on axioms: [propext, Quot.sound]
-info: lean4/NumberTheory/FermatPrimes.lean:1455:0: 'OmegaCodex.NumberTheory.FermatPrimes.fermat_factor_lucas_mod' depends on axioms: [propext, Quot.sound]
-info: lean4/NumberTheory/FermatPrimes.lean:1456:0: 'OmegaCodex.NumberTheory.FermatPrimes.lucas_641_mod_128' depends on axioms: [propext, Quot.sound]
-info: lean4/NumberTheory/FermatPrimes.lean:1457:0: 'OmegaCodex.NumberTheory.FermatPrimes.exists_prime_dvd' depends on axioms: [propext, Quot.sound]
-info: lean4/NumberTheory/FermatPrimes.lean:1458:0: 'OmegaCodex.NumberTheory.FermatPrimes.pepin_sufficient' depends on axioms: [propext, Quot.sound]
-info: lean4/NumberTheory/FermatPrimes.lean:1459:0: 'OmegaCodex.NumberTheory.FermatPrimes.pepin_necessary' depends on axioms: [propext, Quot.sound]
-info: lean4/NumberTheory/FermatPrimes.lean:1460:0: 'OmegaCodex.NumberTheory.FermatPrimes.pepin_iff' depends on axioms: [propext, Quot.sound]
-info: lean4/NumberTheory/FermatPrimes.lean:1461:0: 'OmegaCodex.NumberTheory.FermatPrimes.pepin_fermat_1' depends on axioms: [propext, Quot.sound]
+info: ../../../../../../fm/lean/Math/NumberTheory/FermatPrimes.lean:1447:0: 'OmegaCodex.NumberTheory.FermatPrimes.fermatProd_add_two' depends on axioms: [propext, Quot.sound]
+info: ../../../../../../fm/lean/Math/NumberTheory/FermatPrimes.lean:1448:0: 'OmegaCodex.NumberTheory.FermatPrimes.fermat_coprime' depends on axioms: [propext, Quot.sound]
+info: ../../../../../../fm/lean/Math/NumberTheory/FermatPrimes.lean:1449:0: 'OmegaCodex.NumberTheory.FermatPrimes.euclid_prime_dvd_mul' depends on axioms: [propext, Quot.sound]
+info: ../../../../../../fm/lean/Math/NumberTheory/FermatPrimes.lean:1450:0: 'OmegaCodex.NumberTheory.FermatPrimes.pow_prime_mod_eq' depends on axioms: [propext, Quot.sound]
+info: ../../../../../../fm/lean/Math/NumberTheory/FermatPrimes.lean:1451:0: 'OmegaCodex.NumberTheory.FermatPrimes.fermat_little_one' depends on axioms: [propext, Quot.sound]
+info: ../../../../../../fm/lean/Math/NumberTheory/FermatPrimes.lean:1452:0: 'OmegaCodex.NumberTheory.FermatPrimes.order_pow_two_dvd' depends on axioms: [propext, Quot.sound]
+info: ../../../../../../fm/lean/Math/NumberTheory/FermatPrimes.lean:1453:0: 'OmegaCodex.NumberTheory.FermatPrimes.fermat_factor_euler' depends on axioms: [propext, Quot.sound]
+info: ../../../../../../fm/lean/Math/NumberTheory/FermatPrimes.lean:1454:0: 'OmegaCodex.NumberTheory.FermatPrimes.fermat_factor_lucas' depends on axioms: [propext, Quot.sound]
+info: ../../../../../../fm/lean/Math/NumberTheory/FermatPrimes.lean:1455:0: 'OmegaCodex.NumberTheory.FermatPrimes.fermat_factor_lucas_mod' depends on axioms: [propext, Quot.sound]
+info: ../../../../../../fm/lean/Math/NumberTheory/FermatPrimes.lean:1456:0: 'OmegaCodex.NumberTheory.FermatPrimes.lucas_641_mod_128' depends on axioms: [propext, Quot.sound]
+info: ../../../../../../fm/lean/Math/NumberTheory/FermatPrimes.lean:1457:0: 'OmegaCodex.NumberTheory.FermatPrimes.exists_prime_dvd' depends on axioms: [propext, Quot.sound]
+info: ../../../../../../fm/lean/Math/NumberTheory/FermatPrimes.lean:1458:0: 'OmegaCodex.NumberTheory.FermatPrimes.pepin_sufficient' depends on axioms: [propext, Quot.sound]
+info: ../../../../../../fm/lean/Math/NumberTheory/FermatPrimes.lean:1459:0: 'OmegaCodex.NumberTheory.FermatPrimes.pepin_necessary' depends on axioms: [propext, Quot.sound]
+info: ../../../../../../fm/lean/Math/NumberTheory/FermatPrimes.lean:1460:0: 'OmegaCodex.NumberTheory.FermatPrimes.pepin_iff' depends on axioms: [propext, Quot.sound]
+info: ../../../../../../fm/lean/Math/NumberTheory/FermatPrimes.lean:1461:0: 'OmegaCodex.NumberTheory.FermatPrimes.pepin_fermat_1' depends on axioms: [propext, Quot.sound]
 Build completed successfully (475 jobs).

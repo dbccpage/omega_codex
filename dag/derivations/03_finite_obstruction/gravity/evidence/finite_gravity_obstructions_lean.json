@@ -3,11 +3,11 @@
   "source": "fm/lean/Math/WitnessedDifference/FiniteGravityObstructions.lean",
   "source_sha256": "7328bfe4126adb32ddea687890609ca22218c45ff70d59573af58c4d5a9d76ed",
   "direct_imports": {
-    "fm/lean/BoxReggeAction.lean": "34089a09aa6a06fdc4f24054cf9ed38e8b8ba99963bb3121e10c6d2bfb924d9c",
+    "fm/lean/Sciences/Physics/Relativity/BoxReggeAction.lean": "34089a09aa6a06fdc4f24054cf9ed38e8b8ba99963bb3121e10c6d2bfb924d9c",
     "fm/lean/RulerTransport.lean": "23b87c5ac89b80ffa3b0a82c3d2700226a56e382607860a428fef3556320f29f"
   },
   "import_closure": {
-    "fm/lean/BoxReggeAction.lean": "34089a09aa6a06fdc4f24054cf9ed38e8b8ba99963bb3121e10c6d2bfb924d9c",
+    "fm/lean/Sciences/Physics/Relativity/BoxReggeAction.lean": "34089a09aa6a06fdc4f24054cf9ed38e8b8ba99963bb3121e10c6d2bfb924d9c",
     "fm/lean/RulerTransport.lean": "23b87c5ac89b80ffa3b0a82c3d2700226a56e382607860a428fef3556320f29f"
   },
   "toolchain": "leanprover/lean4:v4.33.0",

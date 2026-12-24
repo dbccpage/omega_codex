@@ -16,7 +16,7 @@ lean_module: "WitnessedDifference.PrimitiveTermsFloor"
 lean_theorems:
   - "WitnessedDifference.PrimitiveTermsFloor.endpoints_apart"
   - "WitnessedDifference.PrimitiveTermsFloor.no_cut_on_subsingleton"
-rust_oracle: "code/rust/src/wdp_genesis_bridges/primitive_floor.rs"
+rust_oracle: "code/rust/wdp/genesis_bridges/primitive_floor.rs"
 test_tiers:
   unit: "code/rust/tests/port/genesis_bridges.rs"
   integration: "code/rust/tests/port/genesis_bridges.rs"

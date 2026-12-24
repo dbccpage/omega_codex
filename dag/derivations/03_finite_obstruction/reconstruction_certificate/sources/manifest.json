@@ -3,27 +3,27 @@
   "received_date": "2026-11-16",
   "source_files": [
     {
-      "path": "sources/positive_checker.rs.txt",
+      "path": "positive_checker.rs.txt",
       "sha256": "cf1d1803d9bacb32ba87cbfffa20426f5a88ad097809f39876a09f6ddd3d5c02"
     },
     {
-      "path": "sources/indefinite_checker.rs.txt",
+      "path": "indefinite_checker.rs.txt",
       "sha256": "cb46ac42084e6bba2cfec59d8af2bda8f5c32b28dd76693218251e75483a7e5c"
     },
     {
-      "path": "sources/reconstruction_proposal.txt",
+      "path": "reconstruction_proposal.txt",
       "sha256": "939b98e31506ff475c5473ff3259286d85270ea60f0784906aaa991dd1c75adc"
     },
     {
-      "path": "sources/active_receipts_before/circuit_lean_receipt.json",
+      "path": "active_receipts_before/circuit_lean_receipt.json",
       "sha256": "c86a7ef1b9f2f7736b0c149fe6e16d6a4827f6bb1ee68acc95f61f7dbad24d3c"
     },
     {
-      "path": "sources/active_receipts_before/rust_kernels_verification.json",
+      "path": "active_receipts_before/rust_kernels_verification.json",
       "sha256": "47c31d792a2dd205afc0abebb39e18e4e11d4840e708303c982082c8fae8d534"
     },
     {
-      "path": "sources/active_receipts_before/s3_regression_lean_receipt.json",
+      "path": "active_receipts_before/s3_regression_lean_receipt.json",
       "sha256": "976979b5a97fd96d2d859cf6ac4939c2dce786a0db6fcf2dc30c10bcf92b6af9"
     }
   ],

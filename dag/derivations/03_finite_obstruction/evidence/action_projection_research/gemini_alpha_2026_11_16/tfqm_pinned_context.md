@@ -2283,7 +2283,7 @@ Different positive Gram matrices on the same coordinate module do not by themsel
 
 ## 4. Evidence and unfinished questions
 
-The formal interface and inequalities live in `fm/lean/CHSHNormAdmission.lean`, namespace `CHSHNormAdmission`. Independent exact arithmetic controls live in the Rust crate `code/rust/src/chsh_norm_admission` (tests in `tests/replay.rs`). Fresh compilation, theorem/axiom results, hashes and negative controls are recorded in `evidence/chsh_norm_admission/verification.json`; the DAG-validation comparison is separate. The new Lean module compiled successfully without warnings. Its 100 theorem anchors report only `propext`, `Classical.choice` and `Quot.sound`; the general inequalities need no finite-dimension hypothesis. The replay driver is `evidence/chsh_norm_admission/verify.py`. `PROVED_LEAN` refers to its explicitly conditional statements and coordinate witnesses; the admitted premises remain visible.
+The formal interface and inequalities live in `fm/lean/Sciences/Physics/Quantum/CHSHNormAdmission.lean`, namespace `CHSHNormAdmission`. Independent exact arithmetic controls live in the Rust crate `code/rust/src/chsh_norm_admission` (tests in `tests/replay.rs`). Fresh compilation, theorem/axiom results, hashes and negative controls are recorded in `../../../../evidence/chsh_norm_admission/verification.json`; the DAG-validation comparison is separate. The new Lean module compiled successfully without warnings. Its 100 theorem anchors report only `propext`, `Classical.choice` and `Quot.sound`; the general inequalities need no finite-dimension hypothesis. The replay driver is `evidence/chsh_norm_admission/verify.py`. `PROVED_LEAN` refers to its explicitly conditional statements and coordinate witnesses; the admitted premises remain visible.
 
 The existing sector-form uniqueness theorem remains conditional on quadratic readout shape, sector additivity and transitive sector symmetry. The new comparison does not derive these premises, tensor composition or the Born readout from upstream assumptions. It also leaves `L1-R-INNER-PRODUCT-GAP` and `DS-QM073-BELL-THEOREM-OBSTRUCTED` open.
 
@@ -2351,7 +2351,7 @@ In accordance with strict constructive principles:
 
 ## 4. Downstream Derivations (Outgoing DAG Links)
 
-- [TFQ-0307](../09_finite_hilbert/tfq_0307_gleason_route_for_dimension_at_least_three.md)
+- [TFQ-0307](../../../../09_finite_hilbert/tfq_0307_gleason_route_for_dimension_at_least_three.md)
 
 ---
 

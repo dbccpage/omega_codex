@@ -17,7 +17,7 @@ lean_module: "ProjectionObstruction.Presheaf.StrictCompletion"
 lean_theorems:
   - "ProjectionObstruction.Presheaf.strict_completion_from_covering_edges"
   - "ProjectionObstruction.Presheaf.StrictCompletion.chain_law"
-rust_oracle: "code/rust/src/po/covering_edge.rs"
+rust_oracle: "code/rust/po/covering_edge.rs"
 test_tiers:
   unit: "code/rust/tests/port/po/unit.rs"
   integration: "code/rust/tests/port/po/integration.rs"
@@ -31,7 +31,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `03_finite_obstruction` | **Status**: `PROVED_LEAN`  
 > **UUID**: `08f21d1a-4b97-5593-bfbb-47282fea10c2`  
 > **Parent Derivation(s)**: TFQ-0326  
-> **Lean 4 Correspondence**: `ProjectionObstruction.Presheaf.StrictCompletion` (`lean4/ProjectionObstruction/Presheaf/StrictCompletion.lean`)  
+> **Lean 4 Correspondence**: `ProjectionObstruction.Presheaf.StrictCompletion` (`../../../fm/lean/Math/ProjectionObstruction/Presheaf/StrictCompletion.lean`)  
 > **Python Mechanization**: `code/python/src/po/covering_edge.py` (`compute_operator_cocycle_bianchi`)  
 
 ---
@@ -62,7 +62,7 @@ Establish functorial presheaf descent from covering edges and discrete Bianchi i
 
 ### 2.1 Lean 4 Module
 - **Module**: `ProjectionObstruction.Presheaf.StrictCompletion`
-- **Source File**: `lean4/ProjectionObstruction/Presheaf/StrictCompletion.lean`
+- **Source File**: `../../../fm/lean/Math/ProjectionObstruction/Presheaf/StrictCompletion.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `ProjectionObstruction.Presheaf.strict_completion_from_covering_edges`

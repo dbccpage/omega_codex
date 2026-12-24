@@ -19,7 +19,7 @@ lean_theorems:
   - "count_div_nonneg"
   - "div_self"
   - "List.sum_append"
-rust_oracle: "code/rust/src/wdp/core_types.rs"
+rust_oracle: "code/rust/wdp/core_types.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -79,7 +79,7 @@ All declarations in `WitnessedDifference.Core` are compiled under Lean 4.33.0 co
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/core.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

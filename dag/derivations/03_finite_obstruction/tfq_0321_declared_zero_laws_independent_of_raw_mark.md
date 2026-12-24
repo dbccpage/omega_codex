@@ -15,7 +15,7 @@ lean_module: "ProjectionObstruction.DualWitness.ZeroGap"
 lean_theorems:
   - "ProjectionObstruction.DualWitness.zero_gap_identity"
   - "ProjectionObstruction.DualWitness.certificate_optimality"
-rust_oracle: "code/rust/src/po/core_types.rs"
+rust_oracle: "code/rust/po/core_types.rs"
 test_tiers:
   unit: "code/rust/tests/port/po/unit.rs"
   integration: "code/rust/tests/port/po/integration.rs"

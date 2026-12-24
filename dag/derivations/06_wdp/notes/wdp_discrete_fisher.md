@@ -3,7 +3,7 @@
 Module: `fm/lean/Math/WitnessedDifference/DiscreteFisher.lean`, DAG node DER-336.
 Receipt: `dag/derivations/09_information/evidence/lean_receipts/wdp_discrete_fisher_verification.json` (32 theorems; 3 use no axiom, 4 use
 `propext`, 25 use `propext` and `Quot.sound`).
-Finite check: `code/rust/checks/checks_g07/src/check_discrete_fisher.rs` (binary
+Finite check: `code/rust/checks/checks_g07/check_discrete_fisher.rs` (binary
 `check_discrete_fisher`), label FINITE_COMPUTATION.
 OWE-116 records a checked price at DER-16113. The finite comparison includes mixed visible and invisible pairs. Recovering a continuum correction also requires specifying the particle quadrature and its normalisation.
 
@@ -57,7 +57,7 @@ $$
 =2(N-m_k)\sum_{i\in B_k}|v_i|^2 .
 $$
 
-Each visible entry pairs with every outside zero in both orders. Every pair of outside entries contributes zero. The unrestricted and restricted columns agree exactly when there are no outside entries or every visible entry vanishes. The same argument applies componentwise in any dimension, and with $N-1$ entries if the self-index is omitted. The smallest column distinguishing the sums is $(1,0)$, with values 2 and 0. Lean checks the formula, the equality criterion and invariance under reordering the column. For the particle variety multiply these missing column terms by $A/N^3$ and sum over $k$. Their values depend on the neighbourhood counts and the squared view lengths. [Finite column proof](../../../../lean4/WitnessedDifference/CyclicFisher.lean)
+Each visible entry pairs with every outside zero in both orders. Every pair of outside entries contributes zero. The unrestricted and restricted columns agree exactly when there are no outside entries or every visible entry vanishes. The same argument applies componentwise in any dimension, and with $N-1$ entries if the self-index is omitted. The smallest column distinguishing the sums is $(1,0)$, with values 2 and 0. Lean checks the formula, the equality criterion and invariance under reordering the column. For the particle variety multiply these missing column terms by $A/N^3$ and sum over $k$. Their values depend on the neighbourhood counts and the squared view lengths. [Finite column proof](../../../../fm/lean/Math/WitnessedDifference/CyclicFisher.lean)
 
 ### Expanding the printed continuum integral in any dimension
 
@@ -108,7 +108,7 @@ Put $b_i=h/[q((i+1)h)-q(ih)]$, using cyclic indices. The column at site $i$ has 
 $$
 \frac{\mathcal V}{AN}=4h\sum_i b_i^2-2h^2\sum_i (b_i-b_{i-1})^2 .
 $$
-This formula uses zero self-views in the $N$-entry column. Omitting the self-index changes the column length to $N-1$ and multiplies the first summand by $1-h$, leaving the second unchanged. Thus the convention matters for subleading terms. Lean checks the variance and the cyclic identity after clearing common denominators. Polynomial expansion gives the same identity for real entries. [Finite particle identities](../../../../lean4/WitnessedDifference/CyclicFisher.lean)
+This formula uses zero self-views in the $N$-entry column. Omitting the self-index changes the column length to $N-1$ and multiplies the first summand by $1-h$, leaving the second unchanged. Thus the convention matters for subleading terms. Lean checks the variance and the cyclic identity after clearing common denominators. Polynomial expansion gives the same identity for real entries. [Finite particle identities](../../../../fm/lean/Math/WitnessedDifference/CyclicFisher.lean)
 
 At the midpoint $t_i=(i+1/2)h$, the inverse of $b_i$ is the cell mean of $v$. Taylor expansion gives $b_i^{-1}=v+h^2v''/24+h^4v^{(4)}/1920+O(h^6)$ there. The positive minimum of $v$ bounds the reciprocal remainders uniformly. Expanding its inverse square gives the first sum to order $h^4$. For the second sum, the two midpoints around $ih$ give $b_i-b_{i-1}=h(1/v)'(ih)+O(h^3)$, since the $h^2$ correction is a smooth function of the midpoint. Periodic midpoint and rectangular quadratures for these smooth functions have errors of order $O(h^6)$ by Euler–Maclaurin, as all endpoint derivative differences vanish. Thus
 $$

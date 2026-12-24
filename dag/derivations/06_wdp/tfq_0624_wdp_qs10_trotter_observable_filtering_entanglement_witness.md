@@ -15,7 +15,7 @@ lean_module: "WitnessedDifference.TrotterObservableFiltering"
 lean_theorems:
   - "WitnessedDifference.TrotterObservableFiltering.paired_bound"
   - "WitnessedDifference.TrotterObservableFiltering.pair_normalization"
-rust_oracle: "code/rust/src/wdp_quantum_supplements/small_checks.rs"
+rust_oracle: "code/rust/sciences/physics/quantum_physics/supplements/small_checks.rs"
 test_tiers:
   unit: "code/rust/tests/port/quantum_supplements.rs"
   integration: "code/rust/tests/port/quantum_supplements.rs"

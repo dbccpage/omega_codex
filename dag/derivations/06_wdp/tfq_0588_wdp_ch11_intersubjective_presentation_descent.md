@@ -15,7 +15,7 @@ lean_module: "WitnessedDifference.LocalCompatibility"
 lean_theorems:
   - "WitnessedDifference.LocalCompatibility.local_section_compatibility_necessary"
   - "WitnessedDifference.LocalCompatibility.three_window_frustrated_parity_obstruction"
-rust_oracle: "code/rust/src/wdp/chapters/ch11_intersubjective_descent.rs"
+rust_oracle: "code/rust/wdp/chapters/ch11_intersubjective_descent.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"
