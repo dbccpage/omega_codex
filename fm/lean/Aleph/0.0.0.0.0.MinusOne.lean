@@ -4,9 +4,12 @@ import Init
 # Aleph.MinusOne — Port-Linked Polarized Confrontation
 
 Canonical flat root module at reading address `0.0.0.0.0` (no imports from
-`PreMark`, `Mark`, or `Mathlib`). Zero-axiom constructive Lean 4 core (`Init`
-only; no `sorry`, no `admit`, no `propext`, no `funext`, no `Classical.choice`,
-no `Quot.sound`, no `omega`).
+`PreMark`, `Mark`, or `Mathlib`). Constructive Lean 4 core (`Init` only; no
+`sorry`, no `admit`, no `funext`, no `Classical.choice`, no `Quot.sound`, no
+`omega`). Axiom scope, as compiled: the confrontation/Lawvere/scope census
+below is zero-axiom, but the functional bit bridge
+(`bitConfrontation_coherent`, `bitConfrontation_obstruction_iff_kernelO`)
+depends on `propext`; no file-wide zero-axiom claim is made.
 
 Provenance: consolidated from
 `atlas/ANA-000-ONE-ALEPH/lean4/One/0.0.MinusOne.lean`
@@ -18,6 +21,16 @@ AuthorityEffect: None.
 Terms: exhibited confrontation tokens `Tok`, two static port roles (`Role.adm`,
 `Role.dem`), two-valued verdict (`Polarity.hit | .miss`), and an explicitly
 declared port-gluing relation `Glue : Port Tok → Port Tok → Prop`.
+
+Host Terms, priced: Lean universes `Type u`, `Prop`, dependent functions,
+identity, and inductives (`Role`, `Polarity`, and `Bool` in the bit bridge
+and projection-obstruction testbeds). `Confrontation` is a Lean-internal
+model of the occurrence/confrontation primitive, not a pre-Lean bottom:
+`Tok` is a Lean type, `verdict` is a total function, and `Glue` is
+`Prop`-valued, so partial formation of confrontations is modelled, not
+achieved. Anthology copies of this material under other names (a
+`BottomMost`/`Seam` assembly, duplicate finite `MinusOneResearch` roots)
+are not owners and are not added.
 -/
 
 set_option autoImplicit false

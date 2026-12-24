@@ -2958,3 +2958,182 @@ slope monotonicity + dyadic invariance forcing linearity; Lipschitz
 bound relative to ℓ¹ metric) is OPEN FOR FORMALIZATION in the external
 dependency layer. Neither discrete nor real ℓ¹ is derived from
 primitive difference alone.
+
+## Part XI: No bottom in Lean — why Aleph IR sits beneath Lean
+
+Evidence labels in this part: **[VERIFIED-IN-TREE]** = checked against
+this repository at main `cbca2e50` and, where an axiom set is named,
+compiled with the pinned `leanprover/lean4:v4.35.0`;
+**[EXTERNAL-REVIEW]** = the supplied excerpt-based, uncompiled review
+(eight Lean excerpts) whose verdict this part records;
+**[PROGRAM]** = Jeremy's stated program, attributed, not a proved
+claim; **[OPEN]** / **[CONJECTURE]** as marked. No claim status in the
+ledgers is changed by this part. `AuthorityEffect: None.`
+
+### The verdict, and what it is for
+
+**[EXTERNAL-REVIEW]** Verdict: **NO BOTTOM IN LEAN**. The dependency
+order of the supplied modules has no import cycle, but also no single
+minimal element: it is an antichain of incomparable minima
+(`PreMark.Read`, `Empty`/`Unit` mark carriers, `Role`/`Polarity`,
+`Receipt`/`Ends`, `One.AuthorityEffect`, finite test carriers, …),
+each statable only on host terms. A minimal antichain inside Lean is a
+frontier of the host, not a floor beneath it: every element's
+statability already takes `Type`/`Prop`, dependent functions, identity,
+or an inductive former as a term.
+
+**[PROGRAM]** This is not a defeat or a stopping point; it is precisely
+the justification for Aleph IR existing beneath Lean. Aleph IR is a
+pre-Lean — a system simpler than Lean, "Lean minus one, Lean minus
+two" — meant to absorb the ~200,000 Lean files generated in recent
+months in this estate and show it can be done simpler. The
+Lean-internal `MinusOne`/`PreMark`/`Mark` owners are models of the
+primitive inside the host; the IR (`omega_engine_one_aleph_ir/`,
+reference only in this part) is where the pre-Lean
+occurrence/confrontation calculus and corpus absorption actually live.
+
+**[PROGRAM]** The primitive is a demand and potentially a
+report/presentation/admission. Downstream, Lift and Forget are the two
+rules: find a primitive difference, then remove the obstruction or
+build structure. Projection Obstruction plus Witnessed Difference are,
+in this program, sufficient to generate the cosmos. The target is
+below type, category, HoTT, and higher category theory — below
+ontology itself, since type and category are containers/ontologies;
+no ambient time/space, only comparison and comparison of comparisons,
+with relativity/QM/Hilbert space as downstream human stories/readouts.
+Pre-Lean means before bits/Shannon/Turing/binary/number/set. This
+paragraph is program motivation, separated from the verified results
+below; it proves nothing by itself.
+
+### Canonical owners; the rejected anthologies
+
+**[VERIFIED-IN-TREE]** Canonical owners: `One.Kernel` in
+`lean4/One/1.0.Core.lean` owns `O`, `Factors`, `O_blocks_factors`;
+`fm/lean/Aleph/0.0.0.0.0.MinusOne.lean` owns `Confrontation`, `Role`,
+`Port`, `Polarity`, `LocusEq`, `HasHit`/`HasMiss`, `Coherent`,
+`SelfPairing`, and the port-level Lawvere obstruction;
+`0.0.0.0.0.PreMark.lean` and `0.0.0.0.0.Mark.lean` own the reading and
+one-token models.
+
+**[VERIFIED-IN-TREE]** Neither `BottomMost` nor a finite `Seam` nor
+duplicate `MinusOneResearch` declarations exist in the three target
+trees, and none is added. **[EXTERNAL-REVIEW]** Both candidates are
+duplicate anthologies of the owners above: `BottomMost` (isolated
+`PreMark` section, no Terms section, incomplete census, unpriced
+`Bool`) and the finite `Seam` (disciplined finite construction, but a
+duplicate root whose blanket host term prices Lean as metalanguage
+rather than deriving beneath it; standalone cross-kernel section).
+Duplicate roots are rejected, not canonized; no new owner, no shim.
+
+### Why the in-tree candidates are not a bottom
+
+- **`One.PreGenesis` bridge** (`lean4/One/0.1.PreGenesisBridge.lean`).
+  **[VERIFIED-IN-TREE]** It defines
+  `UnorderedOccurrence X := Quot (@SamePair X)` and uses `Quot.sound`;
+  `funext` in `d2_initial`/`oneOcc_initial`/`licensed_induced_initial`;
+  `Bool` as the two-point report carrier; `List UInt8`/`String` bytes.
+  Compiled census: `licensed_has_unique_occurrence`,
+  `oneOcc_iso_d2`, `licensed_induced_initial`,
+  `licensed_induced_iso_oneOcc_and_d2`,
+  `licensed_models_beginning_and_iso_oneOcc`, and
+  `pregenesis_running_pair` depend on `[Quot.sound]`;
+  `acceptsIndexed_models_beginning` and
+  `dropping_unique_fibers_collapses_relation` on
+  `[propext, Quot.sound]`; `receive_exact`,
+  `inscription_underdetermines_floor`, and
+  `bytes_underdetermine_occurrence` on no axioms. The in-tree header
+  made no zero-axiom/no-quotient claim to correct; it now states the
+  host Terms and the fence explicitly, and the census names the
+  previously omitted `receive`, `carrier_pair_has_unique_occurrence`,
+  `d2_initial`, and `oneOcc_initial`. The census remains a named
+  subset, not every declaration **[OPEN: full census]**.
+- **`One.«1.0.Core»`**. **[VERIFIED-IN-TREE]** Not `Init`-only: imports
+  `Std.Data.HashMap`; classical completion uses `Classical.choice`,
+  report fibers use `Quotient`/`Quotient.sound`. Compiled:
+  `Kernel.total_factorization` and `Kernel.free_or_paid` depend on
+  `[propext, Classical.choice, Quot.sound]`;
+  `Kernel.O_blocks_factors` on no axioms. Canonical kernel owner, not
+  a bottom; constructive and classical classes stay separate.
+- **`One.«1.1.Aleph»` / `One.«1.2.AlephIR»`**. **[VERIFIED-IN-TREE]**
+  Downstream imports; `Algebra.transport` uses `funext`/`propext`
+  (compiled axiom set `[propext, Quot.sound]`), support-repair uses
+  `Classical.byContradiction`. The AlephIR module
+  is a Lean-internal model of the IR facets, not the pre-Lean system.
+- **`fm/lean/Aleph` PreMark/Mark/MinusOne**. **[VERIFIED-IN-TREE]**
+  Compiled censuses: PreMark (4 named) and Mark/EmptyCarrier (8 named)
+  zero-axiom; MinusOne confrontation/Lawvere/scope census zero-axiom
+  **except** the functional bit bridge
+  (`bitConfrontation_coherent`,
+  `bitConfrontation_obstruction_iff_kernelO`), which depends on
+  `[propext]` — the header's former file-wide zero-axiom wording is
+  corrected to that scope. Zero axioms inside Lean is still inside
+  Lean: `Read S` takes the shape and universe as terms, the mark is a
+  host inductive, and `Confrontation` has a Lean type `Tok`, a total
+  `verdict`, and a `Prop`-valued `Glue`. Models of the primitive, not
+  the primitive.
+
+### The pre-Lean primitive, as specified
+
+**[EXTERNAL-REVIEW] / [CONJECTURE]** What a system beneath Lean would
+have to express, and what the IR is for: a proof-relevant
+occurrence/confrontation calculus with occurrences/tokens that exist
+only when exhibited (no total carrier with a total verdict function);
+two ports/roles per occurrence without a global carrier; exhibited
+hit/miss, where a miss is a witnessed non-separation, not
+negation-by-failure; gluing/identification as an explicit
+proof-relevant relation with closure, not a quotient axiom; no ambient
+equality (locus equality is defined by gluing; token equality is not a
+term); no global universe or type of all types, local fibers only;
+contexts/cut/interaction so confrontation composes rather than merely
+tabulates. **[PROGRAM]** In Jeremy's terms: a demand, potentially a
+report/presentation/admission, and comparison of comparisons — before
+bits, number, set, type, or category are available as containers.
+
+What Lean takes as terms, and therefore cannot state beneath itself:
+sorts `Type`/`Prop` and the universe hierarchy; inductives (`Empty`,
+`Unit`, `Bool`, `Option`, `List`, `Quot`); dependent function types;
+identity with its eliminator and proof irrelevance; quantifier logic;
+and, where used, quotient soundness and extensionality. Descent from
+each antichain minimum either exits to one of these host terms or
+circles back to a duplicate owner **[EXTERNAL-REVIEW, verified above
+for the in-tree owners]**.
+
+### Downstream Terms prices
+
+- **Lawvere diagonal: partially derivable, purchased.**
+  **[VERIFIED-IN-TREE]** `confrontation_lawvere_missing_image` is in
+  the MinusOne owner and compiled zero-axiom. Exact Terms purchased:
+  `SelfPairing` (diagonal token with adm/dem identifications) plus
+  `Coherent` plus the fixed-point-free twist `Polarity.flip`. Without
+  self-pairing, the bipartite escape
+  (`bipartite_full_cover_without_diagonal_reuse`, also compiled
+  zero-axiom) holds instead — the diagonal is a real cost, not free.
+- **Löb: not derivable here.** **[EXTERNAL-REVIEW]** No syntax,
+  quotation, substitution, provability predicate, or modal operator in
+  the estate. Terms owed: a formula/term algebra, `Prov`, a diagonal
+  map with the fixed-point property, derivability conditions D1–D3.
+  Port self-pairing is a geometric analogue, not provability.
+- **Dedekind cuts: not derivable here.** **[EXTERNAL-REVIEW]** No
+  `ℚ`, dense linear order, lower-set construction, or completeness.
+  Terms owed: ordered-field `Q`, `Cut Q`, cut order, supremum for
+  nonempty bounded families.
+- **Brouwerian choice sequences: not derivable here.**
+  **[EXTERNAL-REVIEW]** Finite words/automata only. Terms owed:
+  infinite sequences, spread/bar structure with bar induction, a
+  continuity principle — additional principles, not consequences.
+- **Girard's ludics: prefigured only.** **[EXTERNAL-REVIEW]**
+  `Confrontation` supplies two ports, exhibited hit/miss, and gluing
+  closure. Terms owed: `Design` (trees of acts), `Locus` (addresses),
+  `Cut` as interaction, `Orthogonal` (no infinite interaction /
+  daimon), separation.
+
+### What this part does not establish
+
+That the pre-Lean calculus exists, that corpus absorption succeeds, or
+that Projection Obstruction plus Witnessed Difference generate the
+cosmos — those are **[PROGRAM]**/**[OPEN]**, to be earned in the IR,
+not asserted here. That any Lean-internal owner is a bottom — refuted
+above on compiled evidence. Any claim-status promotion, DAG change, or
+authority: none. The narrowest defensible claim: inside Lean there is
+an antichain of priced, owned, compiled models and no floor beneath
+the host, which is exactly the gap Aleph IR is built to occupy.

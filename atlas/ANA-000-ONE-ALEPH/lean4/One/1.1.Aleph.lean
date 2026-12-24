@@ -6,7 +6,15 @@ set_option autoImplicit false
 
 /-! ============================================================================
     LAYER II : `Aleph` — THE LEAN 4 DEVELOPMENT SYSTEM
-============================================================================ -/
+============================================================================
+
+Terms (host, priced): downstream of `One.«1.0.Core»`, not a bottom.
+Imports `Std.Data.HashMap`; `Algebra.transport` uses `funext`/`propext`
+and the support-repair arguments use `Classical.byContradiction`
+(compiled census for `transport` at end of file). Finite constructive
+results in this file do not inherit, and are not promoted by, those
+classical terms.
+-/
 
 namespace Aleph
 
@@ -1680,3 +1688,6 @@ def replay : IO Unit := do
 end Finite
 end Aleph
 
+/-! ## Axiom census (named subset; see header Terms) -/
+
+#print axioms Aleph.Algebra.transport

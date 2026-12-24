@@ -7,6 +7,15 @@ A local input shape S may be empty. A uniform way to read a value of
 every result type from an S-indexed input already selects a position.
 This uses host Type, functions, identity and equality. It does not generate S.
 The logical order is PreMark → Mark within one stable reading address.
+
+Terms (host, priced): Lean `Type` (monomorphic, not `Type u`), `Prop`,
+dependent functions, identity/`Eq`, and the inductives `Empty`, `Unit`,
+and `Bool` (`noAnonymousChoice` uses `Bool`/`Bool.not` as a two-element
+diagnostic carrier). This is a Lean-internal model of reading before a
+named token, not a pre-Lean bottom: `Read S` already takes the shape `S`
+and the universe as terms. Anthology copies of this material under other
+names (e.g. a `BottomMost`/`Seam` assembly) are not owners and are not
+added; this file, `0.0.0.0.0.Mark`, and `0.0.0.0.0.MinusOne` are.
 -/
 namespace Aleph.PreMark
 

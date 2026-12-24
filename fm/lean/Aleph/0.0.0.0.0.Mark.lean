@@ -17,6 +17,11 @@ equality, constructors, and elimination. The token does not state the host
 metatheory.
 
 Terms: `Unit` and `Empty`.
+
+This is a Lean-internal one-token model, not a pre-Lean bottom: the
+token is exhibited inside the host, whose universes, inductives, and
+identity are terms of every statement here. Anthology copies of this
+material under other names are not owners and are not added.
 -/
 
 namespace Aleph.EmptyCarrier
