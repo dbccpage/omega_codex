@@ -8,15 +8,17 @@ Does not establish: that any stage handler/seat exists at run time.
 from __future__ import annotations
 from dataclasses import dataclass
 from pathlib import Path
-from .errors import Refusal, load_yaml_text, require_str, check_keys
+from .errors import Refusal, load_yaml_text, require_str, check_keys, require_list
 @dataclass
 class Stage:
     id:str; executor:str; requires:list; seat:str|None=None; handler:str|None=None; name:str=""
 def parse_stage_graph(d):
     if not isinstance(d,dict) or "stages" not in d:
         raise Refusal("STAGE_GRAPH_SHAPE","top-level mapping with stages list required")
-    raw=d["stages"]
-    if not isinstance(raw,list) or not raw: raise Refusal("STAGE_GRAPH_SHAPE","stages must be non-empty list")
+    raw=require_list(d["stages"],"stages")
+    if not raw: raise Refusal("STAGE_GRAPH_SHAPE","stages must be non-empty list")
+    extra=set(d)-{"stages"}
+    if extra: raise Refusal("UNKNOWN_KEY",f"stage graph: unknown keys {sorted(map(str,extra))}")
     stages=[]; seen=set()
     for i,s in enumerate(raw):
         check_keys(s,{"id","stage","name","executor","requires","seat","handler","model"},f"stages[{i}]")
@@ -27,9 +29,9 @@ def parse_stage_graph(d):
         seen.add(sid)
         ex=s.get("executor")
         if ex not in ("model","host"): raise Refusal("BAD_EXECUTOR",f"{sid}: executor {ex!r}")
-        req=s.get("requires",[])
-        if not isinstance(req,list): raise Refusal("TYPE_ERROR",f"{sid}.requires must be list")
+        req=require_list(s.get("requires",[]),f"{sid}.requires")
         req=[str(r) if type(r) is int else require_str(r,"requires entry",nonempty=True) for r in req]
+        if len(req)!=len(set(req)): raise Refusal("DUPLICATE_DEPENDENCY",sid)
         seat=s.get("seat"); model=s.get("model"); handler=s.get("handler")
         if ex=="host":
             if seat is not None or model is not None:
@@ -38,7 +40,10 @@ def parse_stage_graph(d):
         else:
             require_str(seat,f"{sid}.seat",nonempty=True)
             if handler is not None: raise Refusal("HANDLER_ON_MODEL_STAGE",sid)
-        stages.append(Stage(sid,ex,req,seat,handler,s.get("name","") or ""))
+        name=s.get("name","")
+        if name is None: name=""
+        require_str(name,"stage name")
+        stages.append(Stage(sid,ex,req,seat,handler,name))
     ids={s.id for s in stages}
     for s in stages:
         for r in s.requires:

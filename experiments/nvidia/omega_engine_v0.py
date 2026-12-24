@@ -19,6 +19,8 @@ def main(argv=None):
     ap.add_argument("--dry-run",action="store_true",help="print prompts, send nothing (default)")
     ap.add_argument("--live",action="store_true",help="explicitly permit live model calls")
     ap.add_argument("--fake",action="store_true",help="offline canned provider")
+    ap.add_argument("--offline-demo",action="store_true",
+                    help="deterministic offline all-stages synthetic pipeline")
     ap.add_argument("--allow-paid",action="store_true")
     ap.add_argument("--state",default="")
     ap.add_argument("--crucible",default=str(DEFAULT_CRUCIBLE))
@@ -36,6 +38,11 @@ def main(argv=None):
     if a.state:
         from omega_engine.state import load_state; state=load_state(a.state)
     try:
+        if a.offline_demo:
+            from omega_engine.engine import run_offline_pipeline
+            receipt=run_offline_pipeline(a.round_dir)
+            print(json.dumps(receipt,indent=2,sort_keys=True,default=str))
+            return 0 if receipt["terminal"]=="VERIFIED" else 1
         if not a.live and not a.fake:
             prompts=assemble_prompts(seats,state)
             for name in ("constructor","opposer","consolidator"):

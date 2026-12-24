@@ -1,9 +1,13 @@
 # Omega engine v0 (Python) — stages 0–10
 
 AuthorityEffect: None. Models argue; a host checks. No model verdict counts:
-terminals move only on verdicts the controller itself obtains by running a
-host-supplied verifier on the runner's payload, and on host-replayed
-counter-witnesses. Runner-asserted verdicts/terminals are refused.
+VERIFIED requires a non-synthetic host-selected checker PASS on an explicit
+bound verification request (claim id + canonical claim + witness + checker
+identity/config) plus host-owned budget accounting; OPEN_OBSTRUCTION
+requires a VALID_COUNTEREXAMPLE. The identity checker is synthetic
+plumbing only. Runner-asserted verdicts/terminals are refused. Receipt
+levels RECEIPT_CONSISTENT / TRANSITION_REPLAYED / CHECKER_REEXECUTED /
+UNVERIFIED are distinct; hashes are indexes, not provenance.
 
 Plan: `experiments/008_delusional_idea/0_design_docs/omega_engine_v0_py_plan.md`.
 Receipt with per-stage evidence and fences: `STAGES_RECEIPT.md` in this directory.
@@ -32,6 +36,7 @@ Tests: `../tests/test_omega_engine_stage*.py`.
 ```bash
 python -m pytest experiments/nvidia/tests -q          # offline, fake provider
 python experiments/nvidia/omega_engine_v0.py --round-dir /tmp/round --dry-run
+python experiments/nvidia/omega_engine_v0.py --round-dir /tmp/offline --offline-demo  # deterministic synthetic all-stages
 cargo test --manifest-path experiments/nvidia/omega_engine/gate/Cargo.toml
 ```
 

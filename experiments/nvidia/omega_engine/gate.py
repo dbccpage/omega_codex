@@ -1,7 +1,9 @@
 """Stage 5/10 terminal+disposition gate (Python mirror of gate/ Rust crate).
 AuthorityEffect: None. holds_on: inputs are host-derived booleans/verdicts only;
 assertion-only rejects are not an input and therefore cannot move the result.
-Does not establish: equivalence with the Rust crate beyond the shared fixture table.
+Does not establish: program equivalence with the Rust crate; agreement is
+exhaustive over the finite domain (4 verdicts x 16 bool combos, invalid
+inputs refused typed), checked separately in each language.
 Precedence: effective obstruction > budget exhaustion > stall > host PASS >
 diagnostic/inconclusive/FAIL-without-witness. Budget exhaustion is never VERIFIED.
 """

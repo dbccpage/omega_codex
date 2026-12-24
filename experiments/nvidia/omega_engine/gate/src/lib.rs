@@ -3,7 +3,9 @@
 //! rejects are not an input and cannot move the result. Precedence:
 //! effective obstruction > budget exhaustion > stall > host PASS >
 //! diagnostic/inconclusive. Budget exhaustion is never VERIFIED.
-//! Agreement with Python is fixture agreement, not proof of equivalence.
+//! Agreement with Python is exhaustive over the finite input domain
+//! (64 combinations, checked separately in each language), not proof
+//! of program equivalence.
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum HarnessVerdict { Pass, Fail, Inconclusive, None }
@@ -58,9 +60,45 @@ mod tests {
         gate(GateInput { harness_verdict: v, effective_reject: eff,
                          budget_exhausted: budget, stalled, diagnostic: diag }).terminal
     }
+    // Independent spec of the precedence, written as a match so the
+    // exhaustive enumeration below checks terminal+reason+disposition
+    // over the whole finite domain (4 verdicts x 16 bool combos = 64),
+    // including contradictory combinations. Exhaustive over this domain
+    // is not program equivalence with the Python gate. Invalid verdicts
+    // are unrepresentable in this typed API; Python refuses them typed.
+    fn spec(v: HarnessVerdict, eff: bool, budget: bool, stalled: bool, diag: bool)
+        -> (Terminal, &'static str, Disposition) {
+        let _ = diag;
+        if eff { (Terminal::OpenObstruction, "effective_counter_witness", Disposition::Reject) }
+        else if budget { (Terminal::Stalled, "budget_exhausted", Disposition::Reject) }
+        else if stalled { (Terminal::Stalled, "stall_rule", Disposition::Reject) }
+        else if v == HarnessVerdict::Pass {
+            (Terminal::Verified, "host_pass_no_effective_reject", Disposition::Accept)
+        } else { (Terminal::DiagnosticOnly, "diagnostic_or_inconclusive", Disposition::Reject) }
+    }
+    #[test]
+    fn exhaustive_finite_domain_matches_spec() {
+        let verdicts = [HarnessVerdict::Pass, HarnessVerdict::Fail,
+                        HarnessVerdict::Inconclusive, HarnessVerdict::None];
+        let mut n = 0;
+        for v in verdicts {
+            for bits in 0..16u8 {
+                let (eff, budget, stalled, diag) =
+                    (bits & 1 != 0, bits & 2 != 0, bits & 4 != 0, bits & 8 != 0);
+                let out = gate(GateInput { harness_verdict: v, effective_reject: eff,
+                    budget_exhausted: budget, stalled, diagnostic: diag });
+                let (t, r, d) = spec(v, eff, budget, stalled, diag);
+                assert_eq!(out.terminal, t, "terminal v={v:?} bits={bits}");
+                assert_eq!(out.reason, r, "reason v={v:?} bits={bits}");
+                assert_eq!(out.host_disposition, d, "disposition v={v:?} bits={bits}");
+                assert_eq!(out.authority_effect, None);
+                n += 1;
+            }
+        }
+        assert_eq!(n, 64);
+    }
     #[test]
     fn shared_fixture_table_matches_python() {
-        // Same cases as gate.FIXTURES in Python.
         assert_eq!(run(HarnessVerdict::Pass,false,false,false,false), Terminal::Verified);
         assert_eq!(run(HarnessVerdict::Pass,true,false,false,false), Terminal::OpenObstruction);
         assert_eq!(run(HarnessVerdict::Pass,false,true,false,false), Terminal::Stalled);
@@ -73,7 +111,6 @@ mod tests {
     }
     #[test]
     fn assertion_only_reject_has_no_effect() {
-        // There is no assertion input; a PASS with no effective witness verifies.
         let out = gate(GateInput { harness_verdict: HarnessVerdict::Pass,
             effective_reject: false, budget_exhausted: false, stalled: false, diagnostic: false });
         assert_eq!(out.terminal, Terminal::Verified);

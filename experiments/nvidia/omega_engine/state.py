@@ -7,7 +7,10 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass, field, asdict
 from pathlib import Path
-from .errors import Refusal, load_yaml_text, dump_yaml, require_int, require_str, check_keys
+from .errors import (Refusal, load_yaml_text, dump_yaml, require_int, require_str,
+                     check_keys, require_list, MAX_ITEMS)
+MUTAGEN_KINDS={"alien_substrate","single_rule_coupling","sparsity","parameter_shift",
+               "substrate_swap","negation","composition_swap"}
 AB_REF=re.compile(r"\bAB\d+\b")
 PORTFOLIO_KINDS=("alien_wildcard","coupler","boundary_anchor")
 TOP={"round_id","prompt","operons","dead_ends","antibodies","portfolio","budget","mutagens","sanctuary","stage_antibodies"}
@@ -33,8 +36,7 @@ class RoundState:
     def to_dict(self): return asdict(self)
 
 def _items(v, where):
-    if not isinstance(v,list): raise Refusal("TYPE_ERROR",f"{where} must be a list")
-    return v
+    return require_list(v,where)
 def validate_state_dict(d):
     check_keys(d,TOP,"state")
     for k in ("round_id","prompt","budget"):
@@ -43,7 +45,7 @@ def validate_state_dict(d):
     if d["round_id"]<0: raise Refusal("RANGE_ERROR","round_id < 0")
     antibodies=[]
     for a in _items(d.get("antibodies",[]),"antibodies"):
-        check_keys(a,{"id","definition"},"antibody")
+        check_keys(a,{"id","definition"},"antibody",required=("id","definition"))
         require_str(a.get("id"),"antibody.id",nonempty=True)
         require_str(a.get("definition"),"antibody.definition",nonempty=True)
         if AB_REF.fullmatch(a["definition"].strip()):
@@ -54,21 +56,21 @@ def validate_state_dict(d):
     dup([a.id for a in antibodies],"antibodies")
     operons=[]
     for o in _items(d.get("operons",[]),"operons"):
-        check_keys(o,{"id","text","source"},"operon")
+        check_keys(o,{"id","text","source"},"operon",required=("id","text"))
         operons.append(Operon(require_str(o.get("id"),"operon.id",nonempty=True),
                               require_str(o.get("text"),"operon.text",nonempty=True),
                               require_str(o.get("source",""),"operon.source")))
     dup([o.id for o in operons],"operons")
     dead=[]
     for o in _items(d.get("dead_ends",[]),"dead_ends"):
-        check_keys(o,{"id","text","reason"},"dead_end")
+        check_keys(o,{"id","text","reason"},"dead_end",required=("id","text"))
         dead.append(DeadEnd(require_str(o.get("id"),"dead_end.id",nonempty=True),
                             require_str(o.get("text"),"dead_end.text",nonempty=True),
                             require_str(o.get("reason",""),"dead_end.reason")))
     dup([o.id for o in dead],"dead_ends")
     portfolio=d.get("portfolio",{k:None for k in PORTFOLIO_KINDS})
-    check_keys(portfolio,set(PORTFOLIO_KINDS),"portfolio")
-    portfolio={k:portfolio.get(k) for k in PORTFOLIO_KINDS}
+    check_keys(portfolio,set(PORTFOLIO_KINDS),"portfolio",required=PORTFOLIO_KINDS)
+    portfolio={k:portfolio[k] for k in PORTFOLIO_KINDS}
     op_ids={o.id for o in operons}; seen=set()
     for k,v in portfolio.items():
         if v is not None:
@@ -76,7 +78,7 @@ def validate_state_dict(d):
             if v not in op_ids: raise Refusal("PORTFOLIO_UNKNOWN_OPERON",f"{k} -> {v}")
             if v in seen: raise Refusal("PORTFOLIO_DUPLICATE",f"{v} in two slots")
             seen.add(v)
-    b=d["budget"]; check_keys(b,{"max_calls","max_cost_units","spent_calls","spent_cost_units"},"budget")
+    b=d["budget"]; check_keys(b,{"max_calls","max_cost_units","spent_calls","spent_cost_units"},"budget",required=("max_calls","max_cost_units"))
     budget=Budget(require_int(b.get("max_calls"),"budget.max_calls"),
                   require_int(b.get("max_cost_units"),"budget.max_cost_units"),
                   require_int(b.get("spent_calls",0),"budget.spent_calls"),
@@ -86,19 +88,32 @@ def validate_state_dict(d):
     if budget.spent_calls>budget.max_calls or budget.spent_cost_units>budget.max_cost_units:
         raise Refusal("BUDGET_EXCEEDED","spent exceeds max")
     mutagens=[require_str(m,"mutagen",nonempty=True) for m in _items(d.get("mutagens",[]),"mutagens")]
+    for m in mutagens:
+        if m not in MUTAGEN_KINDS: raise Refusal("UNKNOWN_MUTAGEN",m)
+    if len(mutagens)!=len(set(mutagens)): raise Refusal("DUPLICATE_MUTAGEN","duplicate mutagen")
     sanctuary=[]
     for s in _items(d.get("sanctuary",[]),"sanctuary"):
-        check_keys(s,{"idea_id","entered_round","text"},"sanctuary")
+        check_keys(s,{"idea_id","entered_round","text"},"sanctuary",required=("idea_id","entered_round"))
         sanctuary.append(SanctuaryEntry(require_str(s.get("idea_id"),"idea_id",nonempty=True),
                                         require_int(s.get("entered_round"),"entered_round"),
                                         require_str(s.get("text",""),"sanctuary.text")))
     dup([s.idea_id for s in sanctuary],"sanctuary")
+    for s in sanctuary:
+        if s.entered_round<0 or s.entered_round>d["round_id"]:
+            raise Refusal("SANCTUARY_ROUND",f"{s.idea_id} entered {s.entered_round} at round {d['round_id']}")
+    # ids are one namespace across collections: cross-collection reuse refused
+    all_ids=[o.id for o in operons]+[o.id for o in dead]+[a.id for a in antibodies]\
+            +[s.idea_id for s in sanctuary]
+    if len(all_ids)!=len(set(all_ids)):
+        raise Refusal("DUPLICATE_ID","id reused across state collections")
     sa=d.get("stage_antibodies",{})
     if not isinstance(sa,dict): raise Refusal("TYPE_ERROR","stage_antibodies must be mapping")
     stage_antibodies={}
     for stage,ids in sa.items():
         require_str(stage,"stage name",nonempty=True)
-        stage_antibodies[stage]=[require_str(i,"stage antibody id",nonempty=True) for i in _items(ids,"stage_antibodies")]
+        ids=[require_str(i,"stage antibody id",nonempty=True) for i in _items(ids,"stage_antibodies")]
+        if len(ids)!=len(set(ids)): raise Refusal("DUPLICATE_ID",f"stage {stage} antibody twice")
+        stage_antibodies[stage]=ids
     # bare AB reference scan over every text field
     defined={a.id for a in antibodies}
     texts=[d["prompt"]]+[o.text for o in operons]+[o.source for o in operons]\
@@ -118,6 +133,7 @@ def is_well_formed(d):
 def load_state_text(text):
     d=load_yaml_text(text,"STATE_YAML_PARSE")
     if d is None: raise Refusal("STATE_EMPTY","state document is empty")
+    if not isinstance(d,dict): raise Refusal("TYPE_ERROR","state document must be a mapping")
     return validate_state_dict(d)
 def load_state(path): return load_state_text(Path(path).read_text(encoding="utf-8"))
 def dump_state(state): 

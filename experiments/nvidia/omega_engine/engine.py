@@ -136,3 +136,127 @@ def run_round(round_dir, seats, provider, crucible_path, state=None, prompt_text
     save("round_receipt.json",json.dumps(receipt,indent=2,sort_keys=True,default=str))
     receipt["files"]=files
     return receipt
+
+# --- deterministic offline entry point: all stages, synthetic proposals ---
+OFFLINE_LEDGER=("| Claim ID | Statement | Status |\n|---|---|---|\n"
+                "| `OFFLINE-SYNTH-01` | synthetic identity fixture | `OPEN` |\n")
+def run_offline_pipeline(round_dir, examples_dir=None):
+    """Deterministic, offline, synthetic-labelled integration of every
+    stage: state, stage graph, ingestion, opposition, consolidator,
+    independent checking, controller, host budget, receipt, independent
+    replay with checker reexecution, ablation, atlas. Proposals are exact
+    claims/witnesses; no asserted verdict strings. No live model call;
+    establishes plumbing only, no research/epistemic claim."""
+    from .ablation import ArmConfig, ablation_run_binding, run_ablation
+    from .archive import apply_antibodies, validate_mutagens, validate_portfolio
+    from .atlas import atlas_card, bind_receipt, check_card
+    from .consolidator import validate_consolidation
+    from .controller import BudgetAccountant, call_with_retry, replay_receipts, run_loop
+    from .errors import dump_yaml
+    from .opposition import adjudicate
+    from .roster import load_roster
+    from .stage_graph import load_stage_graph
+    from .state import load_state
+    from .verifiers import RationalIdentityChecker
+    rd=Path(round_dir); rd.mkdir(parents=True,exist_ok=True)
+    examples=Path(examples_dir) if examples_dir else Path(__file__).parent/"examples"
+    executed=[]; skipped=[]
+    state=load_state(examples/"state.yaml"); executed.append("state_load")
+    graph=[s.id for s in load_stage_graph(examples/"controller.yaml")]
+    executed.append("stage_graph")
+    roster=load_roster(examples/"roster.yaml"); seats=roster.preset("default")
+    executed.append("roster_preset_offline_validation")
+    validate_portfolio(state.portfolio,{o.id for o in state.operons})
+    validate_mutagens(state.mutagens)
+    sanctuary=apply_antibodies([{"idea_id":"seed","entered_round":state.round_id}],
+                               {"seed"},state.round_id+2)
+    executed.append("archive_portfolio_mutagens_sanctuary")
+    true_stmt="(x+1)**2 == x**2 + 2*x + 1"
+    false_stmt="(x+1)**2 == x**2 + 1"
+    proposal={"claim_id":"OFFLINE-SYNTH-01","synthetic":True,
+              "claim":{"kind":"rational_identity","statement":true_stmt},
+              "witness":{"kind":"rational_identity","statement":true_stmt}}
+    provider=FakeProvider({"constructor":[json.dumps(proposal)],
+        "opposer":["1. Keep. No defect in the synthetic fixture."],
+        "consolidator":["synthetic next state follows"]})
+    accountant=BudgetAccountant(40,0,0)
+    seat_objs={n:Seat(n,seats[n].key if n in seats else "fake-model")
+               for n in ("constructor","opposer","consolidator")}
+    reply,_=call_with_retry(provider,seat_objs["constructor"],"synthetic proposal prompt",
+                            accountant=accountant)
+    ingested=json.loads(reply.text); executed.append("ingestion_synthetic_proposal")
+    if ingested.get("synthetic") is not True:
+        raise Refusal("OFFLINE_SYNTHETIC_LABEL","proposal must be labelled synthetic")
+    opp=adjudicate(
+        ["1. Reject. False variant is false.\n"
+         "WITNESS: rational: CLAIM_ID: OFFLINE-SYNTH-01; (1+1)**2 != 1**2 + 1",
+         "1. Keep. True variant stands."],
+        None,intended_claim_id="OFFLINE-SYNTH-01")
+    executed.append("opposition_valid_counterexample_classification")
+    nxt=state.to_dict(); nxt["round_id"]=state.round_id+1
+    nxt["budget"]["spent_calls"]=accountant.spent_calls
+    validated=validate_consolidation(state,dump_yaml(nxt))
+    executed.append("consolidator_validation")
+    checker=RationalIdentityChecker()
+    receipts=rd/"controller_receipts.jsonl"
+    def runner(rnd):
+        for seat_name in ("opposer","consolidator"):
+            call_with_retry(provider,seat_objs[seat_name],"synthetic prompt",
+                            accountant=accountant)
+        return {"verification":{"claim_id":ingested["claim_id"],
+                                "claim":ingested["claim"],"witness":ingested["witness"]},
+                "new_checked_operons":1,"claim_ids":["OFFLINE-SYNTH-01"]}
+    result=run_loop(runner,5,40,0,receipts_path=receipts,checker=checker,
+                    accountant=accountant,
+                    run_binding={"arm":"offline","seed":0,"run_id":"offline-main"})
+    executed.append("independent_checking_controller_host_budget_receipt")
+    replay=replay_receipts(receipts,checker=checker)
+    executed.append("independent_replay_checker_reexecution")
+    prompt_cfg={"template":"offline_synthetic_v1","synthetic":True}
+    arms=(ArmConfig("mono","monolithic",("fake-model",),"offline_crucible",(1,2,3),
+                    budget_calls=10,prompt_config=prompt_cfg,crucible_version="synthetic-1",
+                    checker_name=checker.name,checker_version=checker.version),
+          ArmConfig("split","split",("fake-model",),"offline_crucible",(1,2,3),
+                    budget_calls=10,prompt_config=prompt_cfg,crucible_version="synthetic-1",
+                    checker_name=checker.name,checker_version=checker.version))
+    def ablation_runner(arm,seed):
+        acc=BudgetAccountant(10,0,0); acc.reserve(3,0,label=f"ablation:{arm.name}:{seed}")
+        stmt=true_stmt if arm.kind=="split" else false_stmt
+        path=rd/f"ablation_{arm.name}_{seed}.jsonl"
+        run_loop(lambda rnd:{"verification":{"claim_id":"OFFLINE-SYNTH-01",
+                    "claim":{"kind":"rational_identity","statement":stmt},
+                    "witness":{"kind":"rational_identity","statement":stmt}},
+                    "new_checked_operons":1,"diagnostic":arm.kind=="monolithic"},
+                 5,10,0,receipts_path=path,checker=checker,accountant=acc,
+                 run_binding=ablation_run_binding(arm,seed,f"offline-{arm.name}-{seed}"))
+        return path
+    ablation=run_ablation(arms[0],arms[1],ablation_runner,checker=checker)
+    executed.append("ablation_paired_bound_receipts")
+    bound_receipt={"round_id":state.round_id,"terminal":result["terminal"],
+        "claim_bindings":[{"claim_id":"OFFLINE-SYNTH-01","claim":ingested["claim"],
+            "witness":dict(ingested["witness"],claim_id="OFFLINE-SYNTH-01"),
+            "verification_level":replay["verification_level"]}]}
+    binding=bind_receipt(bound_receipt,OFFLINE_LEDGER)
+    card=atlas_card(binding); check_card(card,OFFLINE_LEDGER,bound_receipt)
+    (rd/"atlas_card.md").write_text(card,encoding="utf-8")
+    executed.append("atlas_binding")
+    skipped.append("live_model_calls: NOT_RUN (offline synthetic only)")
+    skipped.append("lean_replay: NOT_RUN in offline pipeline (separate checker tests)")
+    receipt={"authority_effect":None,"synthetic":True,
+        "stages_executed":executed,"stages_skipped":skipped,
+        "stage_graph_order":graph,"terminal":result["terminal"],
+        "replay_level":replay["verification_level"],
+        "opposition_rejection_classes":opp["rejection_classes"],
+        "opposition_terminal":opp["terminal"],
+        "next_round_id":validated.round_id,"sanctuary":sanctuary,
+        "budget":accountant.snapshot(),
+        "ablation":{k:{"counts":v["counts"],"incomplete":v["incomplete"]}
+                    for k,v in ablation["table"].items()},
+        "atlas":{"terminal_source":binding["terminal_source"],
+                 "ledger_revision":binding["ledger_revision"],
+                 "claim_bindings":binding["claim_bindings"]},
+        "does_not_establish":"any research, immune-separation, new-math or "
+                             "epistemic-correctness claim; synthetic plumbing only"}
+    (rd/"offline_receipt.json").write_text(
+        json.dumps(receipt,indent=2,sort_keys=True,default=str),encoding="utf-8")
+    return receipt

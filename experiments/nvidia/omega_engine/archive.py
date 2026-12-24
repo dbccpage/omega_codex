@@ -5,10 +5,8 @@ an idea entered at round r is protected in r and r+1 and judged at r+2.
 Does not establish: that a protected idea is good, only that judgement is deferred.
 """
 from __future__ import annotations
-from .errors import Refusal, require_int, require_str
-from .state import PORTFOLIO_KINDS
-MUTAGEN_KINDS={"alien_substrate","single_rule_coupling","sparsity","parameter_shift",
-               "substrate_swap","negation","composition_swap"}
+from .errors import Refusal, require_int, require_str, require_list
+from .state import PORTFOLIO_KINDS, MUTAGEN_KINDS
 def validate_portfolio(portfolio, operon_ids=None):
     if not isinstance(portfolio,dict): raise Refusal("TYPE_ERROR","portfolio must be mapping")
     if set(portfolio)!=set(PORTFOLIO_KINDS):
@@ -24,7 +22,7 @@ def validate_portfolio(portfolio, operon_ids=None):
         seen.add(v)
     return {k:portfolio[k] for k in PORTFOLIO_KINDS}
 def validate_mutagens(mutagens):
-    if not isinstance(mutagens,list): raise Refusal("TYPE_ERROR","mutagens must be list")
+    require_list(mutagens,"mutagens")
     for m in mutagens:
         require_str(m,"mutagen",nonempty=True)
         if m not in MUTAGEN_KINDS: raise Refusal("UNKNOWN_MUTAGEN",m)
@@ -36,8 +34,16 @@ def sanctuary_status(entered_round, current_round):
     return "protected" if current_round-entered_round<2 else "judged"
 def apply_antibodies(ideas, failing_ids, current_round):
     """ideas: [{idea_id, entered_round}]; failing_ids: host-checked antibody failures."""
-    out=[]
+    if not isinstance(ideas,list): raise Refusal("TYPE_ERROR","ideas must be list")
+    if not isinstance(failing_ids,(set,list,tuple)): raise Refusal("TYPE_ERROR","failing_ids")
+    seen=set(); out=[]
     for idea in ideas:
+        if not isinstance(idea,dict) or set(idea)-{"idea_id","entered_round","text"} \
+                or "idea_id" not in idea or "entered_round" not in idea:
+            raise Refusal("SANCTUARY_SHAPE",f"bad idea record {idea!r}")
+        require_str(idea["idea_id"],"idea_id",nonempty=True)
+        if idea["idea_id"] in seen: raise Refusal("DUPLICATE_ID",idea["idea_id"])
+        seen.add(idea["idea_id"])
         status=sanctuary_status(idea["entered_round"],current_round)
         failing=idea["idea_id"] in failing_ids
         if status=="protected": outcome="protected_survives"
