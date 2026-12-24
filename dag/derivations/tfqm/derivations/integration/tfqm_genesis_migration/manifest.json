@@ -11,44 +11,44 @@
       "sha256": "1912513047b6aa9752b567831d7b084a16da30ee7d52208d9305efb951841007"
     },
     {
-      "source_path": "dag/derivations/01_pregenesis/checks/pgw-context-fidelity.contract.score.yaml",
-      "destination_path": "dag/derivations/01_pregenesis/checks/pgw-context-fidelity.contract.score.yaml",
+      "source_path": "dag/derivations/01_pregenesis/checks_pgw-context-fidelity.contract.score.yaml",
+      "destination_path": "dag/derivations/01_pregenesis/checks_pgw-context-fidelity.contract.score.yaml",
       "blob_sha1": "0da1ab9fbfa30d972695b202834c72944c8a93ce",
       "sha256": "9fdec1d21c60a26ccdc3284e04ed4caed7f96352df2d7de9798952faf5004e28"
     },
     {
       "source_path": "dag/derivations/01_pregenesis/checks/pgw-context-fidelity.py",
-      "destination_path": "dag/derivations/01_pregenesis/checks/pgw-context-fidelity.py.txt",
+      "destination_path": "dag/derivations/01_pregenesis/checks_pgw-context-fidelity.py.txt",
       "blob_sha1": "9ed030d46ab88e55672ebf20102f745f54024ea8",
       "sha256": "9c56da423942d7e391c2559cf558f7d09d6723306dce7657f80ddd4c0e960009"
     },
     {
-      "source_path": "dag/derivations/01_pregenesis/checks/pgw-identity-convention-undecidable.contract.score.yaml",
-      "destination_path": "dag/derivations/01_pregenesis/checks/pgw-identity-convention-undecidable.contract.score.yaml",
+      "source_path": "dag/derivations/01_pregenesis/checks_pgw-identity-convention-undecidable.contract.score.yaml",
+      "destination_path": "dag/derivations/01_pregenesis/checks_pgw-identity-convention-undecidable.contract.score.yaml",
       "blob_sha1": "0a792ea96a9ecb9264ab68c4d3c46e7bb290e355",
       "sha256": "a67890338154319a373745ee930430e8b90021640aaca7081965502efbefcecd"
     },
     {
       "source_path": "dag/derivations/01_pregenesis/checks/pgw-identity-convention-undecidable.py",
-      "destination_path": "dag/derivations/01_pregenesis/checks/pgw-identity-convention-undecidable.py.txt",
+      "destination_path": "dag/derivations/01_pregenesis/checks_pgw-identity-convention-undecidable.py.txt",
       "blob_sha1": "555e86454363906bf104d81b2bb3092dac8ef9a5",
       "sha256": "cdb0ef8292785b35a0ec2f28c112fab192b39f91be0d3da290b4ca5774a34b98"
     },
     {
-      "source_path": "dag/derivations/01_pregenesis/checks/tfq-0374.contract.score.yaml",
-      "destination_path": "dag/derivations/01_pregenesis/checks/tfq-0374.contract.score.yaml",
+      "source_path": "dag/derivations/01_pregenesis/checks_tfq-0374.contract.score.yaml",
+      "destination_path": "dag/derivations/01_pregenesis/checks_tfq-0374.contract.score.yaml",
       "blob_sha1": "78ac94a7db85a9d2a055ff8e3f71e76dd7fdc0d3",
       "sha256": "5bc42effc8f649c08b3cc894dd3a1e3658852f64df8300bdf2c38f667ca6f65c"
     },
     {
       "source_path": "dag/derivations/01_pregenesis/checks/tfq-0374.py",
-      "destination_path": "dag/derivations/01_pregenesis/checks/tfq-0374.py.txt",
+      "destination_path": "dag/derivations/01_pregenesis/checks_tfq-0374.py.txt",
       "blob_sha1": "5cc4199c3ea060115d73fb241698c5a90580fe89",
       "sha256": "e078901e6586164bd3cf02806eb177a33a788ba9a5f2cadf562f132c4809a6b3"
     },
     {
       "source_path": "dag/derivations/01_pregenesis/checks/tfq-0376.py",
-      "destination_path": "dag/derivations/01_pregenesis/checks/tfq-0376.py.txt",
+      "destination_path": "dag/derivations/01_pregenesis/checks_tfq-0376.py.txt",
       "blob_sha1": "0414e3efc798af803a5e8eedc33bad796d154865",
       "sha256": "40cf6f40496db5212308906347a0cc1d48cef8521837d9c4b34756d0e59f37d5"
     },

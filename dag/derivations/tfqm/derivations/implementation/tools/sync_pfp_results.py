@@ -196,7 +196,7 @@ def generated_files(root: Path = ROOT):
     if errors:
         raise ValueError('pfp review decisions invalid:\n  ' + '\n  '.join(errors))
     refs_of = reviewed_refs(dag)
-    aliases = json.loads((folder / 'derivations/implementation/fragments/unified_dag.json').read_text(encoding='utf-8'))['row_aliases']
+    aliases = json.loads((folder / '../fragments/unified_dag.json').read_text(encoding='utf-8'))['row_aliases']
     out = []
     for record in dag['records']:
         if record.get('source_slice') not in GENERATED_SLICES:

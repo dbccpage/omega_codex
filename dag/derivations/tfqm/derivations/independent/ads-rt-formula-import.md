@@ -14,7 +14,7 @@ Ryu and Takayanagi (2006, `arXiv:hep-th/0603001`, Section 1 eq. (1.5) p. 2) stat
 $$S_A = \frac{\mathrm{Area}(\gamma_A)}{4 G_N^{(d+2)}},$$
 where $\gamma_A$ is the minimal-area static bulk $d$-surface anchored on $\partial A$. In Section 2 (eqs. (2.1), (2.5)-(2.6) p. 3), for $\mathrm{AdS}_3 / \mathrm{CFT}_2$ with regulated geodesic length $L_{\gamma_A} = 2 R_{\mathrm{AdS}} \ln\!\left(\frac{L}{\pi a}\sin\frac{\pi \ell}{L}\right)$ and the Brown-Henneaux central charge $c = \frac{3 R_{\mathrm{AdS}}}{2 G_N^{(3)}}$, this formula reproduces the 2D CFT single-interval formula $S_A = \frac{c}{3}\ln\!\left(\frac{L}{\pi a}\sin\frac{\pi \ell}{L}\right)$.
 
-In this repository, the continuum Ryu-Takayanagi formula remains an `IMPORTED_ASSUMPTION`: it presupposes both a continuum boundary Hilbert space with well-defined subregion von Neumann entropy and a smooth bulk geometry with minimal surfaces. Neither the repository's finite von Neumann entropy dichotomy ([EntropyDichotomy.lean](../../../lean4/EntropyDichotomy.lean), `FQ-ENTROPY-DICHOTOMY-BAKER`) nor its exact rational Regge action proxy ([action.rs](../../../code/rust/src/engine/engine_general_relativity/src/exact_regge/action.rs), `TFQ-0100`) provides a minimal-surface area in a continuum bulk geometry.
+In this repository, the continuum Ryu-Takayanagi formula remains an `IMPORTED_ASSUMPTION`: it presupposes both a continuum boundary Hilbert space with well-defined subregion von Neumann entropy and a smooth bulk geometry with minimal surfaces. Neither the repository's finite von Neumann entropy dichotomy ([EntropyDichotomy.lean](../../../../../fm/lean/Math/Probability/EntropyDichotomy.lean), `FQ-ENTROPY-DICHOTOMY-BAKER`) nor its exact rational Regge action proxy ([action.rs](../../../code/rust/src/engine/engine_general_relativity/src/exact_regge/action.rs), `TFQ-0100`) provides a minimal-surface area in a continuum bulk geometry.
 
 ---
 
@@ -39,7 +39,7 @@ In this repository, the continuum Ryu-Takayanagi formula remains an `IMPORTED_AS
 
 ### 2.2 Von Neumann Entropy Dichotomy Fence (`FQ-ENTROPY-DICHOTOMY-BAKER`)
 
-Importing [`C750B01`](../../../lean4/EntropyDichotomy.lean#L11-L248):
+Importing [`C750B01`](../../../../../fm/lean/Math/Probability/EntropyDichotomy.lean#L11-L248):
 - Every rational RT ratio $(\mathrm{rtLeadingEntropy}(\mathrm{area}, G_N) : \mathbb{R})$ is algebraic over $\mathbb{Q}$ ([`rtLeadingEntropy_realCast_isAlgebraic`](../../../lean4/AdsRtFormulaImport.lean#L159-L161)).
 - Under `BakerCitedInput`, for every mixed algebraic spectrum $s : \mathrm{AlgebraicSpectrum}\, d$ ($\neg \mathrm{Pure}(s)$), the natural-log von Neumann entropy $\mathrm{entropy}(s) = -\sum_i p_i \ln p_i$ is transcendental over $\mathbb{Q}$, and therefore cannot equal any rational RT ratio:
   $$\mathrm{entropy}(s) \neq (\mathrm{rtLeadingEntropy}(\mathrm{area}, G_N) : \mathbb{R})$$

@@ -5,7 +5,7 @@ Status: AI-drafted, awaiting human review.
 AuthorityEffect: None.
 
 This derivation for `FQ-GLEASON-QI3-FRAME-FUNCTIONS` is formalized in
-`fm/lean/BornGaussianTomographyReduction.lean` (`BornFinite.GaussianTomography`)
+`fm/lean/Sciences/Physics/Quantum/BornGaussianTomographyReduction.lean` (`BornFinite.GaussianTomography`)
 and checked by `dag/derivations/10_finite_qm_core/checks/fq-gleason-qi3-tomography.py` and
 `dag/derivations/implementation/checker_tests/test_fq_gleason_qi3_frame_functions.py`. It reduces the
 general signed and nonnegative classification problems to exact nine-ray
@@ -137,7 +137,7 @@ is a well-defined surjection U -> Herm_3(K), by Section 2 and the nine-ray
 reconstruction. Its target has Q-dimension nine.
 
 The target operator space `HermForm3` is formalized in
-`fm/lean/BornGaussianTomographyReduction.lean` with nondegenerate rational
+`fm/lean/Sciences/Physics/Quantum/BornGaussianTomographyReduction.lean` with nondegenerate rational
 Frobenius trace pairing `traceInner` (`traceInner_self_nonneg`,
 `traceInner_self_eq_zero_iff`, `traceInner_ext`) and rank-1 ray projector map
 `rayProj` satisfying `traceInner ρ (rayProj v) = quadRay ρ v`
@@ -253,7 +253,7 @@ nonnegative non-quadratic frame function `exoticQi3(v) = (1 + s3(v)) / 3`
 
 ## 8. Regularity, Continuity, and Field-Extension Hypotheses Eliminating `3`-Adic Residuals
 
-Section 9 of `fm/lean/BornGaussianTomographyReduction.lean` formalizes three
+Section 9 of `fm/lean/Sciences/Physics/Quantum/BornGaussianTomographyReduction.lean` formalizes three
 complementary regularity and field-extension mechanisms that eliminate `s3`
 (and, for projector linearity, every zero-weight residual vanishing on the nine
 tomography rays):
@@ -520,13 +520,13 @@ tomography rays):
   `normalizeAtZero_isFrameFunction`, `eq_quadRay_all_of_zero_at_zero`), and the
   non-unit orthogonal frame identity (`quadNum_orthogonal_weighted_sum`,
   `quadRay_frame_sum`, `quadRay_isFrameFunction`) are kernel-checked in
-  `fm/lean/BornGaussianTomographyReduction.lean`.
+  `fm/lean/Sciences/Physics/Quantum/BornGaussianTomographyReduction.lean`.
 - The signed and nonnegative residual-reduction equivalences
   (`signed_rigidity_iff_zero_residual`,
   `nonneg_rigidity_iff_bounded_zero_residual`) together with the global
   quadratic ray bound (`abs_quadRay_le`, `nonneg_residual_is_bounded`) and
   one-sided-to-two-sided bound (`one_sided_lower_bound_implies_upper_bound`)
-  are kernel-checked in `fm/lean/BornGaussianTomographyReduction.lean`.
+  are kernel-checked in `fm/lean/Sciences/Physics/Quantum/BornGaussianTomographyReduction.lean`.
 - The operator-space Frobenius trace pairing (`traceInner`,
   `traceInner_self_nonneg`, `traceInner_self_eq_zero_iff`, `traceInner_ext`),
   rank-1 ray projectors (`rayProj`, `traceInner_rayProj`, `rayProj_tr`), frame
@@ -539,12 +539,12 @@ tomography rays):
   `quadRay_witness_p7_kernel_relation`, `s7_witness_p7_kernel_separation`,
   `rayProj_witness_p11_decomp`, `quadRay_witness_p11_kernel_relation`,
   `sp11_witness_p11_kernel_separation`) are kernel-checked in
-  `fm/lean/BornGaussianTomographyReduction.lean`.
+  `fm/lean/Sciences/Physics/Quantum/BornGaussianTomographyReduction.lean`.
 - The `(1+i)`-adic norm-parity characterization on primitive Gaussian-integer
   vectors (`gaussian_coord_norm_mod_four`,
   `primitive_gaussian_norm_mod_four_iff`, `gaussian_norm_div_four_witness`,
   `gaussian_norm_eight_primitive_witness`) is kernel-checked in
-  `fm/lean/BornGaussianTomographyReduction.lean`.
+  `fm/lean/Sciences/Physics/Quantum/BornGaussianTomographyReduction.lean`.
 - The uniform prime-indexed residual family `sp p` and its decidable modular
   specification `InertPrimeSpec p` (`sp_three_eq_s3`, `sp_seven_eq_s7`,
   `sp_isBoundedOnRays`, `sp_vanishes_on_nine_rays`, `inertPrimeSpec_eleven`,
@@ -572,7 +572,7 @@ tomography rays):
   `exoticQi7_isNonnegFrameFunction`, `exoticQi7_not_quadratic`,
   `exoticComb37_isNonnegFrameFunction`, `exoticComb37_quadratic_iff`,
   `not_signed_quadratic_rigidity`, `not_nonneg_quadratic_rigidity`) are
-  kernel-checked in `fm/lean/BornGaussianTomographyReduction.lean`.
+  kernel-checked in `fm/lean/Sciences/Physics/Quantum/BornGaussianTomographyReduction.lean`.
 - The single-prime, two-prime, three-prime, and general `m`-prime elimination
   mechanisms in Section 9—selective archimedean oscillation and discontinuity at
   `tomo_e1` together with positive-control continuity of `quadRay rho`
@@ -653,7 +653,7 @@ tomography rays):
   `s7_pythagEqRot_invariant_v7`, `sp11_pythagEqRot_invariant_v11`,
   `orthoParallelogram_at_e1_iff_zero_of_pythagEqRot_one_invariant`,
   `nonneg_pole_perturbation_vanishes_on_equator`)—are kernel-checked in
-  `fm/lean/BornGaussianTomographyReduction.lean`.
+  `fm/lean/Sciences/Physics/Quantum/BornGaussianTomographyReduction.lean`.
 
 ## What is assumed
 

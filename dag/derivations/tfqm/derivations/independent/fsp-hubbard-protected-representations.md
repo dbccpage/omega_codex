@@ -44,7 +44,7 @@ With the field-dependent prefactor $C(s) = h^{-\sum_{i,t} s_{i,t}} > 0$, the tot
 $$W(s) = C(s) \, [d(s)]^2 \ge 0.$$
 This nonnegativity holds for any lattice graph $G$ (including frustrated or non-bipartite graphs such as triangles) and at any chemical potential $\mu$ / fugacity $z$.
 
-In Lean 4 (`fm/lean/Math/FermionSign/FermionSignHubbardProtected.lean`), this is formalized as `attractive_pairing_sq_nonneg` and `attractive_weight_nonneg`.
+In Lean 4 (`fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignHubbardProtected.lean`), this is formalized as `attractive_pairing_sq_nonneg` and `attractive_weight_nonneg`.
 
 ### 2.2 Half-Filled Bipartite Hypothesis (Repulsive Particle-Hole Protection)
 In the repulsive Hubbard model ($U > 0$) at half filling ($\mu = 0$, so $z = 1$) on a bipartite graph $G$ (with bipartition $V = A \cup B$):
@@ -73,7 +73,7 @@ In Lean 4, this is formalized as `half_filled_bipartite_weight_eq` and `half_fil
 
 When either the bipartite condition or the half-filling condition is omitted, the symmetry relations $\eta T \eta = T^{-1}$ and $\eta V_\downarrow \eta = V_\uparrow^{-1}$ break down. Without an algebraic pairing identity, individual auxiliary-field configurations can acquire opposite signs ($d_\uparrow > 0$ and $d_\downarrow < 0$), resulting in strictly negative determinant product weights $W(s) < 0$.
 
-Two concrete rational witnesses from `atlas/archive/papers/core/fsp/docs/sql_meron_hubbard.md` §5 and `code/python/src/fsp/sign_sql/exact_models.py` have been independently recomputed using SymPy and plain Python (zero repository imports):
+Two concrete rational witnesses from `atlas/ANA-320-FSP/docs/sql_meron_hubbard.md` §5 and `code/python/src/fsp/sign_sql/exact_models.py` have been independently recomputed using SymPy and plain Python (zero repository imports):
 
 ### 3.1 Witness 1: Doped 4-Site Ring (Broken Half-Filling)
 - **Geometry:** 4-site periodic ring ($|V|=4$, bonds $(0,1), (1,2), (2,3), (0,3)$), 4 time slices ($M=4$).
