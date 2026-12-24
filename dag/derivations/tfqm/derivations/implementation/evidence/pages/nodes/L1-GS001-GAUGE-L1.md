@@ -47,11 +47,11 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/Analysis/L1SignedPermutationGauge.lean`
 
-- file: [fm/lean/Math/Analysis/L1SignedPermutationGauge.lean](../../../../../../lean4/L1SignedPermutationGauge.lean)
+- file: [fm/lean/Math/Analysis/L1SignedPermutationGauge.lean](../../../../../../../../fm/lean/Math/Analysis/L1SignedPermutationGauge.lean)
 - sha256 (`bytes`): `e4a66a1f3bbbeab211980d213bcfb68daf75ed2a9927e690730c4bb448a2ba65`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_l1-gs001-gauge-l1_lean_replay.json (L1SignedPermutationGauge)
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_l1-gs001-gauge-l1_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_l1-gs001-gauge-l1_lean_replay.json) (module `L1SignedPermutationGauge`): recorded sha256 `e4a66a1f3bbbeab211980d213bcfb68daf75ed2a9927e690730c4bb448a2ba65` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_l1-gs001-gauge-l1_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_l1-gs001-gauge-l1_lean_replay.json) (module `L1SignedPermutationGauge`): recorded sha256 `e4a66a1f3bbbeab211980d213bcfb68daf75ed2a9927e690730c4bb448a2ba65` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build L1SignedPermutationGauge`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -81,9 +81,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Rust: `code/rust/src/wdp/gauge_classification.rs`
+### Rust: `code/rust/wdp/gauge_classification.rs`
 
-- file: [code/rust/src/wdp/gauge_classification.rs](../../../../../../code/rust/src/wdp/gauge_classification.rs)
+- file: [code/rust/wdp/gauge_classification.rs](../../../../../../../../code/rust/wdp/gauge_classification.rs)
 - sha256 (`bytes`): `938dd12132fd41cdcdc3ebe3daa421dc174de67c1ecc1d9279ae0a05b2f17ef3`
 - cited in: record TFQ-0356
 - note: no test is cited for this symbol; its crate is tfqm_wdp
@@ -98,7 +98,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/07_l1_emergence/tfq_0356_keep_the_m_compatible_gauge_route_to_weighted_l1_on_its_own_hypothesis.md`
 
-- file: [dag/derivations/07_l1_emergence/tfq_0356_keep_the_m_compatible_gauge_route_to_weighted_l1_on_its_own_hypothesis.md](../../../../../../dag/derivations/07_l1_emergence/tfq_0356_keep_the_m_compatible_gauge_route_to_weighted_l1_on_its_own_hypothesis.md)
+- file: [dag/derivations/07_l1_emergence/tfq_0356_keep_the_m_compatible_gauge_route_to_weighted_l1_on_its_own_hypothesis.md](../../../../../../07_l1_emergence/tfq_0356_keep_the_m_compatible_gauge_route_to_weighted_l1_on_its_own_hypothesis.md)
 - sha256 (`lf-normalised`): `a3744d77175b6d541f9611f62e850d308e802e4125077202f96e70488791a209`
 - generated view: listed, not counted
 - cited in: record TFQ-0356

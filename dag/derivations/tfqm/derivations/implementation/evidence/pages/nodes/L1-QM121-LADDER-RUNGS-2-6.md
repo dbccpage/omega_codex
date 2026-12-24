@@ -47,13 +47,13 @@ QM_121 rungs 2-6: rung 2 PROVED prose (ENC-1126); rungs 1 and 6 'MECHANIZED reus
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `fm/lean/DerivationDagQMClosure.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean`
 
-- file: [fm/lean/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
 - sha256 (`bytes`): `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154`
 - cited in: node.lean
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json) (module `DerivationDagQMClosure`): recorded sha256 `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json) (module `DerivationDagQMClosure`): recorded sha256 `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build DerivationDagQMClosure`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -63,13 +63,13 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `fm/lean/Studies/GaussianMatrixRecoveryLift.lean`
+### Lean: `fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean`
 
-- file: [fm/lean/Studies/GaussianMatrixRecoveryLift.lean](../../../../../../lean4/GaussianMatrixRecoveryLift.lean)
+- file: [fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean](../../../../../../../../fm/lean/Derivations/Studies/GaussianMatrixRecoveryLift.lean)
 - sha256 (`bytes`): `813949e4c8c6527c7aff48899a2fc00917b4af143d929d3b5161208973a6bb34`
 - cited in: node.lean, record TFQ-0309
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_tfq-0006_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_tfq-0006_lean_replay.json) (module `GaussianMatrixRecoveryLift`): recorded sha256 `813949e4c8c6527c7aff48899a2fc00917b4af143d929d3b5161208973a6bb34` matches the current file; exit code 0; Lean None; Mathlib `-`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_tfq-0006_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_tfq-0006_lean_replay.json) (module `GaussianMatrixRecoveryLift`): recorded sha256 `813949e4c8c6527c7aff48899a2fc00917b4af143d929d3b5161208973a6bb34` matches the current file; exit code 0; Lean None; Mathlib `-`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build GaussianMatrixRecoveryLift`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -92,7 +92,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/09_finite_hilbert/tfq_0309_ingredient_ladder_stops_before_the_imported_ceiling.md`
 
-- file: [dag/derivations/09_finite_hilbert/tfq_0309_ingredient_ladder_stops_before_the_imported_ceiling.md](../../../../../../dag/derivations/09_finite_hilbert/tfq_0309_ingredient_ladder_stops_before_the_imported_ceiling.md)
+- file: [dag/derivations/09_finite_hilbert/tfq_0309_ingredient_ladder_stops_before_the_imported_ceiling.md](../../../../../../09_finite_hilbert/tfq_0309_ingredient_ladder_stops_before_the_imported_ceiling.md)
 - sha256 (`lf-normalised`): `4a37445fc3b1ba926c617291804acdc1b83fd329d29aee36e58c8e85e5167656`
 - generated view: listed, not counted
 - cited in: record TFQ-0309

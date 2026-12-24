@@ -28,7 +28,7 @@ None recorded.
 
 ## Bottleneck
 
-Lean checks two numerical identities, 1^2 + 0^2 = 1^4 + 0^4 and (1^2 + 1^2)^2 != 1^4 + 1^4, which compare unnormalized sums only. Neither shows the normalized rules disagreeing: at (1,1) both normalized readouts are (1/2, 1/2). The disagreement at (1,2) is checked by exact computation (atlas/archive/finite_carriers_to_born/review_controls.rs), not in Lean. That the quartic rule is a normalized map with the same additive structure is a native check.
+Lean checks two numerical identities, 1^2 + 0^2 = 1^4 + 0^4 and (1^2 + 1^2)^2 != 1^4 + 1^4, which compare unnormalized sums only. Neither shows the normalized rules disagreeing: at (1,1) both normalized readouts are (1/2, 1/2). The disagreement at (1,2) is checked by exact computation (atlas/ANA-300-TFQM/code/rust/review_controls.rs), not in Lean. That the quartic rule is a normalized map with the same additive structure is a native check.
 
 ## Source status
 
@@ -45,13 +45,13 @@ Thm 6 Part 1 PROVEN / SCOPE FENCE; finite_qm audit: cited Lean declaration 'was 
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `fm/lean/Studies/BornPairingBoundary.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/BornPairingBoundary.lean`
 
-- file: [fm/lean/Studies/BornPairingBoundary.lean](../../../../../../lean4/BornPairingBoundary.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/BornPairingBoundary.lean](../../../../../../../../fm/lean/Sciences/Physics/Quantum/BornPairingBoundary.lean)
 - sha256 (`bytes`): `1a25c045a339b3b72e372dec8ea59683a40558820e302ab6f44bd0d8b518ee29`
 - cited in: node.lean
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json) (module `BornPairingBoundary`): recorded sha256 `1a25c045a339b3b72e372dec8ea59683a40558820e302ab6f44bd0d8b518ee29` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json) (module `BornPairingBoundary`): recorded sha256 `1a25c045a339b3b72e372dec8ea59683a40558820e302ab6f44bd0d8b518ee29` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build BornPairingBoundary`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -62,21 +62,21 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/QuantumInfo/BornRedundancy.lean`
 
-- file: [fm/lean/Math/QuantumInfo/BornRedundancy.lean](../../../../../../lean4/BornRedundancy.lean)
+- file: [fm/lean/Math/QuantumInfo/BornRedundancy.lean](../../../../../../../../fm/lean/Math/QuantumInfo/BornRedundancy.lean)
 - sha256 (`bytes`): `8868c1ceab52414128cac38a298bd28ca9cfc723613053c01ee90f23933b830b`
 - cited in: record TFQ-0305
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json) (module `BornRedundancy`): recorded sha256 `8868c1ceab52414128cac38a298bd28ca9cfc723613053c01ee90f23933b830b` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json) (module `BornRedundancy`): recorded sha256 `8868c1ceab52414128cac38a298bd28ca9cfc723613053c01ee90f23933b830b` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build BornRedundancy`
 - counts toward the grade: yes
 
-### Lean: `fm/lean/DerivationDagQMClosure.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean`
 
-- file: [fm/lean/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
 - sha256 (`bytes`): `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154`
 - cited in: node.lean
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json) (module `DerivationDagQMClosure`): recorded sha256 `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json) (module `DerivationDagQMClosure`): recorded sha256 `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build DerivationDagQMClosure`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -94,7 +94,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/08_l1_to_l2/tfq_0305_sector_weights_do_not_force_the_quadratic_form.md`
 
-- file: [dag/derivations/08_l1_to_l2/tfq_0305_sector_weights_do_not_force_the_quadratic_form.md](../../../../../../dag/derivations/08_l1_to_l2/tfq_0305_sector_weights_do_not_force_the_quadratic_form.md)
+- file: [dag/derivations/08_l1_to_l2/tfq_0305_sector_weights_do_not_force_the_quadratic_form.md](../../../../../../08_l1_to_l2/tfq_0305_sector_weights_do_not_force_the_quadratic_form.md)
 - sha256 (`lf-normalised`): `1b23044516003f6168f4ef737e002eb06be9dbdd0c76732864ff41c6b86f4022`
 - generated view: listed, not counted
 - cited in: record TFQ-0305

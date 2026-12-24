@@ -51,7 +51,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/28_majorana/tfq_1181_maj_open_lp_dual_certified_ceiling.md`
 
-- file: [dag/derivations/28_majorana/tfq_1181_maj_open_lp_dual_certified_ceiling.md](../../../../../../dag/derivations/28_majorana/tfq_1181_maj_open_lp_dual_certified_ceiling.md)
+- file: [dag/derivations/28_majorana/tfq_1181_maj_open_lp_dual_certified_ceiling.md](../../../../../../28_majorana/tfq_1181_maj_open_lp_dual_certified_ceiling.md)
 - sha256 (`lf-normalised`): `f74e16cf9a4015d5846dd6c3e5844dcbb8d2dba8a460405d6676cad25bd9cf29`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1181

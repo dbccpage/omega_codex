@@ -32,7 +32,7 @@ An encoder and decoder for a request other than this closed list, the remaining 
 
 ## Source status
 
-atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md record AIT-DTM2 claims planned in a producer-side update packet; absent from ledger, proof program, goals and Lean; audited status OPEN
+atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md record AIT-DTM2 claims planned in a producer-side update packet; absent from ledger, proof program, goals and Lean; audited status OPEN
 
 ## Review
 
@@ -48,7 +48,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `ea4b03e69cba1c97d9af871a713235934a3e0dd40daa4506f6069cf38b3ee651`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_auth-dtm2-input-request-planned_lean_replay.json (ComputabilityDtm2InputRequestPlanned), receipt dag/derivations/evidence/lean_receipts/pr_371_review_replay.json (ComputabilityDtm2InputRequestPlanned), record TFQ-1333
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_auth-dtm2-input-request-planned_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_auth-dtm2-input-request-planned_lean_replay.json) (module `ComputabilityDtm2InputRequestPlanned`): recorded sha256 `ea4b03e69cba1c97d9af871a713235934a3e0dd40daa4506f6069cf38b3ee651` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_auth-dtm2-input-request-planned_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_auth-dtm2-input-request-planned_lean_replay.json) (module `ComputabilityDtm2InputRequestPlanned`): recorded sha256 `ea4b03e69cba1c97d9af871a713235934a3e0dd40daa4506f6069cf38b3ee651` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
   - receipt [dag/derivations/evidence/lean_receipts/pr_371_review_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/pr_371_review_replay.json) (module `ComputabilityDtm2InputRequestPlanned`): recorded sha256 `ea4b03e69cba1c97d9af871a713235934a3e0dd40daa4506f6069cf38b3ee651` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
 - check: `cd lean4 && lake build ComputabilityDtm2InputRequestPlanned`
 
@@ -61,23 +61,23 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Documents and data: `atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_dtm2_input_execution_red_team_dialogue_raw.md`
+### Documents and data: `atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_dtm2_input_execution_red_team_dialogue_raw.md`
 
-- file: [atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_dtm2_input_execution_red_team_dialogue_raw.md](../../../../../../atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_dtm2_input_execution_red_team_dialogue_raw.md)
+- file: [atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_dtm2_input_execution_red_team_dialogue_raw.md](../../../../../../../../atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_dtm2_input_execution_red_team_dialogue_raw.md)
 - sha256 (`lf-normalised`): `da69034cb8815cbc03629a322755b1ff7f35825f586ff3fefedc663082db0236`
 - cited in: node.source
 - counts toward the grade: yes
 
-### Documents and data: `atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_dtm2_input_execution_update_packet.md`
+### Documents and data: `atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_dtm2_input_execution_update_packet.md`
 
-- file: [atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_dtm2_input_execution_update_packet.md](../../../../../../atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_dtm2_input_execution_update_packet.md)
+- file: [atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_dtm2_input_execution_update_packet.md](../../../../../../../../atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_dtm2_input_execution_update_packet.md)
 - sha256 (`lf-normalised`): `4d392e64655a31fae0ff0602d9a7768b3ef21b02a869f12bd772f8cabd41c4cc`
 - cited in: node.source
 - counts toward the grade: yes
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1333_auth_dtm2_input_request_planned.md`
 
-- file: [dag/derivations/29_computation/tfq_1333_auth_dtm2_input_request_planned.md](../../../../../../dag/derivations/29_computation/tfq_1333_auth_dtm2_input_request_planned.md)
+- file: [dag/derivations/29_computation/tfq_1333_auth_dtm2_input_request_planned.md](../../../../../../29_computation/tfq_1333_auth_dtm2_input_request_planned.md)
 - sha256 (`lf-normalised`): `91558a59c69c659ade9dd00983f509603d72cb7d7f0e7b35c11d47e72adda1b6`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1333

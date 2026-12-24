@@ -91,7 +91,7 @@ class GaussianTomographyControlTests(unittest.TestCase):
         self.assertEqual(observed.count('finite sampled epsilon sandwich'), 18)
 
     def test_original_sixty_five_obligations_are_bound_to_source_and_symbols(self) -> None:
-        mapping = json.loads((CHECKS/'checker_tests/tomography_obligations.json').read_bytes())
+        mapping = json.loads((CHECKS/'tomography_obligations.json').read_bytes())
         original = (REVIEW/'2026-11-03-tomography-original-fq-gleason-qi3-tomography.py.txt').read_bytes()
         self.assertEqual(hashlib.sha256(original).hexdigest(), mapping['original_source_sha256'])
         calls = sorted((n for n in ast.walk(ast.parse(original)) if isinstance(n, ast.Call)

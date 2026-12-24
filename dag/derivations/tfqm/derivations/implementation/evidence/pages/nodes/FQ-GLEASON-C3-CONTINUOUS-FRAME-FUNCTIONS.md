@@ -34,7 +34,7 @@ GleasonContinuumDevelopment formalizes continuity-free sInf/sSup bounds (0 \<= s
 
 ## Source status
 
-gleason_complex and gleason_real in lean4/GleasonComplexSphere.lean and lean4/GleasonRealSphere.lean, together with the S^2 and S^5 unit-sphere compactness, extremum-attainment, isotropic-deflation, spectral-ordering, and d \>= 3 subspace-restriction theorems in fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean and Stage 10 of fm/lean/Studies/ContinuumDerivationSpine.lean (tfq1059_real_and_complex_sphere_spectral_synthesis), are kernel-checked across the 1078-declaration nine-module Gleason audit in dag/derivations/evidence/lean_receipts/gleason_lean_audit.json. Contrasted against moving_rational_near_maximizer_no_rational_maximizer in fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean, this isolates the exact continuum compactness price on S^2 and S^5 while remaining CONDITIONAL on the continuum carrier and continuity premise.
+gleason_complex and gleason_real in lean4/GleasonComplexSphere.lean and lean4/GleasonRealSphere.lean, together with the S^2 and S^5 unit-sphere compactness, extremum-attainment, isotropic-deflation, spectral-ordering, and d \>= 3 subspace-restriction theorems in fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean and Stage 10 of fm/lean/Sciences/Physics/Quantum/ContinuumDerivationSpine.lean (tfq1059_real_and_complex_sphere_spectral_synthesis), are kernel-checked across the 1078-declaration nine-module Gleason audit in dag/derivations/evidence/lean_receipts/gleason_lean_audit.json. Contrasted against moving_rational_near_maximizer_no_rational_maximizer in fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean, this isolates the exact continuum compactness price on S^2 and S^5 while remaining CONDITIONAL on the continuum carrier and continuity premise.
 
 ## Review
 
@@ -46,7 +46,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean`
 
-- file: [fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean](../../../../../../lean4/BornGaussianFiniteModel.lean)
+- file: [fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean](../../../../../../../../fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean)
 - sha256 (`bytes`): `da3667699509596e37169bc8c58f57c50e01218db88f2c8e0a748782208f2055`
 - cited in: node.lean, node.source, record TFQ-1059
 - replay: `none`
@@ -58,9 +58,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `fm/lean/Studies/ContinuumDerivationSpine.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/ContinuumDerivationSpine.lean`
 
-- file: [fm/lean/Studies/ContinuumDerivationSpine.lean](../../../../../../lean4/ContinuumDerivationSpine.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/ContinuumDerivationSpine.lean](../../../../../../../../fm/lean/Sciences/Physics/Quantum/ContinuumDerivationSpine.lean)
 - sha256 (`bytes`): `f5321cafd6cd91001247dc586aa5752ba5de12286bcf49596919cc2b76a96068`
 - cited in: node.lean, node.source, record TFQ-1059
 - replay: `none`
@@ -172,7 +172,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/evidence/lean_receipts/gleason_lean_audit.json`
 
-- file: [dag/derivations/evidence/lean_receipts/gleason_lean_audit.json](../../../../../../dag/derivations/evidence/lean_receipts/gleason_lean_audit.json)
+- file: [dag/derivations/evidence/lean_receipts/gleason_lean_audit.json](../../../../../../evidence/lean_receipts/gleason_lean_audit.json)
 - sha256 (`lf-normalised`): `00407d6a0fc0ceb40e57d5917a8f60e2cd79070e1d426c3d5cad10d8e60318a5`
 - cited in: node.source
 - counts toward the grade: yes

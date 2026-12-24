@@ -32,7 +32,7 @@ The self-loop result is exhaustion of one unit of fuel; no theorem says the loop
 
 ## Source status
 
-atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record AUTHF-3 claims PROVED_LEAN; audited status COMPUTATIONALLY_CHECKED
+atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record AUTHF-3 claims PROVED_LEAN; audited status COMPUTATIONALLY_CHECKED
 
 ## Review
 
@@ -63,7 +63,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1342_authf_dtm0_fixtures.md`
 
-- file: [dag/derivations/29_computation/tfq_1342_authf_dtm0_fixtures.md](../../../../../../dag/derivations/29_computation/tfq_1342_authf_dtm0_fixtures.md)
+- file: [dag/derivations/29_computation/tfq_1342_authf_dtm0_fixtures.md](../../../../../../29_computation/tfq_1342_authf_dtm0_fixtures.md)
 - sha256 (`lf-normalised`): `133b1ac191cf11d71306d3da8fd0750aedf55e07f9e0b48f0d0c0a801adb5d42`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1342

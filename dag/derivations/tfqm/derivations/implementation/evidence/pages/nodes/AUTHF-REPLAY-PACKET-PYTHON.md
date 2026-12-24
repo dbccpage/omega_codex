@@ -32,7 +32,7 @@ Evaluator correspondence to the Lean model, SHA-256 collision resistance, runtim
 
 ## Source status
 
-atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record AUTHF-23 claims COMPUTATIONALLY_CHECKED; audited status COMPUTATIONALLY_CHECKED
+atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record AUTHF-23 claims COMPUTATIONALLY_CHECKED; audited status COMPUTATIONALLY_CHECKED
 
 ## Review
 
@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Rust: `code/rust/src/auth_incompleteness/replay_packet.rs`
+### Rust: `code/rust/auth_incompleteness/replay_packet.rs`
 
-- file: [code/rust/src/auth_incompleteness/replay_packet.rs](../../../../../../code/rust/src/auth_incompleteness/replay_packet.rs)
+- file: [code/rust/auth_incompleteness/replay_packet.rs](../../../../../../../../code/rust/auth_incompleteness/replay_packet.rs)
 - sha256 (`bytes`): `ebe80773a5e9b3a857753e907e4e5907db31fc14e6d56eb64dcfb7a5f7de8860`
 - cited in: node.rust, node.source, record TFQ-1361
 
@@ -56,9 +56,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Rust: `code/rust/src/auth_incompleteness/tests/replay_packet.rs`
+### Rust: `code/rust/auth_incompleteness/tests/replay_packet.rs`
 
-- file: [code/rust/src/auth_incompleteness/tests/replay_packet.rs](../../../../../../code/rust/src/auth_incompleteness/tests/replay_packet.rs)
+- file: [code/rust/auth_incompleteness/tests/replay_packet.rs](../../../../../../../../code/rust/auth_incompleteness/tests/replay_packet.rs)
 - sha256 (`bytes`): `b74a57fc3542e7b357a2b037d1390766b67a296be966cd9ada5120dc4c1001f5`
 - cited in: node.rust, record TFQ-1361
 - check: `cd code/rust && cargo test -p tfqm_auth_incompleteness case_01_good_packet_verifies`
@@ -71,7 +71,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1361_authf_replay_packet_python.md`
 
-- file: [dag/derivations/29_computation/tfq_1361_authf_replay_packet_python.md](../../../../../../dag/derivations/29_computation/tfq_1361_authf_replay_packet_python.md)
+- file: [dag/derivations/29_computation/tfq_1361_authf_replay_packet_python.md](../../../../../../29_computation/tfq_1361_authf_replay_packet_python.md)
 - sha256 (`lf-normalised`): `cb9b9867dc924ee9faa331dbcb8287971a1d21bf1e2040196cc68b69d4784642`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1361

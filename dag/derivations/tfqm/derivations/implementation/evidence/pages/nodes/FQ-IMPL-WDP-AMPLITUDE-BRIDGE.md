@@ -47,9 +47,9 @@ MECHANIZED in WdpBatch4.lean and verified by amplitude_bridge.rs
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean`
+### Lean: `atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean`
+- file: `atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: node.lean, record TFQ-1026
 - counts toward the grade: no

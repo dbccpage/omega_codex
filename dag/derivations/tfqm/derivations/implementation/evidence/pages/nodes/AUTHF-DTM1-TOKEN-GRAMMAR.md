@@ -32,7 +32,7 @@ Tokens are natural numbers, not bytes; there is no configuration or input encodi
 
 ## Source status
 
-atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record AUTHF-4 claims PROVED_LEAN; audited status DEFINITION
+atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record AUTHF-4 claims PROVED_LEAN; audited status DEFINITION
 
 ## Review
 
@@ -63,7 +63,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1343_authf_dtm1_token_grammar.md`
 
-- file: [dag/derivations/29_computation/tfq_1343_authf_dtm1_token_grammar.md](../../../../../../dag/derivations/29_computation/tfq_1343_authf_dtm1_token_grammar.md)
+- file: [dag/derivations/29_computation/tfq_1343_authf_dtm1_token_grammar.md](../../../../../../29_computation/tfq_1343_authf_dtm1_token_grammar.md)
 - sha256 (`lf-normalised`): `f367d8687e4de70e04a2afc17ce6e4c167e70095dc43efef54f0464a185a4ebf`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1343

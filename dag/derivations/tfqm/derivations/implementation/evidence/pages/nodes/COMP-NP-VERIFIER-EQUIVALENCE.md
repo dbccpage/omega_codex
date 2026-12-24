@@ -53,7 +53,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/tfq_2604_comp_np_verifier_equivalence.md`
 
-- file: [dag/derivations/29_computation/tfq_2604_comp_np_verifier_equivalence.md](../../../../../../dag/derivations/29_computation/tfq_2604_comp_np_verifier_equivalence.md)
+- file: [dag/derivations/29_computation/tfq_2604_comp_np_verifier_equivalence.md](../../../../../../29_computation/tfq_2604_comp_np_verifier_equivalence.md)
 - sha256 (`lf-normalised`): `b4d2b46f91408eaed272d0020cc3434759b57f5d51c9d0974e60aff9bbecb93c`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-2604

@@ -44,11 +44,11 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/LinearAlgebra/ConstraintKernelProjector.lean`
 
-- file: [fm/lean/Math/LinearAlgebra/ConstraintKernelProjector.lean](../../../../../../lean4/ConstraintKernelProjector.lean)
+- file: [fm/lean/Math/LinearAlgebra/ConstraintKernelProjector.lean](../../../../../../../../fm/lean/Math/LinearAlgebra/ConstraintKernelProjector.lean)
 - sha256 (`bytes`): `daaa910962480e0e1fd97c617f31826c9994bda13618c6e195abee5b7ad3c31f`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_fsp-discrete-wdw-constraint_lean_replay.json (ConstraintKernelProjector), record TFQ-1213
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-discrete-wdw-constraint_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_fsp-discrete-wdw-constraint_lean_replay.json) (module `ConstraintKernelProjector`): recorded sha256 `daaa910962480e0e1fd97c617f31826c9994bda13618c6e195abee5b7ad3c31f` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-discrete-wdw-constraint_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_fsp-discrete-wdw-constraint_lean_replay.json) (module `ConstraintKernelProjector`): recorded sha256 `daaa910962480e0e1fd97c617f31826c9994bda13618c6e195abee5b7ad3c31f` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build ConstraintKernelProjector`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -94,7 +94,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1213_fsp_discrete_wdw_constraint.md`
 
-- file: [dag/derivations/26_fsp/tfq_1213_fsp_discrete_wdw_constraint.md](../../../../../../dag/derivations/26_fsp/tfq_1213_fsp_discrete_wdw_constraint.md)
+- file: [dag/derivations/26_fsp/tfq_1213_fsp_discrete_wdw_constraint.md](../../../../../../26_fsp/tfq_1213_fsp_discrete_wdw_constraint.md)
 - sha256 (`lf-normalised`): `542cd32a9c960e1484c8345dbe31f31c0d73721c59a26f7d6d9b47b64c5c6aa3`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1213
@@ -102,7 +102,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/evidence/lean_receipts/campaign_fsp-discrete-wdw-constraint_lean_replay.json`
 
-- file: [dag/derivations/evidence/lean_receipts/campaign_fsp-discrete-wdw-constraint_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_fsp-discrete-wdw-constraint_lean_replay.json)
+- file: [dag/derivations/evidence/lean_receipts/campaign_fsp-discrete-wdw-constraint_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_fsp-discrete-wdw-constraint_lean_replay.json)
 - sha256 (`lf-normalised`): `43e65d97929a195375db01b327681beafd07b6e466261ac2d8fb59233be7ea4b`
 - cited in: node.source
 - counts toward the grade: yes

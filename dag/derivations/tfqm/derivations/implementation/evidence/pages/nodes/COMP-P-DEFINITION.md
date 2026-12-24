@@ -52,7 +52,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/tfq_2603_comp_p_definition.md`
 
-- file: [dag/derivations/29_computation/tfq_2603_comp_p_definition.md](../../../../../../dag/derivations/29_computation/tfq_2603_comp_p_definition.md)
+- file: [dag/derivations/29_computation/tfq_2603_comp_p_definition.md](../../../../../../29_computation/tfq_2603_comp_p_definition.md)
 - sha256 (`lf-normalised`): `5fcd94eee140bf4c7a92de4db42382257c5335aeb688d49220bb4e04667f07b7`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-2603

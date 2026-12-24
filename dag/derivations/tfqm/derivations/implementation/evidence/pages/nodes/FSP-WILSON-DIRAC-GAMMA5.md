@@ -20,7 +20,7 @@ Evidence grade **E3** (rules in the [overview](../README.md#evidence-grades)). T
 
 ## Flags
 
-- `receipt_names_uncited_module`: a replay receipt names this node for fm/lean/Math/FermionSign/FermionSignWilsonDiracGamma5.lean, but the node's lean, rust and source fields do not cite it. A replay receipt names this node for a Lean module that the node does not cite itself (a citation gap; the module is counted as evidence).
+- `receipt_names_uncited_module`: a replay receipt names this node for fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignWilsonDiracGamma5.lean, but the node's lean, rust and source fields do not cite it. A replay receipt names this node for a Lean module that the node does not cite itself (a citation gap; the module is counted as evidence).
 
 ## Imported structure
 
@@ -42,13 +42,13 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `fm/lean/Math/FermionSign/FermionSignWilsonDiracGamma5.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignWilsonDiracGamma5.lean`
 
-- file: [fm/lean/Math/FermionSign/FermionSignWilsonDiracGamma5.lean](../../../../../../lean4/FermionSignWilsonDiracGamma5.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignWilsonDiracGamma5.lean](../../../../../../../../fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignWilsonDiracGamma5.lean)
 - sha256 (`bytes`): `ff846e497a572038d084022f188dfb1ec05affba46ff2c8c652a2c4f1cd3664e`
 - cited in: receipt dag/derivations/evidence/lean_receipts/campaign_fsp-wilson-dirac-gamma5_lean_replay.json (FermionSignWilsonDiracGamma5)
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-wilson-dirac-gamma5_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_fsp-wilson-dirac-gamma5_lean_replay.json) (module `FermionSignWilsonDiracGamma5`): recorded sha256 `ff846e497a572038d084022f188dfb1ec05affba46ff2c8c652a2c4f1cd3664e` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-wilson-dirac-gamma5_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_fsp-wilson-dirac-gamma5_lean_replay.json) (module `FermionSignWilsonDiracGamma5`): recorded sha256 `ff846e497a572038d084022f188dfb1ec05affba46ff2c8c652a2c4f1cd3664e` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build FermionSignWilsonDiracGamma5`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -70,7 +70,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1197_fsp_wilson_dirac_gamma5.md`
 
-- file: [dag/derivations/26_fsp/tfq_1197_fsp_wilson_dirac_gamma5.md](../../../../../../dag/derivations/26_fsp/tfq_1197_fsp_wilson_dirac_gamma5.md)
+- file: [dag/derivations/26_fsp/tfq_1197_fsp_wilson_dirac_gamma5.md](../../../../../../26_fsp/tfq_1197_fsp_wilson_dirac_gamma5.md)
 - sha256 (`lf-normalised`): `f45c5174f63488baa4e607baf279975137a75548d5e3cbeac523028c09b7b828`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1197

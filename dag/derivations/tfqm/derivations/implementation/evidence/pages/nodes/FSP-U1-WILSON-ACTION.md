@@ -42,13 +42,13 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignU1WilsonAction.lean`
 
-- file: [fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean](../../../../../../lean4/FermionSignU1WilsonAction.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignU1WilsonAction.lean](../../../../../../../../fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignU1WilsonAction.lean)
 - sha256 (`bytes`): `32237d8b78a0e9602f1c161ab5cf769668891f4fbce58c6d426e632c998f9327`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_fsp-u1-wilson-action_lean_replay.json (FermionSignU1WilsonAction), record TFQ-1196
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-u1-wilson-action_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_fsp-u1-wilson-action_lean_replay.json) (module `FermionSignU1WilsonAction`): recorded sha256 `32237d8b78a0e9602f1c161ab5cf769668891f4fbce58c6d426e632c998f9327` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-u1-wilson-action_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_fsp-u1-wilson-action_lean_replay.json) (module `FermionSignU1WilsonAction`): recorded sha256 `32237d8b78a0e9602f1c161ab5cf769668891f4fbce58c6d426e632c998f9327` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build FermionSignU1WilsonAction`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -78,7 +78,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1196_fsp_u1_wilson_action.md`
 
-- file: [dag/derivations/26_fsp/tfq_1196_fsp_u1_wilson_action.md](../../../../../../dag/derivations/26_fsp/tfq_1196_fsp_u1_wilson_action.md)
+- file: [dag/derivations/26_fsp/tfq_1196_fsp_u1_wilson_action.md](../../../../../../26_fsp/tfq_1196_fsp_u1_wilson_action.md)
 - sha256 (`lf-normalised`): `8b550b031495fbc3bd21afe930eb1a1a5dc8d3a0fd939fc3d476aec07f63ae80`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1196

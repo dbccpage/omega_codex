@@ -42,13 +42,13 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignImaginaryMuRealDet.lean`
 
-- file: [fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean](../../../../../../lean4/FermionSignImaginaryMuRealDet.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignImaginaryMuRealDet.lean](../../../../../../../../fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignImaginaryMuRealDet.lean)
 - sha256 (`bytes`): `fa5f4b2f76560be37d6fccff11842fa7edf1504c4488dd8b1bb2b7d09267504c`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_fsp-imaginary-mu-real-det_lean_replay.json (FermionSignImaginaryMuRealDet), record TFQ-1203
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-imaginary-mu-real-det_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_fsp-imaginary-mu-real-det_lean_replay.json) (module `FermionSignImaginaryMuRealDet`): recorded sha256 `fa5f4b2f76560be37d6fccff11842fa7edf1504c4488dd8b1bb2b7d09267504c` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-imaginary-mu-real-det_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_fsp-imaginary-mu-real-det_lean_replay.json) (module `FermionSignImaginaryMuRealDet`): recorded sha256 `fa5f4b2f76560be37d6fccff11842fa7edf1504c4488dd8b1bb2b7d09267504c` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build FermionSignImaginaryMuRealDet`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -94,7 +94,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1203_fsp_imaginary_mu_real_det.md`
 
-- file: [dag/derivations/26_fsp/tfq_1203_fsp_imaginary_mu_real_det.md](../../../../../../dag/derivations/26_fsp/tfq_1203_fsp_imaginary_mu_real_det.md)
+- file: [dag/derivations/26_fsp/tfq_1203_fsp_imaginary_mu_real_det.md](../../../../../../26_fsp/tfq_1203_fsp_imaginary_mu_real_det.md)
 - sha256 (`lf-normalised`): `d091319cef7329c1dc7f6b9612443d0cbeab859c8f54e3c9670e786e5d42b5aa`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1203

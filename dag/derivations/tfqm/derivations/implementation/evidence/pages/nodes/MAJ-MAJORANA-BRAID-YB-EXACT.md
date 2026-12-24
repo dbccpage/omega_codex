@@ -65,7 +65,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/28_majorana/tfq_1172_maj_majorana_braid_yb_exact.md`
 
-- file: [dag/derivations/28_majorana/tfq_1172_maj_majorana_braid_yb_exact.md](../../../../../../dag/derivations/28_majorana/tfq_1172_maj_majorana_braid_yb_exact.md)
+- file: [dag/derivations/28_majorana/tfq_1172_maj_majorana_braid_yb_exact.md](../../../../../../28_majorana/tfq_1172_maj_majorana_braid_yb_exact.md)
 - sha256 (`lf-normalised`): `6587b70fc85603949ad5cc2881f4defaf8781b3dd43dbdf328b3e7033cd7492c`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1172

@@ -80,7 +80,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/28_majorana/tfq_1145_maj_torus_2x2_worked_grid.md`
 
-- file: [dag/derivations/28_majorana/tfq_1145_maj_torus_2x2_worked_grid.md](../../../../../../dag/derivations/28_majorana/tfq_1145_maj_torus_2x2_worked_grid.md)
+- file: [dag/derivations/28_majorana/tfq_1145_maj_torus_2x2_worked_grid.md](../../../../../../28_majorana/tfq_1145_maj_torus_2x2_worked_grid.md)
 - sha256 (`lf-normalised`): `78c2e1e0b72784f7abce372e85cba96711e90647641f10c5243ba178aeb5ae29`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1145

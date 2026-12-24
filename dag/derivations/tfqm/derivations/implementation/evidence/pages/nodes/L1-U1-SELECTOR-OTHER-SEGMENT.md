@@ -45,13 +45,13 @@ Cross-segment U(1) selector Layers 1-3 finite algebra (conjugation involution, s
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `fm/lean/DerivationDagQMClosure.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean`
 
-- file: [fm/lean/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
 - sha256 (`bytes`): `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154`
 - cited in: node.lean, record TFQ-1003
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json) (module `DerivationDagQMClosure`): recorded sha256 `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json) (module `DerivationDagQMClosure`): recorded sha256 `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build DerivationDagQMClosure`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -64,11 +64,11 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean`
 
-- file: [fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean](../../../../../../lean4/L1U1SelectorOtherSegment.lean)
+- file: [fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean](../../../../../../../../fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean)
 - sha256 (`bytes`): `e9c220887eccbca20473d823ab81b5b7d329c5439e190a65b43723e902f9a430`
 - cited in: node.lean, node.source, receipt dag/derivations/evidence/lean_receipts/campaign_l1-u1-selector-other-segment_lean_replay.json (L1U1SelectorOtherSegment), receipt dag/derivations/evidence/lean_receipts/pr435_review_lean_replay.json (L1U1SelectorOtherSegment), record TFQ-1003
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_l1-u1-selector-other-segment_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_l1-u1-selector-other-segment_lean_replay.json) (module `L1U1SelectorOtherSegment`): recorded sha256 `e9c220887eccbca20473d823ab81b5b7d329c5439e190a65b43723e902f9a430` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_l1-u1-selector-other-segment_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_l1-u1-selector-other-segment_lean_replay.json) (module `L1U1SelectorOtherSegment`): recorded sha256 `e9c220887eccbca20473d823ab81b5b7d329c5439e190a65b43723e902f9a430` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
   - receipt [dag/derivations/evidence/lean_receipts/pr435_review_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/pr435_review_lean_replay.json) (module `L1U1SelectorOtherSegment`): recorded sha256 `e9c220887eccbca20473d823ab81b5b7d329c5439e190a65b43723e902f9a430` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
 - check: `cd lean4 && lake build L1U1SelectorOtherSegment`
 
@@ -101,7 +101,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `003d1730941ba102f39cdd82a0f647131050d93ef99d3e532c49e2a873a2376a`
 - cited in: node.lean, record TFQ-1003
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json) (module `U1SelectorBoundary`): recorded sha256 `003d1730941ba102f39cdd82a0f647131050d93ef99d3e532c49e2a873a2376a` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json) (module `U1SelectorBoundary`): recorded sha256 `003d1730941ba102f39cdd82a0f647131050d93ef99d3e532c49e2a873a2376a` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
 - check: `cd lean4 && lake build U1SelectorBoundary`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -116,7 +116,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `beeffb4aefa76d734dc8999173366a040106dce3cf867c3778a0791c1cc044b2`
 - cited in: receipt dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json (U1SelectorSegment)
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json) (module `U1SelectorSegment`): recorded sha256 `beeffb4aefa76d734dc8999173366a040106dce3cf867c3778a0791c1cc044b2` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json](../../../../../../evidence/lean_receipts/pfp_batch01_lean_replay.json) (module `U1SelectorSegment`): recorded sha256 `beeffb4aefa76d734dc8999173366a040106dce3cf867c3778a0791c1cc044b2` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build U1SelectorSegment`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -159,7 +159,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/08_l1_to_l2/tfq_1003_l1_u1_selector_other_segment.md`
 
-- file: [dag/derivations/08_l1_to_l2/tfq_1003_l1_u1_selector_other_segment.md](../../../../../../dag/derivations/08_l1_to_l2/tfq_1003_l1_u1_selector_other_segment.md)
+- file: [dag/derivations/08_l1_to_l2/tfq_1003_l1_u1_selector_other_segment.md](../../../../../../08_l1_to_l2/tfq_1003_l1_u1_selector_other_segment.md)
 - sha256 (`lf-normalised`): `2ecc12f8d2d091e154014b5842df0cf93d2d03ea3c5b158eaf63f1132e26fe22`
 - generated view: listed, not counted
 - cited in: record TFQ-1003

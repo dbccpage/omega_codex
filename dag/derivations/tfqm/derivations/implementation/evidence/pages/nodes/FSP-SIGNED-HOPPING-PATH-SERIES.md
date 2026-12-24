@@ -58,7 +58,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1188_fsp_signed_hopping_path_series.md`
 
-- file: [dag/derivations/26_fsp/tfq_1188_fsp_signed_hopping_path_series.md](../../../../../../dag/derivations/26_fsp/tfq_1188_fsp_signed_hopping_path_series.md)
+- file: [dag/derivations/26_fsp/tfq_1188_fsp_signed_hopping_path_series.md](../../../../../../26_fsp/tfq_1188_fsp_signed_hopping_path_series.md)
 - sha256 (`lf-normalised`): `3d980693d1bf309eb40a388c53492c510ae0f3f84edaf60673854deebd0eabfc`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1188

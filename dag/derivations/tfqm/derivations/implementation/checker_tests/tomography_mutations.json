@@ -1,7 +1,7 @@
 [
   {
     "identity": "v-three-shape",
-    "source": "checker_support/gaussian_vector3.py",
+    "source": "../checker_support/gaussian_vector3.py",
     "before": "'Gaussian three-vector', 3",
     "after": "'Gaussian three-vector', 2",
     "tests": [
@@ -10,7 +10,7 @@
   },
   {
     "identity": "v-component-norm",
-    "source": "checker_support/gaussian_vector3.py",
+    "source": "../checker_support/gaussian_vector3.py",
     "before": "rational(x.norm_sq(), 'component squared norm')",
     "after": "Q(0)",
     "tests": [
@@ -19,7 +19,7 @@
   },
   {
     "identity": "v-norm-prefix-admission",
-    "source": "checker_support/gaussian_vector3.py",
+    "source": "../checker_support/gaussian_vector3.py",
     "before": "rational(total+norm, 'squared norm prefix')",
     "after": "total+norm",
     "tests": [
@@ -29,7 +29,7 @@
   },
   {
     "identity": "v-coordinate-order",
-    "source": "checker_support/gaussian_vector3.py",
+    "source": "../checker_support/gaussian_vector3.py",
     "before": "(values[i], values[i+1])",
     "after": "(values[i+1], values[i])",
     "tests": [
@@ -39,7 +39,7 @@
   },
   {
     "identity": "v-integer-boundary",
-    "source": "checker_support/gaussian_vector3.py",
+    "source": "../checker_support/gaussian_vector3.py",
     "before": "integer(x, 'integer coordinate')",
     "after": "rational(x, 'integer coordinate')",
     "tests": [
@@ -48,7 +48,7 @@
   },
   {
     "identity": "v-operand-admission",
-    "source": "checker_support/gaussian_vector3.py",
+    "source": "../checker_support/gaussian_vector3.py",
     "before": "if type(value) is not GaussianVector3:",
     "after": "if False:",
     "tests": [
@@ -57,7 +57,7 @@
   },
   {
     "identity": "v-add-sign",
-    "source": "checker_support/gaussian_vector3.py",
+    "source": "../checker_support/gaussian_vector3.py",
     "before": "tuple(a+b for a, b",
     "after": "tuple(a-b for a, b",
     "tests": [
@@ -66,7 +66,7 @@
   },
   {
     "identity": "v-sub-sign",
-    "source": "checker_support/gaussian_vector3.py",
+    "source": "../checker_support/gaussian_vector3.py",
     "before": "tuple(a-b for a, b",
     "after": "tuple(a+b for a, b",
     "tests": [
@@ -75,7 +75,7 @@
   },
   {
     "identity": "v-scale-ignore",
-    "source": "checker_support/gaussian_vector3.py",
+    "source": "../checker_support/gaussian_vector3.py",
     "before": "tuple(factor*x for x",
     "after": "tuple(x for x",
     "tests": [
@@ -84,7 +84,7 @@
   },
   {
     "identity": "v-inner-conjugate",
-    "source": "checker_support/gaussian_vector3.py",
+    "source": "../checker_support/gaussian_vector3.py",
     "before": "left.conj()*right",
     "after": "left*right",
     "tests": [
@@ -93,7 +93,7 @@
   },
   {
     "identity": "v-inner-truncate",
-    "source": "checker_support/gaussian_vector3.py",
+    "source": "../checker_support/gaussian_vector3.py",
     "before": "zip(self.entries, rhs.entries):",
     "after": "zip(self.entries[:2], rhs.entries[:2]):",
     "tests": [
@@ -102,7 +102,7 @@
   },
   {
     "identity": "v-cross-conjugate",
-    "source": "checker_support/gaussian_vector3.py",
+    "source": "../checker_support/gaussian_vector3.py",
     "before": "(left[i]*rhs[j]-left[j]*rhs[i]).conj()",
     "after": "(left[i]*rhs[j]-left[j]*rhs[i])",
     "tests": [
@@ -111,7 +111,7 @@
   },
   {
     "identity": "v-cross-sign",
-    "source": "checker_support/gaussian_vector3.py",
+    "source": "../checker_support/gaussian_vector3.py",
     "before": "left[i]*rhs[j]-left[j]*rhs[i]",
     "after": "left[i]*rhs[j]+left[j]*rhs[i]",
     "tests": [
@@ -120,7 +120,7 @@
   },
   {
     "identity": "v-fraction-primitivity",
-    "source": "checker_support/gaussian_vector3.py",
+    "source": "../checker_support/gaussian_vector3.py",
     "before": "if any(part.denominator != 1 for part in parts):",
     "after": "if False:",
     "tests": [
@@ -129,7 +129,7 @@
   },
   {
     "identity": "v-parity-primitivity",
-    "source": "checker_support/gaussian_vector3.py",
+    "source": "../checker_support/gaussian_vector3.py",
     "before": "% 2 != 0 for part",
     "after": "% 2 == 0 for part",
     "tests": [
@@ -138,7 +138,7 @@
   },
   {
     "identity": "v-pairs-swap",
-    "source": "checker_support/gaussian_vector3.py",
+    "source": "../checker_support/gaussian_vector3.py",
     "before": "tuple((x.re, x.im) for x",
     "after": "tuple((x.im, x.re) for x",
     "tests": [
@@ -147,7 +147,7 @@
   },
   {
     "identity": "r-inert-prime",
-    "source": "checker_support/inert_prime_residual.py",
+    "source": "../checker_support/inert_prime_residual.py",
     "before": "if prime % 4 != 3:",
     "after": "if False:",
     "tests": [
@@ -156,7 +156,7 @@
   },
   {
     "identity": "r-actual-prime",
-    "source": "checker_support/inert_prime_residual.py",
+    "source": "../checker_support/inert_prime_residual.py",
     "before": "if any(prime % divisor == 0 for divisor in range(3, isqrt(prime)+1, 2)):",
     "after": "if False:",
     "tests": [
@@ -165,7 +165,7 @@
   },
   {
     "identity": "r-square-divisor",
-    "source": "checker_support/inert_prime_residual.py",
+    "source": "../checker_support/inert_prime_residual.py",
     "before": "isqrt(prime)+1",
     "after": "isqrt(prime)",
     "tests": [
@@ -174,7 +174,7 @@
   },
   {
     "identity": "r-prime-budget",
-    "source": "checker_support/inert_prime_residual.py",
+    "source": "../checker_support/inert_prime_residual.py",
     "before": "3, 65535)",
     "after": "3, 65539)",
     "tests": [
@@ -183,7 +183,7 @@
   },
   {
     "identity": "r-integer-absolute",
-    "source": "checker_support/inert_prime_residual.py",
+    "source": "../checker_support/inert_prime_residual.py",
     "before": "abs(integer(value, 'integer valuation input'))",
     "after": "integer(value, 'integer valuation input')",
     "tests": [
@@ -192,7 +192,7 @@
   },
   {
     "identity": "r-integer-budget",
-    "source": "checker_support/inert_prime_residual.py",
+    "source": "../checker_support/inert_prime_residual.py",
     "before": "if number.bit_length() > 4096:",
     "after": "if number.bit_length() > 4097:",
     "tests": [
@@ -201,7 +201,7 @@
   },
   {
     "identity": "r-inclusive-budget",
-    "source": "checker_support/inert_prime_residual.py",
+    "source": "../checker_support/inert_prime_residual.py",
     "before": "if number.bit_length() > 4096:",
     "after": "if number.bit_length() >= 4096:",
     "tests": [
@@ -210,7 +210,7 @@
   },
   {
     "identity": "r-zero-integer",
-    "source": "checker_support/inert_prime_residual.py",
+    "source": "../checker_support/inert_prime_residual.py",
     "before": "return 0, 0",
     "after": "return 1, 0",
     "tests": [
@@ -219,7 +219,7 @@
   },
   {
     "identity": "r-valuation-step",
-    "source": "checker_support/inert_prime_residual.py",
+    "source": "../checker_support/inert_prime_residual.py",
     "before": "valuation += 1",
     "after": "valuation += 2",
     "tests": [
@@ -228,7 +228,7 @@
   },
   {
     "identity": "r-valuation-ratio",
-    "source": "checker_support/inert_prime_residual.py",
+    "source": "../checker_support/inert_prime_residual.py",
     "before": "return numerator-denominator",
     "after": "return numerator+denominator",
     "tests": [
@@ -237,7 +237,7 @@
   },
   {
     "identity": "r-unit-zero",
-    "source": "checker_support/inert_prime_residual.py",
+    "source": "../checker_support/inert_prime_residual.py",
     "before": "if norm == 0:\n            return Q(0)",
     "after": "if norm == 0:\n            return Q(1)",
     "tests": [
@@ -246,7 +246,7 @@
   },
   {
     "identity": "r-unit-denominator",
-    "source": "checker_support/inert_prime_residual.py",
+    "source": "../checker_support/inert_prime_residual.py",
     "before": "((numerator % self.prime)*(denominator % self.prime))",
     "after": "(numerator % self.prime)",
     "tests": [
@@ -255,7 +255,7 @@
   },
   {
     "identity": "r-unit-exponent",
-    "source": "checker_support/inert_prime_residual.py",
+    "source": "../checker_support/inert_prime_residual.py",
     "before": "(self.prime-1)//2",
     "after": "(self.prime+1)//2",
     "tests": [
@@ -264,7 +264,7 @@
   },
   {
     "identity": "r-unit-guard",
-    "source": "checker_support/inert_prime_residual.py",
+    "source": "../checker_support/inert_prime_residual.py",
     "before": "require(sign in (1, self.prime-1)",
     "after": "require(True",
     "tests": [
@@ -273,7 +273,7 @@
   },
   {
     "identity": "r-unit-sign",
-    "source": "checker_support/inert_prime_residual.py",
+    "source": "../checker_support/inert_prime_residual.py",
     "before": "return Q(1 if sign == 1 else -1)",
     "after": "return Q(-1 if sign == 1 else 1)",
     "tests": [
@@ -282,7 +282,7 @@
   },
   {
     "identity": "r-residual-even",
-    "source": "checker_support/inert_prime_residual.py",
+    "source": "../checker_support/inert_prime_residual.py",
     "before": "if total_valuation % 2 == 0:",
     "after": "if total_valuation % 2 != 0:",
     "tests": [
@@ -291,7 +291,7 @@
   },
   {
     "identity": "r-leading-valuation",
-    "source": "checker_support/inert_prime_residual.py",
+    "source": "../checker_support/inert_prime_residual.py",
     "before": "self._valuation(component) < total_valuation",
     "after": "self._valuation(component) > total_valuation",
     "tests": [
@@ -300,7 +300,7 @@
   },
   {
     "identity": "r-leading-character",
-    "source": "checker_support/inert_prime_residual.py",
+    "source": "../checker_support/inert_prime_residual.py",
     "before": "self._unit_character(component)*self._unit_character(norm)",
     "after": "self._unit_character(norm)",
     "tests": [
@@ -310,7 +310,7 @@
   },
   {
     "identity": "r-missing-leading",
-    "source": "checker_support/inert_prime_residual.py",
+    "source": "../checker_support/inert_prime_residual.py",
     "before": "raise Violation('check', 'odd norm valuation has no leading coordinate')",
     "after": "return Q(0)",
     "tests": [
@@ -319,7 +319,7 @@
   },
   {
     "identity": "r-exotic-scale",
-    "source": "checker_support/inert_prime_residual.py",
+    "source": "../checker_support/inert_prime_residual.py",
     "before": "return (1+self._residual(value))/3",
     "after": "return (1+self._residual(value))/2",
     "tests": [
@@ -328,7 +328,7 @@
   },
   {
     "identity": "p-first-zero",
-    "source": "checker_support/orthogonal_gaussian_pair.py",
+    "source": "../checker_support/orthogonal_gaussian_pair.py",
     "before": "if u.squared_norm == 0 or v.squared_norm == 0:",
     "after": "if v.squared_norm == 0:",
     "tests": [
@@ -337,7 +337,7 @@
   },
   {
     "identity": "p-second-zero",
-    "source": "checker_support/orthogonal_gaussian_pair.py",
+    "source": "../checker_support/orthogonal_gaussian_pair.py",
     "before": "if u.squared_norm == 0 or v.squared_norm == 0:",
     "after": "if u.squared_norm == 0:",
     "tests": [
@@ -346,7 +346,7 @@
   },
   {
     "identity": "p-orthogonality",
-    "source": "checker_support/orthogonal_gaussian_pair.py",
+    "source": "../checker_support/orthogonal_gaussian_pair.py",
     "before": "if u._inner(v) != G(0):",
     "after": "if False:",
     "tests": [
@@ -355,7 +355,7 @@
   },
   {
     "identity": "p-completion",
-    "source": "checker_support/orthogonal_gaussian_pair.py",
+    "source": "../checker_support/orthogonal_gaussian_pair.py",
     "before": "return self.first._cross(self.second)",
     "after": "return self.first",
     "tests": [
@@ -364,7 +364,7 @@
   },
   {
     "identity": "p-zero-coefficients",
-    "source": "checker_support/orthogonal_gaussian_pair.py",
+    "source": "../checker_support/orthogonal_gaussian_pair.py",
     "before": "if a == b == G(0):",
     "after": "if a == G(0) or b == G(0):",
     "tests": [
@@ -373,7 +373,7 @@
   },
   {
     "identity": "p-rotation-first",
-    "source": "checker_support/orthogonal_gaussian_pair.py",
+    "source": "../checker_support/orthogonal_gaussian_pair.py",
     "before": "u._scale(a)._add(v._scale(b))",
     "after": "u._scale(b)._add(v._scale(a))",
     "tests": [
@@ -382,7 +382,7 @@
   },
   {
     "identity": "p-rotation-sign",
-    "source": "checker_support/orthogonal_gaussian_pair.py",
+    "source": "../checker_support/orthogonal_gaussian_pair.py",
     "before": "G(-v.squared_norm)*b.conj()",
     "after": "G(v.squared_norm)*b.conj()",
     "tests": [
@@ -391,7 +391,7 @@
   },
   {
     "identity": "p-rotation-norm",
-    "source": "checker_support/orthogonal_gaussian_pair.py",
+    "source": "../checker_support/orthogonal_gaussian_pair.py",
     "before": "G(u.squared_norm)*a.conj()",
     "after": "G(v.squared_norm)*a.conj()",
     "tests": [
@@ -400,7 +400,7 @@
   },
   {
     "identity": "p-rotation-conjugate",
-    "source": "checker_support/orthogonal_gaussian_pair.py",
+    "source": "../checker_support/orthogonal_gaussian_pair.py",
     "before": "G(u.squared_norm)*a.conj()",
     "after": "G(u.squared_norm)*a",
     "tests": [
@@ -409,7 +409,7 @@
   },
   {
     "identity": "e-equator-plane",
-    "source": "checker_support/equatorial_ray_geometry.py",
+    "source": "../checker_support/equatorial_ray_geometry.py",
     "before": "if vector.entries[0] != G(0) or vector.squared_norm == 0:",
     "after": "if vector.squared_norm == 0:",
     "tests": [
@@ -418,7 +418,7 @@
   },
   {
     "identity": "e-equator-nonzero",
-    "source": "checker_support/equatorial_ray_geometry.py",
+    "source": "../checker_support/equatorial_ray_geometry.py",
     "before": "if vector.entries[0] != G(0) or vector.squared_norm == 0:",
     "after": "if vector.entries[0] != G(0):",
     "tests": [
@@ -427,7 +427,7 @@
   },
   {
     "identity": "e-quarter-conjugate",
-    "source": "checker_support/equatorial_ray_geometry.py",
+    "source": "../checker_support/equatorial_ray_geometry.py",
     "before": "G(-z.re, z.im), y.conj()",
     "after": "G(-z.re, -z.im), y",
     "tests": [
@@ -437,7 +437,7 @@
   },
   {
     "identity": "e-quarter-sign",
-    "source": "checker_support/equatorial_ray_geometry.py",
+    "source": "../checker_support/equatorial_ray_geometry.py",
     "before": "G(-z.re, z.im)",
     "after": "G(z.re, z.im)",
     "tests": [
@@ -446,7 +446,7 @@
   },
   {
     "identity": "e-base",
-    "source": "checker_support/equatorial_ray_geometry.py",
+    "source": "../checker_support/equatorial_ray_geometry.py",
     "before": "base = NORTH._add(vector)",
     "after": "base = vector",
     "tests": [
@@ -455,7 +455,7 @@
   },
   {
     "identity": "e-born-denominator",
-    "source": "checker_support/equatorial_ray_geometry.py",
+    "source": "../checker_support/equatorial_ray_geometry.py",
     "before": "vector.component_norms[0]/vector.squared_norm",
     "after": "vector.component_norms[0]",
     "tests": [
@@ -464,7 +464,7 @@
   },
   {
     "identity": "e-born-zero",
-    "source": "checker_support/equatorial_ray_geometry.py",
+    "source": "../checker_support/equatorial_ray_geometry.py",
     "before": "if vector.squared_norm == 0:",
     "after": "if False:",
     "tests": [
@@ -474,7 +474,7 @@
   },
   {
     "identity": "e-tangent-sign",
-    "source": "checker_support/equatorial_ray_geometry.py",
+    "source": "../checker_support/equatorial_ray_geometry.py",
     "before": "return self.vector._add(self.quarter_turn._scale(G(t)))",
     "after": "return self.vector._sub(self.quarter_turn._scale(G(t)))",
     "tests": [
@@ -483,7 +483,7 @@
   },
   {
     "identity": "e-pythagorean-denominator",
-    "source": "checker_support/equatorial_ray_geometry.py",
+    "source": "../checker_support/equatorial_ray_geometry.py",
     "before": "rational(square+1,",
     "after": "rational(square-1,",
     "tests": [
@@ -492,7 +492,7 @@
   },
   {
     "identity": "e-pythagorean-cosine",
-    "source": "checker_support/equatorial_ray_geometry.py",
+    "source": "../checker_support/equatorial_ray_geometry.py",
     "before": "(square-1)/denominator",
     "after": "(square+1)/denominator",
     "tests": [
@@ -501,7 +501,7 @@
   },
   {
     "identity": "e-pythagorean-sine",
-    "source": "checker_support/equatorial_ray_geometry.py",
+    "source": "../checker_support/equatorial_ray_geometry.py",
     "before": "rational(2*k,",
     "after": "rational(k,",
     "tests": [
@@ -510,7 +510,7 @@
   },
   {
     "identity": "e-kelvin-sign",
-    "source": "checker_support/equatorial_ray_geometry.py",
+    "source": "../checker_support/equatorial_ray_geometry.py",
     "before": "G(-1/self.vector.squared_norm)",
     "after": "G(1/self.vector.squared_norm)",
     "tests": [
@@ -519,7 +519,7 @@
   },
   {
     "identity": "e-meridian-norm",
-    "source": "checker_support/equatorial_ray_geometry.py",
+    "source": "../checker_support/equatorial_ray_geometry.py",
     "before": "G(-self.vector.squared_norm)",
     "after": "G(-1)",
     "tests": [
@@ -528,7 +528,7 @@
   },
   {
     "identity": "e-piron-partner",
-    "source": "checker_support/equatorial_ray_geometry.py",
+    "source": "../checker_support/equatorial_ray_geometry.py",
     "before": "partner = self.quarter_turn._scale(scalar)",
     "after": "partner = self.vector._scale(scalar)",
     "tests": [
@@ -537,7 +537,7 @@
   },
   {
     "identity": "e-piron-rotation",
-    "source": "checker_support/equatorial_ray_geometry.py",
+    "source": "../checker_support/equatorial_ray_geometry.py",
     "before": "return pair._rotate(G(1), G(1))",
     "after": "return pair",
     "tests": [
@@ -547,7 +547,7 @@
   },
   {
     "identity": "h-form-hermitian",
-    "source": "checker_support/hermitian_tomography.py",
+    "source": "../checker_support/hermitian_tomography.py",
     "before": "form[k, j] = a-sp.I*b",
     "after": "form[k, j] = a+sp.I*b",
     "tests": [
@@ -556,7 +556,7 @@
   },
   {
     "identity": "h-form-imaginary",
-    "source": "checker_support/hermitian_tomography.py",
+    "source": "../checker_support/hermitian_tomography.py",
     "before": "form[j, k] = a+sp.I*b",
     "after": "form[j, k] = a-sp.I*b",
     "tests": [
@@ -566,7 +566,7 @@
   },
   {
     "identity": "h-normalized-evaluation",
-    "source": "checker_support/hermitian_tomography.py",
+    "source": "../checker_support/hermitian_tomography.py",
     "before": "*self.form*symbolic)[0]/norm",
     "after": "*self.form*symbolic)[0]",
     "tests": [
@@ -576,7 +576,7 @@
   },
   {
     "identity": "h-evaluate-conjugation",
-    "source": "checker_support/hermitian_tomography.py",
+    "source": "../checker_support/hermitian_tomography.py",
     "before": "symbolic.conjugate().T*self.form",
     "after": "symbolic.T*self.form",
     "tests": [
@@ -586,7 +586,7 @@
   },
   {
     "identity": "h-evaluate-zero",
-    "source": "checker_support/hermitian_tomography.py",
+    "source": "../checker_support/hermitian_tomography.py",
     "before": "if vector.squared_norm == 0:",
     "after": "if False:",
     "tests": [
@@ -595,7 +595,7 @@
   },
   {
     "identity": "h-reconstruction-imaginary",
-    "source": "checker_support/hermitian_tomography.py",
+    "source": "../checker_support/hermitian_tomography.py",
     "before": "(diagonal[j]+diagonal[k])/2-b",
     "after": "(diagonal[j]+diagonal[k])/2+b",
     "tests": [
@@ -604,7 +604,7 @@
   },
   {
     "identity": "h-inverse-imaginary",
-    "source": "checker_support/hermitian_tomography.py",
+    "source": "../checker_support/hermitian_tomography.py",
     "before": "imags.append(mean-measurements[4+2*index])",
     "after": "imags.append(measurements[4+2*index]-mean)",
     "tests": [
@@ -613,7 +613,7 @@
   },
   {
     "identity": "h-expansion-sign",
-    "source": "checker_support/hermitian_tomography.py",
+    "source": "../checker_support/hermitian_tomography.py",
     "before": "-2*b*(x[j]*y[k]-y[j]*x[k])",
     "after": "+2*b*(x[j]*y[k]-y[j]*x[k])",
     "tests": [
@@ -622,7 +622,7 @@
   },
   {
     "identity": "h-adjugate",
-    "source": "checker_support/hermitian_tomography.py",
+    "source": "../checker_support/hermitian_tomography.py",
     "before": "matrix*matrix.adjugate()-matrix.det()*sp.eye(3)",
     "after": "matrix*matrix.adjugate()+matrix.det()*sp.eye(3)",
     "tests": [
@@ -631,7 +631,7 @@
   },
   {
     "identity": "h-rescaling",
-    "source": "checker_support/hermitian_tomography.py",
+    "source": "../checker_support/hermitian_tomography.py",
     "before": "epsilon = 1/(3*(bound+1))",
     "after": "epsilon = 1/(2*(bound+1))",
     "tests": [
@@ -640,7 +640,7 @@
   },
   {
     "identity": "h-kernel-add",
-    "source": "checker_support/hermitian_tomography.py",
+    "source": "../checker_support/hermitian_tomography.py",
     "before": "expression += sp.Rational",
     "after": "expression -= sp.Rational",
     "tests": [
@@ -649,7 +649,7 @@
   },
   {
     "identity": "h-kernel-coefficients",
-    "source": "checker_support/hermitian_tomography.py",
+    "source": "../checker_support/hermitian_tomography.py",
     "before": "'nine coefficients', 9",
     "after": "'nine coefficients', 8",
     "tests": [
@@ -658,7 +658,7 @@
   },
   {
     "identity": "h-kernel-truncate",
-    "source": "checker_support/hermitian_tomography.py",
+    "source": "../checker_support/hermitian_tomography.py",
     "before": "zip(weights, self.values):",
     "after": "zip(weights[:2], self.values[:2]):",
     "tests": [
@@ -667,7 +667,7 @@
   },
   {
     "identity": "h-parallelogram-admission",
-    "source": "checker_support/hermitian_tomography.py",
+    "source": "../checker_support/hermitian_tomography.py",
     "before": "if type(value) is not OrthogonalGaussianPair:",
     "after": "if False:",
     "tests": [
@@ -676,7 +676,7 @@
   },
   {
     "identity": "h-parallelogram-weight",
-    "source": "checker_support/hermitian_tomography.py",
+    "source": "../checker_support/hermitian_tomography.py",
     "before": "rational(2*x/total",
     "after": "rational(x/total",
     "tests": [
@@ -685,7 +685,7 @@
   },
   {
     "identity": "h-reported-rank",
-    "source": "checker_support/hermitian_tomography.py",
+    "source": "../checker_support/hermitian_tomography.py",
     "before": "return int(matrix.rank())",
     "after": "return 8",
     "tests": [
@@ -694,7 +694,7 @@
   },
   {
     "identity": "h-counter",
-    "source": "checker_support/hermitian_tomography.py",
+    "source": "../checker_support/hermitian_tomography.py",
     "before": "'checks': cases.checks",
     "after": "'checks': 0",
     "tests": [

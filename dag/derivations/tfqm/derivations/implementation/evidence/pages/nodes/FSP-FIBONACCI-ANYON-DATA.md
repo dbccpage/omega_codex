@@ -58,7 +58,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1209_fsp_fibonacci_anyon_data.md`
 
-- file: [dag/derivations/26_fsp/tfq_1209_fsp_fibonacci_anyon_data.md](../../../../../../dag/derivations/26_fsp/tfq_1209_fsp_fibonacci_anyon_data.md)
+- file: [dag/derivations/26_fsp/tfq_1209_fsp_fibonacci_anyon_data.md](../../../../../../26_fsp/tfq_1209_fsp_fibonacci_anyon_data.md)
 - sha256 (`lf-normalised`): `04f8b379157a6f3941a2c5baef913fe0047bed86ad841cf7bef624d00067b135`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1209

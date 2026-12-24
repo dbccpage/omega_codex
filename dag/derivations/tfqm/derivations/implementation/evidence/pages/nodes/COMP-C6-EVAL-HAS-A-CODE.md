@@ -63,14 +63,14 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/genesis_to_universal_computation.md`
 
-- file: [dag/derivations/29_computation/genesis_to_universal_computation.md](../../../../../../dag/derivations/29_computation/genesis_to_universal_computation.md)
+- file: [dag/derivations/29_computation/genesis_to_universal_computation.md](../../../../../../29_computation/genesis_to_universal_computation.md)
 - sha256 (`lf-normalised`): `169f6c039bf32feb2861178b7cd6ebf5b97e3e55734a5d473f8ad52a9fef8616`
 - cited in: node.source
 - counts toward the grade: yes
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1303_comp_c6_eval_has_a_code.md`
 
-- file: [dag/derivations/29_computation/tfq_1303_comp_c6_eval_has_a_code.md](../../../../../../dag/derivations/29_computation/tfq_1303_comp_c6_eval_has_a_code.md)
+- file: [dag/derivations/29_computation/tfq_1303_comp_c6_eval_has_a_code.md](../../../../../../29_computation/tfq_1303_comp_c6_eval_has_a_code.md)
 - sha256 (`lf-normalised`): `c31809c0981a98a4f6de499f267cbfe198aa236d7d51b722b7dae94b404114bc`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1303

@@ -62,11 +62,11 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/QuantumInfo/CptpClassImport.lean`
 
-- file: [fm/lean/Math/QuantumInfo/CptpClassImport.lean](../../../../../../lean4/CptpClassImport.lean)
+- file: [fm/lean/Math/QuantumInfo/CptpClassImport.lean](../../../../../../../../fm/lean/Math/QuantumInfo/CptpClassImport.lean)
 - sha256 (`bytes`): `41e95e8f13e33696903397f4e7c50947122e33119eb7aa0a56189f4273cba409`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_gp-import-cptp-class_lean_replay.json (CptpClassImport), record TFQ-1033
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_gp-import-cptp-class_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_gp-import-cptp-class_lean_replay.json) (module `CptpClassImport`): recorded sha256 `41e95e8f13e33696903397f4e7c50947122e33119eb7aa0a56189f4273cba409` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_gp-import-cptp-class_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_gp-import-cptp-class_lean_replay.json) (module `CptpClassImport`): recorded sha256 `41e95e8f13e33696903397f4e7c50947122e33119eb7aa0a56189f4273cba409` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: propext; only standard axioms: yes
 - check: `cd lean4 && lake build CptpClassImport`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -96,13 +96,13 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `fm/lean/DerivationDagQMClosure.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean`
 
-- file: [fm/lean/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
 - sha256 (`bytes`): `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154`
 - cited in: node.lean, record TFQ-1033
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json) (module `DerivationDagQMClosure`): recorded sha256 `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json) (module `DerivationDagQMClosure`): recorded sha256 `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build DerivationDagQMClosure`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -113,7 +113,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/08_l1_to_l2/tfq_1033_gp_import_cptp_class.md`
 
-- file: [dag/derivations/08_l1_to_l2/tfq_1033_gp_import_cptp_class.md](../../../../../../dag/derivations/08_l1_to_l2/tfq_1033_gp_import_cptp_class.md)
+- file: [dag/derivations/08_l1_to_l2/tfq_1033_gp_import_cptp_class.md](../../../../../../08_l1_to_l2/tfq_1033_gp_import_cptp_class.md)
 - sha256 (`lf-normalised`): `7782bb7e1e647fbdaf304da5d328510f43bf95dc5878a6772615ef01b03e931a`
 - generated view: listed, not counted
 - cited in: record TFQ-1033

@@ -48,7 +48,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `4e3261fbe2ccdee609984f50074beb6d596465041a272c528ae4c7d3640918b8`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_maj-import-coset-weight-np-hard_lean_replay.json (MajoranaCosetWeightImport), record TFQ-1157
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_maj-import-coset-weight-np-hard_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_maj-import-coset-weight-np-hard_lean_replay.json) (module `MajoranaCosetWeightImport`): recorded sha256 `4e3261fbe2ccdee609984f50074beb6d596465041a272c528ae4c7d3640918b8` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_maj-import-coset-weight-np-hard_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_maj-import-coset-weight-np-hard_lean_replay.json) (module `MajoranaCosetWeightImport`): recorded sha256 `4e3261fbe2ccdee609984f50074beb6d596465041a272c528ae4c7d3640918b8` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
 - check: `cd lean4 && lake build MajoranaCosetWeightImport`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -95,7 +95,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/28_majorana/tfq_1157_maj_import_coset_weight_np_hard.md`
 
-- file: [dag/derivations/28_majorana/tfq_1157_maj_import_coset_weight_np_hard.md](../../../../../../dag/derivations/28_majorana/tfq_1157_maj_import_coset_weight_np_hard.md)
+- file: [dag/derivations/28_majorana/tfq_1157_maj_import_coset_weight_np_hard.md](../../../../../../28_majorana/tfq_1157_maj_import_coset_weight_np_hard.md)
 - sha256 (`lf-normalised`): `205a9a550a2be44be4415c059a4bcfdd75347d8378e2963e2e1dd2e41d4cf493`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1157

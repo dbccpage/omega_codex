@@ -48,11 +48,11 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/GroupTheory/CircleU1Import.lean`
 
-- file: [fm/lean/Math/GroupTheory/CircleU1Import.lean](../../../../../../lean4/CircleU1Import.lean)
+- file: [fm/lean/Math/GroupTheory/CircleU1Import.lean](../../../../../../../../fm/lean/Math/GroupTheory/CircleU1Import.lean)
 - sha256 (`bytes`): `aa70a67a514c00e935ad1faa56f34039b1a0c558d3751afbca0507e9fcd64c92`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_gp-import-circle-u1_lean_replay.json (CircleU1Import), receipt dag/derivations/evidence/lean_receipts/pr_391_round2_replay.json (CircleU1Import), record TFQ-1030
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_gp-import-circle-u1_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_gp-import-circle-u1_lean_replay.json) (module `CircleU1Import`): recorded sha256 `aa70a67a514c00e935ad1faa56f34039b1a0c558d3751afbca0507e9fcd64c92` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_gp-import-circle-u1_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_gp-import-circle-u1_lean_replay.json) (module `CircleU1Import`): recorded sha256 `aa70a67a514c00e935ad1faa56f34039b1a0c558d3751afbca0507e9fcd64c92` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
   - receipt [dag/derivations/evidence/lean_receipts/pr_391_round2_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/pr_391_round2_replay.json) (module `CircleU1Import`): recorded sha256 `aa70a67a514c00e935ad1faa56f34039b1a0c558d3751afbca0507e9fcd64c92` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
 - check: `cd lean4 && lake build CircleU1Import`
 
@@ -83,7 +83,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/08_l1_to_l2/tfq_1030_gp_import_circle_u1.md`
 
-- file: [dag/derivations/08_l1_to_l2/tfq_1030_gp_import_circle_u1.md](../../../../../../dag/derivations/08_l1_to_l2/tfq_1030_gp_import_circle_u1.md)
+- file: [dag/derivations/08_l1_to_l2/tfq_1030_gp_import_circle_u1.md](../../../../../../08_l1_to_l2/tfq_1030_gp_import_circle_u1.md)
 - sha256 (`lf-normalised`): `62a2e58e039ba607173c204a17a18f6b1f7631f3b6bc2b085ddd6f20f0b25d54`
 - generated view: listed, not counted
 - cited in: record TFQ-1030

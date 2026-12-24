@@ -47,21 +47,21 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/QuantumInfo/BornRedundancy.lean`
 
-- file: [fm/lean/Math/QuantumInfo/BornRedundancy.lean](../../../../../../lean4/BornRedundancy.lean)
+- file: [fm/lean/Math/QuantumInfo/BornRedundancy.lean](../../../../../../../../fm/lean/Math/QuantumInfo/BornRedundancy.lean)
 - sha256 (`bytes`): `8868c1ceab52414128cac38a298bd28ca9cfc723613053c01ee90f23933b830b`
 - cited in: record TFQ-0291 (shared)
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json) (module `BornRedundancy`): recorded sha256 `8868c1ceab52414128cac38a298bd28ca9cfc723613053c01ee90f23933b830b` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json) (module `BornRedundancy`): recorded sha256 `8868c1ceab52414128cac38a298bd28ca9cfc723613053c01ee90f23933b830b` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build BornRedundancy`
 - counts toward the grade: no
 
 ### Lean: `fm/lean/Math/Analysis/L1MinkowskiSquareExpansion.lean`
 
-- file: [fm/lean/Math/Analysis/L1MinkowskiSquareExpansion.lean](../../../../../../lean4/L1MinkowskiSquareExpansion.lean)
+- file: [fm/lean/Math/Analysis/L1MinkowskiSquareExpansion.lean](../../../../../../../../fm/lean/Math/Analysis/L1MinkowskiSquareExpansion.lean)
 - sha256 (`bytes`): `b273845ba9ac549d0874c53cf6cf526446cebbd24624f6bba6a37d98697e65ed`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_l1-qm020-thm2b-minkowski_lean_replay.json (L1MinkowskiSquareExpansion), receipt dag/derivations/evidence/lean_receipts/pr_388_round2_replay.json (L1MinkowskiSquareExpansion)
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_l1-qm020-thm2b-minkowski_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_l1-qm020-thm2b-minkowski_lean_replay.json) (module `L1MinkowskiSquareExpansion`): recorded sha256 `b273845ba9ac549d0874c53cf6cf526446cebbd24624f6bba6a37d98697e65ed` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_l1-qm020-thm2b-minkowski_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_l1-qm020-thm2b-minkowski_lean_replay.json) (module `L1MinkowskiSquareExpansion`): recorded sha256 `b273845ba9ac549d0874c53cf6cf526446cebbd24624f6bba6a37d98697e65ed` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
   - receipt [dag/derivations/evidence/lean_receipts/pr_388_round2_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/pr_388_round2_replay.json) (module `L1MinkowskiSquareExpansion`): recorded sha256 `b273845ba9ac549d0874c53cf6cf526446cebbd24624f6bba6a37d98697e65ed` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build L1MinkowskiSquareExpansion`
 
@@ -88,7 +88,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/08_l1_to_l2/tfq_0291_disjoint_aggregation_and_the_real_p_1_import.md`
 
-- file: [dag/derivations/08_l1_to_l2/tfq_0291_disjoint_aggregation_and_the_real_p_1_import.md](../../../../../../dag/derivations/08_l1_to_l2/tfq_0291_disjoint_aggregation_and_the_real_p_1_import.md)
+- file: [dag/derivations/08_l1_to_l2/tfq_0291_disjoint_aggregation_and_the_real_p_1_import.md](../../../../../../08_l1_to_l2/tfq_0291_disjoint_aggregation_and_the_real_p_1_import.md)
 - sha256 (`lf-normalised`): `72aa61a0c03b52b231249dc1bd6f198ed2e0c9d3434a2e08a7840f2f2dcb30c9`
 - generated view: listed, not counted
 - cited in: record TFQ-0291 (shared)

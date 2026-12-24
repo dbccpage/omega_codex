@@ -51,7 +51,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/28_majorana/tfq_1149_maj_open_lieb_robinson_locality.md`
 
-- file: [dag/derivations/28_majorana/tfq_1149_maj_open_lieb_robinson_locality.md](../../../../../../dag/derivations/28_majorana/tfq_1149_maj_open_lieb_robinson_locality.md)
+- file: [dag/derivations/28_majorana/tfq_1149_maj_open_lieb_robinson_locality.md](../../../../../../28_majorana/tfq_1149_maj_open_lieb_robinson_locality.md)
 - sha256 (`lf-normalised`): `f19eaceb4a7322ed7de570766ce166ec7f6cf79f871baef610567046c02cae16`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1149

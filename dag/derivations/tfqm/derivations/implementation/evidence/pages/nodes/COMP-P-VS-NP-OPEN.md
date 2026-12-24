@@ -51,7 +51,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/tfq_2607_comp_p_vs_np_open.md`
 
-- file: [dag/derivations/29_computation/tfq_2607_comp_p_vs_np_open.md](../../../../../../dag/derivations/29_computation/tfq_2607_comp_p_vs_np_open.md)
+- file: [dag/derivations/29_computation/tfq_2607_comp_p_vs_np_open.md](../../../../../../29_computation/tfq_2607_comp_p_vs_np_open.md)
 - sha256 (`lf-normalised`): `50779d268c276d4735e1b3fa4ca123246b8dc9970c0a97b7ac59d43fcb044fae`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-2607

@@ -33,7 +33,7 @@ Rice's theorem for the programs of a Turing-complete language stays a citation. 
 
 ## Source status
 
-atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md record AIT-5 claims cited; local formalization open; audited status IMPORTED_ASSUMPTION
+atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md record AIT-5 claims cited; local formalization open; audited status IMPORTED_ASSUMPTION
 
 ## Review
 
@@ -49,7 +49,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `1a62e79193d0b262983cb9daaa13817efd88b55827f6d174da820f42c06ad117`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_auth-rice-theorem-import_lean_replay.json (ComputabilityRiceTheoremImport), record TFQ-1337
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_auth-rice-theorem-import_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_auth-rice-theorem-import_lean_replay.json) (module `ComputabilityRiceTheoremImport`): recorded sha256 `1a62e79193d0b262983cb9daaa13817efd88b55827f6d174da820f42c06ad117` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_auth-rice-theorem-import_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_auth-rice-theorem-import_lean_replay.json) (module `ComputabilityRiceTheoremImport`): recorded sha256 `1a62e79193d0b262983cb9daaa13817efd88b55827f6d174da820f42c06ad117` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build ComputabilityRiceTheoremImport`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -93,30 +93,30 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Documents and data: `atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md`
+### Documents and data: `atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md`
 
-- file: [atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md](../../../../../../atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md)
+- file: [atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md](../../../../../../../../atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md)
 - sha256 (`lf-normalised`): `71cd507642cce8ef451189097acd333162642eeb85345ffa304bff305a620697`
 - cited in: node.source
 - counts toward the grade: yes
 
-### Documents and data: `atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md`
+### Documents and data: `atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md`
 
-- file: [atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md](../../../../../../atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md)
+- file: [atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md](../../../../../../../../atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md)
 - sha256 (`lf-normalised`): `28aa3a825d1b0296270b62f9a33a4a67b6c2a2d708028444a7f725ad46697feb`
 - cited in: node.source
 - counts toward the grade: yes
 
-### Documents and data: `atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md`
+### Documents and data: `atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/controlled_turing_derivation_series.md`
 
-- file: [atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md](../../../../../../atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md)
+- file: [atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/controlled_turing_derivation_series.md](../../../../../../../../atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/controlled_turing_derivation_series.md)
 - sha256 (`lf-normalised`): `2573123162731ea63495b0ece777ae4b9e704e27b976fbc031df51c6f81c6f7b`
 - cited in: node.source
 - counts toward the grade: yes
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1337_auth_rice_theorem_import.md`
 
-- file: [dag/derivations/29_computation/tfq_1337_auth_rice_theorem_import.md](../../../../../../dag/derivations/29_computation/tfq_1337_auth_rice_theorem_import.md)
+- file: [dag/derivations/29_computation/tfq_1337_auth_rice_theorem_import.md](../../../../../../29_computation/tfq_1337_auth_rice_theorem_import.md)
 - sha256 (`lf-normalised`): `e0638df0f801e19201b073dac9fc397cfb09ac409458004675e0295485c13972`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1337

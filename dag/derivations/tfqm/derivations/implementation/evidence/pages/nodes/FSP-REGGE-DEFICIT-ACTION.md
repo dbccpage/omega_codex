@@ -44,11 +44,11 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/MathematicalPhysics/ReggeFiniteAction.lean`
 
-- file: [fm/lean/Math/MathematicalPhysics/ReggeFiniteAction.lean](../../../../../../lean4/ReggeFiniteAction.lean)
+- file: [fm/lean/Math/MathematicalPhysics/ReggeFiniteAction.lean](../../../../../../../../fm/lean/Math/MathematicalPhysics/ReggeFiniteAction.lean)
 - sha256 (`bytes`): `86b051674e156ec6e9e1fb03030dde563663d336259e385aabe485661d9442fc`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_fsp-regge-deficit-action_lean_replay.json (ReggeFiniteAction), record TFQ-1212
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-regge-deficit-action_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_fsp-regge-deficit-action_lean_replay.json) (module `ReggeFiniteAction`): recorded sha256 `86b051674e156ec6e9e1fb03030dde563663d336259e385aabe485661d9442fc` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-regge-deficit-action_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_fsp-regge-deficit-action_lean_replay.json) (module `ReggeFiniteAction`): recorded sha256 `86b051674e156ec6e9e1fb03030dde563663d336259e385aabe485661d9442fc` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build ReggeFiniteAction`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -86,7 +86,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1212_fsp_regge_deficit_action.md`
 
-- file: [dag/derivations/26_fsp/tfq_1212_fsp_regge_deficit_action.md](../../../../../../dag/derivations/26_fsp/tfq_1212_fsp_regge_deficit_action.md)
+- file: [dag/derivations/26_fsp/tfq_1212_fsp_regge_deficit_action.md](../../../../../../26_fsp/tfq_1212_fsp_regge_deficit_action.md)
 - sha256 (`lf-normalised`): `2bdf7846245de215ed53349ffbbf9b76ff11f53cafa2dd94c6f1ae339b0f53c9`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1212
@@ -94,7 +94,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/evidence/lean_receipts/campaign_fsp-regge-deficit-action_lean_replay.json`
 
-- file: [dag/derivations/evidence/lean_receipts/campaign_fsp-regge-deficit-action_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_fsp-regge-deficit-action_lean_replay.json)
+- file: [dag/derivations/evidence/lean_receipts/campaign_fsp-regge-deficit-action_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_fsp-regge-deficit-action_lean_replay.json)
 - sha256 (`lf-normalised`): `fdfc1d5bea996047431b34b41d5185ca6ed250b3d6758a2b75778ebbbe96ac71`
 - cited in: node.source
 - counts toward the grade: yes

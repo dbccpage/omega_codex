@@ -32,7 +32,7 @@ A finite adequacy example; whether any report is adequate for a semantic propert
 
 ## Source status
 
-atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record full_configuration_report_adequate_for_marked_cell_contract claims PROVED_LEAN; audited status PROVED_LEAN
+atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record full_configuration_report_adequate_for_marked_cell_contract claims PROVED_LEAN; audited status PROVED_LEAN
 
 ## Review
 
@@ -60,9 +60,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Rust: `code/rust/src/auth_incompleteness/replay_packet.rs`
+### Rust: `code/rust/auth_incompleteness/replay_packet.rs`
 
-- file: [code/rust/src/auth_incompleteness/replay_packet.rs](../../../../../../code/rust/src/auth_incompleteness/replay_packet.rs)
+- file: [code/rust/auth_incompleteness/replay_packet.rs](../../../../../../../../code/rust/auth_incompleteness/replay_packet.rs)
 - sha256 (`bytes`): `ebe80773a5e9b3a857753e907e4e5907db31fc14e6d56eb64dcfb7a5f7de8860`
 - cited in: node.rust, record TFQ-1355
 
@@ -74,7 +74,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1355_authf_transition_adequacy.md`
 
-- file: [dag/derivations/29_computation/tfq_1355_authf_transition_adequacy.md](../../../../../../dag/derivations/29_computation/tfq_1355_authf_transition_adequacy.md)
+- file: [dag/derivations/29_computation/tfq_1355_authf_transition_adequacy.md](../../../../../../29_computation/tfq_1355_authf_transition_adequacy.md)
 - sha256 (`lf-normalised`): `fb310f82070e2c6550725fd36fc022a835b6b7d0bc41cc07177b1d4d8027c40e`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1355

@@ -42,13 +42,13 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `atlas/archive/papers/core/fsp/lean4/NormalFormLaws.lean`
+### Lean: `atlas/ANA-320-FSP/lean4/NormalFormLaws.lean`
 
-- file: [atlas/archive/papers/core/fsp/lean4/NormalFormLaws.lean](../../../../../../atlas/archive/papers/core/fsp/lean4/NormalFormLaws.lean)
+- file: [atlas/ANA-320-FSP/lean4/NormalFormLaws.lean](../../../../../../../../atlas/ANA-320-FSP/lean4/NormalFormLaws.lean)
 - sha256 (`bytes`): `dc82b0698c3db4b4e7d61b75c69f150910e89a71cbfe6a14dcfec046b8e76021`
 - cited in: node.lean, record TFQ-1195
 - replay: `none`
-- check: `cd lean4 && lake build   # the library that contains atlas/archive/papers/core/fsp/lean4/NormalFormLaws.lean`
+- check: `cd lean4 && lake build   # the library that contains atlas/ANA-320-FSP/lean4/NormalFormLaws.lean`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
 |---|---|---|---|---|---|
@@ -81,7 +81,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1195_fsp_rational_quotient_normal_form.md`
 
-- file: [dag/derivations/26_fsp/tfq_1195_fsp_rational_quotient_normal_form.md](../../../../../../dag/derivations/26_fsp/tfq_1195_fsp_rational_quotient_normal_form.md)
+- file: [dag/derivations/26_fsp/tfq_1195_fsp_rational_quotient_normal_form.md](../../../../../../26_fsp/tfq_1195_fsp_rational_quotient_normal_form.md)
 - sha256 (`lf-normalised`): `7419e4b7cd7656ea49b7e5f4136961099ac3b65fb7b56d718441687ff5950e3c`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1195

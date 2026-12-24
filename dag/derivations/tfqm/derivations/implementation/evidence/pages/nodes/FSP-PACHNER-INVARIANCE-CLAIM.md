@@ -46,11 +46,11 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/Algebra/FiniteGroupPachner.lean`
 
-- file: [fm/lean/Math/Algebra/FiniteGroupPachner.lean](../../../../../../lean4/FiniteGroupPachner.lean)
+- file: [fm/lean/Math/Algebra/FiniteGroupPachner.lean](../../../../../../../../fm/lean/Math/Algebra/FiniteGroupPachner.lean)
 - sha256 (`bytes`): `2f4916b1ac6b688304948b5ad00aa570a0a2cae0770ab80587307f6acffda82e`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_fsp-pachner-invariance-claim_lean_replay.json (FiniteGroupPachner), record TFQ-1214
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-pachner-invariance-claim_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_fsp-pachner-invariance-claim_lean_replay.json) (module `FiniteGroupPachner`): recorded sha256 `2f4916b1ac6b688304948b5ad00aa570a0a2cae0770ab80587307f6acffda82e` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-pachner-invariance-claim_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_fsp-pachner-invariance-claim_lean_replay.json) (module `FiniteGroupPachner`): recorded sha256 `2f4916b1ac6b688304948b5ad00aa570a0a2cae0770ab80587307f6acffda82e` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build FiniteGroupPachner`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -173,7 +173,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1214_fsp_pachner_invariance_claim.md`
 
-- file: [dag/derivations/26_fsp/tfq_1214_fsp_pachner_invariance_claim.md](../../../../../../dag/derivations/26_fsp/tfq_1214_fsp_pachner_invariance_claim.md)
+- file: [dag/derivations/26_fsp/tfq_1214_fsp_pachner_invariance_claim.md](../../../../../../26_fsp/tfq_1214_fsp_pachner_invariance_claim.md)
 - sha256 (`lf-normalised`): `602fda6da4f69264541a62c00e8cf50fa3047e78e9397a6d901e116c6d72a2cf`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1214
@@ -181,7 +181,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/evidence/lean_receipts/campaign_fsp-pachner-invariance-claim_lean_replay.json`
 
-- file: [dag/derivations/evidence/lean_receipts/campaign_fsp-pachner-invariance-claim_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_fsp-pachner-invariance-claim_lean_replay.json)
+- file: [dag/derivations/evidence/lean_receipts/campaign_fsp-pachner-invariance-claim_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_fsp-pachner-invariance-claim_lean_replay.json)
 - sha256 (`lf-normalised`): `14f5f9aefd737f4f8c4b771d115c3c6692d1db00e25fa2dfb9d6c136103af597`
 - cited in: node.source
 - counts toward the grade: yes
