@@ -1,0 +1,11 @@
+position_from_main_head	sha	author_date	subject	relation_to_baseline
+0	abd3e1832081ea790b022d5b080ca07a5a802384	2026-12-24T10:41:39Z	housecleaning (#1589)	DRIFT_ABOVE_BASELINE
+1	c2c96ea026710cf87a9962b10128241d8254ecb5	2026-12-24T10:36:33Z	housecleaning	DRIFT_ABOVE_BASELINE
+2	8fe32f32041db1fea95395185bada80638be5620	2026-12-24T09:44:59Z	consolidation of cogops papers (#1588)	DRIFT_ABOVE_BASELINE
+3	c0829c04f4edf03884792e70f0e1f801f52cf893	2026-12-24T09:43:57Z	consolidation of cogops papers	DRIFT_ABOVE_BASELINE
+4	d3dc1099f3cd7d5f924f9fdef740724f99c629f8	2026-12-24T09:23:13Z	Delete _ow directory (#1587)	DRIFT_ABOVE_BASELINE
+5	10589352662e1010ce0075774fba207d00e45085	2026-12-24T09:22:55Z	Delete _ow directory	DRIFT_ABOVE_BASELINE
+6	35f96c06c7cbf825f10268437195fbb3448cf0f4	2026-12-24T09:12:32Z	Merge pull request #1586: papers relocations	BASELINE
+7	6bae89b7ae2c32a93ad1991bbb098ba850679023	2026-12-24T09:12:10Z	Merge main into atlas-reactoring-000; reconcile relocated papers and concurrent Lean/IR changes	ancestor
+8	c9831c5b5666d69a645b4fd673ab6c44e5500010	2026-12-24T09:03:24Z	papers relocations	ancestor
+9	a70bfa184726634e294ed3a2ff7bd50969f30eea	2026-12-24T06:30:19Z	Bump pypdf from 6.21.4 to 7.2.0 in /atlas/papers/000_anomalon_cosmos/ANA-092-LGGR-III (#1585)	ancestor
