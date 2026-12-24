@@ -75,26 +75,26 @@ omega_library	text_body	r	533751	534193	1377992704
 omega_library	work	r	11493	11493	6971392	
 omega_library	work_name	r	23842	22794	4554752	
 omega_library	v_card	v		-1	0	
-omega_memory	artifact_locators	r	0	404602	282337280	RLS enabled, no policy: count is visibility, not population
-omega_memory	claim_sections	r	136750	136664	240902144	
-omega_memory	claim_subjects	r	0	321941	98361344	RLS enabled, no policy: count is visibility, not population
-omega_memory	claim_version_terms	r	0	152569	62038016	RLS enabled, no policy: count is visibility, not population
-omega_memory	claim_versions	r	0	139323	1606508544	RLS enabled, no policy: count is visibility, not population
-omega_memory	dag_receipt_blobs	r	2193	2193	5234688	
-omega_memory	dag_receipt_refs	r	31985	30792	16629760	
-omega_memory	edge_terms_docs	r	0	-1	16384	
-omega_memory	edge_transitions	r	0	292403	230219776	RLS enabled, no policy: count is visibility, not population
-omega_memory	evidence_links	r	0	159764	57409536	RLS enabled, no policy: count is visibility, not population
-omega_memory	gate_receipts	r	0	-1	16384	
-omega_memory	git_dag_sync_manifests	r	28	-1	81920	
-omega_memory	inference_steps	r	0	193720	90980352	RLS enabled, no policy: count is visibility, not population
-omega_memory	motivation_links	r	0	82221	36372480	RLS enabled, no policy: count is visibility, not population
-omega_memory	neighbor_edge	r	0	-1	24576	
-omega_memory	research_notes	r	0	-1	16384	
-omega_memory	retrieval_chunks	r	0	210073	747823104	RLS enabled, no policy: count is visibility, not population
-omega_memory	snapshots	r	0	18	73728	RLS enabled, no policy: count is visibility, not population
-omega_memory	step_premises	r	0	243478	129540096	RLS enabled, no policy: count is visibility, not population
-omega_memory	storage_objects	r	0	-1	24576	
-omega_memory	subject_systems	r	0	-1	32768	
-omega_memory	term_versions	r	0	3480	5595136	RLS enabled, no policy: count is visibility, not population
-omega_memory	verification_runs	r	0	57003	34095104	RLS enabled, no policy: count is visibility, not population
+omega_memory	artifact_locators	r	404690	404602	282337280	exact after BYPASSRLS 2026-12-24T11:16Z
+omega_memory	claim_sections	r	136750	136664	240902144	exact after BYPASSRLS 2026-12-24T11:16Z
+omega_memory	claim_subjects	r	321941	321941	98361344	exact after BYPASSRLS 2026-12-24T11:16Z
+omega_memory	claim_version_terms	r	152569	152569	62038016	exact after BYPASSRLS 2026-12-24T11:16Z
+omega_memory	claim_versions	r	139258	139323	1606508544	exact after BYPASSRLS 2026-12-24T11:16Z
+omega_memory	dag_receipt_blobs	r	2193	2193	5234688	exact after BYPASSRLS 2026-12-24T11:16Z
+omega_memory	dag_receipt_refs	r	31985	30792	16629760	exact after BYPASSRLS 2026-12-24T11:16Z
+omega_memory	edge_terms_docs	r	0	-1	16384	exact after BYPASSRLS 2026-12-24T11:16Z
+omega_memory	edge_transitions	r	314468	292403	230219776	exact after BYPASSRLS 2026-12-24T11:16Z
+omega_memory	evidence_links	r	159764	159764	57409536	exact after BYPASSRLS 2026-12-24T11:16Z
+omega_memory	gate_receipts	r	0	-1	16384	exact after BYPASSRLS 2026-12-24T11:16Z
+omega_memory	git_dag_sync_manifests	r	28	-1	81920	exact after BYPASSRLS 2026-12-24T11:16Z
+omega_memory	inference_steps	r	193720	193720	90980352	exact after BYPASSRLS 2026-12-24T11:16Z
+omega_memory	motivation_links	r	82221	82221	36372480	exact after BYPASSRLS 2026-12-24T11:16Z
+omega_memory	neighbor_edge	r	0	-1	24576	exact after BYPASSRLS 2026-12-24T11:16Z
+omega_memory	research_notes	r	0	-1	16384	exact after BYPASSRLS 2026-12-24T11:16Z
+omega_memory	retrieval_chunks	r	212032	210073	747823104	exact after BYPASSRLS 2026-12-24T11:16Z
+omega_memory	snapshots	r	29	18	73728	exact after BYPASSRLS 2026-12-24T11:16Z
+omega_memory	step_premises	r	243478	243478	129540096	exact after BYPASSRLS 2026-12-24T11:16Z
+omega_memory	storage_objects	r	0	-1	24576	exact after BYPASSRLS 2026-12-24T11:16Z
+omega_memory	subject_systems	r	7	-1	32768	exact after BYPASSRLS 2026-12-24T11:16Z
+omega_memory	term_versions	r	3480	3480	5595136	exact after BYPASSRLS 2026-12-24T11:16Z
+omega_memory	verification_runs	r	61323	57003	34095104	exact after BYPASSRLS 2026-12-24T11:16Z

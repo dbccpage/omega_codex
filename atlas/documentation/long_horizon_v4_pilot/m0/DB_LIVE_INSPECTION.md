@@ -113,3 +113,65 @@ for the hidden tables; they are supplied-by-writer, not recomputed.
 omega_memory population recomputation (RLS), 23,661/23,668
 denominator, writer code identity (no app session; Git-side),
 receipt/gate authority (0 rows), kernel_record authority (0 rows).
+
+## omega_memory recomputation after BYPASSRLS (2026-12-24T11:16Z)
+
+Owner granted `arlo_ro` BYPASSRLS; rolbypassrls verified true.
+Read-only exact counts now in `db_catalog_counts.tsv`. Physical rows
+are snapshot accumulation, not distinct mathematical objects:
+29 snapshots (2026-11-28→2026-12-07, all published), 28 manifests;
+first snapshot `48ea15d4…` has no manifest and anomalous bulk
+(sections 54,461, chunks 68,130, evidence 23,014 vs ~4,880/5,135/
+4,880 later).
+
+| table | physical | distinct / per-edition |
+|---|---:|---|
+| claim_versions | 139,258 | 29×4,802 claims; statement_sha 5,364; content_sha 5,373 |
+| inference_steps | 193,720 | 29×6,680 step_ids; 4,770 conclusions |
+| step_premises | 243,478 | 26×8,396 + 3×8,394; all jointly_required |
+| evidence_links | 159,764 | 27,944 evidence_ids; 4,802 claims; 839 source blobs |
+| verification_runs | 61,323 | 25×2,190 + 3×2,191 run_ids; 1,986 claims |
+| edge_transitions | 314,468 | 28×11,231; 11,233 distinct edge_ids |
+| motivation_links | 82,221 | 26×2,835 + 3×2,837 |
+| artifact_locators | 404,690 | 25×14,453 + 3×14,455; 4,802 targets |
+| retrieval_chunks | 212,032 | 29 snapshots; 79,024 record_sha |
+| claim_subjects | 321,941 | 28×11,102 + 11,085 |
+| claim_version_terms | 152,569 | 29×5,261 |
+| term_versions | 3,480 | 29×120 terms; 250 content_sha |
+| gate_receipts / edge_terms_docs | 0 / 0 | genuinely empty, confirms writer |
+| neighbor_edge/research_notes/storage_objects | 0 | empty |
+| subject_systems | 7 | — |
+
+Claim revision reality: 4,233/4,802 claims have one content payload
+across all 29 editions, 567 have two, 2 have three; statement
+payloads 4,240 single / 562 double. `claim_version` is the snapshot
+revision hash, not a per-claim mathematical revision. Latest edition
+status: ESTABLISHED 2,072, OPEN 1,352, DISCHARGED 1,279, rest 99.
+Terms: 110/120 have two content payloads, 10 have three.
+
+Inference: grouping declared_derivation vs structural_dag_inferred
+both present (structural ≈25,630/edition-equivalent rows physical
+share); methods stated_derivation, edge_extends_to,
+lean4_constructive_derivation, registered_rust_check_unverified,
+recorded_execution_check, rust_executable_verification. Premises per
+step_id across editions are multiples of 29; no exact duplicate
+premise tuples. Repeated lemma applications are preserved as rows
+but premise slot/order is not in schema (no ordinal column).
+
+Evidence: roles dag_statement 139,177, derivation_prose 9,396,
+canonical_card 2,370, rust_check 2,184, lean_proof 1,985,
+lean_receipt 1,985, registered_mention 1,803, asserted_section 864.
+Verification: RETAINED stored_receipt byte_binding 56,062;
+PASS source_bound_rust_receipt 5,261; 2,048 receipt_sha, 67 commits.
+Gate receipts remain 0: no gate authority in DB. Edge gate_status
+all LEGACY_UNATTESTED. Artifact health: PRESENT local_disk 285,203,
+lean_decl 53,945; MISSING local 2,674 + lean 1,638;
+UNVERIFIED_EXTERNAL rust 55,434 + uri 56; truncated/omitted flags 0.
+
+Manifest reconciliation: writer counts are per-edition and match
+physical per-edition rows exactly for claim_versions, inference,
+premises, evidence (except first snapshot), verification, edges,
+motivation, artifacts, chunks, subjects, terms. Physical totals =
+sum over editions; no contradiction. Remaining BLOCKED: 23,661/
+23,668 denominator (Git-side), writer code identity, gate/kernel
+authority (0 rows).
