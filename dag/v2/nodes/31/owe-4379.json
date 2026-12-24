@@ -3,7 +3,7 @@
     {
       "content_sha256": "4beea9902f24f690a2a08f7090c5b5e94a62f279f4bbb66f884ba5601b1f2a26",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/OperationTreeFold.lean",
+      "path": "fm/lean/Aleph/1.2.0.0.64.OperationTreeFold.lean",
       "role": "document_reference"
     },
     {

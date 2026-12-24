@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Receipt acceptance cannot select links: the same accepted receipt admits L0=[] (pair kept) and L1=[(a0,a1)] (collapse), and both parallel and crossed alignments for two owners. Read in dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-design.answer.md (sha256 930d3a0f4f24), Section 6. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): Receipt acceptance cannot select links: the same accepted receipt admits L0=[] (pair kept) and L1=[(a0,a1)] (collapse), and both parallel and crossed alignments for two owners. Read in dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-wave1-sol-design.answer.md (sha256 930d3a0f4f24), Section 6. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "a93420e472dbb1cc25f981824ad6deb6b9a97d729f3b30ee2109e038a34fab7e",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

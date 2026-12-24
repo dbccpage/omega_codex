@@ -9,7 +9,7 @@
     {
       "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/documentation/atlas_claim_ledger.md",
+      "path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -35,7 +35,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-11512. OWED (milestone 5.4): for K(y, x) = z^(alpha(x)(x - y)^2) on Z/p with z of exact order p, show that the distinct rows pair to zero iff alpha is constant mod p and not divisible by p, at every odd prime. DER-11506 settles the row-indexed coefficient alpha(y) in Lean; the destination-indexed census gives p - 1 of p^p at p = 3, 5, 7 in Rust only (code/rust/src/checks/checks_g07/tests/test_site_cost.rs). The row pair is then a sum of z^(alpha(x)(y' - y)(2x - y - y')), not a single quadratic Gauss sum, so the route of DER-11506 does not apply directly.",
+  "statement": "Discharged by DER-11512. OWED (milestone 5.4): for K(y, x) = z^(alpha(x)(x - y)^2) on Z/p with z of exact order p, show that the distinct rows pair to zero iff alpha is constant mod p and not divisible by p, at every odd prime. DER-11506 settles the row-indexed coefficient alpha(y) in Lean; the destination-indexed census gives p - 1 of p^p at p = 3, 5, 7 in Rust only (code/rust/checks/checks_g07/tests/test_site_cost.rs). The row pair is then a sum of z^(alpha(x)(y' - y)(2x - y - y')), not a single quadratic Gauss sum, so the route of DER-11506 does not apply directly.",
   "statement_sha256": "04e5894db95f10bae519f8f6ccc8d74d5b1a3899668bcc8eefca1350fb8ac3e1",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Resolved by DER-31746 (fibres_and_words). Recovered claim (low value): All-ZDR list counts by length 0..5 are 1, 4, 16, 64, 256, 1024 (finite census; = 4^n). Read in dag/derivations/09_information/der_9110_lggr_i_e6_zero_gate.md (sha256 2799d1f67c51), §3. A check exists (code/rust/src/checks/checks_g09/tests/test_lggr_zero_gate.rs (comparison table)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Resolved by DER-31746 (fibres_and_words). Recovered claim (low value): All-ZDR list counts by length 0..5 are 1, 4, 16, 64, 256, 1024 (finite census; = 4^n). Read in dag/derivations/09_information/der_9110_lggr_i_e6_zero_gate.md (sha256 2799d1f67c51), §3. A check exists (code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs (comparison table)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "cb8cda66a23150c7bef93c441ce9cc2bda259dfa8cc9a2a7f1cb97d59561ef1e",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16728. Recovered claim (low value): optional_stopping_early_gain_skew_vs_tail_drawdown_cap: Optional-stopping early-gain halting vs. tail-drawdown conservation audit: 1. general fair-martingale optional-stopping conservation and asymmetric tail-loss law: - For any root x0 and branch states satisfying xu + xd = 2 * x0 and xdu + xdd = Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L3200. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.optional_stopping_early_gain_skew_vs_tail_drawdown_cap) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16728. Recovered claim (low value): optional_stopping_early_gain_skew_vs_tail_drawdown_cap: Optional-stopping early-gain halting vs. tail-drawdown conservation audit: 1. general fair-martingale optional-stopping conservation and asymmetric tail-loss law: - For any root x0 and branch states satisfying xu + xd = 2 * x0 and xdu + xdd = Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L3200. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.optional_stopping_early_gain_skew_vs_tail_drawdown_cap) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "42f56ae3d5ef4f1ba3c7d08ee50671da1450ea5272a9d0565a5f15da372ce60a",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

@@ -60,7 +60,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/chapters/ch08_multiplicity_weight.rs",
+      "path": "code/rust/wdp/chapters/ch08_multiplicity_weight.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -86,7 +86,7 @@
     "parents": [
       "TFQ-0551"
     ],
-    "primary_rust_module": "code/rust/src/wdp/chapters/ch08_multiplicity_weight.rs",
+    "primary_rust_module": "code/rust/wdp/chapters/ch08_multiplicity_weight.rs",
     "stage": "06_wdp",
     "uuid": "47087444-272c-50a6-b069-9cca348019d7"
   },

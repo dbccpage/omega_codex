@@ -70,7 +70,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/chapters/ch20_relative_completeness.rs",
+      "path": "code/rust/wdp/chapters/ch20_relative_completeness.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -96,7 +96,7 @@
     "parents": [
       "TFQ-0596"
     ],
-    "primary_rust_module": "code/rust/src/wdp/chapters/ch20_relative_completeness.rs",
+    "primary_rust_module": "code/rust/wdp/chapters/ch20_relative_completeness.rs",
     "stage": "06_wdp",
     "uuid": "cfad87c4-0d8a-550f-82cd-e5badc10ba2a"
   },

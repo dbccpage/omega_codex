@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16777. Recovered claim (low value): bell_polytope_codebase_chsh_violation_and_lhv_audit: **Theorem 135 (Bell Polytope CHSH Non-Signalling PR-Box Violation vs. Classical LHV Factorization Codebase Audit).** In a 3-module Bell polytope settlement codebase (`pricing_bell.py`, `tax_bell.py`, `settlement_bell.py`) auditing 4-context CHSH c Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L6166. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.bell_polytope_codebase_chsh_violation_and_lhv_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16777. Recovered claim (low value): bell_polytope_codebase_chsh_violation_and_lhv_audit: **Theorem 135 (Bell Polytope CHSH Non-Signalling PR-Box Violation vs. Classical LHV Factorization Codebase Audit).** In a 3-module Bell polytope settlement codebase (`pricing_bell.py`, `tax_bell.py`, `settlement_bell.py`) auditing 4-context CHSH c Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L6166. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.bell_polytope_codebase_chsh_violation_and_lhv_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "1e9af7f02337a17fed04d76aca05becdd9103f71e1d3c6b30f51bd59e0d5cb1f",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16602. Recovered claim (low value): Irreflexive relation census for n<=3 enumerated; n=4 analytic Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py (sha256 f3ef18676c9d), census. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16602. Recovered claim (low value): Irreflexive relation census for n<=3 enumerated; n=4 analytic Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_2_mark_checks.py (sha256 f3ef18676c9d), census. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "64effe26c5e52246db3adba9eaa9c13a9cb8663f3353668a8e9ae3b36b2150cb",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Adding partner links p(x)~p(y) then closing forces partner descent and rejects the triangle; readout still need not descend. Read in dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md (sha256 28ea5159b5c5), sec 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): Adding partner links p(x)~p(y) then closing forces partner descent and rejects the triangle; readout still need not descend. Read in dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-wave1-sol-adversary.answer.md (sha256 28ea5159b5c5), sec 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "27938199efaf6dfcdc10d975edd7caf1b6e256c66f34cb2e756b6b7a33deea2e",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

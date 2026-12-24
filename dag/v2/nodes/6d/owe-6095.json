@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Square 0-1-2-3 with chord 0-2 and face 012 (K0): omega=(-1,0,0,1,-1) is d0(1,0,0,0); (0,0,1,1,0) closed, Phi1=2 via dual y=(1,1,1,1,0); (0,0,0,0,1) has Phi1=1, Gamma2=1. Legacy source: pfp/fixtures/gate11_residual_dual.py:frozen_fixtures. Listed in the legacy claim map legacy_2026-11-10/PFP-41.map.json as PFP-41/gate11-k0-three-class-fixtures; main carries only a special case or weaker form (code/rust/src/checks/checks_g05/src/cycle_balance_phi1.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): Square 0-1-2-3 with chord 0-2 and face 012 (K0): omega=(-1,0,0,1,-1) is d0(1,0,0,0); (0,0,1,1,0) closed, Phi1=2 via dual y=(1,1,1,1,0); (0,0,0,0,1) has Phi1=1, Gamma2=1. Legacy source: pfp/fixtures/gate11_residual_dual.py:frozen_fixtures. Listed in the legacy claim map legacy_2026-11-10/PFP-41.map.json as PFP-41/gate11-k0-three-class-fixtures; main carries only a special case or weaker form (code/rust/checks/checks_g05/cycle_balance_phi1.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "806404e8b95ef06bba66521962a5e713e3dbba156fe24ea019b644c7f704503b",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

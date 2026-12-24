@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16786. Recovered claim (low value): Section law alone is insufficient: X={a,b,c}, r(a)=false, r(b)=r(c)=true, s(false)=a, s(true)=b gives mate(mate c)=b != c; three elements is the smallest such example. Read in dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-design.answer.md (sha256 930d3a0f4f24), Section 6. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16786. Recovered claim (low value): Section law alone is insufficient: X={a,b,c}, r(a)=false, r(b)=r(c)=true, s(false)=a, s(true)=b gives mate(mate c)=b != c; three elements is the smallest such example. Read in dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-wave1-sol-design.answer.md (sha256 930d3a0f4f24), Section 6. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "405c42f2dae56bee73f322eec7dc904527732f73abdbd2899d5fa084a5482fe9",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

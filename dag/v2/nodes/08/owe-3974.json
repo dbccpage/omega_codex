@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): nonreify_carrier_bound (legacy Refusal.lean:142). Read in dag/derivations/01_pregenesis/foundation_notes/research_map.md (sha256 e605078eb974), Refusal section. The reader could not decide whether a node carries it (possibly DER-09 nonreify_data_preserved_on_dup). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): nonreify_carrier_bound (legacy Refusal.lean:142). Read in dag/derivations/01_pregenesis/foundation_notes_research_map.md (sha256 e605078eb974), Refusal section. The reader could not decide whether a node carries it (possibly DER-09 nonreify_data_preserved_on_dup). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "3360ff1b3474660f169431449022f4fa0ace8e24a3f536b4e27983828b1bc363",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

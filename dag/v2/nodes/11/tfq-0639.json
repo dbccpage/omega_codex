@@ -90,7 +90,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp_genesis_bridges/guarded_chain.rs",
+      "path": "code/rust/wdp/genesis_bridges/guarded_chain.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -116,7 +116,7 @@
     "parents": [
       "TFQ-0638"
     ],
-    "primary_rust_module": "code/rust/src/wdp_genesis_bridges/guarded_chain.rs",
+    "primary_rust_module": "code/rust/wdp/genesis_bridges/guarded_chain.rs",
     "stage": "06_wdp",
     "uuid": "eab50c07-1c4f-50d4-9589-52f3b9980bcc"
   },

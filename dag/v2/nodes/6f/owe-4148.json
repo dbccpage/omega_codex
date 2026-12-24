@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16749. Recovered claim (low value): lease_overlap_codebase_split_brain_and_fencing_token_audit: Concurrent resource lease overlap and split-brain fencing-token synthesis in a 3-module codebase (`pricing_lease`, `tax_lease`, `settlement_lease`): 1. general lease-window overlap & monotonic fencing-token serialization law: - For any tw Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L4430. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.lease_overlap_codebase_split_brain_and_fencing_token_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16749. Recovered claim (low value): lease_overlap_codebase_split_brain_and_fencing_token_audit: Concurrent resource lease overlap and split-brain fencing-token synthesis in a 3-module codebase (`pricing_lease`, `tax_lease`, `settlement_lease`): 1. general lease-window overlap & monotonic fencing-token serialization law: - For any tw Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L4430. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.lease_overlap_codebase_split_brain_and_fencing_token_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "8fcaa8d1c4c579c4decfc7e834ca6fb3ff53f54e280e5397ac33e891493bd0dc",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

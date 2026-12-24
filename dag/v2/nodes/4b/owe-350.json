@@ -14,22 +14,22 @@
     },
     {
       "kind": "local_disk",
-      "path": "agda/README.md",
+      "path": "../../../../fm/agda/README.md",
       "role": "document_reference"
     },
     {
       "kind": "local_disk",
-      "path": "agda/ObserverIdentity.agda",
+      "path": "../../../../fm/agda/ObserverIdentity.agda",
       "role": "document_reference"
     },
     {
       "kind": "local_disk",
-      "path": "agda/ObserverIdentity.agda",
+      "path": "../../../../fm/agda/ObserverIdentity.agda",
       "role": "agda_formalization"
     },
     {
       "kind": "local_disk",
-      "path": "agda/XorPresentation.agda",
+      "path": "../../../../fm/agda/XorPresentation.agda",
       "role": "agda_formalization"
     }
   ],

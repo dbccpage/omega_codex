@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16306. Recovered claim (high value): Discrete path interpolation: any multi-hole separating context yields a single-hole separating context (multi-hole and single-hole separability coincide) Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_unrecognised_forcing.md (sha256 c99b784892ae), hole lemma. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16306. Recovered claim (high value): Discrete path interpolation: any multi-hole separating context yields a single-hole separating context (multi-hole and single-hole separability coincide) Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_5_unrecognised_forcing.md (sha256 c99b784892ae), hole lemma. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "269691f1297f8e0d2d550381d4cb17feab6212b7ee2fa9d6062c9e63d0e315e8",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

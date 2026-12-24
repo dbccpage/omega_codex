@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16719. Recovered claim (low value): dynamic_boundary_schema_synthesis_under_online_collisions: Automated boundary schema synthesis dynamically expanding report feature sets in response to observed online fiber collisions: 1. general XNOR parity 2-feature lower bound & moving-witness collision laws: - On the 4-state carrier X = {s00, Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L2761. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.dynamic_boundary_schema_synthesis_under_online_collisions) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16719. Recovered claim (low value): dynamic_boundary_schema_synthesis_under_online_collisions: Automated boundary schema synthesis dynamically expanding report feature sets in response to observed online fiber collisions: 1. general XNOR parity 2-feature lower bound & moving-witness collision laws: - On the 4-state carrier X = {s00, Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L2761. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.dynamic_boundary_schema_synthesis_under_online_collisions) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "9dc988c88f06ffbcd88576c1808e4a2d6e34202ea6f130f34b3d03dc719445e7",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

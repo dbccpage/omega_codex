@@ -66,7 +66,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/discrete_gauge_and_topology.rs",
+      "path": "code/rust/wdp/discrete_gauge_and_topology.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -92,7 +92,7 @@
     "parents": [
       "TFQ-0581"
     ],
-    "primary_rust_module": "code/rust/src/wdp/discrete_gauge_and_topology.rs",
+    "primary_rust_module": "code/rust/wdp/discrete_gauge_and_topology.rs",
     "stage": "06_wdp",
     "uuid": "4f9bf379-fbea-56f1-a498-21c5f93b75a3"
   },

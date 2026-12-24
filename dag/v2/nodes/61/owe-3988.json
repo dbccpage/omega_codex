@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16787. Recovered claim (low value): Possibility is not closed under conjunction: two incidences, no links, 0L=1L and 0L=1R are each possible but jointly not possible. Read in dag/derivations/01_pregenesis/owe_05/evidence/fable_extension.md (sha256 c23996010254), Section 5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16787. Recovered claim (low value): Possibility is not closed under conjunction: two incidences, no links, 0L=1L and 0L=1R are each possible but jointly not possible. Read in dag/derivations/01_pregenesis/owe_05_evidence_fable_extension.md (sha256 c23996010254), Section 5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "fca796f6c85b4f7c539af7b408d2cea191a184e7517b04a8b8cf352b60f188ef",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

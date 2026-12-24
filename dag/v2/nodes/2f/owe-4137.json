@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16738. Recovered claim (low value): stateful_codebase_transaction_dfa_reset_gluing_audit: Stateful transaction/session codebase DFA non-resetting concatenation vs. explicit reset-token gluing audit: 1. Symbolic 4-state transaction/lock DFA (`0 = q0_idle`, `1 = q1_lock`, `2 = q2_done`, `3 = q3_err`) transition and reset-idempotence ide Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L3737. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.stateful_codebase_transaction_dfa_reset_gluing_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16738. Recovered claim (low value): stateful_codebase_transaction_dfa_reset_gluing_audit: Stateful transaction/session codebase DFA non-resetting concatenation vs. explicit reset-token gluing audit: 1. Symbolic 4-state transaction/lock DFA (`0 = q0_idle`, `1 = q1_lock`, `2 = q2_done`, `3 = q3_err`) transition and reset-idempotence ide Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L3737. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.stateful_codebase_transaction_dfa_reset_gluing_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "168064574406a1a0aa012eac807ba482d8709251e66e1cc8c38caab563ec6813",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

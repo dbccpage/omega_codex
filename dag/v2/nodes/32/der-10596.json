@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/Source/ReportGroundedRanking.lean",
+      "file": "fm/lean/Aleph/0.2.4.7.0.SourceReportGroundedRanking.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.ReportGroundedRanking",
       "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/report_grounded_ranking_verification.json",
@@ -77,7 +77,7 @@
     {
       "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/documentation/atlas_claim_ledger.md",
+      "path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -101,7 +101,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "In CognitiveWarfare.Source.ReportGroundedRanking, 33 theorems check the following. A report collision excludes dominance, adjacent improvement gives pairwise improvement under transitivity, and a grounded trace has distinct reports, so a rank on reports exists exactly when the trace reports are distinct and the trace length is bounded by the carrier. Grounding is equivalent to factoring through an order on reports, unique on the image. Admission under a strictly charged budget fails within the initial budget, and with uncharged steps the combined bound of budget and carrier holds and is attained. Decision ticks with a stride stay within (n + 1) times the stride. Hold-sync and uniform-sync refusals occur within their stated bounds, which are attained, and the refusal routes, a fresh hold-sync refusal, and a uniform-sync order that fails before the lag are recorded. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/report_grounded_ranking.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/report_grounded_ranking.rs (10 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
+  "statement": "In CognitiveWarfare.Source.ReportGroundedRanking, 33 theorems check the following. A report collision excludes dominance, adjacent improvement gives pairwise improvement under transitivity, and a grounded trace has distinct reports, so a rank on reports exists exactly when the trace reports are distinct and the trace length is bounded by the carrier. Grounding is equivalent to factoring through an order on reports, unique on the image. Admission under a strictly charged budget fails within the initial budget, and with uncharged steps the combined bound of budget and carrier holds and is attained. Decision ticks with a stride stay within (n + 1) times the stride. Hold-sync and uniform-sync refusals occur within their stated bounds, which are attained, and the refusal routes, a fresh hold-sync refusal, and a uniform-sync order that fails before the lag are recorded. Axioms used are within propext and Quot.sound. The Rust port code/rust/cognitive_warfare/report_grounded_ranking.rs is listed under rust_modules, and its crate tests code/rust/cognitive_warfare/tests/report_grounded_ranking.rs (10 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
   "statement_sha256": "3075198881836b1d318b94180371dbecf6aadbd10ded7b42f0fff846339b6654",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [

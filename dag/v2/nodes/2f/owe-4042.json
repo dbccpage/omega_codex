@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Resolved by DER-31730 (half_turn). Recovered claim (low value): Rust finite census: of all 81 ternary four-position rows exactly nine are fixed under a half turn Read in dag/derivations/06_wdp/four_return_repair/README.md (sha256 9f475e533e4c), Checks. A check exists (code/rust/src/checks/checks_g09 test_four_return_repair) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Resolved by DER-31730 (half_turn). Recovered claim (low value): Rust finite census: of all 81 ternary four-position rows exactly nine are fixed under a half turn Read in dag/derivations/06_wdp/four_return_repair/README.md (sha256 9f475e533e4c), Checks. A check exists (code/rust/checks/checks_g09 test_four_return_repair) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "ab74f399e9fa26a2efbea15f98b04cd66ddf2fa01790ae7cb495cc588689da98",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

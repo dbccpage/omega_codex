@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16484. Recovered claim (medium value): Counterexample: a terminating, boundary-preserving relation a->b, a->c with distinct normal forms b, c is neither confluent nor locally confluent (branch_not_confluent, branch_not_locally_confluent). Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean (sha256 2ed294751b42), branch_*. A check exists (woland/ProtectedRewrite.lean:branch_not_confluent) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16484. Recovered claim (medium value): Counterexample: a terminating, boundary-preserving relation a->b, a->c with distinct normal forms b, c is neither confluent nor locally confluent (branch_not_confluent, branch_not_locally_confluent). Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean (sha256 2ed294751b42), branch_*. A check exists (woland/ProtectedRewrite.lean:branch_not_confluent) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "979f26d04bc1656e0bad7e7d49fcfd8b8a1689b33ba13be88d4b6326b77fada2",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

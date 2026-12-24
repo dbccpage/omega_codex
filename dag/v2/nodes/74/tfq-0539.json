@@ -73,7 +73,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/chapters/ch02_residuals_witness.rs",
+      "path": "code/rust/wdp/chapters/ch02_residuals_witness.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -99,7 +99,7 @@
     "parents": [
       "TFQ-0538"
     ],
-    "primary_rust_module": "code/rust/src/wdp/chapters/ch02_residuals_witness.rs",
+    "primary_rust_module": "code/rust/wdp/chapters/ch02_residuals_witness.rs",
     "stage": "06_wdp",
     "uuid": "3b6acf08-795d-531f-8426-d409992edcae"
   },

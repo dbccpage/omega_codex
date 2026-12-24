@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16389. Recovered claim (medium value): recover_P5_source: for boundary rows with global eval/proposal/action each pointwise the right*left product on listed pairs, the flat proposal-weighted kernel equals the matrix kernel with factors eval*proposal*action per side (propext) Read in dag/derivations/09_information/lggr_proposal_recovery/execution/first-replay.txt (sha256 45e7313326a3), proof term. A check exists (fm/lean/Studies/N09Information/LggrProposalRecovery/ProposalRecovery.lean:LggrProposalRecovery.recover_P5_source) but no node states this result. Also stated in: dag/derivations/09_information/lggr_proposal_recovery/execution/proof.txt. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16389. Recovered claim (medium value): recover_P5_source: for boundary rows with global eval/proposal/action each pointwise the right*left product on listed pairs, the flat proposal-weighted kernel equals the matrix kernel with factors eval*proposal*action per side (propext) Read in dag/derivations/09_information/lggr_proposal_recovery/execution/first-replay.txt (sha256 45e7313326a3), proof term. A check exists (fm/lean/Derivations/Studies/N09Information/LggrProposalRecovery/ProposalRecovery.lean:LggrProposalRecovery.recover_P5_source) but no node states this result. Also stated in: dag/derivations/09_information/lggr_proposal_recovery/execution/proof.txt. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "761e18185eadb5f6adedf9e71c07a49dfa517694ced99d950bcc15db6b9dcbe9",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

@@ -40,7 +40,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16379. Recovered claim (medium value): Two X shows for all x y, x = y or x != y (propositional decidability) without DecidableEq. Read in dag/derivations/01_pregenesis/owe_05/evidence/fable_floor.md (sha256 118cc478add1), Section 3 item 5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16379. Recovered claim (medium value): Two X shows for all x y, x = y or x != y (propositional decidability) without DecidableEq. Read in dag/derivations/01_pregenesis/owe_05_evidence_fable_floor.md (sha256 118cc478add1), Section 3 item 5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "b7a31bffef3543a1d802110d3a343c3f1d28c81ce4b80a52c81a24d5dded79dd",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

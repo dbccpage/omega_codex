@@ -40,7 +40,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16377. Recovered claim (medium value): In the R5 C7 construction, axioms d(a)=0, d(p)=1, 0!=1 are inclusion-minimal for deriving d(a)!=d(p) and a!=p (each deletion has a countermodel, signature and logic fixed). Read in dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/audit.md (sha256 92cd6e5cc340), Removal tests. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16377. Recovered claim (medium value): In the R5 C7 construction, axioms d(a)=0, d(p)=1, 0!=1 are inclusion-minimal for deriving d(a)!=d(p) and a!=p (each deletion has a countermodel, signature and logic fixed). Read in dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_audit.md (sha256 92cd6e5cc340), Removal tests. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "ca5198ff16899b4681cbe57f37963f2f3092284688ad62cebe41a5854b150a11",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

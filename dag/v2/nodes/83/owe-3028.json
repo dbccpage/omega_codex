@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16314. Recovered claim (high value): The hint square (root interface into root+hint+context edge) is a pushout with a constructed mediator that is unique (hint_pushout, mediator_unique). Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean (sha256 c19b44ebc34e), hint_pushout, mediator_host, mediator_rule, mediator_unique. A check exists (woland/ConcreteHintDPO.lean:hint_pushout) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16314. Recovered claim (high value): The hint square (root interface into root+hint+context edge) is a pushout with a constructed mediator that is unique (hint_pushout, mediator_unique). Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean (sha256 c19b44ebc34e), hint_pushout, mediator_host, mediator_rule, mediator_unique. A check exists (woland/ConcreteHintDPO.lean:hint_pushout) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "a1a70e69d783ce2bb557e39b21980f1a5934421c3253e54d40ec7a84affebfb9",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

@@ -77,7 +77,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/swap_coherence.rs",
+      "path": "code/rust/wdp/swap_coherence.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -103,7 +103,7 @@
     "parents": [
       "TFQ-0571"
     ],
-    "primary_rust_module": "code/rust/src/wdp/swap_coherence.rs",
+    "primary_rust_module": "code/rust/wdp/swap_coherence.rs",
     "stage": "06_wdp",
     "uuid": "404161a6-03a8-50bb-a482-e60548d572dc"
   },

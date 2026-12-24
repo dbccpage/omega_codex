@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Resolved by DER-31918 (affine_stages). Recovered claim (low value): Affine multi-stage calibration radius recurrence r_{k+1} = (|a_k|+alpha_k) r_k + alpha_k |x_k| + beta_k + eta_k (evaluated as declared; soundness not shown) Read in dag/derivations/06_wdp/tfq_0590_wdp_ch13_measurement_typed_extension_calibration.md (sha256 e22b8c889fa6), 1.2. A check exists (code/rust/src/wdp/chapters/ch13_measurement_extension.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Resolved by DER-31918 (affine_stages). Recovered claim (low value): Affine multi-stage calibration radius recurrence r_{k+1} = (|a_k|+alpha_k) r_k + alpha_k |x_k| + beta_k + eta_k (evaluated as declared; soundness not shown) Read in dag/derivations/06_wdp/tfq_0590_wdp_ch13_measurement_typed_extension_calibration.md (sha256 e22b8c889fa6), 1.2. A check exists (code/rust/wdp/chapters/ch13_measurement_extension.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "89747abe78bd088db1c26794c48f72977f23605fc19918d4bce653d5b174a2a3",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

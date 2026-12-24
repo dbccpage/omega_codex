@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Exact weighted L1 checker: wrong annihilator or |z_e|>w_e certifies nothing; nonmatching primal gives lower bound only; negative lower bound does not establish nonrepairability; zero/negative weights invalid. Legacy source: tests/test_linear.py (test_wrong_annihilator_cannot_certify_a_bound .. test_dual_bound_against_independent_finite_potential_search). Listed in the legacy claim map legacy_2026-11-10/LGGR-04.map.json as LGGR-04/l1-certificate-adversarial-cases; main carries only a special case or weaker form (code/rust/src/checks/checks_g05/src/l1_cochain_classifier.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): Exact weighted L1 checker: wrong annihilator or |z_e|>w_e certifies nothing; nonmatching primal gives lower bound only; negative lower bound does not establish nonrepairability; zero/negative weights invalid. Legacy source: tests/test_linear.py (test_wrong_annihilator_cannot_certify_a_bound .. test_dual_bound_against_independent_finite_potential_search). Listed in the legacy claim map legacy_2026-11-10/LGGR-04.map.json as LGGR-04/l1-certificate-adversarial-cases; main carries only a special case or weaker form (code/rust/checks/checks_g05/l1_cochain_classifier.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "98dc42b7a9e096e28210e7ee7c64224c28a9543d030157bf33f508b8634f2fa3",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

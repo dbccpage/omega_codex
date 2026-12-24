@@ -46,7 +46,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16617. Recovered claim (medium value): Legacy StableContent.openExactStabilityCharacterization (marked OPEN) is false as stated: sRev fixture prot=[(1,0)] gives asymmetric protSep vs symmetric sepP. Read in dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md (sha256 82e5724d99e5), l.504. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16617. Recovered claim (medium value): Legacy StableContent.openExactStabilityCharacterization (marked OPEN) is false as stated: sRev fixture prot=[(1,0)] gives asymmetric protSep vs symmetric sepP. Read in dag/derivations/01_pregenesis/foundation_notes_occurrence_ladder.md (sha256 82e5724d99e5), l.504. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "858bd1e87fabc67f5594cbeee653824b7c3ac60bb8bbef3f6d40292363dfa470",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

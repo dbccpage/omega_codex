@@ -76,7 +76,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp_genesis_bridges/foundational_bridges.rs",
+      "path": "code/rust/wdp/genesis_bridges/foundational_bridges.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -102,7 +102,7 @@
     "parents": [
       "TFQ-0626"
     ],
-    "primary_rust_module": "code/rust/src/wdp_genesis_bridges/foundational_bridges.rs",
+    "primary_rust_module": "code/rust/wdp/genesis_bridges/foundational_bridges.rs",
     "stage": "06_wdp",
     "uuid": "b347f204-a320-5854-8e1c-78b47692ef9e"
   },

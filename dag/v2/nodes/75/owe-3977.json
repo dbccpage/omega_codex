@@ -41,7 +41,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by citation. The fixture lemmas oLoop_o, d2Bare_o, d2Merged_o and s2_back are theorems of DER-705 in lean4/WitnessedDifference/OneWayReading.lean. Equality of unordered morphisms, uhom_ext, is a theorem of DER-704 in lean4/WitnessedDifference/UnorderedPointing.lean. No further module is required. Source: dag/derivations/01_pregenesis/involution_primitive/evidence/WirPrimitiveChecks.axioms.txt (sha256 bea39aec39d1), list.",
+  "statement": "Discharged by citation. The fixture lemmas oLoop_o, d2Bare_o, d2Merged_o and s2_back are theorems of DER-705 in lean4/WitnessedDifference/OneWayReading.lean. Equality of unordered morphisms, uhom_ext, is a theorem of DER-704 in lean4/WitnessedDifference/UnorderedPointing.lean. No further module is required. Source: dag/derivations/01_pregenesis/involution_primitive_evidence_WirPrimitiveChecks.axioms.txt (sha256 bea39aec39d1), list.",
   "statement_sha256": "e82afc46aa8379233dcd8208949359d6c44bbc8a3d84fa065eaf59236d98f8e0",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

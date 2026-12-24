@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16769. Recovered claim (low value): policy_ratchet_codebase_cumulative_drift_and_sunset_revocation_audit: Cumulative policy-ratchet horizon drift vs. sunset lease revocation surcharge floor law: - On a 3-incident settlement policy trajectory starting from baseline policy `P_0 = (2, 3, 0)` with risk weights `w = (2, 3, 4)`, per-inciden Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L5667. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.policy_ratchet_codebase_cumulative_drift_and_sunset_revocation_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16769. Recovered claim (low value): policy_ratchet_codebase_cumulative_drift_and_sunset_revocation_audit: Cumulative policy-ratchet horizon drift vs. sunset lease revocation surcharge floor law: - On a 3-incident settlement policy trajectory starting from baseline policy `P_0 = (2, 3, 0)` with risk weights `w = (2, 3, 4)`, per-inciden Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L5667. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.policy_ratchet_codebase_cumulative_drift_and_sunset_revocation_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "93346359ad945a364906ec5987a4941d1b63a96dbda9b7a302f8bcb2c8d0f477",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
