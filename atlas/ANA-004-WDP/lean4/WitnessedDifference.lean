@@ -26,7 +26,7 @@ import WitnessedDifference.ComponentReports
 import WitnessedDifference.ComponentRepair
 import WitnessedDifference.ComponentCompletion
 import WitnessedDifference.ComponentQuantum
-import WitnessedDifference.FiniteDistinction
+import Aleph.«1.1.0.0.198.FiniteDistinction»
 import WitnessedDifference.WdpBatch2
 import WitnessedDifference.WdpBatch3
 import WitnessedDifference.WdpBatch4
