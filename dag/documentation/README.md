@@ -2,7 +2,7 @@
 
 - **AuthorityEffect:** None. (Prose documentation only; executable enforcement lives in the Rust gate binaries and Python/PostgreSQL suites.)
 - **Verified baseline commit:** `00edc34c8b9d9f5944a1a44fc6684772a0cd2a43` (with cleaned DAG/v2, `atlas/documentation/` layout, and `codex_derivations` schema synchronized locally)
-- **Scope:** How [`dag/`](../README.md) (v1 monograph, sharded graph store under `dag/v2/`, spine, terms, derivations, taxonomy) and the 25 preservation files in [`atlas/documentation/`](../../atlas/documentation/README.md) work together with the local PostgreSQL database (`codex_studio`, `omega_memory`, and `codex_derivations` schemas) and static reader.
+- **Scope:** How [`dag/`](../README.md) (v1 monograph, sharded graph store under `dag/v2/`, spine, terms, derivations, taxonomy) and the 25 preservation files in [`atlas/documentation/`](../../atlas/documentation/claims_and_dag/README.md) work together with the local PostgreSQL database (`codex_studio`, `omega_memory`, and `codex_derivations` schemas) and static reader.
 
 ---
 
@@ -89,7 +89,7 @@ flowchart TD
 | Lean 4.33.0 inventory & bindings | `969` modules, `23,661` theorems, `617` matching digests (`516` direct + `101` relocated) | [`dag/v2/indexes/lean_inventory.json`](../v2/indexes/lean_inventory.json), [`dag/taxonomy/summary.json`](../taxonomy/summary.json) |
 | `dag/derivations/` DB prep (`codex_derivations`) | `11,416` objects (`11,296` text + `120` binary), `63,123` sections, `10,854` claim bindings, `0` NULL columns | [`dag/derivations_pg_catalog_summary.json`](../derivations_pg_catalog_summary.json), [`codex_derivations_schema.sql`](../../omega_engine_applications/omega_codex_apps/codex_search/atlas/codex_derivations_schema.sql) |
 | Taxonomy & estate tracking | `4,802` reviewed rows (`4,433` statement-reviewed), `7` subject systems, `4,755` tracked + `18` missing artifact rows | [`dag/taxonomy/summary.json`](../taxonomy/summary.json), [`dag/taxonomy/subject_systems.json`](../taxonomy/subject_systems.json) |
-| Atlas preservation files (`atlas/documentation/`) | `25` files (`2` HTML, `4` SVG, `3` PDF, `8` TSV, `6` MD, `1` JSON, `1` YAML) | [`atlas/documentation/README.md`](../../atlas/documentation/README.md), [`dag_v2_reader.py`](../../omega_engine_applications/omega_codex_apps/codex_search/atlas/domain/services/dag_v2_reader.py) |
+| Atlas preservation files (`atlas/documentation/`) | `25` files (`2` HTML, `4` SVG, `3` PDF, `8` TSV, `6` MD, `1` JSON, `1` YAML) | [`atlas/documentation/claims_and_dag/README.md`](../../atlas/documentation/claims_and_dag/README.md), [`dag_v2_reader.py`](../../omega_engine_applications/omega_codex_apps/codex_search/atlas/domain/services/dag_v2_reader.py) |
 
 ---
 

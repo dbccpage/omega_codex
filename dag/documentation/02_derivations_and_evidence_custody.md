@@ -1,7 +1,7 @@
 # 02 — Derivations, Canonical Five-Field Claims & Evidence Custody
 
 - **AuthorityEffect:** None.
-- **Primary sources:** [`dag/derivations/CLAIM_LEDGER.md`](../../dag/derivations/CLAIM_LEDGER.md), [`dag/derivations/FILE_RECEIPTS.tsv`](../../dag/derivations/FILE_RECEIPTS.tsv), [`dag/evidence_relocation.md`](../../dag/evidence_relocation.md), [`dag/derivations/06_wdp/der_52_wdp_local_compatibility_and_overlap_frustration.md`](../../dag/derivations/06_wdp/der_52_wdp_local_compatibility_and_overlap_frustration.md), [`omega_engine_applications/omega_codex_apps/codex_search/atlas/infrastructure/git_dag_projection.py`](../../omega_engine_applications/omega_codex_apps/codex_search/atlas/infrastructure/git_dag_projection.py).
+- **Primary sources:** [`dag/derivations/claim_ledger.md`](../derivations/claim_ledger.md), [`dag/derivations/FILE_RECEIPTS.tsv`](../../dag/derivations/FILE_RECEIPTS.tsv), [`dag/evidence_relocation.md`](../../dag/evidence_relocation.md), [`dag/derivations/06_wdp/der_52_wdp_local_compatibility_and_overlap_frustration.md`](../../dag/derivations/06_wdp/der_52_wdp_local_compatibility_and_overlap_frustration.md), [`omega_engine_applications/omega_codex_apps/codex_search/atlas/infrastructure/git_dag_projection.py`](../../omega_engine_applications/omega_codex_apps/codex_search/atlas/infrastructure/git_dag_projection.py).
 
 ---
 
@@ -19,7 +19,7 @@
 - **Programme & integration directories:** `integration/` (grade 1–3 packets, F2 replays, recovered sources, shared verification receipts), `lggr/`, `tfqm/`, `cw_migration/`, `test_civ/`, `witnessed_difference/`, `architecture_review/`, `archive_review/`, `independent/`, and `evidence/`.
 - **Obligation-specific directories:** `owe_05_occurrence_license/`, `owe_10_carriers_and_completion/`, `owe_350_r7_presentation_paths/`, `owe_10601_scalar_walk_terms/`, `owe_10702_spin_ladder_and_area/`.
 - **Top-level ledgers and relocation maps:**
-  - [`CLAIM_LEDGER.md`](../derivations/CLAIM_LEDGER.md): Unified ledger of derivation claims.
+  - [`CLAIM_LEDGER.md`](../derivations/claim_ledger.md): Unified ledger of derivation claims.
   - [`FILE_RECEIPTS.tsv`](../derivations/FILE_RECEIPTS.tsv): Tracked paths and LF-normalized SHA-256 digests (`derivation_files.tsv` in `atlas/documentation/` additionally records raw Git blob OIDs, modes, and aliases).
   - [`lean_receipt_relocations.json`](../derivations/lean_receipt_relocations.json): Maps pre-migration Lean and receipt paths to their current locations (`6,593` total mappings including updated relocations).
   - [`qm_problem_and_proof_atlas.md`](../derivations/qm_problem_and_proof_atlas.md): Quantum mechanics problem/proof directory.
@@ -71,7 +71,7 @@ python omega_engine_applications/omega_codex_apps/codex_search/atlas/omega_memor
 
 ### 3.2 Rust Implementations, Checks, and `gated_execution_receipt/2`
 
-Rust evidence separates **implementations** (e.g., `code/rust/src/spine/...`, `wdp_engine/...`) from **checks** (`code/rust/src/checks/<crate>/...` or `code/rust/checks/<crate>/tests/*.rs`, `code/rust/tests/...`). Rust receipts that relied on the retired relocation and flattening ledgers need a current binding before their evidence can verify.
+Rust evidence separates **implementations** (e.g., `code/rust/src/spine/...`, `wdp_engine/...`) from **checks** (`code/rust/checks/<crate>/...` or `code/rust/checks/<crate>/tests/*.rs`, `code/rust/tests/...`). Rust receipts that relied on the retired relocation and flattening ledgers need a current binding before their evidence can verify.
 
 When `GitDagProjection.rust_receipt_matches()` evaluates a `rust_check` artifact, it enforces fail-closed verification of `schema: "omega_codex.gated_execution_receipt/2"`:
 1. Receipt file exists in the committed tree and its SHA-256 matches `artifact.bound_sha256` (if specified).
