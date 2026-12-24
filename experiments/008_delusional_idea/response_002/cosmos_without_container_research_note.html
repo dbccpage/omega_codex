@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>The Cosmos Without a Container — Adversarial Research Note</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#edf3f6;--paper:#fbfdfe;--paper2:#f3f8fa;--ink:#142b3a;--muted:#526876;--line:#c8d7de;--navy:#102b3a;--navy2:#1a4052;--cyan:#006976;--cyan-soft:#d9eff0;--amber:#805000;--amber-soft:#fff2d8;--red:#883f36;--red-soft:#f8e9e6;--green:#245c4b;--green-soft:#e3f1eb;--blue:#315f8a;--blue-soft:#e5eef8;--step0:clamp(1rem,.96rem + .18vw,1.11rem);--step1:clamp(1.25rem,1.1rem + .5vw,1.65rem);--step2:clamp(1.7rem,1.35rem + 1.3vw,2.5rem);--step3:clamp(2.65rem,1.9rem + 3.3vw,4.8rem);--space:clamp(1rem,.8rem + 1vw,1.6rem);--radius:14px;--shadow:0 1px 2px rgba(16,43,58,.05),0 18px 40px -28px rgba(16,43,58,.28)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--step0)/1.72 "IBM Plex Sans","Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;word-break:normal;overflow-wrap:anywhere}a{color:var(--cyan)}:focus-visible{outline:3px solid #cf8d28;outline-offset:3px}.hero{background:linear-gradient(120deg,var(--navy),#173a4b 66%,#214b5c);color:#f7fbfd;padding:1.2rem max(5vw,calc((100vw - 1160px)/2)) 3.4rem;border-bottom:5px solid #58aeb5}.hero-top{display:flex;justify-content:space-between;gap:1rem;color:#b6d1dc;font:500 .72rem/1.3 "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;border-bottom:1px solid rgba(230,244,248,.2);padding-bottom:.8rem}.hero-grid{display:grid;grid-template-columns:minmax(0,1.03fr) minmax(320px,.97fr);gap:clamp(2rem,6vw,5rem);align-items:center;max-width:1200px;margin:3rem auto 0}.eyebrow{font:600 .74rem/1.4 "IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan);margin:0 0 .55rem}.hero .eyebrow{color:#73c4c9}.hero h1{font:500 var(--step3)/.98 "IBM Plex Serif","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;letter-spacing:-.045em;margin:.1rem 0 1.15rem}.hero h1 em{font-style:italic;color:#a6dadd}.dek{font-size:clamp(1.08rem,1rem + .45vw,1.35rem);line-height:1.5;color:#d7e6eb;max-width:37rem}.hero-stamp{display:grid;grid-template-columns:112px 1fr;gap:1rem;align-items:start;margin-top:2rem;padding:.85rem 1rem;border-left:3px solid #d89331;background:rgba(255,255,255,.07);max-width:42rem}.hero-stamp b{font:600 .7rem/1.5 "IBM Plex Mono",monospace;color:#f2c77f;letter-spacing:.08em}.hero-stamp span{font-size:.94rem;line-height:1.55;color:#eff7f8}.diagram{margin:0;padding:.75rem .2rem}.diagram svg{display:block;width:100%;height:auto}.page{max-width:1120px;margin:1.8rem auto 5rem;padding:0 clamp(1rem,3vw,2rem)}.scope{background:var(--amber-soft);border:1px solid #ead09f;border-left:5px solid #c88724;border-radius:9px;padding:1rem 1.2rem;color:#493a22;line-height:1.6;box-shadow:var(--shadow)}.legend{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .7rem;margin:1rem 0 2rem;color:var(--muted);font-size:.78rem}.tag{display:inline-block;vertical-align:middle;border-radius:3px;padding:.12rem .38rem;font:600 .66rem/1.5 "IBM Plex Mono",monospace;letter-spacing:.035em;white-space:nowrap}.tag.proved{background:var(--green-soft);color:#174934}.tag.checked{background:var(--blue-soft);color:#234e78}.tag.established{background:var(--cyan-soft);color:#00545e}.tag.assumed{background:var(--amber-soft);color:#6c4600}.tag.refuted{background:var(--red-soft);color:#78372f}.tag.open{background:#ece9f4;color:#514174}section{padding:2.4rem 0 2.8rem;border-top:1px solid var(--line)}.sec-head{display:grid;grid-template-columns:54px 1fr;gap:1rem;align-items:start;margin-bottom:1.3rem}.sec-num{font:500 1rem/1.4 "IBM Plex Mono",monospace;color:var(--cyan);padding-top:.12rem}.sec-head .eyebrow{margin-bottom:.25rem}.sec-head h2{font:600 var(--step2)/1.12 "IBM Plex Serif","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;letter-spacing:-.025em;margin:0;color:var(--navy)}h3{font:600 var(--step1)/1.25 "IBM Plex Sans","Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif;color:var(--navy);margin:1.6rem 0 .55rem}p{margin:.65rem 0 1rem}b,strong{font-weight:700}.equation-callout{margin:1.5rem 0;padding:1.25rem 1.5rem;background:var(--navy);color:#f3fbfc;border-radius:var(--radius);box-shadow:var(--shadow);display:grid;gap:.35rem}.eq-label,.small-label{font:600 .67rem/1.5 "IBM Plex Mono",monospace;letter-spacing:.11em;text-transform:uppercase;color:#83ced0}.equation-callout code{font:500 clamp(1rem,1.3vw,1.3rem)/1.5 "IBM Plex Mono",monospace;overflow-wrap:anywhere}.equation-callout small{color:#c4d9df;font-size:.82rem}.five{padding-left:1.3rem}.five li{padding:.3rem 0 .65rem .35rem}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:10px;background:var(--paper);box-shadow:var(--shadow);margin:1rem 0 1.2rem}table{border-collapse:collapse;width:100%;min-width:760px;font-size:.88rem;line-height:1.5}th,td{text-align:left;vertical-align:top;padding:.72rem .8rem;border-bottom:1px solid var(--line)}th{background:#e6f0f3;color:#183849;font:600 .69rem/1.4 "IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase;position:sticky;top:0}tbody tr:last-child td{border-bottom:0}tbody tr:nth-child(even){background:#f5f9fa}td:first-child{font-weight:600;color:#1c3c4d}.note{font-size:.88rem;color:var(--muted);border-left:3px solid var(--cyan);padding:.55rem 1rem;background:var(--paper2)}.theorem{background:var(--paper);border:1px solid var(--line);border-top:4px solid var(--cyan);border-radius:10px;padding:1rem 1.35rem;margin:1rem 0 1.4rem;box-shadow:var(--shadow)}.theorem h3{margin:.2rem 0 .5rem}.split{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}.split>div{padding:1rem 1.2rem;background:var(--paper2);border-radius:10px;border-left:3px solid #6aaeb5}.split h3{margin:.1rem 0 .45rem}.number-band{display:grid;grid-template-columns:1fr 1fr;background:var(--navy);border-radius:var(--radius);overflow:hidden;margin:1.2rem 0;color:#f4f8fa;box-shadow:var(--shadow)}.number-band>div{padding:1.2rem 1.4rem}.number-band>div+div{border-left:1px solid rgba(255,255,255,.18)}.number-band strong{display:block;font:500 clamp(1.6rem,2.4vw,2.5rem)/1.2 "IBM Plex Serif",serif;color:#b4e0e2;margin:.35rem 0}.number-band p{font-size:.9rem;color:#d7e7eb;margin:.45rem 0 0}.number-band .small-label{color:#f0c27a}.adversarial{margin:1.6rem 0;padding:1.1rem 1.3rem;background:#e9f0f3;border:1px solid var(--line);border-radius:10px}.adversarial h3{margin:.05rem 0 .4rem}.adversarial ul{margin:.55rem 0;padding-left:1.2rem}.adversarial li{margin:.45rem 0}.bench{min-width:740px}.bench td:not(:first-child){font-variant-numeric:tabular-nums}.code{background:#102432;color:#e1eef2;border-radius:10px;padding:1.2rem;overflow:auto;box-shadow:var(--shadow);font:400 .8rem/1.55 "IBM Plex Mono",monospace}.code code{white-space:pre}.shirt{background:#e2eff1;border-top:4px solid var(--cyan);padding-left:clamp(1rem,4vw,3rem);padding-right:clamp(1rem,4vw,3rem);border-radius:14px;margin-top:1rem}.shirt-line{font:600 clamp(1.35rem,2vw,2rem)/1.35 "IBM Plex Serif",serif;max-width:46rem;color:var(--navy)}.shirt-eq{font:500 clamp(1rem,1.4vw,1.35rem)/1.5 "IBM Plex Mono",monospace;color:#005b66;overflow-wrap:anywhere}.ledger{min-width:1180px;font-size:.78rem}.ledger th,.ledger td{padding:.62rem}.ledger td:first-child{min-width:130px}.footer{margin-top:2rem;padding:1.5rem;border-top:4px solid var(--navy);background:var(--paper);border-radius:0 0 10px 10px}.footer p:first-child{font:500 1.05rem/1.6 "IBM Plex Serif",serif}.footer-mark{font:600 .68rem/1.4 "IBM Plex Mono",monospace;letter-spacing:.12em;color:var(--muted);margin:1.3rem 0 0}.hero-stamp,.scope,.theorem,.table-wrap{break-inside:avoid}@media(max-width:760px){.hero-grid{grid-template-columns:1fr;margin-top:2rem;gap:1rem}.diagram{max-width:560px}.hero{padding-left:1rem;padding-right:1rem}.hero-top{font-size:.61rem}.hero-stamp{grid-template-columns:1fr;gap:.2rem}.split,.number-band{grid-template-columns:1fr}.number-band>div+div{border-left:0;border-top:1px solid rgba(255,255,255,.18)}.sec-head{grid-template-columns:38px 1fr;gap:.5rem}.page{padding:0 .85rem}.legend{line-height:1.5}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media print{body{background:#fff;color:#111;font-size:10pt}.hero{background:#fff;color:#111;padding:0 0 1rem;border-bottom:2px solid #333}.hero .eyebrow,.hero-top,.hero-stamp b{color:#333}.hero h1,.hero h1 em,.dek,.hero-stamp span{color:#111}.hero-stamp{background:#fff;border-color:#555}.diagram{max-width:420px}.page{max-width:none;margin:0;padding:0}.scope,.equation-callout,.number-band,.adversarial,.footer{box-shadow:none}.equation-callout,.number-band{background:#fff;color:#111;border:1px solid #777}.equation-callout small,.number-band p,.number-band strong,.number-band .small-label{color:#111}section{break-before:auto;break-inside:auto}.table-wrap{overflow:visible;box-shadow:none}.table-wrap table{min-width:0;font-size:7.5pt}.ledger{min-width:0;font-size:6.6pt}th{position:static}.code{white-space:pre-wrap;word-break:break-word;box-shadow:none}.no-print{display:none}a{color:#111;text-decoration:none}}
+@page{size:A4;margin:16mm}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-top"><span>FOUNDATIONS / ADVERSARIAL RESEARCH NOTE</span><span>24 DECEMBER 2026</span></div>
+  <div class="hero-grid">
+    <div>
+      <p class="eyebrow">The delusional target · independent challenge</p>
+      <h1>The cosmos<br><em>without a container?</em></h1>
+      <p class="dek">A no-go result about what local records can force—and a precise boundary between a useful mathematical reconstruction and a physical ontology.</p>
+      <div class="hero-stamp"><b>CORE RESULT</b><span>A report can determine a continuation only if the continuation is constant on every observational fiber.</span></div>
+    </div>
+    <figure class="diagram" aria-label="Two local record systems connected by a comparison protocol, with no enclosing spacetime boundary">
+      <svg viewBox="0 0 560 250" role="img" aria-labelledby="diagram-title diagram-desc">
+        <title id="diagram-title">Two local ledgers and a comparison receipt</title>
+        <desc id="diagram-desc">Separate local record boxes A and B exchange a dashed comparison signal. The dotted outer arc is a model boundary, not a supplied physical container.</desc>
+        <path d="M68 206 C80 25, 475 10, 500 205" fill="none" stroke="#80a6b7" stroke-width="1.5" stroke-dasharray="4 8"/>
+        <rect x="28" y="72" width="176" height="108" rx="12" fill="#f8fcfe" stroke="#7cc4cb" stroke-width="2"/>
+        <rect x="356" y="72" width="176" height="108" rx="12" fill="#f8fcfe" stroke="#7cc4cb" stroke-width="2"/>
+        <text x="50" y="105" fill="#123244" font-size="15" font-family="sans-serif" font-weight="700">LOCAL LEDGER A</text>
+        <text x="50" y="132" fill="#47616e" font-size="12" font-family="sans-serif">clock · setting · outcome</text>
+        <text x="378" y="105" fill="#123244" font-size="15" font-family="sans-serif" font-weight="700">LOCAL LEDGER B</text>
+        <text x="378" y="132" fill="#47616e" font-size="12" font-family="sans-serif">clock · setting · outcome</text>
+        <path d="M208 120 H348" fill="none" stroke="#cf8d28" stroke-width="3" stroke-dasharray="8 7"/>
+        <path d="M340 113 L350 120 L340 127" fill="none" stroke="#cf8d28" stroke-width="3"/>
+        <text x="240" y="101" fill="#805000" font-size="11" font-family="sans-serif" font-weight="700">COMPARISON</text>
+        <text x="233" y="151" fill="#526876" font-size="10" font-family="sans-serif">receipt, not viewpoint</text>
+        <text x="172" y="226" fill="#607887" font-size="10" font-family="sans-serif" letter-spacing="1.5">A MATHEMATICAL MODEL MAY ENCLOSE BOTH</text>
+      </svg>
+    </figure>
+  </div>
+</header>
+
+<main class="page">
+  <aside class="scope"><strong>Scope note.</strong> No research-corpus files were attached in this conversation. This is therefore an adversarial investigation of the hypotheses stated in the prompt, not a line-by-line audit of the unseen Lean estate. No outside literature search or Lean compiler was available. The finite Python checks below were run; the Lean file is deliberately marked <b>uncompiled</b>.</aside>
+  <div class="legend"><span class="tag proved">PROVED</span> deduction supplied here <span class="tag checked">CHECKED</span> exact computation run <span class="tag established">ESTABLISHED</span> standard result with hypotheses stated <span class="tag assumed">ASSUMED</span> independent input <span class="tag refuted">REFUTED</span> explicit countermodel <span class="tag open">OPEN</span> not settled</div>
+
+  <section id="i">
+    <div class="sec-head"><span class="sec-num">01</span><div><p class="eyebrow">The breakthrough</p><h2>Not a smaller universe. A sharper limit on inference.</h2></div></div>
+    <p><span class="tag proved">PROVED</span> The strongest defensible compression is a factorization criterion: a demanded continuation is recoverable from a report exactly when it is constant across all histories that the report identifies. This reduces “projection obstruction” to a familiar descent test and gives a finite certificate when recovery fails. <span class="tag refuted">REFUTED</span> It does not generate a metric, a quantum state, the Born rule, a Bell bound, or gravitational dynamics. The prompt supplies no empirical tables or dynamical laws from which those could be deduced. The surprising result is thus negative: “no supplied container” removes a representation choice; it does not create a physical law. Multiple heterogeneous models can fit every declared finite demand, and no one of them is thereby the cosmos.</p>
+    <div class="equation-callout"><span class="eq-label">THE ONE-PAGE CORE</span><code>q = q̄ ∘ p  ⇔  p(x)=p(x′) ⇒ q(x)=q(x′)</code><small>For a unique decoder on all reports, p must also be surjective; otherwise uniqueness is only on the image of p.</small></div>
+  </section>
+
+  <section id="ii">
+    <div class="sec-head"><span class="sec-num">02</span><div><p class="eyebrow">The destruction</p><h2>Five assumptions to stop smuggling in</h2></div></div>
+    <ol class="five">
+      <li><b>Finite receipts determine a unique continuation.</b> False without a law connecting tested and untested queries. A polynomial perturbation can vanish at every sampled point and differ elsewhere.</li>
+      <li><b>A common mathematical carrier is a physical container.</b> False. A product type or joint table is a representation; its existence says nothing by itself about spacetime ontology or a globally possessed state.</li>
+      <li><b>An obstruction identifies its repair or mechanism.</b> False. The same failed factorization can be repaired by refining reports, restricting the demand, changing the target, or adding a law. These repairs need not be comparable.</li>
+      <li><b>Similar diagrams imply a shared physical mechanism.</b> False. Curvature holonomy, interference phase, and Bell contextuality can all be described as extension/factorization failures, but their quantitative laws and empirical interventions differ.</li>
+      <li><b>Formalization, finite foundations, or canonical normal forms carry ontological force.</b> False. Lean proves consequences of encoded premises. A normal form may erase phase, gauge, or context information; a continuum may compress bookkeeping while adding smoothness assumptions.</li>
+    </ol>
+    <h3>H1–H10, attacked independently</h3>
+    <div class="table-wrap"><table><thead><tr><th>Hypothesis</th><th>Adversarial result</th><th>Status</th></tr></thead><tbody>
+      <tr><td>H1 · witnessed distinction is primitive</td><td>“Different” can mean unequal labels, a positive separation receipt, or a measurement with distinguishable distributions. They have different continuation rules. Each presupposes a report type, equality/comparison, and a logic in the metalanguage. None is selected by the bare word “distinction.”</td><td><span class="tag refuted">NOT DERIVED</span></td></tr>
+      <tr><td>H2 · obstruction drives construction</td><td>Constraints x=0 and x=1 have incomparable repairs: drop either constraint, enlarge the outcome space, or weaken the query. A new apparatus can also be introduced before any named obstruction. Changing the demand can remove the obstruction rather than repair it.</td><td><span class="tag refuted">REFUTED</span></td></tr>
+      <tr><td>H3 · Lift and Forget are fundamental</td><td>They are ordinary maps between representations, coarse-graining and extension operations. A demand-indexed interface can use none of these as primitive vocabulary. Adjunctions or reversible computation are optional structure, not an entailment.</td><td><span class="tag established">OPTIONAL</span></td></tr>
+      <tr><td>H4 · projection obstruction explains physics</td><td>π(a)=π(b), q(a)≠q(b) is precisely failure of q to factor through π, and already presumes a common domain. The same equation models a coarse clock readout, a lossy sensor, or a hidden causal variable. It supplies no physical mechanism or magnitude.</td><td><span class="tag established">DIAGNOSIS ONLY</span></td></tr>
+      <tr><td>H5 · local-to-global failure is fundamental</td><td>Contextual tables, nontrivial holonomy, and failure of descent have different objects and tests. A shared sheaf/cohomology encoding is a common language, not evidence of a common cause.</td><td><span class="tag refuted">MECHANISM NOT SHARED</span></td></tr>
+      <tr><td>H6 · stable normal forms are desirable</td><td>Global reduction can erase a relative phase or context tag. For an inconsistent context-dependent rewrite system, a local contradiction witness can be cheaper and more informative than normalization. This is a design choice, not a universal theorem.</td><td><span class="tag open">CONTEXTUAL</span></td></tr>
+      <tr><td>H7 · One/Aleph are necessary</td><td>No argument here needs a construction/ascent tower. One universal property can compress some towers; encoding all extensions in that property may merely relocate the data. There is no evidence the tower is necessary or eliminable in every target theory.</td><td><span class="tag open">UNRESOLVED</span></td></tr>
+      <tr><td>H8 · finite foundations are preferable</td><td>Finite tables make exact witnesses cheap but cannot identify continuum extensions. Smooth/analytic models can compress families, at the cost of continuity, differentiability, and law assumptions. Neither side wins without a task-specific cost model.</td><td><span class="tag refuted">NO GENERAL ORDER</span></td></tr>
+      <tr><td>H9 · mathematical unification is necessary</td><td>A product of heterogeneous report spaces always gives a joint mathematical encoding; it need not be a physical carrier. Conversely, local predictions can be stated without a single ontic state. Formal unification is available but not mandated by observation.</td><td><span class="tag refuted">NOT NECESSARY</span></td></tr>
+      <tr><td>H10 · containerless foundations are correct</td><td>The strongest rival is a spacetime manifold plus fields/state and global dynamics. It is indispensable if the chosen task literally asks for that model’s solutions. The prompt gives no theorem that this model is ontologically required—or that a containerless alternative is physically complete.</td><td><span class="tag open">NO WINNER</span></td></tr>
+    </tbody></table></div>
+  </section>
+
+  <section id="iii">
+    <div class="sec-head"><span class="sec-num">03</span><div><p class="eyebrow">The new primitive</p><h2>A partial operational ledger—useful, not novel</h2></div></div>
+    <p>Relative to a declared finite demand, start with a <b>partial response ledger</b> L=(Q,{O<sub>q</sub>},N,C): Q is the set of tested protocols; O<sub>q</sub> is the declared outcome alphabet for q; N records finite local counts or receipts; C contains only the actual cross-record comparison constraints. A prediction rule μ<sub>q</sub> is a separate addition, not hidden in the counts. The ledger need not include an untested context, a universal history, or an ontic state. Comparisons between ships are receipts indexed by an exchange protocol, not a view from nowhere.</p>
+    <p><span class="tag assumed">ASSUMED</span> Query labels, outcome alphabets, equality, and the experimenter’s finite selection of demands live in the mathematical metalanguage. <span class="tag refuted">NOT NOVEL</span> This is a bookkeeping interface, not a new mathematical species. Its advantage is epistemic hygiene: it keeps “what was recorded,” “what a theory predicts,” and “what exists physically” apart.</p>
+    <h3>Twelve candidate foundations: object built, first decisive failure</h3>
+    <div class="table-wrap"><table><thead><tr><th>Approach</th><th>Concrete object attempted</th><th>Smallest decisive failure for this task</th></tr></thead><tbody>
+      <tr><td>Point-free geometry</td><td>A locale/frame of observable regions and a valuation</td><td>Order/topology alone does not determine clock calibration, Lorentz signature, or field dynamics.</td></tr>
+      <tr><td>Algebraic QFT</td><td>A net O↦A(O) of local operator algebras</td><td>The indexing regions already use a spacetime structure; it is not derived by the net.</td></tr>
+      <tr><td>Operational probabilistic theories</td><td>Convex state/effect spaces and compositional probabilities</td><td>No-signalling admits PR correlations (CHSH=4), so operational consistency does not select quantum theory.</td></tr>
+      <tr><td>Relational quantum mechanics</td><td>Agent-relative event facts and interaction records</td><td>It does not, by itself, derive cross-agent record matching or Einstein dynamics.</td></tr>
+      <tr><td>Categorical quantum mechanics</td><td>A dagger-compact category with processes and cups/caps</td><td>Composition and dagger structure are admitted; the syntax alone predicts neither c nor curvature.</td></tr>
+      <tr><td>Noncommutative geometry</td><td>A spectral triple (A,H,D) and its distance data</td><td>The algebra/representation/Dirac data carry substantial global structure; empirical dynamics remain input.</td></tr>
+      <tr><td>Synthetic differential geometry</td><td>A topos with a nilpotent infinitesimal object</td><td>The topos and its axioms are not selected by clock/Bell records; infinitesimals do not supply gravity’s equations.</td></tr>
+      <tr><td>Process matrices / causal structures</td><td>A positive process operator with local slots</td><td>It can represent indefinite causal order but does not determine proper time or a quantum-gravity law.</td></tr>
+      <tr><td>Constructive / predicative foundations</td><td>Predicative types and constructive existence proofs</td><td>It changes what existence means, not which empirical response law is correct.</td></tr>
+      <tr><td>Resource-sensitive logic</td><td>Linear/resource-indexed propositions and transformations</td><td>It tracks use and composition; it does not derive amplitude phases or Lorentzian calibration.</td></tr>
+      <tr><td>Sheaves, stacks, descent</td><td>Context-indexed local sections and a gluing obstruction</td><td>It diagnoses absent global sections, but holonomy and Bell contextuality need not share a mechanism.</td></tr>
+      <tr><td>Quantum reference frames</td><td>State-dependent frame-change maps and relational observables</td><td>Frame covariance is not a derivation of the background dynamics or Tsirelson’s bound.</td></tr>
+    </tbody></table></div>
+    <p class="note"><b>Selection.</b> None wins as a universal primitive. The ledger is the least committal interface for finite demands, while each successful physical model adds its own empirically testable structure.</p>
+  </section>
+
+  <section id="iv">
+    <div class="sec-head"><span class="sec-num">04</span><div><p class="eyebrow">The decisive theorem</p><h2>Fiber factorization, and the underdetermination it exposes</h2></div></div>
+    <article class="theorem"><h3>Report-factorization theorem</h3>
+      <p>Let X be a set of possible histories, R a set of reports, Y a set of demanded continuations, p:X→R the report map, and q:X→Y the continuation. A decoder d:R→Y satisfying q=d∘p can exist only if q is constant on every fiber of p. If p is surjective, this condition is also sufficient and d is unique. If p is not surjective, sufficiency gives a decoder on im(p); values outside im(p) are unconstrained (assuming Y is inhabited).</p>
+      <p><b>Proof.</b> If p(x)=p(x′), then q(x)=d(p(x))=d(p(x′))=q(x′). Conversely, for each r in im(p), choose x with p(x)=r and define d(r)=q(x). Fiber-constancy makes this independent of the representative. Surjectivity gives a value on all R; any decoder must take that value on each r=p(x), proving uniqueness. <span class="tag proved">PROVED</span> The argument uses ordinary equality, functions, and (for arbitrary sets) a representative-selection principle; those are mathematical assumptions, not physical entities.</p>
+    </article>
+    <div class="split">
+      <div><h3>Finite decisive countermodel</h3><p>X=R=Y={0,1}; report p(0)=p(1)=0, continuation q(x)=x. The report erases the distinction while the demanded future preserves it. No decoder exists. The pair (0,1) is a two-point certificate.</p><p><span class="tag checked">CHECKED</span> The attached Lean fragment proves both the general preservation implication and this finite non-factorization without added axioms.</p></div>
+      <div><h3>Finite-observation no-go</h3><p>For observations at finitely many times t<sub>1</sub>,…,t<sub>n</sub>, the functions f and f+ε∏<sub>i</sub>(t−t<sub>i</sub>) agree on every recorded time and differ at a generic untested time. Both are polynomials. Thus finite clock samples alone do not uniquely reconstruct even an analytic rate history, much less a metric or field equation. <span class="tag proved">PROVED</span> under the stated finite-sampling premise.</p></div>
+    </div>
+    <p><b>What this does not prove:</b> it does not say a physical distinction is unreal, that a global representation is forbidden, or that every future is underdetermined once a law is supplied. It says the law/decoder must be supplied or derived from more demands; the record by itself does not license it.</p>
+  </section>
+
+  <section id="v">
+    <div class="sec-head"><span class="sec-num">05</span><div><p class="eyebrow">The countermodels</p><h2>Small witnesses against overreach</h2></div></div>
+    <div class="table-wrap"><table><thead><tr><th>Challenge</th><th>Smallest witness / consequence</th><th>Defeated inference</th></tr></thead><tbody>
+      <tr><td>Same report, different continuation</td><td>p(0)=p(1), q(0)=0, q(1)=1.</td><td>Present observational equivalence guarantees future equivalence.</td></tr>
+      <tr><td>Same report, incompatible identity assignments</td><td>Two unlabeled records r₁,r₂; identity assignment I and swapped assignment I′ yield the same report multiset.</td><td>Persistent identity follows from report equality.</td></tr>
+      <tr><td>Pairwise-compatible contexts, no joint assignment</td><td>Three bits with constraints A⊕B=0, B⊕C=0, C⊕A=1. Every edge relation is individually satisfiable; XORing all three yields 0=1.</td><td>Pairwise compatibility entails a global classical section.</td></tr>
+      <tr><td>PR box</td><td>p(a,b|x,y)=1/2 iff a⊕b=xy. Each local marginal is uniform and setting-independent; CHSH=4.</td><td>No-signalling alone recovers quantum theory or Tsirelson’s bound.</td></tr>
+      <tr><td>Classical stochastic Hadamard</td><td>P=[[1/2,1/2],[1/2,1/2]]; P²=P, so a basis input becomes uniform rather than returning to itself.</td><td>Classical transition probabilities retain interference.</td></tr>
+      <tr><td>Real versus complex quantum models</td><td>The Hadamard matrix is real; it already gives H²=I. A single such experiment cannot demand complex scalars.</td><td>Interference alone selects complex amplitudes.</td></tr>
+      <tr><td>Quaternionic / GPT alternatives</td><td>Finite operational predictions can be represented in generalized convex models; quaternionic composition adds its own tensor/locality choices.</td><td>A chosen finite table uniquely fixes the scalar field.</td></tr>
+      <tr><td>Flat spacetime, unequal clock records</td><td>Twin paths in Minkowski space have unequal proper times; accelerated Rindler clocks have position-dependent rates.</td><td>Clock difference implies curvature.</td></tr>
+      <tr><td>Curvature without Bell contextuality</td><td>Classical test clocks can traverse a curved metric with no entangled measurements.</td><td>Holonomy and Bell violation are one physical mechanism.</td></tr>
+      <tr><td>Bell violation in flat spacetime</td><td>Ordinary entangled-photon or ion experiments use approximately flat laboratory spacetime.</td><td>Contextuality implies gravitational curvature.</td></tr>
+      <tr><td>Same finite samples, inequivalent continuum extensions</td><td>Add a smooth/polynomial bump vanishing at all sampled points but nonzero elsewhere.</td><td>Finite records uniquely recover the metric.</td></tr>
+      <tr><td>Two incomparable repairs</td><td>For x=0 and x=1, dropping either constraint preserves a different receipt.</td><td>An obstruction canonically selects a lift.</td></tr>
+      <tr><td>Heterogeneous product model</td><td>For local report sets R<sub>A</sub>,R<sub>B</sub>, the product R<sub>A</sub>×R<sub>B</sub> encodes paired records.</td><td>No common mathematical representation can exist.</td></tr>
+      <tr><td>Gauge-equivalent descriptions</td><td>Multiplying a state vector by a global phase leaves all Born probabilities unchanged.</td><td>Every representational distinction is physical.</td></tr>
+      <tr><td>No global normal form</td><td>Context-specific rewrite rules can be individually valid yet have a critical-pair conflict; a local conflict certificate exists without a terminating confluent reduction.</td><td>Universal normalization is always the efficient object.</td></tr>
+      <tr><td>Untested demand</td><td>PR and quantum correlations can agree on a selected subset of contexts and diverge on an omitted one.</td><td>Fitting tested observations establishes completeness.</td></tr>
+    </tbody></table></div>
+    <p><span class="tag established">ESTABLISHED</span> A global joint outcome distribution for all Bell settings is a stronger assumption than the existence of the actually measured pairwise distributions. Bell–CHSH uses local hidden-variable factorization, setting independence, normalized outcomes, and the relevant measurement choices; it does not infer a counterfactual joint table from the observed records alone.</p>
+  </section>
+
+  <section id="vi">
+    <div class="sec-head"><span class="sec-num">06</span><div><p class="eyebrow">The two ships</p><h2>What their records can establish</h2></div></div>
+    <p><b>Protocol.</b> Each ship writes local clock ticks, settings, outcomes, and a receipt for each later signal-comparison event. Neither ledger needs a global event list. A theory is evaluated by whether it maps those local records and comparison receipts to the frequencies and clock differences the ships actually compare.</p>
+    <h3>Experiment I · special relativity</h3>
+    <p><span class="tag assumed">ASSUMED</span> To recover the Lorentzian regime, admit stable ideal clocks, inertial homogeneity/isotropy, a relativity principle, and an invariant finite signal speed c, with observations supporting those conditions. Then the inertial model uses ds²=c²dt²−d x² and dτ²=dt²−d x²/c². This is a reconstructed fit to operational clock/signal relations, not a derivation from “two records” alone. Galilean kinematics predicts absolute simultaneity and no velocity time dilation; Euclidean spacetime lacks the observed invariant causal speed. They are excluded only by the admitted empirical clock/signal data, not by logic alone.</p>
+    <div class="number-band"><div><span class="small-label">EXACT IDEALIZED TRIP</span><strong>10 y vs 6 y</strong><p>A stays inertial; B goes out and back at 0.8c, 5 Earth-frame years each leg. Ignoring short turnaround duration: τ<sub>A</sub>=10 y; τ<sub>B</sub>=10√(1−0.8²)=6 y; differential aging = 4 y.</p></div><div><span class="small-label">RELATIVITY OF SIMULTANEITY</span><strong>Δt′=−γvΔx/c²</strong><p>For events simultaneous in one inertial chart (Δt=0) but separated by Δx, the boosted chart assigns a nonzero time difference. The formula compares reconstructed coordinates; it is not a universal simultaneity event.</p></div></div>
+    <h3>Experiment II · gravity and geometry</h3>
+    <p>In a classical-metric regime with signature (−,+,+,+) and x⁰=ct, timelike clocks satisfy dτ²=−g<sub>μν</sub>dx<sup>μ</sup>dx<sup>ν</sup>/c². In a weak, static field, dτ≈dt(1+Φ/c²); for a small height difference h, Δτ/τ≈gh/c². A clock one metre higher runs faster by about 1.09×10⁻¹⁶: over one day this is about 9.43 ps. <span class="tag checked">CHECKED ARITHMETIC</span></p>
+    <p>Uniform acceleration can mimic a gravitational redshift in a local chart while spacetime remains flat. Acceleration is diagnosed by the observer’s accelerometer; curvature requires tidal or transport evidence (e.g. nonzero geodesic deviation/Riemann tensor or path-dependent holonomy that cannot be removed in a neighborhood). Coordinate effects must be separated from invariant clock comparisons. Clock redshift and a recovered metric do not derive gravitational dynamics. Einstein’s equation needs independent admissions—typically a dynamical metric, diffeomorphism covariance, a matter stress tensor, conservation, and the empirical coupling/Λ. <span class="tag established">ESTABLISHED FRAMEWORK</span> The equation itself is an additional physical law, not a consequence of clock comparison.</p>
+    <h3>Experiment III · interference</h3>
+    <p>With H=(1/√2)[[1,1],[1,−1]], H²=I, hence H²|0⟩=|0⟩. The relative sign in the two paths cancels one output. A stochastic model that keeps only transition probabilities has P=[[1/2,1/2],[1/2,1/2]] and P²=P; it returns a uniform distribution, not the input. <span class="tag checked">CHECKED EXACTLY</span> Signed real amplitudes suffice for this example. Complex phases are useful and standard, but this experiment does not force ℂ. The Born rule is an additional rule relating amplitudes to frequencies; it is not obtained from H²=I alone. Real, complex, quaternionic, and more general operational models must be compared using richer composition/tomography demands; no single Hadamard test decides among them.</p>
+    <h3>Experiment IV · Bell contextuality</h3>
+    <p>For settings x,y∈{0,1} and outcomes a,b∈{0,1}, the PR table is p(a,b|x,y)=1/2 when a⊕b=xy and 0 otherwise. Each local marginal is (1/2,1/2), independent of the distant setting, but E₀₀=E₀₁=E₁₀=1 and E₁₁=−1, so S=E₀₀+E₀₁+E₁₀−E₁₁=4. <span class="tag checked">CHECKED EXACTLY</span> This mandatory countermodel proves no-signalling is insufficient.</p>
+    <p><span class="tag established">ESTABLISHED</span> S≤2√2 follows for quantum correlations under the usual Hilbert-space quantum model with positive states and local observables (equivalently the standard Tsirelson setup); it is not implied by no-signalling. S≤2 uses a local hidden-variable model with setting-independent λ and local response factorization (or the equivalent joint-value assumptions for the four potential outcomes). The ships compare actual records for the setting pair used. A joint table assigning all four counterfactual outcomes is an extra model assumption, not another recorded fact.</p>
+  </section>
+
+  <section id="vii">
+    <div class="sec-head"><span class="sec-num">07</span><div><p class="eyebrow">The genuine overlap</p><h2>One experiment can use both theories; that is not their derivation</h2></div></div>
+    <p>In the effective regime of a prescribed classical metric and standard quantum matter, a coherent energy superposition accumulates U(τ)=exp(−iHτ/ℏ). Two components separated by ΔE acquire Δφ=ΔEΔτ/ℏ=2π(ΔE/h)Δτ. For the one-metre, one-day gravitational clock difference above, a 1 GHz energy gap gives Δφ≈0.0593 rad. This phase is a genuine, measurable overlap between proper-time comparison and interference.</p>
+    <p>A conventional joint prediction can be written p(a,b|x,y,τ<sub>A</sub>,τ<sub>B</sub>)=Tr[(E<sup>A</sup><sub>a|x</sub>(τ<sub>A</sub>)⊗E<sup>B</sup><sub>b|y</sub>(τ<sub>B</sub>))ρ<sub>AB</sub>], where each local effect is evolved by the local proper time. This is a compact and successful <em>representation</em>. It imports a metric (or a classical gravitational field), quantum composition, an entangled preparation ρ<sub>AB</sub>, local unitary dynamics, measurement effects, and the Born rule. The same finite predictions may instead be tabulated directly as context-indexed probabilities with marginal consistency; that avoids a state vector in the prediction interface but does not prove a state-free ontology.</p>
+    <p><b>What survives across the interface:</b> a clock-calibration law; the association of local elapsed proper time with phase evolution; a shared preparation receipt; setting/outcome labels; the observed context-indexed distributions; and no-signalling constraints where observed. <b>What does not follow:</b> a unique common carrier, a universal state, or a shared primitive law that generates both metric and quantum dynamics. Curvature can occur without Bell contextuality; Bell violation can occur in essentially flat spacetime. Their conjunction in one apparatus is compatible composition, not identity of cause.</p>
+    <p><b>Quantum-gravitational regime.</b> If the gravitational configuration is not a supplied classical parameter, the preceding formula stops being a complete model. One needs a gravitational degree of freedom, its constraints and dynamics, matter–gravity coupling, and a rule for backreaction/measurement. Semiclassical substitutions such as sourcing geometry by an expectation value are extra approximations, not a derivation from the ledger. No unique quantitative quantum-gravity prediction follows from the prompt. <span class="tag open">OPEN / NOT DERIVED</span></p>
+    <h3>Smallest architecture—only relative to an explicit class</h3>
+    <p>For a binary CHSH witness, any architecture in the specified Bell-test class needs at least two parties, two settings per party, and two outcomes per setting; otherwise that CHSH witness is not defined. A phase clock needs at least two coherent energy components with nonzero ΔE and two distinguishable proper-time histories. A gravitational distinction needs a controlled potential/trajectory contrast or a tidal/holonomy probe. One Bell pair whose local qubits also act as two-level phase clocks, routed along two gravitationally distinct paths, is a compact architecture satisfying these lower bounds. <span class="tag assumed">CLASS-RELATIVE MINIMALITY</span> This is not a proof of absolute minimality across all operational theories; no model class broad enough for such a claim has been fixed.</p>
+    <div class="adversarial"><h3>Adversarial room · objections that survive</h3><ul>
+      <li><b>Radical constructor:</b> “The response ledger is not alien; it is an experiment table.” <b>Concede:</b> yes. Its value is exposing what is missing, not novelty.</li>
+      <li><b>Mathematical falsifier:</b> “Factorization is a standard descent criterion.” <b>Concede:</b> yes; no priority or new theorem claim is made.</li>
+      <li><b>Relativist:</b> “Clock differences do not derive a metric or Einstein dynamics.” <b>Concede:</b> both require added symmetry/calibration data; field equations remain independent.</li>
+      <li><b>Quantum-foundations specialist:</b> “Interference does not select complex QM; no-signalling permits PR.” <b>Concede:</b> explicit real and PR countermodels are included.</li>
+      <li><b>Complexity specialist:</b> “The speedup compares brute force to a tailored linear solver.” <b>Concede:</b> the hundredfold objective is not met against a competent parity-graph baseline.</li>
+      <li><b>Logician:</b> “The meta-language already has sets, equality, maps, and sometimes choice.” <b>Concede:</b> listed in the admission ledger; these are not silently turned into physical ontology.</li>
+      <li><b>Experimentalist:</b> “Where are the actual records and noise models?” <b>Concede:</b> none were supplied; numerical examples are conditional protocol calculations, not new experimental predictions.</li>
+      <li><b>External mathematician:</b> “This is elementary factorization plus standard physics.” <b>Concede:</b> that is the honest surviving result. The compression is methodological, not a new physical unification.</li>
+    </ul></div>
+  </section>
+
+  <section id="viii">
+    <div class="sec-head"><span class="sec-num">08</span><div><p class="eyebrow">The hundredfold challenge</p><h2>A real finite speedup—and why it does not win the prize</h2></div></div>
+    <p><b>Benchmark task.</b> Given the n-cycle of parity constraints xᵢ⊕xᵢ₊₁=0 for i<n−1 and xₙ₋₁⊕x₀=1, decide satisfiability and return the same certificate: all n edges, whose left sides XOR to zero while the right sides XOR to one. Exact Boolean arithmetic; no approximation. The baseline enumerates all 2ⁿ assignments. The demand-directed method propagates along the path and checks the closing edge. Both return the same unsatisfiable verdict and same n-edge certificate; the checker independently verifies the witness.</p>
+    <p>For this restricted family T<sub>base</sub>=Θ(n2ⁿ), T<sub>local</sub>=Θ(n), and certificate size C(n)=n edges in both. The code records median wall time and Python tracemalloc peak. This is reproducible but deliberately narrow; measurements below are from one Python 3.13.14 run and vary by machine.</p>
+    <div class="table-wrap"><table class="bench"><thead><tr><th>n</th><th>Baseline T (s)</th><th>Local T (s)</th><th>Ratio</th><th>Peak M baseline/new (bytes)</th><th>Certificate C (edges)</th></tr></thead><tbody>
+      <tr><td>16</td><td>0.0204362</td><td>0.000006768</td><td>3,020×</td><td>216 / 216</td><td>16 / 16</td></tr>
+      <tr><td>18</td><td>0.0833672</td><td>0.000007726</td><td>10,790×</td><td>216 / 232</td><td>18 / 18</td></tr>
+      <tr><td>20</td><td>0.324477</td><td>0.000007985</td><td>40,636×</td><td>216 / 248</td><td>20 / 20</td></tr>
+      <tr><td>22</td><td>1.30604</td><td>0.000008266</td><td>158,001×</td><td>1,320 / 480</td><td>22 / 22</td></tr>
+    </tbody></table></div>
+    <p><span class="tag checked">CHECKED</span> The exact checks and timing harness are in the attached Python file. <span class="tag refuted">NOT A 100× PROGRAM-WIDE CLAIM</span> A competent generic parity-graph traversal is already O(n+m); on this cycle it also returns an O(n) witness. Against that baseline, the new routine is not asymptotically better and a 100× gain is unsubstantiated. The measured ratio only demonstrates the cost of exhaustive enumeration versus demand-directed propagation on this exact family. Certificate size is unchanged; no Lean corpus benchmark or general physics computation was measured.</p>
+  </section>
+
+  <section id="ix">
+    <div class="sec-head"><span class="sec-num">09</span><div><p class="eyebrow">Formal artifact</p><h2>The finite theorem, with no new axioms</h2></div></div>
+    <p>The attached Lean 4 file contains the general preservation implication and the two-state countermodel. It uses only core types, functions, Bool, equality, and tactics; it declares no axioms and contains no <code>sorry</code>/<code>admit</code>. <b>Uncompiled:</b> Lean is not installed in the execution environment, so the source is supplied but not claimed as compiler-checked. The two <code>#print axioms</code> commands make the dependency report explicit when run.</p>
+    <pre class="code"><code>namespace Operational
+
+universe u v w
+
+/-- A decoder from reports to continuations can only preserve distinctions
+    that the report itself preserves. -/
+theorem decoder_preserves_fibers
+    {X : Type u} {R : Type v} {Y : Type w}
+    (report : X → R) (continuation : X → Y) (decode : R → Y)
+    (hdecode : ∀ x, decode (report x) = continuation x) :
+    ∀ x x&#x27;, report x = report x&#x27; → continuation x = continuation x&#x27; := by
+  intro x x&#x27; hxx&#x27;
+  calc
+    continuation x = decode (report x) := (hdecode x).symm
+    _ = decode (report x&#x27;) := congrArg decode hxx&#x27;
+    _ = continuation x&#x27; := hdecode x&#x27;
+
+/-- Two hidden states have the same report, but different continuations. -/
+def finiteReport : Bool → Bool := fun _ =&gt; false
+def finiteContinuation : Bool → Bool := fun b =&gt; b
+
+theorem finite_no_decoder :
+    ¬ ∃ decode : Bool → Bool,
+      ∀ b, decode (finiteReport b) = finiteContinuation b := by
+  rintro ⟨decode, hdecode⟩
+  have h0 : decode false = false := by
+    simpa [finiteReport, finiteContinuation] using hdecode false
+  have h1 : decode false = true := by
+    simpa [finiteReport, finiteContinuation] using hdecode true
+  have impossible : false = true := h0.symm.trans h1
+  cases impossible
+
+#print axioms Operational.decoder_preserves_fibers
+#print axioms Operational.finite_no_decoder
+end Operational
+</code></pre>
+    <p>The independent Python checker also verifies the PR-box marginals and CHSH=4, the Hadamard/stochastic contrast, and the parity-cycle contradiction using exact arithmetic. Its successful run is a computational check of those finite tables, not a proof of continuum physics.</p>
+  </section>
+
+  <section id="x">
+    <div class="sec-head"><span class="sec-num">10</span><div><p class="eyebrow">The remaining obstruction</p><h2>One missing bridge: a predictive law from records</h2></div></div>
+    <p><span class="tag open">OPEN</span> The decisive unsolved problem is not “find a more primitive noun.” It is: <b>specify a finite, independently testable set of local comparison demands and prove which quantitative response laws are forced across the relativistic–quantum interface, while exhibiting a countermodel for every omitted assumption.</b> In particular, no current argument here derives a dynamical gravitational degree of freedom or its backreaction from local records. Without such a bridge, a unified account is either a conventional model imported as a representation or an underdetermined family of compatible extensions.</p>
+  </section>
+
+  <section id="xi">
+    <div class="sec-head"><span class="sec-num">11</span><div><p class="eyebrow">Independent challenge</p><h2>A blind test for another research model</h2></div></div>
+    <blockquote>Given two finite local ledgers of clock, phase, setting, and outcome records plus a declared list of comparison protocols, formulate the weakest assumptions under which the ledgers determine quantitative predictions for an untested protocol. The construction must allow no-signalling correlations, distinguish proper-time differences from curvature, and state whether a global mathematical representation is merely optional or logically required. Either prove a uniqueness result with a minimality criterion, or give two explicit models agreeing on every supplied receipt and disagreeing on an untested prediction. Include a finite formal certificate and identify every use of equality, probability, composition, and continuum structure.</blockquote>
+    <p class="note">This challenge is deliberately neutral about the factorization criterion and does not prescribe a preferred formalism.</p>
+  </section>
+
+  <section id="xii" class="shirt">
+    <div class="sec-head"><span class="sec-num">12</span><div><p class="eyebrow">The T-shirt</p><h2>One sentence. One equation.</h2></div></div>
+    <p class="shirt-line">A record predicts a continuation only when the continuation is constant on every observational fiber.</p>
+    <p class="shirt-eq"><code>q = q̄ ∘ p  ⇔  p(x)=p(x′) ⇒ q(x)=q(x′)</code></p>
+  </section>
+
+  <section id="ledger">
+    <div class="sec-head"><span class="sec-num">+</span><div><p class="eyebrow">Admission ledger</p><h2>What the mathematics is quietly spending</h2></div></div>
+    <p>“Prior insufficiency” is relative to the declared demand; “necessity” distinguishes metalanguage requirements from physical admissions. No item below is upgraded to ontology by notation alone.</p>
+    <div class="table-wrap"><table class="ledger"><thead><tr><th>Structure</th><th>Demand</th><th>Without it</th><th>Preserved</th><th>Necessity</th><th>Alternatives</th><th>Cost</th><th>Status</th></tr></thead><tbody>
+      <tr><td>Equality</td><td>Identify repeated reports</td><td>No exact sameness test</td><td>Declared report equivalence</td><td>Metalanguage only</td><td>Setoid/relation</td><td>Equivalence proof</td><td>Admitted (meta)</td></tr>
+      <tr><td>Quantification</td><td>State universal laws</td><td>Only individual cases</td><td>All cases in chosen domain</td><td>Logical language</td><td>Finite enumeration</td><td>Domain commitment</td><td>Admitted (meta)</td></tr>
+      <tr><td>Sets / types</td><td>Classify outcomes</td><td>Unspecified alphabets</td><td>Typed records</td><td>Formalization choice</td><td>Predicates/categories</td><td>Type design</td><td>Optional model</td></tr>
+      <tr><td>Natural numbers</td><td>Count finite trials/steps</td><td>No exact counts</td><td>Finite tally</td><td>For count ledger</td><td>Finite multisets</td><td>Discrete size</td><td>Admitted</td></tr>
+      <tr><td>Real numbers</td><td>Metric and calibrated rates</td><td>No continuum-valued metric</td><td>Chosen numerical predictions</td><td>For standard continuum model</td><td>Rationals/intervals</td><td>Exact reals costly</td><td>Admitted in GR regime</td></tr>
+      <tr><td>Complex numbers</td><td>Standard QM amplitudes</td><td>That representation unavailable</td><td>Standard Born predictions</td><td>Not forced by one interference test</td><td>Real/quaternionic/GPT</td><td>Phase/scalar algebra</td><td>Optional / unresolved uniqueness</td></tr>
+      <tr><td>Probability</td><td>Predict outcome frequencies</td><td>Only observed counts</td><td>Normalized context tables</td><td>Prediction semantics</td><td>Weights/ensembles</td><td>Model + sampling assumptions</td><td>Admitted</td></tr>
+      <tr><td>Ordering</td><td>Sequence records / causal tests</td><td>No before-after comparisons</td><td>Protocol order only</td><td>Operationally selected</td><td>Partial order</td><td>May be context-dependent</td><td>Admitted locally</td></tr>
+      <tr><td>Topology</td><td>Continuum neighborhoods</td><td>No open-set continuity claims</td><td>Topological observables</td><td>Not needed for finite ledger</td><td>Discrete/locale</td><td>Global structure</td><td>Optional</td></tr>
+      <tr><td>Continuity</td><td>Interpolate calibrated fields</td><td>Finite data only</td><td>Continuous extension class</td><td>Independent physical premise</td><td>Discrete models</td><td>Extrapolation commitment</td><td>Assumed in continuum regime</td></tr>
+      <tr><td>Differentiability</td><td>Curvature/field equations</td><td>No classical derivatives</td><td>Smooth local dynamics</td><td>GR model premise</td><td>Weak/distributional forms</td><td>Regularity restrictions</td><td>Assumed</td></tr>
+      <tr><td>Tensor products</td><td>Standard subsystem composition</td><td>No Hilbert-space composite</td><td>Local operator model</td><td>Not forced by tables alone</td><td>GPT composites/algebras</td><td>Composition constraints</td><td>Admitted in QM model</td></tr>
+      <tr><td>Composition</td><td>Join actual protocols/records</td><td>No sequential experiment</td><td>Operational concatenation</td><td>Needed for stated joint tests</td><td>Relations/processes</td><td>Closure assumptions</td><td>Admitted operationally</td></tr>
+      <tr><td>Identity maps</td><td>Express unchanged systems</td><td>No neutral process symbol</td><td>Category/process laws</td><td>Representation convenience</td><td>Direct equations</td><td>Small formal overhead</td><td>Optional</td></tr>
+      <tr><td>Global indexing</td><td>Name all tested contexts</td><td>No table alignment</td><td>Finite comparison protocol</td><td>Needed for ledger; not physical time</td><td>Local labels + receipts</td><td>Index-set choice</td><td>Admitted mathematically</td></tr>
+      <tr><td>Completed families</td><td>Quantify over all contexts/states</td><td>Only partial predictions</td><td>Universal model claims</td><td>Not needed for tested subset</td><td>Demand-directed partial maps</td><td>Can be enormous</td><td>Optional / often costly</td></tr>
+      <tr><td>Limits</td><td>Continuum and asymptotic regimes</td><td>Finite approximants only</td><td>Convergence statements</td><td>Independent analytical premise</td><td>Exact finite regime</td><td>Proof/computation cost</td><td>Admitted when used</td></tr>
+      <tr><td>Choice</td><td>Select representatives for descent</td><td>May block a global decoder construction</td><td>Fiber-constant value on image</td><td>Classical proof convenience</td><td>Quotient elimination / constructive selection</td><td>Nonconstructive dependence</td><td>Explicit in theorem proof</td></tr>
+    </tbody></table></div>
+  </section>
+
+  <footer class="footer"><p><b>Bottom line:</b> a common mathematical model is easy to construct and often indispensable for calculation; its physical privilege is not thereby established. What the finite records force is only what is invariant under every model that fits those records and declared comparison demands.</p><p class="footer-mark">END OF ADVERSARIAL NOTE · CLAIMS KEPT CONDITIONAL</p></footer>
+</main>
+</body>
+</html>

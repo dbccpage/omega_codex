@@ -1,0 +1,53 @@
+{
+  "files": [
+    {
+      "bytes": 240,
+      "path": "atlas/ANA-000-ONE-ALEPH/differential_audit.md",
+      "sha256": "85b025e53f558bacd71ea1eb5478f741b3c9694d83d402738f66fed8ecca8ae5"
+    },
+    {
+      "bytes": 1953,
+      "path": "atlas/ANA-000-ONE-ALEPH/paper.md",
+      "sha256": "0730ce7e0caae3220ca9cba5af2d05bedb59c5d323247699b02ecd837e606d31"
+    },
+    {
+      "bytes": 1614,
+      "path": "atlas/ANA-000-ONE-ALEPH/paper_claim_ledger.md",
+      "sha256": "84d7c05c6e0935d415fcab6312ef11a4f8c468b690c8084a2dfe01483e6740f0"
+    },
+    {
+      "bytes": 360,
+      "path": "atlas/ANA-300-TFQM/docs/ir/review.md",
+      "sha256": "c5c3d88bd665c468792cd6c8fa4c0cb597cec443604bd1f6c12b95d4723b41fb"
+    },
+    {
+      "bytes": 237,
+      "path": "atlas/documentation/anomalon_cosmos/README.md",
+      "sha256": "99dca4ee6d013fc3657c3d32a427de475c1c66cc45f79d3f0f08d5ad1783d2db"
+    },
+    {
+      "bytes": 161,
+      "path": "atlas/documentation/claims_and_dag/README.md",
+      "sha256": "5aae1370f04f0b33a65e5be23a54bbe80176edb93037a9dbe390ea033bdd52a0"
+    },
+    {
+      "bytes": 123,
+      "path": "dag/README.md",
+      "sha256": "7ab72e3a5cce0282df3d4aac10f0bf700fcbed03dcf8b8094f8fd3a6f107037a"
+    },
+    {
+      "bytes": 60,
+      "path": "dag/v2/README.md",
+      "sha256": "72aad13fe99c28474186b8857bff9bb1afa4bb56eb4f960afd38a1fce0e20b7e"
+    },
+    {
+      "bytes": 346,
+      "path": "fm/lean/Aleph/0.2.3.1.9.IndependentComparison.lean",
+      "sha256": "8e61133a0272e2debb052773b97787e0dbdc6e9d795be3ed8792f439085e5883"
+    }
+  ],
+  "mode": "synthetic-fixture",
+  "note": "Bounded synthetic fixture; not fetched-at-pin evidence. Fixture counts are separate from the 526 unreviewed real-pin units.",
+  "pin": null,
+  "synthetic": true
+}

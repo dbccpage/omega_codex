@@ -1,0 +1,104 @@
+round: 5
+crucible: |+
+  ## Round 005 Crucible: Coupled Non-Commuting Two-Path Clock
+
+  Construct a finite algebraic operation `star` on chains (tuples) of local moves
+  for two agents A and B who share an initial preparation token and later reunite.
+  Do not import complex numbers or an ambient Hilbert space. `star` has at most
+  15 body lines. The harness (`crucible_test.py`) checks the following.
+
+  1. **Path asymmetry.** Two distinct finite move sequences from preparation to
+     reunion give unequal invariant weights `tau_A != tau_B`. The weights come from
+     the composition structure of `star`. A lookup table is rejected.
+  2. **Quadrature coupling.** One composition defect `delta` (a function of
+     `tau_A`, `tau_B`) shifts a joint reunion correlation table. It is read out at
+     two quadrature settings, `I` and `Q`, so that `delta mod 2*pi` is determined
+     by `(I, Q)`. In particular `delta` and `-delta` are distinguished. All
+     single-agent marginals are identical for every path pair.
+  3. **Non-triviality.** `star` does not commute on some pair of chains. The
+     correlations `E(x, y)` for settings `x, y` in {0, 1} give a CHSH-type value
+     above the enumerated local deterministic bound (2) for some path pair.
+     Changing `star` (the harness swaps its arguments) changes the weights and the
+     tables together.
+
+  Interface (single `.py` file, standard library `math`, `fractions`,
+  `itertools`, `functools`, `collections`, `typing` only):
+
+  ```python
+  MOVES = (...)            # tuple of hashable moves
+  ARITH = "float"          # "rational" | "algebraic" | "float"
+  RULE_COUNT = 3           # independent primitive rules, at most 4
+  PARAMS = {...}           # independent primitive parameters, at most 4 entries
+  def star(x, y): ...      # chains are tuples
+  def run_crucible(path_A, path_B):
+      return {"tau_A": ..., "tau_B": ..., "delta": ...,
+              "marginals": {("A", s): p, ("B", s): p for s in (0, 1)},
+              "correlations": {(x, y): E for x in (0, 1) for y in (0, 1)},
+              "quad": {"I": ..., "Q": ...}}
+  ```
+
+  `run_crucible` must accept the empty path `()`, one-move and two-move paths, and
+  paths of length up to 5.
+
+mutagens:
+- id: M1
+  text: 'Alien substrates: the 3 candidates use 3 different non-standard substrates, for example a finite
+    quasigroup or non-associative loop, a signed rewriting or path-cancellation monoid, a tropical or
+    order-theoretic operator algebra, or something less familiar.'
+- id: M2
+  text: 'Single-rule coupling: the core rule `star` has at most 15 body lines and produces both observables
+    (path asymmetry and the shifted correlation table) from the same operation. No separate clock module
+    and quantum module.'
+- id: M3
+  text: 'Sparsity: at most 4 independent primitive rules and at most 4 parameters. Declare every imported
+    arithmetic or logical premise.'
+taboos:
+- id: T1
+  active: true
+  text: 'Not allowed as starting primitives: Minkowski metric ds^2, Hilbert space C^n, density matrices
+    Tr(E rho), Pauli matrices, a textbook CHSH bound proof, q = d o p, or a bare partial operational ledger.'
+- id: T2
+  active: true
+  text: 'Not allowed as outputs: underdetermination essays, ''more assumptions are needed'' conclusions,
+    or modules bolted together with separate rules.'
+dead_ends:
+- id: D1
+  text: A bare receipt-indexed graph or partial operational ledger with no composition rule that produces
+    numbers.
+  evidence: experiments/008_delusional_idea/response_003/0_main_result.md (surviving construction)
+- id: D2
+  text: Deterministic factorization q = d o p.
+  evidence: experiments/008_delusional_idea/response_002/0_main_result.md
+- id: D3
+  text: Restating 'no local PR box' or CHSH <= 2 as the result.
+  evidence: experiments/008_delusional_idea/response_003/round003_exact_checker.py
+- id: D4
+  text: A correlation table that depends only on cos(phi), which leaves phi = +pi/3 and -pi/3 indistinguishable.
+  evidence: response_004/round004_operons_antibodies.json AB043
+operons:
+- id: O1
+  text: Adding a quadrature setting recovers sin(phi), so phi mod 2*pi becomes identifiable.
+  scope: fixed-setting tables with a single phase parameter
+  status: harness_checked
+  evidence: response_003/round003_exact_checker.py on its own finite tables
+antibodies:
+- id: A1
+  active: true
+  text: 'Structural reintroduction: does M smuggle a global clock, a coordinate chart, or a Hilbert space
+    under renamed variables (for example cos or sin of a stored angle)?'
+- id: A2
+  active: true
+  text: 'Fake coupling beyond the harness mutation test: exhibit a parameter change that moves the correlation
+    table while leaving tau_A and tau_B fixed, or the reverse.'
+- id: A3
+  active: true
+  text: 'Hidden-memory classical surrogate: give a finite-state local strategy with at most 2 bits of
+    memory that reproduces M''s tables on the tested settings, or explain why none exists.'
+- id: A4
+  active: true
+  text: 'Degeneracy: give two distinct parameter values or path classes with identical tables on all tested
+    settings.'
+decisions: []
+harness_change_request: ''
+notes: Seed state assembled from round_005 templates and response_002 to response_004. No model chose
+  these items.

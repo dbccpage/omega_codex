@@ -1,4 +1,5 @@
 import Aleph.«0.0.0.0.2.Reports»
+import Aleph.«0.0.0.0.0.MinusOne»
 
 /-!
 # Aleph.Obstruction — witnessed functional obstruction
@@ -276,5 +277,14 @@ theorem empty_source_no_factors :
 #print axioms demand_descends_to_realized_fibers
 #print axioms realized_fiber_decode_iff
 
-end Aleph.Obstruction
 
+/-- Bridge: MinusOne's kernel obstruction and the functional obstruction
+are the same predicate (definitionally). -/
+theorem kernelO_iff_obstructionO {X R Q : Type}
+    (q : X → R) (need : X → Q) (a b : X) :
+    Aleph.MinusOne.KernelO q need a b ↔ O q need a b :=
+  Iff.rfl
+
+#print axioms kernelO_iff_obstructionO
+
+end Aleph.Obstruction

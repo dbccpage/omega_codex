@@ -1,4 +1,4 @@
-import WitnessedDifference.BehavioralQuotient
+import Aleph.«1.1.0.0.204.BehavioralQuotient»
 import WitnessedDifference.ObserverResolution
 
 /-!

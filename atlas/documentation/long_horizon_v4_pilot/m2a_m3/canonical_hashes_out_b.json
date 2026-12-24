@@ -1,0 +1,11 @@
+{
+  "assertions.jsonl": "40fae38791a8c47d0400849a3a296123cdc62740cc4aff22bdf9e1f0d3913fcd",
+  "gates.json": "42ac3ccb28097edbe20311fb57755bc9c79ba3d285d64231a2e6dc226869129f",
+  "link_audit.json": "1eddeab6438f0b0282b005c355b1299741aab3ad80ce01b78e05d4b6fa08f51c",
+  "reconcile.json": "0f5ef1ef59cbef00935ac9c85e05b6b874d1824eb6a34d078e527570f686c7bd",
+  "reference_repairs.preview.patch": "82d1849d9ee3fb90bfbd13785de6c745dd46f65da3efbd1bd5e980abc3fb40fa",
+  "segmentation_manifest.json": "18d250d17aa593debcc4db4b189d75a0c27ece8804e120e6f52d4cf2a0934f8c",
+  "six_cases.json": "8459ff300c5a330c31a3841dd70dc403b2523f727fc7547e755f28cbf0c58c8e",
+  "spans.jsonl": "567e7dd3614c1ed6fc7809ba29cb1cde162f52f60e26168d4afbee55a1b63d6f",
+  "synthetic_fixtures.json": "70815a4d0b30cf3f4ddfa2d01119dc0bbfd1f645e05fc71008692e3ff0df6595"
+}

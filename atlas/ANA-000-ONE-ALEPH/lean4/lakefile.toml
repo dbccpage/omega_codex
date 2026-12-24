@@ -6,7 +6,6 @@ defaultTargets = ["One"]
 name = "One"
 roots = [
   "One",
-  "One.«0.0.MinusOne»",
   "One.«0.1.PreGenesisBridge»",
   "One.«1.3.ComponentBoundary»",
   "One.«1.6.DemandRelativeElimination»",
@@ -30,7 +29,6 @@ roots = [
   "One.«7.3.GenesisAuthAndWdp»",
   "One.«7.4.GenesisPrimitives»",
   "One.«7.5.GenesisSupplyErasure»",
-  "One.«8.0.WitnessedDifference»",
   "One.«8.1.CodaPrimitiveAxiomatics»",
 ]
 
