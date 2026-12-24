@@ -1,53 +1,52 @@
 
-PowerShell examples:
+# PowerShell examples:
+# 
+#     # Execute all prompts using Ultra V2
+#     python run.py --model ULTRA
+# 
+#     # Execute all prompts using Max
+#     python run.py --model MAX
+# 
+#     # Execute only prompt 1
+#     python run.py --model ULTRA 1
+# 
+#     # Execute prompts 1, 3 and 5
+#     python run.py --model MAX 1 3 5
+# 
+#     # Short model switch
+#     python run.py -m MAX 2
+# 
+#     # List available prompts without API calls
+#     python run.py --list
+# 
+#     # Inspect exactly what will be sent
+#     python run.py -m ULTRA 1 --dry-run
+# 
+#     # Use another input file
+#     python run.py -m MAX --input research.md
+# 
+#     # Use another output file
+#     python run.py -m ULTRA --output ultra_results.md
+# 
+#     # Start with a clean output file
+#     python run.py -m MAX --reset
+# 
+#     # Display help
+#     python run.py --help
 
-    # Execute all prompts using Ultra V2
-    python run.py --model ULTRA
+# Dependencies:
+# 
+#     pip install openai python-dotenv
 
-    # Execute all prompts using Max
-    python run.py --model MAX
+# Credentials:
 
-    # Execute only prompt 1
-    python run.py --model ULTRA 1
+#    Repository-root .ENV containing:
+#        FUGU_BASE_URL
+#        FUGU_API_KEY
+#        FUGU_MODEL      (optional)
 
-    # Execute prompts 1, 3 and 5
-    python run.py --model MAX 1 3 5
-
-    # Short model switch
-    python run.py -m MAX 2
-
-    # List available prompts without API calls
-    python run.py --list
-
-    # Inspect exactly what will be sent
-    python run.py -m ULTRA 1 --dry-run
-
-    # Use another input file
-    python run.py -m MAX --input research.md
-
-    # Use another output file
-    python run.py -m ULTRA --output ultra_results.md
-
-    # Start with a clean output file
-    python run.py -m MAX --reset
-
-    # Display help
-    python run.py --help
-
-Dependencies:
-
-    pip install openai python-dotenv
-
-Credentials:
-
-    Repository-root .ENV containing:
-        FUGU_BASE_URL
-        FUGU_API_KEY
-        FUGU_MODEL      (optional)
-
-Each prompt is an independent API request.
-No accumulated history or additional context is transmitted.
-"""
+# Each prompt is an independent API request.
+# No accumulated history or additional context is transmitted.
 
 import argparse
 import os

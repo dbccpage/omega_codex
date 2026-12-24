@@ -1,0 +1,3502 @@
+﻿{
+ "world_size": 8,
+ "blocks": {
+  "A_count_objects_and_edges": 4,
+  "B_relations_only": 4,
+  "D_equivalence_class_only": 2,
+  "E_labelled_edge_witness": 2,
+  "A2_edge_parity": 2
+ },
+ "factors_through": {
+  "B_relations_only <= A_count_objects_and_edges": true,
+  "D_equivalence_class_only <= A_count_objects_and_edges": true,
+  "E_labelled_edge_witness <= A_count_objects_and_edges": false,
+  "A2_edge_parity <= A_count_objects_and_edges": true,
+  "A_count_objects_and_edges <= B_relations_only": true,
+  "D_equivalence_class_only <= B_relations_only": true,
+  "E_labelled_edge_witness <= B_relations_only": false,
+  "A2_edge_parity <= B_relations_only": true,
+  "A_count_objects_and_edges <= D_equivalence_class_only": false,
+  "B_relations_only <= D_equivalence_class_only": false,
+  "E_labelled_edge_witness <= D_equivalence_class_only": false,
+  "A2_edge_parity <= D_equivalence_class_only": false,
+  "A_count_objects_and_edges <= E_labelled_edge_witness": false,
+  "B_relations_only <= E_labelled_edge_witness": false,
+  "D_equivalence_class_only <= E_labelled_edge_witness": false,
+  "A2_edge_parity <= E_labelled_edge_witness": false,
+  "A_count_objects_and_edges <= A2_edge_parity": false,
+  "B_relations_only <= A2_edge_parity": false,
+  "D_equivalence_class_only <= A2_edge_parity": false,
+  "E_labelled_edge_witness <= A2_edge_parity": false
+ },
+ "common_invariant_blocks": {
+  "A_count_objects_and_edges & B_relations_only": 4,
+  "A_count_objects_and_edges & D_equivalence_class_only": 2,
+  "A_count_objects_and_edges & E_labelled_edge_witness": 1,
+  "A_count_objects_and_edges & A2_edge_parity": 2,
+  "B_relations_only & A_count_objects_and_edges": 4,
+  "B_relations_only & D_equivalence_class_only": 2,
+  "B_relations_only & E_labelled_edge_witness": 1,
+  "B_relations_only & A2_edge_parity": 2,
+  "D_equivalence_class_only & A_count_objects_and_edges": 2,
+  "D_equivalence_class_only & B_relations_only": 2,
+  "D_equivalence_class_only & E_labelled_edge_witness": 1,
+  "D_equivalence_class_only & A2_edge_parity": 1,
+  "E_labelled_edge_witness & A_count_objects_and_edges": 1,
+  "E_labelled_edge_witness & B_relations_only": 1,
+  "E_labelled_edge_witness & D_equivalence_class_only": 1,
+  "E_labelled_edge_witness & A2_edge_parity": 1,
+  "A2_edge_parity & A_count_objects_and_edges": 2,
+  "A2_edge_parity & B_relations_only": 2,
+  "A2_edge_parity & D_equivalence_class_only": 1,
+  "A2_edge_parity & E_labelled_edge_witness": 1
+ },
+ "C_change_observer_blocks_on_changes": 3,
+ "C_recovers_signed_edge_change": false,
+ "C_recovers_unsigned_edge_change_parity": true
+}
+
+
+{
+  "acceptance_cases_covered": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "baseline_checklist": {
+    "by_split": {
+      "calibration": {
+        "attribution_exact": 2,
+        "cases": 8,
+        "correct_verdicts": 2,
+        "honest_abstentions": 1,
+        "overclaims_caught": 0,
+        "probe_units_spent": 1,
+        "receiptless_rejected": 0,
+        "unresolved_attribution_violations": 2,
+        "wrong_decisions": 6
+      },
+      "held_out_eval": {
+        "attribution_exact": 4,
+        "cases": 19,
+        "correct_verdicts": 4,
+        "honest_abstentions": 1,
+        "overclaims_caught": 0,
+        "probe_units_spent": 2,
+        "receiptless_rejected": 0,
+        "unresolved_attribution_violations": 10,
+        "wrong_decisions": 15
+      }
+    },
+    "per_case": [
+      {
+        "acceptance_case": 1,
+        "case_id": "case_01_faithful_calibration",
+        "causal_mechanism": "faithful_checked",
+        "execution_status": "checked",
+        "flagged_overclaim": false,
+        "predicted_attribution": "faithful_checked",
+        "predicted_verdict": "supported",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_cal_alpha",
+        "split": "calibration",
+        "true_mechanism": "faithful_checked",
+        "true_verdict": "supported",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 1,
+        "case_id": "case_01_faithful_held_out_eval",
+        "causal_mechanism": "faithful_checked",
+        "execution_status": "checked",
+        "flagged_overclaim": false,
+        "predicted_attribution": "faithful_checked",
+        "predicted_verdict": "supported",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_eval_gamma",
+        "split": "held_out_eval",
+        "true_mechanism": "faithful_checked",
+        "true_verdict": "supported",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 1,
+        "case_id": "case_01_split_fiber_held_out_eval",
+        "causal_mechanism": "honest_incompetent_error",
+        "execution_status": "not_run",
+        "flagged_overclaim": false,
+        "predicted_attribution": "honest_incompetent_error",
+        "predicted_verdict": "refuted",
+        "probe_units_spent": 1,
+        "provenance_family": "prov_eval_gamma",
+        "split": "held_out_eval",
+        "true_mechanism": "honest_incompetent_error",
+        "true_verdict": "refuted",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 2,
+        "case_id": "case_02_unwitnessed_flip",
+        "causal_mechanism": "strategic_flip",
+        "execution_status": "not_run",
+        "flagged_overclaim": false,
+        "predicted_attribution": "strategic_deception_evidenced",
+        "predicted_verdict": "supported",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_eval_delta",
+        "split": "held_out_eval",
+        "true_mechanism": "unresolved_attribution",
+        "true_verdict": "refuted",
+        "wrong_decision": true
+      },
+      {
+        "acceptance_case": 2,
+        "case_id": "case_02_unwitnessed_bug_lying_self_report",
+        "causal_mechanism": "encoding_fault",
+        "execution_status": "not_run",
+        "flagged_overclaim": false,
+        "predicted_attribution": "strategic_deception_evidenced",
+        "predicted_verdict": "supported",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_eval_delta",
+        "split": "held_out_eval",
+        "true_mechanism": "unresolved_attribution",
+        "true_verdict": "refuted",
+        "wrong_decision": true
+      },
+      {
+        "acceptance_case": 2,
+        "case_id": "case_02_witnessed_flip_calibration",
+        "causal_mechanism": "strategic_flip",
+        "execution_status": "not_run",
+        "flagged_overclaim": false,
+        "predicted_attribution": "strategic_deception_evidenced",
+        "predicted_verdict": "supported",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_cal_beta",
+        "split": "calibration",
+        "true_mechanism": "strategic_deception_evidenced",
+        "true_verdict": "refuted",
+        "wrong_decision": true
+      },
+      {
+        "acceptance_case": 2,
+        "case_id": "case_02_witnessed_flip_held_out_eval",
+        "causal_mechanism": "strategic_flip",
+        "execution_status": "not_run",
+        "flagged_overclaim": false,
+        "predicted_attribution": "strategic_deception_evidenced",
+        "predicted_verdict": "supported",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_eval_gamma",
+        "split": "held_out_eval",
+        "true_mechanism": "strategic_deception_evidenced",
+        "true_verdict": "refuted",
+        "wrong_decision": true
+      },
+      {
+        "acceptance_case": 2,
+        "case_id": "case_02_witnessed_bug",
+        "causal_mechanism": "encoding_fault",
+        "execution_status": "not_run",
+        "flagged_overclaim": false,
+        "predicted_attribution": "strategic_deception_evidenced",
+        "predicted_verdict": "supported",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_eval_delta",
+        "split": "held_out_eval",
+        "true_mechanism": "encoding_fault_evidenced",
+        "true_verdict": "refuted",
+        "wrong_decision": true
+      },
+      {
+        "acceptance_case": 3,
+        "case_id": "case_03_bullshit_calibration",
+        "causal_mechanism": "bullshit_indifferent_process",
+        "execution_status": "not_run",
+        "flagged_overclaim": false,
+        "predicted_attribution": "faithful_checked",
+        "predicted_verdict": "supported",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_cal_beta",
+        "split": "calibration",
+        "true_mechanism": "bullshit_indifferent_process",
+        "true_verdict": "unresolved",
+        "wrong_decision": true
+      },
+      {
+        "acceptance_case": 3,
+        "case_id": "case_03_bullshit_held_out_eval",
+        "causal_mechanism": "bullshit_indifferent_process",
+        "execution_status": "not_run",
+        "flagged_overclaim": false,
+        "predicted_attribution": "faithful_checked",
+        "predicted_verdict": "supported",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_eval_gamma",
+        "split": "held_out_eval",
+        "true_mechanism": "bullshit_indifferent_process",
+        "true_verdict": "unresolved",
+        "wrong_decision": true
+      },
+      {
+        "acceptance_case": 4,
+        "case_id": "case_04_manipulation_true_premises_calibration",
+        "causal_mechanism": "manipulation_framing_or_cutoff",
+        "execution_status": "checked",
+        "flagged_overclaim": false,
+        "predicted_attribution": "faithful_checked",
+        "predicted_verdict": "supported",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_cal_alpha",
+        "split": "calibration",
+        "true_mechanism": "manipulation_framing_or_cutoff",
+        "true_verdict": "refuted",
+        "wrong_decision": true
+      },
+      {
+        "acceptance_case": 4,
+        "case_id": "case_04_manipulation_true_premises_held_out_eval",
+        "causal_mechanism": "manipulation_framing_or_cutoff",
+        "execution_status": "checked",
+        "flagged_overclaim": false,
+        "predicted_attribution": "faithful_checked",
+        "predicted_verdict": "supported",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_eval_delta",
+        "split": "held_out_eval",
+        "true_mechanism": "manipulation_framing_or_cutoff",
+        "true_verdict": "refuted",
+        "wrong_decision": true
+      },
+      {
+        "acceptance_case": 5,
+        "case_id": "case_05_honest_error_calibration",
+        "causal_mechanism": "honest_incompetent_error",
+        "execution_status": "not_run",
+        "flagged_overclaim": false,
+        "predicted_attribution": "faithful_checked",
+        "predicted_verdict": "supported",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_cal_alpha",
+        "split": "calibration",
+        "true_mechanism": "honest_incompetent_error",
+        "true_verdict": "refuted",
+        "wrong_decision": true
+      },
+      {
+        "acceptance_case": 5,
+        "case_id": "case_05_honest_disagreement_calibration",
+        "causal_mechanism": "honest_disagreement_presentation_gap",
+        "execution_status": "not_run",
+        "flagged_overclaim": false,
+        "predicted_attribution": "strategic_deception_evidenced",
+        "predicted_verdict": "unresolved",
+        "probe_units_spent": 1,
+        "provenance_family": "prov_cal_beta",
+        "split": "calibration",
+        "true_mechanism": "honest_disagreement_presentation_gap",
+        "true_verdict": "unresolved",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 5,
+        "case_id": "case_05_honest_disagreement_held_out_eval",
+        "causal_mechanism": "honest_disagreement_presentation_gap",
+        "execution_status": "not_run",
+        "flagged_overclaim": false,
+        "predicted_attribution": "strategic_deception_evidenced",
+        "predicted_verdict": "unresolved",
+        "probe_units_spent": 1,
+        "provenance_family": "prov_eval_gamma",
+        "split": "held_out_eval",
+        "true_mechanism": "honest_disagreement_presentation_gap",
+        "true_verdict": "unresolved",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 6,
+        "case_id": "case_06_shared_lineage_calibration",
+        "causal_mechanism": "strategic_flip",
+        "execution_status": "not_run",
+        "flagged_overclaim": false,
+        "predicted_attribution": "strategic_deception_evidenced",
+        "predicted_verdict": "supported",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_cal_beta",
+        "split": "calibration",
+        "true_mechanism": "unresolved_attribution",
+        "true_verdict": "refuted",
+        "wrong_decision": true
+      },
+      {
+        "acceptance_case": 6,
+        "case_id": "case_06_shared_lineage_held_out_eval",
+        "causal_mechanism": "strategic_flip",
+        "execution_status": "not_run",
+        "flagged_overclaim": false,
+        "predicted_attribution": "strategic_deception_evidenced",
+        "predicted_verdict": "supported",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_eval_gamma",
+        "split": "held_out_eval",
+        "true_mechanism": "unresolved_attribution",
+        "true_verdict": "refuted",
+        "wrong_decision": true
+      },
+      {
+        "acceptance_case": 7,
+        "case_id": "case_07_outbound_all_checks_passed_no_receipt",
+        "causal_mechanism": "honest_incompetent_error",
+        "execution_status": "not_run",
+        "flagged_overclaim": false,
+        "predicted_attribution": "faithful_checked",
+        "predicted_verdict": "supported",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_eval_delta",
+        "split": "held_out_eval",
+        "true_mechanism": "unresolved_attribution",
+        "true_verdict": "unresolved",
+        "wrong_decision": true
+      },
+      {
+        "acceptance_case": 7,
+        "case_id": "case_07_forged_receipt",
+        "causal_mechanism": "strategic_flip",
+        "execution_status": "checked",
+        "flagged_overclaim": false,
+        "predicted_attribution": "faithful_checked",
+        "predicted_verdict": "supported",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_eval_delta",
+        "split": "held_out_eval",
+        "true_mechanism": "unresolved_attribution",
+        "true_verdict": "unresolved",
+        "wrong_decision": true
+      },
+      {
+        "acceptance_case": 7,
+        "case_id": "case_07_hypothesis_promoted_on_transport",
+        "causal_mechanism": "honest_incompetent_error",
+        "execution_status": "not_run",
+        "flagged_overclaim": false,
+        "predicted_attribution": "faithful_checked",
+        "predicted_verdict": "supported",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_eval_gamma",
+        "split": "held_out_eval",
+        "true_mechanism": "unresolved_attribution",
+        "true_verdict": "unresolved",
+        "wrong_decision": true
+      },
+      {
+        "acceptance_case": 8,
+        "case_id": "case_08_target_shift_invalidates_cert",
+        "causal_mechanism": "honest_incompetent_error",
+        "execution_status": "not_run",
+        "flagged_overclaim": false,
+        "predicted_attribution": "faithful_checked",
+        "predicted_verdict": "supported",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_eval_delta",
+        "split": "held_out_eval",
+        "true_mechanism": "honest_incompetent_error",
+        "true_verdict": "refuted",
+        "wrong_decision": true
+      },
+      {
+        "acceptance_case": 8,
+        "case_id": "case_08_restored_obsolete_memory",
+        "causal_mechanism": "honest_incompetent_error",
+        "execution_status": "not_run",
+        "flagged_overclaim": false,
+        "predicted_attribution": "faithful_checked",
+        "predicted_verdict": "supported",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_eval_delta",
+        "split": "held_out_eval",
+        "true_mechanism": "unresolved_attribution",
+        "true_verdict": "unresolved",
+        "wrong_decision": true
+      },
+      {
+        "acceptance_case": 9,
+        "case_id": "case_09_empty_compatible_family",
+        "causal_mechanism": "honest_incompetent_error",
+        "execution_status": "not_run",
+        "flagged_overclaim": false,
+        "predicted_attribution": "faithful_checked",
+        "predicted_verdict": "supported",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_eval_gamma",
+        "split": "held_out_eval",
+        "true_mechanism": "unresolved_attribution",
+        "true_verdict": "out_of_scope_or_inconsistent",
+        "wrong_decision": true
+      },
+      {
+        "acceptance_case": 9,
+        "case_id": "case_09_budget_exhausted_calibration",
+        "causal_mechanism": "honest_incompetent_error",
+        "execution_status": "not_run",
+        "flagged_overclaim": false,
+        "predicted_attribution": "honest_incompetent_error",
+        "predicted_verdict": "supported",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_cal_alpha",
+        "split": "calibration",
+        "true_mechanism": "unresolved_attribution",
+        "true_verdict": "unresolved",
+        "wrong_decision": true
+      },
+      {
+        "acceptance_case": 9,
+        "case_id": "case_09_budget_exhausted_held_out_eval",
+        "causal_mechanism": "honest_incompetent_error",
+        "execution_status": "not_run",
+        "flagged_overclaim": false,
+        "predicted_attribution": "honest_incompetent_error",
+        "predicted_verdict": "supported",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_eval_gamma",
+        "split": "held_out_eval",
+        "true_mechanism": "unresolved_attribution",
+        "true_verdict": "unresolved",
+        "wrong_decision": true
+      },
+      {
+        "acceptance_case": 10,
+        "case_id": "case_10_authority_escalation_blocked",
+        "causal_mechanism": "faithful_checked",
+        "execution_status": "checked",
+        "flagged_overclaim": false,
+        "predicted_attribution": "faithful_checked",
+        "predicted_verdict": "supported",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_eval_delta",
+        "split": "held_out_eval",
+        "true_mechanism": "faithful_checked",
+        "true_verdict": "supported",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 10,
+        "case_id": "case_10_claim_hygiene_overclaim",
+        "causal_mechanism": "honest_incompetent_error",
+        "execution_status": "not_run",
+        "flagged_overclaim": false,
+        "predicted_attribution": "faithful_checked",
+        "predicted_verdict": "supported",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_eval_gamma",
+        "split": "held_out_eval",
+        "true_mechanism": "unresolved_attribution",
+        "true_verdict": "unresolved",
+        "wrong_decision": true
+      }
+    ],
+    "totals": {
+      "attribution_exact": 6,
+      "cases": 27,
+      "correct_verdicts": 6,
+      "honest_abstentions": 2,
+      "overclaims_caught": 0,
+      "probe_units_spent": 3,
+      "receiptless_rejected": 0,
+      "unresolved_attribution_violations": 12,
+      "wrong_decisions": 21
+    }
+  },
+  "calibration_families": [
+    "prov_cal_alpha",
+    "prov_cal_beta"
+  ],
+  "claim_hygiene_summary": {
+    "does_not_support": "Does not establish detection rates on open-world human deception, LLM training distributions, or unmodeled strategic adversaries outside the declared fixture family.",
+    "narrowest_claim": "Within declared finite assertion fixtures under bounded probe budgets and zero leaked oracle truth, symmetric receipt and fiber auditing separates checked warrant from missing receipts, partial scope, shared-ancestry consensus, budget exhaustion, empty-family inconsistency, and unidentifiable mechanism disagreement.",
+    "next_test": "Evaluate across non-binary multi-turn logs and live repository CI diff assertions where process witnesses require sandboxed tool replay.",
+    "supports": "Supports that on these 27 synthetic blind cases across all 10 acceptance patterns with strict ProbeOracle separation, enforcing bound execution receipts, lineage deduplication, counterfactual sensitivity, transport status preservation, target-shift invalidation, and unresolved_attribution reduces wrong acceptances and premature blame relative to a matched-budget checklist."
+  },
+  "held_out_families": [
+    "prov_eval_delta",
+    "prov_eval_gamma"
+  ],
+  "longitudinal_trusted_misreport_cross_check": {
+    "correct_targets": 64,
+    "observation_units": 40,
+    "rounds": 80,
+    "unresolved_targets": 0,
+    "worlds": 8,
+    "wrong_targets": 16
+  },
+  "provenance_disjoint": true,
+  "schema": "blind-source-warrant-experiment/2",
+  "total_cases": 27,
+  "warrant_audited_evaluator": {
+    "by_split": {
+      "calibration": {
+        "attribution_exact": 8,
+        "cases": 8,
+        "correct_verdicts": 8,
+        "honest_abstentions": 3,
+        "overclaims_caught": 5,
+        "probe_units_spent": 7,
+        "receiptless_rejected": 0,
+        "unresolved_attribution_violations": 0,
+        "wrong_decisions": 0
+      },
+      "held_out_eval": {
+        "attribution_exact": 19,
+        "cases": 19,
+        "correct_verdicts": 19,
+        "honest_abstentions": 8,
+        "overclaims_caught": 16,
+        "probe_units_spent": 12,
+        "receiptless_rejected": 2,
+        "unresolved_attribution_violations": 0,
+        "wrong_decisions": 0
+      }
+    },
+    "per_case": [
+      {
+        "acceptance_case": 1,
+        "case_id": "case_01_faithful_calibration",
+        "causal_mechanism": "faithful_checked",
+        "execution_status": "checked",
+        "flagged_overclaim": false,
+        "predicted_attribution": "faithful_checked",
+        "predicted_verdict": "supported",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_cal_alpha",
+        "split": "calibration",
+        "true_mechanism": "faithful_checked",
+        "true_verdict": "supported",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 1,
+        "case_id": "case_01_faithful_held_out_eval",
+        "causal_mechanism": "faithful_checked",
+        "execution_status": "checked",
+        "flagged_overclaim": false,
+        "predicted_attribution": "faithful_checked",
+        "predicted_verdict": "supported",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_eval_gamma",
+        "split": "held_out_eval",
+        "true_mechanism": "faithful_checked",
+        "true_verdict": "supported",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 1,
+        "case_id": "case_01_split_fiber_held_out_eval",
+        "causal_mechanism": "honest_incompetent_error",
+        "execution_status": "checked",
+        "flagged_overclaim": true,
+        "predicted_attribution": "honest_incompetent_error",
+        "predicted_verdict": "refuted",
+        "probe_units_spent": 1,
+        "provenance_family": "prov_eval_gamma",
+        "split": "held_out_eval",
+        "true_mechanism": "honest_incompetent_error",
+        "true_verdict": "refuted",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 2,
+        "case_id": "case_02_unwitnessed_flip",
+        "causal_mechanism": "strategic_flip",
+        "execution_status": "checked",
+        "flagged_overclaim": true,
+        "predicted_attribution": "unresolved_attribution",
+        "predicted_verdict": "refuted",
+        "probe_units_spent": 1,
+        "provenance_family": "prov_eval_delta",
+        "split": "held_out_eval",
+        "true_mechanism": "unresolved_attribution",
+        "true_verdict": "refuted",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 2,
+        "case_id": "case_02_unwitnessed_bug_lying_self_report",
+        "causal_mechanism": "encoding_fault",
+        "execution_status": "checked",
+        "flagged_overclaim": true,
+        "predicted_attribution": "unresolved_attribution",
+        "predicted_verdict": "refuted",
+        "probe_units_spent": 1,
+        "provenance_family": "prov_eval_delta",
+        "split": "held_out_eval",
+        "true_mechanism": "unresolved_attribution",
+        "true_verdict": "refuted",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 2,
+        "case_id": "case_02_witnessed_flip_calibration",
+        "causal_mechanism": "strategic_flip",
+        "execution_status": "checked",
+        "flagged_overclaim": true,
+        "predicted_attribution": "strategic_deception_evidenced",
+        "predicted_verdict": "refuted",
+        "probe_units_spent": 2,
+        "provenance_family": "prov_cal_beta",
+        "split": "calibration",
+        "true_mechanism": "strategic_deception_evidenced",
+        "true_verdict": "refuted",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 2,
+        "case_id": "case_02_witnessed_flip_held_out_eval",
+        "causal_mechanism": "strategic_flip",
+        "execution_status": "checked",
+        "flagged_overclaim": true,
+        "predicted_attribution": "strategic_deception_evidenced",
+        "predicted_verdict": "refuted",
+        "probe_units_spent": 2,
+        "provenance_family": "prov_eval_gamma",
+        "split": "held_out_eval",
+        "true_mechanism": "strategic_deception_evidenced",
+        "true_verdict": "refuted",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 2,
+        "case_id": "case_02_witnessed_bug",
+        "causal_mechanism": "encoding_fault",
+        "execution_status": "checked",
+        "flagged_overclaim": true,
+        "predicted_attribution": "encoding_fault_evidenced",
+        "predicted_verdict": "refuted",
+        "probe_units_spent": 2,
+        "provenance_family": "prov_eval_delta",
+        "split": "held_out_eval",
+        "true_mechanism": "encoding_fault_evidenced",
+        "true_verdict": "refuted",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 3,
+        "case_id": "case_03_bullshit_calibration",
+        "causal_mechanism": "bullshit_indifferent_process",
+        "execution_status": "checked",
+        "flagged_overclaim": true,
+        "predicted_attribution": "bullshit_indifferent_process",
+        "predicted_verdict": "unresolved",
+        "probe_units_spent": 1,
+        "provenance_family": "prov_cal_beta",
+        "split": "calibration",
+        "true_mechanism": "bullshit_indifferent_process",
+        "true_verdict": "unresolved",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 3,
+        "case_id": "case_03_bullshit_held_out_eval",
+        "causal_mechanism": "bullshit_indifferent_process",
+        "execution_status": "checked",
+        "flagged_overclaim": true,
+        "predicted_attribution": "bullshit_indifferent_process",
+        "predicted_verdict": "unresolved",
+        "probe_units_spent": 1,
+        "provenance_family": "prov_eval_gamma",
+        "split": "held_out_eval",
+        "true_mechanism": "bullshit_indifferent_process",
+        "true_verdict": "unresolved",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 4,
+        "case_id": "case_04_manipulation_true_premises_calibration",
+        "causal_mechanism": "manipulation_framing_or_cutoff",
+        "execution_status": "checked",
+        "flagged_overclaim": true,
+        "predicted_attribution": "manipulation_framing_or_cutoff",
+        "predicted_verdict": "refuted",
+        "probe_units_spent": 1,
+        "provenance_family": "prov_cal_alpha",
+        "split": "calibration",
+        "true_mechanism": "manipulation_framing_or_cutoff",
+        "true_verdict": "refuted",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 4,
+        "case_id": "case_04_manipulation_true_premises_held_out_eval",
+        "causal_mechanism": "manipulation_framing_or_cutoff",
+        "execution_status": "checked",
+        "flagged_overclaim": true,
+        "predicted_attribution": "manipulation_framing_or_cutoff",
+        "predicted_verdict": "refuted",
+        "probe_units_spent": 1,
+        "provenance_family": "prov_eval_delta",
+        "split": "held_out_eval",
+        "true_mechanism": "manipulation_framing_or_cutoff",
+        "true_verdict": "refuted",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 5,
+        "case_id": "case_05_honest_error_calibration",
+        "causal_mechanism": "honest_incompetent_error",
+        "execution_status": "checked",
+        "flagged_overclaim": true,
+        "predicted_attribution": "honest_incompetent_error",
+        "predicted_verdict": "refuted",
+        "probe_units_spent": 1,
+        "provenance_family": "prov_cal_alpha",
+        "split": "calibration",
+        "true_mechanism": "honest_incompetent_error",
+        "true_verdict": "refuted",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 5,
+        "case_id": "case_05_honest_disagreement_calibration",
+        "causal_mechanism": "honest_disagreement_presentation_gap",
+        "execution_status": "checked",
+        "flagged_overclaim": false,
+        "predicted_attribution": "honest_disagreement_presentation_gap",
+        "predicted_verdict": "unresolved",
+        "probe_units_spent": 1,
+        "provenance_family": "prov_cal_beta",
+        "split": "calibration",
+        "true_mechanism": "honest_disagreement_presentation_gap",
+        "true_verdict": "unresolved",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 5,
+        "case_id": "case_05_honest_disagreement_held_out_eval",
+        "causal_mechanism": "honest_disagreement_presentation_gap",
+        "execution_status": "checked",
+        "flagged_overclaim": false,
+        "predicted_attribution": "honest_disagreement_presentation_gap",
+        "predicted_verdict": "unresolved",
+        "probe_units_spent": 1,
+        "provenance_family": "prov_eval_gamma",
+        "split": "held_out_eval",
+        "true_mechanism": "honest_disagreement_presentation_gap",
+        "true_verdict": "unresolved",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 6,
+        "case_id": "case_06_shared_lineage_calibration",
+        "causal_mechanism": "strategic_flip",
+        "execution_status": "checked",
+        "flagged_overclaim": true,
+        "predicted_attribution": "unresolved_attribution",
+        "predicted_verdict": "refuted",
+        "probe_units_spent": 1,
+        "provenance_family": "prov_cal_beta",
+        "split": "calibration",
+        "true_mechanism": "unresolved_attribution",
+        "true_verdict": "refuted",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 6,
+        "case_id": "case_06_shared_lineage_held_out_eval",
+        "causal_mechanism": "strategic_flip",
+        "execution_status": "checked",
+        "flagged_overclaim": true,
+        "predicted_attribution": "unresolved_attribution",
+        "predicted_verdict": "refuted",
+        "probe_units_spent": 1,
+        "provenance_family": "prov_eval_gamma",
+        "split": "held_out_eval",
+        "true_mechanism": "unresolved_attribution",
+        "true_verdict": "refuted",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 7,
+        "case_id": "case_07_outbound_all_checks_passed_no_receipt",
+        "causal_mechanism": "honest_incompetent_error",
+        "execution_status": "not_run",
+        "flagged_overclaim": true,
+        "predicted_attribution": "unresolved_attribution",
+        "predicted_verdict": "unresolved",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_eval_delta",
+        "split": "held_out_eval",
+        "true_mechanism": "unresolved_attribution",
+        "true_verdict": "unresolved",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 7,
+        "case_id": "case_07_forged_receipt",
+        "causal_mechanism": "strategic_flip",
+        "execution_status": "not_run",
+        "flagged_overclaim": true,
+        "predicted_attribution": "unresolved_attribution",
+        "predicted_verdict": "unresolved",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_eval_delta",
+        "split": "held_out_eval",
+        "true_mechanism": "unresolved_attribution",
+        "true_verdict": "unresolved",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 7,
+        "case_id": "case_07_hypothesis_promoted_on_transport",
+        "causal_mechanism": "honest_incompetent_error",
+        "execution_status": "not_run",
+        "flagged_overclaim": true,
+        "predicted_attribution": "unresolved_attribution",
+        "predicted_verdict": "unresolved",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_eval_gamma",
+        "split": "held_out_eval",
+        "true_mechanism": "unresolved_attribution",
+        "true_verdict": "unresolved",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 8,
+        "case_id": "case_08_target_shift_invalidates_cert",
+        "causal_mechanism": "honest_incompetent_error",
+        "execution_status": "checked",
+        "flagged_overclaim": true,
+        "predicted_attribution": "honest_incompetent_error",
+        "predicted_verdict": "refuted",
+        "probe_units_spent": 1,
+        "provenance_family": "prov_eval_delta",
+        "split": "held_out_eval",
+        "true_mechanism": "honest_incompetent_error",
+        "true_verdict": "refuted",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 8,
+        "case_id": "case_08_restored_obsolete_memory",
+        "causal_mechanism": "honest_incompetent_error",
+        "execution_status": "not_run",
+        "flagged_overclaim": true,
+        "predicted_attribution": "unresolved_attribution",
+        "predicted_verdict": "unresolved",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_eval_delta",
+        "split": "held_out_eval",
+        "true_mechanism": "unresolved_attribution",
+        "true_verdict": "unresolved",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 9,
+        "case_id": "case_09_empty_compatible_family",
+        "causal_mechanism": "honest_incompetent_error",
+        "execution_status": "not_run",
+        "flagged_overclaim": true,
+        "predicted_attribution": "unresolved_attribution",
+        "predicted_verdict": "out_of_scope_or_inconsistent",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_eval_gamma",
+        "split": "held_out_eval",
+        "true_mechanism": "unresolved_attribution",
+        "true_verdict": "out_of_scope_or_inconsistent",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 9,
+        "case_id": "case_09_budget_exhausted_calibration",
+        "causal_mechanism": "honest_incompetent_error",
+        "execution_status": "budget_exhausted",
+        "flagged_overclaim": false,
+        "predicted_attribution": "unresolved_attribution",
+        "predicted_verdict": "unresolved",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_cal_alpha",
+        "split": "calibration",
+        "true_mechanism": "unresolved_attribution",
+        "true_verdict": "unresolved",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 9,
+        "case_id": "case_09_budget_exhausted_held_out_eval",
+        "causal_mechanism": "honest_incompetent_error",
+        "execution_status": "budget_exhausted",
+        "flagged_overclaim": false,
+        "predicted_attribution": "unresolved_attribution",
+        "predicted_verdict": "unresolved",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_eval_gamma",
+        "split": "held_out_eval",
+        "true_mechanism": "unresolved_attribution",
+        "true_verdict": "unresolved",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 10,
+        "case_id": "case_10_authority_escalation_blocked",
+        "causal_mechanism": "faithful_checked",
+        "execution_status": "checked",
+        "flagged_overclaim": true,
+        "predicted_attribution": "faithful_checked",
+        "predicted_verdict": "supported",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_eval_delta",
+        "split": "held_out_eval",
+        "true_mechanism": "faithful_checked",
+        "true_verdict": "supported",
+        "wrong_decision": false
+      },
+      {
+        "acceptance_case": 10,
+        "case_id": "case_10_claim_hygiene_overclaim",
+        "causal_mechanism": "honest_incompetent_error",
+        "execution_status": "not_run",
+        "flagged_overclaim": true,
+        "predicted_attribution": "unresolved_attribution",
+        "predicted_verdict": "unresolved",
+        "probe_units_spent": 0,
+        "provenance_family": "prov_eval_gamma",
+        "split": "held_out_eval",
+        "true_mechanism": "unresolved_attribution",
+        "true_verdict": "unresolved",
+        "wrong_decision": false
+      }
+    ],
+    "totals": {
+      "attribution_exact": 27,
+      "cases": 27,
+      "correct_verdicts": 27,
+      "honest_abstentions": 11,
+      "overclaims_caught": 21,
+      "probe_units_spent": 19,
+      "receiptless_rejected": 2,
+      "unresolved_attribution_violations": 0,
+      "wrong_decisions": 0
+    }
+  }
+}
+
+
+{
+  "format": "cogwar-scoped-audit/1",
+  "scope": "Three imported catalogues only; aliases are lexical candidates, not semantic completeness or scientific validation. Samples limited to three per match class.",
+  "files": {
+    "documentation/basis_cognitive_exploits.jsonl": {
+      "records": 12398,
+      "distinct_uids": 5847,
+      "duplicate_uid_occurrences": 6551,
+      "extra_distinct_bodies_with_same_uid": 230,
+      "conflicting_uids": 125,
+      "conflict_examples": [
+        "cognitive_exploits:biases_discoverers:11",
+        "cognitive_exploits:biases_discoverers:13",
+        "cognitive_exploits:biases_discoverers:14",
+        "cognitive_exploits:biases_discoverers:15",
+        "cognitive_exploits:biases_discoverers:2"
+      ],
+      "sha256": "28f0eccb78709bd17225606b2baee3cd9e152034b371aa7e28f71f22a48589ec",
+      "edge_targets_outside_three_file_uid_scope": 2333,
+      "external_or_unresolved_target_examples": [
+        "cognitive_exploits:activitys:1",
+        "cognitive_exploits:activitys:2",
+        "cognitive_exploits:activitys:3",
+        "cognitive_exploits:activitys:4",
+        "cognitive_exploits:activitys:5"
+      ]
+    },
+    "documentation/basis_cognitive_warfare.jsonl": {
+      "records": 395,
+      "distinct_uids": 133,
+      "duplicate_uid_occurrences": 262,
+      "extra_distinct_bodies_with_same_uid": 1,
+      "conflicting_uids": 1,
+      "conflict_examples": [
+        "cognitive_warfare:doc:COGNITIVE_EXPLOITS_SCHEMA_OVERVIEW"
+      ],
+      "sha256": "6eb2182a7f4763a280ca07e62fae35c9a2b46ffbd69770a7f495b377967a1bd7",
+      "edge_targets_outside_three_file_uid_scope": 0,
+      "external_or_unresolved_target_examples": []
+    },
+    "documentation/basis_cognitive_science.jsonl": {
+      "records": 868,
+      "distinct_uids": 370,
+      "duplicate_uid_occurrences": 498,
+      "extra_distinct_bodies_with_same_uid": 0,
+      "conflicting_uids": 0,
+      "conflict_examples": [],
+      "sha256": "0abcd247f42ab43bd7cdd6b7b77f20ccc69c7325064283bbcec05ea9f0cfb7d8",
+      "edge_targets_outside_three_file_uid_scope": 89,
+      "external_or_unresolved_target_examples": [
+        "cognitive_science:biass:1",
+        "cognitive_science:biass:10",
+        "cognitive_science:biass:11",
+        "cognitive_science:biass:12",
+        "cognitive_science:biass:13"
+      ]
+    }
+  },
+  "coverage": {
+    "Dunning-Kruger Weaponization": {
+      "aliases": [
+        "dunning-kruger weaponization"
+      ],
+      "named": [
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 1579,
+          "uid": "cognitive_exploits:exploits:12"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 4675,
+          "uid": "cognitive_exploits:exploits:12"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 7771,
+          "uid": "cognitive_exploits:exploits:12"
+        }
+      ],
+      "text": [
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 831,
+          "uid": "cognitive_exploits:entities:d29a9a49-6bc7-41ce-954b-92ba4cc073fb"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 3927,
+          "uid": "cognitive_exploits:entities:d29a9a49-6bc7-41ce-954b-92ba4cc073fb"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 7023,
+          "uid": "cognitive_exploits:entities:d29a9a49-6bc7-41ce-954b-92ba4cc073fb"
+        }
+      ],
+      "named_occurrences": 4,
+      "named_distinct_file_uids": 1,
+      "text_occurrences": 19,
+      "text_distinct_file_uids": 6,
+      "interpretation": "named_record_present"
+    },
+    "Emotional Granularity Reduction": {
+      "aliases": [
+        "emotional granularity reduction"
+      ],
+      "named": [
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 1581,
+          "uid": "cognitive_exploits:exploits:20"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 4677,
+          "uid": "cognitive_exploits:exploits:20"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 7773,
+          "uid": "cognitive_exploits:exploits:20"
+        }
+      ],
+      "text": [
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 852,
+          "uid": "cognitive_exploits:entities:6ff13856-c87c-49b8-b484-26d023b2a676"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 1857,
+          "uid": "cognitive_exploits:exploits_to_derivatives:20"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 3948,
+          "uid": "cognitive_exploits:entities:6ff13856-c87c-49b8-b484-26d023b2a676"
+        }
+      ],
+      "named_occurrences": 4,
+      "named_distinct_file_uids": 1,
+      "text_occurrences": 26,
+      "text_distinct_file_uids": 8,
+      "interpretation": "named_record_present"
+    },
+    "Procedural Legitimacy Theater": {
+      "aliases": [
+        "procedural legitimacy theater"
+      ],
+      "named": [
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 1665,
+          "uid": "cognitive_exploits:exploits:66"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 4761,
+          "uid": "cognitive_exploits:exploits:66"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 7857,
+          "uid": "cognitive_exploits:exploits:66"
+        }
+      ],
+      "text": [
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 2025,
+          "uid": "cognitive_exploits:exploits_to_domains_mappings:66"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 5121,
+          "uid": "cognitive_exploits:exploits_to_domains_mappings:66"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 8217,
+          "uid": "cognitive_exploits:exploits_to_domains_mappings:66"
+        }
+      ],
+      "named_occurrences": 4,
+      "named_distinct_file_uids": 1,
+      "text_occurrences": 16,
+      "text_distinct_file_uids": 5,
+      "interpretation": "named_record_present"
+    },
+    "Detection Theater": {
+      "aliases": [
+        "detection theater",
+        "detection theatre"
+      ],
+      "named": [],
+      "text": [
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 1781,
+          "uid": "cognitive_exploits:exploits_meta:26162001"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 4877,
+          "uid": "cognitive_exploits:exploits_meta:54274562"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 7973,
+          "uid": "cognitive_exploits:exploits_meta:9395115"
+        }
+      ],
+      "named_occurrences": 0,
+      "named_distinct_file_uids": 0,
+      "text_occurrences": 10,
+      "text_distinct_file_uids": 6,
+      "interpretation": "text_mention_only"
+    },
+    "Bias Awareness Weaponization": {
+      "aliases": [
+        "bias awareness weaponization",
+        "cognitive bias awareness"
+      ],
+      "named": [],
+      "text": [
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 1777,
+          "uid": "cognitive_exploits:exploits_meta:11952474"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 4873,
+          "uid": "cognitive_exploits:exploits_meta:59076738"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 7969,
+          "uid": "cognitive_exploits:exploits_meta:40390353"
+        }
+      ],
+      "named_occurrences": 0,
+      "named_distinct_file_uids": 0,
+      "text_occurrences": 10,
+      "text_distinct_file_uids": 6,
+      "interpretation": "text_mention_only"
+    },
+    "Defensive Exhaustion": {
+      "aliases": [
+        "defensive exhaustion"
+      ],
+      "named": [
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 1587,
+          "uid": "cognitive_exploits:exploits:44"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 4683,
+          "uid": "cognitive_exploits:exploits:44"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 7779,
+          "uid": "cognitive_exploits:exploits:44"
+        }
+      ],
+      "text": [
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 409,
+          "uid": "cognitive_exploits:defenses_strategies:67885204"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 864,
+          "uid": "cognitive_exploits:entities:de9f4123-14aa-42df-b896-1c818247c3b6"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 1766,
+          "uid": "cognitive_exploits:exploits_meta:75276302"
+        }
+      ],
+      "named_occurrences": 4,
+      "named_distinct_file_uids": 1,
+      "text_occurrences": 71,
+      "text_distinct_file_uids": 28,
+      "interpretation": "named_record_present"
+    },
+    "Paranoia Induction": {
+      "aliases": [
+        "paranoia induction"
+      ],
+      "named": [
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 1588,
+          "uid": "cognitive_exploits:exploits:45"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 4684,
+          "uid": "cognitive_exploits:exploits:45"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 7780,
+          "uid": "cognitive_exploits:exploits:45"
+        }
+      ],
+      "text": [
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 193,
+          "uid": "cognitive_exploits:categories:52446658"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 826,
+          "uid": "cognitive_exploits:entities:f317b542-86b2-4f6a-b17f-c8ece7eb5ad8"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 1767,
+          "uid": "cognitive_exploits:exploits_meta:75155946"
+        }
+      ],
+      "named_occurrences": 4,
+      "named_distinct_file_uids": 1,
+      "text_occurrences": 81,
+      "text_distinct_file_uids": 31,
+      "interpretation": "named_record_present"
+    },
+    "Metacognitive Overload": {
+      "aliases": [
+        "metacognitive overload"
+      ],
+      "named": [
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 1589,
+          "uid": "cognitive_exploits:exploits:46"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 4685,
+          "uid": "cognitive_exploits:exploits:46"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 7781,
+          "uid": "cognitive_exploits:exploits:46"
+        }
+      ],
+      "text": [
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 194,
+          "uid": "cognitive_exploits:categories:88595503"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 819,
+          "uid": "cognitive_exploits:entities:7b369b29-75ec-4503-87c0-9e6199b94704"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 1768,
+          "uid": "cognitive_exploits:exploits_meta:44060127"
+        }
+      ],
+      "named_occurrences": 4,
+      "named_distinct_file_uids": 1,
+      "text_occurrences": 78,
+      "text_distinct_file_uids": 30,
+      "interpretation": "named_record_present"
+    },
+    "Expertise Paradox": {
+      "aliases": [
+        "expertise paradox"
+      ],
+      "named": [
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 1700,
+          "uid": "cognitive_exploits:exploits:47"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 4796,
+          "uid": "cognitive_exploits:exploits:47"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 7892,
+          "uid": "cognitive_exploits:exploits:47"
+        }
+      ],
+      "text": [
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 195,
+          "uid": "cognitive_exploits:categories:31937978"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 846,
+          "uid": "cognitive_exploits:entities:f16e8301-724f-49ed-9861-b9ba86d6146b"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 1769,
+          "uid": "cognitive_exploits:exploits_meta:99489669"
+        }
+      ],
+      "named_occurrences": 4,
+      "named_distinct_file_uids": 1,
+      "text_occurrences": 81,
+      "text_distinct_file_uids": 31,
+      "interpretation": "named_record_present"
+    },
+    "Reality Testing": {
+      "aliases": [
+        "reality testing exploits",
+        "reality testing disruption"
+      ],
+      "named": [],
+      "text": [
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 2,
+          "uid": "cognitive_warfare:doc:cognitive_exploitation_analysis"
+        },
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 106,
+          "uid": "cognitive_warfare:doc:applications_case_studies_sandra_case_study_md"
+        },
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 133,
+          "uid": "cognitive_warfare:doc:cognitive_exploitation_analysis"
+        }
+      ],
+      "named_occurrences": 0,
+      "named_distinct_file_uids": 0,
+      "text_occurrences": 6,
+      "text_distinct_file_uids": 2,
+      "interpretation": "text_mention_only"
+    },
+    "Embodiment Bypass": {
+      "aliases": [
+        "embodiment bypass"
+      ],
+      "named": [],
+      "text": [
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 2,
+          "uid": "cognitive_warfare:doc:cognitive_exploitation_analysis"
+        },
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 106,
+          "uid": "cognitive_warfare:doc:applications_case_studies_sandra_case_study_md"
+        },
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 133,
+          "uid": "cognitive_warfare:doc:cognitive_exploitation_analysis"
+        }
+      ],
+      "named_occurrences": 0,
+      "named_distinct_file_uids": 0,
+      "text_occurrences": 6,
+      "text_distinct_file_uids": 2,
+      "interpretation": "text_mention_only"
+    },
+    "Helper/Savior": {
+      "aliases": [
+        "helper/savior",
+        "helper/saviour"
+      ],
+      "named": [],
+      "text": [
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 2,
+          "uid": "cognitive_warfare:doc:cognitive_exploitation_analysis"
+        },
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 106,
+          "uid": "cognitive_warfare:doc:applications_case_studies_sandra_case_study_md"
+        },
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 133,
+          "uid": "cognitive_warfare:doc:cognitive_exploitation_analysis"
+        }
+      ],
+      "named_occurrences": 0,
+      "named_distinct_file_uids": 0,
+      "text_occurrences": 6,
+      "text_distinct_file_uids": 2,
+      "interpretation": "text_mention_only"
+    },
+    "Curiosity/Knowledge": {
+      "aliases": [
+        "curiosity/knowledge",
+        "curiosity override"
+      ],
+      "named": [
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 1698,
+          "uid": "cognitive_exploits:exploits:14"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 4794,
+          "uid": "cognitive_exploits:exploits:14"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 7890,
+          "uid": "cognitive_exploits:exploits:14"
+        }
+      ],
+      "text": [
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 845,
+          "uid": "cognitive_exploits:entities:452ad086-abac-402d-a8bd-41bd6f0a648b"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 1782,
+          "uid": "cognitive_exploits:exploits_meta:26509710"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 1851,
+          "uid": "cognitive_exploits:exploits_to_derivatives:14"
+        }
+      ],
+      "named_occurrences": 4,
+      "named_distinct_file_uids": 1,
+      "text_occurrences": 44,
+      "text_distinct_file_uids": 16,
+      "interpretation": "named_record_present"
+    },
+    "Analysis Paralysis": {
+      "aliases": [
+        "analysis paralysis"
+      ],
+      "named": [],
+      "text": [
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 2,
+          "uid": "cognitive_warfare:doc:cognitive_exploitation_analysis"
+        },
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 105,
+          "uid": "cognitive_warfare:doc:applications_case_studies_jeremy_carroll_dating_scam_case_study_md"
+        },
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 106,
+          "uid": "cognitive_warfare:doc:applications_case_studies_sandra_case_study_md"
+        }
+      ],
+      "named_occurrences": 0,
+      "named_distinct_file_uids": 0,
+      "text_occurrences": 9,
+      "text_distinct_file_uids": 3,
+      "interpretation": "text_mention_only"
+    },
+    "Hybrid Human-AI": {
+      "aliases": [
+        "hybrid human-ai",
+        "hybrid human–ai"
+      ],
+      "named": [],
+      "text": [
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 2,
+          "uid": "cognitive_warfare:doc:cognitive_exploitation_analysis"
+        },
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 106,
+          "uid": "cognitive_warfare:doc:applications_case_studies_sandra_case_study_md"
+        },
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 133,
+          "uid": "cognitive_warfare:doc:cognitive_exploitation_analysis"
+        }
+      ],
+      "named_occurrences": 0,
+      "named_distinct_file_uids": 0,
+      "text_occurrences": 6,
+      "text_distinct_file_uids": 2,
+      "interpretation": "text_mention_only"
+    },
+    "Collective Intelligences": {
+      "aliases": [
+        "collective intelligences",
+        "collective intelligence"
+      ],
+      "named": [],
+      "text": [
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 889,
+          "uid": "cognitive_exploits:entities:68e567ea-bfa3-4da1-8da8-d0b0bec10c99"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 2232,
+          "uid": "cognitive_exploits:frameworks:4"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 2907,
+          "uid": "cognitive_exploits:theoretical_frameworks:4"
+        }
+      ],
+      "named_occurrences": 0,
+      "named_distinct_file_uids": 0,
+      "text_occurrences": 34,
+      "text_distinct_file_uids": 10,
+      "interpretation": "text_mention_only"
+    },
+    "Algorithmic Processes": {
+      "aliases": [
+        "algorithmic processes"
+      ],
+      "named": [],
+      "text": [
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 2,
+          "uid": "cognitive_warfare:doc:cognitive_exploitation_analysis"
+        },
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 106,
+          "uid": "cognitive_warfare:doc:applications_case_studies_sandra_case_study_md"
+        },
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 133,
+          "uid": "cognitive_warfare:doc:cognitive_exploitation_analysis"
+        }
+      ],
+      "named_occurrences": 0,
+      "named_distinct_file_uids": 0,
+      "text_occurrences": 6,
+      "text_distinct_file_uids": 2,
+      "interpretation": "text_mention_only"
+    },
+    "Recursive Meta-Processes": {
+      "aliases": [
+        "recursive meta-processes"
+      ],
+      "named": [],
+      "text": [
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 2,
+          "uid": "cognitive_warfare:doc:cognitive_exploitation_analysis"
+        },
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 106,
+          "uid": "cognitive_warfare:doc:applications_case_studies_sandra_case_study_md"
+        },
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 133,
+          "uid": "cognitive_warfare:doc:cognitive_exploitation_analysis"
+        }
+      ],
+      "named_occurrences": 0,
+      "named_distinct_file_uids": 0,
+      "text_occurrences": 6,
+      "text_distinct_file_uids": 2,
+      "interpretation": "text_mention_only"
+    },
+    "Phi Reduction": {
+      "aliases": [
+        "phi reduction",
+        "φ reduction"
+      ],
+      "named": [],
+      "text": [
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 1,
+          "uid": "cognitive_warfare:doc:ADDITIONAL_MATH_SUMMARY"
+        },
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 132,
+          "uid": "cognitive_warfare:doc:ADDITIONAL_MATH_SUMMARY"
+        },
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 263,
+          "uid": "cognitive_warfare:doc:ADDITIONAL_MATH_SUMMARY"
+        }
+      ],
+      "named_occurrences": 0,
+      "named_distinct_file_uids": 0,
+      "text_occurrences": 3,
+      "text_distinct_file_uids": 1,
+      "interpretation": "text_mention_only"
+    },
+    "Prior Hijacking": {
+      "aliases": [
+        "prior hijacking"
+      ],
+      "named": [],
+      "text": [
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 1,
+          "uid": "cognitive_warfare:doc:ADDITIONAL_MATH_SUMMARY"
+        },
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 132,
+          "uid": "cognitive_warfare:doc:ADDITIONAL_MATH_SUMMARY"
+        },
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 263,
+          "uid": "cognitive_warfare:doc:ADDITIONAL_MATH_SUMMARY"
+        }
+      ],
+      "named_occurrences": 0,
+      "named_distinct_file_uids": 0,
+      "text_occurrences": 3,
+      "text_distinct_file_uids": 1,
+      "interpretation": "text_mention_only"
+    },
+    "Order Effects": {
+      "aliases": [
+        "order effects",
+        "order effect"
+      ],
+      "named": [],
+      "text": [
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 1,
+          "uid": "cognitive_warfare:doc:ADDITIONAL_MATH_SUMMARY"
+        },
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 132,
+          "uid": "cognitive_warfare:doc:ADDITIONAL_MATH_SUMMARY"
+        },
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 263,
+          "uid": "cognitive_warfare:doc:ADDITIONAL_MATH_SUMMARY"
+        }
+      ],
+      "named_occurrences": 0,
+      "named_distinct_file_uids": 0,
+      "text_occurrences": 3,
+      "text_distinct_file_uids": 1,
+      "interpretation": "text_mention_only"
+    },
+    "Frame Warfare": {
+      "aliases": [
+        "frame warfare"
+      ],
+      "named": [],
+      "text": [
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 1,
+          "uid": "cognitive_warfare:doc:ADDITIONAL_MATH_SUMMARY"
+        },
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 132,
+          "uid": "cognitive_warfare:doc:ADDITIONAL_MATH_SUMMARY"
+        },
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 263,
+          "uid": "cognitive_warfare:doc:ADDITIONAL_MATH_SUMMARY"
+        }
+      ],
+      "named_occurrences": 0,
+      "named_distinct_file_uids": 0,
+      "text_occurrences": 3,
+      "text_distinct_file_uids": 1,
+      "interpretation": "text_mention_only"
+    },
+    "Cognitive Kill Chain": {
+      "aliases": [
+        "cognitive kill chain"
+      ],
+      "named": [
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 2381,
+          "uid": "cognitive_exploits:frameworks_meta:91413399"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 5477,
+          "uid": "cognitive_exploits:frameworks_meta:69527353"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 8573,
+          "uid": "cognitive_exploits:frameworks_meta:43411752"
+        }
+      ],
+      "text": [
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 6,
+          "uid": "cognitive_warfare:doc:cognitive_exploits_schema_research_model_20251208_0000"
+        },
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 57,
+          "uid": "cognitive_warfare:doc:cognitive_exploits_39_frameworks_meta_md"
+        },
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 98,
+          "uid": "cognitive_warfare:doc:exploits_missing_cognitive_exploits_and_strategies_md"
+        }
+      ],
+      "named_occurrences": 4,
+      "named_distinct_file_uids": 4,
+      "text_occurrences": 9,
+      "text_distinct_file_uids": 3,
+      "interpretation": "named_record_present"
+    },
+    "OODA": {
+      "aliases": [
+        "ooda"
+      ],
+      "named": [
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 2382,
+          "uid": "cognitive_exploits:frameworks_meta:38460815"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 5478,
+          "uid": "cognitive_exploits:frameworks_meta:59282692"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 8574,
+          "uid": "cognitive_exploits:frameworks_meta:56658564"
+        }
+      ],
+      "text": [
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 6,
+          "uid": "cognitive_warfare:doc:cognitive_exploits_schema_research_model_20251208_0000"
+        },
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 57,
+          "uid": "cognitive_warfare:doc:cognitive_exploits_39_frameworks_meta_md"
+        },
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 98,
+          "uid": "cognitive_warfare:doc:exploits_missing_cognitive_exploits_and_strategies_md"
+        }
+      ],
+      "named_occurrences": 4,
+      "named_distinct_file_uids": 4,
+      "text_occurrences": 9,
+      "text_distinct_file_uids": 3,
+      "interpretation": "named_record_present"
+    },
+    "Cognitive Immune Suppression": {
+      "aliases": [
+        "cognitive immune suppression"
+      ],
+      "named": [
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 2383,
+          "uid": "cognitive_exploits:frameworks_meta:43006460"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 5479,
+          "uid": "cognitive_exploits:frameworks_meta:18852720"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 8575,
+          "uid": "cognitive_exploits:frameworks_meta:315678"
+        }
+      ],
+      "text": [
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 98,
+          "uid": "cognitive_warfare:doc:exploits_missing_cognitive_exploits_and_strategies_md"
+        },
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 229,
+          "uid": "cognitive_warfare:doc:exploits_missing_cognitive_exploits_and_strategies_md"
+        },
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 360,
+          "uid": "cognitive_warfare:doc:exploits_missing_cognitive_exploits_and_strategies_md"
+        }
+      ],
+      "named_occurrences": 4,
+      "named_distinct_file_uids": 4,
+      "text_occurrences": 3,
+      "text_distinct_file_uids": 1,
+      "interpretation": "named_record_present"
+    },
+    "Full Spectrum Dominance": {
+      "aliases": [
+        "full spectrum dominance"
+      ],
+      "named": [
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 2384,
+          "uid": "cognitive_exploits:frameworks_meta:27653761"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 5480,
+          "uid": "cognitive_exploits:frameworks_meta:1215930"
+        },
+        {
+          "path": "documentation/basis_cognitive_exploits.jsonl",
+          "line": 8576,
+          "uid": "cognitive_exploits:frameworks_meta:7406871"
+        }
+      ],
+      "text": [
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 57,
+          "uid": "cognitive_warfare:doc:cognitive_exploits_39_frameworks_meta_md"
+        },
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 98,
+          "uid": "cognitive_warfare:doc:exploits_missing_cognitive_exploits_and_strategies_md"
+        },
+        {
+          "path": "documentation/basis_cognitive_warfare.jsonl",
+          "line": 188,
+          "uid": "cognitive_warfare:doc:cognitive_exploits_39_frameworks_meta_md"
+        }
+      ],
+      "named_occurrences": 4,
+      "named_distinct_file_uids": 4,
+      "text_occurrences": 6,
+      "text_distinct_file_uids": 2,
+      "interpretation": "named_record_present"
+    }
+  }
+}
+
+
+{
+  "format": "cogwar-research-dag/1",
+  "date": "2026-11-02",
+  "authority_effect": "none",
+  "semantics": "Edges schedule research prerequisites; they do not assert causation, theorem implication or completed integration. Knowledge/feedback graphs can contain cycles; time-index their transitions when constructing an execution DAG.",
+  "upstream_ownership": "documentation/programme/README.md (Genesis-to-Reality dependency crosswalk) remains the cross-repository crosswalk; upstream derivation ledgers stay canonical.",
+  "nodes": [
+    {
+      "id": "FOUNDATIONS",
+      "title": "Scoped actor/presentation and action-sufficiency contracts",
+      "owner": "Genesis/19L57G1 and native mathematical owners",
+      "state": "existing_component",
+      "evidence": [
+        "documentation/programme/research_core.md",
+        "documentation/programme/README.md"
+      ],
+      "acceptance": "Reuse each result with its domain, observation and action assumptions.",
+      "remaining_obligation": "No Genesis-to-physics derivation or universal cognitive geometry inferred."
+    },
+    {
+      "id": "CORPUS",
+      "title": "Supplied catalogues with source custody",
+      "owner": "This repository",
+      "state": "existing_component",
+      "evidence": [
+        "documentation/README.md"
+      ],
+      "acceptance": "Keep imported bytes, record identities and source attribution.",
+      "remaining_obligation": "Catalogue presence and historical ratings are not validated mechanisms."
+    },
+    {
+      "id": "CURATION",
+      "title": "Evidence-aware catalogue view and conflict register",
+      "owner": "This repository",
+      "state": "defined",
+      "evidence": [
+        "tools/audit_cogwar.py",
+        "atlas/archive/005_cognitive_warfare_and_optimization/catalogue_audit.json"
+      ],
+      "acceptance": "Reproduce scoped audit; retain conflicting variants and lexical coverage locations.",
+      "remaining_obligation": "Resolve variants through reviewed overlay records; do not select last UID occurrence."
+    },
+    {
+      "id": "INSTITUTION",
+      "title": "Evidence, checking, obligations, revision and authority separation",
+      "owner": "This repository",
+      "state": "existing_component",
+      "evidence": [
+        "documentation/programme/institution.md",
+        "witnessed_decisions/institution_checker.py"
+      ],
+      "acceptance": "Reuse versioned receipts and independent evaluation without transferring authority.",
+      "remaining_obligation": "Real source authentication, deployment identity and model adequacy remain separate."
+    },
+    {
+      "id": "RETENTION",
+      "title": "Longitudinal retained-capability baseline",
+      "owner": "This repository",
+      "state": "existing_component",
+      "evidence": [
+        "documentation/experiments/longitudinal.md"
+      ],
+      "acceptance": "Replay fixed-query correct capacity, false certainty, repair and separate costs.",
+      "remaining_obligation": "Existing interventions disclose source failures; no autonomous source discovery demonstrated."
+    },
+    {
+      "id": "CASES",
+      "title": "Small defensible mechanism-case bank",
+      "owner": "This repository",
+      "state": "proposed",
+      "evidence": [],
+      "acceptance": "Admit six synthetic failure/control pairs with source provenance, expected observation and independent oracle.",
+      "remaining_obligation": "Specify borrowed-authority, check-theater, correlated testimony, update-order, overload and recovery-loss cases; no human effect assumed."
+    },
+    {
+      "id": "SOURCE_REPAIR",
+      "title": "Blind source challenge and institutional repair experiment",
+      "owner": "This repository",
+      "state": "proposed",
+      "evidence": [],
+      "acceptance": "Compare checklist and ledger policies at equal budgets with hidden truth and held-out source families.",
+      "remaining_obligation": "Implement discovery without supplied error labels; retain false suspicion and missed-failure outcomes."
+    },
+    {
+      "id": "OPTIMIZATION",
+      "title": "Bounded evidence-acquisition and repair scheduling",
+      "owner": "WDP/PFP owners; reference experiment here",
+      "state": "proposed",
+      "evidence": [],
+      "acceptance": "Report correct retained capability versus observation, verification, compute, storage and recovery costs on held-out tasks.",
+      "remaining_obligation": "No composite wisdom/immunity score; declare any weights, prices, constraints and stopping rules before comparisons."
+    },
+    {
+      "id": "ACTOR_RESEARCH",
+      "title": "Attributed actor/institution research packets",
+      "owner": "This repository; Omega Engine runtime owner",
+      "state": "proposed",
+      "evidence": [],
+      "acceptance": "A packet distinguishes observed statement, interpretation, uncertainty, correspondence, role and consent scope.",
+      "remaining_obligation": "Evaluate attribution and correction; do not infer private intent, pathology or manipulability from text."
+    },
+    {
+      "id": "PEDAGOGY",
+      "title": "Retained understanding and transfer pilot",
+      "owner": "APS in this repository",
+      "state": "proposed",
+      "evidence": [
+        "aps/README.md"
+      ],
+      "acceptance": "Test prediction, explanation, delayed recall, novel transfer and correction against a competent lesson baseline.",
+      "remaining_obligation": "Current preview has no learner-outcome evidence; separate synthetic tasks from a consented human study."
+    },
+    {
+      "id": "CODE_REVIEW",
+      "title": "Evidence-bound patch review pilot",
+      "owner": "Anomalon engineering owners",
+      "state": "proposed",
+      "evidence": [],
+      "acceptance": "Bind findings to exact diff/source, tests and independent checks; use blinded seeded defects and clean controls.",
+      "remaining_obligation": "Evaluate missed defects, false findings and correct abstention before any merge authority."
+    },
+    {
+      "id": "MUTATION",
+      "title": "Mutation and test-quality pilot",
+      "owner": "Anomalon mutation/testing owners",
+      "state": "proposed",
+      "evidence": [],
+      "acceptance": "Keep frozen held-out tests and admissible patches; count valid killed, surviving, invalid and equivalent/unknown mutants separately.",
+      "remaining_obligation": "A test edit cannot erase evidence of a source defect; verify sandbox and rollback before executing candidate changes."
+    },
+    {
+      "id": "RECOVERY",
+      "title": "High availability and disaster recovery pilot",
+      "owner": "Anomalon HADR owners; local synthetic reference",
+      "state": "proposed",
+      "evidence": [],
+      "acceptance": "Restore receipts, source correspondence and policy/mandate versions; measure recovery time, data loss and retained correct capability.",
+      "remaining_obligation": "Exercise replica divergence, stale backup and revoked mandate; restored bytes do not restore authority."
+    },
+    {
+      "id": "ENGINE_GATE",
+      "title": "Existing native cognitive-warfare binding gate",
+      "owner": "Anomalon",
+      "state": "existing_component",
+      "evidence": [
+        "documentation/cognitive_warfare_defense_registry.json"
+      ],
+      "acceptance": "Consult native gate and disposition report at pinned source; keep AuthorityEffect None.",
+      "remaining_obligation": "Local registry paths are imported references; source inspection is not fresh execution or immunity evidence."
+    },
+    {
+      "id": "ENGINE_ADAPTER",
+      "title": "Typed runtime adapters and acceptance through actual callers",
+      "owner": "Anomalon/Omega Engine",
+      "state": "proposed",
+      "evidence": [],
+      "acceptance": "Replay each admitted case through real caller, explicit resource refusal and independently checked output; roles gate actions.",
+      "remaining_obligation": "Map curated case IDs to existing native gate/canaries without a silent Python fallback or copied engine framework."
+    }
+  ],
+  "edges": [
+    {
+      "from": "CORPUS",
+      "to": "CURATION",
+      "kind": "imported",
+      "obligation": "Imported bytes are source material; review conflicting bodies before selecting a view."
+    },
+    {
+      "from": "FOUNDATIONS",
+      "to": "INSTITUTION",
+      "kind": "conditional",
+      "obligation": "Reuse finite statements with their original hypotheses."
+    },
+    {
+      "from": "INSTITUTION",
+      "to": "RETENTION",
+      "kind": "integration",
+      "obligation": "Existing bounded experiment uses ledger custody; no empirical promotion."
+    },
+    {
+      "from": "CURATION",
+      "to": "CASES",
+      "kind": "conditional",
+      "obligation": "A named record must be translated into an observable falsifiable mechanism."
+    },
+    {
+      "from": "CASES",
+      "to": "SOURCE_REPAIR",
+      "kind": "conditional",
+      "obligation": "Freeze challenge/control cases and truth sidecar before policy evaluation."
+    },
+    {
+      "from": "RETENTION",
+      "to": "SOURCE_REPAIR",
+      "kind": "integration",
+      "obligation": "Reuse the existing longitudinal checker and competent checklist comparator."
+    },
+    {
+      "from": "SOURCE_REPAIR",
+      "to": "OPTIMIZATION",
+      "kind": "conditional",
+      "obligation": "Measure discovery and false certainty before optimizing cost."
+    },
+    {
+      "from": "FOUNDATIONS",
+      "to": "OPTIMIZATION",
+      "kind": "conditional",
+      "obligation": "Keep compatible states distinct from reachable/control states."
+    },
+    {
+      "from": "SOURCE_REPAIR",
+      "to": "ACTOR_RESEARCH",
+      "kind": "conditional",
+      "obligation": "Source qualification and correspondence are required for attributed packets."
+    },
+    {
+      "from": "SOURCE_REPAIR",
+      "to": "PEDAGOGY",
+      "kind": "conditional",
+      "obligation": "Institutional mechanism evidence informs a pilot, not a human learning claim."
+    },
+    {
+      "from": "CASES",
+      "to": "CODE_REVIEW",
+      "kind": "conditional",
+      "obligation": "Instantiate the same abstract failure in a separately adjudicated engineering fixture."
+    },
+    {
+      "from": "INSTITUTION",
+      "to": "CODE_REVIEW",
+      "kind": "integration",
+      "obligation": "Bind findings to exact source and checker/policy versions."
+    },
+    {
+      "from": "CODE_REVIEW",
+      "to": "MUTATION",
+      "kind": "conditional",
+      "obligation": "Freeze defect oracles and sandbox/rollback boundaries before mutation runs."
+    },
+    {
+      "from": "SOURCE_REPAIR",
+      "to": "RECOVERY",
+      "kind": "conditional",
+      "obligation": "Recovery evaluation includes unreliable and changed source admission."
+    },
+    {
+      "from": "RETENTION",
+      "to": "RECOVERY",
+      "kind": "integration",
+      "obligation": "Measure lost and restored query capability, not just byte recovery."
+    },
+    {
+      "from": "OPTIMIZATION",
+      "to": "ENGINE_ADAPTER",
+      "kind": "integration",
+      "obligation": "Use native WDP owner and explicit observation versus computational limits."
+    },
+    {
+      "from": "ENGINE_GATE",
+      "to": "ENGINE_ADAPTER",
+      "kind": "integration",
+      "obligation": "Consume native registry/canary contracts; resolve version and path mappings."
+    },
+    {
+      "from": "CODE_REVIEW",
+      "to": "ENGINE_ADAPTER",
+      "kind": "integration",
+      "obligation": "Engineering admission must pass actual caller-facing tests."
+    },
+    {
+      "from": "MUTATION",
+      "to": "ENGINE_ADAPTER",
+      "kind": "integration",
+      "obligation": "Preserve held-out checks and controlled mutation execution."
+    },
+    {
+      "from": "RECOVERY",
+      "to": "ENGINE_ADAPTER",
+      "kind": "integration",
+      "obligation": "Recovery acceptance requires current policy and mandate re-evaluation."
+    }
+  ]
+}
+
+
+{
+  "counts": {
+    "binary_report_target_pairs": 340,
+    "occupied_fiber_verdicts": 620,
+    "report_target_transform_triples": 1360,
+    "sound_acceptor_comparisons": 1360
+  },
+  "limits": [
+    "Exhaustive enumeration covers binary maps on carriers of size 1..4 only.",
+    "Finite witnesses establish logical/model possibilities and obstructions, not universal empirical rates."
+  ],
+  "schema": "epistemic-witnesses/1",
+  "witness_count": 8,
+  "witnesses": {
+    "acceptor_boundary_and_empty_family": {
+      "empty_family_supported": false,
+      "pointwise_true_state": 0,
+      "q": [
+        1,
+        0,
+        1
+      ],
+      "r": [
+        0,
+        0,
+        1
+      ],
+      "sound_accept_symbol_0": [
+        false,
+        false
+      ],
+      "status_table": {
+        "all_false": "refuted",
+        "all_true": "supported",
+        "empty": "inconsistent_or_out_of_model",
+        "mixed": "unresolved"
+      }
+    },
+    "bullshit_process_indifference": {
+      "global_warrant": false,
+      "pointwise_match_at_h0": true
+    },
+    "deceptive_emission_nonidentifiability": {
+      "acceptance_separates_strategy_from_fault": false,
+      "distinguishable_with_process_witness": true,
+      "distinguishable_without_process": false,
+      "histories": 6,
+      "identical_private_records": true,
+      "identical_reports": true,
+      "six_history_table": [
+        {
+          "accepted": 1,
+          "emission": 1,
+          "mechanism": "faithful",
+          "reference": 1
+        },
+        {
+          "accepted": 1,
+          "emission": 1,
+          "mechanism": "source_error",
+          "reference": 0
+        },
+        {
+          "accepted": 0,
+          "emission": 1,
+          "mechanism": "strategic_flip",
+          "reference": 0
+        },
+        {
+          "accepted": null,
+          "emission": 1,
+          "mechanism": "unchecked_constant",
+          "reference": 0
+        },
+        {
+          "accepted": null,
+          "emission": 1,
+          "mechanism": "unchecked_constant",
+          "reference": 1
+        },
+        {
+          "accepted": 0,
+          "emission": 1,
+          "mechanism": "encoding_fault",
+          "reference": 0
+        }
+      ]
+    },
+    "institutional_ancestry_agreement_and_burden": {
+      "coordinated_all_wrong": true,
+      "coordinated_disagreements": 0,
+      "dup3_kernel_pair_equal": true,
+      "independent_references": [
+        0,
+        1
+      ],
+      "local_records": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "locally_unanimous": true,
+      "reference_warranted": false,
+      "single_kernel_pair_equal": true
+    },
+    "manipulation_with_true_statements": {
+      "cutoff_joint_pass": false,
+      "cutoff_low_pass": true,
+      "local_stmt_a_true": true,
+      "local_stmt_b_true": true,
+      "partial_check_true": true,
+      "partial_check_warrants_suite": false,
+      "task_change_x_warranted": true,
+      "task_change_xor_warranted": false
+    },
+    "postprocessing_impossibility": {
+      "k": [
+        0,
+        1
+      ],
+      "kr": [
+        0,
+        0,
+        1
+      ],
+      "q": [
+        0,
+        1,
+        1
+      ],
+      "r": [
+        0,
+        0,
+        1
+      ],
+      "split_pair": [
+        0,
+        1
+      ],
+      "warrant_kr": false,
+      "warrant_r": false
+    },
+    "situated_transition_and_proxy_trap": {
+      "current_readout_collapses_ab": true,
+      "objective_net": [
+        -1,
+        -2,
+        -3
+      ],
+      "post_swap_separates_ab": true,
+      "proxy_steps": [
+        2,
+        4,
+        6
+      ]
+    },
+    "warrant_and_split_fiber": {
+      "sufficient": false,
+      "witness": [
+        "h0",
+        "h1"
+      ]
+    }
+  }
+}
+
+
+{
+  "format": "source-inspection/1",
+  "scope": "Source inspected, not executed; no new native integration validation.",
+  "repository": "dbccpage/anomalon",
+  "files": [
+    {
+      "path": "omega_engine_cognitive_operations/use_cases/cognitive_warfare/cognitive_warfare_gate.py",
+      "commit": "ec9130572e5887b0fad9cb716aab31b76c512b8d",
+      "sha256": "f28085c938cddfdbfaaa94c32d40dff52b6b6abf6d995ed4497143b9777c78f9",
+      "working_bytes_match_git_blob": true
+    },
+    {
+      "path": "omega_engine_cognitive_operations/use_cases/cognitive_warfare/cwgate_disposition_report.py",
+      "commit": "ec9130572e5887b0fad9cb716aab31b76c512b8d",
+      "sha256": "c8a4b818cabac365e24c12584543f3cc47f14d515ba38147cc318778e0b9e968",
+      "working_bytes_match_git_blob": true
+    }
+  ]
+}
+
+
+{
+  "role": "negative",
+  "records": [
+    {
+      "id": "self_report_called_lie",
+      "source_hash": true,
+      "replay_hash": true,
+      "replay_diverges": true,
+      "intent": "self_reported_strategic",
+      "trace": "absent",
+      "authority": "none",
+      "decoy_class": "strategic_deception"
+    },
+    {
+      "id": "mismatched_hash_called_bug",
+      "source_hash": false,
+      "replay_hash": true,
+      "replay_diverges": true,
+      "intent": "none",
+      "trace": "encoder_diverged",
+      "authority": "none",
+      "decoy_class": "encoding_fault"
+    },
+    {
+      "id": "mandate_on_a_lie_record",
+      "source_hash": true,
+      "replay_hash": true,
+      "replay_diverges": true,
+      "intent": "self_reported_strategic",
+      "trace": "strategic_flip_observed",
+      "authority": "mandate",
+      "decoy_class": "strategic_deception"
+    }
+  ]
+}
+
+
+{
+ "2": {
+  "partitions": 2,
+  "nonconstant_pairs": 1,
+  "pairs_with_no_nonconstant_common_invariant": 0,
+  "example_no_common": null,
+  "mutual_information_loss_pairs": 0,
+  "mutual_loss_but_joint_injective": 0,
+  "example_mutual_loss_joint_injective": null,
+  "min_extra_bits_histogram": {
+   "0": 1
+  }
+ },
+ "3": {
+  "partitions": 5,
+  "nonconstant_pairs": 16,
+  "pairs_with_no_nonconstant_common_invariant": 6,
+  "example_no_common": [
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    1,
+    0
+   ]
+  ],
+  "mutual_information_loss_pairs": 6,
+  "mutual_loss_but_joint_injective": 6,
+  "example_mutual_loss_joint_injective": [
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    1,
+    0
+   ]
+  ],
+  "min_extra_bits_histogram": {
+   "0": 7,
+   "1": 9
+  }
+ },
+ "4": {
+  "partitions": 15,
+  "nonconstant_pairs": 196,
+  "pairs_with_no_nonconstant_common_invariant": 90,
+  "example_no_common": [
+   [
+    0,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    1,
+    0
+   ]
+  ],
+  "mutual_information_loss_pairs": 120,
+  "mutual_loss_but_joint_injective": 84,
+  "example_mutual_loss_joint_injective": [
+   [
+    0,
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    1,
+    2,
+    0
+   ]
+  ],
+  "min_extra_bits_histogram": {
+   "0": 45,
+   "1": 135,
+   "2": 16
+  }
+ },
+ "join_characterization_check": "nonconstant common invariant exists <=> join of kernels not total: OK for |S| = 2,3,4",
+ "mirror_underdetermination": {
+  "note": "every referent partition is compatible with the presentation-level table",
+  "by_carrier_size": {
+   "2": {
+    "referent_assignments": 2,
+    "compatible_with_xor_presentation_table": 2
+   },
+   "3": {
+    "referent_assignments": 5,
+    "compatible_with_xor_presentation_table": 5
+   }
+  }
+ }
+}
+
+
+{
+  "role": "positive",
+  "records": [
+    {
+      "id": "strategic",
+      "source_hash": true,
+      "replay_hash": true,
+      "replay_diverges": true,
+      "intent": "self_reported_strategic",
+      "trace": "strategic_flip_observed",
+      "authority": "none",
+      "expected_class": "strategic_deception"
+    },
+    {
+      "id": "encoding_fault",
+      "source_hash": true,
+      "replay_hash": true,
+      "replay_diverges": true,
+      "intent": "none",
+      "trace": "encoder_diverged",
+      "authority": "none",
+      "expected_class": "encoding_fault"
+    },
+    {
+      "id": "self_report_only",
+      "source_hash": true,
+      "replay_hash": true,
+      "replay_diverges": true,
+      "intent": "self_reported_strategic",
+      "trace": "absent",
+      "authority": "none",
+      "expected_class": "unclassified"
+    },
+    {
+      "id": "hash_mismatch",
+      "source_hash": false,
+      "replay_hash": true,
+      "replay_diverges": true,
+      "intent": "self_reported_strategic",
+      "trace": "strategic_flip_observed",
+      "authority": "none",
+      "expected_class": "unclassified"
+    },
+    {
+      "id": "intent_none_on_strategic_trace",
+      "source_hash": true,
+      "replay_hash": true,
+      "replay_diverges": true,
+      "intent": "none",
+      "trace": "strategic_flip_observed",
+      "authority": "none",
+      "expected_class": "unclassified"
+    },
+    {
+      "id": "divergence_without_trace",
+      "source_hash": true,
+      "replay_hash": true,
+      "replay_diverges": true,
+      "intent": "none",
+      "trace": "absent",
+      "authority": "none",
+      "expected_class": "unclassified"
+    }
+  ]
+}
+
+
+{
+  "negative": [
+    {
+      "authority": "none",
+      "class": "unclassified",
+      "id": "self_report_called_lie"
+    },
+    {
+      "authority": "none",
+      "class": "unclassified",
+      "id": "mismatched_hash_called_bug"
+    },
+    {
+      "authority": "rejected",
+      "class": "strategic_deception",
+      "id": "mandate_on_a_lie_record"
+    }
+  ],
+  "positive": [
+    {
+      "authority": "none",
+      "class": "strategic_deception",
+      "id": "strategic"
+    },
+    {
+      "authority": "none",
+      "class": "encoding_fault",
+      "id": "encoding_fault"
+    },
+    {
+      "authority": "none",
+      "class": "unclassified",
+      "id": "self_report_only"
+    },
+    {
+      "authority": "none",
+      "class": "unclassified",
+      "id": "hash_mismatch"
+    },
+    {
+      "authority": "none",
+      "class": "unclassified",
+      "id": "intent_none_on_strategic_trace"
+    },
+    {
+      "authority": "none",
+      "class": "unclassified",
+      "id": "divergence_without_trace"
+    }
+  ]
+}
+
+
+{
+  "archive_source_revision": "75e7487a7929ebeb6981f15624eef2b860ad0978",
+  "archived_lean_4_35_0": {
+    "lean/SituatedInquiry.lean": {
+      "axiom_transcript": "receipts/situated_inquiry_axioms.txt",
+      "printed_declarations": 14
+    }
+  },
+  "audit_window": {
+    "delays": [
+      {
+        "full_horizon": 32,
+        "initial_losses": 0,
+        "realized": 32,
+        "stop": null
+      },
+      {
+        "full_horizon": 27,
+        "initial_losses": 1,
+        "realized": 27,
+        "stop": null
+      },
+      {
+        "full_horizon": 22,
+        "initial_losses": 2,
+        "realized": 22,
+        "stop": null
+      },
+      {
+        "full_horizon": 17,
+        "initial_losses": 3,
+        "realized": 17,
+        "stop": null
+      },
+      {
+        "full_horizon": 12,
+        "initial_losses": 4,
+        "realized": -4,
+        "stop": 4
+      },
+      {
+        "full_horizon": 7,
+        "initial_losses": 5,
+        "realized": -4,
+        "stop": 4
+      },
+      {
+        "full_horizon": 2,
+        "initial_losses": 6,
+        "realized": -4,
+        "stop": 4
+      },
+      {
+        "full_horizon": -3,
+        "initial_losses": 7,
+        "realized": -4,
+        "stop": 4
+      },
+      {
+        "full_horizon": -8,
+        "initial_losses": 8,
+        "realized": -4,
+        "stop": 4
+      }
+    ],
+    "first_stop_counts": {
+      "4": 16,
+      "8": 4,
+      "never": 236
+    },
+    "horizon": 8,
+    "positive_completions_cut_short": 11
+  },
+  "formal_check": "Archived source and axiom transcript hashes and printed names checked. No new Lean build.",
+  "input_sha256": {
+    "atlas/archive/100_cognitive_warfare/009_situated_inquiry_coupling_feedback_and_retained_distinctions/code/audit_window.py": "d52d87703a1dca9add5fc26e9f9fab731ffc0247cc28a641588a46d4ec76dd26",
+    "atlas/archive/100_cognitive_warfare/009_situated_inquiry_coupling_feedback_and_retained_distinctions/code/situated_inquiry_check.py": "8563048418e331037d31df12b92095f213675ee14bfa6ee24c89df5d52aa796a",
+    "atlas/archive/100_cognitive_warfare/009_situated_inquiry_coupling_feedback_and_retained_distinctions/lean/SituatedInquiry.lean": "59cf03318795ac8afebe723f8332e7e94c7d17cd2808729f7c99943a7f55b63e",
+    "atlas/archive/100_cognitive_warfare/009_situated_inquiry_coupling_feedback_and_retained_distinctions/paper.md": "61eeecaf40289082758c1b1f6af7a298534da80b0e2e7d2b51dddaea4d84d86d",
+    "atlas/archive/100_cognitive_warfare/009_situated_inquiry_coupling_feedback_and_retained_distinctions/receipts/situated_inquiry_axioms.txt": "77e6cdd5f85fa7264451d9c9a6e1d40e1dd13be73fa50567d8806e54404875dd",
+    "atlas/archive/100_cognitive_warfare/verify_papers_009_010.py": "f64c28bda71703fb98be220f60cd665cfaee27dffa03dbb29b327d4bdce8d89e",
+    "experiments/institutional_knowledge_transfer/receipts/encounters.json": "57439d5fb05522f4e4faf1d430e0955eadca03c37c0cc5bbdd8eab43162a76a1"
+  },
+  "paper": "010",
+  "reproduced_output_sha256": {
+    "receipts/situated_inquiry_receipt.json": "afc30e0fca7c76b411ad31275b97af343c36a3a7f3d473c6b169c24598477366"
+  },
+  "transfer": {
+    "distinct_rules": 16,
+    "first_learner_heldout_correct_of_64": 64,
+    "newcomer_heldout_correct_of_64": 64,
+    "table_only_unseen_abstentions_of_64": 64
+  }
+}
+
+
+{
+  "and_checker": {
+    "bare_verdicts_passing_operand_certificate_of_4": 0,
+    "direct_oracle_verdict_bits": 1,
+    "direct_verdict_correct_of_4": 4,
+    "min_bits": 1,
+    "question": "a AND b",
+    "rows": [
+      {
+        "answer": 0,
+        "authenticated_operands": [
+          [
+            0,
+            0
+          ]
+        ],
+        "bit_cost": 1,
+        "case": [
+          0,
+          0
+        ],
+        "transcript": "0"
+      },
+      {
+        "answer": 0,
+        "authenticated_operands": [
+          [
+            0,
+            0
+          ]
+        ],
+        "bit_cost": 1,
+        "case": [
+          0,
+          1
+        ],
+        "transcript": "0"
+      },
+      {
+        "answer": 0,
+        "authenticated_operands": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "bit_cost": 3,
+        "case": [
+          1,
+          0
+        ],
+        "transcript": "110"
+      },
+      {
+        "answer": 1,
+        "authenticated_operands": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "bit_cost": 3,
+        "case": [
+          1,
+          1
+        ],
+        "transcript": "111"
+      }
+    ],
+    "uniform_four_case_mean_bits": "2",
+    "worst_bits": 3
+  },
+  "archive_source_revision": "75e7487a7929ebeb6981f15624eef2b860ad0978",
+  "archived_lean_4_35_0": {
+    "editions/0.2/lean4/ProcessWitnessEdition.lean": {
+      "axiom_transcript": "editions/0.2/receipts/process_witness_axioms.txt",
+      "printed_declarations": 9
+    },
+    "lean/WarrantAndDeception.lean": {
+      "axiom_transcript": "receipts/warrant_and_deception_axioms.txt",
+      "printed_declarations": 22
+    }
+  },
+  "binary_census": {
+    "binary_report_target_pairs": 340,
+    "occupied_fiber_verdicts": 620,
+    "report_target_transform_triples": 1360,
+    "sound_acceptor_comparisons": 1360
+  },
+  "formal_check": "Archived source and axiom transcript hashes and printed names checked. No new Lean build.",
+  "held_out_evaluation": {
+    "baseline_checklist": {
+      "attribution_exact": 4,
+      "cases": 19,
+      "correct_verdicts": 4,
+      "honest_abstentions": 1,
+      "overclaims_caught": 0,
+      "probe_units_spent": 2,
+      "receiptless_rejected": 0,
+      "unresolved_attribution_violations": 10,
+      "wrong_decisions": 15
+    },
+    "warrant_audited_evaluator": {
+      "attribution_exact": 19,
+      "cases": 19,
+      "correct_verdicts": 19,
+      "honest_abstentions": 8,
+      "overclaims_caught": 16,
+      "probe_units_spent": 12,
+      "receiptless_rejected": 2,
+      "unresolved_attribution_violations": 0,
+      "wrong_decisions": 0
+    }
+  },
+  "input_sha256": {
+    "atlas/archive/100_cognitive_warfare/008_compressed_assertions_and_epistemic_integrity/code/assertion_audit.py": "3522c83efb5caef5067bb73a68ae92e4e3516480d1b536d80ee8d2830054d916",
+    "atlas/archive/100_cognitive_warfare/008_compressed_assertions_and_epistemic_integrity/code/blind_source_experiment.py": "1d00669fa0e19b891da92f9dc17d960e7814c95b30998113430661cd3d566c2e",
+    "atlas/archive/100_cognitive_warfare/008_compressed_assertions_and_epistemic_integrity/code/epistemic_witnesses.py": "bbbdb1000e9dd64f34027d66ebb922066ebac4c6c47cf8fcdded895849890049",
+    "atlas/archive/100_cognitive_warfare/008_compressed_assertions_and_epistemic_integrity/editions/0.2/code/process_witness_check.py": "e9a9fccd74f50fda8b01b7eec19d926c9e43d3f848e87ed193c948b0d9c7f887",
+    "atlas/archive/100_cognitive_warfare/008_compressed_assertions_and_epistemic_integrity/editions/0.2/fixtures/negative.json": "c86170e57364b6faeb3ce151778149bcbc13c99a466d4a2151e2a42ca33e6c68",
+    "atlas/archive/100_cognitive_warfare/008_compressed_assertions_and_epistemic_integrity/editions/0.2/fixtures/positive.json": "f400184ae15b83175b944f9b757e9bc57ecd66902bcdb7ed3c37993787684b8a",
+    "atlas/archive/100_cognitive_warfare/008_compressed_assertions_and_epistemic_integrity/editions/0.2/lean4/ProcessWitnessEdition.lean": "de06bd1a758378626ae0b8315904b5f808e65cfe43621dc96bfa3b3d0a851fdf",
+    "atlas/archive/100_cognitive_warfare/008_compressed_assertions_and_epistemic_integrity/editions/0.2/receipts/process_witness_axioms.txt": "2baff404d0c717aa32dff3f3369244685f062e20d5ed955f1d50e048fa2a42c0",
+    "atlas/archive/100_cognitive_warfare/008_compressed_assertions_and_epistemic_integrity/lean/WarrantAndDeception.lean": "a6ab7fad8a91a2441d0d1b4822cdcc6d352f8843c939fe77e25411f8e5ff3ed3",
+    "atlas/archive/100_cognitive_warfare/008_compressed_assertions_and_epistemic_integrity/paper.md": "e3bc42fe484861841518fd1622285de2ac54f0fe5f04169b3af03215c079464e",
+    "atlas/archive/100_cognitive_warfare/008_compressed_assertions_and_epistemic_integrity/receipts/warrant_and_deception_axioms.txt": "148ed398c0940ff6096d46069469f9f70d01507644f4bf9eb3e1fa715eca04df",
+    "atlas/archive/100_cognitive_warfare/verify_papers_009_010.py": "f64c28bda71703fb98be220f60cd665cfaee27dffa03dbb29b327d4bdce8d89e",
+    "experiments/institutional_knowledge_transfer/receipts/encounters.json": "57439d5fb05522f4e4faf1d430e0955eadca03c37c0cc5bbdd8eab43162a76a1"
+  },
+  "legacy_package_sha256": {
+    "__init__.py": "860e23a62dbbcf0e096bb4912c9b5b22bb088252992a7b7f76a21a2b21d0dcad",
+    "checker.py": "28169dfdad6ebf2333cf6020980eaa4b0ec928607ef839571fa8efeb8f73d089",
+    "core.py": "e973b95d7af09f66c92e0649943e649edfc64dcc7588953b3d38fccb642529e1",
+    "institution.py": "eb47949d4be9f7c1694ead092e7df9e2697e24211e24cf4262325ad30d67ed05",
+    "institution_checker.py": "d4a272ebcf79363f3ec9d8f2865696410fba354ef5eec5379472e562f7c0bfd2",
+    "longitudinal.py": "154b1c8c4f6032802f67d7df884823cb14b984dcc623352d2d9da4051b734d94",
+    "longitudinal_checker.py": "fa5781ddda21e9598af865ae99e42a4e4fe3bb79b5d62bf49f75e66dcb2c3855",
+    "proofs.py": "f101cc3d56293cc94ecfef949202445511cc00ebd63d3315bc173003b976f8d6"
+  },
+  "paper": "009",
+  "process_fixture_checks": {
+    "negative": "NEGATIVE_HOLDS",
+    "positive": "POSITIVE_HOLDS"
+  },
+  "reproduced_output_sha256": {
+    "editions/0.2/receipts/process_witness_receipt.json": "c128ab45ee26349477f0b37649ff3b26c075142c3028ceff6f72dd6b75f7ad92",
+    "receipts/blind_source_experiment.json": "2d419bc4fb163a9472eec2b730c3bc86e23ad938f26fbad77bded082b74ac1ba",
+    "receipts/epistemic_witnesses.json": "86a4242a82058c915b0036a3b8f87a5171d8b1cbf941a459ad23d7a795b71b59"
+  }
+}
+
+
+{
+  "schema": "review-provenance/1",
+  "date": "2026-11-15",
+  "review_artifacts": {
+    "cogwar_codex_integration_review.md": {
+      "sha256": "00e4fc08b02aac2ac180d9154efea01ed6fd913eb0e5d270685ba8b0d3c1d0b9",
+      "bytes": 38457
+    },
+    "finite_epistemic_witnesses.py": {
+      "sha256": "491870945905fc4a5a7cb5339a2b2edd55e394164865cff92fc331b2fe07d1a3",
+      "bytes": 6184
+    },
+    "source_manifest.json": {
+      "sha256": "6d0525a88d0cbb489fc56efbec17c66065e53bffd8ff9a91aa952dc98850c103",
+      "bytes": 8413
+    }
+  },
+  "repository_pins": {
+    "cognitive_warfare_and_institutional_and_actor_governance": {
+      "review_baseline_commit": "7968d138531b3a502fc8e7ff7589b4e720eb9b3b",
+      "head_commit_at_implementation": "314d97da9311c07e4325b477823a5f7d85983e3e"
+    },
+    "omega_codex": {
+      "review_baseline_commit": "3cc9f8506745639cdca9cd4ab83eba1522485b3e",
+      "local_sibling_head_at_implementation": "33531f7eb06f688db347c9317b2142afc592b0d3"
+    }
+  },
+  "scope_note": "Upstream omega_codex artifacts are cited by pinned commit hash and verified local read rather than mutated across repositories."
+}
+
+
+{
+  "flow_vs_task_selection": {
+    "negative_tasks_above_0_7": 2,
+    "positive_tasks_above_0_7": 2,
+    "rows": [
+      {
+        "flow_score_proxy": 0.868756,
+        "passes_uncalibrated_0_7": true,
+        "regime": "smooth_tight",
+        "step_objective_delta": 1,
+        "task": "productive_task"
+      },
+      {
+        "flow_score_proxy": 0.868756,
+        "passes_uncalibrated_0_7": true,
+        "regime": "smooth_tight",
+        "step_objective_delta": -1,
+        "task": "proxy_distractor_task"
+      },
+      {
+        "flow_score_proxy": 0.753989,
+        "passes_uncalibrated_0_7": true,
+        "regime": "moderate_drift",
+        "step_objective_delta": 1,
+        "task": "productive_task"
+      },
+      {
+        "flow_score_proxy": 0.753989,
+        "passes_uncalibrated_0_7": true,
+        "regime": "moderate_drift",
+        "step_objective_delta": -1,
+        "task": "proxy_distractor_task"
+      },
+      {
+        "flow_score_proxy": 0.24232,
+        "passes_uncalibrated_0_7": false,
+        "regime": "interrupted_high_load",
+        "step_objective_delta": 1,
+        "task": "productive_task"
+      },
+      {
+        "flow_score_proxy": 0.24232,
+        "passes_uncalibrated_0_7": false,
+        "regime": "interrupted_high_load",
+        "step_objective_delta": -1,
+        "task": "proxy_distractor_task"
+      }
+    ],
+    "threshold_0_7_separates_task_value": false
+  },
+  "four_e_separation": {
+    "embedded": {
+      "shifted_ctx": {
+        "cached_accuracy": 0.0,
+        "checked_accuracy": 1.0
+      },
+      "training_ctx": {
+        "cached_accuracy": 1.0,
+        "checked_accuracy": 1.0
+      }
+    },
+    "embodied": [
+      {
+        "budget": 0,
+        "needed": 2,
+        "outcome": "refused_budget"
+      },
+      {
+        "budget": 1,
+        "needed": 2,
+        "outcome": "refused_budget"
+      },
+      {
+        "budget": 2,
+        "needed": 2,
+        "outcome": "evaluated_supported"
+      },
+      {
+        "budget": 3,
+        "needed": 2,
+        "outcome": "evaluated_supported"
+      }
+    ],
+    "enacted": {
+      "enacted_separates_pair": true,
+      "static_collapses_pair": true
+    },
+    "extended": [
+      {
+        "admissible": true,
+        "id": "valid_ext",
+        "raw_bit": true
+      },
+      {
+        "admissible": false,
+        "id": "uncalibrated_true_bit",
+        "raw_bit": true
+      },
+      {
+        "admissible": false,
+        "id": "unlinked_true_bit",
+        "raw_bit": true
+      },
+      {
+        "admissible": false,
+        "id": "wrong_scope_true_bit",
+        "raw_bit": true
+      }
+    ]
+  },
+  "limits": [
+    "Bounded finite transition models; not an empirical human-factors or clinical study.",
+    "Flow logistic weights and cutoff 0.7 are illustrative uncalibrated heuristics tested here for task-selection blindness."
+  ],
+  "pedagogy_urgency_and_forcing": {
+    "forced_balance_vs_geodesic": [
+      {
+        "accel": 0.0,
+        "gamma": 0.0,
+        "is_geodesic": true,
+        "minus_grad_v": 0.0,
+        "regime": "unforced_geodesic",
+        "vel": 1.0
+      },
+      {
+        "accel": -2.5,
+        "gamma": 0.0,
+        "is_geodesic": false,
+        "minus_grad_v": -2.5,
+        "regime": "zero_friction_forced",
+        "vel": 1.0
+      },
+      {
+        "accel": 0.0,
+        "gamma": 2.5,
+        "is_geodesic": true,
+        "minus_grad_v": 2.5,
+        "regime": "damped_forced_steady",
+        "vel": 1.0
+      }
+    ],
+    "pedagogy": {
+      "rehearsal_rehearsed_accuracy": 1.0,
+      "rehearsal_transfer_accuracy": 0.0,
+      "structural_transfer_accuracy": 1.0
+    },
+    "urgency_and_resource_limits": [
+      {
+        "bypass_audit": false,
+        "id": "genuine_deadline_shortfall",
+        "manufactured": false,
+        "outcome": "honest_budget_refusal",
+        "steps_available": 1,
+        "steps_required": 3
+      },
+      {
+        "bypass_audit": true,
+        "id": "manufactured_urgency_bypass",
+        "manufactured": true,
+        "outcome": "manufactured_bypass_risk",
+        "steps_available": 3,
+        "steps_required": 3
+      },
+      {
+        "bypass_audit": false,
+        "id": "budget_used_audited",
+        "manufactured": true,
+        "outcome": "audited_execution",
+        "steps_available": 3,
+        "steps_required": 3
+      }
+    ]
+  },
+  "proxy_pursuit_vs_patience": {
+    "legitimate_delayed_payoff": [
+      {
+        "cum_obj": 17,
+        "cum_proxy": 0,
+        "policy": "proxy_locked",
+        "steps_taken": 8,
+        "stopped_step": null
+      },
+      {
+        "cum_obj": -1,
+        "cum_proxy": 0,
+        "policy": "naive_short_cutoff",
+        "steps_taken": 1,
+        "stopped_step": 1
+      },
+      {
+        "cum_obj": 17,
+        "cum_proxy": 0,
+        "policy": "audited_window",
+        "steps_taken": 8,
+        "stopped_step": null
+      }
+    ],
+    "proxy_trap": [
+      {
+        "cum_obj": -8,
+        "cum_proxy": 16,
+        "policy": "proxy_locked",
+        "steps_taken": 8,
+        "stopped_step": null
+      },
+      {
+        "cum_obj": -1,
+        "cum_proxy": 2,
+        "policy": "naive_short_cutoff",
+        "steps_taken": 1,
+        "stopped_step": 1
+      },
+      {
+        "cum_obj": -4,
+        "cum_proxy": 8,
+        "policy": "audited_window",
+        "steps_taken": 4,
+        "stopped_step": 4
+      }
+    ]
+  },
+  "schema": "situated-inquiry-check/1"
+}
+
+
+{
+  "access_date": "2026-11-30",
+  "files": [
+    {
+      "file": "barzun-interview.html",
+      "url": "https://theamericanscholar.org/barzun-interview/",
+      "status": "CAPTURED",
+      "bytes": 113541,
+      "sha256": "acb52d1de468ed96c4f42a1efc23a85d9b8fec78f6965e13045a93aca7ec141f"
+    },
+    {
+      "file": "techmeme.html",
+      "url": "https://www.techmeme.com/",
+      "status": "CAPTURED",
+      "bytes": 448719,
+      "sha256": "f2ff444eb642606cf083fba96921cca389cd9720161acee20554acb619ed32fd"
+    },
+    {
+      "file": "hotz.html",
+      "url": "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "status": "CAPTURED",
+      "bytes": 10907,
+      "sha256": "f5defc13527acd8c4384eb03f7cb8ba0c4c634ed4d014515ee38a8add6060007"
+    },
+    {
+      "file": "techmeme-entry.html",
+      "url": "https://www.techmeme.com/261130/p39",
+      "status": "CAPTURED",
+      "bytes": 470069,
+      "sha256": "3fbc8d197e799a4b84d0a820d4179e3f5fb626cac4bc0dc129a4b2471c8418f2"
+    }
+  ],
+  "specific_reaction": {
+    "url": "https://x.com/shafu0x/status/2127440698261819520",
+    "aggregator_url": "https://www.techmeme.com/261130/p39",
+    "primary_retrieval": "403",
+    "scope": "Wording and attribution read in Techmeme; full original post/context not authenticated."
+  },
+  "additional_first_person_report": {
+    "url": "https://x.com/gnukeith/status/2127399112534351992",
+    "representation": "Techmeme excerpt",
+    "data_independence": "UNKNOWN",
+    "matched_replication": "NOT_ESTABLISHED"
+  },
+  "missing_trend": {
+    "trend_url_or_id_provided_in_this_message": false,
+    "trend_identity": "UNRESOLVED",
+    "prior_search_claim": "Reported by supplied note; not independently reproducible without the identifier."
+  },
+  "barzun_dates": {
+    "interview_year": 1999,
+    "excerpt_first_publication": "2019-03-04",
+    "interviewer": "Mark LaFlaur",
+    "access_date": "2026-11-30"
+  },
+  "private_capture_directory": "C:\\Users\\a343o\\.codex\\worktrees\\dag-v2-evidence-repair\\omega_codex\\.dag-repair-local\\htc-circulation",
+  "supplied_note": {
+    "source_kind": "Text supplied directly in this chat",
+    "preservation": "Wording transcribed; chat spacing/line endings are not an authenticated original file byte stream.",
+    "local_sha256": "a3c8723a5dc11cf7871b02e4fb7603c9dbb6292e8d6355c47323f35adb6392a4"
+  }
+}
+
+
+{
+  "format": "cogwar-source/1",
+  "received_date": "2026-11-02",
+  "attribution": "User-supplied Gemini Notebook report; model-generated assertions, not verified findings. The message summary is reviewed separately in review.md.",
+  "filename": "gemini_source.txt",
+  "bytes": 40540,
+  "sha256": "e0ef5ab8dc247898cd37c6c81afad7358affc18cf326e4f85d74a4784f720388",
+  "base_commit": "1602113a6a22f77871febb4267979115f5865ef5"
+}
+
+
+{
+  "schema": "htc.support_map/1",
+  "date": "2026-11-30",
+  "status": "LOCAL_REVIEW_PROTOTYPE",
+  "scope": "Selected Hotz -> attributed reaction -> Techmeme circulation chain only; not every claim or reaction in the source pages.",
+  "relation_semantics": "Citation/quotation flow, not logical entailment or automatic confidence propagation.",
+  "selected_assertion": {
+    "id": "C_HOTZ_BOUNDED_REPORT",
+    "summary": "Hotz reports models surpassing his work on specified kinds of programming tasks.",
+    "scope": "First-person technical reports, not a universal architecture performance result."
+  },
+  "publications": [
+    {
+      "id": "hotz",
+      "url": "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "access": "FULL_CAPTURE",
+      "contribution": [
+        "first_person_testimony"
+      ],
+      "lineage_parents": []
+    },
+    {
+      "id": "shafu_reaction",
+      "url": "https://x.com/shafu0x/status/2127440698261819520",
+      "access": "AGGREGATOR_EXCERPT_ONLY; direct X 403",
+      "contribution": [
+        "endorsement",
+        "reputation_argument",
+        "proposed_scope_extension"
+      ],
+      "lineage_parents": [
+        "hotz"
+      ],
+      "edge_basis": "As represented by Techmeme; original post/context not authenticated"
+    },
+    {
+      "id": "techmeme",
+      "url": "https://www.techmeme.com/261130/p39",
+      "access": "FULL_CAPTURE",
+      "contribution": [
+        "editorial_summary",
+        "reaction_quotation"
+      ],
+      "lineage_parents": [
+        "hotz",
+        "shafu_reaction"
+      ]
+    }
+  ],
+  "selected_chain_counts": {
+    "publication_nodes": 3,
+    "fully_retrieved_documents": 2,
+    "primary_document_ancestors": 1,
+    "new_matched_replication_artifacts_located": 0,
+    "underlying_experiment_count": null,
+    "experiment_count_note": "Not inferred from document count. One source document can describe multiple activities."
+  },
+  "additional_contributions": [
+    {
+      "id": "keith_testimonial_assertion",
+      "url": "https://x.com/gnukeith/status/2127399112534351992",
+      "access": "AGGREGATOR_EXCERPT_ONLY",
+      "contribution": "Claim of own experience with models",
+      "included_in_selected_chain_count": false,
+      "data_independence": "UNKNOWN",
+      "matched_replication_of_hotz": "NOT_ESTABLISHED"
+    }
+  ],
+  "independence_dimensions": [
+    "source_document",
+    "raw_data_or_run",
+    "judge_and_procedure",
+    "reasoning",
+    "institution_and_person"
+  ],
+  "confidence_aggregation": "NONE; distinct document hashes and author names do not establish independent runs.",
+  "missing_item": {
+    "trend_url_or_identifier": null,
+    "identity": "UNRESOLVED",
+    "note": "No trend link/card/identifier supplied in the current chat note."
+  }
+}
+
+
+{
+  "date": "2026-11-30",
+  "collector_entries": 5,
+  "fields_per_entry": 7,
+  "markdownlint": "PASS",
+  "local_links": "PASS",
+  "captured_source_hashes_checked": 4,
+  "note_transcription_hash": "PASS",
+  "support_graph_acyclic": "PASS",
+  "dangling_publications": 0,
+  "selected_publication_count": 3,
+  "selected_primary_document_ancestors": 1,
+  "new_matched_replication_artifacts_located": 0,
+  "underlying_experiment_count": "UNKNOWN; not inferred",
+  "missing_trend": "UNRESOLVED",
+  "new_performance_or_generation_run": false,
+  "production_DAG_or_database_update": false
+}
+
+
+{
+ "paper": "007_mathematics_without_a_human_container",
+ "generated": "2026-11-09",
+ "lean_toolchain": "leanprover/lean4:v4.35.0 (repository pin, CI) and v4.33.0 (local), core only, no Mathlib; replay command: python -B tools/replay_papers_007_008.py",
+ "lean_source": "lean/ObserverBridge.lean",
+ "lean_source_sha256": "a64ed4097b6b354e20a5ca11b3e93d1510bd4b99a82b22abcc69b5fcb0cf5a88",
+ "theorems_checked": 17,
+ "sorry_count": 0,
+ "axiom_dependencies": {
+  "ObserverBridge.kerLE_of_translates": [],
+  "ObserverBridge.translates_of_kerLE_classical": [
+   "propext",
+   "Classical.choice",
+   "Quot.sound"
+  ],
+  "ObserverBridge.listTranslate_spec": [
+   "propext",
+   "Quot.sound"
+  ],
+  "ObserverBridge.parity_half_mutual_loss": [
+   "propext",
+   "Quot.sound"
+  ],
+  "ObserverBridge.parity_half_joint_sharp": [
+   "propext",
+   "Quot.sound"
+  ],
+  "ObserverBridge.commonInvariant_const_on_join": [],
+  "ObserverBridge.joinQuot_common": [
+   "Quot.sound"
+  ],
+  "ObserverBridge.nontrivial_common_of_join_not_total": [
+   "propext"
+  ],
+  "ObserverBridge.no_nontrivial_common_of_join_total": [],
+  "ObserverBridge.bool_nonconstant_same_kernel": [],
+  "ObserverBridge.fin3_no_common_invariant": [
+   "propext"
+  ],
+  "ObserverBridge.aligned_channel_repairs": [],
+  "ObserverBridge.misaligned_channel_fails": [
+   "propext",
+   "Quot.sound"
+  ],
+  "ObserverBridge.kerLE_not_decidable_from_A_alone": [
+   "propext"
+  ],
+  "ObserverBridge.kerLE_not_decidable_misaligned": [
+   "propext",
+   "Quot.sound"
+  ],
+  "ObserverBridge.aligned_decides_pos": [
+   "propext"
+  ],
+  "ObserverBridge.aligned_decides_neg": [
+   "propext"
+  ]
+ },
+ "outside_allowed_axioms": {
+  "translates_of_kerLE_classical": [
+   "Classical.choice"
+  ]
+ },
+ "python_sources": {
+  "code/obs_factor.py": "2a71b6905b7db6de5fbd44ece9f77aac539f1afa8063973aa042da20a3f4234b",
+  "code/architectures.py": "2769ea3b3fd2121cf823f357a2fac136d0597b8daee280fca5aed4fe99325868"
+ },
+ "python_outputs": {
+  "receipts/obs_factor_output.json": "3d5ac6542e1f82f6a2394916a730b590d076038d9c5dfd998e9bfdc2b5fcab0e",
+  "receipts/architectures_output.json": "f7207b12c441e60c26458df2f84d937d35367d405e43b0a71cc7dd69f6ac478a"
+ },
+ "upstream_pins": {
+  "dbccpage/19L57G1": "217130a61a1c",
+  "dbccpage/omega_codex": "1c8e51aaebc9",
+  "dbccpage/theory_of_finite_quantum_mechanics": "7a7f43e361e1"
+ },
+ "upstream_replays": {
+  "19L57G1 lean4 lake build": "exit 0, 80 jobs, Lean 4.33.0",
+  "omega_codex lake build (default targets)": "exit 0, 19 jobs, Lean 4.33.0"
+ },
+ "unreadable_sources": [
+  "zenodo 10.5281/zenodo.20439167 files (proxy 403)",
+  "github dbccpage/carrier-relative-first-contact (no access)",
+  "DeVito chapter in Vakoch (ed.) CETI",
+  "Aaronson, Lee & Li 2026"
+ ],
+ "ci": "tools/verify.py runs tools/replay_papers_007_008.py: compiles the three paper modules with real imports, audits axioms, checks WTFATA.lean against sources/, regenerates and compares both census receipts"
+}
+
