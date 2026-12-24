@@ -1,4 +1,6 @@
 import Aleph.SemanticQuotient
+import Aleph.«0.0.0.0.3.Obstruction»
+import Aleph.«0.0.0.0.0.MinusOne»
 import Aleph.TwoShipMemory
 import Aleph.«0.4.0.0.0.CyclePeriod»
 import Aleph.«1.2.0.0.46.SummarySufficiency»
@@ -121,12 +123,12 @@ theorem gate_magnitude_unsound :
   intro h
   let a : State2 := ((1, 0), (1, 0))
   let b : State2 := ((1, 0), (-1, 0))
-  have same : magSummary a = magSummary b := by decide
+  have same : magSummary a = magSummary b := by dsimp only [a, b]; decide
   have heq := h a b same () [()]
   have henergy : firstSectorEnergy (h2Step a) =
       firstSectorEnergy (h2Step b) := by
     simpa [gateDemand, gateAction, evalWord] using heq
-  exact (by decide :
+  exact (by dsimp only [a, b]; decide :
     firstSectorEnergy (h2Step a) ≠ firstSectorEnergy (h2Step b)) henergy
 
 
@@ -146,7 +148,7 @@ theorem cycle_period_loss_unsound :
   have hperiod : Aleph.CyclePeriod.period zeroCycle =
       Aleph.CyclePeriod.period Aleph.CyclePeriod.twistedOneCochain := by
     simpa [cycleDemand, evalWord] using heq
-  have hzero : Aleph.CyclePeriod.period zeroCycle = 0 := by decide
+  have hzero : Aleph.CyclePeriod.period zeroCycle = 0 := by dsimp only [zeroCycle]; decide
   have hone := Aleph.CyclePeriod.twisted_period_is_one.1
   rw [hzero, hone] at hperiod
   exact (by decide : (0 : Int) ≠ 1) hperiod
@@ -625,5 +627,99 @@ theorem searchDistinction_minimal_fixture :
 
 #print axioms searchDistinction_minimal
 #print axioms searchDistinction_minimal_fixture
+
+/-- Reconcile the two existing obstruction predicates without changing their owners. -/
+theorem kernelO_iff_obstructionO {X R Q : Type}
+    (q : X → R) (need : X → Q) (a b : X) :
+    Aleph.MinusOne.KernelO q need a b ↔ Aleph.Obstruction.O q need a b :=
+  Iff.rfl
+
+/-- Specialize the existing realized-fiber descent theorem to contextual readouts. -/
+theorem canDecodeAllFiber_iff_sound {S Op R : Type}
+    (act : Op → S → S) (D : Demand S) (q : S → R) :
+    (∀ (i : D.idx) (w : List Op),
+      ∃ decode : Aleph.Obstruction.RealizedReportFiber q → D.out i,
+        ∀ s : S, decode (Quotient.mk (Aleph.Obstruction.ReportKernel q) s) =
+          D.obs i (evalWord act w s)) ↔ Sound act D q := by
+  constructor
+  · intro h a b hab i w
+    exact (Aleph.Obstruction.realized_fiber_decode_iff q
+      (fun s => D.obs i (evalWord act w s))).mp (h i w) a b hab
+  · intro h i w
+    exact (Aleph.Obstruction.realized_fiber_decode_iff q
+      (fun s => D.obs i (evalWord act w s))).mpr (fun a b hab => h a b hab i w)
+
+/-- Reuse the canonical demand union rather than introduce another union API. -/
+def reportDemand {S R : Type} (q : S → R) : Demand S where
+  idx := Unit
+  out := fun _ => R
+  obs := fun _ => q
+
+def stableLiftKernel {S Op R : Type} (act : Op → S → S) (D : Demand S)
+    (q : S → R) (x y : S) : Prop :=
+  equivD act (D.union (reportDemand q)) x y
+
+theorem stableLiftKernel_refines_liftKernel {S Op R : Type}
+    (act : Op → S → S) (D : Demand S) (q : S → R) (x y : S)
+    (h : stableLiftKernel act D q x y) : liftKernel act D q x y :=
+  ⟨h (Sum.inr ()) [], fun i w => h (Sum.inl i) w⟩
+
+theorem stableLiftKernel_compat {S Op R : Type}
+    (act : Op → S → S) (D : Demand S) (q : S → R)
+    (c : Op) (x y : S) (h : stableLiftKernel act D q x y) :
+    stableLiftKernel act D q (act c x) (act c y) :=
+  equivD_congr act (D.union (reportDemand q)) h c
+
+theorem stableLiftKernel_maximal {S Op R : Type}
+    (act : Op → S → S) (D : Demand S) (q : S → R) (K : S → S → Prop)
+    (hc : ∀ c x y, K x y → K (act c x) (act c y))
+    (hq : ∀ x y, K x y → q x = q y)
+    (hd : ∀ i x y, K x y → D.obs i x = D.obs i y)
+    {x y : S} (h : K x y) : stableLiftKernel act D q x y := by
+  apply equivD_maximal act (D.union (reportDemand q)) K hc _ h
+  intro i a b hab
+  cases i with
+  | inl j => exact hd j a b hab
+  | inr j => exact hq a b hab
+
+theorem stableLiftKernel_strict_on_smallStep :
+    liftKernel smallStep smallDemand smallReport 0 1 ∧
+      ¬ stableLiftKernel smallStep smallDemand smallReport 0 1 := by
+  refine ⟨⟨rfl, fun _ _ => rfl⟩, ?_⟩
+  intro h
+  exact (by decide : smallReport (smallStep () 0) ≠ smallReport (smallStep () 1))
+    (h (Sum.inr ()) [()])
+
+theorem searchDistinction_none_iff_eqUpTo {S C : Type}
+    (act : C → S → S) (D : Demand S)
+    [∀ i : D.idx, DecidableEq (D.out i)]
+    (cs : List C) (is : List D.idx)
+    (hcs : ∀ c : C, c ∈ cs) (his : ∀ i : D.idx, i ∈ is)
+    (n : Nat) (x y : S) :
+    searchDistinction act D cs is n x y = none ↔ EqUpTo act D n x y := by
+  constructor
+  · intro hnone i w hw
+    if h : D.obs i (evalWord act w x) = D.obs i (evalWord act w y) then
+      exact h
+    else
+      obtain ⟨v, j, hf⟩ := searchDistinction_complete act D cs is n x y w i
+        hw (fun c _ => hcs c) (his i) h
+      rw [hnone] at hf
+      cases hf
+  · intro heq
+    cases hres : searchDistinction act D cs is n x y with
+    | none => rfl
+    | some p =>
+      obtain ⟨hlen, _, _, hdiff⟩ :=
+        searchDistinction_sound act D cs is n x y p.1 p.2 hres
+      exact False.elim (hdiff (heq p.2 p.1 hlen))
+
+#print axioms kernelO_iff_obstructionO
+#print axioms canDecodeAllFiber_iff_sound
+#print axioms stableLiftKernel_refines_liftKernel
+#print axioms stableLiftKernel_compat
+#print axioms stableLiftKernel_maximal
+#print axioms stableLiftKernel_strict_on_smallStep
+#print axioms searchDistinction_none_iff_eqUpTo
 
 end Aleph.FiniteControlDescent
