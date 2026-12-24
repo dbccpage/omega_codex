@@ -1,7 +1,0 @@
-# What the eight-volume source audit establishes
-
-The transfer study traces statements about local and global observations back to the editions that made them. Across eight volumes it records 365 package files, 238 registered source spans and 159 numbered ledger entries. These counts describe the audit’s coverage. Each application still depends on the observation, target and operations specified in its source. [Source rows](source_rows.json) · [Audit guide](README.md)
-
-Three examples explain why the wording matters. In volume VII, targets 0, 1 and 4 share an observed fibre. The separation of the selected pair 0 and 1 is only 1, while the width of the fibre is 4. In volume VIII the conclusion of a negative defect needs both local checks to pass. In volume I the signed defect has three classes and the dashboard has four. Each exceeds a one-bit key, but they ask for different outputs. [Finite witnesses](finite_receipt.json) · [Source assessment](../../research_report.md#what-the-corpus-establishes)
-
-The joint review distinguishes a result checked on a finite carrier, a formal declaration in a named edition and a proposal for institutional measurement. A shared declaration name does not establish that an archived proof and its later port use the same source. Evidence for a population claim would require a defined population, covered observations and performed cases. [Review of the source families](../../../TEMP/REVIEW.md#3-knowledge-transfer-claim-support-and-limits)
