@@ -86,13 +86,24 @@ impl Rat {
         let a = num.unsigned_abs();
         let b = den.unsigned_abs();
         let g = gcd_u128(a, b);
-        let rn = i128::try_from(a / g).map_err(|_| ExprError::Overflow)?;
-        let rd = i128::try_from(b / g).map_err(|_| ExprError::Overflow)?;
+        // R19: one representability contract. Magnitude 2^127 is admitted
+        // exactly when the sign is negative (i128::MIN), matching from_int;
+        // a positive numerator or any denominator of that magnitude is a
+        // typed overflow refusal.
+        let mag = a / g;
         let signed_num = if neg {
-            rn.checked_neg().ok_or(ExprError::Overflow)?
+            if mag == (1u128 << 127) {
+                i128::MIN
+            } else {
+                i128::try_from(mag)
+                    .map_err(|_| ExprError::Overflow)?
+                    .checked_neg()
+                    .ok_or(ExprError::Overflow)?
+            }
         } else {
-            rn
+            i128::try_from(mag).map_err(|_| ExprError::Overflow)?
         };
+        let rd = i128::try_from(b / g).map_err(|_| ExprError::Overflow)?;
         Ok(Self {
             num: signed_num,
             den: rd,
@@ -186,11 +197,33 @@ impl Rat {
         if rhs.num == 0 {
             return Err(ExprError::DivZero);
         }
-        self.checked_mul(Self::try_new(rhs.den, rhs.num)?)
+        // Cross-cancel before multiplying so representable results such as
+        // MIN/MIN = 1 are not refused by an unrepresentable reciprocal.
+        fn div_by_gcd(n: i128, g: u128) -> i128 {
+            let mag = n.unsigned_abs() / g;
+            if n < 0 {
+                if mag == (1u128 << 127) {
+                    i128::MIN
+                } else {
+                    -(mag as i128)
+                }
+            } else {
+                mag as i128
+            }
+        }
+        let g1 = gcd_u128(self.num.unsigned_abs(), rhs.num.unsigned_abs());
+        let g2 = gcd_u128(rhs.den.unsigned_abs(), self.den.unsigned_abs());
+        let num = div_by_gcd(self.num, g1)
+            .checked_mul(div_by_gcd(rhs.den, g2))
+            .ok_or(ExprError::Overflow)?;
+        let den = div_by_gcd(self.den, g2)
+            .checked_mul(div_by_gcd(rhs.num, g1))
+            .ok_or(ExprError::Overflow)?;
+        Self::try_new(num, den)
     }
 
     pub fn checked_pow(self, exp: i32) -> Result<Self, ExprError> {
-        if exp.abs() > 64 {
+        if !(-64..=64).contains(&exp) {
             return Err(ExprError::BadExponent("exponent |e| > 64".into()));
         }
         if exp == 0 {
@@ -200,9 +233,9 @@ impl Rat {
             if self.num == 0 {
                 return Err(ExprError::DivZero);
             }
-            (Self::try_new(self.den, self.num)?, (-exp) as u32)
+            (Self::try_new(self.den, self.num)?, exp.unsigned_abs())
         } else {
-            (self, exp as u32)
+            (self, exp as u32) // exp in 1..=64 here
         };
         let mut acc = Self::from_int(1);
         for _ in 0..steps {
@@ -662,6 +695,11 @@ fn eval_poly(expr: &Expr) -> Result<Poly, ExprError> {
         Expr::Mul(a, b) => poly_mul(&eval_poly(a)?, &eval_poly(b)?),
         Expr::Div(a, b) => {
             let den = eval_poly(b)?;
+            if den.is_empty() {
+                // Constant zero divisor (e.g. x/(2-2)): division by zero,
+                // established before any simplification of the numerator.
+                return Err(ExprError::DivZero);
+            }
             let is_const = den.len() == 1 && den.contains_key(&Vec::new());
             if !is_const {
                 return Err(ExprError::NonConstDivisor);
@@ -751,6 +789,72 @@ impl Claim {
             },
             other => other.clone(),
         }
+    }
+
+    /// Explicit versioned digest of the exact structured claim (R21):
+    /// length-prefixed fields, discriminant tags, no `Debug` formatting.
+    /// Hash equality is an index over this encoding, not mathematical
+    /// identity. Two claims sharing an id but differing in payload,
+    /// scope, or assumptions-as-statement have different digests.
+    pub fn digest(&self) -> String {
+        fn field(buf: &mut Vec<u8>, bytes: &[u8]) {
+            buf.extend_from_slice(&(bytes.len() as u64).to_be_bytes());
+            buf.extend_from_slice(bytes);
+        }
+        fn rat(buf: &mut Vec<u8>, r: Rat) {
+            buf.extend_from_slice(&r.num().to_be_bytes());
+            buf.extend_from_slice(&r.den().to_be_bytes());
+        }
+        let claim = self.canonicalize();
+        let mut buf = Vec::new();
+        field(&mut buf, b"claim-v1");
+        match &claim {
+            Claim::RationalIdentity { statement } => {
+                buf.push(0);
+                field(&mut buf, statement.as_bytes());
+            }
+            Claim::RationalClaim { statement, scope } => {
+                buf.push(1);
+                field(&mut buf, statement.as_bytes());
+                buf.push(match scope {
+                    ClaimScope::Instance => 0,
+                    ClaimScope::Universal => 1,
+                });
+            }
+            Claim::Algebraic { a, b, d, coeffs } => {
+                buf.push(2);
+                rat(&mut buf, *a);
+                rat(&mut buf, *b);
+                buf.extend_from_slice(&d.to_be_bytes());
+                buf.extend_from_slice(&(coeffs.len() as u64).to_be_bytes());
+                for c in coeffs {
+                    buf.extend_from_slice(&c.to_be_bytes());
+                }
+            }
+            Claim::SignedGraphRepair {
+                vertices,
+                edges,
+                protected,
+            } => {
+                buf.push(3);
+                buf.extend_from_slice(&(*vertices as u64).to_be_bytes());
+                buf.extend_from_slice(&(edges.len() as u64).to_be_bytes());
+                for (u, v, w) in edges {
+                    buf.extend_from_slice(&(*u as u64).to_be_bytes());
+                    buf.extend_from_slice(&(*v as u64).to_be_bytes());
+                    buf.push(*w);
+                }
+                buf.extend_from_slice(&(protected.len() as u64).to_be_bytes());
+                for v in protected {
+                    buf.extend_from_slice(&(*v as u64).to_be_bytes());
+                }
+            }
+            Claim::Synthetic { label } => {
+                buf.push(4);
+                field(&mut buf, label.as_bytes());
+            }
+        }
+        crate::sha256_hex(&buf)
     }
 
     pub fn statement_text(&self) -> Option<&str> {
@@ -1049,6 +1153,14 @@ impl HostChecker for RationalIdentityChecker {
                 HarnessVerdict::Inconclusive,
                 None,
                 "UNSUPPORTED rational function: division by non-constant; not total on Q^n",
+                Outcome::Unsupported,
+            ),
+            Err(ExprError::BadExponent(_)) | Err(ExprError::DivZero) => build_result(
+                self,
+                req,
+                HarnessVerdict::Inconclusive,
+                None,
+                "UNSUPPORTED under total polynomial semantics: exponent/divisor outside grammar (R23)",
                 Outcome::Unsupported,
             ),
             Err(err) => build_result(
@@ -1756,6 +1868,82 @@ mod tests {
                 check_rational_claim_str(bad).is_err(),
                 "expected err for {bad}"
             );
+        }
+    }
+    #[test]
+    fn checked_pow_exponent_boundaries_no_overflow() {
+        // R18: refusal semantics identical debug/release, incl. i32::MIN.
+        for exp in [i32::MIN, i32::MAX, -65, 65] {
+            assert!(
+                matches!(
+                    Rat::from_int(2).checked_pow(exp),
+                    Err(ExprError::BadExponent(_))
+                ),
+                "exp={exp}"
+            );
+        }
+        assert_eq!(Rat::from_int(1).checked_pow(64).unwrap(), Rat::from_int(1));
+        assert_eq!(Rat::from_int(1).checked_pow(-64).unwrap(), Rat::from_int(1));
+        assert_eq!(Rat::from_int(5).checked_pow(0).unwrap(), Rat::from_int(1));
+        assert_eq!(
+            Rat::from_int(2).checked_pow(-3).unwrap(),
+            Rat::try_new(1, 8).unwrap()
+        );
+    }
+
+    #[test]
+    fn rat_i128_min_consistent_representability() {
+        // R19: one contract across constructors and identity operations.
+        let min = Rat::from_int(i128::MIN);
+        assert_eq!(Rat::try_new(i128::MIN, 1).unwrap(), min);
+        assert_eq!(Rat::try_new(i128::MIN, -1), Err(ExprError::Overflow));
+        assert_eq!(min.checked_mul(Rat::from_int(1)).unwrap(), min);
+        assert_eq!(min.checked_add(Rat::from_int(0)).unwrap(), min);
+        assert_eq!(min.checked_div(Rat::from_int(1)).unwrap(), min);
+        assert_eq!(min.checked_neg(), Err(ExprError::Overflow));
+        assert_eq!(min.checked_div(min).unwrap(), Rat::from_int(1));
+        assert_eq!(Rat::try_new(1, i128::MIN), Err(ExprError::Overflow));
+    }
+
+    #[test]
+    fn definedness_before_simplification_table() {
+        // R23: total polynomial semantics; definedness precedes algebra.
+        let c = RationalIdentityChecker;
+        for stmt in [
+            "x/x == 1",
+            "0*(1/x) == 0",
+            "(1/x)-(1/x) == 0",
+            "(1/x)**0 == 1",
+            "x**(-1) == 1/x",
+        ] {
+            let r = c.check(&c.request(
+                "C",
+                Claim::RationalIdentity {
+                    statement: stmt.into(),
+                },
+                Some(Witness::RationalIdentity {
+                    statement: stmt.into(),
+                }),
+            ));
+            assert_eq!(r.verdict, HarnessVerdict::Inconclusive, "{stmt}");
+            assert_eq!(r.status.reported_outcome(), Outcome::Unsupported, "{stmt}");
+        }
+        // Division by constant zero is DivZero, not refutation.
+        assert_eq!(
+            check_rational_claim_str("x/(2-2) == 0 with x=1"),
+            Err(ExprError::DivZero)
+        );
+        for stmt in ["x/2 + x/2 == x", "x**0 == 1"] {
+            let r = c.check(&c.request(
+                "C",
+                Claim::RationalIdentity {
+                    statement: stmt.into(),
+                },
+                Some(Witness::RationalIdentity {
+                    statement: stmt.into(),
+                }),
+            ));
+            assert_eq!(r.verdict, HarnessVerdict::Pass, "{stmt}");
         }
     }
 }

@@ -9,15 +9,16 @@
 //! complete, length-prefixed encoding of the whole envelope (arrival slip,
 //! candidate origin, state identity, every stage field, every roster entry
 //! and preset, preset name, prior generator) — substituting any field
-//! changes the fingerprint. The slip also carries the admitted preset's
+//! (including `None` vs `Some("")`) changes the encoding; the hash is
+//! an index over that encoding, not mathematical identity. The slip also carries the admitted preset's
 //! seat->model map so Stage 3 execution seats can be checked against the
 //! admitted configuration (R05).
 
 use std::collections::BTreeMap;
 use std::fmt;
 
-use crate::domain::roster::{Roster, RosterRefusal};
-use crate::domain::stage_graph::{topo_order, Stage, StageGraphRefusal};
+use crate::domain::roster::{Availability, CostClass, Roster, RosterRefusal};
+use crate::domain::stage_graph::{topo_order, Executor, Stage, StageGraphRefusal};
 use crate::domain::state::{state_identity, DomainRefusal, RoundState};
 use crate::domain::status::{ExecutionOrigin, ResearchStatus};
 use crate::white_barn::{
@@ -115,37 +116,77 @@ fn push_str(buf: &mut Vec<u8>, s: &str) {
     push_field(buf, s.as_bytes());
 }
 
-/// Complete envelope identity (R02): every field of `BarnEnvelope` enters
-/// the length-prefixed encoding, so no two distinct envelopes share a
-/// fingerprint by omission. The hash is an index/binding, not proof.
+fn push_opt_str(buf: &mut Vec<u8>, value: &Option<String>) {
+    // R20: discriminant preserved; None != Some("").
+    match value {
+        None => buf.push(0),
+        Some(s) => {
+            buf.push(1);
+            push_str(buf, s);
+        }
+    }
+}
+
+/// Complete envelope identity (R02, R20): explicit versioned encoding
+/// (`barn-envelope-v3`) of every field of `BarnEnvelope` — length-prefixed
+/// strings, discriminant bytes for options/enums, fixed-width integers,
+/// no `Debug` formatting. The encoding is injective over its input
+/// types up to the stated equivalence (identical admitted records encode
+/// identically; any field substitution, including `None` vs `Some("")`,
+/// changes the encoding). The SHA-256 hash is an index/binding over this
+/// encoding subject to collision assumptions, not mathematical identity.
+/// Note: `prior_generator.operation.solve` is a function pointer and is
+/// identified by its declared method/applicability pair, matching
+/// `StackedOperation`'s own equality contract.
 fn envelope_fingerprint(envelope: &BarnEnvelope, slip_text: &str, state_id: &str) -> String {
     let mut buf = Vec::new();
-    push_str(&mut buf, "barn-envelope-v2");
+    push_str(&mut buf, "barn-envelope-v3");
     push_str(&mut buf, slip_text);
-    push_str(&mut buf, &format!("{:?}", envelope.candidate_origin));
+    buf.push(match envelope.candidate_origin {
+        ExecutionOrigin::Synthetic => 0,
+        ExecutionOrigin::Live => 1,
+        ExecutionOrigin::Host => 2,
+    });
     push_str(&mut buf, state_id);
     buf.extend_from_slice(&(envelope.stages.len() as u64).to_be_bytes());
     for stage in &envelope.stages {
         push_str(&mut buf, &stage.id);
         push_str(&mut buf, &stage.name);
-        push_str(&mut buf, &format!("{:?}", stage.executor));
+        buf.push(match stage.executor {
+            Executor::Model => 0,
+            Executor::Host => 1,
+        });
         buf.extend_from_slice(&(stage.requires.len() as u64).to_be_bytes());
         for req in &stage.requires {
             push_str(&mut buf, req);
         }
-        push_str(&mut buf, stage.seat.as_deref().unwrap_or(""));
-        push_str(&mut buf, stage.model.as_deref().unwrap_or(""));
-        push_str(&mut buf, stage.handler.as_deref().unwrap_or(""));
+        push_opt_str(&mut buf, &stage.seat);
+        push_opt_str(&mut buf, &stage.model);
+        push_opt_str(&mut buf, &stage.handler);
     }
     buf.extend_from_slice(&(envelope.roster.entries().len() as u64).to_be_bytes());
     for entry in envelope.roster.entries() {
-        push_str(&mut buf, &entry.key());
-        push_str(&mut buf, &format!("{:?}", entry.cost_class));
+        push_str(&mut buf, &entry.id);
+        push_str(&mut buf, &entry.provider);
+        buf.push(match entry.cost_class {
+            CostClass::Free => 0,
+            CostClass::Metered => 1,
+        });
         push_str(&mut buf, &entry.family);
-        push_str(&mut buf, &format!("{:?}", entry.max_output_tokens));
-        push_str(&mut buf, &format!("{}", entry.short_seats_only));
+        match entry.max_output_tokens {
+            None => buf.push(0),
+            Some(n) => {
+                buf.push(1);
+                buf.extend_from_slice(&n.to_be_bytes());
+            }
+        }
+        buf.push(entry.short_seats_only as u8);
         buf.extend_from_slice(&entry.cost_units.to_be_bytes());
-        push_str(&mut buf, &format!("{:?}", entry.availability));
+        buf.push(match entry.availability {
+            Availability::Available => 0,
+            Availability::Unavailable => 1,
+            Availability::Unknown => 2,
+        });
     }
     buf.extend_from_slice(&(envelope.roster.presets().len() as u64).to_be_bytes());
     for (name, seats) in envelope.roster.presets() {
@@ -163,8 +204,22 @@ fn envelope_fingerprint(envelope: &BarnEnvelope, slip_text: &str, state_id: &str
             buf.push(1);
             push_str(&mut buf, gen.method);
             push_str(&mut buf, gen.applicability);
-            push_str(&mut buf, &format!("{:?}", gen.operation));
-            push_str(&mut buf, &format!("{:?}", gen.certificates));
+            push_str(&mut buf, gen.operation.method);
+            push_str(&mut buf, gen.operation.applicability);
+            buf.extend_from_slice(&(gen.certificates.len() as u64).to_be_bytes());
+            for cert in &gen.certificates {
+                for part in [
+                    &cert.solution,
+                    &cert.target,
+                    &cert.evaluated,
+                    &cert.protected_image,
+                ] {
+                    buf.extend_from_slice(&(part.len() as u64).to_be_bytes());
+                    buf.extend_from_slice(part);
+                }
+                buf.push(cert.target_met as u8);
+                buf.push(cert.protected_clear as u8);
+            }
         }
     }
     crate::sha256_hex(&buf)
@@ -217,4 +272,79 @@ pub fn admit_envelope(envelope: &BarnEnvelope) -> Result<AdmittedSlip, BarnRefus
         research_status: ResearchStatus::NotEstablished,
         authority_effect: None,
     })
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::domain::roster::RosterEntry;
+    use crate::domain::stage_graph::default_white_barn_graph;
+    use crate::domain::state::{Budget, Portfolio};
+
+    fn envelope() -> BarnEnvelope {
+        let entries = vec![RosterEntry {
+            id: "m".into(),
+            provider: "p".into(),
+            cost_class: CostClass::Free,
+            family: "f".into(),
+            max_output_tokens: None,
+            short_seats_only: false,
+            cost_units: 0,
+            availability: Availability::Available,
+        }];
+        let mut seats = BTreeMap::new();
+        seats.insert("constructor".into(), "p:m".into());
+        let mut presets = BTreeMap::new();
+        presets.insert("default".into(), seats);
+        BarnEnvelope {
+            arrival: Arrival::Slip("slip".into()),
+            candidate_origin: ExecutionOrigin::Synthetic,
+            state: RoundState {
+                round_id: 1,
+                prompt: "q".into(),
+                operons: vec![],
+                dead_ends: vec![],
+                antibodies: vec![],
+                portfolio: Portfolio::default(),
+                budget: Budget::default(),
+                mutagens: vec![],
+                sanctuary: vec![],
+                stage_antibodies: BTreeMap::new(),
+            },
+            stages: default_white_barn_graph(),
+            roster: Roster::try_new(entries, presets).unwrap(),
+            preset_name: "default".into(),
+            prior_generator: None,
+        }
+    }
+
+    #[test]
+    fn fingerprint_encoding_injective_mutations() {
+        // R20 mutation table over the encoding itself.
+        let base = envelope();
+        let fp = |e: &BarnEnvelope| envelope_fingerprint(e, "slip", "state-id");
+        assert_eq!(fp(&base), fp(&envelope()));
+        // None vs Some("") on an optional stage field.
+        let mut e = envelope();
+        let idx = e.stages.iter().position(|s| s.model.is_none()).unwrap();
+        e.stages[idx].model = Some(String::new());
+        assert_ne!(fp(&base), fp(&e));
+        // Executor change.
+        let mut e = envelope();
+        e.stages[0].executor = Executor::Model;
+        assert_ne!(fp(&base), fp(&e));
+        // Field-boundary shift: id/name concatenation ambiguity.
+        let mut e = envelope();
+        e.stages[0].name = format!("{}{}", e.stages[0].id, e.stages[0].name);
+        e.stages[0].id = String::new();
+        assert_ne!(fp(&base), fp(&e));
+        // Roster configuration change.
+        let mut e = envelope();
+        e.preset_name = "other".into();
+        assert_ne!(fp(&base), fp(&e));
+        // Candidate origin change.
+        let mut e = envelope();
+        e.candidate_origin = ExecutionOrigin::Live;
+        assert_ne!(fp(&base), fp(&e));
+    }
 }

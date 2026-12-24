@@ -158,7 +158,10 @@ fn stages_1_to_4_verified_routes_to_left_garden_with_zero_authority() {
         "constructor",
         ProviderFailure::new(ProviderErrorKind::EmptyContent, "flaky once"),
     );
-    fake.push_text("constructor", "(x+1)**2 == x**2 + 2*x + 1\nopt=10\n");
+    fake.push_text(
+        "constructor",
+        "ASSERT C1 (x+1)**2 == x**2 + 2*x + 1\nopt=10\n",
+    );
     fake.push_text("opposer_a", "1. **Reject.** Assertion without witness.");
     fake.push_text("opposer_b", "1. **Keep.** Exact.");
     fake.push_text("adjudicator", "DISPOSITION: REJECT");
@@ -489,7 +492,7 @@ fn unrelated_verification_cannot_accept_or_consolidate_candidate() {
 
     // Candidate modified after forge: custody hash mismatch downgrades.
     let (handoff, mut forge) = custody_pipeline(
-        "(x+1)**2 == x**2 + 2*x + 1\nopt=10\n",
+        "ASSERT C1 (x+1)**2 == x**2 + 2*x + 1\nopt=10\n",
         "(x+1)**2 == x**2 + 2*x + 1",
     );
     forge.begemot_reply.text = "tampered candidate".into();
@@ -615,5 +618,46 @@ fn malformed_wire_is_retained_and_english_is_not_a_packet() {
     assert_eq!(
         english.packet_parse(),
         &_v0::app::entryway::PacketParse::NotPacket
+    );
+}
+
+#[test]
+fn contains_is_not_asserts_structured_binding_only() {
+    // R21: quoting a true identity while asserting a false one binds nothing.
+    let stmt = "(x+1)**2 == x**2 + 2*x + 1";
+    for candidate in [
+        // Quoted true identity, false assertion in prose.
+        "\"(x+1)**2 == x**2 + 2*x + 1\" is known; I assert (x+1)**2 == x**2 + 1",
+        // Explicit rejection of the checked statement.
+        "I reject (x+1)**2 == x**2 + 2*x + 1",
+        // Claim-id reuse with a different payload.
+        "ASSERT C1 (x+1)**2 == x**2 + 1",
+        // Same statement under a different claim id.
+        "ASSERT C2 (x+1)**2 == x**2 + 2*x + 1",
+        // Changed assumptions retaining the conclusion.
+        "ASSERT C1 assuming x=0 (x+1)**2 == x**2 + 2*x + 1",
+        // Bare statement without structured assertion.
+        "(x+1)**2 == x**2 + 2*x + 1",
+    ] {
+        let (_, forge) = custody_pipeline(candidate, stmt);
+        assert_eq!(
+            forge.custody,
+            _v0::app::forge::CandidateCustody::UnboundClaim,
+            "candidate must not bind: {candidate}"
+        );
+    }
+    // Multiple claims: only the evaluated claim's ASSERT line binds.
+    let (_, forge) = custody_pipeline(
+        "ASSERT C9 x == x + 1\nASSERT C1 (x+1)**2 == x**2 + 2*x + 1",
+        stmt,
+    );
+    assert_eq!(
+        forge.custody,
+        _v0::app::forge::CandidateCustody::BoundToCandidate
+    );
+    let (_, forge) = custody_pipeline("ASSERT C9 x == x + 1", stmt);
+    assert_eq!(
+        forge.custody,
+        _v0::app::forge::CandidateCustody::UnboundClaim
     );
 }

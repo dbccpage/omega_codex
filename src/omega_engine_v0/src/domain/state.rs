@@ -420,6 +420,10 @@ fn push_len_str(buf: &mut Vec<u8>, s: &str) {
 }
 
 /// Order-independent canonical SHA-256 identity of a validated `RoundState`.
+/// Identity preserves original presentation: `normalize_text(a) ==
+/// normalize_text(b)` does NOT imply equal identity (raw text is encoded);
+/// normalization governs duplicate refusal within a state, not identity.
+/// The digest is an index over this encoding, not mathematical identity.
 /// Reordering `operons`, `dead_ends`, `antibodies`, `sanctuary`, `mutagens`,
 /// or `stage_antibodies` leaves this identity unchanged (R10).
 pub fn state_identity(state: &RoundState) -> Result<String, DomainRefusal> {
@@ -845,6 +849,18 @@ mod tests {
         let mut d = a.clone();
         d.prompt = "p2".into();
         assert_ne!(state_identity(&a).unwrap(), state_identity(&d).unwrap());
+    }
+
+    #[test]
+    fn normalized_equal_texts_do_not_imply_equal_identity() {
+        let a = base_state();
+        let mut b = a.clone();
+        b.operons[0].text = format!("  {}  ", a.operons[0].text);
+        assert_eq!(
+            normalize_text(&a.operons[0].text),
+            normalize_text(&b.operons[0].text)
+        );
+        assert_ne!(state_identity(&a).unwrap(), state_identity(&b).unwrap());
     }
 
     #[test]

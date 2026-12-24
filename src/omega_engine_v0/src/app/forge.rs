@@ -17,6 +17,13 @@
 //!
 //! Execution seats are checked against the admitted roster preset (R05)
 //! and the supplied state against the admitted state identity (R03).
+//!
+//! Admission vs execution (R24): Barn admission establishes a valid DAG
+//! ordering and an admitted roster preset; it does not establish that
+//! every admitted stage was executed, in dependency order, or as
+//! admitted. Slice 2 executes the fixed begemot/koroviev/woland sequence
+//! with seat/state rechecks; general admitted-graph execution is
+//! deferred and is not claimed.
 
 use std::collections::BTreeSet;
 use std::fmt;
@@ -31,7 +38,9 @@ use crate::domain::opposition::{
     adjudicate, blind_view, Adjudication, OppositionRefusal, WitnessKind,
 };
 use crate::domain::state::{state_identity, RoundState};
-use crate::domain::verification::{norm_stmt, VerificationRequest, VerificationResult};
+use crate::domain::verification::{
+    norm_stmt, Claim, ClaimScope, VerificationRequest, VerificationResult,
+};
 use crate::{identify, stacked_cycle_repair, Phi, Refuse, SignedGraph, StackedRepair};
 
 pub const FORGE_ORDER: [&str; 3] = ["begemot", "koroviev", "woland"];
@@ -65,8 +74,8 @@ impl Default for ForgeConfig {
 pub enum CandidateCustody {
     /// No verification request was supplied.
     NoVerification,
-    /// Claim statement (or `claim_id=<id>` marker for non-statement claims)
-    /// appears in the candidate text, result binds its request, and the
+    /// Candidate carries an explicit structured `ASSERT` line for the
+    /// exact evaluated claim (R21), result binds its request, and the
     /// candidate/envelope hashes are recorded for Stage 4 recheck.
     BoundToCandidate,
     /// Verification ran (or was supplied) but the candidate does not state
@@ -116,23 +125,48 @@ impl fmt::Display for ForgeRefusal {
     }
 }
 
-/// Candidate-claim binding (R01): a statement claim binds iff its
-/// whitespace-normalized statement appears in the whitespace-normalized
-/// candidate text. A non-statement claim binds iff the candidate carries
-/// the explicit `claim_id=<id>` marker. Empty candidates bind nothing.
+/// Candidate-claim binding (R01, R21): `Contains(candidate, statement)`
+/// does not imply `Asserts(candidate, statement)`. A claim binds only via
+/// an explicit structured assertion line in the candidate:
+///
+/// ```text
+/// ASSERT <claim_id> <exact normalized statement>            (identity)
+/// ASSERT <claim_id> scope=instance|universal <statement>    (claim)
+/// ASSERT <claim_id> digest=<claim digest>                   (non-statement)
+/// ```
+///
+/// Quoting, rejecting, or discussing a statement binds nothing; reusing a
+/// claim id with a different payload/scope/assumptions binds nothing
+/// (payload must match exactly); with multiple assertions only the
+/// evaluated claim's line binds, and verification status attaches to that
+/// claim only, never to the candidate's other assertions.
 fn claim_binds_candidate(req: &VerificationRequest, candidate_text: &str) -> bool {
-    if candidate_text.trim().is_empty() {
+    let expected_payload = match &req.claim {
+        Claim::RationalIdentity { statement } => norm_stmt(statement),
+        Claim::RationalClaim { statement, scope } => format!(
+            "scope={} {}",
+            match scope {
+                ClaimScope::Instance => "instance",
+                ClaimScope::Universal => "universal",
+            },
+            norm_stmt(statement)
+        ),
+        _ => format!("digest={}", req.claim.digest()),
+    };
+    if expected_payload.is_empty() || req.claim_id.trim().is_empty() {
         return false;
     }
-    match req.claim.statement_text() {
-        Some(statement) => {
-            let stmt = norm_stmt(statement);
-            !stmt.is_empty() && norm_stmt(candidate_text).contains(&stmt)
-        }
-        None => candidate_text.contains(&format!("claim_id={}", req.claim_id)),
-    }
+    candidate_text.lines().any(|line| {
+        let line = norm_stmt(line);
+        let Some(rest) = line.strip_prefix("ASSERT ") else {
+            return false;
+        };
+        let Some((id, payload)) = rest.split_once(' ') else {
+            return false;
+        };
+        id == req.claim_id && payload == expected_payload
+    })
 }
-
 fn check_seat_admitted(
     handoff: &EntrywayHandoff,
     role: &str,
