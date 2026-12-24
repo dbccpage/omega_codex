@@ -38,8 +38,8 @@ This note records the finite-to-continuum derivation and computational closure (
 
 ## Verification Anchors
 
-- **Python reference use case:** `atlas/archive/finite_quantum_mechanics/python/finite_qm/use_cases/foundational_derivation_closure_control.py` (`evaluate_foundational_derivation_closure_control`)
+- **Python reference use case:** `atlas/ANA-300-TFQM/code/python/foundational_derivation_closure_control.py` (`evaluate_foundational_derivation_closure_control`)
 - **Python e2e test suite:** `atlas/archive/finite_quantum_mechanics/tests/e2e/test_e2e_foundational_derivation_closure_control.py` (`5 passed`)
 - **Rust compiled implementation & unit test:** `external:sha256:73ff1307c7f46b2f7648dd055f2db749abcaa4b8ab76c43fa35099fb1cd20ed4` (`evaluate_qm219_foundational_derivation_closure`, `test_qm219_foundational_derivation_closure_control`)
-- **Lean 4 mechanization over `Rat`:** `fm/lean/FiniteQM.lean` and `atlas/archive/finite_quantum_mechanics/lean/FiniteQM.lean` (`degree4_unit_sphere_basis_identity`, `p4_eq_one_sub_two_p22_on_unit_sphere`, `quadratic_readout_selected_in_sym_deg4_class`, `qzeta12_rational_readout_cone_and_galois_selection`, `born_trace_vs_quartic_readout_and_three_ray_positivity_gap`, `five_import_mutual_independence`)
+- **Lean 4 mechanization over `Rat`:** `fm/lean/Sciences/Physics/Quantum/FiniteQM.lean` and `atlas/archive/finite_quantum_mechanics/lean/FiniteQM.lean` (`degree4_unit_sphere_basis_identity`, `p4_eq_one_sub_two_p22_on_unit_sphere`, `quadratic_readout_selected_in_sym_deg4_class`, `qzeta12_rational_readout_cone_and_galois_selection`, `born_trace_vs_quartic_readout_and_three_ray_positivity_gap`, `five_import_mutual_independence`)
 

@@ -30,11 +30,11 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteProcessComposition.lean::WDP.FiniteProcessComposition.postFactor_compose`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteProcessComposition.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteProcessComposition.lean::WDP.FiniteProcessComposition.unitary_mass_preserving`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteProcessComposition.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteProcessComposition.lean::WitnessedDifference.FiniteProcessComposition.int_two_mul_sq_ne_sq`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteProcessComposition.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteProcessComposition.lean::WitnessedDifference.FiniteProcessComposition.nat_two_mul_sq_ne_sq`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteProcessComposition.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean::WitnessedDifference.WdpBatch4.exact_scalar_hadamard_and_t_obstruction`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteProcessComposition.lean::WDP.FiniteProcessComposition.postFactor_compose`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteProcessComposition.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteProcessComposition.lean::WDP.FiniteProcessComposition.unitary_mass_preserving`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteProcessComposition.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteProcessComposition.lean::WitnessedDifference.FiniteProcessComposition.int_two_mul_sq_ne_sq`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteProcessComposition.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteProcessComposition.lean::WitnessedDifference.FiniteProcessComposition.nat_two_mul_sq_ne_sq`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteProcessComposition.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean::WitnessedDifference.WdpBatch4.exact_scalar_hadamard_and_t_obstruction`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `missing obligation: checked in Lean 4 and Python process composition modules`
@@ -50,4 +50,4 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md:79`
+  - `atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md:79`

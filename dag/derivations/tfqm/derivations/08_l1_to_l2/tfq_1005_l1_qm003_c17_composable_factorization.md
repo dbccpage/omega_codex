@@ -27,8 +27,8 @@ QM_003 C17 diagonal composable factorization and off-diagonal coherence boundary
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.qm003_c17_diagonal_composable_factorization`
-- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.qm003_c17_off_diagonal_obstruction_to_diagonal_factorization`
+- `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.qm003_c17_diagonal_composable_factorization`
+- `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.qm003_c17_off_diagonal_obstruction_to_diagonal_factorization`
 
 ### Rust Certifiers
 - `external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_l1_to_l2_bridges_and_ladder_witness`

@@ -39,14 +39,14 @@ spanning_tree_nonabelian_mat2_factorization is a calc proof on one fixed 3-verte
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::spanning_tree_nonabelian_mat2_factorization`
-- `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::mat2_mul_assoc`
+- `fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean::spanning_tree_nonabelian_mat2_factorization`
+- `fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean::mat2_mul_assoc`
 
 ### Rust Certifiers
 - *none*
 
 ### Python Checks
-- `code/rust/src/ravera_dfm/lib.rs::pillar2`
+- `code/rust/sciences/physics/quantum_physics/field_theory/dressing_field_method/lib.rs::pillar2`
 
 ### Cited by the source, not in this checkout
 - *none*
@@ -63,4 +63,4 @@ spanning_tree_nonabelian_mat2_factorization is a calc proof on one fixed 3-verte
 
 - **Cited Sources**:
   - `dag/derivations/24_dressing_field/ravera_dfm_dossier.md:67-80`
-  - `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean:281-331`
+  - `fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean:281-331`

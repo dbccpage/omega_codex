@@ -23,8 +23,8 @@ The existing exact meron model is a finite example with explicit reconstruction.
 ## Evidence and next obligation
 
 - [atlas/archive/papers/core/fsp/README.md](../../../atlas/archive/papers/core/fsp/README.md)
-- [fm/lean/Math/FermionSign/MeronCharacter.lean::meron_orbit_cancels](../../../lean4/MeronCharacter.lean)
-- [fm/lean/Math/FermionSign/MeronCharacter.lean::zero_meron_orbit_positive](../../../lean4/MeronCharacter.lean)
-- [fm/lean/Math/FermionSign/MeronCharacter.lean::compression_preserves_partition](../../../lean4/MeronCharacter.lean)
+- [fm/lean/Sciences/Physics/Quantum/FermionSign/MeronCharacter.lean::meron_orbit_cancels](../../../../../fm/lean/Sciences/Physics/Quantum/FermionSign/MeronCharacter.lean)
+- [fm/lean/Sciences/Physics/Quantum/FermionSign/MeronCharacter.lean::zero_meron_orbit_positive](../../../../../fm/lean/Sciences/Physics/Quantum/FermionSign/MeronCharacter.lean)
+- [fm/lean/Sciences/Physics/Quantum/FermionSign/MeronCharacter.lean::compression_preserves_partition](../../../../../fm/lean/Sciences/Physics/Quantum/FermionSign/MeronCharacter.lean)
 
 Supply invariant weight magnitudes, valid flip action and compatible observables before using the sign identity as a model reduction.

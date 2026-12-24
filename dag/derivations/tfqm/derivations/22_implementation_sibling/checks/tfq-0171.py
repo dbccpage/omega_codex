@@ -2,16 +2,16 @@
 """Independent exact-rational verification for TFQ-0171.
 
 Verifies the carrier and normalization separation between:
-- BooleanValuation (code/rust/src/finite_probability/finite_valuation.rs):
+- BooleanValuation (code/rust/math/finite_probability/finite_valuation.rs):
   exact non-negative Boolean valuations with no unit-normalization requirement
   and admissibility of the empty carrier (size = 0).
-- ProbabilitySimplex (code/rust/src/finite_probability/simplex.rs):
+- ProbabilitySimplex (code/rust/math/finite_probability/simplex.rs):
   non-empty finite rational distributions summing to 1.
 - ScaledProb (lean4/ProbabilitySimplex.lean):
   scaled integer weights summing to M > 0 on a finite enumeration.
-- SignedValuation (code/rust/src/finite_probability/signed_representation.rs),
-  LocalVertexLimits (code/rust/src/finite_probability/local_deterministic.rs),
-  and MarginalScenario (code/rust/src/finite_probability/marginal_compatibility.rs).
+- SignedValuation (code/rust/math/finite_probability/signed_representation.rs),
+  LocalVertexLimits (code/rust/math/finite_probability/local_deterministic.rs),
+  and MarginalScenario (code/rust/math/finite_probability/marginal_compatibility.rs).
 """
 
 from __future__ import annotations

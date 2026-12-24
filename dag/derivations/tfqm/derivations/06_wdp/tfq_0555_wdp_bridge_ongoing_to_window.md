@@ -36,10 +36,10 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.antisym_excess_raising_is_coboundary`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.carrier_identification_breaks_same23_loop`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.partial_filled_kernel_strictly_larger`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.symmetric_excess_invisible_to_antisym`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.antisym_excess_raising_is_coboundary`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.carrier_identification_breaks_same23_loop`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.partial_filled_kernel_strictly_larger`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.symmetric_excess_invisible_to_antisym`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean)
 - [`lean4/Imported/WitnessedDifference/WitnessedDifference/RootGaugeNormalization.lean::normal_preserves_round_sums`](../../../lean4/Imported/WitnessedDifference/WitnessedDifference/RootGaugeNormalization.lean)
 - [`lean4/PregenesisWdpBridgeOngoing.lean::cob_slots`](../../../lean4/PregenesisWdpBridgeOngoing.lean)
 - [`lean4/PregenesisWdpBridgeOngoing.lean::compensated_loop_closed`](../../../lean4/PregenesisWdpBridgeOngoing.lean)
@@ -67,8 +67,8 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_to_wdp_derivation_programme.md:147-170`
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_ongoing_fixed_carrier_bridge.md:26-36`
+  - `atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_to_wdp_derivation_programme.md:147-170`
+  - `atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_ongoing_fixed_carrier_bridge.md:26-36`
   - `external:sha256:a11697dcdf5788b476d5c2e541b635a81c03e665684f69bd260bc463a03ee458:116-137`
   - `dag/derivations/independent/pgw-wdp-bridge-ongoing-to-window.md:5`
   - `dag/derivations/evidence/lean_receipts/campaign_pgw-wdp-bridge-ongoing-to-window_lean_replay.json:6`

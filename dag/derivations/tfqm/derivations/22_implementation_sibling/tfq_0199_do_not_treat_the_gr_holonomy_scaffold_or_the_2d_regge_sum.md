@@ -27,7 +27,7 @@ Do not treat the GR holonomy scaffold or the 2D Regge sum as the exact rational 
    - `code/rust/src/engine/engine_general_relativity/src/regge_calculus.rs` (`ReggeCalculus::regge_action_2d`) and `code/rust/src/engine/engine_general_relativity/src/einstein_hilbert_action.rs` (`EinsteinHilbertAction::try_from_regge`) evaluate `f64` arccosine vertex deficits $\delta_v = 2\pi - \sum_{t \ni v} \theta_{t,v}$ on 2D triangulations (`AUTHORITY_FENCE`: `"not the exact proxy (the sum of area_squared times kappa)"`).
    - `code/rust/src/engine/engine_general_relativity/src/discrete_spacetime.rs` (`DiscreteSpacetime::euler_characteristic`) is a pure combinatorial carrier (`SimplicialComplex`) with $\chi(\Delta^2) = \chi(\Delta^4) = 1$ and no metric data.
    - `code/rust/src/engine/engine_majorana/src/holonomy.rs` (`holonomy_receipt_gf2`) evaluates $\mathbb{F}_2$ face residuals $d_1 A \pmod 2$ on 2-complexes, where a 4-edge plaquette with $A=(1,1,1,1)$ is flat ($1+1+1+1 \equiv 0 \pmod 2$), unlike a non-trivial unit rational quaternion holonomy $q_1 = (3/5, 4/5, 0, 0)$ whose fourth power is $q_1^4 = (-527/625, -336/625, 0, 0) \ne 1$.
-   - `fm/lean/FiniteQFTAndGravity.lean` keeps $\pi$ and square roots out of its exact rational identities (`gr_deflection_twice_newton`, `mercury_per_orbit_arcsec`).
+   - `fm/lean/Sciences/Physics/Relativity/FiniteQFTAndGravity.lean` keeps $\pi$ and square roots out of its exact rational identities (`gr_deflection_twice_newton`, `mercury_per_orbit_arcsec`).
 
 ---
 
@@ -35,7 +35,7 @@ Do not treat the GR holonomy scaffold or the 2D Regge sum as the exact rational 
 
 ### Lean 4 Theorems
 - [`lean4/GravityProxyVsReggeSum.lean`](../../../lean4/GravityProxyVsReggeSum.lean) (`GravityProxyVsReggeSum.tfq0199_gr_holonomy_regge_not_4d_gravity_shadow_scope_certificate`)
-- [`fm/lean/FiniteQFTAndGravity.lean`](../../../lean4/FiniteQFTAndGravity.lean) (`FiniteQFTAndGravity.gr_deflection_twice_newton`)
+- [`fm/lean/Sciences/Physics/Relativity/FiniteQFTAndGravity.lean`](../../../lean4/FiniteQFTAndGravity.lean) (`FiniteQFTAndGravity.gr_deflection_twice_newton`)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - [`code/rust/src/engine/engine_general_relativity/src/exact_regge/action.rs`](../../../code/rust/src/engine/engine_general_relativity/src/exact_regge/action.rs) (`rational_regge_proxy`, `flat_chart_admitted`, `defect_bound_holds`, `tests::einstein_hilbert_fence_decision_equals_proxy_action`)

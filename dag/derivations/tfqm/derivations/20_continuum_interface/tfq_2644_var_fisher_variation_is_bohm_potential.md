@@ -26,13 +26,13 @@ Exact checks:
 
 Rust:
 
-- `code/rust/src/variety_fisher/tests/fisher_q_identities.rs::euler_lagrange_of_fisher_term_is_q_in_one_two_three_dimensions`
-- `code/rust/src/variety_fisher/tests/fisher_q_identities.rs::residual_splits_into_hamilton_jacobi_with_q_and_continuity`
-- `code/rust/src/variety_fisher/tests/fisher_q_identities.rs::without_q_the_real_part_is_minus_q_a`
-- `code/rust/src/variety_fisher/tests/fisher_q_identities.rs::controls_fail`
+- `code/rust/variety_fisher/tests/fisher_q_identities.rs::euler_lagrange_of_fisher_term_is_q_in_one_two_three_dimensions`
+- `code/rust/variety_fisher/tests/fisher_q_identities.rs::residual_splits_into_hamilton_jacobi_with_q_and_continuity`
+- `code/rust/variety_fisher/tests/fisher_q_identities.rs::without_q_the_real_part_is_minus_q_a`
+- `code/rust/variety_fisher/tests/fisher_q_identities.rs::controls_fail`
 
 ## Limits
 
-Checks the continuum identities only; it says nothing about whether the finite variety of eq. 9 tends to the Fisher term. That limit is VAR-SMOLIN-LARGE-N-ADMISSIONS. The items are in Lean in part, in a ring with derivations where rho = a*a has an inverse (so rho has no zeros), with the Euler-Lagrange expression written out by hand: item (1) as the ring identity fisherEL = -4 k Lap(a) ai in one, two and three dimensions (VAR-FISHER-EL-IS-Q-LEAN; the agreement of the coefficients 1/8 and 1/2 is arithmetic outside Lean); item (2) only as the implication that the wave is exact when both equations hold with Q, and item (3) as the residual -2 fisherEL (a E) under the classical equations, both in one and three dimensions only (VAR-WAVE-EXACT-WITH-Q-LEAN). A Rust test file (code/rust/src/variety_fisher/tests/fisher_q_identities.rs) checks items (1) to (3) exactly, as polynomial identities, on 216 listed polynomial instances in one, two and three dimensions (plus stationary ones), with controls that must fail; these are instances, not a proof for all functions, and the expected sides are written from the same formulas as the SymPy check, so the Rust test is a second implementation, not an independent derivation.
+Checks the continuum identities only; it says nothing about whether the finite variety of eq. 9 tends to the Fisher term. That limit is VAR-SMOLIN-LARGE-N-ADMISSIONS. The items are in Lean in part, in a ring with derivations where rho = a*a has an inverse (so rho has no zeros), with the Euler-Lagrange expression written out by hand: item (1) as the ring identity fisherEL = -4 k Lap(a) ai in one, two and three dimensions (VAR-FISHER-EL-IS-Q-LEAN; the agreement of the coefficients 1/8 and 1/2 is arithmetic outside Lean); item (2) only as the implication that the wave is exact when both equations hold with Q, and item (3) as the residual -2 fisherEL (a E) under the classical equations, both in one and three dimensions only (VAR-WAVE-EXACT-WITH-Q-LEAN). A Rust test file (code/rust/variety_fisher/tests/fisher_q_identities.rs) checks items (1) to (3) exactly, as polynomial identities, on 216 listed polynomial instances in one, two and three dimensions (plus stationary ones), with controls that must fail; these are instances, not a proof for all functions, and the expected sides are written from the same formulas as the SymPy check, so the Rust test is a second implementation, not an independent derivation.
 
 The full record of the source, with what is finite, what is shown and what each continuum step costs, is in [tfq_2643_variety_smolin_2015.md](tfq_2643_variety_smolin_2015.md).

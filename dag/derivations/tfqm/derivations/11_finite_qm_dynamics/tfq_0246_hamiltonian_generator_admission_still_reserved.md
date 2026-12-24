@@ -49,7 +49,7 @@ In accordance with strict constructive principles:
 - `lean4/DiscreteDynamicsStone.lean::stone_continuum_interface_priced`
 - `lean4/DiscreteTimeStoneSpec.lean::BornFinite.DiscreteTime.no_rational_half_step`
 - `lean4/DiscreteTimeStoneSpec.lean::BornFinite.DiscreteTime.no_qparam_group_through_R345`
-- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_gap_stone_rational_rotation_infinite_order_and_zi_non_field_obstruction`
+- `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_gap_stone_rational_rotation_infinite_order_and_zi_non_field_obstruction`
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `code/rust/src/qm/discrete_time_stone.rs::has_rational_half_step`

@@ -17,7 +17,7 @@ Checks:
 4. Explicit abelian group countermodel in `Z + Z_2` proving that knowing torsion rank = 1
    alone does not establish whether a specific geometric exchange loop represents the
    order-2 torsion generator or a free/trivial cycle.
-5. Repository source and Lean 4 theorem anchors in `fm/lean/FiniteQM.lean` and
+5. Repository source and Lean 4 theorem anchors in `fm/lean/Sciences/Physics/Quantum/FiniteQM.lean` and
    `lean4/ConfK5TorsionReadings.lean`.
 """
 
@@ -209,10 +209,10 @@ def run_all_checks() -> dict[str, Any]:
     # Family 3: Repo source and Lean file verification
     # -------------------------------------------------------------------------
     repo_root = Path(__file__).resolve().parents[4]
-    fqm = repo_root / "fm/lean/FiniteQM.lean"
+    fqm = repo_root / "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean"
     lean_file = repo_root / "lean4/ConfK5TorsionReadings.lean"
 
-    record(fqm.exists(), "fm/lean/FiniteQM.lean exists")
+    record(fqm.exists(), "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean exists")
     record(lean_file.exists(), "lean4/ConfK5TorsionReadings.lean exists")
 
     fqm_src = fqm.read_text(encoding="utf-8")

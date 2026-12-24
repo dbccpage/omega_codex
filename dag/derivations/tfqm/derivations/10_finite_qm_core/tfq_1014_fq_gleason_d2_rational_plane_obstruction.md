@@ -35,7 +35,7 @@ repository module GleasonRationalPlane.lean (gap register S000-004/010); older G
 - `lean4/GleasonTheorem.lean::d2_binary_non_bornian_obstruction`
 
 ### Rust Certifiers
-- `code/rust/src/finite_probability/cabello_obstruction.rs::certify`
+- `code/rust/math/finite_probability/cabello_obstruction.rs::certify`
 - `code/rust/src/qm/dag_witnesses.rs::verify_tranche12_pg_l1_fq_gp_second_witness_certificates_witness`
 - `code/rust/tests/finite_frame_and_quotient.rs::rational_plane_binary_frame_function_has_no_quadratic_representation`
 - `code/rust/tests/finite_frame_and_quotient.rs::rational_plane_binary_frame_function_is_additive_and_scale_invariant`

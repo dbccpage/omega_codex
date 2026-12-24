@@ -33,7 +33,7 @@ In accordance with strict constructive principles:
 *Formalization active. Proof obligations tracked under zero-sorry regime.*
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`code/rust/src/wdp/primitive_axiomatics.rs`](../../code/rust/src/)
+- [`code/rust/wdp/primitive_axiomatics.rs`](../../code/rust/src/)
 
 ---
 

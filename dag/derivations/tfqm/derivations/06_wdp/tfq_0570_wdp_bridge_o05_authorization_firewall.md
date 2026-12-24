@@ -34,11 +34,11 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FoundationalBridges.lean::inscription_distinct_marks_apart`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FoundationalBridges.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch13.lean::WitnessedDifference.WdpBatch13.guardedEnforcement_respects_boundary`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch13.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch13.lean::WitnessedDifference.WdpBatch13.o05_authorization_firewall_and_policy_enforcement_separation`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch13.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch13Rep.lean::WitnessedDifference.WdpBatch13Rep.o05_authorization_firewall_and_policy_enforcement_separation`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch13Rep.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch6.lean::WitnessedDifference.WdpBatch6.receipt_verification_independent_of_jurisdiction`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch6.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/FoundationalBridges.lean::inscription_distinct_marks_apart`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/FoundationalBridges.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch13.lean::WitnessedDifference.WdpBatch13.guardedEnforcement_respects_boundary`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch13.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch13.lean::WitnessedDifference.WdpBatch13.o05_authorization_firewall_and_policy_enforcement_separation`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch13.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch13Rep.lean::WitnessedDifference.WdpBatch13Rep.o05_authorization_firewall_and_policy_enforcement_separation`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch13Rep.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch6.lean::WitnessedDifference.WdpBatch6.receipt_verification_independent_of_jurisdiction`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch6.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `missing obligation: external institutional jurisdiction cannot be discharged by software`
@@ -54,4 +54,4 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md:91`
+  - `atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md:91`

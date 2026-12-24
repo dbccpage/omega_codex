@@ -51,27 +51,27 @@
         "state": "pre-change source consumer; unchanged path"
       },
       {
-        "path": "evidence/quality/pr215_l4_repair/pr244_integrated_pipeline.json",
+        "path": "../../evidence/quality/pr215_l4_repair/pr244_integrated_pipeline.json",
         "sha256": "a9d07e38eacb91d918590d8a4b03eb0e996a73ed44f314f5bc1b7f19b1d7ac27",
         "state": "pre-change source consumer; unchanged path"
       },
       {
-        "path": "evidence/quality/functor_shell_pr/campaign_checks_attempt1.json",
+        "path": "../../evidence/quality/functor_shell_pr/campaign_checks_attempt1.json",
         "sha256": "b2fd62d5a56ead47b99c82550d9f0e974462c630ac7231a149080f17f1eccf1e",
         "state": "pre-change source consumer; unchanged path"
       },
       {
-        "path": "evidence/quality/functor_shell_pr/campaign_checks.json",
+        "path": "../../evidence/quality/functor_shell_pr/campaign_checks.json",
         "sha256": "e435c67feb9ad4035bee76a5390fe08cfc0bf53257a9520e3a402772da4f61ac",
         "state": "pre-change source consumer; unchanged path"
       },
       {
-        "path": "evidence/quality/pr215_l4_repair/final_combined_pipeline.json",
+        "path": "../../evidence/quality/pr215_l4_repair/final_combined_pipeline.json",
         "sha256": "5fe198b3ece9298c37330ab98940ca2f533f2e9723c9b5271abea0afabccb729",
         "state": "pre-change source consumer; unchanged path"
       },
       {
-        "path": "evidence/quality/pr215_l4_repair/final_acceptance.json",
+        "path": "../../evidence/quality/pr215_l4_repair/final_acceptance.json",
         "sha256": "49fe4bd5e7165a16c2c4e5474450e8f641280d0c8bbada01373d344d8045dde0",
         "state": "pre-change source consumer; unchanged path"
       },
@@ -1141,27 +1141,27 @@
             "state": "pre-change source consumer; unchanged path"
           },
           {
-            "path": "evidence/quality/pr215_l4_repair/pr244_integrated_pipeline.json",
+            "path": "../../evidence/quality/pr215_l4_repair/pr244_integrated_pipeline.json",
             "sha256": "a9d07e38eacb91d918590d8a4b03eb0e996a73ed44f314f5bc1b7f19b1d7ac27",
             "state": "pre-change source consumer; unchanged path"
           },
           {
-            "path": "evidence/quality/functor_shell_pr/campaign_checks_attempt1.json",
+            "path": "../../evidence/quality/functor_shell_pr/campaign_checks_attempt1.json",
             "sha256": "b2fd62d5a56ead47b99c82550d9f0e974462c630ac7231a149080f17f1eccf1e",
             "state": "pre-change source consumer; unchanged path"
           },
           {
-            "path": "evidence/quality/functor_shell_pr/campaign_checks.json",
+            "path": "../../evidence/quality/functor_shell_pr/campaign_checks.json",
             "sha256": "e435c67feb9ad4035bee76a5390fe08cfc0bf53257a9520e3a402772da4f61ac",
             "state": "pre-change source consumer; unchanged path"
           },
           {
-            "path": "evidence/quality/pr215_l4_repair/final_combined_pipeline.json",
+            "path": "../../evidence/quality/pr215_l4_repair/final_combined_pipeline.json",
             "sha256": "5fe198b3ece9298c37330ab98940ca2f533f2e9723c9b5271abea0afabccb729",
             "state": "pre-change source consumer; unchanged path"
           },
           {
-            "path": "evidence/quality/pr215_l4_repair/final_acceptance.json",
+            "path": "../../evidence/quality/pr215_l4_repair/final_acceptance.json",
             "sha256": "49fe4bd5e7165a16c2c4e5474450e8f641280d0c8bbada01373d344d8045dde0",
             "state": "pre-change source consumer; unchanged path"
           },

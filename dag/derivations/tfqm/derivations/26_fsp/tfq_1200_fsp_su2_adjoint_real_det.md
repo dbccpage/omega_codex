@@ -35,22 +35,22 @@ Cited NonAbelianGaugeSigns.lean::su2_adjoint_fermion_real_determinant does not e
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_center_blind`
-- `fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_transpose_mul_self`
-- `fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_det_eq_norm_cube`
-- `fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_det_one`
-- `fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.antiunitary_intertwiner_det_conj`
-- `fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.antiunitary_intertwiner_det_im_zero`
-- `fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.antiunitary_intertwiner_two_flavor_nonneg`
-- `fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.chargeConj4_intertwines_gamma4d`
-- `fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_intertwined`
-- `fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_det_conj`
-- `fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_det_im_zero`
-- `fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.reality_not_positivity_witness`
-- `fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.skew2_det_eq_pfaffian2_sq`
-- `fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.majorana_pfaffian2_sign_flip`
-- `fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.skew4_det_eq_pfaffian4_sq`
-- `fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.majorana_pfaffian4_sign_flip`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_center_blind`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_transpose_mul_self`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_det_eq_norm_cube`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_det_one`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.antiunitary_intertwiner_det_conj`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.antiunitary_intertwiner_det_im_zero`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.antiunitary_intertwiner_two_flavor_nonneg`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.chargeConj4_intertwines_gamma4d`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_intertwined`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_det_conj`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_det_im_zero`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.reality_not_positivity_witness`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.skew2_det_eq_pfaffian2_sq`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.majorana_pfaffian2_sign_flip`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.skew4_det_eq_pfaffian4_sq`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.majorana_pfaffian4_sign_flip`
 
 ### Rust Certifiers
 - *none*

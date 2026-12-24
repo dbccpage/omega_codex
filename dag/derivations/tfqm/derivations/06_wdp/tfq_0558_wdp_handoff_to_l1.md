@@ -30,8 +30,8 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.boundary_leakage_ne_quotient_on_harmonic_cycle`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.lggrQuotientVerdict`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.boundary_leakage_ne_quotient_on_harmonic_cycle`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.lggrQuotientVerdict`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean)
 - [`lean4/PregenesisWdpHandoffToL1.lean::closed_verdict`](../../../lean4/PregenesisWdpHandoffToL1.lean)
 - [`lean4/PregenesisWdpHandoffToL1.lean::distance_at_least`](../../../lean4/PregenesisWdpHandoffToL1.lean)
 - [`lean4/PregenesisWdpHandoffToL1.lean::equal_report_passes`](../../../lean4/PregenesisWdpHandoffToL1.lean)
@@ -59,7 +59,7 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md:1487-1498`
+  - `atlas/ANA-004-WDP/paper.md:1487-1498`
   - `external:sha256:9a1730f57c42c3111eb85d7b6cadcb15df23977da40a21fd46da4aee5383c594:147-161`
   - `external:sha256:35f78837687555be2e5cc5c69fc60f0f4e25937d2fad1d38bd0efb491e573a31:116-120`
   - `dag/derivations/independent/pgw-wdp-handoff-to-l1.md:5`

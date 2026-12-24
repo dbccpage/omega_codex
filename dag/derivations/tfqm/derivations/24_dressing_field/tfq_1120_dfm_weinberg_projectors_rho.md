@@ -34,14 +34,14 @@ The two existing theorems state exactly these identities by ext and grind over R
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::weinberg_projectors_complete_orthogonal_idempotent`
-- `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::ew_custodial_rho_eq_one`
+- `fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean::weinberg_projectors_complete_orthogonal_idempotent`
+- `fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean::ew_custodial_rho_eq_one`
 
 ### Rust Certifiers
 - *none*
 
 ### Python Checks
-- `code/rust/src/ravera_dfm/lib.rs::pillar6`
+- `code/rust/sciences/physics/quantum_physics/field_theory/dressing_field_method/lib.rs::pillar6`
 
 ### Cited by the source, not in this checkout
 - `external:fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::weinberg_rational_projectors_and_custodial_rho_one (name cited by the dossier; no such declaration in the file)`
@@ -58,4 +58,4 @@ The two existing theorems state exactly these identities by ext and grind over R
 
 - **Cited Sources**:
   - `dag/derivations/24_dressing_field/ravera_dfm_dossier.md:174-176`
-  - `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean:70-111`
+  - `fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean:70-111`

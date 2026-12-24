@@ -15,7 +15,7 @@ Checks:
 3. Scope separation between the 1D rational scalar tree identity in `FiniteQM.lean` and
    the 3x3 Q(i) matrix link evaluation, plus module-title fence (`ravera_dfm_finite_to_continuum.rs`
    is not a bridge theorem).
-4. Repository source and Lean 4 theorem anchors in `fm/lean/FiniteQM.lean` and
+4. Repository source and Lean 4 theorem anchors in `fm/lean/Sciences/Physics/Quantum/FiniteQM.lean` and
    `lean4/Su3GribovDiamond.lean`.
 """
 
@@ -206,10 +206,10 @@ def run_all_checks() -> dict[str, Any]:
     # Family 3: Repo source and Lean file verification
     # -------------------------------------------------------------------------
     repo_root = Path(__file__).resolve().parents[4]
-    fqm = repo_root / "fm/lean/FiniteQM.lean"
+    fqm = repo_root / "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean"
     lean_file = repo_root / "lean4/Su3GribovDiamond.lean"
 
-    record(fqm.exists(), "fm/lean/FiniteQM.lean exists")
+    record(fqm.exists(), "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean exists")
     record(lean_file.exists(), "lean4/Su3GribovDiamond.lean exists")
 
     fqm_src = fqm.read_text(encoding="utf-8")

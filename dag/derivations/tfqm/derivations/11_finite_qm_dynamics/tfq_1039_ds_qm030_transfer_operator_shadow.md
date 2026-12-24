@@ -30,8 +30,8 @@ Unmet after the PFP review: Formalize the full arbitrary finite action/dual sum 
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm030_032_033_041_043_dynamics_and_heisenberg_duality`
-- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm030_032_graded_pathsum_overcount_transfer_and_feynman_shadow`
+- `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm030_032_033_041_043_dynamics_and_heisenberg_duality`
+- `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm030_032_graded_pathsum_overcount_transfer_and_feynman_shadow`
 
 ### Rust Certifiers
 - `code/rust/src/qm/campaigns/discrete_walk.rs::verify`
@@ -40,8 +40,8 @@ Unmet after the PFP review: Formalize the full arbitrary finite action/dual sum 
 - `external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche13_ds_qm_final_16_second_witness_closure_witness`
 
 ### Python Checks
-- `code/rust/src/finite_probability/dynamics_exact.rs::evaluate`
-- `code/rust/src/finite_probability/dynamics_exact.rs::dynamics_path`
+- `code/rust/math/finite_probability/dynamics_exact.rs::evaluate`
+- `code/rust/math/finite_probability/dynamics_exact.rs::dynamics_path`
 
 ---
 

@@ -3,7 +3,7 @@
 
 Verifies the companion-control invariants re-exported by
 code/python/src/majorana/majorana_evaluator.py and the carrier conversion
-boundary in code/rust/src/wdp/lib.rs, while contrasting Paper 009 reflexivity
+boundary in code/rust/wdp/lib.rs, while contrasting Paper 009 reflexivity
 declarations (Nat.le_refl (n*n*n) and enum rfl) with actual GF(2) boundary-rank
 tetron homology:
 1. Gaussian elimination exact step count sum_{k=1}^{n-1} k^2 = (n-1)n(2n-1)/6

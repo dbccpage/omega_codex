@@ -71,7 +71,7 @@ inverse_difference is the inverse-propagator identity for every integer momentum
 
 - **Cited Sources**:
   - `dag/derivations/24_dressing_field/ravera_dfm_dossier.md:139-141`
-  - `code/rust/src/ravera_dfm/lib.rs`
+  - `code/rust/sciences/physics/quantum_physics/field_theory/dressing_field_method/lib.rs`
   - `lean4/DressingFieldZ1Z2CountertermFence.lean`
   - `dag/derivations/independent/dfm-z1-z2-counterterm-fence.md`
   - `dag/derivations/24_dressing_field/checks/dfm-z1-z2-counterterm-fence.py`

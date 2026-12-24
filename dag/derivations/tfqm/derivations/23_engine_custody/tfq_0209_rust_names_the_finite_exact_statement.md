@@ -31,8 +31,8 @@ In accordance with strict constructive principles:
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - [`absent: no local rust twin located for external:sha256:70c158328f038a7c76fcacc04288b142250b1121803c1c0c511aa71943a83782`](../../code/rust/src/)
 - [`absent: no local rust twin located for external:sha256:d8a797c3e2b79dea816a3ec3cffb85eb0179b327e0ffd5f08789bd59d72829a6`](../../code/rust/src/)
-- [`code/rust/src/wdp/prime_algos/prime_algorithm_0.rs`](../../code/rust/src/)
-- [`code/rust/src/wdp/coda/q/finite_shadow_exact.rs`](../../code/rust/src/)
+- [`code/rust/wdp/prime_algos/prime_algorithm_0.rs`](../../code/rust/src/)
+- [`code/rust/wdp/coda/q/finite_shadow_exact.rs`](../../code/rust/src/)
 
 ---
 

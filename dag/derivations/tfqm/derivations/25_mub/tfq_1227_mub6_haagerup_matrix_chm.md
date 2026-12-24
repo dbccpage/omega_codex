@@ -28,7 +28,7 @@ haagerupMatrix_isCH6 is IsCH6 for one fixed literal matrix; no family parameter 
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `fm/lean/Studies/MasterClassification.lean::haagerupMatrix_isCH6`
+- `fm/lean/Derivations/Studies/MasterClassification.lean::haagerupMatrix_isCH6`
 
 ### Rust Certifiers
 - *none*

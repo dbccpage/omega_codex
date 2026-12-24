@@ -36,8 +36,8 @@ In accordance with strict constructive principles:
 *Formalization active. Proof obligations tracked under zero-sorry regime.*
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`code/rust/src/wdp/obstruction.rs`](../../code/rust/src/)
-- [`code/rust/src/wdp/fenchel_duality.rs`](../../code/rust/src/)
+- [`code/rust/wdp/obstruction.rs`](../../code/rust/src/)
+- [`code/rust/wdp/fenchel_duality.rs`](../../code/rust/src/)
 
 ---
 

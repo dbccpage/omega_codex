@@ -17,7 +17,7 @@ Claim: an exact rational Positivstellensatz identity -1 = sum p_i s_i^2 + sum q_
 No such certificate is in the checkout; the only Stengle identity present (singular Segre slice, residual R7) is NOT_A_CERTIFICATE because its separating polynomial equals -1/1000 on the slice by construction.
 
 ### Witness Audit
-fm/lean/Studies/MasterClassification.lean::singular_segre_stengle_identity is an identity in Q[a,b,c,d] on a declared slice in which the CHM equations do not enter.
+fm/lean/Derivations/Studies/MasterClassification.lean::singular_segre_stengle_identity is an identity in Q[a,b,c,d] on a declared slice in which the CHM equations do not enter.
 
 ---
 

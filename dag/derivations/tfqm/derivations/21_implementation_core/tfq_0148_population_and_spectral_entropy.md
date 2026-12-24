@@ -32,7 +32,7 @@ In accordance with strict constructive principles:
 - [`absent: no local rust twin located for external:sha256:a535b66c7800bd1d4f29228891ab5a6c23dd8ce3173c2521621c366686fe5ab5`](../../code/rust/src/)
 - [`absent: no local rust twin located for external:sha256:b4c75f1ec3426411ee8aefa7428ed3b708ee0263ab2507b10ceca7a821abb88a`](../../code/rust/src/)
 - [`absent: no local rust twin located for external:sha256:6b45e868adad0c8c25b9149e44f80dc42b29baa7b7e5840ae018b5b4d162293c`](../../code/rust/src/)
-- [`code/rust/src/finite_probability/majorization.rs`](../../code/rust/src/)
+- [`code/rust/math/finite_probability/majorization.rs`](../../code/rust/src/)
 
 ---
 

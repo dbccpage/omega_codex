@@ -110,4 +110,4 @@ The useful content is narrow and exact: the classical pair (action, transported 
 - `dag/derivations/evidence/classical_action_wave/checks/classical_action_wave_check.py`: exact SymPy check, imports no repository code.
 - `dag/derivations/evidence/classical_action_wave/checks/gaussian_normalised_counterexample_check.py`: exact SymPy check of the Gaussian counterexample with the density of integral 1; imports no repository code; it is not part of `verify.py`, and its run is recorded in `dag/derivations/evidence/classical_action_wave/gaussian_normalised_counterexample_receipt.json` (script bytes, pinned check names, results).
 - `dag/derivations/evidence/classical_action_wave/verify.py`: replays both and writes the receipt.
-- Bell comparison: `fm/lean/CHSHNormAdmission.lean` (`deterministic_local_bound`, `positive_mixture_bound`, `l2_attainment`), node `FQ-CHSH-NORM-ADMISSION-COMPARISON`.
+- Bell comparison: `fm/lean/Sciences/Physics/Quantum/CHSHNormAdmission.lean` (`deterministic_local_bound`, `positive_mixture_bound`, `l2_attainment`), node `FQ-CHSH-NORM-ADMISSION-COMPARISON`.

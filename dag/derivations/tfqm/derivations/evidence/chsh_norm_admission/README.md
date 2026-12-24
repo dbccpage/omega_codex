@@ -3,7 +3,7 @@
 This directory accompanies DAG node `FQ-CHSH-NORM-ADMISSION-COMPARISON` and the [TFQ-2621 derivation note](../../dag/derivations/10_finite_qm_core/tfq_2621_chsh_norm_admission_comparison.md).
 
 - `verify.py` replays everything below and writes `verification.json`.
-- `verification.json` records the Lean compilation, the axiom report of each of the 100 theorems in `fm/lean/CHSHNormAdmission.lean`, the exact-arithmetic tests, the atlas check, a full DAG validation, and the sha256 of every input. Its `scope_passed` field covers this slice only; it does not mean the whole repository is validated.
+- `verification.json` records the Lean compilation, the axiom report of each of the 100 theorems in `fm/lean/Sciences/Physics/Quantum/CHSHNormAdmission.lean`, the exact-arithmetic tests, the atlas check, a full DAG validation, and the sha256 of every input. Its `scope_passed` field covers this slice only; it does not mean the whole repository is validated.
 - `checks/` holds exact finite checks that sit beside the Lean file:
   - `test_chsh_norm_characterizations.py` checks, mostly in exact rational arithmetic, plane and matrix instances of the identities the Lean theorems state in general (Apollonius, Frechet, Birkhoff-James, Schoenberg, Ficken, the spin factor, the information-causality quadratic bound, and others), plus a few classical inequalities with no Lean counterpart here (Clarkson, Hanner, the Grothendieck constant).
   - `test_chsh_norm_frontier_witnesses.py` holds exact examples around the same question (l1 descent, phase-blind interference, partial transpose, the Albert algebra, and others). Most have no Lean counterpart; they are tests of examples, not theorems.
@@ -26,7 +26,7 @@ Existing historical receipts and the Genesis-to-Hilbert gaps are not discharged 
 From the repository root, after `lake build CHSHAdmission` in `lean4/`:
 
 ```
-python evidence/chsh_norm_admission/verify.py
+python verify.py
 ```
 
 The driver uses the toolchain named in `lean4/lean-toolchain` under `ELAN_HOME`; supply `--lean-bin PATH` if it is installed elsewhere. It recompiles the module, checks that exactly the 100 expected theorems report axioms and that those axioms are only `propext`, `Classical.choice` and `Quot.sound`, checks that the source has no `sorry`, `admit` or `axiom`, runs the exact Rust tests (`cargo test -p tfqm_chsh_norm_admission`) and the checks in `checks/`, checks atlas synchronization (`cargo test -p theory_of_finite_qm --test qm_atlas_loc`), validates the DAG, and writes a receipt bound to the source hashes. Commands and working directories in the receipt are relative to the repository.

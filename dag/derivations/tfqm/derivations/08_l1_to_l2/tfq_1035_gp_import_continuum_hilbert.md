@@ -34,8 +34,8 @@ OPEN gap GAP-F001-S000-002 (continuum interface)
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm072_073_090_and_fq_import_boundary_certificates`
-- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_and_ds_imported_assumption_separation_certificates`
+- `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm072_073_090_and_fq_import_boundary_certificates`
+- `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_and_ds_imported_assumption_separation_certificates`
 - `fm/lean/ProofChecks/ContinuumHilbertImport.lean::ContinuumHilbertImport.closedTail`
 - `fm/lean/ProofChecks/ContinuumHilbertImport.lean::ContinuumHilbertImport.scaledTailIsOne`
 - `fm/lean/ProofChecks/ContinuumHilbertImport.lean::ContinuumHilbertImport.sumDiff`

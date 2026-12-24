@@ -2,7 +2,7 @@
 
 ## 1. Scope and 8-Stage Architecture
 
-This note documents the Phase 5 formalization in `fm/lean/Studies/ContinuumDerivationSpine.lean` and its exact-arithmetic verification suite (`code/rust/src/gleason_checks/src/spine.rs`, its tests in `code/rust/src/gleason_checks/tests/`, `dag/derivations/evidence/lean_receipts/continuum_derivation_spine_receipt.json`).
+This note documents the Phase 5 formalization in `fm/lean/Sciences/Physics/Quantum/ContinuumDerivationSpine.lean` and its exact-arithmetic verification suite (`code/rust/sciences/physics/quantum_physics/verification/gleason_checks/spine.rs`, its tests in `code/rust/lggr/evaluation/tests/`, `dag/derivations/evidence/lean_receipts/continuum_derivation_spine_receipt.json`).
 
 Integrating the Phase 2 finite Gleason model (`fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean`), the Phase 3 continuum shadow and bridge (`fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean`), and the Phase 4 continuum Gleason development (`fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean`), Phase 5 formalizes the 8-stage mathematical derivation spine toward continuum quantum mechanics:
 
@@ -23,10 +23,10 @@ Integrating the Phase 2 finite Gleason model (`fm/lean/Math/QuantumInfo/BornGaus
 
 1. **What it supports**:
    - Supports in Lean 4 (using only standard axioms `propext`, `Classical.choice`, `Quot.sound`) the 8-stage algebraic and analytic spine connecting Gaussian-rational amplitudes, inner-product polarization, Gram-factorized state/effect cones, composite local-tomography dimension counting, unitary/skew-Hermitian dynamics, Kraus/Lüders updates, tight directed continuum limits, and discrete lattice Laplacian scaling.
-   - Supports via exact rational arithmetic in `code/rust/src/gleason_checks/src/spine.rs` all 8 stage witnesses recorded in `dag/derivations/evidence/lean_receipts/continuum_derivation_spine_receipt.json`.
+   - Supports via exact rational arithmetic in `code/rust/sciences/physics/quantum_physics/verification/gleason_checks/spine.rs` all 8 stage witnesses recorded in `dag/derivations/evidence/lean_receipts/continuum_derivation_spine_receipt.json`.
 2. **What it does not support**:
    - Does not claim an unconditional derivation of continuum regularity, $\sigma$-additivity, or continuum differentiability from finite algebra alone; each continuum bridge stage explicitly declares its regularity, tightness (`IsTightState`), or polynomial smoothness hypothesis.
 3. **The narrowest defensible claim**:
-   - All theorems in `fm/lean/Studies/ContinuumDerivationSpine.lean` are kernel-checked without `sorry` or non-standard axioms, and all finite-arithmetic witnesses in `dag/derivations/evidence/lean_receipts/continuum_derivation_spine_receipt.json` are independently verified by `code/rust/src/gleason_checks/src/spine.rs` (`gleason-checks spine --check`).
+   - All theorems in `fm/lean/Sciences/Physics/Quantum/ContinuumDerivationSpine.lean` are kernel-checked without `sorry` or non-standard axioms, and all finite-arithmetic witnesses in `dag/derivations/evidence/lean_receipts/continuum_derivation_spine_receipt.json` are independently verified by `code/rust/sciences/physics/quantum_physics/verification/gleason_checks/spine.rs` (`gleason-checks spine --check`).
 4. **The next test needed**:
    - Extend the infinite-dimensional tightness and discrete lattice Laplacian stages to interacting multi-particle lattice gauge models and non-commutative $C^*$-algebraic inductive limits.
