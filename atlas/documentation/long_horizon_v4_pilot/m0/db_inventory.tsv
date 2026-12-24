@@ -1,0 +1,6 @@
+schema	documented_evidence	migrated	deployed_accessible	populated	actively_written	notes
+codex_studio	documented+code_search_45_hits	BLOCKED	BLOCKED	BLOCKED	BLOCKED	alembic 0001/0002 per appendix; FK lead supplied
+omega_memory	documented+58_hits; supplied 23 tables	BLOCKED	BLOCKED	BLOCKED	BLOCKED	claim_versions etc supplied names only
+codex_derivations	appendix SQL file; supplied 15 tables	BLOCKED	BLOCKED	BLOCKED	BLOCKED	objects/sections/morphisms/relocations supplied
+eschaton_lean	supplied 9 tables; 0 code-search hits at main for exact term	BLOCKED	BLOCKED	BLOCKED	BLOCKED	source/decl/disposition supplied; term may differ in code
+omega_library	31 search hits (notes/docs sample)	BLOCKED	BLOCKED	BLOCKED	BLOCKED	separate paper library candidate
