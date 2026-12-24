@@ -184,7 +184,7 @@ Full experimental report: [reconstruction_experiment_001.md](../research/reconst
   - `C03-clean` (`v4.33.0`, `141` Aleph + `17` One stale orphan `.olean`s excluded, proof bodies omitted): `698` live `.olean`s, `63,619` decls, `597,437` dep edges, `1,291,215` unique / `7,547,614` visits (`5.85×`), `77.91 MB` Peak RSS, `254,875.85 ms`, `814,911,488 B` DB, `qc=ok`, `0` FK errors, `old_head=9,642 → conclusion_head=40,190` (`4.17×`).
   - `I04-Math-10k` (`v4.34.1`, read-only source inventory): `11,582` `.lean` files across `8` roots, `25,188` resolved / `8,397` unresolved (`8,362` external, `35` missing), `0` ambiguous / `0` duplicate module identities, `121` complete closures, `49,841.89 ms` (`232.4 files/s`).
 - **Vertical B flat Lean modules (`PROVED`, bounded models):** `fm/lean/Aleph/0.0.0.0.0.MinusOne.lean` (`9/11` zero-axiom, `2/11` `[propext]`), `0.0.0.0.0.PreMark.lean` (`4/4` zero-axiom), and `0.0.0.0.8.GenerativeReconstruction.lean` (`R01`–`R20`, `36/45` zero-axiom, `9/45` `[propext]`/`[Quot.sound]`, `0` `sorry`, `0` `Classical.choice`, `0` custom axioms).
-- **Zero destructive deletions:** No tracked files under `fm/lean/Aleph/`, `fm/lean/Math/`, or `ANA-666-ONE-AND-ALEPH/` were modified or deleted; live PostgreSQL was not touched.
+- **Zero destructive deletions:** No tracked files under `fm/lean/Aleph/`, `fm/lean/Math/`, or `ANA-000-ONE-ALEPH/` were modified or deleted; live PostgreSQL was not touched.
 
 ## PR #1559 Review Repairs (2026-12-19)
 

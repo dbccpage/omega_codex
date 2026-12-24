@@ -174,7 +174,7 @@ cargo test --locked --offline --manifest-path src/aleph/ir/Cargo.toml
 python3 -m unittest -v omega_engine_one_aleph_ir/tests/test_dual_vertical_v1.py \
   omega_engine_one_aleph_ir/tests/test_store_compat_and_recovery.py \
   omega_engine_one_aleph_ir/tests/test_reconstruction_review.py
-lake --dir atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4 build \
+lake --dir atlas/ANA-000-ONE-ALEPH/lean4 build \
   'One.«8.0.WitnessedDifference»' 'One.«8.1.CodaPrimitiveAxiomatics»'
 ```
 

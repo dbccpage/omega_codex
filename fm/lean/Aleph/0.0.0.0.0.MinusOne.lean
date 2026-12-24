@@ -9,7 +9,7 @@ only; no `sorry`, no `admit`, no `propext`, no `funext`, no `Classical.choice`,
 no `Quot.sound`, no `omega`).
 
 Provenance: consolidated from
-`atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4/One/0.0.MinusOne.lean`
+`atlas/ANA-000-ONE-ALEPH/lean4/One/0.0.MinusOne.lean`
 and `One/4.0.ConstructiveSynthesis.lean` (`F01` exclusive-verdict repair,
 `4`-tier gluing stratification, Lawvere self-pairing theorem, and exact
 `bitConfrontation` bridge into functional `KernelO`).

@@ -1,8 +1,0 @@
-[
-  {
-    "path": "experiments/anomalon/omega_engine_moscow/woland/003_kwik_kwio_and_matryoshka_design.md",
-    "sha256": "",
-    "reason": "calibration_held_out",
-    "detail": "Excluded held-out manual consolidation baseline (M-01)"
-  }
-]

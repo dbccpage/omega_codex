@@ -1,2 +1,0 @@
-"//! Cycle-aware generator driven by Ξ (Xi) witnesses.\n//!\n//! When the obstruction runtime detects low structural coherence (Ξ < threshold),\n//! a standard generator has no information about *where* the incoherence lives.\n//! This module provides a 
-<truncated 15266 bytes>

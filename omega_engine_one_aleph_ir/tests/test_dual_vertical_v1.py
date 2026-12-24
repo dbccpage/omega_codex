@@ -657,7 +657,7 @@ class TestDualVerticalV1(unittest.TestCase):
             / "atlas"
             / "papers"
             / "000_anomalon_cosmos"
-            / "ANA-666-ONE-AND-ALEPH"
+            / "ANA-000-ONE-ALEPH"
             / "lean4"
         )
         targets = (

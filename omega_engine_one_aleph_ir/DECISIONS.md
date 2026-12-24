@@ -42,7 +42,7 @@ AuthorityEffect: None. Baseline commit: `b6cd3b49c135dfc4da343b6476aa842c502682f
 ## D006 — Lean toolchain drift (`4.33.0` vs `4.34.1` vs `4.35.0`)
 
 - **Observation:**
-  - Root `lean-toolchain`, `fm/lean/lean-toolchain`, `ANA-666-ONE-AND-ALEPH/lean4/lean-toolchain`, and `production.py:TOOLCHAIN` pin **`4.33.0`**.
+  - Root `lean-toolchain`, `fm/lean/lean-toolchain`, `ANA-000-ONE-ALEPH/lean4/lean-toolchain`, and `production.py:TOOLCHAIN` pin **`4.33.0`**.
   - `fm/lean/Math/lean-toolchain` pins **`4.34.1`**.
   - `verify.py` (`DEFAULT_LEAN` POSIX path, `TOOLCHAIN_LABEL = "toolchain-upgraded"`), `ExportIR.lean` header comment, `evaluate.py:DEFAULT_TOOLCHAIN`, `reproduction_manifest.json`, and 3 tests (`test_evaluate_adversarial.py:281`, `test_verify_obstruction_refine.py:86`, `test_schemas_e2e.py:323`) hardcode **`4.35.0`**.
 - **Defect:** `verify.py` appends `[toolchain-upgraded]` even when running Lean `4.33.0`!
@@ -56,7 +56,7 @@ AuthorityEffect: None. Baseline commit: `b6cd3b49c135dfc4da343b6476aa842c502682f
 ## D008 — Receipt digest mismatch & stale paths & duplicate Lean owner
 
 - **Receipt mismatch:** `ExportIR.lean` emits `artifact_digest` using `fnv-1a-64` (`artifact_digest_alg: "fnv-1a-64"`), whereas `aleph_ir/export_receipt.py` computes `sha256` with no algorithm field. Must standardize (prefer `sha256` on Rust ingest or explicit tagged digest) before M02.
-- **Stale paths:** `ComponentBoundary.lean` is at `atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4/ComponentBoundary.lean` (not `ANA-667-ALEPH-IR` as cited in `component_boundary.py:8`, `README.md:161`, and previously `src/aleph/ir/src/lib.rs:8`). Repo-root `normal_forms/` no longer exists; YAML contracts now appear under `ANA-001-SN/normal_forms/` and `ANA-004-WDP/normal_forms/` while Rust reads `dag/derivations/10_snf_retirement/contracts_json/`.
+- **Stale paths:** `ComponentBoundary.lean` is at `atlas/ANA-000-ONE-ALEPH/lean4/ComponentBoundary.lean` (not `ANA-667-ALEPH-IR` as cited in `component_boundary.py:8`, `README.md:161`, and previously `src/aleph/ir/src/lib.rs:8`). Repo-root `normal_forms/` no longer exists; YAML contracts now appear under `ANA-001-SN/normal_forms/` and `ANA-004-WDP/normal_forms/` while Rust reads `dag/derivations/10_snf_retirement/contracts_json/`.
 - **Duplicate Lean owner:** `One/DifferentialAudit/FutureKernel.lean` (2,190 lines) remains present even though `One/Future.lean` (2,774 lines) states the staging file is deleted once landed. Do not delete without Jeremy's explicit instruction.
 
 ## D009 — Open decisions requiring Jeremy & ChatGPT approval

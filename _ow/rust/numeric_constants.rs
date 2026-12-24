@@ -1,1 +1,0 @@
-"pub const EPSILON_EIGEN: f64 = 1e-15;\npub const EPSILON_LOG_CLAMP: f64 = 1e-10;\npub const EPSILON_QUANTUM_EIGEN: f64 = 1e-12;\npub const EPSILON_QUANTUM_TOLERANCE: f64 = 1e-10;\n"

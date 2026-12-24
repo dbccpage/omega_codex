@@ -7,7 +7,7 @@
 //! `omega_engine_one_aleph_ir/aleph_ir/ir.py` (`node_content_key`) and the
 //! six-constructor partial projection in
 //! `omega_engine_one_aleph_ir/aleph_ir/one.py` (`observe`), specified by
-//! `atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4/One/AlephIR.lean`.
+//! `atlas/ANA-000-ONE-ALEPH/lean4/One/AlephIR.lean`.
 //!
 //! Hashes are indexes only; structural agreement is checked on the stored
 //! node tuple before deduplicating. A key collision with differing structure

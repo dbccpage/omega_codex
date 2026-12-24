@@ -1,2 +1,0 @@
-"//! Shared distributed identity types.\n//!\n//! Contains `WorkerId` and worker-set validation logic used by both\n//! proof-validation and candidate-evaluation coordinators.\n\nuse std::collections::BTreeSet;\n\n// ─── Worker Identity ────
-<truncated 2684 bytes>

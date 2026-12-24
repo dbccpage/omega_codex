@@ -1,9 +1,0 @@
-# What one message can convey
-
-Two receivers can require different answers while possessing the same prior. Whether a message can help depends on what the sender can distinguish. Fix the encounters, the receiver’s questions and the sender’s permitted observation. The parties share a codebook and a clock. Charge the width of one fixed-length message and require a correct answer on every encounter.
-
-Join two attained sender observations when some pair of encounters has the same receiver prior and requires different answers. Such an edge forces different messages. Conversely, a proper coloring makes the answer unique in each occupied (prior, color) cell, which gives the receiver a lookup table. A self-loop leaves the two answers inseparable at every width. For a nonempty loop-free graph the least width is the smallest number of bits that can name every color in a minimum coloring. [Argument, empty carrier and approximation terms](Bound.md)
-
-With symbols A, B and C, give the receiver one of the contexts AB, BC and CA and ask which endpoint occurred. Each context has two possible answers. A sender who sees only the symbol must color a triangle and needs two bits. The checker compared coloring with direct decoder search 768 times across 256 two-symbol relations. The triangle and the general coloring argument have separate evidence. [Rust comparison](../../receipts/bound.json) · [Lean adapter](../../lean4/PartialSender.lean)
-
-The joint review assigns the underlying results to their existing owners. Installing the decoder, agreeing on references and permitting timing or recipient choice to carry information all change the bill. Applying the result to a desk requires identifying its actual outgoing port and its recipient’s whole prior. [Claim-family review](../../../TEMP/REVIEW.md#3-knowledge-transfer-claim-support-and-limits)

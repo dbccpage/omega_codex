@@ -1,15 +1,30 @@
 """Multi-provider progressive research runner (NVIDIA Integrate + OpenRouter).
 
+Reads exclusively from `prompts.md` located in the same folder as this script.
+
+Expected `prompts.md` format:
+    # Research — Projection Obstruction
+
+    ## Prompts
+
+    ### Prompt 1 — Desc Slug for Prompt 1
+
+    Prompt 1 body...
+
+    ### Prompt 2 — Desc Slug for Prompt 2
+
+    Prompt 2 body...
+
 PowerShell examples:
     python nvidia.py --models-list
-    python nvidia.py NEMOTRON-ULTRA --list
+    python nvidia.py --list
     python nvidia.py NEMOTRON-ULTRA 1 --dry-run
     python nvidia.py --models OR-NEMOTRON-ULTRA,OR-FLINT 1 2 3 --progressive --resume
     python nvidia.py --models OR-DEEPSEEK-1214 --allow-paid 6 7 --progressive --resume
-    python nvidia.py KIMI-PRO 1 --reasoning-effort high --context-file ../../atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/docs/two_ships/paper.md
+    python nvidia.py KIMI-PRO 1 --reasoning-effort high
 
 Dependencies: pip install requests python-dotenv
-Credentials: NVIDIA_API_KEY and/or OPENROUTER_API_KEY in repository .env (or .ENV).
+Credentials: NVIDIA_API_KEY and/or OPENROUTER_API_KEY in .env (or .ENV) or environment.
 Paid OpenRouter models require --allow-paid.
 AuthorityEffect: None.
 """
@@ -17,11 +32,13 @@ AuthorityEffect: None.
 from __future__ import annotations
 
 import argparse
+import copy
 import json
 import os
 import re
 import sys
 import time
+from dataclasses import dataclass
 from pathlib import Path
 
 DEFAULT_MODEL = "NEMOTRON-ULTRA"
@@ -29,7 +46,7 @@ DEFAULT_MODEL = "NEMOTRON-ULTRA"
 NVIDIA_URL = "https://integrate.api.nvidia.com/v1/chat/completions"
 OPENROUTER_URL = "https://openrouter.ai/api/v1/chat/completions"
 
-MODELS = {
+MODELS: dict[str, dict] = {
     # NVIDIA Integrate (free tier / NVIDIA_API_KEY)
     "KIMI-PRO": {
         "provider": "nvidia",
@@ -159,176 +176,267 @@ MODELS = {
 }
 
 HERE = Path(__file__).resolve().parent
+PROMPTS_FILE = HERE / "prompts.md"
+DEFAULT_OUTPUT = HERE / "nvidia_output.md"
+
+_H1_RE = re.compile(r"^#[ \t]+(.+?)[ \t]*$")
+_PROMPTS_H2_RE = re.compile(r"^##[ \t]+Prompts[ \t]*$", re.I)
+_PROMPT_H3_RE = re.compile(
+    r"^###[ \t]+Prompt[ \t]+(\d+)(?:[ \t]*(?:—|–|--|-|:)[ \t]*(.+?))?[ \t]*$",
+    re.I,
+)
+_FENCE_RE = re.compile(r"^[ \t]*(`{3,}|~{3,})")
+_TRAILING_HR_RE = re.compile(r"(?:\n[ \t]*(?:---+|\*\*\*+|___+)[ \t]*)+\s*$")
 
 
-def find_repo_root() -> Path:
-    for root in (HERE, *HERE.parents):
-        if (root / ".git").exists():
-            return root
-    return HERE
+@dataclass(frozen=True)
+class Prompt:
+    number: int
+    slug: str
+    title: str
+    body: str
 
 
-def resolve_context_path(raw: str, repo_root: Path, input_dir: Path) -> Path:
-    cand = Path(raw.strip())
-    if cand.is_absolute() and cand.is_file():
-        return cand
-    for base in (input_dir, repo_root, Path.cwd()):
-        p = (base / cand).resolve()
-        if p.is_file():
-            return p
-    raise FileNotFoundError(f"Context file not found: {raw!r}")
+def configure_stdio() -> None:
+    for stream in (sys.stdout, sys.stderr):
+        reconfigure = getattr(stream, "reconfigure", None)
+        if callable(reconfigure):
+            reconfigure(encoding="utf-8", errors="replace")
 
 
-def parse_prompts(src: str) -> tuple[list[dict], str]:
-    section = re.search(
-        r"^##[ \t]+(?:Prompts|Execute These Queries)[ \t]*\n(.*?)(?=^#{1,2}[ \t]|\Z)",
-        src,
-        re.M | re.S | re.I,
-    )
-    if not section:
-        raise ValueError("Missing ## Prompts or ## EXECUTE THESE QUERIES")
-    context_match = re.search(r"^(##[ \t]+CONTEXT[ \t]*\n.*)", src, re.M | re.S | re.I)
-    inline_context = context_match.group(1).strip() if context_match else ""
-    raw_prompts = re.findall(
-        r"^###[ \t]+([^\n]+)\n(.*?)(?=^###[ \t]|\Z)",
-        section.group(1),
-        re.M | re.S,
-    )
-    prompts: list[dict] = []
-    for title, body in raw_prompts:
-        title = title.strip()
-        cleaned = re.sub(r"(?:\n[ \t]*---[ \t]*)+\s*$", "", body.strip()).strip()
-        if not cleaned:
-            continue
-        meta_context: list[str] = []
-        meta_models: list[str] = []
-        meta_chain: bool | None = None
-        body_lines: list[str] = []
-        in_header = True
-        for line in cleaned.splitlines():
-            if in_header and re.match(r"^Context:\s*", line, re.I):
-                val = re.split(r":", line, maxsplit=1)[1].strip()
-                meta_context.extend(x.strip() for x in val.split(",") if x.strip())
-                continue
-            if in_header and re.match(r"^Models?:\s*", line, re.I):
-                val = re.split(r":", line, maxsplit=1)[1].strip()
-                meta_models.extend(x.strip().upper() for x in val.split(",") if x.strip())
-                continue
-            if in_header and re.match(r"^Chain:\s*", line, re.I):
-                val = re.split(r":", line, maxsplit=1)[1].strip().lower()
-                meta_chain = val in ("true", "yes", "1")
-                continue
-            if in_header and not line.strip():
-                continue
-            in_header = False
-            body_lines.append(line)
+def parse_prompts(path: Path) -> tuple[str, list[Prompt]]:
+    if not path.is_file():
+        raise FileNotFoundError(f"Required input file not found: {path}")
+
+    src = path.read_text(encoding="utf-8-sig").replace("\r\n", "\n").replace("\r", "\n")
+
+    research_title = "Research"
+    in_prompts_section = False
+    fence_char: str | None = None
+    fence_len = 0
+
+    current_num: int | None = None
+    current_slug = ""
+    current_title = ""
+    current_lines: list[str] = []
+    prompts: list[Prompt] = []
+    seen_numbers: set[int] = set()
+
+    def flush_current() -> None:
+        nonlocal current_num, current_slug, current_title, current_lines
+        if current_num is None:
+            return
+        body = "\n".join(current_lines).strip()
+        body = _TRAILING_HR_RE.sub("", body).strip()
         prompts.append(
-            {
-                "title": title,
-                "body": "\n".join(body_lines).strip(),
-                "context_files": meta_context,
-                "models": meta_models,
-                "chain": meta_chain,
-            }
+            Prompt(
+                number=current_num,
+                slug=current_slug,
+                title=current_title,
+                body=body,
+            )
         )
+        current_num = None
+        current_slug = ""
+        current_title = ""
+        current_lines = []
+
+    for line in src.split("\n"):
+        fence_match = _FENCE_RE.match(line)
+        if fence_match:
+            marker = fence_match.group(1)
+            if fence_char is None:
+                fence_char = marker[0]
+                fence_len = len(marker)
+            elif marker[0] == fence_char and len(marker) >= fence_len and line.strip() == marker:
+                fence_char = None
+                fence_len = 0
+            if current_num is not None:
+                current_lines.append(line)
+            continue
+
+        if fence_char is None:
+            if not in_prompts_section:
+                m_h1 = _H1_RE.match(line)
+                if m_h1 and research_title == "Research":
+                    research_title = m_h1.group(1).strip()
+                    continue
+                if _PROMPTS_H2_RE.match(line):
+                    in_prompts_section = True
+                continue
+
+            m_h3 = _PROMPT_H3_RE.match(line)
+            if m_h3:
+                flush_current()
+                num = int(m_h3.group(1))
+                if num in seen_numbers:
+                    raise ValueError(f"Duplicate prompt number in {path.name}: Prompt {num}")
+                seen_numbers.add(num)
+                current_num = num
+                current_slug = (m_h3.group(2) or "").strip()
+                current_title = line.lstrip("#").strip()
+                continue
+
+        if in_prompts_section and current_num is not None:
+            current_lines.append(line)
+
+    flush_current()
+
+    if not in_prompts_section:
+        raise ValueError(f"Missing '## Prompts' section in {path.name}")
     if not prompts:
-        raise ValueError("No prompts found")
-    return prompts, inline_context
+        raise ValueError(f"No '### Prompt N — ...' entries found under '## Prompts' in {path.name}")
+
+    return research_title, prompts
 
 
 def load_completed_sections(output_path: Path) -> dict[str, str]:
-    """Return {title: response_text} for runner sections whose receipt has Finish reason: stop."""
+    """Return {title: response_text} for runner sections whose final receipt has Finish reason: stop."""
     completed: dict[str, str] = {}
     if not output_path.is_file():
         return completed
-    text = output_path.read_text(encoding="utf-8", errors="replace")
-    # Split only on runner-written section headers (followed by `- Model key:` or `- Model:`),
-    # never on `## ` headings inside a model's response body.
-    parts = re.split(r"(?m)^##[ \t]+(?=[^\n]+\r?\n\r?\n- Model(?: key)?: )", text)
+
+    text = output_path.read_text(encoding="utf-8", errors="replace").replace("\r\n", "\n")
+    parts = re.split(r"(?m)^##[ \t]+(?=[^\n]+\n\n- Model(?: key)?: )", text)
     for part in parts[1:]:
         nl = part.find("\n")
         if nl == -1:
             continue
         title = part[:nl].strip()
-        if "- Finish reason: stop" not in part:
+        receipt_idx = part.rfind("\n### Receipt\n")
+        if receipt_idx == -1:
             continue
-        m_resp = re.search(r"### Response\s*\n(.*?)(?=\n### Receipt|\Z)", part, re.S)
-        completed[title] = m_resp.group(1).strip() if m_resp else ""
+        receipt = part[receipt_idx:]
+        if "- Finish reason: stop" not in receipt:
+            continue
+        resp_match = re.search(r"(?m)^### Response[ \t]*\n(.*)", part[:receipt_idx], re.S)
+        if resp_match:
+            body = resp_match.group(1).strip()
+            if body:
+                completed[title] = body
     return completed
 
 
 def build_prompt_text(
-    prompt: dict,
-    inline_context: str,
-    cli_context_files: list[str],
+    prompt: Prompt,
     prior_outputs: list[tuple[str, str]],
     use_chain: bool,
     max_prior_chars: int,
-    repo_root: Path,
-    input_dir: Path,
-) -> tuple[str, list[str]]:
-    chunks = [prompt["body"]]
-    used_files: list[str] = []
-    if use_chain and prior_outputs:
-        prior_blocks = []
-        for p_title, p_text in prior_outputs:
-            trimmed = p_text if len(p_text) <= max_prior_chars else p_text[:max_prior_chars] + "\n...[truncated]..."
-            prior_blocks.append(f"### Prior Stage — {p_title}\n\n{trimmed}")
-        chunks.append("## PRIOR STAGE OUTPUTS (for progressive derivation)\n\n" + "\n\n---\n\n".join(prior_blocks))
-    ctx_list = list(prompt["context_files"]) + list(cli_context_files)
-    seen: set[Path] = set()
-    for raw in ctx_list:
-        resolved = resolve_context_path(raw, repo_root, input_dir)
-        if resolved in seen:
-            continue
-        seen.add(resolved)
-        used_files.append(str(resolved))
-        chunks.append(f"## CONTEXT FILE: {resolved.name}\n\n" + resolved.read_text(encoding="utf-8-sig", errors="replace").strip())
-    if inline_context:
-        chunks.append(inline_context)
-    return "\n\n---\n\n".join(chunks), used_files
+) -> str:
+    if not use_chain or not prior_outputs:
+        return prompt.body
+
+    prior_blocks = []
+    for p_title, p_text in prior_outputs:
+        trimmed = (
+            p_text
+            if len(p_text) <= max_prior_chars
+            else p_text[:max_prior_chars] + "\n...[truncated]..."
+        )
+        prior_blocks.append(f"### Prior Stage — {p_title}\n\n{trimmed}")
+
+    return (
+        f"{prompt.body}\n\n---\n\n"
+        "## PRIOR STAGE OUTPUTS (for progressive derivation)\n\n"
+        + "\n\n---\n\n".join(prior_blocks)
+    )
 
 
-def make_payload(config: dict, body: str, system_prompt: str, max_output_tokens: int, reasoning_effort: str) -> dict:
-    params = dict(config["parameters"])
+def make_payload(
+    config: dict,
+    body: str,
+    max_output_tokens: int,
+    reasoning_effort: str,
+) -> dict:
+    params = copy.deepcopy(config["parameters"])
     if reasoning_effort:
         if config["provider"] == "openrouter":
             params["reasoning"] = {"effort": reasoning_effort}
         elif "reasoning_effort" in params or config["id"].startswith("moonshotai/"):
             params["reasoning_effort"] = reasoning_effort
-    messages = ([{"role": "system", "content": system_prompt}] if system_prompt else []) + [
-        {"role": "user", "content": body}
-    ]
-    return dict(
-        model=config["id"],
-        messages=messages,
-        max_tokens=max_output_tokens,
-        stream=True,
+    return {
+        "model": config["id"],
+        "messages": [{"role": "user", "content": body}],
+        "max_tokens": max_output_tokens,
+        "stream": True,
         **params,
-    )
+    }
+
+
+def load_env_files() -> None:
+    from dotenv import load_dotenv
+
+    for root in (HERE, *HERE.parents):
+        for name in (".env", ".ENV"):
+            env_file = root / name
+            if env_file.is_file():
+                load_dotenv(env_file, override=False)
+
+
+def parse_cli_models_and_picks(
+    parser: argparse.ArgumentParser,
+    positionals: list[str],
+    models_flag: str,
+    available_numbers: list[int],
+) -> tuple[list[str], list[int]]:
+    raw_picks = list(positionals)
+    if models_flag:
+        if raw_picks and not raw_picks[0].isdigit():
+            parser.error("Specify either a positional MODEL or --models, not both.")
+        cli_models = [x.strip().upper() for x in models_flag.split(",") if x.strip()]
+    elif raw_picks and not raw_picks[0].isdigit():
+        cli_models = [raw_picks.pop(0).upper()]
+    else:
+        cli_models = [DEFAULT_MODEL]
+
+    if not cli_models:
+        parser.error("No models selected.")
+    for m in cli_models:
+        if m not in MODELS:
+            parser.error(f"Unknown model {m!r}; use --models-list")
+
+    picks: list[int] = []
+    for tok in raw_picks:
+        if not tok.isdigit():
+            parser.error(f"Expected integer prompt number, got {tok!r}")
+        picks.append(int(tok))
+
+    if not picks:
+        picks = list(available_numbers)
+    else:
+        valid = set(available_numbers)
+        bad = [n for n in picks if n not in valid]
+        if bad:
+            parser.error(
+                f"Unknown prompt number(s): {', '.join(map(str, bad))}. "
+                f"Available in prompts.md: {', '.join(map(str, available_numbers))}"
+            )
+
+    return cli_models, picks
 
 
 def main() -> int:
-    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("model", nargs="?", default="", type=str.upper)
-    p.add_argument("picks", nargs="*", type=int)
-    p.add_argument("--models", default="", help="Comma-separated model keys to run/fallback across prompts.")
+    configure_stdio()
+
+    p = argparse.ArgumentParser(
+        description=__doc__,
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+    )
+    p.add_argument("args", nargs="*", help="[MODEL] [PROMPT_NUMBER ...]")
+    p.add_argument("--models", default="", help="Comma-separated model keys to try in fallback order.")
     p.add_argument("--models-list", action="store_true", help="Print all NVIDIA and OpenRouter model choices.")
     p.add_argument("--allow-paid", action="store_true", help="Authorize OpenRouter paid models.")
-    p.add_argument("-i", "--input", type=Path, default=HERE / "prompts.md")
-    p.add_argument("-o", "--output", type=Path, default=HERE / "nvidia_output.md")
-    p.add_argument("--system-file", type=Path, default=None)
-    p.add_argument("--context-file", action="append", default=[], help="Extra context markdown file (repeatable).")
-    p.add_argument("--progressive", action="store_true", help="Pass completed prior prompt outputs into subsequent prompts.")
+    p.add_argument("-o", "--output", type=Path, default=DEFAULT_OUTPUT, help="Output markdown path.")
+    p.add_argument("--progressive", action="store_true", help="Chain prior completed prompt outputs into subsequent prompts.")
     p.add_argument("--max-prior-chars", type=int, default=20000, help="Per-stage char cap when chaining prior outputs.")
     p.add_argument("--resume", action="store_true", help="Skip prompts already marked Finish reason: stop in --output.")
     p.add_argument("--include-input", action="store_true", help="Write full assembled prompt body into --output.")
     p.add_argument("--reasoning-effort", choices=["low", "medium", "high", "max"], default="")
-    p.add_argument("-l", "--list", action="store_true")
-    p.add_argument("-d", "--dry-run", action="store_true")
-    p.add_argument("--reset", action="store_true")
-    p.add_argument("--timeout", type=int, default=3600)
-    p.add_argument("--max-output-tokens", type=int, default=None)
+    p.add_argument("-l", "--list", action="store_true", help="List prompts parsed from prompts.md.")
+    p.add_argument("-d", "--dry-run", action="store_true", help="Print request metadata without calling any API.")
+    p.add_argument("--reset", action="store_true", help="Overwrite --output instead of appending.")
+    p.add_argument("--timeout", type=int, default=3600, help="Read timeout in seconds.")
+    p.add_argument("--max-output-tokens", type=int, default=None, help="Override model max_tokens.")
     a = p.parse_args()
 
     if a.models_list:
@@ -338,76 +446,67 @@ def main() -> int:
         return 0
 
     if a.timeout <= 0:
-        p.error("Timeout must be positive")
-    repo_root = find_repo_root()
-    src = a.input.read_text(encoding="utf-8-sig")
+        p.error("--timeout must be positive")
+    if a.max_prior_chars <= 0:
+        p.error("--max-prior-chars must be positive")
+
     try:
-        prompts, inline_context = parse_prompts(src)
-    except ValueError as exc:
+        research_title, prompts = parse_prompts(PROMPTS_FILE)
+    except (FileNotFoundError, ValueError) as exc:
         p.error(str(exc))
 
-    # Resolve CLI model list and numeric first positional prompt index
-    picks = list(a.picks)
-    explicit_models = False
-    cli_models: list[str] = []
-    if a.models:
-        cli_models = [x.strip().upper() for x in a.models.split(",") if x.strip()]
-        explicit_models = True
-    elif a.model:
-        if a.model.isdigit():
-            picks = [int(a.model), *picks]
-            cli_models = [DEFAULT_MODEL]
-        else:
-            cli_models = [a.model]
-            explicit_models = True
-    else:
-        cli_models = [DEFAULT_MODEL]
+    by_number = {pr.number: pr for pr in prompts}
+    ordered_numbers = [pr.number for pr in prompts]
 
-    picks = picks or list(range(1, len(prompts) + 1))
-    if any(i < 1 or i > len(prompts) for i in picks):
-        p.error(f"Prompt index must be 1–{len(prompts)}")
+    cli_models, picks = parse_cli_models_and_picks(p, a.args, a.models, ordered_numbers)
 
-    for m in cli_models:
-        if m not in MODELS:
-            p.error(f"Unknown model {m!r}; use --models-list")
     if a.list:
-        for i, pr in enumerate(prompts, 1):
-            assembled, used = build_prompt_text(
-                pr, inline_context, a.context_file, [], False, a.max_prior_chars, repo_root, a.input.parent
-            )
-            tag = f" | chain={pr['chain']}" if pr["chain"] is not None else ""
-            mtag = f" | models={','.join(pr['models'])}" if pr["models"] else ""
-            print(f"{i:3}. {pr['title']} [{len(assembled):,} chars, {len(used)} ctx files{tag}{mtag}]")
+        print(f"# {research_title} ({PROMPTS_FILE.name})")
+        for pr in prompts:
+            status = f"{len(pr.body):,} chars" if pr.body else "EMPTY"
+            print(f"  {pr.number:3}. {pr.title} [{status}]")
         return 0
 
-    system_prompt = a.system_file.read_text(encoding="utf-8-sig") if a.system_file else ""
-    prior_outputs: list[tuple[str, str]] = []
     completed = {} if a.reset else load_completed_sections(a.output)
+    outputs_by_num: dict[int, tuple[str, str]] = {
+        pr.number: (pr.title, completed[pr.title])
+        for pr in prompts
+        if pr.title in completed
+    }
+
+    def prior_for(prompt_num: int) -> list[tuple[str, str]]:
+        return [
+            outputs_by_num[n]
+            for n in ordered_numbers
+            if n < prompt_num and n in outputs_by_num
+        ]
 
     if a.dry_run:
-        for i in picks:
-            pr = prompts[i - 1]
-            mkeys = list(cli_models if explicit_models else (pr["models"] or cli_models))
-            use_chain = a.progressive or bool(pr["chain"])
-            body, used = build_prompt_text(
-                pr, inline_context, a.context_file, prior_outputs, use_chain, a.max_prior_chars, repo_root, a.input.parent
-            )
-            for mk in mkeys:
+        for num in picks:
+            pr = by_number[num]
+            if not pr.body:
+                p.error(f"Prompt {num} ({pr.title}) has an empty body in {PROMPTS_FILE.name}")
+            priors = prior_for(num)
+            body = build_prompt_text(pr, priors, a.progressive, a.max_prior_chars)
+            for mk in cli_models:
                 cfg = MODELS[mk]
                 tok_cap = a.max_output_tokens or cfg["max_tokens"]
                 if not 0 < tok_cap <= cfg["max_tokens"]:
                     p.error(f"Invalid --max-output-tokens={tok_cap} for {mk} (1–{cfg['max_tokens']})")
-                pl = make_payload(cfg, body, system_prompt, tok_cap, a.reasoning_effort)
+                pl = make_payload(cfg, body, tok_cap, a.reasoning_effort)
                 print(
                     json.dumps(
                         {
-                            "prompt_index": i,
-                            "title": pr["title"],
+                            "research_title": research_title,
+                            "input_file": str(PROMPTS_FILE),
+                            "prompt_number": pr.number,
+                            "title": pr.title,
                             "model_key": mk,
                             "provider": cfg["provider"],
                             "cost_class": cfg["cost_class"],
                             "url": cfg["url"],
-                            "context_files": used,
+                            "progressive": a.progressive,
+                            "prior_stages_attached": [t for t, _ in priors] if a.progressive else [],
                             "body_chars": len(body),
                             "payload_meta": {k: v for k, v in pl.items() if k != "messages"},
                         },
@@ -418,57 +517,59 @@ def main() -> int:
         return 0
 
     import requests
-    from dotenv import load_dotenv
 
-    for root in (HERE, *HERE.parents):
-        env_file = next((root / name for name in (".env", ".ENV") if (root / name).is_file()), None)
-        if env_file is not None:
-            load_dotenv(env_file)
-            break
+    load_env_files()
 
     a.output.parent.mkdir(parents=True, exist_ok=True)
     if a.reset or not a.output.exists():
-        a.output.write_text("# NVIDIA / OpenRouter Progressive Research Responses\n", encoding="utf-8")
-
-    failures = 0
-    for i in picks:
-        pr = prompts[i - 1]
-        title = pr["title"]
-        if a.resume and title in completed:
-            print(f"\n[{i}/{len(prompts)}] SKIP (already completed): {title}", flush=True)
-            prior_outputs.append((title, completed[title]))
-            continue
-
-        mkeys = list(cli_models if explicit_models else (pr["models"] or cli_models))
-        use_chain = a.progressive or bool(pr["chain"])
-        body, used_files = build_prompt_text(
-            pr, inline_context, a.context_file, prior_outputs, use_chain, a.max_prior_chars, repo_root, a.input.parent
+        a.output.write_text(
+            f"# {research_title} — Responses\n\n- Input: `{PROMPTS_FILE.name}`\n",
+            encoding="utf-8",
         )
 
+    failures = 0
+    total_selected = len(picks)
+    for idx, num in enumerate(picks, 1):
+        pr = by_number[num]
+        title = pr.title
+
+        if not pr.body:
+            print(f"\n[{idx}/{total_selected}] ERROR: Prompt {num} ({title}) has an empty body.", file=sys.stderr)
+            failures += 1
+            continue
+
+        if a.resume and title in completed:
+            print(f"\n[{idx}/{total_selected}] SKIP (already completed): {title}", flush=True)
+            outputs_by_num[num] = (title, completed[title])
+            continue
+
+        priors = prior_for(num)
+        body = build_prompt_text(pr, priors, a.progressive, a.max_prior_chars)
+
         succeeded = False
-        for mk in mkeys:
-            if mk not in MODELS:
-                print(f"ERROR: unknown model key {mk!r}", file=sys.stderr)
-                continue
+        for mk in cli_models:
             cfg = MODELS[mk]
             if cfg["cost_class"] == "paid" and not a.allow_paid:
                 print(f"REFUSED: {mk} ({cfg['id']}) is paid; pass --allow-paid to authorize.", file=sys.stderr)
                 continue
             key = os.getenv(cfg["key_env"])
             if not key:
-                print(f"REFUSED: {cfg['key_env']} not set in .env for {mk}.", file=sys.stderr)
+                print(f"REFUSED: {cfg['key_env']} not set for {mk}.", file=sys.stderr)
                 continue
             tok_cap = a.max_output_tokens or cfg["max_tokens"]
             if not 0 < tok_cap <= cfg["max_tokens"]:
-                print(f"ERROR: --max-output-tokens={tok_cap} out of range for {mk} (1–{cfg['max_tokens']})", file=sys.stderr)
+                print(
+                    f"ERROR: --max-output-tokens={tok_cap} out of range for {mk} (1–{cfg['max_tokens']})",
+                    file=sys.stderr,
+                )
                 continue
 
             headers = {"Authorization": f"Bearer {key}", "Accept": "text/event-stream"}
             if cfg["provider"] == "openrouter":
                 headers["X-Title"] = "omega-nvidia-progressive"
-            pl = make_payload(cfg, body, system_prompt, tok_cap, a.reasoning_effort)
+            pl = make_payload(cfg, body, tok_cap, a.reasoning_effort)
             start = time.monotonic()
-            print(f"\n[{i}/{len(prompts)}] {mk} ({cfg['id']}, {len(body):,} chars) — {title}", flush=True)
+            print(f"\n[{idx}/{total_selected}] {mk} ({cfg['id']}, {len(body):,} chars) — {title}", flush=True)
 
             with a.output.open("a", encoding="utf-8") as f:
                 f.write(
@@ -478,34 +579,50 @@ def main() -> int:
                     f"- Provider: `{cfg['provider']}` ({cfg['cost_class']})\n"
                     f"- Request parameters: {json.dumps({k: v for k, v in pl.items() if k not in ('messages', 'model', 'stream')})}\n"
                     f"- Input chars: {len(body)}\n"
-                    f"- Context files: {json.dumps(used_files)}\n"
                 )
+                if a.progressive:
+                    f.write(f"- Prior stages: {json.dumps([t for t, _ in priors])}\n")
                 if a.include_input:
                     f.write(f"\n### Input\n\n{body}\n")
                 f.write("\n### Response\n\n")
                 f.flush()
-                finish = None
+
+                finish: str | None = None
                 usage = None
-                response_id = None
+                response_id: str | None = None
                 done = False
                 collected: list[str] = []
+
                 try:
-                    with requests.post(cfg["url"], headers=headers, json=pl, stream=True, timeout=(30, a.timeout)) as r:
-                        r.raise_for_status()
+                    with requests.post(
+                        cfg["url"],
+                        headers=headers,
+                        json=pl,
+                        stream=True,
+                        timeout=(30, a.timeout),
+                    ) as r:
+                        if not r.ok:
+                            detail = r.text[:1000].strip()
+                            raise RuntimeError(f"HTTP {r.status_code} {r.reason}: {detail}")
                         r.encoding = "utf-8"
                         for line in r.iter_lines(decode_unicode=True):
                             if not line or not line.startswith("data:"):
                                 continue
                             data = line[5:].strip()
+                            if not data:
+                                continue
                             if data == "[DONE]":
                                 done = True
                                 break
-                            event = json.loads(data)
+                            try:
+                                event = json.loads(data)
+                            except json.JSONDecodeError:
+                                continue
                             if event.get("error"):
                                 raise RuntimeError(str(event["error"]))
                             response_id = event.get("id") or response_id
                             usage = event.get("usage") or usage
-                            for choice in event.get("choices", []):
+                            for choice in event.get("choices") or []:
                                 delta = choice.get("delta") or {}
                                 reasoning = delta.get("reasoning_content") or delta.get("reasoning")
                                 if isinstance(reasoning, str):
@@ -517,6 +634,7 @@ def main() -> int:
                                     f.flush()
                                     collected.append(content)
                                 finish = choice.get("finish_reason") or finish
+
                     f.write(
                         f"\n\n### Receipt\n\n"
                         f"- Response ID: {response_id}\n"
@@ -525,8 +643,10 @@ def main() -> int:
                         f"- Duration: {time.monotonic() - start:.1f}s\n"
                         f"- Usage: {json.dumps(usage)}\n"
                     )
-                    if finish == "stop" and "".join(collected).strip():
-                        prior_outputs.append((title, "".join(collected)))
+                    full_response = "".join(collected).strip()
+                    if finish == "stop" and full_response:
+                        outputs_by_num[num] = (title, full_response)
+                        completed[title] = full_response
                         succeeded = True
                         break
                 except KeyboardInterrupt:
@@ -539,7 +659,7 @@ def main() -> int:
         if not succeeded:
             failures += 1
 
-    print(f"\nCompleted: {len(picks) - failures}/{len(picks)} | Output: {a.output.resolve()}")
+    print(f"\nCompleted: {total_selected - failures}/{total_selected} | Output: {a.output.resolve()}")
     return int(bool(failures))
 
 

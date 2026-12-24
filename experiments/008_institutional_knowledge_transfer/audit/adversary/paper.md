@@ -1,7 +1,0 @@
-# What four paid examples teach after disconnection
-
-A teacher knows one of sixteen affine Boolean rules on three-bit inputs. The learner receives labels for four distinct public prompts, then answers on the remaining inputs with the teacher disconnected. Count the four transmitted labels separately from installing the rule family and its decoder. [Teaching model](../encounters/Model.md) · [Teaching and feedback replay](README.md)
-
-Exactly 56 of the 70 four-prompt sets identify the rule. In the other 14, the unseen outputs remain ambiguous. Prompts 0, 1, 2 and 3 leave the high coefficient free. Replacing 3 with 4 separates all sixteen rules for the same four labels. A learner admitting every Boolean table on the eight inputs still has sixteen completions of each four-label transcript. An out-of-family table that differs from zero only at 3 defeats the affine learner trained at 0, 1, 2 and 4. [Finite census](../../receipts/adversary.json)
-
-In the recorded simulation the affine learner and its pupil each answer 64 of 64 held-out applications. The lookup-only learner abstains on all 64. These applications reuse the eight-input domain and the installed representation. To test transfer in people, the review calls for a prespecified novel-representation task, a disconnected source, onward teaching, matched labels and budgets, and reporting abstentions and all initiated trials. [Synthesis](../../synthesis_report.md#3-teaching-study) · [Recipient study criteria](../../../TEMP/REVIEW.md#6-additional-research-with-completion-criteria)

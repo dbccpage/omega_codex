@@ -82,7 +82,7 @@ Note: On Windows, run Python tests with `cwd=omega_engine_one_aleph_ir` in small
 | Rust `aleph-ir` unit tests (R12 + `parse_json_bounded`) | `CARGO_HOME=$HOME/.cargo cargo test --offline --manifest-path src/aleph/ir/Cargo.toml` | `15 passed, 0 failed` (0 warnings) | `CHECKED` |
 | R13/R15 compat & crash recovery | `PYTHONPATH=omega_engine_one_aleph_ir py -3.12 -m unittest tests.test_store_compat_and_recovery -v` | `4 passed, 0 failed` (0 warnings) | `CHECKED` |
 | R14 `normal_forms` checker | `cargo test --offline --manifest-path code/rust/Cargo.toml -p normal_forms` | exit `0` (`contracts_catalog` `8/8`) | `CHECKED` |
-| Fresh `One/` Lean build & axiom audit | `lake build One` (`ANA-666-ONE-AND-ALEPH/lean4`) | `16/16` built, exit `0`, `380` `#print axioms`, `0` `sorryAx`/`ofReduceBool`/`trustCompiler` | `PROVED` (on host `4.33.0`) |
+| Fresh `One/` Lean build & axiom audit | `lake build One` (`ANA-000-ONE-ALEPH/lean4`) | `16/16` built, exit `0`, `380` `#print axioms`, `0` `sorryAx`/`ofReduceBool`/`trustCompiler` | `PROVED` (on host `4.33.0`) |
 | `test_evaluate_adversarial` | `PYTHONPATH=omega_engine_one_aleph_ir py -3.12 -m unittest tests.test_evaluate_adversarial -v` | `15 passed, 0 failed` | `CHECKED` |
 | `test_schemas_e2e` | `PYTHONPATH=omega_engine_one_aleph_ir py -3.12 -m unittest tests.test_schemas_e2e -v` | `12 passed, 0 failed, 1 skipped` | `CHECKED` |
 | `test_verify_obstruction_refine` | `PYTHONPATH=omega_engine_one_aleph_ir py -3.12 -m unittest tests.test_verify_obstruction_refine -v` | `36 passed, 0 failed` | `CHECKED` |
