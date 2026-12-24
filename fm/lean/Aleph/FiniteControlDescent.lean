@@ -1,6 +1,5 @@
 import Aleph.SemanticQuotient
 import Aleph.«0.0.0.0.3.Obstruction»
-import Aleph.«0.0.0.0.0.MinusOne»
 import Aleph.TwoShipMemory
 import Aleph.«0.4.0.0.0.CyclePeriod»
 import Aleph.«1.2.0.0.46.SummarySufficiency»
@@ -85,12 +84,16 @@ theorem kernelStable_and_readout_constant_sound {S Op R : Type}
   intro s t same i w
   exact hread i _ _ (kernelStable_all_words act q hstable w s t same)
 
+/-- The single-readout demand presenting a report function itself. -/
+def reportDemand {S R : Type} (q : S → R) : Demand S where
+  idx := Unit
+  out := fun _ => R
+  obs := fun _ => q
+
 /-- A fixed-partner identity-control quaternion demand sees the sign erased by
 the four-value rotation report. All-partner eight-message bounds remain separate. -/
-def q8Demand : Demand Aleph.TwoShipMemory.Q8.History where
-  idx := Unit
-  out := fun _ => Int
-  obs := fun _ a => Aleph.TwoShipMemory.Q8.contrast a 0 0
+def q8Demand : Demand Aleph.TwoShipMemory.Q8.History :=
+  reportDemand (fun a => Aleph.TwoShipMemory.Q8.contrast a 0 0)
 
 theorem q8_rotation_unsound :
     ¬ Sound (fun (_ : Unit) (a : Aleph.TwoShipMemory.Q8.History) => a)
@@ -101,7 +104,7 @@ theorem q8_rotation_unsound :
   have contradiction :
       Aleph.TwoShipMemory.Q8.contrast 0 0 0 =
         Aleph.TwoShipMemory.Q8.contrast 4 0 0 := by
-    simpa [q8Demand, evalWord] using heq
+    simpa [q8Demand, reportDemand, evalWord] using heq
   exact (by decide :
     Aleph.TwoShipMemory.Q8.contrast 0 0 0 ≠
       Aleph.TwoShipMemory.Q8.contrast 4 0 0) contradiction
@@ -109,10 +112,7 @@ theorem q8_rotation_unsound :
 open OmegaCodex.Reasoning.SummarySufficiency
 
 /-- Signed two-sector input, with an energy readout after a supplied H₂ gate. -/
-def gateDemand : Demand State2 where
-  idx := Unit
-  out := fun _ => Int
-  obs := fun _ st => firstSectorEnergy st
+def gateDemand : Demand State2 := reportDemand firstSectorEnergy
 
 def gateAction (_ : Unit) (st : State2) : State2 := h2Step st
 
@@ -127,17 +127,15 @@ theorem gate_magnitude_unsound :
   have heq := h a b same () [()]
   have henergy : firstSectorEnergy (h2Step a) =
       firstSectorEnergy (h2Step b) := by
-    simpa [gateDemand, gateAction, evalWord] using heq
+    simpa [gateDemand, reportDemand, gateAction, evalWord] using heq
   exact (by dsimp only [a, b]; decide :
     firstSectorEnergy (h2Step a) ≠ firstSectorEnergy (h2Step b)) henergy
 
 
 /-- Losing the loop period makes a constant report inadequate even with no
 nontrivial controls. This is a finite additive-cycle test, not a Regge metric. -/
-def cycleDemand : Demand Aleph.CyclePeriod.C1 where
-  idx := Unit
-  out := fun _ => Int
-  obs := fun _ g => Aleph.CyclePeriod.period g
+def cycleDemand : Demand Aleph.CyclePeriod.C1 :=
+  reportDemand Aleph.CyclePeriod.period
 
 theorem cycle_period_loss_unsound :
     ¬ Sound (fun (_ : Unit) (g : Aleph.CyclePeriod.C1) => g)
@@ -147,27 +145,23 @@ theorem cycle_period_loss_unsound :
   have heq := h zeroCycle Aleph.CyclePeriod.twistedOneCochain rfl () []
   have hperiod : Aleph.CyclePeriod.period zeroCycle =
       Aleph.CyclePeriod.period Aleph.CyclePeriod.twistedOneCochain := by
-    simpa [cycleDemand, evalWord] using heq
+    simpa [cycleDemand, reportDemand, evalWord] using heq
   have hzero : Aleph.CyclePeriod.period zeroCycle = 0 := by dsimp only [zeroCycle]; decide
   have hone := Aleph.CyclePeriod.twisted_period_is_one.1
   rw [hzero, hone] at hperiod
   exact (by decide : (0 : Int) ≠ 1) hperiod
 
-#print axioms canDecodeAll_iff_sound
-#print axioms kernelStable_all_words
-#print axioms kernelStable_and_readout_constant_sound
-#print axioms q8_rotation_unsound
-#print axioms gate_magnitude_unsound
-#print axioms cycle_period_loss_unsound
 
+
+section BoundedEquivalence
+
+variable {S Op : Type} (act : Op → S → S) (D : Demand S)
 
 /-- Bounded contextual equivalence, using the canonical word evaluator. -/
-def EqUpTo {S Op : Type} (act : Op → S → S) (D : Demand S)
-    (n : Nat) (x y : S) : Prop :=
+def EqUpTo (n : Nat) (x y : S) : Prop :=
   ∀ i w, w.length ≤ n → D.obs i (evalWord act w x) = D.obs i (evalWord act w y)
 
-theorem eqUpTo_succ_iff {S Op : Type} (act : Op → S → S) (D : Demand S)
-    (n : Nat) (x y : S) :
+theorem eqUpTo_succ_iff (n : Nat) (x y : S) :
     EqUpTo act D (n+1) x y ↔
       EqUpTo act D n x y ∧ ∀ c, EqUpTo act D n (act c x) (act c y) := by
   constructor
@@ -180,8 +174,7 @@ theorem eqUpTo_succ_iff {S Op : Type} (act : Op → S → S) (D : Demand S)
     | nil => exact h i [] (Nat.zero_le n)
     | cons c ws => exact hs c i ws (Nat.le_of_succ_le_succ hw)
 
-theorem eqUpTo_stable {S Op : Type} (act : Op → S → S) (D : Demand S)
-    (n : Nat)
+theorem eqUpTo_stable (n : Nat)
     (stable : ∀ x y, EqUpTo act D n x y → EqUpTo act D (n+1) x y)
     (x y : S) : EqUpTo act D n x y ↔ equivD act D x y := by
   constructor
@@ -194,27 +187,33 @@ theorem eqUpTo_stable {S Op : Type} (act : Op → S → S) (D : Demand S)
   · intro h i w _
     exact h i w
 
+end BoundedEquivalence
+
+section LiftKernel
+
+variable {S Op R : Type} (act : Op → S → S) (D : Demand S) (q : S → R)
+
 /-- Least adequate refinement retaining the original report distinctions.
-This is a relation-level construction, not a finite search algorithm. -/
-def liftKernel {S Op R : Type} (act : Op → S → S) (D : Demand S)
-    (q : S → R) (x y : S) : Prop :=
+This is a relation-level construction, not a finite search algorithm.
+Static adequacy only: `liftKernel` need not be transition-stable
+(see `stableLiftKernel`). -/
+def liftKernel (x y : S) : Prop :=
   q x = q y ∧ equivD act D x y
 
-theorem liftKernel_equivalence {S Op R : Type} (act : Op → S → S)
-    (D : Demand S) (q : S → R) : Equivalence (liftKernel act D q) where
+theorem liftKernel_equivalence : Equivalence (liftKernel act D q) where
   refl x := ⟨rfl, equivD_refl act D x⟩
   symm h := ⟨h.1.symm, equivD_symm act D h.2⟩
   trans h k := ⟨h.1.trans k.1, equivD_trans act D h.2 k.2⟩
 
-theorem liftKernel_maximal {S Op R : Type} (act : Op → S → S)
-    (D : Demand S) (q : S → R) (K : S → S → Prop)
+/-- Propositional wrapper (least-upper-bound form of the definition);
+not a headline result. -/
+theorem liftKernel_maximal (K : S → S → Prop)
     (preserve : ∀ x y, K x y → q x = q y)
     (adequate : ∀ x y, K x y → equivD act D x y)
     (x y : S) (h : K x y) : liftKernel act D q x y :=
   ⟨preserve x y h, adequate x y h⟩
 
-theorem liftKernel_unchanged_iff {S Op R : Type} (act : Op → S → S)
-    (D : Demand S) (q : S → R) :
+theorem liftKernel_unchanged_iff :
     (∀ x y, q x = q y ↔ liftKernel act D q x y) ↔ Sound act D q := by
   constructor
   · intro h x y hq
@@ -222,11 +221,6 @@ theorem liftKernel_unchanged_iff {S Op R : Type} (act : Op → S → S)
   · intro h x y
     exact ⟨fun hq => ⟨hq, h x y hq⟩, fun hk => hk.1⟩
 
-#print axioms eqUpTo_succ_iff
-#print axioms eqUpTo_stable
-#print axioms liftKernel_equivalence
-#print axioms liftKernel_maximal
-#print axioms liftKernel_unchanged_iff
 
 
 theorem eqUpTo_equivalence {S Op : Type} (act : Op → S → S)
@@ -235,42 +229,43 @@ theorem eqUpTo_equivalence {S Op : Type} (act : Op → S → S)
   symm h i w hw := (h i w hw).symm
   trans h k i w hw := (h i w hw).trans (k i w hw)
 
-theorem liftKernel_no_obstruction {S Op R : Type} (act : Op → S → S)
-    (D : Demand S) (q : S → R) (x y : S) :
+/-- Propositional wrapper: a lifted pair is adequate by definition. -/
+theorem liftKernel_no_obstruction (x y : S) :
     ¬ (liftKernel act D q x y ∧ ¬ equivD act D x y) :=
   fun h => h.2 h.1.2
 
-theorem liftKernel_witness_iff {S Op R : Type} (act : Op → S → S)
-    (D : Demand S) (q : S → R) (x y : S) :
+theorem liftKernel_witness_iff (x y : S) :
     (q x = q y ∧ ¬ liftKernel act D q x y) ↔
       (q x = q y ∧ ¬ equivD act D x y) :=
   ⟨fun h => ⟨h.1, fun e => h.2 ⟨h.1, e⟩⟩,
    fun h => ⟨h.1, fun e => h.2 e.2⟩⟩
 
-theorem liftKernel_idempotent {S Op R : Type} (act : Op → S → S)
-    (D : Demand S) (q : S → R) (x y : S) :
+theorem liftKernel_idempotent (x y : S) :
     (liftKernel act D q x y ∧ equivD act D x y) ↔
       liftKernel act D q x y :=
   ⟨And.left, fun h => ⟨h, h.2⟩⟩
 
-/-- Three-state countermodel: adequacy does not require report stability. -/
+end LiftKernel
+
+/-- Three-state countermodel: adequacy does not require report stability.
+`smallDemand` is constant, so adequacy is degenerate by design; the
+content is the stability failure. -/
 def smallStep (_ : Unit) (x : Fin 3) : Fin 3 :=
   if x.val = 0 then 0 else 2
 
 def smallReport (x : Fin 3) : Nat := if x.val = 2 then 1 else 0
 
-def smallDemand : Demand (Fin 3) where
-  idx := Unit
-  out := fun _ => Bool
-  obs := fun _ _ => false
+def smallDemand : Demand (Fin 3) := reportDemand (fun _ => false)
+
+private theorem smallStep_01_diff :
+    smallReport (smallStep () 0) ≠ smallReport (smallStep () 1) := by decide
 
 theorem small_sound_not_stable :
     Sound smallStep smallDemand smallReport ∧
       ¬ KernelStable smallStep smallReport := by
   refine ⟨fun _ _ _ _ _ => rfl, ?_⟩
   intro h
-  exact (by decide : smallReport (smallStep () 0) ≠
-    smallReport (smallStep () 1)) (h () 0 1 rfl)
+  exact smallStep_01_diff (h () 0 1 rfl)
 
 /-- Closed real projective rays, not unnormalized amplitude vectors. -/
 inductive Ray4 where
@@ -307,10 +302,12 @@ def rayRead : Ray4 → Nat
   | .r11 => 1
   | .r1m => 1
 
-def rayCross (u v : Int × Int) : Prop := u.1 * v.2 = u.2 * v.1
+/-- Parallel nonzero representatives: same closed projective ray. -/
+def rayCross (u v : Int × Int) : Prop :=
+  u ≠ (0, 0) ∧ v ≠ (0, 0) ∧ u.1 * v.2 = u.2 * v.1
 
 instance (u v : Int × Int) : Decidable (rayCross u v) :=
-  inferInstanceAs (Decidable (u.1 * v.2 = u.2 * v.1))
+  inferInstanceAs (Decidable (u ≠ (0, 0) ∧ v ≠ (0, 0) ∧ u.1 * v.2 = u.2 * v.1))
 
 theorem ray_controls_closed (r : Ray4) :
     rayCross ((rayVector r).1 + (rayVector r).2,
@@ -319,10 +316,7 @@ theorem ray_controls_closed (r : Ray4) :
     rayCross ((rayVector r).1, -(rayVector r).2) (rayVector (rayZ r)) := by
   cases r <;> decide
 
-def rayDemand : Demand Ray4 where
-  idx := Unit
-  out := fun _ => Nat
-  obs := fun _ => rayRead
+def rayDemand : Demand Ray4 := reportDemand rayRead
 
 def rayZX (c : Bool) : Ray4 → Ray4 := if c then rayX else rayZ
 
@@ -341,16 +335,10 @@ theorem rayH_unsound :
   exact (by decide : rayRead (rayH .r11) ≠ rayRead (rayH .r1m))
     (h .r11 .r1m rfl () [()])
 
-#print axioms eqUpTo_equivalence
-#print axioms liftKernel_witness_iff
-#print axioms liftKernel_idempotent
-#print axioms small_sound_not_stable
-#print axioms ray_controls_closed
-#print axioms rayZX_sound
-#print axioms rayH_unsound
 
 
-/-- Exact repair invariant: preserve the original adequate pairs, not all E pairs. -/
+/-- Propositional wrapper: exact repair invariant. Demoted from headline
+status; it is conjunction rearrangement, not a repair construction. -/
 theorem repair_exact {S : Type} (K E G : S → S → Prop)
     (preserve : ∀ x y, K x y → E x y → G x y)
     (adequate : ∀ x y, K x y → G x y → E x y)
@@ -359,221 +347,45 @@ theorem repair_exact {S : Type} (K E G : S → S → Prop)
    fun h => ⟨h.1, preserve x y h.1 h.2⟩⟩
 
 /-- Enumerate candidate words by length. No completeness assumption is hidden. -/
-def wordsExact {C : Type} (cs : List C) : Nat → List (List C)
+def wordsExact {Op : Type} (cs : List Op) : Nat → List (List Op)
   | 0 => [[]]
   | n+1 => cs.flatMap (fun c => (wordsExact cs n).map (fun w => c :: w))
 
-def wordsBounded {C : Type} (cs : List C) : Nat → List (List C)
+def wordsBounded {Op : Type} (cs : List Op) : Nat → List (List Op)
   | 0 => [[]]
   | n+1 => wordsBounded cs n ++ wordsExact cs (n+1)
 
-/-- Bounded executable search, ordered by word length. Certification pending. -/
-def searchDistinction {S C : Type} (act : C → S → S) (D : Demand S)
-    [∀ i : D.idx, DecidableEq (D.out i)]
-    (cs : List C) (is : List D.idx) (n : Nat) (x y : S) :
-    Option (List C × D.idx) :=
-  ((wordsBounded cs n).flatMap (fun w => is.map (fun i => (w,i)))).find?
-    (fun p => decide (D.obs p.2 (evalWord act p.1 x) ≠
-      D.obs p.2 (evalWord act p.1 y)))
+theorem mem_wordsExact_iff {Op : Type} (cs : List Op) (k : Nat) (w : List Op) :
+    w ∈ wordsExact cs k ↔ w.length = k ∧ ∀ c ∈ w, c ∈ cs := by
+  constructor
+  · intro h
+    induction k generalizing w with
+    | zero =>
+      simp [wordsExact] at h
+      subst w
+      simp
+    | succ k ih =>
+      simp only [wordsExact, List.mem_flatMap, List.mem_map] at h
+      obtain ⟨c, hc, v, hv, rfl⟩ := h
+      obtain ⟨hl, ha⟩ := ih v hv
+      refine ⟨congrArg Nat.succ hl, ?_⟩
+      intro a hmem
+      rcases List.mem_cons.mp hmem with rfl | ht
+      · exact hc
+      · exact ha a ht
+  · rintro ⟨rfl, hw⟩
+    induction w with
+    | nil => simp [wordsExact]
+    | cons c ws ih =>
+      have hc : c ∈ cs := hw c (List.mem_cons.mpr (Or.inl rfl))
+      have ht : ws ∈ wordsExact cs ws.length :=
+        ih (fun a ha => hw a (List.mem_cons.mpr (Or.inr ha)))
+      simp only [List.length_cons, wordsExact, List.mem_flatMap, List.mem_map]
+      exact ⟨c, hc, ws, ht, rfl⟩
 
-/-- Sandwich fixture reuses the existing three-state transition. -/
-def sandwichDemand : Demand (Fin 3) where
-  idx := Unit
-  out := fun _ => Nat
-  obs := fun _ => smallReport
-
-instance : ∀ i : sandwichDemand.idx, DecidableEq (sandwichDemand.out i) :=
-  fun _ => inferInstanceAs (DecidableEq Nat)
-
-theorem sandwich_obstruction : ¬ Sound smallStep sandwichDemand smallReport := by
-  intro h
-  exact (by decide : smallReport (smallStep () 0) ≠ smallReport (smallStep () 1))
-    (h 0 1 rfl () [()])
-
-#print axioms repair_exact
-#print axioms sandwich_obstruction
-
-
-/-- Membership in an exact-length enumeration certifies length and alphabet. -/
-theorem wordsExact_valid {C : Type} (cs : List C) (k : Nat)
-    (w : List C) (h : w ∈ wordsExact cs k) :
-    w.length = k ∧ ∀ c ∈ w, c ∈ cs := by
-  induction k generalizing w with
-  | zero =>
-    simp [wordsExact] at h
-    subst w
-    simp
-  | succ k ih =>
-    simp only [wordsExact, List.mem_flatMap, List.mem_map] at h
-    obtain ⟨c, hc, v, hv, rfl⟩ := h
-    obtain ⟨hl, ha⟩ := ih v hv
-    refine ⟨congrArg Nat.succ hl, ?_⟩
-    intro a hmem
-    rcases List.mem_cons.mp hmem with rfl | ht
-    · exact hc
-    · exact ha a ht
-
-theorem wordsBounded_valid {C : Type} (cs : List C) (n : Nat)
-    (w : List C) (h : w ∈ wordsBounded cs n) :
-    w.length ≤ n ∧ ∀ c ∈ w, c ∈ cs := by
-  induction n with
-  | zero =>
-    obtain ⟨hl, ha⟩ := wordsExact_valid cs 0 w h
-    exact ⟨Nat.le_of_eq hl, ha⟩
-  | succ n ih =>
-    simp only [wordsBounded, List.mem_append] at h
-    rcases h with h | h
-    · exact ⟨Nat.le_trans (ih h).1 (Nat.le_succ n), (ih h).2⟩
-    · obtain ⟨hl, ha⟩ := wordsExact_valid cs (n+1) w h
-      exact ⟨Nat.le_of_eq hl, ha⟩
-
-private theorem search_find_valid {A : Type} (p : A → Bool)
-    (xs : List A) (a : A) (h : xs.find? p = some a) :
-    a ∈ xs ∧ p a = true := by
-  induction xs with
-  | nil => simp at h
-  | cons b bs ih =>
-    cases hb : p b with
-    | false =>
-      have ht : bs.find? p = some a := by simpa [List.find?, hb] using h
-      exact ⟨List.mem_cons.mpr (Or.inr (ih ht).1), (ih ht).2⟩
-    | true =>
-      have he : b = a := by simpa [List.find?, hb] using h
-      subst a
-      exact ⟨List.mem_cons.mpr (Or.inl rfl), hb⟩
-
-theorem searchDistinction_sound {S C : Type}
-    (act : C → S → S) (D : Demand S)
-    [∀ i : D.idx, DecidableEq (D.out i)]
-    (cs : List C) (is : List D.idx)
-    (n : Nat) (x y : S) (w : List C) (i : D.idx)
-    (h : searchDistinction act D cs is n x y = some (w,i)) :
-    w.length ≤ n ∧ (∀ c ∈ w, c ∈ cs) ∧ i ∈ is ∧
-      D.obs i (evalWord act w x) ≠ D.obs i (evalWord act w y) := by
-  unfold searchDistinction at h
-  obtain ⟨hm, hp⟩ := search_find_valid _ _ _ h
-  simp only [List.mem_flatMap, List.mem_map, Prod.mk.injEq] at hm
-  obtain ⟨v, hv, j, hj, he, hi⟩ := hm
-  subst v
-  subst j
-  obtain ⟨hl, ha⟩ := wordsBounded_valid cs n w hv
-  exact ⟨hl, ha, hj, of_decide_eq_true hp⟩
-
-theorem sandwich_bound_zero :
-    searchDistinction smallStep sandwichDemand [()] [()] 0 0 1 = none := by decide
-
-theorem sandwich_bound_one :
-    searchDistinction smallStep sandwichDemand [()] [()] 1 0 1 =
-      some ([()], ()) := rfl
-
-#print axioms wordsExact_valid
-#print axioms wordsBounded_valid
-#print axioms searchDistinction_sound
-#print axioms sandwich_bound_zero
-#print axioms sandwich_bound_one
-
-
-/-- Every word over the supplied alphabet occurs in its exact-length block. -/
-theorem mem_wordsExact {C : Type} (cs : List C) (w : List C)
-    (hw : ∀ c ∈ w, c ∈ cs) : w ∈ wordsExact cs w.length := by
-  induction w with
-  | nil => simp [wordsExact]
-  | cons c ws ih =>
-    have hc : c ∈ cs := hw c (List.mem_cons.mpr (Or.inl rfl))
-    have ht : ws ∈ wordsExact cs ws.length :=
-      ih (fun a ha => hw a (List.mem_cons.mpr (Or.inr ha)))
-    simp only [List.length_cons, wordsExact, List.mem_flatMap, List.mem_map]
-    exact ⟨c, hc, ws, ht, rfl⟩
-
-theorem mem_wordsBounded_of_wordsExact {C : Type} (cs : List C)
-    (n k : Nat) (hk : k ≤ n) (w : List C)
-    (hw : w ∈ wordsExact cs k) : w ∈ wordsBounded cs n := by
-  induction n with
-  | zero =>
-    have he : k = 0 := Nat.eq_zero_of_le_zero hk
-    subst k
-    exact hw
-  | succ n ih =>
-    simp only [wordsBounded, List.mem_append]
-    if h : k ≤ n then
-      exact Or.inl (ih h)
-    else
-      have he : k = n + 1 := by omega
-      subst k
-      exact Or.inr hw
-
-private theorem search_find_exists {A : Type} (p : A → Bool)
-    (xs : List A) (a : A) (ha : a ∈ xs) (hp : p a = true) :
-    ∃ b, xs.find? p = some b := by
-  induction xs with
-  | nil => simp at ha
-  | cons b bs ih =>
-    cases hb : p b with
-    | true => exact ⟨b, by simp [List.find?, hb]⟩
-    | false =>
-      rcases List.mem_cons.mp ha with he | ht
-      · subst a
-        simp [hb] at hp
-      · obtain ⟨z, hz⟩ := ih ht
-        exact ⟨z, by simpa [List.find?, hb] using hz⟩
-
-/-- Completeness is relative to the supplied finite lists, not the ambient types. -/
-theorem searchDistinction_complete {S C : Type}
-    (act : C → S → S) (D : Demand S)
-    [∀ i : D.idx, DecidableEq (D.out i)]
-    (cs : List C) (is : List D.idx)
-    (n : Nat) (x y : S) (w : List C) (i : D.idx)
-    (hlen : w.length ≤ n) (hw : ∀ c ∈ w, c ∈ cs)
-    (hi : i ∈ is)
-    (hdiff : D.obs i (evalWord act w x) ≠ D.obs i (evalWord act w y)) :
-    ∃ w' i', searchDistinction act D cs is n x y = some (w', i') := by
-  have hb := mem_wordsBounded_of_wordsExact cs n w.length hlen w
-    (mem_wordsExact cs w hw)
-  let candidates := (wordsBounded cs n).flatMap (fun v => is.map (fun j => (v,j)))
-  let p : List C × D.idx → Bool := fun z =>
-    decide (D.obs z.2 (evalWord act z.1 x) ≠ D.obs z.2 (evalWord act z.1 y))
-  have hm : (w,i) ∈ candidates := by
-    simp only [candidates, List.mem_flatMap, List.mem_map]
-    exact ⟨w, hb, i, hi, rfl⟩
-  have hp : p (w,i) = true := decide_eq_true hdiff
-  obtain ⟨⟨v,j⟩, hf⟩ := search_find_exists p candidates (w,i) hm hp
-  exact ⟨v,j,hf⟩
-
-theorem search_empty_controls :
-    searchDistinction smallStep sandwichDemand [] [()] 2 0 2 =
-      some ([], ()) := rfl
-
-theorem search_empty_demands :
-    searchDistinction smallStep sandwichDemand [()] [] 2 0 1 = none := by decide
-
-theorem search_duplicate_entries :
-    searchDistinction smallStep sandwichDemand [(),()] [(),()] 1 0 1 =
-      some ([()], ()) := rfl
-
-#print axioms mem_wordsExact
-#print axioms mem_wordsBounded_of_wordsExact
-#print axioms searchDistinction_complete
-#print axioms search_empty_controls
-#print axioms search_empty_demands
-#print axioms search_duplicate_entries
-
-
-private theorem search_find_append_left {A : Type} (p : A → Bool)
-    (xs ys : List A) (a : A) (ha : a ∈ xs) (hp : p a = true) :
-    (xs ++ ys).find? p = xs.find? p := by
-  induction xs with
-  | nil => simp at ha
-  | cons b bs ih =>
-    cases hb : p b with
-    | true => simp [List.find?, hb]
-    | false =>
-      rcases List.mem_cons.mp ha with rfl | ht
-      · simp [hb] at hp
-      · simpa [List.find?, hb] using ih ht
-
-private theorem wordsBounded_prefix {C : Type} (cs : List C)
+private theorem wordsBounded_prefix {Op : Type} (cs : List Op)
     (k n : Nat) (hkn : k ≤ n) :
-    ∃ rest : List (List C), wordsBounded cs n = wordsBounded cs k ++ rest := by
+    ∃ rest : List (List Op), wordsBounded cs n = wordsBounded cs k ++ rest := by
   induction n with
   | zero =>
     have hk : k = 0 := Nat.eq_zero_of_le_zero hkn
@@ -590,117 +402,144 @@ private theorem wordsBounded_prefix {C : Type} (cs : List C)
       subst k
       exact ⟨[], (List.append_nil _).symm⟩
 
+theorem mem_wordsBounded_iff {Op : Type} (cs : List Op) (n : Nat) (w : List Op) :
+    w ∈ wordsBounded cs n ↔ w.length ≤ n ∧ ∀ c ∈ w, c ∈ cs := by
+  constructor
+  · intro h
+    induction n with
+    | zero =>
+      obtain ⟨hl, ha⟩ := (mem_wordsExact_iff cs 0 w).mp h
+      exact ⟨Nat.le_of_eq hl, ha⟩
+    | succ n ih =>
+      simp only [wordsBounded, List.mem_append] at h
+      rcases h with h | h
+      · exact ⟨Nat.le_trans (ih h).1 (Nat.le_succ n), (ih h).2⟩
+      · obtain ⟨hl, ha⟩ := (mem_wordsExact_iff cs (n+1) w).mp h
+        exact ⟨Nat.le_of_eq hl, ha⟩
+  · rintro ⟨hlen, hw⟩
+    obtain ⟨rest, hpref⟩ := wordsBounded_prefix cs w.length n hlen
+    rw [hpref]
+    apply List.mem_append_left
+    -- w ∈ wordsBounded cs w.length via exact block at its own length
+    cases hlen' : w.length with
+    | zero =>
+      have : w = [] := List.length_eq_zero_iff.mp hlen'
+      subst w
+      simp [wordsBounded]
+    | succ k =>
+      show w ∈ wordsBounded cs k ++ wordsExact cs (k+1)
+      apply List.mem_append_right
+      exact (mem_wordsExact_iff cs (k+1) w).mpr ⟨hlen', hw⟩
+
+section Search
+
+variable {S Op : Type} (act : Op → S → S) (D : Demand S)
+  [∀ i : D.idx, DecidableEq (D.out i)]
+
+/-- Candidate (word, demand) pairs, ordered by word length. -/
+private def searchCandidates (cs : List Op) (is : List D.idx) (n : Nat) :
+    List (List Op × D.idx) :=
+  (wordsBounded cs n).flatMap (fun w => is.map (fun i => (w, i)))
+
+/-- Boolean distinction test for one candidate pair. -/
+private def distinguishesBool (x y : S) (p : List Op × D.idx) : Bool :=
+  decide (D.obs p.2 (evalWord act p.1 x) ≠ D.obs p.2 (evalWord act p.1 y))
+
+/-- Bounded distinction search, ordered by word length. This is a
+specification / small-fixture search: it eagerly materializes the bounded
+candidate list, so it is not a scalable extraction procedure. Soundness,
+completeness relative to the supplied lists, and shortest-witness
+minimality are proved below. -/
+def searchDistinction (cs : List Op) (is : List D.idx) (n : Nat) (x y : S) :
+    Option (List Op × D.idx) :=
+  (searchCandidates D cs is n).find? (distinguishesBool act D x y)
+
+-- Choice-free existence: the core `List.isSome_find?` route passes through
+-- `Classical.choice` in this toolchain, so existence is by induction.
+private theorem find?_exists_of_mem {A : Type} (p : A → Bool)
+    (xs : List A) (a : A) (ha : a ∈ xs) (hp : p a = true) :
+    ∃ b, xs.find? p = some b := by
+  induction xs with
+  | nil => simp at ha
+  | cons b bs ih =>
+    cases hb : p b with
+    | true => exact ⟨b, by simp [List.find?, hb]⟩
+    | false =>
+      rcases List.mem_cons.mp ha with he | ht
+      · subst a
+        simp [hb] at hp
+      · obtain ⟨z, hz⟩ := ih ht
+        exact ⟨z, by simpa [List.find?, hb] using hz⟩
+
+private theorem find?_append_left_of_mem {A : Type} (p : A → Bool)
+    (xs ys : List A) (a : A) (ha : a ∈ xs) (hp : p a = true) :
+    (xs ++ ys).find? p = xs.find? p := by
+  rw [List.find?_append]
+  obtain ⟨b, hb⟩ := find?_exists_of_mem p xs a ha hp
+  rw [hb]
+  rfl
+
+theorem searchDistinction_sound (cs : List Op) (is : List D.idx)
+    (n : Nat) (x y : S) (w : List Op) (i : D.idx)
+    (h : searchDistinction act D cs is n x y = some (w, i)) :
+    w.length ≤ n ∧ (∀ c ∈ w, c ∈ cs) ∧ i ∈ is ∧
+      D.obs i (evalWord act w x) ≠ D.obs i (evalWord act w y) := by
+  have hm := List.mem_of_find?_eq_some h
+  have hp := List.find?_some h
+  simp only [searchCandidates, List.mem_flatMap, List.mem_map, Prod.mk.injEq] at hm
+  obtain ⟨v, hv, j, hj, he, hi⟩ := hm
+  subst v
+  subst j
+  obtain ⟨hl, ha⟩ := (mem_wordsBounded_iff cs n w).mp hv
+  exact ⟨hl, ha, hj, of_decide_eq_true hp⟩
+
+/-- Completeness is relative to the supplied finite lists, not the ambient
+types: the distinguishing word's controls and the demand index must be
+listed. Exhaustive enumeration is required only for the `none`
+characterization (`searchDistinction_none_iff_eqUpTo`). -/
+theorem searchDistinction_complete (cs : List Op) (is : List D.idx)
+    (n : Nat) (x y : S) (w : List Op) (i : D.idx)
+    (hlen : w.length ≤ n) (hw : ∀ c ∈ w, c ∈ cs)
+    (hi : i ∈ is)
+    (hdiff : D.obs i (evalWord act w x) ≠ D.obs i (evalWord act w y)) :
+    ∃ w' i', searchDistinction act D cs is n x y = some (w', i') := by
+  have hb : w ∈ wordsBounded cs n := (mem_wordsBounded_iff cs n w).mpr ⟨hlen, hw⟩
+  have hm : (w, i) ∈ searchCandidates D cs is n := by
+    simp only [searchCandidates, List.mem_flatMap, List.mem_map]
+    exact ⟨w, hb, i, hi, rfl⟩
+  have hp : distinguishesBool act D x y (w, i) = true := decide_eq_true hdiff
+  obtain ⟨⟨w', i'⟩, hf⟩ := find?_exists_of_mem _ _ _ hm hp
+  exact ⟨w', i', hf⟩
+
 /-- Shortest witness relative to the supplied control and demand lists. -/
-theorem searchDistinction_minimal {S C : Type}
-    (act : C → S → S) (D : Demand S)
-    [∀ i : D.idx, DecidableEq (D.out i)]
-    (cs : List C) (is : List D.idx)
-    (n : Nat) (x y : S) (wf : List C) (jf : D.idx)
+theorem searchDistinction_minimal (cs : List Op) (is : List D.idx)
+    (n : Nat) (x y : S) (wf : List Op) (jf : D.idx)
     (hf : searchDistinction act D cs is n x y = some (wf, jf))
-    (w : List C) (i : D.idx)
+    (w : List Op) (i : D.idx)
     (hw : ∀ c ∈ w, c ∈ cs) (hi : i ∈ is)
     (hdiff : D.obs i (evalWord act w x) ≠ D.obs i (evalWord act w y)) :
     wf.length ≤ w.length := by
   if hwn : w.length ≤ n then
     obtain ⟨rest, hpref⟩ := wordsBounded_prefix cs w.length n hwn
-    let f : List C → List (List C × D.idx) := fun v => is.map (fun j => (v,j))
-    let p : List C × D.idx → Bool := fun z =>
-      decide (D.obs z.2 (evalWord act z.1 x) ≠ D.obs z.2 (evalWord act z.1 y))
-    have hb := mem_wordsBounded_of_wordsExact cs w.length w.length
-      (Nat.le_refl _) w (mem_wordsExact cs w hw)
-    have hm : (w,i) ∈ (wordsBounded cs w.length).flatMap f := by
-      simp only [f, List.mem_flatMap, List.mem_map]
+    have hb : w ∈ wordsBounded cs w.length :=
+      (mem_wordsBounded_iff cs w.length w).mpr ⟨Nat.le_refl _, hw⟩
+    have hm : (w, i) ∈ searchCandidates D cs is w.length := by
+      simp only [searchCandidates, List.mem_flatMap, List.mem_map]
       exact ⟨w, hb, i, hi, rfl⟩
-    have hp : p (w,i) = true := decide_eq_true hdiff
+    have hp : distinguishesBool act D x y (w, i) = true := decide_eq_true hdiff
     have he : searchDistinction act D cs is n x y =
         searchDistinction act D cs is w.length x y := by
-      change ((wordsBounded cs n).flatMap f).find? p =
-        ((wordsBounded cs w.length).flatMap f).find? p
+      unfold searchDistinction searchCandidates
       rw [hpref, List.flatMap_append]
-      exact search_find_append_left p _ _ (w,i) hm hp
+      exact find?_append_left_of_mem _ _ _ (w, i) hm hp
     exact (searchDistinction_sound act D cs is w.length x y wf jf
       (he.symm.trans hf)).1
   else
     have hl := (searchDistinction_sound act D cs is n x y wf jf hf).1
     omega
 
-private def minStep (c : Bool) (x : Fin 3) : Fin 3 :=
-  if c then smallStep () x else x
-
-theorem searchDistinction_minimal_fixture :
-    searchDistinction minStep sandwichDemand [false, true] [()] 2 0 1 =
-      some ([true], ()) := rfl
-
-#print axioms searchDistinction_minimal
-#print axioms searchDistinction_minimal_fixture
-
-/-- Reconcile the two existing obstruction predicates without changing their owners. -/
-theorem kernelO_iff_obstructionO {X R Q : Type}
-    (q : X → R) (need : X → Q) (a b : X) :
-    Aleph.MinusOne.KernelO q need a b ↔ Aleph.Obstruction.O q need a b :=
-  Iff.rfl
-
-/-- Specialize the existing realized-fiber descent theorem to contextual readouts. -/
-theorem canDecodeAllFiber_iff_sound {S Op R : Type}
-    (act : Op → S → S) (D : Demand S) (q : S → R) :
-    (∀ (i : D.idx) (w : List Op),
-      ∃ decode : Aleph.Obstruction.RealizedReportFiber q → D.out i,
-        ∀ s : S, decode (Quotient.mk (Aleph.Obstruction.ReportKernel q) s) =
-          D.obs i (evalWord act w s)) ↔ Sound act D q := by
-  constructor
-  · intro h a b hab i w
-    exact (Aleph.Obstruction.realized_fiber_decode_iff q
-      (fun s => D.obs i (evalWord act w s))).mp (h i w) a b hab
-  · intro h i w
-    exact (Aleph.Obstruction.realized_fiber_decode_iff q
-      (fun s => D.obs i (evalWord act w s))).mpr (fun a b hab => h a b hab i w)
-
-/-- Reuse the canonical demand union rather than introduce another union API. -/
-def reportDemand {S R : Type} (q : S → R) : Demand S where
-  idx := Unit
-  out := fun _ => R
-  obs := fun _ => q
-
-def stableLiftKernel {S Op R : Type} (act : Op → S → S) (D : Demand S)
-    (q : S → R) (x y : S) : Prop :=
-  equivD act (D.union (reportDemand q)) x y
-
-theorem stableLiftKernel_refines_liftKernel {S Op R : Type}
-    (act : Op → S → S) (D : Demand S) (q : S → R) (x y : S)
-    (h : stableLiftKernel act D q x y) : liftKernel act D q x y :=
-  ⟨h (Sum.inr ()) [], fun i w => h (Sum.inl i) w⟩
-
-theorem stableLiftKernel_compat {S Op R : Type}
-    (act : Op → S → S) (D : Demand S) (q : S → R)
-    (c : Op) (x y : S) (h : stableLiftKernel act D q x y) :
-    stableLiftKernel act D q (act c x) (act c y) :=
-  equivD_congr act (D.union (reportDemand q)) h c
-
-theorem stableLiftKernel_maximal {S Op R : Type}
-    (act : Op → S → S) (D : Demand S) (q : S → R) (K : S → S → Prop)
-    (hc : ∀ c x y, K x y → K (act c x) (act c y))
-    (hq : ∀ x y, K x y → q x = q y)
-    (hd : ∀ i x y, K x y → D.obs i x = D.obs i y)
-    {x y : S} (h : K x y) : stableLiftKernel act D q x y := by
-  apply equivD_maximal act (D.union (reportDemand q)) K hc _ h
-  intro i a b hab
-  cases i with
-  | inl j => exact hd j a b hab
-  | inr j => exact hq a b hab
-
-theorem stableLiftKernel_strict_on_smallStep :
-    liftKernel smallStep smallDemand smallReport 0 1 ∧
-      ¬ stableLiftKernel smallStep smallDemand smallReport 0 1 := by
-  refine ⟨⟨rfl, fun _ _ => rfl⟩, ?_⟩
-  intro h
-  exact (by decide : smallReport (smallStep () 0) ≠ smallReport (smallStep () 1))
-    (h (Sum.inr ()) [()])
-
-theorem searchDistinction_none_iff_eqUpTo {S C : Type}
-    (act : C → S → S) (D : Demand S)
-    [∀ i : D.idx, DecidableEq (D.out i)]
-    (cs : List C) (is : List D.idx)
-    (hcs : ∀ c : C, c ∈ cs) (his : ∀ i : D.idx, i ∈ is)
+theorem searchDistinction_none_iff_eqUpTo (cs : List Op) (is : List D.idx)
+    (hcs : ∀ c : Op, c ∈ cs) (his : ∀ i : D.idx, i ∈ is)
     (n : Nat) (x y : S) :
     searchDistinction act D cs is n x y = none ↔ EqUpTo act D n x y := by
   constructor
@@ -720,12 +559,155 @@ theorem searchDistinction_none_iff_eqUpTo {S C : Type}
         searchDistinction_sound act D cs is n x y p.1 p.2 hres
       exact False.elim (hdiff (heq p.2 p.1 hlen))
 
-#print axioms kernelO_iff_obstructionO
+end Search
+
+/-- Sandwich fixture reuses the existing three-state transition. -/
+def sandwichDemand : Demand (Fin 3) := reportDemand smallReport
+
+instance : ∀ i : sandwichDemand.idx, DecidableEq (sandwichDemand.out i) :=
+  fun _ => inferInstanceAs (DecidableEq Nat)
+
+theorem sandwich_obstruction : ¬ Sound smallStep sandwichDemand smallReport := by
+  intro h
+  exact smallStep_01_diff (h 0 1 rfl () [()])
+
+theorem sandwich_bound_zero :
+    searchDistinction smallStep sandwichDemand [()] [()] 0 0 1 = none := by decide
+
+theorem sandwich_bound_one :
+    searchDistinction smallStep sandwichDemand [()] [()] 1 0 1 =
+      some ([()], ()) := rfl
+
+theorem search_empty_controls :
+    searchDistinction smallStep sandwichDemand [] [()] 2 0 2 =
+      some ([], ()) := rfl
+
+theorem search_empty_demands :
+    searchDistinction smallStep sandwichDemand [()] [] 2 0 1 = none := by decide
+
+theorem search_duplicate_entries :
+    searchDistinction smallStep sandwichDemand [(),()] [(),()] 1 0 1 =
+      some ([()], ()) := rfl
+
+private def minStep (c : Bool) (x : Fin 3) : Fin 3 :=
+  if c then smallStep () x else x
+
+theorem searchDistinction_minimal_fixture :
+    searchDistinction minStep sandwichDemand [false, true] [()] 2 0 1 =
+      some ([true], ()) := rfl
+
+/-- Strict refinement of an unsound report can remain unsound: the lifted
+kernel is strictly finer than the sandwich report kernel, yet the report
+itself is still unsound. Refinement alone does not repair obstruction. -/
+theorem strict_refinement_may_remain_unsound :
+    (∀ x y, liftKernel smallStep sandwichDemand smallReport x y →
+      smallReport x = smallReport y) ∧
+    ¬ (∀ x y, smallReport x = smallReport y →
+      liftKernel smallStep sandwichDemand smallReport x y) ∧
+    ¬ Sound smallStep sandwichDemand smallReport := by
+  refine ⟨fun _ _ h => h.1, ?_, sandwich_obstruction⟩
+  intro h
+  have h01 := h 0 1 rfl
+  exact smallStep_01_diff (h01.2 () [()])
+
+
+
+
+/-- Specialize the existing realized-fiber descent theorem to contextual readouts. -/
+theorem canDecodeAllFiber_iff_sound {S Op R : Type}
+    (act : Op → S → S) (D : Demand S) (q : S → R) :
+    (∀ (i : D.idx) (w : List Op),
+      ∃ decode : Aleph.Obstruction.RealizedReportFiber q → D.out i,
+        ∀ s : S, decode (Quotient.mk (Aleph.Obstruction.ReportKernel q) s) =
+          D.obs i (evalWord act w s)) ↔ Sound act D q := by
+  constructor
+  · intro h a b hab i w
+    exact (Aleph.Obstruction.realized_fiber_decode_iff q
+      (fun s => D.obs i (evalWord act w s))).mp (h i w) a b hab
+  · intro h i w
+    exact (Aleph.Obstruction.realized_fiber_decode_iff q
+      (fun s => D.obs i (evalWord act w s))).mpr (fun a b hab => h a b hab i w)
+
+
+section StableLiftKernel
+
+variable {S Op R : Type} (act : Op → S → S) (D : Demand S) (q : S → R)
+
+/-- Transition-stable refinement: contextual equivalence for the union
+demand. Distinct from static `liftKernel`; strict in general. -/
+def stableLiftKernel (x y : S) : Prop :=
+  equivD act (D.union (reportDemand q)) x y
+
+theorem stableLiftKernel_refines_liftKernel (x y : S)
+    (h : stableLiftKernel act D q x y) : liftKernel act D q x y :=
+  ⟨h (Sum.inr ()) [], fun i w => h (Sum.inl i) w⟩
+
+theorem stableLiftKernel_compat
+    (c : Op) (x y : S) (h : stableLiftKernel act D q x y) :
+    stableLiftKernel act D q (act c x) (act c y) :=
+  equivD_congr act (D.union (reportDemand q)) h c
+
+theorem stableLiftKernel_maximal (K : S → S → Prop)
+    (hc : ∀ c x y, K x y → K (act c x) (act c y))
+    (hq : ∀ x y, K x y → q x = q y)
+    (hd : ∀ i x y, K x y → D.obs i x = D.obs i y)
+    {x y : S} (h : K x y) : stableLiftKernel act D q x y := by
+  apply equivD_maximal act (D.union (reportDemand q)) K hc _ h
+  intro i a b hab
+  cases i with
+  | inl j => exact hd j a b hab
+  | inr j => exact hq a b hab
+
+end StableLiftKernel
+
+theorem stableLiftKernel_strict_on_smallStep :
+    liftKernel smallStep smallDemand smallReport 0 1 ∧
+      ¬ stableLiftKernel smallStep smallDemand smallReport 0 1 := by
+  refine ⟨⟨rfl, fun _ _ => rfl⟩, ?_⟩
+  intro h
+  exact smallStep_01_diff (h (Sum.inr ()) [()])
+
+
+
+
+/-! ## Axiom audit
+
+`canDecodeAll_iff_sound` is separated: its realized-report decoder is
+constructed with `Classical.choice`. The remaining public theorems are
+choice-free (axioms subset of `{propext, Quot.sound}`). Trivial finite
+fixtures are omitted. -/
+
+#print axioms canDecodeAll_iff_sound
+
+#print axioms kernelStable_all_words
+#print axioms kernelStable_and_readout_constant_sound
+#print axioms eqUpTo_succ_iff
+#print axioms eqUpTo_stable
+#print axioms eqUpTo_equivalence
+#print axioms liftKernel_equivalence
+#print axioms liftKernel_maximal
+#print axioms liftKernel_unchanged_iff
+#print axioms liftKernel_no_obstruction
+#print axioms liftKernel_witness_iff
+#print axioms liftKernel_idempotent
+#print axioms small_sound_not_stable
+#print axioms ray_controls_closed
+#print axioms rayZX_stable
+#print axioms rayZX_sound
+#print axioms rayH_unsound
+#print axioms repair_exact
+#print axioms sandwich_obstruction
+#print axioms strict_refinement_may_remain_unsound
+#print axioms mem_wordsExact_iff
+#print axioms mem_wordsBounded_iff
+#print axioms searchDistinction_sound
+#print axioms searchDistinction_complete
+#print axioms searchDistinction_minimal
+#print axioms searchDistinction_none_iff_eqUpTo
 #print axioms canDecodeAllFiber_iff_sound
 #print axioms stableLiftKernel_refines_liftKernel
 #print axioms stableLiftKernel_compat
 #print axioms stableLiftKernel_maximal
 #print axioms stableLiftKernel_strict_on_smallStep
-#print axioms searchDistinction_none_iff_eqUpTo
 
 end Aleph.FiniteControlDescent
