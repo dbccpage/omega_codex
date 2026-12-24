@@ -569,5 +569,65 @@ class TestPr1592Repairs(CheckerTestCase):
         self.assertEqual(report["complete_registration_count"], 1)
         self.assertEqual(report["dag_side"]["nodes_with_accepted_mapping"], 2)
 
+class TestRound2RegistrationIntegrity(CheckerTestCase):
+    """PR #1592 round-2 review: each defect reproduced before repair."""
+
+    def test_conflicting_current_revisions_block_both_orders(self):
+        for ledger in ([ledger_row("C1", rev="r1"),
+                        ledger_row("C1", rev="r2")],
+                       [ledger_row("C1", rev="r2"),
+                        ledger_row("C1", rev="r1")]):
+            report = self.report(
+                ledger,
+                [mapping_row("m1", "C1", "exact", node="N1", rev="r1")],
+                [dag_row("N1")])
+            self.assertEqual(report["complete_registration_count"], 0)
+            self.assertEqual(
+                report["disposition_counts"]["ambiguous_revision_only"], 1)
+            self.assertEqual(len(report["ambiguous_mappings"]), 1)
+            self.assertEqual(
+                report["ambiguous_mappings"][0]["current_claim_rev_ids"],
+                ["r1", "r2"])
+            self.assertIn(
+                "conflicting_current_ledger_revisions",
+                {f["code"] for f in report["integrity_findings"]})
+
+    def test_blank_reviewer_accepted_never_completes(self):
+        row = mapping_row("m1", "C1", "exact", node="N1")
+        row["reviewer"] = "   "
+        report = self.report([ledger_row("C1")], [row], [dag_row("N1")])
+        self.assertEqual(report["complete_registration_count"], 0)
+        self.assertEqual(
+            report["disposition_counts"]["inconsistent_group_only"], 1)
+
+    def test_alternative_over_expected_cardinality_rejected(self):
+        report = self.report(
+            [ledger_row("C1")],
+            [mapping_row("m1", "C1", "alternative", node="N1", group="g1",
+                         fidelity="partial", expected="1"),
+             mapping_row("m2", "C1", "alternative", node="N2", group="g1",
+                         fidelity="partial", expected="1")],
+            [dag_row("N1"), dag_row("N2")])
+        self.assertEqual(report["complete_registration_count"], 0)
+        self.assertEqual(report["undispositioned_count"], 1)
+
+    def test_composite_identity_collision_pair_is_two_targets(self):
+        # ('a/b','c') vs ('a','b/c'): concatenated identities collide,
+        # composite identities do not; joint expected=2 completes.
+        report = self.report(
+            [ledger_row("C1")],
+            [mapping_row("m1", "C1", "joint", node="c", group="g1",
+                         fidelity="partial", expected="2",
+                         dag_version="a/b"),
+             mapping_row("m2", "C1", "joint", node="b/c", group="g1",
+                         fidelity="partial", expected="2",
+                         dag_version="a")],
+            [dag_row("c", version="a/b"), dag_row("b/c", version="a")])
+        self.assertEqual(report["complete_registration_count"], 1)
+        self.assertEqual(report["disposition_counts"]["mapped_joint"], 1)
+        self.assertEqual(
+            report["dag_side"]["nodes_with_accepted_mapping"], 2)
+
+
 if __name__ == "__main__":
     unittest.main()

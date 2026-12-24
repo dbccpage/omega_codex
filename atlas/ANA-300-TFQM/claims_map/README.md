@@ -38,9 +38,9 @@ TFQ-00nn is a trap (only TFQ-0003 ≤86).
    `dispositioned_claim` / `mapped_node` are the single definition;
    every antijoin gate derives from them, and `check_claims_map.py`
    mirrors it. `test_sql_parity.py` extracts the views verbatim,
-   executes them in SQLite, and asserts SQL/Python agreement on 8
-   fixtures. Fence: SQLite predicate execution ≠ PostgreSQL execution;
-   full DDL is pglast parse-checked only, unexecuted against PostgreSQL.
+   executes them in SQLite, and asserts explicit expected results
+   against both implementations on 15 fixtures. Full DDL additionally
+   executed against disposable PostgreSQL 16.2 (round 2, below).
 3. **DAG side (P1):** a node is mapped only as a target of a complete
    registration; present targets of incomplete joint groups are
    unmapped on both sides.
@@ -52,8 +52,9 @@ TFQ-00nn is a trap (only TFQ-0003 ≤86).
 5. **Rendering identity (P2):** `paper_document.document_id` +
    `ledger_entry.source_document_id`; mirror-drift query Q3.3 joins on
    distinct renderings, Q3.1 owns within-rendering duplicates.
-6. **Tests:** 34 checker tests (11 new adversarial) + 1 parity test
-   (8 fixtures) = 35 OK. `--strict` still exits 1 until human review.
+6. **Tests:** 38 checker tests + 2 parity tests (15 fixtures) + 1
+   disposable-PostgreSQL execution test = 41 OK (PG test skips without
+   optional pgserver/psycopg). `--strict` still exits 1 until review.
 7. CI `pr-fast` `ModuleNotFoundError: anomalon` is the shared stale
    workflow path, separate change, not weakened here.
 
@@ -61,15 +62,39 @@ TFQ-00nn is a trap (only TFQ-0003 ≤86).
 ledger.tsv, mapping.tsv, dag_nodes.tsv, dag_tfq.tsv (700-row union),
 paper_units.jsonl, mentions.tsv, claims_map.sql (additive, unexecuted
 against PostgreSQL), antijoin_queries.sql, check_claims_map.py,
-test_check_claims_map.py, test_sql_parity.py, checker_report.json,
+test_check_claims_map.py, test_sql_parity.py,
+test_postgres_execution.py, checker_report.json,
 REPAIR_RECEIPT.md.
 
 Run: `python3 check_claims_map.py --ledger ledger.tsv --mapping mapping.tsv --dag-nodes dag_nodes.tsv`
-Tests: `python3 -m unittest test_check_claims_map test_sql_parity`
+Tests: `python3 -m unittest test_check_claims_map test_sql_parity test_postgres_execution`
 
 ## Findings / residuals
 - Ledger vocabulary shifts at TFQM-81; 5 rows unescaped `|`; TFQM-11
   statement truncated mid-formula in source; front-matter Package Path
   still old atlas/papers path (historical, preserved).
 - Next: human review of 253 candidates → accepted/unmapped-with-reason;
-  isolated-PostgreSQL DDL execution; shared CI import repair.
+  shared CI import repair.
+
+## PR #1592 review repair, round 2 (registration integrity)
+
+All six defects reproduced before repair (empty unmapped group
+completed in SQL; conflicting revisions completed SQL + Python in
+one row order; alternative over-cardinality completed in SQL;
+cross-paper document FK absent; `dag_version||'/'||node_id`
+collided ('a/b','c') with ('a','b/c'); blank reviewer completed in
+Python). Repairs, SQL and Python mirrored: unmapped completeness =
+exactly one carrier + valid reason; revision currency = exactly one
+distinct current revision equal to bound (conflicts block,
+`ambiguous_revision_only`, order-independent); alternative present
+count bounded 1..expected both sides; composite FKs
+`(paper_id, source_document_id) → paper_document (paper_id,
+document_id)`; target identity counted as composite pairs; accepted
+requires non-blank reviewer (CHECK + predicate + checker).
+Adversarial parity fixtures assert explicit expected results against
+each implementation. Full DDL + antijoin queries executed against
+disposable PostgreSQL 16.2 (pgserver bundle, temp socket, discarded;
+production DB untouched): cross-paper FK, blank-reviewer CHECK and
+reasonless-carrier trigger all reject; complete set exactly
+{joint collision-pair, valid unmapped, valid exact}. Candidates
+unchanged: 253 candidate, 0 accepted, none promoted.

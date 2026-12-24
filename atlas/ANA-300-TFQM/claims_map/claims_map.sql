@@ -43,6 +43,25 @@
 --   5. ledger_entry PK keeps ledger_row_ordinal so duplicate-ID rows are
 --      representable for adjudication (prior adaptation 1, retained).
 --
+-- PR #1592 REVIEW REPAIRS, ROUND 2 (registration integrity)
+--   6. Empty unmapped group never completes: completeness requires
+--      exactly one carrier row, zero targets, valid unmapped_reason
+--      (LEFT JOIN vacuity closed).
+--   7. Conflicting current ledger revisions block registration:
+--      revision_current requires exactly one distinct current
+--      claim_rev_id, equal to the bound revision. An existential match
+--      against duplicate revisions is not currency.
+--   8. Alternative cardinality bounded above by expected_target_count,
+--      identical to the Python checker.
+--   9. Composite FKs (paper_id, source_document_id) ->
+--      paper_document (paper_id, document_id): cross-paper document
+--      provenance unrepresentable.
+--  10. Target identity counted as composite (dag_version, node_id)
+--      pairs via DISTINCT subquery, never string concatenation
+--      ('a/b','c') vs ('a','b/c') cannot collide.
+--  11. Accepted registration requires a non-blank reviewer
+--      (CHECK + completeness predicate, mirrored in Python).
+--
 -- Target dialect: PostgreSQL.
 
 CREATE SCHEMA IF NOT EXISTS claims_map_candidate;
@@ -60,6 +79,7 @@ CREATE TABLE paper_document (
   observed_commit text,
   observed_blob   text,
   UNIQUE (paper_id, role, path),
+  UNIQUE (paper_id, document_id),
   CHECK (role IN ('paper', 'ledger', 'ledger_mirror', 'changelog',
                   'auxiliary_ledger', 'subpaper', 'global_ledger'))
 );
@@ -74,11 +94,13 @@ CREATE UNIQUE INDEX one_ledger_source_of_truth
 -- Projection watermark: which rendering+commit is "current" per paper.
 CREATE TABLE ledger_projection (
   paper_id          text NOT NULL,
-  source_document_id text NOT NULL REFERENCES paper_document (document_id),
+  source_document_id text NOT NULL,
   ledger_commit     text NOT NULL,
   ledger_blob       text NOT NULL,
   is_current        boolean NOT NULL DEFAULT false,
-  PRIMARY KEY (paper_id, source_document_id, ledger_commit)
+  PRIMARY KEY (paper_id, source_document_id, ledger_commit),
+  FOREIGN KEY (paper_id, source_document_id)
+    REFERENCES paper_document (paper_id, document_id)
 );
 CREATE UNIQUE INDEX one_current_projection
   ON ledger_projection (paper_id) WHERE is_current;
@@ -89,7 +111,7 @@ CREATE UNIQUE INDEX one_current_projection
 CREATE TABLE ledger_entry (
   paper_id         text NOT NULL,
   claim_id         text NOT NULL,
-  source_document_id text NOT NULL REFERENCES paper_document (document_id),
+  source_document_id text NOT NULL,
   ledger_commit    text NOT NULL,
   ledger_row_ordinal integer NOT NULL,
   claim_rev_id     text NOT NULL CHECK (claim_rev_id <> ''),
@@ -104,6 +126,8 @@ CREATE TABLE ledger_entry (
   row_digest       text NOT NULL,
   PRIMARY KEY (paper_id, claim_id, source_document_id, ledger_commit,
                ledger_row_ordinal),
+  FOREIGN KEY (paper_id, source_document_id)
+    REFERENCES paper_document (paper_id, document_id),
   CHECK (terms <> ''),
   CHECK (status_class IS NULL OR status_class IN
          ('proved', 'finite_checked', 'open', 'refuted', 'historical',
@@ -183,7 +207,8 @@ CREATE TABLE mapping_alternative (
       OR (shape IN ('joint', 'alternative')
           AND expected_target_count >= 1)
       OR (shape = 'unmapped' AND expected_target_count = 0)),
-  CHECK (review_status <> 'accepted' OR reviewer IS NOT NULL)
+  CHECK (review_status <> 'accepted'
+         OR (reviewer IS NOT NULL AND btrim(reviewer) <> ''))
 );
 CREATE INDEX alternative_by_claim
   ON mapping_alternative (paper_id, claim_id, review_status);
@@ -318,52 +343,61 @@ CREATE VIEW current_ledger_entry AS
    AND p.is_current;
 
 CREATE VIEW registration_group_state AS
-  SELECT g.paper_id, g.claim_id, g.alternative_id, g.shape,
-         g.claim_rev_id, g.expected_target_count, g.review_status,
-         COUNT(DISTINCT CASE WHEN m.node_id IS NOT NULL
-                             THEN m.dag_version || '/' || m.node_id END)
-           AS present_targets,
-         CASE WHEN EXISTS (
-                SELECT 1 FROM current_ledger_entry e
-                 WHERE e.paper_id = g.paper_id
-                   AND e.claim_id = g.claim_id
-                   AND e.claim_rev_id = g.claim_rev_id)
-              THEN 1 ELSE 0 END AS revision_current,
-         CASE WHEN g.review_status = 'accepted'
-               AND EXISTS (
-                     SELECT 1 FROM current_ledger_entry e
-                      WHERE e.paper_id = g.paper_id
-                        AND e.claim_id = g.claim_id
-                        AND e.claim_rev_id = g.claim_rev_id)
-               AND CASE g.shape
+  SELECT paper_id, claim_id, alternative_id, shape, claim_rev_id,
+         expected_target_count, review_status, reviewer,
+         present_targets, carrier_rows, revision_current,
+         CASE WHEN review_status = 'accepted'
+               AND reviewer IS NOT NULL AND TRIM(reviewer) <> ''
+               AND revision_current = 1
+               AND CASE shape
                      WHEN 'unmapped' THEN
-                       COUNT(DISTINCT CASE WHEN m.node_id IS NOT NULL
-                                           THEN m.node_id END) = 0
-                     WHEN 'exact' THEN
-                       COUNT(DISTINCT CASE WHEN m.node_id IS NOT NULL
-                                           THEN m.dag_version || '/'
-                                                || m.node_id END) = 1
-                     WHEN 'bundle' THEN
-                       COUNT(DISTINCT CASE WHEN m.node_id IS NOT NULL
-                                           THEN m.dag_version || '/'
-                                                || m.node_id END) = 1
+                       carrier_rows = 1 AND present_targets = 0
+                       AND valid_unmapped_carriers = 1
+                     WHEN 'exact' THEN present_targets = 1
+                     WHEN 'bundle' THEN present_targets = 1
                      WHEN 'joint' THEN
-                       COUNT(DISTINCT CASE WHEN m.node_id IS NOT NULL
-                                           THEN m.dag_version || '/'
-                                                || m.node_id END)
-                         = g.expected_target_count
+                       present_targets = expected_target_count
                      WHEN 'alternative' THEN
-                       COUNT(DISTINCT CASE WHEN m.node_id IS NOT NULL
-                                           THEN m.dag_version || '/'
-                                                || m.node_id END) >= 1
+                       present_targets >= 1
+                       AND present_targets <= expected_target_count
                    END
               THEN 1 ELSE 0 END AS is_complete
-  FROM mapping_alternative g
-  LEFT JOIN claim_dag_mapping m
-    ON m.paper_id = g.paper_id AND m.claim_id = g.claim_id
-   AND m.alternative_id = g.alternative_id
-  GROUP BY g.paper_id, g.claim_id, g.alternative_id, g.shape,
-           g.claim_rev_id, g.expected_target_count, g.review_status;
+  FROM (
+    SELECT g.paper_id, g.claim_id, g.alternative_id, g.shape,
+           g.claim_rev_id, g.expected_target_count, g.review_status,
+           g.reviewer,
+           (SELECT COUNT(*) FROM (
+              SELECT DISTINCT m2.dag_version, m2.node_id
+              FROM claim_dag_mapping m2
+              WHERE m2.paper_id = g.paper_id
+                AND m2.claim_id = g.claim_id
+                AND m2.alternative_id = g.alternative_id
+                AND m2.node_id IS NOT NULL) t)
+             AS present_targets,
+           COUNT(m.mapping_id) AS carrier_rows,
+           COALESCE(SUM(CASE WHEN m.node_id IS NULL
+                              AND m.unmapped_reason IS NOT NULL
+                              AND TRIM(m.unmapped_reason) <> ''
+                             THEN 1 ELSE 0 END), 0)
+             AS valid_unmapped_carriers,
+           CASE WHEN (SELECT COUNT(DISTINCT e.claim_rev_id)
+                      FROM current_ledger_entry e
+                      WHERE e.paper_id = g.paper_id
+                        AND e.claim_id = g.claim_id) = 1
+                 AND EXISTS (
+                       SELECT 1 FROM current_ledger_entry e
+                        WHERE e.paper_id = g.paper_id
+                          AND e.claim_id = g.claim_id
+                          AND e.claim_rev_id = g.claim_rev_id)
+                THEN 1 ELSE 0 END AS revision_current
+    FROM mapping_alternative g
+    LEFT JOIN claim_dag_mapping m
+      ON m.paper_id = g.paper_id AND m.claim_id = g.claim_id
+     AND m.alternative_id = g.alternative_id
+    GROUP BY g.paper_id, g.claim_id, g.alternative_id, g.shape,
+             g.claim_rev_id, g.expected_target_count, g.review_status,
+             g.reviewer
+  ) s;
 
 CREATE VIEW complete_registration AS
   SELECT * FROM registration_group_state WHERE is_complete = 1;

@@ -31,7 +31,12 @@ Semantics follow DESIGN.md sections 5-7:
     bound revision = current revision, and shape completeness holds
     (exact/bundle: exactly 1 present target; joint: present ==
     expected_target_count and every referenced target present;
-    alternative: >=1 present; unmapped: 0 targets with a reason).
+    alternative: 1..expected present; unmapped: exactly one carrier
+    row, 0 targets, valid reason -- an empty group never completes).
+    Accepted also requires a non-blank reviewer, and conflicting
+    current ledger revisions (two distinct claim_rev_id values for one
+    claim) block registration order-independently: an existential
+    match against either revision is not currency.
     Claim disposition AND DAG-side mapped nodes both derive from the
     complete registrations only -- an incomplete joint group maps
     neither its claim nor its present targets.
@@ -100,7 +105,8 @@ DISPOSITIONED = (
 # Priority order for the mutually exclusive disposition partition.
 DISPOSITION_PRIORITY = DISPOSITIONED + (
     "incomplete_target", "inconsistent_group_only", "rev_unbound_only",
-    "stale_only", "candidate_only", "rejected_only", "undispositioned",
+    "ambiguous_revision_only", "stale_only", "candidate_only",
+    "rejected_only", "undispositioned",
 )
 
 
@@ -181,6 +187,25 @@ def build_report(ledger_rows, mapping_rows, dag_rows):
         ledger_rows_by_claim[key].append(row)
         ledger_claims.setdefault(key, row)
 
+    # Current revision per claim is a SET: duplicate rows carrying two
+    # distinct claim_rev_id values are conflicting current revisions.
+    # Registration against either is blocked until adjudicated,
+    # independent of row order (round-2 repair).
+    current_revs_by_claim = {
+        key: sorted({r.get("claim_rev_id", "") for r in rows
+                     if r.get("claim_rev_id", "")})
+        for key, rows in ledger_rows_by_claim.items()
+    }
+    for key in sorted(current_revs_by_claim):
+        revs = current_revs_by_claim[key]
+        if len(revs) > 1:
+            finding("conflicting_current_ledger_revisions",
+                    "ledger claim carries conflicting current "
+                    f"claim_rev_id values {revs}; registration blocked "
+                    "until adjudicated",
+                    current_claim_rev_ids=revs,
+                    **_claim_ref(key))
+
     # ---- DAG nodes --------------------------------------------------------
     dag_nodes = {}
     dag_rows_by_node = defaultdict(list)
@@ -251,11 +276,14 @@ def build_report(ledger_rows, mapping_rows, dag_rows):
         # never silently current.
         claim = ledger_claims.get(_claim_key(row))
         bound_rev = row.get("claim_rev_id", "")
-        current_rev = claim.get("claim_rev_id", "") if claim else ""
+        current_revs = current_revs_by_claim.get(_claim_key(row), [])
+        current_rev = current_revs[0] if len(current_revs) == 1 else ""
         if claim is None:
             mapping["_rev_state"] = "unknown_claim"
-        elif not bound_rev or not current_rev:
+        elif not bound_rev or not current_revs:
             mapping["_rev_state"] = "unbound"
+        elif len(current_revs) > 1:
+            mapping["_rev_state"] = "ambiguous"
         elif bound_rev != current_rev:
             mapping["_rev_state"] = "stale"
         else:
@@ -269,7 +297,7 @@ def build_report(ledger_rows, mapping_rows, dag_rows):
                     mapping_id=row.get("mapping_id", ""),
                     review_status=status,
                     **_claim_ref(_claim_key(row)))
-        if claim is not None and not current_rev:
+        if claim is not None and not current_revs:
             finding("ledger_missing_claim_rev_id",
                     "ledger claim has empty claim_rev_id; no mapping "
                     "can be accepted against it",
@@ -308,7 +336,8 @@ def build_report(ledger_rows, mapping_rows, dag_rows):
         problems = []
         for field, label in (("shape", "shapes"),
                              ("claim_rev_id", "bound revisions"),
-                             ("review_status", "review statuses")):
+                             ("review_status", "review statuses"),
+                             ("reviewer", "reviewers")):
             values = {m.get(field, "") for m in grows}
             if len(values) > 1:
                 problems.append(f"mixed {label} {sorted(values)}")
@@ -320,12 +349,21 @@ def build_report(ledger_rows, mapping_rows, dag_rows):
         shape = grows[0]["shape"]
         expected = next(iter(expected_values), None)
         targets = {_node_key(m) for m in grows if m.get("node_id")}
+        present_targets = {k for k in targets if k in dag_nodes}
+        if grows[0]["review_status"] == "accepted" and any(
+                not m.get("reviewer", "").strip() for m in grows):
+            problems.append(
+                "accepted group has empty/whitespace reviewer")
         if expected is None:
             problems.append("group has no expected_target_count")
+        # Upper bound identical to SQL: joint counts referenced targets
+        # (all must be present); alternative counts present targets
+        # (absent alternatives do not invalidate the OR).
+        counted = present_targets if shape == "alternative" else targets
         if shape in ("joint", "alternative") and expected is not None \
-                and len(targets) > expected:
+                and len(counted) > expected:
             problems.append(
-                f"group references {len(targets)} targets, "
+                f"group references {len(counted)} targets, "
                 f"expected_target_count={expected}")
         if shape in ("exact", "bundle") and expected not in (None, 1):
             problems.append(
@@ -353,7 +391,14 @@ def build_report(ledger_rows, mapping_rows, dag_rows):
     def group_complete(shape, group_rows):
         """(complete, present_targets, referenced_targets, expected)."""
         if shape == "unmapped":
-            return True, 0, 0, None
+            # Exactly one carrier row with a valid reason; an empty
+            # group (unrepresentable here, representable in SQL) and a
+            # reasonless carrier never complete.
+            ok = (len(group_rows) == 1
+                  and group_rows[0].get("unmapped_reason", "")
+                  in UNMAPPED_REASONS
+                  and not group_rows[0].get("node_id"))
+            return ok, 0, 0, None
         referenced = {_node_key(m) for m in group_rows}
         present = {k for k in referenced if k in dag_nodes}
         expected_values = [m["_expected"] for m in group_rows
@@ -368,7 +413,9 @@ def build_report(ledger_rows, mapping_rows, dag_rows):
             complete = (present == referenced and expected is not None
                         and len(present) == expected)
         elif shape == "alternative":
-            complete = len(present) >= 1  # OR: any one target carries it
+            # OR, bounded above by the reviewed group size (SQL parity).
+            complete = (expected is not None
+                        and 1 <= len(present) <= expected)
         else:  # exact / bundle: exactly one present target
             complete = len(present) == 1 and present == referenced
         return complete, len(present), len(referenced), expected
@@ -441,6 +488,9 @@ def build_report(ledger_rows, mapping_rows, dag_rows):
         elif any(m["review_status"] == "accepted"
                  and m["_rev_state"] == "unbound" for m in rows):
             disposition = "rev_unbound_only"
+        elif any(m["review_status"] == "accepted"
+                 and m["_rev_state"] == "ambiguous" for m in rows):
+            disposition = "ambiguous_revision_only"
         elif any(m["review_status"] == "accepted" for m in rows):
             disposition = "stale_only"  # accepted exists, all stale
         elif any(m["review_status"] == "candidate" for m in rows):
@@ -524,7 +574,9 @@ def build_report(ledger_rows, mapping_rows, dag_rows):
             **_claim_ref(_claim_key(m)),
             "bound_claim_rev_id": m.get("claim_rev_id", ""),
             "current_claim_rev_id":
-                ledger_claims[_claim_key(m)].get("claim_rev_id", ""),
+                (current_revs_by_claim[_claim_key(m)][0]
+                 if len(current_revs_by_claim[_claim_key(m)]) == 1
+                 else ""),
             "shape": m["shape"],
             "review_status": m["review_status"],
         }
@@ -539,7 +591,9 @@ def build_report(ledger_rows, mapping_rows, dag_rows):
             **_claim_ref(_claim_key(m)),
             "bound_claim_rev_id": m.get("claim_rev_id", ""),
             "current_claim_rev_id":
-                ledger_claims[_claim_key(m)].get("claim_rev_id", ""),
+                (current_revs_by_claim[_claim_key(m)][0]
+                 if len(current_revs_by_claim[_claim_key(m)]) == 1
+                 else ""),
             "shape": m["shape"],
             "review_status": m["review_status"],
         }
@@ -547,6 +601,21 @@ def build_report(ledger_rows, mapping_rows, dag_rows):
     ]
     unbound_mappings.sort(key=lambda s: (s["paper_id"], s["claim_id"],
                                          s["mapping_id"]))
+
+    ambiguous_mappings = [
+        {
+            "mapping_id": m.get("mapping_id", ""),
+            **_claim_ref(_claim_key(m)),
+            "bound_claim_rev_id": m.get("claim_rev_id", ""),
+            "current_claim_rev_ids":
+                current_revs_by_claim[_claim_key(m)],
+            "shape": m["shape"],
+            "review_status": m["review_status"],
+        }
+        for m in valid_mappings if m["_rev_state"] == "ambiguous"
+    ]
+    ambiguous_mappings.sort(key=lambda s: (s["paper_id"], s["claim_id"],
+                                           s["mapping_id"]))
 
     explicitly_unmapped_by_reason = Counter(
         reg["_rows"][0]["unmapped_reason"]
@@ -593,6 +662,7 @@ def build_report(ledger_rows, mapping_rows, dag_rows):
         "complete_registration_count": len(complete_registrations),
         "stale_mappings": stale_mappings,
         "unbound_mappings": unbound_mappings,
+        "ambiguous_mappings": ambiguous_mappings,
         "dag_side": {
             "nodes_with_accepted_mapping":
                 len(set(dag_nodes) & accepted_node_keys),

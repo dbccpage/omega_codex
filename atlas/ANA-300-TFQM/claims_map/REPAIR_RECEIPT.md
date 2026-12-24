@@ -51,3 +51,54 @@ on `ledger_blob` only. All five findings confirmed in source.
 - CI `pr-fast` anomalon import failure is the shared stale workflow
   path — separate change, not repaired or weakened here.
 - AuthorityEffect: None.
+
+## Round 2 (registration integrity, head 84eab399 review)
+
+Reproduced before repair: (1) accepted unmapped group with zero
+carrier rows complete in SQL, incomplete in Python; (2) conflicting
+current revisions r1+r2 complete in SQL and in Python when bound row
+first, incomplete when reversed (order-dependent); (3) alternative
+expected=1 with 2 targets complete in SQL, rejected in Python;
+(4) ledger_projection/ledger_entry FKs referenced document_id alone
+(cross-paper provenance representable); (5) concatenated target
+identity counted ('a/b','c') and ('a','b/c') as one; (6) blank
+reviewer accepted group complete in Python (SQL CHECK allowed
+whitespace). PR-body checker count 23/23 was stale vs 35 tests.
+
+Changes (claims_map/ only): claims_map.sql (composite FKs +
+UNIQUE(paper_id,document_id), reviewer btrim CHECK, predicate view
+restructured: carrier_rows/valid_unmapped_carriers, unique-current-
+revision currency, alternative upper bound, composite-pair target
+counting); check_claims_map.py (revision set per claim,
+ambiguous_revision_only + ambiguous_mappings + conflict finding,
+blank/mixed reviewer group rejection, alternative present-count
+bound, explicit unmapped carrier rule); test_sql_parity.py (15
+fixtures with explicit expected complete sets asserted per
+implementation, static composite-FK/reviewer/no-concat assertions);
+test_check_claims_map.py (+4 round-2 tests);
+test_postgres_execution.py (new, optional pgserver/psycopg, skips
+without them); checker_report.json regenerated; README updated.
+mapping.tsv untouched: 253 candidate, 0 accepted, none promoted.
+
+Verification actually run:
+- Baseline at 84eab399: 35 tests OK. After repair:
+  `python3 -m unittest test_check_claims_map test_sql_parity
+  test_postgres_execution` — 41 tests, OK (skipped=1, no pgserver in
+  system python). Same suite under venv with pgserver+psycopg+pglast:
+  41 OK, no skips.
+- Disposable PostgreSQL 16.2 (pgserver bundle, temp dir/socket,
+  discarded; production DB not touched): full claims_map.sql DDL
+  executes; cross-paper projection/entry inserts FK-rejected; blank
+  reviewer CHECK-rejected; reasonless unmapped carrier
+  trigger-rejected; registration_group_state complete set exactly
+  {C4 joint collision-pair (present=2), C5 valid unmapped, C6 exact},
+  empty-unmapped/conflicting-revision/over-cardinality incomplete;
+  antijoin_queries.sql executes (psql vars substituted).
+- pglast parse: claims_map.sql 34 statements, antijoin 23, OK.
+- Checker on real TSVs exit 0, --strict exit 1; candidate_only
+  86/86, complete 0, findings 0.
+
+Fences: PostgreSQL execution is disposable-instance only (16.2
+bundle), not Jeremy's production DB and not a deployment; candidate
+mappings remain unreviewed assertions, AuthorityEffect: None; CI
+state as observed on push, not claimed.
