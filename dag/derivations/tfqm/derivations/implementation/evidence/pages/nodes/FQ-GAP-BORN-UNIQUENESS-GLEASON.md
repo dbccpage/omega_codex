@@ -49,13 +49,13 @@ Effect-additive (Busch-type) route kernel-checked over Q in dag/derivations/evid
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `fm/lean/BornEffectValuation.lean`
+### Lean: `fm/lean/Math/LinearAlgebra/BornEffectValuation.lean`
 
-- file: [fm/lean/BornEffectValuation.lean](../../../../../../lean4/BornEffectValuation.lean)
+- file: [fm/lean/Math/LinearAlgebra/BornEffectValuation.lean](../../../../../../lean4/BornEffectValuation.lean)
 - sha256 (`bytes`): `c0c6c946120523644c5a8bb8a66bd72ace71c0c16ea3d1871e8f54670ec3395a`
 - cited in: node.lean
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `BornEffectValuation`): recorded sha256 `c0c6c946120523644c5a8bb8a66bd72ace71c0c16ea3d1871e8f54670ec3395a` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `BornEffectValuation`): recorded sha256 `c0c6c946120523644c5a8bb8a66bd72ace71c0c16ea3d1871e8f54670ec3395a` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build BornEffectValuation`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -64,13 +64,13 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `fm/lean/BornGaussRat.lean`
+### Lean: `fm/lean/Math/Algebra/BornGaussRat.lean`
 
-- file: [fm/lean/BornGaussRat.lean](../../../../../../lean4/BornGaussRat.lean)
+- file: [fm/lean/Math/Algebra/BornGaussRat.lean](../../../../../../lean4/BornGaussRat.lean)
 - sha256 (`bytes`): `5e44685120e200cf66416fe13f3fe762da0cb072157b62b92454dc9f4089665b`
 - cited in: node.lean
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `BornGaussRat`): recorded sha256 `5e44685120e200cf66416fe13f3fe762da0cb072157b62b92454dc9f4089665b` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `BornGaussRat`): recorded sha256 `5e44685120e200cf66416fe13f3fe762da0cb072157b62b92454dc9f4089665b` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build BornGaussRat`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -81,7 +81,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean`
 
-- file: [fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean](../../../../../../lean4/BornGaussianFiniteModel.lean)
+- file: [fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean](../../../../../../../../fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean)
 - sha256 (`bytes`): `da3667699509596e37169bc8c58f57c50e01218db88f2c8e0a748782208f2055`
 - cited in: node.lean, node.source
 - replay: `none`
@@ -99,9 +99,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `fm/lean/BornGaussianFrameRays.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/BornGaussianFrameRays.lean`
 
-- file: [fm/lean/BornGaussianFrameRays.lean](../../../../../../lean4/BornGaussianFrameRays.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/BornGaussianFrameRays.lean](../../../../../../lean4/BornGaussianFrameRays.lean)
 - sha256 (`bytes`): `978b7e33c3accef4513c5d5151ee92bcd2612caf16b5bc084e095b764fadc7e6`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/born_gaussian_frames_lean_replay.json (BornGaussianFrameRays)
 - replay: `verified`
@@ -148,9 +148,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `fm/lean/BornGaussianRationalFrameObstruction.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/BornGaussianRationalFrameObstruction.lean`
 
-- file: [fm/lean/BornGaussianRationalFrameObstruction.lean](../../../../../../lean4/BornGaussianRationalFrameObstruction.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/BornGaussianRationalFrameObstruction.lean](../../../../../../lean4/BornGaussianRationalFrameObstruction.lean)
 - sha256 (`bytes`): `5564b1a4dd947620281406208466d2df9792aedc5e7eeae3073b7ba52a8134c2`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/born_gaussian_frames_lean_replay.json (BornGaussianRationalFrameObstruction)
 - replay: `verified`
@@ -171,9 +171,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `fm/lean/BornGaussianRationalNoColouring.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/BornGaussianRationalNoColouring.lean`
 
-- file: [fm/lean/BornGaussianRationalNoColouring.lean](../../../../../../lean4/BornGaussianRationalNoColouring.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/BornGaussianRationalNoColouring.lean](../../../../../../lean4/BornGaussianRationalNoColouring.lean)
 - sha256 (`bytes`): `fffb58fbf26650d8e27fcabb2935937eda3d919dee03d9b481a21b67ea0ac778`
 - cited in: node.lean
 - replay: `verified`
@@ -186,9 +186,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `fm/lean/BornGaussianTomographyReduction.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/BornGaussianTomographyReduction.lean`
 
-- file: [fm/lean/BornGaussianTomographyReduction.lean](../../../../../../lean4/BornGaussianTomographyReduction.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/BornGaussianTomographyReduction.lean](../../../../../../lean4/BornGaussianTomographyReduction.lean)
 - sha256 (`bytes`): `745cd957f5d93e9bcb10f2f28154d779a152f9718caf4fcc788d7a714c3a371a`
 - cited in: node.lean, node.source
 - replay: `verified`
@@ -315,13 +315,13 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `fm/lean/BornHermitianCarrier.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/BornHermitianCarrier.lean`
 
-- file: [fm/lean/BornHermitianCarrier.lean](../../../../../../lean4/BornHermitianCarrier.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/BornHermitianCarrier.lean](../../../../../../lean4/BornHermitianCarrier.lean)
 - sha256 (`bytes`): `7fdb683ab5515376014639d26f6709f2409bec1d13631f8c3f38dadf4e4017d5`
 - cited in: node.lean
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `BornHermitianCarrier`): recorded sha256 `7fdb683ab5515376014639d26f6709f2409bec1d13631f8c3f38dadf4e4017d5` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `BornHermitianCarrier`): recorded sha256 `7fdb683ab5515376014639d26f6709f2409bec1d13631f8c3f38dadf4e4017d5` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build BornHermitianCarrier`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -331,13 +331,13 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `fm/lean/BornHermitianPsdDecomposition.lean`
+### Lean: `fm/lean/Math/LinearAlgebra/BornHermitianPsdDecomposition.lean`
 
-- file: [fm/lean/BornHermitianPsdDecomposition.lean](../../../../../../lean4/BornHermitianPsdDecomposition.lean)
+- file: [fm/lean/Math/LinearAlgebra/BornHermitianPsdDecomposition.lean](../../../../../../lean4/BornHermitianPsdDecomposition.lean)
 - sha256 (`bytes`): `21f92d44fe846b08783f3641a47aec5a9b211a453faf4f4cd5c54d1421a06e5f`
 - cited in: node.lean
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `BornHermitianPsdDecomposition`): recorded sha256 `21f92d44fe846b08783f3641a47aec5a9b211a453faf4f4cd5c54d1421a06e5f` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `BornHermitianPsdDecomposition`): recorded sha256 `21f92d44fe846b08783f3641a47aec5a9b211a453faf4f4cd5c54d1421a06e5f` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build BornHermitianPsdDecomposition`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -346,13 +346,13 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `fm/lean/BornHermitianTraceRepresentation.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/BornHermitianTraceRepresentation.lean`
 
-- file: [fm/lean/BornHermitianTraceRepresentation.lean](../../../../../../lean4/BornHermitianTraceRepresentation.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/BornHermitianTraceRepresentation.lean](../../../../../../lean4/BornHermitianTraceRepresentation.lean)
 - sha256 (`bytes`): `06463b9a757cf3b567ecdc07cee15df0dde4cad5cf2f214e2b3fcb8b304bad3d`
 - cited in: node.lean
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `BornHermitianTraceRepresentation`): recorded sha256 `06463b9a757cf3b567ecdc07cee15df0dde4cad5cf2f214e2b3fcb8b304bad3d` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `BornHermitianTraceRepresentation`): recorded sha256 `06463b9a757cf3b567ecdc07cee15df0dde4cad5cf2f214e2b3fcb8b304bad3d` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build BornHermitianTraceRepresentation`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -364,13 +364,13 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `fm/lean/BornLinearExtension.lean`
+### Lean: `fm/lean/Math/LinearAlgebra/BornLinearExtension.lean`
 
-- file: [fm/lean/BornLinearExtension.lean](../../../../../../lean4/BornLinearExtension.lean)
+- file: [fm/lean/Math/LinearAlgebra/BornLinearExtension.lean](../../../../../../lean4/BornLinearExtension.lean)
 - sha256 (`bytes`): `9d76112b91323c8481b5a25597337e2922b6987bf34b460f22d5a23019968d17`
 - cited in: node.lean
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `BornLinearExtension`): recorded sha256 `9d76112b91323c8481b5a25597337e2922b6987bf34b460f22d5a23019968d17` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `BornLinearExtension`): recorded sha256 `9d76112b91323c8481b5a25597337e2922b6987bf34b460f22d5a23019968d17` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build BornLinearExtension`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -385,7 +385,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `9637035fc88ea1e974d73efe00457798ad48c28f5d27061fe89c2dbc384ba4df`
 - cited in: node.lean
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `BornMatrixCarrier`): recorded sha256 `9637035fc88ea1e974d73efe00457798ad48c28f5d27061fe89c2dbc384ba4df` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `BornMatrixCarrier`): recorded sha256 `9637035fc88ea1e974d73efe00457798ad48c28f5d27061fe89c2dbc384ba4df` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build BornMatrixCarrier`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -396,11 +396,11 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/QuantumInfo/BornNormalization.lean`
 
-- file: [fm/lean/Math/QuantumInfo/BornNormalization.lean](../../../../../../lean4/BornNormalization.lean)
+- file: [fm/lean/Math/QuantumInfo/BornNormalization.lean](../../../../../../../../fm/lean/Math/QuantumInfo/BornNormalization.lean)
 - sha256 (`bytes`): `83fdfac8a9b2d61cff987d7a8b8cd7acb809afd851d8d6d0369a3ae2b12004c8`
 - cited in: record TFQ-0307 (shared)
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json) (module `BornNormalization`): recorded sha256 `83fdfac8a9b2d61cff987d7a8b8cd7acb809afd851d8d6d0369a3ae2b12004c8` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json) (module `BornNormalization`): recorded sha256 `83fdfac8a9b2d61cff987d7a8b8cd7acb809afd851d8d6d0369a3ae2b12004c8` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build BornNormalization`
 - counts toward the grade: no
 
@@ -410,7 +410,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `6e51927474e64564df8d05ddc75f7c8ac474dc382d0667e3d9a749ac4c5f6aa9`
 - cited in: node.lean
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `BornPsdDecomposition`): recorded sha256 `6e51927474e64564df8d05ddc75f7c8ac474dc382d0667e3d9a749ac4c5f6aa9` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `BornPsdDecomposition`): recorded sha256 `6e51927474e64564df8d05ddc75f7c8ac474dc382d0667e3d9a749ac4c5f6aa9` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build BornPsdDecomposition`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -447,7 +447,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `50f87e37e9cc467a2b36332fc8e8307bfa71ec9a5b19ac0dc44e36ce3412f6ba`
 - cited in: node.lean
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `BornRationalSphereObstruction`): recorded sha256 `50f87e37e9cc467a2b36332fc8e8307bfa71ec9a5b19ac0dc44e36ce3412f6ba` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `BornRationalSphereObstruction`): recorded sha256 `50f87e37e9cc467a2b36332fc8e8307bfa71ec9a5b19ac0dc44e36ce3412f6ba` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build BornRationalSphereObstruction`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -463,7 +463,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `04fc9c79e4fb5226c4427c81fea96bfaada1fe2ef3bb58863eddc73d48d779c7`
 - cited in: node.lean
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `BornTraceRepresentation`): recorded sha256 `04fc9c79e4fb5226c4427c81fea96bfaada1fe2ef3bb58863eddc73d48d779c7` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `BornTraceRepresentation`): recorded sha256 `04fc9c79e4fb5226c4427c81fea96bfaada1fe2ef3bb58863eddc73d48d779c7` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build BornTraceRepresentation`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -475,9 +475,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `fm/lean/Studies/ContinuumDerivationSpine.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/ContinuumDerivationSpine.lean`
 
-- file: [fm/lean/Studies/ContinuumDerivationSpine.lean](../../../../../../lean4/ContinuumDerivationSpine.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/ContinuumDerivationSpine.lean](../../../../../../../../fm/lean/Sciences/Physics/Quantum/ContinuumDerivationSpine.lean)
 - sha256 (`bytes`): `f5321cafd6cd91001247dc586aa5752ba5de12286bcf49596919cc2b76a96068`
 - cited in: node.lean, node.source
 - replay: `none`
@@ -492,13 +492,13 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `fm/lean/DerivationDagQMClosure.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean`
 
-- file: [fm/lean/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
 - sha256 (`bytes`): `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154`
 - cited in: node.lean
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json) (module `DerivationDagQMClosure`): recorded sha256 `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json) (module `DerivationDagQMClosure`): recorded sha256 `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build DerivationDagQMClosure`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -508,16 +508,16 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `fm/lean/FiniteQM.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/FiniteQM.lean`
 
-- file: [fm/lean/FiniteQM.lean](../../../../../../lean4/FiniteQM.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/FiniteQM.lean](../../../../../../lean4/FiniteQM.lean)
 - sha256 (`bytes`): `597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726`
 - cited in: record TFQ-0307 (shared)
 - replay: `verified`
   - receipt [dag/derivations/evidence/lean_receipts/campaign_tfq-0008_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_tfq-0008_lean_replay.json) (module `FiniteQM`): recorded sha256 `597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726` matches the current file; exit code 0; Lean None; Mathlib `-`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qcd.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qcd.json) (module `FiniteQM`): recorded sha256 `597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `FiniteQM`): recorded sha256 `597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_dynamics.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_dynamics.json) (module `FiniteQM`): recorded sha256 `597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qcd.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qcd.json) (module `FiniteQM`): recorded sha256 `597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `FiniteQM`): recorded sha256 `597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_dynamics.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_dynamics.json) (module `FiniteQM`): recorded sha256 `597ef6e66459a77732751f7e64cbcd0cad8141be1879883e6f50040a8376a726` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build FiniteQM`
 - counts toward the grade: no
 
@@ -561,7 +561,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `42c9d771c0f1c717bcf7673918fe0ee69046418ca70c1f6fd8ee9972977f9d30`
 - cited in: node.lean
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `HilbertWalkGleason`): recorded sha256 `42c9d771c0f1c717bcf7673918fe0ee69046418ca70c1f6fd8ee9972977f9d30` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `HilbertWalkGleason`): recorded sha256 `42c9d771c0f1c717bcf7673918fe0ee69046418ca70c1f6fd8ee9972977f9d30` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
 - check: `cd lean4 && lake build HilbertWalkGleason`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -576,7 +576,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `17bb7bdba42a7ea9e389864cd6f5b6ab6537d525b4969b9e441f9db70a7f43e4`
 - cited in: node.lean
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `QuarticRivalSeparation`): recorded sha256 `17bb7bdba42a7ea9e389864cd6f5b6ab6537d525b4969b9e441f9db70a7f43e4` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `QuarticRivalSeparation`): recorded sha256 `17bb7bdba42a7ea9e389864cd6f5b6ab6537d525b4969b9e441f9db70a7f43e4` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
 - check: `cd lean4 && lake build QuarticRivalSeparation`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -602,7 +602,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/09_finite_hilbert/tfq_0307_gleason_route_for_dimension_at_least_three.md`
 
-- file: [dag/derivations/09_finite_hilbert/tfq_0307_gleason_route_for_dimension_at_least_three.md](../../../../../../dag/derivations/09_finite_hilbert/tfq_0307_gleason_route_for_dimension_at_least_three.md)
+- file: [dag/derivations/09_finite_hilbert/tfq_0307_gleason_route_for_dimension_at_least_three.md](../../../../../../09_finite_hilbert/tfq_0307_gleason_route_for_dimension_at_least_three.md)
 - sha256 (`lf-normalised`): `cbdaa44b0fba859fe8fe7dd5ada4b13dbeb9c1e39728690a396b044f7798a6ff`
 - generated view: listed, not counted
 - cited in: record TFQ-0307 (shared)
@@ -624,14 +624,14 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/evidence/lean_receipts/gleason_finite_model_receipt.json`
 
-- file: [dag/derivations/evidence/lean_receipts/gleason_finite_model_receipt.json](../../../../../../dag/derivations/evidence/lean_receipts/gleason_finite_model_receipt.json)
+- file: [dag/derivations/evidence/lean_receipts/gleason_finite_model_receipt.json](../../../../../../evidence/lean_receipts/gleason_finite_model_receipt.json)
 - sha256 (`lf-normalised`): `fa587e8d2412019ea267b5b2800899a76e4a07691f2fce864461968e62b3e220`
 - cited in: node.source
 - counts toward the grade: yes
 
 ### Documents and data: `dag/derivations/evidence/lean_receipts/gleason_lean_audit.json`
 
-- file: [dag/derivations/evidence/lean_receipts/gleason_lean_audit.json](../../../../../../dag/derivations/evidence/lean_receipts/gleason_lean_audit.json)
+- file: [dag/derivations/evidence/lean_receipts/gleason_lean_audit.json](../../../../../../evidence/lean_receipts/gleason_lean_audit.json)
 - sha256 (`lf-normalised`): `00407d6a0fc0ceb40e57d5917a8f60e2cd79070e1d426c3d5cad10d8e60318a5`
 - cited in: node.source
 - counts toward the grade: yes

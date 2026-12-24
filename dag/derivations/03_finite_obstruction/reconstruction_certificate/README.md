@@ -1,6 +1,6 @@
 # DER-9163 · Finite reconstruction certificate soundness
 
-[Atlas](../../../../atlas/atlas_claim_ledger.md#der-9163) → [DAG DER-9163](../../../derivation_dag.json) → this derivation → [Lean](../../../../lean4/WitnessedDifference/ReconstructionCertificate.lean) / [Rust kernel](../../../../code/rust/src/reconstruction_certificate.rs) and [Rust checks](../../../../code/rust/tests/port/reconstruction_certificate.rs).
+[Atlas](../../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#der-9163) → [DAG DER-9163](../../../derivation_dag.json) → this derivation → [Lean](../../../../fm/lean/Math/WitnessedDifference/ReconstructionCertificate.lean) / [Rust kernel](../../../../code/rust/reconstruction_certificate.rs) and [Rust checks](../../../../code/rust/tests/port/reconstruction_certificate.rs).
 
 Cargo discovers the [test entry point](../../../../code/rust/tests/reconstruction_certificate.rs), which loads the linked port test file. No workspace-manifest change is needed.
 

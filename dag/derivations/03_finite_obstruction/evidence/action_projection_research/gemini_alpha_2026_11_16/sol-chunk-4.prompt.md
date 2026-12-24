@@ -147,8 +147,8 @@ Base commit: 00bf1c089ed52576bce8cdb9d73acad1b8951fc0; uncommitted DER-9161 slic
   "statement": "OWED: In fm/lean/WitnessedDifference/BridgeObligationReductions.lean (DER-56), across all 16 binary relations rel2FromBits on a 2-endpoint carrier Bool, irreflexivity and off-diagonal inhabitedness hold iff rFF = false, rTT = false, and (rFT = true or rTF = true) (leaving only D2, D2rev, and S2Bool), with directed unmarked-to-marked root orientation (rTF = false) uniquely selecting D2 and symmetric apartness (rFT = rTF) uniquely selecting S2Bool (bipartite_mark_admission_uniquely_forces_root_cut_vs_singleton_obstruction). Conversely, on the supplied singleton comparison carrier Unit, no single binary relation rUU or indexed multi-channel family R : I -> Unit -> Unit -> Bool is simultaneously irreflexive and inhabited, every pure map f : Unit -> Bool collapses any irreflexive relation on Bool to false, and every observable difference channel obs i u1 != obs i u2 on Unit is false (indexed_unit_relation_and_profile_irrefl_obstruction), keeping the bipartite endpoint split S1 an explicit owed admission. This directed root-cut comparison belongs to the oriented route. The U0 floor in DER-800 uses a supplied free orbit. Directed normalization still requires selection. The mark is received at the presentation boundary. Receipt supplies no exterior object or authority. DER-9143 checks conditional denotation when the occurrence is supplied. The semantic license to supply the occurrence remains open.",
   "artifacts": {
     "doc_refs": [
-      "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
-      "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md"
+      "dag/derivations/01_pregenesis/foundation_notes_research_map.md",
+      "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_1_admission_ledger.md"
     ],
     "rust_checks": []
   },
@@ -175,7 +175,7 @@ Base commit: 00bf1c089ed52576bce8cdb9d73acad1b8951fc0; uncommitted DER-9161 slic
   "statement": "Bridge discrete L1 cochain transport defects and cyclic C2/C4 phase holonomies to L2 inner-product amplitudes via discrete Fourier/Parseval duality on finite groupoids. Remains IMAGINED: integer polarization uniqueness (DER-82) requires pricing reciprocity (OWE-14), capacity conservation (OWE-15), and a fixed real-embedded sqrt(2) scalar action (OWE-16) to cross the Z[sqrt(2)] Galois plurality boundary (DER-80). OmegaCodex carrier: the pairing exists under capacity conservation (DER-84, DER-85: pairing_from_law); capacity conservation is a priced admission (OWE-15) refuted by the counting capacity (DER-85: countCapacity_violates_law); this node stays IMAGINED.",
   "artifacts": {
     "doc_refs": [
-      "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
+      "dag/derivations/01_pregenesis/foundation_notes_research_map.md"
     ],
     "rust_checks": []
   },
@@ -203,7 +203,7 @@ Base commit: 00bf1c089ed52576bce8cdb9d73acad1b8951fc0; uncommitted DER-9161 slic
   "artifacts": {
     "lean_file": "fm/lean/Math/OmegaCodex/Recovery.lean",
     "lean_module": "OmegaCodex.Recovery",
-    "receipt_json": "dag/derivations/06_wdp/lean_receipts/omega_codex_recovery_verification.json",
+    "receipt_json": "dag/derivations/06_wdp/evidence/lean_receipts/omega_codex_recovery_verification.json",
     "lean_theorems": [
       "int_sq_nonneg",
       "sq_sum_le_twice",
@@ -241,9 +241,9 @@ Base commit: 00bf1c089ed52576bce8cdb9d73acad1b8951fc0; uncommitted DER-9161 slic
       "chsh_sq_le_eight_scaled_of_law"
     ],
     "rust_checks": [
-      "code/rust/checks/checks_g06/src/bin/check_omega_codex_seam.rs",
+      "code/rust/checks/checks_g06/bin/check_omega_codex_seam.rs",
       "code/rust/checks/checks_g08/tests/test_one_way_of_seeing.rs",
-      "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "code/rust/tests/spine/information.rs"
     ],
     "doc_refs": [
@@ -253,7 +253,7 @@ Base commit: 00bf1c089ed52576bce8cdb9d73acad1b8951fc0; uncommitted DER-9161 slic
       "dag/derivations/06_wdp/der_84_ows_recovery_capacity_bound_and_two_moves.md"
     ],
     "rust_modules": [
-      "code/rust/src/spine/information/recovery_two_moves.rs"
+      "code/rust/math/information_theory/information/recovery_two_moves.rs"
     ]
   },
   "unpriced_inputs_or_admissions": [
@@ -280,7 +280,7 @@ Base commit: 00bf1c089ed52576bce8cdb9d73acad1b8951fc0; uncommitted DER-9161 slic
   "artifacts": {
     "lean_file": "fm/lean/Math/OmegaCodex/Bridge.lean",
     "lean_module": "OmegaCodex.Bridge",
-    "receipt_json": "dag/derivations/06_wdp/lean_receipts/omega_codex_bridge_verification.json",
+    "receipt_json": "dag/derivations/06_wdp/evidence/lean_receipts/omega_codex_bridge_verification.json",
     "lean_theorems": [
       "sqrt2_squares_to_two",
       "conj_involutive",
@@ -324,9 +324,9 @@ Base commit: 00bf1c089ed52576bce8cdb9d73acad1b8951fc0; uncommitted DER-9161 slic
       "rational_chsh_example_scaled"
     ],
     "rust_checks": [
-      "code/rust/checks/checks_g06/src/bin/check_omega_codex_seam.rs",
+      "code/rust/checks/checks_g06/bin/check_omega_codex_seam.rs",
       "code/rust/checks/checks_g08/tests/test_one_way_of_seeing.rs",
-      "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "code/rust/tests/spine/information.rs"
     ],
     "doc_refs": [
@@ -337,7 +337,7 @@ Base commit: 00bf1c089ed52576bce8cdb9d73acad1b8951fc0; uncommitted DER-9161 slic
       "dag/derivations/06_wdp/der_85_ows_bridge_pair_scalars_readout_nonselection_and_one_mechanism.md"
     ],
     "rust_modules": [
-      "code/rust/src/spine/information/pair_scalars.rs"
+      "code/rust/math/information_theory/information/pair_scalars.rs"
     ]
   },
   "unpriced_inputs_or_admissions": [
@@ -372,10 +372,10 @@ Base commit: 00bf1c089ed52576bce8cdb9d73acad1b8951fc0; uncommitted DER-9161 slic
     "receipt_json": null,
     "lean_theorems": [],
     "rust_checks": [
-      "code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs"
+      "code/rust/checks/checks_g08/bin/check_one_way_of_seeing.rs"
     ],
     "doc_refs": [
-      "dag/derivations/01_pregenesis/foundation_notes/research_map.md"
+      "dag/derivations/01_pregenesis/foundation_notes_research_map.md"
     ]
   }
 }
@@ -425,9 +425,9 @@ Base commit: 00bf1c089ed52576bce8cdb9d73acad1b8951fc0; uncommitted DER-9161 slic
   ],
   "rust_module": "code/rust/checks/checks_g09/tests/test_projection_factor_boolean.rs",
   "artifacts": {
-    "lean_file": "lean4/ProjectionObstruction/Factorization/ProjectionFactor.lean",
+    "lean_file": "../../../../../../fm/lean/Math/ProjectionObstruction/Factorization/ProjectionFactor.lean",
     "lean_module": "ProjectionObstruction.Factorization.ProjectionFactor",
-    "receipt_json": "dag/derivations/03_finite_obstruction/lean_receipts/po_factorization_projection_factor_verification.json",
+    "receipt_json": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_factorization_projection_factor_verification.json",
     "lean_theorems": [
       "retract_idempotent",
       "retract_lands_on_slice",
@@ -439,22 +439,22 @@ Base commit: 00bf1c089ed52576bce8cdb9d73acad1b8951fc0; uncommitted DER-9161 slic
       "residual_not_coboundary_without_adapter"
     ],
     "rust_checks": [
-      "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs",
       "code/rust/checks/checks_g09/tests/test_projection_factor_boolean.rs"
     ],
     "doc_refs": [
-      "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "dag/derivations/01_pregenesis/foundation_notes_research_map.md",
       "dag/derivations/03_finite_obstruction/tfq_0600_po000_projection_obstruction_for_factorized_states.md",
       "dag/derivations/03_finite_obstruction/evidence/action_projection_research/research_brief.md",
       "atlas/archive/060_projection_obstruction/010_projection_obstruction/projection_obstruction.md",
       "atlas/archive/060_projection_obstruction/010_projection_obstruction/projection_obstruction_claim_ledger.yaml",
-      "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/physical_review_a/manuscript.md",
-      "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/republication_evidence/README.md",
-      "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/republication_evidence/qpu_protocol.md",
-      "atlas/archive/060_projection_obstruction/010_projection_obstruction/code/rust/README.md",
-      "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/release_review.md",
-      "atlas/archive/060_projection_obstruction/010_projection_obstruction/release_identity.json"
+      "atlas/ANA-008-PROJ-OBS/000_projection_obstruction/docs/physical_review_a/manuscript.md",
+      "atlas/ANA-008-PROJ-OBS/000_projection_obstruction/docs/republication_evidence/README.md",
+      "atlas/ANA-008-PROJ-OBS/000_projection_obstruction/docs/republication_evidence/qpu_protocol.md",
+      "atlas/ANA-008-PROJ-OBS/000_projection_obstruction/code/rust/README.md",
+      "atlas/ANA-008-PROJ-OBS/000_projection_obstruction/docs/release_review.md",
+      "atlas/ANA-008-PROJ-OBS/000_projection_obstruction/release_identity.json"
     ]
   }
 }
@@ -466,7 +466,7 @@ Base commit: 00bf1c089ed52576bce8cdb9d73acad1b8951fc0; uncommitted DER-9161 slic
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
   "title": "Three Integer Readouts Decode Relative Phase Data; the Two-Edge L1 Repair Cost Is |x1-x2| and Equal Three-Edge Costs Carry Different Intensities",
-  "statement": "In fm/lean/Math/WitnessedDifference/RelativePhaseWitness.lean (new statements for slice P1 of the study 'Three action principles, one witness?' of 2026-11-11; nothing copied from a legacy repository; prior statements cited and not imported: theory_of_finite_quantum_mechanics@fdf9bbd:fm/lean/DerivationDagQMClosure.lean, ds_qm063_holonomy_coherent_intensity_and_gauge_invariance and ds_qm060_061_phase_fiber_and_interference_non_descent; the two-alternative statements are formal distinctions and the three-edge bounds are a structural obstruction; none is an operational specification or a performed witnessing, and none is a statement about a physical system, a continuum equation or an experiment). Two alternatives with Gaussian-integer amplitudes z1, z2 and integer readouts weights = (|z1|^2, |z2|^2) and mix = |z1+z2|^2 (both existing in PhaseMultiplicity) and quad = |z1 + i z2|^2 (new). States that no decoder exists from weights to mix (weights_do_not_determine_mix, data: the existing sign_pair) or from (weights, mix) to quad (weights_and_mix_do_not_determine_quad, data: (3+4i, 5) and (3-4i, 5) with weights (25, 25), mix 80, quad 90 and 10); that mix = w1 + w2 + 2 relCos and quad = w1 + w2 - 2 relSin for every pair, with relCos and relSin the two components of conj(z1) z2 (interference_law, quadrature_law); and that a decoder from (weights, mix, quad) to (2 relCos, 2 relSin) exists (three_readouts_decode_relative_phase). One cycle: two parallel edges with claims x1, x2, read as the 2-cycle with claims x1, -x2, have holonomy x1 - x2 (two_cycle_hol) and unit-weight repair cost minimum |x1 - x2| (two_edge_minimum, the k = 2 instance of CycleL1Minimum.cycle_unit_minimum). Two independent cycles: task: minimise the sum of the absolute residuals of three parallel edges over the admitted repairs and lifts (the residuals all reach zero only when the three phases are equal modulo 6); comparison class: every Int potential difference a and every lift of each phase by a multiple of 6, phases in sixths of a turn; cost measure: the unweighted sum of absolute residuals. For the triples (0, 0, 2) and (0, 1, 2) every repair of every lift costs at least 2 and 2 is attained (three_edge_phi_A, three_edge_phi_B); the intensities |u1+u2+u3|^2 over sixth roots of unity in the Eisenstein basis are 3 and 4 (three_path_intensities; the table is checked by sixthRoot_table: period 6, powers of its entry 1, entry 3 equal to -1, all norms 1); so the two triples have equal minimum cost 2, the minimum taken over all whole-turn lifts and all repairs together, and different intensity (equal_cost_different_intensity); this is not a lift-by-lift comparison: with the first phase lifted by one turn the labels are (6, 0, 2) and (6, 1, 2) and the minima over the repair alone are 6 and 5 (finite check). Finite computation with exact integers in code/rust/checks/checks_g05/src/bin/check_relative_phase_witness.rs: both laws on the 2401 pairs of the Gaussian box -3..3, fibre counts of the three report maps (575 fibres of the three readouts, relative data constant on each), the counts 1, 7, 7, 7, 12, 12 of distinct values over twelve relative phases for two paths, and for three paths at orders 6 and 12 the searched cost against the closed form N minus the largest cyclic gap (9 cost values and 16 intensities at order 12), and two reading controls: the fixed-lift minima 6 and 5, and equal readouts on (5, 5) and (3+4i, 3+4i), which are not related by a Gaussian unit. Admissions: S0_lean_core_host, S5_additive_cost_target; chosen carriers (Gaussian-integer pairs, Eisenstein integers as Int pairs), chosen readouts and supplied data as listed in the module docstring; imported reading, not derived: amplitudes of alternatives add and a readout is a squared modulus. OPEN/OWED, not carried: angles outside the finite grids; that rational or real potentials do no better than Int potentials; that the cost with one orientation bit determines the class on one cycle; graphs other than two or three parallel edges; any statement about a relational variety functional; a map between the amplitude carrier and the integer claims, and a common relative-holonomy space through which readouts and cost both factor (the study's reading of cycle holonomy as the common datum is not a statement of this module); the closed form N minus the largest cyclic gap as a Lean statement; a decoder to (relCos, relSin) without the factor 2; what the three readouts leave open about the pair.",
+  "statement": "In fm/lean/Math/WitnessedDifference/RelativePhaseWitness.lean (new statements for slice P1 of the study 'Three action principles, one witness?' of 2026-11-11; nothing copied from a legacy repository; prior statements cited and not imported: theory_of_finite_quantum_mechanics@fdf9bbd:fm/lean/DerivationDagQMClosure.lean, ds_qm063_holonomy_coherent_intensity_and_gauge_invariance and ds_qm060_061_phase_fiber_and_interference_non_descent; the two-alternative statements are formal distinctions and the three-edge bounds are a structural obstruction; none is an operational specification or a performed witnessing, and none is a statement about a physical system, a continuum equation or an experiment). Two alternatives with Gaussian-integer amplitudes z1, z2 and integer readouts weights = (|z1|^2, |z2|^2) and mix = |z1+z2|^2 (both existing in PhaseMultiplicity) and quad = |z1 + i z2|^2 (new). States that no decoder exists from weights to mix (weights_do_not_determine_mix, data: the existing sign_pair) or from (weights, mix) to quad (weights_and_mix_do_not_determine_quad, data: (3+4i, 5) and (3-4i, 5) with weights (25, 25), mix 80, quad 90 and 10); that mix = w1 + w2 + 2 relCos and quad = w1 + w2 - 2 relSin for every pair, with relCos and relSin the two components of conj(z1) z2 (interference_law, quadrature_law); and that a decoder from (weights, mix, quad) to (2 relCos, 2 relSin) exists (three_readouts_decode_relative_phase). One cycle: two parallel edges with claims x1, x2, read as the 2-cycle with claims x1, -x2, have holonomy x1 - x2 (two_cycle_hol) and unit-weight repair cost minimum |x1 - x2| (two_edge_minimum, the k = 2 instance of CycleL1Minimum.cycle_unit_minimum). Two independent cycles: task: minimise the sum of the absolute residuals of three parallel edges over the admitted repairs and lifts (the residuals all reach zero only when the three phases are equal modulo 6); comparison class: every Int potential difference a and every lift of each phase by a multiple of 6, phases in sixths of a turn; cost measure: the unweighted sum of absolute residuals. For the triples (0, 0, 2) and (0, 1, 2) every repair of every lift costs at least 2 and 2 is attained (three_edge_phi_A, three_edge_phi_B); the intensities |u1+u2+u3|^2 over sixth roots of unity in the Eisenstein basis are 3 and 4 (three_path_intensities; the table is checked by sixthRoot_table: period 6, powers of its entry 1, entry 3 equal to -1, all norms 1); so the two triples have equal minimum cost 2, the minimum taken over all whole-turn lifts and all repairs together, and different intensity (equal_cost_different_intensity); this is not a lift-by-lift comparison: with the first phase lifted by one turn the labels are (6, 0, 2) and (6, 1, 2) and the minima over the repair alone are 6 and 5 (finite check). Finite computation with exact integers in code/rust/checks/checks_g05/bin/check_relative_phase_witness.rs: both laws on the 2401 pairs of the Gaussian box -3..3, fibre counts of the three report maps (575 fibres of the three readouts, relative data constant on each), the counts 1, 7, 7, 7, 12, 12 of distinct values over twelve relative phases for two paths, and for three paths at orders 6 and 12 the searched cost against the closed form N minus the largest cyclic gap (9 cost values and 16 intensities at order 12), and two reading controls: the fixed-lift minima 6 and 5, and equal readouts on (5, 5) and (3+4i, 3+4i), which are not related by a Gaussian unit. Admissions: S0_lean_core_host, S5_additive_cost_target; chosen carriers (Gaussian-integer pairs, Eisenstein integers as Int pairs), chosen readouts and supplied data as listed in the module docstring; imported reading, not derived: amplitudes of alternatives add and a readout is a squared modulus. OPEN/OWED, not carried: angles outside the finite grids; that rational or real potentials do no better than Int potentials; that the cost with one orientation bit determines the class on one cycle; graphs other than two or three parallel edges; any statement about a relational variety functional; a map between the amplitude carrier and the integer claims, and a common relative-holonomy space through which readouts and cost both factor (the study's reading of cycle holonomy as the common datum is not a statement of this module); the closed form N minus the largest cyclic gap as a Lean statement; a decoder to (relCos, relSin) without the factor 2; what the three readouts leave open about the pair.",
   "research_map_refs": [
     "N30",
     "N31"
@@ -479,7 +479,7 @@ Base commit: 00bf1c089ed52576bce8cdb9d73acad1b8951fc0; uncommitted DER-9161 slic
   "artifacts": {
     "lean_file": "fm/lean/Math/WitnessedDifference/RelativePhaseWitness.lean",
     "lean_module": "WitnessedDifference.RelativePhaseWitness",
-    "receipt_json": "dag/derivations/integration/lean_receipts/wdp_relative_phase_witness_verification.json",
+    "receipt_json": "dag/derivations/integration/evidence/lean_receipts/wdp_relative_phase_witness_verification.json",
     "lean_theorems": [
       "weights_do_not_determine_mix",
       "weights_and_mix_do_not_determine_quad",
@@ -495,13 +495,13 @@ Base commit: 00bf1c089ed52576bce8cdb9d73acad1b8951fc0; uncommitted DER-9161 slic
       "equal_cost_different_intensity"
     ],
     "rust_checks": [
-      "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-      "code/rust/checks/checks_g05/src/bin/check_relative_phase_witness.rs",
+      "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
+      "code/rust/checks/checks_g05/bin/check_relative_phase_witness.rs",
       "code/rust/checks/checks_g05/tests/test_check_relative_phase_witness.rs",
       "code/rust/checks/checks_g09/tests/test_relative_phase_witness_mutations.rs"
     ],
     "doc_refs": [
-      "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "dag/derivations/01_pregenesis/foundation_notes_research_map.md",
       "dag/derivations/06_wdp/notes/wdp_relative_phase_witness.md"
     ]
   }
@@ -514,7 +514,7 @@ Base commit: 00bf1c089ed52576bce8cdb9d73acad1b8951fc0; uncommitted DER-9161 slic
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "layer": "3_FINITE_OBSTRUCTION_AND_GAUGE",
   "title": "Relative Holonomy of Three Parallel Edges: Minimum L1 Repair Cost and Intensity Both Factor Through It; the Cost Does Not Carry the Intensity",
-  "statement": "In fm/lean/Math/WitnessedDifference/RelativeHolonomyBridge.lean (new statements for the second slice of the study 'Three action principles, one witness?' of 2026-11-11; nothing copied from a legacy repository; built on RelativePhaseWitness, DER-173, which states cost bounds and intensities for two phase triples and constructs no common space; the factorisation statements, the missing decoder, the table and the readout identities are formal distinctions and the minimum statements are a structural obstruction; none is an operational specification or a performed witnessing, and none is a statement about a physical system, a continuum equation or an experiment). Three parallel edges with integer phases; task: minimise the sum of the absolute residuals over the admitted repairs and lifts (the residuals all reach zero only when the three phases are equal modulo N); comparison class: every Int potential difference a and every lift of each phase by an integer multiple of N; cost measure: the unweighted sum of absolute residuals. Every order N > 0: with gapCostN N d1 d2 equal to N minus the largest cyclic gap of the points 0, d1, d2, every repair of every lift of the phases (0, d1, d2) costs at least gapCostN N d1 d2, with no range assumed for d1, d2 (gapCostN_lower, using mul_trichotomy), and for 0 <= d1, d2 < N the value is attained (gapCostN_attained); for every integer phase triple the minimum over all lifts and repairs is gapCostN of the two differences to the first phase reduced modulo N (min_cost_is_gapCostN, using cost_shift); for 0 <= d1, d2 < N the value is not negative (gapCostN_nonneg), and outside that range it can be (gapCostN 6 7 7 = -1). Order 6: the classes form the typed carrier RelativeHolonomy6 = Fin 6 x Fin 6, so the class functions accept no pair outside the 36 classes; relHol6 sends a phase triple in sixths of a turn to the two differences modulo 6; its components are the holonomies of the 2-cycles of edge 2 against edge 1 and edge 3 against edge 1 reduced modulo 6 (relHol6_cast, relHol6_is_cycle_holonomy_mod_six), every class is relHol6 of its representative (0, d1, d2), so the image is the 36 pairs with both entries below 6 (relHol6_image), and two triples have the same relative holonomy exactly when they differ by one common shift of the three phases and whole turns on single edges (relHol6_eq_iff). The minimum repair cost of a triple is hCost of its relative holonomy and one function on the image returns it (min_cost_is_hCost_of_relHol6, min_cost_factors_through_relHol6), and it is not negative (hCost_nonneg); the intensity |u1+u2+u3|^2 over sixth roots of unity is invariant under a common phase shift, because the shifted sum is sixthRoot s times the sum, the Eisenstein norm is multiplicative and every sixth root has norm 1 (intensity3_shift, from eNorm_mul, eMul_assoc, eMul_eAdd, sixthRoot_succ, sixthRoot_add, sixthRoot_norm, eNorm_unit_mul), so it is hIntensity of the relative holonomy (intensity_is_hIntensity_of_relHol6, intensity_factors_through_relHol6, with sixthRoot_mod, intensity3_residues, relHol6_residues; intensity_on_residues on the 216 residue triples is a corollary, not an evaluation). No decoder exists from the minimum cost to the intensity, on triples and on classes (intensity_does_not_factor_through_min_cost, hIntensity_does_not_factor_through_hCost; data: the triples (0, 0, 2) and (0, 1, 2), cost 2 both, intensities 3 and 4). Every triple lies in one row of the table cost 0, 1, 2, 3, 4 against intensity 9, 7, 3 or 4, 1, 0 (cost_intensity_table_order6, from cost_intensity_table_on_classes), so at order 6 the minimum cost is a function of the intensity (min_cost_factors_through_intensity_order6) and the cost loses one distinction, between the intensities 3 and 4. Order 24: on the chosen carrier Z[x]/(x^8 - x^4 + 1), in which the class of x has order exactly 24 (root24_order), the intensity of a triple is the element sum over i, j of x^(k_i - k_j) (intensity24), which on the representatives (0, 4 d1, 4 d2) is the integer hIntensity (d1, d2) (intensity24_order6); the triples (0, 0, 8) and (0, 3, 9) have intensity 3 both (intensity24_pair) and minimum costs 8 and 9 over all lifts by multiples of 24 and all repairs (minCost24_is_min, minCost24_pair), so at order 24 the minimum cost is not a function of the intensity (min_cost_does_not_factor_through_intensity_order24). The lift-by-lift reading of DER-173 is refused as a Lean statement: with the first phase lifted by one turn the minima over the repair alone are 6 and 5 (fixed_lift_minima_differ). Readouts of Gaussian-integer pairs: a decoder from (weights, mix, quad) to (relCos, relSin) exists and halves an even integer (three_readouts_decode_relative_phase_exact); relCos^2 + relSin^2 = w1 w2 (relative_data_norm); (mix - w1 - w2)^2 + (w1 + w2 - quad)^2 = 4 w1 w2 (readout_coherence); no pair has weights (1, 1), mix 2 and quad 3 (readout_tuple_refused). Finite computation with exact integers in code/rust/checks/checks_g05/src/bin/check_relative_holonomy_bridge.rs: the gap formula against exhaustive search on the 650 classes of orders 1 to 12; constancy of cost and intensity on the 36 fibres of relHol6 over 1728 triples; fibres against shift orbits on 46656 pairs of residue triples; the table rows with 1, 6, 6, 6, 15 and 2 classes; in exact cyclotomic arithmetic the minimum cost is a function of the intensity at every order below 24 and not at order 24, where the classes (0, 8) and (3, 9) have equal intensity 3 and costs 8 and 9; the halved decoder and both identities on the 2401 pairs of the Gaussian box -3..3; eleven refused claims. Admissions: S0_lean_core_host, S5_additive_cost_target; chosen carriers and readouts of DER-173, chosen class representative (0, d1, d2) and supplied data as listed in the module docstring; imported reading, not derived: amplitudes of alternatives add and a readout is a squared modulus. OPEN/OWED, not carried: the intensity factorisation statements at orders other than 6; the comparison of cost and intensity at orders other than 6 and 24, and at order 24 beyond the named pair; that x^8 - x^4 + 1 is the 24th cyclotomic polynomial (chosen carrier, not derived); a map between Gaussian-integer pairs and integer claims on two paths; that rational or real potentials do no better than Int potentials; the converse of the coherence identity, which fails at the tuple (3, 3, 12, 6); graphs other than three parallel edges; any statement about a continuum or a relational variety functional.",
+  "statement": "In fm/lean/Math/WitnessedDifference/RelativeHolonomyBridge.lean (new statements for the second slice of the study 'Three action principles, one witness?' of 2026-11-11; nothing copied from a legacy repository; built on RelativePhaseWitness, DER-173, which states cost bounds and intensities for two phase triples and constructs no common space; the factorisation statements, the missing decoder, the table and the readout identities are formal distinctions and the minimum statements are a structural obstruction; none is an operational specification or a performed witnessing, and none is a statement about a physical system, a continuum equation or an experiment). Three parallel edges with integer phases; task: minimise the sum of the absolute residuals over the admitted repairs and lifts (the residuals all reach zero only when the three phases are equal modulo N); comparison class: every Int potential difference a and every lift of each phase by an integer multiple of N; cost measure: the unweighted sum of absolute residuals. Every order N > 0: with gapCostN N d1 d2 equal to N minus the largest cyclic gap of the points 0, d1, d2, every repair of every lift of the phases (0, d1, d2) costs at least gapCostN N d1 d2, with no range assumed for d1, d2 (gapCostN_lower, using mul_trichotomy), and for 0 <= d1, d2 < N the value is attained (gapCostN_attained); for every integer phase triple the minimum over all lifts and repairs is gapCostN of the two differences to the first phase reduced modulo N (min_cost_is_gapCostN, using cost_shift); for 0 <= d1, d2 < N the value is not negative (gapCostN_nonneg), and outside that range it can be (gapCostN 6 7 7 = -1). Order 6: the classes form the typed carrier RelativeHolonomy6 = Fin 6 x Fin 6, so the class functions accept no pair outside the 36 classes; relHol6 sends a phase triple in sixths of a turn to the two differences modulo 6; its components are the holonomies of the 2-cycles of edge 2 against edge 1 and edge 3 against edge 1 reduced modulo 6 (relHol6_cast, relHol6_is_cycle_holonomy_mod_six), every class is relHol6 of its representative (0, d1, d2), so the image is the 36 pairs with both entries below 6 (relHol6_image), and two triples have the same relative holonomy exactly when they differ by one common shift of the three phases and whole turns on single edges (relHol6_eq_iff). The minimum repair cost of a triple is hCost of its relative holonomy and one function on the image returns it (min_cost_is_hCost_of_relHol6, min_cost_factors_through_relHol6), and it is not negative (hCost_nonneg); the intensity |u1+u2+u3|^2 over sixth roots of unity is invariant under a common phase shift, because the shifted sum is sixthRoot s times the sum, the Eisenstein norm is multiplicative and every sixth root has norm 1 (intensity3_shift, from eNorm_mul, eMul_assoc, eMul_eAdd, sixthRoot_succ, sixthRoot_add, sixthRoot_norm, eNorm_unit_mul), so it is hIntensity of the relative holonomy (intensity_is_hIntensity_of_relHol6, intensity_factors_through_relHol6, with sixthRoot_mod, intensity3_residues, relHol6_residues; intensity_on_residues on the 216 residue triples is a corollary, not an evaluation). No decoder exists from the minimum cost to the intensity, on triples and on classes (intensity_does_not_factor_through_min_cost, hIntensity_does_not_factor_through_hCost; data: the triples (0, 0, 2) and (0, 1, 2), cost 2 both, intensities 3 and 4). Every triple lies in one row of the table cost 0, 1, 2, 3, 4 against intensity 9, 7, 3 or 4, 1, 0 (cost_intensity_table_order6, from cost_intensity_table_on_classes), so at order 6 the minimum cost is a function of the intensity (min_cost_factors_through_intensity_order6) and the cost loses one distinction, between the intensities 3 and 4. Order 24: on the chosen carrier Z[x]/(x^8 - x^4 + 1), in which the class of x has order exactly 24 (root24_order), the intensity of a triple is the element sum over i, j of x^(k_i - k_j) (intensity24), which on the representatives (0, 4 d1, 4 d2) is the integer hIntensity (d1, d2) (intensity24_order6); the triples (0, 0, 8) and (0, 3, 9) have intensity 3 both (intensity24_pair) and minimum costs 8 and 9 over all lifts by multiples of 24 and all repairs (minCost24_is_min, minCost24_pair), so at order 24 the minimum cost is not a function of the intensity (min_cost_does_not_factor_through_intensity_order24). The lift-by-lift reading of DER-173 is refused as a Lean statement: with the first phase lifted by one turn the minima over the repair alone are 6 and 5 (fixed_lift_minima_differ). Readouts of Gaussian-integer pairs: a decoder from (weights, mix, quad) to (relCos, relSin) exists and halves an even integer (three_readouts_decode_relative_phase_exact); relCos^2 + relSin^2 = w1 w2 (relative_data_norm); (mix - w1 - w2)^2 + (w1 + w2 - quad)^2 = 4 w1 w2 (readout_coherence); no pair has weights (1, 1), mix 2 and quad 3 (readout_tuple_refused). Finite computation with exact integers in code/rust/checks/checks_g05/bin/check_relative_holonomy_bridge.rs: the gap formula against exhaustive search on the 650 classes of orders 1 to 12; constancy of cost and intensity on the 36 fibres of relHol6 over 1728 triples; fibres against shift orbits on 46656 pairs of residue triples; the table rows with 1, 6, 6, 6, 15 and 2 classes; in exact cyclotomic arithmetic the minimum cost is a function of the intensity at every order below 24 and not at order 24, where the classes (0, 8) and (3, 9) have equal intensity 3 and costs 8 and 9; the halved decoder and both identities on the 2401 pairs of the Gaussian box -3..3; eleven refused claims. Admissions: S0_lean_core_host, S5_additive_cost_target; chosen carriers and readouts of DER-173, chosen class representative (0, d1, d2) and supplied data as listed in the module docstring; imported reading, not derived: amplitudes of alternatives add and a readout is a squared modulus. OPEN/OWED, not carried: the intensity factorisation statements at orders other than 6; the comparison of cost and intensity at orders other than 6 and 24, and at order 24 beyond the named pair; that x^8 - x^4 + 1 is the 24th cyclotomic polynomial (chosen carrier, not derived); a map between Gaussian-integer pairs and integer claims on two paths; that rational or real potentials do no better than Int potentials; the converse of the coherence identity, which fails at the tuple (3, 3, 12, 6); graphs other than three parallel edges; any statement about a continuum or a relational variety functional.",
   "research_map_refs": [
     "N30",
     "N31"
@@ -527,7 +527,7 @@ Base commit: 00bf1c089ed52576bce8cdb9d73acad1b8951fc0; uncommitted DER-9161 slic
   "artifacts": {
     "lean_file": "fm/lean/Math/WitnessedDifference/RelativeHolonomyBridge.lean",
     "lean_module": "WitnessedDifference.RelativeHolonomyBridge",
-    "receipt_json": "dag/derivations/integration/lean_receipts/wdp_relative_holonomy_bridge_verification.json",
+    "receipt_json": "dag/derivations/integration/evidence/lean_receipts/wdp_relative_holonomy_bridge_verification.json",
     "lean_theorems": [
       "fixed_lift_minima_differ",
       "mul_trichotomy",
@@ -574,13 +574,13 @@ Base commit: 00bf1c089ed52576bce8cdb9d73acad1b8951fc0; uncommitted DER-9161 slic
       "readout_tuple_refused"
     ],
     "rust_checks": [
-      "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-      "code/rust/checks/checks_g05/src/bin/check_relative_holonomy_bridge.rs",
+      "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
+      "code/rust/checks/checks_g05/bin/check_relative_holonomy_bridge.rs",
       "code/rust/checks/checks_g05/tests/test_check_relative_holonomy_bridge.rs",
       "code/rust/checks/checks_g08/tests/test_relative_holonomy_bridge_mutations.rs"
     ],
     "doc_refs": [
-      "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+      "dag/derivations/01_pregenesis/foundation_notes_research_map.md",
       "dag/derivations/06_wdp/notes/wdp_relative_holonomy_bridge.md"
     ]
   }
@@ -604,7 +604,7 @@ Base commit: 00bf1c089ed52576bce8cdb9d73acad1b8951fc0; uncommitted DER-9161 slic
   "artifacts": {
     "lean_file": "fm/lean/Math/WitnessedDifference/RelativePhasePairing.lean",
     "lean_module": "WitnessedDifference.RelativePhasePairing",
-    "receipt_json": "dag/derivations/06_wdp/relative_phase_pairing/lean.json",
+    "receipt_json": "dag/derivations/06_wdp/relative_phase_pairing/evidence/lean.json",
     "lean_theorems": [
       "WitnessedDifference.RelativePhasePairing.axis_readouts",
       "WitnessedDifference.RelativePhasePairing.common_quarter_turn",
@@ -642,7 +642,7 @@ Base commit: 00bf1c089ed52576bce8cdb9d73acad1b8951fc0; uncommitted DER-9161 slic
   "artifacts": {
     "lean_file": "fm/lean/Math/WitnessedDifference/SectorCapacity.lean",
     "lean_module": "WitnessedDifference.SectorCapacity",
-    "receipt_json": "dag/derivations/06_wdp/sector_capacity/lean.json",
+    "receipt_json": "dag/derivations/06_wdp/sector_capacity/evidence/lean.json",
     "lean_theorems": [
       "WitnessedDifference.SectorCapacity.sector_calibration_determines_capacity",
       "WitnessedDifference.SectorCapacity.diagonal_respects_signs",
@@ -679,7 +679,7 @@ Base commit: 00bf1c089ed52576bce8cdb9d73acad1b8951fc0; uncommitted DER-9161 slic
   "artifacts": {
     "lean_file": "fm/lean/Math/WitnessedDifference/ResolvedRepairCapacity.lean",
     "lean_module": "WitnessedDifference.ResolvedRepairCapacity",
-    "receipt_json": "dag/derivations/06_wdp/resolved_repair_capacity/lean.json",
+    "receipt_json": "dag/derivations/06_wdp/resolved_repair_capacity/evidence/lean.json",
     "lean_theorems": [
       "WitnessedDifference.ResolvedRepairCapacity.resolved_capacity_is_diagonal",
       "WitnessedDifference.ResolvedRepairCapacity.resolved_capacity_conserves",
@@ -715,7 +715,7 @@ Base commit: 00bf1c089ed52576bce8cdb9d73acad1b8951fc0; uncommitted DER-9161 slic
   "artifacts": {
     "lean_file": "fm/lean/Math/WitnessedDifference/SignedBellReconstruction.lean",
     "lean_module": "WitnessedDifference.SignedBellReconstruction",
-    "receipt_json": "dag/derivations/03_finite_obstruction/signed_bell_reconstruction/lean.json",
+    "receipt_json": "dag/derivations/03_finite_obstruction/signed_bell_reconstruction/evidence/lean.json",
     "lean_theorems": [
       "deterministic_chsh",
       "binary_cell_from_moments",
@@ -755,7 +755,7 @@ Base commit: 00bf1c089ed52576bce8cdb9d73acad1b8951fc0; uncommitted DER-9161 slic
   "artifacts": {
     "lean_file": "fm/lean/Math/WitnessedDifference/NoisyTriangleMarginals.lean",
     "lean_module": "WitnessedDifference.NoisyTriangleMarginals",
-    "receipt_json": "dag/derivations/03_finite_obstruction/noisy_triangle_marginals/lean.json",
+    "receipt_json": "dag/derivations/03_finite_obstruction/noisy_triangle_marginals/evidence/lean.json",
     "lean_theorems": [
       "triangle_glues_iff",
       "even_vertex_parity",
@@ -791,7 +791,7 @@ Base commit: 00bf1c089ed52576bce8cdb9d73acad1b8951fc0; uncommitted DER-9161 slic
   "artifacts": {
     "lean_file": "fm/lean/Math/WitnessedDifference/BellFragmentBoundary.lean",
     "lean_module": "WitnessedDifference.BellFragmentBoundary",
-    "receipt_json": "dag/derivations/03_finite_obstruction/bell_fragment_boundary/lean.json",
+    "receipt_json": "dag/derivations/03_finite_obstruction/bell_fragment_boundary/evidence/lean.json",
     "lean_theorems": [
       "first_fragment_interval",
       "second_fragment_interval",
@@ -807,7 +807,7 @@ Base commit: 00bf1c089ed52576bce8cdb9d73acad1b8951fc0; uncommitted DER-9161 slic
       "dag/derivations/03_finite_obstruction/bell_fragment_boundary/README.md"
     ],
     "rust_modules": [
-      "code/rust/checks/checks_g03/src/cf_negative_mass.rs"
+      "code/rust/checks/checks_g03/cf_negative_mass.rs"
     ],
     "rust_correspondence": "The first Rust target compares both interval formulas with direct complementary three-bit assignment enumeration on 502 cases and verifies all pair cells of accepted constructed joints. The second uses the independent exact signed-joint LP over all sixteen assignments on 27 isotropic tables, verifying primal and dual certificates and comparing zero negative mass with interval overlap."
   }
@@ -839,7 +839,7 @@ the carrier `GaussianIntQuantumReadout.GaussianInt` with `gmul`, `gconj`, `gi`, 
 `CycleL1Minimum.hol`, `cost`, `pot`, `cycle_unit_minimum` with `Obstruction.qabs`.
 Prior statements of two of the facts, cited and not imported:
 theory_of_finite_quantum_mechanics at revision
-fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d, file `fm/lean/DerivationDagQMClosure.lean`,
+fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d, file `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean`,
 `ds_qm063_holonomy_coherent_intensity_and_gauge_invariance` (an interference law) and
 `ds_qm060_061_phase_fiber_and_interference_non_descent` (two-path non-descent).
 
@@ -916,7 +916,7 @@ Admissions, by name:
   derived.
 * Imported reading, not derived here: that amplitudes of alternatives add and that a
   readout is a squared modulus. The module states integer identities; the reading is in
-  `docs/wdp_relative_phase_witness.md`.
+  `../../../../06_wdp/notes/wdp_relative_phase_witness.md`.
 
 Not carried: any statement for angles outside the finite grids; that rational or real
 potentials do no better than `Int` potentials (the minimum of a sum of absolute values of
@@ -2406,4 +2406,4 @@ Result 002 incorporates the boundary-relation theorem and repairs the supplied r
 | Stationary phase makes the defect exact and dissolves the measurement problem | **UNESTABLISHED.** No dynamics, asymptotic estimate, measurement instrument or theorem connecting those objects has been supplied here. |
 
 The phase-invariance counterexample uses a coefficient extension to \(\mathbb C\) solely to evaluate that proposed extension. The claims derived in Results 001 and 002 retain their stated domains and scopes.
-
+

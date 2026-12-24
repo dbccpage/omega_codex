@@ -101,7 +101,7 @@ All declarations in `WitnessedDifference.ContextReflection` are compiled under L
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/standalone_calculi/context_reflection.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

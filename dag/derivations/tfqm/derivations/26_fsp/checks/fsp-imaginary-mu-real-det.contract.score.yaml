@@ -151,7 +151,7 @@
         "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
       },
       {
-        "path": "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean",
+        "path": "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignImaginaryMuRealDet.lean",
         "sha256": "fa5f4b2f76560be37d6fccff11842fa7edf1504c4488dd8b1bb2b7d09267504c"
       }
     ],
@@ -159,7 +159,7 @@
     "operational_cost": "Expression preflight has at most 64 nodes and depth 8, with exponent magnitude at most 16. Matrix dimensions are 1..18; products/determinants use O(n^3) completed Gaussian operations and O(n^2) workspace. Stored Gaussian components are 4096-bit rationals; raw native Gaussian arithmetic can use up to 20481-bit components before reduction/admission. Cycles have at most six three-color sites. Laurent state has seven coefficients; convolution has at most 49 products, boundary construction six permutations, and evaluation seven operations over the fixed degree-four exact field using 21 fixed phases. Normal field coordinates are admitted at 4096 bits; trusted SymPy arithmetic has its own temporary representation. The fixed application has 27 cases and 140 controls. CLI/selected-fault subprocesses have 30-second timeouts and full mutation baselines 180 seconds.",
     "origins": [
       {
-        "path": "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean",
+        "path": "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignImaginaryMuRealDet.lean",
         "sha256": "fa5f4b2f76560be37d6fccff11842fa7edf1504c4488dd8b1bb2b7d09267504c"
       },
       {
@@ -496,7 +496,7 @@
             "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
           },
           {
-            "path": "lean4/FermionSignImaginaryMuRealDet.lean",
+            "path": "../../../../../../fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignImaginaryMuRealDet.lean",
             "sha256": "fa5f4b2f76560be37d6fccff11842fa7edf1504c4488dd8b1bb2b7d09267504c"
           }
         ],
@@ -504,7 +504,7 @@
         "operational_cost": "Expression preflight has at most 64 nodes and depth 8, with exponent magnitude at most 16. Matrix dimensions are 1..18; products/determinants use O(n^3) completed Gaussian operations and O(n^2) workspace. Stored Gaussian components are 4096-bit rationals; raw native Gaussian arithmetic can use up to 20481-bit components before reduction/admission. Cycles have at most six three-color sites. Laurent state has seven coefficients; convolution has at most 49 products, boundary construction six permutations, and evaluation seven operations over the fixed degree-four exact field using 21 fixed phases. Normal field coordinates are admitted at 4096 bits; trusted SymPy arithmetic has its own temporary representation. The fixed application has 27 cases and 140 controls. CLI/selected-fault subprocesses have 30-second timeouts and full mutation baselines 180 seconds.",
         "origins": [
           {
-            "path": "lean4/FermionSignImaginaryMuRealDet.lean",
+            "path": "../../../../../../fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignImaginaryMuRealDet.lean",
             "sha256": "fa5f4b2f76560be37d6fccff11842fa7edf1504c4488dd8b1bb2b7d09267504c"
           },
           {
@@ -811,7 +811,7 @@
             "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
           },
           {
-            "path": "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean",
+            "path": "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignImaginaryMuRealDet.lean",
             "sha256": "fa5f4b2f76560be37d6fccff11842fa7edf1504c4488dd8b1bb2b7d09267504c"
           }
         ],
@@ -819,7 +819,7 @@
         "operational_cost": "Expression preflight has at most 64 nodes and depth 8, with exponent magnitude at most 16. Matrix dimensions are 1..18; products/determinants use O(n^3) completed Gaussian operations and O(n^2) workspace. Stored Gaussian components are 4096-bit rationals; raw native Gaussian arithmetic can use up to 20481-bit components before reduction/admission. Cycles have at most six three-color sites. Laurent state has seven coefficients; convolution has at most 49 products, boundary construction six permutations, and evaluation seven operations over the fixed degree-four exact field using 21 fixed phases. Normal field coordinates are admitted at 4096 bits; trusted SymPy arithmetic has its own temporary representation. The fixed application has 27 cases and 140 controls. CLI/selected-fault subprocesses have 30-second timeouts and full mutation baselines 180 seconds.",
         "origins": [
           {
-            "path": "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean",
+            "path": "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignImaginaryMuRealDet.lean",
             "sha256": "fa5f4b2f76560be37d6fccff11842fa7edf1504c4488dd8b1bb2b7d09267504c"
           },
           {
@@ -1177,7 +1177,7 @@
             "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
           },
           {
-            "path": "lean4/FermionSignImaginaryMuRealDet.lean",
+            "path": "../../../../../../fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignImaginaryMuRealDet.lean",
             "sha256": "fa5f4b2f76560be37d6fccff11842fa7edf1504c4488dd8b1bb2b7d09267504c"
           }
         ],
@@ -1352,7 +1352,7 @@
             "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
           },
           {
-            "path": "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean",
+            "path": "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignImaginaryMuRealDet.lean",
             "sha256": "fa5f4b2f76560be37d6fccff11842fa7edf1504c4488dd8b1bb2b7d09267504c"
           }
         ],

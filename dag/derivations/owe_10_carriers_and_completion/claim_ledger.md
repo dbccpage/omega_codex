@@ -3,7 +3,7 @@
 - **Folder Path**: `dag/derivations/owe_10_carriers_and_completion/`
 - **Place in the Derivation**: Rung 5–6 open completion obligation dossier (`OWE-10`)
 - **Canonical Reading Entry**: [`dag/derivations/owe_10_carriers_and_completion/README.md`](README.md)
-- **Naming Rule**: Open-obligation dossier directory `owe_<id>_<subject_slug>/README.md` (for example, `owe_10_carriers_and_completion/README.md` for `OWE-10`), keeping the obligation statement, candidate terms, and discharge criteria in one canonical dossier. (concrete example: `c4_reachable_lifts.md`)
+- **Naming Rule**: Open-obligation dossier directory `owe_<id>_<subject_slug>/README.md` (for example, `README.md` for `OWE-10`), keeping the obligation statement, candidate terms, and discharge criteria in one canonical dossier. (concrete example: `c4_reachable_lifts.md`)
 - **Primary DAG Claims Covered**: 1 (`OWED`: 1; status details: `OPEN_PROOF_OBLIGATION`: 1)
 
 ## File Inventory Summary
@@ -52,6 +52,6 @@ Every claim assigned primarily to `dag/derivations/owe_10_carriers_and_completio
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/01_pregenesis/foundation_notes/research_map.md`, `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_unrecognised_forcing.md`
+  - **Dossier / source references**: `dag/derivations/01_pregenesis/foundation_notes_research_map.md`, `dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_5_unrecognised_forcing.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`infinite_completion_terms`) plus a source-bound verification receipt.

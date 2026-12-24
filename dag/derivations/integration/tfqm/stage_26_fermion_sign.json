@@ -34,15 +34,15 @@
       "source": [
         "dag/derivations/26_fsp/tfq_0406_fsp_switching_normal_form.md",
         "dag/derivations/evidence/results/IMPL-FSP-SWITCHING-NORMAL-FORM-NF002/runs/20261019T215447Z_staged/inputs/the_symbol_game/omega_engine_atlas/coda_atlas/proposals/008_fsp_switching_normal_form/SwitchingNormalForm.lean",
-        "fm/lean/Math/Combinatorics/SwitchingNormalForm.lean"
+        "atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean"
       ],
       "lean": [
-        "fm/lean/Math/Combinatorics/SwitchingNormalForm.lean::normal_sound",
-        "fm/lean/Math/Combinatorics/SwitchingNormalForm.lean::same_class_iff",
-        "fm/lean/Math/Combinatorics/SwitchingNormalForm.lean::numChord_identity",
-        "fm/lean/Math/Combinatorics/SwitchingNormalForm.lean::normalForms_length",
-        "fm/lean/Math/Combinatorics/SwitchingNormalForm.lean::normalForms_nodup",
-        "fm/lean/Math/Combinatorics/SwitchingNormalForm.lean::mem_normalForms_iff"
+        "atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean::normal_sound",
+        "atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean::same_class_iff",
+        "atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean::numChord_identity",
+        "atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean::normalForms_length",
+        "atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean::normalForms_nodup",
+        "atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean::mem_normalForms_iff"
       ],
       "rust": [],
       "imported_structure": [],
@@ -64,9 +64,9 @@
         "atlas/archive/papers/core/fsp/README.md"
       ],
       "lean": [
-        "fm/lean/Math/FermionSign/MeronCharacter.lean::meron_orbit_cancels",
-        "fm/lean/Math/FermionSign/MeronCharacter.lean::zero_meron_orbit_positive",
-        "fm/lean/Math/FermionSign/MeronCharacter.lean::compression_preserves_partition"
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/MeronCharacter.lean::meron_orbit_cancels",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/MeronCharacter.lean::zero_meron_orbit_positive",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/MeronCharacter.lean::compression_preserves_partition"
       ],
       "rust": [],
       "imported_structure": [
@@ -90,13 +90,13 @@
         "dag/derivations/26_fsp/tfq_0408_fsp_hubbard_protected_representations.md",
         "dag/derivations/independent/fsp-hubbard-protected-representations.md",
         "atlas/archive/papers/core/fsp/README.md",
-        "atlas/archive/papers/core/fsp/docs/sql_meron_hubbard.md"
+        "atlas/ANA-320-FSP/docs/sql_meron_hubbard.md"
       ],
       "lean": [
-        "fm/lean/Math/FermionSign/FermionSignHubbardProtected.lean::FermionSignHubbardProtected.hubbard_determinant_positivity_is_restricted",
-        "fm/lean/Math/FermionSign/FermionSignHubbardProtected.lean::FermionSignHubbardProtected.not_unconditional_positivity",
-        "fm/lean/Math/FermionSign/FermionSignHubbardProtected.lean::FermionSignHubbardProtected.half_filled_bipartite_weight_nonneg",
-        "fm/lean/Math/FermionSign/FermionSignHubbardProtected.lean::FermionSignHubbardProtected.attractive_weight_nonneg"
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignHubbardProtected.lean::FermionSignHubbardProtected.hubbard_determinant_positivity_is_restricted",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignHubbardProtected.lean::FermionSignHubbardProtected.not_unconditional_positivity",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignHubbardProtected.lean::FermionSignHubbardProtected.half_filled_bipartite_weight_nonneg",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignHubbardProtected.lean::FermionSignHubbardProtected.attractive_weight_nonneg"
       ],
       "rust": [],
       "imported_structure": [
@@ -173,7 +173,7 @@
       ],
       "lean": [],
       "rust": [
-        "code/rust/src/fsp/tests/jordan_wigner_hop_sign.rs::hop_sign_is_the_product_of_the_two_car_parities_on_six_modes"
+        "code/rust/sciences/physics/quantum_physics/fermion_sign_problem/tests/jordan_wigner_hop_sign.rs::hop_sign_is_the_product_of_the_two_car_parities_on_six_modes"
       ],
       "imported_structure": [
         "Jordan-Wigner mapping between spin-1/2 Pauli operators and CAR operators (standard literature result)"
@@ -200,13 +200,13 @@
         "atlas/archive/papers/core/fsp/theory_of_finite_fsp.md"
       ],
       "lean": [
-        "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.gamma_star",
-        "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.gamma_ac",
-        "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.generated_algebra",
-        "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.occupation_sq",
-        "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.localParity_pair",
-        "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.parity_action",
-        "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.parity_superselection_not_forced"
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.gamma_star",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.gamma_ac",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.generated_algebra",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.occupation_sq",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.localParity_pair",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.parity_action",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.parity_superselection_not_forced"
       ],
       "rust": [],
       "imported_structure": [
@@ -345,8 +345,8 @@
         "atlas/archive/papers/core/fsp/theory_of_finite_fsp.md"
       ],
       "lean": [
-        "atlas/archive/papers/core/fsp/lean4/FrustratedSpectrumObstruction.lean::disjoint_spectra_obstructs_involution",
-        "atlas/archive/papers/core/fsp/lean4/FrustratedSpectrumObstruction.lean::disjoint_pair_residual_nonzero"
+        "atlas/ANA-320-FSP/lean4/FrustratedSpectrumObstruction.lean::disjoint_spectra_obstructs_involution",
+        "atlas/ANA-320-FSP/lean4/FrustratedSpectrumObstruction.lean::disjoint_pair_residual_nonzero"
       ],
       "rust": [
         "code/rust/tests/fsp_euler_paths.rs::free_triangle_has_six_unpairable_negative_paths"
@@ -403,11 +403,11 @@
         "atlas/archive/papers/core/fsp/theory_of_finite_fsp.md"
       ],
       "lean": [
-        "atlas/archive/papers/core/fsp/lean4/MeronClusterInvolution.lean::meron_pair_exact_cancellation",
-        "atlas/archive/papers/core/fsp/lean4/MeronClusterInvolution.lean::fixed_point_contradiction",
-        "atlas/archive/papers/core/fsp/lean4/FrustratedSpectrumObstruction.lean::bipartite_pair_exact_cancellation",
-        "atlas/archive/papers/core/fsp/lean4/MeronCharacter.lean::unequal_three_term_cancellation",
-        "atlas/archive/papers/core/fsp/lean4/MeronCharacter.lean::observable_doublet_counterexample"
+        "atlas/ANA-320-FSP/lean4/MeronClusterInvolution.lean::meron_pair_exact_cancellation",
+        "atlas/ANA-320-FSP/lean4/MeronClusterInvolution.lean::fixed_point_contradiction",
+        "atlas/ANA-320-FSP/lean4/FrustratedSpectrumObstruction.lean::bipartite_pair_exact_cancellation",
+        "atlas/ANA-320-FSP/lean4/MeronCharacter.lean::unequal_three_term_cancellation",
+        "atlas/ANA-320-FSP/lean4/MeronCharacter.lean::observable_doublet_counterexample"
       ],
       "rust": [],
       "imported_structure": [
@@ -437,7 +437,7 @@
         "atlas/archive/papers/core/fsp/theory_of_finite_fsp.md"
       ],
       "lean": [
-        "atlas/archive/papers/core/fsp/lean4/FermionGinCore.lean::involution_pair_cancels_sign"
+        "atlas/ANA-320-FSP/lean4/FermionGinCore.lean::involution_pair_cancels_sign"
       ],
       "rust": [
         "code/rust/tests/fsp_euler_paths.rs::ring_four_negative_paths_match_equal_weight_partners"
@@ -467,9 +467,9 @@
         "atlas/archive/papers/core/fsp/theory_of_finite_fsp.md"
       ],
       "lean": [
-        "atlas/archive/papers/core/fsp/lean4/NormalFormLaws.lean::integral_sound",
-        "atlas/archive/papers/core/fsp/lean4/NormalFormLaws.lean::integral_idempotent",
-        "atlas/archive/papers/core/fsp/lean4/NormalFormLaws.lean::integral_complete"
+        "atlas/ANA-320-FSP/lean4/NormalFormLaws.lean::integral_sound",
+        "atlas/ANA-320-FSP/lean4/NormalFormLaws.lean::integral_idempotent",
+        "atlas/ANA-320-FSP/lean4/NormalFormLaws.lean::integral_complete"
       ],
       "rust": [],
       "imported_structure": [
@@ -500,17 +500,17 @@
         "dag/derivations/independent/fsp-u1-wilson-action.md"
       ],
       "lean": [
-        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.fsp_u1_wilson_action",
-        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_gauge_invariant",
-        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_nonneg",
-        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.loopHolonomy_gaugeAct",
-        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.holonomy_gaugeAct",
-        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.linkOfAngle_gaugeAngle",
-        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_linkOfAngle",
-        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_eq_zero_iff",
-        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_nonneg_needs_beta",
-        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.hypercubicWilson_gauge_invariant",
-        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.hypercubicWilson_nonneg"
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.fsp_u1_wilson_action",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_gauge_invariant",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_nonneg",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.loopHolonomy_gaugeAct",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.holonomy_gaugeAct",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.linkOfAngle_gaugeAngle",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_linkOfAngle",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_eq_zero_iff",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_nonneg_needs_beta",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.hypercubicWilson_gauge_invariant",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.hypercubicWilson_nonneg"
       ],
       "rust": [],
       "imported_structure": [],
@@ -563,31 +563,31 @@
         "dag/derivations/independent/fsp-theta-term-complex-weight.md"
       ],
       "lean": [
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter0",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter1",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter2",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter3",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter4",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.mulNegI_eq_gMul",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.phaseProduct",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight00",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight10",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight20",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight30",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight01",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight11",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight21",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight31",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im01",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im11",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im21",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im31",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im11_ne",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im31_ne",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.re21",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.notPositive21",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.positive01",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.charge1PositiveOnlyAtZero"
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter0",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter1",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter2",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter3",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter4",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.mulNegI_eq_gMul",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.phaseProduct",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight00",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight10",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight20",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight30",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight01",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight11",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight21",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight31",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im01",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im11",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im21",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im31",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im11_ne",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im31_ne",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.re21",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.notPositive21",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.positive01",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.charge1PositiveOnlyAtZero"
       ],
       "rust": [],
       "imported_structure": [
@@ -614,14 +614,14 @@
         "atlas/archive/papers/core/fsp/the_problem_of_the_fermion_sign_claim_ledger.md"
       ],
       "lean": [
-        "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.hopping_covariant",
-        "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.det_transport",
-        "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.chiral_fixed_basis_det",
-        "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.schur_covariant",
-        "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.cs_chain_variation",
-        "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.slab_three_cs",
-        "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.slab_four_cs",
-        "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.phase_times_det_ne"
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.hopping_covariant",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.det_transport",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.chiral_fixed_basis_det",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.schur_covariant",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.cs_chain_variation",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.slab_three_cs",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.slab_four_cs",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.phase_times_det_ne"
       ],
       "rust": [],
       "imported_structure": [
@@ -648,22 +648,22 @@
         "dag/derivations/independent/fsp-su2-adjoint-real-det.md"
       ],
       "lean": [
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_center_blind",
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_transpose_mul_self",
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_det_eq_norm_cube",
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_det_one",
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.antiunitary_intertwiner_det_conj",
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.antiunitary_intertwiner_det_im_zero",
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.antiunitary_intertwiner_two_flavor_nonneg",
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.chargeConj4_intertwines_gamma4d",
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_intertwined",
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_det_conj",
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_det_im_zero",
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.reality_not_positivity_witness",
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.skew2_det_eq_pfaffian2_sq",
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.majorana_pfaffian2_sign_flip",
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.skew4_det_eq_pfaffian4_sq",
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.majorana_pfaffian4_sign_flip"
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_center_blind",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_transpose_mul_self",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_det_eq_norm_cube",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_det_one",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.antiunitary_intertwiner_det_conj",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.antiunitary_intertwiner_det_im_zero",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.antiunitary_intertwiner_two_flavor_nonneg",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.chargeConj4_intertwines_gamma4d",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_intertwined",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_det_conj",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_det_im_zero",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.reality_not_positivity_witness",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.skew2_det_eq_pfaffian2_sq",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.majorana_pfaffian2_sign_flip",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.skew4_det_eq_pfaffian4_sq",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.majorana_pfaffian4_sign_flip"
       ],
       "rust": [],
       "imported_structure": [
@@ -689,23 +689,23 @@
         "dag/derivations/independent/fsp-qcd-chemical-potential-det.md"
       ],
       "lean": [
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.det_conj_by_involution",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_mu_intertwine_det_conj",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_real_mu_det_conj",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_zero_mu_det_im_zero",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_imag_mu_det_im_zero",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.diracMu_gamma5_adjoint",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.diracMu_det_conj",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.staggeredDiracMu_gamma5_adjoint",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.staggeredDiracMu_det_conj",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3ClockLink_unitary",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3ClockLink_det",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3ClockLink_trace_im_ne_zero",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_gamma5_intertwine",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_det_at_two",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_det_at_half",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_complex_det_witness",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su2DiagLink_block_det_im_zero",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.det_conj_by_involution",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_mu_intertwine_det_conj",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_real_mu_det_conj",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_zero_mu_det_im_zero",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_imag_mu_det_im_zero",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.diracMu_gamma5_adjoint",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.diracMu_det_conj",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.staggeredDiracMu_gamma5_adjoint",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.staggeredDiracMu_det_conj",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3ClockLink_unitary",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3ClockLink_det",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3ClockLink_trace_im_ne_zero",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_gamma5_intertwine",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_det_at_two",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_det_at_half",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_complex_det_witness",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su2DiagLink_block_det_im_zero",
         "fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean::FQCD.assembledWilsonDiracChemPotMatrix_gamma5_intertwine",
         "fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean::FQCD.assembledWilsonDiracChemPotMatrix_det_inv_eq_star",
         "fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean::FQCD.assembledWilsonDiracChemPotMatrix_intertwining_and_phase_quenched_positivity"
@@ -714,7 +714,7 @@
       "imported_structure": [
         "lattice QCD with staggered quarks at chemical potential (standard)"
       ],
-      "bottleneck": "Standard continuum/thermodynamic QCD chemical-potential sign-problem framework imported; fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean establishes the exact gamma_5-chemical-potential determinant conjugation identity (det D(mu))* = det D(-mu*), reality at mu = 0 and purely imaginary mu = i mu_I, the Hasenfratz-Karsch and Kogut-Susskind staggered operator identities, the explicit SU(3) clock link U = diag(i,i,-1) with Im Tr(U) = 2 != 0, the 6x6 chiral SU(3) determinant witness det D_SU3(2) = 63/8 - 27i and det D_SU3(1/2) = 63/8 + 27i, and the diagonal SU(2) reality contrast; fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean establishes the finite-lattice Matrix (Site x Color x WeylSpinIdx) chemical-potential wrapper D_W(z), the matrix intertwining identity Gamma_5 D_W(z) Gamma_5 = D_W(z^-1)^H, determinant conjugation det D_W(z^-1) = star (det D_W(z)), and phase-quenched determinant positivity det(D_W(z) D_W(z^-1)) = |det D_W(z)|^2 >= 0 (assembledWilsonDiracChemPotMatrix_intertwining_and_phase_quenched_positivity); while dag/derivations/26_fsp/checks/fsp-qcd-chemical-potential-det.py checks 1D and 2D staggered SU(3) vs SU(2) lattices.",
+      "bottleneck": "Standard continuum/thermodynamic QCD chemical-potential sign-problem framework imported; fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean establishes the exact gamma_5-chemical-potential determinant conjugation identity (det D(mu))* = det D(-mu*), reality at mu = 0 and purely imaginary mu = i mu_I, the Hasenfratz-Karsch and Kogut-Susskind staggered operator identities, the explicit SU(3) clock link U = diag(i,i,-1) with Im Tr(U) = 2 != 0, the 6x6 chiral SU(3) determinant witness det D_SU3(2) = 63/8 - 27i and det D_SU3(1/2) = 63/8 + 27i, and the diagonal SU(2) reality contrast; fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean establishes the finite-lattice Matrix (Site x Color x WeylSpinIdx) chemical-potential wrapper D_W(z), the matrix intertwining identity Gamma_5 D_W(z) Gamma_5 = D_W(z^-1)^H, determinant conjugation det D_W(z^-1) = star (det D_W(z)), and phase-quenched determinant positivity det(D_W(z) D_W(z^-1)) = |det D_W(z)|^2 >= 0 (assembledWilsonDiracChemPotMatrix_intertwining_and_phase_quenched_positivity); while dag/derivations/26_fsp/checks/fsp-qcd-chemical-potential-det.py checks 1D and 2D staggered SU(3) vs SU(2) lattices.",
       "tags": [
         "application-branch",
         "source-corpus",
@@ -756,12 +756,12 @@
         "atlas/archive/papers/core/fsp/theory_of_finite_fsp.md"
       ],
       "lean": [
-        "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean::staggered_adjoint",
-        "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean::det_real_of_involution",
-        "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean::two_flavor_nonneg",
-        "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean::staggered_det_pos",
-        "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean::gamma_hermitian_negative",
-        "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean::centerSum_periodic"
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignImaginaryMuRealDet.lean::staggered_adjoint",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignImaginaryMuRealDet.lean::det_real_of_involution",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignImaginaryMuRealDet.lean::two_flavor_nonneg",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignImaginaryMuRealDet.lean::staggered_det_pos",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignImaginaryMuRealDet.lean::gamma_hermitian_negative",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignImaginaryMuRealDet.lean::centerSum_periodic"
       ],
       "rust": [],
       "imported_structure": [
@@ -787,36 +787,36 @@
         "dag/derivations/independent/fsp-lattice-wess-zumino-susy.md"
       ],
       "lean": [
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.fermionParity_sq",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supercharge_sq_zero",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.superchargeAdj_sq_zero",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supercharge_anticommutes_parity",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.superchargeAdj_anticommutes_parity",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.susyHamiltonian_eq_fromBlocks",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.susyHamiltonian_commutes_parity",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supercharge_commutes_susyHamiltonian",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.superchargeAdj_commutes_susyHamiltonian",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge1_hermitian",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge2_hermitian",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge1_sq",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge2_sq",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge_anticomm",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.bosonBlock_quadForm_eq_sum_sq",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.bosonBlock_quadForm_nonneg",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.fermionBlock_quadForm_nonneg",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.boson_eq_fermion_trace",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supertrace_susyHamiltonian_eq_zero",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.boson_to_fermion_eigenstate",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.fermion_to_boson_eigenstate",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.boson_partner_ne_zero",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.wz2SiteBlock_boson_eq_fermion",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.wz2SiteBlock_det",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.leibnizCubicDefect3_witness",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.brokenSupercharge_sq_ne_zero"
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.fermionParity_sq",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supercharge_sq_zero",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.superchargeAdj_sq_zero",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supercharge_anticommutes_parity",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.superchargeAdj_anticommutes_parity",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.susyHamiltonian_eq_fromBlocks",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.susyHamiltonian_commutes_parity",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supercharge_commutes_susyHamiltonian",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.superchargeAdj_commutes_susyHamiltonian",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge1_hermitian",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge2_hermitian",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge1_sq",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge2_sq",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge_anticomm",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.bosonBlock_quadForm_eq_sum_sq",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.bosonBlock_quadForm_nonneg",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.fermionBlock_quadForm_nonneg",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.boson_eq_fermion_trace",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supertrace_susyHamiltonian_eq_zero",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.boson_to_fermion_eigenstate",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.fermion_to_boson_eigenstate",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.boson_partner_ne_zero",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.wz2SiteBlock_boson_eq_fermion",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.wz2SiteBlock_det",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.leibnizCubicDefect3_witness",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.brokenSupercharge_sq_ne_zero"
       ],
       "rust": [],
       "imported_structure": [],
-      "bottleneck": "Full interacting 2D continuum/lattice super-Poincare restoration remains open; fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean establishes the exact Z_2-graded block supercharge algebra (Q(A)^2 = 0, {Q_a, Q_b} = 2 delta_ab H(A, A^dagger), [Gamma_F, H] = 0, [Q, H] = 0), quadratic-form nonnegativity of A^T A and A A^T, supertrace vanishing Tr(Gamma_F H) = 0, exact nonzero-energy boson-fermion eigenstate pairing, the explicit 2-site lattice Wess-Zumino block wz2SiteBlock, and the 3-site discrete cubic Leibniz defect witness (-2 != 0), while dag/derivations/26_fsp/checks/fsp-lattice-wess-zumino-susy.py checks 1D and rectangular lattice Wess-Zumino models.",
+      "bottleneck": "Full interacting 2D continuum/lattice super-Poincare restoration remains open; fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean establishes the exact Z_2-graded block supercharge algebra (Q(A)^2 = 0, {Q_a, Q_b} = 2 delta_ab H(A, A^dagger), [Gamma_F, H] = 0, [Q, H] = 0), quadratic-form nonnegativity of A^T A and A A^T, supertrace vanishing Tr(Gamma_F H) = 0, exact nonzero-energy boson-fermion eigenstate pairing, the explicit 2-site lattice Wess-Zumino block wz2SiteBlock, and the 3-site discrete cubic Leibniz defect witness (-2 != 0), while dag/derivations/26_fsp/checks/fsp-lattice-wess-zumino-susy.py checks 1D and rectangular lattice Wess-Zumino models.",
       "tags": [
         "application-branch",
         "source-corpus",
@@ -888,13 +888,13 @@
         "dag/derivations/evidence/lean_receipts/campaign_fsp-kitaev-honeycomb-solution_lean_replay.json"
       ],
       "lean": [
-        "fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.flux_involution",
-        "fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.hopping_involution",
-        "fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.flux_commutes_hopping",
-        "fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.project_commutes_hopping",
-        "fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.sector_decomposition",
-        "fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.restricted_hopping",
-        "fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.sectors_distinct"
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.flux_involution",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.hopping_involution",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.flux_commutes_hopping",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.project_commutes_hopping",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.sector_decomposition",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.restricted_hopping",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.sectors_distinct"
       ],
       "rust": [],
       "imported_structure": [
@@ -925,9 +925,9 @@
         "dag/derivations/evidence/lean_receipts/campaign_fsp-laughlin-exchange-phase_lean_replay.json"
       ],
       "lean": [
-        "fm/lean/Math/FermionSign/LaughlinRootAmbiguity.lean::LaughlinRootAmbiguity.two_distinct_exchange_roots",
-        "fm/lean/Math/FermionSign/LaughlinRootAmbiguity.lean::LaughlinRootAmbiguity.monodromy_not_injective",
-        "fm/lean/Math/FermionSign/LaughlinRootAmbiguity.lean::LaughlinRootAmbiguity.roots_at_third_filling"
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/LaughlinRootAmbiguity.lean::LaughlinRootAmbiguity.two_distinct_exchange_roots",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/LaughlinRootAmbiguity.lean::LaughlinRootAmbiguity.monodromy_not_injective",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/LaughlinRootAmbiguity.lean::LaughlinRootAmbiguity.roots_at_third_filling"
       ],
       "rust": [],
       "imported_structure": [
@@ -1256,21 +1256,21 @@
         "dag/derivations/26_fsp/checks/check_tfq_1219_fsp_hinge_lineon_sign_claim.py"
       ],
       "lean": [
-        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_path_preserves_relative_order",
-        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_path_exchange_impossible",
-        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.discrete_ivt_zero",
-        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_lineon_exchange_collision_obstruction",
-        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_lineon_worldline_permutation_sign_trivial",
-        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.nonabelian_hinge_commutator_curvature_obstruction",
-        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.decoupled_foliated_lineon_sign_free",
-        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.y_junction_collision_free_exchange_exists",
-        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.y_junction_exchange_induces_negative_sign",
-        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.foliated_lineon_axis_conservation_forbids_branch_exchange",
-        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.anticommuting_mat2x2_commutator_trace_neg_two",
-        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.noncommuting_su2_positive_commutator_trace_counterexample"
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_path_preserves_relative_order",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_path_exchange_impossible",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.discrete_ivt_zero",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_lineon_exchange_collision_obstruction",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_lineon_worldline_permutation_sign_trivial",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.nonabelian_hinge_commutator_curvature_obstruction",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.decoupled_foliated_lineon_sign_free",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.y_junction_collision_free_exchange_exists",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.y_junction_exchange_induces_negative_sign",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.foliated_lineon_axis_conservation_forbids_branch_exchange",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.anticommuting_mat2x2_commutator_trace_neg_two",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.noncommuting_su2_positive_commutator_trace_counterexample"
       ],
       "rust": [
-        "code/rust/src/fsp/foliated_fracton_lineon.rs",
+        "code/rust/sciences/physics/quantum_physics/fermion_sign_problem/foliated_fracton_lineon.rs",
         "code/rust/tests/foliated_fracton_lineon_test.rs"
       ],
       "imported_structure": [],
@@ -1293,12 +1293,12 @@
         "atlas/archive/papers/core/fsp/theory_of_finite_fsp.md",
         "atlas/archive/papers/core/fsp/the_problem_of_the_fermion_sign.md",
         "atlas/archive/papers/core/fsp/the_problem_of_the_fermion_sign_claim_ledger.md",
-        "atlas/archive/papers/core/fsp/lean4/FermionSignAll.lean"
+        "atlas/ANA-320-FSP/lean4/FermionSignAll.lean"
       ],
       "lean": [
-        "atlas/archive/papers/core/fsp/lean4/FrustratedSpectrumObstruction.lean::disjoint_spectra_obstructs_involution",
-        "atlas/archive/papers/core/fsp/lean4/MeronCharacter.lean::unequal_three_term_cancellation",
-        "atlas/archive/papers/core/fsp/lean4/FermionSignAll.lean::package_mechanization_total"
+        "atlas/ANA-320-FSP/lean4/FrustratedSpectrumObstruction.lean::disjoint_spectra_obstructs_involution",
+        "atlas/ANA-320-FSP/lean4/MeronCharacter.lean::unequal_three_term_cancellation",
+        "atlas/ANA-320-FSP/lean4/FermionSignAll.lean::package_mechanization_total"
       ],
       "rust": [],
       "imported_structure": [],
@@ -1327,16 +1327,16 @@
       "f004_refs": [
         "dag/derivations/26_fsp/tfq_0406_fsp_switching_normal_form.md",
         "dag/derivations/evidence/results/IMPL-FSP-SWITCHING-NORMAL-FORM-NF002/runs/20261019T215447Z_staged/inputs/the_symbol_game/omega_engine_atlas/coda_atlas/proposals/008_fsp_switching_normal_form/SwitchingNormalForm.lean",
-        "fm/lean/Math/Combinatorics/SwitchingNormalForm.lean"
+        "atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean"
       ],
       "id": "TFQ-0406",
       "lean4": [
-        "fm/lean/Math/Combinatorics/SwitchingNormalForm.lean::normal_sound",
-        "fm/lean/Math/Combinatorics/SwitchingNormalForm.lean::same_class_iff",
-        "fm/lean/Math/Combinatorics/SwitchingNormalForm.lean::numChord_identity",
-        "fm/lean/Math/Combinatorics/SwitchingNormalForm.lean::normalForms_length",
-        "fm/lean/Math/Combinatorics/SwitchingNormalForm.lean::normalForms_nodup",
-        "fm/lean/Math/Combinatorics/SwitchingNormalForm.lean::mem_normalForms_iff"
+        "atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean::normal_sound",
+        "atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean::same_class_iff",
+        "atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean::numChord_identity",
+        "atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean::normalForms_length",
+        "atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean::normalForms_nodup",
+        "atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean::mem_normalForms_iff"
       ],
       "local_id": "FSP-SWITCHING-NORMAL-FORM",
       "name": "Signed-graph switching normal form and class count",
@@ -1362,9 +1362,9 @@
       ],
       "id": "TFQ-0407",
       "lean4": [
-        "fm/lean/Math/FermionSign/MeronCharacter.lean::meron_orbit_cancels",
-        "fm/lean/Math/FermionSign/MeronCharacter.lean::zero_meron_orbit_positive",
-        "fm/lean/Math/FermionSign/MeronCharacter.lean::compression_preserves_partition"
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/MeronCharacter.lean::meron_orbit_cancels",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/MeronCharacter.lean::zero_meron_orbit_positive",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/MeronCharacter.lean::compression_preserves_partition"
       ],
       "local_id": "FSP-MERON-CHARACTER-CANCELLATION",
       "name": "Meron character cancellation on a supplied flip orbit",
@@ -1387,7 +1387,7 @@
       "f004_refs": [
         "dag/derivations/26_fsp/tfq_0408_fsp_hubbard_protected_representations.md",
         "atlas/archive/papers/core/fsp/README.md",
-        "atlas/archive/papers/core/fsp/docs/sql_meron_hubbard.md"
+        "atlas/ANA-320-FSP/docs/sql_meron_hubbard.md"
       ],
       "id": "TFQ-0408",
       "lean4": [],
@@ -1445,7 +1445,7 @@
       "obligation": "Mechanize the CAR identities on the exterior algebra; the statistics choice (exterior versus symmetric algebra) is an admitted postulate, and identifying modes with spin-1/2 particles needs the relativistic spin-statistics theorem, outside this finite setting.",
       "parent_id": "TFQ-0296",
       "python": [
-        "atlas/archive/papers/core/fsp/code/sign_sql/exact_models.py::hop_sign"
+        "atlas/ANA-320-FSP/code/sign_sql/exact_models.py::hop_sign"
       ],
       "record_status": "PROVED_PROSE",
       "rust": [],
@@ -1472,11 +1472,11 @@
       "obligation": "The general Jordan-Wigner bijection c_j = (prod_{k<j} -sigma^z_k) sigma^-_j between spin-1/2 chains and CAR operators is a standard result imported here, not derived or mechanized in this checkout.",
       "parent_id": "TFQ-1184",
       "python": [
-        "atlas/archive/papers/core/fsp/code/sign_sql/exact_models.py::hop_sign"
+        "atlas/ANA-320-FSP/code/sign_sql/exact_models.py::hop_sign"
       ],
       "record_status": "COMPUTATIONAL_CONTROL",
       "rust": [
-        "code/rust/src/fsp/tests/jordan_wigner_hop_sign.rs::hop_sign_is_the_product_of_the_two_car_parities_on_six_modes"
+        "code/rust/sciences/physics/quantum_physics/fermion_sign_problem/tests/jordan_wigner_hop_sign.rs::hop_sign_is_the_product_of_the_two_car_parities_on_six_modes"
       ],
       "source_slice": "application_branches",
       "stage": "FERMION_SIGN",
@@ -1495,13 +1495,13 @@
       ],
       "id": "TFQ-1186",
       "lean4": [
-        "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.gamma_star",
-        "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.gamma_ac",
-        "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.generated_algebra",
-        "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.occupation_sq",
-        "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.localParity_pair",
-        "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.parity_action",
-        "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.parity_superselection_not_forced"
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.gamma_star",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.gamma_ac",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.generated_algebra",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.occupation_sq",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.localParity_pair",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.parity_action",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.parity_superselection_not_forced"
       ],
       "local_id": "FSP-MAJORANA-CLIFFORD-PARITY",
       "name": "Majorana decomposition, Clifford relations and fermion parity",
@@ -1632,8 +1632,8 @@
       ],
       "id": "TFQ-1191",
       "lean4": [
-        "atlas/archive/papers/core/fsp/lean4/FrustratedSpectrumObstruction.lean::disjoint_spectra_obstructs_involution",
-        "atlas/archive/papers/core/fsp/lean4/FrustratedSpectrumObstruction.lean::disjoint_pair_residual_nonzero"
+        "atlas/ANA-320-FSP/lean4/FrustratedSpectrumObstruction.lean::disjoint_spectra_obstructs_involution",
+        "atlas/ANA-320-FSP/lean4/FrustratedSpectrumObstruction.lean::disjoint_pair_residual_nonzero"
       ],
       "local_id": "FSP-FREE-TRIANGLE-REPRESENTATION",
       "name": "Representation-dependent negativity on the free triangle",
@@ -1687,11 +1687,11 @@
       ],
       "id": "TFQ-1193",
       "lean4": [
-        "atlas/archive/papers/core/fsp/lean4/MeronClusterInvolution.lean::meron_pair_exact_cancellation",
-        "atlas/archive/papers/core/fsp/lean4/MeronClusterInvolution.lean::fixed_point_contradiction",
-        "atlas/archive/papers/core/fsp/lean4/FrustratedSpectrumObstruction.lean::bipartite_pair_exact_cancellation",
-        "atlas/archive/papers/core/fsp/lean4/MeronCharacter.lean::unequal_three_term_cancellation",
-        "atlas/archive/papers/core/fsp/lean4/MeronCharacter.lean::observable_doublet_counterexample"
+        "atlas/ANA-320-FSP/lean4/MeronClusterInvolution.lean::meron_pair_exact_cancellation",
+        "atlas/ANA-320-FSP/lean4/MeronClusterInvolution.lean::fixed_point_contradiction",
+        "atlas/ANA-320-FSP/lean4/FrustratedSpectrumObstruction.lean::bipartite_pair_exact_cancellation",
+        "atlas/ANA-320-FSP/lean4/MeronCharacter.lean::unequal_three_term_cancellation",
+        "atlas/ANA-320-FSP/lean4/MeronCharacter.lean::observable_doublet_counterexample"
       ],
       "local_id": "FSP-INVOLUTION-PAIR-CANCELLATION",
       "name": "Sign-reversing equal-weight involution pairs cancel",
@@ -1719,7 +1719,7 @@
       ],
       "id": "TFQ-1194",
       "lean4": [
-        "atlas/archive/papers/core/fsp/lean4/FermionGinCore.lean::involution_pair_cancels_sign"
+        "atlas/ANA-320-FSP/lean4/FermionGinCore.lean::involution_pair_cancels_sign"
       ],
       "local_id": "FSP-GIN-EQUAL-WEIGHT-PAIRING",
       "name": "GIN equal-weight pairing on the four-site ring fixture",
@@ -1749,9 +1749,9 @@
       ],
       "id": "TFQ-1195",
       "lean4": [
-        "atlas/archive/papers/core/fsp/lean4/NormalFormLaws.lean::integral_sound",
-        "atlas/archive/papers/core/fsp/lean4/NormalFormLaws.lean::integral_idempotent",
-        "atlas/archive/papers/core/fsp/lean4/NormalFormLaws.lean::integral_complete"
+        "atlas/ANA-320-FSP/lean4/NormalFormLaws.lean::integral_sound",
+        "atlas/ANA-320-FSP/lean4/NormalFormLaws.lean::integral_idempotent",
+        "atlas/ANA-320-FSP/lean4/NormalFormLaws.lean::integral_complete"
       ],
       "local_id": "FSP-RATIONAL-QUOTIENT-NORMAL-FORM",
       "name": "Rational cochain quotient normal form",
@@ -1778,17 +1778,17 @@
       ],
       "id": "TFQ-1196",
       "lean4": [
-        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.fsp_u1_wilson_action",
-        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_gauge_invariant",
-        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_nonneg",
-        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.loopHolonomy_gaugeAct",
-        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.holonomy_gaugeAct",
-        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.linkOfAngle_gaugeAngle",
-        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_linkOfAngle",
-        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_eq_zero_iff",
-        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_nonneg_needs_beta",
-        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.hypercubicWilson_gauge_invariant",
-        "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.hypercubicWilson_nonneg"
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.fsp_u1_wilson_action",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_gauge_invariant",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_nonneg",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.loopHolonomy_gaugeAct",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.holonomy_gaugeAct",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.linkOfAngle_gaugeAngle",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_linkOfAngle",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_eq_zero_iff",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.wilsonAction_nonneg_needs_beta",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.hypercubicWilson_gauge_invariant",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignU1WilsonAction.lean::FermionSignU1WilsonAction.hypercubicWilson_nonneg"
       ],
       "local_id": "FSP-U1-WILSON-ACTION",
       "name": "Compact lattice U(1) Wilson action gauge invariance",
@@ -1841,31 +1841,31 @@
       ],
       "id": "TFQ-1198",
       "lean4": [
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter0",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter1",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter2",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter3",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter4",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.mulNegI_eq_gMul",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.phaseProduct",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight00",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight10",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight20",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight30",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight01",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight11",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight21",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight31",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im01",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im11",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im21",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im31",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im11_ne",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im31_ne",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.re21",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.notPositive21",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.positive01",
-        "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.charge1PositiveOnlyAtZero"
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter0",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter1",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter2",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter3",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.quarter4",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.mulNegI_eq_gMul",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.phaseProduct",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight00",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight10",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight20",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight30",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight01",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight11",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight21",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.weight31",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im01",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im11",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im21",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im31",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im11_ne",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.im31_ne",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.re21",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.notPositive21",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.positive01",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean::FermionSignThetaTermComplexWeight.charge1PositiveOnlyAtZero"
       ],
       "local_id": "FSP-THETA-TERM-COMPLEX-WEIGHT",
       "name": "Topological theta term makes lattice weights complex",
@@ -1895,14 +1895,14 @@
       ],
       "id": "TFQ-1199",
       "lean4": [
-        "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.hopping_covariant",
-        "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.det_transport",
-        "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.chiral_fixed_basis_det",
-        "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.schur_covariant",
-        "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.cs_chain_variation",
-        "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.slab_three_cs",
-        "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.slab_four_cs",
-        "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.phase_times_det_ne"
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.hopping_covariant",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.det_transport",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.chiral_fixed_basis_det",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.schur_covariant",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.cs_chain_variation",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.slab_three_cs",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.slab_four_cs",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeAnomalyInflow.lean::FermionSignLatticeAnomalyInflow.phase_times_det_ne"
       ],
       "local_id": "FSP-LATTICE-ANOMALY-INFLOW",
       "name": "Callan-Harvey anomaly inflow on a finite slab lattice",
@@ -1932,22 +1932,22 @@
       ],
       "id": "TFQ-1200",
       "lean4": [
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_center_blind",
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_transpose_mul_self",
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_det_eq_norm_cube",
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_det_one",
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.antiunitary_intertwiner_det_conj",
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.antiunitary_intertwiner_det_im_zero",
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.antiunitary_intertwiner_two_flavor_nonneg",
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.chargeConj4_intertwines_gamma4d",
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_intertwined",
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_det_conj",
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_det_im_zero",
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.reality_not_positivity_witness",
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.skew2_det_eq_pfaffian2_sq",
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.majorana_pfaffian2_sign_flip",
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.skew4_det_eq_pfaffian4_sq",
-        "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.majorana_pfaffian4_sign_flip"
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_center_blind",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_transpose_mul_self",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_det_eq_norm_cube",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.su2AdjointMatrix_det_one",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.antiunitary_intertwiner_det_conj",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.antiunitary_intertwiner_det_im_zero",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.antiunitary_intertwiner_two_flavor_nonneg",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.chargeConj4_intertwines_gamma4d",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_intertwined",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_det_conj",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.wilsonDiracAdjoint4_det_im_zero",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.reality_not_positivity_witness",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.skew2_det_eq_pfaffian2_sq",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.majorana_pfaffian2_sign_flip",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.skew4_det_eq_pfaffian4_sq",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean::FermionSignSu2AdjointRealDet.majorana_pfaffian4_sign_flip"
       ],
       "local_id": "FSP-SU2-ADJOINT-REAL-DET",
       "name": "SU(2) adjoint fermions have a real determinant",
@@ -1976,30 +1976,30 @@
       ],
       "id": "TFQ-1201",
       "lean4": [
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.det_conj_by_involution",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_mu_intertwine_det_conj",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_real_mu_det_conj",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_zero_mu_det_im_zero",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_imag_mu_det_im_zero",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.diracMu_gamma5_adjoint",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.diracMu_det_conj",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.staggeredDiracMu_gamma5_adjoint",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.staggeredDiracMu_det_conj",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3ClockLink_unitary",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3ClockLink_det",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3ClockLink_trace_im_ne_zero",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_gamma5_intertwine",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_det_at_two",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_det_at_half",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_complex_det_witness",
-        "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su2DiagLink_block_det_im_zero",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.det_conj_by_involution",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_mu_intertwine_det_conj",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_real_mu_det_conj",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_zero_mu_det_im_zero",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.gamma5_imag_mu_det_im_zero",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.diracMu_gamma5_adjoint",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.diracMu_det_conj",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.staggeredDiracMu_gamma5_adjoint",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.staggeredDiracMu_det_conj",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3ClockLink_unitary",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3ClockLink_det",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3ClockLink_trace_im_ne_zero",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_gamma5_intertwine",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_det_at_two",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_det_at_half",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su3FugacityDirac_complex_det_witness",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean::FermionSignQcdChemicalPotentialDet.su2DiagLink_block_det_im_zero",
         "fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean::FQCD.assembledWilsonDiracChemPotMatrix_gamma5_intertwine",
         "fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean::FQCD.assembledWilsonDiracChemPotMatrix_det_inv_eq_star",
         "fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean::FQCD.assembledWilsonDiracChemPotMatrix_intertwining_and_phase_quenched_positivity"
       ],
       "local_id": "FSP-QCD-CHEMICAL-POTENTIAL-DET",
       "name": "Complex quark determinant at real chemical potential",
-      "obligation": "Standard continuum/thermodynamic QCD chemical-potential sign-problem framework imported; fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean establishes the exact gamma_5-chemical-potential determinant conjugation identity (det D(mu))* = det D(-mu*), reality at mu = 0 and purely imaginary mu = i mu_I, the Hasenfratz-Karsch and Kogut-Susskind staggered operator identities, the explicit SU(3) clock link U = diag(i,i,-1) with Im Tr(U) = 2 != 0, the 6x6 chiral SU(3) determinant witness det D_SU3(2) = 63/8 - 27i and det D_SU3(1/2) = 63/8 + 27i, and the diagonal SU(2) reality contrast; fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean establishes the finite-lattice Matrix (Site x Color x WeylSpinIdx) chemical-potential wrapper D_W(z), the matrix intertwining identity Gamma_5 D_W(z) Gamma_5 = D_W(z^-1)^H, determinant conjugation det D_W(z^-1) = star (det D_W(z)), and phase-quenched determinant positivity det(D_W(z) D_W(z^-1)) = |det D_W(z)|^2 >= 0 (assembledWilsonDiracChemPotMatrix_intertwining_and_phase_quenched_positivity); while dag/derivations/26_fsp/checks/fsp-qcd-chemical-potential-det.py checks 1D and 2D staggered SU(3) vs SU(2) lattices.",
+      "obligation": "Standard continuum/thermodynamic QCD chemical-potential sign-problem framework imported; fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean establishes the exact gamma_5-chemical-potential determinant conjugation identity (det D(mu))* = det D(-mu*), reality at mu = 0 and purely imaginary mu = i mu_I, the Hasenfratz-Karsch and Kogut-Susskind staggered operator identities, the explicit SU(3) clock link U = diag(i,i,-1) with Im Tr(U) = 2 != 0, the 6x6 chiral SU(3) determinant witness det D_SU3(2) = 63/8 - 27i and det D_SU3(1/2) = 63/8 + 27i, and the diagonal SU(2) reality contrast; fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean establishes the finite-lattice Matrix (Site x Color x WeylSpinIdx) chemical-potential wrapper D_W(z), the matrix intertwining identity Gamma_5 D_W(z) Gamma_5 = D_W(z^-1)^H, determinant conjugation det D_W(z^-1) = star (det D_W(z)), and phase-quenched determinant positivity det(D_W(z) D_W(z^-1)) = |det D_W(z)|^2 >= 0 (assembledWilsonDiracChemPotMatrix_intertwining_and_phase_quenched_positivity); while dag/derivations/26_fsp/checks/fsp-qcd-chemical-potential-det.py checks 1D and 2D staggered SU(3) vs SU(2) lattices.",
       "parent_id": "TFQ-1200",
       "python": [
         "dag/derivations/26_fsp/checks/fsp-qcd-chemical-potential-det.py::main"
@@ -2049,12 +2049,12 @@
       ],
       "id": "TFQ-1203",
       "lean4": [
-        "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean::staggered_adjoint",
-        "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean::det_real_of_involution",
-        "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean::two_flavor_nonneg",
-        "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean::staggered_det_pos",
-        "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean::gamma_hermitian_negative",
-        "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean::centerSum_periodic"
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignImaginaryMuRealDet.lean::staggered_adjoint",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignImaginaryMuRealDet.lean::det_real_of_involution",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignImaginaryMuRealDet.lean::two_flavor_nonneg",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignImaginaryMuRealDet.lean::staggered_det_pos",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignImaginaryMuRealDet.lean::gamma_hermitian_negative",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignImaginaryMuRealDet.lean::centerSum_periodic"
       ],
       "local_id": "FSP-IMAGINARY-MU-REAL-DET",
       "name": "Real determinant at imaginary chemical potential",
@@ -2083,36 +2083,36 @@
       ],
       "id": "TFQ-1204",
       "lean4": [
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.fermionParity_sq",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supercharge_sq_zero",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.superchargeAdj_sq_zero",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supercharge_anticommutes_parity",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.superchargeAdj_anticommutes_parity",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.susyHamiltonian_eq_fromBlocks",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.susyHamiltonian_commutes_parity",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supercharge_commutes_susyHamiltonian",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.superchargeAdj_commutes_susyHamiltonian",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge1_hermitian",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge2_hermitian",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge1_sq",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge2_sq",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge_anticomm",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.bosonBlock_quadForm_eq_sum_sq",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.bosonBlock_quadForm_nonneg",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.fermionBlock_quadForm_nonneg",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.boson_eq_fermion_trace",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supertrace_susyHamiltonian_eq_zero",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.boson_to_fermion_eigenstate",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.fermion_to_boson_eigenstate",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.boson_partner_ne_zero",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.wz2SiteBlock_boson_eq_fermion",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.wz2SiteBlock_det",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.leibnizCubicDefect3_witness",
-        "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.brokenSupercharge_sq_ne_zero"
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.fermionParity_sq",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supercharge_sq_zero",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.superchargeAdj_sq_zero",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supercharge_anticommutes_parity",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.superchargeAdj_anticommutes_parity",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.susyHamiltonian_eq_fromBlocks",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.susyHamiltonian_commutes_parity",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supercharge_commutes_susyHamiltonian",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.superchargeAdj_commutes_susyHamiltonian",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge1_hermitian",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge2_hermitian",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge1_sq",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge2_sq",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.hermSupercharge_anticomm",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.bosonBlock_quadForm_eq_sum_sq",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.bosonBlock_quadForm_nonneg",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.fermionBlock_quadForm_nonneg",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.boson_eq_fermion_trace",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.supertrace_susyHamiltonian_eq_zero",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.boson_to_fermion_eigenstate",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.fermion_to_boson_eigenstate",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.boson_partner_ne_zero",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.wz2SiteBlock_boson_eq_fermion",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.wz2SiteBlock_det",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.leibnizCubicDefect3_witness",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean::FermionSignLatticeWessZuminoSusy.brokenSupercharge_sq_ne_zero"
       ],
       "local_id": "FSP-LATTICE-WESS-ZUMINO-SUSY",
       "name": "Lattice Wess-Zumino supercharge algebra",
-      "obligation": "Full interacting 2D continuum/lattice super-Poincare restoration remains open; fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean establishes the exact Z_2-graded block supercharge algebra (Q(A)^2 = 0, {Q_a, Q_b} = 2 delta_ab H(A, A^dagger), [Gamma_F, H] = 0, [Q, H] = 0), quadratic-form nonnegativity of A^T A and A A^T, supertrace vanishing Tr(Gamma_F H) = 0, exact nonzero-energy boson-fermion eigenstate pairing, the explicit 2-site lattice Wess-Zumino block wz2SiteBlock, and the 3-site discrete cubic Leibniz defect witness (-2 != 0), while dag/derivations/26_fsp/checks/fsp-lattice-wess-zumino-susy.py checks 1D and rectangular lattice Wess-Zumino models.",
+      "obligation": "Full interacting 2D continuum/lattice super-Poincare restoration remains open; fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean establishes the exact Z_2-graded block supercharge algebra (Q(A)^2 = 0, {Q_a, Q_b} = 2 delta_ab H(A, A^dagger), [Gamma_F, H] = 0, [Q, H] = 0), quadratic-form nonnegativity of A^T A and A A^T, supertrace vanishing Tr(Gamma_F H) = 0, exact nonzero-energy boson-fermion eigenstate pairing, the explicit 2-site lattice Wess-Zumino block wz2SiteBlock, and the 3-site discrete cubic Leibniz defect witness (-2 != 0), while dag/derivations/26_fsp/checks/fsp-lattice-wess-zumino-susy.py checks 1D and rectangular lattice Wess-Zumino models.",
       "parent_id": "TFQ-1184",
       "python": [
         "dag/derivations/26_fsp/checks/fsp-lattice-wess-zumino-susy.py::main"
@@ -2195,13 +2195,13 @@
       ],
       "id": "TFQ-1207",
       "lean4": [
-        "fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.flux_involution",
-        "fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.hopping_involution",
-        "fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.flux_commutes_hopping",
-        "fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.project_commutes_hopping",
-        "fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.sector_decomposition",
-        "fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.restricted_hopping",
-        "fm/lean/Math/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.sectors_distinct"
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.flux_involution",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.hopping_involution",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.flux_commutes_hopping",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.project_commutes_hopping",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.sector_decomposition",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.restricted_hopping",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/KitaevSectorBlock.lean::KitaevSectorBlock.sectors_distinct"
       ],
       "local_id": "FSP-KITAEV-HONEYCOMB-SOLUTION",
       "name": "Kitaev honeycomb exact Majorana solution",
@@ -2232,9 +2232,9 @@
       ],
       "id": "TFQ-1208",
       "lean4": [
-        "fm/lean/Math/FermionSign/LaughlinRootAmbiguity.lean::LaughlinRootAmbiguity.two_distinct_exchange_roots",
-        "fm/lean/Math/FermionSign/LaughlinRootAmbiguity.lean::LaughlinRootAmbiguity.monodromy_not_injective",
-        "fm/lean/Math/FermionSign/LaughlinRootAmbiguity.lean::LaughlinRootAmbiguity.roots_at_third_filling"
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/LaughlinRootAmbiguity.lean::LaughlinRootAmbiguity.two_distinct_exchange_roots",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/LaughlinRootAmbiguity.lean::LaughlinRootAmbiguity.monodromy_not_injective",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/LaughlinRootAmbiguity.lean::LaughlinRootAmbiguity.roots_at_third_filling"
       ],
       "local_id": "FSP-LAUGHLIN-EXCHANGE-PHASE",
       "name": "Laughlin quasihole exchange phase pi/m",
@@ -2581,18 +2581,18 @@
       ],
       "id": "TFQ-1219",
       "lean4": [
-        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_path_preserves_relative_order",
-        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_path_exchange_impossible",
-        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.discrete_ivt_zero",
-        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_lineon_exchange_collision_obstruction",
-        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_lineon_worldline_permutation_sign_trivial",
-        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.nonabelian_hinge_commutator_curvature_obstruction",
-        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.decoupled_foliated_lineon_sign_free",
-        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.y_junction_collision_free_exchange_exists",
-        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.y_junction_exchange_induces_negative_sign",
-        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.foliated_lineon_axis_conservation_forbids_branch_exchange",
-        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.anticommuting_mat2x2_commutator_trace_neg_two",
-        "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.noncommuting_su2_positive_commutator_trace_counterexample"
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_path_preserves_relative_order",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_path_exchange_impossible",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.discrete_ivt_zero",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_lineon_exchange_collision_obstruction",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.hinge_lineon_worldline_permutation_sign_trivial",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.nonabelian_hinge_commutator_curvature_obstruction",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.decoupled_foliated_lineon_sign_free",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.y_junction_collision_free_exchange_exists",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.y_junction_exchange_induces_negative_sign",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.foliated_lineon_axis_conservation_forbids_branch_exchange",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.anticommuting_mat2x2_commutator_trace_neg_two",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean::FoliatedFracton2Gauge.noncommuting_su2_positive_commutator_trace_counterexample"
       ],
       "local_id": "FSP-HINGE-LINEON-SIGN-CLAIM",
       "name": "Hinge-lineon fermion sign elimination (unsupported)",
@@ -2603,7 +2603,7 @@
       ],
       "record_status": "COMPUTATIONAL_CONTROL",
       "rust": [
-        "code/rust/src/fsp/foliated_fracton_lineon.rs",
+        "code/rust/sciences/physics/quantum_physics/fermion_sign_problem/foliated_fracton_lineon.rs",
         "code/rust/tests/foliated_fracton_lineon_test.rs"
       ],
       "source_slice": "application_branches",
@@ -2623,13 +2623,13 @@
         "atlas/archive/papers/core/fsp/the_problem_of_the_fermion_sign.md:352-362",
         "atlas/archive/papers/core/fsp/the_problem_of_the_fermion_sign.md:976-980",
         "atlas/archive/papers/core/fsp/the_problem_of_the_fermion_sign_claim_ledger.md:47-54",
-        "atlas/archive/papers/core/fsp/lean4/FermionSignAll.lean:54-63"
+        "atlas/ANA-320-FSP/lean4/FermionSignAll.lean:54-63"
       ],
       "id": "TFQ-1220",
       "lean4": [
-        "atlas/archive/papers/core/fsp/lean4/FrustratedSpectrumObstruction.lean::disjoint_spectra_obstructs_involution",
-        "atlas/archive/papers/core/fsp/lean4/MeronCharacter.lean::unequal_three_term_cancellation",
-        "atlas/archive/papers/core/fsp/lean4/FermionSignAll.lean::package_mechanization_total"
+        "atlas/ANA-320-FSP/lean4/FrustratedSpectrumObstruction.lean::disjoint_spectra_obstructs_involution",
+        "atlas/ANA-320-FSP/lean4/MeronCharacter.lean::unequal_three_term_cancellation",
+        "atlas/ANA-320-FSP/lean4/FermionSignAll.lean::package_mechanization_total"
       ],
       "local_id": "FSP-MASTER-DICHOTOMY-REFUTED",
       "name": "Involution-or-NP-hard dichotomy for finite systems (refuted as stated)",
@@ -2666,7 +2666,7 @@
       ],
       "output": "FQCD-WILSON-DIRAC-GAMMA5-HERMITICITY",
       "status": "GAP_NO_DERIVATION",
-      "mechanism": "Prove the operator identity in Lean for the finite lattice. A proof would supply the hypothesis that FSP-WILSON-DIRAC-GAMMA5 now imports; fm/lean/Math/FermionSign/FermionSignWilsonDiracGamma5.lean states only the Clifford and determinant lemmas, not this identity.",
+      "mechanism": "Prove the operator identity in Lean for the finite lattice. A proof would supply the hypothesis that FSP-WILSON-DIRAC-GAMMA5 now imports; fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignWilsonDiracGamma5.lean states only the Clifford and determinant lemmas, not this identity.",
       "source": [
         "dag/derivations/17_finite_qcd/finite_lattice_gauge_theory_yang_mills_qcd.md"
       ]
@@ -2708,7 +2708,7 @@
       "source": [
         "dag/derivations/26_fsp/tfq_0408_fsp_hubbard_protected_representations.md",
         "atlas/archive/papers/core/fsp/README.md",
-        "atlas/archive/papers/core/fsp/docs/sql_meron_hubbard.md"
+        "atlas/ANA-320-FSP/docs/sql_meron_hubbard.md"
       ]
     },
     {
@@ -2989,7 +2989,7 @@
       ],
       "output": "FSP-QCD-CHEMICAL-POTENTIAL-DET",
       "status": "CONDITIONAL_ON_IMPORT",
-      "mechanism": "Standard continuum/thermodynamic QCD chemical-potential sign-problem framework imported; fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean establishes the exact gamma_5-chemical-potential determinant conjugation identity (det D(mu))* = det D(-mu*), reality at mu = 0 and purely imaginary mu = i mu_I, the Hasenfratz-Karsch and Kogut-Susskind staggered operator identities, the explicit SU(3) clock link U = diag(i,i,-1) with Im Tr(U) = 2 != 0, the 6x6 chiral SU(3) determinant witness det D_SU3(2) = 63/8 - 27i and det D_SU3(1/2) = 63/8 + 27i, and the diagonal SU(2) reality contrast; fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean establishes the finite-lattice Matrix (Site x Color x WeylSpinIdx) chemical-potential wrapper D_W(z), the matrix intertwining identity Gamma_5 D_W(z) Gamma_5 = D_W(z^-1)^H, determinant conjugation det D_W(z^-1) = star (det D_W(z)), and phase-quenched determinant positivity det(D_W(z) D_W(z^-1)) = |det D_W(z)|^2 >= 0 (assembledWilsonDiracChemPotMatrix_intertwining_and_phase_quenched_positivity); while dag/derivations/26_fsp/checks/fsp-qcd-chemical-potential-det.py checks 1D and 2D staggered SU(3) vs SU(2) lattices.",
+      "mechanism": "Standard continuum/thermodynamic QCD chemical-potential sign-problem framework imported; fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean establishes the exact gamma_5-chemical-potential determinant conjugation identity (det D(mu))* = det D(-mu*), reality at mu = 0 and purely imaginary mu = i mu_I, the Hasenfratz-Karsch and Kogut-Susskind staggered operator identities, the explicit SU(3) clock link U = diag(i,i,-1) with Im Tr(U) = 2 != 0, the 6x6 chiral SU(3) determinant witness det D_SU3(2) = 63/8 - 27i and det D_SU3(1/2) = 63/8 + 27i, and the diagonal SU(2) reality contrast; fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean establishes the finite-lattice Matrix (Site x Color x WeylSpinIdx) chemical-potential wrapper D_W(z), the matrix intertwining identity Gamma_5 D_W(z) Gamma_5 = D_W(z^-1)^H, determinant conjugation det D_W(z^-1) = star (det D_W(z)), and phase-quenched determinant positivity det(D_W(z) D_W(z^-1)) = |det D_W(z)|^2 >= 0 (assembledWilsonDiracChemPotMatrix_intertwining_and_phase_quenched_positivity); while dag/derivations/26_fsp/checks/fsp-qcd-chemical-potential-det.py checks 1D and 2D staggered SU(3) vs SU(2) lattices.",
       "source": [
         "dag/derivations/26_fsp/tfq_1201_fsp_qcd_chemical_potential_det.md",
         "atlas/archive/papers/core/fsp/theory_of_finite_fsp.md",
@@ -3031,7 +3031,7 @@
       ],
       "output": "FSP-LATTICE-WESS-ZUMINO-SUSY",
       "status": "GAP_NO_DERIVATION",
-      "mechanism": "Full interacting 2D continuum/lattice super-Poincare restoration remains open; fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean establishes the exact Z_2-graded block supercharge algebra (Q(A)^2 = 0, {Q_a, Q_b} = 2 delta_ab H(A, A^dagger), [Gamma_F, H] = 0, [Q, H] = 0), quadratic-form nonnegativity of A^T A and A A^T, supertrace vanishing Tr(Gamma_F H) = 0, exact nonzero-energy boson-fermion eigenstate pairing, the explicit 2-site lattice Wess-Zumino block wz2SiteBlock, and the 3-site discrete cubic Leibniz defect witness (-2 != 0), while dag/derivations/26_fsp/checks/fsp-lattice-wess-zumino-susy.py checks 1D and rectangular lattice Wess-Zumino models.",
+      "mechanism": "Full interacting 2D continuum/lattice super-Poincare restoration remains open; fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean establishes the exact Z_2-graded block supercharge algebra (Q(A)^2 = 0, {Q_a, Q_b} = 2 delta_ab H(A, A^dagger), [Gamma_F, H] = 0, [Q, H] = 0), quadratic-form nonnegativity of A^T A and A A^T, supertrace vanishing Tr(Gamma_F H) = 0, exact nonzero-energy boson-fermion eigenstate pairing, the explicit 2-site lattice Wess-Zumino block wz2SiteBlock, and the 3-site discrete cubic Leibniz defect witness (-2 != 0), while dag/derivations/26_fsp/checks/fsp-lattice-wess-zumino-susy.py checks 1D and rectangular lattice Wess-Zumino models.",
       "source": [
         "dag/derivations/26_fsp/tfq_1204_fsp_lattice_wess_zumino_susy.md",
         "atlas/archive/papers/core/fsp/theory_of_finite_fsp.md",

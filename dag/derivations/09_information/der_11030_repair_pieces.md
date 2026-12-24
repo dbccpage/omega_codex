@@ -62,7 +62,7 @@ on one load. That no family of other linear forms does with fewer is not carried
 
 ## §5. Rust check
 
-`code/rust/src/spine/information/repair_pieces.rs` enumerates the labellings for any edge list.
+`code/rust/math/information_theory/information/repair_pieces.rs` enumerates the labellings for any edge list.
 It decides "the zero edges contain no cycle" by merging endpoints, so it needs no cycle list.
 `code/rust/checks/checks_g07/tests/test_repair_pieces.rs` (8 tests):
 

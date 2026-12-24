@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16606. Recovered claim (low value): Binary receipt: a swap of the two states preserves the XOR readout. Read in dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/audit.md (sha256 92cd6e5cc340), binary receipt section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16606. Recovered claim (low value): Binary receipt: a swap of the two states preserves the XOR readout. Read in dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_audit.md (sha256 92cd6e5cc340), binary receipt section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "1f1365d58796379fc509a072147b64e72a3f4f4181567274c6295cba03127cf5",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

@@ -28,7 +28,7 @@
       ],
       "linked_implementation_reviews": [
         {
-          "file": "normal_forms/domain/tower_forms.py",
+          "file": "../../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/tower_forms.py",
           "sha256": "74a846736a710d7f0662ef4cbb276a33e77e538710cd452d96b1678619783b15",
           "semantic_review_extent": {
             "start_line": 209,
@@ -38,7 +38,7 @@
           "relationship": "Located current implementation; not necessarily the stale ref path named by the YAML."
         },
         {
-          "file": "normal_forms/domain/relational_extensions.py",
+          "file": "../../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/relational_extensions.py",
           "sha256": "e1400cd284d4f04942222c05e09acd733c606ef7350fd13adedd1281919a5a76",
           "semantic_review_extent": {
             "start_line": 487,
@@ -50,17 +50,17 @@
       ],
       "existing_omega_copies": [
         {
-          "file": "education/8_witnessed_difference_programme/normal_forms/nf.cochain.dhnf.yaml",
+          "file": "../../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.cochain.dhnf.yaml",
           "sha256": "618d7e3704087043938fd15857c3a9b42e86038838f0c49921d443b333c12e3a",
           "byte_identical_to_source": false
         },
         {
-          "file": "education/8_witnessed_difference_programme/domains/coda/legacy_normal_form_inputs/nf.cochain.dhnf.yaml",
+          "file": "../../../../../atlas/ANA-100-CODA/normal_forms/nf.cochain.dhnf.yaml",
           "sha256": "258f8619e7f6b65e18fce87de90b02833a13192e1207973347d82c44ebba4421",
           "byte_identical_to_source": false
         },
         {
-          "file": "education/3_minimal_symbol_systems/normal_forms/nf.cochain.dhnf.yaml",
+          "file": "../../../../../atlas/ANA-000-ONE-ALEPH/normal_forms/mssn/nf.cochain.dhnf.yaml",
           "sha256": "ae963aba774fbf17778bdb45f65d30e50115aade673cc32bdfe73f351565df8f",
           "byte_identical_to_source": false
         }
@@ -103,7 +103,7 @@
       ],
       "linked_implementation_reviews": [
         {
-          "file": "normal_forms/domain/topology.py",
+          "file": "../../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/topology.py",
           "sha256": "6b1b06344316924a011a9536164678fb7034631a821fc0fd11829e84042088bf",
           "semantic_review_extent": {
             "start_line": 1,
@@ -113,7 +113,7 @@
           "relationship": "Located current implementation; not necessarily the stale ref path named by the YAML."
         },
         {
-          "file": "normal_forms/domain/topology.py",
+          "file": "../../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/topology.py",
           "sha256": "6b1b06344316924a011a9536164678fb7034631a821fc0fd11829e84042088bf",
           "semantic_review_extent": {
             "start_line": 215,
@@ -125,17 +125,17 @@
       ],
       "existing_omega_copies": [
         {
-          "file": "education/8_witnessed_difference_programme/normal_forms/nf.coda.tsnf.yaml",
+          "file": "../../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.coda.tsnf.yaml",
           "sha256": "d446bf4136f2e8b48662da2207597c3673acb076fdd69b96272e2c194c33fdde",
           "byte_identical_to_source": false
         },
         {
-          "file": "education/8_witnessed_difference_programme/domains/coda/legacy_normal_form_inputs/nf.coda.tsnf.yaml",
+          "file": "../../../../../atlas/ANA-100-CODA/normal_forms/nf.coda.tsnf.yaml",
           "sha256": "57009f215bd8d0d0ee6ffe52e6ad1f6814b9bc473a5e2247e9d14cba3f7a12b7",
           "byte_identical_to_source": false
         },
         {
-          "file": "education/3_minimal_symbol_systems/normal_forms/nf.coda.tsnf.yaml",
+          "file": "../../../../../atlas/ANA-000-ONE-ALEPH/normal_forms/mssn/nf.coda.tsnf.yaml",
           "sha256": "95e539f2ad9f3fe7f6fcff9308b82ba404a0fdbca0317fbbb01385e93b794f04",
           "byte_identical_to_source": false
         }
@@ -177,7 +177,7 @@
       "linked_implementation_reviews": [],
       "existing_omega_copies": [
         {
-          "file": "education/8_witnessed_difference_programme/normal_forms/nf.coda.eqnf.yaml",
+          "file": "../../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.coda.eqnf.yaml",
           "sha256": "3c3ba1059effab0b4ec861bfe088700ad5af6107e7d82f2212155682e614aed2",
           "byte_identical_to_source": false
         }
@@ -220,7 +220,7 @@
       ],
       "linked_implementation_reviews": [
         {
-          "file": "normal_forms/domain/quantum_forms.py",
+          "file": "../../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/quantum_forms.py",
           "sha256": "5b4749125e61e92376bb48a01e074cdb20133ad9bee76a399b84f36f7956ab4e",
           "semantic_review_extent": {
             "start_line": 1,
@@ -232,7 +232,7 @@
       ],
       "existing_omega_copies": [
         {
-          "file": "education/8_witnessed_difference_programme/normal_forms/nf.fsp.bssnf.yaml",
+          "file": "../../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.fsp.bssnf.yaml",
           "sha256": "a4a7aae87b59207bbe3e1a77b68067aa4e5e94801edcd65b267aeb28994927a5",
           "byte_identical_to_source": false
         }
@@ -275,7 +275,7 @@
       ],
       "linked_implementation_reviews": [
         {
-          "file": "normal_forms/domain/quantum_forms.py",
+          "file": "../../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/quantum_forms.py",
           "sha256": "5b4749125e61e92376bb48a01e074cdb20133ad9bee76a399b84f36f7956ab4e",
           "semantic_review_extent": {
             "start_line": 230,
@@ -287,7 +287,7 @@
       ],
       "existing_omega_copies": [
         {
-          "file": "education/8_witnessed_difference_programme/normal_forms/nf.fsp.micnf.yaml",
+          "file": "../../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.fsp.micnf.yaml",
           "sha256": "a4dc2755b57e32ad687f64df9ddef388ba662dea599b9394e4c0792445cf5935",
           "byte_identical_to_source": false
         }
@@ -330,7 +330,7 @@
       "linked_implementation_reviews": [],
       "existing_omega_copies": [
         {
-          "file": "education/8_witnessed_difference_programme/normal_forms/nf.coda.gbqnf.yaml",
+          "file": "../../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.coda.gbqnf.yaml",
           "sha256": "dc4e8afbbce38a9ed7b520b161f7dd34a50fca5cc24d85514d96ed0a903b7ad3",
           "byte_identical_to_source": false
         }
@@ -371,7 +371,7 @@
       ],
       "linked_implementation_reviews": [
         {
-          "file": "normal_forms/domain/asrf.py",
+          "file": "../../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/asrf.py",
           "sha256": "90933d4c9a1707cbce7f1b6e14da810d0ae6a02e7d8de3b6a0458b42a836d26f",
           "semantic_review_extent": {
             "start_line": 1,
@@ -461,7 +461,7 @@
       ],
       "linked_implementation_reviews": [
         {
-          "file": "normal_forms/domain/bqnf_validator.py",
+          "file": "../../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/bqnf_validator.py",
           "sha256": "be24b2462580ef1342417e6aa373bf939b5d90dadda2ca2967302beea6d6e369",
           "semantic_review_extent": {
             "start_line": 1,
@@ -509,7 +509,7 @@
       "linked_implementation_reviews": [],
       "existing_omega_copies": [
         {
-          "file": "education/3_minimal_symbol_systems/normal_forms/nf.representation.gnf.yaml",
+          "file": "../../../../../atlas/ANA-000-ONE-ALEPH/normal_forms/mssn/nf.representation.gnf.yaml",
           "sha256": "7d1d1c078b88c8cf0fff22e6996678c421b4d03ede92cd3336d3a066356699f8",
           "byte_identical_to_source": false
         }

@@ -34,9 +34,9 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9.lean::WitnessedDifference.WdpBatch9.forced_census_column_twelve_row_verdict_and_countermodel`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9.lean::WitnessedDifference.WdpBatch9.replayRung_elems_le`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9Rep.lean::WitnessedDifference.WdpBatch9Rep.rep_forced_census_column`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9Rep.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9.lean::WitnessedDifference.WdpBatch9.forced_census_column_twelve_row_verdict_and_countermodel`](../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9.lean::WitnessedDifference.WdpBatch9.replayRung_elems_le`](../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9Rep.lean::WitnessedDifference.WdpBatch9Rep.rep_forced_census_column`](../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9Rep.lean)
 - [`lean4/Imported/GenesisDerivation/SecondRun/Run.lean::ereplay_elems_le`](../../../lean4/Imported/GenesisDerivation/SecondRun/Run.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)

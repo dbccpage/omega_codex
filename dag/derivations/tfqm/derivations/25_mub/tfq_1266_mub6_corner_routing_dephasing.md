@@ -28,8 +28,8 @@ branchToComponent is an if-then-else on cornerDet D = 0 returning one of two lab
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `fm/lean/Studies/MasterClassification.lean::corner_routing_classification`
-- `fm/lean/Studies/MasterClassification.lean::dephase_and_route_corner`
+- `fm/lean/Derivations/Studies/MasterClassification.lean::corner_routing_classification`
+- `fm/lean/Derivations/Studies/MasterClassification.lean::dephase_and_route_corner`
 
 ### Rust Certifiers
 - *none*

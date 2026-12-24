@@ -211,7 +211,7 @@
     <text x="623" y="935" fill="#173a37" font-size="18" font-family="DM Sans, Liberation Sans, sans-serif">its inputs. Routes to the same output are alternatives.</text>
     <text x="623" y="959" fill="#173a37" font-size="18" font-family="DM Sans, Liberation Sans, sans-serif">Parent links trace the source record's reading order.</text>
   </a>
-  <a href="../dag/derivations/01_pregenesis/owe_200/fork_quotient_task.md" xlink:href="../dag/derivations/01_pregenesis/owe_200/fork_quotient_task.md">
+  <a href="../../../dag/derivations/01_pregenesis/owe_200_fork_quotient_task.md" xlink:href="../../../dag/derivations/01_pregenesis/owe_200_fork_quotient_task.md">
     <title>A quotient rule survives</title>
     <text x="1196" y="826" fill="#26745d" font-size="14" font-family="IBM Plex Mono, DejaVu Sans Mono, monospace" letter-spacing=".7" font-weight="bold">OWE-200  /  FORK CALCULATION</text>
     <text x="1195" y="873" fill="#173a37" font-size="31" font-family="Baskervville, Noto Serif, serif">A quotient rule survives</text>

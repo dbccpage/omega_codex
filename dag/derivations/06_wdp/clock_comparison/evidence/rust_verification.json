@@ -33,12 +33,12 @@
   "file_sha256": {
     "code/rust/Cargo.toml": "9bcd4ca4054f74660d86c6d0128c9e59469d9f77d53581917f792a1a894e4106",
     "code/rust/Cargo.lock": "ba6317d378745f304454a1244a39d340e97ef9c1f924ed4600fee7b9ce0ec1b4",
-    "code/rust/src/lib.rs": "6ebe582c4ee1263cb864816e94ea1557bce298d83eac4685cb78280a4569a262",
-    "code/rust/src/wdp/mod.rs": "3f6af8de02aed16eacea2fe6b5ec09b89c64c7f595a7470b7205c7e20fffe46f",
-    "code/rust/src/wdp/clock_comparison.rs": "a8c19f38aeab802ec511d8632ee56210f601418cb961a40b76b3743eb9e718f1",
-    "code/rust/src/wdp/core_types.rs": "e414e869cd04a30dd16d85ad3aac86f40d11daab2fe6294759f4655a55cc18c7",
-    "code/rust/src/wdp/chapters/mod.rs": "911d03ebde58a102aacb6da2ef9dbdbf50a5b78670f6880d43bc4113e27e3393",
-    "code/rust/src/wdp/chapters/ch07_duration_clocks.rs": "467d8c57944172db791add2aa97916e6c11a78c5caeaf178f10c9af32549623e",
+    "code/rust/lib.rs": "6ebe582c4ee1263cb864816e94ea1557bce298d83eac4685cb78280a4569a262",
+    "code/rust/wdp/mod.rs": "3f6af8de02aed16eacea2fe6b5ec09b89c64c7f595a7470b7205c7e20fffe46f",
+    "code/rust/wdp/clock_comparison.rs": "a8c19f38aeab802ec511d8632ee56210f601418cb961a40b76b3743eb9e718f1",
+    "code/rust/wdp/core_types.rs": "e414e869cd04a30dd16d85ad3aac86f40d11daab2fe6294759f4655a55cc18c7",
+    "code/rust/wdp/chapters/mod.rs": "911d03ebde58a102aacb6da2ef9dbdbf50a5b78670f6880d43bc4113e27e3393",
+    "code/rust/wdp/chapters/ch07_duration_clocks.rs": "467d8c57944172db791add2aa97916e6c11a78c5caeaf178f10c9af32549623e",
     "code/rust/tests/port/wdp.rs": "e76a5cd2145855dbcdbd72026a64fd5cf68966e75b7d4f33c93ceea775143e09",
     "code/rust/tests/port/wdp/clock_comparison.rs": "8b8849f1da1a78bb3508779d7b5dfa8285569618dd327bab07f9bf89eac636f5"
   },

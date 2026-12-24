@@ -21,7 +21,7 @@ Translation through the complete list of residues leaves the remaining sum uncha
 The prefactor is unevaluated. Its value, the choice of a phase carrier, and
 the comparison with a continuum propagator remain separate questions.
 
-Lean checks seven public theorems in [PathSumExtensions.lean](../../../../lean4/WitnessedDifference/PathSumExtensions.lean).
+Lean checks seven public theorems in [PathSumExtensions.lean](../../../../fm/lean/Math/WitnessedDifference/PathSumExtensions.lean).
 The [receipt](../../integration/evidence/lean_receipts/wdp_path_sum_extensions_verification.json) records the axiom dependencies.
 The [Rust spine tests](../../../../code/rust/tests/spine/succession.rs) use all 16 two-state sign
 kernels for permutation, relabelling, and sign gauges. They check pruning with repeated

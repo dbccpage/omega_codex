@@ -11,7 +11,7 @@
   "theorem_count": 106,
   "inputs": [
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.md",
       "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec"
     },
     {
@@ -19,11 +19,11 @@
       "sha256": "413abc4adbff3114315302589e6667d92267ee1e6cc2b765c59fcfcd61525e79"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/lean_mutation.rs",
+      "path": "code/rust/checks/checks_g09/lean_mutation.rs",
       "sha256": "741c95f9d335315fab81f7c3fbb15bd72ef5b86c75712cbe5f6fdc28521ec13e"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/textscan.rs",
+      "path": "code/rust/checks/checks_g09/textscan.rs",
       "sha256": "4f53992bdb0bf74032cc6be89a64c0168276ce7468b39470df9ca6502dfdd367"
     },
     {
@@ -31,11 +31,11 @@
       "sha256": "7304b4beb8534ce37e83e80288969d45ebd6c8ea259dbf9f6bed399c5fa5c550"
     },
     {
-      "path": "code/rust/src/spine/information/f2_score_bounds.rs",
+      "path": "code/rust/math/information_theory/information/f2_score_bounds.rs",
       "sha256": "51ed6c580bc4956928b1ea2c1781896ae2497d1d45174246f0fd342e753a76c2"
     },
     {
-      "path": "code/rust/src/spine/information/ordered_field_calculus.rs",
+      "path": "code/rust/math/information_theory/information/ordered_field_calculus.rs",
       "sha256": "571b135271aabb67604125e32464971b908a4d79ab504a39b9258e2b3e0f928f"
     },
     {
@@ -99,11 +99,11 @@
       "sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f"
     },
     {
-      "path": "fm/lean/ConstructiveOrderedField.lean",
+      "path": "fm/lean/Math/Algebra/ConstructiveOrderedField.lean",
       "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
     },
     {
-      "path": "fm/lean/ConstructiveRationalHost.lean",
+      "path": "fm/lean/Math/Algebra/ConstructiveRationalHost.lean",
       "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f"
     },
     {

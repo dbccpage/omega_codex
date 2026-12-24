@@ -32,7 +32,7 @@ Six rfl facts on five named submissions; the model does not prove that every sub
 
 ## Source status
 
-atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record self_pass_cannot_authorize_invalid_content claims PROVED_LEAN; audited status COMPUTATIONALLY_CHECKED
+atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record self_pass_cannot_authorize_invalid_content claims PROVED_LEAN; audited status COMPUTATIONALLY_CHECKED
 
 ## Review
 
@@ -64,7 +64,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1357_authf_replay_substitutions.md`
 
-- file: [dag/derivations/29_computation/tfq_1357_authf_replay_substitutions.md](../../../../../../dag/derivations/29_computation/tfq_1357_authf_replay_substitutions.md)
+- file: [dag/derivations/29_computation/tfq_1357_authf_replay_substitutions.md](../../../../../../29_computation/tfq_1357_authf_replay_substitutions.md)
 - sha256 (`lf-normalised`): `3e02ff21eda80a805232c256b0f3d2fe0653fa0676e784fdefed88f29059c5d0`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1357

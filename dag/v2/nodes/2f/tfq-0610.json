@@ -48,7 +48,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/po/core_types.rs",
+      "path": "code/rust/po/core_types.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -78,7 +78,7 @@
     "parents": [
       "TFQ-0600"
     ],
-    "primary_rust_module": "code/rust/src/po/core_types.rs",
+    "primary_rust_module": "code/rust/po/core_types.rs",
     "stage": "03_finite_obstruction",
     "uuid": "c91cd301-ea92-5dcd-8a34-fd305688c8df"
   },

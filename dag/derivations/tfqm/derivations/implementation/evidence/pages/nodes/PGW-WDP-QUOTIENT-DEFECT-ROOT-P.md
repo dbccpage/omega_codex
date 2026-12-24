@@ -58,23 +58,23 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Python: `atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/obstruction.py`
+### Python: `atlas/ANA-004-WDP/code/witnessed_difference/obstruction.py`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/obstruction.py`
+- file: `atlas/ANA-004-WDP/code/witnessed_difference/obstruction.py`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: record TFQ-0538
 - counts toward the grade: no
 
-### Documents and data: `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md`
+### Documents and data: `atlas/ANA-004-WDP/paper.md`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md`
+- file: `atlas/ANA-004-WDP/paper.md`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: node.source
 - counts toward the grade: no
 
 ### Documents and data: `dag/derivations/06_wdp/tfq_0538_wdp_quotient_defect_root_p.md`
 
-- file: [dag/derivations/06_wdp/tfq_0538_wdp_quotient_defect_root_p.md](../../../../../../dag/derivations/06_wdp/tfq_0538_wdp_quotient_defect_root_p.md)
+- file: [dag/derivations/06_wdp/tfq_0538_wdp_quotient_defect_root_p.md](../../../../../../06_wdp/tfq_0538_wdp_quotient_defect_root_p.md)
 - sha256 (`lf-normalised`): `8de278fc21e3506cca93f2f9fe8d9ebc7256cf6bf3706007f92c38d1b77f5585`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-0538

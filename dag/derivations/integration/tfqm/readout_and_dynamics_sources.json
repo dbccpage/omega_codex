@@ -11,12 +11,12 @@
   },
   "verified_record_rows": [
     {
-      "paper": "atlas/archive/finite_carriers_to_born/finite_carriers_to_born.md",
+      "paper": "atlas/ANA-300-TFQM/docs/finite_carriers_to_born.md",
       "rows": 105,
       "distinct": 105
     },
     {
-      "paper": "atlas/archive/finite_dynamics_and_action/finite_dynamics_and_action.md",
+      "paper": "atlas/ANA-300-TFQM/docs/finite_dynamics_and_action.md",
       "rows": 71,
       "distinct": 70
     }
@@ -24,7 +24,7 @@
   "source_graph": "75bee78961e4bf7f3ee356b472c856b1bac8cf54",
   "source_ledger": "d52b620c514a242436126be92d336bd535587ab3",
   "archived_files": {
-    "atlas/archive/finite_carriers_to_born/finite_carriers_to_born.md": {
+    "atlas/ANA-300-TFQM/docs/finite_carriers_to_born.md": {
       "source_blob": "acba2578dbc0c40048a9e64c4df8608750bfb796",
       "destination_blob": "acba2578dbc0c40048a9e64c4df8608750bfb796"
     },
@@ -32,11 +32,11 @@
       "source_blob": "26241e6ffb09208a95917153eb764a26ced8efca",
       "destination_blob": "897c4524f28e233c9bb1ed971b0e8ff3aaca25f9"
     },
-    "atlas/archive/finite_carriers_to_born/review_controls.rs": {
+    "atlas/ANA-300-TFQM/code/rust/review_controls.rs": {
       "source_blob": "1396b4262c3679bc0b9faac9f391a2e5a2691e1d",
       "destination_blob": "1396b4262c3679bc0b9faac9f391a2e5a2691e1d"
     },
-    "atlas/archive/finite_dynamics_and_action/finite_dynamics_and_action.md": {
+    "atlas/ANA-300-TFQM/docs/finite_dynamics_and_action.md": {
       "source_blob": "ebbf16406d3066b7bef2a31ae5c2deda58f1160f",
       "destination_blob": "ebbf16406d3066b7bef2a31ae5c2deda58f1160f"
     },
@@ -47,48 +47,48 @@
   },
   "proof_sources": {
     "fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean": "b44d7f8fd17b295713107eaebd6aacac496bee1d",
-    "fm/lean/BornGaussianRationalNoColouring.lean": "67dda6ae4d18851f48df3d82ad744ead0be018c7",
-    "fm/lean/BornHermitianTraceRepresentation.lean": "62cdd0d4f070bc5dbe4ab5f96f2558e4248db68d",
-    "fm/lean/GleasonBornCompletion.lean": "2722fbebe1154b52de055be87f58aca579496ed1",
-    "fm/lean/BornGaussianRationalFrameObstruction.lean": "39c7fbffdaa1f53a3fe0e3fb274ec4cb2cd147ae",
-    "fm/lean/BornLinearExtension.lean": "6bd11902da791c8b44633ef75e27f095a56466dc",
-    "fm/lean/BornHermitianCarrier.lean": "b46610907c21eba363cc8553ef5db284b6940316",
-    "fm/lean/BornHermitianPsdDecomposition.lean": "03f82276a48f89cc33ae5630d0d1716c556f9f8e",
+    "fm/lean/Sciences/Physics/Quantum/BornGaussianRationalNoColouring.lean": "67dda6ae4d18851f48df3d82ad744ead0be018c7",
+    "fm/lean/Sciences/Physics/Quantum/BornHermitianTraceRepresentation.lean": "62cdd0d4f070bc5dbe4ab5f96f2558e4248db68d",
+    "fm/lean/Sciences/Physics/Quantum/GleasonBornCompletion.lean": "2722fbebe1154b52de055be87f58aca579496ed1",
+    "fm/lean/Sciences/Physics/Quantum/BornGaussianRationalFrameObstruction.lean": "39c7fbffdaa1f53a3fe0e3fb274ec4cb2cd147ae",
+    "fm/lean/Math/LinearAlgebra/BornLinearExtension.lean": "6bd11902da791c8b44633ef75e27f095a56466dc",
+    "fm/lean/Sciences/Physics/Quantum/BornHermitianCarrier.lean": "b46610907c21eba363cc8553ef5db284b6940316",
+    "fm/lean/Math/LinearAlgebra/BornHermitianPsdDecomposition.lean": "03f82276a48f89cc33ae5630d0d1716c556f9f8e",
     "fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean": "1959113744949d7d3d8b194cf1955a6b0b9b1617",
-    "fm/lean/BornGaussRat.lean": "0de09e6886dbff66cdf6b57434c220fa5f7441fd",
-    "fm/lean/BornEffectValuation.lean": "8a24a1bb3f908021fbf47f48a5b6e46681969af3",
+    "fm/lean/Math/Algebra/BornGaussRat.lean": "0de09e6886dbff66cdf6b57434c220fa5f7441fd",
+    "fm/lean/Math/LinearAlgebra/BornEffectValuation.lean": "8a24a1bb3f908021fbf47f48a5b6e46681969af3",
     "lean4/GleasonComplexSphere.lean": "ed04dacdf1a204932c7211226b53f138c32c7cb7",
-    "fm/lean/BornGaussianParallelogramRigidity.lean": "7c9c28e560cd720d71970afbc1726c94bb3054af",
+    "fm/lean/Sciences/Physics/Quantum/BornGaussianParallelogramRigidity.lean": "7c9c28e560cd720d71970afbc1726c94bb3054af",
     "lean4/GleasonRealSphere.lean": "25f812ee09fa5de8afd76137726166b37c813b7f",
-    "fm/lean/BornGaussianTomographyReduction.lean": "57108f9fabfadf8684f1fedd43d2bbf5bde10648",
-    "fm/lean/BornGaussianFrameRays.lean": "6f30f44670f5c867d58e0acba1fc30f0ba448dd2"
+    "fm/lean/Sciences/Physics/Quantum/BornGaussianTomographyReduction.lean": "57108f9fabfadf8684f1fedd43d2bbf5bde10648",
+    "fm/lean/Sciences/Physics/Quantum/BornGaussianFrameRays.lean": "6f30f44670f5c867d58e0acba1fc30f0ba448dd2"
   },
   "historical_lean_replay": {
     "audit": "dag/derivations/evidence/lean_receipts/gleason_lean_audit.json",
     "replay": "dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17b/replay.json",
     "matching_modules": [
       "fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean",
-      "fm/lean/BornGaussianRationalNoColouring.lean",
-      "fm/lean/BornHermitianTraceRepresentation.lean",
-      "fm/lean/GleasonBornCompletion.lean",
-      "fm/lean/BornGaussianRationalFrameObstruction.lean",
-      "fm/lean/BornLinearExtension.lean",
-      "fm/lean/BornHermitianCarrier.lean",
-      "fm/lean/BornHermitianPsdDecomposition.lean",
+      "fm/lean/Sciences/Physics/Quantum/BornGaussianRationalNoColouring.lean",
+      "fm/lean/Sciences/Physics/Quantum/BornHermitianTraceRepresentation.lean",
+      "fm/lean/Sciences/Physics/Quantum/GleasonBornCompletion.lean",
+      "fm/lean/Sciences/Physics/Quantum/BornGaussianRationalFrameObstruction.lean",
+      "fm/lean/Math/LinearAlgebra/BornLinearExtension.lean",
+      "fm/lean/Sciences/Physics/Quantum/BornHermitianCarrier.lean",
+      "fm/lean/Math/LinearAlgebra/BornHermitianPsdDecomposition.lean",
       "fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean",
-      "fm/lean/BornGaussRat.lean",
-      "fm/lean/BornEffectValuation.lean",
+      "fm/lean/Math/Algebra/BornGaussRat.lean",
+      "fm/lean/Math/LinearAlgebra/BornEffectValuation.lean",
       "lean4/GleasonComplexSphere.lean",
-      "fm/lean/BornGaussianParallelogramRigidity.lean",
+      "fm/lean/Sciences/Physics/Quantum/BornGaussianParallelogramRigidity.lean",
       "lean4/GleasonRealSphere.lean",
-      "fm/lean/BornGaussianTomographyReduction.lean",
-      "fm/lean/BornGaussianFrameRays.lean"
+      "fm/lean/Sciences/Physics/Quantum/BornGaussianTomographyReduction.lean",
+      "fm/lean/Sciences/Physics/Quantum/BornGaussianFrameRays.lean"
     ],
     "fixture_sha256": "da3667699509596e37169bc8c58f57c50e01218db88f2c8e0a748782208f2055",
     "fixture_audit_declarations": 398
   },
   "omega_cayley_kernel": {
-    "path": "code/rust/src/spine/information/phase_kernels/qi_matrix_cayley.rs",
+    "path": "code/rust/math/information_theory/information/phase_kernels/qi_matrix_cayley.rs",
     "blob": "7497bd5b31decc4573aa45a9c787848eedd04e29"
   },
   "companion_links": [

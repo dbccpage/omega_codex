@@ -75,7 +75,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/chapters/ch10_layered_observer.rs",
+      "path": "code/rust/wdp/chapters/ch10_layered_observer.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -101,7 +101,7 @@
     "parents": [
       "TFQ-0552"
     ],
-    "primary_rust_module": "code/rust/src/wdp/chapters/ch10_layered_observer.rs",
+    "primary_rust_module": "code/rust/wdp/chapters/ch10_layered_observer.rs",
     "stage": "06_wdp",
     "uuid": "536cfc9c-2b86-5241-a593-0c544f3e71b4"
   },

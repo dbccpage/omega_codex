@@ -31,12 +31,12 @@ MECHANIZED in WdpBatch4.lean and verified by amplitude_bridge.rs
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean::WitnessedDifference.WdpBatch4.pythagorean_phase_unit_norm`
-- `atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean::WitnessedDifference.WdpBatch4.triangle_holonomy_coboundary_invariant`
-- `atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean::WitnessedDifference.WdpBatch4.readout_quadratic_phase_invariant`
-- `atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean::WitnessedDifference.WdpBatch4.readout_quartic_phase_invariant`
-- `atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean::WitnessedDifference.WdpBatch4.readout_quadratic_ne_quartic`
-- `atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean::WitnessedDifference.WdpBatch4.gintPow34_im_ne_zero`
+- `atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean::WitnessedDifference.WdpBatch4.pythagorean_phase_unit_norm`
+- `atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean::WitnessedDifference.WdpBatch4.triangle_holonomy_coboundary_invariant`
+- `atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean::WitnessedDifference.WdpBatch4.readout_quadratic_phase_invariant`
+- `atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean::WitnessedDifference.WdpBatch4.readout_quartic_phase_invariant`
+- `atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean::WitnessedDifference.WdpBatch4.readout_quadratic_ne_quartic`
+- `atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean::WitnessedDifference.WdpBatch4.gintPow34_im_ne_zero`
 
 ### Rust Certifiers
 - `external:sha256:77726675ace7bc93c8e8203260618f203aa20359b38d15cd48dee38f04c7a89f::same_up_to_common_phase`

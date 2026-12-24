@@ -15,8 +15,8 @@ parents:
   - "DER-39"
 children:
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
-  - "code/rust/checks/checks_g06/src/bin/check_signature_census.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g06/bin/check_signature_census.rs"
   - "code/rust/checks/checks_g06/tests/test_signature_census.rs"
   - "code/rust/checks/checks_g09/tests/test_signature_census_mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"

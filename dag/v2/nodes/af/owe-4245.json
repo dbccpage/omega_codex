@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Resolved by DER-32242 (digital_acceptance). Recovered claim (low value): Digital evaluation of the preserved 15-gate XOR netlist over all 512 (edge word, label word) inputs: outputs match direct endpoint equations; exactly 16 all-zero-residual pairs and 128 flat-face pairs Read in dag/derivations/integration/omega_products_2026-11-13/s1/review/REPORT.md (sha256 3a4786535eac), Checks and limits / acceptance table. A check exists (code/rust/src/atpu/atpu_c5 (TSV netlist test; AtpuC5Census.lean)) but no node states this result. Also stated in: dag/derivations/integration/omega_products_2026-11-13/s4/RESULTS.md. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Resolved by DER-32242 (digital_acceptance). Recovered claim (low value): Digital evaluation of the preserved 15-gate XOR netlist over all 512 (edge word, label word) inputs: outputs match direct endpoint equations; exactly 16 all-zero-residual pairs and 128 flat-face pairs Read in dag/derivations/integration/omega_products_2026-11-13/s1/review/REPORT.md (sha256 3a4786535eac), Checks and limits / acceptance table. A check exists (code/rust/atpu/atpu_c5 (TSV netlist test; AtpuC5Census.lean)) but no node states this result. Also stated in: dag/derivations/integration/omega_products_2026-11-13/s4/RESULTS.md. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "a790de134e388804355cac7d55e8e515a800b06069107c30d13b3b74fe34eb2a",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

@@ -17,7 +17,7 @@
   "module_receipt_checks": [
     {
       "module_source": "fm/lean/WitnessedDifference/FiniteCorrespondenceGate.lean",
-      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_finite_correspondence_gate_verification.json",
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_finite_correspondence_gate_verification.json",
       "receipt_sha256": "cfbd0f6cd092349bd507c7c43f0ae66254d4202fff8d9c205cf3a51c86a09311",
       "theorems": 46,
       "allowed_axioms": [
@@ -28,7 +28,7 @@
     },
     {
       "module_source": "fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
-      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_discrete_schrodinger_refinement_verification.json",
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_discrete_schrodinger_refinement_verification.json",
       "receipt_sha256": "79b9072cbac78cc8ee06c3fc644342afc7a6c7c0098297f51d02d35419e5173f",
       "theorems": 465,
       "allowed_axioms": [
@@ -38,8 +38,8 @@
       "verification": "FRESH_BUILD_AND_VERIFY_RECEIPT_PASSED"
     },
     {
-      "module_source": "fm/lean/CayleyMengerSchlafli.lean",
-      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_cayley_menger_schlafli_verification.json",
+      "module_source": "fm/lean/Math/Geometry/CayleyMengerSchlafli.lean",
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_cayley_menger_schlafli_verification.json",
       "receipt_sha256": "bbe4265895be5e39c983b66c20701420cf5dabc32d41c434f6814ab4b41e7891",
       "theorems": 140,
       "allowed_axioms": [
@@ -50,7 +50,7 @@
     },
     {
       "module_source": "fm/lean/Math/WitnessedDifference/CurvatureRefinement.lean",
-      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_curvature_refinement_verification.json",
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_curvature_refinement_verification.json",
       "receipt_sha256": "840bd9584731f144a324c9466c0fdac7dfba03a552e9c2d5ad1566610cc2b896",
       "theorems": 62,
       "allowed_axioms": [
@@ -61,7 +61,7 @@
     },
     {
       "module_source": "fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean",
-      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json",
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json",
       "receipt_sha256": "8957286fb53233a7c06254d39c5158f68b3fdfd62e1b1576ef9109dd69476283",
       "theorems": 193,
       "allowed_axioms": [
@@ -72,7 +72,7 @@
     },
     {
       "module_source": "fm/lean/WitnessedDifference/ResidueRefinement.lean",
-      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_residue_refinement_verification.json",
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_residue_refinement_verification.json",
       "receipt_sha256": "9b54a30f68dedc40deb1f27d08ddc12151f64709112973da02405ca389ebf8e2",
       "theorems": 134,
       "allowed_axioms": [
@@ -82,8 +82,8 @@
       "verification": "FRESH_BUILD_AND_VERIFY_RECEIPT_PASSED"
     },
     {
-      "module_source": "fm/lean/BlackHoles/HappyThreeReadings.lean",
-      "receipt": "dag/derivations/12_black_holes/lean_receipts/happy_three_readings_verification.json",
+      "module_source": "fm/lean/Derivations/BlackHoles/HappyThreeReadings.lean",
+      "receipt": "dag/derivations/12_black_holes/evidence/lean_receipts/happy_three_readings_verification.json",
       "receipt_sha256": "9e9c50b8d196af3e039a82f6b897f599902ac6d052e8e295b6e3f85882805a6c",
       "theorems": 308,
       "allowed_axioms": [
@@ -94,7 +94,7 @@
     },
     {
       "module_source": "fm/lean/WitnessedDifference/EngineObstructionGate.lean",
-      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_engine_obstruction_gate_verification.json",
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_engine_obstruction_gate_verification.json",
       "receipt_sha256": "dd94a1bc74751f01f914a7312f7dc7a2eabde0e654e5bb9b6fe2c525283aa5f4",
       "theorems": 35,
       "allowed_axioms": [
@@ -105,7 +105,7 @@
     },
     {
       "module_source": "fm/lean/WitnessedDifference/EngineCertificateBoundary.lean",
-      "receipt": "dag/derivations/08_spine/lean_receipts/wdp_engine_certificate_boundary_verification.json",
+      "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_engine_certificate_boundary_verification.json",
       "receipt_sha256": "b7acffafbf3a8e15b8fff478152dbed2f19bdbde3c9f7010bc9b30e1e17fd087",
       "theorems": 9,
       "allowed_axioms": [
@@ -400,32 +400,32 @@
   },
   "bound_sha256": {
     "fm/lean/WitnessedDifference/FiniteCorrespondenceGate.lean": "44c5f1002333dbb269c3a08e7f944f4455a9438258727ef3588ce7c54d1c6ad7",
-    "code/rust/src/spine/information/finite_correspondence_gate.rs": "95922830aa4fd9ea30a3f7a984c58835b58252b0171e22e3b2aecde05d26580a",
+    "code/rust/math/information_theory/information/finite_correspondence_gate.rs": "95922830aa4fd9ea30a3f7a984c58835b58252b0171e22e3b2aecde05d26580a",
     "code/rust/checks/checks_g07/tests/test_finite_correspondence_gate.rs": "e0fc62c1d120210ffdbd2ae009b2c14cc1e247f91ff0d2df32104518c1b71182",
     "code/rust/checks/checks_g09/tests/test_finite_correspondence_gate_mutations.rs": "079cd053c20193d0784bea9a6b9a987a1942feace739bb172f9ed432d32ec4f1",
     "fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean": "e7d8e3a7b759057049bbaea97a427423810e7c7db6d0d02a4f97d5d6a41e2e8e",
-    "code/rust/src/spine/information/discrete_schrodinger_refinement.rs": "74d6bcec9737bb80302db757985f07382406e54966ff0310650289205a794a91",
+    "code/rust/math/information_theory/information/discrete_schrodinger_refinement.rs": "74d6bcec9737bb80302db757985f07382406e54966ff0310650289205a794a91",
     "code/rust/checks/checks_g07/tests/test_discrete_schrodinger_refinement.rs": "2139a97bbf1079be80b8fb073ff2654406a7ecdc3e8c3f8c5f004762770dbba2",
     "code/rust/checks/checks_g09/tests/test_discrete_schrodinger_refinement_mutations.rs": "e48e59cd22e15528443ca57ad1ca9f05d560c32e9eb4c7bcca4c32527f5485a8",
-    "fm/lean/CayleyMengerSchlafli.lean": "1ddab1dd12a8435e066676c9ba09aa42e7ac0ce6f764f56fb0f8d57461247737",
-    "code/rust/src/spine/information/cayley_menger_schlafli.rs": "935f16830b096d3e3413236df277ec52d4e15cef4f1a21b886bd7e95aa2a4a01",
+    "fm/lean/Math/Geometry/CayleyMengerSchlafli.lean": "1ddab1dd12a8435e066676c9ba09aa42e7ac0ce6f764f56fb0f8d57461247737",
+    "code/rust/math/information_theory/information/cayley_menger_schlafli.rs": "935f16830b096d3e3413236df277ec52d4e15cef4f1a21b886bd7e95aa2a4a01",
     "code/rust/checks/checks_g07/tests/test_cayley_menger_schlafli.rs": "06a82040094fe4e1b1c0e6f2b9ad46fdaa03b57167d0320e73c2b88a563480a2",
     "code/rust/checks/checks_g09/tests/test_cayley_menger_schlafli_mutations.rs": "4f0c790cebcac23d4b1371de06d6881c307cac3767bb5f5a4050e554b8bca2a9",
     "fm/lean/Math/WitnessedDifference/CurvatureRefinement.lean": "839e80746a551a7b45a8e3aca3067e8227e79343283dd7bb9c7575c77f555900",
     "fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean": "c1bb13e47f80a94d29681bc703c0d54fefb8ab093cf888c54d44343bbd1ef75a",
-    "code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs": "5e845181084d74060242971a4240274aa92c375c1edb5527aa010f062e23044e",
+    "code/rust/math/information_theory/information/lorentz_sprinkling_obstruction.rs": "5e845181084d74060242971a4240274aa92c375c1edb5527aa010f062e23044e",
     "code/rust/checks/checks_g07/tests/test_lorentz_sprinkling_obstruction.rs": "b83a7cb76d237d227b97a860c1a10991c33513f39fa7d3eaa484eb680216a8e9",
     "code/rust/checks/checks_g09/tests/test_lorentz_sprinkling_obstruction_mutations.rs": "7e54b9c87b7d5c45a22bab73c21cc62fc76c7eb2f9e07c4a5a6651d622e46204",
     "fm/lean/WitnessedDifference/ResidueRefinement.lean": "c76a269f227e7911849ec4319b4547e37b0e98187148a67b0cc277d40c0acb08",
-    "code/rust/src/spine/information/residue_refinement.rs": "974329760107512623a05de63745b6996cc474439a12bd3f7499b13b46f0c4b0",
+    "code/rust/math/information_theory/information/residue_refinement.rs": "974329760107512623a05de63745b6996cc474439a12bd3f7499b13b46f0c4b0",
     "code/rust/checks/checks_g07/tests/test_residue_refinement.rs": "b08382a4f49f70c7b49887845049940217cf34b59cd0f85e5d9613ee6a0ca87d",
     "code/rust/checks/checks_g09/tests/test_residue_refinement_mutations.rs": "2cbc76abbf2f58af50366347890e5e8f6f92386518bd16a16ec9c258ca99efba",
-    "fm/lean/BlackHoles/HappyThreeReadings.lean": "40985534f0be7be5c6ae175dbf10db2f91ddd3ea60ea68d866b45400a336f408",
-    "code/rust/src/spine/information/happy_three_readings.rs": "f8e0b17740e44326c4d91be888d330158ba32e59a1c743f2f5539efb09ff2b78",
+    "fm/lean/Derivations/BlackHoles/HappyThreeReadings.lean": "40985534f0be7be5c6ae175dbf10db2f91ddd3ea60ea68d866b45400a336f408",
+    "code/rust/math/information_theory/information/happy_three_readings.rs": "f8e0b17740e44326c4d91be888d330158ba32e59a1c743f2f5539efb09ff2b78",
     "code/rust/checks/checks_g07/tests/test_happy_three_readings.rs": "cf305d6603eb81036931b3c6fc2ec26a0a72aa9fbb13901886b26d49af09e218",
     "code/rust/checks/checks_g09/tests/test_happy_three_readings_mutations.rs": "873a577070c2838b6a1dfed92a9b647562285efb20a6d94c050de925c0966af6",
     "fm/lean/WitnessedDifference/EngineObstructionGate.lean": "7ba6d32ea1f77bf257a32f17a892f692f446e40e9367f335795f5437e635df6d",
-    "code/rust/src/spine/information/engine_obstruction_gate.rs": "a4def0979d0824a59a267d3a1da4f900402b2b38b25d67a0b28dce60a1e204a1",
+    "code/rust/math/information_theory/information/engine_obstruction_gate.rs": "a4def0979d0824a59a267d3a1da4f900402b2b38b25d67a0b28dce60a1e204a1",
     "code/rust/checks/checks_g07/tests/test_engine_obstruction_gate.rs": "48978f97c4def8bfb447c1a3650957fe91904a7200d35a0e641515305440917b",
     "code/rust/checks/checks_g09/tests/test_engine_obstruction_gate_mutations.rs": "f939e04d1a51d5889e55362c759136a20a7facdcb905c3b46ef343c391e4ca80",
     "fm/lean/WitnessedDifference/EngineCertificateBoundary.lean": "aa39c6b5a6741e19e21ecc016a3d528d23e5d0e693e164101528309e1ead2f05",
@@ -435,7 +435,7 @@
     "code/rust/checks/checks_g09/Cargo.toml": "af1c2331df54b01e29b8bb9d0218b68cc33c7d348c6581bb8032308e3ba47fe1",
     "dag/derivation_dag.json": "dc6df4f86e584422ecdcceea67ef59b889a7366c1e159d41678ae7399624ab26",
     "dag/derivations/integration/verification/lean_receipt_modules.json": "c57eea328e82a25ee275430c0d2aeb7c6a99abd652890e90f53e3a265d247caa",
-    "dag/derivations/08_spine/hypothesis_h_review/campaign_manifest.json": "d60c698fb959291fa242bb087245ea3a371da67a3d53051c4f47873543c63ac3"
+    "dag/derivations/08_spine/hypothesis_h_review/evidence/campaign_manifest.json": "d60c698fb959291fa242bb087245ea3a371da67a3d53051c4f47873543c63ac3"
   },
   "finalization": "The final file-receipt index check is run after this record is written; its result is reported in the task response.",
   "additional_scope_limits": [

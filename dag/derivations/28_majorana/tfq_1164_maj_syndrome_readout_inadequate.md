@@ -34,7 +34,7 @@ audit_syndrome_readout computes both syndromes; audit_homology_readout returns a
 - *none*
 
 ### Rust Certifiers
-- `code/rust/tests/majorana_syndrome_readout.rs::syndrome_readout_is_detector_inadequate_on_the_2x2_torus`
+- `code/rust/sciences/physics/quantum_physics/majorana/tests/majorana_syndrome_readout.rs::syndrome_readout_is_detector_inadequate_on_the_2x2_torus`
 
 ### Python Checks
 - *none*

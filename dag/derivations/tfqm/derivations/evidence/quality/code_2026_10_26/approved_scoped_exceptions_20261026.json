@@ -6,7 +6,7 @@
   "question": "May I apply #401’s 33 reviewed exact-path/hash exceptions (18 bounded implementations, 15 test harnesses) at honest L2–L3/D scores, extending only the existing category allowlist? Changed hashes, E/incomplete scores and unlisted sources remain blocked; native/publication failures are not waived.",
   "human_reply": "Approve these exact scoped exceptions",
   "proposal": {
-    "path": "evidence/quality/code_2026_10_26/reviewed_assessment_proposal.json",
+    "path": "reviewed_assessment_proposal.json",
     "sha256": "457fd7b09514c02a039297a76346e06b94c685336bbe04bcfcfcec1f3fedc617"
   },
   "scope_counts": {
@@ -214,7 +214,7 @@
       "category": "reviewed_test_harness"
     },
     {
-      "path": "code/rust/quality/fixture_register/src/validator_tests.rs",
+      "path": "code/rust/tests/validator_tests.rs",
       "sha256": "bcdbef01e0fb6b2f16e2f2768dbc08733fb5f9ad55bcda0590d333222f9db603",
       "score": "L2D",
       "category": "reviewed_test_harness"

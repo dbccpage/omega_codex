@@ -39,5 +39,5 @@ Ledger rows L035-N1 and L035-N8: refuted (the note's own earlier design and code
 - Repository: `atlas/finite_obstruction_calculus/lggr_quantum_observer_presheaf/claim_ledger.md#L035-N8`
 - Repository: `atlas/finite_obstruction_calculus/lggr_quantum_observer_presheaf/lggr_and_the_quantum_observer_presheaf.md#3.3`
 - Repository: `dag/derivations/35_foc035_observer_presheaf/checks/foc035_observer_presheaf.py`
-- Repository: `code/rust/src/three_role_gate/tests/gate.rs`
+- Repository: `code/rust/three_role_gate/tests/gate.rs`
 - Repository: `dag/derivations/35_foc035_observer_presheaf/tfq_2530_ops_refuted_earlier_gate.md`

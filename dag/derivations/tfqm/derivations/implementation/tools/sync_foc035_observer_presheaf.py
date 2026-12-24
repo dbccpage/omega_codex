@@ -53,7 +53,7 @@ NODE_PREFIX = 'OPS-'
 LEAN_FILE = 'lean4/LggrFiniteResults.lean'
 CAMPAIGN_CEILING = 'lean4/ObserverPresheafReceiptLimits.lean'
 INDEPENDENT = 'dag/derivations/35_foc035_observer_presheaf/checks/foc035_observer_presheaf.py'
-GATE_TESTS = ('code/rust/src/three_role_gate/tests/gate.rs',)
+GATE_TESTS = ('code/rust/three_role_gate/tests/gate.rs',)
 FORBIDDEN = ('proves', 'guarantees', 'mathematically verifies', 'fundamentally', 'true intelligence', 'impossible',
              'universal', 'flawless', 'perfectly', 'clearly', 'obviously', 'simply', 'merely', 'weaponized')
 EXTERNAL = ('external:', 'pr:')
@@ -286,7 +286,7 @@ def generated_files(root: Path) -> dict[Path, bytes]:
                 'Rows computed by a Rust test stay conditional, because that test needs an external crate and is not '
                 'run here. Instance values are recomputed by an exact independent script, and the Python gate and '
                 'one repaired test run here. Cited results are imported assumptions. A gap route marks a link that no '
-                'source derives. See the [branch fragment](implementation/fragments/foc035_observer_presheaf.json).\n')
+                'source derives. See the [branch fragment](../fragments/foc035_observer_presheaf.json).\n')
     section += f'\n### {STAGE} ({len(records)} derivations)\n\n'
     section += '| ID | Name | Status | Parent | DAG node |\n|---|---|---|---|---|\n'
     for r in records:

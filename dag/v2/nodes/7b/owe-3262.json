@@ -3,7 +3,7 @@
     {
       "content_sha256": "d5204006932058a8359ff5a36289fd7b47b848e083bc64067c049b2d92b54dc6",
       "kind": "local_disk",
-      "path": "dag/derivations/08_finite_to_continuum/integration_2026-11-11/REPORT.md",
+      "path": "dag/derivations/08_finite_to_continuum/integration_2026-11-11/report.md",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16382. Recovered claim (medium value): Certified M2 bound for polynomial integrands on [0,1]: m2_bound = sum_{j>=2} j(j-1)|c_j|; certified trapezoid carriers enclose exact integral for N=1..64 on x^2,x^3,x^4,x^3-x^2 (256 checks) Read in dag/derivations/08_finite_to_continuum/integration_2026-11-11/REPORT.md (sha256 5bd23d8f7211), Fourth review, Certified M2. A check exists (code/rust/src/checks/checks_g03/src/ftc_defect.rs:m2_bound/trapezoid_certified) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16382. Recovered claim (medium value): Certified M2 bound for polynomial integrands on [0,1]: m2_bound = sum_{j>=2} j(j-1)|c_j|; certified trapezoid carriers enclose exact integral for N=1..64 on x^2,x^3,x^4,x^3-x^2 (256 checks) Read in dag/derivations/08_finite_to_continuum/integration_2026-11-11/report.md (sha256 5bd23d8f7211), Fourth review, Certified M2. A check exists (code/rust/checks/checks_g03/ftc_defect.rs:m2_bound/trapezoid_certified) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "d3cb7d4b558d28f56b1472b697671e09df50a433da25f98479bd82677c496313",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

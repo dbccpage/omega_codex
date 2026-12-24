@@ -33,9 +33,9 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean::WitnessedDifference.WdpBatch2.equal_image_regime_reduction`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean::WitnessedDifference.WdpBatch2.native_repair_realization_iff_preimage`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean::WitnessedDifference.WdpBatch2.sharp_observer_completion_formula_gen_wdp_70`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean::WitnessedDifference.WdpBatch2.equal_image_regime_reduction`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean::WitnessedDifference.WdpBatch2.native_repair_realization_iff_preimage`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean::WitnessedDifference.WdpBatch2.sharp_observer_completion_formula_gen_wdp_70`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `missing obligation: checked in Python exact rational linear algebra`
@@ -51,5 +51,5 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/five_outstanding_derivations.md:11-16`
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md:81`
+  - `atlas/ANA-004-WDP/docs/02_requiring_derivation/five_outstanding_derivations.md:11-16`
+  - `atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md:81`

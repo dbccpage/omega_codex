@@ -18,7 +18,7 @@ What it is
   (Library cheap_phases/) reuses it at milestones M3 and M4.
 
 Reading order
-  report/rounds/FINAL_VERDICT.md, then report/ITEMS_1_2_REPORT.md, then the round reports
+  report/rounds/final_verdict.md, then report/items_1_2_report.md, then the round reports
   in report/rounds/, then lean/.
 
 How to build

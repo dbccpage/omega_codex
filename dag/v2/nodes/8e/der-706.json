@@ -48,7 +48,7 @@
     {
       "content_sha256": "c2ec0c7af57953ab3c7f31d31391b465fbfe8030a1145f9dc9b5bed9dd09a81a",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/involution_primitive_WIR_PRIMITIVE_ANSWER_fable.md",
+      "path": "dag/derivations/01_pregenesis/involution_primitive_wir_primitive_answer_fable.md",
       "role": "document_reference"
     }
   ],
@@ -76,7 +76,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "In fm/lean/ProofChecks/WitnessedDifference/RebuildOneWay.lean (the statement rebuild_o_iff of lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean, N8 of the referee answer dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md of 2026-11-11; formal distinctions only, none an operational specification or a performed witnessing). The reading O of DER-705 is the predicate OneWay of DER-331 (o_iff_oneway). Therefore O holds of the least relation on a supplied pair exactly when the endpoints differ (rebuild_o_iff), which is the theorem rebuild_oneway_iff of DER-331. Admissions: S0_lean_core_host, the least-relation rebuild of DER-331, and the reading O of DER-705. Not claimed: a tenth column of the matrix of DER-103; a decision of the four OPEN cells into Bl (OWE-44); any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3976.",
+  "statement": "In fm/lean/ProofChecks/WitnessedDifference/RebuildOneWay.lean (the statement rebuild_o_iff of lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean, N8 of the referee answer dag/derivations/01_pregenesis/involution_primitive_wir_primitive_answer_fable.md of 2026-11-11; formal distinctions only, none an operational specification or a performed witnessing). The reading O of DER-705 is the predicate OneWay of DER-331 (o_iff_oneway). Therefore O holds of the least relation on a supplied pair exactly when the endpoints differ (rebuild_o_iff), which is the theorem rebuild_oneway_iff of DER-331. Admissions: S0_lean_core_host, the least-relation rebuild of DER-331, and the reading O of DER-705. Not claimed: a tenth column of the matrix of DER-103; a decision of the four OPEN cells into Bl (OWE-44); any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3976.",
   "statement_sha256": "8c78c033ddacae23ce3e8d054daf47ab48993c26fb8fab0a83456c0722d37651",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [

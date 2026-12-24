@@ -50,7 +50,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/gauge_selection/gs001_m_compatible.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/foundations/gauge_selection/gs001_m_compatible.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -76,7 +76,7 @@
     "parents": [
       "TFQ-0602"
     ],
-    "primary_rust_module": "code/rust/src/gauge_selection/gs001_m_compatible.rs",
+    "primary_rust_module": "code/rust/sciences/physics/quantum_physics/foundations/gauge_selection/gs001_m_compatible.rs",
     "stage": "03_finite_obstruction",
     "uuid": "50138024-010a-52be-9fb5-dcec5689dc2f"
   },

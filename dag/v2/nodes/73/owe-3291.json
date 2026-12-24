@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-201. Recovered claim (medium value): Five-setting values 227/925, 698/925, 167/925 so CF-4N_min = 6/185 Read in dag/derivations/integration/legacy_2026-11-10/WAVEA_REPORT.md (sha256 f276d4911f21), A09. A check exists (code/rust/src/checks/checks_g03/src/cf_negative_mass.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-201. Recovered claim (medium value): Five-setting values 227/925, 698/925, 167/925 so CF-4N_min = 6/185 Read in dag/derivations/integration/legacy_2026-11-10/WAVEA_REPORT.md (sha256 f276d4911f21), A09. A check exists (code/rust/checks/checks_g03/cf_negative_mass.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "342df4b576774f115bee3e624044a81207e9ff5a3c332e0b47523f0888350fe1",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24566. Recovered claim (low value): Reordering slots, adding a protected slot, changing the source identity or the protected bytes are each refused. Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean (sha256 2ed294751b42), *_refused. A check exists (woland/ProtectedRewrite.lean:changed_protected_bytes_refused) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-24566. Recovered claim (low value): Reordering slots, adding a protected slot, changing the source identity or the protected bytes are each refused. Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean (sha256 2ed294751b42), *_refused. A check exists (woland/ProtectedRewrite.lean:changed_protected_bytes_refused) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "6694e4f591b2e54bbac35b2e0b5de1ccae51d09cc5815e0011ae882ce1db4beb",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

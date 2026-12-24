@@ -15,7 +15,7 @@ lean_module: "WitnessedDifference.WdpBatch5"
 lean_theorems:
   - "WitnessedDifference.WdpBatch5.lggrQuotientVerdict"
   - "WitnessedDifference.WdpBatch5.boundary_leakage_ne_quotient_on_harmonic_cycle"
-rust_oracle: "code/rust/src/wdp/discrete_gauge_and_topology.rs"
+rust_oracle: "code/rust/wdp/discrete_gauge_and_topology.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/cochains_obstruction.rs"
   integration: "code/rust/tests/port/wdp.rs"

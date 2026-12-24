@@ -51,7 +51,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1217_fsp_xcube_fracton_model.md`
 
-- file: [dag/derivations/26_fsp/tfq_1217_fsp_xcube_fracton_model.md](../../../../../../dag/derivations/26_fsp/tfq_1217_fsp_xcube_fracton_model.md)
+- file: [dag/derivations/26_fsp/tfq_1217_fsp_xcube_fracton_model.md](../../../../../../26_fsp/tfq_1217_fsp_xcube_fracton_model.md)
 - sha256 (`lf-normalised`): `3196d1202ffab79a50cbb763cd1dda453e4749f73244c5020e92cd182b9a9260`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1217

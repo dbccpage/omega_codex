@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16744. Recovered claim (low value): cptp_codebase_state_blindspot_and_operator_completion_audit: State-dependent CPTP trace blindspot vs. operator-level completeness in a 3-module codebase (`pricing_channel`, `tax_channel`, `settlement_channel`): 1. Symbolic 3-state diagonal Kraus channel trace-blindspot vs. operator-residual law: - F Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L4108. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.cptp_codebase_state_blindspot_and_operator_completion_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16744. Recovered claim (low value): cptp_codebase_state_blindspot_and_operator_completion_audit: State-dependent CPTP trace blindspot vs. operator-level completeness in a 3-module codebase (`pricing_channel`, `tax_channel`, `settlement_channel`): 1. Symbolic 3-state diagonal Kraus channel trace-blindspot vs. operator-residual law: - F Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L4108. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.cptp_codebase_state_blindspot_and_operator_completion_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "af5e5cf460ca2bf023a9d4b7fd40e8bdc315876e072c5b76f587e9859c203342",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

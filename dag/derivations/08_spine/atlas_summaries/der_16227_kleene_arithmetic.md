@@ -2,7 +2,7 @@
 
 The Lean module `Computation.KleeneArithmetic` is unchanged. It imports `Computation.KleeneDeciders`. This census does not redo the decider census, does not build Kleene codes, and does not decide self-halting. `Recursive` at every input stays in Lean. DER-16223 stays in Lean. The receipt allows only `propext` and `Quot.sound`. Pair codes, counters, and bounds are integers. No floating value is formed.
 
-The Rust census is `code/rust/src/spine/succession/kleene_arithmetic.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
+The Rust census is `code/rust/math/information_theory/succession/kleene_arithmetic.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
 
 - Task: for \(a\) and \(b\) from 0 through 8, check \(\mathrm{unpair}(\mathrm{pair}(a,b))=(a,b)\) and \(\mathrm{pair}(\mathrm{next}(a,b))=\mathrm{pair}(a,b)+1\). For \(n\) from 0 through 80, check \(\mathrm{pair}(\mathrm{unpair}(n))=n\); the left and right of that unpair recombine to \(n\), which is the same 81 rows. For \(a\) and \(k\) from 0 through 12, check the addition recursion equals \(a+k\). For \(a\) and \(k\) from 0 through 8, check the multiplication recursion equals \(a\cdot k\). For \(a\) and \(b\) from 0 through 4 and \(\mathrm{test}\in\{0,1,2\}\), check the branch recursion equals \(a\) when the test is 0 and \(b\) otherwise. For \(n\) from 0 through 32, check that iterating \(\mathrm{halfStep}\) from 0 for \(n\) steps unpairs to \((n/2,\, n\bmod 2)\). A constant built by \(k\) successors of zero equals \(k\) for \(k\) from 0 through 8, on the one input 0. Comparison class: those boxes. Cost: 610 checked rows. An argument above a box is not a row.
 

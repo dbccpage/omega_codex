@@ -36,19 +36,19 @@
       "git_blob_sha1": "5d7b0854c25e91ab2cf21116cab77e80f929adf5"
     },
     {
-      "path": "atlas/atlas.md",
+      "path": "atlas/documentation/claims_and_dag/atlas.md",
       "bytes": 457965,
       "sha256": "51e8522620609e176fbf9e5e7928f4c5b29d1f2673dbef120e1b4924faaf4292",
       "git_blob_sha1": "d5da8e7cccf413aac66125e97fa8d2cd3371662f"
     },
     {
-      "path": "atlas/atlas_change_log.md",
+      "path": "atlas/documentation/claims_and_dag/atlas_change_log.md",
       "bytes": 96810,
       "sha256": "b71a11dff86f0aa0bee9fef80d2b831eff7d4e7483dd609d7f669f34c90d33fc",
       "git_blob_sha1": "c1ecf082c5ca71d9d593ce0c86e31964d55a17ac"
     },
     {
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
       "bytes": 1876560,
       "sha256": "a381cb20d3b7ad187374f4cec6bc0ad960e5fbbbd5dc8f37e5ca3814ccc76334",
       "git_blob_sha1": "221b99d84158c7aa9c5d20b1d32557b8ff5f011a"
@@ -102,19 +102,19 @@
       "git_blob_sha1": "d4fae0da9d4876b541a6114cfec69cdd67cf7909"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/lggr_synthetic_figures.rs",
+      "path": "code/rust/checks/checks_g09/lggr_synthetic_figures.rs",
       "bytes": 30990,
       "sha256": "5a06bef719d42609aa49d9f4641f753378268c55e728861f71578581984db55d",
       "git_blob_sha1": "770b65ecb18c9f23e5400d3f2014192ab99d51ae"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/lggr_synthetic_render.rs",
+      "path": "code/rust/checks/checks_g09/lggr_synthetic_render.rs",
       "bytes": 25176,
       "sha256": "e96f5dcd96eea75ce56ebb0bb6860d0dfa705e9fdacb0bf9738b044187331777",
       "git_blob_sha1": "25df3ee4b47614da9bcb1ab412eb0121e63db31d"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/lib.rs",
+      "path": "code/rust/checks/checks_g09/lib.rs",
       "bytes": 1122,
       "sha256": "0e6b89d8b15a047eecfaba86ce9c4a274d95a9688faaf5084726664652d5f539",
       "git_blob_sha1": "1bd03e17f1c4eb7106de227edc6250c0cc0783ba"
@@ -666,7 +666,7 @@
       "git_blob_sha1": "05b8bf0297e3c68d501e870b171f32cf627df770"
     },
     {
-      "path": "docs/codex_spine.md",
+      "path": "../../../../08_spine/codex_spine.md",
       "bytes": 19300,
       "sha256": "3a30ede0eab64e4c23eee49dfd321def035ede7b56de6bf92e891e6177ad8cc9",
       "git_blob_sha1": "fba231575b561b44883f63909dbfb94ba018b0ab"
@@ -718,28 +718,28 @@
   ],
   "preserved_source_capture_inputs": [
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "path": "atlas/ANA-090-LGGR-I/code/epk_core.py",
       "bytes": 48315,
       "sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
       "git_blob_sha1": "b54b939befe91bde489cb50e614d1bf449e62007",
       "verification": "Source hash checked locally; unchanged/current remote content bound by exact tested/remote commit-root tree equality. New files also matched PR-file Git blob hashes."
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/generate_figures.py",
+      "path": "atlas/ANA-090-LGGR-I/code/generate_figures.py",
       "bytes": 10588,
       "sha256": "4f2592e670e885397d80a8917e8563d549f845b47138ac974153a3e59bd2ed2b",
       "git_blob_sha1": "3548d02ac762d6a50d959520859477605f682d65",
       "verification": "Source hash checked locally; unchanged/current remote content bound by exact tested/remote commit-root tree equality. New files also matched PR-file Git blob hashes."
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/epk_nb.py",
+      "path": "atlas/ANA-090-LGGR-I/jupyter_notebooks/epk_nb.py",
       "bytes": 1488,
       "sha256": "ece39d6bb190b7059816708f43dc149899ed01a566a9a4eae4ec61ef8955853c",
       "git_blob_sha1": "d8a8cb0f7cc6b108cd549ef9fda8da8fff08f272",
       "verification": "Source hash checked locally; unchanged/current remote content bound by exact tested/remote commit-root tree equality. New files also matched PR-file Git blob hashes."
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/00_how_to_read_this_series.ipynb",
+      "path": "atlas/ANA-090-LGGR-I/jupyter_notebooks/00_how_to_read_this_series.ipynb",
       "bytes": 5307,
       "sha256": "499af69cc96c68d24c22568598a9bdf5944573dce0edcceda2e2eee5b50d27c8",
       "git_blob_sha1": "5fe53db4d422f61b18198e16b76e174e657c1a43",
@@ -781,42 +781,42 @@
       "verification": "Source hash checked locally; unchanged/current remote content bound by exact tested/remote commit-root tree equality. New files also matched PR-file Git blob hashes."
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/06_reviewer_reference_verification.ipynb",
+      "path": "atlas/ANA-090-LGGR-I/jupyter_notebooks/06_reviewer_reference_verification.ipynb",
       "bytes": 5906,
       "sha256": "d7104af6c55bae4eaee3158a308d90392dfda35ca2045e9345daf9834ecd5a02",
       "git_blob_sha1": "ba12fa9205ed8b56463b4dd37af1815aeda027c5",
       "verification": "Source hash checked locally; unchanged/current remote content bound by exact tested/remote commit-root tree equality. New files also matched PR-file Git blob hashes."
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
+      "path": "atlas/ANA-090-LGGR-I/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
       "bytes": 12578,
       "sha256": "7ab01a155b15552c6ee2d955452efe39c8db671de43ac9d5345e608054cc3bf8",
       "git_blob_sha1": "ac254909e82ec8be62c1ee49c0130e9ebc6b9176",
       "verification": "Source hash checked locally; unchanged/current remote content bound by exact tested/remote commit-root tree equality. New files also matched PR-file Git blob hashes."
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/public_export/figure_1_lggr_diagnostics.pdf",
+      "path": "atlas/ANA-090-LGGR-I/public_export/figure_1_lggr_diagnostics.pdf",
       "bytes": 55477,
       "sha256": "8d3f8edc8ad090b2316263e0c70a7330dd7d73243aafe7e8d9111079e2412838",
       "git_blob_sha1": "db9d46a58c8414f1a23a0451a3e8be24e9fcec45",
       "verification": "Source hash checked locally; unchanged/current remote content bound by exact tested/remote commit-root tree equality. New files also matched PR-file Git blob hashes."
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/public_export/figure_1_lggr_diagnostics.png",
+      "path": "atlas/ANA-090-LGGR-I/public_export/figure_1_lggr_diagnostics.png",
       "bytes": 647458,
       "sha256": "f8bb1b6c9785bebdea8c215fc73d0f58da331cf2821606bbf223e20136dac47a",
       "git_blob_sha1": "e4831c2479ca1bc2f0ffc1271571eabbdc925d2e",
       "verification": "Source hash checked locally; unchanged/current remote content bound by exact tested/remote commit-root tree equality. New files also matched PR-file Git blob hashes."
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/public_export/figure_lggr_phase_boundary.pdf",
+      "path": "atlas/ANA-090-LGGR-I/public_export/figure_lggr_phase_boundary.pdf",
       "bytes": 55477,
       "sha256": "8d3f8edc8ad090b2316263e0c70a7330dd7d73243aafe7e8d9111079e2412838",
       "git_blob_sha1": "db9d46a58c8414f1a23a0451a3e8be24e9fcec45",
       "verification": "Source hash checked locally; unchanged/current remote content bound by exact tested/remote commit-root tree equality. New files also matched PR-file Git blob hashes."
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/public_export/figure_lggr_phase_boundary.png",
+      "path": "atlas/ANA-090-LGGR-I/public_export/figure_lggr_phase_boundary.png",
       "bytes": 647458,
       "sha256": "f8bb1b6c9785bebdea8c215fc73d0f58da331cf2821606bbf223e20136dac47a",
       "git_blob_sha1": "e4831c2479ca1bc2f0ffc1271571eabbdc925d2e",

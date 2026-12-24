@@ -95,7 +95,7 @@ Main baseline: `0fe1da579f0bb67baf650fe6ee79447f995c61bc`.
   `Unnamed.U0`, `Ends.oneOrbit` and `Unnamed.boolModel`.
   C1 imports that module. C6 must include C2 when combining the branches.
 
-The required reading and the registry search are recorded in [SOURCES.md](SOURCES.md).
+The required reading and the registry search are recorded in [SOURCES.md](sources.md).
 No external novelty claim is made.
 
 ## Verification and handoff
@@ -104,7 +104,7 @@ Lean 4.33.0 checked the pinned C2 dependency and the two C1 files individually.
 The 15 research theorems and 15 falsity certificates passed without warnings.
 All 15 false-statement attempts were rejected. Each certificate's own mutant
 drops its negation and is the same false statement, so all 30 named C1 theorems
-have a mapped mutant. See [MUTANTS.md](MUTANTS.md), [checks.txt](checks.txt),
+have a mapped mutant. See [MUTANTS.md](mutants.md), [checks.txt](checks.txt),
 [Yardstick.axioms.txt](Yardstick.axioms.txt), [Mutants.axioms.txt](Mutants.axioms.txt)
 and [verification.json](verification.json).
 

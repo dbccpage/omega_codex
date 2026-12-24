@@ -30,9 +30,9 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean::Wd2.factored_report_preserves_polyRelated`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean::Wd2.factored_report_preserves_related`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean::Wd2.unfactored_report_splits_r0`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean::Wd2.factored_report_preserves_polyRelated`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean::Wd2.factored_report_preserves_related`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean::Wd2.unfactored_report_splits_r0`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `missing obligation: verified directly in Lean 4 and Python`
@@ -48,4 +48,4 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/wd2_claim_ledger.md:10`
+  - `atlas/ANA-004-WDP/docs/01_substantiated/wd2_claim_ledger.md:10`

@@ -18,7 +18,7 @@ parents:
 children:
   - "OWE-34"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g09/tests/test_simulation_cycle_collapse_mutations.rs"
 ledger_rows:
   - "N14"

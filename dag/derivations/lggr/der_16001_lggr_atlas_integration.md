@@ -12,7 +12,7 @@ children:
   - "DER-16038"
 ledger_rows:
   - "LGGR-C01"
-rust_oracle: "code/rust/src/lggr/repo.rs"
+rust_oracle: "code/rust/lggr/repo.rs"
 rust_checks:
   - "code/rust/tests/lggr/archive_review.rs"
 claim_hygiene: "STRICT_COMPLIANT"
@@ -34,13 +34,13 @@ This node records the comprehensive integration and consolidation of the Local G
    - The unverified response text (`atlas/archive/040_lggr/source/research_response.txt`) was deleted, and the empty `source/` folder was removed.
 
 2. **Atlas Consolidation**:
-   - The separate sub-folder `atlas/lggr/` was decommissioned and removed.
+   - The separate sub-folder `dag/derivations/lggr/` was decommissioned and removed.
    - Core repository custody documents (`MANIFEST.sha256`, `provenance.json`, `LGGR_README.md`, `LICENSE`, `README.md`) were relocated to `dag/derivations/lggr/`.
-   - All 662 claim rows from `atlas/lggr/atlas_claim_ledger.md` were unified into `atlas/atlas_claim_ledger.md` alongside individual node entries.
-   - Narrative synthesis and layout entries were merged into `atlas/atlas.md`, and dated records were merged into `atlas/atlas_change_log.md`.
+   - All 662 claim rows from `atlas/lggr/atlas_claim_ledger.md` were unified into `atlas/documentation/claims_and_dag/atlas_claim_ledger.md` alongside individual node entries.
+   - Narrative synthesis and layout entries were merged into `atlas/documentation/claims_and_dag/atlas.md`, and dated records were merged into `atlas/documentation/claims_and_dag/atlas_change_log.md`.
 
 3. **Sub-DAG Node Allocations**:
-   - `DER-16001` .. `DER-16037`: Core LGGR mathematical claims (`LGGR-C01` through `LGGR-C37`), backed by constructive Lean theorems in `lean4/LGGR/` and exact finite tests in `code/rust/src/lggr/`.
+   - `DER-16001` .. `DER-16037`: Core LGGR mathematical claims (`LGGR-C01` through `LGGR-C37`), backed by constructive Lean theorems in `lean4/LGGR/` and exact finite tests in `code/rust/lggr/`.
    - `DER-16038`: Constructive Lean inventory and retained kernel evaluations (`10_lean_inventory`).
    - `OWE-8101` .. `OWE-8107`: Empirical workflow observations (`LGGR-E01` through `LGGR-E07`).
    - `OWE-8108` .. `OWE-8112`: Open theoretical obligations (`LGGR-O01` through `LGGR-O05`).
@@ -49,5 +49,5 @@ This node records the comprehensive integration and consolidation of the Local G
 
 ## Verification
 
-- `code/rust/src/lggr`: Passes all 94 offline tests (`cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p lggr_derivations`), including exact path mapping round-trips (`test_path_mapping_round_trips`) and complete byte-preservation checks over all 941 published archive files (`every_archived_file_retains_its_bytes_and_path`).
+- `code/rust/lggr`: Passes all 94 offline tests (`cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p lggr_derivations`), including exact path mapping round-trips (`test_path_mapping_round_trips`) and complete byte-preservation checks over all 941 published archive files (`every_archived_file_retains_its_bytes_and_path`).
 - `lean4/LGGR`: Compiles cleanly under Lean 4.33.0 (`lake -d lean4/LGGR build`) with zero `sorry`.

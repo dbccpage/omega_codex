@@ -68,7 +68,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp_genesis_bridges/original_observer.rs",
+      "path": "code/rust/wdp/genesis_bridges/original_observer.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -94,7 +94,7 @@
     "parents": [
       "TFQ-0634"
     ],
-    "primary_rust_module": "code/rust/src/wdp_genesis_bridges/original_observer.rs",
+    "primary_rust_module": "code/rust/wdp/genesis_bridges/original_observer.rs",
     "stage": "06_wdp",
     "uuid": "af9ac3ef-840d-595d-b832-5d379aa873b9"
   },

@@ -16,7 +16,7 @@ lean_module: "WitnessedDifference.ToricSyndromeCorrespondence"
 lean_theorems:
   - "WitnessedDifference.ToricSyndromeCorrespondence.commutation_quotient_dimension"
   - "WitnessedDifference.ToricSyndromeCorrespondence.quotient_at_L3"
-rust_oracle: "code/rust/src/wdp_quantum_supplements/toric_syndrome.rs"
+rust_oracle: "code/rust/sciences/physics/quantum_physics/supplements/toric_syndrome.rs"
 test_tiers:
   unit: "code/rust/tests/port/quantum_supplements.rs"
   integration: "code/rust/tests/port/quantum_supplements.rs"

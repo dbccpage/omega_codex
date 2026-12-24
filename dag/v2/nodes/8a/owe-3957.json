@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): F3: markK separates using only single-hole contexts Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/7_adversary.md (sha256 7da43657c2e0), F3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): F3: markK separates using only single-hole contexts Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_7_adversary.md (sha256 7da43657c2e0), F3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "fb9330144890238bdde2e8d9c32c681ef8819ce1defdbe8115b316d9bd92a709",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

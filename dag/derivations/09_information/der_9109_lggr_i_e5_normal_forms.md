@@ -14,7 +14,7 @@ children: []
 rust_checks:
   - "code/rust/tests/spine/information.rs"
   - "code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs"
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

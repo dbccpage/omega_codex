@@ -23,7 +23,7 @@ lean_theorems:
   - "modelC_joint_close"
   - "license_in_report_is_fiber_constant"
   - "extra_recovers_A"
-rust_oracle: "code/rust/src/po/covering_edge.rs"
+rust_oracle: "code/rust/po/covering_edge.rs"
 test_tiers:
   unit: "code/rust/tests/port/po/unit.rs"
   integration: "code/rust/tests/port/po/integration.rs"
@@ -61,7 +61,7 @@ Separation and factorization obstruction between passive evaluator readout kerne
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `ProjectionObstruction.Factorization.EvalAuthFactor`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `ProjectionObstruction.Factorization.EvalAuthFactor` (`lean4/ProjectionObstruction/Factorization/EvalAuthFactor.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/po/covering_edge.py`.
+Establish and check the invariant declarations in `ProjectionObstruction.Factorization.EvalAuthFactor` (`../../../fm/lean/Math/ProjectionObstruction/Factorization/EvalAuthFactor.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/po/covering_edge.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `ProjectionObstruction.Factorization.EvalAuthFactor` (`10` checked declaration(s)) and the executable checks in `code/python/src/po/covering_edge.py` within the declared finite discrete model.
@@ -75,7 +75,7 @@ Establish and check the invariant declarations in `ProjectionObstruction.Factori
 
 ### 2.1 Lean 4 Module
 - **Module**: `ProjectionObstruction.Factorization.EvalAuthFactor`
-- **Source File**: `lean4/ProjectionObstruction/Factorization/EvalAuthFactor.lean`
+- **Source File**: `../../../fm/lean/Math/ProjectionObstruction/Factorization/EvalAuthFactor.lean`
 - **Verification Receipt**: `dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_factorization_eval_auth_factor_verification.json`
 
 ### 2.2 Primary Declarations & Theorems
@@ -99,7 +99,7 @@ All declarations in `ProjectionObstruction.Factorization.EvalAuthFactor` are com
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/po/covering_edge.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

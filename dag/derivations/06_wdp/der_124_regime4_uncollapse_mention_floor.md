@@ -74,10 +74,10 @@ lean_theorems:
   - "genesis_floor_needs_no_form"
   - "genesis_floor_needs_no_instance"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g09/tests/test_regime4_uncollapse_mutations.rs"
   - "code/rust/tests/spine/distinction.rs"
-rust_oracle: "code/rust/src/spine/distinction.rs"
+rust_oracle: "code/rust/math/information_theory/distinction.rs"
 test_tiers:
   unit: "code/rust/tests/spine/distinction.rs"
   integration: "code/rust/tests/spine/distinction.rs"
@@ -92,7 +92,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 ### 1.1 Scope, source and layer
 
-Node `DER-124` (`L57-REGIME4-UNCOLLAPSE-MENTION-FLOOR`), bucket `DERIVED`, status `LEAN4_AND_PYTHON_VERIFIED`, DAG layer `3_POST_SEAL_SEPARATION_AND_RETENTION`. In `docs/codex_spine.md` it is a derived node of rung 2 (Distinction).
+Node `DER-124` (`L57-REGIME4-UNCOLLAPSE-MENTION-FLOOR`), bucket `DERIVED`, status `LEAN4_AND_PYTHON_VERIFIED`, DAG layer `3_POST_SEAL_SEPARATION_AND_RETENTION`. In `../08_spine/codex_spine.md` it is a derived node of rung 2 (Distinction).
 
 - **Layer of the claim**: formal distinction (the layer named in the DAG statement). No operational specification and no performed witnessing is stated.
 - **Source**: Core-only restatement on `MinimalSeparation.Regime4` of `19L57G1@217130a:research/uncollapse/lean/ResearchUncollapse.lean` and `textbook/institutions/units/16_uncollapse_and_recollapse.md`, with new proofs. The module imports `Regime4Renaming` (DER-105), and through it `MinimalSeparation` (DER-06).

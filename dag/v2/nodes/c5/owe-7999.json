@@ -3,7 +3,7 @@
     {
       "content_sha256": "79757d9e60e65a587e6a0d5fddf7aeaefcd343e4a9a337af52cfec4c1bf9d3dc",
       "kind": "local_disk",
-      "path": "dag/derivations/10_snf_retirement/PLAN.md",
+      "path": "dag/derivations/10_snf_retirement/plan.md",
       "role": "document_reference"
     },
     {

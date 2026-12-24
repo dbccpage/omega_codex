@@ -61,7 +61,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1187_fsp_car_dynamics_nonunique.md`
 
-- file: [dag/derivations/26_fsp/tfq_1187_fsp_car_dynamics_nonunique.md](../../../../../../dag/derivations/26_fsp/tfq_1187_fsp_car_dynamics_nonunique.md)
+- file: [dag/derivations/26_fsp/tfq_1187_fsp_car_dynamics_nonunique.md](../../../../../../26_fsp/tfq_1187_fsp_car_dynamics_nonunique.md)
 - sha256 (`lf-normalised`): `2bb988407e592136c763dd5fd44b61c01b755413156bd2fa53e1c972f26ce23c`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1187

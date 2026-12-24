@@ -97,7 +97,7 @@ I/O. The papers 009–014 warrant numerals stay at `DER-10525`.
 ## Replay from the repository root
 
 ```powershell
-cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module CognitiveWarfare.Source.ReplayObserverContext --verify-receipt dag/derivations/cw_migration/lean_receipts/replay_observer_context_verification.json
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module CognitiveWarfare.Source.ReplayObserverContext --verify-receipt dag/derivations/cw_migration/evidence/lean_receipts/replay_observer_context_verification.json
 $env:CARGO_INCREMENTAL = "0"; $env:CARGO_PROFILE_DEV_DEBUG = "0"
 cargo test --offline --manifest-path code/rust/Cargo.toml -p inquiry-boundary --test m30_replay_observer_context
 ```
@@ -113,7 +113,7 @@ cargo test --offline --manifest-path code/rust/Cargo.toml -p inquiry-boundary --
    strict shrinkage `{"w3", "w4"} -> {"w3"}` under external observation `"o1"`
    while rejecting `"s1"`). Lean supplies conditional statements about the
    separation model, with receipt saved in
-   `dag/derivations/cw_migration/lean_receipts/replay_observer_context_verification.json`.
+   `dag/derivations/cw_migration/evidence/lean_receipts/replay_observer_context_verification.json`.
 2. **What it does not support.** A digest match does not establish the
    narrative in a manuscript. The suite does not replay 30 host scripts,
    infer an observer's experience, grant authority, or rerun `DER-10525`.

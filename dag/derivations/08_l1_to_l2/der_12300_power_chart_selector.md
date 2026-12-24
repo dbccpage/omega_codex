@@ -4,9 +4,9 @@ Milestone 3 (L1 to L2), sub-derivation 3.6 of
 [`top_ten_milestones.md`](../08_spine/milestones/top_ten_milestones.md), together with the first
 piece of the IMG-03 slice Jeremy approved on 2026-11-17. Opens OWE-10300.
 
-- Lean: [`fm/lean/Math/WitnessedDifference/PowerChartSelector.lean`](../../../lean4/WitnessedDifference/PowerChartSelector.lean), 27 theorems, core only, axioms within `propext` and `Quot.sound`, imports `WitnessedDifference.TwoMoves`.
+- Lean: [`fm/lean/Math/WitnessedDifference/PowerChartSelector.lean`](../../../fm/lean/Math/WitnessedDifference/PowerChartSelector.lean), 27 theorems, core only, axioms within `propext` and `Quot.sound`, imports `WitnessedDifference.TwoMoves`.
 - Receipt: [`lean_receipts/wdp_power_chart_selector_verification.json`](evidence/lean_receipts/wdp_power_chart_selector_verification.json).
-- Rust: [`power_chart_selector.rs`](../../../code/rust/src/spine/information/power_chart_selector.rs); checks [`test_power_chart_selector.rs`](../../../code/rust/checks/checks_g07/tests/test_power_chart_selector.rs) and 8 statement mutations in [`test_power_chart_selector_mutations.rs`](../../../code/rust/checks/checks_g09/tests/test_power_chart_selector_mutations.rs).
+- Rust: [`power_chart_selector.rs`](../../../code/rust/math/information_theory/information/power_chart_selector.rs); checks [`test_power_chart_selector.rs`](../../../code/rust/checks/checks_g07/tests/test_power_chart_selector.rs) and 8 statement mutations in [`test_power_chart_selector_mutations.rs`](../../../code/rust/checks/checks_g09/tests/test_power_chart_selector_mutations.rs).
 
 ## In plain words
 

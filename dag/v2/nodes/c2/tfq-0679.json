@@ -47,7 +47,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/po/caqd.rs",
+      "path": "code/rust/po/caqd.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -73,7 +73,7 @@
     "parents": [
       "DER-09"
     ],
-    "primary_rust_module": "code/rust/src/po/caqd.rs",
+    "primary_rust_module": "code/rust/po/caqd.rs",
     "stage": "03_finite_obstruction",
     "uuid": "d078bc56-1dfd-54d8-afb3-77d11d247d27"
   },

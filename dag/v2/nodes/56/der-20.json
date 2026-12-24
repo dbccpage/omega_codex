@@ -19,7 +19,7 @@
     {
       "content_sha256": "d01d5406dea6ae44c21b8ebaf0db34c1ecead23d2a41c072eaab4b8d7bb01230",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_README.md",
+      "path": "dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_readme.md",
       "role": "document_reference"
     },
     {

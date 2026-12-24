@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Rust: `code/rust/src/three_role_gate/tests/gate.rs`
+### Rust: `code/rust/three_role_gate/tests/gate.rs`
 
-- file: [code/rust/src/three_role_gate/tests/gate.rs](../../../../../../code/rust/src/three_role_gate/tests/gate.rs)
+- file: [code/rust/three_role_gate/tests/gate.rs](../../../../../../../../code/rust/three_role_gate/tests/gate.rs)
 - sha256 (`bytes`): `581bef6bbc2e12a90a351efc62e304793d0b33c32a1c29cf994c1b9099737adc`
 - cited in: node.rust, node.source
 - check: `cd code/rust && cargo test -p tfqm_three_role_gate separation_failures_are_computed_on_identifiers_and_principals`

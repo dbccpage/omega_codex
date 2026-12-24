@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Forced-unequal iff not possible; its only source is local distinctness carried along classes. Read in dag/derivations/01_pregenesis/owe_05/evidence/fable_extension.md (sha256 c23996010254), Section 5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): Forced-unequal iff not possible; its only source is local distinctness carried along classes. Read in dag/derivations/01_pregenesis/owe_05_evidence_fable_extension.md (sha256 c23996010254), Section 5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "d8a1c1c0c736bbf488083e92845f46856f3a3e33ea6ef8ce586cc7f454c908bf",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

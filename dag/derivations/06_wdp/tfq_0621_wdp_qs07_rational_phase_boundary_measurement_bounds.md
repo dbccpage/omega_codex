@@ -15,7 +15,7 @@ lean_module: "WitnessedDifference.RationalPhaseBoundary"
 lean_theorems:
   - "WitnessedDifference.RationalPhaseBoundary.path_coboundary_telescopes"
   - "WitnessedDifference.RationalPhaseBoundary.triangular_holonomy_gauge_invariant"
-rust_oracle: "code/rust/src/wdp_quantum_supplements/small_checks.rs"
+rust_oracle: "code/rust/sciences/physics/quantum_physics/supplements/small_checks.rs"
 test_tiers:
   unit: "code/rust/tests/port/quantum_supplements.rs"
   integration: "code/rust/tests/port/quantum_supplements.rs"

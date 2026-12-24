@@ -39,7 +39,7 @@ lean_theorems:
   - "finite_zero_normal_iff_exact_gradient"
   - "raising_changes_excess_by_gradient"
   - "raising_preserves_normal"
-rust_oracle: "code/rust/src/wdp_genesis_bridges/gauge_and_transport.rs"
+rust_oracle: "code/rust/wdp/genesis_bridges/gauge_and_transport.rs"
 test_tiers:
   unit: "code/rust/tests/port/genesis_bridges.rs"
   integration: "code/rust/tests/port/genesis_bridges.rs"
@@ -107,7 +107,7 @@ All declarations in `WitnessedDifference.RootGaugeNormalization` are compiled un
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/genesis_bridges/root_gauge.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

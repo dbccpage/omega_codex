@@ -27,18 +27,18 @@ Local compatibility port replayed with Lean 4.33.1; enumeration length, uniquene
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `fm/lean/Math/Combinatorics/SwitchingNormalForm.lean::SwitchingNormalForm.normal_sound`
-- `fm/lean/Math/Combinatorics/SwitchingNormalForm.lean::SwitchingNormalForm.same_class_iff`
-- `fm/lean/Math/Combinatorics/SwitchingNormalForm.lean::SwitchingNormalForm.numChord_identity`
-- `fm/lean/Math/Combinatorics/SwitchingNormalForm.lean::SwitchingNormalForm.normalForms_length`
-- `fm/lean/Math/Combinatorics/SwitchingNormalForm.lean::SwitchingNormalForm.normalForms_nodup`
-- `fm/lean/Math/Combinatorics/SwitchingNormalForm.lean::SwitchingNormalForm.mem_normalForms_iff`
-- `fm/lean/Math/Combinatorics/SwitchingNormalForm.lean::normal_sound`
-- `fm/lean/Math/Combinatorics/SwitchingNormalForm.lean::same_class_iff`
-- `fm/lean/Math/Combinatorics/SwitchingNormalForm.lean::numChord_identity`
-- `fm/lean/Math/Combinatorics/SwitchingNormalForm.lean::normalForms_length`
-- `fm/lean/Math/Combinatorics/SwitchingNormalForm.lean::normalForms_nodup`
-- `fm/lean/Math/Combinatorics/SwitchingNormalForm.lean::mem_normalForms_iff`
+- `atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean::SwitchingNormalForm.normal_sound`
+- `atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean::SwitchingNormalForm.same_class_iff`
+- `atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean::SwitchingNormalForm.numChord_identity`
+- `atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean::SwitchingNormalForm.normalForms_length`
+- `atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean::SwitchingNormalForm.normalForms_nodup`
+- `atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean::SwitchingNormalForm.mem_normalForms_iff`
+- `atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean::normal_sound`
+- `atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean::same_class_iff`
+- `atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean::numChord_identity`
+- `atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean::normalForms_length`
+- `atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean::normalForms_nodup`
+- `atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean::mem_normalForms_iff`
 
 ### Rust Certifiers
 - `external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_impl_nf002_thymus_and_lggr_witness`
@@ -55,7 +55,7 @@ Local compatibility port replayed with Lean 4.33.1; enumeration length, uniquene
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Sources**:
-  - `fm/lean/Math/Combinatorics/SwitchingNormalForm.lean`
+  - `atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean`
   - `dag/derivation_dag_operads.binding.yaml`
   - `dag/derivations/evidence/results/IMPL-FSP-SWITCHING-NORMAL-FORM-NF002/runs/20261019T215447Z_staged/inputs/the_symbol_game/omega_engine_atlas/coda_atlas/proposals/008_fsp_switching_normal_form/SwitchingNormalForm.lean`
-  - `fm/lean/Math/Combinatorics/SwitchingNormalForm.lean`
+  - `atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean`

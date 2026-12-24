@@ -15,7 +15,7 @@ Checks:
    in `d = 1..4`) and positive Wilson mass lifts `2 r m >= 2 r > 0`.
 5. Diagonal SU(3) Klein-four Landau-Gribov copy counts (`4^3 = 64` on 3 vertices vs `1` after
    spanning-tree gauge fixing), plus repository source and Lean 4 theorem anchors in
-   `fm/lean/FiniteQM.lean` and `lean4/FiniteQcdColorWilsonLoops.lean`.
+   `fm/lean/Sciences/Physics/Quantum/FiniteQM.lean` and `lean4/FiniteQcdColorWilsonLoops.lean`.
 """
 
 from __future__ import annotations
@@ -154,10 +154,10 @@ def run_all_checks() -> dict[str, Any]:
     # Family 5: Repo source and Lean file verification
     # -------------------------------------------------------------------------
     repo_root = Path(__file__).resolve().parents[4]
-    fqm = repo_root / "fm/lean/FiniteQM.lean"
+    fqm = repo_root / "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean"
     lean_file = repo_root / "lean4/FiniteQcdColorWilsonLoops.lean"
 
-    record(fqm.exists(), "fm/lean/FiniteQM.lean exists")
+    record(fqm.exists(), "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean exists")
     record(lean_file.exists(), "lean4/FiniteQcdColorWilsonLoops.lean exists")
 
     fqm_src = fqm.read_text(encoding="utf-8")

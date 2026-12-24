@@ -71,7 +71,7 @@ from pathlib import Path
 
 import sympy as sp
 
-SCRIPT_NAME = "evidence/classical_action_wave/checks/gaussian_normalised_counterexample_check.py"
+SCRIPT_NAME = "gaussian_normalised_counterexample_check.py"
 EXPECTED_CHECKS = [
     "normalised_density_has_integral_one",
     "unnormalised_density_does_not_have_integral_one",

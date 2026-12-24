@@ -26,7 +26,7 @@ lean_theorems:
   - "pow_succ_gap4"
   - "phiMultiHole4_strict"
   - "rt01_zero_unary_weight_three_item_countermodel"
-rust_oracle: "code/rust/src/wdp/genesis_and_sn.rs"
+rust_oracle: "code/rust/wdp/genesis_and_sn.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/modules.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -45,7 +45,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Counterexamples / Excluded Scope** Under zero unary weight (`phi(1) = 0`), a 3-item response with two duplicate forms achieves cost 0, refuting uniqueness of the unary 2-item separator unless `phi(1) >= 1` or response length 2 is fixed as a term.
 
-- **Lean / Rust / Receipt Pointers** [MinimalSeparation Lean](../../../fm/lean/AnomalonCosmos/MinimalSeparation.lean) · [Lean receipt](evidence/lean_receipts/minimal_separation_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
+- **Lean / Rust / Receipt Pointers** [MinimalSeparation Lean](../../../fm/lean/AnomalonCosmos/MinimalSeparation.lean) · [Lean receipt](evidence_lean_receipts_minimal_separation_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
 
 countermodel: With `phi(1) = 0`, the 3-item sequence `[newForm 1, newForm 1, newInst 0 [0]]` separates `(0, 1)` on `R2L4` at total weight `phiSum4 = 0` (`rt01_zero_unary_weight_three_item_countermodel`), introducing two forms instead of one.
 
@@ -79,7 +79,7 @@ Establish and check the invariant declarations in `MinimalSeparation` (`fm/lean/
 ### 2.1 Lean 4 Module
 - **Module**: `MinimalSeparation`
 - **Source File**: `fm/lean/Studies/MinimalSeparation.lean`
-- **Verification Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/minimal_separation_verification.json`
+- **Verification Receipt**: `dag/derivations/01_pregenesis/evidence_lean_receipts_minimal_separation_verification.json`
 
 ### 2.2 Primary Declarations & Theorems
 - `cost1_insufficient_general`
@@ -102,7 +102,7 @@ All declarations in `MinimalSeparation` are compiled under Lean 4.33.0 core with
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/genesis_and_sn.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).
@@ -115,7 +115,7 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `MinimalSeparation` for which the target invariant fails in `code/python/src/wdp/genesis_and_sn.py`, or by a receipt hash mismatch in `dag/derivations/01_pregenesis/evidence/lean_receipts/minimal_separation_verification.json`.
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `MinimalSeparation` for which the target invariant fails in `code/python/src/wdp/genesis_and_sn.py`, or by a receipt hash mismatch in `dag/derivations/01_pregenesis/evidence_lean_receipts_minimal_separation_verification.json`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.

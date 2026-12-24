@@ -3,7 +3,7 @@
     {
       "content_sha256": "4601cd3e07bf7643186f9a827c9d5f8ea32b091f335c67dce27adc146386dae9",
       "kind": "local_disk",
-      "path": "fm/lean/nf/NormalFormsCore.lean",
+      "path": "fm/lean/NormalForms/NormalFormsCore.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16432. Recovered claim (medium value): Freshness authorization is monotone in the observer preorder, and two observers can disagree on one packet when lag lies between their budgets (observer_relative_monotonicity, observer_relativity_asymmetry) Read in fm/lean/Math/Computability/NormalFormsCore.lean (sha256 41d66f85238b), lines 385-425. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16432. Recovered claim (medium value): Freshness authorization is monotone in the observer preorder, and two observers can disagree on one packet when lag lies between their budgets (observer_relative_monotonicity, observer_relativity_asymmetry) Read in atlas/ANA-005-SMPLX/000_normal_forms/lean4/NormalFormsCore.lean (sha256 41d66f85238b), lines 385-425. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "7f23aa96846c0628cdf3dc9ecb0b5af31f5dff0c18594f2caa553f80aca28690",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

@@ -46,11 +46,11 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/LinearAlgebra/FiniteWignerKernel.lean`
 
-- file: [fm/lean/Math/LinearAlgebra/FiniteWignerKernel.lean](../../../../../../lean4/FiniteWignerKernel.lean)
+- file: [fm/lean/Math/LinearAlgebra/FiniteWignerKernel.lean](../../../../../../../../fm/lean/Math/LinearAlgebra/FiniteWignerKernel.lean)
 - sha256 (`bytes`): `4a8cb01b2b211c84c8f0630d0a7716e75740731887e2ca9f8c400f3deb361814`
 - cited in: node.lean, record TFQ-1047
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json) (module `FiniteWignerKernel`): recorded sha256 `4a8cb01b2b211c84c8f0630d0a7716e75740731887e2ca9f8c400f3deb361814` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json) (module `FiniteWignerKernel`): recorded sha256 `4a8cb01b2b211c84c8f0630d0a7716e75740731887e2ca9f8c400f3deb361814` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build FiniteWignerKernel`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -62,11 +62,11 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/LinearAlgebra/FiniteWignerSimilarity.lean`
 
-- file: [fm/lean/Math/LinearAlgebra/FiniteWignerSimilarity.lean](../../../../../../lean4/FiniteWignerSimilarity.lean)
+- file: [fm/lean/Math/LinearAlgebra/FiniteWignerSimilarity.lean](../../../../../../../../fm/lean/Math/LinearAlgebra/FiniteWignerSimilarity.lean)
 - sha256 (`bytes`): `1358d7bfd2451add737744d0fc685cd5454dbb78f821b2261d14e8161be65a1e`
 - cited in: node.lean, record TFQ-1047
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json) (module `FiniteWignerSimilarity`): recorded sha256 `1358d7bfd2451add737744d0fc685cd5454dbb78f821b2261d14e8161be65a1e` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json) (module `FiniteWignerSimilarity`): recorded sha256 `1358d7bfd2451add737744d0fc685cd5454dbb78f821b2261d14e8161be65a1e` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build FiniteWignerSimilarity`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -77,11 +77,11 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean`
 
-- file: [fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean](../../../../../../lean4/FiniteWignerTheorem.lean)
+- file: [fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean](../../../../../../../../fm/lean/Math/QuantumInfo/FiniteWignerTheorem.lean)
 - sha256 (`bytes`): `77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527`
 - cited in: node.lean, node.source, record TFQ-1047
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json) (module `FiniteWignerTheorem`): recorded sha256 `77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json) (module `FiniteWignerTheorem`): recorded sha256 `77ae8e0eb904a0c1fa22dbbfdfd12e3504ab7424424c10beecd6a8173da63527` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build FiniteWignerTheorem`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -93,11 +93,11 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/QuantumInfo/TransitionProbability.lean`
 
-- file: [fm/lean/Math/QuantumInfo/TransitionProbability.lean](../../../../../../lean4/TransitionProbability.lean)
+- file: [fm/lean/Math/QuantumInfo/TransitionProbability.lean](../../../../../../../../fm/lean/Math/QuantumInfo/TransitionProbability.lean)
 - sha256 (`bytes`): `b2bd31978802c1e023f0b58b87e3ef40955a535f6cc3785e2714896ec53fea36`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_l1-imp-transition-probability-law_lean_replay.json (TransitionProbability), record TFQ-1047
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_l1-imp-transition-probability-law_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_l1-imp-transition-probability-law_lean_replay.json) (module `TransitionProbability`): recorded sha256 `b2bd31978802c1e023f0b58b87e3ef40955a535f6cc3785e2714896ec53fea36` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_l1-imp-transition-probability-law_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_l1-imp-transition-probability-law_lean_replay.json) (module `TransitionProbability`): recorded sha256 `b2bd31978802c1e023f0b58b87e3ef40955a535f6cc3785e2714896ec53fea36` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build TransitionProbability`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -208,7 +208,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/08_l1_to_l2/tfq_1047_l1_imp_transition_probability_law.md`
 
-- file: [dag/derivations/08_l1_to_l2/tfq_1047_l1_imp_transition_probability_law.md](../../../../../../dag/derivations/08_l1_to_l2/tfq_1047_l1_imp_transition_probability_law.md)
+- file: [dag/derivations/08_l1_to_l2/tfq_1047_l1_imp_transition_probability_law.md](../../../../../../08_l1_to_l2/tfq_1047_l1_imp_transition_probability_law.md)
 - sha256 (`lf-normalised`): `5c11fba3e29850dfa705e7f13d9e5c6f43e21fbd0d6f2a7e5d659e507afe0544`
 - generated view: listed, not counted
 - cited in: record TFQ-1047
@@ -216,7 +216,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/evidence/lean_receipts/campaign_l1-imp-transition-probability-law_lean_replay.json`
 
-- file: [dag/derivations/evidence/lean_receipts/campaign_l1-imp-transition-probability-law_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_l1-imp-transition-probability-law_lean_replay.json)
+- file: [dag/derivations/evidence/lean_receipts/campaign_l1-imp-transition-probability-law_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_l1-imp-transition-probability-law_lean_replay.json)
 - sha256 (`lf-normalised`): `0b7fff93e5596fb0885d32e91297b8ebefd9a3dd24fa3009a60e3aa2942e04b5`
 - cited in: node.source
 - counts toward the grade: yes

@@ -17,17 +17,17 @@ The source graph composes 121 records: 60 `obl.*`, 43 `src.*`, 10 `bqnf.*`, 7 `e
 
 Follow `AGENTS.md` and `CONTRIBUTING.md`. Do not delete Omega files. Do not edit `review_checkpoints`, hashed archives, or any path listed by a `SHA256SUMS` file (`git ls-files` to find the lists). After the milestone those sums still verify. Do not bulk-copy the source tree. Add no Python file and run no Python. Receipt each `.py` path. Do not copy the source `lean-toolchain` over the worktree pin. The worktree pin stays `leanprover/lean4:v4.33.0`. Lean core only. No Mathlib. Allowed axioms are `propext` and `Quot.sound` only. No `Classical.choice`, no `sorry`, no `sorryAx`, and no new axiom, including indirect use through core `Rat` lemmas, `grind`, `decide` on classical props, or `Finset` choice. Rewrite by hand if a lemma pulls a banned axiom. Run `#print axioms` on every theorem in every new module.
 
-Buckets are DERIVED, OWED, and IMAGINED. Use DERIVED with `status_detail` `LEAN4_AND_RUST_VERIFIED` only when this worktree has built the module, the axiom report is clean, a Rust check exists, and the receipt binds the source hash. Otherwise the bucket is OWED. Use IMAGINED only when the source does not pin a concrete obligation. A ledger row must stay off the claim-hygiene word list in `code/rust/checks/checks_g03/src/textscan.rs`. Do not put a banned word in a title, statement, or link note. A source path that contains a banned word stays in the receipt table.
+Buckets are DERIVED, OWED, and IMAGINED. Use DERIVED with `status_detail` `LEAN4_AND_RUST_VERIFIED` only when this worktree has built the module, the axiom report is clean, a Rust check exists, and the receipt binds the source hash. Otherwise the bucket is OWED. Use IMAGINED only when the source does not pin a concrete obligation. A ledger row must stay off the claim-hygiene word list in `code/rust/checks/checks_g03/textscan.rs`. Do not put a banned word in a title, statement, or link note. A source path that contains a banned word stays in the receipt table.
 
 Scan `dag/derivation_dag.json` before allocating an id. On this date the ranges DER-10000 through DER-10499 and OWE-7000 through OWE-7999 are empty, so the next id in each range is the start of that range. Take the next free id inside the milestone block below. Never reuse an id that appears anywhere in the file. Do not create or edit nodes in DER-9161 through DER-9166, DER-9300 through DER-9699, DER-9700 through DER-9799, or OWE-3000 through OWE-6999. An existing node may be named as an anchor. Do not change that node statement, bucket, proofs, or body. Leave existing links alone. New link direction is from the earlier node to the later node, with a non-empty note. Do not insert a new node into a spine path.
 
 Keep new nodes off codex spine rungs R1 through R7. Place contract obligations and other intake nodes on band `B-INTAKE`, cochain slice nodes on `B-GEO`, and physics-contract nodes on `B-PHYS`. Do not edit rung text. If `dag/codex_spine.json` gains assignments, regenerate `dag/derivations/08_spine/codex_spine.md` with `cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g08 --bin generate_codex_spine`. Do not hand-edit that generated page.
 
-Copy the live node shape from `dag/derivation_dag.json`: `id`, `code`, `bucket`, `status_detail`, `layer`, `title`, `statement`, `artifacts`, non-empty `research_map_refs`, and non-empty unique `unpriced_inputs_or_admissions`. OWED intake nodes take admission `snf_retirement_intake_2026_11_17` with a `requires_admission` link from the intake hub OWE-7999 (the review of 2026-11-17 moved them off OWE-3000, whose intake read only dag/derivations at main 59a70538). The same review set status_detail DISCHARGED_PROOF_OBLIGATION on OWE-3387, OWE-3388, OWE-3389, OWE-4546, OWE-4547 and OWE-4548, inside the range closed above, because DER-10002 and DER-10007 through DER-10012 now prove them. A DERIVED node also lists `S0_lean_core_host` and a `requires_admission` link from OWE-01. That admission link is not a spine placement. A node that names a Lean file also has `lean_module`, `receipt_json`, non-empty `lean_theorems`, and a matching `lean_inventory` entry. Every theorem in the new module is named by some node. Every new module has a DAG node, a Lean receipt JSON, and a row in `atlas/atlas_claim_ledger.md`. Zero unregistered modules.
+Copy the live node shape from `dag/derivation_dag.json`: `id`, `code`, `bucket`, `status_detail`, `layer`, `title`, `statement`, `artifacts`, non-empty `research_map_refs`, and non-empty unique `unpriced_inputs_or_admissions`. OWED intake nodes take admission `snf_retirement_intake_2026_11_17` with a `requires_admission` link from the intake hub OWE-7999 (the review of 2026-11-17 moved them off OWE-3000, whose intake read only dag/derivations at main 59a70538). The same review set status_detail DISCHARGED_PROOF_OBLIGATION on OWE-3387, OWE-3388, OWE-3389, OWE-4546, OWE-4547 and OWE-4548, inside the range closed above, because DER-10002 and DER-10007 through DER-10012 now prove them. A DERIVED node also lists `S0_lean_core_host` and a `requires_admission` link from OWE-01. That admission link is not a spine placement. A node that names a Lean file also has `lean_module`, `receipt_json`, non-empty `lean_theorems`, and a matching `lean_inventory` entry. Every theorem in the new module is named by some node. Every new module has a DAG node, a Lean receipt JSON, and a row in `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`. Zero unregistered modules.
 
 Each new node gets one Rust check that fails when that node claim is wrong. One test function per node id, under `code/rust/checks/checks_g03/tests/test_snf_retirement_<milestone>.rs`. `rust_checks` entries are paths under `code/rust` ending in `.rs`. Do not point a node at an unrelated existing check.
 
-Layers for a claim: a short passage in `atlas/atlas.md`, a ledger row, a DAG node plus a link to its anchor, a note under `dag/derivations/10_snf_retirement`, Lean when the milestone builds it, and the Rust check. Milestone work does not rewrite aggregate counters, `claim_hygiene_scope`, bucket counts, or generated audits. The audit step makes those match the JSON. `validate_derivation_dag` is an audit command, not the milestone done test, because the count fields stay stale until that step.
+Layers for a claim: a short passage in `atlas/documentation/claims_and_dag/atlas.md`, a ledger row, a DAG node plus a link to its anchor, a note under `dag/derivations/10_snf_retirement`, Lean when the milestone builds it, and the Rust check. Milestone work does not rewrite aggregate counters, `claim_hygiene_scope`, bucket counts, or generated audits. The audit step makes those match the JSON. `validate_derivation_dag` is an audit command, not the milestone done test, because the count fields stay stale until that step.
 
 Receipt file, written by the milestones and not by this plan: `dag/derivations/10_snf_retirement/source_file_receipts.md`. Columns: path, sha256, commit, date read, what it claims, and the node id, or `none` with a reason. Date read is 2026-11-16. Hash and commit come from the inventory TSV and are checked against the source blob at that commit. One inventory path has one receipt row. A contract triple may share one node id. Several ids may be listed when one file supports several nodes.
 
@@ -483,102 +483,102 @@ Done test: `cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_
 
 Files: 96.
 
-- `normal_forms/__init__.py`
-- `normal_forms/_golden_nfs/__init__.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/__init__.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/_golden_nfs/__init__.py`
 - `normal_forms/_golden_nfs/naming_rule.yaml`
-- `normal_forms/_golden_nfs/normal_form_contract_schema.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/_golden_nfs/normal_form_contract_schema.py`
 - `normal_forms/_golden_nfs/normal_form_contract_schema.yaml`
-- `normal_forms/_golden_nfs/normal_form_definitions.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/_golden_nfs/normal_form_definitions.py`
 - `normal_forms/_golden_nfs/normal_form_definitions.yaml`
-- `normal_forms/_golden_nfs/normal_form_standard_schema.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/_golden_nfs/normal_form_standard_schema.py`
 - `normal_forms/_golden_nfs/normal_forms_schema.sql`
 - `normal_forms/_golden_nfs/standard.yaml`
-- `normal_forms/ai.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/ai.py`
 - `normal_forms/bqnf_boundary_quotient.svg`
-- `normal_forms/bqnf_extrema.py`
-- `normal_forms/bqnf_fixture_loader.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/bqnf_extrema.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/bqnf_fixture_loader.py`
 - `normal_forms/bqnf_generative_lead.svg`
-- `normal_forms/bqnf_repair.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/bqnf_repair.py`
 - `normal_forms/bqnf.svg`
-- `normal_forms/bqnf/__init__.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/bqnf/__init__.py`
 - `normal_forms/bqnf/bqnf_boundary_quotient.svg`
 - `normal_forms/bqnf/bqnf_fsign_contract.yaml`
 - `normal_forms/bqnf/bqnf_generative_lead.svg`
 - `normal_forms/bqnf/bqnf_prompt_engine.jpg`
 - `normal_forms/bqnf/prompt_immune_antibody.jpg`
-- `normal_forms/catalog_inventory.py`
-- `normal_forms/catalog.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/catalog_inventory.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/catalog.py`
 - `normal_forms/contract_catalog.md`
-- `normal_forms/contract_model.py`
-- `normal_forms/contract_paths.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/contract_model.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/contract_paths.py`
 - `normal_forms/data/cdc_events.json`
 - `normal_forms/data/cross_domain_reconciliation.json`
 - `normal_forms/data/observers.json`
 - `normal_forms/data/orders_before.json`
 - `normal_forms/data/transport_certificates.json`
-- `normal_forms/db_context.py`
-- `normal_forms/domain/__init__.py`
-- `normal_forms/domain/asrf.py`
-- `normal_forms/domain/bqnf_fsign.py`
-- `normal_forms/domain/bqnf_validator.py`
-- `normal_forms/domain/contract_validation.py`
-- `normal_forms/domain/contracts.py`
-- `normal_forms/domain/examples.py`
-- `normal_forms/domain/fixture_ports.py`
-- `normal_forms/domain/nf_domain_index.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/db_context.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/__init__.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/asrf.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/bqnf_fsign.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/bqnf_validator.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/contract_validation.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/contracts.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/examples.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/fixture_ports.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/nf_domain_index.py`
 - `normal_forms/domain/nf_domain_index.yaml`
-- `normal_forms/domain/quantum_forms.py`
-- `normal_forms/domain/reconciliation.py`
-- `normal_forms/domain/relational_advanced.py`
-- `normal_forms/domain/relational_extensions.py`
-- `normal_forms/domain/relational.py`
-- `normal_forms/domain/topology.py`
-- `normal_forms/domain/tower_forms.py`
-- `normal_forms/evaluator.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/quantum_forms.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/reconciliation.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/relational_advanced.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/relational_extensions.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/relational.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/topology.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/tower_forms.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/evaluator.py`
 - `normal_forms/exhaustive_candidates.sql`
 - `normal_forms/index.svg`
 - `normal_forms/index.yaml`
-- `normal_forms/ir_kernel.py`
-- `normal_forms/ir_lowering.py`
-- `normal_forms/ir_subsumption.py`
-- `normal_forms/ir_wiring.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/ir_kernel.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/ir_lowering.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/ir_subsumption.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/ir_wiring.py`
 - `normal_forms/llm_turn_v1.schema.json`
 - `normal_forms/loss_ledgers.md`
-- `normal_forms/migrate_contract.py`
-- `normal_forms/multi_hop_composition.py`
-- `normal_forms/nf_contract_parser.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/migrate_contract.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/multi_hop_composition.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/nf_contract_parser.py`
 - `normal_forms/nf_domain_index.yaml`
-- `normal_forms/nf_evaluator.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/nf_evaluator.py`
 - `normal_forms/normal_forms_schema.sql`
 - `normal_forms/normal-forms-000.svg`
 - `normal_forms/normal-forms-2.svg`
 - `normal_forms/normal-forms-3.svg`
-- `normal_forms/observer_freshness_example.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/observer_freshness_example.py`
 - `normal_forms/observer.svg`
 - `normal_forms/packaged_demo_catalog.yaml`
-- `normal_forms/paid_revenue_example.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/paid_revenue_example.py`
 - `normal_forms/README.md`
-- `normal_forms/reconciliation_example.py`
-- `normal_forms/relational_eval.py`
-- `normal_forms/rop/__init__.py`
-- `normal_forms/rop/err.py`
-- `normal_forms/rop/ok.py`
-- `normal_forms/rop/refusal.py`
-- `normal_forms/rop/result.py`
-- `normal_forms/sales_cochain.py`
-- `normal_forms/schema_sql.py`
-- `normal_forms/schema_totality.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/reconciliation_example.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/relational_eval.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/rop/__init__.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/rop/err.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/rop/ok.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/rop/refusal.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/rop/result.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/sales_cochain.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/schema_sql.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/schema_totality.py`
 - `normal_forms/simplex-normal-forms.svg`
-- `normal_forms/sn_dispatch.py`
-- `normal_forms/sn_forms.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/sn_dispatch.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/sn_forms.py`
 - `normal_forms/standard.svg`
-- `normal_forms/tower/__init__.py`
-- `normal_forms/tower/golden_corpus.py`
-- `normal_forms/tower/grammar.py`
-- `normal_forms/tower/parser.py`
-- `normal_forms/unverified_certificate_example.py`
-- `normal_forms/validate_v0.py`
-- `normal_forms/validate_v1.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/tower/__init__.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/tower/golden_corpus.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/tower/grammar.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/tower/parser.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/unverified_certificate_example.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/validate_v0.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/validate_v1.py`
 
 ## m7 Atlas reading record
 
@@ -605,9 +605,9 @@ Files: 16.
 - `atlas/archive/08-parity-across-implementations.md`
 - `atlas/archive/09-contract-register.md`
 - `atlas/archive/10-wiki-merged.md`
-- `atlas/atlas_change_log.md`
-- `atlas/atlas_claim_ledger.md`
-- `atlas/atlas.md`
+- `atlas/documentation/claims_and_dag/atlas_change_log.md`
+- `atlas/documentation/claims_and_dag/atlas_claim_ledger.md`
+- `atlas/documentation/claims_and_dag/atlas.md`
 
 ## m8 Source derivation corpus and BQNF records
 
@@ -650,15 +650,15 @@ Theme: the pinned source Lean package for the boundary-quotient slice. Reconstru
 
 Expected new node ids: inside DER-10000 through DER-10049 when, and only when, each theorem builds on `leanprover/lean4:v4.33.0`, `#print axioms` stays inside `propext` and `Quot.sound`, a Rust check exists, and the receipt binds the source hash. Otherwise use OWE-7800 through OWE-7849, bucket OWED, and add no Lean file. Candidates, skipping any statement already linked above: `residual_zero_of_exact`, `circulation_of_coboundary`, `nonzero_circulation_rules_out_potential`, `d1_d0_of_declared_face`, `insert_agrees_with_recomputed_group_sum`, `d1_d0_does_not_determine_group_sum`, and `distinct_of_witnessed_difference` if it is not DER-102. Spine band `B-GEO`. Anchor the admission link as in the rules. Do not edit OWE-3387, OWE-3388, OWE-3389, OWE-4546, OWE-4547, or OWE-4548.
 
-Expected Lean modules: `fm/lean/Math/SnfRetirement/BqnfSlice.lean` for the six `Atlas.Bqnf` theorems, and `fm/lean/Math/SnfRetirement/ExternalBqnf.lean` only for a theorem that is not already an OWE statement above. If the axiom bar fails, modules are none.
+Expected Lean modules: `atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/BqnfSlice.lean` for the six `Atlas.Bqnf` theorems, and `atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/ExternalBqnf.lean` only for a theorem that is not already an OWE statement above. If the axiom bar fails, modules are none.
 
 Done test: `lake build SnfRetirement.BqnfSlice` when a module exists, then `cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module SnfRetirement.BqnfSlice --verify-receipt`, and `cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g03 --test test_snf_retirement_m9 -- --test-threads=1`. If no module is added, the cargo test is the done test: it fails unless every path below has a receipt and every new id is OWED with no `lean_file`.
 
 Files: 8.
 
 - `lean4/.gitkeep`
-- `lean4/lake-manifest.json`
-- `lean4/lakefile.toml`
+- `../../../fm/lean/lake-manifest.json`
+- `../../../fm/lean/lakefile.toml`
 - `lean4/lean-toolchain`
 - `lean4/SimplexNf.lean`
 - `lean4/SimplexNf/Axioms.lean`
@@ -683,7 +683,7 @@ Files: 10.
 - `code/rust/.gitkeep`
 - `code/rust/Cargo.lock`
 - `code/rust/Cargo.toml`
-- `code/rust/src/lib.rs`
+- `code/rust/lib.rs`
 - `code/rust/tests/.gitkeep`
 - `code/rust/tests/bqnf_checker.rs`
 - `code/rust/tests/dag.rs`
@@ -700,25 +700,25 @@ Done test: `cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_
 
 Files: 13.
 
-- `tests/test_ai_rag_mcp_pipeline.py`
-- `tests/test_import_flow.py`
-- `tests/test_ir_kernel.py`
-- `tests/test_ir_lowering.py`
-- `tests/test_ir_subsumption.py`
-- `tests/test_ir_wiring.py`
-- `tests/test_lowering_scalar_semantics.py`
-- `tests/test_multi_hop_composition.py`
-- `tests/test_normal_forms.py`
-- `tests/test_quantile_boundaries.py`
-- `tests/test_relational_properties.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_ai_rag_mcp_pipeline.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_import_flow.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_ir_kernel.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_ir_lowering.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_ir_subsumption.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_ir_wiring.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_lowering_scalar_semantics.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_multi_hop_composition.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_normal_forms.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_quantile_boundaries.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_relational_properties.py`
 - `tests/test_research_forum.py`
-- `tests/test_streaming_correctness.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_streaming_correctness.py`
 
 ## m12 Root files and scripts
 
 Theme: receipts only. Repository entry files and smoke scripts. No claim coding.
 
-Expected new node ids: none. Every receipt is `none` with a reason: entry document, license, ignore rule, CI wiring, package metadata, or smoke script. Do not copy `scripts/http_smoke.py` or `scripts/installed_smoke.py` into the worktree.
+Expected new node ids: none. Every receipt is `none` with a reason: entry document, license, ignore rule, CI wiring, package metadata, or smoke script. Do not copy `scripts/http_smoke.py` or `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/scripts/installed_smoke.py` into the worktree.
 
 Expected Lean modules: none.
 
@@ -735,7 +735,7 @@ Files: 10.
 - `README.md`
 - `scripts/browser_smoke.cjs`
 - `scripts/http_smoke.py`
-- `scripts/installed_smoke.py`
+- `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/scripts/installed_smoke.py`
 
 ## Assignment check
 

@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16758. Recovered claim (low value): dynamic_schema_codebase_online_collision_and_refinement_audit: All-assignment XNOR parity 0-feature and 1-feature collision error lower bounds on the 4-state settlement stream `X = {s00, s01, s10, s11}` with binary regime features `(k1, k2) ∈ {0, 1}^2`, constant distractor `k_noise = 1`, and XNOR ta Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L4934. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.dynamic_schema_codebase_online_collision_and_refinement_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16758. Recovered claim (low value): dynamic_schema_codebase_online_collision_and_refinement_audit: All-assignment XNOR parity 0-feature and 1-feature collision error lower bounds on the 4-state settlement stream `X = {s00, s01, s10, s11}` with binary regime features `(k1, k2) ∈ {0, 1}^2`, constant distractor `k_noise = 1`, and XNOR ta Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L4934. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.dynamic_schema_codebase_online_collision_and_refinement_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "92db826da39aaa6e92acbac6d5d9720a1d68c969203aeb51084cffb1c808cd71",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

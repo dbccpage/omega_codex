@@ -1,7 +1,7 @@
 # Exchange sign character (19L57G1 admission_sign_shadow, ASS-01 to ASS-03)
 
 Module: `fm/lean/Math/WitnessedDifference/ExchangeSignCharacter.lean`, DAG node DER-330.
-Receipt: `dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_exchange_sign_character_verification.json` (31 theorems; 24 use no
+Receipt: `dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_exchange_sign_character_verification.json` (31 theorems; 24 use no
 axiom, 7 use `Quot.sound` and/or `propext` through `funext`, the structure extensionality
 `ExchangeCharacter.ext` and `Nat` arithmetic of DER-174).
 Mutations: `code/rust/checks/checks_g08/tests/test_exchange_sign_character_mutations.rs` (26 statement mutants that
@@ -9,12 +9,12 @@ must fail to compile; each mutated statement is also refuted inside the mutant b
 counterexample, so a mutant cannot count as rejected only because a proof lost a variable,
 and a witness that uses a placeholder is rejected). The suite is gated by
 `OMEGA_TEST_LEAN_MUTATIONS=1` and skips without it, still exiting 0; its run is bound to
-`docs/gated_execution_receipts/test_exchange_sign_character_mutations.json` (command,
+`../../integration/verification/evidence/gated_execution_receipts/test_exchange_sign_character_mutations.json` (command,
 environment, commit, Lean version, tests run and skipped, SHA-256 of the suite, the module
-and its receipt), written by `code/rust/checks/checks_g07/src/bin/gated_execution.rs record`. The audit reads that
+and its receipt), written by `code/rust/checks/checks_g07/bin/gated_execution.rs record`. The audit reads that
 receipt and reports `MUTATION_EXECUTION_VERIFIED` only while the bound bytes are unchanged
 and no test was skipped.
-Finite check: `code/rust/checks/checks_g08/src/bin/check_exchange_sign_character.rs`, label FINITE_COMPUTATION, with
+Finite check: `code/rust/checks/checks_g08/bin/check_exchange_sign_character.rs`, label FINITE_COMPUTATION, with
 `code/rust/checks/checks_g08/tests/test_check_exchange_sign_character.rs`. It enumerates all maps on the two carriers
 in Rust, independently of Lean.
 

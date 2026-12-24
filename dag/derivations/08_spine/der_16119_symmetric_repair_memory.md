@@ -4,7 +4,7 @@
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** DER-56 and DER-184 supply the OWE-13 reduction priced here. This node records the history collision, the exact memory bound, and the triangle report collision. It does not discharge OWE-13.
 - **Counterexamples / Excluded Scope** countermodel: base-two evaluation is injective on the length-k words and takes values below `2^k`, so two distinct words need not collide once the bound is at least `2^k`. obstructs: `history_collision` without `bound < 2^k`. countermodel: the report that returns the site index separates `Fin 3` sites `0` and `1`, and it fails the observation law for the one-step rotation. obstructs: `triangle_collision` without an equivariant report. countermodel: a state with mark `1` only at site `0` is not fixed by the rotation, and its site marks differ at `0` and `1`. obstructs: `triangle_collision` without `rename s = s`. A supplied indexed landmark stays a term on OWE-13. The census is not a host-wide theorem.
-- **Lean / Rust / Receipt Pointers** [Lean](../../../lean4/WitnessedDifference/SymmetricRepairMemory.lean) · [Rust census](../../../code/rust/src/spine/succession/symmetric_repair_memory.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](evidence/lean_receipts/der_16119.json)
+- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/Math/WitnessedDifference/SymmetricRepairMemory.lean) · [Rust census](../../../code/rust/math/information_theory/succession/symmetric_repair_memory.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](evidence/lean_receipts/der_16119.json)
 
 ## Census
 
@@ -26,7 +26,7 @@ The Lean file has those four theorems. The receipt `der_16119.json` records Lean
 
 ## Atlas summary
 
-Source: [der_16119_symmetric_repair_memory.md](../../../atlas/der_16119_symmetric_repair_memory.md).
+Source: [der_16119_symmetric_repair_memory.md](atlas_summaries/der_16119_symmetric_repair_memory.md).
 
 The Lean module `WitnessedDifference.SymmetricRepairMemory` states four results and no others.
 
@@ -38,7 +38,7 @@ The Lean module `WitnessedDifference.SymmetricRepairMemory` states four results 
 
 `triangle_collision` specialises that fact to the one-step rotation of `Fin 3`. Sites `0` and `1` are distinct, and their reports agree after every round.
 
-The Rust census is `code/rust/src/spine/succession/symmetric_repair_memory.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
+The Rust census is `code/rust/math/information_theory/succession/symmetric_repair_memory.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
 
 - Task: decide whether fewer than `2^k` memory values can separate every binary word of length `k`. Comparison class: lengths `k` from `0` through `8`. Cost: the number of memory values. For `k` from `0` through `3`, every encoder into each bound below `2^k` is listed, and each listed encoder collides on two distinct words. For `k` from `4` through `8` the encoders are not listed. Unused values start at the bound and run out at word index `bound`, which is every assignment into that bound. Base-two evaluation separates the same words when the bound is `2^k` and when the bound is `2^k + 1`. Larger bounds are not scanned. The Lean biconditional for every length stays with Lean.
 - Task: decide whether a rotation-fixed repair state, updated by a map that commutes with the one-step rotation, keeps equal reports at sites `0` and `1`. Comparison class: the eight states with a mark in `{0, 1}` at each of three sites, every commuting update on that carrier, and rounds `0` through `8`. Cost: the number of rounds. There are 256 commuting updates. The label at site `0` equals the label at site `1` on each checked round. The report that returns the site index separates those sites and is not equivariant, so a supplied indexed landmark stays a term. The Lean statement for every state space stays with Lean.

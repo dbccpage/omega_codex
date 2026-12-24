@@ -48,7 +48,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `35f492eef55f3248c60df305f6ce55e0803625af848fc4a4caa196a667e2afe0`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_comp-c7-fixed-target-open_lean_replay.json (ComputationC7FixedTargetOpen), receipt dag/derivations/evidence/lean_receipts/pr_369_review_replay.json (ComputationC7FixedTargetOpen), record TFQ-1311
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_comp-c7-fixed-target-open_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_comp-c7-fixed-target-open_lean_replay.json) (module `ComputationC7FixedTargetOpen`): recorded sha256 `35f492eef55f3248c60df305f6ce55e0803625af848fc4a4caa196a667e2afe0` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_comp-c7-fixed-target-open_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_comp-c7-fixed-target-open_lean_replay.json) (module `ComputationC7FixedTargetOpen`): recorded sha256 `35f492eef55f3248c60df305f6ce55e0803625af848fc4a4caa196a667e2afe0` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
   - receipt [dag/derivations/evidence/lean_receipts/pr_369_review_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/pr_369_review_replay.json) (module `ComputationC7FixedTargetOpen`): recorded sha256 `35f492eef55f3248c60df305f6ce55e0803625af848fc4a4caa196a667e2afe0` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
 - check: `cd lean4 && lake build ComputationC7FixedTargetOpen`
 
@@ -61,14 +61,14 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/genesis_to_universal_computation.md`
 
-- file: [dag/derivations/29_computation/genesis_to_universal_computation.md](../../../../../../dag/derivations/29_computation/genesis_to_universal_computation.md)
+- file: [dag/derivations/29_computation/genesis_to_universal_computation.md](../../../../../../29_computation/genesis_to_universal_computation.md)
 - sha256 (`lf-normalised`): `169f6c039bf32feb2861178b7cd6ebf5b97e3e55734a5d473f8ad52a9fef8616`
 - cited in: node.source
 - counts toward the grade: yes
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1311_comp_c7_fixed_target_open.md`
 
-- file: [dag/derivations/29_computation/tfq_1311_comp_c7_fixed_target_open.md](../../../../../../dag/derivations/29_computation/tfq_1311_comp_c7_fixed_target_open.md)
+- file: [dag/derivations/29_computation/tfq_1311_comp_c7_fixed_target_open.md](../../../../../../29_computation/tfq_1311_comp_c7_fixed_target_open.md)
 - sha256 (`lf-normalised`): `0a5214ff53b59d5288a69ae287bd501a6dc36fe64c1636dc26607ee3f05bb72b`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1311

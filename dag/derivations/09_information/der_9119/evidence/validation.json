@@ -64,7 +64,7 @@
       "tests_passed": 4,
       "false_variants_rejected": 22,
       "original_compiles": true,
-      "receipt": "docs/gated_execution_receipts/test_lggr_defect_kind.json",
+      "receipt": "../../../integration/verification/evidence/gated_execution_receipts/test_lggr_defect_kind.json",
       "commit": "59bc2aa299669fcd26d117050d843aa9a9c81fca"
     },
     "lake_build": {

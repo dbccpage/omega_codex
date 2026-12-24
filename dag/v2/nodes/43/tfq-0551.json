@@ -75,7 +75,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/chapters/ch07_duration_clocks.rs",
+      "path": "code/rust/wdp/chapters/ch07_duration_clocks.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -101,7 +101,7 @@
     "parents": [
       "TFQ-0550"
     ],
-    "primary_rust_module": "code/rust/src/wdp/chapters/ch07_duration_clocks.rs",
+    "primary_rust_module": "code/rust/wdp/chapters/ch07_duration_clocks.rs",
     "stage": "06_wdp",
     "uuid": "15dfcca5-03d7-5e92-8e37-3d03d8729d14"
   },

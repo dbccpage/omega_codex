@@ -8,7 +8,7 @@ status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 dag_layer: "5_INTERNAL_METATHEORY"
 lean_module: "AdmissionAcyclicity"
-lean_file: "fm/lean/Studies/AdmissionAcyclicity.lean"
+lean_file: "fm/lean/Derivations/Studies/AdmissionAcyclicity.lean"
 receipt: "dag/derivations/08_succession/evidence/lean_receipts/admission_acyclicity_verification.json"
 parents:
   - "OWE-01"
@@ -18,7 +18,7 @@ parents:
 children:
   - "DER-33"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g10/tests/test_admission_acyclicity_mutations.rs"
 ledger_rows:
   - "N18"
@@ -84,7 +84,7 @@ inhabited, so "keep or grow" cannot be sharpened to "grow".
 
 ## §3. Lean Correspondence
 
-Module `AdmissionAcyclicity` in `fm/lean/Studies/AdmissionAcyclicity.lean`, receipt `dag/derivations/08_succession/evidence/lean_receipts/admission_acyclicity_verification.json`: 12 theorems, axiom tally Quot.sound, propext: 8; propext: 4. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
+Module `AdmissionAcyclicity` in `fm/lean/Derivations/Studies/AdmissionAcyclicity.lean`, receipt `dag/derivations/08_succession/evidence/lean_receipts/admission_acyclicity_verification.json`: 12 theorems, axiom tally Quot.sound, propext: 8; propext: 4. The receipt lists only `propext` and `Quot.sound` as allowed axioms; its recorded source hash matches the file on disk. This paper read the receipt and the source; it did not rebuild the module.
 
 All 12 theorems of the receipt are bound to this node. Every name below was checked against a `theorem` declaration in the source file:
 
@@ -92,7 +92,7 @@ All 12 theorems of the receipt are bound to this node. Every name below was chec
 
 Python checks named by the node (not run by this paper): `scripts/check_primitive_difference.py`, `tests/test_admission_acyclicity_mutations.py`.
 
-Rust counterpart: `code/rust/src/spine/succession/regime4_no_return.rs` is present in the working tree and names
+Rust counterpart: `code/rust/math/information_theory/succession/regime4_no_return.rs` is present in the working tree and names
 DER-18 and DER-93 in its header (finite instances of the theorems above). It was written in the
 same wave as this paper and was not run or checked here.
 

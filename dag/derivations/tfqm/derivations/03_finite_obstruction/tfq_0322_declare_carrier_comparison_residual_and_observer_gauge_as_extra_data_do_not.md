@@ -30,7 +30,7 @@ In accordance with strict constructive principles:
 - [`absent: no local lean twin located for external:sha256:9fce3e173e199a738c1b9f428ca1c2527480118dde5dfeb293169495aea9165a`](../../lean4/)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`code/rust/src/wdp/gauge_classification.rs`](../../code/rust/src/)
+- [`code/rust/wdp/gauge_classification.rs`](../../code/rust/src/)
 
 ---
 

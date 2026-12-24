@@ -153,7 +153,7 @@
     "operational_cost": "Fixed125 radius-two integer triples,49 primitive rays.1176 pair candidates and18424 triple candidates;138 orthogonal pairs and26internal triples retained. Generated coordinates bounded2, cross-product coordinates bounded8, completion dot totals bounded48. All geometry helpers consume these internal tuples only. Three49-variable searches and two3/4-variable controls, each node-limited16384; mainUNSAT settles in11nodes. Geometry/completion state is immutable; each verification creates fresh solver state.",
     "origins": [
       {
-        "path": "fm/lean/BornGaussianRationalNoColouring.lean",
+        "path": "fm/lean/Sciences/Physics/Quantum/BornGaussianRationalNoColouring.lean",
         "sha256": "fffb58fbf26650d8e27fcabb2935937eda3d919dee03d9b481a21b67ea0ac778"
       },
       {
@@ -652,7 +652,7 @@
         "operational_cost": "Fixed125 radius-two integer triples,49 primitive rays.1176 pair candidates and18424 triple candidates;138 orthogonal pairs and26internal triples retained. Generated coordinates bounded2, cross-product coordinates bounded8, completion dot totals bounded48. All geometry helpers consume these internal tuples only. Three49-variable searches and two3/4-variable controls, each node-limited16384; mainUNSAT settles in11nodes. Geometry/completion state is immutable; each verification creates fresh solver state.",
         "origins": [
           {
-            "path": "fm/lean/BornGaussianRationalNoColouring.lean",
+            "path": "fm/lean/Sciences/Physics/Quantum/BornGaussianRationalNoColouring.lean",
             "sha256": "fffb58fbf26650d8e27fcabb2935937eda3d919dee03d9b481a21b67ea0ac778"
           },
           {

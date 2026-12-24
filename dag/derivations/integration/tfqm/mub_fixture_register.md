@@ -14,14 +14,14 @@ The package compiles the [validator used by the MUB tests](../../../../code/rust
 
 ## Category theory and homology source metrics
 
-The [metrics executable](../../../../code/rust/tests/rust_metrics.rs) parses Rust syntax with its pinned version of `syn`. It measures decisions and nesting under the definitions in its source, excludes test modules and reports opaque macros. All eight tests passed, including hand-counted controls and rejection of malformed Rust. The CLI gave identical function reports on the pinned and migrated copies of two Engine modules, covering 34 functions and methods in finite categories and 11 in homology boundaries. These observations carry no engineering grade. [Finite categories](../../../../code/rust/src/category_theory/src/finite_category.rs) · [Homology boundaries](../../../../code/rust/src/homology/src/boundary.rs)
+The [metrics executable](../../../../code/rust/tests/rust_metrics.rs) parses Rust syntax with its pinned version of `syn`. It measures decisions and nesting under the definitions in its source, excludes test modules and reports opaque macros. All eight tests passed, including hand-counted controls and rejection of malformed Rust. The CLI gave identical function reports on the pinned and migrated copies of two Engine modules, covering 34 functions and methods in finite categories and 11 in homology boundaries. These observations carry no engineering grade. [Finite categories](../../../../code/rust/math/category_theory/finite_category.rs) · [Homology boundaries](../../../../code/rust/math/homology/boundary.rs)
 
 Run from the repository root.
 
 ```text
 cargo test --offline --locked --jobs 1 --manifest-path code/rust/tests/Cargo.toml -- --test-threads=1
 cargo run --offline --locked --manifest-path code/rust/tests/Cargo.toml --bin observe -- code/rust/tests/mub/fixture_receipts.rs
-cargo run --offline --locked --manifest-path code/rust/tests/Cargo.toml --bin tfqm_rust_metrics -- code/rust/src/category_theory/src/finite_category.rs code/rust/src/homology/src/boundary.rs
+cargo run --offline --locked --manifest-path code/rust/tests/Cargo.toml --bin tfqm_rust_metrics -- code/rust/math/category_theory/finite_category.rs code/rust/math/homology/boundary.rs
 ```
 
 The original contracts for the adapted validator, adapted test suite and historical register path are archived with the manifest. Their digests identify the TFQM inputs. The migration ran the Rust checks above and used zero Lean builds.

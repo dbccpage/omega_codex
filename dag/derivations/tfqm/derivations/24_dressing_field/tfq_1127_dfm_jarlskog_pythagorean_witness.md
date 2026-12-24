@@ -34,13 +34,13 @@ Lean evaluates one fixed instance by grind (three quartets, three row norms, one
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::three_gen_ckm_substantial_jarlskog_witness`
+- `fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean::three_gen_ckm_substantial_jarlskog_witness`
 
 ### Rust Certifiers
 - `code/rust/src/qm/campaigns/ravera_dfm.rs::test_ckm_jarlskog_bipartite_dfm_control`
 
 ### Python Checks
-- `code/rust/src/ravera_dfm/lib.rs::pillar7`
+- `code/rust/sciences/physics/quantum_physics/field_theory/dressing_field_method/lib.rs::pillar7`
 
 ### Cited by the source, not in this checkout
 - `external:external:sha256:ffb1e75bcae5b8a374ff28751a7417535a65fb6b6f58a9600dd8af6818322aa8 (implementation behind the local re-export shim code/rust/src/qm/campaigns/ravera_dfm.rs; not in this checkout)`
@@ -57,5 +57,5 @@ Lean evaluates one fixed instance by grind (three quartets, three row norms, one
 
 - **Cited Sources**:
   - `dag/derivations/24_dressing_field/ravera_dfm_dossier.md:204-208`
-  - `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean:213-241`
-  - `code/rust/src/ravera_dfm/lib.rs`
+  - `fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean:213-241`
+  - `code/rust/sciences/physics/quantum_physics/field_theory/dressing_field_method/lib.rs`

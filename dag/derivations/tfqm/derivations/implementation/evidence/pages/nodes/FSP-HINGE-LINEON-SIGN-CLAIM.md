@@ -42,13 +42,13 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean`
 
-- file: [fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean](../../../../../../lean4/FoliatedFracton2Gauge.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean](../../../../../../../../fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean)
 - sha256 (`bytes`): `94233fe48aa785080384879d7b92735fd6a03e7f4b90973f853c0a04b41c0bc9`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_tfq-1219_lean_replay.json (FoliatedFracton2Gauge), record TFQ-1219
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_tfq-1219_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_tfq-1219_lean_replay.json) (module `FoliatedFracton2Gauge`): recorded sha256 `94233fe48aa785080384879d7b92735fd6a03e7f4b90973f853c0a04b41c0bc9` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_tfq-1219_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_tfq-1219_lean_replay.json) (module `FoliatedFracton2Gauge`): recorded sha256 `94233fe48aa785080384879d7b92735fd6a03e7f4b90973f853c0a04b41c0bc9` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build FoliatedFracton2Gauge`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -68,9 +68,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Rust: `code/rust/src/fsp/foliated_fracton_lineon.rs`
+### Rust: `code/rust/sciences/physics/quantum_physics/fermion_sign_problem/foliated_fracton_lineon.rs`
 
-- file: [code/rust/src/fsp/foliated_fracton_lineon.rs](../../../../../../code/rust/src/fsp/foliated_fracton_lineon.rs)
+- file: [code/rust/sciences/physics/quantum_physics/fermion_sign_problem/foliated_fracton_lineon.rs](../../../../../../../../code/rust/sciences/physics/quantum_physics/fermion_sign_problem/foliated_fracton_lineon.rs)
 - sha256 (`bytes`): `5b8f5f87c2457c6d89219d61ef5d4ea6530288dff25fae5f5898e746cff69ea6`
 - cited in: node.rust, record TFQ-1219
 - note: no test is cited for this symbol; its crate is tfqm_fsp
@@ -78,7 +78,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Rust: `code/rust/tests/foliated_fracton_lineon_test.rs`
 
-- file: [code/rust/tests/foliated_fracton_lineon_test.rs](../../../../../../code/rust/tests/foliated_fracton_lineon_test.rs)
+- file: [code/rust/tests/foliated_fracton_lineon_test.rs](../../../../../../../../code/rust/tests/foliated_fracton_lineon_test.rs)
 - sha256 (`bytes`): `cf260ce2a81817a2348a91cc5c0caa2b56a292436f129d9a67a4dcf3b0d8f700`
 - cited in: node.rust, record TFQ-1219
 - check: `cd code/rust && cargo test -p theory_of_finite_qm --test foliated_fracton_lineon_test`
@@ -107,7 +107,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1219_fsp_hinge_lineon_sign_claim.md`
 
-- file: [dag/derivations/26_fsp/tfq_1219_fsp_hinge_lineon_sign_claim.md](../../../../../../dag/derivations/26_fsp/tfq_1219_fsp_hinge_lineon_sign_claim.md)
+- file: [dag/derivations/26_fsp/tfq_1219_fsp_hinge_lineon_sign_claim.md](../../../../../../26_fsp/tfq_1219_fsp_hinge_lineon_sign_claim.md)
 - sha256 (`lf-normalised`): `0957153490b95cca91ef806e913ac7ab9aeb112e3d95e2aad8075c7ccfde78c7`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1219

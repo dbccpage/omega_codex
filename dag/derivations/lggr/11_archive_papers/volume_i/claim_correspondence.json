@@ -59,7 +59,7 @@
             "WitnessedDifference.EvaluatorGluingDefect.lggr_triple_delta"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
           ],
           "existing_rust_note": "Source/axiom audit and Lean mutation harness. No independent numerical kernel is named by this DAG node."
@@ -406,7 +406,7 @@
             "WitnessedDifference.PathSum.amp_eq_sum_over_paths"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_path_sum_mutations.rs",
             "code/rust/tests/spine/succession.rs"
           ],
@@ -621,7 +621,7 @@
             "WitnessedDifference.EvaluatorGluingDefect.exactly_one_defect_class"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
           ],
           "existing_rust_note": "Source/axiom audit and Lean mutation harness. No independent numerical kernel is named by this DAG node."
@@ -701,7 +701,7 @@
             "WitnessedDifference.PathSum.sum_add"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_path_sum_mutations.rs",
             "code/rust/tests/spine/succession.rs"
           ],
@@ -923,7 +923,7 @@
             "WitnessedDifference.EvaluatorGluingDefect.cancellation_countermodel"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
           ],
           "existing_rust_note": "Source/axiom audit and Lean mutation harness. No independent numerical kernel is named by this DAG node."
@@ -1045,7 +1045,7 @@
             "WitnessedDifference.EvaluatorGluingDefect.egd_eq_ngd_add_pgd"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
           ],
           "existing_rust_note": "Source/axiom audit and Lean mutation harness. No independent numerical kernel is named by this DAG node."
@@ -1168,7 +1168,7 @@
             "WitnessedDifference.EvaluatorGluingDefect.global_minus_local_eq_sumDelta"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
           ],
           "existing_rust_note": "Source/axiom audit and Lean mutation harness. No independent numerical kernel is named by this DAG node."
@@ -1290,7 +1290,7 @@
             "WitnessedDifference.EvaluatorGluingDefect.global_minus_local_eq_sumDelta"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
           ],
           "existing_rust_note": "Source/axiom audit and Lean mutation harness. No independent numerical kernel is named by this DAG node."
@@ -1412,7 +1412,7 @@
             "WitnessedDifference.EvaluatorGluingDefect.dashboard_local_count_countermodel"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
           ],
           "existing_rust_note": "Source/axiom audit and Lean mutation harness. No independent numerical kernel is named by this DAG node."
@@ -1427,7 +1427,7 @@
             "OmegaCodex.ZeroEquivalence.unary_descends_iff"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/tests/spine/distinction.rs"
           ],
           "existing_rust_note": "Inspect each Rust reference for its actual statement and coverage; a node-level reference does not establish this whole source claim."
@@ -1551,7 +1551,7 @@
             "WitnessedDifference.EvaluatorGluingDefect.delta_eq_zero_iff_zdr"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
           ],
           "existing_rust_note": "Source/axiom audit and Lean mutation harness. No independent numerical kernel is named by this DAG node."
@@ -1672,7 +1672,7 @@
             "WitnessedDifference.EvaluatorGluingDefect.egd_zero_iff_all_zdr"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
           ],
           "existing_rust_note": "Source/axiom audit and Lean mutation harness. No independent numerical kernel is named by this DAG node."
@@ -1792,7 +1792,7 @@
             "WitnessedDifference.EvaluatorGluingDefect.defect_kinds_partition_length"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
           ],
           "existing_rust_note": "Source/axiom audit and Lean mutation harness. No independent numerical kernel is named by this DAG node."
@@ -1911,7 +1911,7 @@
             "WitnessedDifference.EvaluatorGluingDefect.sumDelta_eq_pgd_minus_ngd"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
           ],
           "existing_rust_note": "Source/axiom audit and Lean mutation harness. No independent numerical kernel is named by this DAG node."
@@ -2030,7 +2030,7 @@
             "WitnessedDifference.EvaluatorGluingDefect.dashboard_rates_countermodel"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
           ],
           "existing_rust_note": "Source/axiom audit and Lean mutation harness. No independent numerical kernel is named by this DAG node."
@@ -2150,7 +2150,7 @@
             "WitnessedDifference.EvaluatorGluingDefect.egd_sub_sumDelta"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
           ],
           "existing_rust_note": "Source/axiom audit and Lean mutation harness. No independent numerical kernel is named by this DAG node."
@@ -2269,7 +2269,7 @@
             "WitnessedDifference.EvaluatorGluingDefect.ngd_le_local_passes"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
           ],
           "existing_rust_note": "Source/axiom audit and Lean mutation harness. No independent numerical kernel is named by this DAG node."
@@ -2389,7 +2389,7 @@
             "WitnessedDifference.EvaluatorGluingDefect.kind_eq_iff_delta_eq"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
           ],
           "existing_rust_note": "Source/axiom audit and Lean mutation harness. No independent numerical kernel is named by this DAG node."
@@ -2404,7 +2404,7 @@
             "OmegaCodex.ZeroEquivalence.unaryFactor_mk"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/tests/spine/distinction.rs"
           ],
           "existing_rust_note": "Inspect each Rust reference for its actual statement and coverage; a node-level reference does not establish this whole source claim."
@@ -2529,7 +2529,7 @@
             "WitnessedDifference.EvaluatorGluingDefect.kind_eq_iff_delta_eq"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
           ],
           "existing_rust_note": "Source/axiom audit and Lean mutation harness. No independent numerical kernel is named by this DAG node."
@@ -2660,7 +2660,7 @@
             "WitnessedDifference.EvaluatorGluingDefect.delta_plus_global_determines_local"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
           ],
           "existing_rust_note": "Source/axiom audit and Lean mutation harness. No independent numerical kernel is named by this DAG node."
@@ -2781,7 +2781,7 @@
             "WitnessedDifference.EvaluatorGluingDefect.kind_eq_iff_delta_eq"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
           ],
           "existing_rust_note": "Source/axiom audit and Lean mutation harness. No independent numerical kernel is named by this DAG node."
@@ -2904,7 +2904,7 @@
             "WitnessedDifference.EvaluatorGluingDefect.key4_exact"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
           ],
           "existing_rust_note": "Source/axiom audit and Lean mutation harness. No independent numerical kernel is named by this DAG node."
@@ -3031,7 +3031,7 @@
             "OmegaCodex.ZeroEquivalence.classOf_eq_iff_zeroRel"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/tests/spine/distinction.rs"
           ],
           "existing_rust_note": "Inspect each Rust reference for its actual statement and coverage; a node-level reference does not establish this whole source claim."
@@ -3154,7 +3154,7 @@
             "WitnessedDifference.EvaluatorGluingDefect.failures_eq_ngd_add_lrgr"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
           ],
           "existing_rust_note": "Source/axiom audit and Lean mutation harness. No independent numerical kernel is named by this DAG node."
@@ -4246,7 +4246,7 @@
             "WitnessedDifference.PathSum.sum_mul"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_path_sum_mutations.rs",
             "code/rust/tests/spine/succession.rs"
           ],
@@ -4376,7 +4376,7 @@
             "WitnessedDifference.EvaluatorGluingDefect.cancellation_countermodel"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
           ],
           "existing_rust_note": "Source/axiom audit and Lean mutation harness. No independent numerical kernel is named by this DAG node."
@@ -4470,7 +4470,7 @@
             "WitnessedDifference.EvaluatorGluingDefect.ngd_lt_failures_iff_lrgr"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
           ],
           "existing_rust_note": "Source/axiom audit and Lean mutation harness. No independent numerical kernel is named by this DAG node."
@@ -4554,7 +4554,7 @@
             "WitnessedDifference.EvaluatorGluingDefect.failures_eq_ngd_add_lrgr"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
           ],
           "existing_rust_note": "Source/axiom audit and Lean mutation harness. No independent numerical kernel is named by this DAG node."
@@ -4627,7 +4627,7 @@
             "WitnessedDifference.EvaluatorGluingDefect.egd_eq_ngd_add_pgd"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
           ],
           "existing_rust_note": "Source/axiom audit and Lean mutation harness. No independent numerical kernel is named by this DAG node."
@@ -4979,7 +4979,7 @@
             "WitnessedDifference.FiberMinimaxAcceptor.no_exact_evaluator_of_collision"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_fiber_minimax_acceptor_mutations.rs",
             "code/rust/tests/spine/information.rs"
           ],
@@ -5125,7 +5125,7 @@
             "WitnessedDifference.EvaluatorGluingDefect.locally_green_class_transport"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
           ],
           "existing_rust_note": "Source/axiom audit and Lean mutation harness. No independent numerical kernel is named by this DAG node."
@@ -5203,7 +5203,7 @@
             "WitnessedDifference.EvaluatorGluingDefect.green_mixed_forces_negative_defect"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
           ],
           "existing_rust_note": "Source/axiom audit and Lean mutation harness. No independent numerical kernel is named by this DAG node."
@@ -5284,7 +5284,7 @@
             "WitnessedDifference.EvaluatorGluingDefect.green_mixed_strict_pass_gap"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"
           ],
           "existing_rust_note": "Source/axiom audit and Lean mutation harness. No independent numerical kernel is named by this DAG node."
@@ -5429,7 +5429,7 @@
             "OmegaCodex.ZeroEquivalence.unaryFactor_mk"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/tests/spine/distinction.rs"
           ],
           "existing_rust_note": "Inspect each Rust reference for its actual statement and coverage; a node-level reference does not establish this whole source claim."
@@ -5511,7 +5511,7 @@
             "OmegaCodex.ZeroEquivalence.unary_no_factor_of_witness"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/tests/spine/distinction.rs"
           ],
           "existing_rust_note": "Inspect each Rust reference for its actual statement and coverage; a node-level reference does not establish this whole source claim."
@@ -5585,7 +5585,7 @@
             "WitnessedDifference.PathSum.amp_eq_sum_over_paths"
           ],
           "current_rust_references": [
-            "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+            "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
             "code/rust/checks/checks_g09/tests/test_path_sum_mutations.rs",
             "code/rust/tests/spine/succession.rs"
           ],

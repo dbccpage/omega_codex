@@ -2,7 +2,7 @@
 
 The Lean module `Computation.TMClassCorrespondence` is unchanged. It imports `Computation.TMSequencing` for the ready configuration. The receipt allows only `propext` and `Quot.sound`. This census uses the same eight-state `fstMachine` and the same `TuringRewriting.step` as DER-16222. It does not build a second machine. The cells are bits or blank, and the step count is an integer, not a float.
 
-The Rust census is `code/rust/src/spine/succession/tm_class_correspondence.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
+The Rust census is `code/rust/math/information_theory/succession/tm_class_correspondence.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
 
 - Task: check `ready_output` on every word of length 0 through 6 and every left and right pad from 0 through 3. On every word of length 0 through 4, run `fstMachine` from the unpadded ready configuration and from every left and right pad in 0 through 2, at budget \(3|w|+1\). Each run halts, the transition count is at most that budget, and every padded run has the same output word and the same transition count as the unpadded run. On the 127 unpadded words of length 0 through 6, record whether the output equals the one-bit list true, and record that the observed count is at most \(3(|w|+1)\). Comparison class: those words and those pads of this one machine. A word of length 7 is not a row. A pad of 4 is not a row. A second machine is not a row. Cost: the transition count \(k\) against \(3|w|+1\) on the runs, and against \(3(|w|+1)\) on the recorded table. Neither bound is a minimum over machines. The table does not place a language in P or NP.
 

@@ -15,7 +15,7 @@ lean_module: "ProjectionObstruction.Presheaf.SheafContextuality"
 lean_theorems:
   - "ProjectionObstruction.Presheaf.pr_box_chsh_parameter"
   - "ProjectionObstruction.Presheaf.pr_box_violates_classical_bound"
-rust_oracle: "code/rust/src/po/core_types.rs"
+rust_oracle: "code/rust/po/core_types.rs"
 test_tiers:
   unit: "code/rust/tests/port/po/unit.rs"
   integration: "code/rust/tests/port/po/integration.rs"
@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `03_finite_obstruction` | **Status**: `PROVED_LEAN`  
 > **UUID**: `ba87bc4e-f2e3-5f5a-8b3c-953429f7b752`  
 > **Parent Derivation(s)**: TFQ-0600  
-> **Lean 4 Correspondence**: `ProjectionObstruction.Presheaf.SheafContextuality` (`lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean`)  
+> **Lean 4 Correspondence**: `ProjectionObstruction.Presheaf.SheafContextuality` (`../../../fm/lean/Math/ProjectionObstruction/Presheaf/SheafContextuality.lean`)  
 > **Python Mechanization**: `code/python/src/po/core.py` (`solve_exact_l1_lp`)  
 
 ---
@@ -60,7 +60,7 @@ Establish the minimax separation between vanishing local defect and positive glo
 
 ### 2.1 Lean 4 Module
 - **Module**: `ProjectionObstruction.Presheaf.SheafContextuality`
-- **Source File**: `lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean`
+- **Source File**: `../../../fm/lean/Math/ProjectionObstruction/Presheaf/SheafContextuality.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `ProjectionObstruction.Presheaf.pr_box_chsh_parameter`

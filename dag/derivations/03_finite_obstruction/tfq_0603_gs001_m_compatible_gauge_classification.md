@@ -15,7 +15,7 @@ lean_module: "ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1"
 lean_theorems:
   - "ProjectionObstruction.GaugeRigidity.ce2_weighted_l1_not_uniform"
   - "ProjectionObstruction.GaugeRigidity.ce3_cross_edge_coupling_not_edge_local"
-rust_oracle: "code/rust/src/gauge_selection/gs001_m_compatible.rs"
+rust_oracle: "code/rust/sciences/physics/quantum_physics/foundations/gauge_selection/gs001_m_compatible.rs"
 test_tiers:
   unit: "code/rust/tests/port/po/unit.rs"
   integration: "code/rust/tests/port/po/integration.rs"
@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `03_finite_obstruction` | **Status**: `PROVED_LEAN`  
 > **UUID**: `50138024-010a-52be-9fb5-dcec5689dc2f`  
 > **Parent Derivation(s)**: TFQ-0602  
-> **Lean 4 Correspondence**: `ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1` (`lean4/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean`)  
+> **Lean 4 Correspondence**: `ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1` (`../../../fm/lean/Math/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean`)  
 > **Python Mechanization**: `code/python/src/gauge_selection/gs001_m_compatible.py` (`classify_m_compatible_gauge`)  
 
 ---
@@ -60,7 +60,7 @@ Classify M-compatible gauges and derive uniform l1 selection under transitive sy
 
 ### 2.1 Lean 4 Module
 - **Module**: `ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1`
-- **Source File**: `lean4/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean`
+- **Source File**: `../../../fm/lean/Math/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `ProjectionObstruction.GaugeRigidity.ce2_weighted_l1_not_uniform`

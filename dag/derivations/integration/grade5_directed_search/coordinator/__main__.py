@@ -30,7 +30,7 @@ from .state import (
 )
 from .stream_journal import inspect_stream
 
-DEFAULT_INDEX = GRAPH.parent / "campaign_evidence/index.json"
+DEFAULT_INDEX = GRAPH.parent / "../campaign_evidence/index.json"
 
 
 def parser():

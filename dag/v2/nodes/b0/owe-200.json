@@ -9,13 +9,13 @@
     {
       "content_sha256": "9e71449f8fb77f72e86b462860e8651a2da5eba7868f9bae4626b47971f2133a",
       "kind": "local_disk",
-      "path": "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/registration.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "93e2eddd04ffec3d251c38c3e0f90f590ab82ac0779437b53427e27049dab8e8",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/owe_200_README.md",
+      "path": "dag/derivations/01_pregenesis/owe_200_readme.md",
       "role": "document_reference"
     },
     {
@@ -39,85 +39,85 @@
     {
       "content_sha256": "99971d5b8aed41f3914d466325efde8d9c586a508f87c87ebec3514a7369fcaf",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/owe_200_corrected_host_README.md",
+      "path": "dag/derivations/01_pregenesis/owe_200_corrected_host_readme.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "9877c929f27533c72533f27fa99e0b3b5d34bc2676590f6d0e6089f094b6aa19",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/owe_200_record_projection_README.md",
+      "path": "dag/derivations/01_pregenesis/owe_200_record_projection_readme.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "7aea088a22658add55024432bf220308a2c314b37ed81b25e933c7cb588463e9",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/owe_200_checked_environment_README.md",
+      "path": "dag/derivations/01_pregenesis/owe_200_checked_environment_readme.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "f040ec3f1d34215ceb983d203f71f9eed54c60e6d539c136b0de7b9cd2440cf7",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/owe_200_indexed_w_README.md",
+      "path": "dag/derivations/01_pregenesis/owe_200_indexed_w_readme.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "3464336290b3322be757a9554f579a5a3f108ec5dfe6db21ebe0351862e5cd29",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/owe_200_tracked_quotient_README.md",
+      "path": "dag/derivations/01_pregenesis/owe_200_tracked_quotient_readme.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "e2485a91f900efaa99dcfccd766834642dc1f2a3243ebd251b5fc29c6c20a83d",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/owe_200_core_soundness_README.md",
+      "path": "dag/derivations/01_pregenesis/owe_200_core_soundness_readme.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "593851a23916d2e268adf2e7d0f652cc3f41caef72eddb179824fabf1871d9ff",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/owe_200_fork_soundness_README.md",
+      "path": "dag/derivations/01_pregenesis/owe_200_fork_soundness_readme.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "61b2c040ccfe386473f147e3d7b70a6a9f8e858e9595dc77a4f68589e0b38599",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/owe_200_fork_primitives_README.md",
+      "path": "dag/derivations/01_pregenesis/owe_200_fork_primitives_readme.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "75d4db016addd9b695cd08c32533788ad4f82fe41037e6639a84f655b7e0aade",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/owe_200_fork_quotients_README.md",
+      "path": "dag/derivations/01_pregenesis/owe_200_fork_quotients_readme.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "2e5c1d826ccd3c2ad0470b0b5099992605cc38d8970f877fc1e2e8ad21ed57de",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/owe_200_fork_lists_README.md",
+      "path": "dag/derivations/01_pregenesis/owe_200_fork_lists_readme.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "df3aea5612f461609b4019f030cda693a4b1f6c03ebe01d5384f9928150a98ce",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/owe_200_internal_selection_README.md",
+      "path": "dag/derivations/01_pregenesis/owe_200_internal_selection_readme.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "c544f395d8b2a26ff6f15702dfdd16cfb782bde11d907397ea88277b0135c116",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/owe_200_internal_selection_NATIVE_REPLAY.md",
+      "path": "dag/derivations/01_pregenesis/owe_200_internal_selection_native_replay.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "2d730d4ba7429992ad0b4e61de3401655096ac09a7c1ae06864dce5a4c64b96e",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/owe_200_constructor_rules_README.md",
+      "path": "dag/derivations/01_pregenesis/owe_200_constructor_rules_readme.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "09a19fea65113bd0138df379e2b4ac72635e0073acbb1429d182017f60095361",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/owe_200_nested_recursors_README.md",
+      "path": "dag/derivations/01_pregenesis/owe_200_nested_recursors_readme.md",
       "role": "document_reference"
     }
   ],

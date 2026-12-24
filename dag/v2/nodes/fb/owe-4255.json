@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24255. Recovered claim (low value): netlist_matches: Lean function generated from the TSV netlist equals bits(network h u) for all h,u, by rfl Read in dag/derivations/integration/omega_products_2026-11-13/s4/THEOREMS.md (sha256 7e301af9cfbc), Generated TSV equality. A check exists (generated in code/rust/src/atpu/atpu_c5/tests/lean.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-24255. Recovered claim (low value): netlist_matches: Lean function generated from the TSV netlist equals bits(network h u) for all h,u, by rfl Read in dag/derivations/integration/omega_products_2026-11-13/s4/THEOREMS.md (sha256 7e301af9cfbc), Generated TSV equality. A check exists (generated in code/rust/atpu/atpu_c5/tests/lean.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "ab2b385b8a5ce8b85edb78af7d41449c13f76011776883a5cc5b68c16085ba84",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

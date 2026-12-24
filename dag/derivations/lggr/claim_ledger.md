@@ -1152,7 +1152,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/papers/005_local_green_global_red_lggr/010_lggr_i_evaluated_path_kernels/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/ANA-090-LGGR-I/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -1174,7 +1174,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/papers/005_local_green_global_red_lggr/020_lggr_ii_organizational_gluing/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/ANA-091-LGGR-II/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -1196,7 +1196,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/papers/005_local_green_global_red_lggr/030_lggr_iii_epk_gtla_overlay/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/ANA-092-LGGR-III/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -1218,7 +1218,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/papers/005_local_green_global_red_lggr/040_lggr_iv_finite_presentations_completion_relative/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/ANA-093-LGGR-IV/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -1240,7 +1240,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/papers/005_local_green_global_red_lggr/050_lggr_v_local_green_global_red/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/ANA-094-LGGR-V/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -1262,7 +1262,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/papers/005_local_green_global_red_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/ANA-095-LGGR-VI/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -1284,7 +1284,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/papers/005_local_green_global_red_lggr/070_lggr_vii_projection_residuals_and_witness_composition/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/ANA-096-LGGR-VII/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -1306,7 +1306,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/papers/005_local_green_global_red_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/ANA-097-LGGR-VIII/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -1328,7 +1328,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/papers/002_finite_obstruction_calculus/090_representation_abundance_is_not_physical_authority/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/ANA-007-FIN-OBS-CALC/007_representation_abundance_is_not_physical_authority/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -1350,7 +1350,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/papers/002_finite_obstruction_calculus/100_role_non_impersonation_and_authority_preservation/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/ANA-007-FIN-OBS-CALC/008_role_non_impersonation_and_authority_preservation/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -1394,7 +1394,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/papers/002_finite_obstruction_calculus/120_operator_lifts_trace_metrics_and_representation_limits/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/ANA-007-FIN-OBS-CALC/010_operator_lifts_trace_metrics_and_representation_limits/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -1416,7 +1416,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/papers/002_finite_obstruction_calculus/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/ANA-007-FIN-OBS-CALC/011_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -1438,7 +1438,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/papers/002_finite_obstruction_calculus/140_observer_robust_control_of_obstruction_diagnostics/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/ANA-007-FIN-OBS-CALC/012_observer_robust_control_of_obstruction_diagnostics/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -1460,7 +1460,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/papers/002_finite_obstruction_calculus/150_operator_proposal_layer_for_finite_l1_obstruction_systems/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/ANA-007-FIN-OBS-CALC/013_operator_proposal_layer_for_finite_l1_obstruction_systems/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -1482,7 +1482,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/papers/002_finite_obstruction_calculus/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/ANA-007-FIN-OBS-CALC/014_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -1504,7 +1504,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/papers/002_finite_obstruction_calculus/170_finite_authority_and_non_terminal_computation/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/ANA-007-FIN-OBS-CALC/015_finite_authority_and_non_terminal_computation/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -1526,7 +1526,7 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/papers/002_finite_obstruction_calculus/180_the_anomalon_boundary/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/ANA-007-FIN-OBS-CALC/016_the_anomalon_boundary/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.
 
@@ -1548,6 +1548,6 @@ Every claim assigned primarily to `dag/derivations/lggr/` is documented below wi
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/papers/002_finite_obstruction_calculus/190_authority_firewall_and_verification_limits/README.md`
+  - **Dossier / source references**: `dag/derivations/lggr/der_16001_lggr_atlas_integration.md`, `atlas/ANA-007-FIN-OBS-CALC/017_authority_firewall_and_verification_limits/README.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Quarantined historical/empirical record (`bucket: OWED`, `status_detail: ARCHIVED_UNREPLAYED_PAPER`). Remains unverified in the active proof kernel until clean-room mathematical extraction, Lean 4.33.0 formalization, and deterministic Rust replay are completed.

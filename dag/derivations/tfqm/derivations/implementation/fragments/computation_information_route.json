@@ -435,7 +435,7 @@
         "dag/derivations/11_finite_qm_dynamics/dynamics_hamilton_noether.md#classical-hamilton-and-noether"
       ],
       "lean": [
-        "fm/lean/FiniteQM.lean::FiniteQM.classical_hamilton_free_flow_and_noether_momentum_conservation"
+        "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean::FiniteQM.classical_hamilton_free_flow_and_noether_momentum_conservation"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/discrete_dynamics.rs::verify",
@@ -464,8 +464,8 @@
         "dag/derivations/11_finite_qm_dynamics/dynamics_hamilton_noether.md#algebraic-hamiltonian"
       ],
       "lean": [
-        "fm/lean/FiniteQM.lean::FiniteQM.algebraic_commutator_derivation_leibniz_and_scalar_gauge",
-        "fm/lean/FiniteQM.lean::FiniteQM.weyl_heisenberg_finite_trace_obstruction"
+        "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean::FiniteQM.algebraic_commutator_derivation_leibniz_and_scalar_gauge",
+        "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean::FiniteQM.weyl_heisenberg_finite_trace_obstruction"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/heisenberg_unique.rs::check_schroedinger_representation_law",
@@ -1237,15 +1237,15 @@
         "dag/derivations/11_finite_qm_dynamics/dynamics_hamilton_noether.md#classical-hamilton-and-noether"
       ],
       "python": [
-        "code/rust/src/finite_probability/dynamics_exact.rs::evaluate",
-        "code/rust/src/finite_probability/dynamics_exact.rs::dynamics_path"
+        "code/rust/math/finite_probability/dynamics_exact.rs::evaluate",
+        "code/rust/math/finite_probability/dynamics_exact.rs::dynamics_path"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/discrete_dynamics.rs::verify",
         "code/rust/src/qm/dag_witnesses.rs::verify_ds_qm_dynamics_structure_and_majorana_witness"
       ],
       "lean4": [
-        "fm/lean/FiniteQM.lean::FiniteQM.classical_hamilton_free_flow_and_noether_momentum_conservation"
+        "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean::FiniteQM.classical_hamilton_free_flow_and_noether_momentum_conservation"
       ]
     },
     {
@@ -1269,16 +1269,16 @@
         "dag/derivations/11_finite_qm_dynamics/dynamics_hamilton_noether.md#algebraic-hamiltonian"
       ],
       "python": [
-        "code/rust/src/finite_probability/dynamics_exact.rs::evaluate",
-        "code/rust/src/finite_probability/dynamics_exact.rs::dynamics_path"
+        "code/rust/math/finite_probability/dynamics_exact.rs::evaluate",
+        "code/rust/math/finite_probability/dynamics_exact.rs::dynamics_path"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/heisenberg_unique.rs::check_schroedinger_representation_law",
         "code/rust/src/qm/dag_witnesses.rs::verify_tranche3_emergence_dynamics_heisenberg_and_qec_witness"
       ],
       "lean4": [
-        "fm/lean/FiniteQM.lean::FiniteQM.algebraic_commutator_derivation_leibniz_and_scalar_gauge",
-        "fm/lean/FiniteQM.lean::FiniteQM.weyl_heisenberg_finite_trace_obstruction"
+        "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean::FiniteQM.algebraic_commutator_derivation_leibniz_and_scalar_gauge",
+        "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean::FiniteQM.weyl_heisenberg_finite_trace_obstruction"
       ]
     },
     {

@@ -77,7 +77,7 @@ def test_stage_proof_book_keeps_coverage_and_index_link(tmp_path: Path):
     (tmp_path / "dag/derivation_dag.json").write_text(json.dumps({"nodes": list(nodes.values())}), encoding="utf-8")
 
     assert covered_ids(tmp_path, nodes) == {"GENESIS"}
-    assert "../dag/derivations/02_genesis/genesis_proofs.md#quotient-barrier" in render_index(tmp_path)
+    assert "../../../../02_genesis/genesis_proofs.md#quotient-barrier" in render_index(tmp_path)
 
 
 def test_heading_anchor():

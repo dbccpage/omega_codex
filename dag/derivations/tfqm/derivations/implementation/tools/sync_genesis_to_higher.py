@@ -248,7 +248,7 @@ def generated_files(root: Path) -> dict[Path, bytes]:
                 'priced-import language. An imported assumption is not a result of this repository. A gap route '
                 'marks a link that no source derives. The limit node states Gödel-Rosser and Tarski under hypotheses '
                 'that do not mention the unfinished language; its route is reading order. See the '
-                '[branch fragment](implementation/fragments/genesis_to_higher.json).\n')
+                '[branch fragment](../fragments/genesis_to_higher.json).\n')
     section += f'\n### {STAGE} ({len(records)} derivations)\n\n'
     section += '| ID | Name | Status | Parent | DAG node |\n|---|---|---|---|---|\n'
     for r in records:

@@ -51,7 +51,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1215_fsp_cdt_foliation_positivity.md`
 
-- file: [dag/derivations/26_fsp/tfq_1215_fsp_cdt_foliation_positivity.md](../../../../../../dag/derivations/26_fsp/tfq_1215_fsp_cdt_foliation_positivity.md)
+- file: [dag/derivations/26_fsp/tfq_1215_fsp_cdt_foliation_positivity.md](../../../../../../26_fsp/tfq_1215_fsp_cdt_foliation_positivity.md)
 - sha256 (`lf-normalised`): `aeb45061854c552546d7e155884dba0c0af7ca0e1ee7357615290a2468a0b668`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1215

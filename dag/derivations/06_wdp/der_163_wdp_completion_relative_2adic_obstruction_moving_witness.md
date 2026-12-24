@@ -36,7 +36,7 @@ lean_theorems:
   - "small_descent_stage_one"
   - "all_stages_collide_not_descent"
   - "incomplete_list_needs_complete"
-rust_oracle: "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+rust_oracle: "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
 test_tiers:
   unit: null
   integration: "code/rust/checks/checks_g02/tests/test_lean_receipts.rs"
@@ -52,7 +52,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 **Reading for presentations.** Here a thing is presented stage by stage: each stage map sends a state to a natural-number code, a coarser presentation of it. The node states two things about such stagewise presentations. First, a test for when one stage is enough: for a complete list of states, a defect `D` can be read from the stage code exactly when no two listed states share a code and differ in `D`; and `D` can be read from no stage exactly when every stage has such a colliding pair, so the witness of failure moves with the stage. Second, an example where every stage agrees and the whole does not: the thread `x n` solves `3 z + 1 = 0` modulo `2^n` at every stage and consecutive stages are compatible, yet no integer solves all stages. So stagewise sameness, or stagewise solvability, does not decide the matter on the original carrier. The object on which the compatible stages would name one solution, the 2-adic limit, is not constructed here; that completion is the unpaid price.
 
 ### 1.1 Context & Scope
-This derivation manuscript records the formal statement, the Lean 4.33.0 correspondence, the executable checks and the falsification boundary for node `DER-163` (`LGGR-COMPLETION-RELATIVE-2ADIC-OBSTRUCTION-MOVING-WITNESS`), stage `06_wdp`, DAG layer `3_FINITE_OBSTRUCTION_AND_GAUGE`, bucket `DERIVED`, status detail `LEAN4_AND_PYTHON_VERIFIED`. It belongs to rung 5 (Presentation) of `docs/codex_spine.md`. The module has no imports. `RefinementFactorization.separated_fiber_refutes_factorization` (TFQ-0645) is the one-stage form of the collision direction; the Lean header says it is cited, not imported.
+This derivation manuscript records the formal statement, the Lean 4.33.0 correspondence, the executable checks and the falsification boundary for node `DER-163` (`LGGR-COMPLETION-RELATIVE-2ADIC-OBSTRUCTION-MOVING-WITNESS`), stage `06_wdp`, DAG layer `3_FINITE_OBSTRUCTION_AND_GAUGE`, bucket `DERIVED`, status detail `LEAN4_AND_PYTHON_VERIFIED`. It belongs to rung 5 (Presentation) of `../08_spine/codex_spine.md`. The module has no imports. `RefinementFactorization.separated_fiber_refutes_factorization` (TFQ-0645) is the one-stage form of the collision direction; the Lean header says it is cited, not imported.
 
 ### 1.2 Formal Mathematical Statement
 The node statement, as recorded in `dag/derivation_dag.json`:
@@ -65,7 +65,7 @@ The node statement, as recorded in `dag/derivation_dag.json`:
 - **Carrier Domain**: `Int` for the thread; arbitrary `X Y : Type` with a complete list of `X` for the descent statements; `Fin 4` with `finStates`, and `Nat` with the list `[0]`, for the fixtures.
 
 ### 1.4 Governing Obligation
-Keep the 22 theorems of `WitnessedDifference.CompletionRelativeObstruction` (`fm/lean/Math/WitnessedDifference/CompletionRelativeObstruction.lean`) checked by `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` against the receipt `dag/derivations/06_wdp/evidence/lean_receipts/wdp_completion_relative_obstruction_verification.json`, with every axiom dependency inside the receipt's allowed set (`Quot.sound`, `propext`), no `sorry` and no `Classical.choice`.
+Keep the 22 theorems of `WitnessedDifference.CompletionRelativeObstruction` (`fm/lean/Math/WitnessedDifference/CompletionRelativeObstruction.lean`) checked by `code/rust/checks/checks_g02/bin/check_primitive_difference.rs` against the receipt `dag/derivations/06_wdp/evidence/lean_receipts/wdp_completion_relative_obstruction_verification.json`, with every axiom dependency inside the receipt's allowed set (`Quot.sound`, `propext`), no `sorry` and no `Classical.choice`.
 
 ### 1.5 Claim Hygiene Scope
 - **Kind of claim**: Structural obstruction, as named in the Lean header and the node statement: every finite stage is solvable and the stage solutions are compatible, yet no single integer solves all stages; and a defect descends through no stage exactly when every stage has a collision. The header states that the module is not a statement about the 2-adic limit, not an operational specification and not a performed witnessing.
@@ -146,7 +146,7 @@ The receipt `dag/derivations/06_wdp/evidence/lean_receipts/wdp_completion_relati
 ## §3. Computational Complexity / Mechanics
 
 ### 3.1 Implementation
-- **Primary Rust Oracle / Check Program**: `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` (builds the scoped Lean module and takes the census of each theorem's axiom dependencies; it is the first entry of this node's `python_checks`)
+- **Primary Rust Oracle / Check Program**: `code/rust/checks/checks_g02/bin/check_primitive_difference.rs` (builds the scoped Lean module and takes the census of each theorem's axiom dependencies; it is the first entry of this node's `python_checks`)
 - **Second registered check**: `code/rust/checks/checks_g09/tests/test_completion_relative_obstruction_mutations.rs` (statement mutations of the Lean source that must fail to compile; gated by `OMEGA_TEST_LEAN_MUTATIONS=1`)
 - **Rust Kernel Workspace**: none bound to this node in the DAG record.
 - **Separate model of the mathematics**: the Rust kernels listed in the node's `artifacts.rust_modules` (finite checks only); the two checks above act on the Lean source.
@@ -172,7 +172,7 @@ The node would be falsified by a Lean core derivation of `False` from the stated
 
 ### 4.3 Test Suite Integration
 - **Unit Tier**: none bound to this node.
-- **Integration Tier**: `code/rust/checks/checks_g02/tests/test_lean_receipts.rs` (every registered receipt matches its Lean source hash and schema; this module is registered in `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs`).
+- **Integration Tier**: `code/rust/checks/checks_g02/tests/test_lean_receipts.rs` (every registered receipt matches its Lean source hash and schema; this module is registered in `code/rust/checks/checks_g02/bin/check_primitive_difference.rs`).
 - **End-to-End Tier**: none bound to this node.
 - **Mutation Tier**: `code/rust/checks/checks_g09/tests/test_completion_relative_obstruction_mutations.rs`
 

@@ -16,7 +16,7 @@ lean_module: "ProjectionObstruction.DualWitness.WeakDuality"
 lean_theorems:
   - "ProjectionObstruction.DualWitness.weak_duality_bound"
   - "ProjectionObstruction.DualWitness.duality_gap_nonnegative"
-rust_oracle: "code/rust/src/po/simplicial.rs"
+rust_oracle: "code/rust/po/simplicial.rs"
 test_tiers:
   unit: "code/rust/tests/port/po/unit.rs"
   integration: "code/rust/tests/port/po/integration.rs"

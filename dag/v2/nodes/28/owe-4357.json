@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24357. Recovered claim (low value): Executable replay of each of the 8 fidelity clauses and of their conjunction is exactly equivalent to the Prop meaning (replay_fidelity_clause_iff, replay_all_eight_fidelity_iff) Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/FidelityAdequacy.lean (sha256 7aafb24c0876), lines 95-150. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-24357. Recovered claim (low value): Executable replay of each of the 8 fidelity clauses and of their conjunction is exactly equivalent to the Prop meaning (replay_fidelity_clause_iff, replay_all_eight_fidelity_iff) Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/FidelityAdequacy.lean (sha256 7aafb24c0876), lines 95-150. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "cf4b29faccf971c5c9e8d7e5b154fd1e99b535b47a897df293cedf4473e7c9e8",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

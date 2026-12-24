@@ -11,7 +11,7 @@ Stage 8 registration on Rung `R4` (`DER-14800`, `DER-14801`) and Rung `R7` (`DER
 | `DER-14802` | `R7` | [`fm/lean/WitnessedDifference/UnaryCheckConverse.lean`](../../../lean4/WitnessedDifference/UnaryCheckConverse.lean) (`WitnessedDifference.UnaryCheckConverse`) | 23 | [`evidence/wdp_unary_check_converse_verification.json`](evidence/wdp_unary_check_converse_verification.json) | `S0_lean_core_host` (`OWE-01`) |
 
 Companion Rust replay and mutation suites in `omega_codex`:
-- [`code/rust/src/spine/information/reasoning_gates_stage8.rs`](../../../code/rust/src/spine/information/reasoning_gates_stage8.rs) (integer-only kernel replay with `100%` checked arithmetic and SHA-256-bound refusal receipts)
+- [`code/rust/math/information_theory/information/reasoning_gates_stage8.rs`](../../../code/rust/math/information_theory/information/reasoning_gates_stage8.rs) (integer-only kernel replay with `100%` checked arithmetic and SHA-256-bound refusal receipts)
 - [`code/rust/checks/checks_g07/tests/test_reasoning_gates_stage8.rs`](../../../code/rust/checks/checks_g07/tests/test_reasoning_gates_stage8.rs) (`6` integration tests)
 - [`code/rust/checks/checks_g09/tests/test_reasoning_gates_stage8_mutations.rs`](../../../code/rust/checks/checks_g09/tests/test_reasoning_gates_stage8_mutations.rs) (`12` killed statement mutations `M01..M12`)
 

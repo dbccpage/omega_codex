@@ -39,7 +39,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (medium value): (2,1) is the componentwise Pareto minimum on R2L/R2F, so lexicographic order is redundant there (scope restricted per F7) Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_unrecognised_forcing.md (sha256 c99b784892ae), Pareto. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (medium value): (2,1) is the componentwise Pareto minimum on R2L/R2F, so lexicographic order is redundant there (scope restricted per F7) Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_5_unrecognised_forcing.md (sha256 c99b784892ae), Pareto. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "64163222216bd4a21255fcf6ced666eb233fd9b60c1e7e0c4783d3a0f5c8d389",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

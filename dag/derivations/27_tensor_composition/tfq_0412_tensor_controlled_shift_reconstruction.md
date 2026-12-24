@@ -140,7 +140,7 @@ The state-coordinate, reachability and cone proof is now checked in Lean:
 
 - [TensorCoordinates](../../../lean4/TensorCoordinates.lean): the constructed,
   unique tomography equivalence and product-process calibration.
-- [TensorSchmidt](../../../lean4/TensorSchmidt.lean): complete orthonormal
+- [TensorSchmidt](../../../fm/lean/Math/Tensor/TensorSchmidt.lean): complete orthonormal
   Schmidt bases, with nonzero images normalized and the remaining basis vectors
   supplied by orthonormal extension. Zero coefficients are handled explicitly.
 - [TensorReachability](../../../lean4/TensorReachability.lean): rectangular
@@ -170,8 +170,8 @@ construction. See the
 [state formalization receipt](../evidence/lean_receipts/tensor_formalization_validation.json)
 and [measurement receipt](../evidence/lean_receipts/tensor_measurement_validation.json).
 
-The [exact Python witnesses](../../../code/rust/src/tfqm_tensor_composition/lib.rs) and
-[tests](../../../code/rust/src/tfqm_tensor_composition/tests/witnesses.rs) verify finite
+The [exact Python witnesses](../../../code/rust/sciences/physics/quantum_physics/states/tensor_composition/lib.rs) and
+[tests](../../../code/rust/sciences/physics/quantum_physics/states/tensor_composition/tests/witnesses.rs) verify finite
 projector bases, rectangular-dimension shift gates, coherent preparation,
 min/max separation, and two calibration mutations. They do not compute a
 general SVD or replace the proof. Local complex QM, L,P,T,C,E, and their origin

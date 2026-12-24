@@ -15,7 +15,7 @@ lean_module: "ProjectionObstruction.Factorization.AuthorizationBoundary"
 lean_theorems:
   - "ProjectionObstruction.Factorization.extra_recovers_negative"
   - "ProjectionObstruction.Factorization.negative_model"
-rust_oracle: "code/rust/src/po/receipts.rs"
+rust_oracle: "code/rust/po/receipts.rs"
 test_tiers:
   unit: "code/rust/tests/port/po/unit.rs"
   integration: "code/rust/tests/port/po/integration.rs"
@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `03_finite_obstruction` | **Status**: `OPEN_OBLIGATION`  
 > **UUID**: `254c02f6-a6c9-5ecc-acfb-53d7b4318187`  
 > **Parent Derivation(s)**: TFQ-0324  
-> **Lean 4 Correspondence**: `ProjectionObstruction.Factorization.AuthorizationBoundary` (`lean4/ProjectionObstruction/Factorization/AuthorizationBoundary.lean`)  
+> **Lean 4 Correspondence**: `ProjectionObstruction.Factorization.AuthorizationBoundary` (`../../../fm/lean/Math/ProjectionObstruction/Factorization/AuthorizationBoundary.lean`)  
 > **Python Mechanization**: `code/python/src/po/receipts.py` (`verify_lean_receipt_file`)  
 
 ---
@@ -60,7 +60,7 @@ Do not treat the Primitive Difference walk as identical to Paper PO-000.
 
 ### 2.1 Lean 4 Module
 - **Module**: `ProjectionObstruction.Factorization.AuthorizationBoundary`
-- **Source File**: `lean4/ProjectionObstruction/Factorization/AuthorizationBoundary.lean`
+- **Source File**: `../../../fm/lean/Math/ProjectionObstruction/Factorization/AuthorizationBoundary.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `ProjectionObstruction.Factorization.extra_recovers_negative`

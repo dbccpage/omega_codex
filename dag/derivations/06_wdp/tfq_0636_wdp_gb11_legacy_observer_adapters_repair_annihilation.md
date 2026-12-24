@@ -16,7 +16,7 @@ lean_module: "WitnessedDifference.LegacyObserverAdapters"
 lean_theorems:
   - "WitnessedDifference.LegacyObserverAdapters.repair_invariance_iff_annihilates"
   - "WitnessedDifference.LegacyObserverAdapters.erased_packets_identical"
-rust_oracle: "code/rust/src/wdp_genesis_bridges/legacy_adapters.rs"
+rust_oracle: "code/rust/wdp/genesis_bridges/legacy_adapters.rs"
 test_tiers:
   unit: "code/rust/tests/port/genesis_bridges.rs"
   integration: "code/rust/tests/port/genesis_bridges.rs"

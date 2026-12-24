@@ -42,7 +42,7 @@ def strip_suffix(text):
 
 def generated_files(root: Path):
     folder = root / 'dag'
-    fragment = json.loads((folder / 'derivations/implementation/fragments/application_branches.json').read_text(encoding='utf-8'))
+    fragment = json.loads((folder / '../fragments/application_branches.json').read_text(encoding='utf-8'))
     nodes, routes, records = (fragment[k] for k in ('nodes', 'routes', 'records'))
     ids = {n['id'] for n in nodes}
     record_ids = {r['id'] for r in records}
@@ -165,8 +165,8 @@ def _render_application_index(folder, fragment, records, paper_paths):
     index = strip_suffix(readme_head)
     index += '\n' + MARKER + '\n\n## Application and composition derivation branches\n\n'
     index += ('These branches attach to existing finite carriers. A proved theorem has its stated hypotheses; '
-              'an open research target remains open. See the [branch fragment](implementation/fragments/application_branches.json) '
-              'and the [initial application receipt](evidence/reviews/application_branches_validation.json). '
+              'an open research target remains open. See the [branch fragment](../fragments/application_branches.json) '
+              'and the [initial application receipt](../../evidence/reviews/application_branches_validation.json). '
               'The [tensor receipt](evidence/lean_receipts/tensor_composition_validation.json) is the historical prose/kernel snapshot; '
               'the [formalization receipt](evidence/lean_receipts/tensor_formalization_validation.json) records the verified tomography and Schmidt extension. '
               'The [measurement receipt](evidence/lean_receipts/tensor_measurement_validation.json) records the effect cone, binary interval and finite POVMs with explicit saturation premises. '

@@ -29,7 +29,7 @@ In accordance with strict constructive principles:
 - [`lean4/ExactRatBasic.lean`](../../../lean4/ExactRatBasic.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`code/rust/src/finite_probability/finite_valuation.rs`](../../code/rust/src/)
+- [`code/rust/math/finite_probability/finite_valuation.rs`](../../code/rust/src/)
 - [`absent: no local rust twin located for external:sha256:70c158328f038a7c76fcacc04288b142250b1121803c1c0c511aa71943a83782`](../../code/rust/src/)
 
 ---

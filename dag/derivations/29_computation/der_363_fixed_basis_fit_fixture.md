@@ -52,7 +52,7 @@ checked in Lean. The fixture checks the instances.
 
 ## §3. Evidence
 
-- Check: `code/rust/checks/checks_g07/src/check_fixed_basis_fit.rs`, binary
+- Check: `code/rust/checks/checks_g07/check_fixed_basis_fit.rs`, binary
   `check_fixed_basis_fit` (14 lines, all `PASS`; three are refusal controls).
 - Tests: `code/rust/checks/checks_g07/tests/test_fixed_basis_fit.rs`
   (values worked by hand, the instance sizes, broken helpers that each check

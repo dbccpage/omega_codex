@@ -1,6 +1,6 @@
 # Report fibers under finite update words
 
-The source equivalence is [Bridge.lean](../../../atlas/archive/001_contextual_prediction_and_self_certification/lean4/Bridge.lean#L24). The two directional obligations are [finite-word preservation](../../../atlas/atlas_claim_ledger.md#claim-aud-826ce1e0f74c388f6504) and [single-update preservation](../../../atlas/atlas_claim_ledger.md#claim-aud-40872f5f371345e6eb80).
+The source equivalence is [Bridge.lean](../../../atlas/archive/001_contextual_prediction_and_self_certification/lean4/Bridge.lean#L24). The two directional obligations are [finite-word preservation](../../../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#claim-aud-826ce1e0f74c388f6504) and [single-update preservation](../../../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#claim-aud-40872f5f371345e6eb80).
 
 Let \(r:S\to R\) be a report and \(F_u:S\to S\) a deterministic update for each permitted letter \(u\). Assume \(r(s)=r(t)\) implies \(r(F_u(s))=r(F_u(t))\) for every \(u\). Apply this implication at the head of a word and induct on the tail. The empty word leaves both states unchanged. Conversely, if every finite word preserves report equality, the singleton word \([u]\) gives the single-update condition.
 

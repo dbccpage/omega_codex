@@ -17,7 +17,7 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch5.perm_intertwines_d1"
   - "WitnessedDifference.WdpBatch5.edge_sign_transport_preserves_d1_d0_zero"
   - "WitnessedDifference.WdpBatch5.edge_sign_transport_preserves_l1_residual"
-rust_oracle: "code/rust/src/wdp/discrete_gauge_and_topology.rs"
+rust_oracle: "code/rust/wdp/discrete_gauge_and_topology.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/cochains_obstruction.rs"
   integration: "code/rust/tests/port/wdp.rs"

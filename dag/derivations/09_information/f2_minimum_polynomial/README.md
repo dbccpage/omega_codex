@@ -1,4 +1,4 @@
-> Moved: `MinimumPolynomial.lean` now lives at [fm/lean/Math/WitnessedDifference/F2/MinimumPolynomial.lean](../../../../lean4/WitnessedDifference/F2/MinimumPolynomial.lean) (module `WitnessedDifference.F2.MinimumPolynomial`, a `WitnessedDifference` Lake root).
+> Moved: `MinimumPolynomial.lean` now lives at [fm/lean/Math/WitnessedDifference/F2/MinimumPolynomial.lean](../../../../fm/lean/Math/WitnessedDifference/F2/MinimumPolynomial.lean) (module `WitnessedDifference.F2.MinimumPolynomial`, a `WitnessedDifference` Lake root).
 
 # DER-9133 · F2 local minima and Horner derivatives
 
@@ -8,7 +8,7 @@
 
 The field and its decidable linear order are supplied. At a local minimum of a differentiable total function, the derivative is zero. For a differentiable curve of the closed unit interval, strict interiority makes the conclusion valid at a relative minimum. Both statements transport the established maximum argument through negation. Over the exact rational host, the identity has a relative minimum at zero and derivative one there, so the interiority hypothesis matters.
 
-For any finite coefficient list, the derivative of the Horner polynomial is the recursive derivative computed by the product and sum rules. The theorem quantifies over the entire field and all finite lists. Each of the four [Lean theorems](../../../../lean4/WitnessedDifference/F2/MinimumPolynomial.lean) depends on propext and Quot.sound. The [receipt](lean.json) binds the exact proof sources.
+For any finite coefficient list, the derivative of the Horner polynomial is the recursive derivative computed by the product and sum rules. The theorem quantifies over the entire field and all finite lists. Each of the four [Lean theorems](../../../../fm/lean/Math/WitnessedDifference/F2/MinimumPolynomial.lean) depends on propext and Quot.sound. The [receipt](lean.json) binds the exact proof sources.
 
 ## Replay and scope
 

@@ -29,21 +29,21 @@
         "local_blob": "ed586a258880cace262decd7dfc8c9706e7bb52a"
       },
       {
-        "path": "atlas/atlas.md",
+        "path": "atlas/documentation/claims_and_dag/atlas.md",
         "sha": "b63c412c00da86f075e86826eb782f8fed57e593",
         "status": "modified",
         "tree_sha": "b63c412c00da86f075e86826eb782f8fed57e593",
         "local_blob": "b63c412c00da86f075e86826eb782f8fed57e593"
       },
       {
-        "path": "atlas/atlas_change_log.md",
+        "path": "atlas/documentation/claims_and_dag/atlas_change_log.md",
         "sha": "a48d71606df0cbe10be7474f2912be30d01c50e2",
         "status": "modified",
         "tree_sha": "a48d71606df0cbe10be7474f2912be30d01c50e2",
         "local_blob": "a48d71606df0cbe10be7474f2912be30d01c50e2"
       },
       {
-        "path": "atlas/atlas_claim_ledger.md",
+        "path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
         "sha": "e89b333d6d647dc99dc6249bbc9a369b27e00346",
         "status": "modified",
         "tree_sha": "e89b333d6d647dc99dc6249bbc9a369b27e00346",
@@ -92,14 +92,14 @@
         "local_blob": "3378a7956d624458d8db70fe30589eb4eafdebf7"
       },
       {
-        "path": "code/rust/src/spine/information.rs",
+        "path": "code/rust/math/information_theory/information.rs",
         "sha": "20230c9e7b77319bb5bb23bf9bc8babe393c81ed",
         "status": "modified",
         "tree_sha": "20230c9e7b77319bb5bb23bf9bc8babe393c81ed",
         "local_blob": "20230c9e7b77319bb5bb23bf9bc8babe393c81ed"
       },
       {
-        "path": "code/rust/src/spine/information/lggr_packet_insufficiency.rs",
+        "path": "code/rust/math/information_theory/information/lggr_packet_insufficiency.rs",
         "sha": "982fdca2ab4ec649825edb5ff66311282e9ad2ca",
         "status": "added",
         "tree_sha": "982fdca2ab4ec649825edb5ff66311282e9ad2ca",
@@ -253,14 +253,14 @@
         "local_blob": "b91e5e16541e9a97441b6e798ff3a6135c0c0f5a"
       },
       {
-        "path": "docs/gated_execution_receipts/test_lggr_packet_insufficiency.json",
+        "path": "../../../../integration/verification/evidence/gated_execution_receipts/test_lggr_packet_insufficiency.json",
         "sha": "357f23d0647cd55d919cbee76f2b7fdf57b2b355",
         "status": "added",
         "tree_sha": "357f23d0647cd55d919cbee76f2b7fdf57b2b355",
         "local_blob": "357f23d0647cd55d919cbee76f2b7fdf57b2b355"
       },
       {
-        "path": "docs/lean_receipt_modules.json",
+        "path": "../../../../integration/verification/lean_receipt_modules.json",
         "sha": "4faae21f5df43a0f6b3e248a79f00a7002d115fd",
         "status": "modified",
         "tree_sha": "4faae21f5df43a0f6b3e248a79f00a7002d115fd",
@@ -281,21 +281,21 @@
         "local_blob": "d9a62f39d0384e09d2dc555d45741a4e96c318d5"
       },
       {
-        "path": "research/products/2026-11-13_omega_products/s4/review/e13_integration/README.md",
+        "path": "../../../../integration/omega_products_2026-11-13/s4/review/e13_integration/README.md",
         "sha": "23f534233cf031fa1897c76cea2ab3db5deac078",
         "status": "added",
         "tree_sha": "23f534233cf031fa1897c76cea2ab3db5deac078",
         "local_blob": "23f534233cf031fa1897c76cea2ab3db5deac078"
       },
       {
-        "path": "research/products/2026-11-13_omega_products/s4/review/e13_integration/circuit_lean_receipt.json",
+        "path": "../../../../integration/omega_products_2026-11-13/s4/review/e13_integration/circuit_lean_receipt.json",
         "sha": "423e53c3b58d08a01427b6c76ae53d6f76426b19",
         "status": "added",
         "tree_sha": "423e53c3b58d08a01427b6c76ae53d6f76426b19",
         "local_blob": "423e53c3b58d08a01427b6c76ae53d6f76426b19"
       },
       {
-        "path": "research/products/2026-11-13_omega_products/s4/review/e13_integration/s3_regression_lean_receipt.json",
+        "path": "../../../../integration/omega_products_2026-11-13/s4/review/e13_integration/s3_regression_lean_receipt.json",
         "sha": "b103f12b654366baec0fd030087dc03a439a9155",
         "status": "added",
         "tree_sha": "b103f12b654366baec0fd030087dc03a439a9155",
@@ -312,21 +312,21 @@
         "remote_blob": "5db6939dd37a872c14a017bdc67f56adaccff80d"
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+        "path": "atlas/ANA-090-LGGR-I/lean4/02_delta_partition.lean",
         "mode": "raw",
         "sha256": "46cb89b84053de3048ac1083ec186732d00d30029ece2dac2fa85e1bdc44ca18",
         "git_blob": "ea62f3b28bad79680abd36982928c6f51260a01f",
         "remote_blob": "ea62f3b28bad79680abd36982928c6f51260a01f"
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.md",
         "mode": "raw",
         "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
         "git_blob": "bdfb01be230816d7d5fd635868c67646e4ced123",
         "remote_blob": "bdfb01be230816d7d5fd635868c67646e4ced123"
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels_claim_ledger.md",
         "mode": "raw",
         "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
         "git_blob": "37cbb4dece3f463619d2422abbc32b9114c49a54",
@@ -340,84 +340,84 @@
         "remote_blob": "9d7129c7c4ee11a69d105e62d074265b6538da60"
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
+        "path": "atlas/ANA-090-LGGR-I/lean4/07_dashboard_insufficiency.lean",
         "mode": "raw",
         "sha256": "a27218d2d7bde525a21f8665c9c1d8d5083a0bf744f6717bf76fc46b9d42cbfe",
         "git_blob": "ac7a393ddfb5b10bed1a6eb065ca32577abb048b",
         "remote_blob": "ac7a393ddfb5b10bed1a6eb065ca32577abb048b"
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
+        "path": "atlas/ANA-090-LGGR-I/lean4/12_signed_defect_balance.lean",
         "mode": "raw",
         "sha256": "9896afe762875a3b3a129f3cc72a46fa2f3bdb3409a09e713f8762363b515a0a",
         "git_blob": "6b0615871b2a645c3e1fb6acad56feacac2a7fac",
         "remote_blob": "6b0615871b2a645c3e1fb6acad56feacac2a7fac"
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
+        "path": "atlas/ANA-090-LGGR-I/lean4/09_defect_class_normal_forms.lean",
         "mode": "raw",
         "sha256": "cb5cb9a100f12b78ec204e2e60991da2d7496a524513616dc2f89a31ca81544f",
         "git_blob": "e8790d25a1ab08c7d8fefa17131d526e9f9a3976",
         "remote_blob": "e8790d25a1ab08c7d8fefa17131d526e9f9a3976"
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean",
+        "path": "atlas/ANA-090-LGGR-I/lean4/10_egd_zero_gate.lean",
         "mode": "raw",
         "sha256": "0d33e82130b7397823f065253f38eb4833053bb1b69ff6aab9834b28949abbf2",
         "git_blob": "69f2f7e09fdc22713a4c147f4d72282330d4ea2a",
         "remote_blob": "69f2f7e09fdc22713a4c147f4d72282330d4ea2a"
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
+        "path": "atlas/ANA-090-LGGR-I/lean4/11_egd_decomposition.lean",
         "mode": "raw",
         "sha256": "0f86440b0792acb1db568a31f1e660bc8f986c0eb09a0c6c53948b9dedf96cee",
         "git_blob": "b1a6e3368c7c04d9c1f50f9a81914f48856b46a2",
         "remote_blob": "b1a6e3368c7c04d9c1f50f9a81914f48856b46a2"
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean",
+        "path": "atlas/ANA-090-LGGR-I/lean4/13_two_rate_dashboard_insufficiency.lean",
         "mode": "raw",
         "sha256": "e7b423f1a7b37ae43949cbf557b3f5e49f4445ad031df4399ff54a064ebb227b",
         "git_blob": "7919e58ff4b069e766254a5300e7afbcd4dd6be6",
         "remote_blob": "7919e58ff4b069e766254a5300e7afbcd4dd6be6"
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean",
+        "path": "atlas/ANA-090-LGGR-I/lean4/14_defect_moment_reconstruction.lean",
         "mode": "raw",
         "sha256": "21fb7acd829b62c72cb352695ae2da57d765071c786f5cd287869240b7950179",
         "git_blob": "c89be940893ee0d824bed472bf702fddff9d0894",
         "remote_blob": "c89be940893ee0d824bed472bf702fddff9d0894"
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean",
+        "path": "atlas/ANA-090-LGGR-I/lean4/15_ngd_exposure_decomposition.lean",
         "mode": "raw",
         "sha256": "2f0ae644b67c4372abe67eddfce636ce70268b2e8eb92c65bb404f8c920c7826",
         "git_blob": "150a4e03eb5d7e3f230bea53fb6e355fa6895234",
         "remote_blob": "150a4e03eb5d7e3f230bea53fb6e355fa6895234"
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean",
+        "path": "atlas/ANA-090-LGGR-I/lean4/16_diagnostic_quotient_sufficiency.lean",
         "mode": "raw",
         "sha256": "fb5e2ef49b54b2e927d591e83c09f9e7000488845fe2fb6fb262bc358978e547",
         "git_blob": "54fcd193ebaeeee467879877c1271ba04a5c4989",
         "remote_blob": "54fcd193ebaeeee467879877c1271ba04a5c4989"
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/08_primitive_difference_bridge.lean",
+        "path": "atlas/ANA-090-LGGR-I/lean4/08_primitive_difference_bridge.lean",
         "mode": "raw",
         "sha256": "df956ccb2c60c954829d5a3ecc8d859fbe5ba7f8770b11e4d3492c6d1edee061",
         "git_blob": "04ffc2aeb3bbbd1e93fad37377d5b38aae904e5f",
         "remote_blob": "04ffc2aeb3bbbd1e93fad37377d5b38aae904e5f"
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
+        "path": "atlas/ANA-090-LGGR-I/lean4/primitive_difference.lean",
         "mode": "raw",
         "sha256": "76d9f9dc1ddd85ad293f026dbb7f0bc3437e169c2d37bee69ea8ba727926bb69",
         "git_blob": "762d6a29454e0a147163aa3d7d4b8cd6bef0d5b8",
         "remote_blob": "762d6a29454e0a147163aa3d7d4b8cd6bef0d5b8"
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/17_defect_packet_non_sufficiency.lean",
+        "path": "atlas/ANA-090-LGGR-I/lean4/17_defect_packet_non_sufficiency.lean",
         "mode": "raw",
         "sha256": "a7aaacd09857f058cf883ec21710b8ee9d45a5f07a248a70053961a70b7bd811",
         "git_blob": "02454e36c539253f72330d1c5615b5d5ed7daf48",
@@ -438,14 +438,14 @@
         "remote_blob": "ba95e0ae48c9b133bee2ec884ef27a5d72e5fae7"
       },
       {
-        "path": "code/rust/src/spine/information/lggr_cancellation.rs",
+        "path": "code/rust/math/information_theory/information/lggr_cancellation.rs",
         "mode": "lf",
         "sha256": "9abb8b58c8cadce6746077899599bfe4271b5a9e6e8493ab28f3dd84e95f241c",
         "git_blob": "445b1acaa36abd70d2cc662cc315676ab02e513d",
         "remote_blob": "445b1acaa36abd70d2cc662cc315676ab02e513d"
       },
       {
-        "path": "code/rust/src/spine/information/lggr_count_gap.rs",
+        "path": "code/rust/math/information_theory/information/lggr_count_gap.rs",
         "mode": "lf",
         "sha256": "a57a80d57e1eca67522e8ee279e2ec30a63d9bd9e597b9ae7d5cf046525a32d0",
         "git_blob": "fd2782854290a7525d607d4c848c18dcb65efe24",
@@ -459,7 +459,7 @@
         "remote_blob": "111ad10e601c7db660dbfd0b167e8b2bd648c78d"
       },
       {
-        "path": "code/rust/src/spine/information/lggr_zero_gate.rs",
+        "path": "code/rust/math/information_theory/information/lggr_zero_gate.rs",
         "mode": "lf",
         "sha256": "1f2fad5e43099d80b4a2243fbff6f896608fbf12c2de7ac89115074393acad90",
         "git_blob": "ee12368757f47db4d7050f341283fe2e2e892a9b",
@@ -480,7 +480,7 @@
         "remote_blob": "9ca186316ffa2637f051bca100bacc7107e40121"
       },
       {
-        "path": "code/rust/src/spine/information/lggr_signed_balance.rs",
+        "path": "code/rust/math/information_theory/information/lggr_signed_balance.rs",
         "mode": "lf",
         "sha256": "89e2c495fcd94f73696f98975f245e9c7e130846e5b7862fff6d9f9ec46d03f3",
         "git_blob": "b4a6402e112d4fb53438b9ec50e2ad93c9c39cab",
@@ -501,7 +501,7 @@
         "remote_blob": "ee33b9c75e7f7ecb939617f2481856bb1b343bb5"
       },
       {
-        "path": "code/rust/src/spine/information/lggr_metric_definitions.rs",
+        "path": "code/rust/math/information_theory/information/lggr_metric_definitions.rs",
         "mode": "lf",
         "sha256": "9895552cc7e527f78b7f98e5aa1cc718187d85d008be6eaccc1046a67c897872",
         "git_blob": "14f69964c57bb369cbb1bcf8553a1dbfafb9f797",
@@ -529,14 +529,14 @@
         "remote_blob": "b173ce130ecd8f4393595dbf30857c3e67526dcd"
       },
       {
-        "path": "code/rust/src/spine/distinction.rs",
+        "path": "code/rust/math/information_theory/distinction.rs",
         "mode": "lf",
         "sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
         "git_blob": "4facebc8093e700ad9b7ba22cb74e510872b4d63",
         "remote_blob": "4facebc8093e700ad9b7ba22cb74e510872b4d63"
       },
       {
-        "path": "code/rust/src/spine/information/lggr_local_quotient.rs",
+        "path": "code/rust/math/information_theory/information/lggr_local_quotient.rs",
         "mode": "lf",
         "sha256": "9f88dbaed2cc11cd256f823275e1fcc6a64eb8fe742c6bcdafc8d6ccfeccf63a",
         "git_blob": "89e8bcd31b4dc27891714b53e51fd7d715493704",
@@ -550,7 +550,7 @@
         "remote_blob": "e9b68132c2874561b7f8e3177346cd5289172741"
       },
       {
-        "path": "code/rust/src/spine/information/lggr_diagnostic_quotient.rs",
+        "path": "code/rust/math/information_theory/information/lggr_diagnostic_quotient.rs",
         "mode": "lf",
         "sha256": "13f0836ad02f53e10a2ea23826db56fedb92dd6759ceb805e1346395461a366f",
         "git_blob": "5e87a9a7c847610bf8624b3602ec805f85628fb5",
@@ -648,7 +648,7 @@
     "hosted_ci_note": "Repository uses local gates; no hosted green-check claim."
   },
   "execution_receipt": {
-    "path": "docs/gated_execution_receipts/test_lggr_packet_insufficiency.json",
+    "path": "../../../../integration/verification/evidence/gated_execution_receipts/test_lggr_packet_insufficiency.json",
     "commit": "fbb29e1586a60e5deab8baa68e61ca632e7e3a67",
     "remote_matches_local": true,
     "bound_files_match": true,
@@ -721,7 +721,7 @@
       "tests_passed": 4,
       "false_variants_rejected": 16,
       "original_compiles": true,
-      "receipt": "docs/gated_execution_receipts/test_lggr_packet_insufficiency.json",
+      "receipt": "../../../../integration/verification/evidence/gated_execution_receipts/test_lggr_packet_insufficiency.json",
       "commit": "fbb29e1586a60e5deab8baa68e61ca632e7e3a67"
     },
     "lake_build": {

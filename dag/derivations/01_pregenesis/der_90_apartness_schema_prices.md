@@ -20,7 +20,7 @@ ledger_rows:
   - "N04"
 lean_module: "WitnessedDifference.ApartnessSchemaPrices"
 lean_file: "fm/lean/ApartnessSchemaPrices.lean"
-receipt: "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_apartness_schema_prices_verification.json"
+receipt: "dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_apartness_schema_prices_verification.json"
 lean_theorems:
   - "cotrans_schema_iff_wlem"
   - "stability_schema_iff_dne"
@@ -31,10 +31,10 @@ lean_theorems:
   - "boolObs_located"
   - "oriented_not_cotrans"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g10/tests/test_apartness_schema_prices_mutations.rs"
   - "code/rust/tests/spine/distinction.rs"
-rust_oracle: "code/rust/src/spine/distinction.rs"
+rust_oracle: "code/rust/math/information_theory/distinction.rs"
 test_tiers:
   unit: "code/rust/tests/spine/distinction.rs"
   integration: "code/rust/tests/spine/distinction.rs"
@@ -53,7 +53,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Counterexamples / Excluded Scope** A directed 3-point one-edge relation (`oriented_not_cotrans`) fails cotransitivity outright; the converse implication from `WLEM` to schema-wide locatedness remains OPEN (`OWE-44`) because function comprehension beyond `WLEM` is not carried and no finite decidable countermodel can distinguish them (`located_of_decidable`).
 
-- **Lean / Rust / Receipt Pointers** [ApartnessSchemaPrices Lean](../../../fm/lean/Aleph/0.0.2.1.2.ApartnessSchemaPrices.lean) · [Lean receipt](evidence/lean_receipts/wdp_apartness_schema_prices_verification.json) · [Rust primitive check](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs) · [Rust mutation tests](../../../code/rust/checks/checks_g10/tests/test_apartness_schema_prices_mutations.rs) · [Rust spine distinction tests](../../../code/rust/tests/spine/distinction.rs)
+- **Lean / Rust / Receipt Pointers** [ApartnessSchemaPrices Lean](../../../fm/lean/Aleph/0.0.2.1.2.ApartnessSchemaPrices.lean) · [Lean receipt](evidence_lean_receipts_wdp_apartness_schema_prices_verification.json) · [Rust primitive check](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs) · [Rust mutation tests](../../../code/rust/checks/checks_g10/tests/test_apartness_schema_prices_mutations.rs) · [Rust spine distinction tests](../../../code/rust/tests/spine/distinction.rs)
 
 countermodel: On a 3-point carrier, an oriented single-edge relation (`0 -> 1`, no edge from `0 -> 2` or `2 -> 1`) fails cotransitivity (`oriented_not_cotrans`), and non-decidable observer relations require `WLEM` (`cotrans_schema_iff_wlem`) or `DNE` (`stability_schema_iff_dne`) at the schema level.
 
@@ -63,7 +63,7 @@ obstructs: Schema-wide apartness cotransitivity or stability cannot be derived c
 
 ### 1.1 Scope, source and layer
 
-Node `DER-90` (`APARTNESS-SCHEMA-PRICES-WLEM-DNE`), bucket `DERIVED`, status `LEAN4_AND_PYTHON_VERIFIED`, DAG layer `2_SEAL_AND_ZERO_EQUIVALENCE`. In `docs/codex_spine.md` it is a derived node of rung 2 (Distinction).
+Node `DER-90` (`APARTNESS-SCHEMA-PRICES-WLEM-DNE`), bucket `DERIVED`, status `LEAN4_AND_PYTHON_VERIFIED`, DAG layer `2_SEAL_AND_ZERO_EQUIVALENCE`. In `../08_spine/codex_spine.md` it is a derived node of rung 2 (Distinction).
 
 - **Layer of the claim**: formal distinction: the logical price of three schemas, stated as equivalences and one implication between propositions. No operational specification and no performed witnessing is stated.
 - **Source**: New core-only module; a minimal `DiffObs` is reconstructed in the file and nothing is imported (the DAG edge from DER-05 records that the observer zero-equivalence is the one of DER-05, restated without import).
@@ -122,7 +122,7 @@ Supplied in the statements themselves, without a catalog key:
 
 - **Module**: `WitnessedDifference.ApartnessSchemaPrices`, file `fm/lean/ApartnessSchemaPrices.lean`.
 - **Imports**: none (Lean core only). No Mathlib.
-- **Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_apartness_schema_prices_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
+- **Receipt**: `dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_apartness_schema_prices_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
 - **Source hash in the receipt**: `36a38c5c21bf06efb5804295aac45cc572fdbff4932b90ef05b996dfb85526f5` (equal to the SHA-256 of the file when this paper was written).
 - **Theorems**: the receipt checks 8 theorems of the module; 8 are bound to this node in the DAG.
 

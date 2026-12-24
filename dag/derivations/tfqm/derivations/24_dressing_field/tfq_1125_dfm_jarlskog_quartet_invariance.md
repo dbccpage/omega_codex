@@ -34,19 +34,19 @@ The Lean theorem covers rephasing at one up vertex (and a column bilinear), not 
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::jarlskog_quartet_rephasing_dressing_invariance`
+- `fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean::jarlskog_quartet_rephasing_dressing_invariance`
 
 ### Rust Certifiers
 - `code/rust/src/qm/campaigns/ravera_dfm.rs::test_ckm_jarlskog_bipartite_dfm_control`
 
 ### Python Checks
-- `code/rust/src/ravera_dfm/lib.rs::pillar7`
-- `code/rust/src/ravera_dfm/tests/dossier.rs::dossier_matches_recorded_evidence`
+- `code/rust/sciences/physics/quantum_physics/field_theory/dressing_field_method/lib.rs::pillar7`
+- `code/rust/tests/tfqm/ravera_dfm/dossier.rs::dossier_matches_recorded_evidence`
 
 ### Cited by the source, not in this checkout
 - `external:external:sha256:ffb1e75bcae5b8a374ff28751a7417535a65fb6b6f58a9600dd8af6818322aa8 (implementation behind the local re-export shim code/rust/src/qm/campaigns/ravera_dfm.rs; not in this checkout)`
 - `external:rust/ravera_dfm_finite_to_continuum.rs (path cited by the dossier; absent here)`
-- `external:code/ravera_dfm_dossier_replay.py (path cited by the dossier; absent here, the same checks live in code/rust/src/ravera_dfm/lib.rs as pillar1 to pillar9)`
+- `external:code/ravera_dfm_dossier_replay.py (path cited by the dossier; absent here, the same checks live in code/rust/sciences/physics/quantum_physics/field_theory/dressing_field_method/lib.rs as pillar1 to pillar9)`
 
 ---
 
@@ -61,5 +61,5 @@ The Lean theorem covers rephasing at one up vertex (and a column bilinear), not 
 
 - **Cited Sources**:
   - `dag/derivations/24_dressing_field/ravera_dfm_dossier.md:204`
-  - `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean:178-197`
-  - `code/rust/src/ravera_dfm/lib.rs`
+  - `fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean:178-197`
+  - `code/rust/sciences/physics/quantum_physics/field_theory/dressing_field_method/lib.rs`

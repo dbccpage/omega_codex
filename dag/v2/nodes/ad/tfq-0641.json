@@ -81,7 +81,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp_genesis_bridges/schedule_topology.rs",
+      "path": "code/rust/wdp/genesis_bridges/schedule_topology.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -107,7 +107,7 @@
     "parents": [
       "TFQ-0640"
     ],
-    "primary_rust_module": "code/rust/src/wdp_genesis_bridges/schedule_topology.rs",
+    "primary_rust_module": "code/rust/wdp/genesis_bridges/schedule_topology.rs",
     "stage": "06_wdp",
     "uuid": "29583c14-37be-5e35-8160-f64b3c38e0d2"
   },

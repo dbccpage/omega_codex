@@ -6,7 +6,7 @@ Status: AI-drafted, awaiting human review.
 
 ## What was built
 
-The crate `tfqm_variety_graph` (`code/rust/src/variety_graph/lib.rs`) enumerates every labelled graph on N points for 2 <= N <= 7 and computes, with integers and exact fractions only, the quantities of Barbour and Smolin, arXiv:hep-th/9203041v1 (1992), Sec. 4: the marked m-th neighbourhood of a point, the relative indifference K_ij, R_i = max over j != i of K_ij, and the variety V' = sum_i 1/R_i. It also counts automorphisms and computes a canonical form, so that labelled graphs are grouped into unlabelled classes.
+The crate `tfqm_variety_graph` (`code/rust/variety_fisher/lib.rs`) enumerates every labelled graph on N points for 2 <= N <= 7 and computes, with integers and exact fractions only, the quantities of Barbour and Smolin, arXiv:hep-th/9203041v1 (1992), Sec. 4: the marked m-th neighbourhood of a point, the relative indifference K_ij, R_i = max over j != i of K_ij, and the variety V' = sum_i 1/R_i. It also counts automorphisms and computes a canonical form, so that labelled graphs are grouped into unlabelled classes.
 
 ## Results
 
@@ -56,7 +56,7 @@ An independent adversarial review ran twice. The final round accepted the packag
 
 ## Unique maximizer at six points (regression test)
 
-`code/rust/src/variety_graph/lib.rs::six_points_variety_distribution_has_a_unique_maximizer` runs `census(6, 4)` and asserts, with exact rationals, that V' over the unlabelled connected Leibnizian graphs has the multiset {4: 1, 5: 6, 6: 1}, that there are 8 classes in total (also equal to `canonical_count`), and that the maximum 6 is attained by exactly one class. It says nothing about N = 7 (25 classes attain the maximum there) or larger N.
+`code/rust/variety_fisher/lib.rs::six_points_variety_distribution_has_a_unique_maximizer` runs `census(6, 4)` and asserts, with exact rationals, that V' over the unlabelled connected Leibnizian graphs has the multiset {4: 1, 5: 6, 6: 1}, that there are 8 classes in total (also equal to `canonical_count`), and that the maximum 6 is attained by exactly one class. It says nothing about N = 7 (25 classes attain the maximum there) or larger N.
 
 Mutants, each applied alone to `lib.rs` and run with `cargo test --offline --release -p tfqm_variety_graph --lib six_points_variety` (all 5 killed by this test):
 

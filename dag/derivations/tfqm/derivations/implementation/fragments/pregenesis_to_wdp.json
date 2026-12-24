@@ -2443,12 +2443,12 @@
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch8.lean",
             "symbol": "WitnessedDifference.WdpBatch8.closed_baseline_reading_l_and_f_tree_census"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch8.lean",
             "symbol": "WitnessedDifference.WdpBatch8.all_branches_terminate_iff_zero_cut_or_open"
           }
         ],
@@ -2595,17 +2595,17 @@
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch7.lean",
             "symbol": "WitnessedDifference.WdpBatch7.closure_round_bound_allPairs"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch7.lean",
             "symbol": "WitnessedDifference.WdpBatch7.closure_fixpoint_no_unresolved_demand"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch7.lean",
             "symbol": "WitnessedDifference.WdpBatch7.collapsed_pair_needs_external_policy_or_supply"
           }
         ],
@@ -2674,12 +2674,12 @@
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch7.lean",
             "symbol": "WitnessedDifference.WdpBatch7.identity_is_index_not_profile_u0f"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch7.lean",
             "symbol": "WitnessedDifference.WdpBatch7.distinct_indices_can_share_profile"
           }
         ],
@@ -2783,12 +2783,12 @@
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch7.lean",
             "symbol": "WitnessedDifference.WdpBatch7.no_hom_from_self_loop_to_strict_clock"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch7.lean",
             "symbol": "WitnessedDifference.WdpBatch7.stuttered_adequate_process_not_state_minimal"
           }
         ],
@@ -2861,7 +2861,7 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch7.lean",
             "symbol": "WitnessedDifference.WdpBatch7.sealed_terminal_clauses_a_to_f_bundle"
           }
         ],
@@ -3350,17 +3350,17 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9.lean",
             "symbol": "WitnessedDifference.WdpBatch9.genesis_three_axis_verdict_and_w1_collision_certificate"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9.lean",
             "symbol": "WitnessedDifference.WdpBatch9.delta_events_w1_fresh_label_collision"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9Rep.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9Rep.lean",
             "symbol": "WitnessedDifference.WdpBatch9Rep.rep_genesis_three_axis_verdict"
           }
         ],
@@ -3441,22 +3441,22 @@
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9.lean",
             "symbol": "WitnessedDifference.WdpBatch9.rung0_inheritance_replay_and_unbounded_supply_datum_inertia"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9.lean",
             "symbol": "WitnessedDifference.WdpBatch9.replay_supplies_no_op"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9.lean",
             "symbol": "WitnessedDifference.WdpBatch9.replay_admitDatum_growth"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9Rep.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9Rep.lean",
             "symbol": "WitnessedDifference.WdpBatch9Rep.rep_rung0_inheritance_replay"
           }
         ],
@@ -3598,22 +3598,22 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch10.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch10.lean",
             "symbol": "WitnessedDifference.WdpBatch10.rung2a_stake_declared_label_and_growth_cases"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch10.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch10.lean",
             "symbol": "WitnessedDifference.WdpBatch10.free_stake_carries_no_demand"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch10.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch10.lean",
             "symbol": "WitnessedDifference.WdpBatch10.growth_generates_apart_of_no_insts"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch10Rep.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch10Rep.lean",
             "symbol": "WitnessedDifference.WdpBatch10Rep.rep_rung2a_stake_declared_label"
           },
           {
@@ -3707,17 +3707,17 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9.lean",
             "symbol": "WitnessedDifference.WdpBatch9.rung2b_stake_menu_no_member_both_invariant_and_two_kinded"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9.lean",
             "symbol": "WitnessedDifference.WdpBatch9.profile_equality_renaming_invariant"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9Rep.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9Rep.lean",
             "symbol": "WitnessedDifference.WdpBatch9Rep.rep_rung2b_stake_menu"
           }
         ],
@@ -3794,27 +3794,27 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch10.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch10.lean",
             "symbol": "WitnessedDifference.WdpBatch10.rung3_first_demand_index_uniqueness_and_countermodels"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch10.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch10.lean",
             "symbol": "WitnessedDifference.WdpBatch10.first_demand_unique"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch10.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch10.lean",
             "symbol": "WitnessedDifference.WdpBatch10.index_is_not_a_function_of_the_reached_regime"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch10.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch10.lean",
             "symbol": "WitnessedDifference.WdpBatch10.demand_can_cease"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch10Rep.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch10Rep.lean",
             "symbol": "WitnessedDifference.WdpBatch10Rep.rep_rung3_first_demand_index"
           },
           {
@@ -3900,17 +3900,17 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch10.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch10.lean",
             "symbol": "WitnessedDifference.WdpBatch10.rung4_uniform_transport_and_nonuniform_escape"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch10.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch10.lean",
             "symbol": "WitnessedDifference.WdpBatch10.uniform_stake_transports_demand_pair"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch10Rep.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch10Rep.lean",
             "symbol": "WitnessedDifference.WdpBatch10Rep.rep_rung4_index_up_to_isomorphism"
           },
           {
@@ -3996,17 +3996,17 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch10.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch10.lean",
             "symbol": "WitnessedDifference.WdpBatch10.rung5_symmetry_step_law_and_both_ways_witness"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch10.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch10.lean",
             "symbol": "WitnessedDifference.WdpBatch10.stepRung_eq_or_elems_succ"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch10Rep.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch10Rep.lean",
             "symbol": "WitnessedDifference.WdpBatch10Rep.rep_rung5_symmetry_along_history"
           },
           {
@@ -4097,17 +4097,17 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch11Rep.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch11Rep.lean",
             "symbol": "WitnessedDifference.WdpBatch11Rep.rung6_succession_element_count_and_countermodels"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch11.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch11.lean",
             "symbol": "WitnessedDifference.WdpBatch11.rung6_succession_element_count_and_countermodels"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch11.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch11.lean",
             "symbol": "WitnessedDifference.WdpBatch11.stepRung_change_eq_elems_diff"
           },
           {
@@ -4197,12 +4197,12 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch11Rep.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch11Rep.lean",
             "symbol": "WitnessedDifference.WdpBatch11Rep.rung7_duration_under_changing_and_gap_countermodels"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch11.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch11.lean",
             "symbol": "WitnessedDifference.WdpBatch11.rung7_duration_under_changing_and_gap_countermodels"
           },
           {
@@ -4293,17 +4293,17 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch11Rep.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch11Rep.lean",
             "symbol": "WitnessedDifference.WdpBatch11Rep.rung8_element_count_across_iso_and_clean_stutter"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch11.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch11.lean",
             "symbol": "WitnessedDifference.WdpBatch11.rung8_element_count_across_iso_and_clean_stutter"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch11.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch11.lean",
             "symbol": "WitnessedDifference.WdpBatch11.no_return_class_and_recurrence_is_stutter"
           },
           {
@@ -4389,17 +4389,17 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch11Rep.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch11Rep.lean",
             "symbol": "WitnessedDifference.WdpBatch11Rep.rung9_twoness_observational_classes_and_stage_bounds"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch11.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch11.lean",
             "symbol": "WitnessedDifference.WdpBatch11.rung9_twoness_observational_classes_and_stage_bounds"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch11.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch11.lean",
             "symbol": "WitnessedDifference.WdpBatch11.collapsedRung_equivalence"
           },
           {
@@ -4495,17 +4495,17 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch11Rep.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch11Rep.lean",
             "symbol": "WitnessedDifference.WdpBatch11Rep.rung10_exhaustion_and_responder_move_witness"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch11.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch11.lean",
             "symbol": "WitnessedDifference.WdpBatch11.rung10_exhaustion_and_responder_move_witness"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch11.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch11.lean",
             "symbol": "WitnessedDifference.WdpBatch11.uniform_rule_exhausts_form"
           },
           {
@@ -4592,22 +4592,22 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12Rep.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12Rep.lean",
             "symbol": "WitnessedDifference.WdpBatch12Rep.c1_engine_class_144_and_no_initial"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12.lean",
             "symbol": "WitnessedDifference.WdpBatch12.c1_engine_class_144_and_no_initial"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12.lean",
             "symbol": "WitnessedDifference.WdpBatch12.engineCapCount1_bounds"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12.lean",
             "symbol": "WitnessedDifference.WdpBatch12.engine_not_subset_opposite_measure"
           },
           {
@@ -4799,17 +4799,17 @@
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9.lean",
             "symbol": "WitnessedDifference.WdpBatch9.forced_census_column_twelve_row_verdict_and_countermodel"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9.lean",
             "symbol": "WitnessedDifference.WdpBatch9.replayRung_elems_le"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9Rep.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9Rep.lean",
             "symbol": "WitnessedDifference.WdpBatch9Rep.rep_forced_census_column"
           }
         ],
@@ -7699,7 +7699,7 @@
         "rust": [
           {
             "root": "symbol_game",
-            "path": "education/3_minimal_symbol_systems/code/rust/src/obstruction_detector.rs",
+            "path": "../../../../../../atlas/ANA-000-ONE-ALEPH/code/rust/src/obstruction_detector.rs",
             "symbol": "evaluate_two_boxed_laws_gate"
           }
         ],
@@ -8141,12 +8141,12 @@
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch7.lean",
             "symbol": "WitnessedDifference.WdpBatch7.sn4_terminal_demand_empty_with_retained_history"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch7.lean",
             "symbol": "WitnessedDifference.WdpBatch7.complete_graph_cycle_rank_identity"
           }
         ],
@@ -8496,12 +8496,12 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch8.lean",
             "symbol": "WitnessedDifference.WdpBatch8.postnikov_preserves_pi0_refutes_sn_tower"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch8.lean",
             "symbol": "WitnessedDifference.WdpBatch8.sn_stage_and_postnikov_depth_independent"
           }
         ],
@@ -8598,13 +8598,13 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/complex_tensor_balancing.md",
+          "path": "atlas/ANA-004-WDP/docs/01_substantiated/complex_tensor_balancing.md",
           "lines": "16-21",
           "quote": "For m=n=1 its two rows are `(1,0,0,-1)` and `(0,1,1,0)`."
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/complex_tensor_balancing.md",
+          "path": "atlas/ANA-004-WDP/docs/01_substantiated/complex_tensor_balancing.md",
           "lines": "28-31",
           "quote": "The kernel of T is precisely the span of those relations."
         },
@@ -8885,7 +8885,7 @@
         "rust": [
           {
             "root": "symbol_game",
-            "path": "education/3_minimal_symbol_systems/code/rust/src/smith_normal_form.rs",
+            "path": "../../../../../../atlas/ANA-000-ONE-ALEPH/code/rust/src/smith_normal_form.rs",
             "symbol": "compute_integral_homology"
           }
         ],
@@ -9123,7 +9123,7 @@
         "rust": [
           {
             "root": "symbol_game",
-            "path": "education/3_minimal_symbol_systems/code/rust/src/obstruction_detector.rs",
+            "path": "../../../../../../atlas/ANA-000-ONE-ALEPH/code/rust/src/obstruction_detector.rs",
             "symbol": "CandidateLift"
           }
         ],
@@ -9188,7 +9188,7 @@
         "python": [
           {
             "root": "symbol_game",
-            "path": "education/3_minimal_symbol_systems/code/mssn_codec.py",
+            "path": "../../../../../../atlas/ANA-000-ONE-ALEPH/code/mssn_codec.py",
             "symbol": "RawGlyphs"
           }
         ]
@@ -9457,12 +9457,12 @@
         "rust": [
           {
             "root": "symbol_game",
-            "path": "education/3_minimal_symbol_systems/code/rust/src/obstruction_detector.rs",
+            "path": "../../../../../../atlas/ANA-000-ONE-ALEPH/code/rust/src/obstruction_detector.rs",
             "symbol": "verify_four_gate_factorization"
           },
           {
             "root": "symbol_game",
-            "path": "education/3_minimal_symbol_systems/code/rust/src/obstruction_detector.rs",
+            "path": "../../../../../../atlas/ANA-000-ONE-ALEPH/code/rust/src/obstruction_detector.rs",
             "symbol": "audit_layer_2_circulation_flux"
           }
         ],
@@ -9579,22 +9579,22 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean",
             "symbol": "WitnessedDifference.WdpBatch2.failed_sameness_not_interchangeable"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean",
             "symbol": "WitnessedDifference.WdpBatch2.failed_sameness_is_local"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean",
             "symbol": "WitnessedDifference.WdpBatch2.failed_sameness_supplies_no_order"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean",
             "symbol": "WitnessedDifference.WdpBatch2.algebraic_difference_separation"
           }
         ],
@@ -9608,12 +9608,12 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/ground.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/ground.py",
             "symbol": "primitive_difference"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/unit_tests/test_exact_ground_outcomes.py",
+            "path": "atlas/ANA-004-WDP/code/unit_tests/test_exact_ground_outcomes.py",
             "symbol": "test_primitive_difference_and_triangle_identity"
           }
         ]
@@ -9621,7 +9621,7 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "420-432",
           "quote": "This statement is intentionally local."
         },
@@ -9675,12 +9675,12 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/pointed_relation.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/pointed_relation.py",
             "symbol": "enumerate_pointed_relations"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/unit_tests/test_pointed_relation.py",
+            "path": "atlas/ANA-004-WDP/code/unit_tests/test_pointed_relation.py",
             "symbol": "test_census_matches_the_closed_forms_on_carriers_up_to_three"
           }
         ]
@@ -9688,7 +9688,7 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "466-478",
           "quote": "Irreflexivity is therefore the declared ingredient that lets a related pair"
         },
@@ -9700,7 +9700,7 @@
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_to_wdp_derivation_programme.md",
+          "path": "atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_to_wdp_derivation_programme.md",
           "lines": "43-50",
           "quote": "`PrimDiff.lean` shows that an irreflexive witness has two distinct endpoints."
         }
@@ -9751,7 +9751,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/obstruction.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/obstruction.py",
             "symbol": "matrix_quotient_l1"
           }
         ]
@@ -9759,13 +9759,13 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "543-557",
           "quote": "The expression is not primitive: it imports a linear carrier, a repair map, and a cost."
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "559-564",
           "quote": "It presupposes Root W as underlying carrier and never substitutes for it."
         },
@@ -9813,7 +9813,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/observer.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/observer.py",
             "symbol": "adapt_quotient"
           }
         ]
@@ -9821,13 +9821,13 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "566-599",
           "quote": "The proposition and kind are part of the type."
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "601-609",
           "quote": "This is a syntactic fence, not a proof of all 42 directed semantic"
         },
@@ -9879,7 +9879,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/symmetry.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/symmetry.py",
             "symbol": "exhaustive_relation_audit"
           }
         ]
@@ -9887,13 +9887,13 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "669-692",
           "quote": "For any proposed selection, record the first input that breaks the relevant"
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "736-763",
           "quote": "is a further declared input of the kind listed in the injection ledger"
         },
@@ -9945,12 +9945,12 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/observer.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/observer.py",
             "symbol": "RetentionPacket"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/retention_choices.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/retention_choices.py",
             "symbol": "greatest_forward_relation"
           }
         ]
@@ -9958,13 +9958,13 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "765-786",
           "quote": "This packet is a definition, not a derivation."
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "809-813",
           "quote": "They separate components in these instances."
         },
@@ -10016,12 +10016,12 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/cochains.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/cochains.py",
             "symbol": "FiniteComplex"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/cochains.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/cochains.py",
             "symbol": "d0"
           }
         ]
@@ -10029,7 +10029,7 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "894-919",
           "quote": "records edge fields modulo vertex-potential repair. It is a quotient relative"
         },
@@ -10117,22 +10117,22 @@
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean",
             "symbol": "WitnessedDifference.WdpBatch5.perm_intertwines_d0"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean",
             "symbol": "WitnessedDifference.WdpBatch5.perm_intertwines_d1"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean",
             "symbol": "WitnessedDifference.WdpBatch5.edge_sign_transport_preserves_d1_d0_zero"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean",
             "symbol": "WitnessedDifference.WdpBatch5.edge_sign_transport_preserves_l1_residual"
           }
         ],
@@ -10144,7 +10144,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/unit_tests/test_obstruction.py",
+            "path": "atlas/ANA-004-WDP/code/unit_tests/test_obstruction.py",
             "symbol": "test_reversed_edge_orientation_changes_signs_not_the_signature"
           },
           {
@@ -10169,7 +10169,7 @@
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "1478-1483",
           "quote": "Every quantity below is invariant under reorientation once the cochain is transported with its edges."
         },
@@ -10257,17 +10257,17 @@
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean",
             "symbol": "WitnessedDifference.WdpBatch4.weighted_residual_shift_invariant"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean",
             "symbol": "WitnessedDifference.WdpBatch4.weighted_l1_weak_duality_triangle"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean",
             "symbol": "WitnessedDifference.WdpBatch4.certified_primal_dual_optimality"
           }
         ],
@@ -10281,12 +10281,12 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/cochains.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/cochains.py",
             "symbol": "finite_quotient_l1"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/obstruction.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/obstruction.py",
             "symbol": "exact_quotient_l1"
           }
         ]
@@ -10294,19 +10294,19 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "921-940",
           "quote": "The translation $h=f-g$ is a bijection on $C^0(G;A)$."
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "942-944",
           "quote": "the infimum is attained after quotienting the kernel of $d_0$."
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "1342-1359",
           "quote": "imported finite-dimensional convex-duality result specialized to the declared weighted graph complex"
         }
@@ -10350,7 +10350,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/obstruction.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/obstruction.py",
             "symbol": "degree_one_window"
           }
         ]
@@ -10358,13 +10358,13 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "1361-1380",
           "quote": "is itself a typed curvature or composition defect."
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "1467-1476",
           "quote": "be verified for any hand-declared pair"
         },
@@ -10438,7 +10438,7 @@
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "1518-1535",
           "quote": "requires a chosen section and is not canonical."
         },
@@ -10476,27 +10476,27 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/Obstruction.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/Obstruction.lean",
             "symbol": "WitnessedDifference.closure_charge_le_opnorm_mul_phi"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean",
             "symbol": "WitnessedDifference.WdpBatch2.diagnostic_trichotomy_exclusive_exhaustive"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean",
             "symbol": "WitnessedDifference.WdpBatch2.no_reverse_bound_when_h1_nontrivial"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean",
             "symbol": "WitnessedDifference.WdpBatch2.gamma2_quotient_norm_laws"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean",
             "symbol": "WitnessedDifference.WdpBatch2.irrational_weight_accumulation_violates_trichotomy"
           }
         ],
@@ -10510,12 +10510,12 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/obstruction.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/obstruction.py",
             "symbol": "classify_signature"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/obstruction.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/obstruction.py",
             "symbol": "obstruction_signature"
           }
         ]
@@ -10523,13 +10523,13 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "1543-1593",
           "quote": "has exactly one diagnostic class"
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "1505-1516",
           "quote": "The restriction matters."
         },
@@ -10581,7 +10581,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/unit_tests/test_obstruction.py",
+            "path": "atlas/ANA-004-WDP/code/unit_tests/test_obstruction.py",
             "symbol": "test_worked_filled_triangle_signature_and_certificate"
           }
         ]
@@ -10595,13 +10595,13 @@
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "1756-1782",
           "quote": "filling the triangle converts a closed residual into closure charge."
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "1848-1853",
           "quote": "The projection replaces the datum; it does not diagnose it."
         }
@@ -10633,22 +10633,22 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean",
             "symbol": "WitnessedDifference.WdpBatch2.tetrahedron_d2_d1_zero"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean",
             "symbol": "WitnessedDifference.WdpBatch2.degree_k_window_exact_and_bounded"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean",
             "symbol": "WitnessedDifference.WdpBatch2.finite_graph_divergence_sum_zero"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean",
             "symbol": "WitnessedDifference.WdpBatch2.rp2_no_integral_repair_for_single_triangle"
           }
         ],
@@ -10660,17 +10660,17 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/simplicial.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/simplicial.py",
             "symbol": "verify_nilpotence"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/simplicial.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/simplicial.py",
             "symbol": "rp2_torsion_witness"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/simplicial.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/simplicial.py",
             "symbol": "gauss_law_solvable"
           }
         ]
@@ -10678,19 +10678,19 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "2277-2292",
           "quote": "This is a finite simplicial extension."
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "2306-2327",
           "quote": "Neither answer is wrong; they answer different declared questions."
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "2331-2350",
           "quote": "Item 1 needs no closedness, connectedness, or boundary condition."
         }
@@ -10741,7 +10741,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/relational_retention.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/relational_retention.py",
             "symbol": "succession_classification"
           }
         ]
@@ -10749,13 +10749,13 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "2772-2785",
           "quote": "records the assumptions under which that containment and order are valid."
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "2809-2810",
           "quote": "directed graph is a strict partial order exactly when the graph is acyclic."
         },
@@ -10812,12 +10812,12 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/duration.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/duration.py",
             "symbol": "classify_duration"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/cochains.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/cochains.py",
             "symbol": "solve_potential"
           }
         ]
@@ -10825,13 +10825,13 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "2961-2990",
           "quote": "Positivity, Archimedean structure, units, or real values are additional hypotheses."
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "3025-3045",
           "quote": "Four statuses must not be collapsed."
         },
@@ -10877,19 +10877,19 @@
         "rust": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/rust/src/foundational_bridges.rs",
+            "path": "atlas/ANA-004-WDP/code/rust/src/foundational_bridges.rs",
             "symbol": "MultiplicityDistribution"
           }
         ],
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/probability.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/probability.py",
             "symbol": "event_probability"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/probability.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/probability.py",
             "symbol": "disjoint_additivity"
           }
         ]
@@ -10897,19 +10897,19 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "3218-3257",
           "quote": "This construction does not show that plurality itself is derived from one cut."
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "3334-3399",
           "quote": "This finite argument does not require Aczél's representation theorem"
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "3456-3467",
           "quote": "Normalization alone therefore does not select $q=2$."
         }
@@ -10967,17 +10967,17 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/quotient_observer.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/quotient_observer.py",
             "symbol": "make_linear_quotient_observer"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/quotient_observer.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/quotient_observer.py",
             "symbol": "check_passivity"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/unit_tests/test_quotient_observer.py",
+            "path": "atlas/ANA-004-WDP/code/unit_tests/test_quotient_observer.py",
             "symbol": "test_passivity_can_be_strict_and_core_identifications_survive"
           }
         ]
@@ -10985,7 +10985,7 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "3841-3905",
           "quote": "Hence an observer cannot report positive obstruction for an exact class"
         },
@@ -11037,14 +11037,14 @@
         "rust": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/rust/src/foundational_bridges.rs",
+            "path": "atlas/ANA-004-WDP/code/rust/src/foundational_bridges.rs",
             "symbol": "apartness_witness"
           }
         ],
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/foundational_bridges.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/foundational_bridges.py",
             "symbol": "apartness_witness"
           }
         ]
@@ -11052,13 +11052,13 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
+          "path": "atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
           "lines": "1-21",
           "quote": "Its IDs are separate from the existing 154 canonical WDP rows."
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_to_wdp_derivation_programme.md",
+          "path": "atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_to_wdp_derivation_programme.md",
           "lines": "189",
           "quote": "These are construction stages, not Postnikov truncations of a single space."
         },
@@ -11158,22 +11158,22 @@
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean",
             "symbol": "WitnessedDifference.WdpBatch5.antisym_excess_raising_is_coboundary"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean",
             "symbol": "WitnessedDifference.WdpBatch5.symmetric_excess_invisible_to_antisym"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean",
             "symbol": "WitnessedDifference.WdpBatch5.partial_filled_kernel_strictly_larger"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean",
             "symbol": "WitnessedDifference.WdpBatch5.carrier_identification_breaks_same23_loop"
           }
         ],
@@ -11195,13 +11195,13 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_to_wdp_derivation_programme.md",
+          "path": "atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_to_wdp_derivation_programme.md",
           "lines": "147-170",
           "quote": "It is not automatically cohomology:"
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_ongoing_fixed_carrier_bridge.md",
+          "path": "atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_ongoing_fixed_carrier_bridge.md",
           "lines": "26-36",
           "quote": "Consequently D_F(e+d0g)=D_F e, including for unbalanced triples."
         },
@@ -11278,17 +11278,17 @@
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean",
             "symbol": "WitnessedDifference.WdpBatch4.report_fiber_decoder_iff"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean",
             "symbol": "WitnessedDifference.WdpBatch4.event_multiset_loses_final_state"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean",
             "symbol": "WitnessedDifference.WdpBatch4.final_state_loses_occurrence_count"
           }
         ],
@@ -11302,7 +11302,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/proposal_admission_bridge.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/proposal_admission_bridge.py",
             "symbol": "decision_decoder"
           },
           {
@@ -11314,13 +11314,13 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
+          "path": "atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
           "lines": "14-17",
           "quote": "a protected decision factors through a report on its actual image iff it is constant on report fibers."
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_to_wdp_derivation_programme.md",
+          "path": "atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_to_wdp_derivation_programme.md",
           "lines": "64-92",
           "quote": "Necessity follows by applying the decoder to equal reports."
         },
@@ -11390,19 +11390,19 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "8713-8740",
           "quote": "Quotient well-definedness fails if changing a representative changes the claimed value."
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "8825-8836",
           "quote": "analytic and physical-model obligations in Appendix M remain open."
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "9058-9151",
           "quote": "Its value is that failed derivations become local"
         }
@@ -11492,12 +11492,12 @@
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean",
             "symbol": "WitnessedDifference.WdpBatch5.lggrQuotientVerdict"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean",
             "symbol": "WitnessedDifference.WdpBatch5.boundary_leakage_ne_quotient_on_harmonic_cycle"
           }
         ],
@@ -11511,7 +11511,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/obstruction.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/obstruction.py",
             "symbol": "obstruction_signature"
           },
           {
@@ -11524,7 +11524,7 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md",
+          "path": "atlas/ANA-004-WDP/paper.md",
           "lines": "1487-1498",
           "quote": "define the quotient residual mass"
         },
@@ -11580,12 +11580,12 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean",
             "symbol": "Wd2.word_kernel_agreement"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean",
             "symbol": "Wd2.poly_word_kernel_agreement"
           }
         ],
@@ -11597,7 +11597,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/finite_distinction.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/finite_distinction.py",
             "symbol": "word_kernel_agrees"
           }
         ]
@@ -11605,13 +11605,13 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/wd2_claim_ledger.md",
+          "path": "atlas/ANA-004-WDP/docs/01_substantiated/wd2_claim_ledger.md",
           "lines": "5",
           "quote": "At horizon n, R_n is the kernel of words of length at most n."
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/wd2_open_targets.md",
+          "path": "atlas/ANA-004-WDP/docs/02_requiring_derivation/wd2_open_targets.md",
           "lines": "19-23",
           "quote": "Inductive proof in Lean 4 on list length connecting recursive definition"
         }
@@ -11641,27 +11641,27 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean",
             "symbol": "Wd2.related_refl"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean",
             "symbol": "Wd2.related_symm"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean",
             "symbol": "Wd2.related_trans"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean",
             "symbol": "Wd2.related_mono"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean",
             "symbol": "Wd2.related_stable"
           }
         ],
@@ -11673,12 +11673,12 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/finite_distinction.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/finite_distinction.py",
             "symbol": "refinement_holds"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/finite_distinction.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/finite_distinction.py",
             "symbol": "stabilized"
           }
         ]
@@ -11686,7 +11686,7 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/wd2_claim_ledger.md",
+          "path": "atlas/ANA-004-WDP/docs/01_substantiated/wd2_claim_ledger.md",
           "lines": "6",
           "quote": "Each R_n is an equivalence, R_{n+1} is finer than R_n, and the first equality is permanent."
         }
@@ -11716,17 +11716,17 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean",
             "symbol": "Wd2.stabilization_horizon_le_card_sub_b0"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean",
             "symbol": "Wd2.sharp_chain_general_witness"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean",
             "symbol": "Wd2.sharp_m5_bound"
           }
         ],
@@ -11738,7 +11738,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/finite_distinction.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/finite_distinction.py",
             "symbol": "sharp_profile"
           }
         ]
@@ -11746,13 +11746,13 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/wd2_claim_ledger.md",
+          "path": "atlas/ANA-004-WDP/docs/01_substantiated/wd2_claim_ledger.md",
           "lines": "7",
           "quote": "A finite machine stabilizes by N ≤ \\|S\\| − b_0, and the sharp chain meets N = \\|S\\| − b_0."
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/wd2_open_targets.md",
+          "path": "atlas/ANA-004-WDP/docs/02_requiring_derivation/wd2_open_targets.md",
           "lines": "25-28",
           "quote": "Formalize the pigeonhole bound on strictly increasing partition block counts"
         }
@@ -11782,12 +11782,12 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean",
             "symbol": "Wd2.no_escape_equivalence"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean",
             "symbol": "Wd2.isUpdateCongruence_iff_r1_eq_r0"
           }
         ],
@@ -11799,7 +11799,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/finite_distinction.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/finite_distinction.py",
             "symbol": "no_escape_profile"
           }
         ]
@@ -11807,7 +11807,7 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/wd2_claim_ledger.md",
+          "path": "atlas/ANA-004-WDP/docs/01_substantiated/wd2_claim_ledger.md",
           "lines": "8",
           "quote": "R_0 is an update congruence if and only if no pair in R_0 has a separating word."
         }
@@ -11837,7 +11837,7 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean",
             "symbol": "Wd2.shortest_separating_word"
           }
         ],
@@ -11849,7 +11849,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/finite_distinction.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/finite_distinction.py",
             "symbol": "shortest_separating_length"
           }
         ]
@@ -11857,7 +11857,7 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/wd2_claim_ledger.md",
+          "path": "atlas/ANA-004-WDP/docs/01_substantiated/wd2_claim_ledger.md",
           "lines": "9",
           "quote": "A pair in R_n but not R_{n+1} has shortest separating length n + 1."
         }
@@ -11887,17 +11887,17 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean",
             "symbol": "Wd2.factored_report_preserves_related"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean",
             "symbol": "Wd2.factored_report_preserves_polyRelated"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean",
             "symbol": "Wd2.unfactored_report_splits_r0"
           }
         ],
@@ -11909,7 +11909,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/finite_distinction.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/finite_distinction.py",
             "symbol": "factored_report_profile"
           }
         ]
@@ -11917,7 +11917,7 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/wd2_claim_ledger.md",
+          "path": "atlas/ANA-004-WDP/docs/01_substantiated/wd2_claim_ledger.md",
           "lines": "10",
           "quote": "A report that factors through the two endpoint observations preserves R_n."
         }
@@ -11947,12 +11947,12 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean",
             "symbol": "Wd2.rInfinity_coarsest_congruence"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean",
             "symbol": "Wd2.minimal_deterministic_quotient_factorization"
           }
         ],
@@ -11964,12 +11964,12 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/finite_distinction.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/finite_distinction.py",
             "symbol": "minimal_quotient_profile"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/tests/test_finite_distinction.py",
+            "path": "atlas/ANA-004-WDP/code/tests/test_finite_distinction.py",
             "symbol": "test_minimal_deterministic_quotient_factorization"
           }
         ]
@@ -11977,7 +11977,7 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/wd2_claim_ledger.md",
+          "path": "atlas/ANA-004-WDP/docs/01_substantiated/wd2_claim_ledger.md",
           "lines": "11",
           "quote": "R_∞ is the largest output-preserving update congruence, and every compatible quotient is at least as large."
         }
@@ -12010,22 +12010,22 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean",
             "symbol": "endpoints_apart"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch6.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch6.lean",
             "symbol": "WitnessedDifference.WdpBatch6.carrier_cut_challenge_floor_iff"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch6.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch6.lean",
             "symbol": "WitnessedDifference.WdpBatch6.inert_seed_cannot_generate_irreflexive_cut"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch6.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch6.lean",
             "symbol": "WitnessedDifference.WdpBatch6.seed_round1_cut_and_residual_collapse"
           }
         ],
@@ -12037,7 +12037,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/foundational_bridges.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/foundational_bridges.py",
             "symbol": "apartness_witness"
           }
         ]
@@ -12045,7 +12045,7 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
+          "path": "atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
           "lines": "87",
           "quote": "GEN-WDP-O01 | OPEN FOUNDATIONAL OBLIGATION: justify or explicitly admit the primitive-to-witness carrier"
         }
@@ -12078,32 +12078,32 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12Rep.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12Rep.lean",
             "symbol": "WitnessedDifference.WdpBatch12Rep.wdp_bridge_o02_scoped_preservation_reflection_characterization"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12.lean",
             "symbol": "WitnessedDifference.WdpBatch12.wdp_bridge_o02_scoped_preservation_reflection_characterization"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12.lean",
             "symbol": "WitnessedDifference.WdpBatch12.o02_preservation_reflection_comp"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12.lean",
             "symbol": "WitnessedDifference.WdpBatch12.o02_collision_refutes_preservation_reflection"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/OriginalGenesisObserver.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/OriginalGenesisObserver.lean",
             "symbol": "history_extension_unique"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch6.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch6.lean",
             "symbol": "WitnessedDifference.WdpBatch6.orientation_sensitive_pair_defect_nonreflection"
           }
         ],
@@ -12115,7 +12115,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/obstruction.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/obstruction.py",
             "symbol": "obstruction_signature"
           }
         ]
@@ -12123,7 +12123,7 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
+          "path": "atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
           "lines": "88",
           "quote": "GEN-WDP-O02 | OPEN REFINEMENT OBLIGATION: connect each source transition/admission system to the WDP bridge"
         }
@@ -12155,22 +12155,22 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/GuardedScheduleTopology.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/GuardedScheduleTopology.lean",
             "symbol": "replay_iff_prefixSafe"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch6.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch6.lean",
             "symbol": "WitnessedDifference.WdpBatch6.guarded_3cube_boundary_d2_d1_zero"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch6.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch6.lean",
             "symbol": "WitnessedDifference.WdpBatch6.guarded_3cube_all_six_paths_equal"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch6.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch6.lean",
             "symbol": "WitnessedDifference.WdpBatch6.punctured_2face_holonomy_obstruction"
           }
         ],
@@ -12182,7 +12182,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/obstruction.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/obstruction.py",
             "symbol": "obstruction_signature"
           }
         ]
@@ -12190,7 +12190,7 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
+          "path": "atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
           "lines": "89",
           "quote": "GEN-WDP-O03 | OPEN COHERENCE OBLIGATION: establish dynamic carrier transport, compatible context restrictions"
         }
@@ -12222,22 +12222,22 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12Rep.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12Rep.lean",
             "symbol": "WitnessedDifference.WdpBatch12Rep.wdp_bridge_o04_scoped_operational_readout_and_countermodel"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12.lean",
             "symbol": "WitnessedDifference.WdpBatch12.wdp_bridge_o04_scoped_operational_readout_and_countermodel"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12.lean",
             "symbol": "WitnessedDifference.WdpBatch12.gmat_born_numerator_identity"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteStateEffectReadout.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteStateEffectReadout.lean",
             "symbol": "born_numerator_identity"
           }
         ],
@@ -12249,7 +12249,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/quantum.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/quantum.py",
             "symbol": "to_gaussian_rational"
           }
         ]
@@ -12257,7 +12257,7 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
+          "path": "atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
           "lines": "90",
           "quote": "GEN-WDP-O04 | OPEN OPERATIONAL RECONSTRUCTION: justify effect/probability axioms, scalar and Hilbert choices"
         }
@@ -12290,27 +12290,27 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch13Rep.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch13Rep.lean",
             "symbol": "WitnessedDifference.WdpBatch13Rep.o05_authorization_firewall_and_policy_enforcement_separation"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch13.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch13.lean",
             "symbol": "WitnessedDifference.WdpBatch13.o05_authorization_firewall_and_policy_enforcement_separation"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch13.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch13.lean",
             "symbol": "WitnessedDifference.WdpBatch13.guardedEnforcement_respects_boundary"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FoundationalBridges.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/FoundationalBridges.lean",
             "symbol": "inscription_distinct_marks_apart"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch6.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch6.lean",
             "symbol": "WitnessedDifference.WdpBatch6.receipt_verification_independent_of_jurisdiction"
           }
         ],
@@ -12322,7 +12322,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/foundational_bridges.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/foundational_bridges.py",
             "symbol": "apartness_witness"
           }
         ]
@@ -12330,7 +12330,7 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
+          "path": "atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
           "lines": "91",
           "quote": "GEN-WDP-O05 | OPEN GOVERNANCE REFINEMENT: recover institutionally meaningful jurisdiction, appeal, facts, agreement"
         }
@@ -12362,17 +12362,17 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean",
             "symbol": "WitnessedDifference.WdpBatch2.sharp_observer_completion_formula_gen_wdp_70"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean",
             "symbol": "WitnessedDifference.WdpBatch2.equal_image_regime_reduction"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch2.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean",
             "symbol": "WitnessedDifference.WdpBatch2.native_repair_realization_iff_preimage"
           }
         ],
@@ -12384,7 +12384,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/exact_linear.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/exact_linear.py",
             "symbol": "ExactField"
           }
         ]
@@ -12392,13 +12392,13 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/five_outstanding_derivations.md",
+          "path": "atlas/ANA-004-WDP/docs/02_requiring_derivation/five_outstanding_derivations.md",
           "lines": "11-16",
           "quote": "Sharp observer completion with distinct realization and repair images"
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
+          "path": "atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
           "lines": "81",
           "quote": "GEN-WDP-70 | FINITE_PROPOSITION: distinct realization and repair images give sharp added-row counts"
         }
@@ -12430,27 +12430,27 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/GuardedScheduleTopology.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/GuardedScheduleTopology.lean",
             "symbol": "replay_iff_prefixSafe"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch3.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch3.lean",
             "symbol": "WitnessedDifference.WdpBatch3.star_contraction_reaches_center"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch3.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch3.lean",
             "symbol": "WitnessedDifference.WdpBatch3.star_shaped_swap_complex_connected"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch3.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch3.lean",
             "symbol": "WitnessedDifference.WdpBatch3.star_shaped_loop_cochain_zero"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch3.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch3.lean",
             "symbol": "WitnessedDifference.WdpBatch3.punctured_square_loop_not_contractible"
           }
         ],
@@ -12462,7 +12462,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/obstruction.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/obstruction.py",
             "symbol": "obstruction_signature"
           }
         ]
@@ -12470,13 +12470,13 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/five_outstanding_derivations.md",
+          "path": "atlas/ANA-004-WDP/docs/02_requiring_derivation/five_outstanding_derivations.md",
           "lines": "40-62",
           "quote": "Coherence inside guarded five-edit model swap components"
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
+          "path": "atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
           "lines": "80",
           "quote": "GEN-WDP-69 | PROVED GUARDED COHERENCE UNDER STAR-SHAPED LEGALITY"
         }
@@ -12508,12 +12508,12 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch3.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch3.lean",
             "symbol": "WitnessedDifference.WdpBatch3.obs_decoder_unique_on_nonempty"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch3.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch3.lean",
             "symbol": "WitnessedDifference.WdpBatch3.eight_state_realizable_observation_gen_wdp_71"
           }
         ],
@@ -12525,7 +12525,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/observer.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/observer.py",
             "symbol": "QuotientObserver"
           }
         ]
@@ -12533,13 +12533,13 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/five_outstanding_derivations.md",
+          "path": "atlas/ANA-004-WDP/docs/02_requiring_derivation/five_outstanding_derivations.md",
           "lines": "70-96",
           "quote": "Minimum-cost *realizable* observation for future operations"
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
+          "path": "atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
           "lines": "82",
           "quote": "GEN-WDP-71 | CONDITIONAL_RESULT: supplied cochain squares carry repair classes and closed classes"
         }
@@ -12571,27 +12571,27 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch3.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch3.lean",
             "symbol": "WitnessedDifference.WdpBatch3.reuse_decode_encode2"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch3.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch3.lean",
             "symbol": "WitnessedDifference.WdpBatch3.reuse_encode_decode_image"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch3.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch3.lean",
             "symbol": "WitnessedDifference.WdpBatch3.reuse_soundness_iff"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch3.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch3.lean",
             "symbol": "WitnessedDifference.WdpBatch3.reuse_coverage_iff"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch3.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch3.lean",
             "symbol": "WitnessedDifference.WdpBatch3.reuse_scan_thresholds_and_task2_trap"
           }
         ],
@@ -12603,7 +12603,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/foundational_bridges.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/foundational_bridges.py",
             "symbol": "apartness_witness"
           }
         ]
@@ -12611,13 +12611,13 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/five_outstanding_derivations.md",
+          "path": "atlas/ANA-004-WDP/docs/02_requiring_derivation/five_outstanding_derivations.md",
           "lines": "103-131",
           "quote": "Rejection-rule reuse across changing representations and tasks"
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
+          "path": "atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
           "lines": "83",
           "quote": "GEN-WDP-72 | CONDITIONAL_RESULT: for a supplied typed generating signature and endpoint-typed question theory"
         }
@@ -12649,27 +12649,27 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/NativeFutureCompression.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/NativeFutureCompression.lean",
             "symbol": "horizon_two_composition_bound"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/NativeFutureCompression.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/NativeFutureCompression.lean",
             "symbol": "two_removal_answers_determine_clip"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch3.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch3.lean",
             "symbol": "WitnessedDifference.WdpBatch3.general_horizon_clipped_signed_counts_unique"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch3.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch3.lean",
             "symbol": "WitnessedDifference.WdpBatch3.general_horizon_sharp_collision"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch3.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch3.lean",
             "symbol": "WitnessedDifference.WdpBatch3.general_horizon_composition_bound"
           }
         ],
@@ -12681,7 +12681,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/retention_choices.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/retention_choices.py",
             "symbol": "RetentionSignature"
           }
         ]
@@ -12689,13 +12689,13 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/five_outstanding_derivations.md",
+          "path": "atlas/ANA-004-WDP/docs/02_requiring_derivation/five_outstanding_derivations.md",
           "lines": "139-175",
           "quote": "Future-faithful native five-edit model compression with carrier changes"
         },
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
+          "path": "atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
           "lines": "84",
           "quote": "GEN-WDP-73 | FINITE_PROPOSITION: at most three literal terms, count total at most four"
         }
@@ -12727,12 +12727,12 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
             "symbol": "WDP.AdditiveTensorCompletion.grothendieck_extension"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
             "symbol": "WDP.AdditiveTensorCompletion.tensorFactor_unique"
           }
         ],
@@ -12744,7 +12744,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/quantum.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/quantum.py",
             "symbol": "to_gaussian_rational"
           }
         ]
@@ -12752,7 +12752,7 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
+          "path": "atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
           "lines": "69-70",
           "quote": "GEN-WDP-58 | PROVED FINITE ALGEBRAIC CONSTRUCTION: finite alternatives on a declared generator carrier"
         }
@@ -12782,12 +12782,12 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/DaggerObserverPairing.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/DaggerObserverPairing.lean",
             "symbol": "WDP.DaggerObserverPairing.observerPairing_self_nonnegative"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/DaggerObserverPairing.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/DaggerObserverPairing.lean",
             "symbol": "WDP.DaggerObserverPairing.observerPairing_self_zero_iff_kernel"
           }
         ],
@@ -12799,7 +12799,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/quantum.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/quantum.py",
             "symbol": "to_gaussian_rational"
           }
         ]
@@ -12807,7 +12807,7 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
+          "path": "atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
           "lines": "71-72",
           "quote": "GEN-WDP-60 | PROVED CONDITIONAL DAGGER EXTENSION: a declared involution on typed generators extends uniquely"
         }
@@ -12837,12 +12837,12 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteHermitianization.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteHermitianization.lean",
             "symbol": "WDP.FiniteHermitianization.hermitian_self_nonnegative"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteHermitianization.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteHermitianization.lean",
             "symbol": "WDP.FiniteHermitianization.hermitian_radical_iff_form_radical"
           }
         ],
@@ -12854,7 +12854,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/quantum.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/quantum.py",
             "symbol": "to_gaussian_rational"
           }
         ]
@@ -12862,7 +12862,7 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
+          "path": "atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
           "lines": "73-74",
           "quote": "GEN-WDP-62 | PROVED CONDITIONAL SCALAR CONSTRUCTION: a supplied rational-linear operator satisfying J squared"
         }
@@ -12892,27 +12892,27 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteStateEffectReadout.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteStateEffectReadout.lean",
             "symbol": "WDP.FiniteStateEffectReadout.born_numerator_identity"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteStateEffectReadout.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteStateEffectReadout.lean",
             "symbol": "WDP.FiniteStateEffectReadout.probability_normalized"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch3.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch3.lean",
             "symbol": "WitnessedDifference.WdpBatch3.deformed_probability_normalized"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch3.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch3.lean",
             "symbol": "WitnessedDifference.WdpBatch3.deformed_probability_nonnegative"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch3.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch3.lean",
             "symbol": "WitnessedDifference.WdpBatch3.born_rule_nonselection_gen_wdp_65"
           }
         ],
@@ -12924,7 +12924,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/quantum.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/quantum.py",
             "symbol": "to_gaussian_rational"
           }
         ]
@@ -12932,7 +12932,7 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
+          "path": "atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
           "lines": "76",
           "quote": "GEN-WDP-65 | PROVED READOUT NONSELECTION: positivity, normalization, phase invariance and affinity admit"
         }
@@ -12962,27 +12962,27 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteProcessComposition.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteProcessComposition.lean",
             "symbol": "WDP.FiniteProcessComposition.unitary_mass_preserving"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteProcessComposition.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteProcessComposition.lean",
             "symbol": "WDP.FiniteProcessComposition.postFactor_compose"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteProcessComposition.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteProcessComposition.lean",
             "symbol": "WitnessedDifference.FiniteProcessComposition.nat_two_mul_sq_ne_sq"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteProcessComposition.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteProcessComposition.lean",
             "symbol": "WitnessedDifference.FiniteProcessComposition.int_two_mul_sq_ne_sq"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean",
             "symbol": "WitnessedDifference.WdpBatch4.exact_scalar_hadamard_and_t_obstruction"
           }
         ],
@@ -12994,7 +12994,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/quantum.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/quantum.py",
             "symbol": "to_gaussian_rational"
           }
         ]
@@ -13002,7 +13002,7 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
+          "path": "atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
           "lines": "79",
           "quote": "GEN-WDP-68 | PROVED EXACT SCALAR OBSTRUCTION: no rational scalar squares to one half"
         }
@@ -13034,27 +13034,27 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch6.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch6.lean",
             "symbol": "WitnessedDifference.WdpBatch6.thickened_affine_cell_soundness"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch6.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch6.lean",
             "symbol": "WitnessedDifference.WdpBatch6.thickened_affine_boundary_abstains"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch6.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch6.lean",
             "symbol": "WitnessedDifference.WdpBatch6.thickened_affine_no_false_verdict"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch6.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch6.lean",
             "symbol": "WitnessedDifference.WdpBatch6.thickened_fiber_not_singleton"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch6.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch6.lean",
             "symbol": "WitnessedDifference.WdpBatch6.thickened_affine_dyadic_covering_bound"
           }
         ],
@@ -13066,7 +13066,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/exact_linear.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/exact_linear.py",
             "symbol": "ExactField"
           }
         ]
@@ -13074,7 +13074,7 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/affine_thickening_conjecture.md",
+          "path": "atlas/ANA-004-WDP/docs/02_requiring_derivation/affine_thickening_conjecture.md",
           "lines": "15-18",
           "quote": "finite reduction for affine supports thickened by bounded independent measurement error"
         }
@@ -13106,22 +13106,22 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch13Rep.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch13Rep.lean",
             "symbol": "WitnessedDifference.WdpBatch13Rep.wdp_meron_m1_scoped_finite_correlation_and_scaling_obstruction"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch13.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch13.lean",
             "symbol": "WitnessedDifference.WdpBatch13.wdp_meron_m1_scoped_finite_correlation_and_scaling_obstruction"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch13.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch13.lean",
             "symbol": "WitnessedDifference.WdpBatch13.m1_int_paired_bound"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/TrotterObservableFiltering.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/TrotterObservableFiltering.lean",
             "symbol": "paired_bound"
           }
         ],
@@ -13133,7 +13133,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/open_derivations/meron_spacetime_limit/meron_spacetime_finite_checks.py",
+            "path": "atlas/ANA-004-WDP/docs/02_requiring_derivation/open_derivations/meron_spacetime_limit/meron_spacetime_finite_checks.py",
             "symbol": "layer_transfer"
           }
         ]
@@ -13141,7 +13141,7 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/meron_field_limit_derivations/README.md",
+          "path": "atlas/ANA-004-WDP/docs/02_requiring_derivation/meron_field_limit_derivations/README.md",
           "lines": "26-27",
           "quote": "Prove or refute the missing uniform spatial and time-dependent correlation"
         }
@@ -13171,17 +13171,17 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch13Rep.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch13Rep.lean",
             "symbol": "WitnessedDifference.WdpBatch13Rep.wdp_meron_m2_scoped_fourth_cumulant_nonselection"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch13.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch13.lean",
             "symbol": "WitnessedDifference.WdpBatch13.wdp_meron_m2_scoped_fourth_cumulant_nonselection"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch13.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch13.lean",
             "symbol": "WitnessedDifference.WdpBatch13.binary_spin_fourth_cumulant_neg_two"
           },
           {
@@ -13196,7 +13196,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/meron_field_limit_derivations/code/gate_e_exact_counterexample.py",
+            "path": "atlas/ANA-004-WDP/docs/02_requiring_derivation/meron_field_limit_derivations/code/gate_e_exact_counterexample.py",
             "symbol": "main"
           }
         ]
@@ -13204,7 +13204,7 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/meron_field_limit_derivations/README.md",
+          "path": "atlas/ANA-004-WDP/docs/02_requiring_derivation/meron_field_limit_derivations/README.md",
           "lines": "28-29",
           "quote": "Supply cumulant bounds and a declared topology before asserting a Gaussian"
         }
@@ -13234,17 +13234,17 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch13Rep.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch13Rep.lean",
             "symbol": "WitnessedDifference.WdpBatch13Rep.wdp_meron_m3_gate_e_obstruction_and_margin_bypass"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch13.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch13.lean",
             "symbol": "WitnessedDifference.WdpBatch13.wdp_meron_m3_gate_e_obstruction_and_margin_bypass"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch13.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch13.lean",
             "symbol": "WitnessedDifference.WdpBatch13.m3_margin_positivity_bypass"
           },
           {
@@ -13259,7 +13259,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/meron_field_limit_derivations/code/gate_e_exact_counterexample.py",
+            "path": "atlas/ANA-004-WDP/docs/02_requiring_derivation/meron_field_limit_derivations/code/gate_e_exact_counterexample.py",
             "symbol": "main"
           }
         ]
@@ -13267,7 +13267,7 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/meron_field_limit_derivations/README.md",
+          "path": "atlas/ANA-004-WDP/docs/02_requiring_derivation/meron_field_limit_derivations/README.md",
           "lines": "30-31",
           "quote": "Establish the required all-$M$ spectral statement, or show precisely why"
         }
@@ -13299,22 +13299,22 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/LocalObservationCompletion.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/LocalObservationCompletion.lean",
             "symbol": "decoder_iff"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch6.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch6.lean",
             "symbol": "WitnessedDifference.WdpBatch6.meron_plaquette_syndrome_adapter_sound"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch6.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch6.lean",
             "symbol": "WitnessedDifference.WdpBatch6.meron_single_bond_exact_recovery"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch6.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch6.lean",
             "symbol": "WitnessedDifference.WdpBatch6.meron_quotient_class_ne_physical_operator"
           }
         ],
@@ -13326,7 +13326,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/obstruction.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/obstruction.py",
             "symbol": "obstruction_signature"
           }
         ]
@@ -13334,7 +13334,7 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/meron_field_limit_derivations/README.md",
+          "path": "atlas/ANA-004-WDP/docs/02_requiring_derivation/meron_field_limit_derivations/README.md",
           "lines": "32-33",
           "quote": "Construct native physical observation and repair adapters rather than"
         }
@@ -13364,27 +13364,27 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch6.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch6.lean",
             "symbol": "WitnessedDifference.WdpBatch6.toric_completion_criterion_iff"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch6.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch6.lean",
             "symbol": "WitnessedDifference.WdpBatch6.toric_star_syndrome_sum_zero"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch6.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch6.lean",
             "symbol": "WitnessedDifference.WdpBatch6.toric_restricted_tree_error_injective"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch6.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch6.lean",
             "symbol": "WitnessedDifference.WdpBatch6.toric_cycle_error_in_syndrome_kernel"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch6.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch6.lean",
             "symbol": "WitnessedDifference.WdpBatch6.toric_adaptive_transcript_indistinguishable"
           }
         ],
@@ -13396,7 +13396,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/plan_odm_toric_boundary.py",
+            "path": "atlas/ANA-004-WDP/code/witnessed_difference/plan_odm_toric_boundary.py",
             "symbol": "toric_boundary_witness"
           }
         ]
@@ -13404,7 +13404,7 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/meron_field_limit_derivations/README.md",
+          "path": "atlas/ANA-004-WDP/docs/02_requiring_derivation/meron_field_limit_derivations/README.md",
           "lines": "34-35",
           "quote": "Repair Chapter 23's toric-code kernel, restricted-error rank and adaptivity"
         }
@@ -13438,22 +13438,22 @@
         "lean": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch13Rep.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch13Rep.lean",
             "symbol": "WitnessedDifference.WdpBatch13Rep.wdp_meron_spacetime_finite_history_trace_and_sign_discrepancy"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch13.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch13.lean",
             "symbol": "WitnessedDifference.WdpBatch13.wdp_meron_spacetime_finite_history_trace_and_sign_discrepancy"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch13.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch13.lean",
             "symbol": "WitnessedDifference.WdpBatch13.finite_history_sum_eq_ordered_trace"
           },
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch13.lean",
+            "path": "atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch13.lean",
             "symbol": "WitnessedDifference.WdpBatch13.signed_vs_unsigned_trace_discrepancy"
           },
           {
@@ -13468,7 +13468,7 @@
         "python": [
           {
             "root": "local",
-            "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/open_derivations/meron_spacetime_limit/meron_spacetime_finite_checks.py",
+            "path": "atlas/ANA-004-WDP/docs/02_requiring_derivation/open_derivations/meron_spacetime_limit/meron_spacetime_finite_checks.py",
             "symbol": "layer_transfer"
           }
         ]
@@ -13476,7 +13476,7 @@
       "sources": [
         {
           "root": "local",
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/open_derivations/meron_spacetime_limit/meron_spacetime_proof.md",
+          "path": "atlas/ANA-004-WDP/docs/02_requiring_derivation/open_derivations/meron_spacetime_limit/meron_spacetime_proof.md",
           "lines": "1-9",
           "quote": "The transport header binds the carrier, Hamiltonian, boundary condition, and query to the full-Fock periodic U=t chain"
         }

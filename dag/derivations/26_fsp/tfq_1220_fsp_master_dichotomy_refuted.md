@@ -45,9 +45,9 @@ Cited FermionSignAll.lean::master_finite_fermion_sign_problem_theorem does not e
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `atlas/archive/papers/core/fsp/lean4/FrustratedSpectrumObstruction.lean::disjoint_spectra_obstructs_involution`
-- `atlas/archive/papers/core/fsp/lean4/MeronCharacter.lean::unequal_three_term_cancellation`
-- `atlas/archive/papers/core/fsp/lean4/FermionSignAll.lean::package_mechanization_total`
+- `atlas/ANA-320-FSP/lean4/FrustratedSpectrumObstruction.lean::disjoint_spectra_obstructs_involution`
+- `atlas/ANA-320-FSP/lean4/MeronCharacter.lean::unequal_three_term_cancellation`
+- `atlas/ANA-320-FSP/lean4/FermionSignAll.lean::package_mechanization_total`
 
 ### Rust Certifiers
 - *none*
@@ -74,4 +74,4 @@ Cited FermionSignAll.lean::master_finite_fermion_sign_problem_theorem does not e
   - `atlas/archive/papers/core/fsp/the_problem_of_the_fermion_sign.md:352-362`
   - `atlas/archive/papers/core/fsp/the_problem_of_the_fermion_sign.md:976-980`
   - `atlas/archive/papers/core/fsp/the_problem_of_the_fermion_sign_claim_ledger.md:47-54`
-  - `atlas/archive/papers/core/fsp/lean4/FermionSignAll.lean:54-63`
+  - `atlas/ANA-320-FSP/lean4/FermionSignAll.lean:54-63`

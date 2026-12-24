@@ -18,7 +18,7 @@ Full findings, independent rebuild evidence, and the handoff to Claude are in
 - **TFQ-1058 / FQ-GLEASON-FRAME-CARRIERS:** the supplied carriers and frame definitions only.
 - **TFQ-1059 / FQ-GLEASON-C3-CONTINUOUS-FRAME-FUNCTIONS:** the proved continuous signed C^3 theorem, CONDITIONAL on continuity away from zero.
 - **TFQ-1060 / FQ-BORN-QI3-CONTINUUM-COMPLETION:** CONDITIONAL packaging in
-  `fm/lean/GleasonBornCompletion.lean` of the existing extension lemmas into a unique complex
+  `fm/lean/Sciences/Physics/Quantum/GleasonBornCompletion.lean` of the existing extension lemmas into a unique complex
   density-matrix extension (`born_density_matrix_of_uniformlyRayContinuous`), Hermitian quadratic
   uniqueness (`eq_of_re_dotC_mulVec_self`), and the general quadratic converse
   (`isUniformlyRayContinuous_quadRay`, `uniformlyRayContinuous_frameFunction_iff`), conditional
@@ -129,7 +129,7 @@ infinite-dimensional trace-class states.
 `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean` (checked by the nine-module Gleason audit in
 `dag/derivations/evidence/lean_receipts/gleason_lean_audit.json` across 1,078 declarations using only `propext`,
 `Classical.choice`, and `Quot.sound`, with companion exact rational certificate checks in
-`code/rust/src/gleason_checks/src/finite.rs` (run `gleason-checks finite --check`) and
+`code/rust/sciences/physics/quantum_physics/verification/gleason_checks/finite.rs` (run `gleason-checks finite --check`) and
 `dag/derivations/evidence/lean_receipts/gleason_finite_model_receipt.json`) formalizes the finite and exact-arithmetic
 Gleason model over $\mathbb{Q}(i)^3$:
 
@@ -330,7 +330,7 @@ Gleason model over $\mathbb{Q}(i)^3$:
 
 ## Phases 3–5 Continuum Shadow, Development, and 10-Stage Spine Synthesis
 
-Across `fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean` (79 declarations), `fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean` (212 declarations), and `fm/lean/Studies/ContinuumDerivationSpine.lean` (50 declarations), the 9-module Gleason audit (`dag/derivations/evidence/lean_receipts/gleason_lean_audit.json`, 1,078 declarations total) formalizes the continuum interface and its exact boundaries:
+Across `fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean` (79 declarations), `fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean` (212 declarations), and `fm/lean/Sciences/Physics/Quantum/ContinuumDerivationSpine.lean` (50 declarations), the 9-module Gleason audit (`dag/derivations/evidence/lean_receipts/gleason_lean_audit.json`, 1,078 declarations total) formalizes the continuum interface and its exact boundaries:
 
 1. **Continuum-Shadow Tomography Stability and Constructive Rayleigh Modulus (`fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean`):**
    - Exact fibre-constant descent (`fibreConstant_iff_factorsThroughOnRange`, `descendOnRange_spec`, `descendOnRange_unique`), $\varepsilon$-decoder collision bounds (`approxDecodes_collision_bound`), and 9-ray profile aliasing of `exoticQi3` with the maximally mixed state (`exoticQi3_aliases_maximallyMixed_on_witness_111`).
@@ -345,7 +345,7 @@ Across `fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean` (79 declar
    - **Part F (`TFQ-1059` Real `S^2` and Complex `S^5` Compactness, Isotropic Deflation, and Spectral Ordering in `GleasonReal` / `GleasonComplex` namespaces):** continuity-free unit-sphere bounds $0 \le \inf \le W/3 \le \sup \le W$ (`sSup_sphere3_bounds_of_nonneg`, `sSup_sphereC_bounds_of_nonnegC`), compactness extremum attainment on $S^2 \subset \mathbb{R}^3$ and $S^5 \subset \mathbb{C}^3$ (`attainsExtrema_of_continuousOn_sphere3`, `attainsExtremaC_of_continuousOn_sphereC`), continuity-free orthogonal extrema reduction (`exists_min_perp_of_max_and_min`), continuity-free pure-state and axisymmetric mixed-state Gleason theorems (`pure_state_nonneg_gleason_real`, `axisymmetric_mixed_state_nonneg_gleason_real`, `pure_state_nonneg_gleason_complex`, `axisymmetric_mixed_state_nonneg_gleason_complex`), and general nonnegative triaxial spectral ordering $0 \le \lambda_3 \le \lambda_2 \le \lambda_1 \le W$ (`nonneg_gleason_real_of_continuousOn_sphere3`, `complex_eigenvalues_nonneg_and_ordered`).
    - **Part E (`TFQ-0307` / `TFQ-1059` / `TFQ-1060` $d \ge 3$ subspace restriction and basis replacement):** 3-slot orthonormal basis replacement (`isOrthonormalBasisD_replaceBasis3D`, `sum_replaceBasis3D_sub`), restriction of any $d$-dimensional frame function `IsFrameFunctionD F W` or `HasSubspace3FrameAdditivityD F` to a 3D frame function `IsFrameFunctionC (restrict3D F e₁ e₂ e₃)` (`isFrameFunctionC_restrict3D_of_basis`, `isFrameFunctionC_restrict3D`), continuous 3D-subspace Gleason representation (`gleason_subspace3D_of_continuousD`, `gleason_basis3D_of_continuousD`), continuity-free pure-state 3D-subspace Born rule (`pure_state_nonneg_gleason_subspace3D`, `pure_state_nonneg_gleason_basis3D`), and basis-independent $d \times d$ Rayleigh trace identity (`sum_complexRayleighD_of_isOrthonormalBasisD`, `isFrameFunctionD_complexRayleighD`).
 
-3. **Stages 9–10 Synthesis (`fm/lean/Studies/ContinuumDerivationSpine.lean`):**
+3. **Stages 9–10 Synthesis (`fm/lean/Sciences/Physics/Quantum/ContinuumDerivationSpine.lean`):**
    - **Stage 9 (`continuum_tfq0307_operational_born_synthesis`):** embeds the finite $\mathbb{Q}(i)^3$ no-colouring obstruction into $\mathbb{C}^3$ (`no_zero_one_continuum_frameFunctionC`) and every $d \ge 3$ (`no_zero_one_continuum_subspace3D`, `no_zero_one_continuum_frameFunctionD`), and unites it with the exact `EffectValuation` density-matrix bijection (`HermitianCarrier.state_valuation_correspondence`), the continuity-free pure-state 3D-subspace Born rule (`pure_state_nonneg_gleason_subspace3D`), and the continuous 3D-subspace Gleason representation (`gleason_subspace3D_of_continuousD`).
    - **Stage 10 (`five_node_gleason_and_born_spine_synthesis`):** combines `tfq1057_collar_chain_and_drift_synthesis`, `tfq1059_real_and_complex_sphere_spectral_synthesis`, and `continuum_tfq0307_operational_born_synthesis` across all finite Hilbert dimensions $d \ge 3$.
 

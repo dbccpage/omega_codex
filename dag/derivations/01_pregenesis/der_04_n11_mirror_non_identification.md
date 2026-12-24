@@ -40,7 +40,7 @@ lean_theorems:
   - "constant_extra_fails"
   - "target_bit_extra_suffices"
   - "target_answer_has_no_preferred_presentation"
-rust_oracle: "code/rust/src/wdp/genesis_and_sn.rs"
+rust_oracle: "code/rust/wdp/genesis_and_sn.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/modules.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -54,7 +54,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 - **Statement** The one-referent and two-referent assignments to the same two Bool presentations have the same accessible relation table and different referent-identity answers. No deterministic decoder of that table answers both correctly. Given decidable equality on the extra observation type, the enhanced report permits a correct decoder exactly when the added observation distinguishes those two assignments.
 - **Holds On (Terms)** The two models share the presentation type Bool and the same swap-invariant observation. The target asks whether their two projections name the same referent. A decoder receives the table alone. The constructive completion further uses decidable equality on the value type of the extra observation. The registered DAG terms are `S0_lean_core_host` and `S2_symmetric_closure`.
 - **Discharges / Extends** An equal table forces equal outputs. Contradictory target answers therefore obstruct decoding. An enhanced report pairs the table with the extra value. Testing whether this pair equals the one-referent model's enhanced report defines a correct decoder when the values differ. A constant extra value leaves the collision. Supplying the target bit suffices and leaves the question of how to obtain it open.
-- **Counterexamples / Excluded Scope** The Unit projection identifies the two Bool presentations. Their presentation-level difference survives in the original table. The theorem concerns the stipulated two assignments and observation interface. An observation that a participant can actually obtain still needs its own receipt. As noted in `experiments/0_u0_u1_genesis_results/GENESIS.md`, the `rust_oracle` target (`code/rust/src/wdp/genesis_and_sn.rs`) differs from the live `code/rust/wdp/genesis_and_sn.rs` layout and this node carries a qualification on how external extra-observation terms are supplied (`U0` alone does not manufacture the target bit).
+- **Counterexamples / Excluded Scope** The Unit projection identifies the two Bool presentations. Their presentation-level difference survives in the original table. The theorem concerns the stipulated two assignments and observation interface. An observation that a participant can actually obtain still needs its own receipt. As noted in `experiments/0_u0_u1_genesis_results/GENESIS.md`, the `rust_oracle` target (`code/rust/wdp/genesis_and_sn.rs`) differs from the live `code/rust/wdp/genesis_and_sn.rs` layout and this node carries a qualification on how external extra-observation terms are supplied (`U0` alone does not manufacture the target bit).
 - **Lean / Rust / Receipt Pointers** `lean4/MirrorNonIdentification.lean` (historical source) · [Lean receipt](lean_receipts/mirror_non_identification_verification.json) · [Rust finite checks](../../../code/rust/tests/spine/distinction.rs) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Evidence note](der_04/evidence/mirror_non_identification.md)
 
 ## Two checks on representation

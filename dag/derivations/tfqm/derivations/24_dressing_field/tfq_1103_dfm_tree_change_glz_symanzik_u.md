@@ -47,8 +47,8 @@ The unimodularity check reads a 2x2 minor of T_0 fundamental-cycle vectors on th
 - *none*
 
 ### Python Checks
-- `code/rust/src/ravera_dfm/lib.rs::pillar1`
-- `code/rust/src/ravera_dfm/lib.rs::pillar3`
+- `code/rust/sciences/physics/quantum_physics/field_theory/dressing_field_method/lib.rs::pillar1`
+- `code/rust/sciences/physics/quantum_physics/field_theory/dressing_field_method/lib.rs::pillar3`
 
 ### Cited by the source, not in this checkout
 - *none*
@@ -65,5 +65,5 @@ The unimodularity check reads a 2x2 minor of T_0 fundamental-cycle vectors on th
 
 - **Cited Sources**:
   - `dag/derivations/24_dressing_field/ravera_dfm_dossier.md:91-96`
-  - `code/rust/src/ravera_dfm/lib.rs`
-  - `code/rust/src/ravera_dfm/lib.rs`
+  - `code/rust/sciences/physics/quantum_physics/field_theory/dressing_field_method/lib.rs`
+  - `code/rust/sciences/physics/quantum_physics/field_theory/dressing_field_method/lib.rs`

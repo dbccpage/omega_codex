@@ -36,14 +36,14 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean::WitnessedDifference.WdpBatch4.event_multiset_loses_final_state`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean::WitnessedDifference.WdpBatch4.final_state_loses_occurrence_count`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean::WitnessedDifference.WdpBatch4.report_fiber_decoder_iff`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean::WitnessedDifference.WdpBatch4.event_multiset_loses_final_state`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean::WitnessedDifference.WdpBatch4.final_state_loses_occurrence_count`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean::WitnessedDifference.WdpBatch4.report_fiber_decoder_iff`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean)
 - [`lean4/Imported/WitnessedDifference/WitnessedDifference/ProposalAdmissionBridge.lean::factorization_iff_fiber_constancy`](../../../lean4/Imported/WitnessedDifference/WitnessedDifference/ProposalAdmissionBridge.lean)
-- [`fm/lean/Math/InformationTheory/ReportFiberDescent.lean::ReportFiberDescent.joint_report_sufficient`](../../../lean4/ReportFiberDescent.lean)
-- [`fm/lean/Math/InformationTheory/ReportFiberDescent.lean::ReportFiberDescent.lost_bit_obstruction`](../../../lean4/ReportFiberDescent.lean)
-- [`fm/lean/Math/InformationTheory/ReportFiberDescent.lean::ReportFiberDescent.postprocess_obstruction`](../../../lean4/ReportFiberDescent.lean)
-- [`fm/lean/Math/InformationTheory/ReportFiberDescent.lean::ReportFiberDescent.unique_decoder_iff`](../../../lean4/ReportFiberDescent.lean)
+- [`fm/lean/Math/InformationTheory/ReportFiberDescent.lean::ReportFiberDescent.joint_report_sufficient`](../../../../../fm/lean/Math/InformationTheory/ReportFiberDescent.lean)
+- [`fm/lean/Math/InformationTheory/ReportFiberDescent.lean::ReportFiberDescent.lost_bit_obstruction`](../../../../../fm/lean/Math/InformationTheory/ReportFiberDescent.lean)
+- [`fm/lean/Math/InformationTheory/ReportFiberDescent.lean::ReportFiberDescent.postprocess_obstruction`](../../../../../fm/lean/Math/InformationTheory/ReportFiberDescent.lean)
+- [`fm/lean/Math/InformationTheory/ReportFiberDescent.lean::ReportFiberDescent.unique_decoder_iff`](../../../../../fm/lean/Math/InformationTheory/ReportFiberDescent.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `external:sha256:8f12bd5921d1b1e472ecaf9c5d7ccbc467a2b808ccd452c695dcfbac42e7bc55::ProposalAdmissionModel` (private upstream source, not in this repository)
@@ -59,8 +59,8 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md:14-17`
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_to_wdp_derivation_programme.md:64-92`
+  - `atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md:14-17`
+  - `atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_to_wdp_derivation_programme.md:64-92`
   - `external:sha256:a11697dcdf5788b476d5c2e541b635a81c03e665684f69bd260bc463a03ee458:81-92`
   - `dag/derivations/independent/pgw-wdp-bridge-report-fiber-observer.md:5`
   - `dag/derivations/evidence/lean_receipts/campaign_pgw-wdp-bridge-report-fiber-observer_lean_replay.json:7`

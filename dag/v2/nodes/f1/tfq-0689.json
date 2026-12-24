@@ -72,7 +72,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/core_types.rs",
+      "path": "code/rust/wdp/core_types.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -98,7 +98,7 @@
     "parents": [
       "TFQ-0688"
     ],
-    "primary_rust_module": "code/rust/src/wdp/core_types.rs",
+    "primary_rust_module": "code/rust/wdp/core_types.rs",
     "stage": "06_wdp",
     "uuid": "a987b9ee-64f9-557a-8ae9-7759f49d6991"
   },

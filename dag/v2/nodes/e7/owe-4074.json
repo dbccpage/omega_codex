@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Every query evaluates to exactly one of five statuses; the five statuses partition the query set. Read in dag/derivations/06_wdp/tfq_0597_wdp_ch20_relative_completeness_observer_indexing.md (sha256 33c137be89fa), sec. 1.2. A check exists (code/rust/src/wdp/chapters/ch20_relative_completeness.rs:QueryStatus/evaluate_ch20) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): Every query evaluates to exactly one of five statuses; the five statuses partition the query set. Read in dag/derivations/06_wdp/tfq_0597_wdp_ch20_relative_completeness_observer_indexing.md (sha256 33c137be89fa), sec. 1.2. A check exists (code/rust/wdp/chapters/ch20_relative_completeness.rs:QueryStatus/evaluate_ch20) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "121c1473efd4ad1a1b73e07f781382588fab5904dedf3875471935d53ee1abb4",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

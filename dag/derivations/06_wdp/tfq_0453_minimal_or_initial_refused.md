@@ -15,7 +15,7 @@ lean_module: "WitnessedDifference.WdpBatch7"
 lean_theorems:
   - "WitnessedDifference.WdpBatch7.no_hom_from_self_loop_to_strict_clock"
   - "WitnessedDifference.WdpBatch7.stuttered_adequate_process_not_state_minimal"
-rust_oracle: "code/rust/src/wdp/rejection_and_compression.rs"
+rust_oracle: "code/rust/wdp/rejection_and_compression.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/modules.rs"
   integration: "code/rust/tests/port/wdp.rs"

@@ -1,7 +1,7 @@
 [
   {
     "identity": "scalar-text-evaluation",
-    "source": "checker_support/gaussian_expression.py",
+    "source": "../checker_support/gaussian_expression.py",
     "before": "    _shape(value, 0, 64)",
     "after": "    value = sp.sympify(value)\n    _shape(value, 0, 64)",
     "tests": [
@@ -10,7 +10,7 @@
   },
   {
     "identity": "scalar-preflight-skipped",
-    "source": "checker_support/gaussian_expression.py",
+    "source": "../checker_support/gaussian_expression.py",
     "before": "    _shape(value, 0, 64)",
     "after": "    pass",
     "tests": [
@@ -19,7 +19,7 @@
   },
   {
     "identity": "scalar-depth-limit",
-    "source": "checker_support/gaussian_expression.py",
+    "source": "../checker_support/gaussian_expression.py",
     "before": "depth > 8",
     "after": "depth > 9",
     "tests": [
@@ -28,7 +28,7 @@
   },
   {
     "identity": "scalar-node-limit",
-    "source": "checker_support/gaussian_expression.py",
+    "source": "../checker_support/gaussian_expression.py",
     "before": "or remaining == 0",
     "after": "or remaining == -1",
     "tests": [
@@ -37,7 +37,7 @@
   },
   {
     "identity": "scalar-symbol-admitted",
-    "source": "checker_support/gaussian_expression.py",
+    "source": "../checker_support/gaussian_expression.py",
     "before": "_OPERATORS = (sp.Add, sp.Mul, sp.Pow)",
     "after": "_OPERATORS = (sp.Add, sp.Mul, sp.Pow, sp.Symbol)",
     "tests": [
@@ -46,7 +46,7 @@
   },
   {
     "identity": "scalar-component-prescreen",
-    "source": "checker_support/gaussian_expression.py",
+    "source": "../checker_support/gaussian_expression.py",
     "before": "numerator = rational(int(value.p), \"expression numerator\").numerator\n    denominator = rational(int(value.q), \"expression denominator\").numerator\n    return Q(numerator, denominator)",
     "after": "return Q(int(value.p), int(value.q))",
     "tests": [
@@ -55,7 +55,7 @@
   },
   {
     "identity": "scalar-power-atom-guard",
-    "source": "checker_support/gaussian_expression.py",
+    "source": "../checker_support/gaussian_expression.py",
     "before": "if type(expression.args[1]) not in _RATIONAL_TYPES:",
     "after": "if False:",
     "tests": [
@@ -64,7 +64,7 @@
   },
   {
     "identity": "scalar-power-integer-guard",
-    "source": "checker_support/gaussian_expression.py",
+    "source": "../checker_support/gaussian_expression.py",
     "before": "if exponent.denominator != 1:",
     "after": "if False:",
     "tests": [
@@ -73,7 +73,7 @@
   },
   {
     "identity": "scalar-power-budget",
-    "source": "checker_support/gaussian_expression.py",
+    "source": "../checker_support/gaussian_expression.py",
     "before": "if abs(exponent) > 16:",
     "after": "if abs(exponent) > 17:",
     "tests": [
@@ -82,7 +82,7 @@
   },
   {
     "identity": "scalar-power-inverse",
-    "source": "checker_support/gaussian_expression.py",
+    "source": "../checker_support/gaussian_expression.py",
     "before": "base.inv() if exponent < 0 else base",
     "after": "base",
     "tests": [
@@ -91,7 +91,7 @@
   },
   {
     "identity": "scalar-imaginary-sign",
-    "source": "checker_support/gaussian_expression.py",
+    "source": "../checker_support/gaussian_expression.py",
     "before": "return G(0, 1)",
     "after": "return G(0, -1)",
     "tests": [
@@ -100,7 +100,7 @@
   },
   {
     "identity": "scalar-add-identity",
-    "source": "checker_support/gaussian_expression.py",
+    "source": "../checker_support/gaussian_expression.py",
     "before": "result = G(0) if type(expression) is sp.Add else G(1)",
     "after": "result = G(1)",
     "tests": [
@@ -109,7 +109,7 @@
   },
   {
     "identity": "scalar-multiply-identity",
-    "source": "checker_support/gaussian_expression.py",
+    "source": "../checker_support/gaussian_expression.py",
     "before": "result = G(0) if type(expression) is sp.Add else G(1)",
     "after": "result = G(0)",
     "tests": [
@@ -118,7 +118,7 @@
   },
   {
     "identity": "scalar-owned-value-ignored",
-    "source": "checker_support/gaussian_expression.py",
+    "source": "../checker_support/gaussian_expression.py",
     "before": "return G(value.re, value.im)",
     "after": "return G(1)",
     "tests": [
@@ -127,7 +127,7 @@
   },
   {
     "identity": "scalar-float-coercion",
-    "source": "checker_support/gaussian_expression.py",
+    "source": "../checker_support/gaussian_expression.py",
     "before": "if type(value) in (int, Q):\n        return G(value)",
     "after": "if type(value) in (int, Q, float):\n        return G(Q(value))",
     "tests": [
@@ -136,7 +136,7 @@
   },
   {
     "identity": "scalar-encoding-imaginary-sign",
-    "source": "checker_support/gaussian_expression.py",
+    "source": "../checker_support/gaussian_expression.py",
     "before": "+ sp.I*sp.Rational(value.im.numerator, value.im.denominator)",
     "after": "- sp.I*sp.Rational(value.im.numerator, value.im.denominator)",
     "tests": [
@@ -145,7 +145,7 @@
   },
   {
     "identity": "scalar-encoding-type",
-    "source": "checker_support/gaussian_expression.py",
+    "source": "../checker_support/gaussian_expression.py",
     "before": "if type(value) is not G:",
     "after": "if False:",
     "tests": [
@@ -154,7 +154,7 @@
   },
   {
     "identity": "scalar-public-refusal",
-    "source": "checker_support/gaussian_expression.py",
+    "source": "../checker_support/gaussian_expression.py",
     "before": "return evaluate(_decode, value)",
     "after": "return Outcome(value=_decode(value))",
     "tests": [
@@ -163,7 +163,7 @@
   },
   {
     "identity": "matrix-row-budget",
-    "source": "checker_support/gaussian_matrix.py",
+    "source": "../checker_support/gaussian_matrix.py",
     "before": "sequence(value, \"Gaussian matrix\", maximum=18)",
     "after": "sequence(value, \"Gaussian matrix\", maximum=19)",
     "tests": [
@@ -172,7 +172,7 @@
   },
   {
     "identity": "matrix-preflight-before-scalars",
-    "source": "checker_support/gaussian_matrix.py",
+    "source": "../checker_support/gaussian_matrix.py",
     "before": "layout = tuple(sequence(row, \"Gaussian row\", len(first), 18) for row in outer)\n        owned = tuple(tuple(_decode(entry) for entry in row) for row in layout)",
     "after": "owned = tuple(tuple(_decode(entry) for entry in sequence(row, \"Gaussian row\", len(first), 18)) for row in outer)",
     "tests": [
@@ -181,7 +181,7 @@
   },
   {
     "identity": "matrix-eye-coercion",
-    "source": "checker_support/gaussian_matrix.py",
+    "source": "../checker_support/gaussian_matrix.py",
     "before": "integer(dimension, \"Gaussian matrix dimension\", 1, 18)",
     "after": "int(dimension)",
     "tests": [
@@ -190,7 +190,7 @@
   },
   {
     "identity": "matrix-operand-type",
-    "source": "checker_support/gaussian_matrix.py",
+    "source": "../checker_support/gaussian_matrix.py",
     "before": "if type(value) is not GaussianMatrix:",
     "after": "if False:",
     "tests": [
@@ -199,7 +199,7 @@
   },
   {
     "identity": "matrix-adjoint-conjugation",
-    "source": "checker_support/gaussian_matrix.py",
+    "source": "../checker_support/gaussian_matrix.py",
     "before": "tuple(entry.conj() for entry in column)",
     "after": "tuple(entry for entry in column)",
     "tests": [
@@ -208,7 +208,7 @@
   },
   {
     "identity": "matrix-product-order",
-    "source": "checker_support/gaussian_matrix.py",
+    "source": "../checker_support/gaussian_matrix.py",
     "before": "columns = tuple(zip(*rhs.rows))\n        return GaussianMatrix(tuple(tuple(_dot(row, column) for column in columns) for row in self.rows))",
     "after": "columns = tuple(zip(*self.rows))\n        return GaussianMatrix(tuple(tuple(_dot(row, column) for column in columns) for row in rhs.rows))",
     "tests": [
@@ -217,7 +217,7 @@
   },
   {
     "identity": "matrix-product-columns",
-    "source": "checker_support/gaussian_matrix.py",
+    "source": "../checker_support/gaussian_matrix.py",
     "before": "columns = tuple(zip(*rhs.rows))",
     "after": "columns = rhs.rows",
     "tests": [
@@ -226,7 +226,7 @@
   },
   {
     "identity": "matrix-determinant-singular",
-    "source": "checker_support/gaussian_matrix.py",
+    "source": "../checker_support/gaussian_matrix.py",
     "before": "return G(0)",
     "after": "return G(1)",
     "tests": [
@@ -235,7 +235,7 @@
   },
   {
     "identity": "matrix-determinant-swap-sign",
-    "source": "checker_support/gaussian_matrix.py",
+    "source": "../checker_support/gaussian_matrix.py",
     "before": "result = G(-1).mul(result)",
     "after": "result = result",
     "tests": [
@@ -244,7 +244,7 @@
   },
   {
     "identity": "matrix-determinant-pivot-search",
-    "source": "checker_support/gaussian_matrix.py",
+    "source": "../checker_support/gaussian_matrix.py",
     "before": "rows[i][column] != G(0)",
     "after": "rows[i][column] == G(0)",
     "tests": [
@@ -253,7 +253,7 @@
   },
   {
     "identity": "matrix-determinant-factor",
-    "source": "checker_support/gaussian_matrix.py",
+    "source": "../checker_support/gaussian_matrix.py",
     "before": "row[column].div(pivot[column])",
     "after": "row[column].mul(pivot[column])",
     "tests": [
@@ -262,7 +262,7 @@
   },
   {
     "identity": "matrix-determinant-prefix",
-    "source": "checker_support/gaussian_matrix.py",
+    "source": "../checker_support/gaussian_matrix.py",
     "before": "result = result.mul(rows[column][column])",
     "after": "result = rows[column][column]",
     "tests": [
@@ -271,7 +271,7 @@
   },
   {
     "identity": "matrix-square-check",
-    "source": "checker_support/gaussian_matrix.py",
+    "source": "../checker_support/gaussian_matrix.py",
     "before": "self.require_shape(self.shape[0], self.shape[0])",
     "after": "pass",
     "tests": [
@@ -280,7 +280,7 @@
   },
   {
     "identity": "matrix-export-mutable",
-    "source": "checker_support/gaussian_matrix.py",
+    "source": "../checker_support/gaussian_matrix.py",
     "before": "return sp.ImmutableMatrix(tuple(tuple(_encode(entry) for entry in row) for row in self.rows))",
     "after": "return sp.Matrix(tuple(tuple(_encode(entry) for entry in row) for row in self.rows))",
     "tests": [
@@ -289,7 +289,7 @@
   },
   {
     "identity": "matrix-import-mutable",
-    "source": "checker_support/gaussian_matrix.py",
+    "source": "../checker_support/gaussian_matrix.py",
     "before": "if type(value) is not sp.ImmutableDenseMatrix:",
     "after": "if False:",
     "tests": [
@@ -298,7 +298,7 @@
   },
   {
     "identity": "shared-real-component-budget",
-    "source": "checker_support/gaussian_rational.py",
+    "source": "../checker_support/gaussian_rational.py",
     "before": "rational(re, \"real component\")",
     "after": "Fraction(re)",
     "tests": [
@@ -307,7 +307,7 @@
   },
   {
     "identity": "shared-imaginary-component-budget",
-    "source": "checker_support/gaussian_rational.py",
+    "source": "../checker_support/gaussian_rational.py",
     "before": "rational(im, \"imaginary component\")",
     "after": "Fraction(im)",
     "tests": [
@@ -316,7 +316,7 @@
   },
   {
     "identity": "cycle-tuple-admission",
-    "source": "checker_support/temporal_cycle.py",
+    "source": "../checker_support/temporal_cycle.py",
     "before": "if type(links) is not tuple:",
     "after": "if False:",
     "tests": [
@@ -325,7 +325,7 @@
   },
   {
     "identity": "cycle-even-sites",
-    "source": "checker_support/temporal_cycle.py",
+    "source": "../checker_support/temporal_cycle.py",
     "before": "if len(entries) not in (2, 4, 6):",
     "after": "if len(entries) not in (2, 3, 4, 6):",
     "tests": [
@@ -334,7 +334,7 @@
   },
   {
     "identity": "cycle-unitarity",
-    "source": "checker_support/temporal_cycle.py",
+    "source": "../checker_support/temporal_cycle.py",
     "before": "if link.adjoint().mul(link) != identity:",
     "after": "if False:",
     "tests": [
@@ -343,7 +343,7 @@
   },
   {
     "identity": "cycle-special-unitary",
-    "source": "checker_support/temporal_cycle.py",
+    "source": "../checker_support/temporal_cycle.py",
     "before": "if link.determinant() != G(1):",
     "after": "if False:",
     "tests": [
@@ -352,7 +352,7 @@
   },
   {
     "identity": "cycle-antiperiodic-sign",
-    "source": "checker_support/temporal_cycle.py",
+    "source": "../checker_support/temporal_cycle.py",
     "before": "G(-1) if site == len(links)-1 else G(1)",
     "after": "G(1)",
     "tests": [
@@ -361,7 +361,7 @@
   },
   {
     "identity": "cycle-neighbor",
-    "source": "checker_support/temporal_cycle.py",
+    "source": "../checker_support/temporal_cycle.py",
     "before": "target = (site+1) % len(links)",
     "after": "target = site",
     "tests": [
@@ -370,7 +370,7 @@
   },
   {
     "identity": "cycle-link-transpose",
-    "source": "checker_support/temporal_cycle.py",
+    "source": "../checker_support/temporal_cycle.py",
     "before": "link.rows[i][j].mul(sign)",
     "after": "link.rows[j][i].mul(sign)",
     "tests": [
@@ -379,7 +379,7 @@
   },
   {
     "identity": "cycle-real-mass",
-    "source": "checker_support/temporal_cycle.py",
+    "source": "../checker_support/temporal_cycle.py",
     "before": "if admitted_mass.im != 0:",
     "after": "if False:",
     "tests": [
@@ -388,7 +388,7 @@
   },
   {
     "identity": "cycle-mass-omitted",
-    "source": "checker_support/temporal_cycle.py",
+    "source": "../checker_support/temporal_cycle.py",
     "before": "M.eye(3*self.sites).scale(admitted_mass).add(hopping)",
     "after": "hopping",
     "tests": [
@@ -397,7 +397,7 @@
   },
   {
     "identity": "cycle-adjoint-activity",
-    "source": "checker_support/temporal_cycle.py",
+    "source": "../checker_support/temporal_cycle.py",
     "before": "self._forward.adjoint().scale(activity.inv())",
     "after": "self._forward.adjoint().scale(activity)",
     "tests": [
@@ -406,7 +406,7 @@
   },
   {
     "identity": "cycle-hopping-sign",
-    "source": "checker_support/temporal_cycle.py",
+    "source": "../checker_support/temporal_cycle.py",
     "before": "forward.add(backward.neg())",
     "after": "forward.add(backward)",
     "tests": [
@@ -415,7 +415,7 @@
   },
   {
     "identity": "cycle-hopping-scale",
-    "source": "checker_support/temporal_cycle.py",
+    "source": "../checker_support/temporal_cycle.py",
     "before": "scale(Q(1, 2))",
     "after": "scale(Q(1, 3))",
     "tests": [
@@ -424,7 +424,7 @@
   },
   {
     "identity": "cycle-untranslated-query",
-    "source": "checker_support/temporal_cycle.py",
+    "source": "../checker_support/temporal_cycle.py",
     "before": "return evaluate(self._dirac, mass, fugacity)",
     "after": "return Outcome(value=self._dirac(mass, fugacity))",
     "tests": [
@@ -433,7 +433,7 @@
   },
   {
     "identity": "center-coefficient-shape",
-    "source": "checker_support/center_orbit.py",
+    "source": "../checker_support/center_orbit.py",
     "before": "sequence(coefficients, \"center coefficients\", 7, 7)",
     "after": "sequence(coefficients, \"center coefficients\", maximum=7)",
     "tests": [
@@ -442,7 +442,7 @@
   },
   {
     "identity": "center-expression-degree",
-    "source": "checker_support/center_orbit.py",
+    "source": "../checker_support/center_orbit.py",
     "before": "_T**(i-3)",
     "after": "_T**i",
     "tests": [
@@ -451,7 +451,7 @@
   },
   {
     "identity": "center-rotation-direction",
-    "source": "checker_support/center_orbit.py",
+    "source": "../checker_support/center_orbit.py",
     "before": "((i-3)*k) % 3",
     "after": "((3-i)*k) % 3",
     "tests": [
@@ -460,7 +460,7 @@
   },
   {
     "identity": "center-rotation-order",
-    "source": "checker_support/center_orbit.py",
+    "source": "../checker_support/center_orbit.py",
     "before": "((i-3)*k) % 3",
     "after": "((i-3)*k) % 2",
     "tests": [
@@ -469,7 +469,7 @@
   },
   {
     "identity": "center-evaluation-phase",
-    "source": "checker_support/center_orbit.py",
+    "source": "../checker_support/center_orbit.py",
     "before": "phase = _PHASES[index][i]",
     "after": "phase = _PHASES[0][i]",
     "tests": [
@@ -478,7 +478,7 @@
   },
   {
     "identity": "center-index-coercion",
-    "source": "checker_support/center_orbit.py",
+    "source": "../checker_support/center_orbit.py",
     "before": "integer(center_index, \"center index\", 0, 2)",
     "after": "int(center_index)%3",
     "tests": [
@@ -487,7 +487,7 @@
   },
   {
     "identity": "center-projection-factor",
-    "source": "checker_support/center_orbit.py",
+    "source": "../checker_support/center_orbit.py",
     "before": "value.mul(G(3)) if (i-3) % 3 == 0",
     "after": "value if (i-3) % 3 == 0",
     "tests": [
@@ -496,7 +496,7 @@
   },
   {
     "identity": "center-projection-degrees",
-    "source": "checker_support/center_orbit.py",
+    "source": "../checker_support/center_orbit.py",
     "before": "if (i-3) % 3 == 0",
     "after": "if (i-3) % 2 == 0",
     "tests": [
@@ -505,7 +505,7 @@
   },
   {
     "identity": "center-field-numerator-budget",
-    "source": "checker_support/center_orbit.py",
+    "source": "../checker_support/center_orbit.py",
     "before": "rational(int(coefficient.numerator), \"center-field numerator\")",
     "after": "pass",
     "tests": [
@@ -514,7 +514,7 @@
   },
   {
     "identity": "center-field-denominator-budget",
-    "source": "checker_support/center_orbit.py",
+    "source": "../checker_support/center_orbit.py",
     "before": "rational(int(coefficient.denominator), \"center-field denominator\")",
     "after": "pass",
     "tests": [
@@ -523,7 +523,7 @@
   },
   {
     "identity": "center-direct-real-embedding",
-    "source": "checker_support/center_orbit.py",
+    "source": "../checker_support/center_orbit.py",
     "before": "_FIELD.convert(value.re.numerator)/_FIELD.convert(value.re.denominator)",
     "after": "_FIELD.convert(value.re.numerator)",
     "tests": [
@@ -532,7 +532,7 @@
   },
   {
     "identity": "center-direct-imaginary-embedding",
-    "source": "checker_support/center_orbit.py",
+    "source": "../checker_support/center_orbit.py",
     "before": "_FIELD.convert(value.im.numerator)/_FIELD.convert(value.im.denominator)",
     "after": "_FIELD.convert(value.im.numerator)",
     "tests": [
@@ -541,7 +541,7 @@
   },
   {
     "identity": "center-direct-components-swapped",
-    "source": "checker_support/center_orbit.py",
+    "source": "../checker_support/center_orbit.py",
     "before": "_field_admit(real+imaginary*_IMAGINARY)",
     "after": "_field_admit(imaginary+real*_IMAGINARY)",
     "tests": [
@@ -550,7 +550,7 @@
   },
   {
     "identity": "center-product-degree",
-    "source": "checker_support/center_orbit.py",
+    "source": "../checker_support/center_orbit.py",
     "before": "index = i+j-3",
     "after": "index = i+j-2",
     "tests": [
@@ -559,7 +559,7 @@
   },
   {
     "identity": "center-product-prefix",
-    "source": "checker_support/center_orbit.py",
+    "source": "../checker_support/center_orbit.py",
     "before": "result[index] = result[index]+product",
     "after": "result[index] = product",
     "tests": [
@@ -568,7 +568,7 @@
   },
   {
     "identity": "center-addition",
-    "source": "checker_support/center_orbit.py",
+    "source": "../checker_support/center_orbit.py",
     "before": "tuple(a+b for a, b in zip(self.coefficients, other.coefficients))",
     "after": "tuple(a.mul(b) for a, b in zip(self.coefficients, other.coefficients))",
     "tests": [
@@ -577,7 +577,7 @@
   },
   {
     "identity": "center-scaling",
-    "source": "checker_support/center_orbit.py",
+    "source": "../checker_support/center_orbit.py",
     "before": "tuple(value.mul(factor) for value in self.coefficients)",
     "after": "self.coefficients",
     "tests": [
@@ -586,7 +586,7 @@
   },
   {
     "identity": "center-boundary-unitarity",
-    "source": "checker_support/center_orbit.py",
+    "source": "../checker_support/center_orbit.py",
     "before": "if adjoint.mul(link) != M.eye(3) or link.determinant() != G(1):",
     "after": "if link.determinant() != G(1):",
     "tests": [
@@ -595,7 +595,7 @@
   },
   {
     "identity": "center-boundary-special-unitary",
-    "source": "checker_support/center_orbit.py",
+    "source": "../checker_support/center_orbit.py",
     "before": "if adjoint.mul(link) != M.eye(3) or link.determinant() != G(1):",
     "after": "if adjoint.mul(link) != M.eye(3):",
     "tests": [
@@ -604,7 +604,7 @@
   },
   {
     "identity": "center-boundary-bond-scale",
-    "source": "checker_support/center_orbit.py",
+    "source": "../checker_support/center_orbit.py",
     "before": "link.rows[i][j].div(G(4))",
     "after": "link.rows[i][j].div(G(2))",
     "tests": [
@@ -613,7 +613,7 @@
   },
   {
     "identity": "center-boundary-mass",
-    "source": "checker_support/center_orbit.py",
+    "source": "../checker_support/center_orbit.py",
     "before": "G(3).div(G(2)) if i == j else G(0)",
     "after": "G(1) if i == j else G(0)",
     "tests": [
@@ -622,7 +622,7 @@
   },
   {
     "identity": "center-boundary-permutation-sign",
-    "source": "checker_support/center_orbit.py",
+    "source": "../checker_support/center_orbit.py",
     "before": "term.scale((-1)**inversions)",
     "after": "term",
     "tests": [

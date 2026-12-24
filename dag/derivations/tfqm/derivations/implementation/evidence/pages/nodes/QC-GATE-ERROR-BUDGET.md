@@ -54,7 +54,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/tfq_2615_qc_gate_error_budget.md`
 
-- file: [dag/derivations/29_computation/tfq_2615_qc_gate_error_budget.md](../../../../../../dag/derivations/29_computation/tfq_2615_qc_gate_error_budget.md)
+- file: [dag/derivations/29_computation/tfq_2615_qc_gate_error_budget.md](../../../../../../29_computation/tfq_2615_qc_gate_error_budget.md)
 - sha256 (`lf-normalised`): `35f9156db3b93c40afb6c1af37d6e3482a7024e3b73a8e4c37610c585de7e71b`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-2615

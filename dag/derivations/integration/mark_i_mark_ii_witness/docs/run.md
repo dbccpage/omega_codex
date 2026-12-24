@@ -49,7 +49,7 @@ No declaration depends on `Quot.sound`, `sorry`, or `Classical.choice`. `propext
 Command, from the repository root:
 
 ```powershell
-cargo test --offline --manifest-path atlas/archive/010_mark_i_mark_ii_witness/code/Cargo.toml
+cargo test --offline --manifest-path dag/derivations/integration/mark_i_mark_ii_witness/code/Cargo.toml
 ```
 
 Result: `finite_claims` ran 10 tests, 10 passed, 0 failed. The library unit tests and doc-tests were empty. No test was ignored.

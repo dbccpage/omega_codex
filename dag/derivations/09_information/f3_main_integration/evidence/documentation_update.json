@@ -5,7 +5,7 @@
   "runtime_lean_and_dag_changes": [],
   "atlas_check": {
     "exit_code": 0,
-    "path": "dag/derivations/09_information/f3_main_integration/execution/documentation-atlas.txt",
+    "path": "dag/derivations/09_information/f3_main_integration/evidence/execution/documentation-atlas.txt",
     "sha256": "45a4165dfbc8bfd29a22b9e6f94397eb58f72f990634ac01ddac9c717e35ff00"
   },
   "historical_receipts_unchanged": true,

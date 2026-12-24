@@ -42,13 +42,13 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `fm/lean/Math/FermionSign/LaughlinRootAmbiguity.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/FermionSign/LaughlinRootAmbiguity.lean`
 
-- file: [fm/lean/Math/FermionSign/LaughlinRootAmbiguity.lean](../../../../../../lean4/LaughlinRootAmbiguity.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/FermionSign/LaughlinRootAmbiguity.lean](../../../../../../../../fm/lean/Sciences/Physics/Quantum/FermionSign/LaughlinRootAmbiguity.lean)
 - sha256 (`bytes`): `aa33ac45abf225b5178f5b7e3be26f25f8bafeaf937acef4f06d88e493552fe9`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_fsp-laughlin-exchange-phase_lean_replay.json (LaughlinRootAmbiguity), receipt dag/derivations/evidence/lean_receipts/pr_379_round2_replay.json (LaughlinRootAmbiguity), record TFQ-1208
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-laughlin-exchange-phase_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_fsp-laughlin-exchange-phase_lean_replay.json) (module `LaughlinRootAmbiguity`): recorded sha256 `aa33ac45abf225b5178f5b7e3be26f25f8bafeaf937acef4f06d88e493552fe9` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-laughlin-exchange-phase_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_fsp-laughlin-exchange-phase_lean_replay.json) (module `LaughlinRootAmbiguity`): recorded sha256 `aa33ac45abf225b5178f5b7e3be26f25f8bafeaf937acef4f06d88e493552fe9` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
   - receipt [dag/derivations/evidence/lean_receipts/pr_379_round2_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/pr_379_round2_replay.json) (module `LaughlinRootAmbiguity`): recorded sha256 `aa33ac45abf225b5178f5b7e3be26f25f8bafeaf937acef4f06d88e493552fe9` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build LaughlinRootAmbiguity`
 
@@ -84,7 +84,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1208_fsp_laughlin_exchange_phase.md`
 
-- file: [dag/derivations/26_fsp/tfq_1208_fsp_laughlin_exchange_phase.md](../../../../../../dag/derivations/26_fsp/tfq_1208_fsp_laughlin_exchange_phase.md)
+- file: [dag/derivations/26_fsp/tfq_1208_fsp_laughlin_exchange_phase.md](../../../../../../26_fsp/tfq_1208_fsp_laughlin_exchange_phase.md)
 - sha256 (`lf-normalised`): `cd5123d979d2a2b3d1c6a191e5eb6552377e479f55b6180781b4a5c9d80f174b`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1208
@@ -92,7 +92,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/evidence/lean_receipts/campaign_fsp-laughlin-exchange-phase_lean_replay.json`
 
-- file: [dag/derivations/evidence/lean_receipts/campaign_fsp-laughlin-exchange-phase_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_fsp-laughlin-exchange-phase_lean_replay.json)
+- file: [dag/derivations/evidence/lean_receipts/campaign_fsp-laughlin-exchange-phase_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_fsp-laughlin-exchange-phase_lean_replay.json)
 - sha256 (`lf-normalised`): `8a35b9c722ae1321bf954b346d9c55b07b75e3a0688d038c25968976594bace4`
 - cited in: node.source
 - counts toward the grade: yes

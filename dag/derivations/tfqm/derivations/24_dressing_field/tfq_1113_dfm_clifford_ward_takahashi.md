@@ -40,7 +40,7 @@ The general statement follows by linearity of pslash and multiplication by S_F o
 - *none*
 
 ### Python Checks
-- `code/rust/src/ravera_dfm/lib.rs::pillar4`
+- `code/rust/sciences/physics/quantum_physics/field_theory/dressing_field_method/lib.rs::pillar4`
 
 ### Cited by the source, not in this checkout
 - *none*
@@ -57,4 +57,4 @@ The general statement follows by linearity of pslash and multiplication by S_F o
 
 - **Cited Sources**:
   - `dag/derivations/24_dressing_field/ravera_dfm_dossier.md:135-141`
-  - `code/rust/src/ravera_dfm/lib.rs`
+  - `code/rust/sciences/physics/quantum_physics/field_theory/dressing_field_method/lib.rs`

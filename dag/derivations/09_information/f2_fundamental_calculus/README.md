@@ -1,4 +1,4 @@
-> Moved: `FundamentalCalculus.lean` now lives at [fm/lean/Math/WitnessedDifference/F2/FundamentalCalculus.lean](../../../../lean4/WitnessedDifference/F2/FundamentalCalculus.lean) (module `WitnessedDifference.F2.FundamentalCalculus`, a `WitnessedDifference` Lake root).
+> Moved: `FundamentalCalculus.lean` now lives at [fm/lean/Math/WitnessedDifference/F2/FundamentalCalculus.lean](../../../../fm/lean/Math/WitnessedDifference/F2/FundamentalCalculus.lean) (module `WitnessedDifference.F2.FundamentalCalculus`, a `WitnessedDifference` Lake root).
 
 # F2: a conditional fundamental theorem of calculus
 
@@ -20,12 +20,12 @@ defect curves, their score `C(x)(1-D(x))`, and a necessary interior optimum
 condition. FTC is a new supporting reconstruction, not a claim that the archive
 already contained these proofs.
 
-The formal import is the unchanged [interval-domain module](../../../../lean4/WitnessedDifference/F2/IntervalDomain.lean)
+The formal import is the unchanged [interval-domain module](../../../../fm/lean/Math/WitnessedDifference/F2/IntervalDomain.lean)
 (DER-9127), using DER-9125/9126 and the existing ordered-field interface.
 The finite path sums in
-[PathAction](../../../../lean4/WitnessedDifference/PathAction.lean) (DER-343)
+[PathAction](../../../../fm/lean/Math/WitnessedDifference/PathAction.lean) (DER-343)
 and exact-coboundary identity in
-[DiscreteGaussBonnet](../../../../lean4/WitnessedDifference/DiscreteGaussBonnet.lean)
+[DiscreteGaussBonnet](../../../../fm/lean/Math/WitnessedDifference/DiscreteGaussBonnet.lean)
 (DER-53) inform the construction. They are comparison sources, not formal
 imports: this slice derives the required scalar identities directly in the
 existing field interface. No legacy files or evidence are changed.

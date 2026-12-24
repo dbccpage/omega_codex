@@ -29,7 +29,7 @@ In accordance with strict constructive principles:
 - [`absent: no local lean twin located for lean4/quantum_mechanics`](../../lean4/)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`code/rust/src/wdp/lib.rs`](../../code/rust/src/)
+- [`code/rust/wdp/lib.rs`](../../code/rust/src/)
 - [`code/rust/src/dag_witnesses.rs`](../../code/rust/src/)
 - [`code/rust/src/qm/campaigns/engine_bridge.rs`](../../code/rust/src/)
 - [`absent: no local rust twin located for external:sha256:4799bd7832947fd060449a609277b0884681021ac90fe1f3833a71ac20f0e412`](../../code/rust/src/)

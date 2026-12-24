@@ -12,25 +12,25 @@
   "published_source_comparison": [
     {
       "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
-      "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "omega_path": "atlas/ANA-090-LGGR-I/code/epk_core.py",
       "sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
       "matches": true
     },
     {
       "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
-      "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "omega_path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
       "sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
       "matches": true
     },
     {
       "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
-      "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "omega_path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.md",
       "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
       "matches": true
     },
     {
       "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
-      "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "omega_path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels_claim_ledger.md",
       "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
       "matches": true
     }
@@ -141,12 +141,12 @@
   "s2_ignored_test": "The one ignored test was explicitly run by the passing S3 gate with zero ignored tests.",
   "integration_receipts": [
     {
-      "path": "research/products/2026-11-13_omega_products/s4/review/f5_expert_aggregation/s3_regression_lean_receipt.json",
+      "path": "../../../integration/omega_products_2026-11-13/s4/review/f5_expert_aggregation/s3_regression_lean_receipt.json",
       "sha256": "ce9082610f1763203999fafdc6ff94a9cccac679231eea6d372a5de8976672a2",
       "historical_receipts_unchanged": true
     },
     {
-      "path": "research/products/2026-11-13_omega_products/s4/review/f5_expert_aggregation/circuit_lean_receipt.json",
+      "path": "../../../integration/omega_products_2026-11-13/s4/review/f5_expert_aggregation/circuit_lean_receipt.json",
       "sha256": "e9773fc6f914dfe99903936055d792ad7f25bbe9ebf090c1598a5848f372f552",
       "historical_receipts_unchanged": true
     }
@@ -175,7 +175,7 @@
     }
   ],
   "execution_registry": {
-    "path": "docs/gated_execution_receipts/test_expert_aggregation.json",
+    "path": "../../../integration/verification/evidence/gated_execution_receipts/test_expert_aggregation.json",
     "sha256": "a9a734504d0baf23e483797af9dd8374451b3c46da627090de3013569ed8d33a",
     "result": "PASS",
     "tests_run": 5,

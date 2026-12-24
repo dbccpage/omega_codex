@@ -15,7 +15,7 @@ lean_module: "WitnessedDifference.ObserverAdapterCompleteness"
 lean_theorems:
   - "WitnessedDifference.ObserverAdapterCompleteness.unique_factorization_iff"
   - "WitnessedDifference.ObserverAdapterCompleteness.tuple_map_onto"
-rust_oracle: "code/rust/src/wdp_genesis_bridges/adapter_completeness.rs"
+rust_oracle: "code/rust/wdp/genesis_bridges/adapter_completeness.rs"
 test_tiers:
   unit: "code/rust/tests/port/genesis_bridges.rs"
   integration: "code/rust/tests/port/genesis_bridges.rs"

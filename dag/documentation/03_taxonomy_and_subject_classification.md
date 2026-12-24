@@ -91,7 +91,7 @@ python anomalon/omega_engine/operations/operations/dag/taxonomy/source_crosswalk
 python anomalon/omega_engine/operations/operations/dag/taxonomy/source_crosswalk.py --revision HEAD --atlas-claim TFQ-0324
 python anomalon/omega_engine/operations/operations/dag/taxonomy/source_crosswalk.py --revision HEAD --tfqm-record TFQ-1014
 python anomalon/omega_engine/operations/operations/dag/taxonomy/source_crosswalk.py --revision HEAD --dag-id TFQ-0323 --dag-id TFQ-0324
-python anomalon/omega_engine/operations/operations/dag/taxonomy/source_crosswalk.py --revision HEAD --source code/rust/math/mub/cube_fibers.rs
+python anomalon/omega_engine/operations/operations/dag/taxonomy/source_crosswalk.py --revision HEAD --source code/rust/math/mub/src/cube_fibers.rs
 python anomalon/omega_engine/operations/operations/dag/taxonomy/source_crosswalk.py --revision HEAD --pair MUB-11
 python anomalon/omega_engine/operations/operations/dag/taxonomy/source_crosswalk.py --revision HEAD --pair TFQ-0324 --postgres
 python anomalon/omega_engine/operations/operations/dag/taxonomy/source_crosswalk.py --revision HEAD --summary --postgres

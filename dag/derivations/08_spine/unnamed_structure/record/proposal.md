@@ -5,7 +5,7 @@ would sit if the directionless presentation is approved.
 
 | File and result | Proposed location and source of assumptions |
 |---|---|
-| [C2 UnnamedStructure](../../../../../lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean) and [Presentations](../../../../../lean4/Research/UnnamedStructure/C2/Presentations.lean), orbit and representation equivalences | R1. Record the host and the supplied orbit. Qualify the relation comparison by full support and decidable equality. |
+| [C2 UnnamedStructure](../../../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean) and [Presentations](../../../../../lean4/Research/UnnamedStructure/C2/Presentations.lean), orbit and representation equivalences | R1. Record the host and the supplied orbit. Qualify the relation comparison by full support and decidable equality. |
 | C2 map-class uniqueness and self-swap obstruction | R1 example or adjacent comparison. Record quotienting the equivariant maps and the source equality decisions. Raw unordered pointing remains an obstruction. |
 | C2 binary selection equivalence | OWE-202 candidate resolution. Record the fixed-carrier signature and both implications. Keep metatheoretic strength over unique choice under OWE-200. |
 | [C6 Rebuild](../../../../../lean4/Research/UnnamedStructure/C6/Rebuild.lean) and [OrientationPrice](../../../../../lean4/Research/UnnamedStructure/C6/OrientationPrice.lean) | R1 comparison. Record the selected end and decidable equality. Distinguish per-object existence from uniform extraction. Keep DER-102, DER-333, DER-335 and DER-402 as the oriented results. Link to DER-401 for the unchanged supply comparison. |

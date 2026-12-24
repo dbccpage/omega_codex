@@ -155,13 +155,13 @@ The chain is established, with the declared inputs, up to this statement: *a fix
 Commands and results (this checkout, branch `comp-utm`):
 
 - `lake build GenesisComputation GenesisCompTM GenesisCompUniv`: build completed, no `sorry`, `admit` or `native_decide`; `#print axioms` for 81 declarations in `dag/derivations/evidence/axiom_reports/genesis_to_universal_computation.axioms.txt`.
-- `cargo test --offline -p tfqm_genesis_tm`: 18 tests pass (the file `code/rust/src/wdp/genesis_tm.rs` is also the module `genesis_tm` of the `tfqm_wdp` crate; the standalone crate is `code/rust/src/genesis_tm`).
+- `cargo test --offline -p tfqm_genesis_tm`: 18 tests pass (the file `code/rust/src/wdp/genesis_tm.rs` is also the module `genesis_tm` of the `tfqm_wdp` crate; the standalone crate is `code/rust/genesis_tm`).
 - `pytest code/python/tests/test_genesis_tm.py`: 112 tests pass.
 - `ops/contracts_and_scores/contract_scores.py check`, `dag/derivations/implementation/validate_derivation_dag.py --no-files`, and the three DAG sync `--check` commands are recorded in the commit report.
 
 ## 6. Source map
 
 - Lean: `fm/lean/Studies/GenesisComputation.lean` (C1 to C4, C8), `fm/lean/Studies/GenesisCompTM.lean` (C5), `fm/lean/Studies/GenesisCompUniv.lean` (C6, C7).
-- Rust: `code/rust/src/wdp/genesis_tm.rs` (engine, bounded decider, TM0 encoding, Genesis event mirror, contexts, binary coding), `code/rust/src/genesis_tm/Cargo.toml`.
+- Rust: `code/rust/src/wdp/genesis_tm.rs` (engine, bounded decider, TM0 encoding, Genesis event mirror, contexts, binary coding), `code/rust/genesis_tm/Cargo.toml`.
 - Python: `code/python/src/qm/genesis_tm.py`, `code/python/tests/test_genesis_tm.py`.
 - Axioms: `dag/derivations/evidence/axiom_reports/genesis_to_universal_computation.axioms.txt`.

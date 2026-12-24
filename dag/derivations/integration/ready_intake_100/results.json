@@ -13,7 +13,7 @@
         "DER-384"
       ],
       "sources": [
-        "code/rust/src/tfqm_import/engine/engine_measurement/src/finite_chain_clock.rs"
+        "code/rust/core/measurement/finite_chain_clock.rs"
       ],
       "derivation": "Set eᵢ = κ(rᵢ₊₁−rᵢ)−dᵢ. Summing from s to t−1 cancels every internal reading and leaves precisely the signed interval discrepancy. Its absolute value is at most Σ|eᵢ| ≤ Σβᵢ, including the empty interval. Apply this identity on each block. Retaining its endpoints and total duration preserves its signed error exactly. A refined block with total fine budget at most its old budget therefore meets the old bound on every interval of retained endpoints.",
       "verification": "written derivation"
@@ -26,7 +26,7 @@
       ],
       "sources": [
         "code/rust/tests/tfqm_majorana/majorana_parity_algebra.rs",
-        "code/rust/src/tfqm_import/engine/engine_majorana/src/majorana_fock_algebra.rs"
+        "code/rust/sciences/physics/quantum_physics/majorana/majorana_fock_algebra.rs"
       ],
       "derivation": "Write A=γₐ₊₁γₐ. The Clifford relations give A*=−A, A²=−I and [A,P]=0. Thus U*U=I, U²=iA and U⁴=I. For adjacent bilinears A,B one has AB=−BA and (1+A)(1+B)(1+A)=2(A+B), symmetric in A,B. The two-factor products differ by 2AB before multiplication by their common scalar. Disjoint bilinears commute by four interchanges.",
       "verification": "written derivation and exact Majorana integration"
@@ -39,7 +39,7 @@
       ],
       "sources": [
         "code/rust/tests/ready_followup.rs",
-        "code/rust/src/tfqm_import/engine/engine_majorana/src/braid_action.rs"
+        "code/rust/sciences/physics/quantum_physics/majorana/braid_action.rs"
       ],
       "derivation": "Conjugate each generator by (1+A)/√2. A generator commuting with A stays fixed. For γⱼ and γⱼ₊₁ the conjugates are Aγⱼ=γⱼ₊₁ and Aγⱼ₊₁=−γⱼ. Inverting reverses the signed swap. Both adjacent three-letter products send the ordered triple to (γⱼ₊₂,−γⱼ₊₁,γⱼ), while disjoint swaps commute. This computes the Fock action on every generator for each requested size.",
       "verification": "written derivation and signed Fock integration"
@@ -100,7 +100,7 @@
       ],
       "sources": [
         "code/rust/tests/tfqm_majorana/majorana_parity_algebra.rs",
-        "code/rust/src/tfqm_import/engine/engine_majorana/src/majorana_fock_algebra.rs"
+        "code/rust/sciences/physics/quantum_physics/majorana/majorana_fock_algebra.rs"
       ],
       "derivation": "Encode each real bilinear coefficient by opposite entries in A. The open chain leaves two zero rows. Adding the end bond gives a unique perfect matching of the six modes and hence a single nonzero Pfaffian monomial. Reversing just that bond negates it. The skew determinant is the square of the Pfaffian for all three matrices. Every iγⱼγₖ is self-adjoint and even, so every real linear combination preserves parity.",
       "verification": "written derivation and exact Majorana integration"
@@ -124,7 +124,7 @@
         "DER-260"
       ],
       "sources": [
-        "code/rust/src/lie_theory/src/pauli_symplectic.rs"
+        "code/rust/math/lie_theory/pauli_symplectic.rs"
       ],
       "derivation": "Counting ordered symplectic bases gives 3·2 in dimension two. In dimension four the first nonzero vector has 15 choices, its partner has 8, and their symplectic complement supplies 6 bases. An automorphism is determined by its basis images. Exact breadth-first closure from the declared generators checks MᵀJM=J for each matrix and reaches both upper bounds, 6 and 720.",
       "verification": "written derivation and Clifford regression"
@@ -136,8 +136,8 @@
         "DER-260"
       ],
       "sources": [
-        "code/rust/src/lie_theory/tests/clifford_regression.rs",
-        "code/rust/src/lie_theory/src/pauli_symplectic.rs"
+        "code/rust/math/lie_theory/tests/clifford_regression.rs",
+        "code/rust/math/lie_theory/pauli_symplectic.rs"
       ],
       "derivation": "On Pauli labels H interchanges X,Z and S fixes Z and sends X to XZ modulo phase. These generate all six permutations of the three nonzero labels. Starting at the identity and multiplying exact cyclotomic matrices by H and S closes at 192 distinct elements. Each fibre is a coset of the kernel and has 192/6=32 elements.",
       "verification": "written derivation and Clifford regression"
@@ -149,7 +149,7 @@
         "DER-197"
       ],
       "sources": [
-        "code/rust/src/lie_theory/src/su2.rs"
+        "code/rust/math/lie_theory/su2.rs"
       ],
       "derivation": "Conjugating pure quaternions determines the conjugator up to a central rational scalar. Such a representative scales to norm one exactly when its norm is a rational square, with two choices of sign. Quaternion norm is multiplicative. Among the orientation-preserving signed coordinate permutations, diagonal sign changes and cyclic permutations have unit lifts (coordinate units and (1±i±j±k)/2). They form the order-12 even subgroup. A quarter turn has representative 1+k of norm 2, so its other coset has class 2. The example 2+i has norm 5.",
       "verification": "written derivation"
@@ -175,7 +175,7 @@
       "sources": [
         "code/rust/tests/ready_followup.rs",
         "code/rust/tests/tfqm_majorana/majorana_parity_algebra.rs",
-        "code/rust/src/tfqm_import/engine/engine_majorana/src/majorana_fock_algebra.rs"
+        "code/rust/sciences/physics/quantum_physics/majorana/majorana_fock_algebra.rs"
       ],
       "derivation": "The scalar (1+i)/2 equals exp(iπ/4)/√2. Applying the Clifford calculation of OWE-3096 and OWE-3097 gives the two signed conjugates, inverse action and adjacent and distant relations. The exact two-mode word closure in OWE-3099 gives 768, including phases. Together these apply to all generators present at one through three sites.",
       "verification": "written derivation and exact Majorana integration"
@@ -189,8 +189,8 @@
       "sources": [
         "code/rust/tests/ready_followup.rs",
         "code/rust/tests/tfqm_majorana/majorana_parity_algebra.rs",
-        "code/rust/src/tfqm_import/engine/engine_majorana/src/majorana_fock_algebra.rs",
-        "code/rust/src/tfqm_import/engine/engine_majorana/src/sparse_kitaev.rs"
+        "code/rust/sciences/physics/quantum_physics/majorana/majorana_fock_algebra.rs",
+        "code/rust/sciences/physics/quantum_physics/majorana/sparse_kitaev.rs"
       ],
       "derivation": "For distinct a,b, [iγₐγᵦ,γₖ]=2i(δᵦₖγₐ−δₐₖγᵦ). Linearity therefore computes the dense commutator from the sparse coefficient list at any rational parameter choice, including the three controls. At unit sweet-spot coupling only the disjoint interior pairs occur. Their signs and the free end occupation give multiplicities (2,2) and (2,4,2), with one ground state of each parity as in OWE-3102.",
       "verification": "written derivation and exact Majorana integration"
@@ -202,7 +202,7 @@
         "DER-113"
       ],
       "sources": [
-        "code/rust/src/lie_theory/src/heisenberg.rs"
+        "code/rust/math/lie_theory/heisenberg.rs"
       ],
       "derivation": "Order the monomial basis by degree. DX has diagonal (1,2,…,p−1,0) and XD has diagonal (0,1,…,p−1). Their difference is all ones modulo p, including the last entry. Off-diagonal entries vanish. The identity thus has zero trace in this representation.",
       "verification": "written derivation"
@@ -252,7 +252,7 @@
         "DER-175"
       ],
       "sources": [
-        "code/rust/src/number_theory/src/character_sums.rs"
+        "code/rust/math/number_theory/character_sums.rs"
       ],
       "derivation": "Translation by t multiplies a linear character sum by ψ(ct); choose t with ψ(ct)≠1 to get zero. Complete the square in G and discard the unit phase. In its absolute square the invertible change (x,y)↦(x−y,x+y) gives Σᵤ,ᵥψ(auv)=q. For a prime, write g=Σχ(t)ζᵗ using the quadratic character. Complex conjugation gives ḡ=χ(−1)g, hence g²=χ(−1)p. Between distinct chirp slopes the normalized inner product has modulus √q/q; at one slope ordinary character orthogonality gives an orthonormal basis.",
       "verification": "written derivation"
@@ -339,7 +339,7 @@
       "sources": [
         "code/rust/tests/queue_contextuality.rs",
         "code/rust/tests/ready_followup.rs",
-        "code/rust/src/quantum_physics/src/contextuality_obstruction.rs"
+        "code/rust/sciences/physics/quantum_physics/foundations/contextuality/contextuality_obstruction.rs"
       ],
       "derivation": "Use the specified parity presheaf: differences of the chosen local base sections give a closed overlap cochain. Changing local sections adds a δ⁰ coboundary. Thus solving δ⁰x=discrepancy tests the named class. For X1, summing the nine odd parity constraints counts each ray twice, an inconsistency. For X2 the checker reconstructs and directly verifies (1,1,0,0). The new Rust regression computes both classes. For binary empirical tables the incidence matrix M of deterministic assignments gives the maximum noncontextual mass by maximizing Σλ subject to Mλ≤e, λ≥0. A matched dual bound y≥0, Mᵀy≥1 certifies the optimum; the contextual fraction is one minus that mass.",
       "verification": "written derivation and exact discrepancy regression and LP packing"
@@ -351,7 +351,7 @@
         "DER-200"
       ],
       "sources": [
-        "code/rust/src/quantum_physics/src/finite_bell_extension.rs"
+        "code/rust/sciences/physics/quantum_physics/foundations/bell/finite_bell_extension.rs"
       ],
       "derivation": "Make one column of M per complete deterministic assignment, one row per observed setting and outcome, and enter 1 when they agree. A distribution on assignments gives Mλ=e; summing a normalized context forces Σλ=1. Conversely stochastic local responses can be pre-sampled for all settings conditionally on the hidden variable to produce such λ. Infeasibility of Mλ=e, λ≥0 gives y with Mᵀy≥0 and y·e<0, which a checker can replay by dot products alone.",
       "verification": "written derivation"
@@ -424,7 +424,7 @@
       ],
       "sources": [
         "code/rust/tests/ready_intake.rs",
-        "code/rust/src/quantum_physics/src/stabilizer_code_distance.rs"
+        "code/rust/sciences/physics/quantum_physics/error_correction/stabilizer_code_distance.rs"
       ],
       "derivation": "Use binary symplectic Pauli labels modulo phase. Commuting with every generator is membership in S⊥, and logical triviality is membership in their binary span S. Enumerate strings by increasing support size, testing those two conditions; k=n−rank(S) tolerates redundant generators. The five generator lists in ready_intake give (n,k,d)=(9,1,3),(4,2,2),(7,1,3),(5,1,3),(3,1,1). For correction the differences E*F of candidate errors must also be tested: X and Y on one site have product proportional to Z, omitted by the restricted {X,Y} alphabet of the bit-flip code.",
       "verification": "written derivation and existing stabilizer integration"
@@ -436,7 +436,7 @@
         "DER-260"
       ],
       "sources": [
-        "code/rust/src/quantum_physics/src/stabilizer_code_distance.rs"
+        "code/rust/sciences/physics/quantum_physics/error_correction/stabilizer_code_distance.rs"
       ],
       "derivation": "The four cyclic five-qubit stabilizers span 16 binary labels, 15 of weight four. Their 64-element symplectic orthogonal has B_w equal to the coefficient of tʷ in ((1+3t)⁵+15(1+3t)(1−t)⁴)/16 by the character sum for membership in S⊥. Expansion yields (1,0,0,30,15,18). Here 1+3·5=16=2⁵⁻¹ and 5−1=2(3−1), saturating Hamming and Singleton. With the zero stabilizer the transform is (1+3t)⁶⁴, hence the full counts.",
       "verification": "written derivation"
@@ -449,7 +449,7 @@
       ],
       "sources": [
         "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/tests/test_e2e_frame_function_control.py",
-        "code/rust/src/quantum_physics/src/quantum_import_finite_maps.rs"
+        "code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps.rs"
       ],
       "derivation": "Construct A from basis membership and B from the independent symmetric coordinates of each normalized projector. Frame laws solve Af=1. Trace-one forms map into that affine space with dimension rank(B)−1. Rational elimination gives dimensions 7,9,9 on the Cabello prefixes and 9 on Peres, equal to the corresponding projection dimensions. Binary elimination on the full tables has ranks 8 and 14 and produces an inconsistent augmented row. For the displayed ρ₂, trace=1, its first 2×2 minor is −1/16 and its form on (2,1,0,0) is −1/2. The frame-function replay evaluates every ray on both lists.",
       "verification": "written derivation and finite frame tables"
@@ -461,7 +461,7 @@
         "DER-62"
       ],
       "sources": [
-        "code/rust/src/quantum_physics/src/tomography.rs"
+        "code/rust/sciences/physics/quantum_physics/measurement/tomography.rs"
       ],
       "derivation": "At each declared complete MUB family the projector Gram matrix has the within-basis δ and cross-basis 1/d entries. The spanning argument of OWE-3129 works over the specified cyclotomic field at its chosen complex embedding and gives the exact inverse ΣpΠ−I for d=2,3,4. For supplied tables test per-basis normalization and Hermiticity, then PSD at the designated real place; inversion alone only returns a trace-one operator.",
       "verification": "written derivation"
@@ -486,7 +486,7 @@
         "DER-85"
       ],
       "sources": [
-        "code/rust/src/quantum_physics/src/power_rule_outcomes.rs"
+        "code/rust/sciences/physics/quantum_physics/foundations/born_rule/power_rule_outcomes.rs"
       ],
       "derivation": "Use ψ=(1,1,0) and rotate the last two basis axes by the rational 3–4–5 rotation. At the shared first ray the denominators become 2 and 1+(3/5)ᵖ+(4/5)ᵖ. For positive p the latter decreases strictly through 2 at p=2. Parseval gives basis independence there. In dimension two the perpendicular ray is unique. For ψ=e₁ the diagonal is forced to (1,0). On r=(3,4)/5 the first-power value 3/7 forces Re ρ₁₂=1/14. On s=(4,3)/5 the quadratic prediction is 124/175 against 4/7, independent of the invisible imaginary entry. The real representative has determinant −1/196.",
       "verification": "written derivation"
@@ -561,7 +561,7 @@
       "sources": [
         "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/tests/test_e2e_frame_function_control.py",
         "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/src/qm/frame_function.py",
-        "code/rust/src/tfqm_import/qm/campaigns/frame_function.rs"
+        "code/rust/sciences/physics/quantum_physics/verification/campaigns/frame_function.rs"
       ],
       "derivation": "The first two coordinates of v=(2,1,0,0) give vᵀρv=−1+1/2=−1/2, whereas Trρ=1. For each normalized Cabello ray use vᵀρv/(vᵀv); direct evaluation on the 18 rays gives nonnegative weights, and summing the four orthogonal projectors gives I on every basis. The projectors span the real symmetric matrices, making this indefinite real representative unique. Even a complex PSD representative would have PSD real part on real vectors.",
       "verification": "written derivation and finite frame tables"
@@ -586,7 +586,7 @@
       ],
       "sources": [
         "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/src/qm/weyl_ccr_residual.py",
-        "code/rust/src/lie_theory/src/heisenberg.rs"
+        "code/rust/math/lie_theory/heisenberg.rs"
       ],
       "derivation": "The product rule gives D(xf)−xDf=f before reduction and differentiation preserves the ideal (xᵖ). Therefore [D,X] acts identically on the p-dimensional quotient. This is compatible with cyclicity of the trace because p=0 in the field. Taking c=1 in this representation exhibits the necessity of a nonzero dimension scalar in the obstruction.",
       "verification": "written derivation"
@@ -623,7 +623,7 @@
         "TFQ-0579"
       ],
       "sources": [
-        "fm/lean/BornGaussianTomographyReduction.lean",
+        "fm/lean/Sciences/Physics/Quantum/BornGaussianTomographyReduction.lean",
         "dag/derivations/tfqm/derivations/10_finite_qm_core/pointwise_vs_uniform_note.md",
         "dag/derivations/integration/ready_intake_25/qi3_lean_replay.json"
       ],
@@ -639,7 +639,7 @@
       "sources": [
         "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/tests/test_e2e_frame_function_control.py",
         "dag/derivations/tfqm/derivations/10_finite_qm_core/sources/frame_function_finite_map.md",
-        "dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics.md"
+        "dag/derivations/10_finite_qm_core/finite_quantum_mechanics.md"
       ],
       "derivation": "Let B map a symmetric form to the vector of projector traces. Every basis sums to I, so trace-one forms lie inside Af=1. For the six- and nine-basis Cabello tables, and the Peres table, rank B=10 and the constraint nullity is 9. The inclusion between affine spaces of dimension nine is equality; the zero kernel on Sym₄ makes the form unique. The three-basis prefix has rank B=8, giving seven affine dimensions and a nontrivial kernel. The rational row-rank calculations work unchanged over the reals.",
       "verification": "written derivation and finite frame tables"
@@ -666,7 +666,7 @@
       ],
       "sources": [
         "dag/derivations/integration/ready_intake_100/replay.py",
-        "dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics.md"
+        "dag/derivations/10_finite_qm_core/finite_quantum_mechanics.md"
       ],
       "derivation": "View each ray as an edge joining its two tetrads. A vertex has independent positive-support incidence columns: a dependence permits perturbations of either sign. A leaf forces its only edge to have weight one and exhausts both endpoints. Other connected support components have minimum degree two and, by column independence, at most as many edges as vertices. They are cycles; even cycles have an alternating dependence, odd cycles force weight one half. Thus it suffices to enumerate doubled edge weights 0,1,2, test all tetrads, and retain independent supports. Solving the ten projector coordinates and computing exact characteristic polynomials gives multiplicities 24,72,2,48. Their least roots are respectively −1/2,(1−√2)/2,−1/2,(1−√3)/4. All 146 are indefinite.",
       "verification": "written derivation and independent finite enumeration"
@@ -679,7 +679,7 @@
       ],
       "sources": [
         "code/rust/tests/ready_intake.rs",
-        "code/rust/src/tfqm_import/qm/campaigns/context_thresholds.rs"
+        "code/rust/sciences/physics/quantum_physics/verification/campaigns/context_thresholds.rs"
       ],
       "derivation": "Make a Boolean variable per ray. Orthogonal pairs forbid simultaneous ones; every orthogonal triad additionally requires at least one. Branch on unset variables, propagating each forbidden pair and each singleton remaining in a triad. A contradiction at every leaf proves infeasibility by exhaustive binary case splitting. The exact Peres and conductor-12 tests exercise the specified finite searches. The conductor result concerns only the generated bounded configurations.",
       "verification": "written derivation and bounded contextuality regressions"
@@ -691,7 +691,7 @@
         "DER-113"
       ],
       "sources": [
-        "code/rust/src/tfqm_import/qm/campaigns/weyl_ccr_residual.rs"
+        "code/rust/sciences/physics/quantum_physics/verification/campaigns/weyl_ccr_residual.rs"
       ],
       "derivation": "By cyclic invariance Tr(AB−BA)=0; taking the trace of λI gives nλ=0. For positive n in characteristic zero this implies λ=0. The p-dimensional derivative/shift pair of OWE-3105 realizes λ=1 in characteristic p; taking direct sums also gives every positive dimension divisible by p.",
       "verification": "written derivation"
@@ -770,7 +770,7 @@
       "sources": [
         "dag/derivations/integration/ready_intake_100/replay.py",
         "dag/derivations/tfqm/derivations/independent/fq-gleason-qi3-frame-functions.md",
-        "fm/lean/BornGaussianRationalNoColouring.lean"
+        "fm/lean/Sciences/Physics/Quantum/BornGaussianRationalNoColouring.lean"
       ],
       "derivation": "Take one primitive representative up to sign in the integer cube of radius two. Direct dot products give 49 rays, 138 orthogonal pairs and 26 internal orthogonal triples. Every orthogonal pair extends by its integer cross product, so any global assignment must satisfy the pair inequalities even when the third ray leaves the box. Exhaustive propagation and two-way branching in replay.py gives no solution with both constraint families. Each deletion control has a solution. Restriction of any Gaussian-rational assignment would yield a forbidden assignment on the same real rays.",
       "verification": "written derivation and independent finite enumeration"
@@ -782,7 +782,7 @@
         "DER-255"
       ],
       "sources": [
-        "code/rust/src/functional/src/gamma_reconciliation.rs"
+        "code/rust/functional/gamma_reconciliation.rs"
       ],
       "derivation": "The raw norm is the support function of DᵀK_w. Applying the cochain LP dual to minimize over u imposes Aᵀy=0, giving the support function of DᵀB_w. Compact rational polytopes agree exactly when all their support values agree. Inclusion one way is automatic; the other is tested on projections of the box vertices. A separating functional x for a missing vertex gives a strict gap and an optimal repair u exists by finite LP. Raw zero means Dx=0 and quotient zero means Dx∈im A, so equivalence is im D∩im A={0}. Descent along d₀ requires Dd₀=0 before quotienting and columns of Dd₀ in im A afterwards, equivalently Dd₀=AG.",
       "verification": "written derivation"
@@ -808,7 +808,7 @@
       ],
       "sources": [
         "fm/lean/Math/Reasoning/QueueTerms.lean",
-        "dag/derivations/integration/ready_intake_100/QueueTerms.json"
+        "dag/derivations/integration/ready_intake_100/evidence/QueueTerms.json"
       ],
       "derivation": "Suppose a successful plan of length at most h in the true model begins with u. Its remaining path is a continuation witness for u in that compatible model. This contradicts the pruning premise that every compatible model lacks any such continuation. The quantifier order is essential: different models can have different successful plans.",
       "owner": "DER-16376",
@@ -833,7 +833,7 @@
         "DER-263"
       ],
       "sources": [
-        "fm/lean/DerivationDagQMClosure.lean"
+        "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean"
       ],
       "derivation": "The current native declaration ds_qm072_bit_shadow_q1_q4_obstruction_and_p7_c10_bloch_refutation states the finite accounting directly. Complement mass is p+(tot−p)=tot. The listed sign choices give equal starting squares and distinct readout sums 2,−2,0. The two unit controls have squared norm one, while doubling the listed coordinate yields four. These are precisely the finite integer witnesses in the declaration. The older missing-registration observation no longer requires a duplicate theorem.",
       "verification": "written derivation"
@@ -883,7 +883,7 @@
         "DER-15"
       ],
       "sources": [
-        "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py"
+        "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_10_post_seal_checks.py"
       ],
       "derivation": "A vertex bit adds to the two edges it meets. Their sum around the triangle changes by twice the sum of the three vertex bits, zero in 𝔽₂. All eight vertex choices preserve odd parity. Each of six independent half-edge flips occurs once in the cycle sum. Toggling a fixed half-edge pairs the 64 choices into 32 opposite-parity pairs.",
       "verification": "written derivation and finite marking or parity controls"
@@ -895,7 +895,7 @@
         "DER-15"
       ],
       "sources": [
-        "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py"
+        "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_10_post_seal_checks.py"
       ],
       "derivation": "For a slot assignment h the new holonomy is 1+Σh over six slots modulo two. The kernel of the nonzero sum map has dimension five, giving 32 even choices that preserve the original holonomy and 32 odd choices that cure it. The three-bit vertex image repeats each bit twice and lies entirely in that kernel. The post-seal replay obtains the same counts.",
       "verification": "written derivation and finite marking or parity controls"
@@ -907,7 +907,7 @@
         "DER-03"
       ],
       "sources": [
-        "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md"
+        "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_10_post_seal_inventory.md"
       ],
       "derivation": "If a strict order has a comparable pair x<y, irreflexivity gives x≠y. The transposition exchanging x and y belongs to Sym(M), so invariance gives y<x. Transitivity gives x<x, a contradiction. Hence the only invariant strict partial order is empty on every carrier of the stated size.",
       "verification": "written derivation"
@@ -919,7 +919,7 @@
         "DER-07"
       ],
       "sources": [
-        "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_deletions.py"
+        "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_3_regime_deletions.py"
       ],
       "derivation": "From the empty-form two-datum regime add one k-ary form and the one instance (1,…,1), k≥1. The context plugging its hole with 1 succeeds and with 0 fails. With only one edit there is either no form or no instance, so separability needs at least two edits. Any isomorphism preserves the arity of the unique form, separating all different k. The replay also checks all ten pairs through k=5.",
       "verification": "written derivation and finite marking or parity controls"
@@ -931,7 +931,7 @@
         "DER-07"
       ],
       "sources": [
-        "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_deletions.py"
+        "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_3_regime_deletions.py"
       ],
       "derivation": "For each positive integer k, markK(k) adds the form and a single marked tuple. The response length μ₁ counts items, independent of the tuple length, so every such response costs two and separates 0 from 1. Arity is invariant under relabeling and takes arbitrarily many values. The two-item lower bound of OWE-3189 shows these are ties at the minimum.",
       "verification": "written derivation and finite marking or parity controls"
@@ -943,7 +943,7 @@
         "DER-06"
       ],
       "sources": [
-        "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py"
+        "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_5_forcing_checks.py"
       ],
       "derivation": "To compare filling all holes by x versus all by y, replace one occurrence at a time. A changed Boolean result at the endpoints forces a change at an adjacent pair in this finite sequence. Freezing the other entries gives a separating one-hole context. The reverse implication uses the one-hole context itself. Enumeration across the 8,424 well-formed regimes of the forcing script gives zero separability mismatches.",
       "verification": "written derivation and finite marking or parity controls"
@@ -955,7 +955,7 @@
         "DER-07"
       ],
       "sources": [
-        "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py"
+        "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_5_forcing_checks.py"
       ],
       "derivation": "On R2L and R2F a separating response must add a form and an instance, and some used form has positive arity. Thus the item and new-form arity costs are at least two and one. A unary mark attains both bounds at once. The forcing replay also checks the declared context-cost version at its minimum. On these two carriers every coordinatewise increasing ordering selects the same minimum cost.",
       "verification": "written derivation and finite marking or parity controls"
@@ -968,7 +968,7 @@
       ],
       "sources": [
         "fm/lean/Math/Reasoning/QueueTerms.lean",
-        "dag/derivations/integration/ready_intake_100/QueueTerms.json"
+        "dag/derivations/integration/ready_intake_100/evidence/QueueTerms.json"
       ],
       "derivation": "Substitute d(a)=0 and d(p)=1 into 0≠1. Congruence now rules out a=p. Dropping the first equality lets a=p have common value 1; dropping the second lets them have common value 0. Dropping distinctness admits a singleton codomain and a singleton source with both names equal. Each deletion has a model falsifying both conclusions.",
       "owner": "DER-16377",
@@ -981,7 +981,7 @@
         "DER-86"
       ],
       "sources": [
-        "dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md"
+        "dag/derivations/01_pregenesis/foundation_notes_occurrence_ladder.md"
       ],
       "derivation": "In sRev the unique protected directed pair is (1,0), so protection holds in that order and fails on reversal. Separation by different predicate truth values is symmetric because inequality is symmetric. Equality of the two relations would make protection symmetric on this pair. The fixture refutes the proposed characterization.",
       "verification": "written derivation"
@@ -993,7 +993,7 @@
         "DER-02"
       ],
       "sources": [
-        "dag/derivations/01_pregenesis/foundation_notes/zero_equivalence.md"
+        "dag/derivations/01_pregenesis/foundation_notes_zero_equivalence.md"
       ],
       "derivation": "D₂ has one directed edge between the Boolean points. S₂ also has its reverse. Identifying the endpoints of either orientation under f means precisely f(false)=f(true). Therefore existence of a collapsed edge is the same predicate on every map out of Bool for both carriers.",
       "verification": "written derivation"
@@ -1005,7 +1005,7 @@
         "DER-9149"
       ],
       "sources": [
-        "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md"
+        "dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-foundation-fable.answer.md"
       ],
       "derivation": "In Ωᵣ the reported enumeration covers the carrier and may repeat points. For FT or TF its two listed elements differ by their Boolean values and exhaust the carrier. Conversely any word of length other than two has a realization on one distinct point per position, whose carrier has that length (including the empty word). A constant word of length two also has a singleton realization with its point repeated. These alternatives exhaust the observations.",
       "verification": "written derivation"
@@ -1017,7 +1017,7 @@
         "DER-9150"
       ],
       "sources": [
-        "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md"
+        "dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-foundation-fable.answer.md"
       ],
       "derivation": "Swapping the poles of one of two scopes exchanges parallel and crossed pairings without altering its local two-point data. On a graph K, label each full pairing by its swap bit. Choose a bit at each vertex, giving each edge the XOR of its endpoints. These are precisely the faithful edge labelings: integrate along a spanning forest and check each chord, whose cycle parity must vanish. One common flip per connected component leaves all edge labels fixed, so there are 2^(|K|−c) distinct faithful pairing patterns for |K| vertices.",
       "verification": "written derivation"
@@ -1029,7 +1029,7 @@
         "DER-9150"
       ],
       "sources": [
-        "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md"
+        "dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-foundation-fable.answer.md"
       ],
       "derivation": "Start with {a₁,b₁} and {a₂,b₂}. Impose only a₁~a₂. The quotient classes are {a₁,a₂}, {b₁}, {b₂}. Each local map is injective, and the quotient contains three distinct classes. Thus local faithfulness alone cannot bound the global quotient by two.",
       "verification": "written derivation"
@@ -1041,7 +1041,7 @@
         "DER-9150"
       ],
       "sources": [
-        "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md"
+        "dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-wave1-sol-adversary.answer.md"
       ],
       "derivation": "The three listed links are disjoint pairs, so no equivalence class contains both poles of any one scope. If a colouring assigned complementary local values, following links around the triangle would give the three successive pole flips and return to the starting colour complemented. No Boolean value equals its complement.",
       "verification": "written derivation"
@@ -1067,7 +1067,7 @@
       ],
       "sources": [
         "fm/lean/Math/Reasoning/QueueTerms.lean",
-        "dag/derivations/integration/ready_intake_100/QueueTerms.json"
+        "dag/derivations/integration/ready_intake_100/evidence/QueueTerms.json"
       ],
       "derivation": "Let a≠b cover X. A fixed-point-free map must take a to b, since its only alternatives are a,b, and likewise b to a. Apply the cover to any x and substitute. Thus two such swaps agree at every x without a choice of ordering on the unordered pair.",
       "owner": "DER-16378",
@@ -1081,7 +1081,7 @@
       ],
       "sources": [
         "fm/lean/Math/Reasoning/QueueTerms.lean",
-        "dag/derivations/integration/ready_intake_100/QueueTerms.json"
+        "dag/derivations/integration/ready_intake_100/evidence/QueueTerms.json"
       ],
       "derivation": "Given two covering points a,b and a proof a≠b, split the supplied alternatives x=a or x=b, then y=a or y=b. Equal cases give equality by substitution and the two mixed cases give inequality by the supplied proof or its symmetry. This constructs the proposition x=y ∨ x≠y from the cover, without installing decidable equality as data.",
       "owner": "DER-16379",
@@ -1275,7 +1275,7 @@
         "DER-113"
       ],
       "sources": [
-        "code/rust/src/lie_theory/src/heisenberg.rs"
+        "code/rust/math/lie_theory/heisenberg.rs"
       ],
       "reason": "For k<p−1, (DX−XD)xᵏ=((k+1)−k)xᵏ. At k=p−1 the first term vanishes and −(p−1)=1 in the field. Differentiation is well defined since D(xᵖ)=0. Thus the commutator is I and its trace is p·1=0. In general the trace obstruction is n c≠0 in the coefficient field for a proposed scalar commutator on n coordinates. In particular the proposed alternative that c alone be nonzero modulo p fails in this very example with c=1. OWE-3114 and OWE-3158 give the valid versions."
     },
@@ -1286,8 +1286,8 @@
         "DER-197"
       ],
       "sources": [
-        "code/rust/src/lie_theory/src/su2.rs",
-        "code/rust/src/lie_theory/src/su2_matrix.rs"
+        "code/rust/math/lie_theory/su2.rs",
+        "code/rust/math/lie_theory/su2_matrix.rs"
       ],
       "reason": "At q=2, N(q)=4 and U=2I. The specified Pauli trace gives 4δⱼₖ whereas scalar quaternion conjugation induces the identity rotation. The trace formula requires division by N(q)."
     },
@@ -1298,7 +1298,7 @@
         "TFQ-1026"
       ],
       "sources": [
-        "code/rust/src/lie_theory/src/finite_order.rs"
+        "code/rust/math/lie_theory/finite_order.rs"
       ],
       "reason": "The identity plane rotation has finite order and trace 2, outside the proposed five values. Those values describe possible rational cosines. In SO(2,ℚ) both cosine and sine must be rational, also excluding primitive third and sixth roots."
     },
@@ -1321,7 +1321,7 @@
         "DER-251"
       ],
       "sources": [
-        "code/rust/src/category_theory/src/finite_history_context.rs"
+        "code/rust/math/category_theory/finite_history_context.rs"
       ],
       "reason": "Descent to Q requires agreement for all words with the same q, including words ending in different transducer states. For example let memory track length parity over a unary alphabet and let a sequential transducer emit one letter per completed pair and track the length modulo four. Lengths 0 and 2 have the same q and opposite output parity; the terminal transducer state already determines that parity. Testing agreement only within each joint (q,t) misses this collision. The construction class and the treatment of terminal outputs need to be specified for the stated criterion."
     },
@@ -1412,7 +1412,7 @@
         "TFQ-0579"
       ],
       "sources": [
-        "fm/lean/BornGaussianTomographyReduction.lean",
+        "fm/lean/Sciences/Physics/Quantum/BornGaussianTomographyReduction.lean",
         "dag/derivations/tfqm/derivations/10_finite_qm_core/tfq_1055_fq_gleason_qi3_frame_functions.md",
         "dag/derivations/tfqm/derivations/10_finite_qm_core/tfq_1060_fq_born_qi3_continuum_completion.md"
       ],
@@ -1447,28 +1447,28 @@
         "DER-07"
       ],
       "sources": [
-        "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/7_adversary.md"
+        "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_7_adversary.md"
       ],
       "reason": "Already in the displayed starting regime, the single-hole context F(x,2) succeeds at 0 and fails at 1 because its instance set is {(0,2)}. The named pair is already separated. The cited cost comparison also needs a common context-count convention for the retained binary contexts. This fixture cannot support the stated argument for minimal separating updates."
     }
   ],
   "source_sha256": {
-    "code/rust/src/tfqm_import/engine/engine_measurement/src/finite_chain_clock.rs": "16a91babdf7d018154cf69c5d97d3b6c2ab4dcec81d4afc906f7c210a7cd8271",
+    "code/rust/core/measurement/finite_chain_clock.rs": "16a91babdf7d018154cf69c5d97d3b6c2ab4dcec81d4afc906f7c210a7cd8271",
     "code/rust/tests/tfqm_majorana/majorana_parity_algebra.rs": "c13f4150f2337b1d2b62dd38a271bcfa1b8021df6cd04c556759533b3d6f0fb7",
-    "code/rust/src/tfqm_import/engine/engine_majorana/src/majorana_fock_algebra.rs": "9717b9272ca002c9fb5f56676eafc08356cc0816a22c8dbce73c827aa747a9ec",
+    "code/rust/sciences/physics/quantum_physics/majorana/majorana_fock_algebra.rs": "9717b9272ca002c9fb5f56676eafc08356cc0816a22c8dbce73c827aa747a9ec",
     "code/rust/tests/ready_followup.rs": "0a9f7ef65b97cd16182196a64371e6c9cd42ece1f6b889b92075979b4db8142c",
-    "code/rust/src/tfqm_import/engine/engine_majorana/src/braid_action.rs": "eabe7438dcbeb45cfbb4e9e9de7d463a320fbf1cf98364c1d654eae78054b3ef",
-    "code/rust/src/lie_theory/src/heisenberg.rs": "81718c55c7efee1040f5badd8313b22e2c5b88340f742efc54e3cc85101dfa8b",
-    "code/rust/src/lie_theory/src/pauli_symplectic.rs": "e36ceb8b37bc0d9ff65b62655820360fb0d6037f36b3f5b74a1b95f89286d65f",
-    "code/rust/src/lie_theory/tests/clifford_regression.rs": "2341cdb7fdc8951e3ad2427ee7f6192ffb98e8a77225f16b8822b717957038f0",
-    "code/rust/src/lie_theory/src/su2.rs": "6d1ebc0e9d30210ee5d6f0ef6b823ed99d489c56cce9269feb0936b705beae48",
-    "code/rust/src/lie_theory/src/su2_matrix.rs": "56e4a9a414034719f04ba514d421b02c27f07a87a5bafdd298509135d76c4fec",
-    "code/rust/src/lie_theory/src/finite_order.rs": "7693796701d11e4fd0922629af25e6711fb4361a39c48aa62f0b48fa19e95d8f",
+    "code/rust/sciences/physics/quantum_physics/majorana/braid_action.rs": "eabe7438dcbeb45cfbb4e9e9de7d463a320fbf1cf98364c1d654eae78054b3ef",
+    "code/rust/math/lie_theory/heisenberg.rs": "81718c55c7efee1040f5badd8313b22e2c5b88340f742efc54e3cc85101dfa8b",
+    "code/rust/math/lie_theory/pauli_symplectic.rs": "e36ceb8b37bc0d9ff65b62655820360fb0d6037f36b3f5b74a1b95f89286d65f",
+    "code/rust/math/lie_theory/tests/clifford_regression.rs": "2341cdb7fdc8951e3ad2427ee7f6192ffb98e8a77225f16b8822b717957038f0",
+    "code/rust/math/lie_theory/su2.rs": "6d1ebc0e9d30210ee5d6f0ef6b823ed99d489c56cce9269feb0936b705beae48",
+    "code/rust/math/lie_theory/su2_matrix.rs": "56e4a9a414034719f04ba514d421b02c27f07a87a5bafdd298509135d76c4fec",
+    "code/rust/math/lie_theory/finite_order.rs": "7693796701d11e4fd0922629af25e6711fb4361a39c48aa62f0b48fa19e95d8f",
     "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/src/majorana/test_mermin_peres_observer.py": "8e3c1c3ca383e1d2c9fd84cca8cb43c5a9a6af9e5e151477d12065bf535723bf",
-    "code/rust/src/tfqm_import/engine/engine_majorana/src/sparse_kitaev.rs": "09b2264e593440f4a3afc9216f9dce239c4a51b76a00d7bf2b76df090498b6ba",
+    "code/rust/sciences/physics/quantum_physics/majorana/sparse_kitaev.rs": "09b2264e593440f4a3afc9216f9dce239c4a51b76a00d7bf2b76df090498b6ba",
     "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/src/majorana/test_phase_fiber_cocycle.py": "f06841d8426e23e35b60558cfe884488de3100fdc61807f9c85f395d377a88a3",
     "dag/derivations/tfqm/derivations/independent/fsp-bf-2group-sign-claim.md": "a9965286126ad0ebb367fd9fa5cfad0ffdeca345c810c1ed38f4341b98caf880",
-    "code/rust/src/category_theory/src/finite_history_context.rs": "193ca9dd69cde535f256daac5d9dc6be93d36ebec495341aadf4faad882f37de",
+    "code/rust/math/category_theory/finite_history_context.rs": "193ca9dd69cde535f256daac5d9dc6be93d36ebec495341aadf4faad882f37de",
     "fm/lean/Math/WitnessedDifference/GuardedHistoryCoherence.lean": "d8003ca39bb0202c68627faa8f723d6db1ba5ddaea96892afbf77daa3332f543",
     "code/rust/src/tfqm_import/wdp/genesis_guarded_history.rs": "f99defea9e5fdde43c90e79c6b8105ed533cf145ee482812145ccd135a2617e4",
     "code/rust/src/tfqm_import/engine/engine_general_relativity/src/simplicial_dynamics.rs": "5b7438a6da37fad737298e8bf695962a8e97793ecd05ddfb6f131790b10ffb49",
@@ -1478,7 +1478,7 @@
     "dag/derivations/tfqm/derivations/24_dressing_field/hierarchical_nonabelian_dfm_finite_map.md": "91082c6bbe1df302b72be629945e0bde9a93bda33d84f0ad308f4f2c6889c445",
     "dag/derivations/02_genesis/tfq_0459_canonical_key_classification.md": "595b24483c0e0880c5e04ff2c5520c9fc1ed8c2a39dad0bdccebc5c16b4a4c5f",
     "dag/derivations/02_genesis/genesis_proofs.md": "8f0b1ed8cc65cfbbb712f261410494c5d6a116ce30503444f392c1d178429913",
-    "code/rust/src/number_theory/src/character_sums.rs": "0566eed6f33a753c560f0afa30c3ec087cde91c8be0d52ba529f2e518d076a48",
+    "code/rust/math/number_theory/character_sums.rs": "0566eed6f33a753c560f0afa30c3ec087cde91c8be0d52ba529f2e518d076a48",
     "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/lean4/NativeHistoryGuard.lean": "0f7a83950f9e77293162cb88926547bbd912515e214dab0a1703233e3d2b2791",
     "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/lean4/Mub4GaloisFieldContextuality.lean": "c21ecf946f7d671973821afa3617ec53ca8d8451a6b9067fb71e3c94cf64407c",
     "dag/derivations/tfqm/derivations/25_mub/tfq_0404_mub_tomography_inversion.md": "0f01e1dc80ca68163d02e1598871e97bd4176350ec8c65fd693d3a14b4d929e6",
@@ -1487,38 +1487,38 @@
     "code/rust/src/quantum_physics/src/exact_hermitian.rs": "05d6bf02f9a99c8b45083bf5d0c9fbb14c7b0b6e4aa3d070fb69b3e19527d680",
     "code/rust/src/quantum_physics/src/difference_transport_channel.rs": "7052cb877e70b2cd9df706983c2a9e27d2d05eb4ffe762fd61106e8472a9be28",
     "code/rust/tests/queue_contextuality.rs": "7162b971c720b7c4017874e368621c459b63a353c3f73f0e81ca2b4efa2cfbc2",
-    "code/rust/src/quantum_physics/src/contextuality_obstruction.rs": "9b3c4cea678b137b77c9e0c0d97ef1489a008fcd63feef492c253c1ed1022284",
-    "code/rust/src/quantum_physics/src/finite_bell_extension.rs": "b926a1dba056b63f7bb60a515c6717d2978e6ad967518f7d0a6fab085d546520",
+    "code/rust/sciences/physics/quantum_physics/foundations/contextuality/contextuality_obstruction.rs": "9b3c4cea678b137b77c9e0c0d97ef1489a008fcd63feef492c253c1ed1022284",
+    "code/rust/sciences/physics/quantum_physics/foundations/bell/finite_bell_extension.rs": "b926a1dba056b63f7bb60a515c6717d2978e6ad967518f7d0a6fab085d546520",
     "code/rust/src/quantum_physics/src/pairing_audit.rs": "c64b71f3ba7d35993f362c2b7e4f4949f72cd172346b7f22fc7906faec36ac37",
     "code/rust/src/quantum_physics/src/ancilla_capacity.rs": "b3335e9ae2c575380e9dd001a3932a701ab4fdb03fcc36a973594a78d0e08d14",
     "code/rust/src/quantum_physics/src/exact_channel.rs": "1de319b16ff9e167ee2ec35ae1b8fef65f663ba4a6cdf074906dd9f14dbdef3a",
     "code/rust/tests/ready_intake.rs": "bbe9bcabb56f37849ec89a492ec9e63f43aa024d32120dbddd471b06a1c088d8",
-    "code/rust/src/quantum_physics/src/stabilizer_code_distance.rs": "7731e62eaf2f16a8a16121317394e7ed606e1afba8cb57631326a9a448c0bc80",
+    "code/rust/sciences/physics/quantum_physics/error_correction/stabilizer_code_distance.rs": "7731e62eaf2f16a8a16121317394e7ed606e1afba8cb57631326a9a448c0bc80",
     "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/tests/test_e2e_frame_function_control.py": "e712eb91bda39f76419bbe59b0966053da965df828c974bda3885a68a9bbfa39",
-    "code/rust/src/quantum_physics/src/quantum_import_finite_maps.rs": "4082cd71ef0e4e28efbbab8aa51b67a675a3d633be277f6979ea2b4c105a0dd0",
-    "code/rust/src/quantum_physics/src/tomography.rs": "bd02394a08b963d222a801717f9483c5c8ef38c38e4e658a65cd92085b641e72",
+    "code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps.rs": "4082cd71ef0e4e28efbbab8aa51b67a675a3d633be277f6979ea2b4c105a0dd0",
+    "code/rust/sciences/physics/quantum_physics/measurement/tomography.rs": "bd02394a08b963d222a801717f9483c5c8ef38c38e4e658a65cd92085b641e72",
     "code/rust/src/quantum_physics/src/trace_norm_certificate.rs": "8c91bc77ebbde7bdf0dc558e08f6c22fc06f03fe0aa9e61b5e0aad3d641e0e84",
     "dag/derivations/integration/tfqm_pfprust_2026-11-11/units/pfp_quantum-1.map.json": "41f87cc6922bf2f49dbb98d625417f7445fdb757c108eb52d095c9873b7c57a6",
-    "code/rust/src/quantum_physics/src/power_rule_outcomes.rs": "f84796948d75030568e634f1c8680c16447c4755c992ad02f1fe710fc066c784",
+    "code/rust/sciences/physics/quantum_physics/foundations/born_rule/power_rule_outcomes.rs": "f84796948d75030568e634f1c8680c16447c4755c992ad02f1fe710fc066c784",
     "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/src/qm/born_effect_valuation.py": "b4ef3afa02e1dbc7423ecb445ee2718d01e143bf31232d031e5792dd8edf4b35",
     "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/src/qm/inner_product_uniqueness.py": "deae64d0a7e48045791aff0a505223e3dc22653606f49c87c4e9d5fa7591536d",
     "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/src/qm/bell_separator_extension.py": "c9fb01de9c4cc0ce5cff62f539ef6727b5ad7c603dc37d697721ca990c1ffb3d",
     "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/src/qm/advanced_targets.py": "11bf8e9fb5feb829b3b47b83053893a0fee59d060a31615661c5e0595572d3c2",
     "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/src/qm/context_parity.py": "d1c4eb0c818808d33ca0d4e042c4376b2ca2dbf91ec58e9673462e41190f0567",
     "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/src/qm/frame_function.py": "754eb21c0e546288b09cc9543f4cd4c8c1e7af4179b32458bd26a91cdb413fc4",
-    "code/rust/src/tfqm_import/qm/campaigns/frame_function.rs": "2fc7d9ad8d80a925debf8d6b76876215716e87dba8875f342620abdb60e34a43",
+    "code/rust/sciences/physics/quantum_physics/verification/campaigns/frame_function.rs": "2fc7d9ad8d80a925debf8d6b76876215716e87dba8875f342620abdb60e34a43",
     "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/src/qm/higher_entangle.py": "1a83cd6a2eb4881b877b669056fd41f53e2ae1f539023b4f0da06ce840b4dc11",
     "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/code/python/src/qm/weyl_ccr_residual.py": "99203827b07d830bb6e85831c4b53743697df3750aba6c7f03a9cf5a3d6bbde4",
     "code/rust/src/tfqm_import/qm/born_effect_valuation.rs": "e6f6219dd100f45e078de5084ae3215e655ea8127c31d59270e290d985237d7d",
     "code/rust/src/tfqm_import/qm/born_hermitian_valuation.rs": "21c8f628f24a4c7fb6372294f6cabbfc5f39cf36385888e0dbeaa15643abd23f",
     "dag/derivations/integration/ready_intake_100/replay.py": "9713ec787ce70fd74e319ce3c7ab6971b2bc4d33175bf8f7d8ddbea7187b139f",
     "dag/derivations/tfqm/derivations/10_finite_qm_core/pointwise_vs_uniform_note.md": "2205ed430915b0f634c8931a33cbb51e945183f205db37690a6922e06aa2facc",
-    "fm/lean/BornGaussianTomographyReduction.lean": "745cd957f5d93e9bcb10f2f28154d779a152f9718caf4fcc788d7a714c3a371a",
+    "fm/lean/Sciences/Physics/Quantum/BornGaussianTomographyReduction.lean": "745cd957f5d93e9bcb10f2f28154d779a152f9718caf4fcc788d7a714c3a371a",
     "dag/derivations/tfqm/derivations/10_finite_qm_core/sources/frame_function_finite_map.md": "aba29805fade27a9c23450b7d2eb0954c3dc807f617e95ee1b3003f19bba3d4e",
-    "dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics.md": "d09884c41be25356e977c0d20ba5f4f6439df40d36b0c77e85a323afd3176ac9",
+    "dag/derivations/10_finite_qm_core/finite_quantum_mechanics.md": "d09884c41be25356e977c0d20ba5f4f6439df40d36b0c77e85a323afd3176ac9",
     "dag/derivations/tfqm/derivations/10_finite_qm_core/sources/finite_quantum_mechanics_proofs.md": "c950a5133b6dae7514fafe11b5a6b1416a6629287342810cedaab78ad250a2b7",
-    "code/rust/src/tfqm_import/qm/campaigns/context_thresholds.rs": "effad202c2c6c6899a231155f0b0f4901f362c7f5a72991de7a5c1891833a332",
-    "code/rust/src/tfqm_import/qm/campaigns/weyl_ccr_residual.rs": "505dfb97ef3262e8268af63af9c93afa7b5617988ceb013f6fe5a7a8a8305396",
+    "code/rust/sciences/physics/quantum_physics/verification/campaigns/context_thresholds.rs": "effad202c2c6c6899a231155f0b0f4901f362c7f5a72991de7a5c1891833a332",
+    "code/rust/sciences/physics/quantum_physics/verification/campaigns/weyl_ccr_residual.rs": "505dfb97ef3262e8268af63af9c93afa7b5617988ceb013f6fe5a7a8a8305396",
     "code/rust/src/tfqm_import/qm/inner_product_uniqueness.rs": "3288c2617990e81fef8a9796a537a60c3f639a1eedc3c373d6860ae59a94fdd7",
     "dag/derivations/tfqm/derivations/10_finite_qm_core/tfq_1055_fq_gleason_qi3_frame_functions.md": "1093d103c61e4d30a7a80aed1a4e8e4fcba4e7b93fc5e94dcbd84b5c63ef7977",
     "dag/derivations/tfqm/derivations/10_finite_qm_core/tfq_1060_fq_born_qi3_continuum_completion.md": "0c6c732ab5a738a4e1926b9687f438448c4e1d77d55bde43a3c2aee624ac5db5",
@@ -1528,26 +1528,26 @@
     "dag/derivations/tfqm/derivations/independent/fq-gap-born-uniqueness-gleason-rays.md": "2287aa13e9754b3d90aecfbdb7c94784891443f9004f4a277d29a080f3e32623",
     "https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/127b1519ded2786543d727ecb666dcdf079c1795/lean4/BornRationalRayObstruction.lean": "db82ac8f931e9f0d1c6870a141f3dac4e55f17d4feb437d0109df3ef51649ff0",
     "dag/derivations/tfqm/derivations/independent/fq-gleason-qi3-frame-functions.md": "56abd089475a6186dda579ec371f3626785fe54d102d7e87cf7e35d4cfe1e50b",
-    "fm/lean/BornGaussianRationalNoColouring.lean": "fffb58fbf26650d8e27fcabb2935937eda3d919dee03d9b481a21b67ea0ac778",
-    "code/rust/src/functional/src/gamma_reconciliation.rs": "e52729d0bc68890d020567e7a39f3dcceacb1e890372c43caaab9ec28a10407a",
+    "fm/lean/Sciences/Physics/Quantum/BornGaussianRationalNoColouring.lean": "fffb58fbf26650d8e27fcabb2935937eda3d919dee03d9b481a21b67ea0ac778",
+    "code/rust/functional/gamma_reconciliation.rs": "e52729d0bc68890d020567e7a39f3dcceacb1e890372c43caaab9ec28a10407a",
     "fm/lean/Math/Reasoning/QueueTerms.lean": "97e71f52aac5d2a02626cb1d3ea8bf0b55b67936fff563afb08a17e1abc4a825",
-    "dag/derivations/integration/ready_intake_100/QueueTerms.json": "1ef827c572ef86933dc381d01492464fb052adfa20fa94a2912b7190ec7b0f50",
+    "dag/derivations/integration/ready_intake_100/evidence/QueueTerms.json": "1ef827c572ef86933dc381d01492464fb052adfa20fa94a2912b7190ec7b0f50",
     "dag/derivations/integration/legacy_2026-11-10/units/CW-05.map.json": "106a981b61105ec78a2ff448d484493aed00681134c2c28e6c1406f67d6562d5",
-    "fm/lean/DerivationDagQMClosure.lean": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
+    "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
     "fm/lean/Math/WitnessedDifference/BornNormalizationLaws.lean": "33d11e80ec4568641c0fedb446569014cb936087dbff7868e0e49bb927e5a43f",
     "fm/lean/Math/QuantumInfo/BornRedundancy.lean": "8868c1ceab52414128cac38a298bd28ca9cfc723613053c01ee90f23933b830b",
     "fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean": "37308c6c515f21998275fbb0dcd294d21b2673b1bc148965d30ca566bc20e048",
     "dag/derivations/08_l1_to_l2/sources/qm_020_born_normalization_and_conditional_hilbert_lift.md": "a04cb56831eabc3c3291e16f270b237e52bfe1e9c57bceded3f758b9dc0b1195",
     "dag/derivations/integration/legacy_2026-11-10/units/PFP-44.map.json": "7ae2da3c95f0e110fc50d20e78cb597270b560ab3e30414324f41d8f27d605c9",
-    "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py": "0313bc57a09edcd901c3370f1be6a2ed43de691aefd461f30151ffbd21b9f621",
-    "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md": "71b6b8059a7daa5ffd00b08067d845ca67cf80cc44b902a072d4a7910c412a70",
-    "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_deletions.py": "ef6c8a3824af138928b01c419ec5e2cb6c0b1208c5b6c2b0fe0daa1e7dac4f11",
-    "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py": "56b52083909c84c02362f4012650e5a2222b8bdd60152698fe855436f96640c8",
-    "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/7_adversary.md": "7da43657c2e0d2dab27b8d06d2e603583197016e80b5c6c3e29fd91113cdb945",
-    "dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md": "82e5724d99e522edbe063ea1bf3965c4ff537e326df12efb999a5cedf00bb9fe",
-    "dag/derivations/01_pregenesis/foundation_notes/zero_equivalence.md": "de0bdcc7466a2f4da84c20274a0784c7b27fc0964ba6c62816c1ef9390dcc97c",
-    "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md": "66f4c7706c62550471a3424582ce439ac4671671b33a238617a8cf6c73140969",
-    "dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md": "28ea5159b5c52ed5bff2777bb109e53b689dce79ff70151d68d539f141966d35",
+    "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_10_post_seal_checks.py": "0313bc57a09edcd901c3370f1be6a2ed43de691aefd461f30151ffbd21b9f621",
+    "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_10_post_seal_inventory.md": "71b6b8059a7daa5ffd00b08067d845ca67cf80cc44b902a072d4a7910c412a70",
+    "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_3_regime_deletions.py": "ef6c8a3824af138928b01c419ec5e2cb6c0b1208c5b6c2b0fe0daa1e7dac4f11",
+    "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_5_forcing_checks.py": "56b52083909c84c02362f4012650e5a2222b8bdd60152698fe855436f96640c8",
+    "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_7_adversary.md": "7da43657c2e0d2dab27b8d06d2e603583197016e80b5c6c3e29fd91113cdb945",
+    "dag/derivations/01_pregenesis/foundation_notes_occurrence_ladder.md": "82e5724d99e522edbe063ea1bf3965c4ff537e326df12efb999a5cedf00bb9fe",
+    "dag/derivations/01_pregenesis/foundation_notes_zero_equivalence.md": "de0bdcc7466a2f4da84c20274a0784c7b27fc0964ba6c62816c1ef9390dcc97c",
+    "dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-foundation-fable.answer.md": "66f4c7706c62550471a3424582ce439ac4671671b33a238617a8cf6c73140969",
+    "dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-wave1-sol-adversary.answer.md": "28ea5159b5c52ed5bff2777bb109e53b689dce79ff70151d68d539f141966d35",
     "dag/derivations/03_finite_obstruction/evidence/action_projection_research/astra_proposals.answer.md": "cc33a4c9451ddc0c7faec9c533034c4555b5cf65a4f4f4cb842557fcdbd13873",
     "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r1-b.answer.md": "1f9a0c2621eb8dbe279d6a21ba4e6cc92e4df3868b0b1d424279dc56f849cc6b",
     "dag/derivations/03_finite_obstruction/evidence/action_projection_research/debate-r2-a.answer.md": "481501b8585b59b95303edc8d9263d12b5fc1c8632310456a17c3a2415bfa148",

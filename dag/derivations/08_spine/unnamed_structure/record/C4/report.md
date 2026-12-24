@@ -70,4 +70,4 @@ the finite dephasing, and exhibits loss in its fibre.
 - Spekkens starts from operational procedures and equivalences and tests ontological representations. The pair supplies no procedures or operational equivalence. [Generalized contextuality](https://arxiv.org/abs/quant-ph/0406166)
 - Birkhoff and von Neumann start with experimental propositions and their projective or subspace calculus. The lattice structure is additional. [The Logic of Quantum Mechanics](https://doi.org/10.2307/1968621)
 
-The [review statement mutations](../C6/REVIEW_MUTANTS.md) cover the additional theorems in this slice.
+The [review statement mutations](../C6/review_mutants.md) cover the additional theorems in this slice.

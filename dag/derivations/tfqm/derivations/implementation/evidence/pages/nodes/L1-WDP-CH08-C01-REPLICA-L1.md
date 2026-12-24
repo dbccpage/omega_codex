@@ -45,20 +45,20 @@ Replica extensivity of L1 and L2^2, degree-1 homogeneity of L1 vs L2^2, and un-s
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean`
+### Lean: `atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean`
+- file: `atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: node.lean, record TFQ-0357
 - counts toward the grade: no
 
-### Lean: `fm/lean/DerivationDagQMClosure.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean`
 
-- file: [fm/lean/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
 - sha256 (`bytes`): `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154`
 - cited in: node.lean
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json) (module `DerivationDagQMClosure`): recorded sha256 `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json) (module `DerivationDagQMClosure`): recorded sha256 `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build DerivationDagQMClosure`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -71,11 +71,11 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/Analysis/L1ReplicaScale.lean`
 
-- file: [fm/lean/Math/Analysis/L1ReplicaScale.lean](../../../../../../lean4/L1ReplicaScale.lean)
+- file: [fm/lean/Math/Analysis/L1ReplicaScale.lean](../../../../../../../../fm/lean/Math/Analysis/L1ReplicaScale.lean)
 - sha256 (`bytes`): `1fc7062da653143a4f5b81116a49b532bcf8ee20efd72950f74bd5bdf0d79b82`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_l1-wdp-ch08-c01-replica-l1_lean_replay.json (L1ReplicaScale)
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_l1-wdp-ch08-c01-replica-l1_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_l1-wdp-ch08-c01-replica-l1_lean_replay.json) (module `L1ReplicaScale`): recorded sha256 `1fc7062da653143a4f5b81116a49b532bcf8ee20efd72950f74bd5bdf0d79b82` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_l1-wdp-ch08-c01-replica-l1_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_l1-wdp-ch08-c01-replica-l1_lean_replay.json) (module `L1ReplicaScale`): recorded sha256 `1fc7062da653143a4f5b81116a49b532bcf8ee20efd72950f74bd5bdf0d79b82` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: propext; only standard axioms: yes
 - check: `cd lean4 && lake build L1ReplicaScale`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -117,17 +117,17 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Rust: `code/rust/src/wdp/gauge_classification.rs`
+### Rust: `code/rust/wdp/gauge_classification.rs`
 
-- file: [code/rust/src/wdp/gauge_classification.rs](../../../../../../code/rust/src/wdp/gauge_classification.rs)
+- file: [code/rust/wdp/gauge_classification.rs](../../../../../../../../code/rust/wdp/gauge_classification.rs)
 - sha256 (`bytes`): `938dd12132fd41cdcdc3ebe3daa421dc174de67c1ecc1d9279ae0a05b2f17ef3`
 - cited in: record TFQ-0357
 - note: no test is cited for this symbol; its crate is tfqm_wdp
 - counts toward the grade: yes
 
-### Documents and data: `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md`
+### Documents and data: `atlas/ANA-004-WDP/paper.md`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md`
+- file: `atlas/ANA-004-WDP/paper.md`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: node.source
 - counts toward the grade: no
@@ -141,7 +141,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/07_l1_emergence/tfq_0357_record_replica_extensivity_as_a_reason_l1_appears_and_keep_squared_l2.md`
 
-- file: [dag/derivations/07_l1_emergence/tfq_0357_record_replica_extensivity_as_a_reason_l1_appears_and_keep_squared_l2.md](../../../../../../dag/derivations/07_l1_emergence/tfq_0357_record_replica_extensivity_as_a_reason_l1_appears_and_keep_squared_l2.md)
+- file: [dag/derivations/07_l1_emergence/tfq_0357_record_replica_extensivity_as_a_reason_l1_appears_and_keep_squared_l2.md](../../../../../../07_l1_emergence/tfq_0357_record_replica_extensivity_as_a_reason_l1_appears_and_keep_squared_l2.md)
 - sha256 (`lf-normalised`): `36e8f3388ae3f62e1cc89f7730774121cb7e2efbfbe30066297303709c4df0d2`
 - generated view: listed, not counted
 - cited in: record TFQ-0357

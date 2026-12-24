@@ -15,7 +15,7 @@ lean_module: "WitnessedDifference.Probability"
 lean_theorems:
   - "WitnessedDifference.Probability.normalizedMultiplicity_nonnegative"
   - "WitnessedDifference.Probability.sum_normalizedMultiplicity"
-rust_oracle: "code/rust/src/wdp/chapters/ch08_multiplicity_weight.rs"
+rust_oracle: "code/rust/wdp/chapters/ch08_multiplicity_weight.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -32,14 +32,14 @@ The Lean module uses Int quotients. Under the supplied Core.Fintype class it est
 
 ## §2. Formal Proof Correspondence
 
-`normalizedMultiplicity_nonnegative` uses `count_div_nonneg`. `sum_normalizedMultiplicity` rewrites by `sumUniv_div`, which projects the `sum_div` field, then uses integer `div_self` under a nonzero total. The source receipt binds those two declarations. The corrected rational theorem is `normalize_total` in DER-9142. [Lean source](../../../lean4/WitnessedDifference/Probability.lean) · [Verification receipt](evidence/lean_receipts/wdp_probability_verification.json).
+`normalizedMultiplicity_nonnegative` uses `count_div_nonneg`. `sum_normalizedMultiplicity` rewrites by `sumUniv_div`, which projects the `sum_div` field, then uses integer `div_self` under a nonzero total. The source receipt binds those two declarations. The corrected rational theorem is `normalize_total` in DER-9142. [Lean source](../../../fm/lean/Math/WitnessedDifference/Probability.lean) · [Verification receipt](evidence/lean_receipts/wdp_probability_verification.json).
 
 ## §3. Computational Complexity / Mechanics
 
-The Rust `normalized_multiplicity` comparison sums reduced fractions at a common denominator and handles a zero total by returning `None`. The registered Chapter 8 oracle `evaluate_ch08` separately normalizes rational weights and checks their pushforward by parity. Both use rational arithmetic. The legacy Lean definitions use integer quotients. [Rust comparison](../../../code/rust/src/spine/information/local_observation.rs) · [Chapter 8 oracle](../../../code/rust/src/wdp/chapters/ch08_multiplicity_weight.rs).
+The Rust `normalized_multiplicity` comparison sums reduced fractions at a common denominator and handles a zero total by returning `None`. The registered Chapter 8 oracle `evaluate_ch08` separately normalizes rational weights and checks their pushforward by parity. Both use rational arithmetic. The legacy Lean definitions use integer quotients. [Rust comparison](../../../code/rust/math/information_theory/information/local_observation.rs) · [Chapter 8 oracle](../../../code/rust/wdp/chapters/ch08_multiplicity_weight.rs).
 
 ## §4. Falsification Criteria / Negative Controls
 
 On a complete duplicate-free list of two or more distinct outcomes, take the function with value 1 at two outcomes and 0 elsewhere. At denominator 2 all individual integer quotients are 0 while the quotient of the sum is 1. Thus the `sum_div` field rules out that finite-carrier model. DER-9142 gives the rational comparison and the exact `1/2, 1/2` fixture.
 
-[DAG](../../derivation_dag.json) · [Atlas claim](../../../atlas/atlas_claim_ledger.md#tfq-0552).
+[DAG](../../derivation_dag.json) · [Atlas claim](../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#tfq-0552).

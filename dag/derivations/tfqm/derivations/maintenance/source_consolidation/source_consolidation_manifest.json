@@ -632,7 +632,7 @@
     },
     {
       "source": "papers/foundations/qm_021_measurement_update_as_idempotent_conditioning.md",
-      "destination": "dag/derivations/10_finite_qm_core/sources/qm_021_measurement_update_as_idempotent_conditioning.md",
+      "destination": "dag/derivations/10_finite_qm_core/qm_021_measurement_update_as_idempotent_conditioning.md",
       "sha256": "2296a40809adc415a06032bcc0ae298391e53e18e817f328baaff0538922b1af",
       "bytes": 3642,
       "related_dag_nodes": [
@@ -2984,7 +2984,7 @@
     },
     {
       "source": "papers/core/finite_qm_guide_map.md",
-      "destination": "dag/derivations/10_finite_qm_core/sources/finite_qm_guide_map.md",
+      "destination": "dag/derivations/10_finite_qm_core/finite_qm_guide_map.md",
       "sha256": "186c0ad4a62549225d895768c68a2dbbeebbb7ac9a72540b010eeb4ff871bb16",
       "bytes": 17994,
       "edited_sha256": "bd55570abfc1c187a5b5c0c3a724b4862fcec15235b036b60475bc47a5d9d7da",
@@ -2995,7 +2995,7 @@
     },
     {
       "source": "papers/core/finite_quantum_mechanics.md",
-      "destination": "dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics.md",
+      "destination": "dag/derivations/10_finite_qm_core/finite_quantum_mechanics.md",
       "sha256": "d327d01303cbad3ae90a2de8e0deade437c30191202e20e557d390ea8898ac44",
       "bytes": 288067,
       "edited_sha256": "8a6bbdb413ad1a3be4c0c38bf1f00e8118d44ea63a689cf8f131dc242ec5d4ec",
@@ -3097,7 +3097,7 @@
     },
     {
       "source": "papers/core/finite_quantum_mechanics_source_notes.md",
-      "destination": "dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics_source_notes.md",
+      "destination": "dag/derivations/10_finite_qm_core/finite_quantum_mechanics_source_notes.md",
       "sha256": "d4ad985898992bca87da9726b5d0a82d2148ba756d3874720fdaa99a84fbd139",
       "bytes": 381200,
       "edited_sha256": "b7411c0f0848cb91ba0375b6bc8d0f0fb0973b8770e53a0f926ecba49902134a",
@@ -10529,11 +10529,11 @@
     "dag/derivations/08_l1_to_l2/sources/theory_of_finite_quantum_foundations.md",
     "dag/derivations/09_finite_hilbert/sources/qm_006_quantum_realization_requires_finite_descent.md",
     "dag/derivations/09_finite_hilbert/sources/qm_122_finite_hilbert_boundary_from_primitive_difference.md",
-    "dag/derivations/10_finite_qm_core/sources/finite_qm_guide_map.md",
-    "dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics.md",
+    "dag/derivations/10_finite_qm_core/finite_qm_guide_map.md",
+    "dag/derivations/10_finite_qm_core/finite_quantum_mechanics.md",
     "dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics_change_log.md",
     "dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics_claim_ledger.md",
-    "dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics_source_notes.md",
+    "dag/derivations/10_finite_qm_core/finite_quantum_mechanics_source_notes.md",
     "dag/derivations/10_finite_qm_core/sources/master_derivation_ledger.md",
     "dag/derivations/11_finite_qm_dynamics/sources/qm_041_heisenberg_picture_shadow.md",
     "dag/derivations/12_finite_qm_structure/sources/finite_quantum_foundations_proofs.md",

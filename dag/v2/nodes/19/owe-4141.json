@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16742. Recovered claim (low value): windowed_drift_codebase_horizon_truncation_and_rebalancing_audit: Sliding-window horizon truncation vs. periodic ledger rebalancing in a 3-module codebase (`pricing_win`, `tax_win`, `settlement_win`): 1. Symbolic block-partition cumulative drift vs. intra-window zero-sum rebalancing law: - Across 3 Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L3992. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.windowed_drift_codebase_horizon_truncation_and_rebalancing_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16742. Recovered claim (low value): windowed_drift_codebase_horizon_truncation_and_rebalancing_audit: Sliding-window horizon truncation vs. periodic ledger rebalancing in a 3-module codebase (`pricing_win`, `tax_win`, `settlement_win`): 1. Symbolic block-partition cumulative drift vs. intra-window zero-sum rebalancing law: - Across 3 Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L3992. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.windowed_drift_codebase_horizon_truncation_and_rebalancing_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "4da48d9ce82c05d7904c88de07d443597cbc7a11324f64bd0ffbd301637604f6",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

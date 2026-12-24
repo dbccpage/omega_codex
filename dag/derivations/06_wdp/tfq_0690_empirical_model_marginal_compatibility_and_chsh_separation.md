@@ -36,7 +36,7 @@ lean_theorems:
   - "prBox_signed_not_nonneg"
   - "chsh_le_two_of_global_table"
   - "pr_box_packet_table"
-rust_oracle: "code/rust/src/wdp/chapters/ch19_unpaid_interfaces.rs"
+rust_oracle: "code/rust/wdp/chapters/ch19_unpaid_interfaces.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -111,7 +111,7 @@ All declarations in `WitnessedDifference.EmpiricalModel` are compiled under Lean
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/chapters/ch19_unpaid_interfaces.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

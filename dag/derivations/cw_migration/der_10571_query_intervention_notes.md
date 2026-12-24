@@ -51,7 +51,7 @@ Directory base: `dag/derivations/cw_migration/source/`. Append `/README.md` to e
 | `ReportFibers` | 1 | DER-10595 |
 | **6 modules** | **18** | |
 
-| `code/rust/src/cognitive_warfare/src/` file | Notes |
+| `code/rust/cognitive_warfare/` file | Notes |
 |---|---:|
 | `intervention_planning.rs` | 11 |
 | `adaptive_queries.rs` | 2 |
@@ -81,7 +81,7 @@ Directory base: `dag/derivations/cw_migration/source/`. Append `/README.md` to e
 ## Replay from the repository root
 
 ```powershell
-cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module CognitiveWarfare.Source.QueryInterventionNotes --verify-receipt dag/derivations/cw_migration/lean_receipts/query_intervention_notes_verification.json
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module CognitiveWarfare.Source.QueryInterventionNotes --verify-receipt dag/derivations/cw_migration/evidence/lean_receipts/query_intervention_notes_verification.json
 $env:CARGO_INCREMENTAL = "0"; $env:CARGO_PROFILE_DEV_DEBUG = "0"
 cargo test --offline --manifest-path code/rust/Cargo.toml -p inquiry-boundary --test m20_query_intervention_notes
 ```
@@ -91,4 +91,4 @@ cargo test --offline --manifest-path code/rust/Cargo.toml -p inquiry-boundary --
 1. **Formal scope.** The Lean module concerns the declared manifest, natural-count arithmetic, finite words, binary queries, and the bounded belief recurrence. It does not inspect a checkout.
 2. **Host scope.** The Rust test reads the pinned README bytes, checks lengths, SHA-256, headings, archived destinations, and ported file existence. Its negative controls distinguish a length failure, a digest failure, and an independently detected link failure. A matching file is not a check of every sentence in it.
 3. **Historical scope.** The six cited suites were recorded as passing on 2026-11-17. Their 65 cases exercised implementation fixtures; they did not read these notes. `note_reference_not_check` expresses this evidence distinction with a reference-only log.
-4. **Ownership and status.** The six module results stay with the owners in the table. The query budget stays at DER-152. Verification receipts are recorded in `dag/derivations/cw_migration/lean_receipts/query_intervention_notes_verification.json`.
+4. **Ownership and status.** The six module results stay with the owners in the table. The query budget stays at DER-152. Verification receipts are recorded in `dag/derivations/cw_migration/evidence/lean_receipts/query_intervention_notes_verification.json`.

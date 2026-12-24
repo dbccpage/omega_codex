@@ -33,10 +33,10 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.edge_sign_transport_preserves_d1_d0_zero`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.edge_sign_transport_preserves_l1_residual`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.perm_intertwines_d0`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.perm_intertwines_d1`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.edge_sign_transport_preserves_d1_d0_zero`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.edge_sign_transport_preserves_l1_residual`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.perm_intertwines_d0`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean::WitnessedDifference.WdpBatch5.perm_intertwines_d1`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean)
 - [`lean4/Imported/WitnessedDifference/WitnessedDifference/Obstruction.lean::triD1`](../../../lean4/Imported/WitnessedDifference/WitnessedDifference/Obstruction.lean)
 - [`lean4/Imported/WitnessedDifferenceProgramme/GenesisIncidence.lean::boundary_boundary_filled`](../../../lean4/Imported/WitnessedDifferenceProgramme/GenesisIncidence.lean)
 - [`lean4/PregenesisWdpIncidenceTransport.lean::defect_charge`](../../../lean4/PregenesisWdpIncidenceTransport.lean)
@@ -64,6 +64,6 @@ In accordance with strict constructive principles:
 - **Cited Source Lines**:
   - `lean4/Imported/WitnessedDifferenceProgramme/GenesisIncidence.lean:19-23`
   - `lean4/Imported/WitnessedDifference/WitnessedDifference/Obstruction.lean:291-293`
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md:1478-1483`
+  - `atlas/ANA-004-WDP/paper.md:1478-1483`
   - `dag/derivations/independent/pgw-wdp-incidence-orientation-transport.md:5`
   - `dag/derivations/evidence/lean_receipts/campaign_pgw-wdp-incidence-orientation-transport_lean_replay.json:6`

@@ -7,7 +7,7 @@
   },
   "import_closure": {
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/LiftPatchSemantics.lean": "92cd272348c83a53a48c7741770220a6d2e3a5c8390cb455b0cb730ce991f7c4",
-    "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/SLevel.lean": "4fededd39a87ef2d5a38db30305fcdb7f86e56c45269cbbeec0ed2f68eb3db88"
+    "fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/SLevel.lean": "4fededd39a87ef2d5a38db30305fcdb7f86e56c45269cbbeec0ed2f68eb3db88"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

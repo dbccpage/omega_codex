@@ -42,13 +42,13 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `fm/lean/Math/FermionSign/FermionSignHubbardProtected.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignHubbardProtected.lean`
 
-- file: [fm/lean/Math/FermionSign/FermionSignHubbardProtected.lean](../../../../../../lean4/FermionSignHubbardProtected.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignHubbardProtected.lean](../../../../../../../../fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignHubbardProtected.lean)
 - sha256 (`bytes`): `365483617d0e2261ff3450ab9e5a891e0c51a8bc2ee69bfecbb702d00544f2e9`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_fsp-hubbard-protected-representations_lean_replay.json (FermionSignHubbardProtected)
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-hubbard-protected-representations_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_fsp-hubbard-protected-representations_lean_replay.json) (module `FermionSignHubbardProtected`): recorded sha256 `365483617d0e2261ff3450ab9e5a891e0c51a8bc2ee69bfecbb702d00544f2e9` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-hubbard-protected-representations_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_fsp-hubbard-protected-representations_lean_replay.json) (module `FermionSignHubbardProtected`): recorded sha256 `365483617d0e2261ff3450ab9e5a891e0c51a8bc2ee69bfecbb702d00544f2e9` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build FermionSignHubbardProtected`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -78,16 +78,16 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - cited in: node.source
 - counts toward the grade: yes
 
-### Documents and data: `atlas/archive/papers/core/fsp/docs/sql_meron_hubbard.md`
+### Documents and data: `atlas/ANA-320-FSP/docs/sql_meron_hubbard.md`
 
-- file: [atlas/archive/papers/core/fsp/docs/sql_meron_hubbard.md](../../../../../../atlas/archive/papers/core/fsp/docs/sql_meron_hubbard.md)
+- file: [atlas/ANA-320-FSP/docs/sql_meron_hubbard.md](../../../../../../../../atlas/ANA-320-FSP/docs/sql_meron_hubbard.md)
 - sha256 (`lf-normalised`): `88c5febb35077085c1e428eb5a75dc2d85357afd66bc2faff916abd8bf1a74de`
 - cited in: node.source
 - counts toward the grade: yes
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_0408_fsp_hubbard_protected_representations.md`
 
-- file: [dag/derivations/26_fsp/tfq_0408_fsp_hubbard_protected_representations.md](../../../../../../dag/derivations/26_fsp/tfq_0408_fsp_hubbard_protected_representations.md)
+- file: [dag/derivations/26_fsp/tfq_0408_fsp_hubbard_protected_representations.md](../../../../../../26_fsp/tfq_0408_fsp_hubbard_protected_representations.md)
 - sha256 (`lf-normalised`): `b1948c8549f223438dce257fcb6a825c4d891c945723b87e9e5469d91c9df6c5`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-0408

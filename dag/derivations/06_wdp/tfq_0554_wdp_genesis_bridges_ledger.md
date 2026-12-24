@@ -15,7 +15,7 @@ lean_module: "WitnessedDifference.FoundationalBridges"
 lean_theorems:
   - "WitnessedDifference.FoundationalBridges.mathematical_receipt_zero_authority"
   - "WitnessedDifference.FoundationalBridges.no_self_authorization"
-rust_oracle: "code/rust/src/wdp/chapters/ch21_open_obligations.rs"
+rust_oracle: "code/rust/wdp/chapters/ch21_open_obligations.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"

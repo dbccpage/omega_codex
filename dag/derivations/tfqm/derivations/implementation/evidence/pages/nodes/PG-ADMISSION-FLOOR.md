@@ -51,7 +51,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `6974f4c9df701c53aac00d5831e99669b5f2810c7a2e1587763cc6ed1324a717`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json (AdmissionFloor)
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json) (module `AdmissionFloor`): recorded sha256 `6974f4c9df701c53aac00d5831e99669b5f2810c7a2e1587763cc6ed1324a717` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json](../../../../../../evidence/lean_receipts/pfp_batch01_lean_replay.json) (module `AdmissionFloor`): recorded sha256 `6974f4c9df701c53aac00d5831e99669b5f2810c7a2e1587763cc6ed1324a717` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build AdmissionFloor`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -102,17 +102,17 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Rust: `code/rust/src/wdp/genesis_admission_execution.rs`
+### Rust: `code/rust/wdp/genesis_admission_execution.rs`
 
-- file: [code/rust/src/wdp/genesis_admission_execution.rs](../../../../../../code/rust/src/wdp/genesis_admission_execution.rs)
+- file: [code/rust/wdp/genesis_admission_execution.rs](../../../../../../../../code/rust/wdp/genesis_admission_execution.rs)
 - sha256 (`bytes`): `8a4f92fda652d2311116b3aa81b4294d5004c705634966eb6a234be79cb9a475`
 - cited in: record TFQ-0360
 - note: no test is cited for this symbol; its crate is tfqm_wdp
 - counts toward the grade: yes
 
-### Rust: `code/rust/src/wdp/primitive_axiomatics.rs`
+### Rust: `code/rust/wdp/primitive_axiomatics.rs`
 
-- file: [code/rust/src/wdp/primitive_axiomatics.rs](../../../../../../code/rust/src/wdp/primitive_axiomatics.rs)
+- file: [code/rust/wdp/primitive_axiomatics.rs](../../../../../../../../code/rust/wdp/primitive_axiomatics.rs)
 - sha256 (`bytes`): `2fad605eb6cc691902ba12c5a96867b669a9dc6218924b616a470283db6e076d`
 - cited in: record TFQ-0360
 - note: no test is cited for this symbol; its crate is tfqm_wdp

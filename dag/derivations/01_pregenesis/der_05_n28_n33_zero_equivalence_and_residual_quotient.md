@@ -93,7 +93,7 @@ lean_theorems:
   - "zero_status_refuses_nonzero_identification"
   - "nonzero_collision_violates_irrefl"
   - "static_kernel_does_not_determine_terminal"
-rust_oracle: "code/rust/src/wdp/genesis_and_sn.rs"
+rust_oracle: "code/rust/wdp/genesis_and_sn.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/modules.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -131,7 +131,7 @@ For K : Kernel α β, the supplied zero laws make ZeroRel K an equivalence. Two 
 
 ### 1.4 Verification
 
-The [owner receipt](lean_receipts/zero_equivalence_verification.json) audits the maintained general kernel. The native and compatibility receipts above bind the local Lean sources used for the Eschaton reconstruction.
+The [owner receipt](lean_receipts_zero_equivalence_verification.json) audits the maintained general kernel. The native and compatibility receipts above bind the local Lean sources used for the Eschaton reconstruction.
 
 ### 1.5 Scope of the finite checks
 
@@ -144,7 +144,7 @@ The historical Python/Rust fixtures in §3–4 test particular carriers and comp
 ### 2.1 Lean 4 Module
 - **Module**: `ZeroEquivalence`
 - **Source File**: `fm/lean/Studies/ZeroEquivalence.lean`
-- **Verification Receipt**: `dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json`
+- **Verification Receipt**: `dag/derivations/01_pregenesis/lean_receipts_zero_equivalence_verification.json`
 
 ### 2.2 Primary Declarations & Theorems
 - `zeroRel_equivalence`
@@ -219,7 +219,7 @@ All declarations in `ZeroEquivalence` are compiled under Lean 4.33.0 core withou
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/genesis_and_sn.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

@@ -21,7 +21,7 @@ ledger_rows:
 lean_module: "NONE"
 lean_theorems: []
 rust_oracle: null
-legacy_audit_script: "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py"
+legacy_audit_script: "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_5_forcing_checks.py"
 test_tiers:
   unit: null
   integration: null
@@ -32,7 +32,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # OWE-10: Profile Preorder, Unconditional Closure, and Continuum Completeness Bridge (N23, N25, N26)
 
-The [finite-to-continuum monograph](../../../experiments/ana_000_to_continuum/paper.md#owe-10) traces retention, exchange and refinement to the parties' terms and states the common-state test for OWE-10. Its [ledger](../../../experiments/ana_000_to_continuum/paper_claim_ledger.md#p16) identifies the proofs, countermodels, and evidence. Its [edition summary](../../../experiments/ana_000_to_continuum/README.md#condensed-revision--inventory-summary) records the condensed revision history.
+The [finite-to-continuum monograph](../../../experiments/007_one_aleph_to_continuum/paper.md#owe-10) traces retention, exchange and refinement to the parties' terms and states the common-state test for OWE-10. Its [ledger](../../../experiments/007_one_aleph_to_continuum/paper_claim_ledger.md#p16) identifies the proofs, countermodels, and evidence. Its [edition summary](../../../experiments/007_one_aleph_to_continuum/README.md#condensed-revision--inventory-summary) records the condensed revision history.
 
 The [OWE-08 dependency check](owe_10_finite_terms.md) tests the split lift and overlapping probes separately. It proves the set-level inverse-limit property for the specified dyadic tower in Lean's thread type and identifies the remaining carrier and continuum questions.
 
@@ -43,7 +43,7 @@ The [CODA paper discussion](owe_10_paper_zoom_conversation.md) records the conve
 **Reading for presentations.** A finite truncation `x mod N` presents a number at stage `N`, and a finite vertex carrier presents a simplicial picture up to the dimension it can hold. The derived neighbours of this node state how far such finite presentations decide sameness: `x` and `x + k N` have one presentation at stage `N`, so nothing that factors through that stage separates them, and passing to modulus `2 N` separates `a` from `a + N` at the cost of one branch bit. What is owed is the object in which all stages are held at once, the infinite projective or continuum completion, and with it carrier multiplicity beyond the two- and three-point carriers. Until that is paid, sameness of two things is decided stage by stage only, and the completed object is an admission (`infinite_completion_terms`), not a result.
 
 ### 1.1 Context & Scope
-This manuscript records an open obligation, not a result. Node `OWE-10` (`N23-N26-PROFILE-PREORDER-AND-CONTINUUM-ADMISSION`) has bucket `OWED`, status detail `OPEN_PROOF_OBLIGATION`, DAG layer `6_OWED_BRIDGES`, and no Lean module. It belongs to rung 5 (Presentation) of `docs/codex_spine.md`, which lists it under "Admitted: ... completions and limits". The node covers research-map rows N23, N25 and N26. `docs/research_map.md` records N23 as: "L0/L1/L2, gauge, geometry and Cosmos are future research aims. The labels do not yet supply a formal hierarchy here." It records N26 as a point/edge picture that "can represent zero- and one-dimensional simplices in an admitted simplicial framework", and N25 as the question whether the first difference is its own internal support.
+This manuscript records an open obligation, not a result. Node `OWE-10` (`N23-N26-PROFILE-PREORDER-AND-CONTINUUM-ADMISSION`) has bucket `OWED`, status detail `OPEN_PROOF_OBLIGATION`, DAG layer `6_OWED_BRIDGES`, and no Lean module. It belongs to rung 5 (Presentation) of `../08_spine/codex_spine.md`, which lists it under "Admitted: ... completions and limits". The node covers research-map rows N23, N25 and N26. `docs/research_map.md` records N23 as: "L0/L1/L2, gauge, geometry and Cosmos are future research aims. The labels do not yet supply a formal hierarchy here." It records N26 as a point/edge picture that "can represent zero- and one-dimensional simplices in an admitted simplicial framework", and N25 as the question whether the first difference is its own internal support.
 
 ### 1.2 Formal Mathematical Statement
 The node statement, as recorded in `dag/derivation_dag.json`:
@@ -78,7 +78,7 @@ The node statement, as recorded in `dag/derivation_dag.json`:
 
 ### 2.1 Lean 4 Module
 - **Module**: none (`lean_module: null` in the DAG record; no receipt).
-- **Documents bound to the node**: `docs/research_map.md`, `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_unrecognised_forcing.md`
+- **Documents bound to the node**: `docs/research_map.md`, `dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_5_unrecognised_forcing.md`
 - The node statement names Lean files of neighbouring nodes: `fm/lean/Math/Algebra/LocalGlobalObstruction.lean` (DER-13, DER-30), `fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean` (DER-55), `fm/lean/WitnessedDifference/DyadicPresentation.lean` (DER-67) and `fm/lean/WitnessedDifference/BridgeObligationReductions.lean` (DER-56). They are not artifacts of this node.
 
 ### 2.2 Primary Declarations & Theorems
@@ -101,7 +101,7 @@ There is nothing to audit for this node. The quoted neighbours are audited in th
 
 ### 3.1 Implementation
 - **Primary Rust Oracle / Check Program**: none. Legacy audit script (historical, Python, not a Rust check): `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py`
-- The registered check `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py` belongs to the derivability audit of ledger rows A01 to A34 written up in `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_unrecognised_forcing.md`. That audit records, for row A05, that the profile equivalence of an observation family is derived once the family is given and that the choice of family is supplied. It does not exercise a completion or a carrier of more than a few points, so it is not a check of what this node owes.
+- The registered check `dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_5_forcing_checks.py` belongs to the derivability audit of ledger rows A01 to A34 written up in `dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_5_unrecognised_forcing.md`. That audit records, for row A05, that the profile equivalence of an observation family is derived once the family is given and that the choice of family is supplied. It does not exercise a completion or a carrier of more than a few points, so it is not a check of what this node owes.
 
 ### 3.2 Algorithmic Complexity
 No procedure is specified for the owed object, so no cost is stated. No lower bound or minimum is claimed.

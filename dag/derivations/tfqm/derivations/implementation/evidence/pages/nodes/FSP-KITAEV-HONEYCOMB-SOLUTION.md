@@ -42,13 +42,13 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `fm/lean/Math/FermionSign/KitaevSectorBlock.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/FermionSign/KitaevSectorBlock.lean`
 
-- file: [fm/lean/Math/FermionSign/KitaevSectorBlock.lean](../../../../../../lean4/KitaevSectorBlock.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/FermionSign/KitaevSectorBlock.lean](../../../../../../../../fm/lean/Sciences/Physics/Quantum/FermionSign/KitaevSectorBlock.lean)
 - sha256 (`bytes`): `5de45b17a7ae6cf93a2455172086d10e846b1f2ea0ed9d69ea973f79daa6abcf`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_fsp-kitaev-honeycomb-solution_lean_replay.json (KitaevSectorBlock), receipt dag/derivations/evidence/lean_receipts/pr_378_round2_replay.json (KitaevSectorBlock), record TFQ-1207
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-kitaev-honeycomb-solution_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_fsp-kitaev-honeycomb-solution_lean_replay.json) (module `KitaevSectorBlock`): recorded sha256 `5de45b17a7ae6cf93a2455172086d10e846b1f2ea0ed9d69ea973f79daa6abcf` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-kitaev-honeycomb-solution_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_fsp-kitaev-honeycomb-solution_lean_replay.json) (module `KitaevSectorBlock`): recorded sha256 `5de45b17a7ae6cf93a2455172086d10e846b1f2ea0ed9d69ea973f79daa6abcf` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
   - receipt [dag/derivations/evidence/lean_receipts/pr_378_round2_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/pr_378_round2_replay.json) (module `KitaevSectorBlock`): recorded sha256 `5de45b17a7ae6cf93a2455172086d10e846b1f2ea0ed9d69ea973f79daa6abcf` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build KitaevSectorBlock`
 
@@ -85,7 +85,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1207_fsp_kitaev_honeycomb_solution.md`
 
-- file: [dag/derivations/26_fsp/tfq_1207_fsp_kitaev_honeycomb_solution.md](../../../../../../dag/derivations/26_fsp/tfq_1207_fsp_kitaev_honeycomb_solution.md)
+- file: [dag/derivations/26_fsp/tfq_1207_fsp_kitaev_honeycomb_solution.md](../../../../../../26_fsp/tfq_1207_fsp_kitaev_honeycomb_solution.md)
 - sha256 (`lf-normalised`): `b05019ac4f905699f49f1ceff113eb5df308486dfd779dfcca381f4bebffbe8d`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1207
@@ -93,7 +93,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/evidence/lean_receipts/campaign_fsp-kitaev-honeycomb-solution_lean_replay.json`
 
-- file: [dag/derivations/evidence/lean_receipts/campaign_fsp-kitaev-honeycomb-solution_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_fsp-kitaev-honeycomb-solution_lean_replay.json)
+- file: [dag/derivations/evidence/lean_receipts/campaign_fsp-kitaev-honeycomb-solution_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_fsp-kitaev-honeycomb-solution_lean_replay.json)
 - sha256 (`lf-normalised`): `ede952607daf57ff1891a402fcdb893fc8c306a96f70cc2be4ad113ae1b5a267`
 - cited in: node.source
 - counts toward the grade: yes

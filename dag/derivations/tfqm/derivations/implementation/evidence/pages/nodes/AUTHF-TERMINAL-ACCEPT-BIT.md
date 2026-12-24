@@ -32,7 +32,7 @@ The no-total-decider premise and the membership of the acceptance bit in the all
 
 ## Source status
 
-atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record acceptance_bit_decides_of_sound_complete claims PROVED_LEAN; audited status PROVED_LEAN
+atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record acceptance_bit_decides_of_sound_complete claims PROVED_LEAN; audited status PROVED_LEAN
 
 ## Review
 
@@ -61,7 +61,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1349_authf_terminal_accept_bit.md`
 
-- file: [dag/derivations/29_computation/tfq_1349_authf_terminal_accept_bit.md](../../../../../../dag/derivations/29_computation/tfq_1349_authf_terminal_accept_bit.md)
+- file: [dag/derivations/29_computation/tfq_1349_authf_terminal_accept_bit.md](../../../../../../29_computation/tfq_1349_authf_terminal_accept_bit.md)
 - sha256 (`lf-normalised`): `24d1903ff8b3900c93e29db4695aa582ccfe603b4f461d0fad151a16aa59810d`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1349

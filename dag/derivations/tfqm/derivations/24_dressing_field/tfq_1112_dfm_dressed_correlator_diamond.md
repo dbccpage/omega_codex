@@ -46,11 +46,11 @@ The replay uses scalar Qi values as vertex fields; it does not form psi^dagger g
 - *none*
 
 ### Python Checks
-- `code/rust/src/ravera_dfm/lib.rs::pillar4`
-- `code/rust/src/ravera_dfm/tests/dossier.rs::dossier_matches_recorded_evidence`
+- `code/rust/sciences/physics/quantum_physics/field_theory/dressing_field_method/lib.rs::pillar4`
+- `code/rust/tests/tfqm/ravera_dfm/dossier.rs::dossier_matches_recorded_evidence`
 
 ### Cited by the source, not in this checkout
-- `external:code/ravera_dfm_dossier_replay.py (path cited by the dossier; absent here, the same checks live in code/rust/src/ravera_dfm/lib.rs as pillar1 to pillar9)`
+- `external:code/ravera_dfm_dossier_replay.py (path cited by the dossier; absent here, the same checks live in code/rust/sciences/physics/quantum_physics/field_theory/dressing_field_method/lib.rs as pillar1 to pillar9)`
 
 ---
 
@@ -64,4 +64,4 @@ The replay uses scalar Qi values as vertex fields; it does not form psi^dagger g
 
 - **Cited Sources**:
   - `dag/derivations/24_dressing_field/ravera_dfm_dossier.md:134`
-  - `code/rust/src/ravera_dfm/lib.rs`
+  - `code/rust/sciences/physics/quantum_physics/field_theory/dressing_field_method/lib.rs`

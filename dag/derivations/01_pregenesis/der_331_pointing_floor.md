@@ -19,7 +19,7 @@ ledger_rows:
   - "N05"
 lean_module: "WitnessedDifference.PointingFloor"
 lean_file: "fm/lean/Math/WitnessedDifference/PointingFloor.lean"
-receipt: "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_pointing_floor_verification.json"
+receipt: "dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_pointing_floor_verification.json"
 lean_theorems:
   - "edge_holds"
   - "edge_least"
@@ -63,12 +63,12 @@ lean_theorems:
   - "fwd_rev_quiver_differ"
   - "direction_not_recovered"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
-  - "code/rust/checks/checks_g07/src/bin/check_pointing_floor.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g07/bin/check_pointing_floor.rs"
   - "code/rust/checks/checks_g07/tests/test_check_pointing_floor.rs"
   - "code/rust/checks/checks_g08/tests/test_pointing_floor_mutations.rs"
   - "code/rust/tests/spine/floor.rs"
-rust_oracle: "code/rust/src/spine/floor.rs"
+rust_oracle: "code/rust/math/information_theory/floor.rs"
 test_tiers:
   unit: "code/rust/tests/spine/floor.rs"
   integration: "code/rust/tests/spine/floor.rs"
@@ -87,7 +87,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Counterexamples / Excluded Scope** Passing from a directed quiver to its symmetric half-relation loses direction (`fwd_rev_quiver_differ`, `direction_not_recovered`) and permits reflexive states (`half_law_allows_reflexive`); gluing endpoints creates a self-loop (`quiver_irrefl_iff`) failing `A`.
 
-- **Lean / Rust / Receipt Pointers** [PointingFloor Lean](../../../fm/lean/Math/WitnessedDifference/PointingFloor.lean) · [Lean receipt](evidence/lean_receipts/wdp_pointing_floor_verification.json) · [Rust primitive check](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs) · [Rust mutation tests](../../../code/rust/checks/checks_g08/tests/test_pointing_floor_mutations.rs) · [Rust spine floor tests](../../../code/rust/tests/spine/floor.rs)
+- **Lean / Rust / Receipt Pointers** [PointingFloor Lean](../../../fm/lean/Math/WitnessedDifference/PointingFloor.lean) · [Lean receipt](evidence_lean_receipts_wdp_pointing_floor_verification.json) · [Rust primitive check](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs) · [Rust mutation tests](../../../code/rust/checks/checks_g08/tests/test_pointing_floor_mutations.rs) · [Rust spine floor tests](../../../code/rust/tests/spine/floor.rs)
 
 countermodel: Forward and reverse quivers project to the same symmetric `half_of_quiver` relation (`fwd_rev_quiver_differ`, `direction_not_recovered`), and gluing the unshared ends of a token produces a reflexive loop (`quiver_irrefl_iff`, `oLoop_not_a`).
 
@@ -97,7 +97,7 @@ obstructs: Symmetric half-relations cannot recover arrow orientation, and glued 
 
 ### 1.1 Scope, source and layer
 
-Node `DER-331` (`WIR-POINTING-FLOOR-ONE-TOKEN-READING-A`), bucket `DERIVED`, status `LEAN4_AND_PYTHON_VERIFIED`, DAG layer `1_PRE_SEAL_MARK_AND_TORSOR`. In `docs/codex_spine.md` it is a derived node of rung 1 (Floor).
+Node `DER-331` (`WIR-POINTING-FLOOR-ONE-TOKEN-READING-A`), bucket `DERIVED`, status `LEAN4_AND_PYTHON_VERIFIED`, DAG layer `1_PRE_SEAL_MARK_AND_TORSOR`. In `../08_spine/codex_spine.md` it is a derived node of rung 1 (Floor).
 
 - **Layer of the claim**: formal distinctions only; none is an operational specification or a performed witnessing. A token is a term of a supplied sort, and that something occurred is not stated.
 - **Source**: Sections C, D and F and the statement `k5_padoa` of `lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean`, the check file of the referee answer of 2026-11-11, taken over with their proofs. The module imports `WitnessedDifference.NineReadings` (DER-103) and `WitnessedDifference.PointedInitiality` (DER-102). No legacy repository is reconstructed.
@@ -165,7 +165,7 @@ As listed in the DAG statement, the node does not claim:
 
 - **Module**: `WitnessedDifference.PointingFloor`, file `fm/lean/Math/WitnessedDifference/PointingFloor.lean`.
 - **Imports**: `WitnessedDifference.NineReadings`, `WitnessedDifference.PointedInitiality`. No Mathlib.
-- **Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_pointing_floor_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
+- **Receipt**: `dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_pointing_floor_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
 - **Source hash in the receipt**: `d5951b61764ce8df872c37b3ed29f73bf692c1c8ecaf9079dd8cbedde1207b85` (equal to the SHA-256 of the file when this paper was written).
 - **Theorems**: the receipt checks 41 theorems of the module; 41 are bound to this node in the DAG.
 

@@ -277,7 +277,7 @@
           "fact": "Existing dual certificates and optimality are for the declared weighted L1 residual, not Euclidean orthogonal projection."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
           "line_ranges_inclusive": [
             {
               "start": 386,
@@ -287,7 +287,7 @@
           "fact": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
           "line_ranges_inclusive": [
             {
               "start": 775,
@@ -384,7 +384,7 @@
           "fact": "Current formal quotient claims do not establish this complete Euclidean Hodge decomposition merely by analogy."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
           "line_ranges_inclusive": [
             {
               "start": 386,
@@ -394,7 +394,7 @@
           "fact": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
           "line_ranges_inclusive": [
             {
               "start": 775,
@@ -479,15 +479,15 @@
       ],
       "omega_overlap": [
         {
-          "path": "research/route/2026-11-06-admission-replay-report.md",
+          "path": "../../../06_wdp/route/2026-11-06-admission-replay-report.md",
           "fact": "Existing source-bound replay discipline is the architectural owner to consult before introducing another receipt schema."
         },
         {
-          "path": "docs/zero_equivalence_verification.json",
+          "path": "../../../01_pregenesis/lean_receipts_zero_equivalence_verification.json",
           "fact": "Existing theorem-source receipt has a different role from runtime carrier commitment; keep those evidence types distinct."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
           "line_ranges_inclusive": [
             {
               "start": 386,
@@ -497,7 +497,7 @@
           "fact": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
           "line_ranges_inclusive": [
             {
               "start": 775,
@@ -754,7 +754,7 @@
           "fact": "A separately agreed Hodge slice can adapt these mathematical cases into the existing repository test conventions without importing unrelated capacity scaffolding."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
           "line_ranges_inclusive": [
             {
               "start": 386,
@@ -764,7 +764,7 @@
           "fact": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
           "line_ranges_inclusive": [
             {
               "start": 775,
@@ -839,11 +839,11 @@
       ],
       "omega_overlap": [
         {
-          "path": "research/route/2026-11-06-admission-replay-report.md",
+          "path": "../../../06_wdp/route/2026-11-06-admission-replay-report.md",
           "fact": "Adapt source/claim binding attack patterns only after comparing existing replay obligations; source hashes and carrier hashes have different meanings."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
           "line_ranges_inclusive": [
             {
               "start": 386,
@@ -853,7 +853,7 @@
           "fact": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
           "line_ranges_inclusive": [
             {
               "start": 775,
@@ -945,7 +945,7 @@
           "fact": "Already provides integer triangle nilpotence and dual annihilation without claiming a full Euclidean Hodge decomposition."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
           "line_ranges_inclusive": [
             {
               "start": 386,
@@ -955,7 +955,7 @@
           "fact": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
           "line_ranges_inclusive": [
             {
               "start": 775,
@@ -1104,7 +1104,7 @@
   ],
   "omega_owning_source_checks": [
     {
-      "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+      "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
       "role": "Existing archived exact-rational Euclidean Hodge solver",
       "finding": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap.",
       "sha256": "b1feb7dac81a2db402f8e3aa1dcbb79b27f6e50099e1bf08c452ef5c7e0a39ee",
@@ -1120,7 +1120,7 @@
       "preservation": "Existing archived sources left unchanged; no import, execution or build."
     },
     {
-      "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+      "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
       "role": "Existing archived exact-rational Hodge engine",
       "finding": "hodge_decompose_l2 computes all three components by rational normal equations and returns harmonic closure/divergence diagnostics. hodge_decompose_weighted_l2 is also present; only its header/entry was inspected, not its implementation.",
       "sha256": "41de42a6a6204a0adda1c5048b3eff2c7f6778eedef16235683ec7e3c5741c44",

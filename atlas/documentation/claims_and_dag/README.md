@@ -4,7 +4,7 @@ The [Lean source ownership register](../fm/lean/SourceTaxonomy.md) links the Lea
 
 Open the [wall overview](reconstruction_wall.svg), the [interactive reconstruction](reconstruction_map.html), or the [searchable DAG files](derivation_files.html). The [file table](derivation_files.tsv) includes earlier paths and byte-identical copies.
 
-On the Floor, [DER-9167 · An edge without nodes](reconstruction_map.html#DER-9167) compares two disjoint strokes with two that share one end. The [derivation and Lean receipt](../dag/derivations/owe_05_occurrence_license/edge_without_nodes/README.md) give the terms for each comparison.
+On the Floor, [DER-9167 · An edge without nodes](reconstruction_map.html#DER-9167) compares two disjoint strokes with two that share one end. The [derivation and Lean receipt](../../../dag/derivations/owe_05_occurrence_license/edge_without_nodes/README.md) give the terms for each comparison.
 
 To rebuild this edition and its offline ZIP from the repository root, run
 `python3 -B omega_engine_applications/omega_codex_apps/codex_search/atlas/refresh_wall_atlas.py --zip omega-codex-wall-atlas.zip`.
@@ -12,7 +12,7 @@ Use `--revision COMMIT` to select another committed DAG edition. The build uses 
 
 The [Genesis archive (ANA-003-GEN)](papers/000_anomalon_cosmos/ANA-003-GEN/README.md) holds the Genesis monograph with its Pre-Genesis and S(n) sources. The education strands are [Pre-Genesis](papers/000_anomalon_cosmos/ANA-000-PREGEN/education/README.md), [S(n)](papers/000_anomalon_cosmos/ANA-001-SN/education/README.md), and [MSS-N](papers/000_anomalon_cosmos/ANA-002-MSSN/education/README.md).
 
-The [cognitive warfare and limits of knowing archive](../papers/000_anomalon_cosmos/ANA-006-COGOPS/README.md) holds the paper library and its source editions. The [Local Green, Global Red archive](../papers/000_anomalon_cosmos/ANA-005-LGGR/) contains volumes I through VIII.
+The [cognitive warfare and limits of knowing archive](../../ANA-006-COGOPS/README.md) holds the paper library and its source editions. The [Local Green, Global Red archive](../../ANA-005-LGGR) contains volumes I through VIII.
 
 The [quantum mechanics and gravity archive](papers/006_quantum_mechanics_and_gravity/README.md) holds general relativity, the records on quantum waves computed exactly from classical action, the Majorana problem, and the meron, Hubbard and fermion sign-problem records. The [computation and information archive](papers/007_computation_and_information/README.md) holds the [From U0 to computation archive](papers/007_computation_and_information/000_from_u0_to_computation/README.md) and indexes the computation and information spine. The [proposal fidelity protocol archive](papers/000_anomalon_cosmos/ANA-050-PFP/README.md) is the reading home for the deposited PFP research; the deposit stays in `experiments/pfp/`.
 
@@ -147,4 +147,4 @@ The [publication relocation audit](../dag/derivations/tfqm/derivations/evidence/
 The publication audit matches 5,606 of the original 5,613 import records. Seven requirements/lock files already differed from those recorded import bytes on the PR base; the move preserves those files and the original manifest digests. All 5,613 manifest destinations are present.
 <!-- TFQM integrated edition ends -->
 
-The four MUB receipts referenced in the TFQM edition now live in [the Rust test directory](../code/rust/tests). The [transition record](../code/rust/tests/mub/fixture_receipt_transitions.rust-workspace.json) gives their current paths and digests.
+The four MUB receipts referenced in the TFQM edition now live in [the Rust test directory](../../../code/rust/tests). The [transition record](../../../code/rust/tests/mub/fixture_receipt_transitions.rust-workspace.json) gives their current paths and digests.

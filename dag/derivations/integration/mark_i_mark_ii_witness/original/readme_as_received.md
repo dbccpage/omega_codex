@@ -28,7 +28,7 @@ the Mark I/Mark II discussion as conceptual provenance; it does not promote the
 combined entry or its Peirce comparison to formal evidence. The registry, source
 manifests, and verification records remain unchanged. The companion
 [provenance record](provenance.json) and
-[registry reading guide](../../../dag/derivations/integration/legacy_2026-11-09/README.md) make that
+[registry reading guide](../../legacy_2026-11-09/README.md) make that
 distinction explicit.
 
 ## The author's starting question
@@ -131,7 +131,7 @@ conditional results nor claims they have already resolved it.
 
 ## Connection to the DAG
 
-The [DAG](../../../dag/derivation_dag.json) links this note through `doc_refs` on
+The [DAG](../../../../derivation_dag.json) links this note through `doc_refs` on
 the following existing nodes. These are documentation associations, not
 derivation edges or evidence that the conceptual proposal has been proved.
 
@@ -164,4 +164,4 @@ it later.
 
 The follow-up derivation assumes two distinct occupants per incidence and
 characterizes cross-incidence identity under those assumptions. [Local
-noncollapse and global occupant identity](../../../dag/derivations/09_information/incidence_identity.md)
+noncollapse and global occupant identity](../../../09_information/incidence_identity.md)

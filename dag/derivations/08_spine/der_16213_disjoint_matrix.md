@@ -4,7 +4,7 @@
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** OWE-10302 is the historical obligation extended on its stated terms by the Lean module. This note records the finite census. It does not replace `preserves_iff_sparse`, `lossless_iff_columns`, `calibrated_scale`, or `pair_fixed_point_obstruction`. It does not claim every integer matrix. It does not claim every natural number.
 - **Counterexamples / Excluded Scope** countermodel: a third row. obstructs: reading the census as every integer matrix. countermodel: a third column. obstructs: reading every column count as a row. countermodel: an entry of 2. obstructs: reading every integer entry as a row. countermodel: a fixed count of 9. obstructs: reading the obstruction check as every natural number. countermodel: the weighted scale `calibrated_scale`. obstructs: reading the census as that identity.
-- **Lean / Rust / Receipt Pointers** [Lean](../../../lean4/WitnessedDifference/DisjointMatrix.lean) · [Rust census](../../../code/rust/src/spine/succession/disjoint_matrix.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/DisjointMatrix.json)
+- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/Math/WitnessedDifference/DisjointMatrix.lean) · [Rust census](../../../code/rust/math/information_theory/succession/disjoint_matrix.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/DisjointMatrix.json)
 
 ## Census
 
@@ -52,11 +52,11 @@ The receipt `DisjointMatrix.json` records Lean 4.33.0. It allows `propext` and `
 
 ## Atlas summary
 
-Source: [der_16213_disjoint_matrix.md](../../../atlas/der_16213_disjoint_matrix.md).
+Source: [der_16213_disjoint_matrix.md](atlas_summaries/der_16213_disjoint_matrix.md).
 
 The Lean module `WitnessedDifference.DisjointMatrix` is unchanged. A finite integer matrix preserves disjointness exactly when each row has at most one nonzero entry. On that sparse class, the map is lossless exactly when every column is nonzero. `calibrated_scale` gives one common scale from common weighted singleton calibration, and it stays in Lean. `pair_fixed_point_obstruction` says no natural number squares to \(2(0\cdot 0+2\cdot 2)=8\). The receipt allows only `propext` and `Quot.sound`. This census does not claim every integer matrix or every natural number.
 
-The Rust census is `code/rust/src/spine/succession/disjoint_matrix.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`. Entries and dimensions stay integers. No floating value is formed.
+The Rust census is `code/rust/math/information_theory/succession/disjoint_matrix.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`. Entries and dimensions stay integers. No floating value is formed.
 
 - Task: check preservation against sparsity, the column condition against losslessness, and the fixed-count obstruction. Comparison class: row counts \(0\) through \(2\), column counts \(0\) through \(2\), entries in \(\{-1,0,1\}\). That is \(\sum_{r=0}^{2}\sum_{c=0}^{2} 3^{rc}=107\) matrices. Inputs used for the finite lossless and preservation checks have the same entries. Fixed counts run from \(0\) through \(8\), nine rows. Cost: each matrix contributes \(rc\le 4\) entry slots, and the class has \(363\) of them; each fixed row is one product compared with \(8\). A third row is not a row. A third column is not a row. An entry of \(2\) is not a row. A fixed count of \(9\) is not a row.
 

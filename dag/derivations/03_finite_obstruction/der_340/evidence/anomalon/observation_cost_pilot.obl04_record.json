@@ -46,7 +46,7 @@
         "vendored_as": "omega_engine/evidence/priced_observation_lean/PricedObservation.lean"
       },
       {
-        "path": "docs/priced_observation_statement_digests.json",
+        "path": "../priced_observation_statement_digests.json",
         "sha256": "c23757ddf38c1d5584bea6cc7fed2a14b35d34be6e8b8e6335fc1229adbbaf3f",
         "vendored_as": "omega_engine/evidence/priced_observation_lean/statement_digests.codex.json"
       }

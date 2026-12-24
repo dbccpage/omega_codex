@@ -5,7 +5,7 @@
   "gate_status": "LEGACY_UNATTESTED",
   "is_deductive": true,
   "kind": "extends_to",
-  "note": "code/rust/src/checks/checks_g04/src/bin/check_f2_degree_tower.rs reuses Refusal and mat_mul of code/rust/src/checks/checks_g05/src/bin/check_cycle_balance_phi1.rs; the separator check is the F2 analogue of its free cocycle row.",
+  "note": "code/rust/checks/checks_g04/bin/check_f2_degree_tower.rs reuses Refusal and mat_mul of code/rust/checks/checks_g05/bin/check_cycle_balance_phi1.rs; the separator check is the F2 analogue of its free cocycle row.",
   "note_sha256": "4d6bc63ec788a7e71fe404825c1ce378a4010ebb9e2e8c18fe5452747a2a37d4",
   "schema_version": "2.0.0",
   "terms_applied": [],

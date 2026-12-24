@@ -70,7 +70,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/obstruction.rs",
+      "path": "code/rust/wdp/obstruction.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -96,7 +96,7 @@
     "parents": [
       "TFQ-0536"
     ],
-    "primary_rust_module": "code/rust/src/wdp/obstruction.rs",
+    "primary_rust_module": "code/rust/wdp/obstruction.rs",
     "stage": "06_wdp",
     "uuid": "45decd49-4235-54ad-ad92-42e148b8f311"
   },

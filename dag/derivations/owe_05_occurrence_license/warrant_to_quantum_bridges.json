@@ -1,6 +1,6 @@
 {
   "title": "Warrant-to-quantum checkpoint against the 24 frozen bridges",
-  "source_graph": "dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/backbone_v2.json",
+  "source_graph": "dag/derivations/01_pregenesis/owe_05_reciprocal_witness_review_backbone_v2.json",
   "source_graph_sha256": "e86898be5294b3c314da932b65dfecf62a8384a7dd450927d543ecbd48e9ea1e",
   "graph_source_revision": "b22e001fd996014edbd541f32450516130f83bb3",
   "atlas_packet_revision": "53ca07233ba8578f10cada9a4e5ba94722e5c10e",
@@ -51,7 +51,7 @@
         },
         {
           "slice": 12,
-          "source": "fm/lean/SquareGramRepair.lean",
+          "source": "fm/lean/Math/LinearAlgebra/SquareGramRepair.lean",
           "sha256": "ce816a5fde7ea78329a0295a78d5730424c13d3e77ea47e4ce179cef18844d42",
           "theorems": [
             "OmegaCodex.Cosmos.SquareGramRepair.fixed_encoder_channel_effect_collision"
@@ -102,7 +102,7 @@
       "checked_subclaims": [
         {
           "slice": 10,
-          "source": "fm/lean/WeightedFlipChannel.lean",
+          "source": "fm/lean/Sciences/Physics/Quantum/WeightedFlipChannel.lean",
           "sha256": "1caa2762b608898bf380bfe2a8e1f7b95c2b8305146123eebfa7b05cbb8ccdb5",
           "theorems": [
             "OmegaCodex.Cosmos.WeightedFlipChannel.channel_matrix",
@@ -120,7 +120,7 @@
         },
         {
           "slice": 12,
-          "source": "fm/lean/SquareGramRepair.lean",
+          "source": "fm/lean/Math/LinearAlgebra/SquareGramRepair.lean",
           "sha256": "ce816a5fde7ea78329a0295a78d5730424c13d3e77ea47e4ce179cef18844d42",
           "theorems": [
             "OmegaCodex.Cosmos.SquareGramRepair.rat_num_times_den",
@@ -275,7 +275,7 @@
       "checked_subclaims": [
         {
           "slice": 7,
-          "source": "fm/lean/RationalQubitCarrier.lean",
+          "source": "fm/lean/Sciences/Physics/Quantum/RationalQubitCarrier.lean",
           "sha256": "b4ef8823543384d00fbb95723304e51dc482227c7600289cdc20d2ef5ace65b3",
           "theorems": [
             "OmegaCodex.Cosmos.RationalQubitCarrier.scalar_encode",

@@ -887,9 +887,9 @@
       "node_id": "IMPL-FSP-SWITCHING-NORMAL-FORM-NF002",
       "review": "dag/derivations/evidence/results/IMPL-FSP-SWITCHING-NORMAL-FORM-NF002/reviews/20261019_genesis_impl_audit/final_delivery_review_result.json",
       "scope_effect": "consistent",
-      "reason": "Review audited four declared graphs; the current node text (owned by the application sync) cites fm/lean/Math/Combinatorics/SwitchingNormalForm.lean and its T1-T5 and enumeration symbols, which supersede the review.",
+      "reason": "Review audited four declared graphs; the current node text (owned by the application sync) cites atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean and its T1-T5 and enumeration symbols, which supersede the review.",
       "superseded_by": [
-        "fm/lean/Math/Combinatorics/SwitchingNormalForm.lean"
+        "atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean"
       ]
     },
     {
@@ -1113,7 +1113,7 @@
       "review": "dag/derivations/evidence/results/L1-QM020-THM6-P1-SCOPE-FENCE/reviews/20261020_born_boundary_audit/delivery_review_result.json",
       "scope_effect": "status_lowered",
       "statement": "Additive sector weights alone do not force the quadratic Born form. One exact example witnesses this: the normalized readouts P_p(c)_i = |c_i|^p / sum_j |c_j|^p for p = 2 and p = 4 are both nonnegative, normalized and additive over sets of outcomes; they agree at (1,0) and (1,1) and differ at (1,2), where P_2 = (1/5, 4/5) and P_4 = (1/17, 16/17). This is a scope statement checked by exact computation, not a Lean theorem.",
-      "bottleneck": "Lean checks two numerical identities, 1^2 + 0^2 = 1^4 + 0^4 and (1^2 + 1^2)^2 != 1^4 + 1^4, which compare unnormalized sums only. Neither shows the normalized rules disagreeing: at (1,1) both normalized readouts are (1/2, 1/2). The disagreement at (1,2) is checked by exact computation (atlas/archive/finite_carriers_to_born/review_controls.rs), not in Lean. That the quartic rule is a normalized map with the same additive structure is a native check.",
+      "bottleneck": "Lean checks two numerical identities, 1^2 + 0^2 = 1^4 + 0^4 and (1^2 + 1^2)^2 != 1^4 + 1^4, which compare unnormalized sums only. Neither shows the normalized rules disagreeing: at (1,1) both normalized readouts are (1/2, 1/2). The disagreement at (1,2) is checked by exact computation (atlas/ANA-300-TFQM/code/rust/review_controls.rs), not in Lean. That the quartic rule is a normalized map with the same additive structure is a native check.",
       "reason": "2026-10-26 status audit: the status now matches what the cited Lean declarations state. The target statement is restored.",
       "status": "COMPUTATIONALLY_CHECKED"
     },

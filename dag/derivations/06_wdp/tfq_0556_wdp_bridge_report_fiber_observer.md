@@ -18,7 +18,7 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch4.report_fiber_decoder_iff"
   - "WitnessedDifference.WdpBatch4.event_multiset_loses_final_state"
   - "WitnessedDifference.WdpBatch4.final_state_loses_occurrence_count"
-rust_oracle: "code/rust/src/wdp/observer_completion.rs"
+rust_oracle: "code/rust/wdp/observer_completion.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/modules.rs"
   integration: "code/rust/tests/port/wdp.rs"

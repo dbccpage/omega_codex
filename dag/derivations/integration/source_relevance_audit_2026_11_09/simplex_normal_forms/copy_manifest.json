@@ -11,25 +11,25 @@
     {
       "source_relative_path": "contracts/nf.change.rational_quotient.yaml",
       "action": "copied_verbatim_reference_only",
-      "destination": "research/source_relevance_audit_2026_11_09/simplex_normal_forms/reference_copies/contracts/nf.change.rational_quotient.yaml",
+      "destination": "reference_copies/contracts/nf.change.rational_quotient.yaml",
       "sha256": "d6d86273e2156bd4db38e1f3b6a7e0e8125bf7df71c17096106228f5fe668191"
     },
     {
       "source_relative_path": "contracts/nf.change.sign_switching.yaml",
       "action": "copied_verbatim_reference_only",
-      "destination": "research/source_relevance_audit_2026_11_09/simplex_normal_forms/reference_copies/contracts/nf.change.sign_switching.yaml",
+      "destination": "reference_copies/contracts/nf.change.sign_switching.yaml",
       "sha256": "669306a959b8c0351e24998f515093fb53a715be7b011ee461e6c76961de969a"
     },
     {
       "source_relative_path": "contracts/_golden_nfs/standard.yaml",
       "action": "copied_verbatim_reference_only",
-      "destination": "research/source_relevance_audit_2026_11_09/simplex_normal_forms/reference_copies/contracts/_golden_nfs/standard.yaml",
+      "destination": "reference_copies/contracts/_golden_nfs/standard.yaml",
       "sha256": "21332f4439a05dde3d4e41a0e7df12dc949f849a57bfc5d1a99492c87397c54e"
     },
     {
       "source_relative_path": "contracts/_golden_nfs/normal_form_contract_schema.yaml",
       "action": "copied_verbatim_reference_only",
-      "destination": "research/source_relevance_audit_2026_11_09/simplex_normal_forms/reference_copies/contracts/_golden_nfs/normal_form_contract_schema.yaml",
+      "destination": "reference_copies/contracts/_golden_nfs/normal_form_contract_schema.yaml",
       "sha256": "6d45ad7e0faf0d77c05bfc2d96be26216c943cb94bad2fb7bba830393bced812"
     }
   ],

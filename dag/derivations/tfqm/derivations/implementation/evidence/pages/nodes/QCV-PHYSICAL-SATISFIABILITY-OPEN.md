@@ -44,14 +44,14 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/quantum_computation_self_obstruction.md`
 
-- file: [dag/derivations/29_computation/quantum_computation_self_obstruction.md](../../../../../../dag/derivations/29_computation/quantum_computation_self_obstruction.md)
+- file: [dag/derivations/29_computation/quantum_computation_self_obstruction.md](../../../../../../29_computation/quantum_computation_self_obstruction.md)
 - sha256 (`lf-normalised`): `f57270ed9e471cca900e4eb66f415f7204fa6eb5b924d9f768d21b88867d88c1`
 - cited in: node.source
 - counts toward the grade: yes
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1326_qcv_physical_satisfiability_open.md`
 
-- file: [dag/derivations/29_computation/tfq_1326_qcv_physical_satisfiability_open.md](../../../../../../dag/derivations/29_computation/tfq_1326_qcv_physical_satisfiability_open.md)
+- file: [dag/derivations/29_computation/tfq_1326_qcv_physical_satisfiability_open.md](../../../../../../29_computation/tfq_1326_qcv_physical_satisfiability_open.md)
 - sha256 (`lf-normalised`): `29b34e0f14067f21ce862087560ebdfba0090e2065da647e0c41616e292bfb68`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1326

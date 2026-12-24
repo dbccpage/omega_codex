@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Rust: `code/rust/tests/majorana_syndrome_readout.rs`
+### Rust: `code/rust/sciences/physics/quantum_physics/majorana/tests/majorana_syndrome_readout.rs`
 
-- file: [code/rust/tests/majorana_syndrome_readout.rs](../../../../../../code/rust/tests/majorana_syndrome_readout.rs)
+- file: [code/rust/sciences/physics/quantum_physics/majorana/tests/majorana_syndrome_readout.rs](../../../../../../../../code/rust/sciences/physics/quantum_physics/majorana/tests/majorana_syndrome_readout.rs)
 - sha256 (`bytes`): `06a85fe60ecee29d84076252b3585e9955a363b81ad21de4ccf761b902bd2316`
 - cited in: node.rust, record TFQ-1164
 - check: `cd code/rust && cargo test -p theory_of_finite_qm --test majorana_syndrome_readout syndrome_readout_is_detector_inadequate_on_the_2x2_torus`
@@ -64,7 +64,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/28_majorana/tfq_1164_maj_syndrome_readout_inadequate.md`
 
-- file: [dag/derivations/28_majorana/tfq_1164_maj_syndrome_readout_inadequate.md](../../../../../../dag/derivations/28_majorana/tfq_1164_maj_syndrome_readout_inadequate.md)
+- file: [dag/derivations/28_majorana/tfq_1164_maj_syndrome_readout_inadequate.md](../../../../../../28_majorana/tfq_1164_maj_syndrome_readout_inadequate.md)
 - sha256 (`lf-normalised`): `b0301fbaba4ae5a48277166b1526400f1202de539cce43fb35dcaaf6bedccf38`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1164

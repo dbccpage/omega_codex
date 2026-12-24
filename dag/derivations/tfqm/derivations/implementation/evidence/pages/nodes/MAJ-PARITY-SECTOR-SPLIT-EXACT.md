@@ -64,7 +64,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/28_majorana/tfq_1174_maj_parity_sector_split_exact.md`
 
-- file: [dag/derivations/28_majorana/tfq_1174_maj_parity_sector_split_exact.md](../../../../../../dag/derivations/28_majorana/tfq_1174_maj_parity_sector_split_exact.md)
+- file: [dag/derivations/28_majorana/tfq_1174_maj_parity_sector_split_exact.md](../../../../../../28_majorana/tfq_1174_maj_parity_sector_split_exact.md)
 - sha256 (`lf-normalised`): `86702d580eaeaf848efadb4b3d8bdca9fa36366ac16537c267926243e864109e`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1174

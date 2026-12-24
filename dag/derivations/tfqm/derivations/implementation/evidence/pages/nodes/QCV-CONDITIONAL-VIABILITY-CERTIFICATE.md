@@ -51,7 +51,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `c0f47e8463293305237215d3e00fd785fdc1f2716cad5fe43e636f01ee67398e`
 - cited in: node.lean, node.source, receipt dag/derivations/evidence/lean_receipts/campaign_qcv-conditional-viability-certificate_lean_replay.json (NoisyComputationViabilityCertificate), receipt dag/derivations/evidence/lean_receipts/pr_385_round2_replay.json (NoisyComputationViabilityCertificate), record TFQ-1324
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_qcv-conditional-viability-certificate_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_qcv-conditional-viability-certificate_lean_replay.json) (module `NoisyComputationViabilityCertificate`): recorded sha256 `c0f47e8463293305237215d3e00fd785fdc1f2716cad5fe43e636f01ee67398e` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_qcv-conditional-viability-certificate_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_qcv-conditional-viability-certificate_lean_replay.json) (module `NoisyComputationViabilityCertificate`): recorded sha256 `c0f47e8463293305237215d3e00fd785fdc1f2716cad5fe43e636f01ee67398e` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
   - receipt [dag/derivations/evidence/lean_receipts/pr_385_round2_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/pr_385_round2_replay.json) (module `NoisyComputationViabilityCertificate`): recorded sha256 `c0f47e8463293305237215d3e00fd785fdc1f2716cad5fe43e636f01ee67398e` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build NoisyComputationViabilityCertificate`
 
@@ -62,9 +62,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `fm/lean/Studies/QcSelfObstruction.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean`
 
-- file: [fm/lean/Studies/QcSelfObstruction.lean](../../../../../../lean4/QcSelfObstruction.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean](../../../../../../../../fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean)
 - sha256 (`bytes`): `be7f59c979614e015b49da0d9b4e233e5166f39b91a0c6de61d3e51659209a83`
 - cited in: node.lean, record TFQ-1324
 - replay: `verified`
@@ -96,14 +96,14 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/quantum_computation_self_obstruction.md`
 
-- file: [dag/derivations/29_computation/quantum_computation_self_obstruction.md](../../../../../../dag/derivations/29_computation/quantum_computation_self_obstruction.md)
+- file: [dag/derivations/29_computation/quantum_computation_self_obstruction.md](../../../../../../29_computation/quantum_computation_self_obstruction.md)
 - sha256 (`lf-normalised`): `f57270ed9e471cca900e4eb66f415f7204fa6eb5b924d9f768d21b88867d88c1`
 - cited in: node.source
 - counts toward the grade: yes
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1324_qcv_conditional_viability_certificate.md`
 
-- file: [dag/derivations/29_computation/tfq_1324_qcv_conditional_viability_certificate.md](../../../../../../dag/derivations/29_computation/tfq_1324_qcv_conditional_viability_certificate.md)
+- file: [dag/derivations/29_computation/tfq_1324_qcv_conditional_viability_certificate.md](../../../../../../29_computation/tfq_1324_qcv_conditional_viability_certificate.md)
 - sha256 (`lf-normalised`): `c2c96c7f365a1601d04a82ea21bf5330fad9b0328cbeb695f1c8ad09608833b1`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1324
@@ -111,7 +111,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt`
 
-- file: [dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt](../../../../../../dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt)
+- file: [dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt](../../../../../../evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt)
 - sha256 (`lf-normalised`): `b4c803ee2b1a4fe8af1d9d92a351fb11c61d2791bea01a5b7cd3dd7c1623af81`
 - cited in: node.source
 - counts toward the grade: yes

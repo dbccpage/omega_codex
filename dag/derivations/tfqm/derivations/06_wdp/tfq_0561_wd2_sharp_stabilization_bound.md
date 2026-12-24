@@ -30,9 +30,9 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean::Wd2.sharp_chain_general_witness`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean::Wd2.sharp_m5_bound`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean::Wd2.stabilization_horizon_le_card_sub_b0`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteDistinction.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean::Wd2.sharp_chain_general_witness`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean::Wd2.sharp_m5_bound`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean::Wd2.stabilization_horizon_le_card_sub_b0`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `missing obligation: verified directly in Lean 4 and Python`
@@ -48,5 +48,5 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/wd2_claim_ledger.md:7`
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/wd2_open_targets.md:25-28`
+  - `atlas/ANA-004-WDP/docs/01_substantiated/wd2_claim_ledger.md:7`
+  - `atlas/ANA-004-WDP/docs/02_requiring_derivation/wd2_open_targets.md:25-28`

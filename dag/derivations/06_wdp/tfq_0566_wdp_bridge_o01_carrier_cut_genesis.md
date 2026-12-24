@@ -16,7 +16,7 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch6.carrier_cut_challenge_floor_iff"
   - "WitnessedDifference.WdpBatch6.inert_seed_cannot_generate_irreflexive_cut"
   - "WitnessedDifference.WdpBatch6.seed_round1_cut_and_residual_collapse"
-rust_oracle: "code/rust/src/wdp/genesis_and_sn.rs"
+rust_oracle: "code/rust/wdp/genesis_and_sn.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/modules.rs"
   integration: "code/rust/tests/port/wdp.rs"

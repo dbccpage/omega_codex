@@ -17,7 +17,7 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch3.star_shaped_swap_complex_connected"
   - "WitnessedDifference.WdpBatch3.star_shaped_loop_cochain_zero"
   - "WitnessedDifference.WdpBatch3.punctured_square_loop_not_contractible"
-rust_oracle: "code/rust/src/wdp/swap_coherence.rs"
+rust_oracle: "code/rust/wdp/swap_coherence.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/modules.rs"
   integration: "code/rust/tests/port/wdp.rs"

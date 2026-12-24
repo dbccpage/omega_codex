@@ -51,7 +51,7 @@ amplitude lift $c=\sqrt w\,e^{i\theta}$ is supplied.
 Lean: `fm/lean/Math/QuantumInfo/PhaseFiber.lean::phase_fiber` (global and relative phases lie in the fibre, and
 $(1,-1)$ is not a unit multiple of $(1,1)$),
 `fm/lean/Math/QuantumInfo/PhaseFiber.lean::global_phase_in_fiber`,
-`fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm060_061_phase_fiber_and_interference_non_descent`
+`fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm060_061_phase_fiber_and_interference_non_descent`
 (the sums $4$ and $0$ on one fibre point).
 
 ### 1.2 Total weight does not compute the interfered weight
@@ -96,9 +96,9 @@ Higher-form holonomy and matrix-valued (non-abelian) connections are outside thi
 
 Lean: `lean4/CoboundaryHolonomy.lean::coboundary_closed_cycle_zero` (i),
 `lean4/CoboundaryHolonomy.lean::flux_obstructs_coboundary` (ii),
-`fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm063_tree_gauge_triviality_vertex_repair_and_l1_non_factorization`
+`fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm063_tree_gauge_triviality_vertex_repair_and_l1_non_factorization`
 ((iii) on a three-edge tree, and the cross-term identity over $\mathbb Z[i]$),
-`fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm063_holonomy_coherent_intensity_and_gauge_invariance`
+`fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm063_holonomy_coherent_intensity_and_gauge_invariance`
 ((iv) over $\mathbb Z[i]$ with the common phase $i$).
 
 ### 1.4 Gauge invariance of triangle holonomy, and two annex identities
@@ -114,8 +114,8 @@ matrix does not increase the $\ell^1$ norm (§3.3).
 
 The no-signalling condition that this annex row also names is §2.4.
 
-Lean: `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.qm064_triangle_holonomy_gauge_invariant`,
-`fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.qm081_stochastic_l1_contraction`.
+Lean: `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.qm064_triangle_holonomy_gauge_invariant`,
+`fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.qm081_stochastic_l1_contraction`.
 
 ### 1.5 Populations do not see coherence
 
@@ -134,11 +134,11 @@ $\operatorname{tr}(\frac14I)=\frac12$. $\square$
 The bit (the population vector) is recoverable from the qubit; superposition is not recoverable
 from the bit. The coherent readout is supplied.
 
-Lean: `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm072_073_090_and_fq_import_boundary_certificates`
+Lean: `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm072_073_090_and_fq_import_boundary_certificates`
 (equal diagonals of $2\rho_\pm$),
-`fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm072_and_c10_hadamard_coherence_separation_vs_pinched_mixture`
+`fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm072_and_c10_hadamard_coherence_separation_vs_pinched_mixture`
 and
-`fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm072_bit_shadow_q1_q4_obstruction_and_p7_c10_bloch_refutation`
+`fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm072_bit_shadow_q1_q4_obstruction_and_p7_c10_bloch_refutation`
 (the scaled readouts $2,-2,0$ are pairwise distinct).
 
 ---
@@ -163,7 +163,7 @@ The defect is basis-relative and does not detect entanglement: the Bell state
 $(|00\rangle+|11\rangle)/\sqrt2$ and the classical mixture of $|00\rangle,|11\rangle$ give the same
 table in the computational basis.
 
-Lean: `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm070_071_product_nonfactorization_and_entanglement_witness`
+Lean: `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm070_071_product_nonfactorization_and_entanglement_witness`
 (the determinant of $(a_ib_j)$ vanishes for all integers; the identity table is not of that form),
 `fm/lean/Math/Tensor/TensorCompositionBoundary.lean::tensor_not_forced_open` (records that tensor
 composition is not derived).
@@ -188,7 +188,7 @@ shown to have a witness from a given family.
 
 Lean: `fm/lean/Math/QuantumInfo/Entanglement.lean::bell_state_is_entangled` (ii),
 `fm/lean/Math/QuantumInfo/DualWitness.lean::dual_witness_certifies_trace_distance` ((iii) in two coordinates),
-`fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm070_071_product_nonfactorization_and_entanglement_witness`.
+`fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm070_071_product_nonfactorization_and_entanglement_witness`.
 Part (i) is the linearity argument above.
 
 ### 2.3 Bare tables, CHSH and the PR box
@@ -209,11 +209,11 @@ So correlation alone is never entanglement at the level of a single table, and t
 on one hypothesis: a single global joint law. The Tsirelson ceiling $2\sqrt2$ is a separate result
 (*Core* §3.3) and needs the quantum model.
 
-Lean: `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm073_074_chsh_pr_box_and_no_signaling_marginal`
+Lean: `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm073_074_chsh_pr_box_and_no_signaling_marginal`
 ($S^2=4$ on every deterministic assignment, PR value 4),
-`fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm073_bare_table_separability_single_joint_bound_and_pr_box_obstruction`
+`fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm073_bare_table_separability_single_joint_bound_and_pr_box_obstruction`
 ((i) in the $2\times2$ case),
-`fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm073_bell_chsh_pythagorean_tsirelson_vs_pr_box_and_local_bound`,
+`fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm073_bell_chsh_pythagorean_tsirelson_vs_pr_box_and_local_bound`,
 `fm/lean/Math/Algebra/ContextualityObstruction.lean::x1_has_no_global_section`.
 
 ### 2.4 Local operations do not signal
@@ -235,7 +235,7 @@ This is a statement about admitted tensor composition, not about relativistic ca
 
 Lean: `fm/lean/Math/QuantumInfo/NoSignalling.lean::no_signalling_under_admitted_composition` ((i) for two qubits with
 integer entries), `fm/lean/Math/QuantumInfo/Entanglement.lean::non_signaling_under_local_b_flip`,
-`fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm073_074_chsh_pr_box_and_no_signaling_marginal`.
+`fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm073_074_chsh_pr_box_and_no_signaling_marginal`.
 
 ### 2.5 Mermin–Peres: locally satisfiable, globally not
 
@@ -257,7 +257,7 @@ $6-1=5$; over $\mathbb F_2$ the only relation is that the sum of all six forms i
 independent, and any right-hand side is attained. (iii) $(d^0g)_{ij}=g-g=0$. $\square$
 
 Lean: `fm/lean/Math/QuantumInfo/DualWitness.lean::mermin_peres_parity_obstruction` and
-`fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm120_mermin_peres_f2_no_global_section`
+`fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm120_mermin_peres_f2_no_global_section`
 (i), `fm/lean/Math/Algebra/ContextualityObstruction.lean::d0_of_global_section` (iii). Part (ii) is the rank
 argument above; the DAG records the five-context solutions as exact computations.
 
@@ -282,7 +282,7 @@ theorem; that step is *Core* §2.5.
 
 Lean: `fm/lean/Math/QuantumInfo/DualWitness.lean::dual_witness_certifies_trace_distance`,
 `lean4/TraceZeroDuality.lean::trace_zero_duality_gap_zero`,
-`fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.trace_zero_pinching_contraction`.
+`fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.trace_zero_pinching_contraction`.
 
 ### 3.2 Half trace norm on diagonal states, and its scale
 
@@ -304,7 +304,7 @@ exist. The conditional selection of the half trace norm under those further axio
 
 Lean: `lean4/TraceZeroDuality.lean::scaleMetric_monotone`,
 `lean4/TraceZeroDuality.lean::monotone_metric_distinct`,
-`fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm080_090_093_094_101_102_206_207_structure_and_qec_bounds`
+`fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm080_090_093_094_101_102_206_207_structure_and_qec_bounds`
 (the inequality $c|a|\le c(|a|+|b|)$ behind dropping off-diagonal mass).
 
 ### 3.3 Stochastic matrices contract $\ell^1$
@@ -316,7 +316,7 @@ $\|Sx\|_1\le\|x\|_1$ for every real vector $x$.
 
 *Proof.* $\|Sx\|_1=\sum_i|\sum_jS_{ij}x_j|\le\sum_j|x_j|\sum_iS_{ij}=\sum_j|x_j|$. $\square$
 
-Lean: `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.qm081_stochastic_l1_contraction`
+Lean: `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.qm081_stochastic_l1_contraction`
 proves the $2\times2$ case with column sums $S$ (giving $\|Sx\|_1\le|S|\,\|x\|_1$).
 
 ### 3.4 The population shadow of a channel
@@ -340,7 +340,7 @@ The kernel depends on the basis chosen for the diagonal read.
 
 Lean: `lean4/HilbertWalkChannel.lean::diagonal_shadow_does_not_fix_channel` (with the unnormalized
 $H$: the image of $|0\rangle\langle0|$ dephases to the identity but has a nonzero off-diagonal
-entry), `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm081_082_090_093_stochastic_contraction_channel_shadow_firewall_and_cochain`.
+entry), `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm081_082_090_093_stochastic_contraction_channel_shadow_firewall_and_cochain`.
 
 ### 3.5 Cochains on quantum packets
 
@@ -355,8 +355,8 @@ $\operatorname{tr}(\rho E)$ is unchanged: $\operatorname{tr}(U\rho U^\dagger\,UE
 
 The Born pairing is thus gauge-invariant; invariance does not select it.
 
-Lean: `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.qm093_cochain_d1_d0_zero`,
-`fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm081_082_090_093_stochastic_contraction_channel_shadow_firewall_and_cochain`
+Lean: `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.qm093_cochain_d1_d0_zero`,
+`fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm081_082_090_093_stochastic_contraction_channel_shadow_firewall_and_cochain`
 (the commutator terms of diagonal $\pm1$ matrices vanish).
 
 ### 3.6 Relative states with orthogonal records
@@ -376,10 +376,10 @@ $|\operatorname{tr}(\rho A)-\operatorname{tr}(\Delta(\rho)A)|\le\max_{i\neq j}|A
 Equal local populations can hide distinguishable coherent states (§1.5). The relative-state
 decomposition does not select a branch basis and carries no probability rule.
 
-Lean: `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_qm020_thm5_phase_averaged_shadow_and_c10_pinching`
+Lean: `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_qm020_thm5_phase_averaged_shadow_and_c10_pinching`
 ((iii) as $A+ZAZ=2\Delta(A)$, and the phase average
 $\frac14\sum_{\pm,\pm}|\pm a_1\pm a_2|^2=|a_1|^2+|a_2|^2$),
-`fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm094_everett_reduced_state_overlap_isometric_refinement_and_collapse_refutation`
+`fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm094_everett_reduced_state_overlap_isometric_refinement_and_collapse_refutation`
 ((i) for two branches).
 
 ---
@@ -403,8 +403,8 @@ $1+3\cdot4=13>8=2^3$. $\square$
 This is the guaranteed-correction direction only. For the three-bit repetition code the syndromes
 $(x_1\oplus x_2,x_2\oplus x_3)$ distinguish the four patterns of weight at most one.
 
-Lean: `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm102_110_111_212_syndrome_hamming_lqg_wilson_and_majorana_braid`
-(the Hamming counts), `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm080_090_093_094_101_102_206_207_structure_and_qec_bounds`.
+Lean: `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm102_110_111_212_syndrome_hamming_lqg_wilson_and_majorana_braid`
+(the Hamming counts), `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm080_090_093_094_101_102_206_207_structure_and_qec_bounds`.
 
 ### 4.2 Kinematical shadows of lattice gauge theory and Regge calculus
 
@@ -426,9 +426,9 @@ $360^\circ-6\cdot60^\circ=0$ and $360^\circ-5\cdot60^\circ=60^\circ$. $\square$
 These are toy carriers: $Q_8$ is not $SU(2)$, and the continuum connection, the spin-network
 Hilbert space and the Einstein equation are outside the statement.
 
-Lean: `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.qm110_111_lqg_gr_kinematical_witness`
+Lean: `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.qm110_111_lqg_gr_kinematical_witness`
 ((iii) and the flat case of (iv)),
-`fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm102_110_111_212_syndrome_hamming_lqg_wilson_and_majorana_braid`
+`fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm102_110_111_212_syndrome_hamming_lqg_wilson_and_majorana_braid`
 ((i) for $\mathbb Z_2$ link signs on a square, and (iv)). The $Q_8$ computation (ii) is recorded in
 the DAG as an exact computation; the cited Lean declarations do not contain it.
 
@@ -449,6 +449,6 @@ $B\gamma_1B^{-1}=\frac12(I+P)\gamma_1(I-P)=\frac12(\gamma_1+P\gamma_1)(I-P)=\fra
 and $(\gamma_1-\gamma_2)(I-P)=\gamma_1-\gamma_1P-\gamma_2+\gamma_2P=\gamma_1-\gamma_2-\gamma_2-\gamma_1=-2\gamma_2$,
 using $\gamma_2P=\gamma_2\gamma_1\gamma_2=-\gamma_1$. The second identity is the same computation. $\square$
 
-Lean: `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.qm212_majorana_clifford_relations`
-(the three Clifford relations), `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm102_110_111_212_syndrome_hamming_lqg_wilson_and_majorana_braid`.
+Lean: `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.qm212_majorana_clifford_relations`
+(the three Clifford relations), `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm102_110_111_212_syndrome_hamming_lqg_wilson_and_majorana_braid`.
 $P^2=-I$ and the braid identities are the computation above.

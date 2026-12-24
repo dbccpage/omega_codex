@@ -54,7 +54,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/chapters/ch16_spatial_curvature.rs",
+      "path": "code/rust/wdp/chapters/ch16_spatial_curvature.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -80,7 +80,7 @@
     "parents": [
       "TFQ-0592"
     ],
-    "primary_rust_module": "code/rust/src/wdp/chapters/ch16_spatial_curvature.rs",
+    "primary_rust_module": "code/rust/wdp/chapters/ch16_spatial_curvature.rs",
     "stage": "06_wdp",
     "uuid": "fcd66b9a-d10d-5710-aaf7-bac2ab5537ba"
   },

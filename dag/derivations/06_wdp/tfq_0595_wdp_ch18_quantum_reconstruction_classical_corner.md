@@ -17,7 +17,7 @@ lean_theorems:
   - "WitnessedDifference.ReconstructionClassification.signed_countermodel_positive_total"
   - "WitnessedDifference.ReconstructionClassification.factors_of_fibre_invariance"
   - "WitnessedDifference.ReconstructionClassification.fibre_invariance_of_factorization"
-rust_oracle: "code/rust/src/wdp/chapters/ch18_quantum_audit.rs"
+rust_oracle: "code/rust/wdp/chapters/ch18_quantum_audit.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"

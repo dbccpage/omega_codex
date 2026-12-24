@@ -18,7 +18,7 @@ children:
   - "DER-208"
   - "DER-219"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g09/tests/test_fiber_minimax_acceptor_mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---

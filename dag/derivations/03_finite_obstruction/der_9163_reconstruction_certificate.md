@@ -9,7 +9,7 @@ lean_theorems:
   - "nonsymmetric_negative_control"
   - "positive_example_accepted"
   - "indefinite_example_accepted"
-rust_oracle: "code/rust/src/reconstruction_certificate.rs"
+rust_oracle: "code/rust/reconstruction_certificate.rs"
 test_tiers:
   unit: "code/rust/tests/port/reconstruction_certificate.rs"
   integration: "code/rust/tests/port/reconstruction_certificate.rs"

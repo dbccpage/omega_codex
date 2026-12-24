@@ -75,7 +75,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Rust: `code/rust/tests/genesis_tm_census.rs`
 
-- file: [code/rust/tests/genesis_tm_census.rs](../../../../../../code/rust/tests/genesis_tm_census.rs)
+- file: [code/rust/tests/genesis_tm_census.rs](../../../../../../../../code/rust/tests/genesis_tm_census.rs)
 - sha256 (`bytes`): `e575a27c73975a3c28a35b68dc6771968dd4cdfe75ce728c64ebbe9973300c7d`
 - cited in: node.rust, record TFQ-1302
 - check: `cd code/rust && cargo test -p theory_of_finite_qm --test genesis_tm_census all_6561_two_state_machines_simulate_for_20_steps`
@@ -88,14 +88,14 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/genesis_to_universal_computation.md`
 
-- file: [dag/derivations/29_computation/genesis_to_universal_computation.md](../../../../../../dag/derivations/29_computation/genesis_to_universal_computation.md)
+- file: [dag/derivations/29_computation/genesis_to_universal_computation.md](../../../../../../29_computation/genesis_to_universal_computation.md)
 - sha256 (`lf-normalised`): `169f6c039bf32feb2861178b7cd6ebf5b97e3e55734a5d473f8ad52a9fef8616`
 - cited in: node.source
 - counts toward the grade: yes
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1302_comp_c5_small_machines_checked.md`
 
-- file: [dag/derivations/29_computation/tfq_1302_comp_c5_small_machines_checked.md](../../../../../../dag/derivations/29_computation/tfq_1302_comp_c5_small_machines_checked.md)
+- file: [dag/derivations/29_computation/tfq_1302_comp_c5_small_machines_checked.md](../../../../../../29_computation/tfq_1302_comp_c5_small_machines_checked.md)
 - sha256 (`lf-normalised`): `9fa9a05e2070e2ab11e1b79fe6759ec1f11eb8ff13288d071aec7c9b2f6cf053`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1302

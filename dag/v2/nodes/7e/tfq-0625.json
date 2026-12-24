@@ -76,7 +76,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp_quantum_supplements/trotter_poly.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/supplements/trotter_poly.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -102,7 +102,7 @@
     "parents": [
       "TFQ-0624"
     ],
-    "primary_rust_module": "code/rust/src/wdp_quantum_supplements/trotter_poly.rs",
+    "primary_rust_module": "code/rust/sciences/physics/quantum_physics/supplements/trotter_poly.rs",
     "stage": "06_wdp",
     "uuid": "ac7f30e0-0ba7-5c2c-a100-6d128afcbcf0"
   },

@@ -31,7 +31,7 @@ In accordance with strict constructive principles:
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - [`code/rust/src/engine/engine_category_theory/src/monoidal/mod.rs`](../../code/rust/src/)
 - [`code/rust/src/engine/engine_general_relativity/src/exact_regge/action.rs`](../../code/rust/src/)
-- [`code/rust/src/wdp/lib.rs`](../../code/rust/src/)
+- [`code/rust/wdp/lib.rs`](../../code/rust/src/)
 
 ---
 

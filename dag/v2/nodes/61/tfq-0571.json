@@ -76,7 +76,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/observer_completion.rs",
+      "path": "code/rust/wdp/observer_completion.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -113,7 +113,7 @@
     "parents": [
       "TFQ-0549"
     ],
-    "primary_rust_module": "code/rust/src/wdp/observer_completion.rs",
+    "primary_rust_module": "code/rust/wdp/observer_completion.rs",
     "stage": "06_wdp",
     "uuid": "0442f530-cf75-5f3b-b45a-d96d89376edc"
   },

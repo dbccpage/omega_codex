@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16788. Recovered claim (low value): XOR swap invariance and reset merge (Python check). Read in dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/finite_checks.py (sha256 37c7ed86ae0e), main. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16788. Recovered claim (low value): XOR swap invariance and reset merge (Python check). Read in dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_finite_checks.py (sha256 37c7ed86ae0e), main. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "8716931017fc4d477611f92834c96288deab6ed97141afa082a32bef16de4f74",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

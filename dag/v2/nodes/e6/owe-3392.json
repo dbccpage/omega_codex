@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16470. Recovered claim (medium value): The hint step preserves source, fields and observations and changes the graph by exactly the declared delta (step_exact_graph_delta). Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean (sha256 9b72555b1c3d), step_preserves_*, step_exact_graph_delta. A check exists (woland/ConcretePromptRewrite.lean:step_exact_graph_delta) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16470. Recovered claim (medium value): The hint step preserves source, fields and observations and changes the graph by exactly the declared delta (step_exact_graph_delta). Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean (sha256 9b72555b1c3d), step_preserves_*, step_exact_graph_delta. A check exists (woland/ConcretePromptRewrite.lean:step_exact_graph_delta) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "bb29c4fc73071bf7bef015346a147df972d65e17b1cd01545155378e44201a94",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

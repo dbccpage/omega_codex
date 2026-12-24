@@ -17,7 +17,7 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch6.toric_star_syndrome_sum_zero"
   - "WitnessedDifference.WdpBatch6.toric_restricted_tree_error_injective"
   - "WitnessedDifference.WdpBatch6.toric_cycle_error_in_syndrome_kernel"
-rust_oracle: "code/rust/src/wdp/discrete_gauge_and_topology.rs"
+rust_oracle: "code/rust/wdp/discrete_gauge_and_topology.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/cochains_obstruction.rs"
   integration: "code/rust/tests/port/wdp.rs"

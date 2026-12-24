@@ -15,7 +15,7 @@ lean_module: "ProjectionObstruction.Presheaf.PrimeTriadRouter"
 lean_theorems:
   - "ProjectionObstruction.Presheaf.flat_chain_zero_curvature"
   - "ProjectionObstruction.Presheaf.early_halting_soundness"
-rust_oracle: "code/rust/src/po/dual_certifier.rs"
+rust_oracle: "code/rust/po/dual_certifier.rs"
 test_tiers:
   unit: "code/rust/tests/port/po/unit.rs"
   integration: "code/rust/tests/port/po/integration.rs"
@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `03_finite_obstruction` | **Status**: `PROVED_LEAN`  
 > **UUID**: `304b3958-9bb0-5f99-98c8-f54609eada8e`  
 > **Parent Derivation(s)**: TFQ-0601  
-> **Lean 4 Correspondence**: `ProjectionObstruction.Presheaf.PrimeTriadRouter` (`lean4/ProjectionObstruction/Presheaf/PrimeTriadRouter.lean`)  
+> **Lean 4 Correspondence**: `ProjectionObstruction.Presheaf.PrimeTriadRouter` (`../../../fm/lean/Math/ProjectionObstruction/Presheaf/PrimeTriadRouter.lean`)  
 > **Python Mechanization**: `code/python/src/po/dual_certifier.py` (`solve_projection_obstruction`)  
 
 ---
@@ -60,7 +60,7 @@ Derive early halting soundness and curvature monotonicity under the Prime Triad 
 
 ### 2.1 Lean 4 Module
 - **Module**: `ProjectionObstruction.Presheaf.PrimeTriadRouter`
-- **Source File**: `lean4/ProjectionObstruction/Presheaf/PrimeTriadRouter.lean`
+- **Source File**: `../../../fm/lean/Math/ProjectionObstruction/Presheaf/PrimeTriadRouter.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `ProjectionObstruction.Presheaf.flat_chain_zero_curvature`

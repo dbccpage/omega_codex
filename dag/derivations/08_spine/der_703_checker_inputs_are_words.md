@@ -6,7 +6,7 @@ stage: "08_spine"
 status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "Computation.ReachCertificate"
-lean_file: "lean4/Computation/ReachCertificate.lean"
+lean_file: "../../../fm/lean/Math/Computation/ReachCertificate.lean"
 receipt: "dag/derivations/08_spine/evidence/lean_receipts/computation_reach_certificate_verification.json"
 parents:
   - "OWE-01"
@@ -14,7 +14,7 @@ parents:
 children:
   - "IMG-10"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g08/tests/test_check_reach_certificate.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
@@ -57,7 +57,7 @@ Module `Computation.ReachCertificate`, receipt
 
 ## §3. Executable checks
 
-`code/rust/src/spine/own_language.rs`: Lean's marks are `Nat`, the Rust marks are `u32`, so the
+`code/rust/math/information_theory/own_language.rs`: Lean's marks are `Nat`, the Rust marks are `u32`, so the
 Rust encoders are checked. A mark above `u32::MAX - 1` in a word, or above `u32::MAX - 2` in a
 rule or move (those are shifted twice in the whole input), is refused with an error instead of
 wrapping into the separator; within those bounds every value round-trips, tested at the bounds

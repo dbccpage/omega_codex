@@ -267,7 +267,7 @@ def generated_files(root: Path) -> dict[Path, bytes]:
     section += ('These branches record external programmes and their candidate finite targets. A source record or an '
                 'imported assumption is not a result of this repository; an open target stays open until a run '
                 'checks it. A gap route marks a link that no source read for this change derives. See the '
-                '[branch fragment](implementation/fragments/frontier_branches.json).\n')
+                '[branch fragment](../fragments/frontier_branches.json).\n')
     for stage in fragment['stages']:
         stage_records = [r for r in records if r['stage'] == stage]
         section += f'\n### {stage} ({len(stage_records)} derivations)\n\n'

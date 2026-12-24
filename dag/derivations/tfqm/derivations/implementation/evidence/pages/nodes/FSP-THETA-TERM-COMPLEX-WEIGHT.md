@@ -42,13 +42,13 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean`
 
-- file: [fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean](../../../../../../lean4/FermionSignThetaTermComplexWeight.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean](../../../../../../../../fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean)
 - sha256 (`bytes`): `8aad90bf52adf206cc224ef107e0e3cea21a8427773c3dd0816e2d2e20b370bb`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_fsp-theta-term-complex-weight_lean_replay.json (FermionSignThetaTermComplexWeight), record TFQ-1198
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-theta-term-complex-weight_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_fsp-theta-term-complex-weight_lean_replay.json) (module `FermionSignThetaTermComplexWeight`): recorded sha256 `8aad90bf52adf206cc224ef107e0e3cea21a8427773c3dd0816e2d2e20b370bb` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-theta-term-complex-weight_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_fsp-theta-term-complex-weight_lean_replay.json) (module `FermionSignThetaTermComplexWeight`): recorded sha256 `8aad90bf52adf206cc224ef107e0e3cea21a8427773c3dd0816e2d2e20b370bb` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build FermionSignThetaTermComplexWeight`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -109,7 +109,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1198_fsp_theta_term_complex_weight.md`
 
-- file: [dag/derivations/26_fsp/tfq_1198_fsp_theta_term_complex_weight.md](../../../../../../dag/derivations/26_fsp/tfq_1198_fsp_theta_term_complex_weight.md)
+- file: [dag/derivations/26_fsp/tfq_1198_fsp_theta_term_complex_weight.md](../../../../../../26_fsp/tfq_1198_fsp_theta_term_complex_weight.md)
 - sha256 (`lf-normalised`): `c1b342e17f8f8c617a631bd927cf26182f1b5b91248de20a126dc19a05429762`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1198

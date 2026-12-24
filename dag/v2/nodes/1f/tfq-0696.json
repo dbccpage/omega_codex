@@ -96,7 +96,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs",
+      "path": "code/rust/wdp/standalone_calculi/witnessed_reasoning.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -122,7 +122,7 @@
     "parents": [
       "TFQ-0695"
     ],
-    "primary_rust_module": "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs",
+    "primary_rust_module": "code/rust/wdp/standalone_calculi/witnessed_reasoning.rs",
     "stage": "06_wdp",
     "uuid": "290e213b-7859-5a96-b45f-69602803838d"
   },

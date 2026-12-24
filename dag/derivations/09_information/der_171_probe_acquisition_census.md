@@ -15,7 +15,7 @@ parents:
   - "OWE-03"
 children:
 rust_checks:
-  - "code/rust/checks/checks_g07/src/bin/check_probe_acquisition_census.rs"
+  - "code/rust/checks/checks_g07/bin/check_probe_acquisition_census.rs"
   - "code/rust/checks/checks_g07/tests/test_check_probe_acquisition_census.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---

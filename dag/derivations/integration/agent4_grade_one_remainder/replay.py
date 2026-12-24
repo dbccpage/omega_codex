@@ -65,7 +65,7 @@ def check_normal_forms(root):
     table = root / "dag/derivations/10_snf_retirement/inventory/normal_forms.tsv"
     with table.open() as rows:
         pins = {r["path"]: r["sha256"] for r in csv.DictReader(rows, delimiter="\t")}
-    for path in ("normal_forms/ir_kernel.py", "normal_forms/ir_wiring.py", "normal_forms/tower/parser.py"):
+    for path in ("../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/ir_kernel.py", "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/ir_wiring.py", "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/tower/parser.py"):
         require(hashlib.sha256((source / path).read_bytes()).hexdigest() == pins[path],
                 f"archive differs from SNF inventory: {path}")
     sys.path.insert(0, str(source))

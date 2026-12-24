@@ -15,7 +15,7 @@ lean_module: "ProjectionObstruction.GaugeRigidity.CycleQuotient"
 lean_theorems:
   - "ProjectionObstruction.GaugeRigidity.closed_cycle_coboundary_zero"
   - "ProjectionObstruction.GaugeRigidity.cycle_circulation_gauge_invariance"
-rust_oracle: "code/rust/src/gauge_selection/gs002_so_k.rs"
+rust_oracle: "code/rust/sciences/physics/quantum_physics/foundations/gauge_selection/gs002_so_k.rs"
 test_tiers:
   unit: "code/rust/tests/port/po/unit.rs"
   integration: "code/rust/tests/port/po/integration.rs"
@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `03_finite_obstruction` | **Status**: `PROVED_LEAN`  
 > **UUID**: `5a5ff0ed-22ff-574f-bbd6-f8e941f9c350`  
 > **Parent Derivation(s)**: TFQ-0603  
-> **Lean 4 Correspondence**: `ProjectionObstruction.GaugeRigidity.CycleQuotient` (`lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean`)  
+> **Lean 4 Correspondence**: `ProjectionObstruction.GaugeRigidity.CycleQuotient` (`../../../fm/lean/Math/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean`)  
 > **Python Mechanization**: `code/python/src/gauge_selection/gs002_so_k.py` (`compute_so_k_cycle_obstruction`)  
 
 ---
@@ -60,7 +60,7 @@ Formalize SO(k)-invariant gauge rigidity and closed-form cycle obstruction.
 
 ### 2.1 Lean 4 Module
 - **Module**: `ProjectionObstruction.GaugeRigidity.CycleQuotient`
-- **Source File**: `lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean`
+- **Source File**: `../../../fm/lean/Math/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `ProjectionObstruction.GaugeRigidity.closed_cycle_coboundary_zero`

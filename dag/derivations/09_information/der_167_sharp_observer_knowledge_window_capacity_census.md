@@ -15,7 +15,7 @@ parents:
   - "OWE-01"
 children:
 rust_checks:
-  - "code/rust/checks/checks_g05/src/bin/check_sharp_observer_census.rs"
+  - "code/rust/checks/checks_g05/bin/check_sharp_observer_census.rs"
   - "code/rust/checks/checks_g05/tests/test_check_sharp_observer_census.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---

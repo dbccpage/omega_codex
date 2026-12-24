@@ -50,13 +50,13 @@ The 20261019 scope audit remains a determinant obstruction on a supplied rationa
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `fm/lean/DerivationDagQMClosure.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean`
 
-- file: [fm/lean/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
 - sha256 (`bytes`): `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154`
 - cited in: node.lean, record TFQ-1019
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json) (module `DerivationDagQMClosure`): recorded sha256 `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json) (module `DerivationDagQMClosure`): recorded sha256 `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build DerivationDagQMClosure`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -156,7 +156,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/27_tensor_composition/tfq_0412_tensor_controlled_shift_reconstruction.md`
 
-- file: [dag/derivations/27_tensor_composition/tfq_0412_tensor_controlled_shift_reconstruction.md](../../../../../../dag/derivations/27_tensor_composition/tfq_0412_tensor_controlled_shift_reconstruction.md)
+- file: [dag/derivations/27_tensor_composition/tfq_0412_tensor_controlled_shift_reconstruction.md](../../../../../../27_tensor_composition/tfq_0412_tensor_controlled_shift_reconstruction.md)
 - sha256 (`lf-normalised`): `ea8acad56c4810823d9c9fec38070c5017af65677cb5b4a851f0b6bb8bd4fba6`
 - generated view: listed, not counted
 - cited in: node.source
@@ -164,7 +164,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/27_tensor_composition/tfq_0413_tensor_assumption_countermodels.md`
 
-- file: [dag/derivations/27_tensor_composition/tfq_0413_tensor_assumption_countermodels.md](../../../../../../dag/derivations/27_tensor_composition/tfq_0413_tensor_assumption_countermodels.md)
+- file: [dag/derivations/27_tensor_composition/tfq_0413_tensor_assumption_countermodels.md](../../../../../../27_tensor_composition/tfq_0413_tensor_assumption_countermodels.md)
 - sha256 (`lf-normalised`): `ff5b2eb39a2dc0ae92ac5de81a7ca4512e71a58025dfd1ce6e401e7980599908`
 - generated view: listed, not counted
 - cited in: node.source
@@ -172,7 +172,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/27_tensor_composition/tfq_0414_tensor_generated_effect_cone.md`
 
-- file: [dag/derivations/27_tensor_composition/tfq_0414_tensor_generated_effect_cone.md](../../../../../../dag/derivations/27_tensor_composition/tfq_0414_tensor_generated_effect_cone.md)
+- file: [dag/derivations/27_tensor_composition/tfq_0414_tensor_generated_effect_cone.md](../../../../../../27_tensor_composition/tfq_0414_tensor_generated_effect_cone.md)
 - sha256 (`lf-normalised`): `888da9b1b8fecedee279edc4d8e95cd1f8c99080e08f029b82eaa1395e396050`
 - generated view: listed, not counted
 - cited in: node.source
@@ -180,7 +180,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/27_tensor_composition/tfq_0415_tensor_binary_effect_interval.md`
 
-- file: [dag/derivations/27_tensor_composition/tfq_0415_tensor_binary_effect_interval.md](../../../../../../dag/derivations/27_tensor_composition/tfq_0415_tensor_binary_effect_interval.md)
+- file: [dag/derivations/27_tensor_composition/tfq_0415_tensor_binary_effect_interval.md](../../../../../../27_tensor_composition/tfq_0415_tensor_binary_effect_interval.md)
 - sha256 (`lf-normalised`): `a418f23327ab621a909b7cdb5e9c7ee6da23c546fc7fc95241921b91ae1240da`
 - generated view: listed, not counted
 - cited in: node.source
@@ -188,7 +188,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/27_tensor_composition/tfq_0416_tensor_finite_povm_availability.md`
 
-- file: [dag/derivations/27_tensor_composition/tfq_0416_tensor_finite_povm_availability.md](../../../../../../dag/derivations/27_tensor_composition/tfq_0416_tensor_finite_povm_availability.md)
+- file: [dag/derivations/27_tensor_composition/tfq_0416_tensor_finite_povm_availability.md](../../../../../../27_tensor_composition/tfq_0416_tensor_finite_povm_availability.md)
 - sha256 (`lf-normalised`): `b56b90fa2540e45130adc0d25224029efafaeccce786e6ef99aa6b1b967d3bee`
 - generated view: listed, not counted
 - cited in: node.source
@@ -210,28 +210,28 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/evidence/lean_receipts/tensor_composition_validation.json`
 
-- file: [dag/derivations/evidence/lean_receipts/tensor_composition_validation.json](../../../../../../dag/derivations/evidence/lean_receipts/tensor_composition_validation.json)
+- file: [dag/derivations/evidence/lean_receipts/tensor_composition_validation.json](../../../../../../evidence/lean_receipts/tensor_composition_validation.json)
 - sha256 (`lf-normalised`): `9f4014f2485a76aeaa79e6ea0a10f50ce6176aa3f66df26ccbbe86e6f0621c3a`
 - cited in: node.source
 - counts toward the grade: yes
 
 ### Documents and data: `dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json`
 
-- file: [dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json](../../../../../../dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json)
+- file: [dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json](../../../../../../evidence/lean_receipts/tensor_countermodel_validation.json)
 - sha256 (`lf-normalised`): `b0719f4cfbb4c04a3e00193a8f17c090dc931a70d8dc9f5af6b7ab69c8127d1e`
 - cited in: node.source
 - counts toward the grade: yes
 
 ### Documents and data: `dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json`
 
-- file: [dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json](../../../../../../dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json)
+- file: [dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json](../../../../../../evidence/lean_receipts/tensor_formalization_validation.json)
 - sha256 (`lf-normalised`): `ca55404cc4a6e1f125b85d21f9bd60a7bc9dfe0e65c85207110c788f0203c120`
 - cited in: node.source
 - counts toward the grade: yes
 
 ### Documents and data: `dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json`
 
-- file: [dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json](../../../../../../dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json)
+- file: [dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json](../../../../../../evidence/lean_receipts/tensor_measurement_validation.json)
 - sha256 (`lf-normalised`): `742d2bee15a9e179c8f432a8bb2a90415cc64d4e542f201c7568ae83edb74ae8`
 - cited in: node.source
 - counts toward the grade: yes

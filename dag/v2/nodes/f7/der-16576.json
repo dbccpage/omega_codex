@@ -66,7 +66,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "experiments/chalmers/docs/five_omega_codex_unification_paths.md",
+      "path": "atlas/ANA-669-CHALMERS/docs/five_omega_codex_unification_paths.md",
       "role": "document_reference"
     }
   ],

@@ -96,7 +96,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "The Rust module code/rust/src/checks/normal_forms/src/composition ports the multi-hop composition pipeline, the sealed loss ledger and the four example modules it is built from from the simplex-normal-forms Python package at source commit 17a9adf. Its 36 tests in 2 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.",
+  "statement": "The Rust module code/rust/checks/normal_forms/composition ports the multi-hop composition pipeline, the sealed loss ledger and the four example modules it is built from from the simplex-normal-forms Python package at source commit 17a9adf. Its 36 tests in 2 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.",
   "statement_sha256": "437ebfc716f7ae16f847bd2304c16289b17083cfca81b4cfac1ff0279700cb2f",
   "status_detail": "RUST_VERIFIED",
   "subjects": [

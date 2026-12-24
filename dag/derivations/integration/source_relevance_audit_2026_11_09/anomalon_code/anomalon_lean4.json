@@ -671,7 +671,7 @@
           "fact": "Already provides integer triangle nilpotence and dual annihilation without claiming a full Euclidean Hodge decomposition."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
           "line_ranges_inclusive": [
             {
               "start": 386,
@@ -681,7 +681,7 @@
           "fact": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
           "line_ranges_inclusive": [
             {
               "start": 775,
@@ -703,7 +703,7 @@
       ],
       "validation_limit": "Source reading only; no source execution, dependency installation, Lean elaboration, builds, tests or source copies.",
       "close_review_round": 3,
-      "close_review_source": "anomalon_code/close_review_round3.json",
+      "close_review_source": "close_review_round3.json",
       "summary": "Three-coordinate Int cochain model proving one d1*d0 cancellation, exact/harmonic orthogonality and vanishing of exact harmonic edge flows; defines scalar reduced divergence but no coexact map or full decomposition.",
       "why_relevant": "Relevant as a concrete claim-boundary warning and tiny algebraic comparison, not as an available proof of the full Hodge theorem advertised by its header."
     },
@@ -1036,7 +1036,7 @@
       ],
       "validation_limit": "Source reviewed; no legacy source executed, Lean elaboration performed, Rust package built, or theorem axiom dependencies computed.",
       "close_review_round": 2,
-      "close_review_source": "anomalon_code/close_review_round2.json",
+      "close_review_source": "close_review_round2.json",
       "summary": "Inspected relational NF tags and BCNF/3NF checkers, Boolean BQNF routing, max-delete report collision, a two-extremum list report, quantile routing and the start of observer freshness/preorder logic.",
       "why_relevant": "Useful worked counterexample and terminology audit; the exact max collision can instantiate existing Omega quotient obstruction without importing unrelated database/freshness governance code."
     },
@@ -21827,7 +21827,7 @@
       ],
       "validation_limit": "Source reviewed; no legacy source executed, Lean elaboration performed, Rust package built, or theorem axiom dependencies computed.",
       "close_review_round": 2,
-      "close_review_source": "anomalon_code/close_review_round2.json",
+      "close_review_source": "close_review_round2.json",
       "summary": "Irreflexive pair separation, integer edge/triangle coboundary cancellation, additive repairs, cycle circulation obstruction, mean-update insufficiency, supplied SUM/COUNT transitions and a partial routing function.",
       "why_relevant": "Retain the concrete report-insufficiency example and explicit unresolved-repair boundary; reuse existing Omega primitive/quotient/obstruction statements instead of importing the whole parallel formalization."
     },

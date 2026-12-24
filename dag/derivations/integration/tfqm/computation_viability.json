@@ -398,11 +398,11 @@
         "fm/lean/ProofChecks/NoisyComputationViabilityCertificate.lean"
       ],
       "lean": [
-        "fm/lean/Studies/QcSelfObstruction.lean::conditional_viability",
-        "fm/lean/Studies/QcSelfObstruction.lean::conditional_viability_explicit",
-        "fm/lean/Studies/QcSelfObstruction.lean::conditional_viability_instance",
-        "fm/lean/Studies/QcSelfObstruction.lean::level_error_le",
-        "fm/lean/Studies/QcSelfObstruction.lean::explicit_level",
+        "fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean::conditional_viability",
+        "fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean::conditional_viability_explicit",
+        "fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean::conditional_viability_instance",
+        "fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean::level_error_le",
+        "fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean::explicit_level",
         "fm/lean/ProofChecks/NoisyComputationViabilityCertificate.lean::NoisyComputationViabilityCertificate.viability_nonneg_initial",
         "fm/lean/ProofChecks/NoisyComputationViabilityCertificate.lean::NoisyComputationViabilityCertificate.viability_explicit_level"
       ],
@@ -439,11 +439,11 @@
         "dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt"
       ],
       "lean": [
-        "fm/lean/Studies/QcSelfObstruction.lean::model_viable_iff",
-        "fm/lean/Studies/QcSelfObstruction.lean::not_viable_without_supply",
-        "fm/lean/Studies/QcSelfObstruction.lean::not_viable_unit_gain",
-        "fm/lean/Studies/QcSelfObstruction.lean::not_viable_dexp_profile",
-        "fm/lean/Studies/QcSelfObstruction.lean::level_error_ge"
+        "fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean::model_viable_iff",
+        "fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean::not_viable_without_supply",
+        "fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean::not_viable_unit_gain",
+        "fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean::not_viable_dexp_profile",
+        "fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean::level_error_ge"
       ],
       "rust": [
         "code/rust/src/qm/campaigns/qc_self_obstruction.rs::viability_report"
@@ -944,11 +944,11 @@
       ],
       "id": "TFQ-1324",
       "lean4": [
-        "fm/lean/Studies/QcSelfObstruction.lean::conditional_viability",
-        "fm/lean/Studies/QcSelfObstruction.lean::conditional_viability_explicit",
-        "fm/lean/Studies/QcSelfObstruction.lean::conditional_viability_instance",
-        "fm/lean/Studies/QcSelfObstruction.lean::level_error_le",
-        "fm/lean/Studies/QcSelfObstruction.lean::explicit_level",
+        "fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean::conditional_viability",
+        "fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean::conditional_viability_explicit",
+        "fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean::conditional_viability_instance",
+        "fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean::level_error_le",
+        "fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean::explicit_level",
         "fm/lean/ProofChecks/NoisyComputationViabilityCertificate.lean::NoisyComputationViabilityCertificate.viability_nonneg_initial",
         "fm/lean/ProofChecks/NoisyComputationViabilityCertificate.lean::NoisyComputationViabilityCertificate.viability_explicit_level"
       ],
@@ -984,11 +984,11 @@
       ],
       "id": "TFQ-1325",
       "lean4": [
-        "fm/lean/Studies/QcSelfObstruction.lean::model_viable_iff",
-        "fm/lean/Studies/QcSelfObstruction.lean::not_viable_without_supply",
-        "fm/lean/Studies/QcSelfObstruction.lean::not_viable_unit_gain",
-        "fm/lean/Studies/QcSelfObstruction.lean::not_viable_dexp_profile",
-        "fm/lean/Studies/QcSelfObstruction.lean::level_error_ge"
+        "fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean::model_viable_iff",
+        "fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean::not_viable_without_supply",
+        "fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean::not_viable_unit_gain",
+        "fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean::not_viable_dexp_profile",
+        "fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean::level_error_ge"
       ],
       "local_id": "QCV-VIABILITY-NEEDS-ALL-REQUIREMENTS",
       "name": "Inside the model, viability holds exactly when the fresh supply reaches threshold and the overhead means are bounded",
@@ -2291,7 +2291,7 @@
       "local_imports": []
     },
     {
-      "file": "fm/lean/Studies/QcSelfObstruction.lean",
+      "file": "fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean",
       "blob": "b423011dc200477ef0dd8c3954db8e42f4eee799",
       "sha256": "be7f59c979614e015b49da0d9b4e233e5166f39b91a0c6de61d3e51659209a83",
       "companion": "lean4/QcSelfObstruction.contract.score.yaml",
@@ -2467,14 +2467,14 @@
         }
       ],
       "local_imports": [
-        "fm/lean/Studies/QcSelfObstruction.lean"
+        "fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean"
       ],
       "source_bound_replay": "dag/derivations/evidence/lean_receipts/campaign_qcv-conditional-viability-certificate_lean_replay.json"
     }
   ],
   "rust": {
     "source": "code/rust/src/qm/campaigns/qc_self_obstruction.rs",
-    "omega_path": "code/rust/src/tfqm_import/qm/campaigns/qc_self_obstruction.rs",
+    "omega_path": "code/rust/sciences/physics/quantum_physics/verification/campaigns/qc_self_obstruction.rs",
     "blob": "06538e0f3d507ac887f021e54f0ea10683c1cf30",
     "test_manifest": "code/rust/tests/tfqm_qc_viability/Cargo.toml"
   }

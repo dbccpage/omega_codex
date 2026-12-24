@@ -52,7 +52,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/04_authorization/tfq_0505_alpha_license_binding_m1_m8.md`
 
-- file: [dag/derivations/04_authorization/tfq_0505_alpha_license_binding_m1_m8.md](../../../../../../dag/derivations/04_authorization/tfq_0505_alpha_license_binding_m1_m8.md)
+- file: [dag/derivations/04_authorization/tfq_0505_alpha_license_binding_m1_m8.md](../../../../../../04_authorization/tfq_0505_alpha_license_binding_m1_m8.md)
 - sha256 (`lf-normalised`): `775a026358465fb78fd3181a3765766ce5cb3badcefde7d666b3a765b8433dfd`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-0505

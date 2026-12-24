@@ -13,7 +13,7 @@
 On a finite periodic hypercubic lattice in dimension 2 or 4 with arbitrary unitary link matrices U_mu(x), Hermitian Euclidean gamma matrices and gamma5 anticommuting with each gamma_mu, the Wilson-Dirac operator D_W = m + sum_mu [gamma_mu (nabla_mu + nabla*_mu)/2 - (r/2) nabla*_mu nabla_mu] with real m and r satisfies gamma5 D_W gamma5 = D_W^dagger.
 
 ### Governing Obligation
-Prove the operator identity in Lean for the finite lattice. A proof would supply the hypothesis that FSP-WILSON-DIRAC-GAMMA5 now imports; fm/lean/Math/FermionSign/FermionSignWilsonDiracGamma5.lean states only the Clifford and determinant lemmas, not this identity.
+Prove the operator identity in Lean for the finite lattice. A proof would supply the hypothesis that FSP-WILSON-DIRAC-GAMMA5 now imports; fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignWilsonDiracGamma5.lean states only the Clifford and determinant lemmas, not this identity.
 
 ### Source Status
 Lean formalizes the explicit four-component/four-direction rational kernel, its Matrix wrapper, and real/nonnegative two-flavor determinant under backward-kernel adjointness. The original dimension-2/4 periodic-lattice and arbitrary-Clifford-representation target remains OPEN pending its carrier/Clifford/refinement bridge. Python independently checks a complete colored periodic fixture and rational block examples.
@@ -56,5 +56,5 @@ Lean formalizes the explicit four-component/four-direction rational kernel, its 
 
 - **Cited Sources**:
   - `dag/derivations/17_finite_qcd/finite_lattice_gauge_theory_yang_mills_qcd.md`
-  - `fm/lean/Math/FermionSign/FermionSignWilsonDiracGamma5.lean`
+  - `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignWilsonDiracGamma5.lean`
   - `dag/derivations/17_finite_qcd/checks/check_tfq_1050_fqcd_wilson_dirac_gamma5_hermiticity.py`

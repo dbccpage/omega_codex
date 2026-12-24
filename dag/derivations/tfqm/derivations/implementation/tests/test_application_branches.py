@@ -159,7 +159,7 @@ def test_tensor_proof_boundaries_and_conditional_gap() -> None:
     for field in ('statement', 'source_status', 'bottleneck', 'imported_structure'):
         assert gap[field] == update[field]
     assert 'tensor composition (assumption)' not in gap['imported_structure']
-    lean = (ROOT / 'lean4/TensorConeReconstruction.lean').read_text(encoding='utf-8')
+    lean = (ROOT / '../../../../../../fm/lean/Math/Tensor/TensorConeReconstruction.lean').read_text(encoding='utf-8')
     assert not re.search(r'\b(sorry|admit|axiom)\b', lean)
     assert 'reachability : ∀ v' in lean
     assert 'variable {n : Type*} [Fintype n]' in lean

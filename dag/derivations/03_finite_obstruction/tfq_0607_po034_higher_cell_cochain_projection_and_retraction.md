@@ -15,7 +15,7 @@ lean_module: "ProjectionObstruction.HigherCell.Theorem41_Idempotence"
 lean_theorems:
   - "ProjectionObstruction.HigherCell.theorem41_marginal_preservation"
   - "ProjectionObstruction.HigherCell.theorem41_idempotence"
-rust_oracle: "code/rust/src/po/higher_cell.rs"
+rust_oracle: "code/rust/po/higher_cell.rs"
 test_tiers:
   unit: "code/rust/tests/port/po/unit.rs"
   integration: "code/rust/tests/port/po/integration.rs"

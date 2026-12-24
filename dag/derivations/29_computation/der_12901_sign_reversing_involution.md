@@ -10,7 +10,7 @@ or copied.
 
 `l` is a duplicate-free list, `ι` an involution mapping `l` into itself, and `f : α → Int` a
 weight with `f (ι x) = - f x` whenever `ι x ≠ x`. Checked in
-`lean4/Computation/SignCancellation.lean` (18 theorems, core only, axioms within `propext` and
+`../../../fm/lean/Math/Computation/SignCancellation.lean` (18 theorems, core only, axioms within `propext` and
 `Quot.sound`, no imports):
 
 | Theorem | Content |
@@ -43,7 +43,7 @@ The 6 is DER-193's `S = 6` for the same cubic. Here it is read as a count with n
   - signed sum 7;
   - flip of `x0` called reversing;
   - erase keeps the length.
-- Rust kernel: `code/rust/src/spine/sign_cancellation.rs`.
+- Rust kernel: `code/rust/math/information_theory/sign_cancellation.rs`.
 - The independent check `checks_g08/tests/test_sign_cancellation.rs` runs:
   - the cubic on Bool vectors of length 3 to 12, where the signed sum is `2^n - 2^(n-2)` and
     equals the fixed count;

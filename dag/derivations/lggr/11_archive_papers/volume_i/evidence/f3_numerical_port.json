@@ -31,31 +31,31 @@
       "sha256": "2dfc78cf7916ead6a19aef45b44729b6c55265ba49afadafde88c8b03c4e18b4"
     },
     {
-      "path": "atlas/atlas.md",
+      "path": "atlas/documentation/claims_and_dag/atlas.md",
       "sha": "fa6255b4e7997c755c073ea80fd82f857ad8293a",
       "status": "modified",
       "sha256": "4941d17fccefe97ddb0553a082e4ab5788055a00cffda4aed91a49db2da7aad1"
     },
     {
-      "path": "atlas/atlas_change_log.md",
+      "path": "atlas/documentation/claims_and_dag/atlas_change_log.md",
       "sha": "0dbbb0fb689ff712d2d44eea4afe336e8fb51dbc",
       "status": "modified",
       "sha256": "af448478b461e74714cd0601bbbe1075afa58a73824f1fd792d6b31a922ad400"
     },
     {
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
       "sha": "c3f196156bf13d2c61089dd3e24fe60c3e2482a7",
       "status": "modified",
       "sha256": "5bec80b57bc8f7a58b0d5963c2d94b99505fd3cdb7dc921595d999f51e197397"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/activation_density.rs",
+      "path": "code/rust/checks/checks_g09/activation_density.rs",
       "sha": "d7ba48337874b530ea30436acbc0cc9f94a02bf5",
       "status": "added",
       "sha256": "2358d642c937922fb82ff894f8120d845106575d1d2c5d560fa8fc7f869f0c9c"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/lib.rs",
+      "path": "code/rust/checks/checks_g09/lib.rs",
       "sha": "26309b978884e304261c5ed95b98803c02896462",
       "status": "modified",
       "sha256": "4f364701f1ace6cbe8504c64267f1e8002cb4463855c818a08acc3f33eff4c00"
@@ -279,7 +279,7 @@
   ],
   "critical_remote_raw_verification": [
     {
-      "path": "code/rust/checks/checks_g09/src/activation_density.rs",
+      "path": "code/rust/checks/checks_g09/activation_density.rs",
       "bytes": 3003,
       "sha256": "2358d642c937922fb82ff894f8120d845106575d1d2c5d560fa8fc7f869f0c9c",
       "git_blob": "d7ba48337874b530ea30436acbc0cc9f94a02bf5"
@@ -317,7 +317,7 @@
   ],
   "source_bound_inputs": [
     {
-      "path": "code/rust/checks/checks_g09/src/activation_density.rs",
+      "path": "code/rust/checks/checks_g09/activation_density.rs",
       "sha256": "2358d642c937922fb82ff894f8120d845106575d1d2c5d560fa8fc7f869f0c9c",
       "git_blob": "d7ba48337874b530ea30436acbc0cc9f94a02bf5"
     },
@@ -372,17 +372,17 @@
       "git_blob": "025e59548e48cf71f2744154e2890beefe30a258"
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "path": "atlas/ANA-090-LGGR-I/code/epk_core.py",
       "sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
       "git_blob": "b54b939befe91bde489cb50e614d1bf449e62007"
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
       "sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
       "git_blob": "a01ab2c243c62504e3679ab337091f6374dad996"
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+      "path": "atlas/ANA-090-LGGR-I/lean4/06_activation_density.lean",
       "sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
       "git_blob": "4f86ffced1bc1b5c1489ca22fc368b45ac8cf1fe"
     }

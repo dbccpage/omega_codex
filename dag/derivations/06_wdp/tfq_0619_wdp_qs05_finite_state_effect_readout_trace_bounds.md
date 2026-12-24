@@ -16,7 +16,7 @@ lean_module: "WitnessedDifference.FiniteStateEffectReadout"
 lean_theorems:
   - "WitnessedDifference.FiniteStateEffectReadout.frobenius_nonnegative"
   - "WitnessedDifference.FiniteStateEffectReadout.probability_normalized"
-rust_oracle: "code/rust/src/wdp_quantum_supplements/small_checks.rs"
+rust_oracle: "code/rust/sciences/physics/quantum_physics/supplements/small_checks.rs"
 test_tiers:
   unit: "code/rust/tests/port/quantum_supplements.rs"
   integration: "code/rust/tests/port/quantum_supplements.rs"

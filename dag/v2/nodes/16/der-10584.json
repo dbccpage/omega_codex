@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/Source/ReplaySituatedPractice.lean",
+      "file": "fm/lean/Aleph/0.8.5.9.0.SourceReplaySituatedPractice.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.ReplaySituatedPractice",
       "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/replay_situated_practice_verification.json",
@@ -74,7 +74,7 @@
     {
       "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/documentation/atlas_claim_ledger.md",
+      "path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -98,7 +98,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "For the observer-context run of 2026-11-15, CognitiveWarfare.Source.ReplaySituatedPractice specifies N-SIT-01 through N-SIT-15 and U-SIT-01 through U-SIT-15, each with manuscript.md, positive.json, and negative.json: 45 N paths and 45 U paths, across 25 theorems concerning the manifest and the stated cadence, transfer, role, CHSH, and receipt models. code/rust/src/cognitive_warfare/tests/m33_replay_situated_practice.rs reads the 90 copied files, checks the exact names, lengths, SHA-256 digests and record formats, and tests five selected positive/negative data contrasts. This is not a run of the original attempt scripts or of replay_observer_context.rs, which reads edition fixtures. The paper 009 to 014 warrant numerals stay at DER-10525.",
+  "statement": "For the observer-context run of 2026-11-15, CognitiveWarfare.Source.ReplaySituatedPractice specifies N-SIT-01 through N-SIT-15 and U-SIT-01 through U-SIT-15, each with manuscript.md, positive.json, and negative.json: 45 N paths and 45 U paths, across 25 theorems concerning the manifest and the stated cadence, transfer, role, CHSH, and receipt models. code/rust/cognitive_warfare/tests/m33_replay_situated_practice.rs reads the 90 copied files, checks the exact names, lengths, SHA-256 digests and record formats, and tests five selected positive/negative data contrasts. This is not a run of the original attempt scripts or of replay_observer_context.rs, which reads edition fixtures. The paper 009 to 014 warrant numerals stay at DER-10525.",
   "statement_sha256": "77b182b42bb378bf46bd58cffedc5815729d6ae004dbfbd2df6a898ca4640f9a",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [

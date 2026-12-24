@@ -1,12 +1,12 @@
 # DER-9151 · Exact four-step return from two supplied partners
 
 The source is [DER-9147](../return_orbit/README.md) and its
-[`ReturnOrbit` module](../../../../lean4/WitnessedDifference/ReturnOrbit.lean)
+[`ReturnOrbit` module](../../../../fm/lean/Math/WitnessedDifference/ReturnOrbit.lean)
 at Omega Codex revision `cf94669f1d6ac019bd984e549561d08acdf923de`. DER-9147
 establishes the exact four-step criterion for one supplied injective step.
 This slice specifies the step as the composition of two supplied partners.
 The finite size comparison reuses
-[`ObserverResolution.not_injective_fin_of_lt`](../../../../lean4/WitnessedDifference/ObserverResolution.lean).
+[`ObserverResolution.not_injective_fin_of_lt`](../../../../fm/lean/Math/WitnessedDifference/ObserverResolution.lean).
 
 ## Task and assumptions
 
@@ -47,7 +47,7 @@ inscription or a prior receipt.
 
 ## Checks
 
-The [Lean file](../../../../lean4/WitnessedDifference/PairedPartnerReturn.lean)
+The [Lean file](../../../../fm/lean/Math/WitnessedDifference/PairedPartnerReturn.lean)
 checks ten public statements. `combined_injective`, `combined_identity_iff`,
 and `combined_square_identity_iff` use no axioms.
 `exact_four_embeds_eight`, `minimum_eight`, and
@@ -71,7 +71,7 @@ lake env lean fm/lean/Math/WitnessedDifference/PairedPartnerReturn.lean
 cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g09 --test test_paired_partner_return
 ```
 
-[Atlas](../../../../atlas/atlas_claim_ledger.md#der-9151) · [DAG](../../../derivation_dag.json) · [Lean](../../../../lean4/WitnessedDifference/PairedPartnerReturn.lean) · [Lean receipt](evidence/lean.json) · [Rust](../../../../code/rust/checks/checks_g09/tests/test_paired_partner_return.rs).
+[Atlas](../../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#der-9151) · [DAG](../../../derivation_dag.json) · [Lean](../../../../fm/lean/Math/WitnessedDifference/PairedPartnerReturn.lean) · [Lean receipt](evidence/lean.json) · [Rust](../../../../code/rust/checks/checks_g09/tests/test_paired_partner_return.rs).
 
 ## Model review
 

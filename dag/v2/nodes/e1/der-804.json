@@ -32,13 +32,13 @@
     {
       "content_sha256": "9e71449f8fb77f72e86b462860e8651a2da5eba7868f9bae4626b47971f2133a",
       "kind": "local_disk",
-      "path": "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/registration.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "159ba18eca178689722c8ebedee94dec9a828aa8264e1bc79ccb883a5e25c34f",
       "kind": "local_disk",
-      "path": "dag/derivations/08_spine/unnamed_structure/record/C1/REPORT.md",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/C1/report.md",
       "role": "document_reference"
     }
   ],

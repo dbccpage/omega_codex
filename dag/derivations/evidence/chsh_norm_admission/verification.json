@@ -1445,12 +1445,12 @@
     }
   },
   "source_sha256": {
-    "fm/lean/CHSHNormAdmission.lean": "d6cad9923f21d57a20dd0ef7216df1c4199e255e52ae50997e8a4953974b1700",
+    "fm/lean/Sciences/Physics/Quantum/CHSHNormAdmission.lean": "d6cad9923f21d57a20dd0ef7216df1c4199e255e52ae50997e8a4953974b1700",
     "code/python/src/qm/chsh_norm_admission.py": "f1d9da742fb6ab2546591ce694fc3351e6d80a29e000bcdcfdae2fadc7329758",
     "evidence/chsh_norm_admission/verify.py": "7d35c7773b115a8c4658f8bdaf832c262d1e01f82f8d17d058a13bc5ea8afe32",
     "code/python/tests/test_chsh_norm_admission.py": "26410d7036d25989c7d96de9e4baca3e6ed0438bea9ea0566153b31ebff6b446",
     "lean4/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lean4/lake-manifest.json": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+    "../../../../fm/lean/lake-manifest.json": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
     "lean4/lakefile.lean": "d667194c255d9e7d586069166fcc0c7c28738e520f61662917001696b0f6aad5",
     "dag/derivation_dag.json": "384782a96ff3ba8d7b84c7e5fe1a531e4174823d96e413e94108624e4144d9e9",
     "dag/derivations/10_finite_qm_core/tfq_2621_chsh_norm_admission_comparison.md": "16a90de75e8fbcb385ceee110257ca571ea19b632bcaf9b3666a48004c472878",

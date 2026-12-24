@@ -17,7 +17,7 @@ Claim: every CHM(6) lies in one of five branches (Fourier, Haagerup, Szollosi, K
 Gap G1 is OPEN: the five-family list was quarantined on 2026-10-11, FullModuliClassification follows only from FiveBranchRealizationHypothesis, and residuals R6 and R7 are NOT_A_CERTIFICATE.
 
 ### Witness Audit
-fm/lean/Studies/MasterClassification.lean::full_moduli_variety_classification_of_five_branch and master_five_branch_non_extension take the branch realization and per-branch exclusions as hypotheses.
+fm/lean/Derivations/Studies/MasterClassification.lean::full_moduli_variety_classification_of_five_branch and master_five_branch_non_extension take the branch realization and per-branch exclusions as hypotheses.
 
 ---
 

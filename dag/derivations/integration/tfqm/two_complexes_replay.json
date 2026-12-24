@@ -1,7 +1,7 @@
 {
   "module": "ProjectionObstruction.DualWitness.ZeroGap.TwoComplexes",
   "namespace": "FiniteObstructionTwoComplexes",
-  "source": "lean4/ProjectionObstruction/DualWitness/ZeroGap/TwoComplexes.lean",
+  "source": "../../../../fm/lean/Math/ProjectionObstruction/DualWitness/ZeroGap/TwoComplexes.lean",
   "source_sha256": "fab5ba8bcf2f450486ea9412108f9ff6c6fa9d0960d9358ead3d266f0cce8ff3",
   "upstream_commit": "be848a5c3858ec1babe9201464bfc3cb66a2413a",
   "upstream_path": "lean4/FiniteObstructionTwoComplexes.lean",

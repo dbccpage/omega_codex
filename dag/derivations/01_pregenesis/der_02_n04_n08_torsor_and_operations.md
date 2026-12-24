@@ -57,7 +57,7 @@ lean_theorems:
   - "indist_equivalence"
   - "s2_isApart"
   - "cotrans_not_forced_by_irrefl_symm"
-rust_oracle: "code/rust/src/wdp/genesis_and_sn.rs"
+rust_oracle: "code/rust/wdp/genesis_and_sn.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/modules.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -76,7 +76,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Counterexamples / Excluded Scope** `D2` breaks swap symmetry and therefore fails `S2Bool` automorphisms; `merger_erases` collapses any pair merged into the diagonal; and on a 3-point carrier with two indistinguishable pairs `0 ~ 1` and `1 ~ 2` (equivalently `0 ≠ 2` without edge `(0,1)` or `(1,2)`), irreflexivity and symmetry hold without cotransitivity (`cotrans_not_forced_by_irrefl_symm`). Notice `D2_initial_pointed` in `TorsorAndOperations` requires `R x x = false` and existence only, differing from general pointed initiality in `DER-102`.
 
-- **Lean / Rust / Receipt Pointers** [TorsorAndOperations Lean](../../../fm/lean/AnomalonCosmos/TorsorAndOperations.lean) · [Lean receipt](evidence/lean_receipts/torsor_and_operations_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
+- **Lean / Rust / Receipt Pointers** [TorsorAndOperations Lean](../../../fm/lean/AnomalonCosmos/TorsorAndOperations.lean) · [Lean receipt](evidence_lean_receipts_torsor_and_operations_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
 
 countermodel: On a 3-point carrier, an irreflexive symmetric relation linking `(0, 2)` without `(0, 1)` or `(1, 2)` satisfies irreflexivity and symmetry while failing cotransitivity (`cotrans_not_forced_by_irrefl_symm`), matching the non-transitive tolerance `0 ~ 1`, `1 ~ 2`, `0 ≁ 2`.
 
@@ -110,7 +110,7 @@ Establish and check the invariant declarations in `TorsorAndOperations` (`fm/lea
 ### 2.1 Lean 4 Module
 - **Module**: `TorsorAndOperations`
 - **Source File**: `fm/lean/TorsorAndOperations.lean`
-- **Verification Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/torsor_and_operations_verification.json`
+- **Verification Receipt**: `dag/derivations/01_pregenesis/evidence_lean_receipts_torsor_and_operations_verification.json`
 
 ### 2.2 Primary Declarations & Theorems
 - `offdiag_nonempty_iff`
@@ -150,7 +150,7 @@ All declarations in `TorsorAndOperations` are compiled under Lean 4.33.0 core wi
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/genesis_and_sn.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).
@@ -163,7 +163,7 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `TorsorAndOperations` for which the target invariant fails in `code/python/src/wdp/genesis_and_sn.py`, or by a receipt hash mismatch in `dag/derivations/01_pregenesis/evidence/lean_receipts/torsor_and_operations_verification.json`.
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `TorsorAndOperations` for which the target invariant fails in `code/python/src/wdp/genesis_and_sn.py`, or by a receipt hash mismatch in `dag/derivations/01_pregenesis/evidence_lean_receipts_torsor_and_operations_verification.json`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.

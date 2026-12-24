@@ -40,7 +40,7 @@ lean_theorems:
   - "oq08_disabled_license_regression"
   - "oq08_no_new_separation_regression"
   - "oq08_full_guard_refinement_commutes_at_zero_adm_ret_cost"
-rust_oracle: "code/rust/src/wdp/genesis_and_sn.rs"
+rust_oracle: "code/rust/wdp/genesis_and_sn.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/modules.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -59,7 +59,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Counterexamples / Excluded Scope** Separating an available step operation (`U0`/`U1` view addition or `compiledView`) from a guard-accepted `Represented.World` state change or performed `Receipt`: singleton, duplicate-view, disabled-license, and no-new-separation cases all break unguarded `HWorld` correspondence. Multi-locus non-singleton `OWE-12` remains open.
 
-- **Lean / Rust / Receipt Pointers** [InternalMetatheory Lean](../../../fm/lean/Derivations/Studies/InternalMetatheory.lean) · [Lean receipt](evidence/lean_receipts/internal_metatheory_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
+- **Lean / Rust / Receipt Pointers** [InternalMetatheory Lean](../../../fm/lean/Derivations/Studies/InternalMetatheory.lean) · [Lean receipt](evidence_lean_receipts_internal_metatheory_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
 
 countermodel: Any of the four explicit cases—singleton carrier, duplicate view, disabled license, or non-separating view—causes simplified `HWorld` to accept an `addView` event that guarded `Represented.World` rejects (`oq08_*_regression`).
 
@@ -78,7 +78,7 @@ Exhibits 4 concrete regressions where legacy Represented.World refuses an addVie
 - **Carrier Domain**: Finite discrete types and exact integer or rational arithmetic over declared structures in `InternalMetatheory`.
 
 ### 1.4 Governing Obligation
-Establish and check the invariant declarations in `InternalMetatheory` (`fm/lean/Studies/InternalMetatheory.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_and_sn.py`.
+Establish and check the invariant declarations in `InternalMetatheory` (`fm/lean/Derivations/Studies/InternalMetatheory.lean`) with zero placeholders, zero `Classical.choice`, and exact correspondence against `code/python/src/wdp/genesis_and_sn.py`.
 
 ### 1.5 Claim Hygiene Scope
 - **What it supports**: The formal properties established by `InternalMetatheory` (`5` checked declaration(s)) and the executable checks in `code/python/src/wdp/genesis_and_sn.py` within the declared finite discrete model.
@@ -92,8 +92,8 @@ Establish and check the invariant declarations in `InternalMetatheory` (`fm/lean
 
 ### 2.1 Lean 4 Module
 - **Module**: `InternalMetatheory`
-- **Source File**: `fm/lean/Studies/InternalMetatheory.lean`
-- **Verification Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/internal_metatheory_verification.json`
+- **Source File**: `fm/lean/Derivations/Studies/InternalMetatheory.lean`
+- **Verification Receipt**: `dag/derivations/01_pregenesis/evidence_lean_receipts_internal_metatheory_verification.json`
 
 ### 2.2 Primary Declarations & Theorems
 - `oq08_singleton_discrepancy_regression`
@@ -111,7 +111,7 @@ All declarations in `InternalMetatheory` are compiled under Lean 4.33.0 core wit
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/genesis_and_sn.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).
@@ -124,7 +124,7 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `InternalMetatheory` for which the target invariant fails in `code/python/src/wdp/genesis_and_sn.py`, or by a receipt hash mismatch in `dag/derivations/01_pregenesis/evidence/lean_receipts/internal_metatheory_verification.json`.
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `InternalMetatheory` for which the target invariant fails in `code/python/src/wdp/genesis_and_sn.py`, or by a receipt hash mismatch in `dag/derivations/01_pregenesis/evidence_lean_receipts_internal_metatheory_verification.json`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.

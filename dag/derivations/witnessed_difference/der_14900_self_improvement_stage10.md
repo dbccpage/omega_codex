@@ -9,7 +9,7 @@ Stage 10 registration on Rung `R7` (`DER-14900`, `DER-14901`) of [`codex_spine.m
 | `DER-14900` | `R7` | [`SelfUpdateAdoptionGate.lean`](../../../lean4/WitnessedDifference/SelfUpdateAdoptionGate.lean) | `24` | `{propext, Quot.sound}` | Connects `DER-17`, `DER-108`, `DER-188`, `DER-13000`, `DER-14852`; `OWE-63`/`OWE-24`/`OWE-25` stay open |
 | `DER-14901` | `R7` | [`ReachCheckerAsReach.lean`](../../../lean4/WitnessedDifference/ReachCheckerAsReach.lean) | `156` | `{propext, Quot.sound}` | Derives from `DER-702` & `DER-703`; first derived slice motivating `IMG-10` |
 
-- **Rust replay module:** [`own_language_stage10.rs`](../../../code/rust/src/spine/own_language_stage10.rs) (`0` floats, 100% `checked_*` / `try_from` arithmetic with SHA-256 refusal receipts)
+- **Rust replay module:** [`own_language_stage10.rs`](../../../code/rust/math/information_theory/own_language_stage10.rs) (`0` floats, 100% `checked_*` / `try_from` arithmetic with SHA-256 refusal receipts)
 - **Check suites:** [`test_self_improvement_stage10.rs`](../../../code/rust/checks/checks_g07/tests/test_self_improvement_stage10.rs) (`6` suites) and [`test_self_improvement_stage10_mutations.rs`](../../../code/rust/checks/checks_g09/tests/test_self_improvement_stage10_mutations.rs) (`12` killed statement mutations, `6` per module)
 - **External `swarm3` run (`-ExecuteCandidates` OFF):** `20261119-011239-self_improvement_02_reach_checker_as_reach-44d2e394` (`6` launches across 2 external candidates, `$1.504830`)
 

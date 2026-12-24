@@ -40,7 +40,7 @@ lean_theorems:
   - "nonzero_cycle_forbids_gradient"
   - "term_addition_result_not_gradient"
   - "identification_result_not_gradient"
-rust_oracle: "code/rust/src/wdp_genesis_bridges/gauge_and_transport.rs"
+rust_oracle: "code/rust/wdp/genesis_bridges/gauge_and_transport.rs"
 test_tiers:
   unit: "code/rust/tests/port/genesis_bridges.rs"
   integration: "code/rust/tests/port/genesis_bridges.rs"
@@ -111,7 +111,7 @@ All declarations in `WitnessedDifference.MarkedGaugeTransport` are compiled unde
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/genesis_bridges/marked_gauge.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

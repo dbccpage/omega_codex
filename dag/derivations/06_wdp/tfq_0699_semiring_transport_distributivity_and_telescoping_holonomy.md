@@ -18,7 +18,7 @@ lean_theorems:
   - "coboundary_trivial_holonomy"
   - "im_d0_subset_ker_d1"
   - "nat_lsum_example"
-rust_oracle: "code/rust/src/wdp/cochains.rs"
+rust_oracle: "code/rust/wdp/cochains.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -75,7 +75,7 @@ All declarations in `WitnessedDifference.SemiringTransport` are compiled under L
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/cochains.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

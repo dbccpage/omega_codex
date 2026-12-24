@@ -139,7 +139,7 @@
       "id": "TFQ-1032",
       "source_id": "GP-IMPORT-TENSOR-PRODUCT",
       "source_registry_status": "IMPORTED_ASSUMPTION",
-      "lean_source": "lean4/TensorProductImport.lean",
+      "lean_source": "../../../../fm/lean/Math/Tensor/TensorProductImport.lean",
       "lean_source_sha256": "ea58fdf4e63eb852f70a055f047a8ba8712236346847b1fa45582e5879731246",
       "source_contract": "lean4/TensorProductImport.contract.score.yaml",
       "source_replay": "dag/derivations/evidence/lean_receipts/campaign_gp-import-tensor-product_lean_replay.json",

@@ -19,7 +19,7 @@ parents:
   - "DER-38"
 children: []
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g09/tests/test_prefix_endpoint_admissibility_mutations.rs"
 ledger_rows:
   - "RT-07"

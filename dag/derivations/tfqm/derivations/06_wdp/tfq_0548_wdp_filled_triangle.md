@@ -50,5 +50,5 @@ In accordance with strict constructive principles:
 
 - **Cited Source Lines**:
   - `lean4/Imported/WitnessedDifference/WitnessedDifference/Obstruction.lean:416-423`
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md:1756-1782`
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md:1848-1853`
+  - `atlas/ANA-004-WDP/paper.md:1756-1782`
+  - `atlas/ANA-004-WDP/paper.md:1848-1853`

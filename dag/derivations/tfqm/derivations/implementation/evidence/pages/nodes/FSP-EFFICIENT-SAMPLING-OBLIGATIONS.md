@@ -51,7 +51,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_0409_fsp_efficient_sampling_obligations.md`
 
-- file: [dag/derivations/26_fsp/tfq_0409_fsp_efficient_sampling_obligations.md](../../../../../../dag/derivations/26_fsp/tfq_0409_fsp_efficient_sampling_obligations.md)
+- file: [dag/derivations/26_fsp/tfq_0409_fsp_efficient_sampling_obligations.md](../../../../../../26_fsp/tfq_0409_fsp_efficient_sampling_obligations.md)
 - sha256 (`lf-normalised`): `811fd60fd0d079ba91653d6556934a5ca951d3d2f359cf63c3d37a6049e5eaea`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-0409

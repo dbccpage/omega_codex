@@ -9,7 +9,7 @@
   "dependency_mode": "Existing Mathlib package oleans; eight project imports rebuilt from source into isolated audit directory. Mathlib not rebuilt.",
   "source_pins": {
     "lean4/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lean4/lake-manifest.json": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
+    "../../../../../../../fm/lean/lake-manifest.json": "b196545791a687e1f07070fb9a00358bde282d952adca1af97cc4a024a2a85c1",
     "lean4/lakefile.lean": "4dfc2ebab505124991820fc3aee50b77346fef9d13980720d7e6ecfb4c9b8e15"
   },
   "builds": [
@@ -20,7 +20,7 @@
       "seconds": 24.29,
       "source_unchanged": true,
       "log_sha256": "c2f3877fcf08dcfc71b65ccbe3a327c6d393aeb6cfe0542729a3969f8ccee03b",
-      "source_path": "fm/lean/BornGaussRat.lean",
+      "source_path": "fm/lean/Math/Algebra/BornGaussRat.lean",
       "output_path": "dag/research/pr500_review/BornGaussRat.txt"
     },
     {
@@ -30,7 +30,7 @@
       "seconds": 12.29,
       "source_unchanged": true,
       "log_sha256": "0ad31ceded84855fc843f5357ef532d3cd86b34c1d9e0a2c087d6531b6c48bea",
-      "source_path": "fm/lean/BornGaussianRationalFrameObstruction.lean",
+      "source_path": "fm/lean/Sciences/Physics/Quantum/BornGaussianRationalFrameObstruction.lean",
       "output_path": "dag/research/pr500_review/BornGaussianRationalFrameObstruction.txt"
     },
     {
@@ -40,7 +40,7 @@
       "seconds": 35.03,
       "source_unchanged": true,
       "log_sha256": "0267a8acaa7eee3662c0e515a4fd8648a459f60cdaf0141063a8a16fe43cb7be",
-      "source_path": "fm/lean/BornGaussianFrameRays.lean",
+      "source_path": "fm/lean/Sciences/Physics/Quantum/BornGaussianFrameRays.lean",
       "output_path": "dag/research/pr500_review/BornGaussianFrameRays.txt"
     },
     {
@@ -50,7 +50,7 @@
       "seconds": 98.83,
       "source_unchanged": true,
       "log_sha256": "5df666fed96dd28c02cbc4423d9d4aa952a7ffbf3cd9c48f62ca3f93ce8170e6",
-      "source_path": "fm/lean/BornGaussianTomographyReduction.lean",
+      "source_path": "fm/lean/Sciences/Physics/Quantum/BornGaussianTomographyReduction.lean",
       "output_path": "dag/research/pr500_review/BornGaussianTomographyReduction.txt"
     },
     {
@@ -60,7 +60,7 @@
       "seconds": 19.99,
       "source_unchanged": true,
       "log_sha256": "6b41e01b8e7d11c785c7d2e638a2da522dfc87222a424d293d152b7fffbf3014",
-      "source_path": "fm/lean/BornGaussianParallelogramRigidity.lean",
+      "source_path": "fm/lean/Sciences/Physics/Quantum/BornGaussianParallelogramRigidity.lean",
       "output_path": "dag/research/pr500_review/BornGaussianParallelogramRigidity.txt"
     },
     {

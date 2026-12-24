@@ -40,10 +40,10 @@ lean_theorems:
   - "tables_complete_bool"
   - "sixteen_readings_four_behaviours_bool"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g10/tests/test_rule_coverage_blindness_mutations.rs"
   - "code/rust/tests/spine/distinction.rs"
-rust_oracle: "code/rust/src/spine/distinction.rs"
+rust_oracle: "code/rust/math/information_theory/distinction.rs"
 test_tiers:
   unit: "code/rust/tests/spine/distinction.rs"
   integration: "code/rust/tests/spine/distinction.rs"
@@ -58,7 +58,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 ### 1.1 Scope, source and layer
 
-Node `DER-104` (`L57-RULE-COVERAGE-BLINDNESS-REGIME4-CONVERSE`), bucket `DERIVED`, status `LEAN4_AND_PYTHON_VERIFIED`, DAG layer `3_POST_SEAL_SEPARATION_AND_RETENTION`. In `docs/codex_spine.md` it is a derived node of rung 2 (Distinction).
+Node `DER-104` (`L57-RULE-COVERAGE-BLINDNESS-REGIME4-CONVERSE`), bucket `DERIVED`, status `LEAN4_AND_PYTHON_VERIFIED`, DAG layer `3_POST_SEAL_SEPARATION_AND_RETENTION`. In `../08_spine/codex_spine.md` it is a derived node of rung 2 (Distinction).
 
 - **Layer of the claim**: formal distinction (the layer named in the DAG statement). No operational specification and no performed witnessing is stated.
 - **Source**: Core-only reconstruction of `19L57G1@217130a:research/limit_and_observer/lean/LimitObserver.lean`. The module imports `MinimalSeparation` (DER-06) and uses `Regime4`, `Ctx4`, `plug4`, `wfCtx4`, `derivable4`, `separable4` and `derivableWithRules`. The regime-level statements have no legacy counterpart.

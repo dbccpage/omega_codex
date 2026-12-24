@@ -66,7 +66,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/28_majorana/tfq_1169_maj_kitaev_sweetspot_exact.md`
 
-- file: [dag/derivations/28_majorana/tfq_1169_maj_kitaev_sweetspot_exact.md](../../../../../../dag/derivations/28_majorana/tfq_1169_maj_kitaev_sweetspot_exact.md)
+- file: [dag/derivations/28_majorana/tfq_1169_maj_kitaev_sweetspot_exact.md](../../../../../../28_majorana/tfq_1169_maj_kitaev_sweetspot_exact.md)
 - sha256 (`lf-normalised`): `f64ac1161981f5b31f9fa72c1634307901cc66522a48e4c06ec2607cd38fb1ae`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1169

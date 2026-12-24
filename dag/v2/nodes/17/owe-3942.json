@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Monotone separation: extending a unary predicate family on finite X never loses separated pairs and stabilizes in <= |X|(|X|-1)/2 steps Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_inventory.md (sha256 71b6b8059a7d), 2.4. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): Monotone separation: extending a unary predicate family on finite X never loses separated pairs and stabilizes in <= |X|(|X|-1)/2 steps Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_10_post_seal_inventory.md (sha256 71b6b8059a7d), 2.4. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "f92365c4a6f2460dde6132736b35cab82f1a4ad5b8f4ca37c1a83643387b2f3a",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

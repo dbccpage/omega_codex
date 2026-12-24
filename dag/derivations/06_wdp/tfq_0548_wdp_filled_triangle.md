@@ -15,7 +15,7 @@ lean_module: "WitnessedDifference.Obstruction"
 lean_theorems:
   - "WitnessedDifference.Obstruction.filled_triangle_signature"
   - "WitnessedDifference.Obstruction.dual_certificate_lower_bound"
-rust_oracle: "code/rust/src/wdp/chapters/ch04_cochains_quotients.rs"
+rust_oracle: "code/rust/wdp/chapters/ch04_cochains_quotients.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"

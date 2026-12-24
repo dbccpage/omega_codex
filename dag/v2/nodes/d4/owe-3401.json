@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16479. Recovered claim (medium value): Counterexample: a predicate on final output is not closed under postcomposition, so it is not an ideal (output_failure_not_postcomposition_closed). Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean (sha256 502c29a079f2), output_failure_not_postcomposition_closed. A check exists (woland/GateIdeal.lean:output_failure_not_postcomposition_closed) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16479. Recovered claim (medium value): Counterexample: a predicate on final output is not closed under postcomposition, so it is not an ideal (output_failure_not_postcomposition_closed). Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean (sha256 502c29a079f2), output_failure_not_postcomposition_closed. A check exists (woland/GateIdeal.lean:output_failure_not_postcomposition_closed) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "74df4526438a09b3bb71abd8d28036eb7a3c8803350a8708869b2b63da5453bd",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

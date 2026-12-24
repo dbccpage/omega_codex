@@ -18,7 +18,7 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch7.allPairsCount"
   - "WitnessedDifference.WdpBatch7.closure_round_bound_allPairs"
   - "WitnessedDifference.WdpBatch7.closure_fixpoint_no_unresolved_demand"
-rust_oracle: "code/rust/src/wdp/genesis_and_sn.rs"
+rust_oracle: "code/rust/wdp/genesis_and_sn.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/modules.rs"
   integration: "code/rust/tests/port/wdp.rs"

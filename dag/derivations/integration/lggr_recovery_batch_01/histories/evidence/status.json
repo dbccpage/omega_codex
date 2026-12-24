@@ -15,7 +15,7 @@
   "shared_files": [
     "lakefile.toml",
     "dag/derivations/integration/verification/lean_receipt_modules.json",
-    "code/rust/src/lggr_recovery/batch01/mod.rs"
+    "code/rust/lggr/recovery/batch01/mod.rs"
   ],
   "verification_note": "Receipts and the batch Rust tests were checked on the tree committed as pr_commit. A later commit records this URL and does not change the Lean or Rust proofs."
 }

@@ -16,7 +16,7 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch3.clippedAt_eq_self_of_sum_le"
   - "WitnessedDifference.WdpBatch3.general_horizon_clipped_signed_counts_unique"
   - "WitnessedDifference.WdpBatch3.general_horizon_sharp_collision"
-rust_oracle: "code/rust/src/wdp/rejection_and_compression.rs"
+rust_oracle: "code/rust/wdp/rejection_and_compression.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/modules.rs"
   integration: "code/rust/tests/port/wdp.rs"

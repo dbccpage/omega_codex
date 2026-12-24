@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Rust: dynamic repair costs 2.06-3.68% of rebuild Read in dag/derivations/integration/benchmarks/2026-11-14_hyp_b1_quotient/README.md (sha256 40c94d3f2b17), results. A check exists (code/rust/src/checks/checks_g07/src/bin/bench_behavioral_quotient.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): Rust: dynamic repair costs 2.06-3.68% of rebuild Read in dag/derivations/integration/benchmarks/2026-11-14_hyp_b1_quotient/README.md (sha256 40c94d3f2b17), results. A check exists (code/rust/checks/checks_g07/bin/bench_behavioral_quotient.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "e7cac2ec544718008bc86d0395f83f52901ca779c27d956d7c2a6a27644208c5",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

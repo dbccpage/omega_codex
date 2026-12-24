@@ -28,7 +28,7 @@ None. Status and evidence are consistent under the rules in the overview.
 
 ## Bottleneck
 
-Standard continuum/thermodynamic QCD chemical-potential sign-problem framework imported; fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean establishes the exact gamma_5-chemical-potential determinant conjugation identity (det D(mu))* = det D(-mu*), reality at mu = 0 and purely imaginary mu = i mu_I, the Hasenfratz-Karsch and Kogut-Susskind staggered operator identities, the explicit SU(3) clock link U = diag(i,i,-1) with Im Tr(U) = 2 != 0, the 6x6 chiral SU(3) determinant witness det D_SU3(2) = 63/8 - 27i and det D_SU3(1/2) = 63/8 + 27i, and the diagonal SU(2) reality contrast; fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean establishes the finite-lattice Matrix (Site x Color x WeylSpinIdx) chemical-potential wrapper D_W(z), the matrix intertwining identity Gamma_5 D_W(z) Gamma_5 = D_W(z^-1)^H, determinant conjugation det D_W(z^-1) = star (det D_W(z)), and phase-quenched determinant positivity det(D_W(z) D_W(z^-1)) = |det D_W(z)|^2 \>= 0 (assembledWilsonDiracChemPotMatrix_intertwining_and_phase_quenched_positivity); while dag/derivations/26_fsp/checks/fsp-qcd-chemical-potential-det.py checks 1D and 2D staggered SU(3) vs SU(2) lattices.
+Standard continuum/thermodynamic QCD chemical-potential sign-problem framework imported; fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean establishes the exact gamma_5-chemical-potential determinant conjugation identity (det D(mu))* = det D(-mu*), reality at mu = 0 and purely imaginary mu = i mu_I, the Hasenfratz-Karsch and Kogut-Susskind staggered operator identities, the explicit SU(3) clock link U = diag(i,i,-1) with Im Tr(U) = 2 != 0, the 6x6 chiral SU(3) determinant witness det D_SU3(2) = 63/8 - 27i and det D_SU3(1/2) = 63/8 + 27i, and the diagonal SU(2) reality contrast; fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean establishes the finite-lattice Matrix (Site x Color x WeylSpinIdx) chemical-potential wrapper D_W(z), the matrix intertwining identity Gamma_5 D_W(z) Gamma_5 = D_W(z^-1)^H, determinant conjugation det D_W(z^-1) = star (det D_W(z)), and phase-quenched determinant positivity det(D_W(z) D_W(z^-1)) = |det D_W(z)|^2 \>= 0 (assembledWilsonDiracChemPotMatrix_intertwining_and_phase_quenched_positivity); while dag/derivations/26_fsp/checks/fsp-qcd-chemical-potential-det.py checks 1D and 2D staggered SU(3) vs SU(2) lattices.
 
 ## Source status
 
@@ -48,8 +48,8 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `9f32c0851eac5b2326999627e68f6d35da1f73bb1f05cd001a998cc971d8108b`
 - cited in: node.lean, record TFQ-1201
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_tfq-1050_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_tfq-1050_lean_replay.json) (module `FQCD.StrongCouplingAreaLaw`): recorded sha256 `9f32c0851eac5b2326999627e68f6d35da1f73bb1f05cd001a998cc971d8108b` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_tfq-1052_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_tfq-1052_lean_replay.json) (module `FQCD.StrongCouplingAreaLaw`): recorded sha256 `9f32c0851eac5b2326999627e68f6d35da1f73bb1f05cd001a998cc971d8108b` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_tfq-1050_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_tfq-1050_lean_replay.json) (module `FQCD.StrongCouplingAreaLaw`): recorded sha256 `9f32c0851eac5b2326999627e68f6d35da1f73bb1f05cd001a998cc971d8108b` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_tfq-1052_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_tfq-1052_lean_replay.json) (module `FQCD.StrongCouplingAreaLaw`): recorded sha256 `9f32c0851eac5b2326999627e68f6d35da1f73bb1f05cd001a998cc971d8108b` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build   # the library that contains fm/lean/Math/FQCD/StrongCouplingAreaLaw.lean`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -60,13 +60,13 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean`
 
-- file: [fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean](../../../../../../lean4/FermionSignQcdChemicalPotentialDet.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean](../../../../../../../../fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean)
 - sha256 (`bytes`): `019d4ab1b47d30170969daf29ec72bba44cdf575c30b2ffe1e8c83d6776a5255`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_fsp-qcd-chemical-potential-det_lean_replay.json (FermionSignQcdChemicalPotentialDet), record TFQ-1201
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-qcd-chemical-potential-det_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_fsp-qcd-chemical-potential-det_lean_replay.json) (module `FermionSignQcdChemicalPotentialDet`): recorded sha256 `019d4ab1b47d30170969daf29ec72bba44cdf575c30b2ffe1e8c83d6776a5255` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-qcd-chemical-potential-det_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_fsp-qcd-chemical-potential-det_lean_replay.json) (module `FermionSignQcdChemicalPotentialDet`): recorded sha256 `019d4ab1b47d30170969daf29ec72bba44cdf575c30b2ffe1e8c83d6776a5255` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build FermionSignQcdChemicalPotentialDet`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -112,7 +112,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1201_fsp_qcd_chemical_potential_det.md`
 
-- file: [dag/derivations/26_fsp/tfq_1201_fsp_qcd_chemical_potential_det.md](../../../../../../dag/derivations/26_fsp/tfq_1201_fsp_qcd_chemical_potential_det.md)
+- file: [dag/derivations/26_fsp/tfq_1201_fsp_qcd_chemical_potential_det.md](../../../../../../26_fsp/tfq_1201_fsp_qcd_chemical_potential_det.md)
 - sha256 (`lf-normalised`): `7897022977c79ef852efdc6b74eee589f8e2927033b315cf73e6289560f8252e`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1201

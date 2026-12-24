@@ -12,11 +12,11 @@
       "title": "Zero-Assertion and Superficial Check Scripts in Audit Suite",
       "severity": "CRITICAL",
       "affected_files": [
-        "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_checks.py",
-        "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/4_frozen_checks.py",
-        "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py",
-        "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/9_oq01_to_oq04_checks.py",
-        "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_deletions.py"
+        "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_2_mark_checks.py",
+        "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_4_frozen_checks.py",
+        "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_5_forcing_checks.py",
+        "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_9_oq01_to_oq04_checks.py",
+        "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_3_regime_deletions.py"
       ],
       "description": "Three of the seven audit check scripts in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/ (2_mark_checks.py, 4_frozen_checks.py, 5_forcing_checks.py) contain exactly zero assert statements, exception raises, or non-zero exit codes. They execute print statements and terminate with exit code 0 unconditionally. For example, 2_mark_checks.py:246-273 computes soundness_holds = all(...), prints the boolean to stdout, and exits with code 0 even if the invariant evaluates to False. Script 9_oq01_to_oq04_checks.py has only 1 assertion across 266 lines, and 3_regime_deletions.py has only 2 superficial 'is not None' checks across 476 lines.",
       "epistemic_impact": "Validation via scripts/validate_derivation_dag.py --run-checks reports false green success, masking runtime invariant breakages as successful runs.",
@@ -27,8 +27,8 @@
       "title": "Mechanization Facet Inflation in WDP Layer 6 and Host Admissions",
       "severity": "HIGH",
       "affected_files": [
-        "code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs",
-        "code/rust/src/checks/checks_g07/src/bin/check_admission_replay.rs",
+        "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
+        "code/rust/checks/checks_g07/bin/check_admission_replay.rs",
         "dag/derivation_dag.json"
       ],
       "description": "Exactly 26 nodes (host admission OWE-01 and 25 derived nodes in WDP Layer 6: DER-31, DER-32, DER-34 through DER-56) declare python_checks restricted to scripts/check_primitive_difference.py and scripts/check_admission_replay.py. These scripts only verify Lean toolchain compilation hashes and inspect #print axioms. There is zero executable Python code performing numerical simulation or runtime property testing for discrete Gauss-Bonnet splits (DER-53), cochain window trichotomy (DER-54), pentachoron monopoles (DER-55), rooted tree gauge normalization (DER-47), sparse chain transport norms (DER-48), or primal-dual repair quotients (DER-50, DER-51).",
@@ -98,9 +98,9 @@
       "title": "Toy-Model Cost Restrictions in Replay Commutation (DER-12, DER-28, DER-33)",
       "severity": "MEDIUM",
       "affected_files": [
-        "fm/lean/Studies/AdmissionReplay.lean",
+        "fm/lean/Derivations/Studies/AdmissionReplay.lean",
         "fm/lean/Math/WitnessedDifference/GuardedHistoryCoherence.lean",
-        "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/11_oq05_to_oq08_checks.py"
+        "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_11_oq05_to_oq08_checks.py"
       ],
       "description": "Commutation between HWorld and Represented.World is evaluated strictly at zero admission and retention cost (cSup = 0, cAdm = 0, cRet = 0, cEv = 1) and singleton views. Non-zero costs, multi-locus views, and non-trivial memory limits remain untested in executable code.",
       "epistemic_impact": "Commutation and replay properties are verified only under degenerate zero-cost conditions, leaving behavior under non-zero costs unexamined.",
@@ -111,7 +111,7 @@
       "title": "Scale Divergence between Mathematical Prose and Constructive Formalization",
       "severity": "MEDIUM",
       "affected_files": [
-        "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
+        "dag/derivations/01_pregenesis/foundation_notes_research_map.md",
         "dag/README.md",
         "lean4/*"
       ],

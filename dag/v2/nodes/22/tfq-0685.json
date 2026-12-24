@@ -50,7 +50,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/po/higher_cell.rs",
+      "path": "code/rust/po/higher_cell.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -74,7 +74,7 @@
     "parents": [
       "TFQ-0684"
     ],
-    "primary_rust_module": "code/rust/src/po/higher_cell.rs",
+    "primary_rust_module": "code/rust/po/higher_cell.rs",
     "stage": "03_finite_obstruction",
     "uuid": "70ccf2ec-779e-5af4-9316-5857b3930fe9"
   },

@@ -40,10 +40,10 @@ lean_theorems:
   - "six_negative_hops_do_not_exchange"
   - "local_section_compatibility_necessary"
   - "three_window_frustrated_parity_obstruction"
-rust_oracle: "code/rust/src/spine/information/local_observation.rs"
+rust_oracle: "code/rust/math/information_theory/information/local_observation.rs"
 test_tiers:
   unit: "code/rust/tests/spine/information.rs"
-  integration: "code/rust/src/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
+  integration: "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
   e2e: "code/rust/tests/spine/information.rs"
   mutation: "code/rust/tests/spine/information.rs"
 claim_hygiene: "STRICT_COMPLIANT"

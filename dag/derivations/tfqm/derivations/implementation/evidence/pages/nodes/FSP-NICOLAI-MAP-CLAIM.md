@@ -60,7 +60,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1205_fsp_nicolai_map_claim.md`
 
-- file: [dag/derivations/26_fsp/tfq_1205_fsp_nicolai_map_claim.md](../../../../../../dag/derivations/26_fsp/tfq_1205_fsp_nicolai_map_claim.md)
+- file: [dag/derivations/26_fsp/tfq_1205_fsp_nicolai_map_claim.md](../../../../../../26_fsp/tfq_1205_fsp_nicolai_map_claim.md)
 - sha256 (`lf-normalised`): `b1f237e976c29ec733f06888a13d95619f3e45407732dace5f7cbbb7aff173f2`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1205

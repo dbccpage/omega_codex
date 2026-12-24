@@ -34,9 +34,9 @@ supplied interval; no walk or step relation produces it here.
 
 ## Checks
 
-- Lean: [ConeDilation.lean](../../../../lean4/WitnessedDifference/ConeDilation.lean), receipt
+- Lean: [ConeDilation.lean](../../../../fm/lean/Math/WitnessedDifference/ConeDilation.lean), receipt
   [lean.json](evidence/lean.json): 12 theorems, axioms `propext` and `Quot.sound` only.
-- Rust: [cone_dilation.rs](../../../../code/rust/checks/checks_g02/src/cone_dilation.rs) and
+- Rust: [cone_dilation.rs](../../../../code/rust/checks/checks_g02/cone_dilation.rs) and
   [test_cone_dilation.rs](../../../../code/rust/checks/checks_g02/tests/test_cone_dilation.rs)
   (5 tests), exact rationals in one and two spatial dimensions: the OWE-6393 fixture
   `t = 1, x = (1, 1), L = 2` (ℓ₁ radius 2, Euclidean radius² 2, interval −1 → −4); positive

@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean`
+### Lean: `atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean`
+- file: `atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: node.lean, record TFQ-0556
 - counts toward the grade: no
@@ -66,11 +66,11 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/InformationTheory/ReportFiberDescent.lean`
 
-- file: [fm/lean/Math/InformationTheory/ReportFiberDescent.lean](../../../../../../lean4/ReportFiberDescent.lean)
+- file: [fm/lean/Math/InformationTheory/ReportFiberDescent.lean](../../../../../../../../fm/lean/Math/InformationTheory/ReportFiberDescent.lean)
 - sha256 (`bytes`): `10d9dba7602b9931ced83b8d050aaa4d547e08502ca3d8915d04a7215bad1237`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_pgw-wdp-bridge-report-fiber-observer_lean_replay.json (ReportFiberDescent), receipt dag/derivations/evidence/lean_receipts/pr_380_round2_replay.json (ReportFiberDescent), record TFQ-0556
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_pgw-wdp-bridge-report-fiber-observer_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_pgw-wdp-bridge-report-fiber-observer_lean_replay.json) (module `ReportFiberDescent`): recorded sha256 `10d9dba7602b9931ced83b8d050aaa4d547e08502ca3d8915d04a7215bad1237` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_pgw-wdp-bridge-report-fiber-observer_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_pgw-wdp-bridge-report-fiber-observer_lean_replay.json) (module `ReportFiberDescent`): recorded sha256 `10d9dba7602b9931ced83b8d050aaa4d547e08502ca3d8915d04a7215bad1237` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound; only standard axioms: yes
   - receipt [dag/derivations/evidence/lean_receipts/pr_380_round2_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/pr_380_round2_replay.json) (module `ReportFiberDescent`): recorded sha256 `10d9dba7602b9931ced83b8d050aaa4d547e08502ca3d8915d04a7215bad1237` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound; only standard axioms: yes
 - check: `cd lean4 && lake build ReportFiberDescent`
 
@@ -86,9 +86,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Python: `atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/proposal_admission_bridge.py`
+### Python: `atlas/ANA-004-WDP/code/witnessed_difference/proposal_admission_bridge.py`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/proposal_admission_bridge.py`
+- file: `atlas/ANA-004-WDP/code/witnessed_difference/proposal_admission_bridge.py`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: record TFQ-0556
 - counts toward the grade: no
@@ -100,23 +100,23 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - cited in: record TFQ-0556
 - counts toward the grade: yes
 
-### Documents and data: `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md`
+### Documents and data: `atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md`
+- file: `atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: node.source
 - counts toward the grade: no
 
-### Documents and data: `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_to_wdp_derivation_programme.md`
+### Documents and data: `atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_to_wdp_derivation_programme.md`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_to_wdp_derivation_programme.md`
+- file: `atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_to_wdp_derivation_programme.md`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: node.source
 - counts toward the grade: no
 
 ### Documents and data: `dag/derivations/06_wdp/tfq_0556_wdp_bridge_report_fiber_observer.md`
 
-- file: [dag/derivations/06_wdp/tfq_0556_wdp_bridge_report_fiber_observer.md](../../../../../../dag/derivations/06_wdp/tfq_0556_wdp_bridge_report_fiber_observer.md)
+- file: [dag/derivations/06_wdp/tfq_0556_wdp_bridge_report_fiber_observer.md](../../../../../../06_wdp/tfq_0556_wdp_bridge_report_fiber_observer.md)
 - sha256 (`lf-normalised`): `133625e98f5bd0de01853915ba132e3ff56f0a4a53b2bbe300ee435bf7b4864b`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-0556
@@ -124,7 +124,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/evidence/lean_receipts/campaign_pgw-wdp-bridge-report-fiber-observer_lean_replay.json`
 
-- file: [dag/derivations/evidence/lean_receipts/campaign_pgw-wdp-bridge-report-fiber-observer_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_pgw-wdp-bridge-report-fiber-observer_lean_replay.json)
+- file: [dag/derivations/evidence/lean_receipts/campaign_pgw-wdp-bridge-report-fiber-observer_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_pgw-wdp-bridge-report-fiber-observer_lean_replay.json)
 - sha256 (`lf-normalised`): `cdaa2ff30bb7905eb0a52ac9ee2247230840ef8c83f8f87258f945b7834e0492`
 - cited in: node.source
 - counts toward the grade: yes

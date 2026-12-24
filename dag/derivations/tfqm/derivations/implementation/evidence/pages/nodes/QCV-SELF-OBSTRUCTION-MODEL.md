@@ -47,7 +47,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/Computation/QcConcatenation.lean`
 
-- file: [fm/lean/Math/Computation/QcConcatenation.lean](../../../../../../lean4/QcConcatenation.lean)
+- file: [fm/lean/Math/Computation/QcConcatenation.lean](../../../../../../../../fm/lean/Math/Computation/QcConcatenation.lean)
 - sha256 (`bytes`): `5fea043a891ddf38414c7d169710a95f54e3f28b7b94fc11bd96ecef69541c63`
 - cited in: node.lean, record TFQ-1315
 - replay: `verified`
@@ -62,7 +62,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/Computation/QcRepairQueue.lean`
 
-- file: [fm/lean/Math/Computation/QcRepairQueue.lean](../../../../../../lean4/QcRepairQueue.lean)
+- file: [fm/lean/Math/Computation/QcRepairQueue.lean](../../../../../../../../fm/lean/Math/Computation/QcRepairQueue.lean)
 - sha256 (`bytes`): `8dfb92005317d793979869da1eb38b11ac86a4bb1cdd0b44cef0c435cacd1267`
 - cited in: node.lean, record TFQ-1315
 - replay: `verified`
@@ -91,7 +91,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivation_dag.json`
 
-- file: [dag/derivation_dag.json](../../../../../../dag/derivation_dag.json)
+- file: [dag/derivation_dag.json](../../../../../../../derivation_dag.json)
 - sha256 (`lf-normalised`): `70f008551680b3b72d2a7eb166a9d10676e1bd0b4d2bf47c34fc08d245ee94bd`
 - generated view: listed, not counted
 - cited in: node.source
@@ -99,14 +99,14 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/quantum_computation_self_obstruction.md`
 
-- file: [dag/derivations/29_computation/quantum_computation_self_obstruction.md](../../../../../../dag/derivations/29_computation/quantum_computation_self_obstruction.md)
+- file: [dag/derivations/29_computation/quantum_computation_self_obstruction.md](../../../../../../29_computation/quantum_computation_self_obstruction.md)
 - sha256 (`lf-normalised`): `f57270ed9e471cca900e4eb66f415f7204fa6eb5b924d9f768d21b88867d88c1`
 - cited in: node.source
 - counts toward the grade: yes
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1315_qcv_self_obstruction_model.md`
 
-- file: [dag/derivations/29_computation/tfq_1315_qcv_self_obstruction_model.md](../../../../../../dag/derivations/29_computation/tfq_1315_qcv_self_obstruction_model.md)
+- file: [dag/derivations/29_computation/tfq_1315_qcv_self_obstruction_model.md](../../../../../../29_computation/tfq_1315_qcv_self_obstruction_model.md)
 - sha256 (`lf-normalised`): `99ff0b69ceff20054e158fae421bab39e88fa6a604479bee010270149500c3d7`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1315
@@ -114,7 +114,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt`
 
-- file: [dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt](../../../../../../dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt)
+- file: [dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt](../../../../../../evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt)
 - sha256 (`lf-normalised`): `b4c803ee2b1a4fe8af1d9d92a351fb11c61d2791bea01a5b7cd3dd7c1623af81`
 - cited in: node.source
 - counts toward the grade: yes

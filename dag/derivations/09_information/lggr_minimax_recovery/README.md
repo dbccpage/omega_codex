@@ -4,7 +4,7 @@ This package recovers one minimax family through existing **DER-219**, adding
 no derivation node. DER-219 already computes finite fibre extrema and an
 attaining maximal-gap pair. Its integer-scale theorem did not itself construct
 common-denominator coverage for arbitrary rational data. The
-[transport proof](../../../../lean4/DerivationSources/N09Information/LggrMinimaxRecovery/MinimaxRecovery.lean) supplies that bridge and integer
+[transport proof](../../../../fm/lean/Derivations/Studies/N09Information/LggrMinimaxRecovery/MinimaxRecovery.lean) supplies that bridge and integer
 rounding; it does not duplicate the finite extrema derivation.
 
 ## Exact mathematical scope
@@ -41,7 +41,7 @@ stated carriers; it does not construct a real host or infinite-history result.
 
 ## Source proof reuse
 
-[SourceBridge.lean](../../../../lean4/DerivationSources/N09Information/LggrMinimaxRecovery/SourceBridge.lean) imports the already preserved
+[SourceBridge.lean](../../../../fm/lean/Derivations/Studies/N09Information/LggrMinimaxRecovery/SourceBridge.lean) imports the already preserved
 `LggrVII.lean` and `LggrVIII.lean`, freshly compiled during replay. It translates
 `absInt` into canonical `qabs` and applies the existing source theorem,
 retaining **all four conjuncts** and its even-sum premise. It also derives
@@ -58,7 +58,7 @@ already remote-verified in [PR #213](https://github.com/dbccpage/omega_codex/pul
 
 ## Runtime and native evidence
 
-[The checked adapter](../../../../code/rust/src/spine/information/lggr_minimax.rs)
+[The checked adapter](../../../../code/rust/math/information_theory/information/lggr_minimax.rs)
 forms an exact BigInt common denominator and calls the unchanged DER-219
 integer kernels. It checks conversion, fibre-width subtraction, midpoint
 addition and every doubled-error intermediate before the calls. Inputs outside

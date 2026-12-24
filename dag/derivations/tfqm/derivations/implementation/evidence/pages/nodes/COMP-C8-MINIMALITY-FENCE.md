@@ -48,7 +48,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `25c0d482ab5ec38503c85ce2d0e04d0bee0638fb31e31c2f8006a6e228d400eb`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_comp-c8-minimality-fence_lean_replay.json (ComputationC8MinimalityFence), receipt dag/derivations/evidence/lean_receipts/pr_370_review_replay.json (ComputationC8MinimalityFence), record TFQ-1313
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_comp-c8-minimality-fence_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_comp-c8-minimality-fence_lean_replay.json) (module `ComputationC8MinimalityFence`): recorded sha256 `25c0d482ab5ec38503c85ce2d0e04d0bee0638fb31e31c2f8006a6e228d400eb` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_comp-c8-minimality-fence_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_comp-c8-minimality-fence_lean_replay.json) (module `ComputationC8MinimalityFence`): recorded sha256 `25c0d482ab5ec38503c85ce2d0e04d0bee0638fb31e31c2f8006a6e228d400eb` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
   - receipt [dag/derivations/evidence/lean_receipts/pr_370_review_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/pr_370_review_replay.json) (module `ComputationC8MinimalityFence`): recorded sha256 `25c0d482ab5ec38503c85ce2d0e04d0bee0638fb31e31c2f8006a6e228d400eb` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
 - check: `cd lean4 && lake build ComputationC8MinimalityFence`
 
@@ -63,14 +63,14 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/genesis_to_universal_computation.md`
 
-- file: [dag/derivations/29_computation/genesis_to_universal_computation.md](../../../../../../dag/derivations/29_computation/genesis_to_universal_computation.md)
+- file: [dag/derivations/29_computation/genesis_to_universal_computation.md](../../../../../../29_computation/genesis_to_universal_computation.md)
 - sha256 (`lf-normalised`): `169f6c039bf32feb2861178b7cd6ebf5b97e3e55734a5d473f8ad52a9fef8616`
 - cited in: node.source
 - counts toward the grade: yes
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1313_comp_c8_minimality_fence.md`
 
-- file: [dag/derivations/29_computation/tfq_1313_comp_c8_minimality_fence.md](../../../../../../dag/derivations/29_computation/tfq_1313_comp_c8_minimality_fence.md)
+- file: [dag/derivations/29_computation/tfq_1313_comp_c8_minimality_fence.md](../../../../../../29_computation/tfq_1313_comp_c8_minimality_fence.md)
 - sha256 (`lf-normalised`): `465db526639f568f3af2aa84ab0dcb0d2b7ac5be1bf8db730faa5526fbc40b4f`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1313

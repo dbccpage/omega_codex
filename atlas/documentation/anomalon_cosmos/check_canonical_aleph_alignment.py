@@ -259,7 +259,7 @@ def validate(rows: list[dict[str, str]], root: Path) -> list[str]:
 
 
 def phrase_errors(root: Path) -> list[str]:
-    base = root / "atlas" / "papers" / "000_anomalon_cosmos"
+    base = root / "atlas" / "documentation" / "anomalon_cosmos"
     errors = []
     for rel, phrases in PAPER_PHRASES.items():
         path = base / rel
@@ -346,7 +346,7 @@ def main(argv: list[str]) -> int:
     parser.add_argument("--self-test", action="store_true")
     args = parser.parse_args(argv)
     root = repo_root(Path(__file__).resolve())
-    tsv = root / "atlas" / "papers" / "000_anomalon_cosmos" / "canonical_aleph_claim_crosswalk.tsv"
+    tsv = root / "atlas" / "documentation" / "anomalon_cosmos" / "canonical_aleph_claim_crosswalk.tsv"
     rows = load_tsv(tsv)
     errors = validate(rows, root)
     errors.extend(phrase_errors(root))

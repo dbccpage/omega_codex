@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16721. Recovered claim (low value): equal_info_baseline_vs_lggr_migration_and_obligation_audit: Controlled equal-information comparative evaluation against a conventional contract/baseline regression checker across multi-step histories that include representation migrations and deferred obligations: 1. general equal-information base Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L2868. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.equal_info_baseline_vs_lggr_migration_and_obligation_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16721. Recovered claim (low value): equal_info_baseline_vs_lggr_migration_and_obligation_audit: Controlled equal-information comparative evaluation against a conventional contract/baseline regression checker across multi-step histories that include representation migrations and deferred obligations: 1. general equal-information base Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L2868. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.equal_info_baseline_vs_lggr_migration_and_obligation_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "933e29d6e88310901e44435de685a40f9057437d7594cc14b2bcf37fbbeaec19",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

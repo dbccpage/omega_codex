@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16785. Recovered claim (low value): Link A0~B0 alone: readout descends, partner does not descend. Read in dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md (sha256 28ea5159b5c5), sec 2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16785. Recovered claim (low value): Link A0~B0 alone: readout descends, partner does not descend. Read in dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-wave1-sol-adversary.answer.md (sha256 28ea5159b5c5), sec 2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "eb9f2cf4b49b21462c30bab5a94aec342a67c1c70a4c16a51cc08765efdd4054",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

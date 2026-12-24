@@ -15,21 +15,21 @@
   "execution": [
     {
       "label": "rust-build",
-      "path": "dag/derivations/09_information/f3_numeric_main_integration/execution/pr175-integration-rust-build.txt",
+      "path": "dag/derivations/09_information/f3_numeric_main_integration/evidence/execution/pr175-integration-rust-build.txt",
       "sha256": "f73a8b08c45288c1d2fa9bcabd0c19a1215a80a4db98ea13b9dca1482ad501e3",
       "status": "PASS",
       "test_results": []
     },
     {
       "label": "fisher-compile",
-      "path": "dag/derivations/09_information/f3_numeric_main_integration/execution/pr175-integration-fisher-compile.txt",
+      "path": "dag/derivations/09_information/f3_numeric_main_integration/evidence/execution/pr175-integration-fisher-compile.txt",
       "sha256": "094526d5391f6cccee1449184e617ceebeb004e46916bdfa507cf775192545ce",
       "status": "PASS",
       "test_results": []
     },
     {
       "label": "activation-density",
-      "path": "dag/derivations/09_information/f3_numeric_main_integration/execution/pr175-integration-activation-density.txt",
+      "path": "dag/derivations/09_information/f3_numeric_main_integration/evidence/execution/pr175-integration-activation-density.txt",
       "sha256": "748a20a4878b81734cac2bddc243f5232dc70cb6b2a315492ca6907704b846a8",
       "status": "PASS",
       "test_results": [
@@ -43,49 +43,49 @@
     },
     {
       "label": "dag",
-      "path": "dag/derivations/09_information/f3_numeric_main_integration/execution/pr175-integration-dag.txt",
+      "path": "dag/derivations/09_information/f3_numeric_main_integration/evidence/execution/pr175-integration-dag.txt",
       "sha256": "3a557ad8d2c4778dfa80ffc0d5fab374bebb8a515becbbd333a4d8713b4dda95",
       "status": "PASS",
       "test_results": []
     },
     {
       "label": "audit",
-      "path": "dag/derivations/09_information/f3_numeric_main_integration/execution/pr175-integration-audit.txt",
+      "path": "dag/derivations/09_information/f3_numeric_main_integration/evidence/execution/pr175-integration-audit.txt",
       "sha256": "7ba8dcbf3b163861dfc171d78bd73cfb25be32a90f82eeed0ae93850b5e4ffe2",
       "status": "PASS",
       "test_results": []
     },
     {
       "label": "catalog",
-      "path": "dag/derivations/09_information/f3_numeric_main_integration/execution/pr175-integration-catalog.txt",
+      "path": "dag/derivations/09_information/f3_numeric_main_integration/evidence/execution/pr175-integration-catalog.txt",
       "sha256": "0b8c8640e6aa0b1b436d2e1c75d74d8e689a7976783085dcbda4967fb195df3a",
       "status": "PASS",
       "test_results": []
     },
     {
       "label": "spine",
-      "path": "dag/derivations/09_information/f3_numeric_main_integration/execution/pr175-integration-spine.txt",
+      "path": "dag/derivations/09_information/f3_numeric_main_integration/evidence/execution/pr175-integration-spine.txt",
       "sha256": "a12c6cbf73e90c648fb02b3f35ca0c55e06fa9c478f6f10acd2e2e4aeef48d14",
       "status": "PASS",
       "test_results": []
     },
     {
       "label": "atlas-generate",
-      "path": "dag/derivations/09_information/f3_numeric_main_integration/execution/pr175-integration-atlas-generate.txt",
+      "path": "dag/derivations/09_information/f3_numeric_main_integration/evidence/execution/pr175-integration-atlas-generate.txt",
       "sha256": "9c9319ac4e9eeb42007586e84505b3bcba0ec4d63d7a1ee24b138cf6eae67325",
       "status": "PASS",
       "test_results": []
     },
     {
       "label": "atlas",
-      "path": "dag/derivations/09_information/f3_numeric_main_integration/execution/pr175-integration-atlas.txt",
+      "path": "dag/derivations/09_information/f3_numeric_main_integration/evidence/execution/pr175-integration-atlas.txt",
       "sha256": "674829601a1265137bd55bf260e711f99f7760852f504068e419dfa8731049bd",
       "status": "PASS",
       "test_results": []
     },
     {
       "label": "regressions",
-      "path": "dag/derivations/09_information/f3_numeric_main_integration/execution/pr175-integration-regressions.txt",
+      "path": "dag/derivations/09_information/f3_numeric_main_integration/evidence/execution/pr175-integration-regressions.txt",
       "sha256": "ea8a76c404f773ddc28aa109c65b7b356ff247a6ed34211369f294c5572e4ab8",
       "status": "PASS",
       "test_results": [
@@ -154,11 +154,11 @@
   ],
   "checked_sources": [
     {
-      "path": "code/rust/checks/checks_g09/src/activation_density.rs",
+      "path": "code/rust/checks/checks_g09/activation_density.rs",
       "sha256": "2358d642c937922fb82ff894f8120d845106575d1d2c5d560fa8fc7f869f0c9c"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/lib.rs",
+      "path": "code/rust/checks/checks_g09/lib.rs",
       "sha256": "4f364701f1ace6cbe8504c64267f1e8002cb4463855c818a08acc3f33eff4c00"
     },
     {

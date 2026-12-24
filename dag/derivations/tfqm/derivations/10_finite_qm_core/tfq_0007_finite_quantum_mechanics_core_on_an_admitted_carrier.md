@@ -26,10 +26,10 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Formalization
-- **Primary Theorem Anchor**: `fm/lean/FiniteQM.lean::FiniteQM.finite_qm_core_carrier_state_effect_pairing_gate`
+- **Primary Theorem Anchor**: `fm/lean/Sciences/Physics/Quantum/FiniteQM.lean::FiniteQM.finite_qm_core_carrier_state_effect_pairing_gate`
 - **Supporting Carrier & Scaling Theorems**:
-  - `fm/lean/FiniteQM.lean::FiniteQM.carrierEffectPairing_add_compEffect_eq_normSq`
-  - `fm/lean/FiniteQM.lean::FiniteQM.carrierNormSq_scale_eq`
+  - `fm/lean/Sciences/Physics/Quantum/FiniteQM.lean::FiniteQM.carrierEffectPairing_add_compEffect_eq_normSq`
+  - `fm/lean/Sciences/Physics/Quantum/FiniteQM.lean::FiniteQM.carrierNormSq_scale_eq`
 
 ### Sovereign Rust Certifiers
 - **Primary Rust Witnesses**:

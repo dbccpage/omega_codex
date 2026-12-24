@@ -47,7 +47,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Gauss-Jordan elimination with replayed no-solution certificate (y^t A = 0, y^t b != 0), inverse, determinant; kernel vectors (-2,1,0,0), (-3,0,-4,1); det(AB) = det A det B. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_06.md (sha256 612e2ebcbdce), elimination.rs row. A check exists (code/rust/src/po/core_types.rs:RationalMatrix rref/rank/nullspace) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): Gauss-Jordan elimination with replayed no-solution certificate (y^t A = 0, y^t b != 0), inverse, determinant; kernel vectors (-2,1,0,0), (-3,0,-4,1); det(AB) = det A det B. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_06.md (sha256 612e2ebcbdce), elimination.rs row. A check exists (code/rust/po/core_types.rs:RationalMatrix rref/rank/nullspace) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "7ad187c969dd53e42f625cfc05e1e7528c4b05af0b073980b3a64d1113b21911",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

@@ -24,7 +24,7 @@
     {
       "content_sha256": "52bf482d8bf3b224d11305d396d2308bd18be03231e13dc4262ee9ab49fbc7df",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/TriggerNotLicense.lean",
+      "path": "fm/lean/Aleph/1.2.0.0.70.TriggerNotLicense.lean",
       "role": "document_reference"
     }
   ],

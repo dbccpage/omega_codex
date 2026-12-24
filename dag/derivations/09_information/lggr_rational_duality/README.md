@@ -3,7 +3,7 @@
 LGGR-C14 states three consequences of a supplied dual vector: a lower bound for
 every potential, optimality when the supplied potential attains that bound, and
 nonrepairability when the bound is positive. The source record cites a triangle-grid Rust
-test and no general Lean theorem. [RationalDuality.lean](../../../../lean4/DerivationSources/N09Information/LggrRationalDuality/RationalDuality.lean)
+test and no general Lean theorem. [RationalDuality.lean](../../../../fm/lean/Math/Optimization/RationalDuality.lean)
 now proves all three for arbitrary finite rational matrices and vectors. This
 closes the mathematical weak-duality component of LGGR-O02; its multi-point
 minimax component remains open.
@@ -54,7 +54,7 @@ use `propext` and `Quot.sound`. There is no `sorryAx` or `Classical.choice`.
 
 ## Runtime correspondence and custody
 
-[The production adapter](../../../../code/rust/src/po/lggr_l1.rs) preserves the
+[The production adapter](../../../../code/rust/po/lggr_l1.rs) preserves the
 typed LGGR Rust `verify_l1` contract. It reuses `RationalMatrix` operations and,
 for an attained bound, the existing `verify_dual_witness_certificate` routine,
 which recomputes the certificate's values and feasibility. It does not search

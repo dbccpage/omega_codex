@@ -64,7 +64,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/28_majorana/tfq_1148_maj_distance_weight_correction.md`
 
-- file: [dag/derivations/28_majorana/tfq_1148_maj_distance_weight_correction.md](../../../../../../dag/derivations/28_majorana/tfq_1148_maj_distance_weight_correction.md)
+- file: [dag/derivations/28_majorana/tfq_1148_maj_distance_weight_correction.md](../../../../../../28_majorana/tfq_1148_maj_distance_weight_correction.md)
 - sha256 (`lf-normalised`): `5ac5243469f3130cd72f3255e8c303b031f2c91f4f45e1e2b622805124bea8b6`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1148

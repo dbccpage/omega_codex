@@ -6,11 +6,11 @@ Stage 9 registration on Rung `R4` (`DER-14850`, `DER-14852`) and Rung `R7` (`DER
 
 | Node | Rung | Lean 4.33.0 core module | Checked theorems | Soundness deps | Retired obligation / term |
 |---|---|---|---|---|---|
-| `DER-14850` | `R4` | [`AtMostNProbeCount.lean`](../../../lean4/WitnessedDifference/AtMostNProbeCount.lean) | `63` | `{propext, Quot.sound}` | `OWE-19` / `at_most_n_probe_count_terms` (`DISCHARGED_BY DER-14850`) |
+| `DER-14850` | `R4` | [`AtMostNProbeCount.lean`](../../../fm/lean/Math/WitnessedDifference/AtMostNProbeCount.lean) | `63` | `{propext, Quot.sound}` | `OWE-19` / `at_most_n_probe_count_terms` (`DISCHARGED_BY DER-14850`) |
 | `DER-14851` | `R7` | [`RungDemandAndClassCount.lean`](../../../lean4/WitnessedDifference/RungDemandAndClassCount.lean) | `35` | `{propext, Quot.sound}` | `OWE-21` / `demand_decidability_terms` & `OWE-27` / `class_count_representative_length_terms` (`DISCHARGED_BY DER-14851`) |
 | `DER-14852` | `R4` | [`SwarmClaimLedgerContract.lean`](../../../lean4/WitnessedDifference/SwarmClaimLedgerContract.lean) | `26` | `{propext, Quot.sound}` | Connects `DER-13000` + `DER-14800` toward `OWE-11000` / `OWE-11002` (`B-GOV` stays open) |
 
-- **Rust replay module:** [`learning_swarm_stage9.rs`](../../../code/rust/src/spine/information/learning_swarm_stage9.rs) (`0` floats, 100% `checked_*` / `try_from` arithmetic with SHA-256 refusal receipts)
+- **Rust replay module:** [`learning_swarm_stage9.rs`](../../../code/rust/math/information_theory/information/learning_swarm_stage9.rs) (`0` floats, 100% `checked_*` / `try_from` arithmetic with SHA-256 refusal receipts)
 - **Check suites:** [`test_learning_swarm_stage9.rs`](../../../code/rust/checks/checks_g07/tests/test_learning_swarm_stage9.rs) (`6` suites) and [`test_learning_swarm_stage9_mutations.rs`](../../../code/rust/checks/checks_g09/tests/test_learning_swarm_stage9_mutations.rs) (`12` killed statement mutations, `4` per module)
 - **Engine-side client:** `omega_solvers::router_swarm_learning_client` (`anomalon` Draft PR #1714, `tests/omega_solvers/swarm_learning_stage9.rs`)
 - **External `swarm3` run (`-ExecuteCandidates` OFF):** `20261118-233004-learning_swarm_01_at_most_n_probe_count-3e39b96c` (`6` launches, `gpt-6.2-sol` + `gpt-6.2-astra`, `$1.213806`)

@@ -17,8 +17,8 @@
         "dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json"
       ],
       "lean": [
-        "lean4/TensorTomography.lean::product_span",
-        "lean4/TensorTomography.lean::pairing_nondegenerate",
+        "../../../../fm/lean/Math/Tensor/TensorTomography.lean::product_span",
+        "../../../../fm/lean/Math/Tensor/TensorTomography.lean::pairing_nondegenerate",
         "fm/lean/TensorCoordinates.lean::tomographicEquiv",
         "fm/lean/TensorCoordinates.lean::tomographicEquiv_prepare",
         "fm/lean/TensorCoordinates.lean::tomographicEquiv_test",
@@ -56,8 +56,8 @@
         "dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json"
       ],
       "lean": [
-        "lean4/TensorConeReconstruction.lean::operational_orbit_selects_positive",
-        "lean4/TensorConeReconstruction.lean::positive_mem_of_rankOne"
+        "../../../../fm/lean/Math/Tensor/TensorConeReconstruction.lean::operational_orbit_selects_positive",
+        "../../../../fm/lean/Math/Tensor/TensorConeReconstruction.lean::positive_mem_of_rankOne"
       ],
       "rust": [
         "code/rust/src/tensor_composition/tests/witnesses.rs::fiducial_projectors_are_a_real_basis"
@@ -86,7 +86,7 @@
         "dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json"
       ],
       "lean": [
-        "lean4/TensorSchmidt.lean::exists_schmidt_bases",
+        "../../../../fm/lean/Math/Tensor/TensorSchmidt.lean::exists_schmidt_bases",
         "fm/lean/TensorReachability.lean::exists_schmidt_coefficients",
         "fm/lean/TensorReachability.lean::schmidt_reachability",
         "fm/lean/TensorOperationalCone.lean::controlled_shift_selects_positive",
@@ -292,8 +292,8 @@
       ],
       "id": "TFQ-0410",
       "lean4": [
-        "lean4/TensorTomography.lean::product_span",
-        "lean4/TensorTomography.lean::pairing_nondegenerate",
+        "../../../../fm/lean/Math/Tensor/TensorTomography.lean::product_span",
+        "../../../../fm/lean/Math/Tensor/TensorTomography.lean::pairing_nondegenerate",
         "fm/lean/TensorCoordinates.lean::tomographicEquiv",
         "fm/lean/TensorCoordinates.lean::tomographicEquiv_prepare",
         "fm/lean/TensorCoordinates.lean::tomographicEquiv_test",
@@ -330,8 +330,8 @@
       ],
       "id": "TFQ-0411",
       "lean4": [
-        "lean4/TensorConeReconstruction.lean::operational_orbit_selects_positive",
-        "lean4/TensorConeReconstruction.lean::positive_mem_of_rankOne"
+        "../../../../fm/lean/Math/Tensor/TensorConeReconstruction.lean::operational_orbit_selects_positive",
+        "../../../../fm/lean/Math/Tensor/TensorConeReconstruction.lean::positive_mem_of_rankOne"
       ],
       "local_id": "TENSOR-CONE-ORBIT-KERNEL",
       "name": "Positive cone selection by preparations and transported tests",
@@ -361,7 +361,7 @@
       ],
       "id": "TFQ-0412",
       "lean4": [
-        "lean4/TensorSchmidt.lean::exists_schmidt_bases",
+        "../../../../fm/lean/Math/Tensor/TensorSchmidt.lean::exists_schmidt_bases",
         "fm/lean/TensorReachability.lean::exists_schmidt_coefficients",
         "fm/lean/TensorReachability.lean::schmidt_reachability",
         "fm/lean/TensorOperationalCone.lean::controlled_shift_selects_positive",
@@ -712,9 +712,9 @@
       "destination": "lean4/TensorComposition.contract.score.yaml",
       "destination_blob": "8747e054770f208b166d380995d023414765e527"
     },
-    "lean4/TensorConeReconstruction.lean": {
+    "../../../../fm/lean/Math/Tensor/TensorConeReconstruction.lean": {
       "blob": "c54872b319fb2bd9189462a90a0e020129c5af00",
-      "destination": "lean4/TensorConeReconstruction.lean",
+      "destination": "../../../../fm/lean/Math/Tensor/TensorConeReconstruction.lean",
       "destination_blob": "c54872b319fb2bd9189462a90a0e020129c5af00"
     },
     "lean4/TensorConeReconstruction.contract.score.yaml": {
@@ -832,9 +832,9 @@
       "destination": "lean4/TensorReachability.contract.score.yaml",
       "destination_blob": "43b9bfd11950e03cc010ea755abbf4cfc00fe82d"
     },
-    "lean4/TensorSchmidt.lean": {
+    "../../../../fm/lean/Math/Tensor/TensorSchmidt.lean": {
       "blob": "f32f6cd9faf3af043a563c51bb33d908fbf4089d",
-      "destination": "lean4/TensorSchmidt.lean",
+      "destination": "../../../../fm/lean/Math/Tensor/TensorSchmidt.lean",
       "destination_blob": "f32f6cd9faf3af043a563c51bb33d908fbf4089d"
     },
     "lean4/TensorSchmidt.contract.score.yaml": {
@@ -842,9 +842,9 @@
       "destination": "lean4/TensorSchmidt.contract.score.yaml",
       "destination_blob": "20b2a50eaeda60e1f992ba93a2a2b8bc031ed370"
     },
-    "lean4/TensorTomography.lean": {
+    "../../../../fm/lean/Math/Tensor/TensorTomography.lean": {
       "blob": "30edcc91a68b047afcbd9226f1395c824a3a0ed3",
-      "destination": "lean4/TensorTomography.lean",
+      "destination": "../../../../fm/lean/Math/Tensor/TensorTomography.lean",
       "destination_blob": "30edcc91a68b047afcbd9226f1395c824a3a0ed3"
     },
     "lean4/TensorTomography.contract.score.yaml": {
@@ -854,12 +854,12 @@
     },
     "code/rust/src/tensor_composition/lib.rs": {
       "blob": "526ab967449d7fcab6b3eaa32c995a617c072822",
-      "destination": "code/rust/src/tfqm_tensor_composition/lib.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/states/tensor_composition/lib.rs",
       "destination_blob": "526ab967449d7fcab6b3eaa32c995a617c072822"
     },
     "code/rust/src/tensor_composition/tests/witnesses.rs": {
       "blob": "21da74949582040a2209a380ab66962f50de7923",
-      "destination": "code/rust/src/tfqm_tensor_composition/tests/witnesses.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/states/tensor_composition/tests/witnesses.rs",
       "destination_blob": "21da74949582040a2209a380ab66962f50de7923"
     },
     "dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json": {
@@ -967,7 +967,7 @@
           "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json"
         ]
       },
-      "lean4/TensorConeReconstruction.lean": {
+      "../../../../fm/lean/Math/Tensor/TensorConeReconstruction.lean": {
         "sha256": "b95e0257776bed514b2bb0b08504f399650d11c0a8090668c32949ea576722d8",
         "receipts": [
           "dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json",
@@ -1050,7 +1050,7 @@
           "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json"
         ]
       },
-      "lean4/TensorSchmidt.lean": {
+      "../../../../fm/lean/Math/Tensor/TensorSchmidt.lean": {
         "sha256": "ef05cc11f534a796a50aa1755b06346ce37213a31cebd0c737fc2d0fe7deb528",
         "receipts": [
           "dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json",
@@ -1058,7 +1058,7 @@
           "dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json"
         ]
       },
-      "lean4/TensorTomography.lean": {
+      "../../../../fm/lean/Math/Tensor/TensorTomography.lean": {
         "sha256": "eb4c4598cd7763211606bcd097a3bda46e6e0365cf42f7ea8ec97b6aae44b4de",
         "receipts": [
           "dag/derivations/evidence/lean_receipts/tensor_formalization_validation.json",
@@ -1070,7 +1070,7 @@
     "citations": [
       {
         "node": "TENSOR-TOMOGRAPHIC-COORDINATES",
-        "file": "lean4/TensorTomography.lean",
+        "file": "../../../../fm/lean/Math/Tensor/TensorTomography.lean",
         "symbol": "product_span",
         "reported_axioms": [
           "propext",
@@ -1080,7 +1080,7 @@
       },
       {
         "node": "TENSOR-TOMOGRAPHIC-COORDINATES",
-        "file": "lean4/TensorTomography.lean",
+        "file": "../../../../fm/lean/Math/Tensor/TensorTomography.lean",
         "symbol": "pairing_nondegenerate",
         "reported_axioms": [
           "propext",
@@ -1156,7 +1156,7 @@
       },
       {
         "node": "TENSOR-CONE-ORBIT-KERNEL",
-        "file": "lean4/TensorConeReconstruction.lean",
+        "file": "../../../../fm/lean/Math/Tensor/TensorConeReconstruction.lean",
         "symbol": "operational_orbit_selects_positive",
         "reported_axioms": [
           "propext",
@@ -1166,7 +1166,7 @@
       },
       {
         "node": "TENSOR-CONE-ORBIT-KERNEL",
-        "file": "lean4/TensorConeReconstruction.lean",
+        "file": "../../../../fm/lean/Math/Tensor/TensorConeReconstruction.lean",
         "symbol": "positive_mem_of_rankOne",
         "reported_axioms": [
           "propext",
@@ -1176,7 +1176,7 @@
       },
       {
         "node": "TENSOR-CONTROLLED-SHIFT-RECONSTRUCTION",
-        "file": "lean4/TensorSchmidt.lean",
+        "file": "../../../../fm/lean/Math/Tensor/TensorSchmidt.lean",
         "symbol": "exists_schmidt_bases",
         "reported_axioms": [
           "propext",
@@ -1738,7 +1738,7 @@
       {
         "source": "omega_engine/crates_rs/omega_solvers/src/solver_convex_finite_hull.rs",
         "anomalon_blob": "2f7d441f3195b5b7b4c279e89fa2d1f8c92037c7",
-        "destination": "code/rust/src/tfqm_import/engine/engine_solvers/src/solver_convex_finite_hull.rs",
+        "destination": "code/rust/solvers/solver_convex_finite_hull.rs",
         "omega_blob": "cf910942879fc6be99f4dac07095d72d191bbc1d"
       },
       {
@@ -1749,7 +1749,7 @@
       }
     ],
     "test_manifest": "code/rust/tests/tfqm_tensor_entanglement/Cargo.toml",
-    "license": "code/rust/src/tfqm_import/engine/LICENSE",
+    "license": "code/rust/runtime/runtime/LICENSE",
     "performed_replay": {
       "cases": {
         "engine_entanglement": [
@@ -1795,16 +1795,16 @@
         "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/exact_channel.rs": "2f5eb8d58440b43bc5bbfa73c5bd25904d919288",
         "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/exact_hermitian.rs": "0769d85be2195796eb278911a9c3f03db7ca184d",
         "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/exact_operator.rs": "d6530c73fc5e2bd7e240336bb378e1da408cd3a7",
-        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/hilbert_space.rs": "ba574e7591650b5bb671d03bbbc15adce4d78546",
-        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/kraus_operators.rs": "10d117c54422062ec1a21e896b40938364b807ea",
+        "code/rust/sciences/physics/quantum_physics/states/hilbert_space.rs": "ba574e7591650b5bb671d03bbbc15adce4d78546",
+        "code/rust/sciences/physics/quantum_physics/channels/kraus_operators.rs": "10d117c54422062ec1a21e896b40938364b807ea",
         "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/pauli.rs": "257e1c2cb3bd791ea2d28a5802a88fe20f413505",
-        "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/quantum_channel.rs": "c0ad219fb557149efd355b1d8bf7f584d628b826",
+        "code/rust/sciences/physics/quantum_physics/channels/quantum_channel.rs": "c0ad219fb557149efd355b1d8bf7f584d628b826",
         "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/quantum_state.rs": "67e5f3485a1b2fbfccd8a834b3690e7e31196249",
         "code/rust/src/tfqm_import/engine/engine_quantum_physics/src/trace_norm_certificate.rs": "2fa0f7522b0a423ae8a12751911619c697201327",
-        "code/rust/src/tfqm_import/engine/engine_solvers/src/solver_convex_finite_hull.rs": "cf910942879fc6be99f4dac07095d72d191bbc1d",
-        "code/rust/src/tfqm_tensor_composition/Cargo.toml": "db9f966e9568aec371aaaf068ba121a5bff8a92d",
-        "code/rust/src/tfqm_tensor_composition/lib.rs": "526ab967449d7fcab6b3eaa32c995a617c072822",
-        "code/rust/src/tfqm_tensor_composition/tests/witnesses.rs": "21da74949582040a2209a380ab66962f50de7923",
+        "code/rust/solvers/solver_convex_finite_hull.rs": "cf910942879fc6be99f4dac07095d72d191bbc1d",
+        "code/rust/sciences/physics/quantum_physics/states/tensor_composition/Cargo.toml": "db9f966e9568aec371aaaf068ba121a5bff8a92d",
+        "code/rust/sciences/physics/quantum_physics/states/tensor_composition/lib.rs": "526ab967449d7fcab6b3eaa32c995a617c072822",
+        "code/rust/sciences/physics/quantum_physics/states/tensor_composition/tests/witnesses.rs": "21da74949582040a2209a380ab66962f50de7923",
         "code/rust/tests/tfqm_tensor_entanglement/Cargo.lock": "8d2f331fb05bfff6eb0b77796baf7a4c569647a3",
         "code/rust/tests/tfqm_tensor_entanglement/Cargo.toml": "3d7b93bf23d5c30ba79cc195849dfa658a7d19ef",
         "code/rust/tests/tfqm_tensor_entanglement/product_non_factorization.rs": "0422f6c25662021634ba9912be03ce683760b84c",

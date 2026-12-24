@@ -15,7 +15,7 @@ lean_module: "ProjectionObstruction.Factorization.AuthorizationBoundary"
 lean_theorems:
   - "ProjectionObstruction.Factorization.report_decision_if_fiber_constant"
   - "ProjectionObstruction.Factorization.positive_model"
-rust_oracle: "code/rust/src/po/core_types.rs"
+rust_oracle: "code/rust/po/core_types.rs"
 test_tiers:
   unit: "code/rust/tests/port/po/unit.rs"
   integration: "code/rust/tests/port/po/integration.rs"
@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `03_finite_obstruction` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `b8232100-12ab-50bf-b4a3-d56f8b55e13f`  
 > **Parent Derivation(s)**: TFQ-0323  
-> **Lean 4 Correspondence**: `ProjectionObstruction.Factorization.AuthorizationBoundary` (`lean4/ProjectionObstruction/Factorization/AuthorizationBoundary.lean`)  
+> **Lean 4 Correspondence**: `ProjectionObstruction.Factorization.AuthorizationBoundary` (`../../../fm/lean/Math/ProjectionObstruction/Factorization/AuthorizationBoundary.lean`)  
 > **Python Mechanization**: `code/python/src/po/core.py` (`Accepted`)  
 
 ---
@@ -60,7 +60,7 @@ Distinguish fiber-preserving descended maps from contingent choices of represent
 
 ### 2.1 Lean 4 Module
 - **Module**: `ProjectionObstruction.Factorization.AuthorizationBoundary`
-- **Source File**: `lean4/ProjectionObstruction/Factorization/AuthorizationBoundary.lean`
+- **Source File**: `../../../fm/lean/Math/ProjectionObstruction/Factorization/AuthorizationBoundary.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `ProjectionObstruction.Factorization.report_decision_if_fiber_constant`

@@ -48,7 +48,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `df403415af32c9a579466ea33a6aa790896381efbbe521322eb020f74e0d3fc5`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_comp-c6-tm0-output-form-open_lean_replay.json (ComputationC6Tm0OutputFormOpen), receipt dag/derivations/evidence/lean_receipts/pr_368_review_replay.json (ComputationC6Tm0OutputFormOpen), record TFQ-1307
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_comp-c6-tm0-output-form-open_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_comp-c6-tm0-output-form-open_lean_replay.json) (module `ComputationC6Tm0OutputFormOpen`): recorded sha256 `df403415af32c9a579466ea33a6aa790896381efbbe521322eb020f74e0d3fc5` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_comp-c6-tm0-output-form-open_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_comp-c6-tm0-output-form-open_lean_replay.json) (module `ComputationC6Tm0OutputFormOpen`): recorded sha256 `df403415af32c9a579466ea33a6aa790896381efbbe521322eb020f74e0d3fc5` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
   - receipt [dag/derivations/evidence/lean_receipts/pr_368_review_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/pr_368_review_replay.json) (module `ComputationC6Tm0OutputFormOpen`): recorded sha256 `df403415af32c9a579466ea33a6aa790896381efbbe521322eb020f74e0d3fc5` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
 - check: `cd lean4 && lake build ComputationC6Tm0OutputFormOpen`
 
@@ -62,14 +62,14 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/genesis_to_universal_computation.md`
 
-- file: [dag/derivations/29_computation/genesis_to_universal_computation.md](../../../../../../dag/derivations/29_computation/genesis_to_universal_computation.md)
+- file: [dag/derivations/29_computation/genesis_to_universal_computation.md](../../../../../../29_computation/genesis_to_universal_computation.md)
 - sha256 (`lf-normalised`): `169f6c039bf32feb2861178b7cd6ebf5b97e3e55734a5d473f8ad52a9fef8616`
 - cited in: node.source
 - counts toward the grade: yes
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1307_comp_c6_tm0_output_form_open.md`
 
-- file: [dag/derivations/29_computation/tfq_1307_comp_c6_tm0_output_form_open.md](../../../../../../dag/derivations/29_computation/tfq_1307_comp_c6_tm0_output_form_open.md)
+- file: [dag/derivations/29_computation/tfq_1307_comp_c6_tm0_output_form_open.md](../../../../../../29_computation/tfq_1307_comp_c6_tm0_output_form_open.md)
 - sha256 (`lf-normalised`): `226f36531c5cca9a09d0891c8a9938da742a0d362a5d9f668f603bfc4e27902d`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1307

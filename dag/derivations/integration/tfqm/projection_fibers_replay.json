@@ -5,7 +5,7 @@
   "modules": [
     {
       "upstream": "lean4/Core.lean",
-      "destination": "lean4/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/Core.lean",
+      "destination": "../../../../fm/lean/Math/ProjectionObstruction/Factorization/ProjectionFactor/Fibers/Core.lean",
       "source_sha256": "4185e0c608df493399ebd9f94d2164b0c694d69741c0d5480d5f41593c3fa755",
       "destination_sha256": "4185e0c608df493399ebd9f94d2164b0c694d69741c0d5480d5f41593c3fa755",
       "axioms_by_theorem": {

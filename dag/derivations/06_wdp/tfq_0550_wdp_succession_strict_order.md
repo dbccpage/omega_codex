@@ -15,7 +15,7 @@ lean_module: "WitnessedDifference.Succession"
 lean_theorems:
   - "WitnessedDifference.FinitePath.append_assoc"
   - "WitnessedDifference.FinitePath.duration_append"
-rust_oracle: "code/rust/src/wdp/chapters/ch06_succession_order.rs"
+rust_oracle: "code/rust/wdp/chapters/ch06_succession_order.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"

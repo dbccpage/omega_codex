@@ -1,6 +1,6 @@
 # C3 statement mutations
 
-Lean 4.33.0 compiled all eight refutations in [Mutants.lean](../../../../../../lean4/Research/UnnamedStructure/C3/Mutants.lean).
+Lean 4.33.0 compiled all eight refutations in [Mutants.lean](../../../../../../fm/lean/ProofChecks/Research/UnnamedStructure/C3/Mutants.lean).
 Assigning the eight original theorems to the corresponding `Mnn` statements
 in a scratch file returned exit 1 with eight type mismatches.
 

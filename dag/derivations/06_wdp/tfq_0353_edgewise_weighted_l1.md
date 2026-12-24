@@ -16,7 +16,7 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch8.edgewise_weighted_l1_scaling_and_disjoint_additivity"
   - "WitnessedDifference.WdpBatch8.orbit_constant_weights_collapse_to_unweighted_l1"
   - "WitnessedDifference.WdpBatch8.gs000_counterexamples_ce1_to_ce5"
-rust_oracle: "code/rust/src/wdp/obstruction.rs"
+rust_oracle: "code/rust/wdp/obstruction.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"

@@ -28,10 +28,10 @@ its own orientation condition.
 ## Evidence
 
 The registration uses the
-[reviewed research series](C6/PROMPT_REVIEW.md) merged through
+[reviewed research series](C6/prompt_review.md) merged through
 `a3c4c56892c8181a71ac1aa2663c863445fc388b` and the fresh replay repair at
 `2e15ab41b78935c51624724ac9516835fe54eb84`. The
-[original proposal](PROPOSAL.md) records the decisions before registration.
+[original proposal](proposal.md) records the decisions before registration.
 The [DAG](../../../../derivation_dag.json) binds all 89 named mathematical
 theorems across 13 modules to their source hashes, transitive repository
 imports and axiom censuses. The scoped `Check.ps1` replay checks the census

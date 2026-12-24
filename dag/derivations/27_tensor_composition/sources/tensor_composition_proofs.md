@@ -76,7 +76,7 @@ coordinates do not decide where $J(K)$ lies between these cones. The same spanni
 that a real linear process is fixed by its values on all product inputs and product tests, and
 hence by a finite calibration table.
 
-Lean: `lean4/TensorTomography.lean::product_span`, `lean4/TensorTomography.lean::pairing_nondegenerate`,
+Lean: `../../../../fm/lean/Math/Tensor/TensorTomography.lean::product_span`, `../../../../fm/lean/Math/Tensor/TensorTomography.lean::pairing_nondegenerate`,
 `fm/lean/TensorCoordinates.lean::tomographicEquiv`, `fm/lean/TensorCoordinates.lean::tomographicEquiv_prepare`,
 `fm/lean/TensorCoordinates.lean::tomographicEquiv_test`, `fm/lean/TensorCoordinates.lean::tomographicEquiv_unique`,
 `fm/lean/TensorCoordinates.lean::product_calibration`, `fm/lean/TensorCoordinates.lean::finite_frame_calibration`,
@@ -110,8 +110,8 @@ a Gram factorization $P=B^*B$, taking the conjugated rows of $B$), so $P\in K$. 
 
 No closure or limit is used. Seeds may be unnormalized, and $v=0$ is allowed.
 
-Lean: `lean4/TensorConeReconstruction.lean::operational_orbit_selects_positive`,
-`lean4/TensorConeReconstruction.lean::positive_mem_of_rankOne`, for every finite size. The Gram
+Lean: `../../../../fm/lean/Math/Tensor/TensorConeReconstruction.lean::operational_orbit_selects_positive`,
+`../../../../fm/lean/Math/Tensor/TensorConeReconstruction.lean::positive_mem_of_rankOne`, for every finite size. The Gram
 factorization uses Mathlib's finite complex matrix order theory.
 
 ### 2.2 One calibrated controlled shift forces PSD
@@ -150,7 +150,7 @@ other through their maps $J$. Only one coherent interaction is assumed. The avai
 global unitaries is not assumed. The calibration is a table of $n^4m^4$ exact probabilities, and
 the classical truth table of $C$ is not enough (§4.1).
 
-Lean: `lean4/TensorSchmidt.lean::exists_schmidt_bases`, `fm/lean/TensorReachability.lean::exists_schmidt_coefficients`,
+Lean: `../../../../fm/lean/Math/Tensor/TensorSchmidt.lean::exists_schmidt_bases`, `fm/lean/TensorReachability.lean::exists_schmidt_coefficients`,
 `fm/lean/TensorReachability.lean::schmidt_reachability`, `fm/lean/TensorOperationalCone.lean::controlled_shift_selects_positive`,
 `fm/lean/TensorComposition.lean::quantum_state_cone`, `fm/lean/TensorComposition.lean::unit_test_is_trace`.
 Lean constructs rectangular Schmidt bases, the local unitaries and the modular shift.

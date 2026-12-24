@@ -62,7 +62,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/chapters/ch21_open_obligations.rs",
+      "path": "code/rust/wdp/chapters/ch21_open_obligations.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -88,7 +88,7 @@
     "parents": [
       "TFQ-0597"
     ],
-    "primary_rust_module": "code/rust/src/wdp/chapters/ch21_open_obligations.rs",
+    "primary_rust_module": "code/rust/wdp/chapters/ch21_open_obligations.rs",
     "stage": "06_wdp",
     "uuid": "cdbc715c-21d0-5b62-88a5-ed099e76d9a7"
   },

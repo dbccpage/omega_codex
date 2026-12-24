@@ -136,12 +136,12 @@ def run_all_checks() -> dict[str, Any]:
     # Family 4: Repo source and Lean file verification
     # -------------------------------------------------------------------------
     repo_root = Path(__file__).resolve().parents[4]
-    fqm_lean = repo_root / "fm/lean/FiniteQM.lean"
+    fqm_lean = repo_root / "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean"
     cat_rs = repo_root / "code/rust/src/engine/engine_fusion_categories/src/catalog.rs"
     su2_rs = repo_root / "code/rust/src/engine/engine_fusion_categories/src/su2_level.rs"
     lean_file = repo_root / "lean4/ContinuumVolumeInterfaceInventory.lean"
 
-    record(fqm_lean.exists(), "fm/lean/FiniteQM.lean exists in repo")
+    record(fqm_lean.exists(), "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean exists in repo")
     record(cat_rs.exists(), "code/rust/src/engine/engine_fusion_categories/src/catalog.rs exists in repo")
     record(su2_rs.exists(), "code/rust/src/engine/engine_fusion_categories/src/su2_level.rs exists in repo")
     record(lean_file.exists(), "ContinuumVolumeInterfaceInventory.lean exists in repo")

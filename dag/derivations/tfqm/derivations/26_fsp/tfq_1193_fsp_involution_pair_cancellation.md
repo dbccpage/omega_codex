@@ -34,11 +34,11 @@ Cited MeronClusterInvolution.lean::involution_cancellation_theorem does not exis
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `atlas/archive/papers/core/fsp/lean4/MeronClusterInvolution.lean::meron_pair_exact_cancellation`
-- `atlas/archive/papers/core/fsp/lean4/MeronClusterInvolution.lean::fixed_point_contradiction`
-- `atlas/archive/papers/core/fsp/lean4/FrustratedSpectrumObstruction.lean::bipartite_pair_exact_cancellation`
-- `atlas/archive/papers/core/fsp/lean4/MeronCharacter.lean::unequal_three_term_cancellation`
-- `atlas/archive/papers/core/fsp/lean4/MeronCharacter.lean::observable_doublet_counterexample`
+- `atlas/ANA-320-FSP/lean4/MeronClusterInvolution.lean::meron_pair_exact_cancellation`
+- `atlas/ANA-320-FSP/lean4/MeronClusterInvolution.lean::fixed_point_contradiction`
+- `atlas/ANA-320-FSP/lean4/FrustratedSpectrumObstruction.lean::bipartite_pair_exact_cancellation`
+- `atlas/ANA-320-FSP/lean4/MeronCharacter.lean::unequal_three_term_cancellation`
+- `atlas/ANA-320-FSP/lean4/MeronCharacter.lean::observable_doublet_counterexample`
 
 ### Rust Certifiers
 - *none*

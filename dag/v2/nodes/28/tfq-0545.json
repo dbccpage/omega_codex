@@ -77,7 +77,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/chapters/ch04_cochains_quotients.rs",
+      "path": "code/rust/wdp/chapters/ch04_cochains_quotients.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -103,7 +103,7 @@
     "parents": [
       "TFQ-0542"
     ],
-    "primary_rust_module": "code/rust/src/wdp/chapters/ch04_cochains_quotients.rs",
+    "primary_rust_module": "code/rust/wdp/chapters/ch04_cochains_quotients.rs",
     "stage": "06_wdp",
     "uuid": "c43a77a8-f287-5fa3-b382-23e210e37763"
   },

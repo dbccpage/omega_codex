@@ -47,7 +47,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/po/dual_certifier.rs",
+      "path": "code/rust/po/dual_certifier.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -73,7 +73,7 @@
     "parents": [
       "TFQ-0601"
     ],
-    "primary_rust_module": "code/rust/src/po/dual_certifier.rs",
+    "primary_rust_module": "code/rust/po/dual_certifier.rs",
     "stage": "03_finite_obstruction",
     "uuid": "304b3958-9bb0-5f99-98c8-f54609eada8e"
   },

@@ -53,7 +53,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp_quantum_supplements/toric_syndrome.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/supplements/toric_syndrome.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -79,7 +79,7 @@
     "parents": [
       "TFQ-0621"
     ],
-    "primary_rust_module": "code/rust/src/wdp_quantum_supplements/toric_syndrome.rs",
+    "primary_rust_module": "code/rust/sciences/physics/quantum_physics/supplements/toric_syndrome.rs",
     "stage": "06_wdp",
     "uuid": "24e60adf-1b22-5381-9eae-5c6575d3487e"
   },

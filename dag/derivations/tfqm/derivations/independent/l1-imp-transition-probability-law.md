@@ -13,7 +13,7 @@ rank-one effect \(P_x\) in state \(y\). Rays identify nonzero scalar multiples.
 These spaces are finite dimensional; their ray sets are not finite.
 
 All new declarations are in
-[TransitionProbability.lean](../../../lean4/TransitionProbability.lean),
+[TransitionProbability.lean](../../../../../fm/lean/Math/QuantumInfo/TransitionProbability.lean),
 namespace TransitionProbability. Every hypothesis below is explicitly
 defined there. No sufficient theorem takes TpPreserving as an input.
 

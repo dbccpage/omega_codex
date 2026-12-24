@@ -56,7 +56,7 @@
       "tests_passed": 4,
       "false_variants_rejected": 16,
       "original_compiles": true,
-      "receipt": "docs/gated_execution_receipts/test_lggr_global_failure.json",
+      "receipt": "../../../integration/verification/evidence/gated_execution_receipts/test_lggr_global_failure.json",
       "commit": "31a0b78e55b21356872e25165a80399eeffc0fea",
       "bound_files": 10
     },

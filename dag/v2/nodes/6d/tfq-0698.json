@@ -48,7 +48,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp_standalone_calculi/prime_triad_router.rs",
+      "path": "code/rust/wdp/standalone_calculi/prime_triad_router.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -74,7 +74,7 @@
     "parents": [
       "TFQ-0697"
     ],
-    "primary_rust_module": "code/rust/src/wdp_standalone_calculi/prime_triad_router.rs",
+    "primary_rust_module": "code/rust/wdp/standalone_calculi/prime_triad_router.rs",
     "stage": "06_wdp",
     "uuid": "a8a5289d-123c-5d9c-8630-14949a4cba2d"
   },

@@ -4,7 +4,7 @@
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** OWE-111, OWE-112, OWE-113, OWE-114, and OWE-115 are the historical obligations discharged on their stated terms by the Lean module. DER-332 supplies the finite simple adjacency table. This note records the finite census below. It does not replace `within_bound`, `variety_envelope`, `asymmetric_iff_told_apart`, `component_iso_extends`, `maximum_every_large_order`, or `graph_every_large_order`.
 - **Counterexamples / Excluded Scope** countermodel: a radius above 2, and any graph other than the triangle with a two-edge tail. obstructs: reading the first distinctions at one and two as every finite simple graph. countermodel: an ordered pair on a graph other than the three-vertex path, and an adjacency power other than the radicands at power one together with the single entry `view path3 2 1 1`. obstructs: reading `[3, 0, 3, 3, 0, 3]` and the walk count 2 as every graph and every power. countermodel: a six-vertex graph other than `six`. obstructs: reading the score `(6, 1)` as a scan of every connected graph, and reading the census as `asymmetric_iff_told_apart` on every finite simple graph. countermodel: a vertex set whose order is not 3, 5, or 6. obstructs: `within_bound` as a host-wide reachability theorem.
-- **Lean / Rust / Receipt Pointers** [Lean](../../../lean4/WitnessedDifference/MarkedGraphBounds.lean) · [Rust census](../../../code/rust/src/spine/succession/marked_graph_bounds.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](evidence/lean_receipts/marked_graph_bounds_verification.json)
+- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/Math/WitnessedDifference/MarkedGraphBounds.lean) · [Rust census](../../../code/rust/math/information_theory/succession/marked_graph_bounds.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](evidence/lean_receipts/marked_graph_bounds_verification.json)
 
 ## Census
 
@@ -69,13 +69,13 @@ All \(\binom{6}{2} = 15\) unordered pairs differ, and every ordered pair of dist
 
 ## Atlas summary
 
-Source: [der_16041_marked_graph_bounds.md](../../../atlas/der_16041_marked_graph_bounds.md).
+Source: [der_16041_marked_graph_bounds.md](atlas_summaries/der_16041_marked_graph_bounds.md).
 
 The Lean module `WitnessedDifference.MarkedGraphBounds` is unchanged. `within_bound` says a reachable vertex lies within \(n-1\) steps. `two_edge_readings` separates the triangle-tail vertices 0 and 3 at radius one for induced edges and at radius two for traversed edges. `path_first_variety` lists the six squared row distances of the three-vertex path at power one and records two closed walks at the middle vertex. `variety_envelope` places the exact reciprocal-radius score between \(n/(n-1)\) and \(n\). `six_distinguished` separates the six radius-one signatures of one named graph. `six_maximum` attains the score \(6/1\) on that graph. `asymmetric_iff_told_apart` says rigidity and being told apart agree on every finite simple graph. The Rust census does not list every graph, so it does not show that equivalence, and it does not show the envelope or the reach bound as host-wide theorems.
 
 `component_iso_extends`, `maximum_every_large_order`, and `graph_every_large_order` stay in Lean.
 
-The Rust census is `code/rust/src/spine/succession/marked_graph_bounds.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
+The Rust census is `code/rust/math/information_theory/succession/marked_graph_bounds.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
 
 - Task: read the triangle-tail charts. Comparison class: vertices 0 and 3, radii 0, 1, and 2, under the marked decision and both edge policies. Cost: \(b^{a-1}\) maps on each chart, 405 maps in all. The rows are \([\top,\bot,\bot]\), \([\top,\bot,\bot]\), and \([\top,\top,\bot]\). The induced charts split at radius one and the traversed charts split at radius two. Vertex 4 lies at distance three from 0, which is within \(5-1\). A radius above 2 is not a row.
 - Task: read the three-vertex path. Comparison class: the six ordered pairs and the entry at power two on the middle vertex. Cost: one squared gap per pair, plus that entry. The radicands are \([3,0,3,3,0,3]\). Four of them are 3. The census does not evaluate a square root. The middle return is 2. The ends meet at distance two, which is \(3-1\).

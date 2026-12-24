@@ -9,7 +9,7 @@
   "import_closure": {
     "lean4/DitaTorus/Algebra.lean": "44b7a6ff3643fca5d395dc0ad5b4765f9f24c259dced6d8e58856df5b036452c",
     "lean4/DitaTorus/Arithmetic.lean": "69a8172d33b3918b73f8b12655797527e14d797e8c093a65d52b13f193c3ef1a",
-    "lean4/DitaTorus/Boxes.lean": "289d8d7cb4ed14a215ceb8119ffd658604e233b8a9c1d44d71c8e9c93f0fdb8a",
+    "../../../../atlas/ANA-310-MUB6/implementation/lean4/DitaTorus_Boxes.lean": "289d8d7cb4ed14a215ceb8119ffd658604e233b8a9c1d44d71c8e9c93f0fdb8a",
     "lean4/DitaTorus/Cover.lean": "4029d0d844f7dfd854ccac6ca2c9cbf47b900b08dd4e2a2f6bed9e09d9492df4",
     "lean4/DitaTorus/Encoding.lean": "f15c800cd318943fdbd2036b1c2713b01e7fe670a47c4e0ad10931c9446393c6",
     "lean4/DitaTorus/Frames.lean": "9a7003a2a230271bcb7ce4733f579a5c5b5d8c8f9f8a94b4d1314823bb23a325",

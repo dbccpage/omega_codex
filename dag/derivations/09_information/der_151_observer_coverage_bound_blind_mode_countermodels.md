@@ -15,7 +15,7 @@ parents:
   - "TFQ-0666"
 children:
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g09/tests/test_observer_coverage_mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---

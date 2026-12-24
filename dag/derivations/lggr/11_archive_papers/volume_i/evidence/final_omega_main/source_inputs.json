@@ -23,19 +23,19 @@
       "sha256": "11f191251a74f49e2a4bbb40c0fb401b5e5fc5eb37f08de03ed0ec5b83495a24"
     },
     {
-      "path": "code/rust/atpu_c5/src/device.rs",
+      "path": "code/rust/atpu/atpu_c5/device.rs",
       "sha256": "95569a736ffb3f30da8c86a2c087e7e3aa4bba1281f3280371287ac91eb756e7"
     },
     {
-      "path": "code/rust/atpu_c5/src/lib.rs",
+      "path": "code/rust/atpu/atpu_c5/lib.rs",
       "sha256": "aa0361ee59fe61ffc8590b07ad15d3d689f9762d1b75353514e608022e623196"
     },
     {
-      "path": "code/rust/atpu_c5/src/main.rs",
+      "path": "code/rust/atpu/atpu_c5/main.rs",
       "sha256": "04f54e3959a9d764adcafcb983f842cc6891f67ad7759273cd2ac7ee87b5c988"
     },
     {
-      "path": "code/rust/atpu_c5/src/run.rs",
+      "path": "code/rust/atpu/atpu_c5/run.rs",
       "sha256": "7d3dfb445b156f98a04ea687fdd34d284460785496d2e8b1a451384164d1380d"
     },
     {
@@ -47,7 +47,7 @@
       "sha256": "b95f9fee4ccdf4045f2e51d4e76e2c1896a6f71dfb69f41b7abc549f4b1362a1"
     },
     {
-      "path": "code/rust/atpu_c5/tests/host.rs",
+      "path": "code/rust/atpu/atpu_c5/tests/host.rs",
       "sha256": "dab63e9f9d244d32c6e9bb9b8f99d50f52be5513bc5d3a9bfe4ef24d35de06a8"
     },
     {
@@ -55,7 +55,7 @@
       "sha256": "e057e6374ed79893a3b5db3840293498786d869484b7b29ebfb8bd937d81f22b"
     },
     {
-      "path": "code/rust/atpu_c5/tests/protocol.rs",
+      "path": "code/rust/atpu/atpu_c5/tests/protocol.rs",
       "sha256": "e53d08bb31c00c7ad63b90d0f506617152bd593d559ad2b044d4f832481ff6d5"
     },
     {
@@ -71,7 +71,7 @@
       "sha256": "205c06927d5becf831a677eb2ee1049c2f9d5ef565166c2e5e29938e3647cc58"
     },
     {
-      "path": "code/rust/atpu_c5_firmware/src/main.rs",
+      "path": "code/rust/atpu/atpu_c5_firmware/main.rs",
       "sha256": "2dee8e0b00c5bc0315b40abae363d0642784ad0c67b8e20e9959654ec373129b"
     },
     {
@@ -79,7 +79,7 @@
       "sha256": "b9b784823ac5e8958f9183fd1349940cc4d0ba9e6ab0c62321195480d08e0608"
     },
     {
-      "path": "code/rust/atpu_c5_protocol/src/lib.rs",
+      "path": "code/rust/atpu/atpu_c5_protocol/lib.rs",
       "sha256": "ab5744f228319823b39cbf2b4a993014ad04bcfc6ea4fbef3bee751fc2a4f4a1"
     },
     {
@@ -87,7 +87,7 @@
       "sha256": "795d0f61da5f92a361b6659fa80e29816ce61f261e1d7305d8d48b742b249a64"
     },
     {
-      "path": "code/rust/autop_s1/src/kernel.rs",
+      "path": "code/rust/autop/autop_s1/kernel.rs",
       "sha256": "2f80fc9198cb10da52cc61f76794e4eb5162a1a02cbb5c9372a798208fdbc367"
     },
     {
@@ -95,19 +95,19 @@
       "sha256": "c3d6c629a9ee983ddf049b6e398d6323e4cca6cf94b45dbe6f80547e9bb1b18a"
     },
     {
-      "path": "code/rust/autop_s1/src/main.rs",
+      "path": "code/rust/autop/autop_s1/main.rs",
       "sha256": "42969da7c6e3143597d2877ff379bf4a2cda89cc1403e525b1812b80b7a2624b"
     },
     {
-      "path": "code/rust/autop_s1/src/profile.rs",
+      "path": "code/rust/autop/autop_s1/profile.rs",
       "sha256": "99d7119016487046a7c9a12d3643d79fe23d7e4bb0a373c7bc383135adc1bd95"
     },
     {
-      "path": "code/rust/autop_s1/src/runtime.rs",
+      "path": "code/rust/autop/autop_s1/runtime.rs",
       "sha256": "4adbae16d5219f7dcf0fc8beb5d7b6935dc34277502ae7239ef874830631a4d1"
     },
     {
-      "path": "code/rust/autop_s1/src/verify.rs",
+      "path": "code/rust/autop/autop_s1/verify.rs",
       "sha256": "9597dd61ed049300644f247bcda797e863f79d1a34fee432f38de9eff187f0bc"
     },
     {
@@ -159,15 +159,15 @@
       "sha256": "6d79a489f284700eb4fd72f882b449ce0cf95ea1a742325b8ebfa8157bffdad4"
     },
     {
-      "path": "code/rust/autop_s2/src/bridge.rs",
+      "path": "code/rust/autop/autop_s2/bridge.rs",
       "sha256": "21fd6dd646f007381dd22a303ead7bbddd65e0863db3099003bf00eed500b3d1"
     },
     {
-      "path": "code/rust/autop_s2/src/eval.rs",
+      "path": "code/rust/autop/autop_s2/eval.rs",
       "sha256": "6a221c769dccca068ea61d844a9ec87c416d391fb4451b5071b6cbe6979c4fcb"
     },
     {
-      "path": "code/rust/autop_s2/src/formal.rs",
+      "path": "code/rust/autop/autop_s2/formal.rs",
       "sha256": "b773f0bb5308e7bffd44057309801baa0b8aa36612c7e38399f01b2a7bdebfd3"
     },
     {
@@ -175,35 +175,35 @@
       "sha256": "963a65523c899291015e3d566504b2ec3a2224c7636232d6b3e441810bcee56b"
     },
     {
-      "path": "code/rust/autop_s2/src/main.rs",
+      "path": "code/rust/autop/autop_s2/main.rs",
       "sha256": "139dec6b32799a4279f96f7ced51dbfe4f186b0ab20e0fb15dd5b865b3da71ca"
     },
     {
-      "path": "code/rust/autop_s2/src/syntax.rs",
+      "path": "code/rust/autop/autop_s2/syntax.rs",
       "sha256": "341b150340fe8cc870ae346f7efcdfa43809fd9c631fa0ca5b45cf267c4dd865"
     },
     {
-      "path": "code/rust/autop_s2/src/types.rs",
+      "path": "code/rust/autop/autop_s2/types.rs",
       "sha256": "305657ccbe5f90d1b8abf46382ec92bba275820d70d4bad0244ed215332c50a6"
     },
     {
-      "path": "code/rust/autop_s2/src/value.rs",
+      "path": "code/rust/autop/autop_s2/value.rs",
       "sha256": "95a9d1ad1a27fe90bd2c0b673b67f61effedb618c7a6daf77462bae57b44ac16"
     },
     {
-      "path": "code/rust/autop_s2/tests/c5.rs",
+      "path": "code/rust/autop/autop_s2/tests/c5.rs",
       "sha256": "5af1d83030c3f3ba9f0e108307ddb22aaf36edbe71002cf956fc40106464c25e"
     },
     {
-      "path": "code/rust/autop_s2/tests/cli.rs",
+      "path": "code/rust/autop/autop_s2/tests/cli.rs",
       "sha256": "99915a44e6389107fd34fd71c5d553d82d048d01d4244e544a844521018ceb8d"
     },
     {
-      "path": "code/rust/autop_s2/tests/resources.rs",
+      "path": "code/rust/autop/autop_s2/tests/resources.rs",
       "sha256": "05d8d51e6bf4c494fb46c1102207d950a30e4b81b071b101ae20a0866d24bf96"
     },
     {
-      "path": "code/rust/autop_s2/tests/review_regressions.rs",
+      "path": "code/rust/autop/autop_s2/tests/review_regressions.rs",
       "sha256": "d3ed8acdb1cd13f07c588acfa6d838f7bb5426175f6816502a027dcdad9146c8"
     },
     {
@@ -215,7 +215,7 @@
       "sha256": "9d39b5a7f9001fe0b435f2f2d2f3617cb22d77a36944b9c285771f1b25955a13"
     },
     {
-      "path": "code/rust/autop_s2/tests/semantics.rs",
+      "path": "code/rust/autop/autop_s2/tests/semantics.rs",
       "sha256": "fde85015f5a1a57ee3316a2268361627b57acf2ed3c71f9b816188954b684e37"
     },
     {
@@ -223,11 +223,11 @@
       "sha256": "d37507bf73a2d7b62d6a82cd9c91928c7a36c2693f6ae9415e525b6edd7c5a1a"
     },
     {
-      "path": "code/rust/checks/checks_g01/src/bin/wdp_adversarial_critiques.rs",
+      "path": "code/rust/checks/checks_g01/bin/wdp_adversarial_critiques.rs",
       "sha256": "a9d019ee8a1fd9a4ce7141831b00757734606e5797797bd624db8e7418f430a2"
     },
     {
-      "path": "code/rust/checks/checks_g01/src/lib.rs",
+      "path": "code/rust/checks/checks_g01/lib.rs",
       "sha256": "d9fdaf4149a427224028e5dedbc2449a266e3f219b18225c538783614c8560c3"
     },
     {
@@ -239,31 +239,31 @@
       "sha256": "5bec92e333cd3893de57b6cb87ed3fcda642d42357fc7bfebe9138c69e80b68f"
     },
     {
-      "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+      "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
       "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80"
     },
     {
-      "path": "code/rust/checks/checks_g02/src/bin/trotter_characteristic_polynomials.rs",
+      "path": "code/rust/checks/checks_g02/bin/trotter_characteristic_polynomials.rs",
       "sha256": "ce07df90ab1781b9e3cda465f03cb32d11624eaf742a7297cd25cf330ee182a3"
     },
     {
-      "path": "code/rust/checks/checks_g02/src/lean_checker.rs",
+      "path": "code/rust/checks/checks_g02/lean_checker.rs",
       "sha256": "d635d13ea8a3e58459225d8177a4bd413c45f5a7b20eef0572c3c8dff07d9fe7"
     },
     {
-      "path": "code/rust/checks/checks_g02/src/lib.rs",
+      "path": "code/rust/checks/checks_g02/lib.rs",
       "sha256": "170101b25ba66e810eec53c3bc202228be4f3cfd4ef2eab0c3b98c8e139b1871"
     },
     {
-      "path": "code/rust/checks/checks_g02/src/pyjson.rs",
+      "path": "code/rust/checks/checks_g02/pyjson.rs",
       "sha256": "0177d62a7492f95cac39c7109b6c1d35295e48ab0c5ae72e5a439ccdc9bb145b"
     },
     {
-      "path": "code/rust/checks/checks_g02/src/tempdir.rs",
+      "path": "code/rust/checks/checks_g02/tempdir.rs",
       "sha256": "8ec8c12806da7c3d15f942dc335c5a3909fb3686df1e85b79f10bd40f33c8abf"
     },
     {
-      "path": "code/rust/checks/checks_g02/src/trotter.rs",
+      "path": "code/rust/checks/checks_g02/trotter.rs",
       "sha256": "6a9cc0c4e7511608be5dcc8a6fbba084f749d67d30967b885f3578e45f84ea79"
     },
     {
@@ -299,23 +299,23 @@
       "sha256": "8d219643681ff2474111e7e5660f50abc6d204dfda192bc8f0de371a44df33f8"
     },
     {
-      "path": "code/rust/checks/checks_g03/src/bin/build_dag.rs",
+      "path": "code/rust/checks/checks_g03/bin/build_dag.rs",
       "sha256": "fdf9fb99b0eec887433c49ff39c58989fec550d6b8bab912d470b93d7f8168fe"
     },
     {
-      "path": "code/rust/checks/checks_g03/src/bin/check_cf_negative_mass.rs",
+      "path": "code/rust/checks/checks_g03/bin/check_cf_negative_mass.rs",
       "sha256": "2026d95bfb24963a78d54827b3373c66074e2143d26dc4ed4c28b4a535ce1db6"
     },
     {
-      "path": "code/rust/checks/checks_g03/src/bin/check_ftc_discretization_defect.rs",
+      "path": "code/rust/checks/checks_g03/bin/check_ftc_discretization_defect.rs",
       "sha256": "793913420da4d7dcc96affb40d5acd26170654bb190f3b73b937c8c0cff59b5e"
     },
     {
-      "path": "code/rust/checks/checks_g03/src/bin/migrate_dag_to_rust_checks.rs",
+      "path": "code/rust/checks/checks_g03/bin/migrate_dag_to_rust_checks.rs",
       "sha256": "7f0d7616d36f7281f5113a58ca871cad686663fb2d893e45a567651a740f1ba8"
     },
     {
-      "path": "code/rust/checks/checks_g03/src/bin/validate_derivation_dag.rs",
+      "path": "code/rust/checks/checks_g03/bin/validate_derivation_dag.rs",
       "sha256": "43369d5cf04efd63bc982f18c191fb46f577440f6fdaaca319e10f0a76d7cb52"
     },
     {
@@ -323,7 +323,7 @@
       "sha256": "db259e9911eb6c7a8ba1c8f8f185205acf140e977f23e26f5f8649fd50dd168f"
     },
     {
-      "path": "code/rust/checks/checks_g03/src/cf_negative_mass.rs",
+      "path": "code/rust/checks/checks_g03/cf_negative_mass.rs",
       "sha256": "b6e4af72ecac346513ec26715b9e4f0f9717537fc5b2a74801bd140cb02a8a55"
     },
     {
@@ -331,11 +331,11 @@
       "sha256": "822353d21ce1588976463bbfeb5e8e5062c1ae9d8c4675f24f6c164c0e37f53e"
     },
     {
-      "path": "code/rust/checks/checks_g03/src/ftc_defect.rs",
+      "path": "code/rust/checks/checks_g03/ftc_defect.rs",
       "sha256": "84c5f11ea8e8361cd628d7237efa0e63b86b1a076fefa0aa2f8984bf1166ea51"
     },
     {
-      "path": "code/rust/checks/checks_g03/src/lib.rs",
+      "path": "code/rust/checks/checks_g03/lib.rs",
       "sha256": "1b79ae117794f3aee7d5782ad428816bde1bd195104c27a759e7fe29dd918094"
     },
     {
@@ -343,19 +343,19 @@
       "sha256": "eaa673f25b527030dfd4de215f90c7f5a8d150b499cbed59f2e5d3b491d3e5bc"
     },
     {
-      "path": "code/rust/checks/checks_g03/src/owe12.rs",
+      "path": "code/rust/checks/checks_g03/owe12.rs",
       "sha256": "c5c9a45a184369f9e3a585a50eeb24983dcee22eac45da2495b38dd80084cb31"
     },
     {
-      "path": "code/rust/checks/checks_g03/src/pyjson.rs",
+      "path": "code/rust/checks/checks_g03/pyjson.rs",
       "sha256": "16f799670fc804f5d3c69ca74db3ad49361c56eeddc77a60728caf3e41c3a6e2"
     },
     {
-      "path": "code/rust/checks/checks_g03/src/source.rs",
+      "path": "code/rust/checks/checks_g03/source.rs",
       "sha256": "9c80c2373f3ff5c0b3a0abddd9ae715899251fce10632302bcb61d1f5691974b"
     },
     {
-      "path": "code/rust/checks/checks_g03/src/textscan.rs",
+      "path": "code/rust/checks/checks_g03/textscan.rs",
       "sha256": "39af4d2f93b5c0dbe8719748ba402a08659ac491515fe51a7e1e001c0dc3bbee"
     },
     {
@@ -411,67 +411,67 @@
       "sha256": "52265e44131c505f7fa1b40fc2c809633c0ed443ceca1b6ec445018b92692c55"
     },
     {
-      "path": "code/rust/checks/checks_g04/src/audit_deps.rs",
+      "path": "code/rust/checks/checks_g04/audit_deps.rs",
       "sha256": "b756557caeaa9e4e07745de2174d4391bf7bb9d27c0be85bd9409d7a376cc590"
     },
     {
-      "path": "code/rust/checks/checks_g04/src/bin/author_m4_papers.rs",
+      "path": "code/rust/checks/checks_g04/bin/author_m4_papers.rs",
       "sha256": "6ff3708938cd8a5fc6d277b3763f6327b899501aec48d33d7b4125118098bca0"
     },
     {
-      "path": "code/rust/checks/checks_g04/src/bin/bench_incremental_repair.rs",
+      "path": "code/rust/checks/checks_g04/bin/bench_incremental_repair.rs",
       "sha256": "5b8de7c2b2e6cda696a53c4ef3c86484c042a7742a69b9dd2c129ca50f4d1aec"
     },
     {
-      "path": "code/rust/checks/checks_g04/src/bin/check_f2_degree_tower.rs",
+      "path": "code/rust/checks/checks_g04/bin/check_f2_degree_tower.rs",
       "sha256": "e21999099a03aaf92a374e8d7ada7214741de2a04967db248b3356d5c4092451"
     },
     {
-      "path": "code/rust/checks/checks_g04/src/bin/check_gamma_reconciliation.rs",
+      "path": "code/rust/checks/checks_g04/bin/check_gamma_reconciliation.rs",
       "sha256": "a1c3ab44867c5826dc5b9a11a1c81121349d45475436f77a921b24b5970b43b4"
     },
     {
-      "path": "code/rust/checks/checks_g04/src/bin/check_local_tomography.rs",
+      "path": "code/rust/checks/checks_g04/bin/check_local_tomography.rs",
       "sha256": "b63a55bf70e42fe9ee0d056b2ce22102eaf7ae3bf54808c35c8a75ca705c460b"
     },
     {
-      "path": "code/rust/checks/checks_g04/src/bin/check_natural_section_holonomy_census.rs",
+      "path": "code/rust/checks/checks_g04/bin/check_natural_section_holonomy_census.rs",
       "sha256": "58e641089c310afa3b7a765d17f88cc9645977078ab4561d4648d031931fff2b"
     },
     {
-      "path": "code/rust/checks/checks_g04/src/bin/check_obstruction_readings_census.rs",
+      "path": "code/rust/checks/checks_g04/bin/check_obstruction_readings_census.rs",
       "sha256": "df75d2530c31029297239387c9add7f97baff3dacc09924c605bcc9b7236f408"
     },
     {
-      "path": "code/rust/checks/checks_g04/src/bin/generate_all_missing_derivation_papers.rs",
+      "path": "code/rust/checks/checks_g04/bin/generate_all_missing_derivation_papers.rs",
       "sha256": "2c85f15534e29cb2358b973981ee51cde94b9bab8e2ee9e7f4b9cd7cedf8d5a9"
     },
     {
-      "path": "code/rust/checks/checks_g04/src/bin/generate_tripartite_correspondence_audit.rs",
+      "path": "code/rust/checks/checks_g04/bin/generate_tripartite_correspondence_audit.rs",
       "sha256": "4052ad2c31ae0a1dc39e91fe4e7a14c472d5a8fd84d1268ab86d08c95574e16f"
     },
     {
-      "path": "code/rust/checks/checks_g04/src/bin/generate_wdp_derivation_papers.rs",
+      "path": "code/rust/checks/checks_g04/bin/generate_wdp_derivation_papers.rs",
       "sha256": "d48a1fad3140d52477c70a0fb02854b403e23f3d7066751fb951e5c983cdda84"
     },
     {
-      "path": "code/rust/checks/checks_g04/src/bin/generate_wdp_wave2_derivation_papers.rs",
+      "path": "code/rust/checks/checks_g04/bin/generate_wdp_wave2_derivation_papers.rs",
       "sha256": "ccf6459b0716333fc328bec872afe4fe280041a9d135e45a54d3b444f7f73ac7"
     },
     {
-      "path": "code/rust/checks/checks_g04/src/cli.rs",
+      "path": "code/rust/checks/checks_g04/cli.rs",
       "sha256": "76a6d5f912e7d97d20080b320650fac4d19a8dc30081c6dd43b0f517069c5bb3"
     },
     {
-      "path": "code/rust/checks/checks_g04/src/exact.rs",
+      "path": "code/rust/checks/checks_g04/exact.rs",
       "sha256": "9d20a60a4c2db4ed7ce62ada0bf17390a1bc18875086db739ad6bf38152fa0ea"
     },
     {
-      "path": "code/rust/checks/checks_g04/src/f2_degree_tower.rs",
+      "path": "code/rust/checks/checks_g04/f2_degree_tower.rs",
       "sha256": "5054b91230eea6e3ab88605a651f744e99711840037346f7b5732de013f0e180"
     },
     {
-      "path": "code/rust/checks/checks_g04/src/gamma_reconciliation.rs",
+      "path": "code/rust/checks/checks_g04/gamma_reconciliation.rs",
       "sha256": "8a4181f4a162a3f379025a3ff69e7403a9004bb07951f7d37d0991f09721904c"
     },
     {
@@ -479,19 +479,19 @@
       "sha256": "0fa6f56956882b4f154c8e373219aea917906bbe7d5af1b585cc31fece99d788"
     },
     {
-      "path": "code/rust/checks/checks_g04/src/hygiene.rs",
+      "path": "code/rust/checks/checks_g04/hygiene.rs",
       "sha256": "8845a922927f38e028c4c6635bb156f8faec14531b081c62fada502e92a2effd"
     },
     {
-      "path": "code/rust/checks/checks_g04/src/lib.rs",
+      "path": "code/rust/checks/checks_g04/lib.rs",
       "sha256": "bbb6024a605fe9d553326c4213fe5157c5a49e03fd854fd36df7c0cfae06fcaf"
     },
     {
-      "path": "code/rust/checks/checks_g04/src/local_tomography.rs",
+      "path": "code/rust/checks/checks_g04/local_tomography.rs",
       "sha256": "2af7b37979be43b0b88a2c75353788782b33e96ecf213e28cecc8318ddb766ed"
     },
     {
-      "path": "code/rust/checks/checks_g04/src/obstruction_readings.rs",
+      "path": "code/rust/checks/checks_g04/obstruction_readings.rs",
       "sha256": "2524a6125d6aff4e6682070b1b4d9663222f656fcaf5b1fbb0c6af59ab6e5ffd"
     },
     {
@@ -499,7 +499,7 @@
       "sha256": "13f8df8fa5ad061c1d31c067ca99893d75ced1657c4fd1b79e213e3574f8f7ac"
     },
     {
-      "path": "code/rust/checks/checks_g04/src/pyjson.rs",
+      "path": "code/rust/checks/checks_g04/pyjson.rs",
       "sha256": "1a2929d0ae9ebbceda479286b467fbf35016a4e1192ad335508eb861fb363fab"
     },
     {
@@ -547,63 +547,63 @@
       "sha256": "d67e5a1508654c37a4151c4ffe7731f9328cc9e4fb83ac50632c08023fd40049"
     },
     {
-      "path": "code/rust/checks/checks_g05/src/bin/audit_wdp_derivation_papers.rs",
+      "path": "code/rust/checks/checks_g05/bin/audit_wdp_derivation_papers.rs",
       "sha256": "37be92a9aa19eb63e1505e39df4ef8c9773dad01a621490f69acc2533d84418f"
     },
     {
-      "path": "code/rust/checks/checks_g05/src/bin/check_car_jordan_wigner.rs",
+      "path": "code/rust/checks/checks_g05/bin/check_car_jordan_wigner.rs",
       "sha256": "4f75b86a0d7499a397168df7fa1d5d767696a73ce56b7bb8eb7230e3adf093f4"
     },
     {
-      "path": "code/rust/checks/checks_g05/src/bin/check_claim_scope_receipts.rs",
+      "path": "code/rust/checks/checks_g05/bin/check_claim_scope_receipts.rs",
       "sha256": "57d84b91acb22d341c50ed0c1cee880b8baec4e2685e1b839e1fa492979a66be"
     },
     {
-      "path": "code/rust/checks/checks_g05/src/bin/check_cycle_balance_phi1.rs",
+      "path": "code/rust/checks/checks_g05/bin/check_cycle_balance_phi1.rs",
       "sha256": "50d5d2eb17f87911d5ac64d741d1deb8d65b3b109427f2854d9032e4e8c23657"
     },
     {
-      "path": "code/rust/checks/checks_g05/src/bin/check_drop_one_imports.rs",
+      "path": "code/rust/checks/checks_g05/bin/check_drop_one_imports.rs",
       "sha256": "eb6bf6516058b466cb063f0a0a63713a157022018aed389e7da904b7085dfd6a"
     },
     {
-      "path": "code/rust/checks/checks_g05/src/bin/check_l1_cochain_classifier.rs",
+      "path": "code/rust/checks/checks_g05/bin/check_l1_cochain_classifier.rs",
       "sha256": "35088cc1d8ad6eb9cc133a0e2f5b8f9191192cc055b8f2d5aa622deab86820a0"
     },
     {
-      "path": "code/rust/checks/checks_g05/src/bin/check_no_cloning_storage.rs",
+      "path": "code/rust/checks/checks_g05/bin/check_no_cloning_storage.rs",
       "sha256": "19c11b1e149ccd4ceea256307880be0dbd454dc1adc1de2084f7a197f0d8739e"
     },
     {
-      "path": "code/rust/checks/checks_g05/src/bin/check_relative_holonomy_bridge.rs",
+      "path": "code/rust/checks/checks_g05/bin/check_relative_holonomy_bridge.rs",
       "sha256": "f335ce1d1509369ecdcd44daef182a20b2950d35eba246ed72abb44010704e7b"
     },
     {
-      "path": "code/rust/checks/checks_g05/src/bin/check_relative_phase_witness.rs",
+      "path": "code/rust/checks/checks_g05/bin/check_relative_phase_witness.rs",
       "sha256": "49eeea51cbb02a25747ce87ea00ec82bbd8d8e289290812d5eba63b167480c7b"
     },
     {
-      "path": "code/rust/checks/checks_g05/src/bin/check_sharp_observer_census.rs",
+      "path": "code/rust/checks/checks_g05/bin/check_sharp_observer_census.rs",
       "sha256": "ba5e86b665e2e2fea934d1867306af1fbca346084b0222227fb7da23afcd8706"
     },
     {
-      "path": "code/rust/checks/checks_g05/src/bin/check_snf_certificates.rs",
+      "path": "code/rust/checks/checks_g05/bin/check_snf_certificates.rs",
       "sha256": "b45528b5368498b60c477c1be000b10927c5074d126b1df8d42d678bfacd8143"
     },
     {
-      "path": "code/rust/checks/checks_g05/src/bin/check_tsirelson_sos.rs",
+      "path": "code/rust/checks/checks_g05/bin/check_tsirelson_sos.rs",
       "sha256": "eef2b68fd312e88a5dd3649bb6a96969c204be5b167f629d7673ba145f423934"
     },
     {
-      "path": "code/rust/checks/checks_g05/src/bin/generate_test_gap_catalog.rs",
+      "path": "code/rust/checks/checks_g05/bin/generate_test_gap_catalog.rs",
       "sha256": "e7f29ec2e3dbfb45ba6d3aecf1cd0bb57b9cea13f11071893828d3c918a74560"
     },
     {
-      "path": "code/rust/checks/checks_g05/src/bin/migrate_papers_to_rust.rs",
+      "path": "code/rust/checks/checks_g05/bin/migrate_papers_to_rust.rs",
       "sha256": "22389ed99f47a113f2638627dc2237057d12ee5fe18e1f49e8e6ce853baf92c2"
     },
     {
-      "path": "code/rust/checks/checks_g05/src/car_jordan_wigner.rs",
+      "path": "code/rust/checks/checks_g05/car_jordan_wigner.rs",
       "sha256": "03ec9b194583a9461d12b82644e010ab42a2e7c14351107ea4e69cd08899663d"
     },
     {
@@ -611,51 +611,51 @@
       "sha256": "064715c4c501ba2afd96e28bfadc7a3b55b56cea4ed176ff01d8b2a94175f5f7"
     },
     {
-      "path": "code/rust/checks/checks_g05/src/cycle_balance_phi1.rs",
+      "path": "code/rust/checks/checks_g05/cycle_balance_phi1.rs",
       "sha256": "aa983505bd1c92c99aeffcfe669d22bc4973f615c32425a7196e4f6c1826cdc6"
     },
     {
-      "path": "code/rust/checks/checks_g05/src/drop_one_imports.rs",
+      "path": "code/rust/checks/checks_g05/drop_one_imports.rs",
       "sha256": "7bafebd46484c18b45cdf0b938b7aae85a201dc5813da5c3db157422fc3cf73f"
     },
     {
-      "path": "code/rust/checks/checks_g05/src/gauss.rs",
+      "path": "code/rust/checks/checks_g05/gauss.rs",
       "sha256": "24929a260403ed2e3821d93d1f306d29eb5a5488700e95f7ae2d5ca5203113e7"
     },
     {
-      "path": "code/rust/checks/checks_g05/src/jsonw.rs",
+      "path": "code/rust/checks/checks_g05/jsonw.rs",
       "sha256": "adb7bac0e430e8607997c5c254931fb6fd1f2b6477f6285857e3d1b661fd0156"
     },
     {
-      "path": "code/rust/checks/checks_g05/src/jsonx.rs",
+      "path": "code/rust/checks/checks_g05/jsonx.rs",
       "sha256": "f4b2323c3fb57be17e5ec287b47fe43e06472b91b2e643fae04fedcc0c70019d"
     },
     {
-      "path": "code/rust/checks/checks_g05/src/l1_cochain_classifier.rs",
+      "path": "code/rust/checks/checks_g05/l1_cochain_classifier.rs",
       "sha256": "265bb6aba738d2509675b591027d197a44f192c0d599a9a3aa719b4e5406493f"
     },
     {
-      "path": "code/rust/checks/checks_g05/src/lib.rs",
+      "path": "code/rust/checks/checks_g05/lib.rs",
       "sha256": "7509a87be2e2b4d67472618bc85a90146d59f3ab5079853f3991fe959084a791"
     },
     {
-      "path": "code/rust/checks/checks_g05/src/no_cloning_storage.rs",
+      "path": "code/rust/checks/checks_g05/no_cloning_storage.rs",
       "sha256": "96a1a172defa3e7702cb1e372ba8f88efa10ac4b88f8d8b8cde6fec4bda29716"
     },
     {
-      "path": "code/rust/checks/checks_g05/src/relative_holonomy_bridge.rs",
+      "path": "code/rust/checks/checks_g05/relative_holonomy_bridge.rs",
       "sha256": "f7564eee91203499b854a23912e0660722f172ad68ef03ac779479fd0579c865"
     },
     {
-      "path": "code/rust/checks/checks_g05/src/relative_phase_witness.rs",
+      "path": "code/rust/checks/checks_g05/relative_phase_witness.rs",
       "sha256": "9e37c54306a0869a7078c5de57a3451006e6927936693bdae086a971118fb7ec"
     },
     {
-      "path": "code/rust/checks/checks_g05/src/sharp_observer_census.rs",
+      "path": "code/rust/checks/checks_g05/sharp_observer_census.rs",
       "sha256": "759d796c3caeb7a705ec5421d0a4cf42d1bc45913c4e2fb115db3568b427876f"
     },
     {
-      "path": "code/rust/checks/checks_g05/src/snf_certificates.rs",
+      "path": "code/rust/checks/checks_g05/snf_certificates.rs",
       "sha256": "b1dab95662c56ce338e7a8e43f8aec8d334f38310b743e2424c0a124a1d2b0d1"
     },
     {
@@ -663,7 +663,7 @@
       "sha256": "c923afe1409b3427079cb41fc3a8e08fa643c748c41314f525f8527de63ffa82"
     },
     {
-      "path": "code/rust/checks/checks_g05/src/tsirelson_sos.rs",
+      "path": "code/rust/checks/checks_g05/tsirelson_sos.rs",
       "sha256": "6ffb79f73f660a741083b1a62f9b3eec27c46a4797332d01a38cbd555970c3ba"
     },
     {
@@ -735,75 +735,75 @@
       "sha256": "f3272131ca9280a9298e06c30c78855c43538bfee30cefc4997e5a6b8d8d4a54"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/acquisition_minimax.rs",
+      "path": "code/rust/checks/checks_g06/acquisition_minimax.rs",
       "sha256": "fe94a8f7ed7269aea2ddeb3b0c0dce7472e0866a68a28c2d2a3b27ffe88cf006"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/beginning.rs",
+      "path": "code/rust/checks/checks_g06/beginning.rs",
       "sha256": "203ed08b7a8e823280f40de631a33ada96233a98eff73dae717bc3381c5b5141"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/bin/check_acquisition_minimax.rs",
+      "path": "code/rust/checks/checks_g06/bin/check_acquisition_minimax.rs",
       "sha256": "d9435d771954c7540127791d27996517e71df0b55d10741f36ccdb8587dddee5"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/bin/check_beginning.rs",
+      "path": "code/rust/checks/checks_g06/bin/check_beginning.rs",
       "sha256": "3c1f8a98d3ffb3b14014953b299b00a53f1f1e60cf09450c8166ecc82f5dbee9"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/bin/check_dossier_homology.rs",
+      "path": "code/rust/checks/checks_g06/bin/check_dossier_homology.rs",
       "sha256": "1f13909a319cb7c34e573b2ad34b2fb581aeed9c233b6d90832b73b5fcd8fe82"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/bin/check_exchange_sign_index.rs",
+      "path": "code/rust/checks/checks_g06/bin/check_exchange_sign_index.rs",
       "sha256": "bab53d97158c470b98bf0842034692c65ae7a86387d19b3cd11d7709f2bd8bd6"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/bin/check_gate_mutation_controls.rs",
+      "path": "code/rust/checks/checks_g06/bin/check_gate_mutation_controls.rs",
       "sha256": "25fdff04967f2a86002e73cddcd8b76f2aec52e87ab1d711b865c845ab4f73b2"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/bin/check_history_depth_selection.rs",
+      "path": "code/rust/checks/checks_g06/bin/check_history_depth_selection.rs",
       "sha256": "d5b907c1e763f38f911af2374b546039c120ac32cb095858bfa8898f80f6690b"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/bin/check_omega_codex_seam.rs",
+      "path": "code/rust/checks/checks_g06/bin/check_omega_codex_seam.rs",
       "sha256": "e14b1b6735494ca539d539fbcaf0a0a34d75f9b26046f9498ad126dc4fc927a0"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/bin/check_pair_excess_counts.rs",
+      "path": "code/rust/checks/checks_g06/bin/check_pair_excess_counts.rs",
       "sha256": "2faeb4dfc7debcc3e259bf925b32492ffeed3fee21fed9480aa0d41050627ccb"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/bin/check_regge_rational_turn.rs",
+      "path": "code/rust/checks/checks_g06/bin/check_regge_rational_turn.rs",
       "sha256": "4351306a2fd27c3c48365589cd2d2c1231453a883a3473f11e5c55f54b8d1867"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/bin/check_shadow_descent.rs",
+      "path": "code/rust/checks/checks_g06/bin/check_shadow_descent.rs",
       "sha256": "268e12726546b6e7ba86a328f2cd777bded246c99a2653d3d46f90fe04d1c086"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/bin/check_signature_census.rs",
+      "path": "code/rust/checks/checks_g06/bin/check_signature_census.rs",
       "sha256": "36ee50f2a552ff7ef10f53381cafaba5308cf92750d75f1b163f646439144150"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/bin/check_tree_dominant_chord.rs",
+      "path": "code/rust/checks/checks_g06/bin/check_tree_dominant_chord.rs",
       "sha256": "29e67c40004987c13fdae80659efa4f03122d175f266d9098c6676935513792b"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/bin/check_two_relation_counts.rs",
+      "path": "code/rust/checks/checks_g06/bin/check_two_relation_counts.rs",
       "sha256": "21830d7e6a3338175b538666433488ad2ddf4a6cbeaab734c66c12a82f45cae1"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/bin/ci_entry.rs",
+      "path": "code/rust/checks/checks_g06/bin/ci_entry.rs",
       "sha256": "5db813dd4b4a91bd92671956f2efb7d9d115dcf518eaf48a49fb774fbd6560d9"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/bin/profile_preorder_and_generator_models.rs",
+      "path": "code/rust/checks/checks_g06/bin/profile_preorder_and_generator_models.rs",
       "sha256": "6f3ecb4fc73f80b1c9b02c03c3a3106fcc40507f75b2ca9a6a163ffcb3d71fa4"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/ci_entry.rs",
+      "path": "code/rust/checks/checks_g06/ci_entry.rs",
       "sha256": "e9e5e2a895ca15935c58c0f931e421c5e93a0a7bb8e4194f7a80936f2b9bfc08"
     },
     {
@@ -811,7 +811,7 @@
       "sha256": "5afeddcf9e147484f5173c7a016b50daee12e41374cdc1a14bc4e9d931ccbf67"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/exchange_sign_index.rs",
+      "path": "code/rust/checks/checks_g06/exchange_sign_index.rs",
       "sha256": "6ce213df7124517186a5894abddc5ae2867a47782ee777e35c4adfdade6b5547"
     },
     {
@@ -823,51 +823,51 @@
       "sha256": "b70c3482092453e413ddaf64b231dcf48772eb458db811a4e6daca255987e170"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/gate_mutation_controls/support.rs",
+      "path": "code/rust/checks/checks_g06/gate_mutation_controls/support.rs",
       "sha256": "873931ab2250deca076eb4f6445fa96586f1298371b1d9d6934001efeb57161a"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/history_depth_selection.rs",
+      "path": "code/rust/checks/checks_g06/history_depth_selection.rs",
       "sha256": "7ed8e032ea3e388f910a26b0a47c75025c8bd128e7acc6e6548239a36133e3dc"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/lib.rs",
+      "path": "code/rust/checks/checks_g06/lib.rs",
       "sha256": "76517180578045e0f17ffb147a832343ad142b9929cd8d418729e37ff0b3b14d"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/omega_codex_seam.rs",
+      "path": "code/rust/checks/checks_g06/omega_codex_seam.rs",
       "sha256": "3478385351614e6b983310ec1d5cf25770b67fcd2b6058f8ebb0e6d0c6b5fa31"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/pair_excess_counts.rs",
+      "path": "code/rust/checks/checks_g06/pair_excess_counts.rs",
       "sha256": "7565ad4e2dccd7a24524f5d37a52c41f75ba7e9e86cd0173d41027a4c3233307"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/profile_preorder.rs",
+      "path": "code/rust/checks/checks_g06/profile_preorder.rs",
       "sha256": "b775a75568a9889570465804a23533c13355c91886b4877cc3818528d89bc1f4"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/pyjson.rs",
+      "path": "code/rust/checks/checks_g06/pyjson.rs",
       "sha256": "57f1e9a3df79f5b0a7318e5f5ca7a76a5ed7493a0ce61beb106c0a92a53e799f"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/regge_rational_turn.rs",
+      "path": "code/rust/checks/checks_g06/regge_rational_turn.rs",
       "sha256": "6a9b60101791325b99d72cc4edfc1cc21547e8cf2c5cc49b628fa75b47eac296"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/shadow_descent.rs",
+      "path": "code/rust/checks/checks_g06/shadow_descent.rs",
       "sha256": "6460c1da9d61a93472ff33a1cc6c1305d475917072cf6ebb9a1cf6e3c1ca660b"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/signature_census.rs",
+      "path": "code/rust/checks/checks_g06/signature_census.rs",
       "sha256": "4f53f17fea643f91755afbed64ea1387d452db6b12b3e46cf2dabaa1cd8f4799"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/tree_dominant_chord.rs",
+      "path": "code/rust/checks/checks_g06/tree_dominant_chord.rs",
       "sha256": "cb73f1505fd2746125f26868f4ce42ae8ce39c8d0fbb10457cbff6d912a1edf2"
     },
     {
-      "path": "code/rust/checks/checks_g06/src/two_relation_counts.rs",
+      "path": "code/rust/checks/checks_g06/two_relation_counts.rs",
       "sha256": "4c73cdcaddf916c563b4cb9597cceba74ff24bcb758a2f5270046eaf5a411f83"
     },
     {
@@ -939,83 +939,83 @@
       "sha256": "77e281c494b90fa800331ef680ca1ca841201f5d2f70d9b8b247e8f95dfadf09"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/bin/bench_behavioral_quotient.rs",
+      "path": "code/rust/checks/checks_g07/bin/bench_behavioral_quotient.rs",
       "sha256": "efdc1f6e9cb1b30649ed3a770d637d7a7af804beefb619896e8e177e8bb11315"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
+      "path": "code/rust/checks/checks_g07/bin/check_admission_replay.rs",
       "sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/bin/check_cayley_menger_volume.rs",
+      "path": "code/rust/checks/checks_g07/bin/check_cayley_menger_volume.rs",
       "sha256": "d17fc6ee005007e46054d0e025197c1555d52acfd00cb5de236c4153f038dee9"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/bin/check_certificate_refusal.rs",
+      "path": "code/rust/checks/checks_g07/bin/check_certificate_refusal.rs",
       "sha256": "0fe28b764f5463570db83bd40b1c5a89341c2da07923cf11cf5927f0dc484942"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/bin/check_complexity_small_instances.rs",
+      "path": "code/rust/checks/checks_g07/bin/check_complexity_small_instances.rs",
       "sha256": "65d21a407218ed0924894a23c1e501a39139af91886551a9bfcbca847c2ed5b5"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/bin/check_discrete_fisher.rs",
+      "path": "code/rust/checks/checks_g07/bin/check_discrete_fisher.rs",
       "sha256": "3a9383d2e6cd05b490f06357bef8eb3b81a7a0376074908652b4ceb9c4608d87"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/bin/check_environment_axiom_census.rs",
+      "path": "code/rust/checks/checks_g07/bin/check_environment_axiom_census.rs",
       "sha256": "fb6661a611b5dcd3c8f37737bc5a8affbf2757d2e566a1cd619cc11400ebb93f"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/bin/check_fixed_basis_fit.rs",
+      "path": "code/rust/checks/checks_g07/bin/check_fixed_basis_fit.rs",
       "sha256": "c3dbbd93647a6d8bd126d3c302c0291d801f1c62b40d90f8db611aeada26a3b6"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/bin/check_identification_undo_census.rs",
+      "path": "code/rust/checks/checks_g07/bin/check_identification_undo_census.rs",
       "sha256": "a96b531bdb37ae46509564f1f63fd1cdabbfb25389d4a395e019866031fa6469"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/bin/check_leibnizian_graph.rs",
+      "path": "code/rust/checks/checks_g07/bin/check_leibnizian_graph.rs",
       "sha256": "dfa5774d4eb6f24cdc1e210df0dd9d8d3df55a0adfa30bd40edac9a071959343"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/bin/check_minimum_hitting_set_retraction.rs",
+      "path": "code/rust/checks/checks_g07/bin/check_minimum_hitting_set_retraction.rs",
       "sha256": "88d0c135dafea07d1428e451bbf82446a4549699235011865f77f2d783841186"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/bin/check_orbit_periodicity_census.rs",
+      "path": "code/rust/checks/checks_g07/bin/check_orbit_periodicity_census.rs",
       "sha256": "0039b3b5cd5cdf75a5d051c874ec320573500b6b2ffa6fb0991a4e22bfa1d272"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/bin/check_pointing_floor.rs",
+      "path": "code/rust/checks/checks_g07/bin/check_pointing_floor.rs",
       "sha256": "e523551152be0f6f054acff3a685200c86ac508866da419d1addd93199e048d6"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/bin/check_probe_acquisition_census.rs",
+      "path": "code/rust/checks/checks_g07/bin/check_probe_acquisition_census.rs",
       "sha256": "e47df5d4a7de1834f30e15aa51098916c37a14e8bfb96ecd69956a6a0405abd2"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/bin/check_record_reading_lift.rs",
+      "path": "code/rust/checks/checks_g07/bin/check_record_reading_lift.rs",
       "sha256": "44113f203cf8542d74ce0d437b8c4a27c2bd93e607d9d83a3b359e510e65c9c2"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/bin/check_source_coding.rs",
+      "path": "code/rust/checks/checks_g07/bin/check_source_coding.rs",
       "sha256": "ca560547819bc37d004d66f454ed672b9a64eb46212a105706b682594f5e4039"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/bin/check_spanning_forest_phi1.rs",
+      "path": "code/rust/checks/checks_g07/bin/check_spanning_forest_phi1.rs",
       "sha256": "c6b24491588fc9351495b9a3f45fc954481f845aedeb2e0778cfc88715234167"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/bin/check_succession_naturals.rs",
+      "path": "code/rust/checks/checks_g07/bin/check_succession_naturals.rs",
       "sha256": "109813baa491093ccabd2ddd8f56159b49f40d17b88a07513173b7e5d5d66c56"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/bin/gated_execution.rs",
+      "path": "code/rust/checks/checks_g07/bin/gated_execution.rs",
       "sha256": "b65053d0d4f8b1b1c1935dcb954671c8a948f48e8bcde4d75fce3844fe2d42dc"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/bin/select_checks.rs",
+      "path": "code/rust/checks/checks_g07/bin/select_checks.rs",
       "sha256": "15821da0cd07bdc3360ab70a09424f99ff41c5f202825c54a885678ada17f549"
     },
     {
@@ -1023,19 +1023,19 @@
       "sha256": "92b508013f87fd1c5318cd621c30a750634ca630f095bf9c9d1ccf5da59c2ad1"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/check_cayley_menger_volume.rs",
+      "path": "code/rust/checks/checks_g07/check_cayley_menger_volume.rs",
       "sha256": "5a24506e96ae820b6f2ec10ae0f4245857cf1479940f4f14007e2a6aa40d8566"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/check_certificate_refusal.rs",
+      "path": "code/rust/checks/checks_g07/check_certificate_refusal.rs",
       "sha256": "f81c3866ebb721cd2e56bab252add8cc2c9a190131adfb20c53325864175196b"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/check_complexity_small_instances.rs",
+      "path": "code/rust/checks/checks_g07/check_complexity_small_instances.rs",
       "sha256": "04d715fe8bdabdd6d567ac4eb20a56b3640d1385e5c86ca3485d509a4cde2996"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/check_discrete_fisher.rs",
+      "path": "code/rust/checks/checks_g07/check_discrete_fisher.rs",
       "sha256": "5d203ed824865817311aba0fbc5d0b2295fa2717f8774b50cec2304ce30d793a"
     },
     {
@@ -1043,47 +1043,47 @@
       "sha256": "218f9f51a2eda95b26580cc4234c9ee95e18a06c949d8812784697f01d949ab8"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/check_fixed_basis_fit.rs",
+      "path": "code/rust/checks/checks_g07/check_fixed_basis_fit.rs",
       "sha256": "dbe35ef2a8e1e529cec06da721d68245fcabc3f51e6ddf0c4e92c5083fce6dc2"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/check_identification_undo_census.rs",
+      "path": "code/rust/checks/checks_g07/check_identification_undo_census.rs",
       "sha256": "0616c72dda696479187da32867a00a2c218c6dff363a64a8816259963380f3b0"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/check_leibnizian_graph.rs",
+      "path": "code/rust/checks/checks_g07/check_leibnizian_graph.rs",
       "sha256": "749e72adf21717aa93104fee552d67cd221c3a0ea913c3511e0aeb0c8bc5b505"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/check_minimum_hitting_set_retraction.rs",
+      "path": "code/rust/checks/checks_g07/check_minimum_hitting_set_retraction.rs",
       "sha256": "52ff26e38f8d38716a1f7d9962937b096397818b48e2a5512707fee8790cd721"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/check_orbit_periodicity_census.rs",
+      "path": "code/rust/checks/checks_g07/check_orbit_periodicity_census.rs",
       "sha256": "d7e7f6d1c3fb3ddf773d1d6c557e72aba25360681402d1d1ec03477019749a19"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/check_pointing_floor.rs",
+      "path": "code/rust/checks/checks_g07/check_pointing_floor.rs",
       "sha256": "9cb0fcddc44abd114103c2145fcc13619f0e5fd58181f6d5eadb51dcbca6750d"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/check_probe_acquisition_census.rs",
+      "path": "code/rust/checks/checks_g07/check_probe_acquisition_census.rs",
       "sha256": "0109309cf9b68274ca38336d124f959d07d02d3ba159184e5d709fe069956dea"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/check_record_reading_lift.rs",
+      "path": "code/rust/checks/checks_g07/check_record_reading_lift.rs",
       "sha256": "2ae64faebcf14608825dd0d40db6ea64f75d70f5bd6512deb80e44e03731afb8"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/check_source_coding.rs",
+      "path": "code/rust/checks/checks_g07/check_source_coding.rs",
       "sha256": "a80cafdb58e17c7fbbf21515d01a198bba7c18e1d731a50d1c295df71010b7b3"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/check_spanning_forest_phi1.rs",
+      "path": "code/rust/checks/checks_g07/check_spanning_forest_phi1.rs",
       "sha256": "65c44fcb99cd87db3e11abcc2823f515c14a1f26886c6796120adf72d1de3e84"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/check_succession_naturals.rs",
+      "path": "code/rust/checks/checks_g07/check_succession_naturals.rs",
       "sha256": "7fd2f261ddc5ef9d9dab63d7a5fed42e24c275c47a88a340fcf10e11d51187e0"
     },
     {
@@ -1091,19 +1091,19 @@
       "sha256": "da15cd6b19ff803b1e42285bb5c5bd48b3e3309cc8b8cf58d851727aecacd705"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/lean_mutation.rs",
+      "path": "code/rust/checks/checks_g07/lean_mutation.rs",
       "sha256": "2ac3d4a7a1a43092d3558b812564141670f8008c4148aacad4a8fd1afb4271e7"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/lib.rs",
+      "path": "code/rust/checks/checks_g07/lib.rs",
       "sha256": "212e905cf9d02c9072763a7a05e0d31188a673454a71c323fffd0f9de8941740"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/pyjson.rs",
+      "path": "code/rust/checks/checks_g07/pyjson.rs",
       "sha256": "a9d27b78abf13cccd14a428980e31fbe9e326823d4b6f8501c5480c23d32839d"
     },
     {
-      "path": "code/rust/checks/checks_g07/src/pyrandom.rs",
+      "path": "code/rust/checks/checks_g07/pyrandom.rs",
       "sha256": "e9480e99da9943b48e3ad0f0c3da3d42b8462a21d99b269d4f5092bc024b122c"
     },
     {
@@ -1215,63 +1215,63 @@
       "sha256": "62d2971cbd331a2b23ab98f157f9fcab1ff99129c43d1af50a7ae8964eadd0be"
     },
     {
-      "path": "code/rust/checks/checks_g08/src/bin/audit_po_derivation_papers.rs",
+      "path": "code/rust/checks/checks_g08/bin/audit_po_derivation_papers.rs",
       "sha256": "bbf5e54ebd6a03b2d0a576ee3e0de93ee9b84ae37432fe975b22790fe47d31bd"
     },
     {
-      "path": "code/rust/checks/checks_g08/src/bin/author_m5_papers.rs",
+      "path": "code/rust/checks/checks_g08/bin/author_m5_papers.rs",
       "sha256": "0b58a20fe9cc7de9178a2c3e5fca14f1cae654e2a59a4376e21b767b58bba819"
     },
     {
-      "path": "code/rust/checks/checks_g08/src/bin/check_chord_square_repair_census.rs",
+      "path": "code/rust/checks/checks_g08/bin/check_chord_square_repair_census.rs",
       "sha256": "d2fc15eacac8057799ec609df5392299ee2873679144e950c7e5c864bcaf5518"
     },
     {
-      "path": "code/rust/checks/checks_g08/src/bin/check_exchange_sign_character.rs",
+      "path": "code/rust/checks/checks_g08/bin/check_exchange_sign_character.rs",
       "sha256": "b840d8c1882968a6998a4eed93327a75c80eef1478b347f243cded3203cf3f93"
     },
     {
-      "path": "code/rust/checks/checks_g08/src/bin/check_ftc_interval_calculus.rs",
+      "path": "code/rust/checks/checks_g08/bin/check_ftc_interval_calculus.rs",
       "sha256": "e13c6ec55a600d5a447ad96a2b46276ad62e61efb97f5406ab703f02bb71fb03"
     },
     {
-      "path": "code/rust/checks/checks_g08/src/bin/check_ftc_neville_extrapolation.rs",
+      "path": "code/rust/checks/checks_g08/bin/check_ftc_neville_extrapolation.rs",
       "sha256": "16d1af1bfc135db3cb432f133964d31df27084c5153814ce4b1ccfa6ea3b7c25"
     },
     {
-      "path": "code/rust/checks/checks_g08/src/bin/check_morphism_classes.rs",
+      "path": "code/rust/checks/checks_g08/bin/check_morphism_classes.rs",
       "sha256": "0e54f453936915fc9ff03a5370ed5e3d2fd1dcc47a18dd12dfbad2babb222956"
     },
     {
-      "path": "code/rust/checks/checks_g08/src/bin/check_mutation_census.rs",
+      "path": "code/rust/checks/checks_g08/bin/check_mutation_census.rs",
       "sha256": "ae07d81796eb4641d283cdbbbe625281c584af50182a61bcf14091f407df2b7a"
     },
     {
-      "path": "code/rust/checks/checks_g08/src/bin/check_one_way_of_seeing.rs",
+      "path": "code/rust/checks/checks_g08/bin/check_one_way_of_seeing.rs",
       "sha256": "3d8c72b140eb00210ba4690133a3c95194dce5178589518787fda78a13418739"
     },
     {
-      "path": "code/rust/checks/checks_g08/src/bin/check_presentation_identity.rs",
+      "path": "code/rust/checks/checks_g08/bin/check_presentation_identity.rs",
       "sha256": "36496d1ebd55c2ce6d4dbba2b1bc9fd4018904e9c5042b92ac09e9666ad6f1a3"
     },
     {
-      "path": "code/rust/checks/checks_g08/src/bin/generate_codex_spine.rs",
+      "path": "code/rust/checks/checks_g08/bin/generate_codex_spine.rs",
       "sha256": "68c9f36c29f04d13b0a24764475f8a045d4b1d53090eab98e0851ea61810d5fe"
     },
     {
-      "path": "code/rust/checks/checks_g08/src/bin/register_wave2_dag_nodes.rs",
+      "path": "code/rust/checks/checks_g08/bin/register_wave2_dag_nodes.rs",
       "sha256": "54a617ba07d08aa1a5d7315dc3e8eed8834d4c033ed4240069379561491282c0"
     },
     {
-      "path": "code/rust/checks/checks_g08/src/bin/verify_genesis_record.rs",
+      "path": "code/rust/checks/checks_g08/bin/verify_genesis_record.rs",
       "sha256": "531889a4b5d55b09d08ff585cbaf639a62fead69956c98d1279667891122b24c"
     },
     {
-      "path": "code/rust/checks/checks_g08/src/chord_square.rs",
+      "path": "code/rust/checks/checks_g08/chord_square.rs",
       "sha256": "a35e13adc04539eb51191d26bba1979f3ade17abbd5ee5c28074c48a5ba43a6b"
     },
     {
-      "path": "code/rust/checks/checks_g08/src/codex_spine.rs",
+      "path": "code/rust/checks/checks_g08/codex_spine.rs",
       "sha256": "cd7edfeef367cca7d00aaa7ea429ce33f049338087f8f09f5d33dca561b406de"
     },
     {
@@ -1279,15 +1279,15 @@
       "sha256": "3db15123e45a7ad417be610f1c1cf3516ec598da203ae9946b73b6beaeef5aef"
     },
     {
-      "path": "code/rust/checks/checks_g08/src/exchange_sign.rs",
+      "path": "code/rust/checks/checks_g08/exchange_sign.rs",
       "sha256": "f1098db36b5045ad7eb754765035cb4bc94a2400d9d1aab209f8484e97e3f51a"
     },
     {
-      "path": "code/rust/checks/checks_g08/src/frontmatter.rs",
+      "path": "code/rust/checks/checks_g08/frontmatter.rs",
       "sha256": "79440f54f0cbfebe56fc7ed21b989b71c3820c4b1eee21580945837709562fec"
     },
     {
-      "path": "code/rust/checks/checks_g08/src/ftc_interval_calculus.rs",
+      "path": "code/rust/checks/checks_g08/ftc_interval_calculus.rs",
       "sha256": "0dea6512f81ca217edda1db40f8308cf7dd5d0e4f29acfefdccaebe4372f6b4b"
     },
     {
@@ -1295,19 +1295,19 @@
       "sha256": "2ee5f6e90c69171192d4e5dd79da9d87ad3f4f8d031a3af0ff539126c752e6ae"
     },
     {
-      "path": "code/rust/checks/checks_g08/src/ftc_rational_intervals.rs",
+      "path": "code/rust/checks/checks_g08/ftc_rational_intervals.rs",
       "sha256": "cd6ee7094d6063fef55f23dd91043265dfa55c93a0f79d3213a8f91cf6a7e76a"
     },
     {
-      "path": "code/rust/checks/checks_g08/src/genesis_record.rs",
+      "path": "code/rust/checks/checks_g08/genesis_record.rs",
       "sha256": "2acef636cdb5df31ddc0fc4b6215faef73af0b42100d6ec165e71002f1f97f34"
     },
     {
-      "path": "code/rust/checks/checks_g08/src/lean_mutation.rs",
+      "path": "code/rust/checks/checks_g08/lean_mutation.rs",
       "sha256": "654f38b6117db34c35f40a3e7b86fd6831ad9f6b148646d64ddaaf55e891335f"
     },
     {
-      "path": "code/rust/checks/checks_g08/src/lib.rs",
+      "path": "code/rust/checks/checks_g08/lib.rs",
       "sha256": "7cd8907648f2113b5f8606e1cf5cb1fd45e51136b23cc3b0142a9c844de5c1e3"
     },
     {
@@ -1315,11 +1315,11 @@
       "sha256": "004663a5c535e3c4eaa2b92e3cab1696162c92cce5a20ab2b31713b9dfb7f625"
     },
     {
-      "path": "code/rust/checks/checks_g08/src/m5_template.rs",
+      "path": "code/rust/checks/checks_g08/m5_template.rs",
       "sha256": "445b53b7d6b25db7f23b6d5e3a61ac82ad71f6991b2b35399d9aa08b902d467e"
     },
     {
-      "path": "code/rust/checks/checks_g08/src/morphism_classes.rs",
+      "path": "code/rust/checks/checks_g08/morphism_classes.rs",
       "sha256": "0768191e7f081aa5fba8d95105684d09aa4f6dcd470158d7dca0bcafc479fbe6"
     },
     {
@@ -1327,27 +1327,27 @@
       "sha256": "c813bd1454e8b22cebb3aeca13998b6d6081c4f920884117fa9f591a67b1f572"
     },
     {
-      "path": "code/rust/checks/checks_g08/src/one_way_of_seeing.rs",
+      "path": "code/rust/checks/checks_g08/one_way_of_seeing.rs",
       "sha256": "2c42911cb9ad720b051d5bcdb7ebeb5285fe70e8dee5bf9d6494b880cc3d853e"
     },
     {
-      "path": "code/rust/checks/checks_g08/src/oq05_to_oq08.rs",
+      "path": "code/rust/checks/checks_g08/oq05_to_oq08.rs",
       "sha256": "bcb361f249c330b9eb8e525f50796cc949fbd2d6cc91248969e67aa72e17fc3a"
     },
     {
-      "path": "code/rust/checks/checks_g08/src/po_papers.rs",
+      "path": "code/rust/checks/checks_g08/po_papers.rs",
       "sha256": "5c9312335b3534318956f41347e4cc409eaf2c8aba94d7f017fb0e169fc57f5f"
     },
     {
-      "path": "code/rust/checks/checks_g08/src/presentation_identity_census.rs",
+      "path": "code/rust/checks/checks_g08/presentation_identity_census.rs",
       "sha256": "037af04f5df9be83325b1fcd548c332629442f23579f85e64c04a6609d0cdecf"
     },
     {
-      "path": "code/rust/checks/checks_g08/src/proc.rs",
+      "path": "code/rust/checks/checks_g08/proc.rs",
       "sha256": "1e49e7649b914d63e2aa5c2b14ab75c59e7c810918a3ee907b7f8c6cf9e0e284"
     },
     {
-      "path": "code/rust/checks/checks_g08/src/pyjson.rs",
+      "path": "code/rust/checks/checks_g08/pyjson.rs",
       "sha256": "064c8c86e78058952c61e0c37f9e2688d4f2b305feff0c9e79735d461b7b2901"
     },
     {
@@ -1543,27 +1543,27 @@
       "sha256": "a9f7e2988f6e7777682272b69f9bd0b1a6348e9557fc97e5d8b09ff9b46d5cd3"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/activation_density.rs",
+      "path": "code/rust/checks/checks_g09/activation_density.rs",
       "sha256": "2358d642c937922fb82ff894f8120d845106575d1d2c5d560fa8fc7f869f0c9c"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/activation_foc.rs",
+      "path": "code/rust/checks/checks_g09/activation_foc.rs",
       "sha256": "cec8af5d5ae16fc31591f6583694ba3bfd1b429fa85f6d98f881a37b313b83c3"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/admission_replay_checks.rs",
+      "path": "code/rust/checks/checks_g09/admission_replay_checks.rs",
       "sha256": "a2f6a22cee704055eb7bc85740d064ebdb3a8e6497fbae55781e5ae76f4252a9"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/bin/build_registry.rs",
+      "path": "code/rust/checks/checks_g09/bin/build_registry.rs",
       "sha256": "c5b5e1fa7aec6cdce2d9ab3449a2e211e8e9232988f25e147094ccf2a3f3382c"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/bin/priced_observation_digests.rs",
+      "path": "code/rust/checks/checks_g09/bin/priced_observation_digests.rs",
       "sha256": "346b868110de30e8f91cecdfe745a17b3f32517a6eda35594ee98114e8659fac"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/bin/register_m5_dag_nodes.rs",
+      "path": "code/rust/checks/checks_g09/bin/register_m5_dag_nodes.rs",
       "sha256": "cf1a9a39cd29cbd294c66d80ebebe8a95f717c1356889b598da600daeb05d29d"
     },
     {
@@ -1571,55 +1571,55 @@
       "sha256": "0f8443c616882cc54cca7ceb0bb4ac414827b34593917f6c3d84efc3da18f6e6"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/build_registry.rs",
+      "path": "code/rust/checks/checks_g09/build_registry.rs",
       "sha256": "5900a0b70da24c58538638983bb14c7f05cb6be91749a9775ec230a6dff8ded8"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/expert_aggregation.rs",
+      "path": "code/rust/checks/checks_g09/expert_aggregation.rs",
       "sha256": "50de9c2e320bd1bac73a7e7dc4d6acca8c871c01f323101edba0163e88cf277e"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/lean_mutation.rs",
+      "path": "code/rust/checks/checks_g09/lean_mutation.rs",
       "sha256": "741c95f9d335315fab81f7c3fbb15bd72ef5b86c75712cbe5f6fdc28521ec13e"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
+      "path": "code/rust/checks/checks_g09/lggr_epk/data.rs",
       "sha256": "93ecce31223a9725f23f3a35a72565f359462ebe15182416eb4a76da96253cf6"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/lggr_epk/kernel.rs",
+      "path": "code/rust/checks/checks_g09/lggr_epk/kernel.rs",
       "sha256": "353452889e4cf556a68d09004a365228611da213dcab315a4b8ab17b438b0dc8"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
+      "path": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
       "sha256": "c50661789474b0115318306598a0b7c5c1810ee6900c80989ef50f30c0ed0d92"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/lggr_epk/mod.rs",
+      "path": "code/rust/checks/checks_g09/lggr_epk/mod.rs",
       "sha256": "eaee7ca01fb914266a59b83b74c4d27e543da380fda5785151bd935e67a59e66"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/lggr_synthetic_figures.rs",
+      "path": "code/rust/checks/checks_g09/lggr_synthetic_figures.rs",
       "sha256": "5a06bef719d42609aa49d9f4641f753378268c55e728861f71578581984db55d"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/lggr_synthetic_render.rs",
+      "path": "code/rust/checks/checks_g09/lggr_synthetic_render.rs",
       "sha256": "e96f5dcd96eea75ce56ebb0bb6860d0dfa705e9fdacb0bf9738b044187331777"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/lib.rs",
+      "path": "code/rust/checks/checks_g09/lib.rs",
       "sha256": "22863759034ff687de16231905d695f17502bd44fd50a478889de1a11ed2031f"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/priced_observation_digests.rs",
+      "path": "code/rust/checks/checks_g09/priced_observation_digests.rs",
       "sha256": "ed45dfa14d86cfb917702bcd5fa6434589c41aeeb16cd6273ab6c2d89272a5bc"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/product_of_experts.rs",
+      "path": "code/rust/checks/checks_g09/product_of_experts.rs",
       "sha256": "f90d1abfe68292418e25587d2abe57d07e8be7ab56f26f1c91ce550b2f4013c0"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/pyjson.rs",
+      "path": "code/rust/checks/checks_g09/pyjson.rs",
       "sha256": "4235b764e3608b0c16feee34a2b252c8ccc35676acb692a8dd2555c8aa0a870b"
     },
     {
@@ -1627,7 +1627,7 @@
       "sha256": "5071921eeade6ae83bb16f941a1daaf7573bb092963b9bc2203d88ce5d897f75"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/textscan.rs",
+      "path": "code/rust/checks/checks_g09/textscan.rs",
       "sha256": "4f53992bdb0bf74032cc6be89a64c0168276ce7468b39470df9ca6502dfdd367"
     },
     {
@@ -2115,35 +2115,35 @@
       "sha256": "e43b9f8e838a53ce9fe7695fa9e6241e3648cc7208d589ad3ec8be9b808dcb76"
     },
     {
-      "path": "code/rust/checks/checks_g10/src/bin/mirror_models.rs",
+      "path": "code/rust/checks/checks_g10/bin/mirror_models.rs",
       "sha256": "bf0c658b31117f7ac2270963cd881ae6f69c5b444d5fdec80397a28042fd8fa0"
     },
     {
-      "path": "code/rust/checks/checks_g10/src/bin/zero_equivalence_models.rs",
+      "path": "code/rust/checks/checks_g10/bin/zero_equivalence_models.rs",
       "sha256": "ed15de4a10eb97719e10f2107072ed646080bbb4668b72d8d0813e76a0b29d34"
     },
     {
-      "path": "code/rust/checks/checks_g10/src/lib.rs",
+      "path": "code/rust/checks/checks_g10/lib.rs",
       "sha256": "5e6eae57f49aba8fbee9217749fa24c8217cb33b5abb02692c7dacec658f4874"
     },
     {
-      "path": "code/rust/checks/checks_g10/src/mirror_models.rs",
+      "path": "code/rust/checks/checks_g10/mirror_models.rs",
       "sha256": "27c5c1ccc8c0a88c3798f761a561835c7456f9b949ccaf518d9d5f18e4235a17"
     },
     {
-      "path": "code/rust/checks/checks_g10/src/mutations.rs",
+      "path": "code/rust/checks/checks_g10/mutations.rs",
       "sha256": "9ef54002331f6ad822b7d621d8f96529a07c96df97b1c478f9a2ce7d0bfb3e1c"
     },
     {
-      "path": "code/rust/checks/checks_g10/src/oq05_regime4.rs",
+      "path": "code/rust/checks/checks_g10/oq05_regime4.rs",
       "sha256": "aa55fb36988eff8023a616617c5004ca97986afad007e5f5a3dd56c53f0d6d6a"
     },
     {
-      "path": "code/rust/checks/checks_g10/src/pyjson.rs",
+      "path": "code/rust/checks/checks_g10/pyjson.rs",
       "sha256": "6ec7c7818a16da81818578a723dcc287fe8715fcae32efd3d97e82314d70ee31"
     },
     {
-      "path": "code/rust/checks/checks_g10/src/zero_equivalence_models.rs",
+      "path": "code/rust/checks/checks_g10/zero_equivalence_models.rs",
       "sha256": "9f8add30b571b4fcb3404c8560ebfe80a02f53ab4eb3051ca12718022a3c1538"
     },
     {
@@ -2331,667 +2331,667 @@
       "sha256": "2bf0706c8b618ce4176422dd49adfdd15871557b13fd24970ac24fac0c9129d0"
     },
     {
-      "path": "code/rust/src/gauge_selection/gs000_coord_additivity.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/foundations/gauge_selection/gs000_coord_additivity.rs",
       "sha256": "8bab8cee185ae82638bd08c2e6b102375f9d02aa43a5d0d9a5611d8b988c90e0"
     },
     {
-      "path": "code/rust/src/gauge_selection/gs001_m_compatible.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/foundations/gauge_selection/gs001_m_compatible.rs",
       "sha256": "d6237367ee11bfef93c1aa472912f1f2fadb2fd17e3cd50399340a23a0de843a"
     },
     {
-      "path": "code/rust/src/gauge_selection/gs002_so_k.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/foundations/gauge_selection/gs002_so_k.rs",
       "sha256": "729706350f34eb9b56ccd57ba1f0d9b789e5308ba5d6904d3e39f0c877abf8c4"
     },
     {
-      "path": "code/rust/src/gauge_selection/gs003_observer_geometries.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/foundations/gauge_selection/gs003_observer_geometries.rs",
       "sha256": "d05a74f2cffcf5a36b46e445d5ee9ff844b23827ea8e117e970644711e13a07c"
     },
     {
-      "path": "code/rust/src/gauge_selection/mod.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/foundations/gauge_selection/mod.rs",
       "sha256": "738009032c0c7d86463d0b4c98472acab9a62713f9345b505a5444a69d4204fd"
     },
     {
-      "path": "code/rust/src/lib.rs",
+      "path": "code/rust/lib.rs",
       "sha256": "6ebe582c4ee1263cb864816e94ea1557bce298d83eac4685cb78280a4569a262"
     },
     {
-      "path": "code/rust/src/po/caqd.rs",
+      "path": "code/rust/po/caqd.rs",
       "sha256": "86f0385808ad59e0185e1ad78e44280cc9fce58027b5d748a24c0bbbb3760d89"
     },
     {
-      "path": "code/rust/src/po/core_types.rs",
+      "path": "code/rust/po/core_types.rs",
       "sha256": "35205c60101df3062eb02b6a59d1adbe8429cf165558e4414d0e20eddcdfc7b4"
     },
     {
-      "path": "code/rust/src/po/covering_edge.rs",
+      "path": "code/rust/po/covering_edge.rs",
       "sha256": "b23c043c4a092b4d40c7fdfd777398911f6ce6270fd9e3de261425104e6b8603"
     },
     {
-      "path": "code/rust/src/po/dual_certifier.rs",
+      "path": "code/rust/po/dual_certifier.rs",
       "sha256": "77a0bee5e5325feb75256f45f9af6e9887dd990bde6cb328d9348b00502f478b"
     },
     {
-      "path": "code/rust/src/po/higher_cell.rs",
+      "path": "code/rust/po/higher_cell.rs",
       "sha256": "52ade5ee9adcc98db6aba7aa3e06f871b6001b7a0d552da53cc7ecfff07e3921"
     },
     {
-      "path": "code/rust/src/po/mod.rs",
+      "path": "code/rust/po/mod.rs",
       "sha256": "1a9a003742797fc9e4eb5cbe82976b34c64cca79d16460b5cc4f85796636f298"
     },
     {
-      "path": "code/rust/src/po/receipts.rs",
+      "path": "code/rust/po/receipts.rs",
       "sha256": "4ee7e6c4c2ecc211423af53cccf0328554fbb566b1af0d53916b66d433afaa8f"
     },
     {
-      "path": "code/rust/src/po/relational_spacetime.rs",
+      "path": "code/rust/po/relational_spacetime.rs",
       "sha256": "7e0f1869d536afdd2588f906256093b1104a1e09b1cc7bc5c0ef600ad71156c2"
     },
     {
-      "path": "code/rust/src/po/simplicial.rs",
+      "path": "code/rust/po/simplicial.rs",
       "sha256": "4be50012d6de513ed980af2128554457bfe5952113ff58d01e5261312148ff74"
     },
     {
-      "path": "code/rust/src/presentation/completions.rs",
+      "path": "code/rust/presentation/completions.rs",
       "sha256": "e5cbf8dbf783d3bb9b1fdc43c6577c7afa4fad75b41ef008ac015a2d9bcadad8"
     },
     {
-      "path": "code/rust/src/presentation/completions/characters.rs",
+      "path": "code/rust/presentation/completions/characters.rs",
       "sha256": "cf15dcf8edccb205d3279b0a10f0bcaffff234ad583c358bebb39997b1d28fb5"
     },
     {
-      "path": "code/rust/src/presentation/completions/component.rs",
+      "path": "code/rust/presentation/completions/component.rs",
       "sha256": "5b081e72a0bf8e99ae94406afd7fd0c4b027151f96852c74e4897dcb02ac2054"
     },
     {
-      "path": "code/rust/src/presentation/completions/constraints.rs",
+      "path": "code/rust/presentation/completions/constraints.rs",
       "sha256": "f62f8dac4a99268b47df300d47adf202d6affb590892157cc92f8f0a17dfde96"
     },
     {
-      "path": "code/rust/src/presentation/completions/dyadic.rs",
+      "path": "code/rust/presentation/completions/dyadic.rs",
       "sha256": "755b785a0fe41381e6c648c499d44a3b9308810748fa18cf3780c062a3960c93"
     },
     {
-      "path": "code/rust/src/presentation/completions/protected.rs",
+      "path": "code/rust/presentation/completions/protected.rs",
       "sha256": "a72b6037cf2933cb7dd7410fa63b77bbef5adb8bb3cd83e488737e8cc8ae12aa"
     },
     {
-      "path": "code/rust/src/presentation/mod.rs",
+      "path": "code/rust/presentation/mod.rs",
       "sha256": "2ed3c8db889b346013f4f3828157ae609ffcb5e59b860720836e65ffedbaeb2e"
     },
     {
-      "path": "code/rust/src/presentation/observers.rs",
+      "path": "code/rust/presentation/observers.rs",
       "sha256": "06627f4d5c7258e92c1728cb311ff09ad1d22c4670194f80ef1ae4341d368ce0"
     },
     {
-      "path": "code/rust/src/presentation/observers/adapters.rs",
+      "path": "code/rust/presentation/observers/adapters.rs",
       "sha256": "3b0424e9a409c885db10a3487c5a7a5710c47462704ca69dd40ca4cd5acad2f1"
     },
     {
-      "path": "code/rust/src/presentation/observers/behavioral.rs",
+      "path": "code/rust/presentation/observers/behavioral.rs",
       "sha256": "7a7c1de16f9be812f49205fbb11ca2950ca08ff006a0c35a0b24871728e29ac9"
     },
     {
-      "path": "code/rust/src/presentation/observers/faithful.rs",
+      "path": "code/rust/presentation/observers/faithful.rs",
       "sha256": "9e491ea570e5944187af98c82282f61236777373ff2af50ce5adefa714b6711d"
     },
     {
-      "path": "code/rust/src/presentation/observers/finite.rs",
+      "path": "code/rust/presentation/observers/finite.rs",
       "sha256": "689bb88f6868518118c3c3d0550d3e7fb57efbf68ca0895a4cf6af759a0c6f24"
     },
     {
-      "path": "code/rust/src/presentation/observers/genesis.rs",
+      "path": "code/rust/presentation/observers/genesis.rs",
       "sha256": "a7e3982944859c2f903f752c05054cb7b3c633d19d2ffc849e5d47d16dc958ef"
     },
     {
-      "path": "code/rust/src/presentation/observers/histories.rs",
+      "path": "code/rust/presentation/observers/histories.rs",
       "sha256": "301b0d29ff42c4ec38251d2eb2a2772410b12005856ac5b4139a5fe10bbade09"
     },
     {
-      "path": "code/rust/src/presentation/observers/kernels.rs",
+      "path": "code/rust/presentation/observers/kernels.rs",
       "sha256": "47b8495522f84b18f01269b39dc70085fa35750100b3e3fa99cd3abfc8c982b3"
     },
     {
-      "path": "code/rust/src/presentation/observers/pair_transport.rs",
+      "path": "code/rust/presentation/observers/pair_transport.rs",
       "sha256": "ffbceda9a5de6af470672cd08a69999d19fd90261a36670257be658115b0a4ae"
     },
     {
-      "path": "code/rust/src/presentation/observers/reflection.rs",
+      "path": "code/rust/presentation/observers/reflection.rs",
       "sha256": "63ba0bd43a68fef00be7d3b0aaf5f457d0636cb2b3ce2e4405848ff1dae663b7"
     },
     {
-      "path": "code/rust/src/presentation/observers/rewriting.rs",
+      "path": "code/rust/presentation/observers/rewriting.rs",
       "sha256": "c54b3cd3b525d5477491172aaef08b9f18fb10c85eb38395e73993b1d009a778"
     },
     {
-      "path": "code/rust/src/presentation/sameness.rs",
+      "path": "code/rust/presentation/sameness.rs",
       "sha256": "e2da49d14fb2742ce499b67a61dbac56cda0d22089a7c4f5ea6a301747656eb3"
     },
     {
-      "path": "code/rust/src/spine/distinction.rs",
+      "path": "code/rust/math/information_theory/distinction.rs",
       "sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830"
     },
     {
-      "path": "code/rust/src/spine/floor.rs",
+      "path": "code/rust/math/information_theory/floor.rs",
       "sha256": "65788b30b99a49f4f14ceae18b7d5b4b4ad111055503ed6bd1c6d3b2e959ea2b"
     },
     {
-      "path": "code/rust/src/spine/identity.rs",
+      "path": "code/rust/math/information_theory/identity.rs",
       "sha256": "486bca2d7cfb8106a7d46b501ae17c28ff290ac2e831b01e1bb3324e9d2da5eb"
     },
     {
-      "path": "code/rust/src/spine/information.rs",
+      "path": "code/rust/math/information_theory/information.rs",
       "sha256": "83dbc6d22ea82ca5f6d3061986ecec0da4b6162e5292ca6348935f11013706f9"
     },
     {
-      "path": "code/rust/src/spine/information/accountability.rs",
+      "path": "code/rust/math/information_theory/information/accountability.rs",
       "sha256": "decf0252e59a00e11985fc722cda87be3c3c59623ecbdd9c474de571e540f764"
     },
     {
-      "path": "code/rust/src/spine/information/action_and_path_cost.rs",
+      "path": "code/rust/math/information_theory/information/action_and_path_cost.rs",
       "sha256": "d5138b439957e72f0d7b8ed1b9afbd11b3025ec90402d09237efcdc12d3b1a8d"
     },
     {
-      "path": "code/rust/src/spine/information/adaptive_query_budget.rs",
+      "path": "code/rust/math/information_theory/information/adaptive_query_budget.rs",
       "sha256": "09e6a87d6413e8ed2b64713a865bf2cd1a473768b3ad215ae2d09ef229223c08"
     },
     {
-      "path": "code/rust/src/spine/information/adjoint_probing.rs",
+      "path": "code/rust/math/information_theory/information/adjoint_probing.rs",
       "sha256": "b6f5cc05b3fd405465ed1d85af35fb3bb2269622fed364e9af3ac2937f036750"
     },
     {
-      "path": "code/rust/src/spine/information/binary_coding.rs",
+      "path": "code/rust/math/information_theory/information/binary_coding.rs",
       "sha256": "7fab675c223bc58e64340f6773e2f302fc57d63a1af899e327ae936cf562a32a"
     },
     {
-      "path": "code/rust/src/spine/information/change_cost.rs",
+      "path": "code/rust/math/information_theory/information/change_cost.rs",
       "sha256": "bdbe15f00a6bb470deaea845bfde16e39ed4479c5464f839803e9197fe37f2e2"
     },
     {
-      "path": "code/rust/src/spine/information/circuit_counting.rs",
+      "path": "code/rust/math/information_theory/information/circuit_counting.rs",
       "sha256": "07e5567d7061c6aeebafe7f2bfd2a77c4eed802137dc6f6d65d0ba3f62c40d99"
     },
     {
-      "path": "code/rust/src/spine/information/counting_account.rs",
+      "path": "code/rust/math/information_theory/information/counting_account.rs",
       "sha256": "ef9aec8777668dd13add434edf4552acc3da0c3b0738d47cdc78cf386161bc67"
     },
     {
-      "path": "code/rust/src/spine/information/decoder_minimax.rs",
+      "path": "code/rust/math/information_theory/information/decoder_minimax.rs",
       "sha256": "c3bc366fc8faeebb9e7e5bbdf2f584659fbadf5c999873df46393d0a6ac0d1c3"
     },
     {
-      "path": "code/rust/src/spine/information/detector_and_determination.rs",
+      "path": "code/rust/math/information_theory/information/detector_and_determination.rs",
       "sha256": "c17bd739dd6387ece566d90db44dad597d84558393708bbcc477061a02cdf059"
     },
     {
-      "path": "code/rust/src/spine/information/discrete_fisher.rs",
+      "path": "code/rust/math/information_theory/information/discrete_fisher.rs",
       "sha256": "0e569dca4d3b78e2ba9bf8ecf1f4e9b5a0af3f517f1f89c6d6228b1c72d513ba"
     },
     {
-      "path": "code/rust/src/spine/information/family_knowledge.rs",
+      "path": "code/rust/math/information_theory/information/family_knowledge.rs",
       "sha256": "3e588c2024a795bd981ed2c05abd159239d0836071ac71bd05a34a1881f9c58d"
     },
     {
-      "path": "code/rust/src/spine/information/functional_classification.rs",
+      "path": "code/rust/math/information_theory/information/functional_classification.rs",
       "sha256": "578dac8544aac4f8636e9b3696c2518ddbf2c155ca5af35c7b8913a4efd08b66"
     },
     {
-      "path": "code/rust/src/spine/information/lggr_bool_key.rs",
+      "path": "code/rust/math/information_theory/information/lggr_bool_key.rs",
       "sha256": "bb87dcd42e37821abac027fc7cab2ce447b4d62ff04e3384825b166781468656"
     },
     {
-      "path": "code/rust/src/spine/information/lggr_cancellation.rs",
+      "path": "code/rust/math/information_theory/information/lggr_cancellation.rs",
       "sha256": "9abb8b58c8cadce6746077899599bfe4271b5a9e6e8493ab28f3dd84e95f241c"
     },
     {
-      "path": "code/rust/src/spine/information/lggr_carrier_kernel.rs",
+      "path": "code/rust/math/information_theory/information/lggr_carrier_kernel.rs",
       "sha256": "134b9b19defb58dd197e9f1f6b0568dcd21dcfd98ff9f09e1ae14965e63050f7"
     },
     {
-      "path": "code/rust/src/spine/information/lggr_count_gap.rs",
+      "path": "code/rust/math/information_theory/information/lggr_count_gap.rs",
       "sha256": "a57a80d57e1eca67522e8ee279e2ec30a63d9bd9e597b9ae7d5cf046525a32d0"
     },
     {
-      "path": "code/rust/src/spine/information/lggr_decomposition.rs",
+      "path": "code/rust/math/information_theory/information/lggr_decomposition.rs",
       "sha256": "af0b2959cfd55a65b14ab6ee0ac6171dbf40588c5066a5262290f4adadfbf94c"
     },
     {
-      "path": "code/rust/src/spine/information/lggr_defect_kind.rs",
+      "path": "code/rust/math/information_theory/information/lggr_defect_kind.rs",
       "sha256": "c44a0c31d88da5b308292c6557214ccdb21e09a22dcbb7cc44c91f25cd6b78f1"
     },
     {
-      "path": "code/rust/src/spine/information/lggr_defect_moments.rs",
+      "path": "code/rust/math/information_theory/information/lggr_defect_moments.rs",
       "sha256": "22685ecea56991aad3323528db5d43f5f83074d2e241b8b434258dfe4d6883fe"
     },
     {
-      "path": "code/rust/src/spine/information/lggr_diagnostic_quotient.rs",
+      "path": "code/rust/math/information_theory/information/lggr_diagnostic_quotient.rs",
       "sha256": "13f0836ad02f53e10a2ea23826db56fedb92dd6759ceb805e1346395461a366f"
     },
     {
-      "path": "code/rust/src/spine/information/lggr_evaluator_residual.rs",
+      "path": "code/rust/math/information_theory/information/lggr_evaluator_residual.rs",
       "sha256": "9fcc0abd9a3edf4f57c73ffbae120fd428e1422d329cb19457ab0d683940c45b"
     },
     {
-      "path": "code/rust/src/spine/information/lggr_five_trace.rs",
+      "path": "code/rust/math/information_theory/information/lggr_five_trace.rs",
       "sha256": "d3345648f3d68fb4662d10c8bdcd344951b9dd490e91cb620dd9454c9b8272e4"
     },
     {
-      "path": "code/rust/src/spine/information/lggr_full_residual.rs",
+      "path": "code/rust/math/information_theory/information/lggr_full_residual.rs",
       "sha256": "efa88258cc3e515cf163c310f8c01b6ec1e8d79ce1010c24a7e9c3e2a6ce0150"
     },
     {
-      "path": "code/rust/src/spine/information/lggr_global_failure.rs",
+      "path": "code/rust/math/information_theory/information/lggr_global_failure.rs",
       "sha256": "d1e462db9026981a5c7babcc8cde78cbef287a0d105b2169ee0c950b7def27f4"
     },
     {
-      "path": "code/rust/src/spine/information/lggr_kernel_composition.rs",
+      "path": "code/rust/math/information_theory/information/lggr_kernel_composition.rs",
       "sha256": "082f9d5834e2450994f78399cc2ee79002c17280c41ecdf813de16e83e00b5f1"
     },
     {
-      "path": "code/rust/src/spine/information/lggr_local_dashboard.rs",
+      "path": "code/rust/math/information_theory/information/lggr_local_dashboard.rs",
       "sha256": "0dde6b58351cd2fea6053a6ba91c0e456f2981463dfe719680c88d9cec87d7de"
     },
     {
-      "path": "code/rust/src/spine/information/lggr_local_quotient.rs",
+      "path": "code/rust/math/information_theory/information/lggr_local_quotient.rs",
       "sha256": "9f88dbaed2cc11cd256f823275e1fcc6a64eb8fe742c6bcdafc8d6ccfeccf63a"
     },
     {
-      "path": "code/rust/src/spine/information/lggr_metric_definitions.rs",
+      "path": "code/rust/math/information_theory/information/lggr_metric_definitions.rs",
       "sha256": "9895552cc7e527f78b7f98e5aa1cc718187d85d008be6eaccc1046a67c897872"
     },
     {
-      "path": "code/rust/src/spine/information/lggr_ngd_exposure.rs",
+      "path": "code/rust/math/information_theory/information/lggr_ngd_exposure.rs",
       "sha256": "e0dc8fd73b94fc9d8ea86e48ea1c0fbd899e9ab59e192ddf1ca0c1206bda9f3f"
     },
     {
-      "path": "code/rust/src/spine/information/lggr_normal_forms.rs",
+      "path": "code/rust/math/information_theory/information/lggr_normal_forms.rs",
       "sha256": "db1483dd737ea42ec484783d07aadd89e5c64b2d508b8d096fc4563a3ae6d813"
     },
     {
-      "path": "code/rust/src/spine/information/lggr_one_bit_reconstruction.rs",
+      "path": "code/rust/math/information_theory/information/lggr_one_bit_reconstruction.rs",
       "sha256": "e62162ddb878b59a9064d829524fcb184fc9c20883f2c19fc2b955fec77eb98b"
     },
     {
-      "path": "code/rust/src/spine/information/lggr_packet_insufficiency.rs",
+      "path": "code/rust/math/information_theory/information/lggr_packet_insufficiency.rs",
       "sha256": "9a0ea683f8a5c3414e70e61238ff7b483fea896ee61d6038eb2cc37cd1fb2d3c"
     },
     {
-      "path": "code/rust/src/spine/information/lggr_signed_balance.rs",
+      "path": "code/rust/math/information_theory/information/lggr_signed_balance.rs",
       "sha256": "89e2c495fcd94f73696f98975f245e9c7e130846e5b7862fff6d9f9ec46d03f3"
     },
     {
-      "path": "code/rust/src/spine/information/lggr_two_rate_dashboard.rs",
+      "path": "code/rust/math/information_theory/information/lggr_two_rate_dashboard.rs",
       "sha256": "087d8600422da6a95e3ed5b8298702a0badcae296e679d45f478255d68a3aa1c"
     },
     {
-      "path": "code/rust/src/spine/information/lggr_zero_gate.rs",
+      "path": "code/rust/math/information_theory/information/lggr_zero_gate.rs",
       "sha256": "1f2fad5e43099d80b4a2243fbff6f896608fbf12c2de7ac89115074393acad90"
     },
     {
-      "path": "code/rust/src/spine/information/local_observation.rs",
+      "path": "code/rust/math/information_theory/information/local_observation.rs",
       "sha256": "29724545d82ae62c85f5d9c9fee2cbaf5a3a7152f2899db7e5599bc197543789"
     },
     {
-      "path": "code/rust/src/spine/information/observer_coverage.rs",
+      "path": "code/rust/math/information_theory/information/observer_coverage.rs",
       "sha256": "b93d84a77a36a05846a67552079b58ee3ef83a0abcd683cbfa380caeee0493bd"
     },
     {
-      "path": "code/rust/src/spine/information/pair_scalars.rs",
+      "path": "code/rust/math/information_theory/information/pair_scalars.rs",
       "sha256": "c8a8565ab57afa63db17449571ef8266fd7e4a2c87f65ddf67ceed663d17b1fa"
     },
     {
-      "path": "code/rust/src/spine/information/phase_multiplicity.rs",
+      "path": "code/rust/math/information_theory/information/phase_multiplicity.rs",
       "sha256": "05ba5ee55c52d94194b9868cabed18b7cbbf3a5fae27c2bbba8f59d1b9df7f6a"
     },
     {
-      "path": "code/rust/src/spine/information/probe_acquisition.rs",
+      "path": "code/rust/math/information_theory/information/probe_acquisition.rs",
       "sha256": "a48a4e3010c3a7751f8b9b09d99182a2855d81891641394aebd60c07385f189c"
     },
     {
-      "path": "code/rust/src/spine/information/record_and_fill_cost.rs",
+      "path": "code/rust/math/information_theory/information/record_and_fill_cost.rs",
       "sha256": "c3d5a12e5a07be8ab1c269945286437c8443daf93921b71f31a3d6427f41b128"
     },
     {
-      "path": "code/rust/src/spine/information/recovery_two_moves.rs",
+      "path": "code/rust/math/information_theory/information/recovery_two_moves.rs",
       "sha256": "a4151908c276fffbb90ef75f38f0c7817cce606476144bf3d91a904e44a31943"
     },
     {
-      "path": "code/rust/src/spine/information/report_grounded_improvement.rs",
+      "path": "code/rust/math/information_theory/information/report_grounded_improvement.rs",
       "sha256": "1657ab8f2ef5c68697f3a580b135b40599cf7162b3fca89904c03afafc2ec51a"
     },
     {
-      "path": "code/rust/src/spine/information/representative_calibration.rs",
+      "path": "code/rust/math/information_theory/information/representative_calibration.rs",
       "sha256": "7a005bbe42cf1da4d58a395112e95ffd3c31e9154e7506677599e4fa12bba262"
     },
     {
-      "path": "code/rust/src/spine/information/side_record_minimum.rs",
+      "path": "code/rust/math/information_theory/information/side_record_minimum.rs",
       "sha256": "d53dd734d69e25403d947351d06acde9363442d2ad2a42e5b340930e5e45fec5"
     },
     {
-      "path": "code/rust/src/spine/information/source_coding.rs",
+      "path": "code/rust/math/information_theory/information/source_coding.rs",
       "sha256": "7156db211197dec69a7aec810fa9758abaca5c6ae62f83d0da908e0b57717bbd"
     },
     {
-      "path": "code/rust/src/spine/information/triangle_blindness.rs",
+      "path": "code/rust/math/information_theory/information/triangle_blindness.rs",
       "sha256": "cce56cc3c910bdf9c07a3ed64309b7650aee704acceb9dea89aa8012e1a55f70"
     },
     {
-      "path": "code/rust/src/spine/information/window_capacity.rs",
+      "path": "code/rust/math/information_theory/information/window_capacity.rs",
       "sha256": "d0c5e4b78f1ae7b899ae651ded7027f56152d9f8602dbaf2fc2694d3262ff043"
     },
     {
-      "path": "code/rust/src/spine/mod.rs",
+      "path": "code/rust/math/information_theory/mod.rs",
       "sha256": "1b764e9539c34841b54871dad875418a384cf463997cab5fea17519a1d724aa0"
     },
     {
-      "path": "code/rust/src/spine/own_language.rs",
+      "path": "code/rust/math/information_theory/own_language.rs",
       "sha256": "a6acccf0990d0c5fcfba1e44a31f581f85f1c08e8810d33a5df667ba14442c79"
     },
     {
-      "path": "code/rust/src/spine/succession.rs",
+      "path": "code/rust/math/information_theory/succession.rs",
       "sha256": "7cab66296dfd8d848c2ebae5a2a9e1cf579803bbd8005ec8fcf62509af0056f5"
     },
     {
-      "path": "code/rust/src/spine/succession/additive_reach_containment.rs",
+      "path": "code/rust/math/information_theory/succession/additive_reach_containment.rs",
       "sha256": "d8c8bd1938fcafe44610bff7aff0e3daa8d40123b29d2ad4932625fe92887a90"
     },
     {
-      "path": "code/rust/src/spine/succession/additive_tensor_completion.rs",
+      "path": "code/rust/math/information_theory/succession/additive_tensor_completion.rs",
       "sha256": "7abc1b36d47c891c586d39ae608b6c8b215bd47956dab55ca3840816fda406e4"
     },
     {
-      "path": "code/rust/src/spine/succession/cancellation.rs",
+      "path": "code/rust/math/information_theory/succession/cancellation.rs",
       "sha256": "9fc5b9ea7113ac17db011eabc850c175012b10644b990e1382a6c53b83055189"
     },
     {
-      "path": "code/rust/src/spine/succession/carrying_map.rs",
+      "path": "code/rust/math/information_theory/succession/carrying_map.rs",
       "sha256": "6047667afb5b5079f1d775e7c1387d28f421ef3aededdb093ec6a128e63437ea"
     },
     {
-      "path": "code/rust/src/spine/succession/certified_progress.rs",
+      "path": "code/rust/math/information_theory/succession/certified_progress.rs",
       "sha256": "632b8a9c40043a901006f7047f4ffcd70d9d1355476519f23b82fef95911ce40"
     },
     {
-      "path": "code/rust/src/spine/succession/demand_closure.rs",
+      "path": "code/rust/math/information_theory/succession/demand_closure.rs",
       "sha256": "5160a6320af671d9f4e8c3ad59fdab4005216f714d3eeddc1015da478bfca71e"
     },
     {
-      "path": "code/rust/src/spine/succession/finite_carrier_core.rs",
+      "path": "code/rust/math/information_theory/succession/finite_carrier_core.rs",
       "sha256": "174ac97637f0782242e2af57c3066ea36bab8360e03d177ba1a264ac3fd6113b"
     },
     {
-      "path": "code/rust/src/spine/succession/finite_distinction.rs",
+      "path": "code/rust/math/information_theory/succession/finite_distinction.rs",
       "sha256": "71bb982ba1aeefd5295c07457e2f0de32583d29c819235b0dbaf707d90290687"
     },
     {
-      "path": "code/rust/src/spine/succession/finite_process_composition.rs",
+      "path": "code/rust/math/information_theory/succession/finite_process_composition.rs",
       "sha256": "ed8df5a15c2bbc292f6c58dbd157c313934bd4b43ed5e05b381e7f37c731826e"
     },
     {
-      "path": "code/rust/src/spine/succession/generator_trace.rs",
+      "path": "code/rust/math/information_theory/succession/generator_trace.rs",
       "sha256": "e37219a756d315d8906530371826f9c2392b3cc56b0c62092d267ef29299ae48"
     },
     {
-      "path": "code/rust/src/spine/succession/history_compression.rs",
+      "path": "code/rust/math/information_theory/succession/history_compression.rs",
       "sha256": "1e776f382c9fd206fa6bfeab2e2e840106cf0a450cce2d881931fe9ad215f476"
     },
     {
-      "path": "code/rust/src/spine/succession/naturals.rs",
+      "path": "code/rust/math/information_theory/succession/naturals.rs",
       "sha256": "da95947539c354682f7ed06ff8f0c79b040bb5fd01e298dc24f2e9f17e4108fb"
     },
     {
-      "path": "code/rust/src/spine/succession/pair_quotient.rs",
+      "path": "code/rust/math/information_theory/succession/pair_quotient.rs",
       "sha256": "21ed44b7052b676b1044bb3f65dafdec049bfba679d57bc96a1c14bdba98f9a6"
     },
     {
-      "path": "code/rust/src/spine/succession/path_action.rs",
+      "path": "code/rust/math/information_theory/succession/path_action.rs",
       "sha256": "f60a6090f7301efdeefc4d1c8e5ebebd1a0915cb1836bac620d20739c4e6e3a8"
     },
     {
-      "path": "code/rust/src/spine/succession/path_sum.rs",
+      "path": "code/rust/math/information_theory/succession/path_sum.rs",
       "sha256": "8c33ce4da15d145915c002e976f705a700c70600b32f1590cda515e727e7fea8"
     },
     {
-      "path": "code/rust/src/spine/succession/prefix_endpoint.rs",
+      "path": "code/rust/math/information_theory/succession/prefix_endpoint.rs",
       "sha256": "da647e27b38df8937d1187e8e6b33783b057f6dd2c7fa92e68ac91ada52342fa"
     },
     {
-      "path": "code/rust/src/spine/succession/prefix_threads.rs",
+      "path": "code/rust/math/information_theory/succession/prefix_threads.rs",
       "sha256": "86fe4365d91ca96039601000e0dc5aa6edce273be3c39e6311eda493694b56af"
     },
     {
-      "path": "code/rust/src/spine/succession/primitive_passage.rs",
+      "path": "code/rust/math/information_theory/succession/primitive_passage.rs",
       "sha256": "392a4ac13cc96c284692978890c4a67ba4cd2a3d998447fa8aa07f478a538c13"
     },
     {
-      "path": "code/rust/src/spine/succession/quadratic_path_sum.rs",
+      "path": "code/rust/math/information_theory/succession/quadratic_path_sum.rs",
       "sha256": "13586c370ac7d77f194177867b0bf9825e4ff8b82fca6830c3325411d216a7c0"
     },
     {
-      "path": "code/rust/src/spine/succession/regime4_no_return.rs",
+      "path": "code/rust/math/information_theory/succession/regime4_no_return.rs",
       "sha256": "ef3892e88f802948391df9d030c07a047a86a393149caa0b6fe5e1f80b953c05"
     },
     {
-      "path": "code/rust/src/spine/succession/rejection_reuse.rs",
+      "path": "code/rust/math/information_theory/succession/rejection_reuse.rs",
       "sha256": "13d710a216aac6a1dbb9af254d2438242e284a8df056a5bb67e74871c2f542b1"
     },
     {
-      "path": "code/rust/src/spine/succession/relabel_noether.rs",
+      "path": "code/rust/math/information_theory/succession/relabel_noether.rs",
       "sha256": "385f68ec62e58802b542db1b1c3f9a72539fd872dfff5b34daa7ed11900b1dd3"
     },
     {
-      "path": "code/rust/src/spine/succession/relation_laws.rs",
+      "path": "code/rust/math/information_theory/succession/relation_laws.rs",
       "sha256": "7a4fbc46914fc7ff2f78b0d22ba5ea4f4f22e0bc1eec8e58ef9691dc0f7539e3"
     },
     {
-      "path": "code/rust/src/spine/succession/relational_retention.rs",
+      "path": "code/rust/math/information_theory/succession/relational_retention.rs",
       "sha256": "ec6b0abf7dd7c75f3223487c558ddccd52881d0e2a487b0443017677e7774fe8"
     },
     {
-      "path": "code/rust/src/spine/succession/retention_choices.rs",
+      "path": "code/rust/math/information_theory/succession/retention_choices.rs",
       "sha256": "b1b3383e89d3d3c76e26b0b1eb0736ba39ed903c6c0f07e0194eb12cf9e8350f"
     },
     {
-      "path": "code/rust/src/spine/succession/rung_counts.rs",
+      "path": "code/rust/math/information_theory/succession/rung_counts.rs",
       "sha256": "dda0522bc47e6a9fdc76523256fa54401bc3d99a4fe71c8ea8238ca1f350a8a4"
     },
     {
-      "path": "code/rust/src/spine/succession/semiring_lumpability.rs",
+      "path": "code/rust/math/information_theory/succession/semiring_lumpability.rs",
       "sha256": "086612704084b27f70ae4d2835ba7605ae87a00c0c10897f3eb5293e46a155f4"
     },
     {
-      "path": "code/rust/src/spine/succession/simulation_cycle.rs",
+      "path": "code/rust/math/information_theory/succession/simulation_cycle.rs",
       "sha256": "057481140817f4c3c7f8cf25472a11060409c4f55d9161ab581a3407c74c4fa1"
     },
     {
-      "path": "code/rust/src/spine/succession/sink_totalised.rs",
+      "path": "code/rust/math/information_theory/succession/sink_totalised.rs",
       "sha256": "3f2afbf94b16d10f7d46653c2d48a08a4ba76436126c8e899fe02ce6a1ad8f4b"
     },
     {
-      "path": "code/rust/src/spine/succession/succession_paths.rs",
+      "path": "code/rust/math/information_theory/succession/succession_paths.rs",
       "sha256": "fe1d86c3319ec874a47d46e2f7819a107a5fa6d41ea461107c5d9b9f7b9994f7"
     },
     {
-      "path": "code/rust/src/spine/succession/two_ness_floor.rs",
+      "path": "code/rust/math/information_theory/succession/two_ness_floor.rs",
       "sha256": "d54699f1c941b6b5d1f7d170acc63f9f29d44fe80aa0f4ccbeefea432035a465"
     },
     {
-      "path": "code/rust/src/spine/supply.rs",
+      "path": "code/rust/math/information_theory/supply.rs",
       "sha256": "21eff05124ff03f1e9f14a9ca5986ac00bfec859e675d52339f73e58271f1ac8"
     },
     {
-      "path": "code/rust/src/wdp/canonical_chapters.rs",
+      "path": "code/rust/wdp/canonical_chapters.rs",
       "sha256": "dc37e620e651bb36aafb3f7b4eb5b517d9ee5e410a7a23fb4a6d8a67123453e1"
     },
     {
-      "path": "code/rust/src/wdp/chapters/ch01_admitted_cut.rs",
+      "path": "code/rust/wdp/chapters/ch01_admitted_cut.rs",
       "sha256": "a9c155824b3c4e30c46c2534450f350fb067b6b21672af9ce5a55b867f5570d3"
     },
     {
-      "path": "code/rust/src/wdp/chapters/ch02_residuals_witness.rs",
+      "path": "code/rust/wdp/chapters/ch02_residuals_witness.rs",
       "sha256": "f47dd821093bcd989ae8583e2c24eb363524dc18bbeecd51e67bddc331e72305"
     },
     {
-      "path": "code/rust/src/wdp/chapters/ch03_symmetry_retention.rs",
+      "path": "code/rust/wdp/chapters/ch03_symmetry_retention.rs",
       "sha256": "4779c5880dd46a888e08cfd332e69dd27592cc8cb49bfb94194d921c1815a487"
     },
     {
-      "path": "code/rust/src/wdp/chapters/ch04_cochains_quotients.rs",
+      "path": "code/rust/wdp/chapters/ch04_cochains_quotients.rs",
       "sha256": "7492f168d7b156ae412a0d05ef659ec71b99dd470896c03bb5062811c577136e"
     },
     {
-      "path": "code/rust/src/wdp/chapters/ch05_quantum_carriers.rs",
+      "path": "code/rust/wdp/chapters/ch05_quantum_carriers.rs",
       "sha256": "83c16eba91037fdb1f0b466e8f3389d2591d4cf310ab46212664db84555abfa8"
     },
     {
-      "path": "code/rust/src/wdp/chapters/ch06_succession_order.rs",
+      "path": "code/rust/wdp/chapters/ch06_succession_order.rs",
       "sha256": "6e57d552599465474e60acd8549eb3677ca5de9777f7a750a0039ba85a6aa000"
     },
     {
-      "path": "code/rust/src/wdp/chapters/ch07_duration_clocks.rs",
+      "path": "code/rust/wdp/chapters/ch07_duration_clocks.rs",
       "sha256": "467d8c57944172db791add2aa97916e6c11a78c5caeaf178f10c9af32549623e"
     },
     {
-      "path": "code/rust/src/wdp/chapters/ch08_multiplicity_weight.rs",
+      "path": "code/rust/wdp/chapters/ch08_multiplicity_weight.rs",
       "sha256": "a4003bb474067c18370e4afe5bf6aed4e0a62aa06be6225cbb77764fcc3c3c89"
     },
     {
-      "path": "code/rust/src/wdp/chapters/ch09_probability_fences.rs",
+      "path": "code/rust/wdp/chapters/ch09_probability_fences.rs",
       "sha256": "d6aadca541cd57f6ca1bcc267de111dc9d1420520a2a78eb092b4bebc2cd8280"
     },
     {
-      "path": "code/rust/src/wdp/chapters/ch10_layered_observer.rs",
+      "path": "code/rust/wdp/chapters/ch10_layered_observer.rs",
       "sha256": "d905a80a143cc4ab85964260e14bd2f01e9c96a06c5e870a71ae6e7510951c12"
     },
     {
-      "path": "code/rust/src/wdp/chapters/ch11_intersubjective_descent.rs",
+      "path": "code/rust/wdp/chapters/ch11_intersubjective_descent.rs",
       "sha256": "837862c66d74716dae21d897f77a817a86de451392b3272293682759e47d7541"
     },
     {
-      "path": "code/rust/src/wdp/chapters/ch12_observation_ladder.rs",
+      "path": "code/rust/wdp/chapters/ch12_observation_ladder.rs",
       "sha256": "201cde8343426b15f45138420ca6730992b61b9b91712a8ece4b1956f6a2fbbd"
     },
     {
-      "path": "code/rust/src/wdp/chapters/ch13_measurement_extension.rs",
+      "path": "code/rust/wdp/chapters/ch13_measurement_extension.rs",
       "sha256": "530f4d33a27192c9d8b14d870d062e255f723c40a624d2ff62f44cd181a1c107"
     },
     {
-      "path": "code/rust/src/wdp/chapters/ch14_self_reference.rs",
+      "path": "code/rust/wdp/chapters/ch14_self_reference.rs",
       "sha256": "effdb6da23910ee4c4119d00fbafa74bb1e71829f09f1c4de8065a2780e75ea9"
     },
     {
-      "path": "code/rust/src/wdp/chapters/ch15_authority_isolation.rs",
+      "path": "code/rust/wdp/chapters/ch15_authority_isolation.rs",
       "sha256": "2f1377009da438c2ce464ccd5dd608cc3263f8f442781a170447a3182a4d9087"
     },
     {
-      "path": "code/rust/src/wdp/chapters/ch16_spatial_curvature.rs",
+      "path": "code/rust/wdp/chapters/ch16_spatial_curvature.rs",
       "sha256": "f07f49f52a96eddbe16f5c2c2715aaf6065235b782309a6629109d1b4f46f18e"
     },
     {
-      "path": "code/rust/src/wdp/chapters/ch17_weighted_histories.rs",
+      "path": "code/rust/wdp/chapters/ch17_weighted_histories.rs",
       "sha256": "194d7993f724fafce7f64463c85f845ab570400d88fb03b299027a6ffd0cf3af"
     },
     {
-      "path": "code/rust/src/wdp/chapters/ch18_quantum_audit.rs",
+      "path": "code/rust/wdp/chapters/ch18_quantum_audit.rs",
       "sha256": "05878c6abccf8846f597d5a8eb4182f0342cfb6bdd2cbcaa2aaf4f3c9ea9507c"
     },
     {
-      "path": "code/rust/src/wdp/chapters/ch19_unpaid_interfaces.rs",
+      "path": "code/rust/wdp/chapters/ch19_unpaid_interfaces.rs",
       "sha256": "c210c717413d20f061d437131d3ee8f7d935469a6ff849031fc0789a91be7138"
     },
     {
-      "path": "code/rust/src/wdp/chapters/ch20_relative_completeness.rs",
+      "path": "code/rust/wdp/chapters/ch20_relative_completeness.rs",
       "sha256": "d2f7a00a8ffee3e93f89accef498a58c2f4f0eff4a0231562efd137472f42862"
     },
     {
-      "path": "code/rust/src/wdp/chapters/ch21_open_obligations.rs",
+      "path": "code/rust/wdp/chapters/ch21_open_obligations.rs",
       "sha256": "7fca93774aa6befc4289726f45320a75544718ce8e40aa64cd4898dd26eb2242"
     },
     {
-      "path": "code/rust/src/wdp/chapters/ch22_synthesis_calculus.rs",
+      "path": "code/rust/wdp/chapters/ch22_synthesis_calculus.rs",
       "sha256": "94c845cda24b62d2af0c4a74a62085eeb6ec665680741ad35851679c2afbd3ae"
     },
     {
-      "path": "code/rust/src/wdp/chapters/mod.rs",
+      "path": "code/rust/wdp/chapters/mod.rs",
       "sha256": "911d03ebde58a102aacb6da2ef9dbdbf50a5b78670f6880d43bc4113e27e3393"
     },
     {
-      "path": "code/rust/src/wdp/clock_comparison.rs",
+      "path": "code/rust/wdp/clock_comparison.rs",
       "sha256": "a8c19f38aeab802ec511d8632ee56210f601418cb961a40b76b3743eb9e718f1"
     },
     {
-      "path": "code/rust/src/wdp/cochains.rs",
+      "path": "code/rust/wdp/cochains.rs",
       "sha256": "a5d7e8f5455024dfcd85951dfd79c1429259234b69c6c3a89b9fbacd9191cce2"
     },
     {
-      "path": "code/rust/src/wdp/core_types.rs",
+      "path": "code/rust/wdp/core_types.rs",
       "sha256": "e414e869cd04a30dd16d85ad3aac86f40d11daab2fe6294759f4655a55cc18c7"
     },
     {
-      "path": "code/rust/src/wdp/digest.rs",
+      "path": "code/rust/wdp/digest.rs",
       "sha256": "faf39e6ecc0295894d213d01bc0d9e3254cf3e3c4a4a4050666672fc77f28900"
     },
     {
-      "path": "code/rust/src/wdp/discrete_gauge_and_topology.rs",
+      "path": "code/rust/wdp/discrete_gauge_and_topology.rs",
       "sha256": "bac82e01e5697c0e23f168e1e3287e4540780be3e452609461998112b19a4e70"
     },
     {
-      "path": "code/rust/src/wdp/genesis_and_sn.rs",
+      "path": "code/rust/wdp/genesis_and_sn.rs",
       "sha256": "a873603f0b0c3ee749ac94020c59476f3d2e6e0aca6e429a65c55d938a50e16d"
     },
     {
-      "path": "code/rust/src/wdp/linalg.rs",
+      "path": "code/rust/wdp/linalg.rs",
       "sha256": "009b9076d1fe666834483ef2b4e3ec759d12ec7ed58018559974adc53f0b83d7"
     },
     {
-      "path": "code/rust/src/wdp/mod.rs",
+      "path": "code/rust/wdp/mod.rs",
       "sha256": "3f6af8de02aed16eacea2fe6b5ec09b89c64c7f595a7470b7205c7e20fffe46f"
     },
     {
-      "path": "code/rust/src/wdp/observer_completion.rs",
+      "path": "code/rust/wdp/observer_completion.rs",
       "sha256": "15aba8624a7c5fd037f577ff074e5c093df00806f3ed33e3efd46cdd1f009a37"
     },
     {
-      "path": "code/rust/src/wdp/obstruction.rs",
+      "path": "code/rust/wdp/obstruction.rs",
       "sha256": "43e49d502cd13c5a32f06f747392729a8dbf037405e59e3ad81a5d3c6fb2091d"
     },
     {
-      "path": "code/rust/src/wdp/quantum_foundations.rs",
+      "path": "code/rust/wdp/quantum_foundations.rs",
       "sha256": "56ba87255cf5b930ba52f88692952e2853a06b82a4d282ab02c4562dadf39785"
     },
     {
-      "path": "code/rust/src/wdp/rejection_and_compression.rs",
+      "path": "code/rust/wdp/rejection_and_compression.rs",
       "sha256": "41f64ba22e50e2883404d45b62ae2f68032bc42bc425d16f4ead1734e0291bdc"
     },
     {
-      "path": "code/rust/src/wdp/sameness_and_refinement.rs",
+      "path": "code/rust/wdp/sameness_and_refinement.rs",
       "sha256": "1a27d3d04c82ce7b44360ad5e9e7d122c462449bef20a4d271877d5fa718b510"
     },
     {
-      "path": "code/rust/src/wdp/swap_coherence.rs",
+      "path": "code/rust/wdp/swap_coherence.rs",
       "sha256": "9b61256dd6c9a54505326cdabfa5726ac113749f3a082cb4ce6c86917ac69b5a"
     },
     {
-      "path": "code/rust/src/wdp/witness.rs",
+      "path": "code/rust/wdp/witness.rs",
       "sha256": "a715044055f6a15263f3f20f58a7e3ca8b786ff1f53ea8843a26505a1cf0089b"
     },
     {
-      "path": "code/rust/src/wdp_genesis_bridges/adapter_completeness.rs",
+      "path": "code/rust/wdp/genesis_bridges/adapter_completeness.rs",
       "sha256": "3e013a105c7e8fba4321f4db0b413bb30536b31e7af8fcd845b40cc4428f24f1"
     },
     {
-      "path": "code/rust/src/wdp_genesis_bridges/admission_count.rs",
+      "path": "code/rust/wdp/genesis_bridges/admission_count.rs",
       "sha256": "d41023227c7cf783d8304b7503a74245741639fe916364740fb9b99df787e922"
     },
     {
-      "path": "code/rust/src/wdp_genesis_bridges/causal_poset_swaps.rs",
+      "path": "code/rust/wdp/genesis_bridges/causal_poset_swaps.rs",
       "sha256": "aadb2da8fef1662ba1e7e7b2ba31a2f42f050fa492775b1d4ae014fc7c258c50"
     },
     {
-      "path": "code/rust/src/wdp_genesis_bridges/character_quotient.rs",
+      "path": "code/rust/wdp/genesis_bridges/character_quotient.rs",
       "sha256": "093c8f7a34c48beffb330305c2e969f968d65fd8075268d9f00ea1b6b90c0d33"
     },
     {
-      "path": "code/rust/src/wdp_genesis_bridges/context_floor.rs",
+      "path": "code/rust/wdp/genesis_bridges/context_floor.rs",
       "sha256": "af23bc44e001744e0d972921235947162ed18338cbd0f5016ce587ce2f7dcf62"
     },
     {
@@ -2999,27 +2999,27 @@
       "sha256": "e27594532e5a0716775b76bae49723d48c902960d570f4fa65b27fc009a468bf"
     },
     {
-      "path": "code/rust/src/wdp_genesis_bridges/difference_boundaries.rs",
+      "path": "code/rust/wdp/genesis_bridges/difference_boundaries.rs",
       "sha256": "7d24f38b76b9a010ca81bc932c512a9e0a4fcc4c6e0fc34d1adcf23e11856006"
     },
     {
-      "path": "code/rust/src/wdp_genesis_bridges/foundational_bridges.rs",
+      "path": "code/rust/wdp/genesis_bridges/foundational_bridges.rs",
       "sha256": "5a5400976e2ac6c95f90ee6a58d2308c6529e6fb7b88bd716e6e147352b16088"
     },
     {
-      "path": "code/rust/src/wdp_genesis_bridges/gauge_and_transport.rs",
+      "path": "code/rust/wdp/genesis_bridges/gauge_and_transport.rs",
       "sha256": "4aeca89d6d69338e9c6f52f305e47fbecafb9598410bf9fb31883e5558fa5245"
     },
     {
-      "path": "code/rust/src/wdp_genesis_bridges/guarded_chain.rs",
+      "path": "code/rust/wdp/genesis_bridges/guarded_chain.rs",
       "sha256": "bea4df956edb598ae0da846f31e0d19644fbf6925fe6b8faff3ac220321e9482"
     },
     {
-      "path": "code/rust/src/wdp_genesis_bridges/legacy_adapters.rs",
+      "path": "code/rust/wdp/genesis_bridges/legacy_adapters.rs",
       "sha256": "fc367e85e3489b557020a5fed1c1db7fc22840048755cacb29fcf73957100ae8"
     },
     {
-      "path": "code/rust/src/wdp_genesis_bridges/local_observation.rs",
+      "path": "code/rust/wdp/genesis_bridges/local_observation.rs",
       "sha256": "1a3c126df543508a6bbb030f211805abc5cdb4191e6bf4ab1e79d3be1e030cc3"
     },
     {
@@ -3031,111 +3031,111 @@
       "sha256": "774fa6cb7cfd325f85a621969ab7843bd5e11c3aa24c7e2b0d08efe90eb06ee6"
     },
     {
-      "path": "code/rust/src/wdp_genesis_bridges/original_observer.rs",
+      "path": "code/rust/wdp/genesis_bridges/original_observer.rs",
       "sha256": "63fbe6dd10f94ee45fe76678ffc6155eb334a3470c1f4d8d561febab4e5d3d88"
     },
     {
-      "path": "code/rust/src/wdp_genesis_bridges/policy_adapter.rs",
+      "path": "code/rust/wdp/genesis_bridges/policy_adapter.rs",
       "sha256": "03fa4232c5a9a156b2ec82017198d92dc34b1c96d0b3a93a4bf47c6cf3971f62"
     },
     {
-      "path": "code/rust/src/wdp_genesis_bridges/presentation_completion.rs",
+      "path": "code/rust/wdp/genesis_bridges/presentation_completion.rs",
       "sha256": "6aad21104013fe05fe4ff7a88c730eb8513486693c5d342b47d56058d97a0c07"
     },
     {
-      "path": "code/rust/src/wdp_genesis_bridges/presentation_duality.rs",
+      "path": "code/rust/wdp/genesis_bridges/presentation_duality.rs",
       "sha256": "2012826518bb4de951c8cbc225435b6136f4ee4f1dfa7e25512b4e1b2a2fbad4"
     },
     {
-      "path": "code/rust/src/wdp_genesis_bridges/primitive_floor.rs",
+      "path": "code/rust/wdp/genesis_bridges/primitive_floor.rs",
       "sha256": "702e2e2a115d47e19b7799556cb7c4b4d8e644806735c32530f0493ae9706525"
     },
     {
-      "path": "code/rust/src/wdp_genesis_bridges/proposal_admission.rs",
+      "path": "code/rust/wdp/genesis_bridges/proposal_admission.rs",
       "sha256": "af617d9f37403f01457513e8456a9d14de13052d7ec50322c0a5f6de39bad20e"
     },
     {
-      "path": "code/rust/src/wdp_genesis_bridges/refinement_factorization.rs",
+      "path": "code/rust/wdp/genesis_bridges/refinement_factorization.rs",
       "sha256": "dd5ad3eaa2a1a96ade2f399c70b041aa1ad0bbdbc658bf8597a3ae705ab604c9"
     },
     {
-      "path": "code/rust/src/wdp_genesis_bridges/scale_factor_operators.rs",
+      "path": "code/rust/wdp/genesis_bridges/scale_factor_operators.rs",
       "sha256": "edc5a97d71725cff868625a8b65aeccea9b0a08c9c610136cd600cceed9bc39d"
     },
     {
-      "path": "code/rust/src/wdp_genesis_bridges/schedule_topology.rs",
+      "path": "code/rust/wdp/genesis_bridges/schedule_topology.rs",
       "sha256": "25f8898ce5a8fc2d9d3636c2dfd4f49ef29992fd8628efe7a4ee0c1cfdd27546"
     },
     {
-      "path": "code/rust/src/wdp_genesis_bridges/self_reference.rs",
+      "path": "code/rust/wdp/genesis_bridges/self_reference.rs",
       "sha256": "505dbac2abdd91b0373c8adc7021bdd3295142618eb0df9859e63d928c249fed"
     },
     {
-      "path": "code/rust/src/wdp_genesis_bridges/source25_transport.rs",
+      "path": "code/rust/wdp/genesis_bridges/source25_transport.rs",
       "sha256": "f5b5291adc27e64436f31db4cf9d5fdd1622b78b3eeb5d10269ff4921a00b388"
     },
     {
-      "path": "code/rust/src/wdp_genesis_bridges/vacuum_inscription.rs",
+      "path": "code/rust/wdp/genesis_bridges/vacuum_inscription.rs",
       "sha256": "7c79e9e140f20d7a61a34b4252a1b5d3bca923c6f04f64b37b3c2cf25cb03f7b"
     },
     {
-      "path": "code/rust/src/wdp_quantum_supplements/amplitude_bridge.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/supplements/amplitude_bridge.rs",
       "sha256": "c61bb30885498e7e7d3dd57ba59b39c4486fa40d1bb0ce7421d11918ef22296a"
     },
     {
-      "path": "code/rust/src/wdp_quantum_supplements/born_rule_bounds.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/supplements/born_rule_bounds.rs",
       "sha256": "cfb51b78c17cc34fcceeec888f5932bb8aadcb9941742c77fff4b01c707f4bc0"
     },
     {
-      "path": "code/rust/src/wdp_quantum_supplements/capacity_bounds.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/supplements/capacity_bounds.rs",
       "sha256": "582562eba1a08e9f690c15e70cfcee591a4af586a4b9cc338557cd437c71b1cc"
     },
     {
-      "path": "code/rust/src/wdp_quantum_supplements/core.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/supplements/core.rs",
       "sha256": "ad85e4f58413c3e0b89bdbd669cf98fce95985b79a704a2b2bc66b9d27d14ab7"
     },
     {
-      "path": "code/rust/src/wdp_quantum_supplements/entanglement_witness.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/supplements/entanglement_witness.rs",
       "sha256": "cb1f3817d543185d30fb1e68a2a926ce925da05de9815f0835a24b85b57df97c"
     },
     {
-      "path": "code/rust/src/wdp_quantum_supplements/linalg_utils.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/supplements/linalg_utils.rs",
       "sha256": "9bda56ecd45c13cc95d3f8b55347a07b6e1160233cb7c95062d2713d5e49cee9"
     },
     {
-      "path": "code/rust/src/wdp_quantum_supplements/mod.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/supplements/mod.rs",
       "sha256": "4b129e57e01b5fb7cd20ef1aecb648cdbe55ca413e23755f387b3fdee7c6351b"
     },
     {
-      "path": "code/rust/src/wdp_quantum_supplements/small_checks.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/supplements/small_checks.rs",
       "sha256": "75b48b3b5fdbed5f3d4ca2bc9fae6bce2cf5f7061371869078ad022bf6cc4007"
     },
     {
-      "path": "code/rust/src/wdp_quantum_supplements/spectral_projectors.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/supplements/spectral_projectors.rs",
       "sha256": "9d52cfc2f2ae0716b55c74b441111090f32d2511debebb1f520953e436a6502f"
     },
     {
-      "path": "code/rust/src/wdp_quantum_supplements/state_discrimination.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/supplements/state_discrimination.rs",
       "sha256": "7729b0818add0647d1f797d1343047abb8f26d703b3ea352908d34d409c80f6b"
     },
     {
-      "path": "code/rust/src/wdp_quantum_supplements/toric_syndrome.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/supplements/toric_syndrome.rs",
       "sha256": "5df85f126a1a140fb105c8a71cb5e66ade9edf2b5675a7a2b70f7cabd1f6f725"
     },
     {
-      "path": "code/rust/src/wdp_quantum_supplements/trace_norm_inequalities.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/supplements/trace_norm_inequalities.rs",
       "sha256": "6d31c1ce924dc34bd502b41533d4627b0486707aab6fcae981288f38257a402a"
     },
     {
-      "path": "code/rust/src/wdp_quantum_supplements/trotter_poly.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/supplements/trotter_poly.rs",
       "sha256": "7b7ce17c3438faa70924c0f2100335d9a5d4decee45304a3166f83a154e6e0d7"
     },
     {
-      "path": "code/rust/src/wdp_quantum_supplements/unitary_dynamics.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/supplements/unitary_dynamics.rs",
       "sha256": "23c6253c0077a15198748cf4cc344aefc3cf2f2728f1dd53bbdf93dc99796c24"
     },
     {
-      "path": "code/rust/src/wdp_standalone_calculi/axiom_auditor.rs",
+      "path": "code/rust/wdp/standalone_calculi/axiom_auditor.rs",
       "sha256": "0c7be2eab7ded7b771a247af691f6cb2a4f360a0ba92d43da1209bfc22970591"
     },
     {
@@ -3143,11 +3143,11 @@
       "sha256": "c69d71ce633ad2c0b035de0a64997e9882abd0af9f38a546a922e90d29944738"
     },
     {
-      "path": "code/rust/src/wdp_standalone_calculi/dual_witness_lps.rs",
+      "path": "code/rust/wdp/standalone_calculi/dual_witness_lps.rs",
       "sha256": "27234ebc40270048a8dbcf6960d520fd3b0ee0961a8604eb75b8b2db1c94e5c3"
     },
     {
-      "path": "code/rust/src/wdp_standalone_calculi/lean_text.rs",
+      "path": "code/rust/wdp/standalone_calculi/lean_text.rs",
       "sha256": "d30e60442484254ac1c63bb72de0a9e9c8506d91eaca72006af047aed136739a"
     },
     {
@@ -3159,7 +3159,7 @@
       "sha256": "c1accdc5bf356ff6b86b18cf7c38adb8cdf38ada1fc38f59838e14b14e1dd581"
     },
     {
-      "path": "code/rust/src/wdp_standalone_calculi/prime_triad_router.rs",
+      "path": "code/rust/wdp/standalone_calculi/prime_triad_router.rs",
       "sha256": "380b83b29f2d195dcbebcbc8f715642e3a5d6bae78d982495f7d9b31153ca9b9"
     },
     {
@@ -3167,7 +3167,7 @@
       "sha256": "020d9f0b577a60f483b683c32619cbc3ddb014060a02594e297744058de25721"
     },
     {
-      "path": "code/rust/src/wdp_standalone_calculi/receipt_verifiers.rs",
+      "path": "code/rust/wdp/standalone_calculi/receipt_verifiers.rs",
       "sha256": "ab64c5462994fff504817b1f7d3420006322471b794690e5d1521e3789b89f90"
     },
     {
@@ -3175,7 +3175,7 @@
       "sha256": "cd9a8cd534b45b3fd2b031cb6c490c33060d179cc5679dc0bb94e7b55f35a693"
     },
     {
-      "path": "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs",
+      "path": "code/rust/wdp/standalone_calculi/witnessed_reasoning.rs",
       "sha256": "93fec7f3d2b1f4c0df66799c9fa791d0de094d97bc1fa27bdde09457ba7d3bf2"
     },
     {
@@ -3299,11 +3299,11 @@
       "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
     },
     {
-      "path": "fm/lean/Studies/AdmissionAcyclicity.lean",
+      "path": "fm/lean/Derivations/Studies/AdmissionAcyclicity.lean",
       "sha256": "1b869f09b5651c025446256776784f7d7c655fffe369a567cb033ea947e49f7c"
     },
     {
-      "path": "fm/lean/Studies/AdmissionReplay.lean",
+      "path": "fm/lean/Derivations/Studies/AdmissionReplay.lean",
       "sha256": "f3e967ab5dc07316853f2dc7b2dc05fe8003a279e2e6c4a2e76e5124d7d53010"
     },
     {
@@ -3311,11 +3311,11 @@
       "sha256": "8f77d88b17cef9ed97e1974311267b6f59f44484849d6dd820c9d484229cf00e"
     },
     {
-      "path": "lean4/Computation/AuthorizationBoundary.lean",
+      "path": "../../../../../../../fm/lean/Math/Computation/AuthorizationBoundary.lean",
       "sha256": "1e3d30e36cc9b750ec31e77ef39daef363873b49ea41f995ce20a203e071a767"
     },
     {
-      "path": "lean4/Computation/AuthorizationMachines.lean",
+      "path": "../../../../../../../fm/lean/Math/Computation/AuthorizationMachines.lean",
       "sha256": "d65770c8acab2e78a13a8958cd0558b419205530d054720524f9758a39ddb1be"
     },
     {
@@ -3331,19 +3331,19 @@
       "sha256": "7795dc29a426b667cab2c87d3e490d346bdbfa8b587fb293ab0dd3894a3b25ea"
     },
     {
-      "path": "lean4/Computation/DiagonalHalting.lean",
+      "path": "../../../../../../../fm/lean/Math/Computation/DiagonalHalting.lean",
       "sha256": "fccd8a9dd784e48acf6d33174f28727935d9728c95c12d69a1bd84650fa660ab"
     },
     {
-      "path": "lean4/Computation/FaultToleranceRecurrences.lean",
+      "path": "../../../../../../../fm/lean/Math/Computation/FaultToleranceRecurrences.lean",
       "sha256": "7169be4b9210cd62892f23df2ca8d1f62a71a3178e4fb00afc1d0aacd04e71b2"
     },
     {
-      "path": "lean4/Computation/PolyTimeClasses.lean",
+      "path": "../../../../../../../fm/lean/Math/Computation/PolyTimeClasses.lean",
       "sha256": "b5e5ffba8d16e13b6a09e39e855f27338469f556b139afa6a572ab1c10dfd1dd"
     },
     {
-      "path": "lean4/Computation/ReachCertificate.lean",
+      "path": "../../../../../../../fm/lean/Math/Computation/ReachCertificate.lean",
       "sha256": "8665d7be2b5c9f755fba434318e5ec2c3e3b6508a974907329b6856f8a89830f"
     },
     {
@@ -3351,31 +3351,31 @@
       "sha256": "aa84310637cb1cdca52eaafa05b455c3b0ee7953e786afe5ae6720ebfcc43e13"
     },
     {
-      "path": "lean4/Computation/SeparatedWordsStateBound.lean",
+      "path": "../../../../../../../fm/lean/Math/Computation/SeparatedWordsStateBound.lean",
       "sha256": "999a2e73ac27fa4034e58d3df0a72a56518c970c7fb0950391e929d498b5a8af"
     },
     {
-      "path": "lean4/Computation/SignedSumCount.lean",
+      "path": "../../../../../../../fm/lean/Math/Computation/SignedSumCount.lean",
       "sha256": "46375fa26924783ac462d82e6df647130bf484239116d4d24ab5d4a0a7bb6c75"
     },
     {
-      "path": "lean4/Computation/SortingNetworkObstructions.lean",
+      "path": "../../../../../../../fm/lean/Math/Computation/SortingNetworkObstructions.lean",
       "sha256": "37298c1d372b73d71f8d689fd07f2c8192bc22ff9520c8b5d13308656e65d9ee"
     },
     {
-      "path": "lean4/Computation/SourceCoding.lean",
+      "path": "../../../../../../../fm/lean/Math/Computation/SourceCoding.lean",
       "sha256": "dec0844f6b214b0e5605dd67d14ba62e99da342a049386ca7a45dbcff1bcdde4"
     },
     {
-      "path": "lean4/Computation/TagColouring.lean",
+      "path": "../../../../../../../fm/lean/Math/Computation/TagColouring.lean",
       "sha256": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1"
     },
     {
-      "path": "lean4/Computation/TuringRewriting.lean",
+      "path": "../../../../../../../fm/lean/Math/Computation/TuringRewriting.lean",
       "sha256": "d1ade432c626b7742aa88bf2679267686e90b4a1f31040919b89338bad165970"
     },
     {
-      "path": "lean4/Computation/WordRewriting.lean",
+      "path": "../../../../../../../fm/lean/Math/Computation/WordRewriting.lean",
       "sha256": "e880fbb9757dd672f5bbf0113a01b5cd8664c6918250f2688afd9fd8858f131b"
     },
     {
@@ -3383,27 +3383,27 @@
       "sha256": "8c7795eb3038fa37d5bbcd09ca55353790788ae5cb5333875b5e9b77066006a3"
     },
     {
-      "path": "lean4/FiniteToContinuum/CharacterOrthogonality.lean",
+      "path": "../../../../../../../fm/lean/Math/FiniteToContinuum/CharacterOrthogonality.lean",
       "sha256": "9c391456497d046fa2b7c73045c5724778d7319a406e5e45dfc2c2af2bf5758c"
     },
     {
-      "path": "lean4/FiniteToContinuum/CochainSymmetry.lean",
+      "path": "../../../../../../../fm/lean/Math/FiniteToContinuum/CochainSymmetry.lean",
       "sha256": "f093dee13f4a0393024d5d47a05e83a172043b396370137f302ed9116b1f85bf"
     },
     {
-      "path": "lean4/FiniteToContinuum/DyadicCharacterStabilization.lean",
+      "path": "../../../../../../../fm/lean/Math/FiniteToContinuum/DyadicCharacterStabilization.lean",
       "sha256": "a721ca140b6ed3fe6b8c7621db16ad380568e182a226144ed3ba4c39b9c54699"
     },
     {
-      "path": "lean4/FiniteToContinuum/DyadicDualThreads.lean",
+      "path": "../../../../../../../fm/lean/Math/FiniteToContinuum/DyadicDualThreads.lean",
       "sha256": "1b139ffd8177a4aaf80dac3ca112f917669b527b95d28e1ecd095db6f3924ef6"
     },
     {
-      "path": "lean4/FiniteToContinuum/EnclosureAlgebra.lean",
+      "path": "../../../../../../../fm/lean/Math/FiniteToContinuum/EnclosureAlgebra.lean",
       "sha256": "92ece9c96434d2aa3cbb1adf4924386a3ceb7c6ef25021445b9f1a19072cdd88"
     },
     {
-      "path": "lean4/FiniteToContinuum/FiniteCyclicDuality.lean",
+      "path": "../../../../../../../fm/lean/Math/FiniteToContinuum/FiniteCyclicDuality.lean",
       "sha256": "afd55be5b7fa846cd15327326f8c985352fb953b5de922ed4b6132ee400bca5f"
     },
     {
@@ -3427,11 +3427,11 @@
       "sha256": "a5c728a468813862e12b37cafb5ee9a4c62c81f256dca0e8a6975e493305ecbd"
     },
     {
-      "path": "fm/lean/Studies/InternalMetatheory.lean",
+      "path": "fm/lean/Derivations/Studies/InternalMetatheory.lean",
       "sha256": "242b6eae8c67a959c3d849a7dba5d0b87079ddffb66b616d15bd92e45785e0da"
     },
     {
-      "path": "fm/lean/Studies/InterpreterVerdict.lean",
+      "path": "fm/lean/Derivations/Studies/InterpreterVerdict.lean",
       "sha256": "971f228b772251b19d22fe5d6b8be7e1638504155594462c940e631e4a040f0f"
     },
     {
@@ -3451,7 +3451,7 @@
       "sha256": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5"
     },
     {
-      "path": "lean4/NumberTheory/FermatPrimes.lean",
+      "path": "../../../../../../../fm/lean/Math/NumberTheory/FermatPrimes.lean",
       "sha256": "e20cacd76f27c15b23ae37cd2f8d9209f1866fcd1f19dce9f20c7c915c65c0e3"
     },
     {
@@ -3459,7 +3459,7 @@
       "sha256": "74f99dbf38500c5abd6002e67714c6b724ac99f2f1f4a741562c10163b688e5f"
     },
     {
-      "path": "fm/lean/Studies/OccurrenceLadder.lean",
+      "path": "fm/lean/Aleph/1.2.0.0.63.OccurrenceLadder.lean",
       "sha256": "946f8d0128b22a77ab3c39b398e2c96e813fe3ac3077f5eaacc5d576e5cc34ba"
     },
     {
@@ -3499,7 +3499,7 @@
       "sha256": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd"
     },
     {
-      "path": "lean4/ProjectionObstruction.lean",
+      "path": "../../../../../../../fm/lean/Math/ProjectionObstruction.lean",
       "sha256": "050d847726541de65242c85727915bc1aaf1619a6058334faf7e76c3c08606eb"
     },
     {
@@ -3507,7 +3507,7 @@
       "sha256": "194af57dc5c9bc027313706262143c05e2233f3edc86fb145aa1b240f11a0a39"
     },
     {
-      "path": "lean4/ProjectionObstruction/CAQD/Core.lean",
+      "path": "../../../../../../../fm/lean/Math/ProjectionObstruction/CAQD/Core.lean",
       "sha256": "369c36c00bf5970acd9ab67ee03b073b75d9c95b781823bd123532c4e5490f96"
     },
     {
@@ -3531,7 +3531,7 @@
       "sha256": "32431dcdba7dcf883f2cb851d49ccbd7f11d7d6dc3ba411f38d9b4e4ad1fd419"
     },
     {
-      "path": "lean4/ProjectionObstruction/Curvature/CurvedDerivation.lean",
+      "path": "../../../../../../../fm/lean/Math/ProjectionObstruction/Curvature/CurvedDerivation.lean",
       "sha256": "1ae18729f74d9859147d24c5bb71fd5208bfd3c99e69c508597f48983febc07e"
     },
     {
@@ -3539,11 +3539,11 @@
       "sha256": "2ba2a48d025a4287f319c2cf1b4eb7f43b1017338c010d356c3235122bb00503"
     },
     {
-      "path": "lean4/ProjectionObstruction/Curvature/ReggeBianchi.lean",
+      "path": "../../../../../../../fm/lean/Math/ProjectionObstruction/Curvature/ReggeBianchi.lean",
       "sha256": "36e3d49bf73c14792c33530a4a7562c4b02a2706f562fe76bf677cf33ee3db1c"
     },
     {
-      "path": "lean4/ProjectionObstruction/Curvature/SU2Curvature.lean",
+      "path": "../../../../../../../fm/lean/Math/ProjectionObstruction/Curvature/SU2Curvature.lean",
       "sha256": "9a948858bed33d8d1607e40cd69c2fafa295531fa2565dbe17f23881ccd863cb"
     },
     {
@@ -3555,7 +3555,7 @@
       "sha256": "53442d6b3b091785197831b5df97f2661afc13766a5a9d2415ff48ecc9d4636e"
     },
     {
-      "path": "lean4/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean",
+      "path": "../../../../../../../fm/lean/Math/ProjectionObstruction/DualWitness/DiscreteLinearSystem.lean",
       "sha256": "6ffeef96e72866c5bde5572982e93311399544fa8e0c50c9384d098518667467"
     },
     {
@@ -3563,7 +3563,7 @@
       "sha256": "f63a9ff37014509ef1a04244863e4323a6f0e1b359c8fd32622f3bc8bc0d7793"
     },
     {
-      "path": "lean4/ProjectionObstruction/DualWitness/LinearCertificates.lean",
+      "path": "../../../../../../../fm/lean/Math/ProjectionObstruction/DualWitness/LinearCertificates.lean",
       "sha256": "5396ac97c9efb4e7c98243063993cb5c9a58e634c5ecd898aca39f8f36ba1277"
     },
     {
@@ -3575,27 +3575,27 @@
       "sha256": "442f850a07570d66d8725465c37b299f525f80bf8033813b909320d662c9302c"
     },
     {
-      "path": "lean4/ProjectionObstruction/Factorization/AuthorizationBoundary.lean",
+      "path": "../../../../../../../fm/lean/Math/ProjectionObstruction/Factorization/AuthorizationBoundary.lean",
       "sha256": "a4acbe3b6174807b8ca5ac186852a0a62f1679b6a137359e7a956413ccf9c872"
     },
     {
-      "path": "lean4/ProjectionObstruction/Factorization/EvalAuthFactor.lean",
+      "path": "../../../../../../../fm/lean/Math/ProjectionObstruction/Factorization/EvalAuthFactor.lean",
       "sha256": "8e2af0af5ad207e6b51dc041c6a92543a3a5e8ddea3082ace234c14e150586bf"
     },
     {
-      "path": "lean4/ProjectionObstruction/Factorization/ProjectionFactor.lean",
+      "path": "../../../../../../../fm/lean/Math/ProjectionObstruction/Factorization/ProjectionFactor.lean",
       "sha256": "68ee97b010d12238235d2467ac5195a930dd8af65078ea9a10ddbc57ba486aa6"
     },
     {
-      "path": "lean4/ProjectionObstruction/Factorization/ShortTimeJets.lean",
+      "path": "../../../../../../../fm/lean/Math/ProjectionObstruction/Factorization/ShortTimeJets.lean",
       "sha256": "55d46243ad8fd7ce9e920469663965853c6aa02fa4426dea26249ba949ac03b2"
     },
     {
-      "path": "lean4/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean",
+      "path": "../../../../../../../fm/lean/Math/ProjectionObstruction/GaugeRigidity/CycleQuotient.lean",
       "sha256": "c993577a236de4fc99c64e7dde9d77ade2276ac00f0c8366aade0dcd4631a991"
     },
     {
-      "path": "lean4/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean",
+      "path": "../../../../../../../fm/lean/Math/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean",
       "sha256": "dd8a50e44dd046d8962ee242b9f4a1b2f95c77eeefec5b4fb01164c4e39e868d"
     },
     {
@@ -3603,7 +3603,7 @@
       "sha256": "2d8111a86dce13e609ed4d8e4504933af202949985c24e6ceb4ea160fe510e1e"
     },
     {
-      "path": "lean4/ProjectionObstruction/HigherCell/Core.lean",
+      "path": "../../../../../../../fm/lean/Math/ProjectionObstruction/HigherCell/Core.lean",
       "sha256": "c11bec912d9119fa5df15d96159249d1b9fb403885b69a396cf9a02caff5daf4"
     },
     {
@@ -3615,19 +3615,19 @@
       "sha256": "216ae0d734c6584f1bb7e5b26841a25f8d712425af45d3e6967e74ddc83c286d"
     },
     {
-      "path": "lean4/ProjectionObstruction/OperatorNorm/SchattenOrthogonal.lean",
+      "path": "../../../../../../../fm/lean/Math/ProjectionObstruction/OperatorNorm/SchattenOrthogonal.lean",
       "sha256": "b251e896e5e4e492f841b9f82f76754694e74599b08603d094a27e28f1084bbe"
     },
     {
-      "path": "lean4/ProjectionObstruction/Presheaf/PrimeTriadRouter.lean",
+      "path": "../../../../../../../fm/lean/Math/ProjectionObstruction/Presheaf/PrimeTriadRouter.lean",
       "sha256": "91b5f4f41f7d37f511843c2225001128fd5717432a0fac608556e5d67a57defd"
     },
     {
-      "path": "lean4/ProjectionObstruction/Presheaf/SheafContextuality.lean",
+      "path": "../../../../../../../fm/lean/Math/ProjectionObstruction/Presheaf/SheafContextuality.lean",
       "sha256": "f0fefb6ed1ff0720d0392af906d7611dcd3a6ee51fbe2a6994b7f757be727e5e"
     },
     {
-      "path": "lean4/ProjectionObstruction/Presheaf/StrictCompletion.lean",
+      "path": "../../../../../../../fm/lean/Math/ProjectionObstruction/Presheaf/StrictCompletion.lean",
       "sha256": "50b4215a20e7b70a11b4c121adbc35100361b32d7203f7a125a8a28d07a1d6f1"
     },
     {
@@ -3639,7 +3639,7 @@
       "sha256": "86de237fb9a65ffacd5c62256b0a2d4b6c8c91462bc2fd7f23a686051c938d14"
     },
     {
-      "path": "fm/lean/Studies/RequirementChannel.lean",
+      "path": "fm/lean/Derivations/Studies/RequirementChannel.lean",
       "sha256": "7777ac3476b2795886a75f060c5ac85895a295adef928a23deacfd626777bac7"
     },
     {
@@ -3691,7 +3691,7 @@
       "sha256": "b4f03a959dcaa54967b5c2836b6a312208005352a572ab8098ad8775524082bd"
     },
     {
-      "path": "fm/lean/AmplitudeBridge.lean",
+      "path": "fm/lean/Sciences/Physics/Quantum/AmplitudeBridge.lean",
       "sha256": "ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936"
     },
     {
@@ -3803,7 +3803,7 @@
       "sha256": "14bbbe2b01df9e12fa315a7a6cfa9cd52493c9640c2bbdcafebb04d53c7bf9d2"
     },
     {
-      "path": "fm/lean/ComplexTensorBalancing.lean",
+      "path": "fm/lean/Math/Tensor/ComplexTensorBalancing.lean",
       "sha256": "f0094c7e1e3b1a5cc5515aca0f7451d23313d42f2c5adb6afd7dde71249cc6cb"
     },
     {
@@ -3815,7 +3815,7 @@
       "sha256": "ada0d70ab05d857539f59aafe4af9efa75afc86f56dcc636ec2605b127041f70"
     },
     {
-      "path": "fm/lean/ComponentQuantum.lean",
+      "path": "fm/lean/Sciences/Physics/Quantum/ComponentQuantum.lean",
       "sha256": "99fa906766b5f81bb0c48c3bc251ca6e6c4a97b410ad4d420529a58256592e5f"
     },
     {
@@ -3831,11 +3831,11 @@
       "sha256": "fd0824efec2b782de1216a39332265bf2fc6b70facdb6936b440adf10ed330ca"
     },
     {
-      "path": "fm/lean/ConstructiveOrderedField.lean",
+      "path": "fm/lean/Math/Algebra/ConstructiveOrderedField.lean",
       "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
     },
     {
-      "path": "fm/lean/ConstructiveRationalHost.lean",
+      "path": "fm/lean/Math/Algebra/ConstructiveRationalHost.lean",
       "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f"
     },
     {
@@ -4427,7 +4427,7 @@
       "sha256": "5a7abb17d1547fe062f4338ff79b6cd0f505044fee3843fc82ecc3263915b46d"
     },
     {
-      "path": "fm/lean/PauliStrings.lean",
+      "path": "fm/lean/Math/QuantumInfo/PauliStrings.lean",
       "sha256": "56689fff1e8c7d312c19ae93ed12bd0f336cd978129a756c281eb9c69ff6c75c"
     },
     {

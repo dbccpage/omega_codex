@@ -16,7 +16,7 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch3.deformed_probability_normalized"
   - "WitnessedDifference.WdpBatch3.deformed_probability_nonnegative"
   - "WitnessedDifference.WdpBatch3.born_rule_nonselection_gen_wdp_65"
-rust_oracle: "code/rust/src/wdp/quantum_foundations.rs"
+rust_oracle: "code/rust/wdp/quantum_foundations.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/modules.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -38,7 +38,8 @@ claim_hygiene: "STRICT_COMPLIANT"
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope
-The standard Born quadratic rule $\mathrm{tr}(ho E)$ is not uniquely selected by probability axioms alone without contextuality or Gleason constraints.
+The standard Born quadratic rule $\mathrm{tr}(
+ho E)$ is not uniquely selected by probability axioms alone without contextuality or Gleason constraints.
 
 ### 1.2 Formal Mathematical Statement
 The 1-parameter family of affine state-effect evaluations $p_\lambda(E) = \lambda \mathrm{tr}(\rho E) + (1-\lambda)\frac{\mathrm{tr}(E)}{2}$ preserves nonnegativity and normalization $\sum_i p_\lambda(E_i) = 1$ for all $\lambda \in [0, 1]$. At $\lambda = 1/2$, on pure state $|0\rangle\langle 0|$ and effect $E = |0\rangle\langle 0|$, $p_{1/2}(E) = 3/4 \ne 1$, demonstrating that probability normalization does not select $\lambda = 1$.
@@ -94,7 +95,9 @@ Calculations are executed using exact rational arithmetic (`fractions.Fraction`)
 Finding a parameter $\lambda \in [0, 1]$ where $p_\lambda$ violates normalization or nonnegativity refutes this derivation.
 
 ### 4.2 Concrete Negative Controls & Countermodels
-Asserting $p_{1/2}(|0angle\langle 0|) = 1$ on $|0angle$ triggers assertion failure.
+Asserting $p_{1/2}(|0
+angle\langle 0|) = 1$ on $|0
+angle$ triggers assertion failure.
 
 ### 4.3 Test Suite Integration
 - **Unit Test Tier**: `code/python/tests/unit/test_quantum_foundations_unit.py`

@@ -20,7 +20,7 @@
       "sha256": "6e9456bae73e45f29176506ac5ae07e126152c960ee531604a54ac86134d84e7"
     },
     {
-      "path": "code/rust/src/spine/information/ordered_field_calculus.rs",
+      "path": "code/rust/math/information_theory/information/ordered_field_calculus.rs",
       "sha256": "571b135271aabb67604125e32464971b908a4d79ab504a39b9258e2b3e0f928f"
     },
     {

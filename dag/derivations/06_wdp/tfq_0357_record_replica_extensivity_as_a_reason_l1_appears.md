@@ -17,7 +17,7 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch5.l1_degree_one_homogeneous"
   - "WitnessedDifference.WdpBatch5.l2sq_fails_degree_one_homogeneity"
   - "WitnessedDifference.WdpBatch5.unsquared_l2_fails_disjoint_additivity"
-rust_oracle: "code/rust/src/wdp/quantum_foundations.rs"
+rust_oracle: "code/rust/wdp/quantum_foundations.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/modules.rs"
   integration: "code/rust/tests/port/wdp.rs"

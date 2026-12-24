@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16779. Recovered claim (low value): threshold_governance_codebase_prefix_excursion_and_endpoint_audit: **Theorem 137 (Threshold Governance Prefix Excursion vs. Endpoint Cancellation Codebase Audit).** In a 3-module prefix-threshold settlement codebase (`pricing_thresh.py`, `tax_thresh.py`, `settlement_thresh.py`) auditing 4-step signe Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L6297. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.threshold_governance_codebase_prefix_excursion_and_endpoint_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16779. Recovered claim (low value): threshold_governance_codebase_prefix_excursion_and_endpoint_audit: **Theorem 137 (Threshold Governance Prefix Excursion vs. Endpoint Cancellation Codebase Audit).** In a 3-module prefix-threshold settlement codebase (`pricing_thresh.py`, `tax_thresh.py`, `settlement_thresh.py`) auditing 4-step signe Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L6297. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.threshold_governance_codebase_prefix_excursion_and_endpoint_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "95799e1682b5bce207b43fd3f4035f8a74aa8ff2f8155c775f0d4722b73222a7",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

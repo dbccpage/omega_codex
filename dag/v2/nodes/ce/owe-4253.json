@@ -40,7 +40,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24253. Recovered claim (low value): Framing checks reject all 1,024 single-bit corruptions of a 128-byte frame and handle all 127 fragmentation split positions Read in dag/derivations/integration/omega_products_2026-11-13/s4/RESULTS.md (sha256 2e6dc999b38a), What the S4 checks established. A check exists (code/rust/src/atpu/atpu_c5_protocol tests) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-24253. Recovered claim (low value): Framing checks reject all 1,024 single-bit corruptions of a 128-byte frame and handle all 127 fragmentation split positions Read in dag/derivations/integration/omega_products_2026-11-13/s4/RESULTS.md (sha256 2e6dc999b38a), What the S4 checks established. A check exists (code/rust/atpu/atpu_c5_protocol tests) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "88ec4c5bcfc8d48018435352d79e278656fdfed0f55034d3f98a5b9ba5b56845",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

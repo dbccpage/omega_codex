@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16771. Recovered claim (low value): poe_veto_codebase_zero_collapse_and_compromise_mass_audit: Multiplicative zero-veto collapse & PoE surcharge floor law: - For any two-expert compromise allocation `(c_1, c_2)` on the shared action `w_1` with `poe_sixteenths = c_1 * c_2` and `veto_cnt ≥ 1` (`poe_sixteenths = 0`), the audit surcharge Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L5783. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.poe_veto_codebase_zero_collapse_and_compromise_mass_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16771. Recovered claim (low value): poe_veto_codebase_zero_collapse_and_compromise_mass_audit: Multiplicative zero-veto collapse & PoE surcharge floor law: - For any two-expert compromise allocation `(c_1, c_2)` on the shared action `w_1` with `poe_sixteenths = c_1 * c_2` and `veto_cnt ≥ 1` (`poe_sixteenths = 0`), the audit surcharge Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L5783. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.poe_veto_codebase_zero_collapse_and_compromise_mass_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "cfb2d79e0faf1eeba8cf20554e427d7fd6d644b08847be84ca5307101b230829",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

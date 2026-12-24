@@ -49,7 +49,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/cochains.rs",
+      "path": "code/rust/wdp/cochains.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -75,7 +75,7 @@
     "parents": [
       "TFQ-0698"
     ],
-    "primary_rust_module": "code/rust/src/wdp/cochains.rs",
+    "primary_rust_module": "code/rust/wdp/cochains.rs",
     "stage": "06_wdp",
     "uuid": "83dbf68f-4ae9-517b-b224-c11dcd3a787e"
   },

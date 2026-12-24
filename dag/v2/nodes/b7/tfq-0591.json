@@ -52,7 +52,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/chapters/ch14_self_reference.rs",
+      "path": "code/rust/wdp/chapters/ch14_self_reference.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -78,7 +78,7 @@
     "parents": [
       "TFQ-0590"
     ],
-    "primary_rust_module": "code/rust/src/wdp/chapters/ch14_self_reference.rs",
+    "primary_rust_module": "code/rust/wdp/chapters/ch14_self_reference.rs",
     "stage": "06_wdp",
     "uuid": "54d26d44-c897-58ab-8645-9c3326bf7ace"
   },

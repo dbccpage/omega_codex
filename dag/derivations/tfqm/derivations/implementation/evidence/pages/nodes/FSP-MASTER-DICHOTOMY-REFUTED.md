@@ -42,13 +42,13 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `atlas/archive/papers/core/fsp/lean4/FermionSignAll.lean`
+### Lean: `atlas/ANA-320-FSP/lean4/FermionSignAll.lean`
 
-- file: [atlas/archive/papers/core/fsp/lean4/FermionSignAll.lean](../../../../../../atlas/archive/papers/core/fsp/lean4/FermionSignAll.lean)
+- file: [atlas/ANA-320-FSP/lean4/FermionSignAll.lean](../../../../../../../../atlas/ANA-320-FSP/lean4/FermionSignAll.lean)
 - sha256 (`bytes`): `d86d833204ee0cefd0486bd5cf9622844712608771854534daa4991d62706866`
 - cited in: node.lean, node.source, record TFQ-1220
 - replay: `none`
-- check: `cd lean4 && lake build   # the library that contains atlas/archive/papers/core/fsp/lean4/FermionSignAll.lean`
+- check: `cd lean4 && lake build   # the library that contains atlas/ANA-320-FSP/lean4/FermionSignAll.lean`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
 |---|---|---|---|---|---|
@@ -56,14 +56,14 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `atlas/archive/papers/core/fsp/lean4/FrustratedSpectrumObstruction.lean`
+### Lean: `atlas/ANA-320-FSP/lean4/FrustratedSpectrumObstruction.lean`
 
-- file: [atlas/archive/papers/core/fsp/lean4/FrustratedSpectrumObstruction.lean](../../../../../../atlas/archive/papers/core/fsp/lean4/FrustratedSpectrumObstruction.lean)
+- file: [atlas/ANA-320-FSP/lean4/FrustratedSpectrumObstruction.lean](../../../../../../../../atlas/ANA-320-FSP/lean4/FrustratedSpectrumObstruction.lean)
 - sha256 (`bytes`): `85c88263bbce28035a35b9282b747a7e97959c514a66c3c49fa770d5db49f6cd`
 - cited in: node.lean, record TFQ-1220
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_fermion_sign.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_fermion_sign.json) (module `papers.core.fsp.lean4.FrustratedSpectrumObstruction`): recorded sha256 `85c88263bbce28035a35b9282b747a7e97959c514a66c3c49fa770d5db49f6cd` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
-- check: `cd lean4 && lake build   # the library that contains atlas/archive/papers/core/fsp/lean4/FrustratedSpectrumObstruction.lean`
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_fermion_sign.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_fermion_sign.json) (module `papers.core.fsp.lean4.FrustratedSpectrumObstruction`): recorded sha256 `85c88263bbce28035a35b9282b747a7e97959c514a66c3c49fa770d5db49f6cd` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
+- check: `cd lean4 && lake build   # the library that contains atlas/ANA-320-FSP/lean4/FrustratedSpectrumObstruction.lean`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
 |---|---|---|---|---|---|
@@ -71,14 +71,14 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `atlas/archive/papers/core/fsp/lean4/MeronCharacter.lean`
+### Lean: `atlas/ANA-320-FSP/lean4/MeronCharacter.lean`
 
-- file: [atlas/archive/papers/core/fsp/lean4/MeronCharacter.lean](../../../../../../atlas/archive/papers/core/fsp/lean4/MeronCharacter.lean)
+- file: [atlas/ANA-320-FSP/lean4/MeronCharacter.lean](../../../../../../../../atlas/ANA-320-FSP/lean4/MeronCharacter.lean)
 - sha256 (`bytes`): `0252c6f943a0bdf6a9975a60cbc041c932c58fe9cf335fa3381f1c987b9e1870`
 - cited in: node.lean, record TFQ-1220
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_fermion_sign.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_fermion_sign.json) (module `papers.core.fsp.lean4.MeronCharacter`): recorded sha256 `0252c6f943a0bdf6a9975a60cbc041c932c58fe9cf335fa3381f1c987b9e1870` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
-- check: `cd lean4 && lake build   # the library that contains atlas/archive/papers/core/fsp/lean4/MeronCharacter.lean`
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_fermion_sign.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_fermion_sign.json) (module `papers.core.fsp.lean4.MeronCharacter`): recorded sha256 `0252c6f943a0bdf6a9975a60cbc041c932c58fe9cf335fa3381f1c987b9e1870` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
+- check: `cd lean4 && lake build   # the library that contains atlas/ANA-320-FSP/lean4/MeronCharacter.lean`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
 |---|---|---|---|---|---|
@@ -109,7 +109,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1220_fsp_master_dichotomy_refuted.md`
 
-- file: [dag/derivations/26_fsp/tfq_1220_fsp_master_dichotomy_refuted.md](../../../../../../dag/derivations/26_fsp/tfq_1220_fsp_master_dichotomy_refuted.md)
+- file: [dag/derivations/26_fsp/tfq_1220_fsp_master_dichotomy_refuted.md](../../../../../../26_fsp/tfq_1220_fsp_master_dichotomy_refuted.md)
 - sha256 (`lf-normalised`): `88fd3b4172d9e2039fc9a2dfd4756030ad359d495c678f0bcbce38ff74c74b21`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1220

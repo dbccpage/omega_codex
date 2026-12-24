@@ -4,7 +4,7 @@
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** OWE-9000 is the historical obligation extended on its stated terms by the Lean module. This note records the finite census. It does not replace `null_point`, `low_rank`, `contraction_rows`, `first_budgets`, or `tree_bound`. It does not claim every codimension. It does not claim every count list.
 - **Counterexamples / Excluded Scope** countermodel: the coordinate pair \((1,1)\). obstructs: reading the census as every codimension. countermodel: bit width \(5\). obstructs: reading the zero and encode laws as every width. countermodel: branch index \(5\). obstructs: reading the four products as every depth. countermodel: the trilinear form on \((1,0)\) with value true at \((e,e,e)\). obstructs: reading `low_rank` as applying where the contraction does not vanish on \(K \times K\). countermodel: a \(j=1\) list of length \(3\), for instance \((9,9,9)\). obstructs: reading the census as every admissible list. countermodel: a \(j=0\) list of length \(10\). obstructs: reading a list past the arity bound as a row.
-- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/Math/Computation/PeelCandidateBounds.lean) · [Rust census](../../../code/rust/src/spine/succession/peel_candidate_bounds.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/PeelCandidateBounds.json)
+- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/Math/Computation/PeelCandidateBounds.lean) · [Rust census](../../../code/rust/math/information_theory/succession/peel_candidate_bounds.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/PeelCandidateBounds.json)
 
 ## Census
 
@@ -51,11 +51,11 @@ The entry-slot cost is \(341+11+4098+8404\). The receipt `PeelCandidateBounds.js
 
 ## Atlas summary
 
-Source: [der_16214_peel_candidate_bounds.md](../../../atlas/der_16214_peel_candidate_bounds.md).
+Source: [der_16214_peel_candidate_bounds.md](atlas_summaries/der_16214_peel_candidate_bounds.md).
 
 The Lean module `Computation.PeelCandidateBounds` is unchanged. In binary coordinates adapted to a null subspace of codimension \(k\), a \((k+1)\)-window avoiding the radical supplies a nonradical null-subspace point. Every contraction there factors through two \(k\)-bit row coordinates. A nonzero symmetric bilinear form vanishing on \(K \times K\) has a nonzero row annihilating \(K\). The product bounds include \(9\), \(945\), \(893025\), and \(7059362625\). The receipt allows only `propext` and `Quot.sound`. This census does not claim every codimension or every count list.
 
-The Rust census is `code/rust/src/spine/succession/peel_candidate_bounds.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`. Widths, branch products, and list entries stay integers, and the products are `u128` values. No floating value is formed.
+The Rust census is `code/rust/math/information_theory/succession/peel_candidate_bounds.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`. Widths, branch products, and list entries stay integers, and the products are `u128` values. No floating value is formed.
 
 - Task: check the zero laws and the encode-unpack inverse, the four branch products, every linear window, every trilinear Boolean cube on the listed pairs, and the listed count lists. Comparison class: bit widths \(0\) through \(4\) (\(31\) vectors and \(341\) pairs); branch indices \(1\) through \(4\); coordinate pairs \((0,0)\), \((0,1)\), and \((1,0)\) only; \(7\) linear windows and \(514\) Boolean cubes on those pairs, of which \(5\) cubes are trilinear; every admissible count list at \(j=0\) (\(1023\) lists); and at \(j=1\) only lengths \(0\) through \(2\) (\(111\) lists). Cost: \(341\) vector pairs, \(11\) basis images, \(4098\) cube bits, and \(8404\) list entries. A fifth bit is not a row. A pair \((1,1)\) is not a row. A branch index of \(5\) is not a row. A \(j=1\) list of length \(3\) is not a row.
 

@@ -19,7 +19,7 @@ parents:
   - "OWE-03"
 children: []
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g10/tests/test_rung_succession_count_mutations.rs"
 ledger_rows:
   - "N12"

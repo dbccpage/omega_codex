@@ -60,21 +60,21 @@
         "matches": true
       },
       {
-        "path": "atlas/atlas.md",
+        "path": "atlas/documentation/claims_and_dag/atlas.md",
         "pr_sha": "a35bb8393b9f04c9ff672dfe1dc74a2fecc80f8d",
         "main_sha": "a35bb8393b9f04c9ff672dfe1dc74a2fecc80f8d",
         "local_sha": "a35bb8393b9f04c9ff672dfe1dc74a2fecc80f8d",
         "matches": true
       },
       {
-        "path": "atlas/atlas_change_log.md",
+        "path": "atlas/documentation/claims_and_dag/atlas_change_log.md",
         "pr_sha": "e2ff453fac6444fb6e8cefdca68905ccb2d4f7bb",
         "main_sha": "e2ff453fac6444fb6e8cefdca68905ccb2d4f7bb",
         "local_sha": "e2ff453fac6444fb6e8cefdca68905ccb2d4f7bb",
         "matches": true
       },
       {
-        "path": "atlas/atlas_claim_ledger.md",
+        "path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
         "pr_sha": "58bd8523045cab787e2e071c29773e7e921be5ff",
         "main_sha": "58bd8523045cab787e2e071c29773e7e921be5ff",
         "local_sha": "58bd8523045cab787e2e071c29773e7e921be5ff",
@@ -305,21 +305,21 @@
         "matches": true
       },
       {
-        "path": "docs/codex_spine.md",
+        "path": "../../../../08_spine/codex_spine.md",
         "pr_sha": "b995cbb48383a1ed6629228abdb7f0682ca457f8",
         "main_sha": "b995cbb48383a1ed6629228abdb7f0682ca457f8",
         "local_sha": "b995cbb48383a1ed6629228abdb7f0682ca457f8",
         "matches": true
       },
       {
-        "path": "docs/gated_execution_receipts/test_f2_calculus.json",
+        "path": "../../../../integration/verification/evidence/gated_execution_receipts/test_f2_calculus.json",
         "pr_sha": "ee1049cbf02937d1c485c3232becbd3dc41402aa",
         "main_sha": "ee1049cbf02937d1c485c3232becbd3dc41402aa",
         "local_sha": "ee1049cbf02937d1c485c3232becbd3dc41402aa",
         "matches": true
       },
       {
-        "path": "docs/lean_receipt_modules.json",
+        "path": "../../../../integration/verification/lean_receipt_modules.json",
         "pr_sha": "d2a34a040f50e949fa37db87d182dab0c6f3f3da",
         "main_sha": "d2a34a040f50e949fa37db87d182dab0c6f3f3da",
         "local_sha": "d2a34a040f50e949fa37db87d182dab0c6f3f3da",
@@ -347,21 +347,21 @@
         "matches": true
       },
       {
-        "path": "research/products/2026-11-13_omega_products/s4/review/f2_local_calculus/README.md",
+        "path": "../../../../integration/omega_products_2026-11-13/s4/review/f2_local_calculus/README.md",
         "pr_sha": "8aa1d437d53bf98ceb996cbd7acf6fb350d4dc7e",
         "main_sha": "8aa1d437d53bf98ceb996cbd7acf6fb350d4dc7e",
         "local_sha": "8aa1d437d53bf98ceb996cbd7acf6fb350d4dc7e",
         "matches": true
       },
       {
-        "path": "research/products/2026-11-13_omega_products/s4/review/f2_local_calculus/circuit_lean_receipt.json",
+        "path": "../../../../integration/omega_products_2026-11-13/s4/review/f2_local_calculus/circuit_lean_receipt.json",
         "pr_sha": "b4180af9c7b6683fbb08f979ec1dd6982533b10a",
         "main_sha": "b4180af9c7b6683fbb08f979ec1dd6982533b10a",
         "local_sha": "b4180af9c7b6683fbb08f979ec1dd6982533b10a",
         "matches": true
       },
       {
-        "path": "research/products/2026-11-13_omega_products/s4/review/f2_local_calculus/s3_regression_lean_receipt.json",
+        "path": "../../../../integration/omega_products_2026-11-13/s4/review/f2_local_calculus/s3_regression_lean_receipt.json",
         "pr_sha": "2d6c9089f4039ffb1e1696fb8bceb1cbeece4bb9",
         "main_sha": "2d6c9089f4039ffb1e1696fb8bceb1cbeece4bb9",
         "local_sha": "2d6c9089f4039ffb1e1696fb8bceb1cbeece4bb9",
@@ -371,7 +371,7 @@
   },
   "critical_raw_files": [
     {
-      "path": "docs/gated_execution_receipts/test_f2_calculus.json",
+      "path": "../../../../integration/verification/evidence/gated_execution_receipts/test_f2_calculus.json",
       "sha256": "83cf7d775bcf0661b7cba505e728ced0bb90dada401cc0e6bd9d8143a17d8089",
       "bytes": 2346
     }
@@ -388,12 +388,12 @@
       "matches": true
     },
     {
-      "path": "fm/lean/ConstructiveOrderedField.lean",
+      "path": "fm/lean/Math/Algebra/ConstructiveOrderedField.lean",
       "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
       "matches": true
     },
     {
-      "path": "fm/lean/ConstructiveRationalHost.lean",
+      "path": "fm/lean/Math/Algebra/ConstructiveRationalHost.lean",
       "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
       "matches": true
     },
@@ -418,12 +418,12 @@
       "matches": true
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+      "path": "atlas/ANA-090-LGGR-I/lean4/06_activation_density.lean",
       "sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
       "matches": true
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.md",
       "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
       "matches": true
     }
@@ -455,12 +455,12 @@
       "matches": true
     },
     {
-      "path": "fm/lean/ConstructiveOrderedField.lean",
+      "path": "fm/lean/Math/Algebra/ConstructiveOrderedField.lean",
       "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
       "matches": true
     },
     {
-      "path": "fm/lean/ConstructiveRationalHost.lean",
+      "path": "fm/lean/Math/Algebra/ConstructiveRationalHost.lean",
       "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
       "matches": true
     },
@@ -502,37 +502,37 @@
     "corrupted_tables_rejected": 16,
     "logs": {
       "lean": {
-        "path": "dag/derivations/09_information/f2_reconciliation/lean_execution.txt",
+        "path": "dag/derivations/09_information/f2_reconciliation/evidence/lean_execution.txt",
         "sha256": "feb5c49f8027872428c7aabc481cf30f85e3f4a0e7937fe724f774698c23b652",
         "bytes": 158
       },
       "rust_lean_replay": {
-        "path": "dag/derivations/09_information/f2_reconciliation/rust_lean_replay_execution.txt",
+        "path": "dag/derivations/09_information/f2_reconciliation/evidence/rust_lean_replay_execution.txt",
         "sha256": "8ca2d253095a3774cd3eabb1ceb9ed124e6b2339c944975e374040db78544a63",
         "bytes": 608
       },
       "calculus_receipt": {
-        "path": "dag/derivations/09_information/f2_reconciliation/calculus_receipt_execution.txt",
+        "path": "dag/derivations/09_information/f2_reconciliation/evidence/calculus_receipt_execution.txt",
         "sha256": "41a191270f184deafe2745e15530ef7675c7927c96c749c8ad9584a38c47b8f9",
         "bytes": 3421
       },
       "activation_receipt": {
-        "path": "dag/derivations/09_information/f2_reconciliation/activation_receipt_execution.txt",
+        "path": "dag/derivations/09_information/f2_reconciliation/evidence/activation_receipt_execution.txt",
         "sha256": "ba778c40a89553314677d5e764e4f13883ccef455485488c626f8cc78419024d",
         "bytes": 2878
       },
       "atlas": {
-        "path": "dag/derivations/09_information/f2_reconciliation/atlas_execution.txt",
+        "path": "dag/derivations/09_information/f2_reconciliation/evidence/atlas_execution.txt",
         "sha256": "7091c7fd249e78fd6cc06433e889d7ad558019378d6de0114153e1494956b732",
         "bytes": 76
       },
       "dag": {
-        "path": "dag/derivations/09_information/f2_reconciliation/dag_execution.txt",
+        "path": "dag/derivations/09_information/f2_reconciliation/evidence/dag_execution.txt",
         "sha256": "1b4b65b89a9448fe040e0c894e25740fd8cc46dd150b3d75c7f09fd2f7b387e1",
         "bytes": 403
       },
       "spine": {
-        "path": "dag/derivations/09_information/f2_reconciliation/spine_execution.txt",
+        "path": "dag/derivations/09_information/f2_reconciliation/evidence/spine_execution.txt",
         "sha256": "349b31ef6d72890729d1ed8fdd9cb2b1a6d2aa0d37da68ea07c72e33c4081312",
         "bytes": 32
       }
@@ -610,21 +610,21 @@
         "matches": true
       },
       {
-        "path": "atlas/atlas.md",
+        "path": "atlas/documentation/claims_and_dag/atlas.md",
         "pr_sha": "246d1e89cdd96493fff365d6caa2fcf278d6fd96",
         "tree_sha": "246d1e89cdd96493fff365d6caa2fcf278d6fd96",
         "local_sha": "246d1e89cdd96493fff365d6caa2fcf278d6fd96",
         "matches": true
       },
       {
-        "path": "atlas/atlas_change_log.md",
+        "path": "atlas/documentation/claims_and_dag/atlas_change_log.md",
         "pr_sha": "acfd5b38bf123e780c519ea9744d9a4862c0c885",
         "tree_sha": "acfd5b38bf123e780c519ea9744d9a4862c0c885",
         "local_sha": "acfd5b38bf123e780c519ea9744d9a4862c0c885",
         "matches": true
       },
       {
-        "path": "atlas/atlas_claim_ledger.md",
+        "path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
         "pr_sha": "22734da489fb430b049c15f61e8ca07ee9053952",
         "tree_sha": "22734da489fb430b049c15f61e8ca07ee9053952",
         "local_sha": "22734da489fb430b049c15f61e8ca07ee9053952",
@@ -645,56 +645,56 @@
         "matches": true
       },
       {
-        "path": "dag/derivations/09_information/f2_reconciliation/activation_receipt_execution.txt",
+        "path": "dag/derivations/09_information/f2_reconciliation/evidence/activation_receipt_execution.txt",
         "pr_sha": "e8e074fdda375adc30888c88ff3dbd0877f2dfdf",
         "tree_sha": "e8e074fdda375adc30888c88ff3dbd0877f2dfdf",
         "local_sha": "e8e074fdda375adc30888c88ff3dbd0877f2dfdf",
         "matches": true
       },
       {
-        "path": "dag/derivations/09_information/f2_reconciliation/atlas_execution.txt",
+        "path": "dag/derivations/09_information/f2_reconciliation/evidence/atlas_execution.txt",
         "pr_sha": "d309f91464dea117e10a5a634d1ab53caeb604bd",
         "tree_sha": "d309f91464dea117e10a5a634d1ab53caeb604bd",
         "local_sha": "d309f91464dea117e10a5a634d1ab53caeb604bd",
         "matches": true
       },
       {
-        "path": "dag/derivations/09_information/f2_reconciliation/calculus_receipt_execution.txt",
+        "path": "dag/derivations/09_information/f2_reconciliation/evidence/calculus_receipt_execution.txt",
         "pr_sha": "908a2173c37d1ede4bbfdf27e0a3918d9d1e16e6",
         "tree_sha": "908a2173c37d1ede4bbfdf27e0a3918d9d1e16e6",
         "local_sha": "908a2173c37d1ede4bbfdf27e0a3918d9d1e16e6",
         "matches": true
       },
       {
-        "path": "dag/derivations/09_information/f2_reconciliation/dag_execution.txt",
+        "path": "dag/derivations/09_information/f2_reconciliation/evidence/dag_execution.txt",
         "pr_sha": "3469bf54d765410fa2579e715e290d23dd8f2d72",
         "tree_sha": "3469bf54d765410fa2579e715e290d23dd8f2d72",
         "local_sha": "3469bf54d765410fa2579e715e290d23dd8f2d72",
         "matches": true
       },
       {
-        "path": "dag/derivations/09_information/f2_reconciliation/lean_execution.txt",
+        "path": "dag/derivations/09_information/f2_reconciliation/evidence/lean_execution.txt",
         "pr_sha": "5385bbb63cfdbc55cb95ca629c906d6c1c61945b",
         "tree_sha": "5385bbb63cfdbc55cb95ca629c906d6c1c61945b",
         "local_sha": "5385bbb63cfdbc55cb95ca629c906d6c1c61945b",
         "matches": true
       },
       {
-        "path": "dag/derivations/09_information/f2_reconciliation/remote_reconciliation.json",
+        "path": "dag/derivations/09_information/f2_reconciliation/evidence/remote_reconciliation.json",
         "pr_sha": "2ffc0492001dd41cfc78466193a21809a1576029",
         "tree_sha": "2ffc0492001dd41cfc78466193a21809a1576029",
         "local_sha": "2ffc0492001dd41cfc78466193a21809a1576029",
         "matches": true
       },
       {
-        "path": "dag/derivations/09_information/f2_reconciliation/rust_lean_replay_execution.txt",
+        "path": "dag/derivations/09_information/f2_reconciliation/evidence/rust_lean_replay_execution.txt",
         "pr_sha": "a7f530973a457792ea3e88a38762d1398051f35c",
         "tree_sha": "a7f530973a457792ea3e88a38762d1398051f35c",
         "local_sha": "a7f530973a457792ea3e88a38762d1398051f35c",
         "matches": true
       },
       {
-        "path": "dag/derivations/09_information/f2_reconciliation/spine_execution.txt",
+        "path": "dag/derivations/09_information/f2_reconciliation/evidence/spine_execution.txt",
         "pr_sha": "2c286aa413ae598d40bedc9a5bf4ce6ee0c6c6a1",
         "tree_sha": "2c286aa413ae598d40bedc9a5bf4ce6ee0c6c6a1",
         "local_sha": "2c286aa413ae598d40bedc9a5bf4ce6ee0c6c6a1",

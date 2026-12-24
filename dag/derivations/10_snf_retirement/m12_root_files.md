@@ -23,6 +23,6 @@ README.md and pyproject.toml name MIT. The LICENSE heading is Apache License, Ve
 | README.md | none |
 | scripts/browser_smoke.cjs | none |
 | scripts/http_smoke.py | none |
-| scripts/installed_smoke.py | none |
+| ../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/scripts/installed_smoke.py | none |
 
 The Rust check is code/rust/checks/checks_g03/tests/test_snf_retirement_m12.rs.

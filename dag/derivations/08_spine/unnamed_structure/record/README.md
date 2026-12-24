@@ -13,7 +13,7 @@ The main floor results replay on the Bool presentation.
 3. A selected end for the oriented comparison and decidable equality for its pointed universal property. Uniform binary selection suffices for both.
 4. A separate Option extension for the third-place countermodel. It is outside the floor bill.
 
-[C6 theorem table and proofs](C6/REPORT.md)
+[C6 theorem table and proofs](C6/report.md)
 
 ## Six criteria
 
@@ -33,7 +33,7 @@ The main floor results replay on the Bool presentation.
 - The checker still needs a verified realization in its own language.
 - A physical regime selector, and a claim that anything occurred, each need further premises.
 
-The [registration record](REGISTRATION.md) gives the DAG and spine locations for U0, the oriented comparison and the side branches.
+The [registration record](registration.md) gives the DAG and spine locations for U0, the oriented comparison and the side branches.
 
 ## Replay
 
@@ -48,4 +48,4 @@ and writes products under the ignored Lake directory. It leaves the checked-in
 axiom reports and historical receipts intact. Each amended statement has a
 compiled refutation and a separate type-check rejection.
 
-[Registration proposal](PROPOSAL.md) · [Branch reconciliation](C6/RECONCILE.md) · [Prompt review](C6/PROMPT_REVIEW.md)
+[Registration proposal](proposal.md) · [Branch reconciliation](C6/reconcile.md) · [Prompt review](C6/prompt_review.md)

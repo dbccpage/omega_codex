@@ -13,7 +13,7 @@
 ## Introduction
 
 This note gives written proofs of the results of the dressing-field material in
-[ravera_dfm_dossier.md](../../../../dag/derivations/24_dressing_field/ravera_dfm_dossier.md) and of the two-stage Borel dressing (records
+[ravera_dfm_dossier.md](../../../../24_dressing_field/ravera_dfm_dossier.md) and of the two-stage Borel dressing (records
 TFQ-0016, TFQ-0398, TFQ-0399, TFQ-0400) that the derivation DAG (`dag/derivation_dag.json`)
 records as proved in Lean. Each section states one result, proves it, and names the Lean
 declarations that check it. The DAG identifier is on the line beginning *DAG node*.
@@ -84,9 +84,9 @@ Lean: `lean4/FiniteGraphDressing.lean::neutralizable_iff_closed_walks_forest` (1
 rooted forest given by root paths, `lean4/FiniteGraphDressing.lean::tree_dressing_iff`,
 `lean4/FiniteGraphDressing.lean::change_dressing` and
 `lean4/FiniteGraphDressing.lean::neutralizers_constant` (3), for an arbitrary group.
-`fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::spanning_tree_nonabelian_mat2_factorization` checks the
+`fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean::spanning_tree_nonabelian_mat2_factorization` checks the
 triangle for rational $2\times2$ matrices with right inverses, using
-`fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::mat2_mul_assoc`.
+`fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean::mat2_mul_assoc`.
 
 ---
 
@@ -224,9 +224,9 @@ $u^\dagger\Phi=\frac1r(\phi_0\phi_+-\phi_+\phi_0,\;\bar\phi_+\phi_++\bar\phi_0\p
 So the three Goldstone directions are removed by a field-dependent $SU(2)$ element, and the
 remaining component is the radius.
 
-Lean: `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::ew_gaussian_4d_goldstone_elimination` checks the four
+Lean: `fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean::ew_gaussian_4d_goldstone_elimination` checks the four
 real components of $u^\dagger\Phi=(0,r)$.
-`fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::ew_dfm_goldstone_elimination_on_sphere` checks the real
+`fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean::ew_dfm_goldstone_elimination_on_sphere` checks the real
 case: determinant $1$, $u^{\mathsf T}u=I$ and the image $(0,r)$. Unitarity and $\det=1$ of the
 complex $u$, as proved above, are not in Lean. Neither is the covariance $u(g\Phi)=g\,u(\Phi)$.
 
@@ -253,8 +253,8 @@ directly. Finally $M_Z^2\cos^2\theta_W=\frac{v^2\Delta}{4}\cdot\frac{g^2}{\Delta
 Here $M_Z^2$, $M_W^2$ and $\rho$ are defined by these formulas. They are not derived from a
 Lagrangian.
 
-Lean: `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::weinberg_projectors_complete_orthogonal_idempotent`,
-`fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::ew_custodial_rho_eq_one`.
+Lean: `fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean::weinberg_projectors_complete_orthogonal_idempotent`,
+`fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean::ew_custodial_rho_eq_one`.
 
 ### 3.3 Anomaly polynomials as functions of the number of colours
 
@@ -281,8 +281,8 @@ from the standard triangle-diagram computation, which is not reproduced. The dos
 cubic trace as $\frac34(3-N_c)$, which disagrees with the computation above; the value
 $\frac{3-N_c}4$ is the correct one.
 
-Lean: `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::sm_anomaly_polynomials_general_nc`,
-`fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::sm_all_four_anomalies_cancel_at_nc3_and_fail_at_nc1`.
+Lean: `fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean::sm_anomaly_polynomials_general_nc`,
+`fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean::sm_all_four_anomalies_cancel_at_nc3_and_fail_at_nc1`.
 
 ### 3.4 Quark mixing: cycle count, rephasing invariance and two generations
 
@@ -312,11 +312,11 @@ $\operatorname{Im}Q$ is the Jarlskog invariant, and (iii) says it vanishes for t
 further count, that unitarity leaves $(n-1)(n-2)/2$ CP phases among the $(n-1)^2$ cycle phases
 ($0,0,1,3$ for $n=1,2,3,4$), is the standard result and is not proved here.
 
-Lean: `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::ckm_bipartite_dfm_parameter_count` (the identity
+Lean: `fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean::ckm_bipartite_dfm_parameter_count` (the identity
 $n^2-(2n-1)=(n-1)^2$ and the four values),
-`fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::jarlskog_quartet_rephasing_dressing_invariance`
+`fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean::jarlskog_quartet_rephasing_dressing_invariance`
 (single-vertex steps over $\mathbb Q(i)$),
-`fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::two_gen_cabibbo_artificial_cp_phase_zero`.
+`fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean::two_gen_cabibbo_artificial_cp_phase_zero`.
 
 ### 3.5 Boosts of the Minkowski plane
 
@@ -339,5 +339,5 @@ With $\beta=\tanh(\chi/2)$ this is the boost of rapidity $\chi$. The rational pa
 reaches every boost with rational $\cosh\chi$ and $\sinh\chi$. The four-dimensional statements and
 the velocity-addition law are not in Lean.
 
-Lean: `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::lorentz_boost_preserves_minkowski_and_det_one`,
-`fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::cartan_regge_tetrad_dressed_metric_invariance`.
+Lean: `fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean::lorentz_boost_preserves_minkowski_and_det_one`,
+`fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean::cartan_regge_tetrad_dressed_metric_invariance`.

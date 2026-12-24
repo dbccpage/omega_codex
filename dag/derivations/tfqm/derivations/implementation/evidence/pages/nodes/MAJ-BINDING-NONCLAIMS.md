@@ -58,7 +58,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/28_majorana/tfq_1166_maj_binding_nonclaims.md`
 
-- file: [dag/derivations/28_majorana/tfq_1166_maj_binding_nonclaims.md](../../../../../../dag/derivations/28_majorana/tfq_1166_maj_binding_nonclaims.md)
+- file: [dag/derivations/28_majorana/tfq_1166_maj_binding_nonclaims.md](../../../../../../28_majorana/tfq_1166_maj_binding_nonclaims.md)
 - sha256 (`lf-normalised`): `70b7c21e39f3bfa25f879d2a86f3098a9ffb87abcbf2cd557135a2e8cad424e4`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1166

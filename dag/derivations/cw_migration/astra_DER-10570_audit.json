@@ -197,7 +197,7 @@
           "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
           "corpus": "omega_codex",
           "converted_to_md": false,
-          "repo_path": "atlas/atlas_claim_ledger.md"
+          "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md"
         }
       }
     ]
@@ -241,7 +241,7 @@
           "store_id": null,
           "score": 0.3415,
           "attributes": {
-            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
+            "repo_path": "atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -258,7 +258,7 @@
           "store_id": null,
           "score": 0.3298,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -266,7 +266,7 @@
             "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
             "orig_ext": ".md"
           },
-          "text_preview": "rs](../code/rust/src/spine/information/report_grounded_improvement.rs)\n- Document references: [dag/derivations/01_pregenesis/foundation_notes/research_map.md](../dag/derivations/01_pregenesis/foundation_notes/research_map.md), [dag/derivations/09_information/der_154_report_grounded_improvement_charged_horizon.md](../dag/derivations/09_information/der_154_report_grounded_improvement_charged_horizon"
+          "text_preview": "rs](../../../code/rust/math/information_theory/information/report_grounded_improvement.rs)\n- Document references: [dag/derivations/01_pregenesis/foundation_notes_research_map.md](../01_pregenesis/foundation_notes_research_map.md), [dag/derivations/09_information/der_154_report_grounded_improvement_charged_horizon.md](../dag/derivations/09_information/der_154_report_grounded_improvement_charged_horizon"
         },
         {
           "result_index": 3,
@@ -326,7 +326,7 @@
           "store_id": null,
           "score": 0.3165,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -377,7 +377,7 @@
           "store_id": null,
           "score": 0.3098,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -443,7 +443,7 @@
           "store_id": null,
           "score": 0.6386,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -451,7 +451,7 @@
             "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
             "orig_ext": ".md"
           },
-          "text_preview": "<a id=\"der-11020\"></a>\n\n## DER-11020 \u00b7 Balanced residual against the least L1 residual: equal on the 3-cycle, 6|c| against 4|c| on two triangles sharing an edge\n\n**DERIVED** \u00b7 `LEAN4_AND_RUST_VERIFIED` \u00b7 Obstruction geometry\n\nIn fm/lean/HarmonicResidualL1.lean (new core-only derivation; axioms within propext and Quot.sound; no imports; the claim is the row phi1_d_sel.rs of dag/de"
+          "text_preview": "<a id=\"der-11020\"></a>\n\n## DER-11020 \u00b7 Balanced residual against the least L1 residual: equal on the 3-cycle, 6|c| against 4|c| on two triangles sharing an edge\n\n**DERIVED** \u00b7 `LEAN4_AND_RUST_VERIFIED` \u00b7 Obstruction geometry\n\nIn fm/lean/Math/Analysis/HarmonicResidualL1.lean (new core-only derivation; axioms within propext and Quot.sound; no imports; the claim is the row phi1_d_sel.rs of dag/de"
         },
         {
           "result_index": 1,
@@ -1050,7 +1050,7 @@
           "store_id": null,
           "score": 0.2689,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -1067,7 +1067,7 @@
           "store_id": null,
           "score": 0.2681,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -1075,7 +1075,7 @@
             "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
             "orig_ext": ".md"
           },
-          "text_preview": "- Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))\n- Belongs next to: [DER-342](#der-342)\n- Document references: [dag/derivations/integration/omega_products_2026-11-13/s4/review/REVIEW.md](../dag/derivations/integration/omega_products_2026-11-13/s4/review/REVIEW.md)\n\n<a id=\"owe-4261\"></a>\n\n## OWE-4261 \u00b7 Diagonal evaluation fiber of every finite observer O_k contains two non-"
+          "text_preview": "- Terms: `recovered_claim_intake_2026_11_16` (from [OWE-3000](#owe-3000))\n- Belongs next to: [DER-342](#der-342)\n- Document references: [dag/derivations/integration/omega_products_2026-11-13/s4/review/REVIEW.md](../integration/omega_products_2026-11-13/s4/review/REVIEW.md)\n\n<a id=\"owe-4261\"></a>\n\n## OWE-4261 \u00b7 Diagonal evaluation fiber of every finite observer O_k contains two non-"
         }
       ]
     },
@@ -1131,7 +1131,7 @@
           "store_id": null,
           "score": 0.2576,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -1139,7 +1139,7 @@
             "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
             "orig_ext": ".md"
           },
-          "text_preview": "rs), [code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs](../code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs), [code/rust/checks/checks_g05/src/bin/check_cycle_balance_phi1.rs](../code/rust/checks/checks_g05/src/bin/check_cycle_balance_phi1.rs), [code/rust/checks/checks_g05/tests/test_cycle_balance_phi1.rs](../code/rust/checks/checks_g05/tests/test_cycle_balance_phi1.rs), [code/ru"
+          "text_preview": "rs), [code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs](../code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs), [code/rust/checks/checks_g05/bin/check_cycle_balance_phi1.rs](../../../code/rust/checks/checks_g05/bin/check_cycle_balance_phi1.rs), [code/rust/checks/checks_g05/tests/test_cycle_balance_phi1.rs](../../../code/rust/checks/checks_g05/tests/test_cycle_balance_phi1.rs), [code/ru"
         },
         {
           "result_index": 3,
@@ -1148,7 +1148,7 @@
           "store_id": null,
           "score": 0.2563,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -1156,7 +1156,7 @@
             "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
             "orig_ext": ".md"
           },
-          "text_preview": "md)\n- Lean: [fm/lean/Math/WitnessedDifference/WdpBatch2.lean](../lean4/WitnessedDifference/WdpBatch2.lean) \u00b7 `WitnessedDifference.WdpBatch2`\n- Lean declarations: `failed_sameness_not_interchangeable`, `failed_sameness_is_local`, `failed_sameness_supplies_no_order`, `algebraic_difference_separation`, `active_closure_forces_positive_phi`, `diagnostic_trichotomy_exclusive_exhaustive`, `no_reverse_bound_when"
+          "text_preview": "md)\n- Lean: [fm/lean/Math/WitnessedDifference/WdpBatch2.lean](../../../fm/lean/Math/WitnessedDifference/WdpBatch2.lean) \u00b7 `WitnessedDifference.WdpBatch2`\n- Lean declarations: `failed_sameness_not_interchangeable`, `failed_sameness_is_local`, `failed_sameness_supplies_no_order`, `algebraic_difference_separation`, `active_closure_forces_positive_phi`, `diagnostic_trichotomy_exclusive_exhaustive`, `no_reverse_bound_when"
         },
         {
           "result_index": 4,
@@ -1190,7 +1190,7 @@
             "sha256": "d591b886ba7f6a2793db848749204df4633527b1b5a06f400108c8143dd1bff2",
             "orig_ext": ".md"
           },
-          "text_preview": "lean`](../../../lean4/WitnessedDifference/SimplicialCochainComplexSlice.lean) (`WitnessedDifference.SimplicialCochainComplexSlice`) | 59 | [`lean_receipts/wdp_simplicial_cochain_complex_slice_verification.json`](lean_receipts/wdp_simplicial_cochain_complex_slice_verification.json) | `S0_lean_core_host` (`OWE-01`) |\n\n- **Executable finite replay:** [`code/rust/src/spine/information/cohomology_stage"
+          "text_preview": "lean`](../../../fm/lean/Math/WitnessedDifference/SimplicialCochainComplexSlice.lean) (`WitnessedDifference.SimplicialCochainComplexSlice`) | 59 | [`lean_receipts/wdp_simplicial_cochain_complex_slice_verification.json`](lean_receipts/wdp_simplicial_cochain_complex_slice_verification.json) | `S0_lean_core_host` (`OWE-01`) |\n\n- **Executable finite replay:** [`code/rust/src/spine/information/cohomology_stage"
         },
         {
           "result_index": 6,
@@ -1199,7 +1199,7 @@
           "store_id": null,
           "score": 0.2385,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/src/memory_updates.rs",
+            "repo_path": "code/rust/cognitive_warfare/memory_updates.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -1207,7 +1207,7 @@
             "sha256": "72b4155ba15771feae8e6f233b5df25877a4f92dc09df06da0b1161f1fca10d2",
             "orig_ext": ".rs"
           },
-          "text_preview": "# `code/cognitive_warfare/src/memory_updates.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/cognitive_warfare/src/memory_updates.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `72b4155ba15771feae8e6f233b5df25877a4f92dc09df06da0b1161f1fca10d2`\n\n```rust\nuse std::hash::Hash;\r\n\r\nuse crate::report_fibers::{future_parti"
+          "text_preview": "# `code/rust/cognitive_warfare/memory_updates.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/cognitive_warfare/memory_updates.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `72b4155ba15771feae8e6f233b5df25877a4f92dc09df06da0b1161f1fca10d2`\n\n```rust\nuse std::hash::Hash;\r\n\r\nuse crate::report_fibers::{future_parti"
         },
         {
           "result_index": 7,
@@ -1224,7 +1224,7 @@
             "sha256": "d591b886ba7f6a2793db848749204df4633527b1b5a06f400108c8143dd1bff2",
             "orig_ext": ".md"
           },
-          "text_preview": "lean) (`WitnessedDifference.GraphTallyCohomology`) | 60 | [`lean_receipts/wdp_graph_tally_cohomology_verification.json`](lean_receipts/wdp_graph_tally_cohomology_verification.json) | `S0_lean_core_host` (`OWE-01`) |\n| `DER-14501` | `R4` | [`fm/lean/Math/WitnessedDifference/CechContextCohomology.lean`](../../../lean4/WitnessedDifference/CechContextCohomology.lean) (`WitnessedDifference.CechContextCohomolo"
+          "text_preview": "lean) (`WitnessedDifference.GraphTallyCohomology`) | 60 | [`lean_receipts/wdp_graph_tally_cohomology_verification.json`](lean_receipts/wdp_graph_tally_cohomology_verification.json) | `S0_lean_core_host` (`OWE-01`) |\n| `DER-14501` | `R4` | [`fm/lean/Math/WitnessedDifference/CechContextCohomology.lean`](../../../fm/lean/Math/WitnessedDifference/CechContextCohomology.lean) (`WitnessedDifference.CechContextCohomolo"
         },
         {
           "result_index": 8,
@@ -1249,7 +1249,7 @@
           "store_id": null,
           "score": 0.2354,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -1257,7 +1257,7 @@
             "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
             "orig_ext": ".md"
           },
-          "text_preview": "rs)\n- Rust modules: [code/rust/src/spine/succession/rejection_reuse.rs](../code/rust/src/spine/succession/rejection_reuse.rs)\n- Document references: [dag/derivations/01_pregenesis/foundation_notes/research_map.md](../dag/derivations/01_pregenesis/foundation_notes/research_map.md), [dag/derivations/06_wdp/tfq_0574_wdp_out_4_rejection_rule_reuse.md](../dag/derivations/06_wdp/tfq_0574_wdp_out_4_rejec"
+          "text_preview": "rs)\n- Rust modules: [code/rust/math/information_theory/succession/rejection_reuse.rs](../../../code/rust/math/information_theory/succession/rejection_reuse.rs)\n- Document references: [dag/derivations/01_pregenesis/foundation_notes_research_map.md](../01_pregenesis/foundation_notes_research_map.md), [dag/derivations/06_wdp/tfq_0574_wdp_out_4_rejection_rule_reuse.md](../dag/derivations/06_wdp/tfq_0574_wdp_out_4_rejec"
         },
         {
           "result_index": 10,
@@ -1266,7 +1266,7 @@
           "store_id": null,
           "score": 0.2327,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -1274,7 +1274,7 @@
             "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
             "orig_ext": ".md"
           },
-          "text_preview": "- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))\n- Lean: [fm/lean/Math/SnfRetirement/BqnfSlice.lean](../lean4/SnfRetirement/BqnfSlice.lean) \u00b7 `SnfRetirement.BqnfSlice`\n- Lean declarations: `circulation_of_coboundary`\n- Verification receipt: [dag/derivations/10_snf_retirement/lean_receipts/bqnf_slice_verification.json](../dag/derivations/10_snf_retirement/lean_receipts/bqnf_slice_verification.json)\n-"
+          "text_preview": "- Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))\n- Lean: [atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/BqnfSlice.lean](../../../atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/BqnfSlice.lean) \u00b7 `SnfRetirement.BqnfSlice`\n- Lean declarations: `circulation_of_coboundary`\n- Verification receipt: [dag/derivations/10_snf_retirement/evidence/lean_receipts/bqnf_slice_verification.json](../10_snf_retirement/evidence/lean_receipts/bqnf_slice_verification.json)\n-"
         },
         {
           "result_index": 11,
@@ -1291,7 +1291,7 @@
             "sha256": "209d760958ef0de6abe2482fe5e7c7786e1fb1dc59833a40622310040ef3f26a",
             "orig_ext": ".md"
           },
-          "text_preview": "lean) (`WitnessedDifference.WitnessedIdentityGroupoid`) | 27 | [`lean_receipts/wdp_witnessed_identity_groupoid_verification.json`](lean_receipts/wdp_witnessed_identity_groupoid_verification.json) | `S0_lean_core_host` (`OWE-01`) |\n| `DER-14301` | `R6` | [`fm/lean/Math/WitnessedDifference/ReadoutPathDescent.lean`](../../../lean4/WitnessedDifference/ReadoutPathDescent.lean) (`WitnessedDifference.ReadoutPat"
+          "text_preview": "lean) (`WitnessedDifference.WitnessedIdentityGroupoid`) | 27 | [`lean_receipts/wdp_witnessed_identity_groupoid_verification.json`](lean_receipts/wdp_witnessed_identity_groupoid_verification.json) | `S0_lean_core_host` (`OWE-01`) |\n| `DER-14301` | `R6` | [`fm/lean/Math/WitnessedDifference/ReadoutPathDescent.lean`](../../../fm/lean/Math/WitnessedDifference/ReadoutPathDescent.lean) (`WitnessedDifference.ReadoutPat"
         }
       ]
     }

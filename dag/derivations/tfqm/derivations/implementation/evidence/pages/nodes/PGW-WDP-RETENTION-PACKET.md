@@ -57,23 +57,23 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Python: `atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/observer.py`
+### Python: `atlas/ANA-004-WDP/code/witnessed_difference/observer.py`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/observer.py`
+- file: `atlas/ANA-004-WDP/code/witnessed_difference/observer.py`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: record TFQ-0541
 - counts toward the grade: no
 
-### Python: `atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/retention_choices.py`
+### Python: `atlas/ANA-004-WDP/code/witnessed_difference/retention_choices.py`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/retention_choices.py`
+- file: `atlas/ANA-004-WDP/code/witnessed_difference/retention_choices.py`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: record TFQ-0541
 - counts toward the grade: no
 
-### Documents and data: `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md`
+### Documents and data: `atlas/ANA-004-WDP/paper.md`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md`
+- file: `atlas/ANA-004-WDP/paper.md`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: node.source
 - counts toward the grade: no
@@ -87,7 +87,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/06_wdp/tfq_0541_wdp_retention_packet.md`
 
-- file: [dag/derivations/06_wdp/tfq_0541_wdp_retention_packet.md](../../../../../../dag/derivations/06_wdp/tfq_0541_wdp_retention_packet.md)
+- file: [dag/derivations/06_wdp/tfq_0541_wdp_retention_packet.md](../../../../../../06_wdp/tfq_0541_wdp_retention_packet.md)
 - sha256 (`lf-normalised`): `cacd451ed7b2cb032e435a7e73502321405fc5bcaa57c3b8f5cda78134d7d6a9`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-0541

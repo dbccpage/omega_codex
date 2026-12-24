@@ -21,7 +21,7 @@ ledger_rows:
   - "N04"
 lean_module: "WitnessedDifference.NineReadings"
 lean_file: "fm/lean/WitnessedDifference/NineReadings.lean"
-receipt: "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_nine_readings_verification.json"
+receipt: "dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_nine_readings_verification.json"
 lean_theorems:
   - "factors_through_point_iff"
   - "D_iff_ne"
@@ -170,10 +170,10 @@ lean_theorems:
   - "cell_sound"
   - "kind_tally"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g10/tests/test_nine_readings_mutations.rs"
   - "code/rust/tests/spine/distinction.rs"
-rust_oracle: "code/rust/src/spine/distinction.rs"
+rust_oracle: "code/rust/math/information_theory/distinction.rs"
 test_tiers:
   unit: "code/rust/tests/spine/distinction.rs"
   integration: "code/rust/tests/spine/distinction.rs"
@@ -192,7 +192,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Counterexamples / Excluded Scope** Both `tri` and `triSym` on 3 points are irreflexive (and `triSym` is symmetric) yet violate cotransitivity (`tri_not_cotrans`, `triSym_not_cotrans`); no decidable countermodel separates `(A, Bs, Bc, F)` from `Bl` (`no_dec_cm_*_bl`), leaving those four general implication cells OPEN (`OWE-44`).
 
-- **Lean / Rust / Receipt Pointers** [NineReadings Lean](../../../fm/lean/AnomalonCosmos/WitnessedDifference/NineReadings.lean) · [Lean receipt](evidence/lean_receipts/wdp_nine_readings_verification.json) · [Rust primitive check](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs) · [Rust spine distinction tests](../../../code/rust/tests/spine/distinction.rs)
+- **Lean / Rust / Receipt Pointers** [NineReadings Lean](../../../fm/lean/AnomalonCosmos/WitnessedDifference/NineReadings.lean) · [Lean receipt](evidence_lean_receipts_wdp_nine_readings_verification.json) · [Rust primitive check](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs) · [Rust spine distinction tests](../../../code/rust/tests/spine/distinction.rs)
 
 countermodel: On `Fin 3`, both directed `tri` and symmetric `triSym` satisfy irreflexivity (and symmetry for `triSym`) while failing cotransitivity (`tri_not_cotrans`, `triSym_not_cotrans`); separately, `merger_erases` on two points collapses difference under reflexive/diagonal merger.
 
@@ -202,7 +202,7 @@ obstructs: Three-point irreflexive or symmetric difference readings (`A`, `Bs`) 
 
 ### 1.1 Scope, source and layer
 
-Node `DER-103` (`L57-NINE-READINGS-MATRIX`), bucket `DERIVED`, status `LEAN4_AND_PYTHON_VERIFIED`, DAG layer `1_PRE_SEAL_MARK_AND_TORSOR`. In `docs/codex_spine.md` it is a derived node of rung 2 (Distinction).
+Node `DER-103` (`L57-NINE-READINGS-MATRIX`), bucket `DERIVED`, status `LEAN4_AND_PYTHON_VERIFIED`, DAG layer `1_PRE_SEAL_MARK_AND_TORSOR`. In `../08_spine/codex_spine.md` it is a derived node of rung 2 (Distinction).
 
 - **Layer of the claim**: formal distinction; the DAG statement says: not an obstruction or a witnessing.
 - **Source**: Core-only reconstruction of `19L57G1@217130a:lean4/Derivation/PrimitiveCore.lean` and `PrimDiff.lean`. The module imports `WitnessedDifference.ApartnessSchemaPrices` (DER-90) for `Located`, `Cotrans` and `located_of_decidable`.
@@ -271,7 +271,7 @@ A `Setting` has `X`, `r : X → X → Prop`, `a b : X`, `ret prot : X → X → 
 
 - **Module**: `WitnessedDifference.NineReadings`, file `fm/lean/WitnessedDifference/NineReadings.lean`.
 - **Imports**: `WitnessedDifference.ApartnessSchemaPrices`. No Mathlib.
-- **Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_nine_readings_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
+- **Receipt**: `dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_nine_readings_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
 - **Source hash in the receipt**: `55cf3cb997bcf9095bc21cb2d5f010d157ccd7cca64274b232741ab8ee74ae1f` (equal to the SHA-256 of the file when this paper was written).
 - **Theorems**: the receipt checks 146 theorems of the module; 146 are bound to this node in the DAG.
 

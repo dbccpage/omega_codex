@@ -20,7 +20,7 @@ The original asymmetric source reports [1,0,0] with weights [4/5,1/10,1/10] and 
 
 ## Executable boundary and checks
 
-[The Rust port](../../../code/rust/checks/checks_g09/src/expert_aggregation.rs) validates the entire verdict list before conjunction. Bool and integer 0/1 verdicts are admitted; every floating verdict is rejected, including 0.0 and 1.0. The typed enum represents integer values by i128; all integers outside its range would also be invalid verdicts. Arbitrary Python object coercions are outside the typed Rust API.
+[The Rust port](../../../code/rust/checks/checks_g09/expert_aggregation.rs) validates the entire verdict list before conjunction. Bool and integer 0/1 verdicts are admitted; every floating verdict is rejected, including 0.0 and 1.0. The typed enum represents integer values by i128; all integers outside its range would also be invalid verdicts. Arbitrary Python object coercions are outside the typed Rust API.
 
 Mixture validation preserves this order: lengths, nonempty list, finite threshold in [0,1], all verdicts, all finite nonnegative weights. Maximum-weight scaling prevents overflow for the source's two 1e308 weights. The comparison is inclusive. Empty hard conjunction accepts; empty mixture is an error. A nonempty zero-total-weight ensemble refuses even at threshold zero. The mathematical vote on an empty list is false and is not equated with that API error. A zero-weight refusing expert can be ignored by the vote while hard conjunction still refuses.
 

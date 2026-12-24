@@ -75,7 +75,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/chapters/ch06_succession_order.rs",
+      "path": "code/rust/wdp/chapters/ch06_succession_order.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -101,7 +101,7 @@
     "parents": [
       "TFQ-0548"
     ],
-    "primary_rust_module": "code/rust/src/wdp/chapters/ch06_succession_order.rs",
+    "primary_rust_module": "code/rust/wdp/chapters/ch06_succession_order.rs",
     "stage": "06_wdp",
     "uuid": "a3c21415-5b0f-53fb-8f04-07dd0d5379b0"
   },

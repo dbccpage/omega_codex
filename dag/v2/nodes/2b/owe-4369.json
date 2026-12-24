@@ -3,7 +3,7 @@
     {
       "content_sha256": "4601cd3e07bf7643186f9a827c9d5f8ea32b091f335c67dce27adc146386dae9",
       "kind": "local_disk",
-      "path": "fm/lean/nf/NormalFormsCore.lean",
+      "path": "fm/lean/NormalForms/NormalFormsCore.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24369. Recovered claim (low value): The pair (max, max after eraseMax) determines max after deletion: equal extremum2Cochain implies equal post-deletion maximum (extremum_cochain_quotient_descent) Read in fm/lean/Math/Computability/NormalFormsCore.lean (sha256 41d66f85238b), lines 212-230. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-24369. Recovered claim (low value): The pair (max, max after eraseMax) determines max after deletion: equal extremum2Cochain implies equal post-deletion maximum (extremum_cochain_quotient_descent) Read in atlas/ANA-005-SMPLX/000_normal_forms/lean4/NormalFormsCore.lean (sha256 41d66f85238b), lines 212-230. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "74105a6afcffc520a96108aac1bb6a4751105a05125f433aa9d31d7381152c86",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

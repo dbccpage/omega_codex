@@ -59,16 +59,16 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Documents and data: `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md`
+### Documents and data: `atlas/ANA-004-WDP/paper.md`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md`
+- file: `atlas/ANA-004-WDP/paper.md`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: node.source
 - counts toward the grade: no
 
 ### Documents and data: `dag/derivations/06_wdp/tfq_0546_wdp_exact_sequence_h1_q1.md`
 
-- file: [dag/derivations/06_wdp/tfq_0546_wdp_exact_sequence_h1_q1.md](../../../../../../dag/derivations/06_wdp/tfq_0546_wdp_exact_sequence_h1_q1.md)
+- file: [dag/derivations/06_wdp/tfq_0546_wdp_exact_sequence_h1_q1.md](../../../../../../06_wdp/tfq_0546_wdp_exact_sequence_h1_q1.md)
 - sha256 (`lf-normalised`): `fd1a9366c57bad6e2ab1ad2fe2a59d2900288c8ba9db4c3e6e482276740f2fb3`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-0546

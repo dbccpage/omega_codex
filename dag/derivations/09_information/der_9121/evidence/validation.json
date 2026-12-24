@@ -55,7 +55,7 @@
       "tests_passed": 4,
       "false_variants_rejected": 28,
       "original_compiles": true,
-      "receipt": "docs/gated_execution_receipts/test_lggr_carrier_kernel.json",
+      "receipt": "../../../integration/verification/evidence/gated_execution_receipts/test_lggr_carrier_kernel.json",
       "commit": "2a98133fca19e096072fa17f5410627d53a38c37",
       "bound_files": 13
     },

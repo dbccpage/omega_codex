@@ -58,7 +58,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1189_fsp_average_sign_definition.md`
 
-- file: [dag/derivations/26_fsp/tfq_1189_fsp_average_sign_definition.md](../../../../../../dag/derivations/26_fsp/tfq_1189_fsp_average_sign_definition.md)
+- file: [dag/derivations/26_fsp/tfq_1189_fsp_average_sign_definition.md](../../../../../../26_fsp/tfq_1189_fsp_average_sign_definition.md)
 - sha256 (`lf-normalised`): `9e0bdbe8e7fae0dcb0b9c428a90f4989cdef751608d4e37aac32a8fcc98e9a01`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1189

@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16716. Recovered claim (low value): cross_role_schema_validation_and_double_count_audit: Cross-role six-role schema validation and shared-observation double-count audit: 1. general cross-role verdict invariance & multiplicity inflation law: - If two role adapters r_a, r_b log the same underlying trace_id with verdict triples (e1_a, Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L2591. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.cross_role_schema_validation_and_double_count_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16716. Recovered claim (low value): cross_role_schema_validation_and_double_count_audit: Cross-role six-role schema validation and shared-observation double-count audit: 1. general cross-role verdict invariance & multiplicity inflation law: - If two role adapters r_a, r_b log the same underlying trace_id with verdict triples (e1_a, Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L2591. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.cross_role_schema_validation_and_double_count_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "0465a7faec8f968b3e61d07a64b323514d8b5a8fd2e831c2ac7288f0f005c1bd",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

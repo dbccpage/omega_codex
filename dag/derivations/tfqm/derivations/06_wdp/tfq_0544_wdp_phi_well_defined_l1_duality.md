@@ -38,9 +38,9 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean::WitnessedDifference.WdpBatch4.certified_primal_dual_optimality`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean::WitnessedDifference.WdpBatch4.weighted_l1_weak_duality_triangle`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean::WitnessedDifference.WdpBatch4.weighted_residual_shift_invariant`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean::WitnessedDifference.WdpBatch4.certified_primal_dual_optimality`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean::WitnessedDifference.WdpBatch4.weighted_l1_weak_duality_triangle`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean::WitnessedDifference.WdpBatch4.weighted_residual_shift_invariant`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean)
 - [`lean4/Imported/WitnessedDifference/WitnessedDifference/Obstruction.lean::dual_certificate_lower_bound`](../../../lean4/Imported/WitnessedDifference/WitnessedDifference/Obstruction.lean)
 - [`lean4/PregenesisWdpPhiWellDefinedL1Duality.lean::absSum_attained`](../../../lean4/PregenesisWdpPhiWellDefinedL1Duality.lean)
 - [`lean4/PregenesisWdpPhiWellDefinedL1Duality.lean::absSum_ge_two`](../../../lean4/PregenesisWdpPhiWellDefinedL1Duality.lean)
@@ -64,6 +64,6 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md:921-940`
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md:942-944`
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md:1342-1359`
+  - `atlas/ANA-004-WDP/paper.md:921-940`
+  - `atlas/ANA-004-WDP/paper.md:942-944`
+  - `atlas/ANA-004-WDP/paper.md:1342-1359`

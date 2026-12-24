@@ -6,7 +6,7 @@ stage: "09_information"
 status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "Computation.SourceCoding"
-lean_file: "lean4/Computation/SourceCoding.lean"
+lean_file: "../../../fm/lean/Math/Computation/SourceCoding.lean"
 receipt: "dag/derivations/09_information/evidence/lean_receipts/computation_source_coding_verification.json"
 parents:
   - "OWE-01"
@@ -14,9 +14,9 @@ parents:
 children:
   - "OWE-59"
 rust_checks:
-  - "code/rust/src/spine/information/source_coding.rs"
+  - "code/rust/math/information_theory/information/source_coding.rs"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
@@ -58,7 +58,7 @@ Minimum, stated as AGENTS.md requires.
 
 ### Boundary example
 
-Source `[n]` with one letter, `n > 0`. `shLen n n = 0`, since `n ≤ n · 2^0`. Any code that `shannon_code_exists` gives for this source has one pair (its counts are a permutation of `[n]`) whose codeword has length `shLen n n = 0`, so it is `[(n, [])]`: one codeword, of length 0. It is prefix-free; its Kraft sum at level 0 is 1; its cost is 0; the floor `n^n ≤ 2^0 · n^n` holds with equality and the upper side `n^n < 2^n · n^n` holds strictly. DER-501 `prefix_decode_unique` does not apply, because its hypothesis `[] ∉ C` fails: one and two occurrences of the empty codeword both concatenate to the empty string, so the stream does not carry `n`. The coded message is recovered only because the decoder is given `n` with the source, which is a cost excluded above. The Rust checker `code/rust/checks/checks_g07/src/bin/check_source_coding.rs` carries this example as a finite check.
+Source `[n]` with one letter, `n > 0`. `shLen n n = 0`, since `n ≤ n · 2^0`. Any code that `shannon_code_exists` gives for this source has one pair (its counts are a permutation of `[n]`) whose codeword has length `shLen n n = 0`, so it is `[(n, [])]`: one codeword, of length 0. It is prefix-free; its Kraft sum at level 0 is 1; its cost is 0; the floor `n^n ≤ 2^0 · n^n` holds with equality and the upper side `n^n < 2^n · n^n` holds strictly. DER-501 `prefix_decode_unique` does not apply, because its hypothesis `[] ∉ C` fails: one and two occurrences of the empty codeword both concatenate to the empty string, so the stream does not carry `n`. The coded message is recovered only because the decoder is given `n` with the source, which is a cost excluded above. The Rust checker `code/rust/checks/checks_g07/bin/check_source_coding.rs` carries this example as a finite check.
 
 Layer: structural obstruction (1, 2) and operational specification (3, 4, 5). No physical reading.
 
@@ -112,7 +112,7 @@ Code: DER-501 `kraft_converse` turns the Shannon lengths into a prefix-free code
 
 ## §3. Lean Correspondence
 
-Module `Computation.SourceCoding` in `lean4/Computation/SourceCoding.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/computation_source_coding_verification.json` (62 theorems for the module; 38 bound to this node, the other 24 to DER-501). Axiom tally for the 38: Quot.sound, propext: 21; propext: 5; none: 12. No `Classical.choice`, no `sorry`, no Mathlib.
+Module `Computation.SourceCoding` in `../../../fm/lean/Math/Computation/SourceCoding.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/computation_source_coding_verification.json` (62 theorems for the module; 38 bound to this node, the other 24 to DER-501). Axiom tally for the 38: Quot.sound, propext: 21; propext: 5; none: 12. No `Classical.choice`, no `sorry`, no Mathlib.
 
 Main statements (DERIVED), as written in Lean, with `total src = Σ n_i`, `cost src = Σ n_i l_i`, `selfProd src = Π n_i^n_i` for a list `src` of (count, length) pairs, and `lens cs` the (count, length) pairs of a list `cs` of (count, codeword) pairs:
 
@@ -138,7 +138,7 @@ Decided fixtures (by `decide`):
 
 ## §4. Rust Counterpart
 
-`code/rust/src/spine/information/source_coding.rs`: `shannon_length`, `shannon_lengths`, `total_cost`, `bound_sides`, `floor_holds`, `within_one_bit`, with an exact unsigned integer `Big` for the powers (the crate has no big-integer dependency on this branch). Finite checks, not proofs:
+`code/rust/math/information_theory/information/source_coding.rs`: `shannon_length`, `shannon_lengths`, `total_cost`, `bound_sides`, `floor_holds`, `within_one_bit`, with an exact unsigned integer `Big` for the powers (the crate has no big-integer dependency on this branch). Finite checks, not proofs:
 
 - `floor_on_all_small_sources`: every source of 1 to 4 letters with counts in 1..4 and every length vector in 1..4 that satisfies Kraft meets the floor; some length vectors that fail Kraft break it.
 - `shannon_lengths_on_all_small_sources`: every source of 1 to 5 letters with counts in 1..6: Shannon lengths are least, satisfy Kraft, give a prefix-free canonical code, meet the floor and stay strictly inside the one-bit window.
@@ -160,7 +160,7 @@ IMPORTED, not carried: Shannon 1948 (the asymptotic source coding theorem and th
 
 ## §6. Legacy Differences and Falsification Boundary
 
-New derivation; no legacy Lean or Rust is reconstructed. The legacy entropy code keeps the logarithm and encloses it: anomalon@cdbd787a9f011d6e3391db12a04d3c9e5436e8a5 `omega_engine/crates_rs/omega_finite_probability/src/log_form.rs` writes the entropy of a rational distribution as a rational combination of logarithms of primes with interval enclosures, and TFQM@e45ed2e133920aa3790af8c5e072ee9829898490 `code/rust/src/finite_probability/entropy_exact.rs` gives rational series bounds for a spectrum's entropy. Neither states a coding bound. Here the logarithm is cleared, so nothing of theirs is reused.
+New derivation; no legacy Lean or Rust is reconstructed. The legacy entropy code keeps the logarithm and encloses it: anomalon@cdbd787a9f011d6e3391db12a04d3c9e5436e8a5 `omega_engine/crates_rs/omega_finite_probability/src/log_form.rs` writes the entropy of a rational distribution as a rational combination of logarithms of primes with interval enclosures, and TFQM@e45ed2e133920aa3790af8c5e072ee9829898490 `code/rust/math/finite_probability/entropy_exact.rs` gives rational series bounds for a spectrum's entropy. Neither states a coding bound. Here the logarithm is cleared, so nothing of theirs is reused.
 
 What is not recovered:
 

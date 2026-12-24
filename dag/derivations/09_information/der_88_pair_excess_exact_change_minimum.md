@@ -21,9 +21,9 @@ children:
   - "DER-97"
   - "DER-99"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g10/tests/test_pair_excess_cost_mutations.rs"
-  - "code/rust/checks/checks_g06/src/bin/check_pair_excess_counts.rs"
+  - "code/rust/checks/checks_g06/bin/check_pair_excess_counts.rs"
   - "code/rust/checks/checks_g06/tests/test_pair_excess_counts.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---

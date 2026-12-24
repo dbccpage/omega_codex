@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-36004. Recovered claim (low value): Equating im D intersect Z = {0} with evaluator soundness needs J(0)=0 for every evaluator; the constant evaluator J=1 is a countermodel. Legacy source: ops/research_papers/domain/rules/math_claim_rules.py:NonlinearEvaluatorZeroOriginRule. Listed in the legacy claim map legacy_2026-11-10/PFP-12.map.json as PFP-12/nonlinear-zero-origin; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-36004. Recovered claim (low value): Equating im D intersect Z = {0} with evaluator soundness needs J(0)=0 for every evaluator; the constant evaluator J=1 is a countermodel. Legacy source: ../../../../omega_engine_applications/omega_codex_apps/codex_papers/domain/rules/math_claim_rules.py:NonlinearEvaluatorZeroOriginRule. Listed in the legacy claim map legacy_2026-11-10/PFP-12.map.json as PFP-12/nonlinear-zero-origin; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "b514fc1a6cfee447cfaefd12994604461467b567f7a0fe2facf1aa04ada46196",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

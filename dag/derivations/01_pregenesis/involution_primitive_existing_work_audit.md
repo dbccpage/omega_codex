@@ -2,7 +2,7 @@
 
 Short answer: **yes, almost all of it.** The Genesis Lean (19L57G1, copied in omega_codex at `atlas/finite_obstruction_calculus/genesis/lean4/Derivation/`) and its integration into the DAG already contain every substantive theorem in today's trial file. Today's work added framing and one cross-link (the double cover), not new mathematics.
 
-Files read in full: `Derivation/Basic.lean`, `Derivation/PrimDiff.lean`, `Derivation/Apartness.lean`; opening and the Tri theorem of `Derivation/Breaking.lean`; `H3V7N5QF/Basic.lean` (seed). Integration verdicts are from `research/integration/legacy_2026-11-09/claim_registry.json`.
+Files read in full: `Derivation/Basic.lean`, `Derivation/PrimDiff.lean`, `Derivation/Apartness.lean`; opening and the Tri theorem of `Derivation/Breaking.lean`; `H3V7N5QF/Basic.lean` (seed). Integration verdicts are from `../integration/legacy_2026-11-09/claim_registry.json`.
 
 ## What the legacy files already prove
 

@@ -7,9 +7,9 @@
   "symbol_windows": 135,
   "registry_bindings": 130,
   "sources": {
-    "fm/lean/DerivationDagQMClosure.lean": {
+    "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean": {
       "source_blob": "b5f92cab287081de20296363deccf49df65ad61e",
-      "destination": "fm/lean/DerivationDagQMClosure.lean",
+      "destination": "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
       "destination_blob": "b5f92cab287081de20296363deccf49df65ad61e"
     },
     "fm/lean/PrimitiveDifference.lean": {
@@ -19,22 +19,22 @@
     },
     "code/rust/src/qm/campaigns/foundational_targets.rs": {
       "source_blob": "ac6b1bd1745ca2fbb1f331bd1624003329ef25a0",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/foundational_targets.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/foundational_targets.rs",
       "destination_blob": "ac6b1bd1745ca2fbb1f331bd1624003329ef25a0"
     },
     "code/rust/src/qm/domain/primitive_difference.rs": {
       "source_blob": "6864c17793d88c32ff61c80a2f403009bca153d7",
-      "destination": "code/rust/src/tfqm_import/qm/domain/primitive_difference.rs",
+      "destination": "code/rust/math/number_theory/finite_difference.rs",
       "destination_blob": "6864c17793d88c32ff61c80a2f403009bca153d7"
     },
-    "dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics.md": {
+    "dag/derivations/10_finite_qm_core/finite_quantum_mechanics.md": {
       "source_blob": "9c009a17157fc7ce30bedd6d1948978be2a50baf",
-      "destination": "dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics.md",
+      "destination": "dag/derivations/10_finite_qm_core/finite_quantum_mechanics.md",
       "destination_blob": "9c009a17157fc7ce30bedd6d1948978be2a50baf"
     },
     "code/rust/src/engine/engine_functional/src/phi1.rs": {
       "source_blob": "3578e9cb438554a25da9573153793b5dc2bfbd1b",
-      "destination": "code/rust/src/engine_functional/src/phi1.rs",
+      "destination": "code/rust/functional/phi1.rs",
       "destination_blob": "3578e9cb438554a25da9573153793b5dc2bfbd1b"
     },
     "code/rust/src/qm/campaigns/residual_density.rs": {
@@ -47,19 +47,19 @@
       "destination": "dag/derivations/08_l1_to_l2/sources/qm_003_residual_density_calculus_l1_l2_boundary.md",
       "destination_blob": "a0fb467c362a8544c31ce417bc393e694f3a15ec"
     },
-    "fm/lean/FiniteQM.lean": {
+    "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean": {
       "source_blob": "3cf8406508e3e76bc6c2de3fa3a7487c26e44f6b",
-      "destination": "fm/lean/FiniteQM.lean",
+      "destination": "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean",
       "destination_blob": "3cf8406508e3e76bc6c2de3fa3a7487c26e44f6b"
     },
     "code/rust/src/qm/campaigns/rungs.rs": {
       "source_blob": "9315031fac20d7e013ec48efd34611bc39aaca8a",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/rungs.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/rungs.rs",
       "destination_blob": "9315031fac20d7e013ec48efd34611bc39aaca8a"
     },
     "code/rust/src/qm/causal_prices.rs": {
       "source_blob": "8b2553b1501778a41278a490dea994ee7c1256ff",
-      "destination": "code/rust/src/tfqm_import/qm/causal_prices.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/causal_prices.rs",
       "destination_blob": "8b2553b1501778a41278a490dea994ee7c1256ff"
     },
     "fm/lean/Math/MUB/FiniteFieldFamily.lean": {
@@ -69,17 +69,17 @@
     },
     "code/rust/src/qm/campaigns/carrier.rs": {
       "source_blob": "63b2e68894d20fc520365e65200b368c09de3c35",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/carrier.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/carrier.rs",
       "destination_blob": "63b2e68894d20fc520365e65200b368c09de3c35"
     },
     "code/rust/src/engine/engine_number_theory/src/finite_field.rs": {
       "source_blob": "498446bf6fd852c4fcc5f6a6270a8e39c2c46be1",
-      "destination": "code/rust/src/engine_number_theory/src/finite_field.rs",
+      "destination": "code/rust/math/number_theory/finite_field.rs",
       "destination_blob": "498446bf6fd852c4fcc5f6a6270a8e39c2c46be1"
     },
-    "dag/derivations/10_finite_qm_core/sources/finite_qm_guide_map.md": {
+    "dag/derivations/10_finite_qm_core/finite_qm_guide_map.md": {
       "source_blob": "054cb8885d26f4bd24287a4cb6d658b691529240",
-      "destination": "dag/derivations/10_finite_qm_core/sources/finite_qm_guide_map.md",
+      "destination": "dag/derivations/10_finite_qm_core/finite_qm_guide_map.md",
       "destination_blob": "054cb8885d26f4bd24287a4cb6d658b691529240"
     },
     "fm/lean/Math/QuantumInfo/Superposition.lean": {
@@ -89,7 +89,7 @@
     },
     "code/rust/src/qm/campaigns/interference.rs": {
       "source_blob": "f6c84dcbfa574e6b9f6d54a0d33ee2a1215f7e18",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/interference.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/interference.rs",
       "destination_blob": "f6c84dcbfa574e6b9f6d54a0d33ee2a1215f7e18"
     },
     "code/rust/src/qm/campaigns/phase_fiber.rs": {
@@ -104,12 +104,12 @@
     },
     "code/rust/src/qm/campaigns/quadratic_readout.rs": {
       "source_blob": "95c7057a40debe2fad31b8485afc648c9acf8b01",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/quadratic_readout.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/quadratic_readout.rs",
       "destination_blob": "95c7057a40debe2fad31b8485afc648c9acf8b01"
     },
-    "dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics_source_notes.md": {
+    "dag/derivations/10_finite_qm_core/finite_quantum_mechanics_source_notes.md": {
       "source_blob": "8cc47d235ae13f28ca5aeb84e9b7d32480b06831",
-      "destination": "dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics_source_notes.md",
+      "destination": "dag/derivations/10_finite_qm_core/finite_quantum_mechanics_source_notes.md",
       "destination_blob": "8cc47d235ae13f28ca5aeb84e9b7d32480b06831"
     },
     "code/rust/src/qm/campaigns/axiom_selection.rs": {
@@ -117,9 +117,9 @@
       "destination": "code/rust/src/tfqm_import/qm/campaigns/axiom_selection.rs",
       "destination_blob": "03f7ad54478fb75a2a03704d9a625f9d192632c1"
     },
-    "code/rust/src/finite_probability/phase_scope.rs": {
+    "code/rust/math/finite_probability/phase_scope.rs": {
       "source_blob": "a127b6e304156f9f653397c36ab42d6c5d3a4a3e",
-      "destination": "code/rust/src/finite_probability/phase_scope.rs",
+      "destination": "code/rust/math/finite_probability/phase_scope.rs",
       "destination_blob": "a127b6e304156f9f653397c36ab42d6c5d3a4a3e"
     },
     "dag/derivations/08_l1_to_l2/sources/qm_062_the_u1_selector.md": {
@@ -129,7 +129,7 @@
     },
     "code/rust/src/engine/engine_majorana/src/holonomy.rs": {
       "source_blob": "bac46340fbbacb5f07d065507c9e3465303f1d37",
-      "destination": "code/rust/src/tfqm_import/engine/engine_majorana/src/holonomy.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/majorana/holonomy.rs",
       "destination_blob": "bac46340fbbacb5f07d065507c9e3465303f1d37"
     },
     "dag/derivations/14_finite_gauge/sources/qm_063_holonomy_structured_superposition.md": {
@@ -144,12 +144,12 @@
     },
     "code/rust/src/qm/campaigns/born_normalization.rs": {
       "source_blob": "2c44a8cf6234a74febc04e0b8b801dcebda2a21a",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/born_normalization.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/born_normalization.rs",
       "destination_blob": "2c44a8cf6234a74febc04e0b8b801dcebda2a21a"
     },
-    "code/rust/src/finite_probability/born_ray.rs": {
+    "code/rust/math/finite_probability/born_ray.rs": {
       "source_blob": "5428b0f6fa24e32d48000961f537991942e8f60a",
-      "destination": "code/rust/src/finite_probability/born_ray.rs",
+      "destination": "code/rust/math/finite_probability/born_ray.rs",
       "destination_blob": "5428b0f6fa24e32d48000961f537991942e8f60a"
     },
     "dag/derivations/08_l1_to_l2/sources/qm_020_born_normalization_and_conditional_hilbert_lift.md": {
@@ -164,12 +164,12 @@
     },
     "code/rust/src/qm/campaigns/gleason_cyclotomic.rs": {
       "source_blob": "726dbd7df9d9d351f1e29e72faf03528061373df",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/gleason_cyclotomic.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/gleason_cyclotomic.rs",
       "destination_blob": "726dbd7df9d9d351f1e29e72faf03528061373df"
     },
     "code/rust/src/qm/campaigns/busch_effects.rs": {
       "source_blob": "eac73ac0b799e28e08eb887b4391535258e1f149",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/busch_effects.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/busch_effects.rs",
       "destination_blob": "eac73ac0b799e28e08eb887b4391535258e1f149"
     },
     "dag/derivations/09_finite_hilbert/sources/qm_011_state_effect_pairing_audit.md": {
@@ -179,32 +179,32 @@
     },
     "code/rust/src/qm/campaigns/embedding_relativity.rs": {
       "source_blob": "66c75ce48622798e486bcc7cb12df92033728983",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/embedding_relativity.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/embedding_relativity.rs",
       "destination_blob": "66c75ce48622798e486bcc7cb12df92033728983"
     },
     "code/rust/src/engine/engine_number_theory/src/cyclotomic_ordered.rs": {
       "source_blob": "61ba8a65b5a21fd2c4c469b5895c66191fbb264f",
-      "destination": "code/rust/src/engine_number_theory/src/cyclotomic_ordered.rs",
+      "destination": "code/rust/math/number_theory/cyclotomic_ordered.rs",
       "destination_blob": "61ba8a65b5a21fd2c4c469b5895c66191fbb264f"
     },
     "code/rust/src/qm/campaigns/sector_conditioning.rs": {
       "source_blob": "323562ebeac08c6d9cb8f554c6140303b373bdbb",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/sector_conditioning.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/sector_conditioning.rs",
       "destination_blob": "323562ebeac08c6d9cb8f554c6140303b373bdbb"
     },
-    "dag/derivations/10_finite_qm_core/sources/qm_021_measurement_update_as_idempotent_conditioning.md": {
+    "dag/derivations/10_finite_qm_core/qm_021_measurement_update_as_idempotent_conditioning.md": {
       "source_blob": "d61bf2cd699859aa9ae3c9723f60ef5cb8798d21",
-      "destination": "dag/derivations/10_finite_qm_core/sources/qm_021_measurement_update_as_idempotent_conditioning.md",
+      "destination": "dag/derivations/10_finite_qm_core/qm_021_measurement_update_as_idempotent_conditioning.md",
       "destination_blob": "d61bf2cd699859aa9ae3c9723f60ef5cb8798d21"
     },
     "code/rust/src/qm/legacy_suites.rs": {
       "source_blob": "57b3ae4a02eded67e16a76b577a55b40c4645e79",
-      "destination": "code/rust/src/tfqm_import/qm/legacy_suites.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/legacy_suites.rs",
       "destination_blob": "57b3ae4a02eded67e16a76b577a55b40c4645e79"
     },
     "code/rust/src/qm/campaigns/weyl_ccr_residual.rs": {
       "source_blob": "92770ace7faedcb9604621033eb6d2af22d768ac",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/weyl_ccr_residual.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/weyl_ccr_residual.rs",
       "destination_blob": "92770ace7faedcb9604621033eb6d2af22d768ac"
     },
     "fm/lean/Math/LinearAlgebra/WeylCommutant.lean": {
@@ -212,19 +212,19 @@
       "destination": "fm/lean/Math/LinearAlgebra/WeylCommutant.lean",
       "destination_blob": "dfb7c929e66abf79ad330f3a37875585e83b7e25"
     },
-    "fm/lean/FiniteQFTAndGravity.lean": {
+    "fm/lean/Sciences/Physics/Relativity/FiniteQFTAndGravity.lean": {
       "source_blob": "e8c579ac52a574a225f8ed532406e885a66fd1bd",
-      "destination": "fm/lean/FiniteQFTAndGravity.lean",
+      "destination": "fm/lean/Sciences/Physics/Relativity/FiniteQFTAndGravity.lean",
       "destination_blob": "e8c579ac52a574a225f8ed532406e885a66fd1bd"
     },
     "code/rust/src/qm/campaigns/heisenberg_unique.rs": {
       "source_blob": "f4810c1dd2ff8e49db8ab55528be916f8595e25f",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/heisenberg_unique.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/heisenberg_unique.rs",
       "destination_blob": "f4810c1dd2ff8e49db8ab55528be916f8595e25f"
     },
     "code/rust/src/engine/engine_lie_theory/src/weyl_operators.rs": {
       "source_blob": "dbe64ac07269962544ee0c523f3c986245b705ac",
-      "destination": "code/rust/src/engine_lie_theory/src/weyl_operators.rs",
+      "destination": "code/rust/math/lie_theory/weyl_operators.rs",
       "destination_blob": "dbe64ac07269962544ee0c523f3c986245b705ac"
     },
     "fm/lean/Math/LinearAlgebra/CommutingObservables.lean": {
@@ -234,12 +234,12 @@
     },
     "code/rust/src/qm/campaigns/commuting_obs.rs": {
       "source_blob": "6b1513d698253fb483fdb044a90752e4c9aa96f8",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/commuting_obs.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/commuting_obs.rs",
       "destination_blob": "6b1513d698253fb483fdb044a90752e4c9aa96f8"
     },
     "code/rust/src/linear_algebra/commutant.rs": {
       "source_blob": "a0067c91bda6673de10e7aec666d7354fba5eb23",
-      "destination": "code/rust/src/tfqm_import/linear_algebra/commutant.rs",
+      "destination": "code/rust/math/algebraic_fields/commutant.rs",
       "destination_blob": "a0067c91bda6673de10e7aec666d7354fba5eb23"
     },
     "dag/derivations/11_finite_qm_dynamics/sources/qm_040_matrix_vs_diffeq_representation.md": {
@@ -249,7 +249,7 @@
     },
     "code/rust/src/engine/engine_lie_theory/src/cayley.rs": {
       "source_blob": "7e91179eae8cf4df86a6ad2f898422a48b266118",
-      "destination": "code/rust/src/engine_lie_theory/src/cayley.rs",
+      "destination": "code/rust/math/lie_theory/cayley.rs",
       "destination_blob": "7e91179eae8cf4df86a6ad2f898422a48b266118"
     },
     "dag/derivations/11_finite_qm_dynamics/sources/qm_033_schrodinger_finite_shadow.md": {
@@ -264,12 +264,12 @@
     },
     "code/rust/src/qm/campaigns/dynamics.rs": {
       "source_blob": "1c024401207a1156ba390ad8c03ded214e90d315",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/dynamics.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/dynamics.rs",
       "destination_blob": "1c024401207a1156ba390ad8c03ded214e90d315"
     },
     "code/rust/src/qm/campaigns/dynamics_dichotomy.rs": {
       "source_blob": "eef3e8d3f1c634d054d76c4d9e651e615a8dc4b5",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/dynamics_dichotomy.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/dynamics_dichotomy.rs",
       "destination_blob": "eef3e8d3f1c634d054d76c4d9e651e615a8dc4b5"
     },
     "dag/derivations/11_finite_qm_dynamics/sources/qm_041_heisenberg_picture_shadow.md": {
@@ -279,7 +279,7 @@
     },
     "code/rust/src/qm/campaigns/cancellations.rs": {
       "source_blob": "16007678b932e5cc60e48a3ac64ac282618d69ab",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/cancellations.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/cancellations.rs",
       "destination_blob": "16007678b932e5cc60e48a3ac64ac282618d69ab"
     },
     "dag/derivations/11_finite_qm_dynamics/sources/qm_031_finite_path_sum_as_graded_transport.md": {
@@ -294,12 +294,12 @@
     },
     "code/rust/src/qm/campaigns/page_wootters.rs": {
       "source_blob": "a1f80a2a8dc955de4c9dbd591a8648cc87c348db",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/page_wootters.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/page_wootters.rs",
       "destination_blob": "a1f80a2a8dc955de4c9dbd591a8648cc87c348db"
     },
     "code/rust/src/qm/campaigns/clock_tower_control.rs": {
       "source_blob": "46788e49ed3f76007e822784a2f03925a8908300",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/clock_tower_control.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/clock_tower_control.rs",
       "destination_blob": "46788e49ed3f76007e822784a2f03925a8908300"
     },
     "fm/lean/Math/QuantumInfo/Entanglement.lean": {
@@ -309,12 +309,12 @@
     },
     "code/rust/src/qm/campaigns/tensor_correlation.rs": {
       "source_blob": "6b5bb7acbcb0d439f05b841188f9e1be88f20b23",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/tensor_correlation.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/tensor_correlation.rs",
       "destination_blob": "6b5bb7acbcb0d439f05b841188f9e1be88f20b23"
     },
     "code/rust/src/qm/campaigns/higher_entangle.rs": {
       "source_blob": "e2e211adc75e63a113c61d6fba558e78be1ad810",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/higher_entangle.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/higher_entangle.rs",
       "destination_blob": "e2e211adc75e63a113c61d6fba558e78be1ad810"
     },
     "dag/derivations/27_tensor_composition/sources/qm_070_product_non_factorization_as_a_bipartite_obstruction.md": {
@@ -337,14 +337,14 @@
       "destination": "fm/lean/Math/Probability/BellClassicalJointExtension.lean",
       "destination_blob": "974bc9d5e2daf8a8cb9ccbb7c2716ff0e2bd9fb2"
     },
-    "code/rust/src/finite_probability/bell_joint_extension.rs": {
+    "code/rust/math/finite_probability/bell_joint_extension.rs": {
       "source_blob": "35891bbfbd50666e5b612be33ef59182a910cc0e",
-      "destination": "code/rust/src/finite_probability/bell_joint_extension.rs",
+      "destination": "code/rust/math/finite_probability/bell_joint_extension.rs",
       "destination_blob": "35891bbfbd50666e5b612be33ef59182a910cc0e"
     },
-    "code/rust/src/finite_probability/bell_separator_extension.rs": {
+    "code/rust/math/finite_probability/bell_separator_extension.rs": {
       "source_blob": "b5433541577edcf17695467f6297c2ff4d76a0a2",
-      "destination": "code/rust/src/finite_probability/bell_separator_extension.rs",
+      "destination": "code/rust/math/finite_probability/bell_separator_extension.rs",
       "destination_blob": "b5433541577edcf17695467f6297c2ff4d76a0a2"
     },
     "dag/derivations/12_finite_qm_structure/sources/qm_073_correlation_separability_finite_bell.md": {
@@ -364,7 +364,7 @@
     },
     "code/rust/src/qm/campaigns/no_signalling.rs": {
       "source_blob": "adf88dd9977268b7baa4de85b5c1b6a70875d2c1",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/no_signalling.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/no_signalling.rs",
       "destination_blob": "adf88dd9977268b7baa4de85b5c1b6a70875d2c1"
     },
     "fm/lean/Math/Algebra/ContextualityObstruction.lean": {
@@ -372,19 +372,19 @@
       "destination": "fm/lean/Math/Algebra/ContextualityObstruction.lean",
       "destination_blob": "4fd4b28db7ad641fc3727a800f84758874ab1c8c"
     },
-    "code/rust/src/finite_probability/cabello_obstruction.rs": {
+    "code/rust/math/finite_probability/cabello_obstruction.rs": {
       "source_blob": "fcc2095f2338c5baffdd8a4fdfe109ac84499904",
-      "destination": "code/rust/src/finite_probability/cabello_obstruction.rs",
+      "destination": "code/rust/math/finite_probability/cabello_obstruction.rs",
       "destination_blob": "fcc2095f2338c5baffdd8a4fdfe109ac84499904"
     },
     "code/rust/src/qm/campaigns/mermin_peres.rs": {
       "source_blob": "b0d251afd1aca42524b82da812154f7c3115a4f8",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/mermin_peres.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/mermin_peres.rs",
       "destination_blob": "b0d251afd1aca42524b82da812154f7c3115a4f8"
     },
     "code/rust/src/qm/campaigns/contextuality_f2.rs": {
       "source_blob": "9e00b2bad874a34a773e6bf50d0b111bfc5a5727",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/contextuality_f2.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/contextuality_f2.rs",
       "destination_blob": "9e00b2bad874a34a773e6bf50d0b111bfc5a5727"
     },
     "dag/derivations/12_finite_qm_structure/sources/qm_120_mermin_peres_contextuality_cochain_obstruction.md": {
@@ -394,7 +394,7 @@
     },
     "code/rust/src/qm/campaigns/context_parity.rs": {
       "source_blob": "625dc682d11ce1c4036bcb887c3999becf8bec5c",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/context_parity.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/context_parity.rs",
       "destination_blob": "625dc682d11ce1c4036bcb887c3999becf8bec5c"
     },
     "fm/lean/ProofChecks/PromptCabelloCensus.lean": {
@@ -404,7 +404,7 @@
     },
     "code/rust/src/qm/campaigns/mub_reports.rs": {
       "source_blob": "4f0a0b6563ad0faa79b3808e93d9f50da1a73cfc",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/mub_reports.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/mub_reports.rs",
       "destination_blob": "4f0a0b6563ad0faa79b3808e93d9f50da1a73cfc"
     },
     "fm/lean/Studies/WorldObserverDirectedColimitNoGo.lean": {
@@ -414,7 +414,7 @@
     },
     "code/rust/src/qm/observer_functor.rs": {
       "source_blob": "c29e4546f45f1dc5529461676776de2340776748",
-      "destination": "code/rust/src/tfqm_import/qm/observer_functor.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/observer_functor.rs",
       "destination_blob": "c29e4546f45f1dc5529461676776de2340776748"
     },
     "code/rust/src/qm/campaigns/everett.rs": {
@@ -429,7 +429,7 @@
     },
     "code/rust/src/qm/campaigns/cptp_channel.rs": {
       "source_blob": "e94c69446927b4c658862992892bb56081959ac8",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/cptp_channel.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/cptp_channel.rs",
       "destination_blob": "e94c69446927b4c658862992892bb56081959ac8"
     },
     "code/rust/src/qm/campaigns/channel_census.rs": {
@@ -444,7 +444,7 @@
     },
     "code/rust/src/qm/campaigns/stinespring.rs": {
       "source_blob": "27a4afc692ea474252b56a3b32d8b91158ecb674",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/stinespring.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/stinespring.rs",
       "destination_blob": "27a4afc692ea474252b56a3b32d8b91158ecb674"
     },
     "dag/derivations/13_finite_qm_information/sources/qm_080_cptp_trace_norm_geometry_and_quantum_dual_witnesses.md": {
@@ -459,12 +459,12 @@
     },
     "code/rust/src/engine/engine_functional/src/distinguishability.rs": {
       "source_blob": "6760fa901c37933399362ddcc7c57de54e5acc8e",
-      "destination": "code/rust/src/engine_functional/src/distinguishability.rs",
+      "destination": "code/rust/functional/distinguishability.rs",
       "destination_blob": "fb124de5e9121d5419ba4e29e7f0c291f7908dc0"
     },
-    "code/rust/src/finite_probability/stochastic_map.rs": {
+    "code/rust/math/finite_probability/stochastic_map.rs": {
       "source_blob": "844730992a33aaebc3b8c5ac50e4d5c363a9afaa",
-      "destination": "code/rust/src/finite_probability/stochastic_map.rs",
+      "destination": "code/rust/math/finite_probability/stochastic_map.rs",
       "destination_blob": "844730992a33aaebc3b8c5ac50e4d5c363a9afaa"
     },
     "dag/derivations/13_finite_qm_information/sources/qm_081_trace_norm_cptp_transport_audit.md": {
@@ -484,7 +484,7 @@
     },
     "code/rust/src/linear_algebra/entropy_dichotomy.rs": {
       "source_blob": "316d009fe02a37df4a97aea1a2cdfc2d67822ded",
-      "destination": "code/rust/src/tfqm_import/linear_algebra/entropy_dichotomy.rs",
+      "destination": "code/rust/math/algebraic_fields/entropy_dichotomy.rs",
       "destination_blob": "316d009fe02a37df4a97aea1a2cdfc2d67822ded"
     },
     "code/rust/src/qm/entropy_solver.rs": {
@@ -499,7 +499,7 @@
     },
     "code/rust/src/qm/campaigns/quantum_protocols.rs": {
       "source_blob": "57697d1d6efb849678b898bcb25bcd3f0de8da73",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/quantum_protocols.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/quantum_protocols.rs",
       "destination_blob": "57697d1d6efb849678b898bcb25bcd3f0de8da73"
     },
     "fm/lean/Math/MUB/FourierLandingBypass.lean": {
@@ -509,7 +509,7 @@
     },
     "code/rust/src/qm/campaigns/quantum_walk.rs": {
       "source_blob": "fae3f67cc183aa155bd0d1fd65c39a1950ef58e5",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/quantum_walk.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/quantum_walk.rs",
       "destination_blob": "fae3f67cc183aa155bd0d1fd65c39a1950ef58e5"
     },
     "lean4/Mub6.lean": {
@@ -517,9 +517,9 @@
       "destination": "lean4/Mub6.lean",
       "destination_blob": "d4413b9b1c47825738e4d49875917d19960599d3"
     },
-    "fm/lean/Studies/MasterClassification.lean": {
+    "fm/lean/Derivations/Studies/MasterClassification.lean": {
       "source_blob": "75318c091552af61a41c36434a27f7231045e0c3",
-      "destination": "fm/lean/Studies/MasterClassification.lean",
+      "destination": "fm/lean/Derivations/Studies/MasterClassification.lean",
       "destination_blob": "75318c091552af61a41c36434a27f7231045e0c3"
     },
     "lean4/SzollosiRectangularReflection.lean": {
@@ -532,19 +532,19 @@
       "destination": "lean4/AuditMub6Axioms.lean",
       "destination_blob": "2245516afcb9ff372971fce6e36f6aca2b7d643e"
     },
-    "code/rust/src/mub/lib.rs": {
+    "code/rust/sciences/physics/quantum_physics/foundations/chsh_norm_admission/lib.rs": {
       "source_blob": "4877331ab59b0c54a7e35a6f7a1e1725abb08ecf",
       "destination": "code/rust/src/tfqm_import/mub/lib.rs",
       "destination_blob": "4877331ab59b0c54a7e35a6f7a1e1725abb08ecf"
     },
-    "code/rust/src/mub/native/szollosi_triad_solver.rs": {
+    "code/rust/math/mub/src/szollosi_triad_solver.rs": {
       "source_blob": "f39137e5adf9b7599ecf1c6ba41e80ef58713007",
       "destination": "code/rust/src/tfqm_import/mub/native/szollosi_triad_solver.rs",
       "destination_blob": "f39137e5adf9b7599ecf1c6ba41e80ef58713007"
     },
-    "code/rust/src/mub/native/mub6_tao_obstruction_solver.rs": {
+    "code/rust/math/mub/src/mub6_tao_obstruction_solver.rs": {
       "source_blob": "87d9b8857468540567f5871c3f87826869a54263",
-      "destination": "code/rust/src/tfqm_import/mub/native/mub6_tao_obstruction_solver.rs",
+      "destination": "code/rust/math/mub/src/mub6_tao_obstruction_solver.rs",
       "destination_blob": "87d9b8857468540567f5871c3f87826869a54263"
     },
     "atlas/archive/papers/core/mub6/theory_of_finite_mub6.md": {
@@ -559,37 +559,37 @@
     },
     "code/rust/src/qm/campaigns/stabilizer_codes.rs": {
       "source_blob": "725ce8826a0d3a5ccb5cda4e9010d0f8de04cbcd",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/stabilizer_codes.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/stabilizer_codes.rs",
       "destination_blob": "725ce8826a0d3a5ccb5cda4e9010d0f8de04cbcd"
     },
-    "fm/lean/Studies/MajoranaCore.lean": {
+    "fm/lean/Sciences/Physics/Quantum/Majorana/Core.lean": {
       "source_blob": "0bdf866e0fedc9eae546c650f808ce30a3c900a6",
-      "destination": "fm/lean/Studies/MajoranaCore.lean",
+      "destination": "fm/lean/Sciences/Physics/Quantum/Majorana/Core.lean",
       "destination_blob": "0bdf866e0fedc9eae546c650f808ce30a3c900a6"
     },
-    "fm/lean/Math/FermionSign/BfLinkedFluxBraiding.lean": {
+    "fm/lean/Sciences/Physics/Quantum/FermionSign/BfLinkedFluxBraiding.lean": {
       "source_blob": "6347859d4544b62427c4f0b2b9e3e5442088d65f",
-      "destination": "fm/lean/Math/FermionSign/BfLinkedFluxBraiding.lean",
+      "destination": "fm/lean/Sciences/Physics/Quantum/FermionSign/BfLinkedFluxBraiding.lean",
       "destination_blob": "6347859d4544b62427c4f0b2b9e3e5442088d65f"
     },
     "code/rust/src/qm/campaigns/toric.rs": {
       "source_blob": "95771bb522e1d7718cc341f4c2c9bbcbb1dda259",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/toric.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/toric.rs",
       "destination_blob": "95771bb522e1d7718cc341f4c2c9bbcbb1dda259"
     },
     "code/rust/src/engine/engine_lie_theory/src/pauli_symplectic.rs": {
       "source_blob": "8be64c6f91c4ce4bff59d2c98644d0aa3bd3ade0",
-      "destination": "code/rust/src/engine_lie_theory/src/pauli_symplectic.rs",
+      "destination": "code/rust/math/lie_theory/pauli_symplectic.rs",
       "destination_blob": "8be64c6f91c4ce4bff59d2c98644d0aa3bd3ade0"
     },
     "code/rust/src/engine/engine_majorana/src/repair_limit.rs": {
       "source_blob": "9af26fb49af4cdd0014595d125448e1b1f2049a7",
-      "destination": "code/rust/src/tfqm_import/engine/engine_majorana/src/repair_limit.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/majorana/repair_limit.rs",
       "destination_blob": "9af26fb49af4cdd0014595d125448e1b1f2049a7"
     },
     "code/rust/src/engine/engine_majorana/src/packet_wall.rs": {
       "source_blob": "3c16cce268326c0228b515de740555f301885398",
-      "destination": "code/rust/src/tfqm_import/engine/engine_majorana/src/packet_wall.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/majorana/packet_wall.rs",
       "destination_blob": "3c16cce268326c0228b515de740555f301885398"
     },
     "dag/derivations/13_finite_qm_information/sources/qm_101_threshold_theorems_as_repair_capacity_certificates.md": {
@@ -602,19 +602,19 @@
       "destination": "dag/derivations/13_finite_qm_information/sources/qm_102_fault_tolerance_repair_capacity.md",
       "destination_blob": "e4701e2de8c8ae3e469bd8009928631d0d9bfe41"
     },
-    "fm/lean/Studies/FermionSignCore.lean": {
+    "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignCore.lean": {
       "source_blob": "5f3049d8844110c1247723c12aaebecdd87da0d2",
-      "destination": "fm/lean/Studies/FermionSignCore.lean",
+      "destination": "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignCore.lean",
       "destination_blob": "5f3049d8844110c1247723c12aaebecdd87da0d2"
     },
-    "code/rust/src/fsp/fock.rs": {
+    "code/rust/sciences/physics/quantum_physics/fermion_sign_problem/fock.rs": {
       "source_blob": "fb1c53447fcb2936ae2983854a71853b3c33a9ec",
       "destination": "code/rust/src/tfqm_import/fsp/fock.rs",
       "destination_blob": "fb1c53447fcb2936ae2983854a71853b3c33a9ec"
     },
     "code/rust/src/qm/campaigns/pauli_spin_stat.rs": {
       "source_blob": "b6d511163b48556adf8b154f8dbac1c6f83a7266",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/pauli_spin_stat.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/pauli_spin_stat.rs",
       "destination_blob": "b6d511163b48556adf8b154f8dbac1c6f83a7266"
     },
     "atlas/archive/papers/core/fsp/the_problem_of_the_fermion_sign.md": {
@@ -624,12 +624,12 @@
     },
     "code/rust/src/qm/campaigns/atomic_dirac.rs": {
       "source_blob": "f0123e796988da4b6e0d445988a0cd12a464df8e",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/atomic_dirac.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/electrodynamics/campaigns/atomic_dirac.rs",
       "destination_blob": "f0123e796988da4b6e0d445988a0cd12a464df8e"
     },
     "code/rust/src/qm/campaigns/bound_spectra.rs": {
       "source_blob": "85e8c70726cc6ccd2c76823ee2f6fd9b3b9bb832",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/bound_spectra.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/bound_spectra.rs",
       "destination_blob": "85e8c70726cc6ccd2c76823ee2f6fd9b3b9bb832"
     },
     "code/rust/src/qm/campaigns/dressed_qed.rs": {
@@ -649,27 +649,27 @@
     },
     "code/rust/src/engine/engine_majorana/src/majorana_fock_algebra.rs": {
       "source_blob": "76ef33658d279495ce9317f2b70c39611378984f",
-      "destination": "code/rust/src/tfqm_import/engine/engine_majorana/src/majorana_fock_algebra.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/majorana/majorana_fock_algebra.rs",
       "destination_blob": "76ef33658d279495ce9317f2b70c39611378984f"
     },
     "code/rust/src/engine/engine_majorana/src/sparse_kitaev.rs": {
       "source_blob": "28e48033fc4032eeb66c70b5b45ea4ff1efd1059",
-      "destination": "code/rust/src/tfqm_import/engine/engine_majorana/src/sparse_kitaev.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/majorana/sparse_kitaev.rs",
       "destination_blob": "28e48033fc4032eeb66c70b5b45ea4ff1efd1059"
     },
     "code/rust/src/engine/engine_majorana/src/multiqubit_braid.rs": {
       "source_blob": "fb402588779fcdce69f80822d7a8e5abffb5518d",
-      "destination": "code/rust/src/tfqm_import/engine/engine_majorana/src/multiqubit_braid.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/majorana/multiqubit_braid.rs",
       "destination_blob": "fb402588779fcdce69f80822d7a8e5abffb5518d"
     },
     "code/rust/src/engine/engine_majorana/src/classify.rs": {
       "source_blob": "e0d307ab49ccd243672c41f1987a702e426cf7e7",
-      "destination": "code/rust/src/tfqm_import/engine/engine_majorana/src/classify.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/majorana/classify.rs",
       "destination_blob": "e0d307ab49ccd243672c41f1987a702e426cf7e7"
     },
     "code/rust/src/engine/engine_majorana/src/pauli_noise.rs": {
       "source_blob": "95e0fcc68c8555b6d171b65e045108199ba6b891",
-      "destination": "code/rust/src/tfqm_import/engine/engine_majorana/src/pauli_noise.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/majorana/pauli_noise.rs",
       "destination_blob": "95e0fcc68c8555b6d171b65e045108199ba6b891"
     },
     "atlas/archive/papers/core/majorana/the_majorana_problem.md": {
@@ -682,37 +682,37 @@
       "destination": "dag/derivations/28_majorana/sources/qm_212_microsoft_majorana_problem.md",
       "destination_blob": "8979100c3a9dc9610d03969c6da53d4ab84bfaa9"
     },
-    "fm/lean/Math/FermionSign/MeronClusterInvolution.lean": {
+    "fm/lean/Sciences/Physics/Quantum/FermionSign/MeronClusterInvolution.lean": {
       "source_blob": "463cbecaaea607394bc169203ebd5cef26ea08ed",
-      "destination": "fm/lean/Math/FermionSign/MeronClusterInvolution.lean",
+      "destination": "fm/lean/Sciences/Physics/Quantum/FermionSign/MeronClusterInvolution.lean",
       "destination_blob": "463cbecaaea607394bc169203ebd5cef26ea08ed"
     },
-    "fm/lean/Math/AlgebraicTopology/NormalFormLaws.lean": {
+    "atlas/ANA-005-SMPLX/000_normal_forms/lean4/NormalFormLaws.lean": {
       "source_blob": "fc393777d9f4c1307e4a4739200ae6597f9670ee",
-      "destination": "fm/lean/Math/AlgebraicTopology/NormalFormLaws.lean",
+      "destination": "atlas/ANA-005-SMPLX/000_normal_forms/lean4/NormalFormLaws.lean",
       "destination_blob": "fc393777d9f4c1307e4a4739200ae6597f9670ee"
     },
-    "fm/lean/Studies/BqnfSignPacket.lean": {
+    "atlas/ANA-005-SMPLX/000_normal_forms/lean4/BqnfSignPacket.lean": {
       "source_blob": "5be8386f5988db80914c45aa13517384da0fd804",
-      "destination": "fm/lean/Studies/BqnfSignPacket.lean",
+      "destination": "atlas/ANA-005-SMPLX/000_normal_forms/lean4/BqnfSignPacket.lean",
       "destination_blob": "5be8386f5988db80914c45aa13517384da0fd804"
     },
-    "code/rust/src/fsp/hubbard.rs": {
+    "code/rust/sciences/physics/quantum_physics/fermion_sign_problem/hubbard.rs": {
       "source_blob": "465e8b6b2b4b6634f94108131dfa6109936c3f30",
       "destination": "code/rust/src/tfqm_import/fsp/hubbard.rs",
       "destination_blob": "465e8b6b2b4b6634f94108131dfa6109936c3f30"
     },
-    "code/rust/src/fsp/normal_forms.rs": {
+    "code/rust/sciences/physics/quantum_physics/fermion_sign_problem/normal_forms.rs": {
       "source_blob": "26a04cdcff61e3b6b2aa8971aeea2a4a4414688b",
       "destination": "code/rust/src/tfqm_import/fsp/normal_forms.rs",
       "destination_blob": "26a04cdcff61e3b6b2aa8971aeea2a4a4414688b"
     },
-    "code/rust/src/fsp/gin.rs": {
+    "code/rust/sciences/physics/quantum_physics/fermion_sign_problem/gin.rs": {
       "source_blob": "3c6522165f634237ca4b291e0e3ba8aeb1b61314",
       "destination": "code/rust/src/tfqm_import/fsp/gin.rs",
       "destination_blob": "3c6522165f634237ca4b291e0e3ba8aeb1b61314"
     },
-    "code/rust/src/fsp/bqnf.rs": {
+    "code/rust/sciences/physics/quantum_physics/fermion_sign_problem/bqnf.rs": {
       "source_blob": "77aa485e43d5121b01a36bbabe866eae71b4af24",
       "destination": "code/rust/src/tfqm_import/fsp/bqnf.rs",
       "destination_blob": "77aa485e43d5121b01a36bbabe866eae71b4af24"
@@ -729,12 +729,12 @@
     },
     "code/rust/src/qm/campaigns/rotation_groups.rs": {
       "source_blob": "c7432cbaa8bca1a9734cb701d8db7040032cde65",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/rotation_groups.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/rotation_groups.rs",
       "destination_blob": "c7432cbaa8bca1a9734cb701d8db7040032cde65"
     },
     "code/rust/src/engine/engine_lie_theory/src/rotation.rs": {
       "source_blob": "8e6a883eda90ed2a37efea0d339ba8d5ba4191c1",
-      "destination": "code/rust/src/engine_lie_theory/src/rotation.rs",
+      "destination": "code/rust/math/lie_theory/rotation.rs",
       "destination_blob": "8e6a883eda90ed2a37efea0d339ba8d5ba4191c1"
     },
     "fm/lean/Math/LinearAlgebra/LorentzBoost.lean": {
@@ -744,42 +744,42 @@
     },
     "code/rust/src/qm/campaigns/lorentz_boost.rs": {
       "source_blob": "9a4c171bbd407530500ad469f9f8cb3fe82b1733",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/lorentz_boost.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/lorentz_boost.rs",
       "destination_blob": "9a4c171bbd407530500ad469f9f8cb3fe82b1733"
     },
     "code/rust/src/qm/campaigns/boost_composition.rs": {
       "source_blob": "e09a4dde501eff890ec6cdffc37b6aba40ec7429",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/boost_composition.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/boost_composition.rs",
       "destination_blob": "e09a4dde501eff890ec6cdffc37b6aba40ec7429"
     },
     "code/rust/src/engine/engine_lie_theory/src/lorentz.rs": {
       "source_blob": "7a136e72aaaac1278757827a8b4233215990578f",
-      "destination": "code/rust/src/engine_lie_theory/src/lorentz.rs",
+      "destination": "code/rust/math/lie_theory/lorentz.rs",
       "destination_blob": "7a136e72aaaac1278757827a8b4233215990578f"
     },
     "code/rust/src/qm/campaigns/qed_hadronic.rs": {
       "source_blob": "cff8ce0a9f451dc38e567b640fdca03077c49e75",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/qed_hadronic.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/electrodynamics/campaigns/qed_hadronic.rs",
       "destination_blob": "cff8ce0a9f451dc38e567b640fdca03077c49e75"
     },
     "code/rust/src/qm/campaigns/ward_takahashi.rs": {
       "source_blob": "e53462206e9e8d1950b9d47834b6f5104641ef9a",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/ward_takahashi.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/electrodynamics/campaigns/ward_takahashi.rs",
       "destination_blob": "e53462206e9e8d1950b9d47834b6f5104641ef9a"
     },
-    "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean": {
+    "fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean": {
       "source_blob": "4d711dfd1fae8ce2288c2543351e17800b6d2e4b",
-      "destination": "fm/lean/Studies/RaveraDfmFiniteToContinuum.lean",
+      "destination": "fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean",
       "destination_blob": "4d711dfd1fae8ce2288c2543351e17800b6d2e4b"
     },
     "code/rust/src/qm/campaigns/electroweak_dfm.rs": {
       "source_blob": "4a165f123003e87834ee816c0a7e2e6b441e524c",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/electroweak_dfm.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/electroweak_dfm.rs",
       "destination_blob": "4a165f123003e87834ee816c0a7e2e6b441e524c"
     },
     "code/rust/src/qm/campaigns/ravera_dfm.rs": {
       "source_blob": "404e3dc2e3174595c6afd1583d96b15e5b2c5186",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/ravera_dfm.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/ravera_dfm.rs",
       "destination_blob": "404e3dc2e3174595c6afd1583d96b15e5b2c5186"
     },
     "dag/derivations/24_dressing_field/ravera_dfm_dossier.md": {
@@ -789,22 +789,22 @@
     },
     "code/rust/src/qm/campaigns/qcd_confinement.rs": {
       "source_blob": "99e188df59c293d51034252e83e22c9676a6a1df",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/qcd_confinement.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/qcd_confinement.rs",
       "destination_blob": "99e188df59c293d51034252e83e22c9676a6a1df"
     },
     "code/rust/src/qm/campaigns/lattice_gauge.rs": {
       "source_blob": "ee14ac39fc79e63a4781b1598a53c37144e44b89",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/lattice_gauge.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/lattice_gauge.rs",
       "destination_blob": "ee14ac39fc79e63a4781b1598a53c37144e44b89"
     },
     "code/rust/src/qm/campaigns/nonabelian_dfm.rs": {
       "source_blob": "c680e7405bba15c972190be5b17e1e4a24243d2f",
-      "destination": "code/rust/src/tfqm_import/qm/campaigns/nonabelian_dfm.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/verification/campaigns/nonabelian_dfm.rs",
       "destination_blob": "c680e7405bba15c972190be5b17e1e4a24243d2f"
     },
-    "fm/lean/Studies/ReggeWdwCore.lean": {
+    "fm/lean/Sciences/Physics/Relativity/ReggeWdwCore.lean": {
       "source_blob": "4527360f758b8cb0f913b7843f10f7dbcb0939ed",
-      "destination": "fm/lean/Studies/ReggeWdwCore.lean",
+      "destination": "fm/lean/Sciences/Physics/Relativity/ReggeWdwCore.lean",
       "destination_blob": "4527360f758b8cb0f913b7843f10f7dbcb0939ed"
     },
     "fm/lean/Studies/Discrete4DBianchiSpectralContraction.lean": {
@@ -829,7 +829,7 @@
     },
     "code/rust/src/qm/domain/finite_spinfoam_model.rs": {
       "source_blob": "20632c421c2ad42dbf00396d572d4da7a0b12e1d",
-      "destination": "code/rust/src/tfqm_import/qm/domain/finite_spinfoam_model.rs",
+      "destination": "code/rust/sciences/physics/quantum_physics/gravity/finite_spinfoam_model.rs",
       "destination_blob": "20632c421c2ad42dbf00396d572d4da7a0b12e1d"
     },
     "atlas/archive/papers/core/constraint_closure/constraint_closure_and_the_l1structure_of_physical_law.md": {
@@ -847,9 +847,9 @@
       "destination": "code/rust/src/tfqm_import/qm/mod.rs",
       "destination_blob": "777806a422f1e80357b1c25ac7758a87d096805d"
     },
-    "fm/lean/Studies/GrandUnifiedMasterSynthesis.lean": {
+    "fm/lean/Derivations/Studies/GrandUnifiedMasterSynthesis.lean": {
       "source_blob": "389fc54568e886089d223130ee94f5bef6f35aa7",
-      "destination": "fm/lean/Studies/GrandUnifiedMasterSynthesis.lean",
+      "destination": "fm/lean/Derivations/Studies/GrandUnifiedMasterSynthesis.lean",
       "destination_blob": "389fc54568e886089d223130ee94f5bef6f35aa7"
     },
     "code/rust/src/mub/mod.rs": {
@@ -857,9 +857,9 @@
       "destination": "code/rust/src/tfqm_import/mub/mod.rs",
       "destination_blob": "d72edfcd2717bdd0ff154e14ae59e7c3f1cc143e"
     },
-    "fm/lean/Studies/FermionSignAll.lean": {
+    "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignAll.lean": {
       "source_blob": "8828578b0500eb5f8e129672407cfb30c7b5c69d",
-      "destination": "fm/lean/Studies/FermionSignAll.lean",
+      "destination": "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignAll.lean",
       "destination_blob": "8828578b0500eb5f8e129672407cfb30c7b5c69d"
     }
   }

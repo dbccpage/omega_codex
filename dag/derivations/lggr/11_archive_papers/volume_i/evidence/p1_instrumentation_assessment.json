@@ -36,19 +36,19 @@
       "bytes": 8002
     },
     {
-      "path": "atlas/atlas.md",
+      "path": "atlas/documentation/claims_and_dag/atlas.md",
       "git_blob_sha1": "a7a2ec8acae55819e1a04749b2419657078cec08",
       "sha256": "e2541d93e542ad1acdaea5948678134890a2a412eb6d836cec3c718b032c1af0",
       "bytes": 457334
     },
     {
-      "path": "atlas/atlas_change_log.md",
+      "path": "atlas/documentation/claims_and_dag/atlas_change_log.md",
       "git_blob_sha1": "9d1f00fd67b8a8085146d2fd1517ecf4b8ae0898",
       "sha256": "30c4253cf61c154e1d7a6ff5d3f194c08fe8cd405c45bd6322afce5e17043f92",
       "bytes": 96380
     },
     {
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
       "git_blob_sha1": "5a07e2e40b7d6220acd3d59be200a1060a1f2588",
       "sha256": "5d7ce0caa489c6ad8989070ec73684160e19852424a0ecabd8805c8a6b3e08b5",
       "bytes": 1874374
@@ -150,12 +150,12 @@
     "preserved_sources": [
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "destination": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.md",
         "sha256_raw": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "destination": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels_claim_ledger.md",
         "sha256_raw": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7"
       }
     ],
@@ -184,7 +184,7 @@
         "id": "DER-162",
         "title": "Evaluator Gluing Defect: Trichotomy, Count and Moment Identities, Dashboard Countermodels, Key Minimum, Carrier Mixing",
         "source": "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean",
-        "receipt": "dag/derivations/integration/lean_receipts/wdp_evaluator_gluing_defect_verification.json",
+        "receipt": "dag/derivations/integration/evidence/lean_receipts/wdp_evaluator_gluing_defect_verification.json",
         "theorems": [
           "delta_trichotomy",
           "exactly_one_defect_class",
@@ -438,12 +438,12 @@
     "independent_review": false,
     "source_inputs": [
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.md",
         "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
         "source_matches": true
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels_claim_ledger.md",
         "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
         "source_matches": true
       }

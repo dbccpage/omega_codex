@@ -31,9 +31,9 @@ paper s11.6 (proof in supplement s11.58); rational controls in Rust
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `fm/lean/FiniteQM.lean::FiniteQM.power_rule_p2_shared_ray_context_selection`
-- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.power_rule_p2_unique_even_exponent`
-- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_power_p2_cabello_146_and_weyl_commutant_irreducibility`
+- `fm/lean/Sciences/Physics/Quantum/FiniteQM.lean::FiniteQM.power_rule_p2_shared_ray_context_selection`
+- `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.power_rule_p2_unique_even_exponent`
+- `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_power_p2_cabello_146_and_weyl_commutant_irreducibility`
 
 ### Rust Certifiers
 - `code/rust/src/qm/dag_witnesses.rs::verify_fq_core_and_k23_duality_witness`

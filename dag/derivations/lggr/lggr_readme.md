@@ -6,7 +6,7 @@ The root Python application has been retired. [Retained mathematics and source d
 
 ## Research and evidence
 
-- [Atlas](atlas/atlas.md) and [claim ledger](atlas/atlas_claim_ledger.md): claim scopes, proof status and evidence.
+- [Atlas](atlas/documentation/claims_and_dag/atlas.md) and [claim ledger](atlas/documentation/claims_and_dag/atlas_claim_ledger.md): claim scopes, proof status and evidence.
 - [Derivation DAG](dag/derivation_dag.json): 662 source/claim records; these are not 662 independent theorems.
 - [Published papers](atlas/archive/papers/README.md): preserved source editions, including their original companion code and receipts.
 - [Archive review](dag/derivations/11_archive_papers/README.md), [Volume I correspondence](dag/derivations/11_archive_papers/volume_i/README.md), and [historical Omega recovery checkpoints](dag/derivations/11_archive_papers/omega_recovery/README.md).

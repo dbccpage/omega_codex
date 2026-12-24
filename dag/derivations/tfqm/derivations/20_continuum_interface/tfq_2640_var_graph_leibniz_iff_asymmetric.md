@@ -26,7 +26,7 @@ Exact checks:
 
 Rust:
 
-- `code/rust/src/variety_graph/lib.rs::six_points_variety_distribution_has_a_unique_maximizer`
+- `code/rust/variety_fisher/lib.rs::six_points_variety_distribution_has_a_unique_maximizer`
 
 ## Limits
 

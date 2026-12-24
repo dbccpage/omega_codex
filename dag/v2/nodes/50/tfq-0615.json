@@ -93,7 +93,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp_quantum_supplements/amplitude_bridge.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/supplements/amplitude_bridge.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -119,7 +119,7 @@
     "parents": [
       "TFQ-0614"
     ],
-    "primary_rust_module": "code/rust/src/wdp_quantum_supplements/amplitude_bridge.rs",
+    "primary_rust_module": "code/rust/sciences/physics/quantum_physics/supplements/amplitude_bridge.rs",
     "stage": "06_wdp",
     "uuid": "8a64920f-630b-5e6f-9fdd-aff9e89895af"
   },

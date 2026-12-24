@@ -15,7 +15,7 @@ Checks:
 4. Exact rational Weinberg electroweak mixing identities (`sin^2 theta_W + cos^2 theta_W = 1`,
    `Pi_gamma + Pi_Z = 1`, `Pi_gamma Pi_Z = 0`, custodial `rho = 1`),
    Gell-Mann--Nishijima charge identities, and anomaly cancellation at `N_c = 3` vs failure at `N_c != 3`.
-6. Repository source and Lean 4 theorem anchors in `fm/lean/FiniteQM.lean` and
+6. Repository source and Lean 4 theorem anchors in `fm/lean/Sciences/Physics/Quantum/FiniteQM.lean` and
    `lean4/FiniteQedElectroweakShadow.lean`.
 """
 
@@ -217,10 +217,10 @@ def run_all_checks() -> dict[str, Any]:
     # Family 5: Repo source and Lean file verification
     # -------------------------------------------------------------------------
     repo_root = Path(__file__).resolve().parents[4]
-    fqm = repo_root / "fm/lean/FiniteQM.lean"
+    fqm = repo_root / "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean"
     lean_file = repo_root / "lean4/FiniteQedElectroweakShadow.lean"
 
-    record(fqm.exists(), "fm/lean/FiniteQM.lean exists")
+    record(fqm.exists(), "fm/lean/Sciences/Physics/Quantum/FiniteQM.lean exists")
     record(lean_file.exists(), "lean4/FiniteQedElectroweakShadow.lean exists")
 
     fqm_src = fqm.read_text(encoding="utf-8")

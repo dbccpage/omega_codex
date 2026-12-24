@@ -16,7 +16,7 @@ lean_module: "WitnessedDifference.GuardedChainTransport"
 lean_theorems:
   - "WitnessedDifference.GuardedChainTransport.addVec_subVec_cancel"
   - "WitnessedDifference.GuardedChainTransport.empty_vector_eq_zero"
-rust_oracle: "code/rust/src/wdp_genesis_bridges/guarded_chain.rs"
+rust_oracle: "code/rust/wdp/genesis_bridges/guarded_chain.rs"
 test_tiers:
   unit: "code/rust/tests/port/genesis_bridges.rs"
   integration: "code/rust/tests/port/genesis_bridges.rs"

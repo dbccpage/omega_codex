@@ -53,7 +53,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/tfq_2606_comp_cook_levin_import.md`
 
-- file: [dag/derivations/29_computation/tfq_2606_comp_cook_levin_import.md](../../../../../../dag/derivations/29_computation/tfq_2606_comp_cook_levin_import.md)
+- file: [dag/derivations/29_computation/tfq_2606_comp_cook_levin_import.md](../../../../../../29_computation/tfq_2606_comp_cook_levin_import.md)
 - sha256 (`lf-normalised`): `bb4c3a2fec97c974279480cee0314f69d1d47f7d0b5af4b8e54447c5a1d4a02c`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-2606

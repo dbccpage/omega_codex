@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16480. Recovered claim (medium value): The Rees relation is an equivalence and a congruence for substitution (rees_refl/symm/trans, rees_substitution_congr). Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean (sha256 502c29a079f2), rees_substitution_congr. A check exists (woland/GateIdeal.lean:rees_substitution_congr) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16480. Recovered claim (medium value): The Rees relation is an equivalence and a congruence for substitution (rees_refl/symm/trans, rees_substitution_congr). Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean (sha256 502c29a079f2), rees_substitution_congr. A check exists (woland/GateIdeal.lean:rees_substitution_congr) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "634bcdec16dc2be21860b8e9c3ed299ddf741eacd4a4abea192775e8ae189022",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

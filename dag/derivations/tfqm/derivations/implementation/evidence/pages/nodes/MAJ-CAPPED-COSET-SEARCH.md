@@ -72,7 +72,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/28_majorana/tfq_1159_maj_capped_coset_search.md`
 
-- file: [dag/derivations/28_majorana/tfq_1159_maj_capped_coset_search.md](../../../../../../dag/derivations/28_majorana/tfq_1159_maj_capped_coset_search.md)
+- file: [dag/derivations/28_majorana/tfq_1159_maj_capped_coset_search.md](../../../../../../28_majorana/tfq_1159_maj_capped_coset_search.md)
 - sha256 (`lf-normalised`): `d59feedfd395d39b16e4468a3452f37924791483d591b44a91f1101d34f88217`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1159

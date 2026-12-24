@@ -13,9 +13,9 @@
       ],
       "lean_module": "WitnessedDifference.FiniteCorrespondenceGate",
       "lean_file": "fm/lean/WitnessedDifference/FiniteCorrespondenceGate.lean",
-      "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_finite_correspondence_gate_verification.json",
+      "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_finite_correspondence_gate_verification.json",
       "rust_modules": [
-        "code/rust/src/spine/information/finite_correspondence_gate.rs"
+        "code/rust/math/information_theory/information/finite_correspondence_gate.rs"
       ],
       "rust_checks": [
         "code/rust/checks/checks_g07/tests/test_finite_correspondence_gate.rs",
@@ -32,9 +32,9 @@
       ],
       "lean_module": "WitnessedDifference.DiscreteSchrodingerRefinement",
       "lean_file": "fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
-      "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_discrete_schrodinger_refinement_verification.json",
+      "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_discrete_schrodinger_refinement_verification.json",
       "rust_modules": [
-        "code/rust/src/spine/information/discrete_schrodinger_refinement.rs"
+        "code/rust/math/information_theory/information/discrete_schrodinger_refinement.rs"
       ],
       "rust_checks": [
         "code/rust/checks/checks_g07/tests/test_discrete_schrodinger_refinement.rs",
@@ -51,9 +51,9 @@
       ],
       "lean_module": "WitnessedDifference.DiscreteSchrodingerRefinement",
       "lean_file": "fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
-      "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_discrete_schrodinger_refinement_verification.json",
+      "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_discrete_schrodinger_refinement_verification.json",
       "rust_modules": [
-        "code/rust/src/spine/information/discrete_schrodinger_refinement.rs"
+        "code/rust/math/information_theory/information/discrete_schrodinger_refinement.rs"
       ],
       "rust_checks": [
         "code/rust/checks/checks_g07/tests/test_discrete_schrodinger_refinement.rs",
@@ -70,9 +70,9 @@
       ],
       "lean_module": "WitnessedDifference.DiscreteSchrodingerRefinement",
       "lean_file": "fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
-      "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_discrete_schrodinger_refinement_verification.json",
+      "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_discrete_schrodinger_refinement_verification.json",
       "rust_modules": [
-        "code/rust/src/spine/information/discrete_schrodinger_refinement.rs"
+        "code/rust/math/information_theory/information/discrete_schrodinger_refinement.rs"
       ],
       "rust_checks": [
         "code/rust/checks/checks_g07/tests/test_discrete_schrodinger_refinement.rs",
@@ -88,10 +88,10 @@
         "S0_lean_core_host"
       ],
       "lean_module": "WitnessedDifference.CayleyMengerSchlafli",
-      "lean_file": "fm/lean/CayleyMengerSchlafli.lean",
-      "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_cayley_menger_schlafli_verification.json",
+      "lean_file": "fm/lean/Math/Geometry/CayleyMengerSchlafli.lean",
+      "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_cayley_menger_schlafli_verification.json",
       "rust_modules": [
-        "code/rust/src/spine/information/cayley_menger_schlafli.rs"
+        "code/rust/math/information_theory/information/cayley_menger_schlafli.rs"
       ],
       "rust_checks": [
         "code/rust/checks/checks_g07/tests/test_cayley_menger_schlafli.rs",
@@ -107,10 +107,10 @@
         "S0_lean_core_host"
       ],
       "lean_module": "WitnessedDifference.CayleyMengerSchlafli",
-      "lean_file": "fm/lean/CayleyMengerSchlafli.lean",
-      "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_cayley_menger_schlafli_verification.json",
+      "lean_file": "fm/lean/Math/Geometry/CayleyMengerSchlafli.lean",
+      "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_cayley_menger_schlafli_verification.json",
       "rust_modules": [
-        "code/rust/src/spine/information/cayley_menger_schlafli.rs"
+        "code/rust/math/information_theory/information/cayley_menger_schlafli.rs"
       ],
       "rust_checks": [
         "code/rust/checks/checks_g07/tests/test_cayley_menger_schlafli.rs",
@@ -127,9 +127,9 @@
       ],
       "lean_module": "WitnessedDifference.CurvatureRefinement",
       "lean_file": "fm/lean/Math/WitnessedDifference/CurvatureRefinement.lean",
-      "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_curvature_refinement_verification.json",
+      "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_curvature_refinement_verification.json",
       "rust_modules": [
-        "code/rust/src/spine/information/cayley_menger_schlafli.rs"
+        "code/rust/math/information_theory/information/cayley_menger_schlafli.rs"
       ],
       "rust_checks": [
         "code/rust/checks/checks_g07/tests/test_cayley_menger_schlafli.rs",
@@ -146,9 +146,9 @@
       ],
       "lean_module": "WitnessedDifference.LorentzSprinklingObstruction",
       "lean_file": "fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean",
-      "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json",
+      "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json",
       "rust_modules": [
-        "code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs"
+        "code/rust/math/information_theory/information/lorentz_sprinkling_obstruction.rs"
       ],
       "rust_checks": [
         "code/rust/checks/checks_g07/tests/test_lorentz_sprinkling_obstruction.rs",
@@ -165,9 +165,9 @@
       ],
       "lean_module": "WitnessedDifference.LorentzSprinklingObstruction",
       "lean_file": "fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean",
-      "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json",
+      "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json",
       "rust_modules": [
-        "code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs"
+        "code/rust/math/information_theory/information/lorentz_sprinkling_obstruction.rs"
       ],
       "rust_checks": [
         "code/rust/checks/checks_g07/tests/test_lorentz_sprinkling_obstruction.rs",
@@ -184,9 +184,9 @@
       ],
       "lean_module": "WitnessedDifference.LorentzSprinklingObstruction",
       "lean_file": "fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean",
-      "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json",
+      "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json",
       "rust_modules": [
-        "code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs"
+        "code/rust/math/information_theory/information/lorentz_sprinkling_obstruction.rs"
       ],
       "rust_checks": [
         "code/rust/checks/checks_g07/tests/test_lorentz_sprinkling_obstruction.rs",
@@ -203,9 +203,9 @@
       ],
       "lean_module": "WitnessedDifference.LorentzSprinklingObstruction",
       "lean_file": "fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean",
-      "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json",
+      "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json",
       "rust_modules": [
-        "code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs"
+        "code/rust/math/information_theory/information/lorentz_sprinkling_obstruction.rs"
       ],
       "rust_checks": [
         "code/rust/checks/checks_g07/tests/test_lorentz_sprinkling_obstruction.rs",
@@ -222,9 +222,9 @@
       ],
       "lean_module": "WitnessedDifference.ResidueRefinement",
       "lean_file": "fm/lean/WitnessedDifference/ResidueRefinement.lean",
-      "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_residue_refinement_verification.json",
+      "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_residue_refinement_verification.json",
       "rust_modules": [
-        "code/rust/src/spine/information/residue_refinement.rs"
+        "code/rust/math/information_theory/information/residue_refinement.rs"
       ],
       "rust_checks": [
         "code/rust/checks/checks_g07/tests/test_residue_refinement.rs",
@@ -241,9 +241,9 @@
       ],
       "lean_module": "WitnessedDifference.ResidueRefinement",
       "lean_file": "fm/lean/WitnessedDifference/ResidueRefinement.lean",
-      "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_residue_refinement_verification.json",
+      "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_residue_refinement_verification.json",
       "rust_modules": [
-        "code/rust/src/spine/information/residue_refinement.rs"
+        "code/rust/math/information_theory/information/residue_refinement.rs"
       ],
       "rust_checks": [
         "code/rust/checks/checks_g07/tests/test_residue_refinement.rs",
@@ -260,9 +260,9 @@
       ],
       "lean_module": "WitnessedDifference.ResidueRefinement",
       "lean_file": "fm/lean/WitnessedDifference/ResidueRefinement.lean",
-      "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_residue_refinement_verification.json",
+      "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_residue_refinement_verification.json",
       "rust_modules": [
-        "code/rust/src/spine/information/residue_refinement.rs"
+        "code/rust/math/information_theory/information/residue_refinement.rs"
       ],
       "rust_checks": [
         "code/rust/checks/checks_g07/tests/test_residue_refinement.rs",
@@ -278,10 +278,10 @@
         "S0_lean_core_host"
       ],
       "lean_module": "BlackHoles.HappyThreeReadings",
-      "lean_file": "fm/lean/BlackHoles/HappyThreeReadings.lean",
-      "receipt_json": "dag/derivations/12_black_holes/lean_receipts/happy_three_readings_verification.json",
+      "lean_file": "fm/lean/Derivations/BlackHoles/HappyThreeReadings.lean",
+      "receipt_json": "dag/derivations/12_black_holes/evidence/lean_receipts/happy_three_readings_verification.json",
       "rust_modules": [
-        "code/rust/src/spine/information/happy_three_readings.rs"
+        "code/rust/math/information_theory/information/happy_three_readings.rs"
       ],
       "rust_checks": [
         "code/rust/checks/checks_g07/tests/test_happy_three_readings.rs",
@@ -297,10 +297,10 @@
         "S0_lean_core_host"
       ],
       "lean_module": "BlackHoles.HappyThreeReadings",
-      "lean_file": "fm/lean/BlackHoles/HappyThreeReadings.lean",
-      "receipt_json": "dag/derivations/12_black_holes/lean_receipts/happy_three_readings_verification.json",
+      "lean_file": "fm/lean/Derivations/BlackHoles/HappyThreeReadings.lean",
+      "receipt_json": "dag/derivations/12_black_holes/evidence/lean_receipts/happy_three_readings_verification.json",
       "rust_modules": [
-        "code/rust/src/spine/information/happy_three_readings.rs"
+        "code/rust/math/information_theory/information/happy_three_readings.rs"
       ],
       "rust_checks": [
         "code/rust/checks/checks_g07/tests/test_happy_three_readings.rs",
@@ -316,10 +316,10 @@
         "S0_lean_core_host"
       ],
       "lean_module": "BlackHoles.HappyThreeReadings",
-      "lean_file": "fm/lean/BlackHoles/HappyThreeReadings.lean",
-      "receipt_json": "dag/derivations/12_black_holes/lean_receipts/happy_three_readings_verification.json",
+      "lean_file": "fm/lean/Derivations/BlackHoles/HappyThreeReadings.lean",
+      "receipt_json": "dag/derivations/12_black_holes/evidence/lean_receipts/happy_three_readings_verification.json",
       "rust_modules": [
-        "code/rust/src/spine/information/happy_three_readings.rs"
+        "code/rust/math/information_theory/information/happy_three_readings.rs"
       ],
       "rust_checks": [
         "code/rust/checks/checks_g07/tests/test_happy_three_readings.rs",
@@ -336,9 +336,9 @@
       ],
       "lean_module": "WitnessedDifference.EngineObstructionGate",
       "lean_file": "fm/lean/WitnessedDifference/EngineObstructionGate.lean",
-      "receipt_json": "dag/derivations/08_spine/lean_receipts/wdp_engine_obstruction_gate_verification.json",
+      "receipt_json": "dag/derivations/08_spine/evidence/lean_receipts/wdp_engine_obstruction_gate_verification.json",
       "rust_modules": [
-        "code/rust/src/spine/information/engine_obstruction_gate.rs"
+        "code/rust/math/information_theory/information/engine_obstruction_gate.rs"
       ],
       "rust_checks": [
         "code/rust/checks/checks_g07/tests/test_engine_obstruction_gate.rs",

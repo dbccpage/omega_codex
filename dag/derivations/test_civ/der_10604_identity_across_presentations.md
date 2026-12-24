@@ -9,9 +9,9 @@ identification is a claim with listed terms that the parties check alike.
 
 | Piece | Where |
 |---|---|
-| Lean, 6 theorems, no imports | `fm/lean/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean` |
-| Rust twin (typed refusals, key candidates) | `code/rust/src/cognitive_warfare/src/identity_across_presentations.rs` |
-| Rust tests (fixtures, 243 key tables, shape refusals) | `code/rust/src/cognitive_warfare/tests/identity_across_presentations.rs` |
+| Lean, 6 theorems, no imports | `fm/lean/Aleph/0.3.5.7.0.TestCivIdentityAcrossPresentations.lean` |
+| Rust twin (typed refusals, key candidates) | `code/rust/cognitive_warfare/identity_across_presentations.rs` |
+| Rust tests (fixtures, 243 key tables, shape refusals) | `code/rust/cognitive_warfare/tests/identity_across_presentations.rs` |
 
 A candidate identification is a partial map `Fin a → Option (Fin b)`. Its terms: partial
 injection; an invariant key; relations on a preservation list; a changing feature with a

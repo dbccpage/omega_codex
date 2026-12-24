@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16768. Recovered claim (low value): subgradient_pivot_codebase_weight_sensitivity_and_bottleneck_audit: Post-perturbation bottleneck L1 duality, subgradient excess cost & surcharge floor law: - On a 3-edge settlement cycle with cycle holonomy discrepancy `d = 4` and post-perturbation edge weights `w = (5, 4, 2)` (after edge `e_0` shif Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L5600. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.subgradient_pivot_codebase_weight_sensitivity_and_bottleneck_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16768. Recovered claim (low value): subgradient_pivot_codebase_weight_sensitivity_and_bottleneck_audit: Post-perturbation bottleneck L1 duality, subgradient excess cost & surcharge floor law: - On a 3-edge settlement cycle with cycle holonomy discrepancy `d = 4` and post-perturbation edge weights `w = (5, 4, 2)` (after edge `e_0` shif Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L5600. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.subgradient_pivot_codebase_weight_sensitivity_and_bottleneck_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "7e449095d1054e5abebcfc9a6a71125e0ecf403987881604949843b222691f2c",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

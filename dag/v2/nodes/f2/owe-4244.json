@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Lean census adapter agrees with Rust on 1,024 complete minimum-edit sets, 96 informative read values, and generic adaptive optimum for all 64 price triples on the two-state fixture Read in dag/derivations/integration/omega_products_2026-11-13/s1/REPORT.md (sha256 cd1fd8798119), Performed checks. A check exists (code/rust/src/autop/autop_s1 (AutoPHiddenChordCensus)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): Lean census adapter agrees with Rust on 1,024 complete minimum-edit sets, 96 informative read values, and generic adaptive optimum for all 64 price triples on the two-state fixture Read in dag/derivations/integration/omega_products_2026-11-13/s1/REPORT.md (sha256 cd1fd8798119), Performed checks. A check exists (code/rust/autop/autop_s1 (AutoPHiddenChordCensus)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "e3785c8b09ece3df0208b72a2991dba0bc4c3ea334756d0041fc1fb93b55b035",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

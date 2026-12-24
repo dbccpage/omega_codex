@@ -629,7 +629,7 @@
       "selected": false,
       "recovered_as": null,
       "identical_to_prior": [
-        "research/recovered_sources/l1_native_cohomology/l1c_general_certificate.lean"
+        "../../../../../fm/lean/Math/AlgebraicTopology/L1cGeneralCertificate.lean"
       ],
       "identical_in_inventory": [],
       "text_decoding_for_inventory": "utf-8"
@@ -829,7 +829,7 @@
       "selected": false,
       "recovered_as": null,
       "identical_to_prior": [
-        "research/recovered_sources/l1_native_cohomology/l1c_t03_weak_duality.lean"
+        "../../../../../fm/lean/Math/AlgebraicTopology/L1cT03WeakDuality.lean"
       ],
       "identical_in_inventory": [],
       "text_decoding_for_inventory": "utf-8"
@@ -1179,7 +1179,7 @@
       "text_decoding_for_inventory": "utf-8"
     },
     {
-      "source": "004_degree_wise_dsl/lean4/DegreeSeparation.lean",
+      "source": "../../../../../fm/lean/Math/AlgebraicTopology/DegreeSeparation.lean",
       "sha256": "b0e9523436f18aa7600213f2b3eb33facbbcf3fb135d5367b1749b7cd3564ccc",
       "imports": [],
       "declarations": [
@@ -1260,7 +1260,7 @@
         "contextual_local_green_not_global_gate"
       ],
       "selected": true,
-      "recovered_as": "research/recovered_sources/papers_lean_recovery/004_degree_wise_dsl/lean4/DegreeSeparation.lean",
+      "recovered_as": "../../../../../fm/lean/Math/AlgebraicTopology/DegreeSeparation.lean",
       "identical_to_prior": [],
       "identical_in_inventory": [],
       "text_decoding_for_inventory": "utf-8"
@@ -1761,7 +1761,7 @@
       "text_decoding_for_inventory": "utf-8"
     },
     {
-      "source": "026_operator_proposal_layer_for_finite_l1_obstruction_systems/lean4/Proposal.lean",
+      "source": "../../../../../fm/lean/Math/AlgebraicTopology/Proposal.lean",
       "sha256": "cc3cef35e1133abd161489354d3c4043111268abaa1bfbb4afac8c27719e620a",
       "imports": [],
       "declarations": [
@@ -1839,7 +1839,7 @@
       "text_decoding_for_inventory": "utf-8"
     },
     {
-      "source": "027_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/lean4/ResidualNonCreation.lean",
+      "source": "../../../../../fm/lean/Derivations/Studies/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4/ResidualNonCreation.lean",
       "sha256": "cfa5690056db7af1d5a08d3312088eb297bb8a2ee2a9c43deb9f3fc717891d40",
       "imports": [],
       "declarations": [

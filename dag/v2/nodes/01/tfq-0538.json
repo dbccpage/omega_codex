@@ -62,7 +62,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/chapters/ch01_admitted_cut.rs",
+      "path": "code/rust/wdp/chapters/ch01_admitted_cut.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -88,7 +88,7 @@
     "parents": [
       "TFQ-0537"
     ],
-    "primary_rust_module": "code/rust/src/wdp/chapters/ch01_admitted_cut.rs",
+    "primary_rust_module": "code/rust/wdp/chapters/ch01_admitted_cut.rs",
     "stage": "06_wdp",
     "uuid": "880d7ad8-af13-55eb-b1d2-a2173f6b1a46"
   },

@@ -16,7 +16,7 @@ lean_module: "WitnessedDifference.WdpBatch8"
 lean_theorems:
   - "WitnessedDifference.WdpBatch8.first_separation_cost_two_floor"
   - "WitnessedDifference.WdpBatch8.first_separation_six_mu1_ties_and_two_mu2_unary_minima"
-rust_oracle: "code/rust/src/wdp/genesis_and_sn.rs"
+rust_oracle: "code/rust/wdp/genesis_and_sn.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/modules.rs"
   integration: "code/rust/tests/port/wdp.rs"

@@ -38,10 +38,10 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`lean4/quantum_mechanics/BornRedundancy.lean`](../../../lean4/BornRedundancy.lean)
-- [`lean4/quantum_mechanics/BornRedundancy.lean::descent_compatible_iff_row_sparse`](../../../lean4/BornRedundancy.lean)
-- [`lean4/quantum_mechanics/BornRedundancy.lean::ray_quotient_classification`](../../../lean4/BornRedundancy.lean)
-- [`lean4/quantum_mechanics/BornRedundancy.lean::row_sparse_implies_descent_compatible`](../../../lean4/BornRedundancy.lean)
+- [`lean4/quantum_mechanics/BornRedundancy.lean`](../../../fm/lean/Math/QuantumInfo/BornRedundancy.lean)
+- [`lean4/quantum_mechanics/BornRedundancy.lean::descent_compatible_iff_row_sparse`](../../../fm/lean/Math/QuantumInfo/BornRedundancy.lean)
+- [`lean4/quantum_mechanics/BornRedundancy.lean::ray_quotient_classification`](../../../fm/lean/Math/QuantumInfo/BornRedundancy.lean)
+- [`lean4/quantum_mechanics/BornRedundancy.lean::row_sparse_implies_descent_compatible`](../../../fm/lean/Math/QuantumInfo/BornRedundancy.lean)
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_phase_blind_descent_general_n_row_sparsity`](../../../lean4/DerivationDagQMClosure.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)

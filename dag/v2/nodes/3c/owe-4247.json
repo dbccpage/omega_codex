@@ -40,7 +40,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24247. Recovered claim (low value): 65x65 join stops on candidate 4097 before inserting an excessive row; cumulative rows stop at 16,384 Read in dag/derivations/integration/omega_products_2026-11-13/s2/REPORT.md (sha256 85f8fcc9965a), Verification table. A check exists (code/rust/src/autop/autop_s2 tests) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-24247. Recovered claim (low value): 65x65 join stops on candidate 4097 before inserting an excessive row; cumulative rows stop at 16,384 Read in dag/derivations/integration/omega_products_2026-11-13/s2/REPORT.md (sha256 85f8fcc9965a), Verification table. A check exists (code/rust/autop/autop_s2 tests) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "d43b85253853f714c07881141e2755b74d8856da03fb993d117db16ae1189fff",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [
