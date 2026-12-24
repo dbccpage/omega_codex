@@ -23,42 +23,42 @@
       "sha256": "15ab206e74dd55952dfbb7d9b20d4cbc18cd9e43cdd8cbb1e6461ca1857e310a"
     },
     {
-      "path": "code/rust/src/po/core_types.rs",
+      "path": "code/rust/po/core_types.rs",
       "raw": false,
       "sha256": "35205c60101df3062eb02b6a59d1adbe8429cf165558e4414d0e20eddcdfc7b4"
     },
     {
-      "path": "code/rust/src/po/dual_certifier.rs",
+      "path": "code/rust/po/dual_certifier.rs",
       "raw": false,
       "sha256": "77a0bee5e5325feb75256f45f9af6e9887dd990bde6cb328d9348b00502f478b"
     },
     {
-      "path": "code/rust/src/po/lggr_l1.rs",
+      "path": "code/rust/po/lggr_l1.rs",
       "raw": false,
       "sha256": "705326379ecbafe41c09ceac48c77025dbe859482fe7e8de4f324d25dc9ffe3a"
     },
     {
-      "path": "code/rust/src/wdp/cochains.rs",
+      "path": "code/rust/wdp/cochains.rs",
       "raw": false,
       "sha256": "a5d7e8f5455024dfcd85951dfd79c1429259234b69c6c3a89b9fbacd9191cce2"
     },
     {
-      "path": "code/rust/src/wdp/core_types.rs",
+      "path": "code/rust/wdp/core_types.rs",
       "raw": false,
       "sha256": "e414e869cd04a30dd16d85ad3aac86f40d11daab2fe6294759f4655a55cc18c7"
     },
     {
-      "path": "code/rust/src/wdp/linalg.rs",
+      "path": "code/rust/wdp/linalg.rs",
       "raw": false,
       "sha256": "009b9076d1fe666834483ef2b4e3ec759d12ec7ed58018559974adc53f0b83d7"
     },
     {
-      "path": "code/rust/src/wdp/obstruction.rs",
+      "path": "code/rust/wdp/obstruction.rs",
       "raw": false,
       "sha256": "43e49d502cd13c5a32f06f747392729a8dbf037405e59e3ad81a5d3c6fb2091d"
     },
     {
-      "path": "dag/derivations/06_wdp/lggr_cochain_recovery/CochainRecovery.lean",
+      "path": "fm/lean/Derivations/Studies/N06Wdp/LggrCochainRecovery/CochainRecovery.lean",
       "raw": false,
       "sha256": "18b9652804f24e66b5ef02d48b7a5bb8ed0cf6ff31021c41cddf4657ed378994"
     },
@@ -68,12 +68,12 @@
       "sha256": "1c1bdd61e569c29637a9be9c50ace2b903efdba63e154b18eed699b5302d7a99"
     },
     {
-      "path": "dag/derivations/06_wdp/lggr_cochain_recovery/RationalCycle.lean",
+      "path": "fm/lean/Math/AlgebraicTopology/RationalCycle.lean",
       "raw": false,
       "sha256": "9626e1b365979e99974fad2fc3c4f2645b64cbe3fed059a007f9fec235a93917"
     },
     {
-      "path": "dag/derivations/06_wdp/lggr_cochain_recovery/RationalForest.lean",
+      "path": "fm/lean/Math/AlgebraicTopology/RationalForest.lean",
       "raw": false,
       "sha256": "3b3ddd2a58405cbfd0bb6dfc831ba4f7ecb0d88984a65cd56b30cbde4b50fabc"
     },
@@ -118,12 +118,12 @@
       "sha256": "78d430850e29228f33758f63df85047d1016367557b02238159a67e8b44b212b"
     },
     {
-      "path": "dag/derivations/09_information/lggr_collision_recovery/source/lean4/LggrVII.lean",
+      "path": "fm/lean/Math/LGGR/LggrVII.lean",
       "raw": true,
       "sha256": "bfa2af7f8da648ea0bd4e0a735f1f13ada50e6f25ece0ddf79fe1b2be19bfd6d"
     },
     {
-      "path": "dag/derivations/09_information/lggr_collision_recovery/source/lean4/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "raw": true,
       "sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f"
     },
@@ -138,12 +138,12 @@
       "sha256": "46e3d97c56082498702fa94ece74069bf0e71513eeddd42a0483f2d59b6c107b"
     },
     {
-      "path": "dag/derivations/09_information/lggr_minimax_recovery/MinimaxRecovery.lean",
+      "path": "fm/lean/Derivations/Studies/N09Information/LggrMinimaxRecovery/MinimaxRecovery.lean",
       "raw": false,
       "sha256": "a297b1be51a0d9ba1359d78f5c9170f79bf6bf69d4e118d13d439fc67da8e9ae"
     },
     {
-      "path": "dag/derivations/09_information/lggr_rational_duality/RationalDuality.lean",
+      "path": "fm/lean/Math/Optimization/RationalDuality.lean",
       "raw": false,
       "sha256": "a5cb197f41a543ec997180faa5262660eee175060fc4fafed1e6a56476954d2b"
     },
@@ -178,12 +178,12 @@
       "sha256": "e80886ed8fa2387e0b2f6bedae6e8ca5c3be9e081e0c9568e59b9f22c6d5ffb2"
     },
     {
-      "path": "fm/lean/ConstructiveOrderedField.lean",
+      "path": "fm/lean/Math/Algebra/ConstructiveOrderedField.lean",
       "raw": false,
       "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
     },
     {
-      "path": "fm/lean/ConstructiveRationalHost.lean",
+      "path": "fm/lean/Math/Algebra/ConstructiveRationalHost.lean",
       "raw": false,
       "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f"
     },

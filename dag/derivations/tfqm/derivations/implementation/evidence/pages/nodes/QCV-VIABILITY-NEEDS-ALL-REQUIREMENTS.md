@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `fm/lean/Studies/QcSelfObstruction.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean`
 
-- file: [fm/lean/Studies/QcSelfObstruction.lean](../../../../../../lean4/QcSelfObstruction.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean](../../../../../../../../fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean)
 - sha256 (`bytes`): `be7f59c979614e015b49da0d9b4e233e5166f39b91a0c6de61d3e51659209a83`
 - cited in: node.lean, record TFQ-1325
 - replay: `verified`
@@ -75,14 +75,14 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/quantum_computation_self_obstruction.md`
 
-- file: [dag/derivations/29_computation/quantum_computation_self_obstruction.md](../../../../../../dag/derivations/29_computation/quantum_computation_self_obstruction.md)
+- file: [dag/derivations/29_computation/quantum_computation_self_obstruction.md](../../../../../../29_computation/quantum_computation_self_obstruction.md)
 - sha256 (`lf-normalised`): `f57270ed9e471cca900e4eb66f415f7204fa6eb5b924d9f768d21b88867d88c1`
 - cited in: node.source
 - counts toward the grade: yes
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1325_qcv_viability_needs_all_requirements.md`
 
-- file: [dag/derivations/29_computation/tfq_1325_qcv_viability_needs_all_requirements.md](../../../../../../dag/derivations/29_computation/tfq_1325_qcv_viability_needs_all_requirements.md)
+- file: [dag/derivations/29_computation/tfq_1325_qcv_viability_needs_all_requirements.md](../../../../../../29_computation/tfq_1325_qcv_viability_needs_all_requirements.md)
 - sha256 (`lf-normalised`): `c3d366704298d79c3ab525fe38704018b78603e8c14925f16ba5d1377244a09b`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1325
@@ -90,7 +90,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt`
 
-- file: [dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt](../../../../../../dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt)
+- file: [dag/derivations/evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt](../../../../../../evidence/axiom_reports/quantum_computation_self_obstruction_axioms.txt)
 - sha256 (`lf-normalised`): `b4c803ee2b1a4fe8af1d9d92a351fb11c61d2791bea01a5b7cd3dd7c1623af81`
 - cited in: node.source
 - counts toward the grade: yes

@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): det over List (List QN) by first-row Laplace expansion with a fuel bound; leadingMinors, minorsPositive and isSymmetric are kernel-decidable; only det_one_by_one and det_two_by_two are shown. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/engine/lean/ExactRat/Linear.lean:detAux,det,leadingMinors,det_two_by_two. Listed in the legacy claim map legacy_2026-11-10/PFP-32.map.json as PFP-32/laplace-det-leading-minors; main carries only a special case or weaker form (code/rust/src/checks/checks_g06/src/regge_rational_turn.rs:leading_minors). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): det over List (List QN) by first-row Laplace expansion with a fuel bound; leadingMinors, minorsPositive and isSymmetric are kernel-decidable; only det_one_by_one and det_two_by_two are shown. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/engine/lean/ExactRat/Linear.lean:detAux,det,leadingMinors,det_two_by_two. Listed in the legacy claim map legacy_2026-11-10/PFP-32.map.json as PFP-32/laplace-det-leading-minors; main carries only a special case or weaker form (code/rust/checks/checks_g06/regge_rational_turn.rs:leading_minors). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "8a8f2e0216ab0b6e27891d37dc4555a91c27557e3accb9066f079b14c310eb8b",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

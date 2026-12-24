@@ -1,0 +1,138 @@
+{
+  "workflow_id": "s132_retrospective",
+  "name": "Sprint 132 Retrospective: Telemetry Analysis",
+  "version": "1.0.0",
+  "sprint_id": 132,
+  "phase": "retrospective",
+  "orchestrator": "scrum_master",
+  "oversight": "blackrod",
+  "duration_minutes": 60,
+  "description": "Analyze the migration telemetry: Nabla trends across tiers, tier escalation frequency, cost efficiency, and calibration accuracy. Extract lessons for future migrations.",
+
+  "constraints": {
+    "speaking_limit_seconds": 60,
+    "exception": "outage_mode"
+  },
+
+  "inputs": {
+    "nabla_telemetry": ".anomalon/sprints/132/artifacts/nabla_telemetry.json",
+    "tier_0_report": ".anomalon/sprints/132/artifacts/tier_0_report.json",
+    "hessian_report": ".anomalon/sprints/132/artifacts/hessian_report.json",
+    "symmetry_report": ".anomalon/sprints/132/artifacts/symmetry_report.json"
+  },
+
+  "participants": [
+    {"role": "database_architect", "agent": "database_dev"},
+    {"role": "qa_architect", "agent": "sentinel"},
+    {"role": "security_architect", "agent": "thanatos"},
+    {"role": "ai_ml_architect", "agent": "cartographer"},
+    {"role": "devops_architect", "agent": "devops"},
+    {"role": "skeptic", "agent": "jester"},
+    {"role": "enforcer", "agent": "blackrod"}
+  ],
+
+  "steps": [
+    {
+      "step_id": "s132_retro_001",
+      "name": "data_distribution",
+      "description": "Distribute the same telemetry dataset to all participants for independent analysis.",
+      "agent": "scrum_master",
+      "outputs": {
+        "data_package": "All participants receive identical telemetry bundle"
+      }
+    },
+    {
+      "step_id": "s132_retro_002",
+      "name": "nabla_trend_analysis",
+      "description": "Analyze how Nabla changed across tiers. Identify which rules had highest impact.",
+      "agent": "cartographer",
+      "depends_on": ["s132_retro_001"],
+      "metrics": [
+        "nabla_tier_0_aggregate",
+        "nabla_tier_2_delta",
+        "nabla_tier_3_delta",
+        "nabla_final",
+        "tier_escalation_count",
+        "tier_3_invocation_count",
+        "total_cost_usd"
+      ]
+    },
+    {
+      "step_id": "s132_retro_003",
+      "name": "architect_round_robin",
+      "description": "Each architect independently reviews the data and provides observations. Same dataset, independent analysis.",
+      "format": "round_robin",
+      "speaking_limit_seconds": 60,
+      "depends_on": ["s132_retro_001"],
+      "participants": "all"
+    },
+    {
+      "step_id": "s132_retro_004",
+      "name": "pattern_synthesis",
+      "description": "Synthesize common patterns across all architect observations.",
+      "agent": "blackrod",
+      "depends_on": ["s132_retro_002", "s132_retro_003"],
+      "outputs": {
+        "patterns": ".anomalon/sprints/132/artifacts/retro_patterns.json"
+      }
+    },
+    {
+      "step_id": "s132_retro_005",
+      "name": "action_items",
+      "description": "Generate concrete action items for future sprints.",
+      "agent": "blackrod",
+      "depends_on": ["s132_retro_004"],
+      "outputs": {
+        "actions": ".anomalon/sprints/132/artifacts/retro_actions.json"
+      },
+      "format": {
+        "each_action": {
+          "description": "string",
+          "owner": "agent_name",
+          "due_sprint": "int",
+          "priority": "P0|P1|P2"
+        }
+      }
+    },
+    {
+      "step_id": "s132_retro_006",
+      "name": "calibration_brier_scores",
+      "description": "Calculate Brier scores for all predictions made during the sprint.",
+      "agent": "sentinel",
+      "depends_on": ["s132_retro_004"],
+      "metrics": [
+        "blob1_vs_blob2_brier",
+        "tier_classification_accuracy",
+        "nabla_prediction_vs_actual",
+        "cost_estimate_accuracy"
+      ],
+      "outputs": {
+        "calibration": ".anomalon/sprints/132/artifacts/brier_scores.json"
+      }
+    }
+  ],
+
+  "quality_gate": {
+    "required": true,
+    "validator": "sentinel",
+    "criteria": [
+      "All architects submitted observations",
+      "Brier scores calculated",
+      "Action items have owners and due dates",
+      "Retro document approved"
+    ]
+  },
+
+  "handoff": {
+    "next_workflow": "s132_gitops"
+  },
+
+  "evaluation": {
+    "blob_type": "BLOB-2",
+    "settlement": {
+      "success": "All stories completed, ∇_final < 0.05, database created in Postgres",
+      "duration": "elapsed BLOB-1 → BLOB-2",
+      "brier_score": "calculated from predictions vs actuals"
+    }
+  }
+}

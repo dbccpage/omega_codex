@@ -34,21 +34,21 @@
         "matches": true
       },
       {
-        "path": "atlas/atlas.md",
+        "path": "atlas/documentation/claims_and_dag/atlas.md",
         "pr_sha": "34d658905ec4c68608567c4c0fa6d9267da7646f",
         "tree_sha": "34d658905ec4c68608567c4c0fa6d9267da7646f",
         "local_sha": "34d658905ec4c68608567c4c0fa6d9267da7646f",
         "matches": true
       },
       {
-        "path": "atlas/atlas_change_log.md",
+        "path": "atlas/documentation/claims_and_dag/atlas_change_log.md",
         "pr_sha": "a0ab1a26c7bd5b561228d66deeca303df4e0722f",
         "tree_sha": "a0ab1a26c7bd5b561228d66deeca303df4e0722f",
         "local_sha": "a0ab1a26c7bd5b561228d66deeca303df4e0722f",
         "matches": true
       },
       {
-        "path": "atlas/atlas_claim_ledger.md",
+        "path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
         "pr_sha": "e046be865cf891ccc0032bd0ca65fe205375fcae",
         "tree_sha": "e046be865cf891ccc0032bd0ca65fe205375fcae",
         "local_sha": "e046be865cf891ccc0032bd0ca65fe205375fcae",
@@ -62,14 +62,14 @@
         "matches": true
       },
       {
-        "path": "code/rust/checks/checks_g09/src/activation_foc.rs",
+        "path": "code/rust/checks/checks_g09/activation_foc.rs",
         "pr_sha": "85efada8523689f55007964c7eb3de360899778a",
         "tree_sha": "85efada8523689f55007964c7eb3de360899778a",
         "local_sha": "85efada8523689f55007964c7eb3de360899778a",
         "matches": true
       },
       {
-        "path": "code/rust/checks/checks_g09/src/lib.rs",
+        "path": "code/rust/checks/checks_g09/lib.rs",
         "pr_sha": "7a40aa966e1d7ffad78431c4ce85e2d5910a0ef6",
         "tree_sha": "7a40aa966e1d7ffad78431c4ce85e2d5910a0ef6",
         "local_sha": "7a40aa966e1d7ffad78431c4ce85e2d5910a0ef6",
@@ -310,7 +310,7 @@
   },
   "remote_raw_verification": [
     {
-      "path": "code/rust/checks/checks_g09/src/activation_foc.rs",
+      "path": "code/rust/checks/checks_g09/activation_foc.rs",
       "sha256": "cec8af5d5ae16fc31591f6583694ba3bfd1b429fa85f6d98f881a37b313b83c3",
       "bytes": 1291
     },
@@ -343,28 +343,28 @@
   "published_source_comparison": [
     {
       "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
-      "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "omega_path": "atlas/ANA-090-LGGR-I/code/epk_core.py",
       "source_sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
       "omega_sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
       "matches": true
     },
     {
       "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
-      "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "omega_path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
       "source_sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
       "omega_sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
       "matches": true
     },
     {
       "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
-      "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+      "omega_path": "atlas/ANA-090-LGGR-I/lean4/06_activation_density.lean",
       "source_sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
       "omega_sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
       "matches": true
     },
     {
       "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
-      "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "omega_path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.md",
       "source_sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
       "omega_sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
       "matches": true
@@ -375,27 +375,27 @@
     "sha256": "10bbc0c516efb5b6d1f12e750240ba4799400a5960295f1bf07722304badb94b",
     "inputs": [
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
+        "path": "atlas/ANA-090-LGGR-I/code/epk_core.py",
         "sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
         "committed_match": true
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+        "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
         "sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
         "committed_match": true
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+        "path": "atlas/ANA-090-LGGR-I/lean4/06_activation_density.lean",
         "sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
         "committed_match": true
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.md",
         "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
         "committed_match": true
       },
       {
-        "path": "code/rust/checks/checks_g09/src/activation_foc.rs",
+        "path": "code/rust/checks/checks_g09/activation_foc.rs",
         "sha256": "cec8af5d5ae16fc31591f6583694ba3bfd1b429fa85f6d98f881a37b313b83c3",
         "committed_match": true
       },
@@ -405,7 +405,7 @@
         "committed_match": true
       },
       {
-        "path": "code/rust/checks/checks_g09/src/lib.rs",
+        "path": "code/rust/checks/checks_g09/lib.rs",
         "sha256": "9f25c77a42d700239482d2dadc31a2436549cb9c834aadf51edf6d9ad779ed11",
         "committed_match": true
       },
@@ -450,12 +450,12 @@
         "committed_match": true
       },
       {
-        "path": "fm/lean/ConstructiveOrderedField.lean",
+        "path": "fm/lean/Math/Algebra/ConstructiveOrderedField.lean",
         "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
         "committed_match": true
       },
       {
-        "path": "fm/lean/ConstructiveRationalHost.lean",
+        "path": "fm/lean/Math/Algebra/ConstructiveRationalHost.lean",
         "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
         "committed_match": true
       },
@@ -489,28 +489,28 @@
       "published_source_comparison": [
         {
           "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
-          "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
+          "omega_path": "atlas/ANA-090-LGGR-I/code/epk_core.py",
           "source_sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
           "omega_sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
           "matches": true
         },
         {
           "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
-          "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+          "omega_path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
           "source_sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
           "omega_sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
           "matches": true
         },
         {
           "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
-          "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+          "omega_path": "atlas/ANA-090-LGGR-I/lean4/06_activation_density.lean",
           "source_sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
           "omega_sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
           "matches": true
         },
         {
           "source_path": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
-          "omega_path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+          "omega_path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.md",
           "source_sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
           "omega_sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
           "matches": true
@@ -518,27 +518,27 @@
       ],
       "source_inputs": [
         {
-          "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
+          "path": "atlas/ANA-090-LGGR-I/code/epk_core.py",
           "sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
           "committed_match": true
         },
         {
-          "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+          "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
           "sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9",
           "committed_match": true
         },
         {
-          "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+          "path": "atlas/ANA-090-LGGR-I/lean4/06_activation_density.lean",
           "sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
           "committed_match": true
         },
         {
-          "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+          "path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.md",
           "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
           "committed_match": true
         },
         {
-          "path": "code/rust/checks/checks_g09/src/activation_foc.rs",
+          "path": "code/rust/checks/checks_g09/activation_foc.rs",
           "sha256": "cec8af5d5ae16fc31591f6583694ba3bfd1b429fa85f6d98f881a37b313b83c3",
           "committed_match": true
         },
@@ -548,7 +548,7 @@
           "committed_match": true
         },
         {
-          "path": "code/rust/checks/checks_g09/src/lib.rs",
+          "path": "code/rust/checks/checks_g09/lib.rs",
           "sha256": "9f25c77a42d700239482d2dadc31a2436549cb9c834aadf51edf6d9ad779ed11",
           "committed_match": true
         },
@@ -593,12 +593,12 @@
           "committed_match": true
         },
         {
-          "path": "fm/lean/ConstructiveOrderedField.lean",
+          "path": "fm/lean/Math/Algebra/ConstructiveOrderedField.lean",
           "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
           "committed_match": true
         },
         {
-          "path": "fm/lean/ConstructiveRationalHost.lean",
+          "path": "fm/lean/Math/Algebra/ConstructiveRationalHost.lean",
           "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
           "committed_match": true
         },
@@ -677,12 +677,12 @@
             "matches": true
           },
           {
-            "path": "fm/lean/ConstructiveOrderedField.lean",
+            "path": "fm/lean/Math/Algebra/ConstructiveOrderedField.lean",
             "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
             "matches": true
           },
           {
-            "path": "fm/lean/ConstructiveRationalHost.lean",
+            "path": "fm/lean/Math/Algebra/ConstructiveRationalHost.lean",
             "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
             "matches": true
           },

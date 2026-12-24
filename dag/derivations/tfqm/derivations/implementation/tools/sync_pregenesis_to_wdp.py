@@ -36,12 +36,12 @@ if str(TOOLS) not in sys.path:
     sys.path.insert(0, str(TOOLS))
 import render_dag_views as views  # noqa: E402
 from codex_derivation_sources import derivation_papers, manifest as moved_manifest, read_source, rewrite_generated_links  # noqa: E402
-FRAGMENT = HERE / 'fragments/pregenesis_to_wdp.json'
+FRAGMENT = HERE / '../fragments/pregenesis_to_wdp.json'
 SLICE = 'pregenesis_to_wdp'
 TAG = 'pregenesis-to-wdp'
 NODE_PREFIX = 'PGW-'
 ROUTE_PREFIX = 'PGW-R-'
-APP_MARKER = '<!-- application-branches: generated from fragments/application_branches.json -->'
+APP_MARKER = '<!-- application-branches: generated from ../fragments/application_branches.json -->'
 PINNED_BEGIN = '<!-- pregenesis-to-wdp:pinned-children:begin -->'
 PINNED_END = '<!-- pregenesis-to-wdp:pinned-children:end -->'
 UUID_NAMESPACE = uuid.uuid5(
@@ -94,7 +94,7 @@ def load_manifest(root: Path = ROOT):
 
 
 def pinned_papers(root: Path) -> set[str]:
-    """Repo-relative paths of papers whose bytes must not be rewritten (fragments/pinned_papers.json)."""
+    """Repo-relative paths of papers whose bytes must not be rewritten (../fragments/pinned_papers.json)."""
     data = json.loads((root / 'dag/derivations/implementation/fragments/pinned_papers.json').read_text(encoding='utf-8'))
     return set(data['papers'])
 
@@ -473,7 +473,7 @@ def route_index(all_records, all_paths, owned: set[str]) -> str:
             'stage a depth-first walk of the parent tree from `TFQ-0000`, children in id order, so every '
             'parent precedes its children. A paper\'s further '
             'prerequisites are listed in its section 2. Records marked (new) come from '
-            '[`fragments/pregenesis_to_wdp.json`](implementation/fragments/pregenesis_to_wdp.json). A status records what '
+            '[`../fragments/pregenesis_to_wdp.json`](../fragments/pregenesis_to_wdp.json). A status records what '
             'the cited source establishes; OPEN_OBLIGATION and GAP rows are open.\n\n'
             '| Stage | Existing papers | New papers |\n|---|---|---|\n' + counts + '\n'
             '| # | ID | Name | Stage | Status | Parent |\n|---|---|---|---|---|---|\n' +
@@ -590,7 +590,7 @@ def generated_files(root: Path = ROOT):
     pinned_rows = [(r['parent_id'], r['id']) for r in recs if r.get('pinned_parent')]
     if recs:
         head += ('\n' + PINNED_BEGIN + '\n\n### Pre-genesis to WDP route\n\n'
-                 'The [route index](./pregenesis_to_wdp_route.md) lists every paper from `<>` through Genesis, '
+                 'The [route index](../../pregenesis_to_wdp_route.md) lists every paper from `<>` through Genesis, '
                  'its expansion, S(n), MSS-N and WDP in reading order.\n')
         if pinned_rows:
             head += ('\n### Children recorded for custody-pinned papers\n\n'

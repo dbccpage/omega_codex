@@ -9,7 +9,7 @@ placeholder: "R3-EXIT"
 lean_module: "WitnessedDifference.SuccessionNaturals"
 lean_file: "fm/lean/Math/WitnessedDifference/SuccessionNaturals.lean"
 receipt: "dag/derivations/08_succession/evidence/lean_receipts/wdp_succession_naturals_verification.json"
-rust_module: "code/rust/src/spine/succession/naturals.rs"
+rust_module: "code/rust/math/information_theory/succession/naturals.rs"
 parents:
   - "OWE-01"
   - "OWE-07"
@@ -19,7 +19,7 @@ children:
   - "OWE-250"
   - "OWE-251"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
@@ -92,7 +92,7 @@ All 79 theorems of the receipt are bound to this node.
 
 ## §3. Rust Counterpart
 
-`code/rust/src/spine/succession/naturals.rs` (`spine::succession::naturals`), standard library only, exact integers. It mirrors the countermodels as finite step tables and checks, by enumeration: the clause profile and the collision of each countermodel; the law tables of `bool_rho` and `cycle(n)` for n below 8 (commutative, associative, cancellative or not, conical or not); for all 1 + 4 + 27 + 256 step structures on carriers of 1 to 4 elements with origin 0, that none has all three clauses, that M gives a total single-valued commutative associative law with identity and the step law, that I adds cancellation and O adds conicality, and that without M the law is not total; and for histories over three letters up to length 4, that the count is additive and is the only weight-sum map that agrees with length. `twoChain` is infinite and is checked on a window of 200 per chain; that `Right(0)` is never reached is the Lean theorem, not the Rust check. These are finite checks and prove no general statement.
+`code/rust/math/information_theory/succession/naturals.rs` (`spine::succession::naturals`), standard library only, exact integers. It mirrors the countermodels as finite step tables and checks, by enumeration: the clause profile and the collision of each countermodel; the law tables of `bool_rho` and `cycle(n)` for n below 8 (commutative, associative, cancellative or not, conical or not); for all 1 + 4 + 27 + 256 step structures on carriers of 1 to 4 elements with origin 0, that none has all three clauses, that M gives a total single-valued commutative associative law with identity and the step law, that I adds cancellation and O adds conicality, and that without M the law is not total; and for histories over three letters up to length 4, that the count is additive and is the only weight-sum map that agrees with length. `twoChain` is infinite and is checked on a window of 200 per chain; that `Right(0)` is never reached is the Lean theorem, not the Rust check. These are finite checks and prove no general statement.
 
 One minimum is checked in Rust only. Task: a pointed step structure where O and M hold and I fails. Comparison class: all step structures on carriers of 1 to 4 elements. Cost measure: carrier size. Result: 2, attained by `bool_rho`; a one-element carrier cannot satisfy O. It is not a Lean theorem.
 

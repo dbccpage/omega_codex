@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `fm/lean/BornGaussianRationalFrameObstruction.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/BornGaussianRationalFrameObstruction.lean`
 
-- file: [fm/lean/BornGaussianRationalFrameObstruction.lean](../../../../../../lean4/BornGaussianRationalFrameObstruction.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/BornGaussianRationalFrameObstruction.lean](../../../../../../lean4/BornGaussianRationalFrameObstruction.lean)
 - sha256 (`bytes`): `5564b1a4dd947620281406208466d2df9792aedc5e7eeae3073b7ba52a8134c2`
 - cited in: node.lean, node.source, record TFQ-1058
 - replay: `verified`

@@ -14,7 +14,7 @@ An exact Rust engine (Laurent polynomials with rational coefficients, no floatin
 
 ## Evidence
 
-code/rust/src/classical_action_wave (crate tfqm_classical_action_wave): cargo test passes in debug and release (95 tests; two ignored tests regenerate the recorded rows and the mutation receipt), clippy reports no warnings. The rows in dag/derivations/evidence/least_action/classical_action_wave_engine/rust_rows.jsonl are compared byte for byte with fresh output, and their flags with dag/derivations/evidence/least_action/classical_action_wave_engine/python_reference.json, the output of dag/derivations/evidence/classical_action_wave/checks/classical_action_wave_check.py. An adversarial review over five rounds recomputed the witness values and 18/125 with its own SymPy code; its last findings (two false passes on malformed presentations, a poison leak in pow, unbounded power cost, five surviving mutants) were fixed with a test each. Grade L4D. The replay harness (code/rust/src/least_action_replay/lib.rs) reran the default and ignored tests of this crate on 2026-11-11, all passing, and recorded the run, the toolchain, and the hashes of the crate sources, the expected outputs and the build inputs (the workspace Cargo.toml and Cargo.lock and the sources of the local governance crate) in dag/derivations/evidence/least_action/verification.json.
+code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave (crate tfqm_classical_action_wave): cargo test passes in debug and release (95 tests; two ignored tests regenerate the recorded rows and the mutation receipt), clippy reports no warnings. The rows in dag/derivations/evidence/least_action/classical_action_wave_engine/rust_rows.jsonl are compared byte for byte with fresh output, and their flags with dag/derivations/evidence/least_action/classical_action_wave_engine/python_reference.json, the output of dag/derivations/evidence/classical_action_wave/checks/classical_action_wave_check.py. An adversarial review over five rounds recomputed the witness values and 18/125 with its own SymPy code; its last findings (two false passes on malformed presentations, a poison leak in pow, unbounded power cost, five surviving mutants) were fixed with a test each. Grade L4D. The replay harness (code/rust/sciences/physics/verification/least_action_replay/lib.rs) reran the default and ignored tests of this crate on 2026-11-11, all passing, and recorded the run, the toolchain, and the hashes of the crate sources, the expected outputs and the build inputs (the workspace Cargo.toml and Cargo.lock and the sources of the local governance crate) in dag/derivations/evidence/least_action/verification.json.
 
 Lean:
 
@@ -22,16 +22,16 @@ Lean:
 
 Rust:
 
-- `code/rust/src/classical_action_wave/cases.rs::all_reports`
-- `code/rust/src/classical_action_wave/cases.rs::run_case`
-- `code/rust/src/classical_action_wave/wave.rs::residuals`
-- `code/rust/src/classical_action_wave/cases.rs::constant_start_residual_closed_form`
-- `code/rust/src/classical_action_wave/tests/reference_agreement.rs::rows_agree_with_the_python_reference`
-- `code/rust/src/classical_action_wave/tests/reference_agreement.rs::recorded_rows_equal_fresh_output_byte_for_byte`
+- `code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/cases.rs::all_reports`
+- `code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/cases.rs::run_case`
+- `code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/wave.rs::residuals`
+- `code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/cases.rs::constant_start_residual_closed_form`
+- `code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/tests/reference_agreement.rs::rows_agree_with_the_python_reference`
+- `code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/tests/reference_agreement.rs::recorded_rows_equal_fresh_output_byte_for_byte`
 
 Files:
 
-- Rust crate `code/rust/src/classical_action_wave`
+- Rust crate `code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave`
 - rows `dag/derivations/evidence/least_action/classical_action_wave_engine/rust_rows.jsonl` and Python reference `dag/derivations/evidence/least_action/classical_action_wave_engine/python_reference.json`
 - ledger `dag/derivations/evidence/least_action/classical_action_wave_engine/admissions.json`
 - report `dag/derivations/evidence/least_action/classical_action_wave_engine/report.md`

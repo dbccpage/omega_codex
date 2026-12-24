@@ -32,7 +32,7 @@ The contract and adapters are supplied examples; the model is not the full Turin
 
 ## Source status
 
-atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record same_halt_control_blocks_control_only_decider claims PROVED_LEAN; audited status PROVED_LEAN
+atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record same_halt_control_blocks_control_only_decider claims PROVED_LEAN; audited status PROVED_LEAN
 
 ## Review
 
@@ -60,16 +60,16 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Documents and data: `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md`
+### Documents and data: `atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md`
 
-- file: [atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md](../../../../../../atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md)
+- file: [atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md](../../../../../../../../atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md)
 - sha256 (`lf-normalised`): `50b2673ad6e6ce3e8f3cba55fbcc848fac64db21600db6e8d1a9e63e96b7f915`
 - cited in: node.source
 - counts toward the grade: yes
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1352_authf_tape_control_reports.md`
 
-- file: [dag/derivations/29_computation/tfq_1352_authf_tape_control_reports.md](../../../../../../dag/derivations/29_computation/tfq_1352_authf_tape_control_reports.md)
+- file: [dag/derivations/29_computation/tfq_1352_authf_tape_control_reports.md](../../../../../../29_computation/tfq_1352_authf_tape_control_reports.md)
 - sha256 (`lf-normalised`): `31b772688308f931320523dd8b91e8b704137e9980d37ba2d239c4bc0aca26ef`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1352

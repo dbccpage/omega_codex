@@ -52,7 +52,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/tfq_2609_comp_reversible_boolean_embedding.md`
 
-- file: [dag/derivations/29_computation/tfq_2609_comp_reversible_boolean_embedding.md](../../../../../../dag/derivations/29_computation/tfq_2609_comp_reversible_boolean_embedding.md)
+- file: [dag/derivations/29_computation/tfq_2609_comp_reversible_boolean_embedding.md](../../../../../../29_computation/tfq_2609_comp_reversible_boolean_embedding.md)
 - sha256 (`lf-normalised`): `7d7b1634cfd75a182632c1700d23503e2dfe361c34e19f646bdac8699b0f2699`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-2609

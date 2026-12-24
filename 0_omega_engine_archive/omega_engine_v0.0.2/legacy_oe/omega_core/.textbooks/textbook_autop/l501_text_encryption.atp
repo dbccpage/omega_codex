@@ -1,0 +1,45 @@
+// L501: Text Encryption — Caesar and Substitution Cipher Extraction
+// Domain: Discrete Algebra — Cyclic group actions on alphabets
+// Dependency: L041 (Group Theory), L032 (Combinatorics)
+//
+// Mapping:
+//   category CipherSpace        -> Z/26Z actions and general substitution maps
+//   morphism shift_extract      -> infers Caesar shift k from aligned char pairs
+//   sheaf SubstitutionTable     -> full char-to-char mapping from all examples
+//   operator decrypt            -> applies inverse cipher to test ciphertext
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. CipherSpace — Algebraic Structure of Letter Transforms
+// ////////////////////////////////////////////////////////////////////////////
+category CipherSpace where
+  object CaesarShift
+  object SubstitutionMap
+  object Identity
+  proof cyclic_group : forall k, shift(k) >>> shift(26 - k) = Identity
+  proof substitution_is_permutation : forall table, table is bijection on alphabet
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Shift Extraction — Infer Caesar Key from Examples
+// ////////////////////////////////////////////////////////////////////////////
+morphism shift_extract : CaesarShift -> CipherSpace where
+  shift_extract(enc_i, plain_i) = k
+  proof compute_shift : forall i, k_i = (ord(plain_i) - ord(enc_i)) mod 26
+  proof constant_check : if all k_i equal then rule = CaesarShift(k)
+  proof fallback_substitution : if k_i vary then build SubstitutionTable from all pairs
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Substitution Table — Full Mapping from Aligned Pairs
+// ////////////////////////////////////////////////////////////////////////////
+sheaf SubstitutionTable(Alphabet) where
+  section known_mapping : SubstitutionTable(Alphabet)
+  section inferred_gaps : SubstitutionTable(Alphabet)
+  proof consistency : forall c, if mapped(c) = d and mapped(c) = e then d = e
+  proof completeness_warning : if unmapped_chars_exist then flag_uncertainty
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Decrypt — Apply Inverse to Test Input
+// ////////////////////////////////////////////////////////////////////////////
+operator decrypt : SubstitutionTable -> SubstitutionTable where
+  decrypt(ciphertext) = plaintext
+  proof apply_inverse : forall c in ciphertext, output_c = table_inverse(c)
+  proof preserve_non_alpha : forall c not_in_alphabet, output_c = c

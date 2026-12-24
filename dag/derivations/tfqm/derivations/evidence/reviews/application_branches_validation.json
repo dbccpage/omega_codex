@@ -55,7 +55,7 @@
       "dependency_source": "Existing pinned Mathlib cache via LEAN_PATH"
     },
     {
-      "command": "lean +leanprover/lean4:v4.33.1 fm/lean/Math/Combinatorics/SwitchingNormalForm.lean",
+      "command": "lean +leanprover/lean4:v4.33.1 atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean",
       "status": "PASS",
       "count_enumeration_axioms": [
         "propext",
@@ -64,7 +64,7 @@
       "port": "19 conditional eliminator spelling replacements; no theorem statement changes"
     },
     {
-      "command": "lean +leanprover/lean4:v4.33.1 fm/lean/Math/FermionSign/MeronCharacter.lean",
+      "command": "lean +leanprover/lean4:v4.33.1 fm/lean/Sciences/Physics/Quantum/FermionSign/MeronCharacter.lean",
       "status": "PASS",
       "character_sum_axioms": [
         "propext",
@@ -89,8 +89,8 @@
     "dag/research/finite_graph_dressing.rs": "e712f48dcd6dfc980b43b6c3962349ea2d22f92d4854548dcef60561b1705324",
     "dag/research/test_finite_graph_dressing.py": "ebd5c9b89bb23d4942d740ffb10c53a4f121821c5678b7d7743c51795f034e47",
     "lean4/FiniteGraphDressing.lean": "23bed260d85f626312bcebf0d1b6052711591450af1cad3a3300d744038e3e7d",
-    "fm/lean/Math/Combinatorics/SwitchingNormalForm.lean": "e83ec8c3651888fd3ae7c2abba9e2b5216c5b0c027dd02308280f9bcaec09d05",
-    "fm/lean/Math/FermionSign/MeronCharacter.lean": "bde7f9bade1d62d06e66a2671dfefdbac25c1f32011d32732169bc575e168c9d",
+    "atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean": "e83ec8c3651888fd3ae7c2abba9e2b5216c5b0c027dd02308280f9bcaec09d05",
+    "fm/lean/Sciences/Physics/Quantum/FermionSign/MeronCharacter.lean": "bde7f9bade1d62d06e66a2671dfefdbac25c1f32011d32732169bc575e168c9d",
     "dag/derivations/24_dressing_field/tfq_0397_dfm_group_connection.md": "df4865f34200afa63bacecf4b1bba5d0a0dbbfb8c7ab59e83f90b61b7308354d",
     "dag/derivations/24_dressing_field/tfq_0398_dfm_general_graph_dressing.md": "e3a07f421fee8da1b5209cad7205c85dcd2da5e0d93a57b54a57154c88fcd42c",
     "dag/derivations/24_dressing_field/tfq_0399_dfm_tree_change.md": "075660d7fd2591335d28fa43c620f541ac56838207ad1b355ebf8e38903cf9b7",

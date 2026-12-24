@@ -32,7 +32,7 @@ The allowed classes and the source no-decider premise are supplied; no computabi
 
 ## Source status
 
-atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record no_source_decider_blocks_total_authorizer claims PROVED_LEAN; audited status PROVED_LEAN
+atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record no_source_decider_blocks_total_authorizer claims PROVED_LEAN; audited status PROVED_LEAN
 
 ## Review
 
@@ -64,7 +64,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1347_authf_class_relative_transport.md`
 
-- file: [dag/derivations/29_computation/tfq_1347_authf_class_relative_transport.md](../../../../../../dag/derivations/29_computation/tfq_1347_authf_class_relative_transport.md)
+- file: [dag/derivations/29_computation/tfq_1347_authf_class_relative_transport.md](../../../../../../29_computation/tfq_1347_authf_class_relative_transport.md)
 - sha256 (`lf-normalised`): `ec6e51466cf8da2bb77f00c155cdb3e450fd3e613945eb266edd6bd593bb7e00`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1347

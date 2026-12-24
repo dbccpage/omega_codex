@@ -15,7 +15,7 @@ lean_module: "WitnessedDifference.WdpBatch3"
 lean_theorems:
   - "WitnessedDifference.WdpBatch3.obs_decoder_unique_on_nonempty"
   - "WitnessedDifference.WdpBatch3.eight_state_realizable_observation_gen_wdp_71"
-rust_oracle: "code/rust/src/wdp/observer_completion.rs"
+rust_oracle: "code/rust/wdp/observer_completion.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/modules.rs"
   integration: "code/rust/tests/port/wdp.rs"

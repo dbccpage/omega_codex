@@ -14,7 +14,7 @@ is TFQ-2652.
 
 ## Lean terms and result
 
-[`ClassicalActionWave`](../../../../lean4/ClassicalActionWave.lean) uses a
+[`ClassicalActionWave`](../../../../fm/lean/Math/Analysis/ClassicalActionWave.lean) uses a
 commutative ring with supplied time and spatial derivations and the same
 doubled one-dimensional residual operator as TFQM. The residual is additive.
 A finite sum has zero residual exactly when the sum of its individual
@@ -35,7 +35,7 @@ under Lean 4.33.0 with dependencies limited to `propext` and `Quot.sound`.
 
 ## Rust custody and consumers
 
-The [crate](../../../../code/rust/src/classical_action_wave/Cargo.toml)
+The [crate](../../../../code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/Cargo.toml)
 keeps the TFQM layout so the original tests resolve their relative fixture
 paths. Its four Rust implementation files and four test files are verbatim
 Git blobs. The manifest uses the existing Omega numeric dependencies.

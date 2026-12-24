@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): The singular-value margin formula holds only for Euclidean source and report norms; l1 or other polyhedral norms need an LP extreme-point search. Legacy source: ops/research_papers/domain/rules/math_claim_rules.py:NormConsistentMarginRule. Listed in the legacy claim map legacy_2026-11-10/PFP-12.map.json as PFP-12/norm-consistent-margin; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): The singular-value margin formula holds only for Euclidean source and report norms; l1 or other polyhedral norms need an LP extreme-point search. Legacy source: ../../../../omega_engine_applications/omega_codex_apps/codex_papers/domain/rules/math_claim_rules.py:NormConsistentMarginRule. Listed in the legacy claim map legacy_2026-11-10/PFP-12.map.json as PFP-12/norm-consistent-margin; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "dd5c269b247c706414b82da83d3c9cedd3fe31339c98843677bcced8176d1339",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

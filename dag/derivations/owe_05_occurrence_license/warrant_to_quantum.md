@@ -53,7 +53,7 @@ obstructs: Counting labels alone cannot establish the two preservation equivalen
 
 obstructs: Probability one by itself cannot warrant the claim on the original family. Adding a preparation label or an instrument that sees the original records supplies a further input.
 
-**Lean / Rust / Receipt Pointers.** [AcceptanceLawCollision](../../../fm/lean/AcceptanceLawCollision.lean) wraps the maintained [weighted lists](../../../lean4/Tfqm/LggrFiniteResults.lean). The scoped receipt binds the source at its owning path. The original implementation at main has Git blob `7bd0db79b4e52e070441ee5b637d5c687acd532a`; the non-external Genesis donor has SHA-256 `ce736b577beb07997dba02bd7f86f83f1ecac7ce7a569e72b6350171179f34de`.
+**Lean / Rust / Receipt Pointers.** [AcceptanceLawCollision](../../../fm/lean/AcceptanceLawCollision.lean) wraps the maintained [weighted lists](../../../fm/lean/Math/Tfqm/LggrFiniteResults.lean). The scoped receipt binds the source at its owning path. The original implementation at main has Git blob `7bd0db79b4e52e070441ee5b637d5c687acd532a`; the non-external Genesis donor has SHA-256 `ce736b577beb07997dba02bd7f86f83f1ecac7ce7a569e72b6350171179f34de`.
 
 ## 4. A binary channel on rational laws
 
@@ -140,7 +140,7 @@ obstructs: Discarding imaginary coordinates or distinguishing fraction represent
 
 obstructs: An unnoticed exchange of effect entries can change the probability. Holding the input law fixed while changing the effect supplies new experimental terms.
 
-**Lean / Rust / Receipt Pointers.** [DiagonalTrace](../../../fm/lean/DiagonalTrace.lean) uses the registered [Gaussian readout](../../../fm/lean/RationalQubitCarrier.lean), [binary channel](../../../fm/lean/BinaryChannel.lean) and [weighted histories](../../../fm/lean/AcceptanceLawCollision.lean). [Verification](../../../fm/lean/checkpoint_verification.json) binds the three theorem statements to their source.
+**Lean / Rust / Receipt Pointers.** [DiagonalTrace](../../../fm/lean/DiagonalTrace.lean) uses the registered [Gaussian readout](../../../fm/lean/Sciences/Physics/Quantum/RationalQubitCarrier.lean), [binary channel](../../../fm/lean/BinaryChannel.lean) and [weighted histories](../../../fm/lean/AcceptanceLawCollision.lean). [Verification](../../../fm/lean/checkpoint_verification.json) binds the three theorem statements to their source.
 
 ## 9. Two fresh preparations that diagonal readings cannot distinguish
 
@@ -168,7 +168,7 @@ obstructs: Equating two densities from agreement on a single measurement or even
 
 obstructs: Transposing the diagonal entries while leaving the imaginary part unchanged would yield a different channel. Square roots of mixture weights are unnecessary for this rational weighted interface. A uniform instrument with outcomes and arbitrary compatible operators remains a wider obligation.
 
-**Lean / Rust / Receipt Pointers.** [WeightedFlipChannel](../../../fm/lean/WeightedFlipChannel.lean) checks conjugation on every Hermitian input, normalizes the diagonal output and supplies the full density constructor. [Verification](../../../fm/lean/checkpoint_verification.json) records the checked theorem and dependency inventory.
+**Lean / Rust / Receipt Pointers.** [WeightedFlipChannel](../../../fm/lean/Sciences/Physics/Quantum/WeightedFlipChannel.lean) checks conjugation on every Hermitian input, normalizes the diagonal output and supplies the full density constructor. [Verification](../../../fm/lean/checkpoint_verification.json) records the checked theorem and dependency inventory.
 
 ## 11. Exactly which preparations the half mixture erases
 
@@ -196,4 +196,4 @@ obstructs: Extending the diagonal contraction factor to every qubit pair, or cre
 
 obstructs: A trace-preserving rational mixture can leave the normalized square-factor image. This one example supplies no uniform three-row factorization of every rational density, general instrument interface, or physical occurrence licence.
 
-**Lean / Rust / Receipt Pointers.** [SquareGramRepair](../../../fm/lean/SquareGramRepair.lean) joins the original basis factor, the weighted channel, the universal obstruction and the normalized rectangular witness in one theorem. [ThreeIsNotARationalNorm](../../../fm/lean/ThreeIsNotARationalNorm.lean) supplies the natural-number descent. The [scoped FM receipt](../../../fm/lean/checkpoint_verification.json) pins the declarations and their actual axiom reports.
+**Lean / Rust / Receipt Pointers.** [SquareGramRepair](../../../fm/lean/Math/LinearAlgebra/SquareGramRepair.lean) joins the original basis factor, the weighted channel, the universal obstruction and the normalized rectangular witness in one theorem. [ThreeIsNotARationalNorm](../../../fm/lean/Math/NumberTheory/ThreeIsNotARationalNorm.lean) supplies the natural-number descent. The [scoped FM receipt](../../../fm/lean/checkpoint_verification.json) pins the declarations and their actual axiom reports.

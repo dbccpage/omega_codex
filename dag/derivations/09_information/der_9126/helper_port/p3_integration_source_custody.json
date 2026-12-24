@@ -6,17 +6,17 @@
   "source_commit": "5a132051a6ca5f44eed0d3e72c964d524b04208f",
   "omega_parent_commit": "ca22edd199c39ca67c115de2c6784e44e8b9b8ec",
   "source_claim": "LGGR-PI-F2 scalar helper and original two-case fixture",
-  "source_helper": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
+  "source_helper": "atlas/ANA-090-LGGR-I/code/epk_core.py",
   "source_helper_lines": [
     994,
     1007
   ],
-  "source_test": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+  "source_test": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
   "source_test_lines": [
     548,
     555
   ],
-  "source_lean": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+  "source_lean": "atlas/ANA-090-LGGR-I/lean4/06_activation_density.lean",
   "reused_theorems": [
     "WitnessedDifference.ActivationScore.activation_derivative",
     "WitnessedDifference.ActivationScore.activation_interior_condition",
@@ -25,23 +25,23 @@
   ],
   "inputs": [
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
+      "path": "atlas/ANA-090-LGGR-I/code/epk_core.py",
       "sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3"
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
       "sha256": "fcd90f59973d7bc51c43fd4f3a6f949974dd4187980a43c06122cfc63e3d64d9"
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+      "path": "atlas/ANA-090-LGGR-I/lean4/06_activation_density.lean",
       "sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965"
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.md",
       "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/activation_foc.rs",
+      "path": "code/rust/checks/checks_g09/activation_foc.rs",
       "sha256": "cec8af5d5ae16fc31591f6583694ba3bfd1b429fa85f6d98f881a37b313b83c3"
     },
     {
@@ -49,7 +49,7 @@
       "sha256": "5c262baeea09ab871101e123a51230c2b9af6177892fb183348abf45680987bd"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/lib.rs",
+      "path": "code/rust/checks/checks_g09/lib.rs",
       "sha256": "22863759034ff687de16231905d695f17502bd44fd50a478889de1a11ed2031f"
     },
     {
@@ -85,11 +85,11 @@
       "sha256": "4456261c2caca02fbbae3aaa28a28e2e350342fdc6df18d8ce7a6ff7d81605f2"
     },
     {
-      "path": "fm/lean/ConstructiveOrderedField.lean",
+      "path": "fm/lean/Math/Algebra/ConstructiveOrderedField.lean",
       "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
     },
     {
-      "path": "fm/lean/ConstructiveRationalHost.lean",
+      "path": "fm/lean/Math/Algebra/ConstructiveRationalHost.lean",
       "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f"
     },
     {

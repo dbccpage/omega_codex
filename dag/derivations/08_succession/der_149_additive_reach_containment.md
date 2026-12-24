@@ -17,7 +17,7 @@ parents:
   - "OWE-03"
 children: []
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g08/tests/test_additive_reach_containment_mutations.rs"
 ledger_rows:
   - "N12"
@@ -112,7 +112,7 @@ All 84 theorems of the receipt are bound to this node. Every name below was chec
 
 Python checks named by the node (not run by this paper): `scripts/check_primitive_difference.py`, `tests/test_additive_reach_containment_mutations.py`.
 
-Rust counterpart: `code/rust/src/spine/succession/additive_reach_containment.rs` is present in the working tree and
+Rust counterpart: `code/rust/math/information_theory/succession/additive_reach_containment.rs` is present in the working tree and
 names DER-149 in its header (finite instances of the theorems above). It was written in the same
 wave as this paper and was not run or checked here.
 

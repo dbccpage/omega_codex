@@ -30,7 +30,7 @@ lean_theorems:
   - "untwisted_triangle_glues_uniquely"
   - "twisted_triangle_pairwise_solvable_no_global"
   - "faithful_network_descent_forces_trivial_loops"
-rust_oracle: "code/rust/src/wdp/obstruction.rs"
+rust_oracle: "code/rust/wdp/obstruction.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -49,7 +49,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Counterexamples / Excluded Scope** Local pair solvability on every edge (`twisted_triangle_pairwise_solvable_no_global`) and single-point carrier fixity (`rt07_carrier_fixed_point_insufficient_fin3`) both fail to deliver a global natural section without trivial loop holonomy.
 
-- **Lean / Rust / Receipt Pointers** [LocalGlobalObstruction Lean](../../../fm/lean/Math/Algebra/LocalGlobalObstruction.lean) · [Lean receipt](evidence/lean_receipts/local_global_obstruction_verification.json) · [Rust obstruction module](../../../code/rust/wdp/obstruction.rs) · [Rust WDP chapter tests](../../../code/rust/tests/port/wdp/chapters.rs)
+- **Lean / Rust / Receipt Pointers** [LocalGlobalObstruction Lean](../../../fm/lean/Math/Algebra/LocalGlobalObstruction.lean) · [Lean receipt](evidence_lean_receipts_local_global_obstruction_verification.json) · [Rust obstruction module](../../../code/rust/wdp/obstruction.rs) · [Rust WDP chapter tests](../../../code/rust/tests/port/wdp/chapters.rs)
 
 countermodel: A twisted `Bool` triangle admits compatible local pairs on every edge while possessing non-trivial loop holonomy around the 3-cycle, so no global choice across all three loci agrees with every transport (`twisted_triangle_pairwise_solvable_no_global`).
 
@@ -83,7 +83,7 @@ Establish and check the invariant declarations in `LocalGlobalObstruction` (`fm/
 ### 2.1 Lean 4 Module
 - **Module**: `LocalGlobalObstruction`
 - **Source File**: `fm/lean/Math/Algebra/LocalGlobalObstruction.lean`
-- **Verification Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/local_global_obstruction_verification.json`
+- **Verification Receipt**: `dag/derivations/01_pregenesis/evidence_lean_receipts_local_global_obstruction_verification.json`
 
 ### 2.2 Primary Declarations & Theorems
 - `fixed_pair_of_natural_section`
@@ -103,7 +103,7 @@ All declarations in `LocalGlobalObstruction` are compiled under Lean 4.33.0 core
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/obstruction.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).
@@ -116,7 +116,7 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `LocalGlobalObstruction` for which the target invariant fails in `code/python/src/wdp/obstruction.py`, or by a receipt hash mismatch in `dag/derivations/01_pregenesis/evidence/lean_receipts/local_global_obstruction_verification.json`.
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `LocalGlobalObstruction` for which the target invariant fails in `code/python/src/wdp/obstruction.py`, or by a receipt hash mismatch in `dag/derivations/01_pregenesis/evidence_lean_receipts_local_global_obstruction_verification.json`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.

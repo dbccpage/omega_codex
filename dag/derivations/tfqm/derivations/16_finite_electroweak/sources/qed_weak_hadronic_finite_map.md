@@ -7,7 +7,7 @@
 **Status:** `DONE` (Rust, Python, and core Lean 4 `FiniteQFTAndGravity.lean` verified with exit code 0 and zero `sorryAx`)  
 **Executable Rust Module:** `external:sha256:b2756728a2444a8202ad7ab9078b63b94e2b41bb2addc311e7a2b1bebd8d9f44`  
 **Executable Python Module:** [`python/finite_qm/use_cases/qed_weak_hadronic_control.py`](../python/finite_qm/use_cases/qed_weak_hadronic_control.py)  
-**Lean 4 Mechanization:** [`fm/lean/FiniteQFTAndGravity.lean`](../../lean4/FiniteQFTAndGravity.lean) and [`fm/lean/FiniteQFTAndGravity.lean`](../../lean4/FiniteQFTAndGravity.lean) (sections QM-226, QM-227, QM-228)  
+**Lean 4 Mechanization:** [`fm/lean/Sciences/Physics/Relativity/FiniteQFTAndGravity.lean`](../../lean4/FiniteQFTAndGravity.lean) and [`fm/lean/Sciences/Physics/Relativity/FiniteQFTAndGravity.lean`](../../lean4/FiniteQFTAndGravity.lean) (sections QM-226, QM-227, QM-228)  
 **E2E Verification Suite:** [`tests/e2e/test_e2e_qed_weak_hadronic_control.py`](../tests/e2e/test_e2e_qed_weak_hadronic_control.py)
 
 ## 1. Executive Summary
@@ -37,7 +37,7 @@ Audit records store computed values (matrices, enclosures, amplitudes). Every ch
    * Checked in Rust and Python only: the Fermi-constant enclosure $G_F/(\hbar c)^3 \in [1.16638176 \times 10^{-5}, 1.16638177 \times 10^{-5}]\ \mathrm{GeV}^{-2}$ inside the requested window $[1.1663 \times 10^{-5}, 1.1665 \times 10^{-5}]$; the CKM matrix with exact $V^\dagger V = V V^\dagger = I$, exact triangle closure and Jarlskog $J \neq 0$ with $|V_{us}|^2$ and $|V_{cb}|^2$ within ten percent of $\lambda^2$ and $A^2\lambda^4$ at $\lambda = 9/40$, $A = 4/5$; the octet residual $5.7 \times 10^{-3}$ (within $0.6\%$) and the decuplet $\Omega^-$ prediction $1682.2$ MeV against $1672.45$ MeV (residual $0.58\%$, within $1\%$).
 2. **What it does not support:**
    * The enclosures use the toy inputs declared in the modules (PDG-style masses and couplings as exact rationals) and do not compute radiative corrections beyond the one-loop bracket quoted, nor QCD corrections to the pion rate, nor the full Wolfenstein hierarchy of the CKM matrix. The Lean file does not elaborate the CKM, $G_F$ or interval claims.
-   * `FiniteQFTAndGravity.lean` elaborates cleanly with core Lean 4 (`lean fm/lean/FiniteQFTAndGravity.lean`, no imports, zero warnings, zero `sorryAx`). A full `lake build` of the `quantum_mechanics` package requires Mathlib in an environment with network or cached Mathlib artifacts.
+   * `FiniteQFTAndGravity.lean` elaborates cleanly with core Lean 4 (`lean fm/lean/Sciences/Physics/Relativity/FiniteQFTAndGravity.lean`, no imports, zero warnings, zero `sorryAx`). A full `lake build` of the `quantum_mechanics` package requires Mathlib in an environment with network or cached Mathlib artifacts.
 3. **The narrowest defensible claim:**
    * Within the implemented code and at the listed inputs, the stated rational and Gaussian-rational identities hold, the stated interval enclosures contain the stated values, and the stated windows contain the enclosures. No statement about nature beyond those identities is made.
 4. **The next test needed:**

@@ -28,7 +28,7 @@ CANDIDATE_ID = "AIT-DTM0"
 MAX_RECORD_BYTES = 1024*1024
 MAX_JSON_DEPTH = 128
 SOURCE_RECORD = (Path(__file__).resolve().parents[4] /
-                 "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/computability_carrier_candidates.json")
+                 "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/computability_carrier_candidates.json")
 
 
 def _mapping(value: object, name: str) -> dict[str, object]:

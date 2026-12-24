@@ -58,7 +58,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/28_majorana/tfq_1156_maj_open_distance_family.md`
 
-- file: [dag/derivations/28_majorana/tfq_1156_maj_open_distance_family.md](../../../../../../dag/derivations/28_majorana/tfq_1156_maj_open_distance_family.md)
+- file: [dag/derivations/28_majorana/tfq_1156_maj_open_distance_family.md](../../../../../../28_majorana/tfq_1156_maj_open_distance_family.md)
 - sha256 (`lf-normalised`): `b281c89d72e9edc55aa7b21eea5eba6fa50f87bf18abfd6a6a664113df73645e`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1156

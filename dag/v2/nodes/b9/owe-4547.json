@@ -2,7 +2,7 @@
   "artifacts": [
     {
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/NormalForms/BQNF.lean",
+      "path": "atlas/ANA-005-SMPLX/000_normal_forms/lean4/SimplexNf/ExternalBqnf.lean",
       "role": "document_reference"
     }
   ],
@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-10011. Recovered claim (low value): A balanced edge defect has zero circulation yet is not cancelled by the zero potential (exact zero circulation is not the zero potential). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/NormalForms/BQNF.lean (sha256 655384d08220), exact_zero_circulation_is_not_the_zero_potential, zero_potential_does_not_cancel_balanced_defect. A check exists (normal_forms/BQNF.lean:zero_potential_does_not_cancel_balanced_defect) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-10011. Recovered claim (low value): A balanced edge defect has zero circulation yet is not cancelled by the zero potential (exact zero circulation is not the zero potential). Read in ../../../../atlas/ANA-005-SMPLX/000_normal_forms/lean4/SimplexNf/ExternalBqnf.lean (sha256 655384d08220), exact_zero_circulation_is_not_the_zero_potential, zero_potential_does_not_cancel_balanced_defect. A check exists (normal_forms/BQNF.lean:zero_potential_does_not_cancel_balanced_defect) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "0abe2738168ba52deaa2ece9231150cb1152582860c5ee34238bc64c97bdb44a",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

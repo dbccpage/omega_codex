@@ -10,7 +10,7 @@ omega_codex main @ 74299bf; 19L57G1 @ 217130a. Trial Lean: `InvolutionPrimitiveT
 
 | Index | Covers |
 |---|---|
-| `research/integration/legacy_2026-11-09/claim_registry.json` (repo; Library copy `integration/claim_registry.json`) | 1,455 claims of 19L57G1 + H3V7N5QF, schema repo→commit→file→theorem→admissions→result→countermodel→open |
+| `../integration/legacy_2026-11-09/claim_registry.json` (repo; Library copy `integration/claim_registry.json`) | 1,455 claims of 19L57G1 + H3V7N5QF, schema repo→commit→file→theorem→admissions→result→countermodel→open |
 | `/mnt/project-files/repo_catalog/{19L57G1,H3V7N5QF,PFP,LGGR,CW}_catalog.json` | every file of each repo, 150-char description + relevant flag |
 | `dag/derivations/integration/legacy_2026-11-10/units/*.map.json` (+ waveA/B.json) | LGGR/PFP/CW mapping units |
 | `dag/derivation_dag.json` | every integrated node with statement |

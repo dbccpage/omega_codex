@@ -2,7 +2,7 @@
   "reviews": [
     {
       "source_id": "simplex_normal_forms",
-      "file": "normal_forms/evaluator.py",
+      "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/evaluator.py",
       "sha256": "9cc277445c0a090f2cba20a3c70881df8b62d9cb85b90cd02075c3e64503e757",
       "relevant": 0,
       "review_method": "semantic_complete_file_round3",
@@ -40,7 +40,7 @@
     },
     {
       "source_id": "simplex_normal_forms",
-      "file": "normal_forms/_golden_nfs/normal_form_definitions.py",
+      "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/_golden_nfs/normal_form_definitions.py",
       "sha256": "0aeea0f13e98910554a9d1c4d8311e3112fef83261191cfe1fb4c479c3ed2310",
       "relevant": 1,
       "review_method": "semantic_complete_file_round3",
@@ -87,7 +87,7 @@
     },
     {
       "source_id": "simplex_normal_forms",
-      "file": "normal_forms/_golden_nfs/normal_form_standard_schema.py",
+      "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/_golden_nfs/normal_form_standard_schema.py",
       "sha256": "7423de37030af23c5e1d0f79e0f5e86935003e3cf81d6b1e92d70c7d5e6b25ab",
       "relevant": 1,
       "review_method": "semantic_complete_file_round3",
@@ -134,7 +134,7 @@
     },
     {
       "source_id": "simplex_normal_forms",
-      "file": "normal_forms/_golden_nfs/normal_form_contract_schema.py",
+      "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/_golden_nfs/normal_form_contract_schema.py",
       "sha256": "945a42859ffdecfd7b49a787885911668cc9a1f2d0e60d0752d69f188644bc18",
       "relevant": 1,
       "review_method": "semantic_complete_file_round3",

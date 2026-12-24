@@ -54,7 +54,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/tfq_2602_comp_cost_model_import.md`
 
-- file: [dag/derivations/29_computation/tfq_2602_comp_cost_model_import.md](../../../../../../dag/derivations/29_computation/tfq_2602_comp_cost_model_import.md)
+- file: [dag/derivations/29_computation/tfq_2602_comp_cost_model_import.md](../../../../../../29_computation/tfq_2602_comp_cost_model_import.md)
 - sha256 (`lf-normalised`): `9fc7f619092f9450f26e576c12d7314a669bc2a148112aedcee5f75fc62b678c`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-2602

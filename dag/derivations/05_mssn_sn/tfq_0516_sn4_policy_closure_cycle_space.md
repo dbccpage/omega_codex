@@ -37,8 +37,8 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean::WitnessedDifference.WdpBatch7.complete_graph_cycle_rank_identity`](../../../atlas/papers/001_witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean::WitnessedDifference.WdpBatch7.sn4_terminal_demand_empty_with_retained_history`](../../../atlas/papers/001_witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch7.lean::WitnessedDifference.WdpBatch7.complete_graph_cycle_rank_identity`](../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch7.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch7.lean::WitnessedDifference.WdpBatch7.sn4_terminal_demand_empty_with_retained_history`](../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch7.lean)
 - [`lean4/Imported/GenesisDerivation/Derivation/Rounds.lean::closedRun_round_bound_from_empty`](../../../atlas/papers/000_genesis/lean4/GenesisAtlas/Ch02_FibersAndU1.lean)
 - [`lean4/Imported/SymmetricGroupPresentations/SnTheorems.lean::dual_ledger_independence_at_stage_4`](../../../atlas/papers/000_genesis/lean4/GenesisAtlas/Ch01_GroundAndDiff.lean)
 

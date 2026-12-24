@@ -32,7 +32,7 @@ Existence of two policies only; no policy is selected or justified.
 
 ## Source status
 
-atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record syntactic_halt_does_not_select_terminal_policy claims PROVED_LEAN; audited status PROVED_LEAN
+atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record syntactic_halt_does_not_select_terminal_policy claims PROVED_LEAN; audited status PROVED_LEAN
 
 ## Review
 
@@ -89,7 +89,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1353_authf_halt_not_policy.md`
 
-- file: [dag/derivations/29_computation/tfq_1353_authf_halt_not_policy.md](../../../../../../dag/derivations/29_computation/tfq_1353_authf_halt_not_policy.md)
+- file: [dag/derivations/29_computation/tfq_1353_authf_halt_not_policy.md](../../../../../../29_computation/tfq_1353_authf_halt_not_policy.md)
 - sha256 (`lf-normalised`): `07124a25ff7578b6bfa3c3339b8f5123e585ed346f6aacebae1b7aaccbdcb44e`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1353

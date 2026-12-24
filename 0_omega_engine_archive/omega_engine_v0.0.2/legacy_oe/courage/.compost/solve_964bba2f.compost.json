@@ -1,0 +1,37 @@
+{
+  "original_file": "solve_964bba2f.prompt",
+  "composted_at": "2026-03-05T05:06:28.656597+00:00",
+  "run_id": "964bba2f-642e-491d-aa8c-83b5cc1ffeaa",
+  "fingerprint": "5fe0f3df9b69a266",
+  "failure_categories": [
+    "trivial_counterexample",
+    "type_error",
+    "missing_assumption",
+    "sorry_used"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0.0,
+    "quality": 0.0,
+    "reason": "The submission is completely incomplete (ends in sorry) and the theorem statement is trivially false because the zero map and zero linear map satisfy the existential condition, making the negation false. Additionally, there is a fundamental Lean typing error where 'lemma' is used to define data (returning type X) instead of a proposition, and missing smoothness assumptions on A.",
+    "failure_modes": [
+      "trivial_counterexample",
+      "type_error",
+      "missing_assumption",
+      "sorry_used"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Assertion",
+    "morphism_type": "MorphismType.Compute",
+    "entropy": 0.7420235780850907,
+    "coherence": 0.7959770114942529,
+    "decidability": 0.2579764219149093,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 0.64090143,
+    "entropy_bits": 1.27824543,
+    "l1_coherence": 3.55358513
+  }
+}

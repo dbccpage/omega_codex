@@ -33,11 +33,11 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/NativeFutureCompression.lean::horizon_two_composition_bound`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/NativeFutureCompression.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/NativeFutureCompression.lean::two_removal_answers_determine_clip`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/NativeFutureCompression.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch3.lean::WitnessedDifference.WdpBatch3.general_horizon_clipped_signed_counts_unique`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch3.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch3.lean::WitnessedDifference.WdpBatch3.general_horizon_composition_bound`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch3.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch3.lean::WitnessedDifference.WdpBatch3.general_horizon_sharp_collision`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch3.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/NativeFutureCompression.lean::horizon_two_composition_bound`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/NativeFutureCompression.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/NativeFutureCompression.lean::two_removal_answers_determine_clip`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/NativeFutureCompression.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch3.lean::WitnessedDifference.WdpBatch3.general_horizon_clipped_signed_counts_unique`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch3.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch3.lean::WitnessedDifference.WdpBatch3.general_horizon_composition_bound`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch3.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch3.lean::WitnessedDifference.WdpBatch3.general_horizon_sharp_collision`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch3.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `missing obligation: horizon-2 native compression verified in Lean 4 and Python`
@@ -53,5 +53,5 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/02_requiring_derivation/five_outstanding_derivations.md:139-175`
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md:84`
+  - `atlas/ANA-004-WDP/docs/02_requiring_derivation/five_outstanding_derivations.md:139-175`
+  - `atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md:84`

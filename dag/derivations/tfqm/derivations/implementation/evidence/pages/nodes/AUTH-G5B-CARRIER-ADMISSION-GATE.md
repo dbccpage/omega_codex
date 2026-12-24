@@ -32,7 +32,7 @@ None of the eight fields is closed by the source: DTM0 and DTM1 are partial on s
 
 ## Source status
 
-atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md record AIT-G5b claims defined; open; audited status DEFINITION
+atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md record AIT-G5b claims defined; open; audited status DEFINITION
 
 ## Review
 
@@ -42,37 +42,37 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Documents and data: `atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md`
+### Documents and data: `atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md`
 
-- file: [atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md](../../../../../../atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md)
+- file: [atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md](../../../../../../../../atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md)
 - sha256 (`lf-normalised`): `28aa3a825d1b0296270b62f9a33a4a67b6c2a2d708028444a7f725ad46697feb`
 - cited in: node.source
 - counts toward the grade: yes
 
-### Documents and data: `atlas/archive/papers/foundations/authorization_incompleteness/computability_lift_admission.md`
+### Documents and data: `atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/computability_lift_admission.md`
 
-- file: [atlas/archive/papers/foundations/authorization_incompleteness/computability_lift_admission.md](../../../../../../atlas/archive/papers/foundations/authorization_incompleteness/computability_lift_admission.md)
+- file: [atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/computability_lift_admission.md](../../../../../../../../atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/computability_lift_admission.md)
 - sha256 (`lf-normalised`): `ca0576eab3751c4afcc3cb9ecf28d5010409cb014674317902a9b8cbb194b7fe`
 - cited in: node.source
 - counts toward the grade: yes
 
-### Documents and data: `atlas/archive/papers/foundations/authorization_incompleteness/goals.yaml`
+### Documents and data: `atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/goals.yaml`
 
-- file: [atlas/archive/papers/foundations/authorization_incompleteness/goals.yaml](../../../../../../atlas/archive/papers/foundations/authorization_incompleteness/goals.yaml)
+- file: [atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/goals.yaml](../../../../../../../../atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/goals.yaml)
 - sha256 (`lf-normalised`): `152c4e028f62066572a61a1c2feca2468a0e8670388c426114f1d2d60917bf17`
 - cited in: node.source
 - counts toward the grade: yes
 
-### Documents and data: `atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md`
+### Documents and data: `atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/proof_program.md`
 
-- file: [atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md](../../../../../../atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md)
+- file: [atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/proof_program.md](../../../../../../../../atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/proof_program.md)
 - sha256 (`lf-normalised`): `e624d01a2371d6d8856a17c535ad1916abd8b1353450755c7281fe22e87b720f`
 - cited in: node.source
 - counts toward the grade: yes
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1336_auth_g5b_carrier_admission_gate.md`
 
-- file: [dag/derivations/29_computation/tfq_1336_auth_g5b_carrier_admission_gate.md](../../../../../../dag/derivations/29_computation/tfq_1336_auth_g5b_carrier_admission_gate.md)
+- file: [dag/derivations/29_computation/tfq_1336_auth_g5b_carrier_admission_gate.md](../../../../../../29_computation/tfq_1336_auth_g5b_carrier_admission_gate.md)
 - sha256 (`lf-normalised`): `ced0dee3ea6993940809ff55748524c291bb41c1d73436baaef09c5de84bb4d7`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1336

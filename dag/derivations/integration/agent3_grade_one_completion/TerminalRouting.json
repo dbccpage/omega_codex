@@ -3,10 +3,10 @@
   "source": "fm/lean/ProofChecks/Reasoning/GradeOne/TerminalRouting.lean",
   "source_sha256": "cff6aeeed63d617ecc675a275a4a9a82d7d46aaeac0391feadf16e658c837ea7",
   "direct_imports": {
-    "fm/lean/Reasoning/GradeOne/TerminalPolicy.lean": "5a0141cdb36fedd5a1815c40c8b4ce00edd93f26a552c58d99e83b6d0c772626"
+    "fm/lean/Derivations/Reasoning/GradeOne/TerminalPolicy.lean": "5a0141cdb36fedd5a1815c40c8b4ce00edd93f26a552c58d99e83b6d0c772626"
   },
   "import_closure": {
-    "fm/lean/Reasoning/GradeOne/TerminalPolicy.lean": "5a0141cdb36fedd5a1815c40c8b4ce00edd93f26a552c58d99e83b6d0c772626"
+    "fm/lean/Derivations/Reasoning/GradeOne/TerminalPolicy.lean": "5a0141cdb36fedd5a1815c40c8b4ce00edd93f26a552c58d99e83b6d0c772626"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

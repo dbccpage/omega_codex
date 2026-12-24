@@ -53,7 +53,7 @@ lean_theorems:
   - "m2_closed_form_numerator"
   - "m1_decays_to_m2"
   - "m2_decays_to_m3"
-rust_oracle: "code/rust/src/wdp_quantum_supplements/trotter_poly.rs"
+rust_oracle: "code/rust/sciences/physics/quantum_physics/supplements/trotter_poly.rs"
 test_tiers:
   unit: "code/rust/tests/port/quantum_supplements.rs"
   integration: "code/rust/tests/port/quantum_supplements.rs"
@@ -138,7 +138,7 @@ All declarations in `WitnessedDifference.TrotterCharPoly` are compiled under Lea
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/quantum_supplements/trotter_poly.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

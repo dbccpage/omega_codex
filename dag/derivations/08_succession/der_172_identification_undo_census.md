@@ -16,7 +16,7 @@ parents:
   - "OWE-04"
 children: []
 rust_checks:
-  - "code/rust/checks/checks_g07/src/bin/check_identification_undo_census.rs"
+  - "code/rust/checks/checks_g07/bin/check_identification_undo_census.rs"
   - "code/rust/checks/checks_g07/tests/test_check_identification_undo_census.rs"
 ledger_rows:
   - "N27"

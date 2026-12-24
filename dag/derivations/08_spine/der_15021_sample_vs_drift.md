@@ -12,7 +12,7 @@ parents:
   - "DER-13005"
   - "DER-15020"
 rust_checks:
-  - "code/rust/src/spine/information/residue_refinement.rs"
+  - "code/rust/math/information_theory/information/residue_refinement.rs"
   - "code/rust/checks/checks_g07/tests/test_residue_refinement.rs"
   - "code/rust/checks/checks_g09/tests/test_residue_refinement_mutations.rs"
 holds_on:
@@ -108,7 +108,7 @@ zero `native_decide`).
 
 ## 3. Rust Replay and Statement-Mutation Checks
 
-- Kernel: `code/rust/src/spine/information/residue_refinement.rs` (`sample_decode`,
+- Kernel: `code/rust/math/information_theory/information/residue_refinement.rs` (`sample_decode`,
   `unvisited_record_count`, `binomial_bigint`, `audit_probabilistic_coverage`,
   `verify_without_replacement_grid`, `audit_drift_return_family`; exact `BigInt`/`BigRational`,
   zero floats, checked arithmetic and typed `Refused`).

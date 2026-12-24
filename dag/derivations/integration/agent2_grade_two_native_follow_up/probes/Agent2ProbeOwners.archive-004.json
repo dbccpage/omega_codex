@@ -1,16 +1,16 @@
 {
   "verified": true,
-  "source": "fm/lean/Reasoning/GradeTwo/Agent2ProbeOwners.lean",
+  "source": "fm/lean/Derivations/Reasoning/GradeTwo/Agent2ProbeOwners.lean",
   "source_sha256": "a1fe5f314beeda7847ce8297f7014b80bda2570658eef62732f6d124a90f2457",
   "direct_imports": {
     "fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ClassOperations.lean": "62dec60ecec61009c56e660612edafbf81de816a5b553023fa38ccc084bc8129",
     "lean4/Reasoning/AgentFour/Legacy/Chains.lean": "32086b7db4a2bdbc97c03fb80e6e4fcc5ba288aca7e785056d9bcd9fb30192d6",
-    "atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/lean4/ReviewCountermodels.lean": "a53aa5baf7b2ac60f8b7a0329daad482711eb654219532348437df4542562eb4"
+    "atlas/ANA-006-COGOPS/000_relational_reasoning_and_rsi_impossibility/lean4/ReviewCountermodels.lean": "a53aa5baf7b2ac60f8b7a0329daad482711eb654219532348437df4542562eb4"
   },
   "import_closure": {
-    "atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean": "9bd17b0f31e98dff38000c122e2f7bf4850cd7ca3c5cae3b6f125c8b34f37b2a",
-    "atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/lean4/ReviewCountermodels.lean": "a53aa5baf7b2ac60f8b7a0329daad482711eb654219532348437df4542562eb4",
-    "atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/lean4/RsiImpossible.lean": "edfd8660d2e4bddbaefe2b3633e0b7971f4e331bae162cf3d4817e2faa30e163",
+    "atlas/ANA-006-COGOPS/000_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean": "9bd17b0f31e98dff38000c122e2f7bf4850cd7ca3c5cae3b6f125c8b34f37b2a",
+    "atlas/ANA-006-COGOPS/000_relational_reasoning_and_rsi_impossibility/lean4/ReviewCountermodels.lean": "a53aa5baf7b2ac60f8b7a0329daad482711eb654219532348437df4542562eb4",
+    "atlas/ANA-006-COGOPS/000_relational_reasoning_and_rsi_impossibility/lean4/RsiImpossible.lean": "edfd8660d2e4bddbaefe2b3633e0b7971f4e331bae162cf3d4817e2faa30e163",
     "fm/lean/Math/Algebra/ExactRat.lean": "1912213af10f74b3687d3d78d04bb4b5b031aad25710c4a02713e99f700c50cf",
     "fm/lean/Math/Algebra/ExactRat/Basic.lean": "0589343819d4cef8a4e6f73e3446337e7169d52868382582152aa112d10abd27",
     "fm/lean/Math/Algebra/ExactRat/Laws.lean": "f2a045283f58a01b2ff134fc7f87e53be04e04feac09a991942448fe7a76427c",

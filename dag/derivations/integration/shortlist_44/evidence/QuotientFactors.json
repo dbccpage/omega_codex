@@ -3,10 +3,10 @@
   "source": "fm/lean/ProofChecks/Reasoning/QuotientFactors.lean",
   "source_sha256": "d7ceb5913e2b41d8ec4bc183d68875a8788bd41e44e76060a75b98265b8eed47",
   "direct_imports": {
-    "fm/lean/LGGRPrimitiveDifference.lean": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b"
+    "fm/lean/Aleph/LGGRPrimitiveDifference.lean": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b"
   },
   "import_closure": {
-    "fm/lean/LGGRPrimitiveDifference.lean": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b"
+    "fm/lean/Aleph/LGGRPrimitiveDifference.lean": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

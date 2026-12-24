@@ -1,7 +1,7 @@
 {
   "title": "Independent bridge derivations for the U0-to-cosmos spine",
   "source_revision": "b22e001fd996014edbd541f32450516130f83bb3",
-  "reviewed_graph": "dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/backbone.json",
+  "reviewed_graph": "dag/derivations/01_pregenesis/owe_05_reciprocal_witness_review_backbone.json",
   "reviewed_graph_sha256": "69578dbaac3340cda04b2686cf4d8d256b2240d8e107f1076e0f8f310f11e3a6",
   "scope": "One comparison record per original bridge_owed edge. The edge endpoints identify a construction or attempted inference. A finite countermodel applies to the precise stronger claim in its obstructs field. Physical correspondence, first-person testimony and mathematical representation have distinct terms.",
   "verdict_legend": {
@@ -1061,14 +1061,14 @@
       "git_blob": "97acb1364ae8889f4d9a0db4201a55644236509a"
     },
     "CarrierBridge#interpTransport_iff_kerLE": {
-      "path": "atlas/archive/100_cognitive_warfare/090_carrier_relative_first_contact/lean/CarrierBridge.lean",
+      "path": "atlas/ANA-006-COGOPS/004_carrier_relative_first_contact/lean/CarrierBridge.lean",
       "line": 108,
       "declaration": "interpTransport_iff_kerLE",
       "source_line": "theorem interpTransport_iff_kerLE {Insc : Type} (KH KA : CarrierOn Insc) [Inhabited KA.Sem] :",
       "git_blob": "7d69aee9a60acc36990254fe7d0de24ae0a95d74"
     },
     "CarrierBridge#acceptance_blocks_despite_interp_transport": {
-      "path": "atlas/archive/100_cognitive_warfare/090_carrier_relative_first_contact/lean/CarrierBridge.lean",
+      "path": "atlas/ANA-006-COGOPS/004_carrier_relative_first_contact/lean/CarrierBridge.lean",
       "line": 133,
       "declaration": "acceptance_blocks_despite_interp_transport",
       "source_line": "theorem acceptance_blocks_despite_interp_transport :",
@@ -1096,7 +1096,7 @@
       "git_blob": "b808b3c7a904661221e0f33faf8907db65493fbd"
     },
     "UnnamedStructure#no_invariant_selection": {
-      "path": "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean",
+      "path": "../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean",
       "line": 172,
       "declaration": "no_invariant_selection",
       "source_line": "theorem no_invariant_selection : ¬ InvariantSelection := by",
@@ -1131,63 +1131,63 @@
       "git_blob": "a1d18285eb76bd69da9b5dc7ae70dfb25d08a750"
     },
     "SuccessionNaturals#iter_bijective_iff": {
-      "path": "lean4/WitnessedDifference/SuccessionNaturals.lean",
+      "path": "../../../fm/lean/Math/WitnessedDifference/SuccessionNaturals.lean",
       "line": 176,
       "declaration": "iter_bijective_iff",
       "source_line": "theorem iter_bijective_iff :",
       "git_blob": "2aa97859187d9b258e889aa922b829c1a2f00659"
     },
     "SuccessionNaturals#OriginFresh": {
-      "path": "lean4/WitnessedDifference/SuccessionNaturals.lean",
+      "path": "../../../fm/lean/Math/WitnessedDifference/SuccessionNaturals.lean",
       "line": 60,
       "declaration": "OriginFresh",
       "source_line": "def OriginFresh {α : Type u} (S : Pointed α) : Prop :=",
       "git_blob": "2aa97859187d9b258e889aa922b829c1a2f00659"
     },
     "SuccessionNaturals#Minimal": {
-      "path": "lean4/WitnessedDifference/SuccessionNaturals.lean",
+      "path": "../../../fm/lean/Math/WitnessedDifference/SuccessionNaturals.lean",
       "line": 64,
       "declaration": "Minimal",
       "source_line": "def Minimal {α : Type u} (S : Pointed α) : Prop :=",
       "git_blob": "2aa97859187d9b258e889aa922b829c1a2f00659"
     },
     "SourceCoding#source_coding_bound": {
-      "path": "lean4/Computation/SourceCoding.lean",
+      "path": "../../../fm/lean/Math/Computation/SourceCoding.lean",
       "line": 745,
       "declaration": "source_coding_bound",
       "source_line": "theorem source_coding_bound (cs : List (Nat × List Bool)) (hpos : ∀ p ∈ cs, 0 < p.1)",
       "git_blob": "a8b467b763a20489dddd2a3b1e6cc1b2b5b111f1"
     },
     "InnerSeparabilityCountermodel#owe10304_coupled_countermodel": {
-      "path": "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+      "path": "../../../fm/lean/Math/WitnessedDifference/InnerSeparabilityCountermodel.lean",
       "line": 176,
       "declaration": "owe10304_coupled_countermodel",
       "source_line": "theorem owe10304_coupled_countermodel :",
       "git_blob": "b1e95f086eef5ae812a87368cff5b234b0202230"
     },
     "InnerSeparabilityCountermodel#countOnce_incompatible_with_mixLaw": {
-      "path": "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+      "path": "../../../fm/lean/Math/WitnessedDifference/InnerSeparabilityCountermodel.lean",
       "line": 224,
       "declaration": "countOnce_incompatible_with_mixLaw",
       "source_line": "theorem countOnce_incompatible_with_mixLaw (q : P → Int)",
       "git_blob": "b1e95f086eef5ae812a87368cff5b234b0202230"
     },
     "InnerSeparabilityCountermodel#witnessCount_distinctOriginList": {
-      "path": "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+      "path": "../../../fm/lean/Math/WitnessedDifference/InnerSeparabilityCountermodel.lean",
       "line": 264,
       "declaration": "witnessCount_distinctOriginList",
       "source_line": "theorem witnessCount_distinctOriginList :",
       "git_blob": "b1e95f086eef5ae812a87368cff5b234b0202230"
     },
     "QiMatrixCayley#QiMat": {
-      "path": "lean4/PhaseKernels/QiMatrixCayley.lean",
+      "path": "../../../fm/lean/Math/PhaseKernels/QiMatrixCayley.lean",
       "line": 235,
       "declaration": "QiMat",
       "source_line": "abbrev QiMat (n : Nat) := Fin n → Fin n → GaussianRat",
       "git_blob": "cd720c2970f945cfd5732ae793246d00d9107fad"
     },
     "QiMatrixCayley#mmul": {
-      "path": "lean4/PhaseKernels/QiMatrixCayley.lean",
+      "path": "../../../fm/lean/Math/PhaseKernels/QiMatrixCayley.lean",
       "line": 242,
       "declaration": "mmul",
       "source_line": "def mmul {n : Nat} (A B : QiMat n) : QiMat n :=",
@@ -1208,7 +1208,7 @@
       "git_blob": "c3cb89ea997115a2701c633bd98de90da7e098b6"
     },
     "BornReadoutCharacterization#born_readout_characterization_iff": {
-      "path": "lean4/WitnessedDifference/BornReadoutCharacterization.lean",
+      "path": "../../../fm/lean/Math/WitnessedDifference/BornReadoutCharacterization.lean",
       "line": 187,
       "declaration": "born_readout_characterization_iff",
       "source_line": "theorem born_readout_characterization_iff (q : P → Int) :",
@@ -1271,7 +1271,7 @@
       "git_blob": "769ea11fae06179a61fc1d5925697e268d1b9362"
     },
     "LocalTomographyTensor#dimension_identity": {
-      "path": "lean4/WitnessedDifference/LocalTomographyTensor.lean",
+      "path": "../../../fm/lean/Math/WitnessedDifference/LocalTomographyTensor.lean",
       "line": 173,
       "declaration": "dimension_identity",
       "source_line": "theorem dimension_identity (d n m : Nat) :",
@@ -1320,14 +1320,14 @@
       "git_blob": "62cdd0d4f070bc5dbe4ab5f96f2558e4248db68d"
     },
     "FiniteProcessComposition#postFactor": {
-      "path": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+      "path": "../../../fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean",
       "line": 52,
       "declaration": "postFactor",
       "source_line": "def postFactor (B K : GMatrix2) : GMatrix2 := mmul B (mdagger K)",
       "git_blob": "e7a3c8ce4a45b89ee9c1e772a248dcee34dd461d"
     },
     "FiniteProcessComposition#postFactor_compose": {
-      "path": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+      "path": "../../../fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean",
       "line": 74,
       "declaration": "postFactor_compose",
       "source_line": "theorem postFactor_compose (B K L : GMatrix2) :",
@@ -1411,49 +1411,49 @@
       "git_blob": "9a593bde9bbc019c20f41e28b111142c5d5c34e5"
     },
     "DiscreteSchrodingerRefinement#der15000_time_doubling_bound": {
-      "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+      "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
       "line": 2549,
       "declaration": "der15000_time_doubling_bound",
       "source_line": "theorem der15000_time_doubling_bound {N M : Nat} (hN : 4 ≤ N) (hM : 1 ≤ M)",
       "git_blob": "a392549984971b7a14705246539a63ac679bc845"
     },
     "DiscreteSchrodingerRefinement#der15000_spatial_doubling_bound": {
-      "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+      "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
       "line": 3034,
       "declaration": "der15000_spatial_doubling_bound",
       "source_line": "theorem der15000_spatial_doubling_bound {N M : Nat} (hN : 4 ≤ N) (hM : 1 ≤ M)",
       "git_blob": "a392549984971b7a14705246539a63ac679bc845"
     },
     "DiscreteSchrodingerRefinement#der15000_one_mode_taylor_enclosure": {
-      "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+      "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
       "line": 3202,
       "declaration": "der15000_one_mode_taylor_enclosure",
       "source_line": "theorem der15000_one_mode_taylor_enclosure (a : Q) :",
       "git_blob": "a392549984971b7a14705246539a63ac679bc845"
     },
     "DiscreteSchrodingerRefinement#der15001_out_of_band_sampling_negative": {
-      "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+      "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
       "line": 8511,
       "declaration": "der15001_out_of_band_sampling_negative",
       "source_line": "theorem der15001_out_of_band_sampling_negative {N : Nat} (hN : 3 ≤ N) (hodd : N % 2 = 1) :",
       "git_blob": "a392549984971b7a14705246539a63ac679bc845"
     },
     "DyadicCircleCharacters#restrict_eq": {
-      "path": "lean4/WitnessedDifference/DyadicCircleCharacters.lean",
+      "path": "../../../fm/lean/Math/WitnessedDifference/DyadicCircleCharacters.lean",
       "line": 16,
       "declaration": "restrict_eq",
       "source_line": "theorem restrict_eq {S T : Thread} {j n : Nat} (hj : j ≤ n) (e : S.t n = T.t n) :",
       "git_blob": "8ff7de0f4d27b8d83341ad08fe19a051b092bdf4"
     },
     "DyadicCircleCharacters#eventuallyInArc_iff_integer": {
-      "path": "lean4/WitnessedDifference/DyadicCircleCharacters.lean",
+      "path": "../../../fm/lean/Math/WitnessedDifference/DyadicCircleCharacters.lean",
       "line": 38,
       "declaration": "eventuallyInArc_iff_integer",
       "source_line": "theorem eventuallyInArc_iff_integer (T : Thread) : EventuallyInArc T ↔ IsIntegerThread T := by",
       "git_blob": "8ff7de0f4d27b8d83341ad08fe19a051b092bdf4"
     },
     "DiscreteSchrodingerRefinement#der15000_spatial_stencil_identity": {
-      "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+      "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
       "line": 2686,
       "declaration": "der15000_spatial_stencil_identity",
       "source_line": "theorem der15000_spatial_stencil_identity {N : Nat} (hN : 0 < N) (L : Q) (hL : L ≠ 0)",
@@ -1509,7 +1509,7 @@
       "git_blob": "e8c579ac52a574a225f8ed532406e885a66fd1bd"
     },
     "DiscreteSchrodingerRefinement#der15000_cayley_norm_preserving": {
-      "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+      "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
       "line": 1874,
       "declaration": "der15000_cayley_norm_preserving",
       "source_line": "theorem der15000_cayley_norm_preserving {N : Nat} (hN : 0 < N) (L tau : Q) (psi : VecN N) :",
@@ -1544,21 +1544,21 @@
       "git_blob": "532159f8cf694f24c880f9462cd0b44d1d680a0e"
     },
     "JointLorentzianCausalSpinor#spin_traversal_readouts": {
-      "path": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+      "path": "../../../fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean",
       "line": 942,
       "declaration": "spin_traversal_readouts",
       "source_line": "theorem spin_traversal_readouts :",
       "git_blob": "6900db871ce21515a46cb18b1f81acce7e1c679f"
     },
     "JointLorentzianCausalSpinor#qBaseVec_collision": {
-      "path": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+      "path": "../../../fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean",
       "line": 972,
       "declaration": "qBaseVec_collision",
       "source_line": "theorem qBaseVec_collision :",
       "git_blob": "6900db871ce21515a46cb18b1f81acce7e1c679f"
     },
     "JointLorentzianCausalSpinor#one_bit_lower_bound": {
-      "path": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+      "path": "../../../fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean",
       "line": 982,
       "declaration": "one_bit_lower_bound",
       "source_line": "theorem one_bit_lower_bound {n : Nat} (tag : Spin2LiftState → Fin n → Bool)",
@@ -1847,9 +1847,9 @@
         ],
         "missing_evidence_warnings": [
           "DER-183 (COMP-BOOLE-FROM-PRIMITIVE-DIFFERENCE): Lean 4 proof verified (Computation.BooleFromDifference); Rust check registered but lacks a current execution receipt.",
-          "DER-183 (COMP-BOOLE-FROM-PRIMITIVE-DIFFERENCE): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g09/tests/test_boole_from_difference_mutations.rs'].",
+          "DER-183 (COMP-BOOLE-FROM-PRIMITIVE-DIFFERENCE): registered rust_checks path(s) missing from Git snapshot: ['code/rust/checks/checks_g02/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g09/tests/test_boole_from_difference_mutations.rs'].",
           "DER-500 (SPINE-R3-NATURALS-FROM-SUCCESSION-PRICED-COMPOSITION): Lean 4 proof verified (WitnessedDifference.SuccessionNaturals); Rust check registered but lacks a current execution receipt.",
-          "DER-500 (SPINE-R3-NATURALS-FROM-SUCCESSION-PRICED-COMPOSITION): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g07/src/bin/check_succession_naturals.rs', 'code/rust/src/checks/checks_g07/tests/test_check_succession_naturals.rs'].",
+          "DER-500 (SPINE-R3-NATURALS-FROM-SUCCESSION-PRICED-COMPOSITION): registered rust_checks path(s) missing from Git snapshot: ['code/rust/checks/checks_g02/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g07/bin/check_succession_naturals.rs', 'code/rust/checks/checks_g07/tests/test_check_succession_naturals.rs'].",
           "DER-24374 (INTAKE-RESULT-4374): Lean 4 proof verified (Reasoning.FiniteNormalFormObligations), but no native Rust check is registered.",
           "DER-24399 (INTAKE-RESULT-4399): Lean 4 proof verified (Reasoning.GradeOne.TowerReadouts), but no native Rust check is registered."
         ],
@@ -1862,9 +1862,9 @@
         ],
         "missing_evidence_warnings": [
           "DER-502 (INFO-INTEGER-SOURCE-CODING-BOUND): Lean 4 proof verified (Computation.SourceCoding); Rust check registered but lacks a current execution receipt.",
-          "DER-502 (INFO-INTEGER-SOURCE-CODING-BOUND): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g07/src/bin/check_source_coding.rs', 'code/rust/src/checks/checks_g07/tests/test_check_source_coding.rs'].",
+          "DER-502 (INFO-INTEGER-SOURCE-CODING-BOUND): registered rust_checks path(s) missing from Git snapshot: ['code/rust/checks/checks_g02/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g07/bin/check_source_coding.rs', 'code/rust/checks/checks_g07/tests/test_check_source_coding.rs'].",
           "DER-14600 (QUANTUM-STAGE6-INNER-SEPARABILITY-AND-R4-COUNTERMODELS): Lean 4 proof verified (WitnessedDifference.InnerSeparabilityCountermodel), but no native Rust check is registered.",
-          "DER-14600 (QUANTUM-STAGE6-INNER-SEPARABILITY-AND-R4-COUNTERMODELS): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g07/tests/test_quantum_stage6.rs', 'code/rust/src/checks/checks_g09/tests/test_quantum_stage6_mutations.rs'].",
+          "DER-14600 (QUANTUM-STAGE6-INNER-SEPARABILITY-AND-R4-COUNTERMODELS): registered rust_checks path(s) missing from Git snapshot: ['code/rust/checks/checks_g07/tests/test_quantum_stage6.rs', 'code/rust/checks/checks_g09/tests/test_quantum_stage6_mutations.rs'].",
           "DER-24375 (INTAKE-RESULT-4375): Lean 4 proof verified (Reasoning.FiniteNormalFormObligations), but no native Rust check is registered."
         ],
         "omitted_by_budget_count": 10
@@ -1877,9 +1877,9 @@
         ],
         "missing_evidence_warnings": [
           "DER-11513 (PHASE-KERNELS-QI-MATRIX-STARALG-AND-CAYLEY-INVERSE): Lean 4 proof verified (PhaseKernels.QiMatrixCayley), but no native Rust check is registered.",
-          "DER-11513 (PHASE-KERNELS-QI-MATRIX-STARALG-AND-CAYLEY-INVERSE): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g07/tests/test_phase_kernels_m5_extensions.rs'].",
+          "DER-11513 (PHASE-KERNELS-QI-MATRIX-STARALG-AND-CAYLEY-INVERSE): registered rust_checks path(s) missing from Git snapshot: ['code/rust/checks/checks_g02/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g07/tests/test_phase_kernels_m5_extensions.rs'].",
           "TFQ-0619 (PGW-WDP-QS05-EFFECT-READOUT): Lean 4 proof verified (WitnessedDifference.FiniteStateEffectReadout), but no native Rust check is registered.",
-          "TFQ-0619 (PGW-WDP-QS05-EFFECT-READOUT): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs']."
+          "TFQ-0619 (PGW-WDP-QS05-EFFECT-READOUT): registered rust_checks path(s) missing from Git snapshot: ['code/rust/checks/checks_g02/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/bin/check_wave2_and_po.rs']."
         ],
         "omitted_by_budget_count": 1
       },
@@ -1891,9 +1891,9 @@
         ],
         "missing_evidence_warnings": [
           "DER-14601 (QUANTUM-STAGE6-BORN-READOUT-CHARACTERIZATION): Lean 4 proof verified (WitnessedDifference.BornReadoutCharacterization), but no native Rust check is registered.",
-          "DER-14601 (QUANTUM-STAGE6-BORN-READOUT-CHARACTERIZATION): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g07/tests/test_quantum_stage6.rs', 'code/rust/src/checks/checks_g09/tests/test_quantum_stage6_mutations.rs'].",
+          "DER-14601 (QUANTUM-STAGE6-BORN-READOUT-CHARACTERIZATION): registered rust_checks path(s) missing from Git snapshot: ['code/rust/checks/checks_g07/tests/test_quantum_stage6.rs', 'code/rust/checks/checks_g09/tests/test_quantum_stage6_mutations.rs'].",
           "TFQ-0619 (PGW-WDP-QS05-EFFECT-READOUT): Lean 4 proof verified (WitnessedDifference.FiniteStateEffectReadout), but no native Rust check is registered.",
-          "TFQ-0619 (PGW-WDP-QS05-EFFECT-READOUT): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs']."
+          "TFQ-0619 (PGW-WDP-QS05-EFFECT-READOUT): registered rust_checks path(s) missing from Git snapshot: ['code/rust/checks/checks_g02/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/bin/check_wave2_and_po.rs']."
         ],
         "omitted_by_budget_count": 7
       },
@@ -1914,9 +1914,9 @@
         ],
         "missing_evidence_warnings": [
           "DER-259 (WDP-LOCAL-TOMOGRAPHY-TENSOR-COMPOSITION): Lean 4 proof verified (WitnessedDifference.LocalTomographyTensor), but no native Rust check is registered.",
-          "DER-259 (WDP-LOCAL-TOMOGRAPHY-TENSOR-COMPOSITION): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g07/tests/test_local_tomography_tensor_mutations.rs', 'code/rust/src/checks/checks_g04/src/bin/check_local_tomography.rs', 'code/rust/src/checks/checks_g04/tests/test_local_tomography.rs'].",
+          "DER-259 (WDP-LOCAL-TOMOGRAPHY-TENSOR-COMPOSITION): registered rust_checks path(s) missing from Git snapshot: ['code/rust/checks/checks_g02/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g07/tests/test_local_tomography_tensor_mutations.rs', 'code/rust/checks/checks_g04/bin/check_local_tomography.rs', 'code/rust/checks/checks_g04/tests/test_local_tomography.rs'].",
           "DER-12611 (SR-BIPARTITE-NO-SIGNALLING-CORE-AND-PR-BOX-SEPARATION): Lean 4 proof verified (WitnessedDifference.NoSignallingCore), but no native Rust check is registered.",
-          "DER-12611 (SR-BIPARTITE-NO-SIGNALLING-CORE-AND-PR-BOX-SEPARATION): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g07/tests/test_relativity_m6_m7.rs'].",
+          "DER-12611 (SR-BIPARTITE-NO-SIGNALLING-CORE-AND-PR-BOX-SEPARATION): registered rust_checks path(s) missing from Git snapshot: ['code/rust/checks/checks_g02/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g07/tests/test_relativity_m6_m7.rs'].",
           "DER-24804 (INTAKE-RESULT-4804): Lean 4 proof verified (Reasoning.GradeOne.SmallMatrixFixtures), but no native Rust check is registered.",
           "DER-31806 (GRADE1-AGENT2-3806): Lean 4 proof verified (Reasoning.ExactMatrixControls), but no native Rust check is registered."
         ],
@@ -1930,7 +1930,7 @@
         ],
         "missing_evidence_warnings": [
           "TFQ-0619 (PGW-WDP-QS05-EFFECT-READOUT): Lean 4 proof verified (WitnessedDifference.FiniteStateEffectReadout), but no native Rust check is registered.",
-          "TFQ-0619 (PGW-WDP-QS05-EFFECT-READOUT): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs'].",
+          "TFQ-0619 (PGW-WDP-QS05-EFFECT-READOUT): registered rust_checks path(s) missing from Git snapshot: ['code/rust/checks/checks_g02/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/bin/check_wave2_and_po.rs'].",
           "OWE-3137 (INTAKE-3137): remains OPEN_PROOF_OBLIGATION on terms ['recovered_claim_intake_2026_11_16']; no formal proof or discharging node exists.",
           "DER-31918 (GRADE1-AGENT2-3918): Lean 4 proof verified (Reasoning.ExactRationalReplays), but no native Rust check is registered."
         ],
@@ -1944,7 +1944,7 @@
         ],
         "missing_evidence_warnings": [
           "TFQ-0650 (PGW-WDP-SC03-PROCESS-COMP): Lean 4 proof verified (WitnessedDifference.FiniteProcessComposition); Rust check registered but lacks a current execution receipt.",
-          "TFQ-0650 (PGW-WDP-SC03-PROCESS-COMP): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs'].",
+          "TFQ-0650 (PGW-WDP-SC03-PROCESS-COMP): registered rust_checks path(s) missing from Git snapshot: ['code/rust/checks/checks_g02/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/bin/check_wave2_and_po.rs'].",
           "OWE-3137 (INTAKE-3137): remains OPEN_PROOF_OBLIGATION on terms ['recovered_claim_intake_2026_11_16']; no formal proof or discharging node exists.",
           "DER-31918 (GRADE1-AGENT2-3918): Lean 4 proof verified (Reasoning.ExactRationalReplays), but no native Rust check is registered."
         ],
@@ -1969,7 +1969,7 @@
         "missing_evidence_warnings": [
           "OWE-3137 (INTAKE-3137): remains OPEN_PROOF_OBLIGATION on terms ['recovered_claim_intake_2026_11_16']; no formal proof or discharging node exists.",
           "DER-24767 (INTAKE-RESULT-4767): Lean 4 proof verified (Reasoning.GradeTwo.QuantumReadouts), but no native Rust check is registered.",
-          "DER-24767 (INTAKE-RESULT-4767): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/tests/grade_two_fixtures.rs'].",
+          "DER-24767 (INTAKE-RESULT-4767): registered rust_checks path(s) missing from Git snapshot: ['code/rust/checks/checks_g02/tests/grade_two_fixtures.rs'].",
           "DER-16112 (ACTION-PHASE-REFINEMENT): Lean 4 proof verified (WitnessedDifference.ActionPhaseRefinement), but no native Rust check is registered."
         ],
         "omitted_by_budget_count": 2
@@ -1995,7 +1995,7 @@
           "OWE-3752 (INTAKE-3752): remains OPEN_PROOF_OBLIGATION on terms ['recovered_claim_intake_2026_11_16']; no formal proof or discharging node exists.",
           "OWE-3869 (INTAKE-3869): remains OPEN_PROOF_OBLIGATION on terms ['recovered_claim_intake_2026_11_16']; no formal proof or discharging node exists.",
           "DER-158 (CW-KERNEL-JOIN-COMMON-INVARIANT-ALIGNMENT): Lean 4 proof verified (WitnessedDifference.KernelJoin), but no native Rust check is registered.",
-          "DER-158 (CW-KERNEL-JOIN-COMMON-INVARIANT-ALIGNMENT): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g10/tests/test_kernel_join_mutations.rs'].",
+          "DER-158 (CW-KERNEL-JOIN-COMMON-INVARIANT-ALIGNMENT): registered rust_checks path(s) missing from Git snapshot: ['code/rust/checks/checks_g02/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/tests/test_kernel_join_mutations.rs'].",
           "DER-16111 (MC-MILLAN-BOUND): Lean 4 proof verified (WitnessedDifference.McMillanBound), but no native Rust check is registered.",
           "OWE-3893 (INTAKE-3893): remains OPEN_PROOF_OBLIGATION on terms ['recovered_claim_intake_2026_11_16']; no formal proof or discharging node exists."
         ],
@@ -2008,7 +2008,7 @@
         ],
         "missing_evidence_warnings": [
           "DER-15000 (HYPOTHESIS-H-T1A-CAYLEY-REFINEMENT): Lean 4 proof verified (WitnessedDifference.DiscreteSchrodingerRefinement), but no native Rust check is registered.",
-          "DER-15000 (HYPOTHESIS-H-T1A-CAYLEY-REFINEMENT): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g07/tests/test_discrete_schrodinger_refinement.rs', 'code/rust/src/checks/checks_g09/tests/test_discrete_schrodinger_refinement_mutations.rs'].",
+          "DER-15000 (HYPOTHESIS-H-T1A-CAYLEY-REFINEMENT): registered rust_checks path(s) missing from Git snapshot: ['code/rust/checks/checks_g07/tests/test_discrete_schrodinger_refinement.rs', 'code/rust/checks/checks_g09/tests/test_discrete_schrodinger_refinement_mutations.rs'].",
           "DER-16112 (ACTION-PHASE-REFINEMENT): Lean 4 proof verified (WitnessedDifference.ActionPhaseRefinement), but no native Rust check is registered."
         ],
         "omitted_by_budget_count": 6
@@ -2032,7 +2032,7 @@
         "missing_evidence_warnings": [
           "DER-9140 (INCIDENCE-IDENTITY-COMPLETION): Lean 4 proof verified (IncidenceIdentity); Rust check registered but lacks a current execution receipt.",
           "DER-16573 (CHALMERS-PATH2-JUNCTION): Lean 4 proof verified (WitnessedDifference.ValidTimelikeJunction), but no native Rust check is registered.",
-          "DER-16573 (CHALMERS-PATH2-JUNCTION): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g07/tests/test_chalmers_path1_path2_mainline.rs']."
+          "DER-16573 (CHALMERS-PATH2-JUNCTION): registered rust_checks path(s) missing from Git snapshot: ['code/rust/checks/checks_g02/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g07/tests/test_chalmers_path1_path2_mainline.rs']."
         ],
         "omitted_by_budget_count": 8
       },
@@ -2046,7 +2046,7 @@
           "OWE-3476 (INTAKE-3476): remains OPEN_PROOF_OBLIGATION on terms ['recovered_claim_intake_2026_11_16']; no formal proof or discharging node exists.",
           "DER-24467 (INTAKE-RESULT-4467): Lean 4 proof verified (Reasoning.GradeOne.FiniteQuantumModels), but no native Rust check is registered.",
           "DER-10582 (CW-M31-REPLAY-INS): Lean 4 proof verified (CognitiveWarfare.Source.ReplayInstitution), but no native Rust check is registered.",
-          "DER-10582 (CW-M31-REPLAY-INS): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/cognitive_warfare/tests/m31_replay_institution.rs'].",
+          "DER-10582 (CW-M31-REPLAY-INS): registered rust_checks path(s) missing from Git snapshot: ['code/rust/cognitive_warfare/tests/m31_replay_institution.rs'].",
           "DER-16444 (QUEUE-PROOF-3359): Lean 4 proof verified (Reasoning.FiniteGaugeIdentities), but no native Rust check is registered.",
           "DER-31730 (GRADE1-AGENT2-3730): Lean 4 proof verified (Reasoning.BudgetAndCountEvidence), but no native Rust check is registered."
         ],
@@ -2059,11 +2059,11 @@
         ],
         "missing_evidence_warnings": [
           "DER-9119 (LGGR-I-E15-DEFECT-KIND-NORMAL-FORM): Lean 4 proof verified (WitnessedDifference.LggrIDefectKindNormalForm); Rust check registered but lacks a current execution receipt.",
-          "DER-9119 (LGGR-I-E15-DEFECT-KIND-NORMAL-FORM): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g09/tests/test_lggr_defect_kind.rs', 'code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs'].",
+          "DER-9119 (LGGR-I-E15-DEFECT-KIND-NORMAL-FORM): registered rust_checks path(s) missing from Git snapshot: ['code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs', 'code/rust/checks/checks_g02/bin/check_primitive_difference.rs'].",
           "DER-9120 (LGGR-I-E16-BOOL-KEY-MINIMALITY): Lean 4 proof verified (WitnessedDifference.LggrIBoolKeyMinimality); Rust check registered but lacks a current execution receipt.",
-          "DER-9120 (LGGR-I-E16-BOOL-KEY-MINIMALITY): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g09/tests/test_lggr_bool_key.rs', 'code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs'].",
+          "DER-9120 (LGGR-I-E16-BOOL-KEY-MINIMALITY): registered rust_checks path(s) missing from Git snapshot: ['code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs', 'code/rust/checks/checks_g02/bin/check_primitive_difference.rs'].",
           "DER-9118 (LGGR-I-E14-ONE-BIT-RECONSTRUCTION): Lean 4 proof verified (WitnessedDifference.LggrIOneBitReconstruction); Rust check registered but lacks a current execution receipt.",
-          "DER-9118 (LGGR-I-E14-ONE-BIT-RECONSTRUCTION): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs', 'code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs'].",
+          "DER-9118 (LGGR-I-E14-ONE-BIT-RECONSTRUCTION): registered rust_checks path(s) missing from Git snapshot: ['code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs', 'code/rust/checks/checks_g02/bin/check_primitive_difference.rs'].",
           "OWE-3940 (INTAKE-3940): remains OPEN_PROOF_OBLIGATION on terms ['recovered_claim_intake_2026_11_16']; no formal proof or discharging node exists."
         ],
         "omitted_by_budget_count": 14
@@ -2075,7 +2075,7 @@
         ],
         "missing_evidence_warnings": [
           "DER-16578 (CHALMERS-PATH5-REGGE-RENORM): Lean 4 proof verified (WitnessedDifference.ReggeRenormalizationGate); Rust check registered but lacks a current execution receipt.",
-          "DER-16578 (CHALMERS-PATH5-REGGE-RENORM): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs']."
+          "DER-16578 (CHALMERS-PATH5-REGGE-RENORM): registered rust_checks path(s) missing from Git snapshot: ['code/rust/checks/checks_g02/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs']."
         ],
         "omitted_by_budget_count": 6
       },
@@ -2086,7 +2086,7 @@
         ],
         "missing_evidence_warnings": [
           "DER-16579 (CHALMERS-S3-SHARED-1P3-SPINOR): Lean 4 proof verified (WitnessedDifference.JointLorentzianCausalSpinor), but no native Rust check is registered.",
-          "DER-16579 (CHALMERS-S3-SHARED-1P3-SPINOR): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g07/tests/test_chalmers_s3_joint_lorentzian_spinor.rs']."
+          "DER-16579 (CHALMERS-S3-SHARED-1P3-SPINOR): registered rust_checks path(s) missing from Git snapshot: ['code/rust/checks/checks_g02/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g07/tests/test_chalmers_s3_joint_lorentzian_spinor.rs']."
         ],
         "omitted_by_budget_count": 1
       },
@@ -2097,7 +2097,7 @@
         ],
         "missing_evidence_warnings": [
           "DER-12801 (HAPPY-PATCH-ENTROPY-VS-MINCUT): Lean 4 proof verified (BlackHoles.HappyMincut), but no native Rust check is registered.",
-          "DER-12801 (HAPPY-PATCH-ENTROPY-VS-MINCUT): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g07/tests/test_happy_mincut.rs', 'code/rust/src/checks/checks_g09/tests/test_happy_mincut_mutations.rs']."
+          "DER-12801 (HAPPY-PATCH-ENTROPY-VS-MINCUT): registered rust_checks path(s) missing from Git snapshot: ['code/rust/checks/checks_g07/tests/test_happy_mincut.rs', 'code/rust/checks/checks_g09/tests/test_happy_mincut_mutations.rs']."
         ],
         "omitted_by_budget_count": 1
       },
@@ -2108,7 +2108,7 @@
         ],
         "missing_evidence_warnings": [
           "DER-16577 (CHALMERS-PATH4-DYADIC-HANDOVER): Lean 4 proof verified (WitnessedDifference.DyadicEncounterHandover); Rust check registered but lacks a current execution receipt.",
-          "DER-16577 (CHALMERS-PATH4-DYADIC-HANDOVER): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs']."
+          "DER-16577 (CHALMERS-PATH4-DYADIC-HANDOVER): registered rust_checks path(s) missing from Git snapshot: ['code/rust/checks/checks_g02/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs']."
         ],
         "omitted_by_budget_count": 1
       },
@@ -2119,11 +2119,11 @@
         ],
         "missing_evidence_warnings": [
           "DER-9119 (LGGR-I-E15-DEFECT-KIND-NORMAL-FORM): Lean 4 proof verified (WitnessedDifference.LggrIDefectKindNormalForm); Rust check registered but lacks a current execution receipt.",
-          "DER-9119 (LGGR-I-E15-DEFECT-KIND-NORMAL-FORM): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g09/tests/test_lggr_defect_kind.rs', 'code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs'].",
+          "DER-9119 (LGGR-I-E15-DEFECT-KIND-NORMAL-FORM): registered rust_checks path(s) missing from Git snapshot: ['code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs', 'code/rust/checks/checks_g02/bin/check_primitive_difference.rs'].",
           "DER-9120 (LGGR-I-E16-BOOL-KEY-MINIMALITY): Lean 4 proof verified (WitnessedDifference.LggrIBoolKeyMinimality); Rust check registered but lacks a current execution receipt.",
-          "DER-9120 (LGGR-I-E16-BOOL-KEY-MINIMALITY): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g09/tests/test_lggr_bool_key.rs', 'code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs'].",
+          "DER-9120 (LGGR-I-E16-BOOL-KEY-MINIMALITY): registered rust_checks path(s) missing from Git snapshot: ['code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs', 'code/rust/checks/checks_g02/bin/check_primitive_difference.rs'].",
           "DER-9118 (LGGR-I-E14-ONE-BIT-RECONSTRUCTION): Lean 4 proof verified (WitnessedDifference.LggrIOneBitReconstruction); Rust check registered but lacks a current execution receipt.",
-          "DER-9118 (LGGR-I-E14-ONE-BIT-RECONSTRUCTION): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs', 'code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs'].",
+          "DER-9118 (LGGR-I-E14-ONE-BIT-RECONSTRUCTION): registered rust_checks path(s) missing from Git snapshot: ['code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs', 'code/rust/checks/checks_g02/bin/check_primitive_difference.rs'].",
           "OWE-3940 (INTAKE-3940): remains OPEN_PROOF_OBLIGATION on terms ['recovered_claim_intake_2026_11_16']; no formal proof or discharging node exists."
         ],
         "omitted_by_budget_count": 14
@@ -2135,7 +2135,7 @@
         ],
         "missing_evidence_warnings": [
           "TFQ-0619 (PGW-WDP-QS05-EFFECT-READOUT): Lean 4 proof verified (WitnessedDifference.FiniteStateEffectReadout), but no native Rust check is registered.",
-          "TFQ-0619 (PGW-WDP-QS05-EFFECT-READOUT): registered rust_checks path(s) missing from Git snapshot: ['code/rust/src/checks/checks_g02/src/bin/check_primitive_difference.rs', 'code/rust/src/checks/checks_g10/src/bin/check_wave2_and_po.rs'].",
+          "TFQ-0619 (PGW-WDP-QS05-EFFECT-READOUT): registered rust_checks path(s) missing from Git snapshot: ['code/rust/checks/checks_g02/bin/check_primitive_difference.rs', 'code/rust/checks/checks_g10/bin/check_wave2_and_po.rs'].",
           "DER-31918 (GRADE1-AGENT2-3918): Lean 4 proof verified (Reasoning.ExactRationalReplays), but no native Rust check is registered."
         ],
         "omitted_by_budget_count": 1

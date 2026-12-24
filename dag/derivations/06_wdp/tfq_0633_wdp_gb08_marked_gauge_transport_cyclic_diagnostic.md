@@ -16,7 +16,7 @@ lean_module: "WitnessedDifference.MarkedGaugeTransport"
 lean_theorems:
   - "WitnessedDifference.MarkedGaugeTransport.cyclic_diagnostic"
   - "WitnessedDifference.MarkedGaugeTransport.diagnostic_after_normal"
-rust_oracle: "code/rust/src/wdp_genesis_bridges/gauge_and_transport.rs"
+rust_oracle: "code/rust/wdp/genesis_bridges/gauge_and_transport.rs"
 test_tiers:
   unit: "code/rust/tests/port/genesis_bridges.rs"
   integration: "code/rust/tests/port/genesis_bridges.rs"

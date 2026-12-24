@@ -21,7 +21,7 @@ ledger_rows:
   - "N08"
 lean_module: "WitnessedDifference.ExchangeSignCharacter"
 lean_file: "fm/lean/Math/WitnessedDifference/ExchangeSignCharacter.lean"
-receipt: "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_exchange_sign_character_verification.json"
+receipt: "dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_exchange_sign_character_verification.json"
 lean_theorems:
   - "toInt_mul"
   - "character_classification"
@@ -55,13 +55,13 @@ lean_theorems:
   - "three_involution_has_fixed_point"
   - "no_free_three_involution"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
-  - "code/rust/checks/checks_g08/src/bin/check_exchange_sign_character.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g08/bin/check_exchange_sign_character.rs"
   - "code/rust/checks/checks_g08/tests/test_check_exchange_sign_character.rs"
   - "code/rust/checks/checks_g08/tests/test_exchange_sign_character_mutations.rs"
   - "code/rust/checks/checks_g02/tests/test_gated_execution.rs"
   - "code/rust/tests/spine/distinction.rs"
-rust_oracle: "code/rust/src/spine/distinction.rs"
+rust_oracle: "code/rust/math/information_theory/distinction.rs"
 test_tiers:
   unit: "code/rust/tests/spine/distinction.rs"
   integration: "code/rust/tests/spine/distinction.rs"
@@ -80,7 +80,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Counterexamples / Excluded Scope** The trivial character `(1, 1)` satisfies all multiplicative character laws with no sign reversal (`character_laws_do_not_force_nontrivial`), and inverting global sign swaps `falsePositive` with `falseNegative` whenever no basepoint is declared (`sign_global_basepoint_flip`).
 
-- **Lean / Rust / Receipt Pointers** [ExchangeSignCharacter Lean](../../../fm/lean/Math/WitnessedDifference/ExchangeSignCharacter.lean) · [Lean receipt](evidence/lean_receipts/wdp_exchange_sign_character_verification.json) · [Rust primitive check](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs) · [Rust mutation tests](../../../code/rust/checks/checks_g08/tests/test_exchange_sign_character_mutations.rs) · [Rust spine distinction tests](../../../code/rust/tests/spine/distinction.rs)
+- **Lean / Rust / Receipt Pointers** [ExchangeSignCharacter Lean](../../../fm/lean/Math/WitnessedDifference/ExchangeSignCharacter.lean) · [Lean receipt](evidence_lean_receipts_wdp_exchange_sign_character_verification.json) · [Rust primitive check](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs) · [Rust mutation tests](../../../code/rust/checks/checks_g08/tests/test_exchange_sign_character_mutations.rs) · [Rust spine distinction tests](../../../code/rust/tests/spine/distinction.rs)
 
 countermodel: The trivial character sending both elements of `C2` to `+1` obeys all group-homomorphism laws while leaving the exchange indistinguishable from identity (`character_laws_do_not_force_nontrivial`), and a 3-point involution always fixes at least one vertex (`no_free_three_involution`).
 
@@ -90,7 +90,7 @@ obstructs: Character laws alone cannot force a sign `-1` exchange character or f
 
 ### 1.1 Scope, source and layer
 
-Node `DER-330` (`ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED`), bucket `DERIVED`, status `LEAN4_AND_PYTHON_VERIFIED`, DAG layer `1_PRE_SEAL_MARK_AND_TORSOR`. In `docs/codex_spine.md` it is a derived node of rung 2 (Distinction).
+Node `DER-330` (`ASS-EXCHANGE-CHARACTER-SIGN-NOT-FORCED`), bucket `DERIVED`, status `LEAN4_AND_PYTHON_VERIFIED`, DAG layer `1_PRE_SEAL_MARK_AND_TORSOR`. In `../08_spine/codex_spine.md` it is a derived node of rung 2 (Distinction).
 
 - **Layer of the claim**: formal distinctions over declared two-element carriers; none is an operational specification or a performed witnessing, and none is a statement about a physical system, a fermion or an experiment.
 - **Source**: Core-only reconstruction of part of 19L57G1 at revision `217130a61a1c591d42f746f7508ffa27b6f7b03b`, file `research/admission_sign_shadow/lean/AdmissionSignShadow/Core.lean`, claim ledger entries ASS-01 to ASS-03, restated on the C2 torsor of DER-02 in place of the source's own carrier. The module imports `TorsorAndOperations` (DER-02) and `FiniteToContinuum.FiniteCyclicDuality` (DER-174).
@@ -156,7 +156,7 @@ Supplied in the statements themselves, without a catalog key:
 
 - **Module**: `WitnessedDifference.ExchangeSignCharacter`, file `fm/lean/Math/WitnessedDifference/ExchangeSignCharacter.lean`.
 - **Imports**: `TorsorAndOperations`, `FiniteToContinuum.FiniteCyclicDuality`. No Mathlib.
-- **Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_exchange_sign_character_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
+- **Receipt**: `dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_exchange_sign_character_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
 - **Source hash in the receipt**: `7347957bfa1f1397c21a7e3343966423d48ec41464186de305dd7859672eaed2` (equal to the SHA-256 of the file when this paper was written).
 - **Theorems**: the receipt checks 31 theorems of the module; 31 are bound to this node in the DAG.
 

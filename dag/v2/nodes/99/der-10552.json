@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/ProbabilisticGluing.lean",
+      "file": "fm/lean/Aleph/0.4.4.0.0.ProbabilisticGluing.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.ProbabilisticGluing",
       "receipt_path": "dag/derivations/cw_migration/evidence/probabilistic_gluing_verification.json",
@@ -37,7 +37,7 @@
     {
       "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/documentation/atlas_claim_ledger.md",
+      "path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],

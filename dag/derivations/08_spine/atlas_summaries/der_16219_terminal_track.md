@@ -2,7 +2,7 @@
 
 The Lean module `Computation.TerminalTrack` is unchanged. It does not define machine M0, and this census does not simulate M0. The transfer sentence stays undischarged. The receipt allows only `propext` and `Quot.sound`. Marks, values, and paddings stay integers. No floating value is formed.
 
-The Rust census is `code/rust/src/spine/succession/terminal_track.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
+The Rust census is `code/rust/math/information_theory/succession/terminal_track.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
 
 - Task: on `none` and on one positive for each value from 1 through 255, and for each padding `k` from 0 through 8, check `decode` of the reversed word mapped to `some`, followed by `k` `none`s, equals `some` of the number; check `markedPrefix` of those marks plus the padding equals the marks; check that `some bit1`, then `none`, then `some cons`, has prefix `bit1` only and does not decode as the longer stack `bit1` then `cons`; check `decodeStack` of digits plus `cons` equals the value; check the `encodable` construction on 0 through 255 and that its number equals `n`; check that the empty stack, a lone `bit0`, a lone `consList`, and `bit0` followed by `consList` decode to `none`. Comparison class: digit lengths 1 through 8, together with the zero source, and paddings 0 through 8. A digit length of 9 is not a row. An interior blank is not a `decode_terminal` row. Cost: 256 sources, 9 paddings, 2304 decode rows, 2304 prefix rows, 27657 track cells, 1793 digit marks, 255 digits-plus-cons stacks, 256 encodable rows, 4 rejected stacks, and 1 interior blank.
 

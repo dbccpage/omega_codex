@@ -36,7 +36,7 @@ In accordance with strict constructive principles:
 ### Lean 4 Theorems
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gap_u1_inner_product_orthogonal_additivity_and_isometric_dynamics_countermodels`](../../../lean4/DerivationDagQMClosure.lean)
 - [`lean4/quantum_mechanics/FiniteQM.lean`](../../../lean4/FiniteQM.lean)
-- [`lean4/quantum_mechanics/H013BornPairingBoundary.lean::quartic_rival`](../../../lean4/BornPairingBoundary.lean)
+- [`lean4/quantum_mechanics/H013BornPairingBoundary.lean::quartic_rival`](../../../fm/lean/Sciences/Physics/Quantum/BornPairingBoundary.lean)
 - [`lean4/quantum_mechanics/H013FrameAdditivity.lean`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/FrameAdditivity.lean)
 - [`lean4/quantum_mechanics/H013SameContract.lean::two_effect_rules_share_unit_total_and_disagree`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/HilbertWalkSameContract.lean)
 

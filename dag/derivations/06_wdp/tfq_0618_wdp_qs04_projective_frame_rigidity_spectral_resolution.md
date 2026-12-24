@@ -16,7 +16,7 @@ lean_module: "WitnessedDifference.ProjectiveFrameRigidity"
 lean_theorems:
   - "WitnessedDifference.ProjectiveFrameRigidity.frame_scalars_equal"
   - "WitnessedDifference.ProjectiveFrameRigidity.mixed_ray_branch_rigidity"
-rust_oracle: "code/rust/src/wdp_quantum_supplements/small_checks.rs"
+rust_oracle: "code/rust/sciences/physics/quantum_physics/supplements/small_checks.rs"
 test_tiers:
   unit: "code/rust/tests/port/quantum_supplements.rs"
   integration: "code/rust/tests/port/quantum_supplements.rs"

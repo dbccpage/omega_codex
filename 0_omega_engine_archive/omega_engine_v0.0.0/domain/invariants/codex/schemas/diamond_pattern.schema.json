@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "diamond_pattern.schema.json",
+  "title": "DiamondPattern",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "abstraction",
+    "axioms",
+    "binds"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "abstraction": {
+      "type": "string"
+    },
+    "axioms": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "enc_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "lambda_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "meta_refs": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "binds": {
+      "type": "object",
+      "properties": {
+        "latches": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "monitors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "witness_keys": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "evidence": {
+      "type": "object"
+    }
+  }
+}

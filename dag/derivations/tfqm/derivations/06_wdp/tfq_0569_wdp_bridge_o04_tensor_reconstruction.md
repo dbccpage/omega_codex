@@ -33,10 +33,10 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteStateEffectReadout.lean::born_numerator_identity`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteStateEffectReadout.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12.lean::WitnessedDifference.WdpBatch12.gmat_born_numerator_identity`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12.lean::WitnessedDifference.WdpBatch12.wdp_bridge_o04_scoped_operational_readout_and_countermodel`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12Rep.lean::WitnessedDifference.WdpBatch12Rep.wdp_bridge_o04_scoped_operational_readout_and_countermodel`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12Rep.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteStateEffectReadout.lean::born_numerator_identity`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteStateEffectReadout.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12.lean::WitnessedDifference.WdpBatch12.gmat_born_numerator_identity`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12.lean::WitnessedDifference.WdpBatch12.wdp_bridge_o04_scoped_operational_readout_and_countermodel`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12Rep.lean::WitnessedDifference.WdpBatch12Rep.wdp_bridge_o04_scoped_operational_readout_and_countermodel`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12Rep.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `missing obligation: unconditional operational quantum selection is open`
@@ -52,4 +52,4 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md:90`
+  - `atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md:90`

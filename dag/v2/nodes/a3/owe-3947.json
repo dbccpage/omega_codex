@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Resolved by DER-31662 (supplied_name_collision). Recovered claim (low value): H07: legacy Python f'w{n}' token synthesis collides with existing 'w1', so NewDatum dedups to a no-op (legacy code bug) Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md (sha256 9ab54ec9a3d7), H07. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Resolved by DER-31662 (supplied_name_collision). Recovered claim (low value): H07: legacy Python f'w{n}' token synthesis collides with existing 'w1', so NewDatum dedups to a no-op (legacy code bug) Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_1_admission_ledger.md (sha256 9ab54ec9a3d7), H07. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "e134eca4650a406da6b03db00d9457eca521e90e398be33f7676227104ad8db5",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

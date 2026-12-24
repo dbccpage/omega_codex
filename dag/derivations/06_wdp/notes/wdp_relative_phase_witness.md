@@ -3,7 +3,7 @@
 Module: `fm/lean/Math/WitnessedDifference/RelativePhaseWitness.lean`, DAG node DER-173.
 Receipt: `dag/derivations/integration/evidence/lean_receipts/wdp_relative_phase_witness_verification.json` (12 theorems; axioms used are
 `propext` and `Quot.sound` only).
-Finite check: `code/rust/checks/checks_g05/src/bin/check_relative_phase_witness.rs`, label FINITE_COMPUTATION.
+Finite check: `code/rust/checks/checks_g05/bin/check_relative_phase_witness.rs`, label FINITE_COMPUTATION.
 
 This is slice P1 of the study "Three action principles, one witness?" (2026-11-11). The
 study compared three programmes: quantum Hamilton-Jacobi dynamics, the Barbour-Smolin
@@ -138,7 +138,7 @@ argument in the script.
 ## Prior statements
 
 `theory_of_finite_quantum_mechanics` at revision
-`fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d`, file `fm/lean/DerivationDagQMClosure.lean`:
+`fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d`, file `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean`:
 `ds_qm063_holonomy_coherent_intensity_and_gauge_invariance` (an interference law) and
 `ds_qm060_061_phase_fiber_and_interference_non_descent` (two-path non-descent). They are
 cited, not imported; no text was copied.

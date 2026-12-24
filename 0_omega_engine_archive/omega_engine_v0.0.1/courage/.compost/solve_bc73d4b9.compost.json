@@ -1,0 +1,31 @@
+{
+  "original_file": "solve_bc73d4b9.prompt",
+  "composted_at": "2026-03-07T01:14:10.565391+00:00",
+  "run_id": "bc73d4b9-9d5f-40e5-9bd9-4462820915ee",
+  "fingerprint": "fd8022aba3e3703e",
+  "failure_categories": [
+    "parse_error"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0,
+    "quality": 0,
+    "reason": "Here is the output in JSON format:\n\n{\n\"verdict\": \"COMPOSTED\",\n\"epistemic_value\": 0.0,\n\"quality\": 6.0,\n\"reason\": \"The proof lacks a clear mathematical derivation of the Fourier transform of the Gaussia",
+    "failure_modes": [
+      "parse_error"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Assertion",
+    "morphism_type": "MorphismType.Compute",
+    "entropy": 0.7044370418567265,
+    "coherence": 0.8576512455516014,
+    "decidability": 0.2955629581432735,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 1.0,
+    "entropy_bits": 0.0,
+    "l1_coherence": 0.0
+  }
+}

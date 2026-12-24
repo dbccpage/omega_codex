@@ -58,7 +58,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1190_fsp_sign_estimator_variance.md`
 
-- file: [dag/derivations/26_fsp/tfq_1190_fsp_sign_estimator_variance.md](../../../../../../dag/derivations/26_fsp/tfq_1190_fsp_sign_estimator_variance.md)
+- file: [dag/derivations/26_fsp/tfq_1190_fsp_sign_estimator_variance.md](../../../../../../26_fsp/tfq_1190_fsp_sign_estimator_variance.md)
 - sha256 (`lf-normalised`): `5683cdd86ff0c3a6aa90427806b1299763763e0f5ecccc096d66217cfaf289f6`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1190

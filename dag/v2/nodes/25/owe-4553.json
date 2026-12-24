@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24553. Recovered claim (low value): The DPO step preserves source documents and retained attributes (source_documents_preserved, retained_attributes). Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean (sha256 c19b44ebc34e), source_documents_preserved, retained_attributes. A check exists (woland/ConcreteHintDPO.lean:source_documents_preserved) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-24553. Recovered claim (low value): The DPO step preserves source documents and retained attributes (source_documents_preserved, retained_attributes). Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean (sha256 c19b44ebc34e), source_documents_preserved, retained_attributes. A check exists (woland/ConcreteHintDPO.lean:source_documents_preserved) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "3785840a80451eb0ba71e58f38a7c6bd6eb1febd40ac4d34e60ba86701c9320b",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

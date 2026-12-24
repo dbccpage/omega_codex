@@ -38,7 +38,7 @@ lean_theorems:
   - "constant_profile_refutes_O1"
   - "identity_updates_refute_O1"
   - "input_independent_updates_can_satisfy_O1"
-rust_oracle: "code/rust/src/wdp_genesis_bridges/original_observer.rs"
+rust_oracle: "code/rust/wdp/genesis_bridges/original_observer.rs"
 test_tiers:
   unit: "code/rust/tests/port/genesis_bridges.rs"
   integration: "code/rust/tests/port/genesis_bridges.rs"
@@ -108,7 +108,7 @@ All declarations in `WitnessedDifference.OriginalGenesisObserver` are compiled u
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/genesis_bridges/original_observer.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

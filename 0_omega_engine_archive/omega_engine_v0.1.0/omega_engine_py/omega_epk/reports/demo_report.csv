@@ -1,0 +1,2 @@
+example,n,beta,seed,lpr,gpr,avg_delta_eval,ngd,positive_defect_rate,zero_defect_rate,egd,rke,nrke,avg_action_defect
+demo,1,1.0,7,1.0,0.0,-1.0,1.0,0.0,0.0,1.0,,,

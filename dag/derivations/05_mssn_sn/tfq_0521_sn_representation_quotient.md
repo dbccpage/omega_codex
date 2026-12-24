@@ -35,9 +35,9 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`lean4/Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean::balance_kernel_iff`](../../../atlas/papers/001_witnessed_difference_programme/lean4/WitnessedDifference/ComplexTensorBalancing.lean)
-- [`lean4/Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean::balance_section`](../../../atlas/papers/001_witnessed_difference_programme/lean4/WitnessedDifference/ComplexTensorBalancing.lean)
-- [`lean4/Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean::twice_project_square`](../../../atlas/papers/001_witnessed_difference_programme/lean4/WitnessedDifference/ComplexTensorBalancing.lean)
+- [`lean4/Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean::balance_kernel_iff`](../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/ComplexTensorBalancing.lean)
+- [`lean4/Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean::balance_section`](../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/ComplexTensorBalancing.lean)
+- [`lean4/Imported/WitnessedDifference/WitnessedDifference/ComplexTensorBalancing.lean::twice_project_square`](../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/ComplexTensorBalancing.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `external:sha256:ace457be747aa8d94ac925494121e8544607ba080acf104a152feaf524c8a294::balance_map_with_limits` (private upstream source, not in this repository)
@@ -54,6 +54,6 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/complex_tensor_balancing.md:16-21`
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/complex_tensor_balancing.md:28-31`
+  - `atlas/ANA-004-WDP/docs/01_substantiated/complex_tensor_balancing.md:16-21`
+  - `atlas/ANA-004-WDP/docs/01_substantiated/complex_tensor_balancing.md:28-31`
   - `external:sha256:17ebebc4a063d888d237da44f44f0937e15f6920e8e6fc63fbdf83909718616c:69-74`

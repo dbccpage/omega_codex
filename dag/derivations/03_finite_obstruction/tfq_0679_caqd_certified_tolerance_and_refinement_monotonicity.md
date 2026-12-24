@@ -16,7 +16,7 @@ lean_theorems:
   - "certified_tolerance_satisfaction"
   - "sumEdgeRates_le"
   - "refinement_monotonicity"
-rust_oracle: "code/rust/src/po/caqd.rs"
+rust_oracle: "code/rust/po/caqd.rs"
 test_tiers:
   unit: "code/rust/tests/port/po/unit.rs"
   integration: "code/rust/tests/port/po/integration.rs"
@@ -85,7 +85,7 @@ All declarations in `ProjectionObstruction.CAQD.ErrorBound` are compiled under L
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/po/caqd.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

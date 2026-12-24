@@ -42,7 +42,7 @@ can be a crossing while the composite is a loop.
 ## §3. Evidence
 
 Lean 4.33.0 checks the seven declarations named above in
-[FamilyRelations.lean](../../../lean4/WitnessedDifference/FamilyRelations.lean).
+[FamilyRelations.lean](../../../fm/lean/Math/WitnessedDifference/FamilyRelations.lean).
 The [source-bound receipt](evidence/lean_receipts/wdp_family_relations_verification.json)
 records only `propext` and `Quot.sound` where used.
 

@@ -40,19 +40,19 @@
         "remote_tree_blob": "736c53ac71f32e580ae25378457d04703dc08759"
       },
       {
-        "path": "atlas/atlas.md",
+        "path": "atlas/documentation/claims_and_dag/atlas.md",
         "local_blob": "407e5aa1e69ec8e43892982fea3d6ab935b4251c",
         "remote_pr_blob": "407e5aa1e69ec8e43892982fea3d6ab935b4251c",
         "remote_tree_blob": "407e5aa1e69ec8e43892982fea3d6ab935b4251c"
       },
       {
-        "path": "atlas/atlas_change_log.md",
+        "path": "atlas/documentation/claims_and_dag/atlas_change_log.md",
         "local_blob": "10ba2f2581d00bdbb70614c7a6c9122c4652fe0a",
         "remote_pr_blob": "10ba2f2581d00bdbb70614c7a6c9122c4652fe0a",
         "remote_tree_blob": "10ba2f2581d00bdbb70614c7a6c9122c4652fe0a"
       },
       {
-        "path": "atlas/atlas_claim_ledger.md",
+        "path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
         "local_blob": "56842a1553b72e39e2847d232212e1cda189056d",
         "remote_pr_blob": "56842a1553b72e39e2847d232212e1cda189056d",
         "remote_tree_blob": "56842a1553b72e39e2847d232212e1cda189056d"
@@ -190,19 +190,19 @@
         "remote_tree_blob": "d062f3922def82167403c81033c2bd318c30594a"
       },
       {
-        "path": "docs/codex_spine.md",
+        "path": "../../../../08_spine/codex_spine.md",
         "local_blob": "8ef8952e365bc7748ebc8e48835f0a7cafbe41de",
         "remote_pr_blob": "8ef8952e365bc7748ebc8e48835f0a7cafbe41de",
         "remote_tree_blob": "8ef8952e365bc7748ebc8e48835f0a7cafbe41de"
       },
       {
-        "path": "docs/gated_execution_receipts/test_constructive_ordered_field.json",
+        "path": "../../../../integration/verification/evidence/gated_execution_receipts/test_constructive_ordered_field.json",
         "local_blob": "d3aa0a58974cd9bcda08fb82b72cdc7a2eacc095",
         "remote_pr_blob": "d3aa0a58974cd9bcda08fb82b72cdc7a2eacc095",
         "remote_tree_blob": "d3aa0a58974cd9bcda08fb82b72cdc7a2eacc095"
       },
       {
-        "path": "docs/lean_receipt_modules.json",
+        "path": "../../../../integration/verification/lean_receipt_modules.json",
         "local_blob": "938791e8b40eedd6c8ba1518a82cfdc6a9bf540c",
         "remote_pr_blob": "938791e8b40eedd6c8ba1518a82cfdc6a9bf540c",
         "remote_tree_blob": "938791e8b40eedd6c8ba1518a82cfdc6a9bf540c"
@@ -214,19 +214,19 @@
         "remote_tree_blob": "766917b0fdba8efa7736ae7c4c11003e95270c1a"
       },
       {
-        "path": "fm/lean/ConstructiveOrderedField.lean",
+        "path": "fm/lean/Math/Algebra/ConstructiveOrderedField.lean",
         "local_blob": "5e5968dad3dd0c1199420aa1f2498e07f414fbbb",
         "remote_pr_blob": "5e5968dad3dd0c1199420aa1f2498e07f414fbbb",
         "remote_tree_blob": "5e5968dad3dd0c1199420aa1f2498e07f414fbbb"
       },
       {
-        "path": "research/products/2026-11-13_omega_products/s4/review/f2_foundation_integration/circuit_lean_receipt.json",
+        "path": "../../../../integration/omega_products_2026-11-13/s4/review/f2_foundation_integration/circuit_lean_receipt.json",
         "local_blob": "10fbaa1701480f4b995e0f4a416290cdd57bacae",
         "remote_pr_blob": "10fbaa1701480f4b995e0f4a416290cdd57bacae",
         "remote_tree_blob": "10fbaa1701480f4b995e0f4a416290cdd57bacae"
       },
       {
-        "path": "research/products/2026-11-13_omega_products/s4/review/f2_foundation_integration/s3_regression_lean_receipt.json",
+        "path": "../../../../integration/omega_products_2026-11-13/s4/review/f2_foundation_integration/s3_regression_lean_receipt.json",
         "local_blob": "c505f45b853df6b814e991c9f40aaf198fc86281",
         "remote_pr_blob": "c505f45b853df6b814e991c9f40aaf198fc86281",
         "remote_tree_blob": "c505f45b853df6b814e991c9f40aaf198fc86281"
@@ -234,7 +234,7 @@
     ],
     "raw_artifact_verification": [
       {
-        "path": "fm/lean/ConstructiveOrderedField.lean",
+        "path": "fm/lean/Math/Algebra/ConstructiveOrderedField.lean",
         "local_sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
         "remote_sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
       },
@@ -259,7 +259,7 @@
         "remote_sha256": "0b22ff588f4c65a643b5c37c6fb635144bc4fe356f3fd279791ac9aa5e86972c"
       },
       {
-        "path": "docs/gated_execution_receipts/test_constructive_ordered_field.json",
+        "path": "../../../../integration/verification/evidence/gated_execution_receipts/test_constructive_ordered_field.json",
         "local_sha256": "c46c9ef04c731103f265fc885ca8b20910929c2024ae65604533d36a7587a462",
         "remote_sha256": "c46c9ef04c731103f265fc885ca8b20910929c2024ae65604533d36a7587a462"
       }
@@ -313,12 +313,12 @@
         "quotient_cases": 16807,
         "independent_exact_fraction_oracle": true,
         "actual_lean_table_comparison": false,
-        "receipt": "docs/gated_execution_receipts/test_constructive_ordered_field.json",
+        "receipt": "../../../../integration/verification/evidence/gated_execution_receipts/test_constructive_ordered_field.json",
         "binding_commit": "76ae9643adf2a74714ec304386a1fc06c16accaa",
         "bound_files": [
           "code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs",
           "dag/derivations/09_information/der_9123/evidence/lean.json",
-          "fm/lean/ConstructiveOrderedField.lean"
+          "fm/lean/Math/Algebra/ConstructiveOrderedField.lean"
         ],
         "receipt_scope": "Binds the Rust suite, Lean module and theorem receipt only. It does not bind every workspace file or the shared harness."
       },
@@ -479,25 +479,25 @@
     },
     "source_identity": [
       {
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+        "destination": "atlas/ANA-090-LGGR-I/lean4/06_activation_density.lean",
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
         "sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965",
         "source_destination_bytes_match": true
       },
       {
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "destination": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels_claim_ledger.md",
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
         "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
         "source_destination_bytes_match": true
       },
       {
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "destination": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.md",
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
         "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
         "source_destination_bytes_match": true
       },
       {
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.pdf",
+        "destination": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.pdf",
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.pdf",
         "sha256": "097157ac3e4648090259250f9efd76d8bf26c50920193862cd7fcf5d339d0776",
         "source_destination_bytes_match": true
@@ -624,19 +624,19 @@
   },
   "publication_sources": [
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+      "path": "atlas/ANA-090-LGGR-I/lean4/06_activation_density.lean",
       "sha256": "b8537c1a45b5669aba5e9023c897aab2ffb6bbd3f952722cb338028fdaac5965"
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels_claim_ledger.md",
       "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7"
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.md",
       "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec"
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.pdf",
+      "path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.pdf",
       "sha256": "097157ac3e4648090259250f9efd76d8bf26c50920193862cd7fcf5d339d0776"
     }
   ],

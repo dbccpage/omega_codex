@@ -42,13 +42,13 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `fm/lean/CHSHNormAdmission.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/CHSHNormAdmission.lean`
 
-- file: [fm/lean/CHSHNormAdmission.lean](../../../../../../lean4/CHSHNormAdmission.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/CHSHNormAdmission.lean](../../../../../../lean4/CHSHNormAdmission.lean)
 - sha256 (`bytes`): `d6cad9923f21d57a20dd0ef7216df1c4199e255e52ae50997e8a4953974b1700`
 - cited in: node.lean, record TFQ-2632
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `CHSHNormAdmission`): recorded sha256 `d6cad9923f21d57a20dd0ef7216df1c4199e255e52ae50997e8a4953974b1700` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `CHSHNormAdmission`): recorded sha256 `d6cad9923f21d57a20dd0ef7216df1c4199e255e52ae50997e8a4953974b1700` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build CHSHNormAdmission`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |

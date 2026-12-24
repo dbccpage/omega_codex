@@ -41,7 +41,7 @@ lean_theorems:
   - "gintMul_conj_left_re"
   - "gmat_born_numerator_identity"
   - "wdp_bridge_o04_scoped_operational_readout_and_countermodel"
-rust_oracle: "code/rust/src/wdp/chapters/ch22_synthesis_calculus.rs"
+rust_oracle: "code/rust/wdp/chapters/ch22_synthesis_calculus.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -111,7 +111,7 @@ All declarations in `WitnessedDifference.WdpBatch12` are compiled under Lean 4.3
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/chapters/ch22_synthesis_calculus.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

@@ -40,7 +40,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16807. Recovered claim (medium value): Length-6 census: 15625 lists, 11301 certified, 4324 refused, 0 disagreements Read in dag/derivations/integration/legacy_2026-11-09/WAVE3_REPORT.md (sha256 cca0f6377c03), S39 / DER-129. A check exists (code/rust/src/checks/checks_g07/src/bin/check_certificate_refusal.rs (tests/test_check_certificate_refusal.rs)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16807. Recovered claim (medium value): Length-6 census: 15625 lists, 11301 certified, 4324 refused, 0 disagreements Read in dag/derivations/integration/legacy_2026-11-09/WAVE3_REPORT.md (sha256 cca0f6377c03), S39 / DER-129. A check exists (code/rust/checks/checks_g07/bin/check_certificate_refusal.rs (tests/test_check_certificate_refusal.rs)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "2aba83c4ca3fbef840f06182d1a77e31f3bc9aa0b78b1a9fb3305d7834971045",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

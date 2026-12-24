@@ -80,7 +80,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/28_majorana/tfq_1152_maj_tetron_betti_computed.md`
 
-- file: [dag/derivations/28_majorana/tfq_1152_maj_tetron_betti_computed.md](../../../../../../dag/derivations/28_majorana/tfq_1152_maj_tetron_betti_computed.md)
+- file: [dag/derivations/28_majorana/tfq_1152_maj_tetron_betti_computed.md](../../../../../../28_majorana/tfq_1152_maj_tetron_betti_computed.md)
 - sha256 (`lf-normalised`): `9bc21581a8e699de3ca56e0286cf1cf0ba6ea3b7541b648c3fa8d349494fb08d`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1152

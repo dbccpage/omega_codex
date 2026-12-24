@@ -31,9 +31,9 @@ QM-208 table row: exact finite invariant; residual "add-then-square composition 
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `fm/lean/FiniteQM.lean::FiniteQM.sorkin_i3_phase_blind_polynomial_identity`
-- `fm/lean/FiniteQM.lean::qzeta12_rational_readout_cone_and_galois_selection`
-- `fm/lean/FiniteQM.lean::born_trace_vs_quartic_readout_and_three_ray_positivity_gap`
+- `fm/lean/Sciences/Physics/Quantum/FiniteQM.lean::FiniteQM.sorkin_i3_phase_blind_polynomial_identity`
+- `fm/lean/Sciences/Physics/Quantum/FiniteQM.lean::qzeta12_rational_readout_cone_and_galois_selection`
+- `fm/lean/Sciences/Physics/Quantum/FiniteQM.lean::born_trace_vs_quartic_readout_and_three_ray_positivity_gap`
 
 ### Rust Certifiers
 - `code/rust/src/qm/campaigns/quadratic_readout.rs::verify`
@@ -54,4 +54,4 @@ QM-208 table row: exact finite invariant; residual "add-then-square composition 
 
 - **Cited Sources**:
   - `atlas/archive/finite_quantum_mechanics/finite_quantum_mechanics.md:380`
-  - `atlas/archive/finite_quantum_mechanics/finite_quantum_mechanics_claim_ledger.md#QM-219`
+  - `atlas/ANA-300-TFQM/docs/finite_quantum_mechanics_claim_ledger.md#QM-219`

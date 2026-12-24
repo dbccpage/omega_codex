@@ -12,27 +12,27 @@
       "sha256": "277025e9f5e2e4a3d63e4f8d300b2fcaf29c01a28e0bf8593f066cc592bb3417"
     },
     {
-      "path": "code/rust/src/po/core_types.rs",
+      "path": "code/rust/po/core_types.rs",
       "raw": false,
       "sha256": "35205c60101df3062eb02b6a59d1adbe8429cf165558e4414d0e20eddcdfc7b4"
     },
     {
-      "path": "code/rust/src/po/dual_certifier.rs",
+      "path": "code/rust/po/dual_certifier.rs",
       "raw": false,
       "sha256": "77a0bee5e5325feb75256f45f9af6e9887dd990bde6cb328d9348b00502f478b"
     },
     {
-      "path": "code/rust/src/po/lggr_l1.rs",
+      "path": "code/rust/po/lggr_l1.rs",
       "raw": false,
       "sha256": "705326379ecbafe41c09ceac48c77025dbe859482fe7e8de4f324d25dc9ffe3a"
     },
     {
-      "path": "code/rust/src/po/mod.rs",
+      "path": "code/rust/po/mod.rs",
       "raw": false,
       "sha256": "8bf0ad0fa0cd277adf30abfe6ac67e2e71d9a212833a6b940b9e18ae9c7542aa"
     },
     {
-      "path": "code/rust/src/po/simplicial.rs",
+      "path": "code/rust/po/simplicial.rs",
       "raw": false,
       "sha256": "4be50012d6de513ed980af2128554457bfe5952113ff58d01e5261312148ff74"
     },
@@ -42,7 +42,7 @@
       "sha256": "bba4c7b3d38c7baacbf59d564635e587af350679963b7bae20bf34b7ab654c6c"
     },
     {
-      "path": "dag/derivations/09_information/lggr_rational_duality/RationalDuality.lean",
+      "path": "fm/lean/Math/Optimization/RationalDuality.lean",
       "raw": false,
       "sha256": "a5cb197f41a543ec997180faa5262660eee175060fc4fafed1e6a56476954d2b"
     },
@@ -72,12 +72,12 @@
       "sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f"
     },
     {
-      "path": "fm/lean/ConstructiveOrderedField.lean",
+      "path": "fm/lean/Math/Algebra/ConstructiveOrderedField.lean",
       "raw": false,
       "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626"
     },
     {
-      "path": "fm/lean/ConstructiveRationalHost.lean",
+      "path": "fm/lean/Math/Algebra/ConstructiveRationalHost.lean",
       "raw": false,
       "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f"
     },

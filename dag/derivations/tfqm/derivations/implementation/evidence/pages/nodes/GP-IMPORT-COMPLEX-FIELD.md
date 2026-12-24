@@ -47,11 +47,11 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/Algebra/ComplexFieldImport.lean`
 
-- file: [fm/lean/Math/Algebra/ComplexFieldImport.lean](../../../../../../lean4/ComplexFieldImport.lean)
+- file: [fm/lean/Math/Algebra/ComplexFieldImport.lean](../../../../../../../../fm/lean/Math/Algebra/ComplexFieldImport.lean)
 - sha256 (`bytes`): `52a15ed0308e195b78b3d7659c1cea35fc148dfef6c5557c99be30d545d29559`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_gp-import-complex-field_lean_replay.json (ComplexFieldImport), receipt dag/derivations/evidence/lean_receipts/pr_390_round2_replay.json (ComplexFieldImport), record TFQ-1029
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_gp-import-complex-field_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_gp-import-complex-field_lean_replay.json) (module `ComplexFieldImport`): recorded sha256 `52a15ed0308e195b78b3d7659c1cea35fc148dfef6c5557c99be30d545d29559` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_gp-import-complex-field_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_gp-import-complex-field_lean_replay.json) (module `ComplexFieldImport`): recorded sha256 `52a15ed0308e195b78b3d7659c1cea35fc148dfef6c5557c99be30d545d29559` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
   - receipt [dag/derivations/evidence/lean_receipts/pr_390_round2_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/pr_390_round2_replay.json) (module `ComplexFieldImport`): recorded sha256 `52a15ed0308e195b78b3d7659c1cea35fc148dfef6c5557c99be30d545d29559` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build ComplexFieldImport`
 
@@ -100,7 +100,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/08_l1_to_l2/tfq_1029_gp_import_complex_field.md`
 
-- file: [dag/derivations/08_l1_to_l2/tfq_1029_gp_import_complex_field.md](../../../../../../dag/derivations/08_l1_to_l2/tfq_1029_gp_import_complex_field.md)
+- file: [dag/derivations/08_l1_to_l2/tfq_1029_gp_import_complex_field.md](../../../../../../08_l1_to_l2/tfq_1029_gp_import_complex_field.md)
 - sha256 (`lf-normalised`): `227f36607dac3c47d0ac89b69c70d45b075b8848a9fccee0f07dd83c8817a439`
 - generated view: listed, not counted
 - cited in: record TFQ-1029

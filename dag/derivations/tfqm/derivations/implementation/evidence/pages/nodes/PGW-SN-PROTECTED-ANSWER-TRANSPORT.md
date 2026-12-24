@@ -103,7 +103,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/05_mssn_sn/tfq_0519_sn_protected_answer_transport.md`
 
-- file: [dag/derivations/05_mssn_sn/tfq_0519_sn_protected_answer_transport.md](../../../../../../dag/derivations/05_mssn_sn/tfq_0519_sn_protected_answer_transport.md)
+- file: [dag/derivations/05_mssn_sn/tfq_0519_sn_protected_answer_transport.md](../../../../../../05_mssn_sn/tfq_0519_sn_protected_answer_transport.md)
 - sha256 (`lf-normalised`): `7cb2c3f1f784cecf11587fa248a0c3109f337ebf794bef1b0b9b2f9e074399bd`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-0519

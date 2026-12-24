@@ -14,7 +14,7 @@ An exact Rust engine (rational arithmetic, no floating point) computes V/A of eq
 
 ## Evidence
 
-code/rust/src/variety_fisher (crate tfqm_variety_fisher): cargo test passes (33 tests: 27 in the library and 6 in tests/fisher_q_identities.rs, which checks the identities of VAR-FISHER-VARIATION-IS-BOHM-POTENTIAL on listed polynomial instances; two ignored release tests compare the full table with dag/derivations/evidence/least_action/variety_fisher_engine/table_output.txt and the fast sum with the triple sum up to N = 64). An adversarial review recomputed the pair identity, the N = 2 values, the Fisher integral and 120 table rows with its own exact code, and all agreed; its one panic and seven surviving mutants were fixed in a further round. Grade L4C. The replay harness (code/rust/src/least_action_replay/lib.rs) reran the default and ignored tests of this crate on 2026-11-11, all passing, and recorded the run, the toolchain, and the hashes of the crate sources, the expected outputs and the build inputs (the workspace Cargo.toml and Cargo.lock and the sources of the local governance crate) in dag/derivations/evidence/least_action/verification.json.
+code/rust/variety_fisher (crate tfqm_variety_fisher): cargo test passes (33 tests: 27 in the library and 6 in tests/fisher_q_identities.rs, which checks the identities of VAR-FISHER-VARIATION-IS-BOHM-POTENTIAL on listed polynomial instances; two ignored release tests compare the full table with dag/derivations/evidence/least_action/variety_fisher_engine/table_output.txt and the fast sum with the triple sum up to N = 64). An adversarial review recomputed the pair identity, the N = 2 values, the Fisher integral and 120 table rows with its own exact code, and all agreed; its one panic and seven surviving mutants were fixed in a further round. Grade L4C. The replay harness (code/rust/sciences/physics/verification/least_action_replay/lib.rs) reran the default and ignored tests of this crate on 2026-11-11, all passing, and recorded the run, the toolchain, and the hashes of the crate sources, the expected outputs and the build inputs (the workspace Cargo.toml and Cargo.lock and the sources of the local governance crate) in dag/derivations/evidence/least_action/verification.json.
 
 Lean:
 
@@ -22,19 +22,19 @@ Lean:
 
 Rust:
 
-- `code/rust/src/variety_fisher/lib.rs::variety`
-- `code/rust/src/variety_fisher/lib.rs::variety_fast`
-- `code/rust/src/variety_fisher/lib.rs::render_declared_table`
-- `code/rust/src/variety_fisher/lib.rs::f0_k1_infinite_closed_form`
-- `code/rust/src/variety_fisher/lib.rs::n2_hand_values`
-- `code/rust/src/variety_fisher/lib.rs::r_infinite_variety_is_a_sum_of_pair_terms`
-- `code/rust/src/variety_fisher/lib.rs::f0_closed_form_equals_triple_sum_and_bound_holds`
-- `code/rust/src/variety_fisher/lib.rs::eq56_readings`
-- `code/rust/src/variety_fisher/lib.rs::full_table_matches_the_recorded_table`
+- `code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lib.rs::variety`
+- `code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lib.rs::variety_fast`
+- `code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lib.rs::render_declared_table`
+- `code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lib.rs::f0_k1_infinite_closed_form`
+- `code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lib.rs::n2_hand_values`
+- `code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lib.rs::r_infinite_variety_is_a_sum_of_pair_terms`
+- `code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lib.rs::f0_closed_form_equals_triple_sum_and_bound_holds`
+- `code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lib.rs::eq56_readings`
+- `code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lib.rs::full_table_matches_the_recorded_table`
 
 Files:
 
-- Rust crate `code/rust/src/variety_fisher` (`variety`, `variety_fast`, `render_declared_table`, `f0_k1_infinite_closed_form`)
+- Rust crate `code/rust/variety_fisher` (`variety`, `variety_fast`, `render_declared_table`, `f0_k1_infinite_closed_form`)
 - table `dag/derivations/evidence/least_action/variety_fisher_engine/table_output.txt` with its summary block
 - ledger `dag/derivations/evidence/least_action/variety_fisher_engine/admissions.json`
 - report `dag/derivations/evidence/least_action/variety_fisher_engine/report.md`

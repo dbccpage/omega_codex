@@ -1,0 +1,39 @@
+{
+  "original_file": "solve_cfe5ad8b.prompt",
+  "composted_at": "2026-03-08T21:53:11.353335+00:00",
+  "run_id": "cfe5ad8b-fb2a-4790-9f14-70e72a3d5ed3",
+  "fingerprint": "18da70d4bf13c924",
+  "failure_categories": [
+    "IncorrectField",
+    "NumericalApproximation",
+    "AxiomViolation",
+    "FormalismFailure"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0.05,
+    "quality": 0.1,
+    "reason": "The submission fundamentally misunderstands the nature of a 'formal object' by implementing it using finite-precision floating-point arithmetic (`f64`). This initial choice is a categorical error that invalidates the entire construction. The object fails on all specified constraints: 1) The use of numerical approximations is incompatible with the exactness required by Single Obstruction Theory. 2) The cocycle condition (boundary condition) is checked with `approx_eq`, which means the Cech coboundary operator is not nilpotent (`\u03b4\u00b2 \u2260 0`), destroying the entire cohomological structure. 3) The Lie bracket is implemented via numerical differentiation (finite differences), which fails to satisfy the Jacobi identity and thus does not form a Lie Algebra. The object is a numerical simulation, not a formal mathematical construction.",
+    "failure_modes": [
+      "IncorrectField",
+      "NumericalApproximation",
+      "AxiomViolation",
+      "FormalismFailure"
+    ],
+    "sync_reason": "compilation_failed",
+    "sync_flag": null
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Assertion",
+    "morphism_type": "MorphismType.Judge",
+    "entropy": 0.6692659515486071,
+    "coherence": 0.9333333333333333,
+    "decidability": 0.33073404845139287,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 0.64696407,
+    "entropy_bits": 1.19615638,
+    "l1_coherence": 3.72440824
+  }
+}

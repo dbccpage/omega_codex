@@ -8,7 +8,7 @@
 **Version:** 1.0.0  
 **License:** Creative Commons Attribution 4.0 International (CC-BY-4.0)  
 **Corpus Root:** [`dag/derivations/`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/tree/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations)  
-**Parent Monograph:** [`dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics.md`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics.md)  
+**Parent Monograph:** [`dag/derivations/10_finite_qm_core/finite_quantum_mechanics.md`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics.md)  
 **Traceability Atlas:** [`dag/derivations/qm_problem_and_proof_atlas.md`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/dag/derivations/qm_problem_and_proof_atlas.md) (`Q01`–`Q65`)  
 
 ---

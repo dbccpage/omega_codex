@@ -1,0 +1,79 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:topological_field_theory:v0.1.0
+title: Topological Field Theory Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: symmetric_monoidal_functor
+  symbol: 'Z: Cob_n → Vect'
+  ascii_symbol: topological_field_theory
+  notation: 'Z: Cob_n → Vect'
+  domain:
+  - 'dimension: positive integer n'
+  - 'source_category: Cob_n (cobordism category)'
+  - 'target_category: Vect or linear ∞-category'
+  - 'functor_data: symmetric monoidal functor Z'
+  codomain:
+    description: 'A functor Z from the cobordism category Cob_n to a linear category (typically Vect_k), respecting symmetric monoidal structure
+
+      '
+requirements:
+  required_structures:
+  - Source category must be a valid cobordism category Cob_n
+  - Target category must be a symmetric monoidal linear category
+  - Z must satisfy functor axioms (composition, identity)
+  - Z must preserve symmetric monoidal structure
+laws:
+- 'Z is a functor: preserves composition and identities'
+- 'Z is symmetric monoidal: Z(M ⊔ N) = Z(M) ⊗ Z(N)'
+- Z(∅) = k (ground field)
+- 'Z(W): Z(∂_- W) → Z(∂_+ W) for cobordism W'
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Content-addressed validators and computation functions
+relationships:
+- urn:math:contract:Category:v1.0.0 serves as Cobordism category and linear category structure
+- urn:math:contract:Functor:v1.0.0 serves as Symmetric monoidal functor structure
+- urn:math:contract:Manifold:v1.0.0 serves as Closed manifolds and cobordisms
+negative_tests:
+- Non-cobordism category must be rejected
+- Non-monoidal target must be rejected
+- Non-functorial Z must be rejected
+- Manifold with wrong dimension must be rejected
+doctrine:
+  summary: A topological field theory (TFT) is a symmetric monoidal functor from a cobordism category to a linear category. TFTs encode topological invariants of manifolds and underlie many physical and mathematical structures.
+  non_role:
+  - Extended TFTs (fully extended) are not covered in v0.1.0
+  - Cobordism hypothesis (Lurie) is not formalized here
+  - Defects and domain walls are not included
+wip:
+- Extended TFTs (fully extended)
+- Cobordism hypothesis (Lurie)
+- Defects and domain walls
+- Higher categorical structure (∞-categories)
+- Relation to state-sum models
+- Current implementation covers basic n-dimensional TFTs
+- Atiyah-Segal axioms are the foundation
+- 2D TFTs correspond to Frobenius algebras
+- Future versions should handle extended TFTs
+- Need to formalize defect lines and domain walls

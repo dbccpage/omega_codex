@@ -1,0 +1,78 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:comparison_residual_handoff:v0.1.0
+title: Comparison Residual Handoff Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: morphism_with_conservation
+  symbol: 'H: R -> R'''
+  ascii_symbol: comparison_residual_handoff
+  notation: 'H: R -> R'''
+  domain:
+  - 'source_residual: residual R = (delta, mu) from a ComparisonEnvelope'
+  - 'source_envelope_id: the ComparisonEnvelope producing the residual'
+  - 'target_context_id: the downstream context receiving the residual'
+  - 'handoff_map: map H transferring R to the target context'
+  - 'conservation_witness: proof that total defect is preserved'
+  codomain:
+    description: 'The carrier consists of a source residual (from a comparison envelope), a target context, the handoff map, and conservation witnesses.
+
+      '
+requirements:
+  required_structures:
+  - The source residual must come from a validated ComparisonEnvelope
+  - Total defect must be preserved or the difference explicitly recorded
+  - All residual components must be present in the handoff
+  - Target context must be valid and capable of receiving the residual
+  - Same inputs always produce the same handoff
+laws:
+- 'The total defect delta is preserved: delta(R'') = delta(R) (or the difference is explicitly accounted for)'
+- No component of the residual is silently dropped
+- If delta = 0 and mu is trivial, the handoff is the identity (no-op)
+- The source residual must come from a valid ComparisonEnvelope
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Residual components serialized in canonical order
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:ComparisonEnvelope:v0.1.0 serves as Provides the comparison envelope producing the residual
+- urn:math:contract:ComparisonDiagram:v0.1.0 serves as Provides the comparison diagram from which defect is computed
+negative_tests:
+- envelope_id does not resolve
+- target_context_id does not resolve
+- Defect is not conserved in the handoff
+- A residual component is silently dropped
+doctrine:
+  summary: A ComparisonResidualHandoff formalizes the transfer of residual data (defects, monodromy, incomplete comparisons) from a comparison envelope to a downstream consumer. When a comparison between objects A and B is not perfect (defect > 0 or monodromy is nontrivial), the residual must be explicitly handed off rather than silently discarded. The handoff structure ensures that the receiving context has full information about what was not resolved by the comparison and can either absorb, propagate, or escalate the residual.
+  non_role:
+  - This contract does not decide how residuals should be resolved
+  - This contract does not emit policy decisions about residual handling
+  - This contract does not handle multi-step residual chains (use iteration)
+  - This contract does not produce certificates
+wip:
+- Should the handoff support partial transfer (handing off only part of the residual)?
+- How to handle chains of handoffs (A -> B -> C) with cumulative defect tracking?
+- Should there be a category of handoffs with composition?
+- The handoff is the key anti-laundering mechanism for comparison defects
+- 'Conservation is the critical invariant: defect cannot be silently lost'
+- Chains of handoffs may require a separate 'handoff composition' contract

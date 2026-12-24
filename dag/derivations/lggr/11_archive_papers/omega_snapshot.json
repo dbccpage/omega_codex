@@ -90,14 +90,14 @@
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/ZeroEquivalence.lean"
         },
         {
-          "path": "code/rust/src/spine/distinction.rs",
+          "path": "code/rust/math/information_theory/distinction.rs",
           "exists": true,
           "git_blob": "4facebc8093e700ad9b7ba22cb74e510872b4d63",
           "sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/code/rust/src/spine/distinction.rs"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
@@ -197,21 +197,21 @@
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/GenerativeHistoryCompression.lean"
         },
         {
-          "path": "code/rust/src/spine/succession/history_compression.rs",
+          "path": "code/rust/math/information_theory/succession/history_compression.rs",
           "exists": true,
           "git_blob": "2794848cecb712d4042ee5624f75ad6e10193126",
           "sha256": "1e776f382c9fd206fa6bfeab2e2e840106cf0a450cce2d881931fe9ad215f476",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/code/rust/src/spine/succession/history_compression.rs"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
         },
         {
-          "path": "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
+          "path": "code/rust/checks/checks_g07/bin/check_admission_replay.rs",
           "exists": true,
           "git_blob": "3dc4ed77778628e935e6d6c7c045ca32ee638ee4",
           "sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
@@ -278,21 +278,21 @@
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/BehavioralQuotient.lean"
         },
         {
-          "path": "code/rust/src/presentation/observers/behavioral.rs",
+          "path": "code/rust/presentation/observers/behavioral.rs",
           "exists": true,
           "git_blob": "c5bea2fd325e3006108dc40197cf42837d26d044",
           "sha256": "7a7c1de16f9be812f49205fbb11ca2950ca08ff006a0c35a0b24871728e29ac9",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/code/rust/src/presentation/observers/behavioral.rs"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
         },
         {
-          "path": "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
+          "path": "code/rust/checks/checks_g07/bin/check_admission_replay.rs",
           "exists": true,
           "git_blob": "3dc4ed77778628e935e6d6c7c045ca32ee638ee4",
           "sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
@@ -341,14 +341,14 @@
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/ObserverDescent.lean"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
         },
         {
-          "path": "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
+          "path": "code/rust/checks/checks_g07/bin/check_admission_replay.rs",
           "exists": true,
           "git_blob": "3dc4ed77778628e935e6d6c7c045ca32ee638ee4",
           "sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
@@ -422,14 +422,14 @@
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/Obstruction.lean"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
         },
         {
-          "path": "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
+          "path": "code/rust/checks/checks_g07/bin/check_admission_replay.rs",
           "exists": true,
           "git_blob": "3dc4ed77778628e935e6d6c7c045ca32ee638ee4",
           "sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
@@ -443,7 +443,7 @@
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/code/rust/checks/checks_g02/tests/test_wdp_layer6_suites.rs"
         },
         {
-          "path": "code/rust/checks/checks_g07/src/bin/check_spanning_forest_phi1.rs",
+          "path": "code/rust/checks/checks_g07/bin/check_spanning_forest_phi1.rs",
           "exists": true,
           "git_blob": "d05371fc904d46ad62de73552bb7b8fc2bdee128",
           "sha256": "c6b24491588fc9351495b9a3f45fc954481f845aedeb2e0778cfc88715234167",
@@ -503,14 +503,14 @@
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/FiniteWindowObstruction.lean"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
         },
         {
-          "path": "code/rust/checks/checks_g07/src/bin/check_admission_replay.rs",
+          "path": "code/rust/checks/checks_g07/bin/check_admission_replay.rs",
           "exists": true,
           "git_blob": "3dc4ed77778628e935e6d6c7c045ca32ee638ee4",
           "sha256": "9badfb2b6e108d3d2052c4e338b32430056bfd5ac74888d321a9081ad7fb373b",
@@ -579,14 +579,14 @@
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/ObserverVisibility.lean"
         },
         {
-          "path": "code/rust/src/spine/information/observer_coverage.rs",
+          "path": "code/rust/math/information_theory/information/observer_coverage.rs",
           "exists": true,
           "git_blob": "f3b8432218bae328f09925317fb67dd46e98fb0d",
           "sha256": "b93d84a77a36a05846a67552079b58ee3ef83a0abcd683cbfa380caeee0493bd",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/code/rust/src/spine/information/observer_coverage.rs"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
@@ -648,14 +648,14 @@
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/UniversalImageDescent.lean"
         },
         {
-          "path": "code/rust/src/presentation/observers/kernels.rs",
+          "path": "code/rust/presentation/observers/kernels.rs",
           "exists": true,
           "git_blob": "bc9eace9f68b9d305cbb0c6cd11a9ab9c6d51052",
           "sha256": "47b8495522f84b18f01269b39dc70085fa35750100b3e3fa99cd3abfc8c982b3",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/code/rust/src/presentation/observers/kernels.rs"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
@@ -726,14 +726,14 @@
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/RepresentativeCalibration.lean"
         },
         {
-          "path": "code/rust/src/spine/information/representative_calibration.rs",
+          "path": "code/rust/math/information_theory/information/representative_calibration.rs",
           "exists": true,
           "git_blob": "9d59b31871d4333bca0a8043ed41af7e12adcb8e",
           "sha256": "7a005bbe42cf1da4d58a395112e95ffd3c31e9154e7506677599e4fa12bba262",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/code/rust/src/spine/information/representative_calibration.rs"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
@@ -799,7 +799,7 @@
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/ToleranceHolonomyBound.lean"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
@@ -855,14 +855,14 @@
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/ObserverCoverage.lean"
         },
         {
-          "path": "code/rust/src/spine/information/observer_coverage.rs",
+          "path": "code/rust/math/information_theory/information/observer_coverage.rs",
           "exists": true,
           "git_blob": "f3b8432218bae328f09925317fb67dd46e98fb0d",
           "sha256": "b93d84a77a36a05846a67552079b58ee3ef83a0abcd683cbfa380caeee0493bd",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/code/rust/src/spine/information/observer_coverage.rs"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
@@ -947,14 +947,14 @@
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/FiberMinimaxAcceptor.lean"
         },
         {
-          "path": "code/rust/src/spine/information/decoder_minimax.rs",
+          "path": "code/rust/math/information_theory/information/decoder_minimax.rs",
           "exists": true,
           "git_blob": "aaefaf75266193ffe26ea0c84332c51c20253c03",
           "sha256": "c3bc366fc8faeebb9e7e5bbdf2f584659fbadf5c999873df46393d0a6ac0d1c3",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/code/rust/src/spine/information/decoder_minimax.rs"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
@@ -1058,7 +1058,7 @@
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/EvaluatorGluingDefect.lean"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
@@ -1116,14 +1116,14 @@
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/CompletionRelativeObstruction.lean"
         },
         {
-          "path": "code/rust/src/presentation/completions/component.rs",
+          "path": "code/rust/presentation/completions/component.rs",
           "exists": true,
           "git_blob": "4558539a22654801552ab8084c806d14f4b92db5",
           "sha256": "5b081e72a0bf8e99ae94406afd7fd0c4b027151f96852c74e4897dcb02ac2054",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/code/rust/src/presentation/completions/component.rs"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
@@ -1197,7 +1197,7 @@
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/CfNegativeMassFixtures.lean"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
@@ -1216,7 +1216,7 @@
     {
       "id": "DER-178",
       "title": "Maps Commuting with Both Coboundaries Fix the Top Zero and Preserve Cocycles and Coboundaries",
-      "statement": "In lean4/FiniteToContinuum/CochainSymmetry.lean (core-only port of atlas/finite_to_continuum/lean4/finite_presentation.lean, whose rational cochain presentation uses Mathlib Q-linear equivalences; linearity and invertibility are used by none of the three legacy statements and are dropped). A Presentation has three cochain levels, a chosen element z0 of the bottom level, a chosen zero z2 of the top level, and maps d0, d1 with d1 (d0 x) = z2 for every x; a Symmetry is a triple of maps commuting with d0 and d1. A symmetry fixes z2, from the commutation laws alone (symmetry_fixes_zero2), maps cocycles to cocycles and coboundaries to coboundaries (symmetry_preserves_cocycles, symmetry_preserves_coboundaries), and every coboundary is a cocycle (coboundary_is_cocycle). For any map D on a type with a point z and a map P fixing z and commuting with D, P maps the kernel of D into itself (difference_symmetry_preserves_kernel, as in the legacy file). Fixtures on the triangle with Int cochains: the reflection fixing one vertex is a symmetry and, by symmetry_preserves_cocycles, keeps the cocycle (1, 2, 3) a cocycle (reflection_preserves_a_cocycle); a map that does not commute with d1 sends it to a non-cocycle (noncommuting_map_breaks_cocycle). Admissions: S0_lean_core_host. As in the source, these are model statements about a supplied presentation; OPEN, not carried: which presentations and symmetries a witnessed difference supplies.",
+      "statement": "In ../../../../fm/lean/Math/FiniteToContinuum/CochainSymmetry.lean (core-only port of atlas/finite_to_continuum/lean4/finite_presentation.lean, whose rational cochain presentation uses Mathlib Q-linear equivalences; linearity and invertibility are used by none of the three legacy statements and are dropped). A Presentation has three cochain levels, a chosen element z0 of the bottom level, a chosen zero z2 of the top level, and maps d0, d1 with d1 (d0 x) = z2 for every x; a Symmetry is a triple of maps commuting with d0 and d1. A symmetry fixes z2, from the commutation laws alone (symmetry_fixes_zero2), maps cocycles to cocycles and coboundaries to coboundaries (symmetry_preserves_cocycles, symmetry_preserves_coboundaries), and every coboundary is a cocycle (coboundary_is_cocycle). For any map D on a type with a point z and a map P fixing z and commuting with D, P maps the kernel of D into itself (difference_symmetry_preserves_kernel, as in the legacy file). Fixtures on the triangle with Int cochains: the reflection fixing one vertex is a symmetry and, by symmetry_preserves_cocycles, keeps the cocycle (1, 2, 3) a cocycle (reflection_preserves_a_cocycle); a map that does not commute with d1 sends it to a non-cocycle (noncommuting_map_breaks_cocycle). Admissions: S0_lean_core_host. As in the source, these are model statements about a supplied presentation; OPEN, not carried: which presentations and symmetries a witnessed difference supplies.",
       "reported_bucket": "DERIVED",
       "reported_status": "LEAN4_AND_RUST_VERIFIED",
       "lean_theorems": [
@@ -1231,14 +1231,14 @@
       "derivation_paths": [],
       "artifacts": [
         {
-          "path": "lean4/FiniteToContinuum/CochainSymmetry.lean",
+          "path": "../../../../fm/lean/Math/FiniteToContinuum/CochainSymmetry.lean",
           "exists": true,
           "git_blob": "8a56e3061c590f8032a2f12cbcfc689020a126b8",
           "sha256": "f093dee13f4a0393024d5d47a05e83a172043b396370137f302ed9116b1f85bf",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/FiniteToContinuum/CochainSymmetry.lean"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
@@ -1257,7 +1257,7 @@
     {
       "id": "DER-189",
       "title": "Authorization Boundary: Report Factorization, Closed Two-Sided Verdicts and Finite Extensions",
-      "statement": "In lean4/Computation/AuthorizationBoundary.lean (core-only reconstruction of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d:fm/lean/Authorization/AuthIncompleteness/Core.lean, Terminal.lean, Externality.lean, PDModels.lean, PDBridge.lean, and atlas 090_computation_complexity_pvnp/computation_proofs.md sections 3.0, 3.2, 3.3 items 1 and 2, 3.4 item 2; layer structural obstruction with finite fixtures, no physical, organizational or LLM reading): a decision reading only a report is totally correct only if validity is constant on report fibers (total_authorization_requires_adequacy), so one fiber with two validity values blocks every report-only decision (split_fiber_blocks_total_authorization), while the identity report decides every validity (identity_report_decides, by definition); the one-bit packet with the receipt into Unit is blocked (self_receipt_blocks_authorization) and the complete receipt decides (complete_receipt_decides_toy_contract, by definition, since the receipt is the validity bit). For a terminalizer into authorized, rejected, unresolved, the acceptance bit (true exactly at authorized, acceptance_bit_true_iff) decides validity iff the terminalizer is acceptance-sound and acceptance-complete (acceptance_bit_decides_iff); a rejection-sound closed terminalizer is acceptance-complete (closed_two_sided_terminalization_is_acceptance_complete); hence under the supplied premise NoTotalDecider allowed valid and allowed (acceptanceBit t), t is not both sound and complete (no_total_decider_blocks_sound_complete_authorization) and not acceptance-sound, rejection-sound and closed (no_total_decider_blocks_closed_two_sided_terminalization); each of the five hypotheses is needed, by countermodels on Bool with the class of all deciders, the empty class, or the class holding only the bit of a constant terminalizer (closed_two_sided_needs_no_decider, _allowed_bit, _acceptance_sound, _rejection_sound, _closed), and likewise each of the four hypotheses of the sound-and-complete theorem (sound_complete_needs_no_decider, _allowed_bit, _acceptance_sound, _acceptance_complete) and each of the two of the acceptance-completeness theorem, by reject-all and leave-all-unresolved (acceptance_complete_needs_rejection_sound, _closed); on Bool with validity the bit, true to authorized and false to rejected has all four properties (finite_closed_terminalizer_remains_possible). By definition, report-only authorization of a presentation does not depend on its site labels, because CanAuthorize does not read the site fields (can_authorize_site_independent, Iff.rfl); hence, again by definition as far as the sites go, all four corners hold: same site and complete report authorizes, distinct sites and collapsed report does not, distinct sites and complete report authorizes, same site and collapsed report does not (physical_separation_neither_needed_nor_sufficient_for_toy_authorization, site_relation_irrelevant_all_corners); the only content is the report adequacy of the complete report and the split fiber of the collapsed one. Over the Bool primitive the identity and rejecting extensions differ in validity and terminal value at the same point (primitive_interface_has_distinct_authorization_extensions, extensions_differ; fixture evaluation: the extensions read only the carrier type of the primitive, not mark or zero, so this is not a fact about difference structure). Over the zero-equivalence kernel of DER-05 a decision reading only the residual class exists iff validity is constant on ZeroRel classes (pd_quotient_decision_exists_iff; its if direction holds by definition via Quotient.lift), and the collapse kernel on Bool blocks it (collapse_pd_blocks_report_only_authorization). Differences from the source: Decides and NoTotalDecider restated locally (the transport theorems of GlobalLift.lean are C06); PDBridge carried over OmegaCodex.ZeroEquivalence.Kernel instead of its TFQM import Core (lean4/Core.lean, present at the pin and core-only; ProjectionFiber.J011 is defined in PDBridge.lean itself), whose PrimitiveDifference has the same five fields, so the carried statements and the legacy ones are definitionally interchangeable; the converse of the acceptance-bit theorem, the identity-report theorem, site independence with the two missing corners, the eleven necessity countermodels, extensions_differ and the quotient iff are new; fixture evaluations are kept and marked. Admissions: Lean core host, Bool verdicts, the decision class and the no-decider premise as supplied inputs (no Rice or halting theorem), the declared fixtures, ZeroEquivalence.Kernel. No minimum is claimed.",
+      "statement": "In ../../../../fm/lean/Math/Computation/AuthorizationBoundary.lean (core-only reconstruction of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d:fm/lean/Authorization/AuthIncompleteness/Core.lean, Terminal.lean, Externality.lean, PDModels.lean, PDBridge.lean, and atlas 090_computation_complexity_pvnp/computation_proofs.md sections 3.0, 3.2, 3.3 items 1 and 2, 3.4 item 2; layer structural obstruction with finite fixtures, no physical, organizational or LLM reading): a decision reading only a report is totally correct only if validity is constant on report fibers (total_authorization_requires_adequacy), so one fiber with two validity values blocks every report-only decision (split_fiber_blocks_total_authorization), while the identity report decides every validity (identity_report_decides, by definition); the one-bit packet with the receipt into Unit is blocked (self_receipt_blocks_authorization) and the complete receipt decides (complete_receipt_decides_toy_contract, by definition, since the receipt is the validity bit). For a terminalizer into authorized, rejected, unresolved, the acceptance bit (true exactly at authorized, acceptance_bit_true_iff) decides validity iff the terminalizer is acceptance-sound and acceptance-complete (acceptance_bit_decides_iff); a rejection-sound closed terminalizer is acceptance-complete (closed_two_sided_terminalization_is_acceptance_complete); hence under the supplied premise NoTotalDecider allowed valid and allowed (acceptanceBit t), t is not both sound and complete (no_total_decider_blocks_sound_complete_authorization) and not acceptance-sound, rejection-sound and closed (no_total_decider_blocks_closed_two_sided_terminalization); each of the five hypotheses is needed, by countermodels on Bool with the class of all deciders, the empty class, or the class holding only the bit of a constant terminalizer (closed_two_sided_needs_no_decider, _allowed_bit, _acceptance_sound, _rejection_sound, _closed), and likewise each of the four hypotheses of the sound-and-complete theorem (sound_complete_needs_no_decider, _allowed_bit, _acceptance_sound, _acceptance_complete) and each of the two of the acceptance-completeness theorem, by reject-all and leave-all-unresolved (acceptance_complete_needs_rejection_sound, _closed); on Bool with validity the bit, true to authorized and false to rejected has all four properties (finite_closed_terminalizer_remains_possible). By definition, report-only authorization of a presentation does not depend on its site labels, because CanAuthorize does not read the site fields (can_authorize_site_independent, Iff.rfl); hence, again by definition as far as the sites go, all four corners hold: same site and complete report authorizes, distinct sites and collapsed report does not, distinct sites and complete report authorizes, same site and collapsed report does not (physical_separation_neither_needed_nor_sufficient_for_toy_authorization, site_relation_irrelevant_all_corners); the only content is the report adequacy of the complete report and the split fiber of the collapsed one. Over the Bool primitive the identity and rejecting extensions differ in validity and terminal value at the same point (primitive_interface_has_distinct_authorization_extensions, extensions_differ; fixture evaluation: the extensions read only the carrier type of the primitive, not mark or zero, so this is not a fact about difference structure). Over the zero-equivalence kernel of DER-05 a decision reading only the residual class exists iff validity is constant on ZeroRel classes (pd_quotient_decision_exists_iff; its if direction holds by definition via Quotient.lift), and the collapse kernel on Bool blocks it (collapse_pd_blocks_report_only_authorization). Differences from the source: Decides and NoTotalDecider restated locally (the transport theorems of GlobalLift.lean are C06); PDBridge carried over OmegaCodex.ZeroEquivalence.Kernel instead of its TFQM import Core (lean4/Core.lean, present at the pin and core-only; ProjectionFiber.J011 is defined in PDBridge.lean itself), whose PrimitiveDifference has the same five fields, so the carried statements and the legacy ones are definitionally interchangeable; the converse of the acceptance-bit theorem, the identity-report theorem, site independence with the two missing corners, the eleven necessity countermodels, extensions_differ and the quotient iff are new; fixture evaluations are kept and marked. Admissions: Lean core host, Bool verdicts, the decision class and the no-decider premise as supplied inputs (no Rice or halting theorem), the declared fixtures, ZeroEquivalence.Kernel. No minimum is claimed.",
       "reported_bucket": "DERIVED",
       "reported_status": "LEAN4_AND_RUST_VERIFIED",
       "lean_theorems": [
@@ -1315,18 +1315,18 @@
         "collapse_pd_blocks_report_only_authorization"
       ],
       "derivation_paths": [
-        "dag/derivations/07_computation/der_189_authorization_boundary.md"
+        "dag/derivations/29_computation/der_189_authorization_boundary.md"
       ],
       "artifacts": [
         {
-          "path": "lean4/Computation/AuthorizationBoundary.lean",
+          "path": "../../../../fm/lean/Math/Computation/AuthorizationBoundary.lean",
           "exists": true,
           "git_blob": "30ed0378d7287fb6e01adbcbca5dcfb96e878dcb",
           "sha256": "1e3d30e36cc9b750ec31e77ef39daef363873b49ea41f995ce20a203e071a767",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/Computation/AuthorizationBoundary.lean"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
@@ -1340,7 +1340,7 @@
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/code/rust/checks/checks_g10/tests/test_authorization_boundary_mutations.rs"
         },
         {
-          "path": "dag/derivations/07_computation/der_189_authorization_boundary.md",
+          "path": "dag/derivations/29_computation/der_189_authorization_boundary.md",
           "exists": true,
           "git_blob": "c1daecb9acfb7c3ffd6ae45a6c9abef030ef6a2b",
           "sha256": "9864ba4497f068481d2d636596ac515951961251af87da80e6cbcf26da2a3566",
@@ -1352,7 +1352,7 @@
     {
       "id": "DER-190",
       "title": "Authorization Machines: Direct Machine Halt, Token Code Round Trip, Tape-Control Reports and Replay Binding",
-      "statement": "In lean4/Computation/AuthorizationMachines.lean (core-only reconstruction of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d:fm/lean/Authorization/AuthIncompleteness/DirectTM.lean, TokenCode.lean, TapeControl.lean, TapeTransition.lean, Replay.lean, and atlas 090_computation_complexity_pvnp/computation_proofs.md sections 3.3 items 3 and 4, 3.4 items 1, 3 and 4, 3.5; layer operational specification with finite structural obstructions; no Turing completeness, no fixed interpreter, no halting, Rice or P versus NP statement): for a direct machine with a halt state, a left-biased finite rule list and a total tape Int -> {blank, marked}, one step returns halted iff the configuration state is the halt state (step_halted_iff_declared_halt), and then the fuel-bounded evaluator returns halted at every fuel (execute_halted_of_declared_halt); fixtures write a mark, get stuck with no rule, and exhaust fuel; a halted result gets true from acceptHalted and false from leaveAllOpen (syntactic_halt_does_not_select_direct_machine_policy). With a machine encoded as its halt-state token followed by one five-token frame per rule, decoding inverts encoding on symbols, moves, rule lists and machines (decodeRules_encodeRules, decodeMachine_encodeMachine), so the encoder is injective and has length 5 * rules + 1 (encodeMachine_injective, encodeMachine_length), and the decoder rejects [], [0,0,0,1], [0,0,2,1,0,0] and [0,0,0,1,0,3] (four fixture evaluations). In the tape-control model the control-only report and the always-unread report each take one value on two halting presentations that the content contract separates, so neither decides it (same_halt_control_blocks_control_only_decider, unread_report_blocks_content_decider), while the reading observer does on halting presentations (read_report_decides_content_on_halt); the same read token gets opposite verdicts from two adapters and halt gets opposite values from two policies (fixture evaluations). On the four-configuration table every successor is accepted by the clean-terminal contract, so it is preserved (transition_preserves_clean_terminal_contract), the marked-cell contract is not (transition_does_not_preserve_marked_cell_contract, running marked to running blank), the identity report is adequate for it and the control report is not since halted blank and halted marked both report stay (full_configuration_report_adequate_for_marked_cell_contract, control_report_not_adequate_for_marked_cell_contract, shared_stay_control_blocks_control_only_contract_decider). In the finite replay model a replayed status implies the observed submission equals the bound one (replayed_status_requires_bound_submission), a receipt issued for a submission replays it for every root (issued_receipt_replays_own_submission), verification ignores the self-pass field for every root and submission (verify_ignores_selfPass), substitution fixtures are binding-rejected, and a verified result gets authorized or open from the two policies (terminal_policy_is_not_selected_by_verification). Replay equality is structural, not a digest. Differences from the source: simp replaced by case analysis, rfl or noConfusion, except four simp only calls; full_configuration_report_admits_marked_cell_decider is changed to read through the report (the legacy statement did not mention it) and holds by definition, the report being the identity; blank_symbol_is_not_option_absence is carried but is Option constructor disjointness with no model content; encodeMachine_injective, encodeMachine_length, read_report_decides_content_on_halt, verify_ignores_selfPass and issued_receipt_replays_own_submission are new; fixture evaluations kept and marked. Admissions: Lean core host, Nat tokens, Int heads, total tapes, left-biased lookup, the fuel bound, the declared fixtures. No minimum is claimed.",
+      "statement": "In ../../../../fm/lean/Math/Computation/AuthorizationMachines.lean (core-only reconstruction of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d:fm/lean/Authorization/AuthIncompleteness/DirectTM.lean, TokenCode.lean, TapeControl.lean, TapeTransition.lean, Replay.lean, and atlas 090_computation_complexity_pvnp/computation_proofs.md sections 3.3 items 3 and 4, 3.4 items 1, 3 and 4, 3.5; layer operational specification with finite structural obstructions; no Turing completeness, no fixed interpreter, no halting, Rice or P versus NP statement): for a direct machine with a halt state, a left-biased finite rule list and a total tape Int -> {blank, marked}, one step returns halted iff the configuration state is the halt state (step_halted_iff_declared_halt), and then the fuel-bounded evaluator returns halted at every fuel (execute_halted_of_declared_halt); fixtures write a mark, get stuck with no rule, and exhaust fuel; a halted result gets true from acceptHalted and false from leaveAllOpen (syntactic_halt_does_not_select_direct_machine_policy). With a machine encoded as its halt-state token followed by one five-token frame per rule, decoding inverts encoding on symbols, moves, rule lists and machines (decodeRules_encodeRules, decodeMachine_encodeMachine), so the encoder is injective and has length 5 * rules + 1 (encodeMachine_injective, encodeMachine_length), and the decoder rejects [], [0,0,0,1], [0,0,2,1,0,0] and [0,0,0,1,0,3] (four fixture evaluations). In the tape-control model the control-only report and the always-unread report each take one value on two halting presentations that the content contract separates, so neither decides it (same_halt_control_blocks_control_only_decider, unread_report_blocks_content_decider), while the reading observer does on halting presentations (read_report_decides_content_on_halt); the same read token gets opposite verdicts from two adapters and halt gets opposite values from two policies (fixture evaluations). On the four-configuration table every successor is accepted by the clean-terminal contract, so it is preserved (transition_preserves_clean_terminal_contract), the marked-cell contract is not (transition_does_not_preserve_marked_cell_contract, running marked to running blank), the identity report is adequate for it and the control report is not since halted blank and halted marked both report stay (full_configuration_report_adequate_for_marked_cell_contract, control_report_not_adequate_for_marked_cell_contract, shared_stay_control_blocks_control_only_contract_decider). In the finite replay model a replayed status implies the observed submission equals the bound one (replayed_status_requires_bound_submission), a receipt issued for a submission replays it for every root (issued_receipt_replays_own_submission), verification ignores the self-pass field for every root and submission (verify_ignores_selfPass), substitution fixtures are binding-rejected, and a verified result gets authorized or open from the two policies (terminal_policy_is_not_selected_by_verification). Replay equality is structural, not a digest. Differences from the source: simp replaced by case analysis, rfl or noConfusion, except four simp only calls; full_configuration_report_admits_marked_cell_decider is changed to read through the report (the legacy statement did not mention it) and holds by definition, the report being the identity; blank_symbol_is_not_option_absence is carried but is Option constructor disjointness with no model content; encodeMachine_injective, encodeMachine_length, read_report_decides_content_on_halt, verify_ignores_selfPass and issued_receipt_replays_own_submission are new; fixture evaluations kept and marked. Admissions: Lean core host, Nat tokens, Int heads, total tapes, left-biased lookup, the fuel bound, the declared fixtures. No minimum is claimed.",
       "reported_bucket": "DERIVED",
       "reported_status": "LEAN4_AND_RUST_VERIFIED",
       "lean_theorems": [
@@ -1409,18 +1409,18 @@
         "issued_receipt_replays_own_submission"
       ],
       "derivation_paths": [
-        "dag/derivations/07_computation/der_190_authorization_machines.md"
+        "dag/derivations/29_computation/der_190_authorization_machines.md"
       ],
       "artifacts": [
         {
-          "path": "lean4/Computation/AuthorizationMachines.lean",
+          "path": "../../../../fm/lean/Math/Computation/AuthorizationMachines.lean",
           "exists": true,
           "git_blob": "dd2a3a4fda1e032f682e1888ae102082eadf6b6c",
           "sha256": "d65770c8acab2e78a13a8958cd0558b419205530d054720524f9758a39ddb1be",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/Computation/AuthorizationMachines.lean"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
@@ -1434,7 +1434,7 @@
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/code/rust/checks/checks_g10/tests/test_authorization_machines_mutations.rs"
         },
         {
-          "path": "dag/derivations/07_computation/der_190_authorization_machines.md",
+          "path": "dag/derivations/29_computation/der_190_authorization_machines.md",
           "exists": true,
           "git_blob": "4bf5817cbbf5f89f75b745503f5be40843115092",
           "sha256": "592f9f53c6cf7fbfc23dd8e5f7f6fd6588b739b846a80a779a00b124aa139327",
@@ -1531,7 +1531,7 @@
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/ChshRepairFloor.lean"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
@@ -1650,7 +1650,7 @@
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/ContextualFractionCertificates.lean"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
@@ -1717,14 +1717,14 @@
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/PrefixEndpointAdmissibility.lean"
         },
         {
-          "path": "code/rust/src/spine/succession/prefix_endpoint.rs",
+          "path": "code/rust/math/information_theory/succession/prefix_endpoint.rs",
           "exists": true,
           "git_blob": "1e1570e458c519adb96bf1fec41f811164a5e663",
           "sha256": "da647e27b38df8937d1187e8e6b33783b057f6dd2c7fa92e68ac91ada52342fa",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/code/rust/src/spine/succession/prefix_endpoint.rs"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
@@ -1813,7 +1813,7 @@
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/MinkowskiRepair.lean"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
@@ -1899,14 +1899,14 @@
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/AdjointProbing.lean"
         },
         {
-          "path": "code/rust/src/spine/information/adjoint_probing.rs",
+          "path": "code/rust/math/information_theory/information/adjoint_probing.rs",
           "exists": true,
           "git_blob": "9318bb48c2ba3380da3ad9805873d9d55c6818bf",
           "sha256": "b6f5cc05b3fd405465ed1d85af35fb3bb2269622fed364e9af3ac2937f036750",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/code/rust/src/spine/information/adjoint_probing.rs"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
@@ -2009,7 +2009,7 @@
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/DetectorCarrierCollapse.lean"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
@@ -2088,7 +2088,7 @@
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/ForcedSignSlackness.lean"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
@@ -2161,14 +2161,14 @@
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/DecoderMinimax.lean"
         },
         {
-          "path": "code/rust/src/spine/information/decoder_minimax.rs",
+          "path": "code/rust/math/information_theory/information/decoder_minimax.rs",
           "exists": true,
           "git_blob": "aaefaf75266193ffe26ea0c84332c51c20253c03",
           "sha256": "c3bc366fc8faeebb9e7e5bbdf2f584659fbadf5c999873df46393d0a6ac0d1c3",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/code/rust/src/spine/information/decoder_minimax.rs"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
@@ -2240,7 +2240,7 @@
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/WdpBatch6.lean"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
@@ -2305,7 +2305,7 @@
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/WdpBatch6.lean"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
@@ -2351,14 +2351,14 @@
       ],
       "artifacts": [
         {
-          "path": "lean4/ProjectionObstruction/Factorization/EvalAuthFactor.lean",
+          "path": "../../../../fm/lean/Math/ProjectionObstruction/Factorization/EvalAuthFactor.lean",
           "exists": true,
           "git_blob": "50759142621243cdc3a8dad7b5b7e69c230e8460",
           "sha256": "8e2af0af5ad207e6b51dc041c6a92543a3a5e8ddea3082ace234c14e150586bf",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/ProjectionObstruction/Factorization/EvalAuthFactor.lean"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
@@ -2431,14 +2431,14 @@
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/PathAction.lean"
         },
         {
-          "path": "code/rust/src/spine/succession/path_action.rs",
+          "path": "code/rust/math/information_theory/succession/path_action.rs",
           "exists": true,
           "git_blob": "666516a93548ad6d5056c3e955cdc942c2ac190e",
           "sha256": "f60a6090f7301efdeefc4d1c8e5ebebd1a0915cb1836bac620d20739c4e6e3a8",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/code/rust/src/spine/succession/path_action.rs"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
@@ -2510,14 +2510,14 @@
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/lean4/WitnessedDifference/PathSum.lean"
         },
         {
-          "path": "code/rust/src/spine/succession/path_sum.rs",
+          "path": "code/rust/math/information_theory/succession/path_sum.rs",
           "exists": true,
           "git_blob": "2141b1ebef75f6c7163574d8a601da18161b763f",
           "sha256": "8c33ce4da15d145915c002e976f705a700c70600b32f1590cda515e727e7fea8",
           "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/code/rust/src/spine/succession/path_sum.rs"
         },
         {
-          "path": "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "path": "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "exists": true,
           "git_blob": "8a5bd8af7025f4d824c2366675fe57e9e33cf9ea",
           "sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
@@ -2584,12 +2584,12 @@
           "lean_theorems": [],
           "rust_checks": [],
           "doc_refs": [
-            "docs/wdp_action_continuum_owed.md"
+            "../../06_wdp/notes/wdp_action_continuum_owed.md"
           ]
         }
       },
       "new_obligation_doc": {
-        "path": "docs/wdp_action_continuum_owed.md",
+        "path": "../../06_wdp/notes/wdp_action_continuum_owed.md",
         "sha256": "9c27f683392bffc747475cbd5d9759017abc122bd10dab9daed9b304b9ddd665",
         "url": "https://github.com/dbccpage/omega_codex/blob/53b5e882f67eac35121c11d5d64a1ed52d9f3694/docs/wdp_action_continuum_owed.md"
       }

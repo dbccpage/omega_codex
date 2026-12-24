@@ -4,7 +4,7 @@
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** OWE-54 is the historical obligation extended on its stated terms by the Lean module. This note records the finite census. It does not replace `output_initial`, `count_cons`, `output_length`, `step_size`, `clock_sound`, or `binary_size_law`. It does not claim every machine. It does not close DER-16223.
 - **Counterexamples / Excluded Scope** countermodel: a second state. obstructs: reading the census as every machine. countermodel: a word of length 3. obstructs: reading every input length as a row. countermodel: a budget of 4. obstructs: reading every budget as a row. countermodel: a program that writes blank. obstructs: reading every statement on a cell as a row. countermodel: the sequencing composition DER-16223. obstructs: reading the census as that composition.
-- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/Math/Computation/BinaryTMClock.lean) · [step](../../../fm/lean/Math/Computation/TuringRewriting.lean) · [Rust census](../../../code/rust/src/spine/succession/binary_tm_clock.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/BinaryTMClock.json)
+- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/Math/Computation/BinaryTMClock.lean) · [step](../../../fm/lean/Math/Computation/TuringRewriting.lean) · [Rust census](../../../code/rust/math/information_theory/succession/binary_tm_clock.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/BinaryTMClock.json)
 
 ## Census
 
@@ -54,11 +54,11 @@ The receipt `BinaryTMClock.json` records Lean 4.33.0. It allows `propext` and `Q
 
 ## Atlas summary
 
-Source: [der_16212_binary_tm_clock.md](../../../atlas/der_16212_binary_tm_clock.md).
+Source: [der_16212_binary_tm_clock.md](atlas_summaries/der_16212_binary_tm_clock.md).
 
 The Lean module `Computation.BinaryTMClock` is unchanged. A cell is blank, zero, or one. There is one state. `initial` places that state on a blank head with the input word as occupied cells to the right. `output` drops blanks. `clock` returns a halted configuration and the number of transitions taken, or nothing when a transition is still enabled at the budget. `clock_sound` says that count is at most the budget, the result has no step, and the output length is at most the input length plus the count. `binary_size_law` is that bound on the initial word. The receipt allows only `propext` and `Quot.sound`. The separate composition result stays DER-16223. This census does not close it and does not claim every machine.
 
-The Rust census is `code/rust/src/spine/succession/binary_tm_clock.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`. Cells are `Option<bool>`. Counts and budgets stay integers. No floating value is formed. The step is the `TuringRewriting.step` recurrence. The older symbol-`0` step is a different tape and a different start cell, so it is not reused.
+The Rust census is `code/rust/math/information_theory/succession/binary_tm_clock.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`. Cells are `Option<bool>`. Counts and budgets stay integers. No floating value is formed. The step is the `TuringRewriting.step` recurrence. The older symbol-`0` step is a different tape and a different start cell, so it is not reused.
 
 - Task: check the initial readout and the clock bounds. Comparison class: one state; every program on the three cells none, some false, and some true, each cell either halting or writing false or writing true or moving left or right. That is \(5^{3}=125\) programs. Input words have length \(0\) through \(2\), so \(1+2+4=7\) words. Budgets run from \(0\) through \(3\). The class has \(125\cdot 7\cdot 4=3500\) rows. Cost: on a row that returns a configuration and a count \(k\), compare \(k\) with the budget and compare the output length with the input length plus \(k\). A word of length \(3\) is not a row. A budget of \(4\) is not a row. A program that writes blank is not a row. A second state is not a row.
 

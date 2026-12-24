@@ -18,7 +18,7 @@ parents:
   - "TFQ-0664"
 children: []
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g08/tests/test_sink_totalised_dynamics_mutations.rs"
 ledger_rows:
   - "N14"

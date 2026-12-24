@@ -1,7 +1,7 @@
 [
   {
     "identity": "equation-coefficient-budget",
-    "source": "checker_support/integer_quadratic_equation.py",
+    "source": "../checker_support/integer_quadratic_equation.py",
     "before": "if admitted.bit_length() > 4096:",
     "after": "if admitted.bit_length() > 4097:",
     "tests": [
@@ -10,7 +10,7 @@
   },
   {
     "identity": "equation-inclusive-budget",
-    "source": "checker_support/integer_quadratic_equation.py",
+    "source": "../checker_support/integer_quadratic_equation.py",
     "before": "if admitted.bit_length() > 4096:",
     "after": "if admitted.bit_length() >= 4096:",
     "tests": [
@@ -19,7 +19,7 @@
   },
   {
     "identity": "equation-integer-types",
-    "source": "checker_support/integer_quadratic_equation.py",
+    "source": "../checker_support/integer_quadratic_equation.py",
     "before": "admitted = integer(value, 'polynomial integer')",
     "after": "admitted = int(value)",
     "tests": [
@@ -29,7 +29,7 @@
   },
   {
     "identity": "equation-zero-polynomial",
-    "source": "checker_support/integer_quadratic_equation.py",
+    "source": "../checker_support/integer_quadratic_equation.py",
     "before": "if a == b == c == 0:",
     "after": "if False:",
     "tests": [
@@ -38,7 +38,7 @@
   },
   {
     "identity": "equation-coefficient-swap",
-    "source": "checker_support/integer_quadratic_equation.py",
+    "source": "../checker_support/integer_quadratic_equation.py",
     "before": "'linear', b",
     "after": "'linear', c",
     "tests": [
@@ -47,7 +47,7 @@
   },
   {
     "identity": "equation-negative-square",
-    "source": "checker_support/integer_quadratic_equation.py",
+    "source": "../checker_support/integer_quadratic_equation.py",
     "before": "if number < 0:\n        return None",
     "after": "if number < 0:\n        return 0",
     "tests": [
@@ -56,7 +56,7 @@
   },
   {
     "identity": "equation-square-floor",
-    "source": "checker_support/integer_quadratic_equation.py",
+    "source": "../checker_support/integer_quadratic_equation.py",
     "before": "return root if root*root == number else None",
     "after": "return root",
     "tests": [
@@ -65,7 +65,7 @@
   },
   {
     "identity": "equation-zero-square",
-    "source": "checker_support/integer_quadratic_equation.py",
+    "source": "../checker_support/integer_quadratic_equation.py",
     "before": "if number < 0:",
     "after": "if number <= 0:",
     "tests": [
@@ -74,7 +74,7 @@
   },
   {
     "identity": "equation-horner-linear",
-    "source": "checker_support/integer_quadratic_equation.py",
+    "source": "../checker_support/integer_quadratic_equation.py",
     "before": "+self.linear, 'Horner prefix'",
     "after": "-self.linear, 'Horner prefix'",
     "tests": [
@@ -83,7 +83,7 @@
   },
   {
     "identity": "equation-horner-constant",
-    "source": "checker_support/integer_quadratic_equation.py",
+    "source": "../checker_support/integer_quadratic_equation.py",
     "before": "+self.constant, 'polynomial value'",
     "after": "-self.constant, 'polynomial value'",
     "tests": [
@@ -92,7 +92,7 @@
   },
   {
     "identity": "equation-horner-input",
-    "source": "checker_support/integer_quadratic_equation.py",
+    "source": "../checker_support/integer_quadratic_equation.py",
     "before": "x = rational(value, 'polynomial argument')",
     "after": "x = Q(value)",
     "tests": [
@@ -102,7 +102,7 @@
   },
   {
     "identity": "equation-horner-prefix",
-    "source": "checker_support/integer_quadratic_equation.py",
+    "source": "../checker_support/integer_quadratic_equation.py",
     "before": "rational(rational(self.quadratic*x, 'Horner product')+self.linear, 'Horner prefix')",
     "after": "rational(self.quadratic*x, 'Horner product')+self.linear",
     "tests": [
@@ -112,7 +112,7 @@
   },
   {
     "identity": "equation-homogeneous-cross",
-    "source": "checker_support/integer_quadratic_equation.py",
+    "source": "../checker_support/integer_quadratic_equation.py",
     "before": "_integer(x*y)",
     "after": "_integer(x*x)",
     "tests": [
@@ -121,7 +121,7 @@
   },
   {
     "identity": "equation-homogeneous-constant",
-    "source": "checker_support/integer_quadratic_equation.py",
+    "source": "../checker_support/integer_quadratic_equation.py",
     "before": "_integer(self.constant*square_y)",
     "after": "_integer(self.constant*square_x)",
     "tests": [
@@ -130,7 +130,7 @@
   },
   {
     "identity": "equation-homogeneous-prefix",
-    "source": "checker_support/integer_quadratic_equation.py",
+    "source": "../checker_support/integer_quadratic_equation.py",
     "before": "_integer(_integer(terms[0]+terms[1])+terms[2])",
     "after": "_integer(terms[0]+terms[1])+terms[2]",
     "tests": [
@@ -140,7 +140,7 @@
   },
   {
     "identity": "equation-discriminant-sign",
-    "source": "checker_support/integer_quadratic_equation.py",
+    "source": "../checker_support/integer_quadratic_equation.py",
     "before": "return _integer(square-product)",
     "after": "return _integer(square+product)",
     "tests": [
@@ -149,7 +149,7 @@
   },
   {
     "identity": "equation-discriminant-factor",
-    "source": "checker_support/integer_quadratic_equation.py",
+    "source": "../checker_support/integer_quadratic_equation.py",
     "before": "_integer(4*self.quadratic)",
     "after": "_integer(2*self.quadratic)",
     "tests": [
@@ -158,7 +158,7 @@
   },
   {
     "identity": "equation-discriminant-square",
-    "source": "checker_support/integer_quadratic_equation.py",
+    "source": "../checker_support/integer_quadratic_equation.py",
     "before": "square = _integer(self.linear*self.linear)",
     "after": "square = self.linear*self.linear",
     "tests": [
@@ -167,7 +167,7 @@
   },
   {
     "identity": "equation-discriminant-prefix",
-    "source": "checker_support/integer_quadratic_equation.py",
+    "source": "../checker_support/integer_quadratic_equation.py",
     "before": "return _integer(square-product)",
     "after": "return square-product",
     "tests": [
@@ -176,7 +176,7 @@
   },
   {
     "identity": "equation-linear-sign",
-    "source": "checker_support/integer_quadratic_equation.py",
+    "source": "../checker_support/integer_quadratic_equation.py",
     "before": "Q(-self.constant, self.linear)",
     "after": "Q(self.constant, self.linear)",
     "tests": [
@@ -185,7 +185,7 @@
   },
   {
     "identity": "equation-constant-root",
-    "source": "checker_support/integer_quadratic_equation.py",
+    "source": "../checker_support/integer_quadratic_equation.py",
     "before": "if self.linear == 0:\n                return ()",
     "after": "if self.linear == 0:\n                return (Q(0),)",
     "tests": [
@@ -194,7 +194,7 @@
   },
   {
     "identity": "equation-root-denominator",
-    "source": "checker_support/integer_quadratic_equation.py",
+    "source": "../checker_support/integer_quadratic_equation.py",
     "before": "denominator = _integer(2*self.quadratic)",
     "after": "denominator = _integer(self.quadratic)",
     "tests": [
@@ -203,7 +203,7 @@
   },
   {
     "identity": "equation-root-signs",
-    "source": "checker_support/integer_quadratic_equation.py",
+    "source": "../checker_support/integer_quadratic_equation.py",
     "before": "for sign in (-1, 1)",
     "after": "for sign in (1,)",
     "tests": [
@@ -212,7 +212,7 @@
   },
   {
     "identity": "equation-root-b-sign",
-    "source": "checker_support/integer_quadratic_equation.py",
+    "source": "../checker_support/integer_quadratic_equation.py",
     "before": "-self.linear+sign*square_root",
     "after": "self.linear+sign*square_root",
     "tests": [
@@ -221,7 +221,7 @@
   },
   {
     "identity": "equation-root-replay",
-    "source": "checker_support/integer_quadratic_equation.py",
+    "source": "../checker_support/integer_quadratic_equation.py",
     "before": "require(all(self._evaluate(root) == 0 for root in roots)",
     "after": "require(True",
     "tests": [
@@ -230,7 +230,7 @@
   },
   {
     "identity": "equation-integer-filter",
-    "source": "checker_support/integer_quadratic_equation.py",
+    "source": "../checker_support/integer_quadratic_equation.py",
     "before": "if root.denominator == 1",
     "after": "if True",
     "tests": [
@@ -239,7 +239,7 @@
   },
   {
     "identity": "equation-integer-numerator",
-    "source": "checker_support/integer_quadratic_equation.py",
+    "source": "../checker_support/integer_quadratic_equation.py",
     "before": "tuple(root.numerator for root",
     "after": "tuple(root.denominator for root",
     "tests": [

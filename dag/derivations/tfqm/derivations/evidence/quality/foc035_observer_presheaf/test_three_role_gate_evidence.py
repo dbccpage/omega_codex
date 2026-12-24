@@ -1,8 +1,8 @@
 """Regression checks for the Rust three-role gate: three designated semantic faults.
 
-Each fault is applied to a temporary copy of code/rust/src/three_role_gate; the real source is
+Each fault is applied to a temporary copy of code/rust/three_role_gate; the real source is
 never overwritten. The ported test suite must pass on the original and fail on every mutant.
-The full mutation campaign is evidence/three_role_gate/mutation_receipt.json; this file is a
+The full mutation campaign is ../../three_role_gate/mutation_receipt.json; this file is a
 selected regression campaign, not an exhaustive mutation benchmark.
 """
 from __future__ import annotations
@@ -16,7 +16,7 @@ from pathlib import Path
 import pytest
 
 ROOT = Path(__file__).resolve().parents[3]
-CRATE = ROOT / "code/rust/src/three_role_gate"
+CRATE = ROOT / "code/rust/three_role_gate"
 SOURCE = CRATE / "lib.rs"
 LOCK = ROOT / "code/rust/Cargo.lock"
 

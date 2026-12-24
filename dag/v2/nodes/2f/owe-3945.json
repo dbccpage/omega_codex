@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Dropping phi(1)<phi(k): phi(1)=phi(2)=1 binary responses [newForm 2, newInst 0 [0,0]] reach phiSum 1 with forms [2], not iso to U0 Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md (sha256 51bed5c207b4), B.3 item 5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): Dropping phi(1)<phi(k): phi(1)=phi(2)=1 binary responses [newForm 2, newInst 0 [0,0]] reach phiSum 1 with forms [2], not iso to U0 Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_12_post_seal_adversary_and_roadmap.md (sha256 51bed5c207b4), B.3 item 5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "7c6c0399a44affb7de501f63ff372d6876c725b681ce87a4576cb33fc8994101",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

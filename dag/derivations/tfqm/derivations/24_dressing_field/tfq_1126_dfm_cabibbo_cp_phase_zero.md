@@ -34,13 +34,13 @@ Lean statement matches; the Python field two_gen_jarlskog_invariant is the const
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::two_gen_cabibbo_artificial_cp_phase_zero`
+- `fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean::two_gen_cabibbo_artificial_cp_phase_zero`
 
 ### Rust Certifiers
 - *none*
 
 ### Python Checks
-- `code/rust/src/ravera_dfm/lib.rs::pillar7`
+- `code/rust/sciences/physics/quantum_physics/field_theory/dressing_field_method/lib.rs::pillar7`
 
 ### Cited by the source, not in this checkout
 - *none*
@@ -57,4 +57,4 @@ Lean statement matches; the Python field two_gen_jarlskog_invariant is the const
 
 - **Cited Sources**:
   - `dag/derivations/24_dressing_field/ravera_dfm_dossier.md:203`
-  - `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean:199-211`
+  - `fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean:199-211`

@@ -9,9 +9,9 @@
     "fm/lean/Math/WitnessedDifference/SignedBellReconstruction.lean": "6b1d61521d653d9dfcb20a8f662a2215456c498b2a8c7596459645a58dd8d826",
     "code/rust/checks/checks_g09/tests/test_bell_fragment_boundary.rs": "2123242635864b075632b24ce02f11284e240008cbcce2e35048eef9bf7b3633",
     "code/rust/checks/checks_g03/tests/test_bell_fragment_boundary_lp.rs": "cc6c5792a0aee342e77ba7dcee50b8b59bfd56841d0cf4fc6852b82e0393b409",
-    "code/rust/checks/checks_g03/src/cf_negative_mass.rs": "977eda2fb1518f2c0b51e12ccea723471e89d47d989c1535853a2152acda0e51",
+    "code/rust/checks/checks_g03/cf_negative_mass.rs": "977eda2fb1518f2c0b51e12ccea723471e89d47d989c1535853a2152acda0e51",
     "lakefile.toml": "7f2bd0cb07ca5ae9feaa65f96f1a3144d2365ab02d569be8aa532be07b62afed",
-    "dag/derivations/03_finite_obstruction/bell_fragment_boundary/lean.json": "77a0d083990f2d16cc4a322ae2831f8867db40ccc12a4b04713c53ffbeb591ab"
+    "dag/derivations/03_finite_obstruction/bell_fragment_boundary/evidence/lean.json": "77a0d083990f2d16cc4a322ae2831f8867db40ccc12a4b04713c53ffbeb591ab"
   },
   "formal": {
     "theorems": 5,
@@ -28,7 +28,7 @@
     "tests_passed": 3,
     "tests_failed": 0,
     "tests_ignored": 0,
-    "log": "execution/rust.txt"
+    "log": "evidence/execution/rust.txt"
   },
   "catalogue": {
     "regression_tests_passed": 169,
@@ -36,13 +36,13 @@
     "edges": 2046,
     "lean_modules": 408,
     "theorems": 10429,
-    "log": "execution/catalogue_checks.txt"
+    "log": "evidence/execution/catalogue_checks.txt"
   },
   "paper_audit": {
     "papers": 283,
     "rust_oracles": 255,
     "known_oracle_gaps": 28,
-    "log": "execution/derivation_audit.txt",
+    "log": "evidence/execution/derivation_audit.txt",
     "scope": "Existing audited paper corpus; the separate correspondence audit validates the new DER-9161 chain."
   },
   "checks": [
@@ -114,7 +114,7 @@
       "result": "passed",
       "log_sha256": "66fefebf96482b3a8dbc87ed9c2b1dcfbfe61e499af85254ba3229971ce8435a",
       "observed_summaries": [
-        "Verified reviewed receipt: C:\\Users\\a343o\\.codex\\worktrees\\omega-architecture-review\\omega_codex\\dag/derivations/03_finite_obstruction/bell_fragment_boundary/lean.json"
+        "Verified reviewed receipt: C:\\Users\\a343o\\.codex\\worktrees\\omega-architecture-review\\omega_codex\\dag/derivations/03_finite_obstruction/bell_fragment_boundary/evidence/lean.json"
       ]
     },
     {

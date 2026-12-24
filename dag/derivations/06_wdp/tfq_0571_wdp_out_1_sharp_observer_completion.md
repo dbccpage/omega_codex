@@ -20,7 +20,7 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch2.sharp_joint_completion_lower_bound"
   - "WitnessedDifference.WdpBatch2.sharp_joint_gap_identity"
   - "WitnessedDifference.WdpBatch2.sharp_observer_completion_formula_gen_wdp_70"
-rust_oracle: "code/rust/src/wdp/observer_completion.rs"
+rust_oracle: "code/rust/wdp/observer_completion.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/modules.rs"
   integration: "code/rust/tests/port/wdp.rs"

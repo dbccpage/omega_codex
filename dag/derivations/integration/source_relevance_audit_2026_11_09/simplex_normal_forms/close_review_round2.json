@@ -6,7 +6,7 @@
   "overall_recommendation": "Reuse Omega's existing descent and root-gauge mathematics. Do not import the Simplex package or witness kernel wholesale. The small explicit finite involution certificate check is a possible later adaptation; the catalog patterns are useful references after strict parsing and evidence-binding repairs. Fix the proposed epic's starting assumption: Simplex's two canonicalizer contracts are specifications with missing named evidence, while its located executable modules perform other checks.",
   "reviews": [
     {
-      "file": "normal_forms/ir_kernel.py",
+      "file": "../../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/ir_kernel.py",
       "relevant": 1,
       "summary": "Finite row evaluator combining a configurable support floor, feature inequality witnesses, asserted-pair checks, FD projection collisions, representation projection checks, loss ledgers and receipt routing. Includes FD-family and transport-spec lowering.",
       "why_relevant": "Offers concrete operational examples for the same collision-versus-protected-law distinction studied by PrimitiveDifference and ZeroEquivalence, but its row/field model and certificate fields are additional admitted machinery.",
@@ -76,7 +76,7 @@
       }
     },
     {
-      "file": "normal_forms/catalog.py",
+      "file": "../../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/catalog.py",
       "relevant": 1,
       "summary": "Catalog CLI enumerates nf.* YAML contracts plus bqnf contracts, loads standard/index metadata, dispatches v0/v1 validation, accumulates findings and detects duplicate contract IDs.",
       "why_relevant": "Useful design reference for reconciling Omega's duplicated historical normal-form catalog and for reporting metadata findings separately from mathematical checks.",
@@ -84,7 +84,7 @@
       "import_decision": "adapt_after_slice_agreement",
       "omega_comparison": [
         {
-          "file": "education/8_witnessed_difference_programme/normal_forms/README.md",
+          "file": "../../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/README.md",
           "extent": "Full README read in round1; current prose/table mismatch verified.",
           "relationship": "A bounded inventory check is useful here, but no need to import a package-level catalog and its PyYAML dependency wholesale."
         }
@@ -130,7 +130,7 @@
       }
     },
     {
-      "file": "normal_forms/contract_model.py",
+      "file": "../../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/contract_model.py",
       "relevant": 1,
       "summary": "Shared finding records, allowed contract keys, YAML loader, dotted lookup, quadrilateral extraction, route canonicalization, schema-ref fallback resolution and checks for index status and verified claims.",
       "why_relevant": "Directly informs how a future Omega normal-form inventory should distinguish metadata claims, available receipts and checked evidence.",
@@ -185,7 +185,7 @@
       }
     },
     {
-      "file": "normal_forms/domain/tower_forms.py",
+      "file": "../../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/tower_forms.py",
       "relevant": 1,
       "summary": "Token parser wrapper, least cyclic rotation function, scalar primal/dual gap checker and supplied-vector reconstruction/orthogonality checker labelled as discrete Hodge verification.",
       "why_relevant": "Relevant to candidate cyclic representative, exact optimization-certificate and Hodge contracts, especially as examples of where executable checks can overstate the property checked.",
@@ -250,7 +250,7 @@
       }
     },
     {
-      "file": "normal_forms/domain/topology.py",
+      "file": "../../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/topology.py",
       "relevant": 1,
       "summary": "Integer Smith invariant-factor reduction and simplicial boundary construction up to tetrahedra; checks ordering, boundary composition, divisibility, Betti ranks and an Euler identity.",
       "why_relevant": "Supplies executable topology ideas for later finite obstruction normal forms, but does not offer a safe replacement for Omega's existing Smith decomposition receipt implementation.",
@@ -258,12 +258,12 @@
       "import_decision": "reuse_existing",
       "omega_comparison": [
         {
-          "file": "education/3_minimal_symbol_systems/domains/mathematics/code/smith_normal_form.py",
+          "file": "../../../../../atlas/ANA-000-ONE-ALEPH/levels/mssn/mathematics/code/smith_normal_form.py",
           "extent": "Read lines 1-160 of current file, including SNFReceipt and beginning of SmithNormalForm.decompose.",
           "relationship": "Existing Omega code exposes S,P,Q, decomposition validity and determinant fields. Its actual correctness was not revalidated, but this richer receipt is a better starting comparison than copying a function returning invariant factors only."
         },
         {
-          "file": "education/3_minimal_symbol_systems/domains/mathematics/tests/test_adversarial_smith_snf.py",
+          "file": "../../../../../atlas/ANA-000-ONE-ALEPH/levels/mssn/mathematics/tests/test_adversarial_smith_snf.py",
           "extent": "Located by filename only; contents not reviewed in this round.",
           "relationship": "Existing adversarial test location to inspect before any new Smith implementation proposal."
         }
@@ -310,7 +310,7 @@
       }
     },
     {
-      "file": "normal_forms/domain/bqnf_fsign.py",
+      "file": "../../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/bqnf_fsign.py",
       "relevant": 1,
       "summary": "Exact-rational finite sign-certificate gate: host weight tables, explicit involutive cancellation, nonpositive off-diagonal matrices, named determinant-theorem hypothesis routes, odd-cycle graph checks and one hard-coded finite C3 path-gap calculation.",
       "why_relevant": "The small finite signed-table involution checker is a concrete certificate task related to Omega's finite obstruction and sign-problem material. Its representation gating gives useful scope discipline.",
@@ -318,7 +318,7 @@
       "import_decision": "adapt_after_slice_agreement",
       "omega_comparison": [
         {
-          "file": "education/8_witnessed_difference_programme/normal_forms/nf.fsp.micnf.yaml",
+          "file": "../../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.fsp.micnf.yaml",
           "extent": "Existing contract location identified by earlier normal-form index; full contract not reread in this round.",
           "relationship": "Already names meron involutive cancellation. Compare the exact finite carrier and four laws before proposing another contract."
         },
@@ -378,7 +378,7 @@
       }
     },
     {
-      "file": "normal_forms/domain/asrf.py",
+      "file": "../../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/asrf.py",
       "relevant": 1,
       "summary": "Declared-label call-graph gate refusing equal caller/target labels, target-to-caller paths and caller cycles, with BFS path witnesses and a receipt containing normalized node/edge counts.",
       "why_relevant": "Useful as an operational evidence-dependency audit example, especially for keeping certificate provenance distinct from logical self-reference and performed witnessing.",
@@ -386,7 +386,7 @@
       "import_decision": "reference_only",
       "omega_comparison": [
         {
-          "file": "education/3_minimal_symbol_systems/normal_forms/nf.recursion.asrf.yaml",
+          "file": "../../../../../atlas/ANA-000-ONE-ALEPH/normal_forms/mssn/nf.recursion.asrf.yaml",
           "extent": "Located by filename; contents not reviewed in this round.",
           "relationship": "An ASRF contract is already present, so direct copying another implementation would first require deciding whether an operational graph-audit task is actually needed."
         }
@@ -432,7 +432,7 @@
       }
     },
     {
-      "file": "tests/test_ir_kernel.py",
+      "file": "../../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_ir_kernel.py",
       "relevant": 1,
       "summary": "Refusal matrix plus 80 seeded FD trials and 80 seeded transport trials; checks genuine FD counterexample pairs, loss ledger integrity and fixed authority flags.",
       "why_relevant": "Contains useful scenario ideas for comparing future finite descent-checker output with explicit witnesses; also shows where test coverage can miss the current kernel's semantic gaps.",
@@ -486,7 +486,7 @@
       }
     },
     {
-      "file": "tests/test_normal_forms.py",
+      "file": "../../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_normal_forms.py",
       "relevant": 1,
       "summary": "Catalog count/schema smoke checks, wiki/SVG existence checks, prohibited-word scans, relational examples and scalar/Hodge/freshness demonstrations.",
       "why_relevant": "Useful evidence about what the legacy suite actually asserts, especially why a 'validated catalog' statement cannot be treated as proof of canonicalizer or physical claims.",
@@ -540,7 +540,7 @@
       }
     },
     {
-      "file": "tests/test_quantile_boundaries.py",
+      "file": "../../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_quantile_boundaries.py",
       "relevant": 0,
       "review_method": "agent_semantic_review_of_complete_file",
       "import_decision": "do_not_import",

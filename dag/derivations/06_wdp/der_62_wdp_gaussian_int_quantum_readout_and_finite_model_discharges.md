@@ -56,7 +56,7 @@ lean_theorems:
   - "landauer_merger_irreversible"
   - "self_hosting_diagonal_obstruction"
   - "substrate_admissions_s1_m1_boundary"
-rust_oracle: "code/rust/src/wdp/quantum_foundations.rs"
+rust_oracle: "code/rust/wdp/quantum_foundations.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/modules.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -132,7 +132,7 @@ All declarations in `WitnessedDifference.GaussianIntQuantumReadout` are compiled
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/quantum_foundations.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

@@ -115,7 +115,7 @@
           "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
           "corpus": "omega_codex",
           "converted_to_md": false,
-          "repo_path": "atlas/atlas_claim_ledger.md"
+          "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md"
         }
       },
       {
@@ -160,7 +160,7 @@
           "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
           "corpus": "omega_codex",
           "converted_to_md": false,
-          "repo_path": "dag/derivations/cw_migration/PROGRESS.md"
+          "repo_path": "dag/derivations/cw_migration/progress.md"
         }
       },
       {
@@ -234,7 +234,7 @@
           "store_id": null,
           "score": 0.4431,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/src/bin/replay_bell_neg_mass_next20.rs",
+            "repo_path": "code/rust/cognitive_warfare/bin/replay_bell_neg_mass_next20.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -242,7 +242,7 @@
             "sha256": "e819e3106bb22262a304e53e2dabbfb5e14fce6b569a021f6b169610117cec95",
             "orig_ext": ".rs"
           },
-          "text_preview": "# `code/cognitive_warfare/src/bin/replay_bell_neg_mass_next20.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/cognitive_warfare/src/bin/replay_bell_neg_mass_next20.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `e819e3106bb22262a304e53e2dabbfb5e14fce6b569a021f6b169610117cec95`\n\n```rust\n//! Replay twenty archived Be"
+          "text_preview": "# `code/rust/cognitive_warfare/bin/replay_bell_neg_mass_next20.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/cognitive_warfare/bin/replay_bell_neg_mass_next20.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `e819e3106bb22262a304e53e2dabbfb5e14fce6b569a021f6b169610117cec95`\n\n```rust\n//! Replay twenty archived Be"
         },
         {
           "result_index": 2,
@@ -251,7 +251,7 @@
           "store_id": null,
           "score": 0.4384,
           "attributes": {
-            "repo_path": "dag/derivations/cw_migration/PROGRESS.md",
+            "repo_path": "dag/derivations/cw_migration/progress.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "dag_derivations",
@@ -259,7 +259,7 @@
             "sha256": "febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/PROGRESS.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/progress.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
         },
         {
           "result_index": 3,
@@ -327,7 +327,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "| copied to code/cognitive_warfare/src/bin/ranking_worker.rs (M16) |\n| code/rust/src/bin/replay_inquiry_boundary.rs | c5df610c943ee3299ed0395cec6d54f0200240648934f50af689b0cf522d846c | 9b95d71c1885994f7d01eaab0e3973b41a887ed3 | 2026-11-16 | Check the conditional Lean proofs and the Rust inquiry fixtures separately. | choice-bearing replay harness owed at OWE-8029; copy at code/cognitive_warfare/sr"
+          "text_preview": "| copied to code/rust/cognitive_warfare/bin/ranking_worker.rs (M16) |\n| code/rust/src/bin/replay_inquiry_boundary.rs | c5df610c943ee3299ed0395cec6d54f0200240648934f50af689b0cf522d846c | 9b95d71c1885994f7d01eaab0e3973b41a887ed3 | 2026-11-16 | Check the conditional Lean proofs and the Rust inquiry fixtures separately. | choice-bearing replay harness owed at OWE-8029; copy at code/cognitive_warfare/sr"
         },
         {
           "result_index": 7,
@@ -454,7 +454,7 @@
           "store_id": null,
           "score": 0.3158,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/src/bin/replay_bell_neg_mass_next20.rs",
+            "repo_path": "code/rust/cognitive_warfare/bin/replay_bell_neg_mass_next20.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -462,7 +462,7 @@
             "sha256": "e819e3106bb22262a304e53e2dabbfb5e14fce6b569a021f6b169610117cec95",
             "orig_ext": ".rs"
           },
-          "text_preview": "# `code/cognitive_warfare/src/bin/replay_bell_neg_mass_next20.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/cognitive_warfare/src/bin/replay_bell_neg_mass_next20.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `e819e3106bb22262a304e53e2dabbfb5e14fce6b569a021f6b169610117cec95`\n\n```rust\n//! Replay twenty archived Be"
+          "text_preview": "# `code/rust/cognitive_warfare/bin/replay_bell_neg_mass_next20.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/cognitive_warfare/bin/replay_bell_neg_mass_next20.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `e819e3106bb22262a304e53e2dabbfb5e14fce6b569a021f6b169610117cec95`\n\n```rust\n//! Replay twenty archived Be"
         },
         {
           "result_index": 2,
@@ -573,7 +573,7 @@
           "store_id": null,
           "score": 0.2737,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/src/bin/replay_papers_009_011.rs",
+            "repo_path": "code/rust/cognitive_warfare/bin/replay_papers_009_011.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -590,7 +590,7 @@
           "store_id": null,
           "score": 0.2726,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/src/bin/replay_bell_neg_mass_next20.rs",
+            "repo_path": "code/rust/cognitive_warfare/bin/replay_bell_neg_mass_next20.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -624,7 +624,7 @@
           "store_id": null,
           "score": 0.2685,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/src/bin/replay_papers_009_011.rs",
+            "repo_path": "code/rust/cognitive_warfare/bin/replay_papers_009_011.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -767,7 +767,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "| owed at OWE-8008; fixed-bit bound carried by DER-209; library copy at atlas/archive/100_cognitive_warfare/030_institutions_that_can_know/lean4/Census.lean |\n| atlas/archive/002_institutions_that_can_know/lean4/Core.lean | 4a5a109a1aa8ebc4d1a4842437360db71865e3d3c17782b6fd810127d92032d4 | eb1089653539be9ea14c7c86426487ab1cfceb72 | 2026-11-16 | Declares def Image. | carried by DER-209; copy at lea"
+          "text_preview": "| owed at OWE-8008; fixed-bit bound carried by DER-209; library copy at atlas/ANA-006-COGOPS/002_institutions_that_can_know/lean4/Census.lean |\n| atlas/archive/002_institutions_that_can_know/lean4/Core.lean | 4a5a109a1aa8ebc4d1a4842437360db71865e3d3c17782b6fd810127d92032d4 | eb1089653539be9ea14c7c86426487ab1cfceb72 | 2026-11-16 | Declares def Image. | carried by DER-209; copy at lea"
         },
         {
           "result_index": 7,
@@ -877,7 +877,7 @@
           "store_id": null,
           "score": 0.4531,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -1030,7 +1030,7 @@
           "store_id": null,
           "score": 0.3323,
           "attributes": {
-            "repo_path": "fm/lean/Math/CognitiveWarfare/Source/BoundedLoss.lean",
+            "repo_path": "fm/lean/Aleph/0.2.4.19.0.BoundedLoss.lean",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "lean4",
@@ -1064,7 +1064,7 @@
           "store_id": null,
           "score": 0.3165,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/src/bin/replay_bell_neg_mass_next20.rs",
+            "repo_path": "code/rust/cognitive_warfare/bin/replay_bell_neg_mass_next20.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -1072,7 +1072,7 @@
             "sha256": "e819e3106bb22262a304e53e2dabbfb5e14fce6b569a021f6b169610117cec95",
             "orig_ext": ".rs"
           },
-          "text_preview": "# `code/cognitive_warfare/src/bin/replay_bell_neg_mass_next20.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/cognitive_warfare/src/bin/replay_bell_neg_mass_next20.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `e819e3106bb22262a304e53e2dabbfb5e14fce6b569a021f6b169610117cec95`\n\n```rust\n//! Replay twenty archived Be"
+          "text_preview": "# `code/rust/cognitive_warfare/bin/replay_bell_neg_mass_next20.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/cognitive_warfare/bin/replay_bell_neg_mass_next20.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `e819e3106bb22262a304e53e2dabbfb5e14fce6b569a021f6b169610117cec95`\n\n```rust\n//! Replay twenty archived Be"
         }
       ]
     },
@@ -1279,7 +1279,7 @@
           "store_id": null,
           "score": 0.2192,
           "attributes": {
-            "repo_path": "code/rust/checks/checks_g06/src/acquisition_minimax.rs",
+            "repo_path": "code/rust/checks/checks_g06/acquisition_minimax.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -1308,7 +1308,7 @@
           "store_id": null,
           "score": 0.2978,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -1333,7 +1333,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "py | 89e84d62a9037f92a1288c4b40eab1bef3ccd4c75c4d4acdf28d9fa51bcb93ba | 755df349a3620212e26a5d7a7e619e871b80f8de | 2026-11-16 | Replay the Lean modules, finite censuses, and blind experiment of papers 009-011. | none: Python, not carried (no Python in omega_codex); ported to Rust at code/cognitive_warfare/src/bin/replay_papers_009_011.rs (OWE-8033, 2026-11-17; checked by crate tests, which the DAG"
+          "text_preview": "py | 89e84d62a9037f92a1288c4b40eab1bef3ccd4c75c4d4acdf28d9fa51bcb93ba | 755df349a3620212e26a5d7a7e619e871b80f8de | 2026-11-16 | Replay the Lean modules, finite censuses, and blind experiment of papers 009-011. | none: Python, not carried (no Python in omega_codex); ported to Rust at code/rust/cognitive_warfare/bin/replay_papers_009_011.rs (OWE-8033, 2026-11-17; checked by crate tests, which the DAG"
         },
         {
           "result_index": 2,
@@ -1342,7 +1342,7 @@
           "store_id": null,
           "score": 0.2776,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -1393,7 +1393,7 @@
           "store_id": null,
           "score": 0.2706,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/tests/papers_009_011.rs",
+            "repo_path": "code/rust/cognitive_warfare/tests/papers_009_011.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -1401,7 +1401,7 @@
             "sha256": "ee21594e7b633ab06d8be01d2395cf9c4d1bcd6d396defe0a2349b5fbc197845",
             "orig_ext": ".rs"
           },
-          "text_preview": "# `code/cognitive_warfare/tests/papers_009_011.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/cognitive_warfare/tests/papers_009_011.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `ee21594e7b633ab06d8be01d2395cf9c4d1bcd6d396defe0a2349b5fbc197845`\n\n```rust\n//! Adversarial and negative-control tests for Papers 009-0"
+          "text_preview": "# `code/rust/cognitive_warfare/tests/papers_009_011.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/cognitive_warfare/tests/papers_009_011.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `ee21594e7b633ab06d8be01d2395cf9c4d1bcd6d396defe0a2349b5fbc197845`\n\n```rust\n//! Adversarial and negative-control tests for Papers 009-0"
         },
         {
           "result_index": 6,
@@ -1418,7 +1418,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "| shifted midpoint carried by DER-10560; unshifted width stays at DER-219; copy at code/cognitive_warfare/src/fiber_minimax.rs |\n| code/rust/src/finite_decisions.rs | 7b778ba195da2d8fa735dbc8d0834dbd0de8988623e4c3548287be499e7bc8ee | 9b95d71c1885994f7d01eaab0e3973b41a887ed3 | 2026-11-16 | Exact observation policies for a fixed, finite family of models. | copied to code/cognitive_warfare/src/finite"
+          "text_preview": "| shifted midpoint carried by DER-10560; unshifted width stays at DER-219; copy at code/rust/cognitive_warfare/fiber_minimax.rs |\n| code/rust/src/finite_decisions.rs | 7b778ba195da2d8fa735dbc8d0834dbd0de8988623e4c3548287be499e7bc8ee | 9b95d71c1885994f7d01eaab0e3973b41a887ed3 | 2026-11-16 | Exact observation policies for a fixed, finite family of models. | copied to code/cognitive_warfare/src/finite"
         },
         {
           "result_index": 7,
@@ -1533,7 +1533,7 @@
             "sha256": "4486eba361903f6c42b947985154fda2a59cf7bc499185afbf650b8fe91c3535",
             "orig_ext": ".md"
           },
-          "text_preview": "- \"parity2_not_same_isThree4\"\nrust_oracle: \"code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs\"\ntest_tiers:\n  unit: \"code/rust/tests/presentation/observers.rs\"\n  integration: \"code/rust/checks/checks_g02/tests/test_lean_receipts.rs\"\n  e2e: null\n  mutation: \"code/rust/tests/presentation/observers.rs\"\nclaim_hygiene: \"STRICT_COMPLIANT\"\n---\n\n# DER-600: One Definition of Presentation, Co"
+          "text_preview": "- \"parity2_not_same_isThree4\"\nrust_oracle: \"code/rust/checks/checks_g02/bin/check_primitive_difference.rs\"\ntest_tiers:\n  unit: \"code/rust/tests/presentation/observers.rs\"\n  integration: \"code/rust/checks/checks_g02/tests/test_lean_receipts.rs\"\n  e2e: null\n  mutation: \"code/rust/tests/presentation/observers.rs\"\nclaim_hygiene: \"STRICT_COMPLIANT\"\n---\n\n# DER-600: One Definition of Presentation, Co"
         },
         {
           "result_index": 1,
@@ -1669,7 +1669,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "py | 89e84d62a9037f92a1288c4b40eab1bef3ccd4c75c4d4acdf28d9fa51bcb93ba | 755df349a3620212e26a5d7a7e619e871b80f8de | 2026-11-16 | Replay the Lean modules, finite censuses, and blind experiment of papers 009-011. | none: Python, not carried (no Python in omega_codex); ported to Rust at code/cognitive_warfare/src/bin/replay_papers_009_011.rs (OWE-8033, 2026-11-17; checked by crate tests, which the DAG"
+          "text_preview": "py | 89e84d62a9037f92a1288c4b40eab1bef3ccd4c75c4d4acdf28d9fa51bcb93ba | 755df349a3620212e26a5d7a7e619e871b80f8de | 2026-11-16 | Replay the Lean modules, finite censuses, and blind experiment of papers 009-011. | none: Python, not carried (no Python in omega_codex); ported to Rust at code/rust/cognitive_warfare/bin/replay_papers_009_011.rs (OWE-8033, 2026-11-17; checked by crate tests, which the DAG"
         },
         {
           "result_index": 9,
@@ -1803,7 +1803,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "11.0\", | owed at OWE-8010; library copy at atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/dist/deterministic_rebuild_v0.11.0.json |\n| atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/deterministic_rebuild_v0.12.0.json | fe0326759ffc78bb220ba37a6b7159bfc6a21089d08f97d1ae1edc19fa2c5d18 | eb1089653539be9ea14c7c86426487ab1cfceb72 | 202"
+          "text_preview": "11.0\", | owed at OWE-8010; library copy at atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/dist/deterministic_rebuild_v0.11.0.json |\n| atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/deterministic_rebuild_v0.12.0.json | fe0326759ffc78bb220ba37a6b7159bfc6a21089d08f97d1ae1edc19fa2c5d18 | eb1089653539be9ea14c7c86426487ab1cfceb72 | 202"
         },
         {
           "result_index": 4,
@@ -1820,7 +1820,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "9.0\", | owed at OWE-8010; library copy at atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/dist/clean_extraction_v0.9.0.json |\n| atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/clean_extraction_v0.9.0.log | acec07b2f34f0125ff607af403e8c0c693367a8d45f2a7d720ec53689a9d5ba8 | eb1089653539be9ea14c7c86426487ab1cfceb72 | 2026-11-16 | PASS"
+          "text_preview": "9.0\", | owed at OWE-8010; library copy at atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/dist/clean_extraction_v0.9.0.json |\n| atlas/archive/003_bell_positive_extensions_and_projection_residuals/dist/clean_extraction_v0.9.0.log | acec07b2f34f0125ff607af403e8c0c693367a8d45f2a7d720ec53689a9d5ba8 | eb1089653539be9ea14c7c86426487ab1cfceb72 | 2026-11-16 | PASS"
         },
         {
           "result_index": 5,
@@ -1845,7 +1845,7 @@
           "store_id": null,
           "score": 0.2491,
           "attributes": {
-            "repo_path": "atlas/archive/060_projection_obstruction/040_so_k_invariant_gauge_classification/lean4/PROVENANCE.md",
+            "repo_path": "atlas/ANA-008-PROJ-OBS/040_so_k_invariant_gauge_classification/lean4/PROVENANCE.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -1862,7 +1862,7 @@
           "store_id": null,
           "score": 0.2449,
           "attributes": {
-            "repo_path": "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/gravity_measurement_pending_review.md",
+            "repo_path": "experiments/004_jenny_tuft_hopf_fibrations/gravity_measurement_pending_review.md",
             "converted_to_md": false,
             "corpus": "tfqm",
             "section": "atlas_archive",
@@ -1972,7 +1972,7 @@
           "store_id": null,
           "score": 0.3242,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/src/bin/replay_bell_neg_mass_next20.rs",
+            "repo_path": "code/rust/cognitive_warfare/bin/replay_bell_neg_mass_next20.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -1980,7 +1980,7 @@
             "sha256": "e819e3106bb22262a304e53e2dabbfb5e14fce6b569a021f6b169610117cec95",
             "orig_ext": ".rs"
           },
-          "text_preview": "# `code/cognitive_warfare/src/bin/replay_bell_neg_mass_next20.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/cognitive_warfare/src/bin/replay_bell_neg_mass_next20.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `e819e3106bb22262a304e53e2dabbfb5e14fce6b569a021f6b169610117cec95`\n\n```rust\n//! Replay twenty archived Be"
+          "text_preview": "# `code/rust/cognitive_warfare/bin/replay_bell_neg_mass_next20.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/cognitive_warfare/bin/replay_bell_neg_mass_next20.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `e819e3106bb22262a304e53e2dabbfb5e14fce6b569a021f6b169610117cec95`\n\n```rust\n//! Replay twenty archived Be"
         },
         {
           "result_index": 2,
@@ -2006,7 +2006,7 @@
           "store_id": null,
           "score": 0.3203,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/src/bin/replay_bell_neg_mass_next20.rs",
+            "repo_path": "code/rust/cognitive_warfare/bin/replay_bell_neg_mass_next20.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -2040,7 +2040,7 @@
           "store_id": null,
           "score": 0.2526,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/src/bin/replay_bell_neg_mass_next20.rs",
+            "repo_path": "code/rust/cognitive_warfare/bin/replay_bell_neg_mass_next20.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -2057,7 +2057,7 @@
           "store_id": null,
           "score": 0.2476,
           "attributes": {
-            "repo_path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+            "repo_path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_12_post_seal_adversary_and_roadmap.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "dag_derivations",
@@ -2083,7 +2083,7 @@
           "store_id": null,
           "score": 0.2434,
           "attributes": {
-            "repo_path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+            "repo_path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_8_open.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "dag_derivations",
@@ -2109,7 +2109,7 @@
           "store_id": null,
           "score": 0.2407,
           "attributes": {
-            "repo_path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/8_open.md",
+            "repo_path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_8_open.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "dag_derivations",
@@ -2126,7 +2126,7 @@
           "store_id": null,
           "score": 0.2389,
           "attributes": {
-            "repo_path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+            "repo_path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_12_post_seal_adversary_and_roadmap.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "dag_derivations",
@@ -2223,7 +2223,7 @@
           "store_id": null,
           "score": 0.3072,
           "attributes": {
-            "repo_path": "dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics_source_notes.md",
+            "repo_path": "dag/derivations/10_finite_qm_core/finite_quantum_mechanics_source_notes.md",
             "converted_to_md": false,
             "corpus": "tfqm",
             "section": "dag_derivations",
@@ -2257,7 +2257,7 @@
           "store_id": null,
           "score": 0.2933,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -2265,7 +2265,7 @@
             "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
             "orig_ext": ".md"
           },
-          "text_preview": "json)\n- Rust checks: [code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs](../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs), [code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs](../code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs)\n- Rust modules: [code/rust/src/presentation/observers/faithful.rs](../code/rust/src/presentation/observers/faithful.rs"
+          "text_preview": "json)\n- Rust checks: [code/rust/checks/checks_g02/bin/check_primitive_difference.rs](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs), [code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs](../code/rust/checks/checks_g10/src/bin/check_wave2_and_po.rs)\n- Rust modules: [code/rust/presentation/observers/faithful.rs](../../../code/rust/presentation/observers/faithful.rs"
         },
         {
           "result_index": 7,
@@ -2274,7 +2274,7 @@
           "store_id": null,
           "score": 0.293,
           "attributes": {
-            "repo_path": "dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics.md",
+            "repo_path": "dag/derivations/10_finite_qm_core/finite_quantum_mechanics.md",
             "converted_to_md": false,
             "corpus": "tfqm",
             "section": "dag_derivations",
@@ -2751,7 +2751,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "py | 89e84d62a9037f92a1288c4b40eab1bef3ccd4c75c4d4acdf28d9fa51bcb93ba | 755df349a3620212e26a5d7a7e619e871b80f8de | 2026-11-16 | Replay the Lean modules, finite censuses, and blind experiment of papers 009-011. | none: Python, not carried (no Python in omega_codex); ported to Rust at code/cognitive_warfare/src/bin/replay_papers_009_011.rs (OWE-8033, 2026-11-17; checked by crate tests, which the DAG"
+          "text_preview": "py | 89e84d62a9037f92a1288c4b40eab1bef3ccd4c75c4d4acdf28d9fa51bcb93ba | 755df349a3620212e26a5d7a7e619e871b80f8de | 2026-11-16 | Replay the Lean modules, finite censuses, and blind experiment of papers 009-011. | none: Python, not carried (no Python in omega_codex); ported to Rust at code/rust/cognitive_warfare/bin/replay_papers_009_011.rs (OWE-8033, 2026-11-17; checked by crate tests, which the DAG"
         },
         {
           "result_index": 10,
@@ -2882,7 +2882,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "py | 89e84d62a9037f92a1288c4b40eab1bef3ccd4c75c4d4acdf28d9fa51bcb93ba | 755df349a3620212e26a5d7a7e619e871b80f8de | 2026-11-16 | Replay the Lean modules, finite censuses, and blind experiment of papers 009-011. | none: Python, not carried (no Python in omega_codex); ported to Rust at code/cognitive_warfare/src/bin/replay_papers_009_011.rs (OWE-8033, 2026-11-17; checked by crate tests, which the DAG"
+          "text_preview": "py | 89e84d62a9037f92a1288c4b40eab1bef3ccd4c75c4d4acdf28d9fa51bcb93ba | 755df349a3620212e26a5d7a7e619e871b80f8de | 2026-11-16 | Replay the Lean modules, finite censuses, and blind experiment of papers 009-011. | none: Python, not carried (no Python in omega_codex); ported to Rust at code/rust/cognitive_warfare/bin/replay_papers_009_011.rs (OWE-8033, 2026-11-17; checked by crate tests, which the DAG"
         },
         {
           "result_index": 5,
@@ -2942,7 +2942,7 @@
           "store_id": null,
           "score": 0.2874,
           "attributes": {
-            "repo_path": "atlas/atlas.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -3073,7 +3073,7 @@
           "store_id": null,
           "score": 0.2533,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/src/economics_benchmark/evidence.rs",
+            "repo_path": "code/rust/cognitive_warfare/economics_benchmark/evidence.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -3141,7 +3141,7 @@
           "store_id": null,
           "score": 0.2497,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/src/economics_benchmark/evidence.rs",
+            "repo_path": "code/rust/cognitive_warfare/economics_benchmark/evidence.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -3280,7 +3280,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "| copied to code/cognitive_warfare/src/bin/ranking_worker.rs (M16) |\n| code/rust/src/bin/replay_inquiry_boundary.rs | c5df610c943ee3299ed0395cec6d54f0200240648934f50af689b0cf522d846c | 9b95d71c1885994f7d01eaab0e3973b41a887ed3 | 2026-11-16 | Check the conditional Lean proofs and the Rust inquiry fixtures separately. | choice-bearing replay harness owed at OWE-8029; copy at code/cognitive_warfare/sr"
+          "text_preview": "| copied to code/rust/cognitive_warfare/bin/ranking_worker.rs (M16) |\n| code/rust/src/bin/replay_inquiry_boundary.rs | c5df610c943ee3299ed0395cec6d54f0200240648934f50af689b0cf522d846c | 9b95d71c1885994f7d01eaab0e3973b41a887ed3 | 2026-11-16 | Check the conditional Lean proofs and the Rust inquiry fixtures separately. | choice-bearing replay harness owed at OWE-8029; copy at code/cognitive_warfare/sr"
         },
         {
           "result_index": 3,
@@ -3314,7 +3314,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "| copied to code/cognitive_warfare/src/bin/replay_papers_007_008/censuses.rs (M16) |\n| code/rust/src/bin/replay_papers_007_008/lean_replay.rs | 499333b18b87068492fdcfe341802023ccfc1e09c788b8de8b7679bcd7d64b63 | 9b95d71c1885994f7d01eaab0e3973b41a887ed3 | 2026-11-16 | Rust struct Scratch. | copied to code/cognitive_warfare/src/bin/replay_papers_007_008/lean_replay.rs (M16) |\n| code/rust/src/bin/repl"
+          "text_preview": "| copied to code/rust/cognitive_warfare/bin/replay_papers_007_008/censuses.rs (M16) |\n| code/rust/src/bin/replay_papers_007_008/lean_replay.rs | 499333b18b87068492fdcfe341802023ccfc1e09c788b8de8b7679bcd7d64b63 | 9b95d71c1885994f7d01eaab0e3973b41a887ed3 | 2026-11-16 | Rust struct Scratch. | copied to code/rust/cognitive_warfare/bin/replay_papers_007_008/lean_replay.rs (M16) |\n| code/rust/src/bin/repl"
         },
         {
           "result_index": 5,
@@ -3323,7 +3323,7 @@
           "store_id": null,
           "score": 0.2957,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -3340,7 +3340,7 @@
           "store_id": null,
           "score": 0.2941,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -3357,7 +3357,7 @@
           "store_id": null,
           "score": 0.2938,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/src/bin/replay_papers_009_011.rs",
+            "repo_path": "code/rust/cognitive_warfare/bin/replay_papers_009_011.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -3365,7 +3365,7 @@
             "sha256": "5d63ae460807623b9b1f03aefd349ddc0333c53e68d3a2ec97ff946ca359a25b",
             "orig_ext": ".rs"
           },
-          "text_preview": "# `code/cognitive_warfare/src/bin/replay_papers_009_011.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/cognitive_warfare/src/bin/replay_papers_009_011.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `5d63ae460807623b9b1f03aefd349ddc0333c53e68d3a2ec97ff946ca359a25b`\n\n```rust\n//! Replay the Lean modules, finite suite"
+          "text_preview": "# `code/rust/cognitive_warfare/bin/replay_papers_009_011.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/cognitive_warfare/bin/replay_papers_009_011.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `5d63ae460807623b9b1f03aefd349ddc0333c53e68d3a2ec97ff946ca359a25b`\n\n```rust\n//! Replay the Lean modules, finite suite"
         },
         {
           "result_index": 8,
@@ -3374,7 +3374,7 @@
           "store_id": null,
           "score": 0.2924,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -3524,7 +3524,7 @@
           "store_id": null,
           "score": 0.2857,
           "attributes": {
-            "repo_path": "fm/lean/CognitiveWarfare/Source/ProofKnowledgeObligations.lean",
+            "repo_path": "fm/lean/Aleph/0.8.5.3.0.SourceProofKnowledgeObligations.lean",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "lean4",
@@ -3532,7 +3532,7 @@
             "sha256": "60d613cde603338b9473e6905af9be24c1b34d2763d6b03f2d1368b5fdaee48e",
             "orig_ext": ".lean"
           },
-          "text_preview": "# `fm/lean/CognitiveWarfare/Source/ProofKnowledgeObligations.lean`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `fm/lean/CognitiveWarfare/Source/ProofKnowledgeObligations.lean`\n- **Original Extension:** `.lean`\n- **Original SHA-256:** `60d613cde603338b9473e6905af9be24c1b34d2763d6b03f2d1368b5fdaee48e`\n\n```lean\nnamespace ProofKnowledgeOblig"
+          "text_preview": "# `fm/lean/Aleph/0.8.5.3.0.SourceProofKnowledgeObligations.lean`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `fm/lean/Aleph/0.8.5.3.0.SourceProofKnowledgeObligations.lean`\n- **Original Extension:** `.lean`\n- **Original SHA-256:** `60d613cde603338b9473e6905af9be24c1b34d2763d6b03f2d1368b5fdaee48e`\n\n```lean\nnamespace ProofKnowledgeOblig"
         },
         {
           "result_index": 5,
@@ -3541,7 +3541,7 @@
           "store_id": null,
           "score": 0.2744,
           "attributes": {
-            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/toric_code_chapter_23_import.md",
+            "repo_path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/toric_code_chapter_23_import.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -3549,7 +3549,7 @@
             "sha256": "93f73247e18fa8d32b49c38d648cb2e3b7f24c15d7a0893e5d687d126be06a70",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/toric_code_chapter_23_import.md` | **SHA-256:** `93f73247e18fa8d32b49c38d648cb2e3b7f24c15d7a0893e5d687d126be06a70`\n\n# Chapter 23 \u2014 Observer completion on a finite 2D toric-code carrier\n"
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/toric_code_chapter_23_import.md` | **SHA-256:** `93f73247e18fa8d32b49c38d648cb2e3b7f24c15d7a0893e5d687d126be06a70`\n\n# Chapter 23 \u2014 Observer completion on a finite 2D toric-code carrier\n"
         },
         {
           "result_index": 6,
@@ -3600,7 +3600,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "-/ | copied to fm/lean/Math/CognitiveWarfare/Source/FiberMinimax.lean, ported to Lean 4.33, axioms within propext and Quot.sound (M29) |\n| lean4/Finite.lean | 16d461c656249ead895deb217bc4127e47b8e41ebd587da821f308b40729abb2 | 4c867d6fccbb148d5f797c6dbeac2eea46553755 | 2026-11-16 | Declares theorem policy_iff_fibers. | carried by DER-117, TFQ-0626 |\n| lean4/FinitePrefixBudget.lean | dae61f880e32cdc959df35"
+          "text_preview": "-/ | copied to fm/lean/Aleph/0.6.4.2.5.FiberMinimax.lean, ported to Lean 4.33, axioms within propext and Quot.sound (M29) |\n| lean4/Finite.lean | 16d461c656249ead895deb217bc4127e47b8e41ebd587da821f308b40729abb2 | 4c867d6fccbb148d5f797c6dbeac2eea46553755 | 2026-11-16 | Declares theorem policy_iff_fibers. | carried by DER-117, TFQ-0626 |\n| lean4/FinitePrefixBudget.lean | dae61f880e32cdc959df35"
         },
         {
           "result_index": 9,
@@ -3609,7 +3609,7 @@
           "store_id": null,
           "score": 0.267,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/src/institution.rs",
+            "repo_path": "code/rust/cognitive_warfare/institution.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -3643,7 +3643,7 @@
           "store_id": null,
           "score": 0.2654,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/src/finite_decisions/replay.rs",
+            "repo_path": "code/rust/cognitive_warfare/finite_decisions/replay.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -3651,7 +3651,7 @@
             "sha256": "907abfb952d49be1e76cea0fc73e0d55a5fb8490aa087437e804bc17143ee263",
             "orig_ext": ".rs"
           },
-          "text_preview": "# `code/cognitive_warfare/src/finite_decisions/replay.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/cognitive_warfare/src/finite_decisions/replay.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `907abfb952d49be1e76cea0fc73e0d55a5fb8490aa087437e804bc17143ee263`\n\n```rust\nuse super::canonical_json::same_metadata;\r\nus"
+          "text_preview": "# `code/rust/cognitive_warfare/finite_decisions/replay.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/cognitive_warfare/finite_decisions/replay.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `907abfb952d49be1e76cea0fc73e0d55a5fb8490aa087437e804bc17143ee263`\n\n```rust\nuse super::canonical_json::same_metadata;\r\nus"
         }
       ]
     },
@@ -3672,7 +3672,7 @@
           "store_id": null,
           "score": 0.2726,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/src/finite_decisions/replay.rs",
+            "repo_path": "code/rust/cognitive_warfare/finite_decisions/replay.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -3680,7 +3680,7 @@
             "sha256": "907abfb952d49be1e76cea0fc73e0d55a5fb8490aa087437e804bc17143ee263",
             "orig_ext": ".rs"
           },
-          "text_preview": "# `code/cognitive_warfare/src/finite_decisions/replay.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/cognitive_warfare/src/finite_decisions/replay.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `907abfb952d49be1e76cea0fc73e0d55a5fb8490aa087437e804bc17143ee263`\n\n```rust\nuse super::canonical_json::same_metadata;\r\nus"
+          "text_preview": "# `code/rust/cognitive_warfare/finite_decisions/replay.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/cognitive_warfare/finite_decisions/replay.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `907abfb952d49be1e76cea0fc73e0d55a5fb8490aa087437e804bc17143ee263`\n\n```rust\nuse super::canonical_json::same_metadata;\r\nus"
         },
         {
           "result_index": 1,
@@ -3723,7 +3723,7 @@
           "store_id": null,
           "score": 0.2444,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/src/finite_decisions.rs",
+            "repo_path": "code/rust/cognitive_warfare/finite_decisions.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -3774,7 +3774,7 @@
           "store_id": null,
           "score": 0.2302,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/src/finite_decisions.rs",
+            "repo_path": "code/rust/cognitive_warfare/finite_decisions.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -3791,7 +3791,7 @@
           "store_id": null,
           "score": 0.2299,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/src/finite_decisions.rs",
+            "repo_path": "code/rust/cognitive_warfare/finite_decisions.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -3799,7 +3799,7 @@
             "sha256": "cafab8599959f981ed358aa4f89625fc744a569ca8da2b29122815777d043ac8",
             "orig_ext": ".rs"
           },
-          "text_preview": "# `code/cognitive_warfare/src/finite_decisions.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/cognitive_warfare/src/finite_decisions.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `cafab8599959f981ed358aa4f89625fc744a569ca8da2b29122815777d043ac8`\n\n```rust\n//! Exact observation policies for a fixed, finite family o"
+          "text_preview": "# `code/rust/cognitive_warfare/finite_decisions.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/cognitive_warfare/finite_decisions.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `cafab8599959f981ed358aa4f89625fc744a569ca8da2b29122815777d043ac8`\n\n```rust\n//! Exact observation policies for a fixed, finite family o"
         },
         {
           "result_index": 8,
@@ -3833,7 +3833,7 @@
             "sha256": "913e1381b3363a9d7da5cdcc447ec8336a9f502bbc7a237b8b8c86af1719c784",
             "orig_ext": ".rs"
           },
-          "text_preview": "lock\",\r\n    \"code/cognitive_warfare/src/bin/longitudinal.rs\",\r\n    \"code/cognitive_warfare/src/lib.rs\",\r\n    \"code/cognitive_warfare/src/longitudinal.rs\",\r\n    \"code/cognitive_warfare/src/longitudinal/archive.rs\",\r\n    \"code/cognitive_warfare/src/longitudinal/checker.rs\",\r\n    \"code/cognitive_warfare/src/longitudinal/design.rs\",\r\n    \"code/cognitive_warfare/src/longitudinal/producer.rs\",\r\n    \"cod"
+          "text_preview": "lock\",\r\n    \"code/cognitive_warfare/src/bin/longitudinal.rs\",\r\n    \"code/rust/cognitive_warfare/lib.rs\",\r\n    \"code/rust/cognitive_warfare/longitudinal.rs\",\r\n    \"code/cognitive_warfare/src/longitudinal/archive.rs\",\r\n    \"code/rust/cognitive_warfare/longitudinal/checker.rs\",\r\n    \"code/rust/cognitive_warfare/longitudinal/design.rs\",\r\n    \"code/rust/cognitive_warfare/longitudinal/producer.rs\",\r\n    \"cod"
         },
         {
           "result_index": 10,
@@ -3859,7 +3859,7 @@
           "store_id": null,
           "score": 0.2197,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/src/finite_decisions.rs",
+            "repo_path": "code/rust/cognitive_warfare/finite_decisions.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -3913,7 +3913,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "py | 89e84d62a9037f92a1288c4b40eab1bef3ccd4c75c4d4acdf28d9fa51bcb93ba | 755df349a3620212e26a5d7a7e619e871b80f8de | 2026-11-16 | Replay the Lean modules, finite censuses, and blind experiment of papers 009-011. | none: Python, not carried (no Python in omega_codex); ported to Rust at code/cognitive_warfare/src/bin/replay_papers_009_011.rs (OWE-8033, 2026-11-17; checked by crate tests, which the DAG"
+          "text_preview": "py | 89e84d62a9037f92a1288c4b40eab1bef3ccd4c75c4d4acdf28d9fa51bcb93ba | 755df349a3620212e26a5d7a7e619e871b80f8de | 2026-11-16 | Replay the Lean modules, finite censuses, and blind experiment of papers 009-011. | none: Python, not carried (no Python in omega_codex); ported to Rust at code/rust/cognitive_warfare/bin/replay_papers_009_011.rs (OWE-8033, 2026-11-17; checked by crate tests, which the DAG"
         },
         {
           "result_index": 2,
@@ -3956,7 +3956,7 @@
           "store_id": null,
           "score": 0.273,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -3990,7 +3990,7 @@
           "store_id": null,
           "score": 0.2696,
           "attributes": {
-            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/02_requiring_derivation/meron_analytic_response.md",
+            "repo_path": "atlas/ANA-004-WDP/docs/02_requiring_derivation/meron_analytic_response.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -3998,7 +3998,7 @@
             "sha256": "15e339dc3a0be02e403c335caf59841185a4aea74ec57da20f3185bf107aa8cd",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/02_requiring_derivation/meron_analytic_response.md` | **SHA-256:** `15e339dc3a0be02e403c335caf59841185a4aea74ec57da20f3185bf107aa8cd`\n\n# A uniform analytic source and pointwise Meron response\n\nThis continues the [actual sour"
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/ANA-004-WDP/docs/02_requiring_derivation/meron_analytic_response.md` | **SHA-256:** `15e339dc3a0be02e403c335caf59841185a4aea74ec57da20f3185bf107aa8cd`\n\n# A uniform analytic source and pointwise Meron response\n\nThis continues the [actual sour"
         },
         {
           "result_index": 7,
@@ -4105,7 +4105,7 @@
           "store_id": null,
           "score": 0.3026,
           "attributes": {
-            "repo_path": "atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/docs/mutation_audit.md",
+            "repo_path": "atlas/ANA-090-LGGR-I/docs/mutation_audit.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -4113,7 +4113,7 @@
             "sha256": "e7f43f9bc9b5150f6b2ec6f2ca2bdaf194fdf1134e23b00e8eeeb09d77e56fce",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/040_lggr/papers/010_lggr_i_evaluated_path_kernels/docs/mutation_audit.md` | **SHA-256:** `e7f43f9bc9b5150f6b2ec6f2ca2bdaf194fdf1134e23b00e8eeeb09d77e56fce`\n\n# Mutation and falsifier audit\n\nVersion 1.2.4 \u2014 2026-10-15\n\nThe tests do more than replay successful examples. They first inject an invalid"
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/ANA-090-LGGR-I/docs/mutation_audit.md` | **SHA-256:** `e7f43f9bc9b5150f6b2ec6f2ca2bdaf194fdf1134e23b00e8eeeb09d77e56fce`\n\n# Mutation and falsifier audit\n\nVersion 1.2.4 \u2014 2026-10-15\n\nThe tests do more than replay successful examples. They first inject an invalid"
         },
         {
           "result_index": 1,
@@ -4122,7 +4122,7 @@
           "store_id": null,
           "score": 0.2934,
           "attributes": {
-            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/01_substantiated/programme_completion_audit.md",
+            "repo_path": "atlas/ANA-004-WDP/docs/01_substantiated/programme_completion_audit.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -4156,7 +4156,7 @@
           "store_id": null,
           "score": 0.2849,
           "attributes": {
-            "repo_path": "atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/docs/source_inputs/projection_retraction_obstruction_notes.md",
+            "repo_path": "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/docs/source_inputs/projection_retraction_obstruction_notes.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -4258,7 +4258,7 @@
           "store_id": null,
           "score": 0.2629,
           "attributes": {
-            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/01_substantiated/primitive_execution_refinement.md",
+            "repo_path": "atlas/ANA-004-WDP/docs/01_substantiated/primitive_execution_refinement.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -4275,7 +4275,7 @@
           "store_id": null,
           "score": 0.2612,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/src/institution.rs",
+            "repo_path": "code/rust/cognitive_warfare/institution.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -4338,7 +4338,7 @@
           "store_id": null,
           "score": 0.3211,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/src/institutional_correction.rs",
+            "repo_path": "code/rust/cognitive_warfare/institutional_correction.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -4406,7 +4406,7 @@
           "store_id": null,
           "score": 0.2862,
           "attributes": {
-            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/q/README.md",
+            "repo_path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/q/README.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -4414,7 +4414,7 @@
             "sha256": "cd51056574066f9020268b098c61c586e36d3e2d7316ace65f95b15bdf010846",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/coda_component_packages/q/README.md` | **SHA-256:** `cd51056574066f9020268b098c61c586e36d3e2d7316ace65f95b15bdf010846`\n\n# CODA-Q: Metric completion and midpoint enclosure\n\nVersion 3.1.1"
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/q/README.md` | **SHA-256:** `cd51056574066f9020268b098c61c586e36d3e2d7316ace65f95b15bdf010846`\n\n# CODA-Q: Metric completion and midpoint enclosure\n\nVersion 3.1.1"
         },
         {
           "result_index": 6,
@@ -4673,7 +4673,7 @@
           "store_id": null,
           "score": 0.3367,
           "attributes": {
-            "repo_path": "atlas/lggr/LGGR_README.md",
+            "repo_path": "dag/derivations/lggr/lggr_readme.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -4681,7 +4681,7 @@
             "sha256": "79078f8b0e38e4ce467f65f08a4ab217c9253415db2b1921aafd3f81b86706e1",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/lggr/LGGR_README.md` | **SHA-256:** `79078f8b0e38e4ce467f65f08a4ab217c9253415db2b1921aafd3f81b86706e1`\n\n# Local Green, Global Red\n\nLGGR studies when passing local checks fails to establish a declared global property. This repository retains published research, Lean proofs, exact Rust derivation checks a"
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/lggr/lggr_readme.md` | **SHA-256:** `79078f8b0e38e4ce467f65f08a4ab217c9253415db2b1921aafd3f81b86706e1`\n\n# Local Green, Global Red\n\nLGGR studies when passing local checks fails to establish a declared global property. This repository retains published research, Lean proofs, exact Rust derivation checks a"
         },
         {
           "result_index": 9,
@@ -4753,7 +4753,7 @@
           "store_id": null,
           "score": 0.4435,
           "attributes": {
-            "repo_path": "atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/docs/contextuality_side_note.md",
+            "repo_path": "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/docs/contextuality_side_note.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -4761,7 +4761,7 @@
             "sha256": "3426c9f96eaf07b774743d765b605d548802753a9d767ba1b2f2c0653830df4f",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/docs/contextuality_side_note.md` | **SHA-256:** `3426c9f96eaf07b774743d765b605d548802753a9d767ba1b2f2c0653830df4f`\n\n# Contextuality: what it means, and where this work stands\n\nA **context** is a set of measurements that "
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/docs/contextuality_side_note.md` | **SHA-256:** `3426c9f96eaf07b774743d765b605d548802753a9d767ba1b2f2c0653830df4f`\n\n# Contextuality: what it means, and where this work stands\n\nA **context** is a set of measurements that "
         },
         {
           "result_index": 1,
@@ -4770,7 +4770,7 @@
           "store_id": null,
           "score": 0.4393,
           "attributes": {
-            "repo_path": "atlas/archive/040_lggr/papers/180_the_anomalon_boundary/docs/references.md",
+            "repo_path": "atlas/ANA-007-FIN-OBS-CALC/016_the_anomalon_boundary/docs/references.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -4778,7 +4778,7 @@
             "sha256": "776e6dcbe165cac7184486d5726dfc7aa6a1aa2eb5451a9a7f7e93825b96d705",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/040_lggr/papers/180_the_anomalon_boundary/docs/references.md` | **SHA-256:** `776e6dcbe165cac7184486d5726dfc7aa6a1aa2eb5451a9a7f7e93825b96d705`\n\n# Bibliography & Reference Register: The Anomalon Boundary\n\n1. Abramsky, S. and Brandenburger, A. (2011). *The Sheaf-Theoretic Structure of Non-Localit"
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/ANA-007-FIN-OBS-CALC/016_the_anomalon_boundary/docs/references.md` | **SHA-256:** `776e6dcbe165cac7184486d5726dfc7aa6a1aa2eb5451a9a7f7e93825b96d705`\n\n# Bibliography & Reference Register: The Anomalon Boundary\n\n1. Abramsky, S. and Brandenburger, A. (2011). *The Sheaf-Theoretic Structure of Non-Localit"
         },
         {
           "result_index": 2,
@@ -4804,7 +4804,7 @@
           "store_id": null,
           "score": 0.4216,
           "attributes": {
-            "repo_path": "atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/docs/source_inputs/bell_rsi_asi_projection_residuals.md",
+            "repo_path": "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/docs/source_inputs/bell_rsi_asi_projection_residuals.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -4821,7 +4821,7 @@
           "store_id": null,
           "score": 0.4201,
           "attributes": {
-            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/01_substantiated/references.md",
+            "repo_path": "atlas/ANA-004-WDP/docs/01_substantiated/references.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -4838,7 +4838,7 @@
           "store_id": null,
           "score": 0.3408,
           "attributes": {
-            "repo_path": "atlas/archive/040_lggr/papers/030_lggr_iii_epk_gtla_overlay/lggr_iii_epk_gtla_overlay.md",
+            "repo_path": "atlas/ANA-092-LGGR-III/lggr_iii_epk_gtla_overlay.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -4855,7 +4855,7 @@
           "store_id": null,
           "score": 0.3369,
           "attributes": {
-            "repo_path": "dag/derivations/10_finite_qm_core/sources/finite_quantum_mechanics.md",
+            "repo_path": "dag/derivations/10_finite_qm_core/finite_quantum_mechanics.md",
             "converted_to_md": false,
             "corpus": "tfqm",
             "section": "dag_derivations",
@@ -4872,7 +4872,7 @@
           "store_id": null,
           "score": 0.3351,
           "attributes": {
-            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/01_substantiated/references.md",
+            "repo_path": "atlas/ANA-004-WDP/docs/01_substantiated/references.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -4991,7 +4991,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "py | 89e84d62a9037f92a1288c4b40eab1bef3ccd4c75c4d4acdf28d9fa51bcb93ba | 755df349a3620212e26a5d7a7e619e871b80f8de | 2026-11-16 | Replay the Lean modules, finite censuses, and blind experiment of papers 009-011. | none: Python, not carried (no Python in omega_codex); ported to Rust at code/cognitive_warfare/src/bin/replay_papers_009_011.rs (OWE-8033, 2026-11-17; checked by crate tests, which the DAG"
+          "text_preview": "py | 89e84d62a9037f92a1288c4b40eab1bef3ccd4c75c4d4acdf28d9fa51bcb93ba | 755df349a3620212e26a5d7a7e619e871b80f8de | 2026-11-16 | Replay the Lean modules, finite censuses, and blind experiment of papers 009-011. | none: Python, not carried (no Python in omega_codex); ported to Rust at code/rust/cognitive_warfare/bin/replay_papers_009_011.rs (OWE-8033, 2026-11-17; checked by crate tests, which the DAG"
         },
         {
           "result_index": 2,
@@ -5034,7 +5034,7 @@
           "store_id": null,
           "score": 0.264,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -5051,7 +5051,7 @@
           "store_id": null,
           "score": 0.255,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/tests/papers_009_011.rs",
+            "repo_path": "code/rust/cognitive_warfare/tests/papers_009_011.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -5059,7 +5059,7 @@
             "sha256": "ee21594e7b633ab06d8be01d2395cf9c4d1bcd6d396defe0a2349b5fbc197845",
             "orig_ext": ".rs"
           },
-          "text_preview": "# `code/cognitive_warfare/tests/papers_009_011.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/cognitive_warfare/tests/papers_009_011.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `ee21594e7b633ab06d8be01d2395cf9c4d1bcd6d396defe0a2349b5fbc197845`\n\n```rust\n//! Adversarial and negative-control tests for Papers 009-0"
+          "text_preview": "# `code/rust/cognitive_warfare/tests/papers_009_011.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/cognitive_warfare/tests/papers_009_011.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `ee21594e7b633ab06d8be01d2395cf9c4d1bcd6d396defe0a2349b5fbc197845`\n\n```rust\n//! Adversarial and negative-control tests for Papers 009-0"
         },
         {
           "result_index": 6,
@@ -5068,7 +5068,7 @@
           "store_id": null,
           "score": 0.2483,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -5102,7 +5102,7 @@
           "store_id": null,
           "score": 0.2466,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/src/proof_obligations.rs",
+            "repo_path": "code/rust/cognitive_warfare/proof_obligations.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -5110,7 +5110,7 @@
             "sha256": "3bcf86c287ca496fc7f7da0716c570ee4055639403640b2c79b08f9de80c40e8",
             "orig_ext": ".rs"
           },
-          "text_preview": "# `code/cognitive_warfare/src/proof_obligations.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/cognitive_warfare/src/proof_obligations.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `3bcf86c287ca496fc7f7da0716c570ee4055639403640b2c79b08f9de80c40e8`\n\n```rust\n//! Fixtures for the synthetic reserve ledger. The proof "
+          "text_preview": "# `code/rust/cognitive_warfare/proof_obligations.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/cognitive_warfare/proof_obligations.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `3bcf86c287ca496fc7f7da0716c570ee4055639403640b2c79b08f9de80c40e8`\n\n```rust\n//! Fixtures for the synthetic reserve ledger. The proof "
         },
         {
           "result_index": 9,
@@ -5136,7 +5136,7 @@
           "store_id": null,
           "score": 0.2333,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/src/institution.rs",
+            "repo_path": "code/rust/cognitive_warfare/institution.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -5144,7 +5144,7 @@
             "sha256": "017f59b9619ff0f204ddab8b1659fc626018d6121fd38415dd9916c8e8922b47",
             "orig_ext": ".rs"
           },
-          "text_preview": "# `code/cognitive_warfare/src/institution.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/cognitive_warfare/src/institution.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `017f59b9619ff0f204ddab8b1659fc626018d6121fd38415dd9916c8e8922b47`\n\n```rust\n//! The finite reserve institution used as the Paper 011 baseline: th"
+          "text_preview": "# `code/rust/cognitive_warfare/institution.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/cognitive_warfare/institution.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `017f59b9619ff0f204ddab8b1659fc626018d6121fd38415dd9916c8e8922b47`\n\n```rust\n//! The finite reserve institution used as the Paper 011 baseline: th"
         },
         {
           "result_index": 11,
@@ -5161,7 +5161,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "| cycle prices carried by DER-10550; copy at code/cognitive_warfare/src/odd_cycle_repair.rs |\n| code/rust/src/one_click_gluing.rs | 434f60b42bd6597bc086e6d8d73b96a0219c0fd6a20f94f66f18f1c88e4be5af | dad611510e87cf92b364660db060205ca55b7a5a | 2026-11-16 | Exact one-click overlap counts and matching certificates on finite graphs. | matchings and K4 count carried by DER-10552; full census owed at OWE"
+          "text_preview": "| cycle prices carried by DER-10550; copy at code/rust/cognitive_warfare/odd_cycle_repair.rs |\n| code/rust/src/one_click_gluing.rs | 434f60b42bd6597bc086e6d8d73b96a0219c0fd6a20f94f66f18f1c88e4be5af | dad611510e87cf92b364660db060205ca55b7a5a | 2026-11-16 | Exact one-click overlap counts and matching certificates on finite graphs. | matchings and K4 count carried by DER-10552; full census owed at OWE"
         }
       ]
     },
@@ -5216,7 +5216,7 @@
           "store_id": null,
           "score": 0.2678,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/src/institution.rs",
+            "repo_path": "code/rust/cognitive_warfare/institution.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -5224,7 +5224,7 @@
             "sha256": "017f59b9619ff0f204ddab8b1659fc626018d6121fd38415dd9916c8e8922b47",
             "orig_ext": ".rs"
           },
-          "text_preview": "# `code/cognitive_warfare/src/institution.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/cognitive_warfare/src/institution.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `017f59b9619ff0f204ddab8b1659fc626018d6121fd38415dd9916c8e8922b47`\n\n```rust\n//! The finite reserve institution used as the Paper 011 baseline: th"
+          "text_preview": "# `code/rust/cognitive_warfare/institution.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/cognitive_warfare/institution.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `017f59b9619ff0f204ddab8b1659fc626018d6121fd38415dd9916c8e8922b47`\n\n```rust\n//! The finite reserve institution used as the Paper 011 baseline: th"
         },
         {
           "result_index": 3,
@@ -5250,7 +5250,7 @@
           "store_id": null,
           "score": 0.2605,
           "attributes": {
-            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/witnessed_difference_programme.md",
+            "repo_path": "atlas/ANA-004-WDP/paper.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -5301,7 +5301,7 @@
           "store_id": null,
           "score": 0.2523,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/src/proof_obligations.rs",
+            "repo_path": "code/rust/cognitive_warfare/proof_obligations.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -5309,7 +5309,7 @@
             "sha256": "3bcf86c287ca496fc7f7da0716c570ee4055639403640b2c79b08f9de80c40e8",
             "orig_ext": ".rs"
           },
-          "text_preview": "# `code/cognitive_warfare/src/proof_obligations.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/cognitive_warfare/src/proof_obligations.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `3bcf86c287ca496fc7f7da0716c570ee4055639403640b2c79b08f9de80c40e8`\n\n```rust\n//! Fixtures for the synthetic reserve ledger. The proof "
+          "text_preview": "# `code/rust/cognitive_warfare/proof_obligations.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/cognitive_warfare/proof_obligations.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `3bcf86c287ca496fc7f7da0716c570ee4055639403640b2c79b08f9de80c40e8`\n\n```rust\n//! Fixtures for the synthetic reserve ledger. The proof "
         },
         {
           "result_index": 8,
@@ -5318,7 +5318,7 @@
           "store_id": null,
           "score": 0.2504,
           "attributes": {
-            "repo_path": "code/rust/src/spine/information/omega_solvers_terms_gate_bench.rs",
+            "repo_path": "code/rust/math/information_theory/information/omega_solvers_terms_gate_bench.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -5335,7 +5335,7 @@
           "store_id": null,
           "score": 0.2503,
           "attributes": {
-            "repo_path": "code/rust/src/wdp/chapters/ch02_residuals_witness.rs",
+            "repo_path": "code/rust/wdp/chapters/ch02_residuals_witness.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -5343,7 +5343,7 @@
             "sha256": "f47dd821093bcd989ae8583e2c24eb363524dc18bbeecd51e67bddc331e72305",
             "orig_ext": ".rs"
           },
-          "text_preview": "# `code/rust/src/wdp/chapters/ch02_residuals_witness.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/src/wdp/chapters/ch02_residuals_witness.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `f47dd821093bcd989ae8583e2c24eb363524dc18bbeecd51e67bddc331e72305`\n\n```rust\n//! Chapter 2: typed witness tokens. Seven role"
+          "text_preview": "# `code/rust/wdp/chapters/ch02_residuals_witness.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/wdp/chapters/ch02_residuals_witness.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `f47dd821093bcd989ae8583e2c24eb363524dc18bbeecd51e67bddc331e72305`\n\n```rust\n//! Chapter 2: typed witness tokens. Seven role"
         },
         {
           "result_index": 10,
@@ -5360,7 +5360,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "| last admitted state carried by DER-10556; row replay owed at OWE-8029; copy at code/cognitive_warfare/tests/guarded_updates.rs |\n| code/rust/tests/inquiry_boundary.rs | 70b71575d669369f9464982a6d979ee78a34976140f52d7fa92bb9afdd013cd0 | eb1089653539be9ea14c7c86426487ab1cfceb72 | 2026-11-16 | Rust fn boolean_tables<const. | comparison and decoder numerals carried by DER-10558; three-window count s"
+          "text_preview": "| last admitted state carried by DER-10556; row replay owed at OWE-8029; copy at code/rust/cognitive_warfare/tests/guarded_updates.rs |\n| code/rust/tests/inquiry_boundary.rs | 70b71575d669369f9464982a6d979ee78a34976140f52d7fa92bb9afdd013cd0 | eb1089653539be9ea14c7c86426487ab1cfceb72 | 2026-11-16 | Rust fn boolean_tables<const. | comparison and decoder numerals carried by DER-10558; three-window count s"
         },
         {
           "result_index": 11,
@@ -5377,7 +5377,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "| overlap counts carried by DER-10555; amplitude comparison owed at OWE-8028; copy at code/cognitive_warfare/tests/finite_support_gluing.rs |\n| code/rust/tests/future_equivalence_partition.rs | c1904d7c45818fc9f930768f0ad7538ab3b532955e91c6b876f1dec24162c08e | fc0b52ecf5710e228a828a7dcd670c4c28544cd7 | 2026-11-16 | Rust fn equal_by_pair_search(. | partition fixtures carried by DER-10558; row searc"
+          "text_preview": "| overlap counts carried by DER-10555; amplitude comparison owed at OWE-8028; copy at code/rust/cognitive_warfare/tests/finite_support_gluing.rs |\n| code/rust/tests/future_equivalence_partition.rs | c1904d7c45818fc9f930768f0ad7538ab3b532955e91c6b876f1dec24162c08e | fc0b52ecf5710e228a828a7dcd670c4c28544cd7 | 2026-11-16 | Rust fn equal_by_pair_search(. | partition fixtures carried by DER-10558; row searc"
         }
       ]
     }

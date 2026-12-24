@@ -51,7 +51,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/28_majorana/tfq_1147_maj_syndrome_recovery_criterion.md`
 
-- file: [dag/derivations/28_majorana/tfq_1147_maj_syndrome_recovery_criterion.md](../../../../../../dag/derivations/28_majorana/tfq_1147_maj_syndrome_recovery_criterion.md)
+- file: [dag/derivations/28_majorana/tfq_1147_maj_syndrome_recovery_criterion.md](../../../../../../28_majorana/tfq_1147_maj_syndrome_recovery_criterion.md)
 - sha256 (`lf-normalised`): `91276bb0cb94a612ecb768c0f3f15d9111a2058fdd0c4133c00dc07c2a73fa73`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1147

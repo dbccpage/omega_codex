@@ -8,7 +8,7 @@
 
 **Counterexamples / Excluded Scope**: countermodel: On a two-column Boolean heading, the singleton body {00} satisfies the unary project/join dependency, while the legal body {00,11} reconstructs the additional rows 01 and 10 from those projections. obstructs: Inferring relvar-level JD satisfaction from one stored body. countermodel: On a singleton heading, the maximal proper family omits its only attribute and therefore fails Covers, as singleton_maximal_not_cover proves. obstructs: Dropping the two-attribute term from the maximal-family reduction. A supplied FD-only theory still needs a sound and complete connection between its models and the implemented chase, including the partial-theory, budget and one-attribute branches. Those are subsequent proof slices.
 
-**Lean / Rust / Receipt Pointers**: [SixNf.lean](../../../lean4/SnfRetirement/SixNf.lean), [the source contract](../../../omega_engine_normal_forms/nf.classical.6nf.yaml), [the repaired checker](../../../code/rust/checks/normal_forms/domain/relational.rs), and [the performed check](sixnf_semantic_slice_receipt.json).
+**Lean / Rust / Receipt Pointers**: [SixNf.lean](../../../atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/SixNf.lean), [the source contract](../../../omega_engine_normal_forms/nf.classical.6nf.yaml), [the repaired checker](../../../code/rust/checks/normal_forms/domain/relational.rs), and [the performed check](sixnf_semantic_slice_receipt.json).
 
 countermodel: The body {00} reconstructs from its unary projections, but the legal body {00,11} has spurious reconstructions 01 and 10.
 obstructs: Treating one stored body as a decision about every legal body.

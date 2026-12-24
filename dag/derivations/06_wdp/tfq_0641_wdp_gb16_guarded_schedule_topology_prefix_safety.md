@@ -16,7 +16,7 @@ lean_module: "WitnessedDifference.GuardedScheduleTopology"
 lean_theorems:
   - "WitnessedDifference.GuardedScheduleTopology.prefixSafe_start"
   - "WitnessedDifference.GuardedScheduleTopology.prefixSafe_finish"
-rust_oracle: "code/rust/src/wdp_genesis_bridges/schedule_topology.rs"
+rust_oracle: "code/rust/wdp/genesis_bridges/schedule_topology.rs"
 test_tiers:
   unit: "code/rust/tests/port/genesis_bridges.rs"
   integration: "code/rust/tests/port/genesis_bridges.rs"

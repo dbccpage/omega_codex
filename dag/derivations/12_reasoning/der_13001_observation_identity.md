@@ -19,7 +19,7 @@ binding) and not statistical independence, which needs a joint error model (OWE-
 | Piece | Where |
 |---|---|
 | Lean, 18 theorems, no imports | `fm/lean/ObservationIdentity.lean` |
-| Rust kernel | `code/rust/src/spine/information/observation_identity.rs` |
+| Rust kernel | `code/rust/math/information_theory/information/observation_identity.rs` |
 | Rust tests (fixtures, 112,945 lists) | `code/rust/checks/checks_g03/tests/test_observation_identity.rs` |
 | Statement mutations (7) | `code/rust/checks/checks_g09/tests/test_observation_identity_mutations.rs` |
 

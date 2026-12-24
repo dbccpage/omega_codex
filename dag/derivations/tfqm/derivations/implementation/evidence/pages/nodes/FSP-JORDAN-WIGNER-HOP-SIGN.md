@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Rust: `code/rust/src/fsp/tests/jordan_wigner_hop_sign.rs`
+### Rust: `code/rust/sciences/physics/quantum_physics/fermion_sign_problem/tests/jordan_wigner_hop_sign.rs`
 
-- file: [code/rust/src/fsp/tests/jordan_wigner_hop_sign.rs](../../../../../../code/rust/src/fsp/tests/jordan_wigner_hop_sign.rs)
+- file: [code/rust/sciences/physics/quantum_physics/fermion_sign_problem/tests/jordan_wigner_hop_sign.rs](../../../../../../../../code/rust/sciences/physics/quantum_physics/fermion_sign_problem/tests/jordan_wigner_hop_sign.rs)
 - sha256 (`bytes`): `47abe175cb2cacefcaa20f59d4220055b14c0b97a2937fbbbfd674f31c1ee1af`
 - cited in: node.rust, record TFQ-1185
 - check: `cd code/rust && cargo test -p tfqm_fsp hop_sign_is_the_product_of_the_two_car_parities_on_six_modes`
@@ -55,9 +55,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Python: `atlas/archive/papers/core/fsp/code/sign_sql/exact_models.py`
+### Python: `atlas/ANA-320-FSP/code/sign_sql/exact_models.py`
 
-- file: [atlas/archive/papers/core/fsp/code/sign_sql/exact_models.py](../../../../../../atlas/archive/papers/core/fsp/code/sign_sql/exact_models.py)
+- file: [atlas/ANA-320-FSP/code/sign_sql/exact_models.py](../../../../../../../../atlas/ANA-320-FSP/code/sign_sql/exact_models.py)
 - sha256 (`bytes`): `4ed949a915cf5e3a290017ab798d47d16af3912c343d809c320c2543ad5820c3`
 - cited in: record TFQ-1185
 
@@ -83,7 +83,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1185_fsp_jordan_wigner_hop_sign.md`
 
-- file: [dag/derivations/26_fsp/tfq_1185_fsp_jordan_wigner_hop_sign.md](../../../../../../dag/derivations/26_fsp/tfq_1185_fsp_jordan_wigner_hop_sign.md)
+- file: [dag/derivations/26_fsp/tfq_1185_fsp_jordan_wigner_hop_sign.md](../../../../../../26_fsp/tfq_1185_fsp_jordan_wigner_hop_sign.md)
 - sha256 (`lf-normalised`): `672f4d47ebed436771f3ccddbc1ae6d3e40dbc15b12f3954e8b5edabdcd91172`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1185

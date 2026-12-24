@@ -123,7 +123,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "In lean4/PhaseKernels/QiMatrixCayley.lean, discharges OWE-9504 in Lean 4.33 core: constructs n x n matrices over Q(i) with conjugate transpose meeting the StarAlg terms of DER-11507, establishes trivial kernel of I + i s H for every self-adjoint H and rational half-step s via v* v + i s v* H v = 0, builds a constructive Gauss-Jordan two-sided inverse over Q(i), and checks unitary Cayley evolution U = (I - i s H)(I + i s H)^(-1) against first-order Euler norm growth.",
+  "statement": "In ../../../../fm/lean/Math/PhaseKernels/QiMatrixCayley.lean, discharges OWE-9504 in Lean 4.33 core: constructs n x n matrices over Q(i) with conjugate transpose meeting the StarAlg terms of DER-11507, establishes trivial kernel of I + i s H for every self-adjoint H and rational half-step s via v* v + i s v* H v = 0, builds a constructive Gauss-Jordan two-sided inverse over Q(i), and checks unitary Cayley evolution U = (I - i s H)(I + i s H)^(-1) against first-order Euler norm growth.",
   "statement_sha256": "fc246faabc38259be78340ef9dd9e713c27b5e1f8b2555ba8877dd31f6700750",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [

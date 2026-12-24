@@ -34,7 +34,7 @@ The standing claim is integer arithmetic on the count triple 4, 4, 1. It does no
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `code/rust/src/engine/engine_majorana/src/tetron.rs`:
   - `build_tetron_array`
-- `code/rust/src/wdp/lib.rs`:
+- `code/rust/wdp/lib.rs`:
   - `carrier_manifest`
 - `code/rust/src/engine/engine_majorana/src/noise_mc.rs`:
   - `noise_mc_planar_grid`

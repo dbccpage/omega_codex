@@ -1,7 +1,7 @@
 {
-  "atlas_change_log": "atlas/atlas_change_log.md section Observer-context editions",
+  "atlas_change_log": "atlas/documentation/claims_and_dag/atlas_change_log.md section Observer-context editions",
   "atlas_claim_ledger": "unchanged",
-  "atlas_md": "atlas/atlas.md contents link to atlas/archive/papers_013_014.md",
+  "atlas_md": "atlas/documentation/claims_and_dag/atlas.md contents link to atlas/archive/papers_013_014.md",
   "dag_json_modified": false,
   "reason": "Papers 009-012 are archive editions and are not DAG source nodes. verify_atlas requires node, bucket, kind, status, source-group, edge, and source-inventory counts to match dag/derivation_dag.json. Inserting four nodes without that recount fails the gate. The checks are recorded here and promoted only as archive receipts.",
   "source_revision": "51ef9154c86276f4bd740e93f21fe0a6f672d5bf",

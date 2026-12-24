@@ -130,7 +130,7 @@
           "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
           "corpus": "omega_codex",
           "converted_to_md": false,
-          "repo_path": "atlas/atlas_claim_ledger.md"
+          "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md"
         }
       },
       {
@@ -145,7 +145,7 @@
           "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
           "corpus": "omega_codex",
           "converted_to_md": false,
-          "repo_path": "dag/derivations/cw_migration/PROGRESS.md"
+          "repo_path": "dag/derivations/cw_migration/progress.md"
         }
       },
       {
@@ -160,7 +160,7 @@
           "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
           "corpus": "omega_codex",
           "converted_to_md": false,
-          "repo_path": "atlas/atlas.md"
+          "repo_path": "atlas/documentation/claims_and_dag/atlas.md"
         }
       },
       {
@@ -175,7 +175,7 @@
           "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
           "corpus": "omega_codex",
           "converted_to_md": false,
-          "repo_path": "atlas/atlas.md"
+          "repo_path": "atlas/documentation/claims_and_dag/atlas.md"
         }
       },
       {
@@ -204,7 +204,7 @@
       "queries": [
         "For DER-10568 (CW-M17-CATALOGUE), what CognitiveWarfare.Source Lean conventions, AtlasSpineLinks.lean numerals, der_10568 and derivation_unit_catalogue fixture records, and code/cognitive_warfare integration test conventions support a UnitCatalogue Lean/Rust check?",
         "omega_codex lean4/CognitiveWarfare/Source namespace theorem rfl by decide propext print axioms choice-free Lean 4.33 core source modules example",
-        "omega_codex fm/lean/CognitiveWarfare/AtlasSpineLinks.lean DER-10535 active reviewed nodes 27109 theorem numerals",
+        "omega_codex fm/lean/Aleph/0.3.5.9.0.AtlasSpineLinks.lean DER-10535 active reviewed nodes 27109 theorem numerals",
         "omega_codex der_10568 derivation_unit_catalogue.json schema_version policy source_group member_ids classification graph_links SHA d383e851190f0904dab69d6685054f0191804286e0efb25adec09cb94d646fdb",
         "omega_codex code/cognitive_warfare/tests inquiry-boundary Cargo.toml serde_json sha2 read fixture Path CARGO_MANIFEST_DIR negative controls tests Rust conventions"
       ],
@@ -370,7 +370,7 @@
           "store_id": null,
           "score": 0.2773,
           "attributes": {
-            "repo_path": "dag/derivations/cw_migration/PROGRESS.md",
+            "repo_path": "dag/derivations/cw_migration/progress.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "dag_derivations",
@@ -378,7 +378,7 @@
             "sha256": "febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/PROGRESS.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/progress.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
         },
         {
           "result_index": 10,
@@ -454,7 +454,7 @@
           "store_id": null,
           "score": 0.2169,
           "attributes": {
-            "repo_path": "fm/lean/CognitiveWarfare/AtlasSpineLinks.lean",
+            "repo_path": "fm/lean/Aleph/0.3.5.9.0.AtlasSpineLinks.lean",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "lean4",
@@ -462,7 +462,7 @@
             "sha256": "a8f45a1b4de3ac5456a50d5c8e86277bebd30a3e151d3ebf54b14389b0ae9b31",
             "orig_ext": ".lean"
           },
-          "text_preview": "# `fm/lean/CognitiveWarfare/AtlasSpineLinks.lean`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `fm/lean/CognitiveWarfare/AtlasSpineLinks.lean`\n- **Original Extension:** `.lean`\n- **Original SHA-256:** `a8f45a1b4de3ac5456a50d5c8e86277bebd30a3e151d3ebf54b14389b0ae9b31`\n\n```lean\n/-!\nChoice-free finite checks for the atlas spine manuscript an"
+          "text_preview": "# `fm/lean/Aleph/0.3.5.9.0.AtlasSpineLinks.lean`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `fm/lean/Aleph/0.3.5.9.0.AtlasSpineLinks.lean`\n- **Original Extension:** `.lean`\n- **Original SHA-256:** `a8f45a1b4de3ac5456a50d5c8e86277bebd30a3e151d3ebf54b14389b0ae9b31`\n\n```lean\n/-!\nChoice-free finite checks for the atlas spine manuscript an"
         },
         {
           "result_index": 2,
@@ -488,7 +488,7 @@
           "store_id": null,
           "score": 0.2746,
           "attributes": {
-            "repo_path": "dag/derivations/cw_migration/PROGRESS.md",
+            "repo_path": "dag/derivations/cw_migration/progress.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "dag_derivations",
@@ -496,7 +496,7 @@
             "sha256": "febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/PROGRESS.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/progress.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
         },
         {
           "result_index": 4,
@@ -505,7 +505,7 @@
           "store_id": null,
           "score": 0.2739,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -513,7 +513,7 @@
             "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
             "orig_ext": ".md"
           },
-          "text_preview": "Each note names a module of the crate code/cognitive_warfare and its test file. The crate tests code/cognitive_warfare/tests/archived_born_support.rs (3 tests), code/cognitive_warfare/tests/biased_cycle.rs (4 tests), code/cognitive_warfare/tests/binary_cycle_feasibility.rs (8 tests), code/cognitive_warfare/tests/cochain_exactness.rs (9 tests), code/cognitive_warfare/tests/constraint_triangle.rs (2"
+          "text_preview": "Each note names a module of the crate code/cognitive_warfare and its test file. The crate tests code/rust/cognitive_warfare/tests/archived_born_support.rs (3 tests), code/rust/cognitive_warfare/tests/biased_cycle.rs (4 tests), code/rust/cognitive_warfare/tests/binary_cycle_feasibility.rs (8 tests), code/rust/cognitive_warfare/tests/cochain_exactness.rs (9 tests), code/rust/cognitive_warfare/tests/constraint_triangle.rs (2"
         },
         {
           "result_index": 5,
@@ -547,7 +547,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "| checked by DER-10552; amplitude prose owed at OWE-8027; copy at code/cognitive_warfare/tests/archived_born_support.rs |\n| code/rust/tests/biased_cycle.rs | 19b259061126843d63e4dc7b9253ae9a98f5d070a09ca305d43ef19990f9e66d | 8dc2366e9eb93812764e6455d97bd8c236c20bf2 | 2026-11-16 | Rust fn q(n:. | checked by DER-10550; copy at code/cognitive_warfare/tests/biased_cycle.rs |\n| code/rust/tests/binary_c"
+          "text_preview": "| checked by DER-10552; amplitude prose owed at OWE-8027; copy at code/rust/cognitive_warfare/tests/archived_born_support.rs |\n| code/rust/tests/biased_cycle.rs | 19b259061126843d63e4dc7b9253ae9a98f5d070a09ca305d43ef19990f9e66d | 8dc2366e9eb93812764e6455d97bd8c236c20bf2 | 2026-11-16 | Rust fn q(n:. | checked by DER-10550; copy at code/rust/cognitive_warfare/tests/biased_cycle.rs |\n| code/rust/tests/binary_c"
         },
         {
           "result_index": 7,
@@ -564,7 +564,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "| copied to fm/lean/Math/CognitiveWarfare/Source/CheckedArchive.lean, ported to Lean 4.33, axioms within propext and Quot.sound (M24) |\n| lean4/CochainExactness.lean | 1ab02b59ea69e06bc2095470be8ce8335e940e8c29e36b0e4cdfdb2151454999 | 0027e450a7c4a3614abf325a7af1b76a7e6e3f80 | 2026-11-16 | Alternating deletion of one vertex, starting with a positive sign. -/ | owed at OWE-8032: core Rat brings Classical."
+          "text_preview": "| copied to fm/lean/Aleph/0.2.4.12.0.CheckedArchive.lean, ported to Lean 4.33, axioms within propext and Quot.sound (M24) |\n| lean4/CochainExactness.lean | 1ab02b59ea69e06bc2095470be8ce8335e940e8c29e36b0e4cdfdb2151454999 | 0027e450a7c4a3614abf325a7af1b76a7e6e3f80 | 2026-11-16 | Alternating deletion of one vertex, starting with a positive sign. -/ | owed at OWE-8032: core Rat brings Classical."
         },
         {
           "result_index": 8,
@@ -581,7 +581,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "| checked by DER-10553; error names owed at OWE-8028; copy at code/cognitive_warfare/tests/cochain_exactness.rs |\n| code/rust/tests/constraint_triangle.rs | 23dc097e260aaff6eddef6295997cc8f31903b177c09609a5f211e4454858a41 | a29f63e1eafa285dd6ea481e32e84dab59e519ee | 2026-11-16 | Rust fn matching_local_projections_and_satisfiable_pairs_can_have_no_global_assignment(). | checked by DER-10549; copy a"
+          "text_preview": "| checked by DER-10553; error names owed at OWE-8028; copy at code/rust/cognitive_warfare/tests/cochain_exactness.rs |\n| code/rust/tests/constraint_triangle.rs | 23dc097e260aaff6eddef6295997cc8f31903b177c09609a5f211e4454858a41 | a29f63e1eafa285dd6ea481e32e84dab59e519ee | 2026-11-16 | Rust fn matching_local_projections_and_satisfiable_pairs_can_have_no_global_assignment(). | checked by DER-10549; copy a"
         },
         {
           "result_index": 9,
@@ -632,7 +632,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "| joint-stop numerals carried by DER-10561; five-tick search owed at OWE-8030; copy at code/cognitive_warfare/tests/joint_report_stopping.rs |\n| code/rust/tests/latency_endpoints.rs | 3639e3e2431b883690a474d7a8f74543d1c68f26c5c14b3daad7cf913b998fde | 34faa21b39ba6ad28c315f08f94d01f0783bb359 | 2026-11-16 | Rust fn rational(numerator:. | clip and profile cost carried by DER-10558; warmup names owed "
+          "text_preview": "| joint-stop numerals carried by DER-10561; five-tick search owed at OWE-8030; copy at code/rust/cognitive_warfare/tests/joint_report_stopping.rs |\n| code/rust/tests/latency_endpoints.rs | 3639e3e2431b883690a474d7a8f74543d1c68f26c5c14b3daad7cf913b998fde | 34faa21b39ba6ad28c315f08f94d01f0783bb359 | 2026-11-16 | Rust fn rational(numerator:. | clip and profile cost carried by DER-10558; warmup names owed "
         }
       ]
     },
@@ -645,7 +645,7 @@
         "\"derivation_unit_catalogue.json\" \"d383e851190f0904dab69d6685054f0191804286e0efb25adec09cb94d646fdb\"",
         "\"source_group\" \"member_ids\" \"graph_links\" \"unit_kind\" derivation-unit catalogue triage policy",
         "\"code/cognitive_warfare/Cargo.toml\" \"inquiry-boundary\" serde sha2",
-        "\"fm/lean/Math/CognitiveWarfare/Source/CheckedArchive.lean\" namespace theorem standalone core",
+        "\"fm/lean/Aleph/0.2.4.12.0.CheckedArchive.lean\" namespace theorem standalone core",
         "\"active\" \"27109\" \"AtlasSpineLinks\" reviewed nodes graph"
       ],
       "result_count": 12,
@@ -665,7 +665,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "| collision examples carried by DER-10561; three-state search owed at OWE-8030; copy at code/cognitive_warfare/tests/report_fibers.rs |\n| code/rust/tests/report_grounded_ranking.rs | 81fcf0a4bc31f4c2f7f188b5beae4b9a1e8260e0ef0a0c41dc563e3485ee9650 | 1769ce5830a33f34d9d15926f19f1f450660ae81 | 2026-11-16 | Rust fn hold_and_sync_attains_the_serial_refusal_deadline(). | hold-sync and grounded order ca"
+          "text_preview": "| collision examples carried by DER-10561; three-state search owed at OWE-8030; copy at code/rust/cognitive_warfare/tests/report_fibers.rs |\n| code/rust/tests/report_grounded_ranking.rs | 81fcf0a4bc31f4c2f7f188b5beae4b9a1e8260e0ef0a0c41dc563e3485ee9650 | 1769ce5830a33f34d9d15926f19f1f450660ae81 | 2026-11-16 | Rust fn hold_and_sync_attains_the_serial_refusal_deadline(). | hold-sync and grounded order ca"
         },
         {
           "result_index": 1,
@@ -682,7 +682,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "| support numerals carried by DER-10548; copy at code/cognitive_warfare/tests/task_compression.rs |\n| code/rust/tests/whole_fiber.rs | cd33071c7da88fe5f66cc0698ebe68aebc714d3f0963e1ad16a21556330da65c | 1e737774e876418cc99a1a2fe875ff0127d216a5 | 2026-11-16 | Rust fn accepts_the_union_of_all_sound_rules_in_small_models(). | carried by DER-153; copy at code/cognitive_warfare/tests/whole_fiber.rs |\n| "
+          "text_preview": "| support numerals carried by DER-10548; copy at code/rust/cognitive_warfare/tests/task_compression.rs |\n| code/rust/tests/whole_fiber.rs | cd33071c7da88fe5f66cc0698ebe68aebc714d3f0963e1ad16a21556330da65c | 1e737774e876418cc99a1a2fe875ff0127d216a5 | 2026-11-16 | Rust fn accepts_the_union_of_all_sound_rules_in_small_models(). | carried by DER-153; copy at code/rust/cognitive_warfare/tests/whole_fiber.rs |\n| "
         },
         {
           "result_index": 2,
@@ -810,7 +810,7 @@
           "store_id": null,
           "score": 0.2553,
           "attributes": {
-            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/code/derivation_controls/prod_p3_next_2/derivation.md",
+            "repo_path": "atlas/ANA-004-WDP/code/derivation_controls/prod_p3_next_2/derivation.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -818,7 +818,7 @@
             "sha256": "2fac38c7ee0c7036b90b793b660caa2fb9f297a379a382e646882bbac383b3e2",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/code/derivation_controls/prod_p3_next_2/derivation.md` | **SHA-256:** `2fac38c7ee0c7036b90b793b660caa2fb9f297a379a382e646882bbac383b3e2`\n\n# PROD-P3-NEXT-2\n\nGoal id: PROD-P3-NEXT-2\n\nSelected scope for PROD-P3-NEXT-2 is recorded in"
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/ANA-004-WDP/code/derivation_controls/prod_p3_next_2/derivation.md` | **SHA-256:** `2fac38c7ee0c7036b90b793b660caa2fb9f297a379a382e646882bbac383b3e2`\n\n# PROD-P3-NEXT-2\n\nGoal id: PROD-P3-NEXT-2\n\nSelected scope for PROD-P3-NEXT-2 is recorded in"
         },
         {
           "result_index": 10,
@@ -844,7 +844,7 @@
           "store_id": null,
           "score": 0.2531,
           "attributes": {
-            "repo_path": "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/gravity_measurement_pending_review.md",
+            "repo_path": "experiments/004_jenny_tuft_hopf_fibrations/gravity_measurement_pending_review.md",
             "converted_to_md": false,
             "corpus": "tfqm",
             "section": "atlas_archive",
@@ -911,7 +911,7 @@
           "store_id": null,
           "score": 0.2756,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/tests/papers_009_011.rs",
+            "repo_path": "code/rust/cognitive_warfare/tests/papers_009_011.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -919,7 +919,7 @@
             "sha256": "ee21594e7b633ab06d8be01d2395cf9c4d1bcd6d396defe0a2349b5fbc197845",
             "orig_ext": ".rs"
           },
-          "text_preview": "# `code/cognitive_warfare/tests/papers_009_011.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/cognitive_warfare/tests/papers_009_011.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `ee21594e7b633ab06d8be01d2395cf9c4d1bcd6d396defe0a2349b5fbc197845`\n\n```rust\n//! Adversarial and negative-control tests for Papers 009-0"
+          "text_preview": "# `code/rust/cognitive_warfare/tests/papers_009_011.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/cognitive_warfare/tests/papers_009_011.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `ee21594e7b633ab06d8be01d2395cf9c4d1bcd6d396defe0a2349b5fbc197845`\n\n```rust\n//! Adversarial and negative-control tests for Papers 009-0"
         },
         {
           "result_index": 3,
@@ -961,7 +961,7 @@
           "store_id": null,
           "score": 0.258,
           "attributes": {
-            "repo_path": "code/cognitive_warfare/tests/task_compression.rs",
+            "repo_path": "code/rust/cognitive_warfare/tests/task_compression.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -969,7 +969,7 @@
             "sha256": "44ae31e3255efd1ba5f2ee3b086d5c71aca4fb111a665c80ca3eec997b7ccf59",
             "orig_ext": ".rs"
           },
-          "text_preview": "# `code/cognitive_warfare/tests/task_compression.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/cognitive_warfare/tests/task_compression.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `44ae31e3255efd1ba5f2ee3b086d5c71aca4fb111a665c80ca3eec997b7ccf59`\n\n```rust\nuse inquiry_boundary::deficiency_lp::ProblemError;\r\nuse"
+          "text_preview": "# `code/rust/cognitive_warfare/tests/task_compression.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/cognitive_warfare/tests/task_compression.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `44ae31e3255efd1ba5f2ee3b086d5c71aca4fb111a665c80ca3eec997b7ccf59`\n\n```rust\nuse inquiry_boundary::deficiency_lp::ProblemError;\r\nuse"
         },
         {
           "result_index": 6,
@@ -1063,7 +1063,7 @@
           "store_id": null,
           "score": 0.2512,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -1082,7 +1082,7 @@
       "status": "completed",
       "queries": [
         "\"27109\" \"namespace AtlasSpineLinks\" \"theorem\" active reviewed ledger status",
-        "\"fm/lean/Math/CognitiveWarfare/Source/AdaptiveQueries.lean\" namespace",
+        "\"fm/lean/Aleph/0.2.4.10.0.AdaptiveQueries.lean\" namespace",
         "\"derivation_unit_catalogue.json\" source groups standalone \"derivation_candidate\" catalogue triage \"member_ids\" CW-M17-CATALOGUE"
       ],
       "result_count": 12,
@@ -1094,7 +1094,7 @@
           "store_id": null,
           "score": 0.2775,
           "attributes": {
-            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/02_requiring_derivation/meron_analytic_response.md",
+            "repo_path": "atlas/ANA-004-WDP/docs/02_requiring_derivation/meron_analytic_response.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -1102,7 +1102,7 @@
             "sha256": "15e339dc3a0be02e403c335caf59841185a4aea74ec57da20f3185bf107aa8cd",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/02_requiring_derivation/meron_analytic_response.md` | **SHA-256:** `15e339dc3a0be02e403c335caf59841185a4aea74ec57da20f3185bf107aa8cd`\n\n# A uniform analytic source and pointwise Meron response\n\nThis continues the [actual sour"
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/ANA-004-WDP/docs/02_requiring_derivation/meron_analytic_response.md` | **SHA-256:** `15e339dc3a0be02e403c335caf59841185a4aea74ec57da20f3185bf107aa8cd`\n\n# A uniform analytic source and pointwise Meron response\n\nThis continues the [actual sour"
         },
         {
           "result_index": 1,
@@ -1247,7 +1247,7 @@
           "store_id": null,
           "score": 0.2444,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -1255,7 +1255,7 @@
             "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
             "orig_ext": ".md"
           },
-          "text_preview": "[The pointed initiality crosswalk](../dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pointed-initiality-and-tfq-claim-aliases) links DER-102, the Genesis source and TFQ-0455. The entry records the exact morphism and Rust check, the Lean toolchain axiom results and the three paper aliases.\n\n[The TFQ Markdown alias review](../dag/derivations/architecture"
+          "text_preview": "[The pointed initiality crosswalk](../architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md#pointed-initiality-and-tfq-claim-aliases) links DER-102, the Genesis source and TFQ-0455. The entry records the exact morphism and Rust check, the Lean toolchain axiom results and the three paper aliases.\n\n[The TFQ Markdown alias review](../dag/derivations/architecture"
         },
         {
           "result_index": 10,
@@ -1423,7 +1423,7 @@
           "store_id": null,
           "score": 0.2743,
           "attributes": {
-            "repo_path": "atlas/archive/060_projection_obstruction/010_projection_obstruction/TEST_READY.md",
+            "repo_path": "atlas/ANA-008-PROJ-OBS/000_projection_obstruction/TEST_READY.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -1472,7 +1472,7 @@
           "store_id": null,
           "score": 0.2658,
           "attributes": {
-            "repo_path": "atlas/archive/100_cognitive_warfare/040_bell_positive_extensions_and_projection_residuals/docs/source_inputs/wdp_continuum/coda_cs_q_bridge.md",
+            "repo_path": "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/docs/source_inputs/wdp_continuum/coda_cs_q_bridge.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -1569,7 +1569,7 @@
           "store_id": null,
           "score": 0.2465,
           "attributes": {
-            "repo_path": "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/README.md",
+            "repo_path": "experiments/004_jenny_tuft_hopf_fibrations/README.md",
             "converted_to_md": false,
             "corpus": "tfqm",
             "section": "atlas_archive",
@@ -1586,7 +1586,7 @@
           "store_id": null,
           "score": 0.2401,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -1637,7 +1637,7 @@
           "store_id": null,
           "score": 0.2295,
           "attributes": {
-            "repo_path": "atlas/archive/education/complete_and_unified_gauge_theory_with_gravity/README.md",
+            "repo_path": "experiments/004_jenny_tuft_hopf_fibrations/README.md",
             "converted_to_md": false,
             "corpus": "tfqm",
             "section": "atlas_archive",
@@ -1751,7 +1751,7 @@
           "store_id": null,
           "score": 0.2795,
           "attributes": {
-            "repo_path": "atlas/archive/060_projection_obstruction/040_so_k_invariant_gauge_classification/docs/descriptions.md",
+            "repo_path": "atlas/ANA-008-PROJ-OBS/040_so_k_invariant_gauge_classification/docs/descriptions.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -1759,7 +1759,7 @@
             "sha256": "8379ab3601eeaf8092c5fb7387b51722c19f931deed06ef420d79e2e9a94d7d0",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/060_projection_obstruction/040_so_k_invariant_gauge_classification/docs/descriptions.md` | **SHA-256:** `8379ab3601eeaf8092c5fb7387b51722c19f931deed06ef420d79e2e9a94d7d0`\n\n# SO(k)-Invariant Gauge Rigidity for Declared Euclidean Stalks: Local \u2113\u00b2 Selection and Outer \u2113\u00b9 Aggregation (GS-002)\n\nSubtit"
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/ANA-008-PROJ-OBS/040_so_k_invariant_gauge_classification/docs/descriptions.md` | **SHA-256:** `8379ab3601eeaf8092c5fb7387b51722c19f931deed06ef420d79e2e9a94d7d0`\n\n# SO(k)-Invariant Gauge Rigidity for Declared Euclidean Stalks: Local \u2113\u00b2 Selection and Outer \u2113\u00b9 Aggregation (GS-002)\n\nSubtit"
         },
         {
           "result_index": 2,
@@ -1785,7 +1785,7 @@
           "store_id": null,
           "score": 0.2692,
           "attributes": {
-            "repo_path": "dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/12_post_seal_adversary_and_roadmap.md",
+            "repo_path": "dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_12_post_seal_adversary_and_roadmap.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "dag_derivations",
@@ -1904,7 +1904,7 @@
           "store_id": null,
           "score": 0.2431,
           "attributes": {
-            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/code/derivation_controls/prod_p3_next_2/derivation.md",
+            "repo_path": "atlas/ANA-004-WDP/code/derivation_controls/prod_p3_next_2/derivation.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -1912,7 +1912,7 @@
             "sha256": "2fac38c7ee0c7036b90b793b660caa2fb9f297a379a382e646882bbac383b3e2",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/code/derivation_controls/prod_p3_next_2/derivation.md` | **SHA-256:** `2fac38c7ee0c7036b90b793b660caa2fb9f297a379a382e646882bbac383b3e2`\n\n# PROD-P3-NEXT-2\n\nGoal id: PROD-P3-NEXT-2\n\nSelected scope for PROD-P3-NEXT-2 is recorded in"
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/ANA-004-WDP/code/derivation_controls/prod_p3_next_2/derivation.md` | **SHA-256:** `2fac38c7ee0c7036b90b793b660caa2fb9f297a379a382e646882bbac383b3e2`\n\n# PROD-P3-NEXT-2\n\nGoal id: PROD-P3-NEXT-2\n\nSelected scope for PROD-P3-NEXT-2 is recorded in"
         },
         {
           "result_index": 11,
@@ -1989,5 +1989,5 @@
       }
     }
   ],
-  "output_text": "**DER-10568 needs two distinct checks:** Rust must read the pinned bytes and count the actual IDs; Lean can then state what follows from the corresponding row invariant. A Lean identity such as `27073 + 36 = 27109` cannot identify 36 particular records.\n\nThe current registration lists DER-10568 as owed and recognizes integration tests under `code/cognitive_warfare/tests`: `omega_codex__dag__derivations__cw_migration__der_10568_bulk_registration.md`, file_id `file-Cj4uJzue5PokMqHWMWXNYf`.  The byte length and digest have independent support in `omega_codex__dag__derivations__cw_migration__source_receipts.md`, file_id `file-1qakCXfcH3nFwye6uTH4vS`; that receipt says the catalogue body was not read for its entry. The same file records the Lean 4.33 axiom limits for `CognitiveWarfare.Source` modules. \ue200filecite\ue202turn2file0\ue202turn1file7\ue201 I use the row counts in the question as expected values, not as results of a run here. The four deliverables below are proposed file contents; I have not run Lean or Cargo or changed the DAG.\n\nOne cross-reference matters: **DER-10535 is the atlas-spine reference; DER-10538 is the specific ledger-arithmetic node for 27,109.** The ledger explicitly distinguishes its numeral from a replay of the individual rows: `omega_codex__atlas__atlas_claim_ledger.md`, file_id `file-RuFRCgPM5xSJwqBmrAAsDw`.  Cross-matching two catalogues would be a separate operation, as illustrated in the HLC2 literature (`LIB-013843_mnras_00_1_2023_hlc2_a_hi.md`, file_id `file-99GE31UZ8XA7Hn1ukdZGC8`); no cross-catalogue match is assumed here. \n\n### 1. `fm/lean/ProofChecks/CognitiveWarfare/Source/UnitCatalogue.lean`\n\nThis follows the no-explicit-import, short-namespace style of `omega_codex__lean4__CognitiveWarfare__AtlasSpineLinks.lean.md`, file_id `file-5VfxxLvppa5irBqgEa9tLZ`.  `splitRows` partitions **row occurrences**; it does not claim to establish string-ID uniqueness from a `UnitRow` that contains no IDs.\n\n```lean4\nnamespace UnitCatalogue\n\ninductive UnitKind where\n  | standalone\n  | sourceGroup\nderiving DecidableEq\n\ninductive Classification where\n  | archiveAdministration\n  | derivationCandidate\n  | executableEvidence\n  | expositoryContext\n  | literatureScope\n  | modelContract\nderiving DecidableEq\n\ninductive MemberPrefix where\n  | SRC\n  | REV\n  | AUD\n  | CLAIM\nderiving DecidableEq\n\nstructure UnitRow where\n  unitKind : UnitKind\n  classification : Classification\n  members : Nat\n  graphLinks : Nat\n  -- The entire member_ids list equals [source_group].\n  sameIdAsGroup : Bool\nderiving DecidableEq\n\ndef classCount : Classification \u2192 Nat\n  | .archiveAdministration => 1129\n  | .derivationCandidate => 2079\n  | .executableEvidence => 937\n  | .expositoryContext => 3487\n  | .literatureScope => 233\n  | .modelContract => 661\n\ndef kindCount : UnitKind \u2192 Nat\n  | .sourceGroup => 5271\n  | .standalone => 3255\n\ndef prefixCount : MemberPrefix \u2192 Nat\n  | .SRC => 26970\n  | .REV => 60\n  | .AUD => 41\n  | .CLAIM => 2\n\ntheorem class_total :\n    classCount .archiveAdministration + classCount .derivationCandidate +\n    classCount .executableEvidence + classCount .expositoryContext +\n    classCount .literatureScope + classCount .modelContract = 8526 := by\n  change (1129 : Nat) + 2079 + 937 + 3487 + 233 + 661 = 8526\n  rfl\n\ntheorem kind_total : kindCount .sourceGroup + kindCount .standalone = 8526 := by\n  change (5271 : Nat) + 3255 = 8526\n  rfl\n\ntheorem prefix_total :\n    prefixCount .SRC + prefixCount .REV + prefixCount .AUD + prefixCount .CLAIM =\n      27073 := by\n  change (26970 : Nat) + 60 + 41 + 2 = 27073\n  rfl\n\ntheorem snapshot_gap :\n    (27073 : Nat) + 36 = 27109 \u2227 (27073 : Nat) < 27109 :=\n  \u27e8rfl, by decide\u27e9\n\ndef RowOK (r : UnitRow) : Prop :=\n  0 < r.members \u2227 r.graphLinks = 0 \u2227\n    (r.unitKind = .standalone \u2192 r.members = 1 \u2227 r.sameIdAsGroup = true)\n\ndef CatalogueInvariant (rs : List UnitRow) : Prop :=\n  \u2200 r \u2208 rs, RowOK r\n\n-- First list: test true. Second list: test false. Both retain input order.\ndef splitRows (p : UnitRow \u2192 Bool) : List UnitRow \u2192 List UnitRow \u00d7 List UnitRow\n  | [] => ([], [])\n  | r :: rs =>\n    let t := splitRows p rs\n    match p r with\n    | true  => (r :: t.1, t.2)\n    | false => (t.1, r :: t.2)\n\ntheorem split_lengths (p : UnitRow \u2192 Bool) (rs : List UnitRow) :\n    (splitRows p rs).1.length + (splitRows p rs).2.length = rs.length := by\n  induction rs with\n  | nil => rfl\n  | cons r rs ih =>\n    cases b : p r with\n    | false =>\n      simp only [splitRows, b, List.length_cons]\n      exact congrArg Nat.succ ih\n    | true =>\n      simp only [splitRows, b, List.length_cons]\n      exact (Nat.succ_add _ _).trans (congrArg Nat.succ ih)\n\ntheorem split_membership (p : UnitRow \u2192 Bool) (r : UnitRow) (rs : List UnitRow) :\n    (r \u2208 (splitRows p rs).1 \u2194 r \u2208 rs \u2227 p r = true) \u2227\n    (r \u2208 (splitRows p rs).2 \u2194 r \u2208 rs \u2227 p r = false) := by\n  induction rs with\n  | nil => simp [splitRows]\n  | cons a rs ih =>\n    cases decEq r a with\n    | isTrue h =>\n      subst a\n      cases b : p r <;> simp [splitRows, b, List.mem_cons, ih.1, ih.2]\n    | isFalse h =>\n      cases b : p a <;> simp [splitRows, b, List.mem_cons, h, ih.1, ih.2]\n\ndef isStandalone (r : UnitRow) : Bool :=\n  match r.unitKind with\n  | .standalone => true\n  | .sourceGroup => false\n\ntheorem kind_partition (rs : List UnitRow) (r : UnitRow) :\n    (r \u2208 (splitRows isStandalone rs).1 \u2194 r \u2208 rs \u2227 r.unitKind = .standalone) \u2227\n    (r \u2208 (splitRows isStandalone rs).2 \u2194 r \u2208 rs \u2227 r.unitKind = .sourceGroup) := by\n  have h := split_membership isStandalone r rs\n  cases k : r.unitKind <;> simpa [isStandalone, k] using h\n\ntheorem standalone_shape {rs : List UnitRow} {r : UnitRow}\n    (v : CatalogueInvariant rs) (hr : r \u2208 rs) (hk : r.unitKind = .standalone) :\n    r.members = 1 \u2227 r.sameIdAsGroup = true :=\n  (v r hr).2.2 hk\n\n-- A shape witness, not a transcription of a named catalogue entry.\ndef singletonSource (c : Classification) : UnitRow :=\n  \u27e8.sourceGroup, c, 1, 0, false\u27e9\n\ntheorem singleton_source_ok (c : Classification) : RowOK (singletonSource c) := by\n  refine \u27e8Nat.zero_lt_succ 0, rfl, ?_\u27e9\n  intro h\n  change UnitKind.sourceGroup = UnitKind.standalone at h\n  cases h\n\ntheorem singleton_counterexample :\n    \u2203 r : UnitRow, CatalogueInvariant [r] \u2227 r.members = 1 \u2227\n      r.unitKind = .sourceGroup \u2227 r.unitKind \u2260 .standalone := by\n  refine \u27e8singletonSource .expositoryContext, ?_, rfl, rfl, by decide\u27e9\n  intro s hs\n  have e : s = singletonSource .expositoryContext := by simpa using hs\n  rw [e]\n  exact singleton_source_ok _\n\ntheorem split_all_left (p : UnitRow \u2192 Bool) (rs : List UnitRow) :\n    (\u2200 r \u2208 rs, p r = true) \u2192 splitRows p rs = (rs, []) := by\n  induction rs with\n  | nil => intro _; rfl\n  | cons r rs ih =>\n    intro h\n    have hh := h r (List.Mem.head _)\n    have ht := ih (fun s hs => h s (List.Mem.tail r hs))\n    simp [splitRows, hh, ht]\n\ndef noLinks (r : UnitRow) : Bool := decide (r.graphLinks = 0)\n\ntheorem graph_partition_iff (rs : List UnitRow) :\n    splitRows noLinks rs = (rs, []) \u2194 (\u2200 r \u2208 rs, r.graphLinks = 0) := by\n  constructor\n  \u00b7 intro h r hr\n    have hm : r \u2208 (splitRows noLinks rs).1 := by simpa only [h] using hr\n    have hb := ((split_membership noLinks r rs).1.mp hm).2\n    simpa [noLinks] using hb\n  \u00b7 intro h\n    apply split_all_left\n    intro r hr\n    simp [noLinks, h r hr]\n\ntheorem graph_partition_nonempty {rs : List UnitRow}\n    (v : CatalogueInvariant rs) (hne : rs \u2260 []) :\n    splitRows noLinks rs = (rs, []) \u2227 (splitRows noLinks rs).1 \u2260 [] := by\n  have z := (graph_partition_iff rs).2 (fun r hr => (v r hr).2.1)\n  exact \u27e8z, by simpa only [z] using hne\u27e9\n\ntheorem graph_counts_at_pin {rs : List UnitRow}\n    (v : CatalogueInvariant rs) (n : rs.length = 8526) :\n    ((splitRows noLinks rs).1.length, (splitRows noLinks rs).2.length) =\n      (8526, 0) := by\n  have ne : rs \u2260 [] := by\n    intro e\n    simp [e] at n\n  simp [(graph_partition_nonempty v ne).1, n]\n\n-- External flags in a model of the policy boundary, not fields read from JSON.\nstructure Review where\n  row : UnitRow\n  hasProof : Bool\n  endorsed : Bool\n\ndef triage (a : Review) : Classification := a.row.classification\n\ntheorem triage_ignores_flags (r : UnitRow) (p e p' e' : Bool) :\n    triage \u27e8r, p, e\u27e9 = triage \u27e8r, p', e'\u27e9 := rfl\n\ntheorem triage_not_evidence (c : Classification) :\n    \u00ac (\u2200 a : Review, RowOK a.row \u2192 triage a = c \u2192\n          a.hasProof = true \u2228 a.endorsed = true) := by\n  intro h\n  have bad := h \u27e8singletonSource c, false, false\u27e9 (singleton_source_ok c) rfl\n  exact (by decide : \u00ac (false = true \u2228 false = true)) bad\n\n#print axioms class_total\n#print axioms kind_total\n#print axioms prefix_total\n#print axioms snapshot_gap\n#print axioms split_lengths\n#print axioms split_membership\n#print axioms kind_partition\n#print axioms standalone_shape\n#print axioms singleton_source_ok\n#print axioms singleton_counterexample\n#print axioms split_all_left\n#print axioms graph_partition_iff\n#print axioms graph_partition_nonempty\n#print axioms graph_counts_at_pin\n#print axioms triage_ignores_flags\n#print axioms triage_not_evidence\n\nend UnitCatalogue\n```\n\n### 2. `code/cognitive_warfare/tests/unit_catalogue.rs`\n\nThe crate has a precedent for named negative-control tests in `omega_codex__code__cognitive_warfare__tests__papers_009_011.rs.md`, file_id `file-GdMna7DbRUQG4wq7Trkg9J`.  Here the byte check and the semantic check are separate: the controls mutate a decoded catalogue, so a digest mismatch cannot mask a missing row check.\n\n```rust\nuse serde::{de::IgnoredAny, Deserialize};\nuse sha2::{Digest, Sha256};\nuse std::{\n    collections::{BTreeMap, BTreeSet},\n    fs,\n    path::Path,\n};\n\nconst GROUPS: usize = 8_526;\nconst MEMBERS: usize = 27_073;\nconst SPINE_REVIEWED: usize = 27_109;\n\nconst CLASSES: [(&str, usize); 6] = [\n    (\"archive_administration\", 1129),\n    (\"derivation_candidate\", 2079),\n    (\"executable_evidence\", 937),\n    (\"expository_context\", 3487),\n    (\"literature_scope\", 233),\n    (\"model_contract\", 661),\n];\nconst KINDS: [(&str, usize); 2] = [(\"source_group\", 5271), (\"standalone\", 3255)];\nconst PREFIXES: [(&str, usize); 4] =\n    [(\"SRC\", 26_970), (\"REV\", 60), (\"AUD\", 41), (\"CLAIM\", 2)];\n\n#[derive(Deserialize)]\n#[serde(deny_unknown_fields)]\nstruct Catalogue {\n    schema_version: String,\n    #[serde(rename = \"generated_from\")]\n    _generated_from: IgnoredAny,\n    #[serde(rename = \"policy\")]\n    _policy: IgnoredAny,\n    counts: BTreeMap<String, usize>,\n    unit_counts: BTreeMap<String, usize>,\n    groups: Vec<Group>,\n}\n\n// Other group fields are covered by the byte pin, not interpreted by this test.\n#[derive(Deserialize)]\nstruct Group {\n    source_group: String,\n    unit_kind: String,\n    classification: String,\n    members: usize,\n    member_ids: Vec<String>,\n    graph_links: usize,\n}\n\nfn pinned_catalogue() -> Catalogue {\n    let path = Path::new(env!(\"CARGO_MANIFEST_DIR\"))\n        .join(\"../../dag/derivations/cw_migration/source/derivation_unit_catalogue.json\");\n    let bytes = fs::read(&path).expect(\"read M17 catalogue\");\n    assert_eq!(bytes.len(), 3_951_242, \"catalogue byte length\");\n    assert_eq!(\n        format!(\"{:x}\", Sha256::digest(&bytes)),\n        \"d383e851190f0904dab69d6685054f0191804286e0efb25adec09cb94d646fdb\",\n        \"catalogue SHA-256\"\n    );\n    serde_json::from_slice(&bytes).expect(\"decode pinned M17 catalogue\")\n}\n\n#[derive(Debug, PartialEq, Eq)]\nenum Bad {\n    Version,\n    GroupCount,\n    Class(usize),\n    Kind(usize),\n    Arity(usize),\n    Standalone(usize),\n    Links(usize),\n    Duplicate(usize),\n    Prefix(usize),\n    ClassCounts,\n    KindCounts,\n    MemberTotal,\n    PrefixCounts,\n    GroupSingletons,\n    SnapshotGap,\n}\n\nfn slot<const N: usize>(spec: &[(&str, usize); N], label: &str) -> Option<usize> {\n    spec.iter().position(|&(name, _)| name == label)\n}\n\n// Compare three things: the exact key set, each row tally, and each pinned value.\nfn header_matches<const N: usize>(\n    header: &BTreeMap<String, usize>,\n    spec: &[(&str, usize); N],\n    tally: &[usize; N],\n) -> bool {\n    header.len() == N\n        && spec.iter().zip(tally.iter()).all(|(&(name, pin), &actual)| {\n            actual == pin && header.get(name) == Some(&actual)\n        })\n}\n\n// Read the leading letter token, not a partial match such as SRC in SRCX.\nfn id_prefix(id: &str) -> &str {\n    let end = id.find(|c: char| !c.is_ascii_alphabetic()).unwrap_or(id.len());\n    &id[..end]\n}\n\nfn validate(c: &Catalogue) -> Result<(), Bad> {\n    if c.schema_version != \"1.1.0\" {\n        return Err(Bad::Version);\n    }\n    if c.groups.len() != GROUPS {\n        return Err(Bad::GroupCount);\n    }\n\n    let mut classes = [0usize; CLASSES.len()];\n    let mut kinds = [0usize; KINDS.len()];\n    let mut prefixes = [0usize; PREFIXES.len()];\n    let mut seen = BTreeSet::<&str>::new();\n    let mut member_sum = 0usize;\n    let mut group_singletons = 0usize;\n\n    for (i, r) in c.groups.iter().enumerate() {\n        classes[slot(&CLASSES, &r.classification).ok_or(Bad::Class(i))?] += 1;\n        kinds[slot(&KINDS, &r.unit_kind).ok_or(Bad::Kind(i))?] += 1;\n\n        if r.members == 0 || r.members != r.member_ids.len() {\n            return Err(Bad::Arity(i));\n        }\n        if r.graph_links != 0 {\n            return Err(Bad::Links(i));\n        }\n        if r.unit_kind == \"standalone\" {\n            if r.members != 1\n                || r.member_ids.as_slice() != std::slice::from_ref(&r.source_group)\n            {\n                return Err(Bad::Standalone(i));\n            }\n        } else if r.members == 1 {\n            // The only other accepted kind is source_group.\n            group_singletons += 1;\n        }\n\n        member_sum = member_sum.checked_add(r.members).ok_or(Bad::MemberTotal)?;\n        for id in &r.member_ids {\n            if !seen.insert(id.as_str()) {\n                return Err(Bad::Duplicate(i));\n            }\n            prefixes[slot(&PREFIXES, id_prefix(id)).ok_or(Bad::Prefix(i))?] += 1;\n        }\n    }\n\n    if !header_matches(&c.counts, &CLASSES, &classes) {\n        return Err(Bad::ClassCounts);\n    }\n    if !header_matches(&c.unit_counts, &KINDS, &kinds) {\n        return Err(Bad::KindCounts);\n    }\n    if member_sum != MEMBERS || seen.len() != member_sum {\n        return Err(Bad::MemberTotal);\n    }\n    if prefixes != PREFIXES.map(|(_, n)| n) || prefixes.iter().sum::<usize>() != member_sum {\n        return Err(Bad::PrefixCounts);\n    }\n    if group_singletons != 259 {\n        return Err(Bad::GroupSingletons);\n    }\n    if SPINE_REVIEWED.checked_sub(seen.len()) != Some(36) {\n        return Err(Bad::SnapshotGap);\n    }\n    Ok(())\n}\n\n#[test]\nfn pinned_catalogue_shape() {\n    assert_eq!(validate(&pinned_catalogue()), Ok(()));\n}\n\n#[test]\nfn rejects_changed_counts() {\n    let mut c = pinned_catalogue();\n\n    // The classification header still sums to 8526.\n    let saved = c.counts.clone();\n    *c.counts.get_mut(\"archive_administration\").unwrap() += 1;\n    *c.counts.get_mut(\"derivation_candidate\").unwrap() -= 1;\n    assert_eq!(validate(&c), Err(Bad::ClassCounts));\n    c.counts = saved;\n\n    let saved = c.unit_counts.clone();\n    *c.unit_counts.get_mut(\"source_group\").unwrap() -= 1;\n    *c.unit_counts.get_mut(\"standalone\").unwrap() += 1;\n    assert_eq!(validate(&c), Err(Bad::KindCounts));\n    c.unit_counts = saved;\n\n    c.groups[0].members += 1;\n    assert_eq!(validate(&c), Err(Bad::Arity(0)));\n}\n\n#[test]\nfn rejects_cross_group_duplicate() {\n    let mut c = pinned_catalogue();\n    // Select one SRC position per source group, in file order.\n    let (from, to) = {\n        let mut positions = c.groups.iter().enumerate()\n            .filter(|(_, r)| r.unit_kind == \"source_group\")\n            .filter_map(|(i, r)| {\n                r.member_ids.iter().position(|id| id_prefix(id) == \"SRC\")\n                    .map(|j| (i, j))\n            });\n        (positions.next().expect(\"first SRC group\"),\n         positions.next().expect(\"second SRC group\"))\n    };\n\n    // Lengths, prefix tallies, kind tags and standalone rows are unchanged.\n    let repeated = c.groups[from.0].member_ids[from.1].clone();\n    c.groups[to.0].member_ids[to.1] = repeated;\n    assert_eq!(validate(&c), Err(Bad::Duplicate(to.0)));\n}\n\n#[test]\nfn rejects_link_and_wrong_standalone_id() {\n    let mut c = pinned_catalogue();\n    c.groups[0].graph_links = 1;\n    assert_eq!(validate(&c), Err(Bad::Links(0)));\n    c.groups[0].graph_links = 0;\n\n    let i = c.groups.iter().position(|r| r.unit_kind == \"standalone\").unwrap();\n    c.groups[i].source_group.push('!');\n    assert_eq!(validate(&c), Err(Bad::Standalone(i)));\n}\n```\n\n### 3. `dag/derivations/cw_migration/der_10568_unit_catalogue.md`\n\n```markdown\n# DER-10568 \u00b7 Unit catalogue: row counts and member-ID partition\n\nCode: `CW-M17-CATALOGUE`  \nTerms (`holds_on`): `S0_lean_core_host`  \nInput: `dag/derivations/cw_migration/source/derivation_unit_catalogue.json`  \nSchema: `1.1.0`  \nBytes: `3951242`  \nSHA-256: `d383e851190f0904dab69d6685054f0191804286e0efb25adec09cb94d646fdb`  \nByte record: `source_receipts.md` (file_id `file-1qakCXfcH3nFwye6uTH4vS`).\n\n## What is counted\n\nThe unit of the two header histograms is a group, not a member ID.\nIn header order by class name, the counts are 1,129 archive administration,\n2,079 derivation candidate, 937 executable evidence, 3,487 expository\ncontext, 233 literature scope and 661 model contract. They sum to 8,526.\nCounting the same rows by kind gives 5,271 source groups and 3,255 standalone\nrows.\n\nThe Rust check reads every `member_ids` list. It requires a positive\n`members` value equal to that list's length and rejects an ID on its second\noccurrence, including a repeat within one row. The expected sum and distinct\ncount are both 27,073: 26,970 SRC, 60 REV, 41 AUD and 2 CLAIM. The partition\nis of the IDs listed in this file.\n\nEach standalone row must have `member_ids == [source_group]`. There are also\n259 source groups with one member. Thus 3,514 rows have one member, but only\n3,255 carry the standalone tag. The link split has all 8,526 rows on the\n`graph_links == 0` side and none on the positive side.\n\n## Checks and their scope\n\nLean module: `CognitiveWarfare.Source.UnitCatalogue` (namespace `UnitCatalogue`).  \nRust target: `code/cognitive_warfare/tests/unit_catalogue.rs`.\n\n| Layer | Theorem or test | Scope |\n|---|---|---|\n| Lean | `class_total`, `kind_total`, `prefix_total`, `snapshot_gap` | Arithmetic of the named marginals and the two snapshot sizes. |\n| Lean | `split_lengths`, `split_membership`, `kind_partition` | Row occurrences are counted once; membership in either output is characterized by the tag. |\n| Lean | `standalone_shape`, `singleton_source_ok`, `singleton_counterexample` | The standalone implication on valid lists and a valid singleton list witnessing failure of the converse based on size alone. |\n| Lean | `split_all_left`, `graph_partition_iff`, `graph_partition_nonempty`, `graph_counts_at_pin` | The zero-link output is the input list itself; at length 8,526 the output lengths are 8,526 and 0. |\n| Lean | `triage_ignores_flags`, `triage_not_evidence` | A label is compatible with both external flags off. The flags are not catalogue fields. |\n| Rust | `pinned_catalogue_shape` | Raw bytes, digest, schema, both header maps against row tallies, arities, full ID strings, prefixes, singleton counts, link fields and snapshot gap. |\n| Rust | `rejects_changed_counts` | A redistribution within either header keeps its total but fails parity. A changed row arity fails the list-length check. |\n| Rust | `rejects_cross_group_duplicate` | Replacing one SRC ID by an earlier SRC ID in a different group preserves lengths and prefix counts but fails uniqueness. |\n| Rust | `rejects_link_and_wrong_standalone_id` | One nonzero link fails; a standalone row with the wrong group ID fails even at arity one. |\n\n## Relation to the atlas spine\n\nThe DER-10535 atlas-spine series uses 27,109 as the reviewed-node numeral.\nSpecifically, DER-10538 carries the ledger arithmetic in\n`CognitiveWarfare.AtlasSpineLinks`; individual ledger rows remain separate\nat OWE-8022 (`atlas/atlas_claim_ledger.md`, file_id\n`file-RuFRCgPM5xSJwqBmrAAsDw`). This catalogue counts 27,073 distinct\nlisted member IDs. The difference in cardinality is 36:\n`27073 + 36 = 27109`. No reviewed-node ID list is joined to the catalogue.\nThe difference therefore identifies neither a subset nor 36 particular\nomissions. No DER-10535 series numeral changes.\n\n## Claim hygiene\n\n1. **What it supports:** A byte-bound census of the stated fields and\n   conditional Lean results about lists of the corresponding row shapes.\n2. **What it does not support:** A proof or endorsement of a member claim,\n   coverage of the reviewed-node set, or absence of edges in another graph.\n3. **Narrowest defensible claim:** On a passing Rust run, these bytes contain\n   8,526 nonempty groups partitioning their own 27,073 listed member IDs.\n   Lean supplies the arithmetic and row implications, not the JSON read.\n4. **Next test needed:** In `lean4/`, run\n   `lake env lean CognitiveWarfare/Source/UnitCatalogue.lean` with Lean 4.33.0\n   and retain the per-theorem output, accepting only dependencies within\n   `{propext, Quot.sound}`. From the repository root, run\n   `cargo test --offline --manifest-path code/cognitive_warfare/Cargo.toml --test unit_catalogue`.\n   Attach the receipts and bind the test path before changing node status.\n   To explain the gap by ID, separately pin the reviewed ID list, specify\n   the common key, and compute both directed set differences.\n```\n\n### 4. `dag/derivation_dag.json` \u2014 replacement fields for `DER-10568`\n\nUse these fields **after** recording the Lean receipt and passing Rust run. They do not by themselves change the node\u2019s evidence status.\n\n```json\n{\n  \"title\": \"Pinned unit catalogue: 8526 groups partition 27073 listed member IDs\",\n  \"statement\": \"code/cognitive_warfare/tests/unit_catalogue.rs reads the pinned dag/derivations/cw_migration/source/derivation_unit_catalogue.json and checks its bytes, header marginals, 8526 nonempty groups, 27073 distinct member IDs, prefix counts, standalone ID rule, 259 one-member source groups, and zero graph_links on every row. CognitiveWarfare.Source.UnitCatalogue checks the corresponding numeral identities and conditional row-partition statements; a triage label supplies neither proof nor endorsement. The member count is 36 below the 27109 review numeral in the DER-10535 atlas-spine series (ledger arithmetic at DER-10538). This is a count comparison, not an ID match, and no spine numeral changes.\"\n}\n```"
+  "output_text": "**DER-10568 needs two distinct checks:** Rust must read the pinned bytes and count the actual IDs; Lean can then state what follows from the corresponding row invariant. A Lean identity such as `27073 + 36 = 27109` cannot identify 36 particular records.\n\nThe current registration lists DER-10568 as owed and recognizes integration tests under `code/cognitive_warfare/tests`: `omega_codex__dag__derivations__cw_migration__der_10568_bulk_registration.md`, file_id `file-Cj4uJzue5PokMqHWMWXNYf`.  The byte length and digest have independent support in `omega_codex__dag__derivations__cw_migration__source_receipts.md`, file_id `file-1qakCXfcH3nFwye6uTH4vS`; that receipt says the catalogue body was not read for its entry. The same file records the Lean 4.33 axiom limits for `CognitiveWarfare.Source` modules. \ue200filecite\ue202turn2file0\ue202turn1file7\ue201 I use the row counts in the question as expected values, not as results of a run here. The four deliverables below are proposed file contents; I have not run Lean or Cargo or changed the DAG.\n\nOne cross-reference matters: **DER-10535 is the atlas-spine reference; DER-10538 is the specific ledger-arithmetic node for 27,109.** The ledger explicitly distinguishes its numeral from a replay of the individual rows: `omega_codex__atlas__atlas_claim_ledger.md`, file_id `file-RuFRCgPM5xSJwqBmrAAsDw`.  Cross-matching two catalogues would be a separate operation, as illustrated in the HLC2 literature (`LIB-013843_mnras_00_1_2023_hlc2_a_hi.md`, file_id `file-99GE31UZ8XA7Hn1ukdZGC8`); no cross-catalogue match is assumed here. \n\n### 1. `fm/lean/ProofChecks/CognitiveWarfare/Source/UnitCatalogue.lean`\n\nThis follows the no-explicit-import, short-namespace style of `omega_codex__lean4__CognitiveWarfare__AtlasSpineLinks.lean.md`, file_id `file-5VfxxLvppa5irBqgEa9tLZ`.  `splitRows` partitions **row occurrences**; it does not claim to establish string-ID uniqueness from a `UnitRow` that contains no IDs.\n\n```lean4\nnamespace UnitCatalogue\n\ninductive UnitKind where\n  | standalone\n  | sourceGroup\nderiving DecidableEq\n\ninductive Classification where\n  | archiveAdministration\n  | derivationCandidate\n  | executableEvidence\n  | expositoryContext\n  | literatureScope\n  | modelContract\nderiving DecidableEq\n\ninductive MemberPrefix where\n  | SRC\n  | REV\n  | AUD\n  | CLAIM\nderiving DecidableEq\n\nstructure UnitRow where\n  unitKind : UnitKind\n  classification : Classification\n  members : Nat\n  graphLinks : Nat\n  -- The entire member_ids list equals [source_group].\n  sameIdAsGroup : Bool\nderiving DecidableEq\n\ndef classCount : Classification \u2192 Nat\n  | .archiveAdministration => 1129\n  | .derivationCandidate => 2079\n  | .executableEvidence => 937\n  | .expositoryContext => 3487\n  | .literatureScope => 233\n  | .modelContract => 661\n\ndef kindCount : UnitKind \u2192 Nat\n  | .sourceGroup => 5271\n  | .standalone => 3255\n\ndef prefixCount : MemberPrefix \u2192 Nat\n  | .SRC => 26970\n  | .REV => 60\n  | .AUD => 41\n  | .CLAIM => 2\n\ntheorem class_total :\n    classCount .archiveAdministration + classCount .derivationCandidate +\n    classCount .executableEvidence + classCount .expositoryContext +\n    classCount .literatureScope + classCount .modelContract = 8526 := by\n  change (1129 : Nat) + 2079 + 937 + 3487 + 233 + 661 = 8526\n  rfl\n\ntheorem kind_total : kindCount .sourceGroup + kindCount .standalone = 8526 := by\n  change (5271 : Nat) + 3255 = 8526\n  rfl\n\ntheorem prefix_total :\n    prefixCount .SRC + prefixCount .REV + prefixCount .AUD + prefixCount .CLAIM =\n      27073 := by\n  change (26970 : Nat) + 60 + 41 + 2 = 27073\n  rfl\n\ntheorem snapshot_gap :\n    (27073 : Nat) + 36 = 27109 \u2227 (27073 : Nat) < 27109 :=\n  \u27e8rfl, by decide\u27e9\n\ndef RowOK (r : UnitRow) : Prop :=\n  0 < r.members \u2227 r.graphLinks = 0 \u2227\n    (r.unitKind = .standalone \u2192 r.members = 1 \u2227 r.sameIdAsGroup = true)\n\ndef CatalogueInvariant (rs : List UnitRow) : Prop :=\n  \u2200 r \u2208 rs, RowOK r\n\n-- First list: test true. Second list: test false. Both retain input order.\ndef splitRows (p : UnitRow \u2192 Bool) : List UnitRow \u2192 List UnitRow \u00d7 List UnitRow\n  | [] => ([], [])\n  | r :: rs =>\n    let t := splitRows p rs\n    match p r with\n    | true  => (r :: t.1, t.2)\n    | false => (t.1, r :: t.2)\n\ntheorem split_lengths (p : UnitRow \u2192 Bool) (rs : List UnitRow) :\n    (splitRows p rs).1.length + (splitRows p rs).2.length = rs.length := by\n  induction rs with\n  | nil => rfl\n  | cons r rs ih =>\n    cases b : p r with\n    | false =>\n      simp only [splitRows, b, List.length_cons]\n      exact congrArg Nat.succ ih\n    | true =>\n      simp only [splitRows, b, List.length_cons]\n      exact (Nat.succ_add _ _).trans (congrArg Nat.succ ih)\n\ntheorem split_membership (p : UnitRow \u2192 Bool) (r : UnitRow) (rs : List UnitRow) :\n    (r \u2208 (splitRows p rs).1 \u2194 r \u2208 rs \u2227 p r = true) \u2227\n    (r \u2208 (splitRows p rs).2 \u2194 r \u2208 rs \u2227 p r = false) := by\n  induction rs with\n  | nil => simp [splitRows]\n  | cons a rs ih =>\n    cases decEq r a with\n    | isTrue h =>\n      subst a\n      cases b : p r <;> simp [splitRows, b, List.mem_cons, ih.1, ih.2]\n    | isFalse h =>\n      cases b : p a <;> simp [splitRows, b, List.mem_cons, h, ih.1, ih.2]\n\ndef isStandalone (r : UnitRow) : Bool :=\n  match r.unitKind with\n  | .standalone => true\n  | .sourceGroup => false\n\ntheorem kind_partition (rs : List UnitRow) (r : UnitRow) :\n    (r \u2208 (splitRows isStandalone rs).1 \u2194 r \u2208 rs \u2227 r.unitKind = .standalone) \u2227\n    (r \u2208 (splitRows isStandalone rs).2 \u2194 r \u2208 rs \u2227 r.unitKind = .sourceGroup) := by\n  have h := split_membership isStandalone r rs\n  cases k : r.unitKind <;> simpa [isStandalone, k] using h\n\ntheorem standalone_shape {rs : List UnitRow} {r : UnitRow}\n    (v : CatalogueInvariant rs) (hr : r \u2208 rs) (hk : r.unitKind = .standalone) :\n    r.members = 1 \u2227 r.sameIdAsGroup = true :=\n  (v r hr).2.2 hk\n\n-- A shape witness, not a transcription of a named catalogue entry.\ndef singletonSource (c : Classification) : UnitRow :=\n  \u27e8.sourceGroup, c, 1, 0, false\u27e9\n\ntheorem singleton_source_ok (c : Classification) : RowOK (singletonSource c) := by\n  refine \u27e8Nat.zero_lt_succ 0, rfl, ?_\u27e9\n  intro h\n  change UnitKind.sourceGroup = UnitKind.standalone at h\n  cases h\n\ntheorem singleton_counterexample :\n    \u2203 r : UnitRow, CatalogueInvariant [r] \u2227 r.members = 1 \u2227\n      r.unitKind = .sourceGroup \u2227 r.unitKind \u2260 .standalone := by\n  refine \u27e8singletonSource .expositoryContext, ?_, rfl, rfl, by decide\u27e9\n  intro s hs\n  have e : s = singletonSource .expositoryContext := by simpa using hs\n  rw [e]\n  exact singleton_source_ok _\n\ntheorem split_all_left (p : UnitRow \u2192 Bool) (rs : List UnitRow) :\n    (\u2200 r \u2208 rs, p r = true) \u2192 splitRows p rs = (rs, []) := by\n  induction rs with\n  | nil => intro _; rfl\n  | cons r rs ih =>\n    intro h\n    have hh := h r (List.Mem.head _)\n    have ht := ih (fun s hs => h s (List.Mem.tail r hs))\n    simp [splitRows, hh, ht]\n\ndef noLinks (r : UnitRow) : Bool := decide (r.graphLinks = 0)\n\ntheorem graph_partition_iff (rs : List UnitRow) :\n    splitRows noLinks rs = (rs, []) \u2194 (\u2200 r \u2208 rs, r.graphLinks = 0) := by\n  constructor\n  \u00b7 intro h r hr\n    have hm : r \u2208 (splitRows noLinks rs).1 := by simpa only [h] using hr\n    have hb := ((split_membership noLinks r rs).1.mp hm).2\n    simpa [noLinks] using hb\n  \u00b7 intro h\n    apply split_all_left\n    intro r hr\n    simp [noLinks, h r hr]\n\ntheorem graph_partition_nonempty {rs : List UnitRow}\n    (v : CatalogueInvariant rs) (hne : rs \u2260 []) :\n    splitRows noLinks rs = (rs, []) \u2227 (splitRows noLinks rs).1 \u2260 [] := by\n  have z := (graph_partition_iff rs).2 (fun r hr => (v r hr).2.1)\n  exact \u27e8z, by simpa only [z] using hne\u27e9\n\ntheorem graph_counts_at_pin {rs : List UnitRow}\n    (v : CatalogueInvariant rs) (n : rs.length = 8526) :\n    ((splitRows noLinks rs).1.length, (splitRows noLinks rs).2.length) =\n      (8526, 0) := by\n  have ne : rs \u2260 [] := by\n    intro e\n    simp [e] at n\n  simp [(graph_partition_nonempty v ne).1, n]\n\n-- External flags in a model of the policy boundary, not fields read from JSON.\nstructure Review where\n  row : UnitRow\n  hasProof : Bool\n  endorsed : Bool\n\ndef triage (a : Review) : Classification := a.row.classification\n\ntheorem triage_ignores_flags (r : UnitRow) (p e p' e' : Bool) :\n    triage \u27e8r, p, e\u27e9 = triage \u27e8r, p', e'\u27e9 := rfl\n\ntheorem triage_not_evidence (c : Classification) :\n    \u00ac (\u2200 a : Review, RowOK a.row \u2192 triage a = c \u2192\n          a.hasProof = true \u2228 a.endorsed = true) := by\n  intro h\n  have bad := h \u27e8singletonSource c, false, false\u27e9 (singleton_source_ok c) rfl\n  exact (by decide : \u00ac (false = true \u2228 false = true)) bad\n\n#print axioms class_total\n#print axioms kind_total\n#print axioms prefix_total\n#print axioms snapshot_gap\n#print axioms split_lengths\n#print axioms split_membership\n#print axioms kind_partition\n#print axioms standalone_shape\n#print axioms singleton_source_ok\n#print axioms singleton_counterexample\n#print axioms split_all_left\n#print axioms graph_partition_iff\n#print axioms graph_partition_nonempty\n#print axioms graph_counts_at_pin\n#print axioms triage_ignores_flags\n#print axioms triage_not_evidence\n\nend UnitCatalogue\n```\n\n### 2. `code/cognitive_warfare/tests/unit_catalogue.rs`\n\nThe crate has a precedent for named negative-control tests in `omega_codex__code__cognitive_warfare__tests__papers_009_011.rs.md`, file_id `file-GdMna7DbRUQG4wq7Trkg9J`.  Here the byte check and the semantic check are separate: the controls mutate a decoded catalogue, so a digest mismatch cannot mask a missing row check.\n\n```rust\nuse serde::{de::IgnoredAny, Deserialize};\nuse sha2::{Digest, Sha256};\nuse std::{\n    collections::{BTreeMap, BTreeSet},\n    fs,\n    path::Path,\n};\n\nconst GROUPS: usize = 8_526;\nconst MEMBERS: usize = 27_073;\nconst SPINE_REVIEWED: usize = 27_109;\n\nconst CLASSES: [(&str, usize); 6] = [\n    (\"archive_administration\", 1129),\n    (\"derivation_candidate\", 2079),\n    (\"executable_evidence\", 937),\n    (\"expository_context\", 3487),\n    (\"literature_scope\", 233),\n    (\"model_contract\", 661),\n];\nconst KINDS: [(&str, usize); 2] = [(\"source_group\", 5271), (\"standalone\", 3255)];\nconst PREFIXES: [(&str, usize); 4] =\n    [(\"SRC\", 26_970), (\"REV\", 60), (\"AUD\", 41), (\"CLAIM\", 2)];\n\n#[derive(Deserialize)]\n#[serde(deny_unknown_fields)]\nstruct Catalogue {\n    schema_version: String,\n    #[serde(rename = \"generated_from\")]\n    _generated_from: IgnoredAny,\n    #[serde(rename = \"policy\")]\n    _policy: IgnoredAny,\n    counts: BTreeMap<String, usize>,\n    unit_counts: BTreeMap<String, usize>,\n    groups: Vec<Group>,\n}\n\n// Other group fields are covered by the byte pin, not interpreted by this test.\n#[derive(Deserialize)]\nstruct Group {\n    source_group: String,\n    unit_kind: String,\n    classification: String,\n    members: usize,\n    member_ids: Vec<String>,\n    graph_links: usize,\n}\n\nfn pinned_catalogue() -> Catalogue {\n    let path = Path::new(env!(\"CARGO_MANIFEST_DIR\"))\n        .join(\"../../dag/derivations/cw_migration/source/derivation_unit_catalogue.json\");\n    let bytes = fs::read(&path).expect(\"read M17 catalogue\");\n    assert_eq!(bytes.len(), 3_951_242, \"catalogue byte length\");\n    assert_eq!(\n        format!(\"{:x}\", Sha256::digest(&bytes)),\n        \"d383e851190f0904dab69d6685054f0191804286e0efb25adec09cb94d646fdb\",\n        \"catalogue SHA-256\"\n    );\n    serde_json::from_slice(&bytes).expect(\"decode pinned M17 catalogue\")\n}\n\n#[derive(Debug, PartialEq, Eq)]\nenum Bad {\n    Version,\n    GroupCount,\n    Class(usize),\n    Kind(usize),\n    Arity(usize),\n    Standalone(usize),\n    Links(usize),\n    Duplicate(usize),\n    Prefix(usize),\n    ClassCounts,\n    KindCounts,\n    MemberTotal,\n    PrefixCounts,\n    GroupSingletons,\n    SnapshotGap,\n}\n\nfn slot<const N: usize>(spec: &[(&str, usize); N], label: &str) -> Option<usize> {\n    spec.iter().position(|&(name, _)| name == label)\n}\n\n// Compare three things: the exact key set, each row tally, and each pinned value.\nfn header_matches<const N: usize>(\n    header: &BTreeMap<String, usize>,\n    spec: &[(&str, usize); N],\n    tally: &[usize; N],\n) -> bool {\n    header.len() == N\n        && spec.iter().zip(tally.iter()).all(|(&(name, pin), &actual)| {\n            actual == pin && header.get(name) == Some(&actual)\n        })\n}\n\n// Read the leading letter token, not a partial match such as SRC in SRCX.\nfn id_prefix(id: &str) -> &str {\n    let end = id.find(|c: char| !c.is_ascii_alphabetic()).unwrap_or(id.len());\n    &id[..end]\n}\n\nfn validate(c: &Catalogue) -> Result<(), Bad> {\n    if c.schema_version != \"1.1.0\" {\n        return Err(Bad::Version);\n    }\n    if c.groups.len() != GROUPS {\n        return Err(Bad::GroupCount);\n    }\n\n    let mut classes = [0usize; CLASSES.len()];\n    let mut kinds = [0usize; KINDS.len()];\n    let mut prefixes = [0usize; PREFIXES.len()];\n    let mut seen = BTreeSet::<&str>::new();\n    let mut member_sum = 0usize;\n    let mut group_singletons = 0usize;\n\n    for (i, r) in c.groups.iter().enumerate() {\n        classes[slot(&CLASSES, &r.classification).ok_or(Bad::Class(i))?] += 1;\n        kinds[slot(&KINDS, &r.unit_kind).ok_or(Bad::Kind(i))?] += 1;\n\n        if r.members == 0 || r.members != r.member_ids.len() {\n            return Err(Bad::Arity(i));\n        }\n        if r.graph_links != 0 {\n            return Err(Bad::Links(i));\n        }\n        if r.unit_kind == \"standalone\" {\n            if r.members != 1\n                || r.member_ids.as_slice() != std::slice::from_ref(&r.source_group)\n            {\n                return Err(Bad::Standalone(i));\n            }\n        } else if r.members == 1 {\n            // The only other accepted kind is source_group.\n            group_singletons += 1;\n        }\n\n        member_sum = member_sum.checked_add(r.members).ok_or(Bad::MemberTotal)?;\n        for id in &r.member_ids {\n            if !seen.insert(id.as_str()) {\n                return Err(Bad::Duplicate(i));\n            }\n            prefixes[slot(&PREFIXES, id_prefix(id)).ok_or(Bad::Prefix(i))?] += 1;\n        }\n    }\n\n    if !header_matches(&c.counts, &CLASSES, &classes) {\n        return Err(Bad::ClassCounts);\n    }\n    if !header_matches(&c.unit_counts, &KINDS, &kinds) {\n        return Err(Bad::KindCounts);\n    }\n    if member_sum != MEMBERS || seen.len() != member_sum {\n        return Err(Bad::MemberTotal);\n    }\n    if prefixes != PREFIXES.map(|(_, n)| n) || prefixes.iter().sum::<usize>() != member_sum {\n        return Err(Bad::PrefixCounts);\n    }\n    if group_singletons != 259 {\n        return Err(Bad::GroupSingletons);\n    }\n    if SPINE_REVIEWED.checked_sub(seen.len()) != Some(36) {\n        return Err(Bad::SnapshotGap);\n    }\n    Ok(())\n}\n\n#[test]\nfn pinned_catalogue_shape() {\n    assert_eq!(validate(&pinned_catalogue()), Ok(()));\n}\n\n#[test]\nfn rejects_changed_counts() {\n    let mut c = pinned_catalogue();\n\n    // The classification header still sums to 8526.\n    let saved = c.counts.clone();\n    *c.counts.get_mut(\"archive_administration\").unwrap() += 1;\n    *c.counts.get_mut(\"derivation_candidate\").unwrap() -= 1;\n    assert_eq!(validate(&c), Err(Bad::ClassCounts));\n    c.counts = saved;\n\n    let saved = c.unit_counts.clone();\n    *c.unit_counts.get_mut(\"source_group\").unwrap() -= 1;\n    *c.unit_counts.get_mut(\"standalone\").unwrap() += 1;\n    assert_eq!(validate(&c), Err(Bad::KindCounts));\n    c.unit_counts = saved;\n\n    c.groups[0].members += 1;\n    assert_eq!(validate(&c), Err(Bad::Arity(0)));\n}\n\n#[test]\nfn rejects_cross_group_duplicate() {\n    let mut c = pinned_catalogue();\n    // Select one SRC position per source group, in file order.\n    let (from, to) = {\n        let mut positions = c.groups.iter().enumerate()\n            .filter(|(_, r)| r.unit_kind == \"source_group\")\n            .filter_map(|(i, r)| {\n                r.member_ids.iter().position(|id| id_prefix(id) == \"SRC\")\n                    .map(|j| (i, j))\n            });\n        (positions.next().expect(\"first SRC group\"),\n         positions.next().expect(\"second SRC group\"))\n    };\n\n    // Lengths, prefix tallies, kind tags and standalone rows are unchanged.\n    let repeated = c.groups[from.0].member_ids[from.1].clone();\n    c.groups[to.0].member_ids[to.1] = repeated;\n    assert_eq!(validate(&c), Err(Bad::Duplicate(to.0)));\n}\n\n#[test]\nfn rejects_link_and_wrong_standalone_id() {\n    let mut c = pinned_catalogue();\n    c.groups[0].graph_links = 1;\n    assert_eq!(validate(&c), Err(Bad::Links(0)));\n    c.groups[0].graph_links = 0;\n\n    let i = c.groups.iter().position(|r| r.unit_kind == \"standalone\").unwrap();\n    c.groups[i].source_group.push('!');\n    assert_eq!(validate(&c), Err(Bad::Standalone(i)));\n}\n```\n\n### 3. `dag/derivations/cw_migration/der_10568_unit_catalogue.md`\n\n```markdown\n# DER-10568 \u00b7 Unit catalogue: row counts and member-ID partition\n\nCode: `CW-M17-CATALOGUE`  \nTerms (`holds_on`): `S0_lean_core_host`  \nInput: `dag/derivations/cw_migration/source/derivation_unit_catalogue.json`  \nSchema: `1.1.0`  \nBytes: `3951242`  \nSHA-256: `d383e851190f0904dab69d6685054f0191804286e0efb25adec09cb94d646fdb`  \nByte record: `source_receipts.md` (file_id `file-1qakCXfcH3nFwye6uTH4vS`).\n\n## What is counted\n\nThe unit of the two header histograms is a group, not a member ID.\nIn header order by class name, the counts are 1,129 archive administration,\n2,079 derivation candidate, 937 executable evidence, 3,487 expository\ncontext, 233 literature scope and 661 model contract. They sum to 8,526.\nCounting the same rows by kind gives 5,271 source groups and 3,255 standalone\nrows.\n\nThe Rust check reads every `member_ids` list. It requires a positive\n`members` value equal to that list's length and rejects an ID on its second\noccurrence, including a repeat within one row. The expected sum and distinct\ncount are both 27,073: 26,970 SRC, 60 REV, 41 AUD and 2 CLAIM. The partition\nis of the IDs listed in this file.\n\nEach standalone row must have `member_ids == [source_group]`. There are also\n259 source groups with one member. Thus 3,514 rows have one member, but only\n3,255 carry the standalone tag. The link split has all 8,526 rows on the\n`graph_links == 0` side and none on the positive side.\n\n## Checks and their scope\n\nLean module: `CognitiveWarfare.Source.UnitCatalogue` (namespace `UnitCatalogue`).  \nRust target: `code/cognitive_warfare/tests/unit_catalogue.rs`.\n\n| Layer | Theorem or test | Scope |\n|---|---|---|\n| Lean | `class_total`, `kind_total`, `prefix_total`, `snapshot_gap` | Arithmetic of the named marginals and the two snapshot sizes. |\n| Lean | `split_lengths`, `split_membership`, `kind_partition` | Row occurrences are counted once; membership in either output is characterized by the tag. |\n| Lean | `standalone_shape`, `singleton_source_ok`, `singleton_counterexample` | The standalone implication on valid lists and a valid singleton list witnessing failure of the converse based on size alone. |\n| Lean | `split_all_left`, `graph_partition_iff`, `graph_partition_nonempty`, `graph_counts_at_pin` | The zero-link output is the input list itself; at length 8,526 the output lengths are 8,526 and 0. |\n| Lean | `triage_ignores_flags`, `triage_not_evidence` | A label is compatible with both external flags off. The flags are not catalogue fields. |\n| Rust | `pinned_catalogue_shape` | Raw bytes, digest, schema, both header maps against row tallies, arities, full ID strings, prefixes, singleton counts, link fields and snapshot gap. |\n| Rust | `rejects_changed_counts` | A redistribution within either header keeps its total but fails parity. A changed row arity fails the list-length check. |\n| Rust | `rejects_cross_group_duplicate` | Replacing one SRC ID by an earlier SRC ID in a different group preserves lengths and prefix counts but fails uniqueness. |\n| Rust | `rejects_link_and_wrong_standalone_id` | One nonzero link fails; a standalone row with the wrong group ID fails even at arity one. |\n\n## Relation to the atlas spine\n\nThe DER-10535 atlas-spine series uses 27,109 as the reviewed-node numeral.\nSpecifically, DER-10538 carries the ledger arithmetic in\n`CognitiveWarfare.AtlasSpineLinks`; individual ledger rows remain separate\nat OWE-8022 (`atlas/documentation/claims_and_dag/atlas_claim_ledger.md`, file_id\n`file-RuFRCgPM5xSJwqBmrAAsDw`). This catalogue counts 27,073 distinct\nlisted member IDs. The difference in cardinality is 36:\n`27073 + 36 = 27109`. No reviewed-node ID list is joined to the catalogue.\nThe difference therefore identifies neither a subset nor 36 particular\nomissions. No DER-10535 series numeral changes.\n\n## Claim hygiene\n\n1. **What it supports:** A byte-bound census of the stated fields and\n   conditional Lean results about lists of the corresponding row shapes.\n2. **What it does not support:** A proof or endorsement of a member claim,\n   coverage of the reviewed-node set, or absence of edges in another graph.\n3. **Narrowest defensible claim:** On a passing Rust run, these bytes contain\n   8,526 nonempty groups partitioning their own 27,073 listed member IDs.\n   Lean supplies the arithmetic and row implications, not the JSON read.\n4. **Next test needed:** In `lean4/`, run\n   `lake env lean CognitiveWarfare/Source/UnitCatalogue.lean` with Lean 4.33.0\n   and retain the per-theorem output, accepting only dependencies within\n   `{propext, Quot.sound}`. From the repository root, run\n   `cargo test --offline --manifest-path code/cognitive_warfare/Cargo.toml --test unit_catalogue`.\n   Attach the receipts and bind the test path before changing node status.\n   To explain the gap by ID, separately pin the reviewed ID list, specify\n   the common key, and compute both directed set differences.\n```\n\n### 4. `dag/derivation_dag.json` \u2014 replacement fields for `DER-10568`\n\nUse these fields **after** recording the Lean receipt and passing Rust run. They do not by themselves change the node\u2019s evidence status.\n\n```json\n{\n  \"title\": \"Pinned unit catalogue: 8526 groups partition 27073 listed member IDs\",\n  \"statement\": \"code/cognitive_warfare/tests/unit_catalogue.rs reads the pinned dag/derivations/cw_migration/source/derivation_unit_catalogue.json and checks its bytes, header marginals, 8526 nonempty groups, 27073 distinct member IDs, prefix counts, standalone ID rule, 259 one-member source groups, and zero graph_links on every row. CognitiveWarfare.Source.UnitCatalogue checks the corresponding numeral identities and conditional row-partition statements; a triage label supplies neither proof nor endorsement. The member count is 36 below the 27109 review numeral in the DER-10535 atlas-spine series (ledger arithmetic at DER-10538). This is a count comparison, not an ID match, and no spine numeral changes.\"\n}\n```"
 }

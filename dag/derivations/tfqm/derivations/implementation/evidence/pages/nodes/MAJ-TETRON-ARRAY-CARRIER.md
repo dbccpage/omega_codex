@@ -65,7 +65,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/28_majorana/tfq_1151_maj_tetron_array_carrier.md`
 
-- file: [dag/derivations/28_majorana/tfq_1151_maj_tetron_array_carrier.md](../../../../../../dag/derivations/28_majorana/tfq_1151_maj_tetron_array_carrier.md)
+- file: [dag/derivations/28_majorana/tfq_1151_maj_tetron_array_carrier.md](../../../../../../28_majorana/tfq_1151_maj_tetron_array_carrier.md)
 - sha256 (`lf-normalised`): `ace479b257dc2e45493c44ffeced9e02568cf232514e364ad20b9324fcd15078`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1151

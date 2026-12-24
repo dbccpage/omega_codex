@@ -15,7 +15,7 @@ lean_module: "WitnessedDifference.Symmetry"
 lean_theorems:
   - "WitnessedDifference.Symmetry.no_fully_invariant_point"
   - "WitnessedDifference.Symmetry.invariant_point_forces_all_equal"
-rust_oracle: "code/rust/src/wdp/chapters/ch03_symmetry_retention.rs"
+rust_oracle: "code/rust/wdp/chapters/ch03_symmetry_retention.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"

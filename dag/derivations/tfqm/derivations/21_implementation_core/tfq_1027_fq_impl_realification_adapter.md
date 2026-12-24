@@ -30,10 +30,10 @@ The claims describe Rust code and are backed by its native exact tests. The cite
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_impl_amplitude_realification_and_pairing_bridges`
-- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_impl_wdp_amplitude_realification_pairing_and_gauss_matrix_algebra`
-- `atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean::WitnessedDifference.WdpBatch8.realify2x2_mul_and_transpose_hom`
-- `atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean::WitnessedDifference.WdpBatch8.realify2x2_trace_and_hermitian_balance`
+- `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_impl_amplitude_realification_and_pairing_bridges`
+- `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_impl_wdp_amplitude_realification_pairing_and_gauss_matrix_algebra`
+- `atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch8.lean::WitnessedDifference.WdpBatch8.realify2x2_mul_and_transpose_hom`
+- `atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch8.lean::WitnessedDifference.WdpBatch8.realify2x2_trace_and_hermitian_balance`
 
 ### Rust Certifiers
 - `external:sha256:3dab36e238ec5c724db50e333358961506db6e3c22a04fbd6a26402ffe48f7fc::DeclaredRealComposite`

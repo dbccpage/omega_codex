@@ -2,7 +2,7 @@
 
 > **Stage**: `FINITE_OBSTRUCTION` | **Status**: `OPEN_OBLIGATION`  
 > **UUID**: `c34f2334-02b2-58fa-a470-5ff473e457ac`  
-> **Parent Derivation**: [TFQ-0002](../02_genesis/tfq_0002_genesis_regime_events_as_a_separate_admission_record.md)
+> **Parent Derivation**: [TFQ-0002](../../../02_genesis/tfq_0002_genesis_regime_events_as_a_separate_admission_record.md)
 
 ---
 

@@ -57,37 +57,37 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Rust: `atlas/finite_obstruction_calculus/witnessed_difference_programme/code/rust/src/foundational_bridges.rs`
+### Rust: `atlas/ANA-004-WDP/code/rust/src/foundational_bridges.rs`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/code/rust/src/foundational_bridges.rs`
+- file: `atlas/ANA-004-WDP/code/rust/src/foundational_bridges.rs`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: node.rust, record TFQ-0554
 - counts toward the grade: no
 
-### Python: `atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/foundational_bridges.py`
+### Python: `atlas/ANA-004-WDP/code/witnessed_difference/foundational_bridges.py`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/foundational_bridges.py`
+- file: `atlas/ANA-004-WDP/code/witnessed_difference/foundational_bridges.py`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: record TFQ-0554
 - counts toward the grade: no
 
-### Documents and data: `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md`
+### Documents and data: `atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md`
+- file: `atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: node.source
 - counts toward the grade: no
 
-### Documents and data: `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_to_wdp_derivation_programme.md`
+### Documents and data: `atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_to_wdp_derivation_programme.md`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_to_wdp_derivation_programme.md`
+- file: `atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_to_wdp_derivation_programme.md`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: node.source
 - counts toward the grade: no
 
 ### Documents and data: `dag/derivations/06_wdp/tfq_0554_wdp_genesis_bridges_ledger.md`
 
-- file: [dag/derivations/06_wdp/tfq_0554_wdp_genesis_bridges_ledger.md](../../../../../../dag/derivations/06_wdp/tfq_0554_wdp_genesis_bridges_ledger.md)
+- file: [dag/derivations/06_wdp/tfq_0554_wdp_genesis_bridges_ledger.md](../../../../../../06_wdp/tfq_0554_wdp_genesis_bridges_ledger.md)
 - sha256 (`lf-normalised`): `7671341a14a7187d0a774565e692a984d7a09ef177ca1e144c0d2f9c44bef812`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-0554

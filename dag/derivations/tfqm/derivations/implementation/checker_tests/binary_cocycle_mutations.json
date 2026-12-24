@@ -1,7 +1,7 @@
 [
   {
     "identity": "sign-coercion",
-    "source": "checker_support/binary_sign_cochain.py",
+    "source": "../checker_support/binary_sign_cochain.py",
     "before": "sign = integer(value, \"cochain sign\")",
     "after": "sign = int(value)",
     "tests": [
@@ -10,7 +10,7 @@
   },
   {
     "identity": "sign-zero-admission",
-    "source": "checker_support/binary_sign_cochain.py",
+    "source": "../checker_support/binary_sign_cochain.py",
     "before": "if sign not in (-1, 1):",
     "after": "if sign not in (-1, 0, 1):",
     "tests": [
@@ -19,7 +19,7 @@
   },
   {
     "identity": "degree-coercion",
-    "source": "checker_support/binary_sign_cochain.py",
+    "source": "../checker_support/binary_sign_cochain.py",
     "before": "integer(degree, \"cochain degree\", 2, 3)",
     "after": "int(degree)",
     "tests": [
@@ -28,7 +28,7 @@
   },
   {
     "identity": "degree-budget-preflight",
-    "source": "checker_support/binary_sign_cochain.py",
+    "source": "../checker_support/binary_sign_cochain.py",
     "before": "integer(degree, \"cochain degree\", 2, 3)",
     "after": "integer(degree, \"cochain degree\", 2)",
     "tests": [
@@ -37,7 +37,7 @@
   },
   {
     "identity": "phase-table-arity",
-    "source": "checker_support/binary_sign_cochain.py",
+    "source": "../checker_support/binary_sign_cochain.py",
     "before": "sequence(phases, \"cochain phases\", 2**admitted_degree, 8)",
     "after": "sequence(phases, \"cochain phases\", maximum=8)",
     "tests": [
@@ -46,7 +46,7 @@
   },
   {
     "identity": "phase-table-order",
-    "source": "checker_support/binary_sign_cochain.py",
+    "source": "../checker_support/binary_sign_cochain.py",
     "before": "object.__setattr__(self, \"phases\", admitted_phases)",
     "after": "object.__setattr__(self, \"phases\", tuple(reversed(admitted_phases)))",
     "tests": [
@@ -55,7 +55,7 @@
   },
   {
     "identity": "phase-snapshot-ownership",
-    "source": "checker_support/binary_sign_cochain.py",
+    "source": "../checker_support/binary_sign_cochain.py",
     "before": "object.__setattr__(self, \"phases\", admitted_phases)",
     "after": "object.__setattr__(self, \"phases\", phases)",
     "tests": [
@@ -64,7 +64,7 @@
   },
   {
     "identity": "point-coordinate-coercion",
-    "source": "checker_support/binary_sign_cochain.py",
+    "source": "../checker_support/binary_sign_cochain.py",
     "before": "integer(value, \"group coordinate\", 0, 1)",
     "after": "int(value)",
     "tests": [
@@ -73,7 +73,7 @@
   },
   {
     "identity": "point-arity",
-    "source": "checker_support/binary_sign_cochain.py",
+    "source": "../checker_support/binary_sign_cochain.py",
     "before": "sequence(point, \"cochain point\", self.degree, 3)",
     "after": "sequence(point, \"cochain point\", maximum=3)",
     "tests": [
@@ -82,7 +82,7 @@
   },
   {
     "identity": "point-index-order",
-    "source": "checker_support/binary_sign_cochain.py",
+    "source": "../checker_support/binary_sign_cochain.py",
     "before": "index = 2*index+bit",
     "after": "index = index+2*bit",
     "tests": [
@@ -91,7 +91,7 @@
   },
   {
     "identity": "normalization-origin",
-    "source": "checker_support/binary_sign_cochain.py",
+    "source": "../checker_support/binary_sign_cochain.py",
     "before": "if 0 in point",
     "after": "if 1 in point",
     "tests": [
@@ -100,7 +100,7 @@
   },
   {
     "identity": "normalization-sign",
-    "source": "checker_support/binary_sign_cochain.py",
+    "source": "../checker_support/binary_sign_cochain.py",
     "before": "self._at(point) == 1",
     "after": "self._at(point) == -1",
     "tests": [
@@ -109,7 +109,7 @@
   },
   {
     "identity": "boundary-degree",
-    "source": "checker_support/binary_sign_cochain.py",
+    "source": "../checker_support/binary_sign_cochain.py",
     "before": "if self.degree != 2:",
     "after": "if self.degree != 3:",
     "tests": [
@@ -118,7 +118,7 @@
   },
   {
     "identity": "boundary-leading-point",
-    "source": "checker_support/binary_sign_cochain.py",
+    "source": "../checker_support/binary_sign_cochain.py",
     "before": "self._at((b, c))*",
     "after": "self._at((a, c))*",
     "tests": [
@@ -127,7 +127,7 @@
   },
   {
     "identity": "boundary-group-addition",
-    "source": "checker_support/binary_sign_cochain.py",
+    "source": "../checker_support/binary_sign_cochain.py",
     "before": "self._at((a ^ b, c))",
     "after": "self._at((a | b, c))",
     "tests": [
@@ -136,7 +136,7 @@
   },
   {
     "identity": "boundary-last-factor",
-    "source": "checker_support/binary_sign_cochain.py",
+    "source": "../checker_support/binary_sign_cochain.py",
     "before": "*self._at((a, b))",
     "after": "*1",
     "tests": [
@@ -145,7 +145,7 @@
   },
   {
     "identity": "pentagon-degree",
-    "source": "checker_support/binary_sign_cochain.py",
+    "source": "../checker_support/binary_sign_cochain.py",
     "before": "if self.degree != 3:",
     "after": "if self.degree != 2:",
     "tests": [
@@ -154,7 +154,7 @@
   },
   {
     "identity": "pentagon-group-addition",
-    "source": "checker_support/binary_sign_cochain.py",
+    "source": "../checker_support/binary_sign_cochain.py",
     "before": "self._at((a, b ^ c, d))",
     "after": "self._at((a, b | c, d))",
     "tests": [
@@ -163,7 +163,7 @@
   },
   {
     "identity": "pentagon-last-factor",
-    "source": "checker_support/binary_sign_cochain.py",
+    "source": "../checker_support/binary_sign_cochain.py",
     "before": "*self._at((a, b, c)))",
     "after": "*1)",
     "tests": [
@@ -172,7 +172,7 @@
   },
   {
     "identity": "product-omits-operand",
-    "source": "checker_support/binary_sign_cochain.py",
+    "source": "../checker_support/binary_sign_cochain.py",
     "before": "tuple(a*b for a, b in zip(self.phases, other.phases))",
     "after": "tuple(a for a, b in zip(self.phases, other.phases))",
     "tests": [
@@ -181,7 +181,7 @@
   },
   {
     "identity": "product-reverses-operand",
-    "source": "checker_support/binary_sign_cochain.py",
+    "source": "../checker_support/binary_sign_cochain.py",
     "before": "zip(self.phases, other.phases)",
     "after": "zip(self.phases, reversed(other.phases))",
     "tests": [
@@ -190,7 +190,7 @@
   },
   {
     "identity": "generator-formula",
-    "source": "checker_support/binary_sign_cochain.py",
+    "source": "../checker_support/binary_sign_cochain.py",
     "before": "(-1)**(a*b*c)",
     "after": "(-1)**(a*b)",
     "tests": [

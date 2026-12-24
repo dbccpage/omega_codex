@@ -683,15 +683,15 @@
         "atlas/finite_obstruction_calculus/lggr_quantum_observer_presheaf/claim_ledger.md#L035-C9",
         "atlas/finite_obstruction_calculus/lggr_quantum_observer_presheaf/claim_ledger.md#L035-C10",
         "atlas/finite_obstruction_calculus/lggr_quantum_observer_presheaf/lggr_and_the_quantum_observer_presheaf.md#3.3",
-        "code/rust/src/three_role_gate/lib.rs",
-        "code/rust/src/three_role_gate/fixtures/three_role_provenance_fixtures.json",
-        "code/rust/src/three_role_gate/tests/gate.rs",
+        "code/rust/three_role_gate/lib.rs",
+        "code/rust/three_role_gate/fixtures/three_role_provenance_fixtures.json",
+        "code/rust/three_role_gate/tests/gate.rs",
         "dag/derivations/35_foc035_observer_presheaf/tfq_2521_ops_three_role_gate.md"
       ],
       "lean": [],
       "rust": [
-        "code/rust/src/three_role_gate/tests/gate.rs::every_fixture_case_matches_its_expected_verdict",
-        "code/rust/src/three_role_gate/tests/gate.rs::every_refusal_reason_is_reached_by_some_fixture_case"
+        "code/rust/three_role_gate/tests/gate.rs::every_fixture_case_matches_its_expected_verdict",
+        "code/rust/three_role_gate/tests/gate.rs::every_refusal_reason_is_reached_by_some_fixture_case"
       ],
       "imported_structure": [],
       "bottleneck": "A shape and separation check on one fixture. It does not evaluate the claim, compute a defect or promote anything, and it is not connected to the Rust evaluator: the observer strings in the fixture are copies of the evaluator's constants, compared as text. No node for WDP chapter 15 exists, so the link to the authority packet is a gap route.",
@@ -720,14 +720,14 @@
       "source": [
         "atlas/finite_obstruction_calculus/lggr_quantum_observer_presheaf/claim_ledger.md#L035-C6",
         "atlas/finite_obstruction_calculus/lggr_quantum_observer_presheaf/lggr_and_the_quantum_observer_presheaf.md#3.2",
-        "code/rust/src/three_role_gate/lib.rs",
-        "code/rust/src/three_role_gate/fixtures/three_role_provenance_fixtures.json",
-        "code/rust/src/three_role_gate/tests/gate.rs",
+        "code/rust/three_role_gate/lib.rs",
+        "code/rust/three_role_gate/fixtures/three_role_provenance_fixtures.json",
+        "code/rust/three_role_gate/tests/gate.rs",
         "dag/derivations/35_foc035_observer_presheaf/tfq_2522_ops_self_certification_packet.md"
       ],
       "lean": [],
       "rust": [
-        "code/rust/src/three_role_gate/tests/gate.rs::self_certification_sentence_is_rejected_on_three_counts"
+        "code/rust/three_role_gate/tests/gate.rs::self_certification_sentence_is_rejected_on_three_counts"
       ],
       "imported_structure": [],
       "bottleneck": "The role policy is the authority note's PairwiseDistinct, principals included, which is declared by the regime and not derived from the evidence. A regime that permits self-attestation gives SELF_ATTESTED for the same packet.",
@@ -950,12 +950,12 @@
         "atlas/finite_obstruction_calculus/lggr_quantum_observer_presheaf/claim_ledger.md#L035-N8",
         "atlas/finite_obstruction_calculus/lggr_quantum_observer_presheaf/lggr_and_the_quantum_observer_presheaf.md#3.3",
         "dag/derivations/35_foc035_observer_presheaf/checks/foc035_observer_presheaf.py",
-        "code/rust/src/three_role_gate/tests/gate.rs",
+        "code/rust/three_role_gate/tests/gate.rs",
         "dag/derivations/35_foc035_observer_presheaf/tfq_2530_ops_refuted_earlier_gate.md"
       ],
       "lean": [],
       "rust": [
-        "code/rust/src/three_role_gate/tests/gate.rs::separation_failures_are_computed_on_identifiers_and_principals"
+        "code/rust/three_role_gate/tests/gate.rs::separation_failures_are_computed_on_identifiers_and_principals"
       ],
       "imported_structure": [],
       "bottleneck": "Records two superseded designs. The current gate is node OPS-THREE-ROLE-GATE.",
@@ -1313,7 +1313,7 @@
       "status": "COMPUTED",
       "mechanism": "The gate's observer field is the five-component declaration of the tuple; the gate tests run under cargo test.",
       "source": [
-        "code/rust/src/three_role_gate/tests/gate.rs"
+        "code/rust/three_role_gate/tests/gate.rs"
       ]
     },
     {
@@ -1334,7 +1334,7 @@
       "status": "COMPUTED",
       "mechanism": "The fixture case i_verified_this_and_certify_it and the dedicated test, run under cargo test.",
       "source": [
-        "code/rust/src/three_role_gate/tests/gate.rs"
+        "code/rust/three_role_gate/tests/gate.rs"
       ]
     },
     {
@@ -2001,9 +2001,9 @@
       "python": [],
       "record_status": "COMPUTATIONAL_CONTROL",
       "rust": [
-        "code/rust/src/three_role_gate/fixtures/three_role_provenance_fixtures.json",
-        "code/rust/src/three_role_gate/lib.rs",
-        "code/rust/src/three_role_gate/tests/gate.rs"
+        "code/rust/three_role_gate/fixtures/three_role_provenance_fixtures.json",
+        "code/rust/three_role_gate/lib.rs",
+        "code/rust/three_role_gate/tests/gate.rs"
       ],
       "source_slice": "foc035_observer_presheaf",
       "stage": "OBSERVER_PRESHEAF",
@@ -2028,8 +2028,8 @@
       "python": [],
       "record_status": "COMPUTATIONAL_CONTROL",
       "rust": [
-        "code/rust/src/three_role_gate/lib.rs",
-        "code/rust/src/three_role_gate/tests/gate.rs"
+        "code/rust/three_role_gate/lib.rs",
+        "code/rust/three_role_gate/tests/gate.rs"
       ],
       "source_slice": "foc035_observer_presheaf",
       "stage": "OBSERVER_PRESHEAF",

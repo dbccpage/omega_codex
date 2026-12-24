@@ -30,7 +30,7 @@ In accordance with strict constructive principles:
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - [`code/rust/src/engine/engine_general_relativity/src/einstein_hilbert_action.rs`](../../code/rust/src/)
-- [`code/rust/src/wdp/lib.rs`](../../code/rust/src/)
+- [`code/rust/wdp/lib.rs`](../../code/rust/src/)
 
 ---
 

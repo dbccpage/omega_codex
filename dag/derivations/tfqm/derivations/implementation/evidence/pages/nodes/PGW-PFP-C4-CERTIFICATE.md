@@ -44,7 +44,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/04_authorization/tfq_0509_pfp_c4_certificate.md`
 
-- file: [dag/derivations/04_authorization/tfq_0509_pfp_c4_certificate.md](../../../../../../dag/derivations/04_authorization/tfq_0509_pfp_c4_certificate.md)
+- file: [dag/derivations/04_authorization/tfq_0509_pfp_c4_certificate.md](../../../../../../04_authorization/tfq_0509_pfp_c4_certificate.md)
 - sha256 (`lf-normalised`): `c761871658623d9e8d466b512e1741bab1802e2be54b856683e6157c204a8315`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-0509

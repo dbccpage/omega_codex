@@ -33,7 +33,7 @@ Both inclusions give equality. No topological limit or density assertion is used
 
 ## Lean statement boundary
 
-[TensorConeReconstruction.lean](../../../lean4/TensorConeReconstruction.lean)
+[TensorConeReconstruction.lean](../../../../../fm/lean/Math/Tensor/TensorConeReconstruction.lean)
 contains `positive_mem_of_rankOne`, `cone_eq_positive`, and
 `operational_orbit_selects_positive`. The finite index type is arbitrary.
 `OrbitData` exposes seed preparation, positivity, preservation, transport, and
@@ -44,7 +44,7 @@ it is not an integer-only construction of complex spectral theory.
 The original module checks the general cone kernel. The subsequent
 [TensorOperationalCone](../../../lean4/TensorOperationalCone.lean) instantiates
 its seed preparation, transport and reachability fields using the proved
-[Schmidt construction](../../../lean4/TensorSchmidt.lean) and
+[Schmidt construction](../../../../../fm/lean/Math/Tensor/TensorSchmidt.lean) and
 [controlled-shift reachability](../../../lean4/TensorReachability.lean).
 [TensorComposition](../../../lean4/TensorComposition.lean) connects that result
 to the constructed tomographic equivalence. Operational preservation of the

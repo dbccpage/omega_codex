@@ -5,10 +5,10 @@ CODEX-C-SLICE. Jeremy agreed the slice on 2026-11-10 ("I agree to whatever you t
 right"), which this slice takes as agreement to the recommended answers to its three
 questions (below).
 
-Module: [`fm/lean/Math/InformationTheory/PricedObservation.lean`](../../../../../lean4/PricedObservation.lean), namespace
+Module: [`fm/lean/Math/InformationTheory/PricedObservation.lean`](../../../../../fm/lean/Math/InformationTheory/PricedObservation.lean), namespace
 `OmegaCodex.PricedObservation`. No imports; core Lean v4.33.0; no Mathlib.
 Receipt: [`priced_observation_verification.json`](../../../../../dag/derivations/03_finite_obstruction/lean_receipts/priced_observation_verification.json).
-Statement digests: [`priced_observation_statement_digests.json`](../../../../../docs/priced_observation_statement_digests.json).
+Statement digests: [`priced_observation_statement_digests.json`](priced_observation_statement_digests.json).
 Mutations: [`code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs`](../../../../../code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs).
 
 The module has 154 declarations, 99 of them theorems. Their axioms are within
@@ -19,7 +19,7 @@ Nothing uses `Classical.choice`, `sorry` or `native_decide`.
 
 Read-only, omega_codex `2362584` (unchanged on main `a1d892f`):
 
-- `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md`,
+- `atlas/ANA-004-WDP/paper.md`,
   section 14.6, GEN-WDP-47 at line 4733;
 - `.../witnessed_difference_programme/docs/01_substantiated/minimum_cost_sufficient_observation.md`,
   COST-D01, COST-P01, COST-P02, COST-P04, COST-E01 and the Fano fixture of COST-P03.

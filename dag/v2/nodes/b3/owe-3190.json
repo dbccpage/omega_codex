@@ -39,7 +39,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (medium value): markK family gives infinitely many mu1 ties Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_fields.md (sha256 857bac9b52cd), markK. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (medium value): markK family gives infinitely many mu1 ties Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_3_regime_fields.md (sha256 857bac9b52cd), markK. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "bd9eb036b5d7d90b5a19796f6f8e2be59c64e2dd992685f591eff80a30d55b4f",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Resolved by DER-31772 (separation_extends, three_separations). Recovered claim (low value): Monotone separation: adding a predicate preserves separated pairs; n=3 trace [] -> {(0,1),(0,2)} -> all 3 Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py (sha256 0313bc57a09e), check_4. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Resolved by DER-31772 (separation_extends, three_separations). Recovered claim (low value): Monotone separation: adding a predicate preserves separated pairs; n=3 trace [] -> {(0,1),(0,2)} -> all 3 Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_10_post_seal_checks.py (sha256 0313bc57a09e), check_4. The reader could not decide whether a node carries it (no reference). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "87c25e798bdf2b909dd3316309740cfc047b89caf29092b95864b502b2769b9b",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

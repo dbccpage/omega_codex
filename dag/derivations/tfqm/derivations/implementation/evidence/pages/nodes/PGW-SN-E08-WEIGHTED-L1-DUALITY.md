@@ -94,7 +94,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/05_mssn_sn/tfq_0522_sn_e08_weighted_l1_duality.md`
 
-- file: [dag/derivations/05_mssn_sn/tfq_0522_sn_e08_weighted_l1_duality.md](../../../../../../dag/derivations/05_mssn_sn/tfq_0522_sn_e08_weighted_l1_duality.md)
+- file: [dag/derivations/05_mssn_sn/tfq_0522_sn_e08_weighted_l1_duality.md](../../../../../../05_mssn_sn/tfq_0522_sn_e08_weighted_l1_duality.md)
 - sha256 (`lf-normalised`): `f4fe853a37cc32717dd4ba9e98d1e0c9f8bd68855b685e7538abe54a71f0c238`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-0522

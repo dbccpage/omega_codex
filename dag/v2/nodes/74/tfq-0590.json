@@ -48,7 +48,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/chapters/ch13_measurement_extension.rs",
+      "path": "code/rust/wdp/chapters/ch13_measurement_extension.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -74,7 +74,7 @@
     "parents": [
       "TFQ-0589"
     ],
-    "primary_rust_module": "code/rust/src/wdp/chapters/ch13_measurement_extension.rs",
+    "primary_rust_module": "code/rust/wdp/chapters/ch13_measurement_extension.rs",
     "stage": "06_wdp",
     "uuid": "3169d9fd-f036-5016-a294-82e201be7403"
   },

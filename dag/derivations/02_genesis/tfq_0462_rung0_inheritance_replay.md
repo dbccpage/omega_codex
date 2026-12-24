@@ -33,10 +33,10 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9.lean::WitnessedDifference.WdpBatch9.replay_admitDatum_growth`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9.lean::WitnessedDifference.WdpBatch9.replay_supplies_no_op`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9.lean::WitnessedDifference.WdpBatch9.rung0_inheritance_replay_and_unbounded_supply_datum_inertia`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9Rep.lean::WitnessedDifference.WdpBatch9Rep.rep_rung0_inheritance_replay`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9Rep.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9.lean::WitnessedDifference.WdpBatch9.replay_admitDatum_growth`](../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9.lean::WitnessedDifference.WdpBatch9.replay_supplies_no_op`](../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9.lean::WitnessedDifference.WdpBatch9.rung0_inheritance_replay_and_unbounded_supply_datum_inertia`](../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9Rep.lean::WitnessedDifference.WdpBatch9Rep.rep_rung0_inheritance_replay`](../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9Rep.lean)
 - [`lean4/Imported/GenesisDerivation/Derivation/Inertia.lean::supply_no_op`](../../../lean4/Imported/GenesisDerivation/Derivation/Inertia.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)

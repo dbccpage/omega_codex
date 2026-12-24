@@ -52,7 +52,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `46dfe8222b1ac7917a4176730bfbf73908bf4a26a99e7c19b613a48f78ced9c6`
 - cited in: node.lean, record TFQ-1007
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `FinitePresentedCarrier`): recorded sha256 `46dfe8222b1ac7917a4176730bfbf73908bf4a26a99e7c19b613a48f78ced9c6` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `FinitePresentedCarrier`): recorded sha256 `46dfe8222b1ac7917a4176730bfbf73908bf4a26a99e7c19b613a48f78ced9c6` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
 - check: `cd lean4 && lake build FinitePresentedCarrier`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -68,7 +68,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `f59243d870e042b6c44b46de65f54cca9f78edad19cb527e333a76b32cdc6dc4`
 - cited in: node.lean, record TFQ-1007
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `PrimitiveDifference`): recorded sha256 `f59243d870e042b6c44b46de65f54cca9f78edad19cb527e333a76b32cdc6dc4` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `PrimitiveDifference`): recorded sha256 `f59243d870e042b6c44b46de65f54cca9f78edad19cb527e333a76b32cdc6dc4` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
 - check: `cd lean4 && lake build PrimitiveDifference`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -103,7 +103,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Rust: `code/rust/tests/finite_frame_and_quotient.rs`
 
-- file: [code/rust/tests/finite_frame_and_quotient.rs](../../../../../../code/rust/tests/finite_frame_and_quotient.rs)
+- file: [code/rust/tests/finite_frame_and_quotient.rs](../../../../../../../../code/rust/tests/finite_frame_and_quotient.rs)
 - sha256 (`bytes`): `2f3207a10d79a866baee92bb22ed4c7c4377d13d3546bdba4b6dca987836c1d6`
 - cited in: node.rust, record TFQ-1007
 - check: `cd code/rust && cargo test -p theory_of_finite_qm --test finite_frame_and_quotient report_quotient_classes_are_the_distinct_reports`
@@ -121,9 +121,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - cited in: node.source
 - counts toward the grade: yes
 
-### Documents and data: `atlas/archive/finite_quantum_mechanics/finite_quantum_mechanics_claim_ledger.md`
+### Documents and data: `atlas/ANA-300-TFQM/docs/finite_quantum_mechanics_claim_ledger.md`
 
-- file: [atlas/archive/finite_quantum_mechanics/finite_quantum_mechanics_claim_ledger.md](../../../../../../atlas/archive/finite_quantum_mechanics/finite_quantum_mechanics_claim_ledger.md)
+- file: [atlas/ANA-300-TFQM/docs/finite_quantum_mechanics_claim_ledger.md](../../../../../../../../atlas/ANA-300-TFQM/docs/finite_quantum_mechanics_claim_ledger.md)
 - sha256 (`lf-normalised`): `0ec068458cb98411a43fd5ca8f50797bfcf3563185b7a1fbe8348b1a9616fa44`
 - cited in: node.source
 - counts toward the grade: yes

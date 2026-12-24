@@ -1,4 +1,4 @@
-> Moved: `IntervalDomain.lean` now lives at [fm/lean/Math/WitnessedDifference/F2/IntervalDomain.lean](../../../../lean4/WitnessedDifference/F2/IntervalDomain.lean) (module `WitnessedDifference.F2.IntervalDomain`, a `WitnessedDifference` Lake root).
+> Moved: `IntervalDomain.lean` now lives at [fm/lean/Math/WitnessedDifference/F2/IntervalDomain.lean](../../../../fm/lean/Math/WitnessedDifference/F2/IntervalDomain.lean) (module `WitnessedDifference.F2.IntervalDomain`, a `WitnessedDifference` Lake root).
 
 # F2 interval-domain slice
 
@@ -20,7 +20,7 @@ compatibility as obligation 5. Its coordinate proof informs the change of
 variables below; this module imports `WitnessedDifference.ActivationScore` and
 reuses DER-9125/9126, without changing their definitions or historical receipts.
 
-The new [Lean module](../../../../lean4/WitnessedDifference/F2/IntervalDomain.lean) is a scoped implementation, not a new
+The new [Lean module](../../../../fm/lean/Math/WitnessedDifference/F2/IntervalDomain.lean) is a scoped implementation, not a new
 registered DER node or default Lake root. The required slice command below
 explicitly compiles it and checks its receipt. The existing DAG's
 580 nodes, 372 registered modules and 10,048 registered theorems do not include

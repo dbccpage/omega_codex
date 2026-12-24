@@ -16,7 +16,7 @@ lean_module: "WitnessedDifference.ProposalAdmissionBridge"
 lean_theorems:
   - "WitnessedDifference.ProposalAdmissionBridge.factorization_iff_fiber_constancy"
   - "WitnessedDifference.ProposalAdmissionBridge.equal_report_opposite_decision_no_decoder"
-rust_oracle: "code/rust/src/wdp_genesis_bridges/proposal_admission.rs"
+rust_oracle: "code/rust/wdp/genesis_bridges/proposal_admission.rs"
 test_tiers:
   unit: "code/rust/tests/port/genesis_bridges.rs"
   integration: "code/rust/tests/port/genesis_bridges.rs"

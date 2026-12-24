@@ -18,7 +18,7 @@
     {
       "id": "R2",
       "severity": "P2",
-      "subject": "code/rust/src/finite_probability/complex_selection.rs",
+      "subject": "code/rust/math/finite_probability/complex_selection.rs",
       "issue": "psd checked principal minors of only the real coordinates. It accepted the indefinite Hermitian matrix [[1,2i],[-2i,1]], whose eigenvalues are 3 and -1.",
       "fix": "Rename the helper real_psd and reject nonreal entries before the real principal-minor certificate. Existing real witness controls continue to pass.",
       "regression": "Reject both the nonreal indefinite example and the real indefinite matrix [[1,2],[2,1]]."

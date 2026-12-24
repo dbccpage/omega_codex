@@ -28,5 +28,5 @@ They appear in `README.md` and the manuscript of each package.
 ## Not covered
 
 The archived Python is historical. It is not on the derivation path, which uses only `code/rust` and
-`lean4/` (see [`atlas.md`](../../../atlas/atlas.md)). The repository-level `atlas/archive/papers/run_cross_deposit_verification.py`
+`lean4/` (see [`atlas.md`](../../../../atlas/documentation/claims_and_dag/atlas.md)). The repository-level `atlas/archive/papers/run_cross_deposit_verification.py`
 already failed before the move (recorded 2026-10-26) and is not repaired here.

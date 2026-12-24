@@ -33,8 +33,8 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean::WitnessedDifference.WdpBatch8.all_branches_terminate_iff_zero_cut_or_open`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean::WitnessedDifference.WdpBatch8.closed_baseline_reading_l_and_f_tree_census`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch8.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch8.lean::WitnessedDifference.WdpBatch8.all_branches_terminate_iff_zero_cut_or_open`](../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch8.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch8.lean::WitnessedDifference.WdpBatch8.closed_baseline_reading_l_and_f_tree_census`](../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch8.lean)
 - [`lean4/Imported/GenesisDerivation/Derivation/Rounds.lean::closedRun_round_bound_from_empty`](../../../lean4/Imported/GenesisDerivation/Derivation/Rounds.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)

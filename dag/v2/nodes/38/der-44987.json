@@ -116,7 +116,7 @@
     {
       "content_sha256": "0712df2dcb0823e4b1cdd9f8f6f7bed47f03cfc300d3afadf157f25faf70e761",
       "kind": "local_disk",
-      "path": "atlas/papers/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md",
+      "path": "atlas/ANA-670-MARK-TO-COMPUTATION/papers/witnessed_difference_erasure_paper.md",
       "role": "document_reference"
     }
   ],
@@ -145,7 +145,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "In lean4/Computation/OracleTapeBGS.lean (core-only Lean 4.33.0, 37 public theorems, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): extends StandardTapeClasses (DER-16233) with an explicit write/clear/query oracle tape conserving StandardP/StandardNP identically at the empty oracle, constructs a 20-state quadratic-time verifier placing oracleSearchLang O in OracleNP O, constructs the computable stage-diagonalizing separating oracle bgsOracle with not OraclePEqualsNP bgsOracle (bgs_separating_oracle), and constructs the fuel-stabilized length-padded bounded-halting collapsing oracle bgsCollapseOracle via UnaryWitnessBudget (DER-16220) establishing OraclePEqualsNP bgsCollapseOracle (bgs_collapsing_oracle) and bgs_full_relativization : (exists B, not OraclePEqualsNP B) /\\ (exists A, OraclePEqualsNP A). Scope: two-sided relativization barrier; unrelativized OWE-51 remains OPEN.",
+  "statement": "In ../../../../fm/lean/Math/Computation/OracleTapeBGS.lean (core-only Lean 4.33.0, 37 public theorems, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): extends StandardTapeClasses (DER-16233) with an explicit write/clear/query oracle tape conserving StandardP/StandardNP identically at the empty oracle, constructs a 20-state quadratic-time verifier placing oracleSearchLang O in OracleNP O, constructs the computable stage-diagonalizing separating oracle bgsOracle with not OraclePEqualsNP bgsOracle (bgs_separating_oracle), and constructs the fuel-stabilized length-padded bounded-halting collapsing oracle bgsCollapseOracle via UnaryWitnessBudget (DER-16220) establishing OraclePEqualsNP bgsCollapseOracle (bgs_collapsing_oracle) and bgs_full_relativization : (exists B, not OraclePEqualsNP B) /\\ (exists A, OraclePEqualsNP A). Scope: two-sided relativization barrier; unrelativized OWE-51 remains OPEN.",
   "statement_sha256": "a9533c6910c7ef264eb42099005e3f197cfb45db4ed3fa89137f6929e05680db",
   "status_detail": "LEAN4_VERIFIED",
   "subjects": [

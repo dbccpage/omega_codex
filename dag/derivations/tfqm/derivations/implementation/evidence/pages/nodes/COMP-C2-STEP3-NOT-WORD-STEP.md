@@ -57,7 +57,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `5e2c7f853af31126192456d4a3105df7e19805dcef3eae4394e58507fcf48560`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_comp-c2-step3-not-word-step_lean_replay.json (ComputationC2Step3NotWordStep), receipt dag/derivations/evidence/lean_receipts/pr_367_review_replay.json (ComputationC2Step3NotWordStep), record TFQ-1290
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_comp-c2-step3-not-word-step_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_comp-c2-step3-not-word-step_lean_replay.json) (module `ComputationC2Step3NotWordStep`): recorded sha256 `5e2c7f853af31126192456d4a3105df7e19805dcef3eae4394e58507fcf48560` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_comp-c2-step3-not-word-step_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_comp-c2-step3-not-word-step_lean_replay.json) (module `ComputationC2Step3NotWordStep`): recorded sha256 `5e2c7f853af31126192456d4a3105df7e19805dcef3eae4394e58507fcf48560` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: propext; only standard axioms: yes
   - receipt [dag/derivations/evidence/lean_receipts/pr_367_review_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/pr_367_review_replay.json) (module `ComputationC2Step3NotWordStep`): recorded sha256 `5e2c7f853af31126192456d4a3105df7e19805dcef3eae4394e58507fcf48560` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: propext; only standard axioms: yes
 - check: `cd lean4 && lake build ComputationC2Step3NotWordStep`
 
@@ -73,14 +73,14 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/genesis_to_universal_computation.md`
 
-- file: [dag/derivations/29_computation/genesis_to_universal_computation.md](../../../../../../dag/derivations/29_computation/genesis_to_universal_computation.md)
+- file: [dag/derivations/29_computation/genesis_to_universal_computation.md](../../../../../../29_computation/genesis_to_universal_computation.md)
 - sha256 (`lf-normalised`): `169f6c039bf32feb2861178b7cd6ebf5b97e3e55734a5d473f8ad52a9fef8616`
 - cited in: node.source
 - counts toward the grade: yes
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1290_comp_c2_step3_not_word_step.md`
 
-- file: [dag/derivations/29_computation/tfq_1290_comp_c2_step3_not_word_step.md](../../../../../../dag/derivations/29_computation/tfq_1290_comp_c2_step3_not_word_step.md)
+- file: [dag/derivations/29_computation/tfq_1290_comp_c2_step3_not_word_step.md](../../../../../../29_computation/tfq_1290_comp_c2_step3_not_word_step.md)
 - sha256 (`lf-normalised`): `e0a4970aa4c31198f56dbb1b8f30cc3e7b4de3267a5daf3ce86e955398fd277a`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1290

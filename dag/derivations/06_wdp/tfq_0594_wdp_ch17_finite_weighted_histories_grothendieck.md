@@ -15,7 +15,7 @@ lean_module: "WitnessedDifference.SemiringCoarseGraining"
 lean_theorems:
   - "WitnessedDifference.SemiringCoarseGraining.powers_intertwine"
   - "WitnessedDifference.SemiringCoarseGraining.all_lengths_iff_length_one"
-rust_oracle: "code/rust/src/wdp/chapters/ch17_weighted_histories.rs"
+rust_oracle: "code/rust/wdp/chapters/ch17_weighted_histories.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"

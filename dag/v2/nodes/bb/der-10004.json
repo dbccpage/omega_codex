@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/nf/SnfRetirement/BqnfSlice.lean",
+      "file": "fm/lean/NormalForms/SnfRetirement/BqnfSlice.lean",
       "kind": "lean_decl",
       "module": "SnfRetirement.BqnfSlice",
       "receipt_path": "dag/derivations/10_snf_retirement/evidence/lean_receipts/bqnf_slice_verification.json",

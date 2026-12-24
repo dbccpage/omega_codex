@@ -42,7 +42,7 @@ See also: `TFQ-0328`, `TFQ-0329`, `DS-QM090-092-AUTHORITY-FIREWALL`.
 - Repository: `atlas/finite_obstruction_calculus/lggr_quantum_observer_presheaf/claim_ledger.md#L035-C9`
 - Repository: `atlas/finite_obstruction_calculus/lggr_quantum_observer_presheaf/claim_ledger.md#L035-C10`
 - Repository: `atlas/finite_obstruction_calculus/lggr_quantum_observer_presheaf/lggr_and_the_quantum_observer_presheaf.md#3.3`
-- Repository: `code/rust/src/three_role_gate/lib.rs`
-- Repository: `code/rust/src/three_role_gate/fixtures/three_role_provenance_fixtures.json`
-- Repository: `code/rust/src/three_role_gate/tests/gate.rs`
+- Repository: `code/rust/three_role_gate/lib.rs`
+- Repository: `code/rust/three_role_gate/fixtures/three_role_provenance_fixtures.json`
+- Repository: `code/rust/three_role_gate/tests/gate.rs`
 - Repository: `dag/derivations/35_foc035_observer_presheaf/tfq_2521_ops_three_role_gate.md`

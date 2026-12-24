@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Minimum hitting set retraction finite check Read in dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md (sha256 b80c37ef1b30), S54. A check exists (code/rust/src/checks/checks_g07/src/check_minimum_hitting_set_retraction.rs:main) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): Minimum hitting set retraction finite check Read in dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md (sha256 b80c37ef1b30), S54. A check exists (code/rust/checks/checks_g07/check_minimum_hitting_set_retraction.rs:main) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "db0c3e18acc0fa4f216c79a8dda94544d9ed87628abeb9e9384cec4b512edd98",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

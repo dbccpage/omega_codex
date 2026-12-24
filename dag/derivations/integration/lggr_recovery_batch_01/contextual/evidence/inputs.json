@@ -28,7 +28,7 @@
       "sha256": null
     },
     "lean_receipt": {
-      "path": "dag/derivations/integration/lggr_recovery_batch_01/contextual/execution/lean_receipt.json",
+      "path": "dag/derivations/integration/lggr_recovery_batch_01/contextual/evidence/execution/lean_receipt.json",
       "sha256": "c23f75f4bce13f44a228c1c174185ae107fb4a9fd11a033724bb1d3f9b4da4f7"
     }
   },

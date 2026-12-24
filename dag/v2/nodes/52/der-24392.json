@@ -25,7 +25,7 @@
     {
       "content_sha256": "7734d4a9659ff003849db2e008194ddef2c3dc28e28dd68b81ec769b13ca5acb",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/Sweeper.lean",
+      "path": "fm/lean/Aleph/1.2.0.0.69.Sweeper.lean",
       "role": "document_reference"
     }
   ],

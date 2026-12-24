@@ -29,7 +29,7 @@ In accordance with strict constructive principles:
 - [`absent: not located`](../../lean4/)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`code/rust/src/wdp/lib.rs`](../../code/rust/src/)
+- [`code/rust/wdp/lib.rs`](../../code/rust/src/)
 - [`code/rust/src/engine/engine_category_theory/src/monoidal/mod.rs`](../../code/rust/src/)
 
 ---

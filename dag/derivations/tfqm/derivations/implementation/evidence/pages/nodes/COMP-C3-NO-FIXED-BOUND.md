@@ -44,11 +44,11 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/Computation/ComputationC3NoFixedBound.lean`
 
-- file: [fm/lean/Math/Computation/ComputationC3NoFixedBound.lean](../../../../../../lean4/ComputationC3NoFixedBound.lean)
+- file: [fm/lean/Math/Computation/ComputationC3NoFixedBound.lean](../../../../../../../../fm/lean/Math/Computation/ComputationC3NoFixedBound.lean)
 - sha256 (`bytes`): `3976a6960ee7650cdbb431214f8b8585dbdc9443bc924c7f2d6e4a2d6b78be12`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_comp-c3-no-fixed-bound_lean_replay.json (ComputationC3NoFixedBound), receipt dag/derivations/evidence/lean_receipts/pr_383_round2_replay.json (ComputationC3NoFixedBound), record TFQ-1295
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_comp-c3-no-fixed-bound_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_comp-c3-no-fixed-bound_lean_replay.json) (module `ComputationC3NoFixedBound`): recorded sha256 `3976a6960ee7650cdbb431214f8b8585dbdc9443bc924c7f2d6e4a2d6b78be12` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_comp-c3-no-fixed-bound_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_comp-c3-no-fixed-bound_lean_replay.json) (module `ComputationC3NoFixedBound`): recorded sha256 `3976a6960ee7650cdbb431214f8b8585dbdc9443bc924c7f2d6e4a2d6b78be12` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
   - receipt [dag/derivations/evidence/lean_receipts/pr_383_round2_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/pr_383_round2_replay.json) (module `ComputationC3NoFixedBound`): recorded sha256 `3976a6960ee7650cdbb431214f8b8585dbdc9443bc924c7f2d6e4a2d6b78be12` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build ComputationC3NoFixedBound`
 
@@ -73,14 +73,14 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/genesis_to_universal_computation.md`
 
-- file: [dag/derivations/29_computation/genesis_to_universal_computation.md](../../../../../../dag/derivations/29_computation/genesis_to_universal_computation.md)
+- file: [dag/derivations/29_computation/genesis_to_universal_computation.md](../../../../../../29_computation/genesis_to_universal_computation.md)
 - sha256 (`lf-normalised`): `169f6c039bf32feb2861178b7cd6ebf5b97e3e55734a5d473f8ad52a9fef8616`
 - cited in: node.source
 - counts toward the grade: yes
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1295_comp_c3_no_fixed_bound.md`
 
-- file: [dag/derivations/29_computation/tfq_1295_comp_c3_no_fixed_bound.md](../../../../../../dag/derivations/29_computation/tfq_1295_comp_c3_no_fixed_bound.md)
+- file: [dag/derivations/29_computation/tfq_1295_comp_c3_no_fixed_bound.md](../../../../../../29_computation/tfq_1295_comp_c3_no_fixed_bound.md)
 - sha256 (`lf-normalised`): `7b93509da7408a11d90506f7e9b924506ed99ea3ecd495d2592078f503c41627`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1295

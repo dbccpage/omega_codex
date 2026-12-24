@@ -31,7 +31,7 @@
     },
     {
       "repo": "C:\\Users\\a343o\\.codex\\worktrees\\omega-architecture-review\\omega_codex",
-      "path": "lean4/ProjectionObstruction/Factorization/ProjectionFactor.lean",
+      "path": "../../../../../../fm/lean/Math/ProjectionObstruction/Factorization/ProjectionFactor.lean",
       "sha256": "68ee97b010d12238235d2467ac5195a930dd8af65078ea9a10ddbc57ba486aa6",
       "bytes": 2360
     },
@@ -85,7 +85,7 @@
     },
     {
       "repo": "C:/Users/a343o/source/repos/theory_of_finite_quantum_mechanics",
-      "path": "fm/lean/CHSHNormAdmission.lean",
+      "path": "fm/lean/Sciences/Physics/Quantum/CHSHNormAdmission.lean",
       "sha256": "3e0df03c41166afe952ff5770d9ec72d6a0353fe3d9709a07c34cb0494b9d9fd",
       "bytes": 10163
     },
@@ -116,7 +116,7 @@
     {
       "repo": "C:/Users/a343o/source/repos/theory_of_finite_quantum_mechanics",
       "revision": "5938a7b5790900f4282162386898efcaea62b5b3",
-      "path": "fm/lean/CHSHNormAdmission.lean",
+      "path": "fm/lean/Sciences/Physics/Quantum/CHSHNormAdmission.lean",
       "sha256": "d6cad9923f21d57a20dd0ef7216df1c4199e255e52ae50997e8a4953974b1700"
     },
     {

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/Source/ObserverEditionFixtures.lean",
+      "file": "fm/lean/Aleph/0.8.5.2.0.SourceObserverEditionFixtures.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.ObserverEditionFixtures",
       "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/observer_edition_fixtures_verification.json",
@@ -162,7 +162,7 @@
     {
       "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/documentation/atlas_claim_ledger.md",
+      "path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -186,7 +186,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "CognitiveWarfare.Source.ObserverEditionFixtures checks the Bell receipt partition (18 choice-free rows and 2 choice-bearing rows), live/omitted mismatch additivity and a counterexample to live-only coverage, the four-finalist total of 53, the 11-case comparison tallies, a mixed total-100 reserve fibre, and the separation of restoration custody from rerun evidence. code/rust/src/cognitive_warfare/tests/observer_edition_fixtures.rs pins all 17 listed M18 files by byte length and SHA-256 and checks selected fields, case and ticket relations, recounted verdict/action metrics, the request-to-receipt digest, and the PR51 custody fields. The test does not execute the archived replays or inspect the 208 referenced Git objects. The Python-to-Rust replay ports for Bell next-20 and papers 009-011 remain at OWE-8033. The fibre criterion remains at DER-117.",
+  "statement": "CognitiveWarfare.Source.ObserverEditionFixtures checks the Bell receipt partition (18 choice-free rows and 2 choice-bearing rows), live/omitted mismatch additivity and a counterexample to live-only coverage, the four-finalist total of 53, the 11-case comparison tallies, a mixed total-100 reserve fibre, and the separation of restoration custody from rerun evidence. code/rust/cognitive_warfare/tests/observer_edition_fixtures.rs pins all 17 listed M18 files by byte length and SHA-256 and checks selected fields, case and ticket relations, recounted verdict/action metrics, the request-to-receipt digest, and the PR51 custody fields. The test does not execute the archived replays or inspect the 208 referenced Git objects. The Python-to-Rust replay ports for Bell next-20 and papers 009-011 remain at OWE-8033. The fibre criterion remains at DER-117.",
   "statement_sha256": "afe9f746fc4315f0e92312e07cbef42c4f45d8b7abcad22481be29b455c19e85",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [

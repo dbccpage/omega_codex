@@ -1,0 +1,92 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:topological_k_theory:v0.1.0
+title: Topological K-Theory Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: generalized_cohomology_theory
+  symbol: K^n(X), KU, KO, π_*(KU) = Z[β^±1]
+  ascii_symbol: topological_k_theory
+  notation: K^n(X), KU, KO, π_*(KU) = Z[β^±1]
+  domain:
+  - 'space: CW complex or compact Hausdorff space X'
+  - 'type: complex (KU) or real (KO)'
+  - 'degree: integer n (K-theory degree)'
+  - 'k_group: abelian group K^n(X)'
+  - 'bott_element: generator β ∈ K^2(pt) = Z'
+  codomain:
+    description: 'For a topological space X, K^n(X) is defined as: - K^0(X): Grothendieck group of complex vector bundles on X - K^n(X) = K^0(Σ^n X) for n > 0 (suspension) - K^{-n}(X) = K^n(X) via Bott periodicity (complex case)
+
+      The carrier consists of equivalence classes of vector bundles under stable equivalence (direct sum with trivial bundles).
+
+      '
+requirements:
+  required_structures:
+  - Space X must be a valid CW complex or compact Hausdorff space
+  - 'Bott periodicity must hold: K^{n+2}(X) ≅ K^n(X) (complex)'
+  - K^n(X) must be a well-defined abelian group
+  - All K-group computations must be deterministic and reproducible
+laws:
+- K^{n+2}(X) ≅ K^n(X) for all n and all spaces X (complex K-theory)
+- KO^{n+8}(X) ≅ KO^n(X) for all n and all spaces X (real K-theory)
+- K^0(X) is the Grothendieck group of vector bundles on X
+- K^n(X) = K^0(Σ^n X) where Σ denotes reduced suspension
+- K-theory is represented by spectrum KU with π_*(KU) = Z[β^±1]
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Validators are content-addressed
+  - Identical inputs produce identical artifact hashes
+relationships:
+- urn:math:contract:TopologicalSpace:v1.0.0 serves as Provides the underlying space X on which K-theory is defined
+- urn:math:contract:VectorBundle:v1.0.0 serves as Defines vector bundles whose Grothendieck group forms K^0(X)
+- urn:math:contract:AbelianGroup:v1.0.0 serves as K^n(X) has the structure of an abelian group
+- urn:math:contract:Spectrum:v1.0.0 serves as K-theory is represented by the spectrum KU or KO
+negative_tests:
+- Non-CW-complex, non-compact space must be rejected
+- Incorrect periodicity must be detected and rejected
+- K-theory type other than 'complex' or 'real' must be rejected
+- K-group computation yielding non-abelian structure must fail
+doctrine:
+  summary: 'Topological K-theory K^*(X) is a generalized cohomology theory represented by the spectrum KU (complex) or KO (real). It classifies vector bundles up to stable equivalence and has deep connections to index theory and physics.
+
+    K^0(X) is the Grothendieck group of complex vector bundles on X. K^n(X) = K^0(Σ^n X) via suspension and Bott periodicity. Bott periodicity provides K^{n+2}(X) ≅ K^n(X) for complex K-theory. Real K-theory (KO) exhibits 8-fold periodicity.
+
+    The Atiyah-Singer index theorem expresses the index of an elliptic operator as an element of K^0(pt) = Z, connecting analysis to topology. The spectrum KU has homotopy groups π_*(KU) = Z[β^±1] where β is the Bott element of degree 2.'
+  non_role:
+  - Equivariant K-theory (planned for future versions)
+  - K-theory of C*-algebras (operator algebraic variant)
+  - Twisted K-theory (requires gerbes and Dixmier-Douady class)
+  - Computational algorithms for specific spaces
+  - Physical applications (index theory for specific operators)
+wip:
+- 'Equivariant K-theory: How to extend to G-spaces with group actions?'
+- 'K-theory of C*-algebras: Integration with operator algebraic structures'
+- 'Twisted K-theory: Requires gerbes and Dixmier-Douady class'
+- 'Computational algorithms: Efficient computation for specific spaces'
+- 'Atiyah-Singer index theorem: Full integration with elliptic operators'
+- Current implementation focuses on classical topological K-theory
+- Complex K-theory (KU) is primary focus; real K-theory (KO) is secondary
+- Bott periodicity is validated but not yet used for optimized computation
+- Chern character implementation is planned but not yet complete
+- Integration with spectrum-level constructions is ongoing
+- Vector bundle classification is foundational but requires further work

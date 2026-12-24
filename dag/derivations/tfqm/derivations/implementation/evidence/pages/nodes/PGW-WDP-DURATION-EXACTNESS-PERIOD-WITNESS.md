@@ -58,30 +58,30 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Python: `atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/cochains.py`
+### Python: `atlas/ANA-004-WDP/code/witnessed_difference/cochains.py`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/cochains.py`
+- file: `atlas/ANA-004-WDP/code/witnessed_difference/cochains.py`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: record TFQ-0551
 - counts toward the grade: no
 
-### Python: `atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/duration.py`
+### Python: `atlas/ANA-004-WDP/code/witnessed_difference/duration.py`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/duration.py`
+- file: `atlas/ANA-004-WDP/code/witnessed_difference/duration.py`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: record TFQ-0551
 - counts toward the grade: no
 
-### Documents and data: `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md`
+### Documents and data: `atlas/ANA-004-WDP/paper.md`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md`
+- file: `atlas/ANA-004-WDP/paper.md`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: node.source
 - counts toward the grade: no
 
 ### Documents and data: `dag/derivations/06_wdp/tfq_0551_wdp_duration_exactness_period_witness.md`
 
-- file: [dag/derivations/06_wdp/tfq_0551_wdp_duration_exactness_period_witness.md](../../../../../../dag/derivations/06_wdp/tfq_0551_wdp_duration_exactness_period_witness.md)
+- file: [dag/derivations/06_wdp/tfq_0551_wdp_duration_exactness_period_witness.md](../../../../../../06_wdp/tfq_0551_wdp_duration_exactness_period_witness.md)
 - sha256 (`lf-normalised`): `5d2e491db07a2fab4a29443de1575e1647b79cef7cb6e2b60eb5dcc6c1665e62`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-0551

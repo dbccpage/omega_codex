@@ -54,6 +54,6 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md:3841-3905`
+  - `atlas/ANA-004-WDP/paper.md:3841-3905`
   - `external:sha256:05ceb39d5b1945f0fbc1435f61344d788832e42ffc9969fcfbea4e7e6ab756c0:67-128`
   - `external:sha256:05ceb39d5b1945f0fbc1435f61344d788832e42ffc9969fcfbea4e7e6ab756c0:185-193`

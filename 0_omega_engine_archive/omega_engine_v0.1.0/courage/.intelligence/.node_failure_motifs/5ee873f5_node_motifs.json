@@ -1,0 +1,34 @@
+{
+  "run_id": "5ee873f5-5d70-41c7-a0aa-8759a6316367",
+  "timestamp": "2026-03-08T20:26:43.435501+00:00",
+  "fingerprint": "9de343dc8162e88d",
+  "verdict": "COMPOSTED",
+  "node_failures": {
+    "1": {
+      "label": "/// Coulomb's constant (k) in N\u22c5m\u00b2/C\u00b2.\npub const COULOMB_CONSTANT: f64 = 8.98755",
+      "failure_modes": [
+        "non_compiling_code",
+        "incorrect_logic"
+      ],
+      "begemot_origin": "/// Coulomb's constant (k) in N\u22c5m\u00b2/C\u00b2.\npub const COULOMB_CONSTANT"
+    },
+    "2": {
+      "label": "//! This module provides a function to calculate the electrostatic force\n//! bet",
+      "failure_modes": [
+        "non_compiling_code",
+        "incorrect_logic"
+      ],
+      "begemot_origin": "unknown"
+    },
+    "3": {
+      "label": "/// Coulomb's constant (k) in N\u22c5m\u00b2/C\u00b2.\npub const COULOMB_CONSTANT: f64 = 8.98755",
+      "failure_modes": [
+        "non_compiling_code",
+        "incorrect_logic"
+      ],
+      "begemot_origin": "/// Coulomb's constant (k) in N\u22c5m\u00b2/C\u00b2.\npub const COULOMB_CONSTANT"
+    }
+  },
+  "total_nodes": 4,
+  "total_failures": 6
+}

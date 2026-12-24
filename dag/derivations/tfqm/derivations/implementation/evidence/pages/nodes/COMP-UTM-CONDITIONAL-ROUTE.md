@@ -54,7 +54,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/tfq_2601_comp_utm_conditional_route.md`
 
-- file: [dag/derivations/29_computation/tfq_2601_comp_utm_conditional_route.md](../../../../../../dag/derivations/29_computation/tfq_2601_comp_utm_conditional_route.md)
+- file: [dag/derivations/29_computation/tfq_2601_comp_utm_conditional_route.md](../../../../../../29_computation/tfq_2601_comp_utm_conditional_route.md)
 - sha256 (`lf-normalised`): `a8959bdca26c7e99c97ff947883005f854555972441c58db2698e43995b39396`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-2601

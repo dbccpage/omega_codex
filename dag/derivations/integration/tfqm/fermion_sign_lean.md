@@ -8,15 +8,15 @@ Twenty-two historical receipts report successful runs on 24 distinct files under
 
 | Declaration | Statement | Axioms reported by TFQM |
 |---|---|---|
-| [`involution_pair_cancels_sign`](../../../../atlas/archive/papers/core/fsp/lean4/FermionGinCore.lean) | For natural weight $w$ and integers $s_1,s_2$ with $s_1+s_2=0$, the weighted sum $ws_1+ws_2$ is zero. | `propext` |
-| [`half_filled_bipartite_weight_nonneg`](../../../../lean4/FermionSignHubbardProtected.lean) | In a linearly ordered field, positive determinant $p$ and the pairing equation $d_\downarrow=d_\uparrow/p$ imply $0\leq d_\uparrow d_\downarrow$. Establishing the pairing on a model is a separate step. | `Classical.choice`, `Quot.sound`, `propext` |
-| [`two_distinct_exchange_roots`](../../../../lean4/LaughlinRootAmbiguity.lean) | For natural $m>1$, the distinct indices $1$ and $m+1$ are below $2m$ and both have monodromy value 2 in the supplied model. | `Quot.sound`, `propext` |
+| [`involution_pair_cancels_sign`](../../../../atlas/ANA-320-FSP/lean4/FermionGinCore.lean) | For natural weight $w$ and integers $s_1,s_2$ with $s_1+s_2=0$, the weighted sum $ws_1+ws_2$ is zero. | `propext` |
+| [`half_filled_bipartite_weight_nonneg`](../../../../fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignHubbardProtected.lean) | In a linearly ordered field, positive determinant $p$ and the pairing equation $d_\downarrow=d_\uparrow/p$ imply $0\leq d_\uparrow d_\downarrow$. Establishing the pairing on a model is a separate step. | `Classical.choice`, `Quot.sound`, `propext` |
+| [`two_distinct_exchange_roots`](../../../../fm/lean/Sciences/Physics/Quantum/FermionSign/LaughlinRootAmbiguity.lean) | For natural $m>1$, the distinct indices $1$ and $m+1$ are below $2m$ and both have monodromy value 2 in the supplied model. | `Quot.sound`, `propext` |
 
 ## Where coverage ends
 
-Three declarations in files with matched receipts have no individual axiom list there. They are `linkOfAngle_gaugeAngle` in the Wilson-action file and the two `assembledWilsonDiracChemPotMatrix` results on gamma-five intertwining and determinant conjugation in the area-law file. All three declarations are present in the transferred source. [Wilson action](../../../../lean4/FermionSignU1WilsonAction.lean) · [Strong-coupling area law](../../../../lean4/FQCD/StrongCouplingAreaLaw.lean)
+Three declarations in files with matched receipts have no individual axiom list there. They are `linkOfAngle_gaugeAngle` in the Wilson-action file and the two `assembledWilsonDiracChemPotMatrix` results on gamma-five intertwining and determinant conjugation in the area-law file. All three declarations are present in the transferred source. [Wilson action](../../../../fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignU1WilsonAction.lean) · [Strong-coupling area law](../../../../lean4/FQCD/StrongCouplingAreaLaw.lean)
 
-Nine citation occurrences refer to the top-level Meron character and switching-normal-form files, which have no matching individual axiom lists here. The top-level and archived Meron character modules have different hashes. The stage replay receipt covers the archived version. [Top-level Meron character](../../../../lean4/MeronCharacter.lean) · [Archived Meron character](../../../../atlas/archive/papers/core/fsp/lean4/MeronCharacter.lean) · [Switching normal form](../../../../lean4/SwitchingNormalForm.lean)
+Nine citation occurrences refer to the top-level Meron character and switching-normal-form files, which have no matching individual axiom lists here. The top-level and archived Meron character modules have different hashes. The stage replay receipt covers the archived version. [Top-level Meron character](../../../../fm/lean/Sciences/Physics/Quantum/FermionSign/MeronCharacter.lean) · [Archived Meron character](../../../../atlas/ANA-320-FSP/lean4/MeronCharacter.lean) · [Switching normal form](../../../../atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean)
 
 ## The archived aggregate
 

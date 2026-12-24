@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/nf/SnfRetirement/ExternalBqnf.lean",
+      "file": "fm/lean/NormalForms/SnfRetirement/ExternalBqnf.lean",
       "kind": "lean_decl",
       "module": "SnfRetirement.ExternalBqnf",
       "receipt_path": "dag/derivations/10_snf_retirement/evidence/lean_receipts/external_bqnf_verification.json",
@@ -68,7 +68,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "The (SUM, COUNT) report of a list of integers is its sum and its length. The reports of {1, 5} and {2, 3, 4} differ. For every history, inserting a value on the report equals the report of the extended history, replacing one value equals the report of the edited history, and deleting one value from a nonempty history equals the report of the remaining history. Deleting from the empty report is refused. These are listSum_append, extended_representation_separates_fibers, extended_insert_sound, extended_update_sound, extended_delete_sound and empty_sum_count_delete_is_refused in fm/lean/Math/SnfRetirement/ExternalBqnf.lean, stated for all histories (the source states closed instances). The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. Together they discharge OWE-3388.",
+  "statement": "The (SUM, COUNT) report of a list of integers is its sum and its length. The reports of {1, 5} and {2, 3, 4} differ. For every history, inserting a value on the report equals the report of the extended history, replacing one value equals the report of the edited history, and deleting one value from a nonempty history equals the report of the remaining history. Deleting from the empty report is refused. These are listSum_append, extended_representation_separates_fibers, extended_insert_sound, extended_update_sound, extended_delete_sound and empty_sum_count_delete_is_refused in atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/ExternalBqnf.lean, stated for all histories (the source states closed instances). The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. Together they discharge OWE-3388.",
   "statement_sha256": "9d2be2018cb2de374b03b40b4563bb43adc248e14913fedf3db0797d93fd007c",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [

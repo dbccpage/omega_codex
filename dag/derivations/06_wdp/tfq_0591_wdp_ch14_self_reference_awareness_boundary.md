@@ -14,7 +14,7 @@ ledger_rows:
 lean_module: "WitnessedDifference.Observer"
 lean_theorems:
   - "WitnessedDifference.presentation_blind_spot"
-rust_oracle: "code/rust/src/wdp/chapters/ch14_self_reference.rs"
+rust_oracle: "code/rust/wdp/chapters/ch14_self_reference.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"

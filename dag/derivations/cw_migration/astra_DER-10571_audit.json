@@ -129,7 +129,7 @@
           "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
           "corpus": "omega_codex",
           "converted_to_md": false,
-          "repo_path": "atlas/atlas_claim_ledger.md"
+          "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md"
         }
       },
       {
@@ -144,7 +144,7 @@
           "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
           "corpus": "omega_codex",
           "converted_to_md": false,
-          "repo_path": "atlas/atlas_claim_ledger.md"
+          "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md"
         }
       },
       {
@@ -189,7 +189,7 @@
           "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
           "corpus": "omega_codex",
           "converted_to_md": false,
-          "repo_path": "dag/derivations/cw_migration/PROGRESS.md"
+          "repo_path": "dag/derivations/cw_migration/progress.md"
         }
       },
       {
@@ -204,7 +204,7 @@
           "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
           "corpus": "omega_codex",
           "converted_to_md": false,
-          "repo_path": "atlas/atlas_claim_ledger.md"
+          "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md"
         }
       }
     ]
@@ -299,7 +299,7 @@
           "store_id": null,
           "score": 0.308,
           "attributes": {
-            "repo_path": "dag/derivations/cw_migration/PROGRESS.md",
+            "repo_path": "dag/derivations/cw_migration/progress.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "dag_derivations",
@@ -307,7 +307,7 @@
             "sha256": "febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/PROGRESS.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/progress.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
         },
         {
           "result_index": 5,
@@ -418,7 +418,7 @@
           "store_id": null,
           "score": 0.286,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -426,7 +426,7 @@
             "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
             "orig_ext": ".md"
           },
-          "text_preview": "- [Derivation](../dag/derivations/06_wdp/engine_evidence/der_377/README.md).\n- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../dag/derivations/06_wdp/engine_evidence/lean_receipts/engine_evidence.json).\n- [Rust check](../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.jso"
+          "text_preview": "- [Derivation](../06_wdp/engine_evidence/der_377/README.md).\n- [Lean source](../lean4/WitnessedDifference/EngineEvidence.lean) and [Lean receipt](../06_wdp/engine_evidence/evidence/lean_receipts/engine_evidence.json).\n- [Rust check](../../../code/rust/checks/checks_g08/tests/test_engine_evidence.rs) and [Rust receipt](../dag/derivations/06_wdp/engine_evidence/rust_verification.jso"
         }
       ]
     },
@@ -655,7 +655,7 @@
           "store_id": null,
           "score": 0.3435,
           "attributes": {
-            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/witnessed_difference_programme.md",
+            "repo_path": "atlas/ANA-004-WDP/paper.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -875,7 +875,7 @@
           "store_id": null,
           "score": 0.3209,
           "attributes": {
-            "repo_path": "lean4/Computation/AuthorizationMachines.lean",
+            "repo_path": "../../../fm/lean/Math/Computation/AuthorizationMachines.lean",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "lean4",
@@ -883,7 +883,7 @@
             "sha256": "d65770c8acab2e78a13a8958cd0558b419205530d054720524f9758a39ddb1be",
             "orig_ext": ".lean"
           },
-          "text_preview": "# `lean4/Computation/AuthorizationMachines.lean`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `lean4/Computation/AuthorizationMachines.lean`\n- **Original Extension:** `.lean`\n- **Original SHA-256:** `d65770c8acab2e78a13a8958cd0558b419205530d054720524f9758a39ddb1be`\n\n```lean\n/-!\n# Authorization machines: direct machine, token code, tap"
+          "text_preview": "# `../../../fm/lean/Math/Computation/AuthorizationMachines.lean`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `../../../fm/lean/Math/Computation/AuthorizationMachines.lean`\n- **Original Extension:** `.lean`\n- **Original SHA-256:** `d65770c8acab2e78a13a8958cd0558b419205530d054720524f9758a39ddb1be`\n\n```lean\n/-!\n# Authorization machines: direct machine, token code, tap"
         },
         {
           "result_index": 1,
@@ -926,7 +926,7 @@
           "store_id": null,
           "score": 0.2963,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -1011,7 +1011,7 @@
           "store_id": null,
           "score": 0.2843,
           "attributes": {
-            "repo_path": "dag/derivations/cw_migration/PROGRESS.md",
+            "repo_path": "dag/derivations/cw_migration/progress.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "dag_derivations",
@@ -1019,7 +1019,7 @@
             "sha256": "febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/PROGRESS.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/progress.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
         },
         {
           "result_index": 9,
@@ -1296,8 +1296,8 @@
       "id": "fs_00e45f20b4956287006affb476aac487d28025f359f381cd7a",
       "status": "completed",
       "queries": [
-        "\"fm/lean/CognitiveWarfare/Source/InterventionPlanning.lean\" \"deadline\" growth division open margin",
-        "\"fm/lean/Math/CognitiveWarfare/Source/AdaptiveQueries.lean\" tree pair obstruction tolerance agree",
+        "\"fm/lean/Aleph/0.2.4.6.0.SourceInterventionPlanning.lean\" \"deadline\" growth division open margin",
+        "\"fm/lean/Aleph/0.2.4.10.0.AdaptiveQueries.lean\" tree pair obstruction tolerance agree",
         "\"Query and intervention planning notes copied\" \"latency_endpoints.rs (28 tests)\"",
         "\"Minimal Oversight: Uncertainty-Aware Governance for Delegated AI Systems\" governance burden delivery constraint standalone research identity"
       ],
@@ -1410,7 +1410,7 @@
           "store_id": null,
           "score": 0.2812,
           "attributes": {
-            "repo_path": "dag/derivations/cw_migration/PROGRESS.md",
+            "repo_path": "dag/derivations/cw_migration/progress.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "dag_derivations",
@@ -1418,7 +1418,7 @@
             "sha256": "febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/PROGRESS.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/progress.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
         },
         {
           "result_index": 7,
@@ -1468,7 +1468,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "| copied to fm/lean/Math/CognitiveWarfare/Source/CheckedArchive.lean, ported to Lean 4.33, axioms within propext and Quot.sound (M24) |\n| lean4/CochainExactness.lean | 1ab02b59ea69e06bc2095470be8ce8335e940e8c29e36b0e4cdfdb2151454999 | 0027e450a7c4a3614abf325a7af1b76a7e6e3f80 | 2026-11-16 | Alternating deletion of one vertex, starting with a positive sign. -/ | owed at OWE-8032: core Rat brings Classical."
+          "text_preview": "| copied to fm/lean/Aleph/0.2.4.12.0.CheckedArchive.lean, ported to Lean 4.33, axioms within propext and Quot.sound (M24) |\n| lean4/CochainExactness.lean | 1ab02b59ea69e06bc2095470be8ce8335e940e8c29e36b0e4cdfdb2151454999 | 0027e450a7c4a3614abf325a7af1b76a7e6e3f80 | 2026-11-16 | Alternating deletion of one vertex, starting with a positive sign. -/ | owed at OWE-8032: core Rat brings Classical."
         },
         {
           "result_index": 10,
@@ -1559,7 +1559,7 @@
           "store_id": null,
           "score": 0.254,
           "attributes": {
-            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/wdp_distinct_image_closure_2026_10_05/bytes/chapter_23_toric_code_observer_completion.md",
+            "repo_path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/wdp_distinct_image_closure_2026_10_05/bytes/chapter_23_toric_code_observer_completion.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -1576,7 +1576,7 @@
           "store_id": null,
           "score": 0.2491,
           "attributes": {
-            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/toric_code_chapter_23_import.md",
+            "repo_path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/toric_code_chapter_23_import.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -1593,7 +1593,7 @@
           "store_id": null,
           "score": 0.244,
           "attributes": {
-            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/witnessed_difference_programme.md",
+            "repo_path": "atlas/ANA-004-WDP/paper.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -1627,7 +1627,7 @@
           "store_id": null,
           "score": 0.2345,
           "attributes": {
-            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/wdp_distinct_image_closure_2026_10_05/bytes/chapter_23_toric_code_observer_completion.md",
+            "repo_path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/wdp_distinct_image_closure_2026_10_05/bytes/chapter_23_toric_code_observer_completion.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -1660,7 +1660,7 @@
           "store_id": null,
           "score": 0.231,
           "attributes": {
-            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/toric_code_chapter_23_import.md",
+            "repo_path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/toric_code_chapter_23_import.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -1677,7 +1677,7 @@
           "store_id": null,
           "score": 0.2271,
           "attributes": {
-            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/wdp_distinct_image_closure_2026_10_05/bytes/chapter_23_toric_code_observer_completion.md",
+            "repo_path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/wdp_distinct_image_closure_2026_10_05/bytes/chapter_23_toric_code_observer_completion.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -1694,7 +1694,7 @@
           "store_id": null,
           "score": 0.227,
           "attributes": {
-            "repo_path": "code/rust/src/spine/information/summary_sufficiency.rs",
+            "repo_path": "code/rust/math/information_theory/information/summary_sufficiency.rs",
             "converted_to_md": true,
             "corpus": "omega_codex",
             "section": "code",
@@ -1702,7 +1702,7 @@
             "sha256": "8b52b48f2fc14bca8b202421b611dcb06445ba54df8977eba4057957c83a9935",
             "orig_ext": ".rs"
           },
-          "text_preview": "# `code/rust/src/spine/information/summary_sufficiency.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/src/spine/information/summary_sufficiency.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `8b52b48f2fc14bca8b202421b611dcb06445ba54df8977eba4057957c83a9935`\n\n```rust\n//! Summary sufficiency, answer preservatio"
+          "text_preview": "# `code/rust/math/information_theory/information/summary_sufficiency.rs`\n\n- **Repository:** `omega_codex`\n- **Commit:** `591be97e7832fdd69ca10eff9d95fe0559487361`\n- **Source Path:** `code/rust/math/information_theory/information/summary_sufficiency.rs`\n- **Original Extension:** `.rs`\n- **Original SHA-256:** `8b52b48f2fc14bca8b202421b611dcb06445ba54df8977eba4057957c83a9935`\n\n```rust\n//! Summary sufficiency, answer preservatio"
         },
         {
           "result_index": 11,
@@ -1860,7 +1860,7 @@
           "store_id": null,
           "score": 0.3028,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -1928,7 +1928,7 @@
           "store_id": null,
           "score": 0.2763,
           "attributes": {
-            "repo_path": "dag/derivations/cw_migration/PROGRESS.md",
+            "repo_path": "dag/derivations/cw_migration/progress.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "dag_derivations",
@@ -1936,7 +1936,7 @@
             "sha256": "febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/PROGRESS.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/progress.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
         }
       ]
     }

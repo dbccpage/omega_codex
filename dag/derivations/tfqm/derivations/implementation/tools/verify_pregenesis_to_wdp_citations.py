@@ -29,7 +29,7 @@ ROOT = HERE.parents[2]
 sys.path.insert(0, str(HERE))
 from codex_derivation_sources import read_source  # noqa: E402
 
-MANIFEST = HERE / 'fragments/pregenesis_to_wdp.json'
+MANIFEST = HERE / '../fragments/pregenesis_to_wdp.json'
 LEAN_DECL = (r'^[ \t]*(?:@\[[^\]\n]*\][ \t]*)?(?:(?:private|protected|noncomputable|partial|unsafe)[ \t]+)*'
              r'(theorem|lemma|def|abbrev|structure|inductive|class|instance|opaque|axiom)[ \t]+(?:[\w.]+\.)?')
 LEAN_STOP = re.compile(r'^(theorem|lemma|def|abbrev|structure|inductive|class|instance|end|namespace|section|'

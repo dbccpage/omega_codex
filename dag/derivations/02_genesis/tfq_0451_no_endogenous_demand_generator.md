@@ -36,9 +36,9 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean::WitnessedDifference.WdpBatch7.closure_fixpoint_no_unresolved_demand`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean::WitnessedDifference.WdpBatch7.closure_round_bound_allPairs`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean::WitnessedDifference.WdpBatch7.collapsed_pair_needs_external_policy_or_supply`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch7.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch7.lean::WitnessedDifference.WdpBatch7.closure_fixpoint_no_unresolved_demand`](../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch7.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch7.lean::WitnessedDifference.WdpBatch7.closure_round_bound_allPairs`](../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch7.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch7.lean::WitnessedDifference.WdpBatch7.collapsed_pair_needs_external_policy_or_supply`](../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch7.lean)
 - [`lean4/Imported/GenesisDerivation/Derivation/Counting.lean::allPairs_length`](../../../lean4/Imported/GenesisDerivation/Derivation/Counting.lean)
 - [`lean4/Imported/GenesisDerivation/Derivation/Rounds.lean::closedRun_round_bound_from_empty`](../../../lean4/Imported/GenesisDerivation/Derivation/Rounds.lean)
 

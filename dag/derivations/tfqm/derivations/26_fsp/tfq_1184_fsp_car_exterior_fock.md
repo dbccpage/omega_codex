@@ -46,7 +46,7 @@ Cited FermionSignCore.lean::car_algebra_anticommutation_relations does not exist
 - *none*
 
 ### Python Checks
-- `atlas/archive/papers/core/fsp/code/sign_sql/exact_models.py::hop_sign`
+- `atlas/ANA-320-FSP/code/sign_sql/exact_models.py::hop_sign`
 
 ### Cited by the source, not in this checkout
 - `external:code/python/src/fsp/fermionic_hamiltonian.py::FermionicFockSpace (cited by the source, not in this checkout)`

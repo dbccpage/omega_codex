@@ -1,0 +1,130 @@
+{
+  "catalog_version": "1.0.0",
+  "updated_at": "2026-04-07T00:00:00Z",
+  "domains": {
+    "structural": {
+      "anti_morphisms": [
+        {
+          "anti_morphism_id": "am_struct_duplicate_derivation_tail_v1",
+          "display_name": "Duplicate Derivation Tail",
+          "domain": "structural",
+          "subdomain": "trace_redundancy",
+          "failure_class": "duplicate_derivation_tail",
+          "failure_code": "STR_DUP_DERIV_TAIL",
+          "description": "A repeated derivation suffix that contributes no unique support to the final answer path.",
+          "times_seen": 7,
+          "distinct_runs": 5,
+          "distinct_traces": 6,
+          "severity_summary": {
+            "avg": 2.4,
+            "max": 4
+          },
+          "score": 16.8,
+          "minimum_recurrence_required": 3,
+          "operatorizability": "repairable",
+          "candidate_operator_ids": [
+            "op_delete_redundant_step_v1"
+          ],
+          "runtime_action": "repair",
+          "pharmacy_status": "candidate"
+        },
+        {
+          "anti_morphism_id": "am_struct_dead_branch_v1",
+          "display_name": "Dead Branch",
+          "domain": "structural",
+          "subdomain": "reachability",
+          "failure_class": "dead_branch",
+          "failure_code": "STR_DEAD_BRANCH",
+          "description": "A subgraph not reachable from the final answer support set.",
+          "times_seen": 11,
+          "distinct_runs": 8,
+          "distinct_traces": 9,
+          "severity_summary": {
+            "avg": 2.1,
+            "max": 4
+          },
+          "score": 28.7,
+          "minimum_recurrence_required": 3,
+          "operatorizability": "repairable",
+          "candidate_operator_ids": [
+            "op_drop_unreferenced_branch_v1"
+          ],
+          "runtime_action": "repair",
+          "pharmacy_status": "candidate"
+        },
+        {
+          "anti_morphism_id": "am_struct_dependency_disorder_v1",
+          "display_name": "Dependency Disorder",
+          "domain": "structural",
+          "subdomain": "sequence_order",
+          "failure_class": "dependency_disorder",
+          "failure_code": "STR_DEP_DISORDER",
+          "description": "Linear ordering of mutually independent steps creates artificial dependencies.",
+          "times_seen": 4,
+          "distinct_runs": 3,
+          "distinct_traces": 3,
+          "severity_summary": {
+            "avg": 1.5,
+            "max": 2
+          },
+          "score": 6.8,
+          "minimum_recurrence_required": 3,
+          "operatorizability": "repairable",
+          "candidate_operator_ids": [
+            "op_reorder_independent_steps_v1"
+          ],
+          "runtime_action": "repair",
+          "pharmacy_status": "candidate"
+        },
+        {
+          "anti_morphism_id": "am_struct_linear_chain_verbosity_v1",
+          "display_name": "Linear Chain Verbosity",
+          "domain": "structural",
+          "subdomain": "trace_verbosity",
+          "failure_class": "linear_chain_verbosity",
+          "failure_code": "STR_LINEAR_VERBOSITY",
+          "description": "A chained dependency A -> B with no branching, essentially padding the output.",
+          "times_seen": 14,
+          "distinct_runs": 9,
+          "distinct_traces": 11,
+          "severity_summary": {
+            "avg": 1.2,
+            "max": 2
+          },
+          "score": 19.5,
+          "minimum_recurrence_required": 3,
+          "operatorizability": "repairable",
+          "candidate_operator_ids": [
+            "op_contract_linear_chain_v1"
+          ],
+          "runtime_action": "repair",
+          "pharmacy_status": "candidate"
+        },
+        {
+          "anti_morphism_id": "am_struct_equivalent_expression_drift_v1",
+          "display_name": "Equivalent Expression Drift",
+          "domain": "structural",
+          "subdomain": "canonical_form",
+          "failure_class": "equivalent_expression_drift",
+          "failure_code": "STR_EQUIV_DRIFT",
+          "description": "Differences in representation of exact algebraic equivalents causing structural splits.",
+          "times_seen": 6,
+          "distinct_runs": 4,
+          "distinct_traces": 5,
+          "severity_summary": {
+            "avg": 1.4,
+            "max": 3
+          },
+          "score": 9.4,
+          "minimum_recurrence_required": 3,
+          "operatorizability": "repairable",
+          "candidate_operator_ids": [
+            "op_normalize_equivalent_expression_v1"
+          ],
+          "runtime_action": "repair",
+          "pharmacy_status": "candidate"
+        }
+      ]
+    }
+  }
+}

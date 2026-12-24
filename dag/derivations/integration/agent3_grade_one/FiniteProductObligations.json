@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "fm/lean/Reasoning/FiniteProductObligations.lean",
+  "source": "fm/lean/Derivations/Reasoning/FiniteProductObligations.lean",
   "source_sha256": "9591dfb44a67cc05b432f088c54841aa76f2aba106455576591bded725898fd3",
   "direct_imports": {
     "fm/lean/AutoP/AutoPFinite/Semantics.lean": "60db99dd5b7f3e1ee02d8e0c8d2da3f8276aada1c4c33542de2286651b91c961",

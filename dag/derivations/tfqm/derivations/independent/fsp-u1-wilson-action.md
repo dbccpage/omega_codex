@@ -4,7 +4,7 @@ Status: AI-drafted, awaiting human review.
 
 AuthorityEffect: None.
 
-The node statement is narrowed in two places: the coupling condition `beta_g >= 0` is written explicitly, and links are taken to be functions of ordered vertex pairs on a finite family of closed oriented paths. The Lean module `fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean` states the narrowed claim as `fsp_u1_wilson_action`.
+The node statement is narrowed in two places: the coupling condition `beta_g >= 0` is written explicitly, and links are taken to be functions of ordered vertex pairs on a finite family of closed oriented paths. The Lean module `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignU1WilsonAction.lean` states the narrowed claim as `fsp_u1_wilson_action`.
 
 ## Setting
 

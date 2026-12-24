@@ -52,11 +52,11 @@ claim_hygiene: "STRICT_COMPLIANT"
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** `DER-44977` feeds this derivation via `negGadget`. It feeds `DER-44979`, `DER-44980`, and `DER-44982` (which upgrades this to strictly 3-uniform linear `×1` parsimonious realization), and motivates a bridge to `OWE-51`.
 - **Counterexamples / Excluded Scope** countermodel: Any relation breaking pole-flip symmetry (`R (!b) ≠ R b`) is excluded from `BoundaryRealized` (`boundaryRealized_poleFlip_invariant`); `twoEdgeTree` shows that even a 2-edge acyclic patch on 4 boundary ports yields non-uniform interior counts (`0`, `1`, and `2`); `BoundaryRealized` here permits repeated ports and non-unit multiplicities (strict linearity and `×1` parsimony are established separately in `DER-44982`). obstructs: Uniform constant-factor counting compression does not hold across arbitrary boundary patches, and realizing arbitrary pole-flip-invariant relations does not fix minimum patch size.
-- **Lean / Rust / Receipt Pointers** [Lean declarations](../../../fm/lean/Math/Computation/DifferencePatchAlgebra.lean) · [Lean receipt](evidence/lean_receipts/computation_difference_patch_algebra_verification.json) · [Working paper](../../../atlas/papers/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md)
+- **Lean / Rust / Receipt Pointers** [Lean declarations](../../../fm/lean/Math/Computation/DifferencePatchAlgebra.lean) · [Lean receipt](evidence/lean_receipts/computation_difference_patch_algebra_verification.json) · [Working paper](../../../atlas/ANA-670-MARK-TO-COMPUTATION/papers/witnessed_difference_erasure_paper.md)
 
 ## §1. Formal Content
 
-Checked in `lean4/Computation/DifferencePatchAlgebra.lean` (15 public theorems, 4 with 0 axioms, all within `[propext, Quot.sound]`, zero `Classical.choice`, zero `sorryAx`):
+Checked in `../../../fm/lean/Math/Computation/DifferencePatchAlgebra.lean` (15 public theorems, 4 with 0 axioms, all within `[propext, Quot.sound]`, zero `Classical.choice`, zero `sorryAx`):
 
 - **Necessity (`mixed_flip`, `allMixed_flip`, `boundaryRealized_poleFlip_invariant`):** Global pole negation preserves every `Mixed` report, so every projected boundary relation is pole-flip-invariant.
 - **Sufficiency (`splitNae_spec`, `chainSplits_spec`, `decode_encodeMonoPort`, `poleFlip_invariant_boundaryRealized`, `boundary_relation_classification`):** Any decidable pole-flip-invariant $k$-ary Boolean relation is realized by splitting antipodal forbidden-pair clauses into width-3 signed NAE clauses and compiling signed literals with `negGadget` from `DER-44977`.

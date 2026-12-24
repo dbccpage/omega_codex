@@ -1,0 +1,74 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:comparison_diagram:v0.1.0
+title: Comparison Diagram Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: commutative_diagram
+  symbol: 'D: J -> C'
+  ascii_symbol: comparison_diagram
+  notation: 'D: J -> C'
+  domain:
+  - 'indexing_category: small category J (the shape of the diagram)'
+  - 'target_category: category C where the diagram lives'
+  - 'diagram_functor: functor D: J -> C'
+  - 'commutativity_constraints: set of path equalities in C'
+  codomain:
+    description: 'The carrier consists of a small indexing category J, a target category C, and a functor D: J -> C. The diagram assigns objects of C to nodes of J and morphisms of C to edges of J, with composition preserved.
+
+      '
+requirements:
+  required_structures:
+  - D must preserve composition and identities
+  - All parallel paths must compose to the same morphism
+  - All morphisms in the diagram must have compatible domains and codomains
+  - Same diagram data always produces the same validation result
+laws:
+- 'D preserves composition: D(g compose f) = D(g) compose D(f)'
+- 'D preserves identities: D(id_j) = id_{D(j)} for all j in J'
+- 'For all parallel paths p1, p2: j -> j'' in J: D(p1) = D(p2) in C'
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Nodes and edges sorted canonically
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:Category:v0.1.0 serves as Provides the target category C and indexing category J
+- 'urn:math:contract:Functor:v0.1.0 serves as Provides the diagram functor D: J -> C'
+- urn:math:contract:CompositionLaw:v0.1.0 serves as Provides composition for verifying path equalities
+negative_tests:
+- category_id does not resolve
+- A morphism's domain does not match the source node
+- Two parallel paths compose to different morphisms
+doctrine:
+  summary: A ComparisonDiagram is a commutative diagram in a category consisting of objects (nodes), morphisms (edges), and commutativity constraints requiring that all paths between the same pair of objects compose to the same morphism. It is used to compare two or more authority systems, representations, or mathematical structures, verifying that comparison maps are compatible with the internal structure of each object.
+  non_role:
+  - This contract does not handle non-commutative diagrams
+  - This contract does not compute limits or colimits of diagrams
+  - This contract does not emit policy or admissibility decisions
+wip:
+- Should this contract support 2-categorical lax commutativity (up to 2-cells)?
+- How to efficiently verify commutativity for large diagrams with many paths?
+- Should there be a separate contract for diagram morphisms (natural transformations between diagrams)?
+- Comparison diagrams are central to CODA-OR comparison envelope verification
+- For large diagrams, only a generating set of commutativity constraints needs checking
+- Lax/pseudo-commutative diagrams require a separate higher-categorical contract

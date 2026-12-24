@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Rust census: 167,445 integer triples checked against 3(a^2+b^2)=k d^2 for k=1,2 with no solution; packing lengths 0..15 Read in dag/derivations/06_wdp/gaussian_weight_width/README.md (sha256 f30aa1ab23c3), Checks. A check exists (code/rust/src/checks/checks_g09 test_gaussian_weight_width) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): Rust census: 167,445 integer triples checked against 3(a^2+b^2)=k d^2 for k=1,2 with no solution; packing lengths 0..15 Read in dag/derivations/06_wdp/gaussian_weight_width/README.md (sha256 f30aa1ab23c3), Checks. A check exists (code/rust/checks/checks_g09 test_gaussian_weight_width) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "a8c1ea303577b9fdc106a910ce643a1b0b0a96dd3cb2440a1228a8ce6edfd7e1",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

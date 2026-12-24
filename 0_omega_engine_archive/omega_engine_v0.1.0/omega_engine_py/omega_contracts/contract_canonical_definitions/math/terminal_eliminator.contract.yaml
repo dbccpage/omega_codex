@@ -1,0 +1,77 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:terminal_eliminator:v0.1.0
+title: TerminalEliminator Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: morphism
+  symbol: '!_X : X -> 1, unique such that for all f : X -> 1, f = !_X'
+  ascii_symbol: terminal_eliminator
+  notation: '!_X : X -> 1, unique such that for all f : X -> 1, f = !_X'
+  domain:
+  - 'category: C (category with terminal object)'
+  - 'source_object: X (any object in C)'
+  - 'target_object: 1 (terminal object in C)'
+  - 'morphism: !_X : X -> 1'
+  codomain:
+    description: 'Unique morphism !_X : X -> 1 from object X to terminal object 1'
+requirements:
+  required_structures:
+  - Source object X must be a valid object in category C
+  - Target object must be the terminal object 1 in C
+  - The morphism !_X must be the unique morphism from X to 1
+  - 'Composing with any morphism g : Y -> X yields !_Y'
+laws:
+- 'For every object X in C, there exists a morphism !_X : X -> 1'
+- 'For any morphism f : X -> 1, f = !_X'
+- dom(!_X) = X
+- cod(!_X) = 1 (the terminal object)
+- 'For g : Y -> X, !_X . g = !_Y'
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Terminal eliminator construction is deterministic
+  - Object and morphism representations are canonical
+relationships:
+- urn:math:contract:Category:v0.1.0 serves as defines_ambient_category
+- urn:math:contract:Morphism:v0.1.0 serves as defines_morphism_structure
+negative_tests:
+- Target that is not the terminal object must be rejected
+- A morphism X -> 1 that differs from !_X must be rejected
+- Source object not in C must be rejected
+- Composition !_X . g != !_Y must be rejected
+- Terminal eliminator artifact claiming authority must be rejected
+doctrine:
+  summary: 'A TerminalEliminator is the unique morphism from any object X to the terminal object 1 in a category C. By the universal property of the terminal object, for every object X in C there exists exactly one morphism !_X : X -> 1. This contract defines the structure, validation, and deterministic operations for terminal eliminators, ensuring uniqueness and proper domain/codomain typing.'
+  non_role:
+  - Terminal object construction (separate TerminalObject contract)
+  - Initial object or initial morphism (dual concept)
+  - Product projections (related but distinct universal morphisms)
+  - Classification of admissibility
+  - Policy decision emission
+wip:
+- Should we support terminal eliminators in higher categories (n-categories)?
+- How to handle terminal eliminators in categories without a terminal object?
+- Should we cache terminal eliminator morphisms per source object?
+- Currently assumes category has a terminal object
+- Higher-categorical generalization deferred
+- Relationship to product projections needs clarification

@@ -1,10 +1,10 @@
 {
   "verified": true,
-  "source": "lean4/AdmissionAcyclicity.lean",
+  "source": "../../../../../fm/lean/Derivations/Studies/AdmissionAcyclicity.lean",
   "source_sha256": "28f94913a98e511578163577fb6580a7de6903e2db269d8a6e677a265c058241",
   "direct_imports": {
     "fm/lean/Aleph/0.1.4.0.0.SeparationProgress.lean": "29f08a9429ac9a3a5563d53665478e0c9604f32c6ae55f2888b9cce37feff6eb",
-    "lean4/InternalMetatheory.lean": "7224073fb23fb4ef266d150e179c6947ceb0db5fef75c73c7ae7a5025b956b2f"
+    "../../../../../fm/lean/Derivations/Studies/InternalMetatheory.lean": "7224073fb23fb4ef266d150e179c6947ceb0db5fef75c73c7ae7a5025b956b2f"
   },
   "import_closure": {
     "fm/lean/Aleph/0.0.0.0.0.Mark.lean": "ff5a80f3c7661f23b8888a70447eaf69566ca13f51824971faaf97f15a126097",
@@ -16,7 +16,7 @@
     "fm/lean/Aleph/0.0.2.1.1.ZeroEquivalence.lean": "43e283dc07d1a8d03934305d0a1f241b3b4f8e7db8f7a72c1dd5da5b33dc2acb",
     "fm/lean/Aleph/0.1.4.0.0.SeparationProgress.lean": "29f08a9429ac9a3a5563d53665478e0c9604f32c6ae55f2888b9cce37feff6eb",
     "fm/lean/Aleph/0.2.1.0.0.Collision.lean": "d98f7bcf6c625217fe93b1d5ee9bb61febf9a86225b0c677ce94b73bb3d38436",
-    "lean4/InternalMetatheory.lean": "7224073fb23fb4ef266d150e179c6947ceb0db5fef75c73c7ae7a5025b956b2f",
+    "../../../../../fm/lean/Derivations/Studies/InternalMetatheory.lean": "7224073fb23fb4ef266d150e179c6947ceb0db5fef75c73c7ae7a5025b956b2f",
     "lean4/MirrorNonIdentification.lean": "24f7d68e8c67608d95274044f7c3038daf0bd4ad91eb9f97fbebb8ed3030387c",
     "lean4/RetentionAndRefusal.lean": "964882bfdc21dc1e69510235e597b08cd5b902f4026de6522dad8b9e396c4e6a",
     "lean4/TorsorAndOperations.lean": "5f0d2561796e9efee71f2db48af156d39c12065502172f42e027b607aa071138"

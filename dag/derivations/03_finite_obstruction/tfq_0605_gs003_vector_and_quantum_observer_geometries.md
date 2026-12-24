@@ -15,7 +15,7 @@ lean_module: "ProjectionObstruction.OperatorNorm.SchattenOrthogonal"
 lean_theorems:
   - "ProjectionObstruction.OperatorNorm.SpectralProfile.schatten1_orthogonal_additive"
   - "ProjectionObstruction.OperatorNorm.SpectralProfile.schatten2_not_additive"
-rust_oracle: "code/rust/src/gauge_selection/gs003_observer_geometries.rs"
+rust_oracle: "code/rust/sciences/physics/quantum_physics/foundations/gauge_selection/gs003_observer_geometries.rs"
 test_tiers:
   unit: "code/rust/tests/port/po/unit.rs"
   integration: "code/rust/tests/port/po/integration.rs"
@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `03_finite_obstruction` | **Status**: `PROVED_LEAN`  
 > **UUID**: `6925731d-797e-5550-a82b-a5d736b64281`  
 > **Parent Derivation(s)**: TFQ-0604  
-> **Lean 4 Correspondence**: `ProjectionObstruction.OperatorNorm.SchattenOrthogonal` (`lean4/ProjectionObstruction/OperatorNorm/SchattenOrthogonal.lean`)  
+> **Lean 4 Correspondence**: `ProjectionObstruction.OperatorNorm.SchattenOrthogonal` (`../../../fm/lean/Math/ProjectionObstruction/OperatorNorm/SchattenOrthogonal.lean`)  
 > **Python Mechanization**: `code/python/src/gauge_selection/gs003_observer_geometries.py` (`benchmark_triangle_observer_geometries`)  
 
 ---
@@ -60,7 +60,7 @@ Demonstrate Schatten 1-norm orthogonal additivity and failure for other Schatten
 
 ### 2.1 Lean 4 Module
 - **Module**: `ProjectionObstruction.OperatorNorm.SchattenOrthogonal`
-- **Source File**: `lean4/ProjectionObstruction/OperatorNorm/SchattenOrthogonal.lean`
+- **Source File**: `../../../fm/lean/Math/ProjectionObstruction/OperatorNorm/SchattenOrthogonal.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `ProjectionObstruction.OperatorNorm.SpectralProfile.schatten1_orthogonal_additive`

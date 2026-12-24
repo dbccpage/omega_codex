@@ -895,7 +895,7 @@
             "unchanged": true
           },
           {
-            "path": "code/rust/src/spine/information/lggr_five_trace.rs",
+            "path": "code/rust/math/information_theory/information/lggr_five_trace.rs",
             "original_blob": "503fa330c684b4394eb2c5c58106683adabbe449",
             "current_blob": "503fa330c684b4394eb2c5c58106683adabbe449",
             "unchanged": true
@@ -924,7 +924,7 @@
             "unchanged": true
           },
           {
-            "path": "code/rust/src/spine/information/lggr_kernel_composition.rs",
+            "path": "code/rust/math/information_theory/information/lggr_kernel_composition.rs",
             "original_blob": "af9bfbdb3f734a7e2422262b33bd75cfcf83c2d5",
             "current_blob": "af9bfbdb3f734a7e2422262b33bd75cfcf83c2d5",
             "unchanged": true
@@ -947,7 +947,7 @@
             "unchanged": true
           },
           {
-            "path": "code/rust/src/spine/information/lggr_kernel_composition.rs",
+            "path": "code/rust/math/information_theory/information/lggr_kernel_composition.rs",
             "original_blob": "af9bfbdb3f734a7e2422262b33bd75cfcf83c2d5",
             "current_blob": "af9bfbdb3f734a7e2422262b33bd75cfcf83c2d5",
             "unchanged": true
@@ -970,7 +970,7 @@
             "unchanged": true
           },
           {
-            "path": "code/rust/src/spine/information/lggr_evaluator_residual.rs",
+            "path": "code/rust/math/information_theory/information/lggr_evaluator_residual.rs",
             "original_blob": "5562efaa32b3445331856575151136bc209c8a41",
             "current_blob": "5562efaa32b3445331856575151136bc209c8a41",
             "unchanged": true
@@ -993,7 +993,7 @@
             "unchanged": true
           },
           {
-            "path": "code/rust/src/spine/information/lggr_full_residual.rs",
+            "path": "code/rust/math/information_theory/information/lggr_full_residual.rs",
             "original_blob": "e204028428ea0b1335693968f5259c2e6e1cb125",
             "current_blob": "e204028428ea0b1335693968f5259c2e6e1cb125",
             "unchanged": true
@@ -1016,7 +1016,7 @@
             "unchanged": true
           },
           {
-            "path": "code/rust/src/spine/information/lggr_cancellation.rs",
+            "path": "code/rust/math/information_theory/information/lggr_cancellation.rs",
             "original_blob": "445b1acaa36abd70d2cc662cc315676ab02e513d",
             "current_blob": "445b1acaa36abd70d2cc662cc315676ab02e513d",
             "unchanged": true
@@ -1039,7 +1039,7 @@
             "unchanged": true
           },
           {
-            "path": "code/rust/src/spine/information/lggr_metric_definitions.rs",
+            "path": "code/rust/math/information_theory/information/lggr_metric_definitions.rs",
             "original_blob": "14f69964c57bb369cbb1bcf8553a1dbfafb9f797",
             "current_blob": "14f69964c57bb369cbb1bcf8553a1dbfafb9f797",
             "unchanged": true
@@ -1062,7 +1062,7 @@
             "unchanged": true
           },
           {
-            "path": "code/rust/src/spine/information/lggr_count_gap.rs",
+            "path": "code/rust/math/information_theory/information/lggr_count_gap.rs",
             "original_blob": "fd2782854290a7525d607d4c848c18dcb65efe24",
             "current_blob": "fd2782854290a7525d607d4c848c18dcb65efe24",
             "unchanged": true
@@ -1085,7 +1085,7 @@
             "unchanged": true
           },
           {
-            "path": "code/rust/src/spine/information/lggr_local_dashboard.rs",
+            "path": "code/rust/math/information_theory/information/lggr_local_dashboard.rs",
             "original_blob": "e211a91fd0c3542a61db4c8f29f0470394a71a10",
             "current_blob": "e211a91fd0c3542a61db4c8f29f0470394a71a10",
             "unchanged": true
@@ -1108,7 +1108,7 @@
             "unchanged": true
           },
           {
-            "path": "code/rust/src/spine/information/lggr_local_quotient.rs",
+            "path": "code/rust/math/information_theory/information/lggr_local_quotient.rs",
             "original_blob": "89e8bcd31b4dc27891714b53e51fd7d715493704",
             "current_blob": "89e8bcd31b4dc27891714b53e51fd7d715493704",
             "unchanged": true
@@ -1131,7 +1131,7 @@
             "unchanged": true
           },
           {
-            "path": "code/rust/src/spine/information/lggr_normal_forms.rs",
+            "path": "code/rust/math/information_theory/information/lggr_normal_forms.rs",
             "original_blob": "e0fed824f25626e1ad6bcfa0d33f4e5da9971fac",
             "current_blob": "e0fed824f25626e1ad6bcfa0d33f4e5da9971fac",
             "unchanged": true
@@ -1154,7 +1154,7 @@
             "unchanged": true
           },
           {
-            "path": "code/rust/src/spine/information/lggr_zero_gate.rs",
+            "path": "code/rust/math/information_theory/information/lggr_zero_gate.rs",
             "original_blob": "ee12368757f47db4d7050f341283fe2e2e892a9b",
             "current_blob": "ee12368757f47db4d7050f341283fe2e2e892a9b",
             "unchanged": true
@@ -1177,7 +1177,7 @@
             "unchanged": true
           },
           {
-            "path": "code/rust/src/spine/information/lggr_decomposition.rs",
+            "path": "code/rust/math/information_theory/information/lggr_decomposition.rs",
             "original_blob": "0e5562ef81575ead61996b873d87094a915adced",
             "current_blob": "0e5562ef81575ead61996b873d87094a915adced",
             "unchanged": true
@@ -1200,7 +1200,7 @@
             "unchanged": true
           },
           {
-            "path": "code/rust/src/spine/information/lggr_signed_balance.rs",
+            "path": "code/rust/math/information_theory/information/lggr_signed_balance.rs",
             "original_blob": "b4a6402e112d4fb53438b9ec50e2ad93c9c39cab",
             "current_blob": "b4a6402e112d4fb53438b9ec50e2ad93c9c39cab",
             "unchanged": true
@@ -1223,7 +1223,7 @@
             "unchanged": true
           },
           {
-            "path": "code/rust/src/spine/information/lggr_two_rate_dashboard.rs",
+            "path": "code/rust/math/information_theory/information/lggr_two_rate_dashboard.rs",
             "original_blob": "86129195736633633f88a86a843f4847fa6bf475",
             "current_blob": "86129195736633633f88a86a843f4847fa6bf475",
             "unchanged": true
@@ -1246,7 +1246,7 @@
             "unchanged": true
           },
           {
-            "path": "code/rust/src/spine/information/lggr_defect_moments.rs",
+            "path": "code/rust/math/information_theory/information/lggr_defect_moments.rs",
             "original_blob": "e7532f37e16ea3e4b1e585fa92913e66be06542f",
             "current_blob": "e7532f37e16ea3e4b1e585fa92913e66be06542f",
             "unchanged": true
@@ -1269,7 +1269,7 @@
             "unchanged": true
           },
           {
-            "path": "code/rust/src/spine/information/lggr_ngd_exposure.rs",
+            "path": "code/rust/math/information_theory/information/lggr_ngd_exposure.rs",
             "original_blob": "3990f1aca3e126540bb20b6089796d3fed5ae0ff",
             "current_blob": "3990f1aca3e126540bb20b6089796d3fed5ae0ff",
             "unchanged": true
@@ -1292,7 +1292,7 @@
             "unchanged": true
           },
           {
-            "path": "code/rust/src/spine/information/lggr_diagnostic_quotient.rs",
+            "path": "code/rust/math/information_theory/information/lggr_diagnostic_quotient.rs",
             "original_blob": "5e87a9a7c847610bf8624b3602ec805f85628fb5",
             "current_blob": "5e87a9a7c847610bf8624b3602ec805f85628fb5",
             "unchanged": true
@@ -1315,7 +1315,7 @@
             "unchanged": true
           },
           {
-            "path": "code/rust/src/spine/information/lggr_packet_insufficiency.rs",
+            "path": "code/rust/math/information_theory/information/lggr_packet_insufficiency.rs",
             "original_blob": "982fdca2ab4ec649825edb5ff66311282e9ad2ca",
             "current_blob": "982fdca2ab4ec649825edb5ff66311282e9ad2ca",
             "unchanged": true
@@ -1338,7 +1338,7 @@
             "unchanged": true
           },
           {
-            "path": "code/rust/src/spine/information/lggr_one_bit_reconstruction.rs",
+            "path": "code/rust/math/information_theory/information/lggr_one_bit_reconstruction.rs",
             "original_blob": "4f867b0947beea1fb60405d8348cb57b59aed92b",
             "current_blob": "4f867b0947beea1fb60405d8348cb57b59aed92b",
             "unchanged": true
@@ -1361,7 +1361,7 @@
             "unchanged": true
           },
           {
-            "path": "code/rust/src/spine/information/lggr_defect_kind.rs",
+            "path": "code/rust/math/information_theory/information/lggr_defect_kind.rs",
             "original_blob": "409dc86448a2b718064a36fed6dc1a2c76dcb38e",
             "current_blob": "409dc86448a2b718064a36fed6dc1a2c76dcb38e",
             "unchanged": true
@@ -1384,7 +1384,7 @@
             "unchanged": true
           },
           {
-            "path": "code/rust/src/spine/information/lggr_bool_key.rs",
+            "path": "code/rust/math/information_theory/information/lggr_bool_key.rs",
             "original_blob": "d6bea1657096011f45eebe41d5ee7c50574ad3b1",
             "current_blob": "d6bea1657096011f45eebe41d5ee7c50574ad3b1",
             "unchanged": true
@@ -1407,7 +1407,7 @@
             "unchanged": true
           },
           {
-            "path": "code/rust/src/spine/information/lggr_carrier_kernel.rs",
+            "path": "code/rust/math/information_theory/information/lggr_carrier_kernel.rs",
             "original_blob": "a69db9baa0389c0f7f1ccd4580091030f1647513",
             "current_blob": "a69db9baa0389c0f7f1ccd4580091030f1647513",
             "unchanged": true
@@ -1430,7 +1430,7 @@
             "unchanged": true
           },
           {
-            "path": "code/rust/src/spine/information/lggr_global_failure.rs",
+            "path": "code/rust/math/information_theory/information/lggr_global_failure.rs",
             "original_blob": "81f89f470c45b35d775826d111a05e78ab31ba45",
             "current_blob": "81f89f470c45b35d775826d111a05e78ab31ba45",
             "unchanged": true
@@ -1453,7 +1453,7 @@
             "unchanged": true
           },
           {
-            "path": "code/rust/src/spine/information/lggr_kernel_composition.rs",
+            "path": "code/rust/math/information_theory/information/lggr_kernel_composition.rs",
             "original_blob": "af9bfbdb3f734a7e2422262b33bd75cfcf83c2d5",
             "current_blob": "af9bfbdb3f734a7e2422262b33bd75cfcf83c2d5",
             "unchanged": true
@@ -1462,7 +1462,7 @@
       }
     ],
     "p3_evidence": "dag/derivations/11_archive_papers/volume_i/evidence/p3_reference_engine.json",
-    "f3_identity_mapping": "dag/derivations/09_information/f3_numeric_main_integration/identity_mapping.json"
+    "f3_identity_mapping": "dag/derivations/09_information/f3_numeric_main_integration/evidence/identity_mapping.json"
   },
   "verification": {
     "fresh_final_tree": {
@@ -1833,13 +1833,13 @@
       "lake_build_jobs": 438,
       "f5_receipts": [
         {
-          "path": "research/products/2026-11-13_omega_products/s4/review/f5_main_integration/s3_regression_lean_receipt.json",
+          "path": "../../../integration/omega_products_2026-11-13/s4/review/f5_main_integration/s3_regression_lean_receipt.json",
           "errors": [],
           "source_binding_differences": [],
           "result_fields_match_successful_local_replay": true
         },
         {
-          "path": "research/products/2026-11-13_omega_products/s4/review/f5_main_integration/circuit_lean_receipt.json",
+          "path": "../../../integration/omega_products_2026-11-13/s4/review/f5_main_integration/circuit_lean_receipt.json",
           "errors": [],
           "source_binding_differences": [],
           "result_fields_match_successful_local_replay": true
@@ -1847,7 +1847,7 @@
       ],
       "f4_receipts": [
         {
-          "path": "research/products/2026-11-13_omega_products/s4/review/f4_main_integration/s3_regression_lean_receipt.json",
+          "path": "../../../integration/omega_products_2026-11-13/s4/review/f4_main_integration/s3_regression_lean_receipt.json",
           "bound_sources": 53,
           "errors": [],
           "result_fields_match_successful_local_replay": true,
@@ -1856,7 +1856,7 @@
           ]
         },
         {
-          "path": "research/products/2026-11-13_omega_products/s4/review/f4_main_integration/circuit_lean_receipt.json",
+          "path": "../../../integration/omega_products_2026-11-13/s4/review/f4_main_integration/circuit_lean_receipt.json",
           "bound_sources": 31,
           "errors": [],
           "result_fields_match_successful_local_replay": true,
@@ -1879,112 +1879,112 @@
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/LICENSE",
         "blob": "4ea99c213c5c0c005ae4e80df8e52169d06896ec",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/LICENSE",
+        "destination": "atlas/ANA-109-CODA-GTLA/LICENSE",
         "destination_blob": "4ea99c213c5c0c005ae4e80df8e52169d06896ec",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/LICENSE-CODE",
         "blob": "636f75f4df1c09480e94ae5da4dd2b32c639d1cb",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/LICENSE-CODE",
+        "destination": "atlas/ANA-090-LGGR-I/LICENSE-CODE",
         "destination_blob": "636f75f4df1c09480e94ae5da4dd2b32c639d1cb",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/MANIFEST.sha256",
         "blob": "54c1e6a1d086d65917d2987992901b8b04825922",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/MANIFEST.sha256",
+        "destination": "atlas/ANA-090-LGGR-I/MANIFEST.sha256",
         "destination_blob": "54c1e6a1d086d65917d2987992901b8b04825922",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/README.md",
         "blob": "9b211000d98bacc823e3fea200fa7551185ef061",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/README.md",
+        "destination": "atlas/ANA-090-LGGR-I/README.md",
         "destination_blob": "9b211000d98bacc823e3fea200fa7551185ef061",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/SHA256SUMS",
         "blob": "ba4d6dbd6070a91b5a2b15db710182cdee756c6a",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/SHA256SUMS",
+        "destination": "atlas/ANA-090-LGGR-I/SHA256SUMS",
         "destination_blob": "ba4d6dbd6070a91b5a2b15db710182cdee756c6a",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/carrier_kernel_census.py",
         "blob": "d0ea5e0eba071a18f04a223b8811a546be8e5b59",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/carrier_kernel_census.py",
+        "destination": "atlas/ANA-090-LGGR-I/code/carrier_kernel_census.py",
         "destination_blob": "d0ea5e0eba071a18f04a223b8811a546be8e5b59",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
         "blob": "b54b939befe91bde489cb50e614d1bf449e62007",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
+        "destination": "atlas/ANA-090-LGGR-I/code/epk_core.py",
         "destination_blob": "b54b939befe91bde489cb50e614d1bf449e62007",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/generate_figures.py",
         "blob": "3548d02ac762d6a50d959520859477605f682d65",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/generate_figures.py",
+        "destination": "atlas/ANA-090-LGGR-I/code/generate_figures.py",
         "destination_blob": "3548d02ac762d6a50d959520859477605f682d65",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/run_notebook.py",
         "blob": "78b5a8f5810c50e17336f0a9d2fab94e0ad142fb",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/run_notebook.py",
+        "destination": "atlas/ANA-090-LGGR-I/code/run_notebook.py",
         "destination_blob": "78b5a8f5810c50e17336f0a9d2fab94e0ad142fb",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_carrier_kernel_census.py",
         "blob": "3cf49337e4744efde835c7bedcbb0aee749301d3",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_carrier_kernel_census.py",
+        "destination": "atlas/ANA-090-LGGR-I/code/tests/test_carrier_kernel_census.py",
         "destination_blob": "3cf49337e4744efde835c7bedcbb0aee749301d3",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
         "blob": "a01ab2c243c62504e3679ab337091f6374dad996",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
+        "destination": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
         "destination_blob": "a01ab2c243c62504e3679ab337091f6374dad996",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_v121_regressions.py",
         "blob": "48ab95c0ad5aaa8db51cc4f2793815ca781b9641",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_v121_regressions.py",
+        "destination": "atlas/ANA-090-LGGR-I/code/tests/test_epk_v121_regressions.py",
         "destination_blob": "48ab95c0ad5aaa8db51cc4f2793815ca781b9641",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
         "blob": "6060ccd625a0bc6742123e754237b44e67aecbb9",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
+        "destination": "atlas/ANA-090-LGGR-I/code/tests/test_finite_theorem_witnesses.py",
         "destination_blob": "6060ccd625a0bc6742123e754237b44e67aecbb9",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
         "blob": "e749f035b74f357bfaecada264b4c8f8a211a41d",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
+        "destination": "atlas/ANA-090-LGGR-I/code/tests/test_invasive_injections.py",
         "destination_blob": "e749f035b74f357bfaecada264b4c8f8a211a41d",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
         "blob": "7e0e53263cd772a8cde66890f25309b421ef6b9b",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
+        "destination": "atlas/ANA-090-LGGR-I/code/tests/test_notebooks.py",
         "destination_blob": "7e0e53263cd772a8cde66890f25309b421ef6b9b",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
         "blob": "2f8178ec15b96c165df7115f72ccb05296cb612f",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
+        "destination": "atlas/ANA-090-LGGR-I/code/tests/test_release_surface.py",
         "destination_blob": "2f8178ec15b96c165df7115f72ccb05296cb612f",
         "status": "IDENTICAL"
       },
@@ -1998,63 +1998,63 @@
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/docs/claim_ir.yaml",
         "blob": "6653733300b4cb85f6042f6afa0c28af2be90cca",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/docs/claim_ir.yaml",
+        "destination": "atlas/ANA-090-LGGR-I/docs/claim_ir.yaml",
         "destination_blob": "6653733300b4cb85f6042f6afa0c28af2be90cca",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/docs/descriptions.md",
         "blob": "2281fe06dcb29a0c1dbe0d32174f5d0dba4b822a",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/docs/descriptions.md",
+        "destination": "atlas/ANA-090-LGGR-I/docs/descriptions.md",
         "destination_blob": "2281fe06dcb29a0c1dbe0d32174f5d0dba4b822a",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/docs/keywords.md",
         "blob": "a15f5b577c49d6cd1d8470eee87d7ca85d5e04dc",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/docs/keywords.md",
+        "destination": "atlas/ANA-090-LGGR-I/docs/keywords.md",
         "destination_blob": "a15f5b577c49d6cd1d8470eee87d7ca85d5e04dc",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/docs/lean_claim_map.md",
         "blob": "fef43279f93321a0fddaae642eccf2503ba68eda",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/docs/lean_claim_map.md",
+        "destination": "atlas/ANA-090-LGGR-I/docs/lean_claim_map.md",
         "destination_blob": "fef43279f93321a0fddaae642eccf2503ba68eda",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/docs/mutation_audit.md",
         "blob": "b7d75c09d7d32508f9a1c5d73c5f68a9cdaee370",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/docs/mutation_audit.md",
+        "destination": "atlas/ANA-090-LGGR-I/docs/mutation_audit.md",
         "destination_blob": "b7d75c09d7d32508f9a1c5d73c5f68a9cdaee370",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/docs/nonclaims.md",
         "blob": "be765a91a84245598cd3ebbeba06da59f4c56ff1",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/docs/nonclaims.md",
+        "destination": "atlas/ANA-090-LGGR-I/docs/nonclaims.md",
         "destination_blob": "be765a91a84245598cd3ebbeba06da59f4c56ff1",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/docs/quick_start.md",
         "blob": "7c11660f04c21d0bcf1180149b3d6f3415bec777",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/docs/quick_start.md",
+        "destination": "atlas/ANA-090-LGGR-I/docs/quick_start.md",
         "destination_blob": "7c11660f04c21d0bcf1180149b3d6f3415bec777",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/docs/references.md",
         "blob": "77630bd2445ab1122ba2f19438a68e4d6cbf1251",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/docs/references.md",
+        "destination": "atlas/ANA-090-LGGR-I/docs/references.md",
         "destination_blob": "77630bd2445ab1122ba2f19438a68e4d6cbf1251",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/00_how_to_read_this_series.ipynb",
         "blob": "5fe53db4d422f61b18198e16b76e174e657c1a43",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/00_how_to_read_this_series.ipynb",
+        "destination": "atlas/ANA-090-LGGR-I/jupyter_notebooks/00_how_to_read_this_series.ipynb",
         "destination_blob": "5fe53db4d422f61b18198e16b76e174e657c1a43",
         "status": "IDENTICAL"
       },
@@ -2096,231 +2096,231 @@
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/06_reviewer_reference_verification.ipynb",
         "blob": "ba12fa9205ed8b56463b4dd37af1815aeda027c5",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/06_reviewer_reference_verification.ipynb",
+        "destination": "atlas/ANA-090-LGGR-I/jupyter_notebooks/06_reviewer_reference_verification.ipynb",
         "destination_blob": "ba12fa9205ed8b56463b4dd37af1815aeda027c5",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
         "blob": "ac254909e82ec8be62c1ee49c0130e9ebc6b9176",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
+        "destination": "atlas/ANA-090-LGGR-I/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
         "destination_blob": "ac254909e82ec8be62c1ee49c0130e9ebc6b9176",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/NOTEBOOK_PLAN.md",
         "blob": "360876f0538169c435373ae0d95293e6ef1eb0f8",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/NOTEBOOK_PLAN.md",
+        "destination": "atlas/ANA-090-LGGR-I/jupyter_notebooks/NOTEBOOK_PLAN.md",
         "destination_blob": "360876f0538169c435373ae0d95293e6ef1eb0f8",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/epk_nb.py",
         "blob": "d8a8cb0f7cc6b108cd549ef9fda8da8fff08f272",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/epk_nb.py",
+        "destination": "atlas/ANA-090-LGGR-I/jupyter_notebooks/epk_nb.py",
         "destination_blob": "d8a8cb0f7cc6b108cd549ef9fda8da8fff08f272",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
         "blob": "5db6939dd37a872c14a017bdc67f56adaccff80d",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
+        "destination": "atlas/ANA-090-LGGR-I/lean4/01_local_green_counterexample.lean",
         "destination_blob": "5db6939dd37a872c14a017bdc67f56adaccff80d",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
         "blob": "ea62f3b28bad79680abd36982928c6f51260a01f",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+        "destination": "atlas/ANA-090-LGGR-I/lean4/02_delta_partition.lean",
         "destination_blob": "ea62f3b28bad79680abd36982928c6f51260a01f",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/03_kernel_composition.lean",
         "blob": "594086511506601b310432ae252bbe6f551dee88",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/03_kernel_composition.lean",
+        "destination": "atlas/ANA-090-LGGR-I/lean4/03_kernel_composition.lean",
         "destination_blob": "594086511506601b310432ae252bbe6f551dee88",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/03b_product_of_sums.lean",
         "blob": "0b6eef1d83a5d203cfaf6d6dfd11607d46ef9519",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/03b_product_of_sums.lean",
+        "destination": "atlas/ANA-090-LGGR-I/lean4/03b_product_of_sums.lean",
         "destination_blob": "0b6eef1d83a5d203cfaf6d6dfd11607d46ef9519",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/03c_g1_set_isomorphism.lean",
         "blob": "2cbf279b730a01b31a9e04917e262a53bcb1d664",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/03c_g1_set_isomorphism.lean",
+        "destination": "atlas/ANA-090-LGGR-I/lean4/03c_g1_set_isomorphism.lean",
         "destination_blob": "2cbf279b730a01b31a9e04917e262a53bcb1d664",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/04_defect_corrected_kernel.lean",
         "blob": "7240639af6df510dddf33d773568ddd0e0c2fb36",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/04_defect_corrected_kernel.lean",
+        "destination": "atlas/ANA-090-LGGR-I/lean4/04_defect_corrected_kernel.lean",
         "destination_blob": "7240639af6df510dddf33d773568ddd0e0c2fb36",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/05_proposal_weighted_composition.lean",
         "blob": "b56bb681e945529e3de0f5d8a5e5be31871c320d",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/05_proposal_weighted_composition.lean",
+        "destination": "atlas/ANA-090-LGGR-I/lean4/05_proposal_weighted_composition.lean",
         "destination_blob": "b56bb681e945529e3de0f5d8a5e5be31871c320d",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
         "blob": "4f86ffced1bc1b5c1489ca22fc368b45ac8cf1fe",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean",
+        "destination": "atlas/ANA-090-LGGR-I/lean4/06_activation_density.lean",
         "destination_blob": "4f86ffced1bc1b5c1489ca22fc368b45ac8cf1fe",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
         "blob": "ac7a393ddfb5b10bed1a6eb065ca32577abb048b",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
+        "destination": "atlas/ANA-090-LGGR-I/lean4/07_dashboard_insufficiency.lean",
         "destination_blob": "ac7a393ddfb5b10bed1a6eb065ca32577abb048b",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/08_primitive_difference_bridge.lean",
         "blob": "04ffc2aeb3bbbd1e93fad37377d5b38aae904e5f",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/08_primitive_difference_bridge.lean",
+        "destination": "atlas/ANA-090-LGGR-I/lean4/08_primitive_difference_bridge.lean",
         "destination_blob": "04ffc2aeb3bbbd1e93fad37377d5b38aae904e5f",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
         "blob": "e8790d25a1ab08c7d8fefa17131d526e9f9a3976",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean",
+        "destination": "atlas/ANA-090-LGGR-I/lean4/09_defect_class_normal_forms.lean",
         "destination_blob": "e8790d25a1ab08c7d8fefa17131d526e9f9a3976",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean",
         "blob": "69f2f7e09fdc22713a4c147f4d72282330d4ea2a",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean",
+        "destination": "atlas/ANA-090-LGGR-I/lean4/10_egd_zero_gate.lean",
         "destination_blob": "69f2f7e09fdc22713a4c147f4d72282330d4ea2a",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
         "blob": "b1a6e3368c7c04d9c1f50f9a81914f48856b46a2",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean",
+        "destination": "atlas/ANA-090-LGGR-I/lean4/11_egd_decomposition.lean",
         "destination_blob": "b1a6e3368c7c04d9c1f50f9a81914f48856b46a2",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
         "blob": "6b0615871b2a645c3e1fb6acad56feacac2a7fac",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
+        "destination": "atlas/ANA-090-LGGR-I/lean4/12_signed_defect_balance.lean",
         "destination_blob": "6b0615871b2a645c3e1fb6acad56feacac2a7fac",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean",
         "blob": "7919e58ff4b069e766254a5300e7afbcd4dd6be6",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean",
+        "destination": "atlas/ANA-090-LGGR-I/lean4/13_two_rate_dashboard_insufficiency.lean",
         "destination_blob": "7919e58ff4b069e766254a5300e7afbcd4dd6be6",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean",
         "blob": "c89be940893ee0d824bed472bf702fddff9d0894",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean",
+        "destination": "atlas/ANA-090-LGGR-I/lean4/14_defect_moment_reconstruction.lean",
         "destination_blob": "c89be940893ee0d824bed472bf702fddff9d0894",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean",
         "blob": "150a4e03eb5d7e3f230bea53fb6e355fa6895234",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean",
+        "destination": "atlas/ANA-090-LGGR-I/lean4/15_ngd_exposure_decomposition.lean",
         "destination_blob": "150a4e03eb5d7e3f230bea53fb6e355fa6895234",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean",
         "blob": "54fcd193ebaeeee467879877c1271ba04a5c4989",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean",
+        "destination": "atlas/ANA-090-LGGR-I/lean4/16_diagnostic_quotient_sufficiency.lean",
         "destination_blob": "54fcd193ebaeeee467879877c1271ba04a5c4989",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/17_defect_packet_non_sufficiency.lean",
         "blob": "02454e36c539253f72330d1c5615b5d5ed7daf48",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/17_defect_packet_non_sufficiency.lean",
+        "destination": "atlas/ANA-090-LGGR-I/lean4/17_defect_packet_non_sufficiency.lean",
         "destination_blob": "02454e36c539253f72330d1c5615b5d5ed7daf48",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
         "blob": "2ae93b76074415aaec7a41cba9d77191e22b7733",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean",
+        "destination": "atlas/ANA-090-LGGR-I/lean4/18_defect_packet_one_bit_reconstruction.lean",
         "destination_blob": "2ae93b76074415aaec7a41cba9d77191e22b7733",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/19_defect_kind_normal_form.lean",
         "blob": "0bc400a61929bc064c47ef6d6c2d90723954b5e7",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/19_defect_kind_normal_form.lean",
+        "destination": "atlas/ANA-090-LGGR-I/lean4/19_defect_kind_normal_form.lean",
         "destination_blob": "0bc400a61929bc064c47ef6d6c2d90723954b5e7",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/20_bool_dashboard_minimality.lean",
         "blob": "64f430f1e41c586757fc647c7e4e598553c6b1d0",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/20_bool_dashboard_minimality.lean",
+        "destination": "atlas/ANA-090-LGGR-I/lean4/20_bool_dashboard_minimality.lean",
         "destination_blob": "64f430f1e41c586757fc647c7e4e598553c6b1d0",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean",
         "blob": "42b6f76a34e46d6e0dcde1a924f604dd658d31b6",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean",
+        "destination": "atlas/ANA-090-LGGR-I/lean4/21_carrier_kernel_quotient.lean",
         "destination_blob": "42b6f76a34e46d6e0dcde1a924f604dd658d31b6",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/22_detector_adequacy.lean",
         "blob": "7018a69d36143b3156f421e141b02f068af4a78a",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/22_detector_adequacy.lean",
+        "destination": "atlas/ANA-090-LGGR-I/lean4/22_detector_adequacy.lean",
         "destination_blob": "7018a69d36143b3156f421e141b02f068af4a78a",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/axiom_report.txt",
         "blob": "c133ac8326a1ae80b9efd6bf37878eea5c2b50fb",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/axiom_report.txt",
+        "destination": "atlas/ANA-090-LGGR-I/lean4/axiom_report.txt",
         "destination_blob": "c133ac8326a1ae80b9efd6bf37878eea5c2b50fb",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/core.lean",
         "blob": "18c3f944a3bd375f2eb43d41b962ad164bed99b9",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/core.lean",
+        "destination": "atlas/ANA-090-LGGR-I/lean4/core.lean",
         "destination_blob": "18c3f944a3bd375f2eb43d41b962ad164bed99b9",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/lake-manifest.json",
         "blob": "1253ebdae3b833a66b188a92f08d74cf22e09aac",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/lake-manifest.json",
+        "destination": "atlas/ANA-090-LGGR-I/lean4/lake-manifest.json",
         "destination_blob": "1253ebdae3b833a66b188a92f08d74cf22e09aac",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/lakefile.lean",
         "blob": "821d492c6d2a97ea03d92e68f6bf92169f8e366b",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/lakefile.lean",
+        "destination": "atlas/ANA-090-LGGR-I/lean4/lakefile.lean",
         "destination_blob": "821d492c6d2a97ea03d92e68f6bf92169f8e366b",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/lean-toolchain",
         "blob": "a6aff065db2882c535684f8c5bcd4f16e9a23915",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/lean-toolchain",
+        "destination": "atlas/ANA-091-LGGR-II/lean4/lean-toolchain",
         "destination_blob": "a6aff065db2882c535684f8c5bcd4f16e9a23915",
         "status": "IDENTICAL"
       },
@@ -2334,154 +2334,154 @@
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
         "blob": "762d6a29454e0a147163aa3d7d4b8cd6bef0d5b8",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
+        "destination": "atlas/ANA-090-LGGR-I/lean4/primitive_difference.lean",
         "destination_blob": "762d6a29454e0a147163aa3d7d4b8cd6bef0d5b8",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
         "blob": "bdfb01be230816d7d5fd635868c67646e4ced123",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "destination": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.md",
         "destination_blob": "bdfb01be230816d7d5fd635868c67646e4ced123",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.pdf",
         "blob": "923284ad8a51593d22040108c34ebd105f538146",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.pdf",
+        "destination": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.pdf",
         "destination_blob": "923284ad8a51593d22040108c34ebd105f538146",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.tex",
         "blob": "ad9890b689f91ba79481fcf91ab8987ae2ad18c3",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.tex",
+        "destination": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.tex",
         "destination_blob": "ad9890b689f91ba79481fcf91ab8987ae2ad18c3",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_change_log.md",
         "blob": "4d6a0ec06af134e96375930ebeac949583a6470f",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_change_log.md",
+        "destination": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels_change_log.md",
         "destination_blob": "4d6a0ec06af134e96375930ebeac949583a6470f",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
         "blob": "37cbb4dece3f463619d2422abbc32b9114c49a54",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "destination": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels_claim_ledger.md",
         "destination_blob": "37cbb4dece3f463619d2422abbc32b9114c49a54",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/public_export/figure_1_lggr_diagnostics.pdf",
         "blob": "db9d46a58c8414f1a23a0451a3e8be24e9fcec45",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/public_export/figure_1_lggr_diagnostics.pdf",
+        "destination": "atlas/ANA-090-LGGR-I/public_export/figure_1_lggr_diagnostics.pdf",
         "destination_blob": "db9d46a58c8414f1a23a0451a3e8be24e9fcec45",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/public_export/figure_1_lggr_diagnostics.png",
         "blob": "e4831c2479ca1bc2f0ffc1271571eabbdc925d2e",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/public_export/figure_1_lggr_diagnostics.png",
+        "destination": "atlas/ANA-090-LGGR-I/public_export/figure_1_lggr_diagnostics.png",
         "destination_blob": "e4831c2479ca1bc2f0ffc1271571eabbdc925d2e",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/public_export/figure_lggr_phase_boundary.pdf",
         "blob": "db9d46a58c8414f1a23a0451a3e8be24e9fcec45",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/public_export/figure_lggr_phase_boundary.pdf",
+        "destination": "atlas/ANA-090-LGGR-I/public_export/figure_lggr_phase_boundary.pdf",
         "destination_blob": "db9d46a58c8414f1a23a0451a3e8be24e9fcec45",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/public_export/figure_lggr_phase_boundary.png",
         "blob": "e4831c2479ca1bc2f0ffc1271571eabbdc925d2e",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/public_export/figure_lggr_phase_boundary.png",
+        "destination": "atlas/ANA-090-LGGR-I/public_export/figure_lggr_phase_boundary.png",
         "destination_blob": "e4831c2479ca1bc2f0ffc1271571eabbdc925d2e",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/public_export/run_notebook.bat",
         "blob": "0b2c02db826096702a03fd48e8f297860554740a",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/public_export/run_notebook.bat",
+        "destination": "atlas/ANA-090-LGGR-I/public_export/run_notebook.bat",
         "destination_blob": "0b2c02db826096702a03fd48e8f297860554740a",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/public_export/run_notebook.ps1",
         "blob": "b726acaf5925daa79a68413dd5901de1bdd749c0",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/public_export/run_notebook.ps1",
+        "destination": "atlas/ANA-090-LGGR-I/public_export/run_notebook.ps1",
         "destination_blob": "b726acaf5925daa79a68413dd5901de1bdd749c0",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/public_export/run_notebook.sh",
         "blob": "6279c709de69b592b19bf23e53bf7ff1c1beb819",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/public_export/run_notebook.sh",
+        "destination": "atlas/ANA-090-LGGR-I/public_export/run_notebook.sh",
         "destination_blob": "6279c709de69b592b19bf23e53bf7ff1c1beb819",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/pyproject.toml",
         "blob": "aa17a5e74d0ab2dbfab834e9712b1424648a9bd1",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/pyproject.toml",
+        "destination": "atlas/ANA-090-LGGR-I/pyproject.toml",
         "destination_blob": "aa17a5e74d0ab2dbfab834e9712b1424648a9bd1",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/scripts/build_deposit_zip.py",
         "blob": "861663289ccbac29827f74a3b0356273f425ed1d",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/scripts/build_deposit_zip.py",
+        "destination": "atlas/ANA-090-LGGR-I/scripts/build_deposit_zip.py",
         "destination_blob": "861663289ccbac29827f74a3b0356273f425ed1d",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/scripts/build_paper_artifacts.py",
         "blob": "4a765a21a9f0d3989a054fc08eefc3e045ed0dce",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/scripts/build_paper_artifacts.py",
+        "destination": "atlas/ANA-090-LGGR-I/scripts/build_paper_artifacts.py",
         "destination_blob": "4a765a21a9f0d3989a054fc08eefc3e045ed0dce",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/scripts/capture_axiom_report.py",
         "blob": "e9639701a930ccb02da5492267f5647426517745",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/scripts/capture_axiom_report.py",
+        "destination": "atlas/ANA-090-LGGR-I/scripts/capture_axiom_report.py",
         "destination_blob": "e9639701a930ccb02da5492267f5647426517745",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/scripts/obstruction-preamble.tex",
         "blob": "a0ad3c109f06f7ff0efaa69c1dc5e0cf0ceeeaec",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/scripts/obstruction-preamble.tex",
+        "destination": "atlas/ANA-090-LGGR-I/scripts/obstruction-preamble.tex",
         "destination_blob": "a0ad3c109f06f7ff0efaa69c1dc5e0cf0ceeeaec",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/scripts/regen_sha256sums.py",
         "blob": "9232365ed7a3a846a36256003443cf00ce214cfa",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/scripts/regen_sha256sums.py",
+        "destination": "atlas/ANA-090-LGGR-I/scripts/regen_sha256sums.py",
         "destination_blob": "9232365ed7a3a846a36256003443cf00ce214cfa",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/uv.lock",
         "blob": "abf0d52b6049bb5e36909f17f81223852defe2c1",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/uv.lock",
+        "destination": "atlas/ANA-090-LGGR-I/uv.lock",
         "destination_blob": "abf0d52b6049bb5e36909f17f81223852defe2c1",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/verify_deposit.py",
         "blob": "b483ca2d83e5100df16112b0d0f26a0fdc34acf5",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/verify_deposit.py",
+        "destination": "atlas/ANA-090-LGGR-I/verify_deposit.py",
         "destination_blob": "b483ca2d83e5100df16112b0d0f26a0fdc34acf5",
         "status": "IDENTICAL"
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/zenodo_metadata.json",
         "blob": "3874e5a85177f96c9738cf11f97dd650d209c091",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/zenodo_metadata.json",
+        "destination": "atlas/ANA-090-LGGR-I/zenodo_metadata.json",
         "destination_blob": "3874e5a85177f96c9738cf11f97dd650d209c091",
         "status": "IDENTICAL"
       }

@@ -34,18 +34,18 @@ The cited theorem name does not exist; the closest declarations are ew_dfm_golds
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::ew_dfm_goldstone_elimination_on_sphere`
-- `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::ew_gaussian_4d_goldstone_elimination`
+- `fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean::ew_dfm_goldstone_elimination_on_sphere`
+- `fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean::ew_gaussian_4d_goldstone_elimination`
 
 ### Rust Certifiers
 - *none*
 
 ### Python Checks
-- `code/rust/src/ravera_dfm/lib.rs::pillar6`
+- `code/rust/sciences/physics/quantum_physics/field_theory/dressing_field_method/lib.rs::pillar6`
 
 ### Cited by the source, not in this checkout
 - `external:fm/lean/Studies/RaveraDfmFiniteToContinuum.lean::electroweak_su2_dressing_unitary_and_reduces_doublet (name cited by the dossier; no such declaration in the file)`
-- `external:code/ravera_dfm_dossier_replay.py (path cited by the dossier; absent here, the same checks live in code/rust/src/ravera_dfm/lib.rs as pillar1 to pillar9)`
+- `external:code/ravera_dfm_dossier_replay.py (path cited by the dossier; absent here, the same checks live in code/rust/sciences/physics/quantum_physics/field_theory/dressing_field_method/lib.rs as pillar1 to pillar9)`
 
 ---
 
@@ -59,5 +59,5 @@ The cited theorem name does not exist; the closest declarations are ew_dfm_golds
 
 - **Cited Sources**:
   - `dag/derivations/24_dressing_field/ravera_dfm_dossier.md:169-173`
-  - `fm/lean/Studies/RaveraDfmFiniteToContinuum.lean:39-68`
-  - `code/rust/src/ravera_dfm/lib.rs`
+  - `fm/lean/Sciences/Physics/Quantum/Gauge/RaveraDfmFiniteToContinuum.lean:39-68`
+  - `code/rust/sciences/physics/quantum_physics/field_theory/dressing_field_method/lib.rs`

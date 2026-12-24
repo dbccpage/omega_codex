@@ -31,8 +31,8 @@ H058 theorem family (38 theorems); Rust exact effects at declared cyclotomic rea
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `fm/lean/FiniteQM.lean::busch_ic_povm_vs_polyhedral_frame_cone`
-- `fm/lean/FiniteQM.lean::galois_conjugate_negativity_vs_sos_total_positivity`
+- `fm/lean/Sciences/Physics/Quantum/FiniteQM.lean::busch_ic_povm_vs_polyhedral_frame_cone`
+- `fm/lean/Sciences/Physics/Quantum/FiniteQM.lean::galois_conjugate_negativity_vs_sos_total_positivity`
 - `lean4/EffectFrameBusch.lean::two_mul_half`
 
 ### Rust Certifiers
@@ -52,4 +52,4 @@ H058 theorem family (38 theorems); Rust exact effects at declared cyclotomic rea
 
 - **Cited Sources**:
   - `atlas/archive/finite_quantum_mechanics/finite_quantum_mechanics.md:1332`
-  - `atlas/archive/finite_quantum_mechanics/finite_quantum_mechanics_claim_ledger.md#SRC-122`
+  - `atlas/ANA-300-TFQM/docs/finite_quantum_mechanics_claim_ledger.md#SRC-122`

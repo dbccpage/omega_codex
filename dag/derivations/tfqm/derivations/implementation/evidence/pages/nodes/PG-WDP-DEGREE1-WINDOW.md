@@ -68,7 +68,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `9da1d559e69e39b4235df28e9739536481b06944e90981b4b975683ddef5db42`
 - cited in: receipt dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json (WdpDegree1Window)
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json) (module `WdpDegree1Window`): recorded sha256 `9da1d559e69e39b4235df28e9739536481b06944e90981b4b975683ddef5db42` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json](../../../../../../evidence/lean_receipts/pfp_batch01_lean_replay.json) (module `WdpDegree1Window`): recorded sha256 `9da1d559e69e39b4235df28e9739536481b06944e90981b4b975683ddef5db42` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build WdpDegree1Window`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -94,25 +94,25 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Rust: `code/rust/src/wdp/obstruction.rs`
+### Rust: `code/rust/wdp/obstruction.rs`
 
-- file: [code/rust/src/wdp/obstruction.rs](../../../../../../code/rust/src/wdp/obstruction.rs)
+- file: [code/rust/wdp/obstruction.rs](../../../../../../../../code/rust/wdp/obstruction.rs)
 - sha256 (`bytes`): `30b2b590d0fb59ab9f01eb5f5ee924651ae5c2d391628a48ec57b88f3620fc29`
 - cited in: record TFQ-0344 (shared), record TFQ-0349 (shared)
 - note: no test is cited for this symbol; its crate is tfqm_wdp
 - counts toward the grade: no
 
-### Rust: `code/rust/src/wdp/phi1_coda_adapter.rs`
+### Rust: `code/rust/wdp/phi1_coda_adapter.rs`
 
-- file: [code/rust/src/wdp/phi1_coda_adapter.rs](../../../../../../code/rust/src/wdp/phi1_coda_adapter.rs)
+- file: [code/rust/wdp/phi1_coda_adapter.rs](../../../../../../../../code/rust/wdp/phi1_coda_adapter.rs)
 - sha256 (`bytes`): `ccc1c500c1576faa441829e4f09d2e0787b11a61e3b5ac634e3c7defb36213b8`
 - cited in: record TFQ-0349 (shared)
 - note: no test is cited for this symbol; its crate is tfqm_wdp
 - counts toward the grade: no
 
-### Rust: `code/rust/src/wdp/primitive_axiomatics.rs`
+### Rust: `code/rust/wdp/primitive_axiomatics.rs`
 
-- file: [code/rust/src/wdp/primitive_axiomatics.rs](../../../../../../code/rust/src/wdp/primitive_axiomatics.rs)
+- file: [code/rust/wdp/primitive_axiomatics.rs](../../../../../../../../code/rust/wdp/primitive_axiomatics.rs)
 - sha256 (`bytes`): `2fad605eb6cc691902ba12c5a96867b669a9dc6218924b616a470283db6e076d`
 - cited in: record TFQ-0344 (shared), record TFQ-0349 (shared)
 - note: no test is cited for this symbol; its crate is tfqm_wdp
@@ -143,7 +143,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/07_l1_emergence/tfq_0349_compute_declared_phi1_and_gamma2_on_a_finite_window_and_do_not.md`
 
-- file: [dag/derivations/07_l1_emergence/tfq_0349_compute_declared_phi1_and_gamma2_on_a_finite_window_and_do_not.md](../../../../../../dag/derivations/07_l1_emergence/tfq_0349_compute_declared_phi1_and_gamma2_on_a_finite_window_and_do_not.md)
+- file: [dag/derivations/07_l1_emergence/tfq_0349_compute_declared_phi1_and_gamma2_on_a_finite_window_and_do_not.md](../../../../../../07_l1_emergence/tfq_0349_compute_declared_phi1_and_gamma2_on_a_finite_window_and_do_not.md)
 - sha256 (`lf-normalised`): `4262832d9ac6331e38b41270b454fa615c987880a601f6b787bd3b66a1446c36`
 - generated view: listed, not counted
 - cited in: record TFQ-0349 (shared)

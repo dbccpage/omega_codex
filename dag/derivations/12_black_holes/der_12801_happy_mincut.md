@@ -23,7 +23,7 @@ unchanged; only the namespace is new.
 
 ## §2. Statement
 
-`fm/lean/HappyMincut.lean` (core only, no imports, axioms: propext only; both by
+`fm/lean/Sciences/Physics/Relativity/HappyMincut.lean` (core only, no imports, axioms: propext only; both by
 `decide`, about 50 s):
 
 | Theorem | Content |
@@ -36,7 +36,7 @@ not on all of them.
 
 ## §3. Rust
 
-`code/rust/src/spine/information/happy_mincut.rs` rebuilds the patch from Pauli words over
+`code/rust/math/information_theory/information/happy_mincut.rs` rebuilds the patch from Pauli words over
 `{I, X, Z, Y}`, a representation independent of the Lean bit masks.
 `code/rust/checks/checks_g07/tests/test_happy_mincut.rs`:
 

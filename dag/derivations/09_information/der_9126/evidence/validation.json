@@ -42,7 +42,7 @@
       "semantic_mutants_rejected": 10,
       "comparison_rows": 48,
       "corrupt_tables_rejected": 16,
-      "receipt": "docs/gated_execution_receipts/test_f2_calculus.json"
+      "receipt": "../../../integration/verification/evidence/gated_execution_receipts/test_f2_calculus.json"
     },
     {
       "name": "graph",

@@ -15,7 +15,7 @@ lean_module: "WitnessedDifference.WdpBatch8"
 lean_theorems:
   - "WitnessedDifference.WdpBatch8.realify2x2_mul_and_transpose_hom"
   - "WitnessedDifference.WdpBatch8.realify2x2_trace_and_hermitian_balance"
-rust_oracle: "code/rust/src/wdp/genesis_and_sn.rs"
+rust_oracle: "code/rust/wdp/genesis_and_sn.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/modules.rs"
   integration: "code/rust/tests/port/wdp.rs"

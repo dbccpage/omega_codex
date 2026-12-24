@@ -276,7 +276,7 @@
   },
   {
     "identity": "document-depth",
-    "source": "checker_support/exact_json_document.py",
+    "source": "../checker_support/exact_json_document.py",
     "before": "if depth>16:",
     "after": "if depth>17:",
     "tests": [
@@ -285,7 +285,7 @@
   },
   {
     "identity": "document-quote-state",
-    "source": "checker_support/exact_json_document.py",
+    "source": "../checker_support/exact_json_document.py",
     "before": "quoted=True",
     "after": "quoted=False",
     "tests": [
@@ -294,7 +294,7 @@
   },
   {
     "identity": "document-escape-state",
-    "source": "checker_support/exact_json_document.py",
+    "source": "../checker_support/exact_json_document.py",
     "before": "escaped=True",
     "after": "escaped=False",
     "tests": [
@@ -304,7 +304,7 @@
   },
   {
     "identity": "document-integer-bits",
-    "source": "checker_support/exact_json_document.py",
+    "source": "../checker_support/exact_json_document.py",
     "before": "if value.bit_length()>4096:",
     "after": "if False:",
     "tests": [
@@ -313,7 +313,7 @@
   },
   {
     "identity": "document-integer-digits",
-    "source": "checker_support/exact_json_document.py",
+    "source": "../checker_support/exact_json_document.py",
     "before": "if len(text.lstrip('-'))>1234:",
     "after": "if False:",
     "tests": [
@@ -323,7 +323,7 @@
   },
   {
     "identity": "document-inexact-numbers",
-    "source": "checker_support/exact_json_document.py",
+    "source": "../checker_support/exact_json_document.py",
     "before": "raise Violation('input','exact JSON forbids floats and nonstandard numeric constants')",
     "after": "return 0",
     "tests": [
@@ -332,7 +332,7 @@
   },
   {
     "identity": "document-duplicate-members",
-    "source": "checker_support/exact_json_document.py",
+    "source": "../checker_support/exact_json_document.py",
     "before": "if key in result:",
     "after": "if False:",
     "tests": [
@@ -341,7 +341,7 @@
   },
   {
     "identity": "document-byte-type",
-    "source": "checker_support/exact_json_document.py",
+    "source": "../checker_support/exact_json_document.py",
     "before": "if type(raw) is not bytes:",
     "after": "if False:",
     "tests": [
@@ -350,7 +350,7 @@
   },
   {
     "identity": "document-byte-budget",
-    "source": "checker_support/exact_json_document.py",
+    "source": "../checker_support/exact_json_document.py",
     "before": "if len(raw)>MAX_BYTES:",
     "after": "if False:",
     "tests": [
@@ -359,7 +359,7 @@
   },
   {
     "identity": "document-read-truncation",
-    "source": "checker_support/exact_json_document.py",
+    "source": "../checker_support/exact_json_document.py",
     "before": "stream.read(MAX_BYTES+1)",
     "after": "stream.read(MAX_BYTES)",
     "tests": [
@@ -368,7 +368,7 @@
   },
   {
     "identity": "document-recursion-refusal",
-    "source": "checker_support/exact_json_document.py",
+    "source": "../checker_support/exact_json_document.py",
     "before": "raise Violation('resource','exact JSON parser recursion limit') from error",
     "after": "raise error",
     "tests": [

@@ -30,7 +30,7 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`fm/lean/DerivationDagQMClosure.lean`](../../lean4/)
+- [`fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean`](../../lean4/)
 
 ### Sovereign Rust Certifiers
 *Computational witness tracked under `theory_of_finite_qm` crate.*

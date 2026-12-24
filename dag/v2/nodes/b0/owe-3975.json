@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Resolved by DER-31746 (trivial_hom). Recovered claim (low value): Functor from C2 to the trivial group collapses the distinction. Read in dag/derivations/01_pregenesis/foundation_notes/research_map.md (sha256 e605078eb974), torsor section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Resolved by DER-31746 (trivial_hom). Recovered claim (low value): Functor from C2 to the trivial group collapses the distinction. Read in dag/derivations/01_pregenesis/foundation_notes_research_map.md (sha256 e605078eb974), torsor section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "0254d60175c49931bf5d3518aaf0841744c82fdd1551b3fdf7c7b4aac8f4e509",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

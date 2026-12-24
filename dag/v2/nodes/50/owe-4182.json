@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16783. Recovered claim (low value): evidence_preserving_rsi_invariance_bound: [DER-153 recursion_verdict_ceiling/recursion_pair_floor may cover] Formalizes the LGGR VII Evidence-Preserving Recursive Self-Improvement (RSI) Invariance and Half-Spread Ceiling Law: 1. (Recursive Update Factorization Invariance): For any coarse report map Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L913. The reader could not decide whether a node carries it (DER-153). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16783. Recovered claim (low value): evidence_preserving_rsi_invariance_bound: [DER-153 recursion_verdict_ceiling/recursion_pair_floor may cover] Formalizes the LGGR VII Evidence-Preserving Recursive Self-Improvement (RSI) Invariance and Half-Spread Ceiling Law: 1. (Recursive Update Factorization Invariance): For any coarse report map Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L913. The reader could not decide whether a node carries it (DER-153). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "afb1ad3f957fea10a79cb9f2408bc019e55e356f4a3936d34fcfea6aee30af1b",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

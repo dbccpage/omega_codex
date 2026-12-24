@@ -62,10 +62,10 @@ lean_theorems:
   - "boolSeparation_of_boolComp"
   - "bool_separates_of_decidableEq"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g09/tests/test_twoness_supply_mutations.rs"
   - "code/rust/tests/spine/supply.rs"
-rust_oracle: "code/rust/src/spine/supply.rs"
+rust_oracle: "code/rust/math/information_theory/supply.rs"
 test_tiers:
   unit: "code/rust/tests/spine/supply.rs"
   integration: "code/rust/tests/spine/supply.rs"
@@ -80,7 +80,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 ### 1.1 Scope, source and layer
 
-Node `DER-401` (`TWONESS-SUPPLY-EMBEDDED-BOOL-THREE-CLASSES`), proposed bucket `DERIVED`, proposed status `LEAN4_AND_PYTHON_VERIFIED`, proposed DAG layer `1_PRE_SEAL_MARK_AND_TORSOR`. Proposed place in `docs/codex_spine.md`: rung 1 (Floor). Registered in `dag/derivation_dag.json` on 2026-11-12.
+Node `DER-401` (`TWONESS-SUPPLY-EMBEDDED-BOOL-THREE-CLASSES`), proposed bucket `DERIVED`, proposed status `LEAN4_AND_PYTHON_VERIFIED`, proposed DAG layer `1_PRE_SEAL_MARK_AND_TORSOR`. Proposed place in `../08_spine/codex_spine.md`: rung 1 (Floor). Registered in `dag/derivation_dag.json` on 2026-11-12.
 
 - **Result kind**: NO-GO relative to three stated comparison classes, with supply equivalences.
 - **Layer of the claim**: formal distinction. No operational specification and no performed witnessing is stated.
@@ -233,7 +233,7 @@ Allowed axioms for the module in the receipt: `Quot.sound`, `propext`. The recei
 
 - `scripts/check_primitive_difference.py --module WitnessedDifference.TwonessSupply`: builds the scoped Lean module with the pinned toolchain and records every theorem's axiom dependencies; it produces the receipt of §2.
 - `tests/test_twoness_supply_mutations.py`: statement mutations of the Lean module; each mutant must fail to compile. Gated by `OMEGA_TEST_LEAN_MUTATIONS=1`. Run on 2026-11-12: the original compiles and every mutant fails.
-- Rust, finite instances only: `der_401` in `code/rust/src/spine/supply.rs`, tests `der_401_*`: the five forms on every pair of carriers with at most 3 points; `floor_supply_iff_bool_embeds` for 0 to 3 points; maps between carriers of at most 3 points; the collapse of every pointed witnessed relation on at most 3 points; the closure under the coded formers to depth 2 and under subtypes, by cardinality; `label_ends_irrefl_iff` for up to 2 occurrences and 3 labels. Class 2 as a statement over all properties is not mirrored. Run with `cargo test --test spine_supply`. On a finite carrier every relation is decidable, so these checks say nothing about the logical principles over arbitrary types; the Lean module is the derivation.
+- Rust, finite instances only: `der_401` in `code/rust/math/information_theory/supply.rs`, tests `der_401_*`: the five forms on every pair of carriers with at most 3 points; `floor_supply_iff_bool_embeds` for 0 to 3 points; maps between carriers of at most 3 points; the collapse of every pointed witnessed relation on at most 3 points; the closure under the coded formers to depth 2 and under subtypes, by cardinality; `label_ends_irrefl_iff` for up to 2 occurrences and 3 labels. Class 2 as a statement over all properties is not mirrored. Run with `cargo test --test spine_supply`. On a finite carrier every relation is decidable, so these checks say nothing about the logical principles over arbitrary types; the Lean module is the derivation.
 
 The Python checks use the standard library only. The Lean statements are checked by the Lean kernel; the Rust computations are exhaustive over the finite sets they state, in exact integer or Boolean arithmetic.
 

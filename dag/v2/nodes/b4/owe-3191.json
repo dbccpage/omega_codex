@@ -39,7 +39,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (medium value): Multi-hole vs single-hole separability agree: 0 mismatches over 8424 regimes Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/5_forcing_checks.py (sha256 56b52083909c), hole check. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (medium value): Multi-hole vs single-hole separability agree: 0 mismatches over 8424 regimes Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_5_forcing_checks.py (sha256 56b52083909c), hole check. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "62e78fc47dbb568272e871fdc3fa0c86eba9e5f254725ccdef9e5e61ef77bd6f",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

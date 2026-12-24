@@ -15,7 +15,7 @@ lean_module: "RetentionAndRefusal"
 lean_theorems:
   - "OmegaCodex.RetentionAndRefusal.silent_eq_metaMarker"
   - "OmegaCodex.RetentionAndRefusal.nonreify_data_preserved_on_dup"
-rust_oracle: "code/rust/src/wdp/chapters/ch02_residuals_witness.rs"
+rust_oracle: "code/rust/wdp/chapters/ch02_residuals_witness.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"

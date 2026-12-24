@@ -7,13 +7,13 @@
   "checks": [
     {
       "check": "dag",
-      "path": "dag/derivations/09_information/f3_numeric_main_integration/execution/checkpoint-dag.txt",
+      "path": "dag/derivations/09_information/f3_numeric_main_integration/evidence/execution/checkpoint-dag.txt",
       "sha256": "0945409920fa270b2d4f8a5b83504c209bd066a7cfd3d0e2710dd620bd74d2ca",
       "exit_code": 0
     },
     {
       "check": "atlas",
-      "path": "dag/derivations/09_information/f3_numeric_main_integration/execution/checkpoint-atlas.txt",
+      "path": "dag/derivations/09_information/f3_numeric_main_integration/evidence/execution/checkpoint-atlas.txt",
       "sha256": "45a4165dfbc8bfd29a22b9e6f94397eb58f72f990634ac01ddac9c717e35ff00",
       "exit_code": 0
     }

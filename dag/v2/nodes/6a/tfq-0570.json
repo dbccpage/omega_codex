@@ -66,7 +66,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/witness.rs",
+      "path": "code/rust/wdp/witness.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -92,7 +92,7 @@
     "parents": [
       "TFQ-0567"
     ],
-    "primary_rust_module": "code/rust/src/wdp/witness.rs",
+    "primary_rust_module": "code/rust/wdp/witness.rs",
     "stage": "06_wdp",
     "uuid": "4519df8d-2968-57be-b447-27b99fa07eae"
   },

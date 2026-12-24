@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16323. Recovered claim (high value): Projection to the Rees quotient commutes with substitution, and bottom absorbs on both sides (project_substitution, bottom_outer_absorbs, bottom_inner_absorbs). Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean (sha256 502c29a079f2), project_substitution, bottom_*_absorbs. A check exists (woland/GateIdeal.lean:project_substitution) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16323. Recovered claim (high value): Projection to the Rees quotient commutes with substitution, and bottom absorbs on both sides (project_substitution, bottom_outer_absorbs, bottom_inner_absorbs). Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean (sha256 502c29a079f2), project_substitution, bottom_*_absorbs. A check exists (woland/GateIdeal.lean:project_substitution) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "2fa05d11fb97965e40e1ded23fdc9fe3d1e8140ef73eb0d78340669d226de1c7",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

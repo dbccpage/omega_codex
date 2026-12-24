@@ -1,0 +1,9 @@
+{
+  "errors": [
+    {
+      "code": "TemporalViolation",
+      "where": "ARE",
+      "message_contains": ["@0:EventuallyWithin", "ARE ⇒ Eventually≤2 (Commit ∨ Abort)"]
+    }
+  ]
+}

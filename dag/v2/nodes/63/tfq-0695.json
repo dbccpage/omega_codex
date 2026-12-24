@@ -57,7 +57,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/chapters/ch18_quantum_audit.rs",
+      "path": "code/rust/wdp/chapters/ch18_quantum_audit.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -83,7 +83,7 @@
     "parents": [
       "TFQ-0694"
     ],
-    "primary_rust_module": "code/rust/src/wdp/chapters/ch18_quantum_audit.rs",
+    "primary_rust_module": "code/rust/wdp/chapters/ch18_quantum_audit.rs",
     "stage": "06_wdp",
     "uuid": "d10cf802-f530-5324-bd1d-3e433b66728a"
   },

@@ -1,0 +1,49 @@
+{
+  "code": "# lim x->-oo = -oo, lim x->oo = oo",
+  "iteration_count": 1,
+  "quality_score": 0.85,
+  "compression_ratio": 15.117647058823529,
+  "audit_report": {
+    "model_used": "mock (no LLM)",
+    "summary": "audit (mock)",
+    "quality_score": 0.85,
+    "recommendation": "commit",
+    "invariants": []
+  },
+  "eff_estimate": 0.25,
+  "phase_history": [
+    {
+      "iteration": 1,
+      "phase": "expand",
+      "agent": "monkey",
+      "output_summary": "expanded (mock)",
+      "model_used": "mock (no LLM)"
+    },
+    {
+      "iteration": 1,
+      "phase": "prune",
+      "agent": "jester",
+      "output_summary": "pruned (mock)",
+      "model_used": "mock (no LLM)"
+    },
+    {
+      "iteration": 1,
+      "phase": "compress",
+      "agent": "sentinel",
+      "output_summary": "compressed (mock)",
+      "model_used": "mock (no LLM)"
+    },
+    {
+      "iteration": 1,
+      "phase": "audit",
+      "agent": "are",
+      "output_summary": "audit (mock)",
+      "model_used": "mock (no LLM)"
+    }
+  ],
+  "metadata": {
+    "iterations": 1,
+    "quality_score": 0.85,
+    "compression_ratio": 15.117647058823529
+  }
+}

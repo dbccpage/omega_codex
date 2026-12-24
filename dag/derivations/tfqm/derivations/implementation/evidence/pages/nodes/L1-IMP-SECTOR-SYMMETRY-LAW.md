@@ -44,11 +44,11 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean`
 
-- file: [fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean](../../../../../../lean4/L1SectorSymmetry.lean)
+- file: [fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean](../../../../../../../../fm/lean/Math/LinearAlgebra/L1SectorSymmetry.lean)
 - sha256 (`bytes`): `0eba8b1f81633ea3ad657668291f3e7a35d281f6c8876ce95331f6905e849488`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_l1-imp-sector-symmetry-law_lean_replay.json (L1SectorSymmetry), record TFQ-1001
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_l1-imp-sector-symmetry-law_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_l1-imp-sector-symmetry-law_lean_replay.json) (module `L1SectorSymmetry`): recorded sha256 `0eba8b1f81633ea3ad657668291f3e7a35d281f6c8876ce95331f6905e849488` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_l1-imp-sector-symmetry-law_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_l1-imp-sector-symmetry-law_lean_replay.json) (module `L1SectorSymmetry`): recorded sha256 `0eba8b1f81633ea3ad657668291f3e7a35d281f6c8876ce95331f6905e849488` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build L1SectorSymmetry`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -139,11 +139,11 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/LinearAlgebra/PermutationUnitary.lean`
 
-- file: [fm/lean/Math/LinearAlgebra/PermutationUnitary.lean](../../../../../../lean4/PermutationUnitary.lean)
+- file: [fm/lean/Math/LinearAlgebra/PermutationUnitary.lean](../../../../../../../../fm/lean/Math/LinearAlgebra/PermutationUnitary.lean)
 - sha256 (`bytes`): `7c4292b84dd988a7f220c8910579a0d6e4f8bf47fd2baf5ed66a49edf632c263`
 - cited in: node.lean, node.source, record TFQ-1001
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json) (module `PermutationUnitary`): recorded sha256 `7c4292b84dd988a7f220c8910579a0d6e4f8bf47fd2baf5ed66a49edf632c263` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json) (module `PermutationUnitary`): recorded sha256 `7c4292b84dd988a7f220c8910579a0d6e4f8bf47fd2baf5ed66a49edf632c263` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build PermutationUnitary`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -154,11 +154,11 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/LinearAlgebra/SectorFormHermitian.lean`
 
-- file: [fm/lean/Math/LinearAlgebra/SectorFormHermitian.lean](../../../../../../lean4/SectorFormHermitian.lean)
+- file: [fm/lean/Math/LinearAlgebra/SectorFormHermitian.lean](../../../../../../../../fm/lean/Math/LinearAlgebra/SectorFormHermitian.lean)
 - sha256 (`bytes`): `0aa46359b858583bc44444f0db0c56937ea1da8b464ee517a5b4ab1134abfce1`
 - cited in: node.lean, record TFQ-1001
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json) (module `SectorFormHermitian`): recorded sha256 `0aa46359b858583bc44444f0db0c56937ea1da8b464ee517a5b4ab1134abfce1` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json) (module `SectorFormHermitian`): recorded sha256 `0aa46359b858583bc44444f0db0c56937ea1da8b464ee517a5b4ab1134abfce1` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build SectorFormHermitian`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -174,7 +174,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde`
 - cited in: node.lean, record TFQ-1001
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json) (module `SectorFormUniqueness`): recorded sha256 `f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json) (module `SectorFormUniqueness`): recorded sha256 `f8cf9b4ea79966f80a4d30fc5d4975aaf00b6ae6e282a8e58f5adf77185a8dde` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build SectorFormUniqueness`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -209,7 +209,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/08_l1_to_l2/tfq_1001_l1_imp_sector_symmetry_law.md`
 
-- file: [dag/derivations/08_l1_to_l2/tfq_1001_l1_imp_sector_symmetry_law.md](../../../../../../dag/derivations/08_l1_to_l2/tfq_1001_l1_imp_sector_symmetry_law.md)
+- file: [dag/derivations/08_l1_to_l2/tfq_1001_l1_imp_sector_symmetry_law.md](../../../../../../08_l1_to_l2/tfq_1001_l1_imp_sector_symmetry_law.md)
 - sha256 (`lf-normalised`): `9a7025ff5efad4f1484d253c2d67f108507acd488809f6947f39453fa3522c3f`
 - generated view: listed, not counted
 - cited in: record TFQ-1001
@@ -217,7 +217,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/evidence/lean_receipts/campaign_l1-imp-sector-symmetry-law_lean_replay.json`
 
-- file: [dag/derivations/evidence/lean_receipts/campaign_l1-imp-sector-symmetry-law_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_l1-imp-sector-symmetry-law_lean_replay.json)
+- file: [dag/derivations/evidence/lean_receipts/campaign_l1-imp-sector-symmetry-law_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_l1-imp-sector-symmetry-law_lean_replay.json)
 - sha256 (`lf-normalised`): `6994726a6febd3fed04780bf9bab35742aee0a95b9689956c95da321fc55111b`
 - cited in: node.source
 - counts toward the grade: yes

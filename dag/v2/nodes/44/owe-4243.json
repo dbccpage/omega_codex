@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Priced policy exhaustive over prices {0,1,2,3}^3: 392 both-feasible cases x 64 price triples = 25,088 policy cases, 50,176 executions agree (extends DER-339's 10,584 positive-price cases to zero prices) Read in dag/derivations/integration/omega_products_2026-11-13/s1/REPORT.md (sha256 cd1fd8798119), Performed checks. A check exists (code/rust/src/autop/autop_s1 tests) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): Priced policy exhaustive over prices {0,1,2,3}^3: 392 both-feasible cases x 64 price triples = 25,088 policy cases, 50,176 executions agree (extends DER-339's 10,584 positive-price cases to zero prices) Read in dag/derivations/integration/omega_products_2026-11-13/s1/REPORT.md (sha256 cd1fd8798119), Performed checks. A check exists (code/rust/autop/autop_s1 tests) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "4a45e60b39c7b888eb0525e6ba3585ccd546e4169fa59f7d83c01ecae43c6520",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

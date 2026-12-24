@@ -1,0 +1,82 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:terminal_outcome:v0.1.0
+title: TerminalOutcome Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: record
+  symbol: O = (x_n, c, d, h) where c in {exact, survivor, open}
+  ascii_symbol: terminal_outcome
+  notation: O = (x_n, c, d, h) where c in {exact, survivor, open}
+  domain:
+  - 'terminal_value: x_n (minimal element in descent chain)'
+  - 'classification: trichotomy tag: exact | survivor | open'
+  - 'descent_depth: n (non-negative integer, number of descent steps)'
+  - 'process_hash: SHA-256 hash of the descent/evaluation process'
+  - 'terminal_value_hash: SHA-256 hash of x_n'
+  - 'outcome_hash: SHA-256 hash of the complete outcome record'
+  codomain:
+    description: 'A structured record (v, c, d, h) where v is the terminal value, c is the trichotomy classification, d is the descent depth, and h is the deterministic hash of the terminal state.
+
+      '
+requirements:
+  required_structures:
+  - Terminal value hash must be present and valid
+  - Classification must be one of {exact, survivor, open}
+  - Descent depth must be a non-negative integer
+  - Process hash must reference a valid descent/evaluation trace
+  - Outcome hash must match canonical hash of (v, c, d, process_hash)
+laws:
+- 'The process must have halted: no further descent from x_n is possible'
+- Classification c must be exactly one of {exact, survivor, open}
+- Descent depth d >= 0
+- outcome_hash is deterministic from (v, c, d, process_hash)
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Outcome record construction is deterministic
+  - Classification is a pure enum tag
+relationships:
+- urn:math:contract:CanonicalBytes:v0.1.0 serves as deterministic_serialization_for_hashing
+negative_tests:
+- Classification not in {exact, survivor, open} must be rejected
+- Negative descent depth must be rejected
+- Missing terminal value hash must be rejected
+- Outcome hash not matching canonical computation must be rejected
+- Terminal outcome artifact claiming authority must be rejected
+- Terminal outcome artifact emitting policy decision must be rejected
+doctrine:
+  summary: A TerminalOutcome is a mathematical record of the final state produced by a finite descent or evaluation process. It captures the terminal value, its trichotomy classification (exact, survivor, or open), and a deterministic hash witnessing that the process reached a fixed point or halted. This contract defines the structure and validation for terminal outcomes without conferring any authority or making policy decisions.
+  non_role:
+  - Does not classify admissibility of the outcome
+  - Does not emit policy decisions based on the outcome
+  - Does not emit certificates or trust markers
+  - Does not terminalize (it records termination, not causes it)
+  - Does not produce customer-facing claims
+  - Does not determine what action to take on the outcome
+wip:
+- Should we support partial outcomes for non-terminating processes?
+- How to relate terminal outcomes to the CODA-A anomalon closure theory?
+- Should the classification enum be extensible or fixed?
+- Currently assumes the process has terminated
+- Trichotomy classification follows CODA-FOC exact/survivor/open scheme
+- Relationship to TerminalPartition contract needs clarification

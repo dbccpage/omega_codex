@@ -30,7 +30,7 @@
     {
       "content_sha256": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGRPrimitiveDifference.lean",
+      "path": "fm/lean/Aleph/LGGRPrimitiveDifference.lean",
       "role": "document_reference"
     }
   ],

@@ -24,8 +24,8 @@ sidecars stay with the TFQM source.
 
 | TFQM path under `code/rust/src/tensor_composition/` | Git blob | Codex path |
 | --- | --- | --- |
-| `lib.rs` | `526ab967449d7fcab6b3eaa32c995a617c072822` | [library](../../../../code/rust/src/tfqm_tensor_composition/lib.rs) |
-| `tests/witnesses.rs` | `21da74949582040a2209a380ab66962f50de7923` | [tests](../../../../code/rust/src/tfqm_tensor_composition/tests/witnesses.rs) |
+| `lib.rs` | `526ab967449d7fcab6b3eaa32c995a617c072822` | [library](../../../../code/rust/sciences/physics/quantum_physics/states/tensor_composition/lib.rs) |
+| `tests/witnesses.rs` | `21da74949582040a2209a380ab66962f50de7923` | [tests](../../../../code/rust/sciences/physics/quantum_physics/states/tensor_composition/tests/witnesses.rs) |
 
 The tests include two controls that accept a classical truth table while
 failing coherent calibration. The API inherits unchecked size arithmetic and
@@ -34,7 +34,7 @@ for those input boundaries before exposing the crate to callers.
 
 ## Lean reconstruction
 
-[`TfqmTensorShift`](../../../../lean4/TfqmTensorShift.lean) reconstructs the index
+[`TfqmTensorShift`](../../../../fm/lean/Math/Tensor/TfqmTensorShift.lean) reconstructs the index
 part of `shift` and `controlledShift_seed` in
 [TFQM's TensorReachability](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/f80d98a507de34edfb3e77527ffd59ffc73ae73b/lean4/TensorReachability.lean#L42-L64).
 Its terms are `n ≤ m` and `m ≠ 0`. The two inverse laws show that

@@ -44,11 +44,11 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/Combinatorics/SignedTriangleSwitching.lean`
 
-- file: [fm/lean/Math/Combinatorics/SignedTriangleSwitching.lean](../../../../../../lean4/SignedTriangleSwitching.lean)
+- file: [fm/lean/Math/Combinatorics/SignedTriangleSwitching.lean](../../../../../../../../fm/lean/Math/Combinatorics/SignedTriangleSwitching.lean)
 - sha256 (`bytes`): `4ffc345ebf79bff4b3ad6ecc5ecbcecf84681f0373a6a95d8a86f1e81381beb8`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_fsp-cobordism-intrinsic-sign_lean_replay.json (SignedTriangleSwitching), record TFQ-1211
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-cobordism-intrinsic-sign_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_fsp-cobordism-intrinsic-sign_lean_replay.json) (module `SignedTriangleSwitching`): recorded sha256 `4ffc345ebf79bff4b3ad6ecc5ecbcecf84681f0373a6a95d8a86f1e81381beb8` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-cobordism-intrinsic-sign_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_fsp-cobordism-intrinsic-sign_lean_replay.json) (module `SignedTriangleSwitching`): recorded sha256 `4ffc345ebf79bff4b3ad6ecc5ecbcecf84681f0373a6a95d8a86f1e81381beb8` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
 - check: `cd lean4 && lake build SignedTriangleSwitching`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -98,7 +98,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1211_fsp_cobordism_intrinsic_sign.md`
 
-- file: [dag/derivations/26_fsp/tfq_1211_fsp_cobordism_intrinsic_sign.md](../../../../../../dag/derivations/26_fsp/tfq_1211_fsp_cobordism_intrinsic_sign.md)
+- file: [dag/derivations/26_fsp/tfq_1211_fsp_cobordism_intrinsic_sign.md](../../../../../../26_fsp/tfq_1211_fsp_cobordism_intrinsic_sign.md)
 - sha256 (`lf-normalised`): `610cd97dcd366da1a95d6811bc8484c47bf6485ea8525dc8f0481cc1a0a65e70`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1211
@@ -106,7 +106,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/evidence/lean_receipts/campaign_fsp-cobordism-intrinsic-sign_lean_replay.json`
 
-- file: [dag/derivations/evidence/lean_receipts/campaign_fsp-cobordism-intrinsic-sign_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_fsp-cobordism-intrinsic-sign_lean_replay.json)
+- file: [dag/derivations/evidence/lean_receipts/campaign_fsp-cobordism-intrinsic-sign_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_fsp-cobordism-intrinsic-sign_lean_replay.json)
 - sha256 (`lf-normalised`): `7e1a5f8db3cca1ab668bb4c88914d71f2f199cbf35be269cde266f749ee12fff`
 - cited in: node.source
 - counts toward the grade: yes

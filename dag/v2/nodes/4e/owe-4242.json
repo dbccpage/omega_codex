@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Resolved by DER-32242 (digital_acceptance). Recovered claim (low value): Planned acceptance count: in each full 512-vector sweep exactly 16 all-zero-residual pairs versus 128 pairs with both faces flat (stated as expected, later checked in S4) Read in dag/derivations/integration/omega_products_2026-11-13/S4_PROPOSAL.md (sha256 cd460c0b23c1), Checks and acceptance table. A check exists (code/rust/src/atpu/atpu_c5 tests; AtpuC5Circuit.lean) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Resolved by DER-32242 (digital_acceptance). Recovered claim (low value): Planned acceptance count: in each full 512-vector sweep exactly 16 all-zero-residual pairs versus 128 pairs with both faces flat (stated as expected, later checked in S4) Read in dag/derivations/integration/omega_products_2026-11-13/S4_PROPOSAL.md (sha256 cd460c0b23c1), Checks and acceptance table. A check exists (code/rust/atpu/atpu_c5 tests; AtpuC5Circuit.lean) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "3da2f19c7f78600d3664cc4ba040c4167d6399bfbb7ef749076e9971d3ac60da",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

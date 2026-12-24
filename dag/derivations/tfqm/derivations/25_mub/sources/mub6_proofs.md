@@ -294,7 +294,7 @@ FF^*-\Delta FF^*\Delta^*&FF^*+\Delta FF^*\Delta^*\end{pmatrix}
 
 The Lean matrix `fourierDitaMatrix` is this $H$ written out entry by entry.
 
-Lean: `fm/lean/Studies/MasterClassification.lean::fourierDitaMatrix_isCH6`.
+Lean: `fm/lean/Derivations/Studies/MasterClassification.lean::fourierDitaMatrix_isCH6`.
 
 ### 2.2 The two-phase affine (Karlsson) matrix
 
@@ -310,7 +310,7 @@ $(HH^*)_{(k,s),(k',s')}=\sum_m\omega^{(k-k')m}(\varphi_s)_m\overline{(\varphi_{s
 The inner sum is $2\delta_{ss'}$. When $s=s'$, $|(\varphi_s)_m|=1$ and the outer sum is
 $\sum_m\omega^{(k-k')m}=3\delta_{kk'}$. $\square$
 
-Lean: `fm/lean/Studies/MasterClassification.lean::karlssonMatrix_isCH6`.
+Lean: `fm/lean/Derivations/Studies/MasterClassification.lean::karlssonMatrix_isCH6`.
 
 ### 2.3 The Tao matrix
 
@@ -331,7 +331,7 @@ fifteen pairs, the six differences $e_{rj}-e_{r'j}$ take each residue modulo $3$
 (row $0$ against row $r$: each nonzero row contains each residue twice; the ten pairs of nonzero
 rows are checked from the table). So the sum is $2(1+\omega+\omega^2)=0$. $\square$
 
-Lean: `fm/lean/Studies/MasterClassification.lean::taoMatrix_isCH6`.
+Lean: `fm/lean/Derivations/Studies/MasterClassification.lean::taoMatrix_isCH6`.
 
 ### 2.4 A $\{1,-1,i\}$ matrix
 
@@ -352,7 +352,7 @@ satisfies $HH^*=6I$.
 $H_{rj}\overline{H_{r'j}}$ consist of $i$, $-i$, $1$, $1$, $-1$, $-1$ in some order (direct
 inspection of the table), so they sum to zero. $\square$
 
-Lean: `fm/lean/Studies/MasterClassification.lean::haagerupMatrix_isCH6`.
+Lean: `fm/lean/Derivations/Studies/MasterClassification.lean::haagerupMatrix_isCH6`.
 
 ### 2.5 The two-circulant family
 
@@ -381,7 +381,7 @@ Lean: `lean4/SzollosiTwoCirculant.lean::rawSix_gram`,
 `lean4/SzollosiTwoCirculant.lean::normalized_unitary`,
 `lean4/SzollosiTwoCirculant.lean::normalized_entry_modulus`,
 `lean4/SzollosiTwoCirculant.lean::parameter_covers_intersection`,
-`fm/lean/Studies/MasterClassification.lean::szollosiMatrix_isCH6` (the same block form with six free
+`fm/lean/Derivations/Studies/MasterClassification.lean::szollosiMatrix_isCH6` (the same block form with six free
 phases).
 
 ### 2.6 Dephasing and the corner split
@@ -400,8 +400,8 @@ $ad-bc-a+b+c-d$ in the entries $a=D_{11},b=D_{12},c=D_{21},d=D_{22}$; it is zero
 The Lean theorem attaches a family label to each case. The label is a name: no parametrization of
 either case by a known family is proved.
 
-Lean: `fm/lean/Studies/MasterClassification.lean::dephase_and_route_corner`,
-`fm/lean/Studies/MasterClassification.lean::corner_routing_classification`.
+Lean: `fm/lean/Derivations/Studies/MasterClassification.lean::dephase_and_route_corner`,
+`fm/lean/Derivations/Studies/MasterClassification.lean::corner_routing_classification`.
 
 ---
 

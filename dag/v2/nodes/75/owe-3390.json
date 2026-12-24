@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16468. Recovered claim (medium value): The identity complement square is a pushout (identity_complement_pushout). Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean (sha256 c19b44ebc34e), identity_complement_pushout. A check exists (woland/ConcreteHintDPO.lean:identity_complement_pushout) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16468. Recovered claim (medium value): The identity complement square is a pushout (identity_complement_pushout). Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean (sha256 c19b44ebc34e), identity_complement_pushout. A check exists (woland/ConcreteHintDPO.lean:identity_complement_pushout) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "8d2be899b9d6ed0a58c83d8e3f1efd446afa156b0dbdcbbcc4b37a344207dc67",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

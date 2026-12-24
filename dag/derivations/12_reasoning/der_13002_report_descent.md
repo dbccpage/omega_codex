@@ -17,8 +17,8 @@ descends through what was kept.
 | Piece | Where |
 |---|---|
 | Lean, 16 theorems, no imports | `fm/lean/ReportDescent.lean` |
-| Lean, 16 theorems, no imports | `fm/lean/WalkHolonomy.lean` |
-| Rust kernel (descent check, memory, exactness; checked `i128`, carrier and shape refusals) | `code/rust/src/spine/information/report_descent.rs` |
+| Lean, 16 theorems, no imports | `fm/lean/Math/Probability/WalkHolonomy.lean` |
+| Rust kernel (descent check, memory, exactness; checked `i128`, carrier and shape refusals) | `code/rust/math/information_theory/information/report_descent.rs` |
 | Rust tests (fixtures, 7,381 tables, source census) | `code/rust/checks/checks_g03/tests/test_report_descent.rs` |
 
 **Descent (DER-13002).** For `q : Fin n → K` and `a : Fin n → Int`,

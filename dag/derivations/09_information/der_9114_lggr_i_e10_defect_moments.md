@@ -17,7 +17,7 @@ The nine active declarations comprise those five source declarations, the Omega 
 
 ## Executable recovery and admission
 
-The [Rust kernel](../../../code/rust/src/spine/information/lggr_defect_moments.rs) exposes two-moment recovery of N/P separately from length-dependent recovery of the full partition. It rejects E greater than length, D outside [-E,E], and odd E+D or E-D before division. Signed values and checked arithmetic are retained. The Lean guard theorem states the nonnegative recovered counts, their sum E, their difference D and the guarded ZDR complement. The source admissibility theorem establishes these bounds and parity for every source list.
+The [Rust kernel](../../../code/rust/math/information_theory/information/lggr_defect_moments.rs) exposes two-moment recovery of N/P separately from length-dependent recovery of the full partition. It rejects E greater than length, D outside [-E,E], and odd E+D or E-D before division. Signed values and checked arithmetic are retained. The Lean guard theorem states the nonnegative recovered counts, their sum E, their difference D and the guarded ZDR complement. The source admissibility theorem establishes these bounds and parity for every source list.
 
 An independent enumeration of possible (N,P,Z) partitions checks all 822 integer packets for lengths zero through eight, E from zero through length plus one, and D from minus length minus two through length plus two. Tests also check machine extrema, empty inputs, positive/negative singletons, cancellation and duplicate occurrences. They explicitly distinguish equal E/D with differing lengths (ZDR can differ), equal E with opposite signs, and equal signed sum with different EGD counts.
 

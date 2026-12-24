@@ -30,17 +30,17 @@
         "status": "modified"
       },
       {
-        "path": "atlas/atlas.md",
+        "path": "atlas/documentation/claims_and_dag/atlas.md",
         "sha": "ed0d289c638d4e63846c4cdb994c87d3f84d62c4",
         "status": "modified"
       },
       {
-        "path": "atlas/atlas_change_log.md",
+        "path": "atlas/documentation/claims_and_dag/atlas_change_log.md",
         "sha": "51e5b759c191575ee1b20daf176a964e5422631d",
         "status": "modified"
       },
       {
-        "path": "atlas/atlas_claim_ledger.md",
+        "path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
         "sha": "08277dc9fb7ffd780212e2184840655077f34773",
         "status": "modified"
       },
@@ -75,12 +75,12 @@
         "status": "modified"
       },
       {
-        "path": "code/rust/src/spine/information.rs",
+        "path": "code/rust/math/information_theory/information.rs",
         "sha": "c800c6336c1b838072f26576b7cc67128e5ac343",
         "status": "modified"
       },
       {
-        "path": "code/rust/src/spine/information/lggr_local_quotient.rs",
+        "path": "code/rust/math/information_theory/information/lggr_local_quotient.rs",
         "sha": "89e8bcd31b4dc27891714b53e51fd7d715493704",
         "status": "added"
       },
@@ -180,12 +180,12 @@
         "status": "modified"
       },
       {
-        "path": "docs/gated_execution_receipts/test_lggr_local_quotient.json",
+        "path": "../../../../integration/verification/evidence/gated_execution_receipts/test_lggr_local_quotient.json",
         "sha": "5eb9e59d63e0718c56b0d0a73dc02c650abe10b1",
         "status": "added"
       },
       {
-        "path": "docs/lean_receipt_modules.json",
+        "path": "../../../../integration/verification/lean_receipt_modules.json",
         "sha": "8c5f031219c3b435ab634cfa7ee5e0f94749687e",
         "status": "modified"
       },
@@ -200,17 +200,17 @@
         "status": "added"
       },
       {
-        "path": "research/products/2026-11-13_omega_products/s4/review/e4_integration/README.md",
+        "path": "../../../../integration/omega_products_2026-11-13/s4/review/e4_integration/README.md",
         "sha": "a84b161cd7981f237cd4533db219e3c7fe5dd834",
         "status": "added"
       },
       {
-        "path": "research/products/2026-11-13_omega_products/s4/review/e4_integration/circuit_lean_receipt.json",
+        "path": "../../../../integration/omega_products_2026-11-13/s4/review/e4_integration/circuit_lean_receipt.json",
         "sha": "a452328dfc6512d0c52aed7e45cef16cf273986c",
         "status": "added"
       },
       {
-        "path": "research/products/2026-11-13_omega_products/s4/review/e4_integration/s3_regression_lean_receipt.json",
+        "path": "../../../../integration/omega_products_2026-11-13/s4/review/e4_integration/s3_regression_lean_receipt.json",
         "sha": "92dc97ada83ec124c501d44b6729aacf3426408e",
         "status": "added"
       }
@@ -224,21 +224,21 @@
         "match": true
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+        "path": "atlas/ANA-090-LGGR-I/lean4/02_delta_partition.lean",
         "expected": "46cb89b84053de3048ac1083ec186732d00d30029ece2dac2fa85e1bdc44ca18",
         "mode": "raw",
         "sha256": "46cb89b84053de3048ac1083ec186732d00d30029ece2dac2fa85e1bdc44ca18",
         "match": true
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.md",
         "expected": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
         "mode": "raw",
         "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
         "match": true
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels_claim_ledger.md",
         "expected": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
         "mode": "raw",
         "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
@@ -252,28 +252,28 @@
         "match": true
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
+        "path": "atlas/ANA-090-LGGR-I/lean4/07_dashboard_insufficiency.lean",
         "expected": "a27218d2d7bde525a21f8665c9c1d8d5083a0bf744f6717bf76fc46b9d42cbfe",
         "mode": "raw",
         "sha256": "a27218d2d7bde525a21f8665c9c1d8d5083a0bf744f6717bf76fc46b9d42cbfe",
         "match": true
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
+        "path": "atlas/ANA-090-LGGR-I/lean4/12_signed_defect_balance.lean",
         "expected": "9896afe762875a3b3a129f3cc72a46fa2f3bdb3409a09e713f8762363b515a0a",
         "mode": "raw",
         "sha256": "9896afe762875a3b3a129f3cc72a46fa2f3bdb3409a09e713f8762363b515a0a",
         "match": true
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/08_primitive_difference_bridge.lean",
+        "path": "atlas/ANA-090-LGGR-I/lean4/08_primitive_difference_bridge.lean",
         "expected": "df956ccb2c60c954829d5a3ecc8d859fbe5ba7f8770b11e4d3492c6d1edee061",
         "mode": "raw",
         "sha256": "df956ccb2c60c954829d5a3ecc8d859fbe5ba7f8770b11e4d3492c6d1edee061",
         "match": true
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean",
+        "path": "atlas/ANA-090-LGGR-I/lean4/primitive_difference.lean",
         "expected": "76d9f9dc1ddd85ad293f026dbb7f0bc3437e169c2d37bee69ea8ba727926bb69",
         "mode": "raw",
         "sha256": "76d9f9dc1ddd85ad293f026dbb7f0bc3437e169c2d37bee69ea8ba727926bb69",
@@ -301,7 +301,7 @@
         "match": true
       },
       {
-        "path": "code/rust/src/spine/information/lggr_cancellation.rs",
+        "path": "code/rust/math/information_theory/information/lggr_cancellation.rs",
         "expected": "9abb8b58c8cadce6746077899599bfe4271b5a9e6e8493ab28f3dd84e95f241c",
         "mode": "lf",
         "sha256": "9abb8b58c8cadce6746077899599bfe4271b5a9e6e8493ab28f3dd84e95f241c",
@@ -322,7 +322,7 @@
         "match": true
       },
       {
-        "path": "code/rust/src/spine/distinction.rs",
+        "path": "code/rust/math/information_theory/distinction.rs",
         "expected": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
         "mode": "lf",
         "sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
@@ -331,7 +331,7 @@
     ]
   },
   "execution_receipt": {
-    "path": "docs/gated_execution_receipts/test_lggr_local_quotient.json",
+    "path": "../../../../integration/verification/evidence/gated_execution_receipts/test_lggr_local_quotient.json",
     "commit": "c991fbe3ec8418be4df364860ec028a941caa350",
     "commit_is_ancestor_of_pr_head": true,
     "all_bound_hashes_match": true
@@ -374,7 +374,7 @@
         "tests_passed": 4,
         "false_variants_rejected": 9,
         "original_compiles": true,
-        "receipt": "docs/gated_execution_receipts/test_lggr_local_quotient.json",
+        "receipt": "../../../../integration/verification/evidence/gated_execution_receipts/test_lggr_local_quotient.json",
         "commit": "c991fbe3ec8418be4df364860ec028a941caa350"
       },
       "lake_build": {

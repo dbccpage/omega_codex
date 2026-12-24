@@ -140,7 +140,7 @@ The state-coordinate, reachability and cone proof is now checked in Lean:
 
 - [TensorCoordinates](../../../lean4/TensorCoordinates.lean): the constructed,
   unique tomography equivalence and product-process calibration.
-- [TensorSchmidt](../../../lean4/TensorSchmidt.lean): complete orthonormal
+- [TensorSchmidt](../../../../../fm/lean/Math/Tensor/TensorSchmidt.lean): complete orthonormal
   Schmidt bases, with nonzero images normalized and the remaining basis vectors
   supplied by orthonormal extension. Zero coefficients are handled explicitly.
 - [TensorReachability](../../../lean4/TensorReachability.lean): rectangular

@@ -32,7 +32,7 @@ Instantiate the transport for a nontrivial extensional property of encoded progr
 
 ## Source status
 
-atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record AUTHF-25 claims OPEN; audited status OPEN
+atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record AUTHF-25 claims OPEN; audited status OPEN
 
 ## Review
 
@@ -42,23 +42,23 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Documents and data: `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/README.md`
+### Documents and data: `atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/README.md`
 
-- file: [atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/README.md](../../../../../../atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/README.md)
+- file: [atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/README.md](../../../../../../../../atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/README.md)
 - sha256 (`lf-normalised`): `bee9b788be86ffc01647ed94d7259d5e7d8767fd9633064488101a952ecf6793`
 - cited in: node.source
 - counts toward the grade: yes
 
-### Documents and data: `atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md`
+### Documents and data: `atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md`
 
-- file: [atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md](../../../../../../atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md)
+- file: [atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md](../../../../../../../../atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md)
 - sha256 (`lf-normalised`): `50b2673ad6e6ce3e8f3cba55fbcc848fac64db21600db6e8d1a9e63e96b7f915`
 - cited in: node.source
 - counts toward the grade: yes
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1363_authf_rice_godel_open.md`
 
-- file: [dag/derivations/29_computation/tfq_1363_authf_rice_godel_open.md](../../../../../../dag/derivations/29_computation/tfq_1363_authf_rice_godel_open.md)
+- file: [dag/derivations/29_computation/tfq_1363_authf_rice_godel_open.md](../../../../../../29_computation/tfq_1363_authf_rice_godel_open.md)
 - sha256 (`lf-normalised`): `e3b29285228e98a77a0a6e36ad878463215a405b072cdba5cbd209bf07112194`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1363

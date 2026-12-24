@@ -140,7 +140,7 @@ def test_papers_and_forbidden_words():
 
 
 def test_source_copies_are_byte_identical_to_the_recorded_digests():
-    prov = json.loads((ROOT / 'atlas/PROVENANCE.json').read_text(encoding='utf-8'))
+    prov = json.loads((ROOT / 'atlas/documentation/claims_and_dag/PROVENANCE.json').read_text(encoding='utf-8'))
     entries = {entry['in_repo_path']: entry for entry in prov['restored_sources']['files']}
     for path in (LEDGER, NOTE):
         entry = entries[path.relative_to(ROOT).as_posix()]

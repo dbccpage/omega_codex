@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Record-reading lift counts 64/3/2 and 262144/5/16 Read in dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md (sha256 9ec900b4a7ec), REFERENCE. A check exists (code/rust/src/checks/checks_g07/src/check_record_reading_lift.rs (artifact of OWE-04, values unstated)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): Record-reading lift counts 64/3/2 and 262144/5/16 Read in dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md (sha256 9ec900b4a7ec), REFERENCE. A check exists (code/rust/checks/checks_g07/check_record_reading_lift.rs (artifact of OWE-04, values unstated)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "4c2f8df7ffe19d4060a4d55092952513aa67959f686dc42ef83ff38c14685a56",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

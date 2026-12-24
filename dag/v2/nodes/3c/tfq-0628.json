@@ -60,7 +60,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp_genesis_bridges/source25_transport.rs",
+      "path": "code/rust/wdp/genesis_bridges/source25_transport.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -86,7 +86,7 @@
     "parents": [
       "TFQ-0627"
     ],
-    "primary_rust_module": "code/rust/src/wdp_genesis_bridges/source25_transport.rs",
+    "primary_rust_module": "code/rust/wdp/genesis_bridges/source25_transport.rs",
     "stage": "06_wdp",
     "uuid": "5216f7ee-72b7-5a8b-a00b-db99a5efb672"
   },

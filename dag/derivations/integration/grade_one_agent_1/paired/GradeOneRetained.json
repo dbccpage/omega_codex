@@ -7,12 +7,12 @@
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Inertia.lean": "cc8cc00c5d4ea3f73b980f0136ebd6c91b8d0412a0006630b8c4847d4946b81e",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/HigherStructure.lean": "66bbf9fd8bb76c53b60c3cfc8a7c9413fc887eb0c3bee311e165a968087bb70a",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/InterpreterBoundary.lean": "d1f26cc4b3765e06b22bfca6fa643e36c1ce0b2dd9055f9c089d99f7fdc3e706",
-    "fm/lean/CognitiveWarfare/Source/Institution.lean": "a69a8eb9caa12a5426d9c1c824d352c1d2c5f663d166cb1bd9796c31fe45f291",
+    "fm/lean/Aleph/0.3.5.6.0.SourceInstitution.lean": "a69a8eb9caa12a5426d9c1c824d352c1d2c5f663d166cb1bd9796c31fe45f291",
     "fm/lean/AutoP/AutoPFinite/Semantics.lean": "60db99dd5b7f3e1ee02d8e0c8d2da3f8276aada1c4c33542de2286651b91c961",
     "fm/lean/AutoP/AutoPFinite/Boundary.lean": "71dcb619a7987f2a184b572f87045060b7a62d6fb0f77a235d37c82a25f66c17"
   },
   "import_closure": {
-    "fm/lean/CognitiveWarfare/Source/Institution.lean": "a69a8eb9caa12a5426d9c1c824d352c1d2c5f663d166cb1bd9796c31fe45f291",
+    "fm/lean/Aleph/0.3.5.6.0.SourceInstitution.lean": "a69a8eb9caa12a5426d9c1c824d352c1d2c5f663d166cb1bd9796c31fe45f291",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Basic.lean": "bcd7c7f9bbc6a0786fcdc504a6d8efce2dc1bafe0eaac44767dd2ef16a80c019",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Bridge.lean": "3519b757605bf025fcf513c0970de4fe9eb5b16c4977f574254ff0924c482055",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Completion.lean": "56a1f32d09e2ea03d5c8a275c29107c250e6617537e92b052b0a98152124b0bc",

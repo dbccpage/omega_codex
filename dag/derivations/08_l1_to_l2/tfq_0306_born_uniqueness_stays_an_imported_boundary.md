@@ -35,10 +35,10 @@ In accordance with strict constructive principles:
 ### Lean 4 Theorems
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_to_l2_and_cross_fragment_route_composition`](../../../lean4/DerivationDagQMClosure.lean)
 - [`lean4/quantum_mechanics/FiniteQM.lean`](../../../lean4/FiniteQM.lean)
-- [`lean4/quantum_mechanics/H013BornPairingBoundary.lean::born_nonuniqueness_open`](../../../lean4/BornPairingBoundary.lean)
-- [`lean4/quantum_mechanics/H013BornPairingBoundary.lean::pairing_exists`](../../../lean4/BornPairingBoundary.lean)
-- [`lean4/quantum_mechanics/H013BornPairingBoundary.lean::quartic_rival`](../../../lean4/BornPairingBoundary.lean)
-- [`lean4/quantum_mechanics/H013BornPairingBoundary.lean::uniqueness_not_discharged`](../../../lean4/BornPairingBoundary.lean)
+- [`lean4/quantum_mechanics/H013BornPairingBoundary.lean::born_nonuniqueness_open`](../../../fm/lean/Sciences/Physics/Quantum/BornPairingBoundary.lean)
+- [`lean4/quantum_mechanics/H013BornPairingBoundary.lean::pairing_exists`](../../../fm/lean/Sciences/Physics/Quantum/BornPairingBoundary.lean)
+- [`lean4/quantum_mechanics/H013BornPairingBoundary.lean::quartic_rival`](../../../fm/lean/Sciences/Physics/Quantum/BornPairingBoundary.lean)
+- [`lean4/quantum_mechanics/H013BornPairingBoundary.lean::uniqueness_not_discharged`](../../../fm/lean/Sciences/Physics/Quantum/BornPairingBoundary.lean)
 - [`lean4/quantum_mechanics/H017Finish.lean::two_label_host_not_gleason_dimension`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/HilbertWalkGleasonFinish.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)

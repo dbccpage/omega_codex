@@ -26,7 +26,7 @@ lean_theorems:
   - "import7_unforced"
   - "import8_unforced"
   - "quantum_reconstruction_boundary"
-rust_oracle: "code/rust/src/wdp/chapters/ch18_quantum_audit.rs"
+rust_oracle: "code/rust/wdp/chapters/ch18_quantum_audit.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -91,7 +91,7 @@ All declarations in `WitnessedDifference.QuantumImports` are compiled under Lean
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/chapters/ch18_quantum_audit.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

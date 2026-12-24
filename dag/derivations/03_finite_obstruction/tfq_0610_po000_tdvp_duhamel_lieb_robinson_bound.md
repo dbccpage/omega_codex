@@ -15,7 +15,7 @@ lean_module: "ProjectionObstruction.CAQD.Duhamel"
 lean_theorems:
   - "ProjectionObstruction.CAQD.duhamel_observable_bound"
   - "ProjectionObstruction.CAQD.single_step_holder_bound"
-rust_oracle: "code/rust/src/po/core_types.rs"
+rust_oracle: "code/rust/po/core_types.rs"
 test_tiers:
   unit: "code/rust/tests/port/po/unit.rs"
   integration: "code/rust/tests/port/po/integration.rs"

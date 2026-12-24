@@ -50,7 +50,7 @@ In accordance with strict constructive principles:
   - `CubicReflexivityCount.fourCountBelowCube`
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- `code/rust/src/wdp/lib.rs`:
+- `code/rust/wdp/lib.rs`:
   - `to_homology_carrier`
 
   - `KitaevSweetSpotChain`
@@ -72,6 +72,6 @@ In accordance with strict constructive principles:
 - **Atlas Lineage**: `F001.S000`
 - **Primary Source Paths**:
   - `lean4/MajoranaEvaluatorControls.lean`
-  - `code/rust/src/wdp/lib.rs`
+  - `code/rust/wdp/lib.rs`
   - `code/python/src/majorana/majorana_evaluator.py`
   - `dag/derivations/22_implementation_sibling/checks/tfq-0184.py`

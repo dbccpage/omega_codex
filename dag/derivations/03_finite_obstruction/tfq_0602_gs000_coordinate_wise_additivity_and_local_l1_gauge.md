@@ -16,7 +16,7 @@ lean_module: "ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1"
 lean_theorems:
   - "ProjectionObstruction.GaugeRigidity.ce1_quadratic_not_l1_scalar"
   - "ProjectionObstruction.GaugeRigidity.edge_uniformity_collapses_two_edge_l1"
-rust_oracle: "code/rust/src/gauge_selection/gs000_coord_additivity.rs"
+rust_oracle: "code/rust/sciences/physics/quantum_physics/foundations/gauge_selection/gs000_coord_additivity.rs"
 test_tiers:
   unit: "code/rust/tests/port/po/unit.rs"
   integration: "code/rust/tests/port/po/integration.rs"
@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `03_finite_obstruction` | **Status**: `PROVED_LEAN`  
 > **UUID**: `b9f5ba54-4a1d-52bf-a260-712d2c695240`  
 > **Parent Derivation(s)**: TFQ-0601  
-> **Lean 4 Correspondence**: `ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1` (`lean4/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean`)  
+> **Lean 4 Correspondence**: `ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1` (`../../../fm/lean/Math/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean`)  
 > **Python Mechanization**: `code/python/src/gauge_selection/gs000_coord_additivity.py` (`verify_coordinate_additivity_axioms`)  
 
 ---
@@ -61,7 +61,7 @@ Derive the unique selection of the local l1 gauge norm under coordinate additivi
 
 ### 2.1 Lean 4 Module
 - **Module**: `ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1`
-- **Source File**: `lean4/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean`
+- **Source File**: `../../../fm/lean/Math/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `ProjectionObstruction.GaugeRigidity.ce1_quadratic_not_l1_scalar`

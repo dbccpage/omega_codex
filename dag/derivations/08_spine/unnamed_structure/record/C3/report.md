@@ -30,11 +30,11 @@ DER-401 bounds three comparison classes. Its example at the next universe level 
 
 ## Existing work
 
-The audits are per theorem in [HOST_CENSUS.md](HOST_CENSUS.md). They use Omega
+The audits are per theorem in [HOST_CENSUS.md](host_census.md). They use Omega
 Codex at `0fe1da579f0bb67baf650fe6ee79447f995c61bc` and C2 at `58951621`.
 Genesis already has `Apartness.indist_equivalence` and its insufficiency
 countermodels. That logical step is reused as a comparison. The tight bridge
 to C2 and the restriction of forcing and uniqueness are the additions here.
 The archive and the integration registry were treated as read-only.
 
-The [review statement mutations](../C6/REVIEW_MUTANTS.md) cover the additional theorems in this slice.
+The [review statement mutations](../C6/review_mutants.md) cover the additional theorems in this slice.

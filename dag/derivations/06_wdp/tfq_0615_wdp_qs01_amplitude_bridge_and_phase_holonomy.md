@@ -18,7 +18,7 @@ lean_theorems:
   - "WitnessedDifference.AmplitudeBridge.phaseU_no_square_root"
   - "WitnessedDifference.AmplitudeBridge.no_rational_exponentiation"
   - "WitnessedDifference.AmplitudeBridge.exponentiation_obstruction"
-rust_oracle: "code/rust/src/wdp_quantum_supplements/amplitude_bridge.rs"
+rust_oracle: "code/rust/sciences/physics/quantum_physics/supplements/amplitude_bridge.rs"
 test_tiers:
   unit: "code/rust/tests/port/quantum_supplements.rs"
   integration: "code/rust/tests/port/quantum_supplements.rs"
@@ -32,7 +32,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `8a64920f-630b-5e6f-9fdd-aff9e89895af`  
 > **Parent Derivation(s)**: TFQ-0590  
-> **Lean 4 Correspondence**: `WitnessedDifference.AmplitudeBridge` (`fm/lean/AmplitudeBridge.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.AmplitudeBridge` (`fm/lean/Sciences/Physics/Quantum/AmplitudeBridge.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/quantum_supplements/amplitude_bridge.py`  
 
 ---
@@ -63,7 +63,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.AmplitudeBridge`
-- **Source File**: `fm/lean/AmplitudeBridge.lean`
+- **Source File**: `fm/lean/Sciences/Physics/Quantum/AmplitudeBridge.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.AmplitudeBridge.holonomy_gauge_invariant`

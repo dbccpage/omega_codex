@@ -53,7 +53,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/tfq_2608_comp_polynomial_presentation_invariance.md`
 
-- file: [dag/derivations/29_computation/tfq_2608_comp_polynomial_presentation_invariance.md](../../../../../../dag/derivations/29_computation/tfq_2608_comp_polynomial_presentation_invariance.md)
+- file: [dag/derivations/29_computation/tfq_2608_comp_polynomial_presentation_invariance.md](../../../../../../29_computation/tfq_2608_comp_polynomial_presentation_invariance.md)
 - sha256 (`lf-normalised`): `1276235090f77833dd10f0a89b45d5892713a43f66b23309f4a05a25cbe45851`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-2608

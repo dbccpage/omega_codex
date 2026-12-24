@@ -33,7 +33,7 @@ In accordance with strict constructive principles:
 - `missing obligation: no Lean statement of the ascent triad; candidateLiftCondition is recorded under TFQ-0534`
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- `education/3_minimal_symbol_systems/code/rust/src/obstruction_detector.rs::CandidateLift` (private upstream source, not in this repository)
+- `../../../../../atlas/ANA-000-ONE-ALEPH/code/rust/src/obstruction_detector.rs::CandidateLift` (private upstream source, not in this repository)
 
 ---
 

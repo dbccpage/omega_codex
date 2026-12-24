@@ -1,0 +1,100 @@
+schema	relation	kind	exact_count_visible_to_arlo_ro	reltuples_estimate	total_bytes	note	evidence_class	observed_at	source
+codex_derivations	artifact_type_catalog	r	18	18	32768		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_derivations	category_catalog	r	45	45	73728		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_derivations	dag_claim_object	r	4802	4802	25993216		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_derivations	dag_morphism	r	11231	11231	6701056		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_derivations	derivation_binary_meta	r	120	120	81920		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_derivations	derivation_claim_morphism	r	10854	10854	2465792		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_derivations	derivation_embedding	r	0	0	139264		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_derivations	derivation_object	r	11416	11416	33849344		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_derivations	derivation_section	r	63123	63123	328515584		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_derivations	derivation_text_body	r	11296	11296	354377728		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_derivations	embedding_model_catalog	r	1	1	32768		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_derivations	morphism_kind_catalog	r	10	10	32768		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_derivations	naming_status_catalog	r	4	4	32768		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_derivations	object_relocation_morphism	r	1308	1308	737280		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_derivations	section_kind_catalog	r	7	7	32768		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	receipt	p	0	-1	0		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	alembic_version	r	1	-1	24576		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	artifact	r	15133	15133	7798784		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	atlas_document	r	55	55	81920		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	bucket_catalog	r	10	-1	32768		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	dag_edge	r	11233	11231	3145728		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	dag_node	r	4802	4802	458752		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	edge_kind_catalog	r	9	-1	32768		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	node_bucket	r	4802	4802	1015808		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	node_code	r	4802	4802	1089536		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	node_embedding	r	4802	4802	10002432		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	node_obligation	r	1409	1409	540672		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	node_presence	r	4802	4802	1007616		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	node_readiness	r	4803	4802	1171456		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	node_source_bucket	r	4802	4802	1032192		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	node_source_layer	r	4802	4802	1081344		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	node_stage	r	4802	4802	1089536		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	node_statement	r	5366	5366	16285696		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	node_status_detail	r	4803	4802	1097728		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	node_term_link	r	5261	5261	1679360		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	node_title	r	4802	4802	1400832		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	proof_anchor	r	37027	37027	16449536		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	readiness_color_catalog	r	4	-1	32768		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	receipt_2026_10	r	0	-1	24576		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	receipt_2026_11	r	0	-1	24576		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	receipt_2026_12	r	0	-1	24576		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	receipt_2027_01	r	0	-1	24576		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	receipt_default	r	0	-1	24576		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	receipt_status_catalog	r	4	-1	32768		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	snapshot_rev	r	9	-1	49152		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	source_bucket_catalog	r	3	-1	32768		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	stage_catalog	r	15	-1	32768		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	status_detail_catalog	r	13	-1	32768		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	term	r	120	120	73728		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	term_definer	r	120	120	98304		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	tool_kind_catalog	r	6	-1	32768		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	v_artifact_receipt_freshness	v		-1	0		observed_live_catalog_view_no_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	v_corpus_parity_summary	v		-1	0		observed_live_catalog_view_no_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	v_kwik_node_knowledge	v		-1	0		observed_live_catalog_view_no_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	v_kwio_llm_gap_queue	v		-1	0		observed_live_catalog_view_no_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	v_kwio_node_obligations	v		-1	0		observed_live_catalog_view_no_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+codex_studio	v_long_rectangle_live	v		-1	0		observed_live_catalog_view_no_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+eschaton_lean	claim_binding	r	2017	2017	2293760		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+eschaton_lean	decl	r	4118393	4116675	2667372544		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+eschaton_lean	disposition	r	195860	195860	112967680		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+eschaton_lean	feed	r	3	3	40960		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+eschaton_lean	graph_feed	r	2	-1	32768		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+eschaton_lean	import_edge	r	433893	433893	181510144		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+eschaton_lean	kernel_record	r	0	-1	16384		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+eschaton_lean	retrieval_sample	r	851	851	1818624		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+eschaton_lean	source	r	199671	199661	98992128		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+omega_library	embed_claim	r	0	0	1957888		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+omega_library	embed_job	r	0	0	40665088		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+omega_library	embedding	r	533751	507576	1110794240		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+omega_library	model	r	1	-1	49152		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+omega_library	neighbor	r	0	-1	16384		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+omega_library	span	r	547378	547378	192593920		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+omega_library	text_body	r	533751	534193	1377992704		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+omega_library	work	r	11493	11493	6971392		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+omega_library	work_name	r	23842	22794	4554752		observed_live_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+omega_library	v_card	v		-1	0		observed_live_catalog_view_no_exact_count	2026-12-24T11:01Z	arlo_ro read-only session; DB_LIVE_INSPECTION.md
+omega_memory	artifact_locators	r	404690	404602	282337280	exact after BYPASSRLS 2026-12-24T11:16Z	observed_live_exact_count	2026-12-24T11:16Z	arlo_ro BYPASSRLS session; DB_LIVE_INSPECTION.md
+omega_memory	claim_sections	r	136750	136664	240902144	exact after BYPASSRLS 2026-12-24T11:16Z	observed_live_exact_count	2026-12-24T11:16Z	arlo_ro BYPASSRLS session; DB_LIVE_INSPECTION.md
+omega_memory	claim_subjects	r	321941	321941	98361344	exact after BYPASSRLS 2026-12-24T11:16Z	observed_live_exact_count	2026-12-24T11:16Z	arlo_ro BYPASSRLS session; DB_LIVE_INSPECTION.md
+omega_memory	claim_version_terms	r	152569	152569	62038016	exact after BYPASSRLS 2026-12-24T11:16Z	observed_live_exact_count	2026-12-24T11:16Z	arlo_ro BYPASSRLS session; DB_LIVE_INSPECTION.md
+omega_memory	claim_versions	r	139258	139323	1606508544	exact after BYPASSRLS 2026-12-24T11:16Z	observed_live_exact_count	2026-12-24T11:16Z	arlo_ro BYPASSRLS session; DB_LIVE_INSPECTION.md
+omega_memory	dag_receipt_blobs	r	2193	2193	5234688	exact after BYPASSRLS 2026-12-24T11:16Z	observed_live_exact_count	2026-12-24T11:16Z	arlo_ro BYPASSRLS session; DB_LIVE_INSPECTION.md
+omega_memory	dag_receipt_refs	r	31985	30792	16629760	exact after BYPASSRLS 2026-12-24T11:16Z	observed_live_exact_count	2026-12-24T11:16Z	arlo_ro BYPASSRLS session; DB_LIVE_INSPECTION.md
+omega_memory	edge_terms_docs	r	0	-1	16384	exact after BYPASSRLS 2026-12-24T11:16Z	observed_live_exact_count	2026-12-24T11:16Z	arlo_ro BYPASSRLS session; DB_LIVE_INSPECTION.md
+omega_memory	edge_transitions	r	314468	292403	230219776	exact after BYPASSRLS 2026-12-24T11:16Z	observed_live_exact_count	2026-12-24T11:16Z	arlo_ro BYPASSRLS session; DB_LIVE_INSPECTION.md
+omega_memory	evidence_links	r	159764	159764	57409536	exact after BYPASSRLS 2026-12-24T11:16Z	observed_live_exact_count	2026-12-24T11:16Z	arlo_ro BYPASSRLS session; DB_LIVE_INSPECTION.md
+omega_memory	gate_receipts	r	0	-1	16384	exact after BYPASSRLS 2026-12-24T11:16Z	observed_live_exact_count	2026-12-24T11:16Z	arlo_ro BYPASSRLS session; DB_LIVE_INSPECTION.md
+omega_memory	git_dag_sync_manifests	r	28	-1	81920	exact after BYPASSRLS 2026-12-24T11:16Z	observed_live_exact_count	2026-12-24T11:16Z	arlo_ro BYPASSRLS session; DB_LIVE_INSPECTION.md
+omega_memory	inference_steps	r	193720	193720	90980352	exact after BYPASSRLS 2026-12-24T11:16Z	observed_live_exact_count	2026-12-24T11:16Z	arlo_ro BYPASSRLS session; DB_LIVE_INSPECTION.md
+omega_memory	motivation_links	r	82221	82221	36372480	exact after BYPASSRLS 2026-12-24T11:16Z	observed_live_exact_count	2026-12-24T11:16Z	arlo_ro BYPASSRLS session; DB_LIVE_INSPECTION.md
+omega_memory	neighbor_edge	r	0	-1	24576	exact after BYPASSRLS 2026-12-24T11:16Z	observed_live_exact_count	2026-12-24T11:16Z	arlo_ro BYPASSRLS session; DB_LIVE_INSPECTION.md
+omega_memory	research_notes	r	0	-1	16384	exact after BYPASSRLS 2026-12-24T11:16Z	observed_live_exact_count	2026-12-24T11:16Z	arlo_ro BYPASSRLS session; DB_LIVE_INSPECTION.md
+omega_memory	retrieval_chunks	r	212032	210073	747823104	exact after BYPASSRLS 2026-12-24T11:16Z	observed_live_exact_count	2026-12-24T11:16Z	arlo_ro BYPASSRLS session; DB_LIVE_INSPECTION.md
+omega_memory	snapshots	r	29	18	73728	exact after BYPASSRLS 2026-12-24T11:16Z	observed_live_exact_count	2026-12-24T11:16Z	arlo_ro BYPASSRLS session; DB_LIVE_INSPECTION.md
+omega_memory	step_premises	r	243478	243478	129540096	exact after BYPASSRLS 2026-12-24T11:16Z	observed_live_exact_count	2026-12-24T11:16Z	arlo_ro BYPASSRLS session; DB_LIVE_INSPECTION.md
+omega_memory	storage_objects	r	0	-1	24576	exact after BYPASSRLS 2026-12-24T11:16Z	observed_live_exact_count	2026-12-24T11:16Z	arlo_ro BYPASSRLS session; DB_LIVE_INSPECTION.md
+omega_memory	subject_systems	r	7	-1	32768	exact after BYPASSRLS 2026-12-24T11:16Z	observed_live_exact_count	2026-12-24T11:16Z	arlo_ro BYPASSRLS session; DB_LIVE_INSPECTION.md
+omega_memory	term_versions	r	3480	3480	5595136	exact after BYPASSRLS 2026-12-24T11:16Z	observed_live_exact_count	2026-12-24T11:16Z	arlo_ro BYPASSRLS session; DB_LIVE_INSPECTION.md
+omega_memory	verification_runs	r	61323	57003	34095104	exact after BYPASSRLS 2026-12-24T11:16Z	observed_live_exact_count	2026-12-24T11:16Z	arlo_ro BYPASSRLS session; DB_LIVE_INSPECTION.md

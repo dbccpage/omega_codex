@@ -1,7 +1,7 @@
 # The beginning as one occurrence with unglued ends
 
 Module: `fm/lean/WitnessedDifference/Beginning.lean`, DAG node DER-333.
-Receipt: `dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_beginning_verification.json` (35 theorems; 27 use no axiom, 7 use
+Receipt: `dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_beginning_verification.json` (35 theorems; 27 use no axiom, 7 use
 `Quot.sound` only, 1 uses `propext` and `Quot.sound`). `Quot.sound` is used by the quotient
 of ends by gluing (`ofEnds_injective`), by function extensionality in the uniqueness half of
 `oneOcc_initial`, and by the statements of DER-102 that later ones call (`d2_initial`,
@@ -13,13 +13,13 @@ Mutations: `code/rust/checks/checks_g07/tests/test_beginning_mutations.rs` (45 s
 compile; every one of the 35 statements has at least one, each mutated statement is also
 refuted inside the mutant by a named counterexample, and a witness that uses a placeholder
 is rejected).
-Finite check: `code/rust/checks/checks_g06/src/bin/check_beginning.rs`, label FINITE_COMPUTATION, with
+Finite check: `code/rust/checks/checks_g06/bin/check_beginning.rs`, label FINITE_COMPUTATION, with
 `code/rust/checks/checks_g06/tests/test_check_beginning.rs`. It enumerates quivers, maps of places, pointed relations
 and counts on small carriers in Rust, independently of Lean.
 
 Source: `lean4/Handoffs/CosmosBeginning/CosmosBeginningChecks.lean`, the check file of the note
-`dag/derivations/01_pregenesis/der_333/beginning_record/FIRST_50_STEPS.md` (2026-11-11). The slice was proposed in
-`dag/derivations/01_pregenesis/der_333/beginning_record/SLICE_PROPOSAL.md` and agreed as proposed on 2026-11-11. No
+`dag/derivations/01_pregenesis/der_333_beginning_record_first_50_steps.md` (2026-11-11). The slice was proposed in
+`dag/derivations/01_pregenesis/der_333_beginning_record_slice_proposal.md` and agreed as proposed on 2026-11-11. No
 legacy Lean is reconstructed in this node.
 
 ## What the node says
@@ -168,5 +168,5 @@ in the check file, each a control on a hypothesis or on a one-sided statement:
   the registered no-return law for a strictly increasing measure. `step_oneway` restates
   its content for a bare `Nat` count so that `step_carries_beginning` can be stated; no
   edge from DER-18 is drawn because nothing of DER-18 is imported.
-- The note `dag/derivations/01_pregenesis/der_333/beginning_record/FIRST_50_STEPS.md` orders 50 steps after this node
+- The note `dag/derivations/01_pregenesis/der_333_beginning_record_first_50_steps.md` orders 50 steps after this node
   and cites existing nodes for them. That order is the note's reading and adds no DAG edge.

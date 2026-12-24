@@ -25,7 +25,7 @@ lean_theorems:
   - "pairToFin3_kernel_iff"
   - "pairToFin3_intertwines_swap3_and_offer12"
   - "pairToFin3Dual_intertwines_swap3"
-rust_oracle: "code/rust/src/wdp/genesis_and_sn.rs"
+rust_oracle: "code/rust/wdp/genesis_and_sn.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/modules.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -44,7 +44,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Counterexamples / Excluded Scope** Because `pairToFin3` quotients a product `Bool x Bool` (`|Bool x Bool| = 4 -> 3`), it does not discharge single-copy carrier growth beyond 2 without product formation (`OWE-06`), and collapses either the diagonal or off-diagonal orbit into `0`.
 
-- **Lean / Rust / Receipt Pointers** [TorsorAndOperations Lean](../../../fm/lean/AnomalonCosmos/TorsorAndOperations.lean) · [Lean receipt](evidence/lean_receipts/torsor_and_operations_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
+- **Lean / Rust / Receipt Pointers** [TorsorAndOperations Lean](../../../fm/lean/AnomalonCosmos/TorsorAndOperations.lean) · [Lean receipt](evidence_lean_receipts_torsor_and_operations_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
 
 countermodel: Under `pairToFin3`, diagonal pairs `(false, false)` and `(true, true)` map to the single `swap3`-fixed point `0` (`pairToFin3_kernel_iff`), erasing diagonal multiplicity without a dual quotient or unquotiented `Bool x Bool` carrier.
 
@@ -78,7 +78,7 @@ Establish and check the invariant declarations in `TorsorAndOperations` (`fm/lea
 ### 2.1 Lean 4 Module
 - **Module**: `TorsorAndOperations`
 - **Source File**: `fm/lean/TorsorAndOperations.lean`
-- **Verification Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/torsor_and_operations_verification.json`
+- **Verification Receipt**: `dag/derivations/01_pregenesis/evidence_lean_receipts_torsor_and_operations_verification.json`
 
 ### 2.2 Primary Declarations & Theorems
 - `diagSwap_involutive_and_free`
@@ -97,7 +97,7 @@ All declarations in `TorsorAndOperations` are compiled under Lean 4.33.0 core wi
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/genesis_and_sn.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).
@@ -110,7 +110,7 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `TorsorAndOperations` for which the target invariant fails in `code/python/src/wdp/genesis_and_sn.py`, or by a receipt hash mismatch in `dag/derivations/01_pregenesis/evidence/lean_receipts/torsor_and_operations_verification.json`.
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `TorsorAndOperations` for which the target invariant fails in `code/python/src/wdp/genesis_and_sn.py`, or by a receipt hash mismatch in `dag/derivations/01_pregenesis/evidence_lean_receipts_torsor_and_operations_verification.json`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.

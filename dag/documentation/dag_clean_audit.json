@@ -33,31 +33,31 @@
     },
     {
       "scope": "node:OWE-350:doc_refs",
-      "path": "agda/README.md"
+      "path": "../../fm/agda/README.md"
     },
     {
       "scope": "node:OWE-350:doc_refs",
-      "path": "agda/ObserverIdentity.agda"
+      "path": "../../fm/agda/ObserverIdentity.agda"
     },
     {
       "scope": "node:OWE-350:agda_files",
-      "path": "agda/ObserverIdentity.agda"
+      "path": "../../fm/agda/ObserverIdentity.agda"
     },
     {
       "scope": "node:OWE-350:agda_files",
-      "path": "agda/XorPresentation.agda"
+      "path": "../../fm/agda/XorPresentation.agda"
     },
     {
       "scope": "node:OWE-3387:doc_refs",
-      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/NormalForms/BQNF.lean"
+      "path": "atlas/ANA-005-SMPLX/000_normal_forms/lean4/SimplexNf/ExternalBqnf.lean"
     },
     {
       "scope": "node:OWE-3388:doc_refs",
-      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/NormalForms/BQNF.lean"
+      "path": "atlas/ANA-005-SMPLX/000_normal_forms/lean4/SimplexNf/ExternalBqnf.lean"
     },
     {
       "scope": "node:OWE-3389:doc_refs",
-      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/NormalForms/BQNF.lean"
+      "path": "atlas/ANA-005-SMPLX/000_normal_forms/lean4/SimplexNf/ExternalBqnf.lean"
     },
     {
       "scope": "node:OWE-4361:doc_refs",
@@ -93,15 +93,15 @@
     },
     {
       "scope": "node:OWE-4546:doc_refs",
-      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/NormalForms/BQNF.lean"
+      "path": "atlas/ANA-005-SMPLX/000_normal_forms/lean4/SimplexNf/ExternalBqnf.lean"
     },
     {
       "scope": "node:OWE-4547:doc_refs",
-      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/NormalForms/BQNF.lean"
+      "path": "atlas/ANA-005-SMPLX/000_normal_forms/lean4/SimplexNf/ExternalBqnf.lean"
     },
     {
       "scope": "node:OWE-4548:doc_refs",
-      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/NormalForms/BQNF.lean"
+      "path": "atlas/ANA-005-SMPLX/000_normal_forms/lean4/SimplexNf/ExternalBqnf.lean"
     },
     {
       "scope": "node:OWE-4571:doc_refs",
@@ -153,11 +153,11 @@
     },
     {
       "scope": "node:DER-16570:doc_refs",
-      "path": "experiments/chalmers/sources/gerunds_reunion_astra/docs/tally_and_experience.md"
+      "path": "atlas/ANA-669-CHALMERS/sources/gerunds_reunion_astra/docs/tally_and_experience.md"
     },
     {
       "scope": "node:DER-16571:doc_refs",
-      "path": "experiments/chalmers/sources/gerunds_reunion_astra/docs/tally_and_experience.md"
+      "path": "atlas/ANA-669-CHALMERS/sources/gerunds_reunion_astra/docs/tally_and_experience.md"
     },
     {
       "scope": "node:DER-24639:doc_refs",

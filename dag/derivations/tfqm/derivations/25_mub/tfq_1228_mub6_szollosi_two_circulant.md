@@ -32,7 +32,7 @@ rawSix_gram needs UnitPhases a, UnitPhases b and compatibility a b = 0; paramete
 - `lean4/SzollosiTwoCirculant.lean::normalized_unitary`
 - `lean4/SzollosiTwoCirculant.lean::normalized_entry_modulus`
 - `lean4/SzollosiTwoCirculant.lean::parameter_covers_intersection`
-- `fm/lean/Studies/MasterClassification.lean::szollosiMatrix_isCH6`
+- `fm/lean/Derivations/Studies/MasterClassification.lean::szollosiMatrix_isCH6`
 
 ### Rust Certifiers
 - *none*

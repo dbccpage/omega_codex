@@ -16,7 +16,7 @@ lean_theorems:
   - "single_step_rate"
   - "sumEdgeRates_eq"
   - "leading_linear_rate_matches_defect_sum"
-rust_oracle: "code/rust/src/po/caqd.rs"
+rust_oracle: "code/rust/po/caqd.rs"
 test_tiers:
   unit: "code/rust/tests/port/po/unit.rs"
   integration: "code/rust/tests/port/po/integration.rs"
@@ -85,7 +85,7 @@ All declarations in `ProjectionObstruction.CAQD.ShortTimeRate` are compiled unde
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/po/caqd.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

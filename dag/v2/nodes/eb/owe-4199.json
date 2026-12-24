@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Rust: lifecycle compaction at N_peak 16384 costs 4.35%; non-closed tail is refused Read in dag/derivations/integration/benchmarks/2026-11-14_hyp_b1_quotient/WAVE6.md (sha256 688314264fb2), wave 6. A check exists (code/rust/src/checks/checks_g07/src/bin/bench_behavioral_quotient.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): Rust: lifecycle compaction at N_peak 16384 costs 4.35%; non-closed tail is refused Read in dag/derivations/integration/benchmarks/2026-11-14_hyp_b1_quotient/WAVE6.md (sha256 688314264fb2), wave 6. A check exists (code/rust/checks/checks_g07/bin/bench_behavioral_quotient.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "9435fbaf8f644994ff9fcd8dce967b081dde0012cd254026b15d13fef6c5dbcb",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

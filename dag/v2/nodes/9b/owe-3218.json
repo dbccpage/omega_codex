@@ -39,7 +39,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (medium value): Link quotient: parallel vs crossed pairing is an independent choice; faithful orientations number 2^(|K|-c). Read in dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md (sha256 66f4c7706c62), sec 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (medium value): Link quotient: parallel vs crossed pairing is an independent choice; faithful orientations number 2^(|K|-c). Read in dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-foundation-fable.answer.md (sha256 66f4c7706c62), sec 3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "e31c8174188c16df1ea50714cf399740fb903eb3c0507501a773c95eb04602c7",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

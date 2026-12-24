@@ -28,7 +28,7 @@ repository evidence. They are preserved verbatim so its historical hash and
 the referencing exception record remain coherent. The accessible committed
 records are the [annotated historical validation](../../dag/research/campaign_dfm-continuum-refinement-limit_integration_validation.json),
 [retained single-module replay](../../dag/research/campaign_dfm-continuum-refinement-limit_lean_replay.json)
-and [current contribution rule](../../CONTRIBUTING.md). The joint replay is supplementary cross-PR evidence and is not needed for the
+and [current contribution rule](../../../../../CONTRIBUTING.md). The joint replay is supplementary cross-PR evidence and is not needed for the
 DFM proof. The fresh source replay and current full governance result are recorded
 by this review separately. Original validation observation
 fields remain unchanged under an explicit additive pre-approval annotation;

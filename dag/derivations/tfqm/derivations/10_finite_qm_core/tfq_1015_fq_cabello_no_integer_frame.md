@@ -53,4 +53,4 @@ H054 header carries "PR #205 scope correction" demotion; ledger typed LEAN PROVE
 
 - **Cited Sources**:
   - `atlas/archive/finite_quantum_mechanics/finite_quantum_mechanics.md:659`
-  - `atlas/archive/finite_quantum_mechanics/finite_quantum_mechanics_claim_ledger.md#SRC-122`
+  - `atlas/ANA-300-TFQM/docs/finite_quantum_mechanics_claim_ledger.md#SRC-122`

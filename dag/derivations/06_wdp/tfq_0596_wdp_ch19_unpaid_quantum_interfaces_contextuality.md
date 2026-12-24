@@ -15,7 +15,7 @@ lean_module: "WitnessedDifference.PacketAdapter"
 lean_theorems:
   - "WitnessedDifference.PacketAdapter.measurement_packet_adapter"
   - "WitnessedDifference.PacketAdapter.contextuality_is_a_missing_global_table"
-rust_oracle: "code/rust/src/wdp/chapters/ch19_unpaid_interfaces.rs"
+rust_oracle: "code/rust/wdp/chapters/ch19_unpaid_interfaces.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"

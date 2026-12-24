@@ -1,16 +1,16 @@
 {
   "verified": true,
-  "source": "fm/lean/Reasoning/FiniteCheckers.lean",
+  "source": "fm/lean/Derivations/Reasoning/FiniteCheckers.lean",
   "source_sha256": "18db374932214bb0605dd9529561e987e8a44b5e38c9ce0cadc091104c2371c8",
   "direct_imports": {
     "fm/lean/Atpu/AtpuC5Circuit.lean": "65c86e2e7ff86d23cc3b15ffa39cf5cc86463ddc6dd66e914ef27c54a94a126f",
     "fm/lean/AutoP/AutoPFinite/Core.lean": "aef33c881c55632c93fdd7f35bb4cf743305c59faa816109035296478741e86f",
-    "dag/derivations/integration/recovered_sources/19L57G1/Diagonalization.lean": "28018b9f003757ad2f1bee6c34def44e383575103e032d665038a8d4c7c30bc8"
+    "fm/lean/Math/Computability/Diagonalization.lean": "28018b9f003757ad2f1bee6c34def44e383575103e032d665038a8d4c7c30bc8"
   },
   "import_closure": {
-    "dag/derivations/integration/recovered_sources/19L57G1/Diagonalization.lean": "28018b9f003757ad2f1bee6c34def44e383575103e032d665038a8d4c7c30bc8",
-    "dag/derivations/integration/shortlist_44/observer/ObserverHierarchy.lean": "ca40109dcc6947b14e3d3e7ea08f415a1071f1a42d61294bd65f386c9344a4c1",
-    "dag/derivations/integration/shortlist_44/observer/SeparationCapacity.lean": "27181630de260e97716ea0c25496da8e7290fb8739fe910ab132b3f31d856d25",
+    "fm/lean/Math/Computability/Diagonalization.lean": "28018b9f003757ad2f1bee6c34def44e383575103e032d665038a8d4c7c30bc8",
+    "fm/lean/Math/InformationTheory/ObserverHierarchy.lean": "ca40109dcc6947b14e3d3e7ea08f415a1071f1a42d61294bd65f386c9344a4c1",
+    "fm/lean/Math/InformationTheory/SeparationCapacity.lean": "27181630de260e97716ea0c25496da8e7290fb8739fe910ab132b3f31d856d25",
     "fm/lean/Math/WitnessedDifference/ChordSquareRepairPrice.lean": "a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd",
     "fm/lean/Math/WitnessedDifference/EditableChordSquare.lean": "0a7785cc9f3b3b3f2f1a4821f9790cb0fe2b7f3570f51b7a697e3ec4fe517b3b",
     "fm/lean/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",

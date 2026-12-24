@@ -51,7 +51,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `91a4852b4de9cca52e348a22b6cb01a13bb27545c7be8cfef3793c337e2f46fb`
 - cited in: node.lean, record TFQ-1014
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `GleasonRationalPlane`): recorded sha256 `91a4852b4de9cca52e348a22b6cb01a13bb27545c7be8cfef3793c337e2f46fb` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `GleasonRationalPlane`): recorded sha256 `91a4852b4de9cca52e348a22b6cb01a13bb27545c7be8cfef3793c337e2f46fb` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build GleasonRationalPlane`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -67,7 +67,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `881e01ee20e9af8f1d0f184edb5062447928fc98916c7a18f546d700fc839343`
 - cited in: node.lean, record TFQ-1014
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `GleasonTheorem`): recorded sha256 `881e01ee20e9af8f1d0f184edb5062447928fc98916c7a18f546d700fc839343` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `GleasonTheorem`): recorded sha256 `881e01ee20e9af8f1d0f184edb5062447928fc98916c7a18f546d700fc839343` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build GleasonTheorem`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -76,9 +76,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Rust: `code/rust/src/finite_probability/cabello_obstruction.rs`
+### Rust: `code/rust/math/finite_probability/cabello_obstruction.rs`
 
-- file: [code/rust/src/finite_probability/cabello_obstruction.rs](../../../../../../code/rust/src/finite_probability/cabello_obstruction.rs)
+- file: [code/rust/math/finite_probability/cabello_obstruction.rs](../../../../../../../../code/rust/math/finite_probability/cabello_obstruction.rs)
 - sha256 (`bytes`): `efcae4c718e0f9cadcda9ea6783e5f2cd9191991c207c5a7e090c6f674dcdda4`
 - cited in: node.rust, record TFQ-1014
 
@@ -102,7 +102,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Rust: `code/rust/tests/finite_frame_and_quotient.rs`
 
-- file: [code/rust/tests/finite_frame_and_quotient.rs](../../../../../../code/rust/tests/finite_frame_and_quotient.rs)
+- file: [code/rust/tests/finite_frame_and_quotient.rs](../../../../../../../../code/rust/tests/finite_frame_and_quotient.rs)
 - sha256 (`bytes`): `2f3207a10d79a866baee92bb22ed4c7c4377d13d3546bdba4b6dca987836c1d6`
 - cited in: node.rust, record TFQ-1014
 

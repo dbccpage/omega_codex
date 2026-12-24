@@ -31,7 +31,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `06_wdp` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `b27964f2-188d-5ea8-a095-c63824e31a9b`  
 > **Parent Derivation(s)**: TFQ-0660  
-> **Lean 4 Correspondence**: `WitnessedDifference.ComponentQuantum` (`fm/lean/ComponentQuantum.lean`)  
+> **Lean 4 Correspondence**: `WitnessedDifference.ComponentQuantum` (`fm/lean/Sciences/Physics/Quantum/ComponentQuantum.lean`)  
 > **Python Mechanization**: `code/python/src/wdp/standalone_calculi/component_quantum.py`  
 
 ---
@@ -62,7 +62,7 @@ Construct an explicit reduction verifying the invariants and demonstrating that 
 
 ### 2.1 Lean 4 Module
 - **Module**: `WitnessedDifference.ComponentQuantum`
-- **Source File**: `fm/lean/ComponentQuantum.lean`
+- **Source File**: `fm/lean/Sciences/Physics/Quantum/ComponentQuantum.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `WitnessedDifference.ComponentQuantum.pauli_relations`

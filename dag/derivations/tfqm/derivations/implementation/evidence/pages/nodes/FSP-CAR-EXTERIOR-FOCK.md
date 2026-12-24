@@ -43,9 +43,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Python: `atlas/archive/papers/core/fsp/code/sign_sql/exact_models.py`
+### Python: `atlas/ANA-320-FSP/code/sign_sql/exact_models.py`
 
-- file: [atlas/archive/papers/core/fsp/code/sign_sql/exact_models.py](../../../../../../atlas/archive/papers/core/fsp/code/sign_sql/exact_models.py)
+- file: [atlas/ANA-320-FSP/code/sign_sql/exact_models.py](../../../../../../../../atlas/ANA-320-FSP/code/sign_sql/exact_models.py)
 - sha256 (`bytes`): `4ed949a915cf5e3a290017ab798d47d16af3912c343d809c320c2543ad5820c3`
 - cited in: record TFQ-1184
 
@@ -71,7 +71,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1184_fsp_car_exterior_fock.md`
 
-- file: [dag/derivations/26_fsp/tfq_1184_fsp_car_exterior_fock.md](../../../../../../dag/derivations/26_fsp/tfq_1184_fsp_car_exterior_fock.md)
+- file: [dag/derivations/26_fsp/tfq_1184_fsp_car_exterior_fock.md](../../../../../../26_fsp/tfq_1184_fsp_car_exterior_fock.md)
 - sha256 (`lf-normalised`): `d1db099afb43ae674e26491e06f661c3e51380b3e6327a57f0c0039d37f3429c`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1184

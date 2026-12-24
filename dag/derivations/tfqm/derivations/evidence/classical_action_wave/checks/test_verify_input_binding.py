@@ -26,17 +26,17 @@ def load(tmp: Path):
     spec.loader.exec_module(module)
     files = {"fm/lean/Math/Analysis/ClassicalActionWave.lean": "theorem original : True := trivial\n",
              "lean4/lean-toolchain": "leanprover/lean4:v4.35.0\n", "lean4/lakefile.lean": "-- lake\n",
-             "evidence/classical_action_wave/checks/classical_action_wave_check.py": "print('stub')\n",
-             "evidence/classical_action_wave/verify.py": "# stub\n", "bin/lean": "stub\n"}
+             "classical_action_wave_check.py": "print('stub')\n",
+             "../verify.py": "# stub\n", "bin/lean": "stub\n"}
     for rel, text in files.items():
         (tmp / rel).parent.mkdir(parents=True, exist_ok=True)
         (tmp / rel).write_text(text, encoding="utf-8")
     (tmp / "evidence/lean_receipts").mkdir(parents=True)
     module.ROOT, module.HERE = tmp, tmp / "evidence/classical_action_wave"
     module.LEAN_SOURCE = tmp / "fm/lean/Math/Analysis/ClassicalActionWave.lean"
-    module.CHECK = module.HERE / "checks/classical_action_wave_check.py"
+    module.CHECK = module.HERE / "classical_action_wave_check.py"
     module.VERIFY = module.HERE / "verify.py"
-    module.REPLAY = tmp / "evidence/lean_receipts/classical_action_wave_lean_replay.json"
+    module.REPLAY = tmp / "../../lean_receipts/classical_action_wave_lean_replay.json"
     module.RECEIPT = module.HERE / "verification.json"
     return module
 

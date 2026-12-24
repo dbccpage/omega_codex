@@ -14,7 +14,7 @@ ledger_rows:
 lean_module: "ProjectionObstruction.Curvature.CurvedDerivation"
 lean_theorems:
   - "ProjectionObstruction.Curvature.QuadRestrictionOpCore.delta2_delta1_eq_commutator_core"
-rust_oracle: "code/rust/src/po/relational_spacetime.rs"
+rust_oracle: "code/rust/po/relational_spacetime.rs"
 test_tiers:
   unit: "code/rust/tests/port/po/unit.rs"
   integration: "code/rust/tests/port/po/integration.rs"
@@ -28,7 +28,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `03_finite_obstruction` | **Status**: `CONDITIONAL`  
 > **UUID**: `23e24195-e018-5dbf-ace2-1a260a31091b`  
 > **Parent Derivation(s)**: TFQ-0605  
-> **Lean 4 Correspondence**: `ProjectionObstruction.Curvature.CurvedDerivation` (`lean4/ProjectionObstruction/Curvature/CurvedDerivation.lean`)  
+> **Lean 4 Correspondence**: `ProjectionObstruction.Curvature.CurvedDerivation` (`../../../fm/lean/Math/ProjectionObstruction/Curvature/CurvedDerivation.lean`)  
 > **Python Mechanization**: `code/python/src/po/relational_spacetime.py` (`RelationalSpacetimeComplex`)  
 
 ---
@@ -59,7 +59,7 @@ Formulate discrete relational spacetime and witness holonomy curvature.
 
 ### 2.1 Lean 4 Module
 - **Module**: `ProjectionObstruction.Curvature.CurvedDerivation`
-- **Source File**: `lean4/ProjectionObstruction/Curvature/CurvedDerivation.lean`
+- **Source File**: `../../../fm/lean/Math/ProjectionObstruction/Curvature/CurvedDerivation.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `ProjectionObstruction.Curvature.QuadRestrictionOpCore.delta2_delta1_eq_commutator_core`

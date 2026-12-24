@@ -72,7 +72,7 @@ Corrections:
    and `occurrence_not_decodable`. Those names belong to a Library file (`PreWitnessLadder`)
    that is not in this repository. The registered statements are `W_is_truncation`,
    `no_readout_uniform_criterion` and `occurrence_not_decodable_from_W_Q` in
-   `fm/lean/Studies/OccurrenceLadder.lean` (DER-86). ASS-05 is a ledger entry of the source repository
+   `fm/lean/Aleph/1.2.0.0.63.OccurrenceLadder.lean` (DER-86). ASS-05 is a ledger entry of the source repository
    19L57G1 and is not carried here.
 6. `WIR_PRIMITIVE_PROMPT.md`, E7, places the Genesis `Breaking.lean` results "in
    LocalGlobalObstruction". That module carries only the selector statement in a specialised

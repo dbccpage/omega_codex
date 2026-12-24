@@ -73,30 +73,30 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Python: `atlas/finite_obstruction_calculus/witnessed_difference_programme/code/unit_tests/test_quotient_observer.py`
+### Python: `atlas/ANA-004-WDP/code/unit_tests/test_quotient_observer.py`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/code/unit_tests/test_quotient_observer.py`
+- file: `atlas/ANA-004-WDP/code/unit_tests/test_quotient_observer.py`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: record TFQ-0553
 - counts toward the grade: no
 
-### Python: `atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/quotient_observer.py`
+### Python: `atlas/ANA-004-WDP/code/witnessed_difference/quotient_observer.py`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/quotient_observer.py`
+- file: `atlas/ANA-004-WDP/code/witnessed_difference/quotient_observer.py`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: record TFQ-0553
 - counts toward the grade: no
 
-### Documents and data: `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md`
+### Documents and data: `atlas/ANA-004-WDP/paper.md`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md`
+- file: `atlas/ANA-004-WDP/paper.md`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: node.source
 - counts toward the grade: no
 
 ### Documents and data: `dag/derivations/06_wdp/tfq_0553_wdp_observer_quotient_passivity.md`
 
-- file: [dag/derivations/06_wdp/tfq_0553_wdp_observer_quotient_passivity.md](../../../../../../dag/derivations/06_wdp/tfq_0553_wdp_observer_quotient_passivity.md)
+- file: [dag/derivations/06_wdp/tfq_0553_wdp_observer_quotient_passivity.md](../../../../../../06_wdp/tfq_0553_wdp_observer_quotient_passivity.md)
 - sha256 (`lf-normalised`): `fa7f9184512f2b095ab251c794b3b286556c13e9cf98393e812a505dc8e6507c`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-0553

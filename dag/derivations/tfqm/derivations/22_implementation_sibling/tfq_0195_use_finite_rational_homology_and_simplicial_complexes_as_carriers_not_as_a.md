@@ -36,7 +36,7 @@ In accordance with strict constructive principles:
 - [`lean4/FiniteCochain.lean`](../../lean4/)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`code/rust/src/wdp/lib.rs`](../../code/rust/src/)
+- [`code/rust/wdp/lib.rs`](../../code/rust/src/)
 - [`absent: no local rust twin located for external:sha256:c03b90a1a4c10004a71a4988fae598c3cdd3f210e6d2f3e9cbd0d4833ce54ad8`](../../code/rust/src/)
 - [`code/rust/src/homology/simplicial.rs`](../../code/rust/src/)
 - [`absent: no local rust twin located for external:sha256:11c6f3bb8f50e1cc3ffb444f3699282bcbac16b6207a5ecfde9f1a590e26dc33`](../../code/rust/src/)

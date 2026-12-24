@@ -39,7 +39,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (medium value): Transport of declarations along local pole swaps preserves the comparison. Read in dag/derivations/01_pregenesis/owe_05/review.md (sha256 ce6497f075b7), First extension. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (medium value): Transport of declarations along local pole swaps preserves the comparison. Read in dag/derivations/01_pregenesis/owe_05_review.md (sha256 ce6497f075b7), First extension. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "3ee1a632597af93d3967461bb28154ae55f73fc5e9fb95d013d03476f2e5d62a",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

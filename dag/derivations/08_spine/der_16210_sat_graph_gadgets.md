@@ -4,7 +4,7 @@
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** OWE-53 is the historical obligation extended on its stated terms by the Lean module. This note records the finite census. It does not replace `output_size`, `block_cut`, `nae_to_colour`, `sat_to_three_colour`, `sat_to_maxcut`, or `machine_to_graphs`. It does not claim every CNF.
 - **Counterexamples / Excluded Scope** countermodel: a formula of three clauses. obstructs: reading the census as every CNF. countermodel: a clause of three literals. obstructs: reading every clause length as a row. countermodel: atom 2. obstructs: reading the carrier as every set of atoms. countermodel: a literal function that identifies a literal with its opposite. obstructs: reading the cut rows as every literal function in `block_cut`. countermodel: a proper 3-colouring that is not an edge count. obstructs: reading the edge count as the colouring bijection. countermodel: an arbitrary machine and clock in `machine_to_graphs`. obstructs: reading the census as the DER-16200 composition for every machine.
-- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/Math/Computation/SATGraphGadgets.lean) · [Rust census](../../../code/rust/src/spine/succession/sat_graph_gadgets.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/SATGraphGadgets.json)
+- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/Math/Computation/SATGraphGadgets.lean) · [Rust census](../../../code/rust/math/information_theory/succession/sat_graph_gadgets.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/SATGraphGadgets.json)
 
 ## Census
 
@@ -44,11 +44,11 @@ The receipt `SATGraphGadgets.json` records Lean 4.33.0. It allows `propext` and 
 
 ## Atlas summary
 
-Source: [der_16210_sat_graph_gadgets.md](../../../atlas/der_16210_sat_graph_gadgets.md).
+Source: [der_16210_sat_graph_gadgets.md](atlas_summaries/der_16210_sat_graph_gadgets.md).
 
 The Lean module `Computation.SATGraphGadgets` is unchanged. A literal is an atom paired with a sign. `clauses` places one not-all-equal triple on each clause and one triple on each literal occurrence. `output_size` says the colour blocks of a triple list have `15` edges per triple and the cut blocks have `6` edges per triple. `block_cut` says the cut score of one triple is at most `5`, and equals `5` exactly when each literal disagrees with its opposite and the three literal values are not all equal. The receipt allows only `propext` and `Quot.sound`. The general 3-colouring bijection stays `nae_to_colour`. The composition with DER-16200 stays `machine_to_graphs`. This census does not replay that composition for every machine.
 
-The Rust census is `code/rust/src/spine/succession/sat_graph_gadgets.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`. Atoms, signs, edge counts, and cut scores stay integers. No floating value is formed. No second colouring search is stored.
+The Rust census is `code/rust/math/information_theory/succession/sat_graph_gadgets.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`. Atoms, signs, edge counts, and cut scores stay integers. No floating value is formed. No second colouring search is stored.
 
 - Task: check the gadget sizes. Comparison class: atoms \(\{0,1\}\), the four literals, and every formula of length \(0\) through \(2\) whose clauses have length \(0\) through \(2\). That is \(463\) formulas, carrying \(2451\) triples, \(36765\) colour edges, and \(14706\) cut edges. Cost: one triple count and the two edge counts on each formula. A formula of three clauses is not a row. A clause of three literals is not a clause of a row.
 - Task: check the cut threshold. Comparison class: every ordered triple of those four literals and every Boolean assignment of the two atoms. That is \(256\) rows. Cost: one cut score on each row, compared with \(5\) and with the good/NAE condition. A literal function that sends a literal and its opposite to the same bit is not a row.

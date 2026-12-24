@@ -6,7 +6,7 @@ Six native Lean receipts cover 83 declarations. Each receipt lists the exact dep
 
 ## Source and replay
 
-The base checkout is `f1dde08f8b2467d17a7896e75a189717b25e1015`. The receipt modules reuse in-tree proofs and reconstruct the required LGGR counts, finite sums and obstructions. The diagonalization source requires two additional files from the same [upstream experiment](https://github.com/dbccpage/19L57G1/tree/45bb09864f9b52ed5ecf66e977ca81f0ed623de7/research/higher_order_diagonalization/lean). The [observer](../../../../lean4/DerivationSources/Integration/Shortlist44/Observer/ObserverHierarchy.lean) and [capacity](../../../../lean4/DerivationSources/Integration/Shortlist44/Observer/SeparationCapacity.lean) files are verbatim copies. The checked diagonalization theorem uses capacity 2^k at resolution k.
+The base checkout is `f1dde08f8b2467d17a7896e75a189717b25e1015`. The receipt modules reuse in-tree proofs and reconstruct the required LGGR counts, finite sums and obstructions. The diagonalization source requires two additional files from the same [upstream experiment](https://github.com/dbccpage/19L57G1/tree/45bb09864f9b52ed5ecf66e977ca81f0ed623de7/research/higher_order_diagonalization/lean). The [observer](../../../../fm/lean/Math/InformationTheory/ObserverHierarchy.lean) and [capacity](../../../../fm/lean/Math/InformationTheory/SeparationCapacity.lean) files are verbatim copies. The checked diagonalization theorem uses capacity 2^k at resolution k.
 
 The forest receipt includes the five finite LGGR VIII claims and their definitions. The kernel receipt derives the detector counts from native evaluation triples and distributes integer weights over each listed boundary row. The cited detector and proposal theorems also compiled separately on their historical types. The eight quotient theorem types match the cited Anomalon source, including their universe parameters. All six modules import together. A separate environment census checked every declaration in all 53 newly listed Lake roots against the repository’s axiom ceiling.
 
@@ -34,43 +34,43 @@ cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_code
 
 ### OWE-3262 · Certified polynomial trapezoid enclosures
 
-**DER-16382 · discharged**. On [0,1], each monomial of the second derivative has absolute value bounded by j(j−1)|c_j|. Summing gives M2 and the composite trapezoid error bound M2/(12N²). Exact rational arithmetic encloses 1/3, 1/4, 1/5 and −1/12 for x², x³, x⁴ and x³−x² respectively at every N from 1 to 64. [source](../../../../code/rust/src/checks/checks_g03/src/ftc_defect.rs) · [receipt](evidence/ExactFixtures.json)
+**DER-16382 · discharged**. On [0,1], each monomial of the second derivative has absolute value bounded by j(j−1)|c_j|. Summing gives M2 and the composite trapezoid error bound M2/(12N²). Exact rational arithmetic encloses 1/3, 1/4, 1/5 and −1/12 for x², x³, x⁴ and x³−x² respectively at every N from 1 to 64. [source](../../../../code/rust/checks/checks_g03/ftc_defect.rs) · [receipt](evidence/ExactFixtures.json)
 
 ### OWE-3271 · Three compatible modular solutions
 
-**DER-16383 · discharged**. The residues 1, 1, 5 solve 3x+1=0 modulo 2, 4 and 8 and project successively. No integer solves 3x+1=0. The stated finite product and global reading differ by −1. [source](../../../../lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean) · [receipt](evidence/ForestObstructions.json)
+**DER-16383 · discharged**. The residues 1, 1, 5 solve 3x+1=0 modulo 2, 4 and 8 and project successively. No integer solves 3x+1=0. The stated finite product and global reading differ by −1. [source](../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean) · [receipt](evidence/ForestObstructions.json)
 
 ### OWE-3272 · Integral cycle residual has unit lower bound
 
-**DER-16384 · discharged**. Every vertex coboundary has zero forward sum on the three-edge cycle. A nonzero integral circulation forces the sum of absolute edge residuals against every vertex potential to be at least one. [source](../../../../lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean) · [receipt](evidence/ForestObstructions.json)
+**DER-16384 · discharged**. Every vertex coboundary has zero forward sum on the three-edge cycle. A nonzero integral circulation forces the sum of absolute edge residuals against every vertex potential to be at least one. [source](../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean) · [receipt](evidence/ForestObstructions.json)
 
 ### OWE-3273 · A closed nonexact five-edge reading
 
-**DER-16385 · discharged**. Coboundaries vanish on the filled triangle. On the five edges 01,12,02,23,03 the reading (0,0,0,1,0) also vanishes there. Its final three edge constraints require incompatible vertex values, so it has no global potential. [source](../../../../lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean) · [receipt](evidence/ForestObstructions.json)
+**DER-16385 · discharged**. Coboundaries vanish on the filled triangle. On the five edges 01,12,02,23,03 the reading (0,0,0,1,0) also vanishes there. Its final three edge constraints require incompatible vertex values, so it has no global potential. [source](../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean) · [receipt](evidence/ForestObstructions.json)
 
 ### OWE-3274 · Four compatible dyadic stages
 
-**DER-16386 · discharged**. The supplied residues solve 3x+1=0 at moduli 2, 4, 8 and 16 with each consecutive projection compatible. Divisibility by 3 rules out an integer root. The receipt covers four finite stages. [source](../../../../lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean) · [receipt](evidence/ForestObstructions.json)
+**DER-16386 · discharged**. The supplied residues solve 3x+1=0 at moduli 2, 4, 8 and 16 with each consecutive projection compatible. Divisibility by 3 rules out an integer root. The receipt covers four finite stages. [source](../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean) · [receipt](evidence/ForestObstructions.json)
 
 ### OWE-3275 · Gram nullspace and signed probes
 
-**DER-16387 · discharged**. For Q(x₁,x₂)=x₁ and H(x₁,x₂)=(x₁,0), the two kernels coincide. Every axis vector (0,t) is invisible even after applying an arbitrary readout to Q. The two sign-cube sums recover 4g₁ and 4g₂. [source](../../../../lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean) · [receipt](evidence/ForestObstructions.json)
+**DER-16387 · discharged**. For Q(x₁,x₂)=x₁ and H(x₁,x₂)=(x₁,0), the two kernels coincide. Every axis vector (0,t) is invisible even after applying an arbitrary readout to Q. The two sign-cube sums recover 4g₁ and 4g₂. [source](../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean) · [receipt](evidence/ForestObstructions.json)
 
 ### OWE-3276 · Defect counts on locally green samples
 
-**DER-16388 · discharged**. If every evaluation triple in the finite sample is locally green, LRGR and PGD have count zero. NGD equals EGD, which is the sample length minus the number of global passes. [source](../../../../lean4/DerivationSources/N09Information/LggrDetectorRecovery/DetectorRecovery.lean) · [receipt](evidence/WeightedKernels.json)
+**DER-16388 · discharged**. If every evaluation triple in the finite sample is locally green, LRGR and PGD have count zero. NGD equals EGD, which is the sample length minus the number of global passes. [source](../../../../fm/lean/Derivations/Studies/N09Information/LggrDetectorRecovery/DetectorRecovery.lean) · [receipt](evidence/WeightedKernels.json)
 
 ### OWE-3277 · Proposal-weighted kernel factorization
 
-**DER-16389 · discharged**. On each listed segment pair, factor the global integer evaluator, proposal and action into right and left factors. Distributing the finite sum equates the flat weighted kernel with the matrix kernel of the two weighted evaluators. [source](../../../../lean4/DerivationSources/N09Information/LggrProposalRecovery/ProposalRecovery.lean) · [receipt](evidence/WeightedKernels.json)
+**DER-16389 · discharged**. On each listed segment pair, factor the global integer evaluator, proposal and action into right and left factors. Distributing the finite sum equates the flat weighted kernel with the matrix kernel of the two weighted evaluators. [source](../../../../fm/lean/Derivations/Studies/N09Information/LggrProposalRecovery/ProposalRecovery.lean) · [receipt](evidence/WeightedKernels.json)
 
 ### OWE-3278 · Proposal-weighted kernel factorization
 
-**DER-16389 · discharged**. On each listed segment pair, factor the global integer evaluator, proposal and action into right and left factors. Distributing the finite sum equates the flat weighted kernel with the matrix kernel of the two weighted evaluators. [source](../../../../lean4/DerivationSources/N09Information/LggrProposalRecovery/ProposalRecovery.lean) · [receipt](evidence/WeightedKernels.json)
+**DER-16389 · discharged**. On each listed segment pair, factor the global integer evaluator, proposal and action into right and left factors. Distributing the finite sum equates the flat weighted kernel with the matrix kernel of the two weighted evaluators. [source](../../../../fm/lean/Derivations/Studies/N09Information/LggrProposalRecovery/ProposalRecovery.lean) · [receipt](evidence/WeightedKernels.json)
 
 ### OWE-3279 · Weighted sums on a decomposed corpus
 
-**DER-16390 · discharged**. For the supplied G1 decomposition, the Boolean evaluator on a concatenation is conjunction, and the action and proposal multiply. The evaluated sum of proposal times action equals the sum over boundary classes of right and left weighted sums multiplied together. [source](../../../../lean4/DerivationSources/N09Information/LggrProposalRecovery/ProposalRecovery.lean) · [receipt](evidence/WeightedKernels.json)
+**DER-16390 · discharged**. For the supplied G1 decomposition, the Boolean evaluator on a concatenation is conjunction, and the action and proposal multiply. The evaluated sum of proposal times action equals the sum over boundary classes of right and left weighted sums multiplied together. [source](../../../../fm/lean/Derivations/Studies/N09Information/LggrProposalRecovery/ProposalRecovery.lean) · [receipt](evidence/WeightedKernels.json)
 
 ### OWE-3286 · Triangle clock repair floor
 
@@ -106,7 +106,7 @@ cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_code
 
 ### OWE-3314 · Finite observers identify two distinct regimes
 
-**DER-16399 · discharged**. A depth-k observer assigns every signature a natural number strictly below 2^k, giving at most 2^k distinct outputs. The 2^(k+1) test regimes are pairwise nonisomorphic. Applying finite pigeonhole to the first 2^k+1 indices yields equal evaluations on a nonisomorphic pair. [source](../../../../lean4/DerivationSources/Integration/RecoveredSources/N19L57G1/Diagonalization.lean) · [receipt](evidence/FiniteCheckers.json)
+**DER-16399 · discharged**. A depth-k observer assigns every signature a natural number strictly below 2^k, giving at most 2^k distinct outputs. The 2^(k+1) test regimes are pairwise nonisomorphic. Applying finite pigeonhole to the first 2^k+1 indices yields equal evaluations on a nonisomorphic pair. [source](../../../../fm/lean/Math/Computability/Diagonalization.lean) · [receipt](evidence/FiniteCheckers.json)
 
 ### OWE-3318 · Delta descent modulo a setoid
 

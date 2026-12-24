@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): History depth selection finite check Read in dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md (sha256 b80c37ef1b30), S54. A check exists (code/rust/src/checks/checks_g06/src/history_depth_selection.rs:main) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): History depth selection finite check Read in dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md (sha256 b80c37ef1b30), S54. A check exists (code/rust/checks/checks_g06/history_depth_selection.rs:main) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "c5a313b7d82875da77fe659b2d93b659b2c61ea4e15830a1c43d3ec009f4f814",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

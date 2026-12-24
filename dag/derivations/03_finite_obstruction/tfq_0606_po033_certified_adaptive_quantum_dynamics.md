@@ -15,7 +15,7 @@ lean_module: "ProjectionObstruction.CAQD.Core"
 lean_theorems:
   - "ProjectionObstruction.CAQD.OperatorSpace.HolderProperty"
   - "ProjectionObstruction.CAQD.OperatorSpace.PropagatorContractive"
-rust_oracle: "code/rust/src/po/caqd.rs"
+rust_oracle: "code/rust/po/caqd.rs"
 test_tiers:
   unit: "code/rust/tests/port/po/unit.rs"
   integration: "code/rust/tests/port/po/integration.rs"
@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `03_finite_obstruction` | **Status**: `CONDITIONAL`  
 > **UUID**: `f8f7316f-0d52-5b34-a5a7-61e5a9b97d9e`  
 > **Parent Derivation(s)**: TFQ-0600  
-> **Lean 4 Correspondence**: `ProjectionObstruction.CAQD.Core` (`lean4/ProjectionObstruction/CAQD/Core.lean`)  
+> **Lean 4 Correspondence**: `ProjectionObstruction.CAQD.Core` (`../../../fm/lean/Math/ProjectionObstruction/CAQD/Core.lean`)  
 > **Python Mechanization**: `code/python/src/po/caqd.py` (`adapt_cluster_partition`)  
 
 ---
@@ -60,7 +60,7 @@ Establish certified adaptive cluster partitioning with rigorous error certificat
 
 ### 2.1 Lean 4 Module
 - **Module**: `ProjectionObstruction.CAQD.Core`
-- **Source File**: `lean4/ProjectionObstruction/CAQD/Core.lean`
+- **Source File**: `../../../fm/lean/Math/ProjectionObstruction/CAQD/Core.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `ProjectionObstruction.CAQD.OperatorSpace.HolderProperty`

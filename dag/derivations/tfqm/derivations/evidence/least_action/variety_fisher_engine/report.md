@@ -6,7 +6,7 @@ Status: AI-drafted, awaiting human review.
 
 ## What was built
 
-The crate `tfqm_variety_fisher` (`code/rust/src/variety_fisher/lib.rs`) computes the variety of L. Smolin, "Quantum mechanics and the principle of maximal variety", arXiv:1506.02938v1 (2015). It uses eqs. 6 to 12 and 24 to 26, works in one dimension, and takes N points with rational coordinates. All arithmetic is exact rational; there is no floating point.
+The crate `tfqm_variety_fisher` (`code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lib.rs`) computes the variety of L. Smolin, "Quantum mechanics and the principle of maximal variety", arXiv:1506.02938v1 (2015). It uses eqs. 6 to 12 and 24 to 26, works in one dimension, and takes N points with rational coordinates. All arithmetic is exact rational; there is no floating point.
 
 The source leaves three things open. Each is a declared parameter of the crate, and each has an admission row:
 

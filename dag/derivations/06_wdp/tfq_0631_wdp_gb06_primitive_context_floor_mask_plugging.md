@@ -16,7 +16,7 @@ lean_module: "WitnessedDifference.PrimitiveContextFloor"
 lean_theorems:
   - "WitnessedDifference.PrimitiveContextFloor.mask_plugs_to_tuple"
   - "WitnessedDifference.PrimitiveContextFloor.mask_has_hole_of_mentioned"
-rust_oracle: "code/rust/src/wdp_genesis_bridges/context_floor.rs"
+rust_oracle: "code/rust/wdp/genesis_bridges/context_floor.rs"
 test_tiers:
   unit: "code/rust/tests/port/genesis_bridges.rs"
   integration: "code/rust/tests/port/genesis_bridges.rs"

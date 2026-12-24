@@ -86,7 +86,7 @@
   ],
   "lggr_retirement_authorized_by_this_receipt": false,
   "inputs_sha256_lf": {
-    "dag/derivations/09_information/lggr_semantic_recovery/BooleanRecovery.lean": "5f3c62c27e7d8d27c4e809b0b4a2204d97f8160ae201f871ca82311ff727f06f",
+    "fm/lean/Derivations/Studies/N09Information/LggrSemanticRecovery/BooleanRecovery.lean": "5f3c62c27e7d8d27c4e809b0b4a2204d97f8160ae201f871ca82311ff727f06f",
     "code/rust/checks/checks_g09/tests/test_lggr_semantic_recovery.rs": "9be431c274ca81a4638a246eee09903c338341133898b076e1d3120f4ca431ea",
     "fm/lean/ProofChecks/WitnessedDifference/LggrIFiveTraceSource.lean": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
     "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",

@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Judge pins 11 targets by isDefEq and whitelists {propext,Quot.sound}; native_decide, Classical.em and h:False candidates are rejected; fabricated axiom, partial, Mathlib, sorry by lexical gate. Legacy source: papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g01/G01Judge.lean; G01Mutation_*.lean; genesis_g01_replay.py:run_mutations. Listed in the legacy claim map legacy_2026-11-10/PFP-18.map.json as PFP-18/g01-judge-pin-and-mutations; main carries only a special case or weaker form (code/rust/src/wdp_standalone_calculi/lean_text.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): Judge pins 11 targets by isDefEq and whitelists {propext,Quot.sound}; native_decide, Classical.em and h:False candidates are rejected; fabricated axiom, partial, Mathlib, sorry by lexical gate. Legacy source: papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g01/G01Judge.lean; G01Mutation_*.lean; genesis_g01_replay.py:run_mutations. Listed in the legacy claim map legacy_2026-11-10/PFP-18.map.json as PFP-18/g01-judge-pin-and-mutations; main carries only a special case or weaker form (code/rust/wdp/standalone_calculi/lean_text.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "0c31862fac95800d4fcad0c9e9b0b588316434ec959037abf60741f1935bca38",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

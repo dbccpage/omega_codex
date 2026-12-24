@@ -1,0 +1,78 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:contract_descriptors:v1.0.0
+title: ContractDescriptors
+kind: math_contract
+status: active
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+doctrine:
+  summary: >
+    Mathematical description of primitive contract descriptor fields and their
+    explicit bindings to canonical YAML contract artifacts, plus the module-level
+    contract registry for the omega_functional crate. This metadata is inert: it
+    records the contract surface and does not execute functionals, terminalize
+    results, certify authority, or permit customer-facing claims.
+  non_role:
+  - functional_execution
+  - terminal_authority_minting
+  - customer_claim
+  - runtime_enforcement
+  registry_invariants:
+  - primitive descriptor_id values are unique
+  - primitive canonical_contract_urn values are unique
+  - primitive canonical_file values are unique
+  - primitive binding order mirrors primitive descriptor order
+  - primitive canonical_contract_urn and canonical_file lookups round-trip to registered bindings
+  - primitive dependency descriptor IDs resolve to canonical contract URNs
+  - primitive descriptors are topologically ordered by dependency
+  - functional boundary dependency closure emits primitive and non-self functional contract URNs
+  - functional boundary dependency closure preserves primitive then topological functional registry order
+  - functional contract_urn values are unique
+  - functional canonical_file values are unique
+  - functional rust_binding symbols are unique within each contract
+  - functional rust module plus symbol pairs are globally unique
+  - functional rust module plus symbol lookups round-trip to registered contracts
+  - functional rust modules name existing omega_functional source files
+  - every public omega_functional module has a functional contract binding
+  - functional contract descriptor dependencies include production omega_functional module imports
+  - functional binding dependency_contract_urns mirror canonical descriptor dependencies
+  - functional contract descriptor dependencies resolve to primitive or functional registry entries
+  - functional contract descriptor dependencies are non-self and duplicate-free
+  - functional contract bindings are topologically ordered by functional descriptor dependency
+  - functional rust_binding symbols resolve through their declared public module paths
+rust_binding:
+  crate: omega_functional
+  module: contract_descriptors
+  symbols:
+  - ContractDescriptors
+  - PrimitiveContractDescriptor
+  - PrimitiveContractBinding
+  - FunctionalContractBinding
+  - CORE_PRIMITIVE_CONTRACTS
+  - CORE_PRIMITIVE_CONTRACT_BINDINGS
+  - FUNCTIONAL_CONTRACT_BINDINGS
+  - contract_by_id
+  - binding_by_descriptor_id
+  - primitive_binding_by_contract_urn
+  - primitive_binding_by_canonical_file
+  - primitive_dependency_contract_urns
+  - functional_boundary_dependency_contract_urns
+  - functional_dependency_contract_urns
+  - functional_binding_by_contract_urn
+  - functional_binding_by_canonical_file
+  - functional_binding_by_rust_surface

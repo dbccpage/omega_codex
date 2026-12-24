@@ -57,23 +57,23 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Python: `atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/cochains.py`
+### Python: `atlas/ANA-004-WDP/code/witnessed_difference/cochains.py`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/cochains.py`
+- file: `atlas/ANA-004-WDP/code/witnessed_difference/cochains.py`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: record TFQ-0542
 - counts toward the grade: no
 
-### Documents and data: `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md`
+### Documents and data: `atlas/ANA-004-WDP/paper.md`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md`
+- file: `atlas/ANA-004-WDP/paper.md`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: node.source
 - counts toward the grade: no
 
 ### Documents and data: `dag/derivations/06_wdp/tfq_0542_wdp_graph_cochain_host.md`
 
-- file: [dag/derivations/06_wdp/tfq_0542_wdp_graph_cochain_host.md](../../../../../../dag/derivations/06_wdp/tfq_0542_wdp_graph_cochain_host.md)
+- file: [dag/derivations/06_wdp/tfq_0542_wdp_graph_cochain_host.md](../../../../../../06_wdp/tfq_0542_wdp_graph_cochain_host.md)
 - sha256 (`lf-normalised`): `153f845b65f5e9d337eeb0cced35931d50c06ccdf9cfa96dc97d33d68ccff293`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-0542

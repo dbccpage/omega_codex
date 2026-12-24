@@ -4,7 +4,7 @@
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** OWE-09 is the historical obligation extended on its stated terms by the Lean module. This note records the finite census. It does not replace `identifies_iff` or `unit_price_selects`. It does not claim every integer panel. It does not claim every integer direction. It does not claim every price.
 - **Counterexamples / Excluded Scope** countermodel: a third cycle. obstructs: reading the census as every integer panel. countermodel: a third orbit. obstructs: reading every orbit count as a row. countermodel: an entry of 2. obstructs: reading every integer entry as a row. countermodel: a direction coordinate of 2. obstructs: reading the box check as Separates for every integer direction. countermodel: the row \((1,-1)\) with direction \((1,1)\). obstructs: reading every panel in the class as separating, and reading one shared price as equal weights. countermodel: a price column that is not `applyM` of a tested weight and not `applyM` of a constant unit. obstructs: reading the census as every price. countermodel: `calibrated_scale`. obstructs: reading this node as that identity.
-- **Lean / Rust / Receipt Pointers** [Lean](../../../lean4/WitnessedDifference/OrbitCalibration.lean) · [Rust census](../../../code/rust/src/spine/succession/orbit_calibration.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/OrbitCalibration.json)
+- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/Math/WitnessedDifference/OrbitCalibration.lean) · [Rust census](../../../code/rust/math/information_theory/succession/orbit_calibration.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/OrbitCalibration.json)
 
 ## Census
 
@@ -52,11 +52,11 @@ The receipt `OrbitCalibration.json` records Lean 4.33.0. It allows `propext` and
 
 ## Atlas summary
 
-Source: [der_16215_orbit_calibration.md](../../../atlas/der_16215_orbit_calibration.md).
+Source: [der_16215_orbit_calibration.md](atlas_summaries/der_16215_orbit_calibration.md).
 
 The Lean module `WitnessedDifference.OrbitCalibration` is unchanged. Two strictly positive profiles that fit the same price column agree on every orbit weight exactly when the panel separates: the only invisible direction is zero. A separating panel that fits `applyM` of a constant unit recovers that unit on every orbit. `applyM` is the integer product from `WitnessedDifference.DisjointMatrix`, reused here and not rebuilt. `calibrated_scale` stays in Lean and is not this node. The receipt allows only `propext` and `Quot.sound`. This census does not claim every integer panel, every integer direction, or every price.
 
-The Rust census is `code/rust/src/spine/succession/orbit_calibration.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`. Entries, directions, and units stay integers. No floating value is formed.
+The Rust census is `code/rust/math/information_theory/succession/orbit_calibration.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`. Entries, directions, and units stay integers. No floating value is formed.
 
 - Task: check box separation, the strictly positive pair built from each invisible box direction, and recovery of a constant unit from a box residual that fits that unit's column. Comparison class: cycle counts \(0\) through \(2\), orbit counts \(0\) through \(2\), entries in \(\{-1,0,1\}\). That is the DER-16213 family, \(\sum_{r=0}^{2}\sum_{c=0}^{2} 3^{rc}=107\) panels. Direction coordinates lie in \(\{-1,0,1\}\), giving \(861\) panel-direction rows. Cost: \(363\) entry slots, \(861\) directions, \(217\) positive pairs, and \(1395\) unit-residual rows on the panels that separate on the box. A third cycle is not a row. A third orbit is not a row. An entry of \(2\) is not a row. A direction coordinate of \(2\) is not a row.
 

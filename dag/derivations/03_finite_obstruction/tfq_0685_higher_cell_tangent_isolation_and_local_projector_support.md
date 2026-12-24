@@ -18,7 +18,7 @@ lean_theorems:
   - "theorem42_one_local_isolation"
   - "theorem42_tangent_isolation"
   - "theorem42_tangent_fixed"
-rust_oracle: "code/rust/src/po/higher_cell.rs"
+rust_oracle: "code/rust/po/higher_cell.rs"
 test_tiers:
   unit: "code/rust/tests/port/po/unit.rs"
   integration: "code/rust/tests/port/po/integration.rs"
@@ -90,7 +90,7 @@ All declarations in `ProjectionObstruction.HigherCell.Theorem42_Isolation` are c
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/po/higher_cell.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

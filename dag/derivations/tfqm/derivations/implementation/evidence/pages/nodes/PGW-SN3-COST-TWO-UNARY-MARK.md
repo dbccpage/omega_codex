@@ -96,7 +96,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/05_mssn_sn/tfq_0514_sn3_cost_two_unary_mark.md`
 
-- file: [dag/derivations/05_mssn_sn/tfq_0514_sn3_cost_two_unary_mark.md](../../../../../../dag/derivations/05_mssn_sn/tfq_0514_sn3_cost_two_unary_mark.md)
+- file: [dag/derivations/05_mssn_sn/tfq_0514_sn3_cost_two_unary_mark.md](../../../../../../05_mssn_sn/tfq_0514_sn3_cost_two_unary_mark.md)
 - sha256 (`lf-normalised`): `17d0f6ca75a8f10863ee75b56ff80deb546cc2ce6e7e3dcfc9c0fab943d60beb`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-0514

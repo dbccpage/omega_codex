@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16750. Recovered claim (low value): contextual_sheaf_codebase_hollow_triangle_and_reconciliation_audit: Multi-turn pairwise constraint sheaf contextuality vs. global section reconciliation in a 3-module settlement codebase (`pricing_sheaf`, `tax_sheaf`, `settlement_sheaf`): 1. general hollow-triangle sheaf section squeeze law (scale Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L4490. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.contextual_sheaf_codebase_hollow_triangle_and_reconciliation_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16750. Recovered claim (low value): contextual_sheaf_codebase_hollow_triangle_and_reconciliation_audit: Multi-turn pairwise constraint sheaf contextuality vs. global section reconciliation in a 3-module settlement codebase (`pricing_sheaf`, `tax_sheaf`, `settlement_sheaf`): 1. general hollow-triangle sheaf section squeeze law (scale Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L4490. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.contextual_sheaf_codebase_hollow_triangle_and_reconciliation_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "c57194624751140a2da5cd6a30b51bf1518c65142cc5ef19d2d70e564fa57a91",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

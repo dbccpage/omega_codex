@@ -76,7 +76,7 @@ chromatic number. It is not a Lean statement here; Lean carries the fixture valu
 
 ## §5. Rust check
 
-`code/rust/src/spine/information/sequential_retention.rs` mirrors the definitions on carriers of
+`code/rust/math/information_theory/information/sequential_retention.rs` mirrors the definitions on carriers of
 states `(record, later, query)`. `code/rust/checks/checks_g07/tests/test_sequential_retention.rs`
 (7 tests) compares:
 

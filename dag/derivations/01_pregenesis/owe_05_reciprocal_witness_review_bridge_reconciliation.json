@@ -528,7 +528,7 @@
       "countermodel": "For direct sampling on arbitrary L² representatives, the zero function and the indicator of the countable union of all dyadic sampling grids agree almost everywhere. Direct sampling gives respectively the all-zero tower and the all-one tower. Both are compatible rational grid data and have B₂=B₃=0; their coarse means are 0 and 1 forever. Thus even perfect regularity bounds on the sampled towers cannot make evaluation on arbitrary L² representatives well-defined. For normalized examples after complexification, keep 1 off the grids and put the first Fourier character on the grids. This representative equals 1 in L² but its coarse constant-mode probability is 0 instead of 1. Both sampled towers have unit norm and uniformly bounded discrete Laplacian powers.",
       "decision": "Use explicit Fourier projection on arbitrary L² data, or an evaluation map defined on a regular representative class. Keep the completed coarse-limit result distinct from this identification and from a physical field theory.",
       "evidence": "The tail and overlap arguments and the representative countermodel are paper calculations. The finite arithmetic control checks constant towers at selected levels.",
-      "pinned_source": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+      "pinned_source": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
       "pinned_lines": [
         2549,
         2629,

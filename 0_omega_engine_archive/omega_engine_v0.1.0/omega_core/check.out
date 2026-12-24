@@ -1,0 +1,1586 @@
+   Compiling cfg-if v1.0.4
+    Checking windows-link v0.2.1
+   Compiling getrandom v0.3.4
+    Checking pin-project-lite v0.2.16
+   Compiling jobserver v0.1.34
+    Checking zerofrom v0.1.6
+   Compiling cc v1.2.56
+    Checking futures-core v0.3.32
+    Checking stable_deref_trait v1.2.1
+    Checking yoke v0.8.1
+    Checking windows_x86_64_msvc v0.53.1
+    Checking windows-sys v0.61.2
+    Checking bytes v1.11.1
+    Checking memchr v2.8.0
+   Compiling cmake v0.1.57
+    Checking windows-targets v0.53.5
+    Checking futures-sink v0.3.32
+    Checking once_cell v1.21.3
+   Compiling aws-lc-sys v0.37.1
+    Checking zerovec v0.11.5
+   Compiling pyo3-build-config v0.25.1
+    Checking windows-sys v0.60.2
+    Checking itoa v1.0.17
+    Checking socket2 v0.6.2
+    Checking serde_core v1.0.228
+    Checking mio v1.1.1
+    Checking slab v0.4.12
+    Checking tokio v1.49.0
+    Checking futures-channel v0.3.32
+    Checking serde v1.0.228
+    Checking http v1.4.0
+    Checking tinystr v0.8.2
+    Checking writeable v0.6.2
+    Checking futures-task v0.3.32
+    Checking smallvec v1.15.1
+    Checking litemap v0.8.1
+    Checking futures-io v0.3.32
+    Checking hashbrown v0.16.1
+    Checking zeroize v1.8.2
+    Checking equivalent v1.0.2
+    Checking indexmap v2.13.0
+    Checking futures-util v0.3.32
+    Checking icu_locale_core v2.1.1
+    Checking zerotrie v0.2.3
+    Checking potential_utf v0.1.4
+    Checking icu_collections v2.1.1
+    Checking icu_provider v2.1.1
+    Checking num-traits v0.2.19
+    Checking typenum v1.19.0
+    Checking rustls-pki-types v1.14.0
+    Checking http-body v1.0.1
+    Checking tracing-core v0.1.36
+    Checking untrusted v0.9.0
+    Checking tracing v0.1.44
+    Checking icu_normalizer_data v2.1.1
+    Checking icu_properties_data v2.1.2
+    Checking libc v0.2.182
+    Checking tokio-util v0.7.18
+    Checking fnv v1.0.7
+    Checking tower-service v0.3.3
+    Checking atomic-waker v1.1.2
+    Checking rand_core v0.10.0
+    Checking subtle v2.6.1
+    Checking percent-encoding v2.3.2
+    Checking try-lock v0.2.5
+    Checking want v0.3.1
+    Checking h2 v0.4.13
+    Checking generic-array v0.14.7
+    Checking icu_properties v2.1.2
+    Checking icu_normalizer v2.1.1
+    Checking crossbeam-utils v0.8.21
+    Checking httparse v1.10.1
+   Compiling pyo3-ffi v0.25.1
+   Compiling pyo3-macros-backend v0.25.1
+    Checking windows-result v0.4.1
+    Checking windows-strings v0.5.1
+    Checking bytemuck v1.25.0
+    Checking pin-utils v0.1.0
+    Checking hyper v1.8.1
+    Checking safe_arch v0.7.4
+    Checking windows-registry v0.6.1
+    Checking crossbeam-epoch v0.9.18
+    Checking idna_adapter v1.2.1
+    Checking getrandom v0.4.1
+    Checking sync_wrapper v1.0.2
+    Checking ipnet v2.11.0
+    Checking utf8_iter v1.0.4
+   Compiling regex-syntax v0.8.9
+    Checking tower-layer v0.3.3
+    Checking base64 v0.22.1
+    Checking hyper-util v0.1.20
+   Compiling logos-codegen v0.14.4
+    Checking tower v0.5.3
+    Checking idna v1.1.0
+    Checking crossbeam-deque v0.8.6
+    Checking wide v0.7.33
+    Checking zmij v1.0.21
+    Checking block-buffer v0.10.4
+    Checking crypto-common v0.1.7
+    Checking form_urlencoded v1.2.2
+    Checking num-integer v0.1.46
+    Checking num-complex v0.4.6
+    Checking approx v0.5.1
+   Compiling pyo3 v0.25.1
+    Checking aho-corasick v1.1.4
+   Compiling blake3 v1.8.3
+    Checking rawpointer v0.2.1
+    Checking cpufeatures v0.3.0
+    Checking cpufeatures v0.2.17
+    Checking either v1.15.0
+    Checking foldhash v0.1.5
+    Checking log v0.4.29
+    Checking bitflags v2.11.0
+    Checking iri-string v0.7.10
+    Checking tower-http v0.6.8
+    Checking hashbrown v0.15.5
+    Checking chacha20 v0.10.0
+    Checking regex-automata v0.4.14
+    Checking matrixmultiply v0.3.10
+    Checking simba v0.9.1
+    Checking num-rational v0.4.2
+    Checking url v2.5.8
+    Checking digest v0.10.7
+    Checking serde_json v1.0.149
+    Checking rayon-core v1.13.0
+    Checking memoffset v0.9.1
+   Compiling pyo3-macros v0.25.1
+   Compiling logos-derive v0.14.4
+    Checking http-body-util v0.1.3
+    Checking futures-executor v0.3.32
+    Checking encoding_rs v0.8.35
+    Checking fastrand v2.3.0
+    Checking constant_time_eq v0.4.2
+    Checking unsafe-libyaml v0.2.11
+    Checking minimal-lexical v0.2.1
+    Checking unindent v0.2.4
+    Checking fixedbitset v0.5.7
+    Checking mime v0.3.17
+    Checking arrayvec v0.7.6
+    Checking arrayref v0.3.9
+    Checking ryu v1.0.23
+    Checking serde_yaml v0.9.34+deprecated
+    Checking petgraph v0.8.3
+    Checking nom v7.1.3
+    Checking tempfile v3.25.0
+    Checking thiserror v2.0.18
+    Checking nalgebra v0.33.2
+    Checking futures v0.3.32
+    Checking logos v0.14.4
+    Checking rayon v1.11.0
+    Checking sha2 v0.10.9
+    Checking regex v1.12.3
+    Checking anyhow v1.0.101
+    Checking rand v0.10.0
+    Checking itertools v0.14.0
+    Checking uuid v1.22.0
+    Checking bincode v1.3.3
+    Checking erased-serde v0.3.31
+    Checking hex v0.4.3
+   Compiling aws-lc-rs v1.16.0
+   Compiling rustls v0.23.37
+    Checking rustls-webpki v0.103.9
+    Checking tokio-rustls v0.26.4
+    Checking rustls-platform-verifier v0.6.2
+    Checking hyper-rustls v0.27.7
+    Checking reqwest v0.13.2
+    Checking omega_core v0.1.0 (C:\Users\a343o\source\repos\anomalon\anomalon_kernel\omega_core)
+warning: unused import: `crate::ascent::algebra::lambdas::l172::holonomy::HolonomyElement`
+ --> anomalon_kernel\omega_core\src\compiler\geodesic_prm.rs:8:5
+  |
+8 | use crate::ascent::algebra::lambdas::l172::holonomy::HolonomyElement;
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused imports: `MaurerCartanResult` and `MaurerCartanVerdict`
+ --> anomalon_kernel\omega_core\src\compiler\geodesic_prm.rs:9:57
+  |
+9 | use crate::ascent::theory::metas::meta_12::dgla_audit::{MaurerCartanResult, MaurerCartanVerdict};
+  |                                                         ^^^^^^^^^^^^^^^^^^  ^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `itertools::iproduct`
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l028\autopoietic_iterator.rs:21:5
+   |
+21 | use itertools::iproduct;
+   |     ^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `std::f64::consts::PI`
+ --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l028\dgla_gauge.rs:1:5
+  |
+1 | use std::f64::consts::PI;
+  |     ^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `std::f64::consts::PI`
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l040\vol_iv_t3_logic_computation\computation.rs:13:5
+   |
+13 | use std::f64::consts::PI;
+   |     ^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `std::f64::consts::PI`
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l053\dielectric_functor.rs:56:5
+   |
+56 | use std::f64::consts::PI;
+   |     ^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `std::f64::consts::PI`
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l055_3\impedance_network.rs:81:5
+   |
+81 | use std::f64::consts::PI;
+   |     ^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `HashMap`
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l060_3\sql_lattice_colimit.rs:65:44
+   |
+65 | use std::collections::{BTreeMap, BTreeSet, HashMap};
+   |                                            ^^^^^^^
+
+warning: unused import: `BTreeSet`
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l060_3\json_presheaf.rs:94:34
+   |
+94 | use std::collections::{BTreeMap, BTreeSet};
+   |                                  ^^^^^^^^
+
+warning: unused import: `HashMap`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l060_3\fulltext_cosheaf.rs:116:44
+    |
+116 | use std::collections::{BTreeMap, BTreeSet, HashMap};
+    |                                            ^^^^^^^
+
+warning: unused import: `std::collections::BTreeMap`
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l063_1\internal_language.rs:58:5
+   |
+58 | use std::collections::BTreeMap;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `std::collections::BTreeMap`
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l070_2\consensus_hierarchy.rs:40:5
+   |
+40 | use std::collections::BTreeMap;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `std::collections::BTreeMap`
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l070_3\concurrency_unification.rs:44:5
+   |
+44 | use std::collections::BTreeMap;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `std::collections::BTreeMap`
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l071_2\fault_zone_logic.rs:21:5
+   |
+21 | use std::collections::BTreeMap;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `std::collections::BTreeSet`
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l071_14\categorical_imperative.rs:24:5
+   |
+24 | use std::collections::BTreeSet;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `std::collections::BTreeSet`
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l071_19\problem_of_induction.rs:50:5
+   |
+50 | use std::collections::BTreeSet;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `std::collections::BTreeMap`
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l071_21\ethics_first_philosophy.rs:43:5
+   |
+43 | use std::collections::BTreeMap;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `std::collections::BTreeMap`
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l071_22\sunyata.rs:40:5
+   |
+40 | use std::collections::BTreeMap;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `std::collections::BTreeSet`
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l071_24\undefinability_of_truth.rs:31:5
+   |
+31 | use std::collections::BTreeSet;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `std::collections::BTreeMap`
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l071_25\philosophical_topos_closure.rs:47:5
+   |
+47 | use std::collections::BTreeMap;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `VecDeque`
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l097_3\stable_norm.rs:49:33
+   |
+49 | use std::collections::{HashSet, VecDeque};
+   |                                 ^^^^^^^^
+
+warning: unused import: `BTreeMap`
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l109_1\autop_compiler.rs:64:24
+   |
+64 | use std::collections::{BTreeMap, BTreeSet};
+   |                        ^^^^^^^^
+
+warning: unused import: `std::collections::BTreeSet`
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l114\mod.rs:23:5
+   |
+23 | use std::collections::BTreeSet;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: variant `Substantia_Nigra` should have an upper camel case name
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l176\neurodegeneration.rs:41:5
+   |
+41 |     Substantia_Nigra,
+   |     ^^^^^^^^^^^^^^^^ help: convert the identifier to upper camel case: `SubstantiaNigra`
+   |
+   = note: `#[warn(non_camel_case_types)]` (part of `#[warn(nonstandard_style)]`) on by default
+
+warning: unused import: `std::f64::consts::E`
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l408\phase_transition_sheaf.rs:53:5
+   |
+53 | use std::f64::consts::E;
+   |     ^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `BTreeSet`
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l449_evolutionary_topology\fitness_landscape.rs:48:34
+   |
+48 | use std::collections::{BTreeMap, BTreeSet};
+   |                                  ^^^^^^^^
+
+warning: unused import: `std::collections::BTreeMap`
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l449_evolutionary_topology\population_genetics.rs:48:5
+   |
+48 | use std::collections::BTreeMap;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `std::collections::BTreeMap`
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l451_cell_cycle_dynamics\checkpoint_logic.rs:44:5
+   |
+44 | use std::collections::BTreeMap;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: variant `APC_Cdh1` should have an upper camel case name
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l451_cell_cycle_dynamics\cyclin_oscillations.rs:189:5
+    |
+189 |     APC_Cdh1,
+    |     ^^^^^^^^ help: convert the identifier to upper camel case: `ApcCdh1`
+
+warning: variant `APC_Cdc20` should have an upper camel case name
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l451_cell_cycle_dynamics\cyclin_oscillations.rs:191:5
+    |
+191 |     APC_Cdc20,
+    |     ^^^^^^^^^ help: convert the identifier to upper camel case: `ApcCdc20`
+
+warning: variant `SCF_Skp2` should have an upper camel case name
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l451_cell_cycle_dynamics\cyclin_oscillations.rs:193:5
+    |
+193 |     SCF_Skp2,
+    |     ^^^^^^^^ help: convert the identifier to upper camel case: `ScfSkp2`
+
+warning: variant `Clifford_T` should have an upper camel case name
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l453_quantum_computing\quantum_circuits.rs:596:5
+    |
+596 |     Clifford_T,
+    |     ^^^^^^^^^^ help: convert the identifier to upper camel case: `CliffordT`
+
+warning: variant `Rotation_CNOT` should have an upper camel case name
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l453_quantum_computing\quantum_circuits.rs:598:5
+    |
+598 |     Rotation_CNOT,
+    |     ^^^^^^^^^^^^^ help: convert the identifier to upper camel case: `RotationCnot`
+
+warning: unused import: `PI`
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l456_ml_theory\learning_theory.rs:20:27
+   |
+20 | use std::f64::consts::{E, PI};
+   |                           ^^
+
+warning: unused import: `std::collections::BTreeMap`
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l461_biological_cobordisms\cell_division.rs:45:5
+   |
+45 | use std::collections::BTreeMap;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `crate::ascent::algebra::lambdas::l014::opt::gradient_descent`
+ --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l050_2\natural_opt.rs:9:5
+  |
+9 | use crate::ascent::algebra::lambdas::l014::opt::gradient_descent;
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused imports: `Element` and `element_by_atomic_number`
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l058_1\quantum_chemistry_chain.rs:35:29
+   |
+35 | use super::periodic_table::{element_by_atomic_number, Element};
+   |                             ^^^^^^^^^^^^^^^^^^^^^^^^  ^^^^^^^
+
+warning: unexpected `cfg` condition value: `neuroscience`
+  --> anomalon_kernel\omega_core\src\ascent\engine\mod.rs:18:7
+   |
+18 | #[cfg(feature = "neuroscience")]
+   |       ^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: expected values for `feature` are: `default`, `extension-module`, `lambdas`, `sql`, and `sqlx`
+   = help: consider adding `neuroscience` as a feature in `Cargo.toml`
+   = note: see <https://doc.rust-lang.org/nightly/rustc/check-cfg/cargo-specifics.html> for more information about checking conditional configuration
+   = note: `#[warn(unexpected_cfgs)]` on by default
+
+warning: unused import: `itertools::iproduct`
+  --> anomalon_kernel\omega_core\src\ascent\engine\reasoning\proof_state.rs:24:5
+   |
+24 | use itertools::iproduct;
+   |     ^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `StarchPolymer`
+  --> anomalon_kernel\omega_core\src\ascent\engine\biology\transgenic_potato.rs:17:69
+   |
+17 | use crate::ascent::algebra::lambdas::l058_1::potato::{PotatoTensor, StarchPolymer};
+   |                                                                     ^^^^^^^^^^^^^
+
+warning: unused import: `crate::ascent::algebra::lambdas::l028::sheaf_svd::*`
+  --> anomalon_kernel\omega_core\src\ascent\engine\pontius_pilate.rs:61:5
+   |
+61 | use crate::ascent::algebra::lambdas::l028::sheaf_svd::*;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: variable does not need to be mutable
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l023_1\lefschetz_thimble.rs:255:9
+    |
+255 |     let mut res: Vec<Vec<C64>> = (0..n)
+    |         ----^^^
+    |         |
+    |         help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: variable does not need to be mutable
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l028\derivation_chain.rs:271:9
+    |
+271 |     let mut section = initial_section.clone();
+    |         ----^^^^^^^
+    |         |
+    |         help: remove this `mut`
+
+warning: variable does not need to be mutable
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l028\derivation_chain.rs:275:9
+    |
+275 |     let mut l1_first_signal: Option<usize> = None;
+    |         ----^^^^^^^^^^^^^^^
+    |         |
+    |         help: remove this `mut`
+
+warning: variable does not need to be mutable
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l028\derivation_chain.rs:276:9
+    |
+276 |     let mut l2_first_signal: Option<usize> = None;
+    |         ----^^^^^^^^^^^^^^^
+    |         |
+    |         help: remove this `mut`
+
+warning: variable does not need to be mutable
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l028\derivation_chain.rs:277:9
+    |
+277 |     let mut linf_first_signal: Option<usize> = None;
+    |         ----^^^^^^^^^^^^^^^^^
+    |         |
+    |         help: remove this `mut`
+
+warning: unused variable: `lam_re`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l028\fourier_born.rs:656:22
+    |
+656 |                 let (lam_re, lam_im) = eigenvalues[k];
+    |                      ^^^^^^ help: if this is intentional, prefix it with an underscore: `_lam_re`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `lam_im`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l028\fourier_born.rs:656:30
+    |
+656 |                 let (lam_re, lam_im) = eigenvalues[k];
+    |                              ^^^^^^ help: if this is intentional, prefix it with an underscore: `_lam_im`
+
+warning: unused variable: `nd`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l028\dgla_gauge.rs:137:21
+    |
+137 |                 for nd in 0..=4 {
+    |                     ^^ help: if this is intentional, prefix it with an underscore: `_nd`
+
+warning: unused variable: `xy_end_exclusive`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l034_4\formal_grammar.rs:421:52
+    |
+421 |     let violated = (0..pumping_length.min(n)).any(|xy_end_exclusive| {
+    |                                                    ^^^^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_xy_end_exclusive`
+
+warning: unused variable: `state`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l039\complex_attractors.rs:414:10
+    |
+414 |     let (state, trajectory, fixed_points, phase_transition_scale) = (0..steps).fold(
+    |          ^^^^^ help: if this is intentional, prefix it with an underscore: `_state`
+
+warning: value assigned to `verdict_str` is never read
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l040\synthetic_autop_generator.rs:99:27
+   |
+99 |     let mut verdict_str = String::new();
+   |                           ^^^^^^^^^^^^^
+   |
+   = help: maybe it is overwritten before being read?
+   = note: `#[warn(unused_assignments)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `k_b`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l040\synthetic_autop_generator.rs:445:13
+    |
+445 |         let k_b = 1.380649e-23; // Boltzmann constant J/K
+    |             ^^^
+    |
+help: you might have meant to pattern match on the similarly named constant `K_B`
+    |
+445 -         let k_b = 1.380649e-23; // Boltzmann constant J/K
+445 +         let ascent::theory::metas::meta_18::constructor_verdict::K_B = 1.380649e-23; // Boltzmann constant J/K
+    |
+help: if this is intentional, prefix it with an underscore
+    |
+445 |         let _k_b = 1.380649e-23; // Boltzmann constant J/K
+    |             +
+
+warning: variable does not need to be mutable
+    --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l040\synthetic_autop_generator.rs:1741:21
+     |
+1741 |                 let mut cost = self.rng.range_f64(10.0, 500.0);
+     |                     ----^^^^
+     |                     |
+     |                     help: remove this `mut`
+
+warning: unused variable: `n`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l040\vol_iv_t4_logic_computation.rs:264:9
+    |
+264 |     let n = valuations.len();
+    |         ^ help: if this is intentional, prefix it with an underscore: `_n`
+
+warning: variable does not need to be mutable
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l050\info_geo.rs:196:9
+    |
+196 |     let mut aug: Vec<Vec<f64>> = fisher.iter()
+    |         ----^^^
+    |         |
+    |         help: remove this `mut`
+
+warning: unused variable: `barrier_initial`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l055_2\receptor_sheaf.rs:272:5
+    |
+272 |     barrier_initial: BarrierState,
+    |     ^^^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_barrier_initial`
+
+warning: unused variable: `i`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l060_3\json_presheaf.rs:659:27
+    |
+659 |             .filter_map(|(i, child_path)| {
+    |                           ^ help: if this is intentional, prefix it with an underscore: `_i`
+
+warning: unused variable: `u`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l060_4\spatial_sheaf.rs:318:5
+    |
+318 |     u: &BoundingBox,
+    |     ^ help: if this is intentional, prefix it with an underscore: `_u`
+
+warning: unused variable: `u`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l060_5\bitemporal_presheaf.rs:527:5
+    |
+527 |     u: &TimeInterval,
+    |     ^ help: if this is intentional, prefix it with an underscore: `_u`
+
+warning: unused variable: `i`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l060_7\kan_extension_optimizer.rs:188:24
+    |
+188 |                 .map(|(i, t)| {
+    |                        ^ help: if this is intentional, prefix it with an underscore: `_i`
+
+warning: unused variable: `workload`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l060_7\kan_extension_optimizer.rs:308:5
+    |
+308 |     workload: &[QueryExpr],
+    |     ^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_workload`
+
+warning: unused variable: `all_subs`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l060_7\kan_extension_optimizer.rs:425:9
+    |
+425 |     let all_subs: Vec<&QueryExpr> = queries.iter().collect();
+    |         ^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_all_subs`
+
+warning: unused variable: `bed_thickness`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l071_5\h_principle_folding.rs:278:36
+    |
+278 | pub fn tight_fold(n_points: usize, bed_thickness: f64) -> FoldProfile {
+    |                                    ^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_bed_thickness`
+
+warning: variable does not need to be mutable
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l079\a_infinity.rs:932:29
+    |
+932 |                         let mut merged: Vec<usize> = Vec::with_capacity(k1.len() + k2.len());
+    |                             ----^^^^^^
+    |                             |
+    |                             help: remove this `mut`
+
+warning: variable does not need to be mutable
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l079\a_infinity.rs:934:30
+    |
+934 |                         let (mut i, mut j) = (0, 0);
+    |                              ----^
+    |                              |
+    |                              help: remove this `mut`
+
+warning: variable does not need to be mutable
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l079\a_infinity.rs:934:37
+    |
+934 |                         let (mut i, mut j) = (0, 0);
+    |                                     ----^
+    |                                     |
+    |                                     help: remove this `mut`
+
+warning: unused variable: `merged`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l079\a_infinity.rs:922:26
+    |
+922 |                     let (merged, swaps) = k1.iter().chain(k2.iter())
+    |                          ^^^^^^ help: if this is intentional, prefix it with an underscore: `_merged`
+
+warning: unused variable: `swaps`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l079\a_infinity.rs:922:34
+    |
+922 |                     let (merged, swaps) = k1.iter().chain(k2.iter())
+    |                                  ^^^^^ help: if this is intentional, prefix it with an underscore: `_swaps`
+
+warning: unused variable: `merged`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l079\a_infinity.rs:932:29
+    |
+932 |                         let mut merged: Vec<usize> = Vec::with_capacity(k1.len() + k2.len());
+    |                             ^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_merged`
+
+warning: unused variable: `i`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l079\a_infinity.rs:934:30
+    |
+934 |                         let (mut i, mut j) = (0, 0);
+    |                              ^^^^^ help: if this is intentional, prefix it with an underscore: `_i`
+
+warning: unused variable: `j`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l079\a_infinity.rs:934:37
+    |
+934 |                         let (mut i, mut j) = (0, 0);
+    |                                     ^^^^^ help: if this is intentional, prefix it with an underscore: `_j`
+
+warning: unused variable: `i`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l079\kan_finite.rs:511:32
+    |
+511 |                         .map(|(i, (j, f_name))| {
+    |                                ^ help: if this is intentional, prefix it with an underscore: `_i`
+
+warning: unused variable: `s1`
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l082\sheaves.rs:16:45
+   |
+16 | pub fn gluing_condition_check<S: PartialEq>(s1: &S, s2: &S, restriction1: &S, restriction2: &S) -> bool {
+   |                                             ^^ help: if this is intentional, prefix it with an underscore: `_s1`
+
+warning: unused variable: `s2`
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l082\sheaves.rs:16:53
+   |
+16 | pub fn gluing_condition_check<S: PartialEq>(s1: &S, s2: &S, restriction1: &S, restriction2: &S) -> bool {
+   |                                                     ^^ help: if this is intentional, prefix it with an underscore: `_s2`
+
+warning: unused variable: `sections_per_open`
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l082\sheaves.rs:22:21
+   |
+22 | pub fn cech_h0_rank(sections_per_open: &[usize], n_global: usize) -> usize { n_global }
+   |                     ^^^^^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_sections_per_open`
+
+warning: unused variable: `idx`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l097_2\tqft.rs:223:13
+    |
+223 |         let idx = |i: usize, j: usize| i * n + j;
+    |             ^^^ help: if this is intentional, prefix it with an underscore: `_idx`
+
+warning: unused variable: `result`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l097_2\derived_tqft.rs:902:21
+    |
+902 |                 let result: Vec<f64> = (0..dim)
+    |                     ^^^^^^ help: if this is intentional, prefix it with an underscore: `_result`
+
+warning: unused variable: `target_dim`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l097_2\factorization_algebra.rs:272:13
+    |
+272 |         let target_dim = self.coefficients.len();
+    |             ^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_target_dim`
+
+warning: unused variable: `target_dim`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l097_2\factorization_algebra.rs:476:13
+    |
+476 |         let target_dim = d_matrix.len();
+    |             ^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_target_dim`
+
+warning: value assigned to `end` is never read
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l097_2\temperley_lieb.rs:218:27
+    |
+218 |             let mut end = start;
+    |                           ^^^^^
+    |
+    = help: maybe it is overwritten before being read?
+
+warning: unused variable: `n`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l112\dining_philosophers.rs:147:35
+    |
+147 | pub fn dijkstra_solution_deadlock(n: usize) -> DiningVerdict {
+    |                                   ^ help: if this is intentional, prefix it with an underscore: `_n`
+
+warning: variable does not need to be mutable
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l422_fault_network_homeomorphism\fault_network.rs:123:50
+    |
+123 |             let find = |parent: &mut Vec<usize>, mut x: usize| -> usize {
+    |                                                  ----^
+    |                                                  |
+    |                                                  help: remove this `mut`
+
+warning: value assigned to `root` is never read
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l422_fault_network_homeomorphism\fault_network.rs:124:32
+    |
+124 |                 let mut root = x;
+    |                                ^
+    |
+    = help: maybe it is overwritten before being read?
+
+warning: variable does not need to be mutable
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l424_betti_fracture_sets\fracture_sets.rs:97:50
+   |
+97 |             let find = |parent: &mut Vec<usize>, mut x: usize| -> usize {
+   |                                                  ----^
+   |                                                  |
+   |                                                  help: remove this `mut`
+
+warning: unused variable: `sin_alpha`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l444_geographic_coordinate_manifold\coordinate_manifold.rs:203:47
+    |
+203 |     let (lambda, sin_sigma, cos_sigma, sigma, sin_alpha, cos2_alpha, cos_2sigma_m, iters) =
+    |                                               ^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_sin_alpha`
+
+warning: unused variable: `k`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l449_evolutionary_topology\fitness_landscape.rs:349:9
+    |
+349 |     let k = landscape.params.k_epistasis as f64;
+    |         ^
+    |
+help: you might have meant to pattern match on the similarly named constant `C`
+    |
+349 -     let k = landscape.params.k_epistasis as f64;
+349 +     let ascent::algebra::lambdas::l065_1::cft_advanced::ising::C = landscape.params.k_epistasis as f64;
+    |
+help: if this is intentional, prefix it with an underscore
+    |
+349 |     let _k = landscape.params.k_epistasis as f64;
+    |         +
+
+warning: variable does not need to be mutable
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l450_metabolic_networks\flux_balance.rs:315:9
+    |
+315 |     let mut current = FluxVector { fluxes: initial };
+    |         ----^^^^^^^
+    |         |
+    |         help: remove this `mut`
+
+warning: unused variable: `objective`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l450_metabolic_networks\flux_balance.rs:426:5
+    |
+426 |     objective: &ObjectiveFunction,
+    |     ^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_objective`
+
+warning: unused variable: `opt_val`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l450_metabolic_networks\flux_balance.rs:429:9
+    |
+429 |     let opt_val = optimum.objective_value;
+    |         ^^^^^^^ help: if this is intentional, prefix it with an underscore: `_opt_val`
+
+warning: unused variable: `is_cooperative`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l450_metabolic_networks\enzyme_kinetics.rs:286:9
+    |
+286 |     let is_cooperative = (n - 1.0).abs() > 0.1;
+    |         ^^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_is_cooperative`
+
+warning: unused variable: `n_metabolites`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l450_metabolic_networks\pathway_analysis.rs:223:9
+    |
+223 |     let n_metabolites = stoichiometry.len();
+    |         ^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_n_metabolites`
+
+warning: unused variable: `base_s`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l450_metabolic_networks\pathway_analysis.rs:452:25
+    |
+452 |         .flat_map(|(s, &base_s)| {
+    |                         ^^^^^^ help: if this is intentional, prefix it with an underscore: `_base_s`
+
+warning: unused variable: `n_enzymes`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l450_metabolic_networks\pathway_analysis.rs:441:5
+    |
+441 |     n_enzymes: usize,
+    |     ^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_n_enzymes`
+
+warning: unused variable: `substrate_index`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l450_metabolic_networks\pathway_analysis.rs:605:5
+    |
+605 |     substrate_index: usize,
+    |     ^^^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_substrate_index`
+
+warning: unused variable: `product_index`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l450_metabolic_networks\pathway_analysis.rs:606:5
+    |
+606 |     product_index: usize,
+    |     ^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_product_index`
+
+error[E0382]: use of moved value: `portrait`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l451_cell_cycle_dynamics\cyclin_oscillations.rs:606:49
+    |
+580 |     let portrait = analyze_phase_portrait(&trajectory);
+    |         -------- move occurs because `portrait` has type `PhasePortrait`, which does not implement the `Copy` trait
+...
+604 |         portrait,
+    |         -------- value moved here
+605 |         inferred_phase,
+606 |         is_cycling: portrait.is_oscillating && !portrait.is_damped,
+    |                                                 ^^^^^^^^^^^^^^^^^^ value used here after move
+    |
+help: consider cloning the value if the performance cost is acceptable
+    |
+604 |         portrait: portrait.clone(),
+    |                 ++++++++++++++++++
+
+warning: variable does not need to be mutable
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l452_information_theory\information.rs:601:17
+    |
+601 |             let mut nodes: Vec<HuffmanNode> = dist.probs
+    |                 ----^^^^^
+    |                 |
+    |                 help: remove this `mut`
+
+error[E0373]: closure may outlive the current function, but it borrows `b`, which is owned by the current function
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l454_compiler_theory\compilers.rs:394:37
+    |
+394 | ...                   .filter(|(_, p)| p.lhs == b)
+    |                               ^^^^^^^^          - `b` is borrowed here
+    |                               |
+    |                               may outlive borrowed value `b`
+    |
+note: closure is returned here
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l454_compiler_theory\compilers.rs:393:25
+    |
+393 | /                         self.productions.iter().enumerate()
+394 | |                             .filter(|(_, p)| p.lhs == b)
+395 | |                             .map(|(idx, _)| LR0Item { production_idx: idx, dot_position: 0 })
+    | |_____________________________________________________________________________________________^
+help: to force the closure to take ownership of `b` (and any other referenced variables), use the `move` keyword
+    |
+394 |                             .filter(move |(_, p)| p.lhs == b)
+    |                                     ++++
+
+error[E0716]: temporary value dropped while borrowed
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l455_concurrency_theory\process_calculi.rs:545:66
+    |
+545 |                             tau_closure.get(&q_prime).unwrap_or(&BTreeSet::new());
+    |                                                                  ^^^^^^^^^^^^^^^ - temporary value is freed at the end of this statement
+    |                                                                  |
+    |                                                                  creates a temporary value which is freed while still in use
+546 |                         qs.iter().for_each(|&q| {
+    |                         -- borrow later used here
+    |
+help: consider using a `let` binding to create a longer lived value
+    |
+544 ~                         let binding = BTreeSet::new();
+545 ~                         let qs: &BTreeSet<ProcessId> =
+546 ~                             tau_closure.get(&q_prime).unwrap_or(&binding);
+    |
+
+error[E0716]: temporary value dropped while borrowed
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l455_concurrency_theory\process_calculi.rs:538:85
+    |
+538 |                 let p_primes: &BTreeSet<ProcessId> = tau_closure.get(&p).unwrap_or(&BTreeSet::new());
+    |                                                                                     ^^^^^^^^^^^^^^^ - temporary value is freed at the end of this statement
+    |                                                                                     |
+    |                                                                                     creates a temporary value which is freed while still in use
+...
+541 |                 p_primes.iter().for_each(|&p_prime| {
+    |                 -------- borrow later used here
+    |
+help: consider using a `let` binding to create a longer lived value
+    |
+538 ~                 let binding = BTreeSet::new();
+539 ~                 let p_primes: &BTreeSet<ProcessId> = tau_closure.get(&p).unwrap_or(&binding);
+    |
+
+warning: unused variable: `delta`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l456_ml_theory\learning_theory.rs:477:70
+    |
+477 |     pub fn vc_bound(epsilon: f64, sample_size: usize, vc_dim: usize, delta: f64) -> Self {
+    |                                                                      ^^^^^ help: if this is intentional, prefix it with an underscore: `_delta`
+
+warning: unused variable: `noise_intensity`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l459_waddington_landscape\cell_fate.rs:347:5
+    |
+347 |     noise_intensity: f64,
+    |     ^^^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_noise_intensity`
+
+error[E0382]: borrow of moved value: `state`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l459_waddington_landscape\cell_fate.rs:511:33
+    |
+505 |         |(state, _converged), _| {
+    |           ----- move occurs because `state` has type `Vec<f64>`, which does not implement the `Copy` trait
+...
+510 |                 .then(|| Err((state, true)))
+    |                       --      ----- variable moved due to use in closure
+    |                       |
+    |                       value moved into closure here
+511 |                 .unwrap_or_else(|| {
+    |                                 ^^ value borrowed here after move
+512 |                     let new_state: Vec<f64> = state
+    |                                               ----- borrow occurs due to use in closure
+    |
+help: consider cloning the value if the performance cost is acceptable
+    |
+510 |                 .then(|| Err((state.clone(), true)))
+    |                                    ++++++++
+
+warning: unused variable: `target_gene_idx`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l459_waddington_landscape\gene_regulatory_network.rs:166:5
+    |
+166 |     target_gene_idx: usize,
+    |     ^^^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_target_gene_idx`
+
+error[E0382]: borrow of moved value: `state`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l459_waddington_landscape\gene_regulatory_network.rs:305:41
+    |
+299 |                 |(state, _), _| {
+    |                   ----- move occurs because `state` has type `Vec<f64>`, which does not implement the `Copy` trait
+...
+304 |                         .then(|| Err((state, true)))
+    |                               --      ----- variable moved due to use in closure
+    |                               |
+    |                               value moved into closure here
+305 |                         .unwrap_or_else(|| {
+    |                                         ^^ value borrowed here after move
+306 |                             let new_state: Vec<f64> = state
+    |                                                       ----- borrow occurs due to use in closure
+    |
+help: consider cloning the value if the performance cost is acceptable
+    |
+304 |                         .then(|| Err((state.clone(), true)))
+    |                                            ++++++++
+
+error[E0382]: borrow of moved value: `state`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l459_waddington_landscape\gene_regulatory_network.rs:725:33
+    |
+719 |         |(state, _), _| {
+    |           ----- move occurs because `state` has type `Vec<f64>`, which does not implement the `Copy` trait
+...
+724 |                 .then(|| Err((state, true)))
+    |                       --      ----- variable moved due to use in closure
+    |                       |
+    |                       value moved into closure here
+725 |                 .unwrap_or_else(|| {
+    |                                 ^^ value borrowed here after move
+726 |                     let new_state: Vec<f64> = state
+    |                                               ----- borrow occurs due to use in closure
+    |
+help: consider cloning the value if the performance cost is acceptable
+    |
+724 |                 .then(|| Err((state.clone(), true)))
+    |                                    ++++++++
+
+error[E0382]: borrow of moved value: `state`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l459_waddington_landscape\landscape_topology.rs:253:92
+    |
+241 |         |(state, work_acc), _| {
+    |           ----- move occurs because `state` has type `Vec<f64>`, which does not implement the `Copy` trait
+...
+253 |             (f_norm < 1e-10 || dist < 1e-6).then(|| Err((state, work_acc))).unwrap_or_else(|| {
+    |                                                  --      -----                             ^^ value borrowed here after move
+    |                                                  |       |
+    |                                                  |       variable moved due to use in closure
+    |                                                  value moved into closure here
+254 |                 // Step in direction of -F (descent toward attractor)
+255 |                 let new_state: Vec<f64> = state
+    |                                           ----- borrow occurs due to use in closure
+    |
+help: consider cloning the value if the performance cost is acceptable
+    |
+253 |             (f_norm < 1e-10 || dist < 1e-6).then(|| Err((state.clone(), work_acc))).unwrap_or_else(|| {
+    |                                                               ++++++++
+
+error[E0382]: borrow of moved value: `state`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l459_waddington_landscape\landscape_topology.rs:306:77
+    |
+302 |         |(state, _converged), _| {
+    |           ----- move occurs because `state` has type `Vec<f64>`, which does not implement the `Copy` trait
+...
+306 |             (f_norm < tolerance).then(|| Err((state, true))).unwrap_or_else(|| {
+    |                                       --      -----                         ^^ value borrowed here after move
+    |                                       |       |
+    |                                       |       variable moved due to use in closure
+    |                                       value moved into closure here
+307 |                 let new_state: Vec<f64> = state
+    |                                           ----- borrow occurs due to use in closure
+    |
+help: consider cloning the value if the performance cost is acceptable
+    |
+306 |             (f_norm < tolerance).then(|| Err((state.clone(), true))).unwrap_or_else(|| {
+    |                                                    ++++++++
+
+warning: unused variable: `i`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l459_waddington_landscape\landscape_topology.rs:573:20
+    |
+573 |             .map(|(i, (_, edges))| {
+    |                    ^ help: if this is intentional, prefix it with an underscore: `_i`
+
+warning: unused variable: `i`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l459_waddington_landscape\landscape_topology.rs:613:20
+    |
+613 |             .map(|(i, (_, edges))| {
+    |                    ^ help: if this is intentional, prefix it with an underscore: `_i`
+
+error[E0507]: cannot move out of `adj_sets`, a captured variable in an `FnMut` closure
+    --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l460_graph_algorithms\graph_theory.rs:1009:41
+     |
+ 998 |     let adj_sets: Vec<BTreeSet<usize>> = graph.adjacency
+     |         --------  -------------------- move occurs because `adj_sets` has type `Vec<BTreeSet<usize>>`, which does not implement the `Copy` trait
+     |         |
+     |         captured outer variable
+...
+1008 |                 (l+1..k).flat_map(move |m| {
+     |                                   -------- captured by this `FnMut` closure
+1009 |                     (m+1..k).filter_map(move |p| {
+     |                                         ^^^^^^^^ `adj_sets` is moved here
+...
+1013 |                                 a >= b || adj_sets[va].contains(&vb)
+     |                                           -------- variable moved due to use in closure
+     |
+help: `Fn` and `FnMut` closures require captured values to be able to be consumed multiple times, but `FnOnce` closures may consume them only once
+    --> /rustc/e370b60cf2b0d3e4b55923ec1558c5b5f8970cfb/library\core\src\iter\traits\iterator.rs:1521:11
+help: consider cloning the value before moving it into the closure
+     |
+1009 ~                     (m+1..k).filter_map({
+1010 +                     let value = adj_sets.clone();
+1011 ~                     move |p| {
+1012 |                         let verts = [candidates[i], candidates[j], candidates[l], candidates[m], candidates[p]];
+1013 |                         let all_connected = verts.iter().enumerate().all(|(a, &va)| {
+1014 |                             verts.iter().enumerate().all(|(b, &vb)| {
+1015 ~                                 a >= b || value[va].contains(&vb)
+1016 |                             })
+1017 |                         });
+1018 |                         all_connected.then(|| verts.to_vec())
+1019 ~                     }
+1020 ~                     })
+     |
+
+error[E0507]: cannot move out of `adj_sets`, a captured variable in an `FnMut` closure
+    --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l460_graph_algorithms\graph_theory.rs:1008:35
+     |
+ 998 |     let adj_sets: Vec<BTreeSet<usize>> = graph.adjacency
+     |         --------  -------------------- move occurs because `adj_sets` has type `Vec<BTreeSet<usize>>`, which does not implement the `Copy` trait
+     |         |
+     |         captured outer variable
+...
+1007 |             (j+1..k).flat_map(move |l| {
+     |                               -------- captured by this `FnMut` closure
+1008 |                 (l+1..k).flat_map(move |m| {
+     |                                   ^^^^^^^^ `adj_sets` is moved here
+...
+1013 |                                 a >= b || adj_sets[va].contains(&vb)
+     |                                           -------- variable moved due to use in closure
+     |
+help: `Fn` and `FnMut` closures require captured values to be able to be consumed multiple times, but `FnOnce` closures may consume them only once
+    --> /rustc/e370b60cf2b0d3e4b55923ec1558c5b5f8970cfb/library\core\src\iter\traits\iterator.rs:1521:11
+help: consider cloning the value before moving it into the closure
+     |
+1008 ~                 (l+1..k).flat_map({
+1009 +                 let value = adj_sets.clone();
+1010 ~                 move |m| {
+1011 |                     (m+1..k).filter_map(move |p| {
+ ...
+1014 |                             verts.iter().enumerate().all(|(b, &vb)| {
+1015 ~                                 a >= b || value[va].contains(&vb)
+1016 |                             })
+ ...
+1019 |                     })
+1020 ~                 }
+1021 ~                 })
+     |
+
+error[E0507]: cannot move out of `adj_sets`, a captured variable in an `FnMut` closure
+    --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l460_graph_algorithms\graph_theory.rs:1007:31
+     |
+ 998 |     let adj_sets: Vec<BTreeSet<usize>> = graph.adjacency
+     |         --------  -------------------- move occurs because `adj_sets` has type `Vec<BTreeSet<usize>>`, which does not implement the `Copy` trait
+     |         |
+     |         captured outer variable
+...
+1006 |         (i+1..k).flat_map(move |j| {
+     |                           -------- captured by this `FnMut` closure
+1007 |             (j+1..k).flat_map(move |l| {
+     |                               ^^^^^^^^ `adj_sets` is moved here
+...
+1013 |                                 a >= b || adj_sets[va].contains(&vb)
+     |                                           -------- variable moved due to use in closure
+     |
+help: `Fn` and `FnMut` closures require captured values to be able to be consumed multiple times, but `FnOnce` closures may consume them only once
+    --> /rustc/e370b60cf2b0d3e4b55923ec1558c5b5f8970cfb/library\core\src\iter\traits\iterator.rs:1521:11
+help: consider cloning the value before moving it into the closure
+     |
+1007 ~             (j+1..k).flat_map({
+1008 +             let value = adj_sets.clone();
+1009 ~             move |l| {
+1010 |                 (l+1..k).flat_map(move |m| {
+ ...
+1014 |                             verts.iter().enumerate().all(|(b, &vb)| {
+1015 ~                                 a >= b || value[va].contains(&vb)
+1016 |                             })
+ ...
+1020 |                 })
+1021 ~             }
+1022 ~             })
+     |
+
+error[E0507]: cannot move out of `adj_sets`, a captured variable in an `FnMut` closure
+    --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l460_graph_algorithms\graph_theory.rs:1006:27
+     |
+ 998 |     let adj_sets: Vec<BTreeSet<usize>> = graph.adjacency
+     |         --------  -------------------- move occurs because `adj_sets` has type `Vec<BTreeSet<usize>>`, which does not implement the `Copy` trait
+     |         |
+     |         captured outer variable
+...
+1005 |     (0..k).flat_map(|i| {
+     |                     --- captured by this `FnMut` closure
+1006 |         (i+1..k).flat_map(move |j| {
+     |                           ^^^^^^^^ `adj_sets` is moved here
+...
+1013 |                                 a >= b || adj_sets[va].contains(&vb)
+     |                                           -------- variable moved due to use in closure
+     |
+help: `Fn` and `FnMut` closures require captured values to be able to be consumed multiple times, but `FnOnce` closures may consume them only once
+    --> /rustc/e370b60cf2b0d3e4b55923ec1558c5b5f8970cfb/library\core\src\iter\traits\iterator.rs:1521:11
+help: consider cloning the value before moving it into the closure
+     |
+1006 ~         (i+1..k).flat_map({
+1007 +         let value = adj_sets.clone();
+1008 ~         move |j| {
+1009 |             (j+1..k).flat_map(move |l| {
+ ...
+1014 |                             verts.iter().enumerate().all(|(b, &vb)| {
+1015 ~                                 a >= b || value[va].contains(&vb)
+1016 |                             })
+ ...
+1021 |             })
+1022 ~         }
+1023 ~         })
+     |
+
+error: captured variable cannot escape `FnMut` closure body
+    --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l460_graph_algorithms\graph_theory.rs:1052:25
+     |
+1045 |                   let remaining: Vec<usize> = vertices.iter()
+     |                       --------- variable defined here
+...
+1051 |                       remaining[ri+1..].iter().enumerate().flat_map(move |(si, &s)| {
+     |                                                                                   - inferred to be a `FnMut` closure
+1052 |                           remaining[ri+1+si+1..].iter().filter_map(move |&t| {
+     |                           ^--------
+     |                           |
+     |  _________________________variable captured here
+     | |
+1053 | |                             let b = [r, s, t];
+1054 | |                             // Check all edges between a and b exist
+1055 | |                             let all_edges = a.iter().all(|&av| {
+...    |
+1058 | |                             all_edges.then(|| (a.to_vec(), b.to_vec()))
+1059 | |                         })
+     | |__________________________^ returns a closure that contains a reference to a captured variable, which then escapes the closure body
+     |
+     = note: `FnMut` closures only have access to their captured variables while they are executing...
+     = note: ...therefore, they cannot allow references to captured variables to escape
+
+error[E0507]: cannot move out of `adj_sets`, a captured variable in an `FnMut` closure
+    --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l460_graph_algorithms\graph_theory.rs:1052:66
+     |
+1032 |     let adj_sets: Vec<BTreeSet<usize>> = graph.adjacency
+     |         --------  -------------------- move occurs because `adj_sets` has type `Vec<BTreeSet<usize>>`, which does not implement the `Copy` trait
+     |         |
+     |         captured outer variable
+...
+1051 |                     remaining[ri+1..].iter().enumerate().flat_map(move |(si, &s)| {
+     |                                                                   --------------- captured by this `FnMut` closure
+1052 |                         remaining[ri+1+si+1..].iter().filter_map(move |&t| {
+     |                                                                  ^^^^^^^^^ `adj_sets` is moved here
+...
+1056 |                                 b.iter().all(|&bv| adj_sets[av].contains(&bv))
+     |                                                    -------- variable moved due to use in closure
+     |
+help: `Fn` and `FnMut` closures require captured values to be able to be consumed multiple times, but `FnOnce` closures may consume them only once
+    --> /rustc/e370b60cf2b0d3e4b55923ec1558c5b5f8970cfb/library\core\src\iter\traits\iterator.rs:1521:11
+help: consider cloning the value before moving it into the closure
+     |
+1052 ~                         remaining[ri+1+si+1..].iter().filter_map({
+1053 +                         let value = adj_sets.clone();
+1054 ~                         move |&t| {
+1055 |                             let b = [r, s, t];
+1056 |                             // Check all edges between a and b exist
+1057 |                             let all_edges = a.iter().all(|&av| {
+1058 ~                                 b.iter().all(|&bv| value[av].contains(&bv))
+1059 |                             });
+1060 |                             all_edges.then(|| (a.to_vec(), b.to_vec()))
+1061 ~                         }
+1062 ~                         })
+     |
+
+error: captured variable cannot escape `FnMut` closure body
+    --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l460_graph_algorithms\graph_theory.rs:1051:21
+     |
+1045 |                   let remaining: Vec<usize> = vertices.iter()
+     |                       --------- variable defined here
+...
+1050 |                   remaining.iter().enumerate().flat_map(move |(ri, &r)| {
+     |                                                                       - inferred to be a `FnMut` closure
+1051 |                       remaining[ri+1..].iter().enumerate().flat_map(move |(si, &s)| {
+     |                       ^--------
+     |                       |
+     |  _____________________variable captured here
+     | |
+1052 | |                         remaining[ri+1+si+1..].iter().filter_map(move |&t| {
+1053 | |                             let b = [r, s, t];
+...    |
+1059 | |                         })
+1060 | |                     })
+     | |______________________^ returns a closure that contains a reference to a captured variable, which then escapes the closure body
+     |
+     = note: `FnMut` closures only have access to their captured variables while they are executing...
+     = note: ...therefore, they cannot allow references to captured variables to escape
+
+error[E0505]: cannot move out of `remaining` because it is borrowed
+    --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l460_graph_algorithms\graph_theory.rs:1051:67
+     |
+1045 |                   let remaining: Vec<usize> = vertices.iter()
+     |                       --------- binding `remaining` declared here
+...
+1050 |                   remaining.iter().enumerate().flat_map(move |(ri, &r)| {
+     |                                                                       - return type of closure is FlatMap<Enumerate<std::slice::Iter<'1, usize>>, FilterMap<std::slice::Iter<'_, usize>, {closure@anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l460_graph_algorithms\graph_theory.rs:1052:66: 1052:75}>, {closure@anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l460_graph_algorithms\graph_theory.rs:1051:67: 1051:82}>
+1051 |                       remaining[ri+1..].iter().enumerate().flat_map(move |(si, &s)| {
+     |                       ---------                                     ^^^^^^^^^^^^^^^ move out of `remaining` occurs here
+     |                       |
+     |  _____________________borrow of `remaining` occurs here
+     | |
+1052 | |                         remaining[ri+1+si+1..].iter().filter_map(move |&t| {
+     | |                         --------- move occurs due to use in closure
+1053 | |                             let b = [r, s, t];
+...    |
+1059 | |                         })
+1060 | |                     })
+     | |______________________- returning this value requires that `remaining` is borrowed for `'1`
+     |
+help: consider cloning the value before moving it into the closure
+     |
+1051 ~                     remaining[ri+1..].iter().enumerate().flat_map({
+1052 +                     let value = remaining.clone();
+1053 ~                     move |(si, &s)| {
+1054 ~                         value[ri+1+si+1..].iter().filter_map(move |&t| {
+1055 |                             let b = [r, s, t];
+ ...
+1061 |                         })
+1062 ~                     }
+1063 ~                     })
+     |
+
+error[E0507]: cannot move out of `remaining`, a captured variable in an `FnMut` closure
+    --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l460_graph_algorithms\graph_theory.rs:1051:67
+     |
+1045 |                 let remaining: Vec<usize> = vertices.iter()
+     |                     ---------  ---------- move occurs because `remaining` has type `Vec<usize>`, which does not implement the `Copy` trait
+     |                     |
+     |                     captured outer variable
+...
+1050 |                 remaining.iter().enumerate().flat_map(move |(ri, &r)| {
+     |                                                       --------------- captured by this `FnMut` closure
+1051 |                     remaining[ri+1..].iter().enumerate().flat_map(move |(si, &s)| {
+     |                                                                   ^^^^^^^^^^^^^^^ `remaining` is moved here
+1052 |                         remaining[ri+1+si+1..].iter().filter_map(move |&t| {
+     |                         --------- variable moved due to use in closure
+     |
+help: `Fn` and `FnMut` closures require captured values to be able to be consumed multiple times, but `FnOnce` closures may consume them only once
+    --> /rustc/e370b60cf2b0d3e4b55923ec1558c5b5f8970cfb/library\core\src\iter\traits\iterator.rs:1521:11
+help: consider cloning the value before moving it into the closure
+     |
+1051 ~                     remaining[ri+1..].iter().enumerate().flat_map({
+1052 +                     let value = remaining.clone();
+1053 ~                     move |(si, &s)| {
+1054 ~                         value[ri+1+si+1..].iter().filter_map(move |&t| {
+1055 |                             let b = [r, s, t];
+ ...
+1061 |                         })
+1062 ~                     }
+1063 ~                     })
+     |
+
+error[E0507]: cannot move out of `adj_sets`, a captured variable in an `FnMut` closure
+    --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l460_graph_algorithms\graph_theory.rs:1051:67
+     |
+1032 |     let adj_sets: Vec<BTreeSet<usize>> = graph.adjacency
+     |         --------  -------------------- move occurs because `adj_sets` has type `Vec<BTreeSet<usize>>`, which does not implement the `Copy` trait
+     |         |
+     |         captured outer variable
+...
+1050 |                 remaining.iter().enumerate().flat_map(move |(ri, &r)| {
+     |                                                       --------------- captured by this `FnMut` closure
+1051 |                     remaining[ri+1..].iter().enumerate().flat_map(move |(si, &s)| {
+     |                                                                   ^^^^^^^^^^^^^^^ `adj_sets` is moved here
+...
+1056 |                                 b.iter().all(|&bv| adj_sets[av].contains(&bv))
+     |                                                    -------- variable moved due to use in closure
+     |
+help: `Fn` and `FnMut` closures require captured values to be able to be consumed multiple times, but `FnOnce` closures may consume them only once
+    --> /rustc/e370b60cf2b0d3e4b55923ec1558c5b5f8970cfb/library\core\src\iter\traits\iterator.rs:1521:11
+help: consider cloning the value before moving it into the closure
+     |
+1051 ~                     remaining[ri+1..].iter().enumerate().flat_map({
+1052 +                     let value = adj_sets.clone();
+1053 ~                     move |(si, &s)| {
+1054 |                         remaining[ri+1+si+1..].iter().filter_map(move |&t| {
+ ...
+1057 |                             let all_edges = a.iter().all(|&av| {
+1058 ~                                 b.iter().all(|&bv| value[av].contains(&bv))
+1059 |                             });
+1060 |                             all_edges.then(|| (a.to_vec(), b.to_vec()))
+1061 |                         })
+1062 ~                     }
+1063 ~                     })
+     |
+
+error[E0515]: cannot return value referencing local variable `remaining`
+    --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l460_graph_algorithms\graph_theory.rs:1050:17
+     |
+1050 |                   remaining.iter().enumerate().flat_map(move |(ri, &r)| {
+     |                   ^--------
+     |                   |
+     |  _________________`remaining` is borrowed here
+     | |
+1051 | |                     remaining[ri+1..].iter().enumerate().flat_map(move |(si, &s)| {
+1052 | |                         remaining[ri+1+si+1..].iter().filter_map(move |&t| {
+1053 | |                             let b = [r, s, t];
+...    |
+1060 | |                     })
+1061 | |                 })
+     | |__________________^ returns a value referencing data owned by the current function
+     |
+     = help: use `.collect()` to allocate the iterator
+
+error[E0505]: cannot move out of `remaining` because it is borrowed
+    --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l460_graph_algorithms\graph_theory.rs:1050:55
+     |
+1043 |               (j+1..n).flat_map(move |k| {
+     |                                        - return type of closure is FlatMap<Enumerate<std::slice::Iter<'1, usize>>, FlatMap<Enumerate<std::slice::Iter<'_, usize>>, FilterMap<std::slice::Iter<'_, usize>, {closure@anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l460_graph_algorithms\graph_theory.rs:1052:66: 1052:75}>, {closure@anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l460_graph_algorithms\graph_theory.rs:1051:67: 1051:82}>, {closure@anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l460_graph_algorithms\graph_theory.rs:1050:55: 1050:70}>
+1044 |                   let a = [vertices[i], vertices[j], vertices[k]];
+1045 |                   let remaining: Vec<usize> = vertices.iter()
+     |                       --------- binding `remaining` declared here
+...
+1050 |                   remaining.iter().enumerate().flat_map(move |(ri, &r)| {
+     |                   ---------                             ^^^^^^^^^^^^^^^ move out of `remaining` occurs here
+     |                   |
+     |  _________________borrow of `remaining` occurs here
+     | |
+1051 | |                     remaining[ri+1..].iter().enumerate().flat_map(move |(si, &s)| {
+     | |                     --------- move occurs due to use in closure
+1052 | |                         remaining[ri+1+si+1..].iter().filter_map(move |&t| {
+1053 | |                             let b = [r, s, t];
+...    |
+1060 | |                     })
+1061 | |                 })
+     | |__________________- returning this value requires that `remaining` is borrowed for `'1`
+
+error[E0507]: cannot move out of `adj_sets`, a captured variable in an `FnMut` closure
+    --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l460_graph_algorithms\graph_theory.rs:1050:55
+     |
+1032 |     let adj_sets: Vec<BTreeSet<usize>> = graph.adjacency
+     |         --------  -------------------- move occurs because `adj_sets` has type `Vec<BTreeSet<usize>>`, which does not implement the `Copy` trait
+     |         |
+     |         captured outer variable
+...
+1043 |             (j+1..n).flat_map(move |k| {
+     |                               -------- captured by this `FnMut` closure
+...
+1050 |                 remaining.iter().enumerate().flat_map(move |(ri, &r)| {
+     |                                                       ^^^^^^^^^^^^^^^ `adj_sets` is moved here
+...
+1056 |                                 b.iter().all(|&bv| adj_sets[av].contains(&bv))
+     |                                                    -------- variable moved due to use in closure
+     |
+help: `Fn` and `FnMut` closures require captured values to be able to be consumed multiple times, but `FnOnce` closures may consume them only once
+    --> /rustc/e370b60cf2b0d3e4b55923ec1558c5b5f8970cfb/library\core\src\iter\traits\iterator.rs:1521:11
+help: consider cloning the value before moving it into the closure
+     |
+1050 ~                 remaining.iter().enumerate().flat_map({
+1051 +                 let value = adj_sets.clone();
+1052 ~                 move |(ri, &r)| {
+1053 |                     remaining[ri+1..].iter().enumerate().flat_map(move |(si, &s)| {
+ ...
+1057 |                             let all_edges = a.iter().all(|&av| {
+1058 ~                                 b.iter().all(|&bv| value[av].contains(&bv))
+1059 |                             });
+ ...
+1062 |                     })
+1063 ~                 }
+1064 ~                 })
+     |
+
+error[E0507]: cannot move out of `vertices`, a captured variable in an `FnMut` closure
+    --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l460_graph_algorithms\graph_theory.rs:1043:31
+     |
+1038 |     let vertices: Vec<usize> = (0..n).collect();
+     |         --------  ---------- move occurs because `vertices` has type `Vec<usize>`, which does not implement the `Copy` trait
+     |         |
+     |         captured outer variable
+...
+1042 |         (i+1..n).flat_map(move |j| {
+     |                           -------- captured by this `FnMut` closure
+1043 |             (j+1..n).flat_map(move |k| {
+     |                               ^^^^^^^^ `vertices` is moved here
+1044 |                 let a = [vertices[i], vertices[j], vertices[k]];
+     |                          -------- variable moved due to use in closure
+     |
+help: `Fn` and `FnMut` closures require captured values to be able to be consumed multiple times, but `FnOnce` closures may consume them only once
+    --> /rustc/e370b60cf2b0d3e4b55923ec1558c5b5f8970cfb/library\core\src\iter\traits\iterator.rs:1521:11
+help: consider cloning the value before moving it into the closure
+     |
+1043 ~             (j+1..n).flat_map({
+1044 +             let value = vertices.clone();
+1045 ~             move |k| {
+1046 ~                 let a = [value[i], vertices[j], vertices[k]];
+1047 |                 let remaining: Vec<usize> = vertices.iter()
+ ...
+1063 |                 })
+1064 ~             }
+1065 ~             })
+     |
+
+error[E0507]: cannot move out of `adj_sets`, a captured variable in an `FnMut` closure
+    --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l460_graph_algorithms\graph_theory.rs:1043:31
+     |
+1032 |     let adj_sets: Vec<BTreeSet<usize>> = graph.adjacency
+     |         --------  -------------------- move occurs because `adj_sets` has type `Vec<BTreeSet<usize>>`, which does not implement the `Copy` trait
+     |         |
+     |         captured outer variable
+...
+1042 |         (i+1..n).flat_map(move |j| {
+     |                           -------- captured by this `FnMut` closure
+1043 |             (j+1..n).flat_map(move |k| {
+     |                               ^^^^^^^^ `adj_sets` is moved here
+...
+1056 |                                 b.iter().all(|&bv| adj_sets[av].contains(&bv))
+     |                                                    -------- variable moved due to use in closure
+     |
+help: `Fn` and `FnMut` closures require captured values to be able to be consumed multiple times, but `FnOnce` closures may consume them only once
+    --> /rustc/e370b60cf2b0d3e4b55923ec1558c5b5f8970cfb/library\core\src\iter\traits\iterator.rs:1521:11
+help: consider cloning the value before moving it into the closure
+     |
+1043 ~             (j+1..n).flat_map({
+1044 +             let value = adj_sets.clone();
+1045 ~             move |k| {
+1046 |                 let a = [vertices[i], vertices[j], vertices[k]];
+ ...
+1057 |                             let all_edges = a.iter().all(|&av| {
+1058 ~                                 b.iter().all(|&bv| value[av].contains(&bv))
+1059 |                             });
+ ...
+1063 |                 })
+1064 ~             }
+1065 ~             })
+     |
+
+error[E0507]: cannot move out of `vertices`, a captured variable in an `FnMut` closure
+    --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l460_graph_algorithms\graph_theory.rs:1042:27
+     |
+1038 |     let vertices: Vec<usize> = (0..n).collect();
+     |         --------  ---------- move occurs because `vertices` has type `Vec<usize>`, which does not implement the `Copy` trait
+     |         |
+     |         captured outer variable
+...
+1041 |     (0..n).flat_map(|i| {
+     |                     --- captured by this `FnMut` closure
+1042 |         (i+1..n).flat_map(move |j| {
+     |                           ^^^^^^^^ `vertices` is moved here
+1043 |             (j+1..n).flat_map(move |k| {
+1044 |                 let a = [vertices[i], vertices[j], vertices[k]];
+     |                          -------- variable moved due to use in closure
+     |
+help: `Fn` and `FnMut` closures require captured values to be able to be consumed multiple times, but `FnOnce` closures may consume them only once
+    --> /rustc/e370b60cf2b0d3e4b55923ec1558c5b5f8970cfb/library\core\src\iter\traits\iterator.rs:1521:11
+help: consider cloning the value before moving it into the closure
+     |
+1042 ~         (i+1..n).flat_map({
+1043 +         let value = vertices.clone();
+1044 ~         move |j| {
+1045 |             (j+1..n).flat_map(move |k| {
+1046 ~                 let a = [value[i], vertices[j], vertices[k]];
+1047 |                 let remaining: Vec<usize> = vertices.iter()
+ ...
+1064 |             })
+1065 ~         }
+1066 ~         })
+     |
+
+error[E0507]: cannot move out of `adj_sets`, a captured variable in an `FnMut` closure
+    --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l460_graph_algorithms\graph_theory.rs:1042:27
+     |
+1032 |     let adj_sets: Vec<BTreeSet<usize>> = graph.adjacency
+     |         --------  -------------------- move occurs because `adj_sets` has type `Vec<BTreeSet<usize>>`, which does not implement the `Copy` trait
+     |         |
+     |         captured outer variable
+...
+1041 |     (0..n).flat_map(|i| {
+     |                     --- captured by this `FnMut` closure
+1042 |         (i+1..n).flat_map(move |j| {
+     |                           ^^^^^^^^ `adj_sets` is moved here
+...
+1056 |                                 b.iter().all(|&bv| adj_sets[av].contains(&bv))
+     |                                                    -------- variable moved due to use in closure
+     |
+help: `Fn` and `FnMut` closures require captured values to be able to be consumed multiple times, but `FnOnce` closures may consume them only once
+    --> /rustc/e370b60cf2b0d3e4b55923ec1558c5b5f8970cfb/library\core\src\iter\traits\iterator.rs:1521:11
+help: consider cloning the value before moving it into the closure
+     |
+1042 ~         (i+1..n).flat_map({
+1043 +         let value = adj_sets.clone();
+1044 ~         move |j| {
+1045 |             (j+1..n).flat_map(move |k| {
+ ...
+1057 |                             let all_edges = a.iter().all(|&av| {
+1058 ~                                 b.iter().all(|&bv| value[av].contains(&bv))
+1059 |                             });
+ ...
+1064 |             })
+1065 ~         }
+1066 ~         })
+     |
+
+error[E0373]: closure may outlive the current function, but it borrows `u`, which is owned by the current function
+    --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l460_graph_algorithms\graph_theory.rs:1109:25
+     |
+1109 |                 .filter(|&&(w, _)| adj_set.contains(&w) && w > u)
+     |                         ^^^^^^^^^^                             - `u` is borrowed here
+     |                         |
+     |                         may outlive borrowed value `u`
+     |
+note: closure is returned here
+    --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l460_graph_algorithms\graph_theory.rs:1107:13
+     |
+1107 | /             graph.adjacency[u]
+1108 | |                 .iter()
+1109 | |                 .filter(|&&(w, _)| adj_set.contains(&w) && w > u)
+1110 | |                 .map(|_| 1usize)
+     | |________________________________^
+help: to force the closure to take ownership of `u` (and any other referenced variables), use the `move` keyword
+     |
+1109 |                 .filter(move |&&(w, _)| adj_set.contains(&w) && w > u)
+     |                         ++++
+
+warning: unused variable: `violations`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l461_biological_cobordisms\cell_division.rs:192:9
+    |
+192 |     let violations: Vec<String> = Vec::new();
+    |         ^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_violations`
+
+warning: unused variable: `l`
+  --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l058_1\quantum_chemistry_chain.rs:97:39
+   |
+97 | fn slater_screening(z: usize, n: u32, l: u32) -> f64 {
+   |                                       ^ help: if this is intentional, prefix it with an underscore: `_l`
+
+warning: unused variable: `s_eigenvalues`
+   --> anomalon_kernel\omega_core\src\ascent\algebra\lambdas\l058_1\quantum_chemistry_chain.rs:317:9
+    |
+317 |     let s_eigenvalues = symmetric_eigenvalues(s, n);
+    |         ^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_s_eigenvalues`
+
+warning: unused variable: `n_edges`
+   --> anomalon_kernel\omega_core\src\ascent\theory\metas\meta_12\meta_12.rs:114:13
+    |
+114 |         let n_edges = self.edges.len();
+    |             ^^^^^^^ help: if this is intentional, prefix it with an underscore: `_n_edges`
+
+Some errors have detailed explanations: E0373, E0382, E0505, E0507, E0515, E0716.
+For more information about an error, try `rustc --explain E0373`.
+warning: `omega_core` (lib) generated 106 warnings
+error: could not compile `omega_core` (lib) due to 27 previous errors; 106 warnings emitted

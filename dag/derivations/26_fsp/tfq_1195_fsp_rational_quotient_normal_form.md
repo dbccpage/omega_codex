@@ -39,9 +39,9 @@ Cited BqnfSignPacket.lean::bqnf_canonical_reduction_confluence does not exist; B
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `atlas/archive/papers/core/fsp/lean4/NormalFormLaws.lean::integral_sound`
-- `atlas/archive/papers/core/fsp/lean4/NormalFormLaws.lean::integral_idempotent`
-- `atlas/archive/papers/core/fsp/lean4/NormalFormLaws.lean::integral_complete`
+- `atlas/ANA-320-FSP/lean4/NormalFormLaws.lean::integral_sound`
+- `atlas/ANA-320-FSP/lean4/NormalFormLaws.lean::integral_idempotent`
+- `atlas/ANA-320-FSP/lean4/NormalFormLaws.lean::integral_complete`
 
 ### Rust Certifiers
 - *none*

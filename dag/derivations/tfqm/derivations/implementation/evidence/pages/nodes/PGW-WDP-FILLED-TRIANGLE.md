@@ -57,23 +57,23 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Python: `atlas/finite_obstruction_calculus/witnessed_difference_programme/code/unit_tests/test_obstruction.py`
+### Python: `atlas/ANA-004-WDP/code/unit_tests/test_obstruction.py`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/code/unit_tests/test_obstruction.py`
+- file: `atlas/ANA-004-WDP/code/unit_tests/test_obstruction.py`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: record TFQ-0548
 - counts toward the grade: no
 
-### Documents and data: `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md`
+### Documents and data: `atlas/ANA-004-WDP/paper.md`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md`
+- file: `atlas/ANA-004-WDP/paper.md`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: node.source
 - counts toward the grade: no
 
 ### Documents and data: `dag/derivations/06_wdp/tfq_0548_wdp_filled_triangle.md`
 
-- file: [dag/derivations/06_wdp/tfq_0548_wdp_filled_triangle.md](../../../../../../dag/derivations/06_wdp/tfq_0548_wdp_filled_triangle.md)
+- file: [dag/derivations/06_wdp/tfq_0548_wdp_filled_triangle.md](../../../../../../06_wdp/tfq_0548_wdp_filled_triangle.md)
 - sha256 (`lf-normalised`): `566338ce40e5f67aaf66bd9c67bb57512d0aa5d9f6dcd029c206e0f746a42ec5`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-0548

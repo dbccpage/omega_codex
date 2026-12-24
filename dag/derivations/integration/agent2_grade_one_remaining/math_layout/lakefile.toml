@@ -10,7 +10,7 @@ roots = ["AdmissionReplay", "Handoffs.LggrForest.ForestAcyclicity", "L1U1Selecto
 
 [[lean_lib]]
 name = "TagColouring"
-srcDir = "fm/lean/math"
+srcDir = "fm/lean/Math"
 roots = ["Computation.TagColouring"]
 
 [[lean_lib]]

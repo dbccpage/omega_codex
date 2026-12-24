@@ -2,7 +2,7 @@
 
 Milestone 1 (the left side), sub-derivation 2 of
 [`top_ten_milestones.md`](../../top_ten_milestones.md). Lean:
-[`fm/lean/Math/WitnessedDifference/FormerClosure.lean`](../../../../../../lean4/WitnessedDifference/FormerClosure.lean),
+[`fm/lean/Math/WitnessedDifference/FormerClosure.lean`](../../../../../../fm/lean/Math/WitnessedDifference/FormerClosure.lean),
 20 theorems, core only (`Quot.sound` in the function, Π and W cases; no `propext`).
 
 ## Record

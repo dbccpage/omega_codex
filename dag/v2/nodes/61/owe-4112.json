@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16713. Recovered claim (low value): disagreement_preserving_side_channel_council_vs_collapsing_consensus: Multi-agent code-review council: collapsing consensus (S = 1) vs. binary tag (S = 2) vs. disagreement-preserving side-channel schema (S ≥ K = 4): 1. general root-cause pigeonhole law for K > 2: for any K ≥ 3 distinct latent root Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L2438. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.disagreement_preserving_side_channel_council_vs_collapsing_consensus) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16713. Recovered claim (low value): disagreement_preserving_side_channel_council_vs_collapsing_consensus: Multi-agent code-review council: collapsing consensus (S = 1) vs. binary tag (S = 2) vs. disagreement-preserving side-channel schema (S ≥ K = 4): 1. general root-cause pigeonhole law for K > 2: for any K ≥ 3 distinct latent root Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L2438. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.disagreement_preserving_side_channel_council_vs_collapsing_consensus) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "d953aa39725cdb0624c6c586399f87b4a0854dc0f461b1220cf4f5f5c17873d4",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

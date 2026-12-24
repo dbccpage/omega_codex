@@ -64,7 +64,7 @@
   ],
   "layer": "1_MINIMAL_CHAIN_CORE",
   "legacy_source_record": {
-    "rust_correspondence": "cargo run --offline --locked --manifest-path code/rust/src/tools/first_things_review/Cargo.toml --bin check_floor checks all maps and relations of the stated sizes and tests literal-token admission on supplied finite models."
+    "rust_correspondence": "cargo run --offline --locked --manifest-path code/rust/tools/first_things_review/Cargo.toml --bin check_floor checks all maps and relations of the stated sizes and tests literal-token admission on supplied finite models."
   },
   "outgoing_edge_ids": [
     "EDGE::DER-9143::derives::DER-14100",

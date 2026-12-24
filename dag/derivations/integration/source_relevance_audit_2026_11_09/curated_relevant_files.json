@@ -242,7 +242,7 @@
       ],
       "linked_implementation_reviews": [
         {
-          "file": "normal_forms/domain/bqnf_validator.py",
+          "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/bqnf_validator.py",
           "sha256": "be24b2462580ef1342417e6aa373bf939b5d90dadda2ca2967302beea6d6e369",
           "semantic_review_extent": {
             "start_line": 1,
@@ -458,7 +458,7 @@
       ],
       "linked_implementation_reviews": [
         {
-          "file": "normal_forms/domain/tower_forms.py",
+          "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/tower_forms.py",
           "sha256": "74a846736a710d7f0662ef4cbb276a33e77e538710cd452d96b1678619783b15",
           "semantic_review_extent": {
             "start_line": 209,
@@ -468,7 +468,7 @@
           "relationship": "Located current implementation; not necessarily the stale ref path named by the YAML."
         },
         {
-          "file": "normal_forms/domain/relational_extensions.py",
+          "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/relational_extensions.py",
           "sha256": "e1400cd284d4f04942222c05e09acd733c606ef7350fd13adedd1281919a5a76",
           "semantic_review_extent": {
             "start_line": 487,
@@ -480,17 +480,17 @@
       ],
       "existing_omega_copies": [
         {
-          "file": "education/8_witnessed_difference_programme/normal_forms/nf.cochain.dhnf.yaml",
+          "file": "../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.cochain.dhnf.yaml",
           "sha256": "618d7e3704087043938fd15857c3a9b42e86038838f0c49921d443b333c12e3a",
           "byte_identical_to_source": false
         },
         {
-          "file": "education/8_witnessed_difference_programme/domains/coda/legacy_normal_form_inputs/nf.cochain.dhnf.yaml",
+          "file": "../../../../atlas/ANA-100-CODA/normal_forms/nf.cochain.dhnf.yaml",
           "sha256": "258f8619e7f6b65e18fce87de90b02833a13192e1207973347d82c44ebba4421",
           "byte_identical_to_source": false
         },
         {
-          "file": "education/3_minimal_symbol_systems/normal_forms/nf.cochain.dhnf.yaml",
+          "file": "../../../../atlas/ANA-000-ONE-ALEPH/normal_forms/mssn/nf.cochain.dhnf.yaml",
           "sha256": "ae963aba774fbf17778bdb45f65d30e50115aade673cc32bdfe73f351565df8f",
           "byte_identical_to_source": false
         }
@@ -578,7 +578,7 @@
       "linked_implementation_reviews": [],
       "existing_omega_copies": [
         {
-          "file": "education/8_witnessed_difference_programme/normal_forms/nf.coda.eqnf.yaml",
+          "file": "../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.coda.eqnf.yaml",
           "sha256": "3c3ba1059effab0b4ec861bfe088700ad5af6107e7d82f2212155682e614aed2",
           "byte_identical_to_source": false
         }
@@ -666,7 +666,7 @@
       "linked_implementation_reviews": [],
       "existing_omega_copies": [
         {
-          "file": "education/8_witnessed_difference_programme/normal_forms/nf.coda.gbqnf.yaml",
+          "file": "../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.coda.gbqnf.yaml",
           "sha256": "dc4e8afbbce38a9ed7b520b161f7dd34a50fca5cc24d85514d96ed0a903b7ad3",
           "byte_identical_to_source": false
         }
@@ -754,7 +754,7 @@
       ],
       "linked_implementation_reviews": [
         {
-          "file": "normal_forms/domain/topology.py",
+          "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/topology.py",
           "sha256": "6b1b06344316924a011a9536164678fb7034631a821fc0fd11829e84042088bf",
           "semantic_review_extent": {
             "start_line": 1,
@@ -764,7 +764,7 @@
           "relationship": "Located current implementation; not necessarily the stale ref path named by the YAML."
         },
         {
-          "file": "normal_forms/domain/topology.py",
+          "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/topology.py",
           "sha256": "6b1b06344316924a011a9536164678fb7034631a821fc0fd11829e84042088bf",
           "semantic_review_extent": {
             "start_line": 215,
@@ -776,17 +776,17 @@
       ],
       "existing_omega_copies": [
         {
-          "file": "education/8_witnessed_difference_programme/normal_forms/nf.coda.tsnf.yaml",
+          "file": "../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.coda.tsnf.yaml",
           "sha256": "d446bf4136f2e8b48662da2207597c3673acb076fdd69b96272e2c194c33fdde",
           "byte_identical_to_source": false
         },
         {
-          "file": "education/8_witnessed_difference_programme/domains/coda/legacy_normal_form_inputs/nf.coda.tsnf.yaml",
+          "file": "../../../../atlas/ANA-100-CODA/normal_forms/nf.coda.tsnf.yaml",
           "sha256": "57009f215bd8d0d0ee6ffe52e6ad1f6814b9bc473a5e2247e9d14cba3f7a12b7",
           "byte_identical_to_source": false
         },
         {
-          "file": "education/3_minimal_symbol_systems/normal_forms/nf.coda.tsnf.yaml",
+          "file": "../../../../atlas/ANA-000-ONE-ALEPH/normal_forms/mssn/nf.coda.tsnf.yaml",
           "sha256": "95e539f2ad9f3fe7f6fcff9308b82ba404a0fdbca0317fbbb01385e93b794f04",
           "byte_identical_to_source": false
         }
@@ -863,7 +863,7 @@
       ],
       "linked_implementation_reviews": [
         {
-          "file": "normal_forms/domain/asrf.py",
+          "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/asrf.py",
           "sha256": "90933d4c9a1707cbce7f1b6e14da810d0ae6a02e7d8de3b6a0458b42a836d26f",
           "semantic_review_extent": {
             "start_line": 1,
@@ -1059,7 +1059,7 @@
       ],
       "linked_implementation_reviews": [
         {
-          "file": "normal_forms/domain/quantum_forms.py",
+          "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/quantum_forms.py",
           "sha256": "5b4749125e61e92376bb48a01e074cdb20133ad9bee76a399b84f36f7956ab4e",
           "semantic_review_extent": {
             "start_line": 1,
@@ -1071,7 +1071,7 @@
       ],
       "existing_omega_copies": [
         {
-          "file": "education/8_witnessed_difference_programme/normal_forms/nf.fsp.bssnf.yaml",
+          "file": "../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.fsp.bssnf.yaml",
           "sha256": "a4a7aae87b59207bbe3e1a77b68067aa4e5e94801edcd65b267aeb28994927a5",
           "byte_identical_to_source": false
         }
@@ -1159,7 +1159,7 @@
       ],
       "linked_implementation_reviews": [
         {
-          "file": "normal_forms/domain/quantum_forms.py",
+          "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/quantum_forms.py",
           "sha256": "5b4749125e61e92376bb48a01e074cdb20133ad9bee76a399b84f36f7956ab4e",
           "semantic_review_extent": {
             "start_line": 230,
@@ -1171,7 +1171,7 @@
       ],
       "existing_omega_copies": [
         {
-          "file": "education/8_witnessed_difference_programme/normal_forms/nf.fsp.micnf.yaml",
+          "file": "../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.fsp.micnf.yaml",
           "sha256": "a4dc2755b57e32ad687f64df9ddef388ba662dea599b9394e4c0792445cf5935",
           "byte_identical_to_source": false
         }
@@ -1420,7 +1420,7 @@
       "linked_implementation_reviews": [],
       "existing_omega_copies": [
         {
-          "file": "education/3_minimal_symbol_systems/normal_forms/nf.representation.gnf.yaml",
+          "file": "../../../../atlas/ANA-000-ONE-ALEPH/normal_forms/mssn/nf.representation.gnf.yaml",
           "sha256": "7d1d1c078b88c8cf0fff22e6996678c421b4d03ede92cd3336d3a066356699f8",
           "byte_identical_to_source": false
         }
@@ -1444,7 +1444,7 @@
     {
       "source_id": "simplex_normal_forms",
       "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\_golden_nfs\\normal_form_contract_schema.py",
-      "relative_path": "normal_forms/_golden_nfs/normal_form_contract_schema.py",
+      "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/_golden_nfs/normal_form_contract_schema.py",
       "size_bytes": 10569,
       "sha256": "945a42859ffdecfd7b49a787885911668cc9a1f2d0e60d0752d69f188644bc18",
       "relevant": 1,
@@ -1462,7 +1462,7 @@
       ],
       "previous_assessment": {
         "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\_golden_nfs\\normal_form_contract_schema.py",
-        "relative_path": "normal_forms/_golden_nfs/normal_form_contract_schema.py",
+        "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/_golden_nfs/normal_form_contract_schema.py",
         "size_bytes": 10569,
         "sha256": "945a42859ffdecfd7b49a787885911668cc9a1f2d0e60d0752d69f188644bc18",
         "relevant": 1,
@@ -1535,7 +1535,7 @@
     {
       "source_id": "simplex_normal_forms",
       "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\_golden_nfs\\normal_form_definitions.py",
-      "relative_path": "normal_forms/_golden_nfs/normal_form_definitions.py",
+      "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/_golden_nfs/normal_form_definitions.py",
       "size_bytes": 5774,
       "sha256": "0aeea0f13e98910554a9d1c4d8311e3112fef83261191cfe1fb4c479c3ed2310",
       "relevant": 1,
@@ -1553,7 +1553,7 @@
       ],
       "previous_assessment": {
         "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\_golden_nfs\\normal_form_definitions.py",
-        "relative_path": "normal_forms/_golden_nfs/normal_form_definitions.py",
+        "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/_golden_nfs/normal_form_definitions.py",
         "size_bytes": 5774,
         "sha256": "0aeea0f13e98910554a9d1c4d8311e3112fef83261191cfe1fb4c479c3ed2310",
         "relevant": 1,
@@ -1619,7 +1619,7 @@
     {
       "source_id": "simplex_normal_forms",
       "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\_golden_nfs\\normal_form_standard_schema.py",
-      "relative_path": "normal_forms/_golden_nfs/normal_form_standard_schema.py",
+      "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/_golden_nfs/normal_form_standard_schema.py",
       "size_bytes": 6759,
       "sha256": "7423de37030af23c5e1d0f79e0f5e86935003e3cf81d6b1e92d70c7d5e6b25ab",
       "relevant": 1,
@@ -1633,7 +1633,7 @@
       ],
       "previous_assessment": {
         "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\_golden_nfs\\normal_form_standard_schema.py",
-        "relative_path": "normal_forms/_golden_nfs/normal_form_standard_schema.py",
+        "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/_golden_nfs/normal_form_standard_schema.py",
         "size_bytes": 6759,
         "sha256": "7423de37030af23c5e1d0f79e0f5e86935003e3cf81d6b1e92d70c7d5e6b25ab",
         "relevant": 1,
@@ -1695,7 +1695,7 @@
     {
       "source_id": "simplex_normal_forms",
       "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\catalog.py",
-      "relative_path": "normal_forms/catalog.py",
+      "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/catalog.py",
       "size_bytes": 4576,
       "sha256": "e368fa9ed3dbe1e1de14aed189393c621f9c32c618ee63b0f87d433bc736b36c",
       "relevant": 1,
@@ -1703,7 +1703,7 @@
       "relevance_basis": "Close source review; import decision is distinct from topical relevance.",
       "previous_assessment": {
         "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\catalog.py",
-        "relative_path": "normal_forms/catalog.py",
+        "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/catalog.py",
         "size_bytes": 4576,
         "sha256": "e368fa9ed3dbe1e1de14aed189393c621f9c32c618ee63b0f87d433bc736b36c",
         "relevant": 0,
@@ -1713,7 +1713,7 @@
       "import_decision": "adapt_after_slice_agreement",
       "omega_comparison": [
         {
-          "file": "education/8_witnessed_difference_programme/normal_forms/README.md",
+          "file": "../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/README.md",
           "extent": "Full README read in round1; current prose/table mismatch verified.",
           "relationship": "A bounded inventory check is useful here, but no need to import a package-level catalog and its PyYAML dependency wholesale."
         }
@@ -1764,7 +1764,7 @@
     {
       "source_id": "simplex_normal_forms",
       "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\contract_model.py",
-      "relative_path": "normal_forms/contract_model.py",
+      "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/contract_model.py",
       "size_bytes": 6014,
       "sha256": "cee87b73b6b7cf9653c45f1f54ecebed5186bd81aa8562ead1c5dabe4ecb9a77",
       "relevant": 1,
@@ -1782,7 +1782,7 @@
       ],
       "previous_assessment": {
         "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\contract_model.py",
-        "relative_path": "normal_forms/contract_model.py",
+        "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/contract_model.py",
         "size_bytes": 6014,
         "sha256": "cee87b73b6b7cf9653c45f1f54ecebed5186bd81aa8562ead1c5dabe4ecb9a77",
         "relevant": 1,
@@ -1856,7 +1856,7 @@
     {
       "source_id": "simplex_normal_forms",
       "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\contract_paths.py",
-      "relative_path": "normal_forms/contract_paths.py",
+      "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/contract_paths.py",
       "size_bytes": 602,
       "sha256": "c9e8a02e8b400a49227a573b4436e1796249b79db1237b7dad60277555612260",
       "relevant": 1,
@@ -1868,7 +1868,7 @@
     {
       "source_id": "simplex_normal_forms",
       "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\domain\\asrf.py",
-      "relative_path": "normal_forms/domain/asrf.py",
+      "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/asrf.py",
       "size_bytes": 6242,
       "sha256": "90933d4c9a1707cbce7f1b6e14da810d0ae6a02e7d8de3b6a0458b42a836d26f",
       "relevant": 1,
@@ -1876,7 +1876,7 @@
       "relevance_basis": "Close source review; import decision is distinct from topical relevance.",
       "previous_assessment": {
         "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\domain\\asrf.py",
-        "relative_path": "normal_forms/domain/asrf.py",
+        "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/asrf.py",
         "size_bytes": 6242,
         "sha256": "90933d4c9a1707cbce7f1b6e14da810d0ae6a02e7d8de3b6a0458b42a836d26f",
         "relevant": 0,
@@ -1886,7 +1886,7 @@
       "import_decision": "reference_only",
       "omega_comparison": [
         {
-          "file": "education/3_minimal_symbol_systems/normal_forms/nf.recursion.asrf.yaml",
+          "file": "../../../../atlas/ANA-000-ONE-ALEPH/normal_forms/mssn/nf.recursion.asrf.yaml",
           "extent": "Located by filename; contents not reviewed in this round.",
           "relationship": "An ASRF contract is already present, so direct copying another implementation would first require deciding whether an operational graph-audit task is actually needed."
         }
@@ -1937,7 +1937,7 @@
     {
       "source_id": "simplex_normal_forms",
       "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\domain\\bqnf_fsign.py",
-      "relative_path": "normal_forms/domain/bqnf_fsign.py",
+      "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/bqnf_fsign.py",
       "size_bytes": 23619,
       "sha256": "8126a63b7dfd6d905bc931b3084c93a06c0fc0230f663830e2c0b425c697c6f0",
       "relevant": 1,
@@ -1955,7 +1955,7 @@
       ],
       "previous_assessment": {
         "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\domain\\bqnf_fsign.py",
-        "relative_path": "normal_forms/domain/bqnf_fsign.py",
+        "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/bqnf_fsign.py",
         "size_bytes": 23619,
         "sha256": "8126a63b7dfd6d905bc931b3084c93a06c0fc0230f663830e2c0b425c697c6f0",
         "relevant": 1,
@@ -1977,7 +1977,7 @@
       "import_decision": "adapt_after_slice_agreement",
       "omega_comparison": [
         {
-          "file": "education/8_witnessed_difference_programme/normal_forms/nf.fsp.micnf.yaml",
+          "file": "../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.fsp.micnf.yaml",
           "extent": "Existing contract location identified by earlier normal-form index; full contract not reread in this round.",
           "relationship": "Already names meron involutive cancellation. Compare the exact finite carrier and four laws before proposing another contract."
         },
@@ -2042,7 +2042,7 @@
     {
       "source_id": "simplex_normal_forms",
       "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\domain\\reconciliation.py",
-      "relative_path": "normal_forms/domain/reconciliation.py",
+      "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/reconciliation.py",
       "size_bytes": 15914,
       "sha256": "dd4883daaeac5a4d0f7ed5e97221a0c37a856bb99a2c785350d728f2a37a2513",
       "relevant": 1,
@@ -2064,7 +2064,7 @@
       ],
       "previous_assessment": {
         "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\domain\\reconciliation.py",
-        "relative_path": "normal_forms/domain/reconciliation.py",
+        "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/reconciliation.py",
         "size_bytes": 15914,
         "sha256": "dd4883daaeac5a4d0f7ed5e97221a0c37a856bb99a2c785350d728f2a37a2513",
         "relevant": 1,
@@ -2134,12 +2134,12 @@
       ],
       "omega_overlap": [
         {
-          "file": "education/8_witnessed_difference_programme/normal_forms/nf.evidence.loss_ledger.yaml",
+          "file": "../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.evidence.loss_ledger.yaml",
           "extent": "Complete file read this round.",
           "relationship": "Existing draft already requires nonempty entries when distinctions are erased and distinguishes accounting from preventing loss; this implementation's optional-entry path does not meet that stated condition."
         },
         {
-          "file": "education/4_genesis_primitives/normal_forms/nf.epistemic.authority.yaml",
+          "file": "../../../../atlas/ANA-000-ONE-ALEPH/normal_forms/gen/normal_forms__nf.epistemic.authority.yaml",
           "extent": "Complete file read this round.",
           "relationship": "Existing draft separates availability, validity, certification, authorization and actionability, and requires an explicit authorization witness; returned booleans here must not collapse those gates."
         }
@@ -2167,7 +2167,7 @@
     {
       "source_id": "simplex_normal_forms",
       "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\domain\\relational.py",
-      "relative_path": "normal_forms/domain/relational.py",
+      "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/relational.py",
       "size_bytes": 40801,
       "sha256": "0b16b6672301fedc8c8ad936133a7dca25763b79d7e67df9a759d0d27d4fc429",
       "relevant": 1,
@@ -2181,7 +2181,7 @@
       ],
       "previous_assessment": {
         "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\domain\\relational.py",
-        "relative_path": "normal_forms/domain/relational.py",
+        "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/relational.py",
         "size_bytes": 40801,
         "sha256": "0b16b6672301fedc8c8ad936133a7dca25763b79d7e67df9a759d0d27d4fc429",
         "relevant": 1,
@@ -2275,7 +2275,7 @@
     {
       "source_id": "simplex_normal_forms",
       "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\domain\\relational_extensions.py",
-      "relative_path": "normal_forms/domain/relational_extensions.py",
+      "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/relational_extensions.py",
       "size_bytes": 18109,
       "sha256": "e1400cd284d4f04942222c05e09acd733c606ef7350fd13adedd1281919a5a76",
       "relevant": 1,
@@ -2297,7 +2297,7 @@
       ],
       "previous_assessment": {
         "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\domain\\relational_extensions.py",
-        "relative_path": "normal_forms/domain/relational_extensions.py",
+        "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/relational_extensions.py",
         "size_bytes": 18109,
         "sha256": "e1400cd284d4f04942222c05e09acd733c606ef7350fd13adedd1281919a5a76",
         "relevant": 1,
@@ -2394,7 +2394,7 @@
     {
       "source_id": "simplex_normal_forms",
       "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\domain\\topology.py",
-      "relative_path": "normal_forms/domain/topology.py",
+      "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/topology.py",
       "size_bytes": 12923,
       "sha256": "6b1b06344316924a011a9536164678fb7034631a821fc0fd11829e84042088bf",
       "relevant": 1,
@@ -2402,7 +2402,7 @@
       "relevance_basis": "Close source review; import decision is distinct from topical relevance.",
       "previous_assessment": {
         "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\domain\\topology.py",
-        "relative_path": "normal_forms/domain/topology.py",
+        "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/topology.py",
         "size_bytes": 12923,
         "sha256": "6b1b06344316924a011a9536164678fb7034631a821fc0fd11829e84042088bf",
         "relevant": 0,
@@ -2412,12 +2412,12 @@
       "import_decision": "reuse_existing",
       "omega_comparison": [
         {
-          "file": "education/3_minimal_symbol_systems/domains/mathematics/code/smith_normal_form.py",
+          "file": "../../../../atlas/ANA-000-ONE-ALEPH/levels/mssn/mathematics/code/smith_normal_form.py",
           "extent": "Read lines 1-160 of current file, including SNFReceipt and beginning of SmithNormalForm.decompose.",
           "relationship": "Existing Omega code exposes S,P,Q, decomposition validity and determinant fields. Its actual correctness was not revalidated, but this richer receipt is a better starting comparison than copying a function returning invariant factors only."
         },
         {
-          "file": "education/3_minimal_symbol_systems/domains/mathematics/tests/test_adversarial_smith_snf.py",
+          "file": "../../../../atlas/ANA-000-ONE-ALEPH/levels/mssn/mathematics/tests/test_adversarial_smith_snf.py",
           "extent": "Located by filename only; contents not reviewed in this round.",
           "relationship": "Existing adversarial test location to inspect before any new Smith implementation proposal."
         }
@@ -2469,7 +2469,7 @@
     {
       "source_id": "simplex_normal_forms",
       "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\domain\\tower_forms.py",
-      "relative_path": "normal_forms/domain/tower_forms.py",
+      "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/tower_forms.py",
       "size_bytes": 8621,
       "sha256": "74a846736a710d7f0662ef4cbb276a33e77e538710cd452d96b1678619783b15",
       "relevant": 1,
@@ -2487,7 +2487,7 @@
       ],
       "previous_assessment": {
         "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\domain\\tower_forms.py",
-        "relative_path": "normal_forms/domain/tower_forms.py",
+        "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/tower_forms.py",
         "size_bytes": 8621,
         "sha256": "74a846736a710d7f0662ef4cbb276a33e77e538710cd452d96b1678619783b15",
         "relevant": 1,
@@ -2571,7 +2571,7 @@
     {
       "source_id": "simplex_normal_forms",
       "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\ir_kernel.py",
-      "relative_path": "normal_forms/ir_kernel.py",
+      "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/ir_kernel.py",
       "size_bytes": 28498,
       "sha256": "25554f5407d252c6e9cdc589873449db450f1cf614566968b88731d5f1dfbbd6",
       "relevant": 1,
@@ -2597,7 +2597,7 @@
       ],
       "previous_assessment": {
         "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\ir_kernel.py",
-        "relative_path": "normal_forms/ir_kernel.py",
+        "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/ir_kernel.py",
         "size_bytes": 28498,
         "sha256": "25554f5407d252c6e9cdc589873449db450f1cf614566968b88731d5f1dfbbd6",
         "relevant": 1,
@@ -2694,7 +2694,7 @@
     {
       "source_id": "simplex_normal_forms",
       "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\ir_lowering.py",
-      "relative_path": "normal_forms/ir_lowering.py",
+      "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/ir_lowering.py",
       "size_bytes": 18990,
       "sha256": "b43ba047153fa1b7a2021c8c06e611f4b1a9aca8b397d5a0cd9b5480641e66fd",
       "relevant": 1,
@@ -2716,7 +2716,7 @@
       ],
       "previous_assessment": {
         "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\ir_lowering.py",
-        "relative_path": "normal_forms/ir_lowering.py",
+        "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/ir_lowering.py",
         "size_bytes": 18990,
         "sha256": "b43ba047153fa1b7a2021c8c06e611f4b1a9aca8b397d5a0cd9b5480641e66fd",
         "relevant": 1,
@@ -2806,7 +2806,7 @@
     {
       "source_id": "simplex_normal_forms",
       "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\ir_subsumption.py",
-      "relative_path": "normal_forms/ir_subsumption.py",
+      "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/ir_subsumption.py",
       "size_bytes": 17274,
       "sha256": "6953bddaf5d6be2019b660e29535b3fdb85e30b3dc842bb1abcf9d1b4be7a924",
       "relevant": 1,
@@ -2824,7 +2824,7 @@
       ],
       "previous_assessment": {
         "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\ir_subsumption.py",
-        "relative_path": "normal_forms/ir_subsumption.py",
+        "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/ir_subsumption.py",
         "size_bytes": 17274,
         "sha256": "6953bddaf5d6be2019b660e29535b3fdb85e30b3dc842bb1abcf9d1b4be7a924",
         "relevant": 1,
@@ -2900,7 +2900,7 @@
     {
       "source_id": "simplex_normal_forms",
       "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\multi_hop_composition.py",
-      "relative_path": "normal_forms/multi_hop_composition.py",
+      "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/multi_hop_composition.py",
       "size_bytes": 127386,
       "sha256": "38b354fdc9e3ca31157b9c9d7c114ec41403fdeabd49442a8229b9e662572bef",
       "relevant": 1,
@@ -2918,7 +2918,7 @@
       ],
       "previous_assessment": {
         "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\multi_hop_composition.py",
-        "relative_path": "normal_forms/multi_hop_composition.py",
+        "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/multi_hop_composition.py",
         "size_bytes": 127386,
         "sha256": "38b354fdc9e3ca31157b9c9d7c114ec41403fdeabd49442a8229b9e662572bef",
         "relevant": 1,
@@ -2983,12 +2983,12 @@
       ],
       "omega_overlap": [
         {
-          "file": "education/8_witnessed_difference_programme/levels/coda/level_05_mur_transport_loss.md",
+          "file": "../../../../atlas/ANA-100-CODA/levels/level_05_mur_transport_loss.md",
           "extent": "Complete file read this round, lines1-76.",
           "relationship": "Already states a named query transfers through an admitted commuting square, while explicitly excluding injectivity, preservation of every query and authority. Reuse that narrower specification."
         },
         {
-          "file": "atlas/finite_obstruction_calculus/witnessed_difference_programme/scripts/verify_sparse_chain_transport.py",
+          "file": "atlas/ANA-004-WDP/scripts/verify_sparse_chain_transport.py",
           "extent": "Lines1-80 read this round; remaining script and native checker not reviewed or executed.",
           "relationship": "Existing harness separates proposal construction from native checking, records binary/source hashes and exercises hostile certificates. This is a stronger evidence pattern than a supplied executed flag, though no claim this round reran it."
         }
@@ -3020,7 +3020,7 @@
     {
       "source_id": "simplex_normal_forms",
       "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\schema_totality.py",
-      "relative_path": "normal_forms/schema_totality.py",
+      "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/schema_totality.py",
       "size_bytes": 4849,
       "sha256": "a317ae81103cd9d11cc606fd4de4f6790a3273378da1406af2c6c67bd967f147",
       "relevant": 1,
@@ -3034,7 +3034,7 @@
       ],
       "previous_assessment": {
         "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\normal_forms\\schema_totality.py",
-        "relative_path": "normal_forms/schema_totality.py",
+        "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/schema_totality.py",
         "size_bytes": 4849,
         "sha256": "a317ae81103cd9d11cc606fd4de4f6790a3273378da1406af2c6c67bd967f147",
         "relevant": 1,
@@ -3078,7 +3078,7 @@
       ],
       "omega_overlap": [
         {
-          "file": "education/4_genesis_primitives/primitives/code/trace_algebra.py",
+          "file": "../../../../atlas/ANA-000-ONE-ALEPH/code/gen/trace_algebra.py",
           "extent": "Complete file read this round, lines1-96.",
           "relationship": "TRecord.is_well_formed replays a typed state transition and guard, rather than equating record presence with correctness; the same explicit operational-check boundary is useful for schema fences."
         }
@@ -3124,7 +3124,7 @@
     {
       "source_id": "simplex_normal_forms",
       "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\tests\\test_ir_kernel.py",
-      "relative_path": "tests/test_ir_kernel.py",
+      "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_ir_kernel.py",
       "size_bytes": 15764,
       "sha256": "07202b8237d49c467ad02ffadf5706aa145ad8e798913d4a7bdfe92d56acc708",
       "relevant": 1,
@@ -3146,7 +3146,7 @@
       ],
       "previous_assessment": {
         "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\tests\\test_ir_kernel.py",
-        "relative_path": "tests/test_ir_kernel.py",
+        "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_ir_kernel.py",
         "size_bytes": 15764,
         "sha256": "07202b8237d49c467ad02ffadf5706aa145ad8e798913d4a7bdfe92d56acc708",
         "relevant": 1,
@@ -3223,7 +3223,7 @@
     {
       "source_id": "simplex_normal_forms",
       "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\tests\\test_ir_subsumption.py",
-      "relative_path": "tests/test_ir_subsumption.py",
+      "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_ir_subsumption.py",
       "size_bytes": 12430,
       "sha256": "e07e50cdf48545f0d9f57c2be8a155dc79c38bd6ee2e7fb13a58f2f7faeab396",
       "relevant": 1,
@@ -3237,7 +3237,7 @@
       ],
       "previous_assessment": {
         "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\tests\\test_ir_subsumption.py",
-        "relative_path": "tests/test_ir_subsumption.py",
+        "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_ir_subsumption.py",
         "size_bytes": 12430,
         "sha256": "e07e50cdf48545f0d9f57c2be8a155dc79c38bd6ee2e7fb13a58f2f7faeab396",
         "relevant": 1,
@@ -3281,7 +3281,7 @@
       ],
       "omega_overlap": [
         {
-          "file": "education/4_genesis_primitives/primitives/code/trace_algebra.py",
+          "file": "../../../../atlas/ANA-000-ONE-ALEPH/code/gen/trace_algebra.py",
           "extent": "Complete file read this round, lines1-96.",
           "relationship": "Existing trace_commutes checks concrete alternate execution orders on supplied states, keeping finite operational comparison separate from universal claims; that is the appropriate test-level comparison."
         }
@@ -3309,7 +3309,7 @@
     {
       "source_id": "simplex_normal_forms",
       "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\tests\\test_lowering_scalar_semantics.py",
-      "relative_path": "tests/test_lowering_scalar_semantics.py",
+      "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_lowering_scalar_semantics.py",
       "size_bytes": 2985,
       "sha256": "2d1aa81e9dc70d42636dd950f48da7feb523f6c9eb7aad1a7f6771a46e49f698",
       "relevant": 1,
@@ -3317,7 +3317,7 @@
       "relevance_basis": "Close source review; import decision is distinct from topical relevance.",
       "previous_assessment": {
         "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\tests\\test_lowering_scalar_semantics.py",
-        "relative_path": "tests/test_lowering_scalar_semantics.py",
+        "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_lowering_scalar_semantics.py",
         "size_bytes": 2985,
         "sha256": "2d1aa81e9dc70d42636dd950f48da7feb523f6c9eb7aad1a7f6771a46e49f698",
         "relevant": 0,
@@ -3373,7 +3373,7 @@
     {
       "source_id": "simplex_normal_forms",
       "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\tests\\test_normal_forms.py",
-      "relative_path": "tests/test_normal_forms.py",
+      "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_normal_forms.py",
       "size_bytes": 6022,
       "sha256": "0e85875ed7da75b71a8bc8176d26c7d73aa6e97af42bff0631a47a536ccfb6e2",
       "relevant": 1,
@@ -3387,7 +3387,7 @@
       ],
       "previous_assessment": {
         "file": "C:\\Users\\a343o\\source\\repos\\simplex-normal-forms\\tests\\test_normal_forms.py",
-        "relative_path": "tests/test_normal_forms.py",
+        "relative_path": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_normal_forms.py",
         "size_bytes": 6022,
         "sha256": "0e85875ed7da75b71a8bc8176d26c7d73aa6e97af42bff0631a47a536ccfb6e2",
         "relevant": 1,
@@ -3647,7 +3647,7 @@
           "fact": "Already provides integer triangle nilpotence and dual annihilation without claiming a full Euclidean Hodge decomposition."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
           "line_ranges_inclusive": [
             {
               "start": 386,
@@ -3657,7 +3657,7 @@
           "fact": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
           "line_ranges_inclusive": [
             {
               "start": 775,
@@ -6952,7 +6952,7 @@
           "fact": "Current formal quotient claims do not establish this complete Euclidean Hodge decomposition merely by analogy."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
           "line_ranges_inclusive": [
             {
               "start": 386,
@@ -6962,7 +6962,7 @@
           "fact": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
           "line_ranges_inclusive": [
             {
               "start": 775,
@@ -7183,15 +7183,15 @@
       ],
       "omega_overlap": [
         {
-          "path": "research/route/2026-11-06-admission-replay-report.md",
+          "path": "../../06_wdp/route/2026-11-06-admission-replay-report.md",
           "fact": "Existing source-bound replay discipline is the architectural owner to consult before introducing another receipt schema."
         },
         {
-          "path": "docs/zero_equivalence_verification.json",
+          "path": "../../01_pregenesis/lean_receipts_zero_equivalence_verification.json",
           "fact": "Existing theorem-source receipt has a different role from runtime carrier commitment; keep those evidence types distinct."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
           "line_ranges_inclusive": [
             {
               "start": 386,
@@ -7201,7 +7201,7 @@
           "fact": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
           "line_ranges_inclusive": [
             {
               "start": 775,
@@ -7541,7 +7541,7 @@
           "fact": "Existing dual certificates and optimality are for the declared weighted L1 residual, not Euclidean orthogonal projection."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
           "line_ranges_inclusive": [
             {
               "start": 386,
@@ -7551,7 +7551,7 @@
           "fact": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
           "line_ranges_inclusive": [
             {
               "start": 775,
@@ -8826,7 +8826,7 @@
           "fact": "A separately agreed Hodge slice can adapt these mathematical cases into the existing repository test conventions without importing unrelated capacity scaffolding."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
           "line_ranges_inclusive": [
             {
               "start": 386,
@@ -8836,7 +8836,7 @@
           "fact": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
           "line_ranges_inclusive": [
             {
               "start": 775,
@@ -8989,11 +8989,11 @@
       ],
       "omega_overlap": [
         {
-          "path": "research/route/2026-11-06-admission-replay-report.md",
+          "path": "../../06_wdp/route/2026-11-06-admission-replay-report.md",
           "fact": "Adapt source/claim binding attack patterns only after comparing existing replay obligations; source hashes and carrier hashes have different meanings."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
           "line_ranges_inclusive": [
             {
               "start": 386,
@@ -9003,7 +9003,7 @@
           "fact": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
           "line_ranges_inclusive": [
             {
               "start": 775,

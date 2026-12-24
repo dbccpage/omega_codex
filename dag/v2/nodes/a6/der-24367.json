@@ -24,7 +24,7 @@
     {
       "content_sha256": "bbc8b05ac629ed5d1a5d8beb5d750ceb55cb3ed7fcf8b12424e971dc4b63013f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LiftPatchSemantics.lean",
+      "path": "fm/lean/Aleph/1.2.0.0.61.LiftPatchSemantics.lean",
       "role": "document_reference"
     }
   ],

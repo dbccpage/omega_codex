@@ -48,7 +48,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m1.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m1_classical_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -69,7 +69,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m1.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m1_classical_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -90,7 +90,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m1.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m1_classical_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -112,7 +112,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m1.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m1_classical_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -134,7 +134,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m1.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m1_classical_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -155,7 +155,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m1.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m1_classical_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -178,7 +178,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m1.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m1_classical_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -199,7 +199,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m1.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m1_classical_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -220,7 +220,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m1.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m1_classical_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -241,7 +241,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m1.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m1_classical_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -263,7 +263,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m1.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m1.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m1_classical_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -284,7 +284,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m2.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m2.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m2_epistemic_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -306,7 +306,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-250`
   - **Lean verification receipt**: `see discharging node(s) `DER-250``
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`, `dag/derivations/10_snf_retirement/passage_and_face_matches.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -328,7 +328,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-250`
   - **Lean verification receipt**: `see discharging node(s) `DER-250``
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`, `dag/derivations/10_snf_retirement/passage_and_face_matches.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -350,7 +350,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-250`
   - **Lean verification receipt**: `see discharging node(s) `DER-250``
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`, `dag/derivations/10_snf_retirement/passage_and_face_matches.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -372,7 +372,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-250`
   - **Lean verification receipt**: `see discharging node(s) `DER-250``
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`, `dag/derivations/10_snf_retirement/passage_and_face_matches.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -393,7 +393,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -414,7 +414,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -435,7 +435,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -457,7 +457,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-37107`
   - **Lean verification receipt**: `see discharging node(s) `DER-37107``
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`, `dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -479,7 +479,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-143`
   - **Lean verification receipt**: `see discharging node(s) `DER-143``
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`, `dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -501,7 +501,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-103`
   - **Lean verification receipt**: `see discharging node(s) `DER-103``
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`, `dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -522,7 +522,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -543,7 +543,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -564,7 +564,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -585,7 +585,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -606,7 +606,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -627,7 +627,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -649,7 +649,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -670,7 +670,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -691,7 +691,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -712,7 +712,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -733,7 +733,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m3.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m3.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m3_derivation_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -755,7 +755,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -776,7 +776,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -798,7 +798,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-10003`
   - **Lean verification receipt**: `see discharging node(s) `DER-10003``
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`, `dag/derivations/10_snf_retirement/passage_and_face_matches.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -819,7 +819,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -841,7 +841,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -862,7 +862,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -883,7 +883,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -904,7 +904,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -926,7 +926,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -948,7 +948,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -969,7 +969,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -990,7 +990,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -1011,7 +1011,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -1032,7 +1032,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -1053,7 +1053,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -1074,7 +1074,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -1095,7 +1095,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -1116,7 +1116,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -1137,7 +1137,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -1158,7 +1158,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -1179,7 +1179,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -1200,7 +1200,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -1222,7 +1222,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-37322`
   - **Lean verification receipt**: `see discharging node(s) `DER-37322``
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`, `dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -1243,7 +1243,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -1264,7 +1264,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -1287,7 +1287,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -1310,7 +1310,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m5.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m5.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m5_remaining_contracts.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -1332,7 +1332,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m6.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m6_package_tooling.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -1354,7 +1354,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m6.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m6_package_tooling.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -1375,7 +1375,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m6.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m6_package_tooling.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -1397,7 +1397,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-37603`
   - **Lean verification receipt**: `see discharging node(s) `DER-37603``
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m6.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m6_package_tooling.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`, `dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -1419,7 +1419,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m6.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m6_package_tooling.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -1442,7 +1442,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none on historical obligation node; see discharging node(s) `DER-37605`
   - **Lean verification receipt**: `see discharging node(s) `DER-37605``
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m6.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m6_package_tooling.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`, `dag/derivations/integration/agent4_grade_one_remainder/manifest.tsv`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -1464,7 +1464,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m6.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m6_package_tooling.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -1486,7 +1486,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m6.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m6_package_tooling.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -1508,7 +1508,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m6.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m6.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m6_package_tooling.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -1531,7 +1531,7 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/10_snf_retirement/PLAN.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
+  - **Dossier / source references**: `dag/derivations/10_snf_retirement/plan.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`snf_retirement_intake_2026_11_17`) plus a source-bound verification receipt.
 
@@ -1546,15 +1546,15 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *DER-10000 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `SnfRetirement.BqnfSlice` (`fm/lean/Math/SnfRetirement/BqnfSlice.lean`) and Rust implementation `code/rust/src/checks/checks_g03/src/bqnf_slice.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: On an oriented arrow, the repair residual of a coboundary against its own potential is zero. The residual of a cochain against a potential is the cochain value minus (the potential at the target minus the potential at the source), and that residual is zero when the cochain is the coboundary of the same potential. This is residual_zero_of_exact in lean4/SnfRetirement/BqnfSlice.lean. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341. exact_repair_vanishes in the external source is this same residual cancellation and is not given a second node. Repair composition, repair identity, and d1 preservation are DER-10007.
+  Constructed and checked in Lean module `SnfRetirement.BqnfSlice` (`atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/BqnfSlice.lean`) and Rust implementation `code/rust/checks/checks_g03/bqnf_slice.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: On an oriented arrow, the repair residual of a coboundary against its own potential is zero. The residual of a cochain against a potential is the cochain value minus (the potential at the target minus the potential at the source), and that residual is zero when the cochain is the coboundary of the same potential. This is residual_zero_of_exact in lean4/SnfRetirement/BqnfSlice.lean. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341. exact_repair_vanishes in the external source is this same residual cancellation and is not given a second node. Repair composition, repair identity, and d1 preservation are DER-10007.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (1)**: `residual_zero_of_exact`
   - **Lean verification receipt**: `dag/derivations/10_snf_retirement/evidence/lean_receipts/bqnf_slice_verification.json`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m9.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m9_bqnf_slice.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Math/SnfRetirement/BqnfSlice.lean`; no unconstructed continuum or external physical closure is claimed.
+  Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/BqnfSlice.lean`; no unconstructed continuum or external physical closure is claimed.
 
 ---
 
@@ -1567,15 +1567,15 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *DER-10001 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `SnfRetirement.BqnfSlice` (`fm/lean/Math/SnfRetirement/BqnfSlice.lean`) and Rust implementation `code/rust/src/checks/checks_g03/src/bqnf_slice.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: On the oriented 3-cycle with vertices a, b, and c, the circulation of any integer coboundary is zero: (the potential at b minus the potential at a) plus (the potential at c minus the potential at b) plus (the potential at a minus the potential at c) is zero. This is circulation_of_coboundary in lean4/SnfRetirement/BqnfSlice.lean. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341. circulation_coboundary_zero in the external source is this same 3-cycle cancellation. Circulation invariance under repairs and the nonzero-circulation repair obstruction stay on OWE-3387.
+  Constructed and checked in Lean module `SnfRetirement.BqnfSlice` (`atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/BqnfSlice.lean`) and Rust implementation `code/rust/checks/checks_g03/bqnf_slice.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: On the oriented 3-cycle with vertices a, b, and c, the circulation of any integer coboundary is zero: (the potential at b minus the potential at a) plus (the potential at c minus the potential at b) plus (the potential at a minus the potential at c) is zero. This is circulation_of_coboundary in lean4/SnfRetirement/BqnfSlice.lean. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341. circulation_coboundary_zero in the external source is this same 3-cycle cancellation. Circulation invariance under repairs and the nonzero-circulation repair obstruction stay on OWE-3387.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (1)**: `circulation_of_coboundary`
   - **Lean verification receipt**: `dag/derivations/10_snf_retirement/evidence/lean_receipts/bqnf_slice_verification.json`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m9.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m9_bqnf_slice.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Math/SnfRetirement/BqnfSlice.lean`; no unconstructed continuum or external physical closure is claimed.
+  Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/BqnfSlice.lean`; no unconstructed continuum or external physical closure is claimed.
 
 ---
 
@@ -1588,15 +1588,15 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *DER-10002 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `SnfRetirement.BqnfSlice` (`fm/lean/Math/SnfRetirement/BqnfSlice.lean`) and Rust implementation `code/rust/src/checks/checks_g03/src/bqnf_slice.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: If the circulation of an integer arrow cochain on that 3-cycle is nonzero, no vertex potential makes the repair residual zero on every arrow. This is nonzero_circulation_rules_out_potential in lean4/SnfRetirement/BqnfSlice.lean. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341. The repair-invariance form of the obstruction is DER-10008; together they discharge OWE-3387.
+  Constructed and checked in Lean module `SnfRetirement.BqnfSlice` (`atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/BqnfSlice.lean`) and Rust implementation `code/rust/checks/checks_g03/bqnf_slice.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: If the circulation of an integer arrow cochain on that 3-cycle is nonzero, no vertex potential makes the repair residual zero on every arrow. This is nonzero_circulation_rules_out_potential in lean4/SnfRetirement/BqnfSlice.lean. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341. The repair-invariance form of the obstruction is DER-10008; together they discharge OWE-3387.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (1)**: `nonzero_circulation_rules_out_potential`
   - **Lean verification receipt**: `dag/derivations/10_snf_retirement/evidence/lean_receipts/bqnf_slice_verification.json`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m9.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m9_bqnf_slice.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Math/SnfRetirement/BqnfSlice.lean`; no unconstructed continuum or external physical closure is claimed.
+  Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/BqnfSlice.lean`; no unconstructed continuum or external physical closure is claimed.
 
 ---
 
@@ -1609,15 +1609,15 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *DER-10003 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `SnfRetirement.BqnfSlice` (`fm/lean/Math/SnfRetirement/BqnfSlice.lean`) and Rust implementation `code/rust/src/checks/checks_g03/src/bqnf_slice.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: Where a face is three oriented arrows whose endpoints match head to tail, d1 composed with d0 is zero. This is d1_d0_of_declared_face in lean4/SnfRetirement/BqnfSlice.lean. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341. The filled-triangle form and the repair composition, identity, and d1 preservation laws are DER-10007.
+  Constructed and checked in Lean module `SnfRetirement.BqnfSlice` (`atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/BqnfSlice.lean`) and Rust implementation `code/rust/checks/checks_g03/bqnf_slice.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: Where a face is three oriented arrows whose endpoints match head to tail, d1 composed with d0 is zero. This is d1_d0_of_declared_face in lean4/SnfRetirement/BqnfSlice.lean. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341. The filled-triangle form and the repair composition, identity, and d1 preservation laws are DER-10007.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (1)**: `d1_d0_of_declared_face`
   - **Lean verification receipt**: `dag/derivations/10_snf_retirement/evidence/lean_receipts/bqnf_slice_verification.json`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m9.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m9_bqnf_slice.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Math/SnfRetirement/BqnfSlice.lean`; no unconstructed continuum or external physical closure is claimed.
+  Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/BqnfSlice.lean`; no unconstructed continuum or external physical closure is claimed.
 
 ---
 
@@ -1630,15 +1630,15 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *DER-10004 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `SnfRetirement.BqnfSlice` (`fm/lean/Math/SnfRetirement/BqnfSlice.lean`) and Rust implementation `code/rust/src/checks/checks_g03/src/bqnf_slice.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: Appending rows adds their grouped integer sums, and appending one row whose label is the queried group adds that amount to the group sum. These are groupSum_append and insert_agrees_with_recomputed_group_sum in lean4/SnfRetirement/BqnfSlice.lean. The two statements do not use d1 or d0. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341. The (SUM, COUNT) fibre separation and the empty-delete refusal are DER-10010.
+  Constructed and checked in Lean module `SnfRetirement.BqnfSlice` (`atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/BqnfSlice.lean`) and Rust implementation `code/rust/checks/checks_g03/bqnf_slice.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: Appending rows adds their grouped integer sums, and appending one row whose label is the queried group adds that amount to the group sum. These are groupSum_append and insert_agrees_with_recomputed_group_sum in lean4/SnfRetirement/BqnfSlice.lean. The two statements do not use d1 or d0. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341. The (SUM, COUNT) fibre separation and the empty-delete refusal are DER-10010.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (2)**: `groupSum_append`, `insert_agrees_with_recomputed_group_sum`
   - **Lean verification receipt**: `dag/derivations/10_snf_retirement/evidence/lean_receipts/bqnf_slice_verification.json`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m9.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m9_bqnf_slice.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Math/SnfRetirement/BqnfSlice.lean`; no unconstructed continuum or external physical closure is claimed.
+  Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/BqnfSlice.lean`; no unconstructed continuum or external physical closure is claimed.
 
 ---
 
@@ -1646,20 +1646,20 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 
 - **Code**: `SNF-M9-FACE-NOT-SUM` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_AND_RUST_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`
 - **1. Statement and Terms (`holds_on`)**:
-  The conjunction of d1_d0_of_declared_face (d1 composed with d0 is zero on a declared face) with the closed fact that the one-row lists (North, 0) and (North, 1) have different group sums. The theorem does not relate the two conjuncts: d1 does not take rows as input, so it records only that face nilpotence carries no information about a grouped sum. This is d1_d0_does_not_determine_group_sum in fm/lean/Math/SnfRetirement/BqnfSlice.lean, a faithful port of the source statement. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341.
+  The conjunction of d1_d0_of_declared_face (d1 composed with d0 is zero on a declared face) with the closed fact that the one-row lists (North, 0) and (North, 1) have different group sums. The theorem does not relate the two conjuncts: d1 does not take rows as input, so it records only that face nilpotence carries no information about a grouped sum. This is d1_d0_does_not_determine_group_sum in atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/BqnfSlice.lean, a faithful port of the source statement. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341.
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *DER-10005 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `SnfRetirement.BqnfSlice` (`fm/lean/Math/SnfRetirement/BqnfSlice.lean`) and Rust implementation `code/rust/src/checks/checks_g03/src/bqnf_slice.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: The conjunction of d1_d0_of_declared_face (d1 composed with d0 is zero on a declared face) with the closed fact that the one-row lists (North, 0) and (North, 1) have different group sums. The theorem does not relate the two conjuncts: d1 does not take rows as input, so it records only that face nilpotence carries no information about a grouped sum. This is d1_d0_does_not_determine_group_sum in fm/lean/Math/SnfRetirement/BqnfSlice.lean, a faithful port of the source statement. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341.
+  Constructed and checked in Lean module `SnfRetirement.BqnfSlice` (`atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/BqnfSlice.lean`) and Rust implementation `code/rust/checks/checks_g03/bqnf_slice.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: The conjunction of d1_d0_of_declared_face (d1 composed with d0 is zero on a declared face) with the closed fact that the one-row lists (North, 0) and (North, 1) have different group sums. The theorem does not relate the two conjuncts: d1 does not take rows as input, so it records only that face nilpotence carries no information about a grouped sum. This is d1_d0_does_not_determine_group_sum in atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/BqnfSlice.lean, a faithful port of the source statement. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (1)**: `d1_d0_does_not_determine_group_sum`
   - **Lean verification receipt**: `dag/derivations/10_snf_retirement/evidence/lean_receipts/bqnf_slice_verification.json`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m9.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m9_bqnf_slice.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Math/SnfRetirement/BqnfSlice.lean`; no unconstructed continuum or external physical closure is claimed.
+  Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/BqnfSlice.lean`; no unconstructed continuum or external physical closure is claimed.
 
 ---
 
@@ -1667,20 +1667,20 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 
 - **Code**: `SNF-M9-ZERO-DEFECT-ROUTE` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_AND_RUST_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`
 - **1. Statement and Terms (`holds_on`)**:
-  With the defect flag off, the return route is Preserve for every circulation and every extension flag: route_transition false circ hasExtension = Preserve. This is zero_defect_preserves in fm/lean/Math/SnfRetirement/ExternalBqnf.lean, stated for all arguments (the source states only the closed instance route_transition false 0 false). The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. The balanced defect is DER-10011 and the obstruction routes are DER-10012.
+  With the defect flag off, the return route is Preserve for every circulation and every extension flag: route_transition false circ hasExtension = Preserve. This is zero_defect_preserves in atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/ExternalBqnf.lean, stated for all arguments (the source states only the closed instance route_transition false 0 false). The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. The balanced defect is DER-10011 and the obstruction routes are DER-10012.
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *DER-10006 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `SnfRetirement.ExternalBqnf` (`fm/lean/Math/SnfRetirement/ExternalBqnf.lean`) and Rust implementation `code/rust/src/checks/checks_g03/src/bqnf_slice.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: With the defect flag off, the return route is Preserve for every circulation and every extension flag: route_transition false circ hasExtension = Preserve. This is zero_defect_preserves in fm/lean/Math/SnfRetirement/ExternalBqnf.lean, stated for all arguments (the source states only the closed instance route_transition false 0 false). The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. The balanced defect is DER-10011 and the obstruction routes are DER-10012.
+  Constructed and checked in Lean module `SnfRetirement.ExternalBqnf` (`atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/ExternalBqnf.lean`) and Rust implementation `code/rust/checks/checks_g03/bqnf_slice.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: With the defect flag off, the return route is Preserve for every circulation and every extension flag: route_transition false circ hasExtension = Preserve. This is zero_defect_preserves in atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/ExternalBqnf.lean, stated for all arguments (the source states only the closed instance route_transition false 0 false). The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. The balanced defect is DER-10011 and the obstruction routes are DER-10012.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (1)**: `zero_defect_preserves`
   - **Lean verification receipt**: `dag/derivations/10_snf_retirement/evidence/lean_receipts/external_bqnf_verification.json`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m9.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m9_bqnf_slice.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Math/SnfRetirement/ExternalBqnf.lean`; no unconstructed continuum or external physical closure is claimed.
+  Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/ExternalBqnf.lean`; no unconstructed continuum or external physical closure is claimed.
 
 ---
 
@@ -1694,15 +1694,15 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *DER-10007 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7.*
   - `DER-10000` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *The repair laws use the residual of DER-10000.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `SnfRetirement.ExternalBqnf` (`fm/lean/Math/SnfRetirement/ExternalBqnf.lean`) and Rust implementation `code/rust/src/checks/checks_g03/src/bqnf_slice.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: On a filled triangle (v0, v1, v2) with the alternating boundary d1 g = g(v1,v2) - g(v0,v2) + g(v0,v1), d1 composed with d0 is zero. The repair residual of a cochain against a potential (the source repair_op) composes additively: repairing by beta and then by alpha is repairing by alpha + beta. The zero potential is the identity repair, and every repair leaves d1 unchanged. These are d1t_d0_cancellation, repair_composition, repair_identity and repair_preserves_d1t in lean4/SnfRetirement/ExternalBqnf.lean. The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. Together they discharge OWE-4546.
+  Constructed and checked in Lean module `SnfRetirement.ExternalBqnf` (`atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/ExternalBqnf.lean`) and Rust implementation `code/rust/checks/checks_g03/bqnf_slice.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: On a filled triangle (v0, v1, v2) with the alternating boundary d1 g = g(v1,v2) - g(v0,v2) + g(v0,v1), d1 composed with d0 is zero. The repair residual of a cochain against a potential (the source repair_op) composes additively: repairing by beta and then by alpha is repairing by alpha + beta. The zero potential is the identity repair, and every repair leaves d1 unchanged. These are d1t_d0_cancellation, repair_composition, repair_identity and repair_preserves_d1t in lean4/SnfRetirement/ExternalBqnf.lean. The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. Together they discharge OWE-4546.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (4)**: `d1t_d0_cancellation`, `repair_composition`, `repair_identity`, `repair_preserves_d1t`
   - **Lean verification receipt**: `dag/derivations/10_snf_retirement/evidence/lean_receipts/external_bqnf_verification.json`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m9.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m9_bqnf_slice.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Math/SnfRetirement/ExternalBqnf.lean`; no unconstructed continuum or external physical closure is claimed.
+  Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/ExternalBqnf.lean`; no unconstructed continuum or external physical closure is claimed.
 
 ---
 
@@ -1716,15 +1716,15 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *DER-10008 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7.*
   - `DER-10001` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *Repair invariance is the coboundary cancellation of DER-10001 applied to the residual.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `SnfRetirement.ExternalBqnf` (`fm/lean/Math/SnfRetirement/ExternalBqnf.lean`) and Rust implementation `code/rust/src/checks/checks_g03/src/bqnf_slice.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: On the oriented 3-cycle, the circulation of the repair residual of any cochain against any potential equals the circulation of the cochain. With DER-10002 (no potential repairs a cochain of nonzero circulation) this is the source pair circulation_invariant_under_repairs and non_exact_circulation_unrepairable. This is circulation_invariant_under_repairs in lean4/SnfRetirement/ExternalBqnf.lean. The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. Together with DER-10002 it discharges OWE-3387.
+  Constructed and checked in Lean module `SnfRetirement.ExternalBqnf` (`atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/ExternalBqnf.lean`) and Rust implementation `code/rust/checks/checks_g03/bqnf_slice.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: On the oriented 3-cycle, the circulation of the repair residual of any cochain against any potential equals the circulation of the cochain. With DER-10002 (no potential repairs a cochain of nonzero circulation) this is the source pair circulation_invariant_under_repairs and non_exact_circulation_unrepairable. This is circulation_invariant_under_repairs in lean4/SnfRetirement/ExternalBqnf.lean. The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. Together with DER-10002 it discharges OWE-3387.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (1)**: `circulation_invariant_under_repairs`
   - **Lean verification receipt**: `dag/derivations/10_snf_retirement/evidence/lean_receipts/external_bqnf_verification.json`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m9.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m9_bqnf_slice.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Math/SnfRetirement/ExternalBqnf.lean`; no unconstructed continuum or external physical closure is claimed.
+  Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/ExternalBqnf.lean`; no unconstructed continuum or external physical closure is claimed.
 
 ---
 
@@ -1737,15 +1737,15 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *DER-10009 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `SnfRetirement.ExternalBqnf` (`fm/lean/Math/SnfRetirement/ExternalBqnf.lean`) and Rust implementation `code/rust/src/checks/checks_g03/src/bqnf_slice.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: The histories {1, 5} and {2, 3, 4} both have mean 3. After inserting 9 their means are 15/3 and 18/4, which are not equal as ratios. So no update rule that reads only the old mean 3 and the inserted value 9 returns a ratio equal to both. These are histories_share_mean_three, updated_means_distinct and report_insufficiency_scalar_mean in lean4/SnfRetirement/ExternalBqnf.lean. The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. Together they discharge OWE-3389.
+  Constructed and checked in Lean module `SnfRetirement.ExternalBqnf` (`atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/ExternalBqnf.lean`) and Rust implementation `code/rust/checks/checks_g03/bqnf_slice.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: The histories {1, 5} and {2, 3, 4} both have mean 3. After inserting 9 their means are 15/3 and 18/4, which are not equal as ratios. So no update rule that reads only the old mean 3 and the inserted value 9 returns a ratio equal to both. These are histories_share_mean_three, updated_means_distinct and report_insufficiency_scalar_mean in lean4/SnfRetirement/ExternalBqnf.lean. The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. Together they discharge OWE-3389.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (3)**: `histories_share_mean_three`, `updated_means_distinct`, `report_insufficiency_scalar_mean`
   - **Lean verification receipt**: `dag/derivations/10_snf_retirement/evidence/lean_receipts/external_bqnf_verification.json`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m9.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m9_bqnf_slice.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Math/SnfRetirement/ExternalBqnf.lean`; no unconstructed continuum or external physical closure is claimed.
+  Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/ExternalBqnf.lean`; no unconstructed continuum or external physical closure is claimed.
 
 ---
 
@@ -1753,20 +1753,20 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 
 - **Code**: `SNF-M9-SUM-COUNT` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_AND_RUST_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`
 - **1. Statement and Terms (`holds_on`)**:
-  The (SUM, COUNT) report of a list of integers is its sum and its length. The reports of {1, 5} and {2, 3, 4} differ. For every history, inserting a value on the report equals the report of the extended history, replacing one value equals the report of the edited history, and deleting one value from a nonempty history equals the report of the remaining history. Deleting from the empty report is refused. These are listSum_append, extended_representation_separates_fibers, extended_insert_sound, extended_update_sound, extended_delete_sound and empty_sum_count_delete_is_refused in fm/lean/Math/SnfRetirement/ExternalBqnf.lean, stated for all histories (the source states closed instances). The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. Together they discharge OWE-3388.
+  The (SUM, COUNT) report of a list of integers is its sum and its length. The reports of {1, 5} and {2, 3, 4} differ. For every history, inserting a value on the report equals the report of the extended history, replacing one value equals the report of the edited history, and deleting one value from a nonempty history equals the report of the remaining history. Deleting from the empty report is refused. These are listSum_append, extended_representation_separates_fibers, extended_insert_sound, extended_update_sound, extended_delete_sound and empty_sum_count_delete_is_refused in atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/ExternalBqnf.lean, stated for all histories (the source states closed instances). The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. Together they discharge OWE-3388.
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *DER-10010 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `SnfRetirement.ExternalBqnf` (`fm/lean/Math/SnfRetirement/ExternalBqnf.lean`) and Rust implementation `code/rust/src/checks/checks_g03/src/bqnf_slice.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: The (SUM, COUNT) report of a list of integers is its sum and its length. The reports of {1, 5} and {2, 3, 4} differ. For every history, inserting a value on the report equals the report of the extended history, replacing one value equals the report of the edited history, and deleting one value from a nonempty history equals the report of the remaining history. Deleting from the empty report is refused. These are listSum_append, extended_representation_separates_fibers, extended_insert_sound, extended_update_sound, extended_delete_sound and empty_sum_count_delete_is_refused in fm/lean/Math/SnfRetirement/ExternalBqnf.lean, stated for all histories (the source states closed instances). The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. Together they discharge OWE-3388.
+  Constructed and checked in Lean module `SnfRetirement.ExternalBqnf` (`atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/ExternalBqnf.lean`) and Rust implementation `code/rust/checks/checks_g03/bqnf_slice.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: The (SUM, COUNT) report of a list of integers is its sum and its length. The reports of {1, 5} and {2, 3, 4} differ. For every history, inserting a value on the report equals the report of the extended history, replacing one value equals the report of the edited history, and deleting one value from a nonempty history equals the report of the remaining history. Deleting from the empty report is refused. These are listSum_append, extended_representation_separates_fibers, extended_insert_sound, extended_update_sound, extended_delete_sound and empty_sum_count_delete_is_refused in atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/ExternalBqnf.lean, stated for all histories (the source states closed instances). The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. Together they discharge OWE-3388.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (6)**: `listSum_append`, `extended_representation_separates_fibers`, `extended_insert_sound`, `extended_update_sound`, `extended_delete_sound`, `empty_sum_count_delete_is_refused`
   - **Lean verification receipt**: `dag/derivations/10_snf_retirement/evidence/lean_receipts/external_bqnf_verification.json`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m9.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m9_bqnf_slice.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Math/SnfRetirement/ExternalBqnf.lean`; no unconstructed continuum or external physical closure is claimed.
+  Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/ExternalBqnf.lean`; no unconstructed continuum or external physical closure is claimed.
 
 ---
 
@@ -1780,15 +1780,15 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *DER-10011 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7.*
   - `DER-10001` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *The balanced defect has zero circulation without being a coboundary of the zero potential.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `SnfRetirement.ExternalBqnf` (`fm/lean/Math/SnfRetirement/ExternalBqnf.lean`) and Rust implementation `code/rust/src/checks/checks_g03/src/bqnf_slice.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: A defect with zero circulation is routed to the unresolved residual, whatever the extension flag. The balanced defect (1 on a to b, -1 on b to c, 0 elsewhere) has zero circulation, the zero potential leaves residual 1 on a to b, and the potential 0, 1, 0 on a, b, c makes the residual zero on the three cycle arrows. These are exact_zero_circulation_is_not_the_zero_potential, balanced_defect_has_zero_circulation, zero_potential_does_not_cancel_balanced_defect and balanced_defect_is_exact in lean4/SnfRetirement/ExternalBqnf.lean. The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. Together they discharge OWE-4547.
+  Constructed and checked in Lean module `SnfRetirement.ExternalBqnf` (`atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/ExternalBqnf.lean`) and Rust implementation `code/rust/checks/checks_g03/bqnf_slice.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: A defect with zero circulation is routed to the unresolved residual, whatever the extension flag. The balanced defect (1 on a to b, -1 on b to c, 0 elsewhere) has zero circulation, the zero potential leaves residual 1 on a to b, and the potential 0, 1, 0 on a, b, c makes the residual zero on the three cycle arrows. These are exact_zero_circulation_is_not_the_zero_potential, balanced_defect_has_zero_circulation, zero_potential_does_not_cancel_balanced_defect and balanced_defect_is_exact in lean4/SnfRetirement/ExternalBqnf.lean. The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. Together they discharge OWE-4547.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (4)**: `exact_zero_circulation_is_not_the_zero_potential`, `balanced_defect_has_zero_circulation`, `zero_potential_does_not_cancel_balanced_defect`, `balanced_defect_is_exact`
   - **Lean verification receipt**: `dag/derivations/10_snf_retirement/evidence/lean_receipts/external_bqnf_verification.json`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m9.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m9_bqnf_slice.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Math/SnfRetirement/ExternalBqnf.lean`; no unconstructed continuum or external physical closure is claimed.
+  Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/ExternalBqnf.lean`; no unconstructed continuum or external physical closure is claimed.
 
 ---
 
@@ -1802,15 +1802,15 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *DER-10012 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7.*
   - `DER-10006` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *Both read the same route_transition; DER-10012 covers the defect branches.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `SnfRetirement.ExternalBqnf` (`fm/lean/Math/SnfRetirement/ExternalBqnf.lean`) and Rust implementation `code/rust/src/checks/checks_g03/src/bqnf_slice.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: With the defect flag on and a nonzero circulation, the return route is the extended regime when an extension is available and otherwise the retained remainder carrying that circulation. These are obstruction_routes_to_extension and unextended_obstruction_retains_remainder in lean4/SnfRetirement/ExternalBqnf.lean. The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. Together they discharge OWE-4548.
+  Constructed and checked in Lean module `SnfRetirement.ExternalBqnf` (`atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/ExternalBqnf.lean`) and Rust implementation `code/rust/checks/checks_g03/bqnf_slice.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: With the defect flag on and a nonzero circulation, the return route is the extended regime when an extension is available and otherwise the retained remainder carrying that circulation. These are obstruction_routes_to_extension and unextended_obstruction_retains_remainder in lean4/SnfRetirement/ExternalBqnf.lean. The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. Together they discharge OWE-4548.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (2)**: `obstruction_routes_to_extension`, `unextended_obstruction_retains_remainder`
   - **Lean verification receipt**: `dag/derivations/10_snf_retirement/evidence/lean_receipts/external_bqnf_verification.json`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m9.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m9_bqnf_slice.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
-  Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `fm/lean/Math/SnfRetirement/ExternalBqnf.lean`; no unconstructed continuum or external physical closure is claimed.
+  Holds conditionally (`status_detail: LEAN4_AND_RUST_VERIFIED`, audit classification `PERFECTED`, gap classes: none (`ZERO_GAP`)) on upstream `OWED` terms/bridges `OWE-01`. All formal statements are scoped to the finite/constructive models checked in `atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/ExternalBqnf.lean`; no unconstructed continuum or external physical closure is claimed.
 
 ---
 
@@ -1818,17 +1818,17 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 
 - **Code**: `SNF-M10-RUST-EXACTNESS` · **Bucket**: `DERIVED` · **Status Detail**: `RUST_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`
 - **1. Statement and Terms (`holds_on`)**:
-  On each shared fixture the finite checker in code/rust/src/checks/checks_g03/src/bqnf_exactness.rs returns either a potential that an independent arrow check accepts, or a closed sequence of oriented arrow indices whose independent signed sum equals the reported nonzero circulation. A nonzero circulation is not accepted as exact. The fixtures are a zero defect, a nonzero exact defect, an unfilled cycle with weights 1, 1, 1, a filled triangle with weights 1, 0, 0, and a disconnected exact graph. The disconnected fixture keeps an independent additive constant on the second component. Targeted rows also cover two parallel arrows, two antiparallel arrows, a one-arrow loop, and a witness whose arrow index or endpoint is outside the graph. Overflow is a refusal, not a wrapped value. The checker does not read faces. It cites nonzero_circulation_rules_out_potential in SnfRetirement.BqnfSlice, recorded as DER-10002, which this node derives from. The source file code/rust/src/lib.rs at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 eb040fbeb40ebbb1f8caaf7ae1965dadaacc1cd9f3a80acf1d612d3594fe0f16. The source file code/rust/tests/bqnf_checker.rs at that commit has sha256 852b8352ee5ce76680213da64d90d85a2fe3d878f2fbf4ac594dc548bad0fdf6. There is no Lean module for this node. Finite checks do not replace the Lean statements on DER-10000 through DER-10012.
+  On each shared fixture the finite checker in code/rust/checks/checks_g03/bqnf_exactness.rs returns either a potential that an independent arrow check accepts, or a closed sequence of oriented arrow indices whose independent signed sum equals the reported nonzero circulation. A nonzero circulation is not accepted as exact. The fixtures are a zero defect, a nonzero exact defect, an unfilled cycle with weights 1, 1, 1, a filled triangle with weights 1, 0, 0, and a disconnected exact graph. The disconnected fixture keeps an independent additive constant on the second component. Targeted rows also cover two parallel arrows, two antiparallel arrows, a one-arrow loop, and a witness whose arrow index or endpoint is outside the graph. Overflow is a refusal, not a wrapped value. The checker does not read faces. It cites nonzero_circulation_rules_out_potential in SnfRetirement.BqnfSlice, recorded as DER-10002, which this node derives from. The source file code/rust/lib.rs at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 eb040fbeb40ebbb1f8caaf7ae1965dadaacc1cd9f3a80acf1d612d3594fe0f16. The source file code/rust/tests/bqnf_checker.rs at that commit has sha256 852b8352ee5ce76680213da64d90d85a2fe3d878f2fbf4ac594dc548bad0fdf6. There is no Lean module for this node. Finite checks do not replace the Lean statements on DER-10000 through DER-10012.
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *DER-10050 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7.*
   - `DER-10002` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *The finite checker refuses the obstruction stated by DER-10002.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `none` (`none`) and Rust implementation `code/rust/src/checks/checks_g03/src/bqnf_exactness.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: On each shared fixture the finite checker in code/rust/src/checks/checks_g03/src/bqnf_exactness.rs returns either a potential that an independent arrow check accepts, or a closed sequence of oriented arrow indices whose independent signed sum equals the reported nonzero circulation. A nonzero circulation is not accepted as exact. The fixtures are a zero defect, a nonzero exact defect, an unfilled cycle with weights 1, 1, 1, a filled triangle with weights 1, 0, 0, and a disconnected exact graph. The disconnected fixture keeps an independent additive constant on the second component. Targeted rows also cover two parallel arrows, two antiparallel arrows, a one-arrow loop, and a witness whose arrow index or endpoint is outside the graph. Overflow is a refusal, not a wrapped value. The checker does not read faces. It cites nonzero_circulation_rules_out_potential in SnfRetirement.BqnfSlice, recorded as DER-10002, which this node derives from. The source file code/rust/src/lib.rs at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 eb040fbeb40ebbb1f8caaf7ae1965dadaacc1cd9f3a80acf1d612d3594fe0f16. The source file code/rust/tests/bqnf_checker.rs at that commit has sha256 852b8352ee5ce76680213da64d90d85a2fe3d878f2fbf4ac594dc548bad0fdf6. There is no Lean module for this node. Finite checks do not replace the Lean statements on DER-10000 through DER-10012.
+  Constructed and checked in Lean module `none` (`none`) and Rust implementation `code/rust/checks/checks_g03/bqnf_exactness.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: On each shared fixture the finite checker in code/rust/checks/checks_g03/bqnf_exactness.rs returns either a potential that an independent arrow check accepts, or a closed sequence of oriented arrow indices whose independent signed sum equals the reported nonzero circulation. A nonzero circulation is not accepted as exact. The fixtures are a zero defect, a nonzero exact defect, an unfilled cycle with weights 1, 1, 1, a filled triangle with weights 1, 0, 0, and a disconnected exact graph. The disconnected fixture keeps an independent additive constant on the second component. Targeted rows also cover two parallel arrows, two antiparallel arrows, a one-arrow loop, and a witness whose arrow index or endpoint is outside the graph. Overflow is a refusal, not a wrapped value. The checker does not read faces. It cites nonzero_circulation_rules_out_potential in SnfRetirement.BqnfSlice, recorded as DER-10002, which this node derives from. The source file code/rust/lib.rs at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 eb040fbeb40ebbb1f8caaf7ae1965dadaacc1cd9f3a80acf1d612d3594fe0f16. The source file code/rust/tests/bqnf_checker.rs at that commit has sha256 852b8352ee5ce76680213da64d90d85a2fe3d878f2fbf4ac594dc548bad0fdf6. There is no Lean module for this node. Finite checks do not replace the Lean statements on DER-10000 through DER-10012.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (1)**: `code/rust/src/checks/checks_g03/tests/test_snf_retirement_m10.rs`
+  - **Executable Rust checks (1)**: `code/rust/checks/checks_g03/tests/test_snf_retirement_m10.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m10_rust_python_checkers.md`, `dag/derivations/10_snf_retirement/source_file_receipts.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -1840,16 +1840,16 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 
 - **Code**: `SNF-M13-RUST-CONTRACTS` · **Bucket**: `DERIVED` · **Status Detail**: `RUST_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`
 - **1. Statement and Terms (`holds_on`)**:
-  The Rust module code/rust/src/checks/normal_forms/src/contracts ports the contract model and parser, the golden schemas, the v0 and v1 contract validators, the schema totality fences, the relational and incremental evaluator of nf_evaluator.py, and the contract catalog from the simplex-normal-forms Python package at source commit 17a9adf. It reads the 121 contracts from the JSON copies in dag/derivations/10_snf_retirement/contracts_json, whose MANIFEST.json records the SHA-256 of each source YAML file and of its JSON copy. Its 34 tests in 5 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.
+  The Rust module code/rust/checks/normal_forms/contracts ports the contract model and parser, the golden schemas, the v0 and v1 contract validators, the schema totality fences, the relational and incremental evaluator of nf_evaluator.py, and the contract catalog from the simplex-normal-forms Python package at source commit 17a9adf. It reads the 121 contracts from the JSON copies in dag/derivations/10_snf_retirement/contracts_json, whose MANIFEST.json records the SHA-256 of each source YAML file and of its JSON copy. Its 34 tests in 5 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *DER-10051 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `none` (`none`) and Rust implementation `code/rust/src/checks/normal_forms/src/lib.rs`, `code/rust/src/checks/normal_forms/src/contracts/catalog.rs`, `code/rust/src/checks/normal_forms/src/contracts/evaluator.rs`, `code/rust/src/checks/normal_forms/src/contracts/golden/contract_schema.rs`, `code/rust/src/checks/normal_forms/src/contracts/golden/definitions.rs`, `code/rust/src/checks/normal_forms/src/contracts/golden/lax.rs`, `code/rust/src/checks/normal_forms/src/contracts/golden/mod.rs`, `code/rust/src/checks/normal_forms/src/contracts/golden/standard_schema.rs`, `code/rust/src/checks/normal_forms/src/contracts/json.rs`, `code/rust/src/checks/normal_forms/src/contracts/mod.rs`, `code/rust/src/checks/normal_forms/src/contracts/model.rs`, `code/rust/src/checks/normal_forms/src/contracts/parser.rs`, `code/rust/src/checks/normal_forms/src/contracts/paths.rs`, `code/rust/src/checks/normal_forms/src/contracts/pyvalue.rs`, `code/rust/src/checks/normal_forms/src/contracts/schema_totality.rs`, `code/rust/src/checks/normal_forms/src/contracts/validate_v0.rs`, `code/rust/src/checks/normal_forms/src/contracts/validate_v1.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: The Rust module code/rust/src/checks/normal_forms/src/contracts ports the contract model and parser, the golden schemas, the v0 and v1 contract validators, the schema totality fences, the relational and incremental evaluator of nf_evaluator.py, and the contract catalog from the simplex-normal-forms Python package at source commit 17a9adf. It reads the 121 contracts from the JSON copies in dag/derivations/10_snf_retirement/contracts_json, whose MANIFEST.json records the SHA-256 of each source YAML file and of its JSON copy. Its 34 tests in 5 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.
+  Constructed and checked in Lean module `none` (`none`) and Rust implementation `code/rust/checks/normal_forms/lib.rs`, `code/rust/checks/normal_forms/contracts/catalog.rs`, `code/rust/checks/normal_forms/contracts/evaluator.rs`, `code/rust/checks/normal_forms/contracts/golden/contract_schema.rs`, `code/rust/checks/normal_forms/contracts/golden/definitions.rs`, `code/rust/checks/normal_forms/contracts/golden/lax.rs`, `code/rust/checks/normal_forms/contracts/golden/mod.rs`, `code/rust/checks/normal_forms/contracts/golden/standard_schema.rs`, `code/rust/checks/normal_forms/contracts/json.rs`, `code/rust/checks/normal_forms/contracts/mod.rs`, `code/rust/checks/normal_forms/contracts/model.rs`, `code/rust/checks/normal_forms/contracts/parser.rs`, `code/rust/checks/normal_forms/contracts/paths.rs`, `code/rust/checks/normal_forms/contracts/pyvalue.rs`, `code/rust/checks/normal_forms/contracts/schema_totality.rs`, `code/rust/checks/normal_forms/contracts/validate_v0.rs`, `code/rust/checks/normal_forms/contracts/validate_v1.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: The Rust module code/rust/checks/normal_forms/contracts ports the contract model and parser, the golden schemas, the v0 and v1 contract validators, the schema totality fences, the relational and incremental evaluator of nf_evaluator.py, and the contract catalog from the simplex-normal-forms Python package at source commit 17a9adf. It reads the 121 contracts from the JSON copies in dag/derivations/10_snf_retirement/contracts_json, whose MANIFEST.json records the SHA-256 of each source YAML file and of its JSON copy. Its 34 tests in 5 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (5)**: `code/rust/src/checks/normal_forms/tests/contracts_catalog.rs`, `code/rust/src/checks/normal_forms/tests/contracts_evaluator.rs`, `code/rust/src/checks/normal_forms/tests/contracts_model.rs`, `code/rust/src/checks/normal_forms/tests/contracts_mutations.rs`, `code/rust/src/checks/normal_forms/tests/contracts_totality.rs`
+  - **Executable Rust checks (5)**: `code/rust/checks/normal_forms/tests/contracts_catalog.rs`, `code/rust/checks/normal_forms/tests/contracts_evaluator.rs`, `code/rust/checks/normal_forms/tests/contracts_model.rs`, `code/rust/checks/normal_forms/tests/contracts_mutations.rs`, `code/rust/checks/normal_forms/tests/contracts_totality.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m13_rust_port.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -1861,18 +1861,18 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 
 - **Code**: `SNF-M13-RUST-COCHAIN` · **Bucket**: `DERIVED` · **Status Detail**: `RUST_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`
 - **1. Statement and Terms (`holds_on`)**:
-  The Rust module code/rust/src/checks/normal_forms/src/cochain ports the ROP layer, the sales cochain, BQNF repair, extrema, validation and f-sign checks, the SN forms and their dispatch, and the evaluator, whose SQLite tables are replaced by an in-memory store from the simplex-normal-forms Python package at source commit 17a9adf. Its 44 tests in 10 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.
+  The Rust module code/rust/checks/normal_forms/cochain ports the ROP layer, the sales cochain, BQNF repair, extrema, validation and f-sign checks, the SN forms and their dispatch, and the evaluator, whose SQLite tables are replaced by an in-memory store from the simplex-normal-forms Python package at source commit 17a9adf. Its 44 tests in 10 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *DER-10052 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7.*
   - `DER-10050` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *The BQNF repair in the cochain port applies coboundary deltas to defects; DER-10050 is the finite checker that refuses a defect with nonzero circulation, which no such delta makes exact.*
   - `DER-10051` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *The SN dispatch of the cochain port reads the contract JSON copies that the contract layer of DER-10051 loads and validates.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `none` (`none`) and Rust implementation `code/rust/src/checks/normal_forms/src/cochain/bqnf_extrema.rs`, `code/rust/src/checks/normal_forms/src/cochain/bqnf_fsign.rs`, `code/rust/src/checks/normal_forms/src/cochain/bqnf_repair.rs`, `code/rust/src/checks/normal_forms/src/cochain/bqnf_validator.rs`, `code/rust/src/checks/normal_forms/src/cochain/evaluator.rs`, `code/rust/src/checks/normal_forms/src/cochain/fixture_ports.rs`, `code/rust/src/checks/normal_forms/src/cochain/mod.rs`, `code/rust/src/checks/normal_forms/src/cochain/pyval.rs`, `code/rust/src/checks/normal_forms/src/cochain/relational_eval.rs`, `code/rust/src/checks/normal_forms/src/cochain/rop.rs`, `code/rust/src/checks/normal_forms/src/cochain/sales_cochain.rs`, `code/rust/src/checks/normal_forms/src/cochain/sn_dispatch.rs`, `code/rust/src/checks/normal_forms/src/cochain/sn_forms.rs`, `code/rust/src/checks/normal_forms/src/cochain/store.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: The Rust module code/rust/src/checks/normal_forms/src/cochain ports the ROP layer, the sales cochain, BQNF repair, extrema, validation and f-sign checks, the SN forms and their dispatch, and the evaluator, whose SQLite tables are replaced by an in-memory store from the simplex-normal-forms Python package at source commit 17a9adf. Its 44 tests in 10 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.
+  Constructed and checked in Lean module `none` (`none`) and Rust implementation `code/rust/checks/normal_forms/cochain/bqnf_extrema.rs`, `code/rust/checks/normal_forms/cochain/bqnf_fsign.rs`, `code/rust/checks/normal_forms/cochain/bqnf_repair.rs`, `code/rust/checks/normal_forms/cochain/bqnf_validator.rs`, `code/rust/checks/normal_forms/cochain/evaluator.rs`, `code/rust/checks/normal_forms/cochain/fixture_ports.rs`, `code/rust/checks/normal_forms/cochain/mod.rs`, `code/rust/checks/normal_forms/cochain/pyval.rs`, `code/rust/checks/normal_forms/cochain/relational_eval.rs`, `code/rust/checks/normal_forms/cochain/rop.rs`, `code/rust/checks/normal_forms/cochain/sales_cochain.rs`, `code/rust/checks/normal_forms/cochain/sn_dispatch.rs`, `code/rust/checks/normal_forms/cochain/sn_forms.rs`, `code/rust/checks/normal_forms/cochain/store.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: The Rust module code/rust/checks/normal_forms/cochain ports the ROP layer, the sales cochain, BQNF repair, extrema, validation and f-sign checks, the SN forms and their dispatch, and the evaluator, whose SQLite tables are replaced by an in-memory store from the simplex-normal-forms Python package at source commit 17a9adf. Its 44 tests in 10 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (10)**: `code/rust/src/checks/normal_forms/tests/cochain_bqnf_fsign.rs`, `code/rust/src/checks/normal_forms/tests/cochain_bqnf_validator.rs`, `code/rust/src/checks/normal_forms/tests/cochain_fixtures.rs`, `code/rust/src/checks/normal_forms/tests/cochain_normal_forms.rs`, `code/rust/src/checks/normal_forms/tests/cochain_pyval.rs`, `code/rust/src/checks/normal_forms/tests/cochain_quantile_boundaries.rs`, `code/rust/src/checks/normal_forms/tests/cochain_rop.rs`, `code/rust/src/checks/normal_forms/tests/cochain_sn_forms.rs`, `code/rust/src/checks/normal_forms/tests/cochain_store.rs`, `code/rust/src/checks/normal_forms/tests/cochain_streams.rs`
+  - **Executable Rust checks (10)**: `code/rust/checks/normal_forms/tests/cochain_bqnf_fsign.rs`, `code/rust/checks/normal_forms/tests/cochain_bqnf_validator.rs`, `code/rust/checks/normal_forms/tests/cochain_fixtures.rs`, `code/rust/checks/normal_forms/tests/cochain_normal_forms.rs`, `code/rust/checks/normal_forms/tests/cochain_pyval.rs`, `code/rust/checks/normal_forms/tests/cochain_quantile_boundaries.rs`, `code/rust/checks/normal_forms/tests/cochain_rop.rs`, `code/rust/checks/normal_forms/tests/cochain_sn_forms.rs`, `code/rust/checks/normal_forms/tests/cochain_store.rs`, `code/rust/checks/normal_forms/tests/cochain_streams.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m13_rust_port.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -1884,16 +1884,16 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 
 - **Code**: `SNF-M13-RUST-DOMAIN` · **Bucket**: `DERIVED` · **Status Detail**: `RUST_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`
 - **1. Statement and Terms (`holds_on`)**:
-  The Rust module code/rust/src/checks/normal_forms/src/domain ports the tower grammar and parser, the relational forms (attribute closure, candidate keys, minimal cover, chase and decomposition), the topology and quantum forms, reconciliation, ASRF, contract validation and the domain index from the simplex-normal-forms Python package at source commit 17a9adf. Its 25 tests in 6 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.
+  The Rust module code/rust/checks/normal_forms/domain ports the tower grammar and parser, the relational forms (attribute closure, candidate keys, minimal cover, chase and decomposition), the topology and quantum forms, reconciliation, ASRF, contract validation and the domain index from the simplex-normal-forms Python package at source commit 17a9adf. Its 25 tests in 6 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *DER-10053 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `none` (`none`) and Rust implementation `code/rust/src/checks/normal_forms/src/domain/asrf.rs`, `code/rust/src/checks/normal_forms/src/domain/contract_validation.rs`, `code/rust/src/checks/normal_forms/src/domain/contracts.rs`, `code/rust/src/checks/normal_forms/src/domain/error.rs`, `code/rust/src/checks/normal_forms/src/domain/examples.rs`, `code/rust/src/checks/normal_forms/src/domain/mod.rs`, `code/rust/src/checks/normal_forms/src/domain/nf_domain_index.rs`, `code/rust/src/checks/normal_forms/src/domain/pyfmt.rs`, `code/rust/src/checks/normal_forms/src/domain/quantum_forms.rs`, `code/rust/src/checks/normal_forms/src/domain/reconciliation.rs`, `code/rust/src/checks/normal_forms/src/domain/relational.rs`, `code/rust/src/checks/normal_forms/src/domain/relational_advanced.rs`, `code/rust/src/checks/normal_forms/src/domain/relational_extensions.rs`, `code/rust/src/checks/normal_forms/src/domain/scalar.rs`, `code/rust/src/checks/normal_forms/src/domain/topology.rs`, `code/rust/src/checks/normal_forms/src/domain/tower/golden_corpus.rs`, `code/rust/src/checks/normal_forms/src/domain/tower/grammar.rs`, `code/rust/src/checks/normal_forms/src/domain/tower/mod.rs`, `code/rust/src/checks/normal_forms/src/domain/tower/parser.rs`, `code/rust/src/checks/normal_forms/src/domain/tower_forms.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: The Rust module code/rust/src/checks/normal_forms/src/domain ports the tower grammar and parser, the relational forms (attribute closure, candidate keys, minimal cover, chase and decomposition), the topology and quantum forms, reconciliation, ASRF, contract validation and the domain index from the simplex-normal-forms Python package at source commit 17a9adf. Its 25 tests in 6 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.
+  Constructed and checked in Lean module `none` (`none`) and Rust implementation `code/rust/checks/normal_forms/domain/asrf.rs`, `code/rust/checks/normal_forms/domain/contract_validation.rs`, `code/rust/checks/normal_forms/domain/contracts.rs`, `code/rust/checks/normal_forms/domain/error.rs`, `code/rust/checks/normal_forms/domain/examples.rs`, `code/rust/checks/normal_forms/domain/mod.rs`, `code/rust/checks/normal_forms/domain/nf_domain_index.rs`, `code/rust/checks/normal_forms/domain/pyfmt.rs`, `code/rust/checks/normal_forms/domain/quantum_forms.rs`, `code/rust/checks/normal_forms/domain/reconciliation.rs`, `code/rust/checks/normal_forms/domain/relational.rs`, `code/rust/checks/normal_forms/domain/relational_advanced.rs`, `code/rust/checks/normal_forms/domain/relational_extensions.rs`, `code/rust/checks/normal_forms/domain/scalar.rs`, `code/rust/checks/normal_forms/domain/topology.rs`, `code/rust/checks/normal_forms/domain/tower/golden_corpus.rs`, `code/rust/checks/normal_forms/domain/tower/grammar.rs`, `code/rust/checks/normal_forms/domain/tower/mod.rs`, `code/rust/checks/normal_forms/domain/tower/parser.rs`, `code/rust/checks/normal_forms/domain/tower_forms.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: The Rust module code/rust/checks/normal_forms/domain ports the tower grammar and parser, the relational forms (attribute closure, candidate keys, minimal cover, chase and decomposition), the topology and quantum forms, reconciliation, ASRF, contract validation and the domain index from the simplex-normal-forms Python package at source commit 17a9adf. Its 25 tests in 6 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (6)**: `code/rust/src/checks/normal_forms/tests/domain_contracts.rs`, `code/rust/src/checks/normal_forms/tests/domain_forms_reference.rs`, `code/rust/src/checks/normal_forms/tests/domain_relational_properties.rs`, `code/rust/src/checks/normal_forms/tests/domain_relational_reference.rs`, `code/rust/src/checks/normal_forms/tests/domain_research_forum.rs`, `code/rust/src/checks/normal_forms/tests/domain_tower_golden.rs`
+  - **Executable Rust checks (6)**: `code/rust/checks/normal_forms/tests/domain_contracts.rs`, `code/rust/checks/normal_forms/tests/domain_forms_reference.rs`, `code/rust/checks/normal_forms/tests/domain_relational_properties.rs`, `code/rust/checks/normal_forms/tests/domain_relational_reference.rs`, `code/rust/checks/normal_forms/tests/domain_research_forum.rs`, `code/rust/checks/normal_forms/tests/domain_tower_golden.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m13_rust_port.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -1905,18 +1905,18 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 
 - **Code**: `SNF-M13-RUST-COMPOSITION` · **Bucket**: `DERIVED` · **Status Detail**: `RUST_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`
 - **1. Statement and Terms (`holds_on`)**:
-  The Rust module code/rust/src/checks/normal_forms/src/composition ports the multi-hop composition pipeline, the sealed loss ledger and the four example modules it is built from from the simplex-normal-forms Python package at source commit 17a9adf. Its 36 tests in 2 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.
+  The Rust module code/rust/checks/normal_forms/composition ports the multi-hop composition pipeline, the sealed loss ledger and the four example modules it is built from from the simplex-normal-forms Python package at source commit 17a9adf. Its 36 tests in 2 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *DER-10054 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7.*
   - `DER-10053` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *The multi-hop composition reuses the reconciliation, freshness and loss-ledger checks of the domain port DER-10053.*
   - `DER-10052` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *The composition hops use the Python value helpers of the cochain port DER-10052, and the paid revenue example calls its BQNF validator.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `none` (`none`) and Rust implementation `code/rust/src/checks/normal_forms/src/composition/examples.rs`, `code/rust/src/checks/normal_forms/src/composition/ledger.rs`, `code/rust/src/checks/normal_forms/src/composition/mod.rs`, `code/rust/src/checks/normal_forms/src/composition/pyhelp.rs`, `code/rust/src/checks/normal_forms/src/composition/relational_hop.rs`, `code/rust/src/checks/normal_forms/src/composition/stream_hops.rs`, `code/rust/src/checks/normal_forms/src/composition/transport_hops.rs`, `code/rust/src/checks/normal_forms/src/composition/watermark.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: The Rust module code/rust/src/checks/normal_forms/src/composition ports the multi-hop composition pipeline, the sealed loss ledger and the four example modules it is built from from the simplex-normal-forms Python package at source commit 17a9adf. Its 36 tests in 2 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.
+  Constructed and checked in Lean module `none` (`none`) and Rust implementation `code/rust/checks/normal_forms/composition/examples.rs`, `code/rust/checks/normal_forms/composition/ledger.rs`, `code/rust/checks/normal_forms/composition/mod.rs`, `code/rust/checks/normal_forms/composition/pyhelp.rs`, `code/rust/checks/normal_forms/composition/relational_hop.rs`, `code/rust/checks/normal_forms/composition/stream_hops.rs`, `code/rust/checks/normal_forms/composition/transport_hops.rs`, `code/rust/checks/normal_forms/composition/watermark.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: The Rust module code/rust/checks/normal_forms/composition ports the multi-hop composition pipeline, the sealed loss ledger and the four example modules it is built from from the simplex-normal-forms Python package at source commit 17a9adf. Its 36 tests in 2 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (2)**: `code/rust/src/checks/normal_forms/tests/composition_examples.rs`, `code/rust/src/checks/normal_forms/tests/composition_multi_hop.rs`
+  - **Executable Rust checks (2)**: `code/rust/checks/normal_forms/tests/composition_examples.rs`, `code/rust/checks/normal_forms/tests/composition_multi_hop.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m13_rust_port.md`
 - **5. Conditional, Unverified, or Owed Scope**:
@@ -1928,18 +1928,18 @@ Every claim assigned primarily to `dag/derivations/10_snf_retirement/` is docume
 
 - **Code**: `SNF-M13-RUST-IR` · **Bucket**: `DERIVED` · **Status Detail**: `RUST_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`
 - **1. Statement and Terms (`holds_on`)**:
-  The Rust module code/rust/src/checks/normal_forms/src/ir ports the IR kernel, subsumption, pipeline wiring and the lowering to SQL text from the simplex-normal-forms Python package at source commit 17a9adf. Its 31 tests in 5 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.
+  The Rust module code/rust/checks/normal_forms/ir ports the IR kernel, subsumption, pipeline wiring and the lowering to SQL text from the simplex-normal-forms Python package at source commit 17a9adf. Its 31 tests in 5 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *DER-10055 takes the Lean-core host admission from OWE-01. This admission does not place the node on rungs R1 through R7.*
   - `DER-10054` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *The IR kernel builds and verifies CODA_MUR loss ledgers with the sealed-ledger functions of the composition port DER-10054.*
   - `DER-10053` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *The IR kernel states its functional dependencies with the relational types of the domain port DER-10053.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `none` (`none`) and Rust implementation `code/rust/src/checks/normal_forms/src/ir/kernel.rs`, `code/rust/src/checks/normal_forms/src/ir/lowering.rs`, `code/rust/src/checks/normal_forms/src/ir/mod.rs`, `code/rust/src/checks/normal_forms/src/ir/pyrandom.rs`, `code/rust/src/checks/normal_forms/src/ir/subsumption.rs`, `code/rust/src/checks/normal_forms/src/ir/wiring.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: The Rust module code/rust/src/checks/normal_forms/src/ir ports the IR kernel, subsumption, pipeline wiring and the lowering to SQL text from the simplex-normal-forms Python package at source commit 17a9adf. Its 31 tests in 5 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.
+  Constructed and checked in Lean module `none` (`none`) and Rust implementation `code/rust/checks/normal_forms/ir/kernel.rs`, `code/rust/checks/normal_forms/ir/lowering.rs`, `code/rust/checks/normal_forms/ir/mod.rs`, `code/rust/checks/normal_forms/ir/pyrandom.rs`, `code/rust/checks/normal_forms/ir/subsumption.rs`, `code/rust/checks/normal_forms/ir/wiring.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: The Rust module code/rust/checks/normal_forms/ir ports the IR kernel, subsumption, pipeline wiring and the lowering to SQL text from the simplex-normal-forms Python package at source commit 17a9adf. Its 31 tests in 5 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
-  - **Executable Rust checks (5)**: `code/rust/src/checks/normal_forms/tests/ir_kernel.rs`, `code/rust/src/checks/normal_forms/tests/ir_lowering.rs`, `code/rust/src/checks/normal_forms/tests/ir_pyrandom.rs`, `code/rust/src/checks/normal_forms/tests/ir_subsumption.rs`, `code/rust/src/checks/normal_forms/tests/ir_wiring.rs`
+  - **Executable Rust checks (5)**: `code/rust/checks/normal_forms/tests/ir_kernel.rs`, `code/rust/checks/normal_forms/tests/ir_lowering.rs`, `code/rust/checks/normal_forms/tests/ir_pyrandom.rs`, `code/rust/checks/normal_forms/tests/ir_subsumption.rs`, `code/rust/checks/normal_forms/tests/ir_wiring.rs`
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
   - **Dossier / source references**: `dag/derivations/10_snf_retirement/m13_rust_port.md`
 - **5. Conditional, Unverified, or Owed Scope**:

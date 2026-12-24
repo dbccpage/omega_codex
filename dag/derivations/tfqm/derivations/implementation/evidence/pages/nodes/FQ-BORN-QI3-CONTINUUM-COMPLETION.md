@@ -34,7 +34,7 @@ The quantitative square-root continuity estimate (abs_quadRay_sub_le_sqrt) and e
 
 ## Source status
 
-Kernel-checked across fm/lean/GleasonBornCompletion.lean, fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean, fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean, and lean4/ContinuumDerivationSpine.lean. born_density_matrix_of_uniformlyRayContinuous packages the extension F f of a nonnegative uniformly ray-continuous frame function as Re \<v, rhoC v\>/\<v, v\> on C^3 \\ {0} for the unique positive semidefinite trace-one matrix rhoC = toMatrix (tomographyForm f) (eq_of_re_dotC_mulVec_self, F_eq_QcRay), and uniformlyRayContinuous_frameFunction_iff characterizes uniformly ray-continuous frame functions on Q(i)^3 as trace-one rational Hermitian Rayleigh quotients. GleasonContinuumShadow adds the quantitative bound abs_quadRay_sub_le_sqrt, sq_quadRay_sub_le, the explicit rational modulus rationalRayModulus (isUniformlyRayContinuous_quadRay_constructive), and 9-ray tomography stability (tomography_quadRay_error_le). GleasonContinuumDevelopment adds factorized Gaussian-rational density-matrix approximation on C^3 (toMatrix_factorizedState3_posSemidef_and_trace_one, factorizedState3_born_prob_error_le, complex_hermitian_unique_of_rayleigh_eq), d \>= 3 principal submatrix overlap compatibility and 3D subspace restriction (compat_submatrix3D_overlap, eq_of_complexQuadFormD_eq, isFrameFunctionC_restrict3D_of_basis, gleason_subspace3D_of_continuousD), and l^2(N) finite-rank tightness vs. rank-one basis escape (tail_weight_le_of_tight, basisEscapeState_escapes_to_zero_without_tightness). All 1078 named declarations across the nine Gleason modules carry #print axioms reports with only propext, Classical.choice and Quot.sound (dag/derivations/evidence/lean_receipts/gleason_lean_audit.json; verified fail-closed on 2026-11-12 by the Python audit, run record dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_12.json, and on 2026-11-17 by gleason-checks lean-audit in code/rust/src/gleason_checks, which replaces it, run record dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17.json). The declared uniform continuity and completion premises are retained, so the node is CONDITIONAL.
+Kernel-checked across fm/lean/Sciences/Physics/Quantum/GleasonBornCompletion.lean, fm/lean/Sciences/Physics/Quantum/GleasonContinuumShadow.lean, fm/lean/Sciences/Physics/Quantum/GleasonContinuumDevelopment.lean, and lean4/ContinuumDerivationSpine.lean. born_density_matrix_of_uniformlyRayContinuous packages the extension F f of a nonnegative uniformly ray-continuous frame function as Re \<v, rhoC v\>/\<v, v\> on C^3 \\ {0} for the unique positive semidefinite trace-one matrix rhoC = toMatrix (tomographyForm f) (eq_of_re_dotC_mulVec_self, F_eq_QcRay), and uniformlyRayContinuous_frameFunction_iff characterizes uniformly ray-continuous frame functions on Q(i)^3 as trace-one rational Hermitian Rayleigh quotients. GleasonContinuumShadow adds the quantitative bound abs_quadRay_sub_le_sqrt, sq_quadRay_sub_le, the explicit rational modulus rationalRayModulus (isUniformlyRayContinuous_quadRay_constructive), and 9-ray tomography stability (tomography_quadRay_error_le). GleasonContinuumDevelopment adds factorized Gaussian-rational density-matrix approximation on C^3 (toMatrix_factorizedState3_posSemidef_and_trace_one, factorizedState3_born_prob_error_le, complex_hermitian_unique_of_rayleigh_eq), d \>= 3 principal submatrix overlap compatibility and 3D subspace restriction (compat_submatrix3D_overlap, eq_of_complexQuadFormD_eq, isFrameFunctionC_restrict3D_of_basis, gleason_subspace3D_of_continuousD), and l^2(N) finite-rank tightness vs. rank-one basis escape (tail_weight_le_of_tight, basisEscapeState_escapes_to_zero_without_tightness). All 1078 named declarations across the nine Gleason modules carry #print axioms reports with only propext, Classical.choice and Quot.sound (dag/derivations/evidence/lean_receipts/gleason_lean_audit.json; verified fail-closed on 2026-11-12 by the Python audit, run record dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_12.json, and on 2026-11-17 by gleason-checks lean-audit in code/rust/src/gleason_checks, which replaces it, run record dag/derivations/evidence/lean_receipts/gleason_lean_audit_replay_2026_11_17.json). The declared uniform continuity and completion premises are retained, so the node is CONDITIONAL.
 
 ## Review
 
@@ -46,16 +46,16 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean`
 
-- file: [fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean](../../../../../../lean4/BornGaussianFiniteModel.lean)
+- file: [fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean](../../../../../../../../fm/lean/Math/QuantumInfo/BornGaussianFiniteModel.lean)
 - sha256 (`bytes`): `da3667699509596e37169bc8c58f57c50e01218db88f2c8e0a748782208f2055`
 - cited in: node.source
 - replay: `none`
 - check: `cd lean4 && lake build BornGaussianFiniteModel`
 - counts toward the grade: yes
 
-### Lean: `fm/lean/BornGaussianTomographyReduction.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/BornGaussianTomographyReduction.lean`
 
-- file: [fm/lean/BornGaussianTomographyReduction.lean](../../../../../../lean4/BornGaussianTomographyReduction.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/BornGaussianTomographyReduction.lean](../../../../../../lean4/BornGaussianTomographyReduction.lean)
 - sha256 (`bytes`): `745cd957f5d93e9bcb10f2f28154d779a152f9718caf4fcc788d7a714c3a371a`
 - cited in: node.lean, node.source, record TFQ-1060
 - replay: `verified`
@@ -69,9 +69,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `fm/lean/Studies/ContinuumDerivationSpine.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/ContinuumDerivationSpine.lean`
 
-- file: [fm/lean/Studies/ContinuumDerivationSpine.lean](../../../../../../lean4/ContinuumDerivationSpine.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/ContinuumDerivationSpine.lean](../../../../../../../../fm/lean/Sciences/Physics/Quantum/ContinuumDerivationSpine.lean)
 - sha256 (`bytes`): `f5321cafd6cd91001247dc586aa5752ba5de12286bcf49596919cc2b76a96068`
 - cited in: node.lean, node.source, record TFQ-1060
 - replay: `none`
@@ -83,9 +83,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `fm/lean/GleasonBornCompletion.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/GleasonBornCompletion.lean`
 
-- file: [fm/lean/GleasonBornCompletion.lean](../../../../../../lean4/GleasonBornCompletion.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/GleasonBornCompletion.lean](../../../../../../lean4/GleasonBornCompletion.lean)
 - sha256 (`bytes`): `e5cf793ba4626826123d8d8b0207b01dcca765e316e0c602985769c07b971646`
 - cited in: node.lean, node.source, receipt dag/derivations/evidence/lean_receipts/campaign_fq-born-qi3-continuum-completion_lean_replay.json (GleasonBornCompletion), record TFQ-1060
 - replay: `verified`
@@ -151,7 +151,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean`
 
-- file: [fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean](../../../../../../lean4/GleasonGaussianBridge.lean)
+- file: [fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean](../../../../../../../../fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean)
 - sha256 (`bytes`): `14f8dcb078c889c6acd220703697eea784d9d65b95c442972b63476f7c17e55f`
 - cited in: node.lean, node.source, record TFQ-1060
 - replay: `verified`
@@ -218,7 +218,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/evidence/lean_receipts/gleason_lean_audit.json`
 
-- file: [dag/derivations/evidence/lean_receipts/gleason_lean_audit.json](../../../../../../dag/derivations/evidence/lean_receipts/gleason_lean_audit.json)
+- file: [dag/derivations/evidence/lean_receipts/gleason_lean_audit.json](../../../../../../evidence/lean_receipts/gleason_lean_audit.json)
 - sha256 (`lf-normalised`): `00407d6a0fc0ceb40e57d5917a8f60e2cd79070e1d426c3d5cad10d8e60318a5`
 - cited in: node.source
 - counts toward the grade: yes

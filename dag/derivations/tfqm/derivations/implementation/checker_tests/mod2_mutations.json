@@ -1,7 +1,7 @@
 [
   {
     "identity": "inverse-square-domain",
-    "source": "checker_support/rational_inverse.py",
+    "source": "../checker_support/rational_inverse.py",
     "before": "value.require_shape(value.shape[0], value.shape[0])",
     "after": "value.require_shape(value.shape[0], value.shape[1])",
     "tests": [
@@ -11,7 +11,7 @@
   },
   {
     "identity": "inverse-forged-certificate",
-    "source": "checker_support/rational_inverse.py",
+    "source": "../checker_support/rational_inverse.py",
     "before": "require(original.mul(inverse) == identity, \"right inverse identity failed\")\n    require(inverse.mul(original) == identity, \"left inverse identity failed\")",
     "after": "require(True, \"right inverse identity failed\")\n    require(True, \"left inverse identity failed\")",
     "tests": [
@@ -20,7 +20,7 @@
   },
   {
     "identity": "inverse-elimination-sign",
-    "source": "checker_support/rational_inverse.py",
+    "source": "../checker_support/rational_inverse.py",
     "before": "value-rational(factor*entry, \"inverse elimination product\")",
     "after": "value+rational(factor*entry, \"inverse elimination product\")",
     "tests": [
@@ -29,7 +29,7 @@
   },
   {
     "identity": "inverse-product-budget",
-    "source": "checker_support/rational_inverse.py",
+    "source": "../checker_support/rational_inverse.py",
     "before": "rational(factor*entry, \"inverse elimination product\")",
     "after": "(factor*entry)",
     "tests": [
@@ -39,7 +39,7 @@
   },
   {
     "identity": "inverse-difference-budget",
-    "source": "checker_support/rational_inverse.py",
+    "source": "../checker_support/rational_inverse.py",
     "before": "rational(value-rational(factor*entry, \"inverse elimination product\"), \"inverse elimination difference\")",
     "after": "(value-rational(factor*entry, \"inverse elimination product\"))",
     "tests": [
@@ -49,7 +49,7 @@
   },
   {
     "identity": "inverse-pivot-search",
-    "source": "checker_support/rational_inverse.py",
+    "source": "../checker_support/rational_inverse.py",
     "before": "if rows[index][column] != 0",
     "after": "if rows[index][column] == 0",
     "tests": [
@@ -58,7 +58,7 @@
   },
   {
     "identity": "inverse-pivot-swap",
-    "source": "checker_support/rational_inverse.py",
+    "source": "../checker_support/rational_inverse.py",
     "before": "rows[column], rows[pivot] = rows[pivot], rows[column]",
     "after": "rows[column], rows[pivot] = rows[column], rows[pivot]",
     "tests": [
@@ -67,7 +67,7 @@
   },
   {
     "identity": "inverse-pivot-normalization",
-    "source": "checker_support/rational_inverse.py",
+    "source": "../checker_support/rational_inverse.py",
     "before": "value/divisor",
     "after": "value*divisor",
     "tests": [
@@ -76,7 +76,7 @@
   },
   {
     "identity": "inverse-pivot-budget",
-    "source": "checker_support/rational_inverse.py",
+    "source": "../checker_support/rational_inverse.py",
     "before": "rational(value/divisor, \"inverse pivot quotient\")",
     "after": "(value/divisor)",
     "tests": [
@@ -86,7 +86,7 @@
   },
   {
     "identity": "inverse-eliminate-all-rows",
-    "source": "checker_support/rational_inverse.py",
+    "source": "../checker_support/rational_inverse.py",
     "before": "if index != column else normalized",
     "after": "if index == column else normalized",
     "tests": [
@@ -95,7 +95,7 @@
   },
   {
     "identity": "inverse-right-half",
-    "source": "checker_support/rational_inverse.py",
+    "source": "../checker_support/rational_inverse.py",
     "before": "tuple(row[size:])",
     "after": "tuple(row[:size])",
     "tests": [
@@ -104,7 +104,7 @@
   },
   {
     "identity": "inverse-search-replay",
-    "source": "checker_support/rational_inverse.py",
+    "source": "../checker_support/rational_inverse.py",
     "before": "return _verify(original, _candidate(original))",
     "after": "return _candidate(original)",
     "tests": [

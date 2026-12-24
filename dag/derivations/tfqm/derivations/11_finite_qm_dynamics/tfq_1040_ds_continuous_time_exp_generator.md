@@ -34,7 +34,7 @@ The one-parameter family T(t) = exp(tH), the generator H = log T, and a continuu
 ### Lean 4 Theorems
 - `fm/lean/Math/QuantumInfo/ContinuousDynamicsFork.lean::continuous_dynamics_fork`
 - `lean4/DiscreteDynamicsStone.lean::stone_discrete_generator_ambiguity`
-- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_gap_measurement_projection_cptp_and_continuous_time_generator_countermodels`
+- `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_gap_measurement_projection_cptp_and_continuous_time_generator_countermodels`
 - `lean4/ContinuousTimeExpGenerator.lean::ContinuousTimeExpGenerator.toggleImages`
 - `lean4/ContinuousTimeExpGenerator.lean::ContinuousTimeExpGenerator.noToggleSquare`
 - `lean4/ContinuousTimeExpGenerator.lean::ContinuousTimeExpGenerator.gAddCoords`
@@ -57,8 +57,8 @@ The one-parameter family T(t) = exp(tH), the generator H = log T, and a continuu
 - `external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche15_gap_nonderivation_countermodels_and_conditional_route_bridges_witness`
 
 ### Python Checks
-- `code/rust/src/finite_probability/dynamics_exact.rs::evaluate`
-- `code/rust/src/finite_probability/dynamics_exact.rs::dynamics_path`
+- `code/rust/math/finite_probability/dynamics_exact.rs::evaluate`
+- `code/rust/math/finite_probability/dynamics_exact.rs::dynamics_path`
 
 ---
 

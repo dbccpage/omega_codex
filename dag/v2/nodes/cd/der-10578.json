@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Math/CognitiveWarfare/Source/ContextGraphBoundary.lean",
+      "file": "fm/lean/Aleph/0.4.1.13.8.ContextGraphBoundary.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.ContextGraphBoundary",
       "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/context_graph_boundary_verification.json",
@@ -73,7 +73,7 @@
     {
       "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/documentation/atlas_claim_ledger.md",
+      "path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -97,7 +97,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "In CognitiveWarfare.Source.ContextGraphBoundary, 18 theorems check the following. The boundary of a walk marks its two ends. With a component root for each vertex, a Bool target is the boundary of a supported chain exactly when its syndrome is zero, exactly when it is orthogonal to the functions constant on components, and two targets have the same syndrome exactly when they differ by a boundary. A minimum boundary distance holds. On the archived graph of nine vertices, every vertex is reached from 0, a target is a boundary exactly when its parity is even, the all-ones target is not a boundary, differs from every boundary in at least one vertex and from some boundary in exactly one, and on a loopless graph a choice with one click at every vertex has the all-ones boundary, while the four-vertex star admits no such choice. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/context_graph_boundary.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/context_graph_boundary.rs (5 tests) passed on 2026-11-17. These crate tests are this node's Rust checks. The cochain exactness Lean of the same milestone is OWE-8032.",
+  "statement": "In CognitiveWarfare.Source.ContextGraphBoundary, 18 theorems check the following. The boundary of a walk marks its two ends. With a component root for each vertex, a Bool target is the boundary of a supported chain exactly when its syndrome is zero, exactly when it is orthogonal to the functions constant on components, and two targets have the same syndrome exactly when they differ by a boundary. A minimum boundary distance holds. On the archived graph of nine vertices, every vertex is reached from 0, a target is a boundary exactly when its parity is even, the all-ones target is not a boundary, differs from every boundary in at least one vertex and from some boundary in exactly one, and on a loopless graph a choice with one click at every vertex has the all-ones boundary, while the four-vertex star admits no such choice. Axioms used are within propext and Quot.sound. The Rust port code/rust/cognitive_warfare/context_graph_boundary.rs is listed under rust_modules, and its crate tests code/rust/cognitive_warfare/tests/context_graph_boundary.rs (5 tests) passed on 2026-11-17. These crate tests are this node's Rust checks. The cochain exactness Lean of the same milestone is OWE-8032.",
   "statement_sha256": "30bdf717c359606ca5bb4cd5b4164f0288bca5e6a84fb843623a0d75dc6c7310",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [

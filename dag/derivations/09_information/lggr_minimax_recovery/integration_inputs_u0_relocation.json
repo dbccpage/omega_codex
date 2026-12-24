@@ -22,42 +22,42 @@
       "raw": false
     },
     {
-      "path": "code/rust/src/lib.rs",
+      "path": "code/rust/lib.rs",
       "sha256": "b9eff3f142f1fc232ffc7c9802e4805043af264ed5b76e507c8a0b61d98c11e2",
       "raw": false
     },
     {
-      "path": "code/rust/src/spine/information.rs",
+      "path": "code/rust/math/information_theory/information.rs",
       "sha256": "5a88eaa2f5c78f8f015b871e272bdfe3877b5e324ae572a5b74e75cdd1b3289e",
       "raw": false
     },
     {
-      "path": "code/rust/src/spine/information/decoder_minimax.rs",
+      "path": "code/rust/math/information_theory/information/decoder_minimax.rs",
       "sha256": "c3bc366fc8faeebb9e7e5bbdf2f584659fbadf5c999873df46393d0a6ac0d1c3",
       "raw": false
     },
     {
-      "path": "code/rust/src/spine/information/lggr_minimax.rs",
+      "path": "code/rust/math/information_theory/information/lggr_minimax.rs",
       "sha256": "10cc09a94517e6de2ff46036d8d264b602f0ed1936c3e87baa94bb72e04604ed",
       "raw": false
     },
     {
-      "path": "code/rust/src/spine/mod.rs",
+      "path": "code/rust/math/information_theory/mod.rs",
       "sha256": "1b764e9539c34841b54871dad875418a384cf463997cab5fea17519a1d724aa0",
       "raw": false
     },
     {
-      "path": "dag/derivations/09_information/lggr_collision_recovery/source/lean4/LggrVII.lean",
+      "path": "fm/lean/Math/LGGR/LggrVII.lean",
       "sha256": "bfa2af7f8da648ea0bd4e0a735f1f13ada50e6f25ece0ddf79fe1b2be19bfd6d",
       "raw": true
     },
     {
-      "path": "dag/derivations/09_information/lggr_collision_recovery/source/lean4/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "raw": true
     },
     {
-      "path": "dag/derivations/09_information/lggr_minimax_recovery/MinimaxRecovery.lean",
+      "path": "fm/lean/Derivations/Studies/N09Information/LggrMinimaxRecovery/MinimaxRecovery.lean",
       "sha256": "a297b1be51a0d9ba1359d78f5c9170f79bf6bf69d4e118d13d439fc67da8e9ae",
       "raw": false
     },
@@ -72,7 +72,7 @@
       "raw": true
     },
     {
-      "path": "dag/derivations/09_information/lggr_minimax_recovery/SourceBridge.lean",
+      "path": "fm/lean/Derivations/Studies/N09Information/LggrMinimaxRecovery/SourceBridge.lean",
       "sha256": "8b884bfae588a4225c5f69f4d8ea0303adfe4289a183829a0ad78c9bfec81be0",
       "raw": false
     },
@@ -97,12 +97,12 @@
       "raw": false
     },
     {
-      "path": "fm/lean/ConstructiveOrderedField.lean",
+      "path": "fm/lean/Math/Algebra/ConstructiveOrderedField.lean",
       "sha256": "ce59db992e696b1c32cf6714180b208dc0aeaaba9b3a2f2eacb352571d0b8626",
       "raw": false
     },
     {
-      "path": "fm/lean/ConstructiveRationalHost.lean",
+      "path": "fm/lean/Math/Algebra/ConstructiveRationalHost.lean",
       "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
       "raw": false
     },

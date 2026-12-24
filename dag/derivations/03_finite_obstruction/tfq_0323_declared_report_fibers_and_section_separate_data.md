@@ -15,7 +15,7 @@ lean_module: "ProjectionObstruction.Factorization.AuthorizationBoundary"
 lean_theorems:
   - "ProjectionObstruction.Factorization.no_report_decision"
   - "ProjectionObstruction.Factorization.report_decision_if_fiber_constant"
-rust_oracle: "code/rust/src/po/core_types.rs"
+rust_oracle: "code/rust/po/core_types.rs"
 test_tiers:
   unit: "code/rust/tests/port/po/unit.rs"
   integration: "code/rust/tests/port/po/integration.rs"
@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `03_finite_obstruction` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `58c80ead-818e-5746-a839-d8a7e96f925d`  
 > **Parent Derivation(s)**: TFQ-0322  
-> **Lean 4 Correspondence**: `ProjectionObstruction.Factorization.AuthorizationBoundary` (`lean4/ProjectionObstruction/Factorization/AuthorizationBoundary.lean`)  
+> **Lean 4 Correspondence**: `ProjectionObstruction.Factorization.AuthorizationBoundary` (`../../../fm/lean/Math/ProjectionObstruction/Factorization/AuthorizationBoundary.lean`)  
 > **Python Mechanization**: `code/python/src/po/core.py` (`Refused`)  
 
 ---
@@ -60,7 +60,7 @@ Declare fibers and sections as distinct geometric objects.
 
 ### 2.1 Lean 4 Module
 - **Module**: `ProjectionObstruction.Factorization.AuthorizationBoundary`
-- **Source File**: `lean4/ProjectionObstruction/Factorization/AuthorizationBoundary.lean`
+- **Source File**: `../../../fm/lean/Math/ProjectionObstruction/Factorization/AuthorizationBoundary.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `ProjectionObstruction.Factorization.no_report_decision`

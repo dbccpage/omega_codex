@@ -1,0 +1,126 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:cw_complex:v0.1.0
+title: CwComplex Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: cw_complex
+  symbol: 'X = X^0 cup_{phi} X^1 cup_{phi} ... cup_{phi} X^n, with phi_alpha: S^{k-1} -> X^{k-1}'
+  ascii_symbol: cw_complex
+  notation: 'X = X^0 cup_{phi} X^1 cup_{phi} ... cup_{phi} X^n, with phi_alpha: S^{k-1} -> X^{k-1}'
+  domain:
+  - 'max_dimension: non-negative integer N (dimension of highest cell)'
+  - 'zero_skeleton: discrete set of 0-cells (vertices)'
+  - 'cells: list of N+1 lists of cell identifiers, indexed by dimension'
+  - 'attaching_maps: list of CellAttachment descriptors for each cell with dimension >= 1'
+  - 'skeletal_filtration: sequence X^0, X^1, ..., X^N recording the inductive construction'
+  codomain:
+    description: 'A finite CW complex with cells organized by dimension in a skeletal filtration X^0 subset X^1 subset ... subset X^n. Each k-cell (k >= 1) has an attaching map phi_alpha from the boundary sphere S^{k-1} to the (k-1)-skeleton X^{k-1}. The attaching map is represented combinatorially as boundary data: which (k-1)-cells appear in the image with what degrees.
+
+      '
+requirements:
+  required_structures:
+  - 'Each cell''s closure meets only finitely many other cells. Each attaching map references a finite set of boundary cells.
+
+    '
+  - 'The skeletal filtration is consistent with the weak topology: X^k contains exactly the cells of dimension <= k, and no cell of dimension > k is referenced in the closure of any k-cell.
+
+    '
+  - 'Each k-cell (k >= 1) has exactly one CellAttachment descriptor with correct source dimension k, boundary references exclusively in the (k-1)-skeleton, and integer degree coefficients.
+
+    '
+  - At least one 0-cell exists in the 0-skeleton X^0
+  - No cell identifier appears more than once across all dimensions
+  - 'X^0 subset X^1 subset ... subset X^n and X^k contains exactly cells of dimension <= k.
+
+    '
+  - d_{n-1} circ d_n = 0 for all n >= 2 in the cellular chain complex
+  - StructureArtifact hash matches canonical serialization
+laws:
+- 'Each cell of X meets only finitely many other cells. Equivalently, for each cell e^n_alpha, the closure cl(e^n_alpha) is contained in a finite subcomplex of X. In our finite setting this is automatic, but the validator enforces that each attaching map references only finitely many boundary cells.
+
+  '
+- 'X carries the weak topology with respect to the skeletal filtration: a subset A of X is closed if and only if A intersect X^k is closed in X^k for all k. In the finite combinatorial setting, this is encoded by requiring that the skeletal filtration is consistent (X^k contains all cells of dimension <= k and their closures).
+
+  '
+- 'Each n-cell (n >= 1) has exactly one attaching map phi_alpha: S^{n-1} -> X^{n-1} whose image lies entirely within the (n-1)-skeleton. The attaching map is represented as a formal sum of (n-1)-cells with integer degree coefficients.
+
+  '
+- The 0-skeleton X^0 is non-empty (at least one vertex exists)
+- Each cell identifier is unique across all dimensions
+- 'The cellular boundary operator satisfies d_{n-1} circ d_n = 0 for all n >= 2. This ensures the cellular chain complex C_*(X) is indeed a chain complex.
+
+  '
+- 'The skeletal filtration is monotone: X^0 subset X^1 subset ... subset X^n. Each X^k contains exactly the cells of dimension <= k.
+
+  '
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Cell identifiers serialized in sorted order within each dimension
+  - Dimensions serialized in ascending order (0, 1, ..., N)
+  - Attaching maps serialized by dimension ascending, then cell_id lexicographic
+  - 'CellAttachment fields serialized as: cell_id (length-prefixed UTF-8), dimension (4-byte LE), boundary_cells count (4-byte LE), pairs of (cell_id length-prefixed UTF-8, degree signed 4-byte LE)'
+  - Skeletal filtration serialized as ordered sequence of dimension-indexed cell sets
+relationships:
+- urn:math:contract:CellComplex:v0.1.0 serves as underlying_cell_structure
+- urn:math:contract:ChainComplex:v0.1.0 serves as cellular_chain_complex_output
+- urn:math:contract:BoundaryMap:v1.0.0 serves as cellular_boundary_operators
+negative_tests:
+- CW complex with no 0-cells (empty X^0) must be rejected
+- max_dimension = 2 but cells has 4 lists
+- Same cell identifier appears in dimension 0 and dimension 1
+- 1-cell has no CellAttachment descriptor
+- 2-cell attaching map references a 0-cell instead of a 1-cell
+- Attaching map references a cell not present in the (k-1)-skeleton
+- For a 2-cell c, d_1(d_2(c)) != 0
+- X^1 does not contain all 0-cells from X^0
+- cells[1] = ['beta', 'alpha'] not in lexicographic order
+- Non-canonical serialization order for attaching maps
+- Artifact attempting to claim authority or admissibility
+doctrine:
+  summary: 'A CW complex is a Hausdorff topological space X equipped with a filtration X^0 subset X^1 subset ... subset X^n = X (the skeletal filtration) built by iteratively attaching cells. The 0-skeleton X^0 is a discrete set of points (0-cells). Each n-skeleton X^n is formed from X^{n-1} by attaching n-cells e^n_alpha via continuous attaching maps phi_alpha: S^{n-1} -> X^{n-1}. The space carries the weak topology: a subset A of X is closed if and only if A intersect X^n is closed in X^n for every n. The contract captures the combinatorial cell structure data sufficient for cellular homology, obstruction theory, and homotopy-theoretic computations. Every CW complex is paracompact and Hausdorff. The cell structure is not unique but the CW homotopy type is an invariant.'
+  non_role:
+  - Geometric embeddings or coordinate realizations of cells
+  - Infinite CW complexes (countably or uncountably many cells)
+  - Relative CW complexes (X, A) with subcomplex A
+  - Delta-complexes or simplicial complexes (separate contracts)
+  - Homotopy group computation (provided as ComputationWitness)
+  - Singular homology computation (cellular homology suffices)
+  - CW spectra or stable homotopy theory
+wip:
+- Should infinite CW complexes be supported via a separate InfiniteCwComplex contract?
+- Relative CW complexes (X, A) with a subcomplex A - add as RelativeCwComplex contract?
+- Relationship with SimplicialComplex contract - conversion via triangulation ComputationWitness?
+- Support for CW pairs and cofibration sequences?
+- How to represent Postnikov towers as a sequence of CW complex contracts?
+- Obstruction cocycles for map extension - cross-reference with ObstructionCalculus crate?
+- Support for CW approximation theorem (functorial CW replacement)?
+- 'Product CW structure: given CW(X) and CW(Y), construct CW(X x Y)?'
+- Contract uses signed integer degree coefficients in attaching maps to encode orientation
+- Cell complexes (CellComplex contract) are the underlying combinatorial data; CwComplex adds closure-finiteness and weak topology axioms
+- Cellular homology equals singular homology for CW complexes (Whitehead theorem)
+- 'All serialization follows canonical order: dimensions ascending, then cell_id lexicographic'
+- The CW homotopy type is an invariant even though cell decomposition is not unique
+- Every CW complex is paracompact and Hausdorff (topology axiom consequences)
+- 'Whitehead''s theorem: a weak homotopy equivalence between CW complexes is a homotopy equivalence'
+- 'Cellular approximation theorem: every continuous map between CW complexes is homotopic to a cellular map'

@@ -83,7 +83,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/05_mssn_sn/tfq_0515_sn_endpoint_lemma.md`
 
-- file: [dag/derivations/05_mssn_sn/tfq_0515_sn_endpoint_lemma.md](../../../../../../dag/derivations/05_mssn_sn/tfq_0515_sn_endpoint_lemma.md)
+- file: [dag/derivations/05_mssn_sn/tfq_0515_sn_endpoint_lemma.md](../../../../../../05_mssn_sn/tfq_0515_sn_endpoint_lemma.md)
 - sha256 (`lf-normalised`): `89aa0ea22dbcad21a2996d90f777239d62ba4dc9944ce42a945e8cead4510a11`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-0515

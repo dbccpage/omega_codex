@@ -56,7 +56,7 @@ lean_theorems:
   - "indefinite_capacity_conserves"
   - "weak_positivity_does_not_give_pairing"
   - "no_counting_symmetry_mixes_sectors"
-rust_oracle: "code/rust/src/wdp/chapters/ch22_synthesis_calculus.rs"
+rust_oracle: "code/rust/wdp/chapters/ch22_synthesis_calculus.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -137,7 +137,7 @@ All declarations in `OmegaCodex.Bridge` are compiled under Lean 4.33.0 core with
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/chapters/ch22_synthesis_calculus.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

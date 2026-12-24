@@ -44,7 +44,7 @@ CHECK = HERE / "checks/classical_action_wave_check.py"
 THEOREMS = """residual_identity schrodinger_iff_amplitude_flat residual_under_classical_equations
 residual_identity3 schrodinger_iff_amplitude_harmonic3 residual_add residual_sum
 branch_sum_solves branch_sum_solves_iff""".split()
-REPLAY = ROOT / "evidence/lean_receipts/classical_action_wave_lean_replay.json"
+REPLAY = ROOT / "../lean_receipts/classical_action_wave_lean_replay.json"
 RECEIPT = HERE / "verification.json"
 VERIFY = Path(__file__).resolve()
 
@@ -242,7 +242,7 @@ def main() -> int:
         "schema_version": "omega.pfp.lean-replay.v1",
         "authority_effect": "None",
         "checked_at": receipt["checked_at_utc"],
-        "source": "evidence/classical_action_wave/verify.py (direct lean compilation; the module imports nothing)",
+        "source": "verify.py (direct lean compilation; the module imports nothing)",
         "lean_replay": {"toolchain": toolchain, "executable": executable, "results": [{
             "module": "ClassicalActionWave", "dag_node": node, "source": "fm/lean/Math/Analysis/ClassicalActionWave.lean",
             "sha256": source_hash, "sha256_after_build": source_hash,

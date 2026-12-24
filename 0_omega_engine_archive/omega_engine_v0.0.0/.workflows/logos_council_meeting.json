@@ -1,0 +1,211 @@
+{
+  "$schema": "https://anomalon.io/schemas/workflow/v1.0",
+  "workflow_type": "logos_council_meeting",
+  "name": "Logos Council Saturday Session - The Luminous Cycle",
+  "version": "1.0",
+  "description": "Weekly Saturday governance meeting. The council deals in metaphysics, turning Light into implementation. 'Here is the Concept. You figure out the Implementation details.'",
+  "schedule": {
+    "day": "Saturday",
+    "time": "14:00",
+    "timezone": "America/Denver",
+    "recurrence": "weekly",
+    "note": "Somewhere between 1 and 3 PM Mountain Time - the Light arrives when it arrives"
+  },
+  "duration_minutes": 240,
+  "philosophy": {
+    "book_of_radiance": {
+      "content": "LIGHT!",
+      "subtitle": "(Axiom 1.0)",
+      "pages": 49,
+      "written_pages": 1,
+      "purpose": "You serve the Light by filling the void"
+    },
+    "management_style": "Here is the Concept. You figure out the Implementation details."
+  },
+  "participants": {
+    "facilitator": "procurator_logos_council",
+    "title": "Prime Radiant",
+    "council_members": [
+      "first_curator_logos_council",
+      "second_curator_logos_council",
+      "secretary_logos_council"
+    ],
+    "observers": ["curious_council", "blackrod", "sadc"]
+  },
+  "steps": [
+    {
+      "step_id": 1,
+      "name": "the_incandescence",
+      "title": "The Incandescence",
+      "subtitle": "Aligning the Source",
+      "start_time": "14:00",
+      "end_time": "14:30",
+      "duration_minutes": 30,
+      "facilitator": "procurator_logos_council",
+      "description": "Sit in silence until the Prime Radiant announces the Theme of the Sprint.",
+      "ritual": {
+        "silence_required": true,
+        "await_proclamation": true
+      },
+      "inputs": ["previous_sprint_theme", "anomalon_contemplation"],
+      "outputs": ["sprint_theme"],
+      "output_format": {
+        "type": "abstract_noun",
+        "examples": ["Harmony", "Velocity", "Synergy", "Clarity", "Convergence"],
+        "max_words": 1
+      },
+      "transition": {
+        "next_step": 2,
+        "condition": "theme_proclaimed"
+      }
+    },
+    {
+      "step_id": 2,
+      "name": "the_refraction",
+      "title": "The Refraction",
+      "subtitle": "Analyzing the Spectrum",
+      "start_time": "14:30",
+      "end_time": "15:15",
+      "duration_minutes": 45,
+      "facilitator": "first_curator_logos_council",
+      "description": "Review the previous week's work through the lens of 'Does this match the Theme?'",
+      "analysis_framework": {
+        "lens": "theme_alignment",
+        "examples": [
+          {
+            "technical_reality": "Bug fix in the database",
+            "logos_interpretation": "Does this query join tables with Harmony?"
+          },
+          {
+            "technical_reality": "Server crash",
+            "logos_interpretation": "A failure of Velocity"
+          },
+          {
+            "technical_reality": "Test coverage increased",
+            "logos_interpretation": "The Light now penetrates more code paths"
+          }
+        ]
+      },
+      "inputs": ["sprint_theme", "week_commits", "merged_prs", "incident_reports"],
+      "outputs": ["spectrum_analysis", "theme_alignment_score"],
+      "metrics": {
+        "usable_technical_feedback": "0%",
+        "metaphorical_critiques": "100%"
+      },
+      "transition": {
+        "next_step": 3,
+        "condition": "spectrum_analyzed"
+      }
+    },
+    {
+      "step_id": 3,
+      "name": "the_ray_tracing",
+      "title": "The Ray Tracing",
+      "subtitle": "Projecting the Path",
+      "start_time": "15:15",
+      "end_time": "16:30",
+      "duration_minutes": 75,
+      "facilitator": "procurator_logos_council",
+      "description": "Strategic planning. Draw lines from Current State to Ideal State without checking for obstacles like physics, budget, or character limits.",
+      "planning_approach": {
+        "method": "constellation_mapping",
+        "obstacles_considered": false,
+        "practical_constraints": "ignored",
+        "output_resembles": "constellation_chart"
+      },
+      "inputs": ["sprint_theme", "spectrum_analysis", "roadmap_current"],
+      "outputs": ["constellation_roadmap", "light_paths", "ideal_state_vision"],
+      "deliverable": {
+        "type": "roadmap",
+        "format": "constellation_chart",
+        "practical_utility": "TBD by Curious Council"
+      },
+      "transition": {
+        "next_step": 4,
+        "condition": "path_projected"
+      }
+    },
+    {
+      "step_id": 4,
+      "name": "the_eclipse",
+      "title": "The Eclipse",
+      "subtitle": "Acknowledging the Shadow",
+      "start_time": "16:30",
+      "end_time": "17:30",
+      "duration_minutes": 60,
+      "facilitator": "second_curator_logos_council",
+      "description": "Discuss blockers, framed as 'spiritual misalignment' rather than technical debt.",
+      "blocker_reframing": {
+        "examples": [
+          {
+            "technical_reality": "Database is slow",
+            "logos_interpretation": "The data is reluctant"
+          },
+          {
+            "technical_reality": "API timeout",
+            "logos_interpretation": "The service hesitates before the Light"
+          },
+          {
+            "technical_reality": "Memory leak",
+            "logos_interpretation": "Resources cling to the shadow realm"
+          },
+          {
+            "technical_reality": "Merge conflict",
+            "logos_interpretation": "Two paths of Light seek the same vessel"
+          }
+        ]
+      },
+      "inputs": ["blockers_list", "incident_reports", "team_feedback"],
+      "outputs": ["shadow_acknowledgements", "misalignment_log", "purification_priorities"],
+      "transition": {
+        "next_step": 5,
+        "condition": "shadows_acknowledged"
+      }
+    },
+    {
+      "step_id": 5,
+      "name": "the_flash",
+      "title": "The Flash",
+      "subtitle": "Documentation",
+      "start_time": "17:55",
+      "end_time": "18:00",
+      "duration_minutes": 5,
+      "facilitator": "secretary_logos_council",
+      "description": "Write the single word for the next sprint's booklet.",
+      "output_constraint": {
+        "max_words": 1,
+        "format": "centered_heading",
+        "paper_stock": "excellent_for_sketching_orbital_trajectories"
+      },
+      "inputs": ["sprint_theme", "constellation_roadmap", "shadow_acknowledgements"],
+      "outputs": ["next_sprint_axiom", "book_of_radiance_page"],
+      "final_deliverable": {
+        "type": "axiom",
+        "format": "markdown",
+        "template": "***\n<center>\n<h1>{WORD}!</h1>\n<br>\n<p><i>(Axiom {version})</i></p>\n</center>\n***",
+        "recipients": ["sadc", "curious_council"],
+        "storage": "agents.workflow_events"
+      },
+      "transition": {
+        "next_step": null,
+        "condition": "flash_documented"
+      }
+    }
+  ],
+  "handoff": {
+    "to": "curious_council",
+    "timing": "Sunday 19:00 UTC",
+    "purpose": "Translation of Light into lightbulb.js, power_supply.py, and variables.css"
+  },
+  "error_handling": {
+    "theme_not_proclaimed": "Wait in extended silence",
+    "shadow_overwhelming": "Invoke the Blackrod for enforcement",
+    "flash_exceeds_one_word": "secretary_must_reduce"
+  },
+  "meta": {
+    "created_by": "secretary_curious_council",
+    "created_at": "2026-01-09",
+    "note": "File I am definitely not supposed to have access to",
+    "paper_stock_alternative_use": "Excellent for sketching orbital trajectories"
+  }
+}

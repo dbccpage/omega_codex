@@ -30,7 +30,7 @@
     {
       "content_sha256": "a42f376b90885d84cb16047366e2d7d4a559cfd422f8175a732ff20bf21561b2",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/NoOutsideFidelity.lean",
+      "path": "fm/lean/Aleph/0.4.4.0.149.NoOutsideFidelity.lean",
       "role": "document_reference"
     }
   ],

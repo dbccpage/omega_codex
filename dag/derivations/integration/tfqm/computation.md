@@ -1,6 +1,6 @@
 # Stage 29 computation, complexity and quantum circuits
 
-TFQM's C1–C8 chain starts with supplied separated marks, rewriting rules and an unbounded supply of blanks. It represents a Turing machine configuration as a word. For a represented configuration, the machine halts exactly when rewriting reaches an irreducible word. TFQM then instantiates the machine with a compiled evaluator from Mathlib. The 44 records here preserve the terms of each result and the obligations for extending it. [Computation paper](../../29_computation/genesis_to_universal_computation.md) · [Complexity and circuits](../../../../experiments/computation/from_first_mark_to_quantum_computing.md) · [Records and routes](computation.json)
+TFQM's C1–C8 chain starts with supplied separated marks, rewriting rules and an unbounded supply of blanks. It represents a Turing machine configuration as a word. For a represented configuration, the machine halts exactly when rewriting reaches an irreducible word. TFQM then instantiates the machine with a compiled evaluator from Mathlib. The 44 records here preserve the terms of each result and the obligations for extending it. [Computation paper](../../29_computation/genesis_to_universal_computation.md) · [Complexity and circuits](../../../../atlas/ANA-670-MARK-TO-COMPUTATION/papers/from_first_mark_to_quantum_computing_frozen.md) · [Records and routes](computation.json)
 
 ## Proofs and open questions
 
@@ -16,7 +16,7 @@ The standalone test package uses Omega's byte-identical copy of TFQM's Rust impl
 cargo test --locked --offline -j 1 --manifest-path code/rust/tests/tfqm_genesis_tm/Cargo.toml -- --test-threads=1
 ```
 
-All 18 unit tests passed. The additional census passed for all 6,561 two-state, two-symbol transition tables. It compares machine execution and word rewriting from a blank tape with a bound of 20 steps. A table still running at the bound has no eventual halting verdict from this check. [Rust implementation](../../../../code/rust/src/genesis_tm/genesis_tm.rs) · [Census](../../../../code/rust/tests/tfqm_genesis_tm/census.rs)
+All 18 unit tests passed. The additional census passed for all 6,561 two-state, two-symbol transition tables. It compares machine execution and word rewriting from a blank tape with a bound of 20 steps. A table still running at the bound has no eventual halting verdict from this check. [Rust implementation](../../../../code/rust/genesis_tm/genesis_tm.rs) · [Census](../../../../code/rust/tests/tfqm_genesis_tm/census.rs)
 
 ## Source and verification
 

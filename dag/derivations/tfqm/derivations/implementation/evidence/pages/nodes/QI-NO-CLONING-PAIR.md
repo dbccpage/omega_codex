@@ -47,7 +47,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/13_finite_qm_information/quantum_information.md`
 
-- file: [dag/derivations/13_finite_qm_information/quantum_information.md](../../../../../../dag/derivations/13_finite_qm_information/quantum_information.md)
+- file: [dag/derivations/13_finite_qm_information/quantum_information.md](../../../../../../13_finite_qm_information/quantum_information.md)
 - sha256 (`lf-normalised`): `8ee593efc75d4739338be886916654c69e07b4143c7c622d3924c25f910b32d7`
 - cited in: node.source
 - counts toward the grade: yes

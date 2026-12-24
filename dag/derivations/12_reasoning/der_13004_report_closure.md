@@ -12,7 +12,7 @@ step from "this report omits a distinction" to "every report must omit it".
 | Piece | Where |
 |---|---|
 | Lean, 12 theorems, imports `Reasoning.WalkHolonomy` | `fm/lean/Math/Reasoning/ReportClosure.lean` |
-| Rust kernel (closure check, refinement, shape refusals) | `code/rust/src/spine/information/report_closure.rs` |
+| Rust kernel (closure check, refinement, shape refusals) | `code/rust/math/information_theory/information/report_closure.rs` |
 | Rust tests (fixtures, unequal-table refusals, 160,434 cases, sharpness to n = 7) | `code/rust/checks/checks_g03/tests/test_report_closure.rs` |
 
 ## What replaces it

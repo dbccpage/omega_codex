@@ -3,7 +3,7 @@
 - **Folder Path**: `dag/derivations/owe_05_occurrence_license/`
 - **Place in the Derivation**: Rung 1 open bridge obligation (`OWE-05`)
 - **Canonical Reading Entry**: [`dag/derivations/owe_05_occurrence_license/README.md`](README.md)
-- **Naming Rule**: Open-obligation dossier directory `owe_<id>_<subject_slug>/README.md` (for example, `owe_05_occurrence_license/README.md` for `OWE-05`), keeping the obligation statement, candidate terms, and discharge criteria in one canonical dossier. (concrete example: `campaign.md`)
+- **Naming Rule**: Open-obligation dossier directory `owe_<id>_<subject_slug>/README.md` (for example, `README.md` for `OWE-05`), keeping the obligation statement, candidate terms, and discharge criteria in one canonical dossier. (concrete example: `campaign.md`)
 - **Primary DAG Claims Covered**: 2 (one derived result and one open obligation)
 
 ## File inventory before the edge-without-nodes addition
@@ -54,7 +54,7 @@ Every claim assigned primarily to `dag/derivations/owe_05_occurrence_license/` i
   - **Lean verification receipt**: `none`
   - **Executable Rust checks (0)**: none
   - **Gated execution status & receipt**: `NONE` (none (ungated or no gated suite))
-  - **Dossier / source references**: `dag/derivations/01_pregenesis/foundation_notes/research_map.md`, `dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/1_admission_ledger.md`
+  - **Dossier / source references**: `dag/derivations/01_pregenesis/foundation_notes_research_map.md`, `dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_1_admission_ledger.md`
 - **5. Conditional, Unverified, or Owed Scope**:
   Remains open (`bucket: OWED`, `status_detail: OPEN_PROOF_OBLIGATION`). Requires a constructive Lean 4.33.0 proof or exact finite countermodel on terms (`pg_r_gap_diamond_to_root_terms`) plus a source-bound verification receipt.
 

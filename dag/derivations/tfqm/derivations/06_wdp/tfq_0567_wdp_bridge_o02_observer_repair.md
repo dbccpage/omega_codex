@@ -34,12 +34,12 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/OriginalGenesisObserver.lean::history_extension_unique`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/OriginalGenesisObserver.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12.lean::WitnessedDifference.WdpBatch12.o02_collision_refutes_preservation_reflection`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12.lean::WitnessedDifference.WdpBatch12.o02_preservation_reflection_comp`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12.lean::WitnessedDifference.WdpBatch12.wdp_bridge_o02_scoped_preservation_reflection_characterization`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12Rep.lean::WitnessedDifference.WdpBatch12Rep.wdp_bridge_o02_scoped_preservation_reflection_characterization`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12Rep.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch6.lean::WitnessedDifference.WdpBatch6.orientation_sensitive_pair_defect_nonreflection`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch6.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/OriginalGenesisObserver.lean::history_extension_unique`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/OriginalGenesisObserver.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12.lean::WitnessedDifference.WdpBatch12.o02_collision_refutes_preservation_reflection`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12.lean::WitnessedDifference.WdpBatch12.o02_preservation_reflection_comp`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12.lean::WitnessedDifference.WdpBatch12.wdp_bridge_o02_scoped_preservation_reflection_characterization`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12Rep.lean::WitnessedDifference.WdpBatch12Rep.wdp_bridge_o02_scoped_preservation_reflection_characterization`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12Rep.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch6.lean::WitnessedDifference.WdpBatch6.orientation_sensitive_pair_defect_nonreflection`](../../../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch6.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `missing obligation: all-seed source transition preservation/reflection adapter is open`
@@ -55,4 +55,4 @@ In accordance with strict constructive principles:
 ## 5. Audit Trail & Primary Source Lineage
 
 - **Cited Source Lines**:
-  - `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md:88`
+  - `atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md:88`

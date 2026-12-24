@@ -32,7 +32,7 @@ lean_theorems:
   - "fact_state_changes_on_dup"
   - "reifyUntagged_grows_carrier_on_dup"
   - "tag_separates_reified_modes"
-rust_oracle: "code/rust/src/wdp/sameness_and_refinement.rs"
+rust_oracle: "code/rust/wdp/sameness_and_refinement.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/cochains_obstruction.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -103,7 +103,7 @@ All declarations in `RetentionAndRefusal` are compiled under Lean 4.33.0 core wi
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/sameness_and_refinement.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

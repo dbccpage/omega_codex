@@ -23,7 +23,7 @@ lean_theorems:
   - "marginal_second"
   - "readout_reaches_four"
   - "counting_defect_two_sector"
-rust_oracle: "code/rust/src/wdp/chapters/ch08_multiplicity_weight.rs"
+rust_oracle: "code/rust/wdp/chapters/ch08_multiplicity_weight.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -81,7 +81,7 @@ All declarations in `WitnessedDifference.CountingFailure` are compiled under Lea
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/chapters/ch08_multiplicity_weight.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

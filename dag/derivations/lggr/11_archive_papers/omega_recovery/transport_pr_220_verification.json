@@ -27,17 +27,17 @@
       "status": "modified"
     },
     {
-      "filename": "atlas/atlas.md",
+      "filename": "atlas/documentation/claims_and_dag/atlas.md",
       "sha": "e0ea2d9f454adbc8b98e13d79ee90342018a0552",
       "status": "modified"
     },
     {
-      "filename": "atlas/atlas_change_log.md",
+      "filename": "atlas/documentation/claims_and_dag/atlas_change_log.md",
       "sha": "62e087fb2516c9a2970b2b13a4056daba3a9aa64",
       "status": "modified"
     },
     {
-      "filename": "atlas/atlas_claim_ledger.md",
+      "filename": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
       "sha": "1a76de76a558c12a5b2de1db696c9804c4de1e4a",
       "status": "modified"
     },
@@ -82,7 +82,7 @@
       "status": "added"
     },
     {
-      "filename": "dag/derivations/06_wdp/lggr_transport_recovery/TransportRecovery.lean",
+      "filename": "fm/lean/Derivations/Studies/N06Wdp/LggrTransportRecovery/TransportRecovery.lean",
       "sha": "af6b54eaf7293111a3e3f8f756ac7ae3eef26701",
       "status": "added"
     },
@@ -237,7 +237,7 @@
       "status": "modified"
     },
     {
-      "filename": "docs/gated_execution_receipts/test_lggr_transport_recovery.json",
+      "filename": "../../../integration/verification/evidence/gated_execution_receipts/test_lggr_transport_recovery.json",
       "sha": "64d45b88d888c27782623a10633e104c4804b233",
       "status": "added"
     }

@@ -46,8 +46,8 @@ Kernel-checked signed implication born_of_uniformlyRayContinuous, with uniform r
 - `fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean::BornFinite.GleasonBridge.residual_orthoParallelogram`
 - `lean4/GleasonComplexSphere.lean::GleasonComplex.gleason_complex`
 - `lean4/GleasonRealSphere.lean::GleasonReal.gleason_real`
-- `fm/lean/BornGaussianParallelogramRigidity.lean::BornFinite.GaussianTomography.signed_rigidity_of_orthoParallelogramZero_residual`
-- `fm/lean/GleasonBornCompletion.lean::BornFinite.BornCompletion.isUniformlyRayContinuous_quadRay`
+- `fm/lean/Sciences/Physics/Quantum/BornGaussianParallelogramRigidity.lean::BornFinite.GaussianTomography.signed_rigidity_of_orthoParallelogramZero_residual`
+- `fm/lean/Sciences/Physics/Quantum/GleasonBornCompletion.lean::BornFinite.BornCompletion.isUniformlyRayContinuous_quadRay`
 
 ### Rust Certifiers
 - `code/rust/src/qm/campaigns/gleason.rs::verify_cabello_hypergraph`
@@ -71,9 +71,9 @@ Kernel-checked signed implication born_of_uniformlyRayContinuous, with uniform r
   - `fm/lean/Math/QuantumInfo/GleasonGaussianBridge.lean`
   - `lean4/GleasonComplexSphere.lean`
   - `lean4/GleasonRealSphere.lean`
-  - `fm/lean/BornGaussianParallelogramRigidity.lean`
+  - `fm/lean/Sciences/Physics/Quantum/BornGaussianParallelogramRigidity.lean`
   - `dag/derivations/evidence/lean_receipts/campaign_fq-gleason-qi3-frame-functions_analytic_lean_replay.json`
   - `dag/derivations/10_finite_qm_core/pointwise_vs_uniform_note.md`
   - `dag/derivations/evidence/reviews/pr500/review.md`
   - `dag/derivations/evidence/reviews/pr500/manifest.json`
-  - `fm/lean/GleasonBornCompletion.lean`
+  - `fm/lean/Sciences/Physics/Quantum/GleasonBornCompletion.lean`

@@ -1,0 +1,16 @@
+// Fracture Test F5: Gödelian Regress / Sovereign Paradox
+// A manifold attempts to prove its own consistency via an adjunction to itself,
+// but the adjunction is unsealed (empty counit) and it lacks an internal proof.
+// This balances a 1:1 H1:H2 fracture ratio without topological cycles, forcing
+// the engine into a SovereignParadox state rather than a standard Coal tear.
+
+manifold Ouroboros : Dim(1) where
+  section tail : Ouroboros
+  // Missing proof (H2 Tear)
+
+adjunction SelfDevour where
+  left swallow : Ouroboros -> Ouroboros
+  right regurgitate : Ouroboros -> Ouroboros
+  unit : forall x, regurgitate(swallow(x)) = x
+  counit :
+  // Missing counit (H1 Structural Adjunction Tear)

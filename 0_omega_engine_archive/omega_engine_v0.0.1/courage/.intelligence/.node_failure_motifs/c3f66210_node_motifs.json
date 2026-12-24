@@ -1,0 +1,31 @@
+{
+  "run_id": "c3f66210-ed07-469b-a66c-41bb4e03b4c4",
+  "timestamp": "2026-03-08T11:43:23.422731+00:00",
+  "fingerprint": "40653583c8827323",
+  "verdict": "COMPOSTED",
+  "node_failures": {
+    "1": {
+      "label": "//! This module provides a function for calculating the angle of refraction\n//! ",
+      "failure_modes": [
+        "Incomplete Solution"
+      ],
+      "begemot_origin": "unknown"
+    },
+    "2": {
+      "label": "/// Calculates the angle of refraction using Snell's Law.\n///\n/// Snell's Law is",
+      "failure_modes": [
+        "Incomplete Solution"
+      ],
+      "begemot_origin": "unknown"
+    },
+    "3": {
+      "label": "//! A module for optical calculations, specifically Snell's Law.\n\n/// Calculates",
+      "failure_modes": [
+        "Incomplete Solution"
+      ],
+      "begemot_origin": "unknown"
+    }
+  },
+  "total_nodes": 4,
+  "total_failures": 3
+}

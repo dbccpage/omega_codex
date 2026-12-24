@@ -33,7 +33,7 @@ lean_theorems:
   - "exhausted_iff_not_distinguishes"
   - "uniform_rule_exhausts_form"
   - "rung10_exhaustion_and_responder_move_witness"
-rust_oracle: "code/rust/src/wdp/chapters/ch22_synthesis_calculus.rs"
+rust_oracle: "code/rust/wdp/chapters/ch22_synthesis_calculus.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -97,7 +97,7 @@ All declarations in `WitnessedDifference.WdpBatch11` are compiled under Lean 4.3
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/chapters/ch22_synthesis_calculus.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

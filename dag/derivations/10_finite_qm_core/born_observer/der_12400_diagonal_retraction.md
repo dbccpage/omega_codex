@@ -5,10 +5,10 @@ Milestone 4 (Born weights and the observer), slice 1, of
 dephasing and diagonal inclusion over the declared coefficient host, and prove their
 retraction law; reuse DER-263's finite phase-average identities with normalization explicit."
 
-- Lean: [`lean4/BornObserver/DiagonalRetraction.lean`](../../../../fm/lean/Math/BornObserver/DiagonalRetraction.lean),
+- Lean: [`../../../../fm/lean/Math/BornObserver/DiagonalRetraction.lean`](../../../../fm/lean/Math/BornObserver/DiagonalRetraction.lean),
   27 theorems, imports `WitnessedDifference.ShadowPhaseBlindDescent` (DER-263), axioms within
   `propext` and `Quot.sound`. Receipt: [`evidence/lean.json`](evidence/lean.json).
-- Rust: [`diagonal_retraction.rs`](../../../../code/rust/src/spine/information/diagonal_retraction.rs),
+- Rust: [`diagonal_retraction.rs`](../../../../code/rust/math/information_theory/information/diagonal_retraction.rs),
   test [`test_diagonal_retraction.rs`](../../../../code/rust/checks/checks_g07/tests/test_diagonal_retraction.rs)
   (7 tests), mutations
   [`test_diagonal_retraction_mutations.rs`](../../../../code/rust/checks/checks_g09/tests/test_diagonal_retraction_mutations.rs)

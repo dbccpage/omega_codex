@@ -23,7 +23,7 @@ lean_module: "ProjectionObstruction.Factorization.ProjectionFactor"
 lean_theorems:
   - "ProjectionObstruction.Factorization.retract_idempotent"
   - "ProjectionObstruction.Factorization.leftover_with_still_picture"
-rust_oracle: "code/rust/src/po/core_types.rs"
+rust_oracle: "code/rust/po/core_types.rs"
 test_tiers:
   unit: "code/rust/tests/port/po/unit.rs"
   integration: "code/rust/tests/port/po/integration.rs"
@@ -39,7 +39,7 @@ This derivation checks the Boolean retraction model in the linked Lean source. T
 > **Stage**: `03_finite_obstruction` | **Status**: `PROVED_LEAN`  
 > **UUID**: `fe3dd9fd-544b-50d3-9ce9-1bb8703fc783`  
 > **Parent Derivation(s)**: TFQ-0003, TFQ-0326  
-> **Lean 4 Correspondence**: `ProjectionObstruction.Factorization.ProjectionFactor` (`lean4/ProjectionObstruction/Factorization/ProjectionFactor.lean`)  
+> **Lean 4 Correspondence**: `ProjectionObstruction.Factorization.ProjectionFactor` (`../../../fm/lean/Math/ProjectionObstruction/Factorization/ProjectionFactor.lean`)  
 > **Direct Rust check**: [Boolean truth table](../../../code/rust/checks/checks_g09/tests/test_projection_factor_boolean.rs)
 
 ---
@@ -70,7 +70,7 @@ Check idempotence and the possibility of an ambient change that the retraction d
 
 ### 2.1 Lean 4 Module
 - **Module**: `ProjectionObstruction.Factorization.ProjectionFactor`
-- **Source File**: `lean4/ProjectionObstruction/Factorization/ProjectionFactor.lean`
+- **Source File**: `../../../fm/lean/Math/ProjectionObstruction/Factorization/ProjectionFactor.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `ProjectionObstruction.Factorization.retract_idempotent`

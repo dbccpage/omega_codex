@@ -52,7 +52,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `9e7afdeacea7f90b7280915b655a20aff4e66ea6ef902a2f8f91b66f883c1989`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_gp-import-continuum-hilbert_lean_replay.json (ContinuumHilbertImport), record TFQ-1035
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_gp-import-continuum-hilbert_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_gp-import-continuum-hilbert_lean_replay.json) (module `ContinuumHilbertImport`): recorded sha256 `9e7afdeacea7f90b7280915b655a20aff4e66ea6ef902a2f8f91b66f883c1989` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_gp-import-continuum-hilbert_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_gp-import-continuum-hilbert_lean_replay.json) (module `ContinuumHilbertImport`): recorded sha256 `9e7afdeacea7f90b7280915b655a20aff4e66ea6ef902a2f8f91b66f883c1989` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build ContinuumHilbertImport`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -71,13 +71,13 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Lean: `fm/lean/DerivationDagQMClosure.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean`
 
-- file: [fm/lean/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
 - sha256 (`bytes`): `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154`
 - cited in: node.lean, record TFQ-1035
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json) (module `DerivationDagQMClosure`): recorded sha256 `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json) (module `DerivationDagQMClosure`): recorded sha256 `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build DerivationDagQMClosure`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -89,7 +89,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/08_l1_to_l2/tfq_1035_gp_import_continuum_hilbert.md`
 
-- file: [dag/derivations/08_l1_to_l2/tfq_1035_gp_import_continuum_hilbert.md](../../../../../../dag/derivations/08_l1_to_l2/tfq_1035_gp_import_continuum_hilbert.md)
+- file: [dag/derivations/08_l1_to_l2/tfq_1035_gp_import_continuum_hilbert.md](../../../../../../08_l1_to_l2/tfq_1035_gp_import_continuum_hilbert.md)
 - sha256 (`lf-normalised`): `97d321acf254edcf105cb026d3e097346cca6d8a5b8da4af7013b203a1ee328b`
 - generated view: listed, not counted
 - cited in: record TFQ-1035

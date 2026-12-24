@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16711. Recovered claim (low value): rsi_unassisted_self_reflection_vs_tool_assisted_fiber_splitting: RSI unassisted self-reflection invariance vs. multi-turn tool-assisted fiber splitting: 1. general 4-state fiber-splitting law: for a 4-state carrier X = {x00, x01, x10, x11} with targets f = (0, 4, 8, 12): - Under coarse 1-fiber rep Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L2334. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.rsi_unassisted_self_reflection_vs_tool_assisted_fiber_splitting) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16711. Recovered claim (low value): rsi_unassisted_self_reflection_vs_tool_assisted_fiber_splitting: RSI unassisted self-reflection invariance vs. multi-turn tool-assisted fiber splitting: 1. general 4-state fiber-splitting law: for a 4-state carrier X = {x00, x01, x10, x11} with targets f = (0, 4, 8, 12): - Under coarse 1-fiber rep Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L2334. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.rsi_unassisted_self_reflection_vs_tool_assisted_fiber_splitting) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "490156198e7215b1addf0c0dc36baeb6a4d2a184115f4cc52232319dfebf30e2",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

@@ -1,0 +1,451 @@
+entries:
+- id: ALG_ADJUNCTION_001
+  subject: Adjunction
+  kind: AlgebraLaw
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/algebra/contract_adjunction.rs
+    descriptor_fn: adjunction_contract
+  validation:
+    rust_file: validation/algebra/category_theory/validation_adjunction.rs
+    property: adjunction_laws
+    witness: AdjunctionWitness
+    violation: AdjunctionViolation
+    violation_types:
+    - GENERIC_VIOLATION
+- id: ALG_CATEGORY_002
+  subject: Category
+  kind: AlgebraLaw
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/algebra/contract_category.rs
+    descriptor_fn: category_contract
+  validation:
+    rust_file: validation/algebra/category_theory/validation_category.rs
+    property: category_laws
+    witness: CategoryWitness
+    violation: CategoryViolation
+    violation_types:
+    - UNKNOWN_ENDPOINT
+    - DUPLICATE_MORPHISM_ID
+    - MISSING_IDENTITY
+    - INVALID_IDENTITY
+    - NON_COMPOSABLE
+    - UNKNOWN_COMPOSITION_TARGET
+    - INVALID_COMPOSITION_RESULT
+- id: ALG_COMPLEX_003
+  subject: Complex
+  kind: AlgebraLaw
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/algebra/contract_complex.rs
+    descriptor_fn: complex_contract
+  validation:
+    rust_file: validation/algebra/scalars/validation_complex.rs
+    property: complex_laws
+    witness: ComplexWitness
+    violation: ComplexViolation
+    violation_types:
+    - VERTEX_OUT_OF_RANGE
+    - DEGENERATE_FACE
+    - DUPLICATE_FACE
+    - MISSING_EDGE
+    - GRAPH_VALIDITY_ERROR
+- id: ALG_DSL_SIGNATURES_004
+  subject: DslSignatures
+  kind: AlgebraLaw
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/algebra/contract_dsl_signatures.rs
+    descriptor_fn: dsl_signatures_contract
+  validation:
+    rust_file: validation/algebra/dsl/validation_dsl_signatures.rs
+    property: dsl_signatures_laws
+    witness: DslSignaturesWitness
+    violation: DslSignaturesViolation
+    violation_types:
+    - IDENTITY_LAW_FAILED
+    - COMPOSITION_LAW_FAILED
+- id: ALG_FIBRED_CATEGORY_005
+  subject: FibredCategory
+  kind: AlgebraLaw
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/algebra/contract_fibred_category.rs
+    descriptor_fn: fibred_category_contract
+  validation:
+    rust_file: validation/algebra/category_theory/validation_fibred_category.rs
+    property: fibred_category_laws
+    witness: FibredCategoryWitness
+    violation: FibredCategoryViolation
+    violation_types:
+    - GENERIC_VIOLATION
+- id: ALG_FRAME_006
+  subject: Frame
+  kind: AlgebraLaw
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/algebra/contract_frame.rs
+    descriptor_fn: frame_contract
+  validation:
+    rust_file: validation/algebra/category_theory/validation_frame.rs
+    property: frame_laws
+    witness: FrameWitness
+    violation: FrameViolation
+    violation_types:
+    - GENERIC_VIOLATION
+- id: ALG_FREE_DSL_007
+  subject: FreeDsl
+  kind: AlgebraLaw
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/algebra/contract_free_dsl.rs
+    descriptor_fn: free_dsl_contract
+  validation:
+    rust_file: validation/algebra/dsl/validation_free_dsl.rs
+    property: free_dsl_laws
+    witness: FreeDslWitness
+    violation: FreeDslViolation
+    violation_types:
+    - LEFT_IDENTITY_FAILED
+    - RIGHT_IDENTITY_FAILED
+    - ASSOCIATIVITY_FAILED
+    - FUNCTOR_PRESERVATION_FAILED
+- id: ALG_GALOIS_CONNECTION_008
+  subject: GaloisConnection
+  kind: AlgebraLaw
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/algebra/contract_galois_connection.rs
+    descriptor_fn: galois_connection_contract
+  validation:
+    rust_file: validation/algebra/category_theory/validation_galois_connection.rs
+    property: galois_connection_laws
+    witness: GaloisConnectionWitness
+    violation: GaloisConnectionViolation
+    violation_types:
+    - GENERIC_VIOLATION
+- id: ALG_GF2_009
+  subject: Gf2
+  kind: AlgebraLaw
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/algebra/contract_gf2.rs
+    descriptor_fn: gf2_contract
+  validation:
+    rust_file: validation/algebra/scalars/validation_gf2.rs
+    property: gf2_laws
+    witness: Gf2Witness
+    violation: Gf2Violation
+    violation_types:
+    - GENERIC_VIOLATION
+- id: ALG_GROUP_010
+  subject: Group
+  kind: AlgebraLaw
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/algebra/contract_group.rs
+    descriptor_fn: group_contract
+  validation:
+    rust_file: validation/algebra/scalars/validation_group.rs
+    property: group_laws
+    witness: GroupWitness
+    violation: GroupViolation
+    violation_types:
+    - RIGHT_IDENTITY_FAILED
+    - LEFT_IDENTITY_FAILED
+    - ASSOCIATIVITY_FAILED
+    - RIGHT_INVERSE_FAILED
+    - LEFT_INVERSE_FAILED
+- id: ALG_HERMITIAN_MUL_011
+  subject: HermitianMul
+  kind: AlgebraLaw
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/algebra/contract_hermitian_mul.rs
+    descriptor_fn: hermitian_mul_contract
+  validation:
+    rust_file: validation/algebra/linear/validation_hermitian_mul.rs
+    property: hermitian_mul_laws
+    witness: HermitianMulWitness
+    violation: HermitianMulViolation
+    violation_types:
+    - GENERIC_VIOLATION
+- id: ALG_HEYTING_012
+  subject: Heyting
+  kind: AlgebraLaw
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/algebra/contract_heyting.rs
+    descriptor_fn: heyting_contract
+  validation:
+    rust_file: validation/algebra/category_theory/validation_heyting.rs
+    property: heyting_laws
+    witness: HeytingWitness
+    violation: HeytingViolation
+    violation_types:
+    - GENERIC_VIOLATION
+- id: ALG_KOSZUL_SIGN_013
+  subject: KoszulSign
+  kind: AlgebraLaw
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/algebra/contract_koszul_sign.rs
+    descriptor_fn: koszul_sign_contract
+  validation:
+    rust_file: validation/algebra/scalars/validation_koszul_sign.rs
+    property: koszul_sign_laws
+    witness: KoszulSignWitness
+    violation: KoszulSignViolation
+    violation_types:
+    - GENERIC_VIOLATION
+- id: ALG_LIMIT_CONSTRUCTOR_014
+  subject: LimitConstructor
+  kind: AlgebraLaw
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/algebra/contract_limit_constructor.rs
+    descriptor_fn: limit_constructor_contract
+  validation:
+    rust_file: validation/algebra/category_theory/validation_limit_constructor.rs
+    property: limit_constructor_laws
+    witness: LimitConstructorWitness
+    violation: LimitConstructorViolation
+    violation_types:
+    - GENERIC_VIOLATION
+- id: ALG_MODULE_015
+  subject: Module
+  kind: AlgebraLaw
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/algebra/contract_module.rs
+    descriptor_fn: module_contract
+  validation:
+    rust_file: validation/algebra/linear/validation_module.rs
+    property: module_laws
+    witness: ModuleWitness
+    violation: ModuleViolation
+    violation_types:
+    - GENERIC_VIOLATION
+- id: ALG_MONOIDAL_016
+  subject: Monoidal
+  kind: AlgebraLaw
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/algebra/contract_monoidal.rs
+    descriptor_fn: monoidal_contract
+  validation:
+    rust_file: validation/algebra/category_theory/validation_monoidal.rs
+    property: monoidal_laws
+    witness: MonoidalWitness
+    violation: MonoidalViolation
+    violation_types:
+    - GENERIC_VIOLATION
+- id: ALG_NORM_017
+  subject: Norm
+  kind: AlgebraLaw
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/algebra/contract_norm.rs
+    descriptor_fn: norm_contract
+  validation:
+    rust_file: validation/algebra/linear/validation_norm.rs
+    property: norm_laws
+    witness: NormWitness
+    violation: NormViolation
+    violation_types:
+    - GENERIC_VIOLATION
+- id: ALG_PARITY_ADDITION_018
+  subject: ParityAddition
+  kind: AlgebraLaw
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/algebra/contract_parity_addition.rs
+    descriptor_fn: parity_addition_contract
+  validation:
+    rust_file: validation/algebra/scalars/validation_parity_addition.rs
+    property: parity_addition_laws
+    witness: ParityAdditionWitness
+    violation: ParityAdditionViolation
+    violation_types:
+    - INVOLUTION_FAILED
+    - SYMMETRY_FAILED
+    - KOSZUL_SIGN_FAILED
+- id: ALG_POLYNOMIAL_019
+  subject: Polynomial
+  kind: AlgebraLaw
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/algebra/contract_polynomial.rs
+    descriptor_fn: polynomial_contract
+  validation:
+    rust_file: validation/algebra/scalars/validation_polynomial.rs
+    property: polynomial_laws
+    witness: PolynomialWitness
+    violation: PolynomialViolation
+    violation_types:
+    - TRUNCATION_EXCEEDED
+    - NON_ZERO_DIFFERENTIAL
+    - NON_ZERO_HIGHER_PRODUCT
+- id: ALG_RANK_020
+  subject: Rank
+  kind: AlgebraLaw
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/algebra/contract_rank.rs
+    descriptor_fn: rank_contract
+  validation:
+    rust_file: validation/algebra/linear/validation_rank.rs
+    property: rank_laws
+    witness: RankWitness
+    violation: RankViolation
+    violation_types:
+    - GENERIC_VIOLATION
+- id: ALG_RING_021
+  subject: Ring
+  kind: AlgebraLaw
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/algebra/contract_ring.rs
+    descriptor_fn: ring_contract
+  validation:
+    rust_file: validation/algebra/scalars/validation_ring.rs
+    property: ring_laws
+    witness: RingWitness
+    violation: RingViolation
+    violation_types:
+    - ADDITIVE_IDENTITY_FAILED
+    - ADDITIVE_COMMUTATIVITY_FAILED
+    - ADDITIVE_ASSOCIATIVITY_FAILED
+    - MULTIPLICATIVE_IDENTITY_LEFT_FAILED
+    - MULTIPLICATIVE_IDENTITY_RIGHT_FAILED
+    - MULTIPLICATIVE_ASSOCIATIVITY_FAILED
+    - LEFT_DISTRIBUTIVITY_FAILED
+    - RIGHT_DISTRIBUTIVITY_FAILED
+    - LEFT_ANNIHILATION_FAILED
+    - RIGHT_ANNIHILATION_FAILED
+    - ADDITIVE_INVERSE_FAILED
+- id: ALG_SAT_LOGIC_022
+  subject: SatLogic
+  kind: AlgebraLaw
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/algebra/contract_sat_logic.rs
+    descriptor_fn: sat_logic_contract
+  validation:
+    rust_file: validation/algebra/scalars/validation_sat_logic.rs
+    property: sat_logic_laws
+    witness: SatLogicWitness
+    violation: SatLogicViolation
+    violation_types:
+    - GENERIC_VIOLATION
+- id: ALG_SIGN_ACCUMULATOR_023
+  subject: SignAccumulator
+  kind: AlgebraLaw
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/algebra/contract_sign_accumulator.rs
+    descriptor_fn: sign_accumulator_contract
+  validation:
+    rust_file: validation/algebra/scalars/validation_sign_accumulator.rs
+    property: sign_accumulator_laws
+    witness: SignAccumulatorWitness
+    violation: SignAccumulatorViolation
+    violation_types:
+    - RESET_SIGN_NOT_EVEN
+    - RESET_ODD_COUNT_NOT_ZERO
+    - RESET_SWAP_FLIPS_NOT_ZERO
+    - MULTIPLY_EVEN_NO_OP
+    - MULTIPLY_ODD_SIGN_WRONG
+    - MULTIPLY_ODD_COUNT_WRONG
+    - PARITY_MISMATCH
+    - SWAP_ODD_ODD_DID_NOT_FLIP
+    - SWAP_NON_ODD_ODD_SHOULD_NOT_FLIP
+    - COMPOSE_ODD_COUNT_WRONG
+    - COMPOSE_SWAP_FLIPS_WRONG
+    - COMPOSE_SIGN_WRONG
+- id: ALG_TYPE_LEVEL_SIGN_024
+  subject: TypeLevelSign
+  kind: AlgebraLaw
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/algebra/contract_type_level_sign.rs
+    descriptor_fn: type_level_sign_contract
+  validation:
+    rust_file: validation/algebra/scalars/validation_type_level_sign.rs
+    property: type_level_sign_laws
+    witness: TypeLevelSignWitness
+    violation: TypeLevelSignViolation
+    violation_types:
+    - REIFICATION_MISMATCHED
+- id: ALG_VEC_MONOIDAL_025
+  subject: VecMonoidal
+  kind: AlgebraLaw
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/algebra/contract_vec_monoidal.rs
+    descriptor_fn: vec_monoidal_contract
+  validation:
+    rust_file: validation/algebra/linear/validation_vec_monoidal.rs
+    property: vec_monoidal_laws
+    witness: VecMonoidalWitness
+    violation: VecMonoidalViolation
+    violation_types:
+    - GENERIC_VIOLATION
+- id: ALG_OPERATOR_DISTANCE_026
+  subject: OperatorDistance
+  kind: AlgebraLaw
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/algebra/contract_operator_distance.rs
+    descriptor_fn: operator_distance_contract
+  validation:
+    rust_file: validation/algebra/linear/validation_operator_distance.rs
+    property: operator_distance_laws
+    witness: OperatorDistanceWitness
+    violation: OperatorDistanceViolation
+    violation_types:
+    - GENERIC_VIOLATION
+
+- id: ALG_SUPPORT_OPERATIONS_027
+  subject: SupportOperations
+  kind: AlgebraLaw
+  layer: Unknown
+  source_file: unknown.rs
+  contract:
+    rust_file: contracts/algebra/contract_support_operations.rs
+    descriptor_fn: support_operations_contract
+  validation:
+    rust_file: validation/algebra/linear/validation_support_operations.rs
+    property: support_operations_laws
+    witness: SupportOperationsWitness
+    violation: SupportOperationsViolation
+    violation_types:
+    - GENERIC_VIOLATION
+

@@ -36,13 +36,13 @@ Cited MajoranaGinCore.lean::majorana_clifford_anticommutation does not exist; Ma
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.gamma_star`
-- `fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.gamma_ac`
-- `fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.generated_algebra`
-- `fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.occupation_sq`
-- `fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.localParity_pair`
-- `fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.parity_action`
-- `fm/lean/Math/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.parity_superselection_not_forced`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.gamma_star`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.gamma_ac`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.generated_algebra`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.occupation_sq`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.localParity_pair`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.CARFamily.parity_action`
+- `fm/lean/Sciences/Physics/Quantum/FermionSign/MajoranaCliffordParity.lean::MajoranaCliffordParity.parity_superselection_not_forced`
 
 ### Rust Certifiers
 - *none*

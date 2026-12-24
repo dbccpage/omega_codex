@@ -7,8 +7,8 @@ files are inventoried with their pre-removal SHA-256 in
 
 LGGR uses the same identifier for a DAG node and its Atlas claim row. The retained
 Rust files have explicit identifiers, reverse source links in the
-[DAG](../../derivation_dag.json), and executed evidence in the
-[claim ledger](../../../atlas/atlas_claim_ledger.md).
+[DAG](../../../derivation_dag.json), and executed evidence in the
+[claim ledger](../../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md).
 
 | Former component | Retained mathematical content | Existing node / claim IDs | Rust location and checks |
 |---|---|---|---|

@@ -8,7 +8,7 @@
 
 - **Counterexamples / Excluded Scope** Agreement on the future cone leaves scale free. Allowing a quartic also defeats uniqueness after matching a single time unit. Neither model supplies a physical calibration event.
 
-- **Lean / Rust / Receipt Pointers** [Cone owner](../../../lean4/WitnessedDifference/ConeIntervalCalibration.lean) · [Cone receipt](evidence/lean_receipts/wdp_cone_interval_calibration_verification.json) · [Clock owner](../../../lean4/WitnessedDifference/ClockComparison.lean) · [Lesson](../../../education/004_u1_genesis/primitives/omega_codex_eschaton/Clock_and_Cone.md). The lesson reuses the recorded scoped compiler evidence.
+- **Lean / Rust / Receipt Pointers** [Cone owner](../../../fm/lean/Math/WitnessedDifference/ConeIntervalCalibration.lean) · [Cone receipt](evidence/lean_receipts/wdp_cone_interval_calibration_verification.json) · [Clock owner](../../../lean4/WitnessedDifference/ClockComparison.lean) · [Lesson](../../../education/004_u1_genesis/primitives/omega_codex_eschaton/Clock_and_Cone.md). The lesson reuses the recorded scoped compiler evidence.
 
 countermodel: At (1,0) the quadratic and quartic read one. The normalized boost (5/3,4/3) preserves the quadratic reading and sends the quartic reading to 369/81.
 

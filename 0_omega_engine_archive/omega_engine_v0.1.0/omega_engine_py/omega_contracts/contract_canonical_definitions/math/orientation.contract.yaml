@@ -1,0 +1,96 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:orientation:v0.1.0
+title: Orientation
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: orientation_structure
+  symbol: Orient(V, ε)
+  ascii_symbol: orientation
+  notation: Orient(V, ε)
+  domain:
+  - 'vector_space: VectorSpace V over field K'
+  - 'sign_function: sgn: K^× → {−1, +1}'
+  - 'orientation_sign: ε ∈ {+1, −1}'
+  codomain:
+    description: 'An orientation consists of a vector space V, a sign function on K^×, and a choice of orientation sign ε ∈ {+1, −1} relative to a reference ordered basis.
+
+      '
+requirements:
+  required_structures:
+  - The vector_space_id must resolve to a valid VectorSpace artifact
+  - The sign_function_id must resolve to a deterministic function with correct signature
+  - The sign function must satisfy multiplicativity and identity axioms
+  - The orientation_sign must be exactly +1 or −1 (byte 0x01 or 0xFF)
+  - The artifact hash must be SHA-256 over (contract_id, version, vector_space_id, sign_function_id, orientation_sign)
+laws:
+- sgn(ab) = sgn(a) · sgn(b) for all a, b ∈ K^×
+- sgn(1) = +1
+- sgn(−1) = −1
+- sgn(0) = 0
+- orientation_sign ∈ {+1, −1}
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - 'orientation_sign encoded as single byte: 0x01 for +1, 0xFF for -1'
+  - sign function is content-addressed; bytecode is fixed
+  - validator and computation functions are content-addressed
+relationships:
+- urn:math:contract:VectorSpace:v1.0.0 serves as Provides the underlying vector space V with dimension, field, and reference basis
+- urn:math:contract:Field:v1.0.0 serves as Provides the field K and multiplicative group K^×
+negative_tests:
+- vector_space_id does not resolve to a VectorSpace artifact
+- sign_function_id cannot be resolved
+- sign function returns +1 for the zero element
+- sign function returns 0 for the one element
+- sgn(−1) returns +1 or 0
+- orientation_sign byte value 0x02 is supplied
+- sign function fails multiplicativity test (sgn(a*b) ≠ sgn(a)*sgn(b))
+- Two implementations encode orientation_sign differently
+doctrine:
+  summary: An Orientation on a finite-dimensional vector space V over a field K is a choice of one of the two equivalence classes of ordered bases of V under the relation where two bases are equivalent if the determinant of the change-of-basis matrix belongs to a distinguished subgroup of K^× (the "sign" subgroup).  For fields with an order (e.g., ℝ, ℚ), the subgroup is the set of positive elements, and the orientation is a sign ±1.  The contract represents an orientation by fixing a reference ordered basis of V (the space's own canonical basis) and a sign ε = +1 or −1; the oriented bases are those whose change-of-basis matrix from the reference basis has a determinant with sign ε.  No smoothness, topology, or exterior algebra is used.
+  non_role:
+  - Does not handle orientation of manifolds or smooth structures
+  - Does not use exterior algebra or volume forms
+  - Does not generalize to fields without sign homomorphisms (e.g., characteristic 2)
+  - Does not provide fiberwise orientation for vector bundles
+wip:
+- 'The contract requires an ordered field with a sign homomorphism; this excludes fields of characteristic 2 or finite fields. A future "Orientation_via_square_classes" contract could generalize to arbitrary fields using K^×/(K^×)^2.
+
+  '
+- 'The sign function is assumed to exist and be part of the field''s structure. The Field contract could be extended with a `sign_function_id` field, but for now it is an independent input.
+
+  '
+- 'Orientation of a vector bundle (fiberwise orientation) is not included; a `BundleOrientation` contract could wrap a FiberBundle with a consistent choice of fiber orientations.
+
+  '
+- 'The relationship to volume forms (top-degree exterior algebra elements) is not yet defined; an orientation could be encoded by a non-zero scalar in Λ^n V. That would be an alternative contract.
+
+  '
+- 'The negative test for −1 relies on the field containing a distinguished element −1; the sign function''s definition must ensure sgn(−1) = −1 if −1 exists. This might be optional for fields of characteristic 2, but such fields are excluded.
+
+  '
+- Contract version 0.1.0 is restricted to ordered fields with sign homomorphisms
+- 'Encoding: orientation_sign as i8 with values +1 (0x01) or -1 (0xFF)'
+- Sign function provided as content-addressed deterministic function (e.g., WASM blob)
+- All operations are deterministic for replay compatibility
+- Future versions may support square-class orientations for arbitrary fields

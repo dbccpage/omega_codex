@@ -35,8 +35,8 @@ In accordance with strict constructive principles:
 
 ### Lean 4 Theorems
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gap_u1_inner_product_orthogonal_additivity_and_isometric_dynamics_countermodels`](../../../lean4/DerivationDagQMClosure.lean)
-- [`lean4/quantum_mechanics/H003ReversibilityGate.lean`](../../../lean4/ReversibilityGate.lean)
-- [`lean4/quantum_mechanics/H006PermutationUnitary.lean`](../../../lean4/PermutationUnitary.lean)
+- [`lean4/quantum_mechanics/H003ReversibilityGate.lean`](../../../fm/lean/Math/LinearAlgebra/ReversibilityGate.lean)
+- [`lean4/quantum_mechanics/H006PermutationUnitary.lean`](../../../fm/lean/Math/LinearAlgebra/PermutationUnitary.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `external:sha256:1021ae73186e67c501f0b2ecf0234074c4bdbf2a08bbc2af5a5a1794604a140b`

@@ -50,7 +50,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp_genesis_bridges/vacuum_inscription.rs",
+      "path": "code/rust/wdp/genesis_bridges/vacuum_inscription.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -76,7 +76,7 @@
     "parents": [
       "TFQ-0633"
     ],
-    "primary_rust_module": "code/rust/src/wdp_genesis_bridges/vacuum_inscription.rs",
+    "primary_rust_module": "code/rust/wdp/genesis_bridges/vacuum_inscription.rs",
     "stage": "06_wdp",
     "uuid": "697ef27a-2657-5622-95f6-ac386aa55de7"
   },

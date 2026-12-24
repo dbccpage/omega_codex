@@ -122,7 +122,7 @@
           "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
           "corpus": "omega_codex",
           "converted_to_md": false,
-          "repo_path": "atlas/atlas_claim_ledger.md"
+          "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md"
         }
       },
       {
@@ -137,7 +137,7 @@
           "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
           "corpus": "omega_codex",
           "converted_to_md": false,
-          "repo_path": "dag/derivations/cw_migration/PROGRESS.md"
+          "repo_path": "dag/derivations/cw_migration/progress.md"
         }
       },
       {
@@ -152,7 +152,7 @@
           "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
           "corpus": "omega_codex",
           "converted_to_md": false,
-          "repo_path": "dag/derivations/cw_migration/PROGRESS.md"
+          "repo_path": "dag/derivations/cw_migration/progress.md"
         }
       },
       {
@@ -167,7 +167,7 @@
           "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
           "corpus": "omega_codex",
           "converted_to_md": false,
-          "repo_path": "atlas/atlas_claim_ledger.md"
+          "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md"
         }
       },
       {
@@ -197,7 +197,7 @@
           "git_sha": "591be97e7832fdd69ca10eff9d95fe0559487361",
           "corpus": "omega_codex",
           "converted_to_md": false,
-          "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/01_substantiated/protected_subgroup_verification.md"
+          "repo_path": "atlas/ANA-004-WDP/docs/01_substantiated/protected_subgroup_verification.md"
         }
       }
     ]
@@ -224,7 +224,7 @@
           "store_id": null,
           "score": 0.3239,
           "attributes": {
-            "repo_path": "dag/derivations/cw_migration/PROGRESS.md",
+            "repo_path": "dag/derivations/cw_migration/progress.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "dag_derivations",
@@ -232,7 +232,7 @@
             "sha256": "febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/PROGRESS.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/progress.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
         },
         {
           "result_index": 1,
@@ -258,7 +258,7 @@
           "store_id": null,
           "score": 0.3021,
           "attributes": {
-            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/01_substantiated/complex_tensor_balancing.md",
+            "repo_path": "atlas/ANA-004-WDP/docs/01_substantiated/complex_tensor_balancing.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -283,7 +283,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "communication, and measured improvement | outcome channels carried by DER-10532; attention prose owed at OWE-8018; library copy at atlas/archive/100_cognitive_warfare/170_documents/cognition_evidence_curriculum/Textbook-05-Cognitive-Optimization-Attention-and-Flow.md |\n| atlas/archive/documents/README.md | 417e9e1ff0583a4da0c8f02ea980e96f9d67ee676f4fac21bdaa075fd34a7bbc | dc410a617830d6ed2fe45be03"
+          "text_preview": "communication, and measured improvement | outcome channels carried by DER-10532; attention prose owed at OWE-8018; library copy at experiments/002_cognitive_warfare_and_asi/documentation/campaign_design_source_material/textbook-05-cognitive-optimization-attention-and-flow.md |\n| atlas/archive/documents/README.md | 417e9e1ff0583a4da0c8f02ea980e96f9d67ee676f4fac21bdaa075fd34a7bbc | dc410a617830d6ed2fe45be03"
         },
         {
           "result_index": 4,
@@ -394,7 +394,7 @@
           "store_id": null,
           "score": 0.2645,
           "attributes": {
-            "repo_path": "atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/residual_error_budget/claim.md",
+            "repo_path": "atlas/ANA-008-PROJ-OBS/000_projection_obstruction/docs/residual_error_budget/claim.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -402,7 +402,7 @@
             "sha256": "6e8d38581ea1ebc96b2d81123ae9f357082b1ba1cb171958d5ffbf579d7c7db6",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/060_projection_obstruction/010_projection_obstruction/docs/residual_error_budget/claim.md` | **SHA-256:** `6e8d38581ea1ebc96b2d81123ae9f357082b1ba1cb171958d5ffbf579d7c7db6`\n\n# Residual uncertainty and correction budgets\n\nThe manuscript derives conditional analytic consequences of supplied physic"
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/ANA-008-PROJ-OBS/000_projection_obstruction/docs/residual_error_budget/claim.md` | **SHA-256:** `6e8d38581ea1ebc96b2d81123ae9f357082b1ba1cb171958d5ffbf579d7c7db6`\n\n# Residual uncertainty and correction budgets\n\nThe manuscript derives conditional analytic consequences of supplied physic"
         },
         {
           "result_index": 11,
@@ -477,7 +477,7 @@
           "store_id": null,
           "score": 0.2906,
           "attributes": {
-            "repo_path": "atlas/archive/040_lggr/papers/050_lggr_v_local_green_global_red/lggr_v_local_green_global_red.md",
+            "repo_path": "atlas/ANA-094-LGGR-V/lggr_v_local_green_global_red.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -511,7 +511,7 @@
           "store_id": null,
           "score": 0.2822,
           "attributes": {
-            "repo_path": "dag/derivations/cw_migration/PROGRESS.md",
+            "repo_path": "dag/derivations/cw_migration/progress.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "dag_derivations",
@@ -519,7 +519,7 @@
             "sha256": "febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/PROGRESS.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/progress.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
         },
         {
           "result_index": 5,
@@ -638,7 +638,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "communication, and measured improvement | outcome channels carried by DER-10532; attention prose owed at OWE-8018; library copy at atlas/archive/100_cognitive_warfare/170_documents/cognition_evidence_curriculum/Textbook-05-Cognitive-Optimization-Attention-and-Flow.md |\n| atlas/archive/documents/README.md | 417e9e1ff0583a4da0c8f02ea980e96f9d67ee676f4fac21bdaa075fd34a7bbc | dc410a617830d6ed2fe45be03"
+          "text_preview": "communication, and measured improvement | outcome channels carried by DER-10532; attention prose owed at OWE-8018; library copy at experiments/002_cognitive_warfare_and_asi/documentation/campaign_design_source_material/textbook-05-cognitive-optimization-attention-and-flow.md |\n| atlas/archive/documents/README.md | 417e9e1ff0583a4da0c8f02ea980e96f9d67ee676f4fac21bdaa075fd34a7bbc | dc410a617830d6ed2fe45be03"
         }
       ]
     },
@@ -878,7 +878,7 @@
           "store_id": null,
           "score": 0.3036,
           "attributes": {
-            "repo_path": "dag/derivations/cw_migration/PROGRESS.md",
+            "repo_path": "dag/derivations/cw_migration/progress.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "dag_derivations",
@@ -886,7 +886,7 @@
             "sha256": "febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/PROGRESS.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/progress.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
         },
         {
           "result_index": 1,
@@ -920,7 +920,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "communication, and measured improvement | outcome channels carried by DER-10532; attention prose owed at OWE-8018; library copy at atlas/archive/100_cognitive_warfare/170_documents/cognition_evidence_curriculum/Textbook-05-Cognitive-Optimization-Attention-and-Flow.md |\n| atlas/archive/documents/README.md | 417e9e1ff0583a4da0c8f02ea980e96f9d67ee676f4fac21bdaa075fd34a7bbc | dc410a617830d6ed2fe45be03"
+          "text_preview": "communication, and measured improvement | outcome channels carried by DER-10532; attention prose owed at OWE-8018; library copy at experiments/002_cognitive_warfare_and_asi/documentation/campaign_design_source_material/textbook-05-cognitive-optimization-attention-and-flow.md |\n| atlas/archive/documents/README.md | 417e9e1ff0583a4da0c8f02ea980e96f9d67ee676f4fac21bdaa075fd34a7bbc | dc410a617830d6ed2fe45be03"
         },
         {
           "result_index": 3,
@@ -963,7 +963,7 @@
           "store_id": null,
           "score": 0.2626,
           "attributes": {
-            "repo_path": "atlas/atlas_change_log.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_change_log.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -971,7 +971,7 @@
             "sha256": "7bdb59731d0409b3c27e2ac7c597f69143cf5de53972c7bdf41e372fbebdc7fc",
             "orig_ext": ".md"
           },
-          "text_preview": "[Derivation](../dag/derivations/cw_migration/der_10549_probabilistic_gluing.md).\r\n\r\nAdded the triangle census, the losing-mass prices, the separator packing numerals, and the archived ray table. Pivot limits, named error enumerations, the canonical empty-word choice, and amplitude-normalization prose stay owed. The three-window obstruction remains at DER-52.\r\n\r\n## Deficiency LP and bounded loss\r\n\r"
+          "text_preview": "[Derivation](der_10549_probabilistic_gluing.md).\r\n\r\nAdded the triangle census, the losing-mass prices, the separator packing numerals, and the archived ray table. Pivot limits, named error enumerations, the canonical empty-word choice, and amplitude-normalization prose stay owed. The three-window obstruction remains at DER-52.\r\n\r\n## Deficiency LP and bounded loss\r\n\r"
         },
         {
           "result_index": 6,
@@ -1022,7 +1022,7 @@
             "sha256": "feaa38b3234580d2f17cb5858f4e73e8e6a989c9007d4c0c3c7a60eb8e18ce0f",
             "orig_ext": ".md"
           },
-          "text_preview": "library copy at atlas/archive/100_cognitive_warfare/170_documents/cognition_evidence_curriculum/Textbook-00-Index-and-Curriculum.md |\n| atlas/archive/documents/cognition_evidence_curriculum/Textbook-01-Foundations-of-4E-and-5E-Cognition.md | 7205a007e63c36358dbd53ea53183f6593aedb2865526570b9795fb9bb7cd3b5 | b572a21acc9503204cb6e981793e5c0f58885d03 | 2026-11-16 | Chapter 01: Cognition and explicit "
+          "text_preview": "library copy at experiments/002_cognitive_warfare_and_asi/documentation/campaign_design_source_material/textbook-00-index-and-curriculum.md |\n| atlas/archive/documents/cognition_evidence_curriculum/Textbook-01-Foundations-of-4E-and-5E-Cognition.md | 7205a007e63c36358dbd53ea53183f6593aedb2865526570b9795fb9bb7cd3b5 | b572a21acc9503204cb6e981793e5c0f58885d03 | 2026-11-16 | Chapter 01: Cognition and explicit "
         },
         {
           "result_index": 9,
@@ -1065,7 +1065,7 @@
           "store_id": null,
           "score": 0.2485,
           "attributes": {
-            "repo_path": "atlas/atlas.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -1114,7 +1114,7 @@
           "store_id": null,
           "score": 0.3297,
           "attributes": {
-            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
+            "repo_path": "atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -1267,7 +1267,7 @@
           "store_id": null,
           "score": 0.2699,
           "attributes": {
-            "repo_path": "dag/derivations/cw_migration/PROGRESS.md",
+            "repo_path": "dag/derivations/cw_migration/progress.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "dag_derivations",
@@ -1275,7 +1275,7 @@
             "sha256": "febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/PROGRESS.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/progress.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
         },
         {
           "result_index": 11,
@@ -1314,7 +1314,7 @@
           "store_id": null,
           "score": 0.199,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -1331,7 +1331,7 @@
           "store_id": null,
           "score": 0.1691,
           "attributes": {
-            "repo_path": "atlas/atlas_claim_ledger.md",
+            "repo_path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas",
@@ -1348,7 +1348,7 @@
           "store_id": null,
           "score": 0.2648,
           "attributes": {
-            "repo_path": "dag/derivations/cw_migration/PROGRESS.md",
+            "repo_path": "dag/derivations/cw_migration/progress.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "dag_derivations",
@@ -1356,7 +1356,7 @@
             "sha256": "febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/PROGRESS.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/cw_migration/progress.md` | **SHA-256:** `febc7f5f54734fd35c2dd272360062e12cedd8acdd2b50b8cdf76500c71256d1`\n\n# Cognitive warfare migration progress\n\nM01 to M15 are done (rewritten as DAG nodes). M16 to M35 were bulk-copied on 2026-11-17: the files are in omega_codex byte for byte (Lean ported "
         },
         {
           "result_index": 3,
@@ -1365,7 +1365,7 @@
           "store_id": null,
           "score": 0.2635,
           "attributes": {
-            "repo_path": "atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/docs/descriptions.md",
+            "repo_path": "atlas/ANA-006-COGOPS/001_contextual_prediction_and_self_certification/docs/descriptions.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -1373,7 +1373,7 @@
             "sha256": "74a72edecb22cb8c1d0a6658e64e14c6e97595bc48ae795d899dd70f6f470988",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/docs/descriptions.md` | **SHA-256:** `74a72edecb22cb8c1d0a6658e64e14c6e97595bc48ae795d899dd70f6f470988`\n\n# Contextual Prediction and Self-Certification\n\nVersion 1.8.3, 2026-10-23.\n\nFinite contextuality duality and exact-ratio"
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/ANA-006-COGOPS/001_contextual_prediction_and_self_certification/docs/descriptions.md` | **SHA-256:** `74a72edecb22cb8c1d0a6658e64e14c6e97595bc48ae795d899dd70f6f470988`\n\n# Contextual Prediction and Self-Certification\n\nVersion 1.8.3, 2026-10-23.\n\nFinite contextuality duality and exact-ratio"
         },
         {
           "result_index": 4,
@@ -1382,7 +1382,7 @@
           "store_id": null,
           "score": 0.263,
           "attributes": {
-            "repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/code/derivation_controls/prod_kernel/derivation.md",
+            "repo_path": "atlas/ANA-004-WDP/code/derivation_controls/prod_kernel/derivation.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -1390,7 +1390,7 @@
             "sha256": "42b95cc0ed968415cdbf173e61e21ebfd3b4e6933ecacb7cea19f1738991dee6",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/code/derivation_controls/prod_kernel/derivation.md` | **SHA-256:** `42b95cc0ed968415cdbf173e61e21ebfd3b4e6933ecacb7cea19f1738991dee6`\n\n# PROD-KERNEL\n\n## Target\nImplement the canonical **Proof-Carrying Reasoning Kernel** (`PROD-KE"
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/ANA-004-WDP/code/derivation_controls/prod_kernel/derivation.md` | **SHA-256:** `42b95cc0ed968415cdbf173e61e21ebfd3b4e6933ecacb7cea19f1738991dee6`\n\n# PROD-KERNEL\n\n## Target\nImplement the canonical **Proof-Carrying Reasoning Kernel** (`PROD-KE"
         },
         {
           "result_index": 5,
@@ -1450,7 +1450,7 @@
           "store_id": null,
           "score": 0.2352,
           "attributes": {
-            "repo_path": "atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/docs/numerical_verification.md",
+            "repo_path": "atlas/ANA-006-COGOPS/001_contextual_prediction_and_self_certification/docs/numerical_verification.md",
             "converted_to_md": false,
             "corpus": "omega_codex",
             "section": "atlas_archive",
@@ -1458,7 +1458,7 @@
             "sha256": "b4c11c42658de15fbc0aad9454d229a603deba0a459be58b2bff322712cce832",
             "orig_ext": ".md"
           },
-          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/docs/numerical_verification.md` | **SHA-256:** `b4c11c42658de15fbc0aad9454d229a603deba0a459be58b2bff322712cce832`\n\n# Numerical repair and completed Rust verification\n\nThe repaired quantum library passes all 712 tests in relea"
+          "text_preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `atlas/ANA-006-COGOPS/001_contextual_prediction_and_self_certification/docs/numerical_verification.md` | **SHA-256:** `b4c11c42658de15fbc0aad9454d229a603deba0a459be58b2bff322712cce832`\n\n# Numerical repair and completed Rust verification\n\nThe repaired quantum library passes all 712 tests in relea"
         },
         {
           "result_index": 9,

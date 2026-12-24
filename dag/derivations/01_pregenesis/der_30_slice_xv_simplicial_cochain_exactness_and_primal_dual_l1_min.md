@@ -34,7 +34,7 @@ lean_theorems:
   - "d1SignedCycInt_residual_invariant"
   - "triangle_l1_weak_duality_bound"
   - "triangle_l1_strong_duality_attained"
-rust_oracle: "code/rust/src/wdp/obstruction.rs"
+rust_oracle: "code/rust/wdp/obstruction.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -53,7 +53,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Counterexamples / Excluded Scope** Any 1-cochain with `d1 h ≠ 0` (such as `(1, 0, 0)` or `(1, 1, 1)` on `Delta^2`) fails `h in im(d0)` and leaves residual L1 norm at least `|d1 h| > 0` under every `C^0` gauge `c`. Extension beyond `Delta^2` and `Delta^3` to general weighted cellular complexes requires separate `03_finite_obstruction` / `OWE-10` terms.
 
-- **Lean / Rust / Receipt Pointers** [LocalGlobalObstruction Lean](../../../fm/lean/Math/Algebra/LocalGlobalObstruction.lean) · [Lean receipt](evidence/lean_receipts/local_global_obstruction_verification.json) · [Rust obstruction module](../../../code/rust/wdp/obstruction.rs) · [Rust question-preserving encoding tests](../../../code/rust/wdp/tests/test_question_preserving_encoding.rs) · [Rust WDP chapter tests](../../../code/rust/tests/port/wdp/chapters.rs)
+- **Lean / Rust / Receipt Pointers** [LocalGlobalObstruction Lean](../../../fm/lean/Math/Algebra/LocalGlobalObstruction.lean) · [Lean receipt](evidence_lean_receipts_local_global_obstruction_verification.json) · [Rust obstruction module](../../../code/rust/wdp/obstruction.rs) · [Rust question-preserving encoding tests](../../../code/rust/wdp/tests/test_question_preserving_encoding.rs) · [Rust WDP chapter tests](../../../code/rust/tests/port/wdp/chapters.rs)
 
 countermodel: Any 1-cochain `h` on `Delta^2` with `d1 h != 0` (such as vortex `(1, 1, 1)` with `d1 h = 3`) satisfies `||h - d0 c||_1 >= |d1 h| > 0` for every 0-cochain `c in C^0` (`triangle_l1_weak_duality_bound`), and unanchored `C^0` gauges alone fail shift-sensitive tasks (`test_question_preserving_encoding.rs`).
 
@@ -87,7 +87,7 @@ Establish and check the invariant declarations in `LocalGlobalObstruction` (`fm/
 ### 2.1 Lean 4 Module
 - **Module**: `LocalGlobalObstruction`
 - **Source File**: `fm/lean/Math/Algebra/LocalGlobalObstruction.lean`
-- **Verification Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/local_global_obstruction_verification.json`
+- **Verification Receipt**: `dag/derivations/01_pregenesis/evidence_lean_receipts_local_global_obstruction_verification.json`
 
 ### 2.2 Primary Declarations & Theorems
 - `triangle_f2_exact_iff`
@@ -106,7 +106,7 @@ All declarations in `LocalGlobalObstruction` are compiled under Lean 4.33.0 core
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/obstruction.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).
@@ -119,7 +119,7 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `LocalGlobalObstruction` for which the target invariant fails in `code/python/src/wdp/obstruction.py`, or by a receipt hash mismatch in `dag/derivations/01_pregenesis/evidence/lean_receipts/local_global_obstruction_verification.json`.
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `LocalGlobalObstruction` for which the target invariant fails in `code/python/src/wdp/obstruction.py`, or by a receipt hash mismatch in `dag/derivations/01_pregenesis/evidence_lean_receipts_local_global_obstruction_verification.json`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.

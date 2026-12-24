@@ -1,0 +1,785 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Catalog",
+  "description": "------------------------------ Root catalog ------------------------------",
+  "type": "object",
+  "required": [
+    "anti_morphisms",
+    "catalog_version",
+    "motif_clusters",
+    "observations",
+    "operator_registry",
+    "updated_at"
+  ],
+  "properties": {
+    "anti_morphisms": {
+      "description": "Admitted/normalized anti-morphism classes, grouped by domain if desired at the app layer.",
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/AntiMorphismClass"
+      }
+    },
+    "catalog_version": {
+      "type": "string"
+    },
+    "motif_clusters": {
+      "description": "Aggregated recurring motifs.",
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/MotifCluster"
+      }
+    },
+    "observations": {
+      "description": "Raw evidence. In production this should usually live in separate storage.",
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/FailureObservation"
+      }
+    },
+    "operator_registry": {
+      "description": "Runtime-admissible operators and candidates.",
+      "type": "array",
+      "items": {
+        "$ref": "#/definitions/OperatorRegistryEntry"
+      }
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "definitions": {
+    "AdmissionBasis": {
+      "type": "object",
+      "required": [
+        "answer_preservation_pass_rate",
+        "minimum_recurrence_met",
+        "phi_non_increasing_pass_rate",
+        "times_validated"
+      ],
+      "properties": {
+        "answer_preservation_pass_rate": {
+          "type": "number",
+          "format": "double"
+        },
+        "minimum_recurrence_met": {
+          "type": "boolean"
+        },
+        "phi_non_increasing_pass_rate": {
+          "type": "number",
+          "format": "double"
+        },
+        "times_validated": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        }
+      }
+    },
+    "AntiMorphismClass": {
+      "description": "------------------------------ anti_morphism_class Normalized defect class ------------------------------",
+      "type": "object",
+      "required": [
+        "anti_morphism_id",
+        "candidate_operator_ids",
+        "created_at",
+        "description",
+        "display_name",
+        "distinct_runs",
+        "distinct_traces",
+        "domain",
+        "dominant_failure_modes",
+        "evidence_observation_ids",
+        "evidence_strength",
+        "failure_class",
+        "failure_code",
+        "first_seen_at",
+        "last_seen_at",
+        "minimum_recurrence_required",
+        "operatorizability",
+        "pharmacy_status",
+        "recognition_rule",
+        "record_type",
+        "runtime_action",
+        "score",
+        "severity_summary",
+        "source_systems",
+        "subdomain",
+        "times_seen",
+        "topology_signatures",
+        "updated_at"
+      ],
+      "properties": {
+        "anti_morphism_id": {
+          "type": "string"
+        },
+        "candidate_operator_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "description": {
+          "type": "string"
+        },
+        "display_name": {
+          "type": "string"
+        },
+        "distinct_runs": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "distinct_traces": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "domain": {
+          "$ref": "#/definitions/Domain"
+        },
+        "dominant_failure_modes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "evidence_observation_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "evidence_strength": {
+          "$ref": "#/definitions/EvidenceStrength"
+        },
+        "failure_class": {
+          "type": "string"
+        },
+        "failure_code": {
+          "type": "string"
+        },
+        "first_seen_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "last_seen_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "minimum_recurrence_required": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "operatorizability": {
+          "$ref": "#/definitions/Operatorizability"
+        },
+        "pharmacy_status": {
+          "$ref": "#/definitions/PharmacyStatus"
+        },
+        "recognition_rule": {
+          "$ref": "#/definitions/RecognitionRule"
+        },
+        "record_type": {
+          "$ref": "#/definitions/RecordType"
+        },
+        "runtime_action": {
+          "$ref": "#/definitions/RuntimeAction"
+        },
+        "score": {
+          "type": "number",
+          "format": "double"
+        },
+        "severity_summary": {
+          "$ref": "#/definitions/SeveritySummary"
+        },
+        "source_systems": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/SourceSystem"
+          }
+        },
+        "subdomain": {
+          "type": "string"
+        },
+        "times_seen": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "topology_signatures": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "ConstraintRule": {
+      "type": "object",
+      "required": [
+        "created_at",
+        "source_system",
+        "text"
+      ],
+      "properties": {
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "source_system": {
+          "$ref": "#/definitions/SourceSystem"
+        },
+        "text": {
+          "type": "string"
+        }
+      }
+    },
+    "Domain": {
+      "type": "string",
+      "enum": [
+        "semantic",
+        "structural",
+        "formal",
+        "computational",
+        "policy",
+        "topological"
+      ]
+    },
+    "EvidenceStrength": {
+      "type": "string",
+      "enum": [
+        "weak",
+        "threshold_met",
+        "strong",
+        "admitted_threshold_met"
+      ]
+    },
+    "FailureObservation": {
+      "description": "------------------------------ failure_observation Raw evidence ------------------------------",
+      "type": "object",
+      "required": [
+        "confidence",
+        "created_at",
+        "domain",
+        "failure_class",
+        "failure_code",
+        "failure_modes",
+        "observation_id",
+        "record_type",
+        "severity",
+        "source_system",
+        "subdomain",
+        "verdict"
+      ],
+      "properties": {
+        "confidence": {
+          "type": "number",
+          "format": "double"
+        },
+        "constraint": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/ConstraintRule"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "domain": {
+          "$ref": "#/definitions/Domain"
+        },
+        "failure_class": {
+          "type": "string"
+        },
+        "failure_code": {
+          "type": "string"
+        },
+        "failure_modes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "fingerprint": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "label_excerpt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "node_failures": {
+          "description": "node_id -> node failure",
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": {
+            "$ref": "#/definitions/NodeFailure"
+          }
+        },
+        "node_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "observation_id": {
+          "type": "string"
+        },
+        "record_type": {
+          "$ref": "#/definitions/RecordType"
+        },
+        "run_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "severity": {
+          "type": "integer",
+          "format": "uint8",
+          "minimum": 0.0
+        },
+        "source_system": {
+          "$ref": "#/definitions/SourceSystem"
+        },
+        "subdomain": {
+          "type": "string"
+        },
+        "topology": {
+          "anyOf": [
+            {
+              "$ref": "#/definitions/TopologyStats"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "total_failures": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "total_nodes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "verdict": {
+          "$ref": "#/definitions/Verdict"
+        }
+      }
+    },
+    "MotifCluster": {
+      "description": "------------------------------ motif_cluster Aggregated recurrence ------------------------------",
+      "type": "object",
+      "required": [
+        "avg_severity",
+        "display_name",
+        "distinct_runs",
+        "distinct_traces",
+        "domain",
+        "example_node_labels",
+        "example_observation_ids",
+        "failure_class",
+        "failure_code",
+        "failure_mode_distribution",
+        "first_seen_at",
+        "graph_topology",
+        "last_seen_at",
+        "max_severity",
+        "motif_id",
+        "record_type",
+        "source_systems",
+        "status",
+        "subdomain",
+        "times_seen",
+        "topology_signature"
+      ],
+      "properties": {
+        "avg_purity": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "format": "double"
+        },
+        "avg_severity": {
+          "type": "number",
+          "format": "double"
+        },
+        "display_name": {
+          "type": "string"
+        },
+        "distinct_runs": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "distinct_traces": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "domain": {
+          "$ref": "#/definitions/Domain"
+        },
+        "dominant_failure_mode": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "example_node_labels": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "example_observation_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "failure_class": {
+          "type": "string"
+        },
+        "failure_code": {
+          "type": "string"
+        },
+        "failure_mode_distribution": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "integer",
+            "format": "uint32",
+            "minimum": 0.0
+          }
+        },
+        "first_seen_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "graph_topology": {
+          "type": "string"
+        },
+        "last_seen_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "max_severity": {
+          "type": "integer",
+          "format": "uint8",
+          "minimum": 0.0
+        },
+        "motif_id": {
+          "type": "string"
+        },
+        "record_type": {
+          "$ref": "#/definitions/RecordType"
+        },
+        "source_systems": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/SourceSystem"
+          }
+        },
+        "status": {
+          "$ref": "#/definitions/Status"
+        },
+        "subdomain": {
+          "type": "string"
+        },
+        "times_seen": {
+          "type": "integer",
+          "format": "uint32",
+          "minimum": 0.0
+        },
+        "topology_signature": {
+          "type": "string"
+        }
+      }
+    },
+    "NodeFailure": {
+      "type": "object",
+      "required": [
+        "failure_modes",
+        "label_excerpt"
+      ],
+      "properties": {
+        "begemot_origin": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "failure_modes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "label_excerpt": {
+          "type": "string"
+        }
+      }
+    },
+    "OperatorRegistryEntry": {
+      "description": "------------------------------ operator_registry_entry Deployable operator ------------------------------",
+      "type": "object",
+      "required": [
+        "admission_basis",
+        "created_at",
+        "deterministic",
+        "display_name",
+        "domain_scope",
+        "idempotent",
+        "operator_id",
+        "operator_type",
+        "pharmacy_status",
+        "postconditions",
+        "preconditions",
+        "record_type",
+        "runtime_admitted",
+        "targets_anti_morphism_ids"
+      ],
+      "properties": {
+        "admission_basis": {
+          "$ref": "#/definitions/AdmissionBasis"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "deterministic": {
+          "type": "boolean"
+        },
+        "display_name": {
+          "type": "string"
+        },
+        "domain_scope": {
+          "type": "array",
+          "items": {
+            "$ref": "#/definitions/Domain"
+          }
+        },
+        "idempotent": {
+          "type": "boolean"
+        },
+        "operator_id": {
+          "type": "string"
+        },
+        "operator_type": {
+          "$ref": "#/definitions/OperatorType"
+        },
+        "pharmacy_status": {
+          "$ref": "#/definitions/PharmacyStatus"
+        },
+        "postconditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "preconditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "record_type": {
+          "$ref": "#/definitions/RecordType"
+        },
+        "runtime_admitted": {
+          "type": "boolean"
+        },
+        "targets_anti_morphism_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "OperatorType": {
+      "type": "string",
+      "enum": [
+        "lambda",
+        "reducer",
+        "transform"
+      ]
+    },
+    "Operatorizability": {
+      "type": "string",
+      "enum": [
+        "repairable",
+        "diagnostic_only",
+        "offline_synthesis_only"
+      ]
+    },
+    "PharmacyStatus": {
+      "type": "string",
+      "enum": [
+        "observe_only",
+        "candidate",
+        "admitted",
+        "rejected",
+        "deprecated"
+      ]
+    },
+    "RecognitionRule": {
+      "type": "object",
+      "required": [
+        "kind",
+        "requires",
+        "version"
+      ],
+      "properties": {
+        "kind": {
+          "$ref": "#/definitions/RecognitionRuleKind"
+        },
+        "requires": {
+          "description": "Exact requirements to recognize this class.",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "version": {
+          "type": "string"
+        }
+      }
+    },
+    "RecognitionRuleKind": {
+      "type": "string",
+      "enum": [
+        "deterministic_local_rule",
+        "deterministic_classifier",
+        "structural_matcher",
+        "topology_signature_matcher"
+      ]
+    },
+    "RecordType": {
+      "description": "------------------------------ Common enums ------------------------------",
+      "type": "string",
+      "enum": [
+        "failure_observation",
+        "motif_cluster",
+        "anti_morphism_class",
+        "operator_registry_entry"
+      ]
+    },
+    "RuntimeAction": {
+      "type": "string",
+      "enum": [
+        "repair",
+        "block",
+        "compost",
+        "observe_only"
+      ]
+    },
+    "SeveritySummary": {
+      "description": "------------------------------ Shared structs ------------------------------",
+      "type": "object",
+      "required": [
+        "avg",
+        "max"
+      ],
+      "properties": {
+        "avg": {
+          "type": "number",
+          "format": "double"
+        },
+        "max": {
+          "type": "integer",
+          "format": "uint8",
+          "minimum": 0.0
+        }
+      }
+    },
+    "SourceSystem": {
+      "type": "string",
+      "enum": [
+        "run_failure_analysis",
+        "motif_mining_auto_synthesis",
+        "motif_mining_structural_synthesis",
+        "manual_curation",
+        "runtime_telemetry",
+        "offline_evaluation"
+      ]
+    },
+    "Status": {
+      "type": "string",
+      "enum": [
+        "observed",
+        "candidate",
+        "stable",
+        "rejected"
+      ]
+    },
+    "TopologyStats": {
+      "type": "object",
+      "required": [
+        "graph_topology",
+        "topology_signature"
+      ],
+      "properties": {
+        "avg_purity": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "format": "double"
+        },
+        "graph_topology": {
+          "type": "string"
+        },
+        "topology_signature": {
+          "type": "string"
+        }
+      }
+    },
+    "Verdict": {
+      "type": "string",
+      "enum": [
+        "accepted",
+        "rejected",
+        "composted",
+        "unknown"
+      ]
+    }
+  }
+}

@@ -53,11 +53,11 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/MathematicalPhysics/WittenPairing.lean`
 
-- file: [fm/lean/Math/MathematicalPhysics/WittenPairing.lean](../../../../../../lean4/WittenPairing.lean)
+- file: [fm/lean/Math/MathematicalPhysics/WittenPairing.lean](../../../../../../../../fm/lean/Math/MathematicalPhysics/WittenPairing.lean)
 - sha256 (`bytes`): `8aecc85288c5e6f0822b0d7c6afbf2c4f796b380868005dc362a2ef8ee7e9d7d`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_fsp-witten-index-invariance_lean_replay.json (WittenPairing), receipt dag/derivations/evidence/lean_receipts/pr_376_round2_replay.json (WittenPairing), record TFQ-1206
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-witten-index-invariance_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_fsp-witten-index-invariance_lean_replay.json) (module `WittenPairing`): recorded sha256 `8aecc85288c5e6f0822b0d7c6afbf2c4f796b380868005dc362a2ef8ee7e9d7d` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-witten-index-invariance_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_fsp-witten-index-invariance_lean_replay.json) (module `WittenPairing`): recorded sha256 `8aecc85288c5e6f0822b0d7c6afbf2c4f796b380868005dc362a2ef8ee7e9d7d` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
   - receipt [dag/derivations/evidence/lean_receipts/pr_376_round2_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/pr_376_round2_replay.json) (module `WittenPairing`): recorded sha256 `8aecc85288c5e6f0822b0d7c6afbf2c4f796b380868005dc362a2ef8ee7e9d7d` matches the current file; exit code 0; Lean 4.35.0; Mathlib `-`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build WittenPairing`
 
@@ -88,7 +88,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1206_fsp_witten_index_invariance.md`
 
-- file: [dag/derivations/26_fsp/tfq_1206_fsp_witten_index_invariance.md](../../../../../../dag/derivations/26_fsp/tfq_1206_fsp_witten_index_invariance.md)
+- file: [dag/derivations/26_fsp/tfq_1206_fsp_witten_index_invariance.md](../../../../../../26_fsp/tfq_1206_fsp_witten_index_invariance.md)
 - sha256 (`lf-normalised`): `abbe91a7b4a0e47781f0203e6d71f3f8bdcd642f0bfbaa0124df90cf8099f21a`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1206
@@ -96,7 +96,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/evidence/lean_receipts/campaign_fsp-witten-index-invariance_lean_replay.json`
 
-- file: [dag/derivations/evidence/lean_receipts/campaign_fsp-witten-index-invariance_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_fsp-witten-index-invariance_lean_replay.json)
+- file: [dag/derivations/evidence/lean_receipts/campaign_fsp-witten-index-invariance_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_fsp-witten-index-invariance_lean_replay.json)
 - sha256 (`lf-normalised`): `a18f4e7c32191e37dff194780fdf991cb7c94a92c7c91eaee8bea38964854fec`
 - cited in: node.source
 - counts toward the grade: yes

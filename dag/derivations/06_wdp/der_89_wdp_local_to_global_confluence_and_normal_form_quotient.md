@@ -34,7 +34,7 @@ lean_theorems:
   - "kleene_not_confluent"
   - "kleene_not_terminating"
   - "termination_hypothesis_needed"
-rust_oracle: "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+rust_oracle: "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
 test_tiers:
   unit: null
   integration: "code/rust/checks/checks_g02/tests/test_lean_receipts.rs"
@@ -50,7 +50,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 **Reading for presentations.** Take the states of a declared step relation as presentations, and call two presentations the same when the equivalence closure `Eqv` of the step relates them. This node states that, for a confluent step relation, sameness is decided by comparing normal forms: if `x` reaches a normal form `n_x` and `y` reaches a normal form `n_y`, then `Eqv Step x y` holds exactly when `n_x = n_y`. The price is stated as hypotheses. Confluence is supplied, or it is obtained from termination and local confluence by the Newman lemma, and those two are supplied in turn. The two reachable normal forms are inputs as well: the module does not state that every state of a terminating relation has a normal form, gives no procedure or step count for reaching one, and states no decision procedure for the final equality on the carrier. The Fin 4 fixture is locally confluent, not confluent and not terminating, so on the Newman route the termination hypothesis cannot be dropped.
 
 ### 1.1 Context & Scope
-This derivation manuscript records the formal statement, the Lean 4.33.0 correspondence, the executable checks and the falsification boundary for node `DER-89` (`WDP-LOCAL-TO-GLOBAL-CONFLUENCE-AND-NORMAL-FORM-QUOTIENT`), stage `06_wdp`, DAG layer `3_POST_SEAL_SEPARATION_AND_RETENTION`, bucket `DERIVED`, status detail `LEAN4_AND_PYTHON_VERIFIED`. It belongs to rung 5 (Presentation) of `docs/codex_spine.md`. The module is carrier-free: every statement is over an arbitrary declared relation `Step : C → C → Prop` on an arbitrary type `C`. Nothing in it selects a rewrite system, a carrier or a step order.
+This derivation manuscript records the formal statement, the Lean 4.33.0 correspondence, the executable checks and the falsification boundary for node `DER-89` (`WDP-LOCAL-TO-GLOBAL-CONFLUENCE-AND-NORMAL-FORM-QUOTIENT`), stage `06_wdp`, DAG layer `3_POST_SEAL_SEPARATION_AND_RETENTION`, bucket `DERIVED`, status detail `LEAN4_AND_PYTHON_VERIFIED`. It belongs to rung 5 (Presentation) of `../08_spine/codex_spine.md`. The module is carrier-free: every statement is over an arbitrary declared relation `Step : C → C → Prop` on an arbitrary type `C`. Nothing in it selects a rewrite system, a carrier or a step order.
 
 ### 1.2 Formal Mathematical Statement
 The node statement, as recorded in `dag/derivation_dag.json`:
@@ -63,7 +63,7 @@ The node statement, as recorded in `dag/derivation_dag.json`:
 - **Carrier Domain**: An arbitrary type `C : Type u` with an arbitrary relation `Step`; the negative fixture lives on `Fin 4` with the decidable relation `kleeneStep` (0 ↔ 1, 0 → 2, 1 → 3).
 
 ### 1.4 Governing Obligation
-Keep the 17 theorems of `WitnessedDifference.LocalToGlobalConfluence` (`fm/lean/LocalToGlobalConfluence.lean`) checked by `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` against the receipt `dag/derivations/06_wdp/evidence/lean_receipts/wdp_local_to_global_confluence_verification.json`, with every axiom dependency inside the receipt's allowed set (`propext`), no `sorry` and no `Classical.choice`.
+Keep the 17 theorems of `WitnessedDifference.LocalToGlobalConfluence` (`fm/lean/LocalToGlobalConfluence.lean`) checked by `code/rust/checks/checks_g02/bin/check_primitive_difference.rs` against the receipt `dag/derivations/06_wdp/evidence/lean_receipts/wdp_local_to_global_confluence_verification.json`, with every axiom dependency inside the receipt's allowed set (`propext`), no `sorry` and no `Classical.choice`.
 
 ### 1.5 Claim Hygiene Scope
 - **Kind of claim**: Formal distinction, as named in the Lean header. It is not a structural obstruction beyond the Fin 4 countermodel, not an operational specification of any rewriting procedure, and not a performed witnessing.
@@ -125,7 +125,7 @@ The receipt `dag/derivations/06_wdp/evidence/lean_receipts/wdp_local_to_global_c
 ## §3. Computational Complexity / Mechanics
 
 ### 3.1 Implementation
-- **Primary Rust Oracle / Check Program**: `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` (builds the scoped Lean module and takes the census of each theorem's axiom dependencies; it is the first entry of this node's `python_checks`)
+- **Primary Rust Oracle / Check Program**: `code/rust/checks/checks_g02/bin/check_primitive_difference.rs` (builds the scoped Lean module and takes the census of each theorem's axiom dependencies; it is the first entry of this node's `python_checks`)
 - **Second registered check**: `code/rust/checks/checks_g10/tests/test_local_to_global_confluence_mutations.rs` (statement mutations of the Lean source that must fail to compile; gated by `OMEGA_TEST_LEAN_MUTATIONS=1`)
 - **Rust Kernel Workspace**: none bound to this node in the DAG record.
 - **Separate model of the mathematics**: the Rust kernels listed in the node's `artifacts.rust_modules` (finite checks only); the two checks above act on the Lean source.
@@ -149,7 +149,7 @@ The node would be falsified by a Lean core derivation of `False` from the stated
 
 ### 4.3 Test Suite Integration
 - **Unit Tier**: none bound to this node.
-- **Integration Tier**: `code/rust/checks/checks_g02/tests/test_lean_receipts.rs` (every registered receipt matches its Lean source hash and schema; this module is registered in `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs`).
+- **Integration Tier**: `code/rust/checks/checks_g02/tests/test_lean_receipts.rs` (every registered receipt matches its Lean source hash and schema; this module is registered in `code/rust/checks/checks_g02/bin/check_primitive_difference.rs`).
 - **End-to-End Tier**: none bound to this node.
 - **Mutation Tier**: `code/rust/checks/checks_g10/tests/test_local_to_global_confluence_mutations.rs`
 

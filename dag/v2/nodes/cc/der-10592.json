@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/Source/MinimumRSI.lean",
+      "file": "fm/lean/Aleph/0.1.6.1.0.SourceMinimumRSI.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.MinimumRSI",
       "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/minimum_rsi_verification.json",
@@ -42,7 +42,7 @@
     {
       "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/documentation/atlas_claim_ledger.md",
+      "path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -66,7 +66,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "In CognitiveWarfare.Source.MinimumRSI, 5 theorems check the following. A card is a list of tap and delete instructions, and program n is n taps followed by delete. Program n on any input returns the input with its first tap removed, at cost n + 1, so all programs give the same output. One step turns program n + 1 into program n at strictly lower cost, and program 0 is fixed by the step. The only axiom used is propext. The Rust port code/rust/src/cognitive_warfare/src/minimum_rsi.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/minimum_rsi.rs (1 test) passed on 2026-11-17. These crate tests are this node's Rust checks.",
+  "statement": "In CognitiveWarfare.Source.MinimumRSI, 5 theorems check the following. A card is a list of tap and delete instructions, and program n is n taps followed by delete. Program n on any input returns the input with its first tap removed, at cost n + 1, so all programs give the same output. One step turns program n + 1 into program n at strictly lower cost, and program 0 is fixed by the step. The only axiom used is propext. The Rust port code/rust/cognitive_warfare/minimum_rsi.rs is listed under rust_modules, and its crate tests code/rust/cognitive_warfare/tests/minimum_rsi.rs (1 test) passed on 2026-11-17. These crate tests are this node's Rust checks.",
   "statement_sha256": "f83b415784e0e5c50321b8923644444120772067b7c9cb45805aee0ddf119748",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [

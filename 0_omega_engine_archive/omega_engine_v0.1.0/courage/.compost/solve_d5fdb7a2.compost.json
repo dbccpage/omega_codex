@@ -1,0 +1,35 @@
+{
+  "original_file": "solve_d5fdb7a2.prompt",
+  "composted_at": "2026-03-07T04:54:30.673912+00:00",
+  "run_id": "d5fdb7a2-5023-4abd-a9e6-7ffbe2475d87",
+  "fingerprint": "f57f29ba4f4d1b90",
+  "failure_categories": [
+    "H^1 semantic detachment: The concept of a 'meron cluster' is never defined in terms of the configuration's structure; it is merely an opaque boolean flag (`has_meron`).",
+    "H^2 formal bound violation: The proof assumes the existence, completeness, and properties (weight-invariance, sign-inversion) of a pairwise cancellation mapping (`canonical_meron_map`) instead of constructing it and proving these properties emerge from a local update rule.",
+    "Begging the question: The entire logical structure is circular, as the code's successful execution depends entirely on being fed inputs that already satisfy the conclusion."
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0.1,
+    "quality": 0.2,
+    "reason": "The submission is not a proof; it is a tautology. It presents a simulation of the meron-cluster cancellation mechanism by operating on a pre-constructed dataset where all the conclusions are already encoded as input. The code does not derive any of the crucial properties required for the proof. Instead, it assumes them via oracular inputs: the `has_meron` flag is an asserted label, not a derived property, and the `canonical_meron_map` is the very cancellation mapping that the proof was supposed to construct and validate. The 'lemmas' merely verify that the handcrafted data conforms to the desired outcome, proving nothing about the underlying physics or mathematics. This is a catastrophic failure of logical closure, equivalent to 'proving' a theorem by asserting it is true.",
+    "failure_modes": [
+      "H^1 semantic detachment: The concept of a 'meron cluster' is never defined in terms of the configuration's structure; it is merely an opaque boolean flag (`has_meron`).",
+      "H^2 formal bound violation: The proof assumes the existence, completeness, and properties (weight-invariance, sign-inversion) of a pairwise cancellation mapping (`canonical_meron_map`) instead of constructing it and proving these properties emerge from a local update rule.",
+      "Begging the question: The entire logical structure is circular, as the code's successful execution depends entirely on being fed inputs that already satisfy the conclusion."
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Assertion",
+    "morphism_type": "MorphismType.Compute",
+    "entropy": 0.7069606842356787,
+    "coherence": 0.8899129544290835,
+    "decidability": 0.2930393157643213,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 1.0,
+    "entropy_bits": 0.0,
+    "l1_coherence": 0.0
+  }
+}

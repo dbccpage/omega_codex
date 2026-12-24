@@ -34,9 +34,9 @@ Cross-segment U(1) selector Layers 1-3 finite algebra (conjugation involution, s
 
 ### Lean 4 Theorems
 - `lean4/U1SelectorBoundary.lean::selector_not_free`
-- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm062_u1_selector_layers_and_ring_iso`
-- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_u1_selector_split_real_zero_divisors_and_cayley_unit_circle`
-- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm062_and_l1_u1_selector_frob_exclusions_and_gaussian_ring_injectivity`
+- `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm062_u1_selector_layers_and_ring_iso`
+- `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_u1_selector_split_real_zero_divisors_and_cayley_unit_circle`
+- `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.ds_qm062_and_l1_u1_selector_frob_exclusions_and_gaussian_ring_injectivity`
 - `fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step1`
 - `fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step2`
 - `fm/lean/Math/GroupTheory/L1U1SelectorOtherSegment.lean::L1U1SelectorOtherSegment.step3`

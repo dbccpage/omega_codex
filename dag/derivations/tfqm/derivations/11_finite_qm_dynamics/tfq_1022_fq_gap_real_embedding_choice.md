@@ -28,10 +28,10 @@ H060 2D pure-state Gram total positivity under every real embedding vs conductor
 
 ### Lean 4 Theorems
 - `lean4/EmbeddingRelativity.lean::pure_state_totally_positive_2d`
-- `fm/lean/FiniteQM.lean::galois_conjugate_negativity_vs_sos_total_positivity`
-- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_gap_stone_aliasing_and_real_embedding_conjugate`
-- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_gap_real_embedding_conductor5_mixed_witness_sign_flip`
-- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_embedding_relativity_and_entropy_baker_dichotomy_closure`
+- `fm/lean/Sciences/Physics/Quantum/FiniteQM.lean::galois_conjugate_negativity_vs_sos_total_positivity`
+- `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_gap_stone_aliasing_and_real_embedding_conjugate`
+- `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_gap_real_embedding_conductor5_mixed_witness_sign_flip`
+- `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_embedding_relativity_and_entropy_baker_dichotomy_closure`
 
 ### Rust Certifiers
 - `code/rust/src/qm/campaigns/embedding_relativity.rs::run_block_03_verification`
@@ -44,8 +44,8 @@ H060 2D pure-state Gram total positivity under every real embedding vs conductor
 - `atlas/archive/finite_quantum_mechanics/native/src/derivation_dag_witnesses.rs::verify_tranche21_pg_wdp_bridge_sector_weights_qm122_finish_embedding_and_baker_witness`
 
 ### Python Checks
-- `code/rust/src/finite_probability/dynamics_exact.rs::evaluate`
-- `code/rust/src/finite_probability/dynamics_exact.rs::dynamics_path`
+- `code/rust/math/finite_probability/dynamics_exact.rs::evaluate`
+- `code/rust/math/finite_probability/dynamics_exact.rs::dynamics_path`
 
 ---
 

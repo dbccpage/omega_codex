@@ -39,8 +39,8 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`fm/lean/Math/QuantumInfo/BornNormalization.lean`](../../../lean4/BornNormalization.lean)
-- [`fm/lean/Math/QuantumInfo/BornRedundancy.lean`](../../../lean4/BornRedundancy.lean)
+- [`fm/lean/Math/QuantumInfo/BornNormalization.lean`](../../../fm/lean/Math/QuantumInfo/BornNormalization.lean)
+- [`fm/lean/Math/QuantumInfo/BornRedundancy.lean`](../../../fm/lean/Math/QuantumInfo/BornRedundancy.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `absent: no local rust twin located for external:sha256:2367d7d43e194cf155298ace7054041ae444c67ab6cd71f51cc12cfacda6f3d4`

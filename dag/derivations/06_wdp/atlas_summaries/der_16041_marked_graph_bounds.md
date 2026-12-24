@@ -4,7 +4,7 @@ The Lean module `WitnessedDifference.MarkedGraphBounds` is unchanged. `within_bo
 
 `component_iso_extends`, `maximum_every_large_order`, and `graph_every_large_order` stay in Lean.
 
-The Rust census is `code/rust/src/spine/succession/marked_graph_bounds.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
+The Rust census is `code/rust/math/information_theory/succession/marked_graph_bounds.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
 
 - Task: read the triangle-tail charts. Comparison class: vertices 0 and 3, radii 0, 1, and 2, under the marked decision and both edge policies. Cost: \(b^{a-1}\) maps on each chart, 405 maps in all. The rows are \([\top,\bot,\bot]\), \([\top,\bot,\bot]\), and \([\top,\top,\bot]\). The induced charts split at radius one and the traversed charts split at radius two. Vertex 4 lies at distance three from 0, which is within \(5-1\). A radius above 2 is not a row.
 - Task: read the three-vertex path. Comparison class: the six ordered pairs and the entry at power two on the middle vertex. Cost: one squared gap per pair, plus that entry. The radicands are \([3,0,3,3,0,3]\). Four of them are 3. The census does not evaluate a square root. The middle return is 2. The ends meet at distance two, which is \(3-1\).

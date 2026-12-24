@@ -58,7 +58,7 @@ lean_theorems:
   - "stabilized_polyRelated_iff_rInfinity"
   - "minimal_runWord"
   - "minimal_deterministic_quotient_factorization"
-rust_oracle: "code/rust/src/spine/succession/finite_distinction.rs"
+rust_oracle: "code/rust/math/information_theory/succession/finite_distinction.rs"
 test_tiers:
   unit: "code/rust/tests/spine/succession.rs"
   integration: "code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs"
@@ -72,7 +72,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope
-This node traces WD2-T2 and WD2-T6 from the archived claim ledgers into the active finite-distinction module. The standalone deposit records finite evidence for T2 and withdraws T6 for that package. The bundled ledger records the stronger evidence edition. [Standalone ledger](../../../atlas/papers/001_witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/wd2_standalone/wd2_finite_distinction_carriers_and_history_escape_claim_ledger.md) · [Bundled ledger](../../../atlas/papers/001_witnessed_difference_programme/docs/01_substantiated/wd2_claim_ledger.md)
+This node traces WD2-T2 and WD2-T6 from the archived claim ledgers into the active finite-distinction module. The standalone deposit records finite evidence for T2 and withdraws T6 for that package. The bundled ledger records the stronger evidence edition. [Standalone ledger](../../../atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/wd2_standalone/wd2_finite_distinction_carriers_and_history_escape_claim_ledger.md) · [Bundled ledger](../../../atlas/ANA-004-WDP/docs/01_substantiated/wd2_claim_ledger.md)
 
 ### 1.2 Formal Mathematical Statement
 Wd2 formalizes finite-horizon relations and their word kernels, the no-escape equivalence, shortest separating words, endpoint-factored reports, and the greatest observation-preserving update congruence and minimal deterministic quotient. For WD2-T2, stabilization_horizon_le_card_sub_b0 establishes N ≤ cardS − b 0 for a supplied class-count sequence with strict growth before N and b N ≤ cardS. sharp_chain_general_witness exhibits a separating word of length m − 2 for m ≥ 2, and sharp_m5_bound checks selected five-state relations. Rust checks the first stable horizon on chains of sizes 2–9 and the count bound on sampled machines. Open in Lean are the class-count bridge for arbitrary finite machines and the exact first stable horizon of the sharp family. WD2-T6 is formalized by rInfinity_coarsest_congruence and minimal_deterministic_quotient_factorization.
@@ -140,7 +140,7 @@ The [Lean verification receipt](evidence/lean_receipts/wdp_finite_distinction_ve
 ## §3. Computational Complexity / Mechanics
 
 ### 3.1 Implementation
-[The Rust finite-distinction mirror](../../../code/rust/src/spine/succession/finite_distinction.rs) implements horizon refinement, separating words and a quotient of a finite Moore machine.
+[The Rust finite-distinction mirror](../../../code/rust/math/information_theory/succession/finite_distinction.rs) implements horizon refinement, separating words and a quotient of a finite Moore machine.
 
 ### 3.2 Algorithmic Complexity
 The horizon tests compare exact partitions at successive rounds and count the blocks. The sharp-chain census covers sizes 2 through 9. The tests use finite tables and words.

@@ -41,7 +41,7 @@ lean_theorems:
   - "unweighted_and_sumsq_do_not_determine_sector_weights"
   - "weighted_l1_unique_minimal_mass_concentration"
   - "l1_residual_sector_weights_unweighted_and_weighted_characterization"
-rust_oracle: "code/rust/src/wdp/chapters/ch22_synthesis_calculus.rs"
+rust_oracle: "code/rust/wdp/chapters/ch22_synthesis_calculus.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -111,7 +111,7 @@ All declarations in `WitnessedDifference.WdpBatch9` are compiled under Lean 4.33
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/chapters/ch22_synthesis_calculus.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).

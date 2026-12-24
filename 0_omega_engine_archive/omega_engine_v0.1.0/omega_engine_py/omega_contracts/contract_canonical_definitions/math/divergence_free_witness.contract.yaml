@@ -1,0 +1,79 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:divergence_free_witness:v0.1.0
+title: DivergenceFreeWitness Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: witness-record
+  symbol: delta(v) = 0
+  ascii_symbol: divergence_free_witness
+  notation: delta(v) = 0
+  domain:
+  - 'element: Element v in domain C^n'
+  - 'operator: Coboundary/divergence operator delta : C^n -> C^{n+1}'
+  - 'image: delta(v) (must be zero)'
+  - 'domain_space: C^n (the n-th cochain group)'
+  - 'codomain_space: C^{n+1} (the (n+1)-th cochain group)'
+  codomain:
+    description: A witness that delta(v) = 0 for element v and operator delta
+requirements:
+  required_structures:
+  - element_hash must resolve to a valid element of domain C^n
+  - operator_hash must resolve to a valid coboundary operator delta
+  - delta(v) must equal zero in C^{n+1}
+  - Witness hash must be deterministic from element, operator, and computation
+laws:
+- delta(v) = 0, i.e., v lies in ker(delta)
+- v must be a valid element of the domain C^n
+- delta must be a well-defined linear map C^n -> C^{n+1}
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Coboundary application is deterministic from element and operator data
+  - Same inputs must produce identical kernel membership result
+relationships:
+- urn:math:contract:CoboundaryMap:v0.1.0 serves as The coboundary/divergence operator delta
+- urn:math:contract:CochainGroup:v0.1.0 serves as Domain and codomain cochain groups
+negative_tests:
+- element_hash does not resolve to valid element of domain
+- operator_hash does not resolve to valid coboundary operator
+- delta(v) != 0 (element is not divergence-free)
+- Artifact claiming authority or admissibility must be rejected
+doctrine:
+  summary: DivergenceFreeWitness records verifiable evidence that an element v lies in the kernel of a divergence or coboundary operator delta, i.e., delta(v) = 0. In the context of cochain complexes, this means v is a cocycle. In vector analysis, this means the vector field is divergence-free (solenoidal). The witness stores the element hash, operator hash, and the computation showing that the image under delta is zero.
+  non_role:
+  - Does not classify admissibility
+  - Does not emit policy decisions
+  - Does not emit certificates
+  - Does not terminalize
+  - Does not produce customer-facing claims
+  - Does not check exactness (cocycle mod coboundary)
+  - Does not perform Hodge decomposition
+wip:
+- Should this witness carry the degree n explicitly?
+- Relationship to Hodge decomposition (divergence-free + gradient + harmonic)
+- How to handle approximate divergence-free (numerical tolerance)
+- Connection to conservation laws and Noether's theorem
+- Currently targets exact kernel membership (delta(v) = 0 exactly)
+- Numerical tolerance for approximate divergence-free is deferred
+- Hodge decomposition is a separate contract
+- May need to support dual witness pairing for verification

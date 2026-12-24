@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16469. Recovered claim (medium value): The hint rewrite is deterministic, locally confluent and confluent via a decreasing rank (hint_deterministic, hint_locally_confluent, hint_confluent). Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean (sha256 9b72555b1c3d), hint_confluent. A check exists (woland/ConcretePromptRewrite.lean:hint_confluent) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16469. Recovered claim (medium value): The hint rewrite is deterministic, locally confluent and confluent via a decreasing rank (hint_deterministic, hint_locally_confluent, hint_confluent). Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean (sha256 9b72555b1c3d), hint_confluent. A check exists (woland/ConcretePromptRewrite.lean:hint_confluent) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "bf0746f1c2d9ac58f6cfee861a2ed006fc2ee2f9ba8e708b03ba685c8e2b87fa",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

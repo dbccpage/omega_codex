@@ -22,5 +22,5 @@ The tableau constrains initial configuration, local transitions and acceptance w
 
 ## Evidence
 
-[Combined source and derivation](../../../experiments/computation/from_first_mark_to_quantum_computing.md#3-where-np-appears-in-the-admitted-rewriting-model).
+[Combined source and derivation](../../../atlas/ANA-670-MARK-TO-COMPUTATION/papers/from_first_mark_to_quantum_computing_frozen.md#3-where-np-appears-in-the-admitted-rewriting-model).
 No new Lean theorem or execution receipt is claimed by this paper.

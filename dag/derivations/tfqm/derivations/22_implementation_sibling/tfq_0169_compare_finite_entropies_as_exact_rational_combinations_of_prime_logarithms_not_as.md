@@ -29,7 +29,7 @@ In accordance with strict constructive principles:
 - [`absent: not located`](../../lean4/)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`code/rust/src/finite_probability/log_form.rs`](../../code/rust/src/)
+- [`code/rust/math/finite_probability/log_form.rs`](../../code/rust/src/)
 
 ---
 

@@ -3,7 +3,7 @@
   "source": "fm/lean/Math/WitnessedDifference/ConditionalCoordinateLift.lean",
   "source_sha256": "d6e5050f0c0f95823303fdff24d26351321f5664aefb3d54688f8ce867679544",
   "direct_imports": {
-    "fm/lean/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+    "fm/lean/Math/Algebra/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
     "fm/lean/Math/WitnessedDifference/GaussianWeightWidth.lean": "75f97de7c1966d40d768a35178b115a5d5a63b5a6568b146251e49251eaebf4b",
     "fm/lean/Math/WitnessedDifference/SignedCycleWeightBlocks.lean": "78fd2bed2649401010271de154501cb92f16ad7f60d35671364a76e3a517e466",
     "fm/lean/Math/WitnessedDifference/ReturnPairingBridge.lean": "d013a1c3ab2280b7dc32a124f734ebb088a4efc4044477c188a110982bba15b2"
@@ -15,10 +15,10 @@
     "fm/lean/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
     "fm/lean/TorsorAndOperations.lean": "c65bf75f2f14c79b9a336d1945e0b5972848e882f13170fef9bddbe3ab0b82eb",
     "fm/lean/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
-    "fm/lean/AmplitudeBridge.lean": "ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936",
+    "fm/lean/Sciences/Physics/Quantum/AmplitudeBridge.lean": "ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936",
     "fm/lean/Math/WitnessedDifference/BinaryReturnLift.lean": "b12b4ee36cdeb2de12c3dea938b4b57e53ef24d5881be99b3f3a2aa73eb15b81",
     "fm/lean/Math/WitnessedDifference/ClassicalCorner.lean": "ca39770d96582e4b95eafa1cfa4f549496b98086272dba9ac957a9b42500bf7b",
-    "fm/lean/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
+    "fm/lean/Math/Algebra/ConstructiveRationalHost.lean": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
     "fm/lean/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
     "fm/lean/Math/WitnessedDifference/CycleL1Minimum.lean": "2fcdecad3af290c368b634a65fe8433d7a4c990c9ab0532739e88fd8ff16ee12",
     "fm/lean/Math/WitnessedDifference/CycleRepairWeightBlocks.lean": "2043628ef35d73d160eedb7365f36cf7b4f4cd986c008deb49fe74e953b47463",

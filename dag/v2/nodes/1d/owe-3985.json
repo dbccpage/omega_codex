@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Complement covariance: for any f:X->Y with rY(f x)=!(r x), f(mate x)=mate_Y(f x); no bijectivity of f needed. Read in dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-design.answer.md (sha256 930d3a0f4f24), Section 2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): Complement covariance: for any f:X->Y with rY(f x)=!(r x), f(mate x)=mate_Y(f x); no bijectivity of f needed. Read in dag/derivations/01_pregenesis/owe_05_evidence_der_9150_route-wave1-sol-design.answer.md (sha256 930d3a0f4f24), Section 2. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "55a8132a648e5d94c2b1c40bcb2e46ede6326967ea9bf83e61a061206bcd7241",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

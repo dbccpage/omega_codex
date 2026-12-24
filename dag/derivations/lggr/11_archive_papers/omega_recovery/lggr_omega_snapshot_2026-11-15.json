@@ -1453,7 +1453,7 @@
       }
     ],
     "verification_file": "final_stopping_verification_2026-11-15.json",
-    "remaining_report": "https://github.com/dbccpage/omega_codex/blob/main/research/handoffs/2026-11-15_lggr_claude/REMAINING.md",
+    "remaining_report": "https://github.com/dbccpage/omega_codex/blob/main/dag/derivations/06_wdp/lggr_forest_handoff/remaining.md",
     "deletion_enabled": false
   }
 }

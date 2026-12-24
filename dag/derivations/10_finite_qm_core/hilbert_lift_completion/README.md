@@ -1,7 +1,7 @@
 # DER-9700: Hilbert lift, finite part
 
 Node DER-9700 registers `WitnessedDifference.HilbertLiftCompletion`
-([Lean](../../../../lean4/WitnessedDifference/HilbertLiftCompletion.lean)), a core-only port of
+([Lean](../../../../fm/lean/Math/WitnessedDifference/HilbertLiftCompletion.lean)), a core-only port of
 the exact finite half of the TFQM QM-020 Hilbert-lift construction (TFQ-1021). It states zero
 padding between finite stages, finite Cauchy-Schwarz through the Lagrange identity,
 Bessel-type truncation, the norm chain sup² ≤ ℓ²² ≤ ℓ¹², and a harmonic witness over the

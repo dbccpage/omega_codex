@@ -6,7 +6,7 @@ Exact finite computation of Smolin's variety (L. Smolin, arXiv:1506.02938v1, eqs
 
 | File | What it is |
 |---|---|
-| `code/rust/src/variety_fisher/lib.rs` | The crate `tfqm_variety_fisher`: validated types `Config` and `Cutoff`, the views of eq. (6), `variety` (direct triple sum of eq. (9), returns V/A), `variety_fast` and `variety_fast_all` (O(N^2) rearrangement, accepted only through tests that equal the triple sum), the N = 3 closed forms, eq. (56) readings, families F0 and F1, the Fisher integral of F1, `render_table` (decisions, tables and the summary block), the closed form and bound for F0, and the tests. |
+| `code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lib.rs` | The crate `tfqm_variety_fisher`: validated types `Config` and `Cutoff`, the views of eq. (6), `variety` (direct triple sum of eq. (9), returns V/A), `variety_fast` and `variety_fast_all` (O(N^2) rearrangement, accepted only through tests that equal the triple sum), the N = 3 closed forms, eq. (56) readings, families F0 and F1, the Fisher integral of F1, `render_table` (decisions, tables and the summary block), the closed form and bound for F0, and the tests. |
 | `admissions.json` | One row per step that leaves the finite, each with layer, mark and the finite replacement. Pure finite choices carry layer null; S-GAP and S-QP-IDENT are CS_Q and OracleNeeded(Convergence). |
 | `table_output.txt` | The full text produced by `render_declared_table(&DECLARED_NS)`: decisions for N = 1, 2, 3 and the V_N/A tables for N = 8..512. Fractions only. |
 | `mutation_receipt.json` | The recorded mutation campaign (14 named mutants, killed or survived, and R). A test regenerates it and compares byte for byte. |
@@ -44,7 +44,7 @@ No bound, for any N, on the renormalised gap |-(hbar^2/8m)(Z_V(N) V_N - C_R) - (
 
 ## Runnable regression test for the Bohm-potential identities
 
-`code/rust/src/variety_fisher/tests/fisher_q_identities.rs` is the Rust form of `checks/independent/var-fisher-variation-is-bohm-potential.py`, with a small exact polynomial type over `BigRational` in x, y, z, t. In d = 1, 2 and 3 it checks (1) the Euler-Lagrange expression of (hbar^2/8m)(grad rho)^2/rho on rho = a^2 equals Q, (2) the real and the imaginary part of the Schroedinger residual of a exp(iS/hbar) divided by the phase, and (3) that without Q the real part differs from the classical bracket term by -Q a (and is -Q a, with imaginary part 0, on stationary instances). Every identity is multiplied by the power of a that clears denominators, so each is an equality of polynomials.
+`code/rust/variety_fisher/tests/fisher_q_identities.rs` is the Rust form of `checks/independent/var-fisher-variation-is-bohm-potential.py`, with a small exact polynomial type over `BigRational` in x, y, z, t. In d = 1, 2 and 3 it checks (1) the Euler-Lagrange expression of (hbar^2/8m)(grad rho)^2/rho on rho = a^2 equals Q, (2) the real and the imaginary part of the Schroedinger residual of a exp(iS/hbar) divided by the phase, and (3) that without Q the real part differs from the classical bracket term by -Q a (and is -Q a, with imaginary part 0, on stationary instances). Every identity is multiplied by the power of a that clears denominators, so each is an equality of polynomials.
 
 Instances: 4 amplitudes a (each with a nonzero constant term and t-dependence), 3 phases S, 2 potentials V, 3 pairs (hbar, m) = (3/2, 2/3), (2, 5), (1/3, 7/2), in each of 3 dimensions (216 instances), plus stationary instances S = -e t, V = e with a at t = 0 (e = 3/2 and -5/7).
 

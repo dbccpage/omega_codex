@@ -15,7 +15,7 @@ lean_module: "WitnessedDifference.PresentationCompletion"
 lean_theorems:
   - "WitnessedDifference.PresentationCompletion.relative_control_fiber_constant"
   - "WitnessedDifference.PresentationCompletion.imageQuery_agrees"
-rust_oracle: "code/rust/src/wdp_genesis_bridges/presentation_completion.rs"
+rust_oracle: "code/rust/wdp/genesis_bridges/presentation_completion.rs"
 test_tiers:
   unit: "code/rust/tests/port/genesis_bridges.rs"
   integration: "code/rust/tests/port/genesis_bridges.rs"

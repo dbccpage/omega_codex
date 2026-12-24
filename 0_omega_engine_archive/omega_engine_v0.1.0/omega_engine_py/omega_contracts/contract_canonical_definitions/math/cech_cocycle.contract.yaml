@@ -1,0 +1,79 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:cech_cocycle:v0.1.0
+title: Cech Cocycle Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: cocycle
+  symbol: 'c ∈ ker(δ: C^k(U; G) → C^{k+1}(U; G))'
+  ascii_symbol: cech_cocycle
+  notation: 'c ∈ ker(δ: C^k(U; G) → C^{k+1}(U; G))'
+  domain:
+  - 'cochain_id: Artifact hash referencing the underlying CechCochain'
+  - 'degree: Degree k of the cocycle (inherited from cochain)'
+  - 'nerve_id: Artifact hash of the Nerve (inherited from cochain)'
+  - 'coefficient_group_id: Coefficient group identifier (inherited from cochain)'
+  codomain:
+    description: 'A CechCocycle wraps a CechCochain artifact and adds certification that δc = 0. The underlying cochain provides the k-simplex values; the cocycle adds the verified property that these values satisfy the cocycle condition.
+
+      '
+requirements:
+  required_structures:
+  - The coboundary δc must be zero for all (k+1)-simplices
+  - The underlying cochain artifact must exist and be valid
+  - Coboundary computation must be deterministic and reproducible
+  - Artifact hash must be SHA-256 over contract_id, version, cochain_id
+laws:
+- δc = 0
+- The underlying cochain artifact must exist and be valid
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Canonical vertex ordering for coboundary formula
+  - Content-addressed validators and computation functions
+relationships:
+- urn:math:contract:CechCochain:v0.1.0 serves as Underlying cochain structure that the cocycle certifies
+- urn:math:contract:Nerve:v0.1.0 serves as Provides the simplicial structure for coboundary computation
+- urn:math:contract:CoefficientGroup:v0.1.0 serves as Provides the group structure for cocycle values
+negative_tests:
+- cochain_id does not resolve to valid artifact
+- δc ≠ 0, cocycle condition violated
+- Two implementations produce different δc values
+doctrine:
+  summary: A CechCocycle is a Cech cochain c such that δc = 0. The contract validates that the coboundary of the cochain is zero, making it a representative of a Cech cohomology class. It extends the CechCochain contract with the cocycle condition.
+  non_role:
+  - Computing cohomology classes (equivalence classes of cocycles)
+  - Determining if a cocycle is a coboundary (triviality check)
+  - Cup product operations between cocycles
+  - Sheaf coefficient cocycles with restriction maps
+  - Cech-to-derived functor spectral sequences
+wip:
+- 'Relationship between CechCocycle and CohomologyClass: a cocycle represents a class, but two cocycles may represent the same class if they differ by a coboundary'
+- Computing whether a cocycle is a coboundary (triviality check) requires solving a system over the coefficient group
+- For sheaf coefficients, the cocycle condition involves restriction maps
+- The Cech-to-derived functor spectral sequence is not part of this contract
+- Coboundary formula uses canonical vertex ordering from the nerve
+- Hash algorithm fixed to SHA-256 for deterministic replay
+- Validators and computation functions are content-addressed
+- No external state, randomness, or time-dependent data allowed
+- 'Future work: primitive_search operation for coboundary decomposition'
+- 'Future work: cup product ComputationWitness for cocycle products'

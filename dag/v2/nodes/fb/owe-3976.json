@@ -3,7 +3,7 @@
     {
       "content_sha256": "c2ec0c7af57953ab3c7f31d31391b465fbfe8030a1145f9dc9b5bed9dd09a81a",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/involution_primitive_WIR_PRIMITIVE_ANSWER_fable.md",
+      "path": "dag/derivations/01_pregenesis/involution_primitive_wir_primitive_answer_fable.md",
       "role": "document_reference"
     }
   ],
@@ -28,7 +28,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-706. The reading O holds of the least relation on a supplied pair exactly when the endpoints differ, because O is the predicate OneWay of DER-331 (o_iff_oneway, rebuild_o_iff). Source: dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N8.",
+  "statement": "Discharged by DER-706. The reading O holds of the least relation on a supplied pair exactly when the endpoints differ, because O is the predicate OneWay of DER-331 (o_iff_oneway, rebuild_o_iff). Source: dag/derivations/01_pregenesis/involution_primitive_wir_primitive_answer_fable.md (sha256 294f93197103), N8.",
   "statement_sha256": "f8c32a4eecf609e8c1f0c86e5426f3b102152488bdcce696f89aadce6e1cf379",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

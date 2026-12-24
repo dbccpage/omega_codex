@@ -48,7 +48,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `23bed260d85f626312bcebf0d1b6052711591450af1cad3a3300d744038e3e7d`
 - cited in: node.lean, record TFQ-0399
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json](../../../../../../dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json) (module `FiniteGraphDressing`): recorded sha256 `23bed260d85f626312bcebf0d1b6052711591450af1cad3a3300d744038e3e7d` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json](../../../../../../evidence/lean_receipts/tensor_measurement_validation.json) (module `FiniteGraphDressing`): recorded sha256 `23bed260d85f626312bcebf0d1b6052711591450af1cad3a3300d744038e3e7d` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: propext; only standard axioms: yes
 - check: `cd lean4 && lake build FiniteGraphDressing`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |

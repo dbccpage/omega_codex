@@ -55,11 +55,11 @@ claim_hygiene: "STRICT_COMPLIANT"
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** `DER-191` and `DER-44980` feed this derivation. It motivates a bridge to `OWE-51` without settling it.
 - **Counterexamples / Excluded Scope** countermodel: `oModel diagOracle` satisfies `CostModel`, `PairLen`, `Projection`, and `PairTransport` with `¬ PEqualsNP (oModel diagOracle) tpair`, opposing `fnModel_PEqualsNP` (`DER-191`). obstructs: Any argument using only the abstract `PolyTimeClasses` laws cannot decide `PEqualsNP`; this uses a bounded-query-per-program oracle algebra and is not a full unbounded-loop oracle Turing-machine Baker–Gill–Solovay theorem on `StandardTapeClasses`.
-- **Lean / Rust / Receipt Pointers** [Lean declarations](../../../fm/lean/Math/Computation/CostModelIndependence.lean) · [Lean receipt](evidence/lean_receipts/computation_cost_model_independence_verification.json) · [Working paper](../../../atlas/papers/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md)
+- **Lean / Rust / Receipt Pointers** [Lean declarations](../../../fm/lean/Math/Computation/CostModelIndependence.lean) · [Lean receipt](evidence/lean_receipts/computation_cost_model_independence_verification.json) · [Working paper](../../../atlas/ANA-670-MARK-TO-COMPUTATION/papers/witnessed_difference_erasure_paper.md)
 
 ## §1. Formal Content
 
-Checked in `lean4/Computation/CostModelIndependence.lean` (23 public theorems, all within `[propext, Quot.sound]`, zero `Classical.choice`, zero `sorryAx`):
+Checked in `../../../fm/lean/Math/Computation/CostModelIndependence.lean` (23 public theorems, all within `[propext, Quot.sound]`, zero `Classical.choice`, zero `sorryAx`):
 
 - **Adaptive bounded-query oracle algebra (`OProg`, `evalWithLog_size_law`, `queries_le_budget`, `evalWithLog_agree`):** Every `p : OProg` satisfies the `CostModel` size law, issues at most `queryBudget p` oracle queries, and depends only on oracle answers at queried strings. Every `oModel O` instantiates `CostModel`, `Projection`, and `PairTransport` over `tpair`.
 - **NP membership (`searchLang_in_NP`):** `searchLang O x := ∃ y, y.length = x.length ∧ O y = true` lies in `NP (oModel O) tpair` via `.querySameLen` (1 oracle query, linear step cost).

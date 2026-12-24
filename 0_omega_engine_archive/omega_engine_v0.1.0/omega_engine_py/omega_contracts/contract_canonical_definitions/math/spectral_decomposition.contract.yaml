@@ -1,0 +1,87 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:spectral_decomposition:v0.1.0
+title: Spectral Decomposition Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: spectral_decomposition
+  symbol: T = Σ λ_i P_i (spectral theorem form) or T = P D P^{-1} (diagonalization)
+  ascii_symbol: spectral_decomposition
+  notation: T = Σ λ_i P_i (spectral theorem form) or T = P D P^{-1} (diagonalization)
+  domain:
+  - 'endomorphism: linear map T: V → V'
+  - 'vector_space: finite-dimensional vector space V over field K'
+  - 'eigenvalues: finite list of scalars λ ∈ K'
+  - 'eigenvectors_or_projectors: vectors v ∈ V or projectors P_λ: V → V'
+  - 'reconstruction_algorithm: deterministic algorithm to reconstruct T from components'
+  - 'residual: reconstruction error measure'
+  codomain:
+    description: 'Finite decomposition of an endomorphism T: V → V into spectral components. Each component consists of eigenvalue λ with corresponding eigenvector(s) or eigenprojector P_λ, satisfying T v = λ v or T P_λ = λ P_λ.
+
+      '
+requirements:
+  required_structures:
+  - All components must be tied to the declared endomorphism hash
+  - Each component must satisfy eigenpair or projector relation
+  - Reconstruction from components must match declared residual hash
+  - All artifact hashes (endomorphism, basis, components, residual) must be present
+laws:
+- 'For each eigenvalue λ_i with eigenvector v_i: T(v_i) = λ_i v_i'
+- 'For each eigenvalue λ_i with projector P_i: T P_i = λ_i P_i'
+- T can be reconstructed from spectral components via declared algorithm
+- Spectral components span the space (for complete decompositions)
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Reconstruction must be deterministic
+  - Same components and algorithm must produce identical residual hash
+relationships:
+- urn:math:contract:LinearMap:v1.0.0 serves as Defines the endomorphism being decomposed
+- urn:math:contract:VectorSpace:v1.0.0 serves as Defines the vector space V on which T acts
+- urn:math:contract:Field:v1.0.0 serves as Defines the field K for scalars (eigenvalues)
+- urn:math:contract:Basis:v1.0.0 serves as Defines basis for eigenvector representation
+negative_tests:
+- Reject component with wrong endomorphism hash
+- Reject decomposition with missing eigenvalues or eigenvectors
+- Reject when reconstructed operator differs from declared residual
+- Reject orthogonality assertion without inner_product_hash
+- Reject artifact claiming authority or admissibility
+- Reject eigenvector that is zero vector
+- Reject projector that does not satisfy P^2 = P
+doctrine:
+  summary: SpectralDecomposition records a finite decomposition of an endomorphism into declared eigenvalue/projector or eigenbasis components. This contract enables diagonalization, functional calculus, quantum measurement, self-adjoint operator analysis, modal decomposition, and operator comparison. Records only finite mathematical data without authority or policy decisions.
+  non_role:
+  - Does not classify admissibility or emit policy decisions
+  - Does not emit certificates or produce customer-facing claims
+  - Does not handle infinite-dimensional spectral theory
+  - Does not compute approximate decompositions (tolerance discipline TBD)
+wip:
+- Define diagonalizable, normal, and self-adjoint operator specializations
+- Decide tolerance discipline for approximate numerical decompositions
+- Determine handling of degenerate eigenspaces (multiplicity > 1)
+- Specify orthogonality enforcement for spectral theorem cases
+- Define continuous spectrum handling (infinite-dimensional extension)
+- Current implementation focuses on finite-dimensional exact decompositions
+- Numerical tolerance and approximate decompositions deferred to future version
+- Spectral theorem for normal operators may require additional contract
+- Generalized eigenvectors for non-diagonalizable operators not yet specified
+- Consider separating diagonalization contract from general spectral decomposition

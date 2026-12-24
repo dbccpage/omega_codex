@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16774. Recovered claim (low value): side_info_capacity_codebase_ambiguity_and_bit_budget_audit: Whenever `err_sub ≥ 2` a Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L5979. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.side_info_capacity_codebase_ambiguity_and_bit_budget_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16774. Recovered claim (low value): side_info_capacity_codebase_ambiguity_and_bit_budget_audit: Whenever `err_sub ≥ 2` a Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L5979. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.side_info_capacity_codebase_ambiguity_and_bit_budget_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "52ce287ad3e4b120fa5756d433e679bdf75b1b93a9b939de9e77b9a499a239fa",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

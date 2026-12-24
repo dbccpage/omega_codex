@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Resolved by DER-31959 (malformed_derivable). Recovered claim (low value): The derivable predicate accepts malformed argument lists. Read in dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/prompt_development_chat.md (sha256 41448f9e54d7), chat. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Resolved by DER-31959 (malformed_derivable). Recovered claim (low value): The derivable predicate accepts malformed argument lists. Read in dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_prompt_development_chat.md (sha256 41448f9e54d7), chat. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "2f28739e9d21c9b7ba4f80d133f16872b8913d983d69a6525b28b0233e1f8dd3",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

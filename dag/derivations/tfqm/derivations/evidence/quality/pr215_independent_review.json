@@ -2,8 +2,8 @@
   "AuthorityEffect": "None",
   "reviewed_author_head": "f1eefb8d7749269777d9a66d3d2965aa320f5a32",
   "sources": {
-    "code/rust/src/governance/src/descriptor.rs": "259c44a1ead93a358d416fd6901377b0dea93c93c8a178711795e14ebadf8055",
-    "code/rust/src/governance/src/score.rs": "227a77b4eeb8a528b4dff2ccf0cf7b7c75f968c67a9390f69a802683a1f587ba",
+    "code/rust/governance/descriptor.rs": "259c44a1ead93a358d416fd6901377b0dea93c93c8a178711795e14ebadf8055",
+    "code/rust/governance/score.rs": "227a77b4eeb8a528b4dff2ccf0cf7b7c75f968c67a9390f69a802683a1f587ba",
     "governance/tools/capture_evidence.py": "69b26767835b94fcb47c8f07a54b2ed1bf6e33c407b67b76a265f418b4f084e9",
     "governance/tools/mutation_campaign.py": "da799d67e9739ba81d46aeb3a62320e84b5a06ddd9e88308a6c88d94d73d3c42",
     "governance/tools/test_evidence_boundaries.py": "8f09217186dcd0f485519644d9ff3f984183f2a1527fafb14412610125c8bb52"

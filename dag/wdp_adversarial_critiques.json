@@ -524,7 +524,7 @@
     },
     "TFQ-0571": {
       "soundness": "Verified across 27 Lean theorem(s) in WitnessedDifference.WdpBatch2 with zero sorry and zero Classical.choice. Formalizes Wdp Out 1 Sharp Observer Completion over finite discrete carriers and exact arithmetic; does not extend to infinite-dimensional continuum limits.",
-      "prose_vs_code": "Corrected 2026-11-13. The earlier node statement and paper gave a joint completion dimension dim(R + B_1) - dim((R cap B_1) cap ker O_0); no cited theorem has that conclusion, and it is kept as an unsupported claim in the DAG discrepancy_record and the paper's section 1.2a. The Lean results are over a supplied dimension package: sharp_joint_completion_lower_bound (dimK - dimKB + dimRKB <= m under its hypotheses) and sharp_observer_completion_formula_gen_wdp_70, which assumes attainment (hAttained) and does not establish that an optimal completion exists. The Rust in code/rust/src/presentation/observers/histories.rs mirrors those Lean statements.",
+      "prose_vs_code": "Corrected 2026-11-13. The earlier node statement and paper gave a joint completion dimension dim(R + B_1) - dim((R cap B_1) cap ker O_0); no cited theorem has that conclusion, and it is kept as an unsupported claim in the DAG discrepancy_record and the paper's section 1.2a. The Lean results are over a supplied dimension package: sharp_joint_completion_lower_bound (dimK - dimKB + dimRKB <= m under its hypotheses) and sharp_observer_completion_formula_gen_wdp_70, which assumes attainment (hAttained) and does not establish that an optimal completion exists. The Rust in code/rust/presentation/observers/histories.rs mirrors those Lean statements.",
       "boundaries_assumptions": "Boundary conditions: finite discrete state carrier, explicit rational/integer arithmetic, and host substrate admission S0_lean_core_host.",
       "missing_unit": "Unit: (1) Lean boundary lemma testing degenerate carrier cardinality for WitnessedDifference.WdpBatch2; (2) Python unit test sweeping extreme rational and integer inputs in code/python/src/wdp/observer_completion.py.",
       "missing_integration": "Integration: Seam test verifying composition between TFQ-0571 (PGW-WDP-OUT-1-SHARP-OBSERVER-COMPLETION) and adjacent stage derivations.",
@@ -1838,7 +1838,7 @@
     },
     "DER-83": {
       "soundness": "Verified across 62 Lean theorems in OmegaCodex/Core.lean using core axioms propext and Quot.sound. Formalizes stagings Staging S := S -> Int, counting_cost_forced on a declared repeat-free sector list under DisjointAdditive, NonnegHomogeneous, and SignSymmetric, weight_equal_along_relabeling, dual bound pairingOn_le_costOn, the two-sector counting account (e1, e2, fplus, fminus, pr_correlators, pr_account_reaches_four, prob4_*, basis_defect_four, comparison_changes_total), one-way independence (e1_independent_of_fminus, fminus_not_independent_of_e1, e1_certificate_family, fminus_certificate_unique), nonneg_pairs_self_dual, counting_symmetries_are_signed_permutations, and iabs_third_order_sum_zero. Vulnerability: Signed-permutation characterization is established for two sectors (Staging Bool); general n-sector signed-permutation characterization remains Supplied.",
-      "prose_vs_code": "Prose in docs/one_way_of_seeing/02_glossary.md and 03_master_chain.md maps the four-act vocabulary to explicit Lean declarations in OmegaCodex/Core.lean over Int-valued stagings.",
+      "prose_vs_code": "Prose in derivations/08_spine/one_way_of_seeing/02_glossary.md and 03_master_chain.md maps the four-act vocabulary to explicit Lean declarations in OmegaCodex/Core.lean over Int-valued stagings.",
       "boundaries_assumptions": "Boundary conditions: Repeat-free finite sector list NoRepeat L; two-sector carrier Bool; probe bound |z_i| <= 1. Declared assumptions: DisjointAdditive, NonnegHomogeneous, SignSymmetric, and the readout prescription prob4.",
       "missing_unit": "Unit: (1) Lean theorem extending signed-permutation symmetry characterization from 2 sectors to n sectors; (2) Python unit test checking counting_cost_forced on sector lists of length > 5 with non-uniform weights.",
       "missing_integration": "Integration: Seam test linking DER-83 two-sector counting account correlators to DER-84 BitClause violation.",
@@ -3260,7 +3260,7 @@
     },
     "DER-195": {
       "soundness": "Verified across 43 Lean theorems in WitnessedDifference.RelativeHolonomyBridge under propext and Quot.sound, no Classical.choice. The minimum statements quantify over every Int repair and every lift by a multiple of N, for every N > 0 and every integer phase triple; the order 6 statements quantify over every natural phase triple, the class functions take the typed carrier RelativeHolonomy6 = Fin 6 x Fin 6, and the intensity factorisation follows from phase-shift invariance (multiplicativity of the Eisenstein norm and unit norm of every sixth root); evaluations remain for the table over the 36 classes and for the order 24 carrier (the order of x, the agreement with the order 6 intensity on 36 representatives, and the named pair). The statement mutants with a named counterexample are refuted inside the mutant against the mutated theorem itself; the others rest on a failed compile. Checked before registration: the lower bound holds with no range hypotheses, each range hypothesis of the attained statement is needed, and the statements were written after two adversarial readings of DER-173. Written and checked in one session by one author; no independent review of these statements has been run.",
-      "prose_vs_code": "Node statement follows the module docstring. Against the proposal of 23 trial statements: the gap formula is stated on the classes for points in any order and for every integer triple, the lower bound carries no range hypotheses, and five statements were added (the tie to hol, the image, the fibres, the cost as one function on the image, the table); docs/wdp_relative_holonomy_bridge.md lists the differences. After the review of 2026-11-11: typed carrier with hCost_nonneg and gapCostN_nonneg, and eight algebraic statements behind intensity3_shift. After the review of #49: the order 24 pair as Lean statements on the carrier Z[x]/(x^8 - x^4 + 1).",
+      "prose_vs_code": "Node statement follows the module docstring. Against the proposal of 23 trial statements: the gap formula is stated on the classes for points in any order and for every integer triple, the lower bound carries no range hypotheses, and five statements were added (the tie to hol, the image, the fibres, the cost as one function on the image, the table); derivations/06_wdp/notes/wdp_relative_holonomy_bridge.md lists the differences. After the review of 2026-11-11: typed carrier with hCost_nonneg and gapCostN_nonneg, and eight algebraic statements behind intensity3_shift. After the review of #49: the order 24 pair as Lean statements on the carrier Z[x]/(x^8 - x^4 + 1).",
       "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host, S5_additive_cost_target, carriers and readouts of DER-173, chosen class representative (0, d1, d2), supplied data (two triples, two lifted label triples, one refused tuple), imported reading (amplitudes add, readout is a squared modulus). Not carried or left open: the intensity side at orders other than 6; the order 24 comparison; a map between amplitude pairs and integer claims; rational or real potentials; the converse of the coherence identity; other graphs; any variety functional.",
       "missing_unit": "Unit: (1) The intensity as a function of the relative holonomy at an order other than 6; (2) the comparison of cost and intensity at every order, beyond the order 24 pair; (3) the minimum over rational potentials.",
       "missing_integration": "Integration: Seam test connecting DER-173 and DER-114 to DER-195 on the named triples (0, 0, 2) and (0, 1, 2), from cycle holonomy to class to cost and intensity.",
@@ -3268,7 +3268,7 @@
       "missing_mutation": "Mutation: Extend the 44 statement mutants in tests/test_relative_holonomy_bridge_mutations.py with mutants of the supplied data and with enumeration mutants of scripts/check_relative_holonomy_bridge.py."
     },
     "DER-330": {
-      "soundness": "Verified across 31 Lean theorems in WitnessedDifference.ExchangeSignCharacter under propext and Quot.sound (the structure extensionality uses funext). The classification quantifies over every character, every label and every map of three points on the declared carriers, and holds at type level: every character equals the trivial one or the sign, the two differ, and they are the two DER-174 index pairings at N = 2. 26 statement mutants fail to compile, among them the removal of each nontriviality and basepoint hypothesis, and each mutated statement elaborates and is refuted inside the mutant by a named counterexample; a witness that uses a placeholder is rejected. The gated mutation run is bound to an execution receipt (docs/gated_execution_receipts/test_exchange_sign_character_mutations.json). Two adversarial reviews (2026-11-11) found the mathematical core sound; the third asked for the type-level classification, an OWED node for the operational bridge and execution evidence for the gated suite, all carried.",
+      "soundness": "Verified across 31 Lean theorems in WitnessedDifference.ExchangeSignCharacter under propext and Quot.sound (the structure extensionality uses funext). The classification quantifies over every character, every label and every map of three points on the declared carriers, and holds at type level: every character equals the trivial one or the sign, the two differ, and they are the two DER-174 index pairings at N = 2. 26 statement mutants fail to compile, among them the removal of each nontriviality and basepoint hypothesis, and each mutated statement elaborates and is refuted inside the mutant by a named counterexample; a witness that uses a placeholder is rejected. The gated mutation run is bound to an execution receipt (derivations/integration/verification/evidence/gated_execution_receipts/test_exchange_sign_character_mutations.json). Two adversarial reviews (2026-11-11) found the mathematical core sound; the third asked for the type-level classification, an OWED node for the operational bridge and execution evidence for the gated suite, all carried.",
       "prose_vs_code": "Node statement follows the module docstring. Against the source file: the carrier, the exchange and the action of the source are not restated, since DER-01 and DER-02 carry them; the three-point statements are carried; new statements are operational_nontrivial_iff_faithful, sign_relative_is_label, the existence and difference of the two labels, the type-level classification and the DER-174 index correspondence; docs/wdp_exchange_sign_character.md lists the correspondence.",
       "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host, the DER-02 carrier, operational nontriviality and a basepoint value as hypotheses, the calibration toInt. The two equivalences relate readings of one supplied character and are not evidence that nontriviality has been witnessed; the connector from an observation that does not contain the character is the open obligation OWE-110. Not carried: the count and mixing statements of the source file; a double cover with loops.",
       "missing_unit": "Unit: (1) Characters of C2 with values in a group with more than two elements.",
@@ -3557,7 +3557,7 @@
     },
     "DER-331": {
       "soundness": "Verified across 41 Lean theorems in WitnessedDifference.PointingFloor; 29 report no axioms and 12 report propext only (fixtures on Fin 2 and Fin 3); the allowed set of the module is propext alone. The general statements quantify over every carrier, relation, quiver and partner map. Checked before registration: 37 statement mutants fail to compile and each mutated statement is refuted inside the mutant by a named counterexample. The statements were compiled in the check file before; no independent review of this module has been run.",
-      "prose_vs_code": "Node statement follows the module docstring. Against the check file: sections A, B and E and one located-relation lemma are left there; the predicate O is renamed OneWay and is not a reading of DER-103; docs/wdp_pointing_floor.md lists every statement with the axioms the receipt reports.",
+      "prose_vs_code": "Node statement follows the module docstring. Against the check file: sections A, B and E and one located-relation lemma are left there; the predicate O is renamed OneWay and is not a reading of DER-103; derivations/06_wdp/notes/wdp_pointing_floor.md lists every statement with the axioms the receipt reports.",
       "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host with Bool; carrier, ordered pair and a != b as parameters and hypotheses; a sort of occurrences with one term. Not carried or left open: any minimum; two-ness as derived; the pointing as data; irreflexivity without a readout; the Bool-valued relation.",
       "missing_unit": "Unit: (1) The unshared-ends setting against DER-102 as an object with its unique map from the two-point witness; (2) the independence of the pointing on a carrier with an automorphism exchanging two edges, where a morphism exists.",
       "missing_integration": "Integration: Seam test connecting DER-103 and DER-102 to DER-331 on the readings of the unshared-ends setting, and to DER-330 on the three-point refusal of a free involution.",
@@ -3574,8 +3574,8 @@
       "missing_mutation": "Mutation: (1) Mutants of IsAut and of IsNbhdIso.adj; (2) enumeration mutants of scripts/check_leibnizian_graph.py."
     },
     "OWE-111": {
-      "soundness": "Open obligation, no Lean statement. the definitions of DER-332 (m-step neighbourhood, marked isomorphism, K_ij, R_i, V') follow a paraphrase and three short fragments of Barbour and Smolin, arXiv:hep-th/9203041 v1, Section 4, not the text word for word; the induced-table reading of a neighbourhood and the reading of 'Leibnizian' for graphs are choices. Discharge: the exact quotations recorded in docs/wdp_leibnizian_graph.md beside each definition, and each other reading of a neighbourhood that the text allows run separately in the finite check. A proof about the Lean definitions does not discharge this node.",
-      "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it.",
+      "soundness": "Open obligation, no Lean statement. the definitions of DER-332 (m-step neighbourhood, marked isomorphism, K_ij, R_i, V') follow a paraphrase and three short fragments of Barbour and Smolin, arXiv:hep-th/9203041 v1, Section 4, not the text word for word; the induced-table reading of a neighbourhood and the reading of 'Leibnizian' for graphs are choices. Discharge: the exact quotations recorded in derivations/06_wdp/notes/wdp_leibnizian_graph.md beside each definition, and each other reading of a neighbourhood that the text allows run separately in the finite check. A proof about the Lean definitions does not discharge this node.",
+      "prose_vs_code": "Statement in dag/derivation_dag.json and derivations/06_wdp/notes/wdp_leibnizian_graph.md; no module exists for it.",
       "boundaries_assumptions": "Admission: marked_neighbourhood_graph_source_text, defined here.",
       "missing_unit": "Unit: (1) The second reading of a neighbourhood (lines on short paths only) in the finite check.",
       "missing_integration": "Integration: (1) Comparison with the statement of the same claim in theory_of_finite_quantum_mechanics.",
@@ -3584,7 +3584,7 @@
     },
     "OWE-112": {
       "soundness": "Open obligation, no Lean statement. DER-332 states that K_ij exists for two vertices told apart at some m, by a search of the n ^ n maps Fin n -> Fin n. Not established: the bound K_ij <= n - 1 for a connected graph (or K_ij <= the number of steps that covers the graph from i and j), and a decision procedure for NbhdIso whose cost is stated and is below the search. Discharge: a core Lean statement of the bound, and a procedure with a core Lean proof that it agrees with NbhdIso. Supplying a value of K_ij as an input does not discharge this node.",
-      "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it.",
+      "prose_vs_code": "Statement in dag/derivation_dag.json and derivations/06_wdp/notes/wdp_leibnizian_graph.md; no module exists for it.",
       "boundaries_assumptions": "Admission: marked_neighbourhood_graph_step_bound, defined here.",
       "missing_unit": "Unit: (1) A core Lean statement of K_ij <= n - 1 on a concrete connected graph.",
       "missing_integration": "Integration: (1) A procedure for NbhdIso with a core Lean statement that it agrees with the listed search.",
@@ -3593,7 +3593,7 @@
     },
     "OWE-113": {
       "soundness": "Open obligation, no Lean statement. DER-332 states leibnizian_asymmetric for every finite graph and asymmetric_leibnizian for connected graphs. Not established: asymmetric_leibnizian without Connected. The finite check finds no counterexample on up to 6 vertices. A written argument (review of 2026-11-12): a neighbourhood large enough covers the component of its mark; a marked isomorphism of two such components extends to a symmetry of the graph by the identity elsewhere when the components are one, and by exchanging the two components otherwise. Discharge: that construction as a core Lean statement, with the statement for every finite graph. It is a proposed proof, not a Lean result.",
-      "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it.",
+      "prose_vs_code": "Statement in dag/derivation_dag.json and derivations/06_wdp/notes/wdp_leibnizian_graph.md; no module exists for it.",
       "boundaries_assumptions": "Admission: marked_neighbourhood_graph_not_connected, defined here.",
       "missing_unit": "Unit: (1) Two disjoint copies of a graph with no symmetry, with the swap stated as a symmetry.",
       "missing_integration": "Integration: (1) The component of a vertex as the covered set of a neighbourhood, stated.",
@@ -3602,7 +3602,7 @@
     },
     "OWE-114": {
       "soundness": "Open obligation, no Lean statement. no core Lean statement relates 'told apart by marked neighbourhoods' to a discrete behavioural quotient (DER-39). DER-39 needs one next state per context and a vertex has several neighbours, so a reading must be declared first. The finite check shows for two readings (neighbour counts, reach sizes) that a separate record for every vertex implies 'told apart' on every graph with up to 6 vertices and that the converse fails on one 12-vertex graph. Discharge: a declared reading of a graph as a DER-39 action and readout, with the implication in core Lean.",
-      "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it.",
+      "prose_vs_code": "Statement in dag/derivation_dag.json and derivations/06_wdp/notes/wdp_leibnizian_graph.md; no module exists for it.",
       "boundaries_assumptions": "Admission: marked_neighbourhood_graph_behavioural_quotient, defined here.",
       "missing_unit": "Unit: (1) The 12-vertex graph of the finite check in core Lean.",
       "missing_integration": "Integration: (1) A declared reading of a graph as a DER-39 action and readout.",
@@ -3611,7 +3611,7 @@
     },
     "OWE-115": {
       "soundness": "Open obligation, no Lean statement. DER-332 states V' <= n for every graph on at least two vertices with every pair told apart. Not established: any statement about the variety for large n, a maximising graph for each n, the other variety of the source (its eqs. 1 to 4), or an action built from the variety. The source's statements of that kind are not reconstructed and no finite replacement is declared. Supplying a limit as an input does not discharge this node.",
-      "prose_vs_code": "Statement in dag/derivation_dag.json and docs/wdp_leibnizian_graph.md; no module exists for it.",
+      "prose_vs_code": "Statement in dag/derivation_dag.json and derivations/06_wdp/notes/wdp_leibnizian_graph.md; no module exists for it.",
       "boundaries_assumptions": "Admission: marked_neighbourhood_graph_large_n_variety, defined here.",
       "missing_unit": "Unit: (1) The largest V' at n = 7, computed.",
       "missing_integration": "Integration: (1) The variety of eqs. 1 to 4 of the source on the graphs of the finite check.",
@@ -3620,7 +3620,7 @@
     },
     "DER-336": {
       "soundness": "Verified across 32 Lean theorems in WitnessedDifference.DiscreteFisher (3 with no axiom, 4 with propext, 25 with propext and Quot.sound; no Classical.choice). The step identity quantifies over every integer table, every interior entry of a chain and every integer move; the three term identities quantify over every pair of integers; the six density-coefficient theorems (density_coeff_cross, density_coeff_all_moves, density_coeff_unique, density_coeff_zero_iff, density_coeff_unique_needs_nonzero, density_coeff_not_integral) quantify over all integers p, c, q, d, with c nonzero where stated, and are cross-multiplied, with no division. Their coefficient d is for the pair sum G itself; the finite check reports slopes of 4 G, so its slope is 4 d. Eqs. (31) and (52) of the source are Supplied from a text extraction.",
-      "prose_vs_code": "Node statement follows the module docstring. The two first-order coefficients and their cross-multiplied link are Lean statements (density_coeff_cross and the five theorems after it); the quotient -4 * (second difference) / a_j as a fraction is written in the node and in docs/wdp_discrete_fisher.md and computed by the Rust finite check checks_g07::check_discrete_fisher, which also checks slope * a_j = -4 * (second difference) as exact integers at all 5994 sites. Before PR 76 this entry read: Lean states the two first-order coefficients and not their quotient. The closed ring is in the finite check only.",
+      "prose_vs_code": "Node statement follows the module docstring. The two first-order coefficients and their cross-multiplied link are Lean statements (density_coeff_cross and the five theorems after it); the quotient -4 * (second difference) / a_j as a fraction is written in the node and in derivations/06_wdp/notes/wdp_discrete_fisher.md and computed by the Rust finite check checks_g07::check_discrete_fisher, which also checks slope * a_j = -4 * (second difference) as exact integers at all 5994 sites. Before PR 76 this entry read: Lean states the two first-order coefficients and not their quotient. The closed ring is in the finite check only.",
       "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host; a table of integers standing for the square roots; variation read as the exact change under a move of one entry; the second derivative read as the second difference; a chain with an interior entry. Not carried: the closed ring in Lean, any division, the particle form of the source's variety, its error term, the choice among the three forms, any limit (OWE-116).",
       "missing_unit": "Unit: (1) The step identity for a closed ring of a fixed small size as a core Lean statement. (The earlier item (2), a cross-multiplied Lean form of the first-order change per unit of rho, is supplied by density_coeff_cross and density_coeff_all_moves.)",
       "missing_integration": "Integration: (1) Comparison of the node statement with the statement of the related claim in theory_of_finite_quantum_mechanics, made after this slice; (2) a seam to DER-195 on whether the remainders factor through the relative holonomy.",
@@ -3647,7 +3647,7 @@
     },
     "DER-333": {
       "soundness": "Verified across 35 Lean theorems in WitnessedDifference.Beginning; 27 report no axioms, 7 report Quot.sound only and 1 reports propext and Quot.sound; the allowed set of the module is propext and Quot.sound. The support, re-housing and step statements quantify over every quiver, every injective map and every step relation with a strictly raised count; the object and bill statements are about the fixed objects oneOcc, twoOcc, d2, s2 and one three-point object. Checked before registration: 45 statement mutants fail to compile, every statement has at least one, and each mutated statement is refuted inside the mutant by a named counterexample. No independent review of this module has been run.",
-      "prose_vs_code": "Node statement follows the module docstring. Against the check file: the four definitions of DER-331 are imported and not restated, one statement is left out as a restatement of DER-331, one is carried for every occurrence sort under another name, and six controls are added; docs/wdp_beginning.md lists every statement with the axioms the receipt reports. The reading order of the 50 steps in research/cosmos_beginning/FIRST_50_STEPS.md is a note and is not a statement of this node.",
+      "prose_vs_code": "Node statement follows the module docstring. Against the check file: the four definitions of DER-331 are imported and not restated, one statement is left out as a restatement of DER-331, one is carried for every occurrence sort under another name, and six controls are added; derivations/06_wdp/notes/wdp_beginning.md lists every statement with the axioms the receipt reports. The reading order of the 50 steps in derivations/01_pregenesis/der_333_beginning_record_first_50_steps.md is a note and is not a statement of this node.",
       "boundaries_assumptions": "Admissions and chosen conditions: S0_lean_core_host with Bool, Unit, Prod, Option, Quot, Nat and Fin; an occurrence sort with one term; the unglued-ends representation of DER-331; injectivity of a re-housing map, a step relation and a strictly raised count as hypotheses. Not carried or left open: any minimum; two-ness as derived; an occurrence from inside; that a step exists; initiality under a class of maps other than that of DER-102; the bill statements over quivers.",
       "missing_unit": "Unit: (1) The statements of item 4 over quivers with the unglued-ends condition where the node states them over pointed relations; (2) support and re-housing for a quiver with no occurrence, where every place is unoccupied.",
       "missing_integration": "Integration: Seam test connecting DER-102 and DER-331 to DER-333 on the isomorphism of oneOcc with d2, and to DER-18 on the no-return law, which step_oneway restates for a bare count without importing it.",
@@ -3746,7 +3746,7 @@
     },
     "OWE-250": {
       "soundness": "Open obligation, no Lean statement. DER-500 indexes iteration by the host Nat and carries histories as host Lists. This node asks for an index and histories built from Codex data and shown to satisfy the three clauses, with the host Nat as a comparison target only. Nothing discharges it. The finite checks of DER-500 do not bear on it: they also count steps with host integers.",
-      "prose_vs_code": "Statement in dag/derivation_dag.json and docs/codex_spine.md; no module exists for it. The partial results it names (iter_bijective_iff, unitHistory_isSuccession, count_unique) are theorems of DER-500 about host types.",
+      "prose_vs_code": "Statement in dag/derivation_dag.json and derivations/08_spine/codex_spine.md; no module exists for it. The partial results it names (iter_bijective_iff, unitHistory_isSuccession, count_unique) are theorems of DER-500 about host types.",
       "boundaries_assumptions": "Admission: S0_lean_core_host. Every carrier defined in Lean is a type of the host, so a discharge needs a stated criterion for what counts as built from Codex data; the node does not give one. It also needs the step, which stays supplied (OWE-07). Nat or List under another name does not discharge it.",
       "missing_unit": "Unit: (1) A criterion, checkable on a definition, for a carrier built from Codex data and not from the host.",
       "missing_integration": "Integration: (1) Histories built from DER-333's beginning and supplied occurrences, with the three clauses shown or refused.",
@@ -3755,7 +3755,7 @@
     },
     "OWE-251": {
       "soundness": "Open obligation, no Lean statement. DER-500 shows Corr and Plus total and single-valued as relations and defines no function on an abstract carrier. The reason given, that core Lean without Classical.choice has no unique choice from Prop to Type, is prose: no Lean statement records that the Prop-valued minimality clause cannot yield the function.",
-      "prose_vs_code": "Statement in dag/derivation_dag.json and docs/codex_spine.md; no module exists for it. On the concrete carriers of DER-500 (Nat, Fin, List Unit) the functions exist by the host's recursion; the obligation concerns the abstract structure only.",
+      "prose_vs_code": "Statement in dag/derivation_dag.json and derivations/08_spine/codex_spine.md; no module exists for it. On the concrete carriers of DER-500 (Nat, Fin, List Unit) the functions exist by the host's recursion; the obligation concerns the abstract structure only.",
       "boundaries_assumptions": "Admission: S0_lean_core_host. Two routes are named and neither is taken: a Type-valued eliminator as a further clause with its price, or a recorded proof that the Prop-valued clause cannot do it. Classical.choice or an added axiom of unique choice does not discharge it under the repository's axiom rule.",
       "missing_unit": "Unit: (1) A Type-valued recursion clause as a structure field, with Nat and List Unit as instances.",
       "missing_integration": "Integration: (1) The sum as a function under that clause, shown to agree with the relation Plus of DER-500.",
@@ -3773,7 +3773,7 @@
     },
     "DER-600": {
       "soundness": "66 Lean theorems in OmegaCodex.Presentation, zero sorry, zero Classical.choice; axioms propext and Quot.sound only (receipt dag/derivations/06_wdp/evidence/lean_receipts/omega_codex_presentation_verification.json).",
-      "prose_vs_code": "code/rust/src/presentation/sameness.rs mirrors rel, refineRel, rounds, decideSame, readoutComparisons and lookupBudget and is tested on finite instances and a declared enumeration (37380 cases); behavioral.rs and rewriting.rs are adapters for DER-39 and DER-89 only. Rust operation counts are counts of that code, not Lean theorems.",
+      "prose_vs_code": "code/rust/presentation/sameness.rs mirrors rel, refineRel, rounds, decideSame, readoutComparisons and lookupBudget and is tested on finite instances and a declared enumeration (37380 cases); behavioral.rs and rewriting.rs are adapters for DER-39 and DER-89 only. Rust operation counts are counts of that code, not Lean theorems.",
       "boundaries_assumptions": "Finite carriers Fin n and Fin m, a finite context list cs, decidable readout equality; Same needs cs to list every context. lookupBudget is a supplied accounting expression and price_total an inequality about it, not a measured count. The coarsest-compression theorem takes a section as data. No lower bound on the n*m price.",
       "missing_unit": "Unit: Rust sameness tests on carriers above 3 states with 2 or more contexts.",
       "missing_integration": "Integration: a seam test instantiating Presentation for the DER-40 and DER-41 systems.",
@@ -3822,7 +3822,7 @@
       "boundaries_assumptions": "Admission: none beyond S0_lean_core_host. A citation of a metatheorem about a different system does not discharge it unless the system is shown to be the host used here.",
       "missing_unit": "Unit: (1) A stated model or interpretation, with its source, in which one of the principles fails for the host's rules.",
       "missing_integration": "Integration: (1) A record of which principles follow from Classical.choice in the host, kept apart from the modules that avoid it.",
-      "missing_e2e": "End-to-End: (1) A status line per principle in docs/codex_spine.md once a source is recorded.",
+      "missing_e2e": "End-to-End: (1) A status line per principle in derivations/08_spine/codex_spine.md once a source is recorded.",
       "missing_mutation": "Mutation: (1) None applies before a statement exists."
     },
     "OWE-201": {
@@ -3831,7 +3831,7 @@
       "boundaries_assumptions": "Admission: none beyond S0_lean_core_host and S1_off_diagonal_pair_witness. Adding formers to the closure list one by one does not discharge it; a stated universe of formers with an interpretation lemma, or a recorded obstruction, does.",
       "missing_unit": "Unit: (1) A coded universe with dependent formers and an interpretation lemma for at-most-one-point supplies.",
       "missing_integration": "Integration: (1) A list of every host former not covered by DER-401 with, for each, whether it yields two points from a one-point supply.",
-      "missing_e2e": "End-to-End: (1) The rung 1 entry of docs/codex_spine.md naming this node as what keeps the status at borrowed.",
+      "missing_e2e": "End-to-End: (1) The rung 1 entry of derivations/08_spine/codex_spine.md naming this node as what keeps the status at borrowed.",
       "missing_mutation": "Mutation: (1) None applies before a statement exists."
     },
     "OWE-202": {
@@ -3881,7 +3881,7 @@
     },
     "OWE-350": {
       "soundness": "Owed; no theorem. Untruncated univalence for finite presentations in a host with univalent identity types.",
-      "prose_vs_code": "Plan only (docs/cubical_agda_track.md); nothing installed or built.",
+      "prose_vs_code": "Plan only (derivations/08_finite_to_continuum/cubical_agda_track.md); nothing installed or built.",
       "boundaries_assumptions": "Admission univalent_identity_host_terms, named and used by no derived node.",
       "missing_unit": "Unit: (1) The structure identity principle for presentations in Cubical Agda.",
       "missing_integration": "Integration: (1) Line-by-line comparison of the Agda and Lean records.",
@@ -4584,7 +4584,7 @@
     "OWE-4546": {
       "soundness": "The historical obligation links to DER-10007 and the corresponding Lean receipt.",
       "prose_vs_code": "A checked result supplies the evidence on the extends_to link from DER-10007 to OWE-4546.",
-      "boundaries_assumptions": "Discharged by DER-10007. Recovered claim (low value): On the triangle, d1 d0 = 0 (d1_d0_cancellation); potential repairs compose, have identity and preserve d1 (repair_composition, repair_identity, repair_preserves_d1). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/NormalForms/BQNF.lean (sha256 655384d08220), d1_d0_cancellation, repair_*. A check exists (normal_forms/BQNF.lean:d1_d0_cancellation) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "boundaries_assumptions": "Discharged by DER-10007. Recovered claim (low value): On the triangle, d1 d0 = 0 (d1_d0_cancellation); potential repairs compose, have identity and preserve d1 (repair_composition, repair_identity, repair_preserves_d1). Read in ../atlas/ANA-005-SMPLX/000_normal_forms/lean4/SimplexNf/ExternalBqnf.lean (sha256 655384d08220), d1_d0_cancellation, repair_*. A check exists (normal_forms/BQNF.lean:d1_d0_cancellation) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
       "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
       "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
@@ -4593,7 +4593,7 @@
     "OWE-3387": {
       "soundness": "The historical obligation links to DER-10002 and DER-10008 and the corresponding Lean receipt.",
       "prose_vs_code": "A checked result supplies the evidence on the extends_to link from DER-10002 and DER-10008 to OWE-3387.",
-      "boundaries_assumptions": "Discharged by DER-10002 and DER-10008. Recovered claim (medium value): Circulation on the 3-cycle is invariant under all potential repairs, so a defect with nonzero circulation cannot be repaired to zero (non_exact_circulation_unrepairable). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/NormalForms/BQNF.lean (sha256 655384d08220), circulation_invariant_under_repairs, non_exact_circulation_unrepairable. A check exists (normal_forms/BQNF.lean:non_exact_circulation_unrepairable) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "boundaries_assumptions": "Discharged by DER-10002 and DER-10008. Recovered claim (medium value): Circulation on the 3-cycle is invariant under all potential repairs, so a defect with nonzero circulation cannot be repaired to zero (non_exact_circulation_unrepairable). Read in ../atlas/ANA-005-SMPLX/000_normal_forms/lean4/SimplexNf/ExternalBqnf.lean (sha256 655384d08220), circulation_invariant_under_repairs, non_exact_circulation_unrepairable. A check exists (normal_forms/BQNF.lean:non_exact_circulation_unrepairable) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
       "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
       "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
@@ -4602,7 +4602,7 @@
     "OWE-3389": {
       "soundness": "The historical obligation links to DER-10009 and the corresponding Lean receipt.",
       "prose_vs_code": "A checked result supplies the evidence on the extends_to link from DER-10009 to OWE-3389.",
-      "boundaries_assumptions": "Discharged by DER-10009. Recovered claim (medium value): Histories {1,5} and {2,3,4} share mean 3 but after inserting 9 have means 5 and 9/2, so no update rule on (mean, inserted value) is sound (report_insufficiency_scalar_mean). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/NormalForms/BQNF.lean (sha256 655384d08220), report_insufficiency_scalar_mean, updated_means_distinct. A check exists (normal_forms/BQNF.lean:report_insufficiency_scalar_mean) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "boundaries_assumptions": "Discharged by DER-10009. Recovered claim (medium value): Histories {1,5} and {2,3,4} share mean 3 but after inserting 9 have means 5 and 9/2, so no update rule on (mean, inserted value) is sound (report_insufficiency_scalar_mean). Read in ../atlas/ANA-005-SMPLX/000_normal_forms/lean4/SimplexNf/ExternalBqnf.lean (sha256 655384d08220), report_insufficiency_scalar_mean, updated_means_distinct. A check exists (normal_forms/BQNF.lean:report_insufficiency_scalar_mean) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
       "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
       "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
@@ -4611,7 +4611,7 @@
     "OWE-3388": {
       "soundness": "The historical obligation links to DER-10010 and the corresponding Lean receipt.",
       "prose_vs_code": "A checked result supplies the evidence on the extends_to link from DER-10010 to OWE-3388.",
-      "boundaries_assumptions": "Discharged by DER-10010. Recovered claim (medium value): The (SUM,COUNT) extension separates these fibres and supports sound insert, update and delete; deleting from an empty (SUM,COUNT) is refused. Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/NormalForms/BQNF.lean (sha256 655384d08220), extended_representation_separates_fibers, extended_*_sound, empty_sum_count_delete_is_refused. A check exists (normal_forms/BQNF.lean:extended_representation_separates_fibers) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "boundaries_assumptions": "Discharged by DER-10010. Recovered claim (medium value): The (SUM,COUNT) extension separates these fibres and supports sound insert, update and delete; deleting from an empty (SUM,COUNT) is refused. Read in ../atlas/ANA-005-SMPLX/000_normal_forms/lean4/SimplexNf/ExternalBqnf.lean (sha256 655384d08220), extended_representation_separates_fibers, extended_*_sound, empty_sum_count_delete_is_refused. A check exists (normal_forms/BQNF.lean:extended_representation_separates_fibers) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
       "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
       "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
@@ -4620,7 +4620,7 @@
     "OWE-4547": {
       "soundness": "The historical obligation links to DER-10011 and the corresponding Lean receipt.",
       "prose_vs_code": "A checked result supplies the evidence on the extends_to link from DER-10011 to OWE-4547.",
-      "boundaries_assumptions": "Discharged by DER-10011. Recovered claim (low value): A balanced edge defect has zero circulation yet is not cancelled by the zero potential (exact zero circulation is not the zero potential). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/NormalForms/BQNF.lean (sha256 655384d08220), exact_zero_circulation_is_not_the_zero_potential, zero_potential_does_not_cancel_balanced_defect. A check exists (normal_forms/BQNF.lean:zero_potential_does_not_cancel_balanced_defect) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "boundaries_assumptions": "Discharged by DER-10011. Recovered claim (low value): A balanced edge defect has zero circulation yet is not cancelled by the zero potential (exact zero circulation is not the zero potential). Read in ../atlas/ANA-005-SMPLX/000_normal_forms/lean4/SimplexNf/ExternalBqnf.lean (sha256 655384d08220), exact_zero_circulation_is_not_the_zero_potential, zero_potential_does_not_cancel_balanced_defect. A check exists (normal_forms/BQNF.lean:zero_potential_does_not_cancel_balanced_defect) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
       "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
       "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
@@ -4629,7 +4629,7 @@
     "OWE-4548": {
       "soundness": "The historical obligation links to DER-10012 and the corresponding Lean receipt.",
       "prose_vs_code": "A checked result supplies the evidence on the extends_to link from DER-10012 to OWE-4548.",
-      "boundaries_assumptions": "Discharged by DER-10012. Recovered claim (low value): An obstruction routes to the extension, and without extension the remainder is retained (obstruction_routes_to_extension, unextended_obstruction_retains_remainder). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/NormalForms/BQNF.lean (sha256 655384d08220), obstruction_routes_to_extension. A check exists (normal_forms/BQNF.lean:obstruction_routes_to_extension) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "boundaries_assumptions": "Discharged by DER-10012. Recovered claim (low value): An obstruction routes to the extension, and without extension the remainder is retained (obstruction_routes_to_extension, unextended_obstruction_retains_remainder). Read in ../atlas/ANA-005-SMPLX/000_normal_forms/lean4/SimplexNf/ExternalBqnf.lean (sha256 655384d08220), obstruction_routes_to_extension. A check exists (normal_forms/BQNF.lean:obstruction_routes_to_extension) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "missing_unit": "Unit: (1) Evidence is recorded at the referenced derived node.",
       "missing_integration": "Integration: (1) Further coverage belongs to the referenced derived node.",
       "missing_e2e": "End-to-End: (1) A regression exercises the historical-obligation link convention.",
@@ -11900,7 +11900,7 @@
       ],
       "missing_integration_tests": [
         "Upstream integration tests verifying DER-01 and DER-02 feed into DER-86.",
-        "Receipt integration tests checking dag/derivations/01_pregenesis/lean_receipts/occurrence_ladder_verification.json SHA-256 and theorem coverage.",
+        "Receipt integration tests checking dag/derivations/01_pregenesis/lean_receipts_occurrence_ladder_verification.json SHA-256 and theorem coverage.",
         "Admission integration tests verifying S0_lean_core_host and S4_constructor_Ind_Dis_Ref edges."
       ],
       "missing_end_to_end_tests": [
@@ -19746,8 +19746,8 @@
       "current_coverage": {
         "lean_theorems_count": 79,
         "python_checks": [
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g07/src/bin/check_succession_naturals.rs",
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g07/bin/check_succession_naturals.rs",
           "code/rust/checks/checks_g07/tests/test_check_succession_naturals.rs"
         ],
         "standalone_python_mechanization": true,
@@ -19784,8 +19784,8 @@
       "current_coverage": {
         "lean_theorems_count": 24,
         "python_checks": [
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g07/src/bin/check_source_coding.rs",
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g07/bin/check_source_coding.rs",
           "code/rust/checks/checks_g07/tests/test_check_source_coding.rs"
         ],
         "standalone_python_mechanization": true,
@@ -19821,8 +19821,8 @@
       "current_coverage": {
         "lean_theorems_count": 38,
         "python_checks": [
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g07/src/bin/check_source_coding.rs",
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g07/bin/check_source_coding.rs",
           "code/rust/checks/checks_g07/tests/test_check_source_coding.rs"
         ],
         "standalone_python_mechanization": true,
@@ -19915,7 +19915,7 @@
       "current_coverage": {
         "lean_theorems_count": 6,
         "python_checks": [
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g09/tests/test_owe41_counterexample_mutations.rs"
         ],
         "standalone_python_mechanization": true,
@@ -19947,10 +19947,10 @@
       "current_coverage": {
         "lean_theorems_count": 66,
         "rust_checks": [
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/src/presentation/sameness.rs"
+          "code/rust/presentation/sameness.rs"
         ],
         "meta_validation_only": false,
         "incoming_edge_count": 5,
@@ -19985,7 +19985,7 @@
         "incoming_edge_count": 4,
         "outgoing_edge_count": 4,
         "rust_checks": [
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g09/tests/test_located_cell_prices_mutations.rs",
           "code/rust/tests/spine/supply.rs"
         ]
@@ -20021,7 +20021,7 @@
         "incoming_edge_count": 9,
         "outgoing_edge_count": 1,
         "rust_checks": [
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g09/tests/test_twoness_supply_mutations.rs",
           "code/rust/tests/spine/supply.rs"
         ]
@@ -20057,7 +20057,7 @@
         "incoming_edge_count": 4,
         "outgoing_edge_count": 2,
         "rust_checks": [
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g09/tests/test_pointing_extraction_mutations.rs",
           "code/rust/tests/spine/supply.rs"
         ]
@@ -20093,7 +20093,7 @@
         "incoming_edge_count": 2,
         "outgoing_edge_count": 1,
         "rust_checks": [
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g09/tests/test_horn_above_point_converse_mutations.rs",
           "code/rust/tests/spine/supply.rs"
         ]
@@ -20166,7 +20166,7 @@
         "A list of every host former not covered by DER-401 with its outcome on a one-point supply."
       ],
       "missing_end_to_end_tests": [
-        "The rung 1 entry of docs/codex_spine.md naming this node."
+        "The rung 1 entry of derivations/08_spine/codex_spine.md naming this node."
       ],
       "missing_mutation_tests": [
         "None applies before a statement exists."
@@ -20211,8 +20211,8 @@
       "current_coverage": {
         "lean_theorems_count": 12,
         "python_checks": [
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g08/src/bin/check_presentation_identity.rs",
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/bin/check_presentation_identity.rs",
           "code/rust/checks/checks_g08/tests/test_check_presentation_identity.rs"
         ],
         "standalone_python_mechanization": true,
@@ -20243,8 +20243,8 @@
       "current_coverage": {
         "lean_theorems_count": 12,
         "python_checks": [
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
-          "code/rust/checks/checks_g08/src/bin/check_presentation_identity.rs",
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g08/bin/check_presentation_identity.rs",
           "code/rust/checks/checks_g08/tests/test_check_presentation_identity.rs"
         ],
         "standalone_python_mechanization": true,
@@ -20276,7 +20276,7 @@
       "current_coverage": {
         "lean_theorems_count": 13,
         "python_checks": [
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g08/tests/test_check_reach_certificate.rs"
         ],
         "standalone_python_mechanization": true,
@@ -20307,7 +20307,7 @@
       "current_coverage": {
         "lean_theorems_count": 14,
         "python_checks": [
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g08/tests/test_check_reach_certificate.rs"
         ],
         "standalone_python_mechanization": true,
@@ -20523,7 +20523,7 @@
           "code/rust/tests/port/wdp.rs"
         ],
         "rust_modules": [
-          "code/rust/src/wdp/chapters/ch02_residuals_witness.rs"
+          "code/rust/wdp/chapters/ch02_residuals_witness.rs"
         ],
         "meta_validation_only": false,
         "incoming_edge_count": 1,
@@ -20888,7 +20888,7 @@
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [
-          "code/rust/checks/checks_g07/src/bin/check_fixed_basis_fit.rs",
+          "code/rust/checks/checks_g07/bin/check_fixed_basis_fit.rs",
           "code/rust/checks/checks_g07/tests/test_fixed_basis_fit.rs"
         ],
         "rust_modules": [],
@@ -20951,10 +20951,10 @@
         "rust_checks": [
           "code/rust/tests/spine/information.rs",
           "code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/src/spine/information/lggr_five_trace.rs"
+          "code/rust/math/information_theory/information/lggr_five_trace.rs"
         ],
         "meta_validation_only": false,
         "incoming_edge_count": 3,
@@ -20985,7 +20985,7 @@
         "lean_theorems_count": 7,
         "rust_checks": [
           "code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [],
         "meta_validation_only": false,
@@ -21015,7 +21015,7 @@
       "current_coverage": {
         "lean_theorems_count": 4,
         "rust_checks": [
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g08/tests/test_observer_readout.rs"
         ],
         "rust_modules": [],
@@ -21109,7 +21109,7 @@
       "current_coverage": {
         "lean_theorems_count": 4,
         "rust_checks": [
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g08/tests/test_woland_final_candidate.rs"
         ],
         "rust_modules": [],
@@ -21141,7 +21141,7 @@
       "current_coverage": {
         "lean_theorems_count": 4,
         "rust_checks": [
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g08/tests/test_woland_acceptance_successor.rs"
         ],
         "rust_modules": [],
@@ -21173,7 +21173,7 @@
       "current_coverage": {
         "lean_theorems_count": 6,
         "rust_checks": [
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g08/tests/test_woland_successor_recheck.rs"
         ],
         "rust_modules": [],
@@ -21208,10 +21208,10 @@
         "rust_checks": [
           "code/rust/tests/spine/information.rs",
           "code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/src/spine/information/lggr_kernel_composition.rs"
+          "code/rust/math/information_theory/information/lggr_kernel_composition.rs"
         ],
         "meta_validation_only": false,
         "incoming_edge_count": 3,
@@ -21243,10 +21243,10 @@
         "rust_checks": [
           "code/rust/tests/spine/information.rs",
           "code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/src/spine/information/lggr_evaluator_residual.rs"
+          "code/rust/math/information_theory/information/lggr_evaluator_residual.rs"
         ],
         "meta_validation_only": false,
         "incoming_edge_count": 5,
@@ -21278,10 +21278,10 @@
         "rust_checks": [
           "code/rust/tests/spine/information.rs",
           "code/rust/checks/checks_g09/tests/test_lggr_full_residual.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/src/spine/information/lggr_full_residual.rs"
+          "code/rust/math/information_theory/information/lggr_full_residual.rs"
         ],
         "meta_validation_only": false,
         "incoming_edge_count": 5,
@@ -21313,10 +21313,10 @@
         "rust_checks": [
           "code/rust/tests/spine/information.rs",
           "code/rust/checks/checks_g09/tests/test_lggr_cancellation.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/src/spine/information/lggr_cancellation.rs"
+          "code/rust/math/information_theory/information/lggr_cancellation.rs"
         ],
         "meta_validation_only": false,
         "incoming_edge_count": 3,
@@ -21348,10 +21348,10 @@
         "rust_checks": [
           "code/rust/tests/spine/information.rs",
           "code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/src/spine/information/lggr_metric_definitions.rs"
+          "code/rust/math/information_theory/information/lggr_metric_definitions.rs"
         ],
         "meta_validation_only": false,
         "incoming_edge_count": 4,
@@ -21383,10 +21383,10 @@
         "rust_checks": [
           "code/rust/tests/spine/information.rs",
           "code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/src/spine/information/lggr_count_gap.rs"
+          "code/rust/math/information_theory/information/lggr_count_gap.rs"
         ],
         "meta_validation_only": false,
         "incoming_edge_count": 3,
@@ -21418,10 +21418,10 @@
         "rust_checks": [
           "code/rust/tests/spine/information.rs",
           "code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/src/spine/information/lggr_local_dashboard.rs"
+          "code/rust/math/information_theory/information/lggr_local_dashboard.rs"
         ],
         "meta_validation_only": false,
         "incoming_edge_count": 4,
@@ -21453,10 +21453,10 @@
         "rust_checks": [
           "code/rust/tests/spine/information.rs",
           "code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/src/spine/information/lggr_local_quotient.rs"
+          "code/rust/math/information_theory/information/lggr_local_quotient.rs"
         ],
         "meta_validation_only": false,
         "incoming_edge_count": 5,
@@ -21488,10 +21488,10 @@
         "rust_checks": [
           "code/rust/tests/spine/information.rs",
           "code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/src/spine/information/lggr_normal_forms.rs"
+          "code/rust/math/information_theory/information/lggr_normal_forms.rs"
         ],
         "meta_validation_only": false,
         "incoming_edge_count": 4,
@@ -21523,10 +21523,10 @@
         "rust_checks": [
           "code/rust/tests/spine/information.rs",
           "code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/src/spine/information/lggr_zero_gate.rs"
+          "code/rust/math/information_theory/information/lggr_zero_gate.rs"
         ],
         "meta_validation_only": false,
         "incoming_edge_count": 4,
@@ -21558,10 +21558,10 @@
         "rust_checks": [
           "code/rust/tests/spine/information.rs",
           "code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/src/spine/information/lggr_decomposition.rs"
+          "code/rust/math/information_theory/information/lggr_decomposition.rs"
         ],
         "meta_validation_only": false,
         "incoming_edge_count": 4,
@@ -21593,10 +21593,10 @@
         "rust_checks": [
           "code/rust/tests/spine/information.rs",
           "code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/src/spine/information/lggr_signed_balance.rs"
+          "code/rust/math/information_theory/information/lggr_signed_balance.rs"
         ],
         "meta_validation_only": false,
         "incoming_edge_count": 5,
@@ -21628,10 +21628,10 @@
         "rust_checks": [
           "code/rust/tests/spine/information.rs",
           "code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/src/spine/information/lggr_two_rate_dashboard.rs"
+          "code/rust/math/information_theory/information/lggr_two_rate_dashboard.rs"
         ],
         "meta_validation_only": false,
         "incoming_edge_count": 6,
@@ -21663,10 +21663,10 @@
         "rust_checks": [
           "code/rust/tests/spine/information.rs",
           "code/rust/checks/checks_g09/tests/test_lggr_defect_moments.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/src/spine/information/lggr_defect_moments.rs"
+          "code/rust/math/information_theory/information/lggr_defect_moments.rs"
         ],
         "meta_validation_only": false,
         "incoming_edge_count": 8,
@@ -21698,10 +21698,10 @@
         "rust_checks": [
           "code/rust/tests/spine/information.rs",
           "code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/src/spine/information/lggr_ngd_exposure.rs"
+          "code/rust/math/information_theory/information/lggr_ngd_exposure.rs"
         ],
         "meta_validation_only": false,
         "incoming_edge_count": 6,
@@ -21733,10 +21733,10 @@
         "rust_checks": [
           "code/rust/tests/spine/information.rs",
           "code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/src/spine/information/lggr_diagnostic_quotient.rs"
+          "code/rust/math/information_theory/information/lggr_diagnostic_quotient.rs"
         ],
         "meta_validation_only": false,
         "incoming_edge_count": 7,
@@ -21768,10 +21768,10 @@
         "rust_checks": [
           "code/rust/tests/spine/information.rs",
           "code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/src/spine/information/lggr_packet_insufficiency.rs"
+          "code/rust/math/information_theory/information/lggr_packet_insufficiency.rs"
         ],
         "meta_validation_only": false,
         "incoming_edge_count": 5,
@@ -21803,10 +21803,10 @@
         "rust_checks": [
           "code/rust/tests/spine/information.rs",
           "code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/src/spine/information/lggr_one_bit_reconstruction.rs"
+          "code/rust/math/information_theory/information/lggr_one_bit_reconstruction.rs"
         ],
         "meta_validation_only": false,
         "incoming_edge_count": 6,
@@ -21838,10 +21838,10 @@
         "rust_checks": [
           "code/rust/tests/spine/information.rs",
           "code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/src/spine/information/lggr_defect_kind.rs"
+          "code/rust/math/information_theory/information/lggr_defect_kind.rs"
         ],
         "meta_validation_only": false,
         "incoming_edge_count": 7,
@@ -21873,10 +21873,10 @@
         "rust_checks": [
           "code/rust/tests/spine/information.rs",
           "code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/src/spine/information/lggr_bool_key.rs"
+          "code/rust/math/information_theory/information/lggr_bool_key.rs"
         ],
         "meta_validation_only": false,
         "incoming_edge_count": 8,
@@ -21908,10 +21908,10 @@
         "rust_checks": [
           "code/rust/tests/spine/information.rs",
           "code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/src/spine/information/lggr_carrier_kernel.rs"
+          "code/rust/math/information_theory/information/lggr_carrier_kernel.rs"
         ],
         "meta_validation_only": false,
         "incoming_edge_count": 3,
@@ -21943,10 +21943,10 @@
         "rust_checks": [
           "code/rust/tests/spine/information.rs",
           "code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/src/spine/information/lggr_global_failure.rs"
+          "code/rust/math/information_theory/information/lggr_global_failure.rs"
         ],
         "meta_validation_only": false,
         "incoming_edge_count": 4,
@@ -21975,7 +21975,7 @@
       "current_coverage": {
         "lean_theorems_count": 7,
         "rust_checks": [
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g08/tests/test_woland_newest_recheck.rs"
         ],
         "rust_modules": [],
@@ -22007,7 +22007,7 @@
       "current_coverage": {
         "lean_theorems_count": 7,
         "rust_checks": [
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g08/tests/test_woland_selected_recheck_verdict.rs"
         ],
         "rust_modules": [],
@@ -22041,7 +22041,7 @@
         "lean_theorems_count": 22,
         "rust_checks": [
           "code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [],
         "meta_validation_only": false,
@@ -22073,7 +22073,7 @@
         "lean_theorems_count": 11,
         "rust_checks": [
           "code/rust/checks/checks_g09/tests/test_constructive_rational_host.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [],
         "meta_validation_only": false,
@@ -22103,7 +22103,7 @@
       "current_coverage": {
         "lean_theorems_count": 6,
         "rust_checks": [
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g08/tests/test_woland_first_binding_mismatch.rs"
         ],
         "rust_modules": [],
@@ -22543,7 +22543,7 @@
         "lean_theorems_count": 44,
         "rust_checks": [
           "code/rust/checks/checks_g09/tests/test_f2_calculus.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [],
         "meta_validation_only": false,
@@ -22575,11 +22575,11 @@
         "lean_theorems_count": 15,
         "rust_checks": [
           "code/rust/checks/checks_g09/tests/test_f2_calculus.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs",
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs",
           "code/rust/checks/checks_g09/tests/test_activation_foc.rs"
         ],
         "rust_modules": [
-          "code/rust/checks/checks_g09/src/activation_foc.rs"
+          "code/rust/checks/checks_g09/activation_foc.rs"
         ],
         "meta_validation_only": false,
         "incoming_edge_count": 3,
@@ -22611,7 +22611,7 @@
         "lean_theorems_count": 20,
         "rust_checks": [
           "code/rust/checks/checks_g09/tests/test_single_crossing.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [],
         "meta_validation_only": false,
@@ -22672,10 +22672,10 @@
         "lean_theorems_count": 32,
         "rust_checks": [
           "code/rust/checks/checks_g09/tests/test_product_of_experts.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/checks/checks_g09/src/product_of_experts.rs"
+          "code/rust/checks/checks_g09/product_of_experts.rs"
         ],
         "meta_validation_only": false,
         "incoming_edge_count": 4,
@@ -22735,10 +22735,10 @@
         "lean_theorems_count": 24,
         "rust_checks": [
           "code/rust/checks/checks_g09/tests/test_expert_aggregation.rs",
-          "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+          "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
         ],
         "rust_modules": [
-          "code/rust/checks/checks_g09/src/expert_aggregation.rs"
+          "code/rust/checks/checks_g09/expert_aggregation.rs"
         ],
         "meta_validation_only": false,
         "incoming_edge_count": 4,
@@ -22771,8 +22771,8 @@
           "code/rust/checks/checks_g09/tests/test_lggr_synthetic_figures.rs"
         ],
         "rust_modules": [
-          "code/rust/checks/checks_g09/src/lggr_synthetic_figures.rs",
-          "code/rust/checks/checks_g09/src/lggr_synthetic_render.rs",
+          "code/rust/checks/checks_g09/lggr_synthetic_figures.rs",
+          "code/rust/checks/checks_g09/lggr_synthetic_render.rs",
           "code/rust/checks/checks_g09/src/bin/reproduce_lggr_synthetic_figures.rs"
         ],
         "meta_validation_only": false,
@@ -22802,10 +22802,10 @@
           "code/rust/checks/checks_g09/tests/test_lggr_epk.rs"
         ],
         "rust_modules": [
-          "code/rust/checks/checks_g09/src/lggr_epk/mod.rs",
-          "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
-          "code/rust/checks/checks_g09/src/lggr_epk/kernel.rs",
-          "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs"
+          "code/rust/checks/checks_g09/lggr_epk/mod.rs",
+          "code/rust/checks/checks_g09/lggr_epk/data.rs",
+          "code/rust/checks/checks_g09/lggr_epk/kernel.rs",
+          "code/rust/checks/checks_g09/lggr_epk/metrics.rs"
         ],
         "meta_validation_only": false,
         "incoming_edge_count": 15,

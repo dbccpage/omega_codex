@@ -58,7 +58,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp_genesis_bridges/policy_adapter.rs",
+      "path": "code/rust/wdp/genesis_bridges/policy_adapter.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -84,7 +84,7 @@
     "parents": [
       "TFQ-0636"
     ],
-    "primary_rust_module": "code/rust/src/wdp_genesis_bridges/policy_adapter.rs",
+    "primary_rust_module": "code/rust/wdp/genesis_bridges/policy_adapter.rs",
     "stage": "06_wdp",
     "uuid": "49dcac28-52f2-53f7-9ebd-03a590d83f65"
   },

@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16602. Recovered claim (low value): Inhabited irreflexive relation census: 0, 3, 63, 4095 on |C|=1..4 (2^{n(n-1)}-1) Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/2_mark_alone.md (sha256 7fb55c20bcba), census section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16602. Recovered claim (low value): Inhabited irreflexive relation census: 0, 3, 63, 4095 on |C|=1..4 (2^{n(n-1)}-1) Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_2_mark_alone.md (sha256 7fb55c20bcba), census section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "5e99a55f9b578ced959689d8b667e1af5f478d79b10b372adfc89a328bfdeb47",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

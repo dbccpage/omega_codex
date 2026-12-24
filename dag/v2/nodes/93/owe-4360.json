@@ -3,7 +3,7 @@
     {
       "content_sha256": "eb8e353420d8a745725b8fa22fbdccb6f27e78f8fbb1efba02f08f7932f3f62a",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/GrammarDepthCeiling.lean",
+      "path": "fm/lean/Aleph/0.8.4.1.1.GrammarDepthCeiling.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24360. Recovered claim (low value): Nesting a declared unary operator to any depth over a term with declared symbols/operators introduces no undeclared symbol or operator (fixed_alphabet_nesting_preserves_declarations) Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/GrammarDepthCeiling.lean (sha256 eb8e353420d8), lines 49-85. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-24360. Recovered claim (low value): Nesting a declared unary operator to any depth over a term with declared symbols/operators introduces no undeclared symbol or operator (fixed_alphabet_nesting_preserves_declarations) Read in ../../../../fm/lean/Aleph/0.8.4.1.1.GrammarDepthCeiling.lean (sha256 eb8e353420d8), lines 49-85. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "ff71f629027677fe5f4e502256ac36c091945f791512c4099a314d65cb9a041f",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

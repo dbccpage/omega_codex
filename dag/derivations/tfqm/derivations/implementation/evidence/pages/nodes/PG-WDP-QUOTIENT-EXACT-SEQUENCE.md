@@ -69,7 +69,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `2ee150c2744e6b60bf7d2db1c630bd44d1a62fd76aae37e510d24788a46db866`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json (WdpQuotientSequence)
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json) (module `WdpQuotientSequence`): recorded sha256 `2ee150c2744e6b60bf7d2db1c630bd44d1a62fd76aae37e510d24788a46db866` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json](../../../../../../evidence/lean_receipts/pfp_batch01_lean_replay.json) (module `WdpQuotientSequence`): recorded sha256 `2ee150c2744e6b60bf7d2db1c630bd44d1a62fd76aae37e510d24788a46db866` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build WdpQuotientSequence`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -93,25 +93,25 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Rust: `code/rust/src/wdp/cochains.rs`
+### Rust: `code/rust/wdp/cochains.rs`
 
-- file: [code/rust/src/wdp/cochains.rs](../../../../../../code/rust/src/wdp/cochains.rs)
+- file: [code/rust/wdp/cochains.rs](../../../../../../../../code/rust/wdp/cochains.rs)
 - sha256 (`bytes`): `bce64c50b35d13c08ca49e02105d5ce0562e012b50524c0d7f32b66cc6f72886`
 - cited in: record TFQ-0345
 - note: no test is cited for this symbol; its crate is tfqm_wdp
 - counts toward the grade: yes
 
-### Rust: `code/rust/src/wdp/fenchel_duality.rs`
+### Rust: `code/rust/wdp/fenchel_duality.rs`
 
-- file: [code/rust/src/wdp/fenchel_duality.rs](../../../../../../code/rust/src/wdp/fenchel_duality.rs)
+- file: [code/rust/wdp/fenchel_duality.rs](../../../../../../../../code/rust/wdp/fenchel_duality.rs)
 - sha256 (`bytes`): `360e9e471410fe21c5e316c6e60dd9a3181ec213e6bd15842dae7d90c1b28103`
 - cited in: record TFQ-0348
 - note: no test is cited for this symbol; its crate is tfqm_wdp
 - counts toward the grade: yes
 
-### Rust: `code/rust/src/wdp/obstruction.rs`
+### Rust: `code/rust/wdp/obstruction.rs`
 
-- file: [code/rust/src/wdp/obstruction.rs](../../../../../../code/rust/src/wdp/obstruction.rs)
+- file: [code/rust/wdp/obstruction.rs](../../../../../../../../code/rust/wdp/obstruction.rs)
 - sha256 (`bytes`): `30b2b590d0fb59ab9f01eb5f5ee924651ae5c2d391628a48ec57b88f3620fc29`
 - cited in: record TFQ-0345, record TFQ-0348
 - note: no test is cited for this symbol; its crate is tfqm_wdp

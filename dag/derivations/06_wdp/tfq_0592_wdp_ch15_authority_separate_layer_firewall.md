@@ -14,7 +14,7 @@ ledger_rows:
 lean_module: "WitnessedDifference.WdpBatch6"
 lean_theorems:
   - "WitnessedDifference.WdpBatch6.receipt_verification_independent_of_jurisdiction"
-rust_oracle: "code/rust/src/wdp/chapters/ch15_authority_isolation.rs"
+rust_oracle: "code/rust/wdp/chapters/ch15_authority_isolation.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"

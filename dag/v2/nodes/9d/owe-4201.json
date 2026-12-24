@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Resolved by DER-32201 (fixture_results). Recovered claim (low value): Rust fixtures F01-F15 Read in dag/derivations/integration/der_349_accountability_instances.md (sha256 b1134ddfb061), fixtures. A check exists (code/rust/src/checks/checks_g05 tests/test_accountability_fixtures.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Resolved by DER-32201 (fixture_results). Recovered claim (low value): Rust fixtures F01-F15 Read in dag/derivations/integration/der_349_accountability_instances.md (sha256 b1134ddfb061), fixtures. A check exists (code/rust/checks/checks_g05 tests/test_accountability_fixtures.rs) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "fb77cf16d7adfb364475daebd79dd71bbb5bbd1242bb3827061f08dfed219b84",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

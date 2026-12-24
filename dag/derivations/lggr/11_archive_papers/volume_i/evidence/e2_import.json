@@ -30,17 +30,17 @@
         "status": "modified"
       },
       {
-        "path": "atlas/atlas.md",
+        "path": "atlas/documentation/claims_and_dag/atlas.md",
         "sha": "c6dce4d35acb85f09c25a3ab7289b64d3f11e9f0",
         "status": "modified"
       },
       {
-        "path": "atlas/atlas_change_log.md",
+        "path": "atlas/documentation/claims_and_dag/atlas_change_log.md",
         "sha": "a7c972ca3589116c2f6fb14fa10ace8b4ca64dc1",
         "status": "modified"
       },
       {
-        "path": "atlas/atlas_claim_ledger.md",
+        "path": "atlas/documentation/claims_and_dag/atlas_claim_ledger.md",
         "sha": "39cbd817b345d2533f77177ce6aa08974110f0a0",
         "status": "modified"
       },
@@ -75,12 +75,12 @@
         "status": "modified"
       },
       {
-        "path": "code/rust/src/spine/information.rs",
+        "path": "code/rust/math/information_theory/information.rs",
         "sha": "ae316a96aba1a760c225781a9348fe5ebf72d5ba",
         "status": "modified"
       },
       {
-        "path": "code/rust/src/spine/information/lggr_count_gap.rs",
+        "path": "code/rust/math/information_theory/information/lggr_count_gap.rs",
         "sha": "fd2782854290a7525d607d4c848c18dcb65efe24",
         "status": "added"
       },
@@ -180,12 +180,12 @@
         "status": "modified"
       },
       {
-        "path": "docs/gated_execution_receipts/test_lggr_count_gap.json",
+        "path": "../../../../integration/verification/evidence/gated_execution_receipts/test_lggr_count_gap.json",
         "sha": "42206d58e3e4447346ba9500c8be3eade4607a04",
         "status": "added"
       },
       {
-        "path": "docs/lean_receipt_modules.json",
+        "path": "../../../../integration/verification/lean_receipt_modules.json",
         "sha": "50f657d1c5e39837d95ffd565c6b6c6db53b7e02",
         "status": "modified"
       },
@@ -200,17 +200,17 @@
         "status": "added"
       },
       {
-        "path": "research/products/2026-11-13_omega_products/s4/review/e2_integration/README.md",
+        "path": "../../../../integration/omega_products_2026-11-13/s4/review/e2_integration/README.md",
         "sha": "b9609df4eec440ea3fa61589061e931d7ea776cb",
         "status": "added"
       },
       {
-        "path": "research/products/2026-11-13_omega_products/s4/review/e2_integration/circuit_lean_receipt.json",
+        "path": "../../../../integration/omega_products_2026-11-13/s4/review/e2_integration/circuit_lean_receipt.json",
         "sha": "406b8ddfe6d7340fcea83415077ccf6321211293",
         "status": "added"
       },
       {
-        "path": "research/products/2026-11-13_omega_products/s4/review/e2_integration/s3_regression_lean_receipt.json",
+        "path": "../../../../integration/omega_products_2026-11-13/s4/review/e2_integration/s3_regression_lean_receipt.json",
         "sha": "755c0ea25d9d11d3dafae6a664999b53c3673c1b",
         "status": "added"
       }
@@ -224,21 +224,21 @@
         "match": true
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean",
+        "path": "atlas/ANA-090-LGGR-I/lean4/02_delta_partition.lean",
         "expected": "46cb89b84053de3048ac1083ec186732d00d30029ece2dac2fa85e1bdc44ca18",
         "mode": "raw",
         "sha256": "46cb89b84053de3048ac1083ec186732d00d30029ece2dac2fa85e1bdc44ca18",
         "match": true
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.md",
         "expected": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
         "mode": "raw",
         "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
         "match": true
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "path": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels_claim_ledger.md",
         "expected": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
         "mode": "raw",
         "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
@@ -252,14 +252,14 @@
         "match": true
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean",
+        "path": "atlas/ANA-090-LGGR-I/lean4/07_dashboard_insufficiency.lean",
         "expected": "a27218d2d7bde525a21f8665c9c1d8d5083a0bf744f6717bf76fc46b9d42cbfe",
         "mode": "raw",
         "sha256": "a27218d2d7bde525a21f8665c9c1d8d5083a0bf744f6717bf76fc46b9d42cbfe",
         "match": true
       },
       {
-        "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean",
+        "path": "atlas/ANA-090-LGGR-I/lean4/12_signed_defect_balance.lean",
         "expected": "9896afe762875a3b3a129f3cc72a46fa2f3bdb3409a09e713f8762363b515a0a",
         "mode": "raw",
         "sha256": "9896afe762875a3b3a129f3cc72a46fa2f3bdb3409a09e713f8762363b515a0a",
@@ -282,7 +282,7 @@
     ]
   },
   "execution_receipt": {
-    "path": "docs/gated_execution_receipts/test_lggr_count_gap.json",
+    "path": "../../../../integration/verification/evidence/gated_execution_receipts/test_lggr_count_gap.json",
     "commit": "def1d258db66d2ebd6e186ac168582ed9d91eb17",
     "commit_is_ancestor_of_pr_head": true,
     "all_bound_hashes_match": true
@@ -321,7 +321,7 @@
         "tests_passed": 4,
         "false_variants_rejected": 8,
         "original_compiles": true,
-        "receipt": "docs/gated_execution_receipts/test_lggr_count_gap.json",
+        "receipt": "../../../../integration/verification/evidence/gated_execution_receipts/test_lggr_count_gap.json",
         "commit": "def1d258db66d2ebd6e186ac168582ed9d91eb17"
       },
       "lake_build": {

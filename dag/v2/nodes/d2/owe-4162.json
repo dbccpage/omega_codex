@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16763. Recovered claim (low value): multi_loop_hodge_codebase_cup_and_harmonic_kernel_audit: Orthogonal Hodge energy decomposition & cup-product surcharge floor law: - For any non-negative exact, coexact, harmonic, and cup-product defect energies `e_ex ≥ 0`, `e_co ≥ 0`, `e_harm ≥ 0`, `cup_abs ≥ 0` on the 2-loop 2-complex `K = T_filled Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L5282. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.multi_loop_hodge_codebase_cup_and_harmonic_kernel_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16763. Recovered claim (low value): multi_loop_hodge_codebase_cup_and_harmonic_kernel_audit: Orthogonal Hodge energy decomposition & cup-product surcharge floor law: - For any non-negative exact, coexact, harmonic, and cup-product defect energies `e_ex ≥ 0`, `e_co ≥ 0`, `e_harm ≥ 0`, `cup_abs ≥ 0` on the 2-loop 2-complex `K = T_filled Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L5282. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.multi_loop_hodge_codebase_cup_and_harmonic_kernel_audit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "78c0baf60c581cec6e9bca36204b1c70dd5b243a217c992d5d454a218a56838e",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

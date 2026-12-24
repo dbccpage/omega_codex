@@ -3,7 +3,7 @@
     {
       "content_sha256": "c2ec0c7af57953ab3c7f31d31391b465fbfe8030a1145f9dc9b5bed9dd09a81a",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/involution_primitive_WIR_PRIMITIVE_ANSWER_fable.md",
+      "path": "dag/derivations/01_pregenesis/involution_primitive_wir_primitive_answer_fable.md",
       "role": "document_reference"
     }
   ],
@@ -28,7 +28,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (medium value): imp_o_d: the one-way reading O implies D. Read in dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md (sha256 294f93197103), N9. Discharged by DER-705.",
+  "statement": "Recovered claim (medium value): imp_o_d: the one-way reading O implies D. Read in dag/derivations/01_pregenesis/involution_primitive_wir_primitive_answer_fable.md (sha256 294f93197103), N9. Discharged by DER-705.",
   "statement_sha256": "911650687bd397a1bbd5b620d0527124a3f80f5279df474fe2f2be06a4b49906",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

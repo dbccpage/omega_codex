@@ -59,7 +59,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/chapters/ch11_intersubjective_descent.rs",
+      "path": "code/rust/wdp/chapters/ch11_intersubjective_descent.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -85,7 +85,7 @@
     "parents": [
       "TFQ-0553"
     ],
-    "primary_rust_module": "code/rust/src/wdp/chapters/ch11_intersubjective_descent.rs",
+    "primary_rust_module": "code/rust/wdp/chapters/ch11_intersubjective_descent.rs",
     "stage": "06_wdp",
     "uuid": "b0561dbe-9604-5315-9093-f5466bc7725a"
   },

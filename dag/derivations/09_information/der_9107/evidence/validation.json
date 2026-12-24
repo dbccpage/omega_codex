@@ -25,7 +25,7 @@
       "tests_passed": 4,
       "false_variants_rejected": 8,
       "original_compiles": true,
-      "receipt": "docs/gated_execution_receipts/test_lggr_local_dashboard.json",
+      "receipt": "../../../integration/verification/evidence/gated_execution_receipts/test_lggr_local_dashboard.json",
       "commit": "22275e31954be7d59ca3d7c88581803b3fc25c8f"
     },
     "lake_build": {

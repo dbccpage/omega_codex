@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (medium value): minorsPositive decides 'all leading principal minors > 0' and is used for level 005's form_positive; no Lean theorem links it to positive definiteness of the symmetric Gram form. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/engine/lean/ExactRat/Linear.lean:minorsPositive. Listed in the legacy claim map legacy_2026-11-10/PFP-32.map.json as PFP-32/minors-positive-not-sylvester; main carries only a special case or weaker form (code/rust/src/checks/checks_g06/src/regge_rational_turn.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (medium value): minorsPositive decides 'all leading principal minors > 0' and is used for level 005's form_positive; no Lean theorem links it to positive definiteness of the symmetric Gram form. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/engine/lean/ExactRat/Linear.lean:minorsPositive. Listed in the legacy claim map legacy_2026-11-10/PFP-32.map.json as PFP-32/minors-positive-not-sylvester; main carries only a special case or weaker form (code/rust/checks/checks_g06/regge_rational_turn.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "dc5c4e6b8816fe2593131cf84359f9591a7b4d5e53eda76e190c5055d72f5720",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

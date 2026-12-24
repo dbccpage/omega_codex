@@ -1,0 +1,81 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:cauchy_completion_witness:v0.1.0
+title: CauchyCompletionWitness Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: witness-record
+  symbol: W_C(seq, L, d, N(epsilon))
+  ascii_symbol: cauchy_completion_witness
+  notation: W_C(seq, L, d, N(epsilon))
+  domain:
+  - 'sequence_hash: SHA-256 hash of the Cauchy sequence representation'
+  - 'limit_element_hash: SHA-256 hash of the limit element in the completion'
+  - 'metric_hash: SHA-256 hash of the metric or distance function'
+  - 'convergence_bound: epsilon-N function or enriched-hom bound data'
+  - 'carrier_schema_hash: SHA-256 hash of the carrier space schema'
+  - 'witness_hash: SHA-256 hash of entire witness structure'
+  codomain:
+    description: 'A structured record containing sequence identification, convergence data, limit element hash, and metric/distance function reference.
+
+      '
+requirements:
+  required_structures:
+  - Cauchy sequence must have a valid hash identifier
+  - Limit element must have a valid hash in the completed space
+  - Metric or distance function must be identified by hash
+  - Convergence bound data must be present and finite
+  - Witness hash must match canonical hash of witness structure
+laws:
+- 'The witnessed sequence must satisfy the Cauchy criterion: for every epsilon > 0, there exists N such that d(x_m, x_n) < epsilon for all m, n >= N'
+- The limit element L must satisfy d(x_n, L) -> 0 as n -> infinity, with witnessed convergence rate
+- The distance function must satisfy metric axioms (non-negativity, symmetry, triangle inequality)
+- Convergence verification must be deterministic and reproducible
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Floating-point convergence bounds must use declared precision policy
+relationships:
+- urn:math:contract:CanonicalBytes:v0.1.0 serves as Deterministic serialization of sequence and limit data
+- urn:math:contract:CanonicalHashDomain:v0.1.0 serves as Hash domain for sequence and metric hashes
+negative_tests:
+- Reject witness with missing sequence hash
+- Reject witness with missing limit element hash
+- Reject witness with missing metric hash
+- Reject witness with empty or malformed convergence bound
+- Reject witness whose hash does not match canonical computation
+- Reject convergence verification with non-positive epsilon
+doctrine:
+  summary: CauchyCompletionWitness records the deterministic verification that a Cauchy sequence in a metric space, normed space, or enriched category converges to a limit within the completed structure. It captures the sequence identification, the convergence bound, the limit element hash, and the epsilon-delta or enriched-hom verification data. This witness enables replay of convergence proofs and completion verification without re-executing the full sequence computation.
+  non_role:
+  - Does not classify admissibility or emit policy decisions
+  - Does not emit certificates or terminalize
+  - Does not produce customer-facing claims
+  - Does not construct the completion itself
+  - Does not prove uniqueness of limits
+wip:
+- Define exact convergence bound representation (epsilon-N pairs vs. rate function)
+- Decide whether to support enriched-category Cauchy completion (beyond metric spaces)
+- Clarify floating-point precision policy for convergence verification
+- Contract is WIP pending convergence bound representation decision
+- Enriched-category Cauchy completion may require separate contract or extension
+- Integration with metric space and normed space contracts pending

@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16389. Recovered claim (medium value): recover_P5_source: for integer evaluators, proposal and action weights factorizing on members, flatKernel of proposal-weighted contributions over row pairs = matrixKernel of products of left/right (eval*proposal*action) sums. Read in fm/lean/Studies/N09Information/LggrProposalRecovery/ProposalRecovery.lean (sha256 f94e6d27a437), recover_P5_source. A check exists (fm/lean/Studies/N09Information/LggrProposalRecovery/ProposalRecovery.lean:LggrProposalRecovery.recover_P5_source) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16389. Recovered claim (medium value): recover_P5_source: for integer evaluators, proposal and action weights factorizing on members, flatKernel of proposal-weighted contributions over row pairs = matrixKernel of products of left/right (eval*proposal*action) sums. Read in fm/lean/Derivations/Studies/N09Information/LggrProposalRecovery/ProposalRecovery.lean (sha256 f94e6d27a437), recover_P5_source. A check exists (fm/lean/Derivations/Studies/N09Information/LggrProposalRecovery/ProposalRecovery.lean:LggrProposalRecovery.recover_P5_source) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "19065d5224d6392623de9979e8c9eaafceac1c716190c43e5df2d67cde056a50",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

@@ -45,13 +45,13 @@ C750 algebraic purity dichotomy (entropy_zero_iff_pure and Renyi-2 purity defici
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `fm/lean/DerivationDagQMClosure.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean`
 
-- file: [fm/lean/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
 - sha256 (`bytes`): `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154`
 - cited in: node.lean, record TFQ-0268
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json) (module `DerivationDagQMClosure`): recorded sha256 `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json) (module `DerivationDagQMClosure`): recorded sha256 `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build DerivationDagQMClosure`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -64,11 +64,11 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/Probability/EntropyDichotomy.lean`
 
-- file: [fm/lean/Math/Probability/EntropyDichotomy.lean](../../../../../../lean4/EntropyDichotomy.lean)
+- file: [fm/lean/Math/Probability/EntropyDichotomy.lean](../../../../../../../../fm/lean/Math/Probability/EntropyDichotomy.lean)
 - sha256 (`bytes`): `6bc9bc70f4328a35208832f5754cbffb2ac646cd8323d16d5dc0647b75f7f96c`
 - cited in: node.lean
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `EntropyDichotomy`): recorded sha256 `6bc9bc70f4328a35208832f5754cbffb2ac646cd8323d16d5dc0647b75f7f96c` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `EntropyDichotomy`): recorded sha256 `6bc9bc70f4328a35208832f5754cbffb2ac646cd8323d16d5dc0647b75f7f96c` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build EntropyDichotomy`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -80,11 +80,11 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/Probability/EntropyPurity.lean`
 
-- file: [fm/lean/Math/Probability/EntropyPurity.lean](../../../../../../lean4/EntropyPurity.lean)
+- file: [fm/lean/Math/Probability/EntropyPurity.lean](../../../../../../../../fm/lean/Math/Probability/EntropyPurity.lean)
 - sha256 (`bytes`): `3b79f31d0247f34d89832dffa1f1ab75503e49fe3b78514dcf008214e3f8230e`
 - cited in: node.lean
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `EntropyPurity`): recorded sha256 `3b79f31d0247f34d89832dffa1f1ab75503e49fe3b78514dcf008214e3f8230e` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) (module `EntropyPurity`): recorded sha256 `3b79f31d0247f34d89832dffa1f1ab75503e49fe3b78514dcf008214e3f8230e` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build EntropyPurity`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |

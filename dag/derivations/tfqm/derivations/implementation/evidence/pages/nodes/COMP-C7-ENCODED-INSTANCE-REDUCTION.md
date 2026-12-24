@@ -44,11 +44,11 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/Computation/ComputationC7EncodedInstanceReduction.lean`
 
-- file: [fm/lean/Math/Computation/ComputationC7EncodedInstanceReduction.lean](../../../../../../lean4/ComputationC7EncodedInstanceReduction.lean)
+- file: [fm/lean/Math/Computation/ComputationC7EncodedInstanceReduction.lean](../../../../../../../../fm/lean/Math/Computation/ComputationC7EncodedInstanceReduction.lean)
 - sha256 (`bytes`): `c7a37ac4d24f1a178f6ae1ae0811456eae15ca35a69ac6ea35b3dd263962f284`
 - cited in: node.lean, node.source, receipt dag/derivations/evidence/lean_receipts/campaign_comp-c7-encoded-instance-reduction_lean_replay.json (ComputationC7EncodedInstanceReduction), receipt dag/derivations/evidence/lean_receipts/pr_384_round2_replay.json (ComputationC7EncodedInstanceReduction), record TFQ-1310
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_comp-c7-encoded-instance-reduction_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_comp-c7-encoded-instance-reduction_lean_replay.json) (module `ComputationC7EncodedInstanceReduction`): recorded sha256 `c7a37ac4d24f1a178f6ae1ae0811456eae15ca35a69ac6ea35b3dd263962f284` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_comp-c7-encoded-instance-reduction_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_comp-c7-encoded-instance-reduction_lean_replay.json) (module `ComputationC7EncodedInstanceReduction`): recorded sha256 `c7a37ac4d24f1a178f6ae1ae0811456eae15ca35a69ac6ea35b3dd263962f284` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
   - receipt [dag/derivations/evidence/lean_receipts/pr_384_round2_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/pr_384_round2_replay.json) (module `ComputationC7EncodedInstanceReduction`): recorded sha256 `c7a37ac4d24f1a178f6ae1ae0811456eae15ca35a69ac6ea35b3dd263962f284` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build ComputationC7EncodedInstanceReduction`
 
@@ -75,14 +75,14 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/genesis_to_universal_computation.md`
 
-- file: [dag/derivations/29_computation/genesis_to_universal_computation.md](../../../../../../dag/derivations/29_computation/genesis_to_universal_computation.md)
+- file: [dag/derivations/29_computation/genesis_to_universal_computation.md](../../../../../../29_computation/genesis_to_universal_computation.md)
 - sha256 (`lf-normalised`): `169f6c039bf32feb2861178b7cd6ebf5b97e3e55734a5d473f8ad52a9fef8616`
 - cited in: node.source
 - counts toward the grade: yes
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1310_comp_c7_encoded_instance_reduction.md`
 
-- file: [dag/derivations/29_computation/tfq_1310_comp_c7_encoded_instance_reduction.md](../../../../../../dag/derivations/29_computation/tfq_1310_comp_c7_encoded_instance_reduction.md)
+- file: [dag/derivations/29_computation/tfq_1310_comp_c7_encoded_instance_reduction.md](../../../../../../29_computation/tfq_1310_comp_c7_encoded_instance_reduction.md)
 - sha256 (`lf-normalised`): `dbf14eb020b31a240263230a8698f43b16e62d4e3c38e1a25a0eb49305dce2dc`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1310

@@ -8,7 +8,7 @@ The [paper collection](../../../atlas/papers/004_cognitive_warfare_and_limits_of
 
 ## Rust workspace relocation
 
-The [perception-divergence](../../../code/rust/src/divergence/Cargo.toml) and [code manipulation arena](../../../code/rust/src/code_manipulation/Cargo.toml) packages retain their libraries, CLIs and integration suites. Run both from the repository root with `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p perception-divergence -p code_manipulation`. The original source inventory records the paths in the source repository.
+The [perception-divergence](../../../code/rust/divergence/Cargo.toml) and [code manipulation arena](../../../code/rust/code_manipulation/Cargo.toml) packages retain their libraries, CLIs and integration suites. Run both from the repository root with `cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p perception-divergence -p code_manipulation`. The original source inventory records the paths in the source repository.
 
 The [inquiry-boundary package](../../../code/rust/src/cognitive_warfare/Cargo.toml) moved from the standalone Omega package at Git tree `c04693201e00e33168b78e1cf6edbdbc33a180be`. Cargo lists the same 76 target names, kinds and package-relative source paths. The [workspace lockfile](../../../code/rust/Cargo.lock) now controls builds. The [standalone lockfile](standalone.Cargo.lock) preserves the previous resolution. The workspace uses its existing versions of itoa (1.0.18), quote (1.0.40), and syn (3.0.9) in place of 1.0.19, 1.0.47, and 3.0.10 respectively.
 

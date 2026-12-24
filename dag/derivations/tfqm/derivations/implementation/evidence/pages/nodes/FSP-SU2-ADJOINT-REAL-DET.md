@@ -42,13 +42,13 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean`
 
-- file: [fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean](../../../../../../lean4/FermionSignSu2AdjointRealDet.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean](../../../../../../../../fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean)
 - sha256 (`bytes`): `b1f2169bb234f72a581c893a37b6a968ddaf9e121e955c66d23ac42165cf5ecf`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_fsp-su2-adjoint-real-det_lean_replay.json (FermionSignSu2AdjointRealDet), record TFQ-1200
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-su2-adjoint-real-det_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_fsp-su2-adjoint-real-det_lean_replay.json) (module `FermionSignSu2AdjointRealDet`): recorded sha256 `b1f2169bb234f72a581c893a37b6a968ddaf9e121e955c66d23ac42165cf5ecf` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_fsp-su2-adjoint-real-det_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_fsp-su2-adjoint-real-det_lean_replay.json) (module `FermionSignSu2AdjointRealDet`): recorded sha256 `b1f2169bb234f72a581c893a37b6a968ddaf9e121e955c66d23ac42165cf5ecf` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build FermionSignSu2AdjointRealDet`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -100,7 +100,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_1200_fsp_su2_adjoint_real_det.md`
 
-- file: [dag/derivations/26_fsp/tfq_1200_fsp_su2_adjoint_real_det.md](../../../../../../dag/derivations/26_fsp/tfq_1200_fsp_su2_adjoint_real_det.md)
+- file: [dag/derivations/26_fsp/tfq_1200_fsp_su2_adjoint_real_det.md](../../../../../../26_fsp/tfq_1200_fsp_su2_adjoint_real_det.md)
 - sha256 (`lf-normalised`): `edd0c6a83e0e7533feb6a567524b6869dd12cbcbe6af03efa3493502f2817772`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1200

@@ -42,13 +42,13 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `fm/lean/Math/FermionSign/MeronCharacter.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/FermionSign/MeronCharacter.lean`
 
-- file: [fm/lean/Math/FermionSign/MeronCharacter.lean](../../../../../../lean4/MeronCharacter.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/FermionSign/MeronCharacter.lean](../../../../../../../../fm/lean/Sciences/Physics/Quantum/FermionSign/MeronCharacter.lean)
 - sha256 (`bytes`): `bde7f9bade1d62d06e66a2671dfefdbac25c1f32011d32732169bc575e168c9d`
 - cited in: node.lean, record TFQ-0407
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json](../../../../../../dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json) (module `MeronCharacter`): recorded sha256 `bde7f9bade1d62d06e66a2671dfefdbac25c1f32011d32732169bc575e168c9d` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json](../../../../../../evidence/lean_receipts/tensor_measurement_validation.json) (module `MeronCharacter`): recorded sha256 `bde7f9bade1d62d06e66a2671dfefdbac25c1f32011d32732169bc575e168c9d` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build MeronCharacter`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -68,7 +68,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/26_fsp/tfq_0407_fsp_meron_character_cancellation.md`
 
-- file: [dag/derivations/26_fsp/tfq_0407_fsp_meron_character_cancellation.md](../../../../../../dag/derivations/26_fsp/tfq_0407_fsp_meron_character_cancellation.md)
+- file: [dag/derivations/26_fsp/tfq_0407_fsp_meron_character_cancellation.md](../../../../../../26_fsp/tfq_0407_fsp_meron_character_cancellation.md)
 - sha256 (`lf-normalised`): `367c7c35c833a44fcd588aa6774b1731b5a3653ab25f14eab3bd7b334dc9e6ec`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-0407

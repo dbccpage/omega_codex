@@ -2,7 +2,7 @@
 
 The [worksheet](manifest.tsv) gives the original OWE ID, proof owner, exact scope, Lean declarations and source files for each result. All twenty rows were open on the Agent 4 worksheet. Each owner points back to its original obligation. OWE-4917 and OWE-4974 share two Horizon declarations. Their other conclusions have separate proofs.
 
-For nineteen rows, the [Lean module](../../../../lean4/Reasoning/AgentFour/GenesisResults.lean) checks the archived declarations at their original types, including all hypotheses and implicit parameters. Its scoped Lake project reads the existing 19L57G1 files directly. The baseline is Omega commit `635100b547291765398a94c1ed299780575a0520`. The [kernel receipt](GenesisResults.json) binds the proof module, Lake configuration and imported sources by SHA-256.
+For nineteen rows, the [Lean module](../../../../fm/lean/Derivations/Reasoning/AgentFour/GenesisResults.lean) checks the archived declarations at their original types, including all hypotheses and implicit parameters. Its scoped Lake project reads the existing 19L57G1 files directly. The baseline is Omega commit `635100b547291765398a94c1ed299780575a0520`. The [kernel receipt](GenesisResults.json) binds the proof module, Lake configuration and imported sources by SHA-256.
 
 The receipt covers 83 declarations. Of these, 22 are axiom-free, three use propositional extensionality alone, one uses quotient soundness alone and 57 use both. The following four proofs address points where a single source theorem would leave part of an obligation open.
 

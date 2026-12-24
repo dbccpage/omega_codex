@@ -1,7 +1,7 @@
 [
   {
     "identity": "carrier-lower-bound",
-    "source": "checker_support/binary_frame_system.py",
+    "source": "../checker_support/binary_frame_system.py",
     "before": "integer(size, 'binary carrier size', 0, 64)",
     "after": "integer(size, 'binary carrier size', -1, 64)",
     "tests": [
@@ -10,7 +10,7 @@
   },
   {
     "identity": "carrier-upper-bound",
-    "source": "checker_support/binary_frame_system.py",
+    "source": "../checker_support/binary_frame_system.py",
     "before": "integer(size, 'binary carrier size', 0, 64)",
     "after": "integer(size, 'binary carrier size', 0, 65)",
     "tests": [
@@ -19,7 +19,7 @@
   },
   {
     "identity": "constraint-budget",
-    "source": "checker_support/binary_frame_system.py",
+    "source": "../checker_support/binary_frame_system.py",
     "before": "sequence(value, 'constraints', maximum=4096)",
     "after": "sequence(value, 'constraints', maximum=4097)",
     "tests": [
@@ -28,7 +28,7 @@
   },
   {
     "identity": "constraint-negative-index",
-    "source": "checker_support/binary_frame_system.py",
+    "source": "../checker_support/binary_frame_system.py",
     "before": "integer(i, 'variable index', 0)",
     "after": "integer(i, 'variable index')",
     "tests": [
@@ -37,7 +37,7 @@
   },
   {
     "identity": "constraint-upper-index",
-    "source": "checker_support/binary_frame_system.py",
+    "source": "../checker_support/binary_frame_system.py",
     "before": "if any(i >= size for i in row):",
     "after": "if False:",
     "tests": [
@@ -46,7 +46,7 @@
   },
   {
     "identity": "constraint-distinct-positions",
-    "source": "checker_support/binary_frame_system.py",
+    "source": "../checker_support/binary_frame_system.py",
     "before": "if len(set(row)) != width:",
     "after": "if False:",
     "tests": [
@@ -55,7 +55,7 @@
   },
   {
     "identity": "constraint-duplicate-rows",
-    "source": "checker_support/binary_frame_system.py",
+    "source": "../checker_support/binary_frame_system.py",
     "before": "if len(set(result)) != len(result):",
     "after": "if False:",
     "tests": [
@@ -64,7 +64,7 @@
   },
   {
     "identity": "constraint-canonical-order",
-    "source": "checker_support/binary_frame_system.py",
+    "source": "../checker_support/binary_frame_system.py",
     "before": "result.append(tuple(sorted(row)))",
     "after": "result.append(row)",
     "tests": [
@@ -73,7 +73,7 @@
   },
   {
     "identity": "model-upper-value",
-    "source": "checker_support/binary_frame_system.py",
+    "source": "../checker_support/binary_frame_system.py",
     "before": "if any(i > 1 for i in values):",
     "after": "if False:",
     "tests": [
@@ -82,7 +82,7 @@
   },
   {
     "identity": "model-negative-value",
-    "source": "checker_support/binary_frame_system.py",
+    "source": "../checker_support/binary_frame_system.py",
     "before": "integer(i, 'binary value', 0)",
     "after": "integer(i, 'binary value')",
     "tests": [
@@ -91,7 +91,7 @@
   },
   {
     "identity": "model-pair-inequality",
-    "source": "checker_support/binary_frame_system.py",
+    "source": "../checker_support/binary_frame_system.py",
     "before": "values[i]+values[j] <= 1",
     "after": "values[i]+values[j] <= 2",
     "tests": [
@@ -100,7 +100,7 @@
   },
   {
     "identity": "model-frame-normalization",
-    "source": "checker_support/binary_frame_system.py",
+    "source": "../checker_support/binary_frame_system.py",
     "before": "sum(values[i] for i in row) == 1",
     "after": "sum(values[i] for i in row) <= 1",
     "tests": [
@@ -109,7 +109,7 @@
   },
   {
     "identity": "pair-conflict",
-    "source": "checker_support/binary_frame_system.py",
+    "source": "../checker_support/binary_frame_system.py",
     "before": "if values[i] == values[j] == 1:",
     "after": "if False:",
     "tests": [
@@ -118,7 +118,7 @@
   },
   {
     "identity": "forward-pair-propagation",
-    "source": "checker_support/binary_frame_system.py",
+    "source": "../checker_support/binary_frame_system.py",
     "before": "values[j] = 0",
     "after": "values[j] = 1",
     "tests": [
@@ -127,7 +127,7 @@
   },
   {
     "identity": "reverse-pair-propagation",
-    "source": "checker_support/binary_frame_system.py",
+    "source": "../checker_support/binary_frame_system.py",
     "before": "values[i] = 0",
     "after": "values[i] = 1",
     "tests": [
@@ -136,7 +136,7 @@
   },
   {
     "identity": "triple-ones-conflict",
-    "source": "checker_support/binary_frame_system.py",
+    "source": "../checker_support/binary_frame_system.py",
     "before": "if ones > 1 or (not missing and ones != 1):",
     "after": "if (not missing and ones != 1):",
     "tests": [
@@ -145,7 +145,7 @@
   },
   {
     "identity": "triple-zero-conflict",
-    "source": "checker_support/binary_frame_system.py",
+    "source": "../checker_support/binary_frame_system.py",
     "before": "if ones > 1 or (not missing and ones != 1):",
     "after": "if ones > 1:",
     "tests": [
@@ -154,7 +154,7 @@
   },
   {
     "identity": "triple-singleton-force",
-    "source": "checker_support/binary_frame_system.py",
+    "source": "../checker_support/binary_frame_system.py",
     "before": "if ones == 1 or len(missing) == 1:",
     "after": "if ones == 1:",
     "tests": [
@@ -163,7 +163,7 @@
   },
   {
     "identity": "triple-saturated-force",
-    "source": "checker_support/binary_frame_system.py",
+    "source": "../checker_support/binary_frame_system.py",
     "before": "if ones == 1 or len(missing) == 1:",
     "after": "if len(missing) == 1:",
     "tests": [
@@ -172,7 +172,7 @@
   },
   {
     "identity": "triple-forced-value",
-    "source": "checker_support/binary_frame_system.py",
+    "source": "../checker_support/binary_frame_system.py",
     "before": "values[i] = 1-ones",
     "after": "values[i] = ones",
     "tests": [
@@ -181,7 +181,7 @@
   },
   {
     "identity": "propagation-fixed-point",
-    "source": "checker_support/binary_frame_system.py",
+    "source": "../checker_support/binary_frame_system.py",
     "before": "if values.count(-1) == before:",
     "after": "if True:",
     "tests": [
@@ -190,7 +190,7 @@
   },
   {
     "identity": "propagation-composition",
-    "source": "checker_support/binary_frame_system.py",
+    "source": "../checker_support/binary_frame_system.py",
     "before": "if not self._pair_propagation(values) or not self._triple_propagation(values):",
     "after": "if not self._pair_propagation(values) and not self._triple_propagation(values):",
     "tests": [
@@ -199,7 +199,7 @@
   },
   {
     "identity": "node-budget-unsat-confusion",
-    "source": "checker_support/binary_frame_system.py",
+    "source": "../checker_support/binary_frame_system.py",
     "before": "raise Violation('resource', 'binary search node budget exhausted')",
     "after": "return None, nodes",
     "tests": [
@@ -208,7 +208,7 @@
   },
   {
     "identity": "node-budget-inclusive",
-    "source": "checker_support/binary_frame_system.py",
+    "source": "../checker_support/binary_frame_system.py",
     "before": "if nodes == limit:",
     "after": "if nodes+1 == limit:",
     "tests": [
@@ -217,7 +217,7 @@
   },
   {
     "identity": "node-budget-upper",
-    "source": "checker_support/binary_frame_system.py",
+    "source": "../checker_support/binary_frame_system.py",
     "before": "integer(max_nodes, 'search node budget', 1, 65536)",
     "after": "integer(max_nodes, 'search node budget', 1, 65537)",
     "tests": [
@@ -226,7 +226,7 @@
   },
   {
     "identity": "node-counter",
-    "source": "checker_support/binary_frame_system.py",
+    "source": "../checker_support/binary_frame_system.py",
     "before": "nodes += 1",
     "after": "nodes += 2",
     "tests": [
@@ -235,7 +235,7 @@
   },
   {
     "identity": "search-both-branches",
-    "source": "checker_support/binary_frame_system.py",
+    "source": "../checker_support/binary_frame_system.py",
     "before": "for value in (1, 0):",
     "after": "for value in (0,):",
     "tests": [
@@ -244,7 +244,7 @@
   },
   {
     "identity": "search-branch-ownership",
-    "source": "checker_support/binary_frame_system.py",
+    "source": "../checker_support/binary_frame_system.py",
     "before": "branch = values.copy()",
     "after": "branch = values",
     "tests": [
@@ -253,7 +253,7 @@
   },
   {
     "identity": "returned-model-replay",
-    "source": "checker_support/binary_frame_system.py",
+    "source": "../checker_support/binary_frame_system.py",
     "before": "require(self._check_assignment(values), 'search returned an invalid binary model')",
     "after": "require(True, 'search returned an invalid binary model')",
     "tests": [

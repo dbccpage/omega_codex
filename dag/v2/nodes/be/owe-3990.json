@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): Brute-force baseline: 2n occupants suffice to enumerate all fillings up to kernel for n incidences. Read in dag/derivations/01_pregenesis/owe_05/evidence/fable_extension.md (sha256 c23996010254), Section 7. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): Brute-force baseline: 2n occupants suffice to enumerate all fillings up to kernel for n incidences. Read in dag/derivations/01_pregenesis/owe_05_evidence_fable_extension.md (sha256 c23996010254), Section 7. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "445fee2a49eb5b42c5c87fc23eaba2625c0738656a3078c3a3d9bdf92c8e9663",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

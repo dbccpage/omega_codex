@@ -40,7 +40,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16378. Recovered claim (medium value): Two free swaps under one cover agree pointwise (the partner is propositionally unique). Read in dag/derivations/01_pregenesis/owe_05/evidence/fable_floor.md (sha256 118cc478add1), Section 3 item 4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16378. Recovered claim (medium value): Two free swaps under one cover agree pointwise (the partner is propositionally unique). Read in dag/derivations/01_pregenesis/owe_05_evidence_fable_floor.md (sha256 118cc478add1), Section 3 item 4. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "1e416e8f79ce479e4c285cd17fb1993b1e854db36bbae6e3afbcc27f346a1115",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

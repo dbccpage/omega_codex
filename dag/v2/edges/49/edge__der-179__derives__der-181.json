@@ -5,7 +5,7 @@
   "gate_status": "LEGACY_UNATTESTED",
   "is_deductive": true,
   "kind": "derives",
-  "note": "the extrapolation check imports the interval library code/rust/src/checks/checks_g08/src/ftc_rational_intervals.rs",
+  "note": "the extrapolation check imports the interval library code/rust/checks/checks_g08/ftc_rational_intervals.rs",
   "note_sha256": "4e1d0e535c848c2f42a04aec4bc261f22bb3d6e45013c776c71dfb374e8a3041",
   "schema_version": "2.0.0",
   "terms_applied": [],

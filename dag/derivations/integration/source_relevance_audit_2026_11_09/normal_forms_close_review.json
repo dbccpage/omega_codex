@@ -100,7 +100,7 @@
       "review_round": 2
     },
     {
-      "file": "normal_forms/ir_kernel.py",
+      "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/ir_kernel.py",
       "relevant": 1,
       "summary": "Finite row evaluator combining a configurable support floor, feature inequality witnesses, asserted-pair checks, FD projection collisions, representation projection checks, loss ledgers and receipt routing. Includes FD-family and transport-spec lowering.",
       "why_relevant": "Offers concrete operational examples for the same collision-versus-protected-law distinction studied by PrimitiveDifference and ZeroEquivalence, but its row/field model and certificate fields are additional admitted machinery.",
@@ -172,7 +172,7 @@
       "review_round": 2
     },
     {
-      "file": "normal_forms/catalog.py",
+      "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/catalog.py",
       "relevant": 1,
       "summary": "Catalog CLI enumerates nf.* YAML contracts plus bqnf contracts, loads standard/index metadata, dispatches v0/v1 validation, accumulates findings and detects duplicate contract IDs.",
       "why_relevant": "Useful design reference for reconciling Omega's duplicated historical normal-form catalog and for reporting metadata findings separately from mathematical checks.",
@@ -180,7 +180,7 @@
       "import_decision": "adapt_after_slice_agreement",
       "omega_comparison": [
         {
-          "file": "education/8_witnessed_difference_programme/normal_forms/README.md",
+          "file": "../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/README.md",
           "extent": "Full README read in round1; current prose/table mismatch verified.",
           "relationship": "A bounded inventory check is useful here, but no need to import a package-level catalog and its PyYAML dependency wholesale."
         }
@@ -228,7 +228,7 @@
       "review_round": 2
     },
     {
-      "file": "normal_forms/contract_model.py",
+      "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/contract_model.py",
       "relevant": 1,
       "summary": "Shared finding records, allowed contract keys, YAML loader, dotted lookup, quadrilateral extraction, route canonicalization, schema-ref fallback resolution and checks for index status and verified claims.",
       "why_relevant": "Directly informs how a future Omega normal-form inventory should distinguish metadata claims, available receipts and checked evidence.",
@@ -285,7 +285,7 @@
       "review_round": 2
     },
     {
-      "file": "normal_forms/domain/tower_forms.py",
+      "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/tower_forms.py",
       "relevant": 1,
       "summary": "Token parser wrapper, least cyclic rotation function, scalar primal/dual gap checker and supplied-vector reconstruction/orthogonality checker labelled as discrete Hodge verification.",
       "why_relevant": "Relevant to candidate cyclic representative, exact optimization-certificate and Hodge contracts, especially as examples of where executable checks can overstate the property checked.",
@@ -352,7 +352,7 @@
       "review_round": 2
     },
     {
-      "file": "normal_forms/domain/topology.py",
+      "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/topology.py",
       "relevant": 1,
       "summary": "Integer Smith invariant-factor reduction and simplicial boundary construction up to tetrahedra; checks ordering, boundary composition, divisibility, Betti ranks and an Euler identity.",
       "why_relevant": "Supplies executable topology ideas for later finite obstruction normal forms, but does not offer a safe replacement for Omega's existing Smith decomposition receipt implementation.",
@@ -360,12 +360,12 @@
       "import_decision": "reuse_existing",
       "omega_comparison": [
         {
-          "file": "education/3_minimal_symbol_systems/domains/mathematics/code/smith_normal_form.py",
+          "file": "../../../../atlas/ANA-000-ONE-ALEPH/levels/mssn/mathematics/code/smith_normal_form.py",
           "extent": "Read lines 1-160 of current file, including SNFReceipt and beginning of SmithNormalForm.decompose.",
           "relationship": "Existing Omega code exposes S,P,Q, decomposition validity and determinant fields. Its actual correctness was not revalidated, but this richer receipt is a better starting comparison than copying a function returning invariant factors only."
         },
         {
-          "file": "education/3_minimal_symbol_systems/domains/mathematics/tests/test_adversarial_smith_snf.py",
+          "file": "../../../../atlas/ANA-000-ONE-ALEPH/levels/mssn/mathematics/tests/test_adversarial_smith_snf.py",
           "extent": "Located by filename only; contents not reviewed in this round.",
           "relationship": "Existing adversarial test location to inspect before any new Smith implementation proposal."
         }
@@ -414,7 +414,7 @@
       "review_round": 2
     },
     {
-      "file": "normal_forms/domain/bqnf_fsign.py",
+      "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/bqnf_fsign.py",
       "relevant": 1,
       "summary": "Exact-rational finite sign-certificate gate: host weight tables, explicit involutive cancellation, nonpositive off-diagonal matrices, named determinant-theorem hypothesis routes, odd-cycle graph checks and one hard-coded finite C3 path-gap calculation.",
       "why_relevant": "The small finite signed-table involution checker is a concrete certificate task related to Omega's finite obstruction and sign-problem material. Its representation gating gives useful scope discipline.",
@@ -422,7 +422,7 @@
       "import_decision": "adapt_after_slice_agreement",
       "omega_comparison": [
         {
-          "file": "education/8_witnessed_difference_programme/normal_forms/nf.fsp.micnf.yaml",
+          "file": "../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.fsp.micnf.yaml",
           "extent": "Existing contract location identified by earlier normal-form index; full contract not reread in this round.",
           "relationship": "Already names meron involutive cancellation. Compare the exact finite carrier and four laws before proposing another contract."
         },
@@ -484,7 +484,7 @@
       "review_round": 2
     },
     {
-      "file": "normal_forms/domain/asrf.py",
+      "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/asrf.py",
       "relevant": 1,
       "summary": "Declared-label call-graph gate refusing equal caller/target labels, target-to-caller paths and caller cycles, with BFS path witnesses and a receipt containing normalized node/edge counts.",
       "why_relevant": "Useful as an operational evidence-dependency audit example, especially for keeping certificate provenance distinct from logical self-reference and performed witnessing.",
@@ -492,7 +492,7 @@
       "import_decision": "reference_only",
       "omega_comparison": [
         {
-          "file": "education/3_minimal_symbol_systems/normal_forms/nf.recursion.asrf.yaml",
+          "file": "../../../../atlas/ANA-000-ONE-ALEPH/normal_forms/mssn/nf.recursion.asrf.yaml",
           "extent": "Located by filename; contents not reviewed in this round.",
           "relationship": "An ASRF contract is already present, so direct copying another implementation would first require deciding whether an operational graph-audit task is actually needed."
         }
@@ -540,7 +540,7 @@
       "review_round": 2
     },
     {
-      "file": "tests/test_ir_kernel.py",
+      "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_ir_kernel.py",
       "relevant": 1,
       "summary": "Refusal matrix plus 80 seeded FD trials and 80 seeded transport trials; checks genuine FD counterexample pairs, loss ledger integrity and fixed authority flags.",
       "why_relevant": "Contains useful scenario ideas for comparing future finite descent-checker output with explicit witnesses; also shows where test coverage can miss the current kernel's semantic gaps.",
@@ -596,7 +596,7 @@
       "review_round": 2
     },
     {
-      "file": "tests/test_normal_forms.py",
+      "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_normal_forms.py",
       "relevant": 1,
       "summary": "Catalog count/schema smoke checks, wiki/SVG existence checks, prohibited-word scans, relational examples and scalar/Hodge/freshness demonstrations.",
       "why_relevant": "Useful evidence about what the legacy suite actually asserts, especially why a 'validated catalog' statement cannot be treated as proof of canonicalizer or physical claims.",
@@ -652,7 +652,7 @@
       "review_round": 2
     },
     {
-      "file": "tests/test_quantile_boundaries.py",
+      "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_quantile_boundaries.py",
       "relevant": 0,
       "review_method": "agent_semantic_review_of_complete_file",
       "import_decision": "do_not_import",
@@ -706,7 +706,7 @@
       ],
       "linked_implementation_reviews": [
         {
-          "file": "normal_forms/domain/tower_forms.py",
+          "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/tower_forms.py",
           "sha256": "74a846736a710d7f0662ef4cbb276a33e77e538710cd452d96b1678619783b15",
           "semantic_review_extent": {
             "start_line": 209,
@@ -716,7 +716,7 @@
           "relationship": "Located current implementation; not necessarily the stale ref path named by the YAML."
         },
         {
-          "file": "normal_forms/domain/relational_extensions.py",
+          "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/relational_extensions.py",
           "sha256": "e1400cd284d4f04942222c05e09acd733c606ef7350fd13adedd1281919a5a76",
           "semantic_review_extent": {
             "start_line": 487,
@@ -728,17 +728,17 @@
       ],
       "existing_omega_copies": [
         {
-          "file": "education/8_witnessed_difference_programme/normal_forms/nf.cochain.dhnf.yaml",
+          "file": "../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.cochain.dhnf.yaml",
           "sha256": "618d7e3704087043938fd15857c3a9b42e86038838f0c49921d443b333c12e3a",
           "byte_identical_to_source": false
         },
         {
-          "file": "education/8_witnessed_difference_programme/domains/coda/legacy_normal_form_inputs/nf.cochain.dhnf.yaml",
+          "file": "../../../../atlas/ANA-100-CODA/normal_forms/nf.cochain.dhnf.yaml",
           "sha256": "258f8619e7f6b65e18fce87de90b02833a13192e1207973347d82c44ebba4421",
           "byte_identical_to_source": false
         },
         {
-          "file": "education/3_minimal_symbol_systems/normal_forms/nf.cochain.dhnf.yaml",
+          "file": "../../../../atlas/ANA-000-ONE-ALEPH/normal_forms/mssn/nf.cochain.dhnf.yaml",
           "sha256": "ae963aba774fbf17778bdb45f65d30e50115aade673cc32bdfe73f351565df8f",
           "byte_identical_to_source": false
         }
@@ -783,7 +783,7 @@
       ],
       "linked_implementation_reviews": [
         {
-          "file": "normal_forms/domain/topology.py",
+          "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/topology.py",
           "sha256": "6b1b06344316924a011a9536164678fb7034631a821fc0fd11829e84042088bf",
           "semantic_review_extent": {
             "start_line": 1,
@@ -793,7 +793,7 @@
           "relationship": "Located current implementation; not necessarily the stale ref path named by the YAML."
         },
         {
-          "file": "normal_forms/domain/topology.py",
+          "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/topology.py",
           "sha256": "6b1b06344316924a011a9536164678fb7034631a821fc0fd11829e84042088bf",
           "semantic_review_extent": {
             "start_line": 215,
@@ -805,17 +805,17 @@
       ],
       "existing_omega_copies": [
         {
-          "file": "education/8_witnessed_difference_programme/normal_forms/nf.coda.tsnf.yaml",
+          "file": "../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.coda.tsnf.yaml",
           "sha256": "d446bf4136f2e8b48662da2207597c3673acb076fdd69b96272e2c194c33fdde",
           "byte_identical_to_source": false
         },
         {
-          "file": "education/8_witnessed_difference_programme/domains/coda/legacy_normal_form_inputs/nf.coda.tsnf.yaml",
+          "file": "../../../../atlas/ANA-100-CODA/normal_forms/nf.coda.tsnf.yaml",
           "sha256": "57009f215bd8d0d0ee6ffe52e6ad1f6814b9bc473a5e2247e9d14cba3f7a12b7",
           "byte_identical_to_source": false
         },
         {
-          "file": "education/3_minimal_symbol_systems/normal_forms/nf.coda.tsnf.yaml",
+          "file": "../../../../atlas/ANA-000-ONE-ALEPH/normal_forms/mssn/nf.coda.tsnf.yaml",
           "sha256": "95e539f2ad9f3fe7f6fcff9308b82ba404a0fdbca0317fbbb01385e93b794f04",
           "byte_identical_to_source": false
         }
@@ -859,7 +859,7 @@
       "linked_implementation_reviews": [],
       "existing_omega_copies": [
         {
-          "file": "education/8_witnessed_difference_programme/normal_forms/nf.coda.eqnf.yaml",
+          "file": "../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.coda.eqnf.yaml",
           "sha256": "3c3ba1059effab0b4ec861bfe088700ad5af6107e7d82f2212155682e614aed2",
           "byte_identical_to_source": false
         }
@@ -904,7 +904,7 @@
       ],
       "linked_implementation_reviews": [
         {
-          "file": "normal_forms/domain/quantum_forms.py",
+          "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/quantum_forms.py",
           "sha256": "5b4749125e61e92376bb48a01e074cdb20133ad9bee76a399b84f36f7956ab4e",
           "semantic_review_extent": {
             "start_line": 1,
@@ -916,7 +916,7 @@
       ],
       "existing_omega_copies": [
         {
-          "file": "education/8_witnessed_difference_programme/normal_forms/nf.fsp.bssnf.yaml",
+          "file": "../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.fsp.bssnf.yaml",
           "sha256": "a4a7aae87b59207bbe3e1a77b68067aa4e5e94801edcd65b267aeb28994927a5",
           "byte_identical_to_source": false
         }
@@ -961,7 +961,7 @@
       ],
       "linked_implementation_reviews": [
         {
-          "file": "normal_forms/domain/quantum_forms.py",
+          "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/quantum_forms.py",
           "sha256": "5b4749125e61e92376bb48a01e074cdb20133ad9bee76a399b84f36f7956ab4e",
           "semantic_review_extent": {
             "start_line": 230,
@@ -973,7 +973,7 @@
       ],
       "existing_omega_copies": [
         {
-          "file": "education/8_witnessed_difference_programme/normal_forms/nf.fsp.micnf.yaml",
+          "file": "../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.fsp.micnf.yaml",
           "sha256": "a4dc2755b57e32ad687f64df9ddef388ba662dea599b9394e4c0792445cf5935",
           "byte_identical_to_source": false
         }
@@ -1018,7 +1018,7 @@
       "linked_implementation_reviews": [],
       "existing_omega_copies": [
         {
-          "file": "education/8_witnessed_difference_programme/normal_forms/nf.coda.gbqnf.yaml",
+          "file": "../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.coda.gbqnf.yaml",
           "sha256": "dc4e8afbbce38a9ed7b520b161f7dd34a50fca5cc24d85514d96ed0a903b7ad3",
           "byte_identical_to_source": false
         }
@@ -1061,7 +1061,7 @@
       ],
       "linked_implementation_reviews": [
         {
-          "file": "normal_forms/domain/asrf.py",
+          "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/asrf.py",
           "sha256": "90933d4c9a1707cbce7f1b6e14da810d0ae6a02e7d8de3b6a0458b42a836d26f",
           "semantic_review_extent": {
             "start_line": 1,
@@ -1155,7 +1155,7 @@
       ],
       "linked_implementation_reviews": [
         {
-          "file": "normal_forms/domain/bqnf_validator.py",
+          "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/bqnf_validator.py",
           "sha256": "be24b2462580ef1342417e6aa373bf939b5d90dadda2ca2967302beea6d6e369",
           "semantic_review_extent": {
             "start_line": 1,
@@ -1205,7 +1205,7 @@
       "linked_implementation_reviews": [],
       "existing_omega_copies": [
         {
-          "file": "education/3_minimal_symbol_systems/normal_forms/nf.representation.gnf.yaml",
+          "file": "../../../../atlas/ANA-000-ONE-ALEPH/normal_forms/mssn/nf.representation.gnf.yaml",
           "sha256": "7d1d1c078b88c8cf0fff22e6996678c421b4d03ede92cd3336d3a066356699f8",
           "byte_identical_to_source": false
         }
@@ -2043,7 +2043,7 @@
     },
     {
       "source_id": "simplex_normal_forms",
-      "file": "normal_forms/evaluator.py",
+      "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/evaluator.py",
       "sha256": "9cc277445c0a090f2cba20a3c70881df8b62d9cb85b90cd02075c3e64503e757",
       "relevant": 0,
       "review_method": "semantic_complete_file_round3",
@@ -2083,7 +2083,7 @@
     },
     {
       "source_id": "simplex_normal_forms",
-      "file": "normal_forms/_golden_nfs/normal_form_definitions.py",
+      "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/_golden_nfs/normal_form_definitions.py",
       "sha256": "0aeea0f13e98910554a9d1c4d8311e3112fef83261191cfe1fb4c479c3ed2310",
       "relevant": 1,
       "review_method": "semantic_complete_file_round3",
@@ -2132,7 +2132,7 @@
     },
     {
       "source_id": "simplex_normal_forms",
-      "file": "normal_forms/_golden_nfs/normal_form_standard_schema.py",
+      "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/_golden_nfs/normal_form_standard_schema.py",
       "sha256": "7423de37030af23c5e1d0f79e0f5e86935003e3cf81d6b1e92d70c7d5e6b25ab",
       "relevant": 1,
       "review_method": "semantic_complete_file_round3",
@@ -2181,7 +2181,7 @@
     },
     {
       "source_id": "simplex_normal_forms",
-      "file": "normal_forms/_golden_nfs/normal_form_contract_schema.py",
+      "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/_golden_nfs/normal_form_contract_schema.py",
       "sha256": "945a42859ffdecfd7b49a787885911668cc9a1f2d0e60d0752d69f188644bc18",
       "relevant": 1,
       "review_method": "semantic_complete_file_round3",
@@ -2236,7 +2236,7 @@
       "review_round": 3
     },
     {
-      "file": "normal_forms/bqnf_extrema.py",
+      "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/bqnf_extrema.py",
       "relevant": 0,
       "review_method": "agent_semantic_review_of_complete_file",
       "import_decision": "do_not_import",
@@ -2285,7 +2285,7 @@
       "review_round": 3
     },
     {
-      "file": "normal_forms/bqnf_repair.py",
+      "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/bqnf_repair.py",
       "relevant": 0,
       "review_method": "agent_semantic_review_of_complete_file",
       "import_decision": "do_not_import",
@@ -2343,7 +2343,7 @@
       "review_round": 3
     },
     {
-      "file": "normal_forms/schema_totality.py",
+      "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/schema_totality.py",
       "relevant": 1,
       "summary": "Inspects declared SQLite schemas in an in-memory database, checks protected legacy columns/rows and installs INSERT/UPDATE null-totality and selected operation-dependent fences under a savepoint.",
       "why_relevant": "A useful narrow operational pattern for distinguishing malformed or incomplete representations from mathematical obstructions while preserving existing data.",
@@ -2377,7 +2377,7 @@
       ],
       "omega_overlap": [
         {
-          "file": "education/4_genesis_primitives/primitives/code/trace_algebra.py",
+          "file": "../../../../atlas/ANA-000-ONE-ALEPH/code/gen/trace_algebra.py",
           "extent": "Complete file read this round, lines1-96.",
           "relationship": "TRecord.is_well_formed replays a typed state transition and guard, rather than equating record presence with correctness; the same explicit operational-check boundary is useful for schema fences."
         }
@@ -2402,7 +2402,7 @@
       "review_round": 3
     },
     {
-      "file": "normal_forms/ir_lowering.py",
+      "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/ir_lowering.py",
       "relevant": 1,
       "summary": "Compiles kernel specs to Python wrappers or SQLite INSERT/UPDATE guards and synthesizes selected baseline/counterexample fixtures. SQL BLOB affinity is chosen to preserve the tested scalar type distinctions.",
       "why_relevant": "A concrete comparison for how a formal obstruction predicate might be lowered into an operational checker, exposing additional language, state and lifecycle assumptions.",
@@ -2471,7 +2471,7 @@
       "review_round": 3
     },
     {
-      "file": "normal_forms/ir_subsumption.py",
+      "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/ir_subsumption.py",
       "relevant": 1,
       "summary": "Declares a hierarchy of contract-ID edges, computes reachability, checks graph poset properties, uses determinant/dependent inclusion or identical transport specs to decide check elision and records optimized pipeline outcomes.",
       "why_relevant": "Relevant to comparing admission/normal-form obligations and to preventing repeated operational checks, provided structural graph facts remain distinct from semantic implication.",
@@ -2530,7 +2530,7 @@
       "review_round": 3
     },
     {
-      "file": "normal_forms/domain/relational.py",
+      "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/relational.py",
       "relevant": 1,
       "summary": "Selected reviewed portions implement FD attribute closure, candidate keys, lower classical normal-form predicates, exact equality-generating chase with BudgetUnknown, minimal covers and decomposition losslessness/dependency preservation.",
       "why_relevant": "Provides genuine finite dependency and reconstruction algorithms for comparing relational normal forms with Omega's broader form contracts. It is a reference for the task-relative distinction, not a derivation from primitive difference.",
@@ -2611,7 +2611,7 @@
       "review_round": 3
     },
     {
-      "file": "normal_forms/domain/relational_extensions.py",
+      "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/relational_extensions.py",
       "relevant": 1,
       "summary": "MVD/FD tableau chase, supplied-MVD 4NF checks, finite closure/key audits, a scaling wrapper over scalar gap checks and a small oriented simplicial cochain interface.",
       "why_relevant": "Useful comparison for two possible future domains: dependency chase with explicit incompleteness limits and cochain operator identities with declared carrier/orientation.",
@@ -2687,7 +2687,7 @@
       "review_round": 3
     },
     {
-      "file": "normal_forms/domain/reconciliation.py",
+      "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/domain/reconciliation.py",
       "relevant": 1,
       "summary": "Observer-relative lag/scope gates, a claimed observer monotonicity audit, flat JSON loss-ledger digest validation and account/currency reconciliation by comparing aggregates and supplied compensating amounts.",
       "why_relevant": "Closely related to Omega's existing loss-accounting and named-query transport discussion; it exposes concrete gaps between declared metadata, checksum validity and authenticated execution or authority.",
@@ -2739,12 +2739,12 @@
       ],
       "omega_overlap": [
         {
-          "file": "education/8_witnessed_difference_programme/normal_forms/nf.evidence.loss_ledger.yaml",
+          "file": "../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.evidence.loss_ledger.yaml",
           "extent": "Complete file read this round.",
           "relationship": "Existing draft already requires nonempty entries when distinctions are erased and distinguishes accounting from preventing loss; this implementation's optional-entry path does not meet that stated condition."
         },
         {
-          "file": "education/4_genesis_primitives/normal_forms/nf.epistemic.authority.yaml",
+          "file": "../../../../atlas/ANA-000-ONE-ALEPH/normal_forms/gen/normal_forms__nf.epistemic.authority.yaml",
           "extent": "Complete file read this round.",
           "relationship": "Existing draft separates availability, validity, certification, authorization and actionability, and requires an explicit authorization witness; returned booleans here must not collapse those gates."
         }
@@ -2769,7 +2769,7 @@
       "review_round": 3
     },
     {
-      "file": "normal_forms/multi_hop_composition.py",
+      "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/normal_forms/multi_hop_composition.py",
       "relevant": 1,
       "summary": "Reviewed portions construct flat hashed erasure ledgers, check FD instances, attempt projection/rejoin reporting and evaluate multi-hop projection/aggregate commutation under caller-supplied verifier flags and float tolerances.",
       "why_relevant": "Direct comparison with Omega's named-query commuting-square transport and loss-accounting ideas, while showing why a large application pipeline should not be imported as mathematical evidence.",
@@ -2820,12 +2820,12 @@
       ],
       "omega_overlap": [
         {
-          "file": "education/8_witnessed_difference_programme/levels/coda/level_05_mur_transport_loss.md",
+          "file": "../../../../atlas/ANA-100-CODA/levels/level_05_mur_transport_loss.md",
           "extent": "Complete file read this round, lines1-76.",
           "relationship": "Already states a named query transfers through an admitted commuting square, while explicitly excluding injectivity, preservation of every query and authority. Reuse that narrower specification."
         },
         {
-          "file": "atlas/finite_obstruction_calculus/witnessed_difference_programme/scripts/verify_sparse_chain_transport.py",
+          "file": "atlas/ANA-004-WDP/scripts/verify_sparse_chain_transport.py",
           "extent": "Lines1-80 read this round; remaining script and native checker not reviewed or executed.",
           "relationship": "Existing harness separates proposal construction from native checking, records binary/source hashes and exercises hostile certificates. This is a stronger evidence pattern than a supplied executed flag, though no claim this round reran it."
         }
@@ -2854,7 +2854,7 @@
       "review_round": 3
     },
     {
-      "file": "tests/test_ir_subsumption.py",
+      "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_ir_subsumption.py",
       "relevant": 1,
       "summary": "Checks the declared edge hierarchy and synthetic cycle detection, compares seeded FD/transport pipelines with and without dead-check elimination, and asserts fixed authority metadata.",
       "why_relevant": "Useful regression design for any future approved checker optimization, and evidence of the precise bounded outputs the legacy trials compare.",
@@ -2888,7 +2888,7 @@
       ],
       "omega_overlap": [
         {
-          "file": "education/4_genesis_primitives/primitives/code/trace_algebra.py",
+          "file": "../../../../atlas/ANA-000-ONE-ALEPH/code/gen/trace_algebra.py",
           "extent": "Complete file read this round, lines1-96.",
           "relationship": "Existing trace_commutes checks concrete alternate execution orders on supplied states, keeping finite operational comparison separate from universal claims; that is the appropriate test-level comparison."
         }
@@ -2913,7 +2913,7 @@
       "review_round": 3
     },
     {
-      "file": "tests/test_lowering_scalar_semantics.py",
+      "file": "../../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_lowering_scalar_semantics.py",
       "relevant": 1,
       "summary": "Differential tests for Python kernel versus native SQLite FD acceptance over six representative scalar values, missing/null required fields, update guards and numeric/text protected-key distinction.",
       "why_relevant": "Shows a concrete way to test an operational backend against the declared finite predicate while exposing the need to state the supported scalar domain.",
@@ -3241,7 +3241,7 @@
           "fact": "Existing dual certificates and optimality are for the declared weighted L1 residual, not Euclidean orthogonal projection."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
           "line_ranges_inclusive": [
             {
               "start": 386,
@@ -3251,7 +3251,7 @@
           "fact": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
           "line_ranges_inclusive": [
             {
               "start": 775,
@@ -3350,7 +3350,7 @@
           "fact": "Current formal quotient claims do not establish this complete Euclidean Hodge decomposition merely by analogy."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
           "line_ranges_inclusive": [
             {
               "start": 386,
@@ -3360,7 +3360,7 @@
           "fact": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
           "line_ranges_inclusive": [
             {
               "start": 775,
@@ -3447,15 +3447,15 @@
       ],
       "omega_overlap": [
         {
-          "path": "research/route/2026-11-06-admission-replay-report.md",
+          "path": "../../06_wdp/route/2026-11-06-admission-replay-report.md",
           "fact": "Existing source-bound replay discipline is the architectural owner to consult before introducing another receipt schema."
         },
         {
-          "path": "docs/zero_equivalence_verification.json",
+          "path": "../../01_pregenesis/lean_receipts_zero_equivalence_verification.json",
           "fact": "Existing theorem-source receipt has a different role from runtime carrier commitment; keep those evidence types distinct."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
           "line_ranges_inclusive": [
             {
               "start": 386,
@@ -3465,7 +3465,7 @@
           "fact": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
           "line_ranges_inclusive": [
             {
               "start": 775,
@@ -3728,7 +3728,7 @@
           "fact": "A separately agreed Hodge slice can adapt these mathematical cases into the existing repository test conventions without importing unrelated capacity scaffolding."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
           "line_ranges_inclusive": [
             {
               "start": 386,
@@ -3738,7 +3738,7 @@
           "fact": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
           "line_ranges_inclusive": [
             {
               "start": 775,
@@ -3815,11 +3815,11 @@
       ],
       "omega_overlap": [
         {
-          "path": "research/route/2026-11-06-admission-replay-report.md",
+          "path": "../../06_wdp/route/2026-11-06-admission-replay-report.md",
           "fact": "Adapt source/claim binding attack patterns only after comparing existing replay obligations; source hashes and carrier hashes have different meanings."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
           "line_ranges_inclusive": [
             {
               "start": 386,
@@ -3829,7 +3829,7 @@
           "fact": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
           "line_ranges_inclusive": [
             {
               "start": 775,
@@ -3923,7 +3923,7 @@
           "fact": "Already provides integer triangle nilpotence and dual annihilation without claiming a full Euclidean Hodge decomposition."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
           "line_ranges_inclusive": [
             {
               "start": 386,
@@ -3933,7 +3933,7 @@
           "fact": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
           "line_ranges_inclusive": [
             {
               "start": 775,

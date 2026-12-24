@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Resolved by DER-31662 (supplied_name_collision). Recovered claim (low value): Freshness gap for delta_events w<n> on supplied bases. Read in dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/prompt_development_chat.md (sha256 41448f9e54d7), chat. The reader could not decide whether a node carries it (atlas l.1137 delta_events_w1_fresh_label_collision (possibly covers)). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Resolved by DER-31662 (supplied_name_collision). Recovered claim (low value): Freshness gap for delta_events w<n> on supplied bases. Read in dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_prompt_development_chat.md (sha256 41448f9e54d7), chat. The reader could not decide whether a node carries it (atlas l.1137 delta_events_w1_fresh_label_collision (possibly covers)). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "898a85204c9a1b43e599c920740f2481d6f13fffd7fc580d4df7af938eb18a9c",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

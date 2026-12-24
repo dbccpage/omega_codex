@@ -16,7 +16,7 @@ lean_theorems:
   - "WitnessedDifference.WdpBatch2.diagnostic_trichotomy_exclusive_exhaustive"
   - "WitnessedDifference.WdpBatch2.no_reverse_bound_when_h1_nontrivial"
   - "WitnessedDifference.WdpBatch2.gamma2_quotient_norm_laws"
-rust_oracle: "code/rust/src/wdp/obstruction.rs"
+rust_oracle: "code/rust/wdp/obstruction.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/chapters.rs"
   integration: "code/rust/tests/port/wdp.rs"

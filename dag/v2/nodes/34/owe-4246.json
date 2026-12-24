@@ -40,7 +40,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24246. Recovered claim (low value): Independent set oracle: all 16 relations on four binary rows and all 256 relation pairs agree for selection, projection, union, join; aggregates on all 16 inputs Read in dag/derivations/integration/omega_products_2026-11-13/s2/REPORT.md (sha256 85f8fcc9965a), Verification table. A check exists (code/rust/src/autop/autop_s2 tests) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-24246. Recovered claim (low value): Independent set oracle: all 16 relations on four binary rows and all 256 relation pairs agree for selection, projection, union, join; aggregates on all 16 inputs Read in dag/derivations/integration/omega_products_2026-11-13/s2/REPORT.md (sha256 85f8fcc9965a), Verification table. A check exists (code/rust/autop/autop_s2 tests) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "93748354e9c5eb2752063f63b75e33d330416043b7a542e2c7e42f42bc5f4327",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

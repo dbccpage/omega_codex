@@ -15,7 +15,7 @@ lean_module: "ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1"
 lean_theorems:
   - "ProjectionObstruction.GaugeRigidity.edge_uniformity_collapses_two_edge_l1"
   - "ProjectionObstruction.GaugeRigidity.list_weighted_sum_uniform"
-rust_oracle: "code/rust/src/gauge_selection/gs000_coord_additivity.rs"
+rust_oracle: "code/rust/sciences/physics/quantum_physics/foundations/gauge_selection/gs000_coord_additivity.rs"
 test_tiers:
   unit: "code/rust/tests/port/po/unit.rs"
   integration: "code/rust/tests/port/po/integration.rs"
@@ -29,7 +29,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 > **Stage**: `03_finite_obstruction` | **Status**: `SOURCE_RECORD`  
 > **UUID**: `1dc9e1df-ccc7-516e-9997-3c086b257006`  
 > **Parent Derivation(s)**: TFQ-0321  
-> **Lean 4 Correspondence**: `ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1` (`lean4/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean`)  
+> **Lean 4 Correspondence**: `ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1` (`../../../fm/lean/Math/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean`)  
 > **Python Mechanization**: `code/python/src/gauge_selection/gs000_coord_additivity.py` (`verify_coordinate_additivity_axioms`)  
 
 ---
@@ -60,7 +60,7 @@ Treat comparison residual and observer gauge as distinct mathematical data.
 
 ### 2.1 Lean 4 Module
 - **Module**: `ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1`
-- **Source File**: `lean4/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean`
+- **Source File**: `../../../fm/lean/Math/ProjectionObstruction/GaugeRigidity/DiscreteCoordinateL1.lean`
 
 ### 2.2 Primary Declarations & Theorems
 - `ProjectionObstruction.GaugeRigidity.edge_uniformity_collapses_two_edge_l1`
