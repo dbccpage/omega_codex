@@ -58,3 +58,12 @@ Corrections:
 - M1 requires exact hit relation and witness types; decidable equality is sufficient for Boolean verdict construction, not a general impossibility theorem without it.
 - Source-only proofs remain kernel-unverified; Init-only imports do not establish empty axiom footprint.
 - No deletion or new Lean authorized by this report. Four incomplete tails: paper-local 0.0.MinusOne, 4.0.ConstructiveSynthesis, 1.5.FaithfulNormalization, canonical 0.0.0.0.8.GenerativeReconstruction. Read in chunks; enumerate exact declaration names and compare canonical owners. Then proceed to WDP extraction, preserving unresolved claims. Do not restart broad foundational audit.
+
+## Rounds 02B–02D and WitnessedDifference reconciliation (2026-12-24)
+
+- WITHDRAWN: parallel fiber-descent implementation; canonical owner `Aleph.Discovery.FiberDescent` in `0.2.3.1.3.FiberDescent.lean`. Preserve the distinction between total decoding (requires an extension condition) and realized quotient decoding.
+- WITHDRAWN: parallel IntCochain2 interface. Retain existing generic cochain and retraction declarations until ownership is verified.
+- CONDITIONAL: discrete l1 characterization with disjoint additivity, basis symmetry, basis homogeneity and basis unit; real l1 characterization additionally uses subadditivity, dyadic scaling and local upper boundedness. Neither follows from primitive difference alone. No compiled receipt.
+- HELD: WD2 capacity and horizon results pending comparison with existing pigeonhole and finite refinement results.
+- HELD: Gemini's 16/24 declaration elimination proposal. Actual primitive owner differs from proposed structure; FiberDescent namespace is Aleph.Discovery.FiberDescent. Do not delete declarations before checking callers and preserving signatures.
+- Branch reconciliation blocker: main at 2fea28bcf7033ee8da070fc86c1314f3aad1f132; PR head 9dab3a2836a6b8fcf10124d7470ce000cf66fab5; 11 ahead, 13 behind. New atlas path absent on PR branch. No source deletions or build verification in this receipt.
