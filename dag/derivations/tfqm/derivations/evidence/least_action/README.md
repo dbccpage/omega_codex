@@ -33,7 +33,7 @@ directory). Each source is read once; the SHA-256 and the admission scan are tak
 and the compiler is given a copy of exactly those bytes. The SHA-256 of the original is taken again
 after the build and a difference is refused (`SourceChanged`). A module whose compiler output
 mentions a warning or an error is refused (`CompilerDiagnostics`), also when the exit status is 0,
-as `evidence/classical_action_wave/verify.py` does for its `no_warnings` check.
+as `../classical_action_wave/verify.py` does for its `no_warnings` check.
 
 For each table row the harness compiles a scratch file that imports the module and runs
 `#print axioms` for each anchor. Only the standard output of that run is read. It must consist of
@@ -76,8 +76,8 @@ the code of the four modules; none occurs (the only `#` lines are the `#print ax
 end of `ClassicalActionWave.lean`). If a module needs one of these in future, the scan refuses it and
 the rule is to be reviewed, not dropped.
 
-Output: `evidence/lean_receipts/least_action_lean_replay.json`, schema `omega.pfp.lean-replay.v1`, one
-row per DAG node, fields as in `evidence/lean_receipts/classical_action_wave_lean_replay.json`, plus
+Output: `../lean_receipts/least_action_lean_replay.json`, schema `omega.pfp.lean-replay.v1`, one
+row per DAG node, fields as in `../lean_receipts/classical_action_wave_lean_replay.json`, plus
 one extra field, `imports_sha256`, on each row whose module imports `ClassicalActionWave` (the SHA-256
 of `fm/lean/Math/Analysis/ClassicalActionWave.lean` at the build). The receipt is written through a temporary file and
 a rename in the same folder, and only if every row passes. On any refusal the receipt file is deleted,
@@ -115,7 +115,7 @@ literal. Every file found is recorded under `included_files` with its SHA-256.
 A missing file is the typed error `ExpectedMissing`. `n6_output.txt` is to equal the standard output
 of `checks/independent/var-graph-leibniz-iff-asymmetric.py`; the harness does not call that check.
 
-Output: `evidence/least_action/verification.json`, schema `tfqm.least-action-verification.v2`, with the
+Output: `verification.json`, schema `tfqm.least-action-verification.v2`, with the
 full reports of `rustc -vV` and `cargo -vV` under `toolchain` (release, commit hash, host, LLVM
 version for `rustc`), and per crate: both commands, whether each run succeeded,
 the number passed and every `test result:` line of both runs, per expected file its path and
@@ -155,7 +155,7 @@ more fields:
   dependencies, without the crate itself. The harness reads it at run time from
   `cargo metadata --offline --format-version 1` (the `resolve` graph of the package, every
   dependency kind). Registry packages are not listed: the lockfile covers them. For the three table
-  crates the list is `["code/rust/src/governance"]` (the build-dependency every engine crate has).
+  crates the list is `["code/rust/governance"]` (the build-dependency every engine crate has).
 * `build_inputs`: sorted `{path, sha256}` of `code/rust/Cargo.toml`, `code/rust/Cargo.lock`,
   `code/rust/.cargo/config.toml`, `code/rust/rust-toolchain.toml` and `code/rust/rust-toolchain`
   (the last three when they exist), and every source file of each local dependency directory (same
@@ -194,7 +194,7 @@ files were byte-identical before and after the harness run (SHA-256 `f323052b...
 Result recorded in the tree. Both halves were run for real on this tree in one default two-half run
 (`--lean` named, Lean 4.35.0), on 2026-11-11: the Lean receipt has `checked_at` 23:23:43 UTC and its 6
 rows passed, and the Rust record has `checked_at` 23:27:51 UTC, with `rustc 1.97.0` (commit 2d8144b78)
-and `cargo 1.97.0` (commit c980f4866), host `x86_64-unknown-linux-gnu`. `evidence/least_action/verification.json`
+and `cargo 1.97.0` (commit c980f4866), host `x86_64-unknown-linux-gnu`. `verification.json`
 has `"passed": true`, no errors, and per crate (passed in the default run; passed in the `--ignored`
 run; tests marked ignored in the default run; source files hashed; build inputs hashed; included
 files hashed):
@@ -213,7 +213,7 @@ earlier record bound), `--check` exited 1 with one `StaleReceipt ... include has
 file; each was then restored. This says what the crates' own tests reported; the harness does not
 itself compare their output with the expected files.
 
-Mutation accounting of the harness itself: `evidence/least_action/least_action_replay_mutations.txt`.
+Mutation accounting of the harness itself: `least_action_replay_mutations.txt`.
 
 ## Limits
 

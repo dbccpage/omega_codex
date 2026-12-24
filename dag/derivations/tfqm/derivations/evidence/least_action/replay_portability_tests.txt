@@ -1,6 +1,6 @@
 AuthorityEffect: None.
 Review date: 2026-11-13
-Source: code/rust/src/least_action_replay/lib.rs
+Source: code/rust/sciences/physics/verification/least_action_replay/lib.rs
 Source SHA-256: 09fdeb2b5ba34d5b59fa88d1fbfe5dfec1bac34d3836dc0bf19ebbaece4f259e
 Host: x86_64-pc-windows-msvc
 Toolchain: rustc 1.99.0; cargo 1.99.0

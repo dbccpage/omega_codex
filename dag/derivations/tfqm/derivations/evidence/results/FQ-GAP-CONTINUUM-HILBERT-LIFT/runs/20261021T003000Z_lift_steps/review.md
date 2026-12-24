@@ -2,7 +2,7 @@
 
 AuthorityEffect: None. This file states what the three new modules prove, how the DAG record was split,
 and what is not claimed. The four re-replayed modules are reviewed in
-[runs/20261020T230000Z_completion/review.md](../20261020T230000Z_completion/review.md).
+[../20261020T230000Z_completion/review.md](../20261020T230000Z_completion/review.md).
 
 ## 1. The intrinsic uniformity (item 2)
 

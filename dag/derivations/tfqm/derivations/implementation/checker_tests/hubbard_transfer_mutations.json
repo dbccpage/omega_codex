@@ -1,7 +1,7 @@
 [
   {
     "identity": "site-domain-coercion",
-    "source": "checker_support/bond_graph.py",
+    "source": "../checker_support/bond_graph.py",
     "before": "integer(sites, \"Hubbard sites\", 1, 4)",
     "after": "int(sites)",
     "tests": [
@@ -10,7 +10,7 @@
   },
   {
     "identity": "site-budget",
-    "source": "checker_support/bond_graph.py",
+    "source": "../checker_support/bond_graph.py",
     "before": "integer(sites, \"Hubbard sites\", 1, 4)",
     "after": "integer(sites, \"Hubbard sites\", 1, 5)",
     "tests": [
@@ -19,7 +19,7 @@
   },
   {
     "identity": "bond-shape",
-    "source": "checker_support/bond_graph.py",
+    "source": "../checker_support/bond_graph.py",
     "before": "sequence(value, \"bond\", 2, 2)",
     "after": "sequence(value, \"bond\", maximum=2)",
     "tests": [
@@ -28,7 +28,7 @@
   },
   {
     "identity": "bond-endpoint-coercion",
-    "source": "checker_support/bond_graph.py",
+    "source": "../checker_support/bond_graph.py",
     "before": "integer(left, \"bond endpoint\", 0, sites-1)",
     "after": "int(left)",
     "tests": [
@@ -37,7 +37,7 @@
   },
   {
     "identity": "self-bond-admitted",
-    "source": "checker_support/bond_graph.py",
+    "source": "../checker_support/bond_graph.py",
     "before": "if u == v:",
     "after": "if False:",
     "tests": [
@@ -46,7 +46,7 @@
   },
   {
     "identity": "bond-order",
-    "source": "checker_support/bond_graph.py",
+    "source": "../checker_support/bond_graph.py",
     "before": "tuple(sorted(_edge(edge, size) for edge in entries))",
     "after": "tuple(_edge(edge, size) for edge in entries)",
     "tests": [
@@ -55,7 +55,7 @@
   },
   {
     "identity": "undirected-normalization",
-    "source": "checker_support/bond_graph.py",
+    "source": "../checker_support/bond_graph.py",
     "before": "return min(u, v), max(u, v)",
     "after": "return u, v",
     "tests": [
@@ -64,7 +64,7 @@
   },
   {
     "identity": "duplicate-bonds",
-    "source": "checker_support/bond_graph.py",
+    "source": "../checker_support/bond_graph.py",
     "before": "if len(set(normalized)) != len(normalized):",
     "after": "if False:",
     "tests": [
@@ -73,7 +73,7 @@
   },
   {
     "identity": "bond-shape-budget",
-    "source": "checker_support/bond_graph.py",
+    "source": "../checker_support/bond_graph.py",
     "before": "sequence(bonds, \"bonds\", maximum=6)",
     "after": "sequence(bonds, \"bonds\", maximum=7)",
     "tests": [
@@ -82,7 +82,7 @@
   },
   {
     "identity": "kinetic-diagonal",
-    "source": "checker_support/hubbard_transfer.py",
+    "source": "../checker_support/hubbard_transfer.py",
     "before": "rational(r+inverse, \"hopping sum\")",
     "after": "rational(r-inverse, \"hopping sum\")",
     "tests": [
@@ -91,7 +91,7 @@
   },
   {
     "identity": "kinetic-off-diagonal",
-    "source": "checker_support/hubbard_transfer.py",
+    "source": "../checker_support/hubbard_transfer.py",
     "before": "rational(r-inverse, \"hopping difference\")",
     "after": "rational(r+inverse, \"hopping difference\")",
     "tests": [
@@ -100,7 +100,7 @@
   },
   {
     "identity": "kinetic-half-factor",
-    "source": "checker_support/hubbard_transfer.py",
+    "source": "../checker_support/hubbard_transfer.py",
     "before": "/2, \"bond diagonal\"",
     "after": "/3, \"bond diagonal\"",
     "tests": [
@@ -109,7 +109,7 @@
   },
   {
     "identity": "kinetic-forward-only",
-    "source": "checker_support/hubbard_transfer.py",
+    "source": "../checker_support/hubbard_transfer.py",
     "before": "graph.bonds+tuple(reversed(graph.bonds))",
     "after": "graph.bonds",
     "tests": [
@@ -118,7 +118,7 @@
   },
   {
     "identity": "potential-field-index",
-    "source": "checker_support/hubbard_transfer.py",
+    "source": "../checker_support/hubbard_transfer.py",
     "before": "offset+i",
     "after": "i",
     "tests": [
@@ -127,7 +127,7 @@
   },
   {
     "identity": "potential-bit-sign",
-    "source": "checker_support/hubbard_transfer.py",
+    "source": "../checker_support/hubbard_transfer.py",
     "before": "2*((mask >> (offset+i)) & 1)-1",
     "after": "2*((mask >> (offset+i)) & 1)+1",
     "tests": [
@@ -136,7 +136,7 @@
   },
   {
     "identity": "potential-channel",
-    "source": "checker_support/hubbard_transfer.py",
+    "source": "../checker_support/hubbard_transfer.py",
     "before": "-s if reverse else s",
     "after": "s",
     "tests": [
@@ -145,7 +145,7 @@
   },
   {
     "identity": "potential-fugacity",
-    "source": "checker_support/hubbard_transfer.py",
+    "source": "../checker_support/hubbard_transfer.py",
     "before": "fugacity*_power(h, -s if reverse else s)",
     "after": "_power(h, -s if reverse else s)",
     "tests": [
@@ -154,7 +154,7 @@
   },
   {
     "identity": "model-graph-admission",
-    "source": "checker_support/hubbard_transfer.py",
+    "source": "../checker_support/hubbard_transfer.py",
     "before": "if type(graph) is not BondGraph:",
     "after": "if False:",
     "tests": [
@@ -163,7 +163,7 @@
   },
   {
     "identity": "slice-coercion",
-    "source": "checker_support/hubbard_transfer.py",
+    "source": "../checker_support/hubbard_transfer.py",
     "before": "integer(slices, \"Hubbard slices\", 1, 4)",
     "after": "int(slices)",
     "tests": [
@@ -172,7 +172,7 @@
   },
   {
     "identity": "slice-budget",
-    "source": "checker_support/hubbard_transfer.py",
+    "source": "../checker_support/hubbard_transfer.py",
     "before": "integer(slices, \"Hubbard slices\", 1, 4)",
     "after": "integer(slices, \"Hubbard slices\", 1, 5)",
     "tests": [
@@ -181,7 +181,7 @@
   },
   {
     "identity": "hopping-positive",
-    "source": "checker_support/hubbard_transfer.py",
+    "source": "../checker_support/hubbard_transfer.py",
     "before": "rational(r, \"hopping parameter\", strictly_positive=True)",
     "after": "rational(r, \"hopping parameter\")",
     "tests": [
@@ -190,7 +190,7 @@
   },
   {
     "identity": "coupling-positive",
-    "source": "checker_support/hubbard_transfer.py",
+    "source": "../checker_support/hubbard_transfer.py",
     "before": "rational(hs, \"field coupling\", strictly_positive=True)",
     "after": "rational(hs, \"field coupling\")",
     "tests": [
@@ -199,7 +199,7 @@
   },
   {
     "identity": "fugacity-positive",
-    "source": "checker_support/hubbard_transfer.py",
+    "source": "../checker_support/hubbard_transfer.py",
     "before": "rational(fugacity, \"fugacity\", strictly_positive=True)",
     "after": "rational(fugacity, \"fugacity\")",
     "tests": [
@@ -208,7 +208,7 @@
   },
   {
     "identity": "channel-admission",
-    "source": "checker_support/hubbard_transfer.py",
+    "source": "../checker_support/hubbard_transfer.py",
     "before": "if type(attractive) is not bool:",
     "after": "if False:",
     "tests": [
@@ -217,7 +217,7 @@
   },
   {
     "identity": "field-count",
-    "source": "checker_support/hubbard_transfer.py",
+    "source": "../checker_support/hubbard_transfer.py",
     "before": "1 << (self.graph.sites*self.slices)",
     "after": "1 << self.graph.sites",
     "tests": [
@@ -226,7 +226,7 @@
   },
   {
     "identity": "field-mask-coercion",
-    "source": "checker_support/hubbard_transfer.py",
+    "source": "../checker_support/hubbard_transfer.py",
     "before": "integer(mask, \"field mask\", 0, self.field_count-1)",
     "after": "int(mask) % self.field_count",
     "tests": [
@@ -235,7 +235,7 @@
   },
   {
     "identity": "field-mask-upper-bound",
-    "source": "checker_support/hubbard_transfer.py",
+    "source": "../checker_support/hubbard_transfer.py",
     "before": "integer(mask, \"field mask\", 0, self.field_count-1)",
     "after": "integer(mask, \"field mask\", 0, self.field_count)",
     "tests": [
@@ -244,7 +244,7 @@
   },
   {
     "identity": "transfer-slices",
-    "source": "checker_support/hubbard_transfer.py",
+    "source": "../checker_support/hubbard_transfer.py",
     "before": "for time in range(self.slices):",
     "after": "for time in range(self.slices-1):",
     "tests": [
@@ -253,7 +253,7 @@
   },
   {
     "identity": "spin-down-channel",
-    "source": "checker_support/hubbard_transfer.py",
+    "source": "../checker_support/hubbard_transfer.py",
     "before": "not self.attractive",
     "after": "self.attractive",
     "tests": [
@@ -262,7 +262,7 @@
   },
   {
     "identity": "field-sum-offset",
-    "source": "checker_support/hubbard_transfer.py",
+    "source": "../checker_support/hubbard_transfer.py",
     "before": "2*field.bit_count()-sites*self.slices",
     "after": "2*field.bit_count()",
     "tests": [
@@ -271,7 +271,7 @@
   },
   {
     "identity": "attractive-prefactor",
-    "source": "checker_support/hubbard_transfer.py",
+    "source": "../checker_support/hubbard_transfer.py",
     "before": "_power(self.hs, -total_s) if self.attractive else Q(1)",
     "after": "Q(1)",
     "tests": [
@@ -280,7 +280,7 @@
   },
   {
     "identity": "determinant-identity-shift",
-    "source": "checker_support/hubbard_transfer.py",
+    "source": "../checker_support/hubbard_transfer.py",
     "before": "_determinant(identity.add(up))",
     "after": "_determinant(up)",
     "tests": [
@@ -289,7 +289,7 @@
   },
   {
     "identity": "public-refusal-translation",
-    "source": "checker_support/hubbard_transfer.py",
+    "source": "../checker_support/hubbard_transfer.py",
     "before": "return evaluate(self._determinants, mask)",
     "after": "return Outcome(value=self._determinants(mask))",
     "tests": [
@@ -298,7 +298,7 @@
   },
   {
     "identity": "negative-power-sign",
-    "source": "checker_support/hubbard_transfer.py",
+    "source": "../checker_support/hubbard_transfer.py",
     "before": "rational(1/base) if exponent < 0 else base",
     "after": "base",
     "tests": [
@@ -307,7 +307,7 @@
   },
   {
     "identity": "power-budget",
-    "source": "checker_support/hubbard_transfer.py",
+    "source": "../checker_support/hubbard_transfer.py",
     "before": "rational(result*factor, \"field prefactor power\")",
     "after": "result*factor",
     "tests": [
@@ -316,7 +316,7 @@
   },
   {
     "identity": "result-up-domain",
-    "source": "checker_support/hubbard_determinants.py",
+    "source": "../checker_support/hubbard_determinants.py",
     "before": "rational(d_up, \"up determinant\")",
     "after": "Q(d_up)",
     "tests": [
@@ -325,7 +325,7 @@
   },
   {
     "identity": "result-prefactor-sign",
-    "source": "checker_support/hubbard_determinants.py",
+    "source": "../checker_support/hubbard_determinants.py",
     "before": "rational(prefactor, \"field prefactor\", strictly_positive=True)",
     "after": "rational(prefactor, \"field prefactor\")",
     "tests": [
@@ -334,7 +334,7 @@
   },
   {
     "identity": "result-prefactored-product-budget",
-    "source": "checker_support/hubbard_determinants.py",
+    "source": "../checker_support/hubbard_determinants.py",
     "before": "rational(coefficient*up, \"prefactored up determinant\")",
     "after": "coefficient*up",
     "tests": [
@@ -343,7 +343,7 @@
   },
   {
     "identity": "result-weight",
-    "source": "checker_support/hubbard_determinants.py",
+    "source": "../checker_support/hubbard_determinants.py",
     "before": "*down, \"field weight\")",
     "after": "*up, \"field weight\")",
     "tests": [
@@ -352,7 +352,7 @@
   },
   {
     "identity": "result-field-sum-domain",
-    "source": "checker_support/hubbard_determinants.py",
+    "source": "../checker_support/hubbard_determinants.py",
     "before": "integer(total_s, \"field sum\", -16, 16)",
     "after": "int(total_s)",
     "tests": [
@@ -361,7 +361,7 @@
   },
   {
     "identity": "determinant-input-type",
-    "source": "checker_support/rational_determinant.py",
+    "source": "../checker_support/rational_determinant.py",
     "before": "if type(matrix) is not RationalMatrix:",
     "after": "if False:",
     "tests": [
@@ -370,7 +370,7 @@
   },
   {
     "identity": "determinant-square",
-    "source": "checker_support/rational_determinant.py",
+    "source": "../checker_support/rational_determinant.py",
     "before": "matrix.require_shape(matrix.shape[0], matrix.shape[0])",
     "after": "pass",
     "tests": [
@@ -379,7 +379,7 @@
   },
   {
     "identity": "determinant-factor-budget",
-    "source": "checker_support/rational_determinant.py",
+    "source": "../checker_support/rational_determinant.py",
     "before": "rational(row[column] / pivot[column], \"determinant elimination factor\")",
     "after": "row[column] / pivot[column]",
     "tests": [
@@ -388,7 +388,7 @@
   },
   {
     "identity": "determinant-product-budget",
-    "source": "checker_support/rational_determinant.py",
+    "source": "../checker_support/rational_determinant.py",
     "before": "rational(factor*entry, \"determinant product\")",
     "after": "factor*entry",
     "tests": [
@@ -397,7 +397,7 @@
   },
   {
     "identity": "determinant-difference-budget",
-    "source": "checker_support/rational_determinant.py",
+    "source": "../checker_support/rational_determinant.py",
     "before": "rational(value-rational(factor*entry, \"determinant product\"),\n                                  \"determinant difference\")",
     "after": "value-rational(factor*entry, \"determinant product\")",
     "tests": [
@@ -406,7 +406,7 @@
   },
   {
     "identity": "determinant-pivot-prefix-budget",
-    "source": "checker_support/rational_determinant.py",
+    "source": "../checker_support/rational_determinant.py",
     "before": "rational(determinant*rows[column][column], \"determinant pivot product\")",
     "after": "determinant*rows[column][column]",
     "tests": [
@@ -415,7 +415,7 @@
   },
   {
     "identity": "determinant-singular",
-    "source": "checker_support/rational_determinant.py",
+    "source": "../checker_support/rational_determinant.py",
     "before": "return Q(0)",
     "after": "return Q(1)",
     "tests": [
@@ -424,7 +424,7 @@
   },
   {
     "identity": "determinant-swap-sign",
-    "source": "checker_support/rational_determinant.py",
+    "source": "../checker_support/rational_determinant.py",
     "before": "determinant = -determinant",
     "after": "determinant = determinant",
     "tests": [
@@ -433,7 +433,7 @@
   },
   {
     "identity": "determinant-ignores-later-pivot",
-    "source": "checker_support/rational_determinant.py",
+    "source": "../checker_support/rational_determinant.py",
     "before": "rows[i][column] != 0",
     "after": "rows[i][column] == 0",
     "tests": [

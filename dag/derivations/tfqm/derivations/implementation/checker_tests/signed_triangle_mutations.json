@@ -1,7 +1,7 @@
 [
   {
     "identity": "sign-coercion",
-    "source": "checker_support/signed_triangle.py",
+    "source": "../checker_support/signed_triangle.py",
     "before": "integer(value, \"triangle sign\")",
     "after": "int(value)",
     "tests": [
@@ -10,7 +10,7 @@
   },
   {
     "identity": "sign-zero-admission",
-    "source": "checker_support/signed_triangle.py",
+    "source": "../checker_support/signed_triangle.py",
     "before": "if sign not in (-1, 1):",
     "after": "if sign not in (-1, 0, 1):",
     "tests": [
@@ -19,7 +19,7 @@
   },
   {
     "identity": "shape-preflight",
-    "source": "checker_support/signed_triangle.py",
+    "source": "../checker_support/signed_triangle.py",
     "before": "sequence(value, name, 3, 3)",
     "after": "sequence(value, name, maximum=3)",
     "tests": [
@@ -28,7 +28,7 @@
   },
   {
     "identity": "edge-snapshot",
-    "source": "checker_support/signed_triangle.py",
+    "source": "../checker_support/signed_triangle.py",
     "before": "object.__setattr__(self, \"edges\", _signs(edges, \"triangle edges\"))",
     "after": "object.__setattr__(self, \"edges\", edges)",
     "tests": [
@@ -37,7 +37,7 @@
   },
   {
     "identity": "cycle-last-edge",
-    "source": "checker_support/signed_triangle.py",
+    "source": "../checker_support/signed_triangle.py",
     "before": "return a*b*c",
     "after": "return a*b",
     "tests": [
@@ -46,7 +46,7 @@
   },
   {
     "identity": "balance-parity",
-    "source": "checker_support/signed_triangle.py",
+    "source": "../checker_support/signed_triangle.py",
     "before": "self.cycle_product == 1",
     "after": "self.cycle_product == -1",
     "tests": [
@@ -55,7 +55,7 @@
   },
   {
     "identity": "normalizing-gauge",
-    "source": "checker_support/signed_triangle.py",
+    "source": "../checker_support/signed_triangle.py",
     "before": "return 1, a, a*b",
     "after": "return 1, a, b",
     "tests": [
@@ -64,7 +64,7 @@
   },
   {
     "identity": "adjacency-edge-order",
-    "source": "checker_support/signed_triangle.py",
+    "source": "../checker_support/signed_triangle.py",
     "before": "((0, a, c), (a, 0, b), (c, b, 0))",
     "after": "((0, a, b), (a, 0, c), (b, c, 0))",
     "tests": [
@@ -73,7 +73,7 @@
   },
   {
     "identity": "adjacency-diagonal",
-    "source": "checker_support/signed_triangle.py",
+    "source": "../checker_support/signed_triangle.py",
     "before": "((0, a, c), (a, 0, b), (c, b, 0))",
     "after": "((1, a, c), (a, 0, b), (c, b, 0))",
     "tests": [
@@ -82,7 +82,7 @@
   },
   {
     "identity": "switch-first-vertex",
-    "source": "checker_support/signed_triangle.py",
+    "source": "../checker_support/signed_triangle.py",
     "before": "g0*a*g1",
     "after": "g0*a*g2",
     "tests": [
@@ -91,7 +91,7 @@
   },
   {
     "identity": "switch-second-edge",
-    "source": "checker_support/signed_triangle.py",
+    "source": "../checker_support/signed_triangle.py",
     "before": "g1*b*g2",
     "after": "g1*a*g2",
     "tests": [
@@ -100,7 +100,7 @@
   },
   {
     "identity": "switch-last-vertex",
-    "source": "checker_support/signed_triangle.py",
+    "source": "../checker_support/signed_triangle.py",
     "before": "g2*c*g0",
     "after": "g2*c*g1",
     "tests": [
@@ -109,7 +109,7 @@
   },
   {
     "identity": "switch-ignores-gauge",
-    "source": "checker_support/signed_triangle.py",
+    "source": "../checker_support/signed_triangle.py",
     "before": "g0, g1, g2 = _signs(gauge, \"vertex gauge\")",
     "after": "g0, g1, g2 = 1, 1, 1",
     "tests": [
@@ -118,7 +118,7 @@
   },
   {
     "identity": "switch-ignores-operation",
-    "source": "checker_support/signed_triangle.py",
+    "source": "../checker_support/signed_triangle.py",
     "before": "return evaluate(self._switch, gauge)",
     "after": "return evaluate(lambda: self)",
     "tests": [
@@ -127,7 +127,7 @@
   },
   {
     "identity": "switch-untranslated-refusal",
-    "source": "checker_support/signed_triangle.py",
+    "source": "../checker_support/signed_triangle.py",
     "before": "return evaluate(self._switch, gauge)",
     "after": "return Outcome(value=self._switch(gauge))",
     "tests": [
@@ -298,7 +298,7 @@
   },
   {
     "identity": "dependency-term-budget",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "total = rational(total + rational(a * b, \"matrix product\"), \"matrix dot sum\")",
     "after": "total = rational(total + a*b, \"matrix dot sum\")",
     "tests": [
@@ -307,7 +307,7 @@
   },
   {
     "identity": "dependency-prefix-budget",
-    "source": "checker_support/rational_matrix.py",
+    "source": "../checker_support/rational_matrix.py",
     "before": "total = rational(total + rational(a * b, \"matrix product\"), \"matrix dot sum\")",
     "after": "total = total + rational(a*b, \"matrix product\")",
     "tests": [

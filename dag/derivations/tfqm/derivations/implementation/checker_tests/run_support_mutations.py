@@ -112,7 +112,7 @@ def _save(path: Path, receipt: dict[str, object]) -> None:
 
 
 def _test_names() -> set[str]:
-    tree = ast.parse((CHECKS / "checker_tests/test_checker_support.py").read_text(encoding="utf-8"))
+    tree = ast.parse((CHECKS / "test_checker_support.py").read_text(encoding="utf-8"))
     return {method.name for node in tree.body
             if isinstance(node, ast.ClassDef) and node.name == "CheckerSupportTests"
             for method in node.body if isinstance(method, ast.FunctionDef)}
@@ -131,7 +131,7 @@ def campaign(manifest: Path, output: Path) -> int:
     source_paths = tuple(sorted((CHECKS / "checker_support").glob("*.py")))
     originals = {path.name: path.read_text(encoding="utf-8") for path in source_paths}
     _validate_population(cases, originals)
-    inputs = source_paths + (CHECKS / "checker_tests/test_checker_support.py", Path(__file__), manifest)
+    inputs = source_paths + (CHECKS / "test_checker_support.py", Path(__file__), manifest)
     if output.suffix != ".json" or output.resolve() in {path.resolve() for path in inputs}:
         raise Violation("input", "receipt must be a separate JSON output, never an input artifact")
     output.parent.mkdir(parents=True, exist_ok=True)
@@ -146,7 +146,7 @@ def campaign(manifest: Path, output: Path) -> int:
             shutil.copytree(CHECKS / "checker_support", snapshot / "checker_support",
                             ignore=shutil.ignore_patterns("__pycache__", "*.yaml", "*.md"))
             (snapshot / "tests").mkdir()
-            shutil.copy2(CHECKS / "checker_tests/test_checker_support.py", snapshot / "tests/test_checker_support.py")
+            shutil.copy2(CHECKS / "test_checker_support.py", snapshot / "tests/test_checker_support.py")
             baseline = _run(snapshot)
             receipt["baseline"] = {"returncode": baseline.returncode, "output": baseline.stdout+baseline.stderr}
             if classify(baseline.returncode, baseline.stdout+baseline.stderr) != "survived":
