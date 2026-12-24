@@ -173,8 +173,15 @@ class LeanReplayVerifier:
             r=subprocess.run([self.lean,str(p)],capture_output=True,text=True,timeout=self.timeout)
         except subprocess.TimeoutExpired:
             return VerifierResult("INCONCLUSIVE","lean_replay","timeout")
+        except OSError as e:
+            return VerifierResult("INCONCLUSIVE","lean_replay",
+                                  f"lean binary unavailable ({e}); NOT_RUN")
+        out=(r.stdout or "")+(r.stderr or "")
+        if "sorryAx" in out:
+            return VerifierResult("FAIL","lean_replay",
+                                  f"refused: sorryAx in lean output exit={r.returncode}")
         return VerifierResult("PASS" if r.returncode==0 else "FAIL","lean_replay",
-                              f"exit={r.returncode} {r.stderr.strip()[-300:]}")
+                              f"exit={r.returncode} {out.strip()[-300:]}")
 class VerifierRegistry:
     def __init__(self): self._v={}
     def register(self, verifier):

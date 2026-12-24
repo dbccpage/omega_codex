@@ -6,8 +6,15 @@ witness; DIAGNOSTIC_ONLY inconclusive/diagnostic; STALLED stall rule K rounds
 with no new checked operon and no portfolio change, or budget exhaustion).
 Receipts are hash-chained JSONL; replay recomputes the terminal and refuses
 tampering. Hashes index records; they do not prove a checker ran.
-Does not establish: that runner-supplied verdicts came from a real harness;
-binding runner to stage-6 verifiers is the caller's wiring, recorded per round.
+Verdict authority: the runner supplies only `verifier_input` (the payload);
+the controller itself runs the host-supplied `verify` callable on it and the
+gate consumes that result. A runner-supplied `harness_verdict` without a
+host verifier, or one disagreeing with the host result, is refused
+(VERDICT_UNAUTHENTICATED / VERDICT_MISMATCH); an effective reject likewise
+requires a host FAIL. Receipts record `verdict_source` per round, and replay
+refuses VERIFIED / OPEN_OBSTRUCTION terminals with no host-verifier round.
+Does not establish: that the host `verify` callable is a sound checker for
+the payload — that binding is the caller's, named via `verifier_name`.
 """
 from __future__ import annotations
 import hashlib, json
@@ -27,7 +34,28 @@ def call_with_retry(provider, seat, prompt, retry_limit=3):
     raise last
 def _canon(d): return json.dumps(d,sort_keys=True,separators=(",",":"),default=str)
 def _hash(d): return hashlib.sha256(_canon(d).encode()).hexdigest()
-def run_loop(runner, max_rounds, budget_calls, budget_cost_units, stall_k=3, receipts_path=None):
+def _host_verdict(out, verify, verifier_name):
+    """Return (verdict, verdict_source). Runner assertions never authorize."""
+    claimed=out.get("harness_verdict")
+    if "verifier_input" not in out:
+        if claimed is not None:
+            raise Refusal("VERDICT_UNAUTHENTICATED",
+                          "runner-supplied harness_verdict without verifier_input/host verifier")
+        return None,"none"
+    if verify is None:
+        raise Refusal("VERDICT_UNAUTHENTICATED",
+                      "verifier_input supplied but no host verify callable wired")
+    result=verify(out["verifier_input"])
+    verdict=getattr(result,"verdict",result)
+    if verdict not in ("PASS","FAIL","INCONCLUSIVE"):
+        raise Refusal("VERDICT_UNAUTHENTICATED",f"host verifier returned {verdict!r}")
+    if claimed is not None and claimed!=verdict:
+        raise Refusal("VERDICT_MISMATCH",
+                      f"runner claimed {claimed!r}, host verifier returned {verdict!r}")
+    name=verifier_name or getattr(verify,"__qualname__","verify")
+    return verdict,f"host_verifier:{name}"
+def run_loop(runner, max_rounds, budget_calls, budget_cost_units, stall_k=3, receipts_path=None,
+             verify=None, verifier_name=None):
     for n,v in [("max_rounds",max_rounds),("budget_calls",budget_calls),("budget_cost_units",budget_cost_units),("stall_k",stall_k)]:
         require_int(v,n)
         if v<0 or (n in ("max_rounds","stall_k") and v<1): raise Refusal("RANGE_ERROR",n)
@@ -37,12 +65,17 @@ def run_loop(runner, max_rounds, budget_calls, budget_cost_units, stall_k=3, rec
     for rnd in range(1,max_rounds+1):
         if spent_calls>=budget_calls or spent_cost>=budget_cost_units and budget_cost_units>0:
             g=gate(None,budget_exhausted=True); terminal,reason=g["terminal"],g["reason"]
-            records.append({"type":"round","round":rnd,"harness_verdict":None,"effective_reject":False,
+            records.append({"type":"round","round":rnd,"harness_verdict":None,"verdict_source":"none","effective_reject":False,
                             "new_checked_operons":0,"portfolio":prev_portfolio,"diagnostic":False,
                             "calls_used":0,"cost_units":0,"budget_exhausted":True,"stalled":False,
                             "terminal":terminal,"reason":reason})
             break
         out=runner(rnd)
+        if not isinstance(out,dict): raise Refusal("RUNNER_OUTPUT","runner must return a mapping")
+        verdict,verdict_source=_host_verdict(out,verify,verifier_name)
+        if out.get("effective_reject") and verdict!="FAIL":
+            raise Refusal("EFFECTIVE_REJECT_UNAUTHENTICATED",
+                          "effective_reject requires a host-verifier FAIL this round")
         calls=require_int(out.get("calls_used",0),"calls_used"); cost=require_int(out.get("cost_units",0),"cost_units")
         if calls<0 or cost<0: raise Refusal("RANGE_ERROR","negative usage")
         spent_calls+=calls; spent_cost+=cost
@@ -53,16 +86,17 @@ def run_loop(runner, max_rounds, budget_calls, budget_cost_units, stall_k=3, rec
         prev_portfolio=portfolio
         budget_exhausted=spent_calls>=budget_calls or (budget_cost_units>0 and spent_cost>=budget_cost_units)
         stalled=since_progress>=stall_k
-        g=gate(out.get("harness_verdict"),effective_reject=bool(out.get("effective_reject",False)),
+        g=gate(verdict,effective_reject=bool(out.get("effective_reject",False)),
                budget_exhausted=budget_exhausted,stalled=stalled,
                diagnostic=bool(out.get("diagnostic",False)))
         # budget exhaustion must not mask an already-decided obstruction/verified this round:
         # gate precedence already puts obstruction first; VERIFIED vs budget: budget wins per spec
         # only when the round itself did not produce the PASS within budget.
-        if budget_exhausted and out.get("harness_verdict")=="PASS" and not out.get("effective_reject"):
+        if budget_exhausted and verdict=="PASS" and not out.get("effective_reject"):
             g=gate("PASS",budget_exhausted=(spent_calls>budget_calls or spent_cost>budget_cost_units))
         terminal,reason=g["terminal"],g["reason"]
-        records.append({"type":"round","round":rnd,"harness_verdict":out.get("harness_verdict"),
+        records.append({"type":"round","round":rnd,"harness_verdict":verdict,
+                        "verdict_source":verdict_source,
                         "effective_reject":bool(out.get("effective_reject",False)),
                         "new_checked_operons":new_checked,"portfolio":portfolio,
                         "diagnostic":bool(out.get("diagnostic",False)),
@@ -120,4 +154,18 @@ def replay_receipts(path):
             raise Refusal("RECEIPT_TERMINAL_MISMATCH",
                           f"round {r.get('round')}: recorded {r.get('terminal')} recomputed {g['terminal']}")
         terminal=g["terminal"]
+    # Hash-chain + recomputation establish internal consistency only. A
+    # VERIFIED / OPEN_OBSTRUCTION terminal additionally needs a recorded
+    # host-verifier round; runner-asserted verdicts (incl. pre-repair
+    # receipts with no verdict_source) do not authorize it on replay.
+    def host_round(v):
+        return any(r.get("harness_verdict")==v and
+                   str(r.get("verdict_source","")).startswith("host_verifier:")
+                   for r in rounds)
+    if terminal=="VERIFIED" and not host_round("PASS"):
+        raise Refusal("RECEIPT_UNAUTHENTICATED","VERIFIED without a host-verifier PASS round")
+    if terminal=="OPEN_OBSTRUCTION" and not (
+            host_round("FAIL") and any(r.get("effective_reject") for r in rounds)):
+        raise Refusal("RECEIPT_UNAUTHENTICATED",
+                      "OPEN_OBSTRUCTION without a host-verifier FAIL + effective reject")
     return {"terminal":terminal,"rounds":len(rounds),"authority_effect":None}

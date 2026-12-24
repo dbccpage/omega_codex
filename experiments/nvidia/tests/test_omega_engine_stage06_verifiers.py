@@ -40,3 +40,18 @@ def test_registry():
     assert r.names()==["rational_identity"]
     with pytest.raises(Refusal): r.register(RationalIdentityVerifier())
     with pytest.raises(Refusal): r.get("nope")
+def _stub_lean(tmp_path, body):
+    stub=tmp_path/"lean-stub"; stub.write_text("#!/bin/sh\n"+body+"\n"); stub.chmod(0o755)
+    return str(stub)
+def test_lean_stub_pass_fail_sorryax_missing_binary(tmp_path):
+    # stub fixture: exercises PASS/FAIL plumbing only, not real Lean verification
+    f=tmp_path/"T.lean"; f.write_text("theorem t : 1 = 1 := rfl\n")
+    v=LeanReplayVerifier(lean_binary=_stub_lean(tmp_path,"exit 0"))
+    assert v.verify(f).verdict=="PASS"
+    v=LeanReplayVerifier(lean_binary=_stub_lean(tmp_path,"echo 'error: type mismatch' >&2; exit 1"))
+    assert v.verify(f).verdict=="FAIL"
+    v=LeanReplayVerifier(lean_binary=_stub_lean(
+        tmp_path,"echo \"'t' depends on axioms: [sorryAx]\"; exit 0"))
+    assert v.verify(f).verdict=="FAIL"  # sorryAx output never PASSes
+    v=LeanReplayVerifier(lean_binary="/nonexistent/lean-xyz")
+    assert v.verify(f).verdict=="INCONCLUSIVE"  # missing binary fails closed, no crash

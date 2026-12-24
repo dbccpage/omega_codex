@@ -33,12 +33,13 @@ result is claimed. Merge is Jeremy's.
 | 2 | `stage_graph.py`, `examples/controller.yaml` | `stage02` (6): topo order, missing dependency refused, model/seat on host refused, seat/handler requirements, cycle/duplicate, controller.yaml int-id shape |
 | 3 | `opposition.py` | `stage03` (8): assertion-only Reject has zero effect, false witness no effect, true witness obstructs, ≥2 opposers, blind-view absences/cap, adversarial witness AST, DISPOSITION parse |
 | 4 | `consolidator.py` | `stage04` (4): valid fenced/raw, antibody cap, duplicate dead end/operon, budget monotone, 300-case seeded fuzz → valid or typed refusal from declared code set, zero unhandled |
-| 5 | `controller.py`, `gate.py` | `stage05` (8): gate fixtures, VERIFIED only host PASS, stall K, budget exhaustion STALLED never VERIFIED, replay identity, tamper + fabricated-PASS refusal, retry limit 3 |
-| 6 | `verifiers.py` | `stage06` (5): rational identity pos/near-miss/malformed, algebraic pos/neg/square-d/float, crucible missing→INCONCLUSIVE + bad→FAIL, Lean absent→INCONCLUSIVE + sorry/axiom→FAIL, registry |
+| 5 | `controller.py`, `gate.py` | `stage05` (10): gate fixtures, VERIFIED only host-verifier PASS (controller runs host `verify` on runner `verifier_input`), stall K, budget exhaustion STALLED never VERIFIED, replay identity, tamper + fabricated-PASS refusal, fabricated/mismatched runner verdict + unauthenticated effective-reject refusal, replay VERIFIED-without-host-round refusal, retry limit 3 |
+| 6 | `verifiers.py` | `stage06` (6): rational identity pos/near-miss/malformed, algebraic pos/neg/square-d/float, crucible missing→INCONCLUSIVE + bad→FAIL, Lean absent/missing-binary→INCONCLUSIVE + sorry/axiom→FAIL, stub-lean PASS/FAIL/sorryAx-output→FAIL (fixture plumbing), registry |
 | 7 | `archive.py` | `stage07` (3): 3-slot portfolio rules, mutagen kinds, sanctuary: seeded failing idea survives rounds 1–2, judged round 3 |
 | 8 | `roster.py`, `examples/roster.yaml` | `stage08` (8): all 20 plan rows, default preset + family rule, GLM 1024 short-seat refusal, paid refused pre-call, rate-limit backoff [1,2] then success, empty-content fallback + exact ledger, all-fail typed refusal, same-family preset refused |
-| 9 | `ablation.py` | `stage09_10` (2 of 4): fake-provider table with counts + fence, <3 seeds / model-set mismatch refused |
-| 10 | `atlas.py`, `gate/` Rust crate | `stage09_10` (2 of 4): ledger bind + card check, unknown claim + tampered card refused; `cargo test` 4 passed incl. shared fixture table |
+| 9 | `ablation.py` | `stage09_10` (4 of 6): fake-provider table counted from replayed controller receipts + fence, fabricated terminal string / claimed-vs-replayed mismatch refused, duplicate arm name refused, <3 seeds / model-set mismatch refused |
+| 10 | `atlas.py`, `gate/` Rust crate | `stage09_10` (2 of 6): ledger bind + card check with terminal labelled receipt-asserted/unverified and hash index-only, unknown claim + tampered/label-stripped card refused; `cargo test` 4 passed incl. shared fixture table |
+| e2e | all of the above | `test_omega_engine_e2e_review_repair.py` (2): fake-provider state load → round → host-verifier controller → receipt replay → ablation over receipts → atlas bind/check; fabricated verdict/terminal refusals, false claim does not verify |
 
 ## Verification run at delivery (local mirror of repo paths)
 
@@ -55,6 +56,23 @@ result is claimed. Merge is Jeremy's.
 - `cargo test` in `omega_engine/gate` → **4 passed**, 0 failed
   (cargo 1.85.0, `--offline`, no dependencies).
 
+## Review-repair run (2026-12-24, preliminary-review findings 1–6)
+
+Each finding was reproduced against head `18aed5b9` before fixing
+(fabricated PASS → VERIFIED; fabricated ablation VERIFIED counted;
+duplicate arm names overwrote one row; atlas card presented a fabricated
+VERIFIED terminal unlabelled; missing lean binary raised instead of
+failing closed; stub lean printing sorryAx with exit 0 → PASS).
+
+- `pytest experiments/nvidia/tests -q` (pytest 9.2.0, in-repo paths)
+  → **66 passed** (59 baseline + 7 review-repair controls).
+- `cargo test --offline` in `omega_engine/gate` → **4 passed**.
+- Real Lean replay (separate scope from the stub fixture): Lean v4.35.0
+  `LeanReplayVerifier` on a clean file with `#print axioms` → PASS
+  ("does not depend on any axioms"); on `1 = 2 := by decide` → FAIL exit 1.
+  This establishes the verifier plumbing against a real binary on those
+  two files, not any research claim.
+
 ## Adversarial probes covered by tests
 
 Fabricated PASS terminal in receipts (re-chained hashes) refused on replay
@@ -67,8 +85,8 @@ witness evaluator refuses calls/attrs/subscripts/floats/huge exponents.
 ## Fences — what this does not establish
 
 - No live model call; debate/model quality and any research claim: NOT_RUN.
-- Lean verifier: `lean` absent in the build environment → INCONCLUSIVE path
-  tested; a real Lean replay PASS is NOT_RUN.
+- Lean verifier: stub-lean tests are fixture plumbing; the real-binary
+  replay above covers two small files only.
 - Ablation: fake-provider plumbing only; counts do not establish
   immune-separation in general.
 - Python/Rust gate agreement is a shared 9-case fixture table, not a proof
@@ -80,6 +98,10 @@ witness evaluator refuses calls/attrs/subscripts/floats/huge exponents.
   the gap is fenced, not papered over.
 - `cost_units` are exact int accounting units (free=0, paid=1/call), not prices.
 - Hashes index receipts/files; they do not prove a checker ran. Controller
-  verdicts are runner-supplied host inputs; wiring runner→stage-6 verifiers
-  for a live crucible is the caller's step.
+  verdicts are produced by the host-supplied `verify` callable running in
+  the controller on the runner's payload; whether that callable is a sound
+  checker for a live crucible remains the caller's binding. Receipt replay
+  and ablation counting establish consistency + recorded host-verifier
+  rounds, not that the original run happened as recorded. Atlas terminals
+  are receipt-asserted and unverified.
 - PyYAML is the only non-stdlib dependency; absent PyYAML fails closed.

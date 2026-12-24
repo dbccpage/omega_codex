@@ -1,7 +1,9 @@
 # Omega engine v0 (Python) — stages 0–10
 
 AuthorityEffect: None. Models argue; a host checks. No model verdict counts:
-terminals move only on host harness verdicts and host-replayed counter-witnesses.
+terminals move only on verdicts the controller itself obtains by running a
+host-supplied verifier on the runner's payload, and on host-replayed
+counter-witnesses. Runner-asserted verdicts/terminals are refused.
 
 Plan: `experiments/008_delusional_idea/0_design_docs/omega_engine_v0_py_plan.md`.
 Receipt with per-stage evidence and fences: `STAGES_RECEIPT.md` in this directory.
@@ -19,7 +21,7 @@ Receipt with per-stage evidence and fences: `STAGES_RECEIPT.md` in this director
 | 6 | `verifiers.py` | Crucible / exact rational / algebraic / Lean-replay checkers |
 | 7 | `archive.py` | 3-slot portfolio, mutagens, 2-round sanctuary |
 | 8 | `roster.py`, `examples/roster.yaml` | Roster single source, presets, routing, cost ledger |
-| 9 | `ablation.py` | Monolithic vs split, ≥3 seeds/arm, host-checked counts only |
+| 9 | `ablation.py` | Monolithic vs split, ≥3 seeds/arm, counts from replayed receipts only |
 | 10 | `atlas.py`, `gate/` (Rust) | Claim-ledger binding; Rust terminal/disposition gate |
 
 Examples: `examples/state.yaml`, `examples/controller.yaml`, `examples/roster.yaml`.
