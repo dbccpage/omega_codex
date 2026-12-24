@@ -902,6 +902,67 @@ impl Witness {
             other => other.clone(),
         }
     }
+
+    /// Canonical length-prefixed byte encoding with explicit variant and `Option` tags
+    /// (distinguishes `None` from `Some("")`; avoids `Debug` formatting).
+    pub fn encode_canonical(&self, buf: &mut Vec<u8>) {
+        fn field(buf: &mut Vec<u8>, bytes: &[u8]) {
+            buf.extend_from_slice(&(bytes.len() as u64).to_be_bytes());
+            buf.extend_from_slice(bytes);
+        }
+        fn rat(buf: &mut Vec<u8>, r: Rat) {
+            buf.extend_from_slice(&r.num().to_be_bytes());
+            buf.extend_from_slice(&r.den().to_be_bytes());
+        }
+        field(buf, b"witness-v1");
+        match self.canonicalize() {
+            Witness::RationalIdentity { statement } => {
+                buf.push(0);
+                field(buf, statement.as_bytes());
+            }
+            Witness::RationalClaim {
+                statement,
+                bindings,
+            } => {
+                buf.push(1);
+                match statement {
+                    None => buf.push(0),
+                    Some(s) => {
+                        buf.push(1);
+                        field(buf, s.as_bytes());
+                    }
+                }
+                buf.extend_from_slice(&(bindings.len() as u64).to_be_bytes());
+                for (k, v) in &bindings {
+                    field(buf, k.as_bytes());
+                    rat(buf, *v);
+                }
+            }
+            Witness::Algebraic { a, b } => {
+                buf.push(2);
+                rat(buf, a);
+                rat(buf, b);
+            }
+            Witness::SignedGraphRepair(cert) => {
+                buf.push(3);
+                field(buf, &cert.solution);
+                field(buf, &cert.target);
+                field(buf, &cert.evaluated);
+                field(buf, &cert.protected_image);
+                buf.push(u8::from(cert.target_met));
+                buf.push(u8::from(cert.protected_clear));
+            }
+            Witness::Synthetic { asserted_verdict } => {
+                buf.push(4);
+                buf.push(match asserted_verdict {
+                    HarnessVerdict::Pass => 0,
+                    HarnessVerdict::Fail => 1,
+                    HarnessVerdict::Inconclusive => 2,
+                    HarnessVerdict::None => 3,
+                });
+            }
+        }
+    }
 }
 
 #[derive(Clone, Debug, PartialEq, Eq)]
@@ -933,18 +994,36 @@ impl VerificationRequest {
         }
     }
 
+    /// Versioned, length-prefixed canonical request identity (`verification-request-v1`).
+    /// Does not rely on Rust `Debug` formatting and distinguishes `None` from `Some("")`.
     pub fn request_id(&self) -> String {
-        let repr = format!(
-            "cid={:?}|claim={:?}|wit={:?}|cn={:?}|cv={:?}|cfg={:?}",
-            self.claim_id,
-            self.claim,
-            self.witness,
-            self.checker_name,
-            self.checker_version,
-            self.checker_config_hash,
-        );
-        crate::sha256_hex(repr.as_bytes())
+        fn field(buf: &mut Vec<u8>, bytes: &[u8]) {
+            buf.extend_from_slice(&(bytes.len() as u64).to_be_bytes());
+            buf.extend_from_slice(bytes);
+        }
+        let mut buf = Vec::new();
+        field(&mut buf, b"verification-request-v1");
+        field(&mut buf, self.claim_id.as_bytes());
+        field(&mut buf, self.claim.digest().as_bytes());
+        match &self.witness {
+            None => buf.push(0),
+            Some(w) => {
+                buf.push(1);
+                w.encode_canonical(&mut buf);
+            }
+        }
+        field(&mut buf, self.checker_name.as_bytes());
+        field(&mut buf, self.checker_version.as_bytes());
+        field(&mut buf, self.checker_config_hash.as_bytes());
+        crate::sha256_hex(&buf)
     }
+}
+
+/// Trust provenance assigned solely by `build_result` inside this module (S2-02).
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum ResultProvenance {
+    HostChecked,
+    SyntheticReported,
 }
 
 #[derive(Clone, Debug, PartialEq, Eq)]
@@ -962,6 +1041,8 @@ pub struct VerificationResult {
     pub detail: String,
     pub synthetic: bool,
     pub status: StatusFields,
+    /// Private provenance marker prevents external struct-literal forgery of results.
+    provenance: ResultProvenance,
 }
 
 impl VerificationResult {
@@ -974,6 +1055,10 @@ impl VerificationResult {
             && self.checker_name == req.checker_name
             && self.checker_version == req.checker_version
             && self.checker_config_hash == req.checker_config_hash
+    }
+
+    pub fn provenance(&self) -> ResultProvenance {
+        self.provenance
     }
 }
 
@@ -1016,10 +1101,10 @@ fn build_result(
     detail: impl Into<String>,
     outcome: Outcome,
 ) -> VerificationResult {
-    let origin = if checker.is_synthetic() {
-        ExecutionOrigin::Synthetic
+    let (origin, provenance) = if checker.is_synthetic() {
+        (ExecutionOrigin::Synthetic, ResultProvenance::SyntheticReported)
     } else {
-        ExecutionOrigin::Host
+        (ExecutionOrigin::Host, ResultProvenance::HostChecked)
     };
     let status = StatusFields::for_run(outcome, origin, ReplayLevel::NotReplayed);
     VerificationResult {
@@ -1036,6 +1121,7 @@ fn build_result(
         detail: detail.into(),
         synthetic: checker.is_synthetic(),
         status,
+        provenance,
     }
 }
 
@@ -1945,5 +2031,109 @@ mod tests {
             ));
             assert_eq!(r.verdict, HarnessVerdict::Pass, "{stmt}");
         }
+    }
+
+    #[test]
+    fn request_id_canonical_encoding_is_injective() {
+        let base_claim = Claim::RationalClaim {
+            statement: "x == 1".into(),
+            scope: ClaimScope::Instance,
+        };
+        let req_none = VerificationRequest::new(
+            "c1",
+            base_claim.clone(),
+            Some(Witness::RationalClaim {
+                statement: None,
+                bindings: BTreeMap::new(),
+            }),
+            "checker",
+            "1.0",
+            "cfg",
+        );
+        let req_empty = VerificationRequest::new(
+            "c1",
+            base_claim.clone(),
+            Some(Witness::RationalClaim {
+                statement: Some("".into()),
+                bindings: BTreeMap::new(),
+            }),
+            "checker",
+            "1.0",
+            "cfg",
+        );
+        assert_ne!(req_none.request_id(), req_empty.request_id());
+
+        let req_no_witness = VerificationRequest::new(
+            "c1",
+            base_claim.clone(),
+            None,
+            "checker",
+            "1.0",
+            "cfg",
+        );
+        assert_ne!(req_none.request_id(), req_no_witness.request_id());
+
+        let req_norm_a = VerificationRequest::new(
+            "c1",
+            Claim::RationalIdentity {
+                statement: "x  +  y == y + x".into(),
+            },
+            None,
+            "checker",
+            "1.0",
+            "cfg",
+        );
+        let req_norm_b = VerificationRequest::new(
+            "c1",
+            Claim::RationalIdentity {
+                statement: "x + y == y + x".into(),
+            },
+            None,
+            "checker",
+            "1.0",
+            "cfg",
+        );
+        assert_eq!(req_norm_a.request_id(), req_norm_b.request_id());
+
+        let req_diff_cfg = VerificationRequest::new(
+            "c1",
+            base_claim,
+            None,
+            "checker",
+            "1.0",
+            "cfg2",
+        );
+        assert_ne!(req_no_witness.request_id(), req_diff_cfg.request_id());
+    }
+
+    #[test]
+    fn verification_result_provenance_tracks_checker_origin() {
+        let host = RationalIdentityChecker;
+        let host_req = host.request(
+            "id-1",
+            Claim::RationalIdentity {
+                statement: "x + 0 == x".into(),
+            },
+            Some(Witness::RationalIdentity {
+                statement: "x + 0 == x".into(),
+            }),
+        );
+        let host_res = host.check(&host_req);
+        assert!(host_res.binds(&host_req));
+        assert_eq!(host_res.provenance(), ResultProvenance::HostChecked);
+
+        let syn = IdentitySyntheticChecker;
+        let syn_req = syn.request(
+            "syn-1",
+            Claim::Synthetic {
+                label: "probe".into(),
+            },
+            Some(Witness::Synthetic {
+                asserted_verdict: HarnessVerdict::Pass,
+            }),
+        );
+        let syn_res = syn.check(&syn_req);
+        assert!(syn_res.binds(&syn_req));
+        assert_eq!(syn_res.provenance(), ResultProvenance::SyntheticReported);
     }
 }

@@ -39,7 +39,7 @@ use crate::domain::opposition::{
 };
 use crate::domain::state::{state_identity, RoundState};
 use crate::domain::verification::{
-    norm_stmt, Claim, ClaimScope, VerificationRequest, VerificationResult,
+    norm_stmt, Claim, ClaimScope, ResultProvenance, VerificationRequest, VerificationResult,
 };
 use crate::{identify, stacked_cycle_repair, Phi, Refuse, SignedGraph, StackedRepair};
 
@@ -261,7 +261,11 @@ where
     // harness verdict for this candidate. Unbound or synthetic-asserted
     // results are inconclusive as candidate evidence (R01, R04).
     let harness_verdict = match (&verification, custody) {
-        (Some(res), CandidateCustody::BoundToCandidate) if !res.synthetic => res.verdict,
+        (Some(res), CandidateCustody::BoundToCandidate)
+            if !res.synthetic && res.provenance() == ResultProvenance::HostChecked =>
+        {
+            res.verdict
+        }
         (Some(_), _) => HarnessVerdict::Inconclusive,
         (None, _) => HarnessVerdict::None,
     };

@@ -118,7 +118,11 @@ pub fn run_sieve(
 
     let candidate_origin = handoff.slip().candidate_origin();
     let (mut verdict, evidence_origin) = match &forge.verification {
-        Some(res) if res.synthetic => {
+        Some(res)
+            if res.synthetic
+                || res.provenance()
+                    != crate::domain::verification::ResultProvenance::HostChecked =>
+        {
             downgrade_reason = Some("synthetic_plumbing_only");
             (HarnessVerdict::Inconclusive, ExecutionOrigin::Synthetic)
         }
