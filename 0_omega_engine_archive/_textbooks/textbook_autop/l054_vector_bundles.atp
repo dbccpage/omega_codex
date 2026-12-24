@@ -1,0 +1,42 @@
+// L054: Vector Bundles
+// Domain: Differential Geometry — Fiber bundles, tangent/cotangent, sections
+// Dependency: L022 (Differential Geometry), L023 (Algebraic Topology)
+//
+// Mapping:
+//   bundle TangentBundle       -> π: TM → M, tangent spaces as fibers
+//   morphism transition_func   -> g_{αβ}: U_α ∩ U_β → GL(n)
+//   operator section            -> s: M → E, global vector field
+//   sheaf SectionSheaf         -> local sections over open covers
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Tangent Bundle — TM
+// ////////////////////////////////////////////////////////////////////////////
+bundle TangentBundle : RiemannianManifold -> VectorSpace where
+  section tangent_vector : RiemannianManifold
+  section cotangent_form : RiemannianManifold
+  proof local_triviality : forall p, exists_U_p_with_E_U_iso_U_times_R_n
+  proof hairy_ball : forall S_2n, no_nonvanishing_continuous_section
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Transition Functions — Cocycle Condition
+// ////////////////////////////////////////////////////////////////////////////
+morphism transition_func : TangentBundle -> TangentBundle where
+  transition_func(U_alpha, U_beta) = g_alpha_beta
+  proof cocycle : forall alpha beta gamma, g_alpha_gamma_eq_g_alpha_beta_times_g_beta_gamma
+  proof stereographic : forall S_2, north_south_transition_has_nonzero_winding
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Section — Global Vector Field
+// ////////////////////////////////////////////////////////////////////////////
+operator section : TangentBundle -> TangentBundle where
+  section(M) = global_section
+  proof euler_class_obstruction : forall E, vanishing_euler_class_iff_nonvanishing_section
+  proof index_theorem : forall isolated_zeros, sum_indices_eq_euler_characteristic
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Section Sheaf
+// ////////////////////////////////////////////////////////////////////////////
+sheaf SectionSheaf(OpenCover) where
+  section local_frame : SectionSheaf(OpenCover)
+  proof gluing : forall compatible_local_sections, unique_global_section
+  proof restriction : forall V_subset_U, section_on_U_restricts_to_section_on_V
