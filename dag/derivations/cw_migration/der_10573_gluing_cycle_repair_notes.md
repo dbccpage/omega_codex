@@ -77,7 +77,7 @@ not a tenth cited name.
 
 ## Rust source partition
 
-Root: `code/rust/src/cognitive_warfare/src/`. All 17 paths are present in the checkout.
+Root: `code/rust/cognitive_warfare/`. All 17 paths are present in the checkout.
 The nested file `biased_cycle.rs` has its own suite; the other nested sources
 in this table cite the shared probabilistic suite.
 
@@ -104,8 +104,8 @@ in this table cite the shared probabilistic suite.
 
 ## Rust test partition
 
-Root: `code/rust/src/cognitive_warfare/tests/`. All 11 cited files are present.
-`atlas/atlas_claim_ledger.md` (DER-10573) reports that these suites passed on
+Root: `code/rust/cognitive_warfare/tests/`. All 11 cited files are present.
+`atlas/documentation/claims_and_dag/atlas_claim_ledger.md` (DER-10573) reports that these suites passed on
 2026-11-17. The count in the last column is added once per file, not multiplied
 by the number of notes.
 
@@ -155,7 +155,7 @@ link edit fails even with no digest comparison.
 ## Replay from the repository root
 
 ```powershell
-cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module CognitiveWarfare.Source.GluingCycleRepairNotes --verify-receipt dag/derivations/cw_migration/lean_receipts/gluing_cycle_repair_notes_verification.json
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module CognitiveWarfare.Source.GluingCycleRepairNotes --verify-receipt dag/derivations/cw_migration/evidence/lean_receipts/gluing_cycle_repair_notes_verification.json
 $env:CARGO_INCREMENTAL = "0"; $env:CARGO_PROFILE_DEV_DEBUG = "0"
 cargo test --offline --manifest-path code/rust/Cargo.toml -p inquiry-boundary --test m22_gluing_cycle_repair_notes
 ```
@@ -172,7 +172,7 @@ cargo test --offline --manifest-path code/rust/Cargo.toml -p inquiry-boundary --
    bytes and listed bindings (`4` ported Lean modules across 5 notes and `5`
    absent core-`Rat` modules across 23 notes under `OWE-8032`); Lean checks
    the finite table and section results with receipt stored in
-   `dag/derivations/cw_migration/lean_receipts/gluing_cycle_repair_notes_verification.json`.
+   `dag/derivations/cw_migration/evidence/lean_receipts/gluing_cycle_repair_notes_verification.json`.
 4. **Next test needed:** Re-run `validate_derivation_dag.exe` and
    `next_owed.exe --write`; rational port reconstruction remains open under
    `OWE-8032`.

@@ -3,13 +3,13 @@
   "source": "fm/lean/ProofChecks/Reasoning/GradeOne/CircuitCensus.lean",
   "source_sha256": "b4c440cdc1852664c31c3b704a575d9ef2a5b23259651a66efc3c635477d986e",
   "direct_imports": {
-    "fm/lean/Reasoning/FiniteProductObligations.lean": "9591dfb44a67cc05b432f088c54841aa76f2aba106455576591bded725898fd3"
+    "fm/lean/Derivations/Reasoning/FiniteProductObligations.lean": "9591dfb44a67cc05b432f088c54841aa76f2aba106455576591bded725898fd3"
   },
   "import_closure": {
     "fm/lean/Math/Computability/Diagonalization.lean": "28018b9f003757ad2f1bee6c34def44e383575103e032d665038a8d4c7c30bc8",
     "fm/lean/Math/InformationTheory/ObserverHierarchy.lean": "ca40109dcc6947b14e3d3e7ea08f415a1071f1a42d61294bd65f386c9344a4c1",
     "fm/lean/Math/InformationTheory/SeparationCapacity.lean": "27181630de260e97716ea0c25496da8e7290fb8739fe910ab132b3f31d856d25",
-    "fm/lean/Reasoning/FiniteProductObligations.lean": "9591dfb44a67cc05b432f088c54841aa76f2aba106455576591bded725898fd3",
+    "fm/lean/Derivations/Reasoning/FiniteProductObligations.lean": "9591dfb44a67cc05b432f088c54841aa76f2aba106455576591bded725898fd3",
     "fm/lean/Math/WitnessedDifference/ChordSquareRepairPrice.lean": "a2c24efe07fd3a77f0ac4813a9dd636a364d9efb22844b01f18974212a7a42cd",
     "fm/lean/Math/WitnessedDifference/EditableChordSquare.lean": "0a7785cc9f3b3b3f2f1a4821f9790cb0fe2b7f3570f51b7a697e3ec4fe517b3b",
     "fm/lean/FamilyClosureNaturality.lean": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1",

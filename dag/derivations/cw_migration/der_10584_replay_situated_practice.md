@@ -47,7 +47,7 @@ Each cell is `raw byte length:SHA-256`. The column fixes the filename. The table
 
 ## Lean statements
 
-Module: `fm/lean/CognitiveWarfare/Source/ReplaySituatedPractice.lean`. Namespace: `ReplaySituatedPractice`. These are finite models and conditional statements, not translations of the thirty host programs.
+Module: `fm/lean/Aleph/0.8.5.9.0.SourceReplaySituatedPractice.lean`. Namespace: `ReplaySituatedPractice`. These are finite models and conditional statements, not translations of the thirty host programs.
 
 - `manifest_partition` and `manifest_iff`: two lists of 15 directories, three leaf names, 45 paths per series, 90 distinct paths, and an exact membership rule.
 - N01/N10/U01/U02: `cadence_value_square` realizes all four cadence/value pairs. `hidden_sign` and `proxy_exit_blind` use equal observations with unequal signs. `disclosed_sign_control` supplies the decoder when the sign is visible.
@@ -61,12 +61,12 @@ Module: `fm/lean/CognitiveWarfare/Source/ReplaySituatedPractice.lean`. Namespace
 
 ## Host check
 
-`code/rust/src/cognitive_warfare/tests/m33_replay_situated_practice.rs` checks the directory and leaf sets, raw pins, three manuscript markers, role labels, mechanism entries, and the specified failure-field locations. Five pairs have additional data checks: a matrix versus the identity, a missing citation, a split observation, nonzero versus zero forcing, and one versus two distinct roles. The other pairs receive the inventory and format checks only. The source check on the edition reader tests named roots and path text, not runtime effects of arbitrary code.
+`code/rust/cognitive_warfare/tests/m33_replay_situated_practice.rs` checks the directory and leaf sets, raw pins, three manuscript markers, role labels, mechanism entries, and the specified failure-field locations. Five pairs have additional data checks: a matrix versus the identity, a missing citation, a split observation, nonzero versus zero forcing, and one versus two distinct roles. The other pairs receive the inventory and format checks only. The source check on the edition reader tests named roots and path text, not runtime effects of arbitrary code.
 
 ## Replay from the repository root
 
 ```powershell
-cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module CognitiveWarfare.Source.ReplaySituatedPractice --verify-receipt dag/derivations/cw_migration/lean_receipts/replay_situated_practice_verification.json
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module CognitiveWarfare.Source.ReplaySituatedPractice --verify-receipt dag/derivations/cw_migration/evidence/lean_receipts/replay_situated_practice_verification.json
 $env:CARGO_INCREMENTAL = "0"; $env:CARGO_PROFILE_DEV_DEBUG = "0"
 cargo test --offline --manifest-path code/rust/Cargo.toml -p inquiry-boundary --test m33_replay_situated_practice
 ```

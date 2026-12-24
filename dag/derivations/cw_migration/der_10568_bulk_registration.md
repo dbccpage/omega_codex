@@ -55,7 +55,7 @@ A node is derived only when a check that the DAG validator admits binds it: a Le
 ## Not carried
 
 - OWE-8032: WeightedProfileDefect, RationalChshGluing, BinaryCycleFeasibility, OneClickGluing, and CochainExactness use core Rat and grind, which bring in Classical.choice.
-- OWE-8033: the Python replays of the Bell next-20 receipt and of papers 009 to 011. They are ported to Rust in code/rust/src/cognitive_warfare (2026-11-17); tests/papers_009_011.rs is its Rust check, but the validator records a discharge only through a DERIVED node with Lean theorems and none checks the port, so the node stays open.
+- OWE-8033: the Python replays of the Bell next-20 receipt and of papers 009 to 011. They are ported to Rust in code/rust/cognitive_warfare (2026-11-17); tests/papers_009_011.rs is its Rust check, but the validator records a discharge only through a DERIVED node with Lean theorems and none checks the port, so the node stays open.
 - OWE-8034: CognitiveWarfare.Source.Institution builds, but it imports Std.Tactic, whose source the receipt checker cannot hash, and its bytes are pinned by the crate. The import was dropped from MinimumRSI, PairwiseGlobalObstruction, and ProofKnowledgeObligations, which build without it.
 
 No new axiom is declared. Lean receipts are in dag/derivations/cw_migration/lean_receipts/.

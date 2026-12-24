@@ -37,7 +37,7 @@ lean4/Reasoning/AgentFour/Legacy/ResearchConservationLadder/Dual.lean	research/c
 lean4/Reasoning/AgentFour/Legacy/ResearchConservationLadder/Native.lean	research/conservation_ladder/lean/ResearchConservationLadder/Native.lean
 lean4/Reasoning/AgentFour/Legacy/ResearchConservationLadder/Reachable.lean	research/conservation_ladder/lean/ResearchConservationLadder/Reachable.lean
 lean4/Reasoning/AgentFour/Legacy/ResearchNativeBridge/Passage.lean	research/native_bridge/lean/ResearchNativeBridge/Passage.lean
-lean4/Reasoning/AgentFour/Legacy/ResearchNativeBridge/Path.lean	research/native_bridge/lean/ResearchNativeBridge/Path.lean
+../../../../fm/lean/Aleph/0.4.4.0.147.Path.lean	research/native_bridge/lean/ResearchNativeBridge/Path.lean
 lean4/Reasoning/AgentFour/Legacy/ResearchQmBridge/Gauss.lean	research/qm_bridge/lean/ResearchQmBridge/Gauss.lean
 lean4/Reasoning/AgentFour/Legacy/ResearchQmBridge/Instance.lean	research/qm_bridge/lean/ResearchQmBridge/Instance.lean
 lean4/Reasoning/AgentFour/Legacy/ResearchQmBridge/Residual.lean	research/qm_bridge/lean/ResearchQmBridge/Residual.lean

@@ -4,15 +4,15 @@
   "source_sha256": "e6b164d7ac2d54981dce989e9abd1a550ef3b8229ae36f53e0f2fa0f9d0947b5",
   "direct_imports": {
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Family.lean": "74f9c49439b847603714a678f498d76494d7438e5fa6f47fdc23021a5e59a3f3",
-    "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/FidelityAdequacy.lean": "7aafb24c08769aecd7aa0b407307b6ff367c00500e8762ccfa4f2f6a5e1f5aa5",
-    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/GrammarDepthCeiling.lean": "eb8e353420d8a745725b8fa22fbdccb6f27e78f8fbb1efba02f08f7932f3f62a"
+    "fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/FidelityAdequacy.lean": "7aafb24c08769aecd7aa0b407307b6ff367c00500e8762ccfa4f2f6a5e1f5aa5",
+    "../../../../fm/lean/Aleph/0.8.4.1.1.GrammarDepthCeiling.lean": "eb8e353420d8a745725b8fa22fbdccb6f27e78f8fbb1efba02f08f7932f3f62a"
   },
   "import_closure": {
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Expressivity.lean": "cb6ea864c35aed2c0d74f99255b41d210761ed8618a0316e57d8589a873c6117",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Family.lean": "74f9c49439b847603714a678f498d76494d7438e5fa6f47fdc23021a5e59a3f3",
-    "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/FidelityAdequacy.lean": "7aafb24c08769aecd7aa0b407307b6ff367c00500e8762ccfa4f2f6a5e1f5aa5",
-    "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/GrammarDepthCeiling.lean": "eb8e353420d8a745725b8fa22fbdccb6f27e78f8fbb1efba02f08f7932f3f62a",
-    "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/SLevel.lean": "4fededd39a87ef2d5a38db30305fcdb7f86e56c45269cbbeec0ed2f68eb3db88"
+    "fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/FidelityAdequacy.lean": "7aafb24c08769aecd7aa0b407307b6ff367c00500e8762ccfa4f2f6a5e1f5aa5",
+    "../../../../fm/lean/Aleph/0.8.4.1.1.GrammarDepthCeiling.lean": "eb8e353420d8a745725b8fa22fbdccb6f27e78f8fbb1efba02f08f7932f3f62a",
+    "fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/SLevel.lean": "4fededd39a87ef2d5a38db30305fcdb7f86e56c45269cbbeec0ed2f68eb3db88"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

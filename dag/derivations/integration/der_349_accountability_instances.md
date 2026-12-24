@@ -17,7 +17,7 @@ parents:
 children:
   - "OWE-121"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g09/tests/test_accountability_instances_mutations.rs"
   - "code/rust/checks/checks_g05/tests/test_accountability_fixtures.rs"
   - "code/rust/tests/spine/information.rs"
@@ -72,7 +72,7 @@ Item 3. Restriction and refinement compose the hypothesis with a map. The two fa
 
 Item 4. `no_promotion` is an induction on `Reaches`: `deps_certified` carries `cert` down the path, and `own_discharged` at the end contradicts `establishes (own m) = false`. `handoff_no_decoder` is the collision lemma of TFQ-0626 with the ledger as presentation and the summary as report.
 
-**Rust verification.** `code/rust/src/spine/information/accountability.rs` mirrors the verdict of one report class (`class_verdict`, which calls `fibre_policy` of DER-117 for the common-action test), `correct_response`, `Resolution`, `establishes`, `closed`, and the largest set satisfying `CertRule` (`certifiable`). Nine unit tests: of the nine responders reading the lamp exactly one is correct; on all 625 assignments of states to a chain of four nodes a node is certifiable exactly when it and everything downstream is discharged; a three-model class of DER-117 needs a witness of three presentations.
+**Rust verification.** `code/rust/math/information_theory/information/accountability.rs` mirrors the verdict of one report class (`class_verdict`, which calls `fibre_policy` of DER-117 for the common-action test), `correct_response`, `Resolution`, `establishes`, `closed`, and the largest set satisfying `CertRule` (`certifiable`). Nine unit tests: of the nine responders reading the lamp exactly one is correct; on all 625 assignments of states to a chain of four nodes a node is certifiable exactly when it and everything downstream is discharged; a three-model class of DER-117 needs a witness of three presentations.
 
 `code/rust/checks/checks_g05/tests/test_accountability_fixtures.rs` recomputes the stored expectation of each of the fifteen fixtures in [`accountability_fixtures.json`](accountability_fixtures.json) and then plants wrong entries in a copy and requires each to be refused.
 

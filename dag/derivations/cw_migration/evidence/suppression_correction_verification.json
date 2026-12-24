@@ -3,10 +3,10 @@
   "source": "fm/lean/CognitiveWarfare/SuppressionCorrection.lean",
   "source_sha256": "b6601b7ff47f926cf92f996608c334a17e85e40634d5a25ada984784e139940f",
   "direct_imports": {
-    "fm/lean/CognitiveWarfare/Papers009to014.lean": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1"
+    "fm/lean/Aleph/0.3.5.3.0.Papers009to014.lean": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1"
   },
   "import_closure": {
-    "fm/lean/CognitiveWarfare/Papers009to014.lean": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1"
+    "fm/lean/Aleph/0.3.5.3.0.Papers009to014.lean": "0debea26b19785115295e081b602278b771aa66e0234f42dd7237d21faa70df1"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

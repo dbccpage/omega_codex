@@ -47,7 +47,7 @@ upstream serialization. The copy ledger `source_receipts.md`
 
 ## Formal statements
 
-`fm/lean/CognitiveWarfare/Source/ReplayDeceptionCorrection.lean` uses the
+`fm/lean/Aleph/0.8.5.5.0.SourceReplayDeceptionCorrection.lean` uses the
 namespace `ReplayDeceptionCorrection`.
 
 - **Names.** `manifest_iff` characterizes membership in both directions.
@@ -80,7 +80,7 @@ namespace `ReplayDeceptionCorrection`.
 
 ## Byte and witness checks
 
-`code/rust/src/cognitive_warfare/tests/m32_replay_deception_correction.rs` reads this
+`code/rust/cognitive_warfare/tests/m32_replay_deception_correction.rs` reads this
 table independently of the fixture directory. It compares directory and leaf
 sets, checks bytes before parsing, checks the three manuscript markers, and
 parses both JSON roles in every row. It does not require a confidence field.
@@ -102,7 +102,7 @@ stay at DER-10525; see `der_10525_papers009to014.md`
 ## Replay from the repository root
 
 ```powershell
-cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module CognitiveWarfare.Source.ReplayDeceptionCorrection --verify-receipt dag/derivations/cw_migration/lean_receipts/replay_deception_correction_verification.json
+cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g02 --bin check_primitive_difference -- --module CognitiveWarfare.Source.ReplayDeceptionCorrection --verify-receipt dag/derivations/cw_migration/evidence/lean_receipts/replay_deception_correction_verification.json
 $env:CARGO_INCREMENTAL = "0"; $env:CARGO_PROFILE_DEV_DEBUG = "0"
 cargo test --offline --manifest-path code/rust/Cargo.toml -p inquiry-boundary --test m32_replay_deception_correction
 ```
