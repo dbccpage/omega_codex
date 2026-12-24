@@ -30,9 +30,9 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9.lean::WitnessedDifference.WdpBatch9.delta_events_w1_fresh_label_collision`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9.lean::WitnessedDifference.WdpBatch9.genesis_three_axis_verdict_and_w1_collision_certificate`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9.lean)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9Rep.lean::WitnessedDifference.WdpBatch9Rep.rep_genesis_three_axis_verdict`](../../../atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch9Rep.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9.lean::WitnessedDifference.WdpBatch9.delta_events_w1_fresh_label_collision`](../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9.lean::WitnessedDifference.WdpBatch9.genesis_three_axis_verdict_and_w1_collision_certificate`](../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9.lean)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9Rep.lean::WitnessedDifference.WdpBatch9Rep.rep_genesis_three_axis_verdict`](../../../atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9Rep.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/bin/genesis_replay.rs::run`](../../../atlas/papers/000_genesis/docs/provenance_crosswalk.md)

@@ -9,8 +9,8 @@
     "sha256": "2577d792346311c0e71fe6becd2d4e758bc41950713e3dddc8acfe7b23e31538"
   },
   "reference_receipts": {
-    "dag/derivations/01_pregenesis/owe_200/fork_conversion_receipt.json": "c48c901a6df3885cdf02b22672f2624d3c442a118a9ae68e36726e13dd5536ab",
-    "dag/derivations/01_pregenesis/owe_200/product_and_image_receipt.json": "e2005d40fcf72ef892e80a20a68d08b00392a203733754907f2c82c63e87ed9f"
+    "dag/derivations/01_pregenesis/owe_200_fork_conversion_receipt.json": "c48c901a6df3885cdf02b22672f2624d3c442a118a9ae68e36726e13dd5536ab",
+    "dag/derivations/01_pregenesis/owe_200_product_and_image_receipt.json": "e2005d40fcf72ef892e80a20a68d08b00392a203733754907f2c82c63e87ed9f"
   },
   "working_directory": "repository root",
   "environment": [
@@ -196,7 +196,7 @@
   },
   "comparison": {
     "historical_sources_and_all_printed_dependency_lists_match": true,
-    "earlier_corrected_replay": "dag/derivations/01_pregenesis/owe_200/replay_4_33_1.json",
+    "earlier_corrected_replay": "dag/derivations/01_pregenesis/owe_200_evidence_replay_4_33_1.json",
     "earlier_target_count": 86,
     "shared_target_count": 0
   }

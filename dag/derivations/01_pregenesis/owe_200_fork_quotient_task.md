@@ -38,7 +38,7 @@ The metatheoretic calculation uses represented classes as predicates. In Lean, s
 | Change the left transition so it sends a and b to different leaf classes. | The relation-preservation premise fails. The proposed quotient transition has two values on the same root class. |
 | Keep the original transitions and ask to lift a root readout with different values on a and b. | The invariance premise fails already at the root. |
 
-The finite control enumerates the four Boolean readings of the two root classes. The valid left and right readings each have a unique lift. The other two tests distinguish a from b in the same class and have zero lifts. Replay it from the repository root with `rustdoc --edition 2021 --test dag/derivations/01_pregenesis/owe_200/fork_quotient_task.md`.
+The finite control enumerates the four Boolean readings of the two root classes. The valid left and right readings each have a unique lift. The other two tests distinguish a from b in the same class and have zero lifts. Replay it from the repository root with `rustdoc --edition 2021 --test dag/derivations/01_pregenesis/owe_200_fork_quotient_task.md`.
 
 ```rust
 fn lifts(readout: [bool; 3]) -> Vec<[bool; 2]> {

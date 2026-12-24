@@ -20,7 +20,7 @@ The Lean statements hold for all integers d and t with p≥0. On the probability
 
 ## Exact Lean and Rust correspondence
 
-[Atlas claim](../../../../atlas/atlas_claim_ledger.md#der-9165) · [DAG DER-9165](../../../derivation_dag.json) · [Lean module](../../../../lean4/WitnessedDifference/BellFragmentGluing.lean) · [Lean receipt](evidence/lean.json) · [Rust check](../../../../code/rust/checks/checks_g09/tests/test_bell_fragment_gluing.rs).
+[Atlas claim](../../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#der-9165) · [DAG DER-9165](../../../derivation_dag.json) · [Lean module](../../../../fm/lean/Math/WitnessedDifference/BellFragmentGluing.lean) · [Lean receipt](evidence/lean.json) · [Rust check](../../../../code/rust/checks/checks_g09/tests/test_bell_fragment_gluing.rs).
 
 | Lean theorem | Exact scope |
 | --- | --- |

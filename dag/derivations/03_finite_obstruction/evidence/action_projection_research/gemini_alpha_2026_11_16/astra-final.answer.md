@@ -13,9 +13,9 @@ The historical Omega revision `33531f7e…` must be distinguished from the suppl
 DER-9161’s exact supplied chain is:
 
 - **DAG:** `DER-9161` / `BELL-FRAGMENT-BOUNDARY`; Lean imports DER-9160 and DER-9159.
-- **Atlas research-map references:** `N08`, `RT-03`, through the [research map](dag/derivations/01_pregenesis/foundation_notes/research_map.md).
-- [Derivation](dag/derivations/03_finite_obstruction/bell_fragment_boundary/README.md), [Lean source](fm/lean/Math/WitnessedDifference/BellFragmentBoundary.lean), [Lean receipt](dag/derivations/03_finite_obstruction/bell_fragment_boundary/lean.json).
-- [Rust fragment comparisons](code/rust/checks/checks_g09/tests/test_bell_fragment_boundary.rs), [Rust exact LP baselines](code/rust/checks/checks_g03/tests/test_bell_fragment_boundary_lp.rs), [shared LP implementation](code/rust/checks/checks_g03/src/cf_negative_mass.rs).
+- **Atlas research-map references:** `N08`, `RT-03`, through the [research map](dag/derivations/01_pregenesis/foundation_notes_research_map.md).
+- [Derivation](dag/derivations/03_finite_obstruction/bell_fragment_boundary/README.md), [Lean source](fm/lean/Math/WitnessedDifference/BellFragmentBoundary.lean), [Lean receipt](dag/derivations/03_finite_obstruction/bell_fragment_boundary/evidence/lean.json).
+- [Rust fragment comparisons](code/rust/checks/checks_g09/tests/test_bell_fragment_boundary.rs), [Rust exact LP baselines](code/rust/checks/checks_g03/tests/test_bell_fragment_boundary_lp.rs), [shared LP implementation](code/rust/checks/checks_g03/cf_negative_mass.rs).
 
 The generated Atlas-page path and central DAG-file path are not supplied; I cannot authenticate those exact links.
 

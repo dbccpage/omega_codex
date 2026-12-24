@@ -34,7 +34,7 @@ In accordance with strict constructive principles:
 ### Lean 4 Theorems
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_root_coproduct_inert_diamond_and_six_operation_separation`](../../code/lean4/)
 - [`missing declaration obligation: a literal inscription type in atlas/papers/000_genesis/001_pregenesis_mssn/lean4/Paper.lean, which was opened and does not declare that token`](../../code/lean4/)
-- [`atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/GenesisConstruction.lean::literalRoot`](../../code/lean4/)
+- [`atlas/ANA-004-WDP/lean4/WitnessedDifference/GenesisConstruction.lean::literalRoot`](../../code/lean4/)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - [`missing obligation: a host token in wire_primitives that rejects equating <> with an admitted ground`](../../code/rust/src/)

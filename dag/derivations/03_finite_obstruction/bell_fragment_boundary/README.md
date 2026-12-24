@@ -18,7 +18,7 @@ At c=3/5 the intervals [1/5,1] and [-1,-1/5] are disjoint even though both tripl
 
 ## Exact formal and executable links
 
-[Atlas claim](../../../../atlas/atlas_claim_ledger.md#der-9161) · [DAG DER-9161](../../../derivation_dag.json) · [Lean module](../../../../lean4/WitnessedDifference/BellFragmentBoundary.lean) · [Source-bound receipt](evidence/lean.json).
+[Atlas claim](../../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#der-9161) · [DAG DER-9161](../../../derivation_dag.json) · [Lean module](../../../../fm/lean/Math/WitnessedDifference/BellFragmentBoundary.lean) · [Source-bound receipt](evidence/lean.json).
 
 The namespace is WitnessedDifference.BellFragmentBoundary. Its five checked statements are:
 
@@ -34,7 +34,7 @@ The axiom dependencies of all five are propext and Quot.sound; no Classical.choi
 
 The [direct Rust test](../../../../code/rust/checks/checks_g09/tests/test_bell_fragment_boundary.rs) enumerates complementary three-bit assignment masses at total 4d independently of the interval formula. The domain d=1..6, p=0..d, t=-d..d contains 251 triples and two fragment comparisons each: **502 comparisons**. Accepted cases check the total, all three singles, all three correlations and all twelve pair cells of the explicit joint. It also checks 27 overlap decisions and the full-support negative control.
 
-The [LP test](../../../../code/rust/checks/checks_g03/tests/test_bell_fragment_boundary_lp.rs) uses [cf_negative_mass](../../../../code/rust/checks/checks_g03/src/cf_negative_mass.rs) to solve the full sixteen-assignment signed-joint problem on the same 27 (d,p) tables with exact rational arithmetic. It independently verifies primal and dual certificates, checks that zero optimal negative mass agrees with boundary overlap, and checks the optimal mass max(0,(2p-d)/(2d)). Passing finite checks does not replace the quantified Lean statements.
+The [LP test](../../../../code/rust/checks/checks_g03/tests/test_bell_fragment_boundary_lp.rs) uses [cf_negative_mass](../../../../code/rust/checks/checks_g03/cf_negative_mass.rs) to solve the full sixteen-assignment signed-joint problem on the same 27 (d,p) tables with exact rational arithmetic. It independently verifies primal and dual certificates, checks that zero optimal negative mass agrees with boundary overlap, and checks the optimal mass max(0,(2p-d)/(2d)). Passing finite checks does not replace the quantified Lean statements.
 
 ## Replay and remaining boundaries
 

@@ -1163,8 +1163,8 @@ The Lean covers the three-counter trace homomorphism and the cost floor, for a c
 source's event table. That Genesis events or S(n) maps carry obligation vectors as monoid
 morphisms is not established.
 
-Lean: `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.traceObligation_append`,
-`fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.declare_then_assert_cost_floor`.
+Lean: `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.traceObligation_append`,
+`fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.declare_then_assert_cost_floor`.
 
 ### 5.3 The complex balancing map as a representation quotient
 
@@ -1322,8 +1322,8 @@ needs deleted cells, lowered weights, or a changed $d_0$ or cochain. The Lean de
 sum inequality for lists of natural numbers and a definitional equality for the 2-cell; the
 statement above is the written argument.
 
-Lean: `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.wdp_growth_subcomplex_monotone`,
-`fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.wdp_two_simplex_attachment_preserves_phi1`.
+Lean: `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.wdp_growth_subcomplex_monotone`,
+`fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.wdp_two_simplex_attachment_preserves_phi1`.
 
 ### 6.5 The filled triangle
 

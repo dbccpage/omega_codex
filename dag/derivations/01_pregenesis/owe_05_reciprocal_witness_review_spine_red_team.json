@@ -8,7 +8,7 @@
       "surviving_claim_and_limits": "Editorial boundary. The page quotes <> and a sentence either voice can utter. The glyph has no specified referents, chronology or truth condition. Its two printed characters are a property of the encoding.",
       "source_evidence": [
         {
-          "path": "dag/derivations/01_pregenesis/owe_05/first_things_scenario.md",
+          "path": "dag/derivations/01_pregenesis/owe_05_first_things_scenario.md",
           "line": 7,
           "declaration": "Starting scenario, reciprocal wording (prose)"
         },
@@ -36,7 +36,7 @@
       "surviving_claim_and_limits": "The first use of terms is the move from quoting to counting an assertion as warranted between the voices. Equal standing leaves both directions available. It grants neither voice authority to certify the other. No judge or observation log is required by the inscription.",
       "source_evidence": [
         {
-          "path": "dag/derivations/01_pregenesis/owe_05/first_things_scenario.md",
+          "path": "dag/derivations/01_pregenesis/owe_05_first_things_scenario.md",
           "line": 7,
           "declaration": "Starting scenario, reciprocal wording (prose)"
         },
@@ -150,7 +150,7 @@
           "line": 69
         },
         {
-          "path": "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean",
+          "path": "../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean",
           "declaration": "occurrence_forgets_labels",
           "line": 36
         }
@@ -185,22 +185,22 @@
           "line": 35
         },
         {
-          "path": "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean",
+          "path": "../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean",
           "declaration": "Ends",
           "line": 12
         },
         {
-          "path": "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean",
+          "path": "../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean",
           "declaration": "U0",
           "line": 18
         },
         {
-          "path": "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean",
+          "path": "../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean",
           "declaration": "unique_occurrence",
           "line": 112
         },
         {
-          "path": "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean",
+          "path": "../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean",
           "declaration": "no_invariant_selection",
           "line": 172
         },
@@ -359,17 +359,17 @@
           "line": 142
         },
         {
-          "path": "lean4/OmegaCodexEschaton/FactorDomains.lean",
+          "path": "../../../fm/lean/Math/InformationTheory/FactorDomains.lean",
           "declaration": "quotient_factor_iff",
           "line": 17
         },
         {
-          "path": "lean4/OmegaCodexEschaton/FactorDomains.lean",
+          "path": "../../../fm/lean/Math/InformationTheory/FactorDomains.lean",
           "declaration": "image_factor_iff",
           "line": 23
         },
         {
-          "path": "lean4/OmegaCodexEschaton/FactorDomains.lean",
+          "path": "../../../fm/lean/Math/InformationTheory/FactorDomains.lean",
           "declaration": "factor_not_unique_off_image",
           "line": 60
         }
@@ -555,7 +555,7 @@
           "line": 49
         },
         {
-          "path": "lean4/OmegaCodexEschaton/FactorDomains.lean",
+          "path": "../../../fm/lean/Math/InformationTheory/FactorDomains.lean",
           "declaration": "factor_not_unique_off_image",
           "line": 60
         }
@@ -650,7 +650,7 @@
           "line": 71
         },
         {
-          "path": "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean",
+          "path": "../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean",
           "declaration": "occurrence_iff_ends",
           "line": 63
         }
@@ -677,7 +677,7 @@
           "line": 12
         },
         {
-          "path": "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean",
+          "path": "../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean",
           "declaration": "no_invariant_selection",
           "line": 172
         }
@@ -726,12 +726,12 @@
       "surviving_claim_and_limits": "For a pointed step system, the Nat iteration map is bijective exactly under injectivity, freshness of the origin and minimality. Iteration uses host Nat. Counting a list of supplied steps gives a length, with no implied physical clock.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/SuccessionNaturals.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/SuccessionNaturals.lean",
           "declaration": "iter_bijective_iff",
           "line": 176
         },
         {
-          "path": "lean4/WitnessedDifference/SuccessionNaturals.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/SuccessionNaturals.lean",
           "declaration": "steps_eq_duration",
           "line": 730
         }
@@ -748,12 +748,12 @@
       "surviving_claim_and_limits": "With only pair-equality probes for an arbitrary unknown partition on n indexed points, worst-case exact reconstruction costs n(n−1)/2 queries. The all-distinct transcript leaves every unasked pair mergeable. The cost changes on a promised family.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/ProbeAcquisition.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean",
           "declaration": "acquisition_cost_exact",
           "line": 491
         },
         {
-          "path": "lean4/WitnessedDifference/ProbeAcquisition.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean",
           "declaration": "fixed_family_cheap",
           "line": 503
         }
@@ -770,17 +770,17 @@
       "surviving_claim_and_limits": "Finite prefix-free words satisfy the bounded Kraft count, and admissible lengths give a prefix code. Unique concatenation additionally excludes the empty word; otherwise [] and a one-element list containing the empty word flatten alike.",
       "source_evidence": [
         {
-          "path": "lean4/Computation/SourceCoding.lean",
+          "path": "../../../fm/lean/Math/Computation/SourceCoding.lean",
           "declaration": "kraft",
           "line": 228
         },
         {
-          "path": "lean4/Computation/SourceCoding.lean",
+          "path": "../../../fm/lean/Math/Computation/SourceCoding.lean",
           "declaration": "prefix_decode_unique",
           "line": 274
         },
         {
-          "path": "lean4/Computation/SourceCoding.lean",
+          "path": "../../../fm/lean/Math/Computation/SourceCoding.lean",
           "declaration": "kraft_converse",
           "line": 485
         }
@@ -797,17 +797,17 @@
       "surviving_claim_and_limits": "Positive integer counts and a prefix code imply the stated exponential lower bound on weighted length. A nonempty positive count list has a constructive Shannon-length code within the strict upper factor. Zero counts need separate handling.",
       "source_evidence": [
         {
-          "path": "lean4/Computation/SourceCoding.lean",
+          "path": "../../../fm/lean/Math/Computation/SourceCoding.lean",
           "declaration": "source_coding_bound",
           "line": 745
         },
         {
-          "path": "lean4/Computation/SourceCoding.lean",
+          "path": "../../../fm/lean/Math/Computation/SourceCoding.lean",
           "declaration": "shannon_code_exists",
           "line": 916
         },
         {
-          "path": "lean4/Computation/SourceCoding.lean",
+          "path": "../../../fm/lean/Math/Computation/SourceCoding.lean",
           "declaration": "fixture_zero_count",
           "line": 1005
         }
@@ -853,17 +853,17 @@
       "surviving_claim_and_limits": "Behavioral equality compares all allowed input words and readouts. A negative finite decision has a distinguishing word of length < n*m. The quotient factor with its stated section and this behavioral comparison concern the supplied presentation.",
       "source_evidence": [
         {
-          "path": "lean4/OmegaCodex/Presentation.lean",
+          "path": "../../../fm/lean/Math/OmegaCodex/Presentation.lean",
           "declaration": "quotient_coarsest_of_section",
           "line": 302
         },
         {
-          "path": "lean4/OmegaCodex/Presentation.lean",
+          "path": "../../../fm/lean/Math/OmegaCodex/Presentation.lean",
           "declaration": "decideSame_correct",
           "line": 821
         },
         {
-          "path": "lean4/OmegaCodex/Presentation.lean",
+          "path": "../../../fm/lean/Math/OmegaCodex/Presentation.lean",
           "declaration": "distinguishing_word_lt",
           "line": 840
         }
@@ -880,17 +880,17 @@
       "surviving_claim_and_limits": "Iso classes agree precisely when presentations are isomorphic, and iso-invariant readings factor. Realizing every self-iso by equality requires rigidity in the stated test; it is possible to forget which iso was used.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/PresentationIdentity.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/PresentationIdentity.lean",
           "declaration": "univalent_at_iff_rigid",
           "line": 155
         },
         {
-          "path": "lean4/WitnessedDifference/PresentationIdentity.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/PresentationIdentity.lean",
           "declaration": "identify_iff_iso",
           "line": 223
         },
         {
-          "path": "lean4/WitnessedDifference/PresentationIdentity.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/PresentationIdentity.lean",
           "declaration": "reading_factors",
           "line": 231
         }
@@ -914,12 +914,12 @@
       "surviving_claim_and_limits": "Supply a representative in each component, paths to every object, edge compatibility, and candidate pairs at the representatives. Loop-fixedness is equivalent to a unique natural section with those prescribed root values.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/ComponentHolonomy.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/ComponentHolonomy.lean",
           "declaration": "root_loop_pairs_iff",
           "line": 19
         },
         {
-          "path": "lean4/WitnessedDifference/ComponentHolonomy.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/ComponentHolonomy.lean",
           "declaration": "component_values_iff_unique_section",
           "line": 62
         }
@@ -965,17 +965,17 @@
       "surviving_claim_and_limits": "In the supplied finite parity system, gluing is equivalent to zero of the target class modulo coboundaries. GHZ and Mermin–Peres give finite failures. An arbitrary failure of probabilistic gluing has yet to be encoded as such a class.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/CechContextCohomology.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/CechContextCohomology.lean",
           "declaration": "glues_iff_class_zero",
           "line": 212
         },
         {
-          "path": "lean4/WitnessedDifference/CechContextCohomology.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/CechContextCohomology.lean",
           "declaration": "merminPeres_no_global_section",
           "line": 451
         },
         {
-          "path": "lean4/WitnessedDifference/CechContextCohomology.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/CechContextCohomology.lean",
           "declaration": "ghz_no_global_section",
           "line": 521
         }
@@ -1019,17 +1019,17 @@
       "surviving_claim_and_limits": "q(x,y)=x²−xy+2y² is positive off zero, respects the cited mixing and coprime counting terms, and fails inner splitting. Its values at (1,0),(0,1),(1,1) are 1,2,2. Integer frequency data leave this choice open.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/InnerSeparabilityCountermodel.lean",
           "declaration": "qCoupled",
           "line": 49
         },
         {
-          "path": "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/InnerSeparabilityCountermodel.lean",
           "declaration": "owe10304_coupled_countermodel",
           "line": 176
         },
         {
-          "path": "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/InnerSeparabilityCountermodel.lean",
           "declaration": "countOnce_incompatible_with_mixLaw",
           "line": 224
         }
@@ -1053,22 +1053,22 @@
       "surviving_claim_and_limits": "On square matrices over the constructive Gaussian-rational scalar, a self-adjoint H gives a two-sided unitary Cayley step conserving H. Supplying a scalar host, dimension and H is essential. No state or measurement is selected.",
       "source_evidence": [
         {
-          "path": "lean4/PhaseKernels/QiMatrixCayley.lean",
+          "path": "../../../fm/lean/Math/PhaseKernels/QiMatrixCayley.lean",
           "declaration": "QiMat",
           "line": 235
         },
         {
-          "path": "lean4/PhaseKernels/QiMatrixCayley.lean",
+          "path": "../../../fm/lean/Math/PhaseKernels/QiMatrixCayley.lean",
           "declaration": "mmul",
           "line": 242
         },
         {
-          "path": "lean4/PhaseKernels/QiMatrixCayley.lean",
+          "path": "../../../fm/lean/Math/PhaseKernels/QiMatrixCayley.lean",
           "declaration": "mstar",
           "line": 244
         },
         {
-          "path": "lean4/PhaseKernels/QiMatrixCayley.lean",
+          "path": "../../../fm/lean/Math/PhaseKernels/QiMatrixCayley.lean",
           "declaration": "qi_cayley_unitary_and_conserves",
           "line": 840
         }
@@ -1085,17 +1085,17 @@
       "surviving_claim_and_limits": "For q on integer pairs the iff uses zero, nonnegativity, Split, MixLaw at (2,1) and CoprimeCount. The conclusion concerns all finite slot sums on Gaussian-integer pure densities. Dephasing descent also has its own theorem. Arbitrary effects and rational mixed inputs are extensions.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/BornReadoutCharacterization.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/BornReadoutCharacterization.lean",
           "declaration": "born_readout_characterization_iff",
           "line": 187
         },
         {
-          "path": "lean4/WitnessedDifference/BornReadoutCharacterization.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/BornReadoutCharacterization.lean",
           "declaration": "bornTrace_descends_dephase",
           "line": 135
         },
         {
-          "path": "lean4/WitnessedDifference/BornReadoutCharacterization.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/BornReadoutCharacterization.lean",
           "declaration": "inner_separability_pillar_needed",
           "line": 237
         }
@@ -1163,22 +1163,22 @@
       "surviving_claim_and_limits": "The branch B ↦ B K† composes in reverse multiplication order on factors and partitions mass for a complete binary operation. A unitary branch preserves mass and reverses. A branch with zero mass gives no normalized conditional state.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean",
           "declaration": "postFactor",
           "line": 52
         },
         {
-          "path": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean",
           "declaration": "post_mass_eq_readout_numerator",
           "line": 55
         },
         {
-          "path": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean",
           "declaration": "postFactor_compose",
           "line": 74
         },
         {
-          "path": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean",
           "declaration": "unitary_reversible",
           "line": 108
         }
@@ -1320,17 +1320,17 @@
       "surviving_claim_and_limits": "Dimension identities and finite matrix tests separate real and complex cases. A real symmetric two-rebit matrix invisible to the symmetric product basis lies on one hidden line. A selected Gaussian-integer local Kraus action preserves the other marginal up to the supplied scale. These are different results.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/LocalTomographyTensor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/LocalTomographyTensor.lean",
           "declaration": "dimension_identity",
           "line": 173
         },
         {
-          "path": "lean4/WitnessedDifference/LocalTomographyTensor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/LocalTomographyTensor.lean",
           "declaration": "hidden_direction_unique",
           "line": 478
         },
         {
-          "path": "lean4/WitnessedDifference/LocalTomographyTensor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/LocalTomographyTensor.lean",
           "declaration": "no_signalling_channel",
           "line": 872
         }
@@ -1409,17 +1409,17 @@
       "surviving_claim_and_limits": "At mass D, distance l1 from p to a local table l is at least |score p|−2D. The stochastic local bound needs the model normalization. Raw l1 here requires a mass and convention to read it as total variation.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/ChshRepairFloor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/ChshRepairFloor.lean",
           "declaration": "repair_floor",
           "line": 318
         },
         {
-          "path": "lean4/WitnessedDifference/ChshRepairFloor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/ChshRepairFloor.lean",
           "declaration": "local_score_bound",
           "line": 311
         },
         {
-          "path": "lean4/WitnessedDifference/ChshRepairFloor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/ChshRepairFloor.lean",
           "declaration": "stochastic_chsh_bound",
           "line": 732
         }
@@ -1463,12 +1463,12 @@
       "surviving_claim_and_limits": "For integer amplitude matrices, component squares evolve on square reports for all inputs exactly for row-sparse maps. The unnormalized Hadamard takes equally reported signs to (4,0) versus (0,4). Phase averaging is a different specified operation.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean",
           "declaration": "descendsSq_iff_rowSparse",
           "line": 610
         },
         {
-          "path": "lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean",
           "declaration": "hadamard_not_descends",
           "line": 619
         }
@@ -1500,12 +1500,12 @@
           "line": 119
         },
         {
-          "path": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean",
           "declaration": "postFactor_compose",
           "line": 74
         },
         {
-          "path": "lean4/WitnessedDifference/LocalTomographyTensor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/LocalTomographyTensor.lean",
           "declaration": "no_signalling_channel",
           "line": 872
         },
@@ -1579,17 +1579,17 @@
       "surviving_claim_and_limits": "Cloning two supplied vectors by a map preserving their specified inner product implies the stated Gram identity; normalized incompatible overlaps violate it. The six-state storage inequality and attaining examples use their own PSD, common trace, and finite score terms.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/NoCloningStorage.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/NoCloningStorage.lean",
           "declaration": "no_cloning_gram",
           "line": 384
         },
         {
-          "path": "lean4/WitnessedDifference/NoCloningStorage.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/NoCloningStorage.lean",
           "declaration": "storage_bound",
           "line": 936
         },
         {
-          "path": "lean4/WitnessedDifference/NoCloningStorage.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/NoCloningStorage.lean",
           "declaration": "z_storage_attains",
           "line": 959
         }
@@ -1679,12 +1679,12 @@
       "surviving_claim_and_limits": "For a supplied list of pairs of exact/approximate unitaries with individual Within bounds, the product error is at most their sum in the named test. There is no synthesis theorem choosing the approximants or bounding gate count.",
       "source_evidence": [
         {
-          "path": "lean4/Computation/RationalCircuitError.lean",
+          "path": "../../../fm/lean/Math/Computation/RationalCircuitError.lean",
           "declaration": "Within",
           "line": 36
         },
         {
-          "path": "lean4/Computation/RationalCircuitError.lean",
+          "path": "../../../fm/lean/Math/Computation/RationalCircuitError.lean",
           "declaration": "telescope",
           "line": 75
         }
@@ -1701,17 +1701,17 @@
       "surviving_claim_and_limits": "Integer walk tallies add on concatenation and negate on reversal. Forest/chord coordinates describe the declared graph and its components. A graph, orientation, coefficient group and chosen coordinates enter before the calculation.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/GraphTallyCohomology.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/GraphTallyCohomology.lean",
           "declaration": "tallyWith_append",
           "line": 89
         },
         {
-          "path": "lean4/WitnessedDifference/GraphTallyCohomology.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/GraphTallyCohomology.lean",
           "declaration": "tallyWith_reverse",
           "line": 97
         },
         {
-          "path": "lean4/WitnessedDifference/GraphTallyCohomology.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/GraphTallyCohomology.lean",
           "declaration": "twoComp_chord_tally_and_nonzero",
           "line": 947
         }
@@ -1729,12 +1729,12 @@
       "surviving_claim_and_limits": "With assigned step phases, concatenation composes phases and comparing two paths gives a loop tally. A cohomologous change preserves the loop evaluation. Interpreting this evaluation as detection requires an interference preparation and readout.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/QuadraticPathHolonomy.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/QuadraticPathHolonomy.lean",
           "declaration": "relative_phase_eq_loop_tally",
           "line": 84
         },
         {
-          "path": "lean4/WitnessedDifference/QuadraticPathHolonomy.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/QuadraticPathHolonomy.lean",
           "declaration": "loop_phase_cohomologous_eq",
           "line": 100
         }
@@ -1759,12 +1759,12 @@
       "surviving_claim_and_limits": "On the stated translation-invariant scalar three-term stencil, the delta/adjoint test at period p≥5 forces a single unit-norm shift. A multicomponent walk escapes the scalar hypotheses. This distinguishes stencil classes; it does not select spacetime or a particle.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/ScalarWalkStepCohomology.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/ScalarWalkStepCohomology.lean",
           "declaration": "scalar_unitary_walk_single_branch",
           "line": 56
         },
         {
-          "path": "lean4/WitnessedDifference/ScalarWalkStepCohomology.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/ScalarWalkStepCohomology.lean",
           "declaration": "spinorDiamond_nonzero_h1",
           "line": 910
         }
@@ -1782,22 +1782,22 @@
       "surviving_claim_and_limits": "Fixed-grid time doubling controls squared mean error by T⁶ B3/(256 M⁴) given a third-power Laplacian budget. The source also has spatial doubling, a one-mode enclosure and a sampling obstruction. None alone identifies a joint spacetime limit.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
           "declaration": "der15000_time_doubling_bound",
           "line": 2549
         },
         {
-          "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
           "declaration": "der15000_spatial_doubling_bound",
           "line": 3034
         },
         {
-          "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
           "declaration": "der15000_one_mode_taylor_enclosure",
           "line": 3202
         },
         {
-          "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
           "declaration": "der15001_out_of_band_sampling_negative",
           "line": 8511
         }
@@ -1822,12 +1822,12 @@
       "surviving_claim_and_limits": "For a compatible dyadic thread, eventually admitting lifts in the prescribed quarter-turn arc is equivalent to an integer thread. This selects continuous-character candidates under a topology. Neither a Hamiltonian nor dynamics is part of the thread.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/DyadicCircleCharacters.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DyadicCircleCharacters.lean",
           "declaration": "InArc",
           "line": 10
         },
         {
-          "path": "lean4/WitnessedDifference/DyadicCircleCharacters.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DyadicCircleCharacters.lean",
           "declaration": "eventuallyInArc_iff_integer",
           "line": 38
         }
@@ -1845,22 +1845,22 @@
       "surviving_claim_and_limits": "A fixed spatial grid has a paper time-continuum limit via the dyadic Cauchy estimate. A simultaneous spatial/time continuum dynamics or a field theory still needs a common state space, compatible embeddings, identification of generator and convergence tests.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
           "declaration": "der15000_time_doubling_bound",
           "line": 2549
         },
         {
-          "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
           "declaration": "der15000_restriction_norm_bound",
           "line": 2629
         },
         {
-          "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
           "declaration": "der15001_out_of_band_sampling_negative",
           "line": 8511
         },
         {
-          "path": "lean4/WitnessedDifference/DyadicCircleCharacters.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DyadicCircleCharacters.lean",
           "declaration": "eventuallyInArc_iff_integer",
           "line": 38
         }
@@ -1908,12 +1908,12 @@
       "surviving_claim_and_limits": "Finite noncommuting transports compose on walks and transform by endpoint gauge. Abelian projection can erase a commutator. A physical ruler and shared end-frame constraints determine which comparisons can be made.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/NonabelianCurvatureShadow.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/NonabelianCurvatureShadow.lean",
           "declaration": "walkBij_gauge_covariant",
           "line": 144
         },
         {
-          "path": "lean4/WitnessedDifference/NonabelianCurvatureShadow.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/NonabelianCurvatureShadow.lean",
           "declaration": "shared_end_relabel_cannot_trivialize_z5Witness",
           "line": 637
         }
@@ -1931,12 +1931,12 @@
       "surviving_claim_and_limits": "Two supplied metric hinge loops have the same erased data and different induced SO(4) holonomy. The flat/curved fixture separates the gauge-invariant trace or a calibrated detector on its terms. This Euclidean calculation does not select a Lorentzian metric.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/MetricInducedReggeHolonomy.lean",
           "declaration": "metric_induced_loop_sep",
           "line": 1258
         },
         {
-          "path": "lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/MetricInducedReggeHolonomy.lean",
           "declaration": "So4Q.trace_conj",
           "line": 223
         }
@@ -2005,27 +2005,27 @@
       "surviving_claim_and_limits": "One finite common simplicial model supports causal, metric and spin-lift tests. The covered central sign obstructs order two of the specified lift; covariant regauging preserves the paired readout. A spin-sensitive tag can resolve the exhibited base collision on its stated class.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean",
           "declaration": "spin_obstruction",
           "line": 443
         },
         {
-          "path": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean",
           "declaration": "covariant_readout",
           "line": 762
         },
         {
-          "path": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean",
           "declaration": "qBaseVec_collision",
           "line": 972
         },
         {
-          "path": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean",
           "declaration": "one_bit_lower_bound",
           "line": 982
         },
         {
-          "path": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean",
           "declaration": "one_bit_upper_bound",
           "line": 996
         }
@@ -2249,7 +2249,7 @@
       "what_transfers": "Quoting both voices permits the equal-standing reading as a proposal. Exchanging the speaker preserves the wording; no truth value follows.",
       "source_evidence": [
         {
-          "path": "dag/derivations/01_pregenesis/owe_05/first_things_scenario.md",
+          "path": "dag/derivations/01_pregenesis/owe_05_first_things_scenario.md",
           "line": 7,
           "declaration": "Starting scenario, reciprocal wording (prose)"
         },
@@ -2270,7 +2270,7 @@
       "what_transfers": "A symmetric criterion poses the warrant question. Even agreement on the criterion gives no instance satisfying it.",
       "source_evidence": [
         {
-          "path": "dag/derivations/01_pregenesis/owe_05/first_things_scenario.md",
+          "path": "dag/derivations/01_pregenesis/owe_05_first_things_scenario.md",
           "line": 7,
           "declaration": "Starting scenario, reciprocal wording (prose)"
         },
@@ -2905,22 +2905,22 @@
           "line": 35
         },
         {
-          "path": "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean",
+          "path": "../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean",
           "declaration": "Ends",
           "line": 12
         },
         {
-          "path": "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean",
+          "path": "../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean",
           "declaration": "U0",
           "line": 18
         },
         {
-          "path": "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean",
+          "path": "../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean",
           "declaration": "unique_occurrence",
           "line": 112
         },
         {
-          "path": "lean4/Research/UnnamedStructure/C2/UnnamedStructure.lean",
+          "path": "../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean",
           "declaration": "no_invariant_selection",
           "line": 172
         },
@@ -3026,22 +3026,22 @@
           "line": 310
         },
         {
-          "path": "lean4/WitnessedDifference/SuccessionNaturals.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/SuccessionNaturals.lean",
           "declaration": "iter_bijective_iff",
           "line": 176
         },
         {
-          "path": "lean4/WitnessedDifference/SuccessionNaturals.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/SuccessionNaturals.lean",
           "declaration": "steps_eq_duration",
           "line": 730
         },
         {
-          "path": "lean4/WitnessedDifference/SuccessionNaturals.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/SuccessionNaturals.lean",
           "declaration": "natSucc_fresh",
           "line": 191
         },
         {
-          "path": "lean4/WitnessedDifference/SuccessionNaturals.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/SuccessionNaturals.lean",
           "declaration": "natSucc_minimal",
           "line": 193
         }
@@ -3070,12 +3070,12 @@
           "line": 250
         },
         {
-          "path": "lean4/Computation/SourceCoding.lean",
+          "path": "../../../fm/lean/Math/Computation/SourceCoding.lean",
           "declaration": "kraft",
           "line": 228
         },
         {
-          "path": "lean4/Computation/SourceCoding.lean",
+          "path": "../../../fm/lean/Math/Computation/SourceCoding.lean",
           "declaration": "prefix_decode_unique",
           "line": 274
         }
@@ -3086,12 +3086,12 @@
       "what_transfers": "Given an iteration, supply recorded histories, acceptance and an erasure. Endpoint count alone need not equal accepted succession count.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/SuccessionNaturals.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/SuccessionNaturals.lean",
           "declaration": "iter_bijective_iff",
           "line": 176
         },
         {
-          "path": "lean4/WitnessedDifference/SuccessionNaturals.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/SuccessionNaturals.lean",
           "declaration": "steps_eq_duration",
           "line": 730
         },
@@ -3112,22 +3112,22 @@
       "what_transfers": "Tabulate a finite labeled sample, its positive frequencies and a code. Nat iteration by itself gives no sample law or cost.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/SuccessionNaturals.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/SuccessionNaturals.lean",
           "declaration": "iter_bijective_iff",
           "line": 176
         },
         {
-          "path": "lean4/WitnessedDifference/SuccessionNaturals.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/SuccessionNaturals.lean",
           "declaration": "steps_eq_duration",
           "line": 730
         },
         {
-          "path": "lean4/Computation/SourceCoding.lean",
+          "path": "../../../fm/lean/Math/Computation/SourceCoding.lean",
           "declaration": "source_coding_bound",
           "line": 745
         },
         {
-          "path": "lean4/Computation/SourceCoding.lean",
+          "path": "../../../fm/lean/Math/Computation/SourceCoding.lean",
           "declaration": "shannon_code_exists",
           "line": 916
         }
@@ -3138,22 +3138,22 @@
       "what_transfers": "Apply the prefix bound to positive count/word pairs and the converse to the selected Shannon lengths. Frequencies and nonemptiness enter at I2.",
       "source_evidence": [
         {
-          "path": "lean4/Computation/SourceCoding.lean",
+          "path": "../../../fm/lean/Math/Computation/SourceCoding.lean",
           "declaration": "kraft",
           "line": 228
         },
         {
-          "path": "lean4/Computation/SourceCoding.lean",
+          "path": "../../../fm/lean/Math/Computation/SourceCoding.lean",
           "declaration": "prefix_decode_unique",
           "line": 274
         },
         {
-          "path": "lean4/Computation/SourceCoding.lean",
+          "path": "../../../fm/lean/Math/Computation/SourceCoding.lean",
           "declaration": "source_coding_bound",
           "line": 745
         },
         {
-          "path": "lean4/Computation/SourceCoding.lean",
+          "path": "../../../fm/lean/Math/Computation/SourceCoding.lean",
           "declaration": "shannon_code_exists",
           "line": 916
         }
@@ -3164,12 +3164,12 @@
       "what_transfers": "Prefix-free plus no empty word plus distinct code entries gives injective decoding and duplicate-free block enumeration. I3 also allows unique block hypotheses directly. Empty words can break unrestricted decoding.",
       "source_evidence": [
         {
-          "path": "lean4/Computation/SourceCoding.lean",
+          "path": "../../../fm/lean/Math/Computation/SourceCoding.lean",
           "declaration": "kraft",
           "line": 228
         },
         {
-          "path": "lean4/Computation/SourceCoding.lean",
+          "path": "../../../fm/lean/Math/Computation/SourceCoding.lean",
           "declaration": "prefix_decode_unique",
           "line": 274
         },
@@ -3200,12 +3200,12 @@
           "line": 142
         },
         {
-          "path": "lean4/WitnessedDifference/ProbeAcquisition.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean",
           "declaration": "acquisition_cost_exact",
           "line": 491
         },
         {
-          "path": "lean4/WitnessedDifference/ProbeAcquisition.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/ProbeAcquisition.lean",
           "declaration": "fixed_family_cheap",
           "line": 503
         }
@@ -3226,12 +3226,12 @@
           "line": 142
         },
         {
-          "path": "lean4/OmegaCodex/Presentation.lean",
+          "path": "../../../fm/lean/Math/OmegaCodex/Presentation.lean",
           "declaration": "quotient_coarsest_of_section",
           "line": 302
         },
         {
-          "path": "lean4/OmegaCodex/Presentation.lean",
+          "path": "../../../fm/lean/Math/OmegaCodex/Presentation.lean",
           "declaration": "decideSame_correct",
           "line": 821
         }
@@ -3252,12 +3252,12 @@
           "line": 49
         },
         {
-          "path": "lean4/WitnessedDifference/PresentationIdentity.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/PresentationIdentity.lean",
           "declaration": "univalent_at_iff_rigid",
           "line": 155
         },
         {
-          "path": "lean4/WitnessedDifference/PresentationIdentity.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/PresentationIdentity.lean",
           "declaration": "identify_iff_iso",
           "line": 223
         }
@@ -3268,22 +3268,22 @@
       "what_transfers": "Two automata with identical observable behavior may have different numbers of redundant states. A behavioral quotient is insufficient to build a bijection of presentations.",
       "source_evidence": [
         {
-          "path": "lean4/OmegaCodex/Presentation.lean",
+          "path": "../../../fm/lean/Math/OmegaCodex/Presentation.lean",
           "declaration": "quotient_coarsest_of_section",
           "line": 302
         },
         {
-          "path": "lean4/OmegaCodex/Presentation.lean",
+          "path": "../../../fm/lean/Math/OmegaCodex/Presentation.lean",
           "declaration": "decideSame_correct",
           "line": 821
         },
         {
-          "path": "lean4/WitnessedDifference/PresentationIdentity.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/PresentationIdentity.lean",
           "declaration": "univalent_at_iff_rigid",
           "line": 155
         },
         {
-          "path": "lean4/WitnessedDifference/PresentationIdentity.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/PresentationIdentity.lean",
           "declaration": "identify_iff_iso",
           "line": 223
         }
@@ -3294,22 +3294,22 @@
       "what_transfers": "Choose the network of actual transports, components, representatives and paths. Isomorphism classes alone forget the maps used on loops.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/PresentationIdentity.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/PresentationIdentity.lean",
           "declaration": "univalent_at_iff_rigid",
           "line": 155
         },
         {
-          "path": "lean4/WitnessedDifference/PresentationIdentity.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/PresentationIdentity.lean",
           "declaration": "identify_iff_iso",
           "line": 223
         },
         {
-          "path": "lean4/WitnessedDifference/ComponentHolonomy.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/ComponentHolonomy.lean",
           "declaration": "root_loop_pairs_iff",
           "line": 19
         },
         {
-          "path": "lean4/WitnessedDifference/ComponentHolonomy.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/ComponentHolonomy.lean",
           "declaration": "component_values_iff_unique_section",
           "line": 62
         }
@@ -3320,12 +3320,12 @@
       "what_transfers": "A loop-fixed value is a section of a transported family; a glued table is an integer coupling with prescribed marginals. Neither constructor takes the other's input.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/ComponentHolonomy.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/ComponentHolonomy.lean",
           "declaration": "root_loop_pairs_iff",
           "line": 19
         },
         {
-          "path": "lean4/WitnessedDifference/ComponentHolonomy.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/ComponentHolonomy.lean",
           "declaration": "component_values_iff_unique_section",
           "line": 62
         },
@@ -3382,12 +3382,12 @@
           "line": 161
         },
         {
-          "path": "lean4/WitnessedDifference/CechContextCohomology.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/CechContextCohomology.lean",
           "declaration": "glues_iff_class_zero",
           "line": 212
         },
         {
-          "path": "lean4/WitnessedDifference/CechContextCohomology.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/CechContextCohomology.lean",
           "declaration": "merminPeres_no_global_section",
           "line": 451
         }
@@ -3398,12 +3398,12 @@
       "what_transfers": "An inconsistent parity assignment can coexist with consistent overlaps. To see no-signalling one must supply the marginal tables and bipartition.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/CechContextCohomology.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/CechContextCohomology.lean",
           "declaration": "glues_iff_class_zero",
           "line": 212
         },
         {
-          "path": "lean4/WitnessedDifference/CechContextCohomology.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/CechContextCohomology.lean",
           "declaration": "merminPeres_no_global_section",
           "line": 451
         },
@@ -3451,37 +3451,37 @@
       "verdict": "underdetermined on coding terms",
       "source_evidence": [
         {
-          "path": "lean4/Computation/SourceCoding.lean",
+          "path": "../../../fm/lean/Math/Computation/SourceCoding.lean",
           "declaration": "source_coding_bound",
           "line": 745
         },
         {
-          "path": "lean4/Computation/SourceCoding.lean",
+          "path": "../../../fm/lean/Math/Computation/SourceCoding.lean",
           "declaration": "shannon_code_exists",
           "line": 916
         },
         {
-          "path": "lean4/Computation/SourceCoding.lean",
+          "path": "../../../fm/lean/Math/Computation/SourceCoding.lean",
           "declaration": "fixture_zero_count",
           "line": 1005
         },
         {
-          "path": "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/InnerSeparabilityCountermodel.lean",
           "declaration": "qCoupled",
           "line": 49
         },
         {
-          "path": "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/InnerSeparabilityCountermodel.lean",
           "declaration": "owe10304_coupled_countermodel",
           "line": 176
         },
         {
-          "path": "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/InnerSeparabilityCountermodel.lean",
           "declaration": "countOnce_incompatible_with_mixLaw",
           "line": 224
         },
         {
-          "path": "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/InnerSeparabilityCountermodel.lean",
           "declaration": "not_split_qCoupled",
           "line": 152
         }
@@ -3510,12 +3510,12 @@
           "line": 27
         },
         {
-          "path": "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/InnerSeparabilityCountermodel.lean",
           "declaration": "qCoupled",
           "line": 49
         },
         {
-          "path": "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/InnerSeparabilityCountermodel.lean",
           "declaration": "owe10304_coupled_countermodel",
           "line": 176
         }
@@ -3536,12 +3536,12 @@
           "line": 27
         },
         {
-          "path": "lean4/PhaseKernels/QiMatrixCayley.lean",
+          "path": "../../../fm/lean/Math/PhaseKernels/QiMatrixCayley.lean",
           "declaration": "QiMat",
           "line": 235
         },
         {
-          "path": "lean4/PhaseKernels/QiMatrixCayley.lean",
+          "path": "../../../fm/lean/Math/PhaseKernels/QiMatrixCayley.lean",
           "declaration": "mmul",
           "line": 242
         }
@@ -3552,22 +3552,22 @@
       "what_transfers": "Q1 supplies a counterexample when Split is dropped. A Q1 witness alone cannot satisfy Q3; instantiate the iff only with the full positive, zero, split, mixing and coprime-count hypotheses, or take q as the explicit norm.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/InnerSeparabilityCountermodel.lean",
           "declaration": "qCoupled",
           "line": 49
         },
         {
-          "path": "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/InnerSeparabilityCountermodel.lean",
           "declaration": "owe10304_coupled_countermodel",
           "line": 176
         },
         {
-          "path": "lean4/WitnessedDifference/BornReadoutCharacterization.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/BornReadoutCharacterization.lean",
           "declaration": "born_readout_characterization_iff",
           "line": 187
         },
         {
-          "path": "lean4/WitnessedDifference/BornReadoutCharacterization.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/BornReadoutCharacterization.lean",
           "declaration": "bornTrace_descends_dephase",
           "line": 135
         }
@@ -3588,12 +3588,12 @@
           "line": 142
         },
         {
-          "path": "lean4/WitnessedDifference/BornReadoutCharacterization.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/BornReadoutCharacterization.lean",
           "declaration": "born_readout_characterization_iff",
           "line": 187
         },
         {
-          "path": "lean4/WitnessedDifference/BornReadoutCharacterization.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/BornReadoutCharacterization.lean",
           "declaration": "bornTrace_descends_dephase",
           "line": 135
         }
@@ -3605,22 +3605,22 @@
       "verdict": "coordinate algebra closed on paper; state and effect choices independent",
       "source_evidence": [
         {
-          "path": "lean4/PhaseKernels/QiMatrixCayley.lean",
+          "path": "../../../fm/lean/Math/PhaseKernels/QiMatrixCayley.lean",
           "declaration": "QiMat",
           "line": 235
         },
         {
-          "path": "lean4/PhaseKernels/QiMatrixCayley.lean",
+          "path": "../../../fm/lean/Math/PhaseKernels/QiMatrixCayley.lean",
           "declaration": "mmul",
           "line": 242
         },
         {
-          "path": "lean4/PhaseKernels/QiMatrixCayley.lean",
+          "path": "../../../fm/lean/Math/PhaseKernels/QiMatrixCayley.lean",
           "declaration": "mstar",
           "line": 244
         },
         {
-          "path": "lean4/PhaseKernels/QiMatrixCayley.lean",
+          "path": "../../../fm/lean/Math/PhaseKernels/QiMatrixCayley.lean",
           "declaration": "qi_cayley_unitary_and_conserves",
           "line": 840
         },
@@ -3650,7 +3650,7 @@
           "line": 215
         },
         {
-          "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean",
           "declaration": "GaussianRat",
           "line": 619
         },
@@ -3680,17 +3680,17 @@
       "verdict": "partial extension on pure inputs; full target underdetermined",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/BornReadoutCharacterization.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/BornReadoutCharacterization.lean",
           "declaration": "born_readout_characterization_iff",
           "line": 187
         },
         {
-          "path": "lean4/WitnessedDifference/BornReadoutCharacterization.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/BornReadoutCharacterization.lean",
           "declaration": "bornTrace_descends_dephase",
           "line": 135
         },
         {
-          "path": "lean4/WitnessedDifference/BornReadoutCharacterization.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/BornReadoutCharacterization.lean",
           "declaration": "inner_separability_pillar_needed",
           "line": 237
         },
@@ -3720,7 +3720,7 @@
           "line": 215
         },
         {
-          "path": "lean4/WitnessedDifference/BornReadoutCharacterization.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/BornReadoutCharacterization.lean",
           "declaration": "bornTrace_pureDensity_eq_norm_sum",
           "line": 139
         }
@@ -3749,12 +3749,12 @@
           "line": 185
         },
         {
-          "path": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean",
           "declaration": "postFactor",
           "line": 52
         },
         {
-          "path": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean",
           "declaration": "post_mass_eq_readout_numerator",
           "line": 55
         }
@@ -3765,12 +3765,12 @@
       "what_transfers": "Choose an ordered rational module, effects and an additive normalized valuation. A function on two integer slots has no action on this interval.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/InnerSeparabilityCountermodel.lean",
           "declaration": "qCoupled",
           "line": 49
         },
         {
-          "path": "lean4/WitnessedDifference/InnerSeparabilityCountermodel.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/InnerSeparabilityCountermodel.lean",
           "declaration": "owe10304_coupled_countermodel",
           "line": 176
         },
@@ -3872,12 +3872,12 @@
       "what_transfers": "Addition and i are available, but composition of two systems is a new choice. Specify the bilinear balanced quotient and how the two scalar actions agree.",
       "source_evidence": [
         {
-          "path": "lean4/PhaseKernels/QiMatrixCayley.lean",
+          "path": "../../../fm/lean/Math/PhaseKernels/QiMatrixCayley.lean",
           "declaration": "QiMat",
           "line": 235
         },
         {
-          "path": "lean4/PhaseKernels/QiMatrixCayley.lean",
+          "path": "../../../fm/lean/Math/PhaseKernels/QiMatrixCayley.lean",
           "declaration": "mmul",
           "line": 242
         },
@@ -3908,12 +3908,12 @@
           "line": 52
         },
         {
-          "path": "lean4/WitnessedDifference/LocalTomographyTensor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/LocalTomographyTensor.lean",
           "declaration": "dimension_identity",
           "line": 173
         },
         {
-          "path": "lean4/WitnessedDifference/LocalTomographyTensor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/LocalTomographyTensor.lean",
           "declaration": "hidden_direction_unique",
           "line": 478
         }
@@ -3977,17 +3977,17 @@
       "verdict": "marginal implication proved on paper; fixed integer adapter required",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/LocalTomographyTensor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/LocalTomographyTensor.lean",
           "declaration": "dimension_identity",
           "line": 173
         },
         {
-          "path": "lean4/WitnessedDifference/LocalTomographyTensor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/LocalTomographyTensor.lean",
           "declaration": "hidden_direction_unique",
           "line": 478
         },
         {
-          "path": "lean4/WitnessedDifference/LocalTomographyTensor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/LocalTomographyTensor.lean",
           "declaration": "no_signalling_channel",
           "line": 872
         },
@@ -4017,7 +4017,7 @@
           "line": 133
         },
         {
-          "path": "lean4/WitnessedDifference/LocalTomographyTensor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/LocalTomographyTensor.lean",
           "declaration": "ptraceB_kraus",
           "line": 862
         },
@@ -4056,12 +4056,12 @@
           "line": 114
         },
         {
-          "path": "lean4/WitnessedDifference/ChshRepairFloor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/ChshRepairFloor.lean",
           "declaration": "repair_floor",
           "line": 318
         },
         {
-          "path": "lean4/WitnessedDifference/ChshRepairFloor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/ChshRepairFloor.lean",
           "declaration": "local_score_bound",
           "line": 311
         }
@@ -4072,12 +4072,12 @@
       "what_transfers": "The local-polytope ≤2 bound and the norm-model square bound ≤8 apply to different sets. Realize correlators by bounded effects/vectors with the parallelogram law first.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/ChshRepairFloor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/ChshRepairFloor.lean",
           "declaration": "repair_floor",
           "line": 318
         },
         {
-          "path": "lean4/WitnessedDifference/ChshRepairFloor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/ChshRepairFloor.lean",
           "declaration": "local_score_bound",
           "line": 311
         },
@@ -4098,22 +4098,22 @@
       "what_transfers": "Specify the square/population report and transport it to the integer matrix model if applicable. Mixing unitaries may need phase information erased by that report.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean",
           "declaration": "postFactor",
           "line": 52
         },
         {
-          "path": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean",
           "declaration": "post_mass_eq_readout_numerator",
           "line": 55
         },
         {
-          "path": "lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean",
           "declaration": "descendsSq_iff_rowSparse",
           "line": 610
         },
         {
-          "path": "lean4/WitnessedDifference/ShadowPhaseBlindDescent.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean",
           "declaration": "hadamard_not_descends",
           "line": 619
         }
@@ -4165,12 +4165,12 @@
           "line": 119
         },
         {
-          "path": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean",
           "declaration": "postFactor_compose",
           "line": 74
         },
         {
-          "path": "lean4/WitnessedDifference/LocalTomographyTensor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/LocalTomographyTensor.lean",
           "declaration": "no_signalling_channel",
           "line": 872
         },
@@ -4205,22 +4205,22 @@
       "verdict": "pinned for complex rectangular Kraus channels at every finite ancilla; rational weighted transport and instruments derived on paper",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean",
           "declaration": "postFactor",
           "line": 52
         },
         {
-          "path": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean",
           "declaration": "post_mass_eq_readout_numerator",
           "line": 55
         },
         {
-          "path": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean",
           "declaration": "postFactor_compose",
           "line": 74
         },
         {
-          "path": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean",
           "declaration": "unitary_reversible",
           "line": 108
         },
@@ -4240,7 +4240,7 @@
           "line": 119
         },
         {
-          "path": "lean4/WitnessedDifference/LocalTomographyTensor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/LocalTomographyTensor.lean",
           "declaration": "no_signalling_channel",
           "line": 872
         },
@@ -4255,7 +4255,7 @@
           "line": 106
         },
         {
-          "path": "lean4/ContinuumDerivationSpine.lean",
+          "path": "../../../fm/lean/Sciences/Physics/Quantum/ContinuumDerivationSpine.lean",
           "declaration": "krausQuadForm_nonneg_of_posSemidef",
           "line": 360
         },
@@ -4330,12 +4330,12 @@
           "line": 119
         },
         {
-          "path": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean",
           "declaration": "postFactor_compose",
           "line": 74
         },
         {
-          "path": "lean4/WitnessedDifference/LocalTomographyTensor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/LocalTomographyTensor.lean",
           "declaration": "no_signalling_channel",
           "line": 872
         },
@@ -4345,7 +4345,7 @@
           "line": 65
         },
         {
-          "path": "lean4/WitnessedDifference/InstrumentAdapter.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/InstrumentAdapter.lean",
           "declaration": "povm_does_not_determine_the_instrument",
           "line": 179
         },
@@ -4411,12 +4411,12 @@
           "line": 119
         },
         {
-          "path": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean",
           "declaration": "postFactor_compose",
           "line": 74
         },
         {
-          "path": "lean4/WitnessedDifference/LocalTomographyTensor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/LocalTomographyTensor.lean",
           "declaration": "no_signalling_channel",
           "line": 872
         },
@@ -4475,12 +4475,12 @@
           "line": 52
         },
         {
-          "path": "lean4/WitnessedDifference/NoCloningStorage.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/NoCloningStorage.lean",
           "declaration": "no_cloning_gram",
           "line": 384
         },
         {
-          "path": "lean4/WitnessedDifference/NoCloningStorage.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/NoCloningStorage.lean",
           "declaration": "storage_bound",
           "line": 936
         }
@@ -4517,12 +4517,12 @@
       "what_transfers": "Normalize positive counts by their total to get rational diagonal weights. The arithmetic coding bound neither diagonalizes arbitrary states nor defines an analytic logarithm.",
       "source_evidence": [
         {
-          "path": "lean4/Computation/SourceCoding.lean",
+          "path": "../../../fm/lean/Math/Computation/SourceCoding.lean",
           "declaration": "source_coding_bound",
           "line": 745
         },
         {
-          "path": "lean4/Computation/SourceCoding.lean",
+          "path": "../../../fm/lean/Math/Computation/SourceCoding.lean",
           "declaration": "shannon_code_exists",
           "line": 916
         },
@@ -4559,12 +4559,12 @@
           "line": 119
         },
         {
-          "path": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean",
           "declaration": "postFactor_compose",
           "line": 74
         },
         {
-          "path": "lean4/WitnessedDifference/LocalTomographyTensor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/LocalTomographyTensor.lean",
           "declaration": "no_signalling_channel",
           "line": 872
         },
@@ -4653,22 +4653,22 @@
       "what_transfers": "Transport factors to the chosen QiMat coordinates. Supply a list of unitary gate pairs and individual Within certificates; the telescoping bound then composes them.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean",
           "declaration": "postFactor",
           "line": 52
         },
         {
-          "path": "lean4/WitnessedDifference/FiniteProcessComposition.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/FiniteProcessComposition.lean",
           "declaration": "post_mass_eq_readout_numerator",
           "line": 55
         },
         {
-          "path": "lean4/Computation/RationalCircuitError.lean",
+          "path": "../../../fm/lean/Math/Computation/RationalCircuitError.lean",
           "declaration": "Within",
           "line": 36
         },
         {
-          "path": "lean4/Computation/RationalCircuitError.lean",
+          "path": "../../../fm/lean/Math/Computation/RationalCircuitError.lean",
           "declaration": "telescope",
           "line": 75
         }
@@ -4689,12 +4689,12 @@
           "line": 55
         },
         {
-          "path": "lean4/WitnessedDifference/GraphTallyCohomology.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/GraphTallyCohomology.lean",
           "declaration": "tallyWith_append",
           "line": 89
         },
         {
-          "path": "lean4/WitnessedDifference/GraphTallyCohomology.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/GraphTallyCohomology.lean",
           "declaration": "tallyWith_reverse",
           "line": 97
         }
@@ -4705,22 +4705,22 @@
       "what_transfers": "Assign an edge phase and evaluate along the shared walk graph. A tally against this assignment gives relative loop phase; U(1) or a detector needs its own representation.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/GraphTallyCohomology.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/GraphTallyCohomology.lean",
           "declaration": "tallyWith_append",
           "line": 89
         },
         {
-          "path": "lean4/WitnessedDifference/GraphTallyCohomology.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/GraphTallyCohomology.lean",
           "declaration": "tallyWith_reverse",
           "line": 97
         },
         {
-          "path": "lean4/WitnessedDifference/QuadraticPathHolonomy.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/QuadraticPathHolonomy.lean",
           "declaration": "relative_phase_eq_loop_tally",
           "line": 84
         },
         {
-          "path": "lean4/WitnessedDifference/QuadraticPathHolonomy.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/QuadraticPathHolonomy.lean",
           "declaration": "loop_phase_cohomologous_eq",
           "line": 100
         }
@@ -4741,12 +4741,12 @@
           "line": 401
         },
         {
-          "path": "lean4/WitnessedDifference/QuadraticPathHolonomy.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/QuadraticPathHolonomy.lean",
           "declaration": "relative_phase_eq_loop_tally",
           "line": 84
         },
         {
-          "path": "lean4/WitnessedDifference/QuadraticPathHolonomy.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/QuadraticPathHolonomy.lean",
           "declaration": "loop_phase_cohomologous_eq",
           "line": 100
         }
@@ -4757,22 +4757,22 @@
       "what_transfers": "An error-bounded finite circuit list has no prescribed lattice locality. Pick periodic translation and three coefficients, then test the adjoint on its delta.",
       "source_evidence": [
         {
-          "path": "lean4/Computation/RationalCircuitError.lean",
+          "path": "../../../fm/lean/Math/Computation/RationalCircuitError.lean",
           "declaration": "Within",
           "line": 36
         },
         {
-          "path": "lean4/Computation/RationalCircuitError.lean",
+          "path": "../../../fm/lean/Math/Computation/RationalCircuitError.lean",
           "declaration": "telescope",
           "line": 75
         },
         {
-          "path": "lean4/WitnessedDifference/ScalarWalkStepCohomology.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/ScalarWalkStepCohomology.lean",
           "declaration": "scalar_unitary_walk_single_branch",
           "line": 56
         },
         {
-          "path": "lean4/WitnessedDifference/ScalarWalkStepCohomology.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/ScalarWalkStepCohomology.lean",
           "declaration": "spinorDiamond_nonzero_h1",
           "line": 910
         }
@@ -4783,22 +4783,22 @@
       "what_transfers": "Use the particular lattice Laplacian as H, with lengths, steps and a norm. Conserving a finite H alone yields no refinement estimate.",
       "source_evidence": [
         {
-          "path": "lean4/PhaseKernels/QiMatrixCayley.lean",
+          "path": "../../../fm/lean/Math/PhaseKernels/QiMatrixCayley.lean",
           "declaration": "QiMat",
           "line": 235
         },
         {
-          "path": "lean4/PhaseKernels/QiMatrixCayley.lean",
+          "path": "../../../fm/lean/Math/PhaseKernels/QiMatrixCayley.lean",
           "declaration": "mmul",
           "line": 242
         },
         {
-          "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
           "declaration": "der15000_time_doubling_bound",
           "line": 2549
         },
         {
-          "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
           "declaration": "der15000_spatial_doubling_bound",
           "line": 3034
         }
@@ -4809,22 +4809,22 @@
       "what_transfers": "A nearest-neighbor scalar shift and a Cayley resolvent generally have different support. Compare on a shared grid/observable rather than infer that the two time steps coincide.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/ScalarWalkStepCohomology.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/ScalarWalkStepCohomology.lean",
           "declaration": "scalar_unitary_walk_single_branch",
           "line": 56
         },
         {
-          "path": "lean4/WitnessedDifference/ScalarWalkStepCohomology.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/ScalarWalkStepCohomology.lean",
           "declaration": "spinorDiamond_nonzero_h1",
           "line": 910
         },
         {
-          "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
           "declaration": "der15000_time_doubling_bound",
           "line": 2549
         },
         {
-          "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
           "declaration": "der15000_spatial_doubling_bound",
           "line": 3034
         }
@@ -4835,22 +4835,22 @@
       "what_transfers": "Define reduction maps modulo 2^n and a compatible thread; topology and eventual arc condition select integer characters. A successor carries no character.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/SuccessionNaturals.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/SuccessionNaturals.lean",
           "declaration": "iter_bijective_iff",
           "line": 176
         },
         {
-          "path": "lean4/WitnessedDifference/SuccessionNaturals.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/SuccessionNaturals.lean",
           "declaration": "steps_eq_duration",
           "line": 730
         },
         {
-          "path": "lean4/WitnessedDifference/DyadicCircleCharacters.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DyadicCircleCharacters.lean",
           "declaration": "InArc",
           "line": 10
         },
         {
-          "path": "lean4/WitnessedDifference/DyadicCircleCharacters.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DyadicCircleCharacters.lean",
           "declaration": "eventuallyInArc_iff_integer",
           "line": 38
         }
@@ -4862,32 +4862,32 @@
       "verdict": "two paper limits from pinned estimates: fixed-grid time evolution and each fixed coarse readout of a compatible joint tower; physical continuum open",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
           "declaration": "der15000_time_doubling_bound",
           "line": 2549
         },
         {
-          "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
           "declaration": "der15000_spatial_doubling_bound",
           "line": 3034
         },
         {
-          "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
           "declaration": "der15000_one_mode_taylor_enclosure",
           "line": 3202
         },
         {
-          "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
           "declaration": "der15001_out_of_band_sampling_negative",
           "line": 8511
         },
         {
-          "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
           "declaration": "der15000_restriction_norm_bound",
           "line": 2629
         },
         {
-          "path": "lean4/WitnessedDifference/DyadicCircleCharacters.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DyadicCircleCharacters.lean",
           "declaration": "eventuallyInArc_iff_integer",
           "line": 38
         }
@@ -4907,32 +4907,32 @@
       "verdict": "character classification survives; evolution undetermined",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/DyadicCircleCharacters.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DyadicCircleCharacters.lean",
           "declaration": "InArc",
           "line": 10
         },
         {
-          "path": "lean4/WitnessedDifference/DyadicCircleCharacters.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DyadicCircleCharacters.lean",
           "declaration": "eventuallyInArc_iff_integer",
           "line": 38
         },
         {
-          "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
           "declaration": "der15000_time_doubling_bound",
           "line": 2549
         },
         {
-          "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
           "declaration": "der15000_restriction_norm_bound",
           "line": 2629
         },
         {
-          "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
           "declaration": "der15001_out_of_band_sampling_negative",
           "line": 8511
         },
         {
-          "path": "lean4/WitnessedDifference/DyadicCircleCharacters.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DyadicCircleCharacters.lean",
           "declaration": "no_half_turn_iff_zero",
           "line": 61
         }
@@ -4951,22 +4951,22 @@
       "what_transfers": "Choose a finite frame group and link transports. Scalar phase can be a shadow via a homomorphism; distinct commutators can map to its identity.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/QuadraticPathHolonomy.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/QuadraticPathHolonomy.lean",
           "declaration": "relative_phase_eq_loop_tally",
           "line": 84
         },
         {
-          "path": "lean4/WitnessedDifference/QuadraticPathHolonomy.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/QuadraticPathHolonomy.lean",
           "declaration": "loop_phase_cohomologous_eq",
           "line": 100
         },
         {
-          "path": "lean4/WitnessedDifference/NonabelianCurvatureShadow.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/NonabelianCurvatureShadow.lean",
           "declaration": "walkBij_gauge_covariant",
           "line": 144
         },
         {
-          "path": "lean4/WitnessedDifference/NonabelianCurvatureShadow.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/NonabelianCurvatureShadow.lean",
           "declaration": "shared_end_relabel_cannot_trivialize_z5Witness",
           "line": 637
         }
@@ -5032,22 +5032,22 @@
       "what_transfers": "Supply metric simplices, shape and gluing laws and induced frames. An arbitrary group connection need not be metric-induced.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/NonabelianCurvatureShadow.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/NonabelianCurvatureShadow.lean",
           "declaration": "walkBij_gauge_covariant",
           "line": 144
         },
         {
-          "path": "lean4/WitnessedDifference/NonabelianCurvatureShadow.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/NonabelianCurvatureShadow.lean",
           "declaration": "shared_end_relabel_cannot_trivialize_z5Witness",
           "line": 637
         },
         {
-          "path": "lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/MetricInducedReggeHolonomy.lean",
           "declaration": "metric_induced_loop_sep",
           "line": 1258
         },
         {
-          "path": "lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/MetricInducedReggeHolonomy.lean",
           "declaration": "So4Q.trace_conj",
           "line": 223
         }
@@ -5058,12 +5058,12 @@
       "what_transfers": "SO(4) loop holonomy is not an integer box deficit. Specify an angle/unit map, hinge weights and variations before comparing actions.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/MetricInducedReggeHolonomy.lean",
           "declaration": "metric_induced_loop_sep",
           "line": 1258
         },
         {
-          "path": "lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/MetricInducedReggeHolonomy.lean",
           "declaration": "So4Q.trace_conj",
           "line": 223
         },
@@ -5120,12 +5120,12 @@
           "line": 718
         },
         {
-          "path": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean",
           "declaration": "spin_obstruction",
           "line": 443
         },
         {
-          "path": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean",
           "declaration": "covariant_readout",
           "line": 762
         }
@@ -5136,22 +5136,22 @@
       "what_transfers": "Positive-definite SO(4) and a Lorentzian 1+3 spin model use different metrics and groups. A common incidence pattern does not identify their transports.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/MetricInducedReggeHolonomy.lean",
           "declaration": "metric_induced_loop_sep",
           "line": 1258
         },
         {
-          "path": "lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/MetricInducedReggeHolonomy.lean",
           "declaration": "So4Q.trace_conj",
           "line": 223
         },
         {
-          "path": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean",
           "declaration": "spin_obstruction",
           "line": 443
         },
         {
-          "path": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean",
           "declaration": "covariant_readout",
           "line": 762
         }
@@ -5214,12 +5214,12 @@
       "what_transfers": "Use the actual C5 parity system, chosen target, and obstruction class. The cohomology criterion does not construct GR transports; the source combines separate models.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/CechContextCohomology.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/CechContextCohomology.lean",
           "declaration": "glues_iff_class_zero",
           "line": 212
         },
         {
-          "path": "lean4/WitnessedDifference/CechContextCohomology.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/CechContextCohomology.lean",
           "declaration": "merminPeres_no_global_section",
           "line": 451
         },
@@ -5240,12 +5240,12 @@
       "what_transfers": "A Z₂ sign homomorphism kills the supplied S3 commutator. The resulting comparison obstructs detection by this shadow; a faithful transport-to-parity map is stronger.",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/NonabelianCurvatureShadow.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/NonabelianCurvatureShadow.lean",
           "declaration": "walkBij_gauge_covariant",
           "line": 144
         },
         {
-          "path": "lean4/WitnessedDifference/NonabelianCurvatureShadow.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/NonabelianCurvatureShadow.lean",
           "declaration": "shared_end_relabel_cannot_trivialize_z5Witness",
           "line": 637
         },
@@ -5319,22 +5319,22 @@
       "verdict": "limiting evolution alone insufficient for a cross section",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
           "declaration": "der15000_time_doubling_bound",
           "line": 2549
         },
         {
-          "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
           "declaration": "der15000_restriction_norm_bound",
           "line": 2629
         },
         {
-          "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
           "declaration": "der15001_out_of_band_sampling_negative",
           "line": 8511
         },
         {
-          "path": "lean4/WitnessedDifference/DyadicCircleCharacters.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DyadicCircleCharacters.lean",
           "declaration": "eventuallyInArc_iff_integer",
           "line": 38
         },
@@ -5400,22 +5400,22 @@
       "verdict": "continuum formalism does not identify a physical observable",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
           "declaration": "der15000_time_doubling_bound",
           "line": 2549
         },
         {
-          "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
           "declaration": "der15000_restriction_norm_bound",
           "line": 2629
         },
         {
-          "path": "lean4/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean",
           "declaration": "der15001_out_of_band_sampling_negative",
           "line": 8511
         },
         {
-          "path": "lean4/WitnessedDifference/DyadicCircleCharacters.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/DyadicCircleCharacters.lean",
           "declaration": "eventuallyInArc_iff_integer",
           "line": 38
         },
@@ -5490,27 +5490,27 @@
       "verdict": "shared finite geometry and spin data insufficient for a physical law",
       "source_evidence": [
         {
-          "path": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean",
           "declaration": "spin_obstruction",
           "line": 443
         },
         {
-          "path": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean",
           "declaration": "covariant_readout",
           "line": 762
         },
         {
-          "path": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean",
           "declaration": "qBaseVec_collision",
           "line": 972
         },
         {
-          "path": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean",
           "declaration": "one_bit_lower_bound",
           "line": 982
         },
         {
-          "path": "lean4/WitnessedDifference/JointLorentzianCausalSpinor.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/JointLorentzianCausalSpinor.lean",
           "declaration": "one_bit_upper_bound",
           "line": 996
         },
@@ -5751,27 +5751,27 @@
           "line": 53
         },
         {
-          "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean",
           "declaration": "RawRat",
           "line": 96
         },
         {
-          "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean",
           "declaration": "Q",
           "line": 249
         },
         {
-          "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean",
           "declaration": "gmul",
           "line": 636
         },
         {
-          "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean",
           "declaration": "gconj",
           "line": 638
         },
         {
-          "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+          "path": "../../../fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean",
           "declaration": "gnorm",
           "line": 639
         },
