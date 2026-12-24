@@ -165,6 +165,12 @@ impl Roster {
         &self.entries
     }
 
+    /// All presets (name -> seat -> model reference), for envelope
+    /// fingerprinting and ownership inventory. Read-only.
+    pub fn presets(&self) -> &BTreeMap<String, BTreeMap<String, String>> {
+        &self.presets
+    }
+
     pub fn resolve(&self, model_ref: &str) -> Result<&RosterEntry, RosterRefusal> {
         if model_ref.trim().is_empty() {
             return Err(RosterRefusal::EmptyField("model_ref"));
