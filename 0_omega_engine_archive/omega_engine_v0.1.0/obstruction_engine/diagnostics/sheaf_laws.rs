@@ -1,1 +1,0 @@
-//! Sheaf laws bounds

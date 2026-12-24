@@ -1,2 +1,0 @@
-"# Policy Contract\n\n## Core Definition\n\n> A `PolicyArtifact` is a versioned, immutable, typed declarative constraint object that classifies proposed Engine, Pipeline, or Runtime decisions as allowed, forbidden, bounded, terminating, or requiring escala
-<truncated 5938 bytes>

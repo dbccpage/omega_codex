@@ -1,240 +1,328 @@
-//! Finite graphs with oriented edges, and rational values on their edges, for the workflow hosts.
+//! Graphs with oriented edges: reading, the breadth-first forest, fundamental cycles, and
+//! rational values on edges and vertices.
 //!
 //! AuthorityEffect: None.
-//! Contract: urn:pfp-operads:graph:v1
-//!
-//! A graph is a list of edges `[u, v]` between vertices named by exact integers. Vertices are
-//! numbered in the order the edges first name them, and every function here speaks in those
-//! numbers. An edge runs from its first vertex to its second.
-//!
-//! [`Graph::forest`] is the breadth-first spanning forest that takes roots in vertex order and
-//! neighbours in edge order. An edge outside it is a chord, and each chord closes one
-//! fundamental cycle. A value on every edge is the coboundary of a value on every vertex exactly
-//! when its sum round every fundamental cycle is zero.
-//!
-//! A list of values shorter than the edges or vertices it is read against is read as ending in
-//! zeros.
-
-use std::collections::{BTreeSet, VecDeque};
+//! Contract: urn:pfp-operads:graph-tests:v1
 
 use num_bigint::BigInt;
-use num_traits::{Signed, Zero};
+use pfp_operads::datum::Datum;
+use pfp_operads::exact::Rational;
+use pfp_operads::graph::{walk_sum, Graph};
 
-use crate::datum::Datum;
-use crate::exact::Rational;
-
-/// One step of a walk: the edge, and whether it is taken forwards (`1`) or backwards (`-1`).
-pub type Step = (usize, i8);
-
-/// How a vertex hangs in the spanning forest: its parent, the edge between them, and `1` when
-/// that edge runs from the parent to the vertex, `-1` when it runs the other way.
-pub type Link = (usize, usize, i8);
-
-#[derive(Debug, Clone, PartialEq, Eq)]
-pub struct Graph {
-    names: Vec<BigInt>,
-    edges: Vec<(usize, usize)>,
+fn graph(edges: &str) -> Graph {
+    Graph::read(&Datum::parse(edges).expect("JSON")).expect("a graph")
 }
 
-/// The breadth-first spanning forest of a graph.
-#[derive(Debug, Clone, PartialEq, Eq)]
-pub struct Forest {
-    /// The link of each vertex to its parent; nothing for a root.
-    pub parent: Vec<Option<Link>>,
-    /// The edges outside the forest, in edge order.
-    pub chords: Vec<usize>,
-    /// The vertices in the order the search reached them, so a parent comes before its children.
-    pub order: Vec<usize>,
+fn unread(edges: &str) -> bool {
+    Graph::read(&Datum::parse(edges).expect("JSON")).is_none()
 }
 
-fn pair(edge: &Datum) -> Option<(&BigInt, &BigInt)> {
-    match edge.as_list()? {
-        [from, to] => Some((from.as_int()?, to.as_int()?)),
-        _ => None,
-    }
+fn q(top: i64, bottom: i64) -> Rational {
+    Rational::new(BigInt::from(top), BigInt::from(bottom))
 }
 
-impl Graph {
-    /// The graph with these edges, each given by the names of its two vertices.
-    pub fn of<'n>(pairs: impl IntoIterator<Item = (&'n BigInt, &'n BigInt)>) -> Self {
-        let mut graph = Graph {
-            names: Vec::new(),
-            edges: Vec::new(),
-        };
-        for (from, to) in pairs {
-            let from = graph.number(from);
-            let to = graph.number(to);
-            graph.edges.push((from, to));
-        }
-        graph
-    }
+fn whole(values: &[i64]) -> Vec<Rational> {
+    values.iter().map(|&value| q(value, 1)).collect()
+}
 
-    /// The graph a value denotes: a list of `[u, v]` pairs of exact integers. The list may be
-    /// empty.
-    pub fn read(edges: &Datum) -> Option<Self> {
-        let pairs: Option<Vec<_>> = edges.as_list()?.iter().map(pair).collect();
-        Some(Self::of(pairs?))
-    }
+/// Two triangles that share the edge 2: 0-1-2 and 2-3-0.
+const KITE: &str = "[[0, 1], [1, 2], [2, 0], [2, 3], [3, 0]]";
 
-    fn number(&mut self, name: &BigInt) -> usize {
-        self.names
-            .iter()
-            .position(|known| known == name)
-            .unwrap_or_else(|| {
-                self.names.push(name.clone());
-                self.names.len() - 1
-            })
-    }
+/// A square 0-1-2-3 with the diagonal 0-2 as its last edge.
+const SQUARE: &str = "[[0, 1], [1, 2], [2, 3], [3, 0], [0, 2]]";
 
-    /// The edges as pairs of vertex numbers.
-    pub fn edges(&self) -> &[(usize, usize)] {
-        &self.edges
-    }
+#[test]
+fn vertices_are_numbered_in_the_order_the_edges_name_them() {
+    let read = graph("[[5, -2], [7, 5], [-2, 7]]");
+    assert_eq!(
+        read.names(),
+        [BigInt::from(5), BigInt::from(-2), BigInt::from(7)]
+    );
+    assert_eq!(read.edges(), [(0, 1), (2, 0), (1, 2)]);
+    assert_eq!(read.vertex(&BigInt::from(7)), Some(2));
+    assert_eq!(read.vertex(&BigInt::from(5)), Some(0));
+    assert_eq!(read.vertex(&BigInt::from(6)), None);
+}
 
-    /// The names of the vertices, in the order the edges first name them.
-    pub fn names(&self) -> &[BigInt] {
-        &self.names
-    }
+#[test]
+fn a_graph_of_named_pairs_is_the_graph_read_from_the_same_pairs() {
+    let names: Vec<BigInt> = [5, -2, 7].into_iter().map(BigInt::from).collect();
+    let made = Graph::of([
+        (&names[0], &names[1]),
+        (&names[2], &names[0]),
+        (&names[1], &names[2]),
+        (&names[1], &names[1]),
+    ]);
+    assert_eq!(made, graph("[[5, -2], [7, 5], [-2, 7], [-2, -2]]"));
+    assert_eq!(made.names(), names);
+    assert_eq!(made.edges(), [(0, 1), (2, 0), (1, 2), (1, 1)]);
+    let none: [(&BigInt, &BigInt); 0] = [];
+    assert_eq!(Graph::of(none), graph("[]"));
+}
 
-    /// Whether the vertices are named `0, 1, ..., n - 1`, in any order.
-    pub fn is_numbered(&self) -> bool {
-        let names: BTreeSet<&BigInt> = self.names.iter().collect();
-        (0..self.names.len()).all(|number| names.contains(&BigInt::from(number)))
-    }
+#[test]
+fn an_empty_edge_list_is_a_graph_with_nothing_in_it() {
+    let read = graph("[]");
+    assert!(read.names().is_empty() && read.edges().is_empty());
+    assert!(read.forest().chords.is_empty());
+    assert!(read.fundamental_cycles().is_empty());
+}
 
-    /// The vertex a name denotes, if an edge names it.
-    pub fn vertex(&self, name: &BigInt) -> Option<usize> {
-        self.names.iter().position(|known| known == name)
-    }
+#[test]
+fn a_vertex_may_be_any_exact_integer() {
+    let read = graph("[[123456789012345678901234567890, 0]]");
+    assert_eq!(
+        read.names()[0].to_string(),
+        "123456789012345678901234567890"
+    );
+}
 
-    pub fn forest(&self) -> Forest {
-        let mut neighbours: Vec<Vec<Link>> = vec![Vec::new(); self.names.len()];
-        for (edge, &(from, to)) in self.edges.iter().enumerate() {
-            neighbours[from].push((to, edge, 1));
-            neighbours[to].push((from, edge, -1));
-        }
-        let mut parent: Vec<Option<Link>> = vec![None; self.names.len()];
-        let mut reached = vec![false; self.names.len()];
-        let mut in_forest = vec![false; self.edges.len()];
-        let mut order = Vec::new();
-        for root in 0..self.names.len() {
-            if reached[root] {
-                continue;
+#[test]
+fn only_a_list_of_pairs_of_exact_integers_is_a_graph() {
+    assert!(unread("null"));
+    assert!(unread("{}"));
+    assert!(unread("[[0, 1, 2]]"));
+    assert!(unread("[[0]]"));
+    assert!(unread("[[]]"));
+    assert!(unread("[0, 1]"));
+    assert!(unread(r#"[["a", "b"]]"#));
+    assert!(unread(r#"[[0, "1"]]"#));
+    assert!(unread("[[0, 1.0]]"));
+    assert!(unread("[[1.0, 0]]"));
+    assert!(unread("[[true, 0]]"));
+    assert!(unread("[[0, 1], [1, null]]"));
+    assert!(unread("[[0, 1], 7]"));
+}
+
+#[test]
+fn a_graph_is_numbered_when_its_names_are_zero_up_to_the_vertex_count() {
+    assert!(graph("[]").is_numbered());
+    assert!(graph("[[0, 0]]").is_numbered());
+    assert!(graph("[[2, 0], [1, 2]]").is_numbered());
+    assert!(!graph("[[0, 2]]").is_numbered());
+    assert!(!graph("[[1, 2]]").is_numbered());
+    assert!(!graph("[[1, 1]]").is_numbered());
+    assert!(!graph("[[0, -1]]").is_numbered());
+    assert!(!graph("[[0, 1], [1, 3]]").is_numbered());
+}
+
+#[test]
+fn the_forest_takes_roots_in_vertex_order_and_neighbours_in_edge_order() {
+    let forest = graph(KITE).forest();
+    assert_eq!(
+        forest.parent,
+        [None, Some((0, 0, 1)), Some((0, 2, -1)), Some((0, 4, -1))]
+    );
+    assert_eq!(forest.chords, [1, 3]);
+    assert_eq!(forest.order, [0, 1, 2, 3]);
+}
+
+#[test]
+fn the_forest_is_breadth_first() {
+    // 0 reaches 1 and 3 first; 2 is then reached from 1, the earlier of the two.
+    let forest = graph("[[0, 1], [1, 2], [2, 3], [3, 0]]").forest();
+    assert_eq!(
+        forest.parent,
+        [None, Some((0, 0, 1)), Some((1, 1, 1)), Some((0, 3, -1))]
+    );
+    assert_eq!(forest.chords, [2]);
+    assert_eq!(forest.order, [0, 1, 3, 2]);
+    // Depth first from 0 would hang 3 under 2 and leave the edge 3 as the chord.
+    let deep = graph("[[0, 1], [1, 2], [2, 3], [0, 3], [3, 4]]").forest();
+    assert_eq!(deep.parent[3], Some((0, 3, 1)));
+    assert_eq!(deep.parent[4], Some((3, 4, 1)));
+    assert_eq!(deep.chords, [2]);
+    assert_eq!(deep.order, [0, 1, 3, 2, 4]);
+}
+
+#[test]
+fn each_component_gets_its_own_root() {
+    let forest = graph("[[0, 1], [2, 3], [3, 2]]").forest();
+    assert_eq!(
+        forest.parent,
+        [None, Some((0, 0, 1)), None, Some((2, 1, 1))]
+    );
+    assert_eq!(forest.chords, [2]);
+    assert_eq!(forest.order, [0, 1, 2, 3]);
+}
+
+#[test]
+fn a_loop_and_a_second_edge_between_two_vertices_are_chords() {
+    let looped = graph("[[0, 0]]");
+    assert_eq!(looped.forest().parent, [None]);
+    assert_eq!(looped.forest().chords, [0]);
+    assert_eq!(looped.fundamental_cycles(), [vec![(0, 1)]]);
+    let doubled = graph("[[0, 1], [0, 1], [1, 0]]");
+    assert_eq!(doubled.forest().chords, [1, 2]);
+    assert_eq!(
+        doubled.fundamental_cycles(),
+        [vec![(1, 1), (0, -1)], vec![(2, 1), (0, 1)]]
+    );
+}
+
+#[test]
+fn a_fundamental_cycle_is_its_chord_then_the_two_forest_paths() {
+    assert_eq!(
+        graph(KITE).fundamental_cycles(),
+        [vec![(1, 1), (2, 1), (0, 1)], vec![(3, 1), (4, 1), (2, -1)]]
+    );
+    assert_eq!(
+        graph("[[0, 1], [1, 2], [2, 3], [3, 0]]").fundamental_cycles(),
+        [vec![(2, 1), (3, 1), (1, 1), (0, 1)]]
+    );
+}
+
+#[test]
+fn a_fundamental_cycle_leaves_out_the_forest_edges_both_paths_share() {
+    // Both ends of the chord 3 hang under vertex 1, so the edge 0 is on neither side.
+    assert_eq!(
+        graph("[[0, 1], [1, 2], [1, 3], [2, 3]]").fundamental_cycles(),
+        [vec![(3, 1), (2, -1), (1, 1)]]
+    );
+}
+
+#[test]
+fn every_fundamental_cycle_closes() {
+    for edges in [
+        KITE,
+        SQUARE,
+        "[[0, 1], [1, 2], [1, 3], [2, 3], [3, 0], [2, 2]]",
+    ] {
+        let read = graph(edges);
+        for cycle in read.fundamental_cycles() {
+            let mut net = vec![0i32; read.names().len()];
+            for (edge, sign) in cycle {
+                let (from, to) = read.edges()[edge];
+                net[to] += i32::from(sign);
+                net[from] -= i32::from(sign);
             }
-            reached[root] = true;
-            let mut queue = VecDeque::from([root]);
-            while let Some(at) = queue.pop_front() {
-                order.push(at);
-                for &(next, edge, sign) in &neighbours[at] {
-                    if !reached[next] {
-                        reached[next] = true;
-                        parent[next] = Some((at, edge, sign));
-                        in_forest[edge] = true;
-                        queue.push_back(next);
-                    }
-                }
-            }
+            assert!(net.iter().all(|&at| at == 0), "{edges}");
         }
-        let chords = (0..self.edges.len())
-            .filter(|&edge| !in_forest[edge])
-            .collect();
-        Forest {
-            parent,
-            chords,
-            order,
-        }
-    }
-
-    /// One cycle per chord, in chord order, as signed edges: the chord forwards, the forest edges
-    /// from its head up to where the two paths to the root meet, each against the way the forest
-    /// climbs it, and the forest edges from its tail up to that point, each the way it climbs.
-    pub fn fundamental_cycles(&self) -> Vec<Vec<Step>> {
-        let forest = self.forest();
-        let to_root = |mut vertex: usize| {
-            let mut path = Vec::new();
-            while let Some((above, edge, sign)) = forest.parent[vertex] {
-                path.push((edge, sign));
-                vertex = above;
-            }
-            path
-        };
-        forest
-            .chords
-            .iter()
-            .map(|&chord| {
-                let (tail, head) = self.edges[chord];
-                let (from_tail, from_head) = (to_root(tail), to_root(head));
-                let shared = |edge: usize, other: &[Step]| other.iter().any(|step| step.0 == edge);
-                let down = from_head
-                    .iter()
-                    .filter(|step| !shared(step.0, &from_tail))
-                    .map(|&(edge, sign)| (edge, -sign));
-                let up = from_tail
-                    .iter()
-                    .filter(|step| !shared(step.0, &from_head))
-                    .copied();
-                [(chord, 1)].into_iter().chain(down).chain(up).collect()
-            })
-            .collect()
-    }
-
-    /// The coboundary of a value on every vertex: on an edge, the value at its head less the
-    /// value at its tail.
-    pub fn coboundary(&self, potential: &[Rational]) -> Vec<Rational> {
-        self.edges
-            .iter()
-            .map(|&(from, to)| at(potential, to) - at(potential, from))
-            .collect()
-    }
-
-    /// The value on every vertex that is zero at each root and matches `values` along the forest.
-    pub fn potential(&self, values: &[Rational]) -> Vec<Rational> {
-        let forest = self.forest();
-        let mut potential = vec![Rational::zero(); self.names.len()];
-        for &vertex in &forest.order {
-            if let Some((above, edge, sign)) = forest.parent[vertex] {
-                potential[vertex] = &potential[above] + signed(values, edge, sign);
-            }
-        }
-        potential
-    }
-
-    /// What is left of `values` once the coboundary of `potential` is taken away.
-    pub fn residual(&self, values: &[Rational], potential: &[Rational]) -> Vec<Rational> {
-        self.coboundary(potential)
-            .into_iter()
-            .enumerate()
-            .map(|(edge, explained)| at(values, edge) - explained)
-            .collect()
-    }
-
-    /// The sum of the sizes of what the forest potential leaves unexplained. It is zero exactly
-    /// when `values` is a coboundary.
-    pub fn defect(&self, values: &[Rational]) -> Rational {
-        self.residual(values, &self.potential(values))
-            .iter()
-            .map(Signed::abs)
-            .sum()
     }
 }
 
-/// The entry at `index`, or zero when the list is shorter.
-fn at(values: &[Rational], index: usize) -> Rational {
-    values.get(index).cloned().unwrap_or_else(Rational::zero)
+#[test]
+fn a_coboundary_is_head_less_tail_on_each_edge() {
+    let read = graph(SQUARE);
+    assert_eq!(
+        read.coboundary(&whole(&[0, 2, 5, 3])),
+        whole(&[2, 3, -2, -3, 5])
+    );
+    // The vertex named 1 is numbered first, so it takes the first value.
+    assert_eq!(
+        graph("[[1, 0]]").coboundary(&[q(1, 2), q(1, 3)]),
+        [q(-1, 6)]
+    );
+    assert_eq!(graph("[[0, 0]]").coboundary(&whole(&[9])), whole(&[0]));
 }
 
-/// The value on an edge as a step takes it: itself forwards, its negative backwards.
-fn signed(values: &[Rational], edge: usize, sign: i8) -> Rational {
-    if sign == 1 {
-        at(values, edge)
-    } else {
-        -at(values, edge)
+#[test]
+fn a_potential_shorter_than_the_vertices_ends_in_zeros() {
+    let read = graph("[[0, 1], [1, 2]]");
+    assert_eq!(read.coboundary(&whole(&[5])), whole(&[-5, 0]));
+    assert_eq!(read.coboundary(&[]), whole(&[0, 0]));
+    assert_eq!(read.coboundary(&whole(&[1, 4])), whole(&[3, -4]));
+}
+
+#[test]
+fn the_forest_potential_is_zero_at_each_root_and_follows_the_forest() {
+    let read = graph(SQUARE);
+    // 1 hangs on edge 0 forwards, 3 on edge 3 backwards, 2 on the diagonal forwards.
+    assert_eq!(
+        read.potential(&whole(&[2, 3, -2, -3, 5])),
+        whole(&[0, 2, 5, 3])
+    );
+    assert_eq!(
+        read.potential(&whole(&[2, 3, -2, -2, 5])),
+        whole(&[0, 2, 5, 2])
+    );
+    // The second component is rooted at the vertex named 3; 2 and then 4 hang forwards under it.
+    let two = graph("[[0, 1], [3, 2], [2, 4]]");
+    assert_eq!(
+        two.potential(&[q(1, 2), q(7, 1), q(-1, 3)]),
+        [q(0, 1), q(1, 2), q(0, 1), q(7, 1), q(20, 3)]
+    );
+}
+
+#[test]
+fn a_potential_follows_a_path_that_runs_deeper_than_one_edge() {
+    // 0 - 1 - 2 - 3 with the middle edge written backwards.
+    let read = graph("[[0, 1], [2, 1], [2, 3]]");
+    assert_eq!(read.potential(&whole(&[4, 1, 10])), whole(&[0, 4, 3, 13]));
+}
+
+#[test]
+fn the_residual_is_what_the_coboundary_of_a_potential_leaves() {
+    let read = graph(SQUARE);
+    let values = whole(&[2, 3, -2, -3, 6]);
+    assert_eq!(
+        read.residual(&values, &whole(&[0, 0, 0, 0])),
+        whole(&[2, 3, -2, -3, 6])
+    );
+    assert_eq!(
+        read.residual(&values, &whole(&[0, 2, 5, 3])),
+        whole(&[0, 0, 0, 0, 1])
+    );
+    assert_eq!(
+        read.residual(&values, &whole(&[1, 0, 0, 0])),
+        whole(&[3, 3, -2, -4, 7])
+    );
+}
+
+#[test]
+fn values_shorter_than_the_edges_end_in_zeros() {
+    let read = graph("[[0, 1], [1, 2]]");
+    assert_eq!(
+        read.residual(&whole(&[7]), &whole(&[0, 1, 3])),
+        whole(&[6, -2])
+    );
+    assert_eq!(read.residual(&[], &whole(&[0, 1, 3])), whole(&[-1, -2]));
+    assert_eq!(read.potential(&whole(&[7])), whole(&[0, 7, 7]));
+    assert_eq!(walk_sum(&[(0, 1), (3, -1)], &whole(&[4])), q(4, 1));
+}
+
+#[test]
+fn the_defect_is_zero_exactly_for_a_coboundary() {
+    let read = graph(SQUARE);
+    assert_eq!(read.defect(&whole(&[2, 3, -2, -3, 5])), q(0, 1));
+    // One unit round the square's own cycle.
+    assert_eq!(read.defect(&whole(&[2, 3, -2, -2, 5])), q(1, 1));
+    // The diagonal off by one: both triangles through it are off.
+    assert_eq!(read.defect(&whole(&[2, 3, -2, -3, 6])), q(2, 1));
+    assert_eq!(read.defect(&whole(&[2, 3, -2, -5, 5])), q(2, 1));
+    assert_eq!(
+        read.defect(&[q(2, 1), q(5, 2), q(-2, 1), q(-3, 1), q(5, 1)]),
+        q(1, 2)
+    );
+    assert_eq!(graph("[[0, 1], [1, 2]]").defect(&whole(&[9, -4])), q(0, 1));
+    assert_eq!(graph("[[0, 0]]").defect(&whole(&[-3])), q(3, 1));
+    assert_eq!(graph("[]").defect(&[]), q(0, 1));
+}
+
+#[test]
+fn a_walk_sum_counts_each_edge_with_its_sign() {
+    let values = [q(3, 1), q(5, 1), q(1, 2)];
+    assert_eq!(walk_sum(&[(0, 1), (1, -1)], &values), q(-2, 1));
+    assert_eq!(walk_sum(&[(2, -1), (2, -1), (0, 1)], &values), q(2, 1));
+    assert_eq!(walk_sum(&[(1, 1)], &values), q(5, 1));
+    assert_eq!(walk_sum(&[], &values), q(0, 1));
+}
+
+#[test]
+fn a_value_is_a_coboundary_exactly_when_every_fundamental_cycle_sums_to_zero() {
+    let read = graph(SQUARE);
+    let cycles = read.fundamental_cycles();
+    assert_eq!(cycles.len(), 2);
+    for values in [
+        whole(&[2, 3, -2, -3, 5]),
+        whole(&[2, 3, -2, -2, 5]),
+        whole(&[2, 3, -2, -3, 6]),
+        whole(&[0, 0, 0, 0, 0]),
+        whole(&[1, 1, 1, 1, 2]),
+    ] {
+        let flat = cycles
+            .iter()
+            .all(|cycle| walk_sum(cycle, &values) == q(0, 1));
+        assert_eq!(flat, read.defect(&values) == q(0, 1), "{values:?}");
     }
-}
-
-/// The sum of `values` along a walk, each edge counted with its sign.
-pub fn walk_sum(walk: &[Step], values: &[Rational]) -> Rational {
-    walk.iter()
-        .map(|&(edge, sign)| signed(values, edge, sign))
-        .sum()
 }

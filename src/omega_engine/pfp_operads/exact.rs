@@ -1,166 +1,231 @@
-//! Exact rational arithmetic and linear algebra for the workflow hosts.
+//! Exact rationals, row reduction, the rank test on a linear system, and polynomial values.
 //!
 //! AuthorityEffect: None.
-//! Contract: urn:pfp-operads:exact:v1
-//!
-//! Every number is a ratio of unbounded integers, so no step rounds and none overflows. A
-//! rational is written on the wire as an integer or as the text `p/q`: an optional minus, digits,
-//! and optionally a slash and a nonzero denominator in digits. A decimal point, an exponent, a
-//! plus sign and spaces are not part of that form.
+//! Contract: urn:pfp-operads:exact-tests:v1
 
 use num_bigint::BigInt;
-use num_rational::BigRational;
-use num_traits::{One, Zero};
+use pfp_operads::datum::Datum;
+use pfp_operads::exact::{
+    classify_linear, polynomial, rank, rational, rationals, rref, show, Rational, Solvability,
+};
 
-use crate::datum::Datum;
-
-pub type Rational = BigRational;
-
-fn digits(text: &str) -> Option<BigInt> {
-    if !text.bytes().all(|byte| byte.is_ascii_digit()) {
-        return None;
-    }
-    text.parse().ok()
+fn q(top: i64, bottom: i64) -> Rational {
+    Rational::new(BigInt::from(top), BigInt::from(bottom))
 }
 
-fn ratio(text: &str) -> Option<Rational> {
-    let (negative, body) = match text.strip_prefix('-') {
-        Some(rest) => (true, rest),
-        None => (false, text),
-    };
-    let (top, bottom) = match body.split_once('/') {
-        Some((top, bottom)) => (digits(top)?, digits(bottom)?),
-        None => (digits(body)?, BigInt::one()),
-    };
-    if bottom.is_zero() {
-        return None;
-    }
-    let value = Rational::new(top, bottom);
-    Some(if negative { -value } else { value })
+fn whole(value: i64) -> Rational {
+    q(value, 1)
 }
 
-/// The rational a value denotes: an integer, or text in the form `p/q`.
-pub fn rational(datum: &Datum) -> Option<Rational> {
-    match datum {
-        Datum::Int(number) => Some(Rational::from_integer(number.clone())),
-        Datum::Text(text) => ratio(text),
-        _ => None,
-    }
+fn row(values: &[i64]) -> Vec<Rational> {
+    values.iter().map(|&value| whole(value)).collect()
 }
 
-/// Every item of a list as a rational, or nothing if the value is not a list of rationals.
-pub fn rationals(datum: &Datum) -> Option<Vec<Rational>> {
-    datum.as_list()?.iter().map(rational).collect()
+fn matrix(rows: &[&[i64]]) -> Vec<Vec<Rational>> {
+    rows.iter().map(|values| row(values)).collect()
 }
 
-/// A rational as the hosts write it: `p/q` in lowest terms, with `q` written even when it is 1.
-pub fn show(value: &Rational) -> String {
-    format!("{}/{}", value.numer(), value.denom())
+fn text(written: &str) -> Option<Rational> {
+    rational(&Datum::text(written))
 }
 
-/// Reduced row echelon form over the rationals, and the column of each pivot. A row shorter than
-/// the widest one is read as ending in zeros.
-pub fn rref(rows: &[Vec<Rational>]) -> (Vec<Vec<Rational>>, Vec<usize>) {
-    let mut matrix = rows.to_vec();
-    let mut pivots = Vec::new();
-    let width = matrix.iter().map(Vec::len).max().unwrap_or(0);
-    for row in &mut matrix {
-        row.resize(width, Rational::zero());
-    }
-    let mut next = 0;
-    for column in 0..width {
-        let Some(pivot) = (next..matrix.len()).find(|&row| !matrix[row][column].is_zero()) else {
-            continue;
-        };
-        matrix.swap(next, pivot);
-        let lead = matrix[next][column].clone();
-        for entry in &mut matrix[next] {
-            *entry = &*entry / &lead;
-        }
-        let pivot_row = matrix[next].clone();
-        for (row, entries) in matrix.iter_mut().enumerate() {
-            if row == next {
-                continue;
-            }
-            let factor = entries[column].clone();
-            for (entry, above) in entries.iter_mut().zip(&pivot_row) {
-                *entry = &*entry - &factor * above;
-            }
-        }
-        pivots.push(column);
-        next += 1;
-    }
-    (matrix, pivots)
+#[test]
+fn an_integer_and_the_form_p_over_q_are_rationals() {
+    assert_eq!(rational(&Datum::from(5i64)), Some(whole(5)));
+    assert_eq!(rational(&Datum::from(-5i64)), Some(whole(-5)));
+    assert_eq!(text("3/4"), Some(q(3, 4)));
+    assert_eq!(text("-3/4"), Some(q(-3, 4)));
+    assert_eq!(text("6/8"), Some(q(3, 4)));
+    assert_eq!(text("7"), Some(whole(7)));
+    assert_eq!(text("-7"), Some(whole(-7)));
+    assert_eq!(text("0/5"), Some(whole(0)));
+    assert_eq!(text("-0"), Some(whole(0)));
+    assert_eq!(text("007/2"), Some(q(7, 2)));
 }
 
-/// The rank of a matrix over the rationals.
-pub fn rank(rows: &[Vec<Rational>]) -> usize {
-    rref(rows).1.len()
+#[test]
+fn a_rational_is_read_at_any_size() {
+    let big = "1000000000000000000000000000000000000001";
+    let read = text(&format!("{big}/3")).expect("a rational");
+    assert_eq!(read.numer(), &big.parse::<BigInt>().expect("digits"));
+    assert_eq!(read.denom(), &BigInt::from(3));
 }
 
-/// Whether `A x = b` has exactly one solution, none, or more than one.
-#[derive(Debug, Clone, PartialEq, Eq)]
-pub enum Solvability {
-    Unique(Vec<Rational>),
-    Inconsistent,
-    Underdetermined,
-}
-
-impl Solvability {
-    /// The name the hosts report.
-    pub fn name(&self) -> &'static str {
-        match self {
-            Solvability::Unique(_) => "unique",
-            Solvability::Inconsistent => "inconsistent",
-            Solvability::Underdetermined => "underdetermined",
-        }
+#[test]
+fn any_other_text_is_not_a_rational() {
+    for written in [
+        "",
+        "-",
+        "/",
+        "/2",
+        "1/",
+        "1/0",
+        "-1/0",
+        "1.5",
+        "1e3",
+        "+1",
+        " 1",
+        "1 ",
+        "1/-2",
+        "--1",
+        "1//2",
+        "1/2/3",
+        "x",
+        "1/x",
+        "x/1",
+        "\u{ff11}",
+        "1/\u{ff12}",
+        "0x10",
+        "1_0",
+    ] {
+        assert_eq!(text(written), None, "{written:?}");
     }
 }
 
-/// The rank test on `A x = b` and what it found.
-#[derive(Debug, Clone, PartialEq, Eq)]
-pub struct LinearStatus {
-    pub solvability: Solvability,
-    pub rank_a: usize,
-    pub rank_ab: usize,
-}
-
-/// Answerability of `A x = b` over the rationals by the Rouche-Capelli rank test: one solution
-/// exactly when `rank(A) = rank([A|b])` and that rank is the number of unknowns.
-///
-/// `a` has one row per entry of `b`, and the first row gives the number of unknowns.
-pub fn classify_linear(a: &[Vec<Rational>], b: &[Rational]) -> LinearStatus {
-    let unknowns = a.first().map_or(0, Vec::len);
-    let augmented: Vec<Vec<Rational>> = a
-        .iter()
-        .zip(b)
-        .map(|(row, right)| row.iter().cloned().chain([right.clone()]).collect())
-        .collect();
-    let rank_a = rank(a);
-    let (reduced, pivots) = rref(&augmented);
-    let rank_ab = pivots.len();
-    let solvability = if rank_a != rank_ab {
-        Solvability::Inconsistent
-    } else if rank_a < unknowns {
-        Solvability::Underdetermined
-    } else {
-        let mut solution = vec![Rational::zero(); unknowns];
-        for (row, &column) in reduced.iter().zip(&pivots) {
-            solution[column] = row[unknowns].clone();
-        }
-        Solvability::Unique(solution)
-    };
-    LinearStatus {
-        solvability,
-        rank_a,
-        rank_ab,
+#[test]
+fn no_other_kind_of_value_is_a_rational() {
+    for value in [
+        Datum::Null,
+        Datum::Bool(true),
+        Datum::Decimal("1.0".to_owned()),
+        Datum::List(vec![Datum::from(1i64)]),
+        Datum::map([("p", Datum::from(1i64))]),
+    ] {
+        assert_eq!(rational(&value), None);
     }
 }
 
-/// The value of the polynomial with these coefficients, constant term first, at `x`.
-pub fn polynomial(coefficients: &[Rational], x: &Rational) -> Rational {
-    coefficients
-        .iter()
-        .rev()
-        .fold(Rational::zero(), |sum, coefficient| sum * x + coefficient)
+#[test]
+fn a_list_is_read_whole_or_not_at_all() {
+    let list = Datum::List(vec![Datum::from(1i64), Datum::text("1/2")]);
+    assert_eq!(rationals(&list), Some(vec![whole(1), q(1, 2)]));
+    assert_eq!(rationals(&Datum::List(Vec::new())), Some(Vec::new()));
+    let broken = Datum::List(vec![Datum::from(1i64), Datum::text("0.5")]);
+    assert_eq!(rationals(&broken), None);
+    assert_eq!(rationals(&Datum::from(1i64)), None);
+    assert_eq!(rationals(&Datum::text("12")), None);
+}
+
+#[test]
+fn a_rational_is_written_in_lowest_terms_with_its_denominator() {
+    assert_eq!(show(&whole(3)), "3/1");
+    assert_eq!(show(&q(-2, 4)), "-1/2");
+    assert_eq!(show(&whole(0)), "0/1");
+}
+
+#[test]
+fn row_reduction_gives_the_reduced_form_and_the_pivot_columns() {
+    let (reduced, pivots) = rref(&matrix(&[&[2, 4, 2], &[1, 3, 0]]));
+    assert_eq!(reduced, matrix(&[&[1, 0, 3], &[0, 1, -1]]));
+    assert_eq!(pivots, vec![0, 1]);
+}
+
+#[test]
+fn row_reduction_swaps_rows_and_skips_a_column_with_no_pivot() {
+    let (reduced, pivots) = rref(&matrix(&[&[0, 0, 2], &[0, 3, 6], &[0, 1, 2]]));
+    assert_eq!(reduced, matrix(&[&[0, 1, 0], &[0, 0, 1], &[0, 0, 0]]));
+    assert_eq!(pivots, vec![1, 2]);
+}
+
+#[test]
+fn row_reduction_clears_the_rows_above_a_pivot_and_leaves_fractions_exact() {
+    let (reduced, pivots) = rref(&matrix(&[&[2, 1], &[4, 5]]));
+    assert_eq!(reduced, matrix(&[&[1, 0], &[0, 1]]));
+    assert_eq!(pivots, vec![0, 1]);
+    let (reduced, pivots) = rref(&matrix(&[&[3, 1, 1], &[6, 2, 5]]));
+    assert_eq!(
+        reduced,
+        vec![vec![whole(1), q(1, 3), whole(0)], row(&[0, 0, 1])]
+    );
+    assert_eq!(pivots, vec![0, 2]);
+}
+
+#[test]
+fn row_reduction_stops_when_every_row_has_a_pivot() {
+    let (reduced, pivots) = rref(&matrix(&[&[1, 2, 3, 4]]));
+    assert_eq!(reduced, matrix(&[&[1, 2, 3, 4]]));
+    assert_eq!(pivots, vec![0]);
+    let (reduced, pivots) = rref(&matrix(&[&[0, 2, 4, 6]]));
+    assert_eq!(reduced, matrix(&[&[0, 1, 2, 3]]));
+    assert_eq!(pivots, vec![1]);
+}
+
+#[test]
+fn an_empty_or_zero_matrix_has_no_pivot() {
+    assert_eq!(rref(&[]), (Vec::new(), Vec::new()));
+    assert_eq!(rank(&[]), 0);
+    let zero = matrix(&[&[0, 0], &[0, 0]]);
+    assert_eq!(rref(&zero), (zero.clone(), Vec::new()));
+    assert_eq!(rank(&zero), 0);
+}
+
+#[test]
+fn a_short_row_is_read_as_ending_in_zeros() {
+    let ragged = vec![row(&[0, 1]), row(&[2, 0, 4]), Vec::new()];
+    let (reduced, pivots) = rref(&ragged);
+    assert_eq!(reduced, matrix(&[&[1, 0, 2], &[0, 1, 0], &[0, 0, 0]]));
+    assert_eq!(pivots, vec![0, 1]);
+    assert_eq!(rank(&[row(&[1]), row(&[1, 1])]), 2);
+    assert_eq!(
+        rref(&[Vec::new(), Vec::new()]),
+        (vec![Vec::new(), Vec::new()], Vec::new())
+    );
+}
+
+#[test]
+fn rank_counts_the_independent_rows() {
+    assert_eq!(rank(&matrix(&[&[1, 2], &[2, 4]])), 1);
+    assert_eq!(rank(&matrix(&[&[1, 2], &[3, 4]])), 2);
+    assert_eq!(rank(&matrix(&[&[1, 0, 0], &[0, 1, 0], &[1, 1, 0]])), 2);
+    assert_eq!(rank(&matrix(&[&[1], &[2], &[3]])), 1);
+    assert_eq!(rank(&[vec![q(1, 2), q(1, 3)], vec![q(3, 2), whole(1)]]), 1);
+}
+
+#[test]
+fn a_system_with_one_solution_is_unique_and_the_solution_is_exact() {
+    let status = classify_linear(&matrix(&[&[1, 1], &[1, -1]]), &row(&[3, 1]));
+    assert_eq!(status.solvability, Solvability::Unique(row(&[2, 1])));
+    assert_eq!((status.rank_a, status.rank_ab), (2, 2));
+    assert_eq!(status.solvability.name(), "unique");
+    let status = classify_linear(&matrix(&[&[2, 0], &[0, 3]]), &row(&[1, 1]));
+    assert_eq!(
+        status.solvability,
+        Solvability::Unique(vec![q(1, 2), q(1, 3)])
+    );
+}
+
+#[test]
+fn more_equations_than_unknowns_can_still_have_one_solution() {
+    let status = classify_linear(&matrix(&[&[0, 1], &[1, 0], &[1, 1]]), &row(&[5, 7, 12]));
+    assert_eq!(status.solvability, Solvability::Unique(row(&[7, 5])));
+    assert_eq!((status.rank_a, status.rank_ab), (2, 2));
+}
+
+#[test]
+fn a_system_whose_ranks_differ_is_inconsistent() {
+    let status = classify_linear(&matrix(&[&[1, 1], &[2, 2]]), &row(&[3, 7]));
+    assert_eq!(status.solvability, Solvability::Inconsistent);
+    assert_eq!((status.rank_a, status.rank_ab), (1, 2));
+    assert_eq!(status.solvability.name(), "inconsistent");
+}
+
+#[test]
+fn a_consistent_system_with_too_little_rank_is_underdetermined() {
+    let status = classify_linear(&matrix(&[&[1, 1], &[2, 2]]), &row(&[3, 6]));
+    assert_eq!(status.solvability, Solvability::Underdetermined);
+    assert_eq!((status.rank_a, status.rank_ab), (1, 1));
+    assert_eq!(status.solvability.name(), "underdetermined");
+    let wide = classify_linear(&matrix(&[&[1, 2, 3]]), &row(&[6]));
+    assert_eq!(wide.solvability, Solvability::Underdetermined);
+    assert_eq!((wide.rank_a, wide.rank_ab), (1, 1));
+}
+
+#[test]
+fn a_polynomial_is_evaluated_exactly_with_the_constant_term_first() {
+    assert_eq!(polynomial(&row(&[1, 0, 2]), &whole(3)), whole(19));
+    assert_eq!(polynomial(&row(&[1, 2]), &whole(5)), whole(11));
+    assert_eq!(polynomial(&row(&[5]), &whole(100)), whole(5));
+    assert_eq!(polynomial(&[], &whole(4)), whole(0));
+    assert_eq!(polynomial(&[q(1, 2), whole(1)], &q(1, 3)), q(5, 6));
+    assert_eq!(polynomial(&row(&[0, 0, 1]), &whole(-4)), whole(16));
 }

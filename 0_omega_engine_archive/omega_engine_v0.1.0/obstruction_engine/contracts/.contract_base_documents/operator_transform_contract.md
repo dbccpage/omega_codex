@@ -1,2 +1,0 @@
-"# Operator Transform Contract (`TransformOp`)\n\n## Core Definition\n\n> A `TransformOp` is a deterministic, stateless, unary endomorphism `S → S` that rearranges or modifies admitted state within the same carrier, without default Φ guarantees, search,
-<truncated 4355 bytes>

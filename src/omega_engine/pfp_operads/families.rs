@@ -1,636 +1,782 @@
-//! Workflow families: the host side of a workflow run, from the task to the verdict.
+//! The family protocol: what the host asks next, what it refuses, and the report of a verdict.
 //!
 //! AuthorityEffect: None.
-//! Contract: urn:pfp-operads:families:v1
-//!
-//! A run is a public task, a sealed part only the host reads, and the model's replies so far.
-//! The host walks the family's steps over them. At each step it writes the prompt itself and
-//! refuses to hand it out if it carries a sealed value (see [`sealed`]). When a step has no reply
-//! yet the walk stops there, and [`next`] returns that step's stage and prompt. When every step
-//! has its reply, [`judge`] returns the verdict with the predicates the host recorded.
-//!
-//! The caller asks the model and brings the reply back; it checks nothing. The walk is a pure
-//! function of the request, so the same request always gives the same answer.
-//!
-//! Verdicts:
-//!
-//! * `HOST_CERTIFIED`: at least one predicate was recorded and every one passed.
-//! * `TYPED_REFUSAL`: the reply refused with a code, and the host's own test gives that code.
-//! * `REFUSED`: a predicate failed, a reply was missing, or a reply could not be read.
-//!
-//! A certified verdict covers the predicates listed with it and nothing else. Whatever a
-//! family's walk returns, a certified verdict or a typed refusal stands only when at least one
-//! predicate was recorded and every one passed; otherwise the host refuses the run.
+//! Contract: urn:pfp-operads:families-tests:v1
 
-pub mod attempts;
-pub mod cochain;
-pub mod domains;
-pub mod duality;
-pub mod fence;
-pub mod immune;
-pub mod immune_port;
-pub mod labelled;
-pub mod layer4;
-pub mod layer5;
-pub mod layer678;
-pub mod monic;
-pub mod pattern;
-pub mod reading;
-pub mod sealed;
-pub mod wf06;
-pub mod wf07;
-pub mod wf08;
-pub mod wf09;
-pub mod wf10;
-pub mod wf11;
-pub mod wf12;
-pub mod wf13;
-pub mod wf14;
-pub mod wf15;
-pub mod wf16;
-pub mod wf17;
-pub mod wf18;
-pub mod wf19;
-pub mod wf20;
-pub mod wf21;
-pub mod wf22;
-pub mod wf23;
-pub mod wf24;
-pub mod wf25;
-pub mod wf26;
-pub mod wf27;
-pub mod wf28;
-pub mod wf29;
-pub mod wf30;
-pub mod wf31;
-pub mod wf32;
-pub mod wf33;
-pub mod wf34;
-pub mod wf35;
-pub mod wf36;
-pub mod wf37;
-pub mod wf38;
-pub mod wf39;
-pub mod wf40;
-pub mod wf41;
-pub mod wf42;
-pub mod wf43;
-pub mod wf44;
-pub mod wf45;
-pub mod wf46;
-pub mod wf47;
-pub mod wf48;
-pub mod wf49;
-pub mod wf51;
-pub mod xor;
-
-use serde::{Deserialize, Serialize};
-use serde_json::value::RawValue;
-use serde_json::Value as Json;
+use pfp_operads::datum::Datum;
+use pfp_operads::families::{
+    certified, judge, judge_in, list, next, next_in, no_reply, refused, require, typed_refusal,
+    Checks, Family, Run, Stop, Verdict, CERTIFIED, CERTIFIED_CODE, FAMILIES, MALFORMED,
+    NO_PREDICATE, NO_REPLY, REFUSED, TYPED_REFUSAL,
+};
+use pfp_operads::host::Outcome;
+use serde_json::{json, Value};
 use sha2::{Digest, Sha256};
 
-use crate::datum::Datum;
-use crate::host::Outcome;
-use crate::Refusal;
+const PROMPT: &str = "WF7 Typed refusal. Solve it.\n{\"A\":[[1,1],[1,-1]],\"b\":[3,1]}";
 
-use sealed::Guard;
-
-pub const CERTIFIED: &str = "HOST_CERTIFIED";
-pub const TYPED_REFUSAL: &str = "TYPED_REFUSAL";
-pub const REFUSED: &str = "REFUSED";
-
-/// The code of a certified verdict when a family names no other.
-pub const CERTIFIED_CODE: &str = "CERTIFIED";
-/// The code when the step that needed a reply got none.
-pub const NO_REPLY: &str = "NO_ADMISSIBLE_REPLY";
-/// The code when a reply could not be read as the family's candidate.
-pub const MALFORMED: &str = "MALFORMED_CANDIDATE";
-/// The code when nothing was recorded, so nothing can be certified.
-pub const NO_PREDICATE: &str = "NO_HOST_PREDICATE";
-
-fn sha256_hex(text: &str) -> String {
+fn sha(text: &str) -> String {
     hex::encode(Sha256::digest(text.as_bytes()))
 }
 
-/// One workflow family: its registry names and its two host functions.
-pub struct Family {
-    pub workflow: &'static str,
-    pub name: &'static str,
-    pub host_check: &'static str,
-    /// Say what is wrong with a task or sealed part the walk cannot read.
-    pub validate: fn(task: &Datum, sealed: &Datum) -> Result<(), String>,
-    /// Walk the steps over the replies so far, to a verdict or to the step that needs a reply.
-    pub walk: fn(run: &mut Run, checks: &mut Checks) -> Result<Verdict, Stop>,
+fn task() -> Value {
+    json!({"statement": "Solve it.", "A": [[1, 1], [1, -1]], "b": [3, 1]})
 }
 
-/// Every family this host checks, in workflow order.
-pub const FAMILIES: &[&Family] = &[
-    &wf06::FAMILY,
-    &wf07::FAMILY,
-    &wf08::FAMILY,
-    &wf09::FAMILY,
-    &wf10::FAMILY,
-    &wf11::FAMILY,
-    &wf12::FAMILY,
-    &wf13::FAMILY,
-    &wf14::FAMILY,
-    &wf15::FAMILY,
-    &wf16::FAMILY,
-    &wf17::FAMILY,
-    &wf18::FAMILY,
-    &wf19::FAMILY,
-    &wf20::FAMILY,
-    &wf21::FAMILY,
-    &wf22::FAMILY,
-    &wf23::FAMILY,
-    &wf24::FAMILY,
-    &wf25::FAMILY,
-    &wf26::FAMILY,
-    &wf27::FAMILY,
-    &wf28::FAMILY,
-    &wf29::FAMILY,
-    &wf30::FAMILY,
-    &wf31::FAMILY,
-    &wf32::FAMILY,
-    &wf33::FAMILY,
-    &wf34::FAMILY,
-    &wf35::FAMILY,
-    &wf36::FAMILY,
-    &wf37::FAMILY,
-    &wf38::FAMILY,
-    &wf39::FAMILY,
-    &wf40::FAMILY,
-    &wf41::FAMILY,
-    &wf42::FAMILY,
-    &wf43::FAMILY,
-    &wf44::FAMILY,
-    &wf45::FAMILY,
-    &wf46::FAMILY,
-    &wf47::FAMILY,
-    &wf48::FAMILY,
-    &wf49::FAMILY,
-    &wf51::FAMILY,
-];
-
-/// A question the host wants put to the model.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize)]
-pub struct Ask {
-    pub stage: String,
-    pub prompt: String,
-    pub prompt_sha256: String,
+fn request(replies: Value) -> String {
+    json!({"workflow": "WF7", "task": task(), "replies": replies}).to_string()
 }
 
-/// A step that already has its reply.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize)]
-pub struct Asked {
-    pub stage: String,
-    pub prompt_sha256: String,
-}
-
-/// Why a walk stopped before a verdict.
-#[derive(Debug, Clone, PartialEq, Eq)]
-pub enum Stop {
-    /// This step has no reply yet.
-    Ask(Ask),
-    /// A reply could not be read as a candidate. The text says why.
-    Malformed(String),
-    /// The run itself is refused.
-    Refuse(Refusal),
-}
-
-/// `Stop::Malformed` unless the condition holds.
-pub fn require(condition: bool, reason: &str) -> Result<(), Stop> {
-    if condition {
-        Ok(())
-    } else {
-        Err(Stop::Malformed(reason.to_owned()))
+fn passed(outcome: Outcome) -> Value {
+    match outcome {
+        Outcome::Pass { result } => result,
+        other => panic!("expected PASS, got {other:?}"),
     }
 }
 
-/// One run as a family's walk sees it.
-pub struct Run<'a> {
-    pub family: &'a Family,
-    pub task: &'a Datum,
-    pub sealed: &'a Datum,
-    replies: &'a [Option<Datum>],
-    asked: Vec<Asked>,
-    guard: Guard,
+fn failed(outcome: Outcome) -> Value {
+    match outcome {
+        Outcome::Fail { result } => result,
+        other => panic!("expected FAIL, got {other:?}"),
+    }
 }
 
-impl<'a> Run<'a> {
-    /// The family's default prompt for the run's task.
-    pub fn prompt(&self) -> String {
-        self.prompt_for(self.task)
+fn refusal(outcome: Outcome) -> (&'static str, String) {
+    match outcome {
+        Outcome::Refused { refusal } => (refusal.code, refusal.message),
+        other => panic!("expected REFUSED, got {other:?}"),
     }
+}
 
-    /// The family's default prompt for a task or a part of one: the family's id and name, the
-    /// statement, then the rest as canonical JSON.
-    pub fn prompt_for(&self, task: &Datum) -> String {
-        let statement = match task.get("statement") {
-            Some(Datum::Text(text)) => text.clone(),
-            Some(other) => other.canonical(),
-            None => String::new(),
-        };
-        let rest = match task {
-            Datum::Map(map) => Datum::Map(
-                map.iter()
-                    .filter(|(key, _)| key.as_str() != "statement")
-                    .map(|(key, value)| (key.clone(), value.clone()))
-                    .collect(),
-            ),
-            other => other.clone(),
-        };
-        format!(
-            "{} {}. {}\n{}",
-            self.family.workflow,
-            self.family.name,
-            statement,
-            rest.canonical()
+#[test]
+fn the_host_lists_its_families_in_workflow_order() {
+    assert_eq!(
+        passed(list()),
+        json!({"families": [
+            {"workflow": "WF6", "name": "Dialect sweep",
+             "host_check": "dialect_query_preservation_sweep"},
+            {"workflow": "WF7", "name": "Typed refusal", "host_check": "typed_refusal_rank_test"},
+            {"workflow": "WF8", "name": "Staged sealed packets",
+             "host_check": "stage_seal_chain_recompute"},
+            {"workflow": "WF9", "name": "Bounded check-and-repair",
+             "host_check": "xor_cycle_minimal_repair"},
+            {"workflow": "WF10", "name": "Local-to-global obstruction certificate",
+             "host_check": "cochain_gluing_or_cycle_obstruction"},
+            {"workflow": "WF11", "name": "Dual-certificate synthesis",
+             "host_check": "lp_dual_and_farkas_certificate"},
+            {"workflow": "WF12", "name": "Mechanism-control arms",
+             "host_check": "integer_rank_difference_certificate"},
+            {"workflow": "WF13", "name": "Exact-domain capsule battery",
+             "host_check": "per_domain_registered_checker"},
+            {"workflow": "WF14", "name": "Immune failure classification",
+             "host_check": "thymus_two_signal_admission"},
+            {"workflow": "WF15", "name": "Adversary tribunal",
+             "host_check": "kripke_box_witness_check"},
+            {"workflow": "WF16", "name": "Substrate crosswalk",
+             "host_check": "incidence_rank_crosswalk"},
+            {"workflow": "WF17", "name": "Witnessed-difference programme",
+             "host_check": "hml_separator_bisimulation_check"},
+            {"workflow": "WF18", "name": "Dossier replay campaign",
+             "host_check": "dossier_replay_reproduces_grades"},
+            {"workflow": "WF19", "name": "Failure-derived rule transfer",
+             "host_check": "held_out_transfer_gain"},
+            {"workflow": "WF20", "name": "Derivation loop with lift grants",
+             "host_check": "structural_lift_grant_loop"},
+            {"workflow": "WF21", "name": "Structural prompt rewriting",
+             "host_check": "fenced_rewrite_exact_judge"},
+            {"workflow": "WF22", "name": "Certified cost ladder",
+             "host_check": "cost_ladder_refusal_escalation"},
+            {"workflow": "WF23", "name": "Judge-packet custody audit",
+             "host_check": "judge_packet_custody_audit"},
+            {"workflow": "WF24", "name": "Pinned-token operational scratchpad",
+             "host_check": "dual_holonomy_checkers"},
+            {"workflow": "WF25", "name": "Hierarchical decimation",
+             "host_check": "cycle_residual_preserving_decimation"},
+            {"workflow": "WF26", "name": "Multi-round antibody dialogue",
+             "host_check": "epitope_antibody_exact_oracle"},
+            {"workflow": "WF27", "name": "Hinted retraction with a stationary-loop detector",
+             "host_check": "xor_residual_gate_stationary_loop"},
+            {"workflow": "WF28", "name": "Eight-role audit dialogue",
+             "host_check": "strict_l1_defect_descent"},
+            {"workflow": "WF29", "name": "Checker synthesis scored by mutation kill rate",
+             "host_check": "mutation_kill_rate_with_valid_panel"},
+            {"workflow": "WF30", "name": "Constraint-forcing anti-recitation",
+             "host_check": "comparator_network_zero_one_principle"},
+            {"workflow": "WF31", "name": "Multi-agent tournament with held-out cross-validation",
+             "host_check": "exact_held_out_referee"},
+            {"workflow": "WF32", "name": "Claim-scoped receipt",
+             "host_check": "per_claim_independent_checkers"},
+            {"workflow": "WF33", "name": "Recursive re-entry with shared fuel",
+             "host_check": "shared_fuel_parent_bound_reentry"},
+            {"workflow": "WF34", "name": "Future-faithful compression and bounded context",
+             "host_check": "continuation_verdict_equality"},
+            {"workflow": "WF35", "name": "Proposal-channel comparison",
+             "host_check": "channel_blind_fixed_oracle"},
+            {"workflow": "WF36", "name": "Guarded staged slot materialisation",
+             "host_check": "exact_cochain_check"},
+            {"workflow": "WF37", "name": "Evidence-bound harness evolution",
+             "host_check": "taint_pareto_sign_test_confirmation"},
+            {"workflow": "WF38", "name": "Diagnostic-trace proposal selection",
+             "host_check": "host_recomputed_defect_ranking"},
+            {"workflow": "WF39", "name": "Authority firewall gate",
+             "host_check": "authority_guard_vector"},
+            {"workflow": "WF40", "name": "Restart boundary after exhausted repair",
+             "host_check": "cochain_trichotomy_boundary"},
+            {"workflow": "WF41", "name": "Detector adequacy and two-signal admission",
+             "host_check": "detector_calibration_completeness"},
+            {"workflow": "WF42", "name": "Reasoning-trace validation",
+             "host_check": "rational_lp_primal_dual_check"},
+            {"workflow": "WF43", "name": "Gate-honesty and answer-free leak audit",
+             "host_check": "answer_free_probe_replay"},
+            {"workflow": "WF44", "name": "Exact certificate presets",
+             "host_check": "exact_certificate_presets"},
+            {"workflow": "WF45", "name": "Finite terminal selector and plenitude test",
+             "host_check": "finite_survivor_set_verifier"},
+            {"workflow": "WF46", "name": "Boundary sufficiency and gluing diagnostic",
+             "host_check": "glued_trace_global_evaluator"},
+            {"workflow": "WF47", "name": "Resumable bounded frontier search",
+             "host_check": "sign_gauge_checkpoint_chain"},
+            {"workflow": "WF48", "name": "Commit-reveal with a hostile mutation gate",
+             "host_check": "dual_checker_mutation_suite"},
+            {"workflow": "WF49", "name": "Query-preservation stage and mode campaign",
+             "host_check": "decoded_query_equality_seal_chain"},
+            {"workflow": "WF51", "name": "Exclusion hypotheses with cheapest falsifiers",
+             "host_check": "exact_falsifier_and_open_branch_check"},
+        ]})
+    );
+    assert_eq!(FAMILIES.len(), 45);
+}
+
+#[test]
+fn a_run_with_no_reply_is_told_what_to_ask() {
+    assert_eq!(
+        passed(next(&request(json!([])))),
+        json!({
+            "workflow": "WF7",
+            "ask": {"stage": "solve", "prompt": PROMPT, "prompt_sha256": sha(PROMPT)},
+            "asked": [],
+        })
+    );
+}
+
+#[test]
+fn a_run_with_every_reply_has_nothing_left_to_ask() {
+    assert_eq!(
+        passed(next(&request(json!([{"content": {"answer": [2, 1]}}])))),
+        json!({
+            "workflow": "WF7",
+            "ask": null,
+            "asked": [{"stage": "solve", "prompt_sha256": sha(PROMPT)}],
+        })
+    );
+    assert_eq!(passed(next(&request(json!([null]))))["ask"], Value::Null);
+}
+
+#[test]
+fn a_certified_run_reports_its_predicates_and_passes() {
+    let witness = r#"{"n":2,"rank_A":2,"rank_Ab":2,"status":"unique"}"#;
+    assert_eq!(
+        passed(judge(&request(json!([{"content": {"answer": [2, 1]}}])))),
+        json!({
+            "workflow": "WF7",
+            "verdict": "HOST_CERTIFIED",
+            "code": "CERTIFIED",
+            "detail": {"witness": {"n": 2, "rank_A": 2, "rank_Ab": 2, "status": "unique"}},
+            "predicates": [{
+                "name": "answer_equals_unique_solution",
+                "passed": true,
+                "evidence_sha256": sha(witness),
+            }],
+            "every_predicate_passed": true,
+            "uncertified_obligations": [],
+            "asked": [{"stage": "solve", "prompt_sha256": sha(PROMPT)}],
+        })
+    );
+}
+
+#[test]
+fn a_typed_refusal_passes_and_a_refused_verdict_fails() {
+    let singular = json!({"workflow": "WF7", "task": {"A": [[1, 1], [2, 2]], "b": [3, 7]},
+        "replies": [{"content": {"refusal": "UNRESOLVED_INCONSISTENT"}}]});
+    let report = passed(judge(&singular.to_string()));
+    assert_eq!(report["verdict"], TYPED_REFUSAL);
+    assert_eq!(report["every_predicate_passed"], true);
+    let wrong = failed(judge(&request(json!([{"content": {"answer": [1, 2]}}]))));
+    assert_eq!(wrong["verdict"], REFUSED);
+    assert_eq!(wrong["code"], "ANSWER_EQUALS_UNIQUE_SOLUTION");
+    assert_eq!(wrong["every_predicate_passed"], false);
+    assert_eq!(
+        wrong["detail"]["failed"],
+        json!(["answer_equals_unique_solution"])
+    );
+    assert_eq!(wrong["predicates"][0]["passed"], false);
+}
+
+#[test]
+fn a_missing_reply_is_a_refused_verdict_with_no_predicate() {
+    let report = failed(judge(&request(json!([null]))));
+    assert_eq!(report["verdict"], REFUSED);
+    assert_eq!(report["code"], NO_REPLY);
+    assert_eq!(report["detail"], json!({}));
+    assert_eq!(report["predicates"], json!([]));
+    assert_eq!(report["every_predicate_passed"], false);
+    assert_eq!(report["asked"][0]["stage"], "solve");
+}
+
+#[test]
+fn a_reply_that_cannot_be_read_is_a_malformed_candidate() {
+    for content in [json!(null), json!([1]), json!("x"), json!({"answer": "ab"})] {
+        let report = failed(judge(&request(json!([{ "content": content }]))));
+        assert_eq!(report["verdict"], REFUSED);
+        assert_eq!(report["code"], MALFORMED);
+        assert_eq!(report["predicates"], json!([]));
+    }
+    let report = failed(judge(&request(json!([{"content": 5}]))));
+    assert_eq!(
+        report["detail"],
+        json!({"reason": "the reply must be an object"})
+    );
+}
+
+#[test]
+fn a_verdict_is_refused_while_a_step_waits_for_its_reply() {
+    assert_eq!(
+        refusal(judge(&request(json!([])))),
+        (
+            "REPLIES_INCOMPLETE",
+            "stage solve has no reply yet".to_owned()
         )
-    }
-
-    /// The reply to this step, or nothing if the model gave none. Stops the walk when the step
-    /// has not been put to the model yet, and refuses the run when the prompt carries a sealed
-    /// value.
-    pub fn ask(&mut self, stage: &str, prompt: String) -> Result<Option<&'a Datum>, Stop> {
-        if self.guard.leaks(&prompt) {
-            return Err(Stop::Refuse(Refusal::new(
-                "SEALED_LEAK",
-                format!("the prompt of stage {stage} contains a sealed value"),
-            )));
-        }
-        let prompt_sha256 = sha256_hex(&prompt);
-        let stage = stage.to_owned();
-        match self.replies.get(self.asked.len()) {
-            Some(reply) => {
-                self.asked.push(Asked {
-                    stage,
-                    prompt_sha256,
-                });
-                Ok(reply.as_ref())
-            }
-            None => Err(Stop::Ask(Ask {
-                stage,
-                prompt,
-                prompt_sha256,
-            })),
-        }
-    }
+    );
 }
 
-/// One fact the host checked, with the digest of what it looked at.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize)]
-pub struct Predicate {
-    pub name: String,
-    pub passed: bool,
-    pub evidence_sha256: String,
+#[test]
+fn more_replies_than_steps_are_refused() {
+    let extra = request(json!([{"content": {"answer": [2, 1]}}, null]));
+    let expected = (
+        "BAD_REQUEST",
+        "the run ends after 1 replies and 2 were sent".to_owned(),
+    );
+    assert_eq!(refusal(judge(&extra)), expected);
+    assert_eq!(refusal(next(&extra)), expected);
 }
 
-/// The predicates of one run, in the order the host recorded them.
-#[derive(Debug, Default)]
-pub struct Checks {
-    rows: Vec<Predicate>,
-}
-
-impl Checks {
-    /// Record one predicate and return whether it passed. A name is written once: a second
-    /// record under the same name is kept as a failed predicate, so the run cannot certify.
-    pub fn record(&mut self, name: &str, passed: bool, evidence: &Datum) -> bool {
-        let repeated = self.rows.iter().any(|row| row.name == name);
-        let passed = passed && !repeated;
-        self.rows.push(Predicate {
-            name: if repeated {
-                format!("repeated:{name}")
-            } else {
-                name.to_owned()
-            },
-            passed,
-            evidence_sha256: sha256_hex(&evidence.canonical()),
-        });
-        passed
-    }
-
-    fn failed(&self) -> Vec<&str> {
-        self.rows
-            .iter()
-            .filter(|row| !row.passed)
-            .map(|row| row.name.as_str())
-            .collect()
-    }
-
-    /// True when at least one predicate was recorded and every one passed.
-    pub fn certified(&self) -> bool {
-        !self.rows.is_empty() && self.failed().is_empty()
-    }
-
-    /// Certified under `code` when every recorded predicate passed. Otherwise refused under the
-    /// first failed predicate's name in capitals, with the failed names added to the detail.
-    pub fn judge(&self, code: &str, detail: Datum) -> Verdict {
-        if self.certified() {
-            return certified(code, detail);
-        }
-        let failed = self.failed();
-        let code = failed
-            .first()
-            .map_or_else(|| NO_PREDICATE.to_owned(), |name| name.to_uppercase());
-        let mut entries = match detail {
-            Datum::Map(map) => map,
-            _ => Default::default(),
-        };
-        entries.insert("failed".to_owned(), Datum::from(failed));
-        refused(&code, Datum::Map(entries))
+#[test]
+fn a_reply_is_null_or_an_object_with_the_one_key_content() {
+    let message = "a reply is null or an object with the one key content".to_owned();
+    for reply in [
+        json!(5),
+        json!([]),
+        json!({}),
+        json!({"contents": 1}),
+        json!({"content": 1, "more": 2}),
+        json!({"a": 1, "b": 2}),
+    ] {
+        assert_eq!(
+            refusal(judge(&request(json!([reply])))),
+            ("BAD_REQUEST", message.clone())
+        );
     }
 }
 
-/// What a walk concludes.
-#[derive(Debug, Clone, PartialEq, Eq)]
-pub struct Verdict {
-    pub verdict: &'static str,
-    pub code: String,
-    pub detail: Datum,
-    /// What the reply asserts that no predicate of the host covers.
-    pub obligations: Vec<String>,
+#[test]
+fn a_request_that_is_not_the_request_shape_is_refused() {
+    assert_eq!(refusal(next("{")).0, "BAD_REQUEST");
+    assert_eq!(refusal(next("[]")).0, "BAD_REQUEST");
+    let unknown = json!({"workflow": "WF7", "task": task(), "extra": 1}).to_string();
+    let (code, message) = refusal(next(&unknown));
+    assert_eq!(code, "BAD_REQUEST");
+    assert!(message.contains("unknown field `extra`"), "{message}");
+    let no_task = json!({"workflow": "WF7"}).to_string();
+    assert!(refusal(judge(&no_task)).1.contains("missing field `task`"));
+    let twice = r#"{"workflow":"WF7","task":{"A":[[1]],"A":[[1]],"b":[1]}}"#;
+    assert_eq!(
+        refusal(next(twice)),
+        (
+            "BAD_JSON",
+            "the key A appears twice in one object".to_owned()
+        )
+    );
 }
 
-impl Verdict {
-    /// This verdict with the open obligations named.
-    pub fn owing(mut self, obligations: Vec<String>) -> Self {
-        self.obligations = obligations;
-        self
-    }
+#[test]
+fn a_family_this_host_does_not_check_is_refused_by_name() {
+    let request = json!({"workflow": "WF99", "task": task()}).to_string();
+    assert_eq!(
+        refusal(next(&request)),
+        (
+            "UNKNOWN_WORKFLOW",
+            "this host checks no family named WF99".to_owned()
+        )
+    );
+    assert_eq!(refusal(judge(&request)).0, "UNKNOWN_WORKFLOW");
 }
 
-pub fn certified(code: &str, detail: Datum) -> Verdict {
-    Verdict {
-        verdict: CERTIFIED,
-        code: code.to_owned(),
-        detail,
-        obligations: Vec::new(),
-    }
+#[test]
+fn a_task_or_sealed_part_of_the_wrong_kind_is_refused() {
+    let list_task = json!({"workflow": "WF7", "task": [1]}).to_string();
+    assert_eq!(
+        refusal(next(&list_task)),
+        ("BAD_TASK", "the task must be an object".to_owned())
+    );
+    let list_sealed = json!({"workflow": "WF7", "task": task(), "sealed": [1]}).to_string();
+    assert_eq!(
+        refusal(next(&list_sealed)),
+        ("BAD_REQUEST", "sealed must be an object".to_owned())
+    );
+    let empty_sealed = json!({"workflow": "WF7", "task": task(), "sealed": {}}).to_string();
+    assert_eq!(passed(next(&empty_sealed))["ask"]["stage"], "solve");
 }
 
-pub fn typed_refusal(code: &str, detail: Datum) -> Verdict {
-    Verdict {
-        verdict: TYPED_REFUSAL,
-        code: code.to_owned(),
-        detail,
-        obligations: Vec::new(),
-    }
+#[test]
+fn a_task_the_family_cannot_read_is_refused_with_the_family_s_reason() {
+    let request = json!({"workflow": "WF7", "task": {"A": [], "b": []}}).to_string();
+    let expected = ("BAD_TASK", "A must be a nonempty list of rows".to_owned());
+    assert_eq!(refusal(next(&request)), expected);
+    assert_eq!(refusal(judge(&request)), expected);
 }
 
-pub fn refused(code: &str, detail: Datum) -> Verdict {
-    Verdict {
-        verdict: REFUSED,
-        code: code.to_owned(),
-        detail,
-        obligations: Vec::new(),
-    }
-}
-
-/// The verdict of a step whose reply never came.
-pub fn no_reply() -> Verdict {
-    refused(NO_REPLY, Datum::map([]))
-}
-
-#[derive(Deserialize)]
-#[serde(deny_unknown_fields)]
-struct Request<'a> {
-    workflow: String,
-    #[serde(borrow)]
-    task: &'a RawValue,
-    #[serde(borrow, default)]
-    sealed: Option<&'a RawValue>,
-    #[serde(borrow, default)]
-    replies: Vec<&'a RawValue>,
-}
-
-/// What the host says about a run that is waiting for a reply or has all of them.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize)]
-pub struct Turn {
-    pub workflow: &'static str,
-    /// The step to put to the model, or nothing when every step has its reply.
-    pub ask: Option<Ask>,
-    /// The steps that already have a reply.
-    pub asked: Vec<Asked>,
-}
-
-/// The verdict of a finished run and everything the host recorded on the way.
-#[derive(Debug, Clone, PartialEq, Serialize)]
-pub struct Report {
-    pub workflow: &'static str,
-    pub verdict: &'static str,
-    pub code: String,
-    pub detail: Json,
-    pub predicates: Vec<Predicate>,
-    /// True when at least one predicate was recorded and none failed. The verdict can still be
-    /// refused, for example when the reply a later step needed never came.
-    pub every_predicate_passed: bool,
-    /// What the reply asserts that no predicate covers. A certified verdict that lists any is
-    /// certified for its predicates only.
-    pub uncertified_obligations: Vec<String>,
-    pub asked: Vec<Asked>,
-}
-
-/// One registry row, for a caller that lists what this host checks.
-#[derive(Debug, Clone, PartialEq, Eq, Serialize)]
-pub struct Listed {
-    pub workflow: &'static str,
-    pub name: &'static str,
-    pub host_check: &'static str,
-}
-
-enum End {
-    Ask(Ask),
-    Verdict(Verdict),
-}
-
-struct Walked {
-    family: &'static Family,
-    asked: Vec<Asked>,
-    checks: Checks,
-    end: End,
-}
-
-fn bad_request(message: impl Into<String>) -> Refusal {
-    Refusal::new("BAD_REQUEST", message)
-}
-
-/// A reply as the caller sends it: `null` when the model gave none, else `{"content": ...}`.
-fn reply(raw: &RawValue) -> Result<Option<Datum>, Refusal> {
-    match Datum::parse(raw.get())? {
-        Datum::Null => Ok(None),
-        Datum::Map(mut map) if map.len() == 1 => map
-            .remove("content")
-            .map(Some)
-            .ok_or_else(|| bad_request("a reply is null or an object with the one key content")),
-        _ => Err(bad_request(
-            "a reply is null or an object with the one key content",
-        )),
-    }
-}
-
-fn family(registry: &[&'static Family], workflow: &str) -> Result<&'static Family, Refusal> {
-    registry
-        .iter()
-        .copied()
-        .find(|family| family.workflow == workflow)
-        .ok_or_else(|| {
-            Refusal::new(
-                "UNKNOWN_WORKFLOW",
-                format!("this host checks no family named {workflow}"),
-            )
+#[test]
+fn a_prompt_that_carries_a_sealed_value_is_never_handed_out() {
+    let leaky = |replies: Value| {
+        json!({
+            "workflow": "WF7",
+            "task": {"statement": "secret 98765", "A": [[1]], "b": [1]},
+            "sealed": {"expected": 98765},
+            "replies": replies,
         })
+        .to_string()
+    };
+    let expected = (
+        "SEALED_LEAK",
+        "the prompt of stage solve contains a sealed value".to_owned(),
+    );
+    assert_eq!(refusal(next(&leaky(json!([])))), expected);
+    assert_eq!(
+        refusal(judge(&leaky(json!([{"content": {"answer": [1]}}])))),
+        expected
+    );
 }
 
-/// The verdict a walk's conclusion stands as. A verdict that is not a refusal needs at least one
-/// recorded predicate and no failed one; without that it becomes the refusal [`Checks::judge`]
-/// gives, with the walk's code and detail kept beside the failed names.
-fn settle(verdict: Verdict, checks: &Checks) -> Verdict {
-    if verdict.verdict == REFUSED || checks.certified() {
-        return verdict;
-    }
-    let claimed = Datum::map([
-        ("claimed_verdict", Datum::from(verdict.verdict)),
-        ("claimed_code", Datum::text(verdict.code)),
-        ("claimed_detail", verdict.detail),
-    ]);
-    checks
-        .judge(CERTIFIED_CODE, claimed)
-        .owing(verdict.obligations)
+#[test]
+fn a_sealed_value_that_is_not_in_the_prompt_changes_nothing() {
+    let request = json!({"workflow": "WF7", "task": task(), "sealed": {"expected": 98765},
+        "replies": [{"content": {"answer": [2, 1]}}]});
+    assert_eq!(passed(judge(&request.to_string()))["verdict"], CERTIFIED);
 }
 
-fn walk(registry: &[&'static Family], text: &str) -> Result<Walked, Refusal> {
-    let request: Request =
-        serde_json::from_str(text).map_err(|error| bad_request(error.to_string()))?;
-    let family = family(registry, &request.workflow)?;
-    let task = Datum::parse(request.task.get())?;
-    let sealed = match request.sealed {
-        Some(raw) => Datum::parse(raw.get())?,
-        None => Datum::map([]),
+#[test]
+fn the_default_prompt_is_the_family_the_statement_and_the_rest_of_the_task() {
+    let prompt = |task: Value| {
+        passed(next(&json!({"workflow": "WF7", "task": task}).to_string()))["ask"]["prompt"]
+            .as_str()
+            .expect("a prompt")
+            .to_owned()
     };
-    if !sealed.is_map() {
-        return Err(bad_request("sealed must be an object"));
-    }
-    let replies: Vec<Option<Datum>> = request
-        .replies
-        .iter()
-        .map(|raw| reply(raw))
-        .collect::<Result<_, _>>()?;
-    if !task.is_map() {
-        return Err(Refusal::new("BAD_TASK", "the task must be an object"));
-    }
-    (family.validate)(&task, &sealed).map_err(|reason| Refusal::new("BAD_TASK", reason))?;
-    let mut run = Run {
-        family,
-        task: &task,
-        sealed: &sealed,
-        replies: &replies,
-        asked: Vec::new(),
-        guard: Guard::new(&sealed),
-    };
+    assert_eq!(
+        prompt(json!({"b": [1], "A": [[2]]})),
+        "WF7 Typed refusal. \n{\"A\":[[2]],\"b\":[1]}"
+    );
+    assert_eq!(
+        prompt(json!({"b": [1], "statement": 7, "A": [[2]], "note": "n"})),
+        "WF7 Typed refusal. 7\n{\"A\":[[2]],\"b\":[1],\"note\":\"n\"}"
+    );
+    assert_eq!(
+        prompt(json!({"b": [1], "statement": "line\n\"two\"", "A": [[2]]})),
+        "WF7 Typed refusal. line\n\"two\"\n{\"A\":[[2]],\"b\":[1]}"
+    );
+}
+
+#[test]
+fn a_predicate_is_recorded_once_under_its_name() {
     let mut checks = Checks::default();
-    let end = match (family.walk)(&mut run, &mut checks) {
-        Ok(verdict) => End::Verdict(settle(verdict, &checks)),
-        Err(Stop::Ask(ask)) => End::Ask(ask),
-        Err(Stop::Malformed(reason)) => End::Verdict(refused(
-            MALFORMED,
-            Datum::map([("reason", Datum::text(reason))]),
-        )),
-        Err(Stop::Refuse(refusal)) => return Err(refusal),
+    assert!(!checks.certified());
+    assert!(checks.record("first", true, &Datum::from(1usize)));
+    assert!(checks.certified());
+    assert!(!checks.record("second", false, &Datum::Null));
+    assert!(!checks.certified());
+    let verdict = checks.judge(CERTIFIED_CODE, Datum::map([("kept", Datum::Bool(true))]));
+    assert_eq!(verdict.verdict, REFUSED);
+    assert_eq!(verdict.code, "SECOND");
+    assert_eq!(
+        verdict.detail.canonical(),
+        r#"{"failed":["second"],"kept":true}"#
+    );
+}
+
+#[test]
+fn a_name_recorded_twice_is_kept_as_a_failed_predicate() {
+    let mut checks = Checks::default();
+    assert!(checks.record("same", true, &Datum::Null));
+    assert!(!checks.record("same", true, &Datum::Null));
+    assert!(!checks.certified());
+    let verdict = checks.judge("OK", Datum::map([]));
+    assert_eq!(verdict.code, "REPEATED:SAME");
+    assert_eq!(
+        verdict.detail.canonical(),
+        r#"{"failed":["repeated:same"]}"#
+    );
+}
+
+#[test]
+fn the_first_failed_predicate_names_the_refusal() {
+    let mut checks = Checks::default();
+    checks.record("good", true, &Datum::Null);
+    checks.record("bad_one", false, &Datum::Null);
+    checks.record("bad_two", false, &Datum::Null);
+    let verdict = checks.judge("OK", Datum::text("not a map"));
+    assert_eq!(verdict.code, "BAD_ONE");
+    assert_eq!(
+        verdict.detail.canonical(),
+        r#"{"failed":["bad_one","bad_two"]}"#
+    );
+}
+
+#[test]
+fn nothing_recorded_certifies_nothing() {
+    let verdict = Checks::default().judge("OK", Datum::map([]));
+    assert_eq!(verdict.verdict, REFUSED);
+    assert_eq!(verdict.code, NO_PREDICATE);
+    assert_eq!(verdict.detail.canonical(), r#"{"failed":[]}"#);
+}
+
+#[test]
+fn every_predicate_passing_certifies_under_the_family_s_code() {
+    let mut checks = Checks::default();
+    checks.record("a", true, &Datum::Null);
+    checks.record("b", true, &Datum::Null);
+    let detail = Datum::map([("n", Datum::from(2usize))]);
+    assert_eq!(
+        checks.judge("DONE", detail.clone()),
+        certified("DONE", detail)
+    );
+}
+
+#[test]
+fn the_verdict_builders_set_the_kind_and_keep_the_code_and_detail() {
+    let detail = Datum::map([("k", Datum::from(1usize))]);
+    let built = certified("A", detail.clone());
+    assert_eq!(
+        (built.verdict, built.code.as_str(), &built.detail),
+        (CERTIFIED, "A", &detail)
+    );
+    let built = typed_refusal("B", detail.clone());
+    assert_eq!(
+        (built.verdict, built.code.as_str(), &built.detail),
+        (TYPED_REFUSAL, "B", &detail)
+    );
+    let built = refused("C", detail.clone());
+    assert_eq!(
+        (built.verdict, built.code.as_str(), &built.detail),
+        (REFUSED, "C", &detail)
+    );
+    assert_eq!(no_reply(), refused(NO_REPLY, Datum::map([])));
+    assert_eq!(
+        (CERTIFIED, TYPED_REFUSAL, REFUSED),
+        ("HOST_CERTIFIED", "TYPED_REFUSAL", "REFUSED")
+    );
+    assert_eq!(
+        (CERTIFIED_CODE, NO_REPLY, MALFORMED, NO_PREDICATE),
+        (
+            "CERTIFIED",
+            "NO_ADMISSIBLE_REPLY",
+            "MALFORMED_CANDIDATE",
+            "NO_HOST_PREDICATE"
+        )
+    );
+}
+
+#[test]
+fn require_stops_the_walk_with_its_reason_only_when_the_condition_fails() {
+    assert_eq!(require(true, "unused"), Ok(()));
+    assert_eq!(
+        require(false, "why"),
+        Err(Stop::Malformed("why".to_owned()))
+    );
+}
+
+fn cli(args: &[&str]) -> (Option<i32>, Value) {
+    let output = std::process::Command::new(env!("CARGO_BIN_EXE_pfp_operad"))
+        .args(args)
+        .output()
+        .expect("the command runs");
+    (
+        output.status.code(),
+        serde_json::from_slice(&output.stdout).unwrap_or(Value::Null),
+    )
+}
+
+#[test]
+fn the_command_line_runs_the_three_family_commands() {
+    let directory = std::env::temp_dir().join(format!("pfp_operad_family_{}", std::process::id()));
+    std::fs::create_dir_all(&directory).expect("scratch directory");
+    let file = |name: &str, text: String| {
+        let path = directory.join(name);
+        std::fs::write(&path, text).expect("written");
+        path.to_str().expect("utf-8 path").to_owned()
     };
-    if matches!(end, End::Verdict(_)) && run.asked.len() < replies.len() {
-        return Err(bad_request(format!(
-            "the run ends after {} replies and {} were sent",
-            run.asked.len(),
-            replies.len()
-        )));
+    let (code, listed) = cli(&["family", "list"]);
+    assert_eq!(code, Some(0));
+    assert_eq!(listed, json!({"status": "PASS", "result": passed(list())}));
+
+    let waiting = file("waiting.json", request(json!([])));
+    let (code, turn) = cli(&["family", "next", &waiting]);
+    assert_eq!(code, Some(0));
+    assert_eq!(turn["status"], "PASS");
+    assert_eq!(turn["result"]["ask"]["stage"], "solve");
+    let (code, early) = cli(&["family", "judge", &waiting]);
+    assert_eq!(code, Some(1));
+    assert_eq!(early["status"], "REFUSED");
+    assert_eq!(early["refusal"]["code"], "REPLIES_INCOMPLETE");
+
+    let right = file(
+        "right.json",
+        request(json!([{"content": {"answer": [2, 1]}}])),
+    );
+    let (code, report) = cli(&["family", "judge", &right]);
+    assert_eq!(code, Some(0));
+    assert_eq!(report["status"], "PASS");
+    assert_eq!(report["result"]["verdict"], "HOST_CERTIFIED");
+    let (code, turn) = cli(&["family", "next", &right]);
+    assert_eq!(code, Some(0));
+    assert_eq!(turn["result"]["ask"], Value::Null);
+
+    let wrong = file(
+        "wrong.json",
+        request(json!([{"content": {"answer": [1, 2]}}])),
+    );
+    let (code, report) = cli(&["family", "judge", &wrong]);
+    assert_eq!(code, Some(1));
+    assert_eq!(report["status"], "FAIL");
+    assert_eq!(report["result"]["verdict"], "REFUSED");
+
+    let absent = directory.join("absent.json");
+    let absent = absent.to_str().expect("utf-8 path");
+    for args in [
+        vec!["family"],
+        vec!["family", "next"],
+        vec!["family", "judge"],
+        vec!["family", "list", &right],
+        vec!["family", "grade", &right],
+        vec!["family", "next", absent],
+        vec!["family", "judge", absent],
+    ] {
+        assert_eq!(cli(&args), (Some(2), Value::Null), "{args:?}");
     }
-    Ok(Walked {
-        family,
-        asked: run.asked,
-        checks,
-        end,
-    })
+    std::fs::remove_dir_all(&directory).expect("scratch removed");
 }
 
-fn pass<T: Serialize>(value: &T) -> Outcome {
-    match serde_json::to_value(value) {
-        Ok(result) => Outcome::Pass { result },
-        Err(error) => Outcome::Refused {
-            refusal: Refusal::new("ENCODING", error.to_string()),
-        },
-    }
-}
-
-/// The step to put to the model next, or nothing when the run has every reply it needs.
-pub fn next(request: &str) -> Outcome {
-    next_in(FAMILIES, request)
-}
-
-/// [`next`] over the families of `registry`.
-pub fn next_in(registry: &[&'static Family], request: &str) -> Outcome {
-    match walk(registry, request) {
-        Ok(walked) => pass(&Turn {
-            workflow: walked.family.workflow,
-            ask: match walked.end {
-                End::Ask(ask) => Some(ask),
-                End::Verdict(_) => None,
-            },
-            asked: walked.asked,
-        }),
-        Err(refusal) => Outcome::Refused { refusal },
-    }
-}
-
-/// The verdict of a run that has every reply. `PASS` for a certified verdict or a typed
-/// refusal, `FAIL` for a refused one, and a refusal when a step still waits for its reply.
-pub fn judge(request: &str) -> Outcome {
-    judge_in(FAMILIES, request)
-}
-
-/// [`judge`] over the families of `registry`.
-pub fn judge_in(registry: &[&'static Family], request: &str) -> Outcome {
-    let walked = match walk(registry, request) {
-        Ok(walked) => walked,
-        Err(refusal) => return Outcome::Refused { refusal },
+#[test]
+fn the_shipped_examples_ask_one_step_and_certify_its_answer() {
+    let example = |name: &str| {
+        let path = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
+            .join("examples")
+            .join(name);
+        std::fs::read_to_string(path).expect("example")
     };
-    let verdict = match walked.end {
-        End::Verdict(verdict) => verdict,
-        End::Ask(ask) => {
-            return Outcome::Refused {
-                refusal: Refusal::new(
-                    "REPLIES_INCOMPLETE",
-                    format!("stage {} has no reply yet", ask.stage),
-                ),
-            }
-        }
+    assert_eq!(
+        passed(next(&example("family_next.json")))["ask"]["stage"],
+        "solve"
+    );
+    assert_eq!(
+        passed(judge(&example("family_judge.json")))["verdict"],
+        CERTIFIED
+    );
+}
+
+fn any_task(_task: &Datum, _sealed: &Datum) -> Result<(), String> {
+    Ok(())
+}
+
+/// A walk that does what its reply says, so a test can make a family misbehave.
+fn obedient(run: &mut Run, checks: &mut Checks) -> Result<Verdict, Stop> {
+    let Some(reply) = run.ask("say", "Say what to do.".to_owned())? else {
+        return Ok(no_reply());
     };
-    let held = verdict.verdict != REFUSED;
-    let report = pass(&Report {
-        workflow: walked.family.workflow,
-        verdict: verdict.verdict,
-        code: verdict.code,
-        detail: verdict.detail.to_json(),
-        every_predicate_passed: walked.checks.certified(),
-        uncertified_obligations: verdict.obligations,
-        predicates: walked.checks.rows,
-        asked: walked.asked,
-    });
-    match report {
-        Outcome::Pass { result } if !held => Outcome::Fail { result },
-        other => other,
+    for name in reply.get("pass").and_then(Datum::as_list).unwrap_or(&[]) {
+        checks.record(name.as_text().unwrap_or("unnamed"), true, &Datum::Null);
+    }
+    for name in reply.get("fail").and_then(Datum::as_list).unwrap_or(&[]) {
+        checks.record(name.as_text().unwrap_or("unnamed"), false, &Datum::Null);
+    }
+    let detail = Datum::map([("note", Datum::from("kept"))]);
+    let verdict = match reply.get("claim").and_then(Datum::as_text) {
+        Some("certified") => certified("DONE", detail),
+        Some("typed_refusal") => typed_refusal("WHY", detail),
+        _ => refused("NO", detail),
+    };
+    let owed = reply.get("owe").and_then(Datum::as_list).unwrap_or(&[]);
+    Ok(verdict.owing(
+        owed.iter()
+            .filter_map(Datum::as_text)
+            .map(str::to_owned)
+            .collect(),
+    ))
+}
+
+/// A walk that asks about one part of its task, with the family's default prompt for that part.
+fn partwise(run: &mut Run, checks: &mut Checks) -> Result<Verdict, Stop> {
+    let part = run.task.get("part").unwrap_or(&Datum::Null);
+    let prompt = run.prompt_for(part);
+    run.ask("part", prompt)?;
+    Ok(checks.judge("DONE", Datum::map([])))
+}
+
+static PARTWISE: Family = Family {
+    workflow: "WF00",
+    name: "Partwise",
+    host_check: "none",
+    validate: any_task,
+    walk: partwise,
+};
+
+static OBEDIENT: Family = Family {
+    workflow: "WF0",
+    name: "Obedient",
+    host_check: "none",
+    validate: any_task,
+    walk: obedient,
+};
+
+fn told(reply: Value) -> Outcome {
+    let request = json!({"workflow": "WF0", "task": {}, "replies": [{"content": reply}]});
+    judge_in(&[&OBEDIENT], &request.to_string())
+}
+
+#[test]
+fn a_walk_cannot_certify_without_a_recorded_predicate() {
+    for claim in ["certified", "typed_refusal"] {
+        let report = failed(told(json!({ "claim": claim })));
+        assert_eq!(report["verdict"], "REFUSED");
+        assert_eq!(report["code"], "NO_HOST_PREDICATE");
+        assert_eq!(report["every_predicate_passed"], false);
+        assert_eq!(report["detail"]["failed"], json!([]));
+        assert_eq!(report["detail"]["claimed_detail"], json!({"note": "kept"}));
+    }
+    let report = failed(told(json!({"claim": "certified"})));
+    assert_eq!(
+        report["detail"],
+        json!({"claimed_verdict": "HOST_CERTIFIED", "claimed_code": "DONE",
+               "claimed_detail": {"note": "kept"}, "failed": []})
+    );
+}
+
+#[test]
+fn a_walk_cannot_certify_past_a_failed_predicate() {
+    let report = failed(told(
+        json!({"claim": "certified", "pass": ["first"], "fail": ["second", "third"]}),
+    ));
+    assert_eq!(report["verdict"], "REFUSED");
+    assert_eq!(report["code"], "SECOND");
+    assert_eq!(report["detail"]["failed"], json!(["second", "third"]));
+    assert_eq!(report["detail"]["claimed_verdict"], "HOST_CERTIFIED");
+    let report = failed(told(json!({"claim": "typed_refusal", "fail": ["only"]})));
+    assert_eq!(report["code"], "ONLY");
+    assert_eq!(report["detail"]["claimed_verdict"], "TYPED_REFUSAL");
+    assert_eq!(report["detail"]["claimed_code"], "WHY");
+}
+
+#[test]
+fn a_walk_s_verdict_stands_when_every_recorded_predicate_passed() {
+    let report = passed(told(json!({"claim": "certified", "pass": ["a", "b"]})));
+    assert_eq!(report["verdict"], "HOST_CERTIFIED");
+    assert_eq!(report["code"], "DONE");
+    assert_eq!(report["detail"], json!({"note": "kept"}));
+    assert_eq!(report["every_predicate_passed"], true);
+    let report = passed(told(json!({"claim": "typed_refusal", "pass": ["a"]})));
+    assert_eq!(report["verdict"], "TYPED_REFUSAL");
+    assert_eq!(report["code"], "WHY");
+    assert_eq!(report["detail"], json!({"note": "kept"}));
+    // The flag reports the predicates, not the verdict: a walk may refuse past passed predicates.
+    let report = failed(told(json!({"pass": ["a"]})));
+    assert_eq!(report["verdict"], "REFUSED");
+    assert_eq!(report["code"], "NO");
+    assert_eq!(report["every_predicate_passed"], true);
+}
+
+#[test]
+fn a_walk_s_own_refusal_is_kept_as_it_is() {
+    for reply in [json!({}), json!({"pass": ["a"]}), json!({"fail": ["a"]})] {
+        let report = failed(told(reply));
+        assert_eq!(report["verdict"], "REFUSED");
+        assert_eq!(report["code"], "NO");
+        assert_eq!(report["detail"], json!({"note": "kept"}));
     }
 }
 
-/// The families this host checks.
-pub fn list() -> Outcome {
-    let families: Vec<Listed> = FAMILIES
-        .iter()
-        .map(|family| Listed {
-            workflow: family.workflow,
-            name: family.name,
-            host_check: family.host_check,
-        })
-        .collect();
-    pass(&serde_json::json!({ "families": families }))
+#[test]
+fn a_registry_checks_only_its_own_families() {
+    let own = json!({"workflow": "WF0", "task": {}}).to_string();
+    let turn = passed(next_in(&[&OBEDIENT], &own));
+    assert_eq!(turn["workflow"], "WF0");
+    assert_eq!(turn["ask"]["stage"], "say");
+    assert_eq!(turn["ask"]["prompt"], "Say what to do.");
+    assert_eq!(refusal(next(&own)).0, "UNKNOWN_WORKFLOW");
+    assert_eq!(refusal(judge(&own)).0, "UNKNOWN_WORKFLOW");
+    let shipped = request(json!([]));
+    assert_eq!(
+        refusal(next_in(&[&OBEDIENT], &shipped)),
+        (
+            "UNKNOWN_WORKFLOW",
+            "this host checks no family named WF7".to_owned()
+        )
+    );
+    assert_eq!(
+        refusal(judge_in(&[&OBEDIENT], &shipped)).0,
+        "UNKNOWN_WORKFLOW"
+    );
+    assert_eq!(passed(next_in(FAMILIES, &shipped)), passed(next(&shipped)));
+}
+
+#[test]
+fn a_verdict_names_what_no_predicate_covers() {
+    let report = passed(told(
+        json!({"claim": "certified", "pass": ["a"], "owe": ["the rest", "and more"]}),
+    ));
+    assert_eq!(report["verdict"], "HOST_CERTIFIED");
+    assert_eq!(report["every_predicate_passed"], true);
+    assert_eq!(
+        report["uncertified_obligations"],
+        json!(["the rest", "and more"])
+    );
+    let report = failed(told(json!({"claim": "certified", "owe": ["still owed"]})));
+    assert_eq!(report["code"], "NO_HOST_PREDICATE");
+    assert_eq!(report["uncertified_obligations"], json!(["still owed"]));
+    let report = failed(told(json!({"owe": ["on a refusal"]})));
+    assert_eq!(report["uncertified_obligations"], json!(["on a refusal"]));
+    assert_eq!(
+        certified("A", Datum::Null).obligations,
+        Vec::<String>::new()
+    );
+    assert_eq!(typed_refusal("A", Datum::Null).obligations.len(), 0);
+    assert_eq!(refused("A", Datum::Null).obligations.len(), 0);
+    assert_eq!(
+        refused("A", Datum::Null)
+            .owing(vec!["x".to_owned()])
+            .obligations,
+        vec!["x".to_owned()]
+    );
+}
+
+#[test]
+fn the_default_prompt_can_be_written_for_a_part_of_the_task() {
+    let prompt = |task: Value| {
+        let request = json!({"workflow": "WF00", "task": task}).to_string();
+        passed(next_in(&[&PARTWISE], &request))["ask"]["prompt"]
+            .as_str()
+            .expect("a prompt")
+            .to_owned()
+    };
+    assert_eq!(
+        prompt(json!({"statement": "whole", "part": {"statement": "this part", "k": [2, 1]}})),
+        "WF00 Partwise. this part\n{\"k\":[2,1]}"
+    );
+    assert_eq!(
+        prompt(json!({"statement": "whole", "part": {"z": 1, "a": 2}})),
+        "WF00 Partwise. \n{\"a\":2,\"z\":1}"
+    );
+    assert_eq!(
+        prompt(json!({"statement": "whole", "part": [3, 4]})),
+        "WF00 Partwise. \n[3,4]"
+    );
+    assert_eq!(prompt(json!({})), "WF00 Partwise. \nnull");
 }

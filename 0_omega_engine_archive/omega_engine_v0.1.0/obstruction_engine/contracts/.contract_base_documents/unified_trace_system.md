@@ -1,2 +1,0 @@
-"---\ntitle: unified_trace_system\nfile_name: unified_trace_system.md\nfile_location: ~/anomalon_kernel/.canon/.documents/\nstatus: Crystal\ninvariance_level: Tier 8\nlogic_system: Subobject Classifier (Ω)\nsubstrate: Markdown\nversion: 4\n---\n# The Unif
-<truncated 11958 bytes>

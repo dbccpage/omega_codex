@@ -1,2 +1,0 @@
-"# Root Operator Contract (`OperatorIdentity`)\n\n## Core Definition\n\n> An Operator is a deterministic, stateless morphism over BaseTypes that maps input to output via a single structural transformation, without search, iteration over alternatives, runti
-<truncated 7202 bytes>

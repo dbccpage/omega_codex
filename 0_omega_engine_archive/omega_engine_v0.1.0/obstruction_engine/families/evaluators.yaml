@@ -1,2 +1,0 @@
-"family: evaluators\ndescription: \"Evaluators and observer specs.\"\nfiles:\n  - path: evaluators/candidate_evaluation.rs\n  - path: evaluators/descent_evaluator.rs\n  - path: evaluators/descent_law.rs\n  - path: evaluators/evaluation_result.rs\n  - path:
-<truncated 241 bytes>

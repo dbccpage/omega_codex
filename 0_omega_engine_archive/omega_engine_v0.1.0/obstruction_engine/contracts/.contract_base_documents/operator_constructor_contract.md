@@ -1,2 +1,0 @@
-"# Constructor Contract\n\n## Core Role\nConstructors (`src/constructors/`) are the **builders** of the Omega Engine. Their sole purpose is to ingest raw, unstructured, or heterogeneous data (like LLM text, JSON ASTs, or raw bytes) and safely instantiate s
-<truncated 2160 bytes>
