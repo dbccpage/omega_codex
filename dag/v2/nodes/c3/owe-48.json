@@ -3,7 +3,7 @@
     {
       "content_sha256": "7c0eebe93ad4a99efa26c0edffd29a403bd50f172a8add2ba1a9437135f48bd2",
       "kind": "local_disk",
-      "path": "dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md",
+      "path": "dag/derivations/08_finite_to_continuum/integration_2026-11-11/ftc_owed.md",
       "role": "document_reference"
     }
   ],

@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (medium value): Rust: incremental quotient matches oracle on all runs with zero extra allocations Read in dag/derivations/integration/benchmarks/2026-11-14_hyp_b1_quotient/README.md (sha256 40c94d3f2b17), waves 1-5. A check exists (code/rust/src/checks/checks_g07/src/bin/bench_behavioral_quotient.rs (tests/test_bench_behavioral_quotient.rs)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (medium value): Rust: incremental quotient matches oracle on all runs with zero extra allocations Read in dag/derivations/integration/benchmarks/2026-11-14_hyp_b1_quotient/README.md (sha256 40c94d3f2b17), waves 1-5. A check exists (code/rust/checks/checks_g07/bin/bench_behavioral_quotient.rs (tests/test_bench_behavioral_quotient.rs)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "a3fd72050b1f76b9897867dc8bc3fdb85ee70daea89920dea03a918922487d3e",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

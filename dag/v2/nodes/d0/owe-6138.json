@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): With the harness's partial restriction (identity on lifted image, NON_DESCENT otherwise) in place of the carrier's down map, both steps pass all 16 conditions (diagnostic depth 2); not the carrier's map, so no verdict. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/tests/test_ladder.py:test_a_partial_carrier_map_would_give_depth_two. Listed in the legacy claim map legacy_2026-11-10/PFP-32.map.json as PFP-32/partial-restriction-diagnostic; main carries only a special case or weaker form (code/rust/src/checks/checks_g07/src/check_record_reading_lift.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): With the harness's partial restriction (identity on lifted image, NON_DESCENT otherwise) in place of the carrier's down map, both steps pass all 16 conditions (diagnostic depth 2); not the carrier's map, so no verdict. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/tests/test_ladder.py:test_a_partial_carrier_map_would_give_depth_two. Listed in the legacy claim map legacy_2026-11-10/PFP-32.map.json as PFP-32/partial-restriction-diagnostic; main carries only a special case or weaker form (code/rust/checks/checks_g07/check_record_reading_lift.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "de23acca33a3b8984c27fb7716ff7226bccec4200c38a490c4d49ea9cddc6a5a",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

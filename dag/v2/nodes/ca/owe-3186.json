@@ -46,7 +46,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16801. Recovered claim (medium value): Odd triangle (parities 1,1,1): all 8 vertex relabelings keep holonomy 1, while 32/64 half-edge slot relabelings give holonomy 0 (slot gauge cures parity) Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py (sha256 0313bc57a09e), check_5.5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16801. Recovered claim (medium value): Odd triangle (parities 1,1,1): all 8 vertex relabelings keep holonomy 1, while 32/64 half-edge slot relabelings give holonomy 0 (slot gauge cures parity) Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_10_post_seal_checks.py (sha256 0313bc57a09e), check_5.5. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "3d0ece3ab3043c58023497a1ccee0f26167a9b65df096fe892d44815d45cdfb7",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

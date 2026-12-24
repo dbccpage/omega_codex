@@ -39,7 +39,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (medium value): markK(k) family: infinitely many mu1=2 ties, pairwise non-isomorphic for k<=5 Read in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/3_regime_deletions.py (sha256 ef6c8a3824af), markK section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (medium value): markK(k) family: infinitely many mu1=2 ties, pairwise non-isomorphic for k<=5 Read in dag/derivations/01_pregenesis/der_19_evidence_minimal_chain_3_regime_deletions.py (sha256 ef6c8a3824af), markK section. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "e386acc3545370976b04f73ef5ea6d73bd09fac8ac1dfcec0c7e5b9116b1fa84",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

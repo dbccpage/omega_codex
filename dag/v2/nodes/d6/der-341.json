@@ -39,13 +39,13 @@
     {
       "content_sha256": "c8e6c5270b3beb0b33708f9539022b3de33b56055e46aafee43db71ce66ad0fc",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-004-WDP/witnessed_difference_programme_claim_ledger.md",
+      "path": "atlas/ANA-004-WDP/witnessed_difference_programme_claim_ledger.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "41d8c2951f637fb94bf6eed1bd853dcfacfd7448a17300a50fcbc255255a71d7",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-004-WDP/witnessed_difference_programme.md",
+      "path": "atlas/ANA-004-WDP/paper.md",
       "role": "document_reference"
     }
   ],

@@ -8,8 +8,8 @@ Verifies:
    - `lean4/ChainRetraction.lean` (`TwoPoints.no_chain_retraction`, `Triangle.no_chain_retraction`)
    - `code/rust/src/engine/engine_combinatorics/src/enumeration.rs` (`CombinatoricsError::BudgetExceeded`)
    - `code/rust/src/engine/engine_combinatorics/src/color_constraints.rs` (`minimum_color_violations`)
-   - `code/rust/src/wdp/wdp_lggr_chromatic.rs` (`ChromaticConstraintSystem::evaluate`, `triangle_two_color`)
-   - `code/rust/src/wdp/finite_cost_report.rs` (`FiniteCostReport`)
+   - `code/rust/wdp/wdp_lggr_chromatic.rs` (`ChromaticConstraintSystem::evaluate`, `triangle_two_color`)
+   - `code/rust/wdp/finite_cost_report.rs` (`FiniteCostReport`)
 2. Exhaustive truth-table verification over all 2^6 = 64 boolean combinations of the 6 Section-15
    checklist slots (`failed_predicate`, `admissible_repairs`, `extension_class`, `cost_order`,
    `tied_minima`, `search_completeness`) and transition stages (`Successor`, `ProposedLift`,

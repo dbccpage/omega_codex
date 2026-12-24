@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24593. Recovered claim (low value): For nonempty fibres, refined size = number of fibres + class increase, where class increase sums (distinct-1) (increase_formula); demo [[0,1,0],[2,2]] gives 3 = 2 + 1. Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean (sha256 9dcc2a4e7362), increase_formula, demo_*. A check exists (pfp papers/170_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean:increase_formula) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-24593. Recovered claim (low value): For nonempty fibres, refined size = number of fibres + class increase, where class increase sums (distinct-1) (increase_formula); demo [[0,1,0],[2,2]] gives 3 = 2 + 1. Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean (sha256 9dcc2a4e7362), increase_formula, demo_*. A check exists (pfp papers/170_finite_authority_and_non_terminal_computation/lean4/FiniteAuthority.lean:increase_formula) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "ac81d8d89e9947716664180970d95c5dffef8317c3b430c402dc65db06950451",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

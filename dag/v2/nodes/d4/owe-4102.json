@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16703. Recovered claim (low value): cumulative_policy_ratchet_drift_vs_lease_revocation: Multi-step cumulative policy-relaxation drift (ratchet effect) vs. scoped lease revocation: 1. For any baseline coordinate p0 : Int and three sequential unrevoked relaxations d1, d2, d3 : Int, the 3-step cumulative policy state ((p0 + d1) + d2 + d Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L1846. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.cumulative_policy_ratchet_drift_vs_lease_revocation) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16703. Recovered claim (low value): cumulative_policy_ratchet_drift_vs_lease_revocation: Multi-step cumulative policy-relaxation drift (ratchet effect) vs. scoped lease revocation: 1. For any baseline coordinate p0 : Int and three sequential unrevoked relaxations d1, d2, d3 : Int, the 3-step cumulative policy state ((p0 + d1) + d2 + d Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L1846. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.cumulative_policy_ratchet_drift_vs_lease_revocation) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "c5ea5d3e3cf60e46185723f17fd06831a755c2b398faf4b0a7f4ce2202374b7a",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

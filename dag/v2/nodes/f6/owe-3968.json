@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Resolved by DER-31959 (genesis_inertia). Recovered claim (low value): At genesis nothing is derivable. Read in dag/derivations/01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/prompt_development_chat.md (sha256 41448f9e54d7), chat. The reader could not decide whether a node carries it (legacy Inertia.lean genesis_underivable). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Resolved by DER-31959 (genesis_inertia). Recovered claim (low value): At genesis nothing is derivable. Read in dag/derivations/01_pregenesis/der_20_seed_audit_seed_audit_2026-11-01_prompt_development_chat.md (sha256 41448f9e54d7), chat. The reader could not decide whether a node carries it (legacy Inertia.lean genesis_underivable). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "8a65b42bc60165bf05a989bf82d24b2583259d5f3551c0c778b3b8250edcba50",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

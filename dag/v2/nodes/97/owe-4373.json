@@ -3,7 +3,7 @@
     {
       "content_sha256": "4601cd3e07bf7643186f9a827c9d5f8ea32b091f335c67dce27adc146386dae9",
       "kind": "local_disk",
-      "path": "fm/lean/nf/NormalFormsCore.lean",
+      "path": "fm/lean/NormalForms/NormalFormsCore.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24373. Recovered claim (low value): Binary sign gauge: for s in {1,-1}, choosing v_dst = (v_src + [s=-1]) mod 2 makes s*(-1)^(v_src+v_dst) = 1 (bssnf_gauge_sign_elimination) Read in fm/lean/Math/Computability/NormalFormsCore.lean (sha256 41d66f85238b), lines 462-482. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-24373. Recovered claim (low value): Binary sign gauge: for s in {1,-1}, choosing v_dst = (v_src + [s=-1]) mod 2 makes s*(-1)^(v_src+v_dst) = 1 (bssnf_gauge_sign_elimination) Read in atlas/ANA-005-SMPLX/000_normal_forms/lean4/NormalFormsCore.lean (sha256 41d66f85238b), lines 462-482. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "fe87d99a498d7d06a6debb1cd7efa20e60060b51b98bb9e7a9392a6b7c2bc3f2",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

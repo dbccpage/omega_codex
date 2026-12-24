@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/AnomalonCosmos/Research/UnnamedStructure.lean",
+      "file": "fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean",
       "kind": "lean_decl",
       "module": "Research.UnnamedStructure.C2.UnnamedStructure",
       "receipt_path": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C2_UnnamedStructure.json",
@@ -32,13 +32,13 @@
     {
       "content_sha256": "9e71449f8fb77f72e86b462860e8651a2da5eba7868f9bae4626b47971f2133a",
       "kind": "local_disk",
-      "path": "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/registration.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "ddff8558c05c807f546faa8df8fa361b1c6a4b4bbecedb7d7f553c14cb5b007e",
       "kind": "local_disk",
-      "path": "dag/derivations/08_spine/unnamed_structure/record/C2/REPORT.md",
+      "path": "dag/derivations/08_spine/unnamed_structure/record/C2/report.md",
       "role": "document_reference"
     }
   ],

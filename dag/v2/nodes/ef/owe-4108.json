@@ -3,7 +3,7 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
+      "path": "fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-16709. Recovered claim (low value): watcher_dropout_gram_rank_deficiency_and_critical_blindspot: Watcher-dropout and Gram rank-deficiency audit along task-critical directions: 1. general 4-watcher Gram quadratic form law: for state x = (x1, x2, x3) ∈ ℤ³ and 4-watcher evaluator matrix Q with rows q1 = (1, 1, 0), q2 = (2, 2, 0) = 2·q1 Read in lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean (sha256 3c9749e8eda8), L2234. A check exists (lean4/DerivationSources/N09Information/LggrCollisionRecovery/Source/Lean4/LggrVIII.lean:LggrVIII.watcher_dropout_gram_rank_deficiency_and_critical_blindspot) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-16709. Recovered claim (low value): watcher_dropout_gram_rank_deficiency_and_critical_blindspot: Watcher-dropout and Gram rank-deficiency audit along task-critical directions: 1. general 4-watcher Gram quadratic form law: for state x = (x1, x2, x3) ∈ ℤ³ and 4-watcher evaluator matrix Q with rows q1 = (1, 1, 0), q2 = (2, 2, 0) = 2·q1 Read in ../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean (sha256 3c9749e8eda8), L2234. A check exists (../../../../fm/lean/Aleph/1.1.0.0.201.LggrVIII.lean:LggrVIII.watcher_dropout_gram_rank_deficiency_and_critical_blindspot) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "dd4ad455e297d6c82389f4d99f8e8f96b828fa3a68ab54b27e7a36c3a20e07c9",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

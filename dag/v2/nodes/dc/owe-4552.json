@@ -34,7 +34,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24552. Recovered claim (low value): Root match, root inclusion and host inclusion are injective; fresh-node allocation withFresh is injective and covers the extended carrier. Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean (sha256 c19b44ebc34e), root_match_injective, host_inclusion_injective, withFresh_injective, withFresh_coverage. A check exists (woland/ConcreteHintDPO.lean:withFresh_injective) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-24552. Recovered claim (low value): Root match, root inclusion and host inclusion are injective; fresh-node allocation withFresh is injective and covers the extended carrier. Read in fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean (sha256 c19b44ebc34e), root_match_injective, host_inclusion_injective, withFresh_injective, withFresh_coverage. A check exists (woland/ConcreteHintDPO.lean:withFresh_injective) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "890395a6d0ab85e04018c39db92a2c5686267120eaf306cc57983a0b79f7b681",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

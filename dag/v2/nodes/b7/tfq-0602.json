@@ -50,7 +50,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/gauge_selection/gs000_coord_additivity.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/foundations/gauge_selection/gs000_coord_additivity.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -76,7 +76,7 @@
     "parents": [
       "TFQ-0601"
     ],
-    "primary_rust_module": "code/rust/src/gauge_selection/gs000_coord_additivity.rs",
+    "primary_rust_module": "code/rust/sciences/physics/quantum_physics/foundations/gauge_selection/gs000_coord_additivity.rs",
     "stage": "03_finite_obstruction",
     "uuid": "b9f5ba54-4a1d-52bf-a260-712d2c695240"
   },

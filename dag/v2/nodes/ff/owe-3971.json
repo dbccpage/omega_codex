@@ -3,7 +3,7 @@
     {
       "content_sha256": "1df5b60bc23a975e0750316865f3b6b3b21f83a9705e7e3e797e5af6a170df51",
       "kind": "local_disk",
-      "path": "dag/derivations/01_pregenesis/der_333_beginning_record_FIRST_50_STEPS.md",
+      "path": "dag/derivations/01_pregenesis/der_333_beginning_record_first_50_steps.md",
       "role": "document_reference"
     }
   ],
@@ -27,7 +27,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Recovered claim (low value): two_arises cited but withdrawn. Read in dag/derivations/01_pregenesis/der_333/beginning_record/FIRST_50_STEPS.md (sha256 accd9dfe471c), step citing two_arises. The reader could not decide whether a node carries it (withdrawn theorem). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Recovered claim (low value): two_arises cited but withdrawn. Read in dag/derivations/01_pregenesis/der_333_beginning_record_first_50_steps.md (sha256 accd9dfe471c), step citing two_arises. The reader could not decide whether a node carries it (withdrawn theorem). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "f423928ff08938995406799d85d978619ae38941e2c2606be009d1fa1072ba86",
   "status_detail": "OPEN_PROOF_OBLIGATION",
   "subjects": [

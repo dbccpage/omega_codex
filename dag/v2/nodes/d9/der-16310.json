@@ -23,7 +23,7 @@
     {
       "content_sha256": "3d5bac06bc4dd31c87c9080b558da5e6b12a3d50da04e2e99751b3f8bdfb15af",
       "kind": "local_disk",
-      "path": "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/axiom_census.json",
+      "path": "atlas/ANA-006-COGOPS/003_bell_positive_extensions_and_projection_residuals/axiom_census.json",
       "role": "document_reference"
     }
   ],

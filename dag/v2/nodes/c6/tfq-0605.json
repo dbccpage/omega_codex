@@ -58,7 +58,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/gauge_selection/gs003_observer_geometries.rs",
+      "path": "code/rust/sciences/physics/quantum_physics/foundations/gauge_selection/gs003_observer_geometries.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -84,7 +84,7 @@
     "parents": [
       "TFQ-0604"
     ],
-    "primary_rust_module": "code/rust/src/gauge_selection/gs003_observer_geometries.rs",
+    "primary_rust_module": "code/rust/sciences/physics/quantum_physics/foundations/gauge_selection/gs003_observer_geometries.rs",
     "stage": "03_finite_obstruction",
     "uuid": "6925731d-797e-5550-a82b-a5d736b64281"
   },

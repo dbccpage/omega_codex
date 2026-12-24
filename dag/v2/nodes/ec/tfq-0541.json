@@ -89,7 +89,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/wdp/chapters/ch03_symmetry_retention.rs",
+      "path": "code/rust/wdp/chapters/ch03_symmetry_retention.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -115,7 +115,7 @@
     "parents": [
       "TFQ-0540"
     ],
-    "primary_rust_module": "code/rust/src/wdp/chapters/ch03_symmetry_retention.rs",
+    "primary_rust_module": "code/rust/wdp/chapters/ch03_symmetry_retention.rs",
     "stage": "06_wdp",
     "uuid": "6a969a37-34b0-5ebb-afd4-2c1b3e6ae684"
   },

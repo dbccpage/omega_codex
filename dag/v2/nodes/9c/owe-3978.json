@@ -28,7 +28,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-707. An end exchange assigns to each incidence an involution of the two end labels. Local non-collapse, and the existence of a completion, are unchanged by the renaming (no_local_collapse_iff_renamed, completion_invariant). Source: dag/derivations/01_pregenesis/owe_05/evidence/codex_extension.md (sha256 dac9ca81e20c), section 6.",
+  "statement": "Discharged by DER-707. An end exchange assigns to each incidence an involution of the two end labels. Local non-collapse, and the existence of a completion, are unchanged by the renaming (no_local_collapse_iff_renamed, completion_invariant). Source: dag/derivations/01_pregenesis/owe_05_evidence_codex_extension.md (sha256 dac9ca81e20c), section 6.",
   "statement_sha256": "b22e31ed135649998903c7e607a5fddc90e35869194d9abb808c6e6046cfba29",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

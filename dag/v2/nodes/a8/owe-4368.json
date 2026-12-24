@@ -3,7 +3,7 @@
     {
       "content_sha256": "4601cd3e07bf7643186f9a827c9d5f8ea32b091f335c67dce27adc146386dae9",
       "kind": "local_disk",
-      "path": "fm/lean/nf/NormalFormsCore.lean",
+      "path": "fm/lean/NormalForms/NormalFormsCore.lean",
       "role": "document_reference"
     },
     {
@@ -34,7 +34,7 @@
   ],
   "revision": 2,
   "schema_version": "2.0.0",
-  "statement": "Discharged by DER-24368. Recovered claim (low value): BQNF routing: zero defect -> Preserve; exact defect -> Repair; MIN/MAX deletion routes Repair unless the deleted extremum has no nonempty priority-queue cochain, then Recompute (bqnf_*, *_deletion_* theorems) Read in fm/lean/Math/Computability/NormalFormsCore.lean (sha256 41d66f85238b), lines 112-179. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+  "statement": "Discharged by DER-24368. Recovered claim (low value): BQNF routing: zero defect -> Preserve; exact defect -> Repair; MIN/MAX deletion routes Repair unless the deleted extremum has no nonempty priority-queue cochain, then Recompute (bqnf_*, *_deletion_* theorems) Read in atlas/ANA-005-SMPLX/000_normal_forms/lean4/NormalFormsCore.lean (sha256 41d66f85238b), lines 112-179. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "36a1546e81d36b035c07e111f55e49db96ae3558fd0f9e7fa64d348cfea64aed",
   "status_detail": "DISCHARGED_PROOF_OBLIGATION",
   "subjects": [

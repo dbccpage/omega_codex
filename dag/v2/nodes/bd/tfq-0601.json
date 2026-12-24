@@ -53,7 +53,7 @@
     },
     {
       "kind": "local_disk",
-      "path": "code/rust/src/po/covering_edge.rs",
+      "path": "code/rust/po/covering_edge.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -80,7 +80,7 @@
     "parents": [
       "TFQ-0326"
     ],
-    "primary_rust_module": "code/rust/src/po/covering_edge.rs",
+    "primary_rust_module": "code/rust/po/covering_edge.rs",
     "stage": "03_finite_obstruction",
     "uuid": "08f21d1a-4b97-5593-bfbb-47282fea10c2"
   },
