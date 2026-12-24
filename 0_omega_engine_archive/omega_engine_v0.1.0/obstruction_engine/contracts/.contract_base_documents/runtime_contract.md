@@ -1,2 +1,0 @@
-"# Runtime Contract\n\n## Purpose\n\nA **Runtime** is a **stateful transition system over pipeline executions** that enforces admission, lifecycle progression, global constraints, and termination, while preserving strict isolation of lower-layer semantics.
-<truncated 19278 bytes>

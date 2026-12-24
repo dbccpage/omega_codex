@@ -1,2 +1,0 @@
-"//! Deterministic distributed proof-validation coordinator.\n//!\n//! Models proof-payload validation quorum. Workers validate proof payloads independently,\n//! and the coordinator reports whether each task reaches quorum.\n\nuse std::collections::BTreeS
-<truncated 12852 bytes>

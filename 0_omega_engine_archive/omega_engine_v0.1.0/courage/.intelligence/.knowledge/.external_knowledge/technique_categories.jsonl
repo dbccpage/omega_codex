@@ -1,9 +1,0 @@
-{"technique_category_id": 1, "category_code": "structural", "category_name": "Structural"}
-{"technique_category_id": 2, "category_code": "compression", "category_name": "Compression"}
-{"technique_category_id": 3, "category_code": "metadata", "category_name": "Metadata"}
-{"technique_category_id": 4, "category_code": "statistical", "category_name": "Statistical"}
-{"technique_category_id": 5, "category_code": "deepfake", "category_name": "Deepfake"}
-{"technique_category_id": 6, "category_code": "audio", "category_name": "Audio"}
-{"technique_category_id": 7, "category_code": "temporal", "category_name": "Temporal"}
-{"technique_category_id": 9, "category_code": "codec", "category_name": "Codec"}
-{"technique_category_id": 10, "category_code": "spatial", "category_name": "Spatial"}

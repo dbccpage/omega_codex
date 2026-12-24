@@ -1,3 +1,0 @@
-architecture,success_rate,hallucination_rate,refusal_rate,evidence_class,seed,n
-moe,0.77,0.052,0.178,SyntheticSimulation,7,1000
-poe,0.715,0.003,0.282,SyntheticSimulation,7,1000

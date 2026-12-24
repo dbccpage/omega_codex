@@ -1,2 +1,0 @@
-"# Solver Contract\n\n## Core Role\nSolvers (`src/solvers/`) are the heavy mathematical engines. They execute exact algorithms (CDCL SAT, PDHG, Lanczos Iteration, Dinic's Max Flow) to compute precise algebraic, topological, or numerical limits on a given s
-<truncated 845 bytes>

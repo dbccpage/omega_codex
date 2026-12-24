@@ -1,2 +1,0 @@
-"# Adapter Contract\n\n## Core Definition\n\n> An Adapter is a deterministic, pure, representation-boundary transformation between explicitly typed source and target schemas that preserves a declared equivalence relation or explicitly declares bounded loss
-<truncated 5718 bytes>
