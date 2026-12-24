@@ -11,7 +11,7 @@ scoped so the #1593 deterministic re-run can follow. Merge is Jeremy's.
 Branch reconciled with main `912860b38` (merge `1876680d2`); TFQM
 section relocated to `atlas/ANA-300-TFQM` as TFQM-87. Compilation
 executed: Lean v4.35.0 pinned, Lean core + local Aleph modules (no
-Mathlib), exit 0 for FiniteControlDescent (31 axiom audits, no
+Mathlib), exit 0 for FiniteControlDescent (40 axiom audits (every public theorem), no
 `sorryAx`; `canDecodeAll_iff_sound` uses `Classical.choice`, all other
 audited public theorems choice-free ⊆ {propext, Quot.sound}),
 canonical MinusOne, FiberDescent, Obstruction bridge, fm WDP owners,
@@ -25,7 +25,7 @@ compiled: its EmpiricalModel dependency imports Mathlib (pre-existing).
   FiniteControlDescent, which no longer imports MinusOne).
 - `canDecodeAllFiber_iff_sound`, `stableLiftKernel` (+ maximality,
   strictness), `searchDistinction_none_iff_eqUpTo` (exhaustive
-  enumeration explicit), `strict_refinement_may_remain_unsound`.
+  enumeration explicit), `strict_lift_exists_for_unsound_report`.
 - MinusOne unique content migrated to canonical `Aleph.MinusOne`
   (scope system with exclusive-verdict obstruction, bipartite escape,
   Lawvere/projection separation, magmoidal diagonal, Ker/Im/ReportEq,
@@ -138,3 +138,83 @@ is not false.
 - Compilation/axioms: as in Scope section; inventory generated
   locally (45,251 declarations across fm/lean/Aleph, ANA-000 lean4,
   ANA-004 lean4).
+
+## Declaration-level migration receipt (finalize pass, 2026-12-24)
+
+Classification: identical = same statement/body modulo header/import/
+namespace/formatting; generalized = canonical statement strictly
+stronger or universe-polymorphic form; replaced = equivalent by
+unfolding/iff in different form; retired = no surviving declaration,
+justification stated. Census method: line-initial declaration
+extraction plus statement-level comparison against canonical owners;
+counts below are that census, not elaborated-environment enumeration.
+
+| Deleted file | Decls | Canonical survivor | Class |
+|---|---:|---|---|
+| One/0.0.MinusOne | 129 | `Aleph.MinusOne` (67 pre-existing + migrated unique groups: scope/bipartite/missing-image/magmoidal/Ker–Im/coupled) | 47 identical/common; unique groups migrated (generalized where universe-polymorphic); retired: Z3/patch named-exactness variants (IsExactZ3, exact⇒closed named forms, omegaExact nonzero conjunct) — near-duplicates of GenerativeReconstruction with small statement losses, recorded in Open obligations, not migrated |
+| One/8.0.WitnessedDifference | 24 | `Aleph.«1.1.0.0.11.Difference»`; Descent/retraction in `Aleph.Discovery.FiberDescent` | 10 identical (Difference block); Descent block replaced/migrated; no retired unique |
+| WDP Core | 29 | `fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean` (verbatim + import header; diff = 8 header lines) | identical (27 UNIQUE_PROVED vs fm/Aleph+One are present verbatim in the Imported owner) |
+| WDP Difference | 8 | `Aleph.«1.1.0.0.11.Difference»` | identical (part of 96) |
+| WDP Descent | 13 | `fm/lean/Math/WitnessedDifference/Descent.lean`; retraction content `Aleph.Discovery.FiberDescent` | identical/replaced (part of 96/5) |
+| WDP Obstruction | 50 | `Aleph.«1.1.2.0.0.Obstruction»`; `fm/lean/Math/WitnessedDifference/Obstruction.lean` | identical (part of 96) |
+| WDP Observer | 22 | `Aleph.«1.1.0.0.120.Observer»` (superset: +5 declarations) | identical, canonical generalized by addition |
+| WDP Measurement | 6 | `Aleph.«1.1.0.0.117.Measurement»` | identical |
+| WDP FiniteDistinction | 51 | `Aleph.«1.1.0.0.198.FiniteDistinction»` (55 decls, superset) | identical/generalized |
+| WDP BehavioralQuotient | 27 | `Aleph.«1.1.0.0.204.BehavioralQuotient»` (27 decls) | identical |
+
+WDP six-module census total: 128 = 96 identical + 5 replaced
+(PROVED_EQUIVALENT) + 27 unique-proved present verbatim in the
+Imported Core owner. No unique declaration is unaccounted; the only
+retired items are the MinusOne Z3/patch variants above.
+
+## Finalize-pass build/binding receipt (2026-12-24)
+
+- Root `lakefile.toml`: the `WitnessedDifference` lean_lib
+  (srcDir `lean4`, 547 roots) resolved 0/547 at base main
+  `912860b38` as well as at head — `lean4/` does not exist at repo
+  root; it was not a working target before this PR's deletions.
+  Removed with its `defaultTargets` entry. Canonical targeted libs
+  remain: `AnomalonCosmosMathWD` (srcDir `fm/lean/Math`, 46/46 roots
+  resolve, incl. `WitnessedDifference.Descent`) and
+  `AnomalonCosmosMathWDCore` (srcDir
+  `fm/lean/Math/Imported/WitnessedDifference`, 1/1,
+  `WitnessedDifference.Core`). `EschatonLocalPorts` repaired from
+  srcDir `lean4`/`WitnessedDifference.EdgeWithoutNodes` (unresolvable)
+  to srcDir `fm/lean`/`Aleph.«1.2.0.0.18.EdgeWithoutNodes»`.
+  fm WD modules outside the 46 roots are untargeted, as they
+  effectively were under the unresolvable lib.
+- Import binding: 30 direct importers of
+  `WitnessedDifference.{Core,Descent,Obstruction,BehavioralQuotient}`
+  in fm/lean (15 Aleph, 15 Math). Core binds to the Imported owner,
+  Descent/Obstruction to `fm/lean/Math/WitnessedDifference/` — already
+  canonical, not the deleted ANA-004 duplicates. One exception
+  rewired: `Computation.SeparatedWordsStateBound` imported
+  `WitnessedDifference.BehavioralQuotient`, which has no
+  `fm/lean/Math` owner; now imports
+  `Aleph.«1.1.0.0.204.BehavioralQuotient»` (same namespace). No shims.
+- Reverse-dependency compile (Lean v4.35.0 pinned, multi-root
+  LEAN_PATH fm/lean + fm/lean/Math + Imported + Derivations/Studies):
+  29/30 direct importers compile exit 0 with their closures.
+  Sole failure `WitnessedDifference.Probability`: unchanged vs base,
+  contains `sorry` and type errors (`sumUniv … : ℚ` expected `Int`)
+  under the verbatim-identical Core; pre-existing, fenced, not fixed
+  here. Aggregate lake build and CI not run.
+- FiniteControlDescent: `eqUpTo_equivalence` moved into
+  `section BoundedEquivalence`; `strict_refinement_may_remain_unsound`
+  renamed `strict_lift_exists_for_unsound_report` (original report
+  unsound; no intermediate refined report exhibited — none exists in
+  the sandwich fixture, whose lifted kernel is discrete);
+  `liftKernel_idempotent`/`repair_exact`/`liftKernel_no_obstruction`
+  demoted to propositional wrappers on all surfaces. Axiom audit
+  expanded to all 40 public theorems: exit 0, no `sorryAx`, only
+  `canDecodeAll_iff_sound` depends on `Classical.choice`, rest
+  ⊆ {propext, Quot.sound}. Constructive search unchanged.
+- Python: `test_dv_r08_coda_consolidation_lean_targets_verified`
+  fixed (stale `atlas/papers/000_anomalon_cosmos/` prefix and deleted
+  8.0 target; now asserts 8.0 absent, canonical Imported Core
+  present/sorry-free, 8.1 target intact) — 1 test OK.
+- `dag/evidence_relocation.md` + inventory: old
+  `lean4/WitnessedDifference/…` paths are historical relocation
+  locators, retained verbatim; no active reference to any of the 10
+  deleted files was found there. Historical evidence not rewritten.
+- OPEN unchanged: n−m counting bound, real ℓ¹, TOE/physical claims.

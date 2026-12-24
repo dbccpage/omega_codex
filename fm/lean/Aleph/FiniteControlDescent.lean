@@ -187,6 +187,11 @@ theorem eqUpTo_stable (n : Nat)
   · intro h i w _
     exact h i w
 
+theorem eqUpTo_equivalence (n : Nat) : Equivalence (EqUpTo act D n) where
+  refl _ _ _ _ := rfl
+  symm h i w hw := (h i w hw).symm
+  trans h k i w hw := (h i w hw).trans (k i w hw)
+
 end BoundedEquivalence
 
 section LiftKernel
@@ -223,12 +228,6 @@ theorem liftKernel_unchanged_iff :
 
 
 
-theorem eqUpTo_equivalence {S Op : Type} (act : Op → S → S)
-    (D : Demand S) (n : Nat) : Equivalence (EqUpTo act D n) where
-  refl _ _ _ _ := rfl
-  symm h i w hw := (h i w hw).symm
-  trans h k i w hw := (h i w hw).trans (k i w hw)
-
 /-- Propositional wrapper: a lifted pair is adequate by definition. -/
 theorem liftKernel_no_obstruction (x y : S) :
     ¬ (liftKernel act D q x y ∧ ¬ equivD act D x y) :=
@@ -240,6 +239,8 @@ theorem liftKernel_witness_iff (x y : S) :
   ⟨fun h => ⟨h.1, fun e => h.2 ⟨h.1, e⟩⟩,
    fun h => ⟨h.1, fun e => h.2 e.2⟩⟩
 
+/-- Propositional wrapper: conjunction absorption, not a theorem about
+an implemented Lift operation or recursive refinement. -/
 theorem liftKernel_idempotent (x y : S) :
     (liftKernel act D q x y ∧ equivD act D x y) ↔
       liftKernel act D q x y :=
@@ -596,10 +597,11 @@ theorem searchDistinction_minimal_fixture :
     searchDistinction minStep sandwichDemand [false, true] [()] 2 0 1 =
       some ([true], ()) := rfl
 
-/-- Strict refinement of an unsound report can remain unsound: the lifted
-kernel is strictly finer than the sandwich report kernel, yet the report
-itself is still unsound. Refinement alone does not repair obstruction. -/
-theorem strict_refinement_may_remain_unsound :
+/-- A strictly finer lifted kernel exists for the sandwich report, while
+the original report itself remains unsound. This does not exhibit an
+intermediate refined report that remains unsound, and refinement alone
+is not claimed to repair the obstruction. -/
+theorem strict_lift_exists_for_unsound_report :
     (∀ x y, liftKernel smallStep sandwichDemand smallReport x y →
       smallReport x = smallReport y) ∧
     ¬ (∀ x y, smallReport x = smallReport y →
@@ -672,15 +674,19 @@ theorem stableLiftKernel_strict_on_smallStep :
 
 /-! ## Axiom audit
 
-`canDecodeAll_iff_sound` is separated: its realized-report decoder is
-constructed with `Classical.choice`. The remaining public theorems are
-choice-free (axioms subset of `{propext, Quot.sound}`). Trivial finite
-fixtures are omitted. -/
+Every public theorem in this module is audited below (40 declarations,
+in declaration order). `canDecodeAll_iff_sound` is separated: its
+realized-report decoder is constructed with `Classical.choice`. Every
+other audited public theorem is choice-free (axioms subset of
+`{propext, Quot.sound}`), as printed. -/
 
 #print axioms canDecodeAll_iff_sound
 
 #print axioms kernelStable_all_words
 #print axioms kernelStable_and_readout_constant_sound
+#print axioms q8_rotation_unsound
+#print axioms gate_magnitude_unsound
+#print axioms cycle_period_loss_unsound
 #print axioms eqUpTo_succ_iff
 #print axioms eqUpTo_stable
 #print axioms eqUpTo_equivalence
@@ -696,14 +702,20 @@ fixtures are omitted. -/
 #print axioms rayZX_sound
 #print axioms rayH_unsound
 #print axioms repair_exact
-#print axioms sandwich_obstruction
-#print axioms strict_refinement_may_remain_unsound
 #print axioms mem_wordsExact_iff
 #print axioms mem_wordsBounded_iff
 #print axioms searchDistinction_sound
 #print axioms searchDistinction_complete
 #print axioms searchDistinction_minimal
 #print axioms searchDistinction_none_iff_eqUpTo
+#print axioms sandwich_obstruction
+#print axioms sandwich_bound_zero
+#print axioms sandwich_bound_one
+#print axioms search_empty_controls
+#print axioms search_empty_demands
+#print axioms search_duplicate_entries
+#print axioms searchDistinction_minimal_fixture
+#print axioms strict_lift_exists_for_unsound_report
 #print axioms canDecodeAllFiber_iff_sound
 #print axioms stableLiftKernel_refines_liftKernel
 #print axioms stableLiftKernel_compat
