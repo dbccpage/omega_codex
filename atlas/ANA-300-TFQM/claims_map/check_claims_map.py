@@ -16,10 +16,25 @@ Semantics follow DESIGN.md sections 5-7:
     one target carries it); `bundle` many claims -> 1 node; `unmapped`
     explicit 1->0 disposition with a reason. Absent mapping row is NOT
     unmapped.
-  * A mapping bound to a superseded claim revision is stale and does not
-    disposition the claim until re-accepted at the current revision
-    (section 7.4 strict form). Stale is checked only when both the ledger
-    row and the mapping row carry a non-empty claim_rev_id.
+  * Revision binding is mandatory for acceptance (PR #1592 review P0):
+    an accepted group dispositions a claim only when its bound
+    claim_rev_id is non-empty AND equal to the ledger's current
+    claim_rev_id. Missing bound revision = `unbound` (unresolved, never
+    current); differing bound revision = `stale`; missing ledger
+    revision likewise blocks acceptance. Candidates with a missing
+    revision are findings too, so the defect cannot hide until promotion.
+  * One completeness predicate, shared with SQL
+    (`registration_group_state` / `complete_registration` views in
+    claims_map.sql): a registration is complete iff its alternative
+    group is internally consistent (one shape, one bound revision, one
+    review status, one expected_target_count), review_status=accepted,
+    bound revision = current revision, and shape completeness holds
+    (exact/bundle: exactly 1 present target; joint: present ==
+    expected_target_count and every referenced target present;
+    alternative: >=1 present; unmapped: 0 targets with a reason).
+    Claim disposition AND DAG-side mapped nodes both derive from the
+    complete registrations only -- an incomplete joint group maps
+    neither its claim nor its present targets.
   * DAG nodes without a paper claim are expected to be numerous
     (section 1.4) and are classification, not a defect count. The
     defect-shaped direction is ledger claims without a disposition.
@@ -84,8 +99,8 @@ DISPOSITIONED = (
 )
 # Priority order for the mutually exclusive disposition partition.
 DISPOSITION_PRIORITY = DISPOSITIONED + (
-    "incomplete_target", "stale_only", "candidate_only",
-    "rejected_only", "undispositioned",
+    "incomplete_target", "inconsistent_group_only", "rev_unbound_only",
+    "stale_only", "candidate_only", "rejected_only", "undispositioned",
 )
 
 
@@ -212,12 +227,12 @@ def build_report(ledger_rows, mapping_rows, dag_rows):
         if raw_expected:
             try:
                 expected = int(raw_expected)
-                if expected < 1:
+                if expected < 0:
                     raise ValueError
             except ValueError:
                 problems.append(
                     f"expected_target_count {raw_expected!r} is not a "
-                    "positive integer")
+                    "non-negative integer")
                 expected = None
         if problems:
             finding("invalid_mapping_row", "; ".join(problems),
@@ -231,15 +246,36 @@ def build_report(ledger_rows, mapping_rows, dag_rows):
             or row.get("mapping_id", "")
             or f"row-{idx}"
         )
-        # Stale: bound revision differs from the ledger's current revision.
-        # Checked only when both sides carry a revision (see docstring).
+        # Revision state (PR #1592 P0): acceptance requires bound ==
+        # current, both non-empty. Missing on either side is `unbound`,
+        # never silently current.
         claim = ledger_claims.get(_claim_key(row))
         bound_rev = row.get("claim_rev_id", "")
         current_rev = claim.get("claim_rev_id", "") if claim else ""
-        mapping["_stale"] = bool(
-            claim is not None and bound_rev and current_rev
-            and bound_rev != current_rev
-        )
+        if claim is None:
+            mapping["_rev_state"] = "unknown_claim"
+        elif not bound_rev or not current_rev:
+            mapping["_rev_state"] = "unbound"
+        elif bound_rev != current_rev:
+            mapping["_rev_state"] = "stale"
+        else:
+            mapping["_rev_state"] = "current"
+        mapping["_stale"] = mapping["_rev_state"] == "stale"
+        if not bound_rev:
+            finding("missing_claim_rev_id",
+                    "mapping row has empty claim_rev_id; acceptance "
+                    "requires an exact revision binding",
+                    line=row.get("_line"),
+                    mapping_id=row.get("mapping_id", ""),
+                    review_status=status,
+                    **_claim_ref(_claim_key(row)))
+        if claim is not None and not current_rev:
+            finding("ledger_missing_claim_rev_id",
+                    "ledger claim has empty claim_rev_id; no mapping "
+                    "can be accepted against it",
+                    line=row.get("_line"),
+                    mapping_id=row.get("mapping_id", ""),
+                    **_claim_ref(_claim_key(row)))
         mapping["_known_claim"] = claim is not None
         if claim is None:
             finding("mapping_unknown_claim",
@@ -256,15 +292,57 @@ def build_report(ledger_rows, mapping_rows, dag_rows):
                     **_node_ref(_node_key(row)))
         valid_mappings.append(mapping)
 
-    # Mixed shapes inside one alternative group: ambiguous AND/OR semantics.
-    group_shapes = defaultdict(set)
+    # Alternative-group consistency (PR #1592 P1): one group = one
+    # interpretation. Mixed shape / bound revision / review status /
+    # expected_target_count, a missing expected count on joint or
+    # alternative, a wrong expected count on exact/bundle/unmapped, or
+    # a target cardinality the shape forbids makes the whole group
+    # inconsistent: it can never complete, disposition its claim, or
+    # map its targets, whatever individual rows say. Mirrors the SQL
+    # mapping_alternative relation, where these are group columns.
+    groups_all = defaultdict(list)
     for m in valid_mappings:
-        group_shapes[(_claim_key(m), m["_group"])].add(m["shape"])
-    for (claim_key, group), shapes in sorted(group_shapes.items()):
-        if len(shapes) > 1:
-            finding("mixed_shape_group",
-                    f"alternative group {group!r} mixes shapes "
-                    f"{sorted(shapes)}; each shape evaluated separately",
+        groups_all[(_claim_key(m), m["_group"])].append(m)
+    group_consistent = {}
+    for (claim_key, group), grows in sorted(groups_all.items()):
+        problems = []
+        for field, label in (("shape", "shapes"),
+                             ("claim_rev_id", "bound revisions"),
+                             ("review_status", "review statuses")):
+            values = {m.get(field, "") for m in grows}
+            if len(values) > 1:
+                problems.append(f"mixed {label} {sorted(values)}")
+        expected_values = {m["_expected"] for m in grows
+                           if m["_expected"] is not None}
+        if len(expected_values) > 1:
+            problems.append(
+                f"mixed expected_target_count {sorted(expected_values)}")
+        shape = grows[0]["shape"]
+        expected = next(iter(expected_values), None)
+        targets = {_node_key(m) for m in grows if m.get("node_id")}
+        if expected is None:
+            problems.append("group has no expected_target_count")
+        if shape in ("joint", "alternative") and expected is not None \
+                and len(targets) > expected:
+            problems.append(
+                f"group references {len(targets)} targets, "
+                f"expected_target_count={expected}")
+        if shape in ("exact", "bundle") and expected not in (None, 1):
+            problems.append(
+                f"shape={shape} expected_target_count={expected}, want 1")
+        if shape == "unmapped" and expected not in (None, 0):
+            problems.append(
+                f"shape=unmapped expected_target_count={expected}, want 0")
+        if shape in ("exact", "bundle") and len(targets) > 1:
+            problems.append(
+                f"shape={shape} group references {len(targets)} targets")
+        if shape == "unmapped" and len(grows) > 1:
+            problems.append("shape=unmapped group has multiple rows")
+        group_consistent[(claim_key, group)] = not problems
+        if problems:
+            finding("inconsistent_alternative_group",
+                    f"alternative group {group!r}: " + "; ".join(problems),
+                    alternative_id=group,
                     **_claim_ref(claim_key))
 
     mappings_by_claim = defaultdict(list)
@@ -282,31 +360,53 @@ def build_report(ledger_rows, mapping_rows, dag_rows):
                            if m["_expected"] is not None]
         expected = max(expected_values) if expected_values else None
         if shape == "joint":
-            # AND: every referenced target present, and the reviewed group
-            # size (when declared) reached.
-            complete = present == referenced and (
-                expected is None or len(present) >= expected)
-        else:  # exact / alternative / bundle: any present target carries it
-            complete = len(present) >= 1
+            # AND: every referenced target present and the present count
+            # exactly the reviewed group size (extra targets are an
+            # inconsistency, not surplus completeness). Expected count is
+            # mandatory for joint (group consistency), so None here means
+            # the group already failed consistency.
+            complete = (present == referenced and expected is not None
+                        and len(present) == expected)
+        elif shape == "alternative":
+            complete = len(present) >= 1  # OR: any one target carries it
+        else:  # exact / bundle: exactly one present target
+            complete = len(present) == 1 and present == referenced
         return complete, len(present), len(referenced), expected
 
     dispositions = {}
     incomplete_groups = []
+    complete_registrations = []   # the ONE predicate's witnesses
     for claim_key in sorted(ledger_claims):
         rows = mappings_by_claim.get(claim_key, [])
-        accepted_current = [m for m in rows
-                            if m["review_status"] == "accepted"
-                            and not m["_stale"]]
+        groups = defaultdict(list)
+        for m in rows:
+            groups[m["_group"]].append(m)
         complete_shapes = set()
         has_incomplete = False
-        groups = defaultdict(list)
-        for m in accepted_current:
-            groups[(m["_group"], m["shape"])].append(m)
-        for (group, shape), group_rows in sorted(groups.items()):
+        for group, group_rows in sorted(groups.items()):
+            shape = group_rows[0]["shape"]
+            # Complete iff consistent + accepted + revision-current +
+            # shape-complete. Any failure: not a registration.
+            if not group_consistent.get((claim_key, group), False):
+                continue
+            if any(m["review_status"] != "accepted" for m in group_rows):
+                continue
+            if any(m["_rev_state"] != "current" for m in group_rows):
+                continue
             complete, present, referenced, expected = group_complete(
                 shape, group_rows)
             if complete:
                 complete_shapes.add(shape)
+                complete_registrations.append({
+                    **_claim_ref(claim_key),
+                    "alternative_id": group,
+                    "shape": shape,
+                    "claim_rev_id": group_rows[0].get("claim_rev_id", ""),
+                    "nodes": [_node_ref(k) for k in sorted(
+                        {_node_key(m) for m in group_rows
+                         if m.get("node_id")})],
+                    "_rows": group_rows,
+                })
             else:
                 has_incomplete = True
                 incomplete_groups.append({
@@ -318,7 +418,8 @@ def build_report(ledger_rows, mapping_rows, dag_rows):
                     "expected_target_count": expected,
                     "missing_nodes": [
                         _node_ref(k) for k in sorted(
-                            {_node_key(m) for m in group_rows} - set(dag_nodes))
+                            {_node_key(m) for m in group_rows
+                             if m.get("node_id")} - set(dag_nodes))
                     ],
                 })
         if "exact" in complete_shapes:
@@ -333,6 +434,13 @@ def build_report(ledger_rows, mapping_rows, dag_rows):
             disposition = "explicitly_unmapped"
         elif has_incomplete:
             disposition = "incomplete_target"
+        elif any(m["review_status"] == "accepted"
+                 and not group_consistent.get(
+                     (claim_key, m["_group"]), False) for m in rows):
+            disposition = "inconsistent_group_only"
+        elif any(m["review_status"] == "accepted"
+                 and m["_rev_state"] == "unbound" for m in rows):
+            disposition = "rev_unbound_only"
         elif any(m["review_status"] == "accepted" for m in rows):
             disposition = "stale_only"  # accepted exists, all stale
         elif any(m["review_status"] == "candidate" for m in rows):
@@ -351,12 +459,13 @@ def build_report(ledger_rows, mapping_rows, dag_rows):
     ]
 
     # ---- DAG-side antijoin ---------------------------------------------------
-    # A node counts as mapped only via an accepted, non-stale mapping from a
-    # known claim. Candidate references never count.
+    # A node counts as mapped only as a target of a COMPLETE registration
+    # (same predicate as claim disposition). Individual accepted rows of
+    # an incomplete/inconsistent/stale/unbound group map nothing.
     accepted_node_keys = {
-        _node_key(m) for m in valid_mappings
-        if m["review_status"] == "accepted" and not m["_stale"]
-        and m["_known_claim"] and m.get("node_id")
+        _node_key(m)
+        for reg in complete_registrations for m in reg["_rows"]
+        if m.get("node_id")
     }
     candidate_node_keys = {
         _node_key(m) for m in valid_mappings
@@ -424,11 +533,24 @@ def build_report(ledger_rows, mapping_rows, dag_rows):
     stale_mappings.sort(key=lambda s: (s["paper_id"], s["claim_id"],
                                        s["mapping_id"]))
 
+    unbound_mappings = [
+        {
+            "mapping_id": m.get("mapping_id", ""),
+            **_claim_ref(_claim_key(m)),
+            "bound_claim_rev_id": m.get("claim_rev_id", ""),
+            "current_claim_rev_id":
+                ledger_claims[_claim_key(m)].get("claim_rev_id", ""),
+            "shape": m["shape"],
+            "review_status": m["review_status"],
+        }
+        for m in valid_mappings if m["_rev_state"] == "unbound"
+    ]
+    unbound_mappings.sort(key=lambda s: (s["paper_id"], s["claim_id"],
+                                         s["mapping_id"]))
+
     explicitly_unmapped_by_reason = Counter(
-        m["unmapped_reason"] for m in valid_mappings
-        if m["review_status"] == "accepted" and not m["_stale"]
-        and m["shape"] == "unmapped" and m["_known_claim"]
-        and dispositions.get(_claim_key(m)) == "explicitly_unmapped"
+        reg["_rows"][0]["unmapped_reason"]
+        for reg in complete_registrations if reg["shape"] == "unmapped"
     )
 
     findings.sort(key=lambda f: (f["code"], f.get("line") or 0, f["detail"]))
@@ -464,7 +586,13 @@ def build_report(ledger_rows, mapping_rows, dag_rows):
         "explicitly_unmapped_by_reason":
             dict(sorted(explicitly_unmapped_by_reason.items())),
         "incomplete_groups": incomplete_groups,
+        "complete_registrations": [
+            {k: v for k, v in reg.items() if k != "_rows"}
+            for reg in complete_registrations
+        ],
+        "complete_registration_count": len(complete_registrations),
         "stale_mappings": stale_mappings,
+        "unbound_mappings": unbound_mappings,
         "dag_side": {
             "nodes_with_accepted_mapping":
                 len(set(dag_nodes) & accepted_node_keys),

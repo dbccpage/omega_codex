@@ -23,6 +23,8 @@
     "mapped_bundle": 0,
     "explicitly_unmapped": 0,
     "incomplete_target": 0,
+    "inconsistent_group_only": 0,
+    "rev_unbound_only": 0,
     "stale_only": 0,
     "candidate_only": 86,
     "rejected_only": 0,
@@ -810,7 +812,10 @@
   ],
   "explicitly_unmapped_by_reason": {},
   "incomplete_groups": [],
+  "complete_registrations": [],
+  "complete_registration_count": 0,
   "stale_mappings": [],
+  "unbound_mappings": [],
   "dag_side": {
     "nodes_with_accepted_mapping": 0,
     "nodes_without_accepted_mapping": [

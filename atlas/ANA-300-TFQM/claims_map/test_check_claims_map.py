@@ -47,7 +47,9 @@ def mapping_row(mid, claim, shape, node="", status="accepted", rev="r1",
             "claim_rev_id": rev, "alternative_id": group or mid,
             "shape": shape, "dag_version": dag_version if node else "",
             "node_id": node, "fidelity": fidelity if node else "",
-            "unmapped_reason": reason, "expected_target_count": expected,
+            "unmapped_reason": reason,
+            "expected_target_count": expected or {
+                "exact": "1", "bundle": "1", "unmapped": "0"}.get(shape, "1"),
             "review_status": status,
             "reviewer": "reviewer-1" if status == "accepted" else ""}
 
@@ -148,8 +150,8 @@ class TestDispositions(CheckerTestCase):
     def test_alternative_requires_only_one_target(self):
         ledger = [ledger_row("ONE-02")]
         mapping = [
-            mapping_row("m1", "ONE-02", "alternative", node="N1", group="g1"),
-            mapping_row("m2", "ONE-02", "alternative", node="N2", group="g1"),
+            mapping_row("m1", "ONE-02", "alternative", node="N1", group="g1", expected="2"),
+            mapping_row("m2", "ONE-02", "alternative", node="N2", group="g1", expected="2"),
         ]
         # OR semantics: one present target carries the claim.
         report = self.report(ledger, mapping, [dag_row("N2")])
@@ -415,6 +417,157 @@ class TestCli(CheckerTestCase):
             capture_output=True, text=True)
         self.assertEqual(proc.returncode, 2)
 
+
+
+
+class TestPr1592Repairs(CheckerTestCase):
+    """Adversarial fixtures for the PR #1592 review findings."""
+
+    def test_missing_bound_revision_fails_acceptance(self):
+        # P0: flipping review_status to accepted on a rev-less row must
+        # not disposition the claim or map the node.
+        report = self.report(
+            [ledger_row("TFQM-01", rev="f22e008146df7e74")],
+            [mapping_row("m1", "TFQM-01", "exact", node="N1", rev="")],
+            [dag_row("N1")],
+        )
+        self.assertEqual(report["disposition_counts"]["mapped_exact"], 0)
+        self.assertEqual(report["disposition_counts"]["rev_unbound_only"], 1)
+        self.assertEqual(report["undispositioned_count"], 1)
+        self.assertEqual(report["complete_registration_count"], 0)
+        self.assertEqual(report["dag_side"]["nodes_with_accepted_mapping"], 0)
+        codes = {f["code"] for f in report["integrity_findings"]}
+        self.assertIn("missing_claim_rev_id", codes)
+        self.assertEqual(len(report["unbound_mappings"]), 1)
+
+    def test_missing_ledger_revision_fails_acceptance(self):
+        report = self.report(
+            [ledger_row("TFQM-01", rev="")],
+            [mapping_row("m1", "TFQM-01", "exact", node="N1", rev="r1")],
+            [dag_row("N1")],
+        )
+        self.assertEqual(report["disposition_counts"]["rev_unbound_only"], 1)
+        self.assertEqual(report["complete_registration_count"], 0)
+        codes = {f["code"] for f in report["integrity_findings"]}
+        self.assertIn("ledger_missing_claim_rev_id", codes)
+
+    def test_candidate_missing_revision_is_finding_not_silent(self):
+        report = self.report(
+            [ledger_row("TFQM-01")],
+            [mapping_row("m1", "TFQM-01", "alternative", node="N1",
+                         status="candidate", rev="", expected="1")],
+            [dag_row("N1")],
+        )
+        self.assertEqual(report["disposition_counts"]["candidate_only"], 1)
+        codes = {f["code"] for f in report["integrity_findings"]}
+        self.assertIn("missing_claim_rev_id", codes)
+
+    def test_incomplete_joint_maps_neither_claim_nor_present_target(self):
+        # P1 findings 2+3: one of two joint targets present.
+        report = self.report(
+            [ledger_row("DA-04")],
+            [mapping_row("m1", "DA-04", "joint", node="N1", group="g1",
+                         fidelity="partial", expected="2"),
+             mapping_row("m2", "DA-04", "joint", node="N2", group="g1",
+                         fidelity="partial", expected="2")],
+            [dag_row("N1")],
+        )
+        self.assertEqual(
+            report["disposition_counts"]["incomplete_target"], 1)
+        self.assertEqual(report["complete_registration_count"], 0)
+        # Present target N1 is NOT mapped on the DAG side.
+        self.assertEqual(report["dag_side"]["nodes_with_accepted_mapping"], 0)
+        self.assertEqual(
+            report["dag_side"]["nodes_without_accepted_mapping"],
+            [{"dag_version": "v2", "node_id": "N1"}])
+
+    def test_joint_extra_target_beyond_expected_is_inconsistent(self):
+        report = self.report(
+            [ledger_row("DA-04")],
+            [mapping_row("m1", "DA-04", "joint", node="N1", group="g1",
+                         fidelity="partial", expected="1"),
+             mapping_row("m2", "DA-04", "joint", node="N2", group="g1",
+                         fidelity="partial", expected="1")],
+            [dag_row("N1"), dag_row("N2")],
+        )
+        self.assertEqual(
+            report["disposition_counts"]["inconsistent_group_only"], 1)
+        self.assertEqual(report["dag_side"]["nodes_with_accepted_mapping"], 0)
+
+    def test_mixed_shape_group_rejected(self):
+        report = self.report(
+            [ledger_row("ONE-01")],
+            [mapping_row("m1", "ONE-01", "joint", node="N1", group="g1",
+                         fidelity="partial", expected="2"),
+             mapping_row("m2", "ONE-01", "alternative", node="N2",
+                         group="g1", fidelity="partial", expected="2")],
+            [dag_row("N1"), dag_row("N2")],
+        )
+        self.assertEqual(
+            report["disposition_counts"]["inconsistent_group_only"], 1)
+        self.assertEqual(report["complete_registration_count"], 0)
+        self.assertEqual(report["dag_side"]["nodes_with_accepted_mapping"], 0)
+        codes = {f["code"] for f in report["integrity_findings"]}
+        self.assertIn("inconsistent_alternative_group", codes)
+
+    def test_mixed_review_status_group_rejected(self):
+        report = self.report(
+            [ledger_row("ONE-01")],
+            [mapping_row("m1", "ONE-01", "joint", node="N1", group="g1",
+                         fidelity="partial", expected="2"),
+             mapping_row("m2", "ONE-01", "joint", node="N2", group="g1",
+                         fidelity="partial", expected="2",
+                         status="candidate")],
+            [dag_row("N1"), dag_row("N2")],
+        )
+        self.assertEqual(report["complete_registration_count"], 0)
+        self.assertEqual(report["dag_side"]["nodes_with_accepted_mapping"], 0)
+        self.assertEqual(report["undispositioned_count"], 1)
+
+    def test_mixed_expected_count_group_rejected(self):
+        report = self.report(
+            [ledger_row("ONE-01")],
+            [mapping_row("m1", "ONE-01", "joint", node="N1", group="g1",
+                         fidelity="partial", expected="2"),
+             mapping_row("m2", "ONE-01", "joint", node="N2", group="g1",
+                         fidelity="partial", expected="3")],
+            [dag_row("N1"), dag_row("N2")],
+        )
+        self.assertEqual(
+            report["disposition_counts"]["inconsistent_group_only"], 1)
+
+    def test_mixed_bound_revision_group_rejected(self):
+        report = self.report(
+            [ledger_row("ONE-01", rev="r1")],
+            [mapping_row("m1", "ONE-01", "joint", node="N1", group="g1",
+                         fidelity="partial", expected="2", rev="r1"),
+             mapping_row("m2", "ONE-01", "joint", node="N2", group="g1",
+                         fidelity="partial", expected="2", rev="r0")],
+            [dag_row("N1"), dag_row("N2")],
+        )
+        self.assertEqual(report["complete_registration_count"], 0)
+        self.assertEqual(report["undispositioned_count"], 1)
+
+    def test_missing_expected_count_group_rejected(self):
+        row = mapping_row("m1", "ONE-01", "joint", node="N1", group="g1",
+                          fidelity="partial", expected="2")
+        row["expected_target_count"] = ""
+        report = self.report([ledger_row("ONE-01")], [row], [dag_row("N1")])
+        self.assertEqual(
+            report["disposition_counts"]["inconsistent_group_only"], 1)
+
+    def test_complete_joint_maps_claim_and_all_targets(self):
+        report = self.report(
+            [ledger_row("DA-04")],
+            [mapping_row("m1", "DA-04", "joint", node="N1", group="g1",
+                         fidelity="partial", expected="2"),
+             mapping_row("m2", "DA-04", "joint", node="N2", group="g1",
+                         fidelity="partial", expected="2")],
+            [dag_row("N1"), dag_row("N2"), dag_row("N3")],
+        )
+        self.assertEqual(report["disposition_counts"]["mapped_joint"], 1)
+        self.assertEqual(report["complete_registration_count"], 1)
+        self.assertEqual(report["dag_side"]["nodes_with_accepted_mapping"], 2)
 
 if __name__ == "__main__":
     unittest.main()
