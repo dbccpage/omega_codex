@@ -5372,7 +5372,7 @@
       ],
       "execution_status": "Source reading only; no builds, test runs, mathematical verification or source copying.",
       "close_review_round": 3,
-      "close_review_source": "anomalon_code/certificates_close_review_round3.json",
+      "close_review_source": "certificates_close_review_round3.json",
       "summary": "Packet-bound evidence facade: certify_checked_packet delegates to CheckedPacket evidence certification; AuthorityVerdict transcribes terminal, seven guards and replay hash while constructor-produced effect remains None. The file also includes unrelated bounded-count admission records and tests.",
       "why_relevant": "Relevant to keeping a checked mathematical certificate separate from execution permission or authority, and to preserving packet-bound evidence in normal-form receipts."
     },
@@ -5522,7 +5522,7 @@
       ],
       "execution_status": "Source reading only; no builds, test runs, mathematical verification or source copying.",
       "close_review_round": 3,
-      "close_review_source": "anomalon_code/certificates_close_review_round3.json",
+      "close_review_source": "certificates_close_review_round3.json",
       "summary": "Exact closure certificate serialization and interval diagnostics. Exact zero Gamma2 is Closed; positive Gamma2 is Open. Rational intervals touching zero without being identically zero remain indeterminate, while malformed or negative enclosures are refused.",
       "why_relevant": "Useful finite exact-zero versus uncertainty distinction for obstruction routes; it avoids interpreting small floating values or a positive midpoint as proof of closure."
     },
@@ -5766,7 +5766,7 @@
       ],
       "execution_status": "Source reading only; no builds, test runs, mathematical verification or source copying.",
       "close_review_round": 3,
-      "close_review_source": "anomalon_code/certificates_close_review_round3.json",
+      "close_review_source": "certificates_close_review_round3.json",
       "summary": "Finite exact Meron certificate verifier: validates configuration IDs and sector partition, checks nonnegative rational amplitudes and signs, verifies full fixed-point-free involution coverage with equal amplitudes/opposite signs, recomputes partition sums, derives non-meron move classes preserving amplitude/sign, and separately checks observable invariance on cancelling pairs.",
       "why_relevant": "A concrete sum-preserving reduction and observable-descent gate. It supplies actual arithmetic and coverage checks rather than only an exact-cancellation label or artifact hash."
     },
@@ -6827,7 +6827,7 @@
       ],
       "validation_limit": "Source reviewed; no legacy source executed, Lean elaboration performed, Rust package built, or theorem axiom dependencies computed.",
       "close_review_round": 2,
-      "close_review_source": "anomalon_code/close_review_round2.json",
+      "close_review_source": "close_review_round2.json",
       "summary": "Exact BigUint factorial with argument ceiling, complete-enumeration budget gate, lexicographic next-permutation and lazy Permutations iterator including one empty permutation.",
       "why_relevant": "Explains the completeness, refusal and tie-order dependencies of the joint normalizer. Omega can use its existing Python itertools rather than import a Rust combinatorics package."
     },
@@ -11693,7 +11693,7 @@
       ],
       "validation_limit": "Source reading only; no source execution, dependency installation, Lean elaboration, builds, tests or source copies.",
       "close_review_round": 3,
-      "close_review_source": "anomalon_code/close_review_round3.json",
+      "close_review_source": "close_review_round3.json",
       "summary": "Inspected private verified L1 certificate type and exact replay path: every scalar denominator and vector/matrix dimension, positive weights, primal residual, dual box/annihilator constraints and matching primal/dual objectives.",
       "why_relevant": "Strong comparator for the existing Omega quotient certificate checker; use its acceptance obligations to identify gaps rather than import another full functional layer."
     },
@@ -12077,7 +12077,7 @@
       ],
       "validation_limit": "Source reading only; no source execution, dependency installation, Lean elaboration, builds, tests or source copies.",
       "close_review_round": 3,
-      "close_review_source": "anomalon_code/close_review_round3.json",
+      "close_review_source": "close_review_round3.json",
       "summary": "Rational question-row-space report quotient with RREF basis, pivot-coordinate section, decoder, kernel projection and exact operator-descent replay.",
       "why_relevant": "A plausible later normal form for a declared finite family of linear questions, subject to an explicit linear/rank task and comparison class; it does not derive linearity or an observer from primitive difference."
     },
@@ -14821,7 +14821,7 @@
       ],
       "validation_limit": "Source reading only; no source execution, dependency installation, Lean elaboration, builds, tests or source copies.",
       "close_review_round": 3,
-      "close_review_source": "anomalon_code/close_review_round3.json",
+      "close_review_source": "close_review_round3.json",
       "summary": "Finite rational C1/im(d0) quotient and descended d1, separate H1 quotient, context-bound class coordinates, exact/genuinely closed/nonclosed diagnosis, shift receipts and commuting-map transport receipts.",
       "why_relevant": "Substantive reference for later rational quotient adapters, while Omega already owns the corresponding abstract repair quotient, closure descent and transport claims."
     },
@@ -18818,7 +18818,7 @@
       ],
       "validation_limit": "Source reviewed; no legacy source executed, Lean elaboration performed, Rust package built, or theorem axiom dependencies computed.",
       "close_review_round": 2,
-      "close_review_source": "anomalon_code/close_review_round2.json",
+      "close_review_source": "close_review_round2.json",
       "summary": "An i128 invariant-factor elimination kernel and rational-boundary-to-integer conversion, exposing torsion coefficients in degrees zero and one of a supplied three-term chain complex; includes finite matrix/torsion/refusal tests.",
       "why_relevant": "Relevant as a cautionary source and torsion motivation, but its advertised typed-overflow boundary has concrete unchecked operations; a separate BigInt implementation already exists."
     },
@@ -21290,7 +21290,7 @@
       ],
       "validation_limit": "Source reviewed; no legacy source executed, Lean elaboration performed, Rust package built, or theorem axiom dependencies computed.",
       "close_review_round": 2,
-      "close_review_source": "anomalon_code/close_review_round2.json",
+      "close_review_source": "close_review_round2.json",
       "summary": "Rational square-table root-column normalization, full permutation-orbit minimization after each relabeling, optional decoration, and fixed-target alignment returning Some witness or complete None.",
       "why_relevant": "Useful source comparison, but Omega already owns formal root normalization and executable orbit enumeration. Reuse those owners and reconcile conventions before any later rational/gauge adapter."
     },
@@ -21616,7 +21616,7 @@
       ],
       "validation_limit": "Source reviewed; no legacy source executed, Lean elaboration performed, Rust package built, or theorem axiom dependencies computed.",
       "close_review_round": 2,
-      "close_review_source": "anomalon_code/close_review_round2.json",
+      "close_review_source": "close_review_round2.json",
       "summary": "Exact lexicographic minimum of an ordered tuple of square tables under one shared finite vertex permutation; returns a witnessing permutation and examined count, with optional transported decoration.",
       "why_relevant": "Best direct source for the next joint-table normal-form slice. It adds joint incidence and a witness beyond Omega existing single-table orbit census."
     },
@@ -21844,7 +21844,7 @@
       ],
       "validation_limit": "Source reviewed; no legacy source executed, Lean elaboration performed, Rust package built, or theorem axiom dependencies computed.",
       "close_review_round": 2,
-      "close_review_source": "anomalon_code/close_review_round2.json",
+      "close_review_source": "close_review_round2.json",
       "summary": "Lawful-semiring matrix product and finite square-table push-forward via incidence matrices, validating a total bounded endpoint map; starts nonempty-block partition validation.",
       "why_relevant": "Necessary provenance for how canonicalization transports tables, but direct permutation relabeling already exists in Omega and avoids importing general aggregation machinery."
     },
@@ -22077,7 +22077,7 @@
       ],
       "validation_limit": "Source reviewed; no legacy source executed, Lean elaboration performed, Rust package built, or theorem axiom dependencies computed.",
       "close_review_round": 2,
-      "close_review_source": "anomalon_code/close_review_round2.json",
+      "close_review_source": "close_review_round2.json",
       "summary": "BigInt Smith normal form with tracked row/column transformations, positive divisible diagonal invariants, exact U*A*V=D verification, bounded repeated pivot repair, integer conversion and explicitly uncertified sparse gcd heuristic; inspected substantive inline tests.",
       "why_relevant": "Better future integer normal-form owner than the i128 homology kernel. Defer until a reviewed Omega task needs integer torsion or matrix normal forms."
     },
@@ -32519,7 +32519,7 @@
       ],
       "execution_status": "Source reading only; no builds, test runs, mathematical verification or source copying.",
       "close_review_round": 3,
-      "close_review_source": "anomalon_code/certificates_close_review_round3.json",
+      "close_review_source": "certificates_close_review_round3.json",
       "summary": "Deterministic JSON-envelope encoding with sorted object keys and preserved array order, ASCII text/domain validation, float refusal and SHA-256 content identifiers. It intentionally narrows Python parity to an admitted ASCII/integer domain rather than approximating Unicode normalization.",
       "why_relevant": "An actual serialization canonicalizer candidate for normal-form receipts: the equivalence being erased is map insertion order plus declared identifier normalization, not semantic program equivalence."
     },
@@ -37388,7 +37388,7 @@
       ],
       "execution_status": "Source reading only; no builds, test runs, mathematical verification or source copying.",
       "close_review_round": 3,
-      "close_review_source": "anomalon_code/certificates_close_review_round3.json",
+      "close_review_source": "certificates_close_review_round3.json",
       "summary": "Exact Gaussian-rational amplitude projection to normalized squared magnitudes, equality of projection fibers, declared finite unit-group orbit enumeration, zero-extended linear-map descent classification with explicit cancel/reinforce witnesses, and bounded rational/Gaussian lift construction.",
       "why_relevant": "A substantive quotient/descent candidate with an explicit observation map, a nontrivial obstruction witness and a proper image subset of the rational simplex. It makes the quadratic readout an admission rather than deriving it."
     },
@@ -38913,7 +38913,7 @@
       ],
       "execution_status": "Source reading only; no builds, test runs, mathematical verification or source copying.",
       "close_review_round": 3,
-      "close_review_source": "anomalon_code/certificates_close_review_round3.json",
+      "close_review_source": "certificates_close_review_round3.json",
       "summary": "Primal/dual witness checker for weighted trace-norm quotient defects on finite graphs. It checks Hermitian trace-zero defects, declared trace-zero or all-Hermitian repair spaces, PSD residual splits, dual operator balls and admissible divergence, returning an exact quotient value only when upper and lower bounds match. Diagonal and single-cycle certificate constructors are provided.",
       "why_relevant": "A meaningful task-relative minimum and quotient-norm candidate: the comparison class is the declared matrix repair space and the objective is a specified weighted half trace norm. Distinct repair spaces have distinct dual feasibility conditions."
     },
@@ -39047,7 +39047,7 @@
       ],
       "execution_status": "Source reading only; no builds, test runs, mathematical verification or source copying.",
       "close_review_round": 3,
-      "close_review_source": "anomalon_code/certificates_close_review_round3.json",
+      "close_review_source": "certificates_close_review_round3.json",
       "summary": "Operator-valued observer adapter assembling actual channel-comparison defects and the image of a declared traceless-Hermitian vertex repair basis. Witness verification delegates to exact functional owners; additional APIs verify repair-image transport, 2-cell chain closure and edge/face-channel transport.",
       "why_relevant": "A strong operational-specification source linking concrete data to an algebraic repair image and requiring paid commutation/transport witnesses. It explicitly separates Hermitian perturbations from physical density states."
     },
@@ -41611,7 +41611,7 @@
           "fact": "Current formal quotient claims do not establish this complete Euclidean Hodge decomposition merely by analogy."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
           "line_ranges_inclusive": [
             {
               "start": 386,
@@ -41621,7 +41621,7 @@
           "fact": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
           "line_ranges_inclusive": [
             {
               "start": 775,
@@ -41643,7 +41643,7 @@
       ],
       "validation_limit": "Source reading only; no source execution, dependency installation, Lean elaboration, builds, tests or source copies.",
       "close_review_round": 3,
-      "close_review_source": "anomalon_code/close_review_round3.json",
+      "close_review_source": "close_review_round3.json",
       "summary": "Independent exact rational Hodge checker verifies dimensions, chain law, potential-to-component images, full reconstruction, harmonic kernels and pairwise Euclidean orthogonality, returning a private verified token.",
       "why_relevant": "Strong candidate specification for accepting a future Hodge certificate, preserving the distinction between unique components and nonunique potentials."
     },
@@ -42010,15 +42010,15 @@
       ],
       "omega_overlap": [
         {
-          "path": "research/route/2026-11-06-admission-replay-report.md",
+          "path": "../../../06_wdp/route/2026-11-06-admission-replay-report.md",
           "fact": "Existing source-bound replay discipline is the architectural owner to consult before introducing another receipt schema."
         },
         {
-          "path": "docs/zero_equivalence_verification.json",
+          "path": "../../../01_pregenesis/lean_receipts_zero_equivalence_verification.json",
           "fact": "Existing theorem-source receipt has a different role from runtime carrier commitment; keep those evidence types distinct."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
           "line_ranges_inclusive": [
             {
               "start": 386,
@@ -42028,7 +42028,7 @@
           "fact": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
           "line_ranges_inclusive": [
             {
               "start": 775,
@@ -42050,7 +42050,7 @@
       ],
       "validation_limit": "Source reading only; no source execution, dependency installation, Lean elaboration, builds, tests or source copies.",
       "close_review_round": 3,
-      "close_review_source": "anomalon_code/close_review_round3.json",
+      "close_review_source": "close_review_round3.json",
       "summary": "Versioned exact rational Hodge requests/results with explicit question, scalar/quotient/scope premises, canonical wire matrices, resource limits, header equality and recomputed carrier commitment before fresh mathematical replay.",
       "why_relevant": "Useful reference for receipt acceptance and honest provenance boundaries; a future small normal-form receipt should reuse only the requirements it actually needs."
     },
@@ -42408,7 +42408,7 @@
       ],
       "validation_limit": "Source reading only; no source execution, dependency installation, Lean elaboration, builds, tests or source copies.",
       "close_review_round": 3,
-      "close_review_source": "anomalon_code/close_review_round3.json",
+      "close_review_source": "close_review_round3.json",
       "summary": "Bounded rational weighted-L1 quotient solver wrapper independently verified by omega_functional, plus local-absolute-mass collisions whose exact/closed/nonclosed classes are recomputed through supplied cochain data.",
       "why_relevant": "Useful comparator for current Omega L1 solver/checker and local/global examples, but importing it would duplicate existing Python ownership."
     },
@@ -42866,7 +42866,7 @@
           "fact": "Existing dual certificates and optimality are for the declared weighted L1 residual, not Euclidean orthogonal projection."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
           "line_ranges_inclusive": [
             {
               "start": 386,
@@ -42876,7 +42876,7 @@
           "fact": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
           "line_ranges_inclusive": [
             {
               "start": 775,
@@ -42898,7 +42898,7 @@
       ],
       "validation_limit": "Source reading only; no source execution, dependency installation, Lean elaboration, builds, tests or source copies.",
       "close_review_round": 3,
-      "close_review_source": "anomalon_code/close_review_round3.json",
+      "close_review_source": "close_review_round3.json",
       "summary": "Solves exact rational unweighted Euclidean Hodge components by two normal-equation systems, forms harmonic residual and invokes an independent certificate checker on the same caller-owned arithmetic budget.",
       "why_relevant": "Later Hodge certificate/reference candidate, but Omega already contains exact rational and numerical Hodge implementations. Inspect and reconcile the existing owners before proposing any implementation; no new solver is presumed needed."
     },
@@ -43159,7 +43159,7 @@
       ],
       "validation_limit": "Source reading only; no source execution, dependency installation, Lean elaboration, builds, tests or source copies.",
       "close_review_round": 3,
-      "close_review_source": "anomalon_code/close_review_round3.json",
+      "close_review_source": "close_review_round3.json",
       "summary": "Inspected exact two-phase simplex construction for primal and dual L1 quotient programs with Bland tie rules and functional certificate replay, the curved-verifier orchestration, and ordinary solver regression tests.",
       "why_relevant": "Detailed comparison source for existing exact L1 optimization and the strict separation between flat quotient and curved representative-level problems."
     },
@@ -45051,7 +45051,7 @@
       ],
       "execution_status": "Source reading only; no builds, test runs, mathematical verification or source copying.",
       "close_review_round": 3,
-      "close_review_source": "anomalon_code/certificates_close_review_round3.json",
+      "close_review_source": "certificates_close_review_round3.json",
       "summary": "Input-bound finite moment certificate protocol. It validates Pauli support, arity, dimensions and canonical rationals; constructs the declared cycle differential; recomputes product-distance witness arithmetic; hashes the request; and verifies by comparing a recomputed certificate against an independently supplied expected contract.",
       "why_relevant": "A useful pattern for binding normal-form premises to verifier expectations so rehashing altered data cannot silently change support/error assumptions. It distinguishes finite correlation/product-distance evidence from entanglement and laboratory coverage."
     },
@@ -50015,7 +50015,7 @@
       ],
       "execution_status": "Source reading only; no builds, test runs, mathematical verification or source copying.",
       "close_review_round": 3,
-      "close_review_source": "anomalon_code/certificates_close_review_round3.json",
+      "close_review_source": "certificates_close_review_round3.json",
       "summary": "Partition result DTO plus a PartitionWitness constructor checking nonempty classes, in-range unique state membership, complete coverage and agreement of class_map. It also defines generic bounded-count records and source tests.",
       "why_relevant": "Useful basic certificate for finite partition well-formedness and a clear boundary between a partition table and a semantically adequate quotient."
     },
@@ -50120,7 +50120,7 @@
       ],
       "execution_status": "Source reading only; no builds, test runs, mathematical verification or source copying.",
       "close_review_round": 3,
-      "close_review_source": "anomalon_code/certificates_close_review_round3.json",
+      "close_review_source": "certificates_close_review_round3.json",
       "summary": "Exact nonnegative scalar/interval wrapper carrying quotient and carrier hashes. A constructor consumes VerifiedExactPhi1, while try_new and try_induced only check rational validity and nonnegativity; induced labels are stored as public booleans.",
       "why_relevant": "Relevant as both an exact-arithmetic admission pattern and a concrete warning that quotient bindings and an induced-norm label are weaker than a replayed quotient-norm certificate."
     },
@@ -62124,7 +62124,7 @@
       ],
       "validation_limit": "Source reviewed; no legacy source executed, Lean elaboration performed, Rust package built, or theorem axiom dependencies computed.",
       "close_review_round": 2,
-      "close_review_source": "anomalon_code/close_review_round2.json",
+      "close_review_source": "close_review_round2.json",
       "summary": "Checks decorations travel under the same witnessing permutation for raw and gauge orbits, target-fixed alignment, budget refusal before callback effects and empty-table decoration; then generic capacity scaffolding.",
       "why_relevant": "Good reference for the later decoration extension; avoid expanding the first joint-table slice before scalar tables and witness semantics are agreed."
     },
@@ -62410,7 +62410,7 @@
       ],
       "validation_limit": "Source reviewed; no legacy source executed, Lean elaboration performed, Rust package built, or theorem axiom dependencies computed.",
       "close_review_round": 2,
-      "close_review_source": "anomalon_code/close_review_round2.json",
+      "close_review_source": "close_review_round2.json",
       "summary": "Independent relabeling helper and substantive cases for shared permutations, full three-table orbit minima, a 140-bit entry, witness replay, all six relabeled inputs, malformed shapes, incomplete budgets, empty carrier and ties; then unrelated capacity scaffolding.",
       "why_relevant": "Useful acceptance-case specification for a small independent Omega joint normalizer, preserving the distinction between real algorithm tests and generic appended scaffolding."
     },
@@ -67308,7 +67308,7 @@
       ],
       "execution_status": "Source reading only; no builds, test runs, mathematical verification or source copying.",
       "close_review_round": 3,
-      "close_review_source": "anomalon_code/certificates_close_review_round3.json",
+      "close_review_source": "certificates_close_review_round3.json",
       "summary": "Cross-language regression suite loading Python-generated fixtures and comparing Rust identifiers for operation specs, colours, operand references, raw envelopes and observer declarations; also checks catalog uniqueness and includes unrelated bounded-count tests.",
       "why_relevant": "Useful parity-check design for a proposed receipt canonicalizer, especially distinguishing encoding agreement from mathematical correctness or global equivalence."
     },
@@ -72534,7 +72534,7 @@
           "fact": "A separately agreed Hodge slice can adapt these mathematical cases into the existing repository test conventions without importing unrelated capacity scaffolding."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
           "line_ranges_inclusive": [
             {
               "start": 386,
@@ -72544,7 +72544,7 @@
           "fact": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
           "line_ranges_inclusive": [
             {
               "start": 775,
@@ -72566,7 +72566,7 @@
       ],
       "validation_limit": "Source reading only; no source execution, dependency installation, Lean elaboration, builds, tests or source copies.",
       "close_review_round": 3,
-      "close_review_source": "anomalon_code/close_review_round3.json",
+      "close_review_source": "close_review_round3.json",
       "summary": "Substantive exact Hodge regression and forgery cases for filled/unfilled triangles, disconnected gauges, tiny rational perturbations, wrong components, nonharmonic residuals, shared fuel, bad chain/shape/scalars and all-three-components example; appended generic capacity tests.",
       "why_relevant": "Good future Hodge acceptance suite specification, especially to prevent component relabeling and epsilon-based false acceptance."
     },
@@ -72697,11 +72697,11 @@
       ],
       "omega_overlap": [
         {
-          "path": "research/route/2026-11-06-admission-replay-report.md",
+          "path": "../../../06_wdp/route/2026-11-06-admission-replay-report.md",
           "fact": "Adapt source/claim binding attack patterns only after comparing existing replay obligations; source hashes and carrier hashes have different meanings."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/code/ddc/cochain.py",
           "line_ranges_inclusive": [
             {
               "start": 386,
@@ -72711,7 +72711,7 @@
           "fact": "hodge_split already computes exact/coexact/harmonic components with Fraction normal equations; solve_consistent sets free coordinates to zero. This is an actual existing implementation, not just L1 quotient overlap."
         },
         {
-          "path": "atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
+          "path": "atlas/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/code/oe_prime_algorithms.py",
           "line_ranges_inclusive": [
             {
               "start": 775,
@@ -72733,7 +72733,7 @@
       ],
       "validation_limit": "Source reading only; no source execution, dependency installation, Lean elaboration, builds, tests or source copies.",
       "close_review_round": 3,
-      "close_review_source": "anomalon_code/close_review_round3.json",
+      "close_review_source": "close_review_round3.json",
       "summary": "Hodge packet round-trip and replay cases with source/header/carrier mutations, forbidden scalar/scope claims, exact-string wire enforcement, malformed matrix entries, resource limits and unknown availability; appended generic capacity scaffolding.",
       "why_relevant": "Useful acceptance checklist for any later source-bound normal-form certificate wire protocol."
     },
