@@ -1,4 +1,4 @@
-import WitnessedDifference.Obstruction
+import Aleph.«1.1.2.0.0.Obstruction»
 
 /-!
 # Growth of the repair cost under restriction and subdivision

@@ -1,0 +1,178 @@
+{
+  "gates": [
+    {
+      "denominator": "aliases in prompt App.A + bounded links",
+      "evidence": "real: review.md relocation verified; synthetic alias fixture",
+      "id": "Q01",
+      "missing_witness_or_failing_example": "full tree alias table not fetched",
+      "status": "PARTIAL"
+    },
+    {
+      "denominator": "526 units, all unreviewed",
+      "evidence": "real segmentation+counts; duplicate Part VI headings found",
+      "id": "Q02",
+      "missing_witness_or_failing_example": "human disposition review absent (not invented)",
+      "status": "PARTIAL"
+    },
+    {
+      "denominator": "135 ledger rows",
+      "evidence": "real matched/ledger-only counts; synthetic unmapped control",
+      "id": "Q03",
+      "missing_witness_or_failing_example": "accepted registration = 0 by design here",
+      "status": "PARTIAL"
+    },
+    {
+      "denominator": "six cases",
+      "evidence": "real C1 definition context; synthetic changed-definition control",
+      "id": "Q04",
+      "missing_witness_or_failing_example": "typed term revisions for all units absent",
+      "status": "PARTIAL"
+    },
+    {
+      "denominator": "synthetic control",
+      "evidence": "synthetic only",
+      "id": "Q05",
+      "missing_witness_or_failing_example": "real split/merge history not in fetched set",
+      "status": "PARTIAL"
+    },
+    {
+      "denominator": "C3 joint inference",
+      "evidence": "real C3 (statement-level); synthetic cycle control",
+      "id": "Q06",
+      "missing_witness_or_failing_example": "grouped-premise attestation source not fetched",
+      "status": "PARTIAL"
+    },
+    {
+      "denominator": "finite synthetic control",
+      "evidence": "synthetic only (per §9 finite control)",
+      "id": "Q07",
+      "missing_witness_or_failing_example": "real binder-scope data absent",
+      "status": "PARTIAL"
+    },
+    {
+      "denominator": "named Lean declarations",
+      "evidence": "real pointers read in IndependentComparison.lean; synthetic control",
+      "id": "Q08",
+      "missing_witness_or_failing_example": "no Lean re-run; TwoShipMemory/Future/NormalForms not fetched",
+      "status": "PARTIAL"
+    },
+    {
+      "denominator": "fetched custody set",
+      "evidence": "real sha256 manifest; synthetic custody controls",
+      "id": "Q09",
+      "missing_witness_or_failing_example": "mirror/deleted-source live check absent",
+      "status": "PARTIAL"
+    },
+    {
+      "denominator": "synthetic control",
+      "evidence": "synthetic only",
+      "id": "Q10",
+      "missing_witness_or_failing_example": "real retraction route data absent",
+      "status": "PARTIAL"
+    },
+    {
+      "denominator": "finite synthetic control",
+      "evidence": "synthetic only (per §9)",
+      "id": "Q11",
+      "missing_witness_or_failing_example": "real equivalence proposals absent",
+      "status": "PARTIAL"
+    },
+    {
+      "denominator": "TS-01 two occurrences",
+      "evidence": "real clause comparison C2; synthetic domain-change",
+      "id": "Q12",
+      "missing_witness_or_failing_example": "domain-change re-comparison not attested in sources",
+      "status": "PARTIAL"
+    },
+    {
+      "denominator": "fetched source sample (13 files)",
+      "evidence": "real sample; synthetic archive control",
+      "id": "Q13",
+      "missing_witness_or_failing_example": "full declaration/license inventory absent",
+      "status": "PARTIAL"
+    },
+    {
+      "denominator": "staging release = pin + manifest",
+      "evidence": "real pin manifest; synthetic reconstruction control",
+      "id": "Q14",
+      "missing_witness_or_failing_example": "no v1/v2 release pair fetched",
+      "status": "PARTIAL"
+    },
+    {
+      "denominator": "interrupt/resume run (see run_receipt)",
+      "evidence": "real: checkpoint resume + canonical hash equality; synthetic duplicate/stale controls",
+      "id": "Q15",
+      "missing_witness_or_failing_example": "—",
+      "status": "PASS"
+    },
+    {
+      "denominator": "653 active links captured, 77 verified-target, 8 repair previews",
+      "evidence": "real link audit over fetched docs; repairs only for verified targets",
+      "id": "Q16",
+      "missing_witness_or_failing_example": "unverified = not fetched, NOT proven broken; full selected-tree resolution absent",
+      "status": "PARTIAL"
+    }
+  ],
+  "q16": {
+    "active_links": 653,
+    "repair_previews": [
+      {
+        "class": "active_verified_target",
+        "link": "../../../../atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/ir/review.md",
+        "normalized": "../../atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/ir/review.md",
+        "repair_preview": "../ANA-300-TFQM/docs/ir/review.md",
+        "source": "atlas/ANA-000-ONE-ALEPH/paper.md"
+      },
+      {
+        "class": "active_verified_target",
+        "link": "../../../../fm/lean/Aleph/0.2.3.1.9.IndependentComparison.lean",
+        "normalized": "../../fm/lean/Aleph/0.2.3.1.9.IndependentComparison.lean",
+        "repair_preview": "../../fm/lean/Aleph/0.2.3.1.9.IndependentComparison.lean",
+        "source": "atlas/ANA-000-ONE-ALEPH/paper.md"
+      },
+      {
+        "class": "active_verified_target",
+        "link": "../../../../atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/ir/review.md#two-ship-theorem",
+        "normalized": "../../atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/ir/review.md",
+        "repair_preview": "../ANA-300-TFQM/docs/ir/review.md#two-ship-theorem",
+        "source": "atlas/ANA-000-ONE-ALEPH/paper.md"
+      },
+      {
+        "class": "active_verified_target",
+        "link": "../../../../fm/lean/Aleph/0.2.3.1.9.IndependentComparison.lean",
+        "normalized": "../../fm/lean/Aleph/0.2.3.1.9.IndependentComparison.lean",
+        "repair_preview": "../../fm/lean/Aleph/0.2.3.1.9.IndependentComparison.lean",
+        "source": "atlas/ANA-000-ONE-ALEPH/paper.md"
+      },
+      {
+        "class": "active_verified_target",
+        "link": "../../../../atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/ir/review.md#verification",
+        "normalized": "../../atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/ir/review.md",
+        "repair_preview": "../ANA-300-TFQM/docs/ir/review.md#verification",
+        "source": "atlas/ANA-000-ONE-ALEPH/paper.md"
+      },
+      {
+        "class": "active_verified_target",
+        "link": "../../../../../../fm/lean/Aleph/0.2.3.1.9.IndependentComparison.lean",
+        "normalized": "../../fm/lean/Aleph/0.2.3.1.9.IndependentComparison.lean",
+        "repair_preview": "../../../../fm/lean/Aleph/0.2.3.1.9.IndependentComparison.lean",
+        "source": "atlas/ANA-300-TFQM/docs/ir/review.md"
+      },
+      {
+        "class": "active_verified_target",
+        "link": "../../../../../../fm/lean/Aleph/0.2.3.1.9.IndependentComparison.lean",
+        "normalized": "../../fm/lean/Aleph/0.2.3.1.9.IndependentComparison.lean",
+        "repair_preview": "../../../../fm/lean/Aleph/0.2.3.1.9.IndependentComparison.lean",
+        "source": "atlas/ANA-300-TFQM/docs/ir/review.md"
+      },
+      {
+        "class": "active_verified_target",
+        "link": "../../../../../../fm/lean/Aleph/0.2.3.1.9.IndependentComparison.lean",
+        "normalized": "../../fm/lean/Aleph/0.2.3.1.9.IndependentComparison.lean",
+        "repair_preview": "../../../../fm/lean/Aleph/0.2.3.1.9.IndependentComparison.lean",
+        "source": "atlas/ANA-300-TFQM/docs/ir/review.md"
+      }
+    ],
+    "verified_target": 77
+  }
+}

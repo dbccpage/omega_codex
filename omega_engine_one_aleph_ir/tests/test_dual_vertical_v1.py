@@ -652,16 +652,18 @@ class TestDualVerticalV1(unittest.TestCase):
             self.assertFalse(summary["module_reconciliation"]["Bad"]["complete"])
 
     def test_dv_r08_coda_consolidation_lean_targets_verified(self) -> None:
-        one_dir = (
+        one_dir = REPO_ROOT / "atlas" / "ANA-000-ONE-ALEPH" / "lean4"
+        # One/8.0.WitnessedDifference was deleted in PR #1584 consolidation;
+        # its canonical owners are the fm WitnessedDifference modules.
+        self.assertFalse((one_dir / "One" / "8.0.WitnessedDifference.lean").exists())
+        canonical_core = (
             REPO_ROOT
-            / "atlas"
-            / "papers"
-            / "000_anomalon_cosmos"
-            / "ANA-000-ONE-ALEPH"
-            / "lean4"
+            / "fm" / "lean" / "Math" / "Imported" / "WitnessedDifference"
+            / "WitnessedDifference" / "Core.lean"
         )
+        self.assertTrue(canonical_core.is_file(), f"missing {canonical_core}")
+        self.assertNotIn("sorry", canonical_core.read_text(encoding="utf-8"))
         targets = (
-            ("8.0.WitnessedDifference", one_dir / "One" / "8.0.WitnessedDifference.lean"),
             ("8.1.CodaPrimitiveAxiomatics", one_dir / "One" / "8.1.CodaPrimitiveAxiomatics.lean"),
         )
         lakefile = (one_dir / "lakefile.toml").read_text(encoding="utf-8")
