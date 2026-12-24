@@ -17,7 +17,7 @@ ledger_rows:
   - "N03"
 lean_module: "HornSoundnessTransfer"
 lean_file: "fm/lean/Math/Logic/HornSoundnessTransfer.lean"
-receipt: "dag/derivations/01_pregenesis/evidence/lean_receipts/horn_soundness_transfer_verification.json"
+receipt: "dag/derivations/01_pregenesis/evidence_lean_receipts_horn_soundness_transfer_verification.json"
 lean_theorems:
   - "diagonal_atoms"
   - "head_true_on_full"
@@ -45,10 +45,10 @@ lean_theorems:
   - "transfers_above_point_imp_entails_forces_singleton"
   - "bool_converse_fixture"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g10/tests/test_horn_soundness_transfer_mutations.rs"
   - "code/rust/tests/spine/distinction.rs"
-rust_oracle: "code/rust/src/spine/distinction.rs"
+rust_oracle: "code/rust/math/information_theory/distinction.rs"
 test_tiers:
   unit: "code/rust/tests/spine/distinction.rs"
   integration: "code/rust/tests/spine/distinction.rs"
@@ -67,7 +67,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Counterexamples / Excluded Scope** Theories lacking a falsum head satisfy the one-point full model (`full_models_of_no_falsum`) and therefore fail to transfer irreflexivity (`atom_head_does_not_transfer`); `forces_singleton_countermodel` separates `forcesSingleton` from pure clauses and `entails_irrefl`. General open clauses remain under `OWE-45`.
 
-- **Lean / Rust / Receipt Pointers** [HornSoundnessTransfer Lean](../../../fm/lean/Math/Logic/HornSoundnessTransfer.lean) · [Lean receipt](evidence/lean_receipts/horn_soundness_transfer_verification.json) · [Rust primitive check](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs) · [Rust mutation tests](../../../code/rust/checks/checks_g10/tests/test_horn_soundness_transfer_mutations.rs) · [Rust spine distinction tests](../../../code/rust/tests/spine/distinction.rs)
+- **Lean / Rust / Receipt Pointers** [HornSoundnessTransfer Lean](../../../fm/lean/Math/Logic/HornSoundnessTransfer.lean) · [Lean receipt](evidence_lean_receipts_horn_soundness_transfer_verification.json) · [Rust primitive check](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs) · [Rust mutation tests](../../../code/rust/checks/checks_g10/tests/test_horn_soundness_transfer_mutations.rs) · [Rust spine distinction tests](../../../code/rust/tests/spine/distinction.rs)
 
 countermodel: Any pure Horn theory without a falsum clause holds trivially in the one-point full relation (`full_models_of_no_falsum`), failing irreflexivity transfer (`atom_head_does_not_transfer`); `forces_singleton_countermodel` separates singleton exclusion from `entails_irrefl`.
 
@@ -77,7 +77,7 @@ obstructs: Pure atomic-head Horn clauses without falsum or explicit singleton-ex
 
 ### 1.1 Scope, source and layer
 
-Node `DER-112` (`L57-HORN-SOUNDNESS-TRANSFER-FALSUM-CRITERION`), bucket `DERIVED`, status `LEAN4_AND_PYTHON_VERIFIED`, DAG layer `1_PRE_SEAL_MARK_AND_TORSOR`. In `docs/codex_spine.md` it is a derived node of rung 2 (Distinction).
+Node `DER-112` (`L57-HORN-SOUNDNESS-TRANSFER-FALSUM-CRITERION`), bucket `DERIVED`, status `LEAN4_AND_PYTHON_VERIFIED`, DAG layer `1_PRE_SEAL_MARK_AND_TORSOR`. In `../08_spine/codex_spine.md` it is a derived node of rung 2 (Distinction).
 
 - **Layer of the claim**: structural obstruction over one chosen two-variable Horn grammar (the layer named in the DAG statement). No operational specification and no performed witnessing is stated.
 - **Source**: Core-only reconstruction of `19L57G1@217130a:research/s9_obligations/lean/S9Obligations/AxiomLattice.lean`. The module imports `PrimitiveDifference` (DER-01) and uses its `Irrefl` and `irrefl_witness_ne`.
@@ -137,7 +137,7 @@ Supplied in the statements themselves, without a catalog key:
 
 - **Module**: `HornSoundnessTransfer`, file `fm/lean/Math/Logic/HornSoundnessTransfer.lean`.
 - **Imports**: `PrimitiveDifference`. No Mathlib.
-- **Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/horn_soundness_transfer_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
+- **Receipt**: `dag/derivations/01_pregenesis/evidence_lean_receipts_horn_soundness_transfer_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
 - **Source hash in the receipt**: `11a3ca9fd8e5771fb98d79ded530e641188e41d0eba30b3d05fc3f84cdab14f5` (equal to the SHA-256 of the file when this paper was written).
 - **Theorems**: the receipt checks 25 theorems of the module; 25 are bound to this node in the DAG.
 

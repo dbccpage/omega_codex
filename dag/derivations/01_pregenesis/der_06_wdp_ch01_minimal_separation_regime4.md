@@ -44,7 +44,7 @@ lean_theorems:
   - "getD_append_left4"
   - "collapsed4_fresh_form_iff"
   - "separable4_perm_invariant"
-rust_oracle: "code/rust/src/wdp/genesis_and_sn.rs"
+rust_oracle: "code/rust/wdp/genesis_and_sn.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/modules.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -63,7 +63,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Counterexamples / Excluded Scope** When `insts` is empty (`no_insts_no_separation4`), `Regime4` stays completely collapsed (`collapsed4_of_no_insts`) regardless of how many fresh forms or inert rule mentions are supplied. Results on `Regime4` do not carry over automatically to unanchored `C^0` encodings (`test_question_preserving_encoding.rs`) or free unary weights (`DER-07`).
 
-- **Lean / Rust / Receipt Pointers** [MinimalSeparation Lean](../../../fm/lean/AnomalonCosmos/MinimalSeparation.lean) · [Lean receipt](evidence/lean_receipts/minimal_separation_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
+- **Lean / Rust / Receipt Pointers** [MinimalSeparation Lean](../../../fm/lean/AnomalonCosmos/MinimalSeparation.lean) · [Lean receipt](evidence_lean_receipts_minimal_separation_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
 
 countermodel: A `Regime4` configuration with inert forms and `insts = []` (`no_insts`) has zero `ctxKernel4` difference on every pair (`collapsed4_of_no_insts`).
 
@@ -97,7 +97,7 @@ Establish and check the invariant declarations in `MinimalSeparation` (`fm/lean/
 ### 2.1 Lean 4 Module
 - **Module**: `MinimalSeparation`
 - **Source File**: `fm/lean/Studies/MinimalSeparation.lean`
-- **Verification Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/minimal_separation_verification.json`
+- **Verification Receipt**: `dag/derivations/01_pregenesis/evidence_lean_receipts_minimal_separation_verification.json`
 
 ### 2.2 Primary Declarations & Theorems
 - `separable4_not_collapsed4`
@@ -122,7 +122,7 @@ All declarations in `MinimalSeparation` are compiled under Lean 4.33.0 core with
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/genesis_and_sn.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).
@@ -135,7 +135,7 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `MinimalSeparation` for which the target invariant fails in `code/python/src/wdp/genesis_and_sn.py`, or by a receipt hash mismatch in `dag/derivations/01_pregenesis/evidence/lean_receipts/minimal_separation_verification.json`.
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `MinimalSeparation` for which the target invariant fails in `code/python/src/wdp/genesis_and_sn.py`, or by a receipt hash mismatch in `dag/derivations/01_pregenesis/evidence_lean_receipts_minimal_separation_verification.json`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.

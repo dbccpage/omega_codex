@@ -28,7 +28,7 @@ lean_theorems:
   - "pigeonhole_inj_le"
   - "multi_round_memory_capacity_lower_bound"
   - "multi_round_memory_collision_of_lt_pow2"
-rust_oracle: "code/rust/src/wdp/genesis_and_sn.rs"
+rust_oracle: "code/rust/wdp/genesis_and_sn.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/modules.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -47,7 +47,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Counterexamples / Excluded Scope** Any carrier with `mCard < 2^k` suffers a mandatory history collision (`multi_round_memory_collision_of_lt_pow2`), and any fixed `d` fails separation once `n >= 2*d + 3`. Endogenous rule acquisition for growing `adaptiveRadius` without external `reflState` remains open (`OWE-13`).
 
-- **Lean / Rust / Receipt Pointers** [ProfilePreorderAndGenerator Lean](../../../fm/lean/AnomalonCosmos/ProfilePreorderAndGenerator.lean) · [Lean receipt](evidence/lean_receipts/profile_preorder_and_generator_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
+- **Lean / Rust / Receipt Pointers** [ProfilePreorderAndGenerator Lean](../../../fm/lean/AnomalonCosmos/ProfilePreorderAndGenerator.lean) · [Lean receipt](evidence_lean_receipts_profile_preorder_and_generator_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
 
 countermodel: Any fixed radius `d` collapses interior vertices `d + 1` and `d + 2` when `n >= 2 * d + 3` (`graphProfileD_obstruction_of_ge`), and any memory carrier with `mCard < 2^k` merges two distinct length-`k` binary histories (`multi_round_memory_collision_of_lt_pow2`).
 
@@ -81,7 +81,7 @@ Establish and check the invariant declarations in `ProfilePreorderAndGenerator` 
 ### 2.1 Lean 4 Module
 - **Module**: `ProfilePreorderAndGenerator`
 - **Source File**: `fm/lean/Studies/ProfilePreorderAndGenerator.lean`
-- **Verification Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/profile_preorder_and_generator_verification.json`
+- **Verification Receipt**: `dag/derivations/01_pregenesis/evidence_lean_receipts_profile_preorder_and_generator_verification.json`
 
 ### 2.2 Primary Declarations & Theorems
 - `graphProfileD_obstruction_of_ge`
@@ -102,7 +102,7 @@ All declarations in `ProfilePreorderAndGenerator` are compiled under Lean 4.33.0
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/genesis_and_sn.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).
@@ -115,7 +115,7 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `ProfilePreorderAndGenerator` for which the target invariant fails in `code/python/src/wdp/genesis_and_sn.py`, or by a receipt hash mismatch in `dag/derivations/01_pregenesis/evidence/lean_receipts/profile_preorder_and_generator_verification.json`.
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `ProfilePreorderAndGenerator` for which the target invariant fails in `code/python/src/wdp/genesis_and_sn.py`, or by a receipt hash mismatch in `dag/derivations/01_pregenesis/evidence_lean_receipts_profile_preorder_and_generator_verification.json`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.

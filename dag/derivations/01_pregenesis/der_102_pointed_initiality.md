@@ -20,7 +20,7 @@ ledger_rows:
   - "N05"
 lean_module: "WitnessedDifference.PointedInitiality"
 lean_file: "fm/lean/PointedInitiality.lean"
-receipt: "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_pointed_initiality_verification.json"
+receipt: "dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_pointed_initiality_verification.json"
 lean_theorems:
   - "hom_ext"
   - "d2_initial"
@@ -47,10 +47,10 @@ lean_theorems:
   - "wideObj_irrefl"
   - "ptd_on_every_larger_carrier"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g10/tests/test_pointed_initiality_mutations.rs"
   - "code/rust/tests/spine/floor.rs"
-rust_oracle: "code/rust/src/spine/floor.rs"
+rust_oracle: "code/rust/math/information_theory/floor.rs"
 test_tiers:
   unit: "code/rust/tests/spine/floor.rs"
   integration: "code/rust/tests/spine/floor.rs"
@@ -75,7 +75,7 @@ obstructs: Having a fixed-point-free involution and an inhabitant cannot establi
 
 ### 1.1 Scope, source and layer
 
-Node `DER-102` (`L57-POINTED-INITIALITY-UNIQUE-MAPS-FROM-D2`), bucket `DERIVED`, status `LEAN4_AND_PYTHON_VERIFIED`, DAG layer `1_PRE_SEAL_MARK_AND_TORSOR`. In `docs/codex_spine.md` it is a derived node of rung 1 (Floor).
+Node `DER-102` (`L57-POINTED-INITIALITY-UNIQUE-MAPS-FROM-D2`), bucket `DERIVED`, status `LEAN4_AND_PYTHON_VERIFIED`, DAG layer `1_PRE_SEAL_MARK_AND_TORSOR`. In `../08_spine/codex_spine.md` it is a derived node of rung 1 (Floor).
 
 - **Layer of the claim**: formal distinction. The DAG statement says: not an obstruction, operational specification or performed witnessing.
 - **Source**: Core-only reconstruction of `19L57G1@217130a:lean4/Derivation/PrimitiveCats.lean` and `textbook/audit/probes/D/cats_probe.lean`. The module imports nothing; it does not import `TorsorAndOperations`.
@@ -141,7 +141,7 @@ The cardinality statement of item 6 is stated with its frame, as the DAG stateme
 
 - **Module**: `WitnessedDifference.PointedInitiality`, file `fm/lean/PointedInitiality.lean`.
 - **Imports**: none (Lean core only). No Mathlib.
-- **Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_pointed_initiality_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
+- **Receipt**: `dag/derivations/01_pregenesis/evidence_lean_receipts_wdp_pointed_initiality_verification.json`, `verified: true`, toolchain `leanprover/lean4:v4.33.0`.
 - **Source hash in the receipt**: `24772d5e1cc4fed36d1f362fe41ae1d0feaea12d451db709f4bb12253d4dfd8a` (equal to the SHA-256 of the file when this paper was written).
 - **Theorems**: the receipt checks 24 theorems of the module; 24 are bound to this node in the DAG.
 

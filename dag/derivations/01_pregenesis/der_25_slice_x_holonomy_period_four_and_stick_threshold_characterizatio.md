@@ -33,7 +33,7 @@ lean_theorems:
   - "n1_reflResidual_eq_hamming"
   - "n2_single_sticks_mirror_collapse_but_zero_residual"
   - "n3_minimal_single_stick_reflection_witness"
-rust_oracle: "code/rust/src/wdp/genesis_and_sn.rs"
+rust_oracle: "code/rust/wdp/genesis_and_sn.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/modules.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -52,7 +52,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Counterexamples / Excluded Scope** For `n = 1` no distinct 1-stick mirror pair exists; for `n = 2`, `stickLeft` and `stickRight` have `reflResidual2 = 0` with no non-collapsing 1-stick pair remaining. Selecting period-4 sheet-flip over period-2 trivial lift remains open (`OWE-08`).
 
-- **Lean / Rust / Receipt Pointers** [ProfilePreorderAndGenerator Lean](../../../fm/lean/AnomalonCosmos/ProfilePreorderAndGenerator.lean) · [Lean receipt](evidence/lean_receipts/profile_preorder_and_generator_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
+- **Lean / Rust / Receipt Pointers** [ProfilePreorderAndGenerator Lean](../../../fm/lean/AnomalonCosmos/ProfilePreorderAndGenerator.lean) · [Lean receipt](evidence_lean_receipts_profile_preorder_and_generator_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
 
 countermodel: On `Stick2` (`n = 2`), any pair of distinct 1-stick configurations is a mirror image with `reflResidual2 = 0`, leaving zero witness pairs with positive reflection residual (`n2_single_sticks_mirror_collapse_but_zero_residual`).
 
@@ -86,7 +86,7 @@ Establish and check the invariant declarations in `ProfilePreorderAndGenerator` 
 ### 2.1 Lean 4 Module
 - **Module**: `ProfilePreorderAndGenerator`
 - **Source File**: `fm/lean/Studies/ProfilePreorderAndGenerator.lean`
-- **Verification Receipt**: `dag/derivations/01_pregenesis/evidence/lean_receipts/profile_preorder_and_generator_verification.json`
+- **Verification Receipt**: `dag/derivations/01_pregenesis/evidence_lean_receipts_profile_preorder_and_generator_verification.json`
 
 ### 2.2 Primary Declarations & Theorems
 - `two_step_base_returns_of_intertwines`
@@ -111,7 +111,7 @@ All declarations in `ProfilePreorderAndGenerator` are compiled under Lean 4.33.0
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/genesis_and_sn.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).
@@ -124,7 +124,7 @@ Floating-point approximations are excluded from certification paths. Out-of-doma
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `ProfilePreorderAndGenerator` for which the target invariant fails in `code/python/src/wdp/genesis_and_sn.py`, or by a receipt hash mismatch in `dag/derivations/01_pregenesis/evidence/lean_receipts/profile_preorder_and_generator_verification.json`.
+This derivation would be falsified by exhibiting a finite carrier instance satisfying the declared premises of `ProfilePreorderAndGenerator` for which the target invariant fails in `code/python/src/wdp/genesis_and_sn.py`, or by a receipt hash mismatch in `dag/derivations/01_pregenesis/evidence_lean_receipts_profile_preorder_and_generator_verification.json`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 Negative controls perturb sign conventions, boundary incidences, or admission capacities and check that the verification harness rejects the mutated state.

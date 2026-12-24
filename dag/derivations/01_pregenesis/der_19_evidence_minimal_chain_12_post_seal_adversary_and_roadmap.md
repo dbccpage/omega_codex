@@ -55,7 +55,7 @@ EXIT_9_LEAN=0
 EXIT_11_LEAN=0
 ```
 
-### 3. `python audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py`
+### 3. `python der_19_evidence_minimal_chain_9_oq01_to_oq04_checks.py`
 ```text
 === [1] OQ-04: mu2_unique_general FOR STRICTLY INCREASING ARITY WEIGHTS ===
   Reading L (R2L): n=2, req=(0, 1), total 2-item separating responses (arity<=4) = 30
@@ -100,7 +100,7 @@ EXIT_11_LEAN=0
 EXIT_9_PY=0
 ```
 
-### 4. `python audit/2026-11-05_minimal_chain/10_post_seal_checks.py`
+### 4. `python der_19_evidence_minimal_chain_10_post_seal_checks.py`
 ```text
 Pinned Commits:
   A (19L57G1): 45bb09864f9b52ed5ecf66e977ca81f0ed623de7
@@ -142,7 +142,7 @@ ALL 5 POST-SEAL FINITE CHECK SUITES PASSED.
 EXIT_10_PY=0
 ```
 
-### 5. `python audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py`
+### 5. `python der_19_evidence_minimal_chain_11_oq05_to_oq08_checks.py`
 ```text
 === [1] OQ-05: MULTI-ROUND CLOSURE BOUND (EXPLICIT Q VS DERIVED Q_der) ===
   n=2: max_rounds(explicit Q) = 1 [n(n-1)/2], max_rounds(derived Q_der) = 1 [n-1], gap = 0
@@ -282,7 +282,7 @@ def decodeFin [DecidableEq V] (H : List Hist) (report : Hist → V) (state : His
 
 2. **Does automorphism invariance force `w1 = w2 = w3` when the graph's automorphism group is NOT edge-transitive?**
    **No.** Consider a 3-edge cut $C = \{e_1, e_2, e_3\}$ in a graph $G$ whose automorphism group acts on $C$ via the 2-element subgroup $H = \{\text{id}, (e_2\ e_3)\} \subset S_3$ fixing $e_1$ and swapping $e_2 \leftrightarrow e_3$ (for example, an isosceles/pointed triangle with a distinguished vertex or a 3-edge path $v_0 - v_1 - v_2 - v_3$ where reflection swaps the two outer edges $e_2, e_3$ and fixes the middle edge $e_1$). Then $H$-invariance of $w = (w_1, w_2, w_3)$ requires only $w_2 = w_3$, which is satisfied by `wAsym1 = (1, 2, 2)` with $w_1 = 1 \ne 2 = w_2 = w_3$.
-   Equal weights $w_1 = w_2 = w_3$ are forced by symmetry iff the symmetry group acts **transitively** on the edges of the cut (for a 3-edge cut, either $C_3 = \langle (e_1\ e_2\ e_3) \rangle$, as used in `oq07_transitive_symmetry_forces_equal_weights` at `11_oq05_to_oq08.lean:430-440`, or full $S_3$), matching `WDP-CH08-P02` (`wdp.md:3577-3589`). In `lean/LocalGlobalObstruction.lean:358-556` (`DER-27`), `three_edge_symmetry_weight_hierarchy`, `symmetry_forces_orbit_equal_weights_general`, `uniform_weights_factor_l1_general`, and `transitive_action_forces_uniform_weights_general` formalize both the 3-edge subgroup hierarchy and the general $n$-edge orbit-constancy and transitive-uniformity theorems with zero axioms (`[]`).
+   Equal weights $w_1 = w_2 = w_3$ are forced by symmetry iff the symmetry group acts **transitively** on the edges of the cut (for a 3-edge cut, either $C_3 = \langle (e_1\ e_2\ e_3) \rangle$, as used in `oq07_transitive_symmetry_forces_equal_weights` at `11_oq05_to_oq08.lean:430-440`, or full $S_3$), matching `WDP-CH08-P02` (`wdp.md:3577-3589`). In `../../../fm/lean/Math/Algebra/LocalGlobalObstruction.lean:358-556` (`DER-27`), `three_edge_symmetry_weight_hierarchy`, `symmetry_forces_orbit_equal_weights_general`, `uniform_weights_factor_l1_general`, and `transitive_action_forces_uniform_weights_general` formalize both the 3-edge subgroup hierarchy and the general $n$-edge orbit-constancy and transitive-uniformity theorems with zero axioms (`[]`).
 
 ---
 
@@ -499,8 +499,8 @@ end OmegaCodex
 
 ### 6. Receipt Verification Commands for Slice 1
 - `lake env lean lean/TorsorAndOperations.lean`
-- `python audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py`
-- `python audit/2026-11-05_minimal_chain/10_post_seal_checks.py`
+- `python der_19_evidence_minimal_chain_9_oq01_to_oq04_checks.py`
+- `python der_19_evidence_minimal_chain_10_post_seal_checks.py`
 
 ---
 
@@ -614,8 +614,8 @@ end OmegaCodex
 
 ### 6. Receipt Verification Commands for Slice 2
 - `lake env lean lean/MinimalSeparation.lean`
-- `python audit/2026-11-05_minimal_chain/9_oq01_to_oq04_checks.py`
-- `python audit/2026-11-05_minimal_chain/11_oq05_to_oq08_checks.py`
+- `python der_19_evidence_minimal_chain_9_oq01_to_oq04_checks.py`
+- `python der_19_evidence_minimal_chain_11_oq05_to_oq08_checks.py`
 
 ---
 

@@ -29,7 +29,7 @@ lean_theorems:
   - "oq03_condition_independence_witnesses"
   - "rt02_idle_drift_flips_on_two_steps"
   - "rt02_drift_free_all_idle_steps"
-rust_oracle: "code/rust/src/wdp/sameness_and_refinement.rs"
+rust_oracle: "code/rust/wdp/sameness_and_refinement.rs"
 test_tiers:
   unit: "code/rust/tests/port/wdp/cochains_obstruction.rs"
   integration: "code/rust/tests/port/wdp.rs"
@@ -106,7 +106,7 @@ All declarations in `RetentionAndRefusal` are compiled under Lean 4.33.0 core wi
 
 ### 3.1 Implementation
 - **Primary Python Oracle / Check Script**: `code/python/src/wdp/sameness_and_refinement.py`
-- **Rust Kernel Workspace**: `code/rust/src/lib.rs`
+- **Rust Kernel Workspace**: `code/rust/lib.rs`
 
 ### 3.2 Algorithmic Complexity
 Evaluation proceeds in deterministic polynomial time over the declared finite carrier cardinality, using bounded finite loops and exact integer/rational arithmetic (`fractions.Fraction` / `i128`).
