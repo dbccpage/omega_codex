@@ -1,7 +1,7 @@
 # C1 statement mutations
 
 All 15 statements below are false. Their negations compile in
-[Mutants.lean](../../../../../../lean4/Research/UnnamedStructure/C1/Mutants.lean). The files in [mutants/](mutants) attempt the
+[Mutants.lean](../../../../../../fm/lean/ProofChecks/Research/UnnamedStructure/C1/Mutants.lean). The files in [mutants/](mutants) attempt the
 modified statements using the corresponding original result or result component.
 Each attempt returned exit code 1 with a type-check error. The complete diagnostic
 output is in [checks.txt](checks.txt); [verification.json](verification.json)

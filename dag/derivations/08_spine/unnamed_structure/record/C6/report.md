@@ -60,12 +60,12 @@ The ordered floor theorems replay. Claims about every host, quantum selection an
 
 ## Existing work
 
-The source pin and all five dependencies are listed in [RECONCILE.md](RECONCILE.md).
+The source pin and all five dependencies are listed in [RECONCILE.md](reconcile.md).
 DER-102 supplies the ordered comparison and DER-333 its one-occurrence
 comparison and bill. DER-401 supplies the embedded Bool equivalence and its
 declared comparison classes. C6 uses the local bill from C1, C2's own
 initiality proof and generic fixtures on the same orbit. DER-401's
 `ne_iff_bool_embeds` is reused in the forward supply proof.
-The C3–C5 routes and their separate inputs are in the [proposal](../PROPOSAL.md).
+The C3–C5 routes and their separate inputs are in the [proposal](../proposal.md).
 
-The [prompt review](PROMPT_REVIEW.md) records the follow-up against the five merged PRs.
+The [prompt review](prompt_review.md) records the follow-up against the five merged PRs.

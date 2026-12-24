@@ -4,7 +4,7 @@ Test 2 (`H_lorentz`, part 2) of the Hypothesis `H` reconstruction on `S0_lean_co
 
 ## 1. Record
 
-- **Lean 4.33.0 core module:** [`fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean`](../../../lean4/WitnessedDifference/LorentzSprinklingObstruction.lean) (`WitnessedDifference.LorentzSprinklingObstruction`).
+- **Lean 4.33.0 core module:** [`fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean`](../../../fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean) (`WitnessedDifference.LorentzSprinklingObstruction`).
 - **Primary theorems:**
   - `expanding_u_ray_box_escape`
   - `inverse_boost_v_ray_box_escape`
@@ -12,7 +12,7 @@ Test 2 (`H_lorentz`, part 2) of the Hypothesis `H` reconstruction on `S0_lean_co
   - `lattice_one_step_not_integer_multiple`
   - `threeFifths_iter_unit_timelike_exact`
 - **Lean `#print axioms` scope:** `{propext, Quot.sound}` only (zero Mathlib, zero `sorry`, zero `Classical.choice`, zero `native_decide`).
-- **Executable finite replay:** [`code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs`](../../../code/rust/src/spine/information/lorentz_sprinkling_obstruction.rs) (`escape_step_bound`, `audit_escape_and_lattice`) and [`code/rust/checks/checks_g07/tests/test_lorentz_sprinkling_obstruction.rs`](../../../code/rust/checks/checks_g07/tests/test_lorentz_sprinkling_obstruction.rs) (`der15031_ray_escape_contracting_countermodel_and_2_pow_m_plus_1_denominators`).
+- **Executable finite replay:** [`code/rust/math/information_theory/information/lorentz_sprinkling_obstruction.rs`](../../../code/rust/math/information_theory/information/lorentz_sprinkling_obstruction.rs) (`escape_step_bound`, `audit_escape_and_lattice`) and [`code/rust/checks/checks_g07/tests/test_lorentz_sprinkling_obstruction.rs`](../../../code/rust/checks/checks_g07/tests/test_lorentz_sprinkling_obstruction.rs) (`der15031_ray_escape_contracting_countermodel_and_2_pow_m_plus_1_denominators`).
 - **Statement mutations:** `M02_der15031_contracting_ray_claims_forward_escape` and `M03_der15031_lattice_den_claims_4_pow_m` in [`code/rust/checks/checks_g09/tests/test_lorentz_sprinkling_obstruction_mutations.rs`](../../../code/rust/checks/checks_g09/tests/test_lorentz_sprinkling_obstruction_mutations.rs) (2 mutated source files rejected by the compiler under `OMEGA_TEST_LEAN_MUTATIONS=1`), plus semantic control 4 in `test_lorentz_sprinkling_obstruction.rs`.
 - **Read-only legacy provenance:** odd-numerator / power-of-2 coprimality arithmetic (`2^(2m) + 1`, `2^(m+1)`) adapted cleanly to Lean 4.33.0 core from `theory_of_finite_quantum_mechanics@8938928218` (`fm/lean/Math/LinearAlgebra/LorentzBoost.lean`), correcting the spatial sign convention to match `WitnessedDifference.CausalOrder` (`boost(5/4, 3/4, 1, 0) = (5/4, -3/4)`, NOT `(5/4, +3/4)`).
 - **Terms (`holds_on`):** `S0_lean_core_host` (`OWE-01`), over the `CausalOrder` rational `(t, x)` carrier.

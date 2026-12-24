@@ -35,8 +35,8 @@ In accordance with strict constructive principles:
 
 ### Lean 4 Theorems
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gap_u1_inner_product_orthogonal_additivity_and_isometric_dynamics_countermodels`](../../../lean4/DerivationDagQMClosure.lean)
-- [`lean4/quantum_mechanics/H005InnerProductAdmission.lean::gram_not_unique`](../../../lean4/InnerProductAdmission.lean)
-- [`lean4/quantum_mechanics/H005InnerProductAdmission.lean::inner_product_admission`](../../../lean4/InnerProductAdmission.lean)
+- [`lean4/quantum_mechanics/H005InnerProductAdmission.lean::gram_not_unique`](../../../fm/lean/Math/LinearAlgebra/InnerProductAdmission.lean)
+- [`lean4/quantum_mechanics/H005InnerProductAdmission.lean::inner_product_admission`](../../../fm/lean/Math/LinearAlgebra/InnerProductAdmission.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `external:sha256:904a09d9ca4b18f97838457416046361842e537e895afce0374f8b6c670a1ef1`

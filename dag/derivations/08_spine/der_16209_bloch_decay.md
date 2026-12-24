@@ -4,7 +4,7 @@
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** OWE-61 is the historical obligation extended on its stated terms by the Lean module. This note records the finite census. It does not replace `turn_length`, `step_dist`, `history_dist`, `pauli_square`, `attenuation_bound`, or `decay_le_inv`. It does not claim every rational frame or every attenuation.
 - **Counterexamples / Excluded Scope** countermodel: a quarter turn in the xy-plane, or any frame other than the identity and the three single-axis sign flips. obstructs: reading the census as every rational frame. countermodel: coordinate 2, or coordinate 1/2. obstructs: reading the census as every rational vector. countermodel: factor 1/3. obstructs: reading the census as every attenuation. countermodel: a history of length 3 or greater. obstructs: reading the census as every history. countermodel: exponent 9, or rate 1/4. obstructs: reading the scalar bound as checked at every exponent and every rate. countermodel: a history whose factor is 0, read at rate 1/2. obstructs: reading a factor below the rate as a row of that bound.
-- **Lean / Rust / Receipt Pointers** [Lean](../../../lean4/WitnessedDifference/BlochDecay.lean) · [Rust census](../../../code/rust/src/spine/succession/bloch_decay.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/BlochDecay.json)
+- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/Math/WitnessedDifference/BlochDecay.lean) · [Rust census](../../../code/rust/math/information_theory/succession/bloch_decay.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/BlochDecay.json)
 
 ## Census
 
@@ -69,11 +69,11 @@ The receipt `BlochDecay.json` records Lean 4.33.0. It allows `propext` and `Quot
 
 ## Atlas summary
 
-Source: [der_16209_bloch_decay.md](../../../atlas/der_16209_bloch_decay.md).
+Source: [der_16209_bloch_decay.md](atlas_summaries/der_16209_bloch_decay.md).
 
 The Lean module `WitnessedDifference.BlochDecay` is unchanged. A frame is three rational vectors, orthonormal under the dot product. `turn_length` says the turn preserves squared length. `step_dist` says scaling the turn by \(1-p\) multiplies squared distance by \((1-p)^2\). `history_dist` says a finite history multiplies squared distance by the square of the attenuation product. `pauli_square` says the traceless Bloch matrix squares to \((v\cdot v)I\). `attenuation_bound` says that if \(p\le p_i\le 1\), the product of the factors \(1-p_i\) is at most \((1-p)^t\). `decay_le_inv` says \(0\le p\le 1\) gives \((1-p)^t\le 1/(1+tp)\). The receipt allows only `propext` and `Quot.sound`.
 
-The Rust census is `code/rust/src/spine/succession/bloch_decay.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`. Coordinates, factors, powers, and reciprocals stay reduced rational pairs. No floating value is formed. No second matrix is stored.
+The Rust census is `code/rust/math/information_theory/succession/bloch_decay.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`. Coordinates, factors, powers, and reciprocals stay reduced rational pairs. No floating value is formed. No second matrix is stored.
 
 - Task: check turn length. Comparison class: the identity and the three single-axis sign flips, entries in \(\{-1,0,1\}\), and every vector with coordinates in \(\{-1,0,1\}\). That is \(108\) rows. Cost: one squared-length comparison on each row. A quarter-turn frame is not a row. A coordinate \(2\) is not a coordinate of a row.
 - Task: check one-step distance. Comparison class: those four frames, factors in \(\{0,1/2,1\}\), and every ordered pair of those vectors. That is \(8748\) rows. Cost: one squared-distance comparison on each row. A factor \(1/3\) is not a factor of a row.

@@ -58,4 +58,4 @@ and C2 at `58951621`. DER-401 supplies `sum_two`, `prop_two`, `propSetting_a`,
 the three presentations in C2's equivariant class. The checker witnesses come
 from `Computation.ReachCertificate`.
 
-The [review statement mutations](../C6/REVIEW_MUTANTS.md) cover the additional theorems in this slice.
+The [review statement mutations](../C6/review_mutants.md) cover the additional theorems in this slice.

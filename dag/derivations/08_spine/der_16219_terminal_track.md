@@ -4,11 +4,11 @@
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** The Lean module is the decoder on every source and every padding. This note records the finite census. It does not replace `decode_terminal` or `encodable`. It does not discharge the transfer sentence, and it does not define or simulate machine M0.
 - **Counterexamples / Excluded Scope** countermodel: the positive for 256, built as `bit0` of the positive for 128. Its digit length is 9 and its value is 256. obstructs: reading a digit length of 9 as a census row, or reading the census as every natural. countermodel: a padding length 9. obstructs: reading every padding as a checked row. countermodel: the track `some bit1`, then `none`, then `some cons`. The marked prefix is `bit1` only. `decode` is `none`. `decodeStack` of `bit1` then `cons` is 1. obstructs: reading an interior blank as a `decode_terminal` row, or reading that track as the longer word. countermodel: the empty stack, a lone `bit0`, a lone `consList`, and `bit0` followed by `consList`. Each `decodeStack` is `none`. `cons` alone is 0, and `consList` is not that shape. obstructs: reading every stack as a natural value. countermodel: machine M0, which `TerminalTrack.lean` does not define. obstructs: reading the census as a simulation of M0, or as a discharge of the compiler transfer.
-- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/Math/Computation/TerminalTrack.lean) · [Rust census](../../../code/rust/src/spine/succession/terminal_track.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/TerminalTrack.json) · [compiler note](obligation_derivations/computation.md)
+- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/Math/Computation/TerminalTrack.lean) · [Rust census](../../../code/rust/math/information_theory/succession/terminal_track.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/TerminalTrack.json) · [compiler note](obligation_derivations/computation.md)
 
 ## Source, assumptions, result, checks, unresolved
 
-The source is `lean4/Computation/TerminalTrack.lean`. The receipt allows only `propext` and `Quot.sound`. `encodable` depends on both. `digits_right`, `markedPrefix_padding`, and `decode_terminal` depend on `propext`. The census assumes the integer operations written in that file. The intended result is the finite census in the statement, not a second proof of the decoder and not a run of M0. The check is the Rust test target above. Unresolved here, and left in Lean: `decode_terminal` and `encodable` for every natural and every padding, and the pinned compiler transfer to the terminal tape of M0.
+The source is `../../../fm/lean/Math/Computation/TerminalTrack.lean`. The receipt allows only `propext` and `Quot.sound`. `encodable` depends on both. `digits_right`, `markedPrefix_padding`, and `decode_terminal` depend on `propext`. The census assumes the integer operations written in that file. The intended result is the finite census in the statement, not a second proof of the decoder and not a run of M0. The check is the Rust test target above. Unresolved here, and left in Lean: `decode_terminal` and `encodable` for every natural and every padding, and the pinned compiler transfer to the terminal tape of M0.
 
 ## Census
 
@@ -36,11 +36,11 @@ The receipt `TerminalTrack.json` records Lean 4.33.0. It allows `propext` and `Q
 
 ## Atlas summary
 
-Source: [der_16219_terminal_track.md](../../../atlas/der_16219_terminal_track.md).
+Source: [der_16219_terminal_track.md](atlas_summaries/der_16219_terminal_track.md).
 
 The Lean module `Computation.TerminalTrack` is unchanged. It does not define machine M0, and this census does not simulate M0. The transfer sentence stays undischarged. The receipt allows only `propext` and `Quot.sound`. Marks, values, and paddings stay integers. No floating value is formed.
 
-The Rust census is `code/rust/src/spine/succession/terminal_track.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
+The Rust census is `code/rust/math/information_theory/succession/terminal_track.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
 
 - Task: on `none` and on one positive for each value from 1 through 255, and for each padding `k` from 0 through 8, check `decode` of the reversed word mapped to `some`, followed by `k` `none`s, equals `some` of the number; check `markedPrefix` of those marks plus the padding equals the marks; check that `some bit1`, then `none`, then `some cons`, has prefix `bit1` only and does not decode as the longer stack `bit1` then `cons`; check `decodeStack` of digits plus `cons` equals the value; check the `encodable` construction on 0 through 255 and that its number equals `n`; check that the empty stack, a lone `bit0`, a lone `consList`, and `bit0` followed by `consList` decode to `none`. Comparison class: digit lengths 1 through 8, together with the zero source, and paddings 0 through 8. A digit length of 9 is not a row. An interior blank is not a `decode_terminal` row. Cost: 256 sources, 9 paddings, 2304 decode rows, 2304 prefix rows, 27657 track cells, 1793 digit marks, 255 digits-plus-cons stacks, 256 encodable rows, 4 rejected stacks, and 1 interior blank.
 

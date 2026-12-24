@@ -82,4 +82,4 @@ The audit scanned the registered R1 assignments and references to the floor sign
 Checked with Lean 4.33.0, file by file. The axiom output and the false-statement audit
 are in this folder.
 
-The [review statement mutations](../C6/REVIEW_MUTANTS.md) cover the additional theorems in this slice.
+The [review statement mutations](../C6/review_mutants.md) cover the additional theorems in this slice.

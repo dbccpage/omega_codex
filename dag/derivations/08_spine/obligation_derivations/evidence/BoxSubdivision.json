@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "fm/lean/BoxSubdivision.lean",
+  "source": "fm/lean/Sciences/Physics/Relativity/BoxSubdivision.lean",
   "source_sha256": "10cc06fa8a0d0c7cdd4e9bc2a4c06e2bfba07bb254ff6ff1572218e3751d5df5",
   "direct_imports": {},
   "import_closure": {},

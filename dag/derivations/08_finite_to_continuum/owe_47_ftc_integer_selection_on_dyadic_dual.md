@@ -32,7 +32,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 **Reading for presentations.** The dyadic tower presents a dual object by threads, one finite index per level. DER-177 states that these finite presentations do not tell an integer's thread from any other: the inverse-of-three thread is no integer's, and each of its finite prefixes is a natural number's. This node records what must be admitted before the dual may be read as the integers and its own dual as the circle. On the discrete route two separate admissions are needed, first selecting the integer threads and then giving them the discrete topology; the node statement says the selection alone changes no dual. A second, topological route is a different construction with its own owed parts. So the sameness of "the dual of the tower" and "the integers" is not decided by the finite presentations; its price is the two named admissions.
 
 ### 1.1 Context & Scope
-This manuscript records an open obligation, not a result. Node `OWE-47` (`FTC-INTEGER-SELECTION-ON-DYADIC-DUAL`) has bucket `OWED`, status detail `OPEN_PROOF_OBLIGATION`, DAG layer `6_OWED_BRIDGES`, and no Lean module. It belongs to rung 5 (Presentation) of `docs/codex_spine.md`, which lists it under "Admitted: ... completions and limits". The mathematical content of the three constructions (a1), (a2), (b) is a written argument, recorded in the node statement and in the two notes it cites. None of it is mechanized. In particular the statements that the threads form the 2-adic integers Z_2, that the dual of Z_2 is Z[1/2]/Z, and the characterization of the 2-adically continuous characters of Z are prose here, not Lean.
+This manuscript records an open obligation, not a result. Node `OWE-47` (`FTC-INTEGER-SELECTION-ON-DYADIC-DUAL`) has bucket `OWED`, status detail `OPEN_PROOF_OBLIGATION`, DAG layer `6_OWED_BRIDGES`, and no Lean module. It belongs to rung 5 (Presentation) of `../08_spine/codex_spine.md`, which lists it under "Admitted: ... completions and limits". The mathematical content of the three constructions (a1), (a2), (b) is a written argument, recorded in the node statement and in the two notes it cites. None of it is mechanized. In particular the statements that the threads form the 2-adic integers Z_2, that the dual of Z_2 is Z[1/2]/Z, and the characterization of the 2-adically continuous characters of Z are prose here, not Lean.
 
 ### 1.2 Formal Mathematical Statement
 The node statement, as recorded in `dag/derivation_dag.json`:
@@ -67,13 +67,13 @@ The node statement, as recorded in `dag/derivation_dag.json`:
 
 ### 2.1 Lean 4 Module
 - **Module**: none (`lean_module: null` in the DAG record; no receipt).
-- **Documents bound to the node**: `dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md`
-- Written arguments cited by the node: `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/cs_q_presentation_completion.md` (sections 3 and 4) and `lane_e_character_duality_completion.md` in the same folder. Both files are present in this checkout. The summary table is row G1 of `dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md`.
+- **Documents bound to the node**: `dag/derivations/08_finite_to_continuum/integration_2026-11-11/ftc_owed.md`
+- Written arguments cited by the node: `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/01_substantiated/cs_q_presentation_completion.md` (sections 3 and 4) and `lane_e_character_duality_completion.md` in the same folder. Both files are present in this checkout. The summary table is row G1 of `dag/derivations/08_finite_to_continuum/integration_2026-11-11/ftc_owed.md`.
 
 ### 2.2 Primary Declarations & Theorems
 This node binds no theorem. The statements below belong to neighbouring derived nodes and are quoted (theorem statements with line breaks collapsed and without their proofs, structures as written) to mark where the derived part stops.
 
-From `lean4/FiniteToContinuum/DyadicDualThreads.lean` (DER-177):
+From `../../../fm/lean/Math/FiniteToContinuum/DyadicDualThreads.lean` (DER-177):
 
 ```lean
 structure Thread where

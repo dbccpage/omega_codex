@@ -6,7 +6,7 @@ stage: "08_spine"
 status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "Computation.ReachCertificate"
-lean_file: "lean4/Computation/ReachCertificate.lean"
+lean_file: "../../../fm/lean/Math/Computation/ReachCertificate.lean"
 receipt: "dag/derivations/08_spine/evidence/lean_receipts/computation_reach_certificate_verification.json"
 parents:
   - "OWE-01"
@@ -14,7 +14,7 @@ parents:
 children:
   - "DER-703"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g08/tests/test_check_reach_certificate.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
@@ -61,7 +61,7 @@ No `Classical.choice`, no `sorry`, no Mathlib. Imports `Computation.Rewriting` o
 
 ## §3. Executable checks
 
-`code/rust/src/spine/own_language.rs` runs the same checker outside Lean. Its tests repeat the
+`code/rust/math/information_theory/own_language.rs` runs the same checker outside Lean. Its tests repeat the
 Lean fixtures and refusals, and a bounded census over 15 start words (length at most 3) and 119
 rule systems with sides of length at most 2 over marks {0, 1}: all 49 one-rule systems, and a
 sample of 70 two-rule systems (every fifth single rule paired with every seventh), which is not

@@ -35,19 +35,19 @@ imported; unique only on the named bilinear Kronecker interface
 ### Lean 4 Theorems
 - `lean4/BilinearProduct.lean::embed_eq_tensor`
 - `lean4/HilbertWalkInterface.lean::two_combinings_share_interface_and_disagree`
-- `fm/lean/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gap_u1_inner_product_orthogonal_additivity_and_isometric_dynamics_countermodels`
-- `lean4/TensorProductImport.lean::tensor_pointwise`
-- `lean4/TensorProductImport.lean::embed_eq_tensor`
-- `lean4/TensorProductImport.lean::dumpRight_false_coord`
-- `lean4/TensorProductImport.lean::dumpRight_true_coord`
-- `lean4/TensorProductImport.lean::dumpRight_add_left`
-- `lean4/TensorProductImport.lean::dumpRight_add_right`
-- `lean4/TensorProductImport.lean::dumpRight_smul_left`
-- `lean4/TensorProductImport.lean::dumpRight_smul_right`
-- `lean4/TensorProductImport.lean::dumpRight_collapsed_tag`
-- `lean4/TensorProductImport.lean::witness_tensor_one`
-- `lean4/TensorProductImport.lean::witness_dump_zero`
-- `lean4/TensorProductImport.lean::dumpRight_ne_tensor`
+- `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_gap_u1_inner_product_orthogonal_additivity_and_isometric_dynamics_countermodels`
+- `../../../fm/lean/Math/Tensor/TensorProductImport.lean::tensor_pointwise`
+- `../../../fm/lean/Math/Tensor/TensorProductImport.lean::embed_eq_tensor`
+- `../../../fm/lean/Math/Tensor/TensorProductImport.lean::dumpRight_false_coord`
+- `../../../fm/lean/Math/Tensor/TensorProductImport.lean::dumpRight_true_coord`
+- `../../../fm/lean/Math/Tensor/TensorProductImport.lean::dumpRight_add_left`
+- `../../../fm/lean/Math/Tensor/TensorProductImport.lean::dumpRight_add_right`
+- `../../../fm/lean/Math/Tensor/TensorProductImport.lean::dumpRight_smul_left`
+- `../../../fm/lean/Math/Tensor/TensorProductImport.lean::dumpRight_smul_right`
+- `../../../fm/lean/Math/Tensor/TensorProductImport.lean::dumpRight_collapsed_tag`
+- `../../../fm/lean/Math/Tensor/TensorProductImport.lean::witness_tensor_one`
+- `../../../fm/lean/Math/Tensor/TensorProductImport.lean::witness_dump_zero`
+- `../../../fm/lean/Math/Tensor/TensorProductImport.lean::dumpRight_ne_tensor`
 
 ### Rust Certifiers
 - `external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness`

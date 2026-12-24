@@ -15,7 +15,7 @@ parents:
   - "DER-91"
 children: []
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g09/tests/test_involution_cancellation_mutations.rs"
 ledger_rows:
   - "N27"

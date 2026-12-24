@@ -43,7 +43,7 @@ lean_theorems:
   - "fourth_root_of_dyadic"
   - "no_integer_dyadic_root"
   - "int_level_one_sums"
-rust_oracle: "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+rust_oracle: "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
 test_tiers:
   unit: null
   integration: "code/rust/checks/checks_g02/tests/test_lean_receipts.rs"
@@ -59,12 +59,12 @@ claim_hygiene: "STRICT_COMPLIANT"
 **Reading for presentations.** An integer frequency `k` is presented at dyadic level `n` by the character `x ↦ ζ^(e x)` of Z/2^n, with `ζ` a primitive `2^n`-th root and `e = k mod 2^n`. This node states that the normalized sum of that character is the same at every level above the frequency: for `2^n > |k|` it is 1 when `k = 0` and 0 otherwise. So the presentations of one frequency at different levels agree on this readout from the first such level on, and the readout decides whether the frequency is zero. Below that level two frequencies that differ by a multiple of `2^n` have the same presentation; the character is trivial exactly when `2^n` divides `k`. The price is carried as hypotheses: a primitive `2^n`-th root at each level and an inverse of `2^n` ones. Over the integers no level `n ≥ 2` has such a root, so no scalar ring of the repository supplies the family (owed, OWE-49), and reading the stable value as an integral over the circle is owed separately (OWE-48).
 
 ### 1.1 Context & Scope
-This derivation manuscript records the formal statement, the Lean 4.33.0 correspondence, the executable checks and the falsification boundary for node `DER-176` (`FTC-DYADIC-CHARACTER-SUM-STABILIZATION`), stage `08_finite_to_continuum`, DAG layer `6_WDP_CANONICAL_REPLAY_AND_BRIDGE`, bucket `DERIVED`, status detail `LEAN4_AND_PYTHON_VERIFIED`. It belongs to rung 5 (Presentation) of `docs/codex_spine.md`. The module imports `FiniteToContinuum.CharacterOrthogonality` (DER-175) and uses its `Scalars`, `NoZeroDivisors`, `sumTo` and `nontrivial_sum_zero`.
+This derivation manuscript records the formal statement, the Lean 4.33.0 correspondence, the executable checks and the falsification boundary for node `DER-176` (`FTC-DYADIC-CHARACTER-SUM-STABILIZATION`), stage `08_finite_to_continuum`, DAG layer `6_WDP_CANONICAL_REPLAY_AND_BRIDGE`, bucket `DERIVED`, status detail `LEAN4_AND_PYTHON_VERIFIED`. It belongs to rung 5 (Presentation) of `../08_spine/codex_spine.md`. The module imports `FiniteToContinuum.CharacterOrthogonality` (DER-175) and uses its `Scalars`, `NoZeroDivisors`, `sumTo` and `nontrivial_sum_zero`.
 
 ### 1.2 Formal Mathematical Statement
 The node statement, as recorded in `dag/derivation_dag.json`:
 
-> In lean4/FiniteToContinuum/DyadicCharacterStabilization.lean (port, with new statements, of the finite part of atlas/archive/030_finite_to_continuum/lean4/circle_haar.lean and of sections 1 and 2 of atlas/finite_to_continuum/code/continuous_haar_limit.py, whose discrete_sum_at_level returns the indicator by definition and evaluates no character). Given Scalars without zero divisors and zeta with zeta^N = 1 and zeta^j different from 1 for 0 < j < N (structure PrimitiveRoot), the character of an integer frequency k is x -> zeta^(e x) with e = k mod N (pow, one_mul, pow_add, one_pow, pow_mul, pow_mod, expo_lt, expo_zero_iff); it is trivial exactly when N divides k (freq_trivial_iff, the legacy circleCharacter_trivial_iff); its sum over Z/N is zero when N does not divide k and N copies of 1 when it does (freq_sum_nonmultiple, freq_sum_multiple); for |k| < N the sum is N ones at k = 0 and zero otherwise (alias_free), and normalized by an inverse of N ones it is [k = 0], a value that does not depend on N (normalized_alias_free, the finite form of the legacy finiteCircleAverage_eq). With a primitive 2^n-th root at each level (structure DyadicRoots, one root per level, no compatibility between levels assumed) and an inverse of 2^n ones, the normalized level-n sum is [k = 0] at every level with 2^n > |k|, so it is constant from the first such level on (dyadic_normalized_stabilization); unnormalized, the sum is zero for k different from 0 and 2^n ones for k = 0 (level_bound, dyadic_stabilization, dyadic_stabilization_from_abs). Every finite Laurent polynomial with coefficients in the scalars sums at such a level to its constant coefficient times 2^n ones, and normalized to its constant coefficient (add_four, sum_add, sum_zero, poly_sum, dyadic_polynomial_stabilization, dyadic_polynomial_normalized, the legacy polynomial_haar_limit in finite form). A primitive 2^(m+2)-th root gives a primitive fourth root (fourth_root_of_dyadic); over the integers -1 is a primitive square root and no level n >= 2 has a primitive 2^n-th root (neg_one_primitive, no_integer_fourth_root, no_integer_dyadic_root, int_level_one_sums), so no scalar ring of the repository instantiates DyadicRoots. Admissions: S0_lean_core_host; the primitive roots and inverses are hypotheses. OPEN/OWED, not carried: one scalar ring with a compatible primitive 2^n-th root for every n (OWED OWE-49); the identification of the normalized value with the Haar integral on the circle (OWED OWE-48).
+> In ../../../fm/lean/Math/FiniteToContinuum/DyadicCharacterStabilization.lean (port, with new statements, of the finite part of atlas/archive/030_finite_to_continuum/lean4/circle_haar.lean and of sections 1 and 2 of atlas/finite_to_continuum/code/continuous_haar_limit.py, whose discrete_sum_at_level returns the indicator by definition and evaluates no character). Given Scalars without zero divisors and zeta with zeta^N = 1 and zeta^j different from 1 for 0 < j < N (structure PrimitiveRoot), the character of an integer frequency k is x -> zeta^(e x) with e = k mod N (pow, one_mul, pow_add, one_pow, pow_mul, pow_mod, expo_lt, expo_zero_iff); it is trivial exactly when N divides k (freq_trivial_iff, the legacy circleCharacter_trivial_iff); its sum over Z/N is zero when N does not divide k and N copies of 1 when it does (freq_sum_nonmultiple, freq_sum_multiple); for |k| < N the sum is N ones at k = 0 and zero otherwise (alias_free), and normalized by an inverse of N ones it is [k = 0], a value that does not depend on N (normalized_alias_free, the finite form of the legacy finiteCircleAverage_eq). With a primitive 2^n-th root at each level (structure DyadicRoots, one root per level, no compatibility between levels assumed) and an inverse of 2^n ones, the normalized level-n sum is [k = 0] at every level with 2^n > |k|, so it is constant from the first such level on (dyadic_normalized_stabilization); unnormalized, the sum is zero for k different from 0 and 2^n ones for k = 0 (level_bound, dyadic_stabilization, dyadic_stabilization_from_abs). Every finite Laurent polynomial with coefficients in the scalars sums at such a level to its constant coefficient times 2^n ones, and normalized to its constant coefficient (add_four, sum_add, sum_zero, poly_sum, dyadic_polynomial_stabilization, dyadic_polynomial_normalized, the legacy polynomial_haar_limit in finite form). A primitive 2^(m+2)-th root gives a primitive fourth root (fourth_root_of_dyadic); over the integers -1 is a primitive square root and no level n >= 2 has a primitive 2^n-th root (neg_one_primitive, no_integer_fourth_root, no_integer_dyadic_root, int_level_one_sums), so no scalar ring of the repository instantiates DyadicRoots. Admissions: S0_lean_core_host; the primitive roots and inverses are hypotheses. OPEN/OWED, not carried: one scalar ring with a compatible primitive 2^n-th root for every n (OWED OWE-49); the identification of the normalized value with the Haar integral on the circle (OWED OWE-48).
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: `S0_lean_core_host`
@@ -72,7 +72,7 @@ The node statement, as recorded in `dag/derivation_dag.json`:
 - **Carrier Domain**: An arbitrary `R : Type` with `Scalars R`; integer frequencies `k : Int`; finite Laurent polynomials as lists `List (Int × R)`; the fixture carrier `Int` (`intScalars`).
 
 ### 1.4 Governing Obligation
-Keep the 27 theorems of `FiniteToContinuum.DyadicCharacterStabilization` (`lean4/FiniteToContinuum/DyadicCharacterStabilization.lean`) checked by `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` against the receipt `dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_dyadic_character_stabilization_verification.json`, with every axiom dependency inside the receipt's allowed set (`Quot.sound`, `propext`), no `sorry` and no `Classical.choice`.
+Keep the 27 theorems of `FiniteToContinuum.DyadicCharacterStabilization` (`../../../fm/lean/Math/FiniteToContinuum/DyadicCharacterStabilization.lean`) checked by `code/rust/checks/checks_g02/bin/check_primitive_difference.rs` against the receipt `dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_dyadic_character_stabilization_verification.json`, with every axiom dependency inside the receipt's allowed set (`Quot.sound`, `propext`), no `sorry` and no `Classical.choice`.
 
 ### 1.5 Claim Hygiene Scope
 - **Kind of claim**: The node record and the Lean header do not name one of the four kinds (formal distinction, structural obstruction, operational specification, performed witnessing). Read by content, and this is a reading of this manuscript and not a recorded label: formal distinction (identities for character sums along a tower of supplied roots), with a structural obstruction in the fixture `no_integer_dyadic_root`: the integers carry no primitive `2^n`-th root for `n ≥ 2`. It is not an operational specification and not a performed witnessing. The DAG gives it `evidence_class` `FORMALLY_CORRESPONDENT`.
@@ -88,13 +88,13 @@ Keep the 27 theorems of `FiniteToContinuum.DyadicCharacterStabilization` (`lean4
 
 ### 2.1 Lean 4 Module
 - **Module**: `FiniteToContinuum.DyadicCharacterStabilization`
-- **Source File**: `lean4/FiniteToContinuum/DyadicCharacterStabilization.lean`
+- **Source File**: `../../../fm/lean/Math/FiniteToContinuum/DyadicCharacterStabilization.lean`
 - **Verification Receipt**: `dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_dyadic_character_stabilization_verification.json` (`verified`: true; `theorems_checked`: 27; toolchain `leanprover/lean4:v4.33.0`; `source_sha256`: `a721ca140b6ed3fe6b8c7621db16ad380568e182a226144ed3ba4c39b9c54699`)
-- **Direct imports recorded in the receipt**: `lean4/FiniteToContinuum/CharacterOrthogonality.lean`
+- **Direct imports recorded in the receipt**: `../../../fm/lean/Math/FiniteToContinuum/CharacterOrthogonality.lean`
 - **Legacy source and differences**: Per the node statement and the Lean header, a port with new statements of the finite part of `atlas/archive/030_finite_to_continuum/lean4/circle_haar.lean` (`circleCharacter_trivial_iff`, `finiteCircleAverage_eq`, `finiteCircleAverage_eq_haar`, `dyadic_character_haar_limit`, `polynomial_haar_limit`) and of sections 1 and 2 of `code/continuous_haar_limit.py`, whose `discrete_sum_at_level` returns the indicator by definition and evaluates no character. Here a character sum is computed. The legacy Lean file is present in this checkout and uses Mathlib; it is not built here. `continuous_haar_limit.py` is not present in this checkout.
 
 ### 2.2 Primary Declarations & Theorems
-Main statements, quoted from `lean4/FiniteToContinuum/DyadicCharacterStabilization.lean` (inside `variable {R : Type} (S : Scalars R)`, with `CharacterOrthogonality` opened); theorem statements have their line breaks collapsed and stop before the proof, definitions and structures are as written:
+Main statements, quoted from `../../../fm/lean/Math/FiniteToContinuum/DyadicCharacterStabilization.lean` (inside `variable {R : Type} (S : Scalars R)`, with `CharacterOrthogonality` opened); theorem statements have their line breaks collapsed and stop before the proof, definitions and structures are as written:
 
 ```lean
 structure PrimitiveRoot (N : Nat) (ζ : R) : Prop where
@@ -157,7 +157,7 @@ The receipt `dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_d
 ## §3. Computational Complexity / Mechanics
 
 ### 3.1 Implementation
-- **Primary Rust Oracle / Check Program**: `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` (builds the scoped Lean module and takes the census of each theorem's axiom dependencies; it is the first entry of this node's `python_checks`)
+- **Primary Rust Oracle / Check Program**: `code/rust/checks/checks_g02/bin/check_primitive_difference.rs` (builds the scoped Lean module and takes the census of each theorem's axiom dependencies; it is the first entry of this node's `python_checks`)
 - **Second registered check**: `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs` (statement mutations of the Lean source that must fail to compile; gated by `OMEGA_TEST_LEAN_MUTATIONS=1`)
 - **Rust Kernel Workspace**: none bound to this node in the DAG record.
 - **Separate model of the mathematics**: the Rust kernels listed in the node's `artifacts.rust_modules` (finite checks only); the two checks above act on the Lean source.
@@ -173,7 +173,7 @@ All scalar arithmetic is through the `Scalars` fields or exact `Int` arithmetic.
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-The node would be falsified by a Lean core derivation of `False` from the stated hypotheses, by a receipt whose `source_sha256` no longer matches `lean4/FiniteToContinuum/DyadicCharacterStabilization.lean`, by an axiom outside `propext` and `Quot.sound` appearing in the census, or by one of the mutations of §4.2 compiling. An integer `z` with `PrimitiveRoot intScalars (2^(m+2)) z` would contradict `no_integer_dyadic_root`.
+The node would be falsified by a Lean core derivation of `False` from the stated hypotheses, by a receipt whose `source_sha256` no longer matches `../../../fm/lean/Math/FiniteToContinuum/DyadicCharacterStabilization.lean`, by an axiom outside `propext` and `Quot.sound` appearing in the census, or by one of the mutations of §4.2 compiling. An integer `z` with `PrimitiveRoot intScalars (2^(m+2)) z` would contradict `no_integer_dyadic_root`.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 - `no_integer_fourth_root` and `no_integer_dyadic_root`: over `Int` there is no primitive fourth root and no primitive `2^(m+2)`-th root, so the hypotheses of the tower statements are not met by the integers.
@@ -182,7 +182,7 @@ The node would be falsified by a Lean core derivation of `False` from the stated
 
 ### 4.3 Test Suite Integration
 - **Unit Tier**: none bound to this node.
-- **Integration Tier**: `code/rust/checks/checks_g02/tests/test_lean_receipts.rs` (every registered receipt matches its Lean source hash and schema; this module is registered in `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs`).
+- **Integration Tier**: `code/rust/checks/checks_g02/tests/test_lean_receipts.rs` (every registered receipt matches its Lean source hash and schema; this module is registered in `code/rust/checks/checks_g02/bin/check_primitive_difference.rs`).
 - **End-to-End Tier**: none bound to this node.
 - **Mutation Tier**: `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`
 

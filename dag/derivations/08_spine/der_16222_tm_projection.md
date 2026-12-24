@@ -4,11 +4,11 @@
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** The Lean module is the projection on every word. This note records the finite census. It does not replace `run_clock`, `eraseRun`, `scanRun`, `fst_all`, or `fst_pair`. It does not close DER-16223.
 - **Counterexamples / Excluded Scope** countermodel: a word of length 7. It is not a row. obstructs: reading the census as `fst_all` for every word. countermodel: a pair component of length 4. It is not a row. obstructs: reading the census as `fst_pair` for every pair. countermodel: budget 0 on a census word. The clock returns none, because state 0 moves. obstructs: reading a zero budget as the halted projection. countermodel: one tape whose cells are some true, blank, and some false. The output is true then false. obstructs: reading `output` as every cell. countermodel: `eraseRun` and `scanRun`. They are not census rows. obstructs: reading the census as those two proofs. countermodel: DER-16223. It stays open. obstructs: reading this census as the sequencing cost model.
-- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/Math/Computation/TMProjection.lean) · [Rust census](../../../code/rust/src/spine/succession/tm_projection.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/TMProjection.json) · [computation note](obligation_derivations/computation.md)
+- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/Math/Computation/TMProjection.lean) · [Rust census](../../../code/rust/math/information_theory/succession/tm_projection.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/TMProjection.json) · [computation note](obligation_derivations/computation.md)
 
 ## Source, assumptions, result, checks, unresolved
 
-The source is `lean4/Computation/TMProjection.lean`. The receipt allows only `propext` and `Quot.sound`. The census assumes the transition table, `TuringRewriting.step`, and exact integer arithmetic. The intended result is the finite census in the statement, not a second proof for every word. The check is the Rust test target above. Unresolved here, and left in Lean: every longer word, `eraseRun`, and `scanRun`. DER-16223 stays open. The step bound is the budget on these rows. It is not a minimum over machines.
+The source is `../../../fm/lean/Math/Computation/TMProjection.lean`. The receipt allows only `propext` and `Quot.sound`. The census assumes the transition table, `TuringRewriting.step`, and exact integer arithmetic. The intended result is the finite census in the statement, not a second proof for every word. The check is the Rust test target above. Unresolved here, and left in Lean: every longer word, `eraseRun`, and `scanRun`. DER-16223 stays open. The step bound is the budget on these rows. It is not a minimum over machines.
 
 ## Census
 
@@ -40,11 +40,11 @@ The receipt `TMProjection.json` records Lean 4.33.0. It allows `propext` and `Qu
 
 ## Atlas summary
 
-Source: [der_16222_tm_projection.md](../../../atlas/der_16222_tm_projection.md).
+Source: [der_16222_tm_projection.md](atlas_summaries/der_16222_tm_projection.md).
 
 The Lean module `Computation.TMProjection` is unchanged. It imports `Computation.BinaryTMClock` and `Computation.PolyTimeClasses`. The machine is `fstMachine`, a program with eight states. The step is `TuringRewriting.step`. The receipt allows only `propext` and `Quot.sound`. This census does not build a second machine. The cells are bits or blank, and the step count is an integer, not a float.
 
-The Rust census is `code/rust/src/spine/succession/tm_projection.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
+The Rust census is `code/rust/math/information_theory/succession/tm_projection.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
 
 - Task: project the first component of `dec` by one fixed machine. On every word of length 0 through 6, `clock` of budget \(3|w|+1\) from the initial configuration returns a halted configuration whose output is the first component of `dec`, and the cost is at most that budget. On each of those words, budget 0 returns nothing, because state 0 moves. On every pair of words of length 0 through 3, the same clock on `tpair` returns the first word, and `dec` of `tpair` returns that pair. One tape whose cells are some true, blank, and some false has output true then false. Comparison class: the 127 words of length 0 through 6, the 225 pairs of words of length 0 through 3, and that one tape. A word of length 7 is not a row. A component of length 4 is not a row. Cost: the number of transitions \(k\) against \(3|w|+1\). That bound is the budget of this machine on these rows. It is not a minimum over machines.
 

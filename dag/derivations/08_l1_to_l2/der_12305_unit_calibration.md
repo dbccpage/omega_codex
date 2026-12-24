@@ -4,9 +4,9 @@ Milestone 3 (L1 to L2), after [DER-12304](der_12304_inner_separability.md). Open
 OWE-10309. Source: an external model run (ChatGPT GPT-6 Astra Pro, 2026-11-18); the Lean here is
 new and replaces its axioms.
 
-- Lean: [`fm/lean/Math/WitnessedDifference/UnitCalibration.lean`](../../../lean4/WitnessedDifference/UnitCalibration.lean), 15 theorems, core only, imports `WitnessedDifference.InnerSeparability`, axioms within `propext` and `Quot.sound`.
+- Lean: [`fm/lean/Math/WitnessedDifference/UnitCalibration.lean`](../../../fm/lean/Math/WitnessedDifference/UnitCalibration.lean), 15 theorems, core only, imports `WitnessedDifference.InnerSeparability`, axioms within `propext` and `Quot.sound`.
 - Receipt: [`lean_receipts/wdp_unit_calibration_verification.json`](evidence/lean_receipts/wdp_unit_calibration_verification.json).
-- Rust: [`mixing_classification.rs`](../../../code/rust/src/spine/information/mixing_classification.rs); checks in [`test_mixing_classification.rs`](../../../code/rust/checks/checks_g07/tests/test_mixing_classification.rs) (module `unit_calibration`) and 6 statement mutations in [`test_unit_calibration_mutations.rs`](../../../code/rust/checks/checks_g09/tests/test_unit_calibration_mutations.rs).
+- Rust: [`mixing_classification.rs`](../../../code/rust/math/information_theory/information/mixing_classification.rs); checks in [`test_mixing_classification.rs`](../../../code/rust/checks/checks_g07/tests/test_mixing_classification.rs) (module `unit_calibration`) and 6 statement mutations in [`test_unit_calibration_mutations.rs`](../../../code/rust/checks/checks_g09/tests/test_unit_calibration_mutations.rs).
 
 ## In plain words
 

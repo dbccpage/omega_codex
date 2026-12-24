@@ -16,7 +16,7 @@ C1 changes no existing source, archive, manifest, DAG node, or spine rung.
 - `dag/codex_spine.json`, including R1 and R2.
 - In `dag/derivation_dag.json`: OWE-01, 02, 03, 04, 07, 200, 201, 202,
   350; DER-45, 90, 102, 103, 330, 331, 333, 335, 337, 400, 401, 402, 403.
-- `research/cosmos_beginning/FIRST_50_STEPS.md`, sections 1 and 2.
+- `../../../../01_pregenesis/der_333_beginning_record_first_50_steps.md`, sections 1 and 2.
 - All files in `research/involution_primitive/`: README, EXISTING_WORK_AUDIT,
   FINDINGS, the Gemini and WIR prompts, the Fable answer, the three Lean check
   files, the two axiom reports, and the two historical registration scripts.
@@ -31,7 +31,7 @@ C1 changes no existing source, archive, manifest, DAG node, or spine rung.
 
 ## Prior-claim search
 
-The prompt's `research/integration/legacy_2026-11-09/claim_registry.json`
+The prompt's `../../../../integration/legacy_2026-11-09/claim_registry.json`
 path has moved. The owning file at this baseline is
 `dag/derivations/integration/legacy_2026-11-09/claim_registry.json`.
 Its source pins are 19L57G1 at
@@ -56,7 +56,7 @@ replaced before the final run and commit.
 
 - Branch: `codex/unnamed-c2`.
 - Pin: `589516215f268ba600eee672fb5055997e0f5063`.
-- Source: `research/unnamed_structure/C2/UnnamedStructure.lean`.
+- Source: `../../../../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean`.
 - The full Lean file and REPORT.md were read.
 - Reused type: `Unnamed.U0`; reused model: `Unnamed.boolModel`.
 - Its `Ends` fields supply an involution, fixed-point-freeness, and a

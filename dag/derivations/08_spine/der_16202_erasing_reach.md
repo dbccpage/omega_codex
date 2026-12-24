@@ -4,7 +4,7 @@
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** OWE-10900 is the historical obligation discharged on its stated terms by the Lean module. This note records the finite census. It does not replace `pairs_append`, `trace_budget`, `short_certificate`, or `reachable_has_short_witness`.
 - **Counterexamples / Excluded Scope** countermodel: a word of length 5 or greater. obstructs: reading the census as every word. countermodel: a letter other than 0 or 1. obstructs: reading the census as every alphabet. countermodel: a move that deletes a one, and any rule list other than the single zero-deletion rule. obstructs: a certificate for a pair the rule does not reach, and a bound for a different rule list. countermodel: concatenation of two arbitrary traces. obstructs: reading these rows as a check of `pairs_append` on every pair of move lists.
-- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/Math/Computation/ErasingReach.lean) · [Rust census](../../../code/rust/src/spine/succession/erasing_reach.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/ErasingReach.json)
+- **Lean / Rust / Receipt Pointers** [Lean](../../../fm/lean/Math/Computation/ErasingReach.lean) · [Rust census](../../../code/rust/math/information_theory/succession/erasing_reach.rs) · [test target](../../../code/rust/tests/spine/succession.rs) · [receipt](obligation_derivations/evidence/ErasingReach.json)
 
 ## Census
 
@@ -48,11 +48,11 @@ The receipt `ErasingReach.json` records Lean 4.33.0 and allows `propext` and `Qu
 
 ## Atlas summary
 
-Source: [der_16202_erasing_reach.md](../../../atlas/der_16202_erasing_reach.md).
+Source: [der_16202_erasing_reach.md](atlas_summaries/der_16202_erasing_reach.md).
 
 The Lean module `Computation.ErasingReach` is unchanged. The rule list is the single rule that deletes one zero. `pairs_append` is concatenation of the pair-encoding of two move lists. `trace_budget` gives a checked run whose deletion count plus the target length equals the source length, with the pair-encoding at most that deletion count times (source length + 2). `short_certificate` gives a checked certificate whose bit length is at most (encoded instance length + 2)^2. `reachable_has_short_witness` places that certificate inside the cubic witness bound of the same encoding. The receipt allows only `propext` and `Quot.sound`.
 
-The Rust census is `code/rust/src/spine/succession/erasing_reach.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`. It calls `check` and the DER-12902 encoder `enc_instance` / `enc_input`. The certificate bits are the suffix of that encoding. No second encoding is built.
+The Rust census is `code/rust/math/information_theory/succession/erasing_reach.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`. It calls `check` and the DER-12902 encoder `enc_instance` / `enc_input`. The certificate bits are the suffix of that encoding. No second encoding is built.
 
 - Task: check every target reached by deleting zeros. Comparison class: words of length 0 through 4 with letters in {0,1}, 31 words. Cost: 121 zero-position masks, then 88 distinct pairs. Each pair pays one `check`, one comparison of deletion count plus target length with the source length, and one comparison of the existing certificate bit length with (encoded instance length + 2)^2. On these 88 pairs the checked run meets the length identity and the bit bound. Length 5 is not a row. A letter outside {0,1} is not a row. Deleting a one is not a step.
 - The same 88 pairs also meet the pair-bit budget read off that suffix, the counted verifier accepts the encoded input, and the cubic short-witness predicate of the same encoder accepts the suffix. Those rows do not extend the claim past this comparison class.

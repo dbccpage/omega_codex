@@ -1,15 +1,15 @@
 {
   "verified": true,
-  "source": "lean4/Computation/ModularDigons.lean",
+  "source": "../../../../../fm/lean/Math/Computation/ModularDigons.lean",
   "source_sha256": "a75cc654ffeffecfdbca0280a82e2c2b635d100bb10be8ffef4a2d1f597b0410",
   "direct_imports": {
-    "lean4/Computation/PhiOneDichotomyFixtures.lean": "1f94097b44a67f5c51f60d67d6df7a8848c3e64b62cfb5b1f55cc48b878a3caa",
-    "lean4/Computation/TagColouring.lean": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1"
+    "../../../../../fm/lean/Math/Computation/PhiOneDichotomyFixtures.lean": "1f94097b44a67f5c51f60d67d6df7a8848c3e64b62cfb5b1f55cc48b878a3caa",
+    "../../../../../fm/lean/Math/Computation/TagColouring.lean": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1"
   },
   "import_closure": {
-    "lean4/Computation/PeelOneForm.lean": "48cd97751e7e91af4b981474465bc6403bce81b8027e3d17f69863016bc004b5",
-    "lean4/Computation/PhiOneDichotomyFixtures.lean": "1f94097b44a67f5c51f60d67d6df7a8848c3e64b62cfb5b1f55cc48b878a3caa",
-    "lean4/Computation/TagColouring.lean": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1",
+    "../../../../../fm/lean/Math/Computation/PeelOneForm.lean": "48cd97751e7e91af4b981474465bc6403bce81b8027e3d17f69863016bc004b5",
+    "../../../../../fm/lean/Math/Computation/PhiOneDichotomyFixtures.lean": "1f94097b44a67f5c51f60d67d6df7a8848c3e64b62cfb5b1f55cc48b878a3caa",
+    "../../../../../fm/lean/Math/Computation/TagColouring.lean": "0d42f81f274267a6942a822e1884edb09d35c7eaf28d3e05fe7343e0d0d027a1",
     "fm/lean/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
     "fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
     "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38",

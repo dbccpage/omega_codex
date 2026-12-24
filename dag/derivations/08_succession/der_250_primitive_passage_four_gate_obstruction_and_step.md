@@ -18,7 +18,7 @@ parents:
 children:
   - "DER-86"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g08/tests/test_primitive_passage_mutations.rs"
 ledger_rows:
   - "N03"
@@ -139,7 +139,7 @@ Edges:
 Recorded in the node: core-only reconstruction of the archived 19L57G1@45bb098
 `lean4/Derivation/PrimitivePassage.lean`, held in this repository at
 `atlas/finite_obstruction_calculus/genesis/lean4/Derivation/PrimitivePassage.lean`, with
-TFQM@127b151 `code/rust/src/wdp/genesis_passage.rs` and `genesis_carrier.rs` and PFP@8050c66
+TFQM@127b151 `code/rust/wdp/genesis_passage.rs` and `genesis_carrier.rs` and PFP@8050c66
 `code/rust/tests/core_wdp/genesis_passage_parity.rs` named as executable twins. Note the 19L57G1
 revision here (45bb098) differs from the one used by the other rung 3 nodes (217130a); both are as
 recorded in their nodes.

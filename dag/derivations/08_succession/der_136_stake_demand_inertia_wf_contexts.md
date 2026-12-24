@@ -18,7 +18,7 @@ parents:
 children:
   - "OWE-21"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g09/tests/test_stake_demand_inertia_mutations.rs"
 ledger_rows:
   - "N12"

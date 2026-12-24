@@ -14,7 +14,7 @@ parents:
   - "DER-14502"
   - "OWE-11000"
 rust_checks:
-  - "code/rust/src/spine/information/engine_obstruction_gate.rs"
+  - "code/rust/math/information_theory/information/engine_obstruction_gate.rs"
   - "code/rust/checks/checks_g07/tests/test_engine_obstruction_gate.rs"
   - "code/rust/checks/checks_g09/tests/test_engine_obstruction_gate_mutations.rs"
 holds_on:
@@ -115,7 +115,7 @@ zero `native_decide`).
 | `anomalon` verified test suites on `bf2add1107` | Rust: `544 passed; 0 failed` (across 14 targets incl. `bout_claim_terms_gate`, `swarm_learning_stage9`, `claim_terms_gate_conformance`); Python `pytest`: `72 passed; 0 failed`; `AuthorityEffect: None`; zero floats/panics/unchecked indexing in production gate modules |
 
 Local `omega_codex` Rust verification:
-- Kernel mirror: `code/rust/src/spine/information/engine_obstruction_gate.rs` (zero floats, zero
+- Kernel mirror: `code/rust/math/information_theory/information/engine_obstruction_gate.rs` (zero floats, zero
   `unwrap`/`expect`/`panic!`, total equivalence `Eq` bounds on generic `Q, A` verified by a
   `compile_fail` doctest, `validate_provenance_metadata` separated from strict pinned
   `verify_provenance_receipt`, and 100% checked arithmetic and bounds-checked slice lookups

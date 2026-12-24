@@ -26,10 +26,10 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`fm/lean/Math/QuantumInfo/FiniteDensity.lean`](../../../lean4/FiniteDensity.lean)
+- [`fm/lean/Math/QuantumInfo/FiniteDensity.lean`](../../../fm/lean/Math/QuantumInfo/FiniteDensity.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`code/rust/src/qm/campaigns/density_matrix.rs`](../../../code/rust/src/tfqm_import/qm/campaigns/density_matrix.rs)
+- [`code/rust/src/qm/campaigns/density_matrix.rs`](../../../code/rust/sciences/physics/quantum_physics/verification/campaigns/density_matrix.rs)
 
 ---
 

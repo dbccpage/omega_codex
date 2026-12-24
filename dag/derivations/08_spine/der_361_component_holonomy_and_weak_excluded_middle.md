@@ -49,7 +49,7 @@ open in this slice.
 ## §3. Evidence
 
 Lean verifies the three declarations in
-[ComponentHolonomy.lean](../../../lean4/WitnessedDifference/ComponentHolonomy.lean).
+[ComponentHolonomy.lean](../../../fm/lean/Math/WitnessedDifference/ComponentHolonomy.lean).
 See the [source-bound receipt](evidence/lean_receipts/wdp_component_holonomy_verification.json).
 The [Rust census](../../../code/rust/checks/checks_g04/tests/test_check_natural_section_holonomy_census.rs)
 checks finite extension counts independently for every root in its test

@@ -17,7 +17,7 @@ parents:
   - "OWE-04"
 children: []
 rust_checks:
-  - "code/rust/checks/checks_g04/src/bin/check_obstruction_readings_census.rs"
+  - "code/rust/checks/checks_g04/bin/check_obstruction_readings_census.rs"
   - "code/rust/checks/checks_g04/tests/test_check_obstruction_readings_census.rs"
 ledger_rows:
   - "N04"

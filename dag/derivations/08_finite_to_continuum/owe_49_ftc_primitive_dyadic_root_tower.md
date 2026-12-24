@@ -30,7 +30,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 **Reading for presentations.** DER-176 presents a frequency at level `n` by a character built from a primitive `2^n`-th root of unity, and states that the presentations at different levels agree on the normalized sum. Every one of those statements takes the root at each level as a hypothesis. This node records that the hypothesis has no model in the repository: over the integers no level `n ≥ 2` has a primitive `2^n`-th root. What is owed is one exact scalar ring without zero divisors that carries a root at every level, with consecutive roots related by squaring, so that the levels are presentations inside one ring. Until it is supplied, the agreement of levels in DER-176 is a conditional statement, and the price is `primitive_dyadic_root_tower_terms`.
 
 ### 1.1 Context & Scope
-This manuscript records an open obligation, not a result. Node `OWE-49` (`FTC-PRIMITIVE-DYADIC-ROOT-TOWER`) has bucket `OWED`, status detail `OPEN_PROOF_OBLIGATION`, DAG layer `6_OWED_BRIDGES`, and no Lean module. It belongs to rung 5 (Presentation) of `docs/codex_spine.md`, which lists it under "Admitted: ... completions and limits". The `DyadicRoots` structure of DER-176 asks for one primitive root per level and assumes no compatibility between levels. This node asks for more: a compatible family with `zeta_(n+1)^2 = zeta_n`.
+This manuscript records an open obligation, not a result. Node `OWE-49` (`FTC-PRIMITIVE-DYADIC-ROOT-TOWER`) has bucket `OWED`, status detail `OPEN_PROOF_OBLIGATION`, DAG layer `6_OWED_BRIDGES`, and no Lean module. It belongs to rung 5 (Presentation) of `../08_spine/codex_spine.md`, which lists it under "Admitted: ... completions and limits". The `DyadicRoots` structure of DER-176 asks for one primitive root per level and assumes no compatibility between levels. This node asks for more: a compatible family with `zeta_(n+1)^2 = zeta_n`.
 
 ### 1.2 Formal Mathematical Statement
 The node statement, as recorded in `dag/derivation_dag.json`:
@@ -65,13 +65,13 @@ The node statement, as recorded in `dag/derivation_dag.json`:
 
 ### 2.1 Lean 4 Module
 - **Module**: none (`lean_module: null` in the DAG record; no receipt).
-- **Documents bound to the node**: `dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md`
-- The summary table is row G3 of `dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md`.
+- **Documents bound to the node**: `dag/derivations/08_finite_to_continuum/integration_2026-11-11/ftc_owed.md`
+- The summary table is row G3 of `dag/derivations/08_finite_to_continuum/integration_2026-11-11/ftc_owed.md`.
 
 ### 2.2 Primary Declarations & Theorems
 This node binds no theorem. The statements below belong to neighbouring derived nodes and are quoted (theorem statements with line breaks collapsed and without their proofs, structures as written) to mark where the derived part stops.
 
-From `lean4/FiniteToContinuum/DyadicCharacterStabilization.lean` (DER-176), inside `variable {R : Type} (S : Scalars R)`:
+From `../../../fm/lean/Math/FiniteToContinuum/DyadicCharacterStabilization.lean` (DER-176), inside `variable {R : Type} (S : Scalars R)`:
 
 ```lean
 structure PrimitiveRoot (N : Nat) (ζ : R) : Prop where

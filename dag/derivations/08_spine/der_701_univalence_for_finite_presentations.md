@@ -14,8 +14,8 @@ parents:
 children:
   - "OWE-350"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
-  - "code/rust/checks/checks_g08/src/bin/check_presentation_identity.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g08/bin/check_presentation_identity.rs"
   - "code/rust/checks/checks_g08/tests/test_check_presentation_identity.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
@@ -41,7 +41,7 @@ Lean's identity type stops. The untruncated form is owed to a univalent host (OW
    `refl` (`negIso_ne_refl`). So not every automorphism of `xorObs` comes from a Lean
    equality (`xorObs_aut_not_from_host_eq`). This says that a Lean equality has at most one
    proof; it says nothing against univalence for the Codex. The untruncated form is planned
-   for a Cubical Agda track (`docs/cubical_agda_track.md`, OWE-350).
+   for a Cubical Agda track (`../08_finite_to_continuum/cubical_agda_track.md`, OWE-350).
 4. Truncated univalence. Bundle a presentation with its types (`Pres`, in `Type 1`). The
    relation "some `PresIso` exists" is an equivalence (`iso_refl`, `iso_symm`, `iso_trans`);
    in the quotient `PresClass`, two presentations are equal exactly when isomorphic
@@ -64,7 +64,7 @@ Module `WitnessedDifference.PresentationIdentity`, receipt
 
 ## §3. Executable checks (finite presentations)
 
-`code/rust/src/spine/identity.rs` and the independent census `check_presentation_identity`
+`code/rust/math/information_theory/identity.rs` and the independent census `check_presentation_identity`
 in `code/rust/checks/checks_g08` (separate code; it does not use the kernel module) enumerate every lawful presentation with carrier `0..n-1` and readouts
 `0..m-1` for (n, m) in (1,1), (1,2), (1,3), (2,1), (2,2), (2,3), (3,1), (3,2). Both report the
 same counts:

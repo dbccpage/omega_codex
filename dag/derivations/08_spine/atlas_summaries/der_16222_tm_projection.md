@@ -2,7 +2,7 @@
 
 The Lean module `Computation.TMProjection` is unchanged. It imports `Computation.BinaryTMClock` and `Computation.PolyTimeClasses`. The machine is `fstMachine`, a program with eight states. The step is `TuringRewriting.step`. The receipt allows only `propext` and `Quot.sound`. This census does not build a second machine. The cells are bits or blank, and the step count is an integer, not a float.
 
-The Rust census is `code/rust/src/spine/succession/tm_projection.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
+The Rust census is `code/rust/math/information_theory/succession/tm_projection.rs`, compiled by the existing test target `code/rust/tests/spine/succession.rs`.
 
 - Task: project the first component of `dec` by one fixed machine. On every word of length 0 through 6, `clock` of budget \(3|w|+1\) from the initial configuration returns a halted configuration whose output is the first component of `dec`, and the cost is at most that budget. On each of those words, budget 0 returns nothing, because state 0 moves. On every pair of words of length 0 through 3, the same clock on `tpair` returns the first word, and `dec` of `tpair` returns that pair. One tape whose cells are some true, blank, and some false has output true then false. Comparison class: the 127 words of length 0 through 6, the 225 pairs of words of length 0 through 3, and that one tape. A word of length 7 is not a row. A component of length 4 is not a row. Cost: the number of transitions \(k\) against \(3|w|+1\). That bound is the budget of this machine on these rows. It is not a minimum over machines.
 

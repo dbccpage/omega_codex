@@ -16,7 +16,7 @@ parents:
   - "OWE-03"
 children: []
 rust_checks:
-  - "code/rust/checks/checks_g07/src/bin/check_orbit_periodicity_census.rs"
+  - "code/rust/checks/checks_g07/bin/check_orbit_periodicity_census.rs"
   - "code/rust/checks/checks_g07/tests/test_check_orbit_periodicity_census.rs"
 ledger_rows:
   - "N23"

@@ -32,7 +32,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 **Reading for presentations.** The finite nodes present a frequency `k` by a character of Z/N and read it by a normalized sum, and DER-176 states that this readout is `[k = 0]` at every dyadic level above the frequency. This node records the object those finite presentations are meant to present: the circle U(1), its characters `e_k`, its normalized Haar measure, and the integral of `e_k`, equal to 1 for `k = 0` and 0 otherwise. Whether the finite readout and that integral are the same number is not decided in the repository's core-only Lean, because the circle and its measure are not there. The price is `circle_haar_integral_terms`: the circle and the integral supplied by a declared analysis host, plus the identification with the finite sums.
 
 ### 1.1 Context & Scope
-This manuscript records an open obligation, not a result. Node `OWE-48` (`FTC-CIRCLE-DUAL-AND-HAAR-INTEGRAL`) has bucket `OWED`, status detail `OPEN_PROOF_OBLIGATION`, DAG layer `6_OWED_BRIDGES`, and no Lean module. It belongs to rung 5 (Presentation) of `docs/codex_spine.md`, which lists it under "Admitted: ... completions and limits". The node statement says the owed result is carried today only in the Mathlib-dependent legacy file `atlas/archive/030_finite_to_continuum/lean4/circle_haar.lean` (`finiteCircleAverage_eq_haar`, `dyadic_character_haar_limit`), which the repository's core-only Lean cannot import. That file is present in this checkout and declares both names; it was not built for this manuscript.
+This manuscript records an open obligation, not a result. Node `OWE-48` (`FTC-CIRCLE-DUAL-AND-HAAR-INTEGRAL`) has bucket `OWED`, status detail `OPEN_PROOF_OBLIGATION`, DAG layer `6_OWED_BRIDGES`, and no Lean module. It belongs to rung 5 (Presentation) of `../08_spine/codex_spine.md`, which lists it under "Admitted: ... completions and limits". The node statement says the owed result is carried today only in the Mathlib-dependent legacy file `atlas/archive/030_finite_to_continuum/lean4/circle_haar.lean` (`finiteCircleAverage_eq_haar`, `dyadic_character_haar_limit`), which the repository's core-only Lean cannot import. That file is present in this checkout and declares both names; it was not built for this manuscript.
 
 ### 1.2 Formal Mathematical Statement
 The node statement, as recorded in `dag/derivation_dag.json`:
@@ -67,20 +67,20 @@ The node statement, as recorded in `dag/derivation_dag.json`:
 
 ### 2.1 Lean 4 Module
 - **Module**: none (`lean_module: null` in the DAG record; no receipt).
-- **Documents bound to the node**: `dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md`
-- Legacy file named by the node: `atlas/archive/030_finite_to_continuum/lean4/circle_haar.lean` (Mathlib; present, not built here). The summary table is row G2 of `dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md`.
+- **Documents bound to the node**: `dag/derivations/08_finite_to_continuum/integration_2026-11-11/ftc_owed.md`
+- Legacy file named by the node: `atlas/archive/030_finite_to_continuum/lean4/circle_haar.lean` (Mathlib; present, not built here). The summary table is row G2 of `dag/derivations/08_finite_to_continuum/integration_2026-11-11/ftc_owed.md`.
 
 ### 2.2 Primary Declarations & Theorems
 This node binds no theorem. The statements below belong to neighbouring derived nodes and are quoted (theorem statements with line breaks collapsed and without their proofs, structures as written) to mark where the derived part stops.
 
-From `lean4/FiniteToContinuum/CharacterOrthogonality.lean` (DER-175), inside `variable {R : Type} (S : Scalars R)`:
+From `../../../fm/lean/Math/FiniteToContinuum/CharacterOrthogonality.lean` (DER-175), inside `variable {R : Type} (S : Scalars R)`:
 
 ```lean
 theorem normalized_trivial (N : Nat) (c : Character S N) (h : ∀ x, c.χ x = S.one) (inv : R) (hinv : S.mul inv (sumTo S (fun _ => S.one) N) = S.one) : S.mul inv (sumTo S c.χ N) = S.one
 theorem normalized_nontrivial (hz : NoZeroDivisors S) (N : Nat) (c : Character S N) (y : Nat) (hy : c.χ y ≠ S.one) (inv : R) : S.mul inv (sumTo S c.χ N) = S.zero
 ```
 
-From `lean4/FiniteToContinuum/DyadicCharacterStabilization.lean` (DER-176), same context:
+From `../../../fm/lean/Math/FiniteToContinuum/DyadicCharacterStabilization.lean` (DER-176), same context:
 
 ```lean
 theorem dyadic_normalized_stabilization (hz : NoZeroDivisors S) {ζ : Nat → R} (hr : DyadicRoots S ζ) (k : Int) (n : Nat) (hb : k.natAbs < 2 ^ n) (inv : R) (hinv : S.mul inv (sumTo S (fun _ => S.one) (2 ^ n)) = S.one) : S.mul inv (sumTo S (freqChar S (hr.root n) k).χ (2 ^ n)) = (if k = 0 then S.one else S.zero)

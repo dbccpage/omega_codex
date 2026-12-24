@@ -36,11 +36,11 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`lean4/quantum_mechanics/BornNormalization.lean`](../../../lean4/BornNormalization.lean)
-- [`lean4/quantum_mechanics/BornRedundancy.lean`](../../../lean4/BornRedundancy.lean)
-- [`lean4/quantum_mechanics/BornRedundancy.lean::listSum_normalize`](../../../lean4/BornRedundancy.lean)
-- [`lean4/quantum_mechanics/BornRedundancy.lean::normalize_idempotent`](../../../lean4/BornRedundancy.lean)
-- [`lean4/quantum_mechanics/BornRedundancy.lean::ray_quotient_classification`](../../../lean4/BornRedundancy.lean)
+- [`lean4/quantum_mechanics/BornNormalization.lean`](../../../fm/lean/Math/QuantumInfo/BornNormalization.lean)
+- [`lean4/quantum_mechanics/BornRedundancy.lean`](../../../fm/lean/Math/QuantumInfo/BornRedundancy.lean)
+- [`lean4/quantum_mechanics/BornRedundancy.lean::listSum_normalize`](../../../fm/lean/Math/QuantumInfo/BornRedundancy.lean)
+- [`lean4/quantum_mechanics/BornRedundancy.lean::normalize_idempotent`](../../../fm/lean/Math/QuantumInfo/BornRedundancy.lean)
+- [`lean4/quantum_mechanics/BornRedundancy.lean::ray_quotient_classification`](../../../fm/lean/Math/QuantumInfo/BornRedundancy.lean)
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.fq_core_phase_sorkin_gleason_busch_tsirelson_dynamics_route_composition`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean)
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_to_l2_and_cross_fragment_route_composition`](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/DerivationDagQMClosure.lean)
 - [`lean4/quantum_mechanics/FiniteQM.lean`](../../../lean4/FiniteQM.lean)

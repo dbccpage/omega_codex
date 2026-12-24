@@ -1,13 +1,13 @@
 {
   "verified": true,
-  "source": "lean4/FiniteToContinuum/DyadicTower.lean",
+  "source": "../../../../../fm/lean/Math/FiniteToContinuum/DyadicTower.lean",
   "source_sha256": "f7c31e9a0ca1d50d5fa97be65c5ffb55b056d0502ee73fd76f76d22397ec90b0",
   "direct_imports": {
-    "lean4/FiniteToContinuum/DyadicCharacterStabilization.lean": "a721ca140b6ed3fe6b8c7621db16ad380568e182a226144ed3ba4c39b9c54699"
+    "../../../../../fm/lean/Math/FiniteToContinuum/DyadicCharacterStabilization.lean": "a721ca140b6ed3fe6b8c7621db16ad380568e182a226144ed3ba4c39b9c54699"
   },
   "import_closure": {
-    "lean4/FiniteToContinuum/CharacterOrthogonality.lean": "9c391456497d046fa2b7c73045c5724778d7319a406e5e45dfc2c2af2bf5758c",
-    "lean4/FiniteToContinuum/DyadicCharacterStabilization.lean": "a721ca140b6ed3fe6b8c7621db16ad380568e182a226144ed3ba4c39b9c54699"
+    "../../../../../fm/lean/Math/FiniteToContinuum/CharacterOrthogonality.lean": "9c391456497d046fa2b7c73045c5724778d7319a406e5e45dfc2c2af2bf5758c",
+    "../../../../../fm/lean/Math/FiniteToContinuum/DyadicCharacterStabilization.lean": "a721ca140b6ed3fe6b8c7621db16ad380568e182a226144ed3ba4c39b9c54699"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

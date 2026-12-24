@@ -36,9 +36,9 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- [`lean4/quantum_mechanics/BornRedundancy.lean`](../../../lean4/BornRedundancy.lean)
-- [`lean4/quantum_mechanics/BornRedundancy.lean::D1_zero_iff_mul_nonneg`](../../../lean4/BornRedundancy.lean)
-- [`lean4/quantum_mechanics/BornRedundancy.lean::D1_zero_iff_same_sign`](../../../lean4/BornRedundancy.lean)
+- [`lean4/quantum_mechanics/BornRedundancy.lean`](../../../fm/lean/Math/QuantumInfo/BornRedundancy.lean)
+- [`lean4/quantum_mechanics/BornRedundancy.lean::D1_zero_iff_mul_nonneg`](../../../fm/lean/Math/QuantumInfo/BornRedundancy.lean)
+- [`lean4/quantum_mechanics/BornRedundancy.lean::D1_zero_iff_same_sign`](../../../fm/lean/Math/QuantumInfo/BornRedundancy.lean)
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_and_ds_imported_assumption_separation_certificates`](../../../lean4/DerivationDagQMClosure.lean)
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_minkowski_sqrt_decoherence_and_scoped_custody_witness`](../../../lean4/DerivationDagQMClosure.lean)
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.l1_to_l2_and_cross_fragment_route_composition`](../../../lean4/DerivationDagQMClosure.lean)

@@ -34,7 +34,7 @@ lean_theorems:
   - "sign_character_sum_zero"
   - "gaussian_z4_sums"
   - "group_ring_cancellation_fails"
-rust_oracle: "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+rust_oracle: "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
 test_tiers:
   unit: null
   integration: "code/rust/checks/checks_g02/tests/test_lean_receipts.rs"
@@ -50,12 +50,12 @@ claim_hygiene: "STRICT_COMPLIANT"
 **Reading for presentations.** A character of Z/N presents the group inside a scalar ring. This node states that one readout, the sum of the character over a period, tells the trivial presentation from every other one: a character with a single value different from 1 sums to zero, and the trivial character sums to `N` copies of 1. So whether a character is the trivial one is decided by its sum, and after normalizing by an inverse of `N` ones the two cases read 1 and 0. The price is the premise that the scalars have no zero divisors. The group ring Z[C2] satisfies every ring law used, has zero divisors, and its character `x ↦ g^x` is nontrivial with nonzero sum `1 + g`, so without that premise the readout does not separate. The inverse of `N` ones is a second supplied input, used only in the normalized form.
 
 ### 1.1 Context & Scope
-This derivation manuscript records the formal statement, the Lean 4.33.0 correspondence, the executable checks and the falsification boundary for node `DER-175` (`FTC-EXACT-CHARACTER-ORTHOGONALITY`), stage `08_finite_to_continuum`, DAG layer `3_FINITE_OBSTRUCTION_AND_GAUGE`, bucket `DERIVED`, status detail `LEAN4_AND_PYTHON_VERIFIED`. It belongs to rung 5 (Presentation) of `docs/codex_spine.md`. The module has no imports. `Scalars` is a structure whose fields are the commutative ring laws; nothing is an axiom. `NoZeroDivisors` is a separate named premise.
+This derivation manuscript records the formal statement, the Lean 4.33.0 correspondence, the executable checks and the falsification boundary for node `DER-175` (`FTC-EXACT-CHARACTER-ORTHOGONALITY`), stage `08_finite_to_continuum`, DAG layer `3_FINITE_OBSTRUCTION_AND_GAUGE`, bucket `DERIVED`, status detail `LEAN4_AND_PYTHON_VERIFIED`. It belongs to rung 5 (Presentation) of `../08_spine/codex_spine.md`. The module has no imports. `Scalars` is a structure whose fields are the commutative ring laws; nothing is an axiom. `NoZeroDivisors` is a separate named premise.
 
 ### 1.2 Formal Mathematical Statement
 The node statement, as recorded in `dag/derivation_dag.json`:
 
-> In lean4/FiniteToContinuum/CharacterOrthogonality.lean (core-only port, for Z/N, of the three lemmas of atlas/finite_to_continuum/lean4/CharacterOrthogonality.lean, which state them for any finite abelian group with Mathlib and Classical.propDecidable; the field there is replaced by Scalars, a structure whose fields are the commutative ring laws, and the absence of zero divisors is the separate premise NoZeroDivisors). A character of Z/N is chi : Nat -> R with chi 0 = 1, chi (x+y) = chi x chi y and chi N = 1; sumTo f N = f 0 + ... + f (N-1). Ring consequences zero_add, add_right_cancel, mul_zero, neg_unique, mul_neg_one, shift_sum, periodic_shift, mul_sum; translation invariance of the character sum (translate); a character with one value different from 1 sums to zero, the step that uses NoZeroDivisors (nontrivial_sum_zero); the trivial character sums to N copies of 1 (trivial_sum); the legacy single statement with an if, split in two: with an inverse of N ones the trivial sum normalizes to 1, and a nontrivial sum is zero after any scaling (normalized_trivial, normalized_nontrivial). Fixtures: the integers form Scalars without zero divisors (int_no_zero_divisors) and the sign character of Z/2 sums to zero, an application of nontrivial_sum_zero (sign_character_sum_zero); over the Gaussian integers the characters x -> i^(k x) of Z/4 sum to 4, 0, 0, 0, a direct computation on Gaussian-integer pairs, not an instance of Scalars (gaussian_z4_sums). Negative control: the group ring Z[C2] satisfies every Scalars law, has zero divisors, and its character x -> g^x has chi 1 different from 1 and sum 1 + g different from 0 (group_ring_cancellation_fails), so the cancellation needs the premise. Admissions: S0_lean_core_host; the ring laws and NoZeroDivisors are hypotheses of each statement, not axioms. OPEN/OWED, not carried: finite abelian groups other than Z/N; the pairwise form sum chi_k conj(chi_m) = N [k = m]; the normalized sum as an integral over the circle (OWED OWE-48).
+> In ../../../fm/lean/Math/FiniteToContinuum/CharacterOrthogonality.lean (core-only port, for Z/N, of the three lemmas of atlas/finite_to_continuum/lean4/CharacterOrthogonality.lean, which state them for any finite abelian group with Mathlib and Classical.propDecidable; the field there is replaced by Scalars, a structure whose fields are the commutative ring laws, and the absence of zero divisors is the separate premise NoZeroDivisors). A character of Z/N is chi : Nat -> R with chi 0 = 1, chi (x+y) = chi x chi y and chi N = 1; sumTo f N = f 0 + ... + f (N-1). Ring consequences zero_add, add_right_cancel, mul_zero, neg_unique, mul_neg_one, shift_sum, periodic_shift, mul_sum; translation invariance of the character sum (translate); a character with one value different from 1 sums to zero, the step that uses NoZeroDivisors (nontrivial_sum_zero); the trivial character sums to N copies of 1 (trivial_sum); the legacy single statement with an if, split in two: with an inverse of N ones the trivial sum normalizes to 1, and a nontrivial sum is zero after any scaling (normalized_trivial, normalized_nontrivial). Fixtures: the integers form Scalars without zero divisors (int_no_zero_divisors) and the sign character of Z/2 sums to zero, an application of nontrivial_sum_zero (sign_character_sum_zero); over the Gaussian integers the characters x -> i^(k x) of Z/4 sum to 4, 0, 0, 0, a direct computation on Gaussian-integer pairs, not an instance of Scalars (gaussian_z4_sums). Negative control: the group ring Z[C2] satisfies every Scalars law, has zero divisors, and its character x -> g^x has chi 1 different from 1 and sum 1 + g different from 0 (group_ring_cancellation_fails), so the cancellation needs the premise. Admissions: S0_lean_core_host; the ring laws and NoZeroDivisors are hypotheses of each statement, not axioms. OPEN/OWED, not carried: finite abelian groups other than Z/N; the pairwise form sum chi_k conj(chi_m) = N [k = m]; the normalized sum as an integral over the circle (OWED OWE-48).
 
 ### 1.3 Admitted Structural Imports
 - **Declared Host & Regime Admissions**: `S0_lean_core_host`
@@ -63,7 +63,7 @@ The node statement, as recorded in `dag/derivation_dag.json`:
 - **Carrier Domain**: An arbitrary `R : Type` with a `Scalars R` structure; fixtures on `Int` (`intScalars`), on Gaussian-integer pairs `Int × Int` with `gmul` (a direct computation, not an instance of `Scalars`), and on the group ring Z[C2] as `Int × Int` with `grmul` (`groupRing`).
 
 ### 1.4 Governing Obligation
-Keep the 17 theorems of `FiniteToContinuum.CharacterOrthogonality` (`lean4/FiniteToContinuum/CharacterOrthogonality.lean`) checked by `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` against the receipt `dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_character_orthogonality_verification.json`, with every axiom dependency inside the receipt's allowed set (`Quot.sound`, `propext`), no `sorry` and no `Classical.choice`.
+Keep the 17 theorems of `FiniteToContinuum.CharacterOrthogonality` (`../../../fm/lean/Math/FiniteToContinuum/CharacterOrthogonality.lean`) checked by `code/rust/checks/checks_g02/bin/check_primitive_difference.rs` against the receipt `dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_character_orthogonality_verification.json`, with every axiom dependency inside the receipt's allowed set (`Quot.sound`, `propext`), no `sorry` and no `Classical.choice`.
 
 ### 1.5 Claim Hygiene Scope
 - **Kind of claim**: The node record and the Lean header do not name one of the four kinds (formal distinction, structural obstruction, operational specification, performed witnessing). Read by content, and this is a reading of this manuscript and not a recorded label: formal distinction (an exact identity for character sums over declared scalars), with a negative control showing that the no-zero-divisor premise is needed. It is not an operational specification and not a performed witnessing. The DAG gives it `evidence_class` `FORMALLY_CORRESPONDENT`.
@@ -79,13 +79,13 @@ Keep the 17 theorems of `FiniteToContinuum.CharacterOrthogonality` (`lean4/Finit
 
 ### 2.1 Lean 4 Module
 - **Module**: `FiniteToContinuum.CharacterOrthogonality`
-- **Source File**: `lean4/FiniteToContinuum/CharacterOrthogonality.lean`
+- **Source File**: `../../../fm/lean/Math/FiniteToContinuum/CharacterOrthogonality.lean`
 - **Verification Receipt**: `dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_character_orthogonality_verification.json` (`verified`: true; `theorems_checked`: 17; toolchain `leanprover/lean4:v4.33.0`; `source_sha256`: `9c391456497d046fa2b7c73045c5724778d7319a406e5e45dfc2c2af2bf5758c`)
 - **Direct imports recorded in the receipt**: none
 - **Legacy source and differences**: Per the node statement and the Lean header, a core-only port, for Z/N, of the three lemmas of `atlas/finite_to_continuum/lean4/CharacterOrthogonality.lean`, which state them for any finite abelian group with Mathlib and `Classical.propDecidable`. The field there is replaced by `Scalars`, and the legacy single statement with an `if` is split in two. That legacy file is not present at this path in this checkout, so the comparison is taken from the node statement and the Lean header.
 
 ### 2.2 Primary Declarations & Theorems
-Main statements, quoted from `lean4/FiniteToContinuum/CharacterOrthogonality.lean` (inside `variable {R : Type} (S : Scalars R)`); theorem statements have their line breaks collapsed and stop before the proof, definitions and structures are as written:
+Main statements, quoted from `../../../fm/lean/Math/FiniteToContinuum/CharacterOrthogonality.lean` (inside `variable {R : Type} (S : Scalars R)`); theorem statements have their line breaks collapsed and stop before the proof, definitions and structures are as written:
 
 ```lean
 def NoZeroDivisors : Prop := ∀ a b, S.mul a b = S.zero → a = S.zero ∨ b = S.zero
@@ -133,7 +133,7 @@ The receipt `dag/derivations/08_finite_to_continuum/evidence/lean_receipts/ftc_c
 ## §3. Computational Complexity / Mechanics
 
 ### 3.1 Implementation
-- **Primary Rust Oracle / Check Program**: `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs` (builds the scoped Lean module and takes the census of each theorem's axiom dependencies; it is the first entry of this node's `python_checks`)
+- **Primary Rust Oracle / Check Program**: `code/rust/checks/checks_g02/bin/check_primitive_difference.rs` (builds the scoped Lean module and takes the census of each theorem's axiom dependencies; it is the first entry of this node's `python_checks`)
 - **Second registered check**: `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs` (statement mutations of the Lean source that must fail to compile; gated by `OMEGA_TEST_LEAN_MUTATIONS=1`)
 - **Rust Kernel Workspace**: none bound to this node in the DAG record.
 - **Separate model of the mathematics**: the Rust kernels listed in the node's `artifacts.rust_modules` (finite checks only); the two checks above act on the Lean source.
@@ -149,7 +149,7 @@ All scalar arithmetic is through the `Scalars` fields or exact `Int` arithmetic.
 ## §4. Falsification Criteria / Negative Controls
 
 ### 4.1 Epistemic Falsification Boundary
-The node would be falsified by a Lean core derivation of `False` from the stated hypotheses, by a receipt whose `source_sha256` no longer matches `lean4/FiniteToContinuum/CharacterOrthogonality.lean`, by an axiom outside `propext` and `Quot.sound` appearing in the census, or by one of the mutations of §4.2 compiling.
+The node would be falsified by a Lean core derivation of `False` from the stated hypotheses, by a receipt whose `source_sha256` no longer matches `../../../fm/lean/Math/FiniteToContinuum/CharacterOrthogonality.lean`, by an axiom outside `propext` and `Quot.sound` appearing in the census, or by one of the mutations of §4.2 compiling.
 
 ### 4.2 Concrete Negative Controls & Countermodels
 - `group_ring_cancellation_fails`: in `groupRing` the character `regularChar` has `χ 1 ≠ 1`, its sum is not zero, `(1, -1) * (1, 1) = 0`, and `NoZeroDivisors groupRing` fails.
@@ -158,7 +158,7 @@ The node would be falsified by a Lean core derivation of `False` from the stated
 
 ### 4.3 Test Suite Integration
 - **Unit Tier**: none bound to this node.
-- **Integration Tier**: `code/rust/checks/checks_g02/tests/test_lean_receipts.rs` (every registered receipt matches its Lean source hash and schema; this module is registered in `code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs`).
+- **Integration Tier**: `code/rust/checks/checks_g02/tests/test_lean_receipts.rs` (every registered receipt matches its Lean source hash and schema; this module is registered in `code/rust/checks/checks_g02/bin/check_primitive_difference.rs`).
 - **End-to-End Tier**: none bound to this node.
 - **Mutation Tier**: `code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs`
 

@@ -3,7 +3,7 @@
 ## Source and Scope
 
 - Lean module: `fm/lean/Math/WitnessedDifference/BornPresentationBridge.lean` (`WitnessedDifference.BornPresentationBridge`, receipt `dag/derivations/06_wdp/evidence/lean_receipts/wdp_born_presentation_bridge_verification.json`).
-- Rust kernel and check: `code/rust/src/spine/information/born_presentation_bridge.rs`, `code/rust/checks/checks_g07/tests/test_gaussian_born_and_ladder.rs`.
+- Rust kernel and check: `code/rust/math/information_theory/information/born_presentation_bridge.rs`, `code/rust/checks/checks_g07/tests/test_gaussian_born_and_ladder.rs`.
 
 ## Results Checked on Terms
 
