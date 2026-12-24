@@ -1,6 +1,0 @@
-{"paradigm_id": 1, "paradigm_name": "Behaviorism", "description": "Focus on observable behavior, rejection of mentalism", "epistemology": "empiricist", "time_period": "1913-1960"}
-{"paradigm_id": 2, "paradigm_name": "Cognitivism", "description": "Mind as information processor, mental representations", "epistemology": "functionalist", "time_period": "1956-present"}
-{"paradigm_id": 3, "paradigm_name": "Connectionism", "description": "Neural network models, distributed processing", "epistemology": "emergentist", "time_period": "1980-present"}
-{"paradigm_id": 4, "paradigm_name": "Embodied Cognition", "description": "Cognition grounded in body and environment", "epistemology": "enactivist", "time_period": "1990-present"}
-{"paradigm_id": 5, "paradigm_name": "Predictive Processing", "description": "Brain as prediction machine minimizing surprise", "epistemology": "bayesian", "time_period": "2010-present"}
-{"paradigm_id": 6, "paradigm_name": "4E Cognition", "description": "Embodied, Embedded, Enacted, Extended", "epistemology": "ecological", "time_period": "2000-present"}
