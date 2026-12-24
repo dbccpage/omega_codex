@@ -19,8 +19,16 @@ group so no two can collapse: evidence method + target revision +
 exact scope + quantitative bounds + status + failure details
 (`evidence_run`); binding fidelity + direction (`alternative_target.
 fidelity/direction`: exact, stronger-with-checked-entailment,
-specialization, finite instance, integer reformulation,
-implementation check, countermodel, unresolved candidate); axiom/
+specialization, finite_instance, integer_reformulation,
+implementation_check, countermodel, unresolved_candidate; direction:
+equivalent / target_implies_unit / unit_implies_target /
+target_refutes_unit / unresolved). Registration additionally
+requires `fidelity_admissible(fidelity, direction, required_scope)`
+against the unit's `required_scope` (on `asserted_unit`, default
+`exact`): exact/equivalent and stronger/target_implies_unit satisfy
+every scope; weaker fidelities only their matching scope;
+countermodel/unresolved_candidate and direction mismatches never
+register (14 policy rows, absence = inadmissible); axiom/
 trust footprint, discharged vs external assumptions, nonvacuity,
 freshness, provenance, review (`route_obligation` + run metadata);
 artifact custody — current / pinned-historical / external /
@@ -63,9 +71,17 @@ collapsing pair:
    verification run refutes nothing by itself. Both are stored;
    only the first changes status.
 5. **Retraction recomputes routes, not claims.** {A,B} ⇒ C and
-   {D} ⇒ C; retract B → C survives via route 2 only (Q10). Route
-   status is derived per (release, policy); the claim row is not
-   edited.
+   {D} ⇒ C; retract B → C survives via route 2 only (Q10).
+   `routes_surviving_retraction` evaluates the cycle-safe
+   **transitive** dependency closure per candidate route (premise
+   uses → inference conclusions → premise uses …, obligations at
+   every level), not direct premises only — an intermediate
+   inference depending on the retracted revision kills the route,
+   while a clean sibling route survives. Fence: below the candidate
+   route the closure unions all sub-supports (selected sub-support
+   is not recorded per `premise_use`), so it can false-kill, never
+   false-survive. Route status is derived per (release, policy);
+   the claim row is not edited.
 6. **Bounded search honesty.** Enumerating routes is bounded;
    budget exhaustion yields UNKNOWN/PARTIAL with the frontier
    recorded, never "no support". Nondominated assumption sets may be

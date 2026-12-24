@@ -22,7 +22,7 @@ Notation: `X → Y` functional dependency; CK = candidate key.
 | `source_span(span_id, paper_rev_id, heading_path, byte_start, byte_end, line_start, line_end, span_digest)` | `span_id`; `(paper_rev_id, byte_start, byte_end)` | CK → rest. Deliberately **no** key on `span_digest`: repeated text must not collapse (§3.2). `byte_start < byte_end`, line order checked. |
 | `occurrence(occurrence_id, paper_rev_id, role)` | `occurrence_id` | `occurrence_id → paper_rev_id, role` |
 | `occurrence_span(occurrence_id, ordinal, span_id)` | `(occurrence_id, ordinal)`; `(occurrence_id, span_id)` | All-key relation; MVD `occurrence_id ↠ span_id` is the point (noncontiguous sources). |
-| `asserted_unit(unit_id, occurrence_id, clause_ordinal, required, unit_kind)` | `unit_id`; `(occurrence_id, clause_ordinal)` | CKs → rest. |
+| `asserted_unit(unit_id, occurrence_id, clause_ordinal, required, unit_kind, required_scope)` | `unit_id`; `(occurrence_id, clause_ordinal)` | CKs → rest. |
 | `claim(claim_id, claim_kind, …)` | `claim_id` | `claim_id → claim_kind` (kind is of the claim; scope/features per revision/evidence, §4) |
 | `claim_revision(claim_rev_id, claim_id, statement_digest, context_id, change_kind, supersedes_rev_id)` | `claim_rev_id`; `(claim_id, claim_rev_id)` (composite-FK target) | `claim_rev_id → all`. **No** FD `(claim_id, statement_digest) → claim_rev_id`: same text, different context = different revision (§3.4/3.6). |
 | `context(context_id, theory, logic, equality, …)` | `context_id` | `context_id → all` |
@@ -31,7 +31,8 @@ Notation: `X → Y` functional dependency; CK = candidate key.
 | `term_revision(term_rev_id, term_id, context_id, elaborated_expr, expr_digest)` | `term_rev_id`; `(term_id, term_rev_id)` | `term_rev_id → all` |
 | `candidate_link(unit_id, claim_id, claim_rev_id, method, provenance)` | `(unit_id, claim_id, claim_rev_id, method)` | CK → provenance. No path from candidate to registration except a review decision. |
 | `registration_alternative(alternative_id, unit_id, review_status, reviewer, reviewed_at, policy_id)` | `alternative_id`; `(alternative_id, unit_id)` | `alternative_id → all` |
-| `alternative_target(alternative_id, ordinal, claim_id, claim_rev_id, fidelity, direction)` | `(alternative_id, ordinal)` | CK → rest. Same (claim, revision) may appear at two ordinals (multiple target uses) — hence ordinal in the key, target not unique. Composite FK `(claim_id, claim_rev_id)`. |
+| `alternative_target(alternative_id, unit_id, ordinal, claim_id, claim_rev_id, fidelity, direction)` | `(alternative_id, ordinal)` | CK → rest. Same (claim, revision) may appear at two ordinals (multiple target uses) — hence ordinal in the key, target not unique. Composite FKs `(alternative_id, unit_id) → registration_alternative` (ownership: target's unit = alternative's unit, unrepresentable otherwise) and `(claim_id, claim_rev_id) → claim_revision`. `fidelity`/`direction` CHECK vocabularies. |
+| `fidelity_admissibility_policy(fidelity, direction, required_scope, rationale)` | `(fidelity, direction, required_scope)` | 14 seeded admissible triples; absence = inadmissible (fail-closed). Candidate schema is 35 tables (`m1_candidate`). |
 | `release(release_id, git_commit, policy_id, projector_version, schema_rev)` | `release_id` | `release_id → all`. **No** FD `git_commit → release_id` (same commit, new policy = new release). |
 | `release_claim(release_id, claim_id, claim_rev_id)` | `(release_id, claim_id)`; `(release_id, claim_rev_id)` | CK → rest. First CK is the anti-silent-incompatibility rule (§3.9); composite FK prevents pairing a claim ID with another claim's revision. |
 | `release_component(release_id, component_kind, component_id, component_rev)` | `(release_id, component_kind, component_id)` | CK → `component_rev` |
@@ -105,12 +106,12 @@ Notation: `X → Y` functional dependency; CK = candidate key.
 | Invariant | SQL | Projection validation | Formal checker | Editorial review |
 |---|---|---|---|---|
 | CKs, composite (claim, revision) FKs, one-revision-per-claim-per-release, byte/line order, ordinal uniqueness | ● enforced | | | |
-| Accepted alternative nonempty | ◐ deferred trigger in candidate DDL | ● rechecked | | |
+| Accepted alternative nonempty | ◐ deferred constraint triggers on **both** `registration_alternative` and `alternative_target` (INSERT/UPDATE/DELETE, at commit) in candidate DDL | ● rechecked | | |
 | Temporal non-overlap (membership, alias) | ◐ partial unique index (current row only); full exclusion needs `btree_gist` — not assumed | ● | | |
 | Alias acyclicity; split ≠ equivalence | | ● | | ● rationale |
 | Rank decrease / no self-support cycle on selected route | ◐ local check if ranks stored on both ends | ● route assembly | ● induction justification | |
 | Capture-avoiding substitution, discharge scope, context-map typing | | records result | ● Lean/checker | |
-| Binding fidelity (exact vs specialization vs finite instance…) | stores label | | ◐ entailment where formal | ● correspondence judgment |
+| Binding fidelity (exact vs specialization vs finite instance…) | stores label + CHECK vocabularies; `fidelity_admissible(fidelity, direction, required_scope)` policy predicate (14 rows, absence inadmissible) | ● antijoin requires admissibility for unit's `required_scope` | ◐ entailment where formal | ● correspondence judgment |
 | Evidence status under policy π; axiom/trust footprint | stores run + policy | ● policy evaluation | ● footprint extraction | ● novelty/priority |
 | Span coverage completeness (unextracted passages) | ◐ coverage view | ● segmentation manifest diff | | ● exclusion sampling |
 | Review authenticity (issuer, stale signature) | stores decision chain | ● signature/policy check | | ● |

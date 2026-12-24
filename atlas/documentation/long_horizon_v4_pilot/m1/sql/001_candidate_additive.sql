@@ -1,10 +1,21 @@
 -- Long-horizon v4 M1 candidate DDL. ADDITIVE ONLY:
 -- creates one new schema; no ALTER/DROP/UPDATE of existing objects.
 -- Status: DESIGN DECISION, unexecuted (no PostgreSQL server in the
--- staging environment). Logic of the antijoin/composite rule is
--- finite-checked in ../tests/check_m1_finite.py; that does not
--- certify this DDL. Review before any application; rollback is
+-- staging environment; no live/Jeremy database touched). Logic of
+-- the antijoin/composite rule, fidelity policy, nonempty-alternative
+-- invariant and retraction closure is finite-checked (pure Python +
+-- an in-memory SQLite mirror of the relational subset) in
+-- ../tests/check_m1_finite.py; that does not certify this DDL, and
+-- PostgreSQL-specific syntax (deferred constraint triggers, plpgsql)
+-- remains unexecuted. Review before any application; rollback is
 -- DROP SCHEMA m1_candidate CASCADE in an isolated test database.
+--
+-- Repair (PR1590 P0/P1): (1) nonempty-accepted-alternative deferred
+-- trigger on BOTH registration_alternative and alternative_target,
+-- INSERT/UPDATE/DELETE; (2) alternative_target carries unit_id with
+-- composite FK (alternative_id, unit_id), fidelity/direction CHECK
+-- vocabularies, required_scope on asserted_unit; (3) explicit
+-- fidelity_admissibility_policy rows + fidelity_admissible().
 
 BEGIN;
 
@@ -85,6 +96,14 @@ CREATE TABLE asserted_unit (
   clause_ordinal integer NOT NULL,
   required       boolean NOT NULL DEFAULT true,
   unit_kind      text NOT NULL,
+  -- Scope the unit demands of a registering target. Lives on the
+  -- unit, not the alternative: an alternative must not be able to
+  -- downgrade the demand it is judged against. Default 'exact' is
+  -- the fail-closed reading; a weaker scope is an explicit reviewed
+  -- property of what the passage asserted.
+  required_scope text NOT NULL DEFAULT 'exact' CHECK (required_scope IN
+    ('exact','specialization','finite_instance',
+     'integer_reformulation','implementation_check')),
   UNIQUE (occurrence_id, clause_ordinal)
 );
 -- Explicit reviewed re-anchoring across revisions (never digest equality).
@@ -164,34 +183,137 @@ CREATE TABLE registration_alternative (
   reviewer       text,
   reviewed_at    timestamptz,
   policy_id      text,
-  UNIQUE (alternative_id, unit_id),
+  UNIQUE (alternative_id, unit_id),  -- composite-FK target for targets
   CHECK (review_status <> 'accepted' OR (reviewer IS NOT NULL AND reviewed_at IS NOT NULL))
 );
+-- Fidelity vocabulary (03_evidence_trust_compression.md, normalized):
+--   exact                    target states the unit assertion
+--   stronger                 target is stronger, with checked
+--                            entailment of the unit assertion
+--                            (unchecked strength is unresolved_candidate)
+--   specialization           target is a special case of the unit
+--   finite_instance          target covers a finite instance/domain
+--   integer_reformulation    equivalent only under the integer encoding
+--   implementation_check     target is a checked implementation/instance
+--   countermodel             target refutes the unit assertion
+--   unresolved_candidate     correspondence not established
+-- Direction vocabulary (entailment direction, target vs unit):
+--   equivalent / target_implies_unit / unit_implies_target /
+--   target_refutes_unit / unresolved
+-- A target row records its owning unit redundantly (unit_id) and the
+-- composite FK makes a target for alternative A naming unit U2 while
+-- A belongs to U1 unrepresentable, rather than merely unqueried.
 CREATE TABLE alternative_target (
-  alternative_id text NOT NULL REFERENCES registration_alternative,
+  alternative_id text NOT NULL,
+  unit_id        text NOT NULL,
   ordinal        integer NOT NULL,
   claim_id       text NOT NULL,
   claim_rev_id   text NOT NULL,
-  fidelity       text NOT NULL,  -- exact/stronger/specialization/finite_instance/...
-  direction      text NOT NULL,
+  fidelity       text NOT NULL CHECK (fidelity IN
+    ('exact','stronger','specialization','finite_instance',
+     'integer_reformulation','implementation_check',
+     'countermodel','unresolved_candidate')),
+  direction      text NOT NULL CHECK (direction IN
+    ('equivalent','target_implies_unit','unit_implies_target',
+     'target_refutes_unit','unresolved')),
   PRIMARY KEY (alternative_id, ordinal),
+  FOREIGN KEY (alternative_id, unit_id)
+    REFERENCES registration_alternative (alternative_id, unit_id),
   FOREIGN KEY (claim_id, claim_rev_id)
     REFERENCES claim_revision (claim_id, claim_rev_id)
 );
--- Accepted alternative must be nonempty: deferred constraint trigger.
+
+-- Fidelity admissibility policy: explicit rows, absence = inadmissible
+-- (fail-closed, incl. unknown/NULL vocabulary). Only admissible
+-- triples are seeded; the named dangerous absences are:
+-- specialization/finite_instance/integer_reformulation/
+-- implementation_check for required_scope='exact', countermodel and
+-- unresolved_candidate for every scope, and every direction mismatch
+-- (e.g. fidelity='exact' with direction='unit_implies_target').
+-- exact/equivalent and stronger/target_implies_unit entail the unit
+-- assertion, so they satisfy every weaker required_scope as well.
+-- Weaker fidelities satisfy only their matching required_scope.
+CREATE TABLE fidelity_admissibility_policy (
+  fidelity       text NOT NULL CHECK (fidelity IN
+    ('exact','stronger','specialization','finite_instance',
+     'integer_reformulation','implementation_check',
+     'countermodel','unresolved_candidate')),
+  direction      text NOT NULL CHECK (direction IN
+    ('equivalent','target_implies_unit','unit_implies_target',
+     'target_refutes_unit','unresolved')),
+  required_scope text NOT NULL CHECK (required_scope IN
+    ('exact','specialization','finite_instance',
+     'integer_reformulation','implementation_check')),
+  rationale      text NOT NULL,
+  PRIMARY KEY (fidelity, direction, required_scope)
+);
+INSERT INTO fidelity_admissibility_policy
+  (fidelity, direction, required_scope, rationale) VALUES
+  ('exact','equivalent','exact','target states the unit assertion'),
+  ('exact','equivalent','specialization','exact entails the weaker demand'),
+  ('exact','equivalent','finite_instance','exact entails the weaker demand'),
+  ('exact','equivalent','integer_reformulation','exact entails the weaker demand'),
+  ('exact','equivalent','implementation_check','exact entails the weaker demand'),
+  ('stronger','target_implies_unit','exact','checked entailment of the unit'),
+  ('stronger','target_implies_unit','specialization','checked entailment of the unit'),
+  ('stronger','target_implies_unit','finite_instance','checked entailment of the unit'),
+  ('stronger','target_implies_unit','integer_reformulation','checked entailment of the unit'),
+  ('stronger','target_implies_unit','implementation_check','checked entailment of the unit'),
+  ('specialization','unit_implies_target','specialization','scope matches'),
+  ('finite_instance','unit_implies_target','finite_instance','scope matches'),
+  ('integer_reformulation','equivalent','integer_reformulation','scope matches; encoding assumptions bar exact'),
+  ('implementation_check','unit_implies_target','implementation_check','scope matches');
+-- countermodel/target_refutes_unit and unresolved_candidate/unresolved
+-- deliberately have no rows: they never register a unit.
+
+CREATE OR REPLACE FUNCTION fidelity_admissible(
+    p_fidelity text, p_direction text, p_required_scope text)
+RETURNS boolean LANGUAGE sql STABLE
+SET search_path = m1_candidate, public AS $$
+  SELECT EXISTS (
+    SELECT 1 FROM m1_candidate.fidelity_admissibility_policy p
+    WHERE p.fidelity = p_fidelity
+      AND p.direction = p_direction
+      AND p.required_scope = p_required_scope)
+$$;
+
+-- Accepted alternative must be nonempty AT COMMIT. Deferred
+-- constraint triggers on BOTH tables, INSERT/UPDATE/DELETE: deleting
+-- (or moving away) the last target of an accepted alternative, and
+-- accepting an empty alternative, all fail at commit; deleting and
+-- replacing a target inside one transaction passes. The check is
+-- scoped to the alternative(s) the row event touched (OLD and NEW
+-- on UPDATE, so moving a target checks its source alternative too);
+-- deleting the alternative itself leaves nothing to violate.
 CREATE OR REPLACE FUNCTION require_nonempty_alternative() RETURNS trigger
-LANGUAGE plpgsql AS $$
+LANGUAGE plpgsql
+SET search_path = m1_candidate, public AS $$
+DECLARE
+  affected text[];
 BEGIN
-  IF EXISTS (SELECT 1 FROM registration_alternative a
-             WHERE a.review_status = 'accepted'
-               AND NOT EXISTS (SELECT 1 FROM alternative_target t
+  IF TG_OP = 'DELETE' THEN
+    affected := ARRAY[OLD.alternative_id];
+  ELSIF TG_OP = 'UPDATE' THEN
+    affected := ARRAY[OLD.alternative_id, NEW.alternative_id];
+  ELSE
+    affected := ARRAY[NEW.alternative_id];
+  END IF;
+  IF EXISTS (SELECT 1 FROM m1_candidate.registration_alternative a
+             WHERE a.alternative_id = ANY (affected)
+               AND a.review_status = 'accepted'
+               AND NOT EXISTS (SELECT 1
+                               FROM m1_candidate.alternative_target t
                                WHERE t.alternative_id = a.alternative_id))
   THEN RAISE EXCEPTION 'accepted registration alternative is empty';
   END IF;
   RETURN NULL;
 END $$;
-CREATE CONSTRAINT TRIGGER alternative_nonempty
-  AFTER INSERT OR UPDATE ON registration_alternative
+CREATE CONSTRAINT TRIGGER alternative_nonempty_on_alternative
+  AFTER INSERT OR UPDATE OR DELETE ON registration_alternative
+  DEFERRABLE INITIALLY DEFERRED
+  FOR EACH ROW EXECUTE FUNCTION require_nonempty_alternative();
+CREATE CONSTRAINT TRIGGER alternative_nonempty_on_target
+  AFTER INSERT OR UPDATE OR DELETE ON alternative_target
   DEFERRABLE INITIALLY DEFERRED
   FOR EACH ROW EXECUTE FUNCTION require_nonempty_alternative();
 

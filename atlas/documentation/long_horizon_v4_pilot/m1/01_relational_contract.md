@@ -94,9 +94,16 @@ the same stored facts. Queries cite §9 IDs.
 - Contract: `candidate_link` (method, provenance, unreviewed) is
   disjoint from `registration_alternative(alternative_id, unit_id,
   review_status, reviewer, …)` + `alternative_target(alternative_id,
-  ordinal, claim_id, claim_rev_id, fidelity)`. Semantics: OR across
-  accepted alternatives, AND across targets within one. Alternatives
-  must be nonempty; targets bind (claim, revision) pairs only;
+  unit_id, ordinal, claim_id, claim_rev_id, fidelity, direction)`.
+  The redundant `unit_id` is bound by composite FK
+  `(alternative_id, unit_id) → registration_alternative`, so a target
+  naming another unit than its alternative's owner is
+  unrepresentable. Semantics: OR across
+  accepted alternatives, AND across targets within one. Accepted
+  alternatives must be nonempty at commit (deferred constraint
+  triggers on both `registration_alternative` and
+  `alternative_target`, so deleting/moving the last target fails);
+  targets bind (claim, revision) pairs only;
   release membership is a separate fact (§9). Ambiguity is preserved:
   disagreeing accepted alternatives are reported, not merged.
 
@@ -199,8 +206,16 @@ revision p antijoined against accepted exact links whose
 (claim, revision) is in release s, on the **unit key**, preserving
 occurrence, clause, span. Composite case: a unit is registered iff
 ∃ accepted alternative of the unit that is nonempty and **all** its
-targets are in s at the bound revisions. Incomplete alternatives,
-stale revisions, and weak candidates do not register. Duplicate
+targets are in s at the bound revisions **and** every target is
+fidelity-admissible for the unit's `required_scope`
+(`fidelity_admissible(fidelity, direction, required_scope)` over
+`fidelity_admissibility_policy`, 14 seeded rows, absence =
+inadmissible fail-closed; `required_scope` lives on `asserted_unit`,
+default `exact`, so an alternative cannot downgrade its own demand).
+Incomplete alternatives, stale revisions, weak candidates, and
+inadmissible fidelities (e.g. specialization/finite-instance target
+for an exact-scope unit, countermodel, direction mismatch) do not
+register. Duplicate
 joins must not duplicate witnesses (set semantics on unit_id).
 Executable forms: `sql/002_queries.sql`
 (`missing_units_simple`, `missing_units_composite`); finite checks:
