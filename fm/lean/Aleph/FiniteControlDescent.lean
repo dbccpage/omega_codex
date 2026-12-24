@@ -464,4 +464,88 @@ theorem sandwich_bound_one :
 #print axioms sandwich_bound_zero
 #print axioms sandwich_bound_one
 
+
+/-- Every word over the supplied alphabet occurs in its exact-length block. -/
+theorem mem_wordsExact {C : Type} (cs : List C) (w : List C)
+    (hw : ∀ c ∈ w, c ∈ cs) : w ∈ wordsExact cs w.length := by
+  induction w with
+  | nil => simp [wordsExact]
+  | cons c ws ih =>
+    have hc : c ∈ cs := hw c (List.mem_cons.mpr (Or.inl rfl))
+    have ht : ws ∈ wordsExact cs ws.length :=
+      ih (fun a ha => hw a (List.mem_cons.mpr (Or.inr ha)))
+    simp only [List.length_cons, wordsExact, List.mem_flatMap, List.mem_map]
+    exact ⟨c, hc, ws, ht, rfl⟩
+
+theorem mem_wordsBounded_of_wordsExact {C : Type} (cs : List C)
+    (n k : Nat) (hk : k ≤ n) (w : List C)
+    (hw : w ∈ wordsExact cs k) : w ∈ wordsBounded cs n := by
+  induction n with
+  | zero =>
+    have he : k = 0 := Nat.eq_zero_of_le_zero hk
+    subst k
+    exact hw
+  | succ n ih =>
+    simp only [wordsBounded, List.mem_append]
+    by_cases h : k ≤ n
+    · exact Or.inl (ih h)
+    · have he : k = n + 1 := by omega
+      subst k
+      exact Or.inr hw
+
+private theorem search_find_exists {A : Type} (p : A → Bool)
+    (xs : List A) (a : A) (ha : a ∈ xs) (hp : p a = true) :
+    ∃ b, xs.find? p = some b := by
+  induction xs with
+  | nil => simp at ha
+  | cons b bs ih =>
+    cases hb : p b with
+    | true => exact ⟨b, by simp [List.find?, hb]⟩
+    | false =>
+      rcases List.mem_cons.mp ha with he | ht
+      · subst a
+        simp [hb] at hp
+      · obtain ⟨z, hz⟩ := ih ht
+        exact ⟨z, by simpa [List.find?, hb] using hz⟩
+
+/-- Completeness is relative to the supplied finite lists, not the ambient types. -/
+theorem searchDistinction_complete {S C : Type}
+    (act : C → S → S) (D : Demand S)
+    [∀ i : D.idx, DecidableEq (D.out i)]
+    (cs : List C) (is : List D.idx)
+    (n : Nat) (x y : S) (w : List C) (i : D.idx)
+    (hlen : w.length ≤ n) (hw : ∀ c ∈ w, c ∈ cs)
+    (hi : i ∈ is)
+    (hdiff : D.obs i (evalWord act w x) ≠ D.obs i (evalWord act w y)) :
+    ∃ w' i', searchDistinction act D cs is n x y = some (w', i') := by
+  have hb := mem_wordsBounded_of_wordsExact cs n w.length hlen w
+    (mem_wordsExact cs w hw)
+  let candidates := (wordsBounded cs n).flatMap (fun v => is.map (fun j => (v,j)))
+  let p : List C × D.idx → Bool := fun z =>
+    decide (D.obs z.2 (evalWord act z.1 x) ≠ D.obs z.2 (evalWord act z.1 y))
+  have hm : (w,i) ∈ candidates := by
+    simp only [candidates, List.mem_flatMap, List.mem_map]
+    exact ⟨w, hb, i, hi, rfl⟩
+  have hp : p (w,i) = true := decide_eq_true hdiff
+  obtain ⟨⟨v,j⟩, hf⟩ := search_find_exists p candidates (w,i) hm hp
+  exact ⟨v,j,hf⟩
+
+theorem search_empty_controls :
+    searchDistinction smallStep sandwichDemand [] [()] 2 0 2 =
+      some ([], ()) := by decide
+
+theorem search_empty_demands :
+    searchDistinction smallStep sandwichDemand [()] [] 2 0 1 = none := by decide
+
+theorem search_duplicate_entries :
+    searchDistinction smallStep sandwichDemand [(),()] [(),()] 1 0 1 =
+      some ([()], ()) := by decide
+
+#print axioms mem_wordsExact
+#print axioms mem_wordsBounded_of_wordsExact
+#print axioms searchDistinction_complete
+#print axioms search_empty_controls
+#print axioms search_empty_demands
+#print axioms search_duplicate_entries
+
 end Aleph.FiniteControlDescent
