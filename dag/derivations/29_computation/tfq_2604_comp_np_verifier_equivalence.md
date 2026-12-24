@@ -23,5 +23,5 @@ A nondeterministic machine guesses the bounded witness and runs the verifier. Co
 
 ## Evidence
 
-[Combined source and derivation](../../../experiments/computation/from_first_mark_to_quantum_computing.md#2-the-extra-step-from-computability-to-complexity).
+[Combined source and derivation](../../../atlas/ANA-670-MARK-TO-COMPUTATION/papers/from_first_mark_to_quantum_computing_frozen.md#2-the-extra-step-from-computability-to-complexity).
 This proof sketch awaits independent replay or Lean formalization. No new Lean theorem or execution receipt is claimed by this paper.

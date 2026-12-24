@@ -31,7 +31,7 @@ Cited FermionGinCore.lean::gin_posting_query_soundness does not exist. involutio
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `atlas/archive/papers/core/fsp/lean4/FermionGinCore.lean::involution_pair_cancels_sign`
+- `atlas/ANA-320-FSP/lean4/FermionGinCore.lean::involution_pair_cancels_sign`
 
 ### Rust Certifiers
 - `code/rust/tests/fsp_euler_paths.rs::ring_four_negative_paths_match_equal_weight_partners`

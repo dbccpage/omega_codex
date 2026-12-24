@@ -41,11 +41,11 @@ viability_nonneg_initial is conditional_viability with nonnegative initial backl
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `fm/lean/Studies/QcSelfObstruction.lean::conditional_viability`
-- `fm/lean/Studies/QcSelfObstruction.lean::conditional_viability_explicit`
-- `fm/lean/Studies/QcSelfObstruction.lean::conditional_viability_instance`
-- `fm/lean/Studies/QcSelfObstruction.lean::level_error_le`
-- `fm/lean/Studies/QcSelfObstruction.lean::explicit_level`
+- `fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean::conditional_viability`
+- `fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean::conditional_viability_explicit`
+- `fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean::conditional_viability_instance`
+- `fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean::level_error_le`
+- `fm/lean/Sciences/Physics/Quantum/QcSelfObstruction.lean::explicit_level`
 - `fm/lean/ProofChecks/NoisyComputationViabilityCertificate.lean::NoisyComputationViabilityCertificate.viability_nonneg_initial`
 - `fm/lean/ProofChecks/NoisyComputationViabilityCertificate.lean::NoisyComputationViabilityCertificate.viability_explicit_level`
 

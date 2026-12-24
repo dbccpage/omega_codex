@@ -23,5 +23,5 @@ Subtract the two products by replacing one factor at a time. Each term is a gate
 
 ## Evidence
 
-[Combined source and derivation](../../../experiments/computation/from_first_mark_to_quantum_computing.md#6-quantum-circuits-and-bqp).
+[Combined source and derivation](../../../atlas/ANA-670-MARK-TO-COMPUTATION/papers/from_first_mark_to_quantum_computing_frozen.md#6-quantum-circuits-and-bqp).
 This proof sketch awaits independent replay or Lean formalization. No new Lean theorem or execution receipt is claimed by this paper.

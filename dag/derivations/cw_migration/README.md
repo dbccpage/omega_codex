@@ -2,7 +2,7 @@
 
 - **Folder Path**: `dag/derivations/cw_migration/`
 - **Place in the Derivation**: Rung 8–9 (Milestones M1–M35: capability adequacy, perception divergence, deficiency L_p, cochain boundary, guarded query, and RSI no-go)
-- **Canonical Reading Entry**: [`dag/derivations/cw_migration/PROGRESS.md`](PROGRESS.md)
+- **Canonical Reading Entry**: [`dag/derivations/cw_migration/progress.md`](PROGRESS.md)
 - **Primary DAG Claims**: 144 (`DERIVED`: 108, `OWED`: 36)
 - **Total Referencing DAG Claims**: 145
 
@@ -43,4 +43,4 @@ Across `717` tracked files in `dag/derivations/cw_migration/` (prior to adding i
 
 This folder is the primary home for **144** DAG claims (`DERIVED`: 108, `OWED`: 36; status breakdown: `DISCHARGED_PROOF_OBLIGATION`: 1, `LEAN4_AND_RUST_VERIFIED`: 102, `LEAN4_VERIFIED`: 5, `OPEN_PROOF_OBLIGATION`: 34, `RUST_VERIFIED`: 1, `SUPPLIED_HOST_TERMS`: 1) and is referenced by **145** total DAG claims.
 
-To keep this folder overview fast to scan while providing the complete five-question canonical derivation record (statement and `holds_on` terms, typed input edges, constructive argument or discharging result, Lean/Rust verification and receipts, and conditional/open/discharged scope) for every claim, see the companion ledger [`CLAIM_LEDGER.md`](CLAIM_LEDGER.md).
+To keep this folder overview fast to scan while providing the complete five-question canonical derivation record (statement and `holds_on` terms, typed input edges, constructive argument or discharging result, Lean/Rust verification and receipts, and conditional/open/discharged scope) for every claim, see the companion ledger [`CLAIM_LEDGER.md`](claim_ledger.md).

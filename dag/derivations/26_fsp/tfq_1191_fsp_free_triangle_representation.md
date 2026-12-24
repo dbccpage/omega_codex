@@ -34,8 +34,8 @@ Cited FrustratedSpectrumObstruction.lean::representation_dependent_sign_solvabil
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `atlas/archive/papers/core/fsp/lean4/FrustratedSpectrumObstruction.lean::disjoint_spectra_obstructs_involution`
-- `atlas/archive/papers/core/fsp/lean4/FrustratedSpectrumObstruction.lean::disjoint_pair_residual_nonzero`
+- `atlas/ANA-320-FSP/lean4/FrustratedSpectrumObstruction.lean::disjoint_spectra_obstructs_involution`
+- `atlas/ANA-320-FSP/lean4/FrustratedSpectrumObstruction.lean::disjoint_pair_residual_nonzero`
 
 ### Rust Certifiers
 - `code/rust/tests/fsp_euler_paths.rs::free_triangle_has_six_unpairable_negative_paths`

@@ -46,7 +46,7 @@ Swap rule `1 2 -> 2 1`, certificate `(0,0),(0,1),(0,2)`:
   statement mutants (the token refused, an encoded check that adds one, the constant 4 for
   5, cost 30 for 29, a witness bound that is the instance length, an accepted certificate
   that does not reach); all fail to compile.
-- Rust: kernel `code/rust/src/spine/certificate_verifier.rs` repeats the fixture. The
+- Rust: kernel `code/rust/math/information_theory/certificate_verifier.rs` repeats the fixture. The
   independent check `code/rust/checks/checks_g08/tests/test_certificate_verifier.rs` does
   not call the kernel. It restates the encoding and runs every natural below 20, every
   word of length at most 2 over marks below 4, and every one-rule input with sides of

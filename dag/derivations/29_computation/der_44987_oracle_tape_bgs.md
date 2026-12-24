@@ -117,11 +117,11 @@ claim_hygiene: "STRICT_COMPLIANT"
 - **Holds On (Terms)** `S0_lean_core_host`.
 - **Discharges / Extends** Upgrades `DER-44981` directly onto `StandardTapeClasses` (`DER-16233`) and `UnaryWitnessBudget` (`DER-16220`) with full two-sided Baker–Gill–Solovay relativization on unbounded-loop single-tape oracle Turing machines, discharging `WDE-15` and its collapsing companion. Motivates a bridge to `OWE-51` without settling it.
 - **Counterexamples / Excluded Scope** countermodel: `bgsOracle` exhibits a computable oracle with `¬ OraclePEqualsNP bgsOracle`, while `bgsCollapseOracle` exhibits a computable oracle over the same machine model with `OraclePEqualsNP bgsCollapseOracle` (`bgs_full_relativization`), and `oraclePEqualsNP_empty_iff` binds `OraclePEqualsNP (fun _ => false)` to `StandardNP ⊆ StandardP`. obstructs: Any purely relativizing argument (one whose inference steps remain valid under arbitrary oracle-tape extension) for either `StandardP = StandardNP` (`refuted by bgsOracle`) or `StandardP ≠ StandardNP` (`refuted by bgsCollapseOracle`); unrelativized `OWE-51` remains open.
-- **Lean / Rust / Receipt Pointers** [Lean declarations](../../../fm/lean/Math/Computation/OracleTapeBGS.lean) · [Lean receipt](evidence/lean_receipts/computation_oracle_tape_bgs_verification.json) · [Working paper](../../../atlas/papers/007_computation_and_information/000_from_u0_to_computation/papers/witnessed_difference_erasure_paper.md)
+- **Lean / Rust / Receipt Pointers** [Lean declarations](../../../fm/lean/Math/Computation/OracleTapeBGS.lean) · [Lean receipt](evidence/lean_receipts/computation_oracle_tape_bgs_verification.json) · [Working paper](../../../atlas/ANA-670-MARK-TO-COMPUTATION/papers/witnessed_difference_erasure_paper.md)
 
 ## §1. Formal Content
 
-Checked in `lean4/Computation/OracleTapeBGS.lean` (37 public theorems, 93 total receipt-checked theorems, all within `[propext, Quot.sound]`, zero `Classical.choice`, zero `sorryAx`):
+Checked in `../../../fm/lean/Math/Computation/OracleTapeBGS.lean` (37 public theorems, 93 total receipt-checked theorems, all within `[propext, Quot.sound]`, zero `Classical.choice`, zero `sorryAx`):
 
 1. **Oracle-tape machine semantics and query locality (`otmSeg_trans`, `otmSeg_to_run`, `otmTrace_steps_le`, `otmRun_trace`, `otmTrace_agree`, `otmTrace_query_len_bound`, `otmTrace_init_query_len_lt`).**
 2. **Exact conservative equivalence with `StandardTapeClasses` (`standardP_subset_oracleP`, `standardNP_subset_oracleNP`, `oracleP_empty_iff_standardP`, `oracleNP_empty_iff_standardNP`, `oraclePEqualsNP_empty_iff`).**

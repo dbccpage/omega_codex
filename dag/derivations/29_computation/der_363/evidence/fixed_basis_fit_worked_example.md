@@ -168,7 +168,7 @@ What the repository adds to each row:
 
 ## 7. The exact fixture
 
-`code/rust/checks/checks_g07/src/check_fixed_basis_fit.rs`, run with
+`code/rust/checks/checks_g07/check_fixed_basis_fit.rs`, run with
 
     cargo run --offline --manifest-path code/rust/Cargo.toml -p checks_g07 --bin check_fixed_basis_fit --
     cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g07 --test test_fixed_basis_fit

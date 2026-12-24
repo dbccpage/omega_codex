@@ -37,10 +37,10 @@ Cited FermionSignCore.lean::jordan_wigner_parity_string_bijection does not exist
 - *none*
 
 ### Rust Certifiers
-- `code/rust/src/fsp/tests/jordan_wigner_hop_sign.rs::hop_sign_is_the_product_of_the_two_car_parities_on_six_modes`
+- `code/rust/sciences/physics/quantum_physics/fermion_sign_problem/tests/jordan_wigner_hop_sign.rs::hop_sign_is_the_product_of_the_two_car_parities_on_six_modes`
 
 ### Python Checks
-- `atlas/archive/papers/core/fsp/code/sign_sql/exact_models.py::hop_sign`
+- `atlas/ANA-320-FSP/code/sign_sql/exact_models.py::hop_sign`
 
 ### Cited by the source, not in this checkout
 - `external:quantum_physics::pauli_spin_statistics_graph::jordan_wigner_string (cited by the source, not in this checkout)`

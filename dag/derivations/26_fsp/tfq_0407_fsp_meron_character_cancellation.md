@@ -23,8 +23,8 @@ The existing exact meron model is a finite example with explicit reconstruction.
 ## Evidence and next obligation
 
 - [atlas/archive/papers/core/fsp/README.md](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/atlas/archive/papers/core/fsp/README.md)
-- [fm/lean/Math/FermionSign/MeronCharacter.lean::meron_orbit_cancels](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/MeronCharacter.lean)
-- [fm/lean/Math/FermionSign/MeronCharacter.lean::zero_meron_orbit_positive](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/MeronCharacter.lean)
-- [fm/lean/Math/FermionSign/MeronCharacter.lean::compression_preserves_partition](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/MeronCharacter.lean)
+- [fm/lean/Sciences/Physics/Quantum/FermionSign/MeronCharacter.lean::meron_orbit_cancels](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/MeronCharacter.lean)
+- [fm/lean/Sciences/Physics/Quantum/FermionSign/MeronCharacter.lean::zero_meron_orbit_positive](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/MeronCharacter.lean)
+- [fm/lean/Sciences/Physics/Quantum/FermionSign/MeronCharacter.lean::compression_preserves_partition](https://github.com/dbccpage/theory_of_finite_quantum_mechanics/blob/be848a5c3858ec1babe9201464bfc3cb66a2413a/lean4/MeronCharacter.lean)
 
 Supply invariant weight magnitudes, valid flip action and compatible observables before using the sign identity as a model reduction.

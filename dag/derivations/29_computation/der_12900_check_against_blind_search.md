@@ -8,7 +8,7 @@ certificate of DER-702, and the cost of finding one by blind enumeration.
 ## §1. Cost model (the terms of this slice)
 
 One unit per mark compared, per list cell walked and per mark written into a new word. Every
-counted function in `lean4/Computation/CheckSearchCost.lean` returns the answer of the DER-702
+counted function in `../../../fm/lean/Math/Computation/CheckSearchCost.lean` returns the answer of the DER-702
 function it counts (`stripC_fst`, `getC_fst`, `dropC_fst`, `applyMoveC_fst`, `runC_fst`,
 `checkC_fst`), so the count is attached to the same computation. Another unit-cost model gives
 other constants; the shape of the bounds is what is carried.
@@ -57,7 +57,7 @@ Discovery here costs 311 checks against one.
   statement mutants (a free final compare, a free rule lookup, a move that never lengthens the
   word, the constant 4 for 5, a search that skips the last offset, a refusal that stops early, a
   find one try earlier, a shorter found certificate); all fail to compile.
-- Rust: kernel `code/rust/src/spine/check_search_cost.rs` repeats the fixture counts; the
+- Rust: kernel `code/rust/math/information_theory/check_search_cost.rs` repeats the fixture counts; the
   independent check `code/rust/checks/checks_g08/tests/test_check_search_cost.rs` runs every
   one-rule system with sides of length at most 2 over marks {1, 2}, every start of length at
   most 3 and `n ≤ 2`: blind search at `B = 7` accepts exactly the breadth-first targets, every
