@@ -1,7 +1,0 @@
-# What a recipient can decide on a fixed network
-
-Give a group two correct seed bits, a and b, at its two endpoints. Ask each member for a, b and their XOR in each of the four possible worlds. Count a decision only when the member’s available record determines the answer. The fixed-total comparison allows twelve durable cells, eight transmitted bits including the grants, 24 delivered copies, 36 lookups and 24 serial send opportunities. The schedule is public and independent of the bits. [Encounter specification](Model.md)
-
-At ten members there are 120 decisions to score. The published chain, star, ring and broadcast schedules settle 32, 32, 36 and 56 respectively. Within the stated comparison class the best counts are 32, 40, 40 and 56. The star and ring therefore illustrate why replaying one schedule cannot establish an optimum. Read the attaining routes together with the cut and counting arguments. [Stored schedules](../../receipts/encounters.json) · [Independent route analysis](../adversary/README.md)
-
-The review separates an actuator that receives both operands and produces XOR from a member who can recover XOR from their own record. The collective result alone gives no such private decoder. For an actual organization, delivery, access to the operands and permission to act each need evidence. [Review of the encounter claims](../../../TEMP/REVIEW.md#3-knowledge-transfer-claim-support-and-limits)
