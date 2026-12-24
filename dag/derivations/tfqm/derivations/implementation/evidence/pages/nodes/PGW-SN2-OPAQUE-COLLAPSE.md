@@ -67,7 +67,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/05_mssn_sn/tfq_0513_sn2_opaque_collapse.md`
 
-- file: [dag/derivations/05_mssn_sn/tfq_0513_sn2_opaque_collapse.md](../../../../../../dag/derivations/05_mssn_sn/tfq_0513_sn2_opaque_collapse.md)
+- file: [dag/derivations/05_mssn_sn/tfq_0513_sn2_opaque_collapse.md](../../../../../../05_mssn_sn/tfq_0513_sn2_opaque_collapse.md)
 - sha256 (`lf-normalised`): `788f5b539f39d7e1fe6ff33242a7c6767947ca09186f53762df5d6fb55d795fb`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-0513

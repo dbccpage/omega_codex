@@ -83,7 +83,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/05_mssn_sn/tfq_0511_sn0_ground_inertia.md`
 
-- file: [dag/derivations/05_mssn_sn/tfq_0511_sn0_ground_inertia.md](../../../../../../dag/derivations/05_mssn_sn/tfq_0511_sn0_ground_inertia.md)
+- file: [dag/derivations/05_mssn_sn/tfq_0511_sn0_ground_inertia.md](../../../../../../05_mssn_sn/tfq_0511_sn0_ground_inertia.md)
 - sha256 (`lf-normalised`): `9db50c5b3fbfece6e3ac3668583dc10d677f9129ddbcdbf8e61e2163e6642439`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-0511

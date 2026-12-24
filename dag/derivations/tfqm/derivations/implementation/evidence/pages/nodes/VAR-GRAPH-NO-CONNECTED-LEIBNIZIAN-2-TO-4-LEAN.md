@@ -44,7 +44,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Lean: `fm/lean/Math/Combinatorics/VarietyGraph.lean`
 
-- file: [fm/lean/Math/Combinatorics/VarietyGraph.lean](../../../../../../lean4/VarietyGraph.lean)
+- file: [fm/lean/Math/Combinatorics/VarietyGraph.lean](../../../../../../../../fm/lean/Math/Combinatorics/VarietyGraph.lean)
 - sha256 (`bytes`): `a491bd9efe92bd22812d2a2a3e3e1d862818637c5dcc43753cdb058de4c720bc`
 - cited in: node.lean, node.source, receipt dag/derivations/evidence/lean_receipts/least_action_lean_replay.json (VarietyGraph), record TFQ-2654
 - replay: `verified`

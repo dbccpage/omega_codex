@@ -43,37 +43,37 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteProcessComposition.lean`
+### Lean: `atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteProcessComposition.lean`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/FiniteProcessComposition.lean`
+- file: `atlas/ANA-004-WDP/lean4/WitnessedDifference/FiniteProcessComposition.lean`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: node.lean, record TFQ-0580
 - counts toward the grade: no
 
-### Lean: `atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean`
+### Lean: `atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch4.lean`
+- file: `atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: node.lean, record TFQ-0580
 - counts toward the grade: no
 
-### Python: `atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/quantum.py`
+### Python: `atlas/ANA-004-WDP/code/witnessed_difference/quantum.py`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/code/witnessed_difference/quantum.py`
+- file: `atlas/ANA-004-WDP/code/witnessed_difference/quantum.py`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: record TFQ-0580
 - counts toward the grade: no
 
-### Documents and data: `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md`
+### Documents and data: `atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md`
+- file: `atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: node.source
 - counts toward the grade: no
 
 ### Documents and data: `dag/derivations/06_wdp/tfq_0580_wdp_exact_scalar_hadamard_obstruction.md`
 
-- file: [dag/derivations/06_wdp/tfq_0580_wdp_exact_scalar_hadamard_obstruction.md](../../../../../../dag/derivations/06_wdp/tfq_0580_wdp_exact_scalar_hadamard_obstruction.md)
+- file: [dag/derivations/06_wdp/tfq_0580_wdp_exact_scalar_hadamard_obstruction.md](../../../../../../06_wdp/tfq_0580_wdp_exact_scalar_hadamard_obstruction.md)
 - sha256 (`lf-normalised`): `7a48395468026bc0a0217d3fff9ebb9d6777f67e5b60679fdbbe26cb18c705d6`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-0580

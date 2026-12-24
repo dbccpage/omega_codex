@@ -51,8 +51,8 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `e88adf90c3f1f679209df8cb6ecf9a949fc00b1e272f06272c0cd679f1050f70`
 - cited in: node.lean, record TFQ-0414
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json](../../../../../../dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json) (module `TensorEffectCone`): recorded sha256 `e88adf90c3f1f679209df8cb6ecf9a949fc00b1e272f06272c0cd679f1050f70` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
-  - receipt [dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json](../../../../../../dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json) (module `TensorEffectCone`): recorded sha256 `e88adf90c3f1f679209df8cb6ecf9a949fc00b1e272f06272c0cd679f1050f70` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json](../../../../../../evidence/lean_receipts/tensor_countermodel_validation.json) (module `TensorEffectCone`): recorded sha256 `e88adf90c3f1f679209df8cb6ecf9a949fc00b1e272f06272c0cd679f1050f70` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json](../../../../../../evidence/lean_receipts/tensor_measurement_validation.json) (module `TensorEffectCone`): recorded sha256 `e88adf90c3f1f679209df8cb6ecf9a949fc00b1e272f06272c0cd679f1050f70` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build TensorEffectCone`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -67,8 +67,8 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `7c7bd7e9d1f957a93c378f31e287ea459bc125c83d05a2843348334120372d52`
 - cited in: node.lean, record TFQ-0414
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json](../../../../../../dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json) (module `TensorEffectOrder`): recorded sha256 `7c7bd7e9d1f957a93c378f31e287ea459bc125c83d05a2843348334120372d52` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
-  - receipt [dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json](../../../../../../dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json) (module `TensorEffectOrder`): recorded sha256 `7c7bd7e9d1f957a93c378f31e287ea459bc125c83d05a2843348334120372d52` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json](../../../../../../evidence/lean_receipts/tensor_countermodel_validation.json) (module `TensorEffectOrder`): recorded sha256 `7c7bd7e9d1f957a93c378f31e287ea459bc125c83d05a2843348334120372d52` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json](../../../../../../evidence/lean_receipts/tensor_measurement_validation.json) (module `TensorEffectOrder`): recorded sha256 `7c7bd7e9d1f957a93c378f31e287ea459bc125c83d05a2843348334120372d52` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build TensorEffectOrder`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -84,8 +84,8 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `41154dcd26b10ee87ae04b881c1c8bcc20cbd7fc7e9da12e94381eef67efcfd9`
 - cited in: node.lean, record TFQ-0414
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json](../../../../../../dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json) (module `TensorMeasurements`): recorded sha256 `41154dcd26b10ee87ae04b881c1c8bcc20cbd7fc7e9da12e94381eef67efcfd9` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
-  - receipt [dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json](../../../../../../dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json) (module `TensorMeasurements`): recorded sha256 `41154dcd26b10ee87ae04b881c1c8bcc20cbd7fc7e9da12e94381eef67efcfd9` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/tensor_countermodel_validation.json](../../../../../../evidence/lean_receipts/tensor_countermodel_validation.json) (module `TensorMeasurements`): recorded sha256 `41154dcd26b10ee87ae04b881c1c8bcc20cbd7fc7e9da12e94381eef67efcfd9` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json](../../../../../../evidence/lean_receipts/tensor_measurement_validation.json) (module `TensorMeasurements`): recorded sha256 `41154dcd26b10ee87ae04b881c1c8bcc20cbd7fc7e9da12e94381eef67efcfd9` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build TensorMeasurements`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -96,7 +96,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/27_tensor_composition/tfq_0414_tensor_generated_effect_cone.md`
 
-- file: [dag/derivations/27_tensor_composition/tfq_0414_tensor_generated_effect_cone.md](../../../../../../dag/derivations/27_tensor_composition/tfq_0414_tensor_generated_effect_cone.md)
+- file: [dag/derivations/27_tensor_composition/tfq_0414_tensor_generated_effect_cone.md](../../../../../../27_tensor_composition/tfq_0414_tensor_generated_effect_cone.md)
 - sha256 (`lf-normalised`): `888da9b1b8fecedee279edc4d8e95cd1f8c99080e08f029b82eaa1395e396050`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-0414
@@ -104,7 +104,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json`
 
-- file: [dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json](../../../../../../dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json)
+- file: [dag/derivations/evidence/lean_receipts/tensor_measurement_validation.json](../../../../../../evidence/lean_receipts/tensor_measurement_validation.json)
 - sha256 (`lf-normalised`): `742d2bee15a9e179c8f432a8bb2a90415cc64d4e542f201c7568ae83edb74ae8`
 - cited in: node.source
 - counts toward the grade: yes

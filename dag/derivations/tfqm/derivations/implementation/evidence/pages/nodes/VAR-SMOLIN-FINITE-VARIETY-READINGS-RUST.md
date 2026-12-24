@@ -32,7 +32,7 @@ Items (1), (3), (5) and (6) are exact computations on the listed configurations 
 
 ## Source status
 
-code/rust/src/variety_fisher (crate tfqm_variety_fisher): cargo test passes (33 tests: 27 in the library and 6 in tests/fisher_q_identities.rs, which checks the identities of VAR-FISHER-VARIATION-IS-BOHM-POTENTIAL on listed polynomial instances; two ignored release tests compare the full table with dag/derivations/evidence/least_action/variety_fisher_engine/table_output.txt and the fast sum with the triple sum up to N = 64). An adversarial review recomputed the pair identity, the N = 2 values, the Fisher integral and 120 table rows with its own exact code, and all agreed; its one panic and seven surviving mutants were fixed in a further round. Grade L4C. The replay harness (code/rust/src/least_action_replay/lib.rs) reran the default and ignored tests of this crate on 2026-11-11, all passing, and recorded the run, the toolchain, and the hashes of the crate sources, the expected outputs and the build inputs (the workspace Cargo.toml and Cargo.lock and the sources of the local governance crate) in dag/derivations/evidence/least_action/verification.json.
+code/rust/variety_fisher (crate tfqm_variety_fisher): cargo test passes (33 tests: 27 in the library and 6 in tests/fisher_q_identities.rs, which checks the identities of VAR-FISHER-VARIATION-IS-BOHM-POTENTIAL on listed polynomial instances; two ignored release tests compare the full table with dag/derivations/evidence/least_action/variety_fisher_engine/table_output.txt and the fast sum with the triple sum up to N = 64). An adversarial review recomputed the pair identity, the N = 2 values, the Fisher integral and 120 table rows with its own exact code, and all agreed; its one panic and seven surviving mutants were fixed in a further round. Grade L4C. The replay harness (code/rust/sciences/physics/verification/least_action_replay/lib.rs) reran the default and ignored tests of this crate on 2026-11-11, all passing, and recorded the run, the toolchain, and the hashes of the crate sources, the expected outputs and the build inputs (the workspace Cargo.toml and Cargo.lock and the sources of the local governance crate) in dag/derivations/evidence/least_action/verification.json.
 
 ## Review
 
@@ -42,17 +42,17 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Rust: `code/rust/src/least_action_replay/lib.rs`
+### Rust: `code/rust/sciences/physics/verification/least_action_replay/lib.rs`
 
-- file: [code/rust/src/least_action_replay/lib.rs](../../../../../../code/rust/src/least_action_replay/lib.rs)
+- file: [code/rust/sciences/physics/verification/least_action_replay/lib.rs](../../../../../../../../code/rust/sciences/physics/verification/least_action_replay/lib.rs)
 - sha256 (`bytes`): `6ebddbd42120318140cd4b0cc6fb086b8002af99477a9b7a0d469e6b81956155`
 - cited in: node.source
 - note: no test is cited for this symbol; its crate is least_action_replay
 - counts toward the grade: yes
 
-### Rust: `code/rust/src/variety_fisher/lib.rs`
+### Rust: `code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lib.rs`
 
-- file: [code/rust/src/variety_fisher/lib.rs](../../../../../../code/rust/src/variety_fisher/lib.rs)
+- file: [code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lib.rs](../../../../../../../../code/rust/sciences/physics/quantum_physics/verification/gleason_checks/lib.rs)
 - sha256 (`bytes`): `3a953ed3bc5f0e3440b3dd7501b3903a201141da08739b05c9d43d5efe63b9db`
 - cited in: node.rust, node.source, record TFQ-2656
 
@@ -87,7 +87,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/evidence/least_action/variety_fisher_engine/mutation_receipt.json`
 
-- file: [dag/derivations/evidence/least_action/variety_fisher_engine/mutation_receipt.json](../../../../../../dag/derivations/evidence/least_action/variety_fisher_engine/mutation_receipt.json)
+- file: [dag/derivations/evidence/least_action/variety_fisher_engine/mutation_receipt.json](../../../../../../evidence/least_action/variety_fisher_engine/mutation_receipt.json)
 - sha256 (`lf-normalised`): `bf170027213f4f509a01bac732ea19a912b1d0847c87698f1f7b6ed850bc5c53`
 - cited in: node.source
 - counts toward the grade: yes
@@ -101,7 +101,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/evidence/least_action/variety_fisher_engine/table_output.txt`
 
-- file: [dag/derivations/evidence/least_action/variety_fisher_engine/table_output.txt](../../../../../../dag/derivations/evidence/least_action/variety_fisher_engine/table_output.txt)
+- file: [dag/derivations/evidence/least_action/variety_fisher_engine/table_output.txt](../../../../../../evidence/least_action/variety_fisher_engine/table_output.txt)
 - sha256 (`lf-normalised`): `50bef5bad016e883e8347a15ba90a1c775d594c26224ca837dc37bc2d445e24e`
 - cited in: node.source
 - counts toward the grade: yes

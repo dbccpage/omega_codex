@@ -45,27 +45,27 @@ GEN-WDP-O01..O05 five-obligation Genesis-to-WDP bridge gate, GEN-WDP-46/70 obser
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12.lean`
+### Lean: `atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12.lean`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12.lean`
+- file: `atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12.lean`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: node.lean, record TFQ-0343
 - counts toward the grade: no
 
-### Lean: `atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12Rep.lean`
+### Lean: `atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12Rep.lean`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12Rep.lean`
+- file: `atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12Rep.lean`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: node.lean, record TFQ-0343
 - counts toward the grade: no
 
-### Lean: `fm/lean/DerivationDagQMClosure.lean`
+### Lean: `fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean`
 
-- file: [fm/lean/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
+- file: [fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean](../../../../../../lean4/DerivationDagQMClosure.lean)
 - sha256 (`bytes`): `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154`
 - cited in: node.lean
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json](../../../../../../dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json) (module `DerivationDagQMClosure`): recorded sha256 `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json](../../../../../../evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json) (module `DerivationDagQMClosure`): recorded sha256 `c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build DerivationDagQMClosure`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -106,7 +106,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `7993025b4054eac17f890e5f07649f18ef8adbf9826d86015667d4f10dcbfbc5`
 - cited in: receipt dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json (WdpBridgeObligations)
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json) (module `WdpBridgeObligations`): recorded sha256 `7993025b4054eac17f890e5f07649f18ef8adbf9826d86015667d4f10dcbfbc5` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json](../../../../../../evidence/lean_receipts/pfp_batch01_lean_replay.json) (module `WdpBridgeObligations`): recorded sha256 `7993025b4054eac17f890e5f07649f18ef8adbf9826d86015667d4f10dcbfbc5` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build WdpBridgeObligations`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -144,17 +144,17 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Rust: `code/rust/src/wdp/examples/genesis_construction.rs`
+### Rust: `code/rust/wdp/examples/genesis_construction.rs`
 
-- file: [code/rust/src/wdp/examples/genesis_construction.rs](../../../../../../code/rust/src/wdp/examples/genesis_construction.rs)
+- file: [code/rust/wdp/examples/genesis_construction.rs](../../../../../../../../code/rust/wdp/examples/genesis_construction.rs)
 - sha256 (`bytes`): `5a83fec3da4ddccca95375484f66a21a9dfa4d23adf185a31150e423ff9ed00b`
 - cited in: record TFQ-0343
 - note: no test is cited for this symbol; its crate is tfqm_wdp
 - counts toward the grade: yes
 
-### Rust: `code/rust/src/wdp/genesis_admission_execution.rs`
+### Rust: `code/rust/wdp/genesis_admission_execution.rs`
 
-- file: [code/rust/src/wdp/genesis_admission_execution.rs](../../../../../../code/rust/src/wdp/genesis_admission_execution.rs)
+- file: [code/rust/wdp/genesis_admission_execution.rs](../../../../../../../../code/rust/wdp/genesis_admission_execution.rs)
 - sha256 (`bytes`): `8a4f92fda652d2311116b3aa81b4294d5004c705634966eb6a234be79cb9a475`
 - cited in: record TFQ-0343
 - note: no test is cited for this symbol; its crate is tfqm_wdp
@@ -167,9 +167,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - cited in: node.source
 - counts toward the grade: yes
 
-### Documents and data: `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md`
+### Documents and data: `atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/04_roadmap_and_gaps/genesis_bridge_register.md`
+- file: `atlas/ANA-004-WDP/docs/04_roadmap_and_gaps/genesis_bridge_register.md`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: node.source
 - counts toward the grade: no

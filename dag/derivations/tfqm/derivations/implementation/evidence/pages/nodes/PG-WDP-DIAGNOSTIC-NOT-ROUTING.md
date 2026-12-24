@@ -67,7 +67,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `36530ac192efceb10c24eb272573d98f8852d40e63d888897c24523fd75ecdf0`
 - cited in: receipt dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json (WdpDiagnosticRouting)
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json) (module `WdpDiagnosticRouting`): recorded sha256 `36530ac192efceb10c24eb272573d98f8852d40e63d888897c24523fd75ecdf0` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json](../../../../../../evidence/lean_receipts/pfp_batch01_lean_replay.json) (module `WdpDiagnosticRouting`): recorded sha256 `36530ac192efceb10c24eb272573d98f8852d40e63d888897c24523fd75ecdf0` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build WdpDiagnosticRouting`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -108,17 +108,17 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Rust: `code/rust/src/wdp/authority_gap.rs`
+### Rust: `code/rust/wdp/authority_gap.rs`
 
-- file: [code/rust/src/wdp/authority_gap.rs](../../../../../../code/rust/src/wdp/authority_gap.rs)
+- file: [code/rust/wdp/authority_gap.rs](../../../../../../../../code/rust/wdp/authority_gap.rs)
 - sha256 (`bytes`): `0868299c878fb62cb4b194ba0f63b96aae2c2c39de916fb698aa252cc4a5399c`
 - cited in: record TFQ-0347
 - note: no test is cited for this symbol; its crate is tfqm_wdp
 - counts toward the grade: yes
 
-### Rust: `code/rust/src/wdp/wdp_kernel_check.rs`
+### Rust: `code/rust/wdp/wdp_kernel_check.rs`
 
-- file: [code/rust/src/wdp/wdp_kernel_check.rs](../../../../../../code/rust/src/wdp/wdp_kernel_check.rs)
+- file: [code/rust/wdp/wdp_kernel_check.rs](../../../../../../../../code/rust/wdp/wdp_kernel_check.rs)
 - sha256 (`bytes`): `4c6385f95eabc53b7e430168d1eef908643244f34924fb31728bf4d51d7a9961`
 - cited in: record TFQ-0347
 - note: no test is cited for this symbol; its crate is tfqm_wdp

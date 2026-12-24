@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Lean: `atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean`
+### Lean: `atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch5.lean`
+- file: `atlas/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: node.lean, record TFQ-0543
 - counts toward the grade: no
@@ -106,9 +106,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Python: `atlas/finite_obstruction_calculus/witnessed_difference_programme/code/unit_tests/test_obstruction.py`
+### Python: `atlas/ANA-004-WDP/code/unit_tests/test_obstruction.py`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/code/unit_tests/test_obstruction.py`
+- file: `atlas/ANA-004-WDP/code/unit_tests/test_obstruction.py`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: record TFQ-0543
 - counts toward the grade: no
@@ -125,16 +125,16 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Documents and data: `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md`
+### Documents and data: `atlas/ANA-004-WDP/paper.md`
 
-- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/witnessed_difference_programme.md`
+- file: `atlas/ANA-004-WDP/paper.md`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: node.source
 - counts toward the grade: no
 
 ### Documents and data: `dag/derivations/06_wdp/tfq_0543_wdp_incidence_orientation_transport.md`
 
-- file: [dag/derivations/06_wdp/tfq_0543_wdp_incidence_orientation_transport.md](../../../../../../dag/derivations/06_wdp/tfq_0543_wdp_incidence_orientation_transport.md)
+- file: [dag/derivations/06_wdp/tfq_0543_wdp_incidence_orientation_transport.md](../../../../../../06_wdp/tfq_0543_wdp_incidence_orientation_transport.md)
 - sha256 (`lf-normalised`): `841db68845c05bbccc516c1647f1ba9239490cf4162423a41c557c947535ad71`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-0543

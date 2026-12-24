@@ -46,14 +46,14 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/13_finite_qm_information/quantum_information.md`
 
-- file: [dag/derivations/13_finite_qm_information/quantum_information.md](../../../../../../dag/derivations/13_finite_qm_information/quantum_information.md)
+- file: [dag/derivations/13_finite_qm_information/quantum_information.md](../../../../../../13_finite_qm_information/quantum_information.md)
 - sha256 (`lf-normalised`): `8ee593efc75d4739338be886916654c69e07b4143c7c622d3924c25f910b32d7`
 - cited in: node.source
 - counts toward the grade: yes
 
 ### Documents and data: `dag/derivations/29_computation/tfq_2616_qc_fault_tolerance_open.md`
 
-- file: [dag/derivations/29_computation/tfq_2616_qc_fault_tolerance_open.md](../../../../../../dag/derivations/29_computation/tfq_2616_qc_fault_tolerance_open.md)
+- file: [dag/derivations/29_computation/tfq_2616_qc_fault_tolerance_open.md](../../../../../../29_computation/tfq_2616_qc_fault_tolerance_open.md)
 - sha256 (`lf-normalised`): `c699b4c21fc93a9faade625d9324aba9f2f1fcf8ce78ceb15457d96951a6335e`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-2616

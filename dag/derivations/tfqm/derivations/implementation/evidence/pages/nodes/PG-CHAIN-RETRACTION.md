@@ -51,7 +51,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `94f50b9df3ae5fa4f31c1461289535ce947ac7d769e9aece38acd2556451ed26`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json (ChainRetraction)
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json) (module `ChainRetraction`): recorded sha256 `94f50b9df3ae5fa4f31c1461289535ce947ac7d769e9aece38acd2556451ed26` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/pfp_batch01_lean_replay.json](../../../../../../evidence/lean_receipts/pfp_batch01_lean_replay.json) (module `ChainRetraction`): recorded sha256 `94f50b9df3ae5fa4f31c1461289535ce947ac7d769e9aece38acd2556451ed26` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: Classical.choice, Quot.sound, propext; only standard axioms: yes
 - check: `cd lean4 && lake build ChainRetraction`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -136,17 +136,17 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - note: no test is cited for this symbol; its crate is theory_of_finite_qm
 - counts toward the grade: yes
 
-### Rust: `code/rust/src/wdp/lib.rs`
+### Rust: `code/rust/wdp/lib.rs`
 
-- file: [code/rust/src/wdp/lib.rs](../../../../../../code/rust/src/wdp/lib.rs)
+- file: [code/rust/wdp/lib.rs](../../../../../../../../code/rust/wdp/lib.rs)
 - sha256 (`bytes`): `c844d8c003be489580055a725155199cd38ae56ca2f0bbb2dc141f8da77e7c9d`
 - cited in: record TFQ-0195
 - note: no test is cited for this symbol; its crate is tfqm_wdp
 - counts toward the grade: yes
 
-### Rust: `code/rust/src/wdp/obstruction.rs`
+### Rust: `code/rust/wdp/obstruction.rs`
 
-- file: [code/rust/src/wdp/obstruction.rs](../../../../../../code/rust/src/wdp/obstruction.rs)
+- file: [code/rust/wdp/obstruction.rs](../../../../../../../../code/rust/wdp/obstruction.rs)
 - sha256 (`bytes`): `30b2b590d0fb59ab9f01eb5f5ee924651ae5c2d391628a48ec57b88f3620fc29`
 - cited in: record TFQ-0346 (shared)
 - note: no test is cited for this symbol; its crate is tfqm_wdp
@@ -176,7 +176,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/05_mssn_sn/tfq_0337_record_homology_injectivity_under_a_chain_map_retraction_and_record_that_the_two_point.md`
 
-- file: [dag/derivations/05_mssn_sn/tfq_0337_record_homology_injectivity_under_a_chain_map_retraction_and_record_that_the_two_point.md](../../../../../../dag/derivations/05_mssn_sn/tfq_0337_record_homology_injectivity_under_a_chain_map_retraction_and_record_that_the_two_point.md)
+- file: [dag/derivations/05_mssn_sn/tfq_0337_record_homology_injectivity_under_a_chain_map_retraction_and_record_that_the_two_point.md](../../../../../../05_mssn_sn/tfq_0337_record_homology_injectivity_under_a_chain_map_retraction_and_record_that_the_two_point.md)
 - sha256 (`lf-normalised`): `11b54ef3ec25bd274e9470fb77da1877a1c6a0ec6001420f45f0913ae246fa79`
 - generated view: listed, not counted
 - cited in: record TFQ-0337

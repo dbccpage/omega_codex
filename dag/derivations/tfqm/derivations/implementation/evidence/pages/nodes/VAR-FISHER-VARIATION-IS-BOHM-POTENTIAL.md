@@ -28,7 +28,7 @@ None recorded.
 
 ## Bottleneck
 
-Checks the continuum identities only; it says nothing about whether the finite variety of eq. 9 tends to the Fisher term. That limit is VAR-SMOLIN-LARGE-N-ADMISSIONS. The items are in Lean in part, in a ring with derivations where rho = a*a has an inverse (so rho has no zeros), with the Euler-Lagrange expression written out by hand: item (1) as the ring identity fisherEL = -4 k Lap(a) ai in one, two and three dimensions (VAR-FISHER-EL-IS-Q-LEAN; the agreement of the coefficients 1/8 and 1/2 is arithmetic outside Lean); item (2) only as the implication that the wave is exact when both equations hold with Q, and item (3) as the residual -2 fisherEL (a E) under the classical equations, both in one and three dimensions only (VAR-WAVE-EXACT-WITH-Q-LEAN). A Rust test file (code/rust/src/variety_fisher/tests/fisher_q_identities.rs) checks items (1) to (3) exactly, as polynomial identities, on 216 listed polynomial instances in one, two and three dimensions (plus stationary ones), with controls that must fail; these are instances, not a proof for all functions, and the expected sides are written from the same formulas as the SymPy check, so the Rust test is a second implementation, not an independent derivation.
+Checks the continuum identities only; it says nothing about whether the finite variety of eq. 9 tends to the Fisher term. That limit is VAR-SMOLIN-LARGE-N-ADMISSIONS. The items are in Lean in part, in a ring with derivations where rho = a*a has an inverse (so rho has no zeros), with the Euler-Lagrange expression written out by hand: item (1) as the ring identity fisherEL = -4 k Lap(a) ai in one, two and three dimensions (VAR-FISHER-EL-IS-Q-LEAN; the agreement of the coefficients 1/8 and 1/2 is arithmetic outside Lean); item (2) only as the implication that the wave is exact when both equations hold with Q, and item (3) as the residual -2 fisherEL (a E) under the classical equations, both in one and three dimensions only (VAR-WAVE-EXACT-WITH-Q-LEAN). A Rust test file (code/rust/variety_fisher/tests/fisher_q_identities.rs) checks items (1) to (3) exactly, as polynomial identities, on 216 listed polynomial instances in one, two and three dimensions (plus stationary ones), with controls that must fail; these are instances, not a proof for all functions, and the expected sides are written from the same formulas as the SymPy check, so the Rust test is a second implementation, not an independent derivation.
 
 ## Source status
 
@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Rust: `code/rust/src/variety_fisher/tests/fisher_q_identities.rs`
+### Rust: `code/rust/variety_fisher/tests/fisher_q_identities.rs`
 
-- file: [code/rust/src/variety_fisher/tests/fisher_q_identities.rs](../../../../../../code/rust/src/variety_fisher/tests/fisher_q_identities.rs)
+- file: [code/rust/variety_fisher/tests/fisher_q_identities.rs](../../../../../../../../code/rust/variety_fisher/tests/fisher_q_identities.rs)
 - sha256 (`bytes`): `498cc3874214cfb722aaed7ce0c8b0a346d669afd572546e2614aa576406484c`
 - cited in: node.rust, record TFQ-2644
 

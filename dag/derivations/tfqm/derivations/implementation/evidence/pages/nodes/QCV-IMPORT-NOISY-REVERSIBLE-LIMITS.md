@@ -48,7 +48,7 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 - sha256 (`bytes`): `69c64b7f9f295d3ac3d68ed779b807f6fb393afeab4370b1d385e2b83b73024e`
 - cited in: node.lean, receipt dag/derivations/evidence/lean_receipts/campaign_qcv-import-noisy-reversible-limits_lean_replay.json (NoisyReversibleLimitsImport), record TFQ-1321
 - replay: `verified`
-  - receipt [dag/derivations/evidence/lean_receipts/campaign_qcv-import-noisy-reversible-limits_lean_replay.json](../../../../../../dag/derivations/evidence/lean_receipts/campaign_qcv-import-noisy-reversible-limits_lean_replay.json) (module `NoisyReversibleLimitsImport`): recorded sha256 `69c64b7f9f295d3ac3d68ed779b807f6fb393afeab4370b1d385e2b83b73024e` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
+  - receipt [dag/derivations/evidence/lean_receipts/campaign_qcv-import-noisy-reversible-limits_lean_replay.json](../../../../../../evidence/lean_receipts/campaign_qcv-import-noisy-reversible-limits_lean_replay.json) (module `NoisyReversibleLimitsImport`): recorded sha256 `69c64b7f9f295d3ac3d68ed779b807f6fb393afeab4370b1d385e2b83b73024e` matches the current file; exit code 0; Lean 4.35.0; Mathlib `56a005855ea1`; axiom audit passed: yes; axioms recorded: none; only standard axioms: yes
 - check: `cd lean4 && lake build NoisyReversibleLimitsImport`
 
 | Symbol | Counts | Found | Declaration form | Audited axioms | Check |
@@ -108,14 +108,14 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 ### Documents and data: `dag/derivations/29_computation/quantum_computation_self_obstruction.md`
 
-- file: [dag/derivations/29_computation/quantum_computation_self_obstruction.md](../../../../../../dag/derivations/29_computation/quantum_computation_self_obstruction.md)
+- file: [dag/derivations/29_computation/quantum_computation_self_obstruction.md](../../../../../../29_computation/quantum_computation_self_obstruction.md)
 - sha256 (`lf-normalised`): `f57270ed9e471cca900e4eb66f415f7204fa6eb5b924d9f768d21b88867d88c1`
 - cited in: node.source
 - counts toward the grade: yes
 
 ### Documents and data: `dag/derivations/29_computation/tfq_1321_qcv_import_noisy_reversible_limits.md`
 
-- file: [dag/derivations/29_computation/tfq_1321_qcv_import_noisy_reversible_limits.md](../../../../../../dag/derivations/29_computation/tfq_1321_qcv_import_noisy_reversible_limits.md)
+- file: [dag/derivations/29_computation/tfq_1321_qcv_import_noisy_reversible_limits.md](../../../../../../29_computation/tfq_1321_qcv_import_noisy_reversible_limits.md)
 - sha256 (`lf-normalised`): `7510a1c2e92a8904ca284b5b05852988b656e7ce1abedb21911be38b21c7a108`
 - generated view: listed, not counted
 - cited in: node.source, record TFQ-1321
