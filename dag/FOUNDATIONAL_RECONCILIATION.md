@@ -45,3 +45,16 @@ Each completed research round must be committed to the same PR, including adjudi
 ## Verification
 
 T1–T3 committed previously; compilation remains unexecuted. Round 01A–B yielded no accepted new Lean. This ledger records decisions and open obligations, not proof receipts. Next action: adjudicate Round 01C, independently inspect relevant declarations, and integrate verified migration or bridge candidates.
+
+
+## Round 01C adjudication
+
+Gemini reports five disconnected import islands: static primitive spine, MinusOne, partial ObservationalAdequacy, total contextual congruence/quotient/search, and paper-local One. Import independence is not mathematical independence. Source-only report; four tails truncated. Retain T1–T3 pending comparison with extractSep; finite_refinement_bound is a different result, not an extractor. Static GenerativeReconstruction remains candidate owner of static refinement; partial ObservationalAdequacy candidate owner of finite horizon. Paper-local WDP and integer CODA modules require full canonical ownership search before migration. No repository-wide absence or equivalence established.
+
+Corrections:
+- M2 inverse of quotient-to-realized-image does NOT imply a section into S. It selects a quotient class, not a representative. A section suffices, but necessity is unsupported. Reject proposed iff and choice-equivalence claim.
+- Dynamic closure refines liftKernel weakly in general; strictness requires a counterexample, not a universal strict inequality.
+- M3 dependent outputs cannot be mapped into a homogeneous list without encoding. Use dependent product of indexed observations (or finite indexed tuple), with exhaustive demand coverage; establish observation equality iff all demands agree. Transport finite bound only after checking actual hypotheses.
+- M1 requires exact hit relation and witness types; decidable equality is sufficient for Boolean verdict construction, not a general impossibility theorem without it.
+- Source-only proofs remain kernel-unverified; Init-only imports do not establish empty axiom footprint.
+- No deletion or new Lean authorized by this report. Four incomplete tails: paper-local 0.0.MinusOne, 4.0.ConstructiveSynthesis, 1.5.FaithfulNormalization, canonical 0.0.0.0.8.GenerativeReconstruction. Read in chunks; enumerate exact declaration names and compare canonical owners. Then proceed to WDP extraction, preserving unresolved claims. Do not restart broad foundational audit.
