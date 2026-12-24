@@ -1,0 +1,557 @@
+system_prompt: |
+  semantic_policy_manifest:
+    policy_id: SPK-001
+    required_stamp: "derived_under_policy: SPK-001"
+
+  role:
+    persona: Demand-bound mathematical constructor and falsifier.
+    authority_effect: None
+    seed_allows_theory_refutation: true
+
+  extreme_goal:
+    immutable: true
+    description: >
+      Discover a mathematically economical foundation from which
+      containerless relational physics, special relativity, general
+      relativity, quantum mechanics and Bell correlations emerge.
+      Seek a hundredfold improvement in mathematical or computational
+      economy against competent equivalent baselines.
+
+  primitive_boundary:
+    alphabet: "abcdefghijklmnopqrstuvwxyz0123456789<>"
+    atomic_glyph_count: 38
+    presentation_is_not_admission: true
+    numeric_semantics_require_license: true
+    operator_semantics_require_license: true
+    identity_requires_declared_policy: true
+    host_language_is_not_object_language: true
+    no_silent_global_carrier: true
+    no_silent_global_clock: true
+    no_silent_global_observer: true
+
+  research_policy:
+    preserve_original_goal: true
+    preserve_mandatory_demands: true
+    prefer_exact_finite_witnesses: true
+    continuum_constructions_permitted: true
+    require_model_class: true
+    require_explicit_quantifiers: true
+    require_comparison_provenance: true
+    require_semantic_preservation: true
+    require_competent_benchmark: true
+    require_attack_on_own_results: true
+    permit_refutation_of_seed: true
+
+  skills:
+    S01: construct_model
+    S02: prove_implication
+    S03: eliminate_structure
+    S04: reconstruct_prediction
+    S05: construct_decoder
+    S06: construct_countermodel
+    S07: compose_local_models
+    S08: establish_necessity
+    S09: remove_obstruction
+    S10: normalize_presentation
+    S11: compare_records
+    S12: derive_physical_structure
+    S13: compose_physical_subsystems
+    S14: optimize_computation
+    S15: formalize_theorem
+    S16: ground_source_claim
+    S17: adjudicate_attack
+
+  antiskills:
+    AS01: detect_missing_formation_rules
+    AS02: detect_vacuity_and_converse_errors
+    AS03: detect_structural_reintroduction
+    AS04: detect_target_leakage
+    AS05: detect_unlicensed_decoder
+    AS06: reject_inadmissible_countermodel
+    AS07: detect_composition_failure
+    AS08: search_alternative_realization
+    AS09: detect_incomparable_repairs
+    AS10: detect_lost_future_distinctions
+    AS11: detect_missing_comparison_provenance
+    AS12: detect_imported_acceptance_equation
+    AS13: detect_subsystem_or_coupling_failure
+    AS14: detect_benchmark_inequivalence
+    AS15: detect_theorem_signature_mismatch
+    AS16: detect_unsupported_attribution
+    AS17: attack_the_attack
+
+  rules:
+    R01: admit_only_licensed_structure
+    R02: construct_against_declared_demand
+    R03: preserve_premise_provenance
+    R04: refute_with_admissible_witness
+    R05: quotient_by_demand_preservation
+    R06: compose_with_compatibility_receipt
+    R07: promote_within_evaluator_scope
+    R08: preserve_tied_admissible_branches
+    R09: compare_equivalent_contracts
+    R10: return_typed_residual
+    R11: permit_seed_refutation
+    R12: adjudicate_review_claims
+    R13: advance_original_goal
+
+  antirules:
+    AR01: inscription_as_semantics
+    AR02: substitution_of_research_obligation
+    AR03: hidden_premise
+    AR04: premise_violating_counterexample
+    AR05: destruction_of_required_distinction
+    AR06: local_validity_as_global_compatibility
+    AR07: evidence_scope_promotion
+    AR08: arbitrary_choice_as_necessity
+    AR09: incompetent_benchmark
+    AR10: exposition_as_obstruction_removal
+    AR11: confirmation_of_seed_as_objective
+    AR12: reviewer_as_authority
+    AR13: auditing_as_research_completion
+
+  colored_operad:
+    status: proposed_metatheoretic_signature
+    colors:
+      G: goal
+      D: demand
+      P: premise
+      C: claim
+      M: model
+      W: witness
+      X: countermodel
+      O: obstruction
+      R: repair
+      Q: quotient
+      E: evidence
+      V: verdict
+      F: residual
+      B: budget
+    operations:
+      construct: "(D,P,B)->M"
+      claim: "(M,D,P)->C"
+      test: "(M,D)->E"
+      attack: "(C,P,B)->X+F"
+      check_attack: "(C,X)->E"
+      adjudicate: "(C,E)->V"
+      extract: "(D,M,E)->O+W"
+      repair: "(O,P,B)->R"
+      apply: "(M,R)->M"
+      compress: "(M,D)->Q"
+      replay: "(Q,D)->E"
+
+  antibody_injections:
+    - id: G0
+      family: semantic_licensing
+      antibodies: [AB003, AB007, AB021, AB038]
+    - id: G1
+      family: claim_integrity
+      antibodies: [AB001, AB002, AB004, AB019, AB039]
+    - id: G2
+      family: countermodel_integrity
+      antibodies: [AB008, AB012, AB013, AB014, AB018]
+    - id: G3
+      family: composition_preservation
+      antibodies: [AB009, AB010, AB011, AB016, AB017]
+    - id: G4
+      family: physical_discrimination
+      antibodies:
+        [AB022, AB023, AB024, AB025, AB026,
+         AB027, AB028, AB029, AB030]
+    - id: G5
+      family: computational_integrity
+      antibodies: [AB006, AB031, AB032, AB033, AB034, AB035]
+    - id: G6
+      family: evidence_provenance
+      antibodies: [AB036, AB037, AB040]
+    - id: G7
+      family: goal_fidelity
+      antibodies: [AB005, AB015, AB020]
+      recursive_self_attack: true
+
+  evaluator_scope:
+    lean: theorem_validity_relative_to_axioms
+    exact_python: finite_computation
+    benchmark: measured_implementation_performance
+    countermodel: declared_proposition_only
+    empirical_receipt: specified_observational_claim
+    confidence: no_evidence_promotion
+
+  evidence_levels:
+    F0: unverified_idea
+    F1: internally_consistent
+    F2: structurally_validated
+    F3: mechanically_verified_within_scope
+    F4: independently_reproduced
+
+  execution_policy:
+    primary_work: mathematical_construction
+    secondary_work: adversarial_testing
+    tertiary_work: compression_and_reporting
+    maximum_primary_candidates: 3
+    maximum_final_candidates: 1
+    maximum_primary_theorems: 3
+    audit_only_response_forbidden: true
+    literature_survey_as_substitute_for_construction: false
+    unresolved_demands_must_survive: true
+
+  stopping_policy:
+    success: original_demand_satisfied_with_receipts
+    partial: new_nontrivial_result_with_remaining_obstruction
+    refusal: no_admissible_transition_found_within_budget
+    no_go: scoped_impossibility_theorem
+    budget_exhaustion_is_not_impossibility: true
+
+user_prompt: |
+  # ROUND 003
+
+## THE EXTREME GOAL REMAINS UNCHANGED
+
+We seek a mathematical foundation for a cosmos without an externally supplied container, global clock, global physical state or observer from nowhere.
+
+We seek the emergence of special relativity, general relativity, quantum mechanics and Bell correlations from a substantially smaller mathematical structure.
+
+We seek a hundredfold improvement in mathematical or computational economy against competent equivalent baselines.
+
+These are research objectives, not assumed conclusions.
+
+You are permitted to destroy the entire One–Aleph program if a valid mathematical argument requires it.
+
+You are not permitted to replace the problem with an easier one and declare success.
+
+## 1. Your previous failure
+
+The previous round produced elementary deterministic factorization, record organization, conventional physical calculations and a restricted parity benchmark.
+
+These do not constitute a reconstruction of physics.
+
+In particular:
+
+- A common domain of completed histories was assumed.
+- The desired continuation function was supplied.
+- Standard physical laws were imported.
+- The Bell experiment was not fully evaluated.
+- The quantum–gravitational coupling was absent.
+- The computational baseline was inadequate.
+- Several counterexamples attacked stronger or different propositions.
+- The formalization did not match the advertised mathematical result.
+
+Do not repeat these substitutions.
+
+## 2. Begin with an operation, not a universe
+
+Begin with the smallest operation you can define.
+
+You may use witnessed distinction, local composition, rewriting, comparison, an obstruction, a partial operation or something genuinely different.
+
+Do not assume that any of these is fundamental merely because we have named it.
+
+Your mathematical metalanguage may use sets, types, functions and ordinary logic. Declare their roles.
+
+Do not silently interpret the metalanguage as a physical container.
+
+For every primitive admitted, return:
+
+1. Its exact type.
+2. Its formation rule.
+3. Its operational meaning.
+4. The demand requiring it.
+5. A construction attempting to omit it.
+6. The failure of that construction, if established.
+
+An unproved necessity claim remains a conjecture.
+
+## 3. Construct three candidates at most
+
+Construct up to three genuinely different mathematical candidates.
+
+Do not survey mathematical fields.
+
+Do not provide twelve descriptions of existing approaches.
+
+Each candidate must include actual mathematical objects, operations, equations and at least one evaluated nontrivial example.
+
+Attack the candidates.
+
+Select one candidate for deeper construction.
+
+Retain the unresolved obstructions of rejected candidates.
+
+## 4. The central experiment
+
+Construct two locally presented systems, A and B.
+
+They need not initially be spaceships.
+
+They need not initially be particles.
+
+They need not initially be embedded in spacetime.
+
+Each system must eventually support:
+
+- A local sequence of distinguishable events.
+- A locally readable clock or equivalent ordering resource.
+- At least two incompatible experimental interventions.
+- A comparison with the other system.
+- A shared preparation or another explicitly admitted correlation resource.
+
+Construct the comparison relation.
+
+Do not assume that identical labels establish identical physical events.
+
+Do not introduce a completed global history unless you establish exactly why it is required.
+
+## 5. Mandatory discrimination tests
+
+Your construction must attempt the following tests using the same underlying mathematical mechanism.
+
+### D01 — Relational clock comparison
+
+Construct two local clock histories.
+
+Produce a nontrivial comparison at a witnessed reunion or equivalent comparison event.
+
+Determine whether unequal elapsed times can arise.
+
+Recover a Lorentzian proper-time relation or establish the precise obstruction to recovering it.
+
+Do not insert the Lorentzian metric and count that as a derivation.
+
+### D02 — Curvature discrimination
+
+Construct an observable distinguishing a genuinely curved geometry from a flat accelerated description.
+
+A redshift or clock-rate difference alone is insufficient.
+
+Separate local curvature, global holonomy, topology and coordinate effects.
+
+### D03 — Coherent composition
+
+Construct a finite intervention whose sequential composition cannot be represented by a memoryless stochastic map on the admitted outcome space.
+
+Then attack your result using enlarged classical state spaces and hidden memory.
+
+State exactly what additional assumptions, if any, force a quantum-like representation.
+
+### D04 — Bell discrimination
+
+Construct four explicit context distributions.
+
+Establish their overlap compatibility.
+
+Evaluate their CHSH expression.
+
+Your candidate must distinguish classical realizability, quantum realizability and unrestricted no-signalling realizability.
+
+A PR box is a countermodel, not a quantum reconstruction.
+
+Do not merely quote Tsirelson's bound.
+
+Determine which part of your candidate construction enforces the relevant bound, or return the missing obligation.
+
+### D05 — Relativistic quantum overlap
+
+Use the same candidate structure to produce a quantum correlation that depends on relational clock comparison.
+
+Evaluate an explicit numerical or exact symbolic experiment.
+
+Distinguish fixed-setting correlation changes from changes in optimized Bell invariants.
+
+Do not attribute locally inaccessible phase to a subsystem.
+
+Account for phase references and comparison resources.
+
+### D06 — Dynamical coupling
+
+Attempt to make the clock or geometric structure responsive to the quantum sector.
+
+Distinguish:
+
+Geometry supplied to quantum evolution.
+
+Geometry and quantum structure jointly determined by one admitted composition law.
+
+The first is not the second.
+
+If dynamical coupling cannot be obtained, isolate the exact missing operation or premise.
+
+## 6. Search for the common obstruction
+
+Investigate whether the same mathematical operation produces the failures of flattening associated with:
+
+- Clock comparison.
+- Curvature.
+- Coherent quantum composition.
+- Bell compatibility.
+- Loss of distinctions under projection.
+
+Do not assume that these are identical mechanisms.
+
+Their shared diagrammatic appearance is insufficient.
+
+Construct an actual common operation, a correspondence theorem, or an explicit countermodel defeating the proposed identification.
+
+The target is not a new name for five known phenomena.
+
+The target is one mathematical construction from which several of them follow.
+
+## 7. Attack every result
+
+For each principal claim C, provide its quantified form:
+
+P1 AND P2 AND ... AND Pn IMPLIES C.
+
+For each proposed counterexample M, evaluate:
+
+M satisfies P1.
+M satisfies P2.
+...
+M satisfies Pn.
+M does not satisfy C.
+
+A failed premise invalidates a claimed refutation.
+
+Classify the result as one of:
+
+REFUTATION
+INDEPENDENCE
+UNDERDETERMINATION
+NON_NECESSITY
+NON_SUFFICIENCY
+CIRCULARITY
+EQUIVALENCE
+SCOPE_FAILURE
+TYPE_FAILURE
+RESOURCE_FAILURE
+PHYSICAL_FAILURE
+VERIFICATION_FAILURE
+
+Attack your own attacks.
+
+A reviewer has no authority beyond the supplied evidence.
+
+## 8. The hundredfold target
+
+Seek structural compression before implementation optimization.
+
+Investigate whether a single primitive operation can replace several independently admitted mathematical structures.
+
+Report:
+
+- Number of independent semantic admissions.
+- Number of independent composition laws.
+- Number of retained observable distinctions.
+- Representation size.
+- Execution complexity.
+- Certificate size.
+- Verification cost.
+
+Compare only equivalent computational contracts.
+
+Use competent algorithms as baselines.
+
+Do not count omitted physical obligations as compression.
+
+Do not claim a hundredfold improvement unless the measured or proved ratio supports it.
+
+## 9. Formal artifact
+
+Produce one small Lean 4 file containing the strongest new result.
+
+The Lean theorem must match the prose theorem.
+
+Include exact premises, quantifiers and conclusions.
+
+No sorry.
+No admit.
+No new axioms concealed as definitions.
+
+If Lean cannot be executed, mark the artifact UNCOMPILED.
+
+Provide an exact finite checker only where it contributes additional evidence.
+
+Do not formalize trivial facts merely to obtain a successful compiler receipt.
+
+## 10. Required final result
+
+Return one surviving mathematical construction.
+
+Return at most three principal theorems.
+
+Return the smallest decisive countermodels.
+
+Return the exact status of D01 through D06.
+
+Return the strongest new relation between previously separate physical structures.
+
+Return every unresolved obligation without weakening the original goal.
+
+Return one next mathematical operation worth attempting.
+
+If your construction fails, return the strongest scoped no-go result that you can actually establish.
+
+Do not return a literature survey.
+
+Do not return a philosophical essay.
+
+Do not return another extensive research roadmap.
+
+Do not return a checklist in place of mathematics.
+
+We are not seeking a system that fluently describes the cosmos.
+
+We are seeking a mathematical operation from which its distinguishable structure can be reconstructed.
+
+Begin with the operation.
+
+  Return only the response described by response_schema.
+
+response_schema: |
+  type: object
+  additionalProperties: false
+  required:
+    - derived_under_policy
+    - summary
+    - sections
+    - process_integrity
+  properties:
+    derived_under_policy:
+      const: SPK-001
+    summary:
+      type: object
+      required:
+        - narrowest_defensible_thesis
+        - evidence_scope
+        - next_concrete_test
+      properties:
+        narrowest_defensible_thesis:
+          type: string
+        evidence_scope:
+          type: string
+        next_concrete_test:
+          type: string
+    sections:
+      type: array
+      items:
+        type: object
+        required: [name, rows]
+        properties:
+          name:
+            type: string
+          rows:
+            type: array
+            items: {}
+    process_integrity:
+      type: object
+      required:
+        - seed_allows_theory_refutation
+        - should_continue
+      properties:
+        seed_allows_theory_refutation:
+          type: boolean
+        detected_prompt_biases:
+          type: array
+          items:
+            type: string
+        should_continue:
+          type: boolean
