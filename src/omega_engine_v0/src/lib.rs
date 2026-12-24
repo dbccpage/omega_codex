@@ -5,6 +5,7 @@
 //! That grid is not the tower. AuthorityEffect is None.
 //! Phi, epsilon, and operation cost are different quantities.
 
+pub mod domain;
 mod experiments;
 pub mod finite;
 pub mod kan;
