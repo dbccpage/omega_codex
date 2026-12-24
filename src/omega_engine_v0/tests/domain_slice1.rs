@@ -323,7 +323,6 @@ fn gate_budget_and_status_fields_preserve_zero_authority() {
         effective_reject: false,
         budget_exhausted: acc.exhausted(),
         stalled: false,
-        diagnostic: false,
     });
     assert_eq!(out.terminal, Terminal::Stalled);
     assert_eq!(out.host_disposition, Disposition::Reject);
@@ -334,7 +333,7 @@ fn gate_budget_and_status_fields_preserve_zero_authority() {
         ExecutionOrigin::Synthetic,
         ReplayLevel::CheckerReexecuted,
     );
-    assert_eq!(sf.mathematical_status, MathematicalStatus::NotEstablished);
-    assert_eq!(sf.research_status, ResearchStatus::NotEstablished);
-    assert_eq!(sf.authority_effect, None);
+    assert_eq!(sf.mathematical_status(), MathematicalStatus::NotEstablished);
+    assert_eq!(sf.research_status(), ResearchStatus::NotEstablished);
+    assert_eq!(sf.authority_effect(), None);
 }
