@@ -19,7 +19,8 @@ mod site;
 pub use forge::{ForgeRecord, IMMUNE_HINT, ORDER as FORGE_ORDER};
 pub use garden::Gardens;
 pub use hella::Handoff;
-pub use prompt_geometry::{perceive, PromptClass, PromptGeometry, MorphismType};
+pub use prompt_geometry::{perceive, rs_out_prompt, MorphismType, PromptClass, PromptGeometry};
+pub use sbe::{compute_crf_tensor, sbe_process, CRFTensor, SBEProcessResult};
 pub use sieve::SieveReceipt;
 pub use site::{Bridge, Crossing, Load, BRIDGE_RISE, BRIDGE_SPAN, SURROUNDED_BY_WATER, WAGON_WIDTH};
 

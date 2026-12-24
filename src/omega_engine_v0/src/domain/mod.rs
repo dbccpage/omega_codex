@@ -5,9 +5,12 @@
 
 pub mod budget;
 pub mod gate;
+pub mod opposition;
+pub mod prompt_geometry_v2;
 pub mod roster;
 pub mod stage_graph;
 pub mod state;
 pub mod status;
+pub mod verification;
 
 pub const AUTHORITY_EFFECT: Option<&'static str> = None;
