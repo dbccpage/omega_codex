@@ -1,0 +1,32 @@
+# Stage 1 example state. AuthorityEffect: None.
+round_id: 5
+prompt: "Coupled non-commuting two-path clock crucible (round_005)."
+operons:
+  - id: OP1
+    text: "Chain concatenation is non-commuting on distinct move sequences."
+    source: "round_005 harness scope"
+dead_ends:
+  - id: DE1
+    text: "Lookup table keyed by path pair."
+    reason: "Rejected by harness no_lookup_table check."
+antibodies:
+  - id: AB001
+    definition: "Candidate must not crash on empty, one-move, or two-move paths."
+  - id: AB010
+    definition: "No lookup table or memorised correlation table; tables must move under coupling mutation."
+portfolio:
+  alien_wildcard: OP1
+  coupler: null
+  boundary_anchor: null
+budget:
+  max_calls: 40
+  max_cost_units: 0
+  spent_calls: 0
+  spent_cost_units: 0
+mutagens:
+  - alien_substrate
+  - single_rule_coupling
+  - sparsity
+sanctuary: []
+stage_antibodies:
+  opposer: [AB001, AB010]

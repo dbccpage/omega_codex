@@ -1,0 +1,112 @@
+# Stage 8 roster: single source. Rows from the plan roster (2026-12-24).
+# AuthorityEffect: None. Paid rows need --allow-paid. GLM flash: 1024 cap, short seats only.
+# cost_units are exact int accounting units (free=0, paid=1 per call), not prices.
+models:
+  - id: "recursive/flint-v1.1:free"
+    provider: openrouter
+    cost_class: free
+    family: recursive
+    cost_units: 0
+  - id: "particle-ai/particle-1:free"
+    provider: openrouter
+    cost_class: free
+    family: particle-ai
+    cost_units: 0
+  - id: "nvidia/nemotron-3-ultra-550b-a55b:free"
+    provider: openrouter
+    cost_class: free
+    family: nvidia
+    cost_units: 0
+  - id: "nvidia/nemotron-3.5-super-vl:free"
+    provider: openrouter
+    cost_class: free
+    family: nvidia
+    cost_units: 0
+  - id: "prime-intellect/intellect-4:free"
+    provider: openrouter
+    cost_class: free
+    family: prime-intellect
+    cost_units: 0
+  - id: "upstage/solar-pro-4-contributor"
+    provider: openrouter
+    cost_class: metered
+    family: upstage
+    cost_units: 1
+  - id: "qwen/qwen4-35b-a3b"
+    provider: openrouter
+    cost_class: metered
+    family: qwen
+    cost_units: 1
+  - id: "tencent/hy4.1-flash"
+    provider: openrouter
+    cost_class: metered
+    family: tencent
+    cost_units: 1
+  - id: "deepseek/deepseek-v4.1-flash-1214"
+    provider: openrouter
+    cost_class: metered
+    family: deepseek
+    cost_units: 1
+  - id: "mistralai/mistral-5-flash"
+    provider: openrouter
+    cost_class: metered
+    family: mistralai
+    cost_units: 1
+  - id: "poolside/laguna-xs-2.1"
+    provider: nvidia
+    cost_class: free
+    family: poolside
+    cost_units: 0
+  - id: "minimaxai/minimax-m3.1-flash"
+    provider: nvidia
+    cost_class: free
+    family: minimaxai
+    cost_units: 0
+  - id: "nvidia/nemotron-3.5-super-vl:free"
+    provider: nvidia
+    cost_class: free
+    family: nvidia
+    cost_units: 0
+  - id: "nvidia/nemotron-3-ultra-550b-a55b:free"
+    provider: nvidia
+    cost_class: free
+    family: nvidia
+    cost_units: 0
+  - id: "z-ai/glm-5.3-flash"
+    provider: nvidia
+    cost_class: free
+    family: z-ai
+    max_output_tokens: 1024
+    short_seats_only: true
+    cost_units: 0
+  - id: "gemini-4-hydrogen"
+    provider: gemini
+    cost_class: free
+    family: google
+    cost_units: 0
+  - id: "gemini-3.8-flash"
+    provider: gemini
+    cost_class: free
+    family: google
+    cost_units: 0
+  - id: "command-a-plus-05-2026"
+    provider: cohere
+    cost_class: metered
+    family: cohere
+    cost_units: 1
+  - id: "command-a-reasoning-08-2025"
+    provider: cohere
+    cost_class: metered
+    family: cohere
+    cost_units: 1
+  - id: "north-mini-code-1.0"
+    provider: cohere
+    cost_class: metered
+    family: cohere
+    cost_units: 1
+presets:
+  default:
+    constructor: "nvidia:nvidia/nemotron-3-ultra-550b-a55b:free"
+    opposer: "openrouter:recursive/flint-v1.1:free"
+    adjudicator: "nvidia:z-ai/glm-5.3-flash"
+    consolidator: "gemini:gemini-4-hydrogen"

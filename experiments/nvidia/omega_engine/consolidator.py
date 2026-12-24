@@ -1,0 +1,53 @@
+"""Stage 4: consolidator output host-validation. AuthorityEffect: None.
+holds_on: proposed next state parses under stage-1 schema; antibody definitions
+present; at most cap inlined antibodies per stage; no new dead end duplicating
+an existing one (normalized text); no duplicate operon id/text; budget monotone.
+Malformed output yields a typed Refusal, never a silent repair.
+Does not establish: that proposed operons/antibodies are correct.
+"""
+from __future__ import annotations
+import re
+from .errors import Refusal, load_yaml_text
+from .state import validate_state_dict
+REFUSAL_CODES={"CONSOLIDATOR_EMPTY","CONSOLIDATOR_YAML","TYPE_ERROR","UNKNOWN_KEY","MISSING_KEY",
+ "DUPLICATE_ID","BARE_ANTIBODY_DEFINITION","BARE_AB_REFERENCE","PORTFOLIO_UNKNOWN_OPERON",
+ "PORTFOLIO_DUPLICATE","RANGE_ERROR","BUDGET_EXCEEDED","ANTIBODY_CAP_EXCEEDED",
+ "DUPLICATE_DEAD_END","DUPLICATE_OPERON","BUDGET_NOT_MONOTONE","ROUND_NOT_ADVANCED"}
+def extract_yaml(text):
+    if not isinstance(text,str) or not text.strip():
+        raise Refusal("CONSOLIDATOR_EMPTY","empty consolidator output")
+    m=re.search(r"```(?:yaml|yml)\n(.*?)```",text,re.S)
+    return m.group(1) if m else text
+def _norm(s): return re.sub(r"\s+"," ",s.strip().lower())
+def validate_consolidation(previous, raw_text, antibody_cap=5):
+    if type(antibody_cap) is not int or antibody_cap<0:
+        raise Refusal("ANTIBODY_CAP_EXCEEDED","cap must be int >= 0")
+    data=load_yaml_text(extract_yaml(raw_text),"CONSOLIDATOR_YAML")
+    if not isinstance(data,dict): raise Refusal("TYPE_ERROR","consolidator output must be a mapping")
+    nxt=validate_state_dict(data)
+    if nxt.round_id<=previous.round_id:
+        raise Refusal("ROUND_NOT_ADVANCED",f"{previous.round_id} -> {nxt.round_id}")
+    for stage,ids in nxt.stage_antibodies.items():
+        if len(ids)>antibody_cap:
+            raise Refusal("ANTIBODY_CAP_EXCEEDED",f"stage {stage}: {len(ids)} > {antibody_cap}")
+    prev_dead={_norm(d.text):d.id for d in previous.dead_ends}
+    seen=set()
+    for d in nxt.dead_ends:
+        n=_norm(d.text)
+        if n in seen: raise Refusal("DUPLICATE_DEAD_END",d.id)
+        seen.add(n)
+        if n in prev_dead and prev_dead[n]!=d.id:
+            raise Refusal("DUPLICATE_DEAD_END",f"{d.id} duplicates existing {prev_dead[n]}")
+    prev_op={_norm(o.text):o.id for o in previous.operons}; seen=set()
+    for o in nxt.operons:
+        n=_norm(o.text)
+        if n in seen: raise Refusal("DUPLICATE_OPERON",o.id)
+        seen.add(n)
+        if n in prev_op and prev_op[n]!=o.id:
+            raise Refusal("DUPLICATE_OPERON",f"{o.id} duplicates existing {prev_op[n]}")
+    if (nxt.budget.spent_calls<previous.budget.spent_calls
+        or nxt.budget.spent_cost_units<previous.budget.spent_cost_units
+        or nxt.budget.max_calls<previous.budget.spent_calls
+        or nxt.budget.max_cost_units<previous.budget.spent_cost_units):
+        raise Refusal("BUDGET_NOT_MONOTONE","spent decreased or max below previous spent")
+    return nxt
