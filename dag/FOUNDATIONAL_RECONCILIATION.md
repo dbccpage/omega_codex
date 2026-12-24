@@ -1,69 +1,140 @@
 # One–Aleph–WDP reconciliation ledger
 
-## Scope and status (2026-12-24)
+## Scope and current status (2026-12-24, PR #1584)
 
-Research integration: PR #1584. Research source revision: abd3e1832081ea790b022d5b080ca07a5a802384; T1–T3 integration baseline: af0b50bb4a8debec80e40fec1fda56d7bf10ffc7. Gemini reports read-only access and no Lean execution. Findings below are adjudicated research leads, not kernel-verified equivalences. No deletion authorized by this ledger.
+Objective: absorb ANA-004-WDP into ANA-000-ONE-ALEPH, canonical
+declarations in `fm/lean/Aleph`, conditional extensions explicit, unique
+derivations retained. CODA is historically earlier, mathematically
+downstream. Merge order: #1584 before #1593; dag/ledger edits here are
+scoped so the #1593 deterministic re-run can follow. Merge is Jeremy's.
 
-Objective: absorb ANA-004-WDP into ANA-000-ONE-ALEPH, with canonical mathematical declarations in fm/lean/Aleph, conditional extensions explicitly identified, and all unique derivations retained. CODA is historically earlier but mathematically downstream. Review order: CODA primitive axiomatics, One, WDP, projection obstruction, Aleph, AlephExternal, historical derivations. Reconcile DAG 01–07 including 02_genesis_original_open against the concurrently renovated master DAG.
+Branch reconciled with main `912860b38` (merge `1876680d2`); TFQM
+section relocated to `atlas/ANA-300-TFQM` as TFQM-87. Compilation
+executed: Lean v4.35.0 pinned, Lean core + local Aleph modules (no
+Mathlib), exit 0 for FiniteControlDescent (31 axiom audits, no
+`sorryAx`; `canDecodeAll_iff_sound` uses `Classical.choice`, all other
+audited public theorems choice-free ⊆ {propext, Quot.sound}),
+canonical MinusOne, FiberDescent, Obstruction bridge, fm WDP owners,
+and rewired importers ComplexGrowth/QuantumImports/WdpBatch2/
+Boundaries/Symmetry/FiniteDistinctionAxiomReport. PacketAdapter not
+compiled: its EmpiricalModel dependency imports Mathlib (pre-existing).
 
-## Round 01A–B findings and decisions
+## Implemented bridges in #1584
 
-| ID | Finding | Disposition |
-|---|---|---|
-| F01 | PreMark → Mark → Relation → Reports → Obstruction → Refinement; MinusOne imports Init independently (reported source audit). | Verify import graph; do not infer derivation from import. |
-| F02 | Relation.Witnessed represents CODA Root W with supplied carrier, irreflexive relation and witness. | CONDITIONAL; representation is not necessary derivation. |
-| F03 | MinusOne.KernelO and Obstruction.O reportedly share definition body. | Duplication candidate; check signatures, clients and import direction before migration. |
-| F04 | Obstruction.RealizedReportFiber and realized_fiber_decode_iff provide quotient-based choice-free descent. | Reuse candidate; subtype realized reports in FiniteControlDescent have distinct constructive interface. |
-| F05 | SemanticQuotient provides contextual quotient and autonomous transitions; liftKernel need not be stable. | Preserve adequacy versus dynamical closure distinction. |
-| F06 | ObservationalAdequacy reportedly owns finite_refinement_bound; One.Future reportedly owns extractSep_sound/minimal/complete. | Compare with T1–T3, including partiality/refusal, enumeration, executable extraction and minimality. No deletion yet. |
-| F07 | CONSOLIDATION_LEDGER reportedly lists 34 names remaining only in paper-local MinusOne. | Recover each unique theorem/countermodel; inspect ConstructiveSynthesis as well. |
-| F08 | One/8.0.WitnessedDifference and One/8.1.CodaPrimitiveAxiomatics already contain downstream material. | Audit coverage before absorbing WDP. |
-| F09 | CriterionRefines, CriterionO, CriterionRetention and GenerativeReconstruction may cover recent research nuggets. | Inspect actual declarations before new proofs. |
-| F10 | CODA Root P requires cochain complex, d1 d0 = 0, quotient, and declared gauges for magnitude. | CONDITIONAL; functional factorization is not cohomological exactness. Constant demand factors regardless of exactness. |
-| F11 | Unconstrained reflection reportedly withdrawn; conditional reflection remains open. | Preserve counterexample and assumptions; verify source. |
+- `Aleph.Obstruction.kernelO_iff_obstructionO` (moved from
+  FiniteControlDescent, which no longer imports MinusOne).
+- `canDecodeAllFiber_iff_sound`, `stableLiftKernel` (+ maximality,
+  strictness), `searchDistinction_none_iff_eqUpTo` (exhaustive
+  enumeration explicit), `strict_refinement_may_remain_unsound`.
+- MinusOne unique content migrated to canonical `Aleph.MinusOne`
+  (scope system with exclusive-verdict obstruction, bipartite escape,
+  Lawvere/projection separation, magmoidal diagonal, Ker/Im/ReportEq,
+  coupled kernels); paper-local MinusOne deleted.
+- Descent/retraction absorbed into `Aleph.Discovery.FiberDescent`
+  (surjective descent, section factorization, factor uniqueness,
+  retraction defect, `ir_idempotent`); `One/8.0.WitnessedDifference`
+  deleted (24 declarations: 10 exact duplicates of
+  `1.1.0.0.11.Difference`, Descent block migrated/equivalent).
+- WDP Core/Difference/Descent/Obstruction/Observer/Measurement/
+  FiniteDistinction/BehavioralQuotient deleted as exact duplicates of
+  fm owners (128-declaration census for the first six: 96
+  EXACT_DUPLICATE, 5 PROVED_EQUIVALENT, 27 UNIQUE_PROVED in Core —
+  all present verbatim in `fm/lean/Math/Imported/WitnessedDifference`
+  Core); importers rewired, no shims. WDP tree builds now require
+  LEAN_PATH including `fm/lean` and
+  `fm/lean/Math/Imported/WitnessedDifference` for
+  `WitnessedDifference.Core` importers.
 
-## Foundational distinctions
+## Canonical ownership and adjudicated decisions
 
-Host Type is not a physical ambient container; List of controls is not global physical time. Choice-free does not mean zero-axiom. A bare obstruction does not uniquely determine repair. Static refinement, dynamic closure, and reconstructive Lift are separate contracts. A supplied total action is not a refusal-preserving partial action. Do not assert necessity from compatibility.
+F01 import independence ≠ mathematical independence; MinusOne
+exclusive-verdict obstruction is canonical (raw paper form weaker).
+F02 Relation.Witnessed is CONDITIONAL representation, not derivation.
+F03 KernelO/O same body, bridge now in Obstruction. F04 realized-
+quotient choice-free descent reused; subtype interface distinct.
+F05 static adequacy ≠ transition-stable refinement. F06
+`finite_refinement_bound` ≠ extractor; `extractSep_*` owner is
+One/1.5.FaithfulNormalization. F07 MinusOne paper-only inventory
+completed (82 names; unique migrated, duplicates not copied).
+F08 8.0/8.1 audited before absorption. F09 criterion/teaching/
+reconstruction owners inspected, not recreated. F10 functional
+factorization ≠ cohomological exactness; constant demand factors
+regardless. F11 unconstrained reflection withdrawn, conditional open.
 
-## Round 01C active assignment
+01C corrections preserved: quotient-to-realized-image inverse does not
+imply a section into S (section sufficient, necessity unsupported;
+proposed iff rejected); dynamic closure refines liftKernel weakly,
+strictness by counterexample only; dependent outputs need dependent
+product encoding; decidable equality sufficient not necessary for
+Boolean verdicts; Init-only imports ≠ empty axiom footprint; four
+source tails read (MinusOne, ConstructiveSynthesis,
+FaithfulNormalization, GenerativeReconstruction declaration censuses).
 
-Inspect actual current paths 0.0.0.0.5.AuthIncompleteness, .6.TeachingInterface, .7.CriterionRetention, .8.GenerativeReconstruction, One/8.0.WitnessedDifference, One/8.1.CodaPrimitiveAxiomatics, ObservationalAdequacy, ContextualCongruence, paper-local MinusOne, ConstructiveSynthesis and FaithfulNormalization. Return declaration-level ownership, 34-name migration inventory, T1–T3 comparison, and at most three missing bridges. Earlier proposed filenames 0.0.0.1.0.AuthIncompleteness and 0.0.0.2.* were stale at the research revision.
+02B–02D: WITHDRAWN parallel FiberDescent and IntCochain2/
+WitnessedCochain interfaces; total vs realized-quotient decoding
+distinct. CONDITIONAL discrete ℓ¹ (already formalized in Aleph gauge
+modules) and real ℓ¹ (OPEN FOR FORMALIZATION, external layer; neither
+from primitive difference alone). HELD items resolved where census
+allowed: WD2 owners are fm FiniteDistinction/BehavioralQuotient;
+literal H+3 countdown not found (m−2 WD2 vs m−1 One countdown).
+PrimitiveDifference/parity owner is `1.1.0.0.11.Difference`, not
+`0.0.2.1.0.PrimitiveDifference`; parity is admitted readout.
+`l1Mass`/`closureMass`/`CochainComplex2`/`int_triangle_d1_d0` do not
+exist; mass/closure content is in Obstruction (`triL1`,
+`triResidualMass`); raw exact-cochain mass ≠ quotient residual mass.
+No bare WDP-001/WDP-005…009 IDs; historical IDs are GEN-WDP-01…75
+and WD2-L1/T1…T6, preserved unrenumbered.
 
-Candidate bridges (not approved implementations): MinusOne to witnessed relation and general obstruction with explicit decidability/witness requirements; choice-free quotient-based contextual descent without removing subtype API; explicit algebraic admission boundary for CODA. History realization deferred pending ownership audit.
+Foundational distinctions: host Type is not a physical ambient
+container; control lists are not global time; choice-free ≠ zero-axiom;
+bare obstruction does not determine repair; static refinement, dynamic
+closure, reconstructive Lift are separate; supplied total action ≠
+refusal-preserving partial action; necessity is not inferred from
+compatibility. Host/authority: no checker, no verified status.
 
-## Subsequent rounds
+## Open obligations and deletion gates
 
-02 WDP extraction; 03 DAG 01–02; 04 DAG 03–04; 05 DAG 05–07; 06 AlephExternal; 07 manuscript and claim-ledger consolidation; 08 missing bridges; 09 adversarial verification; 10 integration audit.
+UNREVIEWED, retained: remaining ANA-004-WDP tree (17,685-line
+manuscript, code, ~120 other Lean modules), DAG derivations
+01_pregenesis (334 files), 02_genesis (120), 02_genesis_original_open
+(11), 03_finite_obstruction (263), 04_authorization (15),
+05_mssn_sn (38), 06_wdp (642), 07_l1_emergence (13) — not migrated or
+deleted in this PR; `dag/claim_ledger.md`,
+`dag/lean_receipt_relocations.json`, `dag/FILE_RECEIPTS.tsv` do not
+exist at `dag/` (they live under `dag/derivations/`). Atlas-wide claim
+ledger/map not updated (scoped for #1593 re-run). Real ℓ¹ OPEN FOR
+FORMALIZATION. n−m counting bound paper-level/Open. Z3/patch named
+exactness variants in deleted paper MinusOne were near-duplicates of
+GenerativeReconstruction with small statement losses (IsExactZ3,
+exact⇒closed named forms, omegaExact nonzero conjunct) — recorded
+here, not migrated. Tier0/Tier1 and IrreflHit/Coherent separations
+remain unstated. General PrimitiveProjectionObstruction ↔ KernelO
+bridge absent (Bool bit bridge only). Delete only after verified
+equivalence/subsumption and client migration; unreviewed/uncompiled
+is not false.
 
-## Acceptance and deletion gates
+## Execution receipt (regenerated at delivery head)
 
-Each result needs source revision, original statement, assumptions, canonical declaration, dependency and disposition. Delete redundant copies only after verified equivalence or subsumption and client migration; remove false claims only with retained refutation. Preserve unique open ideas, countermodels and provenance. Unreviewed or uncompiled is not false. Coordinate DAG edits against current main; no destructive edits while ownership unresolved.
-
-Each completed research round must be committed to the same PR, including adjudicated findings when no new Lean is justified. Do not create another PR or merge before review.
-
-## Verification
-
-T1–T3 committed previously; compilation remains unexecuted. Round 01A–B yielded no accepted new Lean. This ledger records decisions and open obligations, not proof receipts. Next action: adjudicate Round 01C, independently inspect relevant declarations, and integrate verified migration or bridge candidates.
-
-
-## Round 01C adjudication
-
-Gemini reports five disconnected import islands: static primitive spine, MinusOne, partial ObservationalAdequacy, total contextual congruence/quotient/search, and paper-local One. Import independence is not mathematical independence. Source-only report; four tails truncated. Retain T1–T3 pending comparison with extractSep; finite_refinement_bound is a different result, not an extractor. Static GenerativeReconstruction remains candidate owner of static refinement; partial ObservationalAdequacy candidate owner of finite horizon. Paper-local WDP and integer CODA modules require full canonical ownership search before migration. No repository-wide absence or equivalence established.
-
-Corrections:
-- M2 inverse of quotient-to-realized-image does NOT imply a section into S. It selects a quotient class, not a representative. A section suffices, but necessity is unsupported. Reject proposed iff and choice-equivalence claim.
-- Dynamic closure refines liftKernel weakly in general; strictness requires a counterexample, not a universal strict inequality.
-- M3 dependent outputs cannot be mapped into a homogeneous list without encoding. Use dependent product of indexed observations (or finite indexed tuple), with exhaustive demand coverage; establish observation equality iff all demands agree. Transport finite bound only after checking actual hypotheses.
-- M1 requires exact hit relation and witness types; decidable equality is sufficient for Boolean verdict construction, not a general impossibility theorem without it.
-- Source-only proofs remain kernel-unverified; Init-only imports do not establish empty axiom footprint.
-- No deletion or new Lean authorized by this report. Four incomplete tails: paper-local 0.0.MinusOne, 4.0.ConstructiveSynthesis, 1.5.FaithfulNormalization, canonical 0.0.0.0.8.GenerativeReconstruction. Read in chunks; enumerate exact declaration names and compare canonical owners. Then proceed to WDP extraction, preserving unresolved claims. Do not restart broad foundational audit.
-
-## Rounds 02B–02D and WitnessedDifference reconciliation (2026-12-24)
-
-- WITHDRAWN: parallel fiber-descent implementation; canonical owner `Aleph.Discovery.FiberDescent` in `0.2.3.1.3.FiberDescent.lean`. Preserve the distinction between total decoding (requires an extension condition) and realized quotient decoding.
-- WITHDRAWN: parallel IntCochain2 interface. Retain existing generic cochain and retraction declarations until ownership is verified.
-- CONDITIONAL: discrete l1 characterization with disjoint additivity, basis symmetry, basis homogeneity and basis unit; real l1 characterization additionally uses subadditivity, dyadic scaling and local upper boundedness. Neither follows from primitive difference alone. No compiled receipt.
-- HELD: WD2 capacity and horizon results pending comparison with existing pigeonhole and finite refinement results.
-- HELD: Gemini's 16/24 declaration elimination proposal. Actual primitive owner differs from proposed structure; FiberDescent namespace is Aleph.Discovery.FiberDescent. Do not delete declarations before checking callers and preserving signatures.
-- Branch reconciliation blocker: main at 2fea28bcf7033ee8da070fc86c1314f3aad1f132; PR head 9dab3a2836a6b8fcf10124d7470ce000cf66fab5; 11 ahead, 13 behind. New atlas path absent on PR branch. No source deletions or build verification in this receipt.
+- Final head: see PR #1584 (this file's commit is the last content
+  commit; receipt counts below are vs main `912860b38` before it).
+- Reconciliation: merge `1876680d2`, 0 behind main at merge; TFQM
+  relocated, ledger preserved, obsolete atlas paths not resurrected.
+- Commits created on branch after `84948758`: 20 (incl. merge).
+- Files vs main: 28 changed before this ledger rewrite,
+  +1,389 / −3,642 lines.
+- Deleted (10): One/0.0.MinusOne (1,046), One/8.0.WitnessedDifference
+  (271), WDP Core (160), Difference (55), Descent (200), Obstruction
+  (482), Observer (157), Measurement (108), FiniteDistinction (764),
+  BehavioralQuotient (358).
+- Duplicate declarations eliminated: WDP six-module census 96 exact +
+  5 equivalent; 8.0 24; paper MinusOne 47 common + duplicate groups;
+  WD2 modules verbatim/superset in fm.
+- Unique migrated: MinusOne scope/bipartite/missing-image/magmoidal/
+  Ker-Im/coupled → `Aleph.MinusOne`; Descent/retraction →
+  `Aleph.Discovery.FiberDescent`; kernelO bridge → `Aleph.Obstruction`.
+- Claim/DAG IDs relocated: TFQM-87 added; GEN-WDP/WD2 correspondence
+  recorded in ANA-000 ledger; no IDs renumbered; DAG derivations
+  untouched (outstanding above).
+- Compilation/axioms: as in Scope section; inventory generated
+  locally (45,251 declarations across fm/lean/Aleph, ANA-000 lean4,
+  ANA-004 lean4).
