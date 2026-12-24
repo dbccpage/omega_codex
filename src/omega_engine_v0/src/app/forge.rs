@@ -1,13 +1,24 @@
 //! Stage 3: The Forge (`begemot` -> `koroviev` -> `woland`) with host interposition.
 //!
-//! 1. Begemot (Constructor seat, zero antibody definitions) proposes candidate.
-//! 2. Host checker verifies any bound `VerificationRequest`.
-//! 3. >= 2 blind Koroviev seats critique with <= `max_opposer_antibodies` full
-//!    definitions; host replays witnesses into the 5 `RejectionClass`es.
-//! 4. Woland computes real `Option<Phi>` via `crate::signed` when a `SignedGraph`
-//!    is present (otherwise `None`, never faking zero) and optional advisory
-//!    `DISPOSITION` (recorded, never overrides host).
+//! 1. Begemot (Constructor seat, no literal antibody definitions) proposes
+//!    a candidate.
+//! 2. Host checker verifies a `VerificationRequest` only as candidate
+//!    evidence when the claim is bound to that candidate (R01 chain of
+//!    custody: admitted demand -> candidate -> candidate claim -> witness ->
+//!    request -> result). An independently supplied true statement that the
+//!    candidate does not state is recorded but cannot authorize acceptance
+//!    or consolidation of the candidate.
+//! 3. >= 2 blind Koroviev seats critique; opposition agreement is advisory
+//!    only and establishes no independence (R06). Host replays witnesses
+//!    into the 5 `RejectionClass`es; only a valid counter-witness obstructs.
+//! 4. Woland computes real `Option<Phi>` via `crate::signed` when a
+//!    `SignedGraph` is present and optional advisory `DISPOSITION`
+//!    (recorded, never overrides host).
+//!
+//! Execution seats are checked against the admitted roster preset (R05)
+//! and the supplied state against the admitted state identity (R03).
 
+use std::collections::BTreeSet;
 use std::fmt;
 
 use crate::app::entryway::EntrywayHandoff;
@@ -19,8 +30,8 @@ use crate::domain::gate::HarnessVerdict;
 use crate::domain::opposition::{
     adjudicate, blind_view, Adjudication, OppositionRefusal, WitnessKind,
 };
-use crate::domain::state::RoundState;
-use crate::domain::verification::{VerificationRequest, VerificationResult};
+use crate::domain::state::{state_identity, RoundState};
+use crate::domain::verification::{norm_stmt, VerificationRequest, VerificationResult};
 use crate::{identify, stacked_cycle_repair, Phi, Refuse, SignedGraph, StackedRepair};
 
 pub const FORGE_ORDER: [&str; 3] = ["begemot", "koroviev", "woland"];
@@ -49,12 +60,35 @@ impl Default for ForgeConfig {
     }
 }
 
+/// Whether a verification result is bound to this candidate (R01).
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum CandidateCustody {
+    /// No verification request was supplied.
+    NoVerification,
+    /// Claim statement (or `claim_id=<id>` marker for non-statement claims)
+    /// appears in the candidate text, result binds its request, and the
+    /// candidate/envelope hashes are recorded for Stage 4 recheck.
+    BoundToCandidate,
+    /// Verification ran (or was supplied) but the candidate does not state
+    /// the claim: the result is evidence about that statement only, never
+    /// about this candidate, and cannot authorize acceptance/consolidation.
+    UnboundClaim,
+}
+
 #[derive(Clone, Debug)]
 pub struct ForgeOutcome {
     pub begemot_reply: ModelReply,
     pub begemot_attempts: u32,
     pub verification: Option<VerificationResult>,
+    pub custody: CandidateCustody,
+    /// SHA-256 of the exact candidate text the custody binding covers.
+    pub candidate_sha256: String,
+    /// Envelope fingerprint of the admitted demand this candidate answers.
+    pub envelope_sha256: String,
     pub opposer_replies: Vec<ModelReply>,
+    /// Distinct opposer model ids actually called (R06): two calls to one
+    /// model are one source, however many responses agree.
+    pub distinct_opposer_models: usize,
     pub adjudication: Adjudication,
     pub woland_phi: Option<Phi>,
     pub woland_h1_dimension: Option<usize>,
@@ -70,6 +104,8 @@ pub enum ForgeRefusal {
     AntibodyLeak(String),
     TooFewOpposers(usize),
     UnboundVerificationResult,
+    StateSubstituted,
+    SeatNotAdmitted { seat: String, model_id: String },
     Call(CallError),
     Opposition(OppositionRefusal),
 }
@@ -77,6 +113,37 @@ pub enum ForgeRefusal {
 impl fmt::Display for ForgeRefusal {
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
         write!(f, "{self:?}")
+    }
+}
+
+/// Candidate-claim binding (R01): a statement claim binds iff its
+/// whitespace-normalized statement appears in the whitespace-normalized
+/// candidate text. A non-statement claim binds iff the candidate carries
+/// the explicit `claim_id=<id>` marker. Empty candidates bind nothing.
+fn claim_binds_candidate(req: &VerificationRequest, candidate_text: &str) -> bool {
+    if candidate_text.trim().is_empty() {
+        return false;
+    }
+    match req.claim.statement_text() {
+        Some(statement) => {
+            let stmt = norm_stmt(statement);
+            !stmt.is_empty() && norm_stmt(candidate_text).contains(&stmt)
+        }
+        None => candidate_text.contains(&format!("claim_id={}", req.claim_id)),
+    }
+}
+
+fn check_seat_admitted(
+    handoff: &EntrywayHandoff,
+    role: &str,
+    seat: &Seat,
+) -> Result<(), ForgeRefusal> {
+    match handoff.slip().admitted_seats().get(role) {
+        Some(model_key) if model_key == &seat.model_id => Ok(()),
+        _ => Err(ForgeRefusal::SeatNotAdmitted {
+            seat: seat.name.clone(),
+            model_id: seat.model_id.clone(),
+        }),
     }
 }
 
@@ -103,9 +170,26 @@ where
     if seats.opposers.len() < 2 {
         return Err(ForgeRefusal::TooFewOpposers(seats.opposers.len()));
     }
-    // Defense-in-depth anti-leak check before Begemot call.
+    // R03: state supplied to Stage 3 must be the admitted state.
+    match state_identity(state) {
+        Ok(id) if id == handoff.slip().state_identity() => {}
+        _ => return Err(ForgeRefusal::StateSubstituted),
+    }
+    // R05: execution seats must conform to the admitted roster preset.
+    check_seat_admitted(handoff, "constructor", &seats.constructor)?;
+    for opp in &seats.opposers {
+        check_seat_admitted(handoff, "opposer", opp)?;
+    }
+    if let Some(adj) = &seats.adjudicator {
+        check_seat_admitted(handoff, "adjudicator", adj)?;
+    }
+    // Defense-in-depth literal anti-leak check before Begemot call (R07:
+    // substring absence only, not semantic information-flow proof).
     for ab in &state.antibodies {
-        if !ab.definition.is_empty() && handoff.constructor_prompt.contains(ab.definition.as_str())
+        if !ab.definition.is_empty()
+            && handoff
+                .constructor_prompt()
+                .contains(ab.definition.as_str())
         {
             return Err(ForgeRefusal::AntibodyLeak(ab.id.clone()));
         }
@@ -115,37 +199,47 @@ where
     let (begemot_reply, begemot_attempts) = call_with_retry(
         model,
         &seats.constructor,
-        &handoff.constructor_prompt,
+        handoff.constructor_prompt(),
         config.retry_limit,
         accountant,
         config.call_cost_units,
     )
     .map_err(ForgeRefusal::Call)?;
+    let candidate_sha256 = crate::sha256_hex(begemot_reply.text.as_bytes());
 
-    // 2. Host bound verification
-    let verification = if let Some(req) = verification_request {
+    // 2. Host verification, bound to this candidate or downgraded (R01).
+    let (verification, custody) = if let Some(req) = verification_request {
         let res = checker.check_request(req);
         if !res.binds(req) {
             return Err(ForgeRefusal::UnboundVerificationResult);
         }
-        Some(res)
+        let custody = if claim_binds_candidate(req, &begemot_reply.text) {
+            CandidateCustody::BoundToCandidate
+        } else {
+            CandidateCustody::UnboundClaim
+        };
+        (Some(res), custody)
     } else {
-        None
+        (None, CandidateCustody::NoVerification)
     };
 
-    let harness_verdict = match &verification {
-        Some(res) if res.synthetic => HarnessVerdict::Inconclusive,
-        Some(res) => res.verdict,
-        None => HarnessVerdict::None,
+    // Only a candidate-bound, non-synthetic checker verdict may act as the
+    // harness verdict for this candidate. Unbound or synthetic-asserted
+    // results are inconclusive as candidate evidence (R01, R04).
+    let harness_verdict = match (&verification, custody) {
+        (Some(res), CandidateCustody::BoundToCandidate) if !res.synthetic => res.verdict,
+        (Some(_), _) => HarnessVerdict::Inconclusive,
+        (None, _) => HarnessVerdict::None,
     };
     let harness_summary = match &verification {
         Some(res) => format!(
-            "checker={}@{} verdict={:?} outcome={:?} synthetic={} detail={}",
+            "checker={}@{} verdict={:?} outcome={:?} synthetic={} custody={:?} detail={}",
             res.checker_name,
             res.checker_version,
             res.verdict,
-            res.status.outcome,
+            res.status.reported_outcome(),
             res.synthetic,
+            custody,
             res.detail
         ),
         None => "no host verification request".to_string(),
@@ -181,6 +275,12 @@ where
         .map_err(ForgeRefusal::Call)?;
         opposer_replies.push(reply);
     }
+    let distinct_opposer_models = seats
+        .opposers
+        .iter()
+        .map(|s| s.model_id.as_str())
+        .collect::<BTreeSet<_>>()
+        .len();
 
     // 4. Woland: real SignedGraph Phi measurement (if supplied) + optional advisory model seat
     let (woland_phi, woland_h1_dimension, woland_repair) = match signed_graph {
@@ -237,7 +337,11 @@ where
         begemot_reply,
         begemot_attempts,
         verification,
+        custody,
+        candidate_sha256,
+        envelope_sha256: handoff.slip().envelope_sha256().to_string(),
         opposer_replies,
+        distinct_opposer_models,
         adjudication,
         woland_phi,
         woland_h1_dimension,

@@ -4,6 +4,15 @@
 //! plus a direct bridge to `crate::signed` GF(2) stacked cycle repair.
 //! Exact integer/rational arithmetic only (zero floats). AuthorityEffect is None.
 //!
+//! Verification is not discovery (R13): a checker result establishes only
+//! what that checker evaluated, in its stated semantics. It establishes no
+//! novelty, completeness, or theorem outside the supported language, and
+//! research status is never promoted by a checker result. Bounded i128
+//! arithmetic (R11): overflow is computation unsupported, never a
+//! refutation or counterexample. Polynomial semantics (R12) are total on
+//! Q^n; rational functions such as `x/x` are unsupported, never silently
+//! normalized across a definedness boundary.
+//!
 //! Rational ownership fence: the canonical exact rational in the estate is
 //! `Rational = BigRational` in `src/math/number_theory/rational.rs`
 //! (the `code/rust/math/number_theory/rational.rs` copy is longer and not yet
@@ -1026,6 +1035,14 @@ impl HostChecker for RationalIdentityChecker {
                 "polynomial normal forms differ: identity refuted as stated; no assignment witness claimed",
                 Outcome::IdentityRefuted,
             ),
+            Err(ExprError::Overflow) => build_result(
+                self,
+                req,
+                HarnessVerdict::Inconclusive,
+                None,
+                "bounded i128 rational overflow: computation unsupported, not a refutation (R11)",
+                Outcome::Unsupported,
+            ),
             Err(ExprError::NonConstDivisor) => build_result(
                 self,
                 req,
@@ -1167,12 +1184,20 @@ impl HostChecker for RationalClaimChecker {
                 "exact rational evaluation false at witness bindings in Q^n",
                 Outcome::CounterexampleChecked,
             ),
+            Err(ExprError::Overflow) => build_result(
+                self,
+                req,
+                HarnessVerdict::Inconclusive,
+                None,
+                "bounded i128 rational overflow: computation unsupported, not a counterexample (R11)",
+                Outcome::Unsupported,
+            ),
             Err(ExprError::DivZero) => build_result(
                 self,
                 req,
                 HarnessVerdict::Inconclusive,
                 None,
-                "undefined at witness bindings (division by zero)",
+                "undefined at witness bindings (division by zero); definedness preserved (R12)",
                 Outcome::Unsupported,
             ),
             Err(err) => build_result(
@@ -1292,9 +1317,9 @@ impl HostChecker for AlgebraicChecker {
                         self,
                         req,
                         HarnessVerdict::Inconclusive,
-                        Some(RejectionClass::MalformedWitness),
-                        "overflow in algebraic evaluation",
-                        Outcome::Inconclusive,
+                        None,
+                        "bounded rational overflow in algebraic evaluation: unsupported, not a refutation (R11)",
+                        Outcome::Unsupported,
                     );
                 }
             }
@@ -1476,9 +1501,9 @@ mod tests {
                 }),
             ));
             assert_eq!(r.verdict, HarnessVerdict::Inconclusive);
-            assert_eq!(r.status.outcome, Outcome::Unsupported);
+            assert_eq!(r.status.reported_outcome(), Outcome::Unsupported);
             assert_eq!(
-                r.status.mathematical_status,
+                r.status.mathematical_status(),
                 MathematicalStatus::NotEstablished
             );
         }
@@ -1494,8 +1519,8 @@ mod tests {
             }),
         ));
         assert_eq!(r.verdict, HarnessVerdict::Pass);
-        assert_eq!(r.status.outcome, Outcome::IdentityProved);
-        assert_eq!(r.status.mathematical_status, MathematicalStatus::Proved);
+        assert_eq!(r.status.reported_outcome(), Outcome::IdentityProved);
+        assert_eq!(r.status.mathematical_status(), MathematicalStatus::Proved);
 
         // R03: false identity is IDENTITY_REFUTED with no assignment witness claimed
         let bad_stmt = "(x+1)**2 == x**2 + 1";
@@ -1509,7 +1534,7 @@ mod tests {
             }),
         ));
         assert_eq!(r.verdict, HarnessVerdict::Fail);
-        assert_eq!(r.status.outcome, Outcome::IdentityRefuted);
+        assert_eq!(r.status.reported_outcome(), Outcome::IdentityRefuted);
         assert_eq!(r.rejection_class, None);
     }
 
@@ -1528,7 +1553,7 @@ mod tests {
                 bindings: bindings(2),
             }),
         ));
-        assert_eq!(ce.status.outcome, Outcome::CounterexampleChecked);
+        assert_eq!(ce.status.reported_outcome(), Outcome::CounterexampleChecked);
         assert_eq!(
             ce.rejection_class,
             Some(RejectionClass::ValidCounterexample)
@@ -1545,7 +1570,7 @@ mod tests {
                 bindings: bindings(1),
             }),
         ));
-        assert_eq!(inst.status.outcome, Outcome::InstanceChecked);
+        assert_eq!(inst.status.reported_outcome(), Outcome::InstanceChecked);
 
         let univ = c.check(&c.request(
             "C",
@@ -1559,7 +1584,7 @@ mod tests {
             }),
         ));
         assert_eq!(univ.verdict, HarnessVerdict::Inconclusive);
-        assert_eq!(univ.status.outcome, Outcome::Unsupported);
+        assert_eq!(univ.status.reported_outcome(), Outcome::Unsupported);
 
         let dz = c.check(&c.request(
             "C",
@@ -1573,7 +1598,68 @@ mod tests {
             }),
         ));
         assert_eq!(dz.verdict, HarnessVerdict::Inconclusive);
-        assert_eq!(dz.status.outcome, Outcome::Unsupported);
+        assert_eq!(dz.status.reported_outcome(), Outcome::Unsupported);
+    }
+
+    #[test]
+    fn overflow_is_unsupported_not_refutation_and_definedness_preserved() {
+        // T11/R11: bounded i128 overflow is not a counterexample.
+        let c = RationalIdentityChecker;
+        let huge = "170141183460469231731687303715884105727";
+        let stmt = format!("({huge}*x)**2 == x");
+        let r = c.check(&c.request(
+            "C",
+            Claim::RationalIdentity {
+                statement: stmt.clone(),
+            },
+            Some(Witness::RationalIdentity { statement: stmt }),
+        ));
+        assert_eq!(r.verdict, HarnessVerdict::Inconclusive);
+        assert_eq!(r.status.reported_outcome(), Outcome::Unsupported);
+        assert_eq!(r.rejection_class, None);
+
+        // T12/R12: 0*(1/x) does not erase the definedness condition.
+        for stmt in ["0*(1/x) == 0", "x/x == 1"] {
+            let r = c.check(&c.request(
+                "C",
+                Claim::RationalIdentity {
+                    statement: stmt.into(),
+                },
+                Some(Witness::RationalIdentity {
+                    statement: stmt.into(),
+                }),
+            ));
+            assert_eq!(r.verdict, HarnessVerdict::Inconclusive, "{stmt}");
+            assert_eq!(r.status.reported_outcome(), Outcome::Unsupported);
+        }
+    }
+
+    #[test]
+    fn same_claim_id_different_statement_does_not_bind() {
+        // T13/T14: identifier equality is not statement equality.
+        let c = RationalIdentityChecker;
+        let req_a = c.request(
+            "C1",
+            Claim::RationalIdentity {
+                statement: "x + 1 == x + 1".into(),
+            },
+            Some(Witness::RationalIdentity {
+                statement: "x + 1 == x + 1".into(),
+            }),
+        );
+        let req_b = c.request(
+            "C1",
+            Claim::RationalIdentity {
+                statement: "x + 2 == x + 2".into(),
+            },
+            Some(Witness::RationalIdentity {
+                statement: "x + 2 == x + 2".into(),
+            }),
+        );
+        assert_ne!(req_a.request_id(), req_b.request_id());
+        let res_a = c.check(&req_a);
+        assert!(res_a.binds(&req_a));
+        assert!(!res_a.binds(&req_b));
     }
 
     #[test]

@@ -299,6 +299,11 @@ pub struct OpposerAudit {
 
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Adjudication {
+    /// Number of opposition responses received. Responses are advisory
+    /// only (R06): agreement among them is not mathematical evidence and
+    /// no independence claim is made, however many responses agree. Only a
+    /// host-replayed valid counter-witness sets `effective_reject`.
+    pub opposition_calls: usize,
     pub opposers: Vec<OpposerAudit>,
     pub effective_reject: bool,
     pub rejection_classes: Vec<Option<RejectionClass>>,
@@ -363,7 +368,6 @@ where
         effective_reject,
         budget_exhausted: false,
         stalled: false,
-        diagnostic: false,
     });
     let woland_disposition = match woland_text {
         Some(w) => Some(parse_disposition(w)?),
@@ -373,6 +377,7 @@ where
     let rejection_classes = opposers.iter().map(|o| o.rejection_class).collect();
 
     Ok(Adjudication {
+        opposition_calls: opposer_texts.len(),
         opposers,
         effective_reject,
         rejection_classes,

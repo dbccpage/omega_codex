@@ -1,7 +1,10 @@
 //! Round state, canonical order-independent identity, consolidation custody,
 //! portfolio/mutagen validation, and 2-round sanctuary.
 //!
-//! Ported from `experiments/nvidia/omega_engine/{state.py, archive.py, consolidator.py}`.
+//! Ported from `experiments/nvidia/omega_engine/{state.py, archive.py, consolidator.py}`;
+//! the Python modules remain the owners for the Python shell during
+//! migration, this module for `_v0` consumers. Retirement of the
+//! duplicate is owed when the shell thins; no single-owner claim is made.
 //! AuthorityEffect is always None.
 
 use std::collections::{BTreeMap, BTreeSet};
@@ -143,6 +146,9 @@ pub enum DomainRefusal {
     SanctuaryRedefined(String),
     VerifiedRecordDiscarded(String),
     DeadEndDiscarded(String),
+    DeadEndRedefined(String),
+    NonCanonicalId(String),
+    UnknownSanctuaryId(String),
     BudgetNotMonotone,
 }
 
@@ -169,6 +175,9 @@ impl DomainRefusal {
             DomainRefusal::SanctuaryRedefined(_) => "SANCTUARY_REDEFINED",
             DomainRefusal::VerifiedRecordDiscarded(_) => "VERIFIED_RECORD_DISCARDED",
             DomainRefusal::DeadEndDiscarded(_) => "DEAD_END_DISCARDED",
+            DomainRefusal::DeadEndRedefined(_) => "DEAD_END_REDEFINED",
+            DomainRefusal::NonCanonicalId(_) => "NON_CANONICAL_ID",
+            DomainRefusal::UnknownSanctuaryId(_) => "UNKNOWN_SANCTUARY_ID",
             DomainRefusal::BudgetNotMonotone => "BUDGET_NOT_MONOTONE",
         }
     }
@@ -193,6 +202,16 @@ fn check_str(value: &str, field: &'static str, nonempty: bool) -> Result<(), Dom
 fn check_len(len: usize, field: &'static str) -> Result<(), DomainRefusal> {
     if len > MAX_ITEMS {
         return Err(DomainRefusal::InputTooLarge(field));
+    }
+    Ok(())
+}
+
+/// IDs must be canonical: nonempty and without surrounding whitespace,
+/// so whitespace variants cannot alias as distinct records.
+fn check_id(value: &str, field: &'static str) -> Result<(), DomainRefusal> {
+    check_str(value, field, true)?;
+    if value.trim() != value {
+        return Err(DomainRefusal::NonCanonicalId(value.to_string()));
     }
     Ok(())
 }
@@ -250,7 +269,7 @@ pub fn validate_portfolio(
         let Some(op_id) = value else {
             continue;
         };
-        check_str(op_id, slot, true)?;
+        check_id(op_id, slot)?;
         if !operon_ids.contains(op_id) {
             return Err(DomainRefusal::PortfolioUnknownOperon(format!(
                 "{slot} -> {op_id}"
@@ -285,7 +304,7 @@ pub fn validate_state(state: &RoundState) -> Result<(), DomainRefusal> {
     let mut all_ids = BTreeSet::new();
     let mut defined_ab = BTreeSet::new();
     for ab in &state.antibodies {
-        check_str(&ab.id, "antibody.id", true)?;
+        check_id(&ab.id, "antibody.id")?;
         check_str(&ab.definition, "antibody.definition", true)?;
         if is_bare_ab_id(&ab.definition) {
             return Err(DomainRefusal::BareAntibodyDefinition(ab.id.clone()));
@@ -297,7 +316,7 @@ pub fn validate_state(state: &RoundState) -> Result<(), DomainRefusal> {
 
     let mut operon_ids = BTreeSet::new();
     for op in &state.operons {
-        check_str(&op.id, "operon.id", true)?;
+        check_id(&op.id, "operon.id")?;
         check_str(&op.text, "operon.text", true)?;
         check_str(&op.source, "operon.source", false)?;
         if !operon_ids.insert(op.id.as_str()) || !all_ids.insert(op.id.as_str()) {
@@ -306,11 +325,26 @@ pub fn validate_state(state: &RoundState) -> Result<(), DomainRefusal> {
     }
 
     for de in &state.dead_ends {
-        check_str(&de.id, "dead_end.id", true)?;
+        check_id(&de.id, "dead_end.id")?;
         check_str(&de.text, "dead_end.text", true)?;
         check_str(&de.reason, "dead_end.reason", false)?;
         if !all_ids.insert(de.id.as_str()) {
             return Err(DomainRefusal::DuplicateId(de.id.clone()));
+        }
+    }
+
+    // Duplicate normalized texts are refused within a single state too,
+    // not only across a consolidation transition.
+    let mut seen_op_norm = BTreeSet::new();
+    for op in &state.operons {
+        if !seen_op_norm.insert(normalize_text(&op.text)) {
+            return Err(DomainRefusal::DuplicateOperon(op.id.clone()));
+        }
+    }
+    let mut seen_dead_norm = BTreeSet::new();
+    for de in &state.dead_ends {
+        if !seen_dead_norm.insert(normalize_text(&de.text)) {
+            return Err(DomainRefusal::DuplicateDeadEnd(de.id.clone()));
         }
     }
 
@@ -325,7 +359,7 @@ pub fn validate_state(state: &RoundState) -> Result<(), DomainRefusal> {
     validate_mutagens(&state.mutagens)?;
 
     for entry in &state.sanctuary {
-        check_str(&entry.idea_id, "sanctuary.idea_id", true)?;
+        check_id(&entry.idea_id, "sanctuary.idea_id")?;
         check_str(&entry.text, "sanctuary.text", false)?;
         if entry.entered_round > state.round_id {
             return Err(DomainRefusal::SanctuaryRound(format!(
@@ -339,11 +373,11 @@ pub fn validate_state(state: &RoundState) -> Result<(), DomainRefusal> {
     }
 
     for (stage, ids) in &state.stage_antibodies {
-        check_str(stage, "stage_antibodies.stage", true)?;
+        check_id(stage, "stage_antibodies.stage")?;
         check_len(ids.len(), "stage_antibodies.ids")?;
         let mut seen_stage = BTreeSet::new();
         for id in ids {
-            check_str(id, "stage_antibodies.id", true)?;
+            check_id(id, "stage_antibodies.id")?;
             if !seen_stage.insert(id.as_str()) {
                 return Err(DomainRefusal::DuplicateId(format!("{stage}:{id}")));
             }
@@ -391,6 +425,10 @@ fn push_len_str(buf: &mut Vec<u8>, s: &str) {
 pub fn state_identity(state: &RoundState) -> Result<String, DomainRefusal> {
     validate_state(state)?;
     let mut buf = Vec::new();
+    // Domain separation: this digest names a RoundState encoding, not
+    // any other SHA-256 input in the crate. The hash is an identity
+    // index, not a proof of the state's contents.
+    buf.extend_from_slice(b"omega_engine_v0/round_state/v1\0");
     buf.extend_from_slice(&state.round_id.to_be_bytes());
     push_len_str(&mut buf, &state.prompt);
 
@@ -548,14 +586,14 @@ pub fn validate_consolidation(
         }
     }
 
-    let prev_op_text: BTreeMap<&str, &str> = previous
+    let prev_op: BTreeMap<&str, (&str, &str)> = previous
         .operons
         .iter()
-        .map(|o| (o.id.as_str(), o.text.as_str()))
+        .map(|o| (o.id.as_str(), (o.text.as_str(), o.source.as_str())))
         .collect();
     for o in &next.operons {
-        if let Some(&old_text) = prev_op_text.get(o.id.as_str()) {
-            if old_text != o.text {
+        if let Some(&(old_text, old_source)) = prev_op.get(o.id.as_str()) {
+            if old_text != o.text || old_source != o.source {
                 return Err(DomainRefusal::OperonRedefined(o.id.clone()));
             }
         }
@@ -575,26 +613,30 @@ pub fn validate_consolidation(
         }
     }
 
-    let next_dead_map: BTreeMap<&str, &str> = next
+    let next_dead_map: BTreeMap<&str, (&str, &str)> = next
         .dead_ends
         .iter()
-        .map(|d| (d.id.as_str(), d.text.as_str()))
+        .map(|d| (d.id.as_str(), (d.text.as_str(), d.reason.as_str())))
         .collect();
     for d in &previous.dead_ends {
-        if next_dead_map.get(d.id.as_str()).copied() != Some(d.text.as_str()) {
-            return Err(DomainRefusal::DeadEndDiscarded(d.id.clone()));
+        match next_dead_map.get(d.id.as_str()) {
+            None => return Err(DomainRefusal::DeadEndDiscarded(d.id.clone())),
+            Some(&(text, reason)) if text != d.text || reason != d.reason => {
+                return Err(DomainRefusal::DeadEndRedefined(d.id.clone()));
+            }
+            Some(_) => {}
         }
     }
 
-    let next_sanc: BTreeMap<&str, u64> = next
+    let next_sanc: BTreeMap<&str, (u64, &str)> = next
         .sanctuary
         .iter()
-        .map(|s| (s.idea_id.as_str(), s.entered_round))
+        .map(|s| (s.idea_id.as_str(), (s.entered_round, s.text.as_str())))
         .collect();
     for s in &previous.sanctuary {
         match next_sanc.get(s.idea_id.as_str()) {
             None => return Err(DomainRefusal::VerifiedRecordDiscarded(s.idea_id.clone())),
-            Some(&entered) if entered != s.entered_round => {
+            Some(&(entered, text)) if entered != s.entered_round || text != s.text => {
                 return Err(DomainRefusal::SanctuaryRedefined(s.idea_id.clone()));
             }
             Some(_) => {}
@@ -659,10 +701,12 @@ pub fn apply_antibodies(
     failing_ids: &BTreeSet<&str>,
     current_round: u64,
 ) -> Result<Vec<SanctuaryVerdict>, DomainRefusal> {
+    check_len(ideas.len(), "sanctuary")?;
     let mut seen = BTreeSet::new();
     let mut out = Vec::with_capacity(ideas.len());
     for idea in ideas {
-        check_str(&idea.idea_id, "sanctuary.idea_id", true)?;
+        check_id(&idea.idea_id, "sanctuary.idea_id")?;
+        check_str(&idea.text, "sanctuary.text", false)?;
         if !seen.insert(idea.idea_id.as_str()) {
             return Err(DomainRefusal::DuplicateId(idea.idea_id.clone()));
         }
@@ -682,5 +726,149 @@ pub fn apply_antibodies(
             authority_effect: None,
         });
     }
+    // A failing ID that names no idea is a caller error (e.g. a typo);
+    // silently ignoring it would judge the intended idea as kept.
+    for id in failing_ids {
+        if !seen.contains(id) {
+            return Err(DomainRefusal::UnknownSanctuaryId((*id).to_string()));
+        }
+    }
     Ok(out)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn base_state() -> RoundState {
+        RoundState {
+            round_id: 1,
+            prompt: "p".into(),
+            operons: vec![Operon {
+                id: "OP1".into(),
+                text: "t".into(),
+                source: "orig".into(),
+            }],
+            dead_ends: vec![DeadEnd {
+                id: "DE1".into(),
+                text: "d".into(),
+                reason: "orig".into(),
+            }],
+            antibodies: vec![],
+            portfolio: Portfolio::default(),
+            budget: Budget {
+                max_calls: 10,
+                max_cost_units: 0,
+                spent_calls: 0,
+                spent_cost_units: 0,
+            },
+            mutagens: vec![],
+            sanctuary: vec![SanctuaryEntry {
+                idea_id: "S1".into(),
+                entered_round: 1,
+                text: "orig".into(),
+            }],
+            stage_antibodies: BTreeMap::new(),
+        }
+    }
+
+    #[test]
+    fn custody_refuses_silent_redefinition_of_any_record_field() {
+        let base = base_state();
+        let mut next = base.clone();
+        next.round_id = 2;
+        assert!(validate_consolidation(&base, &next, 5).is_ok());
+
+        let mut m = next.clone();
+        m.operons[0].source = "rewritten".into();
+        assert_eq!(
+            validate_consolidation(&base, &m, 5).unwrap_err().code(),
+            "OPERON_REDEFINED"
+        );
+        let mut m = next.clone();
+        m.dead_ends[0].reason = "rewritten".into();
+        assert_eq!(
+            validate_consolidation(&base, &m, 5).unwrap_err().code(),
+            "DEAD_END_REDEFINED"
+        );
+        let mut m = next.clone();
+        m.sanctuary[0].text = "rewritten".into();
+        assert_eq!(
+            validate_consolidation(&base, &m, 5).unwrap_err().code(),
+            "SANCTUARY_REDEFINED"
+        );
+    }
+
+    #[test]
+    fn whitespace_variant_ids_and_duplicate_normalized_texts_refused() {
+        let mut s = base_state();
+        s.operons[0].id = " OP1".into();
+        assert_eq!(validate_state(&s).unwrap_err().code(), "NON_CANONICAL_ID");
+
+        let mut s = base_state();
+        s.operons.push(Operon {
+            id: "OP2".into(),
+            text: "  T ".into(),
+            source: "x".into(),
+        });
+        assert_eq!(validate_state(&s).unwrap_err().code(), "DUPLICATE_OPERON");
+
+        let mut s = base_state();
+        s.dead_ends.push(DeadEnd {
+            id: "DE2".into(),
+            text: "D".into(),
+            reason: "x".into(),
+        });
+        assert_eq!(validate_state(&s).unwrap_err().code(), "DUPLICATE_DEAD_END");
+    }
+
+    #[test]
+    fn identity_is_order_independent_and_field_sensitive() {
+        let mut a = base_state();
+        a.operons.push(Operon {
+            id: "OP2".into(),
+            text: "u".into(),
+            source: "s".into(),
+        });
+        let mut b = a.clone();
+        b.operons.reverse();
+        assert_eq!(state_identity(&a).unwrap(), state_identity(&b).unwrap());
+        // Length-prefixed encoding: shifting a field boundary changes
+        // the identity (no concatenation ambiguity).
+        let mut c = a.clone();
+        c.operons[0].text = "tu".into();
+        c.operons[1].text = "".into();
+        assert!(
+            validate_state(&c).is_err()
+                || state_identity(&c).unwrap() != state_identity(&a).unwrap()
+        );
+        let mut d = a.clone();
+        d.prompt = "p2".into();
+        assert_ne!(state_identity(&a).unwrap(), state_identity(&d).unwrap());
+    }
+
+    #[test]
+    fn unknown_failing_sanctuary_id_is_refused_not_ignored() {
+        let ideas = vec![SanctuaryEntry {
+            idea_id: "seed".into(),
+            entered_round: 1,
+            text: "x".into(),
+        }];
+        let failing: BTreeSet<&str> = ["seede"].into_iter().collect();
+        assert_eq!(
+            apply_antibodies(&ideas, &failing, 3).unwrap_err().code(),
+            "UNKNOWN_SANCTUARY_ID"
+        );
+    }
+
+    #[test]
+    fn ab_ref_scanner_word_boundaries() {
+        assert_eq!(find_ab_refs("see AB001 and AB010."), vec!["AB001", "AB010"]);
+        assert!(find_ab_refs("XAB001").is_empty());
+        assert!(find_ab_refs("AB001x").is_empty());
+        assert!(find_ab_refs("_AB001").is_empty());
+        assert!(find_ab_refs("AB").is_empty());
+        assert!(is_bare_ab_id(" AB12 "));
+        assert!(!is_bare_ab_id("AB12x"));
+    }
 }

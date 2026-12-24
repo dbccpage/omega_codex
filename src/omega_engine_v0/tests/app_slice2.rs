@@ -86,6 +86,16 @@ fn test_roster() -> Roster {
             availability: Availability::Available,
         },
         RosterEntry {
+            id: "woland-short".into(),
+            provider: "nvidia".into(),
+            cost_class: CostClass::Free,
+            family: "nvidia".into(),
+            max_output_tokens: None,
+            short_seats_only: true,
+            cost_units: 0,
+            availability: Availability::Available,
+        },
+        RosterEntry {
             id: "cons-m".into(),
             provider: "gemini".into(),
             cost_class: CostClass::Free,
@@ -100,6 +110,7 @@ fn test_roster() -> Roster {
     p.insert("constructor".into(), "nvidia:ctor-m".into());
     p.insert("opposer".into(), "openrouter:opp-m".into());
     p.insert("consolidator".into(), "gemini:cons-m".into());
+    p.insert("adjudicator".into(), "nvidia:woland-short".into());
     let mut presets = BTreeMap::new();
     presets.insert("default".into(), p);
     Roster::try_new(entries, presets).unwrap()
@@ -121,7 +132,7 @@ fn stages_1_to_4_verified_routes_to_left_garden_with_zero_authority() {
     let state = test_state();
     let env = BarnEnvelope {
         arrival: Arrival::Slip("prove (x+1)**2 == x**2 + 2*x + 1".into()),
-        execution_origin: ExecutionOrigin::Synthetic,
+        candidate_origin: ExecutionOrigin::Synthetic,
         state: state.clone(),
         stages: default_white_barn_graph(),
         roster: test_roster(),
@@ -129,17 +140,17 @@ fn stages_1_to_4_verified_routes_to_left_garden_with_zero_authority() {
         prior_generator: None,
     };
     let admitted = admit_envelope(&env).unwrap();
-    assert_eq!(admitted.authority_effect, None);
+    assert_eq!(admitted.authority_effect(), None);
 
     let demand: Demand = [("opt".into(), "10".into())].into();
     let reg = AntibodyRegistry::seeded();
     let handoff = receive_slip(admitted, &state, Some(&demand), &reg, "Invent:", 1).unwrap();
-    assert!(!handoff.judges_the_idea);
-    assert_eq!(handoff.geometry.prompt_class, PromptClass::Proof);
-    assert!(handoff.geometry.novelty.is_measured());
-    assert!(handoff.geometry.decidability.is_measured());
+    assert!(!handoff.judges_the_idea());
+    assert_eq!(handoff.geometry().prompt_class, PromptClass::Proof);
+    assert!(handoff.geometry().novelty.is_heuristic());
+    assert!(handoff.geometry().decidability.is_heuristic());
     assert!(!handoff
-        .constructor_prompt
+        .constructor_prompt()
         .contains("SECRET_ANTIBODY_TEXT_NEVER_IN_CONSTRUCTOR"));
 
     let mut fake = FakeModelPort::new("1. Keep.");
@@ -147,7 +158,7 @@ fn stages_1_to_4_verified_routes_to_left_garden_with_zero_authority() {
         "constructor",
         ProviderFailure::new(ProviderErrorKind::EmptyContent, "flaky once"),
     );
-    fake.push_text("constructor", "prose\nopt=10\n");
+    fake.push_text("constructor", "(x+1)**2 == x**2 + 2*x + 1\nopt=10\n");
     fake.push_text("opposer_a", "1. **Reject.** Assertion without witness.");
     fake.push_text("opposer_b", "1. **Keep.** Exact.");
     fake.push_text("adjudicator", "DISPOSITION: REJECT");
@@ -198,38 +209,37 @@ fn stages_1_to_4_verified_routes_to_left_garden_with_zero_authority() {
         true,
         acc.exhausted(),
         false,
-        false,
-        ExecutionOrigin::Synthetic,
     );
     assert!(verdict.purity_is_not_correctness);
     assert!(verdict.crf_tensor.is_some());
     assert_eq!(verdict.gate.terminal, Terminal::Verified);
     assert_eq!(verdict.gate.host_disposition, Disposition::Accept);
     assert_eq!(verdict.route_door, GardenDoor::LeftConsolidate);
-    // Synthetic execution NEVER promotes mathematical or research status (R07)
+    // R04: synthetic candidate + real host checker on the candidate's own
+    // stated claim establishes that statement (evidence origin Host);
+    // research status never promotes.
+    assert_eq!(verdict.candidate_origin, ExecutionOrigin::Synthetic);
+    assert_eq!(verdict.evidence_origin, ExecutionOrigin::Host);
     assert_eq!(
-        verdict.status.mathematical_status,
-        MathematicalStatus::NotEstablished
+        verdict.status.mathematical_status(),
+        MathematicalStatus::Proved
     );
     assert_eq!(
-        verdict.status.research_status,
+        verdict.status.research_status(),
         ResearchStatus::NotEstablished
     );
+    assert_eq!(
+        forge.custody,
+        _v0::app::forge::CandidateCustody::BoundToCandidate
+    );
+    // R06: two opposer calls, one model: one source, advisory only.
+    assert_eq!(forge.distinct_opposer_models, 1);
+    assert_eq!(forge.adjudication.opposition_calls, 2);
     assert_eq!(verdict.authority_effect, None);
 
     // Regression: budget exhaustion must not be masked by a Pass verdict;
     // the canonical gate routes it to Stalled, never Verified.
-    let exhausted = run_sieve(
-        &handoff,
-        &forge,
-        Some(&demand),
-        &reg,
-        true,
-        true,
-        false,
-        false,
-        ExecutionOrigin::Synthetic,
-    );
+    let exhausted = run_sieve(&handoff, &forge, Some(&demand), &reg, true, true, false);
     assert_eq!(exhausted.gate.terminal, Terminal::Stalled);
     assert_eq!(exhausted.gate.reason, "budget_exhausted");
     assert_eq!(exhausted.route_door, GardenDoor::RightReplace);
@@ -240,7 +250,7 @@ fn entryway_blocks_antibody_leak_and_wraps_layer_four_in_shell() {
     let state = test_state();
     let env = BarnEnvelope {
         arrival: Arrival::Slip("carrier<lp>\ntry<x=2>\nhit<10>\n>QED>\n".into()),
-        execution_origin: ExecutionOrigin::Synthetic,
+        candidate_origin: ExecutionOrigin::Synthetic,
         state: state.clone(),
         stages: default_white_barn_graph(),
         roster: test_roster(),
@@ -252,10 +262,10 @@ fn entryway_blocks_antibody_leak_and_wraps_layer_four_in_shell() {
 
     // Requested layer 4 -> wrapped lawfully in Shell, residual reported
     let handoff = receive_slip(admitted.clone(), &state, None, &reg, "Base", 4).unwrap();
-    assert!(handoff.shell.is_some());
-    assert_eq!(handoff.round_trip_residual, Some(1));
+    assert!(handoff.shell().is_some());
+    assert_eq!(handoff.round_trip_residual(), Some(1));
     assert!(handoff
-        .prompt_antibody_tags
+        .prompt_antibody_tags()
         .contains(&"layer_limit_shell_wrapped".to_string()));
 
     // Leaked antibody text in constructor template -> hard refusal
@@ -277,7 +287,7 @@ fn sieve_blocks_synthetic_checker_cochain_laundering_and_counterexamples() {
     let state = test_state();
     let env = BarnEnvelope {
         arrival: Arrival::Slip("prove (x+1)**2 == x**2 + 1".into()),
-        execution_origin: ExecutionOrigin::Synthetic,
+        candidate_origin: ExecutionOrigin::Synthetic,
         state: state.clone(),
         stages: default_white_barn_graph(),
         roster: test_roster(),
@@ -317,17 +327,7 @@ fn sieve_blocks_synthetic_checker_cochain_laundering_and_counterexamples() {
         None,
     )
     .unwrap();
-    let verdict = run_sieve(
-        &handoff,
-        &forge,
-        None,
-        &reg,
-        true,
-        false,
-        false,
-        false,
-        ExecutionOrigin::Synthetic,
-    );
+    let verdict = run_sieve(&handoff, &forge, None, &reg, true, false, false);
     assert_eq!(verdict.gate.terminal, Terminal::DiagnosticOnly);
     assert_eq!(verdict.downgrade_reason, Some("synthetic_plumbing_only"));
     assert_eq!(verdict.route_door, GardenDoor::RightReplace);
@@ -353,17 +353,7 @@ fn sieve_blocks_synthetic_checker_cochain_laundering_and_counterexamples() {
         None,
     )
     .unwrap();
-    let verdict2 = run_sieve(
-        &handoff,
-        &forge2,
-        Some(&demand),
-        &reg,
-        true,
-        false,
-        false,
-        false,
-        ExecutionOrigin::Synthetic,
-    );
+    let verdict2 = run_sieve(&handoff, &forge2, Some(&demand), &reg, true, false, false);
     assert_eq!(
         verdict2.antibody_hit,
         Some(("cochain_laundering".into(), Route::Refuse))
@@ -397,13 +387,13 @@ fn signed_graph_checker_audits_stacked_certificate_and_barn_refuses_person() {
     let res = BuiltinCheckerRouter.check_request(&req);
     assert!(res.binds(&req));
     assert_eq!(res.verdict, HarnessVerdict::Pass);
-    assert_eq!(res.status.outcome, Outcome::ClaimChecked);
+    assert_eq!(res.status.reported_outcome(), Outcome::ClaimChecked);
     assert_eq!(res.rejection_class, None);
 
     // Barn still refuses a person on the bridge
     let env = BarnEnvelope {
         arrival: Arrival::Person,
-        execution_origin: ExecutionOrigin::Host,
+        candidate_origin: ExecutionOrigin::Host,
         state: test_state(),
         stages: default_white_barn_graph(),
         roster: test_roster(),
@@ -413,5 +403,217 @@ fn signed_graph_checker_audits_stacked_certificate_and_barn_refuses_person() {
     assert_eq!(
         admit_envelope(&env).unwrap_err(),
         BarnRefusal::Site(SiteRefusal::PersonNotAdmitted)
+    );
+}
+
+// --- R01-R17 adversarial custody controls (T01-T15) ---
+
+fn custody_pipeline(
+    candidate: &str,
+    claim_stmt: &str,
+) -> (
+    _v0::app::entryway::EntrywayHandoff,
+    _v0::app::forge::ForgeOutcome,
+) {
+    let state = test_state();
+    let env = BarnEnvelope {
+        arrival: Arrival::Slip("prove the identity".into()),
+        candidate_origin: ExecutionOrigin::Synthetic,
+        state: state.clone(),
+        stages: default_white_barn_graph(),
+        roster: test_roster(),
+        preset_name: "default".into(),
+        prior_generator: None,
+    };
+    let admitted = admit_envelope(&env).unwrap();
+    let reg = AntibodyRegistry::seeded();
+    let handoff = receive_slip(admitted, &state, None, &reg, "Base", 1).unwrap();
+    let mut fake = FakeModelPort::new("1. Keep.");
+    fake.push_text("constructor", candidate);
+    let mut model = ControlledModel::new(fake);
+    let mut acc = BudgetAccountant::new(10, 0, 0);
+    let req = RationalIdentityChecker.request(
+        "C1",
+        Claim::RationalIdentity {
+            statement: claim_stmt.into(),
+        },
+        Some(Witness::RationalIdentity {
+            statement: claim_stmt.into(),
+        }),
+    );
+    let mut seats = test_seats();
+    seats.adjudicator = None;
+    let forge = run_forge::<_, _, NoReplay>(
+        &handoff,
+        &state,
+        &seats,
+        ForgeConfig::default(),
+        &mut model,
+        &BuiltinCheckerRouter,
+        &mut acc,
+        Some(&req),
+        None,
+        "Opp",
+        "",
+        None,
+    )
+    .unwrap();
+    (handoff, forge)
+}
+
+#[test]
+fn unrelated_verification_cannot_accept_or_consolidate_candidate() {
+    let reg = AntibodyRegistry::seeded();
+    // T01: unrelated candidate + true identity.
+    let (handoff, forge) = custody_pipeline("prose\nopt=10\n", "(x+1)**2 == x**2 + 2*x + 1");
+    assert_eq!(
+        forge.custody,
+        _v0::app::forge::CandidateCustody::UnboundClaim
+    );
+    let verdict = run_sieve(&handoff, &forge, None, &reg, true, false, false);
+    assert_ne!(verdict.gate.terminal, Terminal::Verified);
+    assert_eq!(verdict.route_door, GardenDoor::RightReplace);
+    assert_eq!(
+        verdict.downgrade_reason,
+        Some("verification_unbound_to_candidate")
+    );
+
+    // False identity stated by candidate, different true identity verified.
+    let (handoff, forge) = custody_pipeline(
+        "(x+1)**2 == x**2 + 1\nopt=10\n",
+        "(x+1)**2 == x**2 + 2*x + 1",
+    );
+    let verdict = run_sieve(&handoff, &forge, None, &reg, true, false, false);
+    assert_ne!(verdict.gate.terminal, Terminal::Verified);
+    assert_eq!(verdict.route_door, GardenDoor::RightReplace);
+
+    // Candidate modified after forge: custody hash mismatch downgrades.
+    let (handoff, mut forge) = custody_pipeline(
+        "(x+1)**2 == x**2 + 2*x + 1\nopt=10\n",
+        "(x+1)**2 == x**2 + 2*x + 1",
+    );
+    forge.begemot_reply.text = "tampered candidate".into();
+    let verdict = run_sieve(&handoff, &forge, None, &reg, true, false, false);
+    assert_ne!(verdict.gate.terminal, Terminal::Verified);
+    assert_eq!(
+        verdict.downgrade_reason,
+        Some("custody_substituted_after_forge")
+    );
+}
+
+#[test]
+fn envelope_fingerprint_binds_roster_and_stage_graph() {
+    // T03/T04: same slip/preset/state, different roster or stages.
+    let base = BarnEnvelope {
+        arrival: Arrival::Slip("prove".into()),
+        candidate_origin: ExecutionOrigin::Synthetic,
+        state: test_state(),
+        stages: default_white_barn_graph(),
+        roster: test_roster(),
+        preset_name: "default".into(),
+        prior_generator: None,
+    };
+    let a = admit_envelope(&base).unwrap();
+
+    let mut stages = default_white_barn_graph();
+    stages[0].name = "renamed barn".into();
+    let mut env2 = base.clone();
+    env2.stages = stages;
+    let b = admit_envelope(&env2).unwrap();
+    assert_ne!(a.envelope_sha256(), b.envelope_sha256());
+
+    // Roster with a different opposer family under the same preset name.
+    let mut entries: Vec<RosterEntry> = test_roster().entries().to_vec();
+    entries[1].family = "other-family".into();
+    let mut p = BTreeMap::new();
+    p.insert("constructor".into(), "nvidia:ctor-m".into());
+    p.insert("opposer".into(), "openrouter:opp-m".into());
+    p.insert("consolidator".into(), "gemini:cons-m".into());
+    p.insert("adjudicator".into(), "nvidia:woland-short".into());
+    let mut presets = BTreeMap::new();
+    presets.insert("default".into(), p);
+    let mut env3 = base.clone();
+    env3.roster = Roster::try_new(entries, presets).unwrap();
+    let c = admit_envelope(&env3).unwrap();
+    assert_ne!(a.envelope_sha256(), c.envelope_sha256());
+}
+
+#[test]
+fn state_and_seat_substitution_are_refused() {
+    // T02: admit state A, present state B at entryway.
+    let state = test_state();
+    let env = BarnEnvelope {
+        arrival: Arrival::Slip("prove".into()),
+        candidate_origin: ExecutionOrigin::Synthetic,
+        state: state.clone(),
+        stages: default_white_barn_graph(),
+        roster: test_roster(),
+        preset_name: "default".into(),
+        prior_generator: None,
+    };
+    let admitted = admit_envelope(&env).unwrap();
+    let reg = AntibodyRegistry::seeded();
+    let mut other = state.clone();
+    other.round_id = 6;
+    let err = receive_slip(admitted.clone(), &other, None, &reg, "Base", 1).unwrap_err();
+    assert_eq!(err.code(), "STATE_SUBSTITUTED");
+
+    // T05: execution seat model not in admitted preset.
+    let handoff = receive_slip(admitted, &state, None, &reg, "Base", 1).unwrap();
+    let mut seats = test_seats();
+    seats.adjudicator = Some(Seat::new("adjudicator", "nvidia:not-in-roster"));
+    let mut model = ControlledModel::new(FakeModelPort::new("1. Keep."));
+    let mut acc = BudgetAccountant::new(10, 0, 0);
+    let err = run_forge::<_, _, NoReplay>(
+        &handoff,
+        &state,
+        &seats,
+        ForgeConfig::default(),
+        &mut model,
+        &BuiltinCheckerRouter,
+        &mut acc,
+        None,
+        None,
+        "Opp",
+        "",
+        None,
+    )
+    .unwrap_err();
+    assert!(matches!(
+        err,
+        _v0::app::forge::ForgeRefusal::SeatNotAdmitted { .. }
+    ));
+    assert_eq!(acc.spent_calls(), 0, "refused before any model call");
+}
+
+#[test]
+fn malformed_wire_is_retained_and_english_is_not_a_packet() {
+    // T08/R09.
+    let state = test_state();
+    let reg = AntibodyRegistry::seeded();
+    let mk = |slip: &str| {
+        let env = BarnEnvelope {
+            arrival: Arrival::Slip(slip.into()),
+            candidate_origin: ExecutionOrigin::Synthetic,
+            state: state.clone(),
+            stages: default_white_barn_graph(),
+            roster: test_roster(),
+            preset_name: "default".into(),
+            prior_generator: None,
+        };
+        receive_slip(admit_envelope(&env).unwrap(), &state, None, &reg, "Base", 1).unwrap()
+    };
+    let malformed = mk("try<x=2\ncarrier<lp\n");
+    assert!(matches!(
+        malformed.packet_parse(),
+        _v0::app::entryway::PacketParse::Malformed { .. }
+    ));
+    assert!(malformed
+        .prompt_antibody_tags()
+        .contains(&"malformed_wire_packet".to_string()));
+    let english = mk("please prove the identity carefully");
+    assert_eq!(
+        english.packet_parse(),
+        &_v0::app::entryway::PacketParse::NotPacket
     );
 }

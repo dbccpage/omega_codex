@@ -1,6 +1,9 @@
-//! Authoritative model roster, seat presets, and routing policy.
+//! Model roster, seat presets, and routing policy.
 //!
-//! Ported from `experiments/nvidia/omega_engine/roster.py`.
+//! Ported from `experiments/nvidia/omega_engine/roster.py`; the Python
+//! module remains the owner for the Python shell during migration, this
+//! module for `_v0` consumers. Retirement of the duplicate is owed when
+//! the shell thins; no single-owner claim is made.
 //! Enforces: family separation (`constructor.family != consolidator.family`),
 //! `short_seats_only` blocked on long seats, `unavailable` refused, ambiguous bare
 //! IDs refused, and paid models refused pre-invocation without `allow_paid`.
@@ -104,13 +107,20 @@ impl Roster {
         }
         let mut by_key = BTreeMap::new();
         for (idx, e) in entries.iter().enumerate() {
-            if e.id.trim().is_empty() {
+            // Canonical identifiers: nonempty, no surrounding
+            // whitespace; provider must not contain ':' because the
+            // routing key is `provider:id` and a colon in the provider
+            // would make keys ambiguous.
+            if e.id.trim().is_empty() || e.id.trim() != e.id {
                 return Err(RosterRefusal::EmptyField("model.id"));
             }
-            if e.provider.trim().is_empty() {
+            if e.provider.trim().is_empty()
+                || e.provider.trim() != e.provider
+                || e.provider.contains(':')
+            {
                 return Err(RosterRefusal::EmptyField("model.provider"));
             }
-            if e.family.trim().is_empty() {
+            if e.family.trim().is_empty() || e.family.trim() != e.family {
                 return Err(RosterRefusal::EmptyField("model.family"));
             }
             if e.max_output_tokens == Some(0) {
@@ -125,11 +135,15 @@ impl Roster {
             }
         }
         for (pname, seats) in &presets {
-            if pname.trim().is_empty() || seats.is_empty() {
+            if pname.trim().is_empty() || pname.trim() != pname || seats.is_empty() {
                 return Err(RosterRefusal::EmptyField("preset"));
             }
             for (seat, model_ref) in seats {
-                if seat.trim().is_empty() || model_ref.trim().is_empty() {
+                if seat.trim().is_empty()
+                    || seat.trim() != seat
+                    || model_ref.trim().is_empty()
+                    || model_ref.trim() != model_ref
+                {
                     return Err(RosterRefusal::EmptyField("preset.seat"));
                 }
             }
@@ -147,6 +161,12 @@ impl Roster {
 
     pub fn entries(&self) -> &[RosterEntry] {
         &self.entries
+    }
+
+    /// All presets (name -> seat -> model reference), for envelope
+    /// fingerprinting and ownership inventory. Read-only.
+    pub fn presets(&self) -> &BTreeMap<String, BTreeMap<String, String>> {
+        &self.presets
     }
 
     pub fn resolve(&self, model_ref: &str) -> Result<&RosterEntry, RosterRefusal> {
@@ -188,7 +208,9 @@ impl Roster {
         if let (Some(ctor), Some(cons)) =
             (resolved.get("constructor"), resolved.get("consolidator"))
         {
-            if ctor.family == cons.family {
+            // Family separation is case-insensitive: "Google" and
+            // "google" are the same family for this rule.
+            if ctor.family.eq_ignore_ascii_case(&cons.family) {
                 return Err(RosterRefusal::SameFamily(ctor.family.clone()));
             }
         }
@@ -240,5 +262,66 @@ impl Roster {
             }
         }
         Ok(order)
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn entry(id: &str, provider: &str, family: &str) -> RosterEntry {
+        RosterEntry {
+            id: id.into(),
+            provider: provider.into(),
+            cost_class: CostClass::Free,
+            family: family.into(),
+            max_output_tokens: None,
+            short_seats_only: false,
+            cost_units: 0,
+            availability: Availability::Available,
+        }
+    }
+
+    fn presets(pairs: &[(&str, &str)]) -> BTreeMap<String, BTreeMap<String, String>> {
+        let seats: BTreeMap<String, String> = pairs
+            .iter()
+            .map(|(s, m)| (s.to_string(), m.to_string()))
+            .collect();
+        BTreeMap::from([("default".to_string(), seats)])
+    }
+
+    #[test]
+    fn family_separation_is_case_insensitive() {
+        let err = Roster::try_new(
+            vec![entry("a", "p", "Google"), entry("b", "p", "google")],
+            presets(&[("constructor", "p:a"), ("consolidator", "p:b")]),
+        )
+        .unwrap_err();
+        assert_eq!(err.code(), "SAME_FAMILY");
+    }
+
+    #[test]
+    fn colon_in_provider_and_padded_ids_refused() {
+        // provider "a:b" + id "c" would alias provider "a" + id "b:c".
+        let err = Roster::try_new(vec![entry("c", "a:b", "f")], BTreeMap::new()).unwrap_err();
+        assert_eq!(err.code(), "EMPTY_FIELD");
+        let err = Roster::try_new(vec![entry(" c", "a", "f")], BTreeMap::new()).unwrap_err();
+        assert_eq!(err.code(), "EMPTY_FIELD");
+    }
+
+    #[test]
+    fn preset_validation_runs_at_construction() {
+        // Unavailable model in a preset refuses the whole roster.
+        let mut e = entry("a", "p", "f");
+        e.availability = Availability::Unavailable;
+        let err = Roster::try_new(vec![e], presets(&[("constructor", "p:a")])).unwrap_err();
+        assert_eq!(err.code(), "MODEL_UNAVAILABLE");
+        // Unknown model in a preset likewise.
+        let err = Roster::try_new(
+            vec![entry("a", "p", "f")],
+            presets(&[("constructor", "p:ghost")]),
+        )
+        .unwrap_err();
+        assert_eq!(err.code(), "UNKNOWN_MODEL");
     }
 }

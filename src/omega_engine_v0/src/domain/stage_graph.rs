@@ -1,6 +1,9 @@
 //! Stage dependency graph with strict host/model boundary enforcement.
 //!
-//! Ported from `experiments/nvidia/omega_engine/stage_graph.py`.
+//! Ported from `experiments/nvidia/omega_engine/stage_graph.py`; the
+//! Python module remains the owner for the Python shell during
+//! migration, this module for `_v0` consumers. Retirement of the
+//! duplicate is owed when the shell thins; no single-owner claim is made.
 //! Host stages are code: assigning a seat or model to a host stage is a typed
 //! refusal (`MODEL_ON_HOST_STAGE`). Execution enforces topological order.
 
@@ -99,23 +102,34 @@ impl fmt::Display for StageGraphRefusal {
     }
 }
 
+fn check_canonical(value: &str, field: &'static str) -> Result<(), StageGraphRefusal> {
+    // Canonical identifiers: nonempty, no surrounding whitespace, so
+    // whitespace variants cannot alias as distinct stages/seats.
+    if value.trim().is_empty() || value.trim() != value {
+        return Err(StageGraphRefusal::EmptyField(field));
+    }
+    Ok(())
+}
+
+/// Structural validation: identifiers, executor/seat/handler shape, and
+/// dependency existence. Cycle freedom is established by `topo_order`
+/// (which `execute_stage_graph` uses), not by this function alone.
 pub fn validate_stage_graph(stages: &[Stage]) -> Result<(), StageGraphRefusal> {
     if stages.is_empty() {
         return Err(StageGraphRefusal::EmptyStages);
     }
     let mut ids = BTreeSet::new();
     for s in stages {
-        if s.id.trim().is_empty() {
-            return Err(StageGraphRefusal::EmptyField("stage.id"));
+        check_canonical(&s.id, "stage.id")?;
+        if s.name.trim().is_empty() {
+            return Err(StageGraphRefusal::EmptyField("stage.name"));
         }
         if !ids.insert(s.id.as_str()) {
             return Err(StageGraphRefusal::DuplicateStage(s.id.clone()));
         }
         let mut req_seen = BTreeSet::new();
         for r in &s.requires {
-            if r.trim().is_empty() {
-                return Err(StageGraphRefusal::EmptyField("stage.requires"));
-            }
+            check_canonical(r, "stage.requires")?;
             if !req_seen.insert(r.as_str()) {
                 return Err(StageGraphRefusal::DuplicateDependency(s.id.clone()));
             }
@@ -125,16 +139,21 @@ pub fn validate_stage_graph(stages: &[Stage]) -> Result<(), StageGraphRefusal> {
                 if s.seat.is_some() || s.model.is_some() {
                     return Err(StageGraphRefusal::ModelOnHostStage(s.id.clone()));
                 }
-                if s.handler.as_deref().is_none_or(|h| h.trim().is_empty()) {
-                    return Err(StageGraphRefusal::MissingHandler(s.id.clone()));
+                match s.handler.as_deref() {
+                    None => return Err(StageGraphRefusal::MissingHandler(s.id.clone())),
+                    Some(h) => check_canonical(h, "stage.handler")?,
                 }
             }
             Executor::Model => {
                 if s.handler.is_some() {
                     return Err(StageGraphRefusal::HandlerOnModelStage(s.id.clone()));
                 }
-                if s.seat.as_deref().is_none_or(|seat| seat.trim().is_empty()) {
-                    return Err(StageGraphRefusal::MissingSeat(s.id.clone()));
+                match s.seat.as_deref() {
+                    None => return Err(StageGraphRefusal::MissingSeat(s.id.clone())),
+                    Some(seat) => check_canonical(seat, "stage.seat")?,
+                }
+                if let Some(model) = s.model.as_deref() {
+                    check_canonical(model, "stage.model")?;
                 }
             }
         }
@@ -180,7 +199,12 @@ pub fn topo_order(stages: &[Stage]) -> Result<Vec<Stage>, StageGraphRefusal> {
     Ok(ordered)
 }
 
-/// Execute stages strictly in topological order; every `requires` must complete first.
+/// Execute stages strictly in topological order; every `requires` must
+/// complete first. Callback contract: `dispatch` is called once per
+/// stage in topological order; the first `Err` stops execution (later
+/// stages are not dispatched) and is reported as `StageHandlerFailed`
+/// naming the stage. A panic in `dispatch` propagates to the caller;
+/// stages already dispatched are not rolled back.
 pub fn execute_stage_graph<F>(
     stages: &[Stage],
     mut dispatch: F,
@@ -266,4 +290,77 @@ pub fn default_white_barn_graph() -> Vec<Stage> {
             &["gardens"],
         ),
     ]
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn whitespace_variant_stage_ids_refused() {
+        let stages = vec![
+            Stage::host(" barn", "x", "h", &[]),
+            Stage::host("barn", "y", "h", &[]),
+        ];
+        assert!(topo_order(&stages).is_err());
+        let stages = vec![Stage::host("barn", "  ", "h", &[])];
+        assert_eq!(
+            validate_stage_graph(&stages).unwrap_err().code(),
+            "EMPTY_FIELD"
+        );
+    }
+
+    #[test]
+    fn topo_order_is_deterministic_and_respects_dependencies() {
+        let stages = vec![
+            Stage::host("c", "c", "h", &["a", "b"]),
+            Stage::host("b", "b", "h", &[]),
+            Stage::host("a", "a", "h", &[]),
+        ];
+        let ids: Vec<String> = topo_order(&stages)
+            .unwrap()
+            .into_iter()
+            .map(|s| s.id)
+            .collect();
+        // Ready stages keep input order: b before a, then c.
+        assert_eq!(ids, vec!["b", "a", "c"]);
+        let again: Vec<String> = topo_order(&stages)
+            .unwrap()
+            .into_iter()
+            .map(|s| s.id)
+            .collect();
+        assert_eq!(ids, again);
+    }
+
+    #[test]
+    fn execute_stops_at_first_handler_failure() {
+        let stages = default_white_barn_graph();
+        let mut dispatched: Vec<String> = Vec::new();
+        let err = execute_stage_graph(&stages, |stage| {
+            dispatched.push(stage.id.clone());
+            if stage.id == "host_check" {
+                Err("boom".to_string())
+            } else {
+                Ok(())
+            }
+        })
+        .unwrap_err();
+        assert_eq!(err.code(), "STAGE_HANDLER");
+        assert_eq!(dispatched.last().map(String::as_str), Some("host_check"));
+        assert!(!dispatched.iter().any(|id| id == "sieve"));
+    }
+
+    #[test]
+    fn cycle_and_missing_dependency_are_distinct_refusals() {
+        let cyc = vec![
+            Stage::host("a", "a", "h", &["b"]),
+            Stage::host("b", "b", "h", &["a"]),
+        ];
+        assert_eq!(topo_order(&cyc).unwrap_err().code(), "STAGE_CYCLE");
+        let missing = vec![Stage::host("a", "a", "h", &["ghost"])];
+        assert_eq!(
+            validate_stage_graph(&missing).unwrap_err().code(),
+            "MISSING_DEPENDENCY"
+        );
+    }
 }
