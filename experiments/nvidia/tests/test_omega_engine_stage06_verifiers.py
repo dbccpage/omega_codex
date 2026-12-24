@@ -51,23 +51,24 @@ def _stub_lean(tmp_path, body):
 def test_lean_stub_contract(tmp_path):
     # stub fixture: plumbing only. PASS now requires axiom-audit output.
     f=tmp_path/"T.lean"; f.write_text("theorem t : 1 = 1 := rfl\n")
-    v=LeanReplayVerifier(lean_binary=_stub_lean(tmp_path,"exit 0"))
+    v=LeanReplayVerifier(expected_toolchain=None,lean_binary=_stub_lean(tmp_path,"exit 0"))
     assert v.verify(f,"t","1 = 1").verdict=="INCONCLUSIVE"  # missing audit
-    v=LeanReplayVerifier(lean_binary=_stub_lean(
-        tmp_path,"echo \"'t' does not depend on any axioms\"; exit 0"))
+    v=LeanReplayVerifier(expected_toolchain=None,lean_binary=_stub_lean(
+        tmp_path,"echo 't : 1 = 1'; echo '__host_expected : 1 = 1'; "
+                 "echo \"'t' does not depend on any axioms\"; exit 0"))
     assert v.verify(f,"t","1 = 1").verdict=="PASS"
-    v=LeanReplayVerifier(lean_binary=_stub_lean(tmp_path,"echo 'error' >&2; exit 1"))
+    v=LeanReplayVerifier(expected_toolchain=None,lean_binary=_stub_lean(tmp_path,"echo 'error' >&2; exit 1"))
     assert v.verify(f,"t","1 = 1").verdict=="FAIL"
-    v=LeanReplayVerifier(lean_binary=_stub_lean(
+    v=LeanReplayVerifier(expected_toolchain=None,lean_binary=_stub_lean(
         tmp_path,"echo \"'t' depends on axioms: [sorryAx]\"; exit 0"))
     assert v.verify(f,"t","1 = 1").verdict=="FAIL"
-    v=LeanReplayVerifier(lean_binary=_stub_lean(
+    v=LeanReplayVerifier(expected_toolchain=None,lean_binary=_stub_lean(
         tmp_path,"echo \"'t' depends on axioms: [Classical.choice]\"; exit 0"))
     assert v.verify(f,"t","1 = 1").verdict=="FAIL"  # unapproved axiom
     v=LeanReplayVerifier(lean_binary="/nonexistent/lean-xyz")
     assert v.verify(f,"t","1 = 1").verdict=="INCONCLUSIVE"
     # empty / comment-only / unrelated / wrong statement never PASS
-    v=LeanReplayVerifier(lean_binary=_stub_lean(
+    v=LeanReplayVerifier(expected_toolchain=None,lean_binary=_stub_lean(
         tmp_path,"echo \"'t' does not depend on any axioms\"; exit 0"))
     for text in ["", "-- only a comment\n", "theorem other : True := trivial\n"]:
         f.write_text(text)

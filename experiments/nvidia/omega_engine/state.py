@@ -136,6 +136,22 @@ def load_state_text(text):
     if not isinstance(d,dict): raise Refusal("TYPE_ERROR","state document must be a mapping")
     return validate_state_dict(d)
 def load_state(path): return load_state_text(Path(path).read_text(encoding="utf-8"))
+def canonical_state_dict(state_or_dict):
+    """Semantic identity: validated dict with collections sorted by id,
+    so serialization order does not change identity."""
+    d=state_or_dict.to_dict() if hasattr(state_or_dict,"to_dict") else state_or_dict
+    v=validate_state_dict(d).to_dict()
+    for k in ("operons","dead_ends","antibodies"):
+        v[k]=sorted(v[k],key=lambda r:r["id"])
+    v["sanctuary"]=sorted(v["sanctuary"],key=lambda r:r["idea_id"])
+    v["mutagens"]=sorted(v["mutagens"])
+    v["stage_antibodies"]={k:sorted(v["stage_antibodies"][k])
+                            for k in sorted(v["stage_antibodies"])}
+    return v
+def state_identity(state_or_dict):
+    import hashlib, json
+    return hashlib.sha256(json.dumps(canonical_state_dict(state_or_dict),
+        sort_keys=True,separators=(",",":")).encode()).hexdigest()
 def dump_state(state): 
     validate_state_dict(state.to_dict()); return dump_yaml(state.to_dict())
 def write_state(state,path): Path(path).write_text(dump_state(state),encoding="utf-8")

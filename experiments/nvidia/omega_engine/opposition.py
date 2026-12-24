@@ -49,6 +49,8 @@ def classify_witness(witness, intended_claim_id=None, intended_statement=None,
         payload=m.group(2).strip()
     elif intended_claim_id is not None and kind=="rational" and intended_statement is None:
         return "INVALID_WITNESS",False  # unbound witness cannot obstruct a named claim
+    if kind=="rational" and intended_claim_id is not None and intended_statement is None:
+        return "INVALID_WITNESS",False  # CLAIM_ID assertion alone binds nothing
     if kind=="rational":
         if intended_statement is not None:
             # witness must be a counterexample statement about the intended

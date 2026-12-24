@@ -21,7 +21,7 @@ def test_01_02_bound_request_substitution_refused():
     req=c.request("C1",{"kind":"rational_identity","statement":FALSE},
                   {"kind":"rational_identity","statement":FALSE})
     r=c.check(req)
-    assert r.verdict=="FAIL" and r.rejection_class=="VALID_COUNTEREXAMPLE"
+    assert r.verdict=="FAIL" and r.outcome=="IDENTITY_REFUTED" and r.rejection_class is None
     req=c.request("C1",{"kind":"rational_identity","statement":TRUE},None)
     assert c.check(req).rejection_class=="MALFORMED_WITNESS"
     # result does not bind a different request (claim id substitution)

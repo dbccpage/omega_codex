@@ -1,5 +1,62 @@
 # Stages receipt — omega engine v0 (Python), Step 0 + stages 1–10
 
+## CURRENT-STATE ACCEPTANCE RECEIPT (2026-12-24, supersedes all below)
+
+AuthorityEffect: None. Reviewed head `c17cdae9`; this repair on the same
+branch, `experiments/nvidia/**` only. No live or paid call; no new stage,
+feature, agent, or model family. Merge is Jeremy's.
+
+Independent fields everywhere a terminal was overloaded:
+`mathematical_status` / `execution_origin` (SYNTHETIC default) /
+`replay_level` / `research_status=NOT_ESTABLISHED` /
+`authority_effect=None`. A synthetic VERIFIED terminal never implies
+live research. Typed outcomes: IDENTITY_PROVED / IDENTITY_REFUTED /
+COUNTEREXAMPLE_CHECKED / INSTANCE_CHECKED / INSTANCE_REFUTED /
+CLAIM_CHECKED / SYNTHETIC_ASSERTION / UNSUPPORTED / INCONCLUSIVE;
+OPEN_OBSTRUCTION only on typed refutation.
+
+| ID | Finding (reproduced at c17cdae9 unless noted) | Status |
+| --- | --- | --- |
+| 3.1/R07 | No independent status fields; synthetic could read as research | FIXED — fields on result/controller/replay/ablation/atlas/engine receipts |
+| 3.2/R01 | `x/x==1` already INCONCLUSIVE (refuted as unrestricted PASS) but semantics implicit, class wrong | FIXED — explicit POLY_SEMANTICS (domain Q^n, grammar, total definedness, exact normalization); rational functions UNSUPPORTED |
+| 3.2/R02 | Polynomial identity sound but unlabelled | FIXED — IDENTITY_PROVED, semantics in checker config |
+| 3.3/R03 | False identity = VALID_COUNTEREXAMPLE with no assignment | FIXED — IDENTITY_REFUTED, no assignment claimed |
+| 3.3/R04 | One binding PASS read as universal (`x*x==x` at x=1) | FIXED — instance scope explicit, universal UNSUPPORTED, undefined INCONCLUSIVE, false binding COUNTEREXAMPLE_CHECKED |
+| 3.4/R05 | Lean `def P:=True; theorem foo:P` PASSed textual match | FIXED — elaboration-changing commands refused; elaborated `#check` type vs host expected type (separate host run) |
+| 3.4/R06 | No toolchain expectation | FIXED — expected 4.35.0 = repo root `lean-toolchain` pin (verified; no 4.33.0 pin in tree), mismatch INCONCLUSIVE; axiom policy + source-size/timeout limits in config |
+| 3.5/R08 | Arms could declare different problems; no manifest | FIXED — immutable ArmConfig, manifest hashes (experiment/problem/initial-state/checker/model/prompt/seed/budgets/origin), equivalent problems enforced, declared=executed header check, synthetic `empirical_claim=False` |
+| 3.5/R09 | Checker config mismatch | FIXED — manifest mismatch refused; replay mismatch UNVERIFIED |
+| 3.6/R12 | Fake/live paths diverged | FIXED — ControlledProvider shared validation; implemented ≠ integrated ≠ validated live recorded |
+| P1 | Consolidator could drop operons/antibodies/dead ends/sanctuary | FIXED — VERIFIED_RECORD_DISCARDED / DEAD_END_DISCARDED |
+| P1 | Opposition CLAIM_ID assertion alone could obstruct | FIXED — intended statement required for rational obstruction |
+| P1/R10 | State identity order-sensitive | FIXED — canonical_state_dict/state_identity; round-trip identity |
+| P1/R11 | Atlas verified binding ignored failed verdict | FIXED — failed/inconclusive outcome never promotes |
+| P1 | Stage order parsed, not executed | FIXED — execute_stage_graph enforces requires + handlers |
+| P1 | Gate finite domain | CHECKED — already exhaustive Python+Rust (64 combos + invalid), no change |
+| P1 | Roster vs provider, archive invariants, controller host terminals | CHECKED — existing refusals verified by suite, no defect reproduced |
+
+Verification (exact): `pytest experiments/nvidia/tests -q` → **93 passed**
+(81 baseline + 12 R01–R12); `pytest
+experiments/008_delusional_idea/round_005/tests -q` → **16 passed**;
+`cargo test --offline --manifest-path
+experiments/nvidia/omega_engine/gate/Cargo.toml` → **5 passed**;
+`git diff --check` clean; offline demo
+`omega_engine_v0.py --offline-demo` → VERIFIED terminal,
+execution_origin SYNTHETIC, research_status NOT_ESTABLISHED.
+Real Lean v4.35.0 exercised in R05/R06. CI as observed on PR, not claimed.
+
+Does not establish: live research, immune-separation, new mathematics,
+epistemic correctness, or that any original run happened as recorded.
+
+---
+
+## HISTORICAL RECEIPTS BELOW — SUPERSEDED, preserved verbatim
+
+Everything below is earlier generations (59-test delivery, preliminary
+repair, sections 01–15 repair incl. 9-case gate fixtures) kept as
+historical evidence. Counts/claims below are not current state.
+
+
 AuthorityEffect: None. Base: main `912860b380b7874d1d32e4fecc68f3c711390788`
 (re-pinned live 2026-12-24; open PRs #1584/#1590/#1592/#1593 checked, none
 touches `experiments/nvidia/**`). No live model call was made. No research

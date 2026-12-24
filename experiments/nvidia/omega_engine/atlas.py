@@ -59,9 +59,18 @@ def bind_receipt(receipt, ledger_text, expected_ledger_revision=None):
         claim=entry.get("claim"); witness=entry.get("witness")
         level=entry.get("verification_level","UNVERIFIED")
         canon=None; verified=False; reason=None
+        outcome=entry.get("outcome"); verdict=entry.get("verdict")
         if claim is not None:
             canon=canonical_claim(claim)
-            if level!="CHECKER_REEXECUTED":
+            if verdict in ("FAIL","INCONCLUSIVE") or outcome in (
+                    "IDENTITY_REFUTED","COUNTEREXAMPLE_CHECKED",
+                    "INSTANCE_REFUTED","UNSUPPORTED","INCONCLUSIVE",
+                    "SYNTHETIC_ASSERTION"):
+                reason=f"failed/inconclusive verification ({verdict}/{outcome}); no promotion"
+            elif outcome is not None and outcome not in (
+                    "IDENTITY_PROVED","CLAIM_CHECKED","INSTANCE_CHECKED"):
+                reason=f"outcome {outcome} is not a checked outcome; no promotion"
+            elif level!="CHECKER_REEXECUTED":
                 reason=f"level {level} is not CHECKER_REEXECUTED"
             elif not isinstance(witness,dict):
                 reason="no witness bound to claim"
@@ -79,6 +88,10 @@ def bind_receipt(receipt, ledger_text, expected_ledger_revision=None):
         bindings.append({"claim_id":cid,"claim_canonical":canon,
             "ledger_status":ledger[cid]["status"],"status_promoted":False,
             "verification_level":level,"verified_binding":verified,
+            "outcome":outcome,"verdict":verdict,
+            "mathematical_status":("CHECKED" if verified else "NOT_ESTABLISHED"),
+            "execution_origin":entry.get("execution_origin","SYNTHETIC"),
+            "replay_level":level,"research_status":"NOT_ESTABLISHED",
             "unverified_reason":reason,"authority_effect":None})
     if receipt.get("terminal") not in TERMINALS:
         raise Refusal("RECEIPT_TERMINAL",str(receipt.get("terminal")))
@@ -91,7 +104,8 @@ def bind_receipt(receipt, ledger_text, expected_ledger_revision=None):
             "hash_role":"index_only_not_provenance",
             "ledger_revision":revision,
             "claim_ids":[b["claim_id"] for b in bindings],
-            "claim_bindings":bindings,"authority_effect":None}
+            "claim_bindings":bindings,"research_status":"NOT_ESTABLISHED",
+            "authority_effect":None}
 def atlas_card(binding):
     claims=", ".join(binding["claim_ids"]) if binding["claim_ids"] else "(none)"
     lines=["# Atlas card — omega engine round","",

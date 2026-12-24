@@ -13,7 +13,7 @@ def test_offline_pipeline_all_stages(tmp_path):
     assert receipt["synthetic"] is True
     assert receipt["terminal"]=="VERIFIED"
     assert receipt["replay_level"]=="CHECKER_REEXECUTED"
-    for stage in ("state_load","stage_graph","ingestion_synthetic_proposal",
+    for stage in ("state_load","stage_graph_order_enforced","ingestion_synthetic_proposal",
                   "opposition_valid_counterexample_classification",
                   "consolidator_validation",
                   "independent_checking_controller_host_budget_receipt",
@@ -34,7 +34,9 @@ def test_e2e_fabrication_refusals(tmp_path):
     with pytest.raises(Refusal) as e:
         run_loop(lambda rnd:{"harness_verdict":"PASS","calls_used":1},5,10,0)
     assert e.value.code=="VERDICT_UNAUTHENTICATED"
-    kw=dict(prompt_config={"template":"synthetic_v1"})
+    kw=dict(prompt_config={"template":"synthetic_v1"},experiment_id="exp-e2e",
+            problem={"claim_id":"C1"},initial_state={"round_id":1},
+            prompt_template="synthetic_v1")
     mono=ArmConfig("mono","monolithic",("m",),"c",(1,2,3),**kw)
     split=ArmConfig("split","split",("m",),"c",(1,2,3),**kw)
     with pytest.raises(Refusal) as e:

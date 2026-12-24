@@ -60,3 +60,17 @@ def topo_order(stages):
     return done
 def load_stage_graph_text(text): return topo_order(parse_stage_graph(load_yaml_text(text,"STAGE_YAML_PARSE")))
 def load_stage_graph(path): return load_stage_graph_text(Path(path).read_text(encoding="utf-8"))
+
+def execute_stage_graph(stages, handlers):
+    """Execute in topo order; a stage runs only after its requires have
+    completed, and every stage must have a host handler. Returns the
+    executed order. Ordering is enforced in execution, not just parsed."""
+    ordered=topo_order(stages); done=[]
+    for st in ordered:
+        missing=[r for r in st.requires if r not in done]
+        if missing:
+            raise Refusal("STAGE_ORDER",f"{st.id} before requires {missing}")
+        h=handlers.get(st.id)
+        if h is None: raise Refusal("STAGE_HANDLER",f"no handler for stage {st.id}")
+        h(st); done.append(st.id)
+    return done

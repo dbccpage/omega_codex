@@ -56,6 +56,31 @@ class LlmCallProvider:
             raise ProviderFailure(kind,msg) from e
         if not text.strip(): raise ProviderFailure("empty_content",seat.model_id)
         return Reply(text,usage or {},finish,entry[1])
+class ControlledProvider:
+    """One host-controlled adapter for every provider, fake or live:
+    same seat/prompt/reply validation on the offline and live paths.
+    implemented != integrated != validated live: origin is recorded,
+    research_status stays NOT_ESTABLISHED until a live run is checked."""
+    def __init__(self,inner,execution_origin=None):
+        self.inner=inner
+        self.execution_origin=execution_origin or (
+            "SYNTHETIC" if isinstance(inner,FakeProvider) else "LIVE")
+        if self.execution_origin not in ("SYNTHETIC","LIVE","HOST"):
+            raise Refusal("EXECUTION_ORIGIN",self.execution_origin)
+        self.calls=[]
+    def call(self,seat,prompt):
+        if not getattr(seat,"name","") or not getattr(seat,"model_id",""):
+            raise Refusal("SEAT_SHAPE","seat needs name+model_id")
+        if not isinstance(prompt,str) or not prompt.strip():
+            raise Refusal("PROMPT_SHAPE","prompt must be non-empty str")
+        if len(prompt)>200000: raise Refusal("INPUT_TOO_LARGE","prompt")
+        self.calls.append((seat.name,self.execution_origin))
+        reply=self.inner.call(seat,prompt)
+        if not isinstance(getattr(reply,"text",None),str) or not reply.text.strip():
+            raise ProviderFailure("empty_content",seat.name)
+        if not isinstance(getattr(reply,"usage",{}),dict):
+            raise ProviderFailure("provider_error","usage must be mapping")
+        return reply
 def _sha(b): return hashlib.sha256(b).hexdigest()
 def assemble_prompts(seats, state=None, prompt_texts=None, harness_receipt=None, candidate_text=""):
     prompt_texts=prompt_texts or {}
@@ -84,6 +109,8 @@ def run_round(round_dir, seats, provider, crucible_path, state=None, prompt_text
               required_next_keys=None, harness_timeout=120):
     required_next_keys=required_next_keys or REQUIRED_NEXT_KEYS
     rd=Path(round_dir); rd.mkdir(parents=True,exist_ok=True)
+    if not isinstance(provider,ControlledProvider):
+        provider=ControlledProvider(provider)
     files={}; usage={}; models={}
     def save(name,text):
         b=text.encode("utf-8"); (rd/name).write_bytes(b); files[name]=_sha(b)
@@ -132,6 +159,12 @@ def run_round(round_dir, seats, provider, crucible_path, state=None, prompt_text
         refusal={"code":"NEXT_ROUND_YAML_REFUSED","detail":"check-yaml timeout"}
     receipt={"authority_effect":None,"models":models,"usage":usage,"files":files,
              "harness_verdict":harness.get("verdict"),
+             "execution_origin":provider.execution_origin,
+             "mathematical_status":"NOT_ESTABLISHED",
+             "replay_level":"NOT_REPLAYED","research_status":"NOT_ESTABLISHED",
+             "integration_status":("offline_controlled_path" if
+                 provider.execution_origin=="SYNTHETIC" else
+                 "live_path_implemented_not_validated_by_this_receipt"),
              "terminal":"REFUSED" if refusal else "ROUND_COMPLETE","refusal":refusal}
     save("round_receipt.json",json.dumps(receipt,indent=2,sort_keys=True,default=str))
     receipt["files"]=files
@@ -162,8 +195,10 @@ def run_offline_pipeline(round_dir, examples_dir=None):
     examples=Path(examples_dir) if examples_dir else Path(__file__).parent/"examples"
     executed=[]; skipped=[]
     state=load_state(examples/"state.yaml"); executed.append("state_load")
-    graph=[s.id for s in load_stage_graph(examples/"controller.yaml")]
-    executed.append("stage_graph")
+    from .stage_graph import execute_stage_graph, load_stage_graph as _lsg
+    _stages=_lsg(examples/"controller.yaml"); graph=[s.id for s in _stages]
+    execute_stage_graph(_stages,{s.id:(lambda st: None) for s in _stages})
+    executed.append("stage_graph_order_enforced")
     roster=load_roster(examples/"roster.yaml"); seats=roster.preset("default")
     executed.append("roster_preset_offline_validation")
     validate_portfolio(state.portfolio,{o.id for o in state.operons})
@@ -176,9 +211,10 @@ def run_offline_pipeline(round_dir, examples_dir=None):
     proposal={"claim_id":"OFFLINE-SYNTH-01","synthetic":True,
               "claim":{"kind":"rational_identity","statement":true_stmt},
               "witness":{"kind":"rational_identity","statement":true_stmt}}
-    provider=FakeProvider({"constructor":[json.dumps(proposal)],
+    provider=ControlledProvider(FakeProvider({"constructor":[json.dumps(proposal)],
         "opposer":["1. Keep. No defect in the synthetic fixture."],
-        "consolidator":["synthetic next state follows"]})
+        "consolidator":["synthetic next state follows"]}),
+        execution_origin="SYNTHETIC")
     accountant=BudgetAccountant(40,0,0)
     seat_objs={n:Seat(n,seats[n].key if n in seats else "fake-model")
                for n in ("constructor","opposer","consolidator")}
@@ -191,7 +227,7 @@ def run_offline_pipeline(round_dir, examples_dir=None):
         ["1. Reject. False variant is false.\n"
          "WITNESS: rational: CLAIM_ID: OFFLINE-SYNTH-01; (1+1)**2 != 1**2 + 1",
          "1. Keep. True variant stands."],
-        None,intended_claim_id="OFFLINE-SYNTH-01")
+        None,intended_claim_id="OFFLINE-SYNTH-01",intended_statement=false_stmt)
     executed.append("opposition_valid_counterexample_classification")
     nxt=state.to_dict(); nxt["round_id"]=state.round_id+1
     nxt["budget"]["spent_calls"]=accountant.spent_calls
@@ -213,12 +249,18 @@ def run_offline_pipeline(round_dir, examples_dir=None):
     replay=replay_receipts(receipts,checker=checker)
     executed.append("independent_replay_checker_reexecution")
     prompt_cfg={"template":"offline_synthetic_v1","synthetic":True}
+    manifest_kw=dict(experiment_id="offline-synth-01",
+        problem={"claim_id":"OFFLINE-SYNTH-01","statement":true_stmt},
+        initial_state={"round_id":state.round_id},
+        checker_config=checker.config,
+        model_config={"models":["fake-model"]},
+        prompt_template="offline_synthetic_v1",execution_origin="SYNTHETIC")
     arms=(ArmConfig("mono","monolithic",("fake-model",),"offline_crucible",(1,2,3),
                     budget_calls=10,prompt_config=prompt_cfg,crucible_version="synthetic-1",
-                    checker_name=checker.name,checker_version=checker.version),
+                    checker_name=checker.name,checker_version=checker.version,**manifest_kw),
           ArmConfig("split","split",("fake-model",),"offline_crucible",(1,2,3),
                     budget_calls=10,prompt_config=prompt_cfg,crucible_version="synthetic-1",
-                    checker_name=checker.name,checker_version=checker.version))
+                    checker_name=checker.name,checker_version=checker.version,**manifest_kw))
     def ablation_runner(arm,seed):
         acc=BudgetAccountant(10,0,0); acc.reserve(3,0,label=f"ablation:{arm.name}:{seed}")
         stmt=true_stmt if arm.kind=="split" else false_stmt
@@ -228,13 +270,16 @@ def run_offline_pipeline(round_dir, examples_dir=None):
                     "witness":{"kind":"rational_identity","statement":stmt}},
                     "new_checked_operons":1,"diagnostic":arm.kind=="monolithic"},
                  5,10,0,receipts_path=path,checker=checker,accountant=acc,
-                 run_binding=ablation_run_binding(arm,seed,f"offline-{arm.name}-{seed}"))
+                 run_binding=ablation_run_binding(arm,seed,f"offline-{arm.name}-{seed}"),
+                 execution_origin="SYNTHETIC")
         return path
     ablation=run_ablation(arms[0],arms[1],ablation_runner,checker=checker)
     executed.append("ablation_paired_bound_receipts")
     bound_receipt={"round_id":state.round_id,"terminal":result["terminal"],
         "claim_bindings":[{"claim_id":"OFFLINE-SYNTH-01","claim":ingested["claim"],
             "witness":dict(ingested["witness"],claim_id="OFFLINE-SYNTH-01"),
+            "outcome":result["outcome"],"verdict":"PASS",
+            "execution_origin":"SYNTHETIC",
             "verification_level":replay["verification_level"]}]}
     binding=bind_receipt(bound_receipt,OFFLINE_LEDGER)
     card=atlas_card(binding); check_card(card,OFFLINE_LEDGER,bound_receipt)
@@ -243,6 +288,9 @@ def run_offline_pipeline(round_dir, examples_dir=None):
     skipped.append("live_model_calls: NOT_RUN (offline synthetic only)")
     skipped.append("lean_replay: NOT_RUN in offline pipeline (separate checker tests)")
     receipt={"authority_effect":None,"synthetic":True,
+        "execution_origin":"SYNTHETIC","research_status":"NOT_ESTABLISHED",
+        "mathematical_status":result["mathematical_status"],
+        "outcome":result["outcome"],
         "stages_executed":executed,"stages_skipped":skipped,
         "stage_graph_order":graph,"terminal":result["terminal"],
         "replay_level":replay["verification_level"],

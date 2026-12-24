@@ -1,4 +1,5 @@
 import pytest
+from dataclasses import replace
 from omega_engine.ablation import ArmConfig, ablation_run_binding, run_ablation
 from omega_engine.atlas import (parse_claim_ledger, bind_receipt, atlas_card,
                                 check_card, ledger_revision)
@@ -11,7 +12,11 @@ CHECKER=RationalIdentityChecker()
 def arms(seeds=(1,2,3)):
     kw=dict(budget_calls=10,prompt_config={"template":"synthetic_v1"},
             crucible_version="v1",checker_name=CHECKER.name,
-            checker_version=CHECKER.version)
+            checker_version=CHECKER.version,experiment_id="exp-1",
+            problem={"claim_id":"C1","statement":TRUE},
+            initial_state={"round_id":1},checker_config=CHECKER.config,
+            model_config={"models":list(MODELS)},
+            prompt_template="synthetic_v1",execution_origin="SYNTHETIC")
     return (ArmConfig("mono","monolithic",MODELS,"crucible_005",seeds,**kw),
             ArmConfig("split","split",MODELS,"crucible_005",seeds,**kw))
 def receipt_for(tmp_path, arm, seed, stmt, run_id=None, **kw):
@@ -74,20 +79,20 @@ def test_ablation_fabricated_terminal_refused(tmp_path):
         run_ablation(mono,split,runner,checker=CHECKER)
     assert e.value.code=="ABLATION_TERMINAL_MISMATCH"
 def test_ablation_duplicate_arm_name_refused():
-    mono,split=arms(); split.name="mono"
+    mono,split=arms(); split=replace(split,name="mono")
     with pytest.raises(Refusal) as e: run_ablation(mono,split,lambda a,s:"STALLED")
     assert e.value.code=="ABLATION_ARMS"
 def test_ablation_refusals():
     mono,split=arms(seeds=(1,2))
     with pytest.raises(Refusal) as e: run_ablation(mono,split,lambda a,s:"STALLED")
     assert e.value.code=="ABLATION_SEEDS"
-    mono,split=arms(); split.models=("other/model",)
+    mono,split=arms(); split=replace(split,models=("other/model",))
     with pytest.raises(Refusal) as e: run_ablation(mono,split,lambda a,s:"STALLED")
     assert e.value.code=="ABLATION_MODELS"
-    mono,split=arms(); split.seeds=(1,2,4)  # unpaired seeds
+    mono,split=arms(); split=replace(split,seeds=(1,2,4))  # unpaired seeds
     with pytest.raises(Refusal) as e: run_ablation(mono,split,lambda a,s:"STALLED")
     assert e.value.code=="ABLATION_SEEDS"
-    mono,split=arms(); split.budget_calls=11  # unequal budgets
+    mono,split=arms(); split=replace(split,budget_calls=11)  # unequal budgets
     with pytest.raises(Refusal) as e: run_ablation(mono,split,lambda a,s:"STALLED")
     assert e.value.code=="ABLATION_BUDGET"
 LEDGER="""# Ledger

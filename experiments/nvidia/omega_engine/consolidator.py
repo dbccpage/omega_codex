@@ -14,7 +14,8 @@ REFUSAL_CODES={"CONSOLIDATOR_EMPTY","CONSOLIDATOR_YAML","TYPE_ERROR","UNKNOWN_KE
  "PORTFOLIO_DUPLICATE","RANGE_ERROR","BUDGET_EXCEEDED","ANTIBODY_CAP_EXCEEDED",
  "DUPLICATE_DEAD_END","DUPLICATE_OPERON","BUDGET_NOT_MONOTONE","ROUND_NOT_ADVANCED",
  "UNKNOWN_MUTAGEN","DUPLICATE_MUTAGEN","SANCTUARY_ROUND","DUPLICATE_KEY","INPUT_TOO_LARGE",
- "ANTIBODY_REDEFINED","OPERON_REDEFINED","SANCTUARY_REDEFINED"}
+ "ANTIBODY_REDEFINED","OPERON_REDEFINED","SANCTUARY_REDEFINED",
+ "VERIFIED_RECORD_DISCARDED","DEAD_END_DISCARDED"}
 def extract_yaml(text):
     if not isinstance(text,str) or not text.strip():
         raise Refusal("CONSOLIDATOR_EMPTY","empty consolidator output")
@@ -55,6 +56,27 @@ def validate_consolidation(previous, raw_text, antibody_cap=5):
     for o in nxt.operons:
         if o.id in prev_op_text and prev_op_text[o.id]!=o.text:
             raise Refusal("OPERON_REDEFINED",o.id)
+    # custody: consolidation may add, never discard checked records
+    nxt_op={o.id:o.text for o in nxt.operons}
+    for o in previous.operons:
+        if o.id not in nxt_op:
+            raise Refusal("VERIFIED_RECORD_DISCARDED",
+                          f"operon {o.id} dropped by consolidation")
+    nxt_ab={a.id:a.definition for a in nxt.antibodies}
+    for a in previous.antibodies:
+        if a.id not in nxt_ab:
+            raise Refusal("VERIFIED_RECORD_DISCARDED",
+                          f"antibody {a.id} dropped by consolidation")
+    nxt_dead={d.id:d.text for d in nxt.dead_ends}
+    for d in previous.dead_ends:
+        if d.id not in nxt_dead or nxt_dead[d.id]!=d.text:
+            raise Refusal("DEAD_END_DISCARDED",
+                          f"dead end {d.id} dropped/redefined by consolidation")
+    nxt_sanc={x.idea_id for x in nxt.sanctuary}
+    for x in previous.sanctuary:
+        if x.idea_id not in nxt_sanc:
+            raise Refusal("VERIFIED_RECORD_DISCARDED",
+                          f"sanctuary {x.idea_id} dropped by consolidation")
     prev_sanc={x.idea_id:x.entered_round for x in previous.sanctuary}
     for x in nxt.sanctuary:
         if x.idea_id in prev_sanc and prev_sanc[x.idea_id]!=x.entered_round:

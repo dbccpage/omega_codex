@@ -20,6 +20,25 @@ from pathlib import Path
 from .errors import Refusal
 REJECTION_CLASSES=("ASSERTION_ONLY","MALFORMED_WITNESS","INVALID_WITNESS",
                    "CHECKER_FAILURE","VALID_COUNTEREXAMPLE")
+# Typed mathematical outcomes, independent of verdict/terminal/origin.
+OUTCOMES=("IDENTITY_PROVED","IDENTITY_REFUTED","COUNTEREXAMPLE_CHECKED",
+          "INSTANCE_CHECKED","INSTANCE_REFUTED","CLAIM_CHECKED",
+          "SYNTHETIC_ASSERTION","UNSUPPORTED","INCONCLUSIVE")
+REFUTATION_OUTCOMES=("IDENTITY_REFUTED","COUNTEREXAMPLE_CHECKED")
+EXECUTION_ORIGINS=("SYNTHETIC","LIVE","HOST")
+def status_fields(outcome,synthetic=False,execution_origin=None,replay_level="NOT_REPLAYED"):
+    """Independent fields; no one implies another. Synthetic VERIFIED
+    (a terminal, elsewhere) never implies live research status."""
+    origin=execution_origin or ("SYNTHETIC" if synthetic else "HOST")
+    if origin not in EXECUTION_ORIGINS: raise Refusal("EXECUTION_ORIGIN",str(origin))
+    math={"IDENTITY_PROVED":"PROVED","CLAIM_CHECKED":"CHECKED",
+          "INSTANCE_CHECKED":"INSTANCE_CHECKED",
+          "IDENTITY_REFUTED":"REFUTED","COUNTEREXAMPLE_CHECKED":"REFUTED",
+          "INSTANCE_REFUTED":"INSTANCE_REFUTED"}.get(outcome,"NOT_ESTABLISHED")
+    if synthetic: math="NOT_ESTABLISHED"
+    return {"mathematical_status":math,"execution_origin":origin,
+            "replay_level":replay_level,"research_status":"NOT_ESTABLISHED",
+            "authority_effect":None}
 def canonical(obj):
     """Canonical JSON-able form; floats and non-str keys refused (exactness)."""
     if obj is None or type(obj) in (str,int,bool): return obj
@@ -76,13 +95,21 @@ class VerificationResult:
     checker_name:str; checker_version:str; checker_config:dict
     verdict:str; evidence_class:str; rejection_class:str|None=None
     detail:str=""; synthetic:bool=False; authority:None=None
+    outcome:str="INCONCLUSIVE"; execution_origin:str|None=None
+    replay_level:str="NOT_REPLAYED"
     def __post_init__(self):
         if self.verdict not in ("PASS","FAIL","INCONCLUSIVE"):
             raise Refusal("VERIFIER_VERDICT",str(self.verdict))
         if self.rejection_class is not None and self.rejection_class not in REJECTION_CLASSES:
             raise Refusal("REJECTION_CLASS",str(self.rejection_class))
         if type(self.synthetic) is not bool: raise Refusal("TYPE_ERROR","synthetic must be bool")
+        if self.outcome not in OUTCOMES: raise Refusal("OUTCOME",str(self.outcome))
+        if self.synthetic and self.outcome not in ("SYNTHETIC_ASSERTION","INCONCLUSIVE","UNSUPPORTED"):
+            raise Refusal("OUTCOME","synthetic result cannot carry a mathematical outcome")
         object.__setattr__(self,"authority",None)
+        object.__setattr__(self,"_status",status_fields(
+            self.outcome,self.synthetic,self.execution_origin,self.replay_level))
+        object.__setattr__(self,"execution_origin",self._status["execution_origin"])
     def binds(self,request):
         return (self.request_id==request.request_id and self.claim_id==request.claim_id
                 and canonical(self.claim)==request.claim
@@ -90,20 +117,31 @@ class VerificationResult:
                 and self.checker_name==request.checker_name
                 and self.checker_version==request.checker_version
                 and canonical(self.checker_config)==request.checker_config)
+    @property
+    def status(self): return dict(self._status)
+    @property
+    def mathematical_status(self): return self._status["mathematical_status"]
+    @property
+    def research_status(self): return self._status["research_status"]
+    @property
+    def authority_effect(self): return None
     def to_dict(self):
         return {"request_id":self.request_id,"claim_id":self.claim_id,"claim":self.claim,
                 "witness":self.witness,"checker_name":self.checker_name,
                 "checker_version":self.checker_version,"checker_config":self.checker_config,
                 "verdict":self.verdict,"evidence_class":self.evidence_class,
                 "rejection_class":self.rejection_class,"detail":self.detail,
-                "synthetic":self.synthetic,"authority_effect":None}
+                "synthetic":self.synthetic,"outcome":self.outcome,**self._status}
     @classmethod
     def from_dict(cls,d):
         if not isinstance(d,dict): raise Refusal("RESULT_SHAPE","result must be mapping")
         return cls(d.get("request_id"),d.get("claim_id"),d.get("claim"),d.get("witness"),
                    d.get("checker_name"),d.get("checker_version"),d.get("checker_config") or {},
                    d.get("verdict"),d.get("evidence_class"),d.get("rejection_class"),
-                   d.get("detail",""),d.get("synthetic",False))
+                   d.get("detail",""),d.get("synthetic",False),
+                   outcome=d.get("outcome","INCONCLUSIVE"),
+                   execution_origin=d.get("execution_origin"),
+                   replay_level=d.get("replay_level","NOT_REPLAYED"))
 @dataclass
 class VerifierResult:
     """Legacy module-level result; not bound to a request, authorizes nothing."""
@@ -117,10 +155,14 @@ class Checker:
     def config(self): return {}
     def request(self,claim_id,claim,witness):
         return VerificationRequest(claim_id,claim,witness,self.name,self.version,self.config)
-    def _result(self,request,verdict,rejection=None,detail=""):
+    def _result(self,request,verdict,rejection=None,detail="",outcome=None):
+        if outcome is None:
+            outcome=("SYNTHETIC_ASSERTION" if self.synthetic else
+                     "CLAIM_CHECKED" if verdict=="PASS" else "INCONCLUSIVE")
         return VerificationResult(request.request_id,request.claim_id,request.claim,
             request.witness,request.checker_name,request.checker_version,
-            request.checker_config,verdict,self.evidence_class,rejection,detail,self.synthetic)
+            request.checker_config,verdict,self.evidence_class,rejection,detail,
+            self.synthetic,outcome=outcome)
     def _check_identity(self,request):
         if (request.checker_name!=self.name or request.checker_version!=self.version
                 or canonical(request.checker_config)!=canonical(self.config)):
@@ -265,8 +307,17 @@ class AlgebraicVerifier:
         except Refusal as e:
             return VerifierResult("INCONCLUSIVE","exact_algebraic",f"{e.code}: {e.message}")
 
+POLY_SEMANTICS={"domain":"Q^n, every variable unrestricted over Q",
+  "grammar":"polynomial: +,-,*, division by nonzero constant only, "
+            "natural power <=32, integer constants, variables",
+  "kind":"polynomial_identity","definedness":"total on Q^n",
+  "normalization":"exact Fraction coefficients, monomial->coefficient map",
+  "rational_functions":"unsupported: x/x=1 is not an unrestricted "
+                       "identity over Q (undefined at x=0)"}
 class RationalIdentityChecker(Checker):
-    name="rational_identity"; version="2"; evidence_class="exact_rational_identity"
+    name="rational_identity"; version="3"; evidence_class="exact_rational_identity"
+    @property
+    def config(self): return {"semantics":POLY_SEMANTICS}
     def check(self,request):
         bad=self._check_identity(request)
         if bad: return bad
@@ -279,23 +330,51 @@ class RationalIdentityChecker(Checker):
         if _norm_stmt(w["statement"])!=claim["statement"]:
             return self._result(request,"FAIL","INVALID_WITNESS",
                                 "witness statement substituted/unrelated to claim")
+        sem=claim.get("semantics")
+        if sem is not None and canonical(sem)!=canonical(POLY_SEMANTICS):
+            return self._result(request,"INCONCLUSIVE",None,
+                "claim semantics differ from checker semantics; unsupported",
+                outcome="UNSUPPORTED")
         try:
             if "==" not in claim["statement"]: raise Refusal("POLY_CLAIM","identity needs ==")
             lhs,rhs=claim["statement"].split("==",1)
             ok=_poly(lhs)==_poly(rhs)
         except Refusal as e:
+            if e.code=="POLY_DIV":
+                return self._result(request,"INCONCLUSIVE",None,
+                    "UNSUPPORTED rational function: division by non-constant; "
+                    "not an unrestricted polynomial identity over Q "
+                    "(definedness not total)",outcome="UNSUPPORTED")
             return self._result(request,"INCONCLUSIVE","MALFORMED_WITNESS",f"{e.code}: {e.message}")
-        if ok: return self._result(request,"PASS",None,"normal forms equal over Q")
-        return self._result(request,"FAIL","VALID_COUNTEREXAMPLE",
-                            "host normal forms differ: claim is false as stated")
+        if ok: return self._result(request,"PASS",None,
+            "polynomial normal forms equal over Q^n (total, exact)",
+            outcome="IDENTITY_PROVED")
+        return self._result(request,"FAIL",None,
+            "polynomial normal forms differ: identity refuted as stated; "
+            "no assignment witness is claimed",outcome="IDENTITY_REFUTED")
 class RationalClaimChecker(Checker):
-    name="rational_claim"; version="2"; evidence_class="exact_rational_claim"
+    """Scope is explicit: claim.scope='instance' (default for legacy
+    claims, labelled INSTANCE_*) checks one exact assignment in Q^n;
+    scope='universal' is UNSUPPORTED here (one binding proves no
+    universal). Undefined instances (division by zero) are INCONCLUSIVE,
+    never a counterexample."""
+    name="rational_claim"; version="3"; evidence_class="exact_rational_claim"
+    @property
+    def config(self): return {"semantics":{
+        "domain":"Q^n exact assignment","scope":"instance only",
+        "grammar":"+,-,*,/ (defined instances only), integer power |e|<=64",
+        "definedness":"division by zero is undefined -> INCONCLUSIVE"}}
     def check(self,request):
         bad=self._check_identity(request)
         if bad: return bad
         claim=request.claim; w=request.witness
         if claim.get("kind")!="rational_claim" or not claim.get("statement"):
             return self._result(request,"INCONCLUSIVE","MALFORMED_WITNESS","claim kind/statement")
+        scope=claim.get("scope","instance")
+        if scope!="instance":
+            return self._result(request,"INCONCLUSIVE",None,
+                f"scope {scope!r} unsupported: one exact binding does not "
+                "prove a universal claim",outcome="UNSUPPORTED")
         if not w or w.get("kind")!="rational_claim" or not isinstance(w.get("bindings"),dict):
             return self._result(request,"INCONCLUSIVE","MALFORMED_WITNESS","witness bindings missing")
         if "statement" in w and _norm_stmt(w["statement"])!=claim["statement"]:
@@ -317,10 +396,19 @@ class RationalClaimChecker(Checker):
                                               for k in sorted(bindings))
             ok=check_rational_claim(stmt)
         except Refusal as e:
+            if e.code=="WITNESS_DIV_ZERO":
+                return self._result(request,"INCONCLUSIVE",None,
+                    "undefined at witness bindings (division by zero); "
+                    "neither instance proof nor counterexample",
+                    outcome="UNSUPPORTED")
             return self._result(request,"INCONCLUSIVE","MALFORMED_WITNESS",f"{e.code}: {e.message}")
-        if ok: return self._result(request,"PASS",None,"exact rational evaluation true")
+        if ok: return self._result(request,"PASS",None,
+            "exact rational evaluation true at this instance only",
+            outcome="INSTANCE_CHECKED")
         return self._result(request,"FAIL","VALID_COUNTEREXAMPLE",
-                            "exact rational evaluation false at witness bindings")
+            "exact rational evaluation false at witness bindings in Q^n: "
+            "counterexample to the universal reading, instance refuted",
+            outcome="COUNTEREXAMPLE_CHECKED")
 class AlgebraicChecker(Checker):
     name="algebraic"; version="2"; evidence_class="exact_algebraic"
     def check(self,request):
@@ -339,9 +427,11 @@ class AlgebraicChecker(Checker):
             r=AlgebraicVerifier().verify(a,b,claim.get("d"),claim.get("coeffs"))
         except (Refusal,KeyError,TypeError) as e:
             return self._result(request,"INCONCLUSIVE","MALFORMED_WITNESS",str(e))
-        if r.verdict=="PASS": return self._result(request,"PASS",None,r.detail)
+        if r.verdict=="PASS": return self._result(request,"PASS",None,r.detail,
+                                                   outcome="CLAIM_CHECKED")
         if r.verdict=="FAIL":
-            return self._result(request,"FAIL","VALID_COUNTEREXAMPLE",r.detail)
+            return self._result(request,"FAIL","VALID_COUNTEREXAMPLE",r.detail,
+                                outcome="COUNTEREXAMPLE_CHECKED")
         return self._result(request,"INCONCLUSIVE","MALFORMED_WITNESS",r.detail)
 class CrucibleChecker(Checker):
     name="crucible"; version="2"; evidence_class="crucible_harness"
@@ -366,26 +456,53 @@ class CrucibleChecker(Checker):
             return self._result(request,"FAIL","INVALID_WITNESS",
                                 "candidate bytes substituted: sha256 mismatch")
         r=CrucibleVerifier(self.crucible_path,self.timeout).verify(str(p))
-        if r.verdict=="PASS": return self._result(request,"PASS",None,r.detail)
+        if r.verdict=="PASS": return self._result(request,"PASS",None,r.detail,
+                                                   outcome="CLAIM_CHECKED")
         if r.verdict=="FAIL":
-            return self._result(request,"FAIL","VALID_COUNTEREXAMPLE",r.detail)
+            return self._result(request,"FAIL","VALID_COUNTEREXAMPLE",r.detail,
+                                outcome="COUNTEREXAMPLE_CHECKED")
         return self._result(request,"INCONCLUSIVE","CHECKER_FAILURE",r.detail)
 class LeanChecker(Checker):
-    """Host-spec Lean check. Source is untrusted: no unapproved imports,
-    no #eval/#check/#print/sorry/admit/axiom in witness source; runs in a
-    scrubbed-env temp dir with timeout; host appends the axiom audit.
-    This is subprocess isolation, not a sandbox proof."""
-    name="lean_replay"; version="2"; evidence_class="lean_replay_axiom_audited"
+    """Host-spec Lean check, kernel-level type comparison.
+    The expected type is specified independently by the host (claim
+    .statement); the witness may contain exactly one theorem/lemma and
+    no def/notation/abbrev/instance/section commands that could change
+    elaboration. Comparison is of elaborated types: #check @decl in the
+    witness run vs #check @__host_expected for an axiom of the expected
+    type in a separate host-only run (textual statement match is only a
+    pre-filter). Toolchain version must equal expected_toolchain
+    (default: repo pin leanprover/lean4:v4.35.0) or INCONCLUSIVE.
+    Axiom policy is host-approved set only. Resource limits: timeout,
+    source size cap, scrubbed-env tempdir, no unapproved imports.
+    Subprocess isolation, not a sandbox proof. Synthetic stub binaries
+    are plumbing fixtures, separated by execution_origin in tests."""
+    name="lean_replay"; version="3"; evidence_class="lean_replay_axiom_audited"
     def __init__(self,lean_binary=None,approved_axioms=("propext","Quot.sound"),
-                 allowed_imports=(),timeout=120):
+                 allowed_imports=(),timeout=120,expected_toolchain="4.35.0",
+                 max_source_bytes=200000):
         self.lean=lean_binary or shutil.which("lean")
         self.approved_axioms=tuple(sorted(approved_axioms))
         self.allowed_imports=tuple(sorted(allowed_imports)); self.timeout=timeout
+        self.expected_toolchain=expected_toolchain
+        self.max_source_bytes=max_source_bytes
     @property
     def config(self):
         return {"lean_binary":self.lean,"approved_axioms":list(self.approved_axioms),
                 "allowed_imports":list(self.allowed_imports),"timeout":self.timeout,
+                "expected_toolchain":self.expected_toolchain,
+                "max_source_bytes":self.max_source_bytes,
+                "type_comparison":"elaborated #check type vs host expected type",
                 "isolation":"tempdir_scrubbed_env_no_unapproved_imports"}
+    def _run(self,source,env,td,filename):
+        f=Path(td)/filename; f.write_text(source,encoding="utf-8")
+        return subprocess.run([self.lean,str(f)],capture_output=True,text=True,
+                              timeout=self.timeout,env=env,cwd=td)
+    @staticmethod
+    def _checked_type(out,name):
+        # "#check @foo" prints "foo : <type>" possibly wrapped
+        m=re.search(rf"(?m)^{re.escape(name)}\s*:\s*(.+?)(?=\n\S|\Z)",out,re.S)
+        if not m: return None
+        return re.sub(r"\s+"," ",m.group(1)).strip()
     def check(self,request):
         bad=self._check_identity(request)
         if bad: return bad
@@ -399,6 +516,10 @@ class LeanChecker(Checker):
         if not w or w.get("kind")!="lean" or not isinstance(w.get("source"),str):
             return self._result(request,"INCONCLUSIVE","MALFORMED_WITNESS","witness source missing")
         source=w["source"]
+        if len(source.encode())>self.max_source_bytes:
+            return self._result(request,"INCONCLUSIVE",None,
+                f"source exceeds {self.max_source_bytes} byte resource limit",
+                outcome="UNSUPPORTED")
         if not source.strip() or all(not l.strip() or l.strip().startswith("--")
                                      for l in source.splitlines()):
             return self._result(request,"FAIL","MALFORMED_WITNESS","empty/comment-only source")
@@ -407,6 +528,13 @@ class LeanChecker(Checker):
         if re.search(r"(?m)^\s*#(eval|check|print|reduce)\b",source):
             return self._result(request,"FAIL","INVALID_WITNESS",
                                 "host commands forbidden in witness source")
+        if re.search(r"(?m)^\s*(def|abbrev|instance|notation|macro|syntax|"
+                     r"section|namespace|variable|open|set_option|attribute|"
+                     r"structure|class|inductive|universe)\b",source):
+            return self._result(request,"FAIL","INVALID_WITNESS",
+                "elaboration-changing commands forbidden in witness source "
+                "(def/notation/namespace/...): type must elaborate under "
+                "host terms only")
         imports=re.findall(r"(?m)^\s*import\s+([\w.]+)\s*$",source)
         if not set(imports)<=set(self.allowed_imports):
             return self._result(request,"FAIL","INVALID_WITNESS",
@@ -421,7 +549,7 @@ class LeanChecker(Checker):
                                 f"declaration {name} != expected {claim['declaration']}")
         if _norm_stmt(stmt)!=_norm_stmt(claim["statement"]):
             return self._result(request,"FAIL","INVALID_WITNESS",
-                                "statement does not correspond to host spec")
+                                "statement text does not correspond to host spec")
         if not self.lean:
             return self._result(request,"INCONCLUSIVE","CHECKER_FAILURE",
                                 "lean binary absent; NOT_RUN")
@@ -431,12 +559,19 @@ class LeanChecker(Checker):
                                timeout=30,env=env)
             toolchain=(ver.stdout or ver.stderr or "").strip().splitlines()
             toolchain=toolchain[0] if toolchain else "unknown"
+            mver=re.search(r"version ([0-9]+\.[0-9]+\.[0-9]+)",toolchain)
+            actual=mver.group(1) if mver else None
+            if self.expected_toolchain and actual!=self.expected_toolchain:
+                return self._result(request,"INCONCLUSIVE","CHECKER_FAILURE",
+                    f"toolchain mismatch: expected {self.expected_toolchain} "
+                    f"(repo pin), binary reports {actual or toolchain!r}; NOT_RUN")
             with tempfile.TemporaryDirectory(prefix="omega-lean-") as td:
-                f=Path(td)/"Witness.lean"
-                f.write_text(source.rstrip()+"\n#print axioms "+name+"\n",encoding="utf-8")
                 env["HOME"]=td
-                r=subprocess.run([self.lean,str(f)],capture_output=True,text=True,
-                                 timeout=self.timeout,env=env,cwd=td)
+                r=self._run(source.rstrip()+"\n#check @"+name+
+                            "\n#print axioms "+name+"\n",env,td,"Witness.lean")
+                host_src=("axiom __host_expected : ("+claim["statement"]+")\n"
+                          "#check @__host_expected\n")
+                h=self._run(host_src,env,td,"HostExpected.lean")
         except subprocess.TimeoutExpired:
             return self._result(request,"INCONCLUSIVE","CHECKER_FAILURE","lean timeout")
         except OSError as e:
@@ -449,6 +584,10 @@ class LeanChecker(Checker):
         if r.returncode!=0:
             return self._result(request,"FAIL","INVALID_WITNESS",
                                 detail+" "+out.strip()[-300:])
+        if h.returncode!=0:
+            return self._result(request,"INCONCLUSIVE","CHECKER_FAILURE",
+                detail+" host expected type does not elaborate: "+
+                ((h.stdout or "")+(h.stderr or "")).strip()[-200:])
         m=re.search(r"depends on axioms:\s*\[([^\]]*)\]",out)
         if "does not depend on any axioms" in out:
             axioms=[]
@@ -460,8 +599,19 @@ class LeanChecker(Checker):
         unapproved=[a for a in axioms if a not in self.approved_axioms]
         if unapproved:
             return self._result(request,"FAIL","INVALID_WITNESS",
-                                detail+f" unapproved axioms {unapproved}")
-        return self._result(request,"PASS",None,detail+f" axioms={axioms}")
+                detail+f" unapproved axioms {unapproved} (policy {list(self.approved_axioms)})")
+        got=self._checked_type(out,name)
+        want=self._checked_type((h.stdout or "")+(h.stderr or ""),"__host_expected")
+        if got is None or want is None:
+            return self._result(request,"INCONCLUSIVE","CHECKER_FAILURE",
+                                detail+" elaborated type unavailable; NOT_RUN audit")
+        if got!=want:
+            return self._result(request,"FAIL","INVALID_WITNESS",
+                detail+f" elaborated type mismatch: witness {got!r} != "
+                       f"host expected {want!r}")
+        return self._result(request,"PASS",None,
+            detail+f" elaborated_type={got!r} axioms={axioms}",
+            outcome="CLAIM_CHECKED")
 class CrucibleVerifier:
     name="crucible"
     def __init__(self, crucible_path, timeout=60):
@@ -485,16 +635,19 @@ class LeanReplayVerifier:
     """Legacy file entry; without host declaration+statement spec it is
     INCONCLUSIVE — unrestricted generated source is never just run."""
     name="lean_replay"
-    def __init__(self, lean_binary=None, timeout=120, approved_axioms=("propext","Quot.sound")):
+    def __init__(self, lean_binary=None, timeout=120, approved_axioms=("propext","Quot.sound"),
+                 expected_toolchain="4.35.0"):
         self.lean=lean_binary or shutil.which("lean"); self.timeout=timeout
         self.approved_axioms=approved_axioms
+        self.expected_toolchain=expected_toolchain
     def verify(self, path, expected_declaration=None, expected_statement=None):
         p=Path(path)
         if not p.is_file(): return VerifierResult("INCONCLUSIVE","lean_replay","missing file")
         if not expected_declaration or not expected_statement:
             return VerifierResult("INCONCLUSIVE","lean_replay",
                 "no host declaration/statement spec; unrestricted source not run")
-        checker=LeanChecker(self.lean,self.approved_axioms,(),self.timeout)
+        checker=LeanChecker(self.lean,self.approved_axioms,(),self.timeout,
+                            expected_toolchain=self.expected_toolchain)
         req=checker.request("lean-file",{"kind":"lean","declaration":expected_declaration,
             "statement":expected_statement},
             {"kind":"lean","source":p.read_text(encoding="utf-8",errors="replace")})

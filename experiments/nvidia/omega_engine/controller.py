@@ -18,7 +18,8 @@ import hashlib, json
 from pathlib import Path
 from .errors import Refusal, ProviderFailure, require_int, MAX_TEXT
 from .gate import gate
-from .verifiers import VerificationRequest, VerificationResult, canonical, canonical_json
+from .verifiers import (VerificationRequest, VerificationResult, canonical,
+    canonical_json, REFUTATION_OUTCOMES, status_fields)
 class BudgetAccountant:
     """Host-owned pre-call reservation. cost_units are exact accounting
     units, not currency; token_units are a separate budget dimension."""
@@ -83,7 +84,7 @@ def _verify_round(out, checker):
     ver=out.get("verification")
     if ver is None:
         return None,{"verification":None,"verdict_source":"none","synthetic":False,
-                     "rejection_class":None}
+                     "rejection_class":None,"outcome":"INCONCLUSIVE"}
     if checker is None:
         raise Refusal("VERDICT_UNAUTHENTICATED","verification supplied but no host checker wired")
     if not isinstance(ver,dict): raise Refusal("VERIFICATION_SHAPE","verification must be mapping")
@@ -99,9 +100,10 @@ def _verify_round(out, checker):
     return gate_verdict,{"verification":{"request":request.to_dict(),"result":result.to_dict()},
         "verdict_source":f"host_checker:{checker.name}@{checker.version}",
         "synthetic":result.synthetic,"rejection_class":result.rejection_class,
-        "host_verdict":result.verdict}
+        "outcome":result.outcome,"host_verdict":result.verdict}
 def run_loop(runner, max_rounds, budget_calls, budget_cost_units, stall_k=3, receipts_path=None,
-             checker=None, accountant=None, run_binding=None, budget_token_units=0):
+             checker=None, accountant=None, run_binding=None, budget_token_units=0,
+             execution_origin="SYNTHETIC"):
     for n,v in [("max_rounds",max_rounds),("budget_calls",budget_calls),
                 ("budget_cost_units",budget_cost_units),("stall_k",stall_k),
                 ("budget_token_units",budget_token_units)]:
@@ -111,6 +113,8 @@ def run_loop(runner, max_rounds, budget_calls, budget_cost_units, stall_k=3, rec
             or accountant.max_cost_units!=budget_cost_units
             or accountant.max_token_units!=budget_token_units):
         raise Refusal("BUDGET_MISMATCH","accountant maxima must equal loop budgets")
+    if execution_origin not in ("SYNTHETIC","LIVE","HOST"):
+        raise Refusal("EXECUTION_ORIGIN",str(execution_origin))
     accounting_source="host_accountant" if accountant is not None else "runner_asserted"
     records=[{"type":"header","max_rounds":max_rounds,"budget_calls":budget_calls,
               "budget_cost_units":budget_cost_units,"budget_token_units":budget_token_units,
@@ -119,7 +123,8 @@ def run_loop(runner, max_rounds, budget_calls, budget_cost_units, stall_k=3, rec
                           "config":checker.config,"synthetic":checker.synthetic}
                          if checker else None),
               "run_binding":canonical(run_binding) if run_binding else None,
-              "authority_effect":None}]
+              "execution_origin":execution_origin,
+              "research_status":"NOT_ESTABLISHED","authority_effect":None}]
     spent_calls=spent_cost=0; since_progress=0; prev_portfolio=None; terminal=None; reason=""
     for rnd in range(1,max_rounds+1):
         pre_exhausted=(accountant.exhausted if accountant is not None
@@ -133,17 +138,20 @@ def run_loop(runner, max_rounds, budget_calls, budget_cost_units, stall_k=3, rec
                 "new_checked_operons":0,"portfolio":prev_portfolio,"diagnostic":False,
                 "calls_used":0,"cost_units":0,"token_units":0,
                 "accounting":accountant.snapshot() if accountant else None,
-                "budget_exhausted":True,"stalled":False,"terminal":terminal,"reason":reason})
+                "budget_exhausted":True,"stalled":False,"terminal":terminal,"reason":reason,
+                "execution_origin":execution_origin,"research_status":"NOT_ESTABLISHED",
+                "authority_effect":None})
             break
         out=runner(rnd)
         if not isinstance(out,dict): raise Refusal("RUNNER_OUTPUT","runner must return a mapping")
         verdict,fields=_verify_round(out,checker)
         effective=bool(out.get("effective_reject",False))
         if effective and not (fields.get("host_verdict")=="FAIL"
-                              and fields.get("rejection_class")=="VALID_COUNTEREXAMPLE"
+                              and fields.get("outcome") in REFUTATION_OUTCOMES
                               and not fields.get("synthetic")):
             raise Refusal("EFFECTIVE_REJECT_UNAUTHENTICATED",
-                "effective_reject requires host FAIL with VALID_COUNTEREXAMPLE")
+                "effective_reject requires host FAIL with typed refutation "
+                "outcome IDENTITY_REFUTED/COUNTEREXAMPLE_CHECKED")
         runner_calls=require_int(out.get("calls_used",0),"calls_used")
         runner_cost=require_int(out.get("cost_units",0),"cost_units")
         if runner_calls<0 or runner_cost<0: raise Refusal("RANGE_ERROR","negative usage")
@@ -176,7 +184,8 @@ def run_loop(runner, max_rounds, budget_calls, budget_cost_units, stall_k=3, rec
         records.append({"type":"round","round":rnd,"harness_verdict":gate_verdict,
             "host_verdict":fields.get("host_verdict"),
             "verdict_source":fields["verdict_source"],"synthetic":fields["synthetic"],
-            "rejection_class":fields["rejection_class"],"verification":fields["verification"],
+            "rejection_class":fields["rejection_class"],"outcome":fields.get("outcome"),
+            "verification":fields["verification"],
             "effective_reject":effective,"new_checked_operons":new_checked,
             "portfolio":portfolio,"diagnostic":bool(out.get("diagnostic",False)),
             "calls_used":calls,"cost_units":cost,
@@ -199,10 +208,15 @@ def run_loop(runner, max_rounds, budget_calls, budget_cost_units, stall_k=3, rec
         prev=r["record_hash"]; chained.append(r)
     if receipts_path:
         Path(receipts_path).write_text("\n".join(_canon(r) for r in chained)+"\n",encoding="utf-8")
+    last_outcome=next((r.get("outcome") for r in reversed(chained)
+                       if r.get("outcome")),None) or "INCONCLUSIVE"
+    fields=status_fields(last_outcome,
+        synthetic=(execution_origin=="SYNTHETIC"),
+        execution_origin=execution_origin)
     return {"terminal":terminal,"reason":reason,"rounds":len(chained)-1,
             "spent_calls":spent_calls,"spent_cost_units":spent_cost,
-            "accounting_source":accounting_source,
-            "records":chained,"authority_effect":None}
+            "accounting_source":accounting_source,"outcome":last_outcome,
+            **fields,"records":chained}
 def replay_receipts(path, checker=None):
     text=Path(path).read_text(encoding="utf-8")
     if len(text)>MAX_TEXT: raise Refusal("INPUT_TOO_LARGE","receipt file too large")
@@ -258,7 +272,8 @@ def replay_receipts(path, checker=None):
                 continue
             if res.binds(req) and res.verdict==verdict and not res.synthetic \
                     and header.get("accounting_source")=="host_accountant" \
-                    and (not need_counter or res.rejection_class=="VALID_COUNTEREXAMPLE"):
+                    and (not need_counter or res.outcome in REFUTATION_OUTCOMES
+                         or res.rejection_class=="VALID_COUNTEREXAMPLE"):
                 return True
         return False
     if terminal=="VERIFIED" and not bound_round("PASS"):
@@ -266,7 +281,7 @@ def replay_receipts(path, checker=None):
                       "VERIFIED without bound non-synthetic host-checker PASS + host accounting")
     if terminal=="OPEN_OBSTRUCTION" and not bound_round("FAIL",need_counter=True):
         raise Refusal("RECEIPT_UNAUTHENTICATED",
-                      "OPEN_OBSTRUCTION without bound VALID_COUNTEREXAMPLE")
+                      "OPEN_OBSTRUCTION without bound typed refutation")
     level="TRANSITION_REPLAYED"; reexecuted=False; mismatches=[]
     if checker is not None:
         ver_rounds=[r for r in rounds if isinstance(r.get("verification"),dict)]
@@ -288,14 +303,21 @@ def replay_receipts(path, checker=None):
                 fresh=checker.check(req)
                 if not fresh.binds(req) or fresh.verdict!=recorded.verdict \
                         or fresh.rejection_class!=recorded.rejection_class \
+                        or fresh.outcome!=recorded.outcome \
                         or fresh.synthetic!=recorded.synthetic:
                     ok=False; mismatches.append(
                         f"round {r.get('round')}: recorded {recorded.verdict}/"
                         f"{recorded.rejection_class} reexecuted {fresh.verdict}/{fresh.rejection_class}")
             reexecuted=ok
             level="CHECKER_REEXECUTED" if ok else "UNVERIFIED"
+    last_outcome=next((r.get("outcome") for r in reversed(rounds)
+                       if r.get("outcome")),None) or "INCONCLUSIVE"
+    origin=header.get("execution_origin","SYNTHETIC")
+    fields=status_fields(last_outcome,synthetic=(origin=="SYNTHETIC"),
+                         execution_origin=origin,replay_level=level)
     return {"terminal":terminal,"rounds":len(rounds),
             "verification_level":level,"receipt_consistent":True,
             "transition_replayed":True,"checker_reexecuted":reexecuted,
+            "outcome":last_outcome,**fields,
             "mismatches":mismatches,"header":header,"records":records,
-            "run_binding":header.get("run_binding"),"authority_effect":None}
+            "run_binding":header.get("run_binding")}
