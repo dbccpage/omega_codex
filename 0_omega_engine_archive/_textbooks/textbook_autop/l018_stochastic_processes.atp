@@ -1,0 +1,43 @@
+// L018: Stochastic Processes
+// Domain: Probability / Analysis — Brownian motion, martingales, Ito calculus
+// Dependency: L015 (Measure-Theoretic Probability), L016 (Probability)
+//
+// Mapping:
+//   sheaf Filtrations            -> increasing sigma-algebras (information flow)
+//   operator brownian_motion     -> Wiener process W_t
+//   morphism ito_integral        -> stochastic integration ∫ H dW
+//   manifold PathSpace           -> space of continuous sample paths
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Filtrations — Information Flow
+// ////////////////////////////////////////////////////////////////////////////
+sheaf Filtrations(ProbabilitySpace) where
+  section adapted_process : Filtrations(ProbabilitySpace)
+  section stopping_time : Filtrations(ProbabilitySpace)
+  proof right_continuity : forall F_t, F_t_eq_intersection_F_t_plus_eps
+  proof martingale_property : forall M adapted, E_M_t_given_F_s_eq_M_s
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Brownian Motion — Wiener Process
+// ////////////////////////////////////////////////////////////////////////////
+operator brownian_motion : PathSpace -> PathSpace where
+  brownian_motion(t) = W_t
+  proof independent_increments : forall s_lt_t, W_t_minus_W_s_indep_of_F_s
+  proof gaussian_increments : forall s_lt_t, W_t_minus_W_s_is_normal_0_t_minus_s
+  proof continuous_paths : forall omega, t_to_W_t_omega_is_continuous_a_s
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Ito Integral — Stochastic Integration
+// ////////////////////////////////////////////////////////////////////////////
+morphism ito_integral : Filtrations(ProbabilitySpace) -> Filtrations(ProbabilitySpace) where
+  ito_integral(H) = integral_H_dW
+  proof ito_isometry : forall H, E_int_H_dW_sq_eq_E_int_H_sq_dt
+  proof ito_lemma : forall f_C2, df_eq_f_prime_dX_plus_half_f_dblprime_dX_sq
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Path Space — Continuous Sample Paths
+// ////////////////////////////////////////////////////////////////////////////
+manifold PathSpace : Dim(100) where
+  section normal_distribution : PathSpace
+  section bayesian_posterior : PathSpace
+  proof kolmogorov_extension : forall consistent_finite_dim, process_exists_on_path_space
