@@ -11029,7 +11029,7 @@ experiments/ir_and_grsrqmbell/lean/lean-toolchain
 
 Inspect the corresponding formalizations in:
 
-atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/
+atlas/ANA-000-ONE-ALEPH/
 lean4/One/3.3.IrLedgerCore.lean
 lean4/One/3.4.IrLedgerCounterexamples.lean
 

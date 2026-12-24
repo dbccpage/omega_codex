@@ -187,8 +187,8 @@ without the signed distinction.
 ## Stable claim ledger
 
 Each row gives the evidence level of the stated claim. For mixed rows, the linked declaration covers the part identified as Lean-verified. The other parts trace to the original arguments. ANA-666 shares the matching
-[`One.IrLedger` definitions and theorems](../../atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4/One/3.3.IrLedgerCore.lean)
-and [`One.IrLedgerCounterexamples` witnesses](../../atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4/One/3.4.IrLedgerCounterexamples.lean). The ANA-666 counterexamples are the source used by the native Aleph bridge.
+[`One.IrLedger` definitions and theorems](../../atlas/ANA-000-ONE-ALEPH/lean4/One/3.3.IrLedgerCore.lean)
+and [`One.IrLedgerCounterexamples` witnesses](../../atlas/ANA-000-ONE-ALEPH/lean4/One/3.4.IrLedgerCounterexamples.lean). The ANA-666 counterexamples are the source used by the native Aleph bridge.
 
 | ID | Validity | Novelty | Result and boundary | Standalone Lean |
 | --- | --- | --- | --- | --- |
@@ -300,7 +300,7 @@ clock records outside those supplied models remains open.
 
 ### One and Aleph ownership
 
-The [ANA-666 paper](../../atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/paper.md#independent-memory-for-a-future-comparison)
+The [ANA-666 paper](../../atlas/ANA-000-ONE-ALEPH/paper.md#independent-memory-for-a-future-comparison)
 records the sprint beside the existing One and Aleph account. All 40
 One modules remain in the paper's Lean package. The integration uses
 the ANA-666 IR ledger files in place as the source of contextual
@@ -333,8 +333,8 @@ check transitive dependencies.
 | --- | ---: | --- |
 | `lake -d experiments/ir_and_grsrqmbell/lean build` at the unmodified base | 1 | Stale nested imports prevented a full build. |
 | `lake -d experiments/ir_and_grsrqmbell/lean clean && lake -d experiments/ir_and_grsrqmbell/lean build` | 0 | Clean 17-job build, 75 named audit lines, and all 669 package declarations checked, including 280 theorem constants. |
-| `lake -d atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4 clean && lake -d atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4 build` | 0 | Clean 43-job build with the package's 764 named audit lines. |
-| `lake -d atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4 env lean /workspace/work/OneAudit.lean` | 0 | Supplemental sweep of all 40 One files and their root: 16,882 declarations, including 6,534 theorem constants. |
+| `lake -d atlas/ANA-000-ONE-ALEPH/lean4 clean && lake -d atlas/ANA-000-ONE-ALEPH/lean4 build` | 0 | Clean 43-job build with the package's 764 named audit lines. |
+| `lake -d atlas/ANA-000-ONE-ALEPH/lean4 env lean /workspace/work/OneAudit.lean` | 0 | Supplemental sweep of all 40 One files and their root: 16,882 declarations, including 6,534 theorem constants. |
 | `lake -d fm/lean build IndependentComparison` | 0 | Target and dependencies checked by the scoped 11-job replay. |
 | `lake -d fm/lean env lean /workspace/work/FmAudit.lean` | 0 | Supplemental sweep of the integrated module, the shared comparison module and the two ANA-666 ledger modules: 687 declarations, including 294 theorem constants. |
 | `python experiments/ir_and_grsrqmbell/check_two_ship_memory.py` | 0 | Independent Hamilton-coordinate replay of all 64 history pairs under each control menu. |

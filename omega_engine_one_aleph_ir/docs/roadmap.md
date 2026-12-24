@@ -29,7 +29,7 @@ Review challenge to Draft 0.1:
 
 ### M00 — Reproducible Baseline (`CHECKED` with recorded blockers)
 
-- **Inputs:** `omega_engine_one_aleph_ir/`, `src/aleph/ir/`, `atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4/One/`, `fm/lean/Aleph/` (1,102 `.lean` files, 802 `.olean` files under `v4.33.0`), `fm/lean/Math/` (200,833 `.lean` files under `v4.34.1`).
+- **Inputs:** `omega_engine_one_aleph_ir/`, `src/aleph/ir/`, `atlas/ANA-000-ONE-ALEPH/lean4/One/`, `fm/lean/Aleph/` (1,102 `.lean` files, 802 `.olean` files under `v4.33.0`), `fm/lean/Math/` (200,833 `.lean` files under `v4.34.1`).
 - **Outputs:** Executed test inventory, 58-declaration `Aleph.«0.0.0.0.3.Obstruction»` JSONL baseline, `benchmarks.jsonl` rows, defect list.
 - **Mathematical obligations:** Reuse existing `One/Core.lean`, `One/AlephIR.lean`, `ComponentBoundary.lean`; no new axioms or `sorry`.
 - **Implementation owners:** Existing Python (`omega_engine_one_aleph_ir/aleph_ir/`), Rust (`src/aleph/ir`), Lean (`One/`, `fm/lean/Aleph/`).

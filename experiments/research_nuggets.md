@@ -140,7 +140,7 @@ joint correlators cannot factor through that score. The positive witness
 uses explicit matrices. The exclusion has the terms of
 `GramRealizesScaled`; a reduction from general quantum observables to
 those terms remains open in this development.
-[Historical Lean module](../atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4/Historical/MinusOneToToe.lean)
+[Historical Lean module](../atlas/ANA-000-ONE-ALEPH/lean4/Historical/MinusOneToToe.lean)
 
 ## Three small tests for a proposed quotient
 
@@ -160,7 +160,7 @@ those terms remains open in this development.
   The example makes the surviving distinction measurable before and after
   the extra equation.
 
-[Historical factoring, confluence, and cochain checks](../atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4/Historical/MinusOneToToe.lean)
+[Historical factoring, confluence, and cochain checks](../atlas/ANA-000-ONE-ALEPH/lean4/Historical/MinusOneToToe.lean)
 
 ## Reusing checked constructions
 
