@@ -10,18 +10,18 @@ One example where that distinction matters is `phase_damping_coherence_three_ste
 
 | Declaration | Historical axiom report |
 |---|---|
-| [`HilbertWalk.PhaseFiber.relative_phase_in_fiber`](../../../../lean4/PhaseFiber.lean#L44) | [`Quot.sound`](../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) |
-| [`SuperpositionQuotientFiber.fiber_exceeds_global_gauge_orbit`](../../../../lean4/QuotientFiber.lean#L53) | No matching report in the scanned receipt directory |
-| [`Superposition.beam_splitter_interference_expansion`](../../../../lean4/Superposition.lean#L64) | No matching report in the scanned receipt directory |
-| [`Superposition.sorkin_third_order_interference_vanishes`](../../../../lean4/Superposition.lean#L96) | No matching report in the scanned receipt directory |
-| [`InterferenceNonL1Resource.deficit_eq_cross_term`](../../../../lean4/InterferenceDeficit.lean#L33) | [`Quot.sound`, `propext`](../../evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json) |
-| [`InterferenceNonL1Resource.L1_cannot_compute_interference`](../../../../lean4/InterferenceDeficit.lean#L46) | [Empty list](../../evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json) |
-| [`HilbertWalk.InterferenceNonDescent.no_descent_through_fiber`](../../../../lean4/InterferenceNonDescent.lean#L48) | [`Quot.sound`](../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) |
-| [`HilbertWalk.InterferenceNonDescent.mix_separates`](../../../../lean4/InterferenceNonDescent.lean#L35) | [Empty list](../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) |
-| [`PhaseBlindFiber.no_descent`](../../../../lean4/PhaseBlindFiber.lean#L124) | [`Classical.choice`, `Quot.sound`, `propext`](../../evidence/lean_receipts/pfp_batch01_lean_replay.json) |
-| [`ReportFiberDescent.unique_decoder_iff`](../../../../lean4/ReportFiberDescent.lean#L9) | [`Classical.choice`, `Quot.sound`](../../evidence/lean_receipts/campaign_pgw-wdp-bridge-report-fiber-observer_lean_replay.json) |
-| [`ReportFiberDescent.postprocess_obstruction`](../../../../lean4/ReportFiberDescent.lean#L29) | [Empty list](../../evidence/lean_receipts/campaign_pgw-wdp-bridge-report-fiber-observer_lean_replay.json) |
-| [`BornRedundancy.descent_compatible_iff_row_sparse`](../../../../lean4/BornRedundancy.lean#L299) | [`Quot.sound`, `propext`](../../evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json) |
-| [`HilbertWalk.RationalSector.rational_finegraining_exists`](../../../../lean4/RationalSector.lean#L26) | [Empty list](../../evidence/lean_receipts/lean_replay_campaign_finite_qm_dynamics.json) |
-| [`HilbertWalk.RationalSector.witness_poly_has_no_candidate_rational_root`](../../../../lean4/RationalSector.lean#L73) | [Empty list](../../evidence/lean_receipts/lean_replay_campaign_finite_qm_dynamics.json) |
+| [`HilbertWalk.PhaseFiber.relative_phase_in_fiber`](../../../../fm/lean/Math/QuantumInfo/PhaseFiber.lean#L44) | [`Quot.sound`](../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) |
+| [`SuperpositionQuotientFiber.fiber_exceeds_global_gauge_orbit`](../../../../fm/lean/Math/QuantumInfo/QuotientFiber.lean#L53) | No matching report in the scanned receipt directory |
+| [`Superposition.beam_splitter_interference_expansion`](../../../../fm/lean/Math/QuantumInfo/Superposition.lean#L64) | No matching report in the scanned receipt directory |
+| [`Superposition.sorkin_third_order_interference_vanishes`](../../../../fm/lean/Math/QuantumInfo/Superposition.lean#L96) | No matching report in the scanned receipt directory |
+| [`InterferenceNonL1Resource.deficit_eq_cross_term`](../../../../fm/lean/Math/QuantumInfo/InterferenceDeficit.lean#L33) | [`Quot.sound`, `propext`](../../evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json) |
+| [`InterferenceNonL1Resource.L1_cannot_compute_interference`](../../../../fm/lean/Math/QuantumInfo/InterferenceDeficit.lean#L46) | [Empty list](../../evidence/lean_receipts/lean_replay_campaign_finite_qm_structure.json) |
+| [`HilbertWalk.InterferenceNonDescent.no_descent_through_fiber`](../../../../fm/lean/Math/QuantumInfo/InterferenceNonDescent.lean#L48) | [`Quot.sound`](../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) |
+| [`HilbertWalk.InterferenceNonDescent.mix_separates`](../../../../fm/lean/Math/QuantumInfo/InterferenceNonDescent.lean#L35) | [Empty list](../../evidence/lean_receipts/lean_replay_campaign_finite_qm_core.json) |
+| [`PhaseBlindFiber.no_descent`](../../../../fm/lean/Math/QuantumInfo/PhaseBlindFiber.lean#L124) | [`Classical.choice`, `Quot.sound`, `propext`](../../evidence/lean_receipts/pfp_batch01_lean_replay.json) |
+| [`ReportFiberDescent.unique_decoder_iff`](../../../../fm/lean/Math/InformationTheory/ReportFiberDescent.lean#L9) | [`Classical.choice`, `Quot.sound`](../../evidence/lean_receipts/campaign_pgw-wdp-bridge-report-fiber-observer_lean_replay.json) |
+| [`ReportFiberDescent.postprocess_obstruction`](../../../../fm/lean/Math/InformationTheory/ReportFiberDescent.lean#L29) | [Empty list](../../evidence/lean_receipts/campaign_pgw-wdp-bridge-report-fiber-observer_lean_replay.json) |
+| [`BornRedundancy.descent_compatible_iff_row_sparse`](../../../../fm/lean/Math/QuantumInfo/BornRedundancy.lean#L299) | [`Quot.sound`, `propext`](../../evidence/lean_receipts/lean_replay_campaign_l1_to_l2.json) |
+| [`HilbertWalk.RationalSector.rational_finegraining_exists`](../../../../fm/lean/Math/QuantumInfo/RationalSector.lean#L26) | [Empty list](../../evidence/lean_receipts/lean_replay_campaign_finite_qm_dynamics.json) |
+| [`HilbertWalk.RationalSector.witness_poly_has_no_candidate_rational_root`](../../../../fm/lean/Math/QuantumInfo/RationalSector.lean#L73) | [Empty list](../../evidence/lean_receipts/lean_replay_campaign_finite_qm_dynamics.json) |
 | [`FiniteQFTAndGravity.phase_damping_coherence_three_steps`](../../../../lean4/FiniteQFTAndGravity.lean#L524) | [`propext`, `Classical.choice`, `Quot.sound`](../../evidence/lean_receipts/lean_replay_campaign_finite_qcd.json) |

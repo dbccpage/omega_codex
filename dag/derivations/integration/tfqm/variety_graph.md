@@ -6,8 +6,8 @@ record TFQ-2640 and TFQ-2653 through TFQ-2655.
 
 | TFQM record | Codex evidence |
 | --- | --- |
-| TFQ-2640 | [Imported Rust crate](../../../../code/rust/src/variety_graph/lib.rs) runs separate rooted-isomorphism and automorphism searches on labelled graphs. DER-332 independently counts graphs up to relabelling. |
-| TFQ-2653 | [Lean module](../../../../lean4/VarietyGraph.lean) proves the connected-graph equivalence and identifies the TFQM and DER-332 predicates for marked neighbourhood isomorphism. |
+| TFQ-2640 | [Imported Rust crate](../../../../code/rust/variety_fisher/lib.rs) runs separate rooted-isomorphism and automorphism searches on labelled graphs. DER-332 independently counts graphs up to relabelling. |
+| TFQ-2653 | [Lean module](../../../../fm/lean/Math/Combinatorics/VarietyGraph.lean) proves the connected-graph equivalence and identifies the TFQM and DER-332 predicates for marked neighbourhood isomorphism. |
 | TFQ-2654 | The Lean kernel checks the connected cases at 2, 3 and 4 vertices and a six-vertex witness with specified distinguishing radii. |
 | TFQ-2655 | The Rust release test includes the seven-vertex census and matches the pinned report byte for byte. |
 
@@ -52,7 +52,7 @@ least-action replay harness stay with the source repository.
 
 | Preserved file | TFQM Git blob |
 | --- | --- |
-| [Library and unit tests](../../../../code/rust/src/variety_graph/lib.rs) | `ca76e85a904ca8ed69d6bc6551de6d42466fa7ec` |
+| [Library and unit tests](../../../../code/rust/variety_fisher/lib.rs) | `ca76e85a904ca8ed69d6bc6551de6d42466fa7ec` |
 | [Report through six vertices](../../evidence/least_action/variety_graph_engine/n6_output.txt) | `c2f399cddb4de08e586a7f9488f105566c10bf1d` |
 | [Seven-vertex report](../../evidence/least_action/variety_graph_engine/n7_output.txt) | `ab4d51fe28f4d2d5d4f088639cde47f6ac740f2a` |
 | [Mutation receipt](../../evidence/least_action/variety_graph_engine/mutation_receipt.json) | `b3d1e5483039fb909df6358e89dcd0d9d47a818c` |

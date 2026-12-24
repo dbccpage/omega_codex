@@ -758,7 +758,7 @@
       ],
       "lean": [],
       "rust": [
-        "code/rust/tests/majorana_syndrome_readout.rs::syndrome_readout_is_detector_inadequate_on_the_2x2_torus"
+        "code/rust/sciences/physics/quantum_physics/majorana/tests/majorana_syndrome_readout.rs::syndrome_readout_is_detector_inadequate_on_the_2x2_torus"
       ],
       "imported_structure": [],
       "bottleneck": "Fixed instance; the adequacy of a syndrome-plus-class readout is asserted, not computed.",
@@ -2071,7 +2071,7 @@
       "python": [],
       "record_status": "COMPUTATIONAL_CONTROL",
       "rust": [
-        "code/rust/tests/majorana_syndrome_readout.rs::syndrome_readout_is_detector_inadequate_on_the_2x2_torus"
+        "code/rust/sciences/physics/quantum_physics/majorana/tests/majorana_syndrome_readout.rs::syndrome_readout_is_detector_inadequate_on_the_2x2_torus"
       ],
       "source_slice": "application_branches",
       "stage": "MAJORANA",
@@ -3885,22 +3885,22 @@
     {
       "source": "code/rust/src/engine/engine_majorana/src/complexes.rs",
       "source_blob": "b774d94ed8f651ed81661d9f29041fa5ffa3be8d",
-      "omega_byte_match": "code/rust/src/tfqm_import/engine/engine_majorana/src/complexes.rs"
+      "omega_byte_match": "code/rust/sciences/physics/quantum_physics/majorana/complexes.rs"
     },
     {
       "source": "code/rust/src/engine/engine_majorana/src/classify.rs",
       "source_blob": "e0d307ab49ccd243672c41f1987a702e426cf7e7",
-      "omega_byte_match": "code/rust/src/tfqm_import/engine/engine_majorana/src/classify.rs"
+      "omega_byte_match": "code/rust/sciences/physics/quantum_physics/majorana/classify.rs"
     },
     {
       "source": "code/rust/src/engine/engine_majorana/src/tetron.rs",
       "source_blob": "fc62d8b604a656b98eac114a763ec3dc78aed75f",
-      "omega_byte_match": "code/rust/src/tfqm_import/engine/engine_majorana/src/tetron.rs"
+      "omega_byte_match": "code/rust/sciences/physics/quantum_physics/majorana/tetron.rs"
     },
     {
       "source": "code/rust/src/engine/engine_majorana/src/lggr.rs",
       "source_blob": "8e3caf5cc7c5cff70f49a551d71ea234be18db0c",
-      "omega_byte_match": "code/rust/src/tfqm_import/engine/engine_majorana/src/lggr.rs"
+      "omega_byte_match": "code/rust/sciences/physics/quantum_physics/majorana/lggr.rs"
     },
     {
       "source": "code/rust/src/engine/engine_majorana/src/repair_capacity.rs",
@@ -3910,10 +3910,10 @@
     {
       "source": "code/rust/src/engine/engine_majorana/src/fixtures/tetron_lattice_scaling.json",
       "source_blob": "85cdbe922714ddfeb0304e81383e74e9add846b5",
-      "omega_byte_match": "code/rust/src/tfqm_import/engine/engine_majorana/src/fixtures/tetron_lattice_scaling.json"
+      "omega_byte_match": "code/rust/sciences/physics/quantum_physics/majorana/fixtures/tetron_lattice_scaling.json"
     },
     {
-      "source": "code/rust/tests/majorana_syndrome_readout.rs",
+      "source": "code/rust/sciences/physics/quantum_physics/majorana/tests/majorana_syndrome_readout.rs",
       "source_blob": "d74494c0d8160c89c959f0b29b75b4000e3bec34",
       "omega_byte_match": null,
       "transferred_path": "code/rust/tests/tfqm_majorana/majorana_syndrome_readout.rs"
@@ -3921,17 +3921,17 @@
     {
       "source": "code/rust/src/engine/engine_majorana/src/majorana_fock_algebra.rs",
       "source_blob": "76ef33658d279495ce9317f2b70c39611378984f",
-      "omega_byte_match": "code/rust/src/tfqm_import/engine/engine_majorana/src/majorana_fock_algebra.rs"
+      "omega_byte_match": "code/rust/sciences/physics/quantum_physics/majorana/majorana_fock_algebra.rs"
     },
     {
       "source": "code/rust/src/engine/engine_fusion_categories/src/catalog.rs",
       "source_blob": "b75747e510082be29e1c1cf0f57549cc2270dbea",
-      "omega_byte_match": "code/rust/src/fusion_categories/src/catalog.rs"
+      "omega_byte_match": "code/rust/math/fusion_categories/catalog.rs"
     },
     {
       "source": "code/rust/src/engine/engine_majorana/src/braid_action.rs",
       "source_blob": "ada6331a09ad20ff0eaf940b257036fa952700e0",
-      "omega_byte_match": "code/rust/src/tfqm_import/engine/engine_majorana/src/braid_action.rs"
+      "omega_byte_match": "code/rust/sciences/physics/quantum_physics/majorana/braid_action.rs"
     }
   ],
   "original_document_blobs": {

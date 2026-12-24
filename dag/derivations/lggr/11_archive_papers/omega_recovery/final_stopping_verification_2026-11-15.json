@@ -302,7 +302,7 @@
       "Separate reviewed exact retirement plan; deletion remains disabled in this pass"
     ]
   },
-  "handoff_url": "https://github.com/dbccpage/omega_codex/blob/main/research/handoffs/2026-11-15_lggr_claude/README.md",
+  "handoff_url": "https://github.com/dbccpage/omega_codex/blob/main/dag/derivations/06_wdp/lggr_forest_handoff/README.md",
   "separate_open_prs": [
     223,
     224

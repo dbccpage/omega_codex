@@ -12,7 +12,7 @@
   ],
   "modules": [
     {
-      "path": "atlas/archive/papers/core/fsp/lean4/FermionGinCore.lean",
+      "path": "atlas/ANA-320-FSP/lean4/FermionGinCore.lean",
       "stage_citations": [
         {
           "id": "FSP-GIN-EQUAL-WEIGHT-PAIRING",
@@ -33,7 +33,7 @@
       "transfer": "source and replay receipt"
     },
     {
-      "path": "atlas/archive/papers/core/fsp/lean4/FermionSignAll.lean",
+      "path": "atlas/ANA-320-FSP/lean4/FermionSignAll.lean",
       "stage_citations": [
         {
           "id": "FSP-MASTER-DICHOTOMY-REFUTED",
@@ -70,7 +70,7 @@
       "transfer": "source and historical package"
     },
     {
-      "path": "atlas/archive/papers/core/fsp/lean4/FrustratedSpectrumObstruction.lean",
+      "path": "atlas/ANA-320-FSP/lean4/FrustratedSpectrumObstruction.lean",
       "stage_citations": [
         {
           "id": "FSP-FREE-TRIANGLE-REPRESENTATION",
@@ -106,7 +106,7 @@
       "transfer": "source and replay receipt"
     },
     {
-      "path": "atlas/archive/papers/core/fsp/lean4/MeronCharacter.lean",
+      "path": "atlas/ANA-320-FSP/lean4/MeronCharacter.lean",
       "stage_citations": [
         {
           "id": "FSP-INVOLUTION-PAIR-CANCELLATION",
@@ -140,7 +140,7 @@
       "transfer": "source and replay receipt"
     },
     {
-      "path": "atlas/archive/papers/core/fsp/lean4/MeronClusterInvolution.lean",
+      "path": "atlas/ANA-320-FSP/lean4/MeronClusterInvolution.lean",
       "stage_citations": [
         {
           "id": "FSP-INVOLUTION-PAIR-CANCELLATION",
@@ -166,7 +166,7 @@
       "transfer": "source and replay receipt"
     },
     {
-      "path": "atlas/archive/papers/core/fsp/lean4/NormalFormLaws.lean",
+      "path": "atlas/ANA-320-FSP/lean4/NormalFormLaws.lean",
       "stage_citations": [
         {
           "id": "FSP-RATIONAL-QUOTIENT-NORMAL-FORM",
@@ -317,7 +317,7 @@
       "companion": "lean4/ConstraintKernelProjector.contract.score.yaml"
     },
     {
-      "path": "fm/lean/Math/FermionSign/FermionSignHubbardProtected.lean",
+      "path": "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignHubbardProtected.lean",
       "stage_citations": [
         {
           "id": "FSP-HUBBARD-PROTECTED-REPRESENTATIONS",
@@ -362,7 +362,7 @@
       "companion": "lean4/FermionSignHubbardProtected.contract.score.yaml"
     },
     {
-      "path": "fm/lean/Math/FermionSign/FermionSignImaginaryMuRealDet.lean",
+      "path": "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignImaginaryMuRealDet.lean",
       "stage_citations": [
         {
           "id": "FSP-IMAGINARY-MU-REAL-DET",
@@ -416,7 +416,7 @@
       "companion": "lean4/FermionSignImaginaryMuRealDet.contract.score.yaml"
     },
     {
-      "path": "fm/lean/Math/FermionSign/FermionSignLatticeAnomalyInflow.lean",
+      "path": "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeAnomalyInflow.lean",
       "stage_citations": [
         {
           "id": "FSP-LATTICE-ANOMALY-INFLOW",
@@ -476,7 +476,7 @@
       "companion": "lean4/FermionSignLatticeAnomalyInflow.contract.score.yaml"
     },
     {
-      "path": "fm/lean/Math/FermionSign/FermionSignLatticeWessZuminoSusy.lean",
+      "path": "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignLatticeWessZuminoSusy.lean",
       "stage_citations": [
         {
           "id": "FSP-LATTICE-WESS-ZUMINO-SUSY",
@@ -635,7 +635,7 @@
       "companion": "lean4/FermionSignLatticeWessZuminoSusy.contract.score.yaml"
     },
     {
-      "path": "fm/lean/Math/FermionSign/FermionSignQcdChemicalPotentialDet.lean",
+      "path": "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignQcdChemicalPotentialDet.lean",
       "stage_citations": [
         {
           "id": "FSP-QCD-CHEMICAL-POTENTIAL-DET",
@@ -749,7 +749,7 @@
       "companion": "lean4/FermionSignQcdChemicalPotentialDet.contract.score.yaml"
     },
     {
-      "path": "fm/lean/Math/FermionSign/FermionSignSu2AdjointRealDet.lean",
+      "path": "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignSu2AdjointRealDet.lean",
       "stage_citations": [
         {
           "id": "FSP-SU2-ADJOINT-REAL-DET",
@@ -857,7 +857,7 @@
       "companion": "lean4/FermionSignSu2AdjointRealDet.contract.score.yaml"
     },
     {
-      "path": "fm/lean/Math/FermionSign/FermionSignThetaTermComplexWeight.lean",
+      "path": "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignThetaTermComplexWeight.lean",
       "stage_citations": [
         {
           "id": "FSP-THETA-TERM-COMPLEX-WEIGHT",
@@ -999,7 +999,7 @@
       "companion": "lean4/FermionSignThetaTermComplexWeight.contract.score.yaml"
     },
     {
-      "path": "fm/lean/Math/FermionSign/FermionSignU1WilsonAction.lean",
+      "path": "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignU1WilsonAction.lean",
       "stage_citations": [
         {
           "id": "FSP-U1-WILSON-ACTION",
@@ -1078,7 +1078,7 @@
       "companion": "lean4/FermionSignU1WilsonAction.contract.score.yaml"
     },
     {
-      "path": "fm/lean/Math/FermionSign/FermionSignWilsonDiracGamma5.lean",
+      "path": "fm/lean/Sciences/Physics/Quantum/FermionSign/FermionSignWilsonDiracGamma5.lean",
       "stage_citations": [],
       "receipts": [
         {
@@ -1209,7 +1209,7 @@
       "companion": "lean4/FiniteGroupPachner.contract.score.yaml"
     },
     {
-      "path": "fm/lean/Math/FermionSign/FoliatedFracton2Gauge.lean",
+      "path": "fm/lean/Sciences/Physics/Quantum/FermionSign/FoliatedFracton2Gauge.lean",
       "stage_citations": [
         {
           "id": "FSP-HINGE-LINEON-SIGN-CLAIM",
@@ -1337,7 +1337,7 @@
       "companion": "lean4/FQCD/StrongCouplingAreaLaw.contract.score.yaml"
     },
     {
-      "path": "fm/lean/Math/FermionSign/KitaevSectorBlock.lean",
+      "path": "fm/lean/Sciences/Physics/Quantum/FermionSign/KitaevSectorBlock.lean",
       "stage_citations": [
         {
           "id": "FSP-KITAEV-HONEYCOMB-SOLUTION",
@@ -1391,7 +1391,7 @@
       "companion": "lean4/KitaevSectorBlock.contract.score.yaml"
     },
     {
-      "path": "fm/lean/Math/FermionSign/LaughlinRootAmbiguity.lean",
+      "path": "fm/lean/Sciences/Physics/Quantum/FermionSign/LaughlinRootAmbiguity.lean",
       "stage_citations": [
         {
           "id": "FSP-LAUGHLIN-EXCHANGE-PHASE",
@@ -1425,7 +1425,7 @@
       "companion": "lean4/LaughlinRootAmbiguity.contract.score.yaml"
     },
     {
-      "path": "fm/lean/Math/FermionSign/MajoranaCliffordParity.lean",
+      "path": "fm/lean/Sciences/Physics/Quantum/FermionSign/MajoranaCliffordParity.lean",
       "stage_citations": [
         {
           "id": "FSP-MAJORANA-CLIFFORD-PARITY",
@@ -1483,7 +1483,7 @@
       "companion": "lean4/MajoranaCliffordParity.contract.score.yaml"
     },
     {
-      "path": "fm/lean/Math/FermionSign/MeronCharacter.lean",
+      "path": "fm/lean/Sciences/Physics/Quantum/FermionSign/MeronCharacter.lean",
       "stage_citations": [
         {
           "id": "FSP-MERON-CHARACTER-CANCELLATION",
@@ -1613,7 +1613,7 @@
       "companion": "lean4/SignedTriangleSwitching.contract.score.yaml"
     },
     {
-      "path": "fm/lean/Math/Combinatorics/SwitchingNormalForm.lean",
+      "path": "atlas/ANA-005-SMPLX/000_normal_forms/lean4/SwitchingNormalForm.lean",
       "stage_citations": [
         {
           "id": "FSP-SWITCHING-NORMAL-FORM",

@@ -9,20 +9,20 @@
       "id": "AUTH-TC0-TAPE-CONTROL-TYPING",
       "stage": "COMPUTATION",
       "status": "COMPUTATIONALLY_CHECKED",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md record AIT-TC0 claims proved (Lean finite model, all axiom-free); audited status COMPUTATIONALLY_CHECKED",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md record AIT-TC0 claims proved (Lean finite model, all axiom-free); audited status COMPUTATIONALLY_CHECKED",
       "statement": "On the fixed carrier of two halting presentations that differ only in the scanned cell (blank or marked), a control-only report does not determine the supplied content contract, an unread report does not determine it either, one read token admits two supplied semantic adapters, and one halt outcome admits two supplied terminal policies.",
       "source": [
         "dag/derivations/29_computation/tfq_1328_auth_tc0_tape_control_typing.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/controlled_turing_derivation_series.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/proof_program.md"
       ],
       "lean": [
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean::AuthorizationIncompleteness.TapeControlModels.same_halt_control_blocks_control_only_decider",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean::AuthorizationIncompleteness.TapeControlModels.unread_report_blocks_content_decider",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean::AuthorizationIncompleteness.TapeControlModels.same_read_token_allows_distinct_semantic_adapters",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean::AuthorizationIncompleteness.TapeControlModels.syntactic_halt_does_not_select_terminal_policy"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean::AuthorizationIncompleteness.TapeControlModels.same_halt_control_blocks_control_only_decider",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean::AuthorizationIncompleteness.TapeControlModels.unread_report_blocks_content_decider",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean::AuthorizationIncompleteness.TapeControlModels.same_read_token_allows_distinct_semantic_adapters",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean::AuthorizationIncompleteness.TapeControlModels.syntactic_halt_does_not_select_terminal_policy"
       ],
       "rust": [],
       "imported_structure": [
@@ -47,22 +47,22 @@
       "id": "AUTH-TC2-FINITE-TRANSITION-CONTRACT",
       "stage": "COMPUTATION",
       "status": "COMPUTATIONALLY_CHECKED",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md record AIT-TC2 claims proved, rooted target (Lean finite model, axiom-free); audited status COMPUTATIONALLY_CHECKED",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md record AIT-TC2 claims proved, rooted target (Lean finite model, axiom-free); audited status COMPUTATIONALLY_CHECKED",
       "statement": "In a table over the four configurations running-blank, running-marked, halted-blank and halted-marked that exposes advance, stay and halt, the supplied clean-terminal contract is preserved, the supplied marked-cell contract fails from running-marked, the identity report is adequate for the marked-cell contract, and the control-only report is not.",
       "source": [
         "dag/derivations/29_computation/tfq_1329_auth_tc2_finite_transition_contract.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/controlled_turing_derivation_series.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/proof_program.md"
       ],
       "lean": [
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_preserves_clean_terminal_contract",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.marked_contract_countertrace",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_does_not_preserve_marked_cell_contract",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.shared_stay_control_blocks_control_only_contract_decider",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_adequate_for_marked_cell_contract",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.control_report_not_adequate_for_marked_cell_contract"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_preserves_clean_terminal_contract",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.marked_contract_countertrace",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_does_not_preserve_marked_cell_contract",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.shared_stay_control_blocks_control_only_contract_decider",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_adequate_for_marked_cell_contract",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.control_report_not_adequate_for_marked_cell_contract"
       ],
       "rust": [],
       "imported_structure": [
@@ -86,24 +86,24 @@
       "id": "AUTH-DTM0-FINITE-RULE-MACHINE",
       "stage": "COMPUTATION",
       "status": "DEFINITION",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md record AIT-DTM0 claims proved; partial carrier only; audited status DEFINITION",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md record AIT-DTM0 claims proved; partial carrier only; audited status DEFINITION",
       "statement": "A machine is a designated halt state with an ordered finite rule list over natural-number states, the symbols blank and marked, and the moves left, right and stay; a step returns halted exactly when the state is the halt state, stuck when no rule matches, and otherwise applies the first matching rule; execute iterates at most the given fuel and returns halted, stuck or fuel exhausted with the last configuration.",
       "source": [
         "dag/derivations/29_computation/tfq_1330_auth_dtm0_finite_rule_machine.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_theory_red_team_dialogue_raw.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/controlled_turing_derivation_series.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/proof_program.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_red_team_dialogue_raw.md"
       ],
       "lean": [
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step_halted_iff_declared_halt",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute_halted_of_declared_halt",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.empty_rule_fixture_is_stuck",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.looping_fixture_exhausts_bounded_fuel",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_executes_to_syntactic_halt"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step_halted_iff_declared_halt",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute_halted_of_declared_halt",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.empty_rule_fixture_is_stuck",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.looping_fixture_exhausts_bounded_fuel",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_executes_to_syntactic_halt"
       ],
       "rust": [],
       "imported_structure": [
@@ -129,18 +129,18 @@
       "id": "AUTH-FUEL-EXHAUSTION-TYPED-STOP",
       "stage": "COMPUTATION",
       "status": "DEFINITION",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md record AUTH-PAPER-1 claims stated in prose and by a closed fixture (no separate claim id); audited status DEFINITION",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md record AUTH-PAPER-1 claims stated in prose and by a closed fixture (no separate claim id); audited status DEFINITION",
       "statement": "A bounded evaluator has three terminal outcomes, halted, stuck and fuel exhausted; the fuel-exhausted outcome records only that the budget ended and is never read as divergence, and a looping fixture exhausts a budget of one step without any claim about whether it halts.",
       "source": [
         "dag/derivations/29_computation/tfq_1331_auth_fuel_exhaustion_typed_stop.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_theory_red_team_dialogue_raw.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_red_team_dialogue_raw.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/proof_program.md"
       ],
       "lean": [
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.looping_fixture_exhausts_bounded_fuel",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute_halted_of_declared_halt",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.empty_rule_fixture_is_stuck"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.looping_fixture_exhausts_bounded_fuel",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute_halted_of_declared_halt",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.empty_rule_fixture_is_stuck"
       ],
       "rust": [],
       "imported_structure": [],
@@ -160,22 +160,22 @@
       "id": "AUTH-DTM1-TOKEN-CODE-ROUNDTRIP",
       "stage": "COMPUTATION",
       "status": "PROVED_LEAN",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md record AIT-DTM1 claims proved; partial carrier only; audited status PROVED_LEAN",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md record AIT-DTM1 claims proved; partial carrier only; audited status PROVED_LEAN",
       "statement": "For every finite-rule machine, decoding the token list that encodes it (the halt-state token followed by five-token frames of state, scanned tag, next state, written tag and move tag) returns that machine, and the all-consuming decoder returns none on the empty list, a truncated frame, an invalid symbol tag and an invalid move tag in the four named fixtures.",
       "source": [
         "dag/derivations/29_computation/tfq_1332_auth_dtm1_token_code_roundtrip.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_dtm1_token_code_update_packet.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/controlled_turing_derivation_series.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_dtm1_token_code_update_packet.md"
       ],
       "lean": [
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine_encodeMachine",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules_encodeRules",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.empty_machine_code_is_rejected",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.truncated_rule_code_is_rejected",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_symbol_tag_is_rejected",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_move_tag_is_rejected"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine_encodeMachine",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules_encodeRules",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.empty_machine_code_is_rejected",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.truncated_rule_code_is_rejected",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_symbol_tag_is_rejected",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_move_tag_is_rejected"
       ],
       "rust": [],
       "imported_structure": [],
@@ -197,12 +197,12 @@
       "id": "AUTH-DTM2-INPUT-REQUEST-PLANNED",
       "stage": "COMPUTATION",
       "status": "OPEN",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md record AIT-DTM2 claims planned in a producer-side update packet; absent from ledger, proof program, goals and Lean; audited status OPEN",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md record AIT-DTM2 claims planned in a producer-side update packet; absent from ledger, proof program, goals and Lean; audited status OPEN",
       "statement": "The update packet plans a request code made of a fuel token, a machine-code length, one machine segment and an input word, whose code-level evaluator decodes the request and calls the bounded evaluator on the declared initial input, with seven named target theorems.",
       "source": [
         "dag/derivations/29_computation/tfq_1333_auth_dtm2_input_request_planned.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_dtm2_input_execution_update_packet.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_dtm2_input_execution_red_team_dialogue_raw.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_dtm2_input_execution_update_packet.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_dtm2_input_execution_red_team_dialogue_raw.md"
       ],
       "lean": [
         "fm/lean/ProofChecks/ComputabilityDtm2InputRequestPlanned.lean::oneRequestEncoding",
@@ -226,17 +226,17 @@
       "id": "AUTH-G5A-CLASS-RELATIVE-TRANSPORT",
       "stage": "COMPUTATION",
       "status": "PROVED_LEAN",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md record AIT-G5a claims proved, rooted target (axiom-free); audited status PROVED_LEAN",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md record AIT-G5a claims proved, rooted target (axiom-free); audited status PROVED_LEAN",
       "statement": "If a map from a source predicate into proposal validity preserves the predicate exactly, and the allowed proposal deciders are closed under precomposition with that map, then a source predicate with no allowed total decider gives a proposal predicate with no allowed total decider.",
       "source": [
         "dag/derivations/29_computation/tfq_1334_auth_g5a_class_relative_transport.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/proof_program.md"
       ],
       "lean": [
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/global_computability_lift_models.lean::AuthorizationIncompleteness.GlobalComputabilityLift.no_source_decider_blocks_total_authorizer",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/global_computability_lift_models.lean::AuthorizationIncompleteness.GlobalComputabilityLift.total_authorizer_yields_source_decider"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/global_computability_lift_models.lean::AuthorizationIncompleteness.GlobalComputabilityLift.no_source_decider_blocks_total_authorizer",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/global_computability_lift_models.lean::AuthorizationIncompleteness.GlobalComputabilityLift.total_authorizer_yields_source_decider"
       ],
       "rust": [],
       "imported_structure": [
@@ -259,21 +259,21 @@
       "id": "AUTH-G5C-TERMINALIZATION-CONSEQUENCE",
       "stage": "COMPUTATION",
       "status": "PROVED_LEAN",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md record AIT-G5c claims proved, rooted target; audited status PROVED_LEAN",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md record AIT-G5c claims proved, rooted target; audited status PROVED_LEAN",
       "statement": "Given an allowed class with no total decider for a validity predicate, no terminalizer whose authorized bit lies in the class is both acceptance-sound and acceptance-complete, and none is acceptance-sound, rejection-sound and never unresolved; a two-valued Boolean fixture is closed, sound and complete.",
       "source": [
         "dag/derivations/29_computation/tfq_1335_auth_g5c_terminalization_consequence.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_g5c_terminalization_update_packet.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/proof_program.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_g5c_terminalization_update_packet.md"
       ],
       "lean": [
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_decides_of_sound_complete",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_sound_complete_authorization",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.closed_two_sided_terminalization_is_acceptance_complete",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_closed_two_sided_terminalization",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.finite_closed_terminalizer_remains_possible"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_decides_of_sound_complete",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_sound_complete_authorization",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.closed_two_sided_terminalization_is_acceptance_complete",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_closed_two_sided_terminalization",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.finite_closed_terminalizer_remains_possible"
       ],
       "rust": [],
       "imported_structure": [
@@ -297,14 +297,14 @@
       "id": "AUTH-G5B-CARRIER-ADMISSION-GATE",
       "stage": "COMPUTATION",
       "status": "DEFINITION",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md record AIT-G5b claims defined; open; audited status DEFINITION",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md record AIT-G5b claims defined; open; audited status DEFINITION",
       "statement": "A program carrier is admitted for a global undecidability claim only when syntax and encodings, execution semantics, a universality witness, an extensional property, positive and negative nontriviality witnesses, an effective reduction, the split between adequacy and authorization, and replay closure are all frozen in one record.",
       "source": [
         "dag/derivations/29_computation/tfq_1336_auth_g5b_carrier_admission_gate.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/computability_lift_admission.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/goals.yaml"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/computability_lift_admission.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/proof_program.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/goals.yaml"
       ],
       "lean": [],
       "rust": [],
@@ -325,13 +325,13 @@
       "id": "AUTH-RICE-THEOREM-IMPORT",
       "stage": "COMPUTATION",
       "status": "IMPORTED_ASSUMPTION",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md record AIT-5 claims cited; local formalization open; audited status IMPORTED_ASSUMPTION",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md record AIT-5 claims cited; local formalization open; audited status IMPORTED_ASSUMPTION",
       "statement": "No total computable procedure is sound and complete for a nontrivial extensional property of the programs of a Turing-complete language (Rice 1953); the source cites the theorem with its hypotheses and does not formalize it.",
       "source": [
         "dag/derivations/29_computation/tfq_1337_auth_rice_theorem_import.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/controlled_turing_derivation_series.md"
       ],
       "lean": [
         "fm/lean/ProofChecks/ComputabilityRiceTheoremImport.lean::beh00",
@@ -367,13 +367,13 @@
       "id": "AUTH-G5-GLOBAL-COMPUTABILITY-LIFT",
       "stage": "COMPUTATION",
       "status": "OPEN",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md record AIT-G5 claims open; audited status OPEN",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md record AIT-G5 claims open; audited status OPEN",
       "statement": "For an admitted program carrier and a nontrivial extensional property, a total computable sound and complete authorizer would decide that property; the lift is a stated target in the source and has no local theorem.",
       "source": [
         "dag/derivations/29_computation/tfq_1338_auth_g5_global_computability_lift.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/goals.yaml"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/proof_program.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/goals.yaml"
       ],
       "lean": [],
       "rust": [],
@@ -397,13 +397,13 @@
       "id": "AUTH-BLIND-DERIVATION-PROTOCOL",
       "stage": "COMPUTATION",
       "status": "DEFINITION",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md record AIT-TC1 claims design; audited status DEFINITION",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md record AIT-TC1 claims design; audited status DEFINITION",
       "statement": "A derivation run toward computation is a proposal source: its prompt, model, tools, repository state, available context and outputs are frozen, every notion is labeled input, definition, theorem, example or open assumption, each lift carries a positive witness and a failed-descent control, and literature comparison happens only after sealing; isolation records provenance and does not show novelty or validity.",
       "source": [
         "dag/derivations/29_computation/tfq_1339_auth_blind_derivation_protocol.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/controlled_turing_derivation_series.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/proof_program.md"
       ],
       "lean": [],
       "rust": [],
@@ -424,12 +424,12 @@
       "id": "AUTHF-DTM0-RULE-MACHINE",
       "stage": "COMPUTATION",
       "status": "DEFINITION",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record AUTHF-1 claims PROVED_LEAN; audited status DEFINITION",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record AUTHF-1 claims PROVED_LEAN; audited status DEFINITION",
       "statement": "A DTM0 machine is a designated halt state with a finite, left-biased list of rows (state, scanned symbol, next state, written symbol, move) over the two-symbol alphabet blank and marked; a configuration is a state, an integer head and a total tape Int to symbol; execute runs at most the stated fuel and returns halted, stuck or fuelExhausted.",
       "source": [
         "dag/derivations/29_computation/tfq_1340_authf_dtm0_rule_machine.md",
         "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
       ],
       "lean": [
         "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean::AuthorizationIncompleteness.DirectTuringMachineModels.Machine",
@@ -464,7 +464,7 @@
       "id": "AUTHF-DTM0-HALT-IFF-STATE",
       "stage": "COMPUTATION",
       "status": "PROVED_LEAN",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record step_halted_iff_declared_halt claims PROVED_LEAN; audited status PROVED_LEAN",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record step_halted_iff_declared_halt claims PROVED_LEAN; audited status PROVED_LEAN",
       "statement": "For every DTM0 machine and configuration, step returns halted exactly when the configuration's state equals the machine's halt state, and execute then returns halted at every fuel budget.",
       "source": [
         "dag/derivations/29_computation/tfq_1341_authf_dtm0_halt_iff_state.md",
@@ -488,7 +488,7 @@
       "id": "AUTHF-DTM0-FIXTURES",
       "stage": "COMPUTATION",
       "status": "COMPUTATIONALLY_CHECKED",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record AUTHF-3 claims PROVED_LEAN; audited status COMPUTATIONALLY_CHECKED",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record AUTHF-3 claims PROVED_LEAN; audited status COMPUTATIONALLY_CHECKED",
       "statement": "On the three named fixtures, writeAndHaltMachine writes a mark and reaches its halt state in one transition, the empty-rule machine is stuck at its first step, and the one-row self-loop machine returns fuelExhausted with the looped configuration after one unit of fuel.",
       "source": [
         "dag/derivations/29_computation/tfq_1342_authf_dtm0_fixtures.md",
@@ -518,7 +518,7 @@
       "id": "AUTHF-DTM1-TOKEN-GRAMMAR",
       "stage": "COMPUTATION",
       "status": "DEFINITION",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record AUTHF-4 claims PROVED_LEAN; audited status DEFINITION",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record AUTHF-4 claims PROVED_LEAN; audited status DEFINITION",
       "statement": "A machine code is the halt-state token followed by complete five-token frames (state, scanned tag, next state, written tag, move tag) with tags 0 and 1 for symbols and 0, 1, 2 for moves; decodeMachine consumes the whole list and returns none on an empty list, a truncated frame or an invalid tag.",
       "source": [
         "dag/derivations/29_computation/tfq_1343_authf_dtm1_token_grammar.md",
@@ -545,7 +545,7 @@
       "id": "AUTHF-DTM1-ROUNDTRIP",
       "stage": "COMPUTATION",
       "status": "PROVED_LEAN",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record decodeMachine_encodeMachine claims PROVED_LEAN; audited status PROVED_LEAN",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record decodeMachine_encodeMachine claims PROVED_LEAN; audited status PROVED_LEAN",
       "statement": "For every DTM0 machine m, decodeMachine (encodeMachine m) = some m, supported by the tag round trips decodeTapeSymbol_encodeTapeSymbol and decodeMove_encodeMove and the rule-list round trip decodeRules_encodeRules.",
       "source": [
         "dag/derivations/29_computation/tfq_1344_authf_dtm1_roundtrip.md",
@@ -575,7 +575,7 @@
       "id": "AUTHF-DTM1-MALFORMED-CODES",
       "stage": "COMPUTATION",
       "status": "COMPUTATIONALLY_CHECKED",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record invalid_symbol_tag_is_rejected claims PROVED_LEAN; audited status COMPUTATIONALLY_CHECKED",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record invalid_symbol_tag_is_rejected claims PROVED_LEAN; audited status COMPUTATIONALLY_CHECKED",
       "statement": "decodeMachine returns none on the four named lists [], [0,0,0,1], [0,0,2,1,0,0] and [0,0,0,1,0,3].",
       "source": [
         "dag/derivations/29_computation/tfq_1345_authf_dtm1_malformed_codes.md",
@@ -601,12 +601,12 @@
       "id": "AUTHF-SELF-RECEIPT-TOY",
       "stage": "COMPUTATION",
       "status": "PROVED_LEAN",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record self_receipt_blocks_authorization claims PROVED_LEAN; audited status PROVED_LEAN",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record self_receipt_blocks_authorization claims PROVED_LEAN; audited status PROVED_LEAN",
       "statement": "For the one-bit Packet type with validity equal to its bit, no function from Unit to Bool satisfies authorize (receipt p) = valid p for all p, while the identity report admits such a function.",
       "source": [
         "dag/derivations/29_computation/tfq_1346_authf_self_receipt_toy.md",
         "fm/lean/Authorization/AuthIncompleteness/Core.lean",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
       ],
       "lean": [
         "fm/lean/Authorization/AuthIncompleteness/Core.lean::AuthorizationIncompleteness.self_receipt_splits_validity",
@@ -627,7 +627,7 @@
       "id": "AUTHF-CLASS-RELATIVE-TRANSPORT",
       "stage": "COMPUTATION",
       "status": "PROVED_LEAN",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record no_source_decider_blocks_total_authorizer claims PROVED_LEAN; audited status PROVED_LEAN",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record no_source_decider_blocks_total_authorizer claims PROVED_LEAN; audited status PROVED_LEAN",
       "statement": "Given a map from source instances to proposals that preserves the source predicate as proposal validity, and closure of the allowed proposal deciders under precomposition with that map, a source predicate with no allowed total decider yields a proposal validity predicate with no allowed total decider.",
       "source": [
         "dag/derivations/29_computation/tfq_1347_authf_class_relative_transport.md",
@@ -660,7 +660,7 @@
       "id": "AUTHF-MATHLIB-HALTING-BRIDGE",
       "stage": "COMPUTATION",
       "status": "PROVED_LEAN",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record no_computable_authorizer_of_computable_reduction claims PROVED_LEAN; audited status PROVED_LEAN",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record no_computable_authorizer_of_computable_reduction claims PROVED_LEAN; audited status PROVED_LEAN",
       "statement": "With Computable as the allowed class on both sides, a source predicate with no computable total decider and a computable validity-preserving map give proposal validity with no computable total decider; for the source predicate that program c halts on input n this is Mathlib's ComputablePred.halting_problem.",
       "source": [
         "dag/derivations/29_computation/tfq_1348_authf_mathlib_halting_bridge.md",
@@ -690,7 +690,7 @@
       "id": "AUTHF-TERMINAL-ACCEPT-BIT",
       "stage": "COMPUTATION",
       "status": "PROVED_LEAN",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record acceptance_bit_decides_of_sound_complete claims PROVED_LEAN; audited status PROVED_LEAN",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record acceptance_bit_decides_of_sound_complete claims PROVED_LEAN; audited status PROVED_LEAN",
       "statement": "For a terminalizer into authorized, rejected, unresolved that is acceptance-sound and acceptance-complete for a validity predicate, the Boolean that is true exactly on authorized decides the predicate; if that Boolean lies in an allowed class with no total decider, the terminalizer cannot be both.",
       "source": [
         "dag/derivations/29_computation/tfq_1349_authf_terminal_accept_bit.md",
@@ -715,7 +715,7 @@
       "id": "AUTHF-TERMINAL-CLOSED-TWO-SIDED",
       "stage": "COMPUTATION",
       "status": "PROVED_LEAN",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record closed_two_sided_terminalization_is_acceptance_complete claims PROVED_LEAN; audited status PROVED_LEAN",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record closed_two_sided_terminalization_is_acceptance_complete claims PROVED_LEAN; audited status PROVED_LEAN",
       "statement": "If a terminalizer never rejects a valid proposal and never returns unresolved, every valid proposal is authorized; with an allowed acceptance bit and no allowed total decider, acceptance-soundness, rejection-soundness and closure cannot all hold.",
       "source": [
         "dag/derivations/29_computation/tfq_1350_authf_terminal_closed_two_sided.md",
@@ -743,7 +743,7 @@
       "id": "AUTHF-TERMINAL-BOOL-FIXTURE",
       "stage": "COMPUTATION",
       "status": "PROVED_LEAN",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record finite_closed_terminalizer_remains_possible claims PROVED_LEAN; audited status PROVED_LEAN",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record finite_closed_terminalizer_remains_possible claims PROVED_LEAN; audited status PROVED_LEAN",
       "statement": "On Bool with validity equal to the bit, the terminalizer sending true to authorized and false to rejected is acceptance-sound, acceptance-complete, rejection-sound and closed.",
       "source": [
         "dag/derivations/29_computation/tfq_1351_authf_terminal_bool_fixture.md",
@@ -768,12 +768,12 @@
       "id": "AUTHF-TAPE-CONTROL-REPORTS",
       "stage": "COMPUTATION",
       "status": "PROVED_LEAN",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record same_halt_control_blocks_control_only_decider claims PROVED_LEAN; audited status PROVED_LEAN",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record same_halt_control_blocks_control_only_decider claims PROVED_LEAN; audited status PROVED_LEAN",
       "statement": "In the tape-control model with cells blank and marked and outcomes advance, stay, halt, no function of the control outcome and no function of the always-unread report equals contentContract on every presentation, and the read token blank is given opposite verdicts by the two supplied semantic adapters.",
       "source": [
         "dag/derivations/29_computation/tfq_1352_authf_tape_control_reports.md",
         "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
       ],
       "lean": [
         "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean::AuthorizationIncompleteness.TapeControlModels.same_halt_control_blocks_control_only_decider",
@@ -798,7 +798,7 @@
       "id": "AUTHF-HALT-NOT-POLICY",
       "stage": "COMPUTATION",
       "status": "PROVED_LEAN",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record syntactic_halt_does_not_select_terminal_policy claims PROVED_LEAN; audited status PROVED_LEAN",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record syntactic_halt_does_not_select_terminal_policy claims PROVED_LEAN; audited status PROVED_LEAN",
       "statement": "In the DTM0 model, the tape-control model and the replay model, a halted or verified outcome receives different terminal values from two supplied policies: acceptHalted versus leaveAllOpen, acceptHalt versus rejectAll, and authorizeOnVerified versus leaveVerifiedOpen.",
       "source": [
         "dag/derivations/29_computation/tfq_1353_authf_halt_not_policy.md",
@@ -825,12 +825,12 @@
       "id": "AUTHF-TRANSITION-INVARIANTS",
       "stage": "COMPUTATION",
       "status": "PROVED_LEAN",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record transition_preserves_clean_terminal_contract claims PROVED_LEAN; audited status PROVED_LEAN",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record transition_preserves_clean_terminal_contract claims PROVED_LEAN; audited status PROVED_LEAN",
       "statement": "The four-configuration transition table maps every configuration to one that cleanTerminalContract accepts, so it preserves that contract, and it does not preserve markedCellContract because runningMarked is accepted while its successor runningBlank is not.",
       "source": [
         "dag/derivations/29_computation/tfq_1354_authf_transition_invariants.md",
         "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
       ],
       "lean": [
         "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_preserves_clean_terminal_contract",
@@ -855,7 +855,7 @@
       "id": "AUTHF-TRANSITION-ADEQUACY",
       "stage": "COMPUTATION",
       "status": "PROVED_LEAN",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record full_configuration_report_adequate_for_marked_cell_contract claims PROVED_LEAN; audited status PROVED_LEAN",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record full_configuration_report_adequate_for_marked_cell_contract claims PROVED_LEAN; audited status PROVED_LEAN",
       "statement": "On the four configurations the identity report is adequate for markedCellContract, whereas the control-outcome report is not, because haltedBlank and haltedMarked both report stay and the contract separates them, so no function of the control outcome decides the contract.",
       "source": [
         "dag/derivations/29_computation/tfq_1355_authf_transition_adequacy.md",
@@ -868,7 +868,7 @@
         "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.shared_stay_control_blocks_control_only_contract_decider"
       ],
       "rust": [
-        "code/rust/src/auth_incompleteness/replay_packet.rs::transition_evaluation"
+        "code/rust/auth_incompleteness/replay_packet.rs::transition_evaluation"
       ],
       "imported_structure": [],
       "bottleneck": "A finite adequacy example; whether any report is adequate for a semantic property of arbitrary programs is not addressed.",
@@ -883,12 +883,12 @@
       "id": "AUTHF-REPLAY-BOUND-SUBMISSION",
       "stage": "COMPUTATION",
       "status": "PROVED_LEAN",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record replayed_status_requires_bound_submission claims PROVED_LEAN; audited status PROVED_LEAN",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record replayed_status_requires_bound_submission claims PROVED_LEAN; audited status PROVED_LEAN",
       "statement": "In the finite structural replay model, if replay of a receipt on an observed submission returns replayed with some outcome, then the observed submission equals the submission bound in the receipt.",
       "source": [
         "dag/derivations/29_computation/tfq_1356_authf_replay_bound_submission.md",
         "fm/lean/Authorization/AuthIncompleteness/Replay.lean",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
       ],
       "lean": [
         "fm/lean/Authorization/AuthIncompleteness/Replay.lean::AuthorizationIncompleteness.ReplayPacketBindingModels.replayed_status_requires_bound_submission",
@@ -909,7 +909,7 @@
       "id": "AUTHF-REPLAY-SUBSTITUTIONS",
       "stage": "COMPUTATION",
       "status": "COMPUTATIONALLY_CHECKED",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record self_pass_cannot_authorize_invalid_content claims PROVED_LEAN; audited status COMPUTATIONALLY_CHECKED",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record self_pass_cannot_authorize_invalid_content claims PROVED_LEAN; audited status COMPUTATIONALLY_CHECKED",
       "statement": "Under authorizeTrueRoot, verify returns contractRejected for the invalid submission that sets selfPass, returns bindingRejected for the checker, contract-version and schema-version substitutions, issues a receipt that replays the valid submission as verified, and rejects the invalid payload as a substitution.",
       "source": [
         "dag/derivations/29_computation/tfq_1357_authf_replay_substitutions.md",
@@ -937,12 +937,12 @@
       "id": "AUTHF-LOGICAL-EXTERNALITY",
       "stage": "COMPUTATION",
       "status": "PROVED_LEAN",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record physical_separation_neither_needed_nor_sufficient_for_toy_authorization claims PROVED_LEAN; audited status PROVED_LEAN",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record physical_separation_neither_needed_nor_sufficient_for_toy_authorization claims PROVED_LEAN; audited status PROVED_LEAN",
       "statement": "For the presentation with identity report and equal source and evaluator sites, a report-only authorization exists; for the presentation with a Unit report and distinct sites, none exists.",
       "source": [
         "dag/derivations/29_computation/tfq_1358_authf_logical_externality.md",
         "fm/lean/Authorization/AuthIncompleteness/Externality.lean",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
       ],
       "lean": [
         "fm/lean/Authorization/AuthIncompleteness/Externality.lean::AuthorizationIncompleteness.LogicalExternalityModels.physical_separation_neither_needed_nor_sufficient_for_toy_authorization",
@@ -963,12 +963,12 @@
       "id": "AUTHF-PD-EXTENSION-NONUNIQUE",
       "stage": "COMPUTATION",
       "status": "PROVED_LEAN",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record primitive_interface_has_distinct_authorization_extensions claims PROVED_LEAN; audited status PROVED_LEAN",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record primitive_interface_has_distinct_authorization_extensions claims PROVED_LEAN; audited status PROVED_LEAN",
       "statement": "Over the minimal Bool analogue of a primitive difference with two unequal marks, identityExtension and rejectingExtension give different validity and terminal values at the same carrier point.",
       "source": [
         "dag/derivations/29_computation/tfq_1359_authf_pd_extension_nonunique.md",
         "fm/lean/Authorization/AuthIncompleteness/PDModels.lean",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
       ],
       "lean": [
         "fm/lean/Authorization/AuthIncompleteness/PDModels.lean::AuthorizationIncompleteness.PrimitiveDifferenceModels.primitive_interface_has_distinct_authorization_extensions",
@@ -990,12 +990,12 @@
       "id": "AUTHF-PD-QUOTIENT-BRIDGE",
       "stage": "COMPUTATION",
       "status": "OPEN",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record pd_quotient_split_blocks_report_only_authorization claims PROVED_LEAN; audited status OPEN",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record pd_quotient_split_blocks_report_only_authorization claims PROVED_LEAN; audited status OPEN",
       "statement": "For a primitive difference P and a Bool validity that differs on some ZeroRel P class, no function on the canonical quotient report pdProj P agrees with validity everywhere; a ZeroRel-constant validity has a quotient decision.",
       "source": [
         "dag/derivations/29_computation/tfq_1360_authf_pd_quotient_bridge.md",
         "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md"
       ],
       "lean": [
         "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean::AuthorizationIncompleteness.PrimitiveDifferenceP0Bridge.pd_quotient_total_decision_requires_zeroRel_constancy",
@@ -1020,18 +1020,18 @@
       "id": "AUTHF-REPLAY-PACKET-PYTHON",
       "stage": "COMPUTATION",
       "status": "COMPUTATIONALLY_CHECKED",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record AUTHF-23 claims COMPUTATIONALLY_CHECKED; audited status COMPUTATIONALLY_CHECKED",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record AUTHF-23 claims COMPUTATIONALLY_CHECKED; audited status COMPUTATIONALLY_CHECKED",
       "statement": "A manifest binding eight artifacts by SHA-256 together with a four-row transition proposal, a contract and a leave-open policy verifies under the Rust port; it finds the clean-terminal contract preserved, the marked-cell contract violated at runningMarked and haltedMarked, the control-outcome report inadequate (haltedBlank and haltedMarked share stay), the route open_due_to_inadequate_report and the terminal open, and refuses 21 tamper mutations.",
       "source": [
         "dag/derivations/29_computation/tfq_1361_authf_replay_packet_python.md",
-        "code/rust/src/auth_incompleteness/replay_packet.rs"
+        "code/rust/auth_incompleteness/replay_packet.rs"
       ],
       "lean": [],
       "rust": [
-        "code/rust/src/auth_incompleteness/replay_packet.rs::invoke_replay_packet",
-        "code/rust/src/auth_incompleteness/replay_packet.rs::check_packet",
-        "code/rust/src/auth_incompleteness/replay_packet.rs::transition_evaluation",
-        "code/rust/src/auth_incompleteness/tests/replay_packet.rs::case_01_good_packet_verifies"
+        "code/rust/auth_incompleteness/replay_packet.rs::invoke_replay_packet",
+        "code/rust/auth_incompleteness/replay_packet.rs::check_packet",
+        "code/rust/auth_incompleteness/replay_packet.rs::transition_evaluation",
+        "code/rust/auth_incompleteness/tests/replay_packet.rs::case_01_good_packet_verifies"
       ],
       "imported_structure": [],
       "bottleneck": "Evaluator correspondence to the Lean model, SHA-256 collision resistance, runtime integrity and custody remain assumptions; the PowerShell runtime pin is not reproduced and the formal replay uses Lean v4.35.0 instead of the recorded v4.32.2.",
@@ -1046,21 +1046,21 @@
       "id": "AUTHF-CARRIER-ADMISSION-GATE",
       "stage": "COMPUTATION",
       "status": "OPEN",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record AUTHF-24 claims OPEN; audited status OPEN",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record AUTHF-24 claims OPEN; audited status OPEN",
       "statement": "The recovered candidate record stays globally open: for AIT-DTM0 only syntax, execution semantics, adequacy and replay closure are partial and universality, extensionality, nontriviality and effective reduction are open, and PO-022, PO-023 and AIT-PACKET4 are open; the validator refuses any selection or admission.",
       "source": [
         "dag/derivations/29_computation/tfq_1362_authf_carrier_admission_gate.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/computability_carrier_candidates.json",
-        "code/rust/src/auth_incompleteness/carrier_candidates.rs"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/computability_carrier_candidates.json",
+        "code/rust/auth_incompleteness/carrier_candidates.rs"
       ],
       "lean": [
-        "fm/lean/Studies/CarrierAdmissionGate.lean::directCeilings",
-        "fm/lean/Studies/CarrierAdmissionGate.lean::directNotSelected"
+        "fm/lean/Derivations/Studies/CarrierAdmissionGate.lean::directCeilings",
+        "fm/lean/Derivations/Studies/CarrierAdmissionGate.lean::directNotSelected"
       ],
       "rust": [
-        "code/rust/src/auth_incompleteness/carrier_candidates.rs::validate_record",
-        "code/rust/src/auth_incompleteness/carrier_candidates.rs::mutation_cases",
-        "code/rust/src/auth_incompleteness/tests/carrier_candidates.rs::record_is_globally_open_and_selects_nothing"
+        "code/rust/auth_incompleteness/carrier_candidates.rs::validate_record",
+        "code/rust/auth_incompleteness/carrier_candidates.rs::mutation_cases",
+        "code/rust/auth_incompleteness/tests/carrier_candidates.rs::record_is_globally_open_and_selects_nothing"
       ],
       "imported_structure": [],
       "bottleneck": "Adequacy, replay closure, extensionality, nontriviality and effective reduction stay outside this slice. The other three candidate identifiers stay outside it. A frozen carrier and a Rice-style claim stay open. The structural validator over the whole JSON record stays with the cited Rust check.",
@@ -1078,12 +1078,12 @@
       "id": "AUTHF-RICE-GODEL-OPEN",
       "stage": "COMPUTATION",
       "status": "OPEN",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record AUTHF-25 claims OPEN; audited status OPEN",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record AUTHF-25 claims OPEN; audited status OPEN",
       "statement": "No recovered declaration states Rice's theorem, a halting-problem reduction, Goedel's second incompleteness theorem or the LLM corollary; the only link toward them is the class-relative transport with a supplied no-decider premise, which the recovery-time MathlibBridge file instantiates for halting only.",
       "source": [
         "dag/derivations/29_computation/tfq_1363_authf_rice_godel_open.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/README.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/README.md"
       ],
       "lean": [],
       "rust": [],
@@ -1105,11 +1105,11 @@
       "id": "AUTHF-DTM0-SIMULATION-OPEN",
       "stage": "COMPUTATION",
       "status": "OPEN",
-      "source_status": "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md record AUTHF-26 claims OPEN; audited status OPEN",
+      "source_status": "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md record AUTHF-26 claims OPEN; audited status OPEN",
       "statement": "DTM0 has no simulation theorem, no machine that runs encoded machines, no input or configuration encoding, no parser-to-execution agreement and no equivalence with Mathlib's Turing.TM0 or with Nat.Partrec.Code; its fuel-bounded evaluator decides only bounded runs.",
       "source": [
         "dag/derivations/29_computation/tfq_1364_authf_dtm0_simulation_open.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/computability_carrier_candidates.json"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/computability_carrier_candidates.json"
       ],
       "lean": [],
       "rust": [],
@@ -1136,17 +1136,17 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1328_auth_tc0_tape_control_typing.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md:31",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md:401-447",
-        "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md:124-147",
-        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md:178-205"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md:31",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md:401-447",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/controlled_turing_derivation_series.md:124-147",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/proof_program.md:178-205"
       ],
       "id": "TFQ-1328",
       "lean4": [
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean::AuthorizationIncompleteness.TapeControlModels.same_halt_control_blocks_control_only_decider",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean::AuthorizationIncompleteness.TapeControlModels.unread_report_blocks_content_decider",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean::AuthorizationIncompleteness.TapeControlModels.same_read_token_allows_distinct_semantic_adapters",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean::AuthorizationIncompleteness.TapeControlModels.syntactic_halt_does_not_select_terminal_policy"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean::AuthorizationIncompleteness.TapeControlModels.same_halt_control_blocks_control_only_decider",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean::AuthorizationIncompleteness.TapeControlModels.unread_report_blocks_content_decider",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean::AuthorizationIncompleteness.TapeControlModels.same_read_token_allows_distinct_semantic_adapters",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean::AuthorizationIncompleteness.TapeControlModels.syntactic_halt_does_not_select_terminal_policy"
       ],
       "local_id": "AUTH-TC0-TAPE-CONTROL-TYPING",
       "name": "Read token, halt outcome and terminal policy are separate carriers in a two-presentation tape-control model",
@@ -1168,19 +1168,19 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1329_auth_tc2_finite_transition_contract.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md:33",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md:448-457",
-        "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md:148-187",
-        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md:225-251"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md:33",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md:448-457",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/controlled_turing_derivation_series.md:148-187",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/proof_program.md:225-251"
       ],
       "id": "TFQ-1329",
       "lean4": [
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_preserves_clean_terminal_contract",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.marked_contract_countertrace",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_does_not_preserve_marked_cell_contract",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.shared_stay_control_blocks_control_only_contract_decider",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_adequate_for_marked_cell_contract",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.control_report_not_adequate_for_marked_cell_contract"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_preserves_clean_terminal_contract",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.marked_contract_countertrace",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.transition_does_not_preserve_marked_cell_contract",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.shared_stay_control_blocks_control_only_contract_decider",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.full_configuration_report_adequate_for_marked_cell_contract",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean::AuthorizationIncompleteness.TapeTransitionInvariantModels.control_report_not_adequate_for_marked_cell_contract"
       ],
       "local_id": "AUTH-TC2-FINITE-TRANSITION-CONTRACT",
       "name": "Four-configuration transition table: one supplied contract preserved, one fails on a countertrace",
@@ -1202,21 +1202,21 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1330_auth_dtm0_finite_rule_machine.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md:34",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md:459-468",
-        "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md:189-208",
-        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md:396-421",
-        "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_theory_red_team_dialogue_raw.md:34-99"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md:34",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md:459-468",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/controlled_turing_derivation_series.md:189-208",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/proof_program.md:396-421",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_red_team_dialogue_raw.md:34-99"
       ],
       "id": "TFQ-1330",
       "lean4": [
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step_halted_iff_declared_halt",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute_halted_of_declared_halt",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.empty_rule_fixture_is_stuck",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.looping_fixture_exhausts_bounded_fuel",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_executes_to_syntactic_halt"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.step_halted_iff_declared_halt",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute_halted_of_declared_halt",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.empty_rule_fixture_is_stuck",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.looping_fixture_exhausts_bounded_fuel",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.write_and_halt_executes_to_syntactic_halt"
       ],
       "local_id": "AUTH-DTM0-FINITE-RULE-MACHINE",
       "name": "Direct finite-rule machine with total tape, first-match lookup and fuel-bounded evaluation",
@@ -1238,15 +1238,15 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1331_auth_fuel_exhaustion_typed_stop.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md:459-468",
-        "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_theory_red_team_dialogue_raw.md:47-58",
-        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md:396-421"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md:459-468",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_red_team_dialogue_raw.md:47-58",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/proof_program.md:396-421"
       ],
       "id": "TFQ-1331",
       "lean4": [
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.looping_fixture_exhausts_bounded_fuel",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute_halted_of_declared_halt",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.empty_rule_fixture_is_stuck"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.looping_fixture_exhausts_bounded_fuel",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.execute_halted_of_declared_halt",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean::AuthorizationIncompleteness.DirectTuringMachineModels.empty_rule_fixture_is_stuck"
       ],
       "local_id": "AUTH-FUEL-EXHAUSTION-TYPED-STOP",
       "name": "Fuel exhaustion is a typed bounded-run outcome and is not a non-halting verdict",
@@ -1268,19 +1268,19 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1332_auth_dtm1_token_code_roundtrip.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md:35",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md:470-479",
-        "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md:210-237",
-        "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_dtm1_token_code_update_packet.md:26-53"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md:35",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md:470-479",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/controlled_turing_derivation_series.md:210-237",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_dtm1_token_code_update_packet.md:26-53"
       ],
       "id": "TFQ-1332",
       "lean4": [
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine_encodeMachine",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules_encodeRules",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.empty_machine_code_is_rejected",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.truncated_rule_code_is_rejected",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_symbol_tag_is_rejected",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_move_tag_is_rejected"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeMachine_encodeMachine",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.decodeRules_encodeRules",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.empty_machine_code_is_rejected",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.truncated_rule_code_is_rejected",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_symbol_tag_is_rejected",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean::AuthorizationIncompleteness.DirectTuringMachineTokenCodeModels.invalid_move_tag_is_rejected"
       ],
       "local_id": "AUTH-DTM1-TOKEN-CODE-ROUNDTRIP",
       "name": "Finite natural-number token code for finite-rule machines with a decoder-after-encoder round trip",
@@ -1302,8 +1302,8 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1333_auth_dtm2_input_request_planned.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_dtm2_input_execution_update_packet.md:26-72",
-        "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_dtm2_input_execution_red_team_dialogue_raw.md:122-144"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_dtm2_input_execution_update_packet.md:26-72",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_dtm2_input_execution_red_team_dialogue_raw.md:122-144"
       ],
       "id": "TFQ-1333",
       "lean4": [
@@ -1330,14 +1330,14 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1334_auth_g5a_class_relative_transport.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md:39",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md:317-327",
-        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md:335-361"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md:39",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md:317-327",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/proof_program.md:335-361"
       ],
       "id": "TFQ-1334",
       "lean4": [
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/global_computability_lift_models.lean::AuthorizationIncompleteness.GlobalComputabilityLift.no_source_decider_blocks_total_authorizer",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/global_computability_lift_models.lean::AuthorizationIncompleteness.GlobalComputabilityLift.total_authorizer_yields_source_decider"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/global_computability_lift_models.lean::AuthorizationIncompleteness.GlobalComputabilityLift.no_source_decider_blocks_total_authorizer",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/global_computability_lift_models.lean::AuthorizationIncompleteness.GlobalComputabilityLift.total_authorizer_yields_source_decider"
       ],
       "local_id": "AUTH-G5A-CLASS-RELATIVE-TRANSPORT",
       "name": "A no-decider boundary transports through a validity-preserving reduction and a closed decision class",
@@ -1359,18 +1359,18 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1335_auth_g5c_terminalization_consequence.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md:40",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md:329-347",
-        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md:363-395",
-        "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_g5c_terminalization_update_packet.md:26-41"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md:40",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md:329-347",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/proof_program.md:363-395",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_g5c_terminalization_update_packet.md:26-41"
       ],
       "id": "TFQ-1335",
       "lean4": [
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_decides_of_sound_complete",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_sound_complete_authorization",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.closed_two_sided_terminalization_is_acceptance_complete",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_closed_two_sided_terminalization",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.finite_closed_terminalizer_remains_possible"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.acceptance_bit_decides_of_sound_complete",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_sound_complete_authorization",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.closed_two_sided_terminalization_is_acceptance_complete",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.no_total_decider_blocks_closed_two_sided_terminalization",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean::AuthorizationIncompleteness.TerminalAuthorizationBoundary.finite_closed_terminalizer_remains_possible"
       ],
       "local_id": "AUTH-G5C-TERMINALIZATION-CONSEQUENCE",
       "name": "Under a no-total-decider premise no terminalizer is closed, two-sided sound and in the allowed class",
@@ -1392,10 +1392,10 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1336_auth_g5b_carrier_admission_gate.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md:41",
-        "atlas/archive/papers/foundations/authorization_incompleteness/computability_lift_admission.md:52-93",
-        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md:449-473",
-        "atlas/archive/papers/foundations/authorization_incompleteness/goals.yaml:228-247"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md:41",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/computability_lift_admission.md:52-93",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/proof_program.md:449-473",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/goals.yaml:228-247"
       ],
       "id": "TFQ-1336",
       "lean4": [],
@@ -1419,9 +1419,9 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1337_auth_rice_theorem_import.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md:44",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md:305-315",
-        "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md:331-344"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md:44",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md:305-315",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/controlled_turing_derivation_series.md:331-344"
       ],
       "id": "TFQ-1337",
       "lean4": [
@@ -1460,9 +1460,9 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1338_auth_g5_global_computability_lift.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md:44",
-        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md:475-502",
-        "atlas/archive/papers/foundations/authorization_incompleteness/goals.yaml:248-260"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md:44",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/proof_program.md:475-502",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/goals.yaml:248-260"
       ],
       "id": "TFQ-1338",
       "lean4": [],
@@ -1486,10 +1486,10 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1339_auth_blind_derivation_protocol.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md:32",
-        "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md:52-69",
-        "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md:375-411",
-        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md:207-223"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md:32",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/controlled_turing_derivation_series.md:52-69",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/controlled_turing_derivation_series.md:375-411",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/proof_program.md:207-223"
       ],
       "id": "TFQ-1339",
       "lean4": [],
@@ -1520,7 +1520,7 @@
         "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:91-92",
         "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:120-126",
         "fm/lean/Authorization/AuthIncompleteness/DirectTM.lean:130-140",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:84-84"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md:84-84"
       ],
       "id": "TFQ-1340",
       "lean4": [
@@ -1716,7 +1716,7 @@
         "fm/lean/Authorization/AuthIncompleteness/Core.lean:78-82",
         "fm/lean/Authorization/AuthIncompleteness/Core.lean:86-90",
         "fm/lean/Authorization/AuthIncompleteness/Core.lean:97-100",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:78-78"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md:78-78"
       ],
       "id": "TFQ-1346",
       "lean4": [
@@ -1905,7 +1905,7 @@
         "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean:149-152",
         "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean:166-178",
         "fm/lean/Authorization/AuthIncompleteness/TapeControl.lean:182-194",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:82-82"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md:82-82"
       ],
       "id": "TFQ-1352",
       "lean4": [
@@ -1968,7 +1968,7 @@
         "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean:129-132",
         "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean:136-139",
         "fm/lean/Authorization/AuthIncompleteness/TapeTransition.lean:142-147",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:83-83"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md:83-83"
       ],
       "id": "TFQ-1354",
       "lean4": [
@@ -2016,7 +2016,7 @@
       "python": [],
       "record_status": "PROVED_LEAN",
       "rust": [
-        "code/rust/src/auth_incompleteness/replay_packet.rs::transition_evaluation"
+        "code/rust/auth_incompleteness/replay_packet.rs::transition_evaluation"
       ],
       "source_slice": "application_branches",
       "stage": "COMPUTATION",
@@ -2034,7 +2034,7 @@
         "fm/lean/Authorization/AuthIncompleteness/Replay.lean:148-151",
         "fm/lean/Authorization/AuthIncompleteness/Replay.lean:162-169",
         "fm/lean/Authorization/AuthIncompleteness/Replay.lean:270-279",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:86-86"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md:86-86"
       ],
       "id": "TFQ-1356",
       "lean4": [
@@ -2101,7 +2101,7 @@
         "fm/lean/Authorization/AuthIncompleteness/Externality.lean:67-71",
         "fm/lean/Authorization/AuthIncompleteness/Externality.lean:92-95",
         "fm/lean/Authorization/AuthIncompleteness/Externality.lean:99-105",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:81-81"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md:81-81"
       ],
       "id": "TFQ-1358",
       "lean4": [
@@ -2133,7 +2133,7 @@
         "fm/lean/Authorization/AuthIncompleteness/PDModels.lean:60-62",
         "fm/lean/Authorization/AuthIncompleteness/PDModels.lean:66-68",
         "fm/lean/Authorization/AuthIncompleteness/PDModels.lean:84-95",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:79-79"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md:79-79"
       ],
       "id": "TFQ-1359",
       "lean4": [
@@ -2166,7 +2166,7 @@
         "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean:71-81",
         "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean:86-93",
         "fm/lean/Authorization/AuthIncompleteness/PDBridge.lean:95-101",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:80-80"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md:80-80"
       ],
       "id": "TFQ-1360",
       "lean4": [
@@ -2196,7 +2196,7 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1361_authf_replay_packet_python.md",
-        "code/rust/src/auth_incompleteness/replay_packet.rs"
+        "code/rust/auth_incompleteness/replay_packet.rs"
       ],
       "id": "TFQ-1361",
       "lean4": [],
@@ -2207,10 +2207,10 @@
       "python": [],
       "record_status": "COMPUTATIONAL_CONTROL",
       "rust": [
-        "code/rust/src/auth_incompleteness/replay_packet.rs::invoke_replay_packet",
-        "code/rust/src/auth_incompleteness/replay_packet.rs::check_packet",
-        "code/rust/src/auth_incompleteness/replay_packet.rs::transition_evaluation",
-        "code/rust/src/auth_incompleteness/tests/replay_packet.rs::case_01_good_packet_verifies"
+        "code/rust/auth_incompleteness/replay_packet.rs::invoke_replay_packet",
+        "code/rust/auth_incompleteness/replay_packet.rs::check_packet",
+        "code/rust/auth_incompleteness/replay_packet.rs::transition_evaluation",
+        "code/rust/auth_incompleteness/tests/replay_packet.rs::case_01_good_packet_verifies"
       ],
       "source_slice": "application_branches",
       "stage": "COMPUTATION",
@@ -2225,13 +2225,13 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1362_authf_carrier_admission_gate.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/computability_carrier_candidates.json:1-30",
-        "code/rust/src/auth_incompleteness/carrier_candidates.rs"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/computability_carrier_candidates.json:1-30",
+        "code/rust/auth_incompleteness/carrier_candidates.rs"
       ],
       "id": "TFQ-1362",
       "lean4": [
-        "fm/lean/Studies/CarrierAdmissionGate.lean::directCeilings",
-        "fm/lean/Studies/CarrierAdmissionGate.lean::directNotSelected"
+        "fm/lean/Derivations/Studies/CarrierAdmissionGate.lean::directCeilings",
+        "fm/lean/Derivations/Studies/CarrierAdmissionGate.lean::directNotSelected"
       ],
       "local_id": "AUTHF-CARRIER-ADMISSION-GATE",
       "name": "Direct candidate ceilings and a false selected flag",
@@ -2240,9 +2240,9 @@
       "python": [],
       "record_status": "OPEN_OBLIGATION",
       "rust": [
-        "code/rust/src/auth_incompleteness/carrier_candidates.rs::validate_record",
-        "code/rust/src/auth_incompleteness/carrier_candidates.rs::mutation_cases",
-        "code/rust/src/auth_incompleteness/tests/carrier_candidates.rs::record_is_globally_open_and_selects_nothing"
+        "code/rust/auth_incompleteness/carrier_candidates.rs::validate_record",
+        "code/rust/auth_incompleteness/carrier_candidates.rs::mutation_cases",
+        "code/rust/auth_incompleteness/tests/carrier_candidates.rs::record_is_globally_open_and_selects_nothing"
       ],
       "source_slice": "application_branches",
       "stage": "COMPUTATION",
@@ -2257,8 +2257,8 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1363_authf_rice_godel_open.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md:1-12",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/README.md:1-40"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md:1-12",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/README.md:1-40"
       ],
       "id": "TFQ-1363",
       "lean4": [],
@@ -2282,7 +2282,7 @@
       ],
       "f004_refs": [
         "dag/derivations/29_computation/tfq_1364_authf_dtm0_simulation_open.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/computability_carrier_candidates.json:1-30"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/computability_carrier_candidates.json:1-30"
       ],
       "id": "TFQ-1364",
       "lean4": [],
@@ -2312,8 +2312,8 @@
       "mechanism": "State the same four facts for a general tape alphabet and head position; the content contract is chosen to separate the two presentations, so the result exhibits a split fiber and does not derive one.",
       "source": [
         "dag/derivations/29_computation/tfq_1328_auth_tc0_tape_control_typing.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md"
       ]
     },
     {
@@ -2326,8 +2326,8 @@
       "mechanism": "Replace the enumerated carrier by an actual tape and head, and replace the contracts, which were written to produce the countertrace, by contracts stated independently of the table.",
       "source": [
         "dag/derivations/29_computation/tfq_1329_auth_tc2_finite_transition_contract.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md"
       ]
     },
     {
@@ -2341,8 +2341,8 @@
       "mechanism": "Relate the model to Mathlib Turing.TM0 by restricting initial tapes to finite support, splitting write-and-move rules into two steps and merging halted with stuck, then prove step simulation; no universality, extensional property or reduction is established here.",
       "source": [
         "dag/derivations/29_computation/tfq_1330_auth_dtm0_finite_rule_machine.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md"
       ]
     },
     {
@@ -2356,8 +2356,8 @@
       "mechanism": "Apply the same three-way typing to the declared-bound runs of the Genesis continuation: a run stopped at the guard or the bound stays unresolved, neither closed nor diverging, until a longer run or a proof decides it.",
       "source": [
         "dag/derivations/29_computation/tfq_1331_auth_fuel_exhaustion_typed_stop.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_theory_red_team_dialogue_raw.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_red_team_dialogue_raw.md"
       ]
     },
     {
@@ -2371,8 +2371,8 @@
       "mechanism": "No converse (encoding after decoding), no source-byte format, no configuration or input encoding and no agreement between parsed code and execution is established; the token alphabet is the natural numbers, so passing to the two-symbol tape alphabet needs a prefix-code argument, since free monoids on alphabets of different sizes are not isomorphic.",
       "source": [
         "dag/derivations/29_computation/tfq_1332_auth_dtm1_token_code_roundtrip.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md"
       ]
     },
     {
@@ -2385,8 +2385,8 @@
       "mechanism": "An encoder and decoder for a request other than this closed list, the remaining named targets in the update packet, and result-level agreement with a bounded evaluator stay open. Configuration snapshots and step-by-step trace agreement stay open. No custody reading and no authorization reading are in this record.",
       "source": [
         "dag/derivations/29_computation/tfq_1333_auth_dtm2_input_request_planned.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_dtm2_input_execution_update_packet.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_dtm2_input_execution_red_team_dialogue_raw.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_dtm2_input_execution_update_packet.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_dtm2_input_execution_red_team_dialogue_raw.md"
       ]
     },
     {
@@ -2399,8 +2399,8 @@
       "mechanism": "Instantiate the allowed classes with ComputablePred on a code type, take the halting problem as the source predicate and prove closure under the reduction; the declaration supplies none of the three.",
       "source": [
         "dag/derivations/29_computation/tfq_1334_auth_g5a_class_relative_transport.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md"
       ]
     },
     {
@@ -2415,8 +2415,8 @@
       "mechanism": "The no-total-decider premise and the class membership of the acceptance bit are hypotheses that no program carrier supplies yet; the result does not say that every terminalizer must return unresolved, and it uses three terminal values where TFQ-0330 names five.",
       "source": [
         "dag/derivations/29_computation/tfq_1335_auth_g5c_terminalization_consequence.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md"
       ]
     },
     {
@@ -2430,8 +2430,8 @@
       "mechanism": "None of the eight fields is closed by the source: DTM0 and DTM1 are partial on syntax, execution and replay only, and the candidate inventory records admission as open.",
       "source": [
         "dag/derivations/29_computation/tfq_1336_auth_g5b_carrier_admission_gate.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/computability_lift_admission.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/computability_lift_admission.md"
       ]
     },
     {
@@ -2444,8 +2444,8 @@
       "mechanism": "Rice's theorem for the programs of a Turing-complete language stays a citation. No declaration here states that no total computable procedure is sound and complete for a nontrivial extensional property. Mathlib ComputablePred.rice and rice₂ are not instantiated, and no semantic property of Nat.Partrec.Code is named. This three-code table does not decide an infinite language.",
       "source": [
         "dag/derivations/29_computation/tfq_1337_auth_rice_theorem_import.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md"
       ]
     },
     {
@@ -2460,8 +2460,8 @@
       "mechanism": "Choose the carrier, define the property by program behavior, give the satisfying and failing programs, prove the many-one reduction and the closure of the decision class, and cite rice₂ and halting_problem.",
       "source": [
         "dag/derivations/29_computation/tfq_1338_auth_g5_global_computability_lift.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/proof_program.md"
       ]
     },
     {
@@ -2474,8 +2474,8 @@
       "mechanism": "Apply the protocol to the Genesis to computability derivation and keep recovered material out of any run meant to be blind until that run is sealed.",
       "source": [
         "dag/derivations/29_computation/tfq_1339_auth_blind_derivation_protocol.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/controlled_turing_derivation_series.md"
       ]
     },
     {
@@ -2767,7 +2767,7 @@
       "mechanism": "Evaluator correspondence to the Lean model, SHA-256 collision resistance, runtime integrity and custody remain assumptions; the PowerShell runtime pin is not reproduced and the formal replay uses Lean v4.35.0 instead of the recorded v4.32.2.",
       "source": [
         "dag/derivations/29_computation/tfq_1361_authf_replay_packet_python.md",
-        "code/rust/src/auth_incompleteness/replay_packet.rs"
+        "code/rust/auth_incompleteness/replay_packet.rs"
       ]
     },
     {
@@ -2780,8 +2780,8 @@
       "mechanism": "Adequacy, replay closure, extensionality, nontriviality and effective reduction stay outside this slice. The other three candidate identifiers stay outside it. A frozen carrier and a Rice-style claim stay open. The structural validator over the whole JSON record stays with the cited Rust check.",
       "source": [
         "dag/derivations/29_computation/tfq_1362_authf_carrier_admission_gate.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/computability_carrier_candidates.json",
-        "code/rust/src/auth_incompleteness/carrier_candidates.rs"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/computability_carrier_candidates.json",
+        "code/rust/auth_incompleteness/carrier_candidates.rs"
       ]
     },
     {
@@ -2795,8 +2795,8 @@
       "mechanism": "Instantiate the transport for a nontrivial extensional property of encoded programs with Mathlib's ComputablePred.rice and a computable reduction from the DTM0 carrier before any such claim.",
       "source": [
         "dag/derivations/29_computation/tfq_1363_authf_rice_godel_open.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/README.md"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md",
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/README.md"
       ]
     },
     {
@@ -2810,7 +2810,7 @@
       "mechanism": "A faithful comparison needs a finite-support tape restriction, the stay move split into Mathlib's move-or-write statements, and a halting predicate such as exists fuel with execute returning halted.",
       "source": [
         "dag/derivations/29_computation/tfq_1364_authf_dtm0_simulation_open.md",
-        "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/computability_carrier_candidates.json"
+        "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/computability_carrier_candidates.json"
       ]
     }
   ],
@@ -2850,31 +2850,31 @@
   },
   "source_blobs": {
     "atlas/archive/papers/foundations/authorization_incompleteness/FORMAL_RECOVERY_NOTES.md": "979b2701a50da561cc279be910cd0636675df163",
-    "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_dtm1_token_code_update_packet.md": "44f619858350bfec3d3081123b32995f7e96a676",
-    "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_dtm2_input_execution_red_team_dialogue_raw.md": "9588153fcb972d1e6afcaffc675f868de605fe15",
-    "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_dtm2_input_execution_update_packet.md": "53d248307e8fb5554f359b35079f554121178ca1",
-    "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_g5c_terminalization_update_packet.md": "e280da59c380b0757e200fd89205152a7650f313",
-    "atlas/archive/papers/foundations/authorization_incompleteness/_support/authorization_incompleteness_theory_red_team_dialogue_raw.md": "7bdb5240545c17573b2bd461d264437410cdf6fd",
-    "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory.md": "6531bddbd456528d58921e7b278a0a68e092abae",
-    "atlas/archive/papers/foundations/authorization_incompleteness/authorization_incompleteness_theory_claim_ledger.md": "05dc8a152dd816fe44addf93e8976596d6feceee",
-    "atlas/archive/papers/foundations/authorization_incompleteness/computability_lift_admission.md": "910e9e4d1c9d99abbb0c7504b33b33258260f7e6",
-    "atlas/archive/papers/foundations/authorization_incompleteness/controlled_turing_derivation_series.md": "3c86fd13c00e18cfff57000d6495ea0e2f475e1c",
-    "atlas/archive/papers/foundations/authorization_incompleteness/evidence/axiom_reports/originals_axioms_v4.35.0.txt": "98a5dfc334a53557fbe903712ee7c295fc81e5c3",
-    "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/computability_carrier_candidates.json": "345d771a97da2d56a88a712a58ab65ada5c2c454",
-    "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/README.md": "b25889b0d9754fdf4d0ccd80b7d3d50aa0a10e6b",
-    "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean": "e48cb533e6d042d13783df24840757f9ea5cdc1d",
-    "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean": "43ed83ccf35e8ad38d9d82e74400a6ef775f18f8",
-    "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/global_computability_lift_models.lean": "10b4c9df8a5a2c3b136a826e254c8fbe71248051",
-    "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean": "32be863212f2db50bfeaecbd99a2794b97fa9d82",
-    "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean": "29050b83d0124bc927f0c3dbb9572039cea1833e",
-    "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean": "9ad79e480b315972c6ad53ea02e30b5a1f304ce2",
-    "atlas/archive/papers/foundations/authorization_incompleteness/evidence/original/formal_binding_manifest.md": "1c52bff849347598b97cb29a565f120312d719c3",
-    "atlas/archive/papers/foundations/authorization_incompleteness/goals.yaml": "fadfd4274427afd621d4eaa75055933d4e77ad57",
-    "atlas/archive/papers/foundations/authorization_incompleteness/proof_program.md": "7505b46e3a9752d70bc774ca01a87ea74986e686",
-    "code/rust/src/auth_incompleteness/carrier_candidates.rs": "e8449f4455856c5636b0c5ea2fbd73d29d9168fe",
-    "code/rust/src/auth_incompleteness/replay_packet.rs": "3da322b116cc483359963b044335b519f5a4ab56",
-    "code/rust/src/auth_incompleteness/tests/carrier_candidates.rs": "729a9f1abdae0c7f45355f8930df1ded97c2174a",
-    "code/rust/src/auth_incompleteness/tests/replay_packet.rs": "680a32ad6a1454fcb7df1da2ef46eb6b97ab8b69",
+    "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_dtm1_token_code_update_packet.md": "44f619858350bfec3d3081123b32995f7e96a676",
+    "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_dtm2_input_execution_red_team_dialogue_raw.md": "9588153fcb972d1e6afcaffc675f868de605fe15",
+    "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_dtm2_input_execution_update_packet.md": "53d248307e8fb5554f359b35079f554121178ca1",
+    "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_g5c_terminalization_update_packet.md": "e280da59c380b0757e200fd89205152a7650f313",
+    "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_red_team_dialogue_raw.md": "7bdb5240545c17573b2bd461d264437410cdf6fd",
+    "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory.md": "6531bddbd456528d58921e7b278a0a68e092abae",
+    "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/authorization_incompleteness_theory_claim_ledger.md": "05dc8a152dd816fe44addf93e8976596d6feceee",
+    "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/computability_lift_admission.md": "910e9e4d1c9d99abbb0c7504b33b33258260f7e6",
+    "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/controlled_turing_derivation_series.md": "3c86fd13c00e18cfff57000d6495ea0e2f475e1c",
+    "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/axiom_reports/originals_axioms_v4.35.0.txt": "98a5dfc334a53557fbe903712ee7c295fc81e5c3",
+    "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/computability_carrier_candidates.json": "345d771a97da2d56a88a712a58ab65ada5c2c454",
+    "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/README.md": "b25889b0d9754fdf4d0ccd80b7d3d50aa0a10e6b",
+    "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean": "e48cb533e6d042d13783df24840757f9ea5cdc1d",
+    "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean": "43ed83ccf35e8ad38d9d82e74400a6ef775f18f8",
+    "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/global_computability_lift_models.lean": "10b4c9df8a5a2c3b136a826e254c8fbe71248051",
+    "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean": "32be863212f2db50bfeaecbd99a2794b97fa9d82",
+    "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean": "29050b83d0124bc927f0c3dbb9572039cea1833e",
+    "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean": "9ad79e480b315972c6ad53ea02e30b5a1f304ce2",
+    "atlas/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal_binding_manifest.md": "1c52bff849347598b97cb29a565f120312d719c3",
+    "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/goals.yaml": "fadfd4274427afd621d4eaa75055933d4e77ad57",
+    "atlas/ANA-004-WDP/docs/authorization_incompleteness/sources/proof_program.md": "7505b46e3a9752d70bc774ca01a87ea74986e686",
+    "code/rust/auth_incompleteness/carrier_candidates.rs": "e8449f4455856c5636b0c5ea2fbd73d29d9168fe",
+    "code/rust/auth_incompleteness/replay_packet.rs": "3da322b116cc483359963b044335b519f5a4ab56",
+    "code/rust/auth_incompleteness/tests/carrier_candidates.rs": "729a9f1abdae0c7f45355f8930df1ded97c2174a",
+    "code/rust/auth_incompleteness/tests/replay_packet.rs": "680a32ad6a1454fcb7df1da2ef46eb6b97ab8b69",
     "dag/derivations/29_computation/tfq_1328_auth_tc0_tape_control_typing.md": "63de4736bcd18528a1ccd2e9a8cc6e8c493b6dd2",
     "dag/derivations/29_computation/tfq_1329_auth_tc2_finite_transition_contract.md": "20901402c47541bf4146c7378e7fb17b14a90f40",
     "dag/derivations/29_computation/tfq_1330_auth_dtm0_finite_rule_machine.md": "40b7f3bfa05bbb9f500aeb6ca512a8bee44da44d",
@@ -2928,7 +2928,7 @@
     "fm/lean/Authorization/AuthIncompleteness/Terminal.lean": "800a6c5a4ab508d2f8f39a63331ec182ba0a9e7a",
     "fm/lean/Authorization/AuthIncompleteness/TokenCode.lean": "92f4e255e85dd500c267da5d6ddf9e7234ca3099",
     "lean4/CarrierAdmissionGate.contract.score.yaml": "0520489ab5c38d5241120790e59525d364b4a395",
-    "fm/lean/Studies/CarrierAdmissionGate.lean": "6c405467f428e5f0210479dd4ff3de24b3020d13",
+    "fm/lean/Derivations/Studies/CarrierAdmissionGate.lean": "6c405467f428e5f0210479dd4ff3de24b3020d13",
     "lean4/ComputabilityDtm2InputRequestPlanned.contract.score.yaml": "cd1880d3ad3ff2851a17364262ba1f331a891a47",
     "fm/lean/ProofChecks/ComputabilityDtm2InputRequestPlanned.lean": "f2c3edcf28339463e964766ba162775a230755ee",
     "lean4/ComputabilityRiceTheoremImport.contract.score.yaml": "8cf6c097b83fc4596597982b8e0834edcf4ab3e3",
@@ -3005,7 +3005,7 @@
     },
     {
       "file": "dag/derivations/evidence/lean_receipts/campaign_authf-carrier-admission-gate_lean_replay.json",
-      "source": "fm/lean/Studies/CarrierAdmissionGate.lean",
+      "source": "fm/lean/Derivations/Studies/CarrierAdmissionGate.lean",
       "contract": "lean4/CarrierAdmissionGate.contract.score.yaml",
       "sha256": "b46343a865ba097ebb45a6bbfe291846b510a69259bd4d98a5c5e64e39cc59be",
       "axioms": {

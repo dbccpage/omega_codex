@@ -18,14 +18,14 @@ Each linked review records the source, proposed owner, exact gaps, existing Omeg
 
 | Paper | Does it belong in LGGR? | Preferred mathematical home and current coverage |
 |---|---|---|
-| [I — Evaluated path kernels](papers/I.md) | Yes: core LGGR. | Omega descent/information and succession. DER-162 reconstructs much of the finite calculus; weighted-kernel adapters and the prospective prediction experiment remain. |
-| [II — Organizational gluing](papers/II.md) | Yes: core with an application interpretation. | Omega evaluator gluing; organization/authority/timing fields remain declared application premises. |
-| [III — Six-role overlay](papers/III.md) | Yes, mainly a synthesis of I–II. | Reuse their Omega calculus; role semantics and real/probabilistic adapters are additional obligations. |
-| [IV — Completion-relative obstruction](papers/IV.md) | Yes: core local/global distinction. | DER-163 reconstructs the integer tower and moving-witness criterion; general inverse limits, 2-adics and Mittag–Leffler are separate. |
-| [V — Local green, global red](papers/V.md) | Yes: directly about observer blindness. | DER-110 and DER-212 are substantial but narrower reconstructions. Preserve the stronger archived real/Mathlib statements. |
-| [VI — Aggregation and probing](papers/VI.md) | Yes: observation-only blindness. | DER-213 provides integer Gram/probing results; rational/real transport and the SVD bound remain distinct. |
-| [VII — Projection residuals and composition](papers/VII.md) | Yes: mathematical consolidation. | Omega already has strong reuse candidates, including rational optimum certificates in DER-164 and constructive packing in DER-201. |
-| [VIII — Streaming discovery](papers/VIII.md) | Yes for mathematics; also contains experiments/runtime design. | Reuse DER-153/208 and cochain results; retain benchmark receipts as empirical artifacts with a separately chosen runtime owner. |
+| [I — Evaluated path kernels](papers/i.md) | Yes: core LGGR. | Omega descent/information and succession. DER-162 reconstructs much of the finite calculus; weighted-kernel adapters and the prospective prediction experiment remain. |
+| [II — Organizational gluing](papers/ii.md) | Yes: core with an application interpretation. | Omega evaluator gluing; organization/authority/timing fields remain declared application premises. |
+| [III — Six-role overlay](papers/iii.md) | Yes, mainly a synthesis of I–II. | Reuse their Omega calculus; role semantics and real/probabilistic adapters are additional obligations. |
+| [IV — Completion-relative obstruction](papers/iv.md) | Yes: core local/global distinction. | DER-163 reconstructs the integer tower and moving-witness criterion; general inverse limits, 2-adics and Mittag–Leffler are separate. |
+| [V — Local green, global red](papers/v.md) | Yes: directly about observer blindness. | DER-110 and DER-212 are substantial but narrower reconstructions. Preserve the stronger archived real/Mathlib statements. |
+| [VI — Aggregation and probing](papers/vi.md) | Yes: observation-only blindness. | DER-213 provides integer Gram/probing results; rational/real transport and the SVD bound remain distinct. |
+| [VII — Projection residuals and composition](papers/vii.md) | Yes: mathematical consolidation. | Omega already has strong reuse candidates, including rational optimum certificates in DER-164 and constructive packing in DER-201. |
+| [VIII — Streaming discovery](papers/viii.md) | Yes for mathematics; also contains experiments/runtime design. | Reuse DER-153/208 and cochain results; retain benchmark receipts as empirical artifacts with a separately chosen runtime owner. |
 | [003 — Representation abundance](papers/003.md) | Partly: blindness and cycle witnesses fit; selection/physical-authority questions are broader. | Omega report fibers and holonomy, particularly DER-05/11/121. Graph/rational and family-selection adapters remain. |
 | [004 — Role non-impersonation](papers/004.md) | Not primarily LGGR. | Omega predicate descent/typed refusal. DER-118 directly reconstructs part of C14, without granting operational authority. |
 | [009 — Conditional density lift](papers/009.md) | General representation/duality mathematics with obstruction examples. | Omega obstruction and representation geometry. DER-216 carries discrete slackness, not the real projector/Xi/selector construction. |

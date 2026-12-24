@@ -4,8 +4,8 @@ The two author-review papers and their companions come from [TFQM revision be848
 
 | Paper | Companion | Checked source coverage |
 | --- | --- | --- |
-| [Finite carriers to Born readout](../../../../atlas/archive/finite_carriers_to_born/finite_carriers_to_born.md) | [Readout references and controls](../../../../atlas/archive/finite_carriers_to_born/references.md) | All 105 nodes of L1 emergence, L1 to L2, finite QM core and finite Hilbert |
-| [Finite dynamics and action](../../../../atlas/archive/finite_dynamics_and_action/finite_dynamics_and_action.md) | [Dynamics references and controls](../../../../atlas/archive/finite_dynamics_and_action/references.md) | All 70 nodes of finite QM dynamics and the continuum interface, cited across 71 table rows |
+| [Finite carriers to Born readout](../../../../atlas/ANA-300-TFQM/docs/finite_carriers_to_born.md) | [Readout references and controls](../../../../atlas/archive/finite_carriers_to_born/references.md) | All 105 nodes of L1 emergence, L1 to L2, finite QM core and finite Hilbert |
+| [Finite dynamics and action](../../../../atlas/ANA-300-TFQM/docs/finite_dynamics_and_action.md) | [Dynamics references and controls](../../../../atlas/archive/finite_dynamics_and_action/references.md) | All 70 nodes of finite QM dynamics and the continuum interface, cited across 71 table rows |
 
 Each table row matches its source node and status. The dynamics companion's 70 historical node-page paths are absent at the migration pin. Each now opens the matching identifier, statement and bottleneck in the local index. Its statuses also match the earlier source revision named by its author. The source labels include open questions about the finite-to-continuum passage and the selection of a quadratic readout.
 

@@ -115,7 +115,7 @@ def verify_trees():
             "removed TFQM archive copy is still tracked")
     archive = (HERE / "archive_paths.txt").read_text().splitlines()
     require(len(archive) == len(set(archive)), "duplicate archive path")
-    entries = {"PROVENANCE.json": checked_entry(tracked, "atlas/PROVENANCE.json")}
+    entries = {"PROVENANCE.json": checked_entry(tracked, "atlas/documentation/claims_and_dag/PROVENANCE.json")}
     for name in archive:
         path = "atlas/archive/" + name
         entries["archive/" + name] = checked_entry(tracked, EDITIONS.get(path, path))
