@@ -1,2 +1,0 @@
-"//! SMT/Z3 Proof Artifact Generation for the Obstruction Runtime\n//!\n//! Generates formal `SMT-LIB2` artifacts demonstrating why a candidate state\n//! was accepted or rejected by the triad of constraints (Φ₁, Γ₂, Ξ).\n//!\n//! This module native
-<truncated 3505 bytes>
