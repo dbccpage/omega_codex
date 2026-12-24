@@ -16,7 +16,7 @@
       "--nocapture"
     ],
     "exit_code": 0,
-    "output": "rust.txt"
+    "output": "execution/rust.txt"
   },
   {
     "name": "lean_verify",
@@ -37,7 +37,7 @@
       "--verify-receipt"
     ],
     "exit_code": 0,
-    "output": "lean_verify.txt"
+    "output": "execution/lean_verify.txt"
   },
   {
     "name": "fisher_compile",
@@ -59,7 +59,7 @@
       "--no-run"
     ],
     "exit_code": 0,
-    "output": "fisher_compile.txt"
+    "output": "execution/fisher_compile.txt"
   },
   {
     "name": "autop_s1",
@@ -76,7 +76,7 @@
       "--include-ignored"
     ],
     "exit_code": 0,
-    "output": "autop_s1.txt"
+    "output": "execution/autop_s1.txt"
   },
   {
     "name": "autop_s3",
@@ -96,7 +96,7 @@
       "--test-threads=1"
     ],
     "exit_code": 0,
-    "output": "autop_s3.txt"
+    "output": "execution/autop_s3.txt"
   },
   {
     "name": "atpu_s4",
@@ -114,7 +114,7 @@
       "--test-threads=1"
     ],
     "exit_code": 0,
-    "output": "atpu_s4.txt"
+    "output": "execution/atpu_s4.txt"
   },
   {
     "name": "derivation_audit",
@@ -131,7 +131,7 @@
       "audit_wdp_derivation_papers"
     ],
     "exit_code": 0,
-    "output": "derivation_audit.txt"
+    "output": "execution/derivation_audit.txt"
   },
   {
     "name": "catalogue_checks",
@@ -180,7 +180,7 @@
     ],
     "exit_code": 0,
     "passed": 275,
-    "output": "catalogue_checks.txt"
+    "output": "execution/catalogue_checks.txt"
   },
   {
     "name": "lake_build",
@@ -189,7 +189,7 @@
       "build"
     ],
     "exit_code": 0,
-    "output": "lake_build.txt"
+    "output": "execution/lake_build.txt"
   },
   {
     "name": "rust_build",
@@ -203,7 +203,7 @@
       "--workspace"
     ],
     "exit_code": 0,
-    "output": "rust_build.txt"
+    "output": "execution/rust_build.txt"
   },
   {
     "name": "dag_validation",
@@ -220,7 +220,7 @@
       "validate_derivation_dag"
     ],
     "exit_code": 0,
-    "output": "dag_validation.txt"
+    "output": "execution/dag_validation.txt"
   },
   {
     "name": "atlas_validation",
@@ -236,7 +236,7 @@
       "--check"
     ],
     "exit_code": 0,
-    "output": "atlas_validation.txt"
+    "output": "execution/atlas_validation.txt"
   },
   {
     "name": "correspondence_audit",
@@ -253,7 +253,7 @@
       "generate_tripartite_correspondence_audit"
     ],
     "exit_code": 0,
-    "output": "correspondence_audit.txt"
+    "output": "execution/correspondence_audit.txt"
   },
   {
     "name": "catalogue_generation",
@@ -270,6 +270,6 @@
       "generate_test_gap_catalog"
     ],
     "exit_code": 0,
-    "output": "catalogue_generation.txt"
+    "output": "execution/catalogue_generation.txt"
   }
 ]

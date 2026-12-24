@@ -350,7 +350,7 @@ governance	Test the governance crate	2026-10-26T16:40:36.5025485Z   LD_LIBRARY_P
 governance	Test the governance crate	2026-10-26T16:40:36.5025886Z ##[endgroup]
 governance	Test the governance crate	2026-10-26T16:40:38.0529954Z    Compiling governance v0.1.0 (/home/runner/work/theory_of_finite_quantum_mechanics/theory_of_finite_quantum_mechanics/governance)
 governance	Test the governance crate	2026-10-26T16:40:47.1624793Z     Finished `test` profile [unoptimized + debuginfo] target(s) in 10.23s
-governance	Test the governance crate	2026-10-26T16:40:47.1695790Z      Running unittests ../../../../../../../code/rust/governance/lib.rs (governance/target/debug/deps/governance-7081b63843042cd2)
+governance	Test the governance crate	2026-10-26T16:40:47.1695790Z      Running unittests ../code/rust/src/governance/src/lib.rs (governance/target/debug/deps/governance-7081b63843042cd2)
 governance	Test the governance crate	2026-10-26T16:40:47.1709323Z 
 governance	Test the governance crate	2026-10-26T16:40:47.1709811Z running 57 tests
 governance	Test the governance crate	2026-10-26T16:40:47.1731090Z test buildtime::tests::modes_parse ... ok
@@ -413,7 +413,7 @@ governance	Test the governance crate	2026-10-26T16:40:48.4860463Z test repo::tes
 governance	Test the governance crate	2026-10-26T16:40:48.4860826Z 
 governance	Test the governance crate	2026-10-26T16:40:48.4861105Z test result: ok. 57 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.32s
 governance	Test the governance crate	2026-10-26T16:40:48.4861470Z 
-governance	Test the governance crate	2026-10-26T16:40:48.4864520Z      Running unittests ../../../../../../../code/rust/governance/bin/governance-check.rs (governance/target/debug/deps/governance_check-ea2f036fe87357ed)
+governance	Test the governance crate	2026-10-26T16:40:48.4864520Z      Running unittests ../code/rust/src/governance/src/bin/governance-check.rs (governance/target/debug/deps/governance_check-ea2f036fe87357ed)
 governance	Test the governance crate	2026-10-26T16:40:48.4877150Z 
 governance	Test the governance crate	2026-10-26T16:40:48.4877285Z running 10 tests
 governance	Test the governance crate	2026-10-26T16:40:48.4900572Z test tests::baseline_growth_needs_a_reason ... ok
@@ -432,7 +432,7 @@ governance	Test the governance crate	2026-10-26T16:40:48.5895309Z
 governance	Test the governance crate	2026-10-26T16:40:48.5896289Z    Doc-tests governance
 governance	Test the governance crate	2026-10-26T16:40:49.7918820Z 
 governance	Test the governance crate	2026-10-26T16:40:49.7919298Z running 1 test
-governance	Test the governance crate	2026-10-26T16:40:49.7993697Z test ../../../../../../../code/rust/governance/lib.rs - verify_crate_contracts (line 45) ... ignored
+governance	Test the governance crate	2026-10-26T16:40:49.7993697Z test ../code/rust/src/governance/src/lib.rs - verify_crate_contracts (line 45) ... ignored
 governance	Test the governance crate	2026-10-26T16:40:49.7994124Z 
 governance	Test the governance crate	2026-10-26T16:40:49.8120687Z test result: ok. 0 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.02s
 governance	Test the governance crate	2026-10-26T16:40:49.8121091Z 
@@ -509,9 +509,9 @@ governance	governance-check on the pull request (changes since origin/main)	2026
 governance	governance-check on the pull request (changes since origin/main)	2026-10-26T16:41:01.0440876Z ##[endgroup]
 governance	governance-check on the pull request (changes since origin/main)	2026-10-26T16:41:01.9190475Z changed since origin/main (948f4e7102e67661381afce3fd9ad3742b719536): 48 paths
 governance	governance-check on the pull request (changes since origin/main)	2026-10-26T16:41:03.1475541Z checked 8327: 178 pass, 8127 grandfathered, 20 boilerplate, 2 failed
-governance	governance-check on the pull request (changes since origin/main)	2026-10-26T16:41:03.1476496Z FAIL code/rust/governance/policy.rs (new or not grandfathered)
+governance	governance-check on the pull request (changes since origin/main)	2026-10-26T16:41:03.1476496Z FAIL code/rust/src/governance/src/policy.rs (new or not grandfathered)
 governance	governance-check on the pull request (changes since origin/main)	2026-10-26T16:41:03.1477578Z   code/rust/src/governance/src/policy.contract.score.yaml: [COMPLETENESS] gates: expected a grade on every gate, found unassessed G4
-governance	governance-check on the pull request (changes since origin/main)	2026-10-26T16:41:03.1479089Z FAIL code/rust/governance/verify.rs (new or not grandfathered)
+governance	governance-check on the pull request (changes since origin/main)	2026-10-26T16:41:03.1479089Z FAIL code/rust/src/governance/src/verify.rs (new or not grandfathered)
 governance	governance-check on the pull request (changes since origin/main)	2026-10-26T16:41:03.1480312Z   code/rust/src/governance/src/verify.contract.score.yaml: [COMPLETENESS] gates: expected a grade on every gate, found unassessed G4
 governance	governance-check on the pull request (changes since origin/main)	2026-10-26T16:41:03.1744263Z ##[error]Process completed with exit code 1.
 governance	Post Check out with full history	﻿2026-10-26T16:41:03.1876872Z Post job cleanup.

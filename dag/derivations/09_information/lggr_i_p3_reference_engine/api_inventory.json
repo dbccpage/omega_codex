@@ -1,6 +1,6 @@
 {
   "schema": "omega_codex.lggr_p3_api_inventory/1",
-  "source": "atlas/ANA-090-LGGR-I/code/epk_core.py",
+  "source": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/epk_core.py",
   "source_sha256": "b770fe94f33942e83a4b4a826af621da322be20b71cd55da0dddbf73974bc2c3",
   "api": [
     {
@@ -13,7 +13,7 @@
         "Enum"
       ],
       "source_fragment_sha256": "a5e4381755d6a9896c162e33dd46b6cae93e6bcaeed9f442250ffc1b2fcfc816",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::DefectKind",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -25,7 +25,7 @@
       "annotation": null,
       "value": "-1",
       "source_fragment_sha256": "393c46ae669addf2c85b91a8090b80f3dcdbb54d69a14eed2cdfa269f8af078a",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::DefectKind::NGD",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -37,7 +37,7 @@
       "annotation": null,
       "value": "0",
       "source_fragment_sha256": "fa422bc5e3423fb5f8d7abc082f6b7928e63e31d72aa4457086ef873a4c75ea6",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::DefectKind::ZDR",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -49,7 +49,7 @@
       "annotation": null,
       "value": "1",
       "source_fragment_sha256": "1d2e01349c98893c9f68eeeced2c8d3b569043c0e21cca45e5e9fc0085010a92",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::DefectKind::PGD",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -63,7 +63,7 @@
       ],
       "bases": [],
       "source_fragment_sha256": "99e871818998a25cd6d8604f731a9af854a1a139060bca4f5355ec9be6268f24",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::State",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -75,7 +75,7 @@
       "annotation": "str",
       "value": null,
       "source_fragment_sha256": "afb6f43a9085788df84096874c949ddaec9c4bfeca0a763417d0ee916449c5eb",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::State::label",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -90,7 +90,7 @@
       "signature": "self",
       "returns": "str",
       "source_fragment_sha256": "e834ff6f85935ceb6df0a11508920b880b4810269523b3672f1d2c6fd865b9ea",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::State::id",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -104,7 +104,7 @@
       ],
       "bases": [],
       "source_fragment_sha256": "6e79c6fab23fcffddca76e1a97fdcbfa902e9e1d51f16034b5041e527a8ea904",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::TrajectorySegment",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -116,7 +116,7 @@
       "annotation": "State",
       "value": null,
       "source_fragment_sha256": "a6d725f1282f3ee4ea422db39792b4f4bf5a9dc8e0e0cac85fbea511e17fa3fa",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::TrajectorySegment::start_state",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -128,7 +128,7 @@
       "annotation": "State",
       "value": null,
       "source_fragment_sha256": "e3d7cb7710a05fea1e74466a38c20e9ef4024e92bb805f4b86da3c274c3feefa",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::TrajectorySegment::end_state",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -140,7 +140,7 @@
       "annotation": "Tuple[str, ...]",
       "value": null,
       "source_fragment_sha256": "86b825a083f275af752ef304fe199ef3090de970bc3d4719c692259c36a2eeec",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::TrajectorySegment::actions",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -152,7 +152,7 @@
       "annotation": "float",
       "value": "0.0",
       "source_fragment_sha256": "07bd9743ee207e006d203944c6a869038cf86b22f170b1e041e2b4e5cd601157",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::TrajectorySegment::cost",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -164,7 +164,7 @@
       "annotation": "float",
       "value": "0.0",
       "source_fragment_sha256": "44effe392ae47d681e003548df045ef03b89367744c56f58bd522bfc07e5a2c2",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::TrajectorySegment::risk",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -176,7 +176,7 @@
       "annotation": "float",
       "value": "1.0",
       "source_fragment_sha256": "ed963b038461921b94c5c99a31ab018c90ed40a1273b6dae9fc21fee6ec2c8a8",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::TrajectorySegment::proposal_prob",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -188,7 +188,7 @@
       "annotation": "float",
       "value": "0.0",
       "source_fragment_sha256": "9a6f2cbf4555c4e50898d0dc3e8db5173ee12169ed4317241e63a7175ea9e9ee",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::TrajectorySegment::raw_action",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -200,7 +200,7 @@
       "annotation": "Dict[str, Any]",
       "value": "field(default_factory=dict, hash=False)",
       "source_fragment_sha256": "ec0a12b55b0f3d4176b78d85f5323f6e8a30a768f332063f830204a8a5148b01",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::TrajectorySegment::metadata",
       "contract": "Generic M retains caller equality; PythonJsonMetadata models JSON numeric equality; Hash excludes metadata. Original arbitrary Python object support remains in archive."
     },
@@ -213,7 +213,7 @@
       "signature": "self",
       "returns": "None",
       "source_fragment_sha256": "d3ed866fe5b3c787f3e48f8f8febc7701760b73cb1d0756556aed860e6acab2d",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::TrajectorySegment::new",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -228,7 +228,7 @@
       "signature": "self",
       "returns": "State",
       "source_fragment_sha256": "8660e8a218f5f84d05a8648f2e019c8b3f4bc00b588e0bc94cf48300db150bf3",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::TrajectorySegment::source",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -243,7 +243,7 @@
       "signature": "self",
       "returns": "State",
       "source_fragment_sha256": "097e8b3807a6a68011eb3c6bab426fb694a539116958fb2fe128729a8d13ad3a",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::TrajectorySegment::target",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -258,7 +258,7 @@
       "signature": "self",
       "returns": "float",
       "source_fragment_sha256": "67bb2a0a05ad4a83d5baf2796616bad12910835f89c9cf812d9457a482c242c4",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::TrajectorySegment::action",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -270,7 +270,7 @@
       "annotation": null,
       "value": "TrajectorySegment",
       "source_fragment_sha256": "4976f591e6b7db3e0ce204686fa301bb1a3339c1364d73b61703da573b7dc213",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::PathSegment",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -284,7 +284,7 @@
       ],
       "bases": [],
       "source_fragment_sha256": "d148eba5d6a2b034e00762e872fbf198c88947f52603830c395e31f9a0f95f26",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::ComposedTrajectory",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -296,7 +296,7 @@
       "annotation": "TrajectorySegment",
       "value": null,
       "source_fragment_sha256": "672545de26fdf827fd5930cd7f101f84ecda8d4954f3f946a81fb93eb7da5602",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::ComposedTrajectory::segment_1",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -308,7 +308,7 @@
       "annotation": "TrajectorySegment",
       "value": null,
       "source_fragment_sha256": "fb91f93159ae23ebfbbd59ad5613f1d4eb10ff24b42751598dbdd607a5d63bc9",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::ComposedTrajectory::segment_2",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -321,7 +321,7 @@
       "signature": "self",
       "returns": "None",
       "source_fragment_sha256": "371d3ff813928f3eb7d9e8cf8ee228bbde21a4c4f9b64f26dee92b8e8e574763",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::ComposedTrajectory::new",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -336,7 +336,7 @@
       "signature": "self",
       "returns": "State",
       "source_fragment_sha256": "40eb69f71b3ee5269d3b98ac9b872b2c5af8bbc6d29cd4f015be964bf7025668",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::ComposedTrajectory::start_state",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -351,7 +351,7 @@
       "signature": "self",
       "returns": "State",
       "source_fragment_sha256": "a1b6c69fd5007d29af56da0e3ab53073ad282afad81e1128f2c1bf7b8be00d4c",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::ComposedTrajectory::intermediate_state",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -366,7 +366,7 @@
       "signature": "self",
       "returns": "State",
       "source_fragment_sha256": "ab3a164323c564cfeb20a5f9b324aaa954157b24e1ff5f3278d29884caaa20b3",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::ComposedTrajectory::end_state",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -381,7 +381,7 @@
       "signature": "self",
       "returns": "Tuple[str, ...]",
       "source_fragment_sha256": "158d17585fee664b0a2d8e10d02c09684c39400c6e1fe59485dcae2d248ae02a",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::ComposedTrajectory::combined_actions",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -396,7 +396,7 @@
       "signature": "self",
       "returns": "float",
       "source_fragment_sha256": "3e1b9e9c7e174166c78bc42e70927126ad60bca34aa04339d75ea13cd83050be",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::ComposedTrajectory::total_cost",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -411,7 +411,7 @@
       "signature": "self",
       "returns": "float",
       "source_fragment_sha256": "ab2e30511b68d5ffb6070d7e0bdf25d3b4730e57df424beb677721b2b7a09019",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::ComposedTrajectory::total_risk",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -426,7 +426,7 @@
       "signature": "self",
       "returns": "float",
       "source_fragment_sha256": "190bf49114cc9dd0b0fdcad52e6e49748e41f2f61e4281f6337ff90b264daede",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::ComposedTrajectory::proposal_product",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -441,7 +441,7 @@
       "signature": "self",
       "returns": "float",
       "source_fragment_sha256": "a15b153e704839b755695bd806f4c6afb3c19294f2dccd889a5be4e64ffc63b2",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::ComposedTrajectory::total_raw_action",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -453,7 +453,7 @@
       "annotation": null,
       "value": "ComposedTrajectory",
       "source_fragment_sha256": "d5b5e59e9c5b0325774c62d68e95ae52f5c578c98b50664459692c59a44bb806",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::ComposedPath",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -465,7 +465,7 @@
       "annotation": null,
       "value": "ComposedTrajectory",
       "source_fragment_sha256": "b991240927bc9d70137ef0cd475a5f4bc95c78943cb883e7cc2cc263897ac7be",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::Trajectory",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -479,7 +479,7 @@
       ],
       "bases": [],
       "source_fragment_sha256": "d4876f08882bcd3fb3bde9f81f783da0d9fde21c4b54bc5fcfcdd2ff782d3580",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::BoundarySlice",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -491,7 +491,7 @@
       "annotation": "Set[State]",
       "value": null,
       "source_fragment_sha256": "d9f17de8370fdced678363b200600ab80621a517e1d5d445c8ecae990185c1be",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::BoundarySlice::states",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -504,7 +504,7 @@
       "signature": "self, state: State",
       "returns": "bool",
       "source_fragment_sha256": "8ebf69bc2ecde247bc8daf4a05333269c41cc5977e3466da7a9f1cdb7c1598c8",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::BoundarySlice::contains",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -517,7 +517,7 @@
       "signature": "self, trajectories: Sequence[ComposedTrajectory], left_segments: Optional[Sequence[TrajectorySegment]]=None, right_segments: Optional[Sequence[TrajectorySegment]]=None",
       "returns": "Tuple[bool, List[str]]",
       "source_fragment_sha256": "348c1815bb1d9199aab9359ee936cbdc6cef86fc17f1ae0a8e80a944d9a80f94",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::BoundarySlice::validate_unique_decomposition",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -529,7 +529,7 @@
       "annotation": null,
       "value": "Callable[[Any], int]",
       "source_fragment_sha256": "99ab4a1b8f3478d1f89153d2abed3be01a9b312d9fc747e7a6bb67f8ac4dc840",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/mod.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/mod.rs",
       "rust_symbol": "lggr_epk::EvaluatorFn",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -543,7 +543,7 @@
       ],
       "bases": [],
       "source_fragment_sha256": "3cc3495f15fb05e8483de00a06b69fe2e13dbcfbe99b007f54b4d49823768488",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/kernel.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/kernel.rs",
       "rust_symbol": "lggr_epk::EvaluatorSet",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -555,7 +555,7 @@
       "annotation": "EvaluatorFn",
       "value": null,
       "source_fragment_sha256": "7c65c019a2b268bc7948039411b328c8afef7304419258fda0dbbeeeb0b9d355",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/kernel.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/kernel.rs",
       "rust_symbol": "lggr_epk::EvaluatorSet::eval_1",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -567,7 +567,7 @@
       "annotation": "EvaluatorFn",
       "value": null,
       "source_fragment_sha256": "8599aefebb574cd0b96f3ca80cb96252485d8c2fdce21a5e804222e74e3ad64d",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/kernel.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/kernel.rs",
       "rust_symbol": "lggr_epk::EvaluatorSet::eval_2",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -579,7 +579,7 @@
       "annotation": "EvaluatorFn",
       "value": null,
       "source_fragment_sha256": "908c10a56f36d178651954557c6c2b834fbbbd33bc748288250dba328986f676",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/kernel.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/kernel.rs",
       "rust_symbol": "lggr_epk::EvaluatorSet::eval_g",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -591,7 +591,7 @@
       "annotation": null,
       "value": "EvaluatorSet",
       "source_fragment_sha256": "695b38ce738088429a37c52376f9083088460d9cb27c747591b10d47361e2ce0",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/kernel.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/kernel.rs",
       "rust_symbol": "lggr_epk::Evaluator",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -604,7 +604,7 @@
       "signature": "val: Any, name: str",
       "returns": "int",
       "source_fragment_sha256": "8f6085c3044dea0256bd4e18407c1360a396e267a3cad9cef8d95646f1fa24b0",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/mod.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/mod.rs",
       "rust_symbol": "lggr_epk::binary",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -617,7 +617,7 @@
       "signature": "gamma1: Any=None, gamma2: Any=None, e1: Any=None, e2: Any=None, eg: Any=None",
       "returns": "int",
       "source_fragment_sha256": "3f9e9079079fa6fad7493ad662e9ccf76c24c0abe711543cd6b7ebea8c6f6e67",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/mod.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/mod.rs",
       "rust_symbol": "lggr_epk::calculate_evaluator_defect",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -631,7 +631,7 @@
       ],
       "bases": [],
       "source_fragment_sha256": "209c98201bfa0ac2f85fded46bafd3c9e23e7e8b6f4cfde7dc8891f1bd3d7332",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::EvaluatorVerdictTriple",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -643,7 +643,7 @@
       "annotation": "int",
       "value": null,
       "source_fragment_sha256": "b230841bd2270cb19d8bd8541fa5b9ea158aa7f567bc0e5949208666d2e67fd6",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::EvaluatorVerdictTriple::e1",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -655,7 +655,7 @@
       "annotation": "int",
       "value": null,
       "source_fragment_sha256": "dab7e51ffbafc84da1ea4bf7833f65e55ef2cbbb237ae68980ea6a183a0797b1",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::EvaluatorVerdictTriple::e2",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -667,7 +667,7 @@
       "annotation": "int",
       "value": null,
       "source_fragment_sha256": "569f4290d0df4fb9ae1b2bb3ff64f53f211bc79972d87802ec0cbb8e226e4d61",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::EvaluatorVerdictTriple::eg",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -680,7 +680,7 @@
       "signature": "self",
       "returns": "None",
       "source_fragment_sha256": "689c108d4ca3b7c1583b1383c29409ae14287e123abbb9ce64552a7f560a25c2",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::EvaluatorVerdictTriple::new",
       "contract": "new validates all three verdicts; validated bools are private."
     },
@@ -695,7 +695,7 @@
       "signature": "self",
       "returns": "int",
       "source_fragment_sha256": "3b30c8ad408dfb28301ba9dc7d8deb4eed7d8717d03fe892d2b966382e88257a",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::EvaluatorVerdictTriple::local_product",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -710,7 +710,7 @@
       "signature": "self",
       "returns": "int",
       "source_fragment_sha256": "dc2a4155ffe0d3fab68716ef95c9988cd6844fcd2fe2f6c1ead22ab14cdf6e29",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::EvaluatorVerdictTriple::delta_eval",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -725,7 +725,7 @@
       "signature": "self",
       "returns": "DefectKind",
       "source_fragment_sha256": "e16d92ab2d47d632b0bf69e28c03913fe669fdccb177a036ee84a5b05b93c6d0",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::EvaluatorVerdictTriple::defect_kind",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -740,7 +740,7 @@
       "signature": "self",
       "returns": "bool",
       "source_fragment_sha256": "d7337d8a2693b35c89f57ce7e2b3d82a20e432bfb21be218cd592607ddc4d05a",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::EvaluatorVerdictTriple::is_ngd",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -755,7 +755,7 @@
       "signature": "self",
       "returns": "bool",
       "source_fragment_sha256": "70061670f48e2dcd663f9edff01b2bfcc7f5ed28e50933eb2e1390564f374ee8",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::EvaluatorVerdictTriple::is_pgd",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -770,7 +770,7 @@
       "signature": "self",
       "returns": "bool",
       "source_fragment_sha256": "353d9132a4609c89babdbb27b09f8dd0129cd81e0fc787c07fdb7ad61d147a95",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::EvaluatorVerdictTriple::is_zdr",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -785,7 +785,7 @@
       "signature": "self",
       "returns": "bool",
       "source_fragment_sha256": "70b939442151385eb067ffe3d1f7307294ecc4a8dccc026440827344389ea77d",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::EvaluatorVerdictTriple::is_lrgr",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -800,7 +800,7 @@
       "signature": "self",
       "returns": "bool",
       "source_fragment_sha256": "d209f65c681b046568ae6e3d4dad8e389fc6ce0688321a6c556c9cac21b75966",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::EvaluatorVerdictTriple::is_global_failure",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -814,7 +814,7 @@
       ],
       "bases": [],
       "source_fragment_sha256": "726c849c8d193aac5f7e4c90cdc295905561a7d309199eb29ebc613c20b35b35",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::MultiChannelDefect",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -826,7 +826,7 @@
       "annotation": "int",
       "value": null,
       "source_fragment_sha256": "d46d1f181cd6ead3ad0b243c65d7fe83ab7c0d41a69c6feefce905576d991dbb",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::MultiChannelDefect::delta_eval",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -838,7 +838,7 @@
       "annotation": "float",
       "value": null,
       "source_fragment_sha256": "f88e02419b5aa169a7ed67a91f0a3ec104468c3dbac7c7457ba78558b1d6a4d3",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::MultiChannelDefect::delta_cost",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -850,7 +850,7 @@
       "annotation": "float",
       "value": null,
       "source_fragment_sha256": "be11ea0ab9191d7ead67311ccd776af9da8d77c076770f1fd58a6cd106f9b1d6",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::MultiChannelDefect::delta_risk",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -862,7 +862,7 @@
       "annotation": "float",
       "value": null,
       "source_fragment_sha256": "07629099a583a8c7667209e60c6749092ee565086960e71d700f3249167084d2",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::MultiChannelDefect::delta_prop",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -874,7 +874,7 @@
       "annotation": "float",
       "value": null,
       "source_fragment_sha256": "29748d190499c295d8f19d32023c33f55012bf16f2120bef315be70ea7f329ab",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::MultiChannelDefect::delta_action",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -887,7 +887,7 @@
       "signature": "self, lam: float=1.0, mu: float=1.0",
       "returns": "float",
       "source_fragment_sha256": "8a7975dc77a732da931f83efa33c10a8fe06594089e8a26f08a198107b188810",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::MultiChannelDefect::total_effective_defect",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -901,7 +901,7 @@
       ],
       "bases": [],
       "source_fragment_sha256": "581d3886acfd1e08c6c5d3ef566d242a43dc401e27f39e7baa976e6233d6bc80",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::MetricReport",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -913,7 +913,7 @@
       "annotation": "int",
       "value": null,
       "source_fragment_sha256": "a204b2ca49bad82c25e88c59c126f7eab74e3cb780c6e897977f4f6d34878c73",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::MetricReport::sample_size",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -925,7 +925,7 @@
       "annotation": "float",
       "value": null,
       "source_fragment_sha256": "e9cef8bcc15c4e980c8db9a9ea3ea7fee11e0e019e0a4f0af2ce1646a0c54852",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::MetricReport::lpr",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -937,7 +937,7 @@
       "annotation": "float",
       "value": null,
       "source_fragment_sha256": "7c0b528f1310d4bb9ad3a7a8e5c493f58e701a0329746b79631bf77128d82d52",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::MetricReport::gpr",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -949,7 +949,7 @@
       "annotation": "float",
       "value": null,
       "source_fragment_sha256": "bd651f09ddf7267bd7353baa00bb0626c9c2416a81b40850de9eec045c504d9c",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::MetricReport::mean_delta_e",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -961,7 +961,7 @@
       "annotation": "float",
       "value": null,
       "source_fragment_sha256": "4a4522e79cb100034ef346fa1f16ddfb09785130720953a422f79db48ba4dda5",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::MetricReport::ngd_all",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -973,7 +973,7 @@
       "annotation": "Optional[float]",
       "value": null,
       "source_fragment_sha256": "391e30acbd8ba8ccfcb57142c465ce0d560924a8d09da2a828ab1552e686f087",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::MetricReport::ngd_cond",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -985,7 +985,7 @@
       "annotation": "float",
       "value": null,
       "source_fragment_sha256": "22a2f50fc430c5671a00081e279174a1e3e04ef276e9d8079af1a71125d6095c",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::MetricReport::pgd",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -997,7 +997,7 @@
       "annotation": "float",
       "value": null,
       "source_fragment_sha256": "cae30211ec03a9832f37015e304b6c239e369547818ff9de7a551697dbb04f23",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::MetricReport::zdr",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1009,7 +1009,7 @@
       "annotation": "float",
       "value": null,
       "source_fragment_sha256": "298bfc6c82019c5bf93966846df83d1dedd664ef5f25eb7c51967d443960fe4f",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::MetricReport::egd",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1021,7 +1021,7 @@
       "annotation": "int",
       "value": null,
       "source_fragment_sha256": "3cbe0c8bcc0fd6fded9feec304de0be0e0b0101ef1ed885d3efca13870d660c9",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::MetricReport::ngd_count",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1033,7 +1033,7 @@
       "annotation": "int",
       "value": null,
       "source_fragment_sha256": "bb29b12000932f0f2d33bc637f62ac3d870cb189ead4c61cd8b254688a23b00c",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::MetricReport::pgd_count",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1045,7 +1045,7 @@
       "annotation": "int",
       "value": null,
       "source_fragment_sha256": "86ef739b0a7974d0fce0ffe28468a2fc3f0edf7db621cdce6e254a1e0d859ac4",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::MetricReport::zdr_count",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1057,7 +1057,7 @@
       "annotation": "int",
       "value": null,
       "source_fragment_sha256": "374e7eab6fae761903417063f7a89e44b20ecd8c990fd4c0025c3c8d712ebc43",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::MetricReport::local_pass_count",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1069,7 +1069,7 @@
       "annotation": "int",
       "value": null,
       "source_fragment_sha256": "b5e1592e86f55b3d78d69f16c3b8ce8b56d22bf5e759e6ba56920975e33e3e91",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::MetricReport::global_pass_count",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1081,7 +1081,7 @@
       "annotation": "int",
       "value": null,
       "source_fragment_sha256": "526e01dec48f7434e510c85f536b7ff1ff1cd83125fc31eaaffaa16ad2b49396",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::MetricReport::delta_sum",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1096,7 +1096,7 @@
       "signature": "self",
       "returns": "float",
       "source_fragment_sha256": "27fb031e3bcf8bab8d37aba453be115cc1d34f620bed8897c198fd6cbbdab593",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::MetricReport::expected_gluing_defect",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1111,7 +1111,7 @@
       "signature": "self",
       "returns": "float",
       "source_fragment_sha256": "1b2f275c7c23506fc2b3d0a6abb6b5f66c09400ef8298c5a06ae964e10cf8822",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::MetricReport::ngd",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1126,7 +1126,7 @@
       "signature": "self",
       "returns": "float",
       "source_fragment_sha256": "308ef9894af0abca6f31a6f5bd7079ee6de0c561ed80f25d2aeeab0ae39e11d1",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::MetricReport::absolute_pass_rate_gap",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1141,7 +1141,7 @@
       "signature": "self",
       "returns": "float",
       "source_fragment_sha256": "6344907575f974fb1e69de076f1c28ba9cd738a6094b6360ba9bc32a71e117a1",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::MetricReport::rke",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1153,7 +1153,7 @@
       "annotation": null,
       "value": "MetricReport",
       "source_fragment_sha256": "7a093433f63b0ee47702aa87955824ba2518bd60949e5f3350129ed0856bf428",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::MetricsResult",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1165,7 +1165,7 @@
       "decorators": [],
       "bases": [],
       "source_fragment_sha256": "e03112eee0b6b20da7c4dc5588a891b659b2a2f957d022b9f71e6a4935f73195",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::EPKMetrics",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1180,7 +1180,7 @@
       "signature": "triples: Sequence[EvaluatorVerdictTriple]",
       "returns": "MetricReport",
       "source_fragment_sha256": "daf202ef092127546192750257a8d92c1c436ffc0a5a1a3bd5615c1731f087c3",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::EPKMetrics::compute",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1195,7 +1195,7 @@
       "signature": "report: MetricReport, tol: float=1e-12",
       "returns": "None",
       "source_fragment_sha256": "fedb0a77ce7fc4d3b6f677745ef568cf9e008274fc2dab38801b2f3e65763b99",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::EPKMetrics::verify_identities",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1210,7 +1210,7 @@
       "signature": "triples: Sequence[EvaluatorVerdictTriple]",
       "returns": "tuple[int, int, int]",
       "source_fragment_sha256": "4fd033170f6fb00051290363c862dd42d67cf5a7be4c960ff3f09e18f7ed645a",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::EPKMetrics::failure_partition",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1225,7 +1225,7 @@
       "signature": "triples: Sequence[EvaluatorVerdictTriple]",
       "returns": "bool",
       "source_fragment_sha256": "15d072dc56f5639256a3bfcfc18389bef6c2bbd848785715452c77c937423af3",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::EPKMetrics::failure_partition_holds",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1240,7 +1240,7 @@
       "signature": "triples: Sequence[EvaluatorVerdictTriple]",
       "returns": "bool",
       "source_fragment_sha256": "33ca45eaed945e7d9e65c654d1d5b8c60a9c6b5c1a0175a45bd0f0224775c4c9",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::EPKMetrics::ngd_below_failure_given_both_witnesses",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1255,7 +1255,7 @@
       "signature": "report: MetricReport, tol: float=1e-12",
       "returns": "None",
       "source_fragment_sha256": "95471045efb2a6969ea06d5c8cad5ff6a15bd44a96c2659de244edb7ccefdbd7",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::EPKMetrics::validate_report",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1267,7 +1267,7 @@
       "annotation": "Set[str]",
       "value": "{'action', 'proposal_cost_risk', 'hybrid'}",
       "source_fragment_sha256": "fe4828e81c0313c9ccf77c6c69829a3aab71b644ec84b6ff8930d0459224130c",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/kernel.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/kernel.rs",
       "rust_symbol": "lggr_epk::VALID_KERNEL_MODES",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1279,7 +1279,7 @@
       "decorators": [],
       "bases": [],
       "source_fragment_sha256": "571f310d174991424159b87e0c382d091b8092d4e702ddba800642964466ca39",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/kernel.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/kernel.rs",
       "rust_symbol": "lggr_epk::EvaluatedPathKernel",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1294,7 +1294,7 @@
       "signature": "e1: int, e2: int, w1: float, w2: float, delta_e: int, delta_w: float",
       "returns": "float",
       "source_fragment_sha256": "a7730373beb35e407447077d66cedc5c73ababd65682902dd3bbc1c02b70068c",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/kernel.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/kernel.rs",
       "rust_symbol": "lggr_epk::EvaluatedPathKernel::four_term_contribution",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1309,7 +1309,7 @@
       "signature": "trajectories: Sequence[TrajectorySegment], evaluator: EvaluatorFn, beta: float=1.0",
       "returns": "float",
       "source_fragment_sha256": "01e8def5cfc4061bb186370c5841828be88c48824b72266cba1661d75479a262",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/kernel.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/kernel.rs",
       "rust_symbol": "lggr_epk::EvaluatedPathKernel::compute_action_kernel",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1324,7 +1324,7 @@
       "signature": "trajectories: Sequence[TrajectorySegment], evaluator: EvaluatorFn, lam: float=1.0, mu: float=1.0",
       "returns": "float",
       "source_fragment_sha256": "7f58d9afd659fb34ce50196fbd13afb6626bfff10a8f378d626e1a8283bd57a1",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/kernel.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/kernel.rs",
       "rust_symbol": "lggr_epk::EvaluatedPathKernel::compute_proposal_cost_risk_kernel",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1339,7 +1339,7 @@
       "signature": "trajectories: Sequence[TrajectorySegment], evaluator: EvaluatorFn, beta: float=1.0, lam: float=1.0, mu: float=1.0",
       "returns": "float",
       "source_fragment_sha256": "cb55f879f29074d293797b9bc735a239579c50a3dae4100bc757c157d2a1ceb2",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/kernel.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/kernel.rs",
       "rust_symbol": "lggr_epk::EvaluatedPathKernel::compute_hybrid_kernel",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1354,7 +1354,7 @@
       "signature": "trajectories: Sequence[TrajectorySegment], evaluator: EvaluatorFn, beta: float=1.0, lam: float=0.0, mu: float=0.0, mode: str='hybrid'",
       "returns": "float",
       "source_fragment_sha256": "0e1be6fc9f181419b8405e4c35f37ebd2e342c713bf9536ec103b542369b5f2f",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/kernel.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/kernel.rs",
       "rust_symbol": "lggr_epk::EvaluatedPathKernel::compute_kernel",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1369,7 +1369,7 @@
       "signature": "z_direct: float, z_composed_sum: float, eps: float=1e-12",
       "returns": "Tuple[float, float]",
       "source_fragment_sha256": "ddd9ba5ba735697ac535be61f7a1e01964fcf40dcbe589efda06509db4834b23",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/kernel.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/kernel.rs",
       "rust_symbol": "lggr_epk::EvaluatedPathKernel::evaluate_composition",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1384,7 +1384,7 @@
       "signature": "composed_trajectories: Sequence[ComposedTrajectory], eval_set: EvaluatorSet, beta: float=1.0",
       "returns": "float",
       "source_fragment_sha256": "65a611d752e0c261d0598b2d4bbaed294fee8ef476c250b90af09eae4e28a62d",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/kernel.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/kernel.rs",
       "rust_symbol": "lggr_epk::EvaluatedPathKernel::compute_action_evaluator_residual",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1399,7 +1399,7 @@
       "signature": "composed_trajectories: Sequence[ComposedTrajectory], eval_set: EvaluatorSet, lam: float=1.0, mu: float=1.0",
       "returns": "float",
       "source_fragment_sha256": "6079150c7ad45c823f71e2a797ea0f91e3d311dc694b619510a942afc9c73c71",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/kernel.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/kernel.rs",
       "rust_symbol": "lggr_epk::EvaluatedPathKernel::compute_proposal_cost_risk_evaluator_residual",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1414,7 +1414,7 @@
       "signature": "composed_trajectories: Sequence[ComposedTrajectory], eval_set: EvaluatorSet, beta: float=1.0, lam: float=1.0, mu: float=1.0",
       "returns": "float",
       "source_fragment_sha256": "9d64207749f45d010656da2d96abcbf429a3eee15a96c2bb2f065d89357ec4f7",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/kernel.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/kernel.rs",
       "rust_symbol": "lggr_epk::EvaluatedPathKernel::compute_hybrid_evaluator_residual",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1429,7 +1429,7 @@
       "signature": "composed_trajectories: Sequence[ComposedTrajectory], eval_set: EvaluatorSet, beta: float=1.0, lam: float=0.0, mu: float=0.0, mode: str='action'",
       "returns": "float",
       "source_fragment_sha256": "60928800ffb9029baaf968e9c5ab003836e3ca0b2b35546f66463df9704ee65d",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/kernel.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/kernel.rs",
       "rust_symbol": "lggr_epk::EvaluatedPathKernel::compute_evaluator_residual",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1441,7 +1441,7 @@
       "annotation": null,
       "value": "EvaluatedPathKernel.compute_kernel",
       "source_fragment_sha256": "d3263b60a6c1552f255b9a5bdbdbcc2e2060552e383f383f10d66cdd40c00f93",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/kernel.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/kernel.rs",
       "rust_symbol": "lggr_epk::calculate_epk",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1453,7 +1453,7 @@
       "annotation": null,
       "value": "EvaluatedPathKernel.compute_action_kernel",
       "source_fragment_sha256": "c7190f658b6cf706e070400d881cec3e6a9dd649fb80667b63f8eec90240f84d",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/kernel.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/kernel.rs",
       "rust_symbol": "lggr_epk::calculate_action_epk",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1465,7 +1465,7 @@
       "annotation": null,
       "value": "EvaluatedPathKernel.compute_proposal_cost_risk_kernel",
       "source_fragment_sha256": "b2df3529821511fd9207821da45c526340460d50237bbb059ef0ab5793af0845",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/kernel.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/kernel.rs",
       "rust_symbol": "lggr_epk::calculate_proposal_cost_risk_epk",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1477,7 +1477,7 @@
       "annotation": null,
       "value": "EvaluatedPathKernel.compute_kernel",
       "source_fragment_sha256": "3baeed62ae3d7e004419aa3556a87839a28d034693d16de4ef1f473c093a9bb7",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/kernel.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/kernel.rs",
       "rust_symbol": "lggr_epk::calculate_proposal_weighted_epk",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1489,7 +1489,7 @@
       "annotation": null,
       "value": "EvaluatedPathKernel.compute_evaluator_residual",
       "source_fragment_sha256": "bc80c013036f167fcfcdaa70c54b7d56e57b8c61096589a4b694cf896bb59fb1",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/kernel.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/kernel.rs",
       "rust_symbol": "lggr_epk::calculate_evaluator_residual",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1501,7 +1501,7 @@
       "annotation": null,
       "value": "EvaluatedPathKernel.compute_action_evaluator_residual",
       "source_fragment_sha256": "e4ceaa0bf98baa94be49c65bc59a4fd460b8a0ecb19929e5a1bbc5abf96d567b",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/kernel.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/kernel.rs",
       "rust_symbol": "lggr_epk::calculate_action_evaluator_residual",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1513,7 +1513,7 @@
       "annotation": null,
       "value": "EvaluatedPathKernel.compute_proposal_cost_risk_evaluator_residual",
       "source_fragment_sha256": "d156f5366135d7eb4a6ed5855a05b04564b95a3b3c3d356f1ad972107f262234",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/kernel.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/kernel.rs",
       "rust_symbol": "lggr_epk::calculate_proposal_cost_risk_evaluator_residual",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1525,7 +1525,7 @@
       "annotation": null,
       "value": "EvaluatedPathKernel.compute_hybrid_evaluator_residual",
       "source_fragment_sha256": "59f23485c3d8556f6c03c53e1be992def6c6d802aacd739ffd53131c443c8453",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/kernel.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/kernel.rs",
       "rust_symbol": "lggr_epk::calculate_hybrid_evaluator_residual",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1537,7 +1537,7 @@
       "decorators": [],
       "bases": [],
       "source_fragment_sha256": "1923f8e55ba49a16c4413f3353f75894085cbde569d8f347285c1c673352a98f",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/mod.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/mod.rs",
       "rust_symbol": "lggr_epk::ReliabilityModels",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1552,10 +1552,10 @@
       "signature": "expert_verdicts: Sequence[int]",
       "returns": "int",
       "source_fragment_sha256": "2d94120f1c57b2e9232dfec04f7e2258549afc4520ad4aec42119c2622537c4a",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/mod.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/mod.rs",
       "rust_symbol": "lggr_epk::ReliabilityModels::product_of_experts_pass",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md.",
-      "reuses": "code/rust/checks/checks_g09/expert_aggregation.rs"
+      "reuses": "code/rust/checks/checks_g09/src/expert_aggregation.rs"
     },
     {
       "name": "ReliabilityModels.normalized_product_of_experts",
@@ -1568,10 +1568,10 @@
       "signature": "candidate_expert_probabilities: Sequence[Sequence[float]]",
       "returns": "List[float]",
       "source_fragment_sha256": "2cebe60842e4306c2626c7d025e894eb64cb651730872740d4b64a7b02e02dc0",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/mod.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/mod.rs",
       "rust_symbol": "lggr_epk::ReliabilityModels::normalized_product_of_experts",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md.",
-      "reuses": "code/rust/checks/checks_g09/product_of_experts.rs"
+      "reuses": "code/rust/checks/checks_g09/src/product_of_experts.rs"
     },
     {
       "name": "ReliabilityModels.mixture_of_experts_pass",
@@ -1584,10 +1584,10 @@
       "signature": "expert_verdicts: Sequence[int], weights: Sequence[float], threshold: float=0.5",
       "returns": "int",
       "source_fragment_sha256": "ff54bfd4bcec7969d32ce35b9e03b4015fb2a0867c69e9461ac00ce914f8f594",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/mod.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/mod.rs",
       "rust_symbol": "lggr_epk::ReliabilityModels::mixture_of_experts_pass",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md.",
-      "reuses": "code/rust/checks/checks_g09/expert_aggregation.rs"
+      "reuses": "code/rust/checks/checks_g09/src/expert_aggregation.rs"
     },
     {
       "name": "ReliabilityModels.activation_density_foc",
@@ -1600,7 +1600,7 @@
       "signature": "d_val: float, cost_deriv: float, defect_deriv: float, cost_val: float, tol: float=0.0001",
       "returns": "bool",
       "source_fragment_sha256": "85f214e849332b24c12c628ed560eec8a655b62a105a2c4a73b064f7ad9fb1ab",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/mod.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/mod.rs",
       "rust_symbol": "lggr_epk::ReliabilityModels::activation_density_foc",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1615,10 +1615,10 @@
       "signature": "alpha: np.ndarray, c_base: float=0.5, gamma_c: float=0.5, d_base: float=0.0, kappa: float=0.8, gamma_d: float=1.5",
       "returns": "Tuple[np.ndarray, np.ndarray, np.ndarray]",
       "source_fragment_sha256": "1d363d0183cf7cf3ce467cbabc733a84773b9e58dddcebd245e628fbd20dfc3f",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/mod.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/mod.rs",
       "rust_symbol": "lggr_epk::ReliabilityModels::activation_density_curve",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md.",
-      "reuses": "code/rust/checks/checks_g09/activation_density.rs"
+      "reuses": "code/rust/checks/checks_g09/src/activation_density.rs"
     },
     {
       "name": "ReliabilityModels.find_optimal_activation_density",
@@ -1631,10 +1631,10 @@
       "signature": "c_base: float=0.5, gamma_c: float=0.5, d_base: float=0.0, kappa: float=0.8, gamma_d: float=1.5",
       "returns": "Tuple[float, float]",
       "source_fragment_sha256": "429b7c581a28c7be1da9097c5687f2c11f7a0a00627b292bfc47ddb81f482a4f",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/mod.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/mod.rs",
       "rust_symbol": "lggr_epk::ReliabilityModels::find_optimal_activation_density",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md.",
-      "reuses": "code/rust/checks/checks_g09/activation_density.rs"
+      "reuses": "code/rust/checks/checks_g09/src/activation_density.rs"
     },
     {
       "name": "DetectorAdequacyStatus",
@@ -1646,7 +1646,7 @@
         "Enum"
       ],
       "source_fragment_sha256": "19f8a537156ecf110ee21a8c459481fbeee89d02fcc505d4074e9a3714c99948",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::DetectorAdequacyStatus",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1658,7 +1658,7 @@
       "annotation": null,
       "value": "'NO_LISTED_DEGENERACY_OBSERVED'",
       "source_fragment_sha256": "c58009ebd990aa94b0d960c42759ec57879c1c1ab70effd13b8944dfa8af3aad",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::DetectorAdequacyStatus::NO_LISTED_DEGENERACY_OBSERVED",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1670,7 +1670,7 @@
       "annotation": null,
       "value": "'VACUOUS_LOCAL'",
       "source_fragment_sha256": "33d236ef370b20f54228617bc8b01c2c21d5ee2f1fd3d4952632f2a6999663c5",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::DetectorAdequacyStatus::VACUOUS_LOCAL",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1682,7 +1682,7 @@
       "annotation": null,
       "value": "'ALL_REJECTING'",
       "source_fragment_sha256": "96f38aea32a18341194c0eeb53aed954ed2eb1bbf168948c2ad252d943f40ac8",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::DetectorAdequacyStatus::ALL_REJECTING",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1694,7 +1694,7 @@
       "annotation": null,
       "value": "'OBSERVED_AGREEMENT'",
       "source_fragment_sha256": "257ebaacf19531edfed16d5deab999d857aa44d81a2c412df9e8d27652d5480f",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::DetectorAdequacyStatus::OBSERVED_AGREEMENT_SAMPLE_LEVEL",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1706,7 +1706,7 @@
       "annotation": null,
       "value": "'OBSERVED_AGREEMENT'",
       "source_fragment_sha256": "e44bb7d3f53c76e294add0b5b3ec79bd01a4f58dcf52764065638ab4141afd1c",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::DetectorAdequacyStatus::TAUTOLOGICAL_COUPLING",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1718,7 +1718,7 @@
       "annotation": null,
       "value": "'TRIVIAL_SLICE'",
       "source_fragment_sha256": "1ffb1bbeff8f48cf20fbb3627a59a4e0d1779d88db6f9f11c4dd62c6971d888c",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::DetectorAdequacyStatus::TRIVIAL_SLICE",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1730,7 +1730,7 @@
       "annotation": null,
       "value": "'SINGLETON_SLICE_CUT_UNASSESSED'",
       "source_fragment_sha256": "340dff295a41ea3f79af9653e0e1ab6f2e586905a039988182a63b1755653d95",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::DetectorAdequacyStatus::SINGLETON_SLICE_CUT_UNASSESSED",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1742,7 +1742,7 @@
       "annotation": null,
       "value": "'CONSTANT_GLOBAL_REJECT'",
       "source_fragment_sha256": "3505bff20742bdb760ce9a8a4dbeb7d031092341d76ad8825cb614edf03cf367",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::DetectorAdequacyStatus::CONSTANT_GLOBAL_REJECT",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1754,7 +1754,7 @@
       "annotation": null,
       "value": "'CONSTANT_GLOBAL_ACCEPT'",
       "source_fragment_sha256": "a2810d57a21e97a66a27c8cd29b1990973ddae67dea8c24c6356bc84fd3ba9ad",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::DetectorAdequacyStatus::CONSTANT_GLOBAL_ACCEPT",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1766,7 +1766,7 @@
       "annotation": null,
       "value": "'CONSTANT_LOCAL_PRODUCT_ZERO'",
       "source_fragment_sha256": "cd1d43e2d7d725d5db4bf9d9d23ef2b309043ce8834a3e102b8e67cf63940768",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::DetectorAdequacyStatus::CONSTANT_LOCAL_PRODUCT_ZERO",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1778,7 +1778,7 @@
       "annotation": null,
       "value": "DetectorAdequacyStatus",
       "source_fragment_sha256": "a7c103adcb46c7f68d0b6749efde996bd71e8cd2eb3378df42119dc55a305694",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::AdequacyWarning",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1790,7 +1790,7 @@
       "annotation": null,
       "value": "List[DetectorAdequacyStatus]",
       "source_fragment_sha256": "ea73fac6e8b84b96bb7ecbeaee415e1cc899b5a085d4b712ba4bfcc837c64869",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::AdequacyResult",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1802,7 +1802,7 @@
       "decorators": [],
       "bases": [],
       "source_fragment_sha256": "05cad60ace1ce71cf1c5ec97103e757b639fabc6888c486e9086f1875a578f6a",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::DetectorAdequacyGuard",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1817,7 +1817,7 @@
       "signature": "triples: Sequence[EvaluatorVerdictTriple], boundary_slice: Optional[BoundarySlice]=None, composed_trajectories: Optional[Sequence[ComposedTrajectory]]=None",
       "returns": "List[DetectorAdequacyStatus]",
       "source_fragment_sha256": "29287720055a84dbefbf8d848edd561752ffa1cf8bbc7c86e0f78f0deb016ba8",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::DetectorAdequacyGuard::audit",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1829,7 +1829,7 @@
       "annotation": null,
       "value": "audit",
       "source_fragment_sha256": "dde072608e94c9e355ce1c292e9ec8435e8be091118f71e286bf312f075c4258",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/metrics.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/metrics.rs",
       "rust_symbol": "lggr_epk::DetectorAdequacyGuard::check",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     },
@@ -1842,14 +1842,14 @@
       "signature": "",
       "returns": "List[EvaluatorVerdictTriple]",
       "source_fragment_sha256": "89e3b4ffbf5f44fb95241bc413da7ae9cfacf84dbf6c07a47ea7477af8447085",
-      "rust_file": "code/rust/checks/checks_g09/lggr_epk/data.rs",
+      "rust_file": "code/rust/checks/checks_g09/src/lggr_epk/data.rs",
       "rust_symbol": "lggr_epk::make_five_trace_phone_test",
       "contract": "Typed Rust API; original annotation, default, alias and decorators above are retained as source evidence. See host_adaptations.md."
     }
   ],
   "tests": [
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_carrier_kernel_census.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_carrier_kernel_census.py",
       "name": "test_section_i_finite_census",
       "start_line": 21,
       "end_line": 39,
@@ -1861,7 +1861,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_carrier_kernel_census.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_carrier_kernel_census.py",
       "name": "test_verdict_ceiling_can_miss_on_the_first_trace",
       "start_line": 42,
       "end_line": 53,
@@ -1873,7 +1873,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_carrier_kernel_census.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_carrier_kernel_census.py",
       "name": "test_carrier_checks_refuse_separated_or_constant_targets",
       "start_line": 56,
       "end_line": 77,
@@ -1885,7 +1885,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_carrier_kernel_census.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_carrier_kernel_census.py",
       "name": "test_joint_carrier_refusals_and_green_arms",
       "start_line": 80,
       "end_line": 132,
@@ -1897,7 +1897,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_state_creation_and_properties",
       "start_line": 49,
       "end_line": 58,
@@ -1909,7 +1909,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_trajectory_segment_valid",
       "start_line": 60,
       "end_line": 83,
@@ -1921,7 +1921,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_trajectory_segment_defaults",
       "start_line": 85,
       "end_line": 93,
@@ -1933,7 +1933,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_composed_trajectory_properties_and_aliases",
       "start_line": 95,
       "end_line": 116,
@@ -1945,7 +1945,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_boundary_slice_validation",
       "start_line": 118,
       "end_line": 146,
@@ -1958,7 +1958,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_defect_trichotomy_classification",
       "start_line": 152,
       "end_line": 179,
@@ -1970,7 +1970,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_defect_kind_enum_values",
       "start_line": 181,
       "end_line": 187,
@@ -1982,7 +1982,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_calculate_evaluator_defect_function",
       "start_line": 189,
       "end_line": 224,
@@ -1994,7 +1994,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_canonical_phone_test_exact_values",
       "start_line": 230,
       "end_line": 257,
@@ -2006,7 +2006,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_mathematical_identities_balanced_sample",
       "start_line": 259,
       "end_line": 280,
@@ -2018,7 +2018,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_pure_defect_samples",
       "start_line": 282,
       "end_line": 316,
@@ -2030,7 +2030,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_compute_kernel_basic_and_aliases",
       "start_line": 322,
       "end_line": 346,
@@ -2043,7 +2043,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_evaluate_composition_rke",
       "start_line": 348,
       "end_line": 358,
@@ -2055,7 +2055,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_evaluator_residual_calculation",
       "start_line": 360,
       "end_line": 393,
@@ -2068,7 +2068,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_kernel_composition_theorem_under_g1_g3",
       "start_line": 395,
       "end_line": 455,
@@ -2081,7 +2081,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_hybrid_composition_under_g1_g2_g3_g4",
       "start_line": 457,
       "end_line": 499,
@@ -2094,7 +2094,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_multi_channel_defect_total",
       "start_line": 505,
       "end_line": 521,
@@ -2106,7 +2106,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_product_of_experts",
       "start_line": 527,
       "end_line": 532,
@@ -2119,7 +2119,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_mixture_of_experts",
       "start_line": 534,
       "end_line": 546,
@@ -2132,7 +2132,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_activation_density_first_order_condition",
       "start_line": 548,
       "end_line": 555,
@@ -2145,7 +2145,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_activation_density_curve",
       "start_line": 557,
       "end_line": 568,
@@ -2158,7 +2158,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_optimal_activation_density",
       "start_line": 570,
       "end_line": 579,
@@ -2171,7 +2171,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_detector_adequacy_audits",
       "start_line": 581,
       "end_line": 619,
@@ -2183,7 +2183,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_generate_figures_runs",
       "start_line": 626,
       "end_line": 648,
@@ -2195,7 +2195,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_generate_figures_default_output",
       "start_line": 650,
       "end_line": 658,
@@ -2207,7 +2207,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_generate_figures_module_entrypoint_accepts_output_dir",
       "start_line": 660,
       "end_line": 676,
@@ -2219,7 +2219,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_r2_incomplete_cartesian_corpus_caught",
       "start_line": 682,
       "end_line": 710,
@@ -2232,7 +2232,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_g1_rejects_empty_global_family_with_compatible_segments",
       "start_line": 712,
       "end_line": 725,
@@ -2245,7 +2245,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_four_term_contribution_expansion",
       "start_line": 727,
       "end_line": 744,
@@ -2257,7 +2257,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_e2_count_gap_equals_signed_defect_sum",
       "start_line": 746,
       "end_line": 755,
@@ -2269,7 +2269,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_e6_egd_zero_iff_all_zdr",
       "start_line": 757,
       "end_line": 768,
@@ -2281,7 +2281,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_vacuous_local_accepts_collapse_defect_counts",
       "start_line": 770,
       "end_line": 780,
@@ -2293,7 +2293,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_r1_cancellation_with_full_cartesian_corpus",
       "start_line": 782,
       "end_line": 805,
@@ -2305,7 +2305,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_r3_weighted_kernel_residual_exact_identity",
       "start_line": 807,
       "end_line": 823,
@@ -2318,7 +2318,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_r4_pass_rate_gap_distinction_from_rke",
       "start_line": 825,
       "end_line": 834,
@@ -2331,7 +2331,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_r5_guard_detects_constant_degeneracies",
       "start_line": 836,
       "end_line": 869,
@@ -2343,7 +2343,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_r10_monotone_activation_endpoint_accuracy",
       "start_line": 871,
       "end_line": 875,
@@ -2356,7 +2356,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_r11_input_contracts_type_and_domain_safety",
       "start_line": 877,
       "end_line": 913,
@@ -2369,7 +2369,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_undeclared_segments_rejected_in_g1_validation",
       "start_line": 915,
       "end_line": 932,
@@ -2382,7 +2382,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_single_segment_argument_raises_value_error",
       "start_line": 934,
       "end_line": 940,
@@ -2395,7 +2395,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_expert_and_kernel_input_validation",
       "start_line": 942,
       "end_line": 958,
@@ -2408,7 +2408,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_distinct_kernel_modes_and_functions",
       "start_line": 960,
       "end_line": 975,
@@ -2421,7 +2421,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_singleton_interior_cut_vs_terminal_cut_adequacy",
       "start_line": 977,
       "end_line": 1023,
@@ -2433,7 +2433,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_normalized_poe_and_moe_validation",
       "start_line": 1025,
       "end_line": 1068,
@@ -2447,7 +2447,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_g1_duplicate_segment_declarations_rejected",
       "start_line": 1074,
       "end_line": 1100,
@@ -2460,7 +2460,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_poe_verdicts_order_independent_validation",
       "start_line": 1102,
       "end_line": 1111,
@@ -2473,7 +2473,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_moe_weight_and_threshold_contracts",
       "start_line": 1113,
       "end_line": 1141,
@@ -2486,7 +2486,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_normalized_poe_underflow_large_ensemble",
       "start_line": 1143,
       "end_line": 1148,
@@ -2500,7 +2500,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_compute_evaluator_residual_beta_zero_overflow_action",
       "start_line": 1150,
       "end_line": 1170,
@@ -2513,7 +2513,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_verify_identities_rejects_nan_rates",
       "start_line": 1172,
       "end_line": 1184,
@@ -2525,7 +2525,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_validate_report_full_integrity",
       "start_line": 1186,
       "end_line": 1274,
@@ -2537,7 +2537,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_impossible_joint_counts_are_rejected",
       "start_line": 1301,
       "end_line": 1303,
@@ -2549,7 +2549,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_valid_cancellation_report_is_not_rejected",
       "start_line": 1305,
       "end_line": 1307,
@@ -2561,7 +2561,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_exhaustive_small_report_realizability",
       "start_line": 1309,
       "end_line": 1323,
@@ -2573,7 +2573,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_additional_branch_coverage",
       "start_line": 1325,
       "end_line": 1351,
@@ -2588,7 +2588,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_core.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_core.py",
       "name": "test_four_term_contribution_nonzero_cases_and_oracle",
       "start_line": 1353,
       "end_line": 1386,
@@ -2600,7 +2600,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_v121_regressions.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_v121_regressions.py",
       "name": "test_section4_action_residual_independent_of_proposal_mass",
       "start_line": 24,
       "end_line": 65,
@@ -2613,7 +2613,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_v121_regressions.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_v121_regressions.py",
       "name": "test_residual_mode_differentiation",
       "start_line": 67,
       "end_line": 85,
@@ -2626,7 +2626,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_v121_regressions.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_v121_regressions.py",
       "name": "test_fail_closed_on_invalid_modes",
       "start_line": 87,
       "end_line": 98,
@@ -2639,7 +2639,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_v121_regressions.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_v121_regressions.py",
       "name": "test_residual_convenience_aliases",
       "start_line": 100,
       "end_line": 118,
@@ -2652,7 +2652,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_v121_regressions.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_v121_regressions.py",
       "name": "test_residual_coefficient_validation",
       "start_line": 120,
       "end_line": 141,
@@ -2665,7 +2665,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_epk_v121_regressions.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_epk_v121_regressions.py",
       "name": "test_undeclared_right_segment_decomposition_violation",
       "start_line": 143,
       "end_line": 153,
@@ -2678,7 +2678,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_finite_theorem_witnesses.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
       "name": "test_e3_same_local_count_different_global",
       "start_line": 15,
       "end_line": 22,
@@ -2690,7 +2690,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_finite_theorem_witnesses.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
       "name": "test_e4_same_local_product_different_global",
       "start_line": 25,
       "end_line": 30,
@@ -2702,7 +2702,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_finite_theorem_witnesses.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
       "name": "test_e5_defect_kind_matches_boolean_classes",
       "start_line": 33,
       "end_line": 39,
@@ -2714,7 +2714,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_finite_theorem_witnesses.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
       "name": "test_e9_same_pass_counts_different_partition",
       "start_line": 42,
       "end_line": 55,
@@ -2726,7 +2726,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_finite_theorem_witnesses.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
       "name": "test_e11_ngd_count_is_bounded_by_local_passes",
       "start_line": 58,
       "end_line": 68,
@@ -2738,7 +2738,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_finite_theorem_witnesses.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
       "name": "test_e12_same_dashboard_same_defect",
       "start_line": 71,
       "end_line": 76,
@@ -2750,7 +2750,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_finite_theorem_witnesses.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
       "name": "test_e13_same_defect_different_verdicts",
       "start_line": 79,
       "end_line": 84,
@@ -2762,7 +2762,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_finite_theorem_witnesses.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
       "name": "test_e14_defect_plus_local_determines_global",
       "start_line": 87,
       "end_line": 93,
@@ -2774,7 +2774,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_finite_theorem_witnesses.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
       "name": "test_e15_defect_kind_agrees_with_defect_value",
       "start_line": 96,
       "end_line": 106,
@@ -2786,7 +2786,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_finite_theorem_witnesses.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
       "name": "test_e16_one_boolean_key_collides",
       "start_line": 109,
       "end_line": 118,
@@ -2798,7 +2798,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_finite_theorem_witnesses.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
       "name": "test_e17_carrier_collision_agrees",
       "start_line": 121,
       "end_line": 122,
@@ -2810,7 +2810,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_finite_theorem_witnesses.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_finite_theorem_witnesses.py",
       "name": "test_e18_h2_failure_partition",
       "start_line": 125,
       "end_line": 141,
@@ -2822,7 +2822,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_vacuous_local_evaluator_break_and_recovery",
       "start_line": 41,
       "end_line": 65,
@@ -2834,7 +2834,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_all_rejecting_evaluator_break_and_recovery",
       "start_line": 67,
       "end_line": 86,
@@ -2846,7 +2846,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_tautological_coupling_break_and_recovery",
       "start_line": 88,
       "end_line": 110,
@@ -2858,7 +2858,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_empty_sample_break_and_recovery",
       "start_line": 112,
       "end_line": 127,
@@ -2870,7 +2870,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_boundary_slice_condition_g1_break_and_recovery_by_slice_expansion",
       "start_line": 133,
       "end_line": 170,
@@ -2883,7 +2883,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_boundary_slice_break_and_recovery_by_path_filtering",
       "start_line": 172,
       "end_line": 200,
@@ -2896,7 +2896,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_cancellation_masking_break_and_unmasking_recovery",
       "start_line": 206,
       "end_line": 247,
@@ -2908,7 +2908,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_permutation_invariance_across_random_shuffles",
       "start_line": 253,
       "end_line": 287,
@@ -2920,7 +2920,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_trajectory_segment_order_reversal_break_and_recovery",
       "start_line": 289,
       "end_line": 309,
@@ -2932,7 +2932,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_corrupt_non_binary_verdict_break_and_recovery",
       "start_line": 315,
       "end_line": 331,
@@ -2944,7 +2944,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_corrupt_proposal_probability_break_and_recovery",
       "start_line": 333,
       "end_line": 347,
@@ -2956,7 +2956,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_negative_cost_break_and_recovery",
       "start_line": 353,
       "end_line": 365,
@@ -2968,7 +2968,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_negative_risk_break_and_recovery",
       "start_line": 367,
       "end_line": 379,
@@ -2980,7 +2980,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_moe_weight_length_mismatch_break_and_recovery",
       "start_line": 385,
       "end_line": 394,
@@ -2993,7 +2993,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_moe_threshold_exact_boundary_transitions",
       "start_line": 396,
       "end_line": 414,
@@ -3006,7 +3006,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_moe_all_zero_weights_safe_handling",
       "start_line": 416,
       "end_line": 421,
@@ -3019,7 +3019,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_tampered_gpr_lpr_mean_delta_break_and_recovery",
       "start_line": 427,
       "end_line": 458,
@@ -3031,7 +3031,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_tampered_partition_unity_break_and_recovery",
       "start_line": 460,
       "end_line": 491,
@@ -3043,7 +3043,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_tampered_egd_decomposition_break_and_recovery",
       "start_line": 493,
       "end_line": 524,
@@ -3055,7 +3055,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_tampered_signed_count_balance_break_and_recovery",
       "start_line": 526,
       "end_line": 557,
@@ -3067,7 +3067,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_invasive_injections.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_invasive_injections.py",
       "name": "test_tampered_count_gap_break_and_recovery",
       "start_line": 559,
       "end_line": 590,
@@ -3079,7 +3079,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_public_notebooks_are_terse_clean_reader_lessons",
       "start_line": 48,
       "end_line": 74,
@@ -3091,7 +3091,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_public_notebook_claims_match_current_handles",
       "start_line": 77,
       "end_line": 86,
@@ -3103,7 +3103,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_readme_and_quick_start_match_release_surface",
       "start_line": 89,
       "end_line": 103,
@@ -3115,7 +3115,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_notebook_02_names_lake_lean_homes",
       "start_line": 106,
       "end_line": 122,
@@ -3127,7 +3127,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_lean_claim_map_c1_c1b_d4_files",
       "start_line": 125,
       "end_line": 133,
@@ -3139,7 +3139,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_teaching_notebooks_exist",
       "start_line": 136,
       "end_line": 142,
@@ -3151,7 +3151,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_supplemental_notebook_claim_legends_and_exercises",
       "start_line": 145,
       "end_line": 161,
@@ -3163,7 +3163,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_notebook_has_no_machine_local_import_path",
       "start_line": 165,
       "end_line": 176,
@@ -3175,7 +3175,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_package_preflight_and_launchers_exist",
       "start_line": 179,
       "end_line": 189,
@@ -3187,7 +3187,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_launcher_import_handles_non_reconfigurable_stdout",
       "start_line": 201,
       "end_line": 206,
@@ -3199,7 +3199,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_launcher_import_handles_failed_stdout_reconfigure",
       "start_line": 209,
       "end_line": 216,
@@ -3211,7 +3211,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_package_preflight_identifies_each_missing_surface",
       "start_line": 246,
       "end_line": 258,
@@ -3223,7 +3223,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_package_preflight_rejects_legacy_root_tests",
       "start_line": 261,
       "end_line": 267,
@@ -3235,7 +3235,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_launcher_all_mode_runs_every_source_notebook",
       "start_line": 270,
       "end_line": 286,
@@ -3247,7 +3247,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_launcher_all_mode_fails_closed_on_empty_directory",
       "start_line": 289,
       "end_line": 299,
@@ -3259,7 +3259,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_import_epk_verifies_resolved_origin",
       "start_line": 302,
       "end_line": 320,
@@ -3271,7 +3271,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_launcher_fails_closed_when_public_notebook_is_missing",
       "start_line": 323,
       "end_line": 338,
@@ -3283,7 +3283,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_run_notebook_main_enter_falsify",
       "start_line": 342,
       "end_line": 347,
@@ -3295,7 +3295,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_notebooks.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_notebooks.py",
       "name": "test_notebook_executes_headless",
       "start_line": 352,
       "end_line": 364,
@@ -3307,7 +3307,7 @@
       ]
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_release_surface.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
       "name": "test_manifest_paths_fail_closed",
       "start_line": 50,
       "end_line": 62,
@@ -3317,7 +3317,7 @@
       "rust_checks": []
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_release_surface.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
       "name": "test_manifest_paths_reject_casefold_duplicates",
       "start_line": 65,
       "end_line": 80,
@@ -3327,7 +3327,7 @@
       "rust_checks": []
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_release_surface.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
       "name": "test_public_notebook_set_is_exact",
       "start_line": 83,
       "end_line": 100,
@@ -3337,7 +3337,7 @@
       "rust_checks": []
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_release_surface.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
       "name": "test_release_date_version_and_licences_are_aligned",
       "start_line": 103,
       "end_line": 120,
@@ -3347,7 +3347,7 @@
       "rust_checks": []
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_release_surface.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
       "name": "test_primary_secondary_descriptions_and_zenodo_parity",
       "start_line": 123,
       "end_line": 137,
@@ -3357,7 +3357,7 @@
       "rust_checks": []
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_release_surface.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
       "name": "test_claim_ir_uses_host_schema_and_matches_claim_map",
       "start_line": 140,
       "end_line": 154,
@@ -3367,7 +3367,7 @@
       "rust_checks": []
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_release_surface.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
       "name": "test_canonical_pdflatex_and_dated_archive_contracts",
       "start_line": 157,
       "end_line": 183,
@@ -3377,7 +3377,7 @@
       "rust_checks": []
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_release_surface.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
       "name": "test_claim_map_names_existing_lean_declarations",
       "start_line": 186,
       "end_line": 200,
@@ -3387,7 +3387,7 @@
       "rust_checks": []
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_release_surface.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
       "name": "test_claim_map_ids_and_critical_semantic_handles_are_exact",
       "start_line": 203,
       "end_line": 221,
@@ -3397,7 +3397,7 @@
       "rust_checks": []
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_release_surface.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
       "name": "test_claim_map_python_test_handles_exist",
       "start_line": 224,
       "end_line": 239,
@@ -3407,7 +3407,7 @@
       "rust_checks": []
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_release_surface.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
       "name": "test_public_math_conditions_match_executable_boundaries",
       "start_line": 242,
       "end_line": 257,
@@ -3417,7 +3417,7 @@
       "rust_checks": []
     },
     {
-      "path": "atlas/ANA-090-LGGR-I/code/tests/test_release_surface.py",
+      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/tests/test_release_surface.py",
       "name": "test_public_prose_has_no_stale_receipt_or_internal_review_language",
       "start_line": 260,
       "end_line": 288,

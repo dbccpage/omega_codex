@@ -28,19 +28,19 @@
     "rows": 37449,
     "min_length": 0,
     "max_length": 5,
-    "producer": "code/rust/math/information_theory/information/lggr_zero_gate.rs",
+    "producer": "code/rust/src/spine/information/lggr_zero_gate.rs",
     "scope": "Reused bytes; fresh Rust regeneration and E7 Lean execution verify all fields and additive identities."
   },
   "separate_lean_mutation_tests": {
     "tests_passed": 4,
     "false_variants_rejected": 12,
     "command": "code/rust/target/debug/gated_execution.exe record code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs",
-    "receipt": "../../../integration/verification/evidence/gated_execution_receipts/test_lggr_decomposition.json",
+    "receipt": "docs/gated_execution_receipts/test_lggr_decomposition.json",
     "commit": "90d43c2b8cb424780a1e2cb4cc25c4c27464b6d0"
   },
   "source_sha256_lf": {
     "fm/lean/WitnessedDifference/LggrIDecomposition.lean": "bac22c2c9e2ca2432b69eba3567c8900165e204821a0232f6a3069058177b902",
-    "code/rust/math/information_theory/information/lggr_decomposition.rs": "af0b2959cfd55a65b14ab6ee0ac6171dbf40588c5066a5262290f4adadfbf94c",
+    "code/rust/src/spine/information/lggr_decomposition.rs": "af0b2959cfd55a65b14ab6ee0ac6171dbf40588c5066a5262290f4adadfbf94c",
     "code/rust/checks/checks_g09/tests/test_lggr_decomposition.rs": "be6e5b03b632b69373fda10e955164446116e98c5015b99a3555c2d267f83389",
     "dag/derivations/09_information/der_9111/evidence/E7Oracle.lean": "0fdb19ef266e90ad670480c091493b038075df0b6d06ecfbb7c785dfb4f05583",
     "dag/derivations/09_information/der_9111/evidence/theorem_types.txt": "a2eb24faa1de000f8bed96ab7c34b394b89b7919c147e20a13faaa17a366c10a",
@@ -48,10 +48,10 @@
     "dag/derivations/09_information/der_9111/evidence/legacy_proof_audit.txt": "6693edb8c2d88fb05b41039272899ce8eada21cb743b6d3c65a3cdf46cdfc682",
     "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
     "fm/lean/WitnessedDifference/LggrICountGap.lean": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
-    "code/rust/math/information_theory/information/lggr_cancellation.rs": "a7ea02ae0ea27aa2e8826c9ee703fc73cc73b585cecc5490c4ca67a082c93c4b",
-    "code/rust/math/information_theory/information/lggr_count_gap.rs": "a57a80d57e1eca67522e8ee279e2ec30a63d9bd9e597b9ae7d5cf046525a32d0",
+    "code/rust/src/spine/information/lggr_cancellation.rs": "a7ea02ae0ea27aa2e8826c9ee703fc73cc73b585cecc5490c4ca67a082c93c4b",
+    "code/rust/src/spine/information/lggr_count_gap.rs": "a57a80d57e1eca67522e8ee279e2ec30a63d9bd9e597b9ae7d5cf046525a32d0",
     "fm/lean/WitnessedDifference/LggrIZeroGate.lean": "3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42",
-    "code/rust/math/information_theory/information/lggr_zero_gate.rs": "1f2fad5e43099d80b4a2243fbff6f896608fbf12c2de7ac89115074393acad90",
+    "code/rust/src/spine/information/lggr_zero_gate.rs": "1f2fad5e43099d80b4a2243fbff6f896608fbf12c2de7ac89115074393acad90",
     "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"
   },
   "log_sha256": "8bcf9d23f82e448c8e070d123862e044311ec9599abf90dfca3898bae28b82b6",

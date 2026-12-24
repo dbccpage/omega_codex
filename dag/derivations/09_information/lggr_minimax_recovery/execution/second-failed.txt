@@ -1,4 +1,4 @@
-fm/lean/Derivations/Studies/N09Information/LggrMinimaxRecovery/MinimaxRecovery.lean:49:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+dag/derivations/09_information/lggr_minimax_recovery/MinimaxRecovery.lean:49:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
   if ?m.167 = ?m.167 then ?m.169 else ?m.170
 in the target expression
   a * Q.ofInt (d * k) = Q.ofInt ((fun q => if q = a then n * k else encode q * d) a)

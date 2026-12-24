@@ -11,11 +11,11 @@
   "float_bit_differences": 0,
   "implementation_inputs": [
     {
-      "path": "code/rust/checks/checks_g09/lggr_synthetic_figures.rs",
+      "path": "code/rust/checks/checks_g09/src/lggr_synthetic_figures.rs",
       "sha256": "5a06bef719d42609aa49d9f4641f753378268c55e728861f71578581984db55d"
     },
     {
-      "path": "code/rust/checks/checks_g09/lggr_synthetic_render.rs",
+      "path": "code/rust/checks/checks_g09/src/lggr_synthetic_render.rs",
       "sha256": "e96f5dcd96eea75ce56ebb0bb6860d0dfa705e9fdacb0bf9738b044187331777"
     },
     {
@@ -23,11 +23,11 @@
       "sha256": "0f8443c616882cc54cca7ceb0bb4ac414827b34593917f6c3d84efc3da18f6e6"
     },
     {
-      "path": "code/rust/checks/checks_g09/activation_density.rs",
+      "path": "code/rust/checks/checks_g09/src/activation_density.rs",
       "sha256": "2358d642c937922fb82ff894f8120d845106575d1d2c5d560fa8fc7f869f0c9c"
     },
     {
-      "path": "code/rust/checks/checks_g09/product_of_experts.rs",
+      "path": "code/rust/checks/checks_g09/src/product_of_experts.rs",
       "sha256": "f90d1abfe68292418e25587d2abe57d07e8be7ab56f26f1c91ce550b2f4013c0"
     },
     {

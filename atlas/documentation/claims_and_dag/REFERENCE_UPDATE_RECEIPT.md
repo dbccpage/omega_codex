@@ -1,4 +1,18 @@
-# Reference update receipt — 2026-12-24
+# Reference update receipt — 2026-12-24 (review repair same day)
+
+Review repair (HOLD findings): historical execution records restored
+byte-identical to base, SHA-256-bound receipts audited against
+destination digests (36 files restored where the rewritten source
+fails its recorded digest), directory-vote/ancestor rewrites
+downgraded from "proof" to INFERRED classes with a mechanical
+recount, count reconciled (3,766 reference-changed + 3 tooling =
+3,769 applied; 3,754 landed + 15 oversized staged), and the tool
+fixed so execution/evidence/verification/hash-bound files are never
+rewritten. Full detail: `REFERENCE_REPAIR_AUDIT.md` beside this
+receipt. This receipt describes the applied tree; the 15 oversized
+files are not on the PR branch, so it does not certify the exact
+landed tree. Merge order: #1584 merges before #1593; re-run the
+deterministic tool after #1584 lands. Merge is Jeremy's.
 
 Base: `2fea28bcf7033ee8da070fc86c1314f3aad1f132` (main at push; work began at `abd3e1832081ea790b022d5b080ca07a5a802384`, main moved via #1591 during branch creation, target trees unchanged between bases, pass 3 reconciled against the new main).
 Scope: `atlas/documentation/claims_and_dag`, `atlas/documentation/anomalon_cosmos`, `dag`.
@@ -10,16 +24,18 @@ were re-parsed: 1,500 changed `.json`, 0 invalid.
 ## What was rewritten
 
 Pass 1 rewrote 104,032 reference occurrences; pass 2 (directory-vote
-proof: >=3 exact renames under a prefix, >=90% agreement, target exists)
-rewrote 235 more; pass 3 against new main rewrote 585 more. Verification dry-run on the applied tree:
-0 MOVED remaining. Proof rules: git exact-rename history
-(`--find-renames=100%`, 534,839 rename records), unique
-ancestor rebase, directory-vote prefix. A basename match alone was never
-applied. `MOVED_UPDATED_GENERATED` rows are generated artifacts edited
+inference: >=3 exact renames under a prefix, >=90% agreement, target
+exists — heuristic, not proof of the individual mapping) rewrote 235
+more; pass 3 against new main rewrote 585 more. Verification dry-run
+on the applied tree: 0 MOVED remaining. Evidence classes (recount in
+the audit): EXACT_RENAME 85,912 individually witnessed by git
+exact-rename history (`--find-renames=100%`, 534,839 rename records);
+INFERRED_DIR_PREFIX_OR_VOTE 11,773; INFERRED_ANCESTOR_REBASE 7,163.
+A basename match alone was never applied. `MOVED_UPDATED_GENERATED` rows are generated artifacts edited
 directly because their generators could not run (below); their inputs in
 these trees were updated in the same change so regeneration converges.
 
-Changed files: 3,766 (247.4 MB on disk).
+Changed files: 3,766 reference-changed + 3 new tooling files = 3,769 applied (247.4 MB on disk); 3,754 landed on the PR branch, 15 oversized staged.
 Files over the 16 MiB connector snapshot bound, staged for local landing
 (see below): `dag/taxonomy/file_estate.tsv` (31,982,231 B), `dag/derivation_dag.json` (16,932,692 B).
 
@@ -126,22 +142,34 @@ Citing files with the most unresolvable references:
 
 ## Landing the remainder (connector limits)
 
-This PR carries only the first batch (receipt, tool, READMEs,
-anomalon_cosmos, dag top-level documents). The connector snapshot push
-returned HTTP 413 for a 6.5 MB single file and each push needs its own
-approval, so the remaining changed files (including the two over the
-16 MiB snapshot bound above) are staged, not pushed. Merging this batch
-is safe: every rewritten reference points at an existing target, and no
-file in the batch depends on an unpushed file. It is not the complete
-update.
+Batches 2-35 landed 3,754 files on the PR branch. 15 oversized files
+remain staged only: connector ceiling observed 4.35 MB pushed OK,
+5,321,053 B returned HTTP 413, and no local git push route exists in
+the repair environment (no credentials). Staged:
+`dag/taxonomy/file_estate.tsv` (31,982,231 B),
+`dag/derivation_dag.json` (16,932,692 B),
+`atlas/documentation/claims_and_dag/atlas_claim_ledger.md`,
+`atlas_claim_map.yaml`, `reconstruction_map.html`,
+`reconstruction_tfqm.tsv` (5,321,053 B),
+`dag/derivations/integration/CLAIM_LEDGER.md`,
+`dag/derivations/integration/tfqm/atlas/derivation_dag.json`,
+`dag/derivations/tfqm/derivation_dag.json`,
+`dag/derivations/tfqm/derivations/implementation/evidence/evidence_map.json`,
+`dag/taxonomy/subject_claims.tsv`, `dag/test_gap_catalog.json`,
+`dag/test_gap_catalog.md`, `dag/tripartite_correspondence_audit.json`,
+`dag/v2/indexes/source_graphs_tfqm.json`.
+Generated artifacts among these and elsewhere in the change are
+temporarily maintained snapshots until their generators are restored
+or run; regeneration convergence is not demonstrated.
 
-To land the remainder from a checkout of this branch (or clean main at
-the base above), run the deterministic tool and commit everything it
-changes:
+To land the remainder from a checkout of this branch, run the
+deterministic tool and commit everything it changes:
 
 ```sh
-python3 atlas/documentation/claims_and_dag/update_references.py   --repo . --base 2fea28bcf7033ee8da070fc86c1314f3aad1f132   --apply --include-generated --allow-dirty --out /tmp/reference_update_out
+python3 atlas/documentation/claims_and_dag/update_references.py --repo . --base 2fea28bcf7033ee8da070fc86c1314f3aad1f132 --apply --include-generated --allow-dirty --out /tmp/reference_update_out
 git add atlas/documentation/claims_and_dag atlas/documentation/anomalon_cosmos dag
 git commit -m "Reference update: remainder"
 ```
 
+After #1584 merges, re-pin to the new main and re-run instead of
+landing against the old base.

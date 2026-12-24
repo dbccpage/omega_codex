@@ -1,15 +1,15 @@
 {
   "verified": true,
-  "source": "fm/lean/Derivations/Reasoning/RegimeControls.lean",
+  "source": "fm/lean/Reasoning/RegimeControls.lean",
   "source_sha256": "7d7f9ad66316927f885e59e15dde1765ecdd1ef3ed64d5bc86e948ccc2b01b28",
   "direct_imports": {
     "fm/lean/Studies/MinimalSeparation.lean": "909c6e2e1d9102d92d5352ba05990a9d17e888166ab4709b32b34d900504530f",
-    "fm/lean/Derivations/Studies/AdmissionReplay.lean": "f3e967ab5dc07316853f2dc7b2dc05fe8003a279e2e6c4a2e76e5124d7d53010",
+    "fm/lean/Studies/AdmissionReplay.lean": "f3e967ab5dc07316853f2dc7b2dc05fe8003a279e2e6c4a2e76e5124d7d53010",
     "fm/lean/WitnessedDifference/IdentificationUndo.lean": "df2298803a0a0ddc6a127099d1d743981c5fc2d7e773660d7ef7aea6c3cb5d02",
     "fm/lean/Math/WitnessedDifference/CancellationCertificate.lean": "bf67cc25962f2f10754f553ea5676ccf16fba36363e9b532c71524535bdf9ae8"
   },
   "import_closure": {
-    "fm/lean/Derivations/Studies/AdmissionReplay.lean": "f3e967ab5dc07316853f2dc7b2dc05fe8003a279e2e6c4a2e76e5124d7d53010",
+    "fm/lean/Studies/AdmissionReplay.lean": "f3e967ab5dc07316853f2dc7b2dc05fe8003a279e2e6c4a2e76e5124d7d53010",
     "fm/lean/Studies/MinimalSeparation.lean": "909c6e2e1d9102d92d5352ba05990a9d17e888166ab4709b32b34d900504530f",
     "fm/lean/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
     "fm/lean/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",

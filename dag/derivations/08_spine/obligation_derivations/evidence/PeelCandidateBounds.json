@@ -1,13 +1,13 @@
 {
   "verified": true,
-  "source": "../../../../../fm/lean/Math/Computation/PeelCandidateBounds.lean",
+  "source": "lean4/Computation/PeelCandidateBounds.lean",
   "source_sha256": "8d71386b632ec6fa02a5a783957a4b3c3ebcb99251b4911aa350193e56d6ae19",
   "direct_imports": {
     "fm/lean/LocalStrategyCapacity.lean": "461e6530ead9b77d00af214da03ceb0eb1dee2479a8e3d37bb45c0ddf36a5eeb",
-    "../../../../../fm/lean/Math/Computation/PeelOneForm.lean": "48cd97751e7e91af4b981474465bc6403bce81b8027e3d17f69863016bc004b5"
+    "lean4/Computation/PeelOneForm.lean": "48cd97751e7e91af4b981474465bc6403bce81b8027e3d17f69863016bc004b5"
   },
   "import_closure": {
-    "../../../../../fm/lean/Math/Computation/PeelOneForm.lean": "48cd97751e7e91af4b981474465bc6403bce81b8027e3d17f69863016bc004b5",
+    "lean4/Computation/PeelOneForm.lean": "48cd97751e7e91af4b981474465bc6403bce81b8027e3d17f69863016bc004b5",
     "fm/lean/LocalStrategyCapacity.lean": "461e6530ead9b77d00af214da03ceb0eb1dee2479a8e3d37bb45c0ddf36a5eeb",
     "fm/lean/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
     "fm/lean/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",

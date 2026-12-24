@@ -24,12 +24,12 @@
     "tests_passed": 4,
     "false_variants_rejected": 12,
     "command": "code/rust/target/debug/gated_execution.exe record code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs",
-    "receipt": "../../../integration/verification/evidence/gated_execution_receipts/test_lggr_zero_gate.json",
+    "receipt": "docs/gated_execution_receipts/test_lggr_zero_gate.json",
     "commit": "c2a6b60a4733c78bded7eb009bd1c5821709cef7"
   },
   "source_sha256_lf": {
     "fm/lean/WitnessedDifference/LggrIZeroGate.lean": "3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42",
-    "code/rust/math/information_theory/information/lggr_zero_gate.rs": "1f2fad5e43099d80b4a2243fbff6f896608fbf12c2de7ac89115074393acad90",
+    "code/rust/src/spine/information/lggr_zero_gate.rs": "1f2fad5e43099d80b4a2243fbff6f896608fbf12c2de7ac89115074393acad90",
     "code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs": "3ea24cdf2bc8110c5e78e5ad5d267dabb9b74883e7cacf9060e31e873d84fc6a",
     "dag/derivations/09_information/der_9110/evidence/E6Oracle.lean": "291ec9c6baf6c74c7687ec3729cb3c332ce0925e2fe2ffe243a8b0cad9c88101",
     "dag/derivations/09_information/der_9110/evidence/comparison.tsv": "1f3357760b6a4502c469b5d04151892a1093524a72648e8110d2ed162e4ae2f9",
@@ -38,8 +38,8 @@
     "dag/derivations/09_information/der_9110/evidence/legacy_proof_audit.txt": "264969349af4aa3314943ee1be0f458d139bb0438478960812a82265ae63dbc1",
     "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
     "fm/lean/WitnessedDifference/LggrICountGap.lean": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
-    "code/rust/math/information_theory/information/lggr_cancellation.rs": "a7ea02ae0ea27aa2e8826c9ee703fc73cc73b585cecc5490c4ca67a082c93c4b",
-    "code/rust/math/information_theory/information/lggr_count_gap.rs": "a57a80d57e1eca67522e8ee279e2ec30a63d9bd9e597b9ae7d5cf046525a32d0",
+    "code/rust/src/spine/information/lggr_cancellation.rs": "a7ea02ae0ea27aa2e8826c9ee703fc73cc73b585cecc5490c4ca67a082c93c4b",
+    "code/rust/src/spine/information/lggr_count_gap.rs": "a57a80d57e1eca67522e8ee279e2ec30a63d9bd9e597b9ae7d5cf046525a32d0",
     "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"
   },
   "log_sha256": "2cfdf99d50a2d30d3d2b2bd908bd5794514f2a1872cd819e83707be89c691419",

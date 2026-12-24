@@ -6,7 +6,7 @@
       "build"
     ],
     "exit_code": 0,
-    "output": "lean_build.txt"
+    "output": "execution/lean_build.txt"
   },
   {
     "name": "lean_verify",
@@ -17,7 +17,7 @@
       "--verify-receipt"
     ],
     "exit_code": 0,
-    "output": "lean_verify.txt"
+    "output": "execution/lean_verify.txt"
   },
   {
     "name": "rust_build",
@@ -31,7 +31,7 @@
       "--workspace"
     ],
     "exit_code": 0,
-    "output": "rust_build_final.txt"
+    "output": "execution/rust_build_final.txt"
   },
   {
     "name": "rust_slice",
@@ -50,7 +50,7 @@
       "--nocapture"
     ],
     "exit_code": 0,
-    "output": "rust_slice_final.txt",
+    "output": "execution/rust_slice_final.txt",
     "passed": 9,
     "ignored": 0
   },
@@ -72,7 +72,7 @@
       "--nocapture"
     ],
     "exit_code": 0,
-    "output": "rust_release_final.txt",
+    "output": "execution/rust_release_final.txt",
     "passed": 9,
     "ignored": 0
   },
@@ -93,7 +93,7 @@
       "--nocapture"
     ],
     "exit_code": 0,
-    "output": "rust_kernel_negative_control.txt",
+    "output": "execution/rust_kernel_negative_control.txt",
     "passed": 1,
     "ignored": 0
   },
@@ -118,7 +118,7 @@
       "mutation_adversarial"
     ],
     "exit_code": 0,
-    "output": "kernels_debug_final.txt",
+    "output": "execution/kernels_debug_final.txt",
     "passed": 9,
     "ignored": 0
   },
@@ -144,7 +144,7 @@
       "mutation_adversarial"
     ],
     "exit_code": 0,
-    "output": "kernels_release_final.txt",
+    "output": "execution/kernels_release_final.txt",
     "passed": 9,
     "ignored": 0
   },
@@ -168,7 +168,7 @@
       "--no-run"
     ],
     "exit_code": 0,
-    "output": "fisher_compile.txt"
+    "output": "execution/fisher_compile.txt"
   },
   {
     "name": "autop_s1",
@@ -185,7 +185,7 @@
       "--include-ignored"
     ],
     "exit_code": 0,
-    "output": "autop_s1_final.txt",
+    "output": "execution/autop_s1_final.txt",
     "passed": 15,
     "ignored": 0
   },
@@ -202,7 +202,7 @@
       "omega_autop_s2"
     ],
     "exit_code": 0,
-    "output": "autop_s2_final.txt",
+    "output": "execution/autop_s2_final.txt",
     "passed": 25,
     "ignored": 1
   },
@@ -224,7 +224,7 @@
       "--test-threads=1"
     ],
     "exit_code": 0,
-    "output": "autop_s3_final.txt",
+    "output": "execution/autop_s3_final.txt",
     "passed": 3,
     "ignored": 0
   },
@@ -244,7 +244,7 @@
       "--test-threads=1"
     ],
     "exit_code": 0,
-    "output": "atpu_s4_final.txt",
+    "output": "execution/atpu_s4_final.txt",
     "passed": 16,
     "ignored": 0
   },
@@ -254,7 +254,7 @@
       "code/rust/target/debug/validate_derivation_dag.exe"
     ],
     "exit_code": 0,
-    "output": "dag_validation_final.txt"
+    "output": "execution/dag_validation_final.txt"
   },
   {
     "name": "atlas_validation",
@@ -265,7 +265,7 @@
       "--check"
     ],
     "exit_code": 0,
-    "output": "atlas_validation_final.txt"
+    "output": "execution/atlas_validation_final.txt"
   },
   {
     "name": "derivation_audit",
@@ -273,7 +273,7 @@
       "code/rust/target/debug/audit_wdp_derivation_papers.exe"
     ],
     "exit_code": 0,
-    "output": "derivation_audit_final.txt"
+    "output": "execution/derivation_audit_final.txt"
   },
   {
     "name": "correspondence_audit",
@@ -290,7 +290,7 @@
       "generate_tripartite_correspondence_audit"
     ],
     "exit_code": 0,
-    "output": "correspondence_final.txt"
+    "output": "execution/correspondence_final.txt"
   },
   {
     "name": "catalogue_generation",
@@ -307,7 +307,7 @@
       "generate_test_gap_catalog"
     ],
     "exit_code": 0,
-    "output": "catalogue_generation_final.txt"
+    "output": "execution/catalogue_generation_final.txt"
   },
   {
     "name": "catalogue_checks",
@@ -355,7 +355,7 @@
       "test_e2e_wdp_suite"
     ],
     "exit_code": 0,
-    "output": "catalogue_checks.txt",
+    "output": "execution/catalogue_checks.txt",
     "passed": 275,
     "ignored": 0
   }

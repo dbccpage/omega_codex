@@ -16,18 +16,31 @@ Classification per reference occurrence:
   UNRESOLVABLE          no proven current target; ledgered, content kept
                         (unique-basename candidates are listed, not applied)
 
-Proof rules for MOVED (a basename match alone is never proof):
-  1. git exact-rename history (--diff-filter=R --find-renames=100%;
-     similarity renames with edits are not claimed, they ledger unresolvable) maps old path -> existing new path,
-     including directory-prefix renames derived from file renames where the
-     resulting path exists.
-  2. Ancestor rebase: a relative reference that does not resolve from the
-     citing file's directory but resolves uniquely from exactly one ancestor
-     directory (the citing file was relocated deeper, e.g. atlas/README.md
-     -> atlas/documentation/claims_and_dag/README.md, so `papers/...` and
-     `../dag/...` were authored at atlas/ level). Rewritten relative to the
-     citing file's current directory.
-  3. Root-relative path that exists after applying (1).
+Evidence classes for MOVED (a basename match alone is never proof, and
+only EXACT_RENAME is individually witnessed; the rest are inference and
+must never be reported as proven relocation):
+  EXACT_RENAME              git exact-rename history (--diff-filter=R
+                            --find-renames=100%) maps this old path to an
+                            existing new path. Similarity renames with
+                            edits are not claimed.
+  INFERRED_DIR_PREFIX       directory-prefix rename derived from a file
+                            rename under that prefix; result exists.
+  INFERRED_DIR_VOTE         >=3 exact renames under a prefix, >=90%
+                            agreeing on the new prefix, result exists.
+                            A 90% directory agreement does not establish
+                            that this file is in the agreeing majority.
+  INFERRED_ANCESTOR_REBASE  relative reference resolving uniquely from
+                            exactly one ancestor directory; rewritten
+                            relative to the citing file's directory.
+  CONTENT_MATCH             not produced by this tool; reserved for
+                            independently established content identity
+                            (e.g. a recorded SHA-256 matching the
+                            destination, which validates relocation of
+                            that source only, not fresh verification).
+Historical execution records, evidence directories, logs, verification
+receipts and SHA-256-bound artifacts are HISTORICAL_RETAINED and never
+rewritten: rewriting them changes what the historical execution
+reported. Current relocated paths belong in a separate audit ledger.
 
 Never changes claim text/statuses: only the reference token itself is
 replaced, in place, preserving anchor/query suffixes.
@@ -44,7 +57,7 @@ TREES = ["atlas/documentation/claims_and_dag",
          "atlas/documentation/anomalon_cosmos", "dag"]
 BINARY_EXT = {".pdf", ".png", ".jpg", ".jpeg", ".gif", ".zip", ".olean",
               ".exe", ".dll", ".so", ".pyc", ".ico", ".woff", ".woff2"}
-HIST_FILE = re.compile(r"(change_?log|provenance|receipt|history|historical)", re.I)
+HIST_FILE = re.compile(r"(change_?log|provenance|receipt|history|historical|execution|evidence|verification|verified_results|manifest|sha256|\.log$)", re.I)
 HIST_DIR = re.compile(r"(^|/)(legacy[^/]*|archive|[^/]*\d{4}-\d{2}-\d{2}[^/]*)(/|$)")
 RELOCATION_FILE = re.compile(r"(relocation|placement)", re.I)
 GENERATED_FILES = re.compile(
@@ -151,20 +164,22 @@ def main():
         return None
     # follow chains to a currently-existing target
     def rename_target(old):
+        """Return (target, evidence_class) or (None, None)."""
         seen, cur = set(), old
         while cur in renames and cur not in seen:
             seen.add(cur); cur = renames[cur]
             if exists(cur):
-                return cur
-        # directory-prefix rename derived from file renames
+                return cur, "EXACT_RENAME"
+        # directory-prefix rename derived from file renames (inference)
         parts = old.split("/")
         for i in range(len(parts) - 1, 0, -1):
             od = "/".join(parts[:i])
             if od in dir_renames:
                 cand = dir_renames[od] + old[len(od):]
                 if exists(cand):
-                    return cand
-        return dir_vote_target(old)
+                    return cand, "INFERRED_DIR_PREFIX"
+        t = dir_vote_target(old)
+        return (t, "INFERRED_DIR_VOTE") if t else (None, None)
 
     _cache = {}
     def classify(citing, raw, line_text, hist_col):
@@ -185,9 +200,9 @@ def main():
                 return "HISTORICAL_RETAINED", None, "pinned-SHA URL"
             if exists(path):
                 return "RESOLVES", None, ""
-            t = rename_target(path)
+            t, ev = rename_target(path)
             if t:
-                return "MOVED_UPDATED", raw.replace("/" + path, "/" + t), "git rename"
+                return "MOVED_UPDATED", raw.replace("/" + path, "/" + t), ev
             return "UNRESOLVABLE", None, cand_note(path)
         if raw.startswith(("#", "mailto:", "data:")):
             return "RESOLVES", None, "anchor/mail"
@@ -224,32 +239,33 @@ def main():
                 new_rel = posixpath.relpath(hits[0], citing_dir or ".")
                 if path.endswith("/") and not new_rel.endswith("/"):
                     new_rel += "/"
-                return "MOVED_UPDATED", new_rel, "ancestor rebase -> " + hits[0]
+                return "MOVED_UPDATED", new_rel, "INFERRED_ANCESTOR_REBASE -> " + hits[0]
             if len(hits) > 1:
                 return "UNRESOLVABLE", None, "ambiguous ancestors: " + ";".join(hits)
-            t = rename_target(joined) or rename_target(path)
+            t, ev = rename_target(joined)
+            if not t:
+                t, ev = rename_target(path)
             if not t:
                 anc = citing_dir
                 while anc and not t:
                     anc = posixpath.dirname(anc)
-                    t = rename_target(posixpath.normpath(
+                    t, ev = rename_target(posixpath.normpath(
                         posixpath.join(anc, path)) if anc else path)
             if t:
                 if hist:
-                    return "HISTORICAL_RETAINED", None, "renamed to " + t
+                    return "HISTORICAL_RETAINED", None, ev + " to " + t
                 return "MOVED_UPDATED", posixpath.relpath(t, citing_dir or "."), \
-                    "git rename -> " + t
+                    ev + " -> " + t
             return ("HISTORICAL_RETAINED" if hist else "UNRESOLVABLE"), None, \
                 cand_note(joined)
         else:  # root-relative path token
             if exists(path.rstrip("/")):
                 return "RESOLVES", None, ""
-            t = rename_target(path.rstrip("/"))
+            t, ev = rename_target(path.rstrip("/"))
             if t:
                 if hist:
-                    return "HISTORICAL_RETAINED", None, "renamed to " + t
-                return "MOVED_UPDATED", t + ("/" if path.endswith("/") else ""), \
-                    "git rename"
+                    return "HISTORICAL_RETAINED", None, ev + " to " + t
+                return "MOVED_UPDATED", t + ("/" if path.endswith("/") else ""), ev
             return ("HISTORICAL_RETAINED" if hist else "UNRESOLVABLE"), None, \
                 cand_note(path)
 
@@ -287,7 +303,7 @@ def main():
         seen_spans = defaultdict(list)
         for li, line in enumerate(lines):
             if "TFQM integrated edition begins" in line: in_tfqm = True
-            line_hist = in_tfqm
+            line_hist = in_tfqm or bool(re.search(r'sha256', line, re.I))
             if "TFQM integrated edition ends" in line: in_tfqm = False
             found = []  # (start, end, raw)
             for m in MD_LINK.finditer(line):

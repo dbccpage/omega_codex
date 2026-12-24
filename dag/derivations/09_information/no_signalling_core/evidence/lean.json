@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "fm/lean/Sciences/Physics/Quantum/NoSignallingCore.lean",
+  "source": "fm/lean/NoSignallingCore.lean",
   "source_sha256": "e9c5714fdd436b13a4a6df472b99a1af4c51ff151669f77e9b8a01f61a6b0e91",
   "direct_imports": {},
   "import_closure": {},

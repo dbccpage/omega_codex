@@ -6,7 +6,7 @@
       "build"
     ],
     "exit_code": 0,
-    "output": "lean_build.txt"
+    "output": "execution/lean_build.txt"
   },
   {
     "name": "rust_build",
@@ -20,7 +20,7 @@
       "--workspace"
     ],
     "exit_code": 0,
-    "output": "rust_build_final.txt"
+    "output": "execution/rust_build_final.txt"
   },
   {
     "name": "fisher_compile",
@@ -42,7 +42,7 @@
       "--no-run"
     ],
     "exit_code": 0,
-    "output": "fisher_compile.txt"
+    "output": "execution/fisher_compile.txt"
   },
   {
     "name": "autop_s1",
@@ -59,7 +59,7 @@
       "--include-ignored"
     ],
     "exit_code": 0,
-    "output": "autop_s1_final.txt",
+    "output": "execution/autop_s1_final.txt",
     "passed": 15,
     "ignored": 0
   },
@@ -76,7 +76,7 @@
       "omega_autop_s2"
     ],
     "exit_code": 0,
-    "output": "autop_s2_final.txt",
+    "output": "execution/autop_s2_final.txt",
     "passed": 25,
     "ignored": 1
   },
@@ -98,7 +98,7 @@
       "--test-threads=1"
     ],
     "exit_code": 0,
-    "output": "autop_s3_final.txt",
+    "output": "execution/autop_s3_final.txt",
     "passed": 3,
     "ignored": 0
   },
@@ -118,7 +118,7 @@
       "--test-threads=1"
     ],
     "exit_code": 0,
-    "output": "atpu_s4_final.txt",
+    "output": "execution/atpu_s4_final.txt",
     "passed": 16,
     "ignored": 0
   }

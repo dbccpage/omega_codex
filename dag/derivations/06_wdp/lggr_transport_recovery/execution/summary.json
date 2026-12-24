@@ -109,7 +109,7 @@
   ],
   "scope": "Exact source statements plus finite executable evidence; no general Rust correctness theorem, full CLI migration, merge approval or retirement authorization.",
   "receipt": {
-    "path": "../../../integration/verification/evidence/gated_execution_receipts/test_lggr_transport_recovery.json",
+    "path": "docs/gated_execution_receipts/test_lggr_transport_recovery.json",
     "commit": "41680f69b839985738ec7c0436c5c34acf522e0f",
     "tests_run": 2,
     "skipped": 0,

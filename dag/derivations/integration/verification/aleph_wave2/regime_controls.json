@@ -1,12 +1,12 @@
 {
   "verified": true,
-  "source": "../../../../../fm/lean/Derivations/Reasoning/RegimeControls.lean",
+  "source": "lean4/Reasoning/RegimeControls.lean",
   "source_sha256": "d282f7ab8d2ad76073f8deb0940c1ff5e86f44f8383d22b505f2a076648d32aa",
   "direct_imports": {
     "fm/lean/Aleph/0.1.4.0.0.SeparationProgress.lean": "29f08a9429ac9a3a5563d53665478e0c9604f32c6ae55f2888b9cce37feff6eb",
-    "../../../../../fm/lean/Derivations/Studies/AdmissionReplay.lean": "998618ed79ae8ae67bd50799014adfe58a82f6346361294df99406b1c19f2ae7",
+    "lean4/AdmissionReplay.lean": "998618ed79ae8ae67bd50799014adfe58a82f6346361294df99406b1c19f2ae7",
     "lean4/WitnessedDifference/IdentificationUndo.lean": "df2298803a0a0ddc6a127099d1d743981c5fc2d7e773660d7ef7aea6c3cb5d02",
-    "../../../../../fm/lean/Math/WitnessedDifference/CancellationCertificate.lean": "bf67cc25962f2f10754f553ea5676ccf16fba36363e9b532c71524535bdf9ae8"
+    "lean4/WitnessedDifference/CancellationCertificate.lean": "bf67cc25962f2f10754f553ea5676ccf16fba36363e9b532c71524535bdf9ae8"
   },
   "import_closure": {
     "fm/lean/Aleph/0.0.0.0.0.Mark.lean": "ff5a80f3c7661f23b8888a70447eaf69566ca13f51824971faaf97f15a126097",
@@ -20,10 +20,10 @@
     "fm/lean/Aleph/0.2.1.0.0.Collision.lean": "d98f7bcf6c625217fe93b1d5ee9bb61febf9a86225b0c677ce94b73bb3d38436",
     "fm/lean/Archive/GenerativeHistoryCompression.lean": "abab9706505ac69a71fb69d6b5155d9ae6a4df0e686935a329aa1e9b086e0d21",
     "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean": "36e37dc59bf0c0e635a7cd1ca4a2fa654d02685865541602535c9acbd605f4bd",
-    "../../../../../fm/lean/Derivations/Studies/AdmissionReplay.lean": "998618ed79ae8ae67bd50799014adfe58a82f6346361294df99406b1c19f2ae7",
+    "lean4/AdmissionReplay.lean": "998618ed79ae8ae67bd50799014adfe58a82f6346361294df99406b1c19f2ae7",
     "lean4/MirrorNonIdentification.lean": "24f7d68e8c67608d95274044f7c3038daf0bd4ad91eb9f97fbebb8ed3030387c",
     "lean4/TorsorAndOperations.lean": "5f0d2561796e9efee71f2db48af156d39c12065502172f42e027b607aa071138",
-    "../../../../../fm/lean/Math/WitnessedDifference/CancellationCertificate.lean": "bf67cc25962f2f10754f553ea5676ccf16fba36363e9b532c71524535bdf9ae8",
+    "lean4/WitnessedDifference/CancellationCertificate.lean": "bf67cc25962f2f10754f553ea5676ccf16fba36363e9b532c71524535bdf9ae8",
     "lean4/WitnessedDifference/GenesisConstruction.lean": "7fdb300b1a537d2a46940340b9f1023f5cd5f654f162b933d2981026d889990d",
     "lean4/WitnessedDifference/IdentificationUndo.lean": "df2298803a0a0ddc6a127099d1d743981c5fc2d7e773660d7ef7aea6c3cb5d02",
     "lean4/WitnessedDifference/PairExcessCost.lean": "ac1531c7cb6bbf07284f46272ecce74b73c58132debe065280f152ff00d4c0b6",

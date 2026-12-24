@@ -1,5 +1,5 @@
-fm/lean/Math/Optimization/RationalDuality.lean:27:14: error(lean.unknownIdentifier): Unknown constant `Lean.Grind.Semiring.zero_add`
-fm/lean/Math/Optimization/RationalDuality.lean:67:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+dag/derivations/09_information/lggr_rational_duality/RationalDuality.lean:27:14: error(lean.unknownIdentifier): Unknown constant `Lean.Grind.Semiring.zero_add`
+dag/derivations/09_information/lggr_rational_duality/RationalDuality.lean:67:10: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
   (PathSum.AmpCarrier.toPhaseCarrier ?C).mul ?c (PathSum.sum ?C ?xs ?f)
 in the target expression
   (z e * sumF vs fun j => D e j * x j) = sumF vs fun j => z e * D e j * x j
@@ -21,7 +21,7 @@ z : E → R
 x : V → R
 e : E
 ⊢ (z e * sumF vs fun j => D e j * x j) = sumF vs fun j => z e * D e j * x j
-fm/lean/Math/Optimization/RationalDuality.lean:98:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
+dag/derivations/09_information/lggr_rational_duality/RationalDuality.lean:98:8: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
   PathSum.AmpCarrier.add ?C (PathSum.sum ?C ?xs ?f) (PathSum.sum ?C ?xs ?h)
 in the target expression
   dot es z h = (sumF es fun e => z e * (h e - matvec vs D x e)) + dot es z (matvec vs D x)

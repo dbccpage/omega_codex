@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "fm/lean/Sciences/Physics/Relativity/BoxReggeAction.lean",
+  "source": "fm/lean/BoxReggeAction.lean",
   "source_sha256": "34089a09aa6a06fdc4f24054cf9ed38e8b8ba99963bb3121e10c6d2bfb924d9c",
   "direct_imports": {},
   "import_closure": {},
