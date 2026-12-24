@@ -587,7 +587,7 @@ theorem sufficient_not_constant_within_answer_classes :
 /-! ## 5. Joint Schur residual: separate redundancy is not joint
 
 Finite scalar-entry form of the Track D CM-P-03 hidden-null example
-(`experiments/012_gr_sr_gm_bell_aleph_one/paper.md`): retained table
+(`atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/docs/two_ships/paper.md`): retained table
 `diag(9, 16)`, cross-vectors `(9, 16)` and `(9, -16)`, diagonal entries
 `25`, recorded cross-entry `-6` against the joint-redundancy prediction
 `-7`. The quotients in `uᵀ diag(9,16)⁻¹ u = 81/9 + 256/16` are entered

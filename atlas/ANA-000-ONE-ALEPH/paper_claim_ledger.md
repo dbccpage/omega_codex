@@ -264,7 +264,7 @@ fm becomes a dependency, statement similarity is not definitional equality.
 ## Part VI: IR Ledger & Counterexample Regression (2026-12-19)
 
 **AuthorityEffect:** None.  
-**Sources:** [experiments/ir_and_grsrqmbell/review.md](../../../../experiments/ir_and_grsrqmbell/review.md) and [experiments/ir_and_grsrqmbell/ir_discussion_v001.md](../../../../experiments/ir_and_grsrqmbell/ir_discussion_v001.md).  
+**Sources** · [IR review](../ANA-300-TFQM/docs/ir/review.md) and [condensed record](../ANA-300-TFQM/docs/ir/review.md#condensed-research-record).
 **Lean 4.33.0 integration:** [lean4/One/3.3.IrLedgerCore.lean](lean4/One/3.3.IrLedgerCore.lean) (`One.IrLedger`), [lean4/One/3.4.IrLedgerCounterexamples.lean](lean4/One/3.4.IrLedgerCounterexamples.lean) (`One.IrLedgerCounterexamples`), and [lean4/One.lean](lean4/One.lean). Build receipt: `lake build One` exit 0 (43 jobs), `lake env lean -DwarningAsError=true` exit 0 on both new modules, 56 new `#print axioms` principals in `One.lean` all ⊆ `{propext, Classical.choice, Quot.sound}` (`sorryAx` 0, custom axioms 0).
 
 | Claim ID | Statement | Status | Novelty | Evidence / Lean Declaration | Unresolved |

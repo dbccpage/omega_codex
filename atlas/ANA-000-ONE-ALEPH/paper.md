@@ -37,7 +37,7 @@ coordinator who sees both histories before encoding can compute their
 comparison profile. Two encoders working independently must also preserve
 the differences each unknown partner could reveal. This changes the
 minimum alphabet size even with a single readout and no later control.
-[Research ledger and proofs.](../../../../experiments/ir_and_grsrqmbell/review.md)
+[Research ledger and proofs.](../../../../atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/ir/review.md)
 
 ### TS-01. Exact independent and joint memory
 
@@ -65,7 +65,7 @@ minimum alphabet size even with a single readout and no later control.
    The Aleph target checks `joint_kernel_eq_one_context` and
    `joint_report_decodes_iff` against the shared source. The sufficient
    independent decoder uses a representative of a realized column.
-   [Standalone theorem.](../../../../experiments/ir_and_grsrqmbell/lean/Aleph/TwoShipMemory.lean)
+   [Standalone theorem.](../../../../fm/lean/Aleph/TwoShipMemory.lean)
    [Native integration.](../../../../fm/lean/Aleph/0.2.3.1.9.IndependentComparison.lean)
 
 ### TS-03. The finite spinorial comparison
@@ -97,7 +97,7 @@ minimum alphabet size even with a single readout and no later control.
    controls. The ledger also derives the general translation-stabilizer
    formula and the unbounded signed-equality family. These are
    specializations of the standard communication and representation
-   arguments. [Proof and prior art.](../../../../experiments/ir_and_grsrqmbell/review.md#two-ship-theorem)
+   arguments. [Proof and prior art.](../../../../atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/ir/review.md#two-ship-theorem)
 4. **Counterexamples / Excluded Scope.** countermodel: $(A,B)=(1,i)$
    and $(j,-k)$ agree in $A^{-1}B=i$ and have opposite contrasts at
    $(L,R)=(1,i)$. obstructs: $A^{-1}B$ alone need not encode all
@@ -109,8 +109,8 @@ minimum alphabet size even with a single readout and no later control.
    The independent checker enumerates all 64 history pairs. The exact
    table is an abstract comparison witness. Coherence, phase control
    and a physical reunion are supplied terms.
-   [Lean source.](../../../../experiments/ir_and_grsrqmbell/lean/Aleph/TwoShipMemory.lean)
-   [Independent checker.](../../../../experiments/ir_and_grsrqmbell/check_two_ship_memory.py)
+   [Lean source.](../../../../fm/lean/Aleph/TwoShipMemory.lean)
+   [Independent checker.](../../../../atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/ir/check_two_ship_memory.py)
 
 ### TS-04. Rotation forgetting and the missing sign
 
@@ -151,7 +151,7 @@ minimum alphabet size even with a single readout and no later control.
    [IR core.](lean4/One/3.3.IrLedgerCore.lean)
    [Clock and spin table.](lean4/One/3.4.IrLedgerCounterexamples.lean)
    [Aleph integration.](../../../../fm/lean/Aleph/0.2.3.1.9.IndependentComparison.lean)
-   [Replay and novelty assessment.](../../../../experiments/ir_and_grsrqmbell/review.md#verification)
+   [Replay and novelty assessment.](../../../../atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/ir/review.md#verification)
 
 ## Finite future kernels and normal-form results
 

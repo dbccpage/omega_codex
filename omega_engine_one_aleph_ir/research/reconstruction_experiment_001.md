@@ -316,3 +316,32 @@ Top mechanically discovered cross-`stripped_type_key` families (zero hardcoded n
 - `92d25940b1d5332a` (`n=6`, `holes=4`, `2.693×`): `DivisionMonoid.inv_inv`, `InvolutiveInv.inv_inv`, `InvolutiveNeg.neg_neg`, `SubtractionMonoid.neg_neg`, ...
 - `fb3eee2d874373bb` (`n=6`, `holes=6`, `2.763×`): `AddCommGroup.add_comm`, `AddCommMonoid.add_comm`, `CommGroup.mul_comm`, `CommMonoid.mul_comm`, ...
 - `fd2c85e40514fe41` (`n=6`, `holes=8`, `2.201×`): `AddMonoid.add_zero`, `AddZeroClass.add_zero`, `Monoid.mul_one`, `MulOneClass.mul_one`, ...
+
+## Autonomous replay controls
+
+**Terms.** The demand is recovery of the elaborated proposition and a kernel-checked inhabitant, allowing different proof syntax. These controls use the existing IR and the local terms in One's `1.5.FaithfulNormalization` and `1.6.DemandRelativeElimination` as boundaries. The experiments do not establish preservation of all future observations, costs or actions. No normative definition named “Bolin form” was located in the inspected material. Sufficiency for these finite tests remains separate from the general conjecture.
+
+**CHECKED on Lean 4.33.0.** Use the opt-in ReleaseTest in `tests/test_worker.py`. The five official Init artifacts were sealed with their matching release sources. Proof extraction had a 10,000-node budget per body. The Rust store received 4,011 declarations, including 1,271 theorems and 1,270 theorem bodies, and interned 117,598 expression nodes. No theorem names direct the search. The search budgets apply independently per shard.
+
+| Replay order and modules | Theorems | Checked | Attempted without proof | Residual including unattempted |
+|---|---:|---:|---:|---:|
+| Init.Data.Nat.Basic | 316 | 8 | 19 | 308 |
+| Init.Data.Bool | 208 | 5 | 23 | 203 |
+| Init.Core, Init.Data.List.Basic, Init.Prelude | 747 | 17 | 24 | 730 |
+| Total | 1,271 | 30 | 66 | 1,241 |
+
+Eight of the 30 regenerate both statement and proof. The remaining 22 retain the statement via `type_of%`. The data-driven choice of construction operates within a supplied rule library. Bool was held out of the Nat replay, but the Bool operator spelling was corrected during development. This is a transfer regression, not a blind evaluation.
+
+| Regenerated target | Generator and retained terms |
+|---|---|
+| Nat.add_left_comm, Nat.add_right_comm | Left and right exchange from Nat.add_assoc and Nat.add_comm |
+| Nat.mul_left_comm | Left exchange from Nat.mul_assoc and Nat.mul_comm |
+| Bool.xor_left_comm, Bool.xor_right_comm | Reuse the exchange mechanisms with Bool.xor_assoc and Bool.xor_comm |
+| Function.comp_id, Function.id_comp | Identity on either side of composition, reduction by reflexivity |
+| Quot.liftBeta | Lift on a representative, retaining the local proof that the function respects the relation |
+
+The exchange laws are `a ⋆ (b ⋆ c) = b ⋆ (a ⋆ c)` and `(a ⋆ b) ⋆ c = (a ⋆ c) ⋆ b`. The composition laws are `f ∘ id = f` and `id ∘ f = f`. The quotient computation is `Quot.lift f c (Quot.mk r a) = f a`. The only nonempty generated axiom lists among all 30 were `[propext]` for Nat.mul_left_comm and `[Quot.sound]` for Quotient.sound. Replay rejects cyclic support, extra axioms and mismatched owners. Imported Nat, Bool, functions, quotient operations and supporting laws remain priced terms. No reconstruction from bare MinusOne is claimed.
+
+**Cost control.** For the staged run, eight original canonical JSON type trees took 5,676 bytes. The eight compact generator selectors took 401 bytes. These exclude the reconstruction procedure, name bindings and supporting laws. Across all 30 successes the recorded parameter maps used 539 bytes and the observed proof trees 81,129 bytes. Keeping the original IR as required leaves all 6,957,728 theorem record bytes in place, including 6,831,266 bytes of residual records. Count the full selector and substitution evidence once inside 50,414 bytes of compact checked job receipts, plus 20,704 bytes of checked Lean sources and 30,753 bytes of Python reconstruction code for this measurement. That accounting totals 7,059,599 bytes before SQLite indexes, failed attempts, Lean runtime and imported libraries. Paths and identifiers affect receipt size. No net storage compression or corpus deletion was demonstrated.
+
+**Finite obstruction to a minimum claim.** For demands x and y, let generators A and B each cover one distinct demand for unit cost, and C and D each cover both for costs four and five. Coverage is union. The three deletion-irredundant sufficient sets are {A,B}, {C} and {D}. The first has lowest cost. The other two tie for minimum cardinality. Their intersection is empty, so there is no least sufficient set under inclusion. Even exhaustively testing single deletions under this monotone demand cannot establish a unique least generator family.

@@ -7,7 +7,7 @@ set_option autoImplicit false
 # 3.4.IrLedgerCounterexamples.lean — Regression Counterexamples (C01..C17, Part 4)
 
 Explicit core-only Lean 4.33.0 counterexample regression suite integrated from
-xperiments/ir_and_grsrqmbell/review.md and xperiments/ir_and_grsrqmbell/lean/.
+atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/ir/review.md and fm/lean/Aleph/.
 Covers: C01, C03, C04, C05, C07, C08, C09 (4-vertex star tree, β = 0), C10
 (K₄ 3-coloring closed-walk survival vs no global section), C11, C15, C16, C17,
 and Part 4's minimal 3-history Clock vs Spin underdetermination witness.

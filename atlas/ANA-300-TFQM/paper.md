@@ -784,3 +784,30 @@ Reconstructing finite quantum mechanics directly from the two-element distinctio
 65. M. P. Müller, law-without-law constructions (2021). Full text not ingested; Supplied.
 66. D. Deutsch and C. Marletto (2026). Full text not ingested; Supplied.
 67. Jaswal (2026). Full text not ingested; Supplied.
+
+
+## Which records survive composition?
+
+Consider the integer gate K of [007](../007_quantum_computing/paper.md). The vectors (1,1) and (1,−1) have the same normalized basis weights. Applying K gives (2,0) and (0,2). Thus a report that is exact for the first basis measurement loses a distinction required by the next gate. The example uses a supplied readout and KᵀK = 2I. It gives no uniqueness argument for the Born rule.
+
+The [IR ledger](docs/ir/review.md) asks for the same comparison over every permitted continuation. A ship that forgets a sign can still report a rotation but can fail a later contrast test. For a pair of independent encoders, each report must work against all allowed partners. For the [dynamics recurrence](docs/dynamics/paper.md), the continuation is an edge extension and the demanded value is an optimum. Keeping an endpoint while discarding accumulated cost can invalidate the update. These are concrete reasons to specify the future tests before compressing a record.
+
+There is a separate question about positivity. The [Two Ships ledger](../000_general_relativity/docs/two_ships/paper_claim_ledger.md) distinguishes embedding distances from extending correlations. In finite integer units the layer-cake map sends each entry to its occupied levels. Counting disagreeing levels makes the squared Euclidean distance equal the original L¹ distance. This supplies a square-root metric embedding. It does not turn ordinary L¹ into a Hilbert norm or produce a positive joint law for all settings. The full-support Bell example has row mass 16 and scaled CHSH 48, exceeding the positive-joint bound 32.
+
+For a [relativistic comparison](../000_general_relativity/paper.md#two-ships-and-the-limits-of-reconstruction), the joint experiment must also retain clock calibration, transport and the control menu. A bounded model that fits the table establishes compatibility on those terms. It leaves the dynamics of the apparatus and its gravitational response open. The [shared replay](ONE_PHYSICS.md) lists the schedule, oracle, memory and phase tests separately so their different costs cannot be substituted for one another.
+
+
+## All-finite-control descent and finite quantum countermodels
+
+Let a report (q) identify histories, and let (C^*) contain all finite sequences of the **declared** total controls. Distinction retention is not merely preservation of current readouts. For each demand (d_i), it requires
+
+\[
+ q(x)=q(y)\;\Longrightarrow\;
+ \forall w\in C^*,\ d_i(\alpha_w x)=d_i(\alpha_w y).
+\]
+
+This is exactly `Aleph.IR.Sound`; the new [realized-report decoder equivalence](../../../../fm/lean/Aleph/FiniteControlDescent.lean) states that it is **necessary and sufficient** for a decoder to answer every finite-word demand on each realized report fiber. The coarsest observational quotient exists by [SemanticQuotient](../../../../fm/lean/Aleph/SemanticQuotient.lean). Preservation of the report under each generator is sufficient together with immediate demand descent, but can be stronger than the actual task. No dynamics or measurement choice is inferred from this formal criterion.
+
+Two exact falsifiers remain distinct. For signed quaternion memory, `Q8.rotation` identifies (1) with (-1), while the supplied fixed-partner identity-control contrast distinguishes them. The eight-message *independent* bounds additionally require all partner histories and an identity control; they are not inferred from this pair alone. For the unnormalized integer Hadamard transform (H_2(a,b)=(a+b,a-b)), equal pre-gate sector magnitudes can give post-gate first-sector energies (4) and (0). This is a phase-sensitive readout obstruction, not a derivation of Born's rule. The [BellPositiveExtension](../../../../fm/lean/Aleph/1.1.0.0.206.BellPositiveExtension.lean) counterexample separately shows that consistent local data need not admit a positive global extension. SR transport and GR closed-loop holonomy require specified comparison and gauge terms from the [GR manuscript](../000_general_relativity/paper.md#finite-control-descent-interface-onealephgr-candidate-slice).
+
+The new source and axiom-print commands are **not yet executed**. The mathematical and physical results outside these finite interfaces, including norm-selection necessity, gauge dynamics, spacetime dynamics, and **TOE unification, remain OPEN**.

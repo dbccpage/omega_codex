@@ -3,7 +3,7 @@ import Aleph.«0.4.1.12.2.CycleQuotient»
 /-!
 # LayerCakeLift: exact discrete layer-cake lift and the ordinary-L1 obstruction
 
-Consolidation pass for `experiments/012_gr_sr_gm_bell_aleph_one` (Two Ships), paper
+Consolidation pass for `atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/docs/two_ships` (Two Ships), paper
 Section IV.4, claims `T-Q-03` / `T-Q-04` (and the `L1 Hilbert isometry` row of the
 Part V obstruction table). Survey classification: **NEW** — no Aleph module owned
 the layer-cake map, its exact isometry, or the four-point parallelogram countermodel
@@ -36,7 +36,7 @@ AuthorityEffect: None.
 
 Terms: tables are `Fin n -> Nat` bounded by layer count `N`; sums are the house
 finite sums `Aleph.CycleQuotient.finSum` (Int) and `Aleph.CycleQuotient.finSumNat` (Nat).
--/\n
+-/
 set_option autoImplicit false
 
 namespace Aleph.LayerCakeLift

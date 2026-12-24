@@ -1,0 +1,11 @@
+name = "AlephIRLedger"
+version = "0.1.0"
+defaultTargets = ["OnePhysics"]
+
+[[lean_lib]]
+name = "OnePhysics"
+roots = ["OnePhysics", "HamiltonJacobi"]
+
+[[require]]
+name = "Eschaton"
+path = "../../../../../../../fm/lean"

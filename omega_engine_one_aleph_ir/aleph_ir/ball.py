@@ -367,7 +367,7 @@ def manuscript_inventory(repo_root):
         "atlas/papers/008_proposal_fidelity_protocol",
         "atlas/papers/007_computation_and_information",
         "atlas/papers/006_quantum_mechanics_and_gravity/001_quantum_waves_exactly_from_classical_action",
-        "experiments/010_what_is_dynamics",
+        "atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/dynamics",
         "experiments/ana_000_to_chalmers",
         "atlas/papers/000_anomalon_cosmos/ANA-666-ONE/paper.md",
         "atlas/papers/000_anomalon_cosmos/ANA-667-ALEPH-IR/paper.md",

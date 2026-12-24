@@ -8,3 +8,7 @@ roots = [
   "UniqueMarkQuery",
   "UnorderedPairs",
 ]
+
+[[require]]
+name = "Eschaton"
+path = "../../../../../fm/lean"

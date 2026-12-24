@@ -1304,3 +1304,36 @@ A15+B7+C6+D1 is unchanged, execution Jeremy's alone.
 This draft consolidates the supplied constraint-closure manuscripts and ledgers, the Regge construction notes, the scaling and spectral-sequence notes, and their historical reviews. The original edition drew on 18 files, individually identified in the claim ledger. Current corrected formulations take precedence over superseded versions in those reviews. Particle-physics and cosmological identifications that lack the required constructions are retained there as withdrawn or open claims, rather than asserted in this paper. Section 9.3 credits Venkatesa Chandrasekaran for the null-cone construction and identifies the reviewers’ and this edition’s finite computations.
 
 The standalone evidence table names the locally tested results, the hypotheses of the cited Lean declarations, and the steps proved in the manuscript. Earlier test totals retain their original source and date. [Statement-level alignment](paper_claim_ledger.md#24-statement-level-alignment)
+
+
+## Two ships and the limits of reconstruction
+
+Suppose two receivers agree on every round-trip delay. Can they infer that their frames underwent the same transport? The [Two Ships specification](docs/two_ships/paper.md) separates three tests. Echo data constrain a scalar record. A bearing can distinguish the inertial and twirled paths of OP-07 even when their scalar traces agree. Oriented frame comparison adds a composition law that a bearing alone cannot test.
+
+For the stationary additive comparison, changing each clock origin adds a difference of vertex values to each directed edge. The differences telescope around a closed walk. This explains why the cycle sum survives recalibration and why it belongs in a repair test. An affine clock map also has a slope. A nonzero return delay and a nonidentity frame holonomy answer different questions. The step to special relativity requires the stated inertial, cone and clock terms. The step to metric geometry still needs compatibility and a scale rule. A closed scale form can retain nonzero periods.
+
+The [finite dynamics example](../010_theory_of_finite_quantum_mechanics/docs/dynamics/paper.md) exposes a second loss. Two paths to the same endpoint can have different action. Similarly, a rotation can discard the sign that a later interference experiment reads. In the [quaternion reunion test](../010_theory_of_finite_quantum_mechanics/docs/ir/review.md#two-ship-theorem), independent records must preserve all eight histories per ship when every partner is possible and the identity control is available. That memory cost changes when a coordinator already knows the pair.
+
+A Bell table adds a third test. A table can give positive weight to every local outcome and still violate the bound for a positive joint distribution. No search for forbidden outcomes can detect that example. Likewise the [computing controls](../007_quantum_computing/paper.md) distinguish a loop representative, a class, an accessible readout and the cost of acquiring it. Six possible pairs among four terminals give no guarantee that a decoder can process the reports within its schedule. See the [joint account](../010_theory_of_finite_quantum_mechanics/ONE_PHYSICS.md#computing-checks-shared-with-gr).
+
+OP-10 combines transport and phase. A phase offset can repair the phase row while failing the transport row of a fixed flat model. Allow adjustable transport and that exclusion disappears. The [claim crosswalk](docs/two_ships/consolidation_crosswalk.md) records the surviving finite tests. A mechanism coupling stress, metric and quantum evolution remains open.
+
+
+## Finite-control descent interface (ONE–ALEPH–GR, candidate slice)
+
+For a state carrier (S), a deterministic control alphabet (C), action (alpha:C\to(S\to S)), report (q:S\to R), and indexed readouts (d_i:S\to O_i), define the contextual relation
+
+\[
+ x\equiv_D y\quad\Longleftrightarrow\quad
+ \forall i\,\forall w\in C^*,\;d_i(\alpha_w x)=d_i(\alpha_w y).
+\]
+
+The **exact, demand-relative criterion** for a decoder on each *realized* report value to answer every indexed readout after every permitted finite control word is
+
+\[
+  \ker(q)\subseteq\equiv_D.
+\]
+
+A witnessed same-report pair separated by a readout after some word is a complete obstruction to that decoder. Conversely, when the inclusion holds, representative choice constructs each decoder on the realized report image; the construction makes no assertion about unrealized report values. The Core Lean candidate and its finite countermodels are in [FiniteControlDescent](../../../../fm/lean/Aleph/FiniteControlDescent.lean); the existing canonical general result is [SemanticQuotient](../../../../fm/lean/Aleph/SemanticQuotient.lean). These are **operational conditions on supplied controls and demands**, not a reconstruction of the physical controls.
+
+For **SR bearings**, the report must preserve every transported bearing in the declared comparison schedule; neither a common inertial frame nor Lorentz dynamics follows from the criterion. For **GR holonomy**, gauge-compatible closed-walk sums survive a common-origin shift ([RelayGauge](../../../../fm/lean/Aleph/0.4.1.12.6.RelayGauge.lean)), but identifying that additive record with metric curvature or Einstein dynamics needs additional terms. A nonzero cycle period blocks exact gluing ([CyclePeriod](../../../../fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean)). **Bell positive extension** asks for more than consistent local report fibers: the full-support finite obstruction lives in the [BellPositiveExtension owner](../../../../fm/lean/Aleph/1.1.0.0.206.BellPositiveExtension.lean) and is not repaired by merely adding a deterministic decoder. The Q8 sign-loss and H₂ intensity-loss cases are documented in the [joint TFQM bridge](../010_theory_of_finite_quantum_mechanics/ONE_PHYSICS.md). **TOE unification: OPEN.**

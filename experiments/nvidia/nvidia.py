@@ -6,7 +6,7 @@ PowerShell examples:
     python nvidia.py NEMOTRON-ULTRA 1 --dry-run
     python nvidia.py --models OR-NEMOTRON-ULTRA,OR-FLINT 1 2 3 --progressive --resume
     python nvidia.py --models OR-DEEPSEEK-1214 --allow-paid 6 7 --progressive --resume
-    python nvidia.py KIMI-PRO 1 --reasoning-effort high --context-file ../../012_gr_sr_gm_bell_aleph_one/paper.md
+    python nvidia.py KIMI-PRO 1 --reasoning-effort high --context-file ../../atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/docs/two_ships/paper.md
 
 Dependencies: pip install requests python-dotenv
 Credentials: NVIDIA_API_KEY and/or OPENROUTER_API_KEY in repository .env (or .ENV).

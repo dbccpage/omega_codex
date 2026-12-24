@@ -3,7 +3,7 @@ import Aleph.«0.4.1.12.2.CycleQuotient»
 /-!
 # RelayGauge: relay dominance bound and origin-gauge invariance of cycle sums
 
-Consolidation pass for `experiments/012_gr_sr_gm_bell_aleph_one` (Two Ships), paper
+Consolidation pass for `atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/docs/two_ships` (Two Ships), paper
 Sections I.4 (T-P-04) and I.5, with the Stage 6 correction `S6-04`.
 
 Two mechanisms the Two Ships paper uses are stated here for the first time as general
