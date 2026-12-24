@@ -289,6 +289,10 @@ def main():
             rows.append([citing, 0, "", "UNREADABLE", "", str(e)[:120]])
             continue
         generated = bool(GENERATED.search(text[:4000]) or GENERATED_FILES.search(citing))
+        # hash-bound verification receipts and this tool's own fixture are
+        # historical records regardless of filename
+        hash_bound = '"source_sha256"' in text or citing.endswith(
+            ("update_references.py", "test_fixture.sh"))
         lines = text.split("\n")
         # TSV/CSV historical columns (by header)
         hist_cols = set()
@@ -303,7 +307,7 @@ def main():
         seen_spans = defaultdict(list)
         for li, line in enumerate(lines):
             if "TFQM integrated edition begins" in line: in_tfqm = True
-            line_hist = in_tfqm or bool(re.search(r'sha256', line, re.I))
+            line_hist = in_tfqm or hash_bound or bool(re.search(r'sha256', line, re.I))
             if "TFQM integrated edition ends" in line: in_tfqm = False
             found = []  # (start, end, raw)
             for m in MD_LINK.finditer(line):

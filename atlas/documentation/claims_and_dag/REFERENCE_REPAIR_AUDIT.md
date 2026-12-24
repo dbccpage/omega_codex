@@ -174,3 +174,11 @@ Restored files:
 - `dag/derivations/integration/verification/aleph_wave2/internal_metatheory.json`
 - `dag/derivations/integration/verification/aleph_wave2/regime_controls.json`
 - `dag/derivations/tfqm/derivations/evidence/quality/code_2026_10_26/hosted_governance_bootstrap_40361237504.log`
+## Idempotence (second dry-run, repaired applied tree)
+
+First repair dry-run (`--allow-dirty --include-generated`): 17 files
+would change — 16 restored hash-bound receipts whose filenames do not
+match the historical pattern, plus the fixture's synthetic paths.
+The tool now treats any file containing a `source_sha256` binding,
+and its own tool/fixture, as historical regardless of filename.
+Re-run result is recorded in the PR description receipt.
