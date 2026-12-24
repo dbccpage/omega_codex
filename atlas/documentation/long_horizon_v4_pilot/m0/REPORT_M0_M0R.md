@@ -93,3 +93,13 @@ antijoin + path-migration mechanics; **unrun** — no psql locally; not staging 
 `relocation_relation.tsv` (70) · `broken_historical_refs_scoped.tsv` (130 sample rows) ·
 `writers_matrix.tsv` (11) · `db_inventory.tsv` (5) · `db_inspection_readonly.sql` ·
 `db_staging_fixture.sql` · `fetch_m0.py`/`fetch_m0b.py`/`build_m0.py` · `raw/` receipts.
+
+## Live DB supplement (2026-12-24)
+
+Live inspection executed read-only; see `DB_LIVE_INSPECTION.md` and
+`db_catalog_counts.tsv`. Supersedes the BLOCKED database section
+above except omega_memory population recomputation, which remains
+BLOCKED by row security with zero policies (19/23 tables invisible
+to non-owner roles). Nodes 4,802 and edges 11,231 reconciled exact;
+studio dag_edge 11,233 = +2 rev-13 derives edges. Lean-check
+23,661/23,668 not present in DB, still unreconciled.
