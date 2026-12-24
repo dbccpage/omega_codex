@@ -110,7 +110,7 @@
       "source": "EXISTING_UNMERGED_STACK_DEPENDENCY"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/activation_density.rs",
+      "path": "code/rust/checks/checks_g09/activation_density.rs",
       "working_sha256": "2358d642c937922fb82ff894f8120d845106575d1d2c5d560fa8fc7f869f0c9c",
       "working_blob": "d7ba48337874b530ea30436acbc0cc9f94a02bf5",
       "remote_blob": null,
@@ -118,7 +118,7 @@
       "source": "EXISTING_UNMERGED_STACK_DEPENDENCY"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/product_of_experts.rs",
+      "path": "code/rust/checks/checks_g09/product_of_experts.rs",
       "working_sha256": "f90d1abfe68292418e25587d2abe57d07e8be7ab56f26f1c91ce550b2f4013c0",
       "working_blob": "9db307c7160bb17c68cee92d2c049dd41476de1c",
       "remote_blob": null,
@@ -126,7 +126,7 @@
       "source": "EXISTING_UNMERGED_STACK_DEPENDENCY"
     },
     {
-      "path": "code/rust/checks/checks_g09/src/expert_aggregation.rs",
+      "path": "code/rust/checks/checks_g09/expert_aggregation.rs",
       "working_sha256": "50de9c2e320bd1bac73a7e7dc4d6acca8c871c01f323101edba0163e88cf277e",
       "working_blob": "1204fa70f9e45b0a068204c5fcb6956e6681ba68",
       "remote_blob": null,

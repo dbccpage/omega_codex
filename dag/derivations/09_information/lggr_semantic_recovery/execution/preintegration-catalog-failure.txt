@@ -72,8 +72,8 @@ failures:
 
 thread 'census_summary_arithmetic_consistency' (12816) panicked at checks\checks_g07\tests\test_test_gap_catalog.rs:314:9:
 assertion `left == right` failed: DER-162 rust_checks differ from the DAG
-  left: [String("code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"), String("code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs")]
- right: [String("code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"), String("code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"), String("code/rust/checks/checks_g09/tests/test_lggr_semantic_recovery.rs")]
+  left: [String("code/rust/checks/checks_g02/bin/check_primitive_difference.rs"), String("code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs")]
+ right: [String("code/rust/checks/checks_g02/bin/check_primitive_difference.rs"), String("code/rust/checks/checks_g09/tests/test_evaluator_gluing_defect_mutations.rs"), String("code/rust/checks/checks_g09/tests/test_lggr_semantic_recovery.rs")]
 note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
 
 

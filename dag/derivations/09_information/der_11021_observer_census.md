@@ -11,7 +11,7 @@ recorded outputs are in this repository:
 - `dag/derivations/cw_migration/source/atlas/archive/007_mathematics_without_a_human_container/receipts/architectures_output.json`
 
 `code/rust/checks/checks_g07/tests/test_observer_census.rs` (5 tests) recomputes every number in
-both files with the kernel-join functions of `code/rust/src/presentation/observers/kernels.rs`,
+both files with the kernel-join functions of `code/rust/presentation/observers/kernels.rs`,
 the Rust mirror of DER-158, and compares field by field. Every field agrees.
 
 `fm/lean/Math/WitnessedDifference/ObserverCensus.lean` (core only, no imports, axioms within propext,

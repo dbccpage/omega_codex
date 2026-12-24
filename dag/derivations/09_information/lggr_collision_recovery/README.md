@@ -1,6 +1,6 @@
 # Collision claims as applications of the existing fiber obstruction
 
-C01, C03, C04 and C11 share one obstruction: a deterministic report cannot distinguish two states with the same report and different required answers. [CollisionRecovery.lean](../../../../lean4/DerivationSources/N09Information/LggrCollisionRecovery/CollisionRecovery.lean) recovers all seven source declarations cited by these four records using existing DER-153 results and equality congruence. No new DAG node or edge is introduced.
+C01, C03, C04 and C11 share one obstruction: a deterministic report cannot distinguish two states with the same report and different required answers. [CollisionRecovery.lean](../../../../fm/lean/Derivations/Studies/N09Information/LggrCollisionRecovery/CollisionRecovery.lean) recovers all seven source declarations cited by these four records using existing DER-153 results and equality congruence. No new DAG node or edge is introduced.
 
 | Source | Recovery |
 |---|---|

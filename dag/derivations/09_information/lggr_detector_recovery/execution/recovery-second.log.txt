@@ -1,11 +1,11 @@
-dag/derivations/09_information/lggr_detector_recovery/DetectorRecovery.lean:59:59: error: Type mismatch
+fm/lean/Derivations/Studies/N09Information/LggrDetectorRecovery/DetectorRecovery.lean:59:59: error: Type mismatch
   rest
 has type
   lrgrCount ts = 0 ∧ classCount isPGDTriple ts = 0
 but is expected to have type
   lrgrCount ({ e1 := true, e2 := true, eg := false } :: ts) = 0 ∧
     classCount isPGDTriple ({ e1 := true, e2 := true, eg := false } :: ts) = 0
-dag/derivations/09_information/lggr_detector_recovery/DetectorRecovery.lean:59:59: error: Type mismatch
+fm/lean/Derivations/Studies/N09Information/LggrDetectorRecovery/DetectorRecovery.lean:59:59: error: Type mismatch
   rest
 has type
   lrgrCount ts = 0 ∧ classCount isPGDTriple ts = 0

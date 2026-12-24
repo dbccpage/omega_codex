@@ -21,7 +21,7 @@ nodes under the hub OWE-3000, in the band "Recovered claims awaiting registratio
 of `dag/codex_spine.json`. Each such node records where the claim was read and
 what is known about it. The per-file receipts (hash, who added the file, who read
 it, what was found and why it is here) are in `../FILE_RECEIPTS.tsv`, and
-`code/rust/src/checks/checks_g09/tests/test_file_receipts.rs` fails when a file under
+`code/rust/checks/checks_g09/tests/test_file_receipts.rs` fails when a file under
 `dag/derivations` has no row or its hash has changed.
 
 What QM_020 still leaves open (each an intake node): Theorem 2b for real p,

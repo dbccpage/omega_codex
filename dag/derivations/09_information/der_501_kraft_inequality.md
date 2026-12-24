@@ -6,7 +6,7 @@ stage: "09_information"
 status: "DERIVED"
 status_detail: "LEAN4_AND_RUST_VERIFIED"
 lean_module: "Computation.SourceCoding"
-lean_file: "lean4/Computation/SourceCoding.lean"
+lean_file: "../../../fm/lean/Math/Computation/SourceCoding.lean"
 receipt: "dag/derivations/09_information/evidence/lean_receipts/computation_source_coding_verification.json"
 parents:
   - "OWE-01"
@@ -15,9 +15,9 @@ children:
   - "DER-502"
   - "OWE-59"
 rust_checks:
-  - "code/rust/src/spine/information/source_coding.rs"
+  - "code/rust/math/information_theory/information/source_coding.rs"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
@@ -94,7 +94,7 @@ Sorting matters for the divisibility: after a block of size `2^(L − l)` is han
 
 ## §3. Lean Correspondence
 
-Module `Computation.SourceCoding` in `lean4/Computation/SourceCoding.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/computation_source_coding_verification.json` (62 theorems for the module; 24 bound to this node, the other 38 to DER-502). Axiom tally for the 24: Quot.sound, propext: 17; propext: 6; none: 1. No `Classical.choice`, no `sorry`, no Mathlib.
+Module `Computation.SourceCoding` in `../../../fm/lean/Math/Computation/SourceCoding.lean`, receipt `dag/derivations/09_information/evidence/lean_receipts/computation_source_coding_verification.json` (62 theorems for the module; 24 bound to this node, the other 38 to DER-502). Axiom tally for the 24: Quot.sound, propext: 17; propext: 6; none: 1. No `Classical.choice`, no `sorry`, no Mathlib.
 
 Main statements (DERIVED), as written in Lean:
 
@@ -109,14 +109,14 @@ Decided fixture: `fixture_code_prefix_free` (the code `0, 10, 11` is prefix-free
 
 ## §4. Rust Counterpart
 
-`code/rust/src/spine/information/source_coding.rs`: `is_prefix_free`, `kraft_sum`, `kraft_holds`, `canonical_code`. Finite checks, not proofs:
+`code/rust/math/information_theory/information/source_coding.rs`: `is_prefix_free`, `kraft_sum`, `kraft_holds`, `canonical_code`. Finite checks, not proofs:
 
 - `kraft_on_all_small_codes`: every list of 1 to 3 codewords of length at most 3 (15 words); each prefix-free list satisfies Kraft.
 - `canonical_code_on_all_small_length_vectors`: every length vector with up to 5 entries in 0..4; the canonical code is built exactly when Kraft holds, is prefix-free and has the given lengths.
 
 The Rust builder returns codewords in the input order; the Lean statement returns them in sorted order with their labels.
 
-The Rust checker `code/rust/checks/checks_g07/src/bin/check_source_coding.rs` carries the boundary example of §1 as a finite check: `[[]]` is prefix-free with Kraft sum `1 = 2^0`, and the sequences `[[]]` and `[[], []]` have the same concatenation.
+The Rust checker `code/rust/checks/checks_g07/bin/check_source_coding.rs` carries the boundary example of §1 as a finite check: `[[]]` is prefix-free with Kraft sum `1 = 2^0`, and the sequences `[[]]` and `[[], []]` have the same concatenation.
 
 ## §5. Admissions, Neighbours and Labelled Claims
 

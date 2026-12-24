@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "fm/lean/ScalarWalkNoMixing.lean",
+  "source": "fm/lean/Math/Probability/ScalarWalkNoMixing.lean",
   "source_sha256": "b258c9406c51220523462fc91ed32d1d552a8befe64b03321c26be1b7d17c264",
   "direct_imports": {
     "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"

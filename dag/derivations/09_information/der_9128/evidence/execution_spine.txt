@@ -1,1 +1,1 @@
-wrote docs/codex_spine.md
+wrote ../../../08_spine/codex_spine.md

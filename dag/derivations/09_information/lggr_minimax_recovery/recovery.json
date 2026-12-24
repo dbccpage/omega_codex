@@ -70,7 +70,7 @@
     }
   ],
   "runtime": {
-    "adapter": "code/rust/src/spine/information/lggr_minimax.rs",
+    "adapter": "code/rust/math/information_theory/information/lggr_minimax.rs",
     "canonical_reuse": [
       "decoder_minimax::lo_hi",
       "decoder_minimax::mid",
@@ -240,7 +240,7 @@
     }
   ],
   "native_receipt": {
-    "path": "docs/gated_execution_receipts/test_lggr_minimax_recovery.json",
+    "path": "../../integration/verification/evidence/gated_execution_receipts/test_lggr_minimax_recovery.json",
     "commit": "d1bd840bf4783e4adbf7c1390da0fc5502652499",
     "result": "PASS",
     "tests_run": 2,

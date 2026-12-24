@@ -55,7 +55,7 @@
       "tests_passed": 4,
       "false_variants_rejected": 20,
       "original_compiles": true,
-      "receipt": "docs/gated_execution_receipts/test_lggr_one_bit_reconstruction.json",
+      "receipt": "../../../integration/verification/evidence/gated_execution_receipts/test_lggr_one_bit_reconstruction.json",
       "commit": "d2096a78bcc973fa5b40a2870524d81f94ec4ec1"
     },
     "lake_build": {

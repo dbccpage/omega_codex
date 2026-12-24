@@ -4,7 +4,7 @@
 
 - Lean modules and receipts:
   - `fm/lean/Math/WitnessedDifference/CausalOrder.lean` (`dag/derivations/09_information/causal_order/evidence/lean.json`)
-  - `fm/lean/NoSignallingCore.lean` (`dag/derivations/09_information/no_signalling_core/evidence/lean.json`)
+  - `fm/lean/Sciences/Physics/Quantum/NoSignallingCore.lean` (`dag/derivations/09_information/no_signalling_core/evidence/lean.json`)
   - `fm/lean/Math/WitnessedDifference/MyrheimMeyer.lean` (`dag/derivations/09_information/myrheim_meyer/evidence/lean.json`)
 - Rust kernels and check: `code/rust/src/spine/information/{causal_order,no_signalling_core,myrheim_meyer}.rs`, `code/rust/checks/checks_g07/tests/test_relativity_m6_m7.rs`.
 

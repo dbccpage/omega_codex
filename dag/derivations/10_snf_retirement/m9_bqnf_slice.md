@@ -4,9 +4,9 @@ Milestone m9. Date read: 2026-11-16, revised 2026-11-17. Comparison base: origin
 
 The worktree Lean pin stays leanprover/lean4:v4.33.0 in lean-toolchain. The source package pin is leanprover/lean4:v4.35.0. The source package was not copied in bulk. The source lean-toolchain, lakefile.toml, lake-manifest.json, and lean4/.gitkeep are receipt rows and are not registered as modules. The library SnfRetirement is in the lakefile defaultTargets, so a plain `lake build` checks both modules.
 
-Two modules. fm/lean/Math/SnfRetirement/BqnfSlice.lean ports the seven Atlas.Bqnf theorems. fm/lean/Math/SnfRetirement/ExternalBqnf.lean imports it and ports the external BQNF file: 21 theorems. The port renames the source structure Edge to Arrow (and the face fields e01, e12, e20 to a01, a12, a20), uses the slice's residual for the source repair_op and V3 for Cycle3Vertex, and keeps RepairExact carrying a potential as in the source. Where the source states a closed instance, the port states the general law: zero_defect_preserves for every circulation and extension flag, and the (SUM, COUNT) soundness theorems for every history rather than the fixed histories.
+Two modules. atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/BqnfSlice.lean ports the seven Atlas.Bqnf theorems. atlas/ANA-005-SMPLX/000_normal_forms/lean4/SnfRetirement/ExternalBqnf.lean imports it and ports the external BQNF file: 21 theorems. The port renames the source structure Edge to Arrow (and the face fields e01, e12, e20 to a01, a12, a20), uses the slice's residual for the source repair_op and V3 for Cycle3Vertex, and keeps RepairExact carrying a potential as in the source. Where the source states a closed instance, the port states the general law: zero_defect_preserves for every circulation and extension flag, and the (SUM, COUNT) soundness theorems for every history rather than the fixed histories.
 
-Nodes. All sit on band B-GEO and off rungs R1 through R7, each with one requires_admission link from OWE-01. Each lists code/rust/src/checks/checks_g03/src/bqnf_slice.rs under rust_modules.
+Nodes. All sit on band B-GEO and off rungs R1 through R7, each with one requires_admission link from OWE-01. Each lists code/rust/checks/checks_g03/bqnf_slice.rs under rust_modules.
 
 - DER-10000 residual_zero_of_exact. exact_repair_vanishes is the same cancellation and is not a second node.
 - DER-10001 circulation_of_coboundary. circulation_coboundary_zero is the same cancellation.
@@ -26,6 +26,6 @@ The six historical obligations OWE-3387, OWE-3388, OWE-3389, OWE-4546, OWE-4547 
 
 distinct_of_witnessed_difference matches irrefl_witness_ne on DER-01 and is not restated.
 
-Receipt paths: lean4/.gitkeep, lean4/lake-manifest.json, lean4/lakefile.toml, lean4/lean-toolchain, lean4/SimplexNf.lean, lean4/SimplexNf/Axioms.lean, lean4/SimplexNf/BqnfSlice.lean, lean4/SimplexNf/ExternalBqnf.lean.
+Receipt paths: lean4/.gitkeep, ../../../fm/lean/lake-manifest.json, ../../../fm/lean/lakefile.toml, lean4/lean-toolchain, lean4/SimplexNf.lean, lean4/SimplexNf/Axioms.lean, lean4/SimplexNf/BqnfSlice.lean, lean4/SimplexNf/ExternalBqnf.lean.
 
 The axiom report (axioms_report.txt, 28 theorems) stays inside propext and Quot.sound. Four theorems depend on no axioms.

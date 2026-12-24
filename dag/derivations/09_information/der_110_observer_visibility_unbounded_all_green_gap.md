@@ -16,7 +16,7 @@ parents:
 children:
   - "DER-212"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g10/tests/test_observer_visibility_mutations.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
@@ -31,7 +31,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Counterexamples / Excluded Scope** A zero readout under the first coordinate is compatible with arbitrarily large second coordinates. Whether a pair of parties has access to another watcher or can perform a physical measurement requires additional terms.
 
-- **Lean / Rust / Receipt Pointers** [Maintained Lean proof](../../../lean4/WitnessedDifference/ObserverVisibility.lean) · [Existing compiler receipt](evidence/lean_receipts/wdp_observer_visibility_verification.json) · [Viewing-strip lesson and research map](../../../education/004_u1_genesis/primitives/omega_codex_eschaton/Observer_Visibility.md). The lesson binds the source to this receipt. Atlas records the missing current Rust execution evidence.
+- **Lean / Rust / Receipt Pointers** [Maintained Lean proof](../../../fm/lean/Math/WitnessedDifference/ObserverVisibility.lean) · [Existing compiler receipt](evidence/lean_receipts/wdp_observer_visibility_verification.json) · [Viewing-strip lesson and research map](../../../education/004_u1_genesis/primitives/omega_codex_eschaton/Observer_Visibility.md). The lesson binds the source to this receipt. Atlas records the missing current Rust execution evidence.
 
 countermodel: Give three patches (0,0) and three overlaps (0,λ). All six overlap-to-patch differences are (0,−λ). The watcher sees only their first coordinates, while their full mass is 6|λ|.
 

@@ -1,1 +1,1 @@
-docs/codex_spine.md is current
+../../../08_spine/codex_spine.md is current

@@ -20,7 +20,7 @@
   },
   "source_sha256_lf": {
     "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
-    "code/rust/src/spine/information/lggr_metric_definitions.rs": "946177a45005f389d6528dad7ed71f8c9e6019ca2e84c453b7745a98db68444d",
+    "code/rust/math/information_theory/information/lggr_metric_definitions.rs": "946177a45005f389d6528dad7ed71f8c9e6019ca2e84c453b7745a98db68444d",
     "code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs": "5f0743a0e18e1b05af5a112e9ee635bf1a239cd0d392363289df7ae462b5db31",
     "dag/derivations/09_information/der_9105/evidence/E1Oracle.lean": "f0cece3c656959f18cc4c77b7c4097a5e8f2f0abcdb23a0921732182110aa268",
     "dag/derivations/09_information/der_9105/evidence/comparison.tsv": "085c729253283e9db442ea960794dda7728da90f09f54e3e1badbde29b4cc780",

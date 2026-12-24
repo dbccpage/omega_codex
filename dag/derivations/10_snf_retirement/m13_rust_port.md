@@ -1,6 +1,6 @@
 # Milestone 13: Rust port of the normal forms package
 
-This record covers DER-10051 through DER-10055. Each node is one module of the crate `code/rust/src/checks/normal_forms`, which ports the simplex-normal-forms Python package at source commit 17a9adf. The nodes are DERIVED with status `RUST_VERIFIED`. They have no Lean module. Each takes the Lean-core host admission `S0_lean_core_host` from OWE-01, which does not place it on rungs R1 through R7. They sit on band B-GEO next to DER-10050.
+This record covers DER-10051 through DER-10055. Each node is one module of the crate `code/rust/checks/normal_forms`, which ports the simplex-normal-forms Python package at source commit 17a9adf. The nodes are DERIVED with status `RUST_VERIFIED`. They have no Lean module. Each takes the Lean-core host admission `S0_lean_core_host` from OWE-01, which does not place it on rungs R1 through R7. They sit on band B-GEO next to DER-10050.
 
 ## What is checked
 
@@ -41,7 +41,7 @@ Every obligation stays `OPEN_PROOF_OBLIGATION`.
 - `ai.py` (the RAG and MCP layer).
 - The SQLite glue: `db_context.py`, `normal_forms_schema.sql` execution, and the installation of SQLite triggers. The schema totality port produces the same fence text and evaluates it in memory.
 - Catalog migration and inventory tooling, and the scripts under `scripts/`.
-- The `bytes` cases of the scalar-semantics test in `tests/test_lowering_scalar_semantics.py`: 11 of its 36 pairs. JSON has no bytes value.
+- The `bytes` cases of the scalar-semantics test in `../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_lowering_scalar_semantics.py`: 11 of its 36 pairs. JSON has no bytes value.
 - The `main()` demos of the example modules. Their cases are replayed in the tests.
 
 ## Behaviour differences

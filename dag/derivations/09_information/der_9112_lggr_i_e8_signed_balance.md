@@ -18,7 +18,7 @@ The active [source-bound receipt](der_9112/evidence/lean.json) covers thirteen d
 
 ## Independent Rust and paired execution
 
-The [Rust kernel](../../../code/rust/src/spine/information/lggr_signed_balance.rs) counts NGD and PGD from Boolean verdict patterns. It separately calls E2's pointwise integer-defect summation, then compares the signed difference of class counts and the pass-count gap. It uses checked conversion and subtraction. Validation of supplied counts checks equations only; it does not identify the underlying traces or assert that arbitrary counts came from a list.
+The [Rust kernel](../../../code/rust/math/information_theory/information/lggr_signed_balance.rs) counts NGD and PGD from Boolean verdict patterns. It separately calls E2's pointwise integer-defect summation, then compares the signed difference of class counts and the pass-count gap. It uses checked conversion and subtraction. Validation of supplied counts checks equations only; it does not identify the underlying traces or assert that arbitrary counts came from a list.
 
 The real-Lean comparison freshly generates the existing [E6 fixture](der_9110/evidence/comparison.tsv) and [E2 fixture](der_9106/evidence/comparison.tsv). Both must match their preserved bytes. E8 independently recomputes every list and compares its Boolean class counts, local/global counts and signed sum with both tables. The [Lean oracle](../../../lean4/DerivationSources/N09Information/Der9112/Evidence/E8Oracle.lean) then checks common identity/order, complete coverage, source/Omega counts, signed equations, zero-balance iff and all per-occurrence defect values and flags.
 

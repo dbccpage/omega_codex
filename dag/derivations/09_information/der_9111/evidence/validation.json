@@ -40,7 +40,7 @@
       "tests_passed": 4,
       "false_variants_rejected": 12,
       "original_compiles": true,
-      "receipt": "docs/gated_execution_receipts/test_lggr_decomposition.json",
+      "receipt": "../../../integration/verification/evidence/gated_execution_receipts/test_lggr_decomposition.json",
       "commit": "90d43c2b8cb424780a1e2cb4cc25c4c27464b6d0"
     },
     "lake_build": {

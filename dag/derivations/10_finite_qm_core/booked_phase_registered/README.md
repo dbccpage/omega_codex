@@ -3,7 +3,7 @@
 These nodes register the 18 booked-phase Lean modules kept in
 [`../booked_phase/`](../booked_phase/llm.txt) (from the laptop research folder
 `booked_phase_round0` at commit `87784a4`). The copies in
-[`lean4/BookedPhase/`](../../../../lean4/BookedPhase) are the same proofs under the
+[`lean4/BookedPhase/`](../../../../fm/lean/Math/BookedPhase) are the same proofs under the
 `BookedPhase.` namespace, so the bare names (`Equiv`, `Choi`, `AQEval`, ...) cannot clash with
 other modules. The [standalone source project](../../../../lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean) retains its original build scripts.
 

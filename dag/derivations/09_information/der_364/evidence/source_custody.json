@@ -14,21 +14,21 @@
     },
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
-      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean",
+      "destination": "atlas/ANA-090-LGGR-I/lean4/01_local_green_counterexample.lean",
       "sha256": "33d15d3ba1fa82213ead724b176cd4c0643a78532dd0ea4282c1dad2dbfcf8eb",
       "bytes": 2223,
       "source_url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/5a132051a6ca5f44eed0d3e72c964d524b04208f/atlas/archive/papers/lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean"
     },
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
-      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+      "destination": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.md",
       "sha256": "61fc190488b43d777719a5e9aa97d58ea964a3e918040e9908bcc7c336aa43ec",
       "bytes": 15921,
       "source_url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/5a132051a6ca5f44eed0d3e72c964d524b04208f/atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md"
     },
     {
       "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
-      "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+      "destination": "atlas/ANA-090-LGGR-I/lggr_i_evaluated_path_kernels_claim_ledger.md",
       "sha256": "b8a4fc87dd215f306234aacf81fc7fdc37c68b2ed839686a03b4453d26eb5af7",
       "bytes": 14519,
       "source_url": "https://github.com/dbccpage/local_green_global_red_lggr/blob/5a132051a6ca5f44eed0d3e72c964d524b04208f/atlas/archive/papers/lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md"
@@ -58,7 +58,7 @@
       "sha256_lf": "75f4bc5a84595f745b5933b40b6cfca13db9532afc1d749acdf299feadb96bf0"
     },
     {
-      "path": "code/rust/src/spine/information/lggr_five_trace.rs",
+      "path": "code/rust/math/information_theory/information/lggr_five_trace.rs",
       "sha256_lf": "860f2e2e7748bc84e01c9950f92666993ce3ff933e49db042d0aab537702b57b"
     },
     {

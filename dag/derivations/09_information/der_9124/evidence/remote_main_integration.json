@@ -6,26 +6,26 @@
   "latest_remote_main_reviewed": "a3c4c56892c8181a71ac1aa2663c863445fc388b",
   "later_main_delta": {
     "files": [
-      "research/unnamed_structure/C2/Presentations.axioms.txt",
+      "../../../08_spine/unnamed_structure/record/C2/Presentations.axioms.txt",
       "research/unnamed_structure/C2/Presentations.lean",
       "research/unnamed_structure/C2/REPORT.md",
-      "research/unnamed_structure/C3/ApartnessFibres.axioms.txt",
+      "../../../08_spine/unnamed_structure/record/C3/ApartnessFibres.axioms.txt",
       "research/unnamed_structure/C3/ApartnessFibres.lean",
-      "research/unnamed_structure/C3/HOST_CENSUS.md",
-      "research/unnamed_structure/C3/REPORT.md",
-      "research/unnamed_structure/C4/ContextualModels.axioms.txt",
+      "../../../08_spine/unnamed_structure/record/C3/host_census.md",
+      "../../../08_spine/unnamed_structure/record/C3/report.md",
+      "../../../08_spine/unnamed_structure/record/C4/ContextualModels.axioms.txt",
       "research/unnamed_structure/C4/ContextualModels.lean",
-      "research/unnamed_structure/C4/HalfExchangeExtension.axioms.txt",
+      "../../../08_spine/unnamed_structure/record/C4/HalfExchangeExtension.axioms.txt",
       "research/unnamed_structure/C4/HalfExchangeExtension.lean",
-      "research/unnamed_structure/C4/REPORT.md",
-      "research/unnamed_structure/C5/REPORT.md",
-      "research/unnamed_structure/C5/ReflectionBridges.axioms.txt",
+      "../../../08_spine/unnamed_structure/record/C4/report.md",
+      "../../../08_spine/unnamed_structure/record/C5/report.md",
+      "../../../08_spine/unnamed_structure/record/C5/ReflectionBridges.axioms.txt",
       "research/unnamed_structure/C5/ReflectionBridges.lean",
-      "research/unnamed_structure/C6/OrientationPrice.axioms.txt",
+      "../../../08_spine/unnamed_structure/record/C6/OrientationPrice.axioms.txt",
       "research/unnamed_structure/C6/OrientationPrice.lean",
       "research/unnamed_structure/C6/PROMPT_REVIEW.md",
-      "research/unnamed_structure/C6/RECONCILE.md",
-      "research/unnamed_structure/C6/REPORT.md",
+      "../../../08_spine/unnamed_structure/record/C6/reconcile.md",
+      "../../../08_spine/unnamed_structure/record/C6/report.md",
       "research/unnamed_structure/C6/REVIEW_MUTANTS.md",
       "research/unnamed_structure/C6/ReviewMutants.lean",
       "research/unnamed_structure/Check.ps1",
@@ -97,12 +97,12 @@
       "unchanged": true
     },
     {
-      "path": "docs/gated_execution_receipts/test_constructive_rational_host.json",
+      "path": "../../../integration/verification/evidence/gated_execution_receipts/test_constructive_rational_host.json",
       "sha256": "49855ccec90ca08e042a4b447f75348a7ed2000c04d70aa51f3ae948effff755",
       "unchanged": true
     },
     {
-      "path": "fm/lean/ConstructiveRationalHost.lean",
+      "path": "fm/lean/Math/Algebra/ConstructiveRationalHost.lean",
       "sha256": "d0caaddd472115e0bf897973827f40c478953164365952d5ff17520e4f22613f",
       "unchanged": true
     }
@@ -260,8 +260,8 @@
       "generated_and_check_passed": true
     },
     "separate_regression_receipts": [
-      "research/products/2026-11-13_omega_products/s4/review/f2_host_main_integration/s3_regression_lean_receipt.json",
-      "research/products/2026-11-13_omega_products/s4/review/f2_host_main_integration/circuit_lean_receipt.json"
+      "../../../integration/omega_products_2026-11-13/s4/review/f2_host_main_integration/s3_regression_lean_receipt.json",
+      "../../../integration/omega_products_2026-11-13/s4/review/f2_host_main_integration/circuit_lean_receipt.json"
     ]
   },
   "scope": "Same rational-host derivation on refreshed main. Historical source and execution evidence preserved. Local Git integration is distinct from merging a pull request.",

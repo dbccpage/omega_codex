@@ -6,7 +6,7 @@
   "source_claim": "LGGR-PI-P2",
   "source_claim_status": "Computed fixture",
   "publication": {
-    "producer": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/code/generate_figures.py",
+    "producer": "atlas/ANA-090-LGGR-I/code/generate_figures.py",
     "sha256": "4f2592e670e885397d80a8917e8563d549f845b47138ac974153a3e59bd2ed2b",
     "panels": [
       {
@@ -33,28 +33,28 @@
     "published_files": [
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/public_export/figure_1_lggr_diagnostics.pdf",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/public_export/figure_1_lggr_diagnostics.pdf",
+        "destination": "atlas/ANA-090-LGGR-I/public_export/figure_1_lggr_diagnostics.pdf",
         "sha256": "8d3f8edc8ad090b2316263e0c70a7330dd7d73243aafe7e8d9111079e2412838",
         "bytes": 55477,
         "matches": true
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/public_export/figure_1_lggr_diagnostics.png",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/public_export/figure_1_lggr_diagnostics.png",
+        "destination": "atlas/ANA-090-LGGR-I/public_export/figure_1_lggr_diagnostics.png",
         "sha256": "f8bb1b6c9785bebdea8c215fc73d0f58da331cf2821606bbf223e20136dac47a",
         "bytes": 647458,
         "matches": true
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/public_export/figure_lggr_phase_boundary.pdf",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/public_export/figure_lggr_phase_boundary.pdf",
+        "destination": "atlas/ANA-090-LGGR-I/public_export/figure_lggr_phase_boundary.pdf",
         "sha256": "8d3f8edc8ad090b2316263e0c70a7330dd7d73243aafe7e8d9111079e2412838",
         "bytes": 55477,
         "matches": true
       },
       {
         "source": "atlas/archive/papers/010_lggr_i_evaluated_path_kernels/public_export/figure_lggr_phase_boundary.png",
-        "destination": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/public_export/figure_lggr_phase_boundary.png",
+        "destination": "atlas/ANA-090-LGGR-I/public_export/figure_lggr_phase_boundary.png",
         "sha256": "f8bb1b6c9785bebdea8c215fc73d0f58da331cf2821606bbf223e20136dac47a",
         "bytes": 647458,
         "matches": true
@@ -64,7 +64,7 @@
   },
   "notebooks": [
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/00_how_to_read_this_series.ipynb",
+      "path": "atlas/ANA-090-LGGR-I/jupyter_notebooks/00_how_to_read_this_series.ipynb",
       "sha256": "499af69cc96c68d24c22568598a9bdf5944573dce0edcceda2e2eee5b50d27c8",
       "code_cells": [
         {
@@ -262,7 +262,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/06_reviewer_reference_verification.ipynb",
+      "path": "atlas/ANA-090-LGGR-I/jupyter_notebooks/06_reviewer_reference_verification.ipynb",
       "sha256": "d7104af6c55bae4eaee3158a308d90392dfda35ca2045e9345daf9834ecd5a02",
       "code_cells": [
         {
@@ -292,7 +292,7 @@
       ]
     },
     {
-      "path": "atlas/archive/040_lggr/010_lggr_i_evaluated_path_kernels/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
+      "path": "atlas/ANA-090-LGGR-I/jupyter_notebooks/07_llm_and_agentic_pipelines.ipynb",
       "sha256": "7ab01a155b15552c6ee2d955452efe39c8db671de43ac9d5345e608054cc3bf8",
       "code_cells": [
         {

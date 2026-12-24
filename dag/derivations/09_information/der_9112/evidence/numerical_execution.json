@@ -31,7 +31,7 @@
       "rows": 37449,
       "min_length": 0,
       "max_length": 5,
-      "producer": "code/rust/src/spine/information/lggr_zero_gate.rs",
+      "producer": "code/rust/math/information_theory/information/lggr_zero_gate.rs",
       "scope": "Preserved shared fixture; freshly regenerated and cross-checked with independent E8 Boolean class counts before actual Lean source/Omega paired replay."
     },
     {
@@ -42,7 +42,7 @@
       "rows": 37449,
       "min_length": 0,
       "max_length": 5,
-      "producer": "code/rust/src/spine/information/lggr_count_gap.rs",
+      "producer": "code/rust/math/information_theory/information/lggr_count_gap.rs",
       "scope": "Preserved shared fixture; freshly regenerated and cross-checked with independent E8 Boolean class counts before actual Lean source/Omega paired replay."
     }
   ],
@@ -50,12 +50,12 @@
     "tests_passed": 4,
     "false_variants_rejected": 13,
     "command": "code/rust/target/debug/gated_execution.exe record code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs",
-    "receipt": "docs/gated_execution_receipts/test_lggr_signed_balance.json",
+    "receipt": "../../../integration/verification/evidence/gated_execution_receipts/test_lggr_signed_balance.json",
     "commit": "599c454d2cca1e33aa8d1cc6626ea13630706b52"
   },
   "source_sha256_lf": {
     "fm/lean/WitnessedDifference/LggrISignedBalance.lean": "a00cca79f6e51af3b9378a2f08e535e128abdfc4a25a0f1ae8bfeb4692eb117f",
-    "code/rust/src/spine/information/lggr_signed_balance.rs": "89e2c495fcd94f73696f98975f245e9c7e130846e5b7862fff6d9f9ec46d03f3",
+    "code/rust/math/information_theory/information/lggr_signed_balance.rs": "89e2c495fcd94f73696f98975f245e9c7e130846e5b7862fff6d9f9ec46d03f3",
     "code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs": "20f2a23b0905a0714f5405c500c758e702c4edb05f5b0a03e5d0e6e223e458af",
     "dag/derivations/09_information/der_9112/evidence/E8Oracle.lean": "914c758832d2393fb2dc3223f1b125d9aa63fef4288fff9541f3e63278e55921",
     "dag/derivations/09_information/der_9112/evidence/theorem_types.txt": "7883311544cd5ad4d5a73554ef790b48cb2d9171d4eb7d0059036d78482d8960",
@@ -63,10 +63,10 @@
     "dag/derivations/09_information/der_9112/evidence/legacy_proof_audit.txt": "50b2a44a383139a4689bdec1eba08689a97d6d533e07fafd04b1a2d299b84845",
     "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean": "b208b571675ce097b959c88c3cc1b654b7d559c8e200824ceadbfa88ef13e40e",
     "fm/lean/WitnessedDifference/LggrICountGap.lean": "e725f0ed35eb3d06842d216e73f179b4cba2fff03c3ada8eecaff4057d7e16b5",
-    "code/rust/src/spine/information/lggr_cancellation.rs": "a7ea02ae0ea27aa2e8826c9ee703fc73cc73b585cecc5490c4ca67a082c93c4b",
-    "code/rust/src/spine/information/lggr_count_gap.rs": "a57a80d57e1eca67522e8ee279e2ec30a63d9bd9e597b9ae7d5cf046525a32d0",
+    "code/rust/math/information_theory/information/lggr_cancellation.rs": "a7ea02ae0ea27aa2e8826c9ee703fc73cc73b585cecc5490c4ca67a082c93c4b",
+    "code/rust/math/information_theory/information/lggr_count_gap.rs": "a57a80d57e1eca67522e8ee279e2ec30a63d9bd9e597b9ae7d5cf046525a32d0",
     "fm/lean/WitnessedDifference/LggrIZeroGate.lean": "3fe15c179f4fa357c2dd4bc7ce24db925906145a809a1f5f4cc93dc55e768c42",
-    "code/rust/src/spine/information/lggr_zero_gate.rs": "1f2fad5e43099d80b4a2243fbff6f896608fbf12c2de7ac89115074393acad90",
+    "code/rust/math/information_theory/information/lggr_zero_gate.rs": "1f2fad5e43099d80b4a2243fbff6f896608fbf12c2de7ac89115074393acad90",
     "fm/lean/WitnessedDifference/LggrIDecomposition.lean": "bac22c2c9e2ca2432b69eba3567c8900165e204821a0232f6a3069058177b902",
     "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e"
   },

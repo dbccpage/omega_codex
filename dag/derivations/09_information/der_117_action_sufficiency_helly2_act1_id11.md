@@ -17,9 +17,9 @@ parents:
 children:
   - "DER-152"
 rust_checks:
-  - "code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs"
+  - "code/rust/checks/checks_g02/bin/check_primitive_difference.rs"
   - "code/rust/checks/checks_g10/tests/test_action_sufficiency_mutations.rs"
-  - "code/rust/checks/checks_g06/src/bin/check_acquisition_minimax.rs"
+  - "code/rust/checks/checks_g06/bin/check_acquisition_minimax.rs"
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 

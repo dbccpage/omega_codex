@@ -44,7 +44,7 @@ not norms. Negative weights are allowed by the hypotheses.
 
 ## §4. Rust check
 
-`code/rust/src/spine/information/disjoint_additive_gauge.rs` decides the two properties on a box
+`code/rust/math/information_theory/information/disjoint_additive_gauge.rs` decides the two properties on a box
 of vectors. `code/rust/checks/checks_g07/tests/test_disjoint_additive_gauge.rs` (4 tests), on
 vectors of length 2 and 3 with entries in `-3..=3`:
 

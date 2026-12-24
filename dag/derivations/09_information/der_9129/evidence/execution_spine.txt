@@ -1,4 +1,4 @@
    Compiling checks_g08 v0.1.0 (C:\Users\a343o\source\repos\lggr\.lake\omega-b2-import\code\rust\checks\checks_g08)
     Finished `dev` profile [unoptimized] target(s) in 0.63s
      Running `code\rust\target\debug\generate_codex_spine.exe`
-wrote docs/codex_spine.md
+wrote ../../../08_spine/codex_spine.md

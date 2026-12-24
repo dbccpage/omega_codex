@@ -41,7 +41,7 @@ That extension is a term this file does not supply.
 
 ## §3. Rust
 
-`code/rust/src/spine/information/report_fibre.rs` (exact integers, no floats) and
+`code/rust/math/information_theory/information/report_fibre.rs` (exact integers, no floats) and
 `code/rust/checks/checks_g07/tests/test_report_fibre.rs`:
 
 - every bijection `u` of `0..n` for `n ≤ 5` and every report `r : 0..n → 0..m` for `m ≤ 3`

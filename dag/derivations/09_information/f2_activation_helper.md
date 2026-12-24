@@ -13,7 +13,7 @@ its test is code/tests/test_epk_core.py lines 548–555. The
 [custody manifest](der_9126/helper_port/source_custody.json) binds their full
 bytes, the preserved Lean leaf, the new Rust and oracle, and the existing proofs.
 
-The [Rust port](../../../code/rust/checks/checks_g09/src/activation_foc.rs)
+The [Rust port](../../../code/rust/checks/checks_g09/activation_foc.rs)
 preserves scalar binary64 argument order: defect, capability derivative,
 defect derivative, capability, then optional tolerance. Its default is 1e-4.
 It computes the two products separately, subtracts, takes absolute value, and

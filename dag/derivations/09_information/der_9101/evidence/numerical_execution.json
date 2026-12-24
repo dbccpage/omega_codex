@@ -11,7 +11,7 @@
   },
   "source_sha256_lf": {
     "fm/lean/Math/WitnessedDifference/LggrIKernelComposition.lean": "36b349d3284bce7bc593ce0b59781a540ff5bdd2cbbfcc4f7786e4eafdfc2bd9",
-    "code/rust/src/spine/information/lggr_kernel_composition.rs": "19b6fec34ca993b983fe190991d6c58aaf178332ca366bd9e4b887ef716cd1fd",
+    "code/rust/math/information_theory/information/lggr_kernel_composition.rs": "19b6fec34ca993b983fe190991d6c58aaf178332ca366bd9e4b887ef716cd1fd",
     "code/rust/checks/checks_g09/tests/test_lggr_kernel_composition.rs": "ae6016c04d21bc6a2459cf7be55e59ee36fc3f62d79db5d032150fccdb8bc532",
     "dag/derivations/09_information/der_9101/evidence/C1Oracle.lean": "1d5e6855669775921cb624fbb6c32bf9216f2d026777df7db9bdb06ed4eac0d8",
     "dag/derivations/09_information/der_9101/evidence/comparison.tsv": "ab561f9ddef0de7816a2787a0c1e59566b22d65c583105ab2eca730a3b202656"

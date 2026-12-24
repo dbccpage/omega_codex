@@ -6,9 +6,9 @@
     "fm/lean/Math/WitnessedDifference/DropOneImports.lean": "fdfde8948855484b8229376f98bca704d95f4428fa20f0b831bdb9b85a3e0476"
   },
   "import_closure": {
-    "fm/lean/AmplitudeBridge.lean": "ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936",
+    "fm/lean/Sciences/Physics/Quantum/AmplitudeBridge.lean": "ddedbeec6f3d17071c7e986f37c3562ecac0212f63d66e7cf7473e11c279b936",
     "fm/lean/Math/WitnessedDifference/ClassicalCorner.lean": "ca39770d96582e4b95eafa1cfa4f549496b98086272dba9ac957a9b42500bf7b",
-    "fm/lean/ComponentQuantum.lean": "99fa906766b5f81bb0c48c3bc251ca6e6c4a97b410ad4d420529a58256592e5f",
+    "fm/lean/Sciences/Physics/Quantum/ComponentQuantum.lean": "99fa906766b5f81bb0c48c3bc251ca6e6c4a97b410ad4d420529a58256592e5f",
     "fm/lean/Math/WitnessedDifference/DropOneImports.lean": "fdfde8948855484b8229376f98bca704d95f4428fa20f0b831bdb9b85a3e0476"
   },
   "toolchain": "leanprover/lean4:v4.33.0",

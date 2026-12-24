@@ -53,7 +53,7 @@
       "tests_passed": 4,
       "false_variants_rejected": 16,
       "original_compiles": true,
-      "receipt": "docs/gated_execution_receipts/test_lggr_packet_insufficiency.json",
+      "receipt": "../../../integration/verification/evidence/gated_execution_receipts/test_lggr_packet_insufficiency.json",
       "commit": "fbb29e1586a60e5deab8baa68e61ca632e7e3a67"
     },
     "lake_build": {

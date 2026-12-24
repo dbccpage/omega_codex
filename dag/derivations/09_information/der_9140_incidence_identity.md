@@ -6,4 +6,4 @@ The generated equivalence relation describes the identities forced by the suppli
 
 The incidence index, poles, equality test, and proposed links are supplied. The directionless single-orbit result motivates the local question. A rule producing further incidences or their links from a single orbit is a separate obligation.
 
-[DAG](../../derivation_dag.json) · [Atlas claim](../../../atlas/atlas_claim_ledger.md#der-9140) · [Lean](../../../lean4/IncidenceIdentity.lean) · [Lean receipt](../integration/evidence/lean_receipts/incidence_identity_verification.json) · [Rust cases](../../../code/rust/tests/spine/distinction.rs).
+[DAG](../../derivation_dag.json) · [Atlas claim](../../../atlas/documentation/claims_and_dag/atlas_claim_ledger.md#der-9140) · [Lean](../../../lean4/IncidenceIdentity.lean) · [Lean receipt](../integration/evidence/lean_receipts/incidence_identity_verification.json) · [Rust cases](../../../code/rust/tests/spine/distinction.rs).

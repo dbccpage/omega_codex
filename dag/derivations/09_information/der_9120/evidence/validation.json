@@ -69,7 +69,7 @@
       "tests_passed": 4,
       "false_variants_rejected": 19,
       "original_compiles": true,
-      "receipt": "docs/gated_execution_receipts/test_lggr_bool_key.json",
+      "receipt": "../../../integration/verification/evidence/gated_execution_receipts/test_lggr_bool_key.json",
       "commit": "8e2501eb5e2a2558bf91f1ea737f64a0f2aaa135",
       "bound_files": 23
     },

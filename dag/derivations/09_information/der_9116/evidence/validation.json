@@ -65,7 +65,7 @@
       "tests_passed": 4,
       "false_variants_rejected": 17,
       "original_compiles": true,
-      "receipt": "docs/gated_execution_receipts/test_lggr_diagnostic_quotient.json",
+      "receipt": "../../../integration/verification/evidence/gated_execution_receipts/test_lggr_diagnostic_quotient.json",
       "commit": "4eaeec529a2c850968940926826b4cf7c42e9b09"
     },
     "lake_build": {

@@ -24,18 +24,18 @@ Import wiring, the forum check, the relation-scope smoke, the quantile smoke, an
 
 | Path | Node |
 | --- | --- |
-| tests/test_ai_rag_mcp_pipeline.py | OWE-7322, OWE-7110, OWE-7109, OWE-7108, OWE-7608 |
-| tests/test_import_flow.py | none |
-| tests/test_ir_kernel.py | OWE-7322, OWE-7110, OWE-7109, OWE-7108, OWE-7608 |
-| tests/test_ir_lowering.py | OWE-7608 |
-| tests/test_ir_subsumption.py | OWE-7608 |
-| tests/test_ir_wiring.py | OWE-7604, OWE-7605, OWE-7606, OWE-7607, OWE-7608 |
-| tests/test_lowering_scalar_semantics.py | none |
-| tests/test_multi_hop_composition.py | OWE-7002, OWE-7006, OWE-7326 |
-| tests/test_normal_forms.py | OWE-7305, OWE-7000, OWE-7004, OWE-7320, OWE-7326 |
-| tests/test_quantile_boundaries.py | none |
-| tests/test_relational_properties.py | OWE-7002, OWE-7006 |
+| ../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_ai_rag_mcp_pipeline.py | OWE-7322, OWE-7110, OWE-7109, OWE-7108, OWE-7608 |
+| ../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_import_flow.py | none |
+| ../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_ir_kernel.py | OWE-7322, OWE-7110, OWE-7109, OWE-7108, OWE-7608 |
+| ../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_ir_lowering.py | OWE-7608 |
+| ../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_ir_subsumption.py | OWE-7608 |
+| ../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_ir_wiring.py | OWE-7604, OWE-7605, OWE-7606, OWE-7607, OWE-7608 |
+| ../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_lowering_scalar_semantics.py | none |
+| ../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_multi_hop_composition.py | OWE-7002, OWE-7006, OWE-7326 |
+| ../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_normal_forms.py | OWE-7305, OWE-7000, OWE-7004, OWE-7320, OWE-7326 |
+| ../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_quantile_boundaries.py | none |
+| ../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_relational_properties.py | OWE-7002, OWE-7006 |
 | tests/test_research_forum.py | none |
-| tests/test_streaming_correctness.py | none |
+| ../../../atlas/ANA-005-SMPLX/000_normal_forms/code/python/tests/test_streaming_correctness.py | none |
 
 The Rust check is code/rust/checks/checks_g03/tests/test_snf_retirement_m11.rs.
