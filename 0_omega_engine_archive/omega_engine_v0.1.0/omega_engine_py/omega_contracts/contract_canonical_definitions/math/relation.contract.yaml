@@ -1,0 +1,64 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:relation:v0.1.0
+title: Relation Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: binary_relation
+  symbol: R ⊆ A × B
+  ascii_symbol: relation
+  notation: R ⊆ A × B
+  domain:
+  - 'domain: finite_set_A'
+  - 'codomain: finite_set_B'
+  - 'pairs: ordered_pairs_list'
+  codomain:
+    description: Subset of Cartesian product A × B for finite sets A and B
+requirements:
+  required_structures:
+  - First element of each pair must belong to domain set
+  - Second element of each pair must belong to codomain set
+  - Pairs must be unique unless relation is explicitly multivalued
+laws:
+- Each pair (a,b) ∈ R satisfies a ∈ A and b ∈ B
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Deterministic given identical inputs
+relationships:
+- urn:math:contract:FiniteSet:v1.0.0 serves as Provides domain and codomain sets A and B
+negative_tests:
+- Pair references an element not in the declared domain
+- Pair references an element not in the declared codomain
+- Duplicate pairs when relation is required to be functional
+doctrine:
+  summary: Binary relation between two finite sets, represented as a table or hash of ordered pairs. Encodes a relation R ⊆ A × B used by contracts such as EquivalenceRelation and FunctionTable.
+  non_role:
+  - Does not enforce functional properties (see FunctionTable)
+  - Does not enforce equivalence properties (see EquivalenceRelation)
+  - Does not provide graph-theoretic operations
+wip:
+- Support for weighted or probabilistic relations
+- Integration with higher-level contracts such as Category morphisms
+- Currently supports basic binary relations only
+- Future versions may add support for weighted edges
+- Consider integration with graph theory contracts

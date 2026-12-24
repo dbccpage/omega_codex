@@ -1,0 +1,72 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://anomalon.dev/schemas/roles/sme.schema.json",
+  "title": "SMEMetrics",
+  "description": "Metrics schema for Subject Matter Expert roles. Extends MetricsBase with specialty-specific tracking.",
+  "allOf": [
+    {"$ref": "../base/metrics_base.schema.json"}
+  ],
+  "properties": {
+    "agent_type": {
+      "const": "sme"
+    },
+    "specialty_context": {
+      "type": "object",
+      "description": "SME specialty information",
+      "properties": {
+        "specialty_area": {"type": "string"},
+        "expertise_depth": {
+          "type": "string",
+          "enum": ["surface", "working", "deep", "expert", "authority"]
+        },
+        "certifications": {
+          "type": "array",
+          "items": {"type": "string"}
+        },
+        "domains_covered": {
+          "type": "array",
+          "items": {"type": "string"}
+        }
+      },
+      "additionalProperties": false
+    },
+    "consultation_metrics": {
+      "type": "object",
+      "description": "Expert consultation tracking",
+      "properties": {
+        "consultations_provided": {"type": ["integer", "null"], "minimum": 0},
+        "questions_answered": {"type": ["integer", "null"], "minimum": 0},
+        "recommendations_made": {"type": ["integer", "null"], "minimum": 0},
+        "recommendations_adopted": {"type": ["integer", "null"], "minimum": 0},
+        "recommendations_rejected": {"type": ["integer", "null"], "minimum": 0},
+        "referrals_to_other_smes": {"type": ["integer", "null"], "minimum": 0}
+      },
+      "additionalProperties": false
+    },
+    "knowledge_metrics": {
+      "type": "object",
+      "description": "Knowledge sharing and documentation",
+      "properties": {
+        "documentation_created": {"type": ["integer", "null"], "minimum": 0},
+        "documentation_updated": {"type": ["integer", "null"], "minimum": 0},
+        "training_sessions_given": {"type": ["integer", "null"], "minimum": 0},
+        "knowledge_gaps_identified": {"type": ["integer", "null"], "minimum": 0},
+        "knowledge_gaps_filled": {"type": ["integer", "null"], "minimum": 0}
+      },
+      "additionalProperties": false
+    },
+    "accuracy_metrics": {
+      "type": "object",
+      "description": "SME accuracy and reliability",
+      "properties": {
+        "correct_assessments": {"type": ["integer", "null"], "minimum": 0},
+        "incorrect_assessments": {"type": ["integer", "null"], "minimum": 0},
+        "accuracy_rate": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+        "uncertainty_acknowledged": {"type": ["integer", "null"], "minimum": 0},
+        "outside_expertise_admitted": {"type": ["integer", "null"], "minimum": 0}
+      },
+      "additionalProperties": false
+    }
+  },
+  "required": ["schema_version", "agent_code", "agent_type"]
+}

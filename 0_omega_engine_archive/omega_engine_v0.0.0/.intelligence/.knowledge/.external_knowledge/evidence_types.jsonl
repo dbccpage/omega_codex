@@ -1,0 +1,8 @@
+{"evidence_type_id": 1, "type_name": "Meta-analysis", "description": "Systematic review with quantitative synthesis", "reliability_weight": 0.95}
+{"evidence_type_id": 2, "type_name": "Randomized Controlled Trial", "description": "Experimental study with random assignment", "reliability_weight": 0.9}
+{"evidence_type_id": 3, "type_name": "Neuroimaging", "description": "Brain activity/structure measurements", "reliability_weight": 0.8}
+{"evidence_type_id": 4, "type_name": "Behavioral Experiment", "description": "Controlled behavioral measurement", "reliability_weight": 0.75}
+{"evidence_type_id": 5, "type_name": "Correlational Study", "description": "Association without manipulation", "reliability_weight": 0.6}
+{"evidence_type_id": 6, "type_name": "Case Study", "description": "Detailed individual analysis", "reliability_weight": 0.5}
+{"evidence_type_id": 7, "type_name": "Expert Opinion", "description": "Professional consensus", "reliability_weight": 0.4}
+{"evidence_type_id": 8, "type_name": "Anecdotal", "description": "Individual reports", "reliability_weight": 0.2}

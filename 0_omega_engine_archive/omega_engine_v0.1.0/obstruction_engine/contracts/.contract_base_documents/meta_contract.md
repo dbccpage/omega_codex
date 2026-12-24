@@ -1,0 +1,2 @@
+"# Meta Contract\n\n## Purpose\n\nA **MetaRule** is a **total, deterministic structural classifier** over typed operator-level artifacts that produces typed structural admissibility or composability judgments, or performs explicit carrier extension via a d
+<truncated 22880 bytes>

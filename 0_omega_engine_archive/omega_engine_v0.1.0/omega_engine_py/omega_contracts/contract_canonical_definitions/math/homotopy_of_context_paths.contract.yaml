@@ -1,0 +1,91 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:homotopy_of_context_paths:v0.1.0
+title: Homotopy of Context Paths Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: homotopy
+  symbol: 'H: p ~ q rel {x, y}'
+  ascii_symbol: homotopy_of_context_paths
+  notation: 'H: p ~ q rel {x, y}'
+  domain:
+  - 'source_path: Context path p: I -> X with p(0) = x, p(1) = y'
+  - 'target_path: Context path q: I -> X with q(0) = x, q(1) = y'
+  - 'left_endpoint: Fixed left endpoint x in context space X'
+  - 'right_endpoint: Fixed right endpoint y in context space X'
+  - 'homotopy_data: Continuous family H: I x I -> X of intermediate paths'
+  codomain:
+    description: 'A homotopy between two context paths consists of: (1) a source path p from context x to context y, (2) a target path q from x to y, (3) a continuous family of intermediate paths H_t for t in [0,1] connecting p to q with fixed endpoints, and (4) content-addressed hashes of all components for replay determinism.
+
+      '
+requirements:
+  required_structures:
+  - Source and target paths must share endpoints
+  - Homotopy boundary conditions H(0,-) = p, H(1,-) = q must hold
+  - Homotopy data must represent a valid continuous deformation
+  - Artifact hash must be correctly computed from all homotopy data
+laws:
+- 'The source path p and target path q must share the same left endpoint (p(0) = q(0)) and the same right endpoint (p(1) = q(1)).
+
+  '
+- 'The homotopy H must satisfy H(0, s) = p(s) and H(1, s) = q(s) for all s in [0,1], and H(t, 0) = x and H(t, 1) = y for all t in [0,1].
+
+  '
+- 'The homotopy H must be continuous as a map I x I -> X (or, in the discrete/combinatorial setting, must satisfy the appropriate combinatorial continuity conditions).
+
+  '
+- 'For any path p, the constant homotopy H(t, s) = p(s) is a valid homotopy from p to p (reflexivity of the homotopy relation).
+
+  '
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Path discretization must use canonical parameterization
+  - Homotopy data normalized to canonical representation
+relationships:
+- urn:math:contract:Path:v0.1.0 serves as Provides path structure for source and target context paths
+- urn:math:contract:Homotopy:v0.1.0 serves as Provides general homotopy framework
+- urn:math:contract:HomotopyClass:v0.1.0 serves as Provides equivalence classes of paths up to homotopy
+negative_tests:
+- Source and target paths have different endpoints
+- Homotopy data does not satisfy H(0,-) = p
+- Homotopy data is discontinuous
+- Vertical composition attempted with non-matching paths
+- Source path ID does not resolve to a valid artifact
+doctrine:
+  summary: 'A homotopy of context paths is a continuous deformation H: [0,1] x [0,1] -> X between two paths p, q: [0,1] -> X in a context space X, where H(0, -) = p, H(1, -) = q, and the endpoints are fixed: H(t, 0) = p(0) = q(0) and H(t, 1) = p(1) = q(1) for all t.  In homotopy type theory, this corresponds to a term of type p =_{x =_A y} q witnessing an identification between identifications.  In the Omega Engine, context paths represent traces of context evolution, and homotopies between them witness that two evaluation traces produce equivalent results under the relevant notion of equivalence.'
+  non_role:
+  - Single context paths are handled by the Path contract
+  - Higher homotopies (homotopies between homotopies) are deferred
+  - Does not implement full path space topology
+  - Does not classify paths up to homotopy (that is HomotopyClass)
+  - Does not manage the groupoid structure of the fundamental groupoid
+wip:
+- Should homotopy data be stored as a discrete grid or symbolic expression?
+- Higher homotopies (3-paths, etc.) may need their own contract or a parametric generalization
+- 'Relationship to the Homotopy contract: is this a specialization or an independent concept?'
+- Whiskering operations (left/right composition with a path) need specification
+- Connection to transport in homotopy type theory should be formalized
+- This contract specializes the general Homotopy concept to the context-path setting
+- Vertical composition is associative up to higher homotopy (which is not tracked here)
+- Reflexivity constructor provides the identity element for vertical composition
+- Inverse operation is strict at this level but only up-to-homotopy in the full theory

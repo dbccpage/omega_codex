@@ -1,0 +1,35 @@
+{
+  "original_file": "solve_79a068dc.prompt",
+  "composted_at": "2026-03-08T12:52:52.786325+00:00",
+  "run_id": "79a068dc-286c-4af5-beea-40e6f5152761",
+  "fingerprint": "328db86b3849e24c",
+  "failure_categories": [
+    "incorrect_verification",
+    "domain_error"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0.1,
+    "quality": 0.2,
+    "reason": "The submission fails as a 'proof' due to two critical flaws in rigor. First, the verification methodology is fundamentally unsound; it uses direct equality comparison (`assert_eq!`) for floating-point numbers, a practice that is notoriously brittle and only works for the hand-picked test cases. A rigorous proof would use an epsilon-based tolerance for comparison. Second, the implementation fails to respect the problem's physical domain. It accepts negative 'time_seconds' without defining, documenting, or handling this non-physical input, despite the problem specifying a 'duration'. For a problem of trivial mathematical complexity, the value lies entirely in the robustness and correctness of the implementation and its verification, both of which are deficient here.",
+    "failure_modes": [
+      "incorrect_verification",
+      "domain_error"
+    ],
+    "sync_reason": "insufficient_rigor",
+    "sync_flag": null
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Assertion",
+    "morphism_type": "MorphismType.Compute",
+    "entropy": 0.7128982879064801,
+    "coherence": 0.8720588235294118,
+    "decidability": 0.28710171209351987,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 0.6226872,
+    "entropy_bits": 1.23851052,
+    "l1_coherence": 2.66875102
+  }
+}

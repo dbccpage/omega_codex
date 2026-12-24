@@ -1,0 +1,2 @@
+"# 🌐 UROS Cognitive Biosphere: Reasoning as an Ecosystem\n\n## The Mind’s Maturation Cascade\nThe DAG flows **top to bottom**, mirroring the **ontogeny of understanding**:\n1. **Perception** → 2. **Decomposition** → 3. **Abstraction** → 4. **Syn
+<truncated 5266 bytes>

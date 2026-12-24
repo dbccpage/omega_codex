@@ -1,0 +1,81 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:infinity_category:v0.1.0
+title: Infinity Category Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: infinity_category
+  symbol: 'C : (∞,1)-Cat, or C_∞ for the ∞-category'
+  ascii_symbol: infinity_category
+  notation: 'C : (∞,1)-Cat, or C_∞ for the ∞-category'
+  domain:
+  - 'model_type: one of {quasicategory, segal_space, segal_category, simplicial_category, relative_category}'
+  - 'presentation_data: model-specific data structure'
+  codomain:
+    description: 'Model-dependent presentation of an (∞,1)-category. For quasicategory: a simplicial set with inner horn filling property. For Segal space: a bisimplicial set satisfying Segal conditions. For Segal category: a simplicially enriched category with homotopy-coherent composition.
+
+      '
+requirements:
+  required_structures:
+  - presentation_data must be well-formed for the chosen model_type
+  - 'For quasicategories: all inner horns must have fillers'
+  - 'For Segal spaces: Segal maps must be weak equivalences'
+  - 'For complete Segal spaces: completeness condition must hold'
+  - Artifact hash must be SHA-256 over model_type and presentation_data
+laws:
+- 'For quasicategories: every inner horn Λ^n_k → X (0 < k < n) admits a filler Δ^n → X'
+- 'For Segal spaces: Segal maps X_n → X_1 ×_{X_0} ... ×_{X_0} X_1 are weak equivalences'
+- 'For complete Segal spaces: the space of objects X_0 is equivalent to the core of the hom-space'
+- Composition is associative up to coherent higher homotopy
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Simplices and data serialized in canonical order
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:SimplicialSet:v1.0.0 serves as Provides simplicial set structure for quasicategory model
+- urn:math:contract:Category:v1.0.0 serves as Base category theory for relative category model
+negative_tests:
+- Invalid model_type not recognized
+- Presentation data doesn't match model type
+- Inner horn has no filler
+- Segal maps not weak equivalences
+- contract_version not equal to 0.1.0
+- Attempt to produce signed or certified artifact
+doctrine:
+  summary: An InfinityCategory (∞-category or (∞,1)-category) has objects, morphisms, 2-morphisms, and higher morphisms of all dimensions, where all k-morphisms for k ≥ 2 are invertible up to higher morphisms. The contract validates the ∞-categorical structure via a chosen model (quasicategory, Segal space, etc.).
+  non_role:
+  - Does not handle (∞,n)-categories with non-invertible cells beyond dimension 1
+  - Does not automatically convert between different model presentations
+  - Does not compute unique horn fillers when multiple exist
+  - Does not provide ∞-functor or ∞-natural transformation contracts (separate contracts)
+wip:
+- Equivalence of models is established via Quillen equivalences - not yet implemented
+- ∞-groupoids are spaces (homotopy hypothesis) - requires integration with homotopy type theory
+- (∞,n)-categories have non-invertible cells up to dimension n - separate contract needed
+- 'Computability: horn fillers may not be unique or computable - need canonical choice strategy'
+- Model conversion functors (e.g., quasicategory ↔ Segal space) not yet specified
+- Initial version supports basic validation for each model type
+- Composition computation may require non-deterministic filler choice - needs resolution
+- Completeness validator for Segal spaces requires homotopy equivalence checker
+- Performance optimizations needed for large simplicial sets
+- Consider caching horn fillers for repeated queries

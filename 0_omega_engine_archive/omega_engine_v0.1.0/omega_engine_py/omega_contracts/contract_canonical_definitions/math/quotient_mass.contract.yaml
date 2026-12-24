@@ -1,0 +1,32 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:quotient_mass:v1.0.0
+title: QuotientMass
+kind: math_contract
+status: active
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts:
+    - urn:omega:math:hashes:v1.0.0
+    - urn:omega:math:phi1:v1.0.0
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+doctrine:
+  summary: Quotient space mass metrics.
+  non_role: []
+rust_binding:
+  crate: omega_functional
+  module: quotient_mass
+  symbols:
+  - QuotientMass

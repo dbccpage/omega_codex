@@ -1,0 +1,79 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:diagram_defect:v0.1.0
+title: DiagramDefect Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: diagram-defect
+  symbol: d(p, q) = p - q
+  ascii_symbol: diagram_defect
+  notation: d(p, q) = p - q
+  domain:
+  - 'source_object: Object A (common source of parallel paths)'
+  - 'target_object: Object B (common target of parallel paths)'
+  - 'path_p: First composite path p : A -> B'
+  - 'path_q: Second composite path q : A -> B'
+  - 'defect_element: d = p - q (additive) or witnessing 2-cell'
+  codomain:
+    description: A defect element d measuring the failure of two parallel paths to agree
+requirements:
+  required_structures:
+  - Both paths p and q must share the same source and target objects
+  - Both path hashes must resolve to valid composite morphisms
+  - Defect element must equal p - q (or witnessing 2-cell)
+  - Artifact hash must be deterministic from source, target, paths, and defect
+laws:
+- The defect element d is well-defined from the two paths p and q
+- d = 0 if and only if p = q (the diagram commutes)
+- Both paths p and q must have the same source A and target B
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Defect computation is deterministic from path data
+  - Same paths must produce identical defect hash
+relationships:
+- urn:math:contract:Category:v1.0.0 serves as Ambient category containing the diagram
+- urn:math:contract:LinearMap:v1.0.0 serves as Morphisms composing the parallel paths (in additive case)
+negative_tests:
+- Paths with different source or target must be rejected
+- Path hashes that do not resolve to valid morphisms
+- Defect element not equal to p - q
+- Artifact claiming authority or admissibility must be rejected
+doctrine:
+  summary: 'DiagramDefect quantifies the failure of a diagram to commute. Given parallel composite paths p, q : A -> B in a diagram, the defect records the difference or obstruction element d measuring how far p is from q. In additive categories, d = p - q. In general categories, d is a witnessing morphism or 2-cell. The contract validates that the defect is correctly computed from the diagram data and that the defect vanishes if and only if the diagram commutes.'
+  non_role:
+  - Does not classify admissibility
+  - Does not emit policy decisions
+  - Does not emit certificates
+  - Does not terminalize
+  - Does not produce customer-facing claims
+  - Does not perform defect repair (see ExactRepairOperator)
+  - Does not classify defects as obstructions (see DiagramObstructionSpace)
+wip:
+- How to represent defects in non-additive categories (2-cells vs elements)
+- Relationship between DiagramDefect norm and obstruction class magnitude
+- Should defect support signed/oriented measurements
+- Connection to DiagramObstructionSpace for classifying defects
+- Currently targets additive categories where d = p - q is well-defined
+- Non-additive defects (2-cells) deferred to higher-categorical extension
+- Defect repair is handled by ExactRepairOperator, not this contract
+- May need to support defect decomposition into exact + obstruction components

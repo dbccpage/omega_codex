@@ -1,0 +1,22 @@
+{
+  "original_file": "qm_path_integral.py",
+  "composted_at": "2026-02-18T22:32:45.578684+00:00",
+  "verdict": {
+    "file_name": "qm_path_integral.py",
+    "file_path": "C:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\application\\engines\\hardened_lambdas\\qm_path_integral.py",
+    "survives": false,
+    "sbe_score": 0.88,
+    "code_comment_ratio": 2.84,
+    "duplication_ratio": 0.2667,
+    "morphism_count": 5,
+    "import_count": 2,
+    "code_lines": 122,
+    "total_lines": 208,
+    "domain": "physics",
+    "digest": "4294d4f3c64f0f32",
+    "reasons": [
+      "Code:Comment 2.8 < 3.0"
+    ],
+    "categorical_flags": []
+  }
+}

@@ -1,0 +1,60 @@
+// Paper 016: Observer Robustness and Intelligence Classes
+// Domain: Comparative Control Theory
+// Dependency: Paper 015
+//
+// Target contract:
+//   proof      → Lean4 theorem
+//   certify    → Rust runtime verifier
+//   evaluator  → scoped acceptance block (owns accept/reject)
+//   observe    → Python experiment only
+
+// ── Typed Functionals ───────────────────────────────────────────────
+functional ObserverInstability : DiagnosticMetric
+functional ObserverRobustness : DiagnosticMetric
+
+// ── Lawfulness Boundary ─────────────────────────────────────────────
+law ObserverConstraintBoundary where
+  proof non_arbitrary :
+    observer_relative_does_not_mean_arbitrary
+    and observer_classes_are_constrained_by_aggregation_monoid_gauge_and_evaluator_law
+
+// ////////////////////////////////////////////////////////////////////////////
+// S3 & S4 -- Sections 3 and 4: Instability and Robustness
+// ////////////////////////////////////////////////////////////////////////////
+functional ObserverInstability(Ctrl, O) : Real where
+  let descent_violation = max(0, Phi_O(S_next) - Phi_O(S_t))
+  let closure_violation = max(0, R_cl(S_next) - R_max)
+  ObserverInstability(Ctrl, O) = normalized_combination(descent_violation, closure_violation, oscillation, cost_inefficiency)
+  emits rust
+
+functional ObserverRobustness(Ctrl, O_class) : Real where
+  ObserverRobustness(Ctrl, O_class) = 1 / (1 + sup_over(O in O_class, ObserverInstability(Ctrl, O)))
+  emits rust
+
+// ////////////////////////////////////////////////////////////////////////////
+// S5 -- Section 5: Intelligence Classes
+// ////////////////////////////////////////////////////////////////////////////
+certify IntelligenceClass where
+  condition class_I_specific : exists O, ObserverInstability(Ctrl, O) <= epsilon
+  condition class_II_stable : forall O in O_class, ObserverInstability(Ctrl, O) <= epsilon
+  condition class_III_adaptive : sup_over(O, ObserverInstability(Ctrl, O)) <= epsilon with observer_dependent_routing
+  condition class_IV_invariant : forall O1 O2, same_accepted_descent_behavior_under_O1_and_O2
+  emits rust
+
+// ////////////////////////////////////////////////////////////////////////////
+// S6 -- Section 6: Separation Proposition
+// ////////////////////////////////////////////////////////////////////////////
+proposition ObserverSeparation where
+  assume non_equivalent_ordering :
+    observer_classes_O_l1_and_O_l2_have_non_equivalent_obstruction_orderings
+    
+  conclude stability_divergence :
+    there_exist_controllers_whose_stability_differs_across_the_two_observers
+
+  proof l1_vs_l2_behavior :
+    l1_concentrates_residual_on_minimal_support
+    and l2_distributes_mass_globally
+
+  proof fundamental_relativity :
+    intelligence_is_fundamentally_observer_relative
+    and unconditional_geometric_intelligence_cannot_exist_generically

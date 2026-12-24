@@ -1,0 +1,93 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:simplicial_horn_obstruction:v0.1.0
+title: Simplicial Horn Obstruction Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: obstruction_witness
+  symbol: 'Obs(Lambda^n_k -> X): horn Lambda^n_k has no filler in X'
+  ascii_symbol: simplicial_horn_obstruction
+  notation: 'Obs(Lambda^n_k -> X): horn Lambda^n_k has no filler in X'
+  domain:
+  - 'simplicial_set_id: artifact_reference'
+  - 'dimension: positive_integer_ge_2'
+  - 'horn_index: non_negative_integer_le_n'
+  - 'horn_faces: list_of_simplex_references'
+  - 'obstruction_witness: non_fillability_proof'
+  codomain:
+    description: 'A Simplicial Horn Obstruction consists of: - Simplicial set X: reference to the ambient simplicial set - Dimension n: the simplex dimension (n >= 2) - Horn index k: which face is missing (0 <= k <= n) - Horn data: the n face simplices d_i for i != k, each an (n-1)-simplex in X - Obstruction witness: proof that no n-simplex in X has the given faces
+
+      '
+requirements:
+  required_structures:
+  - The simplicial set X must resolve to a valid artifact
+  - Dimension n must be >= 2
+  - Horn index k must satisfy 0 <= k <= n
+  - All n horn faces must be valid (n-1)-simplices in X
+  - Horn faces must satisfy simplicial identities on shared sub-faces
+  - No n-simplex in X fills the horn
+  - StructureArtifact hash matches canonical serialization
+laws:
+- n >= 2 (horns are defined for dimension >= 2)
+- 0 <= k <= n
+- Exactly n faces are provided (all except the k-th)
+- 'The horn faces satisfy the simplicial identity: d_i o d_j = d_{j-1} o d_i for i < j (on shared sub-faces)'
+- No n-simplex in X has the given horn faces as its boundary minus face k
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Dimension and horn index serialized as little-endian u32
+  - Horn faces serialized as ordered list of 32-byte artifact hashes
+  - Obstruction witness serialized deterministically
+  - All validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:Category:v0.1.0 serves as Simplicial sets are functors from Delta^op to Set
+- urn:math:contract:BoundaryMap:v0.1.0 serves as Face maps d_i used to define horn data
+negative_tests:
+- Simplicial set artifact does not resolve
+- Dimension is 1 (horns require n >= 2)
+- Horn index k = n + 1 (exceeds dimension)
+- Provided n-1 faces instead of n
+- A horn face is not a valid simplex in X
+- Horn faces violate simplicial identities on shared sub-faces
+- A filler actually exists, so obstruction is invalid
+- Different serialization conventions produce different hashes
+doctrine:
+  summary: 'A Simplicial Horn Obstruction detects the failure of a horn inclusion Lambda^n_k -> Delta^n to admit a lift (filler) in a simplicial set X. Given an n-simplex boundary missing the k-th face (the horn Lambda^n_k), a horn filler is an n-simplex whose faces match the horn data. The obstruction records: the dimension n, the horn index k, the horn data (the n faces excluding the k-th), and the reason the filler does not exist. In Kan complexes all horns are fillable; in quasi-categories (infinity-categories) only inner horns (0 < k < n) are required to be fillable. The obstruction is the witness of non-fillability.'
+  non_role:
+  - Does not construct horn fillers (only detects their absence)
+  - Does not enumerate all possible fillers when they exist
+  - Does not compute homotopy groups from obstructions
+  - Does not handle cosimplicial or cubical analogs
+  - Does not classify the obstruction up to homotopy
+wip:
+- Should the obstruction carry a cohomological class for systematic classification?
+- How should anodyne extensions (compositions of horn inclusions) be tracked?
+- Should the contract support marked simplicial sets (complicial sets) with thin cells?
+- How should the obstruction interact with the Postnikov tower contract?
+- Should unique horn fillers (for inner horns in infinity-categories) be detected?
+- Non-fillability is verified by exhaustive search over n-simplices in X for finite simplicial sets
+- Inner horns (0 < k < n) are distinguished from outer horns (k = 0 or k = n) for quasi-category analysis
+- Face compatibility is checked via the simplicial identity d_i o d_j = d_{j-1} o d_i for i < j
+- Kan defect at dimension n is the set of all unfillable horns at that dimension
+- Quasi-category defect restricts to inner horns only
+- All operations are deterministic and content-addressed for replay

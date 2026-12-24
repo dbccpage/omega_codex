@@ -1,0 +1,2 @@
+"# Diagnostic Contract\n\n## Core Role\n`Diagnostic ⊂ AnalysisUnit`\n\nA Diagnostic is a specialized subtype of `AnalysisUnit` strictly responsible for health reporting. It exists to produce typed health reports about declared engine states or artifacts.
+<truncated 1837 bytes>

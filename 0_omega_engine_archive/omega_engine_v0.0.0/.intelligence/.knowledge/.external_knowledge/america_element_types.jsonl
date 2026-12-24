@@ -1,0 +1,11 @@
+{"element_type_id": 1, "type_name": "symbol", "description": "Physical or visual representation carrying sacred meaning"}
+{"element_type_id": 2, "type_name": "ritual", "description": "Formalized ceremonial action or practice"}
+{"element_type_id": 3, "type_name": "sacred_text", "description": "Foundational written document with canonical status"}
+{"element_type_id": 4, "type_name": "holy_day", "description": "Designated commemorative occasion"}
+{"element_type_id": 5, "type_name": "pilgrimage_site", "description": "Physical location imbued with sacred significance"}
+{"element_type_id": 6, "type_name": "creed", "description": "Core belief or guiding principle"}
+{"element_type_id": 7, "type_name": "prophet", "description": "Revered foundational figure or group"}
+{"element_type_id": 8, "type_name": "founding_document", "description": "Historical written text with foundational status"}
+{"element_type_id": 9, "type_name": "founding_event", "description": "Historical occurrence with sacred significance"}
+{"element_type_id": 10, "type_name": "founding_myth", "description": "Narrative structure encoding values and identity"}
+{"element_type_id": 11, "type_name": "revolutionary_rhetoric", "description": "Language patterns from founding period"}

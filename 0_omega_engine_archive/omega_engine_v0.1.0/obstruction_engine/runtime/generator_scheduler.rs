@@ -1,0 +1,2 @@
+"//! Generator Scheduling via Bandit Optimization.\n//!\n//! It treats each generator as a bandit arm and biases proposal mass toward\n//! generators with high effective Φ₁ variance. Under the ranking assumptions\n//! used in the formal efficiency theor
+<truncated 13455 bytes>

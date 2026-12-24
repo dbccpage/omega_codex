@@ -1,0 +1,22 @@
+# --- yaml
+# title: sprint_planning.manifest
+# file_name: sprint-planning.manifest.yaml
+# file_location: ~/anomalon/anomalon_kernel/.skills/manifests/sprint-planning.manifest.yaml
+# status: Goo
+# invariance_level: Tier 0
+# logic_system: Subobject Classifier (Omega)
+# substrate: YAML
+# ---
+
+name: sprint-planning
+version: 1.0.0
+description: Plan a new sprint
+council: GOV
+engine: governance_engine
+inputs:
+  - name: sprint_id
+    type: string
+    description: Sprint ID
+    required: true
+outputs: []
+command: "python -m skills.sprint_planning"

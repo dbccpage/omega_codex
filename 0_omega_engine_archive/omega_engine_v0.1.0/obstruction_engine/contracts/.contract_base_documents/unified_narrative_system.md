@@ -1,0 +1,2 @@
+"# The Unified Narrative System (UNS)\n\n## Purpose\n\nThe Unified Narrative System is a **deterministic, read-only projection layer** that renders TraceArtifacts and derived analysis outputs into structured, human-readable narratives, without introducing 
+<truncated 11981 bytes>

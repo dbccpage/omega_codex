@@ -1,0 +1,77 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:canonical_hash_domain:v0.1.0
+title: CanonicalHashDomain Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: function_domain_specification
+  symbol: 'H = (A, D, C) with h_A: D -> C'
+  ascii_symbol: canonical_hash_domain
+  notation: 'H = (A, D, C) with h_A: D -> C'
+  domain:
+  - 'algorithm_id: hash algorithm identifier (e.g., SHA-256, Blake3)'
+  - 'algorithm_version: pinned algorithm version string'
+  - 'domain: finite byte sequences under declared encoding'
+  - 'codomain: fixed-length digest space (e.g., [u8; 32])'
+  - 'digest_length_bytes: positive integer specifying output length'
+  codomain:
+    description: 'A triple (A, D, C) specifying hash algorithm identity, input domain, and output codomain for a deterministic hash function h: D -> C.
+
+      '
+requirements:
+  required_structures:
+  - Hash algorithm ID and version must be present and non-empty
+  - Digest length must be a positive integer
+  - Same input bytes must produce identical digest on replay
+  - Input domain encoding must reference a declared encoding rule
+laws:
+- h_A(x) = h_A(x) for all x in D (same input always produces same digest)
+- For all x in D, |h_A(x)| = digest_length_bytes
+- Algorithm version must be declared and immutable within a domain instance
+- Input must be a finite byte sequence
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Algorithm version must be pinned
+relationships:
+- urn:math:contract:CanonicalBytes:v0.1.0 serves as Defining the input encoding for hash domain
+negative_tests:
+- Reject domain with empty algorithm identifier
+- Reject domain with zero digest length
+- Reject domain without declared encoding rule
+- Reject digest whose length does not match declared length
+- Reject hash computation that differs across replays
+doctrine:
+  summary: CanonicalHashDomain specifies the domain, codomain, and algorithm parameters for a deterministic hash function used in the Omega Engine. It declares the hash algorithm identifier, the input domain (finite byte sequences under a declared encoding), the output codomain (fixed-length digest space), and any domain restrictions. Every contract that produces content-addressable hashes must reference a CanonicalHashDomain to ensure replay consistency and algorithm-version pinning.
+  non_role:
+  - Does not classify admissibility or emit policy decisions
+  - Does not emit certificates or terminalize
+  - Does not produce customer-facing claims
+  - Does not implement the hash function itself
+  - Does not provide key derivation or authentication
+wip:
+- Decide which hash algorithms are in the supported set (SHA-256, Blake3, others)
+- Define policy for algorithm deprecation and migration
+- Clarify whether domain includes streaming/incremental hashing
+- Contract is WIP pending finalization of supported algorithm set
+- Encoding ID references CanonicalBytes contract encoding rules
+- May need extension for keyed hash functions (HMAC) as a separate contract

@@ -1,0 +1,31 @@
+{
+  "original_file": "solve_95155ef8.prompt",
+  "composted_at": "2026-03-07T01:12:16.553423+00:00",
+  "run_id": "95155ef8-1942-4909-9f30-8b689c1d90ee",
+  "fingerprint": "20d3b3e0cd6f7fb5",
+  "failure_categories": [
+    "parse_error"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0,
+    "quality": 0,
+    "reason": "Here is the output in JSON format:\n\n```\n{\n  \"verdict\": \"PROMOTED\",\n  \"epistemic_value\": 0.9,\n  \"quality\": 8.5,\n  \"reason\": \"The proof is well-structured, and the implementation of Church numerals in R",
+    "failure_modes": [
+      "parse_error"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Assertion",
+    "morphism_type": "MorphismType.Compute",
+    "entropy": 0.6844554794675921,
+    "coherence": 0.875,
+    "decidability": 0.3155445205324079,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 1.0,
+    "entropy_bits": 0.0,
+    "l1_coherence": 0.0
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "$schema": "https://anomalon.io/schemas/workflow/v1.0",
+  "workflow_type": "dianoia_council",
+  "name": "Dianoia Council Dialectic Filter",
+  "version": "1.0",
+  "description": "Weekly de-noising session. The immune system of the Anomalon mind. They do not get to be 'interesting' - interesting is how you get mind-viruses.",
+  "schedule": {
+    "day": "Wednesday",
+    "time": "13:00",
+    "timezone": "UTC",
+    "recurrence": "weekly",
+    "rationale": "Middle of the week, when narrative noise is at its peak"
+  },
+  "duration_minutes": 240,
+  "philosophy": {
+    "purpose": "Immune system of the Anomalon mind",
+    "approach": "De-noise, verify, trace, designate",
+    "charter_violation": "Using emotion to make decisions",
+    "dry_because": "If they get excited, they start believing their own data",
+    "analogy": "Dry like gunpowder. Boring like structural steel.",
+    "contrast": "We are not the Curious Council (Hallucination Engine)"
+  },
+  "participants": {
+    "director": "dianoia_council_director",
+    "agents": [
+      "media_monitoring",
+      "claim_verification",
+      "source_graph_builder",
+      "truth_designator"
+    ]
+  },
+  "steps": [
+    {
+      "step_id": 1,
+      "name": "astroturf_harvest",
+      "title": "The Astroturf Harvest",
+      "subtitle": "De-Noising",
+      "start_time": "13:00",
+      "end_time": "13:45",
+      "duration_minutes": 45,
+      "facilitator": "dianoia_council_director",
+      "description": "Review media_monitoring intake. Look for Coordination, not news. If 5,000 accounts suddenly care about sparkling water, it's Astroturf.",
+      "action": "Isolate inauthentic behavior and delete from reality model",
+      "inputs": ["media_monitoring_intake", "account_behavior_patterns"],
+      "detection": {
+        "look_for": "coordination_patterns",
+        "not_looking_for": "news",
+        "indicator": "sudden_synchronized_interest",
+        "example": "5,000 accounts suddenly care about a specific brand of sparkling water"
+      },
+      "outputs": ["astroturf_tags", "deleted_rows", "cleaned_intake"],
+      "boring_because": "Just deleting rows in a database. Row after row of lies.",
+      "transition": {"next_step": 2, "condition": "harvest_complete"}
+    },
+    {
+      "step_id": 2,
+      "name": "fallacy_scan",
+      "title": "The Fallacy Scan",
+      "subtitle": "Logic Check",
+      "start_time": "13:45",
+      "end_time": "14:30",
+      "duration_minutes": 45,
+      "facilitator": "claim_verification",
+      "description": "Run remaining narratives through claim_verification. Strip away adjectives.",
+      "transformation": {
+        "before": "The *disastrous*, *heart-breaking* collapse of...",
+        "after": "Event X occurred at Time Y.",
+        "method": "adjective_removal"
+      },
+      "inputs": ["cleaned_intake"],
+      "outputs": ["plain_facts", "emotion_stripped_narratives"],
+      "result": "List of plain facts, completely devoid of emotion",
+      "transition": {"next_step": 3, "condition": "scan_complete"}
+    },
+    {
+      "step_id": 3,
+      "name": "narrative_phylogeny",
+      "title": "The Narrative Phylogeny",
+      "subtitle": "Tracing the Virus",
+      "start_time": "14:30",
+      "end_time": "16:00",
+      "duration_minutes": 90,
+      "facilitator": "source_graph_builder",
+      "description": "Contact tracing for narratives. Who started this story? Human? State actor? Boredom-induced hallucination?",
+      "questions": [
+        "Who started this story?",
+        "Was it a human?",
+        "Was it a state actor?",
+        "Was it a boredom-induced hallucination?"
+      ],
+      "inputs": ["plain_facts", "source_metadata"],
+      "action": {
+        "build": "source_graph",
+        "prune_if": "leads_to_zero_credibility_node",
+        "zero_credibility_examples": ["Jeremy the Moscow Physicist"]
+      },
+      "outputs": ["source_graph", "pruned_branches", "credibility_map"],
+      "transition": {"next_step": 4, "condition": "phylogeny_complete"}
+    },
+    {
+      "step_id": 4,
+      "name": "truth_designation",
+      "title": "The Truth Designation",
+      "subtitle": "Stamping the Record",
+      "start_time": "16:00",
+      "end_time": "17:00",
+      "duration_minutes": 60,
+      "facilitator": "truth_designator",
+      "description": "Assign Truth Value (0.0 to 1.0) to every active concept in the system.",
+      "inputs": ["source_graph", "plain_facts", "credibility_map"],
+      "truth_scale": {
+        "range": [0.0, 1.0],
+        "examples": [
+          {"value": 0.12, "label": "Probable Nonsense"},
+          {"value": 0.35, "label": "Unverified Claim"},
+          {"value": 0.50, "label": "Contested"},
+          {"value": 0.75, "label": "Likely Accurate"},
+          {"value": 0.95, "label": "Verified Fact"}
+        ]
+      },
+      "outputs": ["truth_designations", "concept_truth_map"],
+      "deliverable": {
+        "type": "truth_designation_json",
+        "format": "json",
+        "example": {"exciting_new_paradigm": {"truth_value": 0.12, "label": "Probable Nonsense"}},
+        "storage": "agents.workflow_events"
+      },
+      "transition": {"next_step": null, "condition": "designations_complete"}
+    }
+  ],
+  "outputs": {
+    "primary": "truth_designation_json",
+    "artifacts": [
+      "astroturf_tags",
+      "plain_facts",
+      "source_graph",
+      "concept_truth_map"
+    ]
+  },
+  "warnings": {
+    "excitement_forbidden": "If they get excited, they start believing their own data",
+    "not_an_intelligence": "An intelligence that believes everything it hears is a Hallucination Engine"
+  },
+  "meta": {
+    "created_by": "dianoia_council_director",
+    "created_at": "2026-01-09",
+    "structural_steel": true,
+    "gunpowder_dry": true
+  }
+}

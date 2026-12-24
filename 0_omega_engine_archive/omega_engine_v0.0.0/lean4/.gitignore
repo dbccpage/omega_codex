@@ -1,0 +1,10 @@
+# Lean 4 build artifacts
+.lake/
+lake-packages/
+build/
+*.olean
+*.ilean
+*.trace
+
+# Lake lock file (regenerated)
+lake-manifest.json

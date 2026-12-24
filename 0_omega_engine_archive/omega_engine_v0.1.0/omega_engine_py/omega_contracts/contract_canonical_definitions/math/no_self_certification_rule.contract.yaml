@@ -1,0 +1,82 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:no_self_certification_rule:v0.1.0
+title: No Self-Certification Rule Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: relation_constraint
+  symbol: 'forall a in A, forall phi in Phi: orig(phi) = a => (a, phi) not in C'
+  ascii_symbol: no_self_certification_rule
+  notation: 'forall a in A, forall phi in Phi: orig(phi) = a => (a, phi) not in C'
+  domain:
+  - 'agent_set: Set A of agents'
+  - 'claim_set: Set Phi of claims'
+  - 'origination_map: Function orig: Phi -> A assigning each claim to its originator'
+  - 'certification_relation: Relation C subset A x Phi subject to diagonal exclusion'
+  codomain:
+    description: 'A constraint on a certification system (A, Phi, orig, C) that excludes the diagonal of the derived agent-to-agent certification relation.  The carrier consists of the agent set A, the claim set Phi, the origination function orig, and the constrained certification relation C satisfying the irreflexivity axiom.
+
+      '
+requirements:
+  required_structures:
+  - 'No agent certifies its own claims: C(a, phi) = false when orig(phi) = a'
+  - Every claim has a well-defined originator
+  - Artifact hash must be correctly computed from rule structure data
+laws:
+- 'For all agents a and all claims phi, if orig(phi) = a then C(a, phi) = false.  No agent may certify its own claims.
+
+  '
+- 'The origination function orig: Phi -> A must be total and well-defined.  Every claim has exactly one originator.
+
+  '
+- 'The certification relation C must be a subset of A x Phi. Certification attempts outside this domain are undefined.
+
+  '
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Agent and claim identifiers normalized to canonical form
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:EquivalenceRelation:v0.1.0 serves as Provides relation-theoretic vocabulary for irreflexivity
+negative_tests:
+- Agent attempts to certify its own claim
+- Origination map is undefined for some claim
+- Certification relation contains a self-certification pair
+- Agent set hash does not resolve to valid artifact
+doctrine:
+  summary: 'The No Self-Certification Rule is a structural axiom on certification systems that forbids any agent from certifying claims it originated. Formally, given a set of agents A, a set of claims Phi, an origination function orig: Phi -> A, and a certification relation C: A x Phi -> Bool, the rule asserts: for all a in A, for all phi in Phi, if orig(phi) = a then C(a, phi) = false.  This is the diagonal exclusion axiom for certification, analogous to irreflexivity in order theory.'
+  non_role:
+  - Does not enforce the rule -- enforcement is a policy concern
+  - Does not define the certification relation itself
+  - Does not handle delegation or transitive certification
+  - Does not manage key material or identity
+  - Does not classify admissibility of claims
+wip:
+- Should transitive self-certification (a certifies b certifies a's claim) be covered?
+- Relationship to well-foundedness of the full certification DAG
+- Whether delegation chains need separate axiomatization
+- Integration with the authority tower contracts (GTLA, CODA-FDA)
+- This contract defines the structure of the rule, not its enforcement
+- Enforcement policy is handled by the safety controller layer
+- The rule is a necessary but not sufficient condition for acyclic certification
+- Consider extending to k-self-certification (no cycles of length <= k)

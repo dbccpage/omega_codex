@@ -1,0 +1,50 @@
+# --- yaml
+# title: omega_core_cargo
+# file_name: Cargo.toml
+# file_location: ~/anomalon/anomalon_kernel/omega_core/Cargo.toml
+# status: Goo
+# invariance_level: Tier 0
+# logic_system: Subobject Classifier (Ω)
+# substrate: TOML
+# ---
+
+[package]
+name = "omega_core"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "1.0"
+futures = "0.3"
+tokio = { version = "1.0", features = ["full"] }
+tracing = "0.1"
+erased-serde = "0.3"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+serde_yaml = "0.9"
+pyo3 = { version = "0.25", features = ["extension-module"] }
+rand = "0.10.0"
+regex = "1.10.0"
+num-complex = { version = "0.4.6", features = ["serde"] }
+rayon = "1.10"
+wide = "0.7"
+nalgebra = "0.33"
+
+[dev-dependencies]
+proptest = "1.10.0"
+
+[lib]
+name = "anomalon_core"
+crate-type = ["cdylib", "rlib"]
+
+[[bin]]
+name = "governance_checker"
+path = "src/governance_checker/main.rs"
+
+[[bin]]
+name = "run_reactor"
+path = "src/bin/run_reactor.rs"
+
+[[bin]]
+name = "run_conformal"
+path = "src/bin/run_conformal.rs"

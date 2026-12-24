@@ -1,0 +1,5 @@
+{"category_type_id": 1, "category_type_code": "security", "category_type_name": "Security", "description": "Security threats and malicious infrastructure"}
+{"category_type_id": 2, "category_type_code": "content", "category_type_name": "Content", "description": "Problematic content categories"}
+{"category_type_id": 3, "category_type_code": "privacy", "category_type_name": "Privacy", "description": "Privacy-violating infrastructure"}
+{"category_type_id": 4, "category_type_code": "infrastructure", "category_type_name": "Infrastructure", "description": "Technical infrastructure concerns"}
+{"category_type_id": 5, "category_type_code": "commercial", "category_type_name": "Commercial", "description": "Commercial exploitation vectors"}

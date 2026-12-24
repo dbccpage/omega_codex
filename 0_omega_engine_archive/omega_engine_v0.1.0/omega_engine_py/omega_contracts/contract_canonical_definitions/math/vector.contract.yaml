@@ -1,0 +1,82 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:vector:v0.1.0
+title: Vector Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: vector
+  symbol: v ∈ V (as column vector K → V)
+  ascii_symbol: vector
+  notation: v ∈ V (as column vector K → V)
+  domain:
+  - 'domain: field_K_as_1D_space'
+  - 'codomain: vector_space_V'
+  - 'components: array_of_field_elements'
+  codomain:
+    description: Element of finite-dimensional vector space V over field K
+requirements:
+  required_structures:
+  - Domain dimension must be 1
+  - Component array length must equal codomain dimension
+  - All components must be valid elements of field K
+  - Domain and codomain basis hashes must be consistent
+  - Domain and codomain must be over same field K
+laws:
+- Domain dimension is 1 (K as 1D space)
+- Number of components equals codomain dimension
+- All components are valid elements of field K
+- Domain and codomain bases are consistent with field K
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Components serialized in order per field_spec
+  - Validator and computation functions are content-addressed
+relationships:
+- urn:math:contract:Field:v0.1.0 serves as defines_base_field_K
+- urn:math:contract:VectorSpace:v0.1.0 serves as defines_codomain_space_V
+negative_tests:
+- codomain_dimension=3 but components.len()=4 must be rejected
+- Component not valid in field K must be rejected
+- Supplied codomain_basis_hash != computed hash must be rejected
+- domain_basis_hash != hash([1K]) must be rejected
+- Adding vectors with different codomain_basis_hash must be rejected
+- Scalar from different field must be rejected
+- Dot product with different codomain_basis_hash must be rejected
+doctrine:
+  summary: A Vector is a representation of an element of a finite-dimensional vector space V over a field K, with respect to a chosen ordered basis of V. By convention, a vector is interpreted as a column vector, i.e. as the matrix of a linear map from the one-dimensional space K (with canonical basis {1}) to V. The contract governs the formation, identification, and elementary validation of such a vector. It does not confer authority or assess admissibility.
+  non_role:
+  - Geometric properties (norm, orthogonality) are separate FactEnvelopes
+  - Row vectors (maps from V to K) require separate contract or orientation flag
+  - Infinite-dimensional vector spaces (deferred)
+  - Floating-point fields (excluded until rounding contract defined)
+  - Sparse or compressed representations (always dense storage)
+wip:
+- How to standardize domain basis element '1K' encoding?
+- Should row vectors be separate contract or add orientation flag?
+- How to support infinite-dimensional vector spaces?
+- What FactEnvelope types for vector properties (zero, unit, etc.)?
+- Currently only column vectors (K → V) supported
+- Row vectors (V → K) require separate contract or explicit flag
+- Finite dimension only (infinite-dimensional deferred)
+- Floating-point fields excluded until rounding contract defined
+- Dense storage only (no sparse or compressed representations)
+- 'Canonical ''1K'' encoding: UTF-8 ''1_K'' canonicalized via NFKC and hashed'

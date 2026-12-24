@@ -1,0 +1,72 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:declared_map:v0.1.0
+title: DeclaredMap Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: declared_map
+  symbol: 'f: A -> B (declared, uncertified)'
+  ascii_symbol: declared_map
+  notation: 'f: A -> B (declared, uncertified)'
+  domain:
+  - 'domain: A, the domain object'
+  - 'codomain: B, the codomain object'
+  - 'action_spec: The specification of f''s action on elements of A'
+  - 'action_format: One of: formula, lookup_table, algorithm_ref'
+  codomain:
+    description: A triple (domain, codomain, action specification)
+requirements:
+  required_structures:
+  - Domain A must resolve to a valid mathematical object
+  - Codomain B must resolve to a valid mathematical object
+  - Action specification must be syntactically well-formed
+  - Artifact hash must be SHA-256 over domain, codomain, and action hashes
+laws:
+- Domain A is a well-defined mathematical object
+- Codomain B is a well-defined mathematical object
+- The action specification is syntactically well-formed
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - All validators content-addressed
+  - Given same inputs, must produce identical artifact hash
+negative_tests:
+- Domain that does not resolve must be rejected
+- Codomain that does not resolve must be rejected
+- Syntactically malformed action specification must be rejected
+- Artifact claiming verified properties must be rejected
+- Artifact claiming authority must be rejected
+doctrine:
+  summary: 'A DeclaredMap is a map f: A -> B that has been declared with explicit domain A, codomain B, and a specification of its action (either as a formula, lookup table, or algorithm reference). The map is declared but not yet certified: its properties (well-definedness, injectivity, surjectivity, continuity, etc.) are claims that must be separately validated. A DeclaredMap is the initial stage in the map certification pipeline, before promotion to a verified morphism.'
+  non_role:
+  - Does not verify well-definedness of the map
+  - Does not verify injectivity, surjectivity, or bijectivity
+  - Does not verify structure-preservation (e.g., homomorphism property)
+  - Does not classify admissibility
+  - Does not emit policy decisions
+wip:
+- How to handle maps with implicit domain/codomain (e.g., inclusion maps)
+- Promotion pathway from DeclaredMap to verified morphism
+- Whether action_format should be an enum or free-form string
+- Currently in WIP status - full implementation pending
+- Map certification pipeline design in progress
+- Integration with category morphism system needs design

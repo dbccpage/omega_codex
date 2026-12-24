@@ -1,0 +1,82 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:representation_transport:v0.1.0
+title: Representation Transport Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: representation_transport
+  symbol: T_{phi}(rho) = sigma, with loss ledger L
+  ascii_symbol: representation_transport
+  notation: T_{phi}(rho) = sigma, with loss ledger L
+  domain:
+  - 'source_representation: rho: G -> GL(V)'
+  - 'transport_morphism: phi: H -> G (restriction) or phi: G -> H (induction)'
+  - 'target_representation: sigma: H -> GL(W)'
+  - 'transport_direction: restriction | induction | coinduction'
+  - 'loss_ledger: L = {dim_change, character_change, irreducibility_preserved}'
+  codomain:
+    description: 'A tuple T = (rho, phi, sigma, L) where rho is the source representation, phi is the transport morphism, sigma is the target representation, and L is the loss ledger.
+
+      '
+requirements:
+  required_structures:
+  - Source representation must be a valid homomorphism with content-addressed hash
+  - Transport morphism phi must be a valid group homomorphism
+  - Target representation must be correctly derived via the transport functor
+  - Loss ledger must accurately reflect all invariant changes
+  - Transport direction must be consistent with morphism domain/codomain
+laws:
+- Source representation rho is a valid homomorphism
+- Transport morphism phi is a valid group homomorphism
+- Target sigma is correctly derived from rho via phi
+- Loss ledger L accurately records all invariant changes
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Transport computation is deterministic
+  - Loss ledger computation is deterministic
+  - All representations use canonical serialization
+relationships:
+- urn:math:contract:RepresentationRegime:v0.1.0 serves as defines_source_and_target_regime_contexts
+- urn:math:contract:RepresentationMutationWitness:v0.1.0 serves as witnesses_structural_changes_during_transport
+negative_tests:
+- Source representation that is not a valid homomorphism must be rejected
+- Transport morphism that is not a valid homomorphism must be rejected
+- Target not correctly derived from source via morphism must be rejected
+- Loss ledger not matching computed losses must be rejected
+- Transport artifact claiming authority must be rejected
+- Transport artifact claiming admissibility must be rejected
+doctrine:
+  summary: 'A RepresentationTransport T_{phi}: Rep(G) -> Rep(H) transports a representation rho: G -> GL(V) along a group homomorphism phi: H -> G (pullback/restriction) or phi: G -> H (pushforward/induction), producing a new representation in the target context. The transport records the source representation, the morphism, the target representation, and a loss ledger quantifying any information lost or gained during transport. This is a purely mathematical functor-level operation with no authority.'
+  non_role:
+  - Deciding which transport direction to use
+  - Policy on transport admissibility
+  - Authority over transport correctness beyond mathematical verification
+  - Customer-facing claims about transport quality
+wip:
+- Should transport compose functorially (Res^G_K = Res^H_K . Res^G_H)?
+- How to handle transport along non-injective morphisms?
+- Should coinduction be fully specified or deferred?
+- Currently supports restriction, induction, and coinduction directions
+- Functorial composition of transports deferred
+- Frobenius reciprocity checking is advisory, not enforced
+- Infinite-index induction deferred to future version

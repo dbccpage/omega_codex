@@ -1,0 +1,6 @@
+{
+  "proofs": {
+    "MONKEY_LOCAL_ONLY": "fail",
+    "MONKEY_PATCH_COUNT": "fail"
+  }
+}

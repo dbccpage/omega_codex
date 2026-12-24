@@ -1,0 +1,62 @@
+# ═══════════════════════════════════════════════════════════════════
+# construct.yaml — Universal Constructions
+# ═══════════════════════════════════════════════════════════════════
+# Part of: ascent/.codex/ hierarchy
+# Parent: ascent.yaml
+# Use: When you need to understand how structures are built from diagrams.
+
+purpose: >
+  The construct layer builds structures from diagrams using universal
+  properties. Contains the two dual engines that complete the
+  bicartesian category machinery.
+
+# ═══ SHARED TRAIT ═══
+universal_construction_trait:
+  name: UniversalConstruction
+  defined_in: colimits.rs
+  methods:
+    - "fn compute(diagram) → Result<UniversalObject>"
+    - "fn verify_universal_property(candidate) → bool"
+  note: "Both colimits and limits implement this trait."
+
+# ═══ FILES ═══
+files:
+
+  - file: colimits.rs
+    purpose: "Build objects by gluing — pushouts, coproducts, coequalizers"
+    role: "COLIMIT engine — merges 3 former modules (representation, abstraction, fusion)"
+    struct: ColimitEngine
+    implements: UniversalConstruction
+    operations:
+      - pushout
+      - coproduct
+      - coequalizer
+      - initial_object
+    feeds: ["engine/runtime/ (orchestrator uses colimits to fuse representations)"]
+
+  - file: limits.rs
+    purpose: "Enforce constraints — pullbacks, products, equalizers"
+    role: "LIMIT engine — dual of ColimitEngine, enforces consistency"
+    struct: LimitEngine
+    implements: UniversalConstruction
+    operations:
+      - pullback
+      - product
+      - equalizer
+      - terminal_object
+    feeds: ["engine/runtime/ (verifier uses limits to enforce constraints)"]
+
+  - file: mod.rs
+    purpose: "Module wiring: pub mod colimits; pub mod limits;"
+
+# ═══ DUALITY ═══
+duality:
+  note: >
+    Colimits and limits are formally dual. Every colimit construction
+    has a corresponding limit construction obtained by reversing arrows.
+    Together they form the bicartesian structure of the Tower.
+  pairs:
+    - [coproduct, product]
+    - [pushout, pullback]
+    - [coequalizer, equalizer]
+    - [initial_object, terminal_object]

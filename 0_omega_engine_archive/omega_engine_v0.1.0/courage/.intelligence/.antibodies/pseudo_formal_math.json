@@ -1,0 +1,31 @@
+{
+  "category": "pseudo_formal_math",
+  "type": "suppress",
+  "compact": "pseudo_formal_math",
+  "verbose": "Do NOT substitute heuristic proxies for formal mathematical operators. If the prompt requires a Čech coboundary operator, construct the exact nerve complex, cochain groups (C^k(U,F)), and coboundary map (δ: C^k → C^{k+1}). If it requires SOT, identify the single cohomological obstruction class — not a list of 'bridge coherences'. Constants like 0.04, 0.02, 0.1 that appear without derivation from the data are FATAL. Every threshold must be derived from the spectrum, not hardcoded.",
+  "source": "human_expert_red_team",
+  "frequency": 3,
+  "severity": 5,
+  "poison_phrases": [
+    "coherence_threshold = 0.04",
+    "bridge_threshold = 0.02",
+    "geometry::ENTROPY * 0.1",
+    "magic number",
+    "heuristic norm",
+    "ad-hoc metric"
+  ],
+  "detection_signal": "constants appearing without derivation from the eigenvalue spectrum or data distribution",
+  "mutation_rule": {
+    "description": "Inject mandatory mathematical pipeline specification before output",
+    "trigger_threshold": 3,
+    "injection_location": "before_output_spec",
+    "injection_text": "### MATHEMATICAL PIPELINE REQUIREMENT (Auto-injected by Gödel Loop)\nThis prompt has triggered `pseudo_formal_math` failures in prior runs. The following pipeline is MANDATORY:\n\n**If this involves topology:**\n1. Define the point space X explicitly\n2. Derive an open cover U = {U_i} with threshold = mean(|ρ_ij|) + k*std — DERIVED from data\n3. Construct the nerve N(U): 0-simplices, 1-simplices, 2-simplices\n4. Implement coboundary δ: C^k → C^{k+1} exactly — NOT a heuristic distance\n5. Compute H¹ = ker(δ₁)/im(δ₀)\n6. Wire Lie generators as automorphisms of the nerve — not dead code\n\n**If this involves any operator:** implement the EXACT mathematical definition, not an approximation labeled with that operator's name.\n\nDO NOT use magic numbers. Every constant must be derived from the eigenvalue spectrum or coherence distribution.",
+    "poison_phrases": [
+      "use any threshold that is not derived",
+      "label any custom metric as",
+      "leave it disconnected from the logic",
+      "use magic numbers like"
+    ]
+  },
+  "created": "2026-03-15T10:22:01.000000+00:00"
+}

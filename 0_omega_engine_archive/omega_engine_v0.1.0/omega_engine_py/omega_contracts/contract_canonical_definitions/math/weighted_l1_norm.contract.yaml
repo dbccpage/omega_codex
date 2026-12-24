@@ -1,0 +1,98 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:weighted_l1_norm:v0.1.0
+title: WeightedL1Norm Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: norm
+  symbol: '||x||_{w,1} = sum_i w_i |x_i|'
+  ascii_symbol: weighted_l1_norm
+  notation: '||x||_{w,1} = sum_i w_i |x_i|'
+  domain:
+  - 'dimension: positive integer n'
+  - 'weight_vector_hash: SHA-256 hash of the canonical serialized weight vector'
+  - 'weight_count: n (must equal dimension)'
+  - 'basis_hash: SHA-256 hash of the ordered basis of V'
+  - 'field_id: field specification (real or complex)'
+  - 'domain_schema_hash: SHA-256 hash of the vector space schema'
+  - 'codomain_schema_hash: SHA-256 hash of R_>=0 schema'
+  codomain:
+    description: 'A norm functional defined by a weight vector on a finite-dimensional vector space with a fixed ordered basis.
+
+      '
+requirements:
+  required_structures:
+  - Dimension n must be a positive integer
+  - Weight vector must have exactly n entries matching dimension
+  - Every weight entry w_i must be strictly positive (w_i > 0)
+  - Weight vector hash must match recomputed SHA-256 of canonical serialization
+  - Basis hash must reference a valid ordered basis for V
+  - StructureArtifact hash is deterministic from inputs
+laws:
+- 'All weight entries w_i are strictly positive: w_i > 0 for all i'
+- '||x||_{w,1} = 0 if and only if x = 0 (follows from weight positivity)'
+- '||alpha * x||_{w,1} = |alpha| * ||x||_{w,1} for all scalars alpha'
+- '||x + y||_{w,1} <= ||x||_{w,1} + ||y||_{w,1}'
+- Weight vector dimension equals vector space dimension
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - No random numbers
+  - No wall-clock data
+  - No network calls
+  - Floating-point arithmetic uses IEEE 754 rounding rules
+  - Weight and component serialization is canonical
+  - Summation order is fixed (index 0 to n-1)
+relationships:
+- urn:math:contract:VectorSpace:v0.1.0 serves as Underlying vector space with ordered basis
+- urn:math:contract:Field:v0.1.0 serves as Scalar field (real or complex)
+- urn:math:contract:Norm:v0.1.0 serves as General norm axioms
+negative_tests:
+- Reject weighted L1 norm with dimension zero
+- Reject weight vector with wrong number of entries
+- Reject weight vector containing zero or negative entry
+- Reject weight vector containing NaN entry
+- Reject weight vector containing infinite entry
+- Reject weight vector whose hash does not match recomputed hash
+- Reject artifact claiming authority or admissibility
+- Reject norm computation when vector dimension differs from norm dimension
+doctrine:
+  summary: WeightedL1Norm defines the weighted L1 (Manhattan/taxicab) norm on a finite-dimensional vector space. Given a weight vector w with strictly positive entries, the weighted L1 norm of a vector x is ||x||_{w,1} = sum_{i=1}^{n} w_i * |x_i|. This is a genuine norm (positive definiteness, absolute homogeneity, triangle inequality) when all weights are strictly positive. The contract captures the weight vector, its positivity proof, the norm computation, and the verification of norm axioms. It is purely structural and confers no authority.
+  non_role:
+  - Does not classify admissibility
+  - Does not emit policy decisions
+  - Does not emit certificates
+  - Does not terminalize operations
+  - Does not produce customer-facing claims
+  - Does not define inner products (separate contract)
+  - Does not handle weighted Lp norms for p != 1 (separate contracts)
+  - Does not address infinite-dimensional spaces
+wip:
+- Define deterministic floating-point summation policy (Kahan vs naive)
+- Should the contract support symbolic weights (exact rationals)?
+- Extend to weighted Lp norms for general p >= 1?
+- Handle complex vector spaces with complex modulus vs real/imaginary split
+- IEEE 754 double precision assumed for weight and component storage
+- Summation order is fixed (index 0 to n-1) for determinism
+- May need epsilon-tolerance for floating-point norm comparison
+- Weight positivity check uses strict inequality (not w_i >= 0)
+- Consider interaction with dual norm (weighted L_infinity)

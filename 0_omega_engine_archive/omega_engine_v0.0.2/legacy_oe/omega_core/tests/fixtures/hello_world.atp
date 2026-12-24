@@ -1,0 +1,11 @@
+// Minimal AutoP program for the Autopoietic Gap MVP (Phase 019, Section 5)
+// This is the simplest possible .atp that demonstrates a complete
+// Goo -> Coal -> Diamond -> Sovereign cycle.
+
+manifold Point : Dim(0) where
+  section origin : Point
+  proof exists : forall p, dim(p) = 0
+
+morphism identity : Point -> Point where
+  identity(p) = p
+  proof total : forall p, exists q, identity(p) = q

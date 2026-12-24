@@ -1,0 +1,2 @@
+"//! Deterministic distributed candidate-evaluation and proof-validation coordinator.\n//!\n//! Two concerns live here (will be split in v0.2):\n//!   1. Distributed candidate-evaluation sharding\n//!   2. Distributed proof-payload validation quorum\n//!\n
+<truncated 16470 bytes>

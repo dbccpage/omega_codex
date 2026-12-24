@@ -1,0 +1,86 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:loss_ledger:v0.1.0
+title: LossLedger Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: ordered-record-sequence
+  symbol: L = [(i, s_i, t_i, l_i)]
+  ascii_symbol: loss_ledger
+  notation: L = [(i, s_i, t_i, l_i)]
+  domain:
+  - 'entries: ordered sequence of LossLedgerEntry'
+  - 'entry_count: non-negative integer'
+  - 'total_loss: non-negative real (aggregated from entries)'
+  - 'loss_norm: string identifier of the aggregation norm (e.g., sum, sup)'
+  - 'ledger_hash: SHA-256 hash of the entire ledger'
+  codomain:
+    description: 'An ordered sequence of loss entries. Each entry is a tuple (step_index, source_hash, target_hash, loss_value). The ledger itself has a deterministic hash computed from the ordered entries.
+
+      '
+requirements:
+  required_structures:
+  - Entries must be strictly ordered by step_index starting from 0
+  - Every entry loss_value must be >= 0
+  - total_loss must match aggregation of entries under loss_norm
+  - loss_norm must be a recognized aggregation norm
+  - Each entry source_hash and target_hash must be valid SHA-256
+  - ledger_hash must match canonical hash of the ordered entry sequence
+laws:
+- Entries are strictly ordered by step_index with no gaps
+- Each entry loss_value must be >= 0
+- total_loss must equal the aggregation of entry losses under loss_norm
+- ledger_hash is deterministically computed from the ordered entry sequence
+- No entry may be removed or reordered after construction
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - No random numbers
+  - No wall-clock data
+  - No network calls
+  - No thread scheduling dependencies
+  - Floating-point loss values use canonical representation
+negative_tests:
+- Reject ledger with entries not ordered by step_index
+- Reject ledger with negative loss_value in an entry
+- Reject ledger with unrecognized loss_norm
+- Reject ledger where total_loss does not match aggregation
+- Reject ledger with invalid source_hash or target_hash
+- Reject ledger that attempts to claim authority
+doctrine:
+  summary: A LossLedger is an ordered, content-addressed sequence of loss entries. Each entry records a step index, a source hash, a target hash, and a non-negative loss measure quantifying information discarded at that step. Loss ledgers are used in representation transport (CODA-MUR), loss-accounted colimits, and certified comparison to provide an auditable trail of where and how much information was lost during a mathematical construction. The ledger is append-only within a single construction and its hash is computed deterministically from its entries.
+  non_role:
+  - Does not classify admissibility
+  - Does not emit policy decisions
+  - Does not emit certificates
+  - Does not terminalize operations
+  - Does not produce customer-facing claims
+  - Does not define loss measures (uses provided non-negative reals)
+  - Does not itself perform transport (see TransportCertificate)
+wip:
+- Which norms should be supported (sum, sup, weighted sum, Lp)?
+- How to handle floating-point determinism for loss values?
+- Should loss entries carry a reason/category for the loss?
+- Ledger is append-only within a single construction (anti-laundering)
+- Used by LossAccountedColimit and CODA-MUR transport certificate
+- Zero-loss ledger certifies lossless construction
+- Consider adding loss categories (quotient loss, truncation loss, rounding loss)

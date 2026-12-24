@@ -1,0 +1,16 @@
+{
+  "original_file": "solve_f298914e.prompt",
+  "composted_at": "2026-03-26T21:37:28.141814+00:00",
+  "run_id": "f298914e-096d-4918-8ca0-fe90a916b19a",
+  "fingerprint": "884bc4dd21807b1d",
+  "failure_categories": [],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0,
+    "quality": 0,
+    "reason": "No begemot output generated",
+    "failure_modes": []
+  },
+  "perception": {},
+  "sbe": {}
+}

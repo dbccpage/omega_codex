@@ -1,0 +1,89 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:shadow_tower:v0.1.0
+title: Shadow Tower Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: projective_system
+  symbol: ({X_n}_{n >= 0}, {pi_{n,m}}_{m <= n}) with pi_{m,k} o pi_{n,m} = pi_{n,k}
+  ascii_symbol: shadow_tower
+  notation: ({X_n}_{n >= 0}, {pi_{n,m}}_{m <= n}) with pi_{m,k} o pi_{n,m} = pi_{n,k}
+  domain:
+  - 'height: natural_number_or_unbounded'
+  - 'level_objects: indexed_family_of_artifacts'
+  - 'projection_maps: indexed_family_of_morphisms'
+  codomain:
+    description: 'A Shadow Tower consists of: - Height N: the number of levels (finite truncation), or unbounded - Level objects: {X_0, X_1, ..., X_N} (or {X_n}_{n >= 0}) - Projection maps: {pi_{n,m} : X_n -> X_m} for all m <= n The system satisfies composition coherence and identity laws.
+
+      '
+requirements:
+  required_structures:
+  - Tower must have at least one level (X_0 must exist)
+  - Level indices must form a contiguous range {0, 1, ..., N}
+  - Each level object X_n must resolve to a valid artifact
+  - Each projection pi_{n,m} must resolve to a valid ShadowProjection artifact
+  - Composition law pi_{m,k} o pi_{n,m} = pi_{n,k} must hold for all valid triples
+  - StructureArtifact hash matches canonical serialization
+laws:
+- Each X_n is a valid artifact at its level
+- 'Each pi_{n,m}: X_n -> X_m is a well-defined morphism'
+- pi_{n,n} = id_{X_n} for all n
+- pi_{m,k} o pi_{n,m} = pi_{n,k} for all k <= m <= n
+- The tower has at least one level (X_0 exists)
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Level objects serialized as sorted (level, artifact_id) pairs
+  - Projections serialized as sorted ((source, target), artifact_id) triples
+  - All validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:ShadowIndex:v0.1.0 serves as Provides level indices for the tower
+- urn:math:contract:ShadowProjection:v0.1.0 serves as Provides the connecting morphisms pi_{n,m}
+- urn:math:contract:ShadowCompatibility:v0.1.0 serves as Verifies compatibility of shadow families in the tower
+negative_tests:
+- No level objects provided
+- Levels are {0, 2, 3} (missing level 1)
+- Level object artifact does not resolve
+- Projection for pair (2, 0) is missing
+- pi_{1,0} o pi_{2,1} != pi_{2,0} for some element
+- get_shadow requested for level beyond tower height
+- Different serialization conventions produce different hashes
+doctrine:
+  summary: 'A Shadow Tower is a projective (inverse) system consisting of a sequence of objects {X_n}_{n >= 0} and connecting morphisms pi_{n,m}: X_n -> X_m for all m <= n, satisfying the composition law pi_{m,k} o pi_{n,m} = pi_{n,k} and the identity law pi_{n,n} = id. The tower encodes a coherent family of finite-dimensional approximations from which an inverse limit can be constructed. In the obstruction calculus context, each X_n represents a finite shadow and the tower structure enables systematic refinement of solutions.'
+  non_role:
+  - Does not construct the inverse limit object (separate operation)
+  - Does not verify the Mittag-Leffler condition
+  - Does not handle pro-objects or ind-systems
+  - Does not encode topological completeness properties
+  - Does not classify tower morphisms between different towers
+wip:
+- Should the tower support lazy loading of levels and projections for tall towers?
+- How should tower morphisms (natural transformations between towers) be encoded?
+- Should the Mittag-Leffler condition be a FactEnvelope predicate on the tower?
+- How should towers with non-surjective projections be handled?
+- Should the contract support co-towers (direct systems) with the same structure?
+- Only finite towers (truncations) are directly encodable
+- Composition law is checked exhaustively for all triples; for tall towers this is O(N^3)
+- Consecutive-level projections suffice to generate all others by composition
+- Tower truncation preserves all coherence properties
+- Compatible family checking delegates to ShadowCompatibility contract
+- All operations are deterministic and content-addressed for replay

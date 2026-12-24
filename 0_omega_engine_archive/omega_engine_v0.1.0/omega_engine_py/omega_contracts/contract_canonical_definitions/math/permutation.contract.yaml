@@ -1,0 +1,73 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:permutation:v0.1.0
+title: Permutation Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: symmetric_group_element
+  symbol: σ ∈ S_n, σ = [σ(1), σ(2), ..., σ(n)]
+  ascii_symbol: permutation
+  notation: σ ∈ S_n, σ = [σ(1), σ(2), ..., σ(n)]
+  domain:
+  - 'set_id: Reference to underlying finite set'
+  - 'permutation_list: Ordered list of element identifiers'
+  codomain:
+    description: 'Bijection σ: {1,...,n} → {1,...,n} represented as an ordered list [σ(1), σ(2), ..., σ(n)].
+
+      '
+requirements:
+  required_structures:
+  - The permutation defines a one-to-one and onto mapping
+  - No element appears more than once in permutation_list
+  - All elements from the original set are present
+  - The inverse permutation σ⁻¹ is uniquely determined
+laws:
+- Each element of the original set appears exactly once in permutation_list
+- All elements of the original set are present in permutation_list
+- Composition σ ∘ τ is uniquely determined by input permutations
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Set element order must be canonical
+relationships:
+- urn:math:contract:FiniteSet:v1.0.0 serves as Defines the underlying set being permuted
+negative_tests:
+- Permutation list with duplicate elements must be rejected
+- Permutation list missing original set elements must be rejected
+- Permutation list with elements not in original set must be rejected
+- Composition of permutations on different sets must fail
+- Applying permutation to out-of-bounds index must fail
+doctrine:
+  summary: Represents a permutation of a finite set as a bijective mapping onto itself. Used to define reorderings for basis vectors, matrix rows/columns, tensor indices, and other finite mathematical structures. The permutation is represented as an ordered list of element identifiers, defining the new arrangement.
+  non_role:
+  - Infinite or unbounded permutations
+  - Partial permutations (injective but not surjective)
+  - Symbolic or lazy permutation evaluation without concrete element lists
+wip:
+- Efficient representation for large permutations (n > 10000)
+- Integration with tensor and matrix contracts for index reordering
+- Cycle decomposition representation as alternative to list representation
+- Support for permutation groups and subgroup operations
+- Current implementation uses explicit list representation
+- May need sparse representation for permutations close to identity
+- Sign computation via inversion count may be inefficient for large n
+- Consider caching inverse permutation for repeated access

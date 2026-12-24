@@ -1,0 +1,82 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:algebraic_k_theory:v0.1.0
+title: Algebraic K-Theory Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: graded_abelian_group_sequence
+  symbol: K_*(R) = {K_0(R), K_1(R), K_2(R), ...} or K(X) for schemes
+  ascii_symbol: algebraic_k_theory
+  notation: K_*(R) = {K_0(R), K_1(R), K_2(R), ...} or K(X) for schemes
+  domain:
+  - 'base: ring R or scheme X'
+  - 'degree: non-negative integer n'
+  - 'construction: plus-construction, Q-construction, Waldhausen, or ∞-categorical'
+  - 'k_groups: sequence of abelian groups K_n for each degree'
+  codomain:
+    description: Sequence of abelian groups K_n(R) for n ≥ 0 associated to a ring or scheme
+requirements:
+  required_structures:
+  - The base ring R or scheme X must be well-defined
+  - The K-theory construction method must be valid (plus, Q, Waldhausen, or ∞-categorical)
+  - K_n(R) must be correctly computed for the specified degree n
+  - K-group computation must be deterministic and reproducible
+laws:
+- K_0(R) is the Grothendieck group of finitely generated projective R-modules
+- K_1(R) ≅ GL(R)/E(R), the abelianization of the stable general linear group
+- 'For closed subscheme Z ⊆ X with open complement U: K(Z) → K(X) → K(U)'
+- For abelian categories with devissage conditions, K-theory reduces to simple objects
+- For exact categories, localization sequences are exact
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Base object canonically represented
+  - Computation functions are content-addressed
+relationships:
+- urn:math:contract:Ring:v1.0.0 serves as Base ring R for K-theory computation
+- urn:math:contract:Scheme:v1.0.0 serves as Scheme X for geometric K-theory
+- urn:math:contract:AbelianGroup:v1.0.0 serves as K-groups are abelian groups
+- urn:math:contract:Category:v1.0.0 serves as K-theory can be defined for categories (Perf(X), etc.)
+negative_tests:
+- Invalid ring or scheme must be rejected
+- Unrecognized construction type must be rejected
+- K-group computation failure must be rejected
+doctrine:
+  summary: Algebraic K-theory K_*(R) or K(X) is a sequence of abelian groups encoding information about projective modules, vector bundles, and the arithmetic of rings and schemes. It is fundamental to algebraic geometry, number theory, and topology.
+  non_role:
+  - K-theory of arbitrary ∞-categories (WIP)
+  - Trace methods (topological cyclic homology TC, THH) (WIP)
+  - K-theory of derived schemes (WIP)
+  - Non-commutative K-theory for arbitrary rings
+  - Equivariant K-theory
+wip:
+- 'K-theory of ∞-categories: How to represent and compute?'
+- 'Trace methods: How to integrate TC (topological cyclic homology) and THH?'
+- 'K-theory of derived schemes: Construction and computation?'
+- Efficient algorithms for higher K-groups (n ≥ 3)?
+- Standardized FactEnvelope types for K-theory properties?
+- Currently supports basic K_0 and K_1 constructions
+- Localization sequences implemented for finite cases
+- Motivic comparison via Bloch-Lichtenbaum is WIP
+- ∞-categorical K-theory deferred to future version
+- Trace methods (TC, THH) deferred to future version
+- Derived scheme K-theory deferred to future version

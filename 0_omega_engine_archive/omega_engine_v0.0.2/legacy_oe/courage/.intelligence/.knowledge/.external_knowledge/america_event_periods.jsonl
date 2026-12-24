@@ -1,0 +1,13 @@
+{"period_id": 1, "period_name": "colonial", "start_year": 1607, "end_year": 1775, "description": "Colonial era before American Revolution"}
+{"period_id": 2, "period_name": "revolutionary", "start_year": 1775, "end_year": 1783, "description": "American Revolutionary War period"}
+{"period_id": 3, "period_name": "founding", "start_year": 1776, "end_year": 1791, "description": "Declaration through Bill of Rights ratification"}
+{"period_id": 4, "period_name": "early_republic", "start_year": 1789, "end_year": 1815, "description": "Washington through War of 1812"}
+{"period_id": 5, "period_name": "antebellum", "start_year": 1815, "end_year": 1861, "description": "Pre-Civil War era"}
+{"period_id": 6, "period_name": "civil_war", "start_year": 1861, "end_year": 1865, "description": "American Civil War"}
+{"period_id": 7, "period_name": "post_civil_war", "start_year": 1865, "end_year": 1900, "description": "Reconstruction and Gilded Age"}
+{"period_id": 8, "period_name": "progressive_era", "start_year": 1890, "end_year": 1920, "description": "Progressive reforms"}
+{"period_id": 9, "period_name": "world_war_1", "start_year": 1914, "end_year": 1918, "description": "First World War"}
+{"period_id": 10, "period_name": "interwar", "start_year": 1918, "end_year": 1939, "description": "Between world wars"}
+{"period_id": 11, "period_name": "world_war_2", "start_year": 1939, "end_year": 1945, "description": "Second World War"}
+{"period_id": 12, "period_name": "cold_war", "start_year": 1947, "end_year": 1991, "description": "Cold War era"}
+{"period_id": 13, "period_name": "modern", "start_year": 1991, "end_year": null, "description": "Post-Cold War to present"}

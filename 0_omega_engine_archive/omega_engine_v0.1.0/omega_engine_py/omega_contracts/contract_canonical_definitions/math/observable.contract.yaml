@@ -1,0 +1,74 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:observable:v0.1.0
+title: Observable
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: self-adjoint-operator
+  symbol: 'A = A* where A: H → H'
+  ascii_symbol: observable
+  notation: 'A = A* where A: H → H'
+  domain:
+  - 'hilbert_space: finite-dimensional complex vector space with inner product'
+  - 'operator: linear endomorphism A: H → H with A = A*'
+  - 'inner_product: declared inner product convention'
+  - 'basis: orthonormal basis for spectral decomposition'
+  codomain:
+    description: Self-adjoint endomorphism on a finite Hilbert space
+requirements:
+  required_structures:
+  - A = A* under the declared inner product
+  - A is an endomorphism of the Hilbert space
+  - Inner product convention is explicitly declared and consistent
+  - Adjoint A* is computed correctly under the declared convention
+  - All hash values are consistent and reproducible
+laws:
+- ⟨Ax, y⟩ = ⟨x, Ay⟩ for all x, y ∈ H (equivalently, A = A*)
+- A is a linear map from H to H
+- dim(H) < ∞
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Recomputing the adjoint and equality check from the same canonical operator data must reproduce self_adjoint_witness_hash
+relationships:
+- urn:math:contract:HilbertSpace:v0.1.0 serves as Provides the underlying Hilbert space structure
+- urn:math:contract:Endomorphism:v0.1.0 serves as Provides the linear operator structure
+- urn:math:contract:InnerProduct:v0.1.0 serves as Provides the inner product for adjoint computation
+- urn:math:contract:Field:v0.1.0 serves as Provides the scalar field (complex numbers)
+- urn:math:contract:Basis:v0.1.0 serves as Provides orthonormal basis for spectral decomposition
+negative_tests:
+- Reject operator that is not an endomorphism
+- Reject construction without inner product convention
+- Reject A ≠ A* operator
+- Reject field convention mismatch between components
+- Reject artifact claiming authority or admissibility
+doctrine:
+  summary: Self-adjoint operator on a finite Hilbert space under a declared inner-product convention. Observables support expectation values, spectral measurements, projective measurements, commutators, and quantum dynamics calculations.
+  non_role:
+  - Unbounded observables on infinite-dimensional Hilbert spaces
+  - Policy decisions or admissibility classification
+  - Certificate emission or customer-facing claims
+  - Non-self-adjoint operators
+wip:
+- Define unbounded observables only in a future infinite-dimensional layer
+- Current implementation restricted to finite-dimensional Hilbert spaces
+- Unbounded operators will require separate contract for infinite-dimensional case

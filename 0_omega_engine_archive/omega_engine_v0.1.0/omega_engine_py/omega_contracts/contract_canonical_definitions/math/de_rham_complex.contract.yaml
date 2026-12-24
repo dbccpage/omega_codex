@@ -1,0 +1,83 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:de_rham_complex:v0.1.0
+title: de Rham Complex Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: de_rham_complex
+  symbol: 0 → Ω^0 → Ω^1 → ... → Ω^n → 0
+  ascii_symbol: de_rham_complex
+  notation: 0 → Ω^0 → Ω^1 → ... → Ω^n → 0
+  domain:
+  - 'differential_forms: graded_module'
+  - 'exterior_derivative: coboundary_map'
+  - 'chart_reference: coordinate_chart'
+  - 'coefficient_field: field'
+  codomain:
+    description: Cochain complex of differential forms with exterior derivative
+requirements:
+  required_structures:
+  - Referenced chart must exist and be valid
+  - 'Complex has n+1 non-trivial groups: Ω^0, ..., Ω^n'
+  - For any test form ω, verify d(dω) = 0
+  - Coefficient field must be R or C
+  - StructureArtifact hash is deterministic from chart_id and field_id
+laws:
+- 'd: Ω^k → Ω^{k+1} (degree +1)'
+- d ∘ d = 0 (for any form ω, d(dω) = 0)
+- d is the standard coordinate exterior derivative
+- Ω^k = 0 for k > n or k < 0
+replay:
+  requirements:
+  - Complex structure is determined by chart dimension
+  - Exterior derivative is the standard coordinate formula
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:CochainComplex:v0.1.0 serves as underlying_cochain_complex_structure
+- urn:math:contract:DifferentialForm:v1.0.0 serves as cochain_groups
+- urn:math:contract:CoordinateChart:v1.0.0 serves as manifold_chart
+- urn:math:contract:Field:v0.1.0 serves as coefficient_field
+negative_tests:
+- chart_id does not resolve; must be rejected
+- field_id = 'Z' (integers not a field for de Rham); must be rejected
+- If d(dω) ≠ 0 for some ω, d_squared_zero_validator fails (indicates bug)
+- Artifact claiming authority or admissibility must be rejected
+doctrine:
+  summary: 'The de Rham complex is the cochain complex of differential forms on a manifold with the exterior derivative d as the differential. On a coordinate chart, it is 0 → Ω^0 → Ω^1 → ... → Ω^n → 0 where d: Ω^k → Ω^{k+1} satisfies d² = 0.  The contract validates the complex structure and supports cohomology computation.'
+  non_role:
+  - Global de Rham complexes with transition data require an atlas and Mayer-Vietoris
+  - Compactly supported forms (Ω^*_c) are not distinguished here
+  - Currents (distributional forms) are not supported
+  - The relationship with CechCohomology via the Cech-de Rham double complex
+  - Hodge theory requires a metric and is a separate ComputationWitness
+wip:
+- Global de Rham complexes with transition data require an atlas and Mayer-Vietoris
+- Compactly supported forms (Ω^*_c) are not distinguished here
+- Currents (distributional forms) are not supported
+- The relationship with CechCohomology via the Cech-de Rham double complex
+- Hodge theory requires a metric and is a separate ComputationWitness
+- The contract handles a single chart; global de Rham complexes with transition data require an atlas and Mayer-Vietoris
+- Compactly supported forms (Ω^*_c) are not distinguished in this version
+- Currents (distributional forms) are not supported
+- The relationship with CechCohomology via the Cech-de Rham double complex is not part of this contract
+- Hodge theory requires a metric and is a separate ComputationWitness

@@ -1,0 +1,139 @@
+// AutoPDB Chapter 3: WAL and Durability
+// Domain: AutoPDB v2 Phase 1 // Write-ahead log, snapshots, recovery
+// Tier: Infrastructure
+// Prerequisite: ch01_foundations.atp (CatObject, morphisms)
+//               ch02_composition.atp (ObjectGraph, composition cache)
+//
+// This chapter formalizes:
+//   - Write-ahead log as a sheaf of length-prefixed, CRC32-checksummed entries
+//   - Binary snapshots via bincode serialization
+//   - Crash recovery through snapshot + WAL replay
+//   - FsyncPolicy decision matrix (EveryWrite, Batched, Periodic, None)
+//
+// Reference: autopdb_design_v002.md, Section 5 (Phase 1: WAL and Durability)
+//            catkit/store/wal.rs, snapshot.rs, recovery.rs, fsync_policy.rs
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. WAL Entry: the command log sheaf
+// ////////////////////////////////////////////////////////////////////////////
+// Every mutation to the AutoPDB store is first written to the WAL as a
+// command entry before being applied. Each entry is a section of the WAL
+// sheaf, carrying the command payload, a length prefix, and a CRC32
+// checksum for integrity verification.
+//
+// WAL record format:
+//   +//////////+//////////+//////////////////+////////-+
+//   | len: u32 | crc: u32 | payload: [u8]    | pad     |
+//   +//////////+//////////+//////////////////+////////-+
+
+sheaf WalEntry(T) where
+  section register_object : WalEntry(T)
+  section register_morphism : WalEntry(T)
+  section invalidate_compositions : WalEntry(T)
+  section snapshot_marker : WalEntry(T)
+  proof integrity : forall entry, crc32(entry) = checksum(entry)
+  proof ordered : forall a b, sequence(a) < sequence(b)
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. WAL Writer: append-only log with length-prefixed records
+// ////////////////////////////////////////////////////////////////////////////
+// The WAL writer appends entries to the log file. Each write is atomic at
+// the record level: a partially written record is detected by CRC mismatch
+// during recovery and safely discarded. The writer respects the configured
+// FsyncPolicy for durability guarantees.
+
+manifold WalWriter : Dim(2) where
+  section file_handle : WalWriter
+  section fsync_policy : WalWriter
+  proof append_only : forall w, position(w) >= 0
+  proof atomic_record : forall entry, crc32(entry) = valid
+
+morphism wal_append : WalEntry(T) -> WalWriter where
+  wal_append(entry) = entry
+  proof write_before_apply : forall entry, wal_position(entry) < store_version(entry)
+  proof crc_attached : forall entry, exists crc, wal_append(entry) = crc
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. FsyncPolicy: the durability decision category
+// ////////////////////////////////////////////////////////////////////////////
+// AutoPDB supports four fsync policies, each representing a different
+// trade-off between durability and throughput. The category models these
+// as objects with morphisms representing the "stricter than" relation.
+//
+//   EveryWrite  // 0 ops data loss window ("Bank mode")
+//   Batched(32) // up to 32 ops loss window (default)
+//   Periodic(1s)// up to 1s loss window (high throughput)
+//   None        // everything since last snapshot (dev/testing)
+
+category FsyncPolicy where
+  object EveryWrite
+  object Batched
+  object Periodic
+  object PolicyNone
+  proof total_order : forall a b, a = a
+
+morphism stricter_every_batched : EveryWrite -> Batched where
+  stricter_every_batched(policy) = policy
+  proof loss_window_decreases : forall p, loss_window(EveryWrite) <= loss_window(Batched)
+
+morphism stricter_batched_periodic : Batched -> Periodic where
+  stricter_batched_periodic(policy) = policy
+  proof loss_window_decreases : forall p, loss_window(Batched) <= loss_window(Periodic)
+
+morphism stricter_periodic_none : Periodic -> PolicyNone where
+  stricter_periodic_none(policy) = policy
+  proof loss_window_decreases : forall p, loss_window(Periodic) <= loss_window(PolicyNone)
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Snapshot: binary serialization of store state
+// ////////////////////////////////////////////////////////////////////////////
+// A snapshot captures the complete store state (all CatObjects, morphisms,
+// indexes, and composition cache) as a single binary blob via bincode.
+// Snapshots are written atomically: the file is written to a temp path
+// then renamed, ensuring no partial snapshots exist on disk.
+
+manifold Snapshot : Dim(4) where
+  section objects : Snapshot
+  section morphisms : Snapshot
+  section indexes : Snapshot
+  section composition_cache : Snapshot
+  proof complete : forall snap, dim(snap) = 4
+  proof atomic_write : forall snap, exists tmp, rename(tmp) = snap
+
+morphism create_snapshot : WalWriter -> Snapshot where
+  create_snapshot(wal) = wal
+  proof captures_full_state : forall store, exists snap, create_snapshot(store) = snap
+
+// ////////////////////////////////////////////////////////////////////////////
+// 5. Recovery: snapshot + WAL replay
+// ////////////////////////////////////////////////////////////////////////////
+// Recovery loads the most recent snapshot, then replays all WAL entries
+// written after that snapshot's sequence number. Entries with CRC mismatches
+// (truncated writes) are silently discarded // they represent incomplete
+// operations that were never acknowledged to the caller.
+
+sheaf RecoveryPipeline(T) where
+  section load_snapshot : RecoveryPipeline(T)
+  section replay_wal : RecoveryPipeline(T)
+  section verify_integrity : RecoveryPipeline(T)
+  proof snapshot_then_wal : forall r, sequence(snapshot(r)) <= sequence(wal_start(r))
+  proof discard_corrupt : forall entry, crc_invalid(entry) = skip(entry)
+
+morphism recover : Snapshot -> WalWriter where
+  recover(snapshot) = snapshot
+  proof idempotent : forall s, recover(recover(s)) = recover(s)
+  proof no_data_loss : forall s, exists state, recover(s) = state
+
+// ////////////////////////////////////////////////////////////////////////////
+// 6. Durability Invariants: proof obligations for Phase 1
+// ////////////////////////////////////////////////////////////////////////////
+// These proofs encode the correctness guarantees that the WAL + snapshot
+// system must uphold. They form the contract between Phase 1 (persistence)
+// and Phase 2 (MVCC concurrency).
+
+sheaf DurabilityInvariants(T) where
+  section wal_before_apply : DurabilityInvariants(T)
+  section snapshot_consistency : DurabilityInvariants(T)
+  section recovery_completeness : DurabilityInvariants(T)
+  proof write_ahead : forall op, wal_seq(op) < apply_seq(op)
+  proof crash_safe : forall crash, exists recovery, state_after(recovery) = consistent

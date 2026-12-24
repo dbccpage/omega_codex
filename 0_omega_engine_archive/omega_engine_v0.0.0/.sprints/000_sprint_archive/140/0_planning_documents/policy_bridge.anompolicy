@@ -1,0 +1,150 @@
+# ============================================================================
+# Anomalon Temporal Policy Bridge
+# ============================================================================
+# Format: Canonical LTL-lite rules for the TemporalMonitor
+#
+# Syntax:
+#   Always( PREDICATE => Eventually<=K ( ALT1 | ALT2 ) )
+#   Always( MONOTONIC( field ) )
+#   Using Bedrock CONSTANT_NAME
+#   Gate LATCH_NAME on TASK_TYPE
+#   Lens LENS_NAME for CONTEXT_PATH
+#
+# Semantics:
+#   - Always(P => Eventually<=K Q)  : Every occurrence of P in the trace
+#     must be followed by Q within K transitions.
+#   - Always(MONOTONIC(f))          : Field f must strictly decrease at each step.
+#   - Using Bedrock NAME            : Binds a Tier-Perpendicular constant to scope.
+#   - Gate LATCH on TASK            : Binds a Tier-0 latch to a task type.
+#   - Lens NAME for PATH            : Binds a profunctor lens to a context path.
+#
+# Status: PROPOSED (not yet compiled; awaiting TemporalMonitor + DSL loader)
+# ============================================================================
+
+# ---------------------------------------------------------------------------
+# Section 1: Temporal Contracts (LTL-lite)
+# ---------------------------------------------------------------------------
+
+# T1: ARE Research Bounded Liveness
+# Every ARE invocation must resolve within 2 steps.
+# Prevents infinite auditing loops.
+Always( ARE => Eventually<=2 ( Commit | Abort ) )
+
+# T2: Monkey-Jester Sequencing
+# Monkey output must be reviewed by Jester within 1 step.
+# Prevents unreviewed patches from reaching Sentinel.
+Always( Monkey => Eventually<=1 Jester )
+
+# T3: Auth-Log Integrity
+# Every authentication event must eventually produce a log entry.
+# Write-ahead witness defends against zombie gap.
+Always( Auth => Eventually Log )
+
+# T4: Fuel Monotonic Decrease
+# Fuel must strictly decrease at every step.
+# No arrow may reset or inflate fuel.
+Always( MONOTONIC( fuel ) )
+
+# T5: Sentinel After Jester
+# Sentinel must follow Jester within 1 step in the press path.
+Always( Jester => Eventually<=1 Sentinel )
+
+# T6: Commit Requires ARE
+# A Commit must have been preceded by an ARE pass.
+# (Safety: no artifact enters the press without symmetry check.)
+Always( Commit => Previously ARE )
+
+# ---------------------------------------------------------------------------
+# Section 2: Anti-Vacuity Clauses
+# ---------------------------------------------------------------------------
+
+# V1: ARE Must Be Entered
+# If the trace is a full press path, ARE must appear at least once.
+# Prevents bypass by omitting the ARE arrow entirely.
+RequireEntry( ARE )
+
+# V2: Monkey Must Be Entered
+# Full press paths must start with Monkey.
+RequireEntry( Monkey )
+
+# ---------------------------------------------------------------------------
+# Section 3: Bedrock Bindings (Tier Perpendicular -> Tier 0)
+# ---------------------------------------------------------------------------
+
+Using Bedrock MONKEY_LOCAL_ONLY
+Using Bedrock MONKEY_PATCH_COUNT
+Using Bedrock LAMBDA_RANGE
+Using Bedrock ALLOWED_TAGS
+Using Bedrock MONKEY_MIN_PATCHES
+Using Bedrock SENTINEL_NO_GLOBAL_MUTABLE
+Using Bedrock SENTINEL_FLOAT_GRID
+Using Bedrock MIN_SPECIMENS
+Using Bedrock EVIDENCE_REQUIRED
+Using Bedrock MAX_CONSTANTS
+Using Bedrock BEDROCK_ENCODING
+Using Bedrock TEMPORAL_REQUIRE_ENTRY
+
+# ---------------------------------------------------------------------------
+# Section 4: Gate Bindings (Latch -> Task Type)
+# ---------------------------------------------------------------------------
+
+# Monkey gates
+Gate local_only           on MONKEY
+Gate exact_patch_count    on MONKEY
+Gate lambda_allowlist     on MONKEY
+Gate min_patch_count      on MONKEY
+
+# Jester gates
+Gate prune_schema_ok      on JESTER
+Gate allowed_tags         on JESTER
+
+# Sentinel gates
+Gate no_global_mutable    on SENTINEL
+Gate floats_on_grid       on SENTINEL
+
+# ARE/Symmetry gates
+Gate min_specimens        on ARE
+Gate min_specimens        on SYMMETRY
+Gate evidence_required    on ARE
+Gate evidence_required    on SYMMETRY
+
+# ---------------------------------------------------------------------------
+# Section 5: Lens Bindings (Profunctor Optics -> Context Paths)
+# ---------------------------------------------------------------------------
+
+Lens ctx_lens       for context.*
+Lens header_lens    for context.headers
+Lens security_lens  for context.security
+Lens fuel_lens      for state.fuel
+Lens trace_lens     for state.trace
+
+# ---------------------------------------------------------------------------
+# Section 6: Witness Protocol
+# ---------------------------------------------------------------------------
+
+# Every route execution must emit:
+#   1. A write-ahead (pending) witness BEFORE the arrow runs.
+#   2. A completion witness AFTER the arrow + latches + monitor pass.
+#   3. Proofs dict embedded in the witness node hash.
+#
+# Zombie detection: pending without completion within ZOMBIE_TIMEOUT_S seconds
+# triggers an alert.
+
+Using Bedrock ZOMBIE_TIMEOUT_S
+# (Proposed: ZOMBIE_TIMEOUT_S=30)
+
+# ---------------------------------------------------------------------------
+# Section 7: Hard Fork Protocol
+# ---------------------------------------------------------------------------
+
+# To change any Bedrock constant:
+#   1. PhysicsMiner writes proposals to physics/proposals/
+#   2. Council review + approval
+#   3. GenesisLedger.hard_fork(new_epoch)
+#   4. Re-register approved constants
+#   5. GenesisLedger.seal()
+#   6. All latches re-bind to new constants
+#   7. Temporal monitors reload policy
+#
+# NO runtime modification of sealed constants is permitted.
+# Violation triggers CRITICAL alert via ILogger.

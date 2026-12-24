@@ -1,0 +1,105 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:lattice:v0.1.0
+title: Lattice Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: lattice
+  symbol: (L, v, ^) or (L, <=)
+  ascii_symbol: lattice
+  notation: (L, v, ^) or (L, <=)
+  domain:
+  - 'carrier_set: Set L of lattice elements'
+  - 'meet: Binary operation ^: L x L -> L (greatest lower bound)'
+  - 'join: Binary operation v: L x L -> L (least upper bound)'
+  - 'partial_order: Induced relation <= on L'
+  - 'top: Optional: greatest element 1 with a <= 1 for all a'
+  - 'bottom: Optional: least element 0 with 0 <= a for all a'
+  codomain:
+    description: 'A lattice consists of: (1) a carrier set L, (2) a binary meet operation ^: L x L -> L, (3) a binary join operation v: L x L -> L, (4) the induced partial order <= (a <= b iff a ^ b = a), and optionally (5) a top element 1 (if bounded above) and (6) a bottom element 0 (if bounded below).
+
+      '
+requirements:
+  required_structures:
+  - Meet operation must satisfy commutativity, associativity, idempotency
+  - Join operation must satisfy commutativity, associativity, idempotency
+  - Absorption laws must hold for meet-join and join-meet
+  - Induced order (a <= b iff a ^ b = a) must be consistent with a v b = b
+  - Artifact hash must be correctly computed
+laws:
+- 'For all a, b in L: a ^ b = b ^ a.
+
+  '
+- 'For all a, b in L: a v b = b v a.
+
+  '
+- 'For all a, b, c in L: (a ^ b) ^ c = a ^ (b ^ c).
+
+  '
+- 'For all a, b, c in L: (a v b) v c = a v (b v c).
+
+  '
+- 'For all a, b in L: a ^ (a v b) = a.
+
+  '
+- 'For all a, b in L: a v (a ^ b) = a.
+
+  '
+- 'For all a in L: a ^ a = a.
+
+  '
+- 'For all a in L: a v a = a.
+
+  '
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Elements canonically ordered in the carrier set
+  - Meet/join tables canonically serialized
+relationships:
+- urn:math:contract:Relation:v0.1.0 serves as Provides partial order relation on the carrier set
+negative_tests:
+- Meet operation is not commutative
+- Join operation is not associative
+- Absorption law a ^ (a v b) = a fails
+- Declared top does not satisfy a ^ top = a for all a
+- Element not in carrier set passed to meet
+- Partial order where some pair lacks a meet
+doctrine:
+  summary: 'A lattice is a partially ordered set in which every pair of elements has a unique least upper bound (join, denoted a v b) and a unique greatest lower bound (meet, denoted a ^ b).  Equivalently, a lattice is an algebraic structure (L, v, ^) satisfying: commutativity (a v b = b v a, a ^ b = b ^ a), associativity ((a v b) v c = a v (b v c), similarly for ^), absorption (a v (a ^ b) = a, a ^ (a v b) = a), and idempotency (a v a = a, a ^ a = a).  The partial order is recovered by defining a <= b iff a ^ b = a (equivalently, a v b = b).  This contract manages the carrier set, the meet and join operations, the induced partial order, and optional bounds (top element 1, bottom element 0 for bounded lattices).  It provides operations for meet, join, order comparison, and interval computation.'
+  non_role:
+  - Boolean algebras are handled by a separate contract
+  - Complete lattices (arbitrary meets/joins) are a separate contract
+  - Heyting algebras (lattices with implication) are separate
+  - Does not implement specific lattice algorithms (e.g., Birkhoff representation)
+  - Galois connections between lattices are separate
+wip:
+- Should this contract support infinite lattices or only finite ones?
+- Relationship to the operad lattice skill needs documentation
+- Whether to include sublattice and lattice homomorphism operations
+- Complete lattice (arbitrary meets/joins) may need a separate contract or extension
+- Complemented lattice support (complement operation) as an optional extension
+- Current implementation assumes finite carrier sets with explicit operation tables
+- Distributivity and modularity are computed on demand and optionally cached
+- The from_partial_order constructor computes meet/join by finding GLBs/LUBs
+- Bounded lattices are lattices with top and bottom; unbounded lattices lack one or both
+- Boolean algebras are complemented distributive lattices, handled by a separate contract
