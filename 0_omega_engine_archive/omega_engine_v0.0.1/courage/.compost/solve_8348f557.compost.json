@@ -1,0 +1,37 @@
+{
+  "original_file": "solve_8348f557.prompt",
+  "composted_at": "2026-03-14T05:31:35.822401+00:00",
+  "run_id": "8348f557-a824-4927-9c56-519346b3a2cc",
+  "fingerprint": "6ee4ec9a639a4c53",
+  "failure_categories": [
+    "invariant_violation",
+    "incorrect_validation",
+    "missing_validation",
+    "edge_case_insensitivity"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0.8,
+    "quality": 0.2,
+    "reason": "The code presents a masterful illusion of safety. It leverages Rust's type system to create abstractions for physical quantities, but these abstractions are fundamentally unsound. The validation logic is critically flawed, creating a Potemkin village of correctness that collapses at the first touch of non-trivial floating-point edge cases.\n\nThe `TimeDuration` constructor, the supposed 'guardian' of the type's invariants, has a fatal blind spot: its check `value < 0.0` is bypassed by `f64::NAN`, allowing for the creation of a physically nonsensical 'Not-a-Number' time. This single failure invalidates the entire safety premise.\n\nFurthermore, the `Force` type has no validation whatsoever, happily accepting `NaN` and infinite values. This asymmetry in validation is inexcusable. Consequently, the core calculation `F * Delta_t` becomes a minefield, silently producing `NaN` or `Infinity` for a variety of inputs, propagating poison throughout what should have been a safe system. The code is a textbook example of how a beautiful structure can be built on a rotten foundation.",
+    "failure_modes": [
+      "invariant_violation",
+      "incorrect_validation",
+      "missing_validation",
+      "edge_case_insensitivity"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Definition",
+    "morphism_type": "MorphismType.Compute",
+    "entropy": 0.7426635312709994,
+    "coherence": 0.8724559023066486,
+    "decidability": 0.2573364687290006,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 0.61939674,
+    "entropy_bits": 1.40640494,
+    "l1_coherence": 3.9724316
+  }
+}

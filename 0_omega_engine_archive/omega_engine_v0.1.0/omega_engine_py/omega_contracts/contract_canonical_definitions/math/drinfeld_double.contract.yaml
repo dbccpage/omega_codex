@@ -1,0 +1,79 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:drinfeld_double:v0.1.0
+title: Drinfeld Double Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: quasi-triangular-hopf-algebra
+  symbol: D(H) = H ⊗ H*^cop with R-matrix R
+  ascii_symbol: drinfeld_double
+  notation: D(H) = H ⊗ H*^cop with R-matrix R
+  domain:
+  - 'base_hopf: Hopf algebra H'
+  - 'dual_hopf: Dual Hopf algebra H*'
+  - 'pairing: Non-degenerate Hopf pairing ⟨−,−⟩: H* ⊗ H → k'
+  - 'r_matrix: Universal R-matrix R = ∑ e_i ⊗ e^i'
+  codomain:
+    description: D(H) = H ⊗ H*^cop as vector space with specialized product and coproduct
+requirements:
+  required_structures:
+  - D(H) is a Hopf algebra
+  - Pairing is a non-degenerate Hopf pairing
+  - D(H) is quasi-triangular with universal R-matrix
+  - R-matrix satisfies Yang-Baxter equation
+  - Construction is fully deterministic and reproducible
+laws:
+- H is a Hopf algebra
+- H* is a Hopf algebra (dual)
+- 'The pairing ⟨−,−⟩: H* ⊗ H → k is non-degenerate'
+- Product in D(H) mixes H and H* via pairing correctly
+- R-matrix satisfies quasi-triangular axioms and Yang-Baxter equation
+- Rep(D(H)) ≅ Z(Rep(H)) as braided monoidal categories
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - All computations must be deterministic
+  - Hash must be reproducible across implementations
+relationships:
+- urn:math:contract:HopfAlgebra:v1.0.0 serves as Provides base Hopf algebra structure for H and H*
+- urn:math:contract:TensorProduct:v1.0.0 serves as Required for D(H) = H ⊗ H*^cop construction
+- urn:math:contract:BraidedCategory:v1.0.0 serves as Target category structure for representations
+negative_tests:
+- H is not a Hopf algebra
+- Pairing is degenerate
+- Double structure is incorrect
+- R-matrix does not satisfy Yang-Baxter
+doctrine:
+  summary: The Drinfeld double D(H) of a Hopf algebra H is a quasi-triangular Hopf algebra constructed from H and its dual H*. Drinfeld doubles provide the canonical source of R-matrices and braided tensor categories.
+  non_role:
+  - General quasi-triangular Hopf algebras not arising from doubles
+  - Heisenberg doubles (covered separately)
+  - Quantum groups at roots of unity (requires separate treatment)
+wip:
+- Factorizable Hopf algebras and their doubles
+- Heisenberg double construction and relationship to Drinfeld double
+- Quantum double at roots of unity and specialized treatment
+- Ribbon structure on D(H) and twist elements
+- Core structure validated for group algebras D(kG)
+- R-matrix computation algorithm verified for finite-dimensional cases
+- Center equivalence Rep(D(H)) ≅ Z(Rep(H)) requires categorical validation
+- Extensions to infinite-dimensional cases pending

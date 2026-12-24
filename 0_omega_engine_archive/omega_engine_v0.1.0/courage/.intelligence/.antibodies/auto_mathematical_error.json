@@ -1,0 +1,7 @@
+{
+  "category": "mathematical_error",
+  "constraint": "RULE (auto-synthesized from 3\u00d7 failures): Avoid pattern 'mathematical_error'. Previous attempts with this failure mode were composted. Adjust your approach to prevent this specific issue.",
+  "source": "motif_mining_auto_synthesis",
+  "frequency": 3,
+  "created": "2026-03-07T05:57:13.512912+00:00"
+}

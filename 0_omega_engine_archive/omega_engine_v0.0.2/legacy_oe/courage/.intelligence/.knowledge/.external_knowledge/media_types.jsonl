@@ -1,0 +1,4 @@
+{"media_type_id": 1, "media_type_code": "image", "media_type_name": "Image"}
+{"media_type_id": 2, "media_type_code": "video", "media_type_name": "Video"}
+{"media_type_id": 3, "media_type_code": "audio", "media_type_name": "Audio"}
+{"media_type_id": 4, "media_type_code": "document", "media_type_name": "Document"}

@@ -1,0 +1,688 @@
+{
+  "version": 1,
+  "project": "Woland",
+  "sprint": 141,
+  "generated_at": "2026-02-11T06:04:45.749983Z",
+  "lambdas": [
+    {
+      "id": "L10",
+      "name": "LocalRewrite",
+      "agent": "monkey",
+      "skills": [
+        "expand",
+        "patching"
+      ],
+      "inputs": [
+        {
+          "type": "patch:local"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "patch:local"
+        }
+      ],
+      "purity": "pure",
+      "side_effects": [
+        "none"
+      ],
+      "fuel_cost": 1,
+      "meta": [
+        "M-Locality",
+        "M-PatchBudget"
+      ],
+      "proofs": {
+        "latches": [
+          "src/anomalon/latches/monkey_latches.py::local_only",
+          "src/anomalon/latches/monkey_latches.py::exact_patch_count"
+        ],
+        "monitors": [],
+        "witness_keys": [
+          "constraint",
+          "route_id",
+          "reason"
+        ]
+      },
+      "status": "stable"
+    },
+    {
+      "id": "L12",
+      "name": "LocalExtractFunction",
+      "agent": "monkey",
+      "skills": [
+        "expand",
+        "patching"
+      ],
+      "inputs": [
+        {
+          "type": "patch:local"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "patch:local"
+        }
+      ],
+      "purity": "pure",
+      "side_effects": [
+        "none"
+      ],
+      "fuel_cost": 1,
+      "meta": [
+        "M-Locality"
+      ],
+      "proofs": {
+        "latches": [
+          "src/anomalon/latches/monkey_latches.py::local_only"
+        ],
+        "monitors": [],
+        "witness_keys": [
+          "constraint",
+          "route_id"
+        ]
+      },
+      "status": "stable"
+    },
+    {
+      "id": "L14",
+      "name": "LocalRefactorImports",
+      "agent": "monkey",
+      "skills": [
+        "expand",
+        "patching"
+      ],
+      "inputs": [
+        {
+          "type": "patch:local"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "patch:local"
+        }
+      ],
+      "purity": "pure",
+      "side_effects": [
+        "none"
+      ],
+      "fuel_cost": 1,
+      "meta": [
+        "M-Locality",
+        "M-PatchBudget"
+      ],
+      "proofs": {
+        "latches": [
+          "src/anomalon/latches/monkey_latches.py::local_only",
+          "src/anomalon/latches/monkey_latches.py::exact_patch_count"
+        ],
+        "monitors": [],
+        "witness_keys": [
+          "constraint",
+          "route_id"
+        ]
+      },
+      "status": "stable"
+    },
+    {
+      "id": "L40",
+      "name": "LocalizeGlobals",
+      "agent": "monkey",
+      "skills": [
+        "expand",
+        "patching"
+      ],
+      "inputs": [
+        {
+          "type": "patch:local"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "patch:local"
+        }
+      ],
+      "purity": "pure",
+      "side_effects": [
+        "none"
+      ],
+      "fuel_cost": 1,
+      "meta": [
+        "M-Locality",
+        "M-NoGlobal"
+      ],
+      "proofs": {
+        "latches": [
+          "src/anomalon/latches/monkey_latches.py::local_only",
+          "src/anomalon/latches/sentinel_latches.py::no_global_mutable"
+        ],
+        "monitors": [],
+        "witness_keys": [
+          "constraint",
+          "route_id",
+          "reason"
+        ]
+      },
+      "status": "experimental"
+    },
+    {
+      "id": "L120",
+      "name": "PruneToSchema",
+      "agent": "jester",
+      "skills": [
+        "prune",
+        "curation"
+      ],
+      "inputs": [
+        {
+          "type": "report:raw"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "report:pruned"
+        }
+      ],
+      "purity": "pure",
+      "side_effects": [
+        "none"
+      ],
+      "fuel_cost": 1,
+      "meta": [
+        "M-ReportSchema"
+      ],
+      "proofs": {
+        "latches": [
+          "src/anomalon/latches/jester_latches.py::prune_schema_ok"
+        ],
+        "monitors": [],
+        "witness_keys": [
+          "constraint",
+          "route_id"
+        ]
+      },
+      "status": "stable"
+    },
+    {
+      "id": "L140",
+      "name": "AllowlistedTags",
+      "agent": "jester",
+      "skills": [
+        "prune",
+        "curation"
+      ],
+      "inputs": [
+        {
+          "type": "report:pruned"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "report:pruned"
+        }
+      ],
+      "purity": "pure",
+      "side_effects": [
+        "none"
+      ],
+      "fuel_cost": 1,
+      "meta": [
+        "M-AllowedTags"
+      ],
+      "proofs": {
+        "latches": [
+          "src/anomalon/latches/jester_latches.py::allowed_tags"
+        ],
+        "monitors": [],
+        "witness_keys": [
+          "constraint",
+          "route_id"
+        ]
+      },
+      "status": "stable"
+    },
+    {
+      "id": "L200",
+      "name": "PurgeGlobals",
+      "agent": "sentinel",
+      "skills": [
+        "compress",
+        "lint"
+      ],
+      "inputs": [
+        {
+          "type": "code:module"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "code:module"
+        }
+      ],
+      "purity": "pure",
+      "side_effects": [
+        "none"
+      ],
+      "fuel_cost": 2,
+      "meta": [
+        "M-NoGlobal"
+      ],
+      "proofs": {
+        "latches": [
+          "src/anomalon/latches/sentinel_latches.py::no_global_mutable"
+        ],
+        "monitors": [],
+        "witness_keys": [
+          "constraint",
+          "route_id",
+          "reason"
+        ]
+      },
+      "status": "stable"
+    },
+    {
+      "id": "L205",
+      "name": "RejectNondeterminism",
+      "agent": "sentinel",
+      "skills": [
+        "compress",
+        "lint"
+      ],
+      "inputs": [
+        {
+          "type": "code:module"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "code:module"
+        }
+      ],
+      "purity": "pure",
+      "side_effects": [
+        "none"
+      ],
+      "fuel_cost": 1,
+      "meta": [
+        "M-Determinism",
+        "M-NoGlobal"
+      ],
+      "proofs": {
+        "latches": [
+          "src/anomalon/latches/sentinel_latches.py::no_nondeterminism",
+          "src/anomalon/latches/sentinel_latches.py::no_global_mutable"
+        ],
+        "monitors": [],
+        "witness_keys": [
+          "seed",
+          "reason"
+        ]
+      },
+      "status": "experimental"
+    },
+    {
+      "id": "L220",
+      "name": "SnapFloatGrid",
+      "agent": "sentinel",
+      "skills": [
+        "compress",
+        "lint"
+      ],
+      "inputs": [
+        {
+          "type": "code:module"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "code:module"
+        }
+      ],
+      "purity": "pure",
+      "side_effects": [
+        "none"
+      ],
+      "fuel_cost": 2,
+      "meta": [
+        "M-SnapFloats"
+      ],
+      "proofs": {
+        "latches": [
+          "src/anomalon/latches/sentinel_latches.py::floats_on_grid"
+        ],
+        "monitors": [],
+        "witness_keys": [
+          "constraint",
+          "route_id"
+        ]
+      },
+      "status": "stable"
+    },
+    {
+      "id": "L260",
+      "name": "AtomicCommit",
+      "agent": "sentinel",
+      "skills": [
+        "compress",
+        "commit"
+      ],
+      "inputs": [
+        {
+          "type": "code:module"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "code:module"
+        }
+      ],
+      "purity": "reads_fs",
+      "side_effects": [
+        "fs_rename"
+      ],
+      "fuel_cost": 3,
+      "meta": [
+        "M-Atomicity",
+        "M-Witness-Path"
+      ],
+      "proofs": {
+        "latches": [],
+        "monitors": [],
+        "witness_keys": [
+          "node",
+          "pre",
+          "post"
+        ]
+      },
+      "status": "experimental"
+    },
+    {
+      "id": "L265",
+      "name": "AtomicFSOpsCheck",
+      "agent": "sentinel",
+      "skills": [
+        "compress",
+        "commit"
+      ],
+      "inputs": [
+        {
+          "type": "fs:ops-script"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "verify:result"
+        }
+      ],
+      "purity": "reads_fs",
+      "side_effects": [
+        "none"
+      ],
+      "fuel_cost": 2,
+      "meta": [
+        "M-Atomicity",
+        "M-Witness-Path"
+      ],
+      "proofs": {
+        "latches": [
+          "src/anomalon/latches/sentinel_latches.py::atomic_fs_ops"
+        ],
+        "monitors": [],
+        "witness_keys": [
+          "node",
+          "pre",
+          "post"
+        ]
+      },
+      "status": "experimental"
+    },
+    {
+      "id": "L300",
+      "name": "BindBudgeted",
+      "agent": "router",
+      "skills": [
+        "composition",
+        "budgeting"
+      ],
+      "inputs": [
+        {
+          "type": "router:state"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "router:state"
+        }
+      ],
+      "purity": "pure",
+      "side_effects": [
+        "trace",
+        "fuel"
+      ],
+      "fuel_cost": 1,
+      "meta": [
+        "M-Fuel",
+        "M-Trace"
+      ],
+      "proofs": {
+        "latches": [],
+        "monitors": [
+          "Always(fuel[t+1] < fuel[t])"
+        ],
+        "witness_keys": [
+          "route_id"
+        ]
+      },
+      "status": "stable"
+    },
+    {
+      "id": "L305",
+      "name": "GuardedExecute",
+      "agent": "router",
+      "skills": [
+        "composition",
+        "budgeting"
+      ],
+      "inputs": [
+        {
+          "type": "router:arrow"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "router:result"
+        }
+      ],
+      "purity": "pure",
+      "side_effects": [
+        "timeout",
+        "resource_sample"
+      ],
+      "fuel_cost": 1,
+      "meta": [
+        "M-Timeout",
+        "M-Resource-Ceiling"
+      ],
+      "proofs": {
+        "latches": [],
+        "monitors": [],
+        "witness_keys": [
+          "timeout_ms",
+          "cpu_ms",
+          "rss_kb"
+        ]
+      },
+      "status": "experimental"
+    },
+    {
+      "id": "L320",
+      "name": "TellCapped",
+      "agent": "router",
+      "skills": [
+        "budgeting"
+      ],
+      "inputs": [
+        {
+          "type": "telemetry:event"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "telemetry:event"
+        }
+      ],
+      "purity": "pure",
+      "side_effects": [
+        "log_used"
+      ],
+      "fuel_cost": 0,
+      "meta": [
+        "M-LogBudget"
+      ],
+      "proofs": {
+        "latches": [],
+        "monitors": [],
+        "witness_keys": []
+      },
+      "status": "stable"
+    },
+    {
+      "id": "L340",
+      "name": "AREBoundedLiveness",
+      "agent": "are",
+      "skills": [
+        "audit",
+        "synthesis"
+      ],
+      "inputs": [
+        {
+          "type": "trace"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "temporal:verdict"
+        }
+      ],
+      "purity": "pure",
+      "side_effects": [
+        "none"
+      ],
+      "fuel_cost": 0,
+      "meta": [
+        "M-Temporal-Trace"
+      ],
+      "proofs": {
+        "latches": [],
+        "monitors": [
+          "Always(ARE \u21d2 Eventually\u22642 (Commit \u2228 Abort))"
+        ],
+        "witness_keys": []
+      },
+      "status": "stable"
+    },
+    {
+      "id": "L360",
+      "name": "ExplainOnFail",
+      "agent": "router",
+      "skills": [
+        "explanation"
+      ],
+      "inputs": [
+        {
+          "type": "error"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "telemetry:witness"
+        }
+      ],
+      "purity": "pure",
+      "side_effects": [
+        "telemetry:witness"
+      ],
+      "fuel_cost": 0,
+      "meta": [
+        "M-Witness-Explain"
+      ],
+      "proofs": {
+        "latches": [],
+        "monitors": [],
+        "witness_keys": [
+          "constraint",
+          "route_id",
+          "reason"
+        ]
+      },
+      "status": "stable"
+    },
+    {
+      "id": "L380",
+      "name": "VerifyMerklePath",
+      "agent": "governance",
+      "skills": [
+        "witnessing"
+      ],
+      "inputs": [
+        {
+          "type": "witness:chain"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "verify:result"
+        }
+      ],
+      "purity": "pure",
+      "side_effects": [
+        "none"
+      ],
+      "fuel_cost": 0,
+      "meta": [
+        "M-Witness-Path"
+      ],
+      "proofs": {
+        "latches": [],
+        "monitors": [],
+        "witness_keys": [
+          "node",
+          "pre",
+          "post"
+        ]
+      },
+      "status": "stable"
+    },
+    {
+      "id": "L400",
+      "name": "BaselineCompliance",
+      "agent": "policy",
+      "skills": [
+        "compliance"
+      ],
+      "inputs": [
+        {
+          "type": "genesis:ledger"
+        }
+      ],
+      "outputs": [
+        {
+          "type": "compliance:report"
+        }
+      ],
+      "purity": "pure",
+      "side_effects": [
+        "none"
+      ],
+      "fuel_cost": 0,
+      "meta": [
+        "M-Genesis-Check"
+      ],
+      "proofs": {
+        "latches": [],
+        "monitors": [],
+        "witness_keys": []
+      },
+      "status": "stable"
+    }
+  ]
+}

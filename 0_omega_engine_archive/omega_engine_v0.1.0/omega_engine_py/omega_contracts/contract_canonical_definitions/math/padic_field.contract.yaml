@@ -1,0 +1,93 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:padic_field:v0.1.0
+title: P-adic Field Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: padic_residue_ring
+  symbol: Z/p^N Z (or Z_p for N → ∞)
+  ascii_symbol: padic_field
+  notation: Z/p^N Z (or Z_p for N → ∞)
+  domain:
+  - 'prime: p (must be prime)'
+  - 'precision: N (must be > 0)'
+  - 'modulus: p^N (precomputed, fits in u128)'
+  - 'residue: element in [0, p^N)'
+  codomain:
+    description: Residue ring Z/p^N Z with modular arithmetic
+requirements:
+  required_structures:
+  - p must be verified prime via trial division
+  - N must be strictly positive
+  - p^N must be computed without overflow
+  - Residue must be in canonical range [0, p^N)
+  - All arithmetic operations must be deterministic
+  - is_unit_checked must correctly identify invertible elements
+laws:
+- p must be prime
+- N must be greater than zero
+- p^N must fit in u128 without overflow
+- All residues satisfy 0 ≤ residue < p^N
+- Addition, subtraction, multiplication are closed modulo p^N
+- residue is unit ⟺ gcd(residue, p) = 1 ⟺ residue mod p ≠ 0
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Const generic parameters P and PREC are compile-time constants
+  - All operations are pure functions of input residues
+relationships:
+- urn:math:contract:Field:v0.1.0 serves as underlying_field_structure
+- urn:math:contract:Ring:v1.0.0 serves as ring_axioms
+rust_binding:
+  crate: omega_linear_algebra
+  module: padic
+  symbols:
+  - CheckedNumeric
+negative_tests:
+- P = 4 must be rejected
+- PREC = 0 must be rejected
+- Large p and PREC causing overflow must be rejected
+- residue ≥ p^PREC in new_canonical must be rejected
+- checked_add with non-prime P must error
+doctrine:
+  summary: A p-adic field Q_p or its finite approximation Z/p^N Z, where p is a prime and N is the precision. This contract defines bounded-precision p-adic residue arithmetic as a numeric backend for categorical computation. The implementation provides residue rings Z/p^N Z with modular arithmetic, p-adic valuation, and unit testing. It is NOT the full infinite-precision p-adic field Q_p, but a canonical finite approximation used in numeric realization.
+  non_role:
+  - Full infinite-precision p-adic field Q_p (requires lazy evaluation)
+  - p-adic analysis (limits, convergence, completeness)
+  - Hensel lifting or p-adic root finding
+  - Extension fields Q_p(α) (separate contract)
+  - p-adic cohomology or crystalline structures
+wip:
+- Should we support runtime-configurable precision (not const generic)?
+- How to implement p-adic division (multiplicative inverse in Z/p^N Z)?
+- Should we add Hensel lifting for p-adic root finding?
+- How to extend to full Q_p with lazy evaluation?
+- Should we implement p-adic valuation and norm explicitly?
+- How to handle extension fields Q_p(α) (Eisenstein/unramified extensions)?
+- Current implementation is Z/p^N Z residue ring, not full Q_p field
+- Precision PREC is fixed at compile time via const generics
+- Prime verification uses trial division (sufficient for moderate p)
+- Modular arithmetic uses overflow-safe helpers (add_mod, sub_mod, mul_mod)
+- Zero::zero() does not validate P/PREC; CheckedNumeric operations do
+- Residue ring has zero divisors when PREC > 1 (e.g., 3 * 3 = 0 mod 9)
+- NumericBackend trait does not verify P/PREC; use VerifiedNumericBackend
+- 'Future: Consider p-adic logarithm, exponential, and Teichmüller representatives'

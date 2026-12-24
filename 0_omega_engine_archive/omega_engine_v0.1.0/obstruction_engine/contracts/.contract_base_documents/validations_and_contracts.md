@@ -1,0 +1,2 @@
+"# Validations and Contracts: The Anomalon Kernel Verification Model\n\nThis document specifies the exact structural requirements for defining boundaries, representations, and executable logic within the Anomalon Kernel (`obstruction_engine`). It defines a **
+<truncated 10460 bytes>

@@ -1,0 +1,16 @@
+{
+  "original_file": "solve_b99e2842.prompt",
+  "composted_at": "2026-03-26T20:22:17.223071+00:00",
+  "run_id": "b99e2842-a6e3-4986-a1c9-805aa3d19806",
+  "fingerprint": "71844d3d93930c24",
+  "failure_categories": [],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0,
+    "quality": 0,
+    "reason": "No begemot output generated",
+    "failure_modes": []
+  },
+  "perception": {},
+  "sbe": {}
+}

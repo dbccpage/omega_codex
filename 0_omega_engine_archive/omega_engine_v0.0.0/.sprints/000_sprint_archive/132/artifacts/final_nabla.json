@@ -1,0 +1,15 @@
+{
+  "total_lines": 3496,
+  "total_objects": 240,
+  "objects": {
+    "schemas": 6,
+    "tables": 27,
+    "views": 2,
+    "functions": 5,
+    "indexes": 52,
+    "fk_constraints": 148
+  },
+  "tsql_residue_count": 2,
+  "nabla": 0.008333333333333333,
+  "is_stationary_point": true
+}

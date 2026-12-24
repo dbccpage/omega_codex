@@ -1,0 +1,82 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:higher_homotopy_group:v0.1.0
+title: Higher Homotopy Group Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: abelian_group
+  symbol: π_n(X, x_0) = [S^n, X]_*
+  ascii_symbol: higher_homotopy_group
+  notation: π_n(X, x_0) = [S^n, X]_*
+  domain:
+  - 'space: TopologicalSpace or CellComplex reference'
+  - 'basepoint: Element of the space'
+  - 'dimension: Integer n ≥ 2'
+  - 'group_structure: Abelian group (rank + torsion subgroup)'
+  codomain:
+    description: 'The underlying set is the set of homotopy classes of based maps [S^n → X]_*, where S^n is the n-sphere with basepoint and X is a pointed topological space (X, x_0). Elements are equivalence classes of continuous maps f: (S^n, *) → (X, x_0) under based homotopy.
+
+      '
+requirements:
+  required_structures:
+  - The space_id must resolve to a valid TopologicalSpace or CellComplex
+  - The basepoint must be an element of the space
+  - The dimension n must satisfy n ≥ 2
+  - The group_descriptor must describe a valid abelian group
+  - The artifact hash must be SHA-256 over contract_id, version, space_id, basepoint, dimension, group_descriptor hash
+laws:
+- n ≥ 2 (for n = 1 use FundamentalGroup)
+- π_n(X, x_0) is an abelian group for all n ≥ 2
+- π_n depends on basepoint choice up to path-connected component
+- 'A based map f: (X, x_0) → (Y, y_0) induces f_*: π_n(X, x_0) → π_n(Y, y_0)'
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Abelian groups serialized by rank then torsion invariants
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:TopologicalSpace:v1.0.0 serves as Provides the underlying topological space X
+- urn:math:contract:AbelianGroup:v1.0.0 serves as Defines the abelian group structure of π_n
+- urn:math:contract:Sphere:v1.0.0 serves as Defines the n-sphere S^n used in map classification
+negative_tests:
+- space_id does not resolve to valid space
+- basepoint not in space
+- dimension < 2 (should use FundamentalGroup)
+- group_descriptor claims non-abelian structure
+doctrine:
+  summary: A HigherHomotopyGroup π_n(X, x_0) for n ≥ 2 is the group of homotopy classes of based maps from the n-sphere S^n to X. Unlike π_1, higher homotopy groups are always abelian. The contract validates the space, basepoint, dimension, and abelian group structure. Higher homotopy groups are fundamental invariants but notoriously hard to compute. This contract validates claimed group structures rather than computing them from first principles.
+  non_role:
+  - Compute π_n from first principles (undecidable in general)
+  - Handle the fundamental group π_1 (use FundamentalGroup contract)
+  - Capture Whitehead product structure beyond abelian group operations
+  - Model stable homotopy groups π_n^S (separate contract needed)
+  - Provide algorithms for computing homotopy groups of arbitrary spaces
+wip:
+- Computing π_n is undecidable in general; the contract validates claimed groups, not computes them from first principles
+- Stable homotopy groups (π_n^S) are related but separate - should they be a separate contract or an extension?
+- The Whitehead product gives π_n a richer structure than just abelian group; this is not captured here - how to extend?
+- Homotopy groups of spheres are highly non-trivial and tabulated externally - should we integrate external tables?
+- The contract validates abelian group structure but does not compute π_n from space topology
+- Long exact sequence of a fibration is provided as a computation witness method
+- Hurewicz theorem application connects to homology (requires homology contract)
+- For n ≥ 2, abelian property is automatic and enforced structurally
+- Validators are content-addressed to ensure replay determinism

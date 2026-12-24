@@ -1,0 +1,78 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:candidate_family:v0.1.0
+title: CandidateFamily Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: indexed_family
+  symbol: '{c_i}_{i in I} subset C'
+  ascii_symbol: candidate_family
+  notation: '{c_i}_{i in I} subset C'
+  domain:
+  - 'index_set: finite totally ordered set I'
+  - 'carrier_set: carrier set C from which candidates are drawn'
+  - 'elements: finite sequence of (index, candidate_hash, membership_witness_hash)'
+  - 'carrier_schema_hash: SHA-256 hash of carrier set schema'
+  codomain:
+    description: 'A finite indexed set {c_i}_{i in I} where I is a finite totally ordered index set and each c_i belongs to a common carrier set C.
+
+      '
+requirements:
+  required_structures:
+  - Family must have finite, non-negative cardinality
+  - Each index in the family must be unique
+  - Each candidate must have a valid carrier membership witness hash
+  - All candidates must reference the same carrier schema hash
+  - Enumeration order must be deterministic and reproducible
+laws:
+- Index set I must be finite and totally ordered
+- Each candidate c_i must belong to carrier set C
+- Enumeration order is determined by the total order on I
+- Each index in I appears exactly once
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Enumeration order must be fully determined by index ordering
+relationships:
+- urn:math:contract:CanonicalBytes:v0.1.0 serves as Deterministic serialization of candidate elements
+- urn:math:contract:ContractId:v0.1.0 serves as Schema identification for carrier set membership
+negative_tests:
+- Reject candidate family with duplicate indices
+- Reject candidate without carrier membership witness hash
+- Reject family where candidates reference different carrier schemas
+- Reject enumeration that differs across replays
+- Reject family that attempts to classify or rank candidates
+doctrine:
+  summary: CandidateFamily is a finite indexed collection of candidate elements drawn from a common carrier set. It represents the domain of selection for a finite descent step, obstruction resolution, or lift attempt. The family records each candidate together with its index, carrier membership proof hash, and schema hash, enabling deterministic enumeration and replay of candidate evaluation.
+  non_role:
+  - Does not classify admissibility or emit policy decisions
+  - Does not emit certificates or terminalize
+  - Does not produce customer-facing claims
+  - Does not rank, score, or select candidates
+  - Does not enforce authority boundaries
+wip:
+- Decide whether empty families are permitted or always require at least one candidate
+- Define exact index type (u64, String, or abstract ordinal)
+- Clarify relationship between CandidateFamily and finite descent selector
+- Contract is WIP pending integration with descent and obstruction resolution
+- Membership witness hash validation depends on carrier set contract completion
+- May need sub-family extraction and composition operations

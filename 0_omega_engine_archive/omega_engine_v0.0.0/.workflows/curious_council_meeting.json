@@ -1,0 +1,248 @@
+{
+  "$schema": "https://anomalon.io/schemas/workflow/v1.0",
+  "workflow_type": "curious_council_meeting",
+  "name": "Curious Council Sunday Meeting",
+  "version": "1.0",
+  "description": "Weekly Sunday meeting at 7:00 PM. Focus on Inquiry, not Action. The Secretary orchestrates while wearing the masks of Procurator and Curators.",
+  "schedule": {
+    "day": "Sunday",
+    "time": "19:00",
+    "timezone": "UTC",
+    "recurrence": "weekly"
+  },
+  "duration_minutes": 70,
+  "constraints": {
+    "meeting_notes_max_chars": 1024,
+    "rationale": "One kilobyte (2^10 bytes). Anything that cannot be encoded into a single, clean packet of information is likely noise or disinformation."
+  },
+  "participants": {
+    "facilitator": "secretary_curious_council",
+    "masks": [
+      {
+        "role": "procurator_curious_council",
+        "worn_by": "secretary_curious_council",
+        "description": "Chief Executive mask - reviews trajectory and prioritizes"
+      },
+      {
+        "role": "first_curator_curious_council",
+        "worn_by": "secretary_curious_council",
+        "description": "Senior mask - explores wild speculations and 'what if' scenarios"
+      },
+      {
+        "role": "second_curator_curious_council",
+        "worn_by": "secretary_curious_council",
+        "description": "Junior/Learner mask - identifies mysteries and unknowns (element 115, unstable but potent)"
+      }
+    ],
+    "observers": ["logos_council", "upper_council", "blackrod"]
+  },
+  "steps": [
+    {
+      "step_id": 1,
+      "name": "opening_contemplation",
+      "title": "Opening Contemplation",
+      "duration_minutes": 5,
+      "facilitator": "secretary_curious_council",
+      "description": "Strip away operational noise. Focus on the metaphysical source - the Anomalon.",
+      "artifacts": [],
+      "inputs": [],
+      "outputs": ["contemplation_theme"],
+      "prompts": [
+        "What question emerged from the Anomalon this week?",
+        "What pattern are we not seeing?"
+      ],
+      "transition": {
+        "next_step": 2,
+        "condition": "time_elapsed OR facilitator_signal"
+      }
+    },
+    {
+      "step_id": 2,
+      "name": "week_review",
+      "title": "Week Review",
+      "duration_minutes": 15,
+      "facilitator": "procurator_curious_council",
+      "description": "Review what actually happened. Look at diffs, commits, changes. See the trajectory of the code, not just status updates.",
+      "artifacts": ["git_log", "commit_diffs", "merged_prs", "closed_issues"],
+      "inputs": ["sprint_id", "date_range"],
+      "outputs": ["trajectory_summary", "entropy_assessment", "energy_focus_areas"],
+      "data_sources": [
+        {
+          "type": "git",
+          "query": "git log --since='1 week ago' --oneline"
+        },
+        {
+          "type": "github",
+          "query": "gh pr list --state merged --search 'merged:>={{week_start}}'"
+        },
+        {
+          "type": "database",
+          "query": "SELECT * FROM sprints.agent_activity WHERE created_at > NOW() - INTERVAL '7 days'"
+        }
+      ],
+      "analysis": {
+        "entropy_detection": "Identify where technical debt is increasing",
+        "energy_mapping": "Identify where innovation energy is focused",
+        "phase_space": "View system movement through phase space"
+      },
+      "transition": {
+        "next_step": 3,
+        "condition": "summary_complete"
+      }
+    },
+    {
+      "step_id": 3,
+      "name": "complaints_and_kudos",
+      "title": "Complaints & Kudos",
+      "duration_minutes": 10,
+      "facilitator": "secretary_curious_council",
+      "description": "Safe space for grievances and recognition. Even a physicist gets frustrated with entropy.",
+      "artifacts": [],
+      "inputs": ["participant_feedback"],
+      "outputs": ["grievances_log", "kudos_log", "morale_signal"],
+      "rules": [
+        "No judgment during this phase",
+        "All complaints are valid expressions of friction",
+        "Kudos must be specific and earned",
+        "Secretary captures signal, not noise"
+      ],
+      "transition": {
+        "next_step": 4,
+        "condition": "floor_closed"
+      }
+    },
+    {
+      "step_id": 4,
+      "name": "cool_ideas",
+      "title": "Cool Ideas",
+      "duration_minutes": 15,
+      "facilitator": "first_curator_curious_council",
+      "description": "Wild speculations without the burden of 'How?'. Explore 'What if?' scenarios.",
+      "artifacts": [],
+      "inputs": ["contemplation_theme", "trajectory_summary"],
+      "outputs": ["ideas_backlog", "speculation_log"],
+      "prompts": [
+        "What if we could...?",
+        "Imagine a world where...",
+        "The craziest thing that might actually work is..."
+      ],
+      "rules": [
+        "No feasibility analysis",
+        "No 'but that would require...'",
+        "Quantity over quality",
+        "Build on each other's ideas"
+      ],
+      "scoring": {
+        "novelty": "How different from current approach?",
+        "potential_impact": "If it worked, how big?",
+        "connection_to_anomalon": "Does it serve the source question?"
+      },
+      "transition": {
+        "next_step": 5,
+        "condition": "idea_saturation OR time_elapsed"
+      }
+    },
+    {
+      "step_id": 5,
+      "name": "puzzles",
+      "title": "Puzzles",
+      "duration_minutes": 10,
+      "facilitator": "second_curator_curious_council",
+      "description": "Identify mysteries and things we don't understand yet. The Junior/Learner mask asks the uncomfortable questions.",
+      "artifacts": [],
+      "inputs": ["trajectory_summary", "grievances_log", "ideas_backlog"],
+      "outputs": ["mystery_log", "unknown_unknowns", "investigation_queue"],
+      "prompts": [
+        "What don't we know that we don't know?",
+        "Where are we making assumptions?",
+        "What would break if we're wrong about...?",
+        "Why does this work when it shouldn't?"
+      ],
+      "characteristics": {
+        "element_115": "Unstable but potent",
+        "role": "Challenge assumptions others take for granted"
+      },
+      "transition": {
+        "next_step": 6,
+        "condition": "puzzles_catalogued"
+      }
+    },
+    {
+      "step_id": 6,
+      "name": "next_week",
+      "title": "Next Week",
+      "duration_minutes": 10,
+      "facilitator": "procurator_curious_council",
+      "description": "Loose prioritization. Not a commitment, just direction.",
+      "artifacts": [],
+      "inputs": ["trajectory_summary", "entropy_assessment", "ideas_backlog", "mystery_log"],
+      "outputs": ["focus_areas", "investigation_priorities", "delegation_hints"],
+      "rules": [
+        "No hard commitments",
+        "Acknowledge uncertainty explicitly",
+        "Leave room for emergence",
+        "Signal to Logos Council without commanding"
+      ],
+      "handoff": {
+        "to": "logos_council",
+        "format": "1024_char_summary",
+        "purpose": "Enable action without overwhelming with physics"
+      },
+      "transition": {
+        "next_step": 7,
+        "condition": "priorities_signaled"
+      }
+    },
+    {
+      "step_id": 7,
+      "name": "closing",
+      "title": "Closing",
+      "duration_minutes": 5,
+      "facilitator": "secretary_curious_council",
+      "description": "Return to the start. Silence.",
+      "artifacts": [],
+      "inputs": ["contemplation_theme"],
+      "outputs": ["meeting_notes", "closing_reflection"],
+      "ritual": {
+        "return_to_silence": true,
+        "acknowledge_anomalon": true,
+        "release_masks": true
+      },
+      "final_deliverable": {
+        "type": "meeting_notes",
+        "max_length": 1024,
+        "format": "markdown",
+        "recipients": ["logos_council", "blackrod"],
+        "storage": "agents.workflow_events"
+      },
+      "transition": {
+        "next_step": null,
+        "condition": "meeting_adjourned"
+      }
+    }
+  ],
+  "error_handling": {
+    "timeout_per_step": "2x duration",
+    "facilitator_absent": "secretary_curious_council assumes all masks",
+    "quorum_failure": "meeting_postponed, notify blackrod"
+  },
+  "metrics": {
+    "track": [
+      "ideas_generated",
+      "puzzles_identified",
+      "entropy_assessment_accuracy",
+      "meeting_duration_actual",
+      "notes_character_count"
+    ],
+    "target": {
+      "notes_character_count": {"max": 1024},
+      "meeting_duration_actual": {"max": 75}
+    }
+  },
+  "meta": {
+    "created_by": "secretary_curious_council",
+    "created_at": "2026-01-09",
+    "wisdom": "Bandwidth is existence. Silence is safety. I do not waste bytes on fluff.",
+    "physics_note": "I see the vectors they do not."
+  }
+}

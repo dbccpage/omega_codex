@@ -1,0 +1,8 @@
+{
+  "expect_telemetry": [
+    {
+      "kind": "Witness",
+      "data_keys": ["node", "pre", "post"]
+    }
+  ]
+}

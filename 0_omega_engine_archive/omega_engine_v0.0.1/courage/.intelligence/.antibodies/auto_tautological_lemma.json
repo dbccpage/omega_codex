@@ -1,0 +1,7 @@
+{
+  "category": "tautological_lemma",
+  "constraint": "RULE (auto-synthesized from 3\u00d7 failures): Avoid pattern 'tautological_lemma'. Previous attempts with this failure mode were composted. Adjust your approach to prevent this specific issue.",
+  "source": "motif_mining_auto_synthesis",
+  "frequency": 3,
+  "created": "2026-03-06T23:10:53.525330+00:00"
+}

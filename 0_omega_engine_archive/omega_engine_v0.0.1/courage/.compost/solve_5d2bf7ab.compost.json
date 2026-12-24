@@ -1,0 +1,39 @@
+{
+  "original_file": "solve_5d2bf7ab.prompt",
+  "composted_at": "2026-03-05T16:56:57.658696+00:00",
+  "run_id": "5d2bf7ab-0b5e-470a-b76a-eb4e3c596047",
+  "fingerprint": "f57dd4161159064f",
+  "failure_categories": [
+    "tautological_lemma",
+    "missing_mathematical_constraints",
+    "missing_mathematical_structure",
+    "incorrect_codomain",
+    "abstracted_definition"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0.1,
+    "quality": 0.1,
+    "reason": "The formalization fails to accurately capture the mathematical statement of Lemma 4.2.1 and its underlying definitions. The lemma itself is a tautology, merely extracting components directly defined within the `CoboundaryLocal` structure (Axiom 1) rather than proving a consequence. Furthermore, critical mathematical properties and components are missing or incorrectly represented in the `CoveringPoset`, `BanachPresheaf`, and `CoboundaryLocal` definitions, rendering the entire formalization mathematically unsound and incomplete. A proof with a single logical gap is COMPOSTED, and this submission contains multiple fundamental gaps.",
+    "failure_modes": [
+      "tautological_lemma",
+      "missing_mathematical_constraints",
+      "missing_mathematical_structure",
+      "incorrect_codomain",
+      "abstracted_definition"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Definition",
+    "morphism_type": "MorphismType.Verify",
+    "entropy": 0.7240067422036094,
+    "coherence": 0.8314424635332253,
+    "decidability": 0.2759932577963906,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 0.55108837,
+    "entropy_bits": 1.61769801,
+    "l1_coherence": 4.96909921
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "catalog_version": "1.0.0",
+  "updated_at": "2026-04-07T00:00:00Z",
+  "domains": {
+    "semantic": {
+      "anti_morphisms": [
+        {
+          "anti_morphism_id": "am_sem_false_lemma_v1",
+          "display_name": "False Lemma",
+          "domain": "semantic",
+          "subdomain": "reasoning_correctness",
+          "failure_class": "false_lemma",
+          "failure_code": "SEM_FALSE_LEMMA",
+          "description": "A lemma is asserted or relied upon without being true, derivable, or licensed by prior support.",
+          "times_seen": 12,
+          "distinct_runs": 9,
+          "distinct_traces": 10,
+          "severity_summary": {
+            "avg": 3.6,
+            "max": 5
+          },
+          "score": 43.2,
+          "minimum_recurrence_required": 3,
+          "operatorizability": "offline_synthesis_only",
+          "candidate_operator_ids": [],
+          "runtime_action": "block",
+          "pharmacy_status": "not_operatorizable",
+          "notes": "Semantic defect class. Do not auto-rewrite at runtime."
+        },
+        {
+          "anti_morphism_id": "am_sem_begging_the_question_v1",
+          "display_name": "Begging the Question",
+          "domain": "semantic",
+          "subdomain": "logical_validity",
+          "failure_class": "begging_the_question",
+          "failure_code": "SEM_BEGGING_Q",
+          "description": "A node depends on a claim essentially identical to the target conclusion.",
+          "times_seen": 5,
+          "distinct_runs": 4,
+          "distinct_traces": 4,
+          "severity_summary": {
+            "avg": 4.5,
+            "max": 5
+          },
+          "score": 30.8,
+          "minimum_recurrence_required": 3,
+          "operatorizability": "diagnostic_only",
+          "candidate_operator_ids": [],
+          "runtime_action": "compost",
+          "pharmacy_status": "not_operatorizable"
+        },
+        {
+          "anti_morphism_id": "am_sem_semantic_detachment_v1",
+          "display_name": "Semantic Detachment",
+          "domain": "semantic",
+          "subdomain": "logical_validity",
+          "failure_class": "semantic_detachment",
+          "failure_code": "SEM_DETACH",
+          "description": "A claim introduces concepts not bound to the preceding problem space or dependencies.",
+          "times_seen": 3,
+          "distinct_runs": 2,
+          "distinct_traces": 3,
+          "severity_summary": {
+            "avg": 3.2,
+            "max": 4
+          },
+          "score": 10.4,
+          "minimum_recurrence_required": 3,
+          "operatorizability": "diagnostic_only",
+          "candidate_operator_ids": [],
+          "runtime_action": "block",
+          "pharmacy_status": "observe_only"
+        }
+      ]
+    }
+  }
+}

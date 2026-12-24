@@ -1,0 +1,98 @@
+--- yaml
+title: select_projection
+lambda: SQL-001
+tier: 0
+status: Coal
+logic_system: Relational Algebra - Product Projection
+substrate: AutoP
+version: 1
+---
+
+# SELECT - Product Projection (π_i)
+
+## SQL Syntax
+```sql
+SELECT col1, col2, ..., colN FROM R
+```
+
+## Categorical Definition
+
+The SELECT operator is the **product projection** π_i: R → R' where:
+- R = A₁ × A₂ × ... × Aₙ (full schema)
+- R' = Aᵢ₁ × Aᵢ₂ × ... × Aᵢₖ (projected schema)
+
+### Universal Property
+
+For product R = ∏ᵢ Aᵢ, the projection π_i: R → Aᵢ satisfies:
+
+```text
+For any morphism f: T → R,
+  π_i ∘ f: T → Aᵢ extracts the i-th component of f
+```
+
+## AutoP Operator Signature
+
+```atp
+operator SELECT<R: Relation, cols: [Attribute]> : R → π[cols](R)
+
+morphism project : (R, cols) → R'
+  where
+    schema(R') = { a ∈ schema(R) | a ∈ cols }
+    tuples(R') = { π[cols](t) | t ∈ tuples(R) }
+
+  proof preserves_cardinality :
+    |tuples(R')| = |tuples(R)|
+
+  proof is_projection :
+    project ∘ project = project
+```
+
+## Rust Primitive
+
+```rust
+crate::ascent::algebra::lambdas::l040::relational_primitives::projection
+```
+
+## Example
+
+```sql
+-- SQL
+SELECT name, age FROM employees
+
+-- AutoP
+morphism SelectNameAge : Employees → (Name ⊗ Age)
+  implement: projection(Employees, ["name", "age"])
+```
+
+## Tower Bridges
+
+```text
+down → L040 (Products - R = ∏ᵢ Aᵢ)
+       L000 (Composition - π can compose with other morphisms)
+up   → L060 (Functors - SELECT is functorial)
+       L071 (Topos - projection preserves subobject classifier)
+```
+
+## Invariant
+
+**Projection is idempotent:** π ∘ π = π
+
+If you project twice on the same columns, you get the same result.
+
+## Tests
+
+```atp
+proof test_projection_identity :
+  let R : Relation
+  let all_cols = schema(R)
+  assert projection(R, all_cols) ≅ R
+
+proof test_projection_composition :
+  let R : Relation
+  let cols1 = ["a", "b", "c"]
+  let cols2 = ["a", "b"]
+  let p1 = projection(R, cols1)
+  let p2 = projection(p1, cols2)
+  let direct = projection(R, cols2)
+  assert p2 ≅ direct  // π_AB ∘ π_ABC = π_AB
+```

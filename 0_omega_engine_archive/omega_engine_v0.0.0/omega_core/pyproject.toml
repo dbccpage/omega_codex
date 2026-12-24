@@ -1,0 +1,26 @@
+# --- yaml
+# title: pyproject
+# file_name: pyproject.toml
+# file_location: ~/anomalon/anomalon_kernel/omega_core/pyproject.toml
+# status: Goo
+# invariance_level: Tier 0
+# logic_system: Subobject Classifier (Omega)
+# substrate: TOML
+# ---
+
+[build-system]
+requires = ["maturin>=1.0,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "anomalon_core"
+version = "0.1.0"
+description = "Rust-accelerated core for the Anomalon Kernel (PyO3 bridge)"
+requires-python = ">=3.11"
+
+[tool.maturin]
+# Build the cdylib from Cargo.toml in this directory
+manifest-path = "Cargo.toml"
+# Install into the top-level site-packages so `from anomalon_core import ...` works
+module-name = "anomalon_core"
+features = ["pyo3/extension-module"]

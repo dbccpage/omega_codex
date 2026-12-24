@@ -1,0 +1,4 @@
+{"tantra_id": 1, "tantra_class": "Kriya Tantra", "tibetan_name": null, "characteristics": ["Outer action", "Ritual purity", "Beginning level"], "major_deities": null, "practices": null, "h_weight": 0.6, "f_weight": 0.6, "s_weight": 0.6}
+{"tantra_id": 2, "tantra_class": "Charya Tantra", "tibetan_name": null, "characteristics": ["Action and yoga balanced"], "major_deities": null, "practices": null, "h_weight": 0.6, "f_weight": 0.5, "s_weight": 0.7}
+{"tantra_id": 3, "tantra_class": "Yoga Tantra", "tibetan_name": null, "characteristics": ["Inner yoga emphasized"], "major_deities": null, "practices": null, "h_weight": 0.7, "f_weight": 0.4, "s_weight": 0.8}
+{"tantra_id": 4, "tantra_class": "Anuttarayoga Tantra", "tibetan_name": null, "characteristics": ["Highest yoga", "Deity yoga", "Completion stage"], "major_deities": null, "practices": null, "h_weight": 0.7, "f_weight": 0.4, "s_weight": 0.9}

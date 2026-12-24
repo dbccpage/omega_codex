@@ -1,0 +1,163 @@
+{
+  "$schema": "https://anomalon.io/schemas/workflow/v1.0",
+  "workflow_type": "sprint_execution",
+  "name": "Sprint Execution",
+  "version": "1.0",
+  "description": "Event-driven sprint execution. Transitions triggered by PR merges, test passes, and review completions. All agents submit activation/deactivation evaluations.",
+  "trigger": "sprint_planning_review_approved",
+  "duration_days": 7,
+  "orchestrator": "scrum_master",
+  "oversight": "blackrod",
+  "transition_model": "event_driven",
+  "participants": {
+    "scrum_master": "scrum_master",
+    "developers": ["developers", "sadc_developer", "db_specialist", "ui_specialist"],
+    "reviewers": ["reviewer", "security"],
+    "testers": ["tester", "test_runner"],
+    "devops": ["devops", "build_validator", "linter"]
+  },
+  "inputs": {
+    "required": ["approved_sprint_plan", "user_stories"],
+    "from_workflow": "sprint_planning_review"
+  },
+  "steps": [
+    {
+      "step_id": 1,
+      "name": "sprint_kickoff",
+      "title": "Sprint Kickoff",
+      "trigger": "workflow_start",
+      "description": "Scrum master activates and distributes work.",
+      "agent": "scrum_master",
+      "evaluation": {
+        "type": "self_evaluation_at_activation",
+        "template_id": "aebc1ff6-2f15-4aea-8c38-30bd822f3303"
+      },
+      "actions": [
+        "Load sprint plan",
+        "Create task assignments",
+        "Notify assigned agents"
+      ],
+      "outputs": ["task_assignments", "sprint_board_initialized"],
+      "transition": {"next_step": 2, "condition": "kickoff_complete"}
+    },
+    {
+      "step_id": 2,
+      "name": "development_cycle",
+      "title": "Development Cycle",
+      "trigger": "task_assigned",
+      "description": "Iterative development with event-driven transitions.",
+      "loop": true,
+      "loop_until": "all_stories_complete",
+      "sub_steps": [
+        {
+          "sub_step": "agent_spawn",
+          "trigger": "task_started",
+          "evaluation": {
+            "type": "self_evaluation_at_activation",
+            "template_id": "aebc1ff6-2f15-4aea-8c38-30bd822f3303"
+          }
+        },
+        {
+          "sub_step": "implementation",
+          "trigger": "agent_active",
+          "agents": ["developers", "sadc_developer", "db_specialist", "ui_specialist"]
+        },
+        {
+          "sub_step": "pr_created",
+          "trigger": "code_pushed",
+          "event": "github.pull_request.opened"
+        },
+        {
+          "sub_step": "ci_validation",
+          "trigger": "pr_created",
+          "agents": ["linter", "build_validator", "test_runner"],
+          "parallel": true,
+          "events": ["ci.lint.complete", "ci.build.complete", "ci.test.complete"]
+        },
+        {
+          "sub_step": "ci_review_feedback",
+          "trigger": "ci_passed",
+          "description": "Parse automated reviewer comments (Copilot, code-quality bots) and fix actionable items before human code review.",
+          "actions": [
+            "Run python scripts/ci_review_parser.py --pr <number>",
+            "Fix all actionable items from bot feedback",
+            "Push fixes before requesting human review"
+          ],
+          "events": ["ci.review_feedback.parsed"]
+        },
+        {
+          "sub_step": "code_review",
+          "trigger": "ci_review_feedback_resolved",
+          "agents": ["reviewer"],
+          "evaluation": {
+            "type": "peer_review",
+            "template_id": "peer_review_template"
+          }
+        },
+        {
+          "sub_step": "security_review",
+          "trigger": "review_requested",
+          "agents": ["security", "security_scanner"],
+          "condition": "if_security_relevant"
+        },
+        {
+          "sub_step": "pr_merged",
+          "trigger": "review_approved",
+          "event": "github.pull_request.merged"
+        },
+        {
+          "sub_step": "agent_despawn",
+          "trigger": "task_complete",
+          "evaluation": {
+            "type": "self_evaluation_at_deactivation",
+            "template_id": "56d631b7-f61b-4d65-b24e-7d12bcb14656"
+          }
+        }
+      ],
+      "outputs": ["completed_stories", "merged_prs", "test_results"],
+      "transition": {"next_step": 3, "condition": "all_stories_complete"}
+    },
+    {
+      "step_id": 3,
+      "name": "sprint_closeout",
+      "title": "Sprint Closeout",
+      "trigger": "stories_complete",
+      "description": "Final validation and sprint closure.",
+      "agents": ["scrum_master", "blackrod"],
+      "actions": [
+        "Verify all PRs merged",
+        "Confirm test coverage",
+        "Update sprint status",
+        "Prepare retrospective data"
+      ],
+      "outputs": ["sprint_summary", "velocity_metrics", "retrospective_data"],
+      "transition": {"next_step": null, "condition": "closeout_complete"}
+    }
+  ],
+  "events": {
+    "listen_for": [
+      "github.pull_request.opened",
+      "github.pull_request.merged",
+      "github.pull_request.closed",
+      "ci.lint.complete",
+      "ci.build.complete",
+      "ci.test.complete",
+      "ci.security.complete",
+      "review.approved",
+      "review.changes_requested"
+    ]
+  },
+  "handoff": {
+    "to": "sprint_devops_review",
+    "artifacts": ["sprint_summary", "velocity_metrics", "all_evaluations"]
+  },
+  "escalation": {
+    "blocker_detected": "notify_blackrod",
+    "ci_failure_threshold": 3,
+    "review_timeout_hours": 24
+  },
+  "meta": {
+    "created_by": "sprint_012_workflow_design",
+    "model": "event_driven"
+  }
+}

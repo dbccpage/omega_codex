@@ -1,0 +1,87 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:ring:v0.1.0
+title: Ring Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: ring
+  symbol: (R, +, *, 0, 1) or simply R
+  ascii_symbol: ring
+  notation: (R, +, *, 0, 1) or simply R
+  domain:
+  - 'underlying_set: R (the set of ring elements)'
+  - 'addition: +: R x R -> R (binary operation)'
+  - 'multiplication: *: R x R -> R (binary operation)'
+  - 'additive_identity: 0 in R (identity for +)'
+  - 'multiplicative_identity: 1 in R (identity for *)'
+  codomain:
+    description: 'A tuple (R, +, *, 0, 1) where R is the underlying set, + is addition, * is multiplication, 0 is the additive identity, and 1 is the multiplicative identity.
+
+      '
+requirements:
+  required_structures:
+  - (R, +, 0) must form an abelian group
+  - (R, *, 1) must form a monoid
+  - Multiplication must distribute over addition from both sides
+  - Carrier set and operations must be content-addressed
+  - Ring characteristic must be computed and recorded
+laws:
+- 'For all a, b in R: a + b is in R'
+- 'For all a, b, c in R: (a + b) + c = a + (b + c)'
+- 'For all a in R: a + 0 = 0 + a = a'
+- 'For all a in R: there exists -a in R such that a + (-a) = 0'
+- 'For all a, b in R: a + b = b + a'
+- 'For all a, b in R: a * b is in R'
+- 'For all a, b, c in R: (a * b) * c = a * (b * c)'
+- 'For all a in R: a * 1 = 1 * a = a'
+- 'For all a, b, c in R: a * (b + c) = a * b + a * c'
+- 'For all a, b, c in R: (a + b) * c = a * c + b * c'
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Ring operations are deterministic
+  - Operation tables use canonical serialization
+  - Axiom checking is deterministic
+negative_tests:
+- Carrier where (R,+) is not an abelian group must be rejected
+- Carrier where * is not associative must be rejected
+- Carrier where distributivity fails must be rejected
+- Declared characteristic not matching computed value must be rejected
+- Ring claimed commutative but with a*b != b*a must be rejected
+- Ring artifact claiming authority must be rejected
+- Ring artifact claiming admissibility must be rejected
+doctrine:
+  summary: 'A Ring (R, +, *, 0, 1) is one of the most fundamental algebraic structures. It consists of a set R with two binary operations: addition (+) forming an abelian group (R, +, 0) with identity 0, and multiplication (*) forming a monoid (R, *, 1) with identity 1. Multiplication distributes over addition from both sides: a*(b+c) = a*b + a*c and (a+b)*c = a*c + b*c. This contract follows the convention that rings are unital (have multiplicative identity 1). Commutativity of multiplication is not assumed; commutative rings are a special case.'
+  non_role:
+  - Field-specific properties (separate field contract)
+  - Module theory over the ring (separate module contract)
+  - Ideal theory (separate ideal contract)
+  - Customer-facing claims about ring properties
+wip:
+- Should we support non-unital rings (rngs) as a variant?
+- How to efficiently represent infinite rings (Z, Q, R, C)?
+- Should graded rings be a separate contract or a parameterization?
+- Currently assumes unital rings (with multiplicative identity 1)
+- Finite rings can be fully validated via operation tables
+- Infinite rings require symbolic/axiomatic validation
+- Graded rings, filtered rings, and differential graded rings deferred
+- Non-unital rings (rngs) deferred to future version

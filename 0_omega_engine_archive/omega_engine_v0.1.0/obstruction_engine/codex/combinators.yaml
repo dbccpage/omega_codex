@@ -1,0 +1,3 @@
+name: combinators
+emoji: 🔀
+description: Contains stateless operadic combinators (like the Y-Combinator) allowing loops, recursion, and tree sequences of morphisms without holding execution state or violating mathematical axioms.

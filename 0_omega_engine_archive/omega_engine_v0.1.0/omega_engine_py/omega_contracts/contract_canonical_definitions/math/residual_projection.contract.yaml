@@ -1,0 +1,172 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:residual_projection:v1.0.0
+title: Residual projection
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts:
+    - urn:omega:math:phi1_obstruction_mass:v1.0.0
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+doctrine:
+  summary: Selects a canonical minimal-norm representative of a Q¹ class.
+  symbol: R
+  ascii_symbol: ResidualProjection
+  formula: R(x) = x - d₀α*
+  operator_class_symbol: R
+  1. Contract metadata:
+    title: Residual projection
+    version: 0.1.0
+    object_type: canonical_representative_operator
+  2. Mathematical object / functional role:
+    role: Selects a canonical minimal-norm representative of a Q¹ class.
+    purpose: Turns a relation-valued optimization into a replayable operator only when a deterministic
+      tie policy is declared.
+    non_role:
+    - Does not change the Q¹ class.
+    - Does not repair by itself.
+    - Does not classify policy admissibility.
+    - Does not issue certificates.
+    - Does not terminalize.
+    - Does not produce customer-facing claims.
+  3. Domain and codomain:
+    domain: x ∈ C¹ with B¹ and Φ₁ optimization problem
+    codomain: canonical residual representative in the same Q¹ class
+    representative_selector: R is a section-like representative selector for Q¹ classes when TieR is deterministic.
+  4. Required structures:
+    required:
+    - valid cochain layer
+    - B¹ exact repair space
+    - Φ₁ optimization problem
+    - weighted norm profile
+    - deterministic TieR
+    - quotient class preservation witness
+    optional:
+    - α* witness
+    - primal optimization transcript
+    - dual witness
+    - saturation witness
+  5. Definition:
+    formula: R(x)=x-d₀α* where α* solves min_α ||x-d₀α||_{1,w}.
+    sign_convention: Minus convention for minimization; compatible with E plus convention via α↦-α.
+    relation_without_tie: Without TieR, R is relation-valued over all optimal residuals.
+    deterministic_operator: With TieR, R is a function.
+    canonical_residual: R(x) is the selected Φ₁-minimizing representative of [x].
+  6. Laws and invariants:
+    class_preservation: '[R(x)] = [x] in Q¹.'
+    minimality: '||R(x)||_{1,w}=Φ₁([x]).'
+    idempotence: R(R(x))=R(x) when TieR is deterministic.
+    exact_absorption: R ∘ E_β = R for every exact repair action E_β under the same layer and deterministic
+      TieR.
+    non_commutation_warning: E_β ∘ R need not equal R unless E_β is trivial on representatives.
+    relation_warning: Without TieR, laws hold for the optimal residual set, not for a single deterministic
+      output.
+  7. Equality / equivalence rules:
+    representative_equality: R outputs compare as C¹ vectors under fixed basis.
+    relation_equality: Without TieR, equality is equality of optimal residual sets.
+    tie_policy_equality: Different TieR policies may select different canonical representatives with the
+      same Φ₁ value.
+    quotient_equality: All R outputs remain in the original Q¹ class.
+  8. Replay / determinism requirements:
+    requirements:
+    - TieR hash.
+    - Optimization replay or exact solve artifact.
+    - α* witness if exported.
+    - Quotient class witness.
+    - Layer hash.
+    - B¹ hash.
+    - Weight profile hash.
+    - Tolerance profile if approximate.
+    - Dual feasibility/saturation replay if dual witness is claimed.
+  9. Relationship to other Omega primitives:
+    relationships:
+      operator_class: R belongs to operator class R.
+      not_M: R is not M when it preserves quotient class and minimality.
+      E: 'R absorbs prior exact repair: R∘E=R.'
+      Q1: R selects a representative of a Q¹ class; it is not itself a quotient class.
+      Phi1: R realizes the Φ₁ minimal norm.
+      Xi: Ξ depends on deterministic h₁*=R(x) when used.
+      TieR: TieR is required to make R replayable as an operator.
+  10. Rust descriptor shape:
+    sketch: "pub struct ResidualProjectionDescriptor {\n    pub layer_hash: String,\n    pub b1_hash:\
+      \ String,\n    pub phi1_problem_hash: String,\n    pub weight_profile_hash: String,\n    pub tie_policy_hash:\
+      \ String,\n    pub alpha_witness_hash: Option<String>,\n    pub optimization_artifact_hash: Option<String>,\n\
+      \    pub dual_witness_hash: Option<String>,\n    pub tolerance_profile_hash: Option<String>,\n}\n"
+  11. Negative definition tests:
+    tests:
+    - R claimed without tie policy.
+    - R changes quotient class.
+    - R output not minimal.
+    - R used as deterministic when multiple optima exist.
+    - R claimed without Φ₁ optimization problem.
+    - Different TieR policies silently mixed.
+    - E∘R incorrectly assumed equal to R.
+    - Approximate optimization treated as exact without tolerance profile.
+    - R mislabeled as M despite quotient preservation and minimality.
+    - R admitted despite missing minimality witness.
+  12. Open questions / WIP status:
+    wip:
+    - Canonical TieR registry.
+    - Exact LP certificate interface.
+    - TieR equivalence and versioning.
+    - Approximate optimization admissibility boundaries.
+  compact_yaml:
+    RESIDUAL_PROJECTION_CONTRACT:
+      symbol: R
+      ascii_symbol: ResidualProjection
+      operator_class_symbol: R
+      formula: R(x)=x-d₀α*
+      status: mathematical_definition_wip
+      authority_effect: none
+      customer_claim_allowed: false
+      domain: x∈C¹ with B¹/Φ₁ problem
+      codomain: canonical representative in [x]
+      required_structures:
+      - valid layer
+      - Φ₁ problem
+      - B¹
+      - weighted norm
+      - TieR
+      - quotient preservation
+      definition: minimal-norm representative selected by deterministic tie policy
+      laws:
+      - class preserving
+      - minimal
+      - idempotent with TieR
+      - R∘E=R
+      - E∘R not generally R
+      forbidden_interpretations:
+      - deterministic without TieR
+      - mutation
+      - policy decision
+      - quotient class itself
+      - repair by itself
+      relationships:
+      - operator class R
+      - not M when class-preserving and minimal
+      - realizes Φ₁
+      - feeds Ξ as h₁*
+      negative_tests:
+      - missing TieR
+      - class changed
+      - not minimal
+      - multiple optima unhandled
+      - TieR policies mixed
+      - approximate treated as exact
+      open_questions:
+      - TieR registry
+      - exact LP certificate interface
+      - TieR versioning

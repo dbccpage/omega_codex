@@ -1,0 +1,35 @@
+{
+  "original_file": "solve_de301387.prompt",
+  "composted_at": "2026-03-05T06:44:31.686225+00:00",
+  "run_id": "de301387-2130-4f5f-80bf-40157382570e",
+  "fingerprint": "823667f0380db435",
+  "failure_categories": [
+    "unsound_axiom",
+    "false_lemma",
+    "flawed_proof_strategy"
+  ],
+  "verdict": {
+    "verdict": "COMPOSTED",
+    "epistemic_value": 0.0,
+    "quality": 0.0,
+    "reason": "The submission introduces an inconsistent axiom (`skip_proof`) to bypass proofs, rendering the logical environment unsound. Additionally, the intermediate lemma `nondeg_implies_varying_generator` is mathematically false, and the proof strategy for the main theorem relies on an incorrect assumption about the second derivative of the embedding.",
+    "failure_modes": [
+      "unsound_axiom",
+      "false_lemma",
+      "flawed_proof_strategy"
+    ]
+  },
+  "perception": {
+    "prompt_class": "PromptClass.Definition",
+    "morphism_type": "MorphismType.Compute",
+    "entropy": 0.7381492822482599,
+    "coherence": 0.799373040752351,
+    "decidability": 0.26185071775174007,
+    "hostility": 0.0
+  },
+  "sbe": {
+    "purity": 0.60731202,
+    "entropy_bits": 1.41680523,
+    "l1_coherence": 3.86847454
+  }
+}

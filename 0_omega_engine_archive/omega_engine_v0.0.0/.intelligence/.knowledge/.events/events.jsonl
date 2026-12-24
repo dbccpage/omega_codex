@@ -1,0 +1,6 @@
+DEPRECATED: This location is not the canonical event log.
+
+Canonical location: anomalon_kernel/.events/events.jsonl
+Runtime event logs are generated locally and excluded from source control via .gitignore.
+Domain-specific event logs (e.g., ukraine_war) remain in their respective directories.
+Verified by Omega Collapse: 2026-02-15

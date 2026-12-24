@@ -1,0 +1,78 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:annihilator_constraint:v0.1.0
+title: AnnihilatorConstraint Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: annihilator_constraint
+  symbol: 'f in Ann(S) : f(s) = 0 for all s in S'
+  ascii_symbol: annihilator_constraint
+  notation: 'f in Ann(S) : f(s) = 0 for all s in S'
+  domain:
+  - 'ambient_space: vector_space_V'
+  - 'subspace: subspace_S_of_V'
+  - 'functional: element_f_in_dual_V_star'
+  - 'field: scalar_field_K'
+  codomain:
+    description: 'A triple (f, S, V) where V is a vector space, S is a subspace of V, and f is a functional in V* that vanishes on S.
+
+      '
+requirements:
+  required_structures:
+  - f(s) = 0 for all basis vectors s of S
+  - f is a linear functional on V
+  - S is a valid subspace of V
+  - dim(Ann(S)) = dim(V) - dim(S) is consistent
+  - Artifact hash is deterministically computed
+laws:
+- f(s) = 0 for all s in the subspace S
+- f is a linear functional V -> K
+- S is a subspace of V (closed under addition and scalar multiplication)
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Evaluation f(s) uses canonical field arithmetic
+  - Rechecking must reproduce vanishing_witness_hash
+relationships:
+- urn:math:contract:VectorSpace:v0.1.0 serves as Ambient vector space V
+- urn:math:contract:DualSpace:v0.1.0 serves as Dual space V* containing the functional f
+- urn:math:contract:LinearMap:v1.0.0 serves as f is a linear map V -> K
+negative_tests:
+- Functional that does not vanish on S must be rejected
+- Non-linear map must be rejected
+- S not closed under addition/scalar multiplication must be rejected
+- Artifact claiming authority must be rejected
+doctrine:
+  summary: 'An annihilator constraint records the fact that a functional f in V* (dual space) annihilates a subspace S of V, meaning f(s) = 0 for all s in S. Equivalently, f lies in the annihilator Ann(S) = {g in V* : g(s) = 0 for all s in S}. This structure encodes orthogonality in duality theory, complementary slackness in LP, and vanishing conditions in obstruction calculus.'
+  non_role:
+  - Computing annihilators (this contract validates, not computes)
+  - LP solving or optimization (separate contracts)
+  - Full duality pairing computation (separate bilinear form contract)
+  - Policy decisions based on annihilator membership
+wip:
+- Should the contract support annihilators of submodules over rings (not just vector spaces)?
+- How to handle infinite-dimensional annihilators?
+- Relationship to complementary slackness witnesses in LP duality?
+- Currently targets finite-dimensional vector spaces
+- Annihilator computation is not in scope (validation only)
+- Connection to obstruction cocycles and LP duality is structural, not computational
+- Bidual embedding and reflexivity are separate concerns

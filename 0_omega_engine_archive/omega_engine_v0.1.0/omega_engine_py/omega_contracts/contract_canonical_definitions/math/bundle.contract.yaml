@@ -1,0 +1,91 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:bundle:v0.1.0
+title: Bundle Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: bundle
+  symbol: (E, B, pi, F)
+  ascii_symbol: bundle
+  notation: (E, B, pi, F)
+  domain:
+  - 'base_space: topological_space_or_carrier'
+  - 'total_space: topological_space_or_carrier'
+  - 'projection: map_pi_E_to_B'
+  - 'fiber_schema: schema_for_fibers'
+  - 'local_trivialization_cover: optional_cover_of_base'
+  - 'field_spec: optional_field_for_vector_bundles'
+  - 'rank: optional_constant_rank'
+  codomain:
+    description: 'Total space E with projection pi: E -> B and fiber schema F'
+requirements:
+  required_structures:
+  - Projection map pi is total on E
+  - All projection values are in base space B
+  - All fibers conform to declared fiber schema
+  - Fibers are nonempty when required by bundle kind
+  - If rank is declared, all fibers have that rank
+  - StructureArtifact hash is deterministic from bundle data
+laws:
+- pi is defined for all elements of E
+- pi(e) is in B for all e in E
+- For each b in B, pi^{-1}(b) conforms to fiber schema F
+- If required by bundle kind, all fibers are nonempty
+- If rank is declared, all fibers have the same dimension
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - All space and map hashes are fixed
+  - Projection map is content-addressed
+  - Fiber extraction is deterministic
+  - Recomputing fibers pi^{-1}(b) from same projection data and base carrier must reproduce same fiber hashes and bundle artifact hash
+relationships:
+- urn:math:contract:Set:v1.0.0 serves as base_and_total_spaces
+- urn:math:contract:Map:v1.0.0 serves as projection_map
+- urn:math:contract:Schema:v1.0.0 serves as fiber_schema
+- urn:math:contract:Field:v0.1.0 serves as field_for_vector_bundles
+- urn:math:contract:Cover:v1.0.0 serves as local_trivialization_cover
+negative_tests:
+- Projection value not in base space must be rejected
+- Total space element without projection value must be rejected
+- Fiber not conforming to schema must be rejected
+- Constant rank claim with unequal fiber ranks must be rejected
+- Artifact claiming authority or admissibility must be rejected
+- Same inputs with different projection must produce different hashes
+doctrine:
+  summary: 'Bundle records a finite or locally finite family of fibers over a base carrier with a projection map pi: E -> B and declared fiber schema. Bundles organize fiberwise data over base points. They support sections, transition functions, trivializations, vector bundles, sheaves, connections, and geometry contracts. This contract records the bundle structure only.'
+  non_role:
+  - Classifying admissibility or policy decisions
+  - Emitting certificates or customer-facing claims
+  - Topology and smoothness (handled by dependent contracts)
+  - Sheaf cohomology (separate contract)
+  - Connection and curvature (separate contract)
+wip:
+- Decide final split between generic Bundle, FiberBundle, and VectorBundle
+- Define topology and smoothness only through dependent contracts
+- How to encode local trivializations (chart maps, transition functions)?
+- Should we require explicit fiber schema or allow implicit schema from examples?
+- Currently records bundle structure only, no topology or smoothness
+- Local trivializations are declared by cover hash but not yet validated
+- Vector bundle features (field, rank) are optional and validated when provided
+- Fiber schema enforcement depends on Schema contract (to be defined)
+- Pullback and product operations return hashes, actual construction in separate contract

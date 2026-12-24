@@ -1,0 +1,2 @@
+"# Canonical Vocabulary: Anomalon Architecture\n\n## Type Hierarchy\n\n```text\nBaseType\n├── State       (BaseType used as engine-evolving object)\n├── Artifact    (BaseType used as output / record / certificate)\n├── Candidate   (BaseTy
+<truncated 6494 bytes>

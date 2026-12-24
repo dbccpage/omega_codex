@@ -1,0 +1,148 @@
+{
+  "audit_target": "039 - Computatorium Dei (v001 Python + 10_gut_toe_bounties Markdown + Rust modules)",
+  "timestamp": "2026-03-18T08:48:00Z",
+  "agent": "RED — Epistemic Deconstruction",
+  "audit_scope": {
+    "python_files": 28,
+    "markdown_files": 8,
+    "rust_files_prior": 4,
+    "total_files_audited": 40
+  },
+  "total_violations": 135,
+  "severity_breakdown": {
+    "critical": 8,
+    "high": 23,
+    "medium": 56,
+    "low": 48
+  },
+  "category_breakdown": {
+    "security_sys_path_injection": 6,
+    "semiotic_drift": 30,
+    "topological_defects": 18,
+    "hamiltonian_violations": 9,
+    "numerical_stability": 21,
+    "import_hygiene": 16,
+    "path_drift": 5,
+    "rigor_gaps": 7,
+    "consistency_violations": 5,
+    "notation_inconsistency": 3,
+    "dead_references": 3,
+    "weak_assertions": 14,
+    "logic_errors": 16,
+    "panic_risks": 6,
+    "performance": 3
+  },
+  "critical_findings": [
+    {
+      "id": "CRIT-001",
+      "file": "bounty_600_gauge_presheaf_gut_prompt.md",
+      "lines": "150-152",
+      "type": "semiotic_drift",
+      "description": "ATP spec truncates coupling constants to integers: alpha_1_inv=59 (59.0), alpha_2_inv=29 (29.6), alpha_3_inv=8 (8.5). RG flow will use wrong values — triangle areas and unification scales are incorrect."
+    },
+    {
+      "id": "CRIT-002",
+      "file": "bounty_602_dimensional_reduction_prompt.md",
+      "line": 77,
+      "type": "semiotic_drift",
+      "description": "si_value proof: h=6626070150 — mantissa without exponent. Formula h=alpha*l^2/t with alpha_EM+Planck units yields 3.53e-29, not 6.63e-34. Framework alpha != alpha_EM."
+    },
+    {
+      "id": "CRIT-003",
+      "file": "bounty_602_dimensional_reduction_prompt.md",
+      "line": 91,
+      "type": "semiotic_drift",
+      "description": "si_value proof: G=66743 — mantissa without exponent (G=6.6743e-11). Off by 15 orders of magnitude."
+    },
+    {
+      "id": "CRIT-004",
+      "file": "rg_fixed_point.rs",
+      "line": 147,
+      "type": "logic_error",
+      "description": "spectral_coarse_grain uses Fiedler vector on potentially disconnected graphs. For disconnected graphs the Fiedler vector is undefined — fallback grabs LARGEST eigenvalue's eigenvector (opposite of intended)."
+    },
+    {
+      "id": "CRIT-005",
+      "file": "rg_fixed_point.rs",
+      "line": 650,
+      "type": "logic_error",
+      "description": "wave_equation_step has no CFL stability check. On irregular graphs, spectral radius may exceed 1 causing exponential blowup. Test at line 1484 computes ratio but asserts nothing."
+    },
+    {
+      "id": "CRIT-006",
+      "file": "coboundary.rs",
+      "line": 397,
+      "type": "logic_error",
+      "description": "H1 computation uses beta_1=E-V+C (real Betti number) but claims Z2 coefficients. For bipartite graphs like squares, the real and Z2 Betti numbers differ. Conflates graph Betti number with Z2 cohomology."
+    },
+    {
+      "id": "CRIT-007",
+      "file": "autopoietic_iterator.rs",
+      "line": 206,
+      "type": "logic_error",
+      "description": "Autopoietic iterator claims monotone decrease (Paper 018 Theorem 3.1) but uses Gauss-Seidel updates. Subdivision before optimization can increase total l1 norm. Monotonicity NOT guaranteed."
+    },
+    {
+      "id": "CRIT-008",
+      "file": "coboundary.rs",
+      "line": 393,
+      "type": "logic_error",
+      "description": "BFS 2-coloring disagreement count: self-loops always register as disagreements (u==u implies same color), inflating odd-cycle count."
+    }
+  ],
+  "systemic_patterns": [
+    {
+      "pattern": "sys.path injection (4 files)",
+      "files": ["01_fourier_born_bridge.py", "02_transform_falsification.py", "04_born_rule_inevitability.py", "06_phase_symmetry.py"],
+      "severity": "high",
+      "fix": "Replace with package-relative imports"
+    },
+    {
+      "pattern": "Hardcoded PASS/FAIL without verification (3 files)",
+      "files": ["02_transform_falsification.py", "04_born_rule_inevitability.py", "05_non_normal_falsification.py"],
+      "severity": "high",
+      "fix": "Add tolerance-based comparison logic"
+    },
+    {
+      "pattern": "Tautological Bell test (2 files)",
+      "files": ["02_kill_tests.py", "04_bell_test.py"],
+      "severity": "high",
+      "fix": "Implement actual correlator from section data instead of analytic formula"
+    },
+    {
+      "pattern": "Ring topology corruption after subdivision (3 files)",
+      "files": ["01_dynamic_graph.py", "02_zero_crossing_fracture.py", "03_invariance_tester.py"],
+      "severity": "high",
+      "fix": "Use explicit adjacency structure updated during subdivision"
+    },
+    {
+      "pattern": "Unused sys import (8 files)",
+      "files": ["01_wave_sim.py", "02_wave_sweep.py", "01_dynamic_graph.py", "02_zero_crossing_fracture.py", "03_invariance_tester.py", "07_rg_normality_attractor.py", "01_spectral_rg_test.py", "02_universality_sweep.py"],
+      "severity": "low",
+      "fix": "Remove unused imports"
+    },
+    {
+      "pattern": "v001/ path drift in bounty docs (4 files)",
+      "files": ["bounty_600_gauge_presheaf_gut.md", "bounty_601_qm_gr_anomalon.md", "bounty_602_dimensional_reduction.md", "bounty_603_bell_tsirelson.md"],
+      "severity": "high",
+      "fix": "Remove v001/ prefix from Python script references"
+    },
+    {
+      "pattern": "Assertion-free Rust tests (12 tests)",
+      "files": ["rg_fixed_point.rs"],
+      "severity": "high",
+      "fix": "Add at minimum NaN/Inf checks and expected-value assertions"
+    },
+    {
+      "pattern": "partial_cmp().unwrap() panic risk (8 sites in rg_fixed_point.rs, 1 in autopoietic_iterator.rs)",
+      "severity": "high",
+      "fix": "Use .unwrap_or(Ordering::Equal) or total_cmp()"
+    },
+    {
+      "pattern": "Non-deterministic HashSet iteration (2 sites in rg_fixed_point.rs)",
+      "files": ["rg_fixed_point.rs lines 127, 261"],
+      "severity": "medium",
+      "fix": "Sort edges after collecting from HashSet"
+    }
+  ]
+}

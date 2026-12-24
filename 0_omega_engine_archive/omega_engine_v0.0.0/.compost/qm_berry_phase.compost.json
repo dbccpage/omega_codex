@@ -1,0 +1,24 @@
+{
+  "original_file": "qm_berry_phase.py",
+  "composted_at": "2026-02-18T22:32:43.614187+00:00",
+  "verdict": {
+    "file_name": "qm_berry_phase.py",
+    "file_path": "C:\\Users\\a343o\\source\\repos\\anomalon\\anomalon_kernel\\application\\engines\\hardened_lambdas\\qm_berry_phase.py",
+    "survives": false,
+    "sbe_score": 1.0,
+    "code_comment_ratio": 7.3,
+    "duplication_ratio": 0.4,
+    "morphism_count": 5,
+    "import_count": 4,
+    "code_lines": 146,
+    "total_lines": 207,
+    "domain": "physics",
+    "digest": "d21bb6d9a53ec302",
+    "reasons": [
+      "Duplication 0.40 > 0.3"
+    ],
+    "categorical_flags": [
+      "partial_morphism"
+    ]
+  }
+}

@@ -1,0 +1,2 @@
+"# BaseType Contract\n\n## Core Definition\n\n> A BaseType is a non-executable, schema-bound structural data object with explicit fields and declared invariants, supporting only validation and trivial projection, and containing no embedded execution logic,
+<truncated 2924 bytes>

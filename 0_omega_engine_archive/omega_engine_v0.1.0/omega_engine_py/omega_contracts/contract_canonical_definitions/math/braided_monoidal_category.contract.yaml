@@ -1,0 +1,79 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:braided_monoidal_category:v0.1.0
+title: Braided Monoidal Category Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: braided_monoidal_category
+  symbol: (C, ⊗, I, α, λ, ρ, c)
+  ascii_symbol: braided_monoidal_category
+  notation: (C, ⊗, I, α, λ, ρ, c)
+  domain:
+  - 'monoidal_category: underlying monoidal category structure'
+  - 'braiding: natural isomorphism c_{X,Y}: X ⊗ Y ≅ Y ⊗ X'
+  - 'braiding_inverse: inverse c^{-1}_{X,Y}: Y ⊗ X ≅ X ⊗ Y'
+  codomain:
+    description: Monoidal category with braiding natural isomorphism
+requirements:
+  required_structures:
+  - The underlying monoidal category must satisfy all monoidal axioms
+  - The braiding c must be a natural isomorphism
+  - The braiding must satisfy both hexagon axioms
+  - Each component c_{X,Y} must have an inverse c^{-1}_{X,Y}
+laws:
+- 'For f: X → X'', g: Y → Y'': (g ⊗ f) ∘ c_{X,Y} = c_{X'',Y''} ∘ (f ⊗ g)'
+- c_{X,Y⊗Z} = (id_Y ⊗ c_{X,Z}) ∘ α_{Y,X,Z} ∘ (c_{X,Y} ⊗ id_Z) ∘ α^{-1}_{X,Y,Z}
+- c_{X⊗Y,Z} = α_{Z,X,Y} ∘ (c_{X,Z} ⊗ id_Y) ∘ α^{-1}_{X,Z,Y} ∘ (id_X ⊗ c_{Y,Z})
+- 'c_{X,Y} is an isomorphism with inverse c^{-1}_{X,Y}: Y ⊗ X → X ⊗ Y'
+- All monoidal category axioms hold for the underlying structure
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Braiding data is content-addressed
+  - Hexagon axiom verification is deterministic
+relationships:
+- urn:math:contract:MonoidalCategory:v1.0.0 serves as Braided monoidal category is based on monoidal category structure
+- urn:math:contract:NaturalTransformation:v1.0.0 serves as Braiding is a natural isomorphism
+- urn:math:contract:Category:v0.1.0 serves as Base category structure
+negative_tests:
+- Invalid underlying monoidal category must be rejected
+- Braiding that violates naturality must be rejected
+- Braiding that violates either hexagon axiom must be rejected
+doctrine:
+  summary: 'A braided monoidal category is a monoidal category with a natural isomorphism (braiding) c_{X,Y}: X ⊗ Y → Y ⊗ X satisfying coherence (hexagon axioms). Braided categories encode quantum symmetry and braid group actions.'
+  non_role:
+  - Ribbon and pivotal structures (separate contracts)
+  - Braided ∞-categories (higher categorical setting)
+  - Drinfeld center construction (deferred)
+  - Symmetric monoidal categories (separate contract)
+  - Fusion categories (separate contract)
+wip:
+- Ribbon and pivotal structures
+- Braided ∞-categories
+- Drinfeld center construction
+- R-matrix representation and quasi-triangular Hopf algebras
+- Efficient computation of braid group actions for large n
+- Currently validates finite braided monoidal categories
+- Hexagon axioms checked exhaustively for all object triples
+- Symmetric check is optional (FactEnvelope)
+- Braid group action computed compositionally
+- Center Z(C) of monoidal category is braided (deferred to separate contract)

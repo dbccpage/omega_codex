@@ -1,0 +1,82 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:total_map:v0.1.0
+title: TotalMap Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: function
+  symbol: 'f : A -> B, defined for all a in A'
+  ascii_symbol: total_map
+  notation: 'f : A -> B, defined for all a in A'
+  domain:
+  - 'domain: A (source set)'
+  - 'codomain: B (target set)'
+  - 'mapping: f : A -> B'
+  - 'domain_schema_hash: SHA-256 hash of domain schema'
+  - 'codomain_schema_hash: SHA-256 hash of codomain schema'
+  codomain:
+    description: 'A function f : A -> B that is defined for every element of A and maps to exactly one element of B.
+
+      '
+requirements:
+  required_structures:
+  - Domain A must be a valid, non-empty set with schema
+  - Codomain B must be a valid set with schema
+  - Map must be defined on every element of domain A
+  - Every output f(a) must be a member of codomain B
+  - Evaluating f(a) must produce identical results on replay
+laws:
+- For every a in A, f(a) is defined
+- For every a in A, f(a) is a unique element of B
+- f(a) = f(a) for all evaluations (same input, same output)
+- f accepts only elements of A
+- f(a) is in B for all a in A
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Map evaluation is deterministic
+  - Domain enumeration is canonical
+relationships:
+- urn:math:contract:CanonicalBytes:v0.1.0 serves as deterministic_serialization_of_domain_and_codomain
+negative_tests:
+- Map undefined on some domain element must be rejected
+- Map output not in codomain must be rejected
+- Non-deterministic map evaluation must be rejected
+- Empty domain must be rejected
+- Composing maps with mismatched domain/codomain must be rejected
+- Total map artifact claiming authority must be rejected
+doctrine:
+  summary: 'A TotalMap is a function f : A -> B that is defined on every element of its domain A. For every a in A, f(a) is a well-defined element of B. Total maps are the standard notion of function in set theory and category theory. This contract defines the structure, validation, and deterministic operations for total maps, ensuring totality (definedness on all inputs), well-typedness (outputs in codomain), and determinism (same input always yields same output).'
+  non_role:
+  - Partial map handling (separate PartialMap contract)
+  - Multifunction or relation handling (separate Relation contract)
+  - Injectivity/surjectivity classification (separate properties)
+  - Does not classify admissibility
+  - Does not emit policy decisions
+  - Does not produce customer-facing claims
+wip:
+- Should we support lazy evaluation for large or infinite domains?
+- How to represent maps on infinite domains (e.g., via algorithm hash)?
+- Should we track injectivity/surjectivity as optional properties?
+- Currently optimized for finite domains with explicit enumeration
+- Infinite domain support requires algorithm-based representation
+- Composition associativity should be verified by tests

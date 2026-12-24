@@ -1,0 +1,2 @@
+"# Observable Contract\n\n## Core Role\n\nObservables (`src/observables/`) define strict, non-mutating extraction interfaces for state-derived measurable quantities.\n\nThese quantities may be algebraic, topological, geometric, quantum, probabilistic, or s
+<truncated 3745 bytes>

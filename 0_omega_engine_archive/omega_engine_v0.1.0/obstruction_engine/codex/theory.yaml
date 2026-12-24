@@ -1,0 +1,67 @@
+# ═══════════════════════════════════════════════════════════════════
+# theory.yaml — Definitions of Structure
+# ═══════════════════════════════════════════════════════════════════
+# Part of: ascent/.codex/ hierarchy
+# Parent: ascent.yaml
+# Drill-down: ontology.yaml, metas.yaml
+# Use: When you need to understand what concepts and meta-rules exist.
+
+purpose: >
+  The theory layer defines the LANGUAGE of the Tower. It contains
+  concept primitives (ontology) and meta-logic layers (metas).
+  No algorithms live here — only definitions, axioms, and relations.
+
+# ═══ ONTOLOGY OVERVIEW ═══
+ontology:
+  dir: "theory/ontology/"
+  file_count: 47
+  purpose: "22 concept primitives + 25 absorbed structural/domain types"
+  groups:
+    structural:
+      purpose: "What things ARE"
+      files: [invariant, symmetry, decomposition, equivalence, embedding]
+    categorical:
+      purpose: "How things RELATE"
+      files: [morphism, adjunction, functor, natural_transformation, duality, composition, identity]
+    dynamical:
+      purpose: "How things MOVE"
+      files: [lift_collapse, rewrite, flow, update_rule, differential, discrete_dynamics, fixed_point]
+    informational:
+      purpose: "What things COST"
+      files: [entropy, mutual_information, complexity]
+    governance:
+      purpose: "What rules govern"
+      files: [sovereign_rules]
+    analysis_types:
+      purpose: "Structural analysis instruments (from former codex)"
+      files: [structural_hypergraph, complexity_time_space, category_higher_arity,
+              temporal_information_flow, creativity_generation, cognitive_scaffolding,
+              modality, modality_synthesis]
+    domain_types:
+      purpose: "Domain knowledge types (from former encyclopedia)"
+      files: [structural_foundations, representational_systems, dynamical_systems,
+              information_complexity, cognitive_pedagogical, linguistic_semantic]
+    base_types:
+      purpose: "Mathematical structure types (from former l000)"
+      files: [chain_complex, core_types, dependency, dgla, guard, heyting, hunter, sheaf, tcl]
+  details: ontology.yaml
+
+# ═══ METAS OVERVIEW ═══
+metas:
+  dir: "theory/metas/"
+  meta_count: 43
+  purpose: "Meta-logic layers from genesis (meta_00) to reflexive limit (meta_42)"
+  bands:
+    genesis:      {range: "00",    note: "Initialized singularity"}
+    pre_tower:    {range: "01-04", note: "Normalize → Strategy → Domain → Formalize"}
+    abstraction:  {range: "05-06", note: "25-kernel orchestrator + trans-abstraction supervisor"}
+    governance:   {range: "07-09", note: "Pedagogy + Cognitive + System governance"}
+    obstruction_ascent: {range: "10-20", note: "THE CONTRACT → Affine → Cohomological → ... → Symmetry Break"}
+    omniversal:   {range: "21-26", note: "Reactor → Tuner → Manifest → Nexus → Matrix → Continuum"}
+    1_category:   {range: "27-30", note: "Void → Category → Functor → NatTrans+Adjunction"}
+    1_topos:      {range: "31-34", note: "Sheaf → Ω → Internal Logic → Topos"}
+    inf_category: {range: "35-38", note: "∞-Groupoid → ∞-Functor → Operad → Homotopy"}
+    inf_topos:    {range: "39-41", note: "∞-Sheaf → Object Classifier → Forcing"}
+    limit:        {range: "42",    note: "V-Logic / Meta-N — reflexive limit"}
+  cosmological_loop: "42 → 10 → 00 → (ascent) → 42"
+  details: metas.yaml

@@ -1,0 +1,10 @@
+{
+    "category": "continuous_frame_hallucination",
+    "type": "suppress",
+    "compact": "NO_RIEMANN",
+    "verbose": "Do not use Riemann integration on finite integer sets; use discrete summation. The integral of f(x)=x from 0 to 10 is NOT the same as the sum over {0,...,10}.",
+    "source": "phi1_structural_derivation",
+    "frequency": 1,
+    "severity": 4,
+    "created": "2026-04-23T19:30:00+00:00"
+}

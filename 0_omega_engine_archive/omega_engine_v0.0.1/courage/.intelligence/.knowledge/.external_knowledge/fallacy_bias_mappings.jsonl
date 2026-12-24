@@ -1,0 +1,4 @@
+{"fallacy_id": 1, "bias_id": 7, "exploitation_mechanism": "Attacks source credibility to trigger rejection regardless of argument merit", "primary_drive": "F", "mapping_confidence": 0.85, "created_at": "2026-01-30T06:26:43.356174+00:00"}
+{"fallacy_id": 2, "bias_id": 1, "exploitation_mechanism": "Creates false version of argument that is easier to defeat", "primary_drive": "H", "mapping_confidence": 0.85, "created_at": "2026-01-30T06:26:43.356174+00:00"}
+{"fallacy_id": 3, "bias_id": 9, "exploitation_mechanism": "Limits perceived options to force choice between bad alternatives", "primary_drive": "F", "mapping_confidence": 0.85, "created_at": "2026-01-30T06:26:43.356174+00:00"}
+{"fallacy_id": 4, "bias_id": 1, "exploitation_mechanism": "Uses conclusion as premise, exploiting coherence-seeking", "primary_drive": "H", "mapping_confidence": 0.85, "created_at": "2026-01-30T06:26:43.356174+00:00"}

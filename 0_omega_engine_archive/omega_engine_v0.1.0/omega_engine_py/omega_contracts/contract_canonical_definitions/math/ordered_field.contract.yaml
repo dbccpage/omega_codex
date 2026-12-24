@@ -1,0 +1,98 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:ordered_field:v0.1.0
+title: Ordered Field Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: ordered_field
+  symbol: (F, +, *, <=)
+  ascii_symbol: ordered_field
+  notation: (F, +, *, <=)
+  domain:
+  - 'field_carrier: Underlying set F with field operations (+, *, 0, 1, additive/multiplicative inverses)'
+  - 'total_order: Total order relation <= on F'
+  - 'positive_cone: Set P = {a in F : a > 0} of strictly positive elements'
+  - 'absolute_value: Function |.|: F -> F_>=0 defined by |a| = max(a, -a)'
+  - 'sign_function: Function sgn: F -> {-1, 0, 1}'
+  codomain:
+    description: 'A field F equipped with a total order <= compatible with the field operations, together with the derived absolute value and sign functions.
+
+      '
+requirements:
+  required_structures:
+  - (F, +, *) satisfies all field axioms
+  - <= is a total order on F
+  - a <= b implies a + c <= b + c
+  - 0 <= a, 0 <= b implies 0 <= a*b
+  - Artifact hash correctly computed from field and order data
+laws:
+- '(F, +, *) is a field: it is a commutative ring with unity where every nonzero element has a multiplicative inverse. Specifically: (F, +) is an abelian group with identity 0, (F \ {0}, *) is an abelian group with identity 1, and multiplication distributes over addition.
+
+  '
+- '<= is a total order on F: reflexive (a <= a), antisymmetric (a <= b and b <= a implies a = b), transitive (a <= b and b <= c implies a <= c), and total (a <= b or b <= a).
+
+  '
+- 'For all a, b, c in F: if a <= b then a + c <= b + c. The order is invariant under translation.
+
+  '
+- 'For all a, b in F: if 0 <= a and 0 <= b then 0 <= a * b. The product of non-negative elements is non-negative.
+
+  '
+- 'The characteristic of F is 0.  Equivalently, 1 > 0 and n * 1 != 0 for all positive integers n.  This is a consequence of the order axioms.
+
+  '
+- 'For all a in F, a^2 >= 0.  This follows from the order axioms by case analysis on sgn(a).
+
+  '
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Field elements serialized in canonical form
+  - Order comparisons deterministic
+  - Validators and computation functions are content-addressed
+relationships:
+- urn:math:contract:EquivalenceRelation:v0.1.0 serves as Provides relation-theoretic vocabulary for the total order
+negative_tests:
+- Structure is a ring but not a field (no multiplicative inverses)
+- Order is partial, not total (incomparable elements exist)
+- a <= b but a + c > b + c for some c
+- 0 <= a and 0 <= b but a*b < 0
+- Field has characteristic p > 0 (finite field)
+- Some element a has a^2 < 0 (impossible in ordered field)
+doctrine:
+  summary: An Ordered Field is a field (F, +, *, 0, 1) equipped with a total order <= such that the order is compatible with addition (translation invariance) and with multiplication (product of non-negatives is non-negative).  Ordered fields have characteristic zero and support notions of absolute value, sign, intervals, and Archimedean or non-Archimedean completeness.  This contract defines the algebraic and order-theoretic structure of an ordered field.
+  non_role:
+  - Does not define specific ordered fields (R, Q, etc.) -- only the axioms
+  - Does not handle ordered rings (must be a field)
+  - Does not implement completeness (Dedekind or Cauchy)
+  - Does not classify admissibility
+  - Does not cover partially ordered fields
+wip:
+- Should this contract support non-Archimedean ordered fields (e.g., hyperreals, surreals)?
+- Relationship to the NormedModule contract (absolute value induces a norm)
+- Completeness variants (Dedekind-complete, Cauchy-complete) as extension contracts
+- Whether real-closed fields should be a specialization of this contract
+- Formal reals and constructive ordered fields
+- Every ordered field embeds into the reals (if Archimedean) or into a non-standard model
+- 'The positive cone P determines the order uniquely: a <= b iff b - a in P union {0}'
+- Absolute value |a| = max(a, -a) defines a norm making F a normed field
+- Consider adding interval arithmetic operations for verified computation

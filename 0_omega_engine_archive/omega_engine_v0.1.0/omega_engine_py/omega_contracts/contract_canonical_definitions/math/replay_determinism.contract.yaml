@@ -1,0 +1,87 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:replay_determinism:v0.1.0
+title: ReplayDeterminism Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: determinism-predicate
+  symbol: Det(f, x) := forall executions e_1, e_2 of f on x, hash(e_1.out) = hash(e_2.out)
+  ascii_symbol: replay_determinism
+  notation: Det(f, x) := forall executions e_1, e_2 of f on x, hash(e_1.out) = hash(e_2.out)
+  domain:
+  - 'algorithm_ref_hash: [u8; 32] reference to the algorithm under test'
+  - 'canonical_input_hash: [u8; 32] SHA-256 of the canonical input'
+  - 'canonical_output_hash: [u8; 32] SHA-256 of the expected canonical output'
+  - 'execution_count: u32 number of independent executions compared'
+  - 'all_outputs_match: bool whether all executions produced identical output hashes'
+  codomain:
+    description: 'A predicate on computation traces asserting that the trace function f is deterministic: for all valid canonical inputs x, all executions of f on x produce the same canonical output f(x).
+
+      '
+requirements:
+  required_structures:
+  - Algorithm reference hash must correspond to a valid DeterministicAlgorithmRef
+  - Canonical input hash must be a valid 32-byte SHA-256 digest
+  - Canonical output hash must be a valid 32-byte SHA-256 digest
+  - All independent executions must produce identical canonical output hashes
+  - At least two independent executions must be compared
+  - Replay determinism artifact hash is content-addressed
+laws:
+- 'f(x) is uniquely determined by x: same canonical input always yields same canonical output'
+- f does not depend on mutable external state
+- f does not use randomness or non-deterministic pseudo-random generators
+- f does not depend on wall-clock time or system timestamps
+- Inputs and outputs are canonically serialized before hashing
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Determinism verification is itself deterministic
+  - Canonical input/output serialization is fixed
+  - Hash comparison is bitwise exact
+relationships:
+- urn:math:contract:DeterministicAlgorithmRef:v0.1.0 serves as identifies_algorithm_under_determinism_test
+- urn:math:contract:CanonicalBytes:v0.1.0 serves as defines_canonical_serialization_for_input_and_output_hashing
+negative_tests:
+- Replay where executions produce different outputs must be rejected
+- Replay determinism with fewer than 2 executions must be rejected
+- Invalid algorithm reference must be rejected
+- Invalid canonical input hash must be rejected
+- Artifact whose hash does not match canonical data must be rejected
+- Replay determinism artifact claiming authority must be rejected
+- Replay determinism artifact claiming admissibility must be rejected
+doctrine:
+  summary: 'Defines the replay determinism invariant: the mathematical property that a computation trace, when replayed with identical canonical inputs, produces bit-identical outputs. Formally, given a computation function f: CanonicalInputs -> CanonicalOutputs, replay determinism requires that f is a total function (well-defined on all valid inputs) and that its output is uniquely determined by its inputs with no dependence on external state, randomness, time, or execution order. The contract provides the structure for verifying this invariant: it binds algorithm identity, input/output hashes, and a replay witness that demonstrates two independent executions produced identical results.'
+  non_role:
+  - Computation execution (replay determinism is a property, not an executor)
+  - Algorithm definition (see DeterministicAlgorithmRef contract)
+  - Trace storage (see ReplayRef contract)
+  - Does not classify admissibility or emit policy decisions
+  - Does not produce customer-facing claims
+wip:
+- How to handle floating-point computations that may differ across architectures?
+- Should replay determinism support approximate matching (epsilon-determinism)?
+- How to verify determinism for computations involving parallelism (e.g., rayon)?
+- How many executions are sufficient for high-confidence determinism verification?
+- Currently requires exact bit-level match of output hashes
+- Floating-point determinism across architectures not yet addressed
+- Parallel computation determinism (e.g., reduction ordering) not yet specified
+- Integration with ReplayRef for full trace replay not yet formalized

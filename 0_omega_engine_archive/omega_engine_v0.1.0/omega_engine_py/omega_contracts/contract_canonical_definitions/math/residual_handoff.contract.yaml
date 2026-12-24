@@ -1,0 +1,81 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:residual_handoff:v0.1.0
+title: Residual Handoff Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: residual_handoff
+  symbol: 'H: (r_i, S_i) --T--> (r_{i+1}, S_{i+1})'
+  ascii_symbol: residual_handoff
+  notation: 'H: (r_i, S_i) --T--> (r_{i+1}, S_{i+1})'
+  domain:
+  - 'source_residual: r_i (residual object at source stage)'
+  - 'source_stage: S_i (processing stage identifier)'
+  - 'transfer_transformation: T: r_i -> r_{i+1} (may be identity)'
+  - 'target_stage: S_{i+1} (receiving stage identifier)'
+  - 'target_residual: r_{i+1} (residual object at target stage)'
+  codomain:
+    description: 'A tuple H = (r_i, S_i, T, S_{i+1}, r_{i+1}) where r_i is the source residual, S_i is the source stage, T is the transfer transformation, S_{i+1} is the target stage, and r_{i+1} is the target residual.
+
+      '
+requirements:
+  required_structures:
+  - Source residual must have a valid content-addressed hash
+  - Target residual must have a valid content-addressed hash
+  - Transfer transformation must correctly map source to target residual
+  - Source stage must precede target stage in the pipeline ordering
+  - Handoff must link to prior handoffs or to original residual creation
+laws:
+- Source residual r_i is a valid residual object at stage S_i
+- Target residual r_{i+1} is a valid residual object at stage S_{i+1}
+- T(r_i) = r_{i+1} (transformation correctly produces target)
+- Source stage S_i precedes target stage S_{i+1} in pipeline
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Handoff verification is deterministic
+  - Transformation application is deterministic
+  - All residuals use canonical serialization
+relationships:
+- urn:math:contract:ResidualObject:v0.1.0 serves as defines_residual_object_structure
+- urn:math:contract:ResidualStatus:v0.1.0 serves as defines_residual_status_tracking
+negative_tests:
+- Source residual that is not a valid residual object must be rejected
+- Target residual that is not a valid residual object must be rejected
+- Transformation where T(r_i) != r_{i+1} must be rejected
+- Handoff where source stage does not precede target must be rejected
+- Handoff artifact claiming authority must be rejected
+- Handoff artifact claiming admissibility must be rejected
+doctrine:
+  summary: A ResidualHandoff records the transfer of a residual object r from stage S_i to stage S_{i+1} in a processing pipeline. In homological terms, when a chain complex computation at stage i leaves a residual (an element not in the image of the boundary map, or a cokernel element), that residual must be handed off to the next stage with full provenance. The handoff binds the source residual hash, the source stage identifier, the target stage identifier, any transformation applied during transfer (e.g., projection, re-embedding), and the resulting residual hash at the target stage.
+  non_role:
+  - Deciding whether a handoff should occur
+  - Policy on residual routing
+  - Authority over handoff correctness beyond mathematical verification
+  - Customer-facing claims about residual resolution
+wip:
+- Should handoffs support branching (one residual to multiple stages)?
+- How to handle handoffs where transformation is lossy?
+- Should handoff chains form a category with composition?
+- Currently supports linear pipeline handoffs only
+- Branching and merging of residual handoffs deferred
+- Lossy transformations are recorded but not specially handled

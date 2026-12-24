@@ -1,0 +1,75 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:spin_c_structure:v0.1.0
+title: Spin^c Structure Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: principal_bundle_lift
+  symbol: 'P_{Spin^c} → M with ρ: P_{Spin^c} → P_{SO(n)}'
+  ascii_symbol: spin_c_structure
+  notation: 'P_{Spin^c} → M with ρ: P_{Spin^c} → P_{SO(n)}'
+  domain:
+  - 'manifold: oriented Riemannian manifold M'
+  - 'spinc_bundle: principal Spin^c(n)-bundle P_{Spin^c}'
+  - 'frame_bundle: principal SO(n)-bundle P_{SO(n)}'
+  - 'covering_map: 2:1 covering ρ: P_{Spin^c} → P_{SO(n)}'
+  - 'determinant_line: complex line bundle L = P_{Spin^c} ×_{Spin^c} ℂ'
+  codomain:
+    description: 'A Spin^c structure consists of a principal Spin^c(n)-bundle P_{Spin^c} over an oriented Riemannian n-manifold M, together with a 2:1 covering map ρ: P_{Spin^c} → P_{SO(n)} to the oriented orthonormal frame bundle.
+
+      '
+requirements:
+  required_structures:
+  - The base manifold M must be oriented and Riemannian
+  - The Spin^c bundle must be a valid 2:1 lift of the frame bundle
+  - The determinant line bundle L must satisfy c_1(L) ≡ w_2(M) (mod 2)
+  - The obstruction W_3 = βw_2 ∈ H³(M; ℤ) must vanish
+laws:
+- Spin^c(n) = Spin(n) ×_{ℤ/2} U(1) ⊂ Cl_n ⊗ ℂ
+- 'ρ: P_{Spin^c} → P_{SO(n)} is a 2:1 covering'
+- c_1(L) ≡ w_2(M) (mod 2)
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Validators are content-addressed
+relationships:
+- urn:math:contract:RiemannianManifold:v1.0.0 serves as Base manifold structure
+- urn:math:contract:PrincipalBundle:v1.0.0 serves as Bundle structure and lift properties
+- urn:math:contract:CharacteristicClass:v1.0.0 serves as Stiefel-Whitney classes and obstruction theory
+- urn:math:contract:VectorBundle:v1.0.0 serves as Determinant line bundle
+negative_tests:
+- Manifold is not oriented
+- Spin^c bundle is not a valid 2:1 lift
+- c_1(L) ≢ w_2(M) (mod 2)
+doctrine:
+  summary: A Spin^c structure on an oriented Riemannian manifold is a lift of the frame bundle to Spin^c(n) = Spin(n) ×_{ℤ/2} U(1). Spin^c structures are weaker than spin structures and exist on all almost complex manifolds and all orientable 4-manifolds.
+  non_role:
+  - Spin structures (stronger requirement, may not exist)
+  - General Spin^h or Spin^q structures
+  - Orbifold Spin^c structures (future work)
+wip:
+- Spin^c structures on orbifolds
+- Generalized Spin^c (Spin^h, Spin^q)
+- Relation to almost complex structures
+- Contract mirrors original MD structure with 11 sections
+- All validators content-addressed for replay
+- Deterministic computation enforced throughout

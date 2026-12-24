@@ -1,0 +1,79 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:cokernel:v0.1.0
+title: Cokernel Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: quotient_vector_space
+  symbol: coker(f) = W / im(f)
+  ascii_symbol: cokernel
+  notation: coker(f) = W / im(f)
+  domain:
+  - 'codomain: vector_space_W'
+  - 'image_subspace: im(f) ⊆ W'
+  - 'quotient_space: W / im(f)'
+  - 'quotient_projection: π: W → W / im(f)'
+  codomain:
+    description: 'Quotient space W / im(f) where W is a vector space and im(f) is the image subspace of a linear map f: V -> W'
+requirements:
+  required_structures:
+  - The image subspace must be contained in the codomain vector space
+  - The quotient space must be compatible with the image subspace
+  - The quotient projection must kill the image subspace
+  - dim(coker(f)) = dim(W) - rank(f)
+  - All artifact hashes must be valid and consistent
+laws:
+- im(f) ⊆ W (image is a subspace of codomain)
+- π(w1) = π(w2) iff w1 - w2 ∈ im(f)
+- dim(coker(f)) = dim(W) - rank(f)
+- π(im(f)) = {0} in W / im(f)
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Same codomain basis, image basis, and quotient algorithm must produce same quotient_space_hash
+  - Deterministic quotient representative selection
+relationships:
+- urn:math:contract:VectorSpace:v1.0.0 serves as Defines the codomain vector space W
+- 'urn:math:contract:LinearMap:v1.0.0 serves as Defines the linear map f: V -> W whose image is quotiented out'
+- urn:math:contract:Subspace:v1.0.0 serves as Defines the image subspace im(f) ⊆ W
+- urn:math:contract:QuotientSpace:v1.0.0 serves as Defines the quotient construction W / im(f)
+- urn:math:contract:Field:v1.0.0 serves as Defines the base field over which the vector space is defined
+negative_tests:
+- Reject image subspace not contained in codomain
+- Reject quotient basis inconsistent with image subspace
+- Reject when dim(coker) ≠ dim(W) - rank(f)
+- Reject projection that does not kill image elements
+- Reject artifact claiming authority or admissibility
+doctrine:
+  summary: 'Cokernel records coker(f) = W / im(f) for a linear map f: V -> W as a quotient of the codomain by the image subspace. This contract defines the mathematical structure of cokernels as quotient spaces and specifies validation requirements for image subspaces, quotient projections, and dimension formulas.'
+  non_role:
+  - Classification of admissibility
+  - Policy decisions or authority conferral
+  - Certificate emission or trust markers
+  - Terminalizing or customer-facing claims
+  - Cokernels over general modules (only vector spaces)
+wip:
+- Decide canonical quotient representative policy for deterministic replay
+- Define cokernels over modules separately if needed (currently vector spaces only)
+- Contract currently focused on vector space cokernels over fields
+- May need extension to module cokernels over rings in future
+- Quotient representative selection must be deterministic for replay - needs policy decision

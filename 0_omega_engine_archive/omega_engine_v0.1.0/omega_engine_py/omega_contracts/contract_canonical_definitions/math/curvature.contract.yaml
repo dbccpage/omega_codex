@@ -1,0 +1,129 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:curvature:v0.1.0
+title: Curvature Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: curvature_2form
+  symbol: F_μν(b) ∈ End(V) for b ∈ B, 1 ≤ μ < ν ≤ d
+  ascii_symbol: curvature
+  notation: F_μν(b) ∈ End(V) for b ∈ B, 1 ≤ μ < ν ≤ d
+  domain:
+  - 'base_points: finite_index_set'
+  - 'coordinate_pairs: ordered_pairs_lexicographic'
+  - 'endomorphisms: End(V)'
+  codomain:
+    description: 'Collection of End(V)-valued 2-forms F indexed by base points b ∈ B and ordered pairs of coordinate directions (μ, ν) with μ < ν. Each F_μν(b) is a square endomorphism matrix of dimension n×n where n = dim(V).
+
+      '
+requirements:
+  required_structures:
+  - The referenced connection_id resolves to a valid Connection artifact
+  - All curvature_endomorphism_ids resolve to Matrix or LinearMap artifacts
+  - Number of components equals N_b × d × (d−1) / 2
+  - Each F_μν(b) is square n×n with matching domain/codomain basis and field
+  - F_μν(b) = −F_νμ(b) (antisymmetric 2-form)
+  - Cyclic commutator sum [A_λ, F_μν] + [A_μ, F_νλ] + [A_ν, F_λμ] = 0
+  - SHA-256 hash matches canonical serialization
+laws:
+- F_μν(b) = −F_νμ(b) for all base points b and all directions μ, ν
+- Each F_μν(b) is a square n×n matrix where n = dim(V)
+- '[A_λ, F_μν] + [A_μ, F_νλ] + [A_ν, F_λμ] = 0 for all base points and direction triples'
+- All curvature endomorphisms use the same field K as the typical fiber V
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Matrix commutator [X, Y] = XY − YX uses deterministic field arithmetic
+  - 'Component ordering is fixed: base-point-major, pair-minor lexicographic'
+  - Serialization is concatenation of 32-byte artifact IDs in canonical order
+  - Validator functions are content-addressed and side-effect-free
+relationships:
+- urn:math:contract:Connection:v0.1.0 serves as Parent connection providing A_μ(b) and bundle structure
+- urn:math:contract:Matrix:v0.1.0 serves as Endomorphism representation for F_μν(b)
+- urn:math:contract:LinearMap:v0.1.0 serves as Alternative endomorphism representation
+- urn:math:contract:Trivialization:v0.1.0 serves as Bundle trivialization (via Connection)
+- urn:math:contract:TangentSpace:v0.1.0 serves as Coordinate tangent directions (via Connection)
+negative_tests:
+- connection_id does not resolve to known Connection artifact
+- one curvature_endomorphism_id does not resolve to existing Matrix/LinearMap
+- component count does not match N_b × d × (d−1) / 2
+- curvature component is 3×2 instead of n×n
+- curvature endomorphism domain_basis_hash ≠ V.basis_hash
+- curvature endomorphism field_id ≠ V.field_id
+- cyclic sum [A_λ, F_μν] + [A_μ, F_νλ] + [A_ν, F_λμ] ≠ 0 for some triple
+- FactEnvelope asserts flatness but some F_μν ≠ 0
+- curvature_endomorphism_ids in wrong order (not base-major, pair-minor)
+- different implementations compute different hash for same inputs
+doctrine:
+  summary: Curvature is the End(V)-valued 2-form F derived from a Connection on a trivial vector bundle over a finite base space with coordinate tangent directions.  For each base point b and each ordered pair of distinct coordinate directions (μ, ν) with μ < ν, the curvature component F_μν(b) is a linear endomorphism of the typical fiber V. The contract guarantees that the underlying Connection is valid, that the curvature components satisfy skew-symmetry (F_μν = −F_νμ), that they are square endomorphisms of the correct dimension, and that the Bianchi identity holds (in its discrete algebraic form).  It does not assert flatness, metric compatibility, or topological invariants (Chern classes, Euler class); those are separate FactEnvelopes or ComputationWitnesses.
+  non_role:
+  - Does not prescribe how curvature is computed from the connection (ComputationWitness)
+  - Does not assert flatness (separate FactEnvelope)
+  - Does not assert metric compatibility (requires metric structure)
+  - Does not compute topological invariants (Chern classes, Pontryagin classes - ComputationWitness)
+  - Does not handle non-trivial bundles (requires local curvature contract)
+  - Does not distinguish Riemannian vs gauge vs principal connection types
+  - Does not handle infinite-dimensional fibers or continuous base spaces
+  - Does not verify F_μν is computed as ∂_μ A_ν − ∂_ν A_μ + [A_μ, A_ν] (ComputationWitness)
+wip:
+- 'The Curvature contract depends on Connection v0.1.0. Any version change to Connection (e.g., v0.1.0 → v0.2.0) could invalidate existing Curvature artifacts if hash semantics change. A version-aware referencing mechanism is not yet defined.
+
+  '
+- 'The discrete Bianchi identity used here ([A_λ, F_μν] + cyclic = 0) is the algebraic consequence of F = dA + A∧A in the absence of explicit derivative operator ∂. When a discrete derivative (finite difference) is available, the full Bianchi identity ∇_λ F_μν + ∇_μ F_νλ + ∇_ν F_λμ = 0 should be used. The contract currently uses the algebraic form; a future version may require the full covariant form.
+
+  '
+- 'Curvature defined only for trivialised bundles (inheriting restriction from Connection contract). Curvature on non-trivial bundle requires collection of local curvature forms on cover with transition data, deferred to LocalCurvature contract.
+
+  '
+- 'The contract does not distinguish between Riemannian curvature, gauge field strength, or curvature of general principal connection. These are all End(V)-valued 2-forms; interpretation depends on bundle structure (vector, principal, etc.), not encoded in this contract.
+
+  '
+- 'Ricci curvature (trace over endomorphism indices) and scalar curvature (trace of Ricci) are ComputationWitness outputs, not part of Curvature structure. They require a metric or inner product to contract indices, which is a separate artifact.
+
+  '
+- 'Topological invariants (Chern classes, Pontryagin classes, Euler class) computed from curvature 2-form are ComputationWitness outputs. Their integrality and topological invariance are FactEnvelope claims requiring additional structure (e.g., a cycle or fundamental class).
+
+  '
+- 'The contract does not address infinite-dimensional fibers, continuous base spaces, or the smooth category. These require separate contracts with analytical conditions.
+
+  '
+- 'The relationship between Curvature and Connection''s endomorphism list is validated by Bianchi identity, but contract does not verify F_μν is actually computed as ∂_μ A_ν − ∂_ν A_μ + [A_μ, A_ν]. That verification belongs to ComputationWitness producing Curvature from Connection.
+
+  '
+- 'Curvature components stored only for μ < ν (lexicographic order). The skew-symmetric partner F_νμ(b) = −F_μν(b) is implicit.
+
+  '
+- 'Ordering is critical for deterministic hashing: base-point-major loop, then pair-minor lexicographic within each base point.
+
+  '
+- 'Bianchi identity is checked for all ordered triples (λ, μ, ν) with λ < μ < ν. This covers all cyclic permutations via skew-symmetry.
+
+  '
+- 'Contract validates structure but does not prescribe computation method. How to derive F from Connection is a separate ComputationWitness concern.
+
+  '
+- 'FactEnvelopes for flatness, self-duality, Yang-Mills equation, Chern class conditions are separate artifacts referencing this Curvature structure.
+
+  '
+- 'Future extension: support for LocalCurvature on non-trivial bundles with transition functions and consistency conditions across patches.
+
+  '

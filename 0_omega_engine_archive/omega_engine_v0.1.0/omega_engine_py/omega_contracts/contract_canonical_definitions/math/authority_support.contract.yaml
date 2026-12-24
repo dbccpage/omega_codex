@@ -1,0 +1,78 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:authority_support:v0.1.0
+title: AuthoritySupport Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: authority_support
+  symbol: 'supp(s) = {f: V -> U | F(f)(s) != 0}'
+  ascii_symbol: authority_support
+  notation: 'supp(s) = {f: V -> U | F(f)(s) != 0}'
+  domain:
+  - 'section: element_s_in_F(U)'
+  - 'base_object: object_U_in_site'
+  - 'support_sieve: sub_sieve_of_maximal_sieve_on_U'
+  - 'presheaf: presheaf_F_on_site'
+  - 'site: site_(C,J)'
+  codomain:
+    description: 'A triple (s, U, supp) where s is a section in F(U), U is an object in the site, and supp is the sub-sieve of U consisting of morphisms along which s restricts non-trivially.
+
+      '
+requirements:
+  required_structures:
+  - For each f in declared support, F(f)(s) is non-trivial
+  - For each f not in declared support, F(f)(s) is trivial
+  - Support is closed under right-composition (sieve property)
+  - Artifact hash is deterministically computed
+laws:
+- f in supp(s) if and only if F(f)(s) is non-trivial
+- 'supp(s) is a sieve: if f in supp(s) and g: W -> V, then f.g in supp(s) when F(g)(F(f)(s)) is non-trivial'
+- supp(s) is contained in the maximal sieve on U
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - Restriction maps applied from canonical presheaf data
+  - Rechecking must reproduce support_witness_hash
+relationships:
+- urn:math:contract:Sheaf:v1.0.0 serves as Presheaf structure providing sections and restrictions
+- urn:math:contract:SupportSieve:v1.0.0 serves as Sieve structure for the support
+- urn:math:contract:Category:v1.0.0 serves as Underlying category of the site
+negative_tests:
+- Morphism in support with trivial restriction must be rejected
+- Missing morphism with non-trivial restriction must be rejected
+- Support not closed under right-composition must be rejected
+- Artifact claiming authority must be rejected
+doctrine:
+  summary: 'Authority support is the sheaf-theoretic support of a section: the minimal sub-sieve (or open cover) on which a section is defined and non-trivial. Given a presheaf F on a site (C, J) and a section s in F(U), the support supp(s) is the collection of morphisms f: V -> U such that F(f)(s) is non-zero. This contract validates the support structure and its consistency with restriction maps. It confers no authority and makes no policy decisions.'
+  non_role:
+  - Full sheaf condition verification (separate contract)
+  - Grothendieck topology definition (separate contract)
+  - Computing supports (this validates, not computes)
+  - Policy decisions based on support regions
+wip:
+- Should closed support (support as a closed subobject) be a separate variant?
+- How to handle infinite sites where support enumeration is not feasible?
+- Relationship to stalks and germs in the etale topology?
+- Currently targets finite sites with explicitly enumerable sieves
+- Support computation is not in scope (validation only)
+- The 'authority' in the name refers to sheaf-theoretic support locality
+- Connection to Grothendieck's SGA4 support formalism is structural

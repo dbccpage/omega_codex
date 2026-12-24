@@ -1,0 +1,35 @@
+// Paper 020: L1 L2 L1 Reconstruction Limits
+// Domain: Reconstruction Theory / Self-Attack
+// Dependency: Paper 019
+//
+// Target contract:
+//   proof      → Lean4 theorem
+//   certify    → Rust runtime verifier
+//   evaluator  → scoped acceptance block (owns accept/reject)
+//   observe    → Python experiment only
+
+// ── Lawfulness Boundary ─────────────────────────────────────────────
+law HonestyClause where
+  proof self_application :
+    if_this_framework_introduces_l2_aggregation_internally_it_inherits_the_same_reconstruction_limits_unless_exact_discrete_structure_is_preserved
+
+  forbid attempting_to_approximate_evaluator_using_standard_deep_learning_architectures_without_strict_bounds
+
+// ////////////////////////////////////////////////////////////////////////////
+// S2, S4 & S7 -- Sections 2, 4 and 7: Reconstruction Theory
+// ////////////////////////////////////////////////////////////////////////////
+proposition InformationDeficit where
+  conclude non_invertibility :
+    if_F_is_non_injective_then_no_G_can_satisfy_G_F_x_equals_x_for_all_x
+
+proposition IrreducibleDistortion where
+  assume non_injective_points : exists x y, x != y and F(x) == F(y)
+  assume separated_points : l1_norm(x - y) >= epsilon
+  
+  conclude distortion_bound :
+    forall G, max(l1_norm(x - G(F(x))), l1_norm(y - G(F(y)))) >= epsilon / 2
+
+proposition OrientationBlindAggregationFailure where
+  conclude boundary_data_severed :
+    sign_and_permutation_invariant_aggregation_permanently_severs_exact_boundary_data
+    and cannot_guarantee_exact_Phi1_evaluation_from_aggregation_compressed_data_alone_unless_they_preserve_sufficient_discrete_boundary_or_cochain_structure

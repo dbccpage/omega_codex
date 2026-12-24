@@ -1,0 +1,306 @@
+   Compiling omega_core v0.1.0 (C:\Users\a343o\source\repos\anomalon\anomalon_kernel\omega_core)
+warning: unused import: `futures::FutureExt`
+  --> anomalon_kernel\omega_core\src\bus.rs:13:5
+   |
+13 | use futures::FutureExt;
+   |     ^^^^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `HashSet`
+  --> anomalon_kernel\omega_core\src\catkit\zx.rs:12:33
+   |
+12 | use std::collections::{HashMap, HashSet};
+   |                                 ^^^^^^^
+
+warning: unused import: `kagome_lattice`
+   --> anomalon_kernel\omega_core\src\catkit\worldline_complex.rs:187:77
+    |
+187 |     use crate::ascent::tower::{chain_lattice, ring_lattice, square_lattice, kagome_lattice};
+    |                                                                             ^^^^^^^^^^^^^^
+
+warning: unused import: `std::collections::HashMap`
+  --> anomalon_kernel\omega_core\src\config.rs:25:5
+   |
+25 | use std::collections::HashMap;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused imports: `LimitingCaseResult` and `ManifoldAssessment`
+    --> anomalon_kernel\omega_core\src\prompt\sieve.rs:1762:65
+     |
+1762 |         use super::super::physics::{PhysicsDomain, QFTSubfield, ManifoldAssessment, LimitingCaseResult};
+     |                                                                 ^^^^^^^^^^^^^^^^^^  ^^^^^^^^^^^^^^^^^^
+
+warning: unused imports: `TrapAlert` and `TrapDetector`
+    --> anomalon_kernel\omega_core\src\prompt\sieve.rs:1763:52
+     |
+1763 |         use super::{EpistemicVerdict, RoundResult, TrapAlert, TrapDetector}; // Correct imports
+     |                                                    ^^^^^^^^^  ^^^^^^^^^^^^
+
+warning: unused import: `super::sieve::EpistemicSieve`
+  --> anomalon_kernel\omega_core\src\prompt\forge.rs:46:5
+   |
+46 | use super::sieve::EpistemicSieve;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `super::trace::AntiMorphismConstraint`
+  --> anomalon_kernel\omega_core\src\prompt\py_bridge.rs:46:5
+   |
+46 | use super::trace::AntiMorphismConstraint;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `SignSnapshot`
+  --> anomalon_kernel\omega_core\src\prompt\sign_resolution.rs:35:35
+   |
+35 | use crate::catkit::sign_tracker::{SignSnapshot, SignTraceData};
+   |                                   ^^^^^^^^^^^^
+
+warning: unused imports: `CriticalPoint`, `ThimbleTrace`, `find_critical_points`, and `trace_thimbles`
+  --> anomalon_kernel\omega_core\src\prompt\sign_resolution.rs:37:5
+   |
+37 |     find_critical_points, lefschetz_deform, trace_thimbles, CriticalPoint, DeformationResult,
+   |     ^^^^^^^^^^^^^^^^^^^^                    ^^^^^^^^^^^^^^  ^^^^^^^^^^^^^
+38 |     ThimbleTrace,
+   |     ^^^^^^^^^^^^
+
+warning: unused import: `SignAccumulator`
+   --> anomalon_kernel\omega_core\src\prompt\sign_resolution.rs:452:39
+    |
+452 |     use crate::catkit::sign_tracker::{SignAccumulator, SignSnapshot};
+    |                                       ^^^^^^^^^^^^^^^
+
+warning: unused import: `crate::catkit::worldline_complex::WorldlineChainComplex`
+  --> anomalon_kernel\omega_core\src\ascent\cohomological.rs:25:5
+   |
+25 | use crate::catkit::worldline_complex::WorldlineChainComplex;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0061]: this function takes 3 arguments but 2 arguments were supplied
+    --> anomalon_kernel\omega_core\src\engines\sbe.rs:1000:22
+     |
+1000 |         let result = sbe_process("Hello world", "test");
+     |                      ^^^^^^^^^^^----------------------- argument #3 of type `std::option::Option<usize>` is missing
+     |
+note: function defined here
+    --> anomalon_kernel\omega_core\src\engines\sbe.rs:589:8
+     |
+ 589 | pub fn sbe_process(text: &str, agent_id: &str, expected_dim: Option<usize>) -> SBEProcessResult {
+     |        ^^^^^^^^^^^                             ---------------------------
+help: provide the argument
+     |
+1000 |         let result = sbe_process("Hello world", "test", /* std::option::Option<usize> */);
+     |                                                       ++++++++++++++++++++++++++++++++++
+
+warning: unused variable: `p`
+   --> anomalon_kernel\omega_core\src\engines\spectral_sequence.rs:271:34
+    |
+271 |     fn apply_differential(&self, p: i32, q: i32, chain: &Chain) -> Chain {
+    |                                  ^ help: if this is intentional, prefix it with an underscore: `_p`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `q`
+   --> anomalon_kernel\omega_core\src\engines\spectral_sequence.rs:271:42
+    |
+271 |     fn apply_differential(&self, p: i32, q: i32, chain: &Chain) -> Chain {
+    |                                          ^ help: if this is intentional, prefix it with an underscore: `_q`
+
+warning: unused variable: `chain`
+   --> anomalon_kernel\omega_core\src\engines\spectral_sequence.rs:271:50
+    |
+271 |     fn apply_differential(&self, p: i32, q: i32, chain: &Chain) -> Chain {
+    |                                                  ^^^^^ help: if this is intentional, prefix it with an underscore: `_chain`
+
+warning: unused variable: `n`
+   --> anomalon_kernel\omega_core\src\engines\spectral_sequence.rs:357:24
+    |
+357 |     fn boundary(&self, n: i32, chain: &Chain) -> Chain {
+    |                        ^ help: if this is intentional, prefix it with an underscore: `_n`
+
+warning: unused variable: `max_pages`
+   --> anomalon_kernel\omega_core\src\engines\spectral_sequence.rs:398:36
+    |
+398 |     pub fn build_d0_and_run(&self, max_pages: i32) -> (Vec<SpectralPage>, bool, i32) {
+    |                                    ^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_max_pages`
+
+warning: unused variable: `dim`
+   --> anomalon_kernel\omega_core\src\engines\majorana_transform.rs:287:9
+    |
+287 |     let dim = 1 << n_modes;
+    |         ^^^ help: if this is intentional, prefix it with an underscore: `_dim`
+
+warning: unused variable: `hopping_t`
+    --> anomalon_kernel\omega_core\src\engines\lefschetz_thimble.rs:1841:13
+     |
+1841 |         let hopping_t = 1.0;
+     |             ^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_hopping_t`
+
+error[E0004]: non-exhaustive patterns: `sieve::EpistemicVerdict::SovereignMirror { .. }` and `sieve::EpistemicVerdict::GreenSchwarzCancellation { .. }` not covered
+    --> anomalon_kernel\omega_core\src\prompt\sieve.rs:2499:15
+     |
+2499 |         match sieve.verdict() {
+     |               ^^^^^^^^^^^^^^^ patterns `sieve::EpistemicVerdict::SovereignMirror { .. }` and `sieve::EpistemicVerdict::GreenSchwarzCancellation { .. }` not covered
+     |
+note: `sieve::EpistemicVerdict` defined here
+    --> anomalon_kernel\omega_core\src\prompt\sieve.rs:343:10
+     |
+ 343 | pub enum EpistemicVerdict {
+     |          ^^^^^^^^^^^^^^^^
+...
+ 396 |     SovereignMirror {
+     |     --------------- not covered
+...
+ 401 |     GreenSchwarzCancellation {
+     |     ------------------------ not covered
+     = note: the matched value is of type `sieve::EpistemicVerdict`
+help: ensure that all possible cases are being handled by adding a match arm with a wildcard pattern, a match arm with multiple or-patterns as shown, or multiple match arms
+     |
+2515 ~             },
+2516 +             sieve::EpistemicVerdict::SovereignMirror { .. } | sieve::EpistemicVerdict::GreenSchwarzCancellation { .. } => todo!()
+     |
+
+error[E0004]: non-exhaustive patterns: `&sieve::EpistemicVerdict::SovereignMirror { .. }` and `&sieve::EpistemicVerdict::GreenSchwarzCancellation { .. }` not covered
+   --> anomalon_kernel\omega_core\src\prompt\genealogy.rs:80:46
+    |
+ 80 |         let epistemic_value_estimate = match &self.verdict {
+    |                                              ^^^^^^^^^^^^^ patterns `&sieve::EpistemicVerdict::SovereignMirror { .. }` and `&sieve::EpistemicVerdict::GreenSchwarzCancellation { .. }` not covered
+    |
+note: `sieve::EpistemicVerdict` defined here
+   --> anomalon_kernel\omega_core\src\prompt\sieve.rs:343:10
+    |
+343 | pub enum EpistemicVerdict {
+    |          ^^^^^^^^^^^^^^^^
+...
+396 |     SovereignMirror {
+    |     --------------- not covered
+...
+401 |     GreenSchwarzCancellation {
+    |     ------------------------ not covered
+    = note: the matched value is of type `&sieve::EpistemicVerdict`
+help: ensure that all possible cases are being handled by adding a match arm with a wildcard pattern, a match arm with multiple or-patterns as shown, or multiple match arms
+    |
+ 91 ~             EpistemicVerdict::SignObstruction { .. } => 0.0,
+ 92 ~             &sieve::EpistemicVerdict::SovereignMirror { .. } | &sieve::EpistemicVerdict::GreenSchwarzCancellation { .. } => todo!(),
+    |
+
+warning: unused variable: `alpha`
+   --> anomalon_kernel\omega_core\src\prompt\fitness.rs:722:13
+    |
+722 |         let alpha = 0.3;
+    |             ^^^^^ help: if this is intentional, prefix it with an underscore: `_alpha`
+
+warning: variable does not need to be mutable
+   --> anomalon_kernel\omega_core\src\ascent\cohomological.rs:340:13
+    |
+340 |         let mut set1: std::collections::HashSet<_> = cochain.cols.iter().collect();
+    |             ----^^^^
+    |             |
+    |             help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: variable does not need to be mutable
+   --> anomalon_kernel\omega_core\src\ascent\cohomological.rs:341:13
+    |
+341 |         let mut set2: std::collections::HashSet<_> = cycle.cols.iter().collect();
+    |             ----^^^^
+    |             |
+    |             help: remove this `mut`
+
+warning: variable does not need to be mutable
+   --> anomalon_kernel\omega_core\src\ascent\cohomological.rs:467:13
+    |
+467 |         let mut classification = if b1 == 0 {
+    |             ----^^^^^^^^^^^^^^
+    |             |
+    |             help: remove this `mut`
+
+warning: unused variable: `signs`
+   --> anomalon_kernel\omega_core\src\ascent\cohomological.rs:626:13
+    |
+626 |         let signs = vec![0, 0, 1]; // t01=+1, t12=+1, t20=-1
+    |             ^^^^^ help: if this is intentional, prefix it with an underscore: `_signs`
+
+warning: unused variable: `signs`
+   --> anomalon_kernel\omega_core\src\ascent\cohomological.rs:638:13
+    |
+638 |         let signs = vec![0, 0, 0, 1];
+    |             ^^^^^ help: if this is intentional, prefix it with an underscore: `_signs`
+
+warning: unused variable: `signs`
+   --> anomalon_kernel\omega_core\src\ascent\cohomological.rs:650:13
+    |
+650 |         let signs = vec![1, 0, 1, 0];
+    |             ^^^^^ help: if this is intentional, prefix it with an underscore: `_signs`
+
+warning: unused variable: `n`
+   --> anomalon_kernel\omega_core\src\engines\categorical_z.rs:187:13
+    |
+187 |         let n = self.contexts.len();
+    |             ^ help: if this is intentional, prefix it with an underscore: `_n`
+
+warning: unused variable: `eta`
+   --> anomalon_kernel\omega_core\src\engines\categorical_z.rs:990:13
+    |
+990 |         let eta: i32 = sp_eigs.iter()
+    |             ^^^ help: if this is intentional, prefix it with an underscore: `_eta`
+
+warning: unused variable: `z_ratio`
+    --> anomalon_kernel\omega_core\src\engines\categorical_z.rs:1028:13
+     |
+1028 |         let z_ratio = if z_free.abs() > 1e-30 { z_exact / z_free } else { f64::NAN };
+     |             ^^^^^^^ help: if this is intentional, prefix it with an underscore: `_z_ratio`
+
+warning: variable `total_v_rank` is assigned to, but never used
+    --> anomalon_kernel\omega_core\src\engines\categorical_z.rs:1127:13
+     |
+1127 |         let mut total_v_rank = 0usize;
+     |             ^^^^^^^^^^^^^^^^
+     |
+     = note: consider using `_total_v_rank` instead
+
+warning: variable `nnz_t` is assigned to, but never used
+    --> anomalon_kernel\omega_core\src\engines\categorical_z.rs:1406:13
+     |
+1406 |         let mut nnz_t = 0usize;
+     |             ^^^^^^^^^
+     |
+     = note: consider using `_nnz_t` instead
+
+warning: variable `nnz_c1` is assigned to, but never used
+    --> anomalon_kernel\omega_core\src\engines\categorical_z.rs:1407:13
+     |
+1407 |         let mut nnz_c1 = 0usize;
+     |             ^^^^^^^^^^
+     |
+     = note: consider using `_nnz_c1` instead
+
+warning: value assigned to `total_v_rank` is never read
+    --> anomalon_kernel\omega_core\src\engines\categorical_z.rs:1140:13
+     |
+1140 |             total_v_rank += sec_distinct.len();
+     |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = help: maybe it is overwritten before being read?
+     = note: `#[warn(unused_assignments)]` (part of `#[warn(unused)]`) on by default
+
+warning: value assigned to `nnz_t` is never read
+    --> anomalon_kernel\omega_core\src\engines\categorical_z.rs:1412:21
+     |
+1412 |                     nnz_t += 1;
+     |                     ^^^^^^^^^^
+     |
+     = help: maybe it is overwritten before being read?
+
+warning: value assigned to `nnz_c1` is never read
+    --> anomalon_kernel\omega_core\src\engines\categorical_z.rs:1416:25
+     |
+1416 |                         nnz_c1 += 1;
+     |                         ^^^^^^^^^^^
+     |
+     = help: maybe it is overwritten before being read?
+
+Some errors have detailed explanations: E0004, E0061.
+For more information about an error, try `rustc --explain E0004`.
+warning: `omega_core` (lib test) generated 35 warnings
+error: could not compile `omega_core` (lib test) due to 3 previous errors; 35 warnings emitted

@@ -1,0 +1,70 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:math:categorical_trace:v0.1.0
+title: Categorical Trace Contract
+kind: math_contract
+status: mathematical_wip
+layer: math
+descriptor:
+  authority_effect: none
+  evidence_ceiling: ShapeOnly
+  runtime_enforcement: false
+  customer_claim_allowed: false
+  dependencies:
+    contracts: []
+    proof_obligations: []
+  terminals:
+    may_emit: []
+    may_support: []
+  refusals:
+    may_emit: []
+  operator_classes:
+    may_support: []
+    must_not_self_assign: true
+math:
+  object_kind: trace_operation
+  symbol: 'tr: End(X) → End(1), tr(f) = ev_X ∘ (f ⊗ id_{X*}) ∘ coev_X'
+  ascii_symbol: categorical_trace
+  notation: 'tr: End(X) → End(1), tr(f) = ev_X ∘ (f ⊗ id_{X*}) ∘ coev_X'
+  domain:
+  - 'monoidal_category: C with tensor product ⊗ and unit 1'
+  - 'duality_data: ev_X: X ⊗ X* → 1, coev_X: 1 → X* ⊗ X'
+  - 'trace_map: tr: End(X) → End(1) for dualizable X'
+  codomain:
+    description: 'Monoidal category C with duality, trace operation tr: End(X) → End(1)'
+requirements:
+  required_structures:
+  - Duality data satisfies triangle identities
+  - Trace satisfies defining axioms
+  - Trace satisfies cyclic property tr(fg) = tr(gf)
+  - Artifact hash is deterministic and reproducible
+laws:
+- ev_X ∘ (id_X ⊗ coev_X) = id_X and (coev_X ⊗ id_X) ∘ ev_X = id_X*
+- tr(fg) = tr(gf) for composable f, g
+- tr is natural in X
+- In pivotal categories, left and right traces agree
+replay:
+  requirements:
+  - No external state
+  - No randomness
+  - No time-dependent data
+  - All validators are content-addressed
+relationships:
+- urn:math:contract:MonoidalCategory:v1.0.0 serves as Provides monoidal category structure with tensor product
+- urn:math:contract:Duality:v1.0.0 serves as Provides duality data (evaluation and coevaluation maps)
+negative_tests:
+- Reject category without duality
+- Reject trace not satisfying axioms
+- Reject trace not satisfying cyclic property
+doctrine:
+  summary: A categorical trace is a trace operation in a monoidal category with duality, generalizing the trace of matrices. Categorical traces compute characters, dimensions, and invariants in representation theory and topology.
+  non_role:
+  - Non-monoidal trace operations
+  - Traces in categories without duality
+  - Non-categorical trace definitions
+wip:
+- Shadow in bicategories
+- Trace in (∞,n)-categories
+- Topological field theory traces
+- Current implementation focuses on strict monoidal categories
+- Pivotal structure requires additional verification
+- Integration with TQFT contracts pending
