@@ -8,6 +8,7 @@
 mod experiments;
 pub mod finite;
 pub mod kan;
+pub mod symbol_wire;
 mod measure;
 mod signed;
 pub mod uros_tower;
