@@ -5,14 +5,13 @@ import WitnessedDifference.ClassicalCorner
 import WitnessedDifference.ClassicalPackage
 import WitnessedDifference.Composition
 import WitnessedDifference.ComplexGrowth
-import WitnessedDifference.Descent
-import WitnessedDifference.Difference
+import Aleph.«1.1.0.0.11.Difference»
 import WitnessedDifference.EmpiricalModel
 import WitnessedDifference.History
 import WitnessedDifference.InstrumentAdapter
 import WitnessedDifference.Interference
-import WitnessedDifference.Measurement
-import WitnessedDifference.Obstruction
+import Aleph.«1.1.0.0.117.Measurement»
+import Aleph.«1.1.2.0.0.Obstruction»
 import WitnessedDifference.PacketAdapter
 import WitnessedDifference.ObserverResolution
 import WitnessedDifference.PointedRelation

@@ -1,6 +1,6 @@
 import WitnessedDifference.Core
-import WitnessedDifference.Difference
-import WitnessedDifference.Obstruction
+import Aleph.«1.1.0.0.11.Difference»
+import Aleph.«1.1.2.0.0.Obstruction»
 
 /-!
 # WDP Mechanized Theorems: Failed Sameness, Diagnostic Trichotomy, Simplicial Torsion & Balance, and Sharp Observer Completion
