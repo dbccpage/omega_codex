@@ -3,10 +3,10 @@
   "source": "fm/lean/Math/Reasoning/GradeTwo/Transport.lean",
   "source_sha256": "328549b86da54e8adbe409b9f79b2865a15f27d4ed54644eaa8990fab9b42798",
   "direct_imports": {
-    "lean4/ProjectionObstruction/Curvature/CurvedDerivation.lean": "1ae18729f74d9859147d24c5bb71fd5208bfd3c99e69c508597f48983febc07e"
+    "../../../../fm/lean/Math/ProjectionObstruction/Curvature/CurvedDerivation.lean": "1ae18729f74d9859147d24c5bb71fd5208bfd3c99e69c508597f48983febc07e"
   },
   "import_closure": {
-    "lean4/ProjectionObstruction/Curvature/CurvedDerivation.lean": "1ae18729f74d9859147d24c5bb71fd5208bfd3c99e69c508597f48983febc07e"
+    "../../../../fm/lean/Math/ProjectionObstruction/Curvature/CurvedDerivation.lean": "1ae18729f74d9859147d24c5bb71fd5208bfd3c99e69c508597f48983febc07e"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
   "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",

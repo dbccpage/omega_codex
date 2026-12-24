@@ -1,13 +1,13 @@
 {
   "verified": true,
-  "source": "fm/lean/QuantumReadouts.lean",
+  "source": "fm/lean/Sciences/Physics/Quantum/QuantumReadouts.lean",
   "source_sha256": "a4b5e2cd6c174cf6066349fa7fdf1dc7d9ae972f2196ab52a919a08e28710e59",
   "direct_imports": {
-    "fm/lean/DerivationDagQMClosure.lean": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
+    "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
     "fm/lean/CoupledRelationalProjectors.lean": "7e236c1733356c34f65aafd79a47bf78f4a2a4c9eb1b13fb67266063764f8d79"
   },
   "import_closure": {
-    "fm/lean/DerivationDagQMClosure.lean": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
+    "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
     "fm/lean/CoupledRelationalProjectors.lean": "7e236c1733356c34f65aafd79a47bf78f4a2a4c9eb1b13fb67266063764f8d79"
   },
   "toolchain": "leanprover/lean4:v4.33.0",

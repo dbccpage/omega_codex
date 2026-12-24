@@ -1,13 +1,13 @@
 {
   "verified": true,
-  "source": "fm/lean/Reasoning/GuardedReadouts.lean",
+  "source": "fm/lean/Derivations/Reasoning/GuardedReadouts.lean",
   "source_sha256": "1144a7dc886bdeb4dc8ef57ca66ca9ab62579940067bff764f9222545dc9cafa",
   "direct_imports": {
     "fm/lean/Math/Computability/ConfluenceFlip.lean": "34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Initiality.lean": "f59ab72fb94725357472140fab51058e94b06b335f7c201fc501df9d8b8a59a1",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/IsoCanon.lean": "b164133df00cf331130fe078556134c096979e567c90ead7e9364cc568bcd6aa",
-    "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/FidelityAdequacy.lean": "7aafb24c08769aecd7aa0b407307b6ff367c00500e8762ccfa4f2f6a5e1f5aa5",
-    "fm/lean/Math/Computability/NormalFormsCore.lean": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a",
+    "fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/FidelityAdequacy.lean": "7aafb24c08769aecd7aa0b407307b6ff367c00500e8762ccfa4f2f6a5e1f5aa5",
+    "atlas/ANA-005-SMPLX/000_normal_forms/lean4/NormalFormsCore.lean": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a",
     "fm/lean/WitnessedDifference/LggrIGlobalFailure.lean": "9768ce8628eec9b30471632226bc1d82868d7986e1d9a2529b2418bf6270faed"
   },
   "import_closure": {
@@ -30,9 +30,9 @@
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Represented.lean": "3933ec8d68dca7d010a2e12f71c7cb79b00dddddd7b71aefbcc0124599a5a843",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/TransitionTransport.lean": "b59a82fb9dd98539339a41ec2707446c6a47ce9f91745d27c4b5cca9380872ff",
     "fm/lean/Math/Computability/ConfluenceFlip.lean": "34c9c5ad20a043d4af73d22394eac94ce512048b39d061b86d7be949a39dc970",
-    "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/FidelityAdequacy.lean": "7aafb24c08769aecd7aa0b407307b6ff367c00500e8762ccfa4f2f6a5e1f5aa5",
-    "fm/lean/Math/Computability/NormalFormsCore.lean": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a",
-    "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/SLevel.lean": "4fededd39a87ef2d5a38db30305fcdb7f86e56c45269cbbeec0ed2f68eb3db88",
+    "fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/FidelityAdequacy.lean": "7aafb24c08769aecd7aa0b407307b6ff367c00500e8762ccfa4f2f6a5e1f5aa5",
+    "atlas/ANA-005-SMPLX/000_normal_forms/lean4/NormalFormsCore.lean": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a",
+    "fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/SLevel.lean": "4fededd39a87ef2d5a38db30305fcdb7f86e56c45269cbbeec0ed2f68eb3db88",
     "fm/lean/AdditiveTensorCompletion.lean": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
     "fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7",
     "fm/lean/WitnessedDifference/EvaluatorGluingDefect.lean": "17084784861207dd2d35e67b30c81a6e3ac5f495bcb3bc757f2e71b71f31907e",

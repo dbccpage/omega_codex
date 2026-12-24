@@ -1,6 +1,6 @@
 {
   "verified": true,
-  "source": "fm/lean/Reasoning/RecoveredStructures.lean",
+  "source": "fm/lean/Derivations/Reasoning/RecoveredStructures.lean",
   "source_sha256": "94a369abf190d75c036e24aac1cfe4930188581f4713757806fe33bc6f74fd30",
   "direct_imports": {
     "fm/lean/ProofChecks/Reasoning/QuotientFactors.lean": "d7ceb5913e2b41d8ec4bc183d68875a8788bd41e44e76060a75b98265b8eed47",
@@ -55,7 +55,7 @@
     "fm/lean/Math/Algebra/ExactRat/Laws.lean": "f2a045283f58a01b2ff134fc7f87e53be04e04feac09a991942448fe7a76427c",
     "fm/lean/Math/Algebra/ExactRat/Linear.lean": "97c308cfdd71e145fe15617787cebbf5cac780048d9c5be64828c1f87b4ad373",
     "lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/Expressivity.lean": "cb6ea864c35aed2c0d74f99255b41d210761ed8618a0316e57d8589a873c6117",
-    "fm/lean/LGGRPrimitiveDifference.lean": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b",
+    "fm/lean/Aleph/LGGRPrimitiveDifference.lean": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b",
     "fm/lean/ProofChecks/Reasoning/QuotientFactors.lean": "d7ceb5913e2b41d8ec4bc183d68875a8788bd41e44e76060a75b98265b8eed47"
   },
   "toolchain": "leanprover/lean4:v4.33.0",

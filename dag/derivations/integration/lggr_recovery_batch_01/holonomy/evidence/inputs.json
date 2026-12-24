@@ -20,7 +20,7 @@
       "sha256": "4fbaba8cb8820dfa7aafd6f1db31da281f14a44fec4936af786961bb8cbcf8c9"
     },
     "rust": {
-      "path": "code/rust/src/lggr_recovery/batch01/holonomy.rs",
+      "path": "code/rust/lggr/recovery/batch01/holonomy.rs",
       "sha256": "0f3cab0563233cf73d7c29d1b92f9ef6ace5dc01b9ed22fa630c06583c331d94"
     },
     "test": {
@@ -28,7 +28,7 @@
       "sha256": "a5a4583d59be0cf1be441f53c5154b29b45575ec8e63b2ebb93dae3b48620573"
     },
     "lean_receipt": {
-      "path": "dag/derivations/integration/lggr_recovery_batch_01/holonomy/execution/lean_receipt.json",
+      "path": "dag/derivations/integration/lggr_recovery_batch_01/holonomy/evidence/execution/lean_receipt.json",
       "sha256": "33773d86f1c192c1a419157e48680de8aa803d85f3bbe739a4b29dee1649ab29"
     }
   },

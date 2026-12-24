@@ -4,7 +4,7 @@ The source accepts the two-atom join even after all its column types are removed
 
 The [corrected compiler](spec.py) appends two relational existence checks to the pinned PFP compiler. All original clauses run through the same engine. After translation succeeds, its evaluator recomputes the set-semantics join, checks the answer tuples and refuses duplicate answers. The [historical verdicts](../legacy-fixtures.json) record the original checker.
 
-The [Lean proof](../../../../../lean4/GradeTwo/TypedQuery.lean) checks the finite typing relations. Take any occurrence of a bound variable. Totality gives a type at that column. Compatibility transports it to every occurrence of that variable, and column functionality identifies every competing type with it. For a constant, totality supplies the type to which the original membership check applies. Four declarations were checked with Lean 4.33.0. Each uses `propext` and `Quot.sound`. [Receipt](receipt.json)
+The [Lean proof](../../../../../fm/lean/Derivations/GradeTwo/TypedQuery.lean) checks the finite typing relations. Take any occurrence of a bound variable. Totality gives a type at that column. Compatibility transports it to every occurrence of that variable, and column functionality identifies every competing type with it. For a constant, totality supplies the type to which the original membership check applies. Four declarations were checked with Lean 4.33.0. Each uses `propext` and `Quot.sound`. [Receipt](receipt.json)
 
 The source fixture has edges (a,b) and (b,c) and asks for x such that edge(x,y) and edge(y,c). Its only answer is a. The [replay](replay.py) exercises all six source fixtures and checks both verifiers on the following controls.
 

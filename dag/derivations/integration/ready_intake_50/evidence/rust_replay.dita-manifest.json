@@ -22,9 +22,9 @@
   "filtered": 0,
   "sources": {
     "code/rust/src/quantum_physics/src/difference_transport_channel.rs": "7052cb877e70b2cd9df706983c2a9e27d2d05eb4ffe762fd61106e8472a9be28",
-    "code/rust/src/quantum_physics/src/kochen_specker.rs": "cc0a7449605c147cff37569a3dfbe847d5b782270e07bf5c5ed4a524248dfbaf",
-    "code/rust/src/quantum_physics/src/stabilizer_code_distance.rs": "7731e62eaf2f16a8a16121317394e7ed606e1afba8cb57631326a9a448c0bc80",
-    "code/rust/src/linear_algebra/src/gauge_pair_transport.rs": "dc97426a64fd18de652a9e08da27ff5b95357d94792da44df387712d87681d68",
+    "code/rust/sciences/physics/quantum_physics/foundations/contextuality/kochen_specker.rs": "cc0a7449605c147cff37569a3dfbe847d5b782270e07bf5c5ed4a524248dfbaf",
+    "code/rust/sciences/physics/quantum_physics/error_correction/stabilizer_code_distance.rs": "7731e62eaf2f16a8a16121317394e7ed606e1afba8cb57631326a9a448c0bc80",
+    "code/rust/math/linear_algebra/gauge_pair_transport.rs": "dc97426a64fd18de652a9e08da27ff5b95357d94792da44df387712d87681d68",
     "code/rust/src/tfqm_import/qm/born_effect_valuation.rs": "e6f6219dd100f45e078de5084ae3215e655ea8127c31d59270e290d985237d7d",
     "code/rust/src/tfqm_import/qm/campaigns/gleason.rs": "83de9c4539f75b8769d5dc5f4c40ff7ea7f0c8c8a470544c60d3c5aa994bd779",
     "code/rust/src/tfqm_import/qm/discrete_time_stone.rs": "ef82e159783288894401f0be81f20f5a5ffc7ba95c9eac538984303126e3f210",

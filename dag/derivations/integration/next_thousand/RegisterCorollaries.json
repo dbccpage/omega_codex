@@ -3,12 +3,12 @@
   "source": "fm/lean/Math/Reasoning/RegisterCorollaries.lean",
   "source_sha256": "ff966bbcfcd8647cc03194bbe39cc55b5cef85f5a02fd02a8d9f45b09425d5e5",
   "direct_imports": {
-    "lean4/Computation/SourceCoding.lean": "dec0844f6b214b0e5605dd67d14ba62e99da342a049386ca7a45dbcff1bcdde4",
+    "../../../../fm/lean/Math/Computation/SourceCoding.lean": "dec0844f6b214b0e5605dd67d14ba62e99da342a049386ca7a45dbcff1bcdde4",
     "fm/lean/Math/WitnessedDifference/RelabelNoether.lean": "86da31e15762badb764446d620a5308a74c3ff97efff19fee8c22ae762c81bb0"
   },
   "import_closure": {
     "lean4/Computation/BinaryCoding.lean": "9eb12f8597241e1679e806b990ce08ece9b927d60ccf29b36e1b5c1676661702",
-    "lean4/Computation/SourceCoding.lean": "dec0844f6b214b0e5605dd67d14ba62e99da342a049386ca7a45dbcff1bcdde4",
+    "../../../../fm/lean/Math/Computation/SourceCoding.lean": "dec0844f6b214b0e5605dd67d14ba62e99da342a049386ca7a45dbcff1bcdde4",
     "fm/lean/MirrorNonIdentification.lean": "a215d0b339497db9c5af7c7aaa711c54487c35cb535468303a74382c2da94ad5",
     "fm/lean/PrimitiveDifference.lean": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
     "fm/lean/Studies/ProfilePreorderAndGenerator.lean": "391438ca5524909a7d8dd2e10f3fe16f4e439ea0b5999578d90787e5143192bd",

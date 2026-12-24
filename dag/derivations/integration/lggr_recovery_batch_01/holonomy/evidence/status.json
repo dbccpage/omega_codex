@@ -15,7 +15,7 @@
   "shared_files": [
     "lakefile.toml",
     "dag/derivations/integration/verification/lean_receipt_modules.json",
-    "code/rust/src/lggr_recovery/batch01/mod.rs"
+    "code/rust/lggr/recovery/batch01/mod.rs"
   ],
   "verification_note": "The mathematical proof terms were checked at pr_commit. A later repair changes the module comment and regenerates this receipt. The regenerated receipt still allows only propext and Quot.sound. merged remains false."
 }
