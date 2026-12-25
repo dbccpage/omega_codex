@@ -1,5 +1,13 @@
 # One–Aleph–WDP reconciliation ledger
 
+## 2026-12-25 Consolidation Update (`consolidate/foundational-mathematics`)
+
+The foundational nucleus across `atlas/ANA-000-ONE-ALEPH`, `experiments/006_below_above_outside_lean`, and `atlas/ANA-004-WDP` is now consolidated into `atlas/ANA-000-ONE-ALEPH/` with shared library ownership in `fm/lean/`. See:
+- `atlas/ANA-000-ONE-ALEPH/FOUNDATIONAL_DAG.md` (verified acyclic dependency DAG, `v4.35.0`)
+- `atlas/ANA-000-ONE-ALEPH/MIGRATION_LEDGER.md` (exact source-to-destination disposition & retention ledger)
+- `atlas/ANA-000-ONE-ALEPH/OPERADS_AND_ANTIBODIES.md` (12 candidate operations, 16 consolidated antibodies)
+- `atlas/ANA-000-ONE-ALEPH/paper_claim_ledger.md` Part XII (69 new zero-`Classical.choice` theorems in `One/000`–`030` + 7 zero-Mathlib WDP modules migrated to `fm/lean/Math/WitnessedDifference/` + 2 `AlephIR` duplicates retired).
+
 ## Scope and current status (2026-12-24, PR #1584)
 
 Objective: absorb ANA-004-WDP into ANA-000-ONE-ALEPH, canonical
