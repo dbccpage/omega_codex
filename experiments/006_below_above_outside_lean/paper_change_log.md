@@ -83,3 +83,22 @@
   remaining `007` §2 calibration references and `UAWD003.lean` header
   filename, restored Lean `/--` doc comments, fixed this changelog's
   pre-split link, and synced `paper.md` / `paper_claim_ledger.md`.
+
+## Entry 003 — 2026-12-25 (BAOL-15 obligation #5 Rust receipts)
+
+- **Scope:** Execute sequential offline `cargo test` for the three Rust
+  crates referenced in `006_gamma38_operad_review.md` (`BAOL-09`) and
+  audit all 6 reported seams against on-disk source on `main`
+  (`2e6832f0e4`). Full table in
+  [baol15_execution/BAOL15_EXECUTION.md](baol15_execution/BAOL15_EXECUTION.md).
+- **Receipts:** `omega_operad_canon` 12/12 passed (3.21s), `omega_operads`
+  90/90 passed (14 binaries/doc-tests, 26.15s), `pfp_operads` 1,305/1,305
+  passed (73 binaries/doc-tests, ~1m) — total **1,407 passed, 0 failed,
+  0 ignored**, exit `0`.
+- **Seam Audit:** 5 of 6 seams confirmed on disk (`BoundaryRecord` count
+  updated from 8 to 9 files in `code/rust/protocol/operads/`); Seam 2
+  (`immune_port.rs` `decide()`) is stale/fixed on `main` (`:393–395` now
+  returns `TWO_SIGNAL_COLLAPSE` when `!matched`).
+- **Remaining Open:** live `SPK-001-D1` dispatch (`BAOL-15` #2), formal
+  `Glue` equivalence (`BAOL-03`), and canonical `operad_canon` copy
+  decision (`code/rust/protocol/` vs `src/omega_engine/operad_canon/`).
