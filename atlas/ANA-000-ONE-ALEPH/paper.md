@@ -92,12 +92,23 @@ Parts II–XI below carry the full verified `Aleph` (`Capacity`, `Erasure`, `Alg
 | **D (Strictly stronger)** | `IR-2` > `IR-1`; multi-port > unary (`RR-8`); `Least` > `InclusionMinimal` > `LocallyIrreducible` > `Sufficient` (`AB36`); `Joint` > `Local` | Compiled in `One.{010,020,030}` |
 | **E/F (Distinct / Incompatible)** | Obstruction witness ≠ removal; removal ≠ demand change (`AB34`); warrant ≠ authority (`AB33`); refusal ≠ negation (`AB32`); `Irrefl` ≠ apartness; `no_local_pr_box` scoped strictly to deterministic local `Bool → Bool` | Compiled in `One.{000,010,020,030}` |
 
-### 17. The Anhypostatic Frontier (`NAME FIXED BUT CALCULUS NOT EARNED`)
+### 17. The Anhypostatic Frontier (`AC-0`..`AC-3`; Rounds 1–4 Preliminary Investigation)
 
-Retained open in `experiments/006_below_above_outside_lean/anhypostatic_calculus/{v000.md,v001.md}` and **fenced strictly apart from established claims**:
-- Central restriction: `Demand for a distinction ≠ Evidence of a distinction`.
-- Compiled controls (`One.«030_HostCommitmentsAndBoundary»`): `single_use_unit_warrant_unique` (refutes Round 1's claim that 2 inscriptions are necessary for a single-use warrant), `ind_ne_id_witness` / `not_ind_implies_ne_witness` (`ND`/`WND`/`IND`/`ID` separation), `untagged_joint_impossible` / `tagged_joint_exists` (`E8`), `refusal_ne_negation` (`AB32`), `oneshot_non_assoc_witness` / `oneshot_no_left_identity` (`AB41`).
-- **Not claimed:** a bearer-free calculus, persistent re-identification without persistence terms, or an earned operadic law over one-shot judgments.
+Retained in `experiments/006_below_above_outside_lean/anhypostatic_calculus/{v000.md,v001.md,v002.md,v003.md}` and **fenced strictly apart from established claims**. The four transcripts form a completed preliminary investigation, not yet a derivation resolving the root antichain in [FOUNDATIONAL_DAG.md](FOUNDATIONAL_DAG.md):
+
+| Document | Principal Contribution | Verdict |
+|---|---|---|
+| `v000.md` (Round 1) | Absolute foundational boundary; no uniquely determined calculus from an unspecified beginning | Retain boundary results |
+| `v001.md` (Round 2) | First term, obstruction removal, warrant vs authority, incomparable repairs | Retain mathematical results |
+| `v002.md` (Round 3) | Representation, recognition, participation, co-arising, two-world cosmology problem | Retain as research motivation |
+| `v003.md` (Round 4) | Contrastive transfer without bearer identity; `<AB><CD>` alignment obstruction; joint establishment | Retain conditional results |
+
+- **Central restriction:** `Demand for a distinction ≠ Evidence of a distinction`.
+- **Four separated research targets (linear dependency not assumed):** `AC-0` (what warrants representation?), `AC-1` (what warrants recognition?), `AC-2` (what warrants correspondence? — conditional progress here), and `AC-3` (what warrants persistence?). `v003.md`'s Symbol Game experiment imports a parser, delimiters (`< >`), slots, glyph recognition, and rewriting rules; it tests behavior inside a supplied representation, not `AC-0` or `AC-1`.
+- **Finite alignment obstruction (`AC-2`, generalizing `<AB><CD>`):** Given two finite contexts each containing $n$ distinguishable but symmetrically presented constituents with all bijective alignments initially admissible, there are $n!$ possible alignments. Any report that deterministically identifies the exact alignment must distinguish at least $n!$ possibilities, giving minimum binary encoding capacity $B_{\min} = \lceil \log_2(n!) \rceil$ bits ($n = 2 \to 1$, $3 \to 3$, $4 \to 5$, $5 \to 7$, $10 \to 22$). This is an application of the existing projection obstruction kernel (`One.Kernel.O` / `Aleph.Obstruction.O`): correspondence cost can exceed either local presentation's description cost. It establishes a requirement on cross-context discrimination, **not** physical persistence or a persistent checker.
+- **Compiled controls (`One.«030_HostCommitmentsAndBoundary»`):** `single_use_unit_warrant_unique` (refutes Round 1's claim that 2 inscriptions are necessary for a single-use warrant), `ind_ne_id_witness` / `not_ind_implies_ne_witness` (`ND`/`WND`/`IND`/`ID` separation), `untagged_joint_impossible` / `tagged_joint_exists` (`E8`), `refusal_ne_negation` (`AB32`), `oneshot_non_assoc_witness` / `oneshot_no_left_identity` (`AB41`).
+- **Deduplicated antibodies:** `AC-AB01`–`AC-AB10` are crosswalked against `FAB-01`–`FAB-17` in [OPERADS_AND_ANTIBODIES.md](OPERADS_AND_ANTIBODIES.md).
+- **Not established:** a bearer-free calculus, persistent re-identification without persistence terms, joint establishment without an admitted evaluator/packaging, or an earned operadic law over one-shot judgments.
 
 ### 18. Established Results & Axiom Footprint (`v4.35.0`)
 
@@ -105,7 +116,7 @@ Retained open in `experiments/006_below_above_outside_lean/anhypostatic_calculus
 
 ### 19. Unresolved Obligations & Smallest Next Exact Questions
 
-1. **Anhypostatic Round 3 (highest-value open question):** *Can a context-bounded, transferable contrastive warrant be defined without a persistent checker or an identity rule—or does transferability entail a finite persistence term?*
+1. **Anhypostatic Round 5 (`AC-0`/`AC-1`/`AC-2` boundary):** *Can an endpoint-specific bridge certificate be validated by a context-bounded rule invariant under independent slot renaming without admitting a reusable comparison criterion—and how should Round 5 investigate `AC-0` (representation) and `AC-1` (recognition) without importing a parser in the prompt?*
 2. **Non-Boolean `MinusOne` → `Obstruction.O` bridge:** *Does general non-Boolean confrontation reduce to `Obstruction.O`, or is there a finite non-Boolean confrontation model that separates them?*
 3. **Conservative retention parity check:** *Line-by-line parity diff of `lean4/One/5.4.SnSyntaxDescent.lean` (12 unmapped decls) and `lean4/One/4.0.ConstructiveSynthesis.lean` (146 unmapped decls) against `fm/lean/Aleph/`.*
 4. **Colored operad law check (`A29`/`A30`):** *Under a concrete `A29`-safe multi-sorted color typing for `FOP-01`/`FOP-06`/`FOP-09`, does substitution associativity hold or yield a new finite countermodel?*

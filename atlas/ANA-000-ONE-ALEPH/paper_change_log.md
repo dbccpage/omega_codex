@@ -4,6 +4,12 @@
 
 The historical change streams are grouped by component; their original dates and sources are preserved.
 
+2026-12-25 — Added Anhypostatic Calculus `v002.md` and `v003.md` and integrated Rounds 1–4 review (branch `consolidate/foundational-mathematics`):
+
+- Tracked `experiments/006_below_above_outside_lean/anhypostatic_calculus/{v002.md,v003.md}` alongside `{v000.md,v001.md}` and updated `experiments/006_below_above_outside_lean/README.md` and `atlas/ANA-000-ONE-ALEPH/MIGRATION_LEDGER.md` (38 files accounted for; 4 retained).
+- Updated `paper.md` §17 and §19, `FOUNDATIONAL_DAG.md`, and `paper_claim_ledger.md` Part XII (`ANHYP-02`) with the Rounds 1–4 verdict table, the four separated research targets (`AC-0`..`AC-3`, non-linear), the parser/representation commitments imported by `v003.md`'s Symbol Game experiment, and the finite alignment obstruction ($B_{\min} = \lceil \log_2(n!) \rceil$ bits for $n!$ bijective alignments).
+- Updated `OPERADS_AND_ANTIBODIES.md` with the crosswalk mapping `AC-AB01`–`AC-AB10` onto `FAB-01`–`FAB-16` plus one distinct procedural control `FAB-17` (*Foundational regression*). No Lean files edited; `AuthorityEffect: None`.
+
 2026-12-25 — Foundational mathematics consolidation (branch `consolidate/foundational-mathematics`, base `268bd07f6a`):
 
 - **Shared `fm/lean/` repairs:** Migrated 7 zero-Mathlib WDP Lean modules from `atlas/ANA-004-WDP/lean4/` into `fm/lean/Math/WitnessedDifference/` (`FiniteStateEffectReadout`, `DistinctImageCompletion`, `QuantumImports`, `CARResponseWitness`, `TrotterCharPoly`, `WdpSyntax`, `WdpParser`), repairing Lean `v4.35.0` proofs in `FiniteStateEffectReadout` (zero `sorry`, zero `Classical.choice`) and fixing the live broken import in `FiniteProcessComposition`. Retired `fm/lean/AlephIR/{FiniteLiftObstruction,MarkedPartition}.lean` and removed their roots from `fm/lean/lakefile.toml` per `B1_B3_HYGIENE_CENSUS.md`.

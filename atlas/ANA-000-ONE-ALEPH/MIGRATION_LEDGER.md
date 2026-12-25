@@ -43,7 +43,7 @@
 
 ---
 
-## 3. `experiments/006_below_above_outside_lean/` (35 tracked + 1 untracked = 36 files accounted for; 34 retired, 2 retained + pointer `README.md`)
+## 3. `experiments/006_below_above_outside_lean/` (35 tracked + 3 added = 38 files accounted for; 34 retired, 4 retained + pointer `README.md`)
 
 | Source Path(s) | Count | Disposition | Destination | Reason |
 |---|---:|---|---|---|
@@ -55,8 +55,10 @@
 | `paper.md`, `paper_change_log.md`, `paper_claim_ledger.md` | 3 | `TRANSFERRED_PAPER` + `HISTORICAL_GIT` | `atlas/ANA-000-ONE-ALEPH/{paper.md,paper_claim_ledger.md}` | `BAOL-01`..`15` unified into canonical ledger and paper. |
 | `the_universal_algebra_of_witnessed_distinction/*` | 11 | `TRANSFERRED_LEAN` + `TRANSFERRED_PAPER` + `TRANSFERRED_OPERAD_ANTIBODY` | `One.«010»`, `One.«020»`, `paper.md`, `OPERADS_AND_ANTIBODIES.md` | `RR-5`, `RR-6`, `RR-8`, `RR-10`, `A29`, `A30` compiled; `006` "indeficiency" recorded `REDUNDANT`/`REFUTED`; buggy Suite A prompts noted; drafts recoverable from Git. |
 | `delusional_idea/001_*`, `002_*`, `archive/*` | 7 | `TRANSFERRED_OPERAD_ANTIBODY` + `HISTORICAL_GIT` | `OPERADS_AND_ANTIBODIES.md`, `paper.md` | `AB001`–`AB060` & `OP018`–`OP037` crosswalked; `cosmos_without_container_research_note_v3.html` resolved `UNSEEN_REPORT` status. |
-| `anhypostatic_calculus/v000.md` | 1 | `RETAINED_UNRESOLVED` | Retained in place (+ key controls compiled in `One.«010»`, `One.«030»`) | Active Round 1 transcript for open Round 3 Anhypostatic frontier. |
-| `anhypostatic_calculus/v001.md` (was untracked) | 1 | `RETAINED_UNRESOLVED` | Retained in place & committed (+ §07 compiled in `One.«010»`, `One.«030»`) | Active Round 2 transcript (`NAME FIXED BUT CALCULUS NOT EARNED`). |
+| `anhypostatic_calculus/v000.md` | 1 | `RETAINED_UNRESOLVED` | Retained in place (+ key controls compiled in `One.«010»`, `One.«030»`) | Round 1 preliminary transcript: foundational boundary; no uniquely determined calculus from an unspecified beginning. |
+| `anhypostatic_calculus/v001.md` | 1 | `RETAINED_UNRESOLVED` | Retained in place (+ §07 compiled in `One.«010»`, `One.«030»`) | Round 2 preliminary transcript: first term, obstruction removal, warrant vs authority, incomparable repairs. |
+| `anhypostatic_calculus/v002.md` | 1 | `RETAINED_UNRESOLVED` | Retained in place (motivation referenced in `paper.md` §17) | Round 3 preliminary transcript: representation, recognition, participation, co-arising, and the two-world cosmology problem. |
+| `anhypostatic_calculus/v003.md` | 1 | `RETAINED_UNRESOLVED` | Retained in place (audit & $B_{\min}=\lceil\log_2(n!)\rceil$ in `paper.md` §17; `AC-AB01`..`10` crosswalked in `OPERADS_AND_ANTIBODIES.md`) | Round 4 preliminary transcript: contrastive transfer without bearer identity, `<AB><CD>` alignment obstruction, and joint establishment. |
 | *New* `README.md` | (1) | Pointer added | `experiments/006_below_above_outside_lean/README.md` | Documents completed migration to `atlas/ANA-000-ONE-ALEPH/` and retained frontier. |
 
 ---

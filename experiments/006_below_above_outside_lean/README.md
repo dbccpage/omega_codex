@@ -14,9 +14,12 @@ All verified mathematics, countermodels, operadic boundaries, and foundational n
 
 ## Retained Open Frontier
 
-Only the active Anhypostatic Calculus Round 1–2 transcripts remain here because the Round 3 question remains unresolved (`NAME FIXED BUT CALCULUS NOT EARNED`):
+The Anhypostatic Calculus Rounds 1–4 transcripts remain here as the completed preliminary investigation, fenced strictly apart from the established `ANA-000-ONE-ALEPH` mathematical nucleus (`AC-0` representation and `AC-1` recognition remain unresolved; conditional progress sits at `AC-2` correspondence):
 
-- [`anhypostatic_calculus/v000.md`](anhypostatic_calculus/v000.md)
-- [`anhypostatic_calculus/v001.md`](anhypostatic_calculus/v001.md)
+- [`anhypostatic_calculus/v000.md`](anhypostatic_calculus/v000.md) — Round 1: foundational boundary; no uniquely determined calculus from an unspecified beginning (retain boundary results).
+- [`anhypostatic_calculus/v001.md`](anhypostatic_calculus/v001.md) — Round 2: first term, obstruction removal, warrant vs authority, incomparable repairs (retain mathematical results).
+- [`anhypostatic_calculus/v002.md`](anhypostatic_calculus/v002.md) — Round 3: representation, recognition, participation, co-arising, and the two-world cosmology problem (retain as research motivation).
+- [`anhypostatic_calculus/v003.md`](anhypostatic_calculus/v003.md) — Round 4: contrastive transfer without bearer identity, `<AB><CD>` alignment obstruction, and joint establishment (retain conditional results).
 
 All 33 retired files remain recoverable from Git history.
+
