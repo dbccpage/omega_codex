@@ -786,8 +786,6 @@ roots = [
   "WitnessedDifference.UnorderedPointing",
   "BookedPhase.Kernel",
   "Contextuality.ContextualModels",
-  "OmegaCodex.Presentation",
-  "OmegaCodex.ReadoutDescent",
   "InformationTheory.ObserverPairs",
   "InformationTheory.StageRefinement",
   "InformationTheory.FactorDomains",
@@ -807,8 +805,6 @@ roots = [
   "Computation.TagColouring",
   "Computation.WitnessedDifferenceErasure",
   "Logic.HornSoundnessTransfer",
-  "OmegaCodex.Recovery",
-  "OmegaCodex.Bridge",
   "WitnessedDifference.ClassicalCorner",
   "WitnessedDifference.ComponentReports",
   "WitnessedDifference.F2WitnessTrichotomy",
@@ -836,14 +832,17 @@ roots = [
   "WitnessedDifference.SimulationCycleCollapse",
   "WitnessedDifference.PresentationIdentity",
   "WitnessedDifference.WitnessedIdentityGroupoid",
-  "WitnessedDifference.FiniteStateEffectReadout",
-  "WitnessedDifference.FiniteProcessComposition",
-  "WitnessedDifference.DistinctImageCompletion",
-  "WitnessedDifference.QuantumImports",
-  "WitnessedDifference.CARResponseWitness",
-  "WitnessedDifference.TrotterCharPoly",
-  "WitnessedDifference.WdpSyntax",
-  "WitnessedDifference.WdpParser",
+]
+
+# OmegaCodex modules moved from Math/OmegaCodex to Aleph/OmegaCodex (module names unchanged).
+[[lean_lib]]
+name = "AlephOmegaCodex"
+srcDir = "Aleph"
+roots = [
+  "OmegaCodex.Bridge",
+  "OmegaCodex.Presentation",
+  "OmegaCodex.ReadoutDescent",
+  "OmegaCodex.Recovery",
 ]
 
 [[lean_lib]]
@@ -1015,7 +1014,9 @@ srcDir = "."
 roots = [
   "AlephIR.DemandCheck",
   "AlephIR.ExportIR",
+  "AlephIR.FiniteLiftObstruction",
   "AlephIR.KernelCongruence",
+  "AlephIR.MarkedPartition",
   "AlephIR.ReconstructIR",
 ]
 
