@@ -1,4 +1,0 @@
-build/
-# Regenerated deterministically by `make vectors`; manifest.json pins their SHA-256.
-vectors/frames.hex
-vectors/expected.hex
