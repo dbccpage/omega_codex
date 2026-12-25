@@ -1,0 +1,38 @@
+# PROPOSAL: MUB6 GENERIC SAMPLE OPERADIC COVER
+# Standard: Categorical Operad Prompt Packet (PFP / COPP-v2)
+# AuthorityEffect: None.
+
+schema_version: "omega.mub6.generic-cover-proposal.v1"
+authority_effect: "None"
+
+sample_point:
+  name: "generic_sample"
+  coordinates:
+    x_real: "-8/17"
+    x_imag: "-15/17"
+    y_real: "56/65"
+    y_imag: "-33/65"
+    u_real: "3/5"
+    u_imag: "4/5"
+    w_defining_polynomial: "1105*w^2 + (152 - 76*i)*w + (663 - 884*i) = 0"
+    w_real_approx: "0.377033534575971"
+    w_imag_approx: "0.926201382436034"
+
+leaf_statistics:
+  total_leaves: 84
+  excluded_leaves: 0
+  isolating_leaves: 84
+  min_exclusion_margin: "56/1000"
+  max_isolating_width: "1/1000"
+  min_pair_separation: "7/20"
+
+host_verification_receipt:
+  status: "PASS"
+  verified_sound: true
+  test_module: "omega_mub::omega_native::exact::mub6_szollosi_t5_cover"
+  test_name: "test_generic_sample_cover_isolating_84_rays"
+  runner: "omega_engine_woland/tests/mub6/mub6_cover_gate_runner.py"
+  candidate_pairs_checked: 3486
+  unbiased_pairs_found: 0
+  min_pair_residual_away_from_six: "5618/100000"
+  stratum_isolation: "certified_generic_84_rays"

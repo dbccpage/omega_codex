@@ -1,7 +1,5 @@
 [workspace]
 members = [
-    "cognitive_warfare",
-    "code_manipulation",
     "divergence",
     "math/combinatorics",
     "math/category_theory",

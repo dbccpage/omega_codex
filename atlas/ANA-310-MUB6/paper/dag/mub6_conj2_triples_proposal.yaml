@@ -1,0 +1,127 @@
+# PROPOSAL: MUB6 CONJECTURE 2 LAURENT CONDITIONS ON ACTUAL MU TRIPLES
+# Standard: Categorical Operad Prompt Packet (PFP / COPP-v2)
+# AuthorityEffect: None.
+
+schema_version: "omega.mub6.conj2-triples-proposal.v1"
+authority_effect: "None"
+
+target_derivation: "MUB6-SZ-CONJ2-TRIPLES"
+title: "Conjecture 2 Laurent identities on actual MU triples"
+
+verified_triples:
+  - id: "T0_canonical"
+    description: "Canonical product triple {I, X2⊗Q0, Y2⊗Q1}"
+    is_actual_mu_triple: true
+    cross_overlap_squared: "1/6"
+    transitions:
+      - matrix: "H12"
+        gamma1_failures: 0
+        gamma2_failures: 0
+      - matrix: "H23"
+        gamma1_failures: 0
+        gamma2_failures: 0
+      - matrix: "H31"
+        gamma1_failures: 0
+        gamma2_failures: 0
+  - id: "Dita_F6_0_0_Y2Q1"
+    description: "Fourier seed F6(0,0) with Y2⊗Q1"
+    is_actual_mu_triple: true
+    cross_overlap_squared: "1/6"
+    transitions:
+      - matrix: "H12"
+        gamma1_failures: 0
+        gamma2_failures: 0
+      - matrix: "H23"
+        gamma1_failures: 0
+        gamma2_failures: 0
+      - matrix: "H31"
+        gamma1_failures: 0
+        gamma2_failures: 0
+  - id: "Dita_F6_0_8_Y2Q1"
+    description: "Fourier seed F6(0,8) with Y2⊗Q1"
+    is_actual_mu_triple: true
+    cross_overlap_squared: "1/6"
+    transitions:
+      - matrix: "H12"
+        gamma1_failures: 0
+        gamma2_failures: 0
+      - matrix: "H23"
+        gamma1_failures: 0
+        gamma2_failures: 0
+      - matrix: "H31"
+        gamma1_failures: 0
+        gamma2_failures: 0
+  - id: "Dita_F6_0_16_Y2Q1"
+    description: "Fourier seed F6(0,16) with Y2⊗Q1"
+    is_actual_mu_triple: true
+    cross_overlap_squared: "1/6"
+    transitions:
+      - matrix: "H12"
+        gamma1_failures: 0
+        gamma2_failures: 0
+      - matrix: "H23"
+        gamma1_failures: 0
+        gamma2_failures: 0
+      - matrix: "H31"
+        gamma1_failures: 0
+        gamma2_failures: 0
+  - id: "Dita_F6_0_0_Y2Q2"
+    description: "Fourier seed F6(0,0) with Y2⊗Q2"
+    is_actual_mu_triple: true
+    cross_overlap_squared: "1/6"
+    transitions:
+      - matrix: "H12"
+        gamma1_failures: 0
+        gamma2_failures: 0
+      - matrix: "H23"
+        gamma1_failures: 0
+        gamma2_failures: 0
+      - matrix: "H31"
+        gamma1_failures: 0
+        gamma2_failures: 0
+  - id: "Dita_F6_0_8_Y2Q2"
+    description: "Fourier seed F6(0,8) with Y2⊗Q2"
+    is_actual_mu_triple: true
+    cross_overlap_squared: "1/6"
+    transitions:
+      - matrix: "H12"
+        gamma1_failures: 0
+        gamma2_failures: 0
+      - matrix: "H23"
+        gamma1_failures: 0
+        gamma2_failures: 0
+      - matrix: "H31"
+        gamma1_failures: 0
+        gamma2_failures: 0
+  - id: "Dita_F6_0_16_Y2Q2"
+    description: "Fourier seed F6(0,16) with Y2⊗Q2"
+    is_actual_mu_triple: true
+    cross_overlap_squared: "1/6"
+    transitions:
+      - matrix: "H12"
+        gamma1_failures: 0
+        gamma2_failures: 0
+      - matrix: "H23"
+        gamma1_failures: 0
+        gamma2_failures: 0
+      - matrix: "H31"
+        gamma1_failures: 0
+        gamma2_failures: 0
+
+summary_statistics:
+  total_triples_verified: 7
+  total_transition_matrices_checked: 21
+  permutations_per_matrix_gamma1: 20
+  permutations_per_matrix_gamma2: 20
+  total_evaluations_gamma1: 420
+  total_evaluations_gamma2: 420
+  total_clause_a_failures: 0
+  total_clause_b_failures: 0
+
+host_verification_receipt:
+  status: "PASS"
+  verified_sound: true
+  test_module: "omega_mub::omega_native::exact::mub6_matolcsi_weiner_conj2"
+  test_name: "test_actual_mu_triples_satisfy_conjecture2_laurent_conditions"
+  runner: "omega_engine_woland/tests/mub6/mub6_cover_gate_runner.py"
+  firewall: "stated region only; mints no authority"
