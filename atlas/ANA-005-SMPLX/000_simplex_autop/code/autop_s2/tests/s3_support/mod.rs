@@ -298,20 +298,20 @@ pub fn run(root: &Path, dir: &Path) -> Value {
         "code/rust/Cargo.toml",
         "code/rust/Cargo.lock",
         "anomalon/omega_engine/operations/operations/cicd/gates.toml",
-        "code/rust/autop/autop_s2/Cargo.toml",
-        "code/rust/autop/autop_s1/Cargo.toml",
-        "code/rust/autop/autop_s2/contract.json",
-        "code/rust/autop/autop_s1/contract.json",
+        "atlas/ANA-005-SMPLX/000_simplex_autop/code/autop_s2/Cargo.toml",
+        "atlas/ANA-005-SMPLX/000_simplex_autop/code/autop_s1/Cargo.toml",
+        "atlas/ANA-005-SMPLX/000_simplex_autop/code/autop_s2/contract.json",
+        "atlas/ANA-005-SMPLX/000_simplex_autop/code/autop_s1/contract.json",
         "dag/derivations/integration/omega_products_2026-11-13/s3/coverage.json",
     ] {
         hashes.insert(file.to_owned(), digest(read(root, file).as_bytes()));
     }
     for dir in [
-        "code/rust/autop/autop_s2",
-        "code/rust/autop/autop_s2/tests",
-        "code/rust/autop/autop_s2/examples",
-        "code/rust/autop/autop_s1",
-        "code/rust/autop/autop_s1/tests",
+        "atlas/ANA-005-SMPLX/000_simplex_autop/code/autop_s2",
+        "atlas/ANA-005-SMPLX/000_simplex_autop/code/autop_s2/tests",
+        "atlas/ANA-005-SMPLX/000_simplex_autop/code/autop_s2/examples",
+        "atlas/ANA-005-SMPLX/000_simplex_autop/code/autop_s1",
+        "atlas/ANA-005-SMPLX/000_simplex_autop/code/autop_s1/tests",
     ] {
         hash_rust_tree(root, &root.join(dir), &mut hashes);
     }

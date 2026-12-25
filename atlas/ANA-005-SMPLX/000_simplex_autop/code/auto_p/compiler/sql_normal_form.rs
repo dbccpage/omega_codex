@@ -59,7 +59,7 @@ fn checker_digest() -> String {
         include_str!("lexer.rs"),
         include_str!("ptir.rs"),
         include_str!("string_diagram.rs"),
-        include_str!("../../../math/category_theory/finite_functional_dependencies.rs"),
+        include_str!("../../../../../../code/rust/math/category_theory/finite_functional_dependencies.rs"),
     ] {
         h.update(&(source.len() as u64).to_le_bytes());
         h.update(source.as_bytes());

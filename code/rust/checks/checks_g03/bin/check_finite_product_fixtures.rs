@@ -4,7 +4,7 @@
     dead_code,
     reason = "the product also exports an independent endpoint oracle"
 )]
-#[path = "../../../atpu/atpu_c5/circuit.rs"]
+#[path = "../../../../../atlas/ANA-005-SMPLX/000_simplex_autop/atpu_c5/circuit.rs"]
 mod circuit;
 
 use codex_check_common::{repo_root, sha256_hex};

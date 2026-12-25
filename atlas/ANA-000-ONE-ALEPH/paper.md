@@ -3633,3 +3633,125 @@ library and is built by `lake build AlephIR`, and no downstream module
 imports it yet. That PR #1638's ANA-000 paper/ledger edits (the
 AlephIR-rename section) are merged: this section is separate from that
 one, and the two touch disjoint text.
+
+## Aleph IR consolidation from `omega_engine_one_aleph_ir/` (2026-12-25)
+
+AuthorityEffect: None. This section consolidates the main claims of the
+Aleph IR application tree (`omega_engine_one_aleph_ir/`, 166 files at
+main `72cce7d4`) into this paper. The full per-file census and verdict
+table is `docs/aleph_ir_consolidation_2026-12-25.md`. Claim statuses in
+the source tree's own `CLAIM_LEDGER.md` were treated as unearned until
+rebuilt or re-run here; nothing was promoted on the strength of the
+source documents alone.
+
+### Claim AIR-X01 — the quotient must keep every distinction some word can see
+
+*Statement.* Let `X` be a finite carrier, `A` a finite alphabet,
+`delta : X x A -> X` deterministic and total, `r : X -> {0,1}` a
+readout, and `P` a subset of `X` (the probe, whose membership values are
+known). Call a partition of `X` *marked* when `r` and `P` are constant
+on each block, and *stable* when every letter sends each block into a
+single block. Then the coarsest marked stable partition exists, is
+unique, and equals the partition of `X` by the relation "no word over
+`A` distinguishes the two states" (their readout or probe values differ
+after some word; the empty word counts). Its quotient is sound: the
+quotient transition is well defined and readout and probe are preserved
+under every word.
+
+*Terms (holds_on).* Finite carriers, finite alphabets, deterministic
+total transitions, equality-only readout and probe. The cost of
+soundness is measured in distinctions, not bits: one block per class of
+states no word distinguishes; a cheaper quotient has not compressed
+the system, it has changed it.
+
+*Boundary check.* Two states, one letter, identical readout,
+self-looping transitions, differing only in probe membership. With `P`
+known they must stay separate. Replace `P` by a fresh literal whose
+values are unbound, or drop the probe, and the merge passes every
+remaining check while the probe distinction is silently lost. Two
+states is smallest possible: with one state there is no pair to merge.
+
+*Evidence.* Lean: `fm/lean/AlephIR/MarkedPartition.lean` (core-only,
+no imports, no Mathlib) proves the characterization for its marked-
+report encoding — `marked_eq_iff_all_futures`,
+`marked_eq_iff_singleton`, `universal_coarsest`,
+`injective_of_at_most_one_unprobed`, `fresh_unprobed_failure`,
+`k_alone_not_determine` — recompiled standalone under Lean 4.35.0 in
+this pass; the file's `#print axioms` output for the seven audited
+theorems depends only on `propext` and/or `Quot.sound`, and the sources
+contain no `sorry`/`admit`/`axiom`. Python: the new exact check
+`code/aleph_ir_distinctions_check.py` verifies the characterization
+and quotient soundness exhaustively over 113,540 systems
+(`|X| <= 3` with `|A| = 2`; `|X| = 2` with `|A|` in {1, 3}; `|X| = 4`
+with `|A| = 1`), all assertions passed, exact integer/set arithmetic
+only. Source-suite replay in this pass (pre-move paths): CP2 checker
+script 7,425 assertions, ALL_TESTS_PASSED, 654 systems compared; CP3
+marked-partition tests 20 OK; CP4 adapter tests 4 OK.
+
+*What this does not establish.* The Lean file proves the
+characterization for its own encoding of the marked report; that the
+Python and Lean encodings have the same fibres is checked finitely,
+not proved. Nothing is claimed for infinite carriers, nondeterminism,
+partial transitions (unless refusal is itself encoded as a transition
+outcome with its own readout), or distinctions no word and no readout
+can express. The fixed-named-probe minimum is minimal in the stated
+word family, not a general storage lower bound.
+
+### Claim AIR-X02 — refinement pass bound
+
+*Statement.* Partition refinement toward the coarsest marked stable
+partition makes at most `|X| - b0` strict passes, where `b0` is the
+number of blocks of the initial marked partition, and returns a
+distinguishing word per split (source CLAIM_LEDGER IR-08).
+
+*Terms.* Same finite deterministic setting as AIR-X01.
+
+*Evidence.* The bound was asserted inside every one of the 113,540
+systems of the AIR-X01 exhaustive run; no violation. The general
+computable bound for the unmarked setting is owned by
+`fm/lean/Aleph/0.2.3.1.2.ObservationalAdequacy.lean`
+(`finite_refinement_bound`; see ledger row AIR-C02) — cross-referenced,
+not copied.
+
+*What this does not establish.* An independent Lean proof of the bound
+for the marked/probe setting; that is owed, not claimed.
+
+### Disposition of the source claim ledger (IR-01..IR-19)
+
+The remaining claims of the source `CLAIM_LEDGER.md` (moved to
+`docs/aleph_ir_source/CLAIM_LEDGER.md`) are executable claims about the
+Python package itself — pilot reproduction (IR-01), detector leads
+(IR-03..IR-06), inventory/index identity (IR-10, IR-11, IR-18, IR-19),
+export and evaluation (IR-12, IR-13), ball normal form (IR-17). They
+stand or fall with that package's test suite, which is retained whole
+in the residual queue below; they are recorded here as
+`SOURCE_REPORTED`, not promoted. Partial re-verification in this pass:
+`tests.test_verify_obstruction_refine` 36 tests OK and
+`tests.test_aleph_ir_005` 45 tests OK, plus the 34-test core batch
+(LLR combined/integration, finite lift obstruction, lift/forget, ONE,
+distinction contract, component boundary) OK — all run 2026-12-25
+against the pre-move tree. IR-16 (Astra's 4.33.0 pilot numbers) remains
+`supplied`, not recomputed. No source claim was found refuted in this
+pass; none beyond AIR-X01/AIR-X02 was rebuilt.
+
+### What moved, what remains
+
+In this pass: all 73 non-Python files of `omega_engine_one_aleph_ir/`
+(documents, ledgers, evidence, receipts, fixtures data) moved
+byte-identically to `docs/aleph_ir_source/` under this atlas entry,
+preserving relative paths, and were deleted from the source folder.
+The 93 Python files (the `aleph_ir/` package, `llr/`, `distinctions/`
+checkers, `bridge/`, `tests/`, `ballc.py`) are **not** yet moved: their
+internal references name the old folder, and a byte-identical move
+without rewiring would strand the suite, while rewiring without a full
+re-run would strand the claims above. The folder therefore still
+exists. The residual queue, in order, is: (Q1) move the 93 Python
+files to `code/aleph_ir/` under this entry, rewire internal path
+references to the new home, re-run the full suite plus the CP2/CP3/CP4
+replays at the new paths, and only then delete
+`omega_engine_one_aleph_ir/`; (Q2) re-run the strict pilot regression
+(`tests/run_regression.py --strict`) against the moved evidence TSVs;
+(Q3) an aggregate `lake build AlephIR` receipt for this consolidation
+(NOT_RUN here; the standalone MarkedPartition compile above is the
+only Lean receipt of this pass). Deleting the folder before Q1 lands
+would break the retained claims' evidence, so it is not done here.

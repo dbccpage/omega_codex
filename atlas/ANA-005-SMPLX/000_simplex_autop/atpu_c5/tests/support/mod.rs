@@ -3,8 +3,8 @@ use omega_atpu_c5::{circuit, Client, ManualSpec, Transport, TransportFailure};
 use omega_atpu_c5_protocol::{self as p, Frame, Io, Machine, Mode, Status};
 use omega_autop_s1 as s1;
 use omega_autop_s2 as s2;
-pub const SOURCE: &str = include_str!("../../../../autop/autop_s2/examples/resolve.autop");
-pub const INPUT: &str = include_str!("../../../../autop/autop_s2/examples/board.json");
+pub const SOURCE: &str = include_str!("../../../code/autop_s2/examples/resolve.autop");
+pub const INPUT: &str = include_str!("../../../code/autop_s2/examples/board.json");
 pub const FINGERPRINT: [u8; 32] = [0x45; 32];
 
 pub struct Pins {

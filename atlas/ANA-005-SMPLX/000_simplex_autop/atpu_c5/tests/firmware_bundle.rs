@@ -30,7 +30,7 @@ fn sources() -> BTreeMap<String, String> {
     INPUTS
         .into_iter()
         .map(|name| {
-            let path = root().join("code/rust/atpu/atpu_c5_firmware").join(name);
+            let path = root().join("atlas/ANA-005-SMPLX/000_simplex_autop/atpu_c5_firmware").join(name);
             (
                 name.into(),
                 fs::read_to_string(path).unwrap().replace("\r\n", "\n"),

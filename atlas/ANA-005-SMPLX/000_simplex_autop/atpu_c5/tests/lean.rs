@@ -240,20 +240,20 @@ fn real_lean_circuit_census_and_source_bound_theorems() {
         "code/rust/Cargo.toml",
         "code/rust/Cargo.lock",
         "anomalon/omega_engine/operations/operations/cicd/gates.toml",
-        "code/rust/atpu/atpu_c5/Cargo.toml",
-        "code/rust/atpu/atpu_c5_protocol/Cargo.toml",
-        "code/rust/atpu/atpu_c5_firmware/Cargo.toml",
-        "code/rust/atpu/atpu_c5_firmware/build.rs",
-        "code/rust/atpu/atpu_c5_firmware/memory.x",
+        "atlas/ANA-005-SMPLX/000_simplex_autop/atpu_c5/Cargo.toml",
+        "atlas/ANA-005-SMPLX/000_simplex_autop/atpu_c5_protocol/Cargo.toml",
+        "atlas/ANA-005-SMPLX/000_simplex_autop/atpu_c5_firmware/Cargo.toml",
+        "atlas/ANA-005-SMPLX/000_simplex_autop/atpu_c5_firmware/build.rs",
+        "atlas/ANA-005-SMPLX/000_simplex_autop/atpu_c5_firmware/memory.x",
         "dag/derivations/integration/omega_products_2026-11-13/atpu_c5_netlist.tsv",
     ] {
         closure(&root, file, &mut hashes);
     }
     for dir in [
-        "code/rust/atpu/atpu_c5",
-        "code/rust/atpu/atpu_c5/tests",
-        "code/rust/atpu/atpu_c5_protocol",
-        "code/rust/atpu/atpu_c5_firmware",
+        "atlas/ANA-005-SMPLX/000_simplex_autop/atpu_c5",
+        "atlas/ANA-005-SMPLX/000_simplex_autop/atpu_c5/tests",
+        "atlas/ANA-005-SMPLX/000_simplex_autop/atpu_c5_protocol",
+        "atlas/ANA-005-SMPLX/000_simplex_autop/atpu_c5_firmware",
     ] {
         rust_sources(&root, &root.join(dir), &mut hashes);
     }
