@@ -112,7 +112,10 @@ pub fn compute_signature(obs: &FailureObservation) -> String {
 }
 
 /// Code-owned constraint mapping (never freeform LLM text).
-pub fn deterministic_constraint(prefix: TrapPrefix, category: &str) -> (StructuralCheck, &'static str) {
+pub fn deterministic_constraint(
+    prefix: TrapPrefix,
+    category: &str,
+) -> (StructuralCheck, &'static str) {
     match (prefix, category) {
         (TrapPrefix::Rule, "UnboundClaim") => (
             StructuralCheck::RequireExplicitAssertBinding,
@@ -202,9 +205,17 @@ impl AntibodyEntry {
 
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub enum RegistryRefusal {
-    TailTruncation { expected_count: u64, observed_count: u64 },
-    HeadDigestMismatch { expected: String, observed: String },
-    ChainBroken { index: usize },
+    TailTruncation {
+        expected_count: u64,
+        observed_count: u64,
+    },
+    HeadDigestMismatch {
+        expected: String,
+        observed: String,
+    },
+    ChainBroken {
+        index: usize,
+    },
 }
 
 impl fmt::Display for RegistryRefusal {
@@ -379,7 +390,12 @@ impl AntibodyLedger {
             .by_sig
             .values()
             .map(|&idx| &self.entries[idx])
-            .filter(|e| matches!(e.lifecycle, AntibodyLifecycle::Active | AntibodyLifecycle::Hardened))
+            .filter(|e| {
+                matches!(
+                    e.lifecycle,
+                    AntibodyLifecycle::Active | AntibodyLifecycle::Hardened
+                )
+            })
             .collect();
         latest.sort_by(|a, b| {
             b.severity
@@ -433,5 +449,133 @@ mod tests {
             reg.verify_chain(&truncated),
             Err(RegistryRefusal::TailTruncation { .. })
         ));
+    }
+}
+
+// ---------------------------------------------------------------------------
+// Slice 3 gap completion: 3-source miner candidates + 5-rule host candidate terms.
+//
+// Landed Stage 6 (`app::immune`) mines host outcomes only. Neon's spec adds
+// Prompt / Response / Trace sources and a host candidate-terms gate before a mined
+// candidate may enter the ledger as an active rule. Candidates are data, not
+// authority: terms checking is deterministic, diagnostic-only candidates never
+// activate, and a candidate whose pattern matches a verified operon (negative
+// control) is refused — an antibody must not block known-good work.
+// AuthorityEffect: None.
+// ---------------------------------------------------------------------------
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
+pub enum MiningSource {
+    Prompt,
+    Response,
+    Trace,
+}
+
+impl MiningSource {
+    pub fn as_str(&self) -> &'static str {
+        match self {
+            MiningSource::Prompt => "prompt",
+            MiningSource::Response => "response",
+            MiningSource::Trace => "trace",
+        }
+    }
+}
+
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct AntibodyCandidate {
+    pub source: MiningSource,
+    pub observation: FailureObservation,
+    /// Full definition text (rule 2); bare labels are refused.
+    pub definition: String,
+    /// Exact structural token the candidate claims to detect.
+    pub pattern_token: String,
+    /// Sample the pattern must match (rule 3, positive control).
+    pub positive_sample: String,
+    /// Hash of the source record the candidate was mined from (rules 1, 4).
+    pub provenance_sha256: String,
+    /// Diagnostic findings are recorded, never activated (rule 5).
+    pub diagnostic_only: bool,
+}
+
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub enum CandidateTermsRefusal {
+    /// Rule 1: provenance missing or not among known custody hashes.
+    ProvenanceUnknown,
+    /// Rule 2: definition text absent/trivial.
+    DefinitionIncomplete,
+    /// Rule 3a: pattern does not match its own positive sample.
+    PositiveControlFailed,
+    /// Rule 3b: pattern matches a verified operon (would block good work).
+    NegativeControlFailed,
+    /// Rule 4: source trace hash on the observation disagrees with provenance.
+    CustodyMismatch,
+    /// Rule 5: diagnostic-only candidate may not activate.
+    DiagnosticOnly,
+}
+
+impl fmt::Display for CandidateTermsRefusal {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        write!(f, "ANTIBODY_CANDIDATE_TERMS_REFUSAL: {self:?}")
+    }
+}
+
+fn token_present(haystack: &str, token: &str) -> bool {
+    !token.is_empty()
+        && haystack
+            .split(|c: char| !(c.is_ascii_alphanumeric() || c == '_' || c == '-'))
+            .any(|t| t == token)
+}
+
+/// 5-rule host candidate-terms gate. `known_custody_hashes` are trace hashes the
+/// host actually recorded; `verified_operon_texts` are negative controls.
+pub fn check_candidate_terms(
+    candidate: &AntibodyCandidate,
+    known_custody_hashes: &[String],
+    verified_operon_texts: &[String],
+) -> Result<(), CandidateTermsRefusal> {
+    // Rule 5 first: diagnostic fence is absolute.
+    if candidate.diagnostic_only {
+        return Err(CandidateTermsRefusal::DiagnosticOnly);
+    }
+    // Rule 1: provenance must be a custody hash the host knows.
+    if candidate.provenance_sha256.trim().is_empty()
+        || !known_custody_hashes
+            .iter()
+            .any(|h| h == &candidate.provenance_sha256)
+    {
+        return Err(CandidateTermsRefusal::ProvenanceUnknown);
+    }
+    // Rule 4: immutable custody — observation must name the same source.
+    if candidate.observation.source_trace_hash != candidate.provenance_sha256 {
+        return Err(CandidateTermsRefusal::CustodyMismatch);
+    }
+    // Rule 2: full definition text, not a bare label.
+    if candidate.definition.trim().len() < 40 {
+        return Err(CandidateTermsRefusal::DefinitionIncomplete);
+    }
+    // Rule 3: positive match, negative control clean.
+    if !token_present(&candidate.positive_sample, &candidate.pattern_token) {
+        return Err(CandidateTermsRefusal::PositiveControlFailed);
+    }
+    if verified_operon_texts
+        .iter()
+        .any(|t| token_present(t, &candidate.pattern_token))
+    {
+        return Err(CandidateTermsRefusal::NegativeControlFailed);
+    }
+    Ok(())
+}
+
+impl AntibodyLedger {
+    /// Check a mined candidate against the 5-rule terms, then record it.
+    /// Refused candidates leave the ledger untouched.
+    pub fn record_candidate(
+        &mut self,
+        candidate: &AntibodyCandidate,
+        known_custody_hashes: &[String],
+        verified_operon_texts: &[String],
+    ) -> Result<&AntibodyEntry, CandidateTermsRefusal> {
+        check_candidate_terms(candidate, known_custody_hashes, verified_operon_texts)?;
+        Ok(self.record_observation(candidate.observation.clone()))
     }
 }
