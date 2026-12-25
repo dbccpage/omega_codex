@@ -1,9 +1,9 @@
 /-
 WTFATA Lean kernel (v001)
-Module: OmegaCore.WTFATA
+Module: WTFATA (standalone file; the deposit's `OmegaCore.WTFATA`)
 
 Proves the toy-model version of the Carrier-Selection Lemma
-(Lemma 2.2 / Lemma 4.1 in wtfata_v002.md):
+(Lemma 2.2 / Lemma 4.1 in carrier_relative_first_contact_v0.1.0.pdf):
 
   There is no function f : Inscription → Meaning that agrees with every
   carrier interpretation, because two admissible carriers can interpret the
@@ -23,10 +23,13 @@ Scope:
   Does NOT prove the STFT equation is wrong.
   Proves only: no canonical carrier-independent interpretation exists.
 
-Next step: OmegaCore.LawfulTransport
-  Add CarrierOp (carrier with operations) and LawfulTransport structure.
-  Show no CommEvent is derivable from inscription alone when carriers
-  have incompatible operations.
+Part II below carries out the deposit's stated next step in-file:
+CarrierOp, LawfulTransport and CommEvent are defined here, and
+Theorem 4 / its corollary prove that no transport or communication
+event exists between the acceptance-incompatible fixtures.
+(2026-12-25 header correction: an earlier draft of this header
+described Part II as stubs living in a separate LawfulTransport
+module; the proved development is in this file.  No proof changed.)
 -/
 
 namespace WTFATA
@@ -120,7 +123,8 @@ theorem selected_carrier_suffices
 
 /--
 A richer carrier with a semantic operation and an acceptance predicate.
-(A0) — Definition only; theorems in OmegaCore.LawfulTransport.
+(A0) — Definition; the transport theorems are Theorem 4 and its
+corollary below, in this file.
 -/
 structure CarrierOp where
   Sem    : Type

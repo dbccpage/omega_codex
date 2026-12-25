@@ -1,0 +1,6 @@
+'FirstContactVerdict.joint_factors_both' does not depend on any axioms
+'FirstContactVerdict.joint_least_iff' does not depend on any axioms
+'FirstContactVerdict.relabel_factors' does not depend on any axioms
+'FirstContactVerdict.no_decision_from_constant_report' does not depend on any axioms
+'FirstContactVerdict.nonidentifiable_pair' depends on axioms: [propext]
+'FirstContactVerdict.verdict_pair' does not depend on any axioms

@@ -7,6 +7,20 @@ Causal AI Is Not Authority
 **Date:** May 2026
 **Version:** v0.2 Working Draft
 
+> **Revision note (2026-12-25).** Three sharpenings, no retractions.
+> (1) The "observer packet" of §3 is now read in the current system's
+> constitutive terms: an observer is a **demand** (the distinctions that
+> must survive) together with a **report** (the presentation delivered);
+> the packet is the presentation and grading of such a pair. (2) The §5
+> witness is identified for what it is — an instance of the two-reports
+> obstruction: the same report `(M, q)`, two different demand packets,
+> two different terminal statuses. (3) §3 gains the fail-closed clause
+> the estate has enforced since 2026-12-17: a terminal status is itself
+> a report, and it carries authority only relative to a checker that
+> actually ran — a record shaped like a verification is not a
+> verification (`AuthorityEffect: None`). The original text is preserved
+> in git history.
+
 ---
 
 Abstract
@@ -183,6 +197,15 @@ Budget / RepresentationInvalid
 
 The exact terminal vocabulary depends on the declared regime. The invariant requirement is descent.
 
+One clause the descent must now state explicitly. A terminal status is
+itself a report — a presentation delivered by the regime — and a report
+is not authority. The status carries weight only relative to a checker
+that actually ran on the exact claim, evidence, and scope: a sealed,
+well-formed, or caller-asserted verification record is still an
+assertion, and under the estate's discipline its authority effect is
+`None`. Descent that terminates in a record nobody checked has not
+terminated; it has only been described as terminating.
+
 ---
 
 4. Causal AI Overclaim
@@ -322,6 +345,16 @@ tau_0.5(Phi_O_out)=NotAuthorized.
 ```
 
 The SCM `M` and query `q` are unchanged. The terminal authority status changes because the observer carrier/support/transport packet changes. Therefore SCM query expressibility does not determine authority.
+
+In current vocabulary this witness is the two-reports obstruction
+applied to causal claims: the report — the pair `(M, q)` together with
+its causal value — is identical for both observers, while the demands
+(the carrier, admissibility, and support conditions the claim must
+answer to) differ. Equal reports, unequal demands: no function of the
+report alone can return both terminal statuses, which is exactly the
+non-implication the theorem states. Refining the report — carrying the
+packet with the query — is the only repair; a better judge of the same
+report cannot exist.
 
 ---
 
