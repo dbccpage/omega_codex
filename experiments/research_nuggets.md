@@ -8,16 +8,6 @@ Destination assignments are provisional. Check existing implementations before i
 
 | ID | Destination | Mathematical content / principle | Status |
 |---|---|---|---|
-| RN-001 | One | \(O_{\pi,d}(a,b)\iff\pi(a)=\pi(b)\land d(a)\ne d(b)\). An obstruction is a distinction required by a demand but erased by a report. | Established |
-| RN-002 | One / Aleph | Wiring identity and observational indistinguishability are different relations. Neither should silently replace the other. | Established distinction |
-| RN-003 | One | An inscription does not independently determine its interpretation, carrier or relational structure. | Formalized |
-| RN-004 | Aleph IR | \(\Theta_D=\bigcap_{d,C}\ker(d\circ C)\). The largest demand-preserving congruence determines the coarsest adequate compositional representation. | Established mathematics |
-| RN-005 | Aleph IR | \(\Theta_{D_1\cup D_2}=\Theta_{D_1}\cap\Theta_{D_2}\), for fixed contexts. Additional demands can only refine the semantic quotient. | Proved |
-| RN-006 | Aleph IR | Kernel equivalence does not preserve every structural property of a report. Equal factorization behavior need not imply equal images or additive structure. | Formalized |
-| RN-007 | Aleph IR / Normal Forms | A canonical semantic normal form need not be computationally efficient. Semantic minimality and computational minimality are separate obligations. | Established distinction |
-| RN-008 | Aleph IR | Minimal joint representation need not equal minimal independently composable representation. | Verified finite witness |
-| RN-009 | Aleph IR / Woland | An optimal compression of a completed computation need not adequately represent its independently evolving components. | Established principle |
-| RN-010 | Aleph IR | Reconstructive Lift exists iff identical retained receipts and evidence determine isomorphic required refinements. | Established factorization |
 | RN-011 | Woland | An obstruction certificate need not be a repair certificate. Detecting inadequacy does not establish how to repair it. | Proved |
 | RN-012 | Woland / Immune System | Internal reducedness does not establish external adequacy. A representation can be internally irreducible while omitting necessary distinctions. | Proved |
 | RN-013 | Woland | Separate Forget, Refine and Lift. Refining an equivalence relation on an available carrier is not reconstructing destroyed information. | Operational requirement |
