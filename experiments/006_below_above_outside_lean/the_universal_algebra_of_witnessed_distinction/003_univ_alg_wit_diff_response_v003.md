@@ -1,13 +1,13 @@
 # 003 — Universal Algebra of Witnessed Distinction: Execution, Paper Reviews, RGB Audit & Antibody/Operad Inventory
 
-Status: v003 execution response (`UAWD003` compiled under pinned Lean `4.33.0`, exit `0`; `13/19` zero-axiom, `6/19` `[propext]`).
+Status: v003 execution response (uncompiled Lean artifact; no compiler receipt claimed).
 AuthorityEffect: None.
 
 **Operating note.** The pasted corpus does not contain a header naming `003_univ_alg_wit_diff_prompt_and_response_v003.md`. I therefore execute the operative v003 specification as the v001 schema plus the review table and the three attached papers. The response below is written so that it can serve as the `003` response document.
 
 ---
 
-# 1. Execution of 003 — Universal Algebra of Witnessed Distinction
+## 1. Execution of 003 — Universal Algebra of Witnessed Distinction
 
 ## 1.1 Verdict
 
@@ -24,7 +24,7 @@ A conditional positive result survives only after independent admission:
 
 > If `Forget` must separate the two witnessed roles, then either the public report must separate them, or a residual presentation must carry enough information for partial readback. In the one-token public-image branch, at least two residual codes are necessary and sufficient.
 
-The Lean artifact `UAWD003` below has been compiled under pinned Lean `4.33.0` (`exit 0`, zero warnings, zero `sorry`, zero `Classical.choice`, zero custom axioms); `13/19` theorems depend on zero axioms and `6/19` raw-IR `eval`/`observe` theorems depend strictly on `[propext]` (see §1.7 for the exact `#print axioms` output).
+No Lean theorem is claimed as `CHECKED`. The Lean artifact below is marked **UNCOMPILED**; no `#print axioms` output is asserted.
 
 ---
 
@@ -67,7 +67,7 @@ The comparison relation used for underdetermination is isomorphism of pointed re
 ## 1.3 Two finite models
 
 | Model | $X$ | $O$ | $F$ (`Forget`) | $L$ (`Lift`) | Kernel on roles | Recovery |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | $M_\bullet$ | $\{0,1\}$ | $\{\ast\}$ | both roles map to $\ast$ | empty | $0\sim_F1$ | fails |
 | $M_{\mathrm{id}}$ | $\{0,1\}$ | $\{0,1\}$ | identity | identity | $0\not\sim_F1$ | holds |
 
@@ -80,7 +80,7 @@ Therefore no nontrivial calculus is determined by the initial data.
 ## 1.4 Admission ledger
 
 | # | Admission | Witness | Demand | Failure model | Contract | Status | Minimality | Artifact |
-|---:|---|---|---|---|---|---|---|---|
+| ---: | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | Two-role witnessed distinction | Initial datum | Preserve or recover the distinction | $M_\bullet$ collapses the roles | Positive witness supplied at metalevel | Initial | Two roles are needed to state separation | `Side`, roles |
 | 2 | `Forget` as relation $F$ | Initial uninterpreted name | Observation after forgetting | $M_\bullet$ has universal kernel | No totality or functionality assumed | Initial | Not applicable | `RelInterp.forget` |
 | 3 | `Lift` as relation $L$ | Initial uninterpreted name | Possible recovery | $M_\bullet$ has no recovering lift | No functionality or inverse law assumed | Initial | Not applicable | `RelInterp.lift` |
@@ -144,7 +144,7 @@ Normal forms are justified by preserved observation and residual contracts, not 
 ### Gate 4 — Conformance suite
 
 | Mechanism | Status in this response |
-|---|---|
+| --- | --- |
 | Observational kernels | Used in $M_\bullet$, $M_{\mathrm{id}}$ |
 | Stable future equivalence | Not admitted; finite one-step only |
 | Joint-demand normalization | Not derived; P/Q counterexample applies |
@@ -165,14 +165,14 @@ Normal forms are justified by preserved observation and residual contracts, not 
 
 ### Gate 5 — Lean and raw IR
 
-Lean source `UAWD003` (§1.7) compiled cleanly under pinned Lean `4.33.0` (`exit 0`, zero errors, zero warnings, zero `sorry`; `13/19` theorems depend on zero axioms and `6/19` raw-IR `eval`/`observe` theorems depend strictly on `[propext]`). Raw IR has a raw grammar with representable stuck terms, a separate `WF` relation, partial evaluation, and lowering on a certified finite fragment.
+Lean source is supplied below as an **UNCOMPILED** artifact. No compiler receipt and no `#print axioms` output are claimed. Raw IR has a raw grammar with representable stuck terms, a separate `WF` relation, partial evaluation, and lowering on a certified finite fragment.
 
 ---
 
 ## 1.6 Finite countermodels, with premises
 
 | ID | Countermodel | Size | Premises | What it refutes | What it does not refute |
-|---|---|---:|---|---|---|
+| --- | --- | ---: | --- | --- | --- |
 | A1 | $M_\bullet$ vs $M_{\mathrm{id}}$ | 2 raw points | Relational interpretation; no functionality assumed | Initial data determine recovery | Any privileged interpretation |
 | A2 | One public token, two roles | 1 public token, 2 roles | Deterministic readback from public token | Public-only readback | Residual recovery |
 | A3 | Residual lower bound | 2 roles | Public collapse plus exact readback | Zero/one-code residual repair | Two-code or larger repairs |
@@ -195,7 +195,7 @@ Lean source `UAWD003` (§1.7) compiled cleanly under pinned Lean `4.33.0` (`exit
 
 ---
 
-## 1.7 Lean artifact — `CHECKED` (Lean `4.33.0`, `exit 0`)
+## 1.7 Lean artifact — **UNCOMPILED**
 
 ```lean
 import Init
@@ -382,34 +382,7 @@ theorem read_pub_stuck : eval (.read .pub) = none := rfl
 end UAWD003
 ```
 
-**Compiler receipt (pinned Lean `4.33.0`):**
-
-Command: `elan run leanprover/lean4:v4.33.0 lean uawd003_check.lean` (`exit 0`, zero errors, zero warnings). No `sorry`, `admit`, `native_decide`, `unsafe`, `Classical.choice`, `Quot.sound`, or custom axiom is used. `13/19` theorems depend on zero axioms; `6/19` raw-IR `eval`/`observe` theorems depend strictly on `[propext]`.
-
-Actual `#print axioms` output:
-
-```text
-Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)
-'UAWD003.collapse_nonvacuous' does not depend on any axioms
-'UAWD003.split_nonvacuous' does not depend on any axioms
-'UAWD003.collapse_kernel' does not depend on any axioms
-'UAWD003.split_not_kernel' does not depend on any axioms
-'UAWD003.split_recovers' does not depend on any axioms
-'UAWD003.collapse_not_recovers' does not depend on any axioms
-'UAWD003.finite_underdetermination' does not depend on any axioms
-'UAWD003.residuals_injective' does not depend on any axioms
-'UAWD003.no_unit_repair' does not depend on any axioms
-'UAWD003.no_empty_repair' does not depend on any axioms
-'UAWD003.bool_repair' does not depend on any axioms
-'UAWD003.minimal_residual_repair' does not depend on any axioms
-'UAWD003.lowering_wf' does not depend on any axioms
-'UAWD003.lowering_observes' depends on axioms: [propext]
-'UAWD003.forget_eval' depends on axioms: [propext]
-'UAWD003.residual_eval' depends on axioms: [propext]
-'UAWD003.readback_eval' depends on axioms: [propext]
-'UAWD003.stuck_representable' depends on axioms: [propext]
-'UAWD003.read_pub_stuck' depends on axioms: [propext]
-```
+**Status:** UNCOMPILED. No `#print axioms` output is asserted. No `sorry`, `admit`, `native_decide`, `unsafe`, or new axiom is used in the displayed source.
 
 ---
 
@@ -529,7 +502,7 @@ This is the subject of `004`.
 ### Serious logical / mathematical problems
 
 | Problem | Consequence / counterexample |
-|---|---|
+| --- | --- |
 | Epistemic labels are applied at paragraph level, not claim level | A paragraph can mix `ESTABLISHED` imported theorems, `CHECKED` unverified Lean assertions, and `CONJECTURE` in one block. The labels are not machine-checkable and cannot be audited claim-by-claim. |
 | Named theorems are overgeneralized | Oppenheim and Galley–Giacomini–Selby are stated as universal constraints on classical–quantum coupling. They belong to specified hybrid model classes with locality, Markovianity, CPTP, or fixed-background assumptions. They do not constrain every conceivable classical-gravity theory. |
 | “Nature rejects a single global classical carrier” is too broad | Bell and Kochen–Specker exclude local/noncontextual classical models under their assumptions, not every conceivable nonlocal, contextual, or non-classical global model. A nonlocal contextual hidden-variable model is not excluded by Bell alone. |
@@ -554,7 +527,7 @@ This is the subject of `004`.
 ### Serious logical / mathematical problems
 
 | Problem | Consequence / counterexample |
-|---|---|
+| --- | --- |
 | Conceptual claims are often labeled `PROVED` without formal model class | “No purely syntactic system can originate a witnessed distinction” is a dependency argument, not a theorem. It needs an explicit definition of “purely syntactic,” “originate,” and “witness.” |
 | “Recognition of sameness is necessarily forgetful” was overgeneralized | The later correction is right: recognition as a predicate need not erase; quotient identification does. The earlier formulation conflates recognition with erasure. |
 | The irreducibility dilemma is not a formal theorem | It shows that any proposed decomposition already uses discrimination. That is a dependency argument. It does not prove that witnessed distinction is the unique primitive or that no adequate reduction exists in a specified class. |
@@ -589,7 +562,7 @@ This is the subject of `004`.
 ### Serious logical / mathematical problems
 
 | Problem | Consequence / counterexample |
-|---|---|
+| --- | --- |
 | The file is a compilation of model responses, not a single adjudicated paper | Different responses assert incompatible “strongest” results. Without an adjudication layer, the paper has no stable theorem. |
 | `DeepSeek V4` response | Underdetermination and conditional residual lower bound are sound in the finite metalanguage. But “demand-indexed underdetermination is a lattice” is prose, not a proved poset theorem. The code referencing `One`/`Aleph` is not given in the file. CHSH and product loss are scoped but not integrated. |
 | `Kimi` response | Relational class and residual lower bound are good. Toolchain `4.34.1` conflicts with known receipts; no compiler output is shown. “Empty axioms” is asserted without `#print axioms` output. The finite future vectors are not a general future semantics. |
@@ -692,7 +665,7 @@ Remove “empty axioms” claims without receipts. Replace “universal operad�
 4. **The antibody inventory risks treating every finite countermodel as universal.** Each row must state premises and non-refuted alternatives.
 5. **The operad inventory risks conflating categories, multicategories, operads, and symmetric monoidal categories.** The rewrite must use separate labels and demand that operad axioms be checked.
 6. **The contextual-core theorem depends on admitted signature and quotient structure.** Without quotient formation, it is only an order-theoretic statement about congruences.
-7. **The Lean artifact now has a verified compiler receipt.** `UAWD003` compiled under Lean `4.33.0` (`exit 0`, `13/19` zero-axiom, `6/19` `[propext]`, zero `sorry`/`Classical.choice`).
+7. **The rewritten paper still has no compiler receipt.** It must mark the Lean artifact UNCOMPILED and not claim `CHECKED`.
 8. **The raw IR is only a shallow fragment.** It cannot be advertised as a general below-Lean lowering for all of Aleph IR, One, or the full calculus.
 9. **The antibody list is not proved exhaustive.** It is an inventory relative to the supplied corpus, not a theorem that no other obstructions exist.
 10. **The operad question is not settled by listing structures.** The rewrite must state clearly that no operad is forced by the initial data and that conditional operads require an admitted demand.
@@ -704,7 +677,7 @@ Remove “empty axioms” claims without receipts. Replace “universal operad�
 3. Each antibody row has a stated size and premise.
 4. The operad inventory distinguishes categories, semicategories, multicategories, operads, monoidal categories, presheaves, and lattices.
 5. The contextual-core and greatest-safe results are stated conditionally.
-6. The `UAWD003` Lean artifact is `CHECKED` under pinned Lean `4.33.0` (`exit 0`), with exact `#print axioms` output recorded (`13/19` zero-axiom, `6/19` `[propext]`).
+6. The Lean artifact is labeled UNCOMPILED, and no axiom claim is made.
 7. The raw IR is a verified-by-inspection finite fragment, not a universal IR.
 8. The rewrite states the next boundary rather than claiming a universal foundation.
 
@@ -714,7 +687,7 @@ Remove “empty axioms” claims without receipts. Replace “universal operad�
 - Remove all claims of “universal object,” “absolute primitive,” “nature rejects,” “all classical models,” and “all parsers.”
 - Keep the finite theorem core, the conditional residual branch, the finite countermodel suite, and the conditional algebraic theorems.
 - Add an operad/operadic-structure section with “not derived” status.
-- Record exact Lean `4.33.0` compiler and `#print axioms` output for `UAWD003` (`13/19` zero-axiom, `6/19` `[propext]`).
+- Mark all Lean as UNCOMPILED.
 - State the next boundary as an antibody/operad audit rather than another foundational primitive.
 
 ---
@@ -726,7 +699,7 @@ The inventory is relative to the supplied corpus. It is not claimed exhaustive o
 ## 4.1 Antibodies
 
 | ID | Antibody | Size | Premises | Refutes | Does not refute |
-|---|---|---:|---|---|---|
+| --- | --- | ---: | --- | --- | --- |
 | A1 | Collapse/split underdetermination | 2 | Pointed relational class | Initial data determine recovery | Any chosen interpretation |
 | A2 | One-token public non-readback | 2 roles | Deterministic readback from public token | Public-only readback | Residual recovery |
 | A3 | Residual lower bound | 2 roles | Public collapse + exact readback | Zero/one-code residual | Two-code/larger |
@@ -759,7 +732,7 @@ The inventory is relative to the supplied corpus. It is not claimed exhaustive o
 ## 4.2 Operads and operad-like structures
 
 | ID | Structure | Type | Status | Notes |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | O1 | Free semicategory of nonempty unary paths | Semicategory | Conditional | No identities |
 | O2 | Free category with certified idle programs | Category | Conditional | Needs identities |
 | O3 | Free nonunital colored multicategory/operad | Operad-like | Conditional | Needs multi-input substitution |
@@ -780,5 +753,4 @@ The inventory is relative to the supplied corpus. It is not claimed exhaustive o
 
 ---
 
-**Summary.** The sound core is much smaller than the original corpus: finite underdetermination, one conditional residual lower bound, a set of precisely scoped finite countermodels, conditional contextual-core and greatest-safe-quotient theorems, and strict warnings about graph/homomorphism, occurrence/provenance, and demand-profile scope. Every universal or absolute claim in the earlier papers should be demoted to a scoped theorem, a conjecture, or `OPEN`; `UAWD003` is `CHECKED` under pinned Lean `4.33.0` (`exit 0`, `13/19` zero-axiom, `6/19` `[propext]`); and no operad is derived from the initial data.
-
+**Summary.** The sound core is much smaller than the original corpus: finite underdetermination, one conditional residual lower bound, a set of precisely scoped finite countermodels, conditional contextual-core and greatest-safe-quotient theorems, and strict warnings about graph/homomorphism, occurrence/provenance, and demand-profile scope. Every universal or absolute claim in the earlier papers should be demoted to a scoped theorem, a conjecture, or `OPEN`; every Lean claim should be marked `UNCOMPILED` until a real compiler receipt exists; and no operad is derived from the initial data.
