@@ -449,6 +449,172 @@
       ],
       "evidence_paths": ["atlas/papers/006_quantum_mechanics_and_gravity/006_mub/notes/literature_radar_2026_12.md"],
       "depends_on": []
+    },
+    {
+      "id": "DAG-MUB6-ROOT",
+      "kind": "root",
+      "status": "ACTIVE",
+      "claim_ids": [],
+      "title": "MUB(6) Operadic Goal DAG (Woland goal DAG, registered 2026-12-25)",
+      "holds_on": [
+        "Registered from atlas/ANA-310-MUB6/paper/dag/woland_goal_dag.jsonl, moved byte-identically from omega_engine_woland/tests/mub6/goal_dag.jsonl in this PR",
+        "Source statuses are carried as REPORTED unless a receipt at the registering head upgrades them; no node in this block is DERIVED or CERTIFIED by registration alone"
+      ],
+      "evidence_paths": [
+        "atlas/ANA-310-MUB6/paper/dag/woland_goal_dag.jsonl"
+      ],
+      "depends_on": []
+    },
+    {
+      "id": "MUB6-SZ-T5-COVER-P0",
+      "kind": "derivation",
+      "status": "REPORTED",
+      "claim_ids": [],
+      "title": "Certified exact cover of T^5 at special point p0",
+      "holds_on": [
+        "Source status in woland_goal_dag.jsonl: completed. Carried here as REPORTED, not DERIVED.",
+        "FENCE: the owner module code/rust/math/mub/src/mub6_szollosi_t5_cover.rs self-declares NOT_A_CERTIFICATE (corrected 2026-10-21): it evaluates the 120 known root boxes only, generates no complement leaves, and sets verified_sound: true as a literal. Only the exact interval pair-gap computation over the known boxes is genuine, and only for those boxes."
+      ],
+      "evidence_paths": [
+        "atlas/ANA-310-MUB6/paper/dag/woland_goal_dag.jsonl",
+        "atlas/ANA-310-MUB6/paper/dag/mub6_cover_gate_runner.py",
+        "code/rust/math/mub/src/mub6_szollosi_t5_cover.rs"
+      ],
+      "depends_on": ["DAG-MUB6-ROOT"]
+    },
+    {
+      "id": "MUB6-SZ-T5-COVER-GENERIC",
+      "kind": "derivation",
+      "status": "REPORTED",
+      "claim_ids": [],
+      "title": "Certified exact cover of T^5 at generic sample",
+      "holds_on": [
+        "Source status in woland_goal_dag.jsonl: completed. Carried here as REPORTED, not DERIVED.",
+        "FENCE: same NOT_A_CERTIFICATE owner declaration as MUB6-SZ-T5-COVER-P0; the generic suite runs over the 84 known root boxes from the vendored replay file only."
+      ],
+      "evidence_paths": [
+        "atlas/ANA-310-MUB6/paper/dag/woland_goal_dag.jsonl",
+        "atlas/ANA-310-MUB6/paper/dag/mub6_generic_cover_proposal.yaml",
+        "atlas/ANA-310-MUB6/paper/dag/prompt_01_mub6_generic_cover.yaml",
+        "code/rust/math/mub/src/mub6_szollosi_t5_cover.rs"
+      ],
+      "depends_on": ["MUB6-SZ-T5-COVER-P0"]
+    },
+    {
+      "id": "MUB6-SZ-T5-COVER-RADIUS",
+      "kind": "derivation",
+      "status": "REPORTED",
+      "claim_ids": [],
+      "title": "Uniform rational radius delta parameter box cover",
+      "holds_on": [
+        "Source status in woland_goal_dag.jsonl: completed. Carried here as REPORTED, not DERIVED.",
+        "FENCE: the radius cover rests on an asserted parameter-sensitivity bound (certified_parameter_sensitivity_bound = 8000) that the owner states is not computed."
+      ],
+      "evidence_paths": [
+        "atlas/ANA-310-MUB6/paper/dag/woland_goal_dag.jsonl",
+        "atlas/ANA-310-MUB6/paper/dag/mub6_radius_cover_proposal.yaml",
+        "atlas/ANA-310-MUB6/paper/dag/prompt_02_mub6_radius_cover.yaml",
+        "code/rust/math/mub/src/mub6_szollosi_t5_cover.rs"
+      ],
+      "depends_on": ["MUB6-SZ-T5-COVER-GENERIC"]
+    },
+    {
+      "id": "MUB6-SZ-CONJ2-TRIPLES",
+      "kind": "derivation",
+      "status": "REPORTED",
+      "claim_ids": [],
+      "title": "Conjecture 2 Laurent identities on actual MU triples",
+      "holds_on": [
+        "Source status in woland_goal_dag.jsonl: completed. Carried here as REPORTED, not DERIVED.",
+        "Scope of the underlying checks: the owner test suite verifies the two Laurent conditions on the canonical triple T0 and the six genuine Dita seed triples (named finite set), re-run at the registering head; no statement about arbitrary actual triples is carried by those checks."
+      ],
+      "evidence_paths": [
+        "atlas/ANA-310-MUB6/paper/dag/woland_goal_dag.jsonl",
+        "atlas/ANA-310-MUB6/paper/dag/mub6_conj2_triples_proposal.yaml",
+        "atlas/ANA-310-MUB6/paper/dag/prompt_03_mub6_conj2_triples.yaml",
+        "atlas/ANA-310-MUB6/paper/dag/mub6_cover_gate_runner.py",
+        "code/rust/math/mub/src/mub6_matolcsi_weiner_conj2.rs"
+      ],
+      "depends_on": ["DAG-MUB6-ROOT"]
+    },
+    {
+      "id": "MUB6-SZ-GLOBAL-EXCLUSION",
+      "kind": "derivation",
+      "status": "OPEN",
+      "claim_ids": [],
+      "title": "Global cell cover and nonextension for the Szollosi family D",
+      "holds_on": [
+        "Node remains OPEN. Bounded advance recorded 2026-12-25: owner test suites re-run at the registering head and the exact pair-gap arithmetic 47/100 - 120/1000 = 7/20 > 0 re-verified (owner test test_pair_gap_bound).",
+        "Obstruction ledger: (1) the owner generates no complement leaves, so no global cell cover exists yet; (2) the radius predecessor rests on an asserted, not computed, parameter-sensitivity bound of 8000; (3) ray completeness at the special point is open. None of these is discharged by the bounded advance.",
+        "What this does not establish: any global exclusion over the Szollosi family D, and nothing toward N(6) = 3."
+      ],
+      "evidence_paths": [
+        "atlas/ANA-310-MUB6/paper/dag/woland_goal_dag.jsonl",
+        "atlas/ANA-310-MUB6/paper/dag/mub6_cover_gate_runner.py",
+        "code/rust/math/mub/src/mub6_szollosi_t5_cover.rs"
+      ],
+      "depends_on": ["MUB6-SZ-T5-COVER-RADIUS"]
+    },
+    {
+      "id": "MUB6-CONJ2-DEGREE-BOUND",
+      "kind": "derivation",
+      "status": "OPEN",
+      "claim_ids": [],
+      "title": "Conjecture 2 degree bounds and real-radical vanishing certificates",
+      "holds_on": [
+        "Node remains OPEN. Bounded advance recorded 2026-12-25: the degree-bound half is discharged by exhaustive exact verification over the owner's own Gamma lists (test conj2_laurent_degree_bounds_over_owner_gamma_lists in mub6_matolcsi_weiner_conj2.rs, run at the registering head): Gamma1 words have per-variable |exp| <= 1 and total degree sum |gamma_k| = 6, so g_H = |S_gamma|^2 has total degree <= 12; Gamma2 words have per-variable |exp| <= 3 and total degree 18, so g_H has total degree <= 36. Bounds are attained, not vacuous.",
+        "Residual, still open: real-radical vanishing witnesses on arbitrary actual MUB triples, yielding uniform orientation. The degree bounds alone do not supply those witnesses.",
+        "What this does not establish: the vanishing certificates, uniform orientation, or any part of N(6) = 3."
+      ],
+      "evidence_paths": [
+        "atlas/ANA-310-MUB6/paper/dag/woland_goal_dag.jsonl",
+        "code/rust/math/mub/src/mub6_matolcsi_weiner_conj2.rs",
+        "code/rust/math/mub/src/balanced_words.rs"
+      ],
+      "depends_on": ["MUB6-SZ-CONJ2-TRIPLES"]
+    },
+    {
+      "id": "MUB6-FOURIER-FAMILY-EXCLUSION",
+      "kind": "derivation",
+      "status": "OPEN",
+      "claim_ids": [],
+      "title": "Exclusion of fourth mutually unbiased basis across Fourier family",
+      "holds_on": [
+        "Source status in woland_goal_dag.jsonl: open. Registered unchanged; no advance in this PR."
+      ],
+      "evidence_paths": [
+        "atlas/ANA-310-MUB6/paper/dag/woland_goal_dag.jsonl"
+      ],
+      "depends_on": ["DAG-MUB6-ROOT"]
+    },
+    {
+      "id": "MUB6-N6-THREE-MAXIMUM",
+      "kind": "derivation",
+      "status": "OPEN",
+      "claim_ids": [],
+      "title": "Global dimension-six theorem establishing N(6) = 3",
+      "holds_on": [
+        "Source status in woland_goal_dag.jsonl: open. Blocked on MUB6-SZ-GLOBAL-EXCLUSION, MUB6-CONJ2-DEGREE-BOUND, and MUB6-FOURIER-FAMILY-EXCLUSION, all still open. N(6) = 3 remains open."
+      ],
+      "evidence_paths": [
+        "atlas/ANA-310-MUB6/paper/dag/woland_goal_dag.jsonl"
+      ],
+      "depends_on": ["MUB6-SZ-GLOBAL-EXCLUSION", "MUB6-CONJ2-DEGREE-BOUND", "MUB6-FOURIER-FAMILY-EXCLUSION"]
+    },
+    {
+      "id": "BRIDGE-MUB6-COVERAGE",
+      "kind": "derivation",
+      "status": "DEFERRED",
+      "claim_ids": [],
+      "title": "Use MUB6 Fourier vanishing as the §21.16 coverage input",
+      "holds_on": [
+        "Source status in woland_goal_dag.jsonl: deferred, with external dependencies EXT-OAI-266, WDP-21-16-MUB6, BRIDGE-MUB6-COVERAGE-CONTROL not registered in this DAG. Registered unchanged; fences and obligations are carried in woland_goal_dag.jsonl.",
+        "WDP keeps MUB6 unresolved until a replayed certificate is admitted; an external theorem enters as cited input, not as WDP Lean."
+      ],
+      "evidence_paths": [
+        "atlas/ANA-310-MUB6/paper/dag/woland_goal_dag.jsonl"
+      ],
+      "depends_on": []
     }
   ]
 }

@@ -187,3 +187,11 @@ dag/derivations/tfqm/derivations/independent/mub6-weyl-heisenberg-d6.md	9a791877
 dag/derivations/tfqm/derivations/overclaim/reviews/2026-10-25_campaign-mub-prime-power-construction-precommit.md	fba785820b993a2e9cfee9a0a4b439c61a1c2eea	TFQ-0403
 dag/derivations/tfqm/derivations/overclaim/reviews/2026-10-26_campaign-mub6-finite-corner-reduction-precommit.md	064e7a8cf0b180e6869e19a0e5590afa5214834c	-
 dag/derivations/tfqm/derivations/overclaim/reviews/2026-10-26_campaign-mub6-weyl-heisenberg-d6-precommit.md	0a9113a88acc7cff5d5af899ac8c041c1e28f6f4	-
+atlas/ANA-310-MUB6/paper/dag/woland_goal_dag.jsonl	204f4d5a33aa4da3e9664e651c5a06ad6f5d868e	DAG-MUB6-ROOT,MUB6-SZ-T5-COVER-P0,MUB6-SZ-T5-COVER-GENERIC,MUB6-SZ-T5-COVER-RADIUS,MUB6-SZ-CONJ2-TRIPLES,MUB6-SZ-GLOBAL-EXCLUSION,MUB6-CONJ2-DEGREE-BOUND,MUB6-FOURIER-FAMILY-EXCLUSION,MUB6-N6-THREE-MAXIMUM,BRIDGE-MUB6-COVERAGE
+atlas/ANA-310-MUB6/paper/dag/mub6_cover_gate_runner.py	d74a726ac4b38dfbcafe2324e4da432abfaa73d1	-
+atlas/ANA-310-MUB6/paper/dag/mub6_conj2_triples_proposal.yaml	fa42d1a4cd14c1b175c5a3f151105b43eba204c1	MUB6-SZ-CONJ2-TRIPLES
+atlas/ANA-310-MUB6/paper/dag/mub6_generic_cover_proposal.yaml	d07605f86247ddc5ce77ebc3b8965c570f93f7c4	-
+atlas/ANA-310-MUB6/paper/dag/mub6_radius_cover_proposal.yaml	e59deea64a94d235108e729d1c7656e6269c4ec8	-
+atlas/ANA-310-MUB6/paper/dag/prompt_01_mub6_generic_cover.yaml	4f94e2889eb037e7057381ed2775eb8fb35d1b75	-
+atlas/ANA-310-MUB6/paper/dag/prompt_02_mub6_radius_cover.yaml	cf1664e251bb2d812f67735525f5d8ce3594934b	-
+atlas/ANA-310-MUB6/paper/dag/prompt_03_mub6_conj2_triples.yaml	502182493f4861af88c622cbb9fdcc082c2c6248	-

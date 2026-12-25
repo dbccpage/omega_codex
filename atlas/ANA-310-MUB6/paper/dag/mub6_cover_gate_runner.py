@@ -10,12 +10,15 @@ from pathlib import Path
 import subprocess
 
 MUB6_DIR = Path(__file__).resolve().parent
-REPO_ROOT = MUB6_DIR.parents[2]
+# Relocated 2026-12-25 from omega_engine_woland/tests/mub6/ to
+# atlas/ANA-310-MUB6/paper/dag/; the repo root is MUB6_DIR.parents[3]
+# (paper, ANA-310-MUB6, atlas, repo root).
+REPO_ROOT = MUB6_DIR.parents[3]
 
 
 def run_mub6_cover_gate() -> dict[str, object]:
     """Executes the sovereign compiled Rust MUB(6) cover gate test suite."""
-    manifest_path = REPO_ROOT / "omega_engine" / "crates_rs" / "Cargo.toml"
+    manifest_path = REPO_ROOT / "code" / "rust" / "math" / "mub" / "Cargo.toml"
     cmd = [
         "cargo",
         "test",
@@ -38,7 +41,7 @@ def run_mub6_cover_gate() -> dict[str, object]:
 
 def run_mub6_conj2_gate() -> dict[str, object]:
     """Executes the sovereign compiled Rust MUB(6) Conjecture 2 Laurent identities test suite on actual MU triples."""
-    manifest_path = REPO_ROOT / "omega_engine" / "crates_rs" / "Cargo.toml"
+    manifest_path = REPO_ROOT / "code" / "rust" / "math" / "mub" / "Cargo.toml"
     cmd = [
         "cargo",
         "test",

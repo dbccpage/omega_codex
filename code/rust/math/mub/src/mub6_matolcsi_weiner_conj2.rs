@@ -642,6 +642,52 @@ mod tests {
             assert!(res.h31_result.conjecture_2_holds);
         }
     }
+
+    /// MUB6-CONJ2-DEGREE-BOUND, degree-bound half (bounded advance, 2026-12-25).
+    ///
+    /// Exhaustively verifies, over the owner's own Gamma lists, the exact
+    /// Laurent degree bounds for the Conjecture 2 sums
+    /// `S_gamma(H) = sum_j prod_k H[k][j]^gamma_k` and `g_H = |S_gamma|^2`:
+    /// every monomial of `S_gamma` has per-variable exponent `gamma_k` and
+    /// total degree `sum_k |gamma_k|`; conjugation doubles both for `g_H`.
+    /// Gamma1: per-variable |exp| <= 1, total <= 6, g_H total <= 12.
+    /// Gamma2: per-variable |exp| <= 3, total <= 18, g_H total <= 36.
+    /// This discharges only the degree-bound half of the node; real-radical
+    /// vanishing witnesses on arbitrary actual triples remain open.
+    /// AuthorityEffect: None.
+    #[test]
+    fn conj2_laurent_degree_bounds_over_owner_gamma_lists() {
+        for (perms, charge, total, g_total) in [
+            (gamma1_permutations(), 1i64, 6i64, 12i64),
+            (gamma2_permutations(), 3i64, 18i64, 36i64),
+        ] {
+            assert_eq!(perms.len(), 20, "C(6,3) = 20 balanced words");
+            let mut sorted = perms.clone();
+            sorted.sort();
+            sorted.dedup();
+            assert_eq!(sorted.len(), 20, "balanced words are distinct");
+            let mut max_per_variable = 0i64;
+            for gamma in &perms {
+                let positives = gamma.iter().filter(|&&e| e == charge).count();
+                let negatives = gamma.iter().filter(|&&e| e == -charge).count();
+                assert_eq!(positives, 3, "three +{charge} entries in {gamma:?}");
+                assert_eq!(negatives, 3, "three -{charge} entries in {gamma:?}");
+                let sum_abs: i64 = gamma.iter().map(|e| e.abs()).sum();
+                assert_eq!(sum_abs, total, "total Laurent degree of S_gamma");
+                assert_eq!(2 * sum_abs, g_total, "total Laurent degree of g_H");
+                for &e in gamma.iter() {
+                    assert!(e.abs() <= charge, "per-variable exponent bound");
+                    max_per_variable = max_per_variable.max(e.abs());
+                }
+                let signed_sum: i64 = gamma.iter().sum();
+                assert_eq!(signed_sum, 0, "balanced word has zero net charge");
+            }
+            assert_eq!(
+                max_per_variable, charge,
+                "per-variable exponent bound is attained, not vacuous"
+            );
+        }
+    }
 }
 
 
