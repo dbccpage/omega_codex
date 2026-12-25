@@ -6,8 +6,9 @@ Line breaks inserted at the serialization's double-space command
 separators. Three mechanical linter repairs, no statement or proof
 change: `def twoNe` -> `theorem twoNe`; two unused pattern binders
 `g` -> `_g`. As extracted (pre-repair) it compiles exit 0 with those
-3 linter warnings; with repairs it is warning-clean. See
-../BAOL15_EXECUTION.md for receipts. AuthorityEffect: None. -/
+3 linter warnings; with repairs it is warning-clean. Relocated
+2026-12-25 from `baol15_execution/lean/` to `lean4/` (Entry 005
+condensation); receipts in ../paper.md section V. AuthorityEffect: None. -/
 
 inductive Two : Type where | z0 : Two | z1 : Two
 

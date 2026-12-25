@@ -40,10 +40,10 @@
 
 - **Scope:** Execute the five `BAOL-15` obligations as far as evidence
   allows; full ledger and receipts in
-  [baol15_execution/BAOL15_EXECUTION.md](baol15_execution/BAOL15_EXECUTION.md).
+  `baol15_execution/BAOL15_EXECUTION.md` (retired in Entry 005; see the mapping there).
   Claim IDs unchanged (`BAOL-01`–`BAOL-15`, 1-to-1 parity preserved).
 - **Dispositions:** #1 host replay runner executed
-  ([baol15_execution/host_replay_v4.py](baol15_execution/host_replay_v4.py),
+  (`baol15_execution/host_replay_v4.py` (retired in Entry 005),
   exit `0`); #2 SPK-001-D1 dispatch packet prepared + validator executed,
   live dispatch fenced (no model call made; model/budget/seed Jeremy's);
   #3 UAWD 6-theorem snippet extracted and compiled (both Lean lanes);
@@ -90,7 +90,7 @@
   crates referenced in `006_gamma38_operad_review.md` (`BAOL-09`) and
   audit all 6 reported seams against on-disk source on `main`
   (`2e6832f0e4`). Full table in
-  [baol15_execution/BAOL15_EXECUTION.md](baol15_execution/BAOL15_EXECUTION.md).
+  `baol15_execution/BAOL15_EXECUTION.md` (retired in Entry 005; see the mapping there).
 - **Receipts:** `omega_operad_canon` 12/12 passed (3.21s), `omega_operads`
   90/90 passed (14 binaries/doc-tests, 26.15s), `pfp_operads` 1,305/1,305
   passed (73 binaries/doc-tests, ~1m) — total **1,407 passed, 0 failed,
@@ -109,8 +109,56 @@
   adding Seam 6 goal-slicing in `omega_operads/compose.rs`, while keeping
   Seam 4's 4 `Status::Proposed` entries honestly `Proposed` pending
   cross-estate migrations. Details in
-  [baol15_execution/BAOL15_EXECUTION.md](baol15_execution/BAOL15_EXECUTION.md).
+  `baol15_execution/BAOL15_EXECUTION.md` (retired in Entry 005; see the mapping there).
 - **Receipts (offline `cargo test`, sequential):** `omega_operad_canon`
   12/12 passed (15.62s), `omega_operads` 84/84 passed (14 binaries/doc-tests,
   16.78s), `pfp_operads` 1,306/1,306 passed (73 binaries/doc-tests, 44s) —
   total **1,402 passed, 0 failed, 0 ignored**, exit `0`.
+
+## Entry 005 — 2026-12-25 (BAOL-15 execution condensation; `baol15_execution/` retired)
+
+- **Scope:** Condense all of `baol15_execution/` (PR #1619, head
+  `ce4d271a`; Entries 002–004) into [paper.md](paper.md) §V and
+  `lean4/`, then delete the folder in the same PR, per Jeremy's
+  explicit commission (git history is the recoverability). Base:
+  `main` `8e3eee9dd210f9a422d7645c51a11628a92bcc8a` (folder blobs
+  verified identical to the `18e2e931` fetch used for the runner
+  re-runs). Claim IDs
+  unchanged (`BAOL-01`–`BAOL-15`, 1-to-1 parity preserved); no claim
+  status changed — `BAOL-13` live dispatch remains `OPEN`/fenced,
+  `Glue` equivalence (`BAOL-03`) remains `OPEN`, Rust operad receipts
+  remain as recorded in Entries 003–004 (not re-run here).
+- **Condensation ledger — every source file accounted exactly once**
+  (pre-deletion blobs, identical at `18e2e931` and at the PR base
+  `8e3eee9d`; the folder is retrievable intact at either commit):
+
+  | Source (blob, bytes, lines) | Destination | Carried / dropped |
+  |---|---|---|
+  | `baol15_execution/BAOL15_EXECUTION.md` (`08a8804e335b09574a4defdc1eda4e30b0383b81`, 22,986 B, 308) | paper.md §V.1, §V.5, §V.6; this entry | Obligation dispositions, runner/validator/Lean/Rust receipts, Glue recast, UAWD003 discrepancy, residuals. Dropped: per-seam line-number source-pointer tables and duplicated receipt prose (recoverable at the blob) |
+  | `baol15_execution/host_replay_v4.py` (`b3b6db1fa7309be339f3a474eea6ae640452cd91`, 28,657 B, 792) | paper.md §V.2 (receipts), §V.3 (specification) | Re-run before retirement: exit `0`, `all_pass` (F1 320/48/0, F2 4/0, F3 16/0/max-3, spec-007 3/3, minifamily 10/10, Glue 4/4, mutations 18/18). Executable source retired — the paper carries a rebuild-sufficient specification, **not** executable parity |
+  | `baol15_execution/spk001d1_validate.py` (`400b4323a4322e4a126d784bafe667fc6baf11de`, 12,981 B, 315) | paper.md §V.2, §V.3 | Re-run before retirement: exit `0`, 13/13 self-tests. Executable source retired on the same terms as the runner |
+  | `baol15_execution/spk001d1_dispatch_packet.json` (`8fbc15d14b6de0411af821d59480251372e20a8c`, 18,330 B, 51) | paper.md §V.2, §V.3 | Packet structure, annex rules, and null model/budget/seed carried. Verbatim prompt texts not lost: extracted verbatim from `delusional_idea/001_delusion_idea_prompt_v001.md`, which stays in tree. Regeneration check: `--make-packet` reproduces the packet except the `AD06` annex hashes, which bind to CRLF (Windows working-tree) bytes of the `lean4/` files (LF blob SHA-256: `82d4232a…`, `880eecce…`) — line-ending artifact, not content drift |
+  | `baol15_execution/lean/SpkUawdSnippet.lean` (`7dc50d270327505bfe3d8ac9e2f71853d5448e52`, 5,049 B, 84) | [lean4/SpkUawdSnippet.lean](lean4/SpkUawdSnippet.lean) (85 lines) | Moved as canonical owner; byte-identical except header pointer to paper.md §V plus a relocation note. 31 declarations / 7 theorems; re-verified §V.4 |
+  | `baol15_execution/lean/UAWD003.lean` (`b0416a0ef37693274d4f6845ee1ca435babb63b1`, 6,050 B, 212) | [lean4/UAWD003.lean](lean4/UAWD003.lean) (212 lines) | Moved byte-identical as canonical owner. 36 declarations / 19 theorems; re-verified §V.4 |
+
+- **Verification (exact condensation tree, 2026-12-25):** all four
+  `lean4/` files compile standalone `lean -DwarningAsError=true` exit
+  `0`, zero warnings, under Lean 4.35.0 (`eb6cafb7…`) and 4.33.0
+  (`d8b18978…`), and jointly co-elaborate in one environment on both
+  toolchains; axiom footprints identical on both and reconciled to
+  PR #1619 (snippet 5 zero-axiom + `no_upper_safe_eq` `[propext]`,
+  audit covering exactly those 6 of 7 theorems — `twoNe` unaudited, as
+  in #1619; `UAWD003` 13 zero-axiom + 6 `[propext]`, audit covering
+  all 19 exactly once). Declaration census: no competing Lean owner
+  repo-wide for any moved declaration, no importer of either moved
+  file. Both Python runners re-run pre-deletion (receipts above).
+  `cargo test` **not** re-run (Entries 003–004 receipts carried as
+  recorded).
+- **Reference rewiring:** live references to `baol15_execution/` in
+  `paper.md`, `paper_claim_ledger.md`, and Entries 002–004 above were
+  rewired to `lean4/` / paper.md §V or converted to plain historical
+  mentions with this entry as the mapping; a repo-wide census found
+  no references outside this folder. No markdown link to
+  `baol15_execution/` remains in the tree; remaining name mentions
+  are Entry 005 provenance notes (including the relocation note in
+  `lean4/SpkUawdSnippet.lean`'s header).
