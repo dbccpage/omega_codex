@@ -50,7 +50,7 @@ flowchart TD
     AIR["AlephIR (IR1-IR4, SymbolGame refusal, IrLedgerCore)"]
     NF["Normal Forms (FaithfulNormalization, RR-7/8/9)"]
     EXEC["Executable Computation (findObstructionList, RawTerm, aleph-demand-check, code/rust/wdp)"]
-    ANHYP["Anhypostatic Frontier (OPEN: Demand != Evidence, Round 3 question)"]
+    ANHYP["Anhypostatic Frontier (Rounds 1-4 preliminary complete; OPEN: AC-0..AC-3 non-linear, AC-2 conditional only)"]
     WDPDOWN["Retained WDP Mathlib Companions (ANA-004-WDP)"]
 
     HOST --> PREMARK

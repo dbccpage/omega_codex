@@ -28,10 +28,11 @@ Every operation carries `AuthorityEffect: None`. **Operadic status:** Under `A29
 
 ---
 
-## Part 2 — 16 Consolidated Foundational Antibodies (`FAB-01`..`FAB-16`)
+## Part 2 — 17 Consolidated Foundational Antibodies (`FAB-01`..`FAB-17`)
 
-Each antibody consolidates recurring failure mechanisms across the five historical numbering streams:
+Each antibody consolidates recurring failure mechanisms across the six historical numbering streams:
 - `AB01`–`AB36`: `anhypostatic_calculus/{v000,v001}.md`
+- `AC-AB01`–`AC-AB10`: Anhypostatic Rounds 1–4 review (`v000`–`v003`)
 - `A01`–`A25`: `GAMMA38` v1–v5 (`001`–`008`)
 - `A1`–`A30`: `UAWD` (`001`–`004`)
 - `AD01`–`AD20`: `SPK-001-D1` (`delusional_idea/001`–`002`)
@@ -55,12 +56,30 @@ Each antibody consolidates recurring failure mechanisms across the five historic
 | `FAB-14` | **Representation as ontology** | Treating a Lean encoding, syntax, or residual label as the thing represented | `One.HostCommitmentsAndBoundary.interpretation_underdetermination`, `One.LiftForgetAndOperadBoundaries.finite_underdetermination`, `residual_capacity_non_multiplicative` | `A26`, `A27`, `A30`, `AB18`, `AB30`, `A19`, `AD18`, `AB027`, `AB051`–`AB060` |
 | `FAB-15` | **Verification as authority** | Treating a satisfied local check or receipt as granting authorization | `One.TwoRulesObstructionAlgebra.warrant_does_not_entail_authority` (`AB33`), `One.DifferentialAudit.receipt_never_authority` | `A28`, `AB19`, `AB31`, `AB33`, `A20`, `AD19`, `AB033`, `AB038` |
 | `FAB-16` | **Duplicate math disguised by names** | Maintaining competing owners for identical definitions (`O`, `Factors`, `Joint`, `Kernel`) | `One.FoundationalEquivalences.{one_O_iff_aleph_O, one_factors_iff_aleph_factors, one_joint_eq_aleph_joint, fiberConstant_iff_authAdequate, dynamics_future_iff_thetaFam}` | `A20` (normalized to `A2`), `AB20`, `AD20`, `AB003`, `AB039`, `AB040` |
+| `FAB-17` | **Foundational regression** | Repeatedly replacing a rejected starting term with another unexamined starting term (shifting the square without withdrawing it) | *Procedural / audit control* (no single finite Lean theorem) | `AC-AB10` |
 
-> Note on crosswalk completeness: Individual archive IDs (`AB001`–`AB040` inherited, `AB041`–`AB060` new in `mergedjson.json`; `A1`–`A30` in `UAWD`; `AB01`–`AB36` in `anhypostatic_calculus`) are grouped above by shared mathematical failure mechanism so the catalog stays bounded at 16 distinct mechanisms rather than repeating prose variants. Specific unmapped narrative/formatting hints (`AB054` YAML indentation) are mechanical lint checks, not foundational mathematical antibodies.
+> Note on crosswalk completeness: Individual archive IDs (`AB001`–`AB040` inherited, `AB041`–`AB060` new in `mergedjson.json`; `A1`–`A30` in `UAWD`; `AB01`–`AB36` in `anhypostatic_calculus`) are grouped above by shared mathematical failure mechanism so the catalog stays bounded at 17 distinct mechanisms rather than repeating prose variants. Specific unmapped narrative/formatting hints (`AB054` YAML indentation) are mechanical lint checks, not foundational mathematical antibodies.
+
+### Anhypostatic Rounds 1–4 Crosswalk (`AC-AB01`..`AC-AB10` → `FAB-01`..`FAB-17`)
+
+| Candidate ID | Name | Rejection Condition | Mapped Canonical Mechanism(s) |
+|---|---|---|---|
+| `AC-AB01` | Parser Capture | Supplying the representational structure whose emergence is being investigated | `FAB-01` (Hidden carrier) + `FAB-07` (Circular derivation) |
+| `AC-AB02` | Alignment–Identity Conflation | Treating correspondence as persistent bearer identity | `FAB-02` (Hidden persistence) + `FAB-03` (Hidden equality) |
+| `AC-AB03` | Capacity–Persistence Conflation | Treating discriminating capacity as evidence of persistent storage or existence | `FAB-02` (Hidden persistence) + `FAB-14` (Representation as ontology) |
+| `AC-AB04` | Symmetry Inflation | Claiming a symmetry obstruction without declaring the admissible transformations | `FAB-09` (Definition-relative necessity) + `FAB-04` (Hidden relation) |
+| `AC-AB05` | Jointness Inflation | Treating a joint predicate as a derivation of participation | `FAB-13` (False globalization) + `FAB-14` (Representation as ontology) |
+| `AC-AB06` | Experimental Circularity | Designing an experiment that reconstructs the terms supplied to it | `FAB-07` (Circular derivation) |
+| `AC-AB07` | Representational Priority | Assuming one presentation is more ontologically prior than another | `FAB-14` (Representation as ontology) |
+| `AC-AB08` | Semantic Substitution | Mistaking unfamiliar symbols for unfamiliar mathematical structures | `FAB-14` (Representation as ontology) + `FAB-16` (Duplicate math disguised by names) |
+| `AC-AB09` | Criterion Reification | Treating applicability of a criterion as existence of a persistent checker | `FAB-02` (Hidden persistence) + `FAB-05` (Hidden observer) + `FAB-14` |
+| `AC-AB10` | Foundational Regression | Repeatedly replacing a rejected primitive with another unexamined primitive | `FAB-17` (new distinct procedural control) |
+
+The five inline `v003.md` candidate controls (*Bridge laundering*, *Pattern/endpoint equivocation*, *One-shot/reuse inflation*, *Jointness-by-packaging*, *Certificate/authority conflation*) map directly to `FAB-04`/`FAB-14`, `FAB-16`/`AC-AB02`, `FAB-02`, `AC-AB05`, and `FAB-15` respectively. The five `v003.md` proposed diagnostic operations (*Local-symmetry test*, *Bridge-withdrawal test*, *Contrast-level/endpoint-level split*, *One-shot/reusable split*, *Joint-dependence test*) are specializations of `FOP-07`, `FOP-04`, `FOP-08`, `FOP-11`, and `FOP-09`.
 
 ## Claim Hygiene Summary
 
-1. **What it supports:** Twelve typed partial operations and sixteen mechanism-distinct antibodies anchored to compiled Lean `v4.35.0` theorems.
-2. **What it does not support:** Exhaustiveness over all mathematical failure modes, or closure of `FOP-01`..`FOP-12` into a finite 1-color binary operad.
-3. **Narrowest defensible claim:** Every mechanism listed above has an explicit Lean countermodel or equivalence witness in the pinned tree; process-only entries from `mergedjson.json` carry no operadic proof.
+1. **What it supports:** Twelve typed partial operations and seventeen mechanism-distinct antibodies (`FAB-01`..`FAB-16` anchored to compiled Lean `v4.35.0` theorems; `FAB-17` procedural), with `AC-AB01`..`AC-AB10` deduplicated cleanly.
+2. **What it does not support:** Exhaustiveness over all mathematical failure modes, closure of `FOP-01`..`FOP-12` into a finite 1-color binary operad, or a Lean theorem capturing `FAB-17`.
+3. **Narrowest defensible claim:** `FAB-01`..`FAB-16` each have an explicit Lean countermodel or equivalence witness in the pinned tree; `AC-AB01`..`AC-AB09` are covered by existing mechanisms, and only `AC-AB10` adds a distinct procedural check (`FAB-17`).
 4. **Next test needed:** Encode a concrete multi-sorted colored composition contract with `A29`-safe typing and check whether `FOP-01`/`FOP-06`/`FOP-09` satisfy strict substitution associativity or yield a further `A30`-type underdetermination witness.
