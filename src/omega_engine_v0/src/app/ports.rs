@@ -14,10 +14,15 @@ use crate::domain::verification::{
     RationalIdentityChecker, SignedGraphChecker, VerificationRequest, VerificationResult,
 };
 
+/// An employee's seat for one run: who is speaking, the configured primary
+/// model key, and the explicit alternative keys (in order) that may answer
+/// if the primary fails at the provider boundary. Alternatives are part of
+/// the admitted configuration, never invented at call time.
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct Seat {
     pub name: String,
     pub model_id: String,
+    pub alternative_model_ids: Vec<String>,
 }
 
 impl Seat {
@@ -25,6 +30,21 @@ impl Seat {
         Self {
             name: name.into(),
             model_id: model_id.into(),
+            alternative_model_ids: Vec::new(),
+        }
+    }
+
+    pub fn with_alternatives(mut self, alternatives: Vec<String>) -> Self {
+        self.alternative_model_ids = alternatives;
+        self
+    }
+
+    /// The seat as attempted on a specific configured route.
+    pub fn on_route(&self, model_id: &str) -> Seat {
+        Seat {
+            name: self.name.clone(),
+            model_id: model_id.to_string(),
+            alternative_model_ids: Vec::new(),
         }
     }
 }
@@ -32,7 +52,12 @@ impl Seat {
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct ModelReply {
     pub text: String,
+    /// Roster key of the route that actually answered.
     pub model_id: String,
+    /// Provider that actually answered (e.g. "local", "openrouter").
+    pub provider: String,
+    /// Model slug the provider was actually asked for.
+    pub model_slug: String,
     pub token_units: u64,
     pub finish_reason: String,
 }
@@ -215,7 +240,12 @@ where
     for seat in seats {
         let cost = cost_for_seat(seat);
         accountant
-            .reserve(1, cost, 0, format!("fallback:{}:{}", seat.name, seat.model_id))
+            .reserve(
+                1,
+                cost,
+                0,
+                format!("fallback:{}:{}", seat.name, seat.model_id),
+            )
             .map_err(CallError::Budget)?;
         match model.call(seat, prompt) {
             Ok(reply) => {
@@ -236,6 +266,67 @@ where
     }
     let last = failures.last().cloned().expect("at least one attempt");
     Err(CallError::Provider(last))
+}
+
+/// Outcome of calling one employee on their configured routes.
+#[derive(Clone, Debug)]
+pub struct EmployeeCall {
+    pub reply: ModelReply,
+    pub attempts: u32,
+    /// True when an explicit configured alternative answered instead of
+    /// the primary. Recorded in the conversation turn; never silent.
+    pub fallback_used: bool,
+    pub failures: Vec<ProviderFailure>,
+}
+
+/// Call an employee: primary route first (with retries), then each
+/// explicit alternative in order, only on provider-boundary failure.
+/// `PaidRefused`/`InvalidInput` stop immediately: a refusal is a decision,
+/// not a failure to route around. Budget is reserved before every attempt.
+pub fn call_employee<M: ModelPort>(
+    model: &mut ControlledModel<M>,
+    seat: &Seat,
+    prompt: &str,
+    retry_limit: u32,
+    accountant: &mut BudgetAccountant,
+    cost_units: u64,
+) -> Result<EmployeeCall, CallError> {
+    let mut routes = vec![seat.model_id.clone()];
+    routes.extend(seat.alternative_model_ids.iter().cloned());
+    let mut failures = Vec::new();
+    let mut total_attempts = 0u32;
+    for (idx, route) in routes.iter().enumerate() {
+        let attempt_seat = seat.on_route(route);
+        match call_with_retry(
+            model,
+            &attempt_seat,
+            prompt,
+            retry_limit,
+            accountant,
+            cost_units,
+        ) {
+            Ok((reply, attempts)) => {
+                total_attempts += attempts;
+                return Ok(EmployeeCall {
+                    reply,
+                    attempts: total_attempts,
+                    fallback_used: idx > 0,
+                    failures,
+                });
+            }
+            Err(CallError::Provider(f))
+                if !matches!(
+                    f.kind,
+                    ProviderErrorKind::PaidRefused | ProviderErrorKind::InvalidInput
+                ) && idx + 1 < routes.len() =>
+            {
+                total_attempts += retry_limit.max(1);
+                failures.push(f);
+            }
+            Err(e) => return Err(e),
+        }
+    }
+    unreachable!("routes is non-empty and the last route returns")
 }
 
 /// Outbound port for host verification checkers.

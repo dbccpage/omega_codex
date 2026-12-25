@@ -1,5 +1,36 @@
-version: "1"
+# Per-employee model assignments (Jeremy, 2026-12-25). Models per
+# character will change over time; this preset is the current default.
+# The tier presets below are legacy alternatives, not the default.
+version: "2"
+default_preset: retinue_v1
 presets:
+  retinue_v1:
+    description: "Woland's 22 employees on their current models"
+    employees:
+      woland: "openrouter/mistralai/mistral-5-nano"
+      begemot: "local/unsloth/Qwen3-4B-Thinking-2507-GGUF:Q4_K_M"
+      koroviev: "openrouter/deepseek/deepseek-v4.1-flash-1214"
+      the_master: "openrouter/deepseek/deepseek-v4.1-flash-1214"
+      margarita: "openrouter/deepseek/deepseek-v4.1-flash-1214"
+      hella: "openrouter/deepseek/deepseek-v4.1-flash-1214"
+      azazello: "openrouter/deepseek/deepseek-v4.1-flash-1214"
+      abadonna: "openrouter/deepseek/deepseek-v4.1-flash-1214"
+      natasha: "openrouter/deepseek/deepseek-v4.1-flash-1214"
+      ivan_bezdomny: "openrouter/deepseek/deepseek-v4.1-flash-1214"
+      annushka: "openrouter/deepseek/deepseek-v4.1-flash-1214"
+      georges_bengalsky: "openrouter/deepseek/deepseek-v4.1-flash-1214"
+      jeremy: "openrouter/deepseek/deepseek-v4.1-flash-1214"
+      liudmila: "openrouter/deepseek/deepseek-v4.1-flash-1214"
+      polina: "openrouter/deepseek/deepseek-v4.1-flash-1214"
+      yaroslava: "openrouter/deepseek/deepseek-v4.1-flash-1214"
+      dr_stravinsky: "openrouter/deepseek/deepseek-v4.1-flash-1214"
+      levy_matvei: "openrouter/deepseek/deepseek-v4.1-flash-1214"
+      aphranius: "openrouter/deepseek/deepseek-v4.1-flash-1214"
+      yeshua_ha_nozri: "openrouter/deepseek/deepseek-v4.1-flash-1214"
+      pontius_pilate: "openrouter/deepseek/deepseek-v4.1-flash-1214"
+      mark_ratslayer: "openrouter/deepseek/deepseek-v4.1-flash-1214"
+    alternatives:
+      begemot: "openrouter/google/gemma-4-26b-a4b-it:free"  # explicit alternative if local llama.cpp fails; recorded per turn
   all-anthropic:
     description: "All Anthropic Claude model family across all tiers"
     tiers:

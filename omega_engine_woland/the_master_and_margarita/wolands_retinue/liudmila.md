@@ -2,7 +2,7 @@
 
 **Canonical Operator:** `E_luda_resilience` (Calm Crisis Resolution & Triage Operator)  
 **Secondary Operator:** `E_operational_calm` (System Deadlock Stabilizer)  
-**Presentation Persona:** Liudmila (Soviet Resilience Matriarch)  
+**Employee of Woland:** Liudmila (Soviet Resilience Matriarch)  
 **AuthorityEffect:** `None`
 
 ---
@@ -27,6 +27,6 @@
 
 ---
 
-## 3. Persona Presentation Overlay (Optional)
+## 3. Who This Employee Is
 
-In dramatic novella renderings, Liudmila is the calm anchor of Apartment 50 who pours hot tea, restores order after Begemot's primus stove fires, and solves crises without raising her voice.
+In the house and in the novella, Liudmila is the calm anchor of Apartment 50 who pours hot tea, restores order after Begemot's primus stove fires, and solves crises without raising her voice.

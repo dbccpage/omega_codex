@@ -1,5 +1,8 @@
-//! Atomic run output store (`trace.jsonl`, `narrative.md`, `budget.json`,
-//! `antibodies/registry.jsonl`, `antibodies/registry_head.json`).
+//! Atomic run output store (`trace.jsonl`, `narrative.md`, `Novella.md`,
+//! `learning_candidates.jsonl`, `budget.json`,
+//! `antibodies/registry.jsonl`, `antibodies/registry_head.json`,
+//! per-employee `replies/`). The narrative and novella carry the actual
+//! conversation; the trace is the sole machine record.
 //! AuthorityEffect: None.
 
 use std::path::Path;
@@ -43,6 +46,25 @@ pub fn write_run_artifacts(
     );
     write_atomic(&out_dir.join("trace.jsonl"), &format!("{trace_line}\n"))?;
     write_atomic(&out_dir.join("narrative.md"), &narrative)?;
+    let novella = redact_secrets(&output.novella, secrets);
+    write_atomic(&out_dir.join("Novella.md"), &novella)?;
+    let mut learn_lines = String::new();
+    for c in &output.learning_candidates {
+        let turns: Vec<String> = c.source_turns.iter().map(|n| n.to_string()).collect();
+        learn_lines.push_str(&format!(
+            "{{\"kind\":{},\"statement\":{},\"prompt_sha256\":{},\"prompt_family\":{},\"source_turns\":[{}],\"status\":{},\"authority_effect\":null}}\n",
+            json_escape(&c.kind),
+            json_escape(&c.statement),
+            json_escape(&c.prompt_sha256),
+            json_escape(&c.prompt_family),
+            turns.join(","),
+            json_escape(&c.status),
+        ));
+    }
+    write_atomic(
+        &out_dir.join("learning_candidates.jsonl"),
+        &redact_secrets(&learn_lines, secrets),
+    )?;
     write_atomic(&out_dir.join("budget.json"), &budget_json)?;
 
     let mut reg_lines = String::new();
@@ -70,22 +92,26 @@ pub fn write_run_artifacts(
     write_atomic(&ab_dir.join("registry.jsonl"), &reg_lines)?;
     write_atomic(&ab_dir.join("registry_head.json"), &head_json)?;
 
-    // Preserve full redacted seat replies for human review (non-authoritative).
+    // Preserve each employee's actual words, redacted, under their name.
     let rdir = out_dir.join("replies");
     write_atomic(
-        &rdir.join("constructor.md"),
-        &redact_secrets(&output.forge.begemot_reply.text, secrets),
+        &rdir.join("hella.md"),
+        &redact_secrets(&output.hella.reply.text, secrets),
     )?;
-    for (idx, rep) in output.forge.opposer_replies.iter().enumerate() {
+    if let Some(forge) = &output.forge {
+        for (idx, rep) in forge.begemot_candidates.iter().enumerate() {
+            write_atomic(
+                &rdir.join(format!("begemot_candidate_{}.md", idx + 1)),
+                &redact_secrets(&rep.text, secrets),
+            )?;
+        }
         write_atomic(
-            &rdir.join(format!("opposer_{idx}.md")),
-            &redact_secrets(&rep.text, secrets),
+            &rdir.join("koroviev.md"),
+            &redact_secrets(&forge.koroviev_reply.text, secrets),
         )?;
-    }
-    if let Some(rep) = &output.forge.woland_reply {
         write_atomic(
-            &rdir.join("adjudicator.md"),
-            &redact_secrets(&rep.text, secrets),
+            &rdir.join("woland.md"),
+            &redact_secrets(&forge.woland_reply.text, secrets),
         )?;
     }
     Ok(())

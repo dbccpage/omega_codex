@@ -121,12 +121,18 @@ impl ModelPort for LiveHttpModelPort {
                 ));
             }
         }
-        let secret = self.keys_by_provider.get(&meta.provider).ok_or_else(|| {
-            ProviderFailure::new(
-                ProviderErrorKind::ProviderError,
-                format!("missing API key in .env for provider {}", meta.provider),
-            )
-        })?;
+        // Local routes (llama.cpp on Jeremy's machine) carry no API key.
+        // Every other provider fails closed without its .env key.
+        let secret = if meta.provider == "local" {
+            None
+        } else {
+            Some(self.keys_by_provider.get(&meta.provider).ok_or_else(|| {
+                ProviderFailure::new(
+                    ProviderErrorKind::ProviderError,
+                    format!("missing API key in .env for provider {}", meta.provider),
+                )
+            })?)
+        };
         let body = Self::build_request_body(&meta.slug, prompt, meta.max_output_tokens);
         // Write request JSON to a temp file so large prompts never hit Windows argv limits.
         // The API key stays exclusively on stdin via `curl --config -`.
@@ -145,11 +151,17 @@ impl ModelPort for LiveHttpModelPort {
             )
         })?;
         let data_arg = format!("@{}", body_path.display());
-        let auth_hdr = format!("Authorization: Bearer {}", secret.expose());
-        let curl_cfg = format!(
-            "url = \"{}\"\nrequest = \"POST\"\nheader = \"Content-Type: application/json\"\nheader = \"{}\"\nheader = \"X-Title: omega-engine-v0\"\n",
-            meta.endpoint, auth_hdr
-        );
+        let curl_cfg = match secret {
+            Some(secret) => format!(
+                "url = \"{}\"\nrequest = \"POST\"\nheader = \"Content-Type: application/json\"\nheader = \"Authorization: Bearer {}\"\nheader = \"X-Title: omega-engine-v0\"\n",
+                meta.endpoint,
+                secret.expose()
+            ),
+            None => format!(
+                "url = \"{}\"\nrequest = \"POST\"\nheader = \"Content-Type: application/json\"\nheader = \"X-Title: omega-engine-v0\"\n",
+                meta.endpoint
+            ),
+        };
         let t0 = std::time::Instant::now();
         eprintln!(
             "[omega-v0] calling seat={} model={} max_tokens={} timeout={}s",
@@ -209,7 +221,10 @@ impl ModelPort for LiveHttpModelPort {
         if status == 429 {
             return Err(ProviderFailure::new(
                 ProviderErrorKind::RateLimit,
-                redact_secrets(&format!("HTTP 429: {}", &resp_body[..resp_body.len().min(200)]), &self.secrets_slice()),
+                redact_secrets(
+                    &format!("HTTP 429: {}", &resp_body[..resp_body.len().min(200)]),
+                    &self.secrets_slice(),
+                ),
             ));
         }
         if !(200..300).contains(&status) {
@@ -240,7 +255,8 @@ impl ModelPort for LiveHttpModelPort {
             t0.elapsed().as_secs()
         );
         // Save raw reply immediately so a later seat timeout never loses completed work.
-        let save_dir = std::path::PathBuf::from("src/omega_engine_v0_runtime/runs/_partial_replies");
+        let save_dir =
+            std::path::PathBuf::from("src/omega_engine_v0_runtime/runs/_partial_replies");
         if std::fs::create_dir_all(&save_dir).is_ok() {
             let safe = redact_secrets(&text, &self.secrets_slice());
             let _ = std::fs::write(save_dir.join(format!("{}.md", seat.name)), safe.as_bytes());
@@ -248,6 +264,8 @@ impl ModelPort for LiveHttpModelPort {
         Ok(ModelReply {
             text,
             model_id: seat.model_id.clone(),
+            provider: meta.provider.clone(),
+            model_slug: meta.slug.clone(),
             token_units: tokens,
             finish_reason: finish,
         })
@@ -279,7 +297,7 @@ mod tests {
             spent_microusd: 0,
             timeout_secs: 5,
         };
-        let seat = Seat::new("constructor", "openrouter:paid-1");
+        let seat = Seat::new("koroviev", "openrouter:paid-1");
         let err = port.call(&seat, "hello").unwrap_err();
         assert_eq!(err.kind, ProviderErrorKind::PaidRefused);
 

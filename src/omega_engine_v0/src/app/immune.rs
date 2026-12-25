@@ -1,4 +1,4 @@
-//! Stage 6: Deterministic Immune Capture & Antibody Mining.
+//! Stage 6: Deterministic Immune Capture, Antibody Mining & Conversation Learning Candidates.
 //!
 //! Reads ONLY host-owned outcomes from `Entryway`, `Forge`, and `Sieve` and
 //! records structured `FailureObservation`s into `AntibodyLedger`. Zero LLM
@@ -8,9 +8,7 @@
 use crate::app::entryway::EntrywayHandoff;
 use crate::app::forge::{CandidateCustody, ForgeOutcome};
 use crate::app::sieve::SieveVerdict;
-use crate::domain::antibody::{
-    AntibodyLedger, FailureObservation, TrapPrefix, TrapSeverity,
-};
+use crate::domain::antibody::{AntibodyLedger, FailureObservation, TrapPrefix, TrapSeverity};
 use crate::domain::gate::HarnessVerdict;
 use crate::domain::status::RejectionClass;
 
@@ -127,4 +125,56 @@ pub fn mine_antibodies(
     }
 
     captured
+}
+
+/// Mine candidate lessons from the Forge conversation itself.
+///
+/// Koroviev and Woland end their turns with lesson lines (`ANTIPATTERN:`,
+/// `ANTIRULE:`, `ANTISKILL:`, `RULE:`, `SKILL:`, `HELPFUL_PATTERN:`).
+/// Each becomes a candidate antibody/operad record permanently linked to
+/// the prompt, its family, and the exact conversation turn it came from.
+/// Candidates only: this function promotes nothing, verifies nothing, and
+/// injects nothing. Consolidation into active skills/rules/antibodies is
+/// a later, separately-authorized step; a lesson an LLM wrote about its
+/// own conversation is a proposal, never evidence.
+pub fn mine_learning_candidates(
+    conversation: &[crate::domain::trace::ConversationTurn],
+    prompt_sha256: &str,
+    prompt_family: &str,
+) -> Vec<crate::domain::trace::LearningCandidate> {
+    const KINDS: [(&str, &str); 6] = [
+        ("ANTIPATTERN:", "antipattern"),
+        ("ANTIRULE:", "antirule"),
+        ("ANTISKILL:", "antiskill"),
+        ("HELPFUL_PATTERN:", "helpful_pattern"),
+        ("RULE:", "rule"),
+        ("SKILL:", "skill"),
+    ];
+    let mut out = Vec::new();
+    for turn in conversation {
+        if !matches!(turn.speaker_id.as_str(), "koroviev" | "woland") {
+            continue;
+        }
+        for line in turn.text.lines() {
+            let t = line.trim().trim_start_matches('-').trim();
+            for (prefix, kind) in KINDS {
+                if let Some(rest) = t.strip_prefix(prefix) {
+                    let statement = rest.trim();
+                    if !statement.is_empty() {
+                        out.push(crate::domain::trace::LearningCandidate {
+                            kind: kind.to_string(),
+                            statement: statement.to_string(),
+                            prompt_sha256: prompt_sha256.to_string(),
+                            prompt_family: prompt_family.to_string(),
+                            source_turns: vec![turn.seq],
+                            status: "candidate_only".to_string(),
+                            authority_effect: None,
+                        });
+                    }
+                    break;
+                }
+            }
+        }
+    }
+    out
 }

@@ -2,7 +2,7 @@
 
 **Canonical Operator:** `E_yaroslava_discipline` (Punctual Discipline & Methodical Resolution Operator)  
 **Secondary Operator:** `E_structured_execution` (Execution Monitor)  
-**Presentation Persona:** Yaroslava (Structured Execution Delegate)  
+**Employee of Woland:** Yaroslava (Structured Execution Delegate)  
 **AuthorityEffect:** `None`
 
 ---
@@ -27,6 +27,6 @@
 
 ---
 
-## 3. Persona Presentation Overlay (Optional)
+## 3. Who This Employee Is
 
-In dramatic novella renderings, Yaroslava is the calm, intelligent engineer in Apartment 50 who verifies the logs, keeps the CI pipeline on schedule, and ensures every task is completed on time.
+In the house and in the novella, Yaroslava is the calm, intelligent engineer in Apartment 50 who verifies the logs, keeps the CI pipeline on schedule, and ensures every task is completed on time.

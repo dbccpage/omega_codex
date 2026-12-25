@@ -28,7 +28,7 @@ type NoReplay = fn(WitnessKind, &str) -> Result<HarnessVerdict, ()>;
 
 fn test_state() -> RoundState {
     let mut stage_antibodies = BTreeMap::new();
-    stage_antibodies.insert("opposer".into(), vec!["AB001".into()]);
+    stage_antibodies.insert("koroviev".into(), vec!["AB001".into()]);
     RoundState {
         round_id: 5,
         prompt: "Verify polynomial identity.".into(),
@@ -107,10 +107,10 @@ fn test_roster() -> Roster {
         },
     ];
     let mut p = BTreeMap::new();
-    p.insert("constructor".into(), "nvidia:ctor-m".into());
-    p.insert("opposer".into(), "openrouter:opp-m".into());
-    p.insert("consolidator".into(), "gemini:cons-m".into());
-    p.insert("adjudicator".into(), "nvidia:woland-short".into());
+    p.insert("begemot".into(), "nvidia:ctor-m".into());
+    p.insert("koroviev".into(), "openrouter:opp-m".into());
+    p.insert("the_master".into(), "gemini:cons-m".into());
+    p.insert("woland".into(), "nvidia:woland-short".into());
     let mut presets = BTreeMap::new();
     presets.insert("default".into(), p);
     Roster::try_new(entries, presets).unwrap()
@@ -118,13 +118,27 @@ fn test_roster() -> Roster {
 
 fn test_seats() -> ForgeSeats {
     ForgeSeats {
-        constructor: Seat::new("constructor", "nvidia:ctor-m"),
-        opposers: vec![
-            Seat::new("opposer_a", "openrouter:opp-m"),
-            Seat::new("opposer_b", "openrouter:opp-m"),
-        ],
-        adjudicator: Some(Seat::new("adjudicator", "nvidia:woland-short")),
+        begemot: Seat::new("begemot", "nvidia:ctor-m"),
+        koroviev: Seat::new("koroviev", "openrouter:opp-m"),
+        woland: Seat::new("woland", "nvidia:woland-short"),
     }
+}
+
+fn koroviev_keep() -> &'static str {
+    "CANDIDATE 1\n1. Keep.\nCANDIDATE 2\n1. Keep.\nCANDIDATE 3\n1. Keep.\n"
+}
+
+fn woland_route(route: &str, selected: usize, disposition: &str) -> String {
+    format!("Peace.\nSELECTED_CANDIDATE: {selected}\nWOLAND_ROUTE: {route}\nDISPOSITION: {disposition}\n")
+}
+
+/// Script one full Forge conversation: Begemot x3, Koroviev, Woland.
+fn script_forge(fake: &mut FakeModelPort, candidate: &str) {
+    for _ in 0..3 {
+        fake.push_text("begemot", candidate);
+    }
+    fake.push_text("koroviev", koroviev_keep());
+    fake.push_text("woland", woland_route("MASTER_REVIEW", 1, "ACCEPT"));
 }
 
 #[test]
@@ -155,16 +169,17 @@ fn stages_1_to_4_verified_routes_to_left_garden_with_zero_authority() {
 
     let mut fake = FakeModelPort::new("1. Keep.");
     fake.push_error(
-        "constructor",
+        "begemot",
         ProviderFailure::new(ProviderErrorKind::EmptyContent, "flaky once"),
     );
+    for _ in 0..3 {
+        fake.push_text("begemot", "ASSERT C1 (x+1)**2 == x**2 + 2*x + 1\nopt=10\n");
+    }
     fake.push_text(
-        "constructor",
-        "ASSERT C1 (x+1)**2 == x**2 + 2*x + 1\nopt=10\n",
+        "koroviev",
+        "CANDIDATE 1\n1. **Reject.** Assertion without witness.\nCANDIDATE 2\n1. **Keep.** Exact.\nCANDIDATE 3\n1. **Keep.** Exact.\nANTIPATTERN: asserting without a witness line\n",
     );
-    fake.push_text("opposer_a", "1. **Reject.** Assertion without witness.");
-    fake.push_text("opposer_b", "1. **Keep.** Exact.");
-    fake.push_text("adjudicator", "DISPOSITION: REJECT");
+    fake.push_text("woland", woland_route("MASTER_REVIEW", 1, "REJECT"));
 
     let mut model = ControlledModel::new(fake);
     let mut acc = BudgetAccountant::new(10, 0, 10_000);
@@ -196,9 +211,10 @@ fn stages_1_to_4_verified_routes_to_left_garden_with_zero_authority() {
     )
     .unwrap();
 
-    // Retry consumed 2 calls on constructor + 2 opposers + 1 woland = 5 calls reserved
-    assert_eq!(forge.begemot_attempts, 2);
-    assert_eq!(acc.spent_calls(), 5);
+    // Retry on candidate 1, then 3 candidates + Koroviev + Woland = 6 calls.
+    assert_eq!(forge.begemot_candidates.len(), 3);
+    assert_eq!(forge.begemot_attempts, 4);
+    assert_eq!(acc.spent_calls(), 6);
     assert_eq!(forge.adjudication.assertion_only_rejects, 1);
     assert!(!forge.adjudication.effective_reject);
     assert!(forge.adjudication.disagreement); // Woland said REJECT, host accepted
@@ -235,9 +251,11 @@ fn stages_1_to_4_verified_routes_to_left_garden_with_zero_authority() {
         forge.custody,
         _v0::app::forge::CandidateCustody::BoundToCandidate
     );
-    // R06: two opposer calls, one model: one source, advisory only.
+    // One Koroviev, three candidate sections, one model source: advisory only.
     assert_eq!(forge.distinct_opposer_models, 1);
-    assert_eq!(forge.adjudication.opposition_calls, 2);
+    assert_eq!(forge.adjudication.opposition_calls, 3);
+    assert_eq!(forge.selected_candidate, 1);
+    assert!(!forge.review_routing.is_empty());
     assert_eq!(verdict.authority_effect, None);
 
     // Regression: budget exhaustion must not be masked by a Pass verdict;
@@ -303,7 +321,7 @@ fn sieve_blocks_synthetic_checker_cochain_laundering_and_counterexamples() {
 
     // 1. IdentitySyntheticChecker PASS is downgraded to DiagnosticOnly -> RightReplace
     let mut fake = FakeModelPort::new("1. Keep.");
-    fake.push_text("constructor", "opt=10\n");
+    script_forge(&mut fake, "opt=10\n");
     let mut model = ControlledModel::new(fake);
     let mut acc = BudgetAccountant::new(10, 0, 10_000);
     let synth_req = IdentitySyntheticChecker.request(
@@ -313,8 +331,7 @@ fn sieve_blocks_synthetic_checker_cochain_laundering_and_counterexamples() {
             asserted_verdict: HarnessVerdict::Pass,
         }),
     );
-    let mut seats = test_seats();
-    seats.adjudicator = None;
+    let seats = test_seats();
     let forge = run_forge::<_, _, NoReplay>(
         &handoff,
         &state,
@@ -337,7 +354,7 @@ fn sieve_blocks_synthetic_checker_cochain_laundering_and_counterexamples() {
 
     // 2. Cochain laundering antibody routes Refuse -> OpenObstruction -> RightReplace
     let mut fake2 = FakeModelPort::new("1. Keep.");
-    fake2.push_text("constructor", "try<F=ln|x-5|>\nuse<F(10)-F(0)>\nopt=0\n");
+    script_forge(&mut fake2, "try<F=ln|x-5|>\nuse<F(10)-F(0)>\nopt=0\n");
     let mut model2 = ControlledModel::new(fake2);
     let mut acc2 = BudgetAccountant::new(10, 0, 10_000);
     let demand: Demand = [("opt".into(), "0".into())].into();
@@ -432,7 +449,7 @@ fn custody_pipeline(
     let reg = AntibodyRegistry::seeded();
     let handoff = receive_slip(admitted, &state, None, &reg, "Base", 1).unwrap();
     let mut fake = FakeModelPort::new("1. Keep.");
-    fake.push_text("constructor", candidate);
+    script_forge(&mut fake, candidate);
     let mut model = ControlledModel::new(fake);
     let mut acc = BudgetAccountant::new(10, 0, 10_000);
     let req = RationalIdentityChecker.request(
@@ -444,8 +461,7 @@ fn custody_pipeline(
             statement: claim_stmt.into(),
         }),
     );
-    let mut seats = test_seats();
-    seats.adjudicator = None;
+    let seats = test_seats();
     let forge = run_forge::<_, _, NoReplay>(
         &handoff,
         &state,
@@ -529,10 +545,10 @@ fn envelope_fingerprint_binds_roster_and_stage_graph() {
     let mut entries: Vec<RosterEntry> = test_roster().entries().to_vec();
     entries[1].family = "other-family".into();
     let mut p = BTreeMap::new();
-    p.insert("constructor".into(), "nvidia:ctor-m".into());
-    p.insert("opposer".into(), "openrouter:opp-m".into());
-    p.insert("consolidator".into(), "gemini:cons-m".into());
-    p.insert("adjudicator".into(), "nvidia:woland-short".into());
+    p.insert("begemot".into(), "nvidia:ctor-m".into());
+    p.insert("koroviev".into(), "openrouter:opp-m".into());
+    p.insert("the_master".into(), "gemini:cons-m".into());
+    p.insert("woland".into(), "nvidia:woland-short".into());
     let mut presets = BTreeMap::new();
     presets.insert("default".into(), p);
     let mut env3 = base.clone();
@@ -564,7 +580,7 @@ fn state_and_seat_substitution_are_refused() {
     // T05: execution seat model not in admitted preset.
     let handoff = receive_slip(admitted, &state, None, &reg, "Base", 1).unwrap();
     let mut seats = test_seats();
-    seats.adjudicator = Some(Seat::new("adjudicator", "nvidia:not-in-roster"));
+    seats.woland = Seat::new("woland", "nvidia:not-in-roster");
     let mut model = ControlledModel::new(FakeModelPort::new("1. Keep."));
     let mut acc = BudgetAccountant::new(10, 0, 10_000);
     let err = run_forge::<_, _, NoReplay>(
