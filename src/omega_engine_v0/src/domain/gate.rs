@@ -1,16 +1,12 @@
 //! Terminal + disposition gate.
 //!
-//! Ownership during migration (temporary duplication, named): three
-//! copies of this gate currently exist — this module (authoritative for
-//! `_v0` consumers), `experiments/nvidia/omega_engine/gate/src/lib.rs`
-//! (the gate crate the Python shell was built against), and
-//! `experiments/nvidia/omega_engine/gate.py` (authoritative for the
-//! Python shell's own records, including the `diagnostic_or_inconclusive`
-//! reason string its controller consumes). This is not a single-owner
-//! move; retirement of the experiments copies is owed when the Python
-//! shell thins to an adapter over `_v0`. Until then, semantic changes
-//! here must be reconciled against the Python copies deliberately, not
-//! assumed to propagate.
+//! Ownership: this module is the gate's single owner. Two copies
+//! formerly lived under `experiments/nvidia/omega_engine/` (a Rust gate
+//! crate and `gate.py`, the latter authoritative for the retired Python
+//! shell's own records, including the `diagnostic_or_inconclusive`
+//! reason string its controller consumed); both were retired in the
+//! nvidia salvage slice, and the Python shell with them. Provenance for
+//! the retired copies is git history.
 //!
 //! AuthorityEffect: None. Inputs are host-derived only; assertion-only
 //! rejects are not an input and cannot move the result. Precedence:
@@ -193,9 +189,9 @@ mod tests {
         assert_eq!(row_hits, vec![16, 8, 4, 1, 1, 1, 1]);
     }
 
-    /// Rows copied by hand from `FIXTURES` in
-    /// `experiments/nvidia/omega_engine/gate.py` (the Python shell's
-    /// table), with its `diagnostic` column dropped. This test
+    /// Rows copied by hand from `FIXTURES` in the retired Python
+    /// gate's table (`experiments/nvidia/omega_engine/gate.py`, git
+    /// history), with its `diagnostic` column dropped. This test
     /// establishes that these copied rows produce the same terminals
     /// here; it does not load the Python fixture and does not establish
     /// program equivalence between the copies.

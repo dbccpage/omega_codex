@@ -70,7 +70,13 @@ Enforcement is prospective and mechanical, in the narrow form a check can honest
 
 | Type | Obstruction: the concrete failure of existing structure that required it |
 |---|---|
-| — | No post-adoption structure has been admitted yet. The test that guards this ledger is itself a test, not a type, and adds no structure. |
+| — | No post-adoption structure had been admitted before the nvidia salvage slice below. The test that guards this ledger is itself a test, not a type, and adds no structure. |
+| `ArmKind` | Obstruction: the Python ablation (Stage 9) distinguished monolithic vs split arms only by stringly `kind` fields compared at runtime; no typed arm kind existed in `_v0`, so a misspelled or swapped treatment could not be refused at construction. |
+| `ArmConfig` | Obstruction: `_v0` had no declared-arm structure at all — nothing bound an ablation arm's seeds, models, crucible/checker identity, budgets, origin, and problem/state/checker/prompt digests into one immutable declaration a run record could be checked against, so declared-vs-executed divergence was unrepresentable. |
+| `AblationRefusal` | Obstruction: the pairing and counting failures (seed-set mismatch, receipt reuse, duplicate run id, claimed-vs-replayed terminal mismatch) had no typed refusal type in `_v0`; without it the ablation discipline could only fail by panic or silent miscount. |
+| `RunRecord` | Obstruction: no structure carried a replayed run's arm + seed + run id + receipt digest + terminal + replay level + synthetic-checker flag as one record, so counting rules (unique run id, no receipt reuse, CheckerReexecuted-only mathematical terminals) had nothing to operate on. |
+| `ArmTally` | Obstruction: no per-arm tally separated counted terminals from unverified ones (synthetic-checker runs, below-reexecution mathematical terminals) and incompletes; a single counts map would fold synthetic VERIFIED into verified counts, the exact failure the Python stage existed to prevent. |
+| `AblationTable` | Obstruction: no table type carried both arms' tallies together with execution origin, never-promoted research status, the synthetic-origin empirical-claim fence, and AuthorityEffect None as one auditable result. |
 
 ## Measurement
 

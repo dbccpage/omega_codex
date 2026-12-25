@@ -1,9 +1,7 @@
 //! Stage dependency graph with strict host/model boundary enforcement.
 //!
-//! Ported from `experiments/nvidia/omega_engine/stage_graph.py`; the
-//! Python module remains the owner for the Python shell during
-//! migration, this module for `_v0` consumers. Retirement of the
-//! duplicate is owed when the shell thins; no single-owner claim is made.
+//! Ported from `experiments/nvidia/omega_engine/stage_graph.py`;
+//! the Python original was retired in the nvidia salvage slice; this module is the single owner.
 //! Host stages are code: assigning a seat or model to a host stage is a typed
 //! refusal (`MODEL_ON_HOST_STAGE`). Execution enforces topological order.
 

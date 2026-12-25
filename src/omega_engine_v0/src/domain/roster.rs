@@ -1,9 +1,7 @@
 //! Model roster, seat presets, and routing policy.
 //!
-//! Ported from `experiments/nvidia/omega_engine/roster.py`; the Python
-//! module remains the owner for the Python shell during migration, this
-//! module for `_v0` consumers. Retirement of the duplicate is owed when
-//! the shell thins; no single-owner claim is made.
+//! Ported from `experiments/nvidia/omega_engine/roster.py`;
+//! the Python original was retired in the nvidia salvage slice; this module is the single owner.
 //! Enforces: family separation (`begemot.family != the_master.family`),
 //! `short_seats_only` blocked on long seats, `unavailable` refused, ambiguous bare
 //! IDs refused, and paid models refused pre-invocation without `allow_paid`.
