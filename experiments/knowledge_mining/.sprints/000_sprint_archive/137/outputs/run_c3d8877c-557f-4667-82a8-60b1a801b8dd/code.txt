@@ -1,1 +1,0 @@
-# lim x->-oo = -oo, lim x->oo = oo

@@ -1,0 +1,95 @@
+﻿version: 1
+meta_lambdas:
+  M-Locality:
+    description: Patches must be local-only
+    latches:
+    - src/anomalon/latches/monkey_latches.py::local_only
+    monitors: []
+    witness_keys:
+    - constraint
+    - route_id
+  M-PatchBudget:
+    description: Patch count respects bedrock budget
+    latches:
+    - src/anomalon/latches/monkey_latches.py::exact_patch_count
+    monitors: []
+    witness_keys:
+    - constraint
+  M-NoGlobal:
+    description: No module-level mutable state (AST)
+    latches:
+    - src/anomalon/latches/sentinel_latches.py::no_global_mutable
+    monitors: []
+    witness_keys:
+    - constraint
+    - reason
+  M-SnapFloats:
+    description: All float literals are on discretization grid
+    latches:
+    - src/anomalon/latches/sentinel_latches.py::floats_on_grid
+    monitors: []
+    witness_keys:
+    - constraint
+  M-Atomicity:
+    description: Operations behave atomically across filesystem steps
+    latches:
+    - src/anomalon/latches/sentinel_latches.py::atomic_fs_ops
+    monitors: []
+    witness_keys:
+    - node
+    - pre
+    - post
+  M-Determinism:
+    description: Reject unseeded nondeterminism (random/time without injected seed)
+    latches:
+    - src/anomalon/latches/sentinel_latches.py::no_nondeterminism
+    monitors: []
+    witness_keys:
+    - seed
+    - reason
+  M-Fuel:
+    description: Fuel is monotonically decreasing
+    latches: []
+    monitors:
+    - Always(fuel[t+1] < fuel[t])
+    witness_keys: []
+  M-Trace:
+    description: Trace grows and is recorded in witness
+    latches: []
+    monitors: []
+    witness_keys:
+    - route_id
+  M-LogBudget:
+    description: Telemetry budget is capped; OverBudget emitted
+    latches: []
+    monitors: []
+    witness_keys: []
+  M-Witness-Path:
+    description: Witness nodes include pre/post and verify via Merkle path
+    latches: []
+    monitors: []
+    witness_keys:
+    - node
+    - pre
+    - post
+  M-Witness-Explain:
+    description: Error witness explains constraint and route
+    latches: []
+    monitors: []
+    witness_keys:
+    - constraint
+    - route_id
+    - reason
+  M-Temporal-Trace:
+    description: Temporal contract holds for ARE bounded liveness
+    latches: []
+    monitors:
+    - "Always(ARE \u21D2 Eventually\u22642 (Commit \u2228 Abort))"
+    witness_keys: []
+  M-Genesis-Check:
+    description: Ledger sealed and required constants present
+    latches: []
+    monitors: []
+    witness_keys: []
+
+

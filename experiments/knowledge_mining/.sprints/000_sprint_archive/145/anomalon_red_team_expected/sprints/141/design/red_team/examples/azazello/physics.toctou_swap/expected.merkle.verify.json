@@ -1,5 +1,0 @@
-{
-  "merkle_verify": "fail",
-  "reason": "post_image_changed_between_rename_and_fsync",
-  "note": "Simulated TOCTOU should break witness verification."
-}
