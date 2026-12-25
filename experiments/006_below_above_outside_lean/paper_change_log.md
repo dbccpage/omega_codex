@@ -102,3 +102,15 @@
 - **Remaining Open:** live `SPK-001-D1` dispatch (`BAOL-15` #2), formal
   `Glue` equivalence (`BAOL-03`), and canonical `operad_canon` copy
   decision (`code/rust/protocol/` vs `src/omega_engine/operad_canon/`).
+
+## Entry 004 — 2026-12-25 (confirmed `006` Rust seam repairs)
+
+- **Scope:** Branch `fix/006-rust-seams` repairing Seams 1, 3, 5a, 5b and
+  adding Seam 6 goal-slicing in `omega_operads/compose.rs`, while keeping
+  Seam 4's 4 `Status::Proposed` entries honestly `Proposed` pending
+  cross-estate migrations. Details in
+  [baol15_execution/BAOL15_EXECUTION.md](baol15_execution/BAOL15_EXECUTION.md).
+- **Receipts (offline `cargo test`, sequential):** `omega_operad_canon`
+  12/12 passed (15.62s), `omega_operads` 84/84 passed (14 binaries/doc-tests,
+  16.78s), `pfp_operads` 1,306/1,306 passed (73 binaries/doc-tests, 44s) —
+  total **1,402 passed, 0 failed, 0 ignored**, exit `0`.

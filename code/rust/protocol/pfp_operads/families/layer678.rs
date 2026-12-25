@@ -5,22 +5,14 @@
 //! Contract: urn:pfp-operads:families-layer678:v1
 
 use std::collections::{BTreeMap, BTreeSet};
-use std::str::FromStr;
-
-use num_bigint::BigInt;
-use num_traits::{Signed, Zero};
-use serde_json::Value as Json;
 
 use crate::datum::Datum;
 use crate::exact::{rational, rationals, Rational};
 
-use super::{CERTIFIED, REFUSED, TYPED_REFUSAL};
-
-/// SHA-256 over LF-normalized source of `duality.rs`.
-pub const GRADE_CYCLE_DUALITY_PIN: &str =
-    "1826acc6396ecf8afe6ece7bedd0e65db8d52abb95911b8970f409c70ba83a52";
-
-type WeightedEdge = (BigInt, BigInt, Rational);
+/// SHA-256 over LF-normalized source of `duality.rs` (delegates to [`super::duality::pin`]).
+pub fn grade_cycle_duality_pin() -> String {
+    super::duality::pin()
+}
 
 pub fn as_map(d: &Datum) -> Option<&BTreeMap<String, Datum>> {
     match d {
@@ -29,133 +21,14 @@ pub fn as_map(d: &Datum) -> Option<&BTreeMap<String, Datum>> {
     }
 }
 
-fn json_int(v: &Json) -> Option<BigInt> {
-    match v {
-        Json::Number(n) => {
-            let s = n.to_string();
-            if s.contains('.') || s.contains('e') || s.contains('E') {
-                None
-            } else {
-                BigInt::from_str(&s).ok()
-            }
-        }
-        _ => None,
-    }
-}
-
-fn json_as_rational(v: &Json) -> Option<Rational> {
-    if let Some(i) = json_int(v) {
-        return Some(Rational::from_integer(i));
-    }
-    match v {
-        Json::String(s) => rational(&Datum::Text(s.clone())),
-        _ => None,
-    }
-}
-
 pub fn datum_as_rational(v: &Datum, name: &str) -> Result<Rational, String> {
     rational(v).ok_or_else(|| format!("{name} must be an exact rational"))
 }
 
-/// Weighted-digraph Farkas duality grader (`WF18` and `WF35`).
+/// Weighted-digraph Farkas duality grader (`WF18` and `WF35`), delegating to `super::duality`.
 pub fn grade_cycle_duality(item: &Datum, raw: &str) -> Result<&'static str, String> {
-    let n_big = item
-        .get("n")
-        .and_then(Datum::as_int)
-        .ok_or_else(|| "n must be an exact int".to_owned())?;
-    let raw_edges = item
-        .get("edges")
-        .and_then(Datum::as_list)
-        .ok_or_else(|| "edges must be a list".to_owned())?;
-    let mut edges: Vec<WeightedEdge> = Vec::with_capacity(raw_edges.len());
-    let mut lightest: BTreeMap<(BigInt, BigInt), Rational> = BTreeMap::new();
-    for e in raw_edges {
-        let [u_d, v_d, w_d] = e
-            .as_list()
-            .ok_or_else(|| "edge must be [u, v, w]".to_owned())?
-        else {
-            return Err("edge must be [u, v, w]".to_owned());
-        };
-        let u = u_d
-            .as_int()
-            .cloned()
-            .ok_or_else(|| "u must be an exact int".to_owned())?;
-        let v = v_d
-            .as_int()
-            .cloned()
-            .ok_or_else(|| "v must be an exact int".to_owned())?;
-        let w = datum_as_rational(w_d, "w")?;
-        let key = (u.clone(), v.clone());
-        match lightest.get(&key) {
-            Some(cur) if cur <= &w => {}
-            _ => {
-                lightest.insert(key, w.clone());
-            }
-        }
-        edges.push((u, v, w));
-    }
-
-    let Ok(obj) = serde_json::from_str::<Json>(raw) else {
-        return Ok(REFUSED);
-    };
-    let Some(map) = obj.as_object() else {
-        return Ok(REFUSED);
-    };
-
-    if let Some(Json::Array(pot_arr)) = map.get("potential") {
-        if BigInt::from(pot_arr.len()) == *n_big {
-            let Some(phi): Option<Vec<Rational>> = pot_arr.iter().map(json_as_rational).collect()
-            else {
-                return Ok(REFUSED);
-            };
-            let zero = BigInt::zero();
-            let mut in_bounds = true;
-            let mut feasible = true;
-            for (u, v, c) in &edges {
-                if u < &zero || u >= n_big || v < &zero || v >= n_big {
-                    in_bounds = false;
-                    break;
-                }
-                let Ok(ui) = usize::try_from(u) else {
-                    in_bounds = false;
-                    break;
-                };
-                let Ok(vi) = usize::try_from(v) else {
-                    in_bounds = false;
-                    break;
-                };
-                if &phi[vi] - &phi[ui] > *c {
-                    feasible = false;
-                }
-            }
-            if !in_bounds {
-                return Ok(REFUSED);
-            }
-            return Ok(if feasible { CERTIFIED } else { REFUSED });
-        }
-    }
-
-    if let Some(Json::Array(cyc_arr)) = map.get("negative_cycle") {
-        if cyc_arr.len() >= 2 {
-            if let Some(cyc) = cyc_arr.iter().map(json_int).collect::<Option<Vec<_>>>() {
-                let mut total = Rational::zero();
-                let mut all_present = true;
-                for idx in 0..cyc.len() {
-                    let next = (idx + 1) % cyc.len();
-                    if let Some(w) = lightest.get(&(cyc[idx].clone(), cyc[next].clone())) {
-                        total += w;
-                    } else {
-                        all_present = false;
-                        break;
-                    }
-                }
-                if all_present && total.is_negative() {
-                    return Ok(TYPED_REFUSAL);
-                }
-            }
-        }
-    }
-    Ok(REFUSED)
+    let parsed = super::duality::Item::read(item)?;
+    Ok(super::duality::grade(&parsed, raw).name())
 }
 
 /// Finite Kripke modal satisfaction `M, world |= formula` (`WF15`).
