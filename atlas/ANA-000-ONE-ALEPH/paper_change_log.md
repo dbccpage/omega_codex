@@ -4,6 +4,48 @@
 
 The historical change streams are grouped by component; their original dates and sources are preserved.
 
+2026-12-25 — Research nuggets RN-001–RN-010 integrated into ANA-000
+(base main `60b87d577abdc9937ac31da1b70d9c9ff7d839a3`; PR #1638, the
+AlephIR rename, was still open at integration time — this entry and the
+paper/ledger Part XI sections are new separate sections touching
+disjoint text, and the intended merge order is #1638 first):
+
+Integrated `paper.md` closing section "Research nuggets RN-001–RN-010:
+integration and disposition (2026-12-25)", `paper_claim_ledger.md`
+Part XI claim rows, and one new Lean file
+`fm/lean/AlephIR/KernelCongruence.lean` (namespace
+`AlephIR.KernelCongruence`; 37 declarations: 23 theorems, 14
+definitions/structures; added as a root of the `AlephIR` library in
+`fm/lean/lakefile.toml`). All ten RN rows were removed from
+`experiments/research_nuggets.md`; RN-011–RN-030 and that file's
+witness sections are unchanged. No status label from the nuggets table
+was carried over without an owner or a proof.
+
+Disposition ledger (verdict → owner / new claim → evidence):
+
+| RN | Verdict | Owner / claim | Evidence |
+| --- | --- | --- | --- |
+| RN-001 | OWNED | `ALEPH-C03`; `Aleph.Obstruction.O`, `fm/lean/Aleph/0.0.0.0.3.Obstruction.lean` | The nugget is the owner's definition verbatim (single demand function). Nothing added. |
+| RN-002 | INTEGRATED-AS-DISTINCTION | `RN-002` | Paper Part XI §RN-002; boundary witness `agree_not_injective`. No wiring formalism claimed. |
+| RN-003 | OWNED in corrected form (label downgraded) | `bytes_underdetermine_occurrence`; obligation `OWE-05` | The unrestricted sentence is a distinction; the formalized receipt is the named theorem's scope, and inscription-alone determination is recorded *not established* under OWE-05. |
+| RN-004 | CORRECTED-AND-INTEGRATED | `RN-004a`, `RN-004b`, `RN-004c` | `ThetaFam`, `thetaFam_equivalence`, `thetaFam_antitone`, `thetaFam_context_antitone`, `thetaFam_preserves`, `CtxOf`, `thetaFam_congr`, `thetaFam_largest` (axiom-free); refutation of the unspecified/all-functions reading: `thetaFam_univ_collapse` (axiom-free). Single-observation coarsest quotient remains owned by `AIR-C02` / `DA-01`, cross-referenced. |
+| RN-005 | INTEGRATED-AS-PROVED (elementary) | `RN-005` | `thetaFam_union` (axiom-free), common-codomain form; refinement corollary `thetaFam_antitone`. |
+| RN-006 | INTEGRATED-AS-PROVED (finite witness) | `RN-006` | `repF_repG_same_kernel`, `repF_attains_one`, `repG_never_one`, `repF_repG_range_ne`, `repG_additive`, `repF_not_additive` (⊆ `{propext}`). |
+| RN-007 | INTEGRATED-AS-DISTINCTION | `RN-007` | Paper Part XI §RN-007. No complexity claim made. |
+| RN-008 | INTEGRATED-AS-PROVED (verified finite witness built here; claimed witness not located in the estate) | `RN-008` | `agree_not_injective`, `agree_attains`, `composable_injective`, `composable_pair_injective`, `composable_no_unit` (⊆ `{propext, Quot.sound}`). Joint minimum 2 classes vs composable 4 distinguished joint inputs on `Bool × Bool`. |
+| RN-009 | INTEGRATED-AS-DISTINCTION | `RN-009` | Paper Part XI §RN-009; finite mechanism is the RN-008 witness. |
+| RN-010 | REFUTED-DELETED as stated; corrected conditional integrated | `RN-010`, `RN-010-C` | Countermodel `no_complete_lift_in_countermodel`, `unit_not_bij_bool` (axiom-free); corrected conditional `bij_of_common_target` (axiom-free). "Isomorphic" was undefined in the nugget; read as explicit bijection (`Bij`). |
+
+Verification on the exact integrating tree: standalone
+`lean -DwarningAsError=true fm/lean/AlephIR/KernelCongruence.lean`
+exit 0 under Lean 4.35.0 (`eb6cafb7290e8bd5f2937522d8d804f58f02bafc`);
+`lake build AlephIR` success (8 jobs) with the new root;
+`#print axioms` audit covers all 37 declarations of the new file
+exactly once — footprints empty or ⊆ `{propext, Quot.sound}`, no
+`sorryAx`, no `Classical.choice`; the file has no imports, no
+`sorry`/`admit`/`axiom`, and no Mathlib dependency. No claim status
+outside Part XI was changed; `AuthorityEffect: None`.
+
 2026-12-19: Integrated `papers/{pregen,sn,mssn,gen}.md`, `papers/{pregen,sn,mssn,gen}_claim_ledger.md`, and `papers/{pregen,sn,mssn,gen}_change_log.md` as Parts VI–IX of `paper.md`, `paper_claim_ledger.md`, and `paper_change_log.md`, shifting imported headings by +2 levels (outside code fences), repointing verified post-consolidation links to `lean4/One/`, `code/`, `docs/`, and in-document Part anchors, and downgrading retired/absent historical paths to plain-text provenance notes and retired `papers/` per author instruction after integration. No claim status promoted; `AuthorityEffect: None`.
 
 2026-12-16: Consolidated the three manuscripts, ledgers and change logs, and added the explicit partial-rewrite observation boundary.

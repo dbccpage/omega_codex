@@ -3137,3 +3137,300 @@ above on compiled evidence. Any claim-status promotion, DAG change, or
 authority: none. The narrowest defensible claim: inside Lean there is
 an antichain of priced, owned, compiled models and no floor beneath
 the host, which is exactly the gap Aleph IR is built to occupy.
+
+---
+
+## Research nuggets RN-001–RN-010: integration and disposition (2026-12-25)
+
+**AuthorityEffect: None.** Source: `experiments/research_nuggets.md`
+rows RN-001–RN-010, each labelled there with a status ("Established",
+"Proved", "Formalized", "Verified finite witness", "Established
+mathematics", "Established distinction", "Established principle",
+"Established factorization"). Every label was treated as unearned until
+an owner was located in the estate or the statement was proved here.
+All ten rows are removed from `research_nuggets.md` by this integration;
+rows RN-011–RN-030 and the witness sections below them are untouched.
+The full disposition ledger is in `paper_change_log.md` (entry
+2026-12-25, research nuggets) and in Part XI of
+`paper_claim_ledger.md`. New Lean lives in exactly one place:
+`fm/lean/AlephIR/KernelCongruence.lean` (namespace
+`AlephIR.KernelCongruence`, 37 declarations: 23 theorems and 14
+definitions/structures; registered as a root of the `AlephIR` library in
+`fm/lean/lakefile.toml`). Verification, on the exact final tree of the
+integrating branch: standalone
+`lean -DwarningAsError=true` exit 0 under Lean 4.35.0
+(`eb6cafb7290e8bd5f2937522d8d804f58f02bafc`), `lake build AlephIR`
+success (8 jobs), and a `#print axioms` audit covering all 37
+declarations exactly once — every footprint is empty or a subset of
+`{propext, Quot.sound}`; no `sorryAx`, no `Classical.choice`, no
+`sorry`/`admit`/`axiom` in the file, no Mathlib import (the file has no
+imports at all).
+
+### RN-001 — projection obstruction: OWNED, no new claim
+
+$O_{\pi,d}(a,b) \iff \pi(a)=\pi(b) \land d(a)\ne d(b)$ is, verbatim, the
+estate's canonical definition: `Aleph.Obstruction.O` in
+`fm/lean/Aleph/0.0.0.0.3.Obstruction.lean`
+(`O pi need a b := pi a = pi b ∧ need a ≠ need b`, with `pi` a report and
+`need` a single demand function — the nugget's $d$ is that one demand,
+not a demand family), recorded as claim `ALEPH-C03` in
+`paper_claim_ledger.md`, with `O_blocks_factors` beside it. The nugget's
+gloss ("a distinction required by a demand but erased by a report") is
+the same reading. No duplicate paper entry or Lean declaration was
+added. Status "Established" is earned by the owner, not by the nugget.
+
+### RN-002 — wiring identity vs observational indistinguishability: DISTINCTION
+
+Two different relations, kept apart:
+
+* *wiring identity* is identity of the presented wiring — the syntactic
+  object, its graph of connections as presented;
+* *observational indistinguishability* is a kernel relation: agreement
+  under a stated demand family and context class (RN-004's $\Theta_D$;
+  for a single observation and word contexts, the future-profile
+  relation of claims AIR-C02 / DA-01).
+
+Neither replaces the other. Identity of wiring implies observational
+agreement under every demand, but observational agreement does not
+imply identity: in the RN-008 witness below, the pairs
+$(true,true)$ and $(false,false)$ are observationally indistinguishable
+under the agreement demand and are different pairs
+(`AlephIR.KernelCongruence.agree_not_injective`). Conversely a relation
+defined by observations carries no information about which wiring
+presented the carrier. **holds_on:** any presented system where both a
+wiring presentation and a demand family are supplied. **Boundary
+check:** the RN-008 pair above — one direction fails, concretely.
+**Does not establish:** any theorem about a particular wiring calculus;
+no wiring formalism is defined or fixed here, and none is claimed to be
+owned. Integrated as a bounded distinction, with no theorem language.
+
+### RN-003 — inscription underdetermination: OWNED in corrected form; the label "Formalized" is downgraded
+
+The estate's owned position is narrower than the nugget's sentence.
+`bytes_underdetermine_occurrence` (compiled, no axioms; discussed in
+Part I §1.5 above) shows the received bytes spell the inscription and
+`receive markBytes = some .mark`, while no classifier of that spelling
+decides `Ends`, no irreflexive relation on `Unit` holds of a pair, and
+no `PtdRel` with carrier `Unit` satisfies `beginningBill`; and
+obligation `OWE-05` (`inscription_underdetermines_floor`) records
+"inscription alone determines an occurrence structure" as **not
+established**, with a licensed, distinction-preserving interpretation
+still open. So: what is formalized is a specific underdetermination
+receipt for the `<>` inscription and the refusal to promote spelling to
+semantics. The nugget's unrestricted sentence — an inscription does not
+independently determine its interpretation, carrier, or relational
+structure — is a modelling distinction consistent with that receipt,
+not a theorem about all inscriptions, and it is integrated only at
+that strength, pointing at the owners above. No new entry duplicates
+them.
+
+### RN-004 — $\Theta_D$: CORRECTED AND INTEGRATED (three atoms)
+
+As stated, the nugget stacks three claims on one definition and leaves
+the context class unspecified. Unstacked:
+
+**RN-004a (definition and elementary theory — proved).** Fix a carrier
+$\alpha$, an indexed demand family $d : \forall i, \alpha \to \beta_i$,
+and a *fixed* context class $\mathcal{C}$ (a predicate on
+$\alpha \to \alpha$). Define
+$\Theta_D \;=\; \bigcap_{i,\,C \in \mathcal{C}} \ker(d_i \circ C)$,
+i.e. $a \sim b$ iff every demand after every admitted context agrees on
+$a$ and $b$ (`AlephIR.KernelCongruence.ThetaFam`). Then $\Theta_D$ is an
+equivalence relation (`thetaFam_equivalence`, no axioms), it refines
+under demand enlargement (`thetaFam_antitone`) and under context
+enlargement (`thetaFam_context_antitone`), and with the identity
+context admitted it preserves each demand (`thetaFam_preserves`).
+
+**RN-004b (largest demand-preserving congruence — proved, under stated
+terms).** Call a context a *word context* of an operation set $G$ if it
+is built from the identity by pre-composition with operations of $G$
+(`CtxOf`). If every context of $\mathcal{C}$ composed with an admitted
+operation is again in $\mathcal{C}$, then $\Theta_D$ is a $G$-congruence
+(`thetaFam_congr`). And if every context of $\mathcal{C}$ is a word
+context of $G$, then every $G$-congruence $R$ preserving all demands
+refines $\Theta_D$ (`thetaFam_largest`, by induction on the word).
+Hence, for $\mathcal{C}$ = the word contexts of $G$, $\Theta_D$ *is*
+the largest $G$-congruence preserving $D$, and the quotient
+$\alpha/\Theta_D$ is the coarsest compositional representation that
+preserves $D$ — "coarsest" in the exact sense that every other adequate
+compositional representation (a $G$-congruence quotient preserving $D$)
+refines it. This is the kernel-intersection presentation, for a demand
+family, of the coarsest-stable-quotient substance already owned for a
+single observation by claim AIR-C02 (paper proof; formalized by
+reference in `fm/lean/Aleph/0.2.3.1.2.ObservationalAdequacy.lean` and
+ANA-051 `PFP016FutureFaithfulness.lean`) and by DA-01
+(`One.Future.mergeable_greatest`, `futureReport_greatest_five`);
+`AlephIR.MarkedPartition.universal_coarsest` is the marked-partition
+instance. Those owners are cross-referenced, not copied.
+
+**RN-004c (the literal reading — refuted).** If $\mathcal{C}$ is
+literally *all* functions $\alpha \to \alpha$ and some demand separates
+two points $x \ne y$ (say $d_i(x) \ne d_i(y)$), then $\Theta_D$ is
+equality: for $a \ne b$ the context sending $a \mapsto x$, $b \mapsto y$
+separates $a$ from $b$ (`thetaFam_univ_collapse`, no axioms, using
+`DecidableEq α` to build that context). Under that reading the
+"coarsest adequate compositional representation" is the carrier itself
+and the claim has no content. So the nugget's "Established mathematics"
+is earned only with the context class fixed to compositional (word)
+contexts, as in RN-004b; the unspecified-contexts version is ill-posed,
+and the all-functions version is trivial. **Does not establish:**
+anything about infinite carriers beyond the stated induction, about
+partial operations (contexts here are total functions), or about the
+cost of computing $\Theta_D$ (see RN-007).
+
+### RN-005 — union law: INTEGRATED AS PROVED (elementary)
+
+For fixed contexts and two demand families over a common codomain,
+$\Theta_{D_1 \cup D_2} = \Theta_{D_1} \cap \Theta_{D_2}$
+(`thetaFam_union`, no axioms): intersection over a disjoint union of
+index sets is the intersection of the two intersections. This is a
+pure set-theoretic identity — correct, and elementary, not deep; the
+nugget's "Proved" is earned at exactly that weight. The corollary
+"additional demands can only refine the semantic quotient" is
+`thetaFam_antitone`. **Scope:** the Lean statement is for families over
+a common codomain; for families with different codomains, $\Theta$ is
+formed per demand and intersected as relations, and the same identity
+applied to those relations is the prose form of the law. **Does not
+establish:** any corresponding law when the context class changes with
+the demands — the fixed-contexts hypothesis is load-bearing (enlarging
+contexts shrinks $\Theta$ independently, by
+`thetaFam_context_antitone`).
+
+### RN-006 — kernel equivalence does not preserve structure: INTEGRATED AS PROVED (finite witness)
+
+Witness on the finite carrier $\mathrm{Bool} \times \mathrm{Bool}$ into
+$\mathrm{Fin}\,4$ (`AlephIR.KernelCongruence.repF`, `repG`): `repF`
+records the first coordinate as $0/1$, `repG` as $0/2$. Then
+
+* same kernel: $\forall a\,b,\ \mathrm{repF}\,a = \mathrm{repF}\,b \iff
+  \mathrm{repG}\,a = \mathrm{repG}\,b$ (`repF_repG_same_kernel`) — equal
+  factorization behaviour;
+* different images: $1$ is a value of `repF` and not of `repG`
+  (`repF_attains_one`, `repG_never_one`, `repF_repG_range_ne`);
+* different additive behaviour, for componentwise xor on
+  $\mathrm{Bool}\times\mathrm{Bool}$ and addition on $\mathrm{Fin}\,4$:
+  `repG` is additive (`repG_additive`), `repF` is not — at
+  $a = b = (true,false)$, `repF` of the sum is $0$ while
+  $\mathrm{repF}\,a + \mathrm{repF}\,b = 2$ (`repF_not_additive`).
+
+So kernel equivalence of two reports implies neither equality of their
+images nor preservation of a stated additive structure. **holds_on:**
+the named finite carrier, codomain, and additions. **Does not
+establish:** a general classification of which properties kernel
+equivalence preserves; factorization *through the quotient by the
+kernel* is of course preserved — that is what a kernel is — and is not
+contradicted here.
+
+### RN-007 — semantic vs computational minimality: DISTINCTION
+
+A canonical semantic normal form (for instance the quotient by
+$\Theta_D$, or the coarsest stable quotient of AIR-C02) is canonical
+and semantically minimal *as a representation*: no coarser adequate
+representation exists. Nothing in that statement bounds the cost of
+computing the form, deciding the relation, or storing it; AIR-C02's
+finite splitting bound counts strict block increases, not time or
+space. Semantic minimality and computational minimality are therefore
+separate obligations, and a claim of one is not evidence for the other.
+**holds_on:** representations whose semantic minimality is stated as a
+universal property over adequate representations. **Does not
+establish:** that any particular normal form in the estate is
+computationally expensive, or cheap; no complexity claim is made or
+owned here.
+
+### RN-008 — joint vs independently composable representation: INTEGRATED AS PROVED (verified finite witness)
+
+The claimed verified finite witness was not located in the estate
+(RN-028 of the same source file is a different, larger witness, for the
+quaternion comparison, and is not this nugget's evidence), so the
+witness is built here, on the carrier $\mathrm{Bool} \times
+\mathrm{Bool}$ with the joint demand "the two components agree",
+$C(a,b) = (a == b)$ (`AlephIR.KernelCongruence.agree`):
+
+* Joint: the representation $C$ itself is adequate for the joint demand
+  (decoder = identity), attains both values
+  (`agree_attains`), and is not injective — $(true,true)$ and
+  $(false,false)$ share a code (`agree_not_injective`). The minimal
+  joint code on this carrier therefore has exactly 2 classes.
+* Composable: if a per-component code $e$ and a decoder recover $C$
+  from the two codes alone, for every partner, then $e$ is injective
+  (`composable_injective`): were $e\,a = e\,b$ with $a \ne b$, the
+  pairs $(a,a)$ and $(b,a)$ would share a code pair but have different
+  demands. Hence the code-pair map is injective on all four joint
+  inputs (`composable_pair_injective`), and no code into `Unit` works
+  (`composable_no_unit`). The minimal independently composable code
+  therefore distinguishes 4 joint inputs.
+
+$2 \ne 4$: minimal joint representation need not equal minimal
+independently composable representation, on this named finite carrier,
+with both quantities computed. **Does not establish:** the
+corresponding separation on other carriers or demand families, or any
+asymptotic gap; the quaternion-scale version is RN-028's, with its own
+evidence, and is not restated here.
+
+### RN-009 — compression of a completed computation vs evolving components: DISTINCTION (principle)
+
+An optimal compression of a completed computation is optimal relative
+to the demands on the completed object. Independently evolving
+components face future demands on the components separately — the
+situation of RN-008, where the jointly optimal code is exactly the one
+that fails independent composability. So joint optimality of a finished
+whole does not establish adequacy for its independently evolving
+parts. Integrated as a bounded principle whose finite mechanism is the
+RN-008 witness. **Does not establish:** any claim about Woland's
+runtime, any particular compression algorithm, or a separation for
+completed computations whose components have no independent future
+demands — with no such demands, the principle is vacuous, not false.
+
+### RN-010 — reconstructive lift: REFUTED AS STATED; corrected conditional integrated
+
+The nugget asserts an iff: a reconstructive lift exists iff identical
+retained receipts and evidence determine isomorphic required
+refinements. Both the terms and the implication fail as stated.
+
+* "Isomorphic" is given no category or structure in the nugget. The
+  formalization here reads it in the weakest reasonable way: related by
+  an explicit bijection (`AlephIR.KernelCongruence.Bij`, two functions
+  inverse to each other — no library structure is imported). The
+  refutation below holds a fortiori for any stronger notion of
+  isomorphism that implies a bijection of carriers.
+* The forward direction is false. Countermodel
+  (`no_complete_lift_in_countermodel`, no axioms): required refinements
+  indexed by $\mathrm{Bool}$, with carriers $\mathrm{Bool}$ (index
+  $false$) and $\mathrm{Unit}$ (index $true$), and one constant receipt
+  (`counterReceipt`). The receipts are identical — there is only one
+  receipt value — yet the two refinements admit no bijection
+  (`unit_not_bij_bool`: a bijection $\mathrm{Unit} \simeq \mathrm{Bool}$
+  would force $true = false$ through the right-inverse law). A lift in
+  the mere sense — a chosen type per receipt — exists trivially in
+  this scenario (choose either carrier for the single receipt); what
+  does not exist is a *complete* lift, one whose value at each receipt
+  is in bijection with every refinement carrying that receipt. Mere
+  existence of a lift therefore does not imply receipt-determination.
+* The reverse direction, read constructively, also has a gap: from
+  "receipts determine refinements up to bijection", producing a lift
+  requires choosing one representative per receipt — a choice
+  principle, not a construction — which the nugget does not price.
+
+**RN-010-C (corrected conditional — proved).** If two required
+refinements are both in bijection with one common target — in
+particular with the value of a receipt-complete lift at their common
+receipt — then they are in bijection with each other
+(`bij_of_common_target`, transitivity of bijection). This is the only
+form of the nugget that is proved, and it is elementary by design: its
+content is that receipt-completeness is an extra hypothesis that must
+be stated and discharged, which the countermodel shows can fail — not
+a consequence of a lift merely existing. **Does not establish:** any
+reconstruction theorem for Aleph IR's actual receipt formats; whether
+the estate's concrete lifts are receipt-complete is an open,
+per-format question, and no such claim is made here.
+
+### What this integration does not establish
+
+That any nugget's original status label was earned as written — RN-003,
+RN-004 and RN-010 were each integrated only in corrected or downgraded
+form, for the reasons recorded atom by atom above. That the new Lean
+file is imported by any consumer: it is a root of the `AlephIR`
+library and is built by `lake build AlephIR`, and no downstream module
+imports it yet. That PR #1638's ANA-000 paper/ledger edits (the
+AlephIR-rename section) are merged: this section is separate from that
+one, and the two touch disjoint text.
