@@ -836,6 +836,14 @@ roots = [
   "WitnessedDifference.SimulationCycleCollapse",
   "WitnessedDifference.PresentationIdentity",
   "WitnessedDifference.WitnessedIdentityGroupoid",
+  "WitnessedDifference.FiniteStateEffectReadout",
+  "WitnessedDifference.FiniteProcessComposition",
+  "WitnessedDifference.DistinctImageCompletion",
+  "WitnessedDifference.QuantumImports",
+  "WitnessedDifference.CARResponseWitness",
+  "WitnessedDifference.TrotterCharPoly",
+  "WitnessedDifference.WdpSyntax",
+  "WitnessedDifference.WdpParser",
 ]
 
 [[lean_lib]]
@@ -1007,9 +1015,7 @@ srcDir = "."
 roots = [
   "AlephIR.DemandCheck",
   "AlephIR.ExportIR",
-  "AlephIR.FiniteLiftObstruction",
   "AlephIR.KernelCongruence",
-  "AlephIR.MarkedPartition",
   "AlephIR.ReconstructIR",
 ]
 

@@ -1,5 +1,7 @@
 # ANA-666 consolidation ledger
 
+> **2026-12-25 update:** The foundational consolidation across `atlas/ANA-000-ONE-ALEPH`, `experiments/006_below_above_outside_lean`, `atlas/ANA-004-WDP`, and `fm/lean/` is recorded in [MIGRATION_LEDGER.md](MIGRATION_LEDGER.md), [FOUNDATIONAL_DAG.md](FOUNDATIONAL_DAG.md), [OPERADS_AND_ANTIBODIES.md](OPERADS_AND_ANTIBODIES.md), and `paper_claim_ledger.md` Part XII (verified on `leanprover/lean4:v4.35.0`). Historical pre-consolidation counts below remain pinned to their original base `cde7b1a7`.
+
 AuthorityEffect: None. Base: main `cde7b1a7a2d2a323ce7885288ad163cc3b827cd7`.
 Relationship and verification status are separate columns throughout: a
 MERGED relationship with verification `name-level` is a lead, not a proof.

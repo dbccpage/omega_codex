@@ -10,6 +10,10 @@ import One.«3.1.NormalFormCountermodels»
 import One.«3.2.RegressionControls»
 import One.«3.3.IrLedgerCore»
 import One.«3.4.IrLedgerCounterexamples»
+import One.«000_FoundationalEquivalences»
+import One.«010_TwoRulesObstructionAlgebra»
+import One.«020_LiftForgetAndOperadBoundaries»
+import One.«030_HostCommitmentsAndBoundary»
 
 set_option autoImplicit false
 
@@ -219,6 +223,89 @@ set_option autoImplicit false
 #print axioms One.IrLedgerCounterexamples.c16_non_unique_minimal_generators
 #print axioms One.IrLedgerCounterexamples.c17_same_receipt_noniso_refinements
 #print axioms One.IrLedgerCounterexamples.p4_three_history_clock_spin_underdetermination
+
+-- DefectCoupling & PhysicsAscent coverage (2026-12-25 consolidation).
+#print axioms One.DefectCoupling.controls
+#print axioms One.DefectCoupling.order_control
+#print axioms One.DefectCoupling.audit
+#print axioms One.PhysicsAscent.canDecodeAll_iff_sound
+#print axioms One.PhysicsAscent.O_blocks_factors
+#print axioms One.PhysicsAscent.factors_iff_fiberConstant
+#print axioms One.PhysicsAscent.exact_iff_period_zero
+#print axioms One.PhysicsAscent.no_common_clock
+#print axioms One.PhysicsAscent.summaryClosed_iter
+
+-- Consolidated Foundational Modules (000-030, 2026-12-25).
+#print axioms One.FoundationalEquivalences.one_O_iff_aleph_O
+#print axioms One.FoundationalEquivalences.one_factors_iff_aleph_factors
+#print axioms One.FoundationalEquivalences.one_joint_eq_aleph_joint
+#print axioms One.FoundationalEquivalences.fiberConstant_iff_authAdequate
+#print axioms One.FoundationalEquivalences.auth_factorsThrough_implies_one_factors
+#print axioms One.FoundationalEquivalences.observer_zeroKernel_left_inv
+#print axioms One.FoundationalEquivalences.observer_zeroKernel_right_inv
+#print axioms One.FoundationalEquivalences.observer_zeroRel_iff_kernel_zeroRel
+#print axioms One.FoundationalEquivalences.decoder_preserves_fibers
+#print axioms One.FoundationalEquivalences.finite_collapsed_no_decoder
+#print axioms One.FoundationalEquivalences.dynamics_future_iff_thetaFam
+#print axioms One.FoundationalEquivalences.empty_source_fiber_constant_not_factors
+#print axioms One.FoundationalEquivalences.irrefl_not_symm_witness
+#print axioms One.FoundationalEquivalences.directedEdge_not_O
+#print axioms One.TwoRulesObstructionAlgebra.lexAcc
+#print axioms One.TwoRulesObstructionAlgebra.moveDecreases
+#print axioms One.TwoRulesObstructionAlgebra.moveTerminates
+#print axioms One.TwoRulesObstructionAlgebra.extension_can_destroy_protected_demand
+#print axioms One.TwoRulesObstructionAlgebra.fork_terminates
+#print axioms One.TwoRulesObstructionAlgebra.fork_not_confluent
+#print axioms One.TwoRulesObstructionAlgebra.termination_not_progress
+#print axioms One.TwoRulesObstructionAlgebra.progress_not_termination
+#print axioms One.TwoRulesObstructionAlgebra.repair_order_not_confluent
+#print axioms One.TwoRulesObstructionAlgebra.confluent_allows_nonminimal_step
+#print axioms One.TwoRulesObstructionAlgebra.collapsed_no_decoder
+#print axioms One.TwoRulesObstructionAlgebra.extended_exact
+#print axioms One.TwoRulesObstructionAlgebra.extended_public_still_collapses
+#print axioms One.TwoRulesObstructionAlgebra.replacement_exact
+#print axioms One.TwoRulesObstructionAlgebra.demand_change_ne_obstruction_removal
+#print axioms One.TwoRulesObstructionAlgebra.warrant_does_not_entail_authority
+#print axioms One.TwoRulesObstructionAlgebra.no_least_repair
+#print axioms One.TwoRulesObstructionAlgebra.tri_least_implies_inclusion_minimal
+#print axioms One.TwoRulesObstructionAlgebra.tri_cardMin_implies_inclusion_minimal
+#print axioms One.TwoRulesObstructionAlgebra.tri_inclusion_minimal_implies_locally_irreducible
+#print axioms One.TwoRulesObstructionAlgebra.pq_locally_irreducible_not_card_min
+#print axioms One.TwoRulesObstructionAlgebra.pqr_locally_irreducible_not_inclusion_minimal
+#print axioms One.LiftForgetAndOperadBoundaries.finite_underdetermination
+#print axioms One.LiftForgetAndOperadBoundaries.residuals_injective
+#print axioms One.LiftForgetAndOperadBoundaries.minimal_residual_repair
+#print axioms One.LiftForgetAndOperadBoundaries.raw_roundtrip
+#print axioms One.LiftForgetAndOperadBoundaries.raw_read_pub_stuck
+#print axioms One.LiftForgetAndOperadBoundaries.mSep_not_iso_mCol
+#print axioms One.LiftForgetAndOperadBoundaries.mSep_not_iso_mSwap
+#print axioms One.LiftForgetAndOperadBoundaries.mCol_not_iso_mSwap
+#print axioms One.LiftForgetAndOperadBoundaries.no_upper_safe_eq
+#print axioms One.LiftForgetAndOperadBoundaries.pairable_subsingleton
+#print axioms One.LiftForgetAndOperadBoundaries.cut_laws_independent
+#print axioms One.LiftForgetAndOperadBoundaries.residual_comp
+#print axioms One.LiftForgetAndOperadBoundaries.residual_capacity_non_multiplicative
+#print axioms One.LiftForgetAndOperadBoundaries.binary_breaks_unary_on_three
+#print axioms One.LiftForgetAndOperadBoundaries.A29_one_color_binary_operad_infinite_arities
+#print axioms One.LiftForgetAndOperadBoundaries.A29_no_finite_cover
+#print axioms One.LiftForgetAndOperadBoundaries.A30_non_iso_binary_hom_sets
+#print axioms One.LiftForgetAndOperadBoundaries.no_local_pr_box
+#print axioms One.HostCommitmentsAndBoundary.findObstructionList_some_sound
+#print axioms One.HostCommitmentsAndBoundary.findObstructionList_none_complete
+#print axioms One.HostCommitmentsAndBoundary.bool_collapsed_exec_witness
+#print axioms One.HostCommitmentsAndBoundary.bool_identity_exec_clear
+#print axioms One.HostCommitmentsAndBoundary.vacuous_premise_soundness_gap
+#print axioms One.HostCommitmentsAndBoundary.interpretation_underdetermination
+#print axioms One.HostCommitmentsAndBoundary.single_use_unit_warrant_unique
+#print axioms One.HostCommitmentsAndBoundary.ind_ne_id_witness
+#print axioms One.HostCommitmentsAndBoundary.not_ind_implies_ne_witness
+#print axioms One.HostCommitmentsAndBoundary.left_local
+#print axioms One.HostCommitmentsAndBoundary.right_local
+#print axioms One.HostCommitmentsAndBoundary.untagged_joint_impossible
+#print axioms One.HostCommitmentsAndBoundary.tagged_joint_exists
+#print axioms One.HostCommitmentsAndBoundary.refusal_ne_negation
+#print axioms One.HostCommitmentsAndBoundary.oneshot_non_assoc_witness
+#print axioms One.HostCommitmentsAndBoundary.oneshot_no_left_identity
 
 def main : IO Unit := do
   IO.println "=== OneAleph Unified Verification (AuthorityEffect: none) ==="

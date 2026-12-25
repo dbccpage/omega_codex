@@ -6,21 +6,19 @@ defaultTargets = ["One"]
 name = "One"
 roots = [
   "One",
+  "One.«000_FoundationalEquivalences»",
+  "One.«010_TwoRulesObstructionAlgebra»",
+  "One.«020_LiftForgetAndOperadBoundaries»",
+  "One.«030_HostCommitmentsAndBoundary»",
   "One.«0.1.PreGenesisBridge»",
   "One.«1.3.ComponentBoundary»",
   "One.«1.6.DemandRelativeElimination»",
   "One.«1.7.ListedRecon»",
   "One.«1.8.CapacityGenerator»",
   "One.«1.9.ErasureLedger»",
-  "One.«1.10.TowerPolicies»",
   "One.«4.0.ConstructiveSynthesis»",
-  "One.«5.0.Counting»",
-  "One.«5.1.Integers»",
-  "One.«5.2.GaussianIntegers»",
-  "One.«5.3.GaussianRationals»",
   "One.«5.4.SnSyntaxDescent»",
   "One.«5.5.CarrierAndMirror»",
-  "One.«5.6.PacketTowerProfiles»",
   "One.«6.0.MssnAlgebraAndQuantum»",
   "One.«6.1.MssnTopologyAndSyntax»",
   "One.«7.0.GenesisGroundAndFibers»",
@@ -28,10 +26,9 @@ roots = [
   "One.«7.2.GenesisGluingAndBell»",
   "One.«7.3.GenesisAuthAndWdp»",
   "One.«7.4.GenesisPrimitives»",
-  "One.«7.5.GenesisSupplyErasure»",
   "One.«8.1.CodaPrimitiveAxiomatics»",
 ]
 
 [[require]]
 name = "Eschaton"
-path = "../../../../../fm/lean"
+path = "../../../fm/lean"

@@ -321,6 +321,7 @@ fn gate_budget_and_status_fields_preserve_zero_authority() {
         harness_verdict: HarnessVerdict::Pass,
         effective_reject: false,
         budget_exhausted: acc.exhausted(),
+        open_obligation: false,
         stalled: false,
     });
     assert_eq!(out.terminal, Terminal::Stalled);
