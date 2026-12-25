@@ -172,13 +172,18 @@ fn check_seat_admitted(
     role: &str,
     seat: &Seat,
 ) -> Result<(), ForgeRefusal> {
-    match handoff.slip().admitted_seats().get(role) {
-        Some(model_key) if model_key == &seat.model_id => Ok(()),
-        _ => Err(ForgeRefusal::SeatNotAdmitted {
-            seat: seat.name.clone(),
-            model_id: seat.model_id.clone(),
-        }),
+    let admitted = handoff.slip().admitted_seats();
+    // Accept an exact per-seat admission (`koroviev_a`, `koroviev_b`, ...)
+    // or a shared role admission (`opposer`, `constructor`, `adjudicator`).
+    if let Some(model_key) = admitted.get(&seat.name).or_else(|| admitted.get(role)) {
+        if model_key == &seat.model_id {
+            return Ok(());
+        }
     }
+    Err(ForgeRefusal::SeatNotAdmitted {
+        seat: seat.name.clone(),
+        model_id: seat.model_id.clone(),
+    })
 }
 
 #[allow(clippy::too_many_arguments)]

@@ -13,7 +13,7 @@
 //! roster/gate.py) remains authoritative for the Python shell; the Rust
 //! gate crate under `experiments/nvidia/omega_engine/gate/` duplicates
 //! `domain::gate`; interim bounded `Rat` duplicates canonical
-//! `src/math/number_theory/rational.rs` (`Rational = BigRational`, external
+//! `src/omega_engine/number_theory/rational.rs` (`Rational = BigRational`, external
 //! deps bar it from this zero-dependency crate; `code/rust/math` copy
 //! unreconciled); legacy `white_barn` pipeline coexists with app stages.
 //! The `measure` duplicated-constructions count is scoped to this crate's
@@ -21,9 +21,13 @@
 //! proof.
 
 pub mod barn;
+pub mod controller;
 pub mod entryway;
 pub mod fake;
 pub mod forge;
+pub mod gardens;
+pub mod immune;
+pub mod narrative;
 pub mod ports;
 pub mod sieve;
 

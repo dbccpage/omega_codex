@@ -1,0 +1,249 @@
+//! Multi-provider OpenAI-compatible HTTP `ModelPort` (OpenRouter / NVIDIA / Google).
+//!
+//! Security & cost boundary:
+//! - Uses `curl --config -` over stdin so API keys NEVER appear in process argv.
+//! - Free models first; paid (`Metered`) models are refused before any HTTP
+//!   request unless `allow_paid == true` AND `spent_microusd < max_microusd`
+//!   (default `$0.25` = `250_000` micro-USD per D5).
+//! - Every error message is passed through `redact_secrets`.
+//! AuthorityEffect: None.
+
+use std::collections::BTreeMap;
+use std::io::Write;
+use std::process::{Command, Stdio};
+
+use _v0::app::ports::{ModelPort, ModelReply, ProviderErrorKind, ProviderFailure, Seat};
+use _v0::domain::roster::CostClass;
+use _v0::domain::status::ExecutionOrigin;
+use _v0::domain::trace::json_escape;
+
+use crate::config::ModelMeta;
+use crate::secrets::{redact_secrets, SecretString};
+
+pub const DEFAULT_MAX_MICROUSD: u64 = 250_000; // $0.25 hard cap (D5)
+
+pub struct LiveHttpModelPort {
+    pub meta_by_key: BTreeMap<String, ModelMeta>,
+    pub keys_by_provider: BTreeMap<String, SecretString>,
+    pub allow_paid: bool,
+    pub max_microusd: u64,
+    pub spent_microusd: u64,
+    pub timeout_secs: u64,
+}
+
+impl LiveHttpModelPort {
+    fn secrets_slice(&self) -> Vec<&SecretString> {
+        self.keys_by_provider.values().collect()
+    }
+
+    fn build_request_body(slug: &str, prompt: &str, max_tokens: u64) -> String {
+        format!(
+            "{{\"model\":{},\"messages\":[{{\"role\":\"user\",\"content\":{}}}],\"temperature\":0,\"max_tokens\":{}}}",
+            json_escape(slug),
+            json_escape(prompt),
+            max_tokens
+        )
+    }
+
+    fn parse_json_str_after(src: &str, key: &str) -> Option<String> {
+        let needle = format!("\"{key}\":");
+        let start = src.find(&needle)? + needle.len();
+        let rest = src[start..].trim_start();
+        if !rest.starts_with('"') {
+            return None;
+        }
+        let mut out = String::new();
+        let mut chars = rest[1..].chars();
+        while let Some(ch) = chars.next() {
+            match ch {
+                '"' => return Some(out),
+                '\\' => match chars.next()? {
+                    '"' => out.push('"'),
+                    '\\' => out.push('\\'),
+                    '/' => out.push('/'),
+                    'n' => out.push('\n'),
+                    'r' => out.push('\r'),
+                    't' => out.push('\t'),
+                    'u' => {
+                        let hex: String = chars.by_ref().take(4).collect();
+                        if let Ok(code) = u32::from_str_radix(&hex, 16) {
+                            if let Some(u) = char::from_u32(code) {
+                                out.push(u);
+                            }
+                        }
+                    }
+                    other => out.push(other),
+                },
+                c => out.push(c),
+            }
+        }
+        None
+    }
+
+    fn parse_json_u64_after(src: &str, key: &str) -> Option<u64> {
+        let needle = format!("\"{key}\":");
+        let start = src.find(&needle)? + needle.len();
+        let digits: String = src[start..]
+            .trim_start()
+            .chars()
+            .take_while(|c| c.is_ascii_digit())
+            .collect();
+        digits.parse().ok()
+    }
+}
+
+impl ModelPort for LiveHttpModelPort {
+    fn execution_origin(&self) -> ExecutionOrigin {
+        ExecutionOrigin::Live
+    }
+
+    fn call(&mut self, seat: &Seat, prompt: &str) -> Result<ModelReply, ProviderFailure> {
+        let meta = self.meta_by_key.get(&seat.model_id).ok_or_else(|| {
+            ProviderFailure::new(
+                ProviderErrorKind::UnknownModel,
+                format!("unknown model key {}", seat.model_id),
+            )
+        })?;
+        if meta.cost_class != CostClass::Free {
+            if !self.allow_paid {
+                return Err(ProviderFailure::new(
+                    ProviderErrorKind::PaidRefused,
+                    format!("model {} is paid; pass --allow-paid", seat.model_id),
+                ));
+            }
+            if self.spent_microusd >= self.max_microusd {
+                return Err(ProviderFailure::new(
+                    ProviderErrorKind::PaidRefused,
+                    format!(
+                        "paid spend cap reached ({} >= {} micro-USD)",
+                        self.spent_microusd, self.max_microusd
+                    ),
+                ));
+            }
+        }
+        let secret = self.keys_by_provider.get(&meta.provider).ok_or_else(|| {
+            ProviderFailure::new(
+                ProviderErrorKind::ProviderError,
+                format!("missing API key in .env for provider {}", meta.provider),
+            )
+        })?;
+        let body = Self::build_request_body(&meta.slug, prompt, meta.max_output_tokens);
+        let auth_hdr = format!("Authorization: Bearer {}", secret.expose());
+        let curl_cfg = format!(
+            "url = \"{}\"\nrequest = \"POST\"\nheader = \"Content-Type: application/json\"\nheader = \"{}\"\nheader = \"X-Title: omega-engine-v0\"\n",
+            meta.endpoint, auth_hdr
+        );
+        let mut child = Command::new("curl")
+            .args([
+                "--silent",
+                "--show-error",
+                "--max-time",
+                &self.timeout_secs.to_string(),
+                "--write-out",
+                "\n%{http_code}",
+                "--config",
+                "-",
+                "--data-binary",
+                &body,
+            ])
+            .stdin(Stdio::piped())
+            .stdout(Stdio::piped())
+            .stderr(Stdio::piped())
+            .spawn()
+            .map_err(|e| {
+                ProviderFailure::new(
+                    ProviderErrorKind::ProviderError,
+                    redact_secrets(&format!("curl spawn failed: {e}"), &self.secrets_slice()),
+                )
+            })?;
+        if let Some(mut stdin) = child.stdin.take() {
+            let _ = stdin.write_all(curl_cfg.as_bytes());
+        }
+        let output = child.wait_with_output().map_err(|e| {
+            ProviderFailure::new(
+                ProviderErrorKind::ProviderError,
+                redact_secrets(&format!("curl wait failed: {e}"), &self.secrets_slice()),
+            )
+        })?;
+        let raw = String::from_utf8_lossy(&output.stdout);
+        let stderr = String::from_utf8_lossy(&output.stderr);
+        if !output.status.success() {
+            return Err(ProviderFailure::new(
+                ProviderErrorKind::ProviderError,
+                redact_secrets(&format!("curl error: {stderr}"), &self.secrets_slice()),
+            ));
+        }
+        let (resp_body, status_str) = match raw.rsplit_once('\n') {
+            Some((b, s)) => (b, s.trim()),
+            None => (raw.as_ref(), "0"),
+        };
+        let status: u16 = status_str.parse().unwrap_or(0);
+        if status == 429 {
+            return Err(ProviderFailure::new(
+                ProviderErrorKind::RateLimit,
+                redact_secrets(&format!("HTTP 429: {}", &resp_body[..resp_body.len().min(200)]), &self.secrets_slice()),
+            ));
+        }
+        if !(200..300).contains(&status) {
+            return Err(ProviderFailure::new(
+                ProviderErrorKind::ProviderError,
+                redact_secrets(
+                    &format!("HTTP {status}: {}", &resp_body[..resp_body.len().min(240)]),
+                    &self.secrets_slice(),
+                ),
+            ));
+        }
+        let text = Self::parse_json_str_after(resp_body, "content").unwrap_or_default();
+        if text.trim().is_empty() {
+            return Err(ProviderFailure::new(
+                ProviderErrorKind::EmptyContent,
+                format!("empty content from {}", seat.model_id),
+            ));
+        }
+        let tokens = Self::parse_json_u64_after(resp_body, "total_tokens").unwrap_or(0);
+        let finish = Self::parse_json_str_after(resp_body, "finish_reason")
+            .unwrap_or_else(|| "unknown".to_string());
+        Ok(ModelReply {
+            text,
+            model_id: seat.model_id.clone(),
+            token_units: tokens,
+            finish_reason: finish,
+        })
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn paid_model_refused_without_allow_paid_and_at_cap() {
+        let mut meta = BTreeMap::new();
+        meta.insert(
+            "openrouter:paid-1".to_string(),
+            ModelMeta {
+                slug: "deepseek/deepseek-v4.1-flash-1214".to_string(),
+                endpoint: "https://openrouter.ai/api/v1/chat/completions".to_string(),
+                provider: "openrouter".to_string(),
+                cost_class: CostClass::Metered,
+                max_output_tokens: 32768,
+            },
+        );
+        let mut port = LiveHttpModelPort {
+            meta_by_key: meta.clone(),
+            keys_by_provider: BTreeMap::new(),
+            allow_paid: false,
+            max_microusd: DEFAULT_MAX_MICROUSD,
+            spent_microusd: 0,
+            timeout_secs: 5,
+        };
+        let seat = Seat::new("constructor", "openrouter:paid-1");
+        let err = port.call(&seat, "hello").unwrap_err();
+        assert_eq!(err.kind, ProviderErrorKind::PaidRefused);
+
+        port.allow_paid = true;
+        port.spent_microusd = DEFAULT_MAX_MICROUSD;
+        let err2 = port.call(&seat, "hello").unwrap_err();
+        assert_eq!(err2.kind, ProviderErrorKind::PaidRefused);
+    }
+}

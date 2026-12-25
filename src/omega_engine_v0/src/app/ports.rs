@@ -156,7 +156,8 @@ impl fmt::Display for CallError {
     }
 }
 
-/// Reserve host budget before EVERY attempt (retries and failures included).
+/// Reserve host budget before EVERY attempt (retries and failures included),
+/// and reconcile actual provider-reported `token_units` after each reply.
 pub fn call_with_retry<M: ModelPort>(
     model: &mut ControlledModel<M>,
     seat: &Seat,
@@ -174,7 +175,10 @@ pub fn call_with_retry<M: ModelPort>(
             .reserve(1, cost_units, 0, format!("retry:{}:{attempt}", seat.name))
             .map_err(CallError::Budget)?;
         match model.call(seat, prompt) {
-            Ok(reply) => return Ok((reply, attempt)),
+            Ok(reply) => {
+                accountant.reconcile_last_tokens(reply.token_units);
+                return Ok((reply, attempt));
+            }
             Err(err) => {
                 if matches!(
                     err.kind,
@@ -187,6 +191,51 @@ pub fn call_with_retry<M: ModelPort>(
         }
     }
     Err(CallError::Provider(last_err.expect("at least one attempt")))
+}
+
+/// Try an ordered fallback chain of admitted seats, reserving each candidate's
+/// own `cost_units` before calling and reconciling reported `token_units`.
+pub fn call_with_fallback<M: ModelPort, F>(
+    model: &mut ControlledModel<M>,
+    seats: &[Seat],
+    prompt: &str,
+    accountant: &mut BudgetAccountant,
+    cost_for_seat: F,
+) -> Result<(ModelReply, Seat, Vec<ProviderFailure>), CallError>
+where
+    F: Fn(&Seat) -> u64,
+{
+    if seats.is_empty() {
+        return Err(CallError::Provider(ProviderFailure::new(
+            ProviderErrorKind::InvalidInput,
+            "fallback seat list is empty",
+        )));
+    }
+    let mut failures = Vec::new();
+    for seat in seats {
+        let cost = cost_for_seat(seat);
+        accountant
+            .reserve(1, cost, 0, format!("fallback:{}:{}", seat.name, seat.model_id))
+            .map_err(CallError::Budget)?;
+        match model.call(seat, prompt) {
+            Ok(reply) => {
+                accountant.reconcile_last_tokens(reply.token_units);
+                return Ok((reply, seat.clone(), failures));
+            }
+            Err(err) => {
+                let stop = matches!(
+                    err.kind,
+                    ProviderErrorKind::PaidRefused | ProviderErrorKind::InvalidInput
+                );
+                failures.push(err.clone());
+                if stop {
+                    return Err(CallError::Provider(err));
+                }
+            }
+        }
+    }
+    let last = failures.last().cloned().expect("at least one attempt");
+    Err(CallError::Provider(last))
 }
 
 /// Outbound port for host verification checkers.
@@ -207,8 +256,9 @@ impl HostCheckerPort for BuiltinCheckerRouter {
             "signed_graph" => SignedGraphChecker.check(req),
             "identity_synthetic" => IdentitySyntheticChecker.check(req),
             other => {
-                let fallback = RationalIdentityChecker;
-                let mut res = fallback.check(req);
+                let mut res = RationalIdentityChecker.check(req);
+                res.verdict = crate::domain::gate::HarnessVerdict::Inconclusive;
+                res.evidence_class = "unknown_checker";
                 res.detail = format!("unknown host checker {other:?}");
                 res
             }

@@ -1,0 +1,340 @@
+//! `omega-v0` CLI entrypoint for the live/dry-run Omega Engine V0 runtime.
+//!
+//! Commands:
+//!   omega-v0 roster [--roster PATH]
+//!   omega-v0 run [--dry-run | --live] [--allow-paid] [--max-microusd 250000]
+//!                [--max-calls 12] [--max-tokens 100000]
+//!                [--preset minimal_v0] [--prompt TEXT] [--claim-id c1]
+//!                [--claim-stmt "(x+1)**2 == x**2 + 2*x + 1"]
+//!                [--out-dir DIR]
+//! AuthorityEffect: None.
+
+mod config;
+mod openrouter;
+mod secrets;
+mod store;
+
+use std::collections::BTreeMap;
+use std::path::PathBuf;
+
+use _v0::app::barn::BarnEnvelope;
+use _v0::app::controller::{run_round, RoundInput};
+use _v0::app::fake::FakeModelPort;
+use _v0::app::forge::{ForgeConfig, ForgeSeats};
+use _v0::app::ports::{BuiltinCheckerRouter, ControlledModel, ModelPort, Seat};
+use _v0::domain::antibody::AntibodyLedger;
+use _v0::domain::budget::BudgetAccountant;
+use _v0::domain::roster::CostClass;
+use _v0::domain::stage_graph::default_white_barn_graph;
+use _v0::domain::state::{Budget, RoundState};
+use _v0::domain::template::{OutputContract, SeatRole};
+use _v0::domain::verification::{Claim, HostChecker, RationalIdentityChecker, VerificationRequest, Witness};
+use _v0::symbol_wire::AntibodyRegistry;
+use _v0::white_barn::Arrival;
+
+use crate::config::{load_roster, load_template};
+use crate::openrouter::{LiveHttpModelPort, DEFAULT_MAX_MICROUSD};
+use crate::secrets::{key_name_for_provider, load_secret, SecretString};
+use crate::store::write_run_artifacts;
+
+fn crate_dir() -> PathBuf {
+    PathBuf::from(env!("CARGO_MANIFEST_DIR"))
+}
+
+fn repo_root() -> PathBuf {
+    crate_dir()
+        .parent()
+        .and_then(|p| p.parent())
+        .map(PathBuf::from)
+        .unwrap_or_else(|| PathBuf::from("."))
+}
+
+fn arg_val(args: &[String], flag: &str) -> Option<String> {
+    args.windows(2).find(|w| w[0] == flag).map(|w| w[1].clone())
+}
+
+fn execute_with_port<M: ModelPort>(
+    port: M,
+    run_id: &str,
+    prompt: &str,
+    claim_id: &str,
+    claim_stmt: &str,
+    preset_name: &str,
+    loaded: &config::LoadedRoster,
+    max_calls: u64,
+    max_tokens: u64,
+    out_dir: &PathBuf,
+    secrets_for_redact: &[&SecretString],
+) -> Result<(), String> {
+    let preset = loaded
+        .roster
+        .preset(preset_name)
+        .map_err(|e| format!("preset {preset_name}: {e}"))?;
+    let get_seat = |name: &str| -> Result<Seat, String> {
+        let key = preset
+            .get(name)
+            .ok_or_else(|| format!("preset {preset_name} missing seat {name}"))?;
+        Ok(Seat::new(name, key.key()))
+    };
+    let seats = ForgeSeats {
+        constructor: get_seat("constructor")?,
+        opposers: vec![get_seat("koroviev_a")?, get_seat("koroviev_b")?],
+        adjudicator: Some(get_seat("adjudicator")?),
+    };
+
+    let tdir = crate_dir().join("templates");
+    let tpl_ctor = load_template(
+        &tdir.join("begemot_v1.md"),
+        "begemot_v1",
+        SeatRole::Constructor,
+        "begemot",
+        false,
+        &["PROBLEM", "CLAIM_ID", "CLAIM_STATEMENT"],
+        OutputContract::AssertClaim,
+    )?;
+    let tpl_opp = load_template(
+        &tdir.join("koroviev_v1.md"),
+        "koroviev_v1",
+        SeatRole::Opposer,
+        "koroviev",
+        true,
+        &["ANTIBODY_CONSTRAINTS"],
+        OutputContract::NumberedOpposition,
+    )?;
+    let tpl_adj = load_template(
+        &tdir.join("woland_v1.md"),
+        "woland_v1",
+        SeatRole::Adjudicator,
+        "woland",
+        true,
+        &[],
+        OutputContract::AdvisoryDisposition,
+    )?;
+
+    let ctor_vals = BTreeMap::from([
+        ("PROBLEM".to_string(), prompt.to_string()),
+        ("CLAIM_ID".to_string(), claim_id.to_string()),
+        ("CLAIM_STATEMENT".to_string(), claim_stmt.to_string()),
+    ]);
+    let ctor_prompt = tpl_ctor
+        .render(&ctor_vals, &[])
+        .map_err(|e| format!("render begemot_v1: {e}"))?;
+
+    let opp_vals = BTreeMap::from([("ANTIBODY_CONSTRAINTS".to_string(), "(none active)".to_string())]);
+    let opp_prompt = tpl_opp
+        .render(&opp_vals, &[])
+        .map_err(|e| format!("render koroviev_v1: {e}"))?;
+    let adj_prompt = tpl_adj
+        .render(&BTreeMap::new(), &[])
+        .map_err(|e| format!("render woland_v1: {e}"))?;
+
+    let id_checker = RationalIdentityChecker;
+    let req = VerificationRequest::new(
+        claim_id,
+        Claim::RationalIdentity {
+            statement: claim_stmt.to_string(),
+        },
+        Some(Witness::RationalIdentity {
+            statement: claim_stmt.to_string(),
+        }),
+        id_checker.name(),
+        id_checker.version(),
+        id_checker.config_hash(),
+    );
+
+    let state = RoundState {
+        round_id: 1,
+        prompt: prompt.to_string(),
+        operons: Vec::new(),
+        dead_ends: Vec::new(),
+        antibodies: Vec::new(),
+        portfolio: Default::default(),
+        budget: Budget {
+            max_calls,
+            max_cost_units: 100,
+            spent_calls: 0,
+            spent_cost_units: 0,
+        },
+        mutagens: Vec::new(),
+        sanctuary: Vec::new(),
+        stage_antibodies: BTreeMap::new(),
+    };
+
+    let mut model = ControlledModel::new(port);
+    let checker = BuiltinCheckerRouter;
+    let mut acc = BudgetAccountant::new(max_calls, 100, max_tokens);
+    let mut ledger = AntibodyLedger::new();
+    let wire_abs = AntibodyRegistry::seeded();
+
+    let origin = model.execution_origin();
+    let out = run_round(
+        RoundInput {
+            run_id,
+            parent_trace_sha256: None,
+            envelope: BarnEnvelope {
+                arrival: Arrival::Slip(prompt.to_string()),
+                candidate_origin: origin,
+                state,
+                stages: default_white_barn_graph(),
+                roster: loaded.roster.clone(),
+                preset_name: preset_name.to_string(),
+                prior_generator: None,
+            },
+            demand: None,
+            wire_antibodies: &wire_abs,
+            constructor_base_prompt: &ctor_prompt,
+            constructor_template_sha256: tpl_ctor.sha256(),
+            opposer_base_prompt: &opp_prompt,
+            opposer_template_sha256: tpl_opp.sha256(),
+            woland_base_prompt: &adj_prompt,
+            woland_template_sha256: tpl_adj.sha256(),
+            requested_layer: 1,
+            seats: &seats,
+            forge_config: ForgeConfig::default(),
+            verification_request: Some(&req),
+            signed_graph: None,
+            antibody_cap: 5,
+            stalled: false,
+        },
+        &mut model,
+        &checker,
+        &mut acc,
+        &mut ledger,
+    )
+    .map_err(|e| format!("{e}"))?;
+
+    write_run_artifacts(out_dir, &out, &ledger, secrets_for_redact)?;
+    println!(
+        "run={run_id} origin={origin:?} terminal={:?} door={:?} calls={} tokens={} antibodies={} out={}",
+        out.sieve.gate.terminal,
+        out.sieve.route_door,
+        out.trace.budget.spent_calls,
+        out.trace.budget.spent_token_units,
+        out.trace.antibodies_captured.len(),
+        out_dir.display()
+    );
+    Ok(())
+}
+
+fn main() {
+    let args: Vec<String> = std::env::args().collect();
+    let cmd = args.get(1).map(String::as_str).unwrap_or("help");
+    let roster_path = arg_val(&args, "--roster")
+        .map(PathBuf::from)
+        .unwrap_or_else(|| crate_dir().join("config").join("roster.conf"));
+
+    let loaded = match load_roster(&roster_path) {
+        Ok(r) => r,
+        Err(e) => {
+            eprintln!("error: {e}");
+            std::process::exit(1);
+        }
+    };
+
+    match cmd {
+        "roster" => {
+            println!("Loaded roster: {} ({} models)", roster_path.display(), loaded.meta_by_key.len());
+            for (k, m) in &loaded.meta_by_key {
+                let tier = if m.cost_class == CostClass::Free { "free" } else { "paid" };
+                println!("  {tier:<5} {k:<32} -> {}", m.slug);
+            }
+            if let Ok(p) = loaded.roster.preset("minimal_v0") {
+                println!("Preset minimal_v0 OK:");
+                for (seat, key) in p {
+                    println!("  {seat:<14} = {}", key.key());
+                }
+            }
+        }
+        "run" => {
+            let live = args.iter().any(|a| a == "--live");
+            let allow_paid = args.iter().any(|a| a == "--allow-paid");
+            let max_microusd: u64 = arg_val(&args, "--max-microusd")
+                .and_then(|s| s.parse().ok())
+                .unwrap_or(DEFAULT_MAX_MICROUSD);
+            let max_calls: u64 = arg_val(&args, "--max-calls")
+                .and_then(|s| s.parse().ok())
+                .unwrap_or(12);
+            let max_tokens: u64 = arg_val(&args, "--max-tokens")
+                .and_then(|s| s.parse().ok())
+                .unwrap_or(100_000);
+            let preset_name = arg_val(&args, "--preset").unwrap_or_else(|| "minimal_v0".into());
+            let claim_id = arg_val(&args, "--claim-id").unwrap_or_else(|| "c1".into());
+            let claim_stmt = arg_val(&args, "--claim-stmt")
+                .unwrap_or_else(|| "(x + 1)**2 == x**2 + 2*x + 1".into());
+            let prompt = arg_val(&args, "--prompt")
+                .unwrap_or_else(|| format!("Verify the rational identity {claim_stmt}"));
+            let out_dir = arg_val(&args, "--out-dir")
+                .map(PathBuf::from)
+                .unwrap_or_else(|| crate_dir().join("runs").join("latest"));
+            let run_id = arg_val(&args, "--run-id").unwrap_or_else(|| "run-001".into());
+
+            let res = if live {
+                let env_path = repo_root().join(".env");
+                let mut redact_keys = Vec::new();
+                for prov in ["openrouter", "nvidia", "gemini"] {
+                    if let Some(kname) = key_name_for_provider(prov) {
+                        if let Some(sec) = load_secret(Some(&env_path), kname) {
+                            redact_keys.push(sec);
+                        }
+                    }
+                }
+                let mut keys = BTreeMap::new();
+                for prov in ["openrouter", "nvidia", "gemini"] {
+                    if let Some(kname) = key_name_for_provider(prov) {
+                        if let Some(sec) = load_secret(Some(&env_path), kname) {
+                            keys.insert(prov.to_string(), sec);
+                        }
+                    }
+                }
+                let port = LiveHttpModelPort {
+                    meta_by_key: loaded.meta_by_key.clone(),
+                    keys_by_provider: keys,
+                    allow_paid,
+                    max_microusd,
+                    spent_microusd: 0,
+                    timeout_secs: 240,
+                };
+                let redact_refs: Vec<&SecretString> = redact_keys.iter().collect();
+                execute_with_port(
+                    port,
+                    &run_id,
+                    &prompt,
+                    &claim_id,
+                    &claim_stmt,
+                    &preset_name,
+                    &loaded,
+                    max_calls,
+                    max_tokens,
+                    &out_dir,
+                    &redact_refs,
+                )
+            } else {
+                let mut fake = FakeModelPort::new("1. Keep.\n");
+                fake.push_text("constructor", format!("ASSERT {claim_id} {claim_stmt}\n"));
+                fake.push_text("koroviev_a", "1. Keep.\n");
+                fake.push_text("koroviev_b", "1. Keep.\n");
+                fake.push_text("adjudicator", "DISPOSITION: ACCEPT\n");
+                execute_with_port(
+                    fake,
+                    &run_id,
+                    &prompt,
+                    &claim_id,
+                    &claim_stmt,
+                    &preset_name,
+                    &loaded,
+                    max_calls,
+                    max_tokens,
+                    &out_dir,
+                    &[],
+                )
+            };
+            if let Err(e) = res {
+                eprintln!("error: {e}");
+                std::process::exit(1);
+            }
+        }
+        _ => {
+            println!("omega-v0 roster | run [--dry-run | --live] [--allow-paid] [--max-microusd 250000]");
+        }
+    }
+}
