@@ -260,6 +260,97 @@ impl TemplateSpec {
     }
 }
 
+/// RN-020: the prompt-response template audit record.
+///
+/// A template is auditable only when it identifies six things: its
+/// actual operation, its input, its output, the distinctions it
+/// preserves, the distinctions it erases, and its verification
+/// demand. [`TemplateAudit::try_new`] refuses a record with any of
+/// the six missing or empty. The distinction lists must be supplied
+/// explicitly: a template that erases nothing declares the single
+/// entry `"none"`, which is a statement, not an omission.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct TemplateAudit {
+    operation: String,
+    input: String,
+    output: String,
+    preserved_distinctions: Vec<String>,
+    erased_distinctions: Vec<String>,
+    verification_demand: String,
+}
+
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub enum AuditRefusal {
+    MissingField(&'static str),
+}
+
+impl fmt::Display for AuditRefusal {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        write!(f, "TEMPLATE_AUDIT_REFUSAL: {self:?}")
+    }
+}
+
+impl TemplateAudit {
+    pub fn try_new(
+        operation: impl Into<String>,
+        input: impl Into<String>,
+        output: impl Into<String>,
+        preserved_distinctions: Vec<String>,
+        erased_distinctions: Vec<String>,
+        verification_demand: impl Into<String>,
+    ) -> Result<Self, AuditRefusal> {
+        let operation = operation.into();
+        let input = input.into();
+        let output = output.into();
+        let verification_demand = verification_demand.into();
+        for (field, value) in [
+            ("operation", &operation),
+            ("input", &input),
+            ("output", &output),
+            ("verification_demand", &verification_demand),
+        ] {
+            if value.trim().is_empty() {
+                return Err(AuditRefusal::MissingField(field));
+            }
+        }
+        for (field, values) in [
+            ("preserved_distinctions", &preserved_distinctions),
+            ("erased_distinctions", &erased_distinctions),
+        ] {
+            if values.is_empty() || values.iter().any(|v| v.trim().is_empty()) {
+                return Err(AuditRefusal::MissingField(field));
+            }
+        }
+        Ok(Self {
+            operation,
+            input,
+            output,
+            preserved_distinctions,
+            erased_distinctions,
+            verification_demand,
+        })
+    }
+
+    pub fn operation(&self) -> &str {
+        &self.operation
+    }
+    pub fn input(&self) -> &str {
+        &self.input
+    }
+    pub fn output(&self) -> &str {
+        &self.output
+    }
+    pub fn preserved_distinctions(&self) -> &[String] {
+        &self.preserved_distinctions
+    }
+    pub fn erased_distinctions(&self) -> &[String] {
+        &self.erased_distinctions
+    }
+    pub fn verification_demand(&self) -> &str {
+        &self.verification_demand
+    }
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -301,6 +392,61 @@ mod tests {
             tpl.render(&vals, &abs),
             Err(TemplateRefusal::AntibodyLeakDetected { .. })
         ));
+    }
+
+    #[test]
+    fn rn020_template_audit_requires_all_six_fields() {
+        let ok = TemplateAudit::try_new(
+            "oppose",
+            "two candidate slips",
+            "numbered opposition",
+            vec!["claim identity".to_string()],
+            vec!["candidate prose style".to_string()],
+            "host checker re-run on the stated claim",
+        );
+        assert!(ok.is_ok());
+        // Each missing field is refused, by name.
+        let base = |op: &str, inp: &str, out: &str, vd: &str| {
+            TemplateAudit::try_new(
+                op,
+                inp,
+                out,
+                vec!["claim identity".to_string()],
+                vec!["none".to_string()],
+                vd,
+            )
+        };
+        assert_eq!(
+            base("", "in", "out", "vd"),
+            Err(AuditRefusal::MissingField("operation"))
+        );
+        assert_eq!(
+            base("op", " ", "out", "vd"),
+            Err(AuditRefusal::MissingField("input"))
+        );
+        assert_eq!(
+            base("op", "in", "", "vd"),
+            Err(AuditRefusal::MissingField("output"))
+        );
+        assert_eq!(
+            base("op", "in", "out", ""),
+            Err(AuditRefusal::MissingField("verification_demand"))
+        );
+        assert_eq!(
+            TemplateAudit::try_new("op", "in", "out", vec![], vec!["none".into()], "vd"),
+            Err(AuditRefusal::MissingField("preserved_distinctions"))
+        );
+        assert_eq!(
+            TemplateAudit::try_new(
+                "op",
+                "in",
+                "out",
+                vec!["claim identity".into()],
+                vec![],
+                "vd"
+            ),
+            Err(AuditRefusal::MissingField("erased_distinctions"))
+        );
     }
 
     #[test]
