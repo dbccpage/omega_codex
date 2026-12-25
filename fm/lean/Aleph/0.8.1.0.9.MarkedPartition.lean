@@ -10,9 +10,16 @@ Address: next leaf after `0.8.1.0.8.PartitionAppendObstruction` in the
 0.8.1.0 finite-report sequence (FiniteReportIR .. PartitionAppendObstruction).
 Source of record at census time:
 `omega_engine_one_aleph_ir/distinctions/cp3/MarkedPartition.lean`
-(relocating to `fm/lean/AlephIR/MarkedPartition.lean` in a separate PR;
-that copy's retirement is Jeremy's call — duplicate-owner fence and
-deletion ledger in the census doc; no shim). Namespace `MarkedPartition`
+(blob `a2a443a989a15c54252c6921ea5d1a953b1b5d54` at `e1e9f819`).
+Post-#1623 (main `3d93b2fa`) that path is gone (renamed) and the
+source copy lives at `fm/lean/AlephIR/MarkedPartition.lean`
+(blob `a7adaca7595a61e01c9c49c62fc18a44b8f8d4a6`, CRLF line endings;
+content identical to the cp3 source modulo line endings, verified by
+normalized diff). It is a root of the `AlephIR` lakefile library, so
+until Jeremy retires it the two copies are duplicate owners of the
+same root-namespace `MarkedPartition` declarations and must not be
+co-imported into one environment (duplicate-owner fence and deletion
+ledger in the census doc; no shim). Namespace `MarkedPartition`
 and all declaration statements/proofs are preserved verbatim from the
 source; only this header and the `#print axioms` census (expanded from
 7 to all 20 theorems, exactly once each) differ.
