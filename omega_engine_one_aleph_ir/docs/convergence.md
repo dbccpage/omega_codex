@@ -12,7 +12,7 @@ available to subsequent runs.
 Build the existing engine from the repository root.
 
 ```sh
-cargo build --locked --manifest-path src/aleph/ir/Cargo.toml
+cargo build --locked --manifest-path src/alephir/Cargo.toml
 export PYTHONPATH="$PWD/omega_engine_one_aleph_ir"
 ```
 
@@ -98,9 +98,9 @@ the corpus.
 ```sh
 python3 -m aleph_ir.converge inventory --repo . --revision origin/main \
   --out work/aleph-v1/omega-sources.jsonl
-src/aleph/ir/target/debug/aleph-ir analyze-families \
+src/alephir/target/debug/aleph-ir analyze-families \
   --db work/aleph-v1/ir.sqlite --min-cluster 2 --limit 20
-src/aleph/ir/target/debug/aleph-ir backfill --db work/aleph-v1/ir.sqlite
+src/alephir/target/debug/aleph-ir backfill --db work/aleph-v1/ir.sqlite
 ```
 
 ## What the verifier checks
@@ -170,7 +170,7 @@ lean -o .lake/build/lib/lean/Algebra/RawFractionArithmetic.olean \
 lake build PhaseKernels.CayleyStep PhaseKernels.PointSourceCurvature \
   PhaseKernels.QiMatrixCayley
 
-cargo test --locked --offline --manifest-path src/aleph/ir/Cargo.toml
+cargo test --locked --offline --manifest-path src/alephir/Cargo.toml
 python3 -m unittest -v omega_engine_one_aleph_ir/tests/test_dual_vertical_v1.py \
   omega_engine_one_aleph_ir/tests/test_store_compat_and_recovery.py \
   omega_engine_one_aleph_ir/tests/test_reconstruction_review.py

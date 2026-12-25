@@ -8,7 +8,7 @@ inventory_tree) and the Rust CLI, comparing outputs exactly
 flip the decision, so a parity pass cannot be vacuous.
 
 Usage:
-    python3 src/aleph/ir/tests/inventory_parity.py \
+    python3 src/alephir/tests/inventory_parity.py \
         [--bin target/debug/aleph-ir] [--repo <omega_codex checkout>]
 
 Exit 0 = all parity cases and mutation controls pass.
@@ -23,7 +23,7 @@ import tempfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve()
-REPO = HERE.parents[4]  # src/aleph/ir/tests -> repo root
+REPO = HERE.parents[3]  # src/alephir/tests -> repo root
 sys.path.insert(0, str(REPO / "omega_engine_one_aleph_ir"))
 
 from aleph_ir import inventory as inv  # noqa: E402
@@ -185,7 +185,7 @@ def rust_graph(binary, nodes):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--bin", type=Path,
-                        default=REPO / "src/aleph/ir/target/debug/aleph-ir")
+                        default=REPO / "src/alephir/target/debug/aleph-ir")
     parser.add_argument("--repo", type=Path, default=REPO)
     parser.add_argument("--revision", default="HEAD")
     parser.add_argument("--prefix", action="append",

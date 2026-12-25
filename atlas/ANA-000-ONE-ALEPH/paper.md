@@ -648,7 +648,7 @@ authority_effect: "None"
 
 Aleph, in this paper, is the Lean layer. The reusable mathematics for the cosmos papers lives in `fm/lean/Aleph`, and the aggregate import is `fm/lean/Aleph.lean`. This manuscript explains that layer. It does not own a second cosmos. Reading order is not a proof dependency. The earlier papers remain the accounts of their own bands: [cosmos index](../README.md).
 
-Under that Lean layer sit normal forms and intermediate representations. Both have a first seat on disk, and both are unfinished. `fm/lean/Aleph.lean` does not import `fm/lean/NormalForms`. `fm/lean/NormalForms/NormalFormsCore.lean` imports `Aleph.«0.0.0.0.4.Refinement»` and states list-extremum facts with `Aleph.Obstruction.O`. The IR seat was ANA-667-ALEPH-IR (consolidated into Part III of this paper; no such directory in the current tree), the Python package `omega_engine_one_aleph_ir`, and the Rust package `src/aleph/ir`. Further normal-form layers and further IR layers are still part of the stack under Lean. A theorem proved in one of those seats is a theorem of that seat.
+Under that Lean layer sit normal forms and intermediate representations. Both have a first seat on disk, and both are unfinished. `fm/lean/Aleph.lean` does not import `fm/lean/NormalForms`. `fm/lean/NormalForms/NormalFormsCore.lean` imports `Aleph.«0.0.0.0.4.Refinement»` and states list-extremum facts with `Aleph.Obstruction.O`. The IR seat was ANA-667-ALEPH-IR (consolidated into Part III of this paper; no such directory in the current tree), the Python package `omega_engine_one_aleph_ir`, and the Rust package `src/alephir`. Further normal-form layers and further IR layers are still part of the stack under Lean. A theorem proved in one of those seats is a theorem of that seat.
 
 #### 1. How this draft was checked
 
@@ -753,7 +753,7 @@ Each claim below uses the five fields of an active claim. Status names in the le
 
 ##### ALEPH-C01. The Lean layer and the seats under it
 
-1. **Statement.** The Lean layer accounted for here is `fm/lean/Aleph` with aggregate `fm/lean/Aleph.lean`. Normal forms have a first Lean seat at `fm/lean/NormalForms`. IR has a first seat in ANA-667, `omega_engine_one_aleph_ir`, and `src/aleph/ir`. Further normal-form layers and further IR layers remain to be built under this Lean layer.
+1. **Statement.** The Lean layer accounted for here is `fm/lean/Aleph` with aggregate `fm/lean/Aleph.lean`. Normal forms have a first Lean seat at `fm/lean/NormalForms`. IR has a first seat in ANA-667, `omega_engine_one_aleph_ir`, and `src/alephir`. Further normal-form layers and further IR layers remain to be built under this Lean layer.
 2. **Holds On (Terms).** The survey revision, the import line of `NormalFormsCore.lean`, and the absence of a `NormalForms` import in `Aleph.lean`, as checked by search in this pass.
 3. **Discharges / Extends.** Replaces the v0.0.0.1 sentence that the package supported no mathematical claim.
 4. **Counterexamples / Excluded Scope.** `countermodel:` ANA-667 still records the λ=0 claim that a scorer always minimizes at the quotient as conjectured in that paper. `obstructs:` reading a conjecture of ANA-667, or a theorem of `NormalForms`, as a theorem of the Aleph aggregate.
@@ -930,7 +930,7 @@ Historical source: `paper_aleph_ir.md` (pinned main revision `012d37ac40d2b919d0
 
 Aleph should earn a new representation by showing what a consumer could do with it that the old report made impossible. The smallest convincing result would fit on one page: a declaration supplies a demand, two inputs agree under the old report, a permitted continuation separates them, a checked repair explains both the split and the merges that survive, and a second family uses the repair. An inventory, a small quotient, and a short encoding each answer a different question.
 
-The decisions below specify the design. Slice 0, the five-path component boundary, is commissioned in `lean4/ComponentBoundary.lean`, in `omega_engine_one_aleph_ir/aleph_ir/component_boundary.py`, and in the production crate `src/aleph/ir`. A source inventory of `fm/lean/Aleph` and of `bignum-main`, measured with the repaired import parser, is recorded at the end, followed by elaboration of the two size-2 pairs on Lean 4.33.0. Ablation, harvest, the MDL scorer, and a full Mathlib build still wait.
+The decisions below specify the design. Slice 0, the five-path component boundary, is commissioned in `lean4/ComponentBoundary.lean`, in `omega_engine_one_aleph_ir/aleph_ir/component_boundary.py`, and in the production crate `src/alephir`. A source inventory of `fm/lean/Aleph` and of `bignum-main`, measured with the repaired import parser, is recorded at the end, followed by elaboration of the two size-2 pairs on Lean 4.33.0. Ablation, harvest, the MDL scorer, and a full Mathlib build still wait.
 
 #### A distinction we can explain to a reader
 
@@ -1013,7 +1013,7 @@ Reserve **`fm/aleph_refiner/`** for a possible Cargo package named **`aleph-refi
 
 Mathlib remains a separately supplied Lake root. An absorbed construction enters Aleph with a checked instantiation, precise recovery claim, source-specific remainder and live dependency list. Keep Mathlib outside `lean_lib Aleph`; wholesale `import Mathlib` would defeat that dependency accounting.
 
-**Commissioned homes.** The application remains `omega_engine_one_aleph_ir`. Production Rust is the package `aleph-ir` at `src/aleph/ir`. The Lean check lives in this paper's `lean4/`. The earlier proposal of a separate package `fm/aleph_refiner` named `aleph-refiner` is not the location in use.
+**Commissioned homes.** The application remains `omega_engine_one_aleph_ir`. Production Rust is the package `aleph-ir` at `src/alephir`. The Lean check lives in this paper's `lean4/`. The earlier proposal of a separate package `fm/aleph_refiner` named `aleph-refiner` is not the location in use.
 
 #### B5. Freeze one scoring rule and separate its proof obligation
 
@@ -1070,7 +1070,7 @@ The proposed **Mathlib ablation suites** are a separate future benchmark: A for 
 
 #### Source inventory at 079cb43
 
-The Lean sources are revision `079cb43ad88cc92920406835325faca42f83d7eb`. `fm/lean/Aleph` and `fm/lean/External` were clean at that revision. The parser under test is the uncommitted worktree edit of `omega_engine_one_aleph_ir/aleph_ir/inventory.py`. The pinned toolchain string is `leanprover/lean4:v4.33.0`. No checked toolchain was supplied, and `compile_status` stays `not_attempted`. `classification = ok` means the file was read as Lean source. `src/aleph/ir` was not changed. The scan databases were written outside the repository.
+The Lean sources are revision `079cb43ad88cc92920406835325faca42f83d7eb`. `fm/lean/Aleph` and `fm/lean/External` were clean at that revision. The parser under test is the uncommitted worktree edit of `omega_engine_one_aleph_ir/aleph_ir/inventory.py`. The pinned toolchain string is `leanprover/lean4:v4.33.0`. No checked toolchain was supplied, and `compile_status` stays `not_attempted`. `classification = ok` means the file was read as Lean source. `src/alephir` was not changed. The scan databases were written outside the repository.
 
 ##### AIR-C07. Import lines and the Aleph source graph
 
@@ -1101,7 +1101,7 @@ countermodel: In `0.8.6.0.0.ProposalFidelityCore.lean` the prose line `import wi
 
 obstructs: A prose line that merely begins with the word `import` is still seen. `0.4.4.0.8.Breaking.lean` and `1.2.0.0.32.LocalStrategyCapacity.lean` each gain an anomaly from `import.` and `import,`. Their target lists and closure status stay as they were. Block comments are not skipped. The 218 `import all` lines are not yet edges in a rebuilt External inventory, so they do not change the pre-repair union totals. The 99 files under `Aleph/AlephExternal` were not edited, and this scan does not decide whether their module identity is `AlephExternal` or `Aleph.AlephExternal`.
 
-**Lean / Rust / Receipt Pointers** No `lake` build and no change to `src/aleph/ir`. From `omega_engine_one_aleph_ir`, `py -3.12 -m unittest` on the inventory, fingerprint, contract, production, and remediation modules ran 145 tests. The inventory modules passed. Two failures are outside this parser: `test_remediation_slice_b` compares a `Path` string that uses a backslash on Windows, and a local Lean environment digest left `Init` unresolved.
+**Lean / Rust / Receipt Pointers** No `lake` build and no change to `src/alephir`. From `omega_engine_one_aleph_ir`, `py -3.12 -m unittest` on the inventory, fingerprint, contract, production, and remediation modules ran 145 tests. The inventory modules passed. Two failures are outside this parser: `test_remediation_slice_b` compares a `Path` string that uses a backslash on Windows, and a local Lean environment digest left `Init` unresolved.
 
 ##### AIR-C08. Smallest complete source closures
 
@@ -1155,7 +1155,7 @@ countermodel: `finite_nested_attains_infCriterion` elaborates, and its axiom set
 
 obstructs: These four `.olean` files obstruct a claim about the other Aleph Lean files, the other bignum files, External, or `fm/lean/Math`. `aleph_ir.detect` and `aleph_ir.verify` were not run. The inventory `compile_status` column was not rewritten. This is not a compression.
 
-**Lean / Rust / Receipt Pointers** Direct `lean -o` on the four paths named in AIR-C08. The bignum axiom checker was `axiom_check.lean` in the same temporary directory. `src/aleph/ir` was not changed. No repository Lean file was edited.
+**Lean / Rust / Receipt Pointers** Direct `lean -o` on the four paths named in AIR-C08. The bignum axiom checker was `axiom_check.lean` in the same temporary directory. `src/alephir` was not changed. No repository Lean file was edited.
 
 ## Part IV. Recovery, construction and stable use
 
@@ -3137,3 +3137,79 @@ above on compiled evidence. Any claim-status promotion, DAG change, or
 authority: none. The narrowest defensible claim: inside Lean there is
 an antichain of priced, owned, compiled models and no floor beneath
 the host, which is exactly the gap Aleph IR is built to occupy.
+
+## AlephIR silo consolidation — architecture and custody status (2026-12-25)
+
+This closing section states the current canonical homes of the three
+layers this paper covers, and the exact verification state at the
+consolidation. It supersedes any earlier path named in dated entries
+above; those entries are the historical record and are not rewritten
+(the mechanical path update of this date is logged in
+`paper_change_log.md`). Full census, rename ledger, and receipts:
+`omega_engine_one_aleph_ir/CLEANUP_LEDGER_2026-12-25.md`.
+AuthorityEffect: None.
+
+**Canonical homes.**
+
+- **One / Aleph (Lean).** `fm/lean/Aleph` with aggregate `fm/lean/Aleph.lean`
+  — unchanged by this pass, as Parts I–II record.
+- **AlephIR (Lean).** `fm/lean/AlephIR/` only: 18 files, 1,693 lines,
+  registered in `fm/lean/lakefile.toml` as library `AlephIR` (roots
+  `DemandCheck`, `ExportIR`, `FiniteLiftObstruction`, `MarkedPartition`,
+  `ReconstructIR`) and executable `aleph-demand-check`. No `.lean` file
+  remains under `omega_engine_one_aleph_ir/`.
+- **AlephIR (Rust engine).** The crate `aleph-ir` (library `aleph_ir`,
+  binary `aleph-ir`) now lives at **`src/alephir`**, renamed from its
+  former two-level home under `src/aleph/`; the old path is gone and
+  no shim forwards from it.
+  Domain (`expr`, `outcome`), store (`store`), inventory (`inventory`)
+  and the CLI adapter (`src/bin/aleph_ir.rs`) are the crate's own
+  separation; errors travel as typed outcomes, and Python reaches the
+  engine only through `aleph_ir/engine_client.py`, which locates the
+  binary under `src/alephir/target/`.
+- **Application / oracle layer.** `omega_engine_one_aleph_ir/` remains
+  the application home: `README.md` and `CLAIM_LEDGER.md` are its
+  canonical documents, the Python package `aleph_ir/` is the
+  oracle/controller layer, and `tests/` is its suite.
+
+**Bounded claims of this consolidation.**
+
+1. *Rename completeness.* Holds on: every file found by the repo-wide
+   census at base `44462649` (GitHub code search plus full local grep;
+   16 files) and the functional importers among them. After the rename,
+   the former path occurs only inside bannered historical material and
+   in the cleanup ledger that records the rename itself. This
+   establishes path custody only; it establishes no mathematical claim.
+2. *Rust engine state.* Holds on: `cargo test --offline` (debug and
+   release) on the renamed tree, cargo/rustc 1.85.0 — 39 lib tests pass
+   in each profile. It does not establish parity for any Python module
+   beyond claim 4.
+3. *Lean state.* Holds on: `lake build AlephIR aleph-demand-check`
+   under Lean 4.35.0, `fm/lean` lake-manifest packages `[]` (zero
+   Mathlib, directly and transitively for this package). The build's
+   `#print axioms` output audits 16 declarations: all depend only on
+   `propext` and/or `Quot.sound`, or on no axioms; no `sorryAx`, no
+   custom axioms, no `sorry`/`admit` in the sources. It does not
+   establish an axiom audit for declarations carrying no `#print
+   axioms` statement, nor any claim of Parts I–XI beyond their own
+   stated terms.
+4. *Python/Rust parity.* Holds on: the inventory surface only —
+   `src/alephir/tests/inventory_parity.py` passes 20/20 differential
+   checks (digests byte-identical, mutation controls move the digest),
+   and `tests.test_rust_engine_parity` plus
+   `tests.test_component_boundary` pass (7 tests). Parity for the
+   remaining Python modules (`detect`, `compression`, `converge`,
+   `generalize`, `transport_ir`, `verify`, `production`,
+   `corpus_pipeline`) was not re-run in this pass, so the Python
+   package is retained whole and no module is deleted on this pass's
+   evidence.
+
+**What this section does not establish.** That `omega_engine_one_aleph_ir/`
+has been tightened to a few files — it has not: 183 files are inventoried
+in the cleanup ledger with per-directory dispositions, and the absorption
+of `distinctions/` and `docs/` into this paper and its claim ledger
+remains owed, by name, in that ledger. That the Rust crate was
+restructured internally — it was renamed and re-verified, not refactored.
+Any promotion of a claim in `paper_claim_ledger.md`: none was made; only
+evidence-column paths in `ALEPH-C01`, `AIR-C01`, `AIR-C03` were updated
+to the crate's new home.
