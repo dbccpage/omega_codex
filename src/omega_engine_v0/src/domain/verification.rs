@@ -1062,6 +1062,116 @@ impl VerificationResult {
     }
 }
 
+/// RN-014: the exposure record for a [`VerificationResult`].
+///
+/// Every result that leaves this module for a consumer is exposed
+/// with five sections, always present: verified content,
+/// dependencies, unresolved obligations, provenance, and localized
+/// failures. The dependencies and unresolved obligations are
+/// explicit arguments — the caller must supply them (an empty list
+/// is a statement, rendered as `(none recorded)`, never an omitted
+/// section). Provenance is derived from the result's private
+/// provenance marker and checker identity, not from caller text.
+/// A localized failure recorded on the result itself (rejection
+/// class + detail) is always carried into the exposure, ahead of
+/// any caller-supplied failures.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct ResultExposure {
+    pub claim_id: String,
+    pub verified_content: String,
+    pub dependencies: Vec<String>,
+    pub unresolved_obligations: Vec<String>,
+    pub provenance: String,
+    pub localized_failures: Vec<(String, String)>,
+}
+
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub enum ExposureRefusal {
+    EmptyClaimId,
+}
+
+impl fmt::Display for ExposureRefusal {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        write!(f, "EXPOSURE_REFUSAL: {self:?}")
+    }
+}
+
+impl ResultExposure {
+    pub fn from_result(
+        result: &VerificationResult,
+        dependencies: Vec<String>,
+        unresolved_obligations: Vec<String>,
+        mut localized_failures: Vec<(String, String)>,
+    ) -> Result<Self, ExposureRefusal> {
+        if result.claim_id.trim().is_empty() {
+            return Err(ExposureRefusal::EmptyClaimId);
+        }
+        let provenance = match result.provenance() {
+            ResultProvenance::HostChecked => format!(
+                "host_checked by {} {} (config {})",
+                result.checker_name, result.checker_version, result.checker_config_hash
+            ),
+            ResultProvenance::SyntheticReported => format!(
+                "synthetic_reported by {} {} (config {}); establishes no mathematical status",
+                result.checker_name, result.checker_version, result.checker_config_hash
+            ),
+        };
+        // A non-Pass result's own detail is a localized failure of
+        // that result, whether or not it carries a rejection class
+        // (a refuted identity, for example, has a detail and no
+        // rejection class). It is always carried into the exposure.
+        if result.verdict != HarnessVerdict::Pass || result.rejection_class.is_some() {
+            let failure = match result.rejection_class {
+                Some(rc) => format!("{rc:?}: {}", result.detail),
+                None => result.detail.clone(),
+            };
+            localized_failures.insert(0, (result.claim_id.clone(), failure));
+        }
+        let verified_content = format!(
+            "claim {}: verdict {:?}; reported outcome {:?}; mathematical status {:?}; evidence class {}",
+            result.claim_id,
+            result.verdict,
+            result.status.reported_outcome(),
+            result.status.mathematical_status(),
+            result.evidence_class
+        );
+        Ok(Self {
+            claim_id: result.claim_id.clone(),
+            verified_content,
+            dependencies,
+            unresolved_obligations,
+            provenance,
+            localized_failures,
+        })
+    }
+
+    /// Render the five sections. Every heading is present even when
+    /// its list is empty, so an absent obligation or failure is a
+    /// recorded `(none recorded)`, not a concealed omission.
+    pub fn render(&self) -> String {
+        fn list(items: &[String]) -> String {
+            if items.is_empty() {
+                "(none recorded)".to_string()
+            } else {
+                items.join("; ")
+            }
+        }
+        let failures: Vec<String> = self
+            .localized_failures
+            .iter()
+            .map(|(loc, failure)| format!("{loc}: {failure}"))
+            .collect();
+        format!(
+            "verified_content: {}\ndependencies: {}\nunresolved_obligations: {}\nprovenance: {}\nlocalized_failures: {}\n",
+            self.verified_content,
+            list(&self.dependencies),
+            list(&self.unresolved_obligations),
+            self.provenance,
+            list(&failures)
+        )
+    }
+}
+
 pub trait HostChecker {
     fn name(&self) -> &'static str;
     fn version(&self) -> &'static str;
@@ -2135,5 +2245,110 @@ mod tests {
         let syn_res = syn.check(&syn_req);
         assert!(syn_res.binds(&syn_req));
         assert_eq!(syn_res.provenance(), ResultProvenance::SyntheticReported);
+    }
+
+    #[test]
+    fn rn014_exposure_carries_all_five_sections() {
+        let c = RationalIdentityChecker;
+        let ok_stmt = "(x+1)**2 == x**2 + 2*x + 1";
+        let res = c.check(&c.request(
+            "EXP-1",
+            Claim::RationalIdentity {
+                statement: ok_stmt.into(),
+            },
+            Some(Witness::RationalIdentity {
+                statement: ok_stmt.into(),
+            }),
+        ));
+        assert_eq!(res.verdict, HarnessVerdict::Pass);
+        let exposure =
+            ResultExposure::from_result(&res, vec!["request-binding".to_string()], vec![], vec![])
+                .expect("exposure of a checked result");
+        assert!(exposure
+            .provenance
+            .starts_with("host_checked by rational_identity"));
+        assert!(exposure
+            .verified_content
+            .contains("mathematical status Proved"));
+        let rendered = exposure.render();
+        for heading in [
+            "verified_content:",
+            "dependencies:",
+            "unresolved_obligations:",
+            "provenance:",
+            "localized_failures:",
+        ] {
+            assert!(rendered.contains(heading), "missing section {heading}");
+        }
+        // An empty obligation list is rendered, not omitted.
+        assert!(rendered.contains("unresolved_obligations: (none recorded)"));
+        // An open obligation supplied by the caller is exposed.
+        let with_obligation = ResultExposure::from_result(
+            &res,
+            vec![],
+            vec!["ANA998-LATER wave remains closed".to_string()],
+            vec![],
+        )
+        .expect("exposure with obligation");
+        assert!(with_obligation
+            .render()
+            .contains("unresolved_obligations: ANA998-LATER wave remains closed"));
+    }
+
+    #[test]
+    fn rn014_exposure_localizes_failures_and_marks_synthetic_provenance() {
+        let c = RationalIdentityChecker;
+        let bad_stmt = "(x+1)**2 == x**2 + 1";
+        let res = c.check(&c.request(
+            "EXP-2",
+            Claim::RationalIdentity {
+                statement: bad_stmt.into(),
+            },
+            Some(Witness::RationalIdentity {
+                statement: bad_stmt.into(),
+            }),
+        ));
+        assert_eq!(res.verdict, HarnessVerdict::Fail);
+        let exposure = ResultExposure::from_result(&res, vec![], vec![], vec![]).expect("exposure");
+        assert_eq!(exposure.localized_failures.len(), 1);
+        assert_eq!(exposure.localized_failures[0].0, "EXP-2");
+        assert!(exposure.render().contains("localized_failures: EXP-2:"));
+
+        // Synthetic results expose their provenance as synthetic and
+        // their content as establishing nothing.
+        let syn = IdentitySyntheticChecker;
+        let syn_res = syn.check(&syn.request(
+            "EXP-3",
+            Claim::Synthetic {
+                label: "probe".into(),
+            },
+            Some(Witness::Synthetic {
+                asserted_verdict: HarnessVerdict::Pass,
+            }),
+        ));
+        let exposure =
+            ResultExposure::from_result(&syn_res, vec![], vec![], vec![]).expect("exposure");
+        assert!(exposure.provenance.starts_with("synthetic_reported"));
+        assert!(exposure
+            .verified_content
+            .contains("mathematical status NotEstablished"));
+    }
+
+    #[test]
+    fn rn014_exposure_refuses_an_empty_claim_id() {
+        let c = RationalIdentityChecker;
+        let res = c.check(&c.request(
+            "",
+            Claim::RationalIdentity {
+                statement: "x + 0 == x".into(),
+            },
+            Some(Witness::RationalIdentity {
+                statement: "x + 0 == x".into(),
+            }),
+        ));
+        assert_eq!(
+            ResultExposure::from_result(&res, vec![], vec![], vec![]),
+            Err(ExposureRefusal::EmptyClaimId)
+        );
     }
 }

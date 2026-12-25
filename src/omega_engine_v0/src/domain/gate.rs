@@ -14,10 +14,15 @@
 //!
 //! AuthorityEffect: None. Inputs are host-derived only; assertion-only
 //! rejects are not an input and cannot move the result. Precedence:
-//! effective obstruction > budget exhaustion > stall > host PASS >
-//! non-PASS harness verdict. Budget exhaustion is never VERIFIED.
+//! effective obstruction > unresolved obligation > budget exhaustion >
+//! stall > host PASS > non-PASS harness verdict. Budget exhaustion is
+//! never VERIFIED, and neither is a run carrying an unresolved
+//! obligation (RN-015: a successful computation must not conceal an
+//! unresolved obligation; the obligation surfaces as the terminal
+//! reason, ahead of budget and stall, so it cannot be hidden behind
+//! either).
 //!
-//! The input domain is 4 verdicts x 2^3 booleans = 32 combinations.
+//! The input domain is 4 verdicts x 2^4 booleans = 64 combinations.
 //! (An earlier `diagnostic` boolean was removed: no consumer read it and
 //! it changed no output, so carrying it overstated the interface. The
 //! Python copies still accept it; see ownership note above.)
@@ -40,6 +45,7 @@ pub enum HarnessVerdict {
 pub enum Terminal {
     Verified,
     OpenObstruction,
+    ObligationOpen,
     DiagnosticOnly,
     Stalled,
 }
@@ -54,6 +60,10 @@ pub enum Disposition {
 pub struct GateInput {
     pub harness_verdict: HarnessVerdict,
     pub effective_reject: bool,
+    /// RN-015: an unresolved obligation is open against this run.
+    /// While it is open the run cannot terminate VERIFIED, whatever
+    /// the harness verdict says.
+    pub open_obligation: bool,
     pub budget_exhausted: bool,
     pub stalled: bool,
 }
@@ -72,6 +82,8 @@ pub struct GateOutput {
 pub fn gate(input: GateInput) -> GateOutput {
     let (terminal, reason) = if input.effective_reject {
         (Terminal::OpenObstruction, "effective_counter_witness")
+    } else if input.open_obligation {
+        (Terminal::ObligationOpen, "unresolved_obligation")
     } else if input.budget_exhausted {
         (Terminal::Stalled, "budget_exhausted")
     } else if input.stalled {
@@ -102,9 +114,20 @@ mod tests {
     use super::*;
 
     fn run(v: HarnessVerdict, eff: bool, budget: bool, stalled: bool) -> GateOutput {
+        run_obligation(v, eff, false, budget, stalled)
+    }
+
+    fn run_obligation(
+        v: HarnessVerdict,
+        eff: bool,
+        obligation: bool,
+        budget: bool,
+        stalled: bool,
+    ) -> GateOutput {
         gate(GateInput {
             harness_verdict: v,
             effective_reject: eff,
+            open_obligation: obligation,
             budget_exhausted: budget,
             stalled,
         })
@@ -117,22 +140,26 @@ mod tests {
     /// the specification, written as data; it does not re-implement
     /// the gate's conditional structure.
     #[rustfmt::skip]
-    const DECISION_TABLE: &[(Option<bool>, Option<bool>, Option<bool>, Option<HarnessVerdict>, Terminal, &str, Disposition)] = &[
-        // Effective obstruction dominates everything: 16 combinations.
-        (Some(true), None, None, None, Terminal::OpenObstruction, "effective_counter_witness", Disposition::Reject),
+    const DECISION_TABLE: &[(Option<bool>, Option<bool>, Option<bool>, Option<bool>, Option<HarnessVerdict>, Terminal, &str, Disposition)] = &[
+        // Effective obstruction dominates everything: 32 combinations.
+        (Some(true), None, None, None, None, Terminal::OpenObstruction, "effective_counter_witness", Disposition::Reject),
+        // Unresolved obligation next (RN-015): 16 combinations, never
+        // Verified, and surfaced ahead of budget/stall.
+        (Some(false), Some(true), None, None, None, Terminal::ObligationOpen, "unresolved_obligation", Disposition::Reject),
         // Budget exhaustion next: 8 combinations, never Verified.
-        (Some(false), Some(true), None, None, Terminal::Stalled, "budget_exhausted", Disposition::Reject),
+        (Some(false), Some(false), Some(true), None, None, Terminal::Stalled, "budget_exhausted", Disposition::Reject),
         // Stall next: 4 combinations.
-        (Some(false), Some(false), Some(true), None, Terminal::Stalled, "stall_rule", Disposition::Reject),
-        // Unobstructed, funded, unstalled: verdict decides. 4 combinations.
-        (Some(false), Some(false), Some(false), Some(HarnessVerdict::Pass), Terminal::Verified, "host_pass_no_effective_reject", Disposition::Accept),
-        (Some(false), Some(false), Some(false), Some(HarnessVerdict::Fail), Terminal::DiagnosticOnly, "harness_fail", Disposition::Reject),
-        (Some(false), Some(false), Some(false), Some(HarnessVerdict::Inconclusive), Terminal::DiagnosticOnly, "harness_inconclusive", Disposition::Reject),
-        (Some(false), Some(false), Some(false), Some(HarnessVerdict::None), Terminal::DiagnosticOnly, "harness_absent", Disposition::Reject),
+        (Some(false), Some(false), Some(false), Some(true), None, Terminal::Stalled, "stall_rule", Disposition::Reject),
+        // Unobstructed, obligation-free, funded, unstalled: verdict
+        // decides. 4 combinations.
+        (Some(false), Some(false), Some(false), Some(false), Some(HarnessVerdict::Pass), Terminal::Verified, "host_pass_no_effective_reject", Disposition::Accept),
+        (Some(false), Some(false), Some(false), Some(false), Some(HarnessVerdict::Fail), Terminal::DiagnosticOnly, "harness_fail", Disposition::Reject),
+        (Some(false), Some(false), Some(false), Some(false), Some(HarnessVerdict::Inconclusive), Terminal::DiagnosticOnly, "harness_inconclusive", Disposition::Reject),
+        (Some(false), Some(false), Some(false), Some(false), Some(HarnessVerdict::None), Terminal::DiagnosticOnly, "harness_absent", Disposition::Reject),
     ];
 
     #[test]
-    fn exhaustive_32_combinations_match_decision_table() {
+    fn exhaustive_64_combinations_match_decision_table() {
         let verdicts = [
             HarnessVerdict::Pass,
             HarnessVerdict::Fail,
@@ -142,13 +169,15 @@ mod tests {
         let mut n = 0;
         let mut row_hits = vec![0usize; DECISION_TABLE.len()];
         for v in verdicts {
-            for bits in 0..8u8 {
-                let (eff, budget, stalled) = (bits & 1 != 0, bits & 2 != 0, bits & 4 != 0);
+            for bits in 0..16u8 {
+                let (eff, obligation, budget, stalled) =
+                    (bits & 1 != 0, bits & 2 != 0, bits & 4 != 0, bits & 8 != 0);
                 let matching: Vec<usize> = DECISION_TABLE
                     .iter()
                     .enumerate()
-                    .filter(|(_, (e, b, s, verdict, ..))| {
+                    .filter(|(_, (e, o, b, s, verdict, ..))| {
                         e.is_none_or(|e| e == eff)
+                            && o.is_none_or(|o| o == obligation)
                             && b.is_none_or(|b| b == budget)
                             && s.is_none_or(|s| s == stalled)
                             && verdict.is_none_or(|verdict| verdict == v)
@@ -162,11 +191,11 @@ mod tests {
                 );
                 let row = &DECISION_TABLE[matching[0]];
                 row_hits[matching[0]] += 1;
-                let out = run(v, eff, budget, stalled);
-                assert_eq!(out.terminal, row.4, "terminal v={v:?} bits={bits}");
-                assert_eq!(out.reason, row.5, "reason v={v:?} bits={bits}");
+                let out = run_obligation(v, eff, obligation, budget, stalled);
+                assert_eq!(out.terminal, row.5, "terminal v={v:?} bits={bits}");
+                assert_eq!(out.reason, row.6, "reason v={v:?} bits={bits}");
                 assert_eq!(
-                    out.host_disposition, row.6,
+                    out.host_disposition, row.7,
                     "disposition v={v:?} bits={bits}"
                 );
                 assert_eq!(
@@ -182,15 +211,21 @@ mod tests {
                 if budget {
                     assert_ne!(out.terminal, Terminal::Verified);
                 }
+                if obligation {
+                    assert_ne!(out.terminal, Terminal::Verified);
+                    if !eff {
+                        assert_eq!(out.terminal, Terminal::ObligationOpen);
+                    }
+                }
                 if eff {
                     assert_eq!(out.terminal, Terminal::OpenObstruction);
                 }
                 n += 1;
             }
         }
-        assert_eq!(n, 32);
+        assert_eq!(n, 64);
         // Row coverage counts stated in the table comments.
-        assert_eq!(row_hits, vec![16, 8, 4, 1, 1, 1, 1]);
+        assert_eq!(row_hits, vec![32, 16, 8, 4, 1, 1, 1, 1]);
     }
 
     /// Rows copied by hand from `FIXTURES` in
@@ -267,6 +302,25 @@ mod tests {
         assert_eq!(absent.reason, "harness_absent");
         assert_ne!(fail, inconclusive);
         assert_ne!(inconclusive, absent);
+    }
+
+    #[test]
+    fn rn015_success_with_open_obligation_is_not_verified() {
+        // A host PASS carrying an unresolved obligation terminates
+        // ObligationOpen, disposition Reject: the obligation is the
+        // surfaced reason, not concealed behind the success.
+        let out = run_obligation(HarnessVerdict::Pass, false, true, false, false);
+        assert_eq!(out.terminal, Terminal::ObligationOpen);
+        assert_eq!(out.reason, "unresolved_obligation");
+        assert_eq!(out.host_disposition, Disposition::Reject);
+        assert_eq!(out.authority_effect, None);
+        // The obligation surfaces ahead of budget exhaustion and
+        // stall, so neither can mask it.
+        let masked = run_obligation(HarnessVerdict::Pass, false, true, true, true);
+        assert_eq!(masked.terminal, Terminal::ObligationOpen);
+        // Closing the obligation restores the ordinary PASS path.
+        let closed = run_obligation(HarnessVerdict::Pass, false, false, false, false);
+        assert_eq!(closed.terminal, Terminal::Verified);
     }
 
     #[test]
