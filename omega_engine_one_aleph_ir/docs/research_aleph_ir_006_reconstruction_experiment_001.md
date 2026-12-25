@@ -1,3 +1,5 @@
+> **HISTORICAL — generated research merge, retained verbatim.** Paths named inside (including the former `src/aleph/ir`) are as-was at generation time. The Rust crate moved to `src/alephir` on 2026-12-25; see `../CLEANUP_LEDGER_2026-12-25.md`.
+
 # Reconstruction Experiment 001 — Dual-Vertical Convergence Report
 
 AuthorityEffect: None. Revision base: `507f8c641d` (`main`).

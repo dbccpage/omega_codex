@@ -1,3 +1,5 @@
+HISTORICAL — generated research merge, retained verbatim. Paths named inside (including the former src/aleph/ir) are as-was at generation time. The Rust crate moved to src/alephir on 2026-12-25; see ../CLEANUP_LEDGER_2026-12-25.md.
+
 ﻿
 ALL FAILED
   recursive/flint-v1.1:free: empty content (finish=length, usage={'prompt_tokens': 3793, 'completion_tokens': 6000, 'total_tokens': 9793, 'cost': 0, 'is_byok': False, 'prompt_tokens_details': {'cached_tokens': 0, 'cache_write_tokens': 0, 'audio_tokens': 0, 'video_tokens': 0}, 'cost_details': {'upstrea

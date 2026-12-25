@@ -8,9 +8,9 @@ AuthorityEffect: None. Baseline commit: `b6cd3b49c135dfc4da343b6476aa842c502682f
 - **Evidence:** On the 58-declaration `Aleph.«0.0.0.0.3.Obstruction»` export, median full subprocess round-trip is **30.940 ms** vs **20.229 ms** internal Rust (~10.7 ms spawn + JSON IPC overhead) and **455.871 ms** combined Python (`14.7x` end-to-end speedup). Zero C-ABI coupling across Python `3.14.2` vs documented `3.12`. Crash/OOM isolation comes free.
 - **Revisit trigger:** M09 profiling showing subprocess spawn/framing overhead exceeds 10% of wall time on batched C03/C04 workloads.
 
-## D002 — Extend `src/aleph/ir`; keep `code/rust/checks/normal_forms` separate
+## D002 — Extend `src/alephir`; keep `code/rust/checks/normal_forms` separate
 
-- **Decision:** Grow `src/aleph/ir` (`aleph-ir`) as the single Aleph IR computational engine. Do not create a parallel crate.
+- **Decision:** Grow `src/alephir` (`aleph-ir`) as the single Aleph IR computational engine. Do not create a parallel crate.
 - **Context:** `code/rust/checks/normal_forms` is a separate Rust port of the `simplex-normal-forms` (`smplx.nf.contract.v0`) contract checker reading `dag/derivations/10_snf_retirement/contracts_json/` (present on disk). It validates YAML/JSON normal-form contracts, cochain/BQNF rules, and `NFKernelSpec` — not Lean `ExportIR` expression DAGs.
 - **Follow-up:** Keep a thin contract bridge (as proposed in `aleph_ir_004_implementation_roadmap.md` Slice 5) rather than merging the two crates prematurely.
 
@@ -28,7 +28,7 @@ AuthorityEffect: None. Baseline commit: `b6cd3b49c135dfc4da343b6476aa842c502682f
 - **Measured evidence on 58-decl `Obstruction` (236,503 raw JSONL bytes):**
   - `ball-nf/v1`: 122,148 B raw, **14,029 B zlib** (vs 14,379 B raw zlib — 2.4% reduction).
   - `one.dag/v1`: 145,435 B raw, **29,921 B zlib** (vs 12,978 B raw zlib — **2.31x worse** than raw JSONL under zlib!).
-- **Decision:** `src/aleph/ir/src/expr.rs` adopts `ir.py`'s `expr-node-v2` content key and `one.py`'s partial `AbsorbedExpr` view for read-only analysis & parity. The canonical compressed wire format (binary DAG / columnar / zstd / dictionary JSON) is **OPEN** for M04/M05 experiments before replacing `production.py` or `one_codec.py`.
+- **Decision:** `src/alephir/src/expr.rs` adopts `ir.py`'s `expr-node-v2` content key and `one.py`'s partial `AbsorbedExpr` view for read-only analysis & parity. The canonical compressed wire format (binary DAG / columnar / zstd / dictionary JSON) is **OPEN** for M04/M05 experiments before replacing `production.py` or `one_codec.py`.
 
 ## D005 — Assessment of `IR1Packet`, `IR2Packet`, `IR3Automaton`, `IR4Closure` (`One/AlephIR.lean`)
 
@@ -56,21 +56,21 @@ AuthorityEffect: None. Baseline commit: `b6cd3b49c135dfc4da343b6476aa842c502682f
 ## D008 — Receipt digest mismatch & stale paths & duplicate Lean owner
 
 - **Receipt mismatch:** `ExportIR.lean` emits `artifact_digest` using `fnv-1a-64` (`artifact_digest_alg: "fnv-1a-64"`), whereas `aleph_ir/export_receipt.py` computes `sha256` with no algorithm field. Must standardize (prefer `sha256` on Rust ingest or explicit tagged digest) before M02.
-- **Stale paths:** `ComponentBoundary.lean` is at `atlas/ANA-000-ONE-ALEPH/lean4/ComponentBoundary.lean` (not `ANA-667-ALEPH-IR` as cited in `component_boundary.py:8`, `README.md:161`, and previously `src/aleph/ir/src/lib.rs:8`). Repo-root `normal_forms/` no longer exists; YAML contracts now appear under `ANA-001-SN/normal_forms/` and `ANA-004-WDP/normal_forms/` while Rust reads `dag/derivations/10_snf_retirement/contracts_json/`.
+- **Stale paths:** `ComponentBoundary.lean` is at `atlas/ANA-000-ONE-ALEPH/lean4/ComponentBoundary.lean` (not `ANA-667-ALEPH-IR` as cited in `component_boundary.py:8`, `README.md:161`, and previously `src/alephir/src/lib.rs:8`). Repo-root `normal_forms/` no longer exists; YAML contracts now appear under `ANA-001-SN/normal_forms/` and `ANA-004-WDP/normal_forms/` while Rust reads `dag/derivations/10_snf_retirement/contracts_json/`.
 - **Duplicate Lean owner:** `One/DifferentialAudit/FutureKernel.lean` (2,190 lines) remains present even though `One/Future.lean` (2,774 lines) states the staging file is deleted once landed. Do not delete without Jeremy's explicit instruction.
 
 ## D009 — Open decisions requiring Jeremy & ChatGPT approval
 
 1. Standardize toolchain policy (`4.33.0` vs `4.35.0`) and patch the 3 hardcoded `4.35.0` tests + `verify.py:TOOLCHAIN_LABEL`.
-2. Approve `.gitattributes` `-text` rule for `omega_engine_one_aleph_ir/pilot/evidence/**` (and commit policy for `src/aleph/ir/Cargo.lock` with `serde`/`serde_json`/`sha2`).
+2. Approve `.gitattributes` `-text` rule for `omega_engine_one_aleph_ir/pilot/evidence/**` (and commit policy for `src/alephir/Cargo.lock` with `serde`/`serde_json`/`sha2`).
 3. Approve `aleph_ir.engine_result/v1` envelope and `MathematicalOutcome<T>` exit codes as M01 contract.
 4. Choose canonical M04 compressed wire format (replacing `ball-nf/v1` and `one.dag/v1`).
 5. Decide whether to migrate `ExportIR.lean` receipt digest from `fnv-1a-64` to `sha256` (or retain dual algorithm-tagged verification).
 6. Approve prioritizing M02+M03 (Rust inventory/index/retrieval) vs M04 (unified Rust codec) vs M06/M07 (obstruction/future refinement) after M01 sign-off.
 
-## D010 — Bundled SQLite (`libsqlite3-sys 0.30.1`) via RAII wrapper in `src/aleph/ir/src/store.rs`
+## D010 — Bundled SQLite (`libsqlite3-sys 0.30.1`) via RAII wrapper in `src/alephir/src/store.rs`
 
-- **Decision:** Use offline-cached `libsqlite3-sys 0.30.1` (`features = ["bundled"]`) directly behind a minimal RAII wrapper inside `src/aleph/ir/src/store.rs`, changing crate lint from `#![forbid(unsafe_code)]` to `#![deny(unsafe_code)]` with `#[allow(unsafe_code)]` scoped strictly to `store.rs`.
+- **Decision:** Use offline-cached `libsqlite3-sys 0.30.1` (`features = ["bundled"]`) directly behind a minimal RAII wrapper inside `src/alephir/src/store.rs`, changing crate lint from `#![forbid(unsafe_code)]` to `#![deny(unsafe_code)]` with `#[allow(unsafe_code)]` scoped strictly to `store.rs`.
 - **Rationale:** Zero external DLL dependency, zero network access, compiles in ~18.8s release, maintains `SCHEMA_VERSION = 4` compatibility with `aleph_ir/index.py`, and keeps `expr.rs` / `outcome.rs` / `lib.rs` strictly safe and SQLite-independent.
 - **Note:** On this Windows host `CARGO_HOME` pointed to `C:\Users\a343o\source\repos\.cargo` while `libsqlite3-sys-0.30.1.crate` was cached in `$HOME\.cargo`.
 
@@ -103,7 +103,7 @@ AuthorityEffect: None. Baseline commit: `b6cd3b49c135dfc4da343b6476aa842c502682f
 
 ## D016 — First native Lean executable (`aleph-demand-check`) alongside Python & Rust
 
-- **Decision:** Keep Rust (`src/aleph/ir`) as the ingestion/SQLite/DAG engine, Python as the thin orchestration & experiment harness, and introduce a small pure-Lean-core executable (`omega_engine_one_aleph_ir/lean/DemandCheck.lean` → `aleph-demand-check.exe`) for finite demand-preservation and transition-stability checking with proved soundness/completeness lemmas (`[propext]` max).
+- **Decision:** Keep Rust (`src/alephir`) as the ingestion/SQLite/DAG engine, Python as the thin orchestration & experiment harness, and introduce a small pure-Lean-core executable (`omega_engine_one_aleph_ir/lean/DemandCheck.lean` → `aleph-demand-check.exe`) for finite demand-preservation and transition-stability checking with proved soundness/completeness lemmas (`[propext]` max).
 - **Rationale:** Establishes a verified Lean-to-native-executable path without attempting a premature full migration.
 
 ## D017 — Single-pass bottom-up `detect.py` normalization & C03 memory finding
@@ -111,7 +111,7 @@ AuthorityEffect: None. Baseline commit: `b6cd3b49c135dfc4da343b6476aa842c502682f
 - **Decision:** Keep `_normalized_subterms_fast` (single-pass `(norm, size)`) and cached head `type_key` lookups in `detect.py` (exact key/pair parity verified on C00/C01; `3.15×` faster / `4.32×` less RAM on C00).
 - **C03 finding:** Full 802-shard Aleph ingest (`55,060` decls, `1.09M` unique nodes) succeeded in `129.25 s` but reached **`1.26 GB` Peak RSS** because `ExprInterner` retains every `NodeShape` in memory for the full run. Bounded LRU shape cache + `last_insert_rowid()` optimization is the top engineering target before `C04/C05`.
 
-## D018 — Bounded per-declaration interner & `KEY_CACHE_LIMIT` in `src/aleph/ir/src/store.rs` (O2)
+## D018 — Bounded per-declaration interner & `KEY_CACHE_LIMIT` in `src/alephir/src/store.rs` (O2)
 
 - **Decision:** Replace the unbounded cross-declaration `ExprInterner` with a per-declaration `ExprInterner` + `local_row_cache`, plus a bounded `key_row_cache: HashMap<String, i64>` capped at `KEY_CACHE_LIMIT = 32_768`, and use `SqliteDb::last_insert_rowid()` when `db.changes() > 0` to skip redundant `SELECT` verification on newly inserted `expr_node` rows.
 - **Evidence:** On C03 (`55,060` decls, `1,093,269` unique `expr_node`s, `6,830,123` visits), Peak RSS fell from **`1,262.66 MB` → `77.36 MB` (`16.32×`)** and wall time improved from **`129.25 s` → `115.31 s` (`1.12×`)** with exact count parity, byte-identical DB size (`600,715,264 B`), `PRAGMA quick_check = ok`, and `0` FK violations. Rust tests (`15/15`) and cross-language compat + crash-recovery tests (`8/8`) pass.
@@ -123,7 +123,7 @@ AuthorityEffect: None. Baseline commit: `b6cd3b49c135dfc4da343b6476aa842c502682f
 
 ## D020 — Additive `decl_dep` / `decl_structural_sig` tables (`user_version=4`) & `coercion_stripped_key` dual slots
 
-- **Decision:** Add `decl_dep` and `decl_structural_sig` additively inside `src/aleph/ir/src/store.rs` while keeping `PRAGMA user_version = 4` (so existing schema-v4 readers remain compatible). Compute `peel_pi`, `conclusion_head`, `coercion_depth`, `stripped_type_key`, and `coercion_stripped_key` (with `collect_app_spine`, `remap_bvar` for dropped `BinderInfo = 3` binders, `is_coercion_leaf`, and dual-operator slots `op_bin`/`op_bin_inv`/`op_unary_inv`/`op_act`/`op_id`) in `src/aleph/ir/src/expr.rs`, exposing `analyze-families` and `deps` CLI commands and thin wrappers in `engine_client.py`.
+- **Decision:** Add `decl_dep` and `decl_structural_sig` additively inside `src/alephir/src/store.rs` while keeping `PRAGMA user_version = 4` (so existing schema-v4 readers remain compatible). Compute `peel_pi`, `conclusion_head`, `coercion_depth`, `stripped_type_key`, and `coercion_stripped_key` (with `collect_app_spine`, `remap_bvar` for dropped `BinderInfo = 3` binders, `is_coercion_leaf`, and dual-operator slots `op_bin`/`op_bin_inv`/`op_unary_inv`/`op_act`/`op_id`) in `src/alephir/src/expr.rs`, exposing `analyze-families` and `deps` CLI commands and thin wrappers in `engine_client.py`.
 - **Evidence:** `cargo test --offline` `19/19`; `pi`-peeling raised non-null head coverage `3.52×` (`C01-proofs`), `4.17×` (`C03-clean`), and `81.25×` (`M01-Mathlib`); `coercion_stripped_key` clustered real `Group`/`AddGroup` duals on `M01-Mathlib` (`mul_inv_cancel_right` ↔ `add_neg_cancel_right`, `inv_mul_cancel_right` ↔ `neg_add_cancel_right`) with zero hardcoded names.
 - **Constraint:** All family clusters carry `structural-lead-only-not-equivalence` and require Lean replay before any semantic equivalence claim.
 
@@ -159,3 +159,19 @@ AuthorityEffect: None. Baseline commit: `b6cd3b49c135dfc4da343b6476aa842c502682f
 
 - **Evidence:** In `scratch/dv03_multilaw_replay.lean` (`v4.36.0`, `ML_EXIT=0`, `0` warnings, `0` axioms across all `16` audited symbols), `5` generic derived proofs (`op_inv_cancel_right_derived`, `inv_op_cancel_right_derived`, `op_inv_cancel_left_derived`, `inv_op_cancel_left_derived`, `op_inv_rev_derived`) derive all `10` real `Group`/`AddGroup` Mathlib theorems strictly from primitive axioms (`assoc`, `left_id`/`right_id`, `left_inv`), with `op_inv_rev_derived` compositionally reusing `inv_op_cancel_left_derived` and `op_inv_cancel_right_derived`.
 - **Combined DV-03 Lean replay total:** `N = 40`, `K = 10`, `R = 40`, **`E_eliminated_lean_verified = 30`** (`C_R = 1.0`, `C_F = 4.0`), `0` axioms, `0` `sorry`.
+
+## D027 — Rename `src/aleph/ir` → `src/alephir` (2026-12-25)
+
+- **Decision:** The `aleph-ir` crate's canonical home is now `src/alephir`.
+  The intermediate `src/aleph/` level is removed; no shim or forwarding
+  directory remains at the old path. Crate name (`aleph-ir`), lib name
+  (`aleph_ir`) and binary name (`aleph-ir`) are unchanged.
+- **Rewiring:** `aleph_ir/engine_client.py` binary lookup and
+  `src/alephir/tests/inventory_parity.py` (default `--bin`, repo-root
+  `parents[3]`) point at the new path; living documents were mechanically
+  path-updated in the same pass. Historical records (this file's earlier
+  entries excepted by that mechanical update, the research merges in
+  `docs/`, and `atlas/ANA-000-ONE-ALEPH/paper_change_log.md`) keep their
+  as-was paths and are bannered or logged as historical.
+- **Evidence:** `omega_engine_one_aleph_ir/CLEANUP_LEDGER_2026-12-25.md`
+  (census, rename ledger, verification receipts on the renamed tree).

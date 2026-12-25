@@ -6,7 +6,7 @@ AuthorityEffect: None.
 ``parent`` drops the last component and fixes the empty path.
 The five-path witness matches
 ``atlas/papers/000_anomalon_cosmos/ANA-667-ALEPH-IR/lean4/ComponentBoundary.lean``
-and the production crate ``src/aleph/ir``. This module does not replace
+and the production crate ``src/alephir``. This module does not replace
 ``canon_module``.
 """
 from __future__ import annotations

@@ -165,7 +165,7 @@ From `omega_engine_one_aleph_ir`, equivalent module invocations use `python3 -m 
 - A direct equality licenses a claim about those expressions in the tested
   environment. It does not authorize deleting a source or changing owners.
 - `aleph_ir/component_boundary.py` is the five-path display/parent check.
-  Production Rust is `src/aleph/ir` (`aleph-ir`). The Lean statement is
+  Production Rust is `src/alephir` (`aleph-ir`). The Lean statement is
   `atlas/papers/000_anomalon_cosmos/ANA-667-ALEPH-IR/lean4/ComponentBoundary.lean`.
   `canon_module` keeps a quoted component that contains `.` as one
   component. `A.«B.C»` and `A.B.C` are different identities.

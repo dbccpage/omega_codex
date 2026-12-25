@@ -72,7 +72,7 @@ $state = Join-Path $env:LOCALAPPDATA 'AlephIR'
 New-Item -ItemType Directory -Force $state | Out-Null
 $db = Join-Path $state 'aleph.db'
 python -m pip install psutil
-cargo build --locked --release --manifest-path src/aleph/ir/Cargo.toml
+cargo build --locked --release --manifest-path src/alephir/Cargo.toml
 $toolchain = (Get-Content "$root\lean-toolchain" -Raw).Trim()
 elan toolchain install $toolchain
 $lean = (elan run $toolchain lean --print-prefix).Trim() + '\bin\lean.exe'

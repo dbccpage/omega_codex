@@ -15,7 +15,7 @@ Advance **Vertical A** (corpus acquisition, canonical expression DAG ingestion, 
 | `atlas/ANA-000-ONE-ALEPH/lean4/One` | `v4.33.0` | `35+` precompiled `.olean`s (`0.0.MinusOne` through `7.5.GenesisSupplyErasure`), including zero-axiom `0.0.MinusOne.lean` (`1,088` lines) and `4.0.ConstructiveSynthesis.lean` (`2,590` lines). **Working tree has pre-existing staged deletions and untracked files here — leave untouched.** | Read-only export of `One` `.olean`s into Vertical A; consolidate core `MinusOne` into `fm/lean/Aleph/` without modifying `ANA-000-ONE-ALEPH/`. |
 | `fm/lean/Math/MUB/.lake/packages/mathlib` | `v4.36.0` | **`8,731` precompiled Mathlib `.olean`s** (+ `486` Batteries/Aesop/MUB = `9,217`). Read-only `ExportIR.lean` probe succeeded on `Mathlib.Algebra.Group.Defs.olean`, but **reported theorem `mul_inv_cancel_right` as `"kind": "axiom"`** because Lean `4.36` module-system `.olean` files place private theorem bodies in sibling `.olean.private` shards (confirmed present on disk). The probe also exposed 6-deep typeclass projection chains (`Group.toDivInvMonoid → ... → instHMul`) and `Group`/`AddGroup` duplication. | Repair `ExportIR.lean` to handle `.olean.private` before ingesting a bounded Mathlib shard (zero Mathlib rebuild needed). |
 | `fm/lean/Math` & `fm/lean/External` | `v4.34.1` (OpenAI math intake) | `200,833` `.lean` files in `Math/` (`README.md` confirms `openai/math` intake + Omega Codex additions) and `28,059` `.lean` files in `External/` (Physlib, LeanQuantum, QCALean, etc.). | Scale read-only source inventory from `2,135` (`Math/Algebra`) to `≥10,000` files across core subjects; keep inventory strictly distinct from elaboration/verification. |
-| C03 SQLite (`55,060` decls) & `src/aleph/ir/src/store.rs` | Rust `1.99.0` | Bounded Peak RSS `77.36 MB`. However: (1) **`head_constant = NULL` on `40,302 / 48,871` (`82.5%`)** defs/theorems because `pi` telescopes are not peeled; (2) `deps_type`/`deps_body` live only inside `record_json` (unindexed); (3) `0 / 22,168` theorems have proof bodies. | Add `decl_dep` and `decl_structural_sig` tables (purely additive, preserving `user_version = 4`) exposing `conclusion_head`, `pi_depth`, `coercion_depth`, and `coercion_stripped_key`. |
+| C03 SQLite (`55,060` decls) & `src/alephir/src/store.rs` | Rust `1.99.0` | Bounded Peak RSS `77.36 MB`. However: (1) **`head_constant = NULL` on `40,302 / 48,871` (`82.5%`)** defs/theorems because `pi` telescopes are not peeled; (2) `deps_type`/`deps_body` live only inside `record_json` (unindexed); (3) `0 / 22,168` theorems have proof bodies. | Add `decl_dep` and `decl_structural_sig` tables (purely additive, preserving `user_version = 4`) exposing `conclusion_head`, `pi_depth`, `coercion_depth`, and `coercion_stripped_key`. |
 
 ```mermaid
 flowchart LR
@@ -71,7 +71,7 @@ flowchart LR
    - Detect sibling `<file>.private` (`v4.36.0` Lean module system) alongside `.olean`, merge private `thmInfo`/`defnInfo` over exported `axiomInfo` stubs so Mathlib theorems (`mul_inv_cancel_right`) are exported as `"kind": "theorem"` rather than `"axiom"`, and record `"module_private_checked": bool` in `extra`.
    - Add `--max-body-nodes N` guard for `--include-proofs` so oversized proof terms record `"body_omitted_reason": "body-node-budget"` instead of exhausting memory.
    - Preserve exact compatibility on `v4.33.0` `.olean`s (`Aleph`, `One`).
-2. **Modify `src/aleph/ir/src/expr.rs`, `src/aleph/ir/src/store.rs`, `src/aleph/ir/src/bin/aleph_ir.rs`, and `omega_engine_one_aleph_ir/aleph_ir/engine_client.py`:**
+2. **Modify `src/alephir/src/expr.rs`, `src/alephir/src/store.rs`, `src/alephir/src/bin/aleph_ir.rs`, and `omega_engine_one_aleph_ir/aleph_ir/engine_client.py`:**
    - Preserve `PRAGMA user_version = 4` backward compatibility with `aleph_ir/index.py` via two **additive** SQLite tables populated during batched Rust ingest:
      - `decl_dep(decl_id, target_name, slot)` (`'type' | 'body'`, indexed on `(target_name, decl_id)`).
      - `decl_structural_sig(decl_id, conclusion_head, pi_depth, coercion_depth, stripped_type_key, coercion_stripped_key, basis_hint)`.
@@ -128,8 +128,8 @@ flowchart LR
 
    ```powershell
    $env:CARGO_HOME = "$env:USERPROFILE\.cargo"
-   cargo test --offline --manifest-path src/aleph/ir/Cargo.toml
-   cargo build --release --offline --manifest-path src/aleph/ir/Cargo.toml
+   cargo test --offline --manifest-path src/alephir/Cargo.toml
+   cargo build --release --offline --manifest-path src/alephir/Cargo.toml
    ```
 
    - Verify all 15 existing + new `expr.rs`/`store.rs` tests pass (`#![deny(unsafe_code)]` preserved outside `store.rs`).
