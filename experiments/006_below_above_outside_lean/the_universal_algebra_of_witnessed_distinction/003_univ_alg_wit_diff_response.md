@@ -495,7 +495,7 @@ This is the subject of `004`.
 
 ---
 
-# 2. Review of the three papers
+## 2. Review of the three papers
 
 ## 2.1 `deepest_question_responses.md`
 
@@ -524,7 +524,7 @@ This is the subject of `004`.
 
 ## 2.2 `deepest_questions.md`
 
-### Serious logical / mathematical problems
+### Logic / Math Issues
 
 | Problem | Consequence / counterexample |
 | --- | --- |
@@ -542,7 +542,7 @@ This is the subject of `004`.
 | Transport relation is not a retraction | The later correction is right. A functional transport relation is a partial map. A retraction needs an admitted forgetting map and an equation such as $F(L(w))=w$. |
 | “Existential continuation” vs “token persistence” | $\rho=\{(w,v_1),(w,v_2)\}$ is invariant under $v_1\leftrightarrow v_2$. It establishes existence of a continuation, not unique selection or token persistence. |
 
-### What survives
+### What survives 1
 
 - Recognition and quotient identification are distinct.
 - Witnessed distinction and witnessed agreement are not logical complements.
@@ -559,7 +559,7 @@ This is the subject of `004`.
 
 ## 2.3 `paper_for_the_universal_algebra_of_witnessed_distinction.md`
 
-### Serious logical / mathematical problems
+### Logical / Mathematical problems
 
 | Problem | Consequence / counterexample |
 | --- | --- |
@@ -575,7 +575,7 @@ This is the subject of `004`.
 | Missing raw IR | The prompt requires raw grammar with representable ill-formed/stuck terms, separate `WF`, partial evaluation, and lowering. Most responses provide only prose or a shallow fragment. |
 | Overclaiming “universal” or “terminal” | `Terminal stable factor` is valid only in the declared factorization class. “Greatest admissible congruence” is valid only under the stated protected-set condition. “Universal calculus” is nowhere proved. |
 
-### What survives
+### What survives 2
 
 - Finite underdetermination of the initial data.
 - Conditional residual lower bound in the public-collapse branch.
@@ -589,7 +589,7 @@ This is the subject of `004`.
 
 ---
 
-# 3. RGB adversarial review — two rounds
+## 3. RGB adversarial review — two rounds
 
 ## Round 1 — attack / defense / adjudication
 
@@ -670,7 +670,7 @@ Remove “empty axioms” claims without receipts. Replace “universal operad�
 9. **The antibody list is not proved exhaustive.** It is an inventory relative to the supplied corpus, not a theorem that no other obstructions exist.
 10. **The operad question is not settled by listing structures.** The rewrite must state clearly that no operad is forced by the initial data and that conditional operads require an admitted demand.
 
-### Green team — defense
+### Green team — defense 1
 
 1. The rewrite explicitly restricts the underdetermination theorem to a declared finite relational class.
 2. The conditional residual result is correctly labeled and does not claim global minimality.
@@ -692,7 +692,7 @@ Remove “empty axioms” claims without receipts. Replace “universal operad�
 
 ---
 
-# 4. Antibody and operad inventory
+## 4. Antibody and operad inventory
 
 The inventory is relative to the supplied corpus. It is not claimed exhaustive of all possible mathematics.
 
