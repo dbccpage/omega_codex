@@ -5,7 +5,7 @@
 
 use pfp_operads::datum::Datum;
 use pfp_operads::families::layer4::{commitment, seal_chain, sha256_bytes};
-use pfp_operads::families::layer678::GRADE_CYCLE_DUALITY_PIN;
+use pfp_operads::families::layer678::{grade_cycle_duality, grade_cycle_duality_pin};
 use pfp_operads::families::{judge, CERTIFIED, REFUSED, TYPED_REFUSAL};
 use pfp_operads::host::Outcome;
 use serde_json::{json, Value};
@@ -104,7 +104,7 @@ fn wf18_dossier_replay_campaign_certifies_and_detects_pin_or_byte_drift() {
         "statement": "Replay the frozen dossier.",
         "dossier": {
             "grader": "cycle_duality",
-            "source_pins": {"cycle_duality": GRADE_CYCLE_DUALITY_PIN},
+            "source_pins": {"cycle_duality": grade_cycle_duality_pin()},
             "cells": cells,
         }
     });
@@ -243,8 +243,8 @@ fn wf35_proposal_channel_comparison_certifies_and_catches_label_claim() {
     ]);
     let budget = json!({"max_output_tokens": 256, "cap_microusd": 1});
     let arms = json!([
-        {"channel": "prompt", "checker_pin": GRADE_CYCLE_DUALITY_PIN, "budget": budget},
-        {"channel": "grammar_mask", "checker_pin": GRADE_CYCLE_DUALITY_PIN, "budget": budget}
+        {"channel": "prompt", "checker_pin": grade_cycle_duality_pin(), "budget": budget},
+        {"channel": "grammar_mask", "checker_pin": grade_cycle_duality_pin(), "budget": budget}
     ]);
     let task =
         json!({"statement": "Answer each weighted digraph item.", "items": items, "arms": arms});
@@ -499,4 +499,21 @@ fn wf51_exclusion_hypothesis_retest_certifies_and_refuses_empty_falsifier() {
         .to_string(),
     ));
     assert_eq!(bad["verdict"], REFUSED);
+}
+
+#[test]
+fn grade_cycle_duality_refuses_duplicate_json_keys() {
+    let item = Datum::parse(r#"{"n": 2, "edges": [[0, 1, 0]]}"#).unwrap();
+    assert_eq!(
+        grade_cycle_duality(&item, r#"{"potential":[0,0]}"#).unwrap(),
+        CERTIFIED
+    );
+    assert_eq!(
+        grade_cycle_duality(&item, r#"{"potential":[0,0],"potential":[0,0]}"#).unwrap(),
+        REFUSED
+    );
+    assert_eq!(
+        grade_cycle_duality_pin(),
+        pfp_operads::families::duality::pin()
+    );
 }

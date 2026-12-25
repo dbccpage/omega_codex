@@ -251,6 +251,26 @@ Pre-existing `dead_code` warnings appeared in dependency crates (`engine_functio
 
 Remaining open items after Entry 003: (a) live `SPK-001-D1` Round 1 dispatch (`BAOL-15` #2, fenced on model/budget/seed), (b) formal `Glue` equivalence (`BAOL-03` / `BAOL-15` #4), and (c) canonical `operad_canon` copy decision (`code/rust/protocol/` vs `src/omega_engine/operad_canon/`).
 
+## Entry 004 — Confirmed `006` Rust Seam Repairs (2026-12-25, branch `fix/006-rust-seams`)
+
+| # | `006` Seam | Entry 004 Disposition | Exact Repair & Cross-Estate Notes |
+|---:|---|---|---|
+| 1 | Duplicated Farkas grader (`duality.rs` vs `layer678.rs`) | **REPAIRED** | Removed hard-coded `GRADE_CYCLE_DUALITY_PIN` and `serde_json` duplicate grader from `pfp_operads/families/layer678.rs`; added `grade_cycle_duality_pin()` delegating to `duality::pin()`, delegated `grade_cycle_duality()` directly to `duality::Item::read` + `duality::grade`, updated `tests/layers678.rs`, and added `grade_cycle_duality_refuses_duplicate_json_keys`. |
+| 2 | Two-signal disagreement (`immune_port.rs` `decide()`) | **STALE / FIXED on `main`** | Already resolved prior to Entry 003 (`immune_port.rs:393–395`). |
+| 3 | Shadowed duplicate `op_id` (`compose.rs:242`) | **REPAIRED** | Extracted `collect_unique_ops()` returning `DUPLICATE_OPERATION` fail-closed on duplicate `op_id`; added `compose_refuses_duplicate_op_id`. Preserved `"max_ops must be0..4; at most128 ordered inputs"` verbatim for `compose_goldens.json`. |
+| 4 | Four `Status::Proposed` entries (`operad_canon/types.rs:176,407,479,611`) | **BLOCKED ON CROSS-ESTATE MIGRATIONS (honestly retained `Proposed`)** | `operad_colour` requires migrating `engine_operad_theory::OperadColour` (`oeas_workflow_operad.rs:378` uses `"AuditFinding"`); `residual_effect` requires reconciling `operad_data_type.yaml` and Python enum; `contractive_meta_operad_residual` requires updating 8 `.agents/skills/*/SKILL.md` files; `runtime_action` requires updating Python `RuntimeAction`. Left `Status::Proposed` rather than falsely marking `Settled`. |
+| 5a | Shallow witnessing (`workflow_quotient.rs`) | **REPAIRED** | Added `TreeCompositionWitness::verify_chain()` covering every 3-stage window and `composition_witnesses: Vec<TreeCompositionWitness>` on `QuotientClassRepresentative` (retaining `composition_witness` as the first window for compatibility); added `test_verify_chain_covers_all_windows_and_refuses_late_mismatch`. |
+| 5b | Dead `BoundaryRecord<hex>` stanzas (`omega_operads/`) | **REPAIRED** | Removed all 9 unused `BoundaryRecord<hex>` / `BoundaryError<hex>` / `l4_boundary_tests_<hex>` blocks across `estate.rs`, `graph.rs`, `immune_guards.rs`, `immune_ports.rs`, `operad_runtime.rs`, `planar.rs`, `policy.rs`, `skill_garden.rs`, and `workflow.rs`, preserving real unit tests (`operad_runtime::tests`, `planar::colour_admission`). |
+| 6 | Scaling bounds / monolithic inventory (`compose.rs`) | **SLICING HELPER ADDED** | Added `slice_inventory_for_goal()` (backward-reachable cone from `goal`, refusing duplicate `op_id`s) and `compose_sliced()` delegating to `compose()` while keeping `MAX_COMPOSE_OPS = 4` and `MAX_COMPOSE_INPUTS = 128` intact; added `compose_sliced_prunes_irrelevant_ops_and_preserves_result`. |
+
+Post-repair offline `cargo test` receipts (`CARGO_TARGET_DIR=code/rust/target`, sequential):
+
+| Package | Result |
+|---|---|
+| `omega_operad_canon` | exit `0` — **12 passed, 0 failed, 0 ignored** (15.62s) |
+| `omega_operads` | exit `0` — **84 passed, 0 failed, 0 ignored** (14 binaries/doc-tests, 16.78s; `-9` dead `l4_boundary_tests_*`, `+2` `compose`, `+1` `verify_chain`) |
+| `pfp_operads` | exit `0` — **1,306 passed, 0 failed, 0 ignored** (73 binaries/doc-tests, 44s; `+1` `grade_cycle_duality_refuses_duplicate_json_keys`) |
+
 ## Claim hygiene
 
 1. **What this supports:** an executed v4 host replay runner with F1–F3

@@ -8,28 +8,28 @@
 //! (`status: REFUSED`), not a transport failure. The goldens in
 //! `tests/omega_operads/fixtures/compose_goldens.json` were frozen from the Python.
 
-use serde::Deserialize;
+use serde::{Deserialize, Serialize};
 use serde_json::{json, Value};
 use std::collections::{BTreeMap, BTreeSet};
 
 pub const MAX_COMPOSE_OPS: i64 = 4;
 pub const MAX_COMPOSE_INPUTS: usize = 128;
 
-#[derive(Deserialize)]
+#[derive(Clone, Deserialize, Serialize)]
 struct Inventory {
     #[serde(default)]
     subcolours: BTreeMap<String, Vec<String>>,
     skills: Vec<Skill>,
 }
 
-#[derive(Deserialize)]
+#[derive(Clone, Deserialize, Serialize)]
 struct Skill {
     ops: Vec<Op>,
     #[serde(default)]
     anti_ops: Vec<Guard>,
 }
 
-#[derive(Clone, Deserialize)]
+#[derive(Clone, Deserialize, Serialize)]
 struct Op {
     op_id: String,
     #[serde(default)]
@@ -39,7 +39,7 @@ struct Op {
     binding: Option<Value>,
 }
 
-#[derive(Deserialize)]
+#[derive(Clone, Deserialize, Serialize)]
 struct Guard {
     op_id: String,
     guards: String,
@@ -224,6 +224,91 @@ fn refused(code: &str, message: String) -> Value {
     json!({"status": "REFUSED", "code": code, "message": message})
 }
 
+fn collect_unique_ops(inventory: &Inventory) -> Result<BTreeMap<String, Op>, String> {
+    let mut all_ops: BTreeMap<String, Op> = BTreeMap::new();
+    for skill in &inventory.skills {
+        for op in &skill.ops {
+            if all_ops.insert(op.op_id.clone(), op.clone()).is_some() {
+                return Err(format!("duplicate op_id {}", op.op_id));
+            }
+        }
+    }
+    Ok(all_ops)
+}
+
+/// Filter an inventory down to the backward-reachable ops/skills needed for `goal`
+/// (and declared `inputs`), refusing duplicate `op_id`s fail-closed.
+pub fn slice_inventory_for_goal(
+    inventory_json: &str,
+    inputs: &[String],
+    goal: &str,
+) -> Result<String, String> {
+    let inventory: Inventory =
+        serde_json::from_str(inventory_json).map_err(|e| format!("INVENTORY_INVALID: {e}"))?;
+    let all_ops =
+        collect_unique_ops(&inventory).map_err(|msg| format!("DUPLICATE_OPERATION: {msg}"))?;
+
+    let mut needed: BTreeSet<String> = BTreeSet::new();
+    needed.insert(goal.to_owned());
+    loop {
+        let before = needed.len();
+        for op in all_ops.values() {
+            if needed.contains(&op.output) {
+                needed.extend(op.inputs.iter().cloned());
+            }
+        }
+        if needed.len() == before {
+            break;
+        }
+    }
+    let _ = inputs;
+
+    let mut skills = Vec::new();
+    for skill in inventory.skills {
+        let ops: Vec<Op> = skill
+            .ops
+            .into_iter()
+            .filter(|op| needed.contains(&op.output))
+            .collect();
+        if !ops.is_empty() {
+            let kept_ids: BTreeSet<&str> = ops.iter().map(|o| o.op_id.as_str()).collect();
+            let anti_ops: Vec<Guard> = skill
+                .anti_ops
+                .into_iter()
+                .filter(|g| kept_ids.contains(g.guards.as_str()))
+                .collect();
+            skills.push(Skill { ops, anti_ops });
+        }
+    }
+    let sliced = Inventory {
+        subcolours: inventory.subcolours,
+        skills,
+    };
+    serde_json::to_string(&sliced).map_err(|e| format!("INVENTORY_SERIALIZE_FAILED: {e}"))
+}
+
+/// Slice an inventory to the backward-reachable cone of `goal`, then delegate to [`compose`]
+/// while keeping `MAX_COMPOSE_OPS` and `MAX_COMPOSE_INPUTS` intact.
+pub fn compose_sliced(
+    inventory_json: &str,
+    inputs: &[String],
+    goal: &str,
+    max_ops: &Value,
+    bound_only: bool,
+) -> Result<Value, String> {
+    let sliced = match slice_inventory_for_goal(inventory_json, inputs, goal) {
+        Ok(s) => s,
+        Err(e) if e.starts_with("DUPLICATE_OPERATION: ") => {
+            return Ok(refused(
+                "DUPLICATE_OPERATION",
+                e.trim_start_matches("DUPLICATE_OPERATION: ").to_owned(),
+            ));
+        }
+        Err(e) => return Err(e),
+    };
+    compose(&sliced, inputs, goal, max_ops, bound_only)
+}
+
 /// Compose over a decoded inventory. `max_ops` is the raw JSON value so a
 /// non-integer is refused the way Python refused `type(max_ops) is not int`.
 pub fn compose(
@@ -235,13 +320,10 @@ pub fn compose(
 ) -> Result<Value, String> {
     let inventory: Inventory =
         serde_json::from_str(inventory_json).map_err(|e| format!("INVENTORY_INVALID: {e}"))?;
-    // Python built a dict by op id, so a later duplicate replaces an earlier one.
-    let mut all_ops: BTreeMap<String, Op> = BTreeMap::new();
-    for skill in &inventory.skills {
-        for op in &skill.ops {
-            all_ops.insert(op.op_id.clone(), op.clone());
-        }
-    }
+    let all_ops = match collect_unique_ops(&inventory) {
+        Ok(ops) => ops,
+        Err(msg) => return Ok(refused("DUPLICATE_OPERATION", msg)),
+    };
     let mut ports: BTreeSet<String> = BTreeSet::new();
     for op in all_ops.values() {
         ports.extend(op.inputs.iter().cloned());
@@ -452,5 +534,40 @@ mod tests {
             t.python_key(),
             "{\"args\": [\"C\\u00e9\", {\"args\": [], \"op\": \"q\"}], \"op\": \"p\"}"
         );
+    }
+
+    #[test]
+    fn compose_refuses_duplicate_op_id() {
+        let dup_inv = r#"{"skills":[
+            {"ops":[{"op_id":"dup","inputs":["Code"],"output":"Audit","binding":"x"}]},
+            {"ops":[{"op_id":"dup","inputs":["Paper"],"output":"Audit","binding":"y"}]}
+        ]}"#;
+        let out = compose(dup_inv, &["Code".into()], "Audit", &json!(4), false).unwrap();
+        assert_eq!(out["status"], "REFUSED");
+        assert_eq!(out["code"], "DUPLICATE_OPERATION");
+        let sliced =
+            compose_sliced(dup_inv, &["Code".into()], "Audit", &json!(4), false).unwrap();
+        assert_eq!(sliced["status"], "REFUSED");
+        assert_eq!(sliced["code"], "DUPLICATE_OPERATION");
+    }
+
+    #[test]
+    fn compose_sliced_prunes_irrelevant_ops_and_preserves_result() {
+        let noisy_inv = r#"{"skills":[
+            {"ops":[{"op_id":"pair","inputs":["Code","Code"],"output":"Audit","binding":null},
+                    {"op_id":"b","inputs":["Paper"],"output":"Code","binding":"x"},
+                    {"op_id":"a","inputs":["Paper"],"output":"Code","binding":null}],
+             "anti_ops":[{"op_id":"g","guards":"pair"}]},
+            {"ops":[{"op_id":"noise","inputs":["Proof"],"output":"Ledger","binding":"z"}],
+             "anti_ops":[{"op_id":"ng","guards":"noise"}]}
+        ]}"#;
+        let inputs = vec!["Paper".to_owned(), "Code".to_owned()];
+        let sliced = slice_inventory_for_goal(noisy_inv, &inputs, "Audit").unwrap();
+        assert!(!sliced.contains("\"noise\""));
+        assert!(!sliced.contains("\"ng\""));
+        let full_out = compose(noisy_inv, &inputs, "Audit", &json!(4), false).unwrap();
+        let sliced_out = compose_sliced(noisy_inv, &inputs, "Audit", &json!(4), false).unwrap();
+        assert_eq!(sliced_out, full_out);
+        assert_eq!(sliced_out["status"], "COMPOSED");
     }
 }

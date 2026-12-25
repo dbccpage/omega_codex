@@ -122,6 +122,15 @@ impl TreeCompositionWitness {
             right_composite: Some(composite_sig),
         })
     }
+
+    /// Verify every adjacent 3-stage window across the full stage chain.
+    pub fn verify_chain(stages: &[WorkflowStageSpec]) -> Result<Vec<Self>, Refusal> {
+        let mut witnesses = Vec::new();
+        for window in stages.windows(3) {
+            witnesses.push(Self::verify_sequential(&window[0], &window[1], &window[2])?);
+        }
+        Ok(witnesses)
+    }
 }
 
 /// Candidate workflow submitted for quotienting.
@@ -143,6 +152,8 @@ pub struct QuotientClassRepresentative {
     pub canonical_trace_sha256: String,
     pub collapsed_member_ids: Vec<String>,
     pub composition_witness: Option<TreeCompositionWitness>,
+    #[serde(default)]
+    pub composition_witnesses: Vec<TreeCompositionWitness>,
 }
 
 /// Summary report of quotienting a workflow population.
@@ -273,17 +284,9 @@ impl OperationalWorkflowQuotient {
                 .map(|(w, _)| w.workflow_id.clone())
                 .collect();
 
-            // Emit TreeCompositionWitness if representative has >= 3 stages
-            let witness = if rep_stages.len() >= 3 {
-                TreeCompositionWitness::verify_sequential(
-                    &rep_stages[0],
-                    &rep_stages[1],
-                    &rep_stages[2],
-                )
-                .ok()
-            } else {
-                None
-            };
+            // Emit sequential associativity witnesses covering every 3-stage window.
+            let witnesses = TreeCompositionWitness::verify_chain(&rep_stages)?;
+            let witness = witnesses.first().cloned();
 
             for (idx, (wf, _)) in members.into_iter().enumerate() {
                 if idx != rep_idx {
@@ -297,6 +300,7 @@ impl OperationalWorkflowQuotient {
                 canonical_trace_sha256: trace_digest,
                 collapsed_member_ids: member_ids,
                 composition_witness: witness,
+                composition_witnesses: witnesses,
             });
         }
 
