@@ -1,0 +1,17 @@
+schema_version: omega.worldbuilding.fictional_apparatus.v1
+kind: real_agency_mission_center
+parent_organization: Central Intelligence Agency (CIA)
+provenance:
+  real_world_component: true
+  facts_basis: public record (official agency publications and official histories)
+  authority_effect: None
+  status: standby
+  fictional_layer: in_world_role only; the real_world_scope field is public fact
+department:
+  bureau_number: 4
+  slug: b04_counterproliferation_mission_center
+  name_en: Counterproliferation Mission Center
+  real_world_scope: >-
+    The cross-directorate center on weapons of mass destruction proliferation; absorbed the earlier Weapons Intelligence, Nonproliferation, and Arms Control Center (WINPAC) lineage.
+  in_world_role: >-
+    FICTIONAL (in-world, standby/unhooked): none assigned; recorded for structural completeness of the real Agency. Documentation only.

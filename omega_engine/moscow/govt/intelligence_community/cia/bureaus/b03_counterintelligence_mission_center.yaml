@@ -1,0 +1,17 @@
+schema_version: omega.worldbuilding.fictional_apparatus.v1
+kind: real_agency_mission_center
+parent_organization: Central Intelligence Agency (CIA)
+provenance:
+  real_world_component: true
+  facts_basis: public record (official agency publications and official histories)
+  authority_effect: None
+  status: standby
+  fictional_layer: in_world_role only; the real_world_scope field is public fact
+department:
+  bureau_number: 3
+  slug: b03_counterintelligence_mission_center
+  name_en: Counterintelligence Mission Center
+  real_world_scope: >-
+    The cross-directorate center for counterintelligence: detecting and defeating foreign intelligence services' penetration of the Agency and the US government (lineage to the CI Staff once headed by James Angleton).
+  in_world_role: >-
+    FICTIONAL (in-world, standby/unhooked): the mirror most often compared with the NKVD Circus directorate's mole-hunting remit; the two are distinct organs in distinct estates and neither consumes the other's artifacts. Documentation only.

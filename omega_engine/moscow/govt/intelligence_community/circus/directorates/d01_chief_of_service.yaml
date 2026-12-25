@@ -1,0 +1,18 @@
+schema_version: omega.worldbuilding.fictional_apparatus.v1
+kind: real_agency_directorate
+parent_organization: Secret Intelligence Service (SIS / MI6) — "the Circus" (in-world designation)
+provenance:
+  real_world_component: true
+  facts_basis: public record (official histories, the Intelligence Services Act 1994 framework, and published scholarship)
+  authority_effect: None
+  status: standby
+  fictional_layer: in_world_role only; where the real Service does not publish its internal structure, the file says so instead of inventing detail
+directorate:
+  directorate_number: 1
+  slug: d01_chief_of_service
+  name_en: Office of the Chief of the Secret Intelligence Service ("C")
+  historical_public_record: false
+  real_world_scope: >-
+    SIS is headed by the Chief, traditionally known by the single letter "C" (from the first Chief, Mansfield Smith-Cumming, who signed in green ink — a tradition retained). The Chief is appointed by and reports to the Foreign Secretary, is accountable to Parliament through the Intelligence and Security Committee, and sits within the Joint Intelligence Committee machinery. Headquarters is at 85 Albert Embankment (Vauxhall Cross), London, since 1994. Blaise Metreweli became Chief in October 2025, the first woman to hold the post.
+  in_world_role: >-
+    FICTIONAL (in-world, standby/unhooked): the Circus's single signature authority in narrative terms; in Moscow's build it signs nothing and routes nothing. Documentation only.

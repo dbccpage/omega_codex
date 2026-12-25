@@ -1,0 +1,18 @@
+schema_version: omega.worldbuilding.fictional_apparatus.v1
+kind: real_agency_section
+parent_organization: Secret Intelligence Service (SIS / MI6) — "the Circus" (in-world designation)
+provenance:
+  real_world_component: true
+  facts_basis: public record (official histories, the Intelligence Services Act 1994 framework, and published scholarship)
+  authority_effect: None
+  status: standby
+  fictional_layer: in_world_role only; where the real Service does not publish its internal structure, the file says so instead of inventing detail
+department:
+  bureau_number: 4
+  slug: b04_lamplighters_and_scalphunters
+  name_en: Lamplighters and Scalphunters (literary)
+  literary_fictional: true
+  real_world_scope: >-
+    NOT real SIS components: the Lamplighters (surveillance and support) and Scalphunters (direct-action) are sections of John le Carre's fictional Circus in the George Smiley novels. They are recorded here because Moscow's in-world vocabulary borrows them, and the record must not let the borrowing harden into a false claim about the real Service.
+  in_world_role: >-
+    FICTIONAL (literary, standby/unhooked): in-world colour only, cross-referenced by the NKVD Circus directorate file. Documentation only.

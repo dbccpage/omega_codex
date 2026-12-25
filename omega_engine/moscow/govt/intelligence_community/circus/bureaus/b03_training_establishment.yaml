@@ -1,0 +1,18 @@
+schema_version: omega.worldbuilding.fictional_apparatus.v1
+kind: real_agency_section
+parent_organization: Secret Intelligence Service (SIS / MI6) — "the Circus" (in-world designation)
+provenance:
+  real_world_component: true
+  facts_basis: public record (official histories, the Intelligence Services Act 1994 framework, and published scholarship)
+  authority_effect: None
+  status: standby
+  fictional_layer: in_world_role only; where the real Service does not publish its internal structure, the file says so instead of inventing detail
+department:
+  bureau_number: 3
+  slug: b03_training_establishment
+  name_en: Training Establishment (Fort Monckton)
+  literary_fictional: false
+  real_world_scope: >-
+    SIS's training establishment at Fort Monckton, Gosport, is a matter of public record (acknowledged in official and parliamentary material); course content is not public and is not described here.
+  in_world_role: >-
+    FICTIONAL (in-world, standby/unhooked): none assigned beyond the record. Documentation only.

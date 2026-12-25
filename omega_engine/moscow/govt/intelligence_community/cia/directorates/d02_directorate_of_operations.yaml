@@ -1,0 +1,17 @@
+schema_version: omega.worldbuilding.fictional_apparatus.v1
+kind: real_agency_directorate
+parent_organization: Central Intelligence Agency (CIA)
+provenance:
+  real_world_component: true
+  facts_basis: public record (official agency publications and official histories)
+  authority_effect: None
+  status: standby
+  fictional_layer: in_world_role only; the real_world_scope field is public fact
+directorate:
+  directorate_number: 2
+  slug: d02_directorate_of_operations
+  name_en: Directorate of Operations
+  real_world_scope: >-
+    The clandestine service: human intelligence (HUMINT) collection, covert action under presidential findings, and liaison with foreign services. Known before 2005 as the Directorate of Plans and then the National Clandestine Service (2005-2015) before reverting to Directorate of Operations.
+  in_world_role: >-
+    FICTIONAL (in-world, standby/unhooked): models field-collection proposals as narrative artifacts for council review. It conducts no operations; documentation only.

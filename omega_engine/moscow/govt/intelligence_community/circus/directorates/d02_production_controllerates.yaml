@@ -1,0 +1,18 @@
+schema_version: omega.worldbuilding.fictional_apparatus.v1
+kind: real_agency_directorate
+parent_organization: Secret Intelligence Service (SIS / MI6) — "the Circus" (in-world designation)
+provenance:
+  real_world_component: true
+  facts_basis: public record (official histories, the Intelligence Services Act 1994 framework, and published scholarship)
+  authority_effect: None
+  status: standby
+  fictional_layer: in_world_role only; where the real Service does not publish its internal structure, the file says so instead of inventing detail
+directorate:
+  directorate_number: 2
+  slug: d02_production_controllerates
+  name_en: Production Controllerates (geographic controllerates, historical)
+  historical_public_record: true
+  real_world_scope: >-
+    The classical SIS structure, as established in official histories and published scholarship: geographic Controllerates (Western European, Eastern European / Soviet Bloc, Middle Eastern, Far Eastern, Americas, and later Africa and Global Issues) directing overseas stations, with numbered Production (P) sections beneath them. This controllerate structure is historical; the Service does not publish its current internal directorate structure.
+  in_world_role: >-
+    FICTIONAL (in-world, standby/unhooked): the historical map is kept as the Circus's narrative skeleton. Any finer modern structure in-world would be invention and is therefore not asserted here. Documentation only.

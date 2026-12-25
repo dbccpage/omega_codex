@@ -1,0 +1,17 @@
+schema_version: omega.worldbuilding.fictional_apparatus.v1
+kind: real_agency_directorate
+parent_organization: Central Intelligence Agency (CIA)
+provenance:
+  real_world_component: true
+  facts_basis: public record (official agency publications and official histories)
+  authority_effect: None
+  status: standby
+  fictional_layer: in_world_role only; the real_world_scope field is public fact
+directorate:
+  directorate_number: 3
+  slug: d03_directorate_of_science_and_technology
+  name_en: Directorate of Science and Technology
+  real_world_scope: >-
+    Technical collection and technical support to operations: develops and applies scientific and engineering capabilities, including technical surveillance, disguise/forgery support historically, and analysis of foreign weapons systems (lineage includes the U-2 and CORONA-era technical programs).
+  in_world_role: >-
+    FICTIONAL (in-world, standby/unhooked): reviews technical claims in dossiers for feasibility before other organs cite them. Documentation only; no runtime wiring.

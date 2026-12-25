@@ -1,0 +1,18 @@
+schema_version: omega.worldbuilding.fictional_apparatus.v1
+kind: real_agency_directorate
+parent_organization: Secret Intelligence Service (SIS / MI6) — "the Circus" (in-world designation)
+provenance:
+  real_world_component: true
+  facts_basis: public record (official histories, the Intelligence Services Act 1994 framework, and published scholarship)
+  authority_effect: None
+  status: standby
+  fictional_layer: in_world_role only; where the real Service does not publish its internal structure, the file says so instead of inventing detail
+directorate:
+  directorate_number: 4
+  slug: d04_counter_intelligence_sections
+  name_en: Counter-Intelligence Sections (Section V and Section IX, historical)
+  historical_public_record: true
+  real_world_scope: >-
+    Section V was SIS's wartime and early-Cold-War counter-intelligence section (Felix Cowgill its best-known chief); Section IX, formed in 1944 for Soviet counter-intelligence, was headed by Kim Philby — later exposed as a Soviet penetration agent, the defining counter-intelligence failure in the Service's public history (the Cambridge Five). Both sections are historical; their modern successors are not publicly described.
+  in_world_role: >-
+    FICTIONAL (in-world, standby/unhooked): this is the historical root of the 'Circus' mole-hunting theme. The separate NKVD file nkvd/directorates/02_directorate_circus.yaml is a fictional CCRIC directorate staffed with Le Carre characters; it is NOT this organ and stays untouched. Documentation only.

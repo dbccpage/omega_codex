@@ -1,0 +1,17 @@
+schema_version: omega.worldbuilding.fictional_apparatus.v1
+kind: real_agency_directorate
+parent_organization: Central Intelligence Agency (CIA)
+provenance:
+  real_world_component: true
+  facts_basis: public record (official agency publications and official histories)
+  authority_effect: None
+  status: standby
+  fictional_layer: in_world_role only; the real_world_scope field is public fact
+directorate:
+  directorate_number: 1
+  slug: d01_directorate_of_analysis
+  name_en: Directorate of Analysis
+  real_world_scope: >-
+    The CIA's analytic arm: career analysts who produce all-source finished intelligence, including the President's Daily Brief. One of the five directorates created in the Agency's modern form (lineage to the 1947 founding under the National Security Act; current five-directorate structure dates to the 2015 reorganization).
+  in_world_role: >-
+    FICTIONAL (in-world, standby/unhooked): Moscow's mirror desk for finished analytic product; reviews research dossiers for analytic tradecraft failures before they reach the clearinghouse. Documentation only; no runtime wiring.
