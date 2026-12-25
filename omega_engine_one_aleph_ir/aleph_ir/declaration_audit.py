@@ -18,11 +18,12 @@ import tempfile
 from .corpus_pipeline import _artifact_hash, _sha256_file
 from .inventory import canon_module, components_from_relpath, display_module, parse_imports
 
-PACKAGE = Path(__file__).resolve().parents[1]
-TOOLS = PACKAGE / "declaration_tools"
+REPO_ROOT = Path(__file__).resolve().parents[2]
+PACKAGE = REPO_ROOT / "fm" / "lean" / "AlephIR"
+TOOLS = PACKAGE / "DeclarationTools"
 TOOLCHAIN = (TOOLS / "lean-toolchain").read_text().strip().split(":v")[-1]
 SCHEMA = "aleph-ir-declaration-audit/v1"
-ENTRYPOINTS = {"lean.DemandCheck", "lean.ExportIR"}
+ENTRYPOINTS = {"DemandCheck", "ExportIR", "lean.DemandCheck", "lean.ExportIR"}
 PROBES = {"graph": "GraphAuditProbe", "duplicates": "DuplicateAuditProbe"}
 
 
@@ -39,14 +40,14 @@ def discover(root: Path) -> list[Source]:
     """Inventory the source tree, separating evidence and test environments."""
     sources = []
     for directory, subdirs, files in os.walk(root):
-        subdirs[:] = sorted(d for d in subdirs if not d.startswith(".") and d != TOOLS.name)
+        subdirs[:] = sorted(d for d in subdirs if not d.startswith(".") and d not in {TOOLS.name, "declaration_tools"})
         for file in sorted(files):
             if not file.endswith(".lean"):
                 continue
             path = (Path(directory) / file).relative_to(root)
-            if path.parts[:2] == ("pilot", "evidence"):
+            if path.parts[:2] == ("pilot", "evidence") or path.parts[0] in {"Pilot", "pilot"}:
                 category = "historical"
-            elif path.parts[0] == "tests":
+            elif path.parts[0] in {"Fixtures", "fixtures", "tests"}:
                 category = "fixture"
             else:
                 category = "live"

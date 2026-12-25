@@ -21,7 +21,7 @@ From `omega_engine_one_aleph_ir`, with Lean available through Elan or an explici
 python3 -m aleph_ir.declaration_audit --out /path/to/audit/declarations.json
 ```
 
-`declaration_tools/lake-manifest.json` pins Mathlib, LeanGraph and Cli. The optional audit uses Lean 4.35.0 alongside the Lean 4.33.0 demand-check package. This LeanGraph revision declares Lean 4.37.0-rc1 for its own standalone package. Its library and the two audit probes built with the audit's Lean 4.35.0 and Cli pins. The manifest now targets uw-math-ai/lean-graph at the original revision. The new endpoint returned HTTP 404 here. The old repository still supplied exactly that revision. See the fallback below.
+`../fm/lean/AlephIR/DeclarationTools/lake-manifest.json` pins Mathlib, LeanGraph and Cli. The optional audit uses Lean 4.35.0 alongside the demand-check package in `fm/lean/AlephIR`. This LeanGraph revision declares Lean 4.37.0-rc1 for its own standalone package. Its library and the two audit probes built with the audit's Lean 4.35.0 and Cli pins. The manifest now targets uw-math-ai/lean-graph at the original revision. The new endpoint returned HTTP 404 here. The old repository still supplied exactly that revision. See the fallback below.
 
 For a full replay, prepare Lean 4.35.0 artifacts for the historical Aleph and InformationTheory imports. Include roots for the short module names imported by the pilot, such as `ReportFiberDescent`. The source checkout used for the recorded run is given below. The repository verifier's `compile_order` in `fm/lean/verification/check_lean_statements.py` is a reference for resolving those module roots. Use isolated artifact directories to avoid reusing Lean 4.33.0 artifacts for this audit.
 
@@ -121,7 +121,7 @@ If the successor URL remains unavailable, the following session-only Git configu
 $env:GIT_CONFIG_COUNT = '1'
 $env:GIT_CONFIG_KEY_0 = 'url.https://github.com/aurasoph/lean-graph.git.insteadOf'
 $env:GIT_CONFIG_VALUE_0 = 'https://github.com/uw-math-ai/lean-graph.git'
-Set-Location declaration_tools
+Set-Location ../fm/lean/AlephIR/DeclarationTools
 lake build AlephAuditProbes
 git -C .lake/packages/leanGraph rev-parse HEAD
 ```

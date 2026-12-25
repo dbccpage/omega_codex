@@ -69,5 +69,24 @@ pub fn write_run_artifacts(
     let ab_dir = out_dir.join("antibodies");
     write_atomic(&ab_dir.join("registry.jsonl"), &reg_lines)?;
     write_atomic(&ab_dir.join("registry_head.json"), &head_json)?;
+
+    // Preserve full redacted seat replies for human review (non-authoritative).
+    let rdir = out_dir.join("replies");
+    write_atomic(
+        &rdir.join("constructor.md"),
+        &redact_secrets(&output.forge.begemot_reply.text, secrets),
+    )?;
+    for (idx, rep) in output.forge.opposer_replies.iter().enumerate() {
+        write_atomic(
+            &rdir.join(format!("opposer_{idx}.md")),
+            &redact_secrets(&rep.text, secrets),
+        )?;
+    }
+    if let Some(rep) = &output.forge.woland_reply {
+        write_atomic(
+            &rdir.join("adjudicator.md"),
+            &redact_secrets(&rep.text, secrets),
+        )?;
+    }
     Ok(())
 }

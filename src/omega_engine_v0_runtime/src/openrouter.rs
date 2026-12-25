@@ -128,12 +128,34 @@ impl ModelPort for LiveHttpModelPort {
             )
         })?;
         let body = Self::build_request_body(&meta.slug, prompt, meta.max_output_tokens);
+        // Write request JSON to a temp file so large prompts never hit Windows argv limits.
+        // The API key stays exclusively on stdin via `curl --config -`.
+        let body_path = std::env::temp_dir().join(format!(
+            "omega_v0_req_{}_{}.json",
+            std::process::id(),
+            std::time::SystemTime::now()
+                .duration_since(std::time::UNIX_EPOCH)
+                .map(|d| d.as_nanos())
+                .unwrap_or(0)
+        ));
+        std::fs::write(&body_path, body.as_bytes()).map_err(|e| {
+            ProviderFailure::new(
+                ProviderErrorKind::ProviderError,
+                format!("temp request write failed: {e}"),
+            )
+        })?;
+        let data_arg = format!("@{}", body_path.display());
         let auth_hdr = format!("Authorization: Bearer {}", secret.expose());
         let curl_cfg = format!(
             "url = \"{}\"\nrequest = \"POST\"\nheader = \"Content-Type: application/json\"\nheader = \"{}\"\nheader = \"X-Title: omega-engine-v0\"\n",
             meta.endpoint, auth_hdr
         );
-        let mut child = Command::new("curl")
+        let t0 = std::time::Instant::now();
+        eprintln!(
+            "[omega-v0] calling seat={} model={} max_tokens={} timeout={}s",
+            seat.name, seat.model_id, meta.max_output_tokens, self.timeout_secs
+        );
+        let child_res = Command::new("curl")
             .args([
                 "--silent",
                 "--show-error",
@@ -144,22 +166,28 @@ impl ModelPort for LiveHttpModelPort {
                 "--config",
                 "-",
                 "--data-binary",
-                &body,
+                &data_arg,
             ])
             .stdin(Stdio::piped())
             .stdout(Stdio::piped())
             .stderr(Stdio::piped())
-            .spawn()
-            .map_err(|e| {
-                ProviderFailure::new(
+            .spawn();
+        let mut child = match child_res {
+            Ok(c) => c,
+            Err(e) => {
+                let _ = std::fs::remove_file(&body_path);
+                return Err(ProviderFailure::new(
                     ProviderErrorKind::ProviderError,
                     redact_secrets(&format!("curl spawn failed: {e}"), &self.secrets_slice()),
-                )
-            })?;
+                ));
+            }
+        };
         if let Some(mut stdin) = child.stdin.take() {
             let _ = stdin.write_all(curl_cfg.as_bytes());
         }
-        let output = child.wait_with_output().map_err(|e| {
+        let output_res = child.wait_with_output();
+        let _ = std::fs::remove_file(&body_path);
+        let output = output_res.map_err(|e| {
             ProviderFailure::new(
                 ProviderErrorKind::ProviderError,
                 redact_secrets(&format!("curl wait failed: {e}"), &self.secrets_slice()),
@@ -203,6 +231,20 @@ impl ModelPort for LiveHttpModelPort {
         let tokens = Self::parse_json_u64_after(resp_body, "total_tokens").unwrap_or(0);
         let finish = Self::parse_json_str_after(resp_body, "finish_reason")
             .unwrap_or_else(|| "unknown".to_string());
+        eprintln!(
+            "[omega-v0] OK seat={} model={} tokens={} finish={} elapsed={}s",
+            seat.name,
+            seat.model_id,
+            tokens,
+            finish,
+            t0.elapsed().as_secs()
+        );
+        // Save raw reply immediately so a later seat timeout never loses completed work.
+        let save_dir = std::path::PathBuf::from("src/omega_engine_v0_runtime/runs/_partial_replies");
+        if std::fs::create_dir_all(&save_dir).is_ok() {
+            let safe = redact_secrets(&text, &self.secrets_slice());
+            let _ = std::fs::write(save_dir.join(format!("{}.md", seat.name)), safe.as_bytes());
+        }
         Ok(ModelReply {
             text,
             model_id: seat.model_id.clone(),

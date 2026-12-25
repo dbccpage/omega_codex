@@ -1,0 +1,2 @@
+1. Reject.
+WITNESS: rational: S=({a,b},{*},f=const,l(*)=a,D={REC({a,b},l)},tau=CERT(b)); |X|+|Y|=3, |D|=1, END holds since b∈{a,b} and l(f(b))=a≠b, yet it is non-isomorphic to S_sep (SEP vs REC) and to S_rec=({a,b},{*},const,l(*)=a,D={REC({b},l)},CERT(b)) because u(token)=token' forces u(b)=b, hence u=id, hence u(D)≠{REC({b},l)}.
