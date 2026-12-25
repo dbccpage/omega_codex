@@ -1,0 +1,46 @@
+// L045: Lie Algebras
+// Domain: Algebra — Lie bracket, Killing form, Jacobi identity, semisimple classification
+// Dependency: L042 (Ring Theory / Commutators), L041 (Group Theory)
+//
+// Mapping:
+//   operator lie_bracket      -> [X, Y] = XY - YX
+//   operator killing_form     -> B(X,Y) = Tr(ad_X ∘ ad_Y)
+//   morphism adjoint_rep      -> ad: g → gl(g) via ad_X(Y) = [X,Y]
+//   category LieAlgebras      -> classification of semisimple Lie algebras
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Lie Bracket — Fundamental Operation
+// ////////////////////////////////////////////////////////////////////////////
+operator lie_bracket : MatrixAlgebra -> MatrixAlgebra where
+  lie_bracket(X, Y) = XY_minus_YX
+  proof bilinearity : forall a X Y Z, bracket_aX_plus_Y_Z_eq_a_bracket_XZ_plus_bracket_YZ
+  proof antisymmetry : forall X Y, bracket_X_Y_eq_neg_bracket_Y_X
+  proof jacobi : forall X Y Z, bracket_X_bracket_YZ_plus_cyclic_eq_zero
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Killing Form — Non-Degenerate Bilinear Form
+// ////////////////////////////////////////////////////////////////////////////
+operator killing_form : MatrixAlgebra -> Real where
+  killing_form(X, Y) = trace_ad_X_ad_Y
+  proof symmetric : forall X Y, B_X_Y_eq_B_Y_X
+  proof ad_invariant : forall X Y Z, B_bracket_XY_Z_eq_B_X_bracket_YZ
+  proof cartan_criterion : forall g, g_semisimple_iff_killing_form_nondegenerate
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Adjoint Representation
+// ////////////////////////////////////////////////////////////////////////////
+morphism adjoint_rep : MatrixAlgebra -> MatrixAlgebra where
+  adjoint_rep(X) = ad_X
+  proof lie_hom : forall X Y, ad_bracket_XY_eq_bracket_ad_X_ad_Y
+  proof kernel : forall X, ad_X_eq_0_iff_X_in_center
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Lie Algebra Classification
+// ////////////////////////////////////////////////////////////////////////////
+category LieAlgebras where
+  object Simple
+  object Semisimple
+  object Solvable
+  object Nilpotent
+  proof levi_decomposition : forall g, g_eq_semisimple_semidirect_radical
+  proof dynkin_classification : forall simple_g, type_A_B_C_D_E6_E7_E8_F4_G2
