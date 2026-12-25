@@ -27,7 +27,7 @@ loses, and whether any permitted use can expose the loss.
    digest invalidates affected descendants. A walk that yields a file
    and then raises does not mark unvisited files deleted. Designed for
    ~185k files; no full load.
-2. **Typed IR** (`lean/ExportIR.lean`, `aleph_ir/ir.py`) — elaborated
+2. **Typed IR** (`../fm/lean/AlephIR/ExportIR.lean`, `aleph_ir/ir.py`) — elaborated
    declarations from trusted same-version `.olean` shards: kind, qualified
    identity, level params, full type/body trees, binder names+kinds in
    separate fields (normalized tree erases them, pilot-compatible encoding),
@@ -117,7 +117,7 @@ python3 -m aleph_ir.detect decl.jsonl --mode cross --out detect.json
 python3 -m aleph_ir.index init --db ir.db
 python3 -m aleph_ir.index ingest --db ir.db decl.jsonl
 python3 -m aleph_ir.index query --db ir.db --limit 10
-lean --run lean/ExportIR.lean module.olean > decl.jsonl   # stdout stays JSONL; a receipt on stderr records truncation, the proof-body policy, and module identity. Module identity is the --module string, or null when --module is absent. A file basename is not a module identity. An omitted theorem body is not an extracted proof. Same-version artifacts only. The receipt's artifact_digest is FNV-1a-64 of the file bytes, or null with artifact_digest_alg "unavailable" when those bytes cannot be read. It is not SHA-256. This Lean file was not compiled by the dependency-fingerprint change.
+lean --run ../fm/lean/AlephIR/ExportIR.lean module.olean > decl.jsonl   # stdout stays JSONL; a receipt on stderr records truncation, the proof-body policy, and module identity. Module identity is the --module string, or null when --module is absent. A file basename is not a module identity. An omitted theorem body is not an extracted proof. Same-version artifacts only. The receipt's artifact_digest is FNV-1a-64 of the file bytes, or null with artifact_digest_alg "unavailable" when those bytes cannot be read. It is not SHA-256. This Lean file was not compiled by the dependency-fingerprint change.
 python ballc.py run --repo <checkout> --root fm/lean/Aleph --module-root fm/lean --out <dir>
 python ballc.py verify --archive <dir>/archive/ball.json --reference <dir>/reference.jsonl
 python ballc.py unpack --archive <dir>/archive/ball.json --out <decoded.jsonl>
@@ -207,7 +207,7 @@ receipt. Stage both outside the input directory until Lean succeeds.
 Use unique paths per module. Include proofs only when needed.
 
 ```sh
-lean --run lean/ExportIR.lean --module Mathlib.Data.Nat.Basic /build/Mathlib/Data/Nat/Basic.olean > Basic.jsonl 2> Basic.receipt
+lean --run ../fm/lean/AlephIR/ExportIR.lean --module Mathlib.Data.Nat.Basic /build/Mathlib/Data/Nat/Basic.olean > Basic.jsonl 2> Basic.receipt
 # After success, place both files under /exports/Mathlib.
 python -m aleph_ir.corpus --db snapshot.db --shards /exports/Mathlib --package Mathlib --compiler 4.33.0
 python -m aleph_ir.corpus --db snapshot.db --shards /exports/Project --package Project --compiler 4.33.0

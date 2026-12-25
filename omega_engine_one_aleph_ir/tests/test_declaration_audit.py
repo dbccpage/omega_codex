@@ -5,7 +5,7 @@ import tempfile
 from types import SimpleNamespace
 import unittest
 
-from aleph_ir.declaration_audit import SCHEMA, audit, audit_groups, discover
+from aleph_ir.declaration_audit import PACKAGE, SCHEMA, audit, audit_groups, discover
 from aleph_ir.declaration_search import audited_names, search_receipt
 
 
@@ -34,6 +34,15 @@ class DeclarationAuditTest(unittest.TestCase):
         self.assertEqual(groups["live:lean.ExportIR"], ["lean.Common", "lean.ExportIR"])
         self.assertEqual(groups["fixtures"], ["tests.fixtures.Control"])
         self.assertEqual(groups["historical:pilot.evidence.Bridge"], ["pilot.evidence.Bridge"])
+
+    def test_live_aleph_ir_package_discovery(self):
+        sources = discover(PACKAGE)
+        self.assertEqual(len(sources), 16)
+        by_cat = {"live": 0, "fixture": 0, "historical": 0}
+        for src in sources:
+            by_cat[src.category] += 1
+        self.assertEqual(by_cat, {"live": 5, "fixture": 9, "historical": 2})
+        self.assertTrue(all("DeclarationTools" not in src.path.parts for src in sources))
 
     def test_search_joins_names_only_in_complete_graphs(self):
         report = {"schema": SCHEMA, "groups": [{

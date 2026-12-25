@@ -11,7 +11,7 @@ Realizes the bounded loop:
   emit typed CompressionReceipt (ACCEPTED | REPAIRED_WITH_RESIDUAL | REFUSED | UNRESOLVED).
 
 Reuses `aleph_ir.obstruction`, `aleph_ir.refine`, `aleph_ir.lift_forget`, and
-optionally cross-checks the native Lean 4.33.0 executable `aleph-demand-check.exe`.
+optionally cross-checks the native Lean executable `aleph-demand-check` (`fm/lean`).
 Never forces an arbitrary lift or claims uniqueness without hypothesis.
 """
 from __future__ import annotations
@@ -72,7 +72,7 @@ class CompressionReceipt:
 
 
 def default_native_lean_binary() -> Path | None:
-    root = Path(__file__).resolve().parent.parent / "lean" / ".lake" / "build" / "bin"
+    root = Path(__file__).resolve().parents[2] / "fm" / "lean" / ".lake" / "build" / "bin"
     for name in ("aleph-demand-check.exe", "aleph-demand-check"):
         cand = root / name
         if cand.is_file():

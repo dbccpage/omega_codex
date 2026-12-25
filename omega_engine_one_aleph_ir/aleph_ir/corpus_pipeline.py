@@ -4,7 +4,7 @@ AuthorityEffect: None.
 
 Responsibilities:
 - Separate live source-matched `.olean` artifacts from stale pre-rename orphan `.olean`s.
-- Dispatch `lean/ExportIR.lean` under each package's pinned `elan` toolchain (`v4.33.0`,
+- Dispatch `fm/lean/AlephIR/ExportIR.lean` under each package's pinned `elan` toolchain (`v4.33.0`,
   `v4.36.0`, etc.) without cross-toolchain `.olean` mixing.
 - Stream validated JSONL into the compiled Rust `aleph-ir` engine with peak RSS measurement.
 - Run read-only `Inventory.scan` shards over `fm/lean/Math/` (`v4.34.1`, `source_inventory_only`).
@@ -29,7 +29,7 @@ from . import engine_client
 from .inventory import Inventory
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
-EXPORT_IR_LEAN = Path(__file__).resolve().parents[1] / "lean" / "ExportIR.lean"
+EXPORT_IR_LEAN = REPO_ROOT / "fm" / "lean" / "AlephIR" / "ExportIR.lean"
 
 
 @dataclass(frozen=True)

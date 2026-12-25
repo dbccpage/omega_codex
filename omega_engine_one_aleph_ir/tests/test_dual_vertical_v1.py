@@ -28,7 +28,7 @@ from unittest import mock
 from aleph_ir import corpus_pipeline, engine_client, index, ir
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
-EXPORT_IR = Path(__file__).resolve().parents[1] / "lean" / "ExportIR.lean"
+EXPORT_IR = Path(__file__).resolve().parents[2] / "fm" / "lean" / "AlephIR" / "ExportIR.lean"
 MATHLIB_GROUP_DEFS = (
     REPO_ROOT
     / "fm"

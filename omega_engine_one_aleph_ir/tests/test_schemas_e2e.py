@@ -40,7 +40,7 @@ from aleph_ir import schemas  # noqa: E402
 from aleph_ir.evaluate import evaluate, load_edges, load_ir  # noqa: E402
 
 PINNED_LEAN = Path.home() / ".elan/toolchains/leanprover--lean4---v4.35.0/bin/lean"
-EXPORT_IR = ROOT / "lean" / "ExportIR.lean"
+EXPORT_IR = ROOT.parent / "fm" / "lean" / "AlephIR" / "ExportIR.lean"
 FULL_TOOLCHAIN = ("Lean (version 4.35.0, x86_64-unknown-linux-gnu, "
                   "commit 9a1e2b3, Release) [toolchain-upgraded]")
 
@@ -195,7 +195,7 @@ class TestEndToEnd(unittest.TestCase):
         if not cls.lean:
             raise unittest.SkipTest("no Lean toolchain found")
         if not EXPORT_IR.exists():
-            raise unittest.SkipTest("shipped lean/ExportIR.lean not found")
+            raise unittest.SkipTest("shipped fm/lean/AlephIR/ExportIR.lean not found")
         cls.tmp = Path(tempfile.mkdtemp(prefix="aleph-ir-e2e-"))
         for stem, src in (("AlephSide", ALEPH_SRC), ("MathSide", MATH_SRC)):
             (cls.tmp / f"{stem}.lean").write_text(src)

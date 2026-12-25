@@ -1,6 +1,6 @@
 /-
 Canonical Aleph owner for the core finite triangle cochain obstruction witness.
-Consolidated from `omega_engine_one_aleph_ir/lean/FiniteLiftObstruction.lean`.
+Consolidated from `fm/lean/AlephIR/FiniteLiftObstruction.lean` (formerly `omega_engine_one_aleph_ir/lean/FiniteLiftObstruction.lean`).
 Restates the integer reading of `FiniteCochain.non_trivial_circulation_not_coboundary`:
 each edge has a local potential, and no single vertex potential reproduces all
 three edges of `(1, 1, 1)`.

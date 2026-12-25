@@ -34,7 +34,7 @@ FORMAT_VERSION = "ball-nf/v1"
 SCHEMA = "aleph_ir.ball/v1"
 NORMAL_FORM = "AlephIR.BallNormalForm"
 TOOLCHAIN = "4.33.0"
-EXPORTER = "omega_engine_one_aleph_ir/lean/ExportIR.lean"
+EXPORTER = "fm/lean/AlephIR/ExportIR.lean"
 BUILD_LABEL = "direct-lean-4.33.0"
 DEFAULT_RUNTIME_BUDGET_S = 6 * 60 * 60
 DISK_FLOOR = 2 * 1024 ** 3
@@ -1379,7 +1379,7 @@ def run_production(out, *, repo, roots, jsonl_paths, module_root, only, limit,
     if extra_sources.is_dir():
         lean_path.append(str(extra_sources))
     env["LEAN_PATH"] = os.pathsep.join(lean_path)
-    export_lean = repo / "omega_engine_one_aleph_ir" / "lean" / "ExportIR.lean"
+    export_lean = repo / "fm" / "lean" / "AlephIR" / "ExportIR.lean"
     files = {}
     fingerprints = {}
     order = []
