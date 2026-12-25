@@ -4,6 +4,14 @@
 
 ---
 
+## RN-025–RN-029 cross-registration and RN-029 open entry — 2026-12-25
+
+- `paper_claim_ledger.md` Part 4 gained entry 6: **RN-029 (OPEN)** — sufficient retention without a complete externally supplied description of future comparison demands, with its solution criterion and the two excluded trivial non-solutions. No TFQM-nn claim was added and no DAG node is closed by it.
+- The cross-paper evidence table gained a row for the Two Ships ledger entries `RN-025`–`RN-029` (ANA-200 two_ships ledger §5), at their earned levels: RN-025a PROVED (abstract witness) / RN-025b ASSUMED (physical reading), RN-026 CONDITIONAL on the propagator-factorization Term, RN-027/RN-028 PROVED/CHECKED on the named Lean and Python owners.
+- Verification in this pass: Lean 4.35.0 `lake build TwoShipMemorySource IndependentComparison` and `lake build Aleph.Counterexamples` exit 0; targeted `#print axioms` over the twelve cited declarations, all within `{propext, Quot.sound, Classical.choice}`, no `sorryAx`; `python3 docs/ir/check_two_ship_memory.py` exit 0 (joint 3/5/8/8, per-ship 8/8); `python3 -m unittest test_check_claims_map` in `claims_map/` — 38 tests OK (the TFQM-nn ledger and antijoin surfaces are unchanged by this entry).
+
+---
+
 ## Conditional Clifford–Cartan reconstruction — 2026-12-20
 
 Added TFQM-81–86 within the existing chapter numbering. Reviewed the uploaded investigation against baseline `f3a7105a67b378b121fae497447e809b94d9e280`, especially its equal-weight mixer, CHSH sum of squares and qubit adjoint pairing. The new slice uses the existing Gaussian-rational, Cayley and Pauli carriers. The signed/tensor completion and observer/Hermitian pairing remain upstream terms, and the existing Born effect-valuation and classical Bell joint-extension results carry their stated assumptions.

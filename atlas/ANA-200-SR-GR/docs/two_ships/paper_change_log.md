@@ -31,3 +31,28 @@
 - Audited Stages `2–5` line-by-line against `paper.md` in [docs/stages_2_5_audit_20261218.md](docs/stages_2_5_audit_20261218.md): caught `OP-07` rounding & `cos θ ≠ 0` condition, `OP-08` invalid `3π/4 ≠ 2π` circle-angle argument & unproved minimality, `OP-09` `2ε` vs `4ε` per-point drift bound (with explicit false-positive counterexample) & wrapped-phase omission, and `OP-10` false `Δτ = 0` claim (`τ_β > τ_α` for all finite `T > π/2`) & under-specified spin-`1/2` geometric phase.
 - Executed Stage `7` with `OR-DEEPSEEK-1214` (`gen-1797647307-2ywaOpWlZYQniBiEQqoz`, `65.6s`, `cost: $0.00686145`, `Completed: 7/7` in [toe_stage7_deepseek_1214.md](../nvidia/toe_stage7_deepseek_1214.md)) and audited it in [docs/stage7_deepseek_audit_20261218.md](docs/stage7_deepseek_audit_20261218.md) (`PASS` with 2 minor caveats). Note: `KIMI-PRO` timed out (`504 Gateway Timeout`, `5m3s`) due to NVIDIA Integrate load.
 - Added `iabs`, `drift_counterexample`, and `op09_per_point_drift_bound_exact` to [lean/Paper012Claims.lean](lean/Paper012Claims.lean) (`28` theorems total).
+
+## 2026-12-25 — RN-025–RN-029 registration
+
+- Added `paper.md` §6 and `paper_claim_ledger.md` §5 registering research
+  nuggets RN-025–RN-029 at earned evidence levels. No existing claim was
+  changed, weakened, or deleted.
+- RN-025: abstract incomparability witness is owned by
+  `Aleph.Counterexamples.p4_three_history_clock_spin_underdetermination`;
+  the physical reading is registered separately as ASSUMED context.
+- RN-026: registered CONDITIONAL on the semiclassical propagator
+  factorization, priced verbatim as its sole Term in §6.2.
+- RN-027 / RN-028: owners located (`Aleph.TwoShipMemory.Q8`,
+  `Aleph.IndependentComparison`, Python replay
+  `atlas/ANA-300-TFQM/docs/ir/check_two_ship_memory.py`) — the RN-028
+  verification, previously only *reported*, was re-run in this pass.
+- RN-029: registered OPEN in the ANA-300 claim ledger (Part 4 register).
+- Verification executed in this pass (Lean `4.35.0`, pinned):
+  `lake build TwoShipMemorySource IndependentComparison` exit `0`;
+  `lake build Aleph.Counterexamples` exit `0`; targeted `#print axioms`
+  audit over the twelve cited declarations — all footprints within
+  `{propext, Quot.sound, Classical.choice}`, no `sorryAx`
+  (`joint_counts` carries `Classical.choice`; the other cited TwoShipMemory
+  theorems are `[propext]` or `[propext, Quot.sound]`).
+  Python replay exit `0` (joint `3,5,8,8`; per-ship `8,8`; sign collision;
+  `0/16` homomorphic sections).

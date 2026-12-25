@@ -73,3 +73,20 @@ Source: docs/stage6_audit_20261218.md (historical source) and [paper.md](paper.m
 ## 4. Compact Correction Receipts (`CR-01`–`CR-20`)
 
 All twenty correction receipts from `paper.md` §P.3 remain active without weakening: `CR-01` (`K=1` stationarity scope), `CR-02` (reciprocity experimental), `CR-03` (conformal-only null coords), `CR-04` (Rindler delay residual), `CR-05` (unforced nonaffinity), `CR-06` (paired stationary-point identity), `CR-07` (cell vs angle), `CR-08` (tidal non-uniqueness), `CR-09` (no empirical GR dynamics core), `CR-10` (projective line preservation), `CR-11` (Lorentz non-uniqueness), `CR-12` (route/loop invertibility), `CR-13` (PR signed residual `N*=1/2`), `CR-14` (`L^1 -> L^2` reparameterization), `CR-15` (real-plane vs complex phase), `CR-16` (polarization vs `x^4`), `CR-17` (tensor composition conditions), `CR-18` (clock holonomy not stipulated), `CR-19` (free-fall nonaffinity), `CR-20` (missing-context caution vs supplied arithmetic).
+
+## 5. Research-Nugget Integrations (`RN-025`–`RN-029`, `paper.md` §6, 2026-12-25)
+
+Registered at the evidence level each atom earns. Lean/Python owners predate
+this section; the 2026-12-25 receipts are re-runs from this registration pass
+(Lean `4.35.0`, pinned toolchain; Python replay
+`atlas/ANA-300-TFQM/docs/ir/check_two_ship_memory.py`, exit `0`).
+
+| ID | Claim (atomized) | Paper Status | Rust / Lean Check |
+|---|---|---|---|
+| `RN-025a` | Abstract witness: on `Hist3 = {Gc, Gs, Gr}` with proper-time record `T = (2,2,3)` and spin record `Q = (false,true,true)`, neither record's kernel refines the other's; no two-element carrier exhibits both failures | PROVED | Lean `Aleph.Counterexamples.p4_three_history_clock_spin_underdetermination` (built 2026-12-25, axioms `[propext, Quot.sound]`) |
+| `RN-025b` | Physical reading: physical proper-time and restricted spin-transport records vary independently in the sense of RN-025a | ASSUMED (context) | — (programme record taxonomy, `paper.md` §1; not finite-checked; RN-025a does not establish realizability for any specific protocol) |
+| `RN-026` | `e^{iP} = e^{-imc²ΔT/ħ} Ξ(W₁,W₂)` for the reunion phase `P`, proper-time difference `ΔT`, and spin-transport factor `Ξ` | CONDITIONAL | — (sole hypothesis is the priced Term: semiclassical propagator factorization, `paper.md` §6.2; no derivation of the factorization is claimed) |
+| `RN-027` | The quotient `Q8 → Q8/{±1}` (owner: `Q8.rotation`) preserves the conjugation/rotation action and erases the sign distinction read by coherent interference (`1` vs `-1`: same rotation, contrasts `+1`/`-1`); no homomorphic section repairs it | PROVED / CHECKED | Lean `Aleph.TwoShipMemory.Q8.sign_loss`, `sign_composition`, `no_homomorphic_section`, `Aleph.IndependentComparison.rotationToContrastCollision` (each `[propext]`, re-run 2026-12-25); Python replay sign-collision line. Cross-registration of ANA-000 `TS-04` / ANA-300 IR review `TS-04` — same owners, not a duplicate claim |
+| `RN-028a` | Joint classes for the Q8 contrast model by control menu: `3` (`[0]/[0]`), `5` (`cyclicI/[0]`), `8` (`cyclicI/cyclicJ`), `8` (all/all) | PROVED / CHECKED | Lean `Aleph.TwoShipMemory.Q8.joint_counts` (axioms `[propext, Classical.choice, Quot.sound]`, re-run 2026-12-25); Python replay reproduces joint `3,5,8,8`. General-`T` formula is a paper proof in the ANA-300 IR review `TS-03`, not re-derived here |
+| `RN-028b` | Independent participants against unrestricted partners: any exact independent encoding is injective on the 8 histories, so ≥ 8 messages per ship; sending the history attains 8 | PROVED / CHECKED | Lean `Aleph.TwoShipMemory.Q8.local_encoders_injective` (`[propext, Quot.sound]`), `diagonal_left`, `diagonal_right` (`[propext]`), `Aleph.IndependentComparison.q8_minimum_messages` (`[propext, Quot.sound]`); Python replay per-ship `A = B = 8` in all four menu rows |
+| `RN-029` | Determine sufficient retention without assuming a complete externally supplied description of all future comparison demands | OPEN | — (registered in the ANA-300 claim ledger, Part 4 register, entry `RN-029`; trivial non-solutions named there and in `paper.md` §6.5; no result claimed) |
