@@ -103,6 +103,7 @@ flowchart TD
 | [04 — `atlas/documentation/` Artifacts & Vercel Reader](04_atlas_artifacts_and_reader_integration.md) | The 25 preserved files under `atlas/documentation/`, `resolve_atlas_25_dir`, `build_reader_site.py` + `middleware.js` Vercel hosting, reading guides, and 3-page pilot manifests. |
 | [05 — Local PostgreSQL Architecture & `codex_derivations`](05_postgresql_architecture_and_sync.md) | `codex_studio`, `omega_memory`, and the new zero-NULL category-theoretic `codex_derivations` schema (`pgvector` HNSW + `GIN` + `COPY` ETL + `EXPLAIN ANALYZE`). |
 | [06 — Operational Workflows & Verification](06_operational_workflows_and_verification.md) | CLI workflows (`clean_derivation_dag.py`, `derivations_pg_prep.py`, `sync-dag`, `catalogue`, `migrate_v1_to_v2`, `build_reader_site`) and honest current status. |
+| [07 — RN-023 / RN-024 Audit (2026-12-25)](07_rn023_rn024_audit_2026-12-25.md) | Representation-limits audit of the DAG (schema capability vs. population for failed arguments, counterexamples, scope restrictions, provenance) and the dissolution preservation rule (RN-024) adopted in doc 02 §5. |
 
 ---
 
