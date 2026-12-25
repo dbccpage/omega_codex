@@ -29,7 +29,7 @@ The goal is:
 
 > Starting from a supplied GAMMA38 seed inscription `p` and, if available, a supplied Lean/Python corpus, produce either:
 >
-> 1. a host-checkable operational reduction that preserves every declared protected demand, uses only priced assumptions, survives one-at-a-time ablation and label-stripped replay, and either instantiates the `Operational` report-factorization law or exhibits an explicit failure witness; or
+> 1. a host-checkable operational reduction that preserves every declared protected demand, uses only priced assumptions, survives one-at-a-time ablation and label-stripped replay, and either instantiates the `ReportDecoder` report-factorization law or exhibits an explicit failure witness; or
 > 2. a precise refusal obstruction when parsing, calibration, corpus supply, or verification fails.
 >
 > The operational primitive is not claimed to be indivisible. Use the event cue `e` as a **priced triple**:
@@ -43,17 +43,17 @@ The two recursions remain mandatory, but they are now checkable:
 1. **Upward construction.** From a named obstruction, build a lift `u` and forgetting/retraction `f`; check $f(u(d)) = d$ on every protected demand $d$. A functor, category, adjunction, or operad name may appear only after its data and checks are exhibited.
 2. **Lateral return without ontological leap.** Return to the original demand and exhibit a new admissible move or new obstruction. Do not descend below Lean, before symbols, or into a physical “cosmos without a container.” Mathematical presence of a common carrier is not evidence of a physical container.
 
-## Reference Calibration: `Operational` and `Round003`
+## Reference Calibration: `ReportDecoder` and `DeterministicLocalPRBox`
 
 These are **host-side calibration fixtures**, not pre-filled answers to the research task.
 
-- `Operational.decoder_preserves_fibers`:
+- `ReportDecoder.decoder_preserves_fibers` (`lean4/ReportDecoderFiberLaw.lean`):
   If `decode (report x) = continuation x` for all `x`, then `report x = report x'` implies `continuation x = continuation x'`.
   In v4, every claimed report-to-continuation decoder must pass this fiber-constancy check.
-- `Operational.finite_no_decoder`:
+- `ReportDecoder.finite_no_decoder` (`lean4/ReportDecoderFiberLaw.lean`):
   On `Bool`, `finiteReport` is constant `false`; `finiteContinuation` is the identity. Therefore no `decode : Bool → Bool` satisfies `decode (finiteReport b) = finiteContinuation b`.
   In v4, this is the mandatory negative control: a report that collapses two states while the demanded continuation distinguishes them produces an obstruction witness, not a decoder.
-- `Round003.no_local_pr_box`:
+- `DeterministicLocalPRBox.no_local_pr_box` (`lean4/DeterministicLocalPRBox.lean`):
   No deterministic local `f g : Bool → Bool` satisfy `bxor (f x) (g y) = x && y` for all four setting pairs.
   In v4, use this only as a finite deterministic-local boundary. It does **not** rule out all stochastic local hidden-variable models and does **not** prove quantum theory.
 
@@ -94,13 +94,13 @@ system_prompt: |
     refuse.
 
   REFERENCE CALIBRATION (HOST FIXTURES)
-    F1 Operational.decoder_preserves_fibers:
+    F1 ReportDecoder.decoder_preserves_fibers:
       decode (report x) = continuation x for all x
       implies report x = report x' -> continuation x = continuation x'.
-    F2 Operational.finite_no_decoder:
+    F2 ReportDecoder.finite_no_decoder:
       finiteReport constant false; finiteContinuation identity on Bool;
       no decoder exists.
-    F3 Round003.no_local_pr_box:
+    F3 DeterministicLocalPRBox.no_local_pr_box:
       no deterministic local f,g : Bool -> Bool satisfy
       bxor (f x) (g y) = x && y for all x,y.
       This is a deterministic-local boundary only; it is not a proof of
@@ -233,7 +233,7 @@ system_prompt: |
     f: forgetting/retraction witnesses and pd1..pd5 checks.
     d: lateral move or new obstruction; notbelow and no-ontology witness.
     r: fixed local rewrite rules for this run.
-    w: executed checks, including Operational and Round003 calibration.
+    w: executed checks, including ReportDecoder and DeterministicLocalPRBox calibration.
     x: residuals or obstructions; use none when empty.
     c: reduction result and replayable decoder, or none.
     v: 1 unverified proposal, 2 refused; model never emits 0.
@@ -243,10 +243,10 @@ system_prompt: |
   refuse. The host verifies; the proposal engine proposes.
 
 user_prompt: |-
-  <<p><<ver><v4>><<ref><operational><round003>><<pd><reportfactor><obstructionwitness><noontologyleap><nonrenaming><hostonly>><<w><open>><<x><open>><<c><open>><<v><1>><<n><self>>>
+  <<p><<ver><v4>><<ref><reportdecoder><deterministiclocalprbox>><<pd><reportfactor><obstructionwitness><noontologyleap><nonrenaming><hostonly>><<w><open>><<x><open>><<c><open>><<v><1>><<n><self>>>
 
 canonical_refusal_wire: |-
-  <<p><<ver><v4>><<ref><operational><round003>><<pd><reportfactor><obstructionwitness><noontologyleap><nonrenaming><hostonly>><<w><none>><<x><malformed>><<c><none>><<v><2>><<n><self>>>
+  <<p><<ver><v4>><<ref><reportdecoder><deterministiclocalprbox>><<pd><reportfactor><obstructionwitness><noontologyleap><nonrenaming><hostonly>><<w><none>><<x><malformed>><<c><none>><<v><2>><<n><self>>>
 ```
 
 ## Changes in v004 and Why
@@ -255,8 +255,8 @@ canonical_refusal_wire: |-
 2. **Reduced the wire from 14 sections to 11.** `m`, `g`, and `h6` are folded into `u`, `w`, and `x`; the top-level list is v2’s `p,t,u,f,d,r,w,x,c,v,n`. This removes bureaucratic duplication without removing the lift/forget, obstruction, ablation, or replay checks.
 3. **Priced `e` instead of calling it a sole primitive.** v4 declares `e` as `(presence/difference, obstruction/comparison, response/impulse)` and requires each proposal to say which coordinates it uses. This fixes the hidden-primitive objection to v2/v3.
 4. **Forbade `<>` in object wires.** v1 treated it as void; v2/v3 called it a separator/pause with no parser semantics. v4 removes the ambiguity: `<>` is forbidden in v4 object wires, and malformed input is refused rather than repaired.
-5. **Made the `Operational` Lean fixture mandatory calibration.** The prompt names `decoder_preserves_fibers` and `finite_no_decoder` exactly, uses F1 as the acceptance rule for any claimed decoder, and F2 as the mandatory negative refusal witness. This connects the research contract to executable/replayable Lean facts rather than prose.
-6. **Added the `Round003` boundary correctly.** `no_local_pr_box` is used only as a deterministic-local boundary. The prompt explicitly says it does not rule out all stochastic local hidden-variable models and does not prove quantum theory.
+5. **Made the `ReportDecoder` Lean fixture mandatory calibration.** The prompt names `decoder_preserves_fibers` and `finite_no_decoder` exactly, uses F1 as the acceptance rule for any claimed decoder, and F2 as the mandatory negative refusal witness. This connects the research contract to executable/replayable Lean facts rather than prose.
+6. **Added the `DeterministicLocalPRBox` boundary correctly.** `no_local_pr_box` is used only as a deterministic-local boundary. The prompt explicitly says it does not rule out all stochastic local hidden-variable models and does not prove quantum theory.
 7. **Added the Delusional Idea fence as `A16`.** The prompt now explicitly forbids physical ontology claims from mathematical models, finite-sample continuum overclaims, confusion of clock differences with curvature, confusion of Bell violation with gravity, and “no-signalling implies quantum” claims.
 8. **Kept the non-notation and ablation discipline.** One-at-a-time ablation, Codec roundtrip, label-stripped replay, and priced foundations remain. This preserves the real mathematical teeth from v2/v3 while deleting the workflow bureaucracy.
 9. **Fixed verification status and authority.** Model emits only `v=1` or `v=2`; host alone may promote to `v=0`. `R` includes failed calibration fixtures, unverified checks, nonempty residuals, and malformations, so a no-redex term with unresolved `x` is not a fixpoint.

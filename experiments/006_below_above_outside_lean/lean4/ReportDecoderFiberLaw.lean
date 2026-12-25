@@ -1,4 +1,9 @@
-namespace Operational
+/- Report-to-continuation decoder fiber law (GAMMA38 v4 fixtures F1, F2).
+
+Split 2026-12-24 from `OperationalAndRound003.lean` (namespace
+`Operational` renamed to `ReportDecoder`; theorem names unchanged).
+AuthorityEffect: None. Core-only: no imports, no Mathlib. -/
+namespace ReportDecoder
 
 universe u v w
 
@@ -32,28 +37,7 @@ theorem finite_no_decoder :
     have impossible : false = true := h0.symm.trans h1
     cases impossible
 
-#print axioms Operational.decoder_preserves_fibers
-#print axioms Operational.finite_no_decoder
-end Operational
+#print axioms ReportDecoder.decoder_preserves_fibers
+#print axioms ReportDecoder.finite_no_decoder
+end ReportDecoder
 
-namespace Round003
-
-/-- Bitwise addition modulo two, defined by its truth table. -/
-def bxor (a b : Bool) : Bool := if a then !b else b
-
-/-- No deterministic local response functions can satisfy the perfect PR rule
-    bxor(A(x), B(y)) = x*y for all four setting pairs. -/
-theorem no_local_pr_box (f g : Bool → Bool) :
-    ¬ ∀ x y : Bool, bxor (f x) (g y) = (x && y) := by
-  intro h
-  cases hf0 : f false <;> cases hf1 : f true <;>
-    cases hg0 : g false <;> cases hg1 : g true <;>
-    all_goals
-      have h00 := h false false
-      have h01 := h false true
-      have h10 := h true false
-      have h11 := h true true
-      simp [bxor, hf0, hf1, hg0, hg1] at h00 h01 h10 h11
-
-#print axioms Round003.no_local_pr_box
-end Round003
