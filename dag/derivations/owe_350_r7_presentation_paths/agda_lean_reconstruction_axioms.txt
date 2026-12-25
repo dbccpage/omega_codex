@@ -1,0 +1,37 @@
+Axiom receipt — Agda → Lean reconstruction (OWE-350)
+Base: main 0055b45cf16ac1cbf922e2219d54b3f7ab3515e2 (all staged base files
+re-verified byte-identical at push base 0c6efd68fa430ba2e1f9d2c978017333eff0870f)
+Toolchain: Lean 4.35.0 (leanprover--lean4---v4.35.0), core only
+Method: assembled closure, `lean -R .` with LEAN_PATH=., in the order
+  Aleph.«1.2.0.0.24.FamilyClosureNaturality»,
+  WitnessedDifference.PresentationIdentity,
+  WitnessedDifference.WitnessedIdentityGroupoid,
+  WitnessedDifference.WitnessedUnivalencePrice,
+  WitnessedDifference.ObserverIdentity (new)
+All five modules compile exit 0. `#print axioms` output, verbatim:
+
+'WitnessedDifference.PresentationIdentity.PresIso.trans_assoc' depends on axioms: [Quot.sound]
+'WitnessedDifference.PresentationIdentity.PresIso.refl_trans' depends on axioms: [Quot.sound]
+'WitnessedDifference.PresentationIdentity.PresIso.trans_refl' depends on axioms: [Quot.sound]
+'WitnessedDifference.PresentationIdentity.PresIso.trans_symm' depends on axioms: [Quot.sound]
+'WitnessedDifference.PresentationIdentity.PresIso.symm_trans' depends on axioms: [Quot.sound]
+'WitnessedDifference.PresentationIdentity.PresIso.symm_symm' depends on axioms: [Quot.sound]
+'WitnessedDifference.PresentationIdentity.PresIso.ext' depends on axioms: [Quot.sound]
+'WitnessedDifference.PresentationIdentity.negIso_ne_refl' does not depend on any axioms
+'WitnessedDifference.PresentationIdentity.xorObs_aut_not_from_host_eq' does not depend on any axioms
+'WitnessedDifference.PresentationIdentity.identify_iff_iso' depends on axioms: [propext, Quot.sound]
+'WitnessedDifference.WitnessedUnivalencePrice.wpathUnivalenceBij' does not depend on any axioms
+'WitnessedDifference.WitnessedUnivalencePrice.xorPres_wpath_two_elements' depends on axioms: [Quot.sound]
+'WitnessedDifference.WitnessedUnivalencePrice.not_hostEqUnivalentAt_xorPres' depends on axioms: [propext, Quot.sound]
+'WitnessedDifference.WitnessedUnivalencePrice.not_global_hostEqUnivalence' depends on axioms: [propext, Quot.sound]
+'WitnessedDifference.WitnessedUnivalencePrice.isSetPres_iff_aut_trivial' depends on axioms: [Quot.sound]
+'WitnessedDifference.WitnessedIdentityGroupoid.xorPres_paths_distinct' depends on axioms: [Quot.sound]
+'WitnessedDifference.ObserverIdentity.eq_iff_keepsId' depends on axioms: [propext, Quot.sound]
+'WitnessedDifference.ObserverIdentity.fixedBij' depends on axioms: [propext, Quot.sound]
+'WitnessedDifference.ObserverIdentity.xor_preserved' does not depend on any axioms
+'WitnessedDifference.ObserverIdentity.negIso_car_false' does not depend on any axioms
+'WitnessedDifference.ObserverIdentity.xorFlip_ne_refl' does not depend on any axioms
+
+No footprint contains sorryAx. No module uses sorry, axiom, or admit.
+Fence: assembled closure only; the exact-tree fm/lean lake build is a separate
+receipt and is not claimed here.

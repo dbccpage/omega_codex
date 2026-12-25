@@ -14,23 +14,23 @@
     },
     {
       "kind": "local_disk",
-      "path": "../../../../fm/agda/README.md",
+      "path": "../../../../dag/derivations/owe_350_r7_presentation_paths/agda_lean_reconstruction_ledger.md",
       "role": "document_reference"
     },
     {
       "kind": "local_disk",
-      "path": "../../../../fm/agda/ObserverIdentity.agda",
+      "path": "../../../../fm/lean/Math/WitnessedDifference/WitnessedUnivalencePrice.lean",
       "role": "document_reference"
     },
     {
       "kind": "local_disk",
-      "path": "../../../../fm/agda/ObserverIdentity.agda",
-      "role": "agda_formalization"
+      "path": "../../../../fm/lean/Math/WitnessedDifference/WitnessedUnivalencePrice.lean",
+      "role": "lean_formalization"
     },
     {
       "kind": "local_disk",
-      "path": "../../../../fm/agda/XorPresentation.agda",
-      "role": "agda_formalization"
+      "path": "../../../../fm/lean/Math/WitnessedDifference/ObserverIdentity.lean",
+      "role": "lean_formalization"
     }
   ],
   "bucket": "OWED",
