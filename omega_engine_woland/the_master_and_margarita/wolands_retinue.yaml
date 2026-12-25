@@ -3,7 +3,32 @@
 # Location: Moscow is played by the omega_engine repository itself.
 # AuthorityEffect: None. Max Begemot↔Koroviev rounds: 10.
 
-version: "0.6.0"
+version: "0.7.0"
+
+# The 22 are Woland's employees, not persona prompts. Model assignments
+# below are Jeremy's current configuration (2026-12-25) and will change
+# over time; the tier tables further down are legacy routing history and
+# do not override these per-employee assignments.
+employee_model_assignments:
+  begemot:
+    primary: {provider: local, slug: "unsloth/Qwen3-4B-Thinking-2507-GGUF:Q4_K_M", endpoint: "http://127.0.0.1:9931/", runtime: "llama.cpp"}
+    alternative: {provider: openrouter, slug: "google/gemma-4-26b-a4b-it:free"}
+    alternative_policy: "explicit alternative only, after primary provider failure; the turn record names whichever actually answered"
+  koroviev: {provider: openrouter, slug: "deepseek/deepseek-v4.1-flash-1214"}
+  woland: {provider: openrouter, slug: "mistralai/mistral-5-nano"}
+  all_others_including_hella: {provider: openrouter, slug: "deepseek/deepseek-v4.1-flash-1214"}
+
+forge_law:
+  hella: "receives every prompt before anyone else; runs the initial Prompt Geometry; decides what the house works on and what it ignores"
+  begemot: "constructor; generates three similar candidate ideas"
+  koroviev: "Begemot's opposition; opposes each candidate in great detail and helps Begemot improve"
+  woland: "adjudicator; keeps the peace; decides when a result moves to the Master and the others for review (Lean, Python, etc.), is revised, continues, or stops"
+  learning: "candidate antibodies/operads (skills, rules, antiskills, antirules, antipatterns, helpful patterns) are mined from the Forge conversation, permanently linked to prompt + prompt family + source turns; candidate-only, never self-promoting"
+
+narrative_law:
+  narrative_md: "every run's narrative.md contains the retinue's actual conversation, speaker-attributed and in order, with provider/model provenance per turn"
+  novella_md: "Novella.md renders from the same custody-bound conversation events; no dialogue is invented after the fact"
+  trace: "trace.jsonl is the sole machine record; narrative/novella are renderings, never verification authority"
 authority_effect_ceiling: None
 protocol: algorithm_prime_000
 max_critique_rounds: 10
@@ -41,7 +66,7 @@ orchestrators:
     restriction: "Mapped exclusively via OpenRouter at this time"
     contract: "Direct API dispatch to designated OpenRouter model slugs per assigned tier."
 
-# Model Tiers for retinue members and dynamic skill workers
+# LEGACY model tiers (routing history; per-employee assignments above govern)
 model_tiers:
   tier_frontier:
     description: "Frontier reasoning & deep synthesis models for complex mathematical and terminal gating"
@@ -111,10 +136,10 @@ skill_dispatch_tiers:
 # Historical bounded native circuit, not the canonical 22-role teamwork order.
 # New teamwork runs use omega.woland.retinue-plan.v1 compiled from all characters.
 swarm_order:
-  - hella       # Stateless pre-filter & Cold Syntax Vampire (no LLM)
-  - begemot     # High-entropy structured proposal generator & Nine-Dot Surprise
-  - koroviev    # Structural critic & Nocebo Adversarial Framer (critique loop with Begemot)
-  - woland      # Terminal gatekeeper (PASS_TO_MASTER | REFUSE | OPEN_RESIDUAL)
+  - hella       # First intake & Prompt Geometry; decides work vs ignore
+  - begemot     # The constructor: three similar candidate ideas
+  - koroviev    # Begemot's opposition: detailed opposition that helps him improve
+  - woland      # The adjudicator: keeps the peace, routes to Master review / revise / continue / stop
   - master      # Lean 4 mechanizer & Python sandbox scheduler
   - bezdomny    # Converted chronicler & Predictive Processing error updater
 
@@ -168,7 +193,7 @@ characters:
 
   - name: Hella
     sketch: wolands_retinue/hella.md
-    role: "Stateless pre-filter & YAML/formatting purity scanner (no LLM)"
+    role: "First intake: receives every prompt before anyone else, runs the initial Prompt Geometry, decides work vs ignore"
     cognitive_operator: "Cold Syntax Vampire & Deterministic Hygiene (E_hygiene)"
     residual_sort: "syntax_hygiene_residual"
     pipeline_acts: [act_hygiene]

@@ -4,7 +4,7 @@
 //!   omega-v0 roster [--roster PATH]
 //!   omega-v0 run [--dry-run | --live] [--allow-paid] [--max-microusd 250000]
 //!                [--max-calls 12] [--max-tokens 100000]
-//!                [--preset minimal_v0] [--prompt TEXT] [--claim-id c1]
+//!                [--preset retinue_v1] [--prompt-family NAME] [--prompt TEXT] [--claim-id c1]
 //!                [--claim-stmt "(x+1)**2 == x**2 + 2*x + 1"]
 //!                [--out-dir DIR]
 //! AuthorityEffect: None.
@@ -28,7 +28,9 @@ use _v0::domain::roster::CostClass;
 use _v0::domain::stage_graph::default_white_barn_graph;
 use _v0::domain::state::{Budget, RoundState};
 use _v0::domain::template::{OutputContract, SeatRole};
-use _v0::domain::verification::{Claim, HostChecker, RationalIdentityChecker, VerificationRequest, Witness};
+use _v0::domain::verification::{
+    Claim, HostChecker, RationalIdentityChecker, VerificationRequest, Witness,
+};
 use _v0::symbol_wire::AntibodyRegistry;
 use _v0::white_barn::Arrival;
 
@@ -61,6 +63,7 @@ fn execute_with_port<M: ModelPort>(
     claim_stmt: &str,
     use_checker: bool,
     preset_name: &str,
+    prompt_family: &str,
     loaded: &config::LoadedRoster,
     max_calls: u64,
     max_tokens: u64,
@@ -77,13 +80,30 @@ fn execute_with_port<M: ModelPort>(
             .ok_or_else(|| format!("preset {preset_name} missing seat {name}"))?;
         Ok(Seat::new(name, key.key()))
     };
+    let hella_seat = get_seat("hella")?;
+    let mut begemot_seat = get_seat("begemot")?;
+    if let Ok(alt) = get_seat("begemot_alt") {
+        begemot_seat = begemot_seat.with_alternatives(vec![alt.model_id]);
+    }
     let seats = ForgeSeats {
-        constructor: get_seat("constructor")?,
-        opposers: vec![get_seat("koroviev_a")?, get_seat("koroviev_b")?],
-        adjudicator: Some(get_seat("adjudicator")?),
+        begemot: begemot_seat,
+        koroviev: get_seat("koroviev")?,
+        woland: get_seat("woland")?,
     };
 
     let tdir = crate_dir().join("templates");
+    let tpl_hella = load_template(
+        &tdir.join("hella_v1.md"),
+        "hella_v1",
+        SeatRole::Intake,
+        "hella",
+        true,
+        &[],
+        OutputContract::FreeForm,
+    )?;
+    let hella_prompt = tpl_hella
+        .render(&BTreeMap::new(), &[])
+        .map_err(|e| format!("render hella_v1: {e}"))?;
     let tpl_ctor = if use_checker {
         load_template(
             &tdir.join("begemot_v1.md"),
@@ -137,7 +157,10 @@ fn execute_with_port<M: ModelPort>(
         .render(&ctor_vals, &[])
         .map_err(|e| format!("render {}: {e}", tpl_ctor.id()))?;
 
-    let opp_vals = BTreeMap::from([("ANTIBODY_CONSTRAINTS".to_string(), "(none active)".to_string())]);
+    let opp_vals = BTreeMap::from([(
+        "ANTIBODY_CONSTRAINTS".to_string(),
+        "(none active)".to_string(),
+    )]);
     let opp_prompt = tpl_opp
         .render(&opp_vals, &[])
         .map_err(|e| format!("render koroviev_v1: {e}"))?;
@@ -191,6 +214,7 @@ fn execute_with_port<M: ModelPort>(
     let out = run_round(
         RoundInput {
             run_id,
+            prompt_family,
             parent_trace_sha256: None,
             envelope: BarnEnvelope {
                 arrival: Arrival::Slip(prompt.to_string()),
@@ -203,6 +227,9 @@ fn execute_with_port<M: ModelPort>(
             },
             demand: None,
             wire_antibodies: &wire_abs,
+            hella_seat: &hella_seat,
+            hella_base_prompt: &hella_prompt,
+            hella_template_sha256: tpl_hella.sha256(),
             constructor_base_prompt: &ctor_prompt,
             constructor_template_sha256: tpl_ctor.sha256(),
             opposer_base_prompt: &opp_prompt,
@@ -226,12 +253,14 @@ fn execute_with_port<M: ModelPort>(
 
     write_run_artifacts(out_dir, &out, &ledger, secrets_for_redact)?;
     println!(
-        "run={run_id} origin={origin:?} terminal={:?} door={:?} calls={} tokens={} antibodies={} out={}",
-        out.sieve.gate.terminal,
-        out.sieve.route_door,
+        "run={run_id} origin={origin:?} hella={:?} terminal={:?} door={:?} calls={} tokens={} antibodies={} learning_candidates={} out={}",
+        out.hella.decision,
+        out.sieve.as_ref().map(|s| s.gate.terminal),
+        out.sieve.as_ref().map(|s| s.route_door),
         out.trace.budget.spent_calls,
         out.trace.budget.spent_token_units,
         out.trace.antibodies_captured.len(),
+        out.learning_candidates.len(),
         out_dir.display()
     );
     Ok(())
@@ -254,13 +283,21 @@ fn main() {
 
     match cmd {
         "roster" => {
-            println!("Loaded roster: {} ({} models)", roster_path.display(), loaded.meta_by_key.len());
+            println!(
+                "Loaded roster: {} ({} models)",
+                roster_path.display(),
+                loaded.meta_by_key.len()
+            );
             for (k, m) in &loaded.meta_by_key {
-                let tier = if m.cost_class == CostClass::Free { "free" } else { "paid" };
+                let tier = if m.cost_class == CostClass::Free {
+                    "free"
+                } else {
+                    "paid"
+                };
                 println!("  {tier:<5} {k:<32} -> {}", m.slug);
             }
-            if let Ok(p) = loaded.roster.preset("minimal_v0") {
-                println!("Preset minimal_v0 OK:");
+            if let Ok(p) = loaded.roster.preset("retinue_v1") {
+                println!("Preset retinue_v1 OK (22 employees + begemot_alt):");
                 for (seat, key) in p {
                     println!("  {seat:<14} = {}", key.key());
                 }
@@ -278,7 +315,9 @@ fn main() {
             let max_tokens: u64 = arg_val(&args, "--max-tokens")
                 .and_then(|s| s.parse().ok())
                 .unwrap_or(100_000);
-            let preset_name = arg_val(&args, "--preset").unwrap_or_else(|| "minimal_v0".into());
+            let preset_name = arg_val(&args, "--preset").unwrap_or_else(|| "retinue_v1".into());
+            let prompt_family =
+                arg_val(&args, "--prompt-family").unwrap_or_else(|| "omega_prompt".into());
             let no_checker = args.iter().any(|a| a == "--no-checker");
             let use_checker = !no_checker;
             let claim_id = arg_val(&args, "--claim-id").unwrap_or_else(|| "c1".into());
@@ -336,6 +375,7 @@ fn main() {
                     &claim_stmt,
                     use_checker,
                     &preset_name,
+                    &prompt_family,
                     &loaded,
                     max_calls,
                     max_tokens,
@@ -344,10 +384,26 @@ fn main() {
                 )
             } else {
                 let mut fake = FakeModelPort::new("1. Keep.\n");
-                fake.push_text("constructor", format!("ASSERT {claim_id} {claim_stmt}\n"));
-                fake.push_text("koroviev_a", "1. Keep.\n");
-                fake.push_text("koroviev_b", "1. Keep.\n");
-                fake.push_text("adjudicator", "DISPOSITION: ACCEPT\n");
+                fake.push_text(
+                    "hella",
+                    "Geometry read: a well-formed demand. It enters the house.\nHELLA_DECISION: WORK\nHELLA_REASON: admissible demand\n",
+                );
+                for n in 1..=3 {
+                    fake.push_text(
+                        "begemot",
+                        format!(
+                            "Candidate {n}: expanding the square term by term.\nASSERT {claim_id} {claim_stmt}\n"
+                        ),
+                    );
+                }
+                fake.push_text(
+                    "koroviev",
+                    "CANDIDATE 1\n1. Keep. The expansion carries both cross terms; no counterexample survives.\nCANDIDATE 2\n1. Keep. Same spine, varied dress.\nCANDIDATE 3\n1. Keep.\nANTIPATTERN: dropping the cross term when squaring a sum\nHELPFUL_PATTERN: expand both sides before comparing\n",
+                );
+                fake.push_text(
+                    "woland",
+                    "Koroviev found nothing to break. Candidate 1 goes to the Master.\nSELECTED_CANDIDATE: 1\nWOLAND_ROUTE: MASTER_REVIEW\nDISPOSITION: ACCEPT\n",
+                );
                 execute_with_port(
                     fake,
                     &run_id,
@@ -356,6 +412,7 @@ fn main() {
                     &claim_stmt,
                     use_checker,
                     &preset_name,
+                    &prompt_family,
                     &loaded,
                     max_calls,
                     max_tokens,
@@ -369,7 +426,9 @@ fn main() {
             }
         }
         _ => {
-            println!("omega-v0 roster | run [--dry-run | --live] [--allow-paid] [--max-microusd 250000]");
+            println!(
+                "omega-v0 roster | run [--dry-run | --live] [--allow-paid] [--max-microusd 250000]"
+            );
         }
     }
 }

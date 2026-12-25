@@ -293,7 +293,7 @@ mod tests {
             availability: Availability::Available,
         }];
         let mut seats = BTreeMap::new();
-        seats.insert("constructor".into(), "p:m".into());
+        seats.insert("begemot".into(), "p:m".into());
         let mut presets = BTreeMap::new();
         presets.insert("default".into(), seats);
         BarnEnvelope {

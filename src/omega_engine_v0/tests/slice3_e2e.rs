@@ -16,7 +16,9 @@ use _v0::domain::stage_graph::default_white_barn_graph;
 use _v0::domain::state::{Budget, Portfolio, RoundState};
 use _v0::domain::status::{ExecutionOrigin, ResearchStatus};
 use _v0::domain::template::{OutputContract, SeatRole, TemplateSpec};
-use _v0::domain::verification::{Claim, HostChecker, RationalIdentityChecker, VerificationRequest, Witness};
+use _v0::domain::verification::{
+    Claim, HostChecker, RationalIdentityChecker, VerificationRequest, Witness,
+};
 use _v0::symbol_wire::AntibodyRegistry;
 use _v0::white_barn::Arrival;
 
@@ -84,11 +86,11 @@ fn make_roster() -> Roster {
         },
     ];
     let mut preset = BTreeMap::new();
-    preset.insert("constructor".to_string(), "openrouter:ctor-model".to_string());
-    preset.insert("consolidator".to_string(), "gemini:adj-model".to_string());
-    preset.insert("koroviev_a".to_string(), "openrouter:opp-model-a".to_string());
-    preset.insert("koroviev_b".to_string(), "nvidia:opp-model-b".to_string());
-    preset.insert("adjudicator".to_string(), "gemini:adj-model".to_string());
+    preset.insert("hella".to_string(), "nvidia:opp-model-b".to_string());
+    preset.insert("begemot".to_string(), "openrouter:ctor-model".to_string());
+    preset.insert("the_master".to_string(), "gemini:adj-model".to_string());
+    preset.insert("koroviev".to_string(), "openrouter:opp-model-a".to_string());
+    preset.insert("woland".to_string(), "gemini:adj-model".to_string());
     let mut presets = BTreeMap::new();
     presets.insert("minimal_v0".to_string(), preset);
     Roster::try_new(entries, presets).unwrap()
@@ -96,17 +98,35 @@ fn make_roster() -> Roster {
 
 fn make_seats() -> ForgeSeats {
     ForgeSeats {
-        constructor: Seat::new("constructor", "openrouter:ctor-model"),
-        opposers: vec![
-            Seat::new("koroviev_a", "openrouter:opp-model-a"),
-            Seat::new("koroviev_b", "nvidia:opp-model-b"),
-        ],
-        adjudicator: Some(Seat::new("adjudicator", "gemini:adj-model")),
+        begemot: Seat::new("begemot", "openrouter:ctor-model"),
+        koroviev: Seat::new("koroviev", "openrouter:opp-model-a"),
+        woland: Seat::new("woland", "gemini:adj-model"),
     }
 }
 
+fn script_hella(fake: &mut FakeModelPort) {
+    fake.push_text(
+        "hella",
+        "Geometry read. This is work for the house.\nHELLA_DECISION: WORK\nHELLA_REASON: well-formed identity demand\n",
+    );
+}
+
+fn script_forge(fake: &mut FakeModelPort, candidate: &str) {
+    for _ in 0..3 {
+        fake.push_text("begemot", candidate);
+    }
+    fake.push_text(
+        "koroviev",
+        "CANDIDATE 1\n1. Keep. Detailed: expansion checks term by term.\nCANDIDATE 2\n1. Keep.\nCANDIDATE 3\n1. Keep.\nANTIPATTERN: skipping the cross term\nHELPFUL_PATTERN: expand both sides before comparing\n",
+    );
+    fake.push_text(
+        "woland",
+        "Peace. Candidate 1 survives Koroviev.\nSELECTED_CANDIDATE: 1\nWOLAND_ROUTE: MASTER_REVIEW\nDISPOSITION: ACCEPT\n",
+    );
+}
+
 #[test]
-fn slice3_full_pipeline_verified_with_multi_family_opposers_and_narrative() {
+fn slice3_full_pipeline_verified_with_retinue_conversation_narrative() {
     let tpl_ctor = TemplateSpec::try_new(
         "begemot_v1",
         1,
@@ -122,10 +142,8 @@ fn slice3_full_pipeline_verified_with_multi_family_opposers_and_narrative() {
     let stmt = "(x + 1)**2 == x**2 + 2*x + 1";
     let ctor_reply = format!("Expanding the square:\nASSERT c1 {stmt}\n");
     let mut fake = FakeModelPort::new("1. Keep.\n");
-    fake.push_text("constructor", &ctor_reply);
-    fake.push_text("koroviev_a", "1. Keep.\n");
-    fake.push_text("koroviev_b", "1. Keep.\n");
-    fake.push_text("adjudicator", "DISPOSITION: ACCEPT\n");
+    script_hella(&mut fake);
+    script_forge(&mut fake, &ctor_reply);
     let mut model = ControlledModel::new(fake);
     let checker = BuiltinCheckerRouter;
     let mut acc = BudgetAccountant::new(10, 0, 10_000);
@@ -149,6 +167,7 @@ fn slice3_full_pipeline_verified_with_multi_family_opposers_and_narrative() {
     let out = run_round(
         RoundInput {
             run_id: "test-run-001",
+            prompt_family: "rational_identity",
             parent_trace_sha256: None,
             envelope: BarnEnvelope {
                 arrival: Arrival::Slip("verify square expansion".to_string()),
@@ -161,6 +180,9 @@ fn slice3_full_pipeline_verified_with_multi_family_opposers_and_narrative() {
             },
             demand: None,
             wire_antibodies: &wire_abs,
+            hella_seat: &Seat::new("hella", "nvidia:opp-model-b"),
+            hella_base_prompt: "Receive the prompt first.",
+            hella_template_sha256: "hella-sha",
             constructor_base_prompt: "Solve carefully.",
             constructor_template_sha256: tpl_ctor.sha256(),
             opposer_base_prompt: "Attack rigorously.",
@@ -182,42 +204,91 @@ fn slice3_full_pipeline_verified_with_multi_family_opposers_and_narrative() {
     )
     .unwrap();
 
-    assert_eq!(out.forge.custody, CandidateCustody::BoundToCandidate);
-    assert_eq!(out.forge.distinct_opposer_models, 2);
     assert_eq!(
-        out.sieve.gate.terminal,
+        out.forge.as_ref().unwrap().custody,
+        CandidateCustody::BoundToCandidate
+    );
+    assert_eq!(out.forge.as_ref().unwrap().distinct_opposer_models, 1);
+    assert_eq!(
+        out.sieve.as_ref().unwrap().gate.terminal,
         Terminal::Verified,
         "reason={} downgrade={:?} detail={:?}",
-        out.sieve.gate.reason,
-        out.sieve.downgrade_reason,
-        out.forge.verification.as_ref().map(|v| &v.detail)
+        out.sieve.as_ref().unwrap().gate.reason,
+        out.sieve.as_ref().unwrap().downgrade_reason,
+        out.forge
+            .as_ref()
+            .unwrap()
+            .verification
+            .as_ref()
+            .map(|v| &v.detail)
     );
-    assert_eq!(out.sieve.gate.host_disposition, Disposition::Accept);
-    assert_eq!(out.sieve.route_door, GardenDoor::LeftConsolidate);
+    assert_eq!(
+        out.sieve.as_ref().unwrap().gate.host_disposition,
+        Disposition::Accept
+    );
+    assert_eq!(
+        out.sieve.as_ref().unwrap().route_door,
+        GardenDoor::LeftConsolidate
+    );
     assert_eq!(out.trace.research_status, ResearchStatus::NotEstablished);
-    assert_eq!(out.garden.next_state.round_id, 2);
+    assert_eq!(out.garden.as_ref().unwrap().next_state.round_id, 2);
     assert!(out.trace.antibodies_captured.is_empty());
 
     let jsonl = out.trace.to_canonical_jsonl();
-    assert!(jsonl.contains("\"schema\":\"omega_engine_v0/trace/v1\""));
-    assert!(jsonl.contains("\"distinct_opposer_models\":2"));
+    assert!(jsonl.contains("\"schema\":\"omega_engine_v0/trace/v2\""));
+    assert!(jsonl.contains("\"distinct_opposer_models\":1"));
     assert!(jsonl.contains("\"authority_effect\":null"));
     assert!(out.narrative.contains(&out.trace.trace_sha256()));
-    assert!(out.narrative.contains("Act I — Barn & Entryway"));
+    assert!(out.narrative.contains("Act I — Hella Receives the Prompt"));
     assert!(out.narrative.contains("Act VII — Immune Capture"));
+    // The narrative carries the actual conversation, in speaking order.
+    let speakers: Vec<&str> = out
+        .trace
+        .conversation
+        .iter()
+        .map(|t| t.speaker_id.as_str())
+        .collect();
+    assert_eq!(
+        speakers,
+        vec!["hella", "begemot", "begemot", "begemot", "koroviev", "woland"]
+    );
+    assert!(out
+        .narrative
+        .contains("Geometry read. This is work for the house."));
+    assert!(out.narrative.contains("Expanding the square:"));
+    assert!(out
+        .narrative
+        .contains("Detailed: expansion checks term by term."));
+    assert!(out
+        .narrative
+        .contains("Peace. Candidate 1 survives Koroviev."));
+    assert!(out
+        .novella
+        .contains("Chapter 1 — Hella receives the prompt"));
+    assert_eq!(out.trace.hella_decision, "work");
+    assert_eq!(out.trace.woland_route, "master_review");
+    assert_eq!(out.trace.selected_candidate, Some(1));
+    assert!(!out.trace.review_routing.is_empty());
+    // Learning candidates mined from Koroviev's turn, candidate-only.
+    assert_eq!(out.learning_candidates.len(), 2);
+    assert!(out
+        .learning_candidates
+        .iter()
+        .all(|c| c.status == "candidate_only"
+            && c.authority_effect.is_none()
+            && c.prompt_family == "rational_identity"
+            && c.source_turns == vec![5]));
 }
 
 #[test]
 fn slice3_negative_controls_capture_antibodies_and_downgrade_unbound_claim() {
     let stmt = "(x + 1)**2 == x**2 + 2*x + 1";
     let mut fake = FakeModelPort::new("1. Keep.\n");
-    fake.push_text(
-        "constructor",
+    script_hella(&mut fake);
+    script_forge(
+        &mut fake,
         "I discussed (x + 1)**2 == x**2 + 2*x + 1 without asserting it.",
     );
-    fake.push_text("koroviev_a", "1. Keep.\n");
-    fake.push_text("koroviev_b", "1. Keep.\n");
-    fake.push_text("adjudicator", "DISPOSITION: ACCEPT\n");
     let mut model = ControlledModel::new(fake);
     let checker = BuiltinCheckerRouter;
     let mut acc = BudgetAccountant::new(10, 0, 10_000);
@@ -241,6 +312,7 @@ fn slice3_negative_controls_capture_antibodies_and_downgrade_unbound_claim() {
     let out = run_round(
         RoundInput {
             run_id: "test-run-002",
+            prompt_family: "rational_identity",
             parent_trace_sha256: None,
             envelope: BarnEnvelope {
                 arrival: Arrival::Slip("verify square expansion".to_string()),
@@ -253,6 +325,9 @@ fn slice3_negative_controls_capture_antibodies_and_downgrade_unbound_claim() {
             },
             demand: None,
             wire_antibodies: &wire_abs,
+            hella_seat: &Seat::new("hella", "nvidia:opp-model-b"),
+            hella_base_prompt: "Receive the prompt first.",
+            hella_template_sha256: "hella-sha",
             constructor_base_prompt: "Solve.",
             constructor_template_sha256: "ctor-sha",
             opposer_base_prompt: "Attack.",
@@ -274,9 +349,18 @@ fn slice3_negative_controls_capture_antibodies_and_downgrade_unbound_claim() {
     )
     .unwrap();
 
-    assert_eq!(out.forge.custody, CandidateCustody::UnboundClaim);
-    assert_ne!(out.sieve.gate.terminal, Terminal::Verified);
-    assert_eq!(out.sieve.route_door, GardenDoor::RightReplace);
+    assert_eq!(
+        out.forge.as_ref().unwrap().custody,
+        CandidateCustody::UnboundClaim
+    );
+    assert_ne!(
+        out.sieve.as_ref().unwrap().gate.terminal,
+        Terminal::Verified
+    );
+    assert_eq!(
+        out.sieve.as_ref().unwrap().route_door,
+        GardenDoor::RightReplace
+    );
     assert!(!out.trace.antibodies_captured.is_empty());
     assert!(out.trace.antibodies_captured[0].starts_with("R:UnboundClaim:s3#"));
     assert_eq!(ledger.entries().len(), 1);

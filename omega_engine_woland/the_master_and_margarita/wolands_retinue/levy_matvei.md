@@ -1,7 +1,7 @@
 # Levy Matvei -- Deterministic Evidence Custody Adapter
 
 **Canonical Operator:** `E_custody` (Deterministic Evidence Custody Adapter)  
-**Presentation Persona:** Levy Matvei (The Unyielding Record Keeper)  
+**Employee of Woland:** Levy Matvei (The Unyielding Record Keeper)  
 **AuthorityEffect:** `None`
 
 ---
@@ -32,6 +32,6 @@
 
 ---
 
-## 3. Persona Presentation Overlay (Optional)
+## 3. Who This Employee Is
 
-In dramatic novella renderings, Levy Matvei is the former tax collector writing furiously on parchment, refusing to soften a single word of Yeshua's sayings even before the Roman Procurator.
+In the house and in the novella, Levy Matvei is the former tax collector writing furiously on parchment, refusing to soften a single word of Yeshua's sayings even before the Roman Procurator.

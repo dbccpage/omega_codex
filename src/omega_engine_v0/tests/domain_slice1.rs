@@ -192,16 +192,15 @@ fn white_barn_stage_graph_orders_and_refuses_model_on_host() {
     let order = topo_order(&stages).unwrap();
     let ids: Vec<&str> = order.iter().map(|s| s.id.as_str()).collect();
     let pos = |id: &str| ids.iter().position(|&x| x == id).unwrap();
-    assert!(pos("barn") < pos("entryway"));
-    assert!(pos("entryway") < pos("begemot"));
+    assert!(pos("barn") < pos("hella"));
     assert!(pos("begemot") < pos("host_check"));
-    assert!(pos("host_check") < pos("koroviev_a"));
-    assert!(pos("host_check") < pos("koroviev_b"));
-    assert!(pos("koroviev_b") < pos("host_replay"));
+    assert!(pos("hella") < pos("begemot"));
+    assert!(pos("host_check") < pos("koroviev"));
+    assert!(pos("koroviev") < pos("host_replay"));
     assert!(pos("host_replay") < pos("woland"));
     assert!(pos("woland") < pos("sieve"));
-    assert!(pos("sieve") < pos("consolidator"));
-    assert!(pos("consolidator") < pos("gardens"));
+    assert!(pos("sieve") < pos("the_master"));
+    assert!(pos("the_master") < pos("gardens"));
     assert!(pos("gardens") < pos("immune"));
 
     let executed = execute_stage_graph(&stages, |_| Ok(())).unwrap();
@@ -279,9 +278,9 @@ fn roster_enforces_family_short_seat_paid_and_ambiguity() {
         },
     ];
     let mut default_preset = BTreeMap::new();
-    default_preset.insert("constructor".into(), "nvidia:ultra".into());
-    default_preset.insert("adjudicator".into(), "nvidia:glm-flash".into());
-    default_preset.insert("consolidator".into(), "gemini:gemini-4-hydrogen".into());
+    default_preset.insert("begemot".into(), "nvidia:ultra".into());
+    default_preset.insert("woland".into(), "nvidia:glm-flash".into());
+    default_preset.insert("the_master".into(), "gemini:gemini-4-hydrogen".into());
     let mut presets = BTreeMap::new();
     presets.insert("default".into(), default_preset);
 
@@ -291,21 +290,21 @@ fn roster_enforces_family_short_seat_paid_and_ambiguity() {
         Err(RosterRefusal::AmbiguousModel { .. })
     ));
     assert!(matches!(
-        roster.fallback_order("constructor", "nvidia:glm-flash", false),
+        roster.fallback_order("begemot", "nvidia:glm-flash", false),
         Err(RosterRefusal::ShortSeatOnly { .. })
     ));
     assert!(matches!(
-        roster.fallback_order("constructor", "openrouter:paid-model", false),
+        roster.fallback_order("begemot", "openrouter:paid-model", false),
         Err(RosterRefusal::PaidRefused(_))
     ));
     let fallback = roster
-        .fallback_order("constructor", "nvidia:ultra", false)
+        .fallback_order("begemot", "nvidia:ultra", false)
         .unwrap();
     assert!(!fallback.iter().any(|e| e.short_seats_only || e.is_paid()));
 
     let mut same_fam_preset = BTreeMap::new();
-    same_fam_preset.insert("constructor".into(), "nvidia:ultra".into());
-    same_fam_preset.insert("consolidator".into(), "openrouter:ultra".into());
+    same_fam_preset.insert("begemot".into(), "nvidia:ultra".into());
+    same_fam_preset.insert("the_master".into(), "openrouter:ultra".into());
     let mut bad_presets = BTreeMap::new();
     bad_presets.insert("bad".into(), same_fam_preset);
     assert!(matches!(

@@ -27,7 +27,9 @@ impl FakeModelPort {
             seat_name,
             Ok(ModelReply {
                 text: text.into(),
-                model_id: "fake-model".to_string(),
+                model_id: String::new(),
+                provider: "fake".to_string(),
+                model_slug: String::new(),
                 token_units: 1,
                 finish_reason: "stop".to_string(),
             }),
@@ -67,6 +69,9 @@ impl ModelPort for FakeModelPort {
                     if r.model_id.is_empty() {
                         r.model_id = seat.model_id.clone();
                     }
+                    if r.model_slug.is_empty() {
+                        r.model_slug = r.model_id.clone();
+                    }
                     r
                 });
             }
@@ -74,6 +79,8 @@ impl ModelPort for FakeModelPort {
         Ok(ModelReply {
             text: self.default_reply.clone(),
             model_id: seat.model_id.clone(),
+            provider: "fake".to_string(),
+            model_slug: seat.model_id.clone(),
             token_units: 1,
             finish_reason: "stop".to_string(),
         })

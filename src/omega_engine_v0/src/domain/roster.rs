@@ -4,7 +4,7 @@
 //! module remains the owner for the Python shell during migration, this
 //! module for `_v0` consumers. Retirement of the duplicate is owed when
 //! the shell thins; no single-owner claim is made.
-//! Enforces: family separation (`constructor.family != consolidator.family`),
+//! Enforces: family separation (`begemot.family != the_master.family`),
 //! `short_seats_only` blocked on long seats, `unavailable` refused, ambiguous bare
 //! IDs refused, and paid models refused pre-invocation without `allow_paid`.
 //! No API keys are ever read or stored here. Family inequality is a
@@ -14,7 +14,9 @@
 use std::collections::BTreeMap;
 use std::fmt;
 
-pub const LONG_SEATS: [&str; 2] = ["constructor", "consolidator"];
+/// Employee seats that produce long work; short-seat-only models are
+/// refused there. Seats are employees, not generic roles.
+pub const LONG_SEATS: [&str; 3] = ["begemot", "koroviev", "the_master"];
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 pub enum CostClass {
@@ -207,9 +209,7 @@ impl Roster {
             }
             resolved.insert(seat.clone(), entry);
         }
-        if let (Some(ctor), Some(cons)) =
-            (resolved.get("constructor"), resolved.get("consolidator"))
-        {
+        if let (Some(ctor), Some(cons)) = (resolved.get("begemot"), resolved.get("the_master")) {
             // Family separation is case-insensitive: "Google" and
             // "google" are the same family for this rule.
             if ctor.family.eq_ignore_ascii_case(&cons.family) {
@@ -296,7 +296,7 @@ mod tests {
     fn family_separation_is_case_insensitive() {
         let err = Roster::try_new(
             vec![entry("a", "p", "Google"), entry("b", "p", "google")],
-            presets(&[("constructor", "p:a"), ("consolidator", "p:b")]),
+            presets(&[("begemot", "p:a"), ("the_master", "p:b")]),
         )
         .unwrap_err();
         assert_eq!(err.code(), "SAME_FAMILY");
@@ -316,12 +316,12 @@ mod tests {
         // Unavailable model in a preset refuses the whole roster.
         let mut e = entry("a", "p", "f");
         e.availability = Availability::Unavailable;
-        let err = Roster::try_new(vec![e], presets(&[("constructor", "p:a")])).unwrap_err();
+        let err = Roster::try_new(vec![e], presets(&[("begemot", "p:a")])).unwrap_err();
         assert_eq!(err.code(), "MODEL_UNAVAILABLE");
         // Unknown model in a preset likewise.
         let err = Roster::try_new(
             vec![entry("a", "p", "f")],
-            presets(&[("constructor", "p:ghost")]),
+            presets(&[("begemot", "p:ghost")]),
         )
         .unwrap_err();
         assert_eq!(err.code(), "UNKNOWN_MODEL");

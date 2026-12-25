@@ -224,21 +224,29 @@ where
     Ok(done)
 }
 
-/// Canonical 6-stage White Barn graph: every model seat is bracketed by host code.
+/// Canonical White Barn graph in house order: Hella receives the prompt
+/// first and routes it, Begemot constructs, Koroviev opposes, Woland
+/// adjudicates, and only Woland's route sends a result to the Master.
+/// Every model seat is an employee, bracketed by host code.
 pub fn default_white_barn_graph() -> Vec<Stage> {
     vec![
-        Stage::host("barn", "Stage 1: The Barn", "barn_admit", &[]),
         Stage::host(
-            "entryway",
-            "Stage 2: Entryway (Hella/Helel)",
-            "entryway_geometry",
+            "barn",
+            "Stage 1: The Barn (host admission)",
+            "barn_admit",
+            &[],
+        ),
+        Stage::model(
+            "hella",
+            "Stage 2: Entryway — Hella receives the prompt, Prompt Geometry, work/ignore routing",
+            "hella",
             &["barn"],
         ),
         Stage::model(
             "begemot",
-            "Stage 3a: Forge Constructor",
-            "constructor",
-            &["entryway"],
+            "Stage 3a: Forge — Begemot constructs three similar candidates",
+            "begemot",
+            &["hella"],
         ),
         Stage::host(
             "host_check",
@@ -247,45 +255,39 @@ pub fn default_white_barn_graph() -> Vec<Stage> {
             &["begemot"],
         ),
         Stage::model(
-            "koroviev_a",
-            "Stage 3c: Blind Opposer A",
-            "opposer",
-            &["host_check"],
-        ),
-        Stage::model(
-            "koroviev_b",
-            "Stage 3d: Blind Opposer B",
-            "opposer",
+            "koroviev",
+            "Stage 3c: Forge — Koroviev opposes each candidate in detail",
+            "koroviev",
             &["host_check"],
         ),
         Stage::host(
             "host_replay",
-            "Stage 3e: Host Witness Replay",
+            "Stage 3d: Host Witness Replay",
             "host_witness_replay",
-            &["koroviev_a", "koroviev_b"],
+            &["koroviev"],
         ),
         Stage::model(
             "woland",
-            "Stage 3f: Advisory Adjudicator",
-            "adjudicator",
+            "Stage 3e: Forge — Woland adjudicates and routes",
+            "woland",
             &["host_replay"],
         ),
         Stage::host("sieve", "Stage 4: Sieve & Gate", "sieve_gate", &["woland"]),
         Stage::model(
-            "consolidator",
-            "Stage 5a: State Consolidator",
-            "consolidator",
+            "the_master",
+            "Stage 5a: The Master — formal review (Lean/Python) when Woland routes there",
+            "the_master",
             &["sieve"],
         ),
         Stage::host(
             "gardens",
             "Stage 5b: Gardens Custody & Replacement",
             "gardens_route",
-            &["consolidator"],
+            &["the_master"],
         ),
         Stage::host(
             "immune",
-            "Stage 6: Trace DAG & Antibody Miner",
+            "Stage 6: Trace, Narrative & Antibody/Operad Mining",
             "mine_antibodies",
             &["gardens"],
         ),

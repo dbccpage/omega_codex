@@ -1,5 +1,9 @@
-//! Layer 2 (Application): outbound ports and the first four stages of the
-//! White Barn pipeline (`barn` -> `entryway` -> `forge` -> `sieve`).
+//! Layer 2 (Application): outbound ports and the White Barn pipeline in
+//! house order (`barn` host admission -> Hella intake/`entryway` ->
+//! `forge` Begemot/Koroviev/Woland -> `sieve` -> gardens/immune).
+//! The 22 employees and their model assignments live in
+//! `crate::domain::retinue`; every run's conversation is custody-bound
+//! into the trace and rendered to `narrative.md`/`Novella.md`.
 //!
 //! Depends only on `crate::domain`, `crate::symbol_wire`, `crate::white_barn`,
 //! and `crate::signed`. Zero external crates, zero network/disk I/O.
