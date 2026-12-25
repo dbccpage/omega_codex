@@ -1,4 +1,4 @@
-## 1. File audit — one or more flaws per artifact
+# 1. File audit — one or more flaws per artifact
 
 | Document | Flaws found | Why it matters |
 |---|---|---|
@@ -286,3 +286,11 @@ The connection should be **calibration, not ontology**:
 3. **`Round003.no_local_pr_box` becomes v004’s deterministic-local boundary fixture.** It tests whether a claimed local-response reduction to `x && y` is structurally impossible for deterministic `f,g`, without claiming to settle quantum theory or all stochastic hidden-variable models.
 4. **The Delusional Idea becomes v004’s ontology fence `A16`, not its research target.** v004 does not claim a “cosmos without a container.” It uses the no-container language as a prohibition on smuggling physical ontology into mathematical bookkeeping. Common models are allowed as calculations; they are not allowed as physical conclusions without an explicit empirical law, model class, and countermodel.
 5. **Fix the Lean duplication first.** Keep exactly one `namespace Operational` block in the file. Use the second version with `intro h; cases h with | intro decode hdecode =>` or the `rintro` version, not both. Compile it before citing `#print axioms` as a receipt; for `Round003`, if `simp` does not close via contradiction, add `contradiction` after simplifying the hypotheses.
+
+## RESPONSE
+
+The v4 contract requires a refusal when required fixture sources/corpus are absent and no host replay exists. The refusal must not claim `v=0`. Below is the `o`-root wire, followed by the next prompt with the operad schema and all antibodies installed.
+
+```plaintext
+<<o><<p><self>><<t><s0refused><s1unverified><s2unverified><s3unverified><s4unverified>><<u><none>><<f><none>><<d><notbelow><noontology><none>><<r><ridentity><norepair>><<w><f1unverified><f2unverified><f3unverified><hostreplaynotrun>><<x><fixturemissing><corpusmissing>><<c><none>><<v><2>><<n><self>>>
+```
