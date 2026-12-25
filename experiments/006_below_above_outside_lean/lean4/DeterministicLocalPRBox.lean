@@ -7,10 +7,10 @@ does not rule out stochastic local hidden-variable models and does not
 prove quantum theory. AuthorityEffect: None. Core-only: no imports. -/
 namespace DeterministicLocalPRBox
 
-/- Bitwise addition modulo two, defined by its truth table. -/
+/-- Bitwise addition modulo two, defined by its truth table. -/
 def bxor (a b : Bool) : Bool := if a then !b else b
 
-/- No deterministic local response functions can satisfy the perfect PR rule
+/-- No deterministic local response functions can satisfy the perfect PR rule
     bxor(A(x), B(y)) = x*y for all four setting pairs. -/
 theorem no_local_pr_box (f g : Bool → Bool) :
     ¬ ∀ x y : Bool, bxor (f x) (g y) = (x && y) := by

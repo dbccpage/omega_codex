@@ -72,7 +72,16 @@ def extract_block(text, key):
     raise KeyError("block %r not found in contract" % key)
 
 
+def file_sha256(path):
+    """Return SHA-256 hex digest of file bytes (AD06 index)."""
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
 def make_packet(contract_text):
+    f_fiber = HERE.parent / "lean4" / "ReportDecoderFiberLaw.lean"
+    f_pr = HERE.parent / "lean4" / "DeterministicLocalPRBox.lean"
+    sha_fiber = file_sha256(f_fiber)
+    sha_pr = file_sha256(f_pr)
     return {
         "packet": "spk001d1_round1_dispatch",
         "schema": "delusion-idea-prompt-v001",
@@ -81,7 +90,7 @@ def make_packet(contract_text):
         "derived_under_policy_required": "SPK-001-D1",
         "contract_source": "delusional_idea/001_delusion_idea_prompt_v001.md",
         "contract_sha256_index": hashlib.sha256(
-            contract_text.encode()
+            contract_text.encode("utf-8")
         ).hexdigest(),
         "system_prompt": extract_block(contract_text, "system_prompt"),
         "user_prompt": extract_block(contract_text, "user_prompt"),
@@ -94,18 +103,21 @@ def make_packet(contract_text):
             "CAL1": {
                 "theorem": "ReportDecoder.decoder_preserves_fibers",
                 "file": "lean4/ReportDecoderFiberLaw.lean",
+                "file_sha256": sha_fiber,
                 "status": "COMPILED",
                 "axioms": "none",
             },
             "CAL2": {
                 "theorem": "ReportDecoder.finite_no_decoder",
                 "file": "lean4/ReportDecoderFiberLaw.lean",
+                "file_sha256": sha_fiber,
                 "status": "COMPILED",
                 "axioms": "none",
             },
             "CAL3": {
                 "theorem": "DeterministicLocalPRBox.no_local_pr_box",
                 "file": "lean4/DeterministicLocalPRBox.lean",
+                "file_sha256": sha_pr,
                 "status": "COMPILED",
                 "axioms": ["propext"],
                 "scope": "deterministic-local boundary only",
@@ -120,7 +132,7 @@ def make_packet(contract_text):
             "note": "Set by Jeremy before any live dispatch. No live "
                     "model call has been made by this packet.",
         },
-        "response_validation": "python3 spk001d1_validate.py --validate "
+        "response_validation": "py -3.12 spk001d1_validate.py --validate "
                                "<response.json>",
     }
 
@@ -162,19 +174,34 @@ def validate_response(obj):
                 errors.append("section names/order must match the contract; "
                               "got %r" % names)
     integrity = obj.get("process_integrity")
+    allowed_integrity = {
+        "seed_allows_theory_refutation",
+        "detected_prompt_biases",
+        "should_continue",
+    }
     if not isinstance(integrity, dict) or not {
         "seed_allows_theory_refutation", "should_continue"
-    } <= set(integrity) or not all(
+    } <= set(integrity) or not set(integrity) <= allowed_integrity or not all(
         isinstance(integrity.get(k), bool)
         for k in ("seed_allows_theory_refutation", "should_continue")
     ):
-        errors.append("process_integrity must carry the two boolean fields")
+        errors.append("process_integrity must carry the declared fields with "
+                      "boolean required flags")
+    elif "detected_prompt_biases" in integrity:
+        biases = integrity["detected_prompt_biases"]
+        if not isinstance(biases, list) or not all(
+            isinstance(item, str) for item in biases
+        ):
+            errors.append(
+                "process_integrity.detected_prompt_biases must be a list of "
+                "strings"
+            )
     return errors
 
 
 def recorded_002_responses():
     """Parse the two recorded responses out of 002 (both SPK-001-UAWD)."""
-    text = RESPONSES_002.read_text()
+    text = RESPONSES_002.read_text(encoding="utf-8")
     decoder = json.JSONDecoder()
     responses = []
     match = re.search(r'\{\s*\n\s*"derived_under_policy"', text)
@@ -192,7 +219,7 @@ def recorded_002_responses():
 
 
 def synthetic_fixture():
-    """Shape-conforming fixture. NOT a model response; proves only that
+    """Shape-conforming fixture. NOT a model response; checks that
     the validator can accept, so its rejections are meaningful."""
     return {
         "derived_under_policy": "SPK-001-D1",
@@ -246,25 +273,37 @@ def self_test():
     bad = synthetic_fixture()
     bad["process_integrity"]["should_continue"] = "yes"
     mutations["integrity_not_boolean"] = bad
+    bad = synthetic_fixture()
+    bad["process_integrity"]["extra_flag"] = True
+    mutations["integrity_extra_key"] = bad
+    bad = synthetic_fixture()
+    bad["process_integrity"]["detected_prompt_biases"] = [123]
+    mutations["biases_not_str_list"] = bad
     for name, obj in mutations.items():
         results["mutation_rejected:" + name] = validate_response(obj) != []
     # Packet extraction is reproducible from the contract file.
-    packet = make_packet(CONTRACT.read_text())
+    packet = make_packet(CONTRACT.read_text(encoding="utf-8"))
     results["packet_prompts_extracted"] = (
         "SPK-001-D1" in packet["system_prompt"]
         and "ROUND 001" in packet["user_prompt"]
         and "derived_under_policy" in packet["response_schema"]
+        and all(
+            len(packet["calibration_annex"][cal]["file_sha256"]) == 64
+            for cal in ("CAL1", "CAL2", "CAL3")
+        )
     )
     return results
 
 
 if __name__ == "__main__":
     if len(sys.argv) == 2 and sys.argv[1] == "--make-packet":
-        print(json.dumps(make_packet(CONTRACT.read_text()),
+        print(json.dumps(make_packet(CONTRACT.read_text(encoding="utf-8")),
                          indent=2, sort_keys=True))
         sys.exit(0)
     if len(sys.argv) == 3 and sys.argv[1] == "--validate":
-        obj = json.loads(pathlib.Path(sys.argv[2]).read_text())
+        obj = json.loads(
+            pathlib.Path(sys.argv[2]).read_text(encoding="utf-8")
+        )
         errors = validate_response(obj)
         print(json.dumps({"conforming": not errors, "errors": errors},
                          indent=2))

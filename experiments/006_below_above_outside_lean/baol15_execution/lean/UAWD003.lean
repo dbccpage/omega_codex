@@ -1,5 +1,6 @@
 /- UAWD003, extracted byte-exactly 2026-12-24 from
-`the_universal_algebra_of_witnessed_distinction/003_univ_alg_wit_diff_response_v003.md`
+`the_universal_algebra_of_witnessed_distinction/003_univ_alg_wit_diff_response.md`
+(renamed from `003_univ_alg_wit_diff_response_v003.md` in PR #1618; blob `e640454b883f551527be61f2f63a6c3b879cb598`)
 section 1.7 fenced lean block (4727 bytes,
 sha256 3fb5fbca0075acd8b9d4888ed5dfc6de0ab4b29d363c915d554051625a398cc4).
 The `#print axioms` block after `end UAWD003` is host-added for the

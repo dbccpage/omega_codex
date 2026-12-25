@@ -21,7 +21,7 @@
   8. [007_gamma38_residual_wire_v004.md](007_gamma38_residual_wire_v004.md) (288 lines)
   9. [delusional_idea/001_delusion_idea_prompt_v001.md](delusional_idea/001_delusion_idea_prompt_v001.md) (472 lines)
   10. [delusional_idea/002_delusion_response_v001.md](delusional_idea/002_delusion_response_v001.md) (162 lines)
-  11. [lean4/OperationalAndRound003.lean](lean4/OperationalAndRound003.lean) (59 lines)
+  11. `lean4/OperationalAndRound003.lean` (59 lines; pre-split path, split in Entry 002 into [lean4/ReportDecoderFiberLaw.lean](lean4/ReportDecoderFiberLaw.lean) and [lean4/DeterministicLocalPRBox.lean](lean4/DeterministicLocalPRBox.lean))
 - **Live Lean 4 Receipt Captured for Entry 001:**
   - Command: `lean --version; lean -DwarningAsError=true experiments/006_below_above_outside_lean/lean4/OperationalAndRound003.lean`
   - Toolchain: `Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)`
@@ -60,11 +60,26 @@
   `paper.md`, `paper_claim_ledger.md`, and the 007 v4 calibration lines.
   Historical records (`delusional_idea/001`, `delusional_idea/archive/**`,
   Entry 001 manifest above) keep their original text.
-- **UAWD003 receipt:** extracted byte-exactly from the v003 response
+- **UAWD003 receipt:** extracted byte-exactly from `003_univ_alg_wit_diff_response.md`
+  (renamed from `003_univ_alg_wit_diff_response_v003.md` in PR #1618; blob `e640454b883f551527be61f2f63a6c3b879cb598`)
   §1.7, compiled warning-clean under Lean 4.33.0 and 4.35.0
   (13/19 zero-axiom, 6/19 `[propext]`), confirming the README/paper
   `CHECKED` claim (and the identical supplied receipt in PR #1618's
-  appended DeepSeek response). Nothing inside
-  `the_universal_algebra_of_witnessed_distinction/` is edited in this
-  pass (collision with #1618); its stale 003-name references and §1.7
-  `UNCOMPILED` line are owed after #1618 merges.
+  appended DeepSeek response). PR #1618 already merged (`82b3e4f1`) and
+  resolved the stale `_v003` references; nothing inside
+  `the_universal_algebra_of_witnessed_distinction/` is edited here, and
+  only the §1.7 `UNCOMPILED` status line in the renamed 003 response
+  remains superseded by the `UAWD003.lean` receipt.
+- **PR #1619 review repairs (2026-12-24):** aligned `host_replay_v4.py`
+  to `007`'s wrapped-head wire syntax (`<<o><<p>...>...>` and `p`-root
+  refusal in `n`), verified `007`'s own `user_prompt` and
+  `canonical_refusal_wire` parse cleanly, fixed `--wire` CLI exit code
+  to return nonzero on refusal, completed the 4-node DAG minifamily
+  (distinct renamed `node_c`, guarded `O_forget`/`O_non_descent`,
+  replayable 3-polygraph obstruction cell, exercised `rank_r`), made
+  `substituted_check_refused` non-vacuous in `check_glue_recast`, added
+  `AD06` file SHA-256 hashes and strict `process_integrity` checks plus
+  UTF-8 I/O to `spk001d1_validate.py` (regenerated packet), rewired
+  remaining `007` §2 calibration references and `UAWD003.lean` header
+  filename, restored Lean `/--` doc comments, fixed this changelog's
+  pre-split link, and synced `paper.md` / `paper_claim_ledger.md`.

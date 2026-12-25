@@ -7,7 +7,7 @@ namespace ReportDecoder
 
 universe u v w
 
-/- A decoder from reports to continuations can only preserve distinctions
+/-- A decoder from reports to continuations can only preserve distinctions
     that the report itself preserves. -/
 theorem decoder_preserves_fibers
     {X : Type u} {R : Type v} {Y : Type w}
@@ -20,7 +20,7 @@ theorem decoder_preserves_fibers
     _ = decode (report x') := congrArg decode hxx'
     _ = continuation x' := hdecode x'
 
-/- Two hidden states have the same report, but different continuations. -/
+/-- Two hidden states have the same report, but different continuations. -/
 def finiteReport : Bool → Bool := fun _ => false
 def finiteContinuation : Bool → Bool := fun b => b
 

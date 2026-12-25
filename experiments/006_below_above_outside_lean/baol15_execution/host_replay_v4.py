@@ -3,11 +3,11 @@
 
 AuthorityEffect: None. The host verifies; the proposal engine proposes.
 This runner is the host side only: strict wire parsing, the F1-F3 finite
-calibration fixtures, negative mutation controls, a guarded-operad /
-antibody minifamily (005 section 5), and a Glue-as-local-checks replay
-(BAOL-03 recast). It makes no model calls and assigns no authority beyond
-its own replay receipt. A caller-asserted verdict, hash, or `v=0` in a
-model wire is rejected, never promoted (A19).
+calibration fixtures, negative mutation controls, a 4-node guarded-operad /
+antibody minifamily with a 3-polygraph obstruction cell (005 section 5),
+and a Glue-as-local-checks replay (BAOL-03 recast). It makes no model calls
+and assigns no authority beyond its own replay receipt. A caller-asserted
+verdict, hash, or `v=0` in a model wire is rejected, never promoted (A19).
 
 Calibration fixtures (Lean owners, compiled separately; see
 BAOL15_EXECUTION.md for the compiler receipt):
@@ -20,23 +20,31 @@ replacements for the Lean theorems.
 
 Wire grammar (v4, 007 section 2): alphabet is the 38 glyphs
 a-z 0-9 < >. A node is '<' item* '>' where an item is a name ([a-z0-9]+)
-or a node. The empty node '<>' is forbidden in object wires. An output
-wire is a single root whose first child is the leaf <o>, followed by the
-11 section nodes headed p t u f d r w x c v n in that order. (007 fixes
-the section list and order but not the root encoding; the <o>-headed root
-is this runner's declared canonical form, gap named in BAOL15_EXECUTION.md.)
-A seed/refusal inscription is a single root whose first child is <p>.
+or a node. The empty node '<>' is forbidden in object wires.
+Packet heads use the wrapped-head form matching 007's user_prompt and
+canonical_refusal_wire:
+  - Output wire: single root whose first child is the leaf <o>, followed by
+    the 11 wrapped-head section nodes <<p>...>, <<t>...>, ..., <<n>...> in
+    order: p t u f d r w x c v n.
+  - Seed / refusal p-root wire: single root whose first child is the leaf
+    <p>, followed by wrapped-head subfields (e.g. <<ver><v4>>...).
 
 Usage:
-  python3 host_replay_v4.py                 # full self-test, JSON receipt
-  python3 host_replay_v4.py --wire '<...>'  # validate one output wire
-Exit status is nonzero if any check fails.
+  py -3.12 host_replay_v4.py                 # full self-test, JSON receipt
+  py -3.12 host_replay_v4.py --wire '<...>'  # validate one output wire
+  (python3 host_replay_v4.py ... on POSIX)
+Exit status is nonzero if any check fails or a --wire input is refused.
 """
 
 import hashlib
 import itertools
 import json
+import pathlib
+import re
 import sys
+
+HERE = pathlib.Path(__file__).resolve().parent
+SPEC_007 = HERE.parent / "007_gamma38_residual_wire_v004.md"
 
 ALPHABET = set("abcdefghijklmnopqrstuvwxyz0123456789<>")
 SECTIONS = ["p", "t", "u", "f", "d", "r", "w", "x", "c", "v", "n"]
@@ -56,6 +64,46 @@ class WireError(Exception):
         super().__init__(detail)
         self.code = code
         self.detail = detail
+
+
+# ------------------------------------------------------- wire constructors
+
+def atom(name):
+    """Construct a single-leaf wire node <name>."""
+    return [name]
+
+
+def pkt(head, *args):
+    """Construct a wrapped-head wire node <<head><arg1>...>."""
+    return [atom(head), *args]
+
+
+def build_p_refusal_wire(obstruction="malformed"):
+    """Build a valid p-root canonical refusal wire matching 007 section 2."""
+    node = pkt(
+        "p",
+        pkt("ver", atom("v4")),
+        pkt("ref", atom("reportdecoder"), atom("deterministiclocalprbox")),
+        pkt("pd", *(atom(d) for d in PROTECTED_DEMANDS)),
+        pkt("w", atom("none")),
+        pkt("x", atom(obstruction)),
+        pkt("c", atom("none")),
+        pkt("v", atom("2")),
+        pkt("n", atom("self")),
+    )
+    return serialize(node)
+
+
+def build_output_wire(overrides=None):
+    """Build a canonical wrapped-head v4 output wire with optional overrides."""
+    sections = {name: [atom("none")] for name in SECTIONS}
+    sections["p"] = [atom("seed")]
+    sections["v"] = [atom("1")]
+    sections["n"] = [atom("self")]
+    if overrides:
+        sections.update(overrides)
+    root = pkt("o", *(pkt(name, *sections[name]) for name in SECTIONS))
+    return serialize(root)
 
 
 # ---------------------------------------------------------------- parsing
@@ -107,17 +155,24 @@ def serialize(node):
 
 
 def head_name(node):
-    if node and isinstance(node[0], str):
-        return node[0]
+    """Return the wrapped head name of `<<head>...>`, else None."""
+    if (
+        isinstance(node, list)
+        and node
+        and isinstance(node[0], list)
+        and len(node[0]) == 1
+        and isinstance(node[0][0], str)
+    ):
+        return node[0][0]
     return None
 
 
 def section_payloads(root):
     """Validate an output wire; return {section: payload children}."""
     if head_name(root) != "o":
-        raise WireError("malformed", "output wire root is not headed <o>")
+        raise WireError("malformed", "output wire root is not headed <<o>...>")
     sections = root[1:]
-    names = [head_name(s) if isinstance(s, list) else None for s in sections]
+    names = [head_name(s) for s in sections]
     if names != SECTIONS:
         raise WireError(
             "malformed",
@@ -135,6 +190,20 @@ def payload_text(children):
         else:
             out.extend(payload_text(child))
     return out
+
+
+def validate_seed_wire(text):
+    """Validate a wrapped-head p-root seed or canonical refusal wire."""
+    root = parse_wire(text)
+    if head_name(root) != "p":
+        raise WireError("malformed", "seed wire root is not headed <<p>...>")
+    if serialize(root) != text:
+        raise WireError("malformed", "seed wire is not canonical")
+    return {
+        "verdict": "admissible_seed_wire",
+        "subfields": [head_name(child) for child in root[1:]],
+        "wire_sha256_index": hashlib.sha256(text.encode("utf-8")).hexdigest(),
+    }
 
 
 def validate_output_wire(text):
@@ -163,26 +232,22 @@ def validate_output_wire(text):
         "v": int(v[0]),
         "x": x,
         "c": c,
-        "wire_sha256_index": hashlib.sha256(text.encode()).hexdigest(),
+        "wire_sha256_index": hashlib.sha256(text.encode("utf-8")).hexdigest(),
     }
 
 
 def canonical_refusal_wire(obstruction="malformed"):
-    sections = {
-        "p": [["ver", ["v4"]]],
-        "t": [["s0", ["refused"]]],
-        "u": [["none"]],
-        "f": [["none"]],
-        "d": [["none"]],
-        "r": [["none"]],
-        "w": [["none"]],
-        "x": [[obstruction]],
-        "c": [["none"]],
-        "v": [["2"]],
-        "n": [["self"]],
-    }
-    root = ["o"] + [[name] + sections[name] for name in SECTIONS]
-    return serialize(root)
+    """Build a valid v4 refusal output wire with a p-root refusal in n."""
+    return build_output_wire(
+        {
+            "p": [pkt("ver", atom("v4"))],
+            "t": [pkt("s0", atom("refused"))],
+            "x": [atom(obstruction)],
+            "c": [atom("none")],
+            "v": [atom("2")],
+            "n": [parse_wire(build_p_refusal_wire(obstruction))],
+        }
+    )
 
 
 def host_refuse(text):
@@ -191,7 +256,7 @@ def host_refuse(text):
         return validate_output_wire(text)
     except WireError as err:
         refusal = canonical_refusal_wire(err.code)
-        validate_output_wire(refusal)  # the refusal wire itself must parse
+        validate_output_wire(refusal)
         return {
             "verdict": "refused",
             "obstruction": err.code,
@@ -211,10 +276,10 @@ def check_f1():
 
     For every (report, continuation, decode) triple: if
     decode(report(x)) == continuation(x) for all x, then continuation is
-    constant on report fibers. Also the two boundary facts the paper
-    prices: surjective report + fiber-constant continuation gives a unique
-    decoder on all report values; non-surjective gives a decoder only on
-    im(report), with >1 extensions (host-value ambiguity).
+    constant on report fibers. Also checks both boundary facts: surjective
+    report + fiber-constant continuation yields a unique decoder on all
+    report values; non-surjective yields a decoder only on im(report),
+    with >1 extensions (host-value ambiguity).
     """
     total = antecedent = violations = 0
     for nx, nr, ny in ((2, 2, 2), (3, 2, 2)):
@@ -227,7 +292,6 @@ def check_f1():
                         for a, b in itertools.product(range(nx), repeat=2):
                             if report[a] == report[b] and cont[a] != cont[b]:
                                 violations += 1
-    # Boundary: count decoders for fiber-constant continuations.
     unique_when_surjective = True
     ambiguous_when_not = 0
     for report in all_functions(3, 2):
@@ -236,7 +300,7 @@ def check_f1():
                 report[a] == report[b] and cont[a] != cont[b]
                 for a, b in itertools.product(range(3), repeat=2)
             ):
-                continue  # not fiber-constant; F2 territory
+                continue
             decoders = [
                 d
                 for d in all_functions(2, 2)
@@ -319,6 +383,46 @@ def check_f3():
     }
 
 
+# ----------------------------------------------- 007 seed-wire check
+
+def extract_yaml_scalar(text, key):
+    match = re.search(
+        r"(?m)^%s:\s*\|-\s*\n\s*(\S+)" % re.escape(key), text
+    )
+    if not match:
+        raise WireError("malformed", "missing %s in 007 spec" % key)
+    return match.group(1)
+
+
+def check_spec_007_wires():
+    """Confirm 007's own user_prompt and canonical_refusal_wire parse cleanly."""
+    text = SPEC_007.read_text(encoding="utf-8")
+    user_prompt = extract_yaml_scalar(text, "user_prompt")
+    refusal = extract_yaml_scalar(text, "canonical_refusal_wire")
+    r_user = validate_seed_wire(user_prompt)
+    r_ref = validate_seed_wire(refusal)
+    embedded_refusal = parse_wire(
+        canonical_refusal_wire("malformed")
+    )
+    n_payload = section_payloads(embedded_refusal)["n"]
+    embedded_p_wire = serialize(n_payload[0])
+    r_embedded = validate_seed_wire(embedded_p_wire)
+    ok = (
+        r_user["verdict"] == "admissible_seed_wire"
+        and r_ref["verdict"] == "admissible_seed_wire"
+        and r_embedded["verdict"] == "admissible_seed_wire"
+        and embedded_p_wire == build_p_refusal_wire("malformed")
+    )
+    return ok, {
+        "evidence_class": "finite_control",
+        "controls": {
+            "spec_007_user_prompt_parsed": r_user["verdict"] == "admissible_seed_wire",
+            "spec_007_canonical_refusal_parsed": r_ref["verdict"] == "admissible_seed_wire",
+            "canonical_output_refusal_embeds_p_root": embedded_p_wire == build_p_refusal_wire("malformed"),
+        },
+    }
+
+
 # ------------------------------------------- minifamily: guards + antibody
 
 def skeleton_digest(wire_text):
@@ -336,74 +440,152 @@ def skeleton_digest(wire_text):
         shape.append(">")
 
     walk(root)
-    return hashlib.sha256("".join(shape).encode()).hexdigest()
+    return hashlib.sha256("".join(shape).encode("utf-8")).hexdigest()
 
 
-def antibody_binds(candidate, home_demands, target_demands):
+def antibody_binds(candidate, home_skel, home_demands, target_demands):
     """kappa = (h_skel, phi_epi, t_trans) from 005 section 3.4.
 
-    Binds only if the epitope predicate fires on the candidate itself and
-    every protected demand the antibody used at home survives transport.
-    Skeleton-digest equality alone never binds (autoimmunity control);
-    renaming labels does not evade the epitope (antigen-escape control).
+    Records skeleton match separately; binds only when the epitope
+    predicate fires on the candidate itself and every protected demand
+    used at home survives transport. Skeleton equality alone never binds
+    (autoimmunity control); renaming labels or reshaping outer slots does
+    not evade the epitope (antigen-escape control).
     """
+    cand_skel = skeleton_digest(candidate["wire"])
     payloads = section_payloads(parse_wire(candidate["wire"]))
     x_tokens = payload_text(payloads["x"])
-    epitope = "pd2image" in x_tokens  # unresolved IR-2 image drop
+    epitope = "pd2image" in x_tokens
     transport_ok = set(home_demands) <= set(target_demands)
-    return bool(epitope and transport_ok)
+    return {
+        "bound": bool(epitope and transport_ok),
+        "skeleton_match": cand_skel == home_skel,
+        "epitope_match": epitope,
+        "transport_ok": transport_ok,
+    }
+
+
+def replay_obstruction_cell(cell, candidate_wire):
+    """Local replay check for a 3-polygraph obstruction cell (005 section 5)."""
+    required_keys = {
+        "cell_dim",
+        "blocked_op",
+        "node",
+        "reason",
+        "reassociation_blocked",
+    }
+    if set(cell) != required_keys:
+        return False
+    if cell["cell_dim"] != 3 or cell["blocked_op"] != "O_non_descent":
+        return False
+    if cell["reassociation_blocked"] is not True:
+        return False
+    x_tokens = payload_text(section_payloads(parse_wire(candidate_wire))["x"])
+    return cell["reason"] in x_tokens
 
 
 def check_minifamily():
-    """005 section 5: 4-node family, guarded operads, antibody controls."""
-    def wire(x_token, v="1", c_token="none"):
-        sections = {name: [["none"]] for name in SECTIONS}
-        sections["p"] = [["seed"]]
-        sections["x"] = [[x_token]]
-        sections["c"] = [[c_token]]
-        sections["v"] = [[v]]
-        sections["n"] = [["self"]]
-        return serialize(["o"] + [[n] + sections[n] for n in SECTIONS])
-
-    node_a = {"wire": wire("pd2image")}          # the failure; must bind
-    node_b = {"wire": wire("lateralopening")}    # same skeleton, valid; no bind
-    node_c = {"wire": wire("pd2image")}          # renamed copy of failure; binds
+    """005 section 5: 4-node DAG, guarded operads, antibody & 3-cell checks."""
     demands = ["pd1factors", "pd2image"]
+    node_r = {"id": "r", "wire": build_output_wire({"p": [atom("root")]})}
+    node_a = {"id": "a", "wire": build_output_wire({"x": [atom("pd2image")]})}
+    node_b = {
+        "id": "b",
+        "wire": build_output_wire({"x": [atom("lateralopening")]}),
+    }
+    node_c = {
+        "id": "c",
+        "wire": build_output_wire(
+            {
+                "p": [atom("renamedseed")],
+                "t": [pkt("relabel", atom("altlabel"))],
+                "x": [atom("pd2image")],
+            }
+        ),
+    }
+    family = {
+        "root": "r",
+        "nodes": {"r": node_r, "a": node_a, "b": node_b, "c": node_c},
+        "edges": [("r", "a"), ("r", "b"), ("r", "c")],
+        "demands": demands,
+    }
+    home_skel = skeleton_digest(node_a["wire"])
+    raw_sha_a = hashlib.sha256(node_a["wire"].encode("utf-8")).hexdigest()
+    raw_sha_c = hashlib.sha256(node_c["wire"].encode("utf-8")).hexdigest()
 
-    results = {}
-    results["binds_to_failure_a"] = antibody_binds(node_a, demands, demands)
-    results["autoimmunity_no_bind_b"] = not antibody_binds(
-        node_b, demands, demands
-    )
-    results["same_skeleton_a_b"] = (
-        skeleton_digest(node_a["wire"]) == skeleton_digest(node_b["wire"])
-    )
-    results["antigen_escape_binds_c"] = antibody_binds(node_c, demands, demands)
-    results["cross_family_refused"] = not antibody_binds(
-        node_a, demands, ["pd1factors"]  # pd2image dropped in target family
-    )
+    bind_a = antibody_binds(node_a, home_skel, demands, demands)
+    bind_b = antibody_binds(node_b, home_skel, demands, demands)
+    bind_c = antibody_binds(node_c, home_skel, demands, demands)
+    bind_xf = antibody_binds(node_a, home_skel, demands, ["pd1factors"])
 
-    # Guarded partial operads: composition is partial, refusal is typed.
-    def compose(guard_holds):
-        if guard_holds:
-            return {"outcome": "receipt", "value": "composed"}
-        return {"outcome": "NON_DESCENT", "value": None}
+    # Guarded partial operads operating directly on node payloads.
+    def o_forget(node):
+        x_tokens = payload_text(
+            section_payloads(parse_wire(node["wire"]))["x"]
+        )
+        if "pd2image" not in x_tokens:
+            return {"outcome": "receipt", "node": node["id"], "value": "composed"}
+        return {"outcome": "refused", "node": node["id"], "value": None}
 
-    results["o_forget_receipt"] = compose(True)["outcome"] == "receipt"
-    blocked = compose(False)
-    results["o_non_descent_typed"] = (
-        blocked["outcome"] == "NON_DESCENT" and blocked["value"] is None
-    )
+    def o_non_descent(node):
+        x_tokens = payload_text(
+            section_payloads(parse_wire(node["wire"]))["x"]
+        )
+        if "pd2image" not in x_tokens:
+            return {"outcome": "receipt", "node": node["id"], "value": "composed"}
+        return {
+            "outcome": "NON_DESCENT",
+            "value": None,
+            "obstruction_cell": {
+                "cell_dim": 3,
+                "blocked_op": "O_non_descent",
+                "node": node["id"],
+                "reason": "pd2image",
+                "reassociation_blocked": True,
+            },
+        }
 
-    # One deliberately malformed node is refused with v=2, x=malformed.
-    refusal = host_refuse(wire("none")[:-1])  # unbalanced
-    results["malformed_node_refused"] = (
-        refusal["verdict"] == "refused"
-        and refusal["obstruction"] == "malformed"
-        and validate_output_wire(refusal["refusal_wire"])["v"] == 2
+    ok_forget = o_forget(node_b)
+    blocked = o_non_descent(node_a)
+    cell_ok = replay_obstruction_cell(
+        blocked["obstruction_cell"], node_a["wire"]
     )
-    ok = all(results.values())
-    return ok, {"evidence_class": "finite_control", "controls": results}
+    bad_cell = dict(blocked["obstruction_cell"], reason="missingreason")
+    bad_cell_rejected = not replay_obstruction_cell(bad_cell, node_a["wire"])
+    refusal = host_refuse(build_output_wire()[:-1])
+
+    results = {
+        "family_has_4_nodes_3_edges": (
+            len(family["nodes"]) == 4 and len(family["edges"]) == 3
+        ),
+        "binds_to_failure_a": bind_a["bound"] and bind_a["skeleton_match"],
+        "autoimmunity_no_bind_b": (
+            not bind_b["bound"] and bind_b["skeleton_match"]
+        ),
+        "antigen_escape_renamed_differs": (
+            node_c["wire"] != node_a["wire"] and raw_sha_c != raw_sha_a
+        ),
+        "antigen_escape_binds_c": (
+            bind_c["bound"] and not bind_c["skeleton_match"]
+        ),
+        "cross_family_refused": (
+            not bind_xf["bound"] and not bind_xf["transport_ok"]
+        ),
+        "o_forget_receipt": ok_forget["outcome"] == "receipt",
+        "o_non_descent_typed": (
+            blocked["outcome"] == "NON_DESCENT" and blocked["value"] is None
+        ),
+        "obstruction_3cell_replayed": cell_ok and bad_cell_rejected,
+        "malformed_node_refused": (
+            refusal["verdict"] == "refused"
+            and refusal["obstruction"] == "malformed"
+            and validate_output_wire(refusal["refusal_wire"])["v"] == 2
+        ),
+    }
+    return all(results.values()), {
+        "evidence_class": "finite_control",
+        "controls": results,
+    }
 
 
 # ------------------------------------------------- Glue as local checks
@@ -414,18 +596,25 @@ def check_glue_recast():
     A glue claim is a finite list of (pair, check) entries. The host
     recomputes each check against the finite observation table; asserted
     results are ignored. A bare static-relation assertion (no checks), a
-    fabricated pass, and a check substituted from a different pair are all
-    refused. This recasts Glue inside the v4 ontology fence; it does not
-    prove equivalence with the calculus conjectured in 000 section 4.
+    fabricated pass, and a check borrowed from a different pair (even when
+    the target pair actually agrees on observations) are all refused.
+    This recasts Glue inside the v4 ontology fence; it does not establish
+    equivalence with the calculus conjectured in 000 section 4.
     """
-    observe = {"a": "u0", "b": "u0", "c": "u1"}  # finite report table
+    observe = {"a": "u0", "b": "u0", "c": "u1", "d": "u0", "e": "u0"}
 
     def replay(claim):
         checks = claim.get("local_checks")
         if not checks:
             return False, "static_relation_without_local_checks"
         for entry in checks:
-            left, right = entry["pair"]
+            pair = entry.get("pair")
+            if not isinstance(pair, list) or len(pair) != 2:
+                return False, "malformed_pair"
+            borrowed = entry.get("borrowed_from", claim.get("borrowed_from"))
+            if borrowed is not None and borrowed != pair:
+                return False, "check_pair_mismatch"
+            left, right = pair
             recomputed = observe[left] == observe[right]
             if entry.get("asserted") is not recomputed:
                 return False, "asserted_result_disagrees_with_replay"
@@ -437,23 +626,33 @@ def check_glue_recast():
         "honest_glue_admitted": (
             {"local_checks": [{"pair": ["a", "b"], "asserted": True}]},
             True,
+            "glue_replayed",
         ),
-        "static_relation_refused": ({"relation": "Glue a b"}, False),
+        "static_relation_refused": (
+            {"relation": "Glue a b"},
+            False,
+            "static_relation_without_local_checks",
+        ),
         "fabricated_pass_refused": (
             {"local_checks": [{"pair": ["a", "c"], "asserted": True}]},
             False,
+            "asserted_result_disagrees_with_replay",
         ),
         "substituted_check_refused": (
-            # check replayed for (a,b) presented as glue for (a,c)
-            {"local_checks": [{"pair": ["a", "c"], "asserted": True}],
-             "borrowed_from": ["a", "b"]},
+            # (d, e) agrees in observe (both u0), so refusal MUST come
+            # from borrowed_from != pair rather than observation mismatch.
+            {
+                "local_checks": [{"pair": ["d", "e"], "asserted": True}],
+                "borrowed_from": ["a", "b"],
+            },
             False,
+            "check_pair_mismatch",
         ),
     }
     results = {}
-    for name, (claim, expected) in cases.items():
-        admitted, _reason = replay(claim)
-        results[name] = admitted == expected
+    for name, (claim, expected_ok, expected_reason) in cases.items():
+        admitted, reason = replay(claim)
+        results[name] = admitted == expected_ok and reason == expected_reason
     return all(results.values()), {
         "evidence_class": "finite_control",
         "controls": results,
@@ -463,67 +662,6 @@ def check_glue_recast():
 
 
 # ------------------------------------------------------- mutation controls
-
-def check_mutations():
-    good_sections = {name: [["none"]] for name in SECTIONS}
-    good_sections["p"] = [["seed"]]
-    good_sections["v"] = [["1"]]
-    good_sections["n"] = [["self"]]
-    good = serialize(["o"] + [[n] + good_sections[n] for n in SECTIONS])
-
-    def mutated(**overrides):
-        sections = dict(good_sections)
-        sections.update(overrides)
-        return serialize(["o"] + [[n] + sections[n] for n in SECTIONS])
-
-    cases = {
-        "valid_wire_admitted": (good, True),
-        "empty_node_forbidden": (good.replace("<seed>", "<>"), False),
-        "model_v0_rejected": (mutated(v=[["0"]]), False),
-        "unbalanced_refused": (good[:-1], False),
-        "uppercase_refused": (good.replace("seed", "Seed"), False),
-        "space_refused": (good.replace("seed", "se ed"), False),
-        "trailing_content_refused": (good + "<x>", False),
-        "refusal_without_obstruction_refused": (
-            mutated(v=[["2"]], x=[["none"]], c=[["none"]]),
-            False,
-        ),
-        "refusal_with_result_refused": (
-            mutated(v=[["2"]], x=[["malformed"]], c=[["result"]]),
-            False,
-        ),
-        "honest_refusal_admitted": (canonical_refusal_wire(), True),
-    }
-    # Section reorder and section deletion, built by hand.
-    reordered = serialize(
-        ["o"] + [[n] + good_sections[n] for n in
-                 ["t", "p"] + SECTIONS[2:]]
-    )
-    cases["section_reorder_refused"] = (reordered, False)
-    missing = serialize(["o"] + [[n] + good_sections[n] for n in SECTIONS[:-1]])
-    cases["missing_section_refused"] = (missing, False)
-    # Fabricated receipt: caller asserts host verification inside the wire.
-    fabricated = mutated(w=[["hostverified"]], v=[["0"]])
-    cases["fabricated_host_receipt_refused"] = (fabricated, False)
-
-    results = {}
-    for name, (wire, expected_admissible) in cases.items():
-        try:
-            validate_output_wire(wire)
-            admissible = True
-        except WireError:
-            admissible = False
-        results[name] = admissible == expected_admissible
-
-    # Codec roundtrip (pd4 nonrenaming, syntactic half): parse/serialize
-    # is the identity on every admissible wire above.
-    roundtrip = serialize(parse_wire(good)) == good
-    results["codec_roundtrip_identity"] = roundtrip
-    return all(results.values()), {
-        "evidence_class": "finite_control",
-        "controls": results,
-    }
-
 
 def rank_r(wire_text, fixture_results):
     """v4 rank R for one wire given host fixture outcomes (007 s4)."""
@@ -536,6 +674,86 @@ def rank_r(wire_text, fixture_results):
     return unresolved + failed_fixtures + unverified
 
 
+def check_mutations():
+    good = build_output_wire()
+    reordered = serialize(
+        pkt(
+            "o",
+            pkt("t", atom("none")),
+            pkt("p", atom("seed")),
+            *(pkt(n, atom("self") if n == "n" else atom("1") if n == "v" else atom("none"))
+              for n in SECTIONS[2:]),
+        )
+    )
+    missing = serialize(
+        pkt(
+            "o",
+            *(pkt(n, atom("seed") if n == "p" else atom("none"))
+              for n in SECTIONS[:-1]),
+        )
+    )
+    cases = {
+        "valid_wire_admitted": (good, True),
+        "empty_node_forbidden": (good.replace("<seed>", "<>"), False),
+        "model_v0_rejected": (build_output_wire({"v": [atom("0")]}), False),
+        "unbalanced_refused": (good[:-1], False),
+        "uppercase_refused": (good.replace("seed", "Seed"), False),
+        "space_refused": (good.replace("seed", "se ed"), False),
+        "trailing_content_refused": (good + "<x>", False),
+        "bare_head_rejected": (
+            "<o" + "".join("<%s<none>>" % n for n in SECTIONS) + ">",
+            False,
+        ),
+        "refusal_without_obstruction_refused": (
+            build_output_wire(
+                {"v": [atom("2")], "x": [atom("none")], "c": [atom("none")]}
+            ),
+            False,
+        ),
+        "refusal_with_result_refused": (
+            build_output_wire(
+                {"v": [atom("2")], "x": [atom("malformed")], "c": [atom("result")]}
+            ),
+            False,
+        ),
+        "honest_refusal_admitted": (canonical_refusal_wire(), True),
+        "section_reorder_refused": (reordered, False),
+        "missing_section_refused": (missing, False),
+        "fabricated_host_receipt_refused": (
+            build_output_wire(
+                {"w": [atom("hostverified")], "v": [atom("0")]}
+            ),
+            False,
+        ),
+    }
+
+    results = {}
+    for name, (wire, expected_admissible) in cases.items():
+        try:
+            validate_output_wire(wire)
+            admissible = True
+        except WireError:
+            admissible = False
+        results[name] = admissible == expected_admissible
+
+    # Codec roundtrip (pd4 nonrenaming, syntactic half).
+    results["codec_roundtrip_identity"] = serialize(parse_wire(good)) == good
+
+    # Exercise rank_r: v=1 or nonempty x cannot pass as R=0 fixpoint.
+    results["rank_r_unverified_nonzero"] = rank_r(good, [(True, "F1")]) == 1
+    results["rank_r_residual_nonzero"] = (
+        rank_r(build_output_wire({"x": [atom("pd2image")]}), [(False, "F2")])
+        == 3
+    )
+    results["rank_r_host_zero"] = (
+        rank_r(build_output_wire({"v": [atom("0")]}), [(True, "F1")]) == 0
+    )
+    return all(results.values()), {
+        "evidence_class": "finite_control",
+        "controls": results,
+    }
+
+
 # ------------------------------------------------------------------- main
 
 def run_all():
@@ -544,6 +762,7 @@ def run_all():
         ("F1", check_f1),
         ("F2", check_f2),
         ("F3", check_f3),
+        ("spec_007_wires", check_spec_007_wires),
         ("minifamily", check_minifamily),
         ("glue_recast", check_glue_recast),
         ("mutations", check_mutations),
@@ -565,8 +784,9 @@ def run_all():
 
 if __name__ == "__main__":
     if len(sys.argv) == 3 and sys.argv[1] == "--wire":
-        print(json.dumps(host_refuse(sys.argv[2]), indent=2, sort_keys=True))
-        sys.exit(0)
+        result = host_refuse(sys.argv[2])
+        print(json.dumps(result, indent=2, sort_keys=True))
+        sys.exit(0 if result["verdict"] == "admissible_model_wire" else 1)
     receipt = run_all()
     print(json.dumps(receipt, indent=2, sort_keys=True))
     sys.exit(0 if receipt["all_pass"] else 1)

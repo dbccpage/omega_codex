@@ -29,7 +29,7 @@ The goal is:
 
 > Starting from a supplied GAMMA38 seed inscription `p` and, if available, a supplied Lean/Python corpus, produce either:
 >
-> 1. a host-checkable operational reduction that preserves every declared protected demand, uses only priced assumptions, survives one-at-a-time ablation and label-stripped replay, and either instantiates the `Operational` report-factorization law or exhibits an explicit failure witness; or
+> 1. a host-checkable operational reduction that preserves every declared protected demand, uses only priced assumptions, survives one-at-a-time ablation and label-stripped replay, and either instantiates the `ReportDecoder` report-factorization law or exhibits an explicit failure witness; or
 > 2. a precise refusal obstruction when parsing, calibration, corpus supply, or verification fails.
 >
 > The operational primitive is not claimed to be indivisible. Use the event cue `e` as a **priced triple**:
@@ -243,10 +243,10 @@ system_prompt: |
   refuse. The host verifies; the proposal engine proposes.
 
 user_prompt: |-
-  <<p><<ver><v4>><<ref><operational><round003>><<pd><reportfactor><obstructionwitness><noontologyleap><nonrenaming><hostonly>><<w><open>><<x><open>><<c><open>><<v><1>><<n><self>>>
+  <<p><<ver><v4>><<ref><reportdecoder><deterministiclocalprbox>><<pd><reportfactor><obstructionwitness><noontologyleap><nonrenaming><hostonly>><<w><open>><<x><open>><<c><open>><<v><1>><<n><self>>>
 
 canonical_refusal_wire: |-
-  <<p><<ver><v4>><<ref><operational><round003>><<pd><reportfactor><obstructionwitness><noontologyleap><nonrenaming><hostonly>><<w><none>><<x><malformed>><<c><none>><<v><2>><<n><self>>>
+  <<p><<ver><v4>><<ref><reportdecoder><deterministiclocalprbox>><<pd><reportfactor><obstructionwitness><noontologyleap><nonrenaming><hostonly>><<w><none>><<x><malformed>><<c><none>><<v><2>><<n><self>>>
 ```
 
 ## Changes in v004 and Why
@@ -255,8 +255,8 @@ canonical_refusal_wire: |-
 2. **Reduced the wire from 14 sections to 11.** `m`, `g`, and `h6` are folded into `u`, `w`, and `x`; the top-level list is v2’s `p,t,u,f,d,r,w,x,c,v,n`. This removes bureaucratic duplication without removing the lift/forget, obstruction, ablation, or replay checks.
 3. **Priced `e` instead of calling it a sole primitive.** v4 declares `e` as `(presence/difference, obstruction/comparison, response/impulse)` and requires each proposal to say which coordinates it uses. This fixes the hidden-primitive objection to v2/v3.
 4. **Forbade `<>` in object wires.** v1 treated it as void; v2/v3 called it a separator/pause with no parser semantics. v4 removes the ambiguity: `<>` is forbidden in v4 object wires, and malformed input is refused rather than repaired.
-5. **Made the `Operational` Lean fixture mandatory calibration.** The prompt names `decoder_preserves_fibers` and `finite_no_decoder` exactly, uses F1 as the acceptance rule for any claimed decoder, and F2 as the mandatory negative refusal witness. This connects the research contract to executable/replayable Lean facts rather than prose.
-6. **Added the `Round003` boundary correctly.** `no_local_pr_box` is used only as a deterministic-local boundary. The prompt explicitly says it does not rule out all stochastic local hidden-variable models and does not prove quantum theory.
+5. **Made the `ReportDecoder` Lean fixture mandatory calibration.** The prompt names `decoder_preserves_fibers` and `finite_no_decoder` exactly, uses F1 as the acceptance rule for any claimed decoder, and F2 as the mandatory negative refusal witness. This connects the research contract to executable/replayable Lean facts rather than prose.
+6. **Added the `DeterministicLocalPRBox` boundary correctly.** `no_local_pr_box` is used only as a deterministic-local boundary. The prompt explicitly says it does not rule out all stochastic local hidden-variable models and does not prove quantum theory.
 7. **Added the Delusional Idea fence as `A16`.** The prompt now explicitly forbids physical ontology claims from mathematical models, finite-sample continuum overclaims, confusion of clock differences with curvature, confusion of Bell violation with gravity, and “no-signalling implies quantum” claims.
 8. **Kept the non-notation and ablation discipline.** One-at-a-time ablation, Codec roundtrip, label-stripped replay, and priced foundations remain. This preserves the real mathematical teeth from v2/v3 while deleting the workflow bureaucracy.
 9. **Fixed verification status and authority.** Model emits only `v=1` or `v=2`; host alone may promote to `v=0`. `R` includes failed calibration fixtures, unverified checks, nonempty residuals, and malformations, so a no-redex term with unresolved `x` is not a fixpoint.

@@ -20,7 +20,7 @@ node is closed and nothing here is `DERIVED` beyond the receipts stated.
 
 ## 1. Host replay runner receipt
 
-Command: `python3 experiments/006_below_above_outside_lean/baol15_execution/host_replay_v4.py`
+Command: `py -3.12 experiments/006_below_above_outside_lean/baol15_execution/host_replay_v4.py` (`python3` on POSIX)
 Result: exit `0`, `all_pass: true`. Evidence class per check:
 
 - **F1** `ReportDecoder.decoder_preserves_fibers` — finite exhaustive:
@@ -36,26 +36,37 @@ Result: exit `0`, `all_pass: true`. Evidence class per check:
   16 deterministic local `(f, g)` pairs, 0 satisfy all four PR equations,
   max satisfied is 3 (8 pairs achieve it). Scope: deterministic local
   only; not stochastic LHV, not quantum theory.
-- **Minifamily** (005 §5) — 8/8 controls: antibody `κ` binds to the
-  failure node, does not bind to a same-skeleton valid lateral opening
-  (autoimmunity), binds to a renamed copy via the epitope invariant
-  (antigen escape), refuses cross-family transfer when `pd2image` is
-  dropped; guarded composition returns a receipt or typed `NON_DESCENT`
-  (never a term, never a null collapse); a malformed node is refused
-  with `v=2`, `x=malformed`, and the refusal wire itself parses.
-- **Glue recast** — 4/4 controls (see obligation 4).
-- **Mutations** — 14/14 controls: `<>`, model-authored `v=0`, unbalanced,
-  uppercase, space, trailing content, section reorder/deletion,
-  refusal-without-obstruction, refusal-with-result, and a fabricated
-  host-receipt wire are all refused; valid wire and honest refusal are
-  admitted; codec parse/serialize roundtrip is the identity.
+- **Spec 007 wires** — 3/3 controls: `007_gamma38_residual_wire_v004.md`'s
+  own `user_prompt` and `canonical_refusal_wire` parse cleanly under the
+  wrapped-head grammar; `canonical_refusal_wire()` embeds a valid `p`-root
+  refusal wire in section `n`.
+- **Minifamily** (005 §5) — 10/10 controls: 4-node DAG (`r`, `a`, `b`, `c`,
+  3 edges); antibody `κ` binds to failure node `a`, does not bind to
+  same-skeleton valid lateral opening `b` (autoimmunity), binds to
+  genuinely renamed copy `c` (`raw_sha_c != raw_sha_a`) via the epitope
+  invariant (antigen escape), refuses cross-family transfer when `pd2image`
+  is dropped; guarded operads `O_forget`/`O_non_descent` operate on node
+  payloads and emit receipt or typed `NON_DESCENT` with a replayable
+  3-polygraph obstruction cell (and reject a mutated cell); malformed node
+  refused with `v=2`, `x=malformed`.
+- **Glue recast** — 4/4 controls: honest glue admitted, bare static
+  relation refused, fabricated pass refused, and `substituted_check_refused`
+  verified non-vacuously on a matching pair (`d`, `e` both `u0`) with
+  `borrowed_from: ["a", "b"]` returning `check_pair_mismatch`.
+- **Mutations** — 18/18 controls: `<>`, model-authored `v=0`, unbalanced,
+  uppercase, space, trailing content, bare-head `<o<p...>>`, section
+  reorder/deletion, refusal-without-obstruction, refusal-with-result, and
+  fabricated host-receipt wire refused; valid wire and honest refusal
+  admitted; codec parse/serialize roundtrip is the identity; `rank_r`
+  returns nonzero for `v=1` and nonempty `x` and `0` for host-promoted
+  clean state.
 
-Gap named: 007 fixes the 11 output sections and their order but not the
-root encoding. The runner declares its canonical form (root headed `<o>`,
-bare section names) in its docstring; a model wire in another encoding is
-refused as malformed rather than silently reinterpreted. The finite
-checks re-derive F1–F3's finite content; they do not replace the Lean
-theorems, whose compiler receipt is below.
+Wire encoding aligned to `007` §2 wrapped-head form (`<<o><<p>...>...>`
+and `<<p><<ver><v4>>...>`); non-canonical or bare-head encodings are
+refused as malformed rather than silently reinterpreted. The `--wire` CLI
+exits nonzero (`1`) on refusal and `0` on admissible model wires. The
+finite checks re-derive F1–F3's finite content; they do not replace the
+Lean theorems, whose compiler receipt is below.
 
 ## 2. SPK-001-D1 Round 1 dispatch packet
 
@@ -76,13 +87,15 @@ three null. **No live dispatch has been made.** Collecting an actual
 model/budget (and approve any spend); until then `BAOL-13` stands: zero
 matching Round 1 responses exist.
 
-Validator receipt: `python3 spk001d1_validate.py` exit `0`, 11/11
+Validator receipt: `py -3.12 spk001d1_validate.py` exit `0`, 13/13
 self-tests — a labelled synthetic shape-conforming fixture is accepted
-(proving rejections are meaningful; it is not a model response), both
-recorded `SPK-001-UAWD` responses in `002` are rejected on policy, and 6
+(checking that rejections are meaningful; it is not a model response), both
+recorded `SPK-001-UAWD` responses in `002` are rejected on policy, and 8
 mutations (wrong policy, extra key, missing/reordered section, missing
-summary field, non-boolean integrity) are rejected. Validation is
-shape/policy only and establishes nothing about content truth.
+summary field, non-boolean integrity, extra integrity key, non-string
+`detected_prompt_biases`) are rejected. The packet carries `AD06`
+SHA-256 file hashes for `CAL1`–`CAL3`. Validation is shape/policy only
+and establishes nothing about content truth.
 
 ## 3. SPK-001-UAWD Lean snippet receipt
 
@@ -122,7 +135,7 @@ proof-relevant occurrence/confrontation calculus conjectured in `000` §4,
 which additionally wants proof-relevant closure and partial formation.
 That equivalence remains `OPEN`; `BAOL-03` is narrowed, not closed.
 
-## 5. Rust sources for 006 (BAOL-09): admission inventory
+## 5. Rust sources for 006 (BAOL-09): source-inclusion inventory
 
 The three crates are not unseen in the estate; they were absent only from
 Entry 001's 11-file boundary. Source inspection at base `4bb9a5a6`:
@@ -216,12 +229,14 @@ claim is confirmed exactly; `UNCOMPILED` is replaced by this receipt.
 ## Claim hygiene
 
 1. **What this supports:** an executed v4 host replay runner with F1–F3
-   finite-exhaustive checks and 26 negative/mutation controls; a
-   policy-matched, reproducible SPK-001-D1 dispatch packet with a
-   validator that rejects the recorded UAWD responses; compiler receipts
-   (both Lean lanes, warning-clean) for the split F1–F3 files, the
-   6-theorem UAWD snippet, and `UAWD003` (19 theorems); a Glue recast
-   enforced by replay; and estate locations for the three Rust crates.
+   finite-exhaustive checks, `007` seed-wire checks, and 35 negative/control
+   checks (including 4-node minifamily, 3-polygraph cell, non-vacuous Glue
+   recast, and `rank_r`); a policy-matched, reproducible SPK-001-D1
+   dispatch packet (with `AD06` file hashes) and validator (13/13) that
+   rejects the recorded UAWD responses; compiler receipts (both Lean lanes,
+   warning-clean) for the split F1–F3 files, the 6-theorem UAWD snippet,
+   and `UAWD003` (19 theorems); a Glue recast enforced by replay; and
+   estate locations for the three Rust crates.
 2. **What this does not support:** any live SPK-001-D1 response, any
    compression/codec claim, promotion of any `006` Rust claim, equivalence
    of the Glue recast with the `000` §4 calculus, or physical ontology
