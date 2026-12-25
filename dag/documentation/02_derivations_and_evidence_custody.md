@@ -105,3 +105,18 @@ Byte custody and correspondence are independent judgments:
 - **`DER-52`** (*Constructive decoder & 3-window frustration*): Lean establishes individual window satisfiability, `three_window_frustrated_parity_obstruction`, and global-section overlap necessity; Rust checks pairwise window satisfiability (`three_window_frustration`). Both media pass, yet neither implies a general all-length cycle gluing theorem.
 - **`DER-49`** (*Trotter characteristic polynomial*): All file locators and hashes validate, yet `claim_alignment` remains `MISMATCH` / `UNRESOLVED` because the node prose asserts general 3×3 integer/ring matrix word laws while `TrotterCharPoly.lean` checks finite rational identities for `M = 1, 2, 3` with no matrix construction.
 - **`OWE-3665`** (*Criterion-sensitive score shift*): An order-preserving shift (`(0,1) -> (100,101)`) changes the threshold verdict under bound `2`, supplying a valid refutation witness (`CRITERION_SENSITIVE_CLOSURE`) while leaving the positive bridge obligation open.
+
+---
+
+## 5. Dissolution Preservation Rule (RN-024, adopted 2026-12-25)
+
+**Rule.** A paper — or any source corpus — may be dissolved into the DAG only relative to **explicit reconstruction demands**. The original is preserved until those demands are verified.
+
+**Operative test.** A dissolution is permitted only when all of the following hold, recorded in the dissolving change's own ledger or change log *before* the original is removed:
+
+1. **Named demand set.** The dissolution names what must be reconstructible from the DAG-side representation: at minimum the statements, the verification receipts, the counterexamples and excluded scope, and the provenance of the original — each as an explicit, checkable demand, not a summary.
+2. **Verification by a checker.** Each demand is verified by a checker run over the exact DAG-side representation (the committed tree or store at a named revision). A ledger assertion that the material was moved, or a human's statement that it was, is not verification.
+3. **Preservation until verified.** The original remains in place, unmodified, until (1) and (2) are complete. If any demand fails, the original stays and the failure is recorded.
+4. **No unnamed dissolution.** Dissolving a source with no named demand set is prohibited, however complete the condensation appears. A specification or summary of a source is not the source, and does not satisfy a demand for the source's executable or evidentiary content unless the demand set says so explicitly.
+
+**Tooling status (honest).** No tool or checklist under `dag/` currently implements this test: there is no reconstruction-demand gate among the v2 gates in [01](01_dag_store_and_schema.md), and no dissolution tooling under `dag/`. Until one exists, the rule binds manually, and every dissolution must carry its demand set and verification receipt in its change log. Registered as **DAG-GAP-RN024-01** in [07 — RN-023 / RN-024 Audit](07_rn023_rn024_audit_2026-12-25.md), which also names two pre-rule dissolutions (the ANA-320 FSP merger and the BAOL-15 execution condensation) as findings under this test — recorded there, not repaired there.

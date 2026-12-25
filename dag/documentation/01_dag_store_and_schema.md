@@ -148,3 +148,17 @@ Companion Python tooling in [`anomalon/omega_engine/operations/operations/dag/v2
 - [`migrate_v1_to_v2.py`](../../anomalon/omega_engine/operations/operations/dag/v2_tools/migrate_v1_to_v2.py): Deterministic v1 + taxonomy → sharded v2 generator (emitting `migration_v1_to_v2_receipt.json`).
 - [`repair_evidence_paths.py`](../../anomalon/omega_engine/operations/operations/dag/v2_tools/repair_evidence_paths.py): Reconciles relocated Rust/Lean artifact locators using a bounded recovery journal (`.dag-repair-local/evidence-path-repair`) and verifies recorded prior/new byte digests.
 - [`rebuild_f2_replay_sources.py`](../../anomalon/omega_engine/operations/operations/dag/v2_tools/rebuild_f2_replay_sources.py): Generates versioned F2 replay source manifests (`dag/v2/receipts/f2_replay_sources/`) from preserved canonical source manifests.
+
+---
+
+## Representation Limits (RN-023, governing note, 2026-12-25)
+
+The DAG is a theorem-and-obligation dependency graph. It is an adequate representation of *what is claimed, on what terms, and what remains owed* — it is **not**, by itself, an adequate representation of the research that produced those claims. The full audit is [07 — RN-023 / RN-024 Audit](07_rn023_rn024_audit_2026-12-25.md); the operative facts, recomputed at main `72cce7d4`:
+
+- **Scope restrictions are represented completely:** `holds_on` is a non-empty term list on 4,802 / 4,802 nodes (v1 and v2).
+- **Coarse evidence class is represented completely:** `status_detail` on all 4,802 nodes; `gate_status` additionally on all 4,802 v2 nodes (absent from the v1 JSON).
+- **Counterexamples are represented partially:** canonical `countermodel:` / `obstructs:` prose in derivation dossiers, and v2 `claim_role` (`countermodel` 308, `impossibility` 75) — but **no edge kind expresses refutation** in either store (all 11,231 edges are `supplies_terms` / `motivates_bridge` / `extends_to` / `derives`), and v1 carries no countermodel label.
+- **Failed arguments are not represented:** no bucket, status, role, or edge kind records an attempted-and-failed argument; 0 nodes. A failed argument that produced no theorem, countermodel, or obligation leaves no trace in the graph.
+- **Fine provenance is capability without population:** `discrepancy_record` 1 node, `evidence_class` 8, `claim_alignment` 11, `related_results` 1, `price_evidence` 21, `legacy_source_record` 0 (v1) / 366 (v2), `claim_type` 173 of 4,802.
+
+Registered open gaps (no schema change is made by this note): **DAG-GAP-RN023-01** no typed negative edge; **DAG-GAP-RN023-02** no failed-argument record; **DAG-GAP-RN023-03** optional provenance fields unpopulated; **DAG-GAP-RN023-04** v1/v2 representation skew. Readers and tooling must not treat absence from the graph as absence from the research: failed arguments, counterexamples, and scope restrictions may be essential future receipts, and where they survive today is `dag/derivations/` prose, outside the graph's query surface.
