@@ -1,0 +1,2 @@
+1. Reject.
+WITNESS: rational: S_close=(({a},{0,1},a↦0),D={CLOSE(op)},op(0,0)=1,τ=CERT((0,0))) is END-satisfying at carrier size |X|+|Y|=3 with |D|=1 under the candidate's own admitted vocabulary {SEP,REC,CLOSE}, yet |X|=1≠2 makes it non-isomorphic to S_sep and S_rec, falsifying the claimed "exactly two" least situations.

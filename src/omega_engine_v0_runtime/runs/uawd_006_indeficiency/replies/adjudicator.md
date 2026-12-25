@@ -1,0 +1,3 @@
+Both opposition reports provide coherent counterexamples: Opposer 2 supplies an admitted-vocabulary `CLOSE` situation satisfying the stated least-size/END conditions that is non-isomorphic to both alleged least situations, directly falsifying the “exactly two” claim. Opposer 1 independently exhibits a non-isomorphic `REC` situation. With no contrary host receipt or positive verification, the rejection grounds stand.
+
+DISPOSITION: REJECT
