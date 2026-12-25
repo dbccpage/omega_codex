@@ -606,10 +606,12 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
         }
         for doc_rel in str_list(artifacts.g("doc_refs")).unwrap_or_default() {
             // The preserved v1 OWE-350 cites the Agda directory before its move.
-            // Its v2 document locators name the current paths. This is an existence check.
+            // The Agda check was retired on 2026-12-25 and its content reconstructed
+            // in Lean; the v1 citations now resolve to the reconstruction ledger and
+            // to the Lean module carrying the univalence result. Existence check.
             let current = match (nid, doc_rel.as_str()) {
-                ("OWE-350", "agda/README.md") => "fm/agda/README.md",
-                ("OWE-350", "agda/ObserverIdentity.agda") => "fm/agda/ObserverIdentity.agda",
+                ("OWE-350", "agda/README.md") => "dag/derivations/owe_350_r7_presentation_paths/agda_lean_reconstruction_ledger.md",
+                ("OWE-350", "agda/ObserverIdentity.agda") => "fm/lean/Math/WitnessedDifference/WitnessedUnivalencePrice.lean",
                 (_, path) => path,
             };
             if !memo.is_file(current) {

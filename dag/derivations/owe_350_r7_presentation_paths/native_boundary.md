@@ -18,7 +18,7 @@ The distinction between point tests and literal certificate equality is observab
 
 ## 13 · Exhibit an object and arrows outside the finite comparison
 
-The Cubical owner quantifies over set-valued carriers and readouts. Its observer laws require reflexivity, symmetry and transitivity of the zero relation. In the finite Lean compiler the two sorts have supplied enumerations by Fin n and Fin m. Its executable endpoint checker also uses a decision for each zero predicate. [Cubical specification](../../../fm/agda/ObserverIdentity.agda) · [Finite compiler terms](../../../fm/lean/Math/Computation/FiniteRelabelingWords.lean)
+The Cubical owner quantifies over set-valued carriers and readouts. Its observer laws require reflexivity, symmetry and transitivity of the zero relation. In the finite Lean compiler the two sorts have supplied enumerations by Fin n and Fin m. Its executable endpoint checker also uses a decision for each zero predicate. [Reconstructed specification](agda_lean_reconstruction_ledger.md) · [Finite compiler terms](../../../fm/lean/Math/Computation/FiniteRelabelingWords.lean)
 
 Take the carrier of pairs (w,b), where w is an entire finite R7 input word and b is Boolean. Give it the singleton readout with zero true. Both sorts have decidable equality and the zero predicate is decidable. No Fin n enumerates the carrier: given n listed pairs, a wire one mark longer than the sum of all listed wire lengths occurs in none. Every function from wires to Booleans defines a genuine automorphism by flipping the bit at the chosen wires. [Presentation and actions](../../../fm/lean/Math/Computation/R7NativeBoundary.lean)
 

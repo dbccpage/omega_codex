@@ -288,11 +288,14 @@ mod with_dag_validator {
 
     #[test]
     fn retired_agda_document_cannot_supply_owe_350() {
+        // The Agda check was retired on 2026-12-25; the v1 citation agda/README.md
+        // now resolves to the Lean reconstruction ledger, so a missing ledger is
+        // what the validator must report.
         let src = Source::repo()
             .with_override("agda/README.md", b"retired location")
-            .with_missing("fm/agda/README.md");
+            .with_missing("dag/derivations/owe_350_r7_presentation_paths/agda_lean_reconstruction_ledger.md");
         let error = validate(&J::parse(&dag_text()).unwrap(), &src).unwrap_err();
-        assert_eq!(error, "Node OWE-350 references missing doc_ref: fm/agda/README.md");
+        assert_eq!(error, "Node OWE-350 references missing doc_ref: dag/derivations/owe_350_r7_presentation_paths/agda_lean_reconstruction_ledger.md");
     }
 
     #[test]
