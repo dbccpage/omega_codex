@@ -167,7 +167,7 @@ fn stages_1_to_4_verified_routes_to_left_garden_with_zero_authority() {
     fake.push_text("adjudicator", "DISPOSITION: REJECT");
 
     let mut model = ControlledModel::new(fake);
-    let mut acc = BudgetAccountant::new(10, 0, 0);
+    let mut acc = BudgetAccountant::new(10, 0, 10_000);
     let stmt = "(x+1)**2 == x**2 + 2*x + 1";
     let req = RationalIdentityChecker.request(
         "C1",
@@ -305,7 +305,7 @@ fn sieve_blocks_synthetic_checker_cochain_laundering_and_counterexamples() {
     let mut fake = FakeModelPort::new("1. Keep.");
     fake.push_text("constructor", "opt=10\n");
     let mut model = ControlledModel::new(fake);
-    let mut acc = BudgetAccountant::new(10, 0, 0);
+    let mut acc = BudgetAccountant::new(10, 0, 10_000);
     let synth_req = IdentitySyntheticChecker.request(
         "S1",
         Claim::Synthetic { label: "s".into() },
@@ -339,7 +339,7 @@ fn sieve_blocks_synthetic_checker_cochain_laundering_and_counterexamples() {
     let mut fake2 = FakeModelPort::new("1. Keep.");
     fake2.push_text("constructor", "try<F=ln|x-5|>\nuse<F(10)-F(0)>\nopt=0\n");
     let mut model2 = ControlledModel::new(fake2);
-    let mut acc2 = BudgetAccountant::new(10, 0, 0);
+    let mut acc2 = BudgetAccountant::new(10, 0, 10_000);
     let demand: Demand = [("opt".into(), "0".into())].into();
     let forge2 = run_forge::<_, _, NoReplay>(
         &handoff,
@@ -434,7 +434,7 @@ fn custody_pipeline(
     let mut fake = FakeModelPort::new("1. Keep.");
     fake.push_text("constructor", candidate);
     let mut model = ControlledModel::new(fake);
-    let mut acc = BudgetAccountant::new(10, 0, 0);
+    let mut acc = BudgetAccountant::new(10, 0, 10_000);
     let req = RationalIdentityChecker.request(
         "C1",
         Claim::RationalIdentity {
@@ -566,7 +566,7 @@ fn state_and_seat_substitution_are_refused() {
     let mut seats = test_seats();
     seats.adjudicator = Some(Seat::new("adjudicator", "nvidia:not-in-roster"));
     let mut model = ControlledModel::new(FakeModelPort::new("1. Keep."));
-    let mut acc = BudgetAccountant::new(10, 0, 0);
+    let mut acc = BudgetAccountant::new(10, 0, 10_000);
     let err = run_forge::<_, _, NoReplay>(
         &handoff,
         &state,

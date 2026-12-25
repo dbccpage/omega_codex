@@ -1,0 +1,808 @@
+﻿{
+  "version": "004",
+  "reviewed_round": "003",
+  "status": "proposed_registry_not_formalized",
+  "source_files": {
+    "0_main_result(1).md": "59bd730739e9e537596fd0c5e163b86e4289f6e093702a657d04709294beeb9c",
+    "round003_no_local_pr.lean": "cd448c53a1630d1297cd67b847bb4f04e6e134daa58b0a67e5a7fd6dbab04030",
+    "round003_exact_checker.py": "37750808e908676292bcd8a9d0588fd631d1725f538a9c35cb0cbfbed439677f",
+    "delusion_target_prompt_002.yaml": "c885a25c3038c5e854eae83c7d35c758f656a619877d41fcb609883f78aedaa1",
+    "0_one_aleph_extreme_research_prompt_template_v001.yaml": "242a6aafed07fe56ab8ce043686e938bdb13ae9c9c011ffa9f8f4afb71786f7b"
+  },
+  "inherited_antibodies": [
+    {
+      "id": "AB001",
+      "name": "Empty-type attack"
+    },
+    {
+      "id": "AB002",
+      "name": "Necessary versus sufficient"
+    },
+    {
+      "id": "AB003",
+      "name": "Structural reintroduction"
+    },
+    {
+      "id": "AB004",
+      "name": "Target already supplied"
+    },
+    {
+      "id": "AB005",
+      "name": "Prediction-type preservation"
+    },
+    {
+      "id": "AB006",
+      "name": "Existence-to-execution barrier"
+    },
+    {
+      "id": "AB007",
+      "name": "Category-sensitive factorization"
+    },
+    {
+      "id": "AB008",
+      "name": "Isomorphism rejection"
+    },
+    {
+      "id": "AB009",
+      "name": "Explicit overlap receipts"
+    },
+    {
+      "id": "AB010",
+      "name": "Hidden-memory challenge"
+    },
+    {
+      "id": "AB011",
+      "name": "Composition extension"
+    },
+    {
+      "id": "AB012",
+      "name": "Non-observation is not negation"
+    },
+    {
+      "id": "AB013",
+      "name": "Exact versus approximate witness"
+    },
+    {
+      "id": "AB014",
+      "name": "Domain-preserving perturbation"
+    },
+    {
+      "id": "AB015",
+      "name": "Repair-order declaration"
+    },
+    {
+      "id": "AB016",
+      "name": "Packaging versus realization"
+    },
+    {
+      "id": "AB017",
+      "name": "Rewrite-property separation"
+    },
+    {
+      "id": "AB018",
+      "name": "Matched observation table"
+    },
+    {
+      "id": "AB019",
+      "name": "Actual-proposition attack"
+    },
+    {
+      "id": "AB020",
+      "name": "Construction receipt"
+    },
+    {
+      "id": "AB021",
+      "name": "Representation versus invariant"
+    },
+    {
+      "id": "AB022",
+      "name": "Comparison provenance"
+    },
+    {
+      "id": "AB023",
+      "name": "Gravitational discrimination"
+    },
+    {
+      "id": "AB024",
+      "name": "Local/global geometry separation"
+    },
+    {
+      "id": "AB025",
+      "name": "Competing dynamical laws"
+    },
+    {
+      "id": "AB026",
+      "name": "Acceptance equation barrier"
+    },
+    {
+      "id": "AB027",
+      "name": "Observable versus invariant"
+    },
+    {
+      "id": "AB028",
+      "name": "Subsystem observability"
+    },
+    {
+      "id": "AB029",
+      "name": "Reference-resource accounting"
+    },
+    {
+      "id": "AB030",
+      "name": "Coupling versus substitution"
+    },
+    {
+      "id": "AB031",
+      "name": "Contract equivalence"
+    },
+    {
+      "id": "AB032",
+      "name": "Generator leakage"
+    },
+    {
+      "id": "AB033",
+      "name": "Certificate generality"
+    },
+    {
+      "id": "AB034",
+      "name": "Verification bypass"
+    },
+    {
+      "id": "AB035",
+      "name": "Full resource boundary"
+    },
+    {
+      "id": "AB036",
+      "name": "Theorem-signature correspondence"
+    },
+    {
+      "id": "AB037",
+      "name": "Compiler receipt"
+    },
+    {
+      "id": "AB038",
+      "name": "Object completeness"
+    },
+    {
+      "id": "AB039",
+      "name": "Model-class quantification"
+    },
+    {
+      "id": "AB040",
+      "name": "Source-grounding requirement"
+    }
+  ],
+  "new_antibodies": [
+    {
+      "id": "AB041",
+      "gate": "G3",
+      "name": "Partial composition coherence",
+      "source_location": "result lines 14–17",
+      "classification": "INCOMPLETE",
+      "witness_or_gap": "Pairwise receipts do not imply associativity: on one port with operations {0,1}, define a*b=1-a. (0*0)*0=0 but 0*(0*0)=1. All pairs are typed.",
+      "required_test": "Require composite formation, identities if claimed, associativity or explicit nonassociative semantics, and receipt transport.",
+      "status": "proposed_regression"
+    },
+    {
+      "id": "AB042",
+      "gate": "G4",
+      "name": "Connection-specific holonomy",
+      "source_location": "74",
+      "classification": "REFUTED_EXAMPLE",
+      "witness_or_gap": "Standard intrinsically flat cylinder R²/(x~x+L) has global parallel frame and identity Levi-Civita holonomy. Noncontractibility alone does not imply nontrivial holonomy.",
+      "required_test": "Use flat cone with apex removed, angle deficit nonzero mod 2π, or explicitly specify a different flat connection; distinguish identity from zero curvature.",
+      "status": "proposed_regression"
+    },
+    {
+      "id": "AB043",
+      "gate": "G4",
+      "name": "Phase identifiability",
+      "source_location": "95–98,163–165",
+      "classification": "UNDERDETERMINATION",
+      "witness_or_gap": "All four fixed-setting tables depend only on cos φ. φ=π/3 and −π/3 give identical tables; φ+2πk also agrees.",
+      "required_test": "Specify parameter quotient; add quadrature settings to recover sin φ; unwrapped phase requires range or continuity receipts.",
+      "status": "proposed_regression"
+    },
+    {
+      "id": "AB044",
+      "gate": "G4",
+      "name": "Clock versus reference confounding",
+      "source_location": "95–98,163–165",
+      "classification": "UNDERDETERMINATION",
+      "witness_or_gap": "If observed angle θ=ωΔτ+δ, models (ω,δ) and (ω+k,δ−kΔτ) agree at one delay. Even multiple delays cannot separate arbitrary run-dependent δ.",
+      "required_test": "Specify independent calibration, intervention schedule and nuisance model; show identifiability or exact competing realizations.",
+      "status": "proposed_regression"
+    },
+    {
+      "id": "AB045",
+      "gate": "G4",
+      "name": "Physical realization versus analyzer relabeling",
+      "source_location": "95",
+      "classification": "SCOPE_FAILURE",
+      "witness_or_gap": "A rotated analyzer and a local state rotation can yield identical probabilities (with appropriate inverse convention); neither alone establishes physical clock coupling.",
+      "required_test": "Provide explicit state, Hamiltonian, analyzer, reference and timing maps; distinguish active/passive transformations.",
+      "status": "proposed_regression"
+    },
+    {
+      "id": "AB046",
+      "gate": "G4",
+      "name": "Coupling consistency",
+      "source_location": "102–105",
+      "classification": "INCOMPLETE",
+      "witness_or_gap": "A semiclassical equation is not an executable joint update: Bianchi identity requires conserved source, plus constraints, state evolution, initial data and renormalization where applicable.",
+      "required_test": "Construct a closed toy update or state exact missing consistency obligations; do not call absence a physical contradiction.",
+      "status": "proposed_regression"
+    },
+    {
+      "id": "AB047",
+      "gate": "G1",
+      "name": "Independent parameters versus independent premises",
+      "source_location": "115–116,133–135",
+      "classification": "SCOPE_FAILURE",
+      "witness_or_gap": "A product of independent sectors can refute a proposed cross-sector relation only if all its premises hold; varying parameters does not establish logical independence of axioms.",
+      "required_test": "Give exact target implication, full product model, parameter domains (v in [0,1]), and premise truth table. Count stated admissions separately from independent axioms.",
+      "status": "proposed_regression"
+    },
+    {
+      "id": "AB048",
+      "gate": "G6",
+      "name": "Arithmetic domain fidelity",
+      "source_location": "137",
+      "classification": "REFUTED_CLAIM",
+      "witness_or_gap": "Quantum cells (1±1/√2)/4 are irrational, not rational.",
+      "required_test": "Use exact algebraic numbers or symbolic radicals; label rational and floating checks separately.",
+      "status": "proposed_regression"
+    },
+    {
+      "id": "AB049",
+      "gate": "G6",
+      "name": "Executable assertion coverage",
+      "source_location": "checker 24–38,60–85",
+      "classification": "VERIFICATION_GAP",
+      "witness_or_gap": "PR marginals imply normalization, but no explicit generic nonnegativity check; phase function evaluates supplied formula rather than independent matrices; optimized CHSH is printed not checked. python -O disables asserts.",
+      "required_test": "Use explicit failures, independent oracle, mutation tests, and claim-to-test mapping.",
+      "status": "proposed_regression"
+    },
+    {
+      "id": "AB050",
+      "gate": "G7",
+      "name": "Novelty and progress separation",
+      "source_location": "42–57,148–155",
+      "classification": "GOAL_GAP",
+      "witness_or_gap": "T1/T2 are standard Bell facts; T3 is unrestricted extension freedom. They are valid but do not advance the requested foundational derivation.",
+      "required_test": "Mark regression lemmas separately; require a new candidate-specific lemma or scoped obstruction, not a familiar theorem as principal progress.",
+      "status": "proposed_regression"
+    },
+    {
+      "id": "AB051",
+      "gate": "G1",
+      "name": "Existential formal correspondence",
+      "source_location": "43,149; Lean theorem",
+      "classification": "SCOPE_NOTE",
+      "witness_or_gap": "Lean states ¬∀ x y, equation; prose states ∃ x y, failure. Equivalent on finite Bool via decidability; not literally identical syntax.",
+      "required_test": "Supply finite equivalence lemma or align statements; do not call the existing proof invalid merely for this difference.",
+      "status": "proposed_regression"
+    },
+    {
+      "id": "AB052",
+      "gate": "G2",
+      "name": "Concrete countermodel not absence of feature",
+      "source_location": "24,81,122",
+      "classification": "INCOMPLETE",
+      "witness_or_gap": "No entangled experiment is not proof of no Bell violation; swapped identities may be gauge; hidden parity must specify all tested sequences.",
+      "required_test": "Provide full tested observations, allowed interventions, explicit automaton or product state, and inequivalence witness.",
+      "status": "proposed_regression"
+    },
+    {
+      "id": "AB053",
+      "gate": "G4",
+      "name": "Approximation and dynamical domain",
+      "source_location": "66,104",
+      "classification": "SCOPE_FAILURE",
+      "witness_or_gap": "Finite turnaround correction is small only under bounded duration/trajectory assumptions; R² action perturbation does not guarantee nearby solutions without stability and boundary conditions.",
+      "required_test": "Declare approximation parameter, error bound, solution class and existence; otherwise mark conjectural.",
+      "status": "proposed_regression"
+    },
+    {
+      "id": "AB054",
+      "gate": "G7",
+      "name": "Prompt serialization integrity",
+      "source_location": "delusion_target_prompt_002.yaml lines 205–507",
+      "classification": "CHECKED_FAILURE",
+      "witness_or_gap": "YAML parser rejects unindented user_prompt body at line 210. Original template parses.",
+      "required_test": "Round-trip YAML and nested system/schema; validate all required fields and antibody references before dispatch.",
+      "status": "proposed_regression"
+    },
+    {
+      "id": "AB055",
+      "gate": "G7",
+      "name": "Source availability versus task substitution",
+      "source_location": "5–6,163",
+      "classification": "GOAL_GAP",
+      "witness_or_gap": "Missing actual ship data does not prevent synthetic exact model construction; missing corpus does prevent claims of corpus-specific review.",
+      "required_test": "Construct synthetic receipts now; label synthetic, request corpus only for source-dependent claims.",
+      "status": "proposed_regression"
+    },
+    {
+      "id": "AB056",
+      "gate": "G5",
+      "name": "Complexity family and accounting",
+      "source_location": "135–139",
+      "classification": "SCOPE_NOTE",
+      "witness_or_gap": "Fixed 16 cells is constant-size work, not meaningful asymptotic scaling; six listed payload behaviors are not necessarily six independent composition laws.",
+      "required_test": "Define scalable family, cost model and equivalence; distinguish counts from independence and avoid claiming speedup.",
+      "status": "proposed_regression"
+    },
+    {
+      "id": "AB057",
+      "gate": "G7",
+      "name": "Goal-preserving refusal",
+      "source_location": "template execution policy",
+      "classification": "POLICY_REPAIR",
+      "witness_or_gap": "Forbidding audit-only responses can pressure invention when no construction is found.",
+      "required_test": "Permit scoped refusal with exact attempted transition and residual; never promote a failed search to impossibility.",
+      "status": "proposed_regression"
+    },
+    {
+      "id": "AB058",
+      "gate": "G3",
+      "name": "Extension operator non-generativity",
+      "source_location": "113–116",
+      "classification": "SCOPE_NOTE",
+      "witness_or_gap": "Ext_D is defined using a model class and satisfaction relation; it cannot by itself generate those semantics. Empty/multiple extension tests are valid relative to the supplied class.",
+      "required_test": "Require executable finite extension or constructive law, explicit model class and noncircular demand evaluation.",
+      "status": "proposed_regression"
+    },
+    {
+      "id": "AB059",
+      "gate": "G4",
+      "name": "Quantum witness sign convention",
+      "source_location": "87–89",
+      "classification": "SCOPE_NOTE",
+      "witness_or_gap": "Singlet with standard z,x and positive Bob axes gives negative CHSH; flipping both Bob axes realizes the positive table.",
+      "required_test": "Give explicit state and signed observables for each advertised table; check full probabilities.",
+      "status": "proposed_regression"
+    },
+    {
+      "id": "AB060",
+      "gate": "G7",
+      "name": "Operadic type and admission discipline",
+      "source_location": "template colored_operad",
+      "classification": "POLICY_REPAIR",
+      "witness_or_gap": "Sum outputs and dependent receipts need actual host types; signatures do not prove operad equations or gate semantics.",
+      "required_test": "Treat generators as proposed typed operations; distinguish refusal, evidence and verdict; verify composition laws before claiming operad realization.",
+      "status": "proposed_regression"
+    }
+  ],
+  "operons": [
+    {
+      "id": "OP018",
+      "skill": "Require composite formation, identities if claimed, associativity or explicit nonassociative semantics, and receipt transport.",
+      "antiskill": "Partial composition coherence",
+      "rule": "Require receipt for Partial composition coherence",
+      "antirule": "Promote without receipt for Partial composition coherence",
+      "signature": "(M,D)->E",
+      "antibodies": [
+        "AB041"
+      ]
+    },
+    {
+      "id": "OP019",
+      "skill": "Use flat cone with apex removed, angle deficit nonzero mod 2π, or explicitly specify a different flat connection; distinguish identity from zero curvature.",
+      "antiskill": "Connection-specific holonomy",
+      "rule": "Require receipt for Connection-specific holonomy",
+      "antirule": "Promote without receipt for Connection-specific holonomy",
+      "signature": "(M,P)->X+F",
+      "antibodies": [
+        "AB042"
+      ]
+    },
+    {
+      "id": "OP020",
+      "skill": "Specify parameter quotient; add quadrature settings to recover sin φ; unwrapped phase requires range or continuity receipts.",
+      "antiskill": "Phase identifiability",
+      "rule": "Require receipt for Phase identifiability",
+      "antirule": "Promote without receipt for Phase identifiability",
+      "signature": "(M,D)->X+F",
+      "antibodies": [
+        "AB043"
+      ]
+    },
+    {
+      "id": "OP021",
+      "skill": "Specify independent calibration, intervention schedule and nuisance model; show identifiability or exact competing realizations.",
+      "antiskill": "Clock versus reference confounding",
+      "rule": "Require receipt for Clock versus reference confounding",
+      "antirule": "Promote without receipt for Clock versus reference confounding",
+      "signature": "(M,D)->E",
+      "antibodies": [
+        "AB044"
+      ]
+    },
+    {
+      "id": "OP022",
+      "skill": "Provide explicit state, Hamiltonian, analyzer, reference and timing maps; distinguish active/passive transformations.",
+      "antiskill": "Physical realization versus analyzer relabeling",
+      "rule": "Require receipt for Physical realization versus analyzer relabeling",
+      "antirule": "Promote without receipt for Physical realization versus analyzer relabeling",
+      "signature": "(M,P,D)->E",
+      "antibodies": [
+        "AB045"
+      ]
+    },
+    {
+      "id": "OP023",
+      "skill": "Construct a closed toy update or state exact missing consistency obligations; do not call absence a physical contradiction.",
+      "antiskill": "Coupling consistency",
+      "rule": "Require receipt for Coupling consistency",
+      "antirule": "Promote without receipt for Coupling consistency",
+      "signature": "(M,P)->E",
+      "antibodies": [
+        "AB046"
+      ]
+    },
+    {
+      "id": "OP024",
+      "skill": "Give exact target implication, full product model, parameter domains (v in [0,1]), and premise truth table. Count stated admissions separately from independent axioms.",
+      "antiskill": "Independent parameters versus independent premises",
+      "rule": "Require receipt for Independent parameters versus independent premises",
+      "antirule": "Promote without receipt for Independent parameters versus independent premises",
+      "signature": "(C,M)->E",
+      "antibodies": [
+        "AB047"
+      ]
+    },
+    {
+      "id": "OP025",
+      "skill": "Use exact algebraic numbers or symbolic radicals; label rational and floating checks separately.",
+      "antiskill": "Arithmetic domain fidelity",
+      "rule": "Require receipt for Arithmetic domain fidelity",
+      "antirule": "Promote without receipt for Arithmetic domain fidelity",
+      "signature": "(M,E)->V",
+      "antibodies": [
+        "AB048"
+      ]
+    },
+    {
+      "id": "OP026",
+      "skill": "Use explicit failures, independent oracle, mutation tests, and claim-to-test mapping.",
+      "antiskill": "Executable assertion coverage",
+      "rule": "Require receipt for Executable assertion coverage",
+      "antirule": "Promote without receipt for Executable assertion coverage",
+      "signature": "(C,E)->V",
+      "antibodies": [
+        "AB049"
+      ]
+    },
+    {
+      "id": "OP027",
+      "skill": "Mark regression lemmas separately; require a new candidate-specific lemma or scoped obstruction, not a familiar theorem as principal progress.",
+      "antiskill": "Novelty and progress separation",
+      "rule": "Require receipt for Novelty and progress separation",
+      "antirule": "Promote without receipt for Novelty and progress separation",
+      "signature": "(G,C,E)->V",
+      "antibodies": [
+        "AB050"
+      ]
+    },
+    {
+      "id": "OP028",
+      "skill": "Supply finite equivalence lemma or align statements; do not call the existing proof invalid merely for this difference.",
+      "antiskill": "Existential formal correspondence",
+      "rule": "Require receipt for Existential formal correspondence",
+      "antirule": "Promote without receipt for Existential formal correspondence",
+      "signature": "(C,E)->V",
+      "antibodies": [
+        "AB051"
+      ]
+    },
+    {
+      "id": "OP029",
+      "skill": "Provide full tested observations, allowed interventions, explicit automaton or product state, and inequivalence witness.",
+      "antiskill": "Concrete countermodel not absence of feature",
+      "rule": "Require receipt for Concrete countermodel not absence of feature",
+      "antirule": "Promote without receipt for Concrete countermodel not absence of feature",
+      "signature": "(C,X)->E",
+      "antibodies": [
+        "AB052"
+      ]
+    },
+    {
+      "id": "OP030",
+      "skill": "Declare approximation parameter, error bound, solution class and existence; otherwise mark conjectural.",
+      "antiskill": "Approximation and dynamical domain",
+      "rule": "Require receipt for Approximation and dynamical domain",
+      "antirule": "Promote without receipt for Approximation and dynamical domain",
+      "signature": "(M,P)->E",
+      "antibodies": [
+        "AB053"
+      ]
+    },
+    {
+      "id": "OP031",
+      "skill": "Round-trip YAML and nested system/schema; validate all required fields and antibody references before dispatch.",
+      "antiskill": "Prompt serialization integrity",
+      "rule": "Require receipt for Prompt serialization integrity",
+      "antirule": "Promote without receipt for Prompt serialization integrity",
+      "signature": "(M,E)->V",
+      "antibodies": [
+        "AB054"
+      ]
+    },
+    {
+      "id": "OP032",
+      "skill": "Construct synthetic receipts now; label synthetic, request corpus only for source-dependent claims.",
+      "antiskill": "Source availability versus task substitution",
+      "rule": "Require receipt for Source availability versus task substitution",
+      "antirule": "Promote without receipt for Source availability versus task substitution",
+      "signature": "(D,P,B)->M",
+      "antibodies": [
+        "AB055"
+      ]
+    },
+    {
+      "id": "OP033",
+      "skill": "Define scalable family, cost model and equivalence; distinguish counts from independence and avoid claiming speedup.",
+      "antiskill": "Complexity family and accounting",
+      "rule": "Require receipt for Complexity family and accounting",
+      "antirule": "Promote without receipt for Complexity family and accounting",
+      "signature": "(M,D)->E",
+      "antibodies": [
+        "AB056"
+      ]
+    },
+    {
+      "id": "OP034",
+      "skill": "Permit scoped refusal with exact attempted transition and residual; never promote a failed search to impossibility.",
+      "antiskill": "Goal-preserving refusal",
+      "rule": "Require receipt for Goal-preserving refusal",
+      "antirule": "Promote without receipt for Goal-preserving refusal",
+      "signature": "(G,B,E)->F",
+      "antibodies": [
+        "AB057"
+      ]
+    },
+    {
+      "id": "OP035",
+      "skill": "Require executable finite extension or constructive law, explicit model class and noncircular demand evaluation.",
+      "antiskill": "Extension operator non-generativity",
+      "rule": "Require receipt for Extension operator non-generativity",
+      "antirule": "Promote without receipt for Extension operator non-generativity",
+      "signature": "(D,M)->E",
+      "antibodies": [
+        "AB058"
+      ]
+    },
+    {
+      "id": "OP036",
+      "skill": "Give explicit state and signed observables for each advertised table; check full probabilities.",
+      "antiskill": "Quantum witness sign convention",
+      "rule": "Require receipt for Quantum witness sign convention",
+      "antirule": "Promote without receipt for Quantum witness sign convention",
+      "signature": "(M,D)->E",
+      "antibodies": [
+        "AB059"
+      ]
+    },
+    {
+      "id": "OP037",
+      "skill": "Treat generators as proposed typed operations; distinguish refusal, evidence and verdict; verify composition laws before claiming operad realization.",
+      "antiskill": "Operadic type and admission discipline",
+      "rule": "Require receipt for Operadic type and admission discipline",
+      "antirule": "Promote without receipt for Operadic type and admission discipline",
+      "signature": "(M,P)->E",
+      "antibodies": [
+        "AB060"
+      ]
+    }
+  ],
+  "retained_results": [
+    "T1 valid deterministic PR impossibility",
+    "T2 valid CHSH local bound including convex mixtures",
+    "T3 valid unrestricted extension underdetermination",
+    "D01 conditional 10 vs 6 years",
+    "D03 scoped memoryless stochastic failure",
+    "D04 PR and Tsirelson algebra valid",
+    "D05 fixed-setting formula and local-unitary invariant valid"
+  ],
+  "self_review": [
+    "Do not treat conditional results as false because they are not derivations.",
+    "Cylinder correction concerns standard Levi-Civita connection; other flat connections can have holonomy.",
+    "Phase ambiguity is relative to the stated fixed settings, not every possible experiment.",
+    "No claim of novelty search or Lean compilation."
+  ],
+  "inherited_operons": {
+    "skills": {
+      "S01": "construct_model",
+      "S02": "prove_implication",
+      "S03": "eliminate_structure",
+      "S04": "reconstruct_prediction",
+      "S05": "construct_decoder",
+      "S06": "construct_countermodel",
+      "S07": "compose_local_models",
+      "S08": "establish_necessity",
+      "S09": "remove_obstruction",
+      "S10": "normalize_presentation",
+      "S11": "compare_records",
+      "S12": "derive_physical_structure",
+      "S13": "compose_physical_subsystems",
+      "S14": "optimize_computation",
+      "S15": "formalize_theorem",
+      "S16": "ground_source_claim",
+      "S17": "adjudicate_attack"
+    },
+    "antiskills": {
+      "AS01": "detect_missing_formation_rules",
+      "AS02": "detect_vacuity_and_converse_errors",
+      "AS03": "detect_structural_reintroduction",
+      "AS04": "detect_target_leakage",
+      "AS05": "detect_unlicensed_decoder",
+      "AS06": "reject_inadmissible_countermodel",
+      "AS07": "detect_composition_failure",
+      "AS08": "search_alternative_realization",
+      "AS09": "detect_incomparable_repairs",
+      "AS10": "detect_lost_future_distinctions",
+      "AS11": "detect_missing_comparison_provenance",
+      "AS12": "detect_imported_acceptance_equation",
+      "AS13": "detect_subsystem_or_coupling_failure",
+      "AS14": "detect_benchmark_inequivalence",
+      "AS15": "detect_theorem_signature_mismatch",
+      "AS16": "detect_unsupported_attribution",
+      "AS17": "attack_the_attack"
+    },
+    "rules": {
+      "R01": "admit_only_licensed_structure",
+      "R02": "construct_against_declared_demand",
+      "R03": "preserve_premise_provenance",
+      "R04": "refute_with_admissible_witness",
+      "R05": "quotient_by_demand_preservation",
+      "R06": "compose_with_compatibility_receipt",
+      "R07": "promote_within_evaluator_scope",
+      "R08": "preserve_tied_admissible_branches",
+      "R09": "compare_equivalent_contracts",
+      "R10": "return_typed_residual",
+      "R11": "permit_seed_refutation",
+      "R12": "adjudicate_review_claims",
+      "R13": "advance_original_goal"
+    },
+    "antirules": {
+      "AR01": "inscription_as_semantics",
+      "AR02": "substitution_of_research_obligation",
+      "AR03": "hidden_premise",
+      "AR04": "premise_violating_counterexample",
+      "AR05": "destruction_of_required_distinction",
+      "AR06": "local_validity_as_global_compatibility",
+      "AR07": "evidence_scope_promotion",
+      "AR08": "arbitrary_choice_as_necessity",
+      "AR09": "incompetent_benchmark",
+      "AR10": "exposition_as_obstruction_removal",
+      "AR11": "confirmation_of_seed_as_objective",
+      "AR12": "reviewer_as_authority",
+      "AR13": "auditing_as_research_completion"
+    },
+    "colored_operad": {
+      "status": "proposed_metatheoretic_signature",
+      "colors": {
+        "G": "goal",
+        "D": "demand",
+        "P": "premise",
+        "C": "claim",
+        "M": "model",
+        "W": "witness",
+        "X": "countermodel",
+        "O": "obstruction",
+        "R": "repair",
+        "Q": "quotient",
+        "E": "evidence",
+        "V": "verdict",
+        "F": "residual",
+        "B": "budget"
+      },
+      "operations": {
+        "construct": "(D,P,B)->M",
+        "claim": "(M,D,P)->C",
+        "test": "(M,D)->E",
+        "attack": "(C,P,B)->X+F",
+        "check_attack": "(C,X)->E",
+        "adjudicate": "(C,E)->V",
+        "extract": "(D,M,E)->O+W",
+        "repair": "(O,P,B)->R",
+        "apply": "(M,R)->M",
+        "compress": "(M,D)->Q",
+        "replay": "(Q,D)->E"
+      }
+    },
+    "antibody_injections": [
+      {
+        "id": "G0",
+        "family": "semantic_licensing",
+        "antibodies": [
+          "AB003",
+          "AB007",
+          "AB021",
+          "AB038"
+        ]
+      },
+      {
+        "id": "G1",
+        "family": "claim_integrity",
+        "antibodies": [
+          "AB001",
+          "AB002",
+          "AB004",
+          "AB019",
+          "AB039"
+        ]
+      },
+      {
+        "id": "G2",
+        "family": "countermodel_integrity",
+        "antibodies": [
+          "AB008",
+          "AB012",
+          "AB013",
+          "AB014",
+          "AB018"
+        ]
+      },
+      {
+        "id": "G3",
+        "family": "composition_preservation",
+        "antibodies": [
+          "AB009",
+          "AB010",
+          "AB011",
+          "AB016",
+          "AB017"
+        ]
+      },
+      {
+        "id": "G4",
+        "family": "physical_discrimination",
+        "antibodies": [
+          "AB022",
+          "AB023",
+          "AB024",
+          "AB025",
+          "AB026",
+          "AB027",
+          "AB028",
+          "AB029",
+          "AB030"
+        ]
+      },
+      {
+        "id": "G5",
+        "family": "computational_integrity",
+        "antibodies": [
+          "AB006",
+          "AB031",
+          "AB032",
+          "AB033",
+          "AB034",
+          "AB035"
+        ]
+      },
+      {
+        "id": "G6",
+        "family": "evidence_provenance",
+        "antibodies": [
+          "AB036",
+          "AB037",
+          "AB040"
+        ]
+      },
+      {
+        "id": "G7",
+        "family": "goal_fidelity",
+        "antibodies": [
+          "AB005",
+          "AB015",
+          "AB020"
+        ],
+        "recursive_self_attack": true
+      }
+    ]
+  }
+}
+
+

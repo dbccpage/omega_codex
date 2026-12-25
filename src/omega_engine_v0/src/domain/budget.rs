@@ -262,6 +262,21 @@ impl BudgetAccountant {
             authority_effect: None,
         }
     }
+
+    /// Reconcile actual reported token units for the most recent reserved
+    /// attempt. Uses saturating arithmetic so a huge provider report marks
+    /// the token axis at/above its limit without wrapping or panicking.
+    /// Does not mint budget; subsequent calls check the updated spend.
+    pub fn reconcile_last_tokens(&mut self, actual_token_units: u64) {
+        if let Some(last) = self.ledger.last_mut() {
+            let prev = last.token_units;
+            if actual_token_units > prev {
+                let delta = actual_token_units - prev;
+                last.token_units = actual_token_units;
+                self.spent_token_units = self.spent_token_units.saturating_add(delta);
+            }
+        }
+    }
 }
 
 #[cfg(test)]

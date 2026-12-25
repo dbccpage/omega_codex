@@ -14,7 +14,7 @@
 //! normalized across a definedness boundary.
 //!
 //! Rational ownership fence: the canonical exact rational in the estate is
-//! `Rational = BigRational` in `src/math/number_theory/rational.rs`
+//! `Rational = BigRational` in `src/omega_engine/number_theory/rational.rs`
 //! (the `code/rust/math/number_theory/rational.rs` copy is longer and not yet
 //! reconciled). That owner carries external dependencies
 //! (num-bigint/num-rational), so it cannot enter this zero-dependency crate
