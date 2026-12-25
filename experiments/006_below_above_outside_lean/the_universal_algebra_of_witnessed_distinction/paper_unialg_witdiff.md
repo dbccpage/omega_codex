@@ -22,6 +22,7 @@ normal form is derived.
 ## 1. Scope and non-claims
 
 This paper does not claim:
+
 - a universal object;
 - an absolute primitive floor;
 - a universal impossibility theorem outside a declared model class;
@@ -59,6 +60,7 @@ this pointed class.
 ## 3. Conditional recovery branch
 
 Assume independently:
+
 - $D_{\mathrm{pres}}$: `Forget` separates the two roles;
 - $C$: both roles have the same sole public token.
 
@@ -89,7 +91,7 @@ The following remain separate unless a theorem identifies them:
 ## 5. Finite countermodel suite
 
 | ID | Witness | Size | Refutes |
-|---|---|---:|---|
+| --- | --- | ---: | --- |
 | A1 | Collapse/split models | 2 | Initial data determine recovery |
 | A2 | One public token, two roles | 2 roles | Public-only readback |
 | A3 | Residual lower bound | 2 roles | Zero/one-code repair under C |
@@ -189,7 +191,7 @@ non-operadic compositional structures:
 
 ## 8. Lean and raw IR status
 
-The displayed Lean artifact (`UAWD003` in `003_univ_alg_wit_diff_response_v003.md`
+The displayed Lean artifact (`UAWD003` in `003_univ_alg_wit_diff_response.md`
 §1.7) is `CHECKED` under pinned Lean `4.33.0` (`exit 0`, zero errors, zero
 warnings): `13/19` theorems depend on zero axioms and `6/19` raw-IR
 `eval`/`observe` theorems depend strictly on `[propext]`. No `sorry`, `admit`,
