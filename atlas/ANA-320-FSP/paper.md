@@ -3753,6 +3753,16 @@ The following table indexes all claims MSP-01 through MSP-37 declared in `paper_
 | MSP-36 | On 3D periodic $T^3$ (8 sites, 12 links), closed meron loops classified by winding parity $\mathbf{W} \in (\mathbb{Z}_2)^3$ and Gauss linking $Lk \in \mathbb{Z}$; flip involution cancels all 4 odd-winding configurations pairwise to 0, yielding $Z=310$. | Exact computation | `demos/code/demo_3d_meron_string_linking.py`; Section 6.6 |
 | MSP-37 | OpenRouter multi-turn model ladder benchmark on 2D meron cluster breakup evaluates frontier models across 4 stages in pure $\Gamma_{38}$ wire format under zero-smuggling lexical hygiene. | Empirical benchmark | `demos/code/bench_openrouter_meron_2d.py`; Section 6.7 |
 
+---
+
+## Addendum (25 December 2026): Gate E — finite-$M$ response positivity fails at one exact point
+
+The meron spacetime programme in `experiments/fsp` was reviewed against this paper and merged here (full disposition ledger: [docs/fsp_experiments_merger_ledger.md](docs/fsp_experiments_merger_ledger.md)). One result is integrated as a claim; the rest is preserved under `docs/` with the fences stated there.
+
+**Gate E (finite evidence, exact rational).** At $L=4$, $M=1$, $r=1/10$ ($q=11/10$), the discrete response matrix $G^{(2)}_{4,1}$ of the periodic full-Fock $U=t$ chain is **not** positive semidefinite: its exact spectrum over $\mathbb{Q}$ is $\{21/40,\ 10/21,\ 420/841\ (\times 2),\ 0\ (\times 3),\ -1/706440\}$, and for the staggered test vector $v=(-1,-1,-1,-1,+1,+1,+1,+1)^\top$, $v^\top G^{(2)}_{4,1} v = -1/88305 < 0$. The checker is [docs/gate_e/code/gate_e_exact_counterexample.py](docs/gate_e/code/gate_e_exact_counterexample.py) (exact rational arithmetic); re-running it on 25 December 2026 reproduced the committed receipt byte for byte. This refutes any claim that the finite-$M$ discrete response is positive at every discretization. It does **not** establish nonpositivity at other points, a scaling law for the negative eigenvalue, mode extinction, or a continuum statement, and it does not touch this paper's determinant-positivity results, which concern field weights under stated symmetries, not the response matrix $G^{(2)}$.
+
+The G3/G4 field-theorem closure claims (Theorems A and B, Gate D) circulated in the same folder are **withdrawn** by the programme's own later status note, preserved at [docs/history/field_limit_derivations/status_note_withdrawal.md](docs/history/field_limit_derivations/status_note_withdrawal.md); they are not claims of this paper. The maintained written-proof series (covariance positivity, thermodynamic limit, source response) is preserved under [docs/meron_spacetime_series/](docs/meron_spacetime_series/) as written proofs with imported criteria, not as Lean or finite-checked results.
+
 ### References
 
 1. S. Chandrasekharan and U.-J. Wiese, "Meron-Cluster Solution of Fermion Sign
