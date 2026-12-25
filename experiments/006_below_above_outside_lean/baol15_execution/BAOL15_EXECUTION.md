@@ -1,7 +1,8 @@
 # BAOL-15 Execution Record — Entry 002
 
 `AuthorityEffect: None.`
-**Date:** `2026-12-24` · **Base:** `main` at `4bb9a5a6ab4084fe0816f07755646494417e8b00`
+**Date:** `2026-12-24` · **Base:** `main` at `82b3e4f12227a04b2f1cd881f7aeb5e9f05756d7`
+(merge of PR #1618; source inspection below was at `4bb9a5a6`, before that merge)
 **Scope:** the five open obligations registered in [../paper.md](../paper.md)
 `BAOL-15`, plus the `UAWD003` compiler receipt and the
 `OperationalAndRound003.lean` split/rename. Bounded advance only: no DAG
@@ -189,7 +190,7 @@ Jeremy's pasted local report described
 non-destructively (raw 373,379 B compilation archived as
 `paper_..._v001_raw_compilation.md`, active paper an 11,074 B v003
 rewrite marking `UAWD003` `UNCOMPILED`, 003 response 45,812 B, 004 prompt
-8,641 B, README 1,873 B). Live `main` at `4bb9a5a6` differs, and the
+8,641 B, README 1,873 B). Live `main` at inspection time (`4bb9a5a6`) differs, and the
 difference is Jeremy's own landed state (commits `80598183`, `5df74c32`,
 merge `4bb9a5a6` / PR #1617):
 
@@ -203,7 +204,7 @@ merge `4bb9a5a6` / PR #1617):
 
 Independent verification: extracted the §1.7 fenced Lean block
 byte-exactly (4,727 bytes) from blob `e640454b883f551527be61f2f63a6c3b879cb598`
-(the receipt binds to the blob, not the path: PR #1618 renames the file) to [lean/UAWD003.lean](lean/UAWD003.lean)
+(the receipt binds to the blob, not the path: PR #1618 renamed the file) to [lean/UAWD003.lean](lean/UAWD003.lean)
 (host-added `#print axioms` block after `end UAWD003`, labelled), then
 `lean -DwarningAsError=true` exit `0`, zero warnings, under both Lean
 4.33.0 and 4.35.0. All 19 theorems: 13 depend on no axioms
@@ -234,13 +235,14 @@ claim is confirmed exactly; `UNCOMPILED` is replaced by this receipt.
    decide the canonical operad copy (`code/rust/protocol/` vs
    `src/omega_engine/operad_canon/`).
 
-Collision note: PR #1618 (`witdiff-updates`) renames
-`003_univ_alg_wit_diff_response_v003.md` to
-`003_univ_alg_wit_diff_response.md` and appends a DeepSeek SPK-004-UAWD
-response supplying the same 13/19 + 6/19 `[propext]` receipt. The
-independent compile above **verifies** that supplied claim. This pass
-edits nothing inside `the_universal_algebra_of_witnessed_distinction/`.
-Stale `_v003` references are fully resolved by #1618 itself (head
-`af4e05a5`, including README.md and paper_unialg_witdiff.md); only
-the §1.7 `UNCOMPILED` status line in the renamed 003 response
-remains superseded by the receipt above.
+Collision note (resolved): PR #1618 (`witdiff-updates`, head `af4e05a5`)
+renamed `003_univ_alg_wit_diff_response_v003.md` to
+`003_univ_alg_wit_diff_response.md`, appended a DeepSeek SPK-004-UAWD
+response supplying the same 13/19 + 6/19 `[propext]` receipt, and
+resolved every stale `_v003` reference (including README.md and
+paper_unialg_witdiff.md). Jeremy merged #1618 as `82b3e4f1`, which is
+this PR's base; zero file overlap. The independent compile above
+**verifies** that supplied claim. This pass edits nothing inside
+`the_universal_algebra_of_witnessed_distinction/`; only the §1.7
+`UNCOMPILED` status line in the renamed 003 response remains
+superseded by the receipt above.
