@@ -60,6 +60,18 @@ The four operations are stated in `_ow/uros_ascent_tower/ascent_tower/uros_opera
 
 The move from edge signs to `B` is a representation change: the computation that becomes available is elimination of `(B; P) x = (b_target + B s; 0)`. The least-index flip is not an instance of that system. On the overlapping triangles it leaves the floor positive. The fundamental-cycle rows and the simple-cycle rows span the same cycle space on the bowtie, and that agreement is the retrospective merge. This crate does not add four traits.
 
+## Governing principle (RN-030)
+
+Introduce new structure only when a concrete obstruction demonstrates the inadequacy of existing structure. A preference for a cleaner shape, a second presentation of the same construction, or a name that reads better is not an obstruction. An obstruction is a named case the existing structure gets wrong, refuses, or cannot express, stated so that a reader can reproduce the failure against the structure that was already there.
+
+Enforcement is prospective and mechanical, in the narrow form a check can honestly carry. The contract test `new_structure_requires_a_named_obstruction` (in `tests/_v0_contract.rs`) scans `src/` for `pub struct`, `pub enum` and `pub trait` names. Every name in the adoption baseline pinned in that test (181 names at main `72cce7d42`, 2026-12-25) is pre-existing structure and needs no row. Any name outside the baseline must appear in the ledger below with its obstruction named, or the test fails. The check enforces the record, not the judgment: whether the named obstruction genuinely demonstrates inadequacy is a review question, and the ledger exists so that question has something concrete to be asked about. Renaming a baseline type makes the new name new structure under this rule; that is deliberate, since a rename is where duplicate owners hide.
+
+## Structure admission ledger (RN-030)
+
+| Type | Obstruction: the concrete failure of existing structure that required it |
+|---|---|
+| — | No post-adoption structure has been admitted yet. The test that guards this ledger is itself a test, not a type, and adds no structure. |
+
 ## Measurement
 
 Verified Lean theorems are counted only when the log names `_V0Sign`, contains `EXIT:0`, contains no `error:` line, and contains the SHA-256 of the current `lean/_V0Sign.lean` bytes. Otherwise the count is 0, including when the log is absent. Historical verification stays 0. The cost row is a comparison inside this successor. It is not evidence that a historical archive was compressed.

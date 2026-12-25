@@ -555,3 +555,125 @@ fn rust_source_files(dir: &std::path::Path) -> usize {
 }
 
 use std::path::PathBuf;
+
+/// RN-030 baseline: every `pub struct` / `pub enum` / `pub trait` name in
+/// `src/` at the adoption of the structure-admission rule (2026-12-25,
+/// main `72cce7d42`). A type name outside this baseline is new structure
+/// and must be recorded in the ACCOUNT.md admission ledger with the
+/// concrete obstruction that demonstrates the inadequacy of the
+/// existing structure. This baseline is a pinned adoption record; it
+/// is not edited when structure is admitted — the ledger is.
+const RN030_BASELINE_TYPES: &[&str] = &[
+    "Adjudication", "AdmittedSlip", "AlgebraicChecker", "Antibody",
+    "AntibodyCandidate", "AntibodyEntry", "AntibodyLedger", "AntibodyLifecycle",
+    "AntibodyRegistry", "AntibodyRule", "Arrival", "AtlasRefusal",
+    "Availability", "BarnEnvelope", "BarnRefusal", "BegemotTicket",
+    "Bridge", "Budget", "BudgetAccountant", "BudgetLedgerEntry",
+    "BudgetRefusal", "BudgetSnapshot", "BuiltinCheckerRouter", "C64",
+    "CRFTensor", "CallError", "CandidateCustody", "CandidateTermsRefusal",
+    "Cell", "Claim", "ClaimScope", "Construction",
+    "ControlledModel", "ConversationTurn", "CostClass", "Crossing",
+    "DeadEnd", "DensityMatrix", "Disposition", "DomainRefusal",
+    "Edge", "Employee", "EmployeeCall", "EmployeeDuty",
+    "EntrywayHandoff", "EntrywayRefusal", "ExecutionOrigin", "Executor",
+    "ExperimentRefuse", "ExprError", "FailureObservation", "FakeModelPort",
+    "FakeProvider", "Field", "FinFunctor", "FiniteCategory",
+    "ForgeConfig", "ForgeOutcome", "ForgeRecord", "ForgeRefusal",
+    "ForgeSeats", "GardenDoor", "GardenOutcome", "GardenRefusal",
+    "Gardens", "GateInput", "GateOutput", "Handoff",
+    "HarnessVerdict", "Heal", "HellaDecision", "HellaOutcome",
+    "HostChecker", "HostCheckerPort", "Identity", "IdentitySyntheticChecker",
+    "KanRefuse", "KanResult", "KorovievReading", "LawViolation",
+    "Layered", "LearningCandidate", "LedgerRow", "Level",
+    "Lift", "LimitsReached", "Load", "MathematicalStatus",
+    "MergeCorrespondence", "Metric", "MiningSource", "ModelAssignment",
+    "ModelPort", "ModelReply", "ModelRoute", "Mor",
+    "MorphismType", "Mutagen", "Obj", "Operon",
+    "OpposerAudit", "OppositionItem", "OppositionRefusal", "OppositionVerdict",
+    "OrbitReport", "Outcome", "OutputContract", "Packet",
+    "PacketParse", "Passage", "Phi", "Portfolio",
+    "PromptClass", "PromptGeometry", "PromptGeometryV2", "ProviderErrorKind",
+    "ProviderFailure", "Rat", "RationalClaimChecker", "RationalIdentityChecker",
+    "Refusal", "Refuse", "RegistryHead", "RegistryRefusal",
+    "RejectionClass", "Repair", "RepairCertificate", "ReplacementProposal",
+    "ReplayLevel", "Representative", "ResearchStatus", "ResultProvenance",
+    "Roster", "RosterEntry", "RosterRefusal", "RoundInput",
+    "RoundOutput", "RoundRefusal", "RoundState", "Route",
+    "Run", "SBEConfig", "SBEProcessResult", "SanctuaryEntry",
+    "SanctuaryOutcome", "SanctuaryStatus", "SanctuaryVerdict", "Seat",
+    "SeatRole", "Separation", "SetValued", "Shell",
+    "SieveReceipt", "SieveVerdict", "SignedGraph", "SignedGraphChecker",
+    "SquareGrid", "StackedOperation", "StackedRepair", "Stage",
+    "StageGraphRefusal", "StatusFields", "StatusRefusal", "StructuralCheck",
+    "SymmetryCut", "TemplateRefusal", "TemplateSpec", "Terminal",
+    "TraceCallEntry", "TraceMetricEntry", "TraceRecord", "TrapPrefix",
+    "TrapSeverity", "VerificationRequest", "VerificationResult", "VerifiedGenerator",
+    "Witness", "WitnessKind", "WitnessSpec", "WolandJudgment",
+    "WolandRoute",
+];
+
+fn collect_pub_type_names(dir: &std::path::Path, out: &mut Vec<String>) {
+    let Ok(entries) = std::fs::read_dir(dir) else {
+        return;
+    };
+    for entry in entries.flatten() {
+        let path = entry.path();
+        if path.is_dir() {
+            collect_pub_type_names(&path, out);
+        } else if path.extension().and_then(|s| s.to_str()) == Some("rs") {
+            let Ok(text) = std::fs::read_to_string(&path) else {
+                continue;
+            };
+            for line in text.lines() {
+                let trimmed = line.trim_start();
+                for keyword in ["pub struct ", "pub enum ", "pub trait "] {
+                    if let Some(rest) = trimmed.strip_prefix(keyword) {
+                        let name: String = rest
+                            .chars()
+                            .take_while(|c| c.is_alphanumeric() || *c == '_')
+                            .collect();
+                        if !name.is_empty() {
+                            out.push(name);
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+#[test]
+fn new_structure_requires_a_named_obstruction() {
+    let root = PathBuf::from(env!("CARGO_MANIFEST_DIR"));
+    let mut current: Vec<String> = Vec::new();
+    collect_pub_type_names(&root.join("src"), &mut current);
+    current.sort();
+    current.dedup();
+    assert!(
+        current.len() >= RN030_BASELINE_TYPES.len() / 2,
+        "type scan found only {} names; the scan is broken, not the crate",
+        current.len()
+    );
+    let account = std::fs::read_to_string(root.join("ACCOUNT.md"))
+        .expect("ACCOUNT.md must exist at the crate root");
+    let ledger_start = account
+        .find("## Structure admission ledger (RN-030)")
+        .expect("ACCOUNT.md must carry the RN-030 structure admission ledger");
+    let ledger = &account[ledger_start..];
+    for name in &current {
+        if RN030_BASELINE_TYPES.contains(&name.as_str()) {
+            continue;
+        }
+        let row_prefix = format!("| `{name}` |");
+        let row = ledger
+            .lines()
+            .find(|line| line.starts_with(&row_prefix))
+            .unwrap_or_else(|| {
+                panic!("new structure `{name}` has no row in the ACCOUNT.md RN-030 admission ledger")
+            });
+        assert!(
+            row.contains("Obstruction:"),
+            "ledger row for `{name}` must name the concrete obstruction: {row}"
+        );
+    }
+}

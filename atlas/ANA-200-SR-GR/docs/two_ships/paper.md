@@ -4362,3 +4362,135 @@ The coefficient $\delta$ is not representation-independent until the units and o
 - These checks cover finite rational/integer witnesses and discrete algebraic models only. They do not verify continuum differential geometry, empirical physical laws, quantum-gravity backreaction, or Stage 6/7 prose outside the explicitly mapped ledger items in `paper_claim_ledger.md`.
 
 ---
+---
+
+# 6. Research-Nugget Integrations RN-025–RN-029 (2026-12-25)
+
+**AuthorityEffect:** None. This section registers five research nuggets
+(RN-025–RN-029) at the evidence level each actually earns. The Lean and
+Python owners predate this section; what is new here is the registration in
+this paper's ledger and the re-verification receipts of 2026-12-25, not the
+mathematics. Status labels follow §0.
+
+## 6.1 RN-025 — Proper-time and spin-transport records are incomparable
+
+**Atom A (abstract witness, PROVED).** On the three-element abstract history
+carrier `Hist3 = {Gc, Gs, Gr}`, take the proper-time record
+`T = (2, 2, 3)` and the spin record `Q = (false, true, true)`
+(`Aleph.Counterexamples.T_hist`, `Q_hist`). The kernel of `T` does not refine
+the kernel of `Q` (`Gc` and `Gs` share a proper time and differ in spin), and
+the kernel of `Q` does not refine the kernel of `T` (`Gs` and `Gr` share a
+spin record and differ in proper time). Neither equivalence relation
+determines the other. The same theorem proves minimality: no two-element
+carrier exhibits both failures at once.
+Owner: `Aleph.Counterexamples.p4_three_history_clock_spin_underdetermination`
+(`fm/lean/Aleph/Counterexamples.lean`). Re-verified 2026-12-25: built under
+Lean 4.35.0, axioms `[propext, Quot.sound]`, no `sorryAx`.
+
+**Atom B (physical reading, ASSUMED context — not finite-checked).** That
+physical proper-time records (clock/twin records) and restricted
+spin-transport records (transport/Wigner records) vary independently in this
+way is established physics context for the Two Ships programme, registered
+here as context with its source in the programme's record taxonomy (§1,
+shared or exchanged records). Atom A does **not** establish that any
+particular physical protocol realizes all record combinations; it establishes
+only that incomparability is already forced at the level of a three-history
+abstract carrier, so no record-keeping convention can make one of the two
+records a function of the other in general.
+
+## 6.2 RN-026 — Conditional reunion-phase factorization (CONDITIONAL)
+
+**Statement.** Let `P` be the dimensionless total reunion phase (the argument
+of the interference term, modulo `2π`), `m` the rest mass of the transported
+particle, `ΔT` the proper-time difference between the two reunion histories
+(with the arm ordering fixed by the ordering of `W1, W2` below; swapping the
+arms conjugates both sides), and `Ξ(W1, W2)` the unit-modulus spin-transport
+factor determined by the two histories' transport data `W1, W2` (the
+boost/Wigner data along each arm). Then
+
+$$e^{iP} = e^{-i m c^2 \Delta T / \hbar}\; \Xi(W_1, W_2).$$
+
+**Priced Term (the entire content of the conditional).** The semiclassical
+propagator factorization: the reunion amplitude factors as a proper-time
+(rest-action) phase times a spin-transport factor, with no cross term coupling
+the two. The identity above is exactly the phase-level restatement of that
+factorization.
+
+**Does not establish.** The factorization itself; any dynamical equation or
+continuum limit; backreaction; the value of `Ξ` for any specific transport
+law. No Lean or finite check is claimed for this item: it is registered as a
+CONDITIONAL result whose sole hypothesis is the priced Term.
+
+## 6.3 RN-027 — The Q8 sign quotient erases an interference distinction (PROVED / CHECKED)
+
+**Statement, scoped.** The quotient `Q8 → Q8/{±1}` — realized in the owner as
+`Aleph.TwoShipMemory.Q8.rotation : Fin 8 → Fin 4` (axis labels) — is the
+double-cover quotient: the conjugation channel `ρ ↦ aρa†` (the ordinary
+rotation information, i.e. the SO(3) action) depends only on the class. The
+quotient nevertheless erases a distinction that coherent interference reads:
+histories `1` and `-1` have the same rotation class and give opposite reunion
+contrasts (`sign_loss`: `rotation 0 = rotation 4 ∧ contrast 0 0 0 = 1 ∧
+contrast 4 0 0 = -1`). The erasure is not repairable by a homomorphic choice
+of representatives (`no_homomorphic_section`; the sign cocycle
+`sign_composition` is the correction any chosen section must carry). Native
+Aleph certificate: `Aleph.IndependentComparison.rotationToContrastCollision`.
+
+**Scope fence.** "Preserves ordinary rotation information" means exactly the
+conjugation/rotation action above. It is not a claim about arbitrary
+readouts: the contrast is a readout the quotient does not preserve, which is
+the point of the witness.
+
+**Receipts (re-run 2026-12-25).** Lean 4.35.0 builds of
+`Aleph.TwoShipMemory` and `Aleph.«0.2.3.1.9.IndependentComparison»` exit 0;
+axioms: `sign_loss`, `sign_composition`, `no_homomorphic_section`,
+`rotationToContrastCollision` each `[propext]` only. Python replay
+(`atlas/ANA-300-TFQM/docs/ir/check_two_ship_memory.py`, exit 0): "sign
+collision: rotation(+1) = rotation(-1), P0(+1,+1) = 1, P0(-1,+1) = 0".
+Same owners as ANA-000 TS-04 and the ANA-300 IR review TS-04; this is a
+cross-registration, not a duplicate claim.
+
+## 6.4 RN-028 — Quaternion comparison: 3/5/8 joint classes, 8 independent messages (PROVED / CHECKED)
+
+The reported Lean and Python verification was located in this pass — it is
+`Aleph.TwoShipMemory.Q8` plus the replay checker — and re-run, so this item
+is registered as verified, not as reported.
+
+**Atom A (joint classes).** For the Q8 contrast model, the number of joint
+classes depends on the future control menus, and is exactly:
+`jointClassCount [0] [0] = 3`, `jointClassCount cyclicI [0] = 5`,
+`jointClassCount cyclicI cyclicJ = 8`, `jointClassCount allHistories
+allHistories = 8` (`Q8.joint_counts`, by `decide`). Python replay reproduces
+the same four rows (joint `3, 5, 8, 8`; effective control counts `1, 4, 8, 8`).
+
+**Atom B (independent participants).** Against unrestricted partner
+histories, with an identity control present, any exact independent encoding
+is injective on the eight histories (`Q8.local_encoders_injective`, from
+`diagonal_left` / `diagonal_right` via `diagonal_forces_injective`), so each
+participant requires at least 8 messages; sending the history attains 8
+(`histories_exact`). Finite-alphabet form:
+`Aleph.IndependentComparison.q8_minimum_messages`. Python replay: per-ship
+counts `A = B = 8` in all four menu rows.
+
+**Receipts (re-run 2026-12-25).** Lean 4.35.0 builds exit 0. Axioms measured
+this pass: `joint_counts` `[propext, Classical.choice, Quot.sound]`;
+`local_encoders_injective` `[propext, Quot.sound]`; `q8_minimum_messages`
+`[propext, Quot.sound]`; `diagonal_left`, `diagonal_right` `[propext]`. No
+`sorryAx` anywhere. Python checker exit 0.
+
+**Scope fence.** The counts are for the Q8 contrast model on the stated
+control menus. The general formula for an arbitrary effective control set `T`
+is a paper proof (ANA-300 IR review, TS-03); it is not re-derived here, and
+the four finite counts do not by themselves establish it.
+
+## 6.5 RN-029 — Sufficient retention without a supplied demand list (OPEN)
+
+Registered as an open obligation in the ANA-300 claim ledger (Part 4 register,
+entry RN-029), where the retention side of this programme is ledgered.
+Precise statement: determine, for the comparison/retention setting of
+§6.3–6.4, what a participant must retain so that all *future* comparison
+demands from a class not completely described in advance can still be met —
+without assuming a complete externally supplied description of those demands.
+Trivial non-solutions, excluded by the statement: retain everything (no
+compression, and "everything" is itself undefined without a carrier
+decision); assume the complete demand list (that is the supplied-description
+case the problem explicitly removes). No result is claimed for this item.
