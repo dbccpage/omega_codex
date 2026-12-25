@@ -16,7 +16,7 @@ node is closed and nothing here is `DERIVED` beyond the receipts stated.
 | 2 | Matching `SPK-001-D1` Round 1 dispatch against compiled CAL1–CAL3 | **PREPARED, LIVE STEP FENCED** | [spk001d1_dispatch_packet.json](spk001d1_dispatch_packet.json) + [spk001d1_validate.py](spk001d1_validate.py); no live model call made, model/budget/seed unspecified by the contract and left null for Jeremy |
 | 3 | Disposition of the `SPK-001-UAWD` 6-theorem Lean snippet | **EXECUTED** | [lean/SpkUawdSnippet.lean](lean/SpkUawdSnippet.lean) extracted, line-broken, compiled, axiom-checked (receipt below) |
 | 4 | Resolve the `Glue` ontology tension (`BAOL-03`) | **RECAST, EQUIVALENCE OPEN** | `Glue` admitted only as a replayable family of local checks, enforced in `host_replay_v4.py:check_glue_recast`; equivalence with the calculus conjectured in `000` §4 not established |
-| 5 | Admit/exclude Rust sources for `006` (`BAOL-09`) | **SOURCES ADMITTED BY INSPECTION; CLAIMS NOT PROMOTED** | All three crates exist in the estate (inventory below); no cargo test was run in this pass, so every `006` claim stays unverified |
+| 5 | Admit/exclude Rust sources for `006` (`BAOL-09`) | **VERIFIED WITH SEAM AUDIT (Entry 003)** | All three crates tested offline (`1,407` passed, `0` failed); 5 of 6 `006` seams confirmed (with updated `BoundaryRecord` count: 9 files), 1 seam (`immune_port.rs` `decide()`) stale/fixed on `main`; canonical `operad_canon` copy decision remains open |
 
 ## 1. Host replay runner receipt
 
@@ -225,6 +225,31 @@ byte-exactly (4,727 bytes) from blob `e640454b883f551527be61f2f63a6c3b879cb598`
 (`lowering_observes`, `forget_eval`, `residual_eval`, `readback_eval`,
 `stuck_representable`, `read_pub_stuck`). The README/paper `CHECKED`
 claim is confirmed exactly; `UNCOMPILED` is replaced by this receipt.
+
+## Entry 003 — Rust Test Receipts and Per-Seam Audit (BAOL-09, 2026-12-25)
+
+Commands executed sequentially offline on `main` (`2e6832f0e4`) after PR #1619 merged:
+
+| Package | Command | Result |
+|---|---|---|
+| `omega_operad_canon` | `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_operad_canon` | exit `0` — **12 passed, 0 failed, 0 ignored** (3.21s; lib: 3, bin: 0, `canon`: 6, `wire_reader`: 3) |
+| `omega_operads` | `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_operads` | exit `0` — **90 passed, 0 failed, 0 ignored** (14 test binaries/doc-tests, 26.15s) |
+| `pfp_operads` | `cargo test --offline --manifest-path code/rust/Cargo.toml -p pfp_operads` | exit `0` — **1,305 passed, 0 failed, 0 ignored** (73 test binaries/doc-tests, ~1m) |
+
+Pre-existing `dead_code` warnings appeared in dependency crates (`engine_functional`: 6, `engine_policy`: 2, `engine_types`: 8) and test constant `SCRUBBED` in `workshop.rs`; zero test failures.
+
+### Per-seam verification against on-disk source (crate roots; no `src/` subdirectory)
+
+| # | `006_gamma38_operad_review.md` Seam | On-Disk Status | Exact Source Pointer |
+|---:|---|---|---|
+| 1 | Duplicated Farkas grader bypassing `Datum` (`duality.rs` vs `layer678.rs`) | **CONFIRMED** | `duality.rs:31` (`include_str!("duality.rs")`), `:157` (`Datum::parse(raw)`); `layer678.rs:20` (hard-coded `GRADE_CYCLE_DUALITY_PIN`), `:98` (`serde_json::from_str::<Json>(raw)`) |
+| 2 | Two-signal disagreement inside `immune_port.rs` (`decide` returns `Hold { code: None }` on empty match + danger) | **STALE / FIXED on `main`** | `immune_port.rs:393–395` returns `Diagnostic` / `Some("TWO_SIGNAL_COLLAPSE")` when `!matched` (and `Pass` / `Some("UNWITNESSED_DANGER_SIGNAL")` for disallowed observer). `FORBIDDEN_OBSERVERS` and `DANGER_KINDS` checks still reside inside `collapse()` (`:326–337`). |
+| 3 | Shadowed duplicate `op_id` in `compose.rs` | **CONFIRMED** | `compose.rs:242` (`all_ops.insert(op.op_id.clone(), op.clone())`) vs `op_inventory.rs:306` (`OI3_DUPLICATE_OP`) and `operad_runtime.rs:279` (`DUPLICATE_OPERATION`) |
+| 4 | Four `Status::Proposed` entries in `operad_canon/types.rs` | **CONFIRMED** | `types.rs:176, 407, 479, 611` (4 occurrences) |
+| 5 | Shallow witnessing in `workflow_quotient.rs` and dead `BoundaryRecord` stanzas | **CONFIRMED (count updated)** | `workflow_quotient.rs:277–281` verifies `TreeCompositionWitness::verify_sequential` on `&rep_stages[0]`, `&rep_stages[1]`, `&rep_stages[2]` only; `BoundaryRecord<hex>` stanzas appear in **9** files in `code/rust/protocol/operads/` (not 8) |
+| 6 | Scaling ceilings and 45 workflow families | **CONFIRMED** | `MAX_COMPOSE_OPS = 4`, `MAX_COMPOSE_INPUTS = 128`, `inventory_json.len() > 49152`, `LISTING_BUDGET_BYTES = 32_000`, `SUPPORT_BUDGET = 32`, `MAX_CHECKS = 100_000`, `families/wf*.rs` = `45` |
+
+Remaining open items after Entry 003: (a) live `SPK-001-D1` Round 1 dispatch (`BAOL-15` #2, fenced on model/budget/seed), (b) formal `Glue` equivalence (`BAOL-03` / `BAOL-15` #4), and (c) canonical `operad_canon` copy decision (`code/rust/protocol/` vs `src/omega_engine/operad_canon/`).
 
 ## Claim hygiene
 
