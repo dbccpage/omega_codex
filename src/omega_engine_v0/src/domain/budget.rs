@@ -1,9 +1,7 @@
 //! Host-owned pre-call budget accounting.
 //!
 //! Ported from `experiments/nvidia/omega_engine/controller.py::BudgetAccountant`;
-//! the Python class remains the owner for the Python shell during
-//! migration, this module for `_v0` consumers. Retirement of the
-//! duplicate is owed when the shell thins; no single-owner claim is made.
+//! the Python original was retired in the nvidia salvage slice; this module is the single owner.
 //! `cost_units` are exact integer accounting units, never currency;
 //! `token_units` are tracked on a separate axis. Every attempt—including
 //! retries, fallbacks, and failures—reserves upfront before invoking any

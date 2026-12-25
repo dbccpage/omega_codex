@@ -1,9 +1,7 @@
 //! Status classification fields (reported vs established).
 //!
 //! Ported from `experiments/nvidia/omega_engine/verifiers.py` (R01-R12
-//! discipline); the Python module remains the owner for the Python shell
-//! during migration, this module for `_v0` consumers. Retirement of the
-//! duplicate is owed when the shell thins; no single-owner claim is made.
+//! discipline); the Python original was retired in the nvidia salvage slice; this module is the single owner.
 //!
 //! Scope of the guarantee (narrowed deliberately): this module classifies
 //! a *reported* outcome into an *established* mathematical status. It does

@@ -2,9 +2,7 @@
 //! portfolio/mutagen validation, and 2-round sanctuary.
 //!
 //! Ported from `experiments/nvidia/omega_engine/{state.py, archive.py, consolidator.py}`;
-//! the Python modules remain the owners for the Python shell during
-//! migration, this module for `_v0` consumers. Retirement of the
-//! duplicate is owed when the shell thins; no single-owner claim is made.
+//! the Python original was retired in the nvidia salvage slice; this module is the single owner.
 //! AuthorityEffect is always None.
 
 use std::collections::{BTreeMap, BTreeSet};
