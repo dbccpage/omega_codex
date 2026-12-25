@@ -6,7 +6,7 @@
    "name": "Eschaton",
    "manifestFile": "lake-manifest.json",
    "inherited": false,
-   "dir": "../../../../../fm/lean",
+   "dir": "../../../fm/lean",
    "copy": false,
    "configFile": "lakefile.toml"}],
  "name": "OneReading",

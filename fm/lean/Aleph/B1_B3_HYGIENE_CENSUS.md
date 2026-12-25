@@ -124,16 +124,10 @@ Importer census of the source copy (repo-wide search, re-run at
 is the `AlephIR` lakefile root. References are docs invoking it as a
 standalone file. No rewire needed; no shim created.
 
-Deletion ledger (Jeremy's call, not executed): the cp3 path is
-already gone (#1623 rename, above). Remaining duplicate owner:
-`fm/lean/AlephIR/MarkedPartition.lean` — same 26 root-namespace
-`MarkedPartition` declarations as 0.8.1.0.9, now also an `AlephIR`
-library root, so the Aleph aggregate (via 0.8.1.0.9) and
-`AlephIR.MarkedPartition` must not be co-imported into one
-environment until it is retired. Ledger: delete
-`fm/lean/AlephIR/MarkedPartition.lean` and its lakefile root line,
-update doc references to `Aleph.«0.8.1.0.9.MarkedPartition»`.
-Until then: duplicate-owner fence.
+Deletion ledger — **EXECUTED (2026-12-25, consolidation branch)**:
+`fm/lean/AlephIR/MarkedPartition.lean` and its `AlephIR` lakefile root line
+have been deleted. Canonical owner: `Aleph.«0.8.1.0.9.MarkedPartition»`.
+Co-import is now unobstructed.
 
 ## B1b. FiniteLiftObstruction duplicate — verdict EXECUTED, deletion FENCED
 
@@ -161,14 +155,11 @@ Verdict: canonical owner is `fm/lean/Aleph/Discovery/FiniteLiftObstruction.lean`
 (dependency direction: Aleph-side, namespaced, self-declared canonical
 in both headers). It compiled exit 0 in the assembled closure above;
 `circulation_has_no_global_potential` axioms [propext, Quot.sound].
-No third copy added; nothing to rewire. Deletion ledger (Jeremy's
-call, outside this slice's fm/lean/Aleph scope): delete
-`fm/lean/AlephIR/FiniteLiftObstruction.lean` and its `AlephIR`
-lakefile root line, or record why AlephIR keeps a root-namespace
-duplicate. It is not in the `Aleph.lean` aggregate; unlike
-MarkedPartition its root-namespace names do not collide with the
-namespaced canonical owner, so co-import is not obstructed — the
-cost is duplicate ownership only.
+No third copy added; nothing to rewire. Deletion ledger — **EXECUTED (2026-12-25, consolidation branch)**:
+`fm/lean/AlephIR/FiniteLiftObstruction.lean` and its `AlephIR` lakefile root
+line have been deleted. Canonical owner:
+`fm/lean/Aleph/Discovery/FiniteLiftObstruction.lean`
+(`Aleph.Discovery.FiniteLiftObstruction`).
 
 ## B3a. Mathlib in active Aleph — census EXECUTED, resolution FENCED
 

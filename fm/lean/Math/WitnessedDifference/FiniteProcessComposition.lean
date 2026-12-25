@@ -19,15 +19,15 @@ set_option linter.checkUnivs false
 set_option linter.unusedSimpArgs false
 
 theorem mdagger_involutive (A : GMatrix2) : mdagger (mdagger A) = A :=
-  mdagger_involutive_aux A
+  mdagger_invol_local A
 
 theorem mdagger_mmul (A B : GMatrix2) :
     mdagger (mmul A B) = mmul (mdagger B) (mdagger A) :=
-  mdagger_mmul_aux A B
+  mdagger_mmul_local A B
 
 theorem mmul_assoc (A B C : GMatrix2) :
     mmul (mmul A B) C = mmul A (mmul B C) :=
-  mmul_assoc_aux A B C
+  WitnessedDifference.FiniteStateEffectReadout.mmul_assoc A B C
 
 theorem frobenius_dagger (A : GMatrix2) :
     frobeniusSquare (mdagger A) = frobeniusSquare A := by

@@ -1,8 +1,29 @@
-# ANA-666 — One, Aleph, and Aleph IR
+# ANA-000-ONE-ALEPH — Consolidated Foundational Mathematics (One, Aleph, Aleph IR, WDP Nucleus)
 
 **AuthorityEffect:** None.
+**Toolchain:** `leanprover/lean4:v4.35.0` (verified live on branch `consolidate/foundational-mathematics`).
 
-The unified manuscript is [paper.md](paper.md), with historical One (v0.0.0.9), Aleph, and Aleph IR components; its [claim ledger](paper_claim_ledger.md) and [change log](paper_change_log.md) retain their three distinct source streams. On the terms stated there, nothing further follows from the saying "There is simply One." The Lean package's [One.lean](lean4/One.lean) entry point imports the One, Aleph, AlephIR, and DifferentialAudit layers from separate modules under [lean4/One](lean4/One). A small Python mirror in [code](code) implements finite examples and executable checks; it does not translate or replace the universal Lean proofs.
+## Canonical Consolidation Map
+
+- **Authoritative manuscript:** [paper.md](paper.md)
+- **Verified dependency DAG:** [FOUNDATIONAL_DAG.md](FOUNDATIONAL_DAG.md)
+- **Deduplicated claim ledger:** [paper_claim_ledger.md](paper_claim_ledger.md)
+- **Source-to-destination migration ledger:** [MIGRATION_LEDGER.md](MIGRATION_LEDGER.md)
+- **Consolidated operations & antibodies:** [OPERADS_AND_ANTIBODIES.md](OPERADS_AND_ANTIBODIES.md)
+- **Change log:** [paper_change_log.md](paper_change_log.md)
+- **Consolidated Lean modules (`lean4/One/`):**
+  - `000_FoundationalEquivalences.lean` — Pass-2 deduplication proofs (`One`/`Aleph`/`AuthIncompleteness`/`ZeroEquivalence`/`KernelCongruence`/`ReportDecoder`) and separation controls
+  - `010_TwoRulesObstructionAlgebra.lean` — `RR-10` lexicographic `Acc` termination + 6 independence countermodels, `AB33`, `AB34`, `AB36` 6-way minimality hierarchy
+  - `020_LiftForgetAndOperadBoundaries.lean` — `UAWD003`, `SpkUawdSnippet`, `RR-5`, `RR-6`, `RR-8`, `A29`, `A30`, scoped `no_local_pr_box`
+  - `030_HostCommitmentsAndBoundary.lean` — executable `findObstructionList`, Below/Above/Outside-Lean witnesses, and Anhypostatic Frontier controls
+- **Shared canonical Lean library (`fm/lean/`):** `fm/lean/Aleph/`, `fm/lean/AlephIR/` (duplicates `FiniteLiftObstruction.lean` and `MarkedPartition.lean` retired), and `fm/lean/Math/WitnessedDifference/` (7 zero-Mathlib WDP modules migrated, fixing `FiniteProcessComposition`).
+- **Build receipt (`v4.35.0`):** `lake build One` from `lean4/` exits `0` (106 jobs; zero `sorryAx`, zero `admit`, zero new custom axioms; zero `Classical.choice` across all 69 new theorems in `000`–`030`). `python lean4/check_shims.py` exits `0` (`PASS: 3 registered shims`).
+
+---
+
+## Historical Overview & Pre-Consolidation Notes
+
+The unified manuscript is [paper.md](paper.md), with historical One (v0.0.0.9), Aleph, and Aleph IR components; its [claim ledger](paper_claim_ledger.md) and [change log](paper_change_log.md) retain their distinct source streams. On the terms stated there, nothing further follows from the saying "There is simply One." The Lean package's [One.lean](lean4/One.lean) entry point imports the One, Aleph, AlephIR, DifferentialAudit, and consolidated `000`–`030` layers from [lean4/One](lean4/One). A small Python mirror in [code](code) implements finite examples and executable checks; it does not translate or replace the universal Lean proofs. (`code/muse_ir_005_oracle.py`, a tombstoned sealed answer key, was removed on 2026-12-25.)
 
 ## Carried external statements
 
@@ -10,7 +31,7 @@ The Lift. Forget. notes were copied into `paper.md`, section Carried external st
 
 A later query, `docs/fugu_one_residue_prompt.md` (historical; not in the current tree), asked what remains of those seven shapes after every refused clause is deleted. The reply, `docs/fugu_one_residue_reply.md` (historical; not in the current tree), is `EMPTY` for each shape and for the common remainder. Status `MODEL_REPLY`. It is not a host check.
 
-`paper.md` section ONE-EXT-LATER, placed immediately after ONE-EXT-RING, states that on a supplied finite code every binary demand factors through the realized codes exactly when the code is injective. The elaboration now lives in [lean4/One/Core.lean](lean4/One/Core.lean) as `One.Kernel.every_binary_demand_factors_iff_injective` (absorbed from the former standalone `lean4/LaterDemand.lean`). It is not a consequence of the saying, and it is not one of the twelve host readings.
+`paper.md` section ONE-EXT-LATER, placed immediately after ONE-EXT-RING, states that on a supplied finite code every binary demand factors through the realized codes exactly when the code is injective. The elaboration now lives in [lean4/One/1.0.Core.lean](lean4/One/1.0.Core.lean) as `One.Kernel.every_binary_demand_factors_iff_injective` (absorbed from the former standalone `lean4/LaterDemand.lean`). It is not a consequence of the saying, and it is not one of the twelve host readings.
 
 `paper.md` section ONE-EXT-RING keeps the prompt's obstruction list, the review's dispute among three formulations, and the open problems. The full original research transcript (historical `docs/one_ring_to_rule_them_all.md`, blob `2771226359b478b04dde948fd21dc12a8d2578f6`; not in the current tree) (prompt, five model responses, and review) was preserved verbatim, relocated from the former `_ow/` path; it is not in the current tree and its evidence status is downgraded accordingly. Its mathematical claims and Lean sketches remain `UNCOMPILED_EXTERNAL`; the transcript is not a premise or a host receipt. The label Lift. Forget. Refuse. is not the saying.
 
@@ -59,11 +80,11 @@ Verified 2026-12-17 by running the 8 test functions directly (pytest was not ins
 
 ## Recovery and repair
 
-[Part IV](paper.md#part-iv-recovery-construction-and-stable-use) gives the source map and counterexamples. [Consolidation.lean](lean4/One/Consolidation.lean) extends the existing proofs. Run `lake build One` followed by `lake env lean --run One.lean` in `lean4` for the combined audit and finite replay.
+[Part IV](paper.md#part-iv-recovery-construction-and-stable-use) gives the source map and counterexamples. [lean4/One/1.4.Consolidation.lean](lean4/One/1.4.Consolidation.lean) extends the existing proofs. Run `lake build One` followed by `lake env lean --run One.lean` in `lean4` for the combined audit and finite replay.
 
 ## Symbol Game interface
 
-The partial-rewrite bridge in [One/AlephIR.lean](lean4/One/AlephIR.lean) specializes IR-3 to explicit absorbing refusal and derives its corresponding IR-1 obstruction. It aligns with [GrammarRewriting.lean](../ANA-051-PFP-SYMGAME/lean/GrammarRewriting.lean). SG-AIR-01/02 (`AlephIR.SymbolGame.*`) were replayed at the pinned Lean 4.33.0 in the integrated build above (axiom-free). SG-AIR-03 (`GrammarRewriting.lean`, ANA-051, outside this package) replayed CHECKED at Lean 4.33.0 on 2026-12-18 (182 cases, 0 mismatches; completeness/fuel bound open).
+The partial-rewrite bridge in [lean4/One/1.2.AlephIR.lean](lean4/One/1.2.AlephIR.lean) specializes IR-3 to explicit absorbing refusal and derives its corresponding IR-1 obstruction. It aligns with [GrammarRewriting.lean](../ANA-051-PFP-SYMGAME/lean/GrammarRewriting.lean). SG-AIR-01/02 (`AlephIR.SymbolGame.*`) were replayed at the pinned Lean 4.33.0 in the integrated build above (axiom-free). SG-AIR-03 (`GrammarRewriting.lean`, ANA-051, outside this package) replayed CHECKED at Lean 4.33.0 on 2026-12-18 (182 cases, 0 mismatches; completeness/fuel bound open).
 
 
 ## Closure census (2026-12-18, HEAD c51b680f)
