@@ -18,6 +18,10 @@ use aleph_ir::store::{
     analyze_families, backfill_deps_and_sigs, ingest_jsonl, inspect_declaration,
     query_declarations, query_deps_scoped, IngestConfig, QueryFilter,
 };
+use aleph_ir::inventory::{
+    canon_module, decide_artifact_reuse, fingerprint_dependencies, inventory_tree,
+    FingerprintNode, ReuseInputs,
+};
 use aleph_ir::{display_class_count, stable_class_count, witness_paths};
 use serde_json::json;
 use std::fs::File;
@@ -750,6 +754,140 @@ fn run_component_witness() -> ExitCode {
     ExitCode::from(exit)
 }
 
+fn read_json_input(path: &str) -> Result<serde_json::Value, ExitCode> {
+    let text = if path == "-" {
+        io::read_to_string(io::stdin())
+            .map_err(|e| emit_error("io-error", format!("stdin: {e}")))?
+    } else {
+        std::fs::read_to_string(path).map_err(|e| emit_error("io-error", format!("{path}: {e}")))?
+    };
+    serde_json::from_str(&text).map_err(|e| emit_error("usage", format!("invalid JSON input: {e}")))
+}
+
+/// `aleph-ir inventory` — computational core ported from
+/// `omega_engine_one_aleph_ir/aleph_ir/inventory.py` + converge.py
+/// `inventory_tree`. SQLite three-pass scan and the Lean header
+/// grammar are fenced to slice 2. AuthorityEffect: None; digests are
+/// invalidation indexes, not certificates.
+fn run_inventory(args: &[String]) -> ExitCode {
+    match args.first().map(String::as_str) {
+        Some("canon") => {
+            let names: Vec<String> = args[1..].iter().map(|n| canon_module(n)).collect();
+            emit_json(&json!({ "canon": names }));
+            ExitCode::from(0)
+        }
+        Some("fingerprint") => {
+            let mut input: Option<String> = None;
+            let mut i = 1;
+            while i < args.len() {
+                match args[i].as_str() {
+                    "--input" => match parse_str_flag("--input", args.get(i + 1)) {
+                        Ok(v) => input = Some(v),
+                        Err(code) => return code,
+                    },
+                    other => return emit_error("usage", format!("unknown flag: {other}")),
+                }
+                i += 2;
+            }
+            let Some(input) = input else {
+                return emit_error(
+                    "usage",
+                    "usage: aleph-ir inventory fingerprint --input <nodes.json-or-->",
+                );
+            };
+            let value = match read_json_input(&input) {
+                Ok(v) => v,
+                Err(code) => return code,
+            };
+            let nodes: std::collections::BTreeMap<String, FingerprintNode> =
+                match serde_json::from_value(value) {
+                    Ok(n) => n,
+                    Err(e) => {
+                        return emit_error("usage", format!("invalid fingerprint nodes: {e}"))
+                    }
+                };
+            emit_json(&fingerprint_dependencies(&nodes));
+            ExitCode::from(0)
+        }
+        Some("reuse") => {
+            let mut input: Option<String> = None;
+            let mut i = 1;
+            while i < args.len() {
+                match args[i].as_str() {
+                    "--input" => match parse_str_flag("--input", args.get(i + 1)) {
+                        Ok(v) => input = Some(v),
+                        Err(code) => return code,
+                    },
+                    other => return emit_error("usage", format!("unknown flag: {other}")),
+                }
+                i += 2;
+            }
+            let Some(input) = input else {
+                return emit_error(
+                    "usage",
+                    "usage: aleph-ir inventory reuse --input <reuse.json-or-->",
+                );
+            };
+            let value = match read_json_input(&input) {
+                Ok(v) => v,
+                Err(code) => return code,
+            };
+            let inputs: ReuseInputs = match serde_json::from_value(value) {
+                Ok(n) => n,
+                Err(e) => return emit_error("usage", format!("invalid reuse inputs: {e}")),
+            };
+            emit_json(&decide_artifact_reuse(&inputs));
+            ExitCode::from(0)
+        }
+        Some("tree") => {
+            let mut repo = PathBuf::from(".");
+            let mut revision = "HEAD".to_owned();
+            let mut prefixes: Vec<String> = Vec::new();
+            let mut out: Option<PathBuf> = None;
+            let mut i = 1;
+            while i < args.len() {
+                match args[i].as_str() {
+                    "--repo" => match parse_str_flag("--repo", args.get(i + 1)) {
+                        Ok(v) => repo = PathBuf::from(v),
+                        Err(code) => return code,
+                    },
+                    "--revision" => match parse_str_flag("--revision", args.get(i + 1)) {
+                        Ok(v) => revision = v,
+                        Err(code) => return code,
+                    },
+                    "--prefix" => match parse_str_flag("--prefix", args.get(i + 1)) {
+                        Ok(v) => prefixes.push(v),
+                        Err(code) => return code,
+                    },
+                    "--out" => match parse_str_flag("--out", args.get(i + 1)) {
+                        Ok(v) => out = Some(PathBuf::from(v)),
+                        Err(code) => return code,
+                    },
+                    other => return emit_error("usage", format!("unknown flag: {other}")),
+                }
+                i += 2;
+            }
+            let Some(out) = out else {
+                return emit_error(
+                    "usage",
+                    "usage: aleph-ir inventory tree [--repo <path>] [--revision <rev>] [--prefix <path>]... --out <manifest.jsonl>",
+                );
+            };
+            match inventory_tree(&repo, &revision, &out, &prefixes) {
+                Ok(summary) => {
+                    emit_json(&summary);
+                    ExitCode::from(0)
+                }
+                Err(detail) => emit_error("inventory-tree", detail),
+            }
+        }
+        _ => emit_error(
+            "usage",
+            "usage: aleph-ir inventory <canon|fingerprint|reuse|tree> [args...]",
+        ),
+    }
+}
+
 fn main() -> ExitCode {
     let args: Vec<String> = std::env::args().skip(1).collect();
     match args.first().map(String::as_str) {
@@ -762,10 +900,10 @@ fn main() -> ExitCode {
         Some("backfill") => run_backfill(&args[1..]),
         Some("deps") => run_deps(&args[1..]),
         Some("component-witness") => run_component_witness(),
+        Some("inventory") => run_inventory(&args[1..]),
         _ => emit_error(
             "usage",
-            "usage: aleph-ir <dag-stats|verify-witness|ingest|query|inspect|analyze-families|backfill|deps|component-witness> [args...]",
+            "usage: aleph-ir <dag-stats|verify-witness|ingest|query|inspect|analyze-families|backfill|deps|component-witness|inventory> [args...]",
         ),
     }
 }
-

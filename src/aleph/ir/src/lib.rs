@@ -11,6 +11,7 @@
 #![deny(unsafe_code)]
 
 pub mod expr;
+pub mod inventory;
 pub mod outcome;
 pub mod store;
 
