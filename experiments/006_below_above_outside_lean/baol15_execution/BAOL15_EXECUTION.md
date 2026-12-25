@@ -197,12 +197,13 @@ merge `4bb9a5a6` / PR #1617):
 |---|---|---|
 | Raw compilation archive | `paper_..._v001_raw_compilation.md` (373,379 B) | absent; README says the old raw compilation was eliminated |
 | Active paper | `paper_for_the_universal_algebra_of_witnessed_distinction.md` (11,074 B), `UAWD003` `UNCOMPILED` | `paper_unialg_witdiff.md` (11,048 B), `UAWD003` `CHECKED` under Lean 4.33.0 |
-| 003 response v003 | 45,812 B | 45,895 B (still says `UNCOMPILED` in §1.7 — stale surface, annotated in this pass) |
+| 003 response v003 | 45,812 B | 45,895 B (still says `UNCOMPILED` in §1.7 — stale surface; not edited here, see collision note below) |
 | 004 prompt | 8,641 B | 7,984 B |
 | README | 1,873 B | 1,792 B, claims `UAWD003` compiled exit 0, 13/19 zero-axiom, 6/19 `[propext]` |
 
 Independent verification: extracted the §1.7 fenced Lean block
-byte-exactly (4,727 bytes) to [lean/UAWD003.lean](lean/UAWD003.lean)
+byte-exactly (4,727 bytes) from blob `e640454b883f551527be61f2f63a6c3b879cb598`
+(the receipt binds to the blob, not the path: PR #1618 renames the file) to [lean/UAWD003.lean](lean/UAWD003.lean)
 (host-added `#print axioms` block after `end UAWD003`, labelled), then
 `lean -DwarningAsError=true` exit `0`, zero warnings, under both Lean
 4.33.0 and 4.35.0. All 19 theorems: 13 depend on no axioms
@@ -232,3 +233,14 @@ claim is confirmed exactly; `UNCOMPILED` is replaced by this receipt.
    dispatch; `cargo test` for the three crates in a local checkout;
    decide the canonical operad copy (`code/rust/protocol/` vs
    `src/omega_engine/operad_canon/`).
+
+Collision note: PR #1618 (`witdiff-updates`) renames
+`003_univ_alg_wit_diff_response_v003.md` to
+`003_univ_alg_wit_diff_response.md` and appends a DeepSeek SPK-004-UAWD
+response supplying the same 13/19 + 6/19 `[propext]` receipt. The
+independent compile above **verifies** that supplied claim. This pass
+edits nothing inside `the_universal_algebra_of_witnessed_distinction/`.
+Owed after #1618 merges (merge order: #1618 first, then this PR):
+stale `003_univ_alg_wit_diff_response_v003.md` references in that
+folder's `README.md` (L11/15/16) and `paper_unialg_witdiff.md` (L192),
+and the §1.7 `UNCOMPILED` status line in the renamed 003 response.

@@ -63,5 +63,8 @@
 - **UAWD003 receipt:** extracted byte-exactly from the v003 response
   §1.7, compiled warning-clean under Lean 4.33.0 and 4.35.0
   (13/19 zero-axiom, 6/19 `[propext]`), confirming the README/paper
-  `CHECKED` claim; the response document's §1.7 `UNCOMPILED` status is
-  annotated as superseded.
+  `CHECKED` claim (and the identical supplied receipt in PR #1618's
+  appended DeepSeek response). Nothing inside
+  `the_universal_algebra_of_witnessed_distinction/` is edited in this
+  pass (collision with #1618); its stale 003-name references and §1.7
+  `UNCOMPILED` line are owed after #1618 merges.
