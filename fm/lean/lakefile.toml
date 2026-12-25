@@ -871,7 +871,7 @@ roots = ["Aleph"]
 
 [[lean_lib]]
 name = "ProjectionObstructionInit"
-srcDir = "Math"
+srcDir = "Aleph/Discovery"
 roots = [
   "ProjectionObstruction.Curvature.SU2Curvature",
   "ProjectionObstruction.Factorization.IsingBond",
@@ -883,7 +883,7 @@ roots = [
 
 [[lean_lib]]
 name = "AlephProjectionBridge"
-srcDir = "Math"
+srcDir = "Aleph/Discovery"
 roots = ["ProjectionObstruction.AlephBridge"]
 needs = ["ProjectionObstructionInit", "Aleph"]
 
@@ -900,7 +900,7 @@ roots = ["PricedObservation", "ReportFiberDescent"]
 # Verified finite integer models sharing the three-edge Aleph interpretation.
 [[lean_lib]]
 name = "AlephDualWitnessSources"
-srcDir = "Math"
+srcDir = "Aleph/Discovery"
 roots = ["ProjectionObstruction.DualWitness.DiscreteLinearSystem", "ProjectionObstruction.DualWitness.ZeroGap"]
 
 [[lean_lib]]

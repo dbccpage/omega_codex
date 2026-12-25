@@ -311,7 +311,7 @@ lean_lib ProjectionPaperDepositSources where
     `po000_l002_affine_obstruction
   ]
 
-lean_lib projection_obstruction where globs := #[`ProjectionObstruction.+]
+-- projection_obstruction removed: modules moved to fm/lean/Aleph/Discovery/ProjectionObstruction (owner: fm/lean lakefile libs ProjectionObstructionInit / AlephProjectionBridge / AlephDualWitnessSources, srcDir "Aleph/Discovery").
 lean_lib tensor where globs := #[`Tensor.+]
 
 private def preResolutionPatchNames : Array Lean.Name := #[
