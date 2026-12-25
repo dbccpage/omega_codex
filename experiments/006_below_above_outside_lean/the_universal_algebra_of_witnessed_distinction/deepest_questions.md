@@ -1,7 +1,6 @@
 # DEEPEST QUESTION: REVIEW OF LEAN AND ONE - ALEPH
 
-
-## OUR DEEPEST QUESTION !!!
+## OUR DEEPEST QUESTION
 
 Why does one exhibited phenomenon require several apparently different mathematical structures to describe it adequately?
 
@@ -9,7 +8,6 @@ Perhaps those structures are not independent pieces of reality. Perhaps they are
 
 ---
 
-## 
 My previous answer was inadequate because it substituted a generic technology inventory for an actual assessment of your engineering position. It also assumed that finding an existing tool establishes that we should use it.
 
 Neither conclusion follows.
@@ -19,7 +17,7 @@ I have reconsidered that answer from ten different perspectives.
 ## 1. Adversarial review
 
 | Perspective | Attack on my previous answer | Revised conclusion |
-|---|---|---|
+| --- | --- | --- |
 | Software architect | Similar functionality does not establish substitutability. | Compare exact capabilities, not product descriptions. |
 | Financial controller | Integrating ten external technologies could cost more than maintaining your existing code. | Optimize remaining expenditure, not historical expenditure. |
 | Lean specialist | The elaborated Lean environment already contains much of the information you are extracting. | Investigate native Lean capabilities before third-party frameworks. |
@@ -94,7 +92,7 @@ A\subseteq B.
 There are four possible outcomes.
 
 | Relationship | Decision |
-|---|---|
+| --- | --- |
 | External technology satisfies everything required | Replace |
 | External technology satisfies a proper subset | Reuse that subset |
 | Existing implementation already satisfies requirements economically | Retain |
@@ -129,8 +127,7 @@ This is more fundamental than whether LeanGraph or Quiver is available.
 
 Not the entire repository. These are my priorities, based on potential leverage rather than confirmed defects.
 
-| Priority | Question |
-|---:|---|
+| Priority | Questi:on |:-: --- |
 | 1 | Why does Aleph IR maintain information that Lean's elaborated environment already possesses? |
 | 2 | Why are mathematical definitions independently implemented in Lean, Python and Rust where a common representation might suffice? |
 | 3 | Which of your normal forms are genuinely new, and which are standard compiler normalization or rewriting? |
@@ -217,7 +214,7 @@ And there should be a permanent rule governing every LLM contributing to it:
 
 > Before proposing a new definition, search the existing mathematics. Before proposing a new implementation, search existing technology. Before proposing replacement, demonstrate equivalence against the required capabilities. Before deleting anything, demonstrate that the required distinctions survive.
 
-I have not executed a repository-wide audit in this response. Consequently, I cannot identify confirmed redundant subsystems or quantify wasted expenditure. 
+I have not executed a repository-wide audit in this response. Consequently, I cannot identify confirmed redundant subsystems or quantify wasted expenditure.
 
 The result of this adversarial review is a correction to the decision process, not a fabricated inventory of defects.
 
@@ -230,7 +227,7 @@ I will treat your position as a hypothesis to attack, rather than a conclusion t
 ## 1. Ten adversarial perspectives
 
 | Perspective | Attack on your position | What survives |
-|---|---|---|
+| --- | --- | --- |
 | Ontology | Saying there is no container is itself a claim about reality beyond what has been presented. How could you establish it? | Do not presuppose a container. This is weaker and more defensible than asserting none exists. |
 | Logic | A fact ordinarily means something that is true. Truth already presupposes a distinction between what holds and what does not. | Presentation may be more primitive than fact. |
 | Type theory | Even a token represented in Lean has a type. | Distinguish the representation of a presentation from the presentation itself. |
@@ -275,7 +272,7 @@ Suppose we write:
 What have we actually introduced?
 
 | Interpretation | Additional structure |
-|---|---|
+| --- | --- |
 | A presentation | No further interpretation specified |
 | One presentation | Individuation and cardinality |
 | Two characters | Syntax and decomposition |
@@ -333,7 +330,7 @@ Both are useful mathematical reconstructions.
 The spaceship example is important precisely because we can remove the names without necessarily losing the empirical problem.
 
 | Named structure | What might actually be presented |
-|---|---|
+| --- | --- |
 | Spaceship | Records associated with a process |
 | Clock | Exhibited changes and comparisons |
 | Person | A collection of processes and records |
@@ -468,7 +465,7 @@ That is a methodological principle. Whether it can become a sufficient physical 
 ## 10. Research nuggets to retain
 
 | ID | Destination | Content |
-|---|---|---|
+| --- | --- | --- |
 | RN-049 | One | No supplied container is weaker than an assertion of container nonexistence. |
 | RN-050 | One | Bare presentation does not establish cardinality, interpretation or truth conditions. |
 | RN-051 | One | `Unit` and `Empty` are mathematical representations, not presence and nothingness themselves. |
@@ -493,7 +490,7 @@ That distinction changes the entire program.
 ## 1. Ten directions of attack
 
 | Perspective | Assumption to challenge | What remains |
-|---|---|---|
+| --- | --- | --- |
 | Cosmological | Reality must originate from something. | Presence without an origin story. |
 | Temporal | Transformation requires an independently existing time. | Exhibited differences and their ordering, where warranted. |
 | Spatial | Things must exist somewhere. | Presentations without an assumed ambient space. |
@@ -570,7 +567,7 @@ But even replacing those objects with probability distributions, wavefunctions o
 Consider what solidity actually means operationally:
 
 | Presentation | Conventional description |
-|---|---|
+| --- | --- |
 | Resistance to penetration | Material rigidity |
 | Resistance to compression | Elastic response |
 | Retention of shape | Structural stability |
@@ -622,7 +619,7 @@ That reverses the direction of investigation.
 I would reconsider the interpretation of your foundational hierarchy:
 
 | Previous interpretation | Alternative interpretation |
-|---|---|
+| --- | --- |
 | PreGenesis precedes Genesis | One description presupposes fewer terms than another |
 | A mark generates difference | A mark alone does not establish a witnessed distinction |
 | Difference generates relations | Relations can retain exhibited distinctions |
@@ -676,7 +673,7 @@ Even the word *presented* is our linguistic handle, not necessarily an assertion
 ## 9. Research nuggets
 
 | ID | Destination | Statement |
-|---|---|---|
+| --- | --- | --- |
 | RN-057 | One | Foundational dependence does not imply temporal precedence. |
 | RN-058 | One | Absence of a sharp classification boundary does not establish continuity. |
 | RN-059 | One | Witnessed distinguishability does not establish discreteness. |
