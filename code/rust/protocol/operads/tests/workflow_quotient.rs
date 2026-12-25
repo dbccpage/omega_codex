@@ -299,3 +299,42 @@ fn test_adversarial_deep_pipeline_performance() {
     let err = OperationalWorkflowQuotient::validate_and_reduce_stages(&deep_mismatch).unwrap_err();
     assert_eq!(err.code, "PORT_MISMATCH");
 }
+
+#[test]
+fn test_verify_chain_covers_all_windows_and_refuses_late_mismatch() {
+    let s0 = WorkflowStageSpec::new("s0", "op0", "Code", "Receipt", "c0", false, 1).unwrap();
+    let s1 = WorkflowStageSpec::new("s1", "op1", "Receipt", "Audit", "c1", false, 1).unwrap();
+    let s2 = WorkflowStageSpec::new("s2", "op2", "Audit", "State", "c2", false, 1).unwrap();
+    let s3 = WorkflowStageSpec::new("s3", "op3", "State", "Paper", "c3", false, 1).unwrap();
+    let s4 = WorkflowStageSpec::new("s4", "op4", "Paper", "Proof", "c4", false, 1).unwrap();
+
+    let wf4 = CandidateWorkflowSpec {
+        workflow_id: "wf4".into(),
+        stages: vec![s0.clone(), s1.clone(), s2.clone(), s3.clone()],
+        cost_tokens: 4,
+        is_baseline: true,
+    };
+    let rep4 = &OperationalWorkflowQuotient::quotient(&[wf4]).unwrap().representatives[0];
+    assert_eq!(rep4.composition_witnesses.len(), 2);
+    assert_eq!(
+        rep4.composition_witness.as_ref(),
+        Some(&rep4.composition_witnesses[0])
+    );
+    assert_eq!(
+        rep4.composition_witnesses[1].left_composite,
+        Some("(Receipt) -> Paper".into())
+    );
+
+    let wf5 = CandidateWorkflowSpec {
+        workflow_id: "wf5".into(),
+        stages: vec![s0.clone(), s1.clone(), s2.clone(), s3.clone(), s4],
+        cost_tokens: 5,
+        is_baseline: true,
+    };
+    let rep5 = &OperationalWorkflowQuotient::quotient(&[wf5]).unwrap().representatives[0];
+    assert_eq!(rep5.composition_witnesses.len(), 3);
+
+    let bad_s3 = WorkflowStageSpec::new("bad3", "op3", "Wrong", "Paper", "c3", false, 1).unwrap();
+    let err = TreeCompositionWitness::verify_chain(&[s0, s1, s2, bad_s3]).unwrap_err();
+    assert_eq!(err.code, "ASSOCIATIVITY_REFUSED");
+}
