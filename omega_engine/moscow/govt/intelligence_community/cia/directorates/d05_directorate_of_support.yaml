@@ -1,0 +1,17 @@
+schema_version: omega.worldbuilding.fictional_apparatus.v1
+kind: real_agency_directorate
+parent_organization: Central Intelligence Agency (CIA)
+provenance:
+  real_world_component: true
+  facts_basis: public record (official agency publications and official histories)
+  authority_effect: None
+  status: standby
+  fictional_layer: in_world_role only; the real_world_scope field is public fact
+directorate:
+  directorate_number: 5
+  slug: d05_directorate_of_support
+  name_en: Directorate of Support
+  real_world_scope: >-
+    The Agency's logistics and infrastructure arm: security, facilities, finance, personnel, medical and communications support that keeps the other directorates operating worldwide.
+  in_world_role: >-
+    FICTIONAL (in-world, standby/unhooked): bookkeeping mirror; tracks declared support costs of narrative operations so no organ spends unrecorded effort. Documentation only; no runtime wiring.

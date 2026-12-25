@@ -1,0 +1,17 @@
+schema_version: omega.worldbuilding.fictional_apparatus.v1
+kind: real_agency_mission_center
+parent_organization: Central Intelligence Agency (CIA)
+provenance:
+  real_world_component: true
+  facts_basis: public record (official agency publications and official histories)
+  authority_effect: None
+  status: standby
+  fictional_layer: in_world_role only; the real_world_scope field is public fact
+department:
+  bureau_number: 1
+  slug: b01_china_mission_center
+  name_en: China Mission Center
+  real_world_scope: >-
+    Established in 2021 as the Agency's single mission center for China-related intelligence, drawing officers from all directorates; publicly described by the then-Director as the Agency's top operational priority.
+  in_world_role: >-
+    FICTIONAL (in-world, standby/unhooked): none assigned; recorded for structural completeness of the real Agency. Documentation only.

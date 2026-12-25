@@ -1,0 +1,17 @@
+schema_version: omega.worldbuilding.fictional_apparatus.v1
+kind: real_agency_directorate
+parent_organization: Central Intelligence Agency (CIA)
+provenance:
+  real_world_component: true
+  facts_basis: public record (official agency publications and official histories)
+  authority_effect: None
+  status: standby
+  fictional_layer: in_world_role only; the real_world_scope field is public fact
+directorate:
+  directorate_number: 4
+  slug: d04_directorate_of_digital_innovation
+  name_en: Directorate of Digital Innovation
+  real_world_scope: >-
+    Created in 2015, the Agency's newest directorate: digital and cyber capabilities, open-source exploitation at scale, and modernization of the Agency's digital tradecraft and data infrastructure.
+  in_world_role: >-
+    FICTIONAL (in-world, standby/unhooked): the mirror desk for digital-source claims; flags unsourced digital provenance in incoming material. Documentation only; no runtime wiring.

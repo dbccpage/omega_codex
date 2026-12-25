@@ -1,4 +1,4 @@
-version: "2.0.0"
+version: "2.1.0"
 title: "Omega Engine Intelligence Community Canon"
 description: >-
   Authoritative registry and domain type definition for the Omega Engine
@@ -549,6 +549,48 @@ intelligence_community:
       National Archives and Records Administration: Permanent cold storage,
       sealed harvest vaults, immutable historical records, and archived corpora.
 
+foreign_affiliates:
+  # Foreign services recorded in the estate tree but NOT keys of the
+  # `intelligence_community` member mapping above. Fence: the
+  # omega_engine_government domain validator pins that mapping to exactly
+  # the 23 canonical US member codes (plus the synthesized `dod`
+  # clearinghouse) and forbids extra record fields, and this registration
+  # changes no code. A foreign service therefore registers here, with a
+  # full typed record in the member schema's shape, until a government-code
+  # change adds its AgencyCode and promotes it into the mapping.
+  registration_fence: >-
+    Entries under foreign_affiliates are documentation-and-registry only:
+    dormant, unhooked, AuthorityEffect None. No consumer in
+    omega_engine_government reads this section (load_canon reads only the
+    intelligence_community mapping), and no artifact class listed here is
+    routed. Promotion requires Jeremy's government-code change.
+  estate_links:
+    cia: "omega_engine/moscow/govt/intelligence_community/cia/"
+    circus: "omega_engine/moscow/govt/intelligence_community/circus/"
+  circus:
+    name: "Secret Intelligence Service (MI6) — the Circus"
+    abbr: "SIS"
+    designation: affiliate
+    tier: 2
+    mandate: >-
+      Foreign affiliate of record. The real British foreign intelligence
+      service, recorded from public sources as the community's factual
+      baseline for allied-service structure and counter-intelligence
+      history; in-world it is the Circus, Moscow's liaison mirror.
+    capabilities:
+      - foreign service liaison record
+      - allied service structure baseline
+      - counter-intelligence history review
+      - literary tradecraft modeling (labelled fiction)
+    produces: [foreign_liaison_brief, allied_service_assessment]
+    consumes: [clearing_brief, research_dossier]
+    clearance: restricted
+    status: standby
+    brief: >-
+      Secret Intelligence Service (MI6): UK foreign intelligence service,
+      founded 1909, headed by "C"; recorded as a foreign affiliate at
+      standby, dormant and unhooked.
+
 changelog:
   - version: "1.0.0"
     note: "Initial eleven-member registry; members were plain description strings."
@@ -567,3 +609,15 @@ changelog:
       Consumers reading `intelligence_community.<id>` as a string must switch
       to `intelligence_community.<id>.brief`, or to `.mandate` for the fuller
       statement. No member ids were removed or renamed.
+  - version: "2.1.0"
+    note: >-
+      Added the top-level `foreign_affiliates` section (additive; the
+      `intelligence_community` member mapping is unchanged, so existing
+      consumers are unaffected). Registered `circus` (SIS / MI6) as a
+      foreign affiliate at standby with a full typed record, and recorded
+      estate links for the new real-world agency estates under
+      omega_engine/moscow/govt/intelligence_community/ (`cia/` for the
+      existing `cia` member, `circus/` for the affiliate). Foreign
+      affiliates are fenced out of the member mapping because the
+      omega_engine_government validator pins that mapping to the 23
+      canonical US codes and no code was changed in this pass.

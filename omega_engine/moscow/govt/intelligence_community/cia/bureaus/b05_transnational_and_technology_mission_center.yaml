@@ -1,0 +1,17 @@
+schema_version: omega.worldbuilding.fictional_apparatus.v1
+kind: real_agency_mission_center
+parent_organization: Central Intelligence Agency (CIA)
+provenance:
+  real_world_component: true
+  facts_basis: public record (official agency publications and official histories)
+  authority_effect: None
+  status: standby
+  fictional_layer: in_world_role only; the real_world_scope field is public fact
+department:
+  bureau_number: 5
+  slug: b05_transnational_and_technology_mission_center
+  name_en: Transnational and Technology Mission Center
+  real_world_scope: >-
+    Established in the 2021 reorganization for transnational issues and emerging technology, including global health, climate-related intelligence questions, and technology competition; transnational organized crime and narcotics work (formerly the Crime and Narcotics Center) is handled within the Agency's transnational mission structure.
+  in_world_role: >-
+    FICTIONAL (in-world, standby/unhooked): none assigned; recorded for structural completeness of the real Agency. Documentation only.

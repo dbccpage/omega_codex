@@ -1,0 +1,18 @@
+schema_version: omega.worldbuilding.fictional_apparatus.v1
+kind: real_agency_directorate
+parent_organization: Secret Intelligence Service (SIS / MI6) — "the Circus" (in-world designation)
+provenance:
+  real_world_component: true
+  facts_basis: public record (official histories, the Intelligence Services Act 1994 framework, and published scholarship)
+  authority_effect: None
+  status: standby
+  fictional_layer: in_world_role only; where the real Service does not publish its internal structure, the file says so instead of inventing detail
+directorate:
+  directorate_number: 3
+  slug: d03_requirements_and_liaison
+  name_en: Requirements and Liaison (JIC machinery)
+  historical_public_record: false
+  real_world_scope: >-
+    Publicly documented function: Requirements sections circulate the intelligence requirements of Whitehall customer departments to the production side, and SIS works inside the Joint Intelligence Committee (JIC) assessment machinery alongside the Security Service (MI5), GCHQ, and Defence Intelligence. Liaison with allied foreign services is a long-standing, publicly acknowledged SIS function.
+  in_world_role: >-
+    FICTIONAL (in-world, standby/unhooked): the Circus's declared interface to the rest of Moscow's community is this file and the canon's foreign_affiliates entry — a paper interface only, with no consumer wired. Documentation only.
