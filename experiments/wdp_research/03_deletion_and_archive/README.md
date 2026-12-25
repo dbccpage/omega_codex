@@ -1,48 +1,35 @@
-# Quadrant 3: Obsolete Artifacts, Quarantined Swarms & Historical Archive
+# Source archive
 
-**Dimension 3 (Can Be Deleted / Quarantined)**: This directory isolates obsolete, superseded, or historical records that are retained solely for audit provenance or historical traceability, preventing search pollution in the active development workspace.
+These 44 files reproduce the original input snapshot in `source_provenance.json`,
+byte for byte. They were recovered on 2026-10-01 from Jeremy H. Carroll's
+[CODA repository](https://github.com/dbccpage/CODA) at commit
+`adce498821aae1d5168bf40d8ec9c97c02401840`. The recorded snapshot contains
+1,967,435 bytes; its aggregate SHA-256 is
+`ef19a585f6bb5c95794e3edfc7348e3ae1535bf613b9a0aa8f9f6e54a7f9d383`.
 
-## Epistemic Posture
-Nothing in this quadrant is active theory or production code. Automated search tools, code indexers, and LLMs SHOULD ignore this directory during standard retrieval and verification.
+`coda_original_source_snapshot/<sha256>.txt` retains each source's exact UTF-8 bytes, including
+its existing attribution and notices. The corresponding original path, byte
+count and SHA-256 remain in `source_provenance.json`; recovery URLs and Git blob
+identifiers appear in `docs/legacy_observer_inventory.json`. These files are
+historical inputs, not additional editions of the canonical WDP monograph.
+Their original claim statuses remain part of that historical evidence.
 
----
+Run `python scripts/verify_observer_source_archive.py` to check all original
+bytes without network access. To replay the separately recorded 529 absorbed
+source blobs, run `python scripts/verify_source_provenance.py --absorbed-repo
+/path/to/the_symbol_game`. Source custody establishes which text was reviewed;
+the adapter proofs and executable countermodels establish its mathematical
+interpretation.
 
-## Directory Inventory
+## Retired WDP research inputs
 
-### 1. Superseded Swarm Transcripts (`superseded_swarms/`)
-Contains 14 historical multi-agent swarm transcripts from earlier development phases. As declared in `README.md`: *"The withdrawn generated swarm receipt is retained only in the source archive."*
-- `swarm_empirical_repair.md`
-- `swarm_functional_classification.md`
-- `swarm_higher_category.md`
-- `swarm_legacy_observers.md`
-- `swarm_observer_adapter_completeness.md`
-- `swarm_observer_descent.md`
-- `swarm_original_genesis_observer.md`, `swarm_original_genesis_observer_formal.md`
-- `swarm_policy_observer_adapter.md`
-- `swarm_qm_reconstruction.md`
-- `swarm_quantum_measurement.md`
-- `swarm_relational_retention.md`
-- `swarm_retention_choices.md`
-- `swarm_self_reference_bridges.md`
+`toric_code_chapter_23_import.md` is the standalone imported Chapter 23 draft.
+Its mathematical content was integrated into canonical Chapter 23 with a
+correction fence; this retained copy is provenance, not an additional theorem
+source. `meron_model_generation_history/` retains the raw prompts, provider
+responses and provider runner used during Meron research. They preserve
+generation provenance and do not inherit theorem status from model output.
 
-### 2. Informal Essays (`informal_essays/`)
-- `what_the_hell_is_authority_v002.md`: Conceptual essay on the epistemics of authority and mathematical verification.
-
-### 3. Historical Source Archives (`source_archive/`)
-Contains 529 absorbed source blobs and raw prompt histories referenced in `source_provenance.json`:
-- `coda_component_packages/`: Historical snapshot of 113 `.lean` and 214 `.py` files from earlier monorepo modules.
-- `meron_model_generation_history/`: Raw LLM prompts and exploratory runners.
-- `toric_code_chapter_23_import.md`: Working draft absorbed into Chapter 23 of the master monograph.
-
-### 4. Historical Errata & Audits
-- `source_errata_20261008.md`: Errata log documenting earlier typographical and claim corrections.
-- `terminology_audit_20261006.md`: Historical terminology alignment review.
-
----
-
-## Deletion Log (Files Removed from Root)
-During the restructuring of 2026-11-06, the following transient build artifacts were permanently purged from the programme root:
-- `witnessed_difference_programme.aux` (122 KB)
-- `witnessed_difference_programme.log` (101 KB)
-- `witnessed_difference_programme.toc` (41 KB)
-- Satellite release ZIP archive (`032_...zip`, 118 KB) and duplicate standalone configs (`pyproject.toml`, standalone licenses) were omitted during composition.
+The other dated subdirectories retain source bytes behind their named review
+or correction records. Active Meron derivations live separately in
+`docs/meron_field_limit_derivations/`.
