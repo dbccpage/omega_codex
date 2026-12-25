@@ -1,0 +1,131 @@
+HISTORICAL — generated research merge, retained verbatim. Paths named inside (including the former src/aleph/ir) are as-was at generation time. The Rust crate moved to src/alephir on 2026-12-25; see ../CLEANUP_LEDGER_2026-12-25.md.
+
+﻿
+ALL FAILED
+  recursive/flint-v1.1:free: empty content (finish=length, usage={'prompt_tokens': 3793, 'completion_tokens': 6000, 'total_tokens': 9793, 'cost': 0, 'is_byok': False, 'prompt_tokens_details': {'cached_tokens': 0, 'cache_write_tokens': 0, 'audio_tokens': 0, 'video_tokens': 0}, 'cost_details': {'upstrea
+
+
+OK meta/muse-ember-1.1:free finish=stop chars=30454 usage={"prompt_tokens": 3879, "completion_tokens": 7980, "total_tokens": 11859, "cost": 0, "is_byok": false, "prompt_tokens_details": {"cached_tokens": 0, "cache_write_tokens": 0, "audio_tokens": 0, "video_tokens": 0}, "cost_details": {"upstream_inference_cost": 0, "upstream_inference_prompt_cost": 0, "up
+
+
+
+OK nvidia/nemotron-3-ultra-550b-a55b:free finish=stop chars=17356 usage={"prompt_tokens": 4135, "completion_tokens": 4848, "total_tokens": 8983, "cost": 0, "is_byok": false, "prompt_tokens_details": {"cached_tokens": 0, "cache_write_tokens": 0, "audio_tokens": 0, "video_tokens": 0}, "cost_details": {"upstream_inference_cost": 0, "upstream_inference_prompt_cost": 0, "ups
+
+
+
+OK recursive/flint-v1.1:free finish=stop chars=13805 usage={"prompt_tokens": 3793, "completion_tokens": 15075, "total_tokens": 18868, "cost": 0, "is_byok": false, "prompt_tokens_details": {"cached_tokens": 0, "cache_write_tokens": 0, "audio_tokens": 0, "video_tokens": 0}, "cost_details": {"upstream_inference_cost": 0, "upstream_inference_prompt_cost": 0, "u
+
+
+
+
+ALL FAILED
+  meta/muse-ember-1.1:free: empty content (finish=length, usage={'prompt_tokens': 3879, 'completion_tokens': 6169, 'total_tokens': 10048, 'cost': 0, 'is_byok': False, 'prompt_tokens_details': {'cached_tokens': 0, 'cache_write_tokens': 0, 'audio_tokens': 0, 'video_tokens': 0}, 'cost_details': {'upstrea
+
+
+OK meta/muse-ember-1.1:free finish=stop chars=19826 usage={"prompt_tokens": 3887, "completion_tokens": 5871, "total_tokens": 9758, "cost": 0, "is_byok": false, "prompt_tokens_details": {"cached_tokens": 0, "cache_write_tokens": 0, "audio_tokens": 0, "video_tokens": 0}, "cost_details": {"upstream_inference_cost": 0, "upstream_inference_prompt_cost": 0, "ups
+
+
+
+OK nvidia/nemotron-3.5-super-vl:free finish=stop chars=15014 usage={"prompt_tokens": 4158, "completion_tokens": 13783, "total_tokens": 17941, "cost": 0, "is_byok": false, "prompt_tokens_details": {"cached_tokens": 0, "cache_write_tokens": 0, "audio_tokens": 0, "video_tokens": 0}, "cost_details": {"upstream_inference_cost": 0, "upstream_inference_prompt_cost": 0, "u
+
+
+
+OK nvidia/nemotron-3-ultra-550b-a55b:free finish=stop chars=13826 usage={"prompt_tokens": 4158, "completion_tokens": 4529, "total_tokens": 8687, "cost": 0, "is_byok": false, "prompt_tokens_details": {"cached_tokens": 0, "cache_write_tokens": 0, "audio_tokens": 0, "video_tokens": 0}, "cost_details": {"upstream_inference_cost": 0, "upstream_inference_prompt_cost": 0, "ups
+
+
+
+OK nvidia/nemotron-3.5-super-vl:free finish=length chars=11648 usage={"prompt_tokens": 4158, "completion_tokens": 12000, "total_tokens": 16158, "cost": 0, "is_byok": false, "prompt_tokens_details": {"cached_tokens": 0, "cache_write_tokens": 0, "audio_tokens": 0, "video_tokens": 0}, "cost_details": {"upstream_inference_cost": 0, "upstream_inference_prompt_cost": 0, "u
+
+
+
+OK meta/muse-ember-1.1:free finish=stop chars=18170 usage={"prompt_tokens": 3847, "completion_tokens": 5051, "total_tokens": 8898, "cost": 0, "is_byok": false, "prompt_tokens_details": {"cached_tokens": 0, "cache_write_tokens": 0, "audio_tokens": 0, "video_tokens": 0}, "cost_details": {"upstream_inference_cost": 0, "upstream_inference_prompt_cost": 0, "ups
+
+
+
+OK nvidia/nemotron-3.5-super-vl:free finish=stop chars=13916 usage={"prompt_tokens": 4105, "completion_tokens": 9862, "total_tokens": 13967, "cost": 0, "is_byok": false, "prompt_tokens_details": {"cached_tokens": 0, "cache_write_tokens": 0, "audio_tokens": 0, "video_tokens": 0}, "cost_details": {"upstream_inference_cost": 0, "upstream_inference_prompt_cost": 0, "up
+
+
+
+OK nvidia/nemotron-3-ultra-550b-a55b:free finish=stop chars=16325 usage={"prompt_tokens": 4105, "completion_tokens": 4471, "total_tokens": 8576, "cost": 0, "is_byok": false, "prompt_tokens_details": {"cached_tokens": 0, "cache_write_tokens": 0, "audio_tokens": 0, "video_tokens": 0}, "cost_details": {"upstream_inference_cost": 0, "upstream_inference_prompt_cost": 0, "ups
+
+
+
+OK meta/muse-ember-1.1:free finish=stop chars=23494 usage={"prompt_tokens": 3895, "completion_tokens": 6530, "total_tokens": 10425, "cost": 0, "is_byok": false, "prompt_tokens_details": {"cached_tokens": 3060, "cache_write_tokens": 0, "audio_tokens": 0, "video_tokens": 0}, "cost_details": {"upstream_inference_cost": 0, "upstream_inference_prompt_cost": 0, 
+
+
+
+OK nvidia/nemotron-3.5-super-vl:free finish=stop chars=14506 usage={"prompt_tokens": 4156, "completion_tokens": 9843, "total_tokens": 13999, "cost": 0, "is_byok": false, "prompt_tokens_details": {"cached_tokens": 0, "cache_write_tokens": 0, "audio_tokens": 0, "video_tokens": 0}, "cost_details": {"upstream_inference_cost": 0, "upstream_inference_prompt_cost": 0, "up
+
+
+
+OK nvidia/nemotron-3-ultra-550b-a55b:free finish=stop chars=16906 usage={"prompt_tokens": 4156, "completion_tokens": 4853, "total_tokens": 9009, "cost": 0, "is_byok": false, "prompt_tokens_details": {"cached_tokens": 0, "cache_write_tokens": 0, "audio_tokens": 0, "video_tokens": 0}, "cost_details": {"upstream_inference_cost": 0, "upstream_inference_prompt_cost": 0, "ups
+
+
+
+OK meta/muse-ember-1.1:free finish=stop chars=20970 usage={"prompt_tokens": 3932, "completion_tokens": 6092, "total_tokens": 10024, "cost": 0, "is_byok": false, "prompt_tokens_details": {"cached_tokens": 3060, "cache_write_tokens": 0, "audio_tokens": 0, "video_tokens": 0}, "cost_details": {"upstream_inference_cost": 0, "upstream_inference_prompt_cost": 0, 
+
+
+
+OK nvidia/nemotron-3.5-super-vl:free finish=stop chars=15109 usage={"prompt_tokens": 4219, "completion_tokens": 8514, "total_tokens": 12733, "cost": 0, "is_byok": false, "prompt_tokens_details": {"cached_tokens": 0, "cache_write_tokens": 0, "audio_tokens": 0, "video_tokens": 0}, "cost_details": {"upstream_inference_cost": 0, "upstream_inference_prompt_cost": 0, "up
+
+
+
+OK nvidia/nemotron-3-ultra-550b-a55b:free finish=stop chars=14492 usage={"prompt_tokens": 4219, "completion_tokens": 4304, "total_tokens": 8523, "cost": 0, "is_byok": false, "prompt_tokens_details": {"cached_tokens": 0, "cache_write_tokens": 0, "audio_tokens": 0, "video_tokens": 0}, "cost_details": {"upstream_inference_cost": 0, "upstream_inference_prompt_cost": 0, "ups
+
+
+
+OK recursive/flint-v1.1:free finish=stop chars=17602 usage={"prompt_tokens": 3849, "completion_tokens": 21756, "total_tokens": 25605, "cost": 0, "is_byok": false, "prompt_tokens_details": {"cached_tokens": 0, "cache_write_tokens": 0, "audio_tokens": 0, "video_tokens": 0}, "cost_details": {"upstream_inference_cost": 0, "upstream_inference_prompt_cost": 0, "u
+
+
+
+
+ALL FAILED
+  recursive/flint-v1.1:free: empty content (finish=length, usage={'prompt_tokens': 3849, 'completion_tokens': 16000, 'total_tokens': 19849, 'cost': 0, 'is_byok': False, 'prompt_tokens_details': {'cached_tokens': 0, 'cache_write_tokens': 0, 'audio_tokens': 0, 'video_tokens': 0}, 'cost_details': {'upstr
+
+
+
+ALL FAILED
+  The read operation timed out
+
+
+OK meta/muse-ember-1.1:free finish=stop chars=20172 usage={"prompt_tokens": 3858, "completion_tokens": 5597, "total_tokens": 9455, "cost": 0, "is_byok": false, "prompt_tokens_details": {"cached_tokens": 3060, "cache_write_tokens": 0, "audio_tokens": 0, "video_tokens": 0}, "cost_details": {"upstream_inference_cost": 0, "upstream_inference_prompt_cost": 0, "
+
+
+
+OK nvidia/nemotron-3.5-super-vl:free finish=stop chars=14437 usage={"prompt_tokens": 4118, "completion_tokens": 10273, "total_tokens": 14391, "cost": 0, "is_byok": false, "prompt_tokens_details": {"cached_tokens": 0, "cache_write_tokens": 0, "audio_tokens": 0, "video_tokens": 0}, "cost_details": {"upstream_inference_cost": 0, "upstream_inference_prompt_cost": 0, "u
+
+
+
+OK nvidia/nemotron-3-ultra-550b-a55b:free finish=stop chars=17677 usage={"prompt_tokens": 4118, "completion_tokens": 5624, "total_tokens": 9742, "cost": 0, "is_byok": false, "prompt_tokens_details": {"cached_tokens": 0, "cache_write_tokens": 0, "audio_tokens": 0, "video_tokens": 0}, "cost_details": {"upstream_inference_cost": 0, "upstream_inference_prompt_cost": 0, "ups
+
+
+
+
+ALL FAILED
+  The read operation timed out
+
+
+OK nvidia/nemotron-3.5-super-vl:free finish=stop chars=11560 usage={"prompt_tokens": 4168, "completion_tokens": 8588, "total_tokens": 12756, "cost": 0, "is_byok": false, "prompt_tokens_details": {"cached_tokens": 0, "cache_write_tokens": 0, "audio_tokens": 0, "video_tokens": 0}, "cost_details": {"upstream_inference_cost": 0, "upstream_inference_prompt_cost": 0, "up
+
+
+
+OK nvidia/nemotron-3.5-super-vl:free finish=stop chars=10899 usage={"prompt_tokens": 4095, "completion_tokens": 9290, "total_tokens": 13385, "cost": 0, "is_byok": false, "prompt_tokens_details": {"cached_tokens": 0, "cache_write_tokens": 0, "audio_tokens": 0, "video_tokens": 0}, "cost_details": {"upstream_inference_cost": 0, "upstream_inference_prompt_cost": 0, "up
+
+
+
+OK meta/muse-ember-1.1:free finish=stop chars=14815 usage={"prompt_tokens": 3901, "completion_tokens": 3880, "total_tokens": 7781, "cost": 0, "is_byok": false, "prompt_tokens_details": {"cached_tokens": 3060, "cache_write_tokens": 0, "audio_tokens": 0, "video_tokens": 0}, "cost_details": {"upstream_inference_cost": 0, "upstream_inference_prompt_cost": 0, "
+
+
+
+OK meta/muse-ember-1.1:free finish=stop chars=14839 usage={"prompt_tokens": 3946, "completion_tokens": 4068, "total_tokens": 8014, "cost": 0, "is_byok": false, "prompt_tokens_details": {"cached_tokens": 3060, "cache_write_tokens": 0, "audio_tokens": 0, "video_tokens": 0}, "cost_details": {"upstream_inference_cost": 0, "upstream_inference_prompt_cost": 0, "
+
+
+
+OK nvidia/nemotron-3-ultra-550b-a55b:free finish=stop chars=10653 usage={"prompt_tokens": 4143, "completion_tokens": 3224, "total_tokens": 7367, "cost": 0, "is_byok": false, "prompt_tokens_details": {"cached_tokens": 0, "cache_write_tokens": 0, "audio_tokens": 0, "video_tokens": 0}, "cost_details": {"upstream_inference_cost": 0, "upstream_inference_prompt_cost": 0, "ups
+
+
+
+OK nvidia/nemotron-3-ultra-550b-a55b:free finish=stop chars=12717 usage={"prompt_tokens": 4108, "completion_tokens": 3855, "total_tokens": 7963, "cost": 0, "is_byok": false, "prompt_tokens_details": {"cached_tokens": 0, "cache_write_tokens": 0, "audio_tokens": 0, "video_tokens": 0}, "cost_details": {"upstream_inference_cost": 0, "upstream_inference_prompt_cost": 0, "ups
+
+
+
