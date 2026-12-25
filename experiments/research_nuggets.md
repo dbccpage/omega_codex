@@ -8,18 +8,6 @@ Destination assignments are provisional. Check existing implementations before i
 
 | ID | Destination | Mathematical content / principle | Status |
 |---|---|---|---|
-| RN-011 | Woland | An obstruction certificate need not be a repair certificate. Detecting inadequacy does not establish how to repair it. | Proved |
-| RN-012 | Woland / Immune System | Internal reducedness does not establish external adequacy. A representation can be internally irreducible while omitting necessary distinctions. | Proved |
-| RN-013 | Woland | Separate Forget, Refine and Lift. Refining an equivalence relation on an available carrier is not reconstructing destroyed information. | Operational requirement |
-| RN-014 | Woland / Immune System | Every result should expose its verified content, dependencies, unresolved obligations, provenance and localized failures. | Proposed implementation |
-| RN-015 | Woland / Immune System | Never conceal an unresolved obligation behind a successful computation. | Acceptance criterion |
-| RN-016 | Operads / Aleph | Composition must preserve shared witness bindings. Ordinary endpoint relational composition can erase equality between repeated occurrences of a variable. | Proved |
-| RN-017 | Operads / LGGR | \(W(A\star B)=W(A)\bowtie W(B)\). Support-indexed witness relations compose through natural join. | Established mathematics |
-| RN-018 | LGGR | Global incompatibility does not require positive cycle rank. A four-vertex tree supplies a counterexample to closed-walk sufficiency. | Verified witness |
-| RN-019 | LGGR / Aleph IR | Required witness memory can grow without bound across comparison networks. Investigate correspondence with CSP consistency hierarchies. | Qualified theorem; novelty unresolved |
-| RN-020 | Symbol Game | Every prompt-response template should identify its actual operation, input, output, preserved distinctions, erased distinctions and verification demand. | Proposed audit |
-| RN-021 | Prompt Civilization / PFP | Validity and novelty are independent evaluation dimensions. A verified result can be entirely established mathematics. | Evaluation requirement |
-| RN-022 | Prompt Civilization / PFP | Distinguish imported, represented, independently reconstructed and independently verified mathematics. | Proposed evaluation ledger |
 | RN-023 | Atlas / DAG | A theorem-dependency graph is not necessarily an adequate representation of the research that produced it. Failed arguments, counterexamples and scope restrictions may be essential future receipts. | Operational observation |
 | RN-024 | Atlas / DAG | A paper should be dissolvable into the DAG only relative to explicit reconstruction demands. Preserve the original until those demands are verified. | Proposed preservation rule |
 | RN-025 | Two Ships / TFQM | Proper-time records and restricted spin-transport records induce incomparable equivalence relations on physical histories. Neither determines the other. | Verified abstract witness; established physics |

@@ -54,3 +54,129 @@ These modules are imported by the Aleph aggregate. Their theorems are not `W-RUN
 - It does not assign a version after v013.
 
 The near miss is the string `FULL ` beside the string `FULL`, with stop `l4` in both cases. The first is refused. The second is admitted. That comparison is equality of strings. It is not a theorem about the files inside an archive.
+
+---
+
+## 5. RN-011..RN-022 integration (2026-12-25)
+
+Twelve research nuggets (RN-011..RN-022) were integrated in this
+pass. Their evidence lives in the Rust crate `src/omega_engine_v0`
+(finite constructions checked exhaustively by unit tests) and in
+`src/omega_engine_v0_runtime` (template audit). No Lean was added;
+the Lean owner named at the head of this paper is unchanged. Each
+row of the claim ledger names the backing test. Statuses below are
+the earned classes, not the nuggets' original labels.
+
+- **RN-011 — obstruction is not repair (finite form, CHECKED).**
+  On the carrier Bool x Bool with a constant report and the
+  second-bit demand, the pair (0, 1) is an obstruction certificate.
+  The minimal repairs separating that pair are exactly four
+  2-class partitions; two of them are incomparable and disagree on
+  the uncertified pair (0, 2). Detection is sound — every minimal
+  repair separates the certified pair — and does not determine a
+  repair. No estate owner stating this separation was located
+  (search scope: `DdcOp`, `repair_vs_erasure`, obstruction/repair
+  certificate phrases, 2026-12-25); this finite witness is the
+  proof of record for the finite form. It does not establish the
+  separation for arbitrary carriers or repair notions.
+- **RN-012 — reduced is not adequate (finite form, CHECKED).**
+  The first-bit representation of Bool x Bool is internally
+  reduced: its only strictly coarser partition is the constant
+  one, which fails the internal (first-bit) demand. It is
+  externally inadequate for the second-bit demand. Internal
+  reducedness is a property relative to an internal demand only.
+- **RN-013 — Forget, Refine, Lift are separate operations
+  (IMPLEMENTED).** `domain::witness` provides three operations
+  with different signatures: `forget` merges classes on a fixed
+  carrier, `refine_by_retained` splits classes by a key that is a
+  function of the retained class only, and `lift` grows the
+  carrier. The control enumerates every refinement key on the
+  retained carrier of the Bool x Bool instance: no refinement
+  re-separates a pair a forget merged. Refining an equivalence on
+  an available carrier is not reconstructing destroyed
+  information, in exactly this finite sense.
+- **RN-014 — result exposure (IMPLEMENTED).**
+  `VerificationResult` already carried verified content (claim,
+  verdict, status) and provenance (a private provenance marker
+  plus checker identity). It carried no dependencies field, no
+  unresolved-obligations field, and its failures were a single
+  detail string. `ResultExposure` (in `domain::verification`)
+  closes that gap: an exposure is built from a result plus
+  explicit dependency and unresolved-obligation lists, derives
+  provenance from the result's own marker, always carries the
+  result's own failure as a localized failure, and renders all
+  five sections even when a list is empty (`(none recorded)`).
+- **RN-015 — no concealed obligations (IMPLEMENTED).** The
+  terminal gate (`domain::gate`) takes an `open_obligation`
+  input. Precedence is: effective obstruction, then unresolved
+  obligation, then budget exhaustion, then stall, then verdict.
+  A host PASS with an open obligation terminates
+  `ObligationOpen` with disposition Reject; the decision table
+  is exhaustive over the 64-combination input domain. The
+  Python gate copies named in the gate module header do not
+  have this input; reconciliation there is owed when the shell
+  thins, as with the rest of that gate.
+- **RN-016 — composition must keep shared bindings (CHECKED).**
+  On relations R(x, y) = {(0,0), (0,1)} and S(y, z) = {(0,0),
+  (1,0)}, the natural join has two bindings over the shared
+  variable y; endpoint composition collapses both to the single
+  pair (0, 0). A third relation U(z, y) = {(0,1)} forces y = 1 in
+  the full join, while the composed record alone is still
+  consistent with the y = 0 binding. Endpoint composition erased
+  exactly the binding the repeated occurrence needed.
+- **RN-017 — W composes by natural join (DEFINITION, with
+  finite-checked laws).** In `domain::witness`, `W` of a
+  composite is *defined* as the natural join of the component
+  witness relations over their shared support variables. As a
+  definition it is not a theorem and is not recorded as
+  established mathematics. What is checked: the natural join is
+  commutative on all relations over a 2-element carrier with a
+  2-variable scheme (256 pairs) and associative on all triples
+  over the schemes (x,y), (y,z), (x,z) (4096 triples), and it
+  differs from endpoint composition on the RN-016 instance.
+- **RN-018 — global incompatibility on a tree (CHECKED).** The
+  four-vertex star (centre plus three leaves) with leaf supports
+  {0,1}, {1,2}, {2,0} over centre states {0,1,2} is pairwise
+  compatible, has cycle rank 0 and no simple cycle, and has no
+  global state. This refutes the claim that pairwise
+  compatibility plus the absence of cycle obstructions implies
+  global compatibility: a test that inspects only closed walks
+  or the cycle space finds nothing here. Positive controls: the
+  same checker finds the global state after changing the third
+  support to {1,2}, and finds rank 1 and one simple cycle on a
+  triangle. The witness text is preserved in
+  `experiments/research_nuggets.md` until that file's final
+  deletion pass.
+- **RN-019 — witness memory growth (QUALIFIED).** For the
+  family of k independent binary comparison variables, the
+  joint witness relation has exactly 2^k rows, checked by
+  enumeration for k = 1..=6, and a code dropping one bit has
+  2^(k-1) classes and admits no decoder for the joint
+  comparison. The general step is the counting argument (the
+  joint relation over k independent binary variables has
+  exactly 2^k rows for every k, by construction); it is
+  recorded as a qualified claim, not a kernel result. The
+  correspondence with CSP consistency hierarchies is an open
+  investigation. Novelty is unresolved and unclaimed.
+- **RN-020 — template audit (IMPLEMENTED).** Two homes, one
+  rule: `TemplateAudit` in `domain::template` refuses any
+  record missing one of the six fields (operation, input,
+  output, preserved distinctions, erased distinctions,
+  verification demand); and every runtime seat template in
+  `src/omega_engine_v0_runtime/templates/` has a complete
+  six-field section in that directory's `TEMPLATE_AUDIT.md`,
+  enforced by the runtime test `template_audit.rs`, which also
+  refuses audit sections naming templates that do not exist.
+- **RN-021 / RN-022 — evaluation ledger (IMPLEMENTED).**
+  `domain::evaluation` provides `EvaluationRecord` with
+  validity and novelty as independent fields (all four
+  quadrants representable; neither axis is derived from the
+  other) and a four-class provenance field (imported,
+  represented, independently reconstructed, independently
+  verified). The verified class is assignable only with a
+  checker-run reference; a checker-run reference on any other
+  class is refused as decoration. The first rows of the
+  ledger kept in this folder are in
+  [`evaluation_ledger.md`](evaluation_ledger.md): the twelve
+  nuggets of this section, classified by the evidence this
+  pass actually produced.
