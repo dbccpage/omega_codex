@@ -240,8 +240,7 @@ Collision note: PR #1618 (`witdiff-updates`) renames
 response supplying the same 13/19 + 6/19 `[propext]` receipt. The
 independent compile above **verifies** that supplied claim. This pass
 edits nothing inside `the_universal_algebra_of_witnessed_distinction/`.
-Owed after #1618 merges (merge order: #1618 first, then this PR):
-stale `003_univ_alg_wit_diff_response_v003.md` references in that
-folder's `README.md` (L11/15/16; `paper_unialg_witdiff.md` L192 is
-fixed by #1618 itself),
-and the §1.7 `UNCOMPILED` status line in the renamed 003 response.
+Stale `_v003` references are fully resolved by #1618 itself (head
+`af4e05a5`, including README.md and paper_unialg_witdiff.md); only
+the §1.7 `UNCOMPILED` status line in the renamed 003 response
+remains superseded by the receipt above.
