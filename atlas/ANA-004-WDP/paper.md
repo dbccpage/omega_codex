@@ -2,7 +2,7 @@
 
 # The Witnessed Difference Programme - From Finite Distinction to Witnessed Measurement
 
-### Finite obstruction, information loss, and sufficient observation
+### Downstream analytic/physical companion (foundational nucleus consolidated in `atlas/ANA-000-ONE-ALEPH/`)
 
 **Author:** Jeremy H. Carroll
 

@@ -1,7 +1,7 @@
 import Init
 import One.«1.0.Core»
 import One.«1.1.Aleph»
-import One.«1.10.TowerPolicies»
+import Aleph.«0.1.5.5.0.LiftSchedules»
 import One.«7.0.GenesisGroundAndFibers»
 
 universe u v w
@@ -572,11 +572,11 @@ theorem sn_import_does_not_derive_apart (box : ImportBox) (_h : box.status = .op
 ## Capacity owners
 
 The general capacity and policy results are in `Aleph.Capacity` and
-`Aleph.Capacity.Policies`.
+`Aleph.LiftSchedules`.
 -/
 
 open Aleph.Capacity
-open Aleph.Capacity.Policies (pow2 pow2_ge_succ)
+open Aleph.LiftSchedules (pow2 pow2_ge_succ)
 
 theorem resolves_blocks_constant_report_on_bool :
     ¬ Resolves (id : Bool → Bool) { glyphCount := 1, Expr := Unit, rep := fun _ : Bool => () } := by
