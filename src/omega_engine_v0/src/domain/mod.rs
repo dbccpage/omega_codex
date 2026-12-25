@@ -4,6 +4,7 @@
 //! AuthorityEffect is always None.
 
 pub mod antibody;
+pub mod evaluation;
 pub mod budget;
 pub mod gate;
 pub mod opposition;
@@ -16,5 +17,6 @@ pub mod status;
 pub mod template;
 pub mod trace;
 pub mod verification;
+pub mod witness;
 
 pub const AUTHORITY_EFFECT: Option<&'static str> = None;

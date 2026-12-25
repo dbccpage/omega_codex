@@ -367,6 +367,7 @@ where
         harness_verdict,
         effective_reject,
         budget_exhausted: false,
+        open_obligation: false,
         stalled: false,
     });
     let woland_disposition = match woland_text {

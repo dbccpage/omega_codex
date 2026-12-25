@@ -162,6 +162,10 @@ pub fn run_sieve(
         // unmasked, including when the harness verdict is Pass.
         budget_exhausted,
         stalled,
+        // RN-015: no obligation record reaches this call; the
+        // protected-demand residual above is carried by the verdict
+        // downgrade, so a success here never conceals it.
+        open_obligation: false,
     });
 
     // Status classification follows the evidence origin, not candidate
