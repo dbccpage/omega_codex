@@ -506,3 +506,14 @@ Historical source: `papers/gen_change_log.md` (consolidated from `ANA-003-GEN`; 
 2. **What it does not support:** Modifying any `34` `frozen_or_hash_locked` files, `education/9_*` paths, `dag/taxonomy/` (blocked upstream on `origin/main` by `OWE-18: DER-14801`), or discharging any `13` typed `.openObligation` frontier items.
 3. **Narrowest defensible claim:** Cutover replaces legacy subtrees under `atlas/papers/000_genesis/` with the `34`-file steady-state package while preserving every legacy SHA-1 at `10f3346a48` and updating active callers.
 4. **Next test needed:** Run `verify_lean4_atlas.py --also-v435`, `verify_atlas_bindings.py`, `unittest`, `verify_chunk0_custody.py --check-callers`, `education/` grammar checks, targeted `cargo test`/`build` + `check_grade_two_receiver`, and safety intersection checks before committing.
+
+## 2026-12-25 — AlephIR silo consolidation: `src/aleph/ir` → `src/alephir`
+
+Mechanical path update only: every `src/aleph/ir` string in `paper.md` and
+in the evidence columns of `paper_claim_ledger.md` (`ALEPH-C01`, `AIR-C01`,
+`AIR-C03`) now reads `src/alephir`, recording the crate rename of the same
+date. No claim text, status, or evidence class changed. A new closing
+section in `paper.md` ("AlephIR silo consolidation — architecture and
+custody status (2026-12-25)") states the current canonical homes and the
+bounded verification state. Full ledger:
+`omega_engine_one_aleph_ir/CLEANUP_LEDGER_2026-12-25.md`.
