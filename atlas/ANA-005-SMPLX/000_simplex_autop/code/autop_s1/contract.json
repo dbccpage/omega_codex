@@ -1,0 +1,22 @@
+{
+  "profile": "omega.c5.v1",
+  "receipt_schema": "omega.autop.s1.receipt.v1",
+  "carrier": "F2",
+  "vertices": [0, 1, 2, 3],
+  "edges": [[0, 1], [1, 3], [3, 2], [2, 0], [0, 3]],
+  "edge_names": ["e01", "e13", "e32", "e20", "e03"],
+  "bit_order": "first listed edge is bit 0",
+  "vertex_label_order": "vertex i is bit i; either global gauge is admissible",
+  "face_xor_masks": [19, 28],
+  "instrument_order": ["chord", "left_face", "right_face", "outer_parity"],
+  "read_xor_bits": {"chord": [4], "left_face": [0, 1, 4], "right_face": [2, 3, 4], "outer_parity": [0, 1, 2, 3]},
+  "read_semantics": "truthful deterministic non-mutating reads supplied by an observation authority",
+  "selection": "least (price, instrument_order) among offered separating instruments",
+  "repair": "minimum Hamming edit supported on the editable mask; ties by numerical edit mask",
+  "domain": "both hidden completions admit a repair",
+  "budget": "successful read price plus reserved edit count, in one supplied abstract unit",
+  "state_effect": "return a checked repair plan; do not commit edits",
+  "limits": {"source_bytes": 16384, "receipt_bytes": 32768, "source_lines": 64, "offers": 4, "integer_bits": 64},
+  "formal_sources": ["DER-342", "DER-338", "DER-339"],
+  "implementation_claim": "finite executable profile and replay checks, not a verified compiler or physical witness"
+}
