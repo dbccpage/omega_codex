@@ -1,9 +1,14 @@
-//! Stage 2: The Entryway (Hella / Helel).
+//! Stage 2: The Entryway — Hella's front room.
 //!
-//! Collects the admitted slip, computes honest `PromptGeometryV2`, parses/packs
-//! optional `symbol_wire` packets (enforcing `MAX_LAYERS = 3` and lawful `Shell`
-//! wrapping), tags prompt-side antibodies without judging the idea, and assembles
-//! the Constructor prompt.
+//! Hella receives every prompt before anyone else. This host stage is her
+//! instrument: it collects the admitted slip, computes honest
+//! `PromptGeometryV2`, parses/packs optional `symbol_wire` packets
+//! (enforcing `MAX_LAYERS = 3` and lawful `Shell` wrapping), tags
+//! prompt-side antibodies, and assembles Begemot's constructor prompt.
+//! The controller then puts the geometry and the prompt to Hella herself;
+//! her work/ignore decision — not this instrument — routes the round.
+//! She decides what the house works on; she does not judge the idea's
+//! truth (`judges_the_idea = false` in that sense only).
 //!
 //! Custody/honesty fences:
 //! - R03: the supplied `RoundState` identity must equal the admitted slip's
@@ -143,9 +148,10 @@ impl EntrywayHandoff {
     }
 }
 
-/// Stage 2 front-room handoff. Never judges the idea (`judges_the_idea = false`),
-/// but refuses state substitution and any literal antibody-definition leak
-/// into Begemot's constructor prompt.
+/// Stage 2 front-room handoff. Hella's instrument never judges the
+/// idea's truth (`judges_the_idea = false`); her routing decision is
+/// made by Hella herself in the controller. Refuses state substitution
+/// and any literal antibody-definition leak into Begemot's prompt.
 pub fn receive_slip(
     slip: AdmittedSlip,
     state: &RoundState,
@@ -205,7 +211,7 @@ pub fn receive_slip(
         }
     };
 
-    // Non-blocking prompt-side antibody tags (Hella tags, never judges).
+    // Non-blocking prompt-side antibody tags for Hella's intake reading.
     let mut prompt_antibody_tags = Vec::new();
     if geometry.prompt_class == PromptClass::Hostile {
         prompt_antibody_tags.push("hostile_prompt".to_string());

@@ -1,7 +1,7 @@
 # Abadonna -- Execution Annihilator & Evidence Preserver
 
 **Canonical Operator:** `E_annihilate` (Process Annihilator & Evidence Preserver)  
-**Presentation Persona:** Abadonna (The Angel of Death)  
+**Employee of Woland:** Abadonna (The Angel of Death)  
 **AuthorityEffect:** `None`
 
 ---
@@ -32,6 +32,6 @@ $$\boxed{E_{\text{annihilate}}: \quad \text{execution\_state} \longrightarrow \t
 
 ---
 
-## 3. Persona Presentation Overlay (Optional)
+## 3. Who This Employee Is
 
-In dramatic novella renderings, Abadonna stands motionless with dark glasses. When he removes them, Baron Meigel turns to dust, yet the wine poured into the Master's skull goblet remains permanently conserved.
+In the house and in the novella, Abadonna stands motionless with dark glasses. When he removes them, Baron Meigel turns to dust, yet the wine poured into the Master's skull goblet remains permanently conserved.

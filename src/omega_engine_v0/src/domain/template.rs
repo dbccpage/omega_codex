@@ -17,6 +17,8 @@ use crate::sha256_hex;
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq, PartialOrd, Ord)]
 pub enum SeatRole {
+    /// Hella's intake duty.
+    Intake,
     Constructor,
     Opposer,
     Adjudicator,
@@ -28,6 +30,7 @@ pub enum SeatRole {
 impl SeatRole {
     pub fn as_str(&self) -> &'static str {
         match self {
+            SeatRole::Intake => "intake",
             SeatRole::Constructor => "constructor",
             SeatRole::Opposer => "opposer",
             SeatRole::Adjudicator => "adjudicator",
@@ -64,9 +67,18 @@ pub enum TemplateRefusal {
     EmptyField(&'static str),
     ConstructorPermitsAntibodies(String),
     AntibodyForbiddenInSlot(String),
-    AntibodyLeakDetected { template_id: String, antibody_id: String },
-    MissingInput { template_id: String, input: String },
-    UnfilledPlaceholder { template_id: String, placeholder: String },
+    AntibodyLeakDetected {
+        template_id: String,
+        antibody_id: String,
+    },
+    MissingInput {
+        template_id: String,
+        input: String,
+    },
+    UnfilledPlaceholder {
+        template_id: String,
+        placeholder: String,
+    },
 }
 
 impl fmt::Display for TemplateRefusal {
@@ -266,7 +278,10 @@ mod tests {
             "Solve {{PROBLEM}}",
         )
         .unwrap_err();
-        assert!(matches!(err, TemplateRefusal::ConstructorPermitsAntibodies(_)));
+        assert!(matches!(
+            err,
+            TemplateRefusal::ConstructorPermitsAntibodies(_)
+        ));
 
         let tpl = TemplateSpec::try_new(
             "begemot",

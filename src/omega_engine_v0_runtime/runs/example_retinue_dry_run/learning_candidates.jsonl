@@ -1,0 +1,2 @@
+{"kind":"antipattern","statement":"dropping the cross term when squaring a sum","prompt_sha256":"a1d499cc81c5c5227becea5155493e3426332402a6dcdc35dd3ded1710d59e96","prompt_family":"rational_identity","source_turns":[5],"status":"candidate_only","authority_effect":null}
+{"kind":"helpful_pattern","statement":"expand both sides before comparing","prompt_sha256":"a1d499cc81c5c5227becea5155493e3426332402a6dcdc35dd3ded1710d59e96","prompt_family":"rational_identity","source_turns":[5],"status":"candidate_only","authority_effect":null}

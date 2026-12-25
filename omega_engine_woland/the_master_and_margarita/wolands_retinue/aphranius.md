@@ -1,7 +1,7 @@
 # Aphranius -- Deterministic Execution Verification Adapter
 
 **Canonical Operator:** `E_execution_verify` (Deterministic Process Verification Adapter)  
-**Presentation Persona:** Aphranius (Head of the Secret Guard of Judea)  
+**Employee of Woland:** Aphranius (Head of the Secret Guard of Judea)  
 **AuthorityEffect:** `None`
 
 ---
@@ -33,6 +33,6 @@
 
 ---
 
-## 3. Persona Presentation Overlay (Optional)
+## 3. Who This Employee Is
 
-In dramatic novella renderings, Aphranius is the hooded, soft-spoken head of Pontius Pilate's secret guard who reports the cold factual death of Judas without poetic embellishment.
+In the house and in the novella, Aphranius is the hooded, soft-spoken head of Pontius Pilate's secret guard who reports the cold factual death of Judas without poetic embellishment.

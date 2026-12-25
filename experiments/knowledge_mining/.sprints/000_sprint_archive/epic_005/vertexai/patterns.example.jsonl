@@ -1,2 +1,0 @@
-{"id":"SQLI_42","text":"SQL injection via concatenated .execute string","threshold":0.78}
-{"id":"EVAL_EXEC","text":"Use of eval() or exec() in code","threshold":0.85}

@@ -2,7 +2,7 @@
 
 **Canonical Operator:** `E_polina_gauge_breaker` (Puncturing Gauge-Breaker & Lateral Humor Operator)  
 **Secondary Operator:** `E_overconfidence_probe` (High Prior Confidence Probe)  
-**Presentation Persona:** Polina (The Southern Wit)  
+**Employee of Woland:** Polina (The Southern Wit)  
 **AuthorityEffect:** `None`
 
 ---
@@ -27,6 +27,6 @@
 
 ---
 
-## 3. Persona Presentation Overlay (Optional)
+## 3. Who This Employee Is
 
-In dramatic novella renderings, Polina is the sharp Southern wit who listens to complex physics formulas, smiles sweetly, and points out that the solver forgot to carry the two, instantly breaking the room's tension.
+In the house and in the novella, Polina is the sharp Southern wit who listens to complex physics formulas, smiles sweetly, and points out that the solver forgot to carry the two, instantly breaking the room's tension.

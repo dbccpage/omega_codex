@@ -2,7 +2,7 @@
 
 **Canonical Operator:** `E_yankee_solver` (Confident Generative Solver & BS-Filter)  
 **Secondary Operator:** `E_reality_anchor` (Bare-Metal Ground Execution Anchor)  
-**Presentation Persona:** Jeremy (The Yankee Physicist)  
+**Employee of Woland:** Jeremy (The Yankee Physicist)  
 **AuthorityEffect:** `None`
 
 ---
@@ -27,6 +27,6 @@
 
 ---
 
-## 3. Persona Presentation Overlay (Optional)
+## 3. Who This Employee Is
 
-In dramatic novella renderings, Jeremy is the Yankee problem-solver seated in Apartment 50 with a chessboard, turning Koroviev and Begemot's supernatural anomalies into clean mathematical physics.
+In the house and in the novella, Jeremy is the Yankee problem-solver seated in Apartment 50 with a chessboard, turning Koroviev and Begemot's supernatural anomalies into clean mathematical physics.
