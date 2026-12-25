@@ -59,6 +59,7 @@ fn execute_with_port<M: ModelPort>(
     prompt: &str,
     claim_id: &str,
     claim_stmt: &str,
+    use_checker: bool,
     preset_name: &str,
     loaded: &config::LoadedRoster,
     max_calls: u64,
@@ -83,15 +84,27 @@ fn execute_with_port<M: ModelPort>(
     };
 
     let tdir = crate_dir().join("templates");
-    let tpl_ctor = load_template(
-        &tdir.join("begemot_v1.md"),
-        "begemot_v1",
-        SeatRole::Constructor,
-        "begemot",
-        false,
-        &["PROBLEM", "CLAIM_ID", "CLAIM_STATEMENT"],
-        OutputContract::AssertClaim,
-    )?;
+    let tpl_ctor = if use_checker {
+        load_template(
+            &tdir.join("begemot_v1.md"),
+            "begemot_v1",
+            SeatRole::Constructor,
+            "begemot",
+            false,
+            &["PROBLEM", "CLAIM_ID", "CLAIM_STATEMENT"],
+            OutputContract::AssertClaim,
+        )?
+    } else {
+        load_template(
+            &tdir.join("begemot_open_v1.md"),
+            "begemot_open_v1",
+            SeatRole::Constructor,
+            "begemot",
+            false,
+            &["PROBLEM"],
+            OutputContract::FreeForm,
+        )?
+    };
     let tpl_opp = load_template(
         &tdir.join("koroviev_v1.md"),
         "koroviev_v1",
@@ -111,14 +124,18 @@ fn execute_with_port<M: ModelPort>(
         OutputContract::AdvisoryDisposition,
     )?;
 
-    let ctor_vals = BTreeMap::from([
-        ("PROBLEM".to_string(), prompt.to_string()),
-        ("CLAIM_ID".to_string(), claim_id.to_string()),
-        ("CLAIM_STATEMENT".to_string(), claim_stmt.to_string()),
-    ]);
+    let ctor_vals = if use_checker {
+        BTreeMap::from([
+            ("PROBLEM".to_string(), prompt.to_string()),
+            ("CLAIM_ID".to_string(), claim_id.to_string()),
+            ("CLAIM_STATEMENT".to_string(), claim_stmt.to_string()),
+        ])
+    } else {
+        BTreeMap::from([("PROBLEM".to_string(), prompt.to_string())])
+    };
     let ctor_prompt = tpl_ctor
         .render(&ctor_vals, &[])
-        .map_err(|e| format!("render begemot_v1: {e}"))?;
+        .map_err(|e| format!("render {}: {e}", tpl_ctor.id()))?;
 
     let opp_vals = BTreeMap::from([("ANTIBODY_CONSTRAINTS".to_string(), "(none active)".to_string())]);
     let opp_prompt = tpl_opp
@@ -129,18 +146,22 @@ fn execute_with_port<M: ModelPort>(
         .map_err(|e| format!("render woland_v1: {e}"))?;
 
     let id_checker = RationalIdentityChecker;
-    let req = VerificationRequest::new(
-        claim_id,
-        Claim::RationalIdentity {
-            statement: claim_stmt.to_string(),
-        },
-        Some(Witness::RationalIdentity {
-            statement: claim_stmt.to_string(),
-        }),
-        id_checker.name(),
-        id_checker.version(),
-        id_checker.config_hash(),
-    );
+    let req_owned = if use_checker {
+        Some(VerificationRequest::new(
+            claim_id,
+            Claim::RationalIdentity {
+                statement: claim_stmt.to_string(),
+            },
+            Some(Witness::RationalIdentity {
+                statement: claim_stmt.to_string(),
+            }),
+            id_checker.name(),
+            id_checker.version(),
+            id_checker.config_hash(),
+        ))
+    } else {
+        None
+    };
 
     let state = RoundState {
         round_id: 1,
@@ -191,7 +212,7 @@ fn execute_with_port<M: ModelPort>(
             requested_layer: 1,
             seats: &seats,
             forge_config: ForgeConfig::default(),
-            verification_request: Some(&req),
+            verification_request: req_owned.as_ref(),
             signed_graph: None,
             antibody_cap: 5,
             stalled: false,
@@ -258,11 +279,23 @@ fn main() {
                 .and_then(|s| s.parse().ok())
                 .unwrap_or(100_000);
             let preset_name = arg_val(&args, "--preset").unwrap_or_else(|| "minimal_v0".into());
+            let no_checker = args.iter().any(|a| a == "--no-checker");
+            let use_checker = !no_checker;
             let claim_id = arg_val(&args, "--claim-id").unwrap_or_else(|| "c1".into());
             let claim_stmt = arg_val(&args, "--claim-stmt")
                 .unwrap_or_else(|| "(x + 1)**2 == x**2 + 2*x + 1".into());
-            let prompt = arg_val(&args, "--prompt")
-                .unwrap_or_else(|| format!("Verify the rational identity {claim_stmt}"));
+            let prompt = if let Some(pf) = arg_val(&args, "--prompt-file") {
+                match std::fs::read_to_string(&pf) {
+                    Ok(s) => s,
+                    Err(e) => {
+                        eprintln!("error reading --prompt-file {pf}: {e}");
+                        std::process::exit(1);
+                    }
+                }
+            } else {
+                arg_val(&args, "--prompt")
+                    .unwrap_or_else(|| format!("Verify the rational identity {claim_stmt}"))
+            };
             let out_dir = arg_val(&args, "--out-dir")
                 .map(PathBuf::from)
                 .unwrap_or_else(|| crate_dir().join("runs").join("latest"));
@@ -292,7 +325,7 @@ fn main() {
                     allow_paid,
                     max_microusd,
                     spent_microusd: 0,
-                    timeout_secs: 240,
+                    timeout_secs: 90,
                 };
                 let redact_refs: Vec<&SecretString> = redact_keys.iter().collect();
                 execute_with_port(
@@ -301,6 +334,7 @@ fn main() {
                     &prompt,
                     &claim_id,
                     &claim_stmt,
+                    use_checker,
                     &preset_name,
                     &loaded,
                     max_calls,
@@ -320,6 +354,7 @@ fn main() {
                     &prompt,
                     &claim_id,
                     &claim_stmt,
+                    use_checker,
                     &preset_name,
                     &loaded,
                     max_calls,

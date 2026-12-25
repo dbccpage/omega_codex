@@ -62,7 +62,7 @@ def _binding(**overrides):
     stored = {
         "status": "exported",
         "jsonl": "export/present.jsonl",
-        "exporter": "omega_engine_one_aleph_ir/lean/ExportIR.lean",
+        "exporter": "fm/lean/AlephIR/ExportIR.lean",
         "exporter_digest": "exporter",
         "dependency_digest": "dependency",
         "environment_digest": "environment",
@@ -109,7 +109,7 @@ class ProductionDefectTests(unittest.TestCase):
         path_only = {
             "status": "exported",
             "jsonl": "export/present.jsonl",
-            "exporter": "omega_engine_one_aleph_ir/lean/ExportIR.lean",
+            "exporter": "fm/lean/AlephIR/ExportIR.lean",
         }
         refused = resume_reuse_decision(path_only, **current)
         self.assertFalse(refused["accept"])

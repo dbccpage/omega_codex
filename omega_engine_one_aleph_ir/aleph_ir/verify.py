@@ -16,7 +16,7 @@ Method (generalising the pilot ``check.py`` / ``Bridge.lean`` / ``Checked.lean``
    The isolated compiler failure stays unresolved.
 3. Export each survivor's *elaborated* type (and the candidate
    declarations' types/telescopes) as typed IR trees via
-   ``lean/ExportIR.lean --env-query`` and validate the claimed edge
+   ``fm/lean/AlephIR/ExportIR.lean --env-query`` and validate the claimed edge
    contract on the elaborated ``Expr`` tree (``classify_elaborated_contract``).
 4. Classify per pair from the strongest proved attempt (scope rank, then
    supplied order, so ``[rfl, separating]`` mirrors the pilot adjudication
@@ -678,7 +678,7 @@ def _conditional_verdict(node, left, right, hypotheses):
 # Operates on ExportIR typed-IR trees of the *elaborated* verification
 # theorem type and of the two candidate declarations (constant identities,
 # universe instantiations, binder types/infos, implicit+explicit argument
-# spines, hypothesis binders).  Tree encoding (lean/ExportIR.lean):
+# spines, hypothesis binders).  Tree encoding (fm/lean/AlephIR/ExportIR.lean):
 # ["c", name_tree, [level, ...]], ["@", f, x], ["pi", binder_info, dom, body],
 # ["lam", binder_info, dom, body], ["v", de_bruijn_index], ["sort", level],
 # ["nat", n], ...; levels ["0"], ["s", l], ["max"/"imax", l, r], ["u", i]
@@ -1217,7 +1217,7 @@ class LeanEnv:
     workdir: str | Path = "."
     preamble: str = ""
     timeout: float = 600.0
-    # Elaborated-type exporter (lean/ExportIR.lean).  None locates it
+    # Elaborated-type exporter (fm/lean/AlephIR/ExportIR.lean).  None locates it
     # relative to this package; a missing/failing exporter demotes every
     # proved attempt to kernel-checked-statement (no promotion).
     export_ir_path: str | Path | None = None
@@ -1707,8 +1707,8 @@ def _export_elaborated(env, workdir, names):
     if env.export_ir_path is not None:
         export_path = Path(env.export_ir_path)
     else:
-        export_path = Path(__file__).resolve().parent.parent \
-            / "lean" / "ExportIR.lean"
+        export_path = Path(__file__).resolve().parents[2] \
+            / "fm" / "lean" / "AlephIR" / "ExportIR.lean"
     if not export_path.is_file():
         return {}, "unavailable", f"ExportIR exporter not found at {export_path}"
     lean_bin = env.resolved_lean()

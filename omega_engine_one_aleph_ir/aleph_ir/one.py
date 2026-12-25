@@ -18,7 +18,7 @@ from .inventory import module_of
 from .ir import CHILD_POS
 from .one_codec import pack, unpack
 
-EXPORTER = Path(__file__).resolve().parents[1] / "lean" / "ExportIR.lean"
+EXPORTER = Path(__file__).resolve().parents[2] / "fm" / "lean" / "AlephIR" / "ExportIR.lean"
 ARITY = {"v": 1, "sort": 1, "c": 2, "@": 2, "lam": 3, "pi": 3,
          "let": 4, "proj": 3, "nat": 1, "str": 1}
 SCHEMA = """

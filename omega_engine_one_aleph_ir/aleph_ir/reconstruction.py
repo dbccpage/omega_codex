@@ -18,7 +18,7 @@ from .corpus_pipeline import (
 )
 from .verify import _peel_pi, _tree_const, _tree_spine, validate_name
 
-CHECKER = Path(__file__).resolve().parents[1] / "lean" / "ReconstructIR.lean"
+CHECKER = Path(__file__).resolve().parents[2] / "fm" / "lean" / "AlephIR" / "ReconstructIR.lean"
 # Keep replay code and receipt identity fixed for the lifetime of a campaign.
 CHECKER_SOURCE = CHECKER.read_text(encoding="utf-8")
 ORCHESTRATOR_SIZE = Path(__file__).stat().st_size

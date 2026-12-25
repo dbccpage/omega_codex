@@ -21,7 +21,7 @@ python3 -m unittest discover -s omega_engine_one_aleph_ir/distinctions/cp4 -p 't
 python3 omega_engine_one_aleph_ir/distinctions/cp4/transfer.py
 python3 omega_engine_one_aleph_ir/distinctions/cp4/attacks.py
 python3 omega_engine_one_aleph_ir/distinctions/cp4/run.py
-lean omega_engine_one_aleph_ir/distinctions/cp3/MarkedPartition.lean
+lean fm/lean/AlephIR/MarkedPartition.lean
 ```
 
 The original Lean report names 4.35.0; the root repository pin may differ.

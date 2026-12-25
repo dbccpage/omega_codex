@@ -4,7 +4,7 @@ Self-contained: imports only this slice's ``aleph_ir.evaluate`` /
 ``aleph_ir.schemas``.  Lean/IR checks compile the fixtures under
 ``tests/fixtures/`` with Lean 4.35.0 (toolchain-upgraded label; pilot
 evidence was recorded under 4.33.0) and extract trees with the *shipped*
-``lean/ExportIR.lean`` (MUSE-IR-002 slice D: previously these tests used
+``fm/lean/AlephIR/ExportIR.lean`` (MUSE-IR-002 slice D: previously these tests used
 an external pilot ``Export.lean`` copy, so the shipped exporter was
 never exercised here; ``$ALEPH_EXPORT_LEAN`` may still override the
 exporter path, and its output is canonicalized through
@@ -28,7 +28,9 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
+REPO_ROOT = ROOT.parent
 FIXTURES = HERE / "fixtures"
+LEAN_FIXTURES = REPO_ROOT / "fm" / "lean" / "AlephIR" / "Fixtures"
 sys.path.insert(0, str(ROOT))
 
 from aleph_ir import schemas  # noqa: E402
@@ -37,7 +39,7 @@ from aleph_ir.evaluate import (  # noqa: E402
     synthetic_corpus,
 )
 
-SHIPPED_EXPORT_IR = ROOT / "lean" / "ExportIR.lean"
+SHIPPED_EXPORT_IR = REPO_ROOT / "fm" / "lean" / "AlephIR" / "ExportIR.lean"
 
 PINNED_LEAN = Path.home() / ".elan/toolchains/leanprover--lean4---v4.35.0/bin/lean"
 
@@ -146,7 +148,7 @@ class TestAdversarialLean(unittest.TestCase):
         scratch_parent = Path.home() / "workspace/aleph_ir/work/evaluation"
         parent = str(scratch_parent) if scratch_parent.is_dir() else None
         cls.tmp = Path(tempfile.mkdtemp(prefix="adv-fixtures-", dir=parent))
-        cls.lean_files = sorted(FIXTURES.glob("*.lean"))
+        cls.lean_files = sorted(LEAN_FIXTURES.glob("*.lean"))
         cls.compile_results = {}
         oleans = []
         for src in cls.lean_files:
@@ -189,7 +191,7 @@ class TestAdversarialLean(unittest.TestCase):
 
     def row(self, name):
         if not self.export_found:
-            self.skipTest("shipped lean/ExportIR.lean not found; IR checks skipped")
+            self.skipTest("shipped fm/lean/AlephIR/ExportIR.lean not found; IR checks skipped")
         self.assertIn(name, self.ir, f"{name} missing from exported IR")
         return self.ir[name]
 
@@ -201,7 +203,7 @@ class TestAdversarialLean(unittest.TestCase):
 
     def test_export_ran(self):
         if not self.export_found:
-            self.skipTest("shipped lean/ExportIR.lean not found")
+            self.skipTest("shipped fm/lean/AlephIR/ExportIR.lean not found")
         self.assertEqual(self.export_proc.returncode, 0, self.export_proc.stderr)
         self.assertGreaterEqual(len(self.ir), 40)
         if not os.environ.get("ALEPH_EXPORT_LEAN"):
