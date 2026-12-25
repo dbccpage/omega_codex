@@ -3,6 +3,25 @@
 > current Witnessed Difference Programme monograph (WDP). v001 remains unchanged at its original location.
 > The list of changes is at the end.
 
+> **Revision note (2026-12-25).** Two updates. (1) The fail-closed
+> verification clause the estate settled on 2026-12-17 is made explicit
+> in §8's fence list: a verification-shaped record (sealed, signed,
+> shape-complete, caller-asserted as replayed) does not imply
+> `Promoted(c)`; `Verify` names an actual checker run on the exact
+> claim, evidence, and scope, or it names nothing. This strengthens the
+> essay's existing "replaying a certificate never grants authorization"
+> from a rule about replay to a rule about records. (2) A custody note:
+> the "Where this is worked out" section cites
+> `../witnessed_difference_programme.md` (the WDP monograph) by relative
+> link; that file is not present in this repository at the time of this
+> revision, so those links do not resolve here. The citations are left
+> as written — they name the monograph's sections accurately as
+> references — but readers in this repo should treat them as external
+> references, not links. The companion Observer essay's definition has
+> also moved (demand + report, fiber law); this essay's
+> observer/authority split does not depend on the older formulation.
+> The original text is preserved in git history.
+
 # What the Hell is Authority?
 
 *A plain-language grammar of operational authorization*
@@ -410,6 +429,7 @@ $$\begin{aligned}
 \text{Obligation paid} & \not\implies \text{Promoted} \\
 \text{Replay seal} & \not\implies \text{Promoted}(c) \\
 \text{Proposer sign} & \not\implies \text{Promoted}(c) \\
+\text{Verification-shaped record} & \not\implies \text{Promoted}(c) \\
 \text{Promoted}(c) \text{ for } \sigma & \not\implies \text{Promoted}(c) \text{ for } \sigma' \\
 \text{Promoted under } \mathcal{A} & \not\implies \text{Promoted under } \mathcal{A}' \\
 \text{Promoted}(c) & \not\implies p \text{ true}

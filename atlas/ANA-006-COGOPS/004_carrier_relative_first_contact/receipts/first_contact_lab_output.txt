@@ -1,0 +1,19 @@
+A1_exotic_alphabet           side A  decoder_exists=True  decoders=1  obstruction=None
+A2_gauge_relabel             side A  decoder_exists=True  decoders=1  obstruction=None
+A3a_parity_alone             side A  decoder_exists=False  decoders=0  obstruction=(0, 2)
+A3b_half_alone               side A  decoder_exists=False  decoders=0  obstruction=(0, 1)
+A3c_joint_report             side A  decoder_exists=False  decoders=0  obstruction=(0, 4)
+A3d_joint_all_bits           side A  decoder_exists=True  decoders=1  obstruction=None
+B1_constant_report_erases    side B  decoder_exists=False  decoders=0  obstruction=(0, 1)
+B1b_partial_merge            side B  decoder_exists=False  decoders=0  obstruction=(0, 1)
+B2_nonidentifiability        computed=True
+B3_identification_blocked    computed=True over 15 probe sequences
+cross-check agreement        35 maps
+grid states=2 classes=2 k=2: decodable 2 of 4 = 1/2
+grid states=2 classes=2 k=3: decodable 6 of 9 = 2/3
+grid states=3 classes=3 k=3: decodable 6 of 27 = 2/9
+grid states=3 classes=3 k=4: decodable 24 of 64 = 3/8
+grid states=4 classes=4 k=4: decodable 24 of 256 = 3/32
+grid states=4 classes=2 k=3: decodable 18 of 81 = 2/9
+grid states=4 classes=2 k=2: decodable 2 of 16 = 1/8
+VERDICT: conditional: communication of a demand across carriers is possible iff a report preserving the demand's distinctions is received (equivalently a joint refinement decodes both sides); identification of a communicator is a prior, separate condition and can fail relative to a report class even when a content channel would suffice

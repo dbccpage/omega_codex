@@ -3,6 +3,19 @@ What the Hell is Authority?
 
 *A plain-language grammar of operational authorization*
 
+> **Revision note (2026-12-25).** This essay already ends where the
+> current system stands (`AuthorityEffect: None`); two clauses are made
+> explicit. (1) §3 gains the fail-closed rule the estate settled on
+> 2026-12-17: a certificate is a report, and a record *shaped like* a
+> verification — sealed, signed, shape-complete, replay-asserted — is
+> not a verification; `Verify` names an actual checker run on the exact
+> claim, evidence, and scope, or it names nothing. (2) §8's fence list
+> gains the matching non-implication. Separately, the companion Observer
+> essay's definition has moved (demand + report, fiber law); nothing in
+> this essay depended on the older packet formulation, and its
+> observer/authority split is unchanged. The original text is preserved
+> in git history.
+
 An observer is the declared regime under which a comparison becomes evaluable.
 
 An authority regime is the declared, scope-bound and role-governed rule system under which an evaluated claim may receive a license to serve as a premise or an action.
@@ -205,6 +218,16 @@ An authority regime is not a replay seal or root checksum.
 
 Replay-trust metadata says a check ran relative to a declared root and scope. It is not an authorization decision. It cannot construct, promote, or transfer object-level grade by coercion.
 
+An authority regime is not a certificate record.
+
+A certificate is a report: a presentation delivered by the regime. A
+record shaped like a verification — sealed, signed, hash-bound,
+shape-complete, or asserted by the caller to have been replayed — is
+still an assertion until a checker actually runs on the exact claim,
+evidence, and scope it names. Verification is an event, not a format.
+Where no checker ran, the honest result is `None`, however beautiful
+the record.
+
 An authority regime is not residual mystery (the Anomalon).
 
 What survives every declared repair is typed residual. Sacred leftover is still leftover. Residue is posterior to a closure attempt. It is not an origin of difference and not an origin of license.
@@ -365,7 +388,8 @@ $$\begin{aligned}
 \text{Routing terminal} & \not\implies \text{Promoted} \\
 \text{Obligation paid} & \not\implies \text{Promoted} \\
 \text{Replay seal} & \not\implies \text{Promoted}(c) \\
-\text{Proposer sign} & \not\implies \text{Promoted}(c)
+\text{Proposer sign} & \not\implies \text{Promoted}(c) \\
+\text{Verification-shaped record} & \not\implies \text{Promoted}(c)
 \end{aligned}$$
 
 **Role Policy:**

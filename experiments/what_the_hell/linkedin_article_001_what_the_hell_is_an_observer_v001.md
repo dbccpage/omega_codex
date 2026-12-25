@@ -6,6 +6,21 @@ What the Hell is an Observer?
 > (`linkedIn_article_01..05`) are derived excerpts; on any wording conflict
 > (e.g., "evaluable" vs "publicly evaluable"), this master governs.
 
+> **Revision note (2026-12-25).** The definition of an observer has moved
+> since this essay was written, and §4b below is new. The packet of §4 is
+> now understood as a *presentation* of an observer, not its constitution:
+> an observer is constituted by a **demand** (the distinctions that must
+> survive) and a **report** (the presentation actually delivered), and the
+> packet is one way to build and grade such a pair. This matters because
+> the pair obeys a hard law the packet alone does not state — the fiber
+> law of §4b: if the report merges two things the demand separates, no
+> terminalizer in the packet can recover the distinction. Sections 10 and
+> 13 gain one paragraph each naming the finite mechanism behind
+> "local green / global red," and §17's compression is updated to match.
+> Nothing else is retracted; the packet, gauge, quotient, and terminalizer
+> vocabulary stands as written. The original text is preserved in git
+> history.
+
 *A plain-language introduction to observer-relative obstruction*
 
 An observer is not a person.
@@ -200,6 +215,59 @@ But an actual observer asks:
 * Terminalized by what rule?
 
 Without that packet, "observation" is just a word.
+
+---
+
+4b. The Definition Has Moved: Demand and Report
+
+---
+
+The packet is a presentation. Underneath it, the current system
+constitutes an observer out of two things:
+
+* **Demand.** The distinctions that must survive. What has to remain
+  tellable-apart for the evaluation to be about what it claims to be
+  about.
+* **Report.** The presentation actually delivered: the values, records,
+  readouts, summaries — whatever crosses the boundary to the evaluator.
+
+Everything in the packet — carrier, comparisons, repairs, gauge,
+terminalizer — is machinery for building such a pair and grading what
+the report does to the demand.
+
+And the pair obeys a law the packet vocabulary alone does not state:
+
+**A decoder for the demand exists from the report exactly when the
+report never merges two things the demand separates.**
+
+Equivalently: if two situations receive the same report while the
+demand tells them apart, the distinction is gone. Not hidden. Not
+awaiting a cleverer terminalizer. Gone — because every downstream rule
+sees only the report, and the report does not contain the distinction.
+
+This is the **two-reports obstruction**: equal reports, unequal demands.
+Its resolution is never a better judge. It is one of two moves: refine
+the report until the distinction survives, or create structure elsewhere
+that carries the difference.
+
+The finite countermodel is tiny and it is proved, not rhetorical. Let
+the report be constant — it says the same thing in both situations —
+while the demand separates the two situations. Then there is no decoder:
+any rule reading the report must answer the same in both situations,
+and the demand requires different answers. (Lean, core-only:
+`ReportFiberDescent.lost_bit_obstruction`; the iff form is
+`ReportFiberDescent.unique_decoder_iff`.)
+
+So the packet has a precondition it did not used to state:
+
+**An observer whose report erases a demanded distinction is not a
+stricter or looser observer of that distinction. For that distinction,
+it is no observer at all.**
+
+The packet still earns its keep: it grades *how much* survives, what
+repairs are admissible, and what status the survivor gets. But grading
+comes after survival. First the report must not kill what the demand
+needs.
 
 ---
 
@@ -570,6 +638,14 @@ That decision is supplied by the terminalizer:
 
 **tau_O([h], Phi, Gamma) -> TerminalTag.**
 
+(2026 addition.) One limit on every terminalizer, from §4b: tau reads the
+report, and the report is all it can ever read. If the report has already
+merged two situations the demand separates, no choice of tau — however
+wise, however strict — assigns them different statuses. Terminalization
+grades survivors; it does not resurrect the merged. When a terminal
+verdict looks wrong, check the report against the demand before blaming
+the terminalizer.
+
 This is why observer theory becomes authority theory.
 
 A model can output a score. A sensor can output a signal. A proof checker can output pass/fail. But terminal authority lives in the declared evaluator that says what those outputs are allowed to do.
@@ -735,6 +811,17 @@ Formally:
 
 Local green is not global authority unless the boundary projection preserves what the global evaluator needs.
 
+(2026 addition.) This now has a finite mechanism with a name, not just a
+warning label. A boundary projection *is* a report in the sense of §4b,
+and the global evaluator's needs are a demand. The composition preserves
+the demand exactly when the report never merges two boundary states the
+demand separates — the fiber condition, which is checkable, and whose
+failure always comes with a two-state witness: the pair of states that
+received the same report and needed different verdicts. When a composed
+AI system goes global-red, the productive question is not "which agent
+failed?" but "which boundary's report merged what the global demand
+separates — exhibit the pair."
+
 The same pattern appears in tool use. A parser can work. A solver can work. A summarizer can work. The final answer can still be wrong because one boundary dropped the fact the global evaluator needed.
 
 Tools extend the path space. They do not automatically create authority. A tool becomes evaluation-bearing only when it is declared as a verifier inside the observer packet; licensing that evaluation for action still requires a separate authority packet (companion Authority essay).
@@ -890,6 +977,10 @@ The view from nowhere usually means the observer has been smuggled in.
 ---
 
 An observer is the finite structure that makes evaluation possible.
+
+Constituted, in the current definition, by a demand and a report: the
+distinctions that must survive, and the presentation that either carries
+them or kills them. The packet is how such a pair is declared and graded.
 
 It is not the watcher. It is the declared regime under which watching becomes comparison, comparison becomes defect, defect becomes repair, unrepaired defect becomes obstruction, obstruction becomes magnitude, and magnitude becomes terminal status.
 

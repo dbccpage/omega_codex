@@ -12,6 +12,21 @@ This file IMPORTS both modules and states its theorems about THEIR types:
   lean -o build/ObserverBridge.olean papers/007_.../lean/ObserverBridge.lean
   LEAN_PATH=build lean               papers/008_.../lean/CarrierBridge.lean
 
+2026-12-25 build note (this repository): the `papers/007_...` /
+`papers/008_...` paths above are the original deposit's layout and do
+not exist here.  In omega_codex the canonical `ObserverBridge` owner
+is `fm/lean/Aleph/0.2.3.0.0.ObserverBridge.lean` (namespace
+`ObserverBridge`, module `Aleph.«0.2.3.0.0.ObserverBridge»`), so
+`import ObserverBridge` resolves only in an assembled closure that
+also builds that file as module `ObserverBridge`, together with its
+import closure (Aleph Refinement/Observation/Obstruction spine and
+`ReportFiberDescent`).  Verified in exactly that assembled form under
+Lean v4.35.0 at main 60b87d57: exit 0, axiom footprints identical to
+receipts/carrier_bridge_axioms.txt.  See
+receipts/verification_2026-12-25.json.  The exact-tree fm/lean lake
+build of the Aleph owner is a separate receipt and is not claimed
+here.
+
 Sections
   1. Adapter: a WTFATA lawful transport is an ObserverBridge translation of
      the interpretation maps, hence forces kernel inclusion.
