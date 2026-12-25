@@ -306,6 +306,15 @@ set_option autoImplicit false
 #print axioms One.HostCommitmentsAndBoundary.refusal_ne_negation
 #print axioms One.HostCommitmentsAndBoundary.oneshot_non_assoc_witness
 #print axioms One.HostCommitmentsAndBoundary.oneshot_no_left_identity
+#print axioms One.HostCommitmentsAndBoundary.decodeAlign_toFun_inj
+#print axioms One.HostCommitmentsAndBoundary.encodeAlign_decodeAlign
+#print axioms One.HostCommitmentsAndBoundary.decodeAlign_encodeAlign
+#print axioms One.HostCommitmentsAndBoundary.alignment_obstruction_of_lt
+#print axioms One.HostCommitmentsAndBoundary.alignment_binary_obstruction
+#print axioms One.HostCommitmentsAndBoundary.alignment_binary_achievable
+#print axioms One.HostCommitmentsAndBoundary.alignment_min_bits_exact
+#print axioms One.HostCommitmentsAndBoundary.alignment_min_bits_table
+#print axioms One.HostCommitmentsAndBoundary.two_slot_symmetry_obstruction
 
 def main : IO Unit := do
   IO.println "=== OneAleph Unified Verification (AuthorityEffect: none) ==="
