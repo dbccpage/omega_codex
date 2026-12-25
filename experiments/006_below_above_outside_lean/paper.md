@@ -23,7 +23,7 @@ A result in this manuscript has force only **on terms** (`Terms`): the shared ob
 | 8 | [007_gamma38_residual_wire_v004.md](007_gamma38_residual_wire_v004.md) | 288 | 8-artifact flaw audit, operational v4 contract (`gamma38-operational-research-seed-v4`), and Delusional Idea calibration review. |
 | 9 | [delusional_idea/001_delusion_idea_prompt_v001.md](delusional_idea/001_delusion_idea_prompt_v001.md) | 472 | 8-row delusion audit and `SPK-001-D1` (`delusion-idea-prompt-v001`, Round 1) compression contract (`AD01`–`AD20`, `CAL1`–`CAL3`). |
 | 10 | [delusional_idea/002_delusion_response_v001.md](delusional_idea/002_delusion_response_v001.md) | 162 | Two JSON model replies (`Flint 1.1`, `Gemini 4 Helium Extra High`) carrying `SPK-001-UAWD` rather than `SPK-001-D1`, plus an uncompiled Lean 4 snippet. |
-| 11 | [lean4/OperationalAndRound003.lean](lean4/OperationalAndRound003.lean) | 59 | Only compiler-checked Lean 4 file in the 11-file boundary: `Operational.decoder_preserves_fibers`, `Operational.finite_no_decoder`, `Round003.no_local_pr_box`. |
+| 11 | [lean4/ReportDecoderFiberLaw.lean](lean4/ReportDecoderFiberLaw.lean) + [lean4/DeterministicLocalPRBox.lean](lean4/DeterministicLocalPRBox.lean) | 43 + 28 | Only compiler-checked Lean 4 files in the 11-file boundary (split 2026-12-24 from `OperationalAndRound003.lean`, 59 lines; namespaces renamed, theorem names unchanged): `ReportDecoder.decoder_preserves_fibers`, `ReportDecoder.finite_no_decoder`, `DeterministicLocalPRBox.no_local_pr_box`. |
 
 **Companion Records:** [paper_claim_ledger.md](paper_claim_ledger.md) (1-to-1 claim registry) · [paper_change_log.md](paper_change_log.md) (entry manifest and receipts).
 
@@ -134,33 +134,31 @@ A result in this manuscript has force only **on terms** (`Terms`): the shared ob
 
 ## III. Outside Lean: Calibration Fixtures & Delusion-Bound Compression
 
-### Compiled Lean 4 Receipt (`lean4/OperationalAndRound003.lean`)
+### Compiled Lean 4 Receipt (`lean4/ReportDecoderFiberLaw.lean`, `lean4/DeterministicLocalPRBox.lean`)
 
-Command executed: `lean --version; lean -DwarningAsError=true experiments/006_below_above_outside_lean/lean4/OperationalAndRound003.lean`
-Toolchain: `Lean (version 4.35.0, x86_64-w64-windows-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)`
-Result: **exit `0`**, zero warnings.
+Entry 001 command: `lean --version; lean -DwarningAsError=true experiments/006_below_above_outside_lean/lean4/OperationalAndRound003.lean` (pre-split path) on Lean 4.35.0, exit `0`. Entry 002 re-verified both split files standalone, core-only, `lean -DwarningAsError=true` exit `0` zero warnings under Lean 4.33.0 and 4.35.0; see [baol15_execution/BAOL15_EXECUTION.md](baol15_execution/BAOL15_EXECUTION.md).
 
 | Theorem | Reported `#print axioms` Output | Scope Note |
 |---|---|---|
-| `Operational.decoder_preserves_fibers` | Does not depend on any axioms | Necessary fiber-constancy condition; surjectivity is required for a decoder on all of `R`. |
-| `Operational.finite_no_decoder` | Does not depend on any axioms | Finite `Bool` negative control (`finiteReport := fun _ => false`, `finiteContinuation := id`). |
-| `Round003.no_local_pr_box` | `[propext]` | Deterministic local functions `f, g : Bool → Bool` only. |
+| `ReportDecoder.decoder_preserves_fibers` | Does not depend on any axioms | Necessary fiber-constancy condition; surjectivity is required for a decoder on all of `R`. |
+| `ReportDecoder.finite_no_decoder` | Does not depend on any axioms | Finite `Bool` negative control (`finiteReport := fun _ => false`, `finiteContinuation := id`). |
+| `DeterministicLocalPRBox.no_local_pr_box` | `[propext]` | Deterministic local functions `f, g : Bool → Bool` only. |
 
 ### `BAOL-10` — Report-to-Continuation Fiber Factorization and Finite Negative Control
 
-- **Statement:** In [lean4/OperationalAndRound003.lean](lean4/OperationalAndRound003.lean) (lines 1–36), `Operational.decoder_preserves_fibers` establishes that if `decode (report x) = continuation x` for all `x`, then `report x = report x'` implies `continuation x = continuation x'`; `Operational.finite_no_decoder` instantiates a `Bool` negative control where constant `false` reporting and identity continuation admit no `decode : Bool → Bool`.
+- **Statement:** In [lean4/ReportDecoderFiberLaw.lean](lean4/ReportDecoderFiberLaw.lean), `ReportDecoder.decoder_preserves_fibers` establishes that if `decode (report x) = continuation x` for all `x`, then `report x = report x'` implies `continuation x = continuation x'`; `ReportDecoder.finite_no_decoder` instantiates a `Bool` negative control where constant `false` reporting and identity continuation admit no `decode : Bool → Bool`.
 - **Holds On (Terms):** Lean `4.35.0`, `-DwarningAsError=true`, zero reported axioms for both theorems. For the converse (existence of a decoder on all report values `R`), surjectivity of `report` (or an explicit host-value rule outside `im(report)`) is required.
 - **Discharges / Extends:** Provides v4's executable calibration fixtures `F1` and `F2` (`CAL1`, `CAL2` in `delusional_idea/001`), replacing the duplicated uncompiled excerpt noted in `007` §1.
 - **Counterexamples / Excluded Scope:** Does not derive a physical metric, quantum state, Born rule, Bell bound, or gravitational dynamics (`007` §3).
-- **Lean / Receipt Pointers:** `COMPILED_LEAN` — [lean4/OperationalAndRound003.lean](lean4/OperationalAndRound003.lean) lines 1–36; [007_gamma38_residual_wire_v004.md](007_gamma38_residual_wire_v004.md) §2–§3.
+- **Lean / Receipt Pointers:** `COMPILED_LEAN` — [lean4/ReportDecoderFiberLaw.lean](lean4/ReportDecoderFiberLaw.lean); [007_gamma38_residual_wire_v004.md](007_gamma38_residual_wire_v004.md) §2–§3.
 
 ### `BAOL-11` — Deterministic-Local PR-Box Boundary
 
-- **Statement:** In [lean4/OperationalAndRound003.lean](lean4/OperationalAndRound003.lean) (lines 38–59), `Round003.no_local_pr_box` establishes that no pair of deterministic local functions `f, g : Bool → Bool` satisfies `bxor (f x) (g y) = (x && y)` for all four input pairs `(x, y) ∈ Bool × Bool`.
+- **Statement:** In [lean4/DeterministicLocalPRBox.lean](lean4/DeterministicLocalPRBox.lean), `DeterministicLocalPRBox.no_local_pr_box` establishes that no pair of deterministic local functions `f, g : Bool → Bool` satisfies `bxor (f x) (g y) = (x && y)` for all four input pairs `(x, y) ∈ Bool × Bool`.
 - **Holds On (Terms):** Lean `4.35.0`, `-DwarningAsError=true`, axiom footprint `[propext]`, deterministic total `f, g : Bool → Bool`.
 - **Discharges / Extends:** Provides v4's calibration fixture `F3` (`CAL3` in `delusional_idea/001`) as a finite deterministic-local boundary.
 - **Counterexamples / Excluded Scope:** Does **not** rule out stochastic local hidden-variable models, does **not** prove the full CHSH/Bell theorem, and does **not** imply quantum theory or the Tsirelson bound (`007` §2–§3; `delusional_idea/001` `AD16`).
-- **Lean / Receipt Pointers:** `COMPILED_LEAN` — [lean4/OperationalAndRound003.lean](lean4/OperationalAndRound003.lean) lines 38–59; [007_gamma38_residual_wire_v004.md](007_gamma38_residual_wire_v004.md) §2–§3; [delusional_idea/001_delusion_idea_prompt_v001.md](delusional_idea/001_delusion_idea_prompt_v001.md) (`CAL3`, `AD16`).
+- **Lean / Receipt Pointers:** `COMPILED_LEAN` — [lean4/DeterministicLocalPRBox.lean](lean4/DeterministicLocalPRBox.lean); [007_gamma38_residual_wire_v004.md](007_gamma38_residual_wire_v004.md) §2–§3; [delusional_idea/001_delusion_idea_prompt_v001.md](delusional_idea/001_delusion_idea_prompt_v001.md) (`CAL3`, `AD16`).
 
 ### `BAOL-12` — Delusion-Bound Compression Contract (`SPK-001-D1`, Round 1)
 
@@ -196,21 +194,22 @@ Result: **exit `0`**, zero warnings.
 
 - **Statement:** Five concrete obligations remain open at the close of Entry 001:
   1. **Executable v4 host replay runner:** Implement and execute a standalone host replay script (e.g., `host_replay_minifamily_test.py` from `005` §5 or a v4 `F1`–`F3` harness) enforcing strict GAMMA38 parsing, no `<>`, host-only `v=0`, and negative mutation controls.
-  2. **Matching `SPK-001-D1` Round 1 dispatch:** Collect actual `derived_under_policy: SPK-001-D1` responses against `CAL1`–`CAL3` (now compiled in `lean4/OperationalAndRound003.lean`).
+  2. **Matching `SPK-001-D1` Round 1 dispatch:** Collect actual `derived_under_policy: SPK-001-D1` responses against `CAL1`–`CAL3` (now compiled in `lean4/ReportDecoderFiberLaw.lean` / `lean4/DeterministicLocalPRBox.lean`).
   3. **Disposition of the `SPK-001-UAWD` Lean snippet:** Either extract, line-break, compile, and axiom-check the 6 theorems in `delusional_idea/002_delusion_response_v001.md` or explicitly retire them from this folder.
   4. **Resolve the `Glue` ontology tension (`BAOL-03`):** Either recast `Glue` from `000_deepseek_full_review.md` §4 as a replayable family of local checks or narrow the static-relation ban in v4.
   5. **Admit or exclude Rust sources for `006` (`BAOL-09`):** Supply the actual Rust source files and test logs for `operad_canon`, `omega-operads`, and `pfp_operads` before promoting any claim from `006_gamma38_operad_review.md`.
 - **Holds On (Terms):** Derived directly from gaps observed across the 11 files in Table 1.
 - **Discharges / Extends:** Scopes the next bounded slice without expanding the architecture.
 - **Counterexamples / Excluded Scope:** Listing obligations does not discharge them.
-- **Lean / Receipt Pointers:** `OPEN` — [003_gamma38_residual_wire_v002.md](003_gamma38_residual_wire_v002.md) §4; [005_gamma38_review_of_v001-v003.md](005_gamma38_review_of_v001-v003.md) §5; [007_gamma38_residual_wire_v004.md](007_gamma38_residual_wire_v004.md) §1; [delusional_idea/001_delusion_idea_prompt_v001.md](delusional_idea/001_delusion_idea_prompt_v001.md); [delusional_idea/002_delusion_response_v001.md](delusional_idea/002_delusion_response_v001.md).
+- **Entry 002 disposition (2026-12-24):** #1 executed ([baol15_execution/host_replay_v4.py](baol15_execution/host_replay_v4.py), exit `0`); #2 dispatch packet prepared and validator executed, live dispatch fenced on Jeremy's model/budget choice (zero matching responses still); #3 executed (snippet compiled both Lean lanes, 5 zero-axiom + 1 `[propext]`); #4 Glue recast as replayable local checks, equivalence with `000` §4 open; #5 Rust sources admitted by inspection at `code/rust/protocol/{operad_canon,operads,pfp_operads}`, claims unpromoted, no cargo test run. Full ledger and receipts: [baol15_execution/BAOL15_EXECUTION.md](baol15_execution/BAOL15_EXECUTION.md).
+- **Lean / Receipt Pointers:** `OPEN` (residuals above) — [003_gamma38_residual_wire_v002.md](003_gamma38_residual_wire_v002.md) §4; [005_gamma38_review_of_v001-v003.md](005_gamma38_review_of_v001-v003.md) §5; [007_gamma38_residual_wire_v004.md](007_gamma38_residual_wire_v004.md) §1; [delusional_idea/001_delusion_idea_prompt_v001.md](delusional_idea/001_delusion_idea_prompt_v001.md); [delusional_idea/002_delusion_response_v001.md](delusional_idea/002_delusion_response_v001.md).
 
 ---
 
 ## Claim Hygiene Summary
 
-1. **What it supports:** (a) Live Lean `4.35.0` compilation receipts for `Operational.decoder_preserves_fibers` (zero axioms), `Operational.finite_no_decoder` (zero axioms), and `Round003.no_local_pr_box` (`[propext]`); (b) source-inspection-based refutations of `BottomMost`/`Seam`/`PreGenesis` as a single Lean-internal zero-axiom bottom, of GAMMA38 v1 self-rewrite/fixpoint claims, and of GAMMA38 v3 as an unseeded discovery contract; (c) documented provenance anomalies (`006` unseen Rust report; `002` `SPK-001-UAWD` vs `SPK-001-D1` policy mismatch); and (d) explicit v4 and `SPK-001-D1` contract specs.
-2. **What it does not support:** It does not establish all-Lean or 200,000-file compression, does not validate any `One-Aleph` or `Omega Engine` implementation, does not verify the unseen Rust crates cited in `006_gamma38_operad_review.md`, does not compile Gemini's 6-theorem `SPK-001-UAWD` Lean snippet, does not rule out stochastic local hidden-variable models via `Round003.no_local_pr_box`, and does not supply a matching `SPK-001-D1` Round 1 response.
-3. **Narrowest defensible claim:** Across the 11 specified files, exactly three theorems in `lean4/OperationalAndRound003.lean` carry a live compiler receipt; the remaining artifacts supply source-inspection audits, scoped finite Python observations, normative prompt contracts, one quarantined unseen-code report, and two mismatched/uncompiled `SPK-001-UAWD` model proposals.
+1. **What it supports:** (a) Live Lean `4.35.0` compilation receipts for `ReportDecoder.decoder_preserves_fibers` (zero axioms), `ReportDecoder.finite_no_decoder` (zero axioms), and `DeterministicLocalPRBox.no_local_pr_box` (`[propext]`); (b) source-inspection-based refutations of `BottomMost`/`Seam`/`PreGenesis` as a single Lean-internal zero-axiom bottom, of GAMMA38 v1 self-rewrite/fixpoint claims, and of GAMMA38 v3 as an unseeded discovery contract; (c) documented provenance anomalies (`006` unseen Rust report; `002` `SPK-001-UAWD` vs `SPK-001-D1` policy mismatch); and (d) explicit v4 and `SPK-001-D1` contract specs.
+2. **What it does not support:** It does not establish all-Lean or 200,000-file compression, does not validate any `One-Aleph` or `Omega Engine` implementation, does not verify the unseen Rust crates cited in `006_gamma38_operad_review.md`, does not compile Gemini's 6-theorem `SPK-001-UAWD` Lean snippet, does not rule out stochastic local hidden-variable models via `DeterministicLocalPRBox.no_local_pr_box`, and does not supply a matching `SPK-001-D1` Round 1 response.
+3. **Narrowest defensible claim:** Across the 11 specified files, exactly three theorems in the two `lean4/` calibration files carry a live compiler receipt; the remaining artifacts supply source-inspection audits, scoped finite Python observations, normative prompt contracts, one quarantined unseen-code report, and two mismatched/uncompiled `SPK-001-UAWD` model proposals.
 4. **Next test needed:** Build and run a standalone host replay script implementing v4 parsing, `<>` prohibition, host-only `v=0`, and `F1`–`F3` calibration checks, and execute a policy-matched `SPK-001-D1` Round 1 dispatch against `CAL1`–`CAL3`.
 

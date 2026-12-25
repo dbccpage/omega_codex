@@ -382,7 +382,7 @@ theorem read_pub_stuck : eval (.read .pub) = none := rfl
 end UAWD003
 ```
 
-**Status:** UNCOMPILED. No `#print axioms` output is asserted. No `sorry`, `admit`, `native_decide`, `unsafe`, or new axiom is used in the displayed source.
+**Status:** UNCOMPILED as written. **[Host receipt 2026-12-24, superseding: extracted byte-exactly and compiled warning-clean under Lean 4.33.0 and 4.35.0, exit `0`; 13/19 theorems zero-axiom, 6/19 `[propext]`. See `../baol15_execution/lean/UAWD003.lean` and `../baol15_execution/BAOL15_EXECUTION.md`.]** No `#print axioms` output is asserted in the original text. No `sorry`, `admit`, `native_decide`, `unsafe`, or new axiom is used in the displayed source.
 
 ---
 

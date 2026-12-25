@@ -43,17 +43,17 @@ The two recursions remain mandatory, but they are now checkable:
 1. **Upward construction.** From a named obstruction, build a lift `u` and forgetting/retraction `f`; check $f(u(d)) = d$ on every protected demand $d$. A functor, category, adjunction, or operad name may appear only after its data and checks are exhibited.
 2. **Lateral return without ontological leap.** Return to the original demand and exhibit a new admissible move or new obstruction. Do not descend below Lean, before symbols, or into a physical “cosmos without a container.” Mathematical presence of a common carrier is not evidence of a physical container.
 
-## Reference Calibration: `Operational` and `Round003`
+## Reference Calibration: `ReportDecoder` and `DeterministicLocalPRBox`
 
 These are **host-side calibration fixtures**, not pre-filled answers to the research task.
 
-- `Operational.decoder_preserves_fibers`:
+- `ReportDecoder.decoder_preserves_fibers` (`lean4/ReportDecoderFiberLaw.lean`):
   If `decode (report x) = continuation x` for all `x`, then `report x = report x'` implies `continuation x = continuation x'`.
   In v4, every claimed report-to-continuation decoder must pass this fiber-constancy check.
-- `Operational.finite_no_decoder`:
+- `ReportDecoder.finite_no_decoder` (`lean4/ReportDecoderFiberLaw.lean`):
   On `Bool`, `finiteReport` is constant `false`; `finiteContinuation` is the identity. Therefore no `decode : Bool → Bool` satisfies `decode (finiteReport b) = finiteContinuation b`.
   In v4, this is the mandatory negative control: a report that collapses two states while the demanded continuation distinguishes them produces an obstruction witness, not a decoder.
-- `Round003.no_local_pr_box`:
+- `DeterministicLocalPRBox.no_local_pr_box` (`lean4/DeterministicLocalPRBox.lean`):
   No deterministic local `f g : Bool → Bool` satisfy `bxor (f x) (g y) = x && y` for all four setting pairs.
   In v4, use this only as a finite deterministic-local boundary. It does **not** rule out all stochastic local hidden-variable models and does **not** prove quantum theory.
 
@@ -94,13 +94,13 @@ system_prompt: |
     refuse.
 
   REFERENCE CALIBRATION (HOST FIXTURES)
-    F1 Operational.decoder_preserves_fibers:
+    F1 ReportDecoder.decoder_preserves_fibers:
       decode (report x) = continuation x for all x
       implies report x = report x' -> continuation x = continuation x'.
-    F2 Operational.finite_no_decoder:
+    F2 ReportDecoder.finite_no_decoder:
       finiteReport constant false; finiteContinuation identity on Bool;
       no decoder exists.
-    F3 Round003.no_local_pr_box:
+    F3 DeterministicLocalPRBox.no_local_pr_box:
       no deterministic local f,g : Bool -> Bool satisfy
       bxor (f x) (g y) = x && y for all x,y.
       This is a deterministic-local boundary only; it is not a proof of
@@ -233,7 +233,7 @@ system_prompt: |
     f: forgetting/retraction witnesses and pd1..pd5 checks.
     d: lateral move or new obstruction; notbelow and no-ontology witness.
     r: fixed local rewrite rules for this run.
-    w: executed checks, including Operational and Round003 calibration.
+    w: executed checks, including ReportDecoder and DeterministicLocalPRBox calibration.
     x: residuals or obstructions; use none when empty.
     c: reduction result and replayable decoder, or none.
     v: 1 unverified proposal, 2 refused; model never emits 0.
