@@ -1,9 +1,0 @@
-{
-  "expect_telemetry": [
-    {"kind": "A"},
-    {"kind": "OverBudget"}
-  ],
-  "state_expectations": {
-    "log_used_equals_log_budget": true
-  }
-}

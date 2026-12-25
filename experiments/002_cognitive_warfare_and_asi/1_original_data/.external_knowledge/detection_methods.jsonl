@@ -1,7 +1,0 @@
-{"detection_method_id": 1, "detection_method_code": "gop", "detection_method_name": "GOP"}
-{"detection_method_id": 2, "detection_method_code": "bitrate", "detection_method_name": "BITRATE"}
-{"detection_method_id": 3, "detection_method_code": "container_meta", "detection_method_name": "CONTAINER_META"}
-{"detection_method_id": 4, "detection_method_code": "jpeg_quant", "detection_method_name": "JPEG_QUANT"}
-{"detection_method_id": 5, "detection_method_code": "exif", "detection_method_name": "EXIF"}
-{"detection_method_id": 6, "detection_method_code": "ai_detect", "detection_method_name": "AI_DETECT"}
-{"detection_method_id": 7, "detection_method_code": "noise", "detection_method_name": "NOISE"}

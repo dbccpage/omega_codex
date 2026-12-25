@@ -24,9 +24,7 @@
     { "domain": "software_architecture_and_development", "path": ".anomalon/cognition/universal_basis/basis_software_architecture_and_development.jsonl", "tier": 2 },
     { "domain": "epistemology", "path": ".anomalon/cognition/universal_basis/basis_epistemology.jsonl", "tier": 15 },
     { "domain": "news", "path": ".anomalon/cognition/universal_basis/basis_news.jsonl", "tier": 7 },
-    { "domain": "unification_chain", "path": ".anomalon/cognition/universal_basis/basis_unification_chain.jsonl", "tier": 10 },
-    { "domain": "death_and_dying", "path": ".anomalon/cognition/universal_basis/basis_death_and_dying.jsonl", "tier": 7 },
-    { "domain": "addiction", "path": ".anomalon/cognition/universal_basis/basis_addiction.jsonl", "tier": 7 }
+    { "domain": "unification_chain", "path": ".anomalon/cognition/universal_basis/basis_unification_chain.jsonl", "tier": 10 }
   ],
   "morphisms": {
     "path": ".anomalon/cognition/universal_basis/universal_morphisms.jsonl",

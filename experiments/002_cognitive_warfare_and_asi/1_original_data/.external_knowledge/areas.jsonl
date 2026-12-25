@@ -1,6 +1,0 @@
-{"area_id": 1, "area_name": "Agriculture", "hebrew_name": "זרעים", "description": "Agricultural laws, tithes, blessings", "mishnah_orders": ["Zeraim"], "major_topics": null, "h_weight": 0.6, "f_weight": 0.5, "s_weight": 0.5}
-{"area_id": 2, "area_name": "Festivals", "hebrew_name": "מועד", "description": "Sabbath, holidays, fasts", "mishnah_orders": ["Moed"], "major_topics": null, "h_weight": 0.7, "f_weight": 0.5, "s_weight": 0.8}
-{"area_id": 3, "area_name": "Women", "hebrew_name": "נשים", "description": "Marriage, divorce, vows", "mishnah_orders": ["Nashim"], "major_topics": null, "h_weight": 0.5, "f_weight": 0.5, "s_weight": 0.8}
-{"area_id": 4, "area_name": "Damages", "hebrew_name": "נזיקין", "description": "Civil and criminal law", "mishnah_orders": ["Nezikin"], "major_topics": null, "h_weight": 0.6, "f_weight": 0.7, "s_weight": 0.5}
-{"area_id": 5, "area_name": "Holy Things", "hebrew_name": "קדשים", "description": "Temple, sacrifices, kosher", "mishnah_orders": ["Kodashim"], "major_topics": null, "h_weight": 0.7, "f_weight": 0.7, "s_weight": 0.6}
-{"area_id": 6, "area_name": "Purities", "hebrew_name": "טהרות", "description": "Ritual purity and impurity", "mishnah_orders": ["Tohorot"], "major_topics": null, "h_weight": 0.5, "f_weight": 0.8, "s_weight": 0.5}
