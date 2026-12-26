@@ -121,3 +121,66 @@ tripod from the primary sources; O-2 slice rank under tensor powers;
 O-3 LGGR bridge; O-4 rank-to-cost bridge (default: refusal); O-5
 `R(M(2)) ≥ 7` formalized; O-6 ANA-007 terminology reconciliation;
 O-7 reflexive descent.
+
+## v0.3.0 — 2026-12-26 (DTA and reconstruction costs addendum)
+
+**Provenance.** Commissioned by Jeremy Carroll as a bounded
+addendum to this experiment: Priority 1 (a finite determinedness
+theorem, the three-notions separation, the fixed-width message
+bound, the witness/separator fence) and Priority 2 (experimental
+controls), extending §10. Same branch (`arlo/tensor-geometry`),
+same PR (#1674), no merge. AuthorityEffect: None. No parallel IR
+created; production `src/alephir` untouched.
+
+**Built.**
+- `lean4/DtaReconstruction.lean` — new. The DTA instantiations of
+  the repo's existing descent machinery (canonical owners:
+  `fm/lean/Aleph/0.2.3.1.3.FiberDescent.lean`,
+  `fm/lean/Aleph/0.0.0.0.3.Obstruction.lean`,
+  `fm/lean/Aleph/0.2.1.3.1.FiberWidth.lean`), reused, not reproved
+  under new names: `determined_iff` (axioms {propext}; the
+  `Option`-valued decoder avoids the `Classical.choose` the
+  canonical general proof uses), `determined_total_decoder`,
+  `message_necessary` / `message_sufficient` / `message_bits_iff`
+  (the `W ≤ 2^b` bound; codebooks charged separately),
+  `observed_data_recoverable` (no axioms),
+  `two_rules_agree_train_disagree_new` (smallest counterexample:
+  1 training row, 2 rules, 2 values),
+  `demand_determined_rule_not_identified`,
+  `witness_not_separator_for_coarser_observation`. Core only; no
+  sorry/admit/native_decide; `#print axioms` receipts in
+  `docs/verification.md`. Note: core's
+  `List.Nodup.length_le_of_subset` carries `Classical.choice`, so
+  the pigeonhole is proved in decoder form
+  (`attained_length_le`) to keep the package axiom standard.
+- `code/dta_controls.py` — new. Python stdlib only, deterministic,
+  PASS/FAIL runner, 36/36 checks PASS (full output in
+  `docs/verification.md`). S0: arithmetic audit of Jeremy's
+  supplied 512-row benchmark figures (consistent; the figures
+  themselves stay SUPPLIED). S1: freeze-then-open discovery on an
+  independent small fixture (the corrected review ZIP was not
+  attached and was not found; the 512-row dataset was not found
+  either — S6). S2: the g/h tied-rule control. S3: three distinct
+  exception outcomes, byte-exact independent replay, and a
+  negative break-even result (the archival capsule loses to the
+  exact dictionary at every swept exception rate on this
+  fixture). S4: scheme comparison under a common outer encoding,
+  four currencies separate. S5: smallest real Aleph export —
+  checked-JSON census of the 235 import-free `fm/lean/Aleph`
+  files (8,184 declarations) and a kernel-checked compile of the
+  smallest proof-bearing one, `UnorderedPairs.lean` (axioms ⊆
+  {propext, Quot.sound}); the 603 files with imports refused
+  (aggregate build not run). An earlier S5 draft that attempted
+  to kernel-compile all 235 import-free files was mis-scoped and
+  was replaced by this smallest-export design before delivery;
+  its partial output is not used.
+- `paper.md` — new §10.1 (DTA and reconstruction costs);
+  version bumped to v0.3.0; companion-files list updated.
+- `paper_claim_ledger.md` — entries A-23–A-33 appended.
+- `docs/verification.md` — addendum receipts appended (Lean
+  compile + axiom lines; full `dta_controls.py` output).
+
+**Not done / fences.** The supplied benchmark was not recomputed
+(dataset unavailable, A-28). No bridge from the message bound to
+tensor geometry (A-33, UNRESOLVED). No change to production
+archive format or `src/alephir`.

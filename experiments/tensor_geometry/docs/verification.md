@@ -167,3 +167,148 @@ Exit code 0. Complete output:
 
 ALL CHECKS PASSED
 ```
+
+---
+
+## Addendum v0.3.0 — DTA and reconstruction costs (2026-12-26)
+
+### Lean: `lean4/DtaReconstruction.lean`
+
+```
+$ cd experiments/tensor_geometry/lean4
+$ ~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean DtaReconstruction.lean
+```
+
+Exit code 0; no errors, no warnings. The only output is the
+`#print axioms` receipts:
+
+```
+'attained_length_le' depends on axioms: [propext, Quot.sound]
+'message_necessary' depends on axioms: [propext, Quot.sound]
+'message_sufficient' depends on axioms: [propext]
+'message_bits_iff' depends on axioms: [propext, Quot.sound]
+'determined_iff' depends on axioms: [propext]
+'determined_total_decoder' depends on axioms: [propext]
+'observed_data_recoverable' does not depend on any axioms
+'two_rules_agree_train_disagree_new' depends on axioms: [propext]
+'demand_determined_rule_not_identified' depends on axioms: [propext]
+'witness_not_separator_for_coarser_observation' depends on axioms: [propext]
+```
+
+Axioms ⊆ {propext, Quot.sound} throughout; no `sorryAx`, no
+`Classical.choice`, no `native_decide`. (Core's
+`List.Nodup.length_le_of_subset` carries `Classical.choice`; the
+counting is therefore proved in decoder form,
+`attained_length_le`.)
+
+### Python controls: `code/dta_controls.py`
+
+```
+$ cd experiments/tensor_geometry/code
+$ python3 dta_controls.py
+```
+
+Exit code 0. Complete output:
+
+```
+
+== S0. Supplied benchmark figures (SUPPLIED; arithmetic audit only) ==
+PASS  S0 average row size: 426240 / 512 = 832.5 exactly
+PASS  S0 original gap: HSC - DTA = 471
+PASS  S0 untying only the repeated reference: +6 bytes
+PASS  S0 wrapper removal reverses the comparison: 49,135 (DTA) > 49,104 (HSC) by 31  -- sign flips: -471 -> +31
+PASS  S0 frequency-reorder gap 172 has no operands to recompute  -- SUPPLIED only, recorded as such
+PASS  S0 dictionary figure 16,593 is a different serialization  -- SUPPLIED only; not comparable byte-for-byte with DTA/HSC
+PASS  S0 WSC control arithmetic (paper A-20): 324+16797=17121, 798+42=840
+
+== S1. Discovery frozen before held-out records are opened ==
+training rows: 8; distinct normalized contexts: 1; goals: 2; proofs: 8; proof shapes: 2
+PASS  S1 training has exactly two normalized proof shapes  -- shapes=2
+  frozen rule for shape pair: pattern=['pair', ['app', ['const', ['hole', 0]], ['var', 'v0']], ['app', ['const', ['hole', 0]], ['var', 'v0']]] holes=1 search_ops_so_far=9
+  frozen rule for shape app: pattern=['app', ['const', ['hole', 0]], ['var', 'v0']] holes=1 search_ops_so_far=13
+PASS  S1 tied rule discovered: one hole at both function slots  -- pattern=['pair', ['app', ['const', ['hole', 0]], ['var', 'v0']], ['app', ['const', ['hole', 0]], ['var', 'v0']]]
+  held-out[metadata]: 2/2 matched, 0 exceptions (normalized row + empty vector)
+  held-out[new_slots]: 2/2 matched, 0 exceptions (normalized row + empty vector)
+  held-out[unseen_template]: 0/2 matched, 2 exceptions (normalized row + empty vector)
+  held-out[rule_miss]: 0/2 matched, 2 exceptions (normalized row + empty vector)
+PASS  S1 family overlap reported: held-out shapes seen in training  -- overlap=6 of 8 held-out rows (metadata, new-slot AND rule-miss rows share the training shape; only the unseen template is shape-disjoint)
+PASS  S1 metadata-only changes all match the frozen rules
+PASS  S1 new slots generalize (fresh references match)
+PASS  S1 structurally unseen template does not match (kept separate)
+PASS  S1 rule misses are exceptions with empty call vectors
+  distinct residual vectors over training rows: 4
+PASS  S1 residual vectors reported  -- one distinct vector per captured reference; each vector serves one shape-A row and one shape-B row
+
+== S2. g/h control: same context, identical dependent type ==
+PASS  S2 g and h carry the identical type term in one context
+  (g x, g x): tied-match=True scope_ok=True type_ok=True
+  (h x, h x): tied-match=True scope_ok=True type_ok=True
+  (g x, h x): tied-match=False scope_ok=True type_ok=True
+  (k x, k x) new slot: tied-match=True scope_ok=True type_ok=True
+  (g x, g y) changed occurrence: tied-match=False scope_ok=True type_ok=True
+PASS  S2 (g x, g x) accepted under the tied rule
+PASS  S2 (h x, h x) accepted under the tied rule
+PASS  S2 (g x, h x) REJECTED under the tied rule
+PASS  S2 (g x, h x) is nevertheless scope- and type-valid (a rule miss, not an invalid input)
+PASS  S2 generalization to a new slot (k x, k x) accepted
+PASS  S2 changed occurrence (g x, g y): unchanged context and goal, scope and type both still valid
+  g retyped, proof fixed: scope_ok=True type_ok=False
+PASS  S2 type change of g: scope validity and type validity separate  -- scope VALID, type INVALID, recorded separately
+
+== S3. Exceptions: three distinct outcomes, replay, break-even ==
+  outcomes over 12 rows: {'OK': 10, 'RULE_MISS': 2}
+PASS  S3 valid rule misses are RULE_MISS, kept in exact order
+PASS  S3 independent replay reconstructs every row byte-exactly
+PASS  S3 invalid input is INVALID_INPUT, not a rule miss
+PASS  S3 budget exhaustion is BUDGET_EXHAUSTED, distinct from a miss
+  exception-rate sweep (capsule = rules + calls + exception rows; baseline = exact dictionary over the same rows):
+    rate=0.00 exceptions=0 capsule=22747 dictionary=1817
+    rate=0.01 exceptions=2 capsule=23540 dictionary=2839
+    rate=0.02 exceptions=4 capsule=24334 dictionary=3861
+    rate=0.05 exceptions=10 capsule=26716 dictionary=6927
+    rate=0.10 exceptions=20 capsule=30706 dictionary=12057
+    rate=0.20 exceptions=40 capsule=38686 dictionary=22317
+PASS  S3 break-even point reported including overhead  -- capsule first exceeds dictionary at rate=0.0 (None = not within the swept range)
+
+== S4. Scheme comparison, common outer encoding ==
+  template schemes (wrapper depth 0): tied=181 untied=215
+PASS  S4 tied scheme is smaller than untied (one filler per row instead of two)
+  wrapper depth 0: {'dictionary': 4943, 'dag_sequential': 364, 'dag_frequency': 365}
+  wrapper depth 1: {'dictionary': 5051, 'dag_sequential': 471, 'dag_frequency': 471}
+  wrapper depth 2: {'dictionary': 5159, 'dag_sequential': 571, 'dag_frequency': 571}
+PASS  S4 frequency numbering changes the DAG payload size  -- identifier numbering is a real cost variable, as supplied
+PASS  S4 wrapper depth strictly increases stored-entry bytes
+  currencies for the unwrapped corpus (kept separate):
+    C_search (discovery node visits): 13
+    C_description: the byte table above (per scheme)
+    C_reconstruction (DAG intern visits, depth 0): 176
+    C_verification: S3's independent replay (row-wise comparison); not charged in bytes
+PASS  S4 no promotion is made on bytes alone  -- four currencies reported separately, per the addendum
+
+== S5. Smallest real proof-bearing Aleph export ==
+  fm/lean/Aleph: 838 files; 603 have imports (REFUSED for standalone export: kernel-checking them needs the aggregate build, not run here); 235 import-free
+  checked-JSON census: 235 import-free files, 8184 declarations (regex census; NOT kernel-checked)
+  export selection: smallest proof-bearing import-free file = UnorderedPairs.lean (970 bytes, 3 declarations, theorems: ['unordered_pairs_values', 'unordered_pairs_pos'])
+  kernel check: pristine file + appended ['#print axioms UnorderedPairs.unordered_pairs_values', '#print axioms UnorderedPairs.unordered_pairs_pos'] compiled from /tmp/dta_export_audit.lean: exit=0 stderr-lines=0
+    'UnorderedPairs.unordered_pairs_values' does not depend on any axioms
+    'UnorderedPairs.unordered_pairs_pos' depends on axioms: [propext, Quot.sound]
+PASS  S5 census covers exactly the import-free Aleph files  -- 235 files, 8184 declarations, 233 of them proof-bearing
+PASS  S5 kernel-checked Lean: the exported file compiles (exit 0)  -- checked JSON (the census above) is labelled separately from kernel-checked Lean (this one compile)
+PASS  S5 axiom audit of the exported file recorded  -- FINDING: exported file meets the package standard (no sorryAx, no Classical.choice)
+  omitted fields: proof bodies are not decomposed into the synthetic fixture's ctx/goal/proof schema (tactic proofs do not map onto it); docstrings and comments are not exported; the census records declaration kind + name + file bytes.
+  refusals: every Aleph file with imports (the aggregate build was not run; heavy-build policy), counted above; import-free files other than the selected one are censused as checked JSON only, not kernel-checked.
+
+== S6. Supplied benchmark dataset: availability ==
+PASS  S6 no file in this repository matches the supplied size/SHA  -- the 512-row / 426,240-byte benchmark and the corrected review fixture were not found in the repo or the workspace locations searched; Jeremy's figures for them stay SUPPLIED (S0)
+
+36/36 checks passed
+ALL CHECKS PASSED
+```
+
+Notes on the addendum receipts: S0 audits the internal arithmetic of the SUPPLIED
+benchmark figures only (A-27); the dataset itself was not found (S6, A-28). S5's
+kernel check compiles a copy of the pristine `UnorderedPairs.lean` with the two
+`#print axioms` lines appended, at `/tmp/dta_export_audit.lean`; the axiom lines
+it prints are reproduced inside the S5 block above. An earlier mis-scoped S5
+draft (kernel-compiling all 235 import-free files) was replaced before delivery
+and none of its output is used.

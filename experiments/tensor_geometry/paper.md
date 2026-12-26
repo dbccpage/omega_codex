@@ -2,8 +2,9 @@
 
 **Author:** Jeremy H. Carroll
 **Date:** 2026-12-26
-**Version:** v0.2.0 (v0.1.0 was the assessment of the Maaz post alone;
-this edition extends it to the ALEPH commission)
+**Version:** v0.3.0 (v0.1.0 was the assessment of the Maaz post alone;
+v0.2.0 extended it to the ALEPH commission; v0.3.0 adds the DTA and
+reconstruction-costs addendum, §10.1)
 **AuthorityEffect: None.**
 **Companion files:** `paper_claim_ledger.md` (every claim classified
 PROVED / CHECKED / ASSUMED / CONJECTURE / REFUTED / UNRESOLVED, with
@@ -12,7 +13,8 @@ review of the source post), `docs/source_transcription.md`,
 `docs/aleph_crosswalk.md`, `docs/adversarial_review.md`,
 `docs/openai_math_assessment.md`, `docs/verification.md`,
 `lean4/TensorGeometry.lean`, `lean4/FiniteObstruction.lean`,
-`lean4/LggrSlice.lean`, `code/checks.py`, `code/finite_checks.py`.
+`lean4/LggrSlice.lean`, `lean4/DtaReconstruction.lean`,
+`code/checks.py`, `code/finite_checks.py`, `code/dta_controls.py`.
 
 ## 1. Abstract
 
@@ -272,6 +274,186 @@ both WSC implementations already knew the generating rule, so their
 discovered. This experiment's §9 layer is experimental: production
 `src/alephir` deliberately scores no MDL proxy, and nothing here
 changes that (crosswalk).
+
+### 10.1 DTA and reconstruction costs (addendum, 2026-12-26)
+
+This subsection prices a different reconstruction problem — DTA
+(demand–tableau archive) reconstruction of declaration rows — as an
+*independent control* on the price claims of §10–§11. **No bridge
+to tensor geometry is proved here**: no monotonicity or encoding
+theorem relates the message bound below to any tensor quantity, so
+nothing in this subsection raises or lowers any bound in §§6–11. It
+tests whether the accounting discipline of §10 (four currencies,
+codebooks charged separately, supplied rules not priced as
+discovered) survives contact with a second domain. Formalization:
+`lean4/DtaReconstruction.lean` (Lean 4 core only, axioms ⊆
+{propext, Quot.sound} throughout); controls:
+`code/dta_controls.py` (Python stdlib only, 36/36 checks PASS;
+full output in `docs/verification.md`). Ledger: A-23–A-33.
+
+**The determinedness theorem (A-23, PROVED).** Fix a family of
+candidate reconstruction rules, a training observation (the list of
+training inputs), and a target demand (a new input). A rule is
+*compatible* when it agrees with the demanded values on every
+training input; the compatible rules form the fiber of the
+observation map over the training record. `determined_iff`: the
+demanded answer at the new input is determined — there is a decoder
+from attained observations to answers, correct on every compatible
+rule — **if and only if** the demand is constant on every nonempty
+compatible class. The decoder's domain is the attained observations
+only; it is built by first-match scan (`decodeFirst`), whose
+evaluation cost is a scan of the candidate family and is charged
+as discovery, not description. No choice is used: the decoder is
+`Option`-valued and partial exactly where the observation is
+unattained. The total-decoder form (`determined_total_decoder`)
+takes the default value as explicit data. This is the DTA
+instantiation of the repo's existing descent machinery, reused,
+not reproved under a new name: `Aleph.Discovery.FiberDescent`
+(`fm/lean/Aleph/0.2.3.1.3.FiberDescent.lean`) proves
+`factors_iff_fiberConstant` and `no_obstruction_iff_fiberConstant`
+for the general factorization form — its proof takes the default
+from `[Nonempty Q]` by `Classical.choose`, which is exactly the
+choice the `Option`-valued form here avoids — and the realized
+form `realized_fiber_decode_iff` in
+`fm/lean/Aleph/0.0.0.0.3.Obstruction.lean`. The counting and
+indexing arguments below likewise instantiate
+`fm/lean/Aleph/0.2.1.3.1.FiberWidth.lean`
+(`factors_iff_recoverable_and_nonempty_of_nonempty_report`,
+`exists_side_fin_recoverable_iff`, `binary_width_minimal`).
+
+**Three notions the WSC-style work conflates (A-25, PROVED).**
+(i) *Recovery of observed data* is free: observed data always
+factors through the observation (`observed_data_recoverable`, no
+axioms). (ii) *The next demanded output* is determined exactly
+under the constancy condition above. (iii) *Identity of the
+generating rule* is strictly stronger. Smallest counterexample,
+for (ii): the two rules `id` and `fun _ => false` on `Bool` agree
+on the single training row `[false]` and disagree at the new
+input `true` — one training row, two rules, two values; the demand
+at `true` is not determined and no decoder exists
+(`two_rules_agree_train_disagree_new`). For (iii) vs (ii):
+`ruleA`/`ruleB` on `Fin 4` agree on training `[0, 1]` and on the
+demanded input `2`, and differ at `3` — the demand at `2` *is*
+determined while the rule is not identified
+(`demand_determined_rule_not_identified`). A frozen match
+therefore establishes syntactic equality at specified positions
+within a row, and nothing more: not the generating rule, not
+equality across environments, not type-correctness of the proof.
+
+**The message bound (A-24, PROVED).** With the observation shared,
+exact recovery of the demanded value needs an additional
+fixed-width message. Let `W` be the maximum, over attained fibers,
+of the number of distinct demanded values in the fiber.
+`message_bits_iff`: a `b`-bit scheme (encoder into `Fin (2^b)`,
+decoder back) exists **if and only if** `W ≤ 2^b`; equivalently
+the minimum width is `⌈log₂ W⌉` (`message_necessary` by a
+constructive pigeonhole over first representatives of the fiber's
+demanded values; `message_sufficient` by explicit indexing —
+`idxOf` into the fiber's value list, decoded by list lookup).
+Terms: the fibers are finite and attained; at least one case
+exists (sufficiency is stated for `0 < k` messages — with no
+attained case there is nothing to send and `Fin 0` has no
+messages, the matched-emptiness clause of the canonical result);
+the codebooks — the fiber value list on the sufficiency side, the
+(encoder, decoder) pair on the necessity side — are **agreed
+beforehand and charged separately, never inside the bound**.
+
+**Witness ≠ separator (A-26, PROVED, finite scope only).**
+`ruleC`/`ruleD` on `Fin 2`: the demand at input `1` is determined
+under the full observation `[0, 1]` and not determined under the
+coarsened observation `[0]`; the witness that separates the rules
+under the fine observation yields no separator under the coarse
+one (`witness_not_separator_for_coarser_observation`). This is a
+finite two-observation fact about information, not efficiency:
+**no general complexity lower bound is claimed** — nothing here
+bounds the cost of *finding* a separator in general, and the
+first-match decoder above is a family scan, not an efficient
+separator.
+
+**The supplied 512-row benchmark (A-27, SUPPLIED; A-28,
+UNRESOLVED).** Jeremy's figures for the independently replayed
+synthetic benchmark — 512 JSONL declarations, 426,240 bytes; two
+normalized shapes, both seen in training; the rule's holes
+`[0, 1, 1]` (a captured domain used at the same reference twice);
+original DTA 49,595 bytes vs structural-sharing HSC 50,066;
+untying only the repeated reference 49,601; removing the 20 id
+wrappers reverses the comparison (49,135 vs 49,104); frequency
+reordering of DAG identifiers shrinks the original gap to 172; a
+dictionary over normalized rows (names and binder IDs retained
+separately) gives 16,593 bytes in a different serialization; the
+49,370-byte file labelled final is an older single-application
+example; source SHA-256
+`a0cf477edc148a936aec310e4f136b2837d65d3fc8927c597c84b55368d58876`
+— are recorded as **fixture results, not a corpus estimate**, and
+stay SUPPLIED: neither the corrected fixture from the review ZIP
+(no ZIP was attached or found) nor any file matching the supplied
+size or SHA was found in this repository or in the workspace
+locations searched on 2026-12-26 (controls S0, S6). What was
+recomputed is the figures' internal arithmetic, which is
+consistent: gap 471; untying +6; wrapper removal flips the sign
+(−471 → +31); mean row size 832.5 bytes exactly. The controls
+below therefore run on an **independent small fixture** built by
+`dta_controls.py`, identified as such wherever its numbers appear.
+
+**Controls on the independent fixture (A-29–A-31, CHECKED).**
+Discovery was frozen before any held-out record was opened (S1):
+8 training rows, 1 normalized context, 2 goals, 8 proofs, exactly
+2 normalized proof shapes; n-ary anti-unification (13 search node
+visits) finds the tied rule `pair(app(F, v0), app(F, v0))` — one
+hole, at the reference position inside both `const` slots.
+Held out, reported separately: metadata-only changes 2/2 matched;
+new slots (fresh references) 2/2 matched; structurally unseen
+template 0/2; rule misses 0/2, kept as exceptions carrying the
+normalized row and an empty call vector, in exact order. Family
+overlap: 6 of 8 held-out rows share a training shape (only the
+unseen template is shape-disjoint); 4 distinct residual vectors,
+one per captured reference. The g/h control (S2): in one context,
+`g` and `h` carry the *identical* dependent type term; `(g x, g x)`
+and `(h x, h x)` are accepted under the tied rule, `(g x, h x)` is
+rejected — while remaining scope-valid and type-valid (a rule
+miss, not an invalid input); a new slot `(k x, k x)` is accepted;
+the changed occurrence `(g x, g y)` verifies against the
+unchanged context and goal; retyping `g` with the proof text
+fixed gives scope VALID / type INVALID, recorded separately.
+Exceptions (S3): `INVALID_INPUT`, `BUDGET_EXHAUSTED` and
+`RULE_MISS` are three distinct outcomes; independent replay from
+the capsule alone reconstructs every row byte-exactly. The
+break-even test is a **negative result**: the archival capsule
+(frozen rules + one call vector and one rule reference per row +
+outcome vector + exception rows) is larger than the exact
+dictionary over the same rows at *every* swept exception rate,
+including 0 (22,747 vs 1,817 bytes at rate 0; 38,686 vs 22,317 at
+rate 0.20) — on rows this small the per-call bookkeeping
+dominates, and no exception rate in [0, 0.20] rescues it.
+Scheme comparison under the common outer encoding (S4, canonical
+JSON; description currency only): tied template 181 bytes vs
+untied 215; exact dictionary 4,943; DAG structural sharing
+(experiment-local hash-consing, *not* production `src/alephir`)
+364 with sequential identifier numbering and 365 with frequency
+numbering at wrapper depth 0 — numbering changes the price and
+its sign is not fixed — rising to 471/471 at depth 1 and 571/571
+at depth 2, while the dictionary grows 4,943 → 5,051 → 5,159.
+The four currencies stay separate: C_search = 13 discovery node
+visits; C_description = the byte figures above; C_reconstruction
+= 176 DAG intern visits at depth 0; C_verification = the S3
+replay. No scheme is promoted on byte savings.
+
+**The smallest real Aleph export (A-32, CHECKED census;
+kernel-checked Lean for the export).** `fm/lean/Aleph` holds 838
+`.lean` files at this revision; 603 carry imports and are refused
+for standalone export (kernel-checking them needs the aggregate
+build, not run here). The 235 import-free files were censused as
+checked JSON (regex declaration census: 8,184 declarations, 233
+proof-bearing files — *not* kernel-checked). The export itself is
+the smallest proof-bearing import-free file:
+`UnorderedPairs.lean` (970 bytes; 1 def, 2 theorems). It compiles
+under the pinned toolchain (exit 0), and its axiom audit —
+`unordered_pairs_values`: no axioms; `unordered_pairs_pos`:
+{propext, Quot.sound} — meets this package's standard. Omitted
+fields, recorded: proof bodies are not decomposed into the
+fixture's ctx/goal/proof schema (tactic proofs do not map onto
+it); docstrings and comments are not exported; the census records
+declaration kind, name, and file bytes only.
 
 ## 11. Computational results
 
