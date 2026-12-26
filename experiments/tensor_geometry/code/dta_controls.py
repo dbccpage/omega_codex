@@ -30,6 +30,7 @@ import json
 import re
 import subprocess
 import sys
+from tempfile import TemporaryDirectory
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -788,11 +789,12 @@ def s5_real_export():
         audit_lines = [f"#print axioms "
                        f"{ns.group(1) + '.' if ns else ''}{n}"
                        for n in sel["theorems"]]
-        audit_copy = Path("/tmp/dta_export_audit.lean")
-        audit_copy.write_text(src.rstrip() + "\n\n"
-                              + "\n".join(audit_lines) + "\n")
-        p = subprocess.run([str(LEAN), str(audit_copy)],
-                           capture_output=True, text=True, timeout=300)
+        with TemporaryDirectory(prefix="dta_export_") as tmp:
+            audit_copy = Path(tmp) / "dta_export_audit.lean"
+            audit_copy.write_text(src.rstrip() + "\n\n"
+                                  + "\n".join(audit_lines) + "\n")
+            p = subprocess.run([str(LEAN), str(audit_copy)],
+                               capture_output=True, text=True, timeout=300)
         axioms = [ln for ln in p.stdout.splitlines()
                   if "depends on axioms" in ln
                   or "does not depend on any axioms" in ln]
