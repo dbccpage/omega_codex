@@ -9,7 +9,7 @@ from dataclasses import field
 from pydantic.dataclasses import dataclass
 from enum import Enum
 from omega_engine_governance.contracts import (
-    AuthorityEffect, ComponentRole, ContractCategory, ContractStatus, SchemaHash,
+    AuthorityEffect, ComponentRole, ContractCategory, SchemaHash,
 )
 from typing import List, Optional, Union
 from omega_engine_governance.contracts.sealed import Sealed
