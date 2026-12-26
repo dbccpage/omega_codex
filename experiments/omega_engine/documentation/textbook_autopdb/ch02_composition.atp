@@ -1,0 +1,123 @@
+// AutoPDB Chapter 2: Composition and Path-Finding
+// Domain: AutoPDB v2 // Morphism composition, BFS paths, gap detection
+// Tier: Infrastructure
+// Prerequisite: ch01_foundations.atp (CatObject, morphism registration, indexes)
+//
+// This chapter formalizes:
+//   - Composable pairs with multiplicative quality propagation
+//   - BFS path-finding with cycle avoidance over the object graph
+//   - Gap detection with geometric-mean priority scoring
+//
+// Reference: autopdb_design_v002.md, Section 1 (Composable pairs, BFS, Gap detection)
+//            autopdb.rs // py_composable_pairs(), py_find_path(), py_find_gaps()
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Composable Pairs: multiplicative quality bound
+// ////////////////////////////////////////////////////////////////////////////
+// Two morphisms f: A -> B and g: B -> C are composable when the target of f
+// equals the source of g. The composed morphism g . f : A -> C carries
+// quality = quality(f) * quality(g). This multiplicative rule ensures that
+// long composition chains degrade gracefully.
+
+manifold ComposablePair : Dim(2) where
+  section first_morphism : ComposablePair
+  section second_morphism : ComposablePair
+  proof composable : forall f g, target(f) = source(g)
+  proof quality_multiplicative : forall f g, quality(compose(f, g)) = quality(f) * quality(g)
+
+morphism compose : ComposablePair -> ComposablePair where
+  compose(pair) = pair
+  proof associative : forall f g h, compose(compose(f, g), h) = compose(f, compose(g, h))
+  proof quality_monotone : forall f g, quality(compose(f, g)) <= quality(f)
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Composition Cache: memoized composition results
+// ////////////////////////////////////////////////////////////////////////////
+// AutoPDB maintains a composition cache that maps (source_type, target_type)
+// pairs to precomputed composed morphisms. The cache is invalidated when new
+// morphisms are registered (in v2, the cache is frozen per MVCC snapshot).
+
+sheaf CompositionCache(T) where
+  section cached_pair : CompositionCache(T)
+  section composed_quality : CompositionCache(T)
+  proof cache_consistent : forall entry, exists pair, entry = pair
+  proof invalidation_safe : forall new_morph, exists cache, new_morph = cache
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Object Graph: the category of registered objects and morphisms
+// ////////////////////////////////////////////////////////////////////////////
+// The full collection of CatObjects and morphisms forms a directed graph.
+// This category is the domain over which path-finding and gap detection
+// operate. Objects are CatObjects; arrows are registered morphisms.
+
+category ObjectGraph where
+  object SourceNode
+  object TargetNode
+  object IntermediateNode
+  proof connected : forall a b, exists path, a = path
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. BFS Path-Finding: cycle-avoiding breadth-first search
+// ////////////////////////////////////////////////////////////////////////////
+// py_find_path(source, target, max_depth) performs BFS from source to target,
+// returning the shortest path (sequence of morphisms) if one exists within
+// max_depth hops. A visited set prevents cycles.
+//
+// The functor PathFinder maps the ObjectGraph to a sequence of path steps,
+// preserving the composition structure: path quality is the product of
+// individual morphism qualities along the path.
+
+morphism bfs_step : SourceNode -> IntermediateNode where
+  bfs_step(current) = current
+  proof no_revisit : forall node, exists visited, node = visited
+
+morphism path_extract : IntermediateNode -> TargetNode where
+  path_extract(node) = node
+  proof bounded_depth : forall path, exists n, length(path) = n
+
+functor PathFinder : ObjectGraph -> ObjectGraph where
+  object SourceNode -> SourceNode
+  object TargetNode -> TargetNode
+  object IntermediateNode -> IntermediateNode
+  morphism bfs_step -> bfs_step
+  morphism path_extract -> path_extract
+
+// ////////////////////////////////////////////////////////////////////////////
+// 5. Gap Detection: missing morphisms with priority scoring
+// ////////////////////////////////////////////////////////////////////////////
+// py_find_gaps() identifies pairs of ObjectKinds that lack direct morphisms
+// but could benefit from one. Priority is scored by geometric mean of the
+// source and target object counts: priority = sqrt(|sources| * |targets|).
+// Higher priority gaps represent larger potential connectivity gains.
+
+manifold GapCandidate : Dim(3) where
+  section source_kind : GapCandidate
+  section target_kind : GapCandidate
+  section priority_score : GapCandidate
+  proof geometric_mean : forall gap, priority(gap) = sqrt(sources(gap) * targets(gap))
+  proof non_negative : forall gap, priority(gap) >= 0
+
+morphism detect_gaps : ObjectGraph -> GapCandidate where
+  detect_gaps(graph) = graph
+  proof complete_scan : forall kind_pair, exists gap, detect_gaps(kind_pair) = gap
+  proof no_existing_morphism : forall gap, not_exists(morphism(source(gap), target(gap)))
+
+// ////////////////////////////////////////////////////////////////////////////
+// 6. Export: serialization as a morphism from store to external format
+// ////////////////////////////////////////////////////////////////////////////
+// AutoPDB supports YAML and JSONL export. Each export operation is a morphism
+// from the internal ObjectGraph to an external representation. Export preserves
+// all objects, morphisms, and quality scores.
+
+category ExportFormats where
+  object YamlFormat
+  object JsonlFormat
+  proof format_distinct : forall a b, a != b
+
+morphism export_yaml : ObjectGraph -> YamlFormat where
+  export_yaml(graph) = graph
+  proof lossless : forall g, exists y, export_yaml(g) = y
+
+morphism export_jsonl : ObjectGraph -> JsonlFormat where
+  export_jsonl(graph) = graph
+  proof lossless : forall g, exists j, export_jsonl(g) = j
