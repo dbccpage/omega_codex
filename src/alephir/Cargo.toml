@@ -14,6 +14,13 @@ path = "src/lib.rs"
 name = "aleph-ir"
 path = "src/bin/aleph_ir.rs"
 
+# Opt-in experiment: independent decoder/verifier for the
+# aleph_ir.subst-exp/v1 archive (see
+# omega_engine_one_aleph_ir/experiments/substitution_compression/FORMAT.md).
+[[bin]]
+name = "aleph-ir-subst-verify"
+path = "src/bin/aleph_ir_subst_verify.rs"
+
 [dependencies]
 libsqlite3-sys = { version = "0.30.1", features = ["bundled"] }
 serde = { version = "1.0", features = ["derive"] }
