@@ -8,7 +8,6 @@ from pydantic import ConfigDict
 from pydantic.dataclasses import dataclass
 from typing import Protocol, runtime_checkable, Any
 
-from omega_engine_governance.contracts import AuthorityEffect
 
 
 @runtime_checkable

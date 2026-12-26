@@ -1,0 +1,2 @@
+PIN OK: vendor/19L57G1 at the pinned commit and tree, clean
+BINDINGS OK: row digests recompute at the pinned commit

@@ -1,0 +1,45 @@
+usage: symbol-game [-h]
+                   {code-change-create-task,code-change-attach-candidate,code-change-evaluate,code-change-verify-run-root,code-change-run-fixture,code-change-render-markdown,gate11-self,gate11-ingest,gate11-project,verify-glyph-reply,compile-prompt,verify-prompt,create-task-from-prompt,run-turn,run-bout,run,create-task,attach-candidate,evaluate,verify-run-root,render-markdown,search-gauge,serve,demo,level-engine} ...
+
+Symbol Game commands and offline MSS-N demo catalog
+
+positional arguments:
+  {code-change-create-task,code-change-attach-candidate,code-change-evaluate,code-change-verify-run-root,code-change-run-fixture,code-change-render-markdown,gate11-self,gate11-ingest,gate11-project,verify-glyph-reply,compile-prompt,verify-prompt,create-task-from-prompt,run-turn,run-bout,run,create-task,attach-candidate,evaluate,verify-run-root,render-markdown,search-gauge,serve,demo,level-engine}
+    code-change-create-task
+                        Build code-change proposal envelope
+    code-change-attach-candidate
+                        Attach code-change patch candidate
+    code-change-evaluate
+                        Evaluate code-change candidate
+    code-change-verify-run-root
+                        Verify code-change run root
+    code-change-run-fixture
+                        Run the whole code-change path once under a trace
+                        (deterministic fixture)
+    code-change-render-markdown
+                        Render Markdown from code-change run root
+    gate11-self         Host-verify frozen K0 fixtures
+    gate11-ingest       Parse symbolic proposal + host-verify
+    gate11-project      CochainProjector phi1/gamma2
+    verify-glyph-reply  Run the glyph-calculus host check over a packet and
+                        emit its receipt
+    compile-prompt      Compile a content-addressed PromptArtifactV1
+    verify-prompt       Strictly verify a PromptArtifactV1
+    create-task-from-prompt
+                        Build envelope bound to PromptArtifactV1
+    run-turn            Execute a Symbol Game turn / bout from prompt
+    run-bout            Execute a Symbol Game turn / bout from prompt
+    run                 Execute a Symbol Game turn / bout from prompt
+    create-task         Build a PacketEnvelopeV2 llm-turn packet
+    attach-candidate    Attach a candidate turn reply
+    evaluate            Independently evaluate turn candidate
+    verify-run-root     Strictly reparse a run root
+    render-markdown     Render Markdown from a run root
+    search-gauge        Stream exact finite signed-graph gauge candidates as
+                        JSONL
+    serve               Serve the local FastAPI workbench
+    demo                List, run, and verify installed offline MSS-N demos
+    level-engine        Run the packaged research Level Engine
+
+options:
+  -h, --help            show this help message and exit

@@ -1,0 +1,238 @@
+# ==============================================================================
+# HYBRID US-CAPCO / SOVIET GOSTAYNA CLASSIFICATION SCHEMA (SECRET AND ABOVE)
+# Banner Format:
+#   <US_LEVEL>/<RU_LEVEL>//<COMPARTMENT>/<SAP_TIER>//<DISSEM_CONTROLS>//<HANDLING>
+# Example:
+#   TS/ОВ//USAP-W+/OP-0//NOFORN/ORCON/HANDWRITTEN-ONLY/MASK-ABSURD
+# ==============================================================================
+
+schema:
+  id: "us-su-classification-matrix"
+  version: "1.0.0"
+  authority_basis:
+    us:
+      - "EO 13526 (National Security Information)"
+      - "10 U.S.C. § 119 (DoD Special Access Programs & Waivers)"
+      - "ICD 710 / CAPCO Register (Control Markings)"
+      - "Atomic Energy Act of 1954 (RD/FRD/Sigma)"
+    soviet_rf:
+      - "Law on State Secrets (Гостайна — 3-tier + ОВ apex)"
+      - "Politburo Special Folder Protocol (Особая папка)"
+      - "First Department Custody Rules (Первый отдел / Секретная часть)"
+      - "Maskirovka Doctrine (Активная маскировка)"
+
+# ------------------------------------------------------------------------------
+# 1. CLASSIFICATION TIERS (SECRET AND ABOVE)
+# ------------------------------------------------------------------------------
+classification_tiers:
+
+  - rank: 1
+    code: "S"
+    us_label: "SECRET"
+    ru_label: "СЕКРЕТНО"
+    ru_abbrev: "С"
+    damage_threshold: "Serious damage to national security or state defense."
+    clearance_required:
+      us: "Secret"
+      ru: "Форма № 2 (Form 2)"
+    oversight: "Standard agency security office + First Department registry."
+    storage: "GSA-approved safe; numbered ledger sign-out (учтённая тетрадь)."
+
+  - rank: 2
+    code: "TS"
+    us_label: "TOP SECRET"
+    ru_label: "СОВЕРШЕННО СЕКРЕТНО"
+    ru_abbrev: "СС"
+    damage_threshold: "Exceptionally grave damage to national security."
+    clearance_required:
+      us: "Top Secret (SSBI / Tier 5)"
+      ru: "Форма № 1 (Form 1)"
+    oversight: "Agency Inspector General + embedded First Department officer."
+    storage: "SCIF or Category-1 vault; wax/mastic seal (сургучная печать) on door."
+
+  - rank: 3
+    code: "TS-SCI"
+    us_label: "TOP SECRET // SCI"
+    ru_label: "ОСОБОЙ ВАЖНОСТИ"
+    ru_abbrev: "ОВ"
+    note: "First point where Soviet law adds an explicit 4th statutory tier above Top Secret."
+    damage_threshold: "Catastrophic compromise of intelligence sources, nuclear command, or strategic continuity."
+    compartments_examples:
+      us: ["SI (Special Intelligence)", "TK (Talent Keyhole)", "HCS (HUMINT Control System)", "RD-SIGMA"]
+      ru: ["Литер «М»", "Литер «К»", "Особый период (Special Period)"]
+    oversight: "SSCI / HPSCI (US) + Presidential / Politburo Secretariat (RU)."
+    storage: "Accredited SCIF; air-gapped; zero personal electronics; geographic erasure (ЗАТО) for facilities."
+
+  - rank: 4
+    code: "SAP-A"
+    us_label: "TOP SECRET // SAR (ACKNOWLEDGED SAP)"
+    ru_label: "ОВ // ЗАКРЫТАЯ ТЕМА (П/Я)"
+    ru_abbrev: "ОВ-ЗТ"
+    existence_classified: false
+    details_classified: true
+    cover_mechanism: "Publicly named program or P.O. Box institute (почтовый ящик, e.g., п/я В-8421); technical internals locked behind Bigot List."
+    oversight: "Defense/Intel Congressional Committees (written classified reports)."
+
+  - rank: 5
+    code: "USAP"
+    us_label: "TOP SECRET // SAR (UNACKNOWLEDGED SAP)"
+    ru_label: "ОВ // ОСОБАЯ ПАПКА"
+    ru_abbrev: "ОВ-ОП"
+    existence_classified: true
+    details_classified: true
+    access_model: "Bigot List (named billet roster); strict two-person rule."
+    cover_mechanism: "Funded via 'black budget' pass-throughs and fictitious cover programs; facility omitted from civilian maps (ЗАТО)."
+    oversight: "Selected Congressional committees in closed session."
+    copy_policy: "Single numbered copy (Экз. № 1); copying strictly prohibited (Снятие копий воспрещается)."
+
+  - rank: 6
+    code: "USAP-W"
+    us_label: "TOP SECRET // WAIVED USAP (CARVE-OUT)"
+    ru_label: "ОВ // ОСОБАЯ ПАПКА — ОСОБОГО ХРАНЕНИЯ"
+    ru_abbrev: "ОВ-ОП-ОХ"
+    existence_classified: true
+    statutory_ceiling: true
+    note: "Real-world legal ceiling. Often nested as a 'carve-out' buried inside an unrelated SAP."
+    oversight: "Gang of Eight ONLY; oral briefings only; zero leave-behind documents."
+    drafting_rule: "Handwritten by cleared principal only; no stenographers, no typists, no networked devices."
+    retention_rule: "Return to vault immediately after reading (Возвратить немедленно) or witnessed incineration."
+
+  - rank: 7
+    code: "OP-0"
+    custom_tier: true
+    us_label: "BEYOND-SAP // APOPHATIC WAIVED-PLUS (USAP-W+)"
+    ru_label: "НУЛЕВАЯ ПАПКА // ОСОБОЙ БЕЗУМНОСТИ (НП-0)"
+    ru_abbrev: "НП-0"
+    existence_classified: true
+    existence_of_classification_classified: true
+    damage_threshold: "Ontological, existential, or reality-breaking absurdity; disclosure causes institutional panic or immediate disbelief."
+    access_model:
+      roster: "No written Bigot List; verification via challenge-response shibboleths only."
+      max_living_witting_personnel: 7
+      congressional_notification: "NONE (statutory bypass via non-existence)"
+      executive_notification: "Plausible deniability; principal is briefed only if containment fails."
+    record_policy:
+      written_facts: "FORBIDDEN"
+      digital_footprint: "ZERO"
+      permitted_artifacts: "Incoherent marginalia, surreal cover stories, and deliberately funny clues."
+      declassification_schedule: "NEVER (Хранить в забвении / Store in Oblivion)"
+
+# ------------------------------------------------------------------------------
+# 2. DISSEMINATION & HANDLING CONTROLS (CAPCO + SOVIET HYBRID)
+# ------------------------------------------------------------------------------
+dissemination_controls:
+
+  # --- Standard U.S. CAPCO Markings ---
+  NOFORN:
+    full_name: "Not Releasable to Foreign Nationals"
+    scope: "U.S. citizens only; excludes Five Eyes unless superseded by REL TO."
+  ORCON:
+    full_name: "Originator Controlled"
+    scope: "Recipient cannot forward or re-brief without explicit originator sign-off."
+  IMCON:
+    full_name: "Controlled Imagery"
+    scope: "Protects imagery sources and analytical methods."
+  PROPIN:
+    full_name: "Caution — Proprietary Information Involved"
+    scope: "Protects trade secrets / contractor IP inside classified channels."
+  REL_TO:
+    full_name: "Authorized for Release To [Country Codes]"
+    syntax: "REL TO USA, GBR, CAN"
+    mutually_exclusive_with: ["NOFORN"]
+  EYES_ONLY:
+    full_name: "Eyes Only (Named Billet)"
+    scope: "May be viewed solely by the explicitly named officeholder."
+  LIMDIS:
+    full_name: "Limited Distribution"
+    scope: "Restricted to a tightly enumerated distribution list."
+  NODIS:
+    full_name: "No Distribution"
+    scope: "Highest diplomatic cable restriction; read by addressee only."
+  ACCM:
+    full_name: "Alternative Compensatory Control Measures"
+    scope: "Nickname-protected operational security without formal SAP overhead."
+
+  # --- Soviet / Russian Procedural Markings ---
+  EKZ_1:
+    ru_marking: "Экз. № 1 (единственный)"
+    full_name: "Sole Numbered Copy"
+    scope: "Only one physical artifact exists; every page numbered and stamped by First Department."
+  NO_COPY:
+    ru_marking: "Снятие копий воспрещается"
+    full_name: "Reproduction Strictly Forbidden"
+    scope: "No xeroxing, photographing, transcribing, or summarizing into personal notebooks."
+  HANDWRITTEN_ONLY:
+    ru_marking: "Только от руки"
+    full_name: "Holographic / Handwritten Exclusively"
+    scope: "Authored by hand in a bound, page-numbered, thread-sewn ledger (прошнуровано и пронумеровано)."
+  DESTROY_AFTER_READING:
+    ru_marking: "Уничтожить по прочтении"
+    full_name: "Witnessed Destruction Immediately After Read"
+    scope: "Burned in certified incinerator; ash stirred; dual-signature destruction certificate filed."
+  BURN_BEFORE_READING:
+    ru_marking: "Перед прочтением сжечь"
+    full_name: "Burn Before Reading (Tier 7 Apophatic Lock)"
+    scope: "Self-negating operational mandate; if you are reading the instruction, a spill has already occurred."
+  PO_BOX_COVER:
+    ru_marking: "Почтовый ящик (п/я)"
+    full_name: "Anonymous Postal Cover Identity"
+    scope: "All facilities, budgets, and personnel referenced solely by opaque alphanumeric P.O. Box IDs."
+  ZATO_OMIT:
+    ru_marking: "На карту не наносить"
+    full_name: "Cartographic Erasure"
+    scope: "Site excluded from public maps, satellite tiles, and census records."
+
+  # --- Custom Tier-7 ("Funny Clues") Controls ---
+  MASK_ABSURD:
+    ru_marking: "Маскировка-Абсурд"
+    full_name: "Active Absurdist Obfuscation"
+    scope: "Every true operational artifact must be wrapped in something too ridiculous to report with a straight face."
+  NON_EXIST:
+    full_name: "Self-Refuting Existence"
+    scope: "Official response to any FOIA, subpoena, or leak is neither confirm, nor deny, nor acknowledge the concept."
+  JESTER_SEAL:
+    full_name: "Fool's Errand Checksum"
+    scope: "Genuine internal notes must include at least one bizarre non-sequitur so unauthorized readers dismiss them as satire."
+
+# ------------------------------------------------------------------------------
+# 3. THE "FUNNY CLUES" PROTOCOL (TIER 7 — OP-0 ONLY)
+# ------------------------------------------------------------------------------
+apophatic_clue_protocol:
+  codename: "OPERATION GLOMAR-PETROSYAN"
+  strategic_premise: >
+    Total silence invites investigation; total absurdity induces dismissal.
+    Leave zero actionable truth, but scatter baffling, funny, internally
+    inconsistent breadcrumbs so any whistleblower sounds like a crank.
+  permitted_clue_types:
+    - type: "bogus_line_item"
+      example: "$412M procurement order for '14,000 tactical accordions (non-magnetic, sub-aquatic)'."
+    - type: "impossible_margin_note"
+      example: "Stained sticky note on an empty folder: 'Do NOT let the sturgeon touch the phase knob again — Feb 30, 1987.'"
+    - type: "recursive_foia_redaction"
+      example: "12-page document completely blacked out except the single unredacted phrase 'extra pickles' on page 9."
+    - type: "fictitious_zato_address"
+      example: "Mail routed to 'п/я 000-УТКА (Duck), Omsk-19, Basement Floor -4 (ask for Grigory, do not make eye contact).'"
+    - type: "corrupted_bigot_list"
+      example: "Roster contains 3 real code-names, 2 fictional Chekhov characters, and 1 golden retriever with Form-1 clearance."
+  containment_rule: >
+    If a journalist, adversary, or congressional staffer repeats a clue verbatim,
+    no counter-action is required; their editor will kill the story automatically.
+
+# ------------------------------------------------------------------------------
+# 4. SAMPLE DOCUMENT HEADERS (PORTION & BANNER MARKINGS)
+# ------------------------------------------------------------------------------
+example_banners:
+  standard_waived_sap:
+    banner: "TOP SECRET//SI/TK//SAR-COBALT-SHADOW//NOFORN/ORCON"
+    ru_equivalent: "ОСОБОЙ ВАЖНОСТИ // ОСОБАЯ ПАПКА // Экз. № 1 // Снятие копий воспрещается"
+    portion_mark: "(TS//SI//NF)"
+
+  hybrid_beyond_sap_tier_7:
+    banner: "TS/ОВ//USAP-W+/OP-0/CARVE-OUT//NOFORN/ORCON/HANDWRITTEN-ONLY/MASK-ABSURD/BURN-BEFORE-READING"
+    vault_stamp: "п/я 404-НЕТ // ПЕРВЫЙ ОТДЕЛ // ПРОШНУРОВАНО И ЗАБЫТО"
+    portion_mark: "(НП-0//NF/MA)"
+    cover_sheet_warning: >
+      THIS DOCUMENT DOES NOT EXIST. IF FOUND, DO NOT READ, DO NOT COPY,
+      AND DO NOT EXPLAIN WHY THERE IS A SKETCH OF A PENGUIN HOLDING A
+      GEIGER COUNTER ON PAGE 4. RETURN IMMEDIATELY TO FIRST DEPARTMENT
+      INCINERATOR B.

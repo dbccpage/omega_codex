@@ -1,0 +1,55 @@
+{
+  "AuthorityEffect": "None",
+  "injections": [
+    {
+      "exit_injected": 1,
+      "exit_recovered": 0,
+      "expected_code": "RR-FLOAT",
+      "fired": true,
+      "id": "I3",
+      "injected_output": "Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"C:\\Users\\a343o\\AppData\\Local\\Temp\\level-engine-injections-1om68gxb\\omega_engine_operations\\use_cases\\level_engine\\__main__.py\", line 2, in <module>\n    raise SystemExit(main())\n                     ~~~~^^\n  File \"C:\\Users\\a343o\\AppData\\Local\\Temp\\level-engine-injections-1om68gxb\\omega_engine_operations\\use_cases\\level_engine\\dispatch.py\", line 54, in main\n    return run(args.operation, args.arguments, ctx)\n  File \"C:\\Users\\a343o\\AppData\\Local\\Temp\\level-engine-injections-1om68gxb\\omega_engine_operations\\use_cases\\level_engine\\dispatch.py\", line 21, in run\n    return int(module.main(argv or []))\n               ~~~~~~~~~~~^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\AppData\\Local\\Temp\\level-engine-injections-1om68gxb\\omega_engine_operations\\use_cases\\level_engine\\bootstrap.py\", line 97, in main\n    files = build(args.out)\n  File \"C:\\Users\\a343o\\AppData\\Local\\Temp\\level-engine-injections-1om68gxb\\omega_engine_operations\\use_cases\\level_engine\\bootstrap.py\", line 52, in build\n    result = run_level(cid)\n  File \"C:\\Users\\a343o\\AppData\\Local\\Temp\\level-engine-injections-1om68gxb\\omega_engine_symbol_game\\infrastructure\\tower_research\\level_engine\\engine\\level.py\", line 304, in run_level\n    fixtures = load_fixtures(ROOT / \"payload\" / challenge_id)\n  File \"C:\\Users\\a343o\\AppData\\Local\\Temp\\level-engine-injections-1om68gxb\\omega_engine_symbol_game\\infrastructure\\tower_research\\level_engine\\engine\\level.py\", line 163, in load_fixtures\n    inst = load_path(payload_dir / \"instance.json\")\n  File \"C:\\Users\\a343o\\AppData\\Local\\Temp\\level-engine-injections-1om68gxb\\omega_engine_symbol_game\\infrastructure\\tower_research\\level_engine\\engine\\canon.py\", line 74, in load_path\n    return loads(path.read_bytes())\n  File \"C:\\Users\\a343o\\AppData\\Local\\Temp\\level-engine-injections-1om68gxb\\omega_engine_symbol_game\\infrastructure\\tower_research\\level_engine\\engine\\canon.py\", line 65, in loads\n    return json.loads(\n           ~~~~~~~~~~^\n        text,\n        ^^^^^\n    ...<2 lines>...\n        object_pairs_hook=_pairs,\n        ^^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\n  File \"C:\\Users\\a343o\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\json\\__init__.py\", line 365, in loads\n    return cls(**kw).decode(s)\n           ~~~~~~~~~~~~~~~~^^^\n  File \"C:\\Users\\a343o\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\json\\decoder.py\", line 345, in decode\n    obj, end = self.raw_decode(s, idx=_w(s, 0).end())\n               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\json\\decoder.py\", line 361, in raw_decode\n    obj, end = self.scan_once(s, idx)\n               ~~~~~~~~~~~~~~^^^^^^^^\n  File \"C:\\Users\\a343o\\AppData\\Local\\Temp\\level-engine-injections-1om68gxb\\omega_engine_symbol_game\\infrastructure\\tower_research\\level_engine\\engine\\canon.py\", line 47, in _no_float\n    raise ExactError(\"RR-FLOAT\", f\"float literal {text!r} in input\")\nomega_engine_symbol_game.infrastructure.tower_research.level_engine.engine.errors.ExactError: RR-FLOAT: float literal '1.0' in input\n",
+      "recovered": true,
+      "recovered_output": "wrote 749 files\n"
+    },
+    {
+      "exit_injected": 1,
+      "exit_recovered": 0,
+      "expected_code": "RR-PIN",
+      "fired": true,
+      "id": "I8",
+      "injected_output": "PIN FAIL (RR-PIN): 19L57G1: tree c14f9db9ff79625f75632e56e70bc7984149afd1 != pinned c14f9db9ff79625f75632e56e70bc7984149afd0\n",
+      "recovered": true,
+      "recovered_output": "PIN OK: vendor/19L57G1 at the pinned commit and tree, clean\n"
+    },
+    {
+      "exit_injected": 1,
+      "exit_recovered": 0,
+      "expected_code": "ROW_DIGEST",
+      "fired": true,
+      "id": "I14",
+      "injected_output": "BINDING DRIFT (ROW_DIGEST): C:\\Users\\a343o\\AppData\\Local\\Temp\\level-engine-injections-1om68gxb\\omega_engine_symbol_game\\infrastructure\\tower_evidence\\level_engine\\v2\\bindings\\L003.json\n",
+      "recovered": true,
+      "recovered_output": "BINDINGS OK: row digests recompute at the pinned commit\n"
+    },
+    {
+      "exit_injected": 1,
+      "exit_recovered": 0,
+      "expected_code": "CLAIM_FROZEN",
+      "fired": true,
+      "id": "I19",
+      "injected_output": "step0 (carrier down map): licensed=False conditions failing=non_descent\nstep1 (carrier down map): licensed=False conditions failing=claims_fixed,rollback,non_descent\nstep0 (harness restriction, diagnostic): licensed=True conditions failing=-\nstep1 (harness restriction, diagnostic): licensed=False conditions failing=claims_fixed\nchain: PASS (unbroken)\ncomputed depth D = 0\nLIFT_VERDICT_DRIFT steps:step1:claims_fixed: expected PASS, computed CLAIM_FROZEN (CLAIM_FROZEN)\nLIFT_VERDICT_DRIFT diagnostic:step1:claims_fixed: expected PASS, computed CLAIM_FROZEN (CLAIM_FROZEN)\n",
+      "recovered": true,
+      "recovered_output": "step0 (carrier down map): licensed=False conditions failing=non_descent\nstep1 (carrier down map): licensed=False conditions failing=rollback,non_descent\nstep0 (harness restriction, diagnostic): licensed=True conditions failing=-\nstep1 (harness restriction, diagnostic): licensed=True conditions failing=-\nchain: PASS (unbroken)\ncomputed depth D = 0\n"
+    },
+    {
+      "exit_injected": 1,
+      "exit_recovered": 0,
+      "expected_code": "RR-NON-DESCENT",
+      "fired": true,
+      "id": "I97",
+      "injected_output": "Traceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"C:\\Users\\a343o\\AppData\\Local\\Temp\\level-engine-injections-1om68gxb\\omega_engine_operations\\use_cases\\level_engine\\__main__.py\", line 2, in <module>\n    raise SystemExit(main())\n                     ~~~~^^\n  File \"C:\\Users\\a343o\\AppData\\Local\\Temp\\level-engine-injections-1om68gxb\\omega_engine_operations\\use_cases\\level_engine\\dispatch.py\", line 54, in main\n    return run(args.operation, args.arguments, ctx)\n  File \"C:\\Users\\a343o\\AppData\\Local\\Temp\\level-engine-injections-1om68gxb\\omega_engine_operations\\use_cases\\level_engine\\dispatch.py\", line 21, in run\n    return int(module.main(argv or []))\n               ~~~~~~~~~~~^^^^^^^^^^^^\n  File \"C:\\Users\\a343o\\AppData\\Local\\Temp\\level-engine-injections-1om68gxb\\omega_engine_operations\\use_cases\\level_engine\\bootstrap.py\", line 97, in main\n    files = build(args.out)\n  File \"C:\\Users\\a343o\\AppData\\Local\\Temp\\level-engine-injections-1om68gxb\\omega_engine_operations\\use_cases\\level_engine\\bootstrap.py\", line 52, in build\n    result = run_level(cid)\n  File \"C:\\Users\\a343o\\AppData\\Local\\Temp\\level-engine-injections-1om68gxb\\omega_engine_symbol_game\\infrastructure\\tower_research\\level_engine\\engine\\level.py\", line 330, in run_level\n    spec.CHALLENGE_ID, spec.ANSWER_TYPE, verdicts, census, hosting_check(fixtures), tuple(sorted(missing)),\n                                                           ~~~~~~~~~~~~~^^^^^^^^^^\n  File \"C:\\Users\\a343o\\AppData\\Local\\Temp\\level-engine-injections-1om68gxb\\omega_engine_symbol_game\\infrastructure\\tower_research\\level_engine\\engine\\level.py\", line 293, in hosting_check\n    return certify_hosting(encs, new_terms)\n  File \"C:\\Users\\a343o\\AppData\\Local\\Temp\\level-engine-injections-1om68gxb\\omega_engine_symbol_game\\infrastructure\\tower_research\\level_engine\\engine\\encoding.py\", line 157, in certify_hosting\n    raise NonDescent(\"RR-NON-DESCENT\", \"decode(encode(x)) != x\")\nomega_engine_symbol_game.infrastructure.tower_research.level_engine.engine.errors.NonDescent: RR-NON-DESCENT: decode(encode(x)) != x\n",
+      "recovered": true,
+      "recovered_output": "wrote 749 files\n"
+    }
+  ]
+}
