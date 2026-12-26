@@ -82,7 +82,7 @@ flowchart TD
 
 ## 3. Verified Lean Import Graph Acyclicity Summary
 
-- **Shared library `fm/lean/Aleph` + `fm/lean/AlephIR`:** Zero circular imports. Duplicate `AlephIR.FiniteLiftObstruction` and `AlephIR.MarkedPartition` removed; canonical owners are `fm/lean/Aleph/Discovery/FiniteLiftObstruction.lean` and `fm/lean/Aleph/0.8.1.0.9.MarkedPartition.lean`.
+- **Shared library `fm/lean/Aleph` + `fm/lean/AlephIR`:** Zero circular imports. Duplicate `AlephIR.FiniteLiftObstruction` and `AlephIR.MarkedPartition` removed; canonical owners are `fm/lean/Aleph/0.8.1.0.10.FiniteLiftObstruction.lean` and `fm/lean/Aleph/0.8.1.0.9.MarkedPartition.lean`.
 - **Migrated WDP zero-Mathlib modules (`fm/lean/Math/WitnessedDifference/`):** `FiniteStateEffectReadout` → `Aleph.«1.1.0.0.28.FiniteHermitianization»`, `FiniteProcessComposition` → `FiniteStateEffectReadout`, `WdpParser` → `WdpSyntax`. All 8 modules build cleanly with zero `sorry` and zero Mathlib imports.
 - **Consolidated `atlas/ANA-000-ONE-ALEPH/lean4/One/`:**
   - `One.«000_FoundationalEquivalences»` → `One.«1.0.Core»`, `One.«1.1.Aleph»`, `Aleph.«0.0.0.0.3.Obstruction»`, `Aleph.«0.0.0.0.4.Refinement»`, `Aleph.«0.0.0.0.5.AuthIncompleteness»`, `Aleph.«0.0.2.1.1.ZeroEquivalence»`, `AlephIR.KernelCongruence`

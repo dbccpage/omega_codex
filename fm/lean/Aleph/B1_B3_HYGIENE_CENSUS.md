@@ -280,3 +280,9 @@ full recount owed to a checkout-based census. FENCED.
 - Aggregate `Aleph.lean` compile: NOT_RUN.
 - DeclarationTools fence: VERIFIED at `3d93b2fa` (above). Plan .md:
   not in repo, supplied-in-chat only (above).
+
+---
+
+## Addendum (absorption Phase 1, 2026-12-25)
+
+`fm/lean/Aleph/Discovery/` no longer exists. Its 14 Lean modules were absorbed into numbered Aleph addresses with namespaces preserved (`Aleph.Discovery.*` declaration names unchanged): the gauge/claim modules at `0.4.1.14.0`–`0.4.1.14.12`, and the canonical `FiniteLiftObstruction` — whose verdict above named `fm/lean/Aleph/Discovery/FiniteLiftObstruction.lean` — is now at `fm/lean/Aleph/0.8.1.0.10.FiniteLiftObstruction.lean`, registered in `Aleph.lean` after `0.8.1.0.9.MarkedPartition`. The 22 non-Lean audit artifacts moved to `fm/lean/verification/projection_obstruction/`. Historical path mentions above are left as written; this addendum is the current-state pointer.

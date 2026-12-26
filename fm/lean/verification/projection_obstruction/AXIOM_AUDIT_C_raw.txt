@@ -1,0 +1,755 @@
+Aleph.Discovery.FiberDescent.adequate_of_selected_comp_all_inner {X M : Type} (p : X → M) (i : M → X) (T : X → X)
+  (h :
+    ∀ (U : X → X) (a : M),
+      Aleph.Discovery.FiberDescent.selectedMap p i (T ∘ U) a =
+        Aleph.Discovery.FiberDescent.selectedMap p i T (Aleph.Discovery.FiberDescent.selectedMap p i U a)) :
+  Aleph.Discovery.TransformationDescent.Adequate p T
+'Aleph.Discovery.FiberDescent.adequate_of_selected_comp_all_inner' does not depend on any axioms
+Aleph.Discovery.FiberDescent.admissible_iff_refines_joint.{u, v, w, t} {X : Type u} {R : Type v} {Q : Type w}
+  {S : Type t} (p : X → R) (d : X → Q) (s : X → S) :
+  Aleph.Discovery.FiberDescent.AdmissibleRefinement p d s ↔
+    Aleph.Discovery.FiberDescent.Refines s (Aleph.Refinement.Joint p d)
+'Aleph.Discovery.FiberDescent.admissible_iff_refines_joint' does not depend on any axioms
+Aleph.Discovery.FiberDescent.admissible_separates_demand.{u, v, w, t} {X : Type u} {R : Type v} {Q : Type w}
+  {S : Type t} {p : X → R} {d : X → Q} {s : X → S} (hs : Aleph.Discovery.FiberDescent.AdmissibleRefinement p d s)
+  {a b : X} (hd : d a ≠ d b) : s a ≠ s b
+'Aleph.Discovery.FiberDescent.admissible_separates_demand' does not depend on any axioms
+Aleph.Discovery.FiberDescent.ambient_factors_iff_kernelLe_and_nonempty.{u, v, w} {X : Type u} {R : Type v} {Q : Type w}
+  (r : X → R) (d : X → Q) :
+  Aleph.Obstruction.Factors r d ↔ Aleph.Discovery.FiberDescent.KernelLe r d ∧ (Nonempty R → Nonempty Q)
+'Aleph.Discovery.FiberDescent.ambient_factors_iff_kernelLe_and_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Aleph.Discovery.FiberDescent.descent_classifier.{u, v, w} {X : Type u} {R : Type v} {Q : Type w} (r : X → R)
+  (d : X → Q) :
+  (Aleph.Discovery.FiberDescent.KernelLe r d ↔
+      ∃ decode, ∀ (a : X), decode (Quotient.mk (Aleph.Obstruction.ReportKernel r) a) = d a) ∧
+    (Aleph.Discovery.FiberDescent.KernelLe r d ↔ ∃ dec, ∀ (a : X), dec ⟨r a, ⋯⟩ = d a) ∧
+      (Aleph.Discovery.FiberDescent.KernelLe r d ↔ InstitutionalReasoning.Recoverable r d) ∧
+        (Aleph.Obstruction.Factors r d ↔ Aleph.Discovery.FiberDescent.KernelLe r d ∧ (Nonempty R → Nonempty Q)) ∧
+          ((∃ a b, Aleph.Obstruction.O r d a b) ↔ ¬Aleph.Discovery.FiberDescent.KernelLe r d)
+'Aleph.Discovery.FiberDescent.descent_classifier' depends on axioms: [propext, Classical.choice, Quot.sound]
+Aleph.Discovery.FiberDescent.descent_unique_applied.{u, v} {X : Type u} {M : Type v} {p : X → M} {T : X → X}
+  (hlaw : ∀ (a b : X), p a = p b → p (T a) = p (T b)) :
+  Aleph.Discovery.FiberDescent.UniqueDescent p T ↔ Function.Surjective p ∨ Subsingleton M
+'Aleph.Discovery.FiberDescent.descent_unique_applied' depends on axioms: [propext, Classical.choice, Quot.sound]
+Aleph.Discovery.FiberDescent.directed_not_obstruction_applied.{v, w} :
+  ¬∃ R Q report need, ∀ (a b : Bool), Aleph.Relation.directed a b ↔ Aleph.Obstruction.O report need a b
+'Aleph.Discovery.FiberDescent.directed_not_obstruction_applied' does not depend on any axioms
+Aleph.Discovery.FiberDescent.dyn_ambient_factors_iff.{u, v, w} {X : Type u} {R : Type v} {Q : Type w} (P : X → R)
+  (D : X → Q) (T : X → X) :
+  Aleph.Obstruction.Factors P (D ∘ T) ↔ Aleph.Discovery.FiberDescent.KernelLe P (D ∘ T) ∧ (Nonempty R → Nonempty Q)
+'Aleph.Discovery.FiberDescent.dyn_ambient_factors_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Aleph.Discovery.FiberDescent.dyn_empty_ambient_boundary :
+  Aleph.Discovery.FiberDescent.KernelLe (fun x => ()) ((fun e => e.elim) ∘ id) ∧
+    ¬Aleph.Obstruction.Factors (fun x => ()) ((fun e => e.elim) ∘ id)
+'Aleph.Discovery.FiberDescent.dyn_empty_ambient_boundary' does not depend on any axioms
+Aleph.Discovery.FiberDescent.dyn_fiberLaw_not_necessary :
+  (Aleph.Discovery.FiberDescent.KernelLe Prod.fst fun x => false) ∧
+    Aleph.Discovery.FiberDescent.KernelLe Prod.fst ((fun x => false) ∘ Prod.swap) ∧
+      ¬∀ (a b : Bool × Bool), a.fst = b.fst → a.swap.fst = b.swap.fst
+'Aleph.Discovery.FiberDescent.dyn_fiberLaw_not_necessary' does not depend on any axioms
+Aleph.Discovery.FiberDescent.dyn_joint_coarsest.{u, v, w, t} {X : Type u} {R : Type v} {Q : Type w} (P : X → R)
+  (D : X → Q) (T : X → X) :
+  Aleph.Discovery.FiberDescent.AdmissibleRefinement P (D ∘ T) (Aleph.Refinement.Joint P (D ∘ T)) ∧
+    ∀ {S : Type t} (s : X → S),
+      Aleph.Discovery.FiberDescent.AdmissibleRefinement P (D ∘ T) s →
+        Aleph.Discovery.FiberDescent.Refines s (Aleph.Refinement.Joint P (D ∘ T))
+'Aleph.Discovery.FiberDescent.dyn_joint_coarsest' does not depend on any axioms
+Aleph.Discovery.FiberDescent.dyn_kernelLe_iff_fiberConstant.{u, v, w} {X : Type u} {R : Type v} {Q : Type w} (P : X → R)
+  (D : X → Q) (T : X → X) : Aleph.Discovery.FiberDescent.KernelLe P (D ∘ T) ↔ ∀ (a b : X), P a = P b → D (T a) = D (T b)
+'Aleph.Discovery.FiberDescent.dyn_kernelLe_iff_fiberConstant' does not depend on any axioms
+Aleph.Discovery.FiberDescent.dyn_kernelLe_iff_realized_decode.{u, v, w} {X : Type u} {R : Type v} {Q : Type w}
+  (P : X → R) (D : X → Q) (T : X → X) :
+  Aleph.Discovery.FiberDescent.KernelLe P (D ∘ T) ↔
+    ∃ decode, ∀ (a : X), decode (Quotient.mk (Aleph.Obstruction.ReportKernel P) a) = D (T a)
+'Aleph.Discovery.FiberDescent.dyn_kernelLe_iff_realized_decode' depends on axioms: [Quot.sound]
+Aleph.Discovery.FiberDescent.dyn_kernelLe_iterate_of_static_of_fiberLaw {X R Q : Type} {P : X → R} {D : X → Q}
+  {T : X → X} (hstatic : Aleph.Discovery.FiberDescent.KernelLe P D) (hlaw : ∀ (a b : X), P a = P b → P (T a) = P (T b))
+  (n : Nat) : Aleph.Discovery.FiberDescent.KernelLe P (D ∘ Aleph.Discovery.TransformationDescent.iter T n)
+'Aleph.Discovery.FiberDescent.dyn_kernelLe_iterate_of_static_of_fiberLaw' does not depend on any axioms
+Aleph.Discovery.FiberDescent.dyn_kernelLe_of_findObstruction_none_representatives.{u, v, w} {X : Type u} {R : Type v}
+  {Q : Type w} [DecidableEq R] [DecidableEq Q] {P : X → R} {D : X → Q} {T : X → X} {l : List X}
+  (hrep : ∀ (a : X), ∃ a', a' ∈ l ∧ P a' = P a ∧ D (T a') = D (T a))
+  (h : Aleph.Discovery.FiberDescent.findObstruction P (D ∘ T) l = none) :
+  Aleph.Discovery.FiberDescent.KernelLe P (D ∘ T)
+'Aleph.Discovery.FiberDescent.dyn_kernelLe_of_findObstruction_none_representatives' does not depend on any axioms
+Aleph.Discovery.FiberDescent.dyn_kernelLe_of_static_of_fiberLaw.{u, v, w} {X : Type u} {R : Type v} {Q : Type w}
+  {P : X → R} {D : X → Q} {T : X → X} (hstatic : Aleph.Discovery.FiberDescent.KernelLe P D)
+  (hlaw : ∀ (a b : X), P a = P b → P (T a) = P (T b)) : Aleph.Discovery.FiberDescent.KernelLe P (D ∘ T)
+'Aleph.Discovery.FiberDescent.dyn_kernelLe_of_static_of_fiberLaw' does not depend on any axioms
+Aleph.Discovery.FiberDescent.dyn_no_obstruction_iff.{u, v, w} {X : Type u} {R : Type v} {Q : Type w} (P : X → R)
+  (D : X → Q) (T : X → X) :
+  (∀ (a b : X), ¬Aleph.Obstruction.O P (D ∘ T) a b) ↔ Aleph.Discovery.FiberDescent.KernelLe P (D ∘ T)
+'Aleph.Discovery.FiberDescent.dyn_no_obstruction_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Aleph.Discovery.FiberDescent.dyn_nonsurjective_decoder_not_unique :
+  ∃ g₁ g₂,
+    (∀ (a : Bool), g₁ ((fun x => false) a) = (fun x => false) (id a)) ∧
+      (∀ (a : Bool), g₂ ((fun x => false) a) = (fun x => false) (id a)) ∧ g₁ ≠ g₂
+'Aleph.Discovery.FiberDescent.dyn_nonsurjective_decoder_not_unique' does not depend on any axioms
+Aleph.Discovery.FiberDescent.dyn_not_kernelLe_of_findObstruction_some.{u, v, w} {X : Type u} {R : Type v} {Q : Type w}
+  [DecidableEq R] [DecidableEq Q] {P : X → R} {D : X → Q} {T : X → X} {l : List X} {a b : X}
+  (h : Aleph.Discovery.FiberDescent.findObstruction P (D ∘ T) l = some (a, b)) :
+  Aleph.Obstruction.O P (D ∘ T) a b ∧ ¬Aleph.Discovery.FiberDescent.KernelLe P (D ∘ T)
+'Aleph.Discovery.FiberDescent.dyn_not_kernelLe_of_findObstruction_some' does not depend on any axioms
+Aleph.Discovery.FiberDescent.dyn_not_static_countermodel :
+  ¬Aleph.Discovery.FiberDescent.KernelLe Prod.fst Prod.snd ∧
+    Aleph.Discovery.FiberDescent.KernelLe Prod.fst (Prod.snd ∘ fun x => (false, false))
+'Aleph.Discovery.FiberDescent.dyn_not_static_countermodel' does not depend on any axioms
+Aleph.Discovery.FiberDescent.fiber_law_of_selected_comp_all_inner.{u, v} {X : Type u} {M : Type v} (p : X → M)
+  (i : M → X) (T : X → X)
+  (h :
+    ∀ (U : X → X) (a : M),
+      Aleph.Discovery.FiberDescent.selectedMap p i (T ∘ U) a =
+        Aleph.Discovery.FiberDescent.selectedMap p i T (Aleph.Discovery.FiberDescent.selectedMap p i U a))
+  (x y : X) : p x = p y → p (T x) = p (T y)
+'Aleph.Discovery.FiberDescent.fiber_law_of_selected_comp_all_inner' does not depend on any axioms
+Aleph.Discovery.FiberDescent.findObstruction_complete.{u, v, w} {X : Type u} {R : Type v} {Q : Type w} [DecidableEq R]
+  [DecidableEq Q] {r : X → R} {d : X → Q} {l : List X} {a b : X} (ha : a ∈ l) (hb : b ∈ l)
+  (ho : Aleph.Obstruction.O r d a b) :
+  ∃ p, Aleph.Discovery.FiberDescent.findObstruction r d l = some p ∧ Aleph.Obstruction.O r d p.fst p.snd
+'Aleph.Discovery.FiberDescent.findObstruction_complete' does not depend on any axioms
+Aleph.Discovery.FiberDescent.findObstruction_nil_boundary.{u, v, w} {X : Type u} {R : Type v} {Q : Type w}
+  [DecidableEq R] [DecidableEq Q] (r : X → R) (d : X → Q) :
+  Aleph.Discovery.FiberDescent.findObstruction r d [] = none ∧
+    ((∀ (a : X), ∃ a', a' ∈ [] ∧ r a' = r a ∧ d a' = d a) → ∀ (a : X), False)
+'Aleph.Discovery.FiberDescent.findObstruction_nil_boundary' does not depend on any axioms
+Aleph.Discovery.FiberDescent.findObstruction_none.{u, v, w} {X : Type u} {R : Type v} {Q : Type w} [DecidableEq R]
+  [DecidableEq Q] {r : X → R} {d : X → Q} {l : List X} (h : Aleph.Discovery.FiberDescent.findObstruction r d l = none)
+  (a : X) : a ∈ l → ∀ (b : X), b ∈ l → ¬Aleph.Obstruction.O r d a b
+'Aleph.Discovery.FiberDescent.findObstruction_none' does not depend on any axioms
+Aleph.Discovery.FiberDescent.findObstruction_none_not_covering_countermodel :
+  Aleph.Discovery.FiberDescent.findObstruction (fun x => ()) id [false] = none ∧
+    ∃ a b, Aleph.Obstruction.O (fun x => ()) id a b
+'Aleph.Discovery.FiberDescent.findObstruction_none_not_covering_countermodel' does not depend on any axioms
+Aleph.Discovery.FiberDescent.findObstruction_singleton_none.{u, v, w} {X : Type u} {R : Type v} {Q : Type w}
+  [DecidableEq R] [DecidableEq Q] (r : X → R) (d : X → Q) (a : X) :
+  Aleph.Discovery.FiberDescent.findObstruction r d [a] = none
+'Aleph.Discovery.FiberDescent.findObstruction_singleton_none' depends on axioms: [propext]
+Aleph.Discovery.FiberDescent.findObstruction_some.{u, v, w} {X : Type u} {R : Type v} {Q : Type w} [DecidableEq R]
+  [DecidableEq Q] {r : X → R} {d : X → Q} {l : List X} {a b : X}
+  (h : Aleph.Discovery.FiberDescent.findObstruction r d l = some (a, b)) :
+  a ∈ l ∧
+    b ∈ l ∧ Aleph.Obstruction.O r d a b ∧ ¬Aleph.Obstruction.Factors r d ∧ ¬Aleph.Discovery.FiberDescent.KernelLe r d
+'Aleph.Discovery.FiberDescent.findObstruction_some' does not depend on any axioms
+Aleph.Discovery.FiberDescent.findPartner_complete.{u, v, w} {X : Type u} {R : Type v} {Q : Type w} [DecidableEq R]
+  [DecidableEq Q] {r : X → R} {d : X → Q} {a b : X} {l : List X} (hb : b ∈ l) (ho : Aleph.Obstruction.O r d a b) :
+  ∃ c, Aleph.Discovery.FiberDescent.findPartner r d a l = some c ∧ Aleph.Obstruction.O r d a c
+'Aleph.Discovery.FiberDescent.findPartner_complete' does not depend on any axioms
+Aleph.Discovery.FiberDescent.findPartner_none.{u, v, w} {X : Type u} {R : Type v} {Q : Type w} [DecidableEq R]
+  [DecidableEq Q] {r : X → R} {d : X → Q} {a : X} {l : List X}
+  (h : Aleph.Discovery.FiberDescent.findPartner r d a l = none) (b : X) : b ∈ l → ¬Aleph.Obstruction.O r d a b
+'Aleph.Discovery.FiberDescent.findPartner_none' does not depend on any axioms
+Aleph.Discovery.FiberDescent.findPartner_some.{u, v, w} {X : Type u} {R : Type v} {Q : Type w} [DecidableEq R]
+  [DecidableEq Q] {r : X → R} {d : X → Q} {a b : X} {l : List X}
+  (h : Aleph.Discovery.FiberDescent.findPartner r d a l = some b) : b ∈ l ∧ Aleph.Obstruction.O r d a b
+'Aleph.Discovery.FiberDescent.findPartner_some' does not depend on any axioms
+Aleph.Discovery.FiberDescent.induced_unique_on_image_applied {X M : Type} (p : X → M) (T : X → X) {T₁ T₂ : M → M}
+  (h₁ : ∀ (x : X), T₁ (p x) = p (T x)) (h₂ : ∀ (x : X), T₂ (p x) = p (T x)) (x : X) : T₁ (p x) = T₂ (p x)
+'Aleph.Discovery.FiberDescent.induced_unique_on_image_applied' does not depend on any axioms
+Aleph.Discovery.FiberDescent.joint_admissible.{u, v, w} {X : Type u} {R : Type v} {Q : Type w} (p : X → R) (d : X → Q) :
+  Aleph.Discovery.FiberDescent.AdmissibleRefinement p d (Aleph.Refinement.Joint p d)
+'Aleph.Discovery.FiberDescent.joint_admissible' does not depend on any axioms
+Aleph.Discovery.FiberDescent.joint_coarsest_admissible.{u, v, w, t} {X : Type u} {R : Type v} {Q : Type w} {S : Type t}
+  {p : X → R} {d : X → Q} {s : X → S} (hs : Aleph.Discovery.FiberDescent.AdmissibleRefinement p d s) :
+  Aleph.Discovery.FiberDescent.Refines s (Aleph.Refinement.Joint p d)
+'Aleph.Discovery.FiberDescent.joint_coarsest_admissible' does not depend on any axioms
+Aleph.Discovery.FiberDescent.joint_coarsest_cost_minimal_of_monotone_cost {X R Q : Type} (p : X → R) (d : X → Q)
+  (cost : {S : Type} → (X → S) → Nat)
+  (hmono : ∀ {S T : Type} (s : X → S) (t : X → T), Aleph.Discovery.FiberDescent.Refines s t → cost t ≤ cost s)
+  {S : Type} (s : X → S) (hs : Aleph.Discovery.FiberDescent.AdmissibleRefinement p d s) :
+  cost (Aleph.Refinement.Joint p d) ≤ cost s
+'Aleph.Discovery.FiberDescent.joint_coarsest_cost_minimal_of_monotone_cost' does not depend on any axioms
+Aleph.Discovery.FiberDescent.joint_coarsest_not_cost_minimal_countermodel :
+  ∃ cost,
+    Aleph.Discovery.FiberDescent.AdmissibleRefinement Prod.fst Prod.snd (Aleph.Refinement.Joint Prod.fst Prod.snd) ∧
+      Aleph.Discovery.FiberDescent.AdmissibleRefinement Prod.fst Prod.snd (Aleph.Refinement.Joint Prod.snd Prod.fst) ∧
+        Aleph.Discovery.FiberDescent.Refines (Aleph.Refinement.Joint Prod.fst Prod.snd)
+            (Aleph.Refinement.Joint Prod.snd Prod.fst) ∧
+          Aleph.Discovery.FiberDescent.Refines (Aleph.Refinement.Joint Prod.snd Prod.fst)
+              (Aleph.Refinement.Joint Prod.fst Prod.snd) ∧
+            cost (Aleph.Refinement.Joint Prod.snd Prod.fst) < cost (Aleph.Refinement.Joint Prod.fst Prod.snd)
+'Aleph.Discovery.FiberDescent.joint_coarsest_not_cost_minimal_countermodel' does not depend on any axioms
+Aleph.Discovery.FiberDescent.joint_coarsest_not_literal_unique :
+  Aleph.Discovery.FiberDescent.AdmissibleRefinement Prod.fst Prod.snd (Aleph.Refinement.Joint Prod.snd Prod.fst) ∧
+    Aleph.Discovery.FiberDescent.Refines (Aleph.Refinement.Joint Prod.fst Prod.snd)
+        (Aleph.Refinement.Joint Prod.snd Prod.fst) ∧
+      Aleph.Refinement.Joint Prod.fst Prod.snd ≠ Aleph.Refinement.Joint Prod.snd Prod.fst
+'Aleph.Discovery.FiberDescent.joint_coarsest_not_literal_unique' does not depend on any axioms
+Aleph.Discovery.FiberDescent.joint_coarsest_realized_alphabet_exceeds_report :
+  Aleph.Discovery.FiberDescent.AdmissibleRefinement Prod.fst Prod.snd (Aleph.Refinement.Joint Prod.fst Prod.snd) ∧
+    (∀ {S : Type} (s : Bool × Bool → S),
+        Aleph.Discovery.FiberDescent.AdmissibleRefinement Prod.fst Prod.snd s →
+          Aleph.Discovery.FiberDescent.Refines s (Aleph.Refinement.Joint Prod.fst Prod.snd)) ∧
+      (∀ (x : Bool × Bool), x.fst = false ∨ x.fst = true) ∧
+        ∃ a b c e,
+          Aleph.Refinement.Joint Prod.fst Prod.snd a ≠ Aleph.Refinement.Joint Prod.fst Prod.snd b ∧
+            Aleph.Refinement.Joint Prod.fst Prod.snd a ≠ Aleph.Refinement.Joint Prod.fst Prod.snd c ∧
+              Aleph.Refinement.Joint Prod.fst Prod.snd a ≠ Aleph.Refinement.Joint Prod.fst Prod.snd e ∧
+                Aleph.Refinement.Joint Prod.fst Prod.snd b ≠ Aleph.Refinement.Joint Prod.fst Prod.snd c ∧
+                  Aleph.Refinement.Joint Prod.fst Prod.snd b ≠ Aleph.Refinement.Joint Prod.fst Prod.snd e ∧
+                    Aleph.Refinement.Joint Prod.fst Prod.snd c ≠ Aleph.Refinement.Joint Prod.fst Prod.snd e
+'Aleph.Discovery.FiberDescent.joint_coarsest_realized_alphabet_exceeds_report' does not depend on any axioms
+Aleph.Discovery.FiberDescent.joint_kernel_eq_of_admissible_of_joint_refines.{u, v, w, t} {X : Type u} {R : Type v}
+  {Q : Type w} {S : Type t} {p : X → R} {d : X → Q} {s : X → S}
+  (hs : Aleph.Discovery.FiberDescent.AdmissibleRefinement p d s)
+  (hjoint : Aleph.Discovery.FiberDescent.Refines (Aleph.Refinement.Joint p d) s) (a b : X) :
+  s a = s b ↔ Aleph.Refinement.Joint p d a = Aleph.Refinement.Joint p d b
+'Aleph.Discovery.FiberDescent.joint_kernel_eq_of_admissible_of_joint_refines' does not depend on any axioms
+Aleph.Discovery.FiberDescent.joint_kernel_eq_of_kernelLe.{u, v, w} {X : Type u} {R : Type v} {Q : Type w} {p : X → R}
+  {d : X → Q} (h : Aleph.Discovery.FiberDescent.KernelLe p d) (a b : X) :
+  Aleph.Refinement.Joint p d a = Aleph.Refinement.Joint p d b ↔ p a = p b
+'Aleph.Discovery.FiberDescent.joint_kernel_eq_of_kernelLe' depends on axioms: [propext]
+Aleph.Discovery.FiberDescent.joint_least_informative_admissible.{u, v, w, t} {X : Type u} {R : Type v} {Q : Type w}
+  (p : X → R) (d : X → Q) :
+  Aleph.Discovery.FiberDescent.AdmissibleRefinement p d (Aleph.Refinement.Joint p d) ∧
+    (∀ (a b : X), ¬Aleph.Obstruction.O (Aleph.Refinement.Joint p d) d a b) ∧
+      ∀ {S : Type t} (s : X → S),
+        Aleph.Discovery.FiberDescent.AdmissibleRefinement p d s →
+          Aleph.Discovery.FiberDescent.Refines s (Aleph.Refinement.Joint p d)
+'Aleph.Discovery.FiberDescent.joint_least_informative_admissible' does not depend on any axioms
+Aleph.Discovery.FiberDescent.joint_least_obstruction_removing.{u, v, w, t} {X : Type u} {R : Type v} {Q : Type w}
+  {S : Type t} [DecidableEq Q] {p : X → R} {d : X → Q} {s : X → S} (href : Aleph.Discovery.FiberDescent.Refines s p)
+  (hno : ∀ (a b : X), ¬Aleph.Obstruction.O s d a b) :
+  Aleph.Discovery.FiberDescent.AdmissibleRefinement p d s ∧
+    Aleph.Discovery.FiberDescent.Refines s (Aleph.Refinement.Joint p d)
+'Aleph.Discovery.FiberDescent.joint_least_obstruction_removing' does not depend on any axioms
+Aleph.Discovery.FiberDescent.joint_not_globally_least_countermodel :
+  (Aleph.Discovery.FiberDescent.KernelLe (fun x => ()) fun x => false) ∧
+    ¬Aleph.Discovery.FiberDescent.Refines (fun x => ()) id ∧
+      (Aleph.Discovery.FiberDescent.Refines (Aleph.Refinement.Joint id fun x => false) fun x => ()) ∧
+        ¬Aleph.Discovery.FiberDescent.Refines (fun x => ()) (Aleph.Refinement.Joint id fun x => false)
+'Aleph.Discovery.FiberDescent.joint_not_globally_least_countermodel' does not depend on any axioms
+Aleph.Discovery.FiberDescent.joint_obstruction_removing.{u, v, w} {X : Type u} {R : Type v} {Q : Type w} (p : X → R)
+  (d : X → Q) (a b : X) : ¬Aleph.Obstruction.O (Aleph.Refinement.Joint p d) d a b
+'Aleph.Discovery.FiberDescent.joint_obstruction_removing' does not depend on any axioms
+Aleph.Discovery.FiberDescent.joint_separates_iff.{u, v, w} {X : Type u} {R : Type v} {Q : Type w} [DecidableEq R]
+  [DecidableEq Q] (p : X → R) (d : X → Q) (a b : X) :
+  Aleph.Refinement.Joint p d a ≠ Aleph.Refinement.Joint p d b ↔ p a ≠ p b ∨ d a ≠ d b
+'Aleph.Discovery.FiberDescent.joint_separates_iff' does not depend on any axioms
+Aleph.Discovery.FiberDescent.joint_static_not_dyn_countermodel :
+  ¬Aleph.Discovery.FiberDescent.KernelLe (Aleph.Refinement.Joint Prod.fst Prod.fst) (Prod.fst ∘ Prod.swap) ∧
+    Aleph.Discovery.FiberDescent.KernelLe (Aleph.Refinement.Joint Prod.fst (Prod.fst ∘ Prod.swap))
+      (Prod.fst ∘ Prod.swap)
+'Aleph.Discovery.FiberDescent.joint_static_not_dyn_countermodel' does not depend on any axioms
+Aleph.Discovery.FiberDescent.joint_strictly_finer_at_obstruction.{u, v, w} {X : Type u} {R : Type v} {Q : Type w}
+  {p : X → R} {d : X → Q} {a b : X} (ho : Aleph.Obstruction.O p d a b) :
+  p a = p b ∧ Aleph.Refinement.Joint p d a ≠ Aleph.Refinement.Joint p d b
+'Aleph.Discovery.FiberDescent.joint_strictly_finer_at_obstruction' does not depend on any axioms
+Aleph.Discovery.FiberDescent.kernelLe_iff_fiberConstant.{u, v, w} {X : Type u} {R : Type v} {Q : Type w} (r : X → R)
+  (d : X → Q) : Aleph.Discovery.FiberDescent.KernelLe r d ↔ InstitutionalReasoning.FiberConstant r d
+'Aleph.Discovery.FiberDescent.kernelLe_iff_fiberConstant' does not depend on any axioms
+Aleph.Discovery.FiberDescent.kernelLe_iff_realized_decode.{u, v, w} {X : Type u} {R : Type v} {Q : Type w} (r : X → R)
+  (d : X → Q) :
+  Aleph.Discovery.FiberDescent.KernelLe r d ↔
+    ∃ decode, ∀ (a : X), decode (Quotient.mk (Aleph.Obstruction.ReportKernel r) a) = d a
+'Aleph.Discovery.FiberDescent.kernelLe_iff_realized_decode' depends on axioms: [Quot.sound]
+Aleph.Discovery.FiberDescent.kernelLe_iff_recoverable.{u, v, w} {X : Type u} {R : Type v} {Q : Type w} (r : X → R)
+  (d : X → Q) : Aleph.Discovery.FiberDescent.KernelLe r d ↔ InstitutionalReasoning.Recoverable r d
+'Aleph.Discovery.FiberDescent.kernelLe_iff_recoverable' depends on axioms: [Quot.sound]
+Aleph.Discovery.FiberDescent.kernelLe_iff_refines.{u, v, w} {X : Type u} {R : Type v} {Q : Type w} (r : X → R)
+  (d : X → Q) : Aleph.Discovery.FiberDescent.KernelLe r d ↔ Aleph.Discovery.FiberDescent.Refines r d
+'Aleph.Discovery.FiberDescent.kernelLe_iff_refines' does not depend on any axioms
+Aleph.Discovery.FiberDescent.kernelLe_iff_subtype_decoder.{u, v, w} {X : Type u} {R : Type v} {Q : Type w} (r : X → R)
+  (d : X → Q) : Aleph.Discovery.FiberDescent.KernelLe r d ↔ ∃ dec, ∀ (a : X), dec ⟨r a, ⋯⟩ = d a
+'Aleph.Discovery.FiberDescent.kernelLe_iff_subtype_decoder' depends on axioms: [Classical.choice]
+Aleph.Discovery.FiberDescent.kernelLe_of_findObstruction_none_cover.{u, v, w} {X : Type u} {R : Type v} {Q : Type w}
+  [DecidableEq R] [DecidableEq Q] {r : X → R} {d : X → Q} {l : List X} (hcover : ∀ (a : X), a ∈ l)
+  (h : Aleph.Discovery.FiberDescent.findObstruction r d l = none) : Aleph.Discovery.FiberDescent.KernelLe r d
+'Aleph.Discovery.FiberDescent.kernelLe_of_findObstruction_none_cover' does not depend on any axioms
+Aleph.Discovery.FiberDescent.kernelLe_of_findObstruction_none_representatives.{u, v, w} {X : Type u} {R : Type v}
+  {Q : Type w} [DecidableEq R] [DecidableEq Q] {r : X → R} {d : X → Q} {l : List X}
+  (hrep : ∀ (a : X), ∃ a', a' ∈ l ∧ r a' = r a ∧ d a' = d a)
+  (h : Aleph.Discovery.FiberDescent.findObstruction r d l = none) : Aleph.Discovery.FiberDescent.KernelLe r d
+'Aleph.Discovery.FiberDescent.kernelLe_of_findObstruction_none_representatives' does not depend on any axioms
+Aleph.Discovery.FiberDescent.kernelLe_of_obstructionIn_false_representatives.{u, v, w} {X : Type u} {R : Type v}
+  {Q : Type w} [DecidableEq R] [DecidableEq Q] {r : X → R} {d : X → Q} {l : List X}
+  (hrep : ∀ (a : X), ∃ a', a' ∈ l ∧ r a' = r a ∧ d a' = d a)
+  (h : Aleph.Discovery.FiberDescent.obstructionIn r d l = false) : Aleph.Discovery.FiberDescent.KernelLe r d
+'Aleph.Discovery.FiberDescent.kernelLe_of_obstructionIn_false_representatives' does not depend on any axioms
+Aleph.Discovery.FiberDescent.mistake_iff_O {H A : Type} (need : H → A) (σ : Aleph.WitnessExtraction.Sheet H) (h x : H) :
+  Aleph.WitnessExtraction.Mistake need σ h x ↔ Aleph.Obstruction.O σ.report need h x
+'Aleph.Discovery.FiberDescent.mistake_iff_O' does not depend on any axioms
+Aleph.Discovery.FiberDescent.obstructionIn_eq_true_iff_findObstruction_some.{u, v, w} {X : Type u} {R : Type v}
+  {Q : Type w} [DecidableEq R] [DecidableEq Q] (r : X → R) (d : X → Q) (l : List X) :
+  Aleph.Discovery.FiberDescent.obstructionIn r d l = true ↔
+    ∃ p, Aleph.Discovery.FiberDescent.findObstruction r d l = some p
+'Aleph.Discovery.FiberDescent.obstructionIn_eq_true_iff_findObstruction_some' does not depend on any axioms
+Aleph.Discovery.FiberDescent.quotient_descent_iff_and_unique {X M : Type} (p : X → M) (T : X → X) :
+  (Aleph.Discovery.TransformationDescent.Adequate p T ↔
+      ∃ f, ∀ (x : X), f (InstitutionalReasoning.compress p x) = InstitutionalReasoning.compress p (T x)) ∧
+    ∀ (h : Aleph.Discovery.TransformationDescent.Adequate p T)
+      (f : InstitutionalReasoning.Image p → InstitutionalReasoning.Image p),
+      (∀ (x : X), f (InstitutionalReasoning.compress p x) = InstitutionalReasoning.compress p (T x)) →
+        f = Aleph.Discovery.TransformationDescent.quotientStep p T h
+'Aleph.Discovery.FiberDescent.quotient_descent_iff_and_unique' depends on axioms: [Quot.sound]
+Aleph.Discovery.FiberDescent.representatives_of_cover.{u, v, w} {X : Type u} {R : Type v} {Q : Type w} {r : X → R}
+  {d : X → Q} {l : List X} (hcover : ∀ (a : X), a ∈ l) (a : X) : ∃ a', a' ∈ l ∧ r a' = r a ∧ d a' = d a
+'Aleph.Discovery.FiberDescent.representatives_of_cover' does not depend on any axioms
+Aleph.Discovery.FiberDescent.representatives_strictly_weaker :
+  (∀ (a : Bool), ∃ a', a' ∈ [false] ∧ (fun x => ()) a' = (fun x => ()) a ∧ (fun x => false) a' = (fun x => false) a) ∧
+    (¬∀ (a : Bool), a ∈ [false]) ∧
+      Aleph.Discovery.FiberDescent.findObstruction (fun x => ()) (fun x => false) [false] = none ∧
+        Aleph.Discovery.FiberDescent.KernelLe (fun x => ()) fun x => false
+'Aleph.Discovery.FiberDescent.representatives_strictly_weaker' depends on axioms: [propext]
+Aleph.Discovery.FiberDescent.restricted_search_not_universal_int :
+  Aleph.Discovery.FiberDescent.findObstruction (fun x => ()) id [0] = none ∧
+    ¬Aleph.Discovery.FiberDescent.KernelLe (fun x => ()) id ∧
+      ¬∀ (a : Int), ∃ a', a' ∈ [0] ∧ (fun x => ()) a' = (fun x => ()) a ∧ id a' = id a
+'Aleph.Discovery.FiberDescent.restricted_search_not_universal_int' depends on axioms: [propext]
+Aleph.Discovery.FiberDescent.selected_comp_single_inner_not_enough_T2 :
+  have p := Prod.fst;
+  have i := fun a => (a, false);
+  have T := fun x => (x.fst ^^ x.snd, x.snd);
+  (∃ x y, p x = p y ∧ p (T x) ≠ p (T y)) ∧
+    ∀ (a : Bool),
+      Aleph.Discovery.FiberDescent.selectedMap p i (T ∘ T) a =
+        Aleph.Discovery.FiberDescent.selectedMap p i T (Aleph.Discovery.FiberDescent.selectedMap p i T a)
+'Aleph.Discovery.FiberDescent.selected_comp_single_inner_not_enough_T2' does not depend on any axioms
+Aleph.Discovery.FiberDescent.static_not_dyn_countermodel :
+  Aleph.Discovery.FiberDescent.KernelLe Prod.fst Prod.fst ∧
+    ¬Aleph.Discovery.FiberDescent.KernelLe Prod.fst (Prod.fst ∘ Prod.swap)
+'Aleph.Discovery.FiberDescent.static_not_dyn_countermodel' does not depend on any axioms
+Aleph.Discovery.FiberDescent.surjective_of_unique_descent.{u, v} {X : Type u} {M : Type v} {p : X → M} {T : X → X}
+  (hlaw : ∀ (a b : X), p a = p b → p (T a) = p (T b)) (huniq : Aleph.Discovery.FiberDescent.UniqueDescent p T)
+  (hsub : ¬Subsingleton M) : Function.Surjective p
+'Aleph.Discovery.FiberDescent.surjective_of_unique_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+Aleph.MaximalGaugeEndpoint.compat_comp {V Endo : Type} (j : V → Int) (apply : Endo → V → V) (opNorm : Endo → Int)
+  (hcompat : ∀ (T : Endo) (x : V), j (apply T x) ≤ opNorm T * j x) (S T : Endo) (hS : 0 ≤ opNorm S) (x : V) :
+  j (apply S (apply T x)) ≤ opNorm S * opNorm T * j x
+'Aleph.MaximalGaugeEndpoint.compat_comp' depends on axioms: [propext]
+Aleph.MaximalGaugeEndpoint.compat_not_literal_unique :
+  (∀ (x : Int), (fun y => y.natAbs) x ≤ 1 * (fun y => y.natAbs) x) ∧
+    (∀ (x : Int), (fun y => 2 * y.natAbs) x ≤ 1 * (fun y => 2 * y.natAbs) x) ∧ Int.natAbs 1 ≠ 2 * Int.natAbs 1
+'Aleph.MaximalGaugeEndpoint.compat_not_literal_unique' depends on axioms: [propext, Quot.sound]
+Aleph.MaximalGaugeEndpoint.compat_scale {V Endo : Type} (j : V → Int) (apply : Endo → V → V) (opNorm : Endo → Int)
+  (hcompat : ∀ (T : Endo) (x : V), j (apply T x) ≤ opNorm T * j x) {c : Int} (hc : 0 ≤ c) (T : Endo) (x : V) :
+  (fun y => c * j y) (apply T x) ≤ opNorm T * (fun y => c * j y) x
+'Aleph.MaximalGaugeEndpoint.compat_scale' depends on axioms: [propext]
+Aleph.MaximalGaugeEndpoint.greatest_monoid_least_gauge_class {Monoid Gauge : Type} (GaugeClass : Monoid → Gauge → Prop)
+  (Sub : Monoid → Monoid → Prop)
+  (antitone : ∀ {M₁ M₂ : Monoid}, Sub M₁ M₂ → ∀ (j : Gauge), GaugeClass M₂ j → GaugeClass M₁ j) (Mtop : Monoid)
+  (greatest : ∀ (M : Monoid), Sub M Mtop) (M : Monoid) (j : Gauge) (hj : GaugeClass Mtop j) : GaugeClass M j
+'Aleph.MaximalGaugeEndpoint.greatest_monoid_least_gauge_class' does not depend on any axioms
+Aleph.MaximalGaugeEndpoint.maximal_admissible_not_greatest :
+  ∃ Adm F G,
+    Adm F ∧
+      Adm G ∧
+        (∀ (H : Bool → Prop), Adm H → (∀ (x : Bool), F x → H x) → ∀ (x : Bool), H x → F x) ∧
+          (∀ (H : Bool → Prop), Adm H → (∀ (x : Bool), G x → H x) → ∀ (x : Bool), H x → G x) ∧
+            (¬∀ (x : Bool), G x → F x) ∧ ¬∃ H, Adm H ∧ (∀ (x : Bool), F x → H x) ∧ ∀ (x : Bool), G x → H x
+'Aleph.MaximalGaugeEndpoint.maximal_admissible_not_greatest' does not depend on any axioms
+Aleph.PlanarRotationGauge.l1Gauge2_quarterTurn_invariant (p : Int × Int) :
+  Aleph.PlanarRotationGauge.l1Gauge2 (Aleph.PlanarRotationGauge.quarterTurn p) = Aleph.PlanarRotationGauge.l1Gauge2 p
+'Aleph.PlanarRotationGauge.l1Gauge2_quarterTurn_invariant' depends on axioms: [propext]
+Aleph.PlanarRotationGauge.l1Gauge2_reflection_invariant (p : Int × Int) :
+  Aleph.PlanarRotationGauge.l1Gauge2 (p.snd, p.fst) = Aleph.PlanarRotationGauge.l1Gauge2 p
+'Aleph.PlanarRotationGauge.l1Gauge2_reflection_invariant' depends on axioms: [propext]
+Aleph.PlanarRotationGauge.maxGauge2_quarterTurn_invariant (p : Int × Int) :
+  Aleph.PlanarRotationGauge.maxGauge2 (Aleph.PlanarRotationGauge.quarterTurn p) = Aleph.PlanarRotationGauge.maxGauge2 p
+'Aleph.PlanarRotationGauge.maxGauge2_quarterTurn_invariant' depends on axioms: [propext]
+Aleph.PlanarRotationGauge.maxGauge2_reflection_invariant (p : Int × Int) :
+  Aleph.PlanarRotationGauge.maxGauge2 (p.snd, p.fst) = Aleph.PlanarRotationGauge.maxGauge2 p
+'Aleph.PlanarRotationGauge.maxGauge2_reflection_invariant' depends on axioms: [propext]
+Aleph.PlanarRotationGauge.quarterTurn_invariance_not_select :
+  (∀ (p : Int × Int),
+      Aleph.PlanarRotationGauge.l1Gauge2 (Aleph.PlanarRotationGauge.quarterTurn p) =
+        Aleph.PlanarRotationGauge.l1Gauge2 p) ∧
+    (∀ (p : Int × Int),
+        Aleph.PlanarRotationGauge.maxGauge2 (Aleph.PlanarRotationGauge.quarterTurn p) =
+          Aleph.PlanarRotationGauge.maxGauge2 p) ∧
+      Aleph.PlanarRotationGauge.l1Gauge2 (1, 0) = Aleph.PlanarRotationGauge.maxGauge2 (1, 0) ∧
+        ¬∃ c, ∀ (p : Int × Int), Aleph.PlanarRotationGauge.maxGauge2 p = c * Aleph.PlanarRotationGauge.l1Gauge2 p
+'Aleph.PlanarRotationGauge.quarterTurn_invariance_not_select' depends on axioms: [propext, Quot.sound]
+Aleph.CycleQuotient.empty_cycle_circulation_zero (η : Fin 0 → Int) :
+  Aleph.CycleQuotient.finSum η = 0 ∧ ¬Aleph.CycleQuotient.finSum η = 1
+'Aleph.CycleQuotient.empty_cycle_circulation_zero' depends on axioms: [propext]
+Aleph.CycleQuotient.weighted_cycle_zero_edge_collapses_quotient {n : Nat} (w : Fin n → Nat) (e0 : Fin n) (hw : w e0 = 0)
+  (S : Int) :
+  ∃ η,
+    Aleph.CycleQuotient.finSum η = S ∧
+      Aleph.CycleQuotient.weightedCost w η = 0 ∧ η = Aleph.CycleQuotient.singleEdge e0 S
+'Aleph.CycleQuotient.weighted_cycle_zero_edge_collapses_quotient' depends on axioms: [propext, Quot.sound]
+Aleph.CycleQuotient.weighted_cycle_zero_weight_not_faithful {n : Nat} (e0 : Fin n) (S : Int) (hS : S ≠ 0) :
+  Aleph.CycleQuotient.finSum (Aleph.CycleQuotient.singleEdge e0 S) = S ∧
+    Aleph.CycleQuotient.weightedCost (fun x => 0) (Aleph.CycleQuotient.singleEdge e0 S) = 0 ∧ S ≠ 0
+'Aleph.CycleQuotient.weighted_cycle_zero_weight_not_faithful' depends on axioms: [propext, Quot.sound]
+Aleph.CycleQuotient.weighted_quotient_faithful_needs_positive {n : Nat} (w : Fin n → Nat) (eMin : Fin n) (S : Int)
+  (hS : S ≠ 0) (hpos : 0 < w eMin * S.natAbs) : 0 < w eMin
+'Aleph.CycleQuotient.weighted_quotient_faithful_needs_positive' depends on axioms: [propext]
+Aleph.CoveringHigher.bell_local_green_global_red :
+  (∃ wxy wyz wzx,
+      (∀ (x y : Bool), wxy x y = if x = y then 1 else 0) ∧
+        (∀ (y z : Bool), wyz y z = if y = z then 1 else 0) ∧ ∀ (z x : Bool), wzx z x = if z ≠ x then 1 else 0) ∧
+    ∀ (w : Bool → Bool → Bool → Int),
+      (∀ (x y z : Bool), 0 ≤ w x y z) →
+        (∀ (x y : Bool), w x y false + w x y true = if x = y then 1 else 0) →
+          (∀ (y z : Bool), w false y z + w true y z = if y = z then 1 else 0) →
+            (∀ (z x : Bool), w x false z + w x true z = if z ≠ x then 1 else 0) → False
+'Aleph.CoveringHigher.bell_local_green_global_red' depends on axioms: [propext, Quot.sound]
+Aleph.CoveringHigher.cap_search_none_is_family_exact {α : Type} (fits : List α → Bool) (vertices : List α) :
+  CapBoundedElimination.capSearch fits vertices = none ↔ ¬∃ candidate, candidate.Perm vertices ∧ fits candidate = true
+'Aleph.CoveringHigher.cap_search_none_is_family_exact' depends on axioms: [propext, Quot.sound]
+Aleph.CoveringHigher.cap_search_none_not_universal_outside_family :
+  CapBoundedElimination.capSearch (fun l => decide (l.length = 2)) [false] = none ∧
+    ∃ candidate, decide (candidate.length = 2) = true ∧ ¬candidate.Perm [false]
+'Aleph.CoveringHigher.cap_search_none_not_universal_outside_family' depends on axioms: [propext]
+Aleph.CoveringHigher.cap_search_none_perm_invariant {α : Type} (fits : List α → Bool) {vertices vertices' : List α}
+  (hperm : vertices'.Perm vertices) :
+  CapBoundedElimination.capSearch fits vertices' = none ↔ CapBoundedElimination.capSearch fits vertices = none
+'Aleph.CoveringHigher.cap_search_none_perm_invariant' depends on axioms: [propext, Quot.sound]
+Aleph.CoveringHigher.cech_cocycle_without_generic_h2 :
+  (∀ (rba rcb rca rdc rdb rda : Int),
+      Aleph.Discovery.CoveringDescent.delta2 rba rdc (Aleph.Discovery.CoveringDescent.curvature rcb rdc rdb)
+          (Aleph.Discovery.CoveringDescent.curvature rca rdc rda)
+          (Aleph.Discovery.CoveringDescent.curvature rba rdb rda)
+          (Aleph.Discovery.CoveringDescent.curvature rba rcb rca) =
+        0) ∧
+    Aleph.Discovery.CoveringDescent.delta2 2 0 (Aleph.Discovery.CoveringDescent.delta1 3 0 1 0 0)
+          (Aleph.Discovery.CoveringDescent.delta1 2 0 0 0 0) (Aleph.Discovery.CoveringDescent.delta1 2 0 0 0 0)
+          (Aleph.Discovery.CoveringDescent.delta1 2 3 0 0 0) =
+        6 ∧
+      ∀ (rba rcb rca rdc rdb rda tdc tdb tda tcb tca tba : Int),
+        Aleph.Discovery.CoveringDescent.Flat rba rcb rca →
+          Aleph.Discovery.CoveringDescent.Flat rcb rdc rdb →
+            Aleph.Discovery.CoveringDescent.delta2 rba rdc (Aleph.Discovery.CoveringDescent.delta1 rcb rdc tdc tdb tcb)
+                (Aleph.Discovery.CoveringDescent.delta1 rca rdc tdc tda tca)
+                (Aleph.Discovery.CoveringDescent.delta1 rba rdb tdb tda tba)
+                (Aleph.Discovery.CoveringDescent.delta1 rba rcb tcb tca tba) =
+              0
+'Aleph.CoveringHigher.cech_cocycle_without_generic_h2' depends on axioms: [propext, Quot.sound]
+Aleph.CoveringHigher.coefficient_dependence_of_exactness :
+  (¬∃ x, 2 * x = 1) ∧ (∃ x, 2 * x = 2 * 1) ∧ ∃ x, 2 * x = 1 ∧ ∀ (y : Rat), 2 * y = 1 → y = x
+'Aleph.CoveringHigher.coefficient_dependence_of_exactness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Aleph.CoveringHigher.complementary_projection_dynamics (p e f : Aleph.Discovery.HigherCellOnset.Mat2)
+  (hp : Aleph.Discovery.HigherCellOnset.matMul p p = p) (he : Aleph.Discovery.HigherCellOnset.matMul e e = e)
+  (hf : Aleph.Discovery.HigherCellOnset.matMul f f = f)
+  (hcomm : Aleph.Discovery.HigherCellOnset.matMul e f = Aleph.Discovery.HigherCellOnset.matMul f e) :
+  Aleph.Discovery.HigherCellOnset.matMul
+        (Aleph.Discovery.HigherCellOnset.matSub Aleph.Discovery.HigherCellOnset.matId p)
+        (Aleph.Discovery.HigherCellOnset.matSub Aleph.Discovery.HigherCellOnset.matId p) =
+      Aleph.Discovery.HigherCellOnset.matSub Aleph.Discovery.HigherCellOnset.matId p ∧
+    Aleph.Discovery.HigherCellOnset.matMul p
+          (Aleph.Discovery.HigherCellOnset.matSub Aleph.Discovery.HigherCellOnset.matId p) =
+        Aleph.Discovery.HigherCellOnset.matZero ∧
+      Aleph.Discovery.HigherCellOnset.matMul
+          (Aleph.Discovery.HigherCellOnset.matMul
+            (Aleph.Discovery.HigherCellOnset.matSub Aleph.Discovery.HigherCellOnset.matId e)
+            (Aleph.Discovery.HigherCellOnset.matSub Aleph.Discovery.HigherCellOnset.matId f))
+          (Aleph.Discovery.HigherCellOnset.matMul
+            (Aleph.Discovery.HigherCellOnset.matSub Aleph.Discovery.HigherCellOnset.matId e)
+            (Aleph.Discovery.HigherCellOnset.matSub Aleph.Discovery.HigherCellOnset.matId f)) =
+        Aleph.Discovery.HigherCellOnset.matMul
+          (Aleph.Discovery.HigherCellOnset.matSub Aleph.Discovery.HigherCellOnset.matId e)
+          (Aleph.Discovery.HigherCellOnset.matSub Aleph.Discovery.HigherCellOnset.matId f)
+'Aleph.CoveringHigher.complementary_projection_dynamics' depends on axioms: [propext, Classical.choice, Quot.sound]
+Aleph.CoveringHigher.context_graph_boundary_exactness :
+  (∀ (target : Fin 9 → Bool),
+      (∃ chain,
+          ContextGraphBoundary.Supported ContextGraphBoundary.archivedGraph chain ∧
+            ContextGraphBoundary.boundary chain = target) ↔
+        ContextGraphBoundary.parity target (List.ofFn id) = false) ∧
+    (¬∃ chain,
+          ContextGraphBoundary.Supported ContextGraphBoundary.archivedGraph chain ∧
+            ContextGraphBoundary.boundary chain = fun x => true) ∧
+      ∀ (chain : List (ContextGraphBoundary.Edge (Fin 9))),
+        ContextGraphBoundary.Supported ContextGraphBoundary.archivedGraph chain →
+          1 ≤ List.countP (fun v => !ContextGraphBoundary.boundary chain v) (List.ofFn id)
+'Aleph.CoveringHigher.context_graph_boundary_exactness' depends on axioms: [propext, Quot.sound]
+Aleph.CoveringHigher.cycle_family_local_green_global_red :
+  ((∃ t, Aleph.Discovery.Pfp.relXY t) ∧
+      (∃ t, Aleph.Discovery.Pfp.relYZ t) ∧
+        (∃ t, Aleph.Discovery.Pfp.relZXne t) ∧
+          (∃ t, Aleph.Discovery.Pfp.relXY t ∧ Aleph.Discovery.Pfp.relYZ t) ∧
+            (∃ t, Aleph.Discovery.Pfp.relYZ t ∧ Aleph.Discovery.Pfp.relZXne t) ∧
+              ∃ t, Aleph.Discovery.Pfp.relXY t ∧ Aleph.Discovery.Pfp.relZXne t) ∧
+    (¬∃ t, Aleph.Discovery.Pfp.relXY t ∧ Aleph.Discovery.Pfp.relYZ t ∧ Aleph.Discovery.Pfp.relZXne t) ∧
+      ¬∃ g, Aleph.Discovery.Pfp.Glues Aleph.Discovery.Pfp.cycleFamily g
+'Aleph.CoveringHigher.cycle_family_local_green_global_red' depends on axioms: [propext]
+Aleph.CoveringHigher.finite_support_defect_criterion {M O : Type} [DecidableEq M] [DecidableEq O] (default : O)
+  (contexts : List (FiniteSupportGluing.Context M O)) (selected : List (FiniteSupportGluing.Section M O))
+  (found : FiniteSupportGluing.solve contexts = some selected) :
+  (FiniteSupportGluing.defect selected = 0 ↔ List.Pairwise FiniteSupportGluing.Agrees selected) ∧
+    (List.Pairwise FiniteSupportGluing.Agrees selected →
+        FiniteSupportGluing.Extends (FiniteSupportGluing.assemble default selected) selected) ∧
+      (0 < FiniteSupportGluing.defect selected ↔ ¬∃ global, FiniteSupportGluing.Supported global contexts)
+'Aleph.CoveringHigher.finite_support_defect_criterion' depends on axioms: [propext, Quot.sound]
+Aleph.CoveringHigher.flatness_is_the_triple_condition :
+  (∀ (rba rcb rca : Int), Aleph.Discovery.CoveringDescent.Flat rba rcb rca ↔ rba * rcb = rca) ∧
+    (∃ p1 p2 rca, p1 = p2 ∧ Aleph.Discovery.CoveringDescent.curvature p1 1 rca ≠ 0) ∧
+      ¬∃ rca, Aleph.Discovery.Pfp.curvature 2 1 rca = 0 ∧ Aleph.Discovery.Pfp.curvature 3 1 rca = 0
+'Aleph.CoveringHigher.flatness_is_the_triple_condition' depends on axioms: [propext, Classical.choice, Quot.sound]
+Aleph.CoveringHigher.graded_square_fence (dh0 dh1 dv0 dv1 : Aleph.Discovery.HigherCellOnset.Mat2) (s : Int)
+  (hs : s = 1 ∨ s = -1) (hh : Aleph.Discovery.HigherCellOnset.matMul dh1 dh0 = Aleph.Discovery.HigherCellOnset.matZero)
+  (hv : Aleph.Discovery.HigherCellOnset.matMul dv1 dv0 = Aleph.Discovery.HigherCellOnset.matZero)
+  (hc :
+    Aleph.Discovery.HigherCellOnset.matSub (Aleph.Discovery.HigherCellOnset.matMul dh1 dv0)
+        (Aleph.Discovery.HigherCellOnset.matMul dv1 dh0) =
+      Aleph.Discovery.HigherCellOnset.matZero) :
+  Aleph.Discovery.HigherCellOnset.matAdd
+      (Aleph.Discovery.HigherCellOnset.matMul dh1 (Aleph.Discovery.HigherCellOnset.matSmul s dv0))
+      (Aleph.Discovery.HigherCellOnset.matMul (Aleph.Discovery.HigherCellOnset.matSmul (-s) dv1) dh0) =
+    Aleph.Discovery.HigherCellOnset.matZero
+'Aleph.CoveringHigher.graded_square_fence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Aleph.CoveringHigher.hollow_vs_filled_triangle :
+  Aleph.Discovery.HigherCellOnset.lapHollow Aleph.Discovery.HigherCellOnset.cycleTri = (0, 0, 0) ∧
+    Aleph.Discovery.HigherCellOnset.d1tri Aleph.Discovery.HigherCellOnset.cycleTri = 3 ∧
+      (¬∃ v, Aleph.Discovery.HigherCellOnset.d0tri v = Aleph.Discovery.HigherCellOnset.cycleTri) ∧
+        ∀ (e : Int × Int × Int), Aleph.Discovery.HigherCellOnset.lapFilled e = (0, 0, 0) → e = (0, 0, 0)
+'Aleph.CoveringHigher.hollow_vs_filled_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+Aleph.CoveringHigher.holonomy_exactness :
+  (∀ (e : Int × Int × Int),
+      Aleph.Discovery.CertifiedHolonomy.circ e = 0 ↔ ∃ x y z, Aleph.Discovery.CertifiedHolonomy.d0 x y z = e) ∧
+    (∀ (e : Int × Int × Int) (x y z : Int),
+        Aleph.Discovery.CertifiedHolonomy.circ
+            (e.fst + (Aleph.Discovery.CertifiedHolonomy.d0 x y z).fst,
+              e.snd.fst + (Aleph.Discovery.CertifiedHolonomy.d0 x y z).snd.fst,
+              e.snd.snd + (Aleph.Discovery.CertifiedHolonomy.d0 x y z).snd.snd) =
+          Aleph.Discovery.CertifiedHolonomy.circ e) ∧
+      Aleph.Discovery.CertifiedHolonomy.circ (1, 0, 0) ≠ 0 ∧
+        ¬∃ x y z, Aleph.Discovery.CertifiedHolonomy.d0 x y z = (1, 0, 0)
+'Aleph.CoveringHigher.holonomy_exactness' depends on axioms: [propext, Classical.choice, Quot.sound]
+Aleph.CoveringHigher.noncommuting_idempotents :
+  Aleph.Discovery.HigherCellOnset.matMul (1, 1, 0, 0) (1, 1, 0, 0) = (1, 1, 0, 0) ∧
+    Aleph.Discovery.HigherCellOnset.matMul (1, 0, 1, 0) (1, 0, 1, 0) = (1, 0, 1, 0) ∧
+      Aleph.Discovery.HigherCellOnset.matMul (1, 1, 0, 0) (1, 0, 1, 0) = (2, 0, 0, 0) ∧
+        Aleph.Discovery.HigherCellOnset.matMul (1, 0, 1, 0) (1, 1, 0, 0) = (1, 1, 1, 1) ∧
+          Aleph.Discovery.HigherCellOnset.matMul (2, 0, 0, 0) (2, 0, 0, 0) = (4, 0, 0, 0) ∧ (2, 0, 0, 0) ≠ (4, 0, 0, 0)
+'Aleph.CoveringHigher.noncommuting_idempotents' does not depend on any axioms
+Aleph.CoveringHigher.pairwise_agree_glues {V A : Type} [Inhabited A] (fam : List (Aleph.Discovery.Pfp.Patch V A)) :
+  (Aleph.Discovery.Pfp.PairwiseAgree fam ↔ ∃ g, Aleph.Discovery.Pfp.Glues fam g) ∧
+    ∀ (g h : V → A),
+      Aleph.Discovery.Pfp.Glues fam g →
+        Aleph.Discovery.Pfp.Glues fam h → ∀ (v : V), Aleph.Discovery.Pfp.Covered fam v → g v = h v
+'Aleph.CoveringHigher.pairwise_agree_glues' depends on axioms: [propext]
+Aleph.CoveringHigher.pairwise_satisfiable_not_joint :
+  ((∃ x, PairwiseGlobalObstruction.ab x ∧ PairwiseGlobalObstruction.bc x) ∧
+      (∃ x, PairwiseGlobalObstruction.bc x ∧ PairwiseGlobalObstruction.ca x) ∧
+        ∃ x, PairwiseGlobalObstruction.ca x ∧ PairwiseGlobalObstruction.ab x) ∧
+    (∀ (v : Bool),
+        (∃ x, PairwiseGlobalObstruction.ab x ∧ x.a = v ∧ x.b = v) ∧
+          (∃ x, PairwiseGlobalObstruction.bc x ∧ x.b = v ∧ x.c = v) ∧
+            (∃ x, PairwiseGlobalObstruction.ca x ∧ x.a = v) ∧ ∃ x, PairwiseGlobalObstruction.ca x ∧ x.c = v) ∧
+      ¬∃ x, PairwiseGlobalObstruction.ab x ∧ PairwiseGlobalObstruction.bc x ∧ PairwiseGlobalObstruction.ca x
+'Aleph.CoveringHigher.pairwise_satisfiable_not_joint' does not depend on any axioms
+Aleph.CoveringHigher.payload_green_curvature_red {P : Type} (x : P) :
+  (∃ F, ∀ (p : Aleph.Discovery.Pfp.PacketPC P), F p.payload = p.payload) ∧
+    ¬∃ F, ∀ (p : Aleph.Discovery.Pfp.PacketPC P), F p.payload = p.curvature
+'Aleph.CoveringHigher.payload_green_curvature_red' depends on axioms: [propext, Quot.sound]
+Aleph.CoveringHigher.product_projector_dynamics (u w : Rat) (z : Aleph.Discovery.CertifiedHolonomy.D4) :
+  Aleph.Discovery.CertifiedHolonomy.proj u w (Aleph.Discovery.CertifiedHolonomy.proj u w z) =
+      Aleph.Discovery.CertifiedHolonomy.proj u w z ∧
+    (Aleph.Discovery.CertifiedHolonomy.proj u w z).a + (Aleph.Discovery.CertifiedHolonomy.proj u w z).b = z.a + z.b ∧
+      (Aleph.Discovery.CertifiedHolonomy.proj u w z).c + (Aleph.Discovery.CertifiedHolonomy.proj u w z).d = z.c + z.d ∧
+        (Aleph.Discovery.CertifiedHolonomy.proj u w z = { a := 0, b := 0, c := 0, d := 0 } ↔
+          z.a + z.b = 0 ∧ z.c + z.d = 0 ∧ z.a + z.c = 0 ∧ z.b + z.d = 0)
+'Aleph.CoveringHigher.product_projector_dynamics' depends on axioms: [propext, Classical.choice, Quot.sound]
+Aleph.CoveringHigher.restricted_representatives_strictly_weaker :
+  (∀ (c : Bool), True → ∃ c', c' ∈ [false] ∧ (fun x => false) c' = (fun x => false) c) ∧ ¬∀ (c : Bool), c ∈ [false]
+'Aleph.CoveringHigher.restricted_representatives_strictly_weaker' depends on axioms: [propext]
+Aleph.CoveringHigher.restricted_search_none_of_representatives {α : Type} {fits : α → Bool} {P : α → Prop} {l : List α}
+  (hrep : ∀ (c : α), P c → ∃ c', c' ∈ l ∧ fits c' = fits c) (hnone : ∀ (c : α), c ∈ l → fits c = false) :
+  ¬∃ c, P c ∧ fits c = true
+'Aleph.CoveringHigher.restricted_search_none_of_representatives' does not depend on any axioms
+Aleph.CoveringHigher.restricted_search_not_covering_countermodel :
+  (∀ (c : Bool), c ∈ [false] → id c = false) ∧
+    (∃ c, True ∧ id c = true) ∧ ¬∀ (c : Bool), True → ∃ c', c' ∈ [false] ∧ id c' = id c
+'Aleph.CoveringHigher.restricted_search_not_covering_countermodel' depends on axioms: [propext]
+Aleph.CoveringHigher.retraction_defect_separation :
+  (∀ (a b : Int), Aleph.Discovery.HigherCellOnset.retDefect 0 a b = 2) ∧
+    ∃ a b, Aleph.Discovery.HigherCellOnset.retDefect 1 a b = 0
+'Aleph.CoveringHigher.retraction_defect_separation' depends on axioms: [propext]
+Aleph.CoveringHigher.zero_residual_is_not_demand_fidelity :
+  (∀ (C : List Int → List Int) (x : List Int),
+      (C x).length = x.length → (Aleph.ResidualDistance.l1 (Aleph.ResidualDistance.projResidual C x) = 0 ↔ C x = x)) ∧
+    have C := fun x => [0];
+    have M := fun v => v.length = 1;
+    have x := [1];
+    Aleph.ResidualDistance.IsResidualDistance x M 0 ∧
+      Aleph.ResidualDistance.l1 (Aleph.ResidualDistance.projResidual C x) = 1 ∧
+        C (Aleph.ResidualDistance.negList x) = Aleph.ResidualDistance.negList (C x) ∧ M x ∧ C x ≠ x
+'Aleph.CoveringHigher.zero_residual_is_not_demand_fidelity' depends on axioms: [propext, Quot.sound]
+Aleph.SignedCoordinateGauge.coordWeighted_basis {n : Nat} (w : Fin n → Nat) (i : Fin n) :
+  Aleph.SignedCoordinateGauge.coordWeighted w (Aleph.SignedCoordinateGauge.basis i) = w i
+'Aleph.SignedCoordinateGauge.coordWeighted_basis' depends on axioms: [propext, Quot.sound]
+Aleph.SignedCoordinateGauge.coordWeighted_eq_zero_of_forall_zero {n : Nat} (w : Fin n → Nat) (x : Fin n → Int)
+  (hx : ∀ (i : Fin n), x i = 0) : Aleph.SignedCoordinateGauge.coordWeighted w x = 0
+'Aleph.SignedCoordinateGauge.coordWeighted_eq_zero_of_forall_zero' depends on axioms: [propext]
+Aleph.SignedCoordinateGauge.coordWeighted_weights_unique {n : Nat} {w w' : Fin n → Nat}
+  (h :
+    ∀ (x : Fin n → Int), Aleph.SignedCoordinateGauge.coordWeighted w x = Aleph.SignedCoordinateGauge.coordWeighted w' x)
+  (i : Fin n) : w i = w' i
+'Aleph.SignedCoordinateGauge.coordWeighted_weights_unique' depends on axioms: [propext, Quot.sound]
+Aleph.ObserverDynamicsSeparation.abs_det_orientation_blind :
+  ¬∃ g,
+      ∀ (p : (Int × Int) × Int × Int),
+        g (p.fst.fst * p.snd.snd - p.fst.snd * p.snd.fst).natAbs = p.fst.fst * p.snd.snd - p.fst.snd * p.snd.fst
+'Aleph.ObserverDynamicsSeparation.abs_det_orientation_blind' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.adaptive_refinement_separates :
+  Aleph.ObserverDynamicsSeparation.coarseReport (true, false) =
+      Aleph.ObserverDynamicsSeparation.coarseReport (true, true) ∧
+    Aleph.ObserverDynamicsSeparation.refinedReport (true, false) ≠
+      Aleph.ObserverDynamicsSeparation.refinedReport (true, true)
+'Aleph.ObserverDynamicsSeparation.adaptive_refinement_separates' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.asserted_certificate_not_authority :
+  ∃ c, c.checked = true ∧ ¬c.actualDefect ≤ c.claimedBound
+'Aleph.ObserverDynamicsSeparation.asserted_certificate_not_authority' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.axisProj_idempotent (v : Int × Int) :
+  Aleph.ObserverDynamicsSeparation.axisProj (Aleph.ObserverDynamicsSeparation.axisProj v) =
+    Aleph.ObserverDynamicsSeparation.axisProj v
+'Aleph.ObserverDynamicsSeparation.axisProj_idempotent' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.budget_exhaustion_not_impossibility :
+  Aleph.ObserverDynamicsSeparation.budgetedReport 0 (true, false) =
+      Aleph.ObserverDynamicsSeparation.budgetedReport 0 (true, true) ∧
+    ∃ r, r (true, false) ≠ r (true, true)
+'Aleph.ObserverDynamicsSeparation.budget_exhaustion_not_impossibility' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.checked_certificate_accepts_valid :
+  Aleph.ObserverDynamicsSeparation.checkDefectBound 0 1 = true
+'Aleph.ObserverDynamicsSeparation.checked_certificate_accepts_valid' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.checked_certificate_rejects_violation :
+  Aleph.ObserverDynamicsSeparation.checkDefectBound 1 0 = false
+'Aleph.ObserverDynamicsSeparation.checked_certificate_rejects_violation' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.checked_certificate_sound {d b : Nat}
+  (h : Aleph.ObserverDynamicsSeparation.checkDefectBound d b = true) : d ≤ b
+'Aleph.ObserverDynamicsSeparation.checked_certificate_sound' depends on axioms: [propext]
+Aleph.ObserverDynamicsSeparation.dyn_adequate_iff_kernelLe_comp {X R Q : Type} (p : X → R) (d : X → Q) (T : X → X) :
+  (∀ (a b : X), p a = p b → d (T a) = d (T b)) ↔ Aleph.Discovery.FiberDescent.KernelLe p (d ∘ T)
+'Aleph.ObserverDynamicsSeparation.dyn_adequate_iff_kernelLe_comp' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.dyn_adequate_iff_no_collision {X R Q : Type} [DecidableEq Q] (P : X → R) (D : X → Q)
+  (T : X → X) : (∀ (a b : X), P a = P b → D (T a) = D (T b)) ↔ ¬∃ a b, P a = P b ∧ D (T a) ≠ D (T b)
+'Aleph.ObserverDynamicsSeparation.dyn_adequate_iff_no_collision' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.dyn_adequate_iff_no_obstruction {X R Q : Type} (p : X → R) (d : X → Q) (T : X → X) :
+  (∀ (a b : X), ¬Aleph.Obstruction.O p (d ∘ T) a b) ↔ Aleph.Discovery.FiberDescent.KernelLe p (d ∘ T)
+'Aleph.ObserverDynamicsSeparation.dyn_adequate_iff_no_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Aleph.ObserverDynamicsSeparation.dyn_coarsest_admissible_repair {X R Q : Type} (p : X → R) (d : X → Q) (T : X → X) :
+  Aleph.Discovery.FiberDescent.AdmissibleRefinement p (d ∘ T) (Aleph.Refinement.Joint p (d ∘ T)) ∧
+    ∀ {S : Type} (s : X → S),
+      Aleph.Discovery.FiberDescent.AdmissibleRefinement p (d ∘ T) s →
+        Aleph.Discovery.FiberDescent.Refines s (Aleph.Refinement.Joint p (d ∘ T))
+'Aleph.ObserverDynamicsSeparation.dyn_coarsest_admissible_repair' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.dyn_decoder_iff_kernelLe_comp_and_nonempty {X R Q : Type} (p : X → R) (d : X → Q)
+  (T : X → X) :
+  (∃ g, ∀ (a : X), g (p a) = d (T a)) ↔ Aleph.Discovery.FiberDescent.KernelLe p (d ∘ T) ∧ (Nonempty R → Nonempty Q)
+'Aleph.ObserverDynamicsSeparation.dyn_decoder_iff_kernelLe_comp_and_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Aleph.ObserverDynamicsSeparation.dyn_decoder_not_unique_int :
+  ∃ g₁ g₂,
+    (∀ (a : Int), g₁ ((fun x => 0) a) = (fun x => 0) (id a)) ∧
+      (∀ (a : Int), g₂ ((fun x => 0) a) = (fun x => 0) (id a)) ∧ g₁ ≠ g₂
+'Aleph.ObserverDynamicsSeparation.dyn_decoder_not_unique_int' depends on axioms: [propext]
+Aleph.ObserverDynamicsSeparation.dyn_decoder_of_restricted_representatives {X R Q : Type} {P : X → R} {D : X → Q}
+  {T : X → X} {l : List X} {g : R → Q} (hrep : ∀ (a : X), ∃ a', a' ∈ l ∧ P a' = P a ∧ D (T a') = D (T a))
+  (hcheck : ∀ (a : X), a ∈ l → g (P a) = D (T a)) (a : X) : g (P a) = D (T a)
+'Aleph.ObserverDynamicsSeparation.dyn_decoder_of_restricted_representatives' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.dyn_decoder_of_static_of_report_preserving {X R Q : Type} {P : X → R} {D : X → Q}
+  {T : X → X} (hstatic : ∃ g, ∀ (a : X), g (P a) = D a) (hpres : ∀ (a : X), P (T a) = P a) :
+  ∃ g, ∀ (a : X), g (P a) = D (T a)
+'Aleph.ObserverDynamicsSeparation.dyn_decoder_of_static_of_report_preserving' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.dyn_empty_no_ambient_decoder :
+  (∀ (a b : Empty), (fun x => ()) a = (fun x => ()) b → (fun e => e.elim) (id a) = (fun e => e.elim) (id b)) ∧
+    ¬∃ g, ∀ (a : Empty), g () = a.elim
+'Aleph.ObserverDynamicsSeparation.dyn_empty_no_ambient_decoder' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.dyn_fiberConstant_of_decoder {X R Q : Type} {P : X → R} {D : X → Q} {T : X → X}
+  (h : ∃ g, ∀ (a : X), g (P a) = D (T a)) (a b : X) : P a = P b → D (T a) = D (T b)
+'Aleph.ObserverDynamicsSeparation.dyn_fiberConstant_of_decoder' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.dyn_kernelLe_not_static_kernelLe :
+  ¬Aleph.Discovery.FiberDescent.KernelLe Prod.fst Prod.snd ∧
+    Aleph.Discovery.FiberDescent.KernelLe Prod.fst (Prod.snd ∘ fun x => (false, false))
+'Aleph.ObserverDynamicsSeparation.dyn_kernelLe_not_static_kernelLe' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.dyn_kernelLe_of_static_kernelLe_of_fiberLaw {X R Q : Type} {p : X → R} {d : X → Q}
+  {T : X → X} (hstatic : Aleph.Discovery.FiberDescent.KernelLe p d)
+  (hlaw : ∀ (a b : X), p a = p b → p (T a) = p (T b)) : Aleph.Discovery.FiberDescent.KernelLe p (d ∘ T)
+'Aleph.ObserverDynamicsSeparation.dyn_kernelLe_of_static_kernelLe_of_fiberLaw' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.dyn_kernelLe_of_static_kernelLe_of_report_preserving {X R Q : Type} {p : X → R}
+  {d : X → Q} {T : X → X} (hstatic : Aleph.Discovery.FiberDescent.KernelLe p d) (hpres : ∀ (a : X), p (T a) = p a) :
+  Aleph.Discovery.FiberDescent.KernelLe p (d ∘ T)
+'Aleph.ObserverDynamicsSeparation.dyn_kernelLe_of_static_kernelLe_of_report_preserving' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.dyn_not_static :
+  (∃ g, ∀ (x : Bool × Bool), g x.fst = (fun y => y.snd) ((fun x => (false, false)) x)) ∧
+    ¬∃ g, ∀ (x : Bool × Bool), g x.fst = x.snd
+'Aleph.ObserverDynamicsSeparation.dyn_not_static' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.dynamical_adequate_of_report_preserving (evolve : Bool × Bool → Bool × Bool)
+  (hpres : ∀ (x : Bool × Bool), (evolve x).fst = x.fst) : ∃ g, ∀ (x : Bool × Bool), g x.fst = (evolve x).fst
+'Aleph.ObserverDynamicsSeparation.dynamical_adequate_of_report_preserving' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.frame_coordinates_ambiguous :
+  ¬∃ g, ∀ (c : Bool × Int × Int), g c.snd = if c.fst = true then (c.snd.snd, c.snd.fst) else c.snd
+'Aleph.ObserverDynamicsSeparation.frame_coordinates_ambiguous' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.indefinite_isotropic_nonzero :
+  ¬∃ g, ∀ (v : Int × Int), g (v.fst * v.fst - v.snd * v.snd) = v
+'Aleph.ObserverDynamicsSeparation.indefinite_isotropic_nonzero' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.int_sq_eq_zero {x : Int} (h : x * x = 0) : x = 0
+'Aleph.ObserverDynamicsSeparation.int_sq_eq_zero' depends on axioms: [propext]
+Aleph.ObserverDynamicsSeparation.leakage_grows_report_constant (n : Nat) :
+  Nat.rec (0, 0) (fun x v => Aleph.ObserverDynamicsSeparation.leakStep v) n = (0, ↑n)
+'Aleph.ObserverDynamicsSeparation.leakage_grows_report_constant' depends on axioms: [propext]
+Aleph.ObserverDynamicsSeparation.no_decoder_of_collision {X Y Z : Type} (r : X → Y) (d : X → Z) {x x' : X}
+  (hr : r x = r x') (hd : d x ≠ d x') : ¬∃ g, ∀ (a : X), g (r a) = d a
+'Aleph.ObserverDynamicsSeparation.no_decoder_of_collision' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.population_shadow_coherence_blind :
+  ¬∃ g, ∀ (m : Int × Int × Int × Int), g (m.fst, m.snd.snd.snd) = m.snd.fst
+'Aleph.ObserverDynamicsSeparation.population_shadow_coherence_blind' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.positive_form_faithful_at_zero {x y : Int} (h : x * x + y * y = 0) : x = 0 ∧ y = 0
+'Aleph.ObserverDynamicsSeparation.positive_form_faithful_at_zero' depends on axioms: [propext, Quot.sound]
+Aleph.ObserverDynamicsSeparation.projAxis_idempotent (x : Bool × Bool) :
+  Aleph.ObserverDynamicsSeparation.projAxis (Aleph.ObserverDynamicsSeparation.projAxis x) =
+    Aleph.ObserverDynamicsSeparation.projAxis x
+'Aleph.ObserverDynamicsSeparation.projAxis_idempotent' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.projDiag_idempotent (x : Bool × Bool) :
+  Aleph.ObserverDynamicsSeparation.projDiag (Aleph.ObserverDynamicsSeparation.projDiag x) =
+    Aleph.ObserverDynamicsSeparation.projDiag x
+'Aleph.ObserverDynamicsSeparation.projDiag_idempotent' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.projections_do_not_commute :
+  Aleph.ObserverDynamicsSeparation.projAxis (Aleph.ObserverDynamicsSeparation.projDiag (false, true)) ≠
+    Aleph.ObserverDynamicsSeparation.projDiag (Aleph.ObserverDynamicsSeparation.projAxis (false, true))
+'Aleph.ObserverDynamicsSeparation.projections_do_not_commute' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.quadratic_plus_linear_separates : (fun x => (x * x, x)) 1 ≠ (fun x => (x * x, x)) (-1)
+'Aleph.ObserverDynamicsSeparation.quadratic_plus_linear_separates' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.quadratic_sign_blind : ¬∃ g, ∀ (x : Int), g (x * x) = x
+'Aleph.ObserverDynamicsSeparation.quadratic_sign_blind' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.replay_one_trajectory_not_universal :
+  (∀ (n : Nat), Nat.rec (true, true) (fun x x_1 => x_1) n = Nat.rec (true, true) (fun x x_1 => x_1.swap) n) ∧
+    (true, false) ≠ (true, false).swap
+'Aleph.ObserverDynamicsSeparation.replay_one_trajectory_not_universal' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.report_preserving_not_necessary :
+  (∃ g, ∀ (x : Bool × Bool), g x.fst = (fun y => y.fst) ((fun z => (!z.fst, z.snd)) x)) ∧
+    ¬∀ (x : Bool × Bool), ((fun z => (!z.fst, z.snd)) x).fst = x.fst
+'Aleph.ObserverDynamicsSeparation.report_preserving_not_necessary' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.restricted_decoder_not_universal :
+  (∀ (x : Bool × Bool), x ∈ [(true, true)] → id x.fst = x.swap.fst) ∧
+    (¬∃ g, ∀ (x : Bool × Bool), g x.fst = x.swap.fst) ∧
+      ¬∀ (a : Bool × Bool), ∃ a', a' ∈ [(true, true)] ∧ a'.fst = a.fst ∧ a'.swap.fst = a.swap.fst
+'Aleph.ObserverDynamicsSeparation.restricted_decoder_not_universal' depends on axioms: [propext, Quot.sound]
+Aleph.ObserverDynamicsSeparation.scalar_sum_not_vector_demand : ¬∃ g, ∀ (v : Int × Int), g (v.fst + v.snd) = v
+'Aleph.ObserverDynamicsSeparation.scalar_sum_not_vector_demand' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.sqNorm_not_vector_demand :
+  ¬∃ g, ∀ (v : Int × Int), g (v.fst * v.fst + v.snd * v.snd) = v
+'Aleph.ObserverDynamicsSeparation.sqNorm_not_vector_demand' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.sqNorm_sign_blind : ¬∃ g, ∀ (v : Int × Int), g (v.fst * v.fst + v.snd * v.snd) = v
+'Aleph.ObserverDynamicsSeparation.sqNorm_sign_blind' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.static_adequate_dynamically_inadequate :
+  (∃ g, ∀ (x : Bool × Bool), g x.fst = x.fst) ∧ ¬∃ g, ∀ (x : Bool × Bool), g x.fst = x.swap.fst
+'Aleph.ObserverDynamicsSeparation.static_adequate_dynamically_inadequate' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.static_adequate_iff_kernelLe {X R Q : Type} (p : X → R) (d : X → Q) :
+  (∀ (a b : X), p a = p b → d a = d b) ↔ Aleph.Discovery.FiberDescent.KernelLe p d
+'Aleph.ObserverDynamicsSeparation.static_adequate_iff_kernelLe' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.static_decoder_iff_kernelLe_and_nonempty {X R Q : Type} (p : X → R) (d : X → Q) :
+  (∃ g, ∀ (a : X), g (p a) = d a) ↔ Aleph.Discovery.FiberDescent.KernelLe p d ∧ (Nonempty R → Nonempty Q)
+'Aleph.ObserverDynamicsSeparation.static_decoder_iff_kernelLe_and_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Aleph.ObserverDynamicsSeparation.static_kernelLe_not_dyn_kernelLe :
+  Aleph.Discovery.FiberDescent.KernelLe Prod.fst Prod.fst ∧
+    ¬Aleph.Discovery.FiberDescent.KernelLe Prod.fst (Prod.fst ∘ Prod.swap)
+'Aleph.ObserverDynamicsSeparation.static_kernelLe_not_dyn_kernelLe' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.static_not_dyn_int :
+  (∃ g, ∀ (v : Int × Int), g v.fst = v.fst) ∧ ¬∃ g, ∀ (v : Int × Int), g v.fst = v.swap.fst
+'Aleph.ObserverDynamicsSeparation.static_not_dyn_int' does not depend on any axioms
+Aleph.ObserverDynamicsSeparation.zero_residual_not_fidelity :
+  Aleph.ObserverDynamicsSeparation.axisProj (Aleph.ObserverDynamicsSeparation.axisProj (1, 1)) =
+      Aleph.ObserverDynamicsSeparation.axisProj (1, 1) ∧
+    Aleph.ObserverDynamicsSeparation.leakage (Aleph.ObserverDynamicsSeparation.axisProj (1, 1)) = 0 ∧
+      Aleph.ObserverDynamicsSeparation.leakage (1, 1) = 1 ∧ Aleph.ObserverDynamicsSeparation.axisProj (1, 1) ≠ (1, 1)
+'Aleph.ObserverDynamicsSeparation.zero_residual_not_fidelity' does not depend on any axioms

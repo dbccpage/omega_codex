@@ -1,0 +1,119 @@
+Track D (PR #1530) axiom audit -- FiberDescent PSD companion
+AuthorityEffect: None.
+
+Module: fm/lean/Aleph/0.2.3.1.3.FiberDescent.lean
+  (namespace Aleph.Discovery.FiberDescent)
+  sha256 3fdd84e5a47902cfa7836764505c2195e2194e11358d2d60cf7dc3be46d4a56d
+  791 lines (base 684; +107 net)
+Theorem count: 42 public theorems (38 base + 4 new PSD companion),
+  plus 2 private List.any helpers = 44 theorem declarations total.
+  All 44 audited below, in declaration order. The staged module
+  retains the pre-existing convention of in-file `#print axioms`
+  lines for the 42 public theorems; the 2 private helpers were
+  audited from a scratch copy (hence the `_private._stdin.0.`
+  prefix in their two lines -- a scratch-compilation artifact).
+No sorry / admit / axiom declarations in the module (grep clean).
+sorryAx occurrences in audit output: 0.
+
+New theorems (scalar Int form; no matrix/Gram library, no Mathlib):
+  psd_zero_diag_forces_zero_cross {a c r : Int}
+    (hpsd : ∀ x y : Int, 0 ≤ a * x * x + 2 * r * x * y + c * y * y)
+    (ha : a = 0) : r = 0
+  psd_zero_diag_right_forces_zero_cross {a c r : Int}
+    (hpsd : ∀ x y : Int, 0 ≤ a * x * x + 2 * r * x * y + c * y * y)
+    (hc : c = 0) : r = 0
+  joint_residual_psd_forces_zero_cross {r : Int}
+    (hpsd : ∀ x y : Int, 0 ≤ 0 * x * x + 2 * r * x * y + 0 * y * y) : r = 0
+  joint_residual_not_psd_of_cross_ne_zero {r : Int} (hr : r ≠ 0) :
+    ¬ (∀ x y : Int, 0 ≤ 0 * x * x + 2 * r * x * y + 0 * y * y)
+  Each of the four depends on axioms: [propext, Quot.sound]
+  (no Classical.choice, no sorryAx).
+
+Toolchain: leanprover/lean4 v4.33.0 (pinned)
+  ~/.elan/toolchains/leanprover--lean4---v4.33.0/bin/lean
+  Lean (version 4.33.0, x86_64-unknown-linux-gnu,
+        commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)
+
+Imports: Aleph.«0.2.3.1.2.ObservationalAdequacy»,
+  Aleph.«0.0.0.0.4.Refinement», Aleph.«0.1.5.0.0.ReportCapacity»
+  (core Lean only beyond the Aleph closure; no Mathlib).
+  Compiled against the 10-module import-closure oleans previously
+  built from mirror source in ~/workspace/track_d_final/work_c/oleans
+  (closure build exit 0 in that campaign). Aggregate Aleph.lean
+  build NOT verified here.
+
+Compile (staged module, from ~/workspace/track_d_repair2):
+  LEAN_PATH=$HOME/workspace/track_d_final/work_c/oleans \
+    ~/.elan/toolchains/leanprover--lean4---v4.33.0/bin/lean \
+    stage/fm/lean/Aleph/0.2.3.1.3.FiberDescent.lean
+  Exit code: 0. Only diagnostic: pre-existing unused-variable
+  linter warning at line 512 (binder `e`, present in base file;
+  not introduced by this change).
+
+Axiom audit compile (scratch copy with `#print axioms` for all
+44 declarations inserted before `end Aleph.Discovery.FiberDescent`,
+existing in-file prints stripped to avoid duplicates):
+  LEAN_PATH=$HOME/workspace/track_d_final/work_c/oleans \
+    ~/.elan/toolchains/leanprover--lean4---v4.33.0/bin/lean \
+    /tmp/trackd_psd/audit_scratch.lean
+  Exit code: 0. 44 axiom lines captured; sorryAx count 0.
+
+Mutation control: scratch copy plus
+  theorem mutation_psd_arbitrary_cross (r : Int) :
+      ∀ x y : Int, 0 ≤ 0 * x * x + 2 * r * x * y + 0 * y * y := by
+    intro x y; omega
+  compiled with the same command shape: exit code 1
+  ("omega could not prove the goal", counterexample a ≤ -1).
+  The arbitrary-cross PSD claim is correctly rejected.
+
+Fences / does not establish: scalar Int entries only; PSD means
+nonnegativity of the displayed form on integer pairs (weaker than
+rational/real PSD, already sufficient to force r = 0). No matrix
+or Gram type, Schur-complement congruence, Sylvester inertia,
+signature, or rational/real PSD theory is formalized.
+
+Axiom audit output (44 lines, declaration order):
+'Aleph.Discovery.FiberDescent.fiberConstant_of_factors' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.factors_of_fiberConstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aleph.Discovery.FiberDescent.factors_iff_fiberConstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aleph.Discovery.FiberDescent.fiberConstant_not_factors_empty_demand' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.no_obstruction_iff_fiberConstant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aleph.Discovery.FiberDescent.refines_refl' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.refines_trans' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.refines_postprocess' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.joint_refines_left' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.joint_refines_right' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.refines_joint_of_refines_both' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.obstruction_of_refines' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.fiberConstant_of_refines' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.factors_of_refines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aleph.Discovery.FiberDescent.refinement_destroys_obstruction' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.factors_joint_demand' does not depend on any axioms
+'_private._stdin.0.Aleph.Discovery.FiberDescent.exists_mem_of_any_eq_true' does not depend on any axioms
+'_private._stdin.0.Aleph.Discovery.FiberDescent.any_eq_true_of_mem' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.obstructionIn_sound' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.obstructionIn_complete' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.factors_of_obstructionIn_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aleph.Discovery.FiberDescent.obstructionIn_stop_bit' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.obstructionIn_identity_clean' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.exists_collision_of_report_fin_succ' depends on axioms: [propext]
+'Aleph.Discovery.FiberDescent.stop_bit_obstruction' depends on axioms: [propext]
+'Aleph.Discovery.FiberDescent.stop_bit_sharp' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.stop_bit_first_collision' depends on axioms: [propext]
+'Aleph.Discovery.FiberDescent.joint_eq_iff' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.factors_postcompose_demand' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.factors_of_postcompose_report' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.one_bit_side_insufficient' depends on axioms: [propext]
+'Aleph.Discovery.FiberDescent.exists_descent_iff_fiber_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aleph.Discovery.FiberDescent.descent_unique_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aleph.Discovery.FiberDescent.descent_unique_empty_unit' depends on axioms: [Quot.sound]
+'Aleph.Discovery.FiberDescent.descent_not_unique_unrealized' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.sufficient_iff_refines' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.minimally_sufficient_iff_kernel_eq' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.sufficient_not_constant_within_answer_classes' depends on axioms: [propext]
+'Aleph.Discovery.FiberDescent.joint_schur_residual_zero_diag_obstruction' depends on axioms: [propext, Quot.sound]
+'Aleph.Discovery.FiberDescent.cm_p_03_joint_schur_residual' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.psd_zero_diag_forces_zero_cross' depends on axioms: [propext, Quot.sound]
+'Aleph.Discovery.FiberDescent.psd_zero_diag_right_forces_zero_cross' depends on axioms: [propext, Quot.sound]
+'Aleph.Discovery.FiberDescent.joint_residual_psd_forces_zero_cross' depends on axioms: [propext, Quot.sound]
+'Aleph.Discovery.FiberDescent.joint_residual_not_psd_of_cross_ne_zero' depends on axioms: [propext, Quot.sound]

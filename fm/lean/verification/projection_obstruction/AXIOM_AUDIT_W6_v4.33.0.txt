@@ -1,0 +1,95 @@
+'Aleph.Discovery.FiberDescent.kernelLe_iff_fiberConstant' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.kernelLe_iff_refines' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.kernelLe_iff_realized_decode' depends on axioms: [Quot.sound]
+'Aleph.Discovery.FiberDescent.kernelLe_iff_subtype_decoder' depends on axioms: [Classical.choice]
+'Aleph.Discovery.FiberDescent.kernelLe_iff_recoverable' depends on axioms: [Quot.sound]
+'Aleph.Discovery.FiberDescent.ambient_factors_iff_kernelLe_and_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aleph.Discovery.FiberDescent.descent_classifier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aleph.Discovery.FiberDescent.findPartner_some' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.findPartner_none' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.findPartner_complete' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.findObstruction_some' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.findObstruction_none' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.findObstruction_complete' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.obstructionIn_eq_true_iff_findObstruction_some' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.kernelLe_of_findObstruction_none_cover' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.findObstruction_none_not_covering_countermodel' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.findObstruction_singleton_none' depends on axioms: [propext]
+'Aleph.Discovery.FiberDescent.mistake_iff_O' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.joint_admissible' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.joint_coarsest_admissible' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.admissible_iff_refines_joint' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.joint_kernel_eq_of_kernelLe' depends on axioms: [propext]
+'Aleph.Discovery.FiberDescent.joint_strictly_finer_at_obstruction' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.fiber_law_of_selected_comp_all_inner' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.adequate_of_selected_comp_all_inner' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.selected_comp_single_inner_not_enough_T2' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.directed_not_obstruction_applied' does not depend on any axioms
+'Aleph.Discovery.FiberDescent.quotient_descent_iff_and_unique' depends on axioms: [Quot.sound]
+'Aleph.Discovery.FiberDescent.descent_unique_applied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aleph.Discovery.FiberDescent.surjective_of_unique_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aleph.Discovery.FiberDescent.induced_unique_on_image_applied' does not depend on any axioms
+'Aleph.CoveringHigher.pairwise_agree_glues' depends on axioms: [propext]
+'Aleph.CoveringHigher.finite_support_defect_criterion' depends on axioms: [propext, Quot.sound]
+'Aleph.CoveringHigher.pairwise_satisfiable_not_joint' does not depend on any axioms
+'Aleph.CoveringHigher.cycle_family_local_green_global_red' depends on axioms: [propext]
+'Aleph.CoveringHigher.bell_local_green_global_red' depends on axioms: [propext, Quot.sound]
+'Aleph.CoveringHigher.payload_green_curvature_red' depends on axioms: [propext, Quot.sound]
+'Aleph.CoveringHigher.flatness_is_the_triple_condition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aleph.CoveringHigher.cech_cocycle_without_generic_h2' depends on axioms: [propext, Quot.sound]
+'Aleph.CoveringHigher.holonomy_exactness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aleph.CoveringHigher.hollow_vs_filled_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aleph.CoveringHigher.coefficient_dependence_of_exactness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aleph.CoveringHigher.context_graph_boundary_exactness' depends on axioms: [propext, Quot.sound]
+'Aleph.CoveringHigher.cap_search_none_is_family_exact' depends on axioms: [propext, Quot.sound]
+'Aleph.CoveringHigher.complementary_projection_dynamics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aleph.CoveringHigher.noncommuting_idempotents' does not depend on any axioms
+'Aleph.CoveringHigher.retraction_defect_separation' depends on axioms: [propext]
+'Aleph.CoveringHigher.product_projector_dynamics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aleph.CoveringHigher.zero_residual_is_not_demand_fidelity' depends on axioms: [propext, Quot.sound]
+'Aleph.CoveringHigher.graded_square_fence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Aleph.ObserverDynamicsSeparation.no_decoder_of_collision' does not depend on any axioms
+'Aleph.ObserverDynamicsSeparation.scalar_sum_not_vector_demand' does not depend on any axioms
+'Aleph.ObserverDynamicsSeparation.sqNorm_not_vector_demand' does not depend on any axioms
+'Aleph.ObserverDynamicsSeparation.sqNorm_sign_blind' does not depend on any axioms
+'Aleph.ObserverDynamicsSeparation.quadratic_sign_blind' does not depend on any axioms
+'Aleph.ObserverDynamicsSeparation.quadratic_plus_linear_separates' does not depend on any axioms
+'Aleph.ObserverDynamicsSeparation.indefinite_isotropic_nonzero' does not depend on any axioms
+'Aleph.ObserverDynamicsSeparation.int_sq_eq_zero' depends on axioms: [propext]
+'Aleph.ObserverDynamicsSeparation.positive_form_faithful_at_zero' depends on axioms: [propext, Quot.sound]
+'Aleph.ObserverDynamicsSeparation.abs_det_orientation_blind' does not depend on any axioms
+'Aleph.ObserverDynamicsSeparation.frame_coordinates_ambiguous' does not depend on any axioms
+'Aleph.ObserverDynamicsSeparation.population_shadow_coherence_blind' does not depend on any axioms
+'Aleph.ObserverDynamicsSeparation.static_adequate_dynamically_inadequate' does not depend on any axioms
+'Aleph.ObserverDynamicsSeparation.dynamical_adequate_of_report_preserving' does not depend on any axioms
+'Aleph.ObserverDynamicsSeparation.axisProj_idempotent' does not depend on any axioms
+'Aleph.ObserverDynamicsSeparation.zero_residual_not_fidelity' does not depend on any axioms
+'Aleph.ObserverDynamicsSeparation.leakage_grows_report_constant' depends on axioms: [propext]
+'Aleph.ObserverDynamicsSeparation.projAxis_idempotent' does not depend on any axioms
+'Aleph.ObserverDynamicsSeparation.projDiag_idempotent' does not depend on any axioms
+'Aleph.ObserverDynamicsSeparation.projections_do_not_commute' does not depend on any axioms
+'Aleph.ObserverDynamicsSeparation.adaptive_refinement_separates' does not depend on any axioms
+'Aleph.ObserverDynamicsSeparation.budget_exhaustion_not_impossibility' does not depend on any axioms
+'Aleph.ObserverDynamicsSeparation.replay_one_trajectory_not_universal' does not depend on any axioms
+'Aleph.ObserverDynamicsSeparation.asserted_certificate_not_authority' does not depend on any axioms
+'Aleph.ObserverDynamicsSeparation.checked_certificate_sound' depends on axioms: [propext]
+'Aleph.ObserverDynamicsSeparation.checked_certificate_rejects_violation' does not depend on any axioms
+'Aleph.ObserverDynamicsSeparation.checked_certificate_accepts_valid' does not depend on any axioms
+'Aleph.MaximalGaugeEndpoint.compat_comp' depends on axioms: [propext]
+'Aleph.MaximalGaugeEndpoint.compat_not_literal_unique' depends on axioms: [propext, Quot.sound]
+'Aleph.MaximalGaugeEndpoint.compat_scale' depends on axioms: [propext]
+'Aleph.MaximalGaugeEndpoint.greatest_monoid_least_gauge_class' does not depend on any axioms
+'Aleph.MaximalGaugeEndpoint.maximal_admissible_not_greatest' does not depend on any axioms
+'Aleph.PlanarRotationGauge.l1Gauge2_quarterTurn_invariant' depends on axioms: [propext]
+'Aleph.PlanarRotationGauge.l1Gauge2_reflection_invariant' depends on axioms: [propext]
+'Aleph.PlanarRotationGauge.maxGauge2_quarterTurn_invariant' depends on axioms: [propext]
+'Aleph.PlanarRotationGauge.maxGauge2_reflection_invariant' depends on axioms: [propext]
+'Aleph.PlanarRotationGauge.quarterTurn_invariance_not_select' depends on axioms: [propext, Quot.sound]
+'Aleph.CycleQuotient.empty_cycle_circulation_zero' depends on axioms: [propext]
+'Aleph.CycleQuotient.weighted_cycle_zero_weight_not_faithful' depends on axioms: [propext, Quot.sound]
+'Aleph.CycleQuotient.weighted_quotient_faithful_needs_positive' depends on axioms: [propext]
+'Aleph.SignedCoordinateGauge.coordWeighted_basis' depends on axioms: [propext, Quot.sound]
+'Aleph.SignedCoordinateGauge.coordWeighted_eq_zero_of_forall_zero' depends on axioms: [propext]
+'Aleph.SignedCoordinateGauge.coordWeighted_weights_unique' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,34 @@
+'Aleph.Discovery.ProjectionObstruction.AbsorbResidue.wsumTo_zero' does not depend on any axioms
+'Aleph.Discovery.ProjectionObstruction.AbsorbResidue.wsumTo_one' depends on axioms: [propext, Quot.sound]
+'Aleph.Discovery.ProjectionObstruction.AbsorbResidue.wsumTo_congr_diag' does not depend on any axioms
+'Aleph.Discovery.ProjectionObstruction.AbsorbResidue.wsumTo_uniform_collapse' depends on axioms: [propext, Quot.sound]
+'Aleph.Discovery.ProjectionObstruction.AbsorbResidue.wsumTo_total_not_determine_diag' does not depend on any axioms
+'Aleph.Discovery.ProjectionObstruction.AbsorbResidue.wsumTo_zero_profile_blind' depends on axioms: [propext, Quot.sound]
+'Aleph.Discovery.ProjectionObstruction.AbsorbResidue.weighted_fixture_13_17' does not depend on any axioms
+'Aleph.Discovery.ProjectionObstruction.AbsorbResidue.four_term_curvature_identity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aleph.Discovery.ProjectionObstruction.AbsorbResidue.four_term_sign_mutant_fails' does not depend on any axioms
+'Aleph.Discovery.ProjectionObstruction.AbsorbResidue.four_term_flat_boundary' depends on axioms: [propext, Quot.sound]
+'Aleph.Discovery.ProjectionObstruction.AbsorbResidue.sqrt2_enclosure_lower_scaled' does not depend on any axioms
+'Aleph.Discovery.ProjectionObstruction.AbsorbResidue.sqrt2_enclosure_upper_scaled' does not depend on any axioms
+'Aleph.Discovery.ProjectionObstruction.AbsorbResidue.sqrt2_enclosure_width_and_sharpness' does not depend on any axioms
+'Aleph.Discovery.ProjectionObstruction.AbsorbResidue.stochastic_comp_column_sums' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Aleph.Discovery.ProjectionObstruction.AbsorbResidue.stochastic_comp_nonneg' depends on axioms: [propext]
+'Aleph.Discovery.ProjectionObstruction.AbsorbResidue.stochastic_identity_comp' depends on axioms: [propext, Quot.sound]
+'Aleph.Discovery.ProjectionObstruction.AbsorbResidue.stochastic_zero_scale_boundary' depends on axioms: [propext,
+ Quot.sound]
+'Aleph.Discovery.ProjectionObstruction.AbsorbResidue.absInt_nonneg' depends on axioms: [propext, Quot.sound]
+'Aleph.Discovery.ProjectionObstruction.AbsorbResidue.le_absInt' depends on axioms: [propext, Quot.sound]
+'Aleph.Discovery.ProjectionObstruction.AbsorbResidue.neg_le_absInt' depends on axioms: [propext, Quot.sound]
+'Aleph.Discovery.ProjectionObstruction.AbsorbResidue.absInt_add_le' depends on axioms: [propext, Quot.sound]
+'Aleph.Discovery.ProjectionObstruction.AbsorbResidue.abs_listSum_le_absSum' depends on axioms: [propext, Quot.sound]
+'Aleph.Discovery.ProjectionObstruction.AbsorbResidue.listSum_zero_cons' depends on axioms: [propext, Quot.sound]
+'Aleph.Discovery.ProjectionObstruction.AbsorbResidue.duhamel_finite_bound' depends on axioms: [propext, Quot.sound]
+'Aleph.Discovery.ProjectionObstruction.AbsorbResidue.absSum_positive_detection' does not depend on any axioms
+'Aleph.Discovery.ProjectionObstruction.AbsorbResidue.fiber_law_of_selected_comp_all_inner' does not depend on any axioms
+'Aleph.Discovery.ProjectionObstruction.AbsorbResidue.selected_comp_all_inner_factors' does not depend on any axioms
+'Aleph.Discovery.ProjectionObstruction.AbsorbResidue.selected_comp_single_inner_not_enough' does not depend on any axioms
+'Aleph.Discovery.ProjectionObstruction.AbsorbResidue.fiber_law_of_subsingleton_marks' does not depend on any axioms
