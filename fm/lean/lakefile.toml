@@ -1014,10 +1014,9 @@ srcDir = "."
 roots = [
   "AlephIR.DemandCheck",
   "AlephIR.ExportIR",
-  "AlephIR.FiniteLiftObstruction",
   "AlephIR.KernelCongruence",
-  "AlephIR.MarkedPartition",
   "AlephIR.ReconstructIR",
+  "AlephIR.SubstDemand",
 ]
 
 [[lean_exe]]
