@@ -1,0 +1,97 @@
+problem_id,problem_name,language,best_bytes,astra_bytes,human_bytes
+01,IPv4 addresses,js,82,83,92
+01,IPv4 addresses,py,78,83,79
+01,IPv4 addresses,cc,89,92,96
+02,Addition by hand,js,70,85,74
+02,Addition by hand,py,57,57,57
+02,Addition by hand,cc,89,91,90
+03,Surviving queens,js,88,96,110
+03,Surviving queens,py,86,107,88
+03,Surviving queens,cc,114,128,123
+04,Game of Life,js,113,120,114
+04,Game of Life,py,103,103,123
+04,Game of Life,cc,124,133,144
+05,2×n matrix,js,70,73,71
+05,2×n matrix,py,63,78,64
+05,2×n matrix,cc,77,88,80
+06,Deadlines,js,63,63,65
+06,Deadlines,py,51,51,51
+06,Deadlines,cc,77,80,77
+07,Broken Shuffler,js,81,81,84
+07,Broken Shuffler,py,83,83,83
+07,Broken Shuffler,cc,95,96,96
+08,(-5)-Smooth Numbers,js,88,88,110
+08,(-5)-Smooth Numbers,py,68,68,75
+08,(-5)-Smooth Numbers,cc,106,106,116
+09,Quaternions,js,88,91,96
+09,Quaternions,py,67,75,70
+09,Quaternions,cc,85,90,91
+10,Heavy Boxes,js,68,68,70
+10,Heavy Boxes,py,69,69,69
+10,Heavy Boxes,cc,78,78,79
+11,Drink Orders,js,65,65,66
+11,Drink Orders,py,47,48,47
+11,Drink Orders,cc,73,76,75
+12,Bit Kingdoms,js,50,50,50
+12,Bit Kingdoms,py,46,49,47
+12,Bit Kingdoms,cc,51,51,51
+13,The next power number,js,59,59,75
+13,The next power number,py,59,59,59
+13,The next power number,cc,68,70,75
+14,Find the Irregular,js,69,74,73
+14,Find the Irregular,py,59,59,59
+14,Find the Irregular,cc,86,86,87
+15,String with Distinct Letters,js,66,68,67
+15,String with Distinct Letters,py,55,55,56
+15,String with Distinct Letters,cc,69,69,69
+16,Nim,js,77,78,79
+16,Nim,py,81,81,81
+16,Nim,cc,97,97,97
+17,Bulgarian solitaire,js,80,88,85
+17,Bulgarian solitaire,py,66,66,68
+17,Bulgarian solitaire,cc,97,108,98
+18,Sum of Primes,js,61,68,72
+18,Sum of Primes,py,62,62,67
+18,Sum of Primes,cc,62,63,66
+19,accd eehors,js,73,73,73
+19,accd eehors,py,83,83,86
+19,accd eehors,cc,75,75,80
+20,Word Addition,js,85,85,96
+20,Word Addition,py,89,89,89
+20,Word Addition,cc,121,124,122
+21,Exponential-Golomb code,js,81,82,96
+21,Exponential-Golomb code,py,82,83,82
+21,Exponential-Golomb code,cc,136,138,139
+22,Hexadecimal 7-Segment Display,js,96,110,98
+22,Hexadecimal 7-Segment Display,py,95,106,109
+22,Hexadecimal 7-Segment Display,cc,101,103,111
+23,md5 substring,js,61,62,75
+23,md5 substring,py,77,82,78
+23,md5 substring,cc,83,83,83
+24,Black-box test,js,58,62,63
+24,Black-box test,py,59,59,63
+24,Black-box test,cc,75,75,78
+25,Thue-Morse search,js,74,79,81
+25,Thue-Morse search,py,77,77,77
+25,Thue-Morse search,cc,95,117,100
+26,Superfactorial,js,75,81,91
+26,Superfactorial,py,85,85,98
+26,Superfactorial,cc,82,83,101
+27,Blackjack Hands,js,79,82,101
+27,Blackjack Hands,py,83,103,116
+27,Blackjack Hands,cc,119,123,130
+28,Lexicographic Permutations,js,121,132,142
+28,Lexicographic Permutations,py,128,130,131
+28,Lexicographic Permutations,cc,131,139,140
+29,Cracking Caesar,js,106,145,131
+29,Cracking Caesar,py,103,106,106
+29,Cracking Caesar,cc,93,99,94
+30,Parenthesis sequence,js,52,52,64
+30,Parenthesis sequence,py,57,57,69
+30,Parenthesis sequence,cc,78,81,78
+31,The Rolling Dice,js,72,84,101
+31,The Rolling Dice,py,77,90,102
+31,The Rolling Dice,cc,80,84,96
+32,Parenthesis sequence (hard),js,69,70,83
+32,Parenthesis sequence (hard),py,61,61,62
+32,Parenthesis sequence (hard),cc,86,86,87

@@ -22,14 +22,14 @@ across a handoff.
 
 ## Claims about intelligence and technological change
 
-These four companion papers divide the November 30 reading of George Hotz and his sources by the question each piece of evidence can answer. [Edition and provenance](../../../../experiments/006_cogops_research_sorting/ANA-006-COGOPS/190_benchmarks_and_claims_about_intelligence/edition.md) · [Claim ledger](010_circulation_and_shared_warrant/paper_claim_ledger.md)
+[What a claim about intelligence has to carry](005_what_a_claim_about_intelligence_has_to_carry/what_a_claim_about_intelligence_has_to_carry_monograph.md) assembles the surviving sections of the November 30 reading of George Hotz and his sources. See the [edition map](005_what_a_claim_about_intelligence_has_to_carry/sources/edition.md) and the [assembly’s claim ledger](005_what_a_claim_about_intelligence_has_to_carry/what_a_claim_about_intelligence_has_to_carry_claim_ledger.md). The original P-numbered ledger is missing.
 
 | Original sections | Reading edition |
 | --- | --- |
-| 1, 2, 2A and 3 | [What a programming benchmark measures](../../../../experiments/006_cogops_research_sorting/ANA-006-COGOPS/190_benchmarks_and_claims_about_intelligence/paper.md) |
-| 4 | [What sets the clock for recursive improvement?](../../../../experiments/006_cogops_research_sorting/ANA-006-COGOPS/200_recursive_improvement_and_forecasts/paper.md) |
-| 5 and 6 | [When a technical option becomes an obligation](../../../../experiments/006_cogops_research_sorting/ANA-006-COGOPS/210_technological_choice_and_authority/paper.md) |
-| 7, 8, 8A and 9 | [What must travel with a claim about intelligence?](010_circulation_and_shared_warrant/paper.md) |
+| 1, 2, 2A and 3 | [What a programming benchmark measures](005_what_a_claim_about_intelligence_has_to_carry/what_a_claim_about_intelligence_has_to_carry_monograph.md#what-a-programming-benchmark-measures) |
+| 4 | [What sets the clock for recursive improvement?](005_what_a_claim_about_intelligence_has_to_carry/what_a_claim_about_intelligence_has_to_carry_monograph.md#what-sets-the-clock-for-recursive-improvement) |
+| 5 and 6 | [When a technical option becomes an obligation](005_what_a_claim_about_intelligence_has_to_carry/what_a_claim_about_intelligence_has_to_carry_monograph.md#when-a-technical-option-becomes-an-obligation) |
+| 7, 8, 8A and 9 | What must travel with a claim about intelligence? — [Editorial note on the missing text](005_what_a_claim_about_intelligence_has_to_carry/what_a_claim_about_intelligence_has_to_carry_monograph.md#editorial-status-the-missing-movement) |
 
 ## Combined drafts
 

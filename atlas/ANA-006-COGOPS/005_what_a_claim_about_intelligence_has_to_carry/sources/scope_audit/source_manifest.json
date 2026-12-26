@@ -1,0 +1,140 @@
+{
+  "accessed_date": "2026-11-30",
+  "files": [
+    {
+      "file": "hotz.html",
+      "url": "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "bytes": 10907,
+      "sha256": "f5defc13527acd8c4384eb03f7cb8ba0c4c634ed4d014515ee38a8add6060007"
+    },
+    {
+      "file": "course.html",
+      "url": "https://10-411.com/",
+      "bytes": 32051,
+      "sha256": "5405b07a319cea9efdc7c69a7b12f47a6744ab4510b48fc06a89e290743bea03"
+    },
+    {
+      "file": "week1.pdf",
+      "url": "https://10-411.com/assignments/week1.pdf",
+      "bytes": 78869,
+      "sha256": "9cbea371de0ae38596bc5faaf249b2742537cd0b240b3f0586abb117e66f7807"
+    },
+    {
+      "file": "syllabus-gist.html",
+      "url": "https://gist.github.com/geohot/4768597d9dc536446ee2d5de1f29e89d",
+      "bytes": 299081,
+      "sha256": "38fd65862b27078b08125389f5e129210656beb1d39890885a658f9791947acf"
+    },
+    {
+      "file": "syllabus-api.json",
+      "url": "https://api.github.com/gists/4768597d9dc536446ee2d5de1f29e89d",
+      "bytes": 77092,
+      "sha256": "5767cbc50bea9fa75329726f3d3c7142769ee6f45e88fc387ba311115bf0afe1"
+    },
+    {
+      "file": "shannon1948.pdf",
+      "url": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf",
+      "bytes": 366296,
+      "sha256": "6e4e3411984f3edf99dbfe8b941cb5e8a321379ff0cae6ae5c1f592ad8882ca8"
+    },
+    {
+      "file": "syllabus.md",
+      "url": "https://gist.github.com/geohot/4768597d9dc536446ee2d5de1f29e89d/bc18ad8331938bbaf84d15d21fb96091c0545a90",
+      "bytes": 8323,
+      "sha256": "5dbcc210cbe0222a0e3a2fb84a7c1b104af3c52214921012023468aac89867e3"
+    },
+    {
+      "file": "cerf-internet.html",
+      "url": "https://www.internetsociety.org/internet/history-internet/brief-history-internet-related-networks/",
+      "bytes": 185514,
+      "sha256": "a451b04fba210ffc7d688fe31887956d8df06215395dc34442ff34a4337fbba4"
+    },
+    {
+      "file": "bretton-woods.html",
+      "url": "https://www.federalreservehistory.org/essays/bretton-woods-created",
+      "bytes": 37570,
+      "sha256": "ece437ab99c39e5f76e2c6310829e4afb0e335fd5d632f5370379ab0f806e1ff"
+    },
+    {
+      "file": "digital-capital-abstract.html",
+      "url": "https://digitaleconomy.stanford.edu/publication/digital-capital-and-superstar-firms/",
+      "bytes": 95874,
+      "sha256": "7388211f55f6a698edf8a5a9e1405641e95a2a125d4b229aeb794e4b0d2f3876"
+    },
+    {
+      "file": "syllabus-pinned.md",
+      "url": "https://gist.githubusercontent.com/geohot/4768597d9dc536446ee2d5de1f29e89d/raw/bc18ad8331938bbaf84d15d21fb96091c0545a90/syllabus.md",
+      "bytes": 8323,
+      "sha256": "5dbcc210cbe0222a0e3a2fb84a7c1b104af3c52214921012023468aac89867e3"
+    }
+  ],
+  "gist": {
+    "id": "4768597d9dc536446ee2d5de1f29e89d",
+    "created_at": "2026-10-01T08:44:17Z",
+    "updated_at": "2026-11-29T07:56:43Z",
+    "revision": "bc18ad8331938bbaf84d15d21fb96091c0545a90",
+    "returned_history_entries": 30,
+    "files": {
+      "syllabus.md": {
+        "size": 8323,
+        "raw_url": "https://gist.githubusercontent.com/geohot/4768597d9dc536446ee2d5de1f29e89d/raw/8d2ef8ce7957a1215d76b678a780be0f47f68008/syllabus.md",
+        "truncated": false
+      }
+    },
+    "pinned_raw_bytes_match_api_content": true
+  },
+  "pdf_review": {
+    "tool": "bundled pdftoppm",
+    "dpi": 105,
+    "inspected_pages": {
+      "week1.pdf": [
+        1,
+        2
+      ],
+      "shannon1948.pdf": [
+        1
+      ]
+    },
+    "new_submission_or_judge_executed": false
+  },
+  "conditional_statistical_example": {
+    "hypothetical_independent_trials": 100,
+    "failures": 0,
+    "alpha": 0.05,
+    "upper_bound": 0.029513049607039932,
+    "applies_to_hotz_comparison": false
+  },
+  "private_capture_directory": "C:\\Users\\a343o\\.codex\\worktrees\\dag-v2-evidence-repair\\omega_codex\\.dag-repair-local\\htc-scope",
+  "independent_course": {
+    "repository": "wilsonmike/ml-compilers-course",
+    "revision": "01e8785ec2bc7d7ac5358ded9a0323109706637a",
+    "readme_blob_sha": "fa0a9d5a5d1c8f856cf4d4edcfdd99f96761ba83",
+    "lines_read": [
+      1,
+      38
+    ],
+    "role": "Independent educational implementation; README explicitly disclaims affiliation with CMU and George Hotz; not authenticated as the original model-comparison test suite."
+  },
+  "additional_source_dates": {
+    "shannon": {
+      "original_publication": "July/October 1948",
+      "consulted_version": "Corrected reprint, introduction printed p.1"
+    },
+    "cerf": {
+      "composition_date": "Not established",
+      "context": "Historical account using early-1990s circumstances; access date is not composition date"
+    },
+    "ghizoni": {
+      "essay_as_of": "2013-11-22",
+      "events": [
+        "1944 Bretton Woods",
+        "1971 convertibility closure"
+      ]
+    },
+    "tambe_hitt_rock_brynjolfsson": {
+      "working_paper_issue": "December 2020",
+      "access": "NBER direct page/PDF 403; official abstract via search and institutional page; full paper not reviewed"
+    }
+  },
+  "supplied_note_sha256": "a90c688586f0105f7cf950cc6a9185aa283646614ee4bccd8af4a937f4f2da6f"
+}

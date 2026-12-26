@@ -1,0 +1,63 @@
+{
+  "repository_revision": "e962571532c03f4ef4d64d9f371e0770216f7975",
+  "upstream_bytes_and_extract_verified": true,
+  "comparison_cells": 96,
+  "scores_percent": {
+    "astra": 92.264678,
+    "humans": 87.532886
+  },
+  "astra_minus_humans_percentage_points": 4.731792,
+  "pairwise": {
+    "astra_shorter": 53,
+    "tied": 17,
+    "human_shorter": 26
+  },
+  "per_language": {
+    "js": {
+      "scores_percent": {
+        "astra": 90.55487,
+        "humans": 80.980322
+      },
+      "pairwise": {
+        "astra_shorter": 22,
+        "tied": 2,
+        "human_shorter": 8
+      }
+    },
+    "py": {
+      "scores_percent": {
+        "astra": 93.048913,
+        "humans": 90.578983
+      },
+      "pairwise": {
+        "astra_shorter": 14,
+        "tied": 10,
+        "human_shorter": 8
+      }
+    },
+    "cc": {
+      "scores_percent": {
+        "astra": 93.190251,
+        "humans": 91.039353
+      },
+      "pairwise": {
+        "astra_shorter": 17,
+        "tied": 5,
+        "human_shorter": 10
+      }
+    }
+  },
+  "life_method": {
+    "source_bytes": 103,
+    "local_patterns_checked": 512,
+    "small_boards_checked": 682,
+    "published_cases_checked": 11,
+    "published_max_width": 66,
+    "width_100_countermodel": {
+      "reference_width": 100,
+      "modeled_width": 99
+    },
+    "original_python2_submission_executed": false,
+    "scope": "Python 3 handwritten model; no original PyPy 2.3.1 sandbox replay."
+  }
+}

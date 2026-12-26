@@ -1,0 +1,74 @@
+{
+  "repository": "bjin/go-codegolf-benchmark",
+  "revision": "e962571532c03f4ef4d64d9f371e0770216f7975",
+  "retrieved_date": "2026-11-30",
+  "files": [
+    {
+      "path": "data.json",
+      "bytes": 533641,
+      "git_blob_sha": "e056d9bebbc169034ecd18096428bf473d87c470",
+      "sha256": "7c9f74c2ca8aaa22c8c7fcc8ef6ba056cfab6432f9988d26043409969b953a34",
+      "url": "https://raw.githubusercontent.com/bjin/go-codegolf-benchmark/e962571532c03f4ef4d64d9f371e0770216f7975/data.json"
+    },
+    {
+      "path": "app.js",
+      "bytes": 25283,
+      "git_blob_sha": "5196e8a2cbc31d6a470d627fbb11213002d0fbf7",
+      "sha256": "e0a9ffbbe870d373bbc5a924143031297d34d65fede61f2f8203967a675f2fb2",
+      "url": "https://raw.githubusercontent.com/bjin/go-codegolf-benchmark/e962571532c03f4ef4d64d9f371e0770216f7975/app.js"
+    },
+    {
+      "path": "index.html",
+      "bytes": 48886,
+      "git_blob_sha": "b923ef25d61330de790f94a425b48566923925b3",
+      "sha256": "6d8ed02f66f3cf6cb1ee1b679667ccf233a1f2e7703422f0260de5a2935b7e4d",
+      "url": "https://raw.githubusercontent.com/bjin/go-codegolf-benchmark/e962571532c03f4ef4d64d9f371e0770216f7975/index.html"
+    },
+    {
+      "path": "solutions/04.json",
+      "bytes": 28605,
+      "git_blob_sha": "8c94afb689e50366d2ffda2528544b8e825d890c",
+      "sha256": "901ee7ca3552db388d9f630d619202e250785a5af6c8eca6acb2cccb0a80bed4",
+      "url": "https://raw.githubusercontent.com/bjin/go-codegolf-benchmark/e962571532c03f4ef4d64d9f371e0770216f7975/solutions/04.json"
+    },
+    {
+      "path": "tests/04.jsonl",
+      "bytes": 18177,
+      "git_blob_sha": "acad3a2e6ce7fc2f2c182bf399433d854e86f350",
+      "sha256": "5b71ed2084e0d6d0aae03066dc8e618e6b6cc3a58a868964e69555631e802a5c",
+      "url": "https://raw.githubusercontent.com/bjin/go-codegolf-benchmark/e962571532c03f4ef4d64d9f371e0770216f7975/tests/04.jsonl"
+    }
+  ],
+  "repository_commit_date": "2026-11-22T16:46:39Z",
+  "last_data_commit": "3ffefcee18830f3419a08a9de3ad3bbbcdcfcba7",
+  "last_data_commit_date": "2026-11-22T14:44:54Z",
+  "displayed_scores": {
+    "gpt-6.2-astra-max": "92.265%",
+    "humans": "87.533%"
+  },
+  "source_execution": "No original model submission or benchmark sandbox executed.",
+  "local_inputs": {
+    "cells_96.csv": "6f379d972998412a98eaa76dd879784b9af0b24ce650ee8176f7d2b0c5f9cd70",
+    "astra_life.py2.txt": "dce98b95b0fc61bb07ca5a20512bc4687755774856ff9b38ce962222183f321b",
+    "life_cases.jsonl": "5b71ed2084e0d6d0aae03066dc8e618e6b6cc3a58a868964e69555631e802a5c"
+  },
+  "reproducer_sha256": "3e0b1a8c4f5621394448a9e775a96e401c882268c17dbae315688bd0d63a2c54",
+  "external_sources": [
+    {
+      "author": "George Hotz",
+      "url": "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+      "publication_date": "2026-11-30",
+      "accessed_date": "2026-11-30",
+      "captured_html_sha256": "f5defc13527acd8c4384eb03f7cb8ba0c4c634ed4d014515ee38a8add6060007",
+      "passage": "Opening programming-micro observation and separate course-assignment report",
+      "storage": "Private working cache, not republished in this package"
+    },
+    {
+      "author": "Tim Urban",
+      "url": "https://waitbutwhy.com/2015/01/artificial-intelligence-revolution-1.html",
+      "publisher_date": "2015-01-22",
+      "accessed_date": "2026-11-30",
+      "scope": "Publisher title, author and date; exact reproduced-image custody remains open"
+    }
+  ]
+}

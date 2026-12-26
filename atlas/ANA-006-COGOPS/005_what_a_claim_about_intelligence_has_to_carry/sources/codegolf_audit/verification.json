@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-30",
+  "revision": "e962571532c03f4ef4d64d9f371e0770216f7975",
+  "reproducer_sha256": "3e0b1a8c4f5621394448a9e775a96e401c882268c17dbae315688bd0d63a2c54",
+  "results_sha256": "9bb6e1ca7ed6e0c073b5f00f6fa255eb9d1eb688a4305367b93bcba5cbf9256d",
+  "checks": {
+    "offline": "PASS",
+    "optimized_cached": "PASS",
+    "fresh_pinned_download": "PASS",
+    "original_python2_submission_executed": false
+  },
+  "local_patterns": 512,
+  "small_boards": 682,
+  "public_cases": 11,
+  "python_version": "3.12.10",
+  "ruff_version": "0.17.6",
+  "scope": "Numerical recalculation and a separate Python 3 model, not a new model contest run or original PyPy 2 sandbox replay."
+}
