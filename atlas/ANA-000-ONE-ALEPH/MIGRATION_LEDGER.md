@@ -21,7 +21,7 @@
 
 | Source Path | Disposition | Destination / Canonical Owner | Reason |
 | --- | --- | --- | --- |
-| `fm/lean/AlephIR/FiniteLiftObstruction.lean` | `PROVABLY_REDUNDANT` | `fm/lean/Aleph/Discovery/FiniteLiftObstruction.lean` | Verbatim 9-decl duplicate; zero Lean importers; root removed from `fm/lean/lakefile.toml` per `B1_B3_HYGIENE_CENSUS.md`. |
+| `fm/lean/AlephIR/FiniteLiftObstruction.lean` | `PROVABLY_REDUNDANT` | `fm/lean/Aleph/0.8.1.0.10.FiniteLiftObstruction.lean` | Verbatim 9-decl duplicate; zero Lean importers; root removed from `fm/lean/lakefile.toml` per `B1_B3_HYGIENE_CENSUS.md`. |
 | `fm/lean/AlephIR/MarkedPartition.lean` | `PROVABLY_REDUNDANT` | `fm/lean/Aleph/0.8.1.0.9.MarkedPartition.lean` | Verbatim 26-decl duplicate; zero Lean importers; root removed from `fm/lean/lakefile.toml` per `B1_B3_HYGIENE_CENSUS.md`. |
 
 ---

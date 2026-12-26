@@ -40,7 +40,7 @@ Checks (fail-closed, exit 1 on any failure):
 
 Usage: check_crosswalk_reconciliation.py [repo_root]
 repo_root defaults to the repository root inferred from this file's path
-(fm/lean/Aleph/Discovery/ProjectionObstruction/<this file>).
+(fm/lean/verification/projection_obstruction/<this file>).
 """
 import csv
 import pathlib
@@ -60,7 +60,7 @@ EXPECTED_SNIPPET_FAMILIES = {"020", "030", "040", "050", "060", "070",
 AUDITED_HEAD = "a209d5c4"
 STALE_HEAD = "81b193e2"
 BASE_MAIN = "3deaf5d7118b78a2363fbbbf427c6af3741238d1"
-POLICY_REL = ("fm/lean/Aleph/Discovery/ProjectionObstruction/"
+POLICY_REL = ("fm/lean/verification/projection_obstruction/"
               "PROMOTION_POLICY.md")
 
 
@@ -168,8 +168,8 @@ def main():
     if len(sys.argv) > 1:
         root = pathlib.Path(sys.argv[1])
     else:
-        root = pathlib.Path(__file__).resolve().parents[5]
-    tsv = root / "fm/lean/Aleph/Discovery/projection_obstruction_crosswalk.tsv"
+        root = pathlib.Path(__file__).resolve().parents[4]
+    tsv = root / "fm/lean/verification/projection_obstruction/projection_obstruction_crosswalk.tsv"
     rows = list(csv.DictReader(tsv.open(newline="", encoding="utf-8"),
                                delimiter="\t"))
     failures = []

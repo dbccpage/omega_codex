@@ -1,8 +1,8 @@
-import Aleph.Discovery.Undischarged
+import Aleph.«0.4.1.14.0.Undischarged»
 import Aleph.«0.4.1.10.1.ConditionalDensityLift»
 import Aleph.«0.4.1.11.4.MCompatibleGauge»
 import Aleph.«0.4.1.12.1.PlanarRotationGauge»
-import Aleph.Discovery.ClaimObjects
+import Aleph.«0.4.1.14.1.ClaimObjects»
 
 /-!
 # Finite claims from papers 002 and 004–017
