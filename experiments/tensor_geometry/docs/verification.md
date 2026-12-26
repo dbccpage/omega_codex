@@ -312,3 +312,88 @@ kernel check compiles a copy of the pristine `UnorderedPairs.lean` with the two
 it prints are reproduced inside the S5 block above. An earlier mis-scoped S5
 draft (kernel-compiling all 235 import-free files) was replaced before delivery
 and none of its output is used.
+
+## Addendum v0.4.0 — global obstruction (§10.2), 2026-12-26
+
+Commands (pinned toolchain; run from the experiment directory):
+
+```
+~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean --version
+# Lean (version 4.35.0, x86_64-unknown-linux-gnu,
+#  commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+
+~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean lean4/GlobalObstruction.lean
+# exit 0; only output is the #print axioms lines:
+
+'columns_constant_on_blocks' depends on axioms: [propext, Quot.sound]
+'w1_singles_feasible' does not depend on any axioms
+'w1_pairs_separable' does not depend on any axioms
+'w1_pair_fails' does not depend on any axioms
+'w1_feasible_pairs_count' does not depend on any axioms
+'w2_depth3_witness' does not depend on any axioms
+'w2_minimal_batch' does not depend on any axioms
+'count1_witness' does not depend on any axioms
+'count1_depth4' does not depend on any axioms
+'pcompat_not_transitive' depends on axioms: [propext]
+'prows_pairwise_conflict' depends on axioms: [propext]
+'prows_no_two_block' does not depend on any axioms
+
+DTA3_RESULTS=<review archive>/results.txt python3 code/obstruction_checks.py
+# exit 0; 35 checks, all [PASS]; full output below.
+```
+
+`obstruction_checks.py` full output:
+
+```
+[PASS] W1 all 16 single rows allowed — got 16
+[PASS] W1 every chosen pair can differ (6/6)
+[PASS] W1 rows 0011+0101 give 4 distinct columns
+[PASS] W1 the pair batch is infeasible at K=2
+[PASS] W1 residual formula N = 88 — formula 88
+[PASS] W1 brute-force feasible two-row outputs = 88 — brute 88
+[PASS] W1 decomposition 4 + S(4,2)*(4)_2 = 4 + 84
+[PASS] W1 7 bits suffice, 6 cannot
+[PASS] W1 uncapped outputs = 256
+[PASS] W1 test distinguishes capped from uncapped
+[PASS] W1 encode/decode round trip on all 88 outputs
+[PASS] W1 codes fit in 7 bits
+[PASS] W2 max joint counts r=0..4 are 1,2,4,5,5 — got [1, 2, 4, 5, 5]
+[PASS] W2 earliest obstruction depth is r=3 (not 4)
+[PASS] W2 no failed batch at depth 1
+[PASS] W2 no failed batch at depth 2
+[PASS] W2 failed batches exist at depth 3 — 6720 of 32768
+[PASS] W2 earliest-depth failure: every proper sub-batch feasible
+[PASS] W2 sharpness batch of 4 rows yields 5 classes
+[PASS] W2 deleting any one of the 4 rows leaves 4 classes
+[PASS] W2 no inclusion-minimal failed batch of 5 unit/zero rows
+[PASS] W3 archive-variant rows pairwise incompatible (3/3)
+[PASS] W3 all three rows: no 2-block assignment
+[PASS] W3 every proper subset admits 2 blocks
+[PASS] W3 agreement-where-observed is not transitive
+[PASS] W3 literal rows 01*,01,10: compatibility pattern [True, False, False] — got [True, False, False]
+[PASS] W3 literal triple admits 2 blocks (does not obstruct)
+[PASS] C1 residual formula = brute force on 1360-case grid — 1360 cases, 0 bad
+[PASS] C2 max joint class count = sum_i min(s_i, q^r), grid — 0 bad
+[PASS] C3 growth r=1,2,4: N = 16, 88, 1696 — got [16, 88, 1696]
+[PASS] C3 growth bits r=1,2,4,8,16 = 4,7,11,19,35 — got [4, 7, 11, 19, 35]
+[PASS] D1 archive source is 5639 bytes
+[PASS] D1 archive TIED 5969 / IND 6056 / HSC 2656
+[PASS] D1 archive count: 88 outputs, 7 bits, 6/6 pairs
+[PASS] D1 archive exhaustive partition cases 1360
+
+ALL CHECKS PASSED
+```
+
+Notes on the addendum receipts: the general Theorems 1–5 of §10.2 are
+paper proofs; the Lean file carries the necessity lemma and the finite
+witnesses, and the Python grid (C1: 1,360 labeled-partition cases;
+C2: max-joint grid) verifies the counting formulas against brute-force
+enumeration of distinct tables. The D1 checks read the DTA-3 review
+archive's `results.txt` (supplied file); without `DTA3_RESULTS` they
+are skipped, not failed. Two commissioning-note discrepancies were
+found and are recorded in A-36 (depth separation is 2/3, not 3/4) and
+A-40 (the literal partial rows `01*`, `01`, `10` do not obstruct;
+the archive variant does). The archive's own `count.py` had already
+verified the same formula on the same grid (A-39); the recomputation
+here is independent and agrees, including the archive's r=16 growth
+figure 30,064,377,856 (formula-recomputed).

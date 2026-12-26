@@ -2,9 +2,10 @@
 
 **Author:** Jeremy H. Carroll
 **Date:** 2026-12-26
-**Version:** v0.3.0 (v0.1.0 was the assessment of the Maaz post alone;
+**Version:** v0.4.0 (v0.1.0 was the assessment of the Maaz post alone;
 v0.2.0 extended it to the ALEPH commission; v0.3.0 adds the DTA and
-reconstruction-costs addendum, §10.1)
+reconstruction-costs addendum, §10.1; v0.4.0 adds the
+global-obstruction addendum, §10.2)
 **AuthorityEffect: None.**
 **Companion files:** `paper_claim_ledger.md` (every claim classified
 PROVED / CHECKED / ASSUMED / CONJECTURE / REFUTED / UNRESOLVED, with
@@ -14,7 +15,9 @@ review of the source post), `docs/source_transcription.md`,
 `docs/openai_math_assessment.md`, `docs/verification.md`,
 `lean4/TensorGeometry.lean`, `lean4/FiniteObstruction.lean`,
 `lean4/LggrSlice.lean`, `lean4/DtaReconstruction.lean`,
-`code/checks.py`, `code/finite_checks.py`, `code/dta_controls.py`.
+`lean4/GlobalObstruction.lean`,
+`code/checks.py`, `code/finite_checks.py`, `code/dta_controls.py`,
+`code/obstruction_checks.py`.
 
 ## 1. Abstract
 
@@ -455,9 +458,188 @@ fixture's ctx/goal/proof schema (tactic proofs do not map onto
 it); docstrings and comments are not exported; the census records
 declaration kind, name, and file bytes only.
 
+### 10.2 How many observations does a global obstruction need? (addendum, 2026-12-26)
+
+A finite control, self-contained. It is **not** a tensor result and
+no bridge to §§6–9 is claimed (the A-33 fence applies unchanged).
+Its question is the one the DTA controls keep meeting in miniature:
+two occurrences can agree on every observed row without any
+equality being forced. What, exactly, can be omitted — and how many
+further observations can a global obstruction hide behind?
+
+**Model (all assumptions shared and explicit).** `n ≥ 1` aligned
+occurrences. Each complete observation (row) supplies one of
+`q ≥ 2` values at each occurrence. The past rows give each
+occurrence a column history; occurrences with equal histories form
+`c` past classes of sizes `s_1, …, s_c` (empty history: one class,
+`c = 1`). The model permits a single latent partition of at most
+`K` blocks, fixed across all rows, refining the past classes; a row
+assigns an arbitrary symbol to each block, and separate blocks may
+take equal values in a row. Assume `c ≤ K ≤ n`; if `c > K` no
+latent partition extends the past at all (the past itself is the
+obstruction). The budget `K` and the cross-row alignment are
+**shared assumptions**: observations certify the lower bound
+`c ≤ K` and can never certify the upper bound `K`. A future batch
+is a set of `r` further complete rows; its *joint class count* is
+the number of distinct joint columns (past history concatenated
+with the batch's values at that occurrence). Outputs are tables of
+columns; two latent partitions giving the same table are one
+output, counted once.
+
+**Theorem 1 (extension criterion) — PROVED (paper; necessity also
+Lean, sufficiency by the grouping construction).** A future batch
+is feasible — realized by some latent partition of at most `K`
+blocks — iff its joint class count is at most `K`. Necessity: a
+row is constant on each latent block, so a column is constant on
+each block, so distinct joint columns inject into blocks
+(Lean: `columns_constant_on_blocks`). Sufficiency: group
+occurrences by equal joint columns; that is a partition into
+(joint class count) blocks, it refines the past classes because
+joint histories extend past histories, and reading each block's
+symbol off any of its columns realizes the batch. This is the
+fiber-constancy pattern of A-23 / `FiberDescent` at the level of
+columns: feasibility is constancy of the demand (the table) over
+the fibers of the joint-history map, with the partition read off
+the fibers.
+
+**Theorem 2 (pairwise boundary) — PROVED (paper; witness in
+Lean).** If `K = c`, no past class can ever split: every feasible
+future keeps each past class in one block. If `K > c`, any named
+pair of occurrences inside one past class can be separated by a
+single future row (split one occurrence off; the joint count rises
+by one, to at most `c + 1 ≤ K`). Pairs in different past classes
+are already separated by the past. Nevertheless a strict global
+restriction can survive when every pair is separable: at
+`n = 4, c = 1, K = 2, q = 2`, all 16 single rows are feasible and
+all 6 pairs can differ, yet the two rows `0011`, `0101` jointly
+produce 4 distinct columns and fail (Lean: `w1_singles_feasible`,
+`w1_pairs_separable`, `w1_pair_fails`). Pairwise separability is a
+local test; the obstruction is global.
+
+**Theorem 3 (earliest obstruction depth) — PROVED (paper;
+witnesses Lean + brute force).** At depth `r` the maximum joint
+class count is `Σᵢ min(sᵢ, q^r)`: inside past class `i` the batch
+columns are length-`r` words, at most `q^r` of them and at most
+`sᵢ`; classes are independent, and the bound is attained by
+assigning distinct words greedily in each class. The earliest
+possible obstruction is therefore the first `r` with
+`Σᵢ min(sᵢ, q^r) > K`. If `K = n` this never happens (the sum is at
+most `Σᵢ sᵢ = n`). A failed batch at the earliest depth has every
+proper sub-batch feasible: deleting a row merges columns, and at
+the earliest depth the depth-`r−1` maximum is already `≤ K`.
+*Correction to the commissioning note:* at `n = 5, c = 1, K = 4,
+q = 2` the counts by depth are `1, 2, 4, 5, 5`, so the separation
+is between depths **2 and 3**, not 3 and 4 — depth 3 is the
+earliest obstruction, and depth 4 adds nothing (the count is
+already capped by `n`). Lean: `w2_depth2_max`, `w2_depth3_max`,
+`w2_depth3_witness` (an explicit 3-row batch with 5 distinct
+columns), `w2_depth3_subbatches`. Brute force agrees: no failed
+batch at depths 1–2; 6,720 of 32,768 batches fail at depth 3.
+
+**Theorem 4 (largest inclusion-minimal failed batch) — PROVED
+(paper; sharpness witness in Lean).** Fix the past and
+`c ≤ K < n`. An inclusion-minimal failed batch has at most
+`K − c + 1` rows, and `K − c + 1` is attained. Order a minimal
+failed batch's rows arbitrarily; each row must strictly refine
+the running partition of occurrences into joint classes — a row
+that does not refine is redundant, and a redundant row stays
+redundant under further refinement (refinement only merges
+fewer columns later; formally, if a row does not change the
+column partition, deleting it from any super-batch leaves the
+final partition unchanged). So if the batch has `m` rows, the
+class count climbs from `c` by at least 1 per row; the penultimate
+count is at most `K` (every proper sub-batch is feasible), the
+final count is at least `K + 1`, hence `c + (m − 1) ≤ K`, i.e.
+`m ≤ K − c + 1`. Sharpness: reserve one occurrence in each past
+class; pick `K − c + 1` of the remaining `n − c` occurrences
+(possible since `K < n`); for each picked occurrence add the
+binary row with a `1` there and `0` elsewhere. The batch has
+`K + 1` classes; deleting any one row merges exactly the picked
+occurrence's column into the reserved all-zero column and leaves
+`K`. At `n = 5, c = 1, K = 4`: 4 rows (Lean: `w2_minimal_batch`).
+The earliest failure (Theorem 3: 3 rows at depth 3 in this
+instance; 2 rows in the four-position witness) and the largest
+minimal witness (4 rows) are different quantities; neither bounds
+the other in general.
+
+**Theorem 5 (residual count) — PROVED (paper; witness scale in
+Lean; formula verified against brute force on 1,360 cases).** Put
+`M = q^r`. The number of distinct future tables is
+
+`N = Σ_{Σ jᵢ ≤ K} Πᵢ S(sᵢ, jᵢ) · (M)_{jᵢ}`,
+
+`1 ≤ jᵢ ≤ min(sᵢ, M)`, `S` Stirling numbers of the second kind,
+`(M)_j` the falling factorial. Reason: inside class `i` a table is
+a partition of its `sᵢ` occurrences into `jᵢ` nonempty subblocks
+(`S(sᵢ, jᵢ)` ways) together with an injective assignment of the
+`M` future words to the subblocks (`(M)_{jᵢ}` ways); word labels
+may repeat across different past classes, whose past histories
+already keep their columns distinct; the global cap is
+`Σ jᵢ ≤ K`. This is a count of **tables**, not of latent
+partitions. Conditional on the shared past, alignment, `K`, `q`,
+`r` and the enumeration, the batch costs `⌈log₂ N⌉` fixed bits
+(the A-24 fiber-width bound applied to this fiber; codebook and
+shared data charged separately, never inside the bound). At the
+four-position witness (`s = [4]`, `K = 2`, `r = 2`, `M = 4`):
+`N = S(4,1)(4)₁ + S(4,2)(4)₂ = 4 + 84 = 88`; 7 bits suffice, 6 do
+not (`64 < 88 ≤ 128`); removing the cap — equivalently, allowing
+an unrelated 2-block partition per row — gives `256` outputs and
+8 bits (Lean: `count1_witness`, `w1_bits`,
+`w1_feasible_pairs_count`, `w1_uncapped_count`; encode/decode
+round trip over all 88 outputs in the Python checks). Growth at
+the same class: `N = 16, 88, 1696, 457216` at `r = 1, 2, 4, 8`
+(Lean: `count1_depth1`, `count1_depth4`). The formula and the
+brute-force enumeration of distinct tables agree on the full grid
+of labeled past partitions for `n = 1..5`, `K = 1..n`, `M = 1..4`
+— 1,360 cases, no mismatch (`code/obstruction_checks.py`, C1);
+the max-joint formula of Theorem 3 agrees on its grid (C2). The
+counting is classical (Stirling / falling-factorial enumeration);
+the same formula and grid were already present in the DTA-3
+review archive's `count.py` (see A-39). No novelty is claimed for
+the enumeration; the Aleph framing — obstruction depth and
+minimal-witness size as separate quantities, charged against a
+shared-assumption budget — is the author's, and is labelled
+framing, not established novelty.
+
+**Partial rows: the exact step that fails — CHECKED (finite
+countermodel, Lean + Python).** Allow missing entries. Two partial
+rows may share a block only if they agree wherever both are
+observed. That relation is **not transitive** — `(1,0)` agrees with
+`(1,*)`, `(1,*)` agrees with `(*,1)`, but `(1,0)` and `(*,1)`
+disagree (Lean: `pcompat_not_transitive`) — so the sufficiency
+step of Theorem 1, "group equal combined histories", has no
+equivalence classes to group by, and both the partition step and
+the counting formula break; feasibility for partial rows is a
+constraint problem, not a class count. The archive-variant rows
+`01*`, `*01`, `1*0` pairwise conflict, admit no 2-block
+assignment, and every proper subset admits one (Lean:
+`prows_pairwise_conflict`, `prows_no_two_block`; subset direction
+by exhaustive search in the Python checks, W3). *Discrepancy,
+recorded:* the commissioning note prints the rows as `01*`, `01`,
+`10`; under the same compatibility relation that literal triple
+does **not** obstruct 2 blocks (the first two rows agree wherever
+both are observed, so they share a block and the third takes the
+other). The obstructing triple is the archive variant; both
+readings are machine-checked in W3.
+
+**Relation to the DTA-3 engineering evidence — SUPPLIED (A-41).**
+The review archive (`008_DTA3_review.zip`, now supplied) confirms
+the narrative the §10.1 addendum had to leave open: the submission
+failed as uploaded (`children`, `instantiate`, and the
+binder-environment check), a reviewer repaired it, and on 13
+synthetic JSONL declarations (5,639 bytes) the repaired counts are
+TIED 5,969 with one exception, independent holes 6,056, shared DAG
+(HSC) 2,656 — matching Jeremy's supplied figures. Six of eleven
+held-out proofs repeat training. The positive C case carries a
+wrapper and two unused binders; removing them makes its normalized
+proof equal to A's while its context and goal still differ — one
+more instance of this section's point: observed agreement does not
+force a persistent tie. These are fixture results, not a corpus
+estimate, and nothing here is a measured compression of Lean.
+
 ## 11. Computational results
 
-- Lean (4.35.0, core only, three files): all theorems compile;
+- Lean (4.35.0, core only, five files): all theorems compile;
   `#print axioms` receipts show dependencies ⊆ {propext, Quot.sound}
   for every result, several at [propext] or none; no `sorryAx`, no
   `Classical.choice` (one near-miss — core's `BEq (Fin n)` routes
@@ -466,8 +648,11 @@ declaration kind, name, and file bytes only.
   the source post (all pass). `code/finite_checks.py` — §7 Gram
   (pass), §8 flattenings and the 125 > 108 comparison (pass), §11
   numbers and small-`m` enumerations (pass), §13 𝔽₂ discovery
-  experiment (pass; findings in A-19). Full outputs:
-  `docs/verification.md`.
+  experiment (pass; findings in A-19). `code/dta_controls.py` —
+  §10.1 controls (36/36 pass). `code/obstruction_checks.py` —
+  §10.2 witnesses and counting grids (35 checks, all pass,
+  including the 1,360-case formula-vs-brute-force grid). Full
+  outputs: `docs/verification.md`.
 
 ## 12. Relationship to existing Aleph mathematics
 
@@ -548,21 +733,27 @@ cd experiments/tensor_geometry/lean4
 ~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean TensorGeometry.lean
 ~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean FiniteObstruction.lean
 ~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean LggrSlice.lean
+~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean DtaReconstruction.lean
+~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean GlobalObstruction.lean
 
 # Python (stdlib only, exact arithmetic)
 cd experiments/tensor_geometry/code
 python3 checks.py          # the Maaz-post checks
 python3 finite_checks.py   # sections 7, 8, 9, 11, 13
+python3 dta_controls.py    # section 10.1 controls
+python3 obstruction_checks.py  # section 10.2 (W1-W3, C1-C3; D1
+                           # runs when DTA3_RESULTS points at the
+                           # review archive's results.txt)
 ```
 
-Expected: three clean Lean compiles whose only output is the
-`#print axioms` lines recorded in `docs/verification.md`, and two
-`ALL CHECKS PASSED` runs with exit code 0.
+Expected: five clean Lean compiles whose only output is the
+`#print axioms` lines recorded in `docs/verification.md`, and
+Python runs ending in `ALL CHECKS PASSED` with exit code 0.
 
 ## 17. Claim ledger
 
 `paper_claim_ledger.md`: C-01–C-24 (the source assessment) and
-A-01–A-22 (this commission), each classified
+A-01–A-41 (this commission and its addenda), each classified
 PROVED / CHECKED / ASSUMED / CONJECTURE / REFUTED / UNRESOLVED with
 evidence class and `holds_on` terms. Where this paper's prose and
 the ledger disagree, the ledger governs.

@@ -184,3 +184,55 @@ created; production `src/alephir` untouched.
 (dataset unavailable, A-28). No bridge from the message bound to
 tensor geometry (A-33, UNRESOLVED). No change to production
 archive format or `src/alephir`.
+
+## v0.4.0 — 2026-12-26 (global-obstruction addendum)
+
+**Commission.** Jeremy Carroll: "How many observations does a
+global obstruction need?" — one self-contained subsection, one
+flat Lean file, one check script, on PR #1674. The review ZIP
+that the v0.3.0 addendum could not find (`008_DTA3_review.zip`)
+was supplied with this commission and inspected.
+
+**Built.**
+- `lean4/GlobalObstruction.lean` — new. Necessity lemma
+  `columns_constant_on_blocks` (general, function batches over
+  `Fin n`); the four-position witness (16 singles feasible, 6/6
+  pairs separable, rows 0011+0101 fail, 88 feasible two-row
+  outputs vs 256 uncapped); the `n = 5, K = 4` depth separation
+  and the 4-row inclusion-minimal failed batch; Stirling /
+  falling-factorial residual count at witness scale (88; growth
+  16 / 1696); the partial-row countermodel (non-transitivity of
+  agreement-where-observed; the archive-variant triple admits no
+  2-block assignment). Core-only; compiles exit 0; axioms ⊆
+  {propext, Quot.sound}, most witnesses axiom-free. Core Lean
+  lacks `List.transpose`, `List.eraseDup`/`List.dedup` and
+  `List.product`; the file defines its own (fuel-based transpose,
+  foldr dedup, flatMap pairs) rather than importing anything.
+- `code/obstruction_checks.py` — new, stdlib only, 35 checks,
+  all PASS, exit 0: W1 (the four-position witness incl.
+  encode/decode round trip on all 88 outputs), W2 (depths and
+  minimal-batch size at `n = 5`), W3 (partial rows, both
+  readings), C1 (residual formula vs brute force on the full
+  1,360-case labeled-partition grid — 0 mismatches), C2
+  (max-joint formula grid), C3 (growth row), D1 (archive
+  figures, run against the archive's `results.txt`).
+- `paper.md` — new §10.2; version v0.4.0; companion list, §11,
+  §16 (which also now lists the v0.3.0 files) and §17 updated.
+- `paper_claim_ledger.md` — entries A-34–A-41 appended.
+- `docs/verification.md` — addendum receipts appended.
+
+**Discrepancies recorded, not smoothed over.** (i) The
+commissioning note's `n = 5` instance separates depths 2 and 3,
+not "depths 3 and 4" (A-36). (ii) The note's literal partial
+rows `01*`, `01`, `10` do not obstruct 2 blocks; the archive
+variant `01*`, `*01`, `1*0` does (A-40). Both readings are
+machine-checked.
+
+**Not done / fences.** The general counting formula, earliest-
+depth formula and minimal-batch bound are paper proofs with
+finite machine-checked witnesses and grid verification, not
+general Lean theorems (ledger states this per claim). No
+tensor claim (A-33 fence unchanged). No production IR or
+archive-format change. The Python prototype in the review
+archive was not ported; its counts were recomputed
+independently and agree.
