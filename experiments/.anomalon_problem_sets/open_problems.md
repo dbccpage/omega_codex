@@ -28,9 +28,10 @@
    one connects to the other.
 
   The real question: Given two functors K: C -> D (local model) and F: C -> Set (desired output quality), can you build a concrete Ran_K(F) where:
-  - Objects are prompt-tier pairs
-  - Morphisms are prompt transformations (paraphrase, simplify, decompose)
-  - The universal property is the Magic Gap threshold -- i.e., the Kan extension is adequate iff the gap is below threshold
+
+- Objects are prompt-tier pairs
+- Morphisms are prompt transformations (paraphrase, simplify, decompose)
+- The universal property is the Magic Gap threshold -- i.e., the Kan extension is adequate iff the gap is below threshold
 
   This is asking: is there a category where Magic Gap is literally the distance between F and Ran_K(F) in a functor metric? If yes, your routing isn't just
   inspired by Kan extensions, it is one.
@@ -43,6 +44,7 @@
   Your page_curve() produces a curve that rises, peaks, and falls. But is the shape universal? Specifically:
 
   Conjecture: For any causal set C with a horizon partition and any quantum presheaf Q satisfying:
+
   1. Interior states are pure
   2. Exterior states have entropy proportional to temperature
   3. Restriction maps across the horizon are partial traces
@@ -58,3 +60,4 @@
   ---
   These three hit different levels: (1) is mathematical, (2) is categorical, (3) is computational. All are offline work. None require an API. And none of
   them have known answers -- they're genuinely about whether the formalism you built has content beyond illustration.
+  
