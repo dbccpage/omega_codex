@@ -30,6 +30,7 @@ These four companion papers divide the November 30 reading of George Hotz and hi
 | 4 | [What sets the clock for recursive improvement?](../../../../experiments/006_cogops_research_sorting/ANA-006-COGOPS/200_recursive_improvement_and_forecasts/paper.md) |
 | 5 and 6 | [When a technical option becomes an obligation](../../../../experiments/006_cogops_research_sorting/ANA-006-COGOPS/210_technological_choice_and_authority/paper.md) |
 | 7, 8, 8A and 9 | [What must travel with a claim about intelligence?](010_circulation_and_shared_warrant/paper.md) |
+| 1–6 (assembled) | [What a claim about intelligence has to carry](005_what_a_claim_about_intelligence_has_to_carry/what_a_claim_about_intelligence_has_to_carry_monograph.md) — the assembled package in `005_what_a_claim_about_intelligence_has_to_carry/` supersedes the dangling `experiments/006_cogops_research_sorting` links in this section for §§1–6; the §§7–9 text remains absent from the repository |
 
 ## Combined drafts
 
