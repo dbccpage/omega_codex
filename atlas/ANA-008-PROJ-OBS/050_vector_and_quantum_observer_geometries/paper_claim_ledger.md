@@ -2,7 +2,7 @@ Claim Ledger — GS-003: Vector and Quantum Observer Geometries
 =============================================================
 
 **Paper Key:** `projection_obstruction/vector_and_quantum_observer_geometries`  
-**Paper Identity:** `GS-003` (`vector_and_quantum_observer_geometries.md`, canonical version: `v0.4`)  
+**Paper Identity:** `GS-003` (`paper.md`, canonical version: `v0.4`)  
 **Authority:** None.
 
 This ledger catalogs every claim in `GS-003` with its type, governing hypotheses, proof location, mechanization status, and open obligations.

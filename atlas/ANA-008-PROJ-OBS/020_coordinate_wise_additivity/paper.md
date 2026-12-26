@@ -6,7 +6,7 @@
 **Repository State:** unpublished post-v6.1.1 draft (2026-10-02); no later version or DOI assigned
 
 **Paper Identity:** `GS-000`  
-**Legacy File Identity:** `coordinate_wise_additivity.md`  
+**Legacy File Identity:** `paper.md`  
 
 **Status:** Step 1 of the Gauge Selection Programme (purely finite coordinate-separable base theorem).
 

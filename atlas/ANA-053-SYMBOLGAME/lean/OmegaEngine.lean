@@ -48,7 +48,7 @@ Source spans:
   and _ow/woland_uns_uts_archive_notes.md:30–99 distinguish receipt, trace and
   display projections. _ow/fugu_017_pfp_proposal_channels_and_internal_interventions.lean:1–19
   supplies the separation of proposal channels and host checking.
-* ANA-051-PFP-SYMGAME/yaml/stages/controller.yaml supplies stage ownership and
+* ANA-053-SYMBOLGAME/yaml/stages/controller.yaml supplies stage ownership and
   dependencies. Stage 1's repair exception, stage 9 precedence, stage 11's
   diagnostic bit and stage 10's routing come from their stage contracts and
   terminal_routing.json. Structural plans are separate from a performed run.

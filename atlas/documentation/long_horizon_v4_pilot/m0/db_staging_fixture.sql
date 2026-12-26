@@ -13,7 +13,7 @@ CREATE TABLE m0_fixture.asserted_unit(unit_id text PRIMARY KEY, paper_rev_id tex
 CREATE TABLE m0_fixture.accepted_exact_link(unit_id text, claim_id text, claim_rev_id text);
 CREATE TABLE m0_fixture.release_claim(release_id text, claim_id text, claim_rev_id text);
 INSERT INTO m0_fixture.path_migration VALUES
- ('atlas/papers/ANA-666-ONE-AND-ALEPH/paper.md','atlas/ANA-000-ONE-ALEPH/paper.md',
+ ('atlas/papers/ANA-666-ONE-AND-ALEPH/paper.md','atlas/ANA-000-ALEPH/paper.md',
   'a70bfa184726634e294ed3a2ff7bd50969f30eea','35f96c06c7cbf825f10268437195fbb3448cf0f4',
   NULL,'f37c1e8b6b11','REWRITTEN','ANA-666 historical identity','manuscript',
   'historical citation keeps old path+commit; active refs re-anchor; byte identity NOT claimed');

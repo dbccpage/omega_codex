@@ -28,7 +28,7 @@ def pack(archive, target):
         packed += len(line)
         packed_z += len(grammar.compress(line))
 
-    emit(b'["one.dag",1]\n')
+    emit(b'["alephir.dag",1]\n')
     for nid, code in db.execute("SELECT id,code FROM node ORDER BY id"):
         emit(b"[" + str(nid).encode() + b"," + code + b"]\n")
     count = 0
@@ -48,7 +48,7 @@ def pack(archive, target):
 
 def unpack(source, target):
     """Decode a trusted pack with disk-backed rules. Reject truncation and drift."""
-    if json.loads(source.readline()) != ["one.dag", 1]:
+    if json.loads(source.readline()) != ["alephir.dag", 1]:
         raise ValueError("unknown format")
     with closing(sqlite3.connect("")) as db:
         db.execute("CREATE TABLE rules(id INTEGER PRIMARY KEY, code BLOB)")

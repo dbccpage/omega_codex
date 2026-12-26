@@ -35,11 +35,11 @@ abbrev PointedBill := Bill PtdRel
 
 /-- Shared C2 definition at 589516215f268ba600eee672fb5055997e0f5063.
 Inhabitance and single-orbit coverage are already part of C2's bill. -/
-abbrev U0 := Unnamed.U0
-abbrev UnpointedBill := Bill U0
-def U0.rel (U : U0) := hRel U.ends.swap (fun h => h)
-def inhabitedU0 : UnpointedBill := fun U => Nonempty U.H
-abbrev boolU0 := Unnamed.boolModel
+abbrev Unpointed := Unnamed.Unpointed
+abbrev UnpointedBill := Bill Unpointed
+def Unpointed.rel (U : Unpointed) := hRel U.ends.swap (fun h => h)
+def inhabitedUnpointed : UnpointedBill := fun U => Nonempty U.H
+abbrev boolUnpointed := Unnamed.boolModel
 
 /-- Local data and laws. The Boolean readout is explicit, not extracted from an Or.
 All quantifiers after P range over its carrier or the supplied Bool. -/
@@ -302,8 +302,8 @@ theorem oneOcc_reflective_bool : Reflective localBill d2 :=
 /-- C2's one-orbit field supplies inhabitance; its map and laws supply the relation.
 This does not derive inhabitance from involutivity and freeness alone. -/
 theorem u0_scope :
-    (∀ U : U0, inhabitedU0 U) ∧ inhabitedU0 boolU0 ∧
-    ∀ U : U0, (∀ x, ¬ U.rel x x) ∧ (∀ x y, U.rel x y → U.rel y x) := by
+    (∀ U : Unpointed, inhabitedUnpointed U) ∧ inhabitedUnpointed boolUnpointed ∧
+    ∀ U : Unpointed, (∀ x, ¬ U.rel x x) ∧ (∀ x y, U.rel x y → U.rel y x) := by
   refine ⟨?_, ⟨false⟩, fun U => ?_⟩
   · intro U
     obtain ⟨a, _⟩ := U.ends.oneOrbit

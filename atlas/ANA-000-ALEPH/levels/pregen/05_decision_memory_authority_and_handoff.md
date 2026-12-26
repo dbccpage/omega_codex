@@ -3,7 +3,7 @@
 <!-- markdownlint-configure-file { "MD013": false, "MD033": { "allowed_elements": ["details", "summary"] } } -->
 
 **AuthorityEffect:** None.  
-**Sources Integrated:** Teaching exercises `10_does_tom_still_stand.md`, `11_which_keep_is_zero.md`, and `12_may_i_write.md`; [`../../../../../fm/lean/Aleph/0.3.5.0.2.DecisionMemory.lean`](../../../../../fm/lean/Aleph/0.3.5.0.2.DecisionMemory.lean); [`../../ANA-003-GEN/docs/u0_decision_memory/README.md`](../../ANA-003-GEN/docs/u0_decision_memory/README.md); [`../paper.md`](../paper.md) and [`../paper_claim_ledger.md`](../paper_claim_ledger.md).
+**Sources Integrated:** Teaching exercises `10_does_tom_still_stand.md`, `11_which_keep_is_zero.md`, and `12_may_i_write.md`; [`../../../../../fm/lean/Aleph/0.3.5.0.2.DecisionMemory.lean`](../../../../../fm/lean/Aleph/0.3.5.0.2.DecisionMemory.lean); [`../../ANA-003-GEN/docs/decision_memory/README.md`](../../ANA-003-GEN/docs/decision_memory/README.md); [`../paper.md`](../paper.md) and [`../paper_claim_ledger.md`](../paper_claim_ledger.md).
 
 Exercises 10–12 apply the same observational-collapse test from earlier chapters to **decision memory** and **write authority**: when can a compact summary replace a full filing log, when does a boolean status fail to carry citation identity or budget, and how does Pre-Genesis hand off to the downstream Cosmos papers?
 
@@ -40,7 +40,7 @@ Hand the two earlier “no” slips to another reader, followed by the one instr
 
 The two sheets give a witness you can hand to someone else. They agree on the short report, take the same next instruction, and require different answers. The example uses endorsements about a named use of one take. It says nothing about whether the performance felt the same to the two people.
 
-- **Lean 4 & study references:** [`DecisionMemory.lean`](../../../../../fm/lean/Aleph/0.3.5.0.2.DecisionMemory.lean) (`joint_loses_next_decision`) · [`ANA-003-GEN/docs/u0_decision_memory/README.md`](../../ANA-003-GEN/docs/u0_decision_memory/README.md)
+- **Lean 4 & study references:** [`DecisionMemory.lean`](../../../../../fm/lean/Aleph/0.3.5.0.2.DecisionMemory.lean) (`joint_loses_next_decision`) · [`ANA-003-GEN/docs/decision_memory/README.md`](../../ANA-003-GEN/docs/decision_memory/README.md)
 
 ---
 
@@ -80,7 +80,7 @@ Her new keep gets 3, so the next number becomes 4. Citing 0 is stale. Leave ever
 
 A keep on a different take gets its own row and uses the same next-number box. The Lean proof checks that for one filing the card accepts exactly what the full sheet accepts and ends up with the same retained entries (`accepts_iff_allowed`, `retain_advance`). Apply that step again for each filing (`equal_memory_preserves_future`). This is why equal cards agree on joint endorsement for any chosen take and use after **every finite list** of these moves (`stance_bits_lose_citation` shows that stance bits plus `nextId` alone still collide without the per-question keep numbers). The card can grow as new questions arrive. Recovering an old date or someone’s original words would be a different task.
 
-- **Lean 4 & study references:** [`DecisionMemory.lean`](../../../../../fm/lean/Aleph/0.3.5.0.2.DecisionMemory.lean) (`Memory`, `retain`, `accepts_iff_allowed`, `retain_advance`, `equal_memory_preserves_future`, `stance_bits_lose_citation`) · [`ANA-003-GEN/docs/u0_decision_memory/README.md`](../../ANA-003-GEN/docs/u0_decision_memory/README.md)
+- **Lean 4 & study references:** [`DecisionMemory.lean`](../../../../../fm/lean/Aleph/0.3.5.0.2.DecisionMemory.lean) (`Memory`, `retain`, `accepts_iff_allowed`, `retain_advance`, `equal_memory_preserves_future`, `stance_bits_lose_citation`) · [`ANA-003-GEN/docs/decision_memory/README.md`](../../ANA-003-GEN/docs/decision_memory/README.md)
 
 ---
 
@@ -122,7 +122,7 @@ In the recorded run the executor wrote once. A read of the target found the expe
 
 The original run records fifteen histories. The reference review replayed them and added B, the mismatched citation. Its five rounds used 35 fixture submissions. All the participants’ responses in those rounds were supplied as fixtures. Which record would you hand a partner who wanted to check B for themselves?
 
-- **Receipts & replay artifacts:** [`receipt.json` (original outcomes)](../../ANA-003-GEN/docs/u0_decision_memory/receipt.json) · [`reference_review.json` (mismatched-citation receipt)](../../ANA-003-GEN/docs/u0_decision_memory/reference_review.json) · [`u0_decision_memory/README.md` (replay instructions)](../../ANA-003-GEN/docs/u0_decision_memory/README.md)
+- **Receipts & replay artifacts:** [`receipt.json` (original outcomes)](../../ANA-003-GEN/docs/decision_memory/receipt.json) · [`reference_review.json` (mismatched-citation receipt)](../../ANA-003-GEN/docs/decision_memory/reference_review.json) · [`decision_memory/README.md` (replay instructions)](../../ANA-003-GEN/docs/decision_memory/README.md)
 
 ---
 
@@ -136,17 +136,17 @@ The original run records fifteen histories. The reference review replayed them a
 4. **Downstream Cosmos sequence:**
    - **[`ANA-001-SN`](../../ANA-001-SN/paper.md):** Introduces `S(n)`, the initial-entry transition from an empty expression carrier to an inhabited stage (`empty_expr_no_lawful_lift_to_unit`), and `sn.ebnf`.
    - **[`ANA-002-MSSN`](../../ANA-002-MSSN/paper.md):** Minimal Symbol Systems (`MSS-N`), normal forms, and finite-state rewriting.
-   - **[`ANA-003-GEN`](../../ANA-003-GEN/paper.md):** Genesis (`supply(<>)`, `Sigma36`, `<a->b>`), `U0` decision memory (`u0_decision_memory/`), and `U1` contact/bypass models.
+   - **[`ANA-003-GEN`](../../ANA-003-GEN/paper.md):** Genesis (`supply(<>)`, `Sigma36`, `<a->b>`), `Unpointed` decision memory (`decision_memory/`), and `Genesis` contact/bypass models.
    - **[`ANA-004-WDP`](../../ANA-004-WDP/README.md):** The Witnessed Difference Programme (`WDP`), carrying the discriminating pair `(x, y)` and explicit `Terms` discipline across the 9-layer CODA stack.
 
 ---
 
 ## Claim-Hygiene Summary
 
-1. **What this chapter supports:** Exercises `10`–`12` demonstrating that joint-endorsement booleans, unordered stance bits, mismatched schema citations, independent per-request budgets, and missing write acknowledgments lose distinctions required by downstream filing or execution steps—matching `DecisionMemory.lean` (`joint_loses_next_decision`, `stance_bits_lose_citation`, `equal_memory_preserves_future`, `independent_budget_checks_insufficient`) and the 15-history / 35-fixture `u0_decision_memory` study—together with the scoped handoff to `ANA-001-SN`, `ANA-002-MSSN`, `ANA-003-GEN`, and `ANA-004-WDP`.
-2. **What it does not support:** Closure of `OWE-05`, intake completion of queued `ANA-000` bands (`ANA000-DK`, `ANA000-G3`, `ANA000-U1`), or claims beyond the single-writer disposable-target setting of Exercise 12.
+1. **What this chapter supports:** Exercises `10`–`12` demonstrating that joint-endorsement booleans, unordered stance bits, mismatched schema citations, independent per-request budgets, and missing write acknowledgments lose distinctions required by downstream filing or execution steps—matching `DecisionMemory.lean` (`joint_loses_next_decision`, `stance_bits_lose_citation`, `equal_memory_preserves_future`, `independent_budget_checks_insufficient`) and the 15-history / 35-fixture `decision_memory` study—together with the scoped handoff to `ANA-001-SN`, `ANA-002-MSSN`, `ANA-003-GEN`, and `ANA-004-WDP`.
+2. **What it does not support:** Closure of `OWE-05`, intake completion of queued `ANA-000` bands (`ANA000-DK`, `ANA000-G3`, `ANA000-Genesis`), or claims beyond the single-writer disposable-target setting of Exercise 12.
 3. **Narrowest defensible claim:** Under `AuthorityEffect: None`, retaining `(nextId, current : Question → Option Nat)` preserves joint-endorsement answers across finite move lists (`equal_memory_preserves_future`), while execution authority additionally requires exact case-specific finding citations, joint budget feasibility, and target-state reconciliation on missing acknowledgments.
-4. **Next test needed:** Replay `ANA-003-GEN/docs/u0_decision_memory/replay.py` against `receipt.json` and `reference_review.json`, and complete automated verification across all files under `ANA-000-PREGEN/levels/`.
+4. **Next test needed:** Replay `ANA-003-GEN/docs/decision_memory/replay.py` against `receipt.json` and `reference_review.json`, and complete automated verification across all files under `ANA-000-PREGEN/levels/`.
 
 ---
 

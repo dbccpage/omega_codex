@@ -833,14 +833,14 @@ class TestHistoryAndExperiments(unittest.TestCase):
             self.assertFalse(os.path.isfile(path))
 
     def test_fixture_report_matches_the_disk(self):
-        root = Path(__file__).resolve().parents[2]
+        root = Path(__file__).resolve().parents[3]
         report = fixture_report(root)
         required = [
             "fm/lean/Aleph/0.0.0.0.3.Obstruction.lean",
             "fm/lean/Math/InformationTheory/ReportFiberDescent.lean",
             "fm/lean/Math/AlgebraicTopology/FiniteCochain.lean",
             "fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean",
-            "omega_engine_one_aleph_ir/bridge/finite_lift_obstruction.py",
+            "omega_engine/alephir/bridge/finite_lift_obstruction.py",
             "fm/lean/Aleph/0.4.4.0.143.WeightProfile.lean",
             "atlas/papers/000_anomalon_cosmos/ANA-666-ONE/paper.md",
             "atlas/papers/000_anomalon_cosmos/ANA-668-ALEPH/paper.md",
@@ -1145,7 +1145,7 @@ class TestBall(unittest.TestCase):
 
     def test_run_verify_restart_and_tamper(self):
         from aleph_ir.ball import demo_workload, run_ball, verify_ball
-        root = Path(__file__).resolve().parents[2]
+        root = Path(__file__).resolve().parents[3]
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp)
             first = run_ball(out, repo_root=root, workload=demo_workload())

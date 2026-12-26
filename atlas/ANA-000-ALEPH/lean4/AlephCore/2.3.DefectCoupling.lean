@@ -1,10 +1,10 @@
-import One.«2.0.LocalCuts»
-import One.«2.1.ContextualBounds»
-import One.«2.2.Transport»
+import AlephCore.«2.0.LocalCuts»
+import AlephCore.«2.1.ContextualBounds»
+import AlephCore.«2.2.Transport»
 
 /-! Rounds 8–10. Finite tests on supplied presentations.
 AuthorityEffect: None. No step converts a successful test into authority. -/
-namespace One.DefectCoupling
+namespace AlephCore.DefectCoupling
 set_option autoImplicit false
 
 -- Three independent inputs to a chosen coupling. This coupling is extra data.
@@ -83,25 +83,25 @@ theorem audit (k : Loss) : obstruction k := by
   | phase => exact fun u => (Transport.projections u).1
   | hiddenSuffix => exact Transport.early_loss
 
-end One.DefectCoupling
+end AlephCore.DefectCoupling
 
-#print axioms One.LocalCuts.hold_iff
-#print axioms One.LocalCuts.bind_quiet
-#print axioms One.LocalCuts.growth
-#print axioms One.LocalCuts.pending_forever
-#print axioms One.LocalCuts.future_split
-#print axioms One.LocalCuts.reunion
-#print axioms One.ContextualBounds.noPositiveJoint
-#print axioms One.ContextualBounds.tsirelson
-#print axioms One.ContextualBounds.Process.positive
-#print axioms One.ContextualBounds.Process.normalize
-#print axioms One.ContextualBounds.Process.forbidden
-#print axioms One.ContextualBounds.Process.orderBound
-#print axioms One.ContextualBounds.Process.game
-#print axioms One.Transport.odd
-#print axioms One.Transport.relational
-#print axioms One.Transport.lifted
-#print axioms One.Transport.fiber
-#print axioms One.Transport.reversible
-#print axioms One.DefectCoupling.controls
-#print axioms One.DefectCoupling.audit
+#print axioms AlephCore.LocalCuts.hold_iff
+#print axioms AlephCore.LocalCuts.bind_quiet
+#print axioms AlephCore.LocalCuts.growth
+#print axioms AlephCore.LocalCuts.pending_forever
+#print axioms AlephCore.LocalCuts.future_split
+#print axioms AlephCore.LocalCuts.reunion
+#print axioms AlephCore.ContextualBounds.noPositiveJoint
+#print axioms AlephCore.ContextualBounds.tsirelson
+#print axioms AlephCore.ContextualBounds.Process.positive
+#print axioms AlephCore.ContextualBounds.Process.normalize
+#print axioms AlephCore.ContextualBounds.Process.forbidden
+#print axioms AlephCore.ContextualBounds.Process.orderBound
+#print axioms AlephCore.ContextualBounds.Process.game
+#print axioms AlephCore.Transport.odd
+#print axioms AlephCore.Transport.relational
+#print axioms AlephCore.Transport.lifted
+#print axioms AlephCore.Transport.fiber
+#print axioms AlephCore.Transport.reversible
+#print axioms AlephCore.DefectCoupling.controls
+#print axioms AlephCore.DefectCoupling.audit

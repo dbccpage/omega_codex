@@ -2,17 +2,17 @@
   "files": [
     {
       "bytes": 240,
-      "path": "atlas/ANA-000-ONE-ALEPH/differential_audit.md",
+      "path": "atlas/ANA-000-ALEPH/differential_audit.md",
       "sha256": "85b025e53f558bacd71ea1eb5478f741b3c9694d83d402738f66fed8ecca8ae5"
     },
     {
       "bytes": 1953,
-      "path": "atlas/ANA-000-ONE-ALEPH/paper.md",
+      "path": "atlas/ANA-000-ALEPH/paper.md",
       "sha256": "0730ce7e0caae3220ca9cba5af2d05bedb59c5d323247699b02ecd837e606d31"
     },
     {
       "bytes": 1614,
-      "path": "atlas/ANA-000-ONE-ALEPH/paper_claim_ledger.md",
+      "path": "atlas/ANA-000-ALEPH/paper_claim_ledger.md",
       "sha256": "84d7c05c6e0935d415fcab6312ef11a4f8c468b690c8084a2dfe01483e6740f0"
     },
     {

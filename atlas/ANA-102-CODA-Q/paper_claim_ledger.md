@@ -1,7 +1,7 @@
 # Claim Ledger — Metric completion and midpoint enclosure (CODA-Q)
 
 **Paper Key:** `coda_atlas/F005_coda/q`
-**Paper Identity:** `CODA-Q` (`coda_q.md`, canonical version: `3.1.1`, preprint dated 2026-09-28)
+**Paper Identity:** `CODA-Q` (`paper.md`, canonical version: `3.1.1`, preprint dated 2026-09-28)
 
 This ledger catalogs the active mathematical claims and definitions of `CODA-Q`. Each claim is typed, with explicit governing hypotheses, paper section references, packaged Lean 4 formalization declarations, and Python verification tests.
 

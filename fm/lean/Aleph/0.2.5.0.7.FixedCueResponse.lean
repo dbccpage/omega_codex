@@ -26,13 +26,13 @@ and independent force delivery. The people, ports and comparison slots are suppl
 
 set_option autoImplicit false
 
-namespace OmegaCodex.U1.FixedCueResponse
+namespace OmegaCodex.Genesis.FixedCueResponse
 
 open OmegaCodex.Cosmos.EncounterPerformance
 open OmegaCodex.Cosmos.TwoSidedCorrection (Driver reply atPair)
 open OmegaCodex.Cosmos.CorrectionOrigins (Mechanics manual)
-open OmegaCodex.U1.LocalContactWarrant (Port Contacts ownContact)
-open OmegaCodex.U1.ContactHandoff (fromPeer)
+open OmegaCodex.Genesis.LocalContactWarrant (Port Contacts ownContact)
+open OmegaCodex.Genesis.ContactHandoff (fromPeer)
 
 universe u
 
@@ -236,4 +236,4 @@ theorem source_limits {V : Type u} (receiver tester : Port) (cue slot : Bool)
     obtain ⟨_, _, _, same, _, fails⟩ := servo_control receiver tester cue slot
     exact fails ((warrantsAt_iff _ _ _).mp warrant _ (congrArg read same))
 
-end OmegaCodex.U1.FixedCueResponse
+end OmegaCodex.Genesis.FixedCueResponse

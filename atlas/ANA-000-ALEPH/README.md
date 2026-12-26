@@ -1,4 +1,4 @@
-# ANA-000-ONE-ALEPH — Consolidated Foundational Mathematics (One, Aleph, Aleph IR, WDP Nucleus)
+# ANA-000-ALEPH — Consolidated Foundational Mathematics (AlephCore, Aleph, Aleph IR, WDP Nucleus)
 
 **AuthorityEffect:** None.
 **Toolchain:** `leanprover/lean4:v4.35.0` (verified live on branch `consolidate/foundational-mathematics`).
@@ -6,24 +6,24 @@
 ## Canonical Consolidation Map
 
 - **Authoritative manuscript:** [paper.md](paper.md)
-- **Verified dependency DAG:** [FOUNDATIONAL_DAG.md](FOUNDATIONAL_DAG.md)
+- **Verified dependency DAG:** [foundational_dag.md](foundational_dag.md)
 - **Deduplicated claim ledger:** [paper_claim_ledger.md](paper_claim_ledger.md)
-- **Source-to-destination migration ledger:** [MIGRATION_LEDGER.md](MIGRATION_LEDGER.md)
-- **Consolidated operations & antibodies:** [OPERADS_AND_ANTIBODIES.md](OPERADS_AND_ANTIBODIES.md)
+- **Source-to-destination migration ledger:** [migration_ledger.md](migration_ledger.md)
+- **Consolidated operations & antibodies:** [operads_and_antibodies.md](operads_and_antibodies.md)
 - **Change log:** [paper_change_log.md](paper_change_log.md)
-- **Consolidated Lean modules (`lean4/One/`):**
-  - `000_FoundationalEquivalences.lean` — Pass-2 deduplication proofs (`One`/`Aleph`/`AuthIncompleteness`/`ZeroEquivalence`/`KernelCongruence`/`ReportDecoder`) and separation controls
+- **Consolidated Lean modules (`lean4/AlephCore/`):**
+  - `000_FoundationalEquivalences.lean` — Pass-2 deduplication proofs (`AlephCore`/`Aleph`/`AuthIncompleteness`/`ZeroEquivalence`/`KernelCongruence`/`ReportDecoder`) and separation controls
   - `010_TwoRulesObstructionAlgebra.lean` — `RR-10` lexicographic `Acc` termination + 6 independence countermodels, `AB33`, `AB34`, `AB36` 6-way minimality hierarchy
   - `020_LiftForgetAndOperadBoundaries.lean` — `UAWD003`, `SpkUawdSnippet`, `RR-5`, `RR-6`, `RR-8`, `A29`, `A30`, scoped `no_local_pr_box`
   - `030_HostCommitmentsAndBoundary.lean` — executable `findObstructionList`, Below/Above/Outside-Lean witnesses, and Anhypostatic Frontier controls
 - **Shared canonical Lean library (`fm/lean/`):** `fm/lean/Aleph/`, `fm/lean/AlephIR/` (duplicates `FiniteLiftObstruction.lean` and `MarkedPartition.lean` retired), and `fm/lean/Math/WitnessedDifference/` (7 zero-Mathlib WDP modules migrated, fixing `FiniteProcessComposition`).
-- **Build receipt (`v4.35.0`):** `lake build One` from `lean4/` exits `0` (106 jobs; zero `sorryAx`, zero `admit`, zero new custom axioms; zero `Classical.choice` across all 69 new theorems in `000`–`030`). `python lean4/check_shims.py` exits `0` (`PASS: 3 registered shims`).
+- **Build receipt (`v4.35.0`):** `lake build AlephCore` from `lean4/` exits `0` (106 jobs; zero `sorryAx`, zero `admit`, zero new custom axioms; zero `Classical.choice` across all 69 new theorems in `000`–`030`). `python lean4/check_shims.py` exits `0` (`PASS: 3 registered shims`).
 
 ---
 
 ## Historical Overview & Pre-Consolidation Notes
 
-The unified manuscript is [paper.md](paper.md), with historical One (v0.0.0.9), Aleph, and Aleph IR components; its [claim ledger](paper_claim_ledger.md) and [change log](paper_change_log.md) retain their distinct source streams. On the terms stated there, nothing further follows from the saying "There is simply One." The Lean package's [One.lean](lean4/One.lean) entry point imports the One, Aleph, AlephIR, DifferentialAudit, and consolidated `000`–`030` layers from [lean4/One](lean4/One). A small Python mirror in [code](code) implements finite examples and executable checks; it does not translate or replace the universal Lean proofs. (`code/muse_ir_005_oracle.py`, a tombstoned sealed answer key, was removed on 2026-12-25.)
+The unified manuscript is [paper.md](paper.md), with historical Core Boundary (v0.0.0.9), Aleph, and Aleph IR components; its [claim ledger](paper_claim_ledger.md) and [change log](paper_change_log.md) retain their distinct source streams. On the terms stated there, nothing further follows from the saying "There is simply AlephCore." The Lean package's [AlephCore.lean](lean4/AlephCore.lean) entry point imports the AlephCore, Aleph, AlephIR, DifferentialAudit, and consolidated `000`–`030` layers from [lean4/One](lean4/One). A small Python mirror in [code](code) implements finite examples and executable checks; it does not translate or replace the universal Lean proofs. (`code/muse_ir_005_oracle.py`, a tombstoned sealed answer key, was removed on 2026-12-25.)
 
 ## Carried external statements
 
@@ -31,23 +31,23 @@ The Lift. Forget. notes were copied into `paper.md`, section Carried external st
 
 A later query, `docs/fugu_one_residue_prompt.md` (historical; not in the current tree), asked what remains of those seven shapes after every refused clause is deleted. The reply, `docs/fugu_one_residue_reply.md` (historical; not in the current tree), is `EMPTY` for each shape and for the common remainder. Status `MODEL_REPLY`. It is not a host check.
 
-`paper.md` section ONE-EXT-LATER, placed immediately after ONE-EXT-RING, states that on a supplied finite code every binary demand factors through the realized codes exactly when the code is injective. The elaboration now lives in [lean4/One/1.0.Core.lean](lean4/One/1.0.Core.lean) as `One.Kernel.every_binary_demand_factors_iff_injective` (absorbed from the former standalone `lean4/LaterDemand.lean`). It is not a consequence of the saying, and it is not one of the twelve host readings.
+`paper.md` section CORE-EXT-LATER, placed immediately after CORE-EXT-RING, states that on a supplied finite code every binary demand factors through the realized codes exactly when the code is injective. The elaboration now lives in [lean4/AlephCore/1.0.Core.lean](lean4/AlephCore/1.0.Core.lean) as `AlephCore.Kernel.every_binary_demand_factors_iff_injective` (absorbed from the former standalone `lean4/LaterDemand.lean`). It is not a consequence of the saying, and it is not one of the twelve host readings.
 
-`paper.md` section ONE-EXT-RING keeps the prompt's obstruction list, the review's dispute among three formulations, and the open problems. The full original research transcript (historical `docs/one_ring_to_rule_them_all.md`, blob `2771226359b478b04dde948fd21dc12a8d2578f6`; not in the current tree) (prompt, five model responses, and review) was preserved verbatim, relocated from the former `_ow/` path; it is not in the current tree and its evidence status is downgraded accordingly. Its mathematical claims and Lean sketches remain `UNCOMPILED_EXTERNAL`; the transcript is not a premise or a host receipt. The label Lift. Forget. Refuse. is not the saying.
+`paper.md` section CORE-EXT-RING keeps the prompt's obstruction list, the review's dispute among three formulations, and the open problems. The full original research transcript (historical `docs/one_ring_to_rule_them_all.md`, blob `2771226359b478b04dde948fd21dc12a8d2578f6`; not in the current tree) (prompt, five model responses, and review) was preserved verbatim, relocated from the former `_ow/` path; it is not in the current tree and its evidence status is downgraded accordingly. Its mathematical claims and Lean sketches remain `UNCOMPILED_EXTERNAL`; the transcript is not a premise or a host receipt. The label Lift. Forget. Refuse. is not the saying.
 
 ## Checks
 
 Lean, from `lean4/`, toolchain `leanprover/lean4:v4.33.0`:
 
 ```text
-lake build One
-lake env lean -DwarningAsError=true One.lean
+lake build AlephCore
+lake env lean -DwarningAsError=true AlephCore.lean
 ```
 
 Final-repair receipt (2026-12-17, local mirror of this package with the
-staged modules overlaid; not a repo CI run, not pushed): `lake build One`
-exit 0 at pinned Lean 4.33.0 (12 linter warnings, 11 in `One/Future.lean`,
-no errors). The 139 `#print axioms` principals in `One.lean` depend only
+staged modules overlaid; not a repo CI run, not pushed): `lake build AlephCore`
+exit 0 at pinned Lean 4.33.0 (12 linter warnings, 11 in `AlephCore/Future.lean`,
+no errors). The 139 `#print axioms` principals in `AlephCore.lean` depend only
 on subsets of `propext`, `Classical.choice`, and `Quot.sound`; no
 `sorryAx`. Supersedes the earlier 132-principal receipt. The earlier
 exit-0 claim remains a historical receipt for the earlier tree. Repo CI
@@ -65,7 +65,7 @@ Verified 2026-12-17 by running the 8 test functions directly (pytest was not ins
 
 ## Python mirror scope
 
-- **Source:** the finite definitions and witnesses in `lean4/One/Core.lean` and `lean4/One/Aleph.lean`, especially `One.Fence`, `Aleph.Models`, and `Aleph.Finite`.
+- **Source:** the finite definitions and witnesses in `lean4/AlephCore/Core.lean` and `lean4/AlephCore/Aleph.lean`, especially `AlephCore.Fence`, `Aleph.Models`, and `Aleph.Finite`.
 - **Assumption:** the Python implementation is an executable finite-model mirror; Lean remains the source of universal proof claims.
 - **Intended result:** independently calculate selected finite examples and check them against the replay vectors declared in Lean.
 - **Checks:** focused Python tests and the Lean build/elaboration commands above.
@@ -74,35 +74,35 @@ Verified 2026-12-17 by running the 8 test functions directly (pytest was not ins
 ## Claim hygiene
 
 1. **What it supports.** A host boundary: in a declared class of twelve encodings, each encoding uses a refused item; a fieldless carrier does not select the numeral 1, a report, an irreflexive pair, or a continuation to `Unit`; a type with no constructor has no consequence to offer.
-2. **What it does not support.** A reading of One as a number, a singleton, a totality, a substance, a state, an object, or a unity of parts. A derivation of `Aleph.Mark` from the saying. The carried Lift. Forget. statements as consequences of the saying, or as host checks.
+2. **What it does not support.** A reading of AlephCore as a number, a singleton, a totality, a substance, a state, an object, or a unity of parts. A derivation of `Aleph.Mark` from the saying. The carried Lift. Forget. statements as consequences of the saying, or as host checks.
 3. **Narrowest defensible claim.** On these terms the saying is not an encoding, and the checked host statements do not produce one.
 4. **Not done.** The Python mirror is not a proof translation, and its selected replay checks do not establish equivalence for all inputs.
 
 ## Recovery and repair
 
-[Part IV](paper.md#part-iv-recovery-construction-and-stable-use) gives the source map and counterexamples. [lean4/One/1.4.Consolidation.lean](lean4/One/1.4.Consolidation.lean) extends the existing proofs. Run `lake build One` followed by `lake env lean --run One.lean` in `lean4` for the combined audit and finite replay.
+[Part IV](paper.md#part-iv-recovery-construction-and-stable-use) gives the source map and counterexamples. [lean4/AlephCore/1.4.Consolidation.lean](lean4/AlephCore/1.4.Consolidation.lean) extends the existing proofs. Run `lake build AlephCore` followed by `lake env lean --run AlephCore.lean` in `lean4` for the combined audit and finite replay.
 
 ## Symbol Game interface
 
-The partial-rewrite bridge in [lean4/One/1.2.AlephIR.lean](lean4/One/1.2.AlephIR.lean) specializes IR-3 to explicit absorbing refusal and derives its corresponding IR-1 obstruction. It aligns with [GrammarRewriting.lean](../ANA-051-PFP-SYMGAME/lean/GrammarRewriting.lean). SG-AIR-01/02 (`AlephIR.SymbolGame.*`) were replayed at the pinned Lean 4.33.0 in the integrated build above (axiom-free). SG-AIR-03 (`GrammarRewriting.lean`, ANA-051, outside this package) replayed CHECKED at Lean 4.33.0 on 2026-12-18 (182 cases, 0 mismatches; completeness/fuel bound open).
+The partial-rewrite bridge in [lean4/AlephCore/1.2.AlephIR.lean](lean4/AlephCore/1.2.AlephIR.lean) specializes IR-3 to explicit absorbing refusal and derives its corresponding IR-1 obstruction. It aligns with [GrammarRewriting.lean](../ANA-051-PFP-SYMGAME/lean/GrammarRewriting.lean). SG-AIR-01/02 (`AlephIR.SymbolGame.*`) were replayed at the pinned Lean 4.33.0 in the integrated build above (axiom-free). SG-AIR-03 (`GrammarRewriting.lean`, ANA-051, outside this package) replayed CHECKED at Lean 4.33.0 on 2026-12-18 (182 cases, 0 mismatches; completeness/fuel bound open).
 
 
 ## Closure census (2026-12-18, HEAD c51b680f)
 
 Source identity verified byte-for-byte against HEAD blobs; base `a66b2e00`.
-Fresh pinned Lean 4.33.0 `lake build One` exit 0. The original
+Fresh pinned Lean 4.33.0 `lake build AlephCore` exit 0. The original
 "135 new theorems" claim was off by one (comment-line grep artifact):
 audit stage 134 theorems; HEAD modules Future/RepairBoundaries/
 NormalFormCountermodels contain 344 theorems / 481 declarations, of which
 343 theorems / 480 declarations are introduced vs base (106 defs, 12
 structures, 12 inductives, 7 abbrevs; aliases are only the 7 abbrevs).
-133 FutureKernel declarations relocated into `One.Future`; the orphan
-`One/DifferentialAudit/FutureKernel.lean` still exists at HEAD unimported
+133 FutureKernel declarations relocated into `AlephCore.Future`; the orphan
+`AlephCore/DifferentialAudit/FutureKernel.lean` still exists at HEAD unimported
 and deletion is owed (connector cannot delete). 139 axiom principals in
-`One.lean` verified. Full axiom audit of all 343 introduced theorems:
+`AlephCore.lean` verified. Full axiom audit of all 343 introduced theorems:
 94 axiom-free, 114 depend on Classical.choice, sorryAx 0, no other axioms.
-Decoder uniqueness closed: `One.Future.total_unique_iff_surjective_or_subsingleton`.
-Adversarial controls in `One/DifferentialAudit/RegressionControls.lean`
+Decoder uniqueness closed: `AlephCore.Future.total_unique_iff_surjective_or_subsingleton`.
+Adversarial controls in `AlephCore/DifferentialAudit/RegressionControls.lean`
 (27 theorems, 21 guards) + `docs/test_regression_controls.py` (6/6).
 Receipt-vs-authority remains convention, not typed: claimed-effect receipts
 construct; no gate rejects them. RREF soundness/completeness/existence/

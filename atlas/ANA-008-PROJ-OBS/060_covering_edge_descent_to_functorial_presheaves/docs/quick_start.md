@@ -24,7 +24,7 @@ python -m pip install -e .
 python scripts/verify_package.py
 ```
 
-The [notebook](../jupyter_notebooks/00_enter_po001.ipynb) contains asserted exact examples. The [manuscript](../covering_edge_descent.md), [ledger](../covering_edge_descent_claim_ledger.md), and [review](review_2026_10_02.md) explain their evidential limits. Lean sources are separate from the fresh Python replay.
+The [notebook](../jupyter_notebooks/00_enter_po001.ipynb) contains asserted exact examples. The [manuscript](../paper.md), [ledger](../paper_claim_ledger.md), and [review](review_2026_10_02.md) explain their evidential limits. Lean sources are separate from the fresh Python replay.
 
 ## Check the inference before using it
 

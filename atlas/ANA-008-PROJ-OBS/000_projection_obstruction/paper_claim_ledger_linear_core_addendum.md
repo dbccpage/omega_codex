@@ -1,5 +1,5 @@
 <!-- Slice A ledger addendum for PO-000. Coordinator: merge rows into
-     projection_obstruction_claim_ledger.md / .yaml; do not overwrite.
+     paper_claim_ledger.md / .yaml; do not overwrite.
      IDs LPC-* are new (no collision in ledger/manuscript as fetched
      2026-12-17). Authority: None. -->
 

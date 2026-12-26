@@ -26,12 +26,12 @@ strand. The terms specify the physical meaning of that separation.
 
 set_option autoImplicit false
 
-namespace OmegaCodex.U1.BypassContact
+namespace OmegaCodex.Genesis.BypassContact
 
 open OmegaCodex.Cosmos.EncounterPerformance
 open OmegaCodex.Cosmos.CorrectionOrigins (Name Occasion)
-open OmegaCodex.U1.LocalContactWarrant (Port ownContact)
-open OmegaCodex.U1.FixedCueResponse (Grip atGrip tabs genuine replaceAt)
+open OmegaCodex.Genesis.LocalContactWarrant (Port ownContact)
+open OmegaCodex.Genesis.FixedCueResponse (Grip atGrip tabs genuine replaceAt)
 
 universe u v
 
@@ -253,4 +253,4 @@ theorem rival_defeats (q : Query) (h : Trial) (rival : LooksLive q h) :
   intro history warrant
   exact rival.2 ((warrantsAt_iff _ _ _).mp warrant true rival.1)
 
-end OmegaCodex.U1.BypassContact
+end OmegaCodex.Genesis.BypassContact

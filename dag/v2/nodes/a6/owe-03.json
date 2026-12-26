@@ -156,7 +156,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Extending directed difference D2 to symmetric apartness S2 (S2), equipping endomorphisms with composition (S3), adding a state retention bit (S4), and pricing arity or cochain defects via an additive norm (S5) are explicit structural admissions. The symmetry extension is specific to the oriented comparison. For R1’s U0, symmetry follows from the partner law (DER-800). The composition, retention and cost admissions concern later rungs.",
+  "statement": "Extending directed difference D2 to symmetric apartness S2 (S2), equipping endomorphisms with composition (S3), adding a state retention bit (S4), and pricing arity or cochain defects via an additive norm (S5) are explicit structural admissions. The symmetry extension is specific to the oriented comparison. For R1’s Unpointed, symmetry follows from the partner law (DER-800). The composition, retention and cost admissions concern later rungs.",
   "statement_sha256": "f5a782c68ec5f3155a459021c4b8c1d7347d320569368d548bc099ea33a1623e",
   "status_detail": "SUPPLIED_HOST_TERMS",
   "subjects": [

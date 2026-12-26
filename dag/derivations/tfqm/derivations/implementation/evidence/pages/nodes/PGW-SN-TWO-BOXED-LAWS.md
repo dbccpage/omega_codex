@@ -42,9 +42,9 @@ No recorded statement-match review.
 
 Items are grouped by file. "Counts" means the item counts toward the grade: the file is in this checkout, the citation is the node's own (or an exclusive record's), and the file is not a generated view. To list the axioms of a cited Lean declaration, build its module and run `#print axioms <name>` in a scratch file that imports it.
 
-### Rust: `../../../../../../../../atlas/ANA-000-ONE-ALEPH/code/rust/src/obstruction_detector.rs`
+### Rust: `../../../../../../../../atlas/ANA-000-ALEPH/code/rust/src/obstruction_detector.rs`
 
-- file: `../../../../../../../../atlas/ANA-000-ONE-ALEPH/code/rust/src/obstruction_detector.rs`
+- file: `../../../../../../../../atlas/ANA-000-ALEPH/code/rust/src/obstruction_detector.rs`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: node.rust
 - counts toward the grade: no

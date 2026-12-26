@@ -24,7 +24,7 @@ theorem refused_frame_none {frame : List UInt8} (h : frame ≠ markBytes) :
 
 def inscription : String := "<>"
 
-structure U0 where
+structure Unpointed where
   H : Type
   ends : Ends H
 
@@ -55,7 +55,7 @@ def endsOfLabel {X : Type} [DecidableEq X] (p : PairLabel X) : Ends X := by
     · rw [h, hb]
       exact p.distinct
 
-def boolModel : U0 :=
+def boolModel : Unpointed :=
   ⟨Bool, ⟨Bool.not, by decide, by decide, ⟨false, by decide⟩⟩⟩
 
 

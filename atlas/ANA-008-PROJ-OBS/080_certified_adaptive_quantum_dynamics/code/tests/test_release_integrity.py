@@ -147,7 +147,7 @@ def test_metadata_mismatches_are_rejected(tmp_path, monkeypatch, mutation):
 def test_broken_evidence_associations_are_rejected(tmp_path, monkeypatch, mutation):
     data = yaml.safe_load((ROOT / "claim_ledger.yaml").read_text())
     paths = {"claim_ledger.yaml", "certified_adaptive_quantum_dynamics.md",
-             "033_certified_adaptive_quantum_dynamics_claim_ledger.md"}
+             "paper_claim_ledger.md"}
     for claim in data["claims"]:
         if "code_evidence" in claim:
             evidence = claim["code_evidence"]

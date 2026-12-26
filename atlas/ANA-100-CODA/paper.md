@@ -82,12 +82,12 @@ unresolved search. This is useful even when the choice of those data remains
 contestable. The exposition does not infer its extra structure from a bare
 distinction.
 
-Claims have stable identifiers. The [claim ledger](coda_claim_ledger.md)
+Claims have stable identifiers. The [claim ledger](paper_claim_ledger.md)
 gives assumptions, supporting files, and the scope of mechanization. A
 prose proof is a proof of its written statement; a finite calculation checks
 its declared instance; a Lean declaration verifies its formal statement and
 listed dependencies. None of these descriptions substitutes for another.
-The [changelog](coda_change_log.md) records the substantive corrections.
+The [changelog](paper_change_log.md) records the substantive corrections.
 
 ### 1.1 Source basis
 
@@ -111,7 +111,7 @@ retrieval pointers in the same manifest. They are not claimed as local copies.
 Six formerly reported ignored build logs cannot be recovered from that Git
 commit and are excluded from the present custody claim.
 
-The active exposition is `coda.md`; its current code, formal sources, and
+The active exposition is `paper.md`; its current code, formal sources, and
 notebooks have separate release checksums. Historical file-and-line citations
 retain their original context and do not certify current builds.
 

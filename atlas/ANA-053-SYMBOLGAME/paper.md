@@ -1,11 +1,11 @@
 ---
-title: "ANA-051-PFP-SYMGAME"
+title: "ANA-053-SYMBOLGAME"
 author: "Jeremy H. Carroll"
 version: "v0.0.0.1"
 authority_effect: "None"
 ---
 
-# ANA-051-PFP-SYMGAME
+# ANA-053-SYMBOLGAME
 
 **AuthorityEffect:** None.
 **Status:** Draft scaffolding (`v0.0.0.1`).
@@ -19,7 +19,7 @@ authority_effect: "None"
 
 ## 2. Claim Hygiene
 
-1. **What it supports:** Initial package layout and claim/change tracking stubs for `ANA-051-PFP-SYMGAME`.
+1. **What it supports:** Initial package layout and claim/change tracking stubs for `ANA-053-SYMBOLGAME`.
 2. **What it does not support:** Any mathematical, architectural, or empirical claims (none authored yet).
-3. **Narrowest defensible claim:** Directory and stub documentation structure for `ANA-051-PFP-SYMGAME` are present on disk.
+3. **Narrowest defensible claim:** Directory and stub documentation structure for `ANA-053-SYMBOLGAME` are present on disk.
 4. **Next test needed:** Populate `paper.md`, `paper_claim_ledger.md`, `code/`, and `lean/`, then run targeted checks on the added artifacts.

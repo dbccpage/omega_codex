@@ -62,7 +62,7 @@ This table samples ten Lean modules. The folder holds many more.
 | Two moves | Two admitted laws and what follows | `TwoMoves` |
 | Genesis record | Keep the literal first inscription in a history | `GenesisConstruction` |
 
-The last five counting-related rows continue on [the next page](start_here__toys__07b_one_way_of_seeing.md).
+The last five counting-related rows continue on [the next page](start_here__toys__07b_way_of_seeing.md).
 
 ## Try this next
 Make a third box that rattles exactly like box one, and ask: is that a witnessed sameness? The programme says a failed test only shows the items are not interchangeable under that test. For a harder variant, let two friends each shake and write notes, and see when their notes can be merged. That is the gluing question in `ObserverDescent`.

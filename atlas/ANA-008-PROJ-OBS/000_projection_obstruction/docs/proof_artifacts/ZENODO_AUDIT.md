@@ -3,8 +3,8 @@
 **Scope:** Historical audit of a separate v6.3 proof packet.
 **Audit date:** 2026-09-01
 **Candidate commit:** `c6ce47da3a656728f8008165445f594767c2ae87`
-**Canonical manuscript:** `projection_obstruction.md`, v6.3
-**Canonical claim ledger:** `projection_obstruction_claim_ledger.md`
+**Canonical manuscript:** `paper.md`, v6.3
+**Canonical claim ledger:** `paper_claim_ledger.md`
 **Verdict:** `RepairRequired`
 **Proof sign-off:** `BLOCKED`
 **Release status:** not Zenodo-ready

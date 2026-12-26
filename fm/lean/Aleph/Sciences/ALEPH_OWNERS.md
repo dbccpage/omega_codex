@@ -73,8 +73,8 @@
 - `lakefile.toml`: package `Eschaton` v0.1.0; **56 `[[lean_lib]]`, 0 `lean_exe`,
   0 `[[require]]`** (no Mathlib/Batteries dependency at package level; the 2
   "Mathlib" mentions are in comments/roots context, not requires).
-  `defaultTargets = [CosmosCheckpoint, SpineReplays, U1Foundations,
-  GenesisFoundations, GenesisPrototype, U1ContactChecks, LegacyU1Imports]`.
+  `defaultTargets = [CosmosCheckpoint, SpineReplays, GenesisCoreFoundations,
+  GenesisFoundations, GenesisPrototype, ContactChecks, LegacyGenesisImports]`.
 - `Aleph` lib: `srcDir = "."`, `roots = ["Aleph"]` (the aggregate only).
   Other Aleph-adjacent libs include `AlephWolandOperads`
   (root `Aleph.Woland.Operads`), `AlephAbsorbedInit`

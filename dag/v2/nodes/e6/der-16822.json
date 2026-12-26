@@ -19,7 +19,7 @@
     {
       "content_sha256": "9c4f626b1d68ea65f526146fd33ae33ddbdcdd80c60c85d87375e6fa08428246",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/U0/SupplyAndDemand.lean",
+      "path": "fm/lean/AnomalonCosmos/Unpointed/SupplyAndDemand.lean",
       "role": "secondary_lean_source"
     },
     {

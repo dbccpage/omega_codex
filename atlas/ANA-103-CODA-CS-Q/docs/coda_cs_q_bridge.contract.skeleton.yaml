@@ -3,8 +3,8 @@
   "contract_id": "coda-cs-q-finite-observation",
   "status": "descriptive_schema",
   "authority_effect": "None",
-  "manuscript": "coda_cs_q_bridge.md",
-  "claim_ledger": "coda_cs_q_bridge_claim_ledger.md",
+  "manuscript": "paper.md",
+  "claim_ledger": "paper_claim_ledger.md",
   "finite_runtime": {
     "module": "code/coda_cs_q_bridge_core.py",
     "domain": "nonempty finite list D",

@@ -30,7 +30,7 @@
   ],
   "bucket": "DERIVED",
   "claim_role": "construction",
-  "code": "U0-HALF-EXCHANGE-EXTENSION",
+  "code": "Unpointed-HALF-EXCHANGE-EXTENSION",
   "defines_terms": [],
   "gate_status": "APPROVED",
   "holds_on": [
@@ -52,7 +52,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Every supplied U0 admits a four-place set-map half-exchange extension, attaining the cardinality lower bound in DER-807. Every retraction onto the included diagonal in the declared finite state model loses some imaginary coherence distinction. The retraction target and inclusion are fixed.",
+  "statement": "Every supplied Unpointed admits a four-place set-map half-exchange extension, attaining the cardinality lower bound in DER-807. Every retraction onto the included diagonal in the declared finite state model loses some imaginary coherence distinction. The retraction target and inclusion are fixed.",
   "statement_sha256": "9b33380443c61e4c3225d3e3a56a36a0fae6d30a4c8da399ffbd17ad9968a7d8",
   "status_detail": "LEAN4_VERIFIED",
   "subjects": [

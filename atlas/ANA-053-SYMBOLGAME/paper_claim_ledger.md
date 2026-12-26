@@ -1,7 +1,7 @@
-# ANA-051-PFP-SYMGAME Claim Ledger
+# ANA-053-SYMBOLGAME Claim Ledger
 
 **AuthorityEffect:** None.
-**Scope:** Draft claim registry for `ANA-051-PFP-SYMGAME`.
+**Scope:** Draft claim registry for `ANA-053-SYMBOLGAME`.
 
 | Claim ID | Statement | Status | Evidence / Witness | Unresolved Obligation |
 | --- | --- | --- | --- | --- |

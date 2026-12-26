@@ -18,7 +18,7 @@
     {
       "content_sha256": "0b815bdde72f8bf5e59ae46c8e9e42d25597dc63bb32ed401828c530bbde68ae",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/U0/PassageAttachment.lean",
+      "path": "fm/lean/AnomalonCosmos/Unpointed/PassageAttachment.lean",
       "role": "secondary_lean_source"
     },
     {

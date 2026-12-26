@@ -63,8 +63,8 @@ class Chunk1Rungs01Tests(unittest.TestCase):
         self.assertGreater(mutated["survivor_count"], 6)
         self.assertFalse(mutated["all_survivors_bijective"])
 
-    def test_u0_decision_memory_real_census_and_sensitivity(self) -> None:
-        res = ctrl.check_u0_decision_memory_census()
+    def test_decision_memory_real_census_and_sensitivity(self) -> None:
+        res = ctrl.check_decision_memory_census()
         self.assertEqual(res["total_histories"], 16)
         self.assertEqual(res["verified_count"], 13)
         self.assertEqual(res["verified_write_count"], 4)
@@ -76,19 +76,19 @@ class Chunk1Rungs01Tests(unittest.TestCase):
         )
 
         # Sensitivity control: reclassifying ACK_MISSING changes counts from 4*9=36 to 3*10=30
-        sens = ctrl.check_u0_decision_memory_census(write_effects=frozenset({"APPLIED"}))
+        sens = ctrl.check_decision_memory_census(write_effects=frozenset({"APPLIED"}))
         self.assertEqual(sens["verified_write_count"], 3)
         self.assertEqual(sens["verified_nonwrite_count"], 10)
         self.assertEqual(sens["disagreeing_verified_pairs_count"], 30)
 
         # Synthetic mutation check on JSON copy: mutating wrong_reference from Verified drops to 12
-        dm_dir = ctrl.REPO_ROOT / "atlas" / "papers" / "000_anomalon_cosmos" / "ANA-003-GEN" / "docs" / "u0_decision_memory"
+        dm_dir = ctrl.REPO_ROOT / "atlas" / "papers" / "000_anomalon_cosmos" / "ANA-003-GEN" / "docs" / "decision_memory"
         with tempfile.TemporaryDirectory() as tmpdir:
             mutated_rev = json.loads((dm_dir / "reference_review.json").read_text(encoding="utf-8"))
             mutated_rev["new_histories"]["wrong_reference"]["finding"] = "Rejected"
             rev_tmp = pathlib.Path(tmpdir) / "ref.json"
             rev_tmp.write_text(json.dumps(mutated_rev), encoding="utf-8")
-            mutated_res = ctrl.check_u0_decision_memory_census(review_path=rev_tmp)
+            mutated_res = ctrl.check_decision_memory_census(review_path=rev_tmp)
             self.assertEqual(mutated_res["verified_count"], 12)
             self.assertEqual(mutated_res["disagreeing_verified_pairs_count"], 32)
 

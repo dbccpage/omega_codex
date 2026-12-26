@@ -26,8 +26,8 @@ Production modules live under `code/gs001/` with facade `code/gs001_gauges.py`.
 
 | Surface | Path |
 |---|---|
-| Monograph | `m_compatible_gauge_classification.md` |
-| Claim ledger | `007_m_compatible_gauge_classification_claim_ledger.md` |
+| Monograph | `paper.md` |
+| Claim ledger | `007_paper_claim_ledger.md` |
 | Reviewer notebook | `jupyter_notebooks/001_reviewer_m_compatible_gauges.ipynb` |
 | Refutation | `jupyter_notebooks/002_refutation_sandbox.ipynb` |
 | Launchers | `public_export/run_notebook.*` · `run_refutation.*` |

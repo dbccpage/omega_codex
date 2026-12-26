@@ -12,7 +12,7 @@ SEARCH_PATHS = (
     "fm/lean/Math/InformationTheory/ReportFiberDescent.lean",
     "fm/lean/Math/AlgebraicTopology/FiniteCochain.lean",
     "fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean",
-    "omega_engine_one_aleph_ir/bridge/finite_lift_obstruction.py",
+    "omega_engine/alephir/bridge/finite_lift_obstruction.py",
     "fm/lean/Aleph/0.4.4.0.143.WeightProfile.lean",
     "atlas/papers/000_anomalon_cosmos/ANA-666-ONE/paper.md",
     "atlas/papers/000_anomalon_cosmos/ANA-668-ALEPH/paper.md",

@@ -41,7 +41,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Holds On (Terms)** Registered terms are `S0_lean_core_host` and `S1_off_diagonal_pair_witness` (`OWE-01`, `OWE-02`), extending `DER-02`. Holds over the 6-guard descriptor space `allDescs` and `World`/`CWorld` step semantics.
 
-- **Discharges / Extends** Isolates each of the six constitutional guards independently and ties `CWorld` back to `U0` conservatively. Feeds `DER-19` and `DER-68`.
+- **Discharges / Extends** Isolates each of the six constitutional guards independently and ties `CWorld` back to `Unpointed` conservatively. Feeds `DER-19` and `DER-68`.
 
 - **Counterexamples / Excluded Scope** Six single-bit-flipped descriptors each pass five probes and fail exclusively on their omitted guard (`guard_independence_six_countermodels`). Conservativity holds on base `World` events and does not turn an available operation into a performed `Receipt` (`OccurrenceLadder`, `ContextProgram` vs `BypassContact`).
 

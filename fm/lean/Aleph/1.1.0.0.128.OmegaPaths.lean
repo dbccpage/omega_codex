@@ -1,8 +1,8 @@
-import Aleph.«1.1.0.0.127.OmegaOneHandoff»
+import Aleph.«1.1.0.0.127.OmegaHandoff»
 import Aleph.«1.1.0.0.168.Succession»
 
 /-!
-Absorbed from `fm/lean/AnomalonCosmos/WitnessedDifference/OmegaOnePaths.lean` at `4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4`.
+Absorbed from `fm/lean/AnomalonCosmos/WitnessedDifference/OmegaPaths.lean` at `4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4`.
 Declarations keep their statements. Imports of retired modules name the current owner.
 -/
 
@@ -18,11 +18,11 @@ The history reading retains the sequence of vertices. The endpoint reading retai
 only reachability at the specified endpoints.
 -/
 set_option autoImplicit false
-namespace WitnessedDifference.OmegaOnePaths
+namespace WitnessedDifference.OmegaPaths
 
 open WitnessedDifference (FinitePath)
-open WitnessedDifference.OmegaOneHandoff (Sheet Matches accepts edge_iff)
-open Unnamed (U0)
+open WitnessedDifference.OmegaHandoff (Sheet Matches accepts edge_iff)
+open Unnamed (Unpointed)
 
 def IsEnd (p : Nat × Nat) (n : Nat) : Prop := n = p.1 ∨ n = p.2
 abbrev EndOf (p : Nat × Nat) := {n : Nat // IsEnd p n}
@@ -179,9 +179,9 @@ theorem roundTrip_readings {a b : X} (out : R a b) (back : R b a) :
     cases h
   · rfl
 
-def partnerStep (S : U0) (a b : S.H) : Prop := S.ends.swap a = b
+def partnerStep (S : Unpointed) (a b : S.H) : Prop := S.ends.swap a = b
 
-theorem u0_roundTrip (S : U0) (x : S.H) :
+theorem unpointed_roundTrip (S : Unpointed) (x : S.H) :
     let out : partnerStep S x (S.ends.swap x) := rfl
     let back : partnerStep S (S.ends.swap x) x := S.ends.invol x
     roundTrip out back ≠ FinitePath.nil x ∧
@@ -216,7 +216,7 @@ theorem accepted_edge_test (l r : Sheet) (h : accepts .edge l r = true) :
 #print axioms endpoint_reading_iff
 #print axioms forget_comp
 #print axioms roundTrip_readings
-#print axioms u0_roundTrip
+#print axioms unpointed_roundTrip
 #print axioms accepted_edge_test
 
-end WitnessedDifference.OmegaOnePaths
+end WitnessedDifference.OmegaPaths

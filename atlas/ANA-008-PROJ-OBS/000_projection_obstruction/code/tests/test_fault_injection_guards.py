@@ -302,6 +302,6 @@ def test_publication_hashes_requires_every_named_document():
 
 def test_publication_hashes_binds_the_yaml_ledger_and_readme():
     hashes = replay_module.publication_hashes(replay_module.PACKAGE_ROOT)
-    for name in ("projection_obstruction_claim_ledger.yaml", "README.md"):
+    for name in ("paper_claim_ledger.yaml", "README.md"):
         assert name in hashes, f"{name} is not bound by the receipt"
         assert len(hashes[name]) == 64

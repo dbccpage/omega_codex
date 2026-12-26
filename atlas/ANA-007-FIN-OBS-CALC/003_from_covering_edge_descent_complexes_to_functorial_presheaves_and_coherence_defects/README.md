@@ -55,13 +55,13 @@ python scripts/regen_sha256sums.py --check
 | Quick start | [Guide](docs/quick_start.md) | Core identities and common inference errors |
 | Descriptions | [Descriptions](docs/descriptions.md) | Summary, core theorems, formal verification, and scope boundaries |
 | Notebook | [00_enter_po001.ipynb](jupyter_notebooks/00_enter_po001.ipynb) | Asserted finite examples; run from package or notebook directory |
-| Canonical manuscript | [Markdown](covering_edge_descent.md) | Current claims and scope fences |
+| Canonical manuscript | [Markdown](paper.md) | Current claims and scope fences |
 | Reader formats | [PDF](covering_edge_descent.pdf), [TeX](covering_edge_descent.tex) | Built from canonical Markdown; TeX embeds its SHA-256 |
-| Claim ledgers | [Markdown](covering_edge_descent_claim_ledger.md), [YAML](covering_edge_descent_claim_ledger.yaml) | 27 stable IDs with claim-specific evidence |
+| Claim ledgers | [Markdown](paper_claim_ledger.md), [YAML](paper_claim_ledger.yaml) | 27 stable IDs with claim-specific evidence |
 | Python | [Modules and tests](code/) | Exact finite rational/cyclotomic fixtures and counterexamples |
 | Lean | [Source inventory and build limits](lean4/README.md) | 20 theorem/module sources plus the Lake file; selected current pinned elaboration; older roots not blanket-certified |
 | Review | [Findings and validation](docs/review_2026_10_02.md) | Corrections, reproduced failures, and evidence boundaries |
-| History | [Change log](covering_edge_descent_change_log.md) | Current correction supersedes broader historical release language |
+| History | [Change log](paper_change_log.md) | Current correction supersedes broader historical release language |
 
 The long directory-name Markdown file is an identical companion alias. The superseded upgrade plans have been removed. Their eight corrected residuals live under `MS-PO001-RESIDUAL` in the repository's [research goal DAG](https://github.com/dbccpage/the_symbol_game/blob/main/omega_engine_atlas/coda_atlas/F004_papers/plans/goal_dag.jsonl). The all-degree algebra, declared GL gauge action, heterogeneous Lean transport, specified observed higher coherence and rational metric hinge bridge are derived under their exact scopes. The full native-history goal remains blocked; the new protected linear quotient and weighted path bounds are prerequisites rather than its completion. The [planning review](https://github.com/dbccpage/the_symbol_game/blob/main/omega_engine_atlas/coda_atlas/F004_papers/plans/README.md#po-001-upgrade-plan-review) records the scopes and rejected stronger claims. `code/monograph_narrative_harmonizer.py` is an authoring utility rather than a verifier and is not part of the reader-build pipeline.
 

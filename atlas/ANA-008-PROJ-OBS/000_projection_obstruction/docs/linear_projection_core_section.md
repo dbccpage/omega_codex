@@ -1,10 +1,10 @@
 <!-- Slice A addendum section for PO-000. Coordinator integration: insert as a
      new section (suggested: after §2 or as Appendix LPC). Do NOT overwrite
-     projection_obstruction.md. Companion files:
+     paper.md. Companion files:
      lean4/LinearProjectionCore.lean (algebra + descent, Init-only),
      code/linear_projection_core.py (exact Gaussian-rational checker),
      docs/linear_projection_core_section.tex (TeX snippet),
-     projection_obstruction_claim_ledger_linear_core_addendum.md (ledger). -->
+     paper_claim_ledger_linear_core_addendum.md (ledger). -->
 
 ## LPC. The linear projection core: fixed subspace, leakage, and descent
 

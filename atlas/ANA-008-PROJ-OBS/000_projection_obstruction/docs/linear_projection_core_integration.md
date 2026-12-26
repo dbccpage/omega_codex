@@ -16,12 +16,12 @@ Staged files (mirror repo paths under
   snippets for insertion (suggested after §2 or as Appendix LPC). Whole
   manuscript NOT overwritten. TeX snippet assumes theorem-like
   environments; check preamble before inserting.
-- `projection_obstruction_claim_ledger_linear_core_addendum.md` — LPC-1..8
+- `paper_claim_ledger_linear_core_addendum.md` — LPC-1..8
   + LPC-EXT rows to merge into md/yaml ledgers.
 - `docs/linear_projection_core_adversarial.md` — proposer/adversary/decider.
 
 Repo state read (sequential, throttled, no 429): directory listing,
-`projection_obstruction_claim_ledger.md`, `projection_obstruction.md`
+`paper_claim_ledger.md`, `paper.md`
 (PO-000 v6.9.26), `lean4/` and `code/` listings,
 `lean4/ProjectionBounds.lean` head. External `fm/lean/External` listings
 not fetched (not needed for core math; LPC-EXT fence). ANA-666 joint law

@@ -62,7 +62,7 @@ This document records the version history for CODA-GTLA
 ## [v2.1.0] — 2026-09-07 (Repository of Record Republication)
 - **Unified Republication**: Deployed canonical GTLA monograph (`coda_gtla_monograph.md`, 13 sections, ~40 KB) integrating the full 9-layer authority architecture into `coda_atlas/F005_coda/coda_gtla/`.
 - **Master Normal Form Standardization**: Fixed canonical factorization $\Pi^\sharp = \tau^\sharp \circ_k \mathrm{FOC}^\sharp \circ_k D^\sharp \circ_k \rho^\sharp \circ_k R^\sharp$ in the category of finite carrier presentations and span pullback compositions.
-- **33-Claim Ledger Formalization**: Established the 33-claim ledger (`coda_gtla_claim_ledger.md`) encompassing 5 master structural claims (GTLA-01..05) and 28 layer claims across FDN (3), FOC (5), FDA (4), MUR (2), OR (1), CS (3), CSQ (3), Q (4), and A (3).
+- **33-Claim Ledger Formalization**: Established the 33-claim ledger (`paper_claim_ledger.md`) encompassing 5 master structural claims (GTLA-01..05) and 28 layer claims across FDN (3), FOC (5), FDA (4), MUR (2), OR (1), CS (3), CSQ (3), Q (4), and A (3).
 - **Claim Hygiene Compliance**: Audited all text against `RULE[user_global]`: zero un-scoped hype verbs.
 - **14 Architectural SVG Diagrams**: Generated and verified 14 high-precision, 100% valid XML/SVG diagrams in `coda_atlas/F005_coda/images/`.
 - **Zenodo Metadata Schema**: Formulated complete deposit metadata schema (`zenodo_metadata.json`) cross-referencing historical Zenodo records 20195157, 20472345, 20472337, 20482296, 20492636, 20684936, and 20472003.

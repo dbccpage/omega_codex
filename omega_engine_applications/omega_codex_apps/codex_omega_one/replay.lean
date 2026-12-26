@@ -1,6 +1,6 @@
-import WitnessedDifference.OmegaOneHandoff
+import WitnessedDifference.OmegaHandoff
 
-open WitnessedDifference.OmegaOneHandoff
+open WitnessedDifference.OmegaHandoff
 
 /-- Rows of the finite differential test for the independent JSON checker. -/
 private def panelSheets : List Sheet := Id.run do

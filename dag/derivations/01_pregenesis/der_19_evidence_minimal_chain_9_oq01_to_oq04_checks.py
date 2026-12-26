@@ -64,7 +64,7 @@ def check_oq04():
             assert arities == [1] and len(minimizers) == 2
             print(
                 f"    {w_name:<35} | strict_inc={strict_ok} | min_phi={min_w} | "
-                f"minimizers={len(minimizers)} (arities={arities}, all iso to U0: {arities == [1] and len(minimizers) == 2})"
+                f"minimizers={len(minimizers)} (arities={arities}, all iso to Unpointed: {arities == [1] and len(minimizers) == 2})"
             )
     print()
 

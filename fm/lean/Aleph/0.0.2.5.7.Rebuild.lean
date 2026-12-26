@@ -16,7 +16,7 @@ theorem d2_initial_rebuilt : Initial d2 := by
   rw [← bool_orientation_is_d2]
   exact @orient_initial boolModel (inferInstanceAs (DecidableEq Bool)) false
 
-theorem oriented_local_iff_decidable_eq (p : U0) (a : p.H) :
+theorem oriented_local_iff_decidable_eq (p : Unpointed) (a : p.H) :
     localBill (orient p a) ↔ Nonempty (DecidableEq p.H) := by
   constructor
   · rintro ⟨read, _, _, recover, _⟩
@@ -30,7 +30,7 @@ theorem oriented_local_iff_decidable_eq (p : U0) (a : p.H) :
   · rintro ⟨dec⟩
     exact (local_iff_initial _).mpr (@orient_initial p dec a)
 
-theorem selection_rebuilds_local (select : BinarySelection) (p : U0) :
+theorem selection_rebuilds_local (select : BinarySelection) (p : Unpointed) :
     ∃ a : p.H, localBill (orient p a) := by
   obtain ⟨a, _, initial⟩ := selection_orients select p
   exact ⟨a, (local_iff_initial _).mpr initial⟩
@@ -39,15 +39,15 @@ theorem ne_forced_rebuilt : Forced beginningBill (fun p => p.a ≠ p.b) := by
   intro p ir same
   exact ir p.b (same ▸ p.w)
 
-def symmetricComparison (p : U0) (a : p.H) : PtdRel :=
+def symmetricComparison (p : Unpointed) (a : p.H) : PtdRel :=
   ⟨p.H, fun x y => y = p.ends.swap x, a, p.ends.swap a, rfl⟩
 
-def extendedComparison (p : U0) (a : p.H) : PtdRel :=
+def extendedComparison (p : Unpointed) (a : p.H) : PtdRel :=
   ⟨Option p.H, edge (some a) (some (p.ends.swap a)), some a, some (p.ends.swap a), edge_holds _ _⟩
 
 /-- The reverse pair comes from the same exchange. The third place is
 supplied separately by an Option extension. -/
-theorem bill_leaves_open_from_pair (p : U0) :
+theorem bill_leaves_open_from_pair (p : Unpointed) :
     (∃ T, beginningBill T ∧ HasSecondEdge T) ∧ (∃ T, beginningBill T ∧ HasThird T) := by
   obtain ⟨a, _⟩ := p.ends.oneOrbit
   constructor
@@ -65,7 +65,7 @@ theorem bill_leaves_open_from_pair (p : U0) :
 
 /-- A carrier supports an irreflexive related pair iff it receives an
 injective copy of a supplied, decidable single orbit. -/
-theorem floor_supply_iff_pair_embeds (p : U0) [DecidableEq p.H] (X : Type) :
+theorem floor_supply_iff_pair_embeds (p : Unpointed) [DecidableEq p.H] (X : Type) :
     (∃ r : X → X → Prop, Irrefl r ∧ ∃ a b, r a b) ↔
     ∃ e : p.H → X, ∀ x y, e x = e y → x = y := by
   constructor

@@ -1,10 +1,10 @@
 # Claim Ledger — CODA-FDA: Finite Descent Authority
 
 **Paper Key:** `000_coda/fda`  
-**Paper Identity:** `CODA-FDA` (`coda_fda.md`, version: `v0.1.1`)  
+**Paper Identity:** `CODA-FDA` (`paper.md`, version: `v0.1.1`)  
 **Date:** 2026-09-28  
 
-This ledger catalogs all mathematical definitions, theorems, corollaries, and propositions in `coda_fda.md`. All claims are framed strictly under finite operational authorization, type-theoretic dependent pairs, and exact rational arithmetic. The linear programming quotient solver is an external scalar calculator for guard $g_3$; it is not an authority-origin theorem.
+This ledger catalogs all mathematical definitions, theorems, corollaries, and propositions in `paper.md`. All claims are framed strictly under finite operational authorization, type-theoretic dependent pairs, and exact rational arithmetic. The linear programming quotient solver is an external scalar calculator for guard $g_3$; it is not an authority-origin theorem.
 
 Current finite checks include `test_coda_fda.py::test_valid_packet_and_guards_inhabits_authority`, `test_coda_fda.py::test_g5_candidate_identifier_binding`, and `test_review_regressions.py::test_g5_requires_matching_candidate_ids_for_declared_packet`. These test the declared packet model and candidate-ID binding; they do not establish external semantic verifier soundness.
 

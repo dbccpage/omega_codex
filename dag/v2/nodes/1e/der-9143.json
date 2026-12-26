@@ -80,7 +80,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "A free partner covering one orbit gives a carrier covered by two distinct ends. That propositional pair suffices for a unique unordered occurrence, and with decidable equality it gives existence of a free partner structure. A symmetric irreflexive relation with a covering edge is exactly inequality. The raw inscription alone does not decide which supplied carriers admit the floor. Given either a propositional two-point carrier or a supplied U0, the literal inscription denotes the corresponding unique exchange class under the stated rule. Rust checks 289 maps and 66,067 relations on carriers of sizes zero through four, as well as four spelling refusals. The license to supply the floor remains owed.",
+  "statement": "A free partner covering one orbit gives a carrier covered by two distinct ends. That propositional pair suffices for a unique unordered occurrence, and with decidable equality it gives existence of a free partner structure. A symmetric irreflexive relation with a covering edge is exactly inequality. The raw inscription alone does not decide which supplied carriers admit the floor. Given either a propositional two-point carrier or a supplied Unpointed, the literal inscription denotes the corresponding unique exchange class under the stated rule. Rust checks 289 maps and 66,067 relations on carriers of sizes zero through four, as well as four spelling refusals. The license to supply the floor remains owed.",
   "statement_sha256": "91451a281555b05dd6b7bbe51c462d1fec24f387f735541322859d5cc7789112",
   "status_detail": "LEAN4_AND_RUST_VERIFIED",
   "subjects": [
@@ -104,7 +104,7 @@
     }
   ],
   "taxonomy_review": {
-    "rationale": "The literal inscription denotes an exchange class on a supplied two-point carrier or U0 presentation. The license to supply that occurrence remains OWE-05.",
+    "rationale": "The literal inscription denotes an exchange class on a supplied two-point carrier or Unpointed presentation. The license to supply that occurrence remains OWE-05.",
     "reviewed_statement_sha256": "91451a281555b05dd6b7bbe51c462d1fec24f387f735541322859d5cc7789112",
     "slug": "two-ended-inscription-denotation",
     "status": "CURRENT",

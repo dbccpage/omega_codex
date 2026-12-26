@@ -110,7 +110,7 @@ For the optional LeanGraph, Mathlib duplicate-declaration and LeanExplore
 workflow, see [Declaration audit and discovery](docs/declaration_audit.md).
 
 ```sh
-cd omega_engine_one_aleph_ir
+cd omega_engine/alephir
 python3 -m unittest discover -s tests          # includes Lean replay tests
 python3 tests/run_regression.py                # pilot evidence checks
 python3 -m aleph_ir.detect decl.jsonl --mode cross --out detect.json
@@ -140,19 +140,19 @@ From the repository root (pinned Lean 4.33.0):
 
 ```sh
 lake build 'Aleph.«0.8.1.0.4.LastLiteralReportReadout»' 'Aleph.«0.8.1.0.5.LastLiteralCanonical»' 'Aleph.«0.8.1.0.6.OccurrenceSelection»' 'Aleph.«0.8.1.0.7.LastLiteralAppend»'
-python3 -B omega_engine_one_aleph_ir/llr/reference_sweep.py
-python3 -B omega_engine_one_aleph_ir/llr/import_audit.py
-python3 -B omega_engine_one_aleph_ir/llr/differential_check.py
-python3 -B omega_engine_one_aleph_ir/llr/canonical_check.py
-python3 -B omega_engine_one_aleph_ir/llr/compiler_audit.py --composition
+python3 -B omega_engine/alephir/llr/reference_sweep.py
+python3 -B omega_engine/alephir/llr/import_audit.py
+python3 -B omega_engine/alephir/llr/differential_check.py
+python3 -B omega_engine/alephir/llr/canonical_check.py
+python3 -B omega_engine/alephir/llr/compiler_audit.py --composition
 ```
 
-From `omega_engine_one_aleph_ir`, `from aleph_ir import llr` exposes `llr.LLR_DIR`
+From `omega_engine/alephir`, `from aleph_ir import llr` exposes `llr.LLR_DIR`
 and `llr.reference_sweep()` returns the independent oracle module.
 The import walk uses the checkout containing the script by default and
 accepts an explicit root as its first argument. It requires no Lake build.
 
-From `omega_engine_one_aleph_ir`, equivalent module invocations use `python3 -m llr.reference_sweep` (or the other audit module). The shared test suite includes `test_llr_integration.py`: it compares the first-occurrence partition and the last-literal word as equivalence relations (not label equality), and tests the append obstruction and reconstruction using the retained dictionary. This is finite Python evidence, not a new Lean proof or an identity between all normal forms. Historical LLR receipts remain byte-for-byte unchanged; their revision-specific paths are not current path promises. The IR 4.35.0 pilot and LLR 4.33.0 historical receipts remain distinct.
+From `omega_engine/alephir`, equivalent module invocations use `python3 -m llr.reference_sweep` (or the other audit module). The shared test suite includes `test_llr_integration.py`: it compares the first-occurrence partition and the last-literal word as equivalence relations (not label equality), and tests the append obstruction and reconstruction using the retained dictionary. This is finite Python evidence, not a new Lean proof or an identity between all normal forms. Historical LLR receipts remain byte-for-byte unchanged; their revision-specific paths are not current path promises. The IR 4.35.0 pilot and LLR 4.33.0 historical receipts remain distinct.
 
 ## Boundaries
 
@@ -189,7 +189,7 @@ metadata stays digest-covered.
 
 ## Corpus intake and reversible constant patterns
 
-Use Python 3.11+ from `omega_engine_one_aleph_ir`. Allocate one dedicated inventory DB per
+Use Python 3.11+ from `omega_engine/alephir`. Allocate one dedicated inventory DB per
 source root. Switching filters or roots in an existing DB can mark omitted
 paths deleted. Use the package directory containing Mathlib.lean and Mathlib/
 as the module root. Keep dependency checkouts outside the scanned tree or

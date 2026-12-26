@@ -22,9 +22,9 @@ licensed. We submit each bounded column to the original simulator after
 setting a one-unit budget. Its own guard can decline redundant columns.
 The resulting partition can be read without choosing representatives.
 -/
-namespace OmegaCodex.U1.GenesisRealization
+namespace OmegaCodex.Genesis.GenesisRealization
 
-open PrimitivePassage Derivation OmegaCodex.U1.GenesisReadings
+open PrimitivePassage Derivation OmegaCodex.Genesis.GenesisReadings
 
 structure Prepared (n : Nat) (s : PState) : Prop where
   roster : s.occ.length = n
@@ -135,4 +135,4 @@ theorem realize_regime (r : Regime) {s : PState} (terms : Prepared r.data s)
   exact ⟨fun facts => (collapsed_iff_zero r i j).mpr facts.2,
     fun same => ⟨rfl, (collapsed_iff_zero r i j).mp same⟩⟩
 
-end OmegaCodex.U1.GenesisRealization
+end OmegaCodex.Genesis.GenesisRealization

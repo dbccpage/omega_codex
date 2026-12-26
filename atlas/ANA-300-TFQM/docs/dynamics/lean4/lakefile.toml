@@ -1,10 +1,10 @@
 name = "AlephIRLedger"
 version = "0.1.0"
-defaultTargets = ["OnePhysics"]
+defaultTargets = ["AlephPhysics"]
 
 [[lean_lib]]
-name = "OnePhysics"
-roots = ["OnePhysics", "HamiltonJacobi"]
+name = "AlephPhysics"
+roots = ["AlephPhysics", "HamiltonJacobi"]
 
 [[require]]
 name = "Eschaton"

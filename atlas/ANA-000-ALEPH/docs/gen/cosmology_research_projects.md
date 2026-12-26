@@ -1,7 +1,7 @@
 # Guide to the 19L57G1 research experiments
 
-[Return to the source review](primitives__cosmology__source-review.md) ·
-[Find an individual file](primitives__cosmology__source-index.tsv)
+[Return to the source review](primitives__cosmology_source_review.md) ·
+[Find an individual file](primitives__cosmology_source_index.tsv)
 
 Each entry describes the formal experiment and gives its count of tracked Lean
 files, including package roots and audit or inventory modules. The descriptions

@@ -1,5 +1,5 @@
-import One.«1.0.Core»
-import One.«1.1.Aleph»
+import AlephCore.«1.0.Core»
+import AlephCore.«1.1.Aleph»
 import Aleph.«0.0.0.0.3.Obstruction»
 import Aleph.«0.0.0.0.4.Refinement»
 import Aleph.«0.0.0.0.5.AuthIncompleteness»
@@ -9,10 +9,10 @@ import AlephIR.KernelCongruence
 set_option autoImplicit false
 
 /-!
-# One.FoundationalEquivalences — Machine-Checked Deduplication & Separation Proofs
+# AlephCore.FoundationalEquivalences — Machine-Checked Deduplication & Separation Proofs
 
 AuthorityEffect: None.
-Terms (host, priced): imports `One.«1.0.Core»`, `One.«1.1.Aleph»`, canonical
+Terms (host, priced): imports `AlephCore.«1.0.Core»`, `AlephCore.«1.1.Aleph»`, canonical
 `fm/lean/Aleph` owners, and `fm/lean/AlephIR/KernelCongruence`. Zero `sorry`,
 zero `admit`, zero custom axioms, zero Mathlib.
 
@@ -23,71 +23,71 @@ separation controls showing where apparent duplicates diverge without extra
 terms.
 -/
 
-namespace One.FoundationalEquivalences
+namespace AlephCore.FoundationalEquivalences
 
 universe u v w
 
 /-! ## Category A — Definitionally Identical Pairs -/
 
-/-- `One.Kernel.O` and `Aleph.Obstruction.O` are definitionally identical.
+/-- `AlephCore.Kernel.O` and `Aleph.Obstruction.O` are definitionally identical.
 Supports: treating the two obstruction predicates as one concept.
-Does not support: deriving either predicate from `One.Fence` or `MinusOne`
+Does not support: deriving either predicate from `AlephCore.Fence` or `MinusOne`
 without a supplied report and demand. -/
 theorem one_O_iff_aleph_O {X : Type u} {R : Type v} {Q : Type w}
     (pi : X → R) (need : X → Q) (a b : X) :
-    One.Kernel.O pi need a b ↔ Aleph.Obstruction.O pi need a b :=
+    AlephCore.Kernel.O pi need a b ↔ Aleph.Obstruction.O pi need a b :=
   Iff.rfl
 
-/-- `One.Kernel.Factors` and `Aleph.Obstruction.Factors` are definitionally identical.
+/-- `AlephCore.Kernel.Factors` and `Aleph.Obstruction.Factors` are definitionally identical.
 Supports: deduplicating total-decoder existence statements across `One` and `Aleph`.
 Does not support: constructive extraction of a decoder from nonexistence of an `O` pair. -/
 theorem one_factors_iff_aleph_factors {X : Type u} {R : Type v} {Q : Type w}
     (pi : X → R) (need : X → Q) :
-    One.Kernel.Factors pi need ↔ Aleph.Obstruction.Factors pi need :=
+    AlephCore.Kernel.Factors pi need ↔ Aleph.Obstruction.Factors pi need :=
   Iff.rfl
 
-/-- `One.Kernel.Joint` and `Aleph.Refinement.Joint` are definitionally equal.
+/-- `AlephCore.Kernel.Joint` and `Aleph.Refinement.Joint` are definitionally equal.
 Supports: one canonical pairing definition for minimal separation repairs.
 Does not support: cost-minimality without a declared cost order. -/
 theorem one_joint_eq_aleph_joint {X : Type u} {R : Type v} {Q : Type w}
     (pi : X → R) (need : X → Q) :
-    One.Kernel.Joint pi need = Aleph.Refinement.Joint pi need :=
+    AlephCore.Kernel.Joint pi need = Aleph.Refinement.Joint pi need :=
   rfl
 
-/-- On Boolean validity demands, `One.Kernel.FiberConstant` is definitionally
+/-- On Boolean validity demands, `AlephCore.Kernel.FiberConstant` is definitionally
 identical to `AuthorizationIncompleteness.Adequate`.
 Supports: integrating the authorization-incompleteness fiber law into the core kernel.
 Does not support: extending this equivalence to claims about real LLMs or general policy engines. -/
 theorem fiberConstant_iff_authAdequate {Proposal Report : Type}
     (report : Proposal → Report) (valid : Proposal → Bool) :
-    One.Kernel.FiberConstant report valid ↔
+    AlephCore.Kernel.FiberConstant report valid ↔
       AuthorizationIncompleteness.Adequate report valid :=
   Iff.rfl
 
-/-- `AuthorizationIncompleteness.FactorsThrough` witnesses `One.Kernel.Factors`.
+/-- `AuthorizationIncompleteness.FactorsThrough` witnesses `AlephCore.Kernel.Factors`.
 Supports: specializing total report-only authorization to the kernel factorization law.
 Does not support: claiming `Adequate` entails `Factors` without inhabited codomain/choice. -/
 theorem auth_factorsThrough_implies_one_factors {Proposal Report : Type}
     (report : Proposal → Report) (valid : Proposal → Bool)
     (authorize : Report → Bool)
     (h : AuthorizationIncompleteness.FactorsThrough report valid authorize) :
-    One.Kernel.Factors report valid :=
+    AlephCore.Kernel.Factors report valid :=
   ⟨authorize, h⟩
 
 /-! ## Category B — Provably Equivalent Structures -/
 
-/-- Forward map from `One.Dual.Observer` to `OmegaCodex.ZeroEquivalence.Kernel`. -/
+/-- Forward map from `AlephCore.Dual.Observer` to `OmegaCodex.ZeroEquivalence.Kernel`. -/
 def observerToZeroKernel {X : Type u} {A : Type v}
-    (obs : One.Dual.Observer X A) : OmegaCodex.ZeroEquivalence.Kernel X A where
+    (obs : AlephCore.Dual.Observer X A) : OmegaCodex.ZeroEquivalence.Kernel X A where
   δ := obs.delta
   Zero := obs.zero
   zero_refl := obs.refl
   zero_symm := obs.symm
   zero_trans := obs.trans
 
-/-- Inverse map from `OmegaCodex.ZeroEquivalence.Kernel` to `One.Dual.Observer`. -/
+/-- Inverse map from `OmegaCodex.ZeroEquivalence.Kernel` to `AlephCore.Dual.Observer`. -/
 def zeroKernelToObserver {X : Type u} {A : Type v}
-    (K : OmegaCodex.ZeroEquivalence.Kernel X A) : One.Dual.Observer X A where
+    (K : OmegaCodex.ZeroEquivalence.Kernel X A) : AlephCore.Dual.Observer X A where
   delta := K.δ
   zero := K.Zero
   refl := K.zero_refl
@@ -95,7 +95,7 @@ def zeroKernelToObserver {X : Type u} {A : Type v}
   trans := K.zero_trans
 
 theorem observer_zeroKernel_left_inv {X : Type u} {A : Type v}
-    (obs : One.Dual.Observer X A) :
+    (obs : AlephCore.Dual.Observer X A) :
     zeroKernelToObserver (observerToZeroKernel obs) = obs := by
   cases obs
   rfl
@@ -107,15 +107,15 @@ theorem observer_zeroKernel_right_inv {X : Type u} {A : Type v}
   rfl
 
 /-- The zero-equivalence relation is preserved definitionally across the bijection.
-Supports: unifying `One.Dual.Observer` and `OmegaCodex.ZeroEquivalence.Kernel` as one concept.
+Supports: unifying `AlephCore.Dual.Observer` and `OmegaCodex.ZeroEquivalence.Kernel` as one concept.
 Does not support: claiming any metric or topological property follows from `ZeroRel`. -/
 theorem observer_zeroRel_iff_kernel_zeroRel {X : Type u} {A : Type v}
-    (obs : One.Dual.Observer X A) (x y : X) :
+    (obs : AlephCore.Dual.Observer X A) (x y : X) :
     obs.ZeroRel x y ↔ OmegaCodex.ZeroEquivalence.ZeroRel (observerToZeroKernel obs) x y :=
   Iff.rfl
 
 /-- `ReportDecoder.decoder_preserves_fibers` (from `experiments/006/lean4/ReportDecoderFiberLaw.lean`)
-is a direct corollary of `One.Kernel.fiberConstant_of_factors`.
+is a direct corollary of `AlephCore.Kernel.fiberConstant_of_factors`.
 Supports: retiring standalone duplicate fiber-law proofs.
 Does not support: any claim about stochastic decoders or unmodeled side channels. -/
 theorem decoder_preserves_fibers
@@ -123,15 +123,15 @@ theorem decoder_preserves_fibers
     (report : X → R) (continuation : X → Y) (decode : R → Y)
     (hdecode : ∀ x, decode (report x) = continuation x) :
     ∀ x x', report x = report x' → continuation x = continuation x' :=
-  One.Kernel.fiberConstant_of_factors ⟨decode, hdecode⟩
+  AlephCore.Kernel.fiberConstant_of_factors ⟨decode, hdecode⟩
 
 /-- Finite two-state obstruction witness from `ReportDecoderFiberLaw.lean`. -/
 def finiteCollapsedReport : Bool → Bool := fun _ => false
 def finiteIdentityContinuation : Bool → Bool := fun b => b
 
 theorem finite_collapsed_no_decoder :
-    ¬ One.Kernel.Factors finiteCollapsedReport finiteIdentityContinuation :=
-  One.Kernel.O_blocks_factors (a := false) (b := true) ⟨rfl, by decide⟩
+    ¬ AlephCore.Kernel.Factors finiteCollapsedReport finiteIdentityContinuation :=
+  AlephCore.Kernel.O_blocks_factors (a := false) (b := true) ⟨rfl, by decide⟩
 
 /-- Unary action generator set associated to a transition function `step`. -/
 def unaryGen {X A : Type} (step : X → A → X) : (X → X) → Prop :=
@@ -183,8 +183,8 @@ Supports: separating quotient descent on realized fibers from total decoder exis
 unless `report` is surjective or the codomain is inhabited.
 Does not support: claiming realized-fiber descent fails when `report` is surjective. -/
 theorem empty_source_fiber_constant_not_factors :
-    One.Kernel.FiberConstant emptyReport emptyAnswer ∧
-      ¬ One.Kernel.Factors emptyReport emptyAnswer := by
+    AlephCore.Kernel.FiberConstant emptyReport emptyAnswer ∧
+      ¬ AlephCore.Kernel.Factors emptyReport emptyAnswer := by
   constructor
   · intro a _ _
     exact nomatch a
@@ -202,7 +202,7 @@ def directedEdge : Bool → Bool → Prop
 Supports: keeping primitive distinction separate from symmetric/cotransitive apartness.
 Does not support: claiming apartness cannot be obtained after adding symmetry and cotransitivity. -/
 theorem irrefl_not_symm_witness :
-    One.Kernel.Irrefl directedEdge ∧ ¬ One.Kernel.Symm directedEdge := by
+    AlephCore.Kernel.Irrefl directedEdge ∧ ¬ AlephCore.Kernel.Symm directedEdge := by
   constructor
   · intro x h
     cases x <;> exact h
@@ -216,10 +216,10 @@ Supports: separating `Aleph.Relation.Witnessed` from `Obstruction.O`.
 Does not support: claiming no symmetric irreflexive relation is an `O` relation. -/
 theorem directedEdge_not_O {R : Type v} {Q : Type w}
     (pi : Bool → R) (need : Bool → Q) :
-    ¬ (∀ a b : Bool, directedEdge a b ↔ One.Kernel.O pi need a b) := by
+    ¬ (∀ a b : Bool, directedEdge a b ↔ AlephCore.Kernel.O pi need a b) := by
   intro h
-  have hft : One.Kernel.O pi need false true := (h false true).mp trivial
-  have htf : One.Kernel.O pi need true false := One.Kernel.O_symm pi need false true hft
+  have hft : AlephCore.Kernel.O pi need false true := (h false true).mp trivial
+  have htf : AlephCore.Kernel.O pi need true false := AlephCore.Kernel.O_symm pi need false true hft
   exact (h true false).mpr htf
 
-end One.FoundationalEquivalences
+end AlephCore.FoundationalEquivalences

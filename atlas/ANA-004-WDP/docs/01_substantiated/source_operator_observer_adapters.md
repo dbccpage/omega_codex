@@ -6,7 +6,7 @@ not a finite enumeration substituted for their operator semantics.
 ## Source identity and fields
 
 The source-recovery inventory binds the exact original bytes of
-`vector_and_quantum_observer_geometries.md`, `the_observer_object.md`,
+`paper.md`, `the_observer_object.md`,
 `what_the_hell_is_an_observer_v001.md`,
 `obstruction_diagnostics_observer_control.md`, and
 `wd3_operational_observer_level_repair.md`. The originals were inspected in

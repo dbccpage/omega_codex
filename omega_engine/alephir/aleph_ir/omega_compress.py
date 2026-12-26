@@ -72,7 +72,7 @@ class CompressionReceipt:
 
 
 def default_native_lean_binary() -> Path | None:
-    root = Path(__file__).resolve().parents[2] / "fm" / "lean" / ".lake" / "build" / "bin"
+    root = Path(__file__).resolve().parents[3] / "fm" / "lean" / ".lake" / "build" / "bin"
     for name in ("aleph-demand-check.exe", "aleph-demand-check"):
         cand = root / name
         if cand.is_file():

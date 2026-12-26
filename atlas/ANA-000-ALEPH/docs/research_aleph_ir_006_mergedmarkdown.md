@@ -1,4 +1,4 @@
-> **HISTORICAL — generated research merge, retained verbatim.** Paths named inside (including the former `src/aleph/ir`) are as-was at generation time. The Rust crate moved to `src/alephir` on 2026-12-25; see `../CLEANUP_LEDGER_2026-12-25.md`.
+> **HISTORICAL — generated research merge, retained verbatim.** Paths named inside (including the former `src/aleph/ir`) are as-was at generation time. The Rust crate moved to `src/alephir` on 2026-12-25; see `../cleanup_ledger_2026_12_25.md`.
 
 ﻿# Handoff to Astra 6.3
 

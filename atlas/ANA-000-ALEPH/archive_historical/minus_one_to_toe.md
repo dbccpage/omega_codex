@@ -72,8 +72,8 @@ AuthorityEffect: None. Genesis: None.
 
 * **Round 2 (Red → Blue → Green) — Exact Bridges `MinusOne → One → Aleph → PrimDiff → Lift/Forget → TOE`:**
   - *Red attacks*:
-    (1) Need an exact biconditional functorial bridge between `MinusOne` and `One.Kernel`.
-    (2) `Aleph.Capacity.fin_pigeonhole` and `One.Dual.Cycle.ir1_does_not_determine_ir2` in source files
+    (1) Need an exact biconditional functorial bridge between `MinusOne` and `AlephCore.Kernel`.
+    (2) `Aleph.Capacity.fin_pigeonhole` and `AlephCore.Dual.Cycle.ir1_does_not_determine_ir2` in source files
         used `omega`, `funext`, and `Classical.choice`; rewriting on `↔` via `rw` silently introduces `propext`.
     (3) `PointedRelations.d2_initial` used `funext` via `hom_ext`.
   - *Blue repairs*:
@@ -784,7 +784,7 @@ theorem confrontation_lawvere_missing_image
 end MinusOne
 
 /-! ============================================================================
-    SECTION 2 : `MinusOne → One` — EXACT FUNCTORIAL BRIDGE, `One.Kernel` (IR-1),
+    SECTION 2 : `MinusOne → One` — EXACT FUNCTORIAL BRIDGE, `AlephCore.Kernel` (IR-1),
     AUTHORIZATION INCOMPLETENESS, & LAWVERE / PROJECTION SEPARATION
 ============================================================================ -/
 
@@ -792,7 +792,7 @@ namespace One
 
 open MinusOne
 
-/-- Functional `One.Kernel` obstruction: equal report, unequal demand. -/
+/-- Functional `AlephCore.Kernel` obstruction: equal report, unequal demand. -/
 def KernelO {X : Type u} {R : Type v} {Q : Type w}
     (pi : X → R) (need : X → Q) (a b : X) : Prop :=
   pi a = pi b ∧ need a ≠ need b
@@ -832,7 +832,7 @@ theorem joint_least {X : Type u} {R : Type v} {Q : Type w} {T : Type z}
     FiberConstant refined (Joint pi need) :=
   fun a b h => Prod.ext (hp a b h) (hd a b h)
 
-/-! ### 2.1 Exact Functorial Bridge: `MinusOne ↔ One.Kernel` -/
+/-! ### 2.1 Exact Functorial Bridge: `MinusOne ↔ AlephCore.Kernel` -/
 
 inductive BitGlue (X : Type u) : Port (X × Bool) → Port (X × Bool) → Prop where
   | sameState (x : X)   : BitGlue X ⟨(x, false), .adm⟩ ⟨(x, true), .adm⟩
@@ -978,10 +978,10 @@ private theorem bit_hasMiss_dem {X : Type u} (π q : X → Bool) (x y : X) (b : 
     change (if (if true then q x else π x) then Polarity.hit else Polarity.miss) = .miss
     rw [hq]; rfl
 
-/-- Exact Functorial Bridge (`MinusOne ↔ One.Kernel`):
+/-- Exact Functorial Bridge (`MinusOne ↔ AlephCore.Kernel`):
     For EVERY carrier `X` (including `Empty`), a `PrimitiveProjectionObstruction` in
     the Tier-1 coherent confrontation `bitConfrontation π q` exists IF AND ONLY IF
-    a `One.Kernel.KernelO` witness exists! Zero axioms (zero `propext`). -/
+    a `AlephCore.Kernel.KernelO` witness exists! Zero axioms (zero `propext`). -/
 theorem bitConfrontation_obstruction_iff_kernelO {X : Type u} (π q : X → Bool) :
     (∃ qp : Port (X × Bool), BitDem qp ∧
       PrimitiveProjectionObstruction (bitConfrontation π q) BitRep qp) ↔
@@ -1712,7 +1712,7 @@ namespace LiftForgetAndCohomology
 
 open MinusOne One
 
-/-! ### 5.1 Free Lift–Forget Word Algebra (`One.Dual.Words`) -/
+/-! ### 5.1 Free Lift–Forget Word Algebra (`AlephCore.Dual.Words`) -/
 
 inductive Op where | up | down deriving DecidableEq, Repr
 abbrev NF := Nat × Nat
@@ -2178,7 +2178,7 @@ theorem coupled_two_edge_nontrivial_kernels_sound :
     rw [h2, h1]
     rfl
   · cases s with
-    | mk atX u1 u2 =>
+    | mk atX Genesis u2 =>
       cases atX with
       | mk a b =>
         have ha : a = 0 := int_eq_zero_of_neg_natAbs_eq_zero a h2
@@ -2198,7 +2198,7 @@ namespace TOE
 
 open One LiftForgetAndCohomology
 
-/-! ### 6.1 Relativistic Path Reunion (`One.LocalCuts.reunion`) -/
+/-! ### 6.1 Relativistic Path Reunion (`AlephCore.LocalCuts.reunion`) -/
 
 def fits (a b : Int) : Prop :=
   ∃ start finish : Int, finish - start = a ∧ finish - start = b

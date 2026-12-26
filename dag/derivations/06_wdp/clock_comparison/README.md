@@ -4,11 +4,11 @@ The clock graph proves when local comparison records admit a common assignment
 of origins. DER-53 contains the first checked Lorentzian kinematics located in
 the current DAG and a checked finite geometric precursor to gravity.
 
-## From U0 to a clock
+## From Unpointed to a clock
 
 | Capability | Supplied presentation or witness |
 |---|---|
-| Distinction | C2's U0 supplies one orbit of a free involution. Choosing an end is an extra admission. Reusing a mark across occurrences is a further identity claim. |
+| Distinction | C2's Unpointed supplies one orbit of a free involution. Choosing an end is an extra admission. Reusing a mark across occurrences is a further identity claim. |
 | Succession | A local event carrier and directed succession relation. A `Tick` witnesses a specific registered edge. A path of these edges is one history. Recurrent updates and a nontrivial run have to be supplied. |
 | Readout | An `ObserverPacket` gives rational readings. The clock presentation requires readings to increase on registered edges. An agreed unit, calibration and stable rate are further assumptions. |
 | Retention | The observer's memory law recovers the stored reading. A witness can preserve the endpoint reports of a tick. Performed and accepted observations carry the packet's separate receipt and evaluator evidence. |
@@ -20,8 +20,8 @@ composition. Constrained observer descent builds a pointwise union when
 sections already agree, then checks target admissibility. Clock comparison
 instead allows a separate additive correction for each local reading scale.
 Pairwise solvability by independently chosen corrections supplies no agreement
-at the shared clock. Sources are [U0](../../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean),
-[U0 registration](../../08_spine/unnamed_structure/record/registration.md),
+at the shared clock. Sources are [Unpointed](../../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean),
+[Unpointed registration](../../08_spine/unnamed_structure/record/registration.md),
 [incidence identity](../../09_information/incidence_identity.md),
 [retention](../../../../lean4/WitnessedDifference/Observer.lean),
 [observer descent](../../../../fm/lean/Math/WitnessedDifference/ObserverDescent.lean)

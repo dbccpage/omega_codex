@@ -3727,7 +3727,7 @@
   },
   {
     "dag_id": "DER-800",
-    "code": "U0-UNNAMED-STRUCTURE",
+    "code": "Unpointed-UNNAMED-STRUCTURE",
     "statement_sha256": "6d85444f4f784362970dce23d7cd1e78899ba354226f56f94ec96ec46133a3e6",
     "primary": "group-theory",
     "secondary": [
@@ -3740,7 +3740,7 @@
   },
   {
     "dag_id": "DER-801",
-    "code": "U0-PRESENTATIONS",
+    "code": "Unpointed-PRESENTATIONS",
     "statement_sha256": "57c03f9acb8f5e4d60a33369d288442a63df8e8956862f2c89dac7851bc834bd",
     "primary": "group-theory",
     "secondary": [
@@ -3753,7 +3753,7 @@
   },
   {
     "dag_id": "DER-802",
-    "code": "U0-REBUILD",
+    "code": "Unpointed-REBUILD",
     "statement_sha256": "209b77dca89ba59f24a3fe46dac0fb59c2c57501c21b2c2aa993158068d1cf6c",
     "primary": "category-theory",
     "secondary": [
@@ -3766,7 +3766,7 @@
   },
   {
     "dag_id": "DER-803",
-    "code": "U0-ORIENTATION-PRICE",
+    "code": "Unpointed-ORIENTATION-PRICE",
     "statement_sha256": "4ff8f041dddfdcf627abadaf536c611c17dfc8d978c8f74dec7315d64e05db21",
     "primary": "logic",
     "secondary": [
@@ -3779,7 +3779,7 @@
   },
   {
     "dag_id": "DER-804",
-    "code": "U0-YARDSTICK",
+    "code": "Unpointed-YARDSTICK",
     "statement_sha256": "08c3a9101d5ed185c70d308716145e79e74ddc02c8dedfc0940a53f542b85bea",
     "primary": "order-theory",
     "secondary": [
@@ -3792,7 +3792,7 @@
   },
   {
     "dag_id": "DER-805",
-    "code": "U0-APART-FIRST",
+    "code": "Unpointed-APART-FIRST",
     "statement_sha256": "a26e0f95135d833d0a97b25d266a73ff40160db245552acad5cbe2fe57b0427a",
     "primary": "logic",
     "secondary": [
@@ -3805,7 +3805,7 @@
   },
   {
     "dag_id": "DER-806",
-    "code": "U0-APARTNESS-FIBRES",
+    "code": "Unpointed-APARTNESS-FIBRES",
     "statement_sha256": "86cc2217cbb9537aac0c348913c951cf23d7a3902b580f58410e84fc438f6ed9",
     "primary": "relational-structures",
     "secondary": [
@@ -3817,7 +3817,7 @@
   },
   {
     "dag_id": "DER-807",
-    "code": "U0-QUANTUM-FORK",
+    "code": "Unpointed-QUANTUM-FORK",
     "statement_sha256": "4ec7d9687bd84893ff2d0b63c1971355e70ef4cbdcc818247ae7b2b8f38c3995",
     "primary": "group-theory",
     "secondary": [
@@ -3830,7 +3830,7 @@
   },
   {
     "dag_id": "DER-808",
-    "code": "U0-HALF-EXCHANGE-EXTENSION",
+    "code": "Unpointed-HALF-EXCHANGE-EXTENSION",
     "statement_sha256": "9b33380443c61e4c3225d3e3a56a36a0fae6d30a4c8da399ffbd17ad9968a7d8",
     "primary": "group-theory",
     "secondary": [
@@ -3843,7 +3843,7 @@
   },
   {
     "dag_id": "DER-809",
-    "code": "U0-LOCAL-DIFFERENCE",
+    "code": "Unpointed-LOCAL-DIFFERENCE",
     "statement_sha256": "23671d3a0190794f9174efdca55aa153d18fe0bd457221f09b5f45cce172ebc4",
     "primary": "relational-structures",
     "secondary": [
@@ -3856,7 +3856,7 @@
   },
   {
     "dag_id": "DER-810",
-    "code": "U0-CONTEXTUAL-MODELS",
+    "code": "Unpointed-CONTEXTUAL-MODELS",
     "statement_sha256": "e6a9bb355d23edb46bfc7993f090239268ccc588b912e535de49ff41b5b3bb1a",
     "primary": "contextuality",
     "secondary": [
@@ -3869,7 +3869,7 @@
   },
   {
     "dag_id": "DER-811",
-    "code": "U0-REFLECTIVE",
+    "code": "Unpointed-REFLECTIVE",
     "statement_sha256": "d98489096c8fb8da9ae0cc0c53a1772684a9950b1f61af893bc52012c4655011",
     "primary": "type-theory",
     "secondary": [
@@ -3882,7 +3882,7 @@
   },
   {
     "dag_id": "DER-812",
-    "code": "U0-REFLECTION-BRIDGES",
+    "code": "UNPOINTED-REFLECTION-BRIDGES",
     "statement_sha256": "5f18a58c4b46d5ddf8496b276b60cf290e0d10df7dea65a887617ce27bfcf274",
     "primary": "logic",
     "secondary": [
@@ -4424,7 +4424,7 @@
     ],
     "role": "characterization",
     "slug": "two-ended-inscription-denotation",
-    "rationale": "The literal inscription denotes an exchange class on a supplied two-point carrier or U0 presentation. The license to supply that occurrence remains OWE-05."
+    "rationale": "The literal inscription denotes an exchange class on a supplied two-point carrier or Unpointed presentation. The license to supply that occurrence remains OWE-05."
   },
   {
     "dag_id": "DER-9144",
@@ -8617,7 +8617,7 @@
   },
   {
     "dag_id": "DER-14100",
-    "code": "LEFT-TAIL-STAGE1-U0-MINIMALITY",
+    "code": "LEFT-TAIL-STAGE1-Unpointed-MINIMALITY",
     "statement_sha256": "47ed73efaee08866bde8383aebb765bc15d5d9e87af653f100da615566aa3ffc",
     "primary": "proof-theory",
     "secondary": [
@@ -23752,7 +23752,7 @@
     ],
     "role": "supplied-terms",
     "slug": "oriented-off-diagonal-witness",
-    "rationale": "The directed route supplies a related pair of distinct positions and a carrier. The U0 route reaches the oriented comparison after selection."
+    "rationale": "The directed route supplies a related pair of distinct positions and a carrier. The Unpointed route reaches the oriented comparison after selection."
   },
   {
     "dag_id": "OWE-03",

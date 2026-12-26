@@ -8,7 +8,7 @@ Suppose $R(a,b)$ and $R$ is irreflexive. If $a=b$, substitution gives $R(a,a)$, 
 
 ## Holds On (Terms)
 
-The first assertion consumes a host type, its equality, an irreflexive relation, a witnessed ordered pair and Lean’s existing Boolean constructors. A third point is allowed. The stronger partner presentation `Unnamed.U0` supplies a fixed-point-free exchange and an inhabited orbit that covers the carrier. The set of ordered representatives of an unordered pair and the quotient identifying their reversals are further host constructions. The witnesses in propositional existence statements do not in general yield a uniform executable decoder.
+The first assertion consumes a host type, its equality, an irreflexive relation, a witnessed ordered pair and Lean’s existing Boolean constructors. A third point is allowed. The stronger partner presentation `Unnamed.Unpointed` supplies a fixed-point-free exchange and an inhabited orbit that covers the carrier. The set of ordered representatives of an unordered pair and the quotient identifying their reversals are further host constructions. The witnesses in propositional existence statements do not in general yield a uniform executable decoder.
 
 ## Discharges / Extends
 

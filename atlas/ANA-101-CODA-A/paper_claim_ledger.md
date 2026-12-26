@@ -3,7 +3,7 @@ Claim Ledger — CODA-A: Residuals of Projections, Kernels, and Cokernels
 
 **Paper Title:** `CODA-A: Residuals of Projections, Kernels, and Cokernels — The Anomalon as a Typed Leftover`
 **Paper Key:** `omega_engine_atlas/coda_atlas/F005_coda/a`
-**Paper Identity:** `CODA-A` (`coda_a.md`, version: `v0.1.0`)
+**Paper Identity:** `CODA-A` (`paper.md`, version: `v0.1.0`)
 **Date:** `2026-09-28`
 
 This ledger records of all definitions, theorems, scope fences, and computational procedures in `CODA-A` with their governing hypotheses, formal proof locations, mechanization status, and non-claims.

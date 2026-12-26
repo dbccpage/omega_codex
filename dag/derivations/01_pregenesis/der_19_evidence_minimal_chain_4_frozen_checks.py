@@ -6,7 +6,7 @@ Pinned commits:
   B (theory_of_finite_quantum_mechanics): e45ed2e133920aa3790af8c5e072ee9829898490
   omega_codex: e21b785626ff8d0231a53409c76fe4e7a57cd59d
 
-Enumerates successors for small regimes (mark alone, R1, R2L, R2F, closed U0,
+Enumerates successors for small regimes (mark alone, R1, R2L, R2F, closed Unpointed,
 and Horizon budget worlds) under each unfreezing option, and checks F1-frozen
 (no single successor is forced) vs F2-frozen (no successor is possible),
 plus unpriced vs priced container countermodels.
@@ -266,17 +266,17 @@ def main() -> None:
 
     # [2] Check WDP-CH03-P03 surviving tie under Pi_3 = (c_wit, c_ret, c_op, c_id)
     print("[2] WDP-CH03-P03 SURVIVING TIE CHECK UNDER PRICED LEDGER Pi_3 AND mu2")
-    U0 = Regime(2, (1,), ((0, (1,)),), (), ((0, 1),))
+    Unpointed = Regime(2, (1,), ((0, (1,)),), (), ((0, 1),))
     U1 = Regime(2, (1,), ((0, (0,)),), (), ((0, 1),))
     pi3_U0 = (1, 1, 1, 0)  # 1 witness, 1 retained bit, 1 unary op, 0 extra carrier ids
     pi3_U1 = (1, 1, 1, 0)
-    assert U0 != U1
+    assert Unpointed != U1
     assert pi3_U0 == pi3_U1
-    assert are_isomorphic(U0, U1) is True
-    print(f"  U0 = {U0}, mu2 = (2, {len(contexts_of(U0))}), Pi_3 = {pi3_U0}")
+    assert are_isomorphic(Unpointed, U1) is True
+    print(f"  Unpointed = {Unpointed}, mu2 = (2, {len(contexts_of(Unpointed))}), Pi_3 = {pi3_U0}")
     print(f"  U1 = {U1}, mu2 = (2, {len(contexts_of(U1))}), Pi_3 = {pi3_U1}")
-    print(f"  U0 != U1: {U0 != U1}, Pi_3(U0) == Pi_3(U1): {pi3_U0 == pi3_U1}, are_isomorphic(U0, U1): {are_isomorphic(U0, U1)}")
-    print("  Result: Pricing alone leaves concrete state selection F1-frozen between U0 and U1.")
+    print(f"  Unpointed != U1: {Unpointed != U1}, Pi_3(Unpointed) == Pi_3(U1): {pi3_U0 == pi3_U1}, are_isomorphic(Unpointed, U1): {are_isomorphic(Unpointed, U1)}")
+    print("  Result: Pricing alone leaves concrete state selection F1-frozen between Unpointed and U1.")
     print()
 
     # [3] Question 3 Countermodels: Unpriced containers whose successor is forced (not F1-frozen, not F2-frozen)
@@ -303,7 +303,7 @@ def main() -> None:
         return [r2] if (r2 is not None and separable(r2, ti, tj)) else []
 
     u2_succ = unpriced_canonical_grammar_responses(R2L)
-    assert len(u2_succ) == 1 and u2_succ[0] == U0
+    assert len(u2_succ) == 1 and u2_succ[0] == Unpointed
     print(f"  Countermodel U2 (unpriced canonical-grammar Regime on R2L): "
           f"distinct_succ(R2L) = {u2_succ} (count={len(u2_succ)}) -> not F1-frozen, not F2-frozen")
     print()

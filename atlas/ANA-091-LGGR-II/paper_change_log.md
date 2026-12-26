@@ -1,6 +1,6 @@
 # Change log — lggr_ii_organizational_gluing
 
-**File:** `lggr_ii_organizational_gluing_change_log.md`  
+**File:** `paper_change_log.md`  
 **Package:** `parts/lggr_ii_organizational_gluing`  
 **Status:** Active  
 **Date:** 2026-10-15
@@ -28,7 +28,7 @@ This note does not mint a DOI. The DOI remains `10.5281/zenodo.22882042`.
 
 ## 2026-10-10 — Review remediation and release consistency audit
 
-- Corrected the abstract wording in `lggr_ii_organizational_gluing.md` to state product sufficiency ($R_3 = E_1 E_2 \iff E_G = E_1 E_2$) and formalize the carrier obstruction as the standard requirement that functions descending to equivalence classes respect their identifications.
+- Corrected the abstract wording in `paper.md` to state product sufficiency ($R_3 = E_1 E_2 \iff E_G = E_1 E_2$) and formalize the carrier obstruction as the standard requirement that functions descending to equivalence classes respect their identifications.
 - Hardened `EvaluatorGluingDefect` by materializing `local_evaluator_passes` as an immutable tuple upon initialization before validation, preventing post-validation mutation and avoiding duplicate iterator consumption.
 - Hardened `negative_defect_witness` to fail closed if local product fails to transport or if the returned witness defect is not `-1`.
 - Eliminated platform-dependent compiler triple embedding (`x86_64-w64-windows-gnu`) from `lean4/axiom_report.txt`, normalized compiler toolchain checks, and separated declaration/axiom validation to verify all 18 declarations uniquely without accepting duplicate reports.

@@ -1,9 +1,9 @@
-import Aleph.«1.1.0.0.127.OmegaOneHandoff»
-import Aleph.«1.1.0.0.128.OmegaOnePaths»
+import Aleph.«1.1.0.0.127.OmegaHandoff»
+import Aleph.«1.1.0.0.128.OmegaPaths»
 import Aleph.«1.1.0.0.168.Succession»
 
 /-!
-Absorbed from `fm/lean/AnomalonCosmos/WitnessedDifference/OmegaOneSubstitution.lean` at `4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4`.
+Absorbed from `fm/lean/AnomalonCosmos/WitnessedDifference/OmegaSubstitution.lean` at `4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4`.
 Declarations keep their statements. Imports of retired modules name the current owner.
 -/
 
@@ -11,7 +11,7 @@ Declarations keep their statements. Imports of retired modules name the current 
 /-!
 # Substitution along a witnessed renaming
 
-Extends `OmegaOnePaths` with substitution along a renaming `σ : α → β` between
+Extends `OmegaPaths` with substitution along a renaming `σ : α → β` between
 presentations of an agreed edge.
 
 - When `σ` keeps the two endpoints distinct (`σ p.1 ≠ σ p.2`), `mark`, `edge`,
@@ -23,11 +23,11 @@ presentations of an agreed edge.
   `whole`), irreflexive crossings `IrreflAlong`, and the path checker fail.
 -/
 set_option autoImplicit false
-namespace WitnessedDifference.OmegaOneSubstitution
+namespace WitnessedDifference.OmegaSubstitution
 
 open WitnessedDifference (FinitePath)
-open WitnessedDifference.OmegaOneHandoff (Sheet Matches ExactRoster MarkTerms accepts edge_iff whole_iff)
-open WitnessedDifference.OmegaOnePaths
+open WitnessedDifference.OmegaHandoff (Sheet Matches ExactRoster MarkTerms accepts edge_iff whole_iff)
+open WitnessedDifference.OmegaPaths
   (IsEnd EndOf CategoryOn historyCategory endpointCategory forget single extend endpoint_reading_iff roundTrip)
 
 /-! ## Part A: Parametric endpoint and path substitution -/
@@ -316,7 +316,7 @@ theorem renamed_roundTrip_readings {α β : Type} (σ : α → β) {p : α × α
     cases h
   · rfl
 
-/-! ## Part B: Sheet-level substitution on `OmegaOneHandoff.Sheet` -/
+/-! ## Part B: Sheet-level substitution on `OmegaHandoff.Sheet` -/
 
 def renameSheet (σ : Nat → Nat) (s : Sheet) : Sheet :=
   { s with
@@ -989,4 +989,4 @@ theorem diagnoseSubst_none_agrees_with_pathVerdict
 #print axioms checkStepDistinct_iff_readPath_isSome
 #print axioms diagnoseSubst_none_agrees_with_pathVerdict
 
-end WitnessedDifference.OmegaOneSubstitution
+end WitnessedDifference.OmegaSubstitution

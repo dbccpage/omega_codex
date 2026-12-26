@@ -528,7 +528,7 @@
     "source": "19L57G1@217130a:research/uncollapse/lean/ResearchUncollapse.lean:separable_unadmitted",
     "kind": "audit",
     "status": "lean_proved",
-    "statement": "separable ranges over bare naturals: separable U0 0 99 holds with 99 unadmitted.",
+    "statement": "separable ranges over bare naturals: separable Unpointed 0 99 holds with 99 unadmitted.",
     "admissions": [],
     "omega_counterpart": {
      "kind": "lean_decl",

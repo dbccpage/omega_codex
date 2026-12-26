@@ -9,4 +9,4 @@ The [Core Lean package](lean4/README.md) contains an integer gate model, a size-
 
 ## Shared use
 
-The [GR section](../000_general_relativity/paper.md#two-ships-and-the-limits-of-reconstruction) and [TFQM section](../010_theory_of_finite_quantum_mechanics/paper.md#which-records-survive-composition) use the [same checks](../010_theory_of_finite_quantum_mechanics/ONE_PHYSICS.md). The three Lean files are import-only shims. Their implementations live in [Aleph](../../../../fm/lean/Aleph).
+The [GR section](../000_general_relativity/paper.md#two-ships-and-the-limits-of-reconstruction) and [TFQM section](../010_theory_of_finite_quantum_mechanics/paper.md#which-records-survive-composition) use the [same checks](../010_theory_of_finite_quantum_mechanics/ALEPH_PHYSICS.md). The three Lean files are import-only shims. Their implementations live in [Aleph](../../../../fm/lean/Aleph).

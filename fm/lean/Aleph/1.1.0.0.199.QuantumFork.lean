@@ -8,7 +8,7 @@ open scoped WitnessedDifference.DropOneImports
 open WitnessedDifference.DropOneImports (scaledSwapG halfStep1 gaussian_half_steps)
 
 /-- The square would act on the very same carrier as the partner map. -/
-theorem no_internal_half_exchange (p : U0) :
+theorem no_internal_half_exchange (p : Unpointed) :
     ¬ ∃ r : p.H → p.H, ∀ x, r (r x) = p.ends.swap x := by
   rintro ⟨r, square⟩
   obtain ⟨a, cover⟩ := p.ends.oneOrbit
@@ -31,7 +31,7 @@ theorem four_point_half_exchange :
 
 /-- Cost is the number of carrier elements. Compare injective embeddings
 into arbitrary types with a self-map whose square restricts to the exchange. -/
-theorem half_exchange_needs_four (p : U0) {Y : Type} (j : p.H → Y)
+theorem half_exchange_needs_four (p : Unpointed) {Y : Type} (j : p.H → Y)
     (inj : ∀ x y, j x = j y → x = y) (r : Y → Y)
     (square : ∀ x, r (r (j x)) = j (p.ends.swap x)) :
     ∃ a b c d : Y, a ≠ b ∧ a ≠ c ∧ a ≠ d ∧ b ≠ c ∧ b ≠ d ∧ c ≠ d := by

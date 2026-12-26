@@ -588,11 +588,11 @@ atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/docs/cutover_runbook.md	a
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/docs/provenance_crosswalk.md	atlas-archive		no-direct-reference		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/docs/provenance_crosswalk.tsv	atlas-archive		no-direct-reference		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/docs/refuted_and_open_register.md	atlas-archive		no-direct-reference		
-atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/docs/u0_decision_memory/README.md	atlas-archive		no-direct-reference		
-atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/docs/u0_decision_memory/consultations.json	atlas-archive		no-direct-reference		
-atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/docs/u0_decision_memory/receipt.json	atlas-archive		no-direct-reference		
-atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/docs/u0_decision_memory/reference_review.json	atlas-archive		no-direct-reference		
-atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/docs/u0_decision_memory/replay.py	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/docs/decision_memory/README.md	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/docs/decision_memory/consultations.json	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/docs/decision_memory/receipt.json	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/docs/decision_memory/reference_review.json	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/docs/decision_memory/replay.py	atlas-archive		no-direct-reference		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/docs/worked_examples_appendix.md	atlas-archive		no-direct-reference		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/README.md	atlas-archive		no-direct-reference		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/foundations/genesis_19L57G1.md	atlas-archive		no-direct-reference		
@@ -34455,7 +34455,7 @@ dag/derivations/02_genesis_original_open/owe05_occurrence.md	derivations		no-dir
 dag/derivations/02_genesis_original_open/receipt_travel.md	derivations		no-direct-reference		
 dag/derivations/02_genesis_original_open/responding_party.md	derivations		no-direct-reference		
 dag/derivations/02_genesis_original_open/stopped_search_completion.md	derivations		no-direct-reference		
-dag/derivations/02_genesis_original_open/u0_record_carrier.md	derivations		no-direct-reference		
+dag/derivations/02_genesis_original_open/record_carrier.md	derivations		no-direct-reference		
 dag/derivations/02_genesis_original_open/update_at_z.md	derivations		no-direct-reference		
 dag/derivations/03_finite_obstruction/.gitkeep	derivations		no-direct-reference		
 dag/derivations/03_finite_obstruction/CLAIM_LEDGER.md	derivations		no-direct-reference		
@@ -35122,7 +35122,7 @@ dag/derivations/06_wdp/lggr_cochain_recovery/execution/source_custody_check.json
 dag/derivations/06_wdp/lggr_cochain_recovery/execution/summary.json	derivations		direct-reference	DER-51,DER-114,DER-214	algebraic-topology,chain-complexes,graph-theory,graph-trees,optimization,sets-and-relations
 dag/derivations/06_wdp/lggr_cochain_recovery/execution/workspace_build.txt	derivations		no-direct-reference		
 dag/derivations/06_wdp/lggr_cochain_recovery/inputs.json	derivations		direct-reference	DER-51,DER-114,DER-214	algebraic-topology,chain-complexes,graph-theory,graph-trees,optimization,sets-and-relations
-dag/derivations/06_wdp/lggr_cochain_recovery/inputs_u0_relocation.json	derivations		no-direct-reference		
+dag/derivations/06_wdp/lggr_cochain_recovery/inputs_relocation.json	derivations		no-direct-reference		
 dag/derivations/06_wdp/lggr_cochain_recovery/recovery.json	derivations		direct-reference	DER-51,DER-114,DER-214	algebraic-topology,chain-complexes,graph-theory,graph-trees,optimization,sets-and-relations
 dag/derivations/06_wdp/lggr_cochain_recovery/source/examples/budget_exact_cochain.json	derivations		no-direct-reference		
 dag/derivations/06_wdp/lggr_cochain_recovery/source/examples/triangle_filled.json	derivations		no-direct-reference		
@@ -35168,7 +35168,7 @@ dag/derivations/06_wdp/lggr_transport_recovery/execution/statements.txt	derivati
 dag/derivations/06_wdp/lggr_transport_recovery/execution/summary.json	derivations		direct-reference	DER-38,DER-208	category-theory,chain-complexes,finite-state-behavior,inequalities,linear-algebra
 dag/derivations/06_wdp/lggr_transport_recovery/execution/workspace.txt	derivations		no-direct-reference		
 dag/derivations/06_wdp/lggr_transport_recovery/inputs.json	derivations		direct-reference	DER-38,DER-208	category-theory,chain-complexes,finite-state-behavior,inequalities,linear-algebra
-dag/derivations/06_wdp/lggr_transport_recovery/inputs_u0_relocation.json	derivations		no-direct-reference		
+dag/derivations/06_wdp/lggr_transport_recovery/inputs_relocation.json	derivations		no-direct-reference		
 dag/derivations/06_wdp/lggr_transport_recovery/recovery.json	derivations		direct-reference	DER-38,DER-208	category-theory,chain-complexes,finite-state-behavior,inequalities,linear-algebra
 dag/derivations/06_wdp/lggr_transport_recovery/source/examples/faithful_transport.json	derivations		no-direct-reference		
 dag/derivations/06_wdp/lggr_transport_recovery/source/examples/lossy_transport.json	derivations		no-direct-reference		
@@ -35990,7 +35990,7 @@ dag/derivations/08_succession/lggr_history_recovery/execution/summary.json	deriv
 dag/derivations/08_succession/lggr_history_recovery/execution/workspace.txt	derivations		no-direct-reference		
 dag/derivations/08_succession/lggr_history_recovery/execution/wrong_telescope_sign.txt	derivations		no-direct-reference		
 dag/derivations/08_succession/lggr_history_recovery/inputs.json	derivations		direct-reference	DER-208	finite-state-behavior,inequalities
-dag/derivations/08_succession/lggr_history_recovery/inputs_u0_relocation.json	derivations		no-direct-reference		
+dag/derivations/08_succession/lggr_history_recovery/inputs_relocation.json	derivations		no-direct-reference		
 dag/derivations/08_succession/lggr_history_recovery/recovery.json	derivations		direct-reference	DER-208	finite-state-behavior,inequalities
 dag/derivations/08_succession/lggr_history_recovery/source/examples/bad_history.json	derivations		no-direct-reference		
 dag/derivations/08_succession/lggr_history_recovery/source/examples/refined_reports.json	derivations		no-direct-reference		
@@ -36611,7 +36611,7 @@ dag/derivations/09_information/f2_score_bounds/axioms.txt	derivations		no-direct
 dag/derivations/09_information/f2_score_bounds/comparison.tsv	derivations		no-direct-reference		
 dag/derivations/09_information/f2_score_bounds/lean.json	derivations		direct-reference	DER-9705	inequalities,ordered-fields,real-analysis
 dag/derivations/09_information/f2_score_bounds/sources.json	derivations		no-direct-reference		
-dag/derivations/09_information/f2_score_bounds/sources_u0_relocation.json	derivations		no-direct-reference		
+dag/derivations/09_information/f2_score_bounds/sources_relocation.json	derivations		no-direct-reference		
 dag/derivations/09_information/f2_score_bounds/theorem_types.txt	derivations		no-direct-reference		
 dag/derivations/09_information/f3_activation_numerics.md	derivations		direct-reference	DER-9132	optimization,ordered-fields,real-analysis
 dag/derivations/09_information/f3_main_integration/README.md	derivations		direct-reference	DER-9132	optimization,ordered-fields,real-analysis
@@ -36795,7 +36795,7 @@ dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_91
 dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9122_numerical_execution.txt	derivations		no-direct-reference		
 dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9122_source_custody.json	derivations		no-direct-reference		
 dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_der_9122_validation.json	derivations		no-direct-reference		
-dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_lggr_minimax_recovery_integration_inputs_u0_relocation.json	derivations		no-direct-reference		
+dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_lggr_minimax_recovery_integration_inputs_relocation.json	derivations		no-direct-reference		
 dag/derivations/09_information/lggr_finite_decoder_recovery/README.md	derivations		direct-reference	DER-11	finite-state-behavior,sets-and-relations
 dag/derivations/09_information/lggr_finite_decoder_recovery/execution/atlas.txt	derivations		no-direct-reference		
 dag/derivations/09_information/lggr_finite_decoder_recovery/execution/audit.txt	derivations		no-direct-reference		
@@ -36936,7 +36936,7 @@ dag/derivations/09_information/lggr_i_p3_reference_engine/execution/prerequisite
 dag/derivations/09_information/lggr_i_p3_reference_engine/host_adaptations.md	derivations		direct-reference	DER-9131	finite-state-behavior,formal-verification
 dag/derivations/09_information/lggr_i_p3_reference_engine/original_reference.json	derivations		direct-reference	DER-9131	finite-state-behavior,formal-verification
 dag/derivations/09_information/lggr_i_p3_reference_engine/p3_integration_source_custody.json	derivations		no-direct-reference		
-dag/derivations/09_information/lggr_i_p3_reference_engine/p3_integration_source_custody_u0_relocation.json	derivations		no-direct-reference		
+dag/derivations/09_information/lggr_i_p3_reference_engine/p3_integration_source_custody_relocation.json	derivations		no-direct-reference		
 dag/derivations/09_information/lggr_i_p3_reference_engine/proof_reuse.json	derivations		direct-reference	DER-9131	finite-state-behavior,formal-verification
 dag/derivations/09_information/lggr_i_p3_reference_engine/remote_correspondence.json	derivations		direct-reference	DER-9131	finite-state-behavior,formal-verification
 dag/derivations/09_information/lggr_i_p3_reference_engine/source_custody.json	derivations		direct-reference	DER-9131	finite-state-behavior,formal-verification
@@ -36981,7 +36981,7 @@ dag/derivations/09_information/lggr_minimax_recovery/execution/validation.json	d
 dag/derivations/09_information/lggr_minimax_recovery/execution/workspace.txt	derivations		no-direct-reference		
 dag/derivations/09_information/lggr_minimax_recovery/inputs.json	derivations		direct-reference	DER-219	inequalities,information-theory,optimization
 dag/derivations/09_information/lggr_minimax_recovery/integration_inputs.json	derivations		no-direct-reference		
-dag/derivations/09_information/lggr_minimax_recovery/integration_inputs_u0_relocation.json	derivations		no-direct-reference		
+dag/derivations/09_information/lggr_minimax_recovery/integration_inputs_relocation.json	derivations		no-direct-reference		
 dag/derivations/09_information/lggr_minimax_recovery/recovery.json	derivations		direct-reference	DER-219	inequalities,information-theory,optimization
 dag/derivations/09_information/lggr_minimax_recovery/source/rust/minimax.rs	derivations		no-direct-reference		
 dag/derivations/09_information/lggr_minimax_recovery/source_custody.json	derivations		direct-reference	DER-219	inequalities,information-theory,optimization
@@ -37026,7 +37026,7 @@ dag/derivations/09_information/lggr_rational_duality/execution/validation.json	d
 dag/derivations/09_information/lggr_rational_duality/execution/workspace.txt	derivations		no-direct-reference		
 dag/derivations/09_information/lggr_rational_duality/execution/zero_gap_weakened.txt	derivations		no-direct-reference		
 dag/derivations/09_information/lggr_rational_duality/inputs.json	derivations		direct-reference	DER-115	formal-verification,linear-algebra,optimization
-dag/derivations/09_information/lggr_rational_duality/inputs_u0_relocation.json	derivations		no-direct-reference		
+dag/derivations/09_information/lggr_rational_duality/inputs_relocation.json	derivations		no-direct-reference		
 dag/derivations/09_information/lggr_rational_duality/recovery.json	derivations		direct-reference	DER-115	formal-verification,linear-algebra,optimization
 dag/derivations/09_information/lggr_rational_duality/source/rust/lib.rs	derivations		no-direct-reference		
 dag/derivations/09_information/lggr_rational_duality/source/rust/linear.rs	derivations		no-direct-reference		
@@ -76093,38 +76093,38 @@ fm/lean/AnomalonCosmos/TheLibraryOfBabel/cosmos_dag/build_cosmos_dag.py	lean		no
 fm/lean/AnomalonCosmos/TokenFrontier.lean	lean	pascal-case	direct-reference	DER-24395,OWE-4395	elementary-number-theory,inequalities
 fm/lean/AnomalonCosmos/TriggerNotLicense.lean	lean	pascal-case	direct-reference	DER-24401,OWE-4401	finite-state-behavior,formal-verification
 fm/lean/AnomalonCosmos/TypedPacketShadow.lean	lean	pascal-case	direct-reference	DER-24402,OWE-4402	information-theory,sets-and-relations
-fm/lean/AnomalonCosmos/U0/BoundaryWeights.lean	lean	pascal-case	direct-reference	DER-91	algebraic-topology,chain-complexes
-fm/lean/AnomalonCosmos/U0/ClosureContinuation.lean	lean	pascal-case	direct-reference	DER-16405	group-theory,order-theory,relational-structures
-fm/lean/AnomalonCosmos/U0/ConcernRetake.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/U0/CueWindows.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/U0/DecisionMemory.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/U0/FactorDomainsCompat.lean	lean	pascal-case	direct-reference	DER-11	finite-state-behavior,sets-and-relations
-fm/lean/AnomalonCosmos/U0/InterpreterLimits.lean	lean	pascal-case	direct-reference	DER-17	finite-state-behavior,formal-verification,logic
-fm/lean/AnomalonCosmos/U0/KeepEndorsement.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/U0/NetworkFidelity.lean	lean	pascal-case	direct-reference	DER-132	category-theory,graph-theory,group-theory
-fm/lean/AnomalonCosmos/U0/ObsDescentBridge.lean	lean	pascal-case	direct-reference	DER-05	relational-structures,universal-algebra
-fm/lean/AnomalonCosmos/U0/Observation.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/U0/ObservationCompat.lean	lean	pascal-case	direct-reference	DER-05	relational-structures,universal-algebra
-fm/lean/AnomalonCosmos/U0/ObserverPairsCompat.lean	lean	pascal-case	direct-reference	DER-16400	sets-and-relations,universal-algebra
-fm/lean/AnomalonCosmos/U0/Participation.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/U0/PassageAttachment.lean	lean	pascal-case	direct-reference	DER-17119	finite-state-behavior,graph-theory
-fm/lean/AnomalonCosmos/U0/PointedOccurrence.lean	lean	pascal-case	direct-reference	DER-102	category-theory,relational-structures
-fm/lean/AnomalonCosmos/U0/PointedOccurrenceCompat.lean	lean	pascal-case	direct-reference	DER-102	category-theory,relational-structures
-fm/lean/AnomalonCosmos/U0/PrimitiveWitness.lean	lean	pascal-case	direct-reference	DER-01	group-theory,relational-structures
-fm/lean/AnomalonCosmos/U0/PrimitiveWitnessCompat.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/U0/README.md	lean		no-direct-reference		
-fm/lean/AnomalonCosmos/U0/ReadingFClasses.lean	lean	pascal-case	direct-reference	DER-16534,OWE-6191	discrete-optimization,formal-verification,relational-structures
-fm/lean/AnomalonCosmos/U0/RelativeCompressionCompat.lean	lean	pascal-case	direct-reference	OWE-3568	information-theory,sets-and-relations
-fm/lean/AnomalonCosmos/U0/ReportCollision.lean	lean	pascal-case	direct-reference	DER-04	group-theory,relational-structures
-fm/lean/AnomalonCosmos/U0/ReportCollisionCompat.lean	lean	pascal-case	direct-reference	DER-04	group-theory,relational-structures
-fm/lean/AnomalonCosmos/U0/ResponsePrices.lean	lean	pascal-case	direct-reference	DER-16534	formal-verification,relational-structures
-fm/lean/AnomalonCosmos/U0/StageRefinementCompat.lean	lean	pascal-case	direct-reference	DER-05	relational-structures,universal-algebra
-fm/lean/AnomalonCosmos/U0/SuccessionDuration.lean	lean	pascal-case	direct-reference	DER-134	enumeration,finite-state-behavior,order-theory
-fm/lean/AnomalonCosmos/U0/SupplyAndDemand.lean	lean	pascal-case	direct-reference	DER-16822	finite-state-behavior,logic
-fm/lean/AnomalonCosmos/U0/ThreePointMapInvalidation.lean	lean	pascal-case	direct-reference	DER-16405	group-theory,order-theory,relational-structures
-fm/lean/AnomalonCosmos/U0/TransportObstruction.lean	lean	pascal-case	direct-reference	DER-133	discrete-optimization,graph-theory,group-theory
-fm/lean/AnomalonCosmos/U0/U0Beginning.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/U0/WindowCapacity.lean	lean	pascal-case	direct-reference	DER-24263	enumeration,proof-theory,sets-and-relations
+fm/lean/AnomalonCosmos/Unpointed/BoundaryWeights.lean	lean	pascal-case	direct-reference	DER-91	algebraic-topology,chain-complexes
+fm/lean/AnomalonCosmos/Unpointed/ClosureContinuation.lean	lean	pascal-case	direct-reference	DER-16405	group-theory,order-theory,relational-structures
+fm/lean/AnomalonCosmos/Unpointed/ConcernRetake.lean	lean	pascal-case	no-direct-reference		
+fm/lean/AnomalonCosmos/Unpointed/CueWindows.lean	lean	pascal-case	no-direct-reference		
+fm/lean/AnomalonCosmos/Unpointed/DecisionMemory.lean	lean	pascal-case	no-direct-reference		
+fm/lean/AnomalonCosmos/Unpointed/FactorDomainsCompat.lean	lean	pascal-case	direct-reference	DER-11	finite-state-behavior,sets-and-relations
+fm/lean/AnomalonCosmos/Unpointed/InterpreterLimits.lean	lean	pascal-case	direct-reference	DER-17	finite-state-behavior,formal-verification,logic
+fm/lean/AnomalonCosmos/Unpointed/KeepEndorsement.lean	lean	pascal-case	no-direct-reference		
+fm/lean/AnomalonCosmos/Unpointed/NetworkFidelity.lean	lean	pascal-case	direct-reference	DER-132	category-theory,graph-theory,group-theory
+fm/lean/AnomalonCosmos/Unpointed/ObsDescentBridge.lean	lean	pascal-case	direct-reference	DER-05	relational-structures,universal-algebra
+fm/lean/AnomalonCosmos/Unpointed/Observation.lean	lean	pascal-case	no-direct-reference		
+fm/lean/AnomalonCosmos/Unpointed/ObservationCompat.lean	lean	pascal-case	direct-reference	DER-05	relational-structures,universal-algebra
+fm/lean/AnomalonCosmos/Unpointed/ObserverPairsCompat.lean	lean	pascal-case	direct-reference	DER-16400	sets-and-relations,universal-algebra
+fm/lean/AnomalonCosmos/Unpointed/Participation.lean	lean	pascal-case	no-direct-reference		
+fm/lean/AnomalonCosmos/Unpointed/PassageAttachment.lean	lean	pascal-case	direct-reference	DER-17119	finite-state-behavior,graph-theory
+fm/lean/AnomalonCosmos/Unpointed/PointedOccurrence.lean	lean	pascal-case	direct-reference	DER-102	category-theory,relational-structures
+fm/lean/AnomalonCosmos/Unpointed/PointedOccurrenceCompat.lean	lean	pascal-case	direct-reference	DER-102	category-theory,relational-structures
+fm/lean/AnomalonCosmos/Unpointed/PrimitiveWitness.lean	lean	pascal-case	direct-reference	DER-01	group-theory,relational-structures
+fm/lean/AnomalonCosmos/Unpointed/PrimitiveWitnessCompat.lean	lean	pascal-case	no-direct-reference		
+fm/lean/AnomalonCosmos/Unpointed/README.md	lean		no-direct-reference		
+fm/lean/AnomalonCosmos/Unpointed/ReadingFClasses.lean	lean	pascal-case	direct-reference	DER-16534,OWE-6191	discrete-optimization,formal-verification,relational-structures
+fm/lean/AnomalonCosmos/Unpointed/RelativeCompressionCompat.lean	lean	pascal-case	direct-reference	OWE-3568	information-theory,sets-and-relations
+fm/lean/AnomalonCosmos/Unpointed/ReportCollision.lean	lean	pascal-case	direct-reference	DER-04	group-theory,relational-structures
+fm/lean/AnomalonCosmos/Unpointed/ReportCollisionCompat.lean	lean	pascal-case	direct-reference	DER-04	group-theory,relational-structures
+fm/lean/AnomalonCosmos/Unpointed/ResponsePrices.lean	lean	pascal-case	direct-reference	DER-16534	formal-verification,relational-structures
+fm/lean/AnomalonCosmos/Unpointed/StageRefinementCompat.lean	lean	pascal-case	direct-reference	DER-05	relational-structures,universal-algebra
+fm/lean/AnomalonCosmos/Unpointed/SuccessionDuration.lean	lean	pascal-case	direct-reference	DER-134	enumeration,finite-state-behavior,order-theory
+fm/lean/AnomalonCosmos/Unpointed/SupplyAndDemand.lean	lean	pascal-case	direct-reference	DER-16822	finite-state-behavior,logic
+fm/lean/AnomalonCosmos/Unpointed/ThreePointMapInvalidation.lean	lean	pascal-case	direct-reference	DER-16405	group-theory,order-theory,relational-structures
+fm/lean/AnomalonCosmos/Unpointed/TransportObstruction.lean	lean	pascal-case	direct-reference	DER-133	discrete-optimization,graph-theory,group-theory
+fm/lean/AnomalonCosmos/Unpointed/Beginning.lean	lean	pascal-case	no-direct-reference		
+fm/lean/AnomalonCosmos/Unpointed/WindowCapacity.lean	lean	pascal-case	direct-reference	DER-24263	enumeration,proof-theory,sets-and-relations
 fm/lean/AnomalonCosmos/U1/19L57G1/.gitattributes	lean		no-direct-reference		
 fm/lean/AnomalonCosmos/U1/19L57G1/Answers.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/AnomalonCosmos/U1/19L57G1/Attachment.lean	lean	mixed-or-other	direct-reference	DER-44970	graph-trees,group-theory
@@ -76520,9 +76520,9 @@ fm/lean/AnomalonCosmos/WitnessedDifference/ObstructionProtocolWitnesses.lean	lea
 fm/lean/AnomalonCosmos/WitnessedDifference/ObstructionReadings.lean	lean	pascal-case	direct-reference	DER-95,DER-165	discrete-optimization,enumeration,finite-state-behavior,relational-structures,rewriting
 fm/lean/AnomalonCosmos/WitnessedDifference/OccurrenceChartGluing.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/WitnessedDifference/OccurrenceCoverage.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/WitnessedDifference/OmegaOneHandoff.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/WitnessedDifference/OmegaOnePaths.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/WitnessedDifference/OmegaOneSubstitution.lean	lean	pascal-case	no-direct-reference		
+fm/lean/AnomalonCosmos/WitnessedDifference/OmegaHandoff.lean	lean	pascal-case	no-direct-reference		
+fm/lean/AnomalonCosmos/WitnessedDifference/OmegaPaths.lean	lean	pascal-case	no-direct-reference		
+fm/lean/AnomalonCosmos/WitnessedDifference/OmegaSubstitution.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/WitnessedDifference/OneWayReading.lean	lean	pascal-case	direct-reference	DER-705	logic,relational-structures
 fm/lean/AnomalonCosmos/WitnessedDifference/OriginalGenesisObserver.lean	lean	pascal-case	direct-reference	DER-44,TFQ-0635	finite-state-behavior,sets-and-relations,universal-algebra
 fm/lean/AnomalonCosmos/WitnessedDifference/Owe41Counterexample.lean	lean	pascal-case	direct-reference	DER-503	discrete-optimization,rewriting

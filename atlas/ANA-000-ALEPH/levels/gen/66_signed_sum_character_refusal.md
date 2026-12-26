@@ -20,7 +20,7 @@ AuthorityEffect: None. Teaching milestone; no identity with an S(n) stage or MSS
 
 **Statement:** A sign character, a signed transport invariant and a probability measure are distinct structures. The companion proves general signed transport and product cancellation identities at their specified carriers. The parser/spanning-forest refinement and iid sampling bridge are separate obligations; observed variance or finite samples do not prove a complexity separation.
 
-**Evidence:** SOURCE RESULTS AND SEPARATE COMPANION THEOREMS. [Pinned source](https://github.com/dbccpage/19L57G1/blob/f1d56c010e6ba10a3b9418bd7cc5953c067250f2/research/fresh_characters/CLAIM_LEDGER.md). Source statements and recorded compilation are distinguished from fresh companion tests.
+**Evidence:** SOURCE RESULTS AND SEPARATE COMPANION THEOREMS. [Pinned source](https://github.com/dbccpage/19L57G1/blob/f1d56c010e6ba10a3b9418bd7cc5953c067250f2/research/fresh_characters/claim_ledger.md). Source statements and recorded compilation are distinguished from fresh companion tests.
 
 **Implementation or open obligation:** Read the research extension signed-transport and product/sampling reports for the exact hypotheses.
 

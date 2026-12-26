@@ -22127,7 +22127,7 @@
     },
     "DER-800": {
       "id": "DER-800",
-      "code": "U0-UNNAMED-STRUCTURE",
+      "code": "Unpointed-UNNAMED-STRUCTURE",
       "layer": "1_MINIMAL_CHAIN_CORE",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_VERIFIED",
@@ -22140,7 +22140,7 @@
         "incoming_edge_count": 2,
         "outgoing_edge_count": 9
       },
-      "review_provenance": "U0 registration scope and existing scoped Lean proof and mutation replay.",
+      "review_provenance": "Unpointed registration scope and existing scoped Lean proof and mutation replay.",
       "missing_unit_tests": [
         "Compare the two equivariant maps of the Boolean orbit and their single class."
       ],
@@ -22156,11 +22156,11 @@
     },
     "DER-801": {
       "id": "DER-801",
-      "code": "U0-PRESENTATIONS",
+      "code": "Unpointed-PRESENTATIONS",
       "layer": "1_MINIMAL_CHAIN_CORE",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_VERIFIED",
-      "title": "Presentations of U0 and Equivariant Map Classes",
+      "title": "Presentations of Unpointed and Equivariant Map Classes",
       "current_coverage": {
         "lean_theorems_count": 5,
         "rust_checks": [],
@@ -22169,7 +22169,7 @@
         "incoming_edge_count": 3,
         "outgoing_edge_count": 1
       },
-      "review_provenance": "U0 registration scope and existing scoped Lean proof and mutation replay.",
+      "review_provenance": "Unpointed registration scope and existing scoped Lean proof and mutation replay.",
       "missing_unit_tests": [
         "Check the quotient and full-support relation presentations on relabelled finite carriers."
       ],
@@ -22185,11 +22185,11 @@
     },
     "DER-802": {
       "id": "DER-802",
-      "code": "U0-REBUILD",
+      "code": "Unpointed-REBUILD",
       "layer": "1_MINIMAL_CHAIN_CORE",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_VERIFIED",
-      "title": "The Oriented Floor from a Selected End of U0",
+      "title": "The Oriented Floor from a Selected End of Unpointed",
       "current_coverage": {
         "lean_theorems_count": 8,
         "rust_checks": [],
@@ -22198,7 +22198,7 @@
         "incoming_edge_count": 7,
         "outgoing_edge_count": 1
       },
-      "review_provenance": "U0 registration scope and existing scoped Lean proof and mutation replay.",
+      "review_provenance": "Unpointed registration scope and existing scoped Lean proof and mutation replay.",
       "missing_unit_tests": [
         "Compare each selected Boolean end with the corresponding oriented relation."
       ],
@@ -22214,7 +22214,7 @@
     },
     "DER-803": {
       "id": "DER-803",
-      "code": "U0-ORIENTATION-PRICE",
+      "code": "Unpointed-ORIENTATION-PRICE",
       "layer": "1_MINIMAL_CHAIN_CORE",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_VERIFIED",
@@ -22227,7 +22227,7 @@
         "incoming_edge_count": 5,
         "outgoing_edge_count": 0
       },
-      "review_provenance": "U0 registration scope and existing scoped Lean proof and mutation replay.",
+      "review_provenance": "Unpointed registration scope and existing scoped Lean proof and mutation replay.",
       "missing_unit_tests": [
         "Check that clients preserve the distinction between the two orientation schemas."
       ],
@@ -22243,7 +22243,7 @@
     },
     "DER-804": {
       "id": "DER-804",
-      "code": "U0-YARDSTICK",
+      "code": "Unpointed-YARDSTICK",
       "layer": "1_MINIMAL_CHAIN_CORE",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_VERIFIED",
@@ -22256,7 +22256,7 @@
         "incoming_edge_count": 3,
         "outgoing_edge_count": 1
       },
-      "review_provenance": "U0 registration scope and existing scoped Lean proof and mutation replay.",
+      "review_provenance": "Unpointed registration scope and existing scoped Lean proof and mutation replay.",
       "missing_unit_tests": [
         "Compare the spare-place obstruction and support of bijective re-housing."
       ],
@@ -22272,7 +22272,7 @@
     },
     "DER-805": {
       "id": "DER-805",
-      "code": "U0-APART-FIRST",
+      "code": "Unpointed-APART-FIRST",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_VERIFIED",
@@ -22285,7 +22285,7 @@
         "incoming_edge_count": 5,
         "outgoing_edge_count": 2
       },
-      "review_provenance": "U0 registration scope and existing scoped Lean proof and mutation replay.",
+      "review_provenance": "Unpointed registration scope and existing scoped Lean proof and mutation replay.",
       "missing_unit_tests": [
         "Compare forcing in the singleton catalogue and the unrestricted model class."
       ],
@@ -22301,7 +22301,7 @@
     },
     "DER-806": {
       "id": "DER-806",
-      "code": "U0-APARTNESS-FIBRES",
+      "code": "Unpointed-APARTNESS-FIBRES",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_VERIFIED",
@@ -22314,7 +22314,7 @@
         "incoming_edge_count": 2,
         "outgoing_edge_count": 0
       },
-      "review_provenance": "U0 registration scope and existing scoped Lean proof and mutation replay.",
+      "review_provenance": "Unpointed registration scope and existing scoped Lean proof and mutation replay.",
       "missing_unit_tests": [
         "Enumerate the equal and apart pairs of the four-point fixture."
       ],
@@ -22330,7 +22330,7 @@
     },
     "DER-807": {
       "id": "DER-807",
-      "code": "U0-QUANTUM-FORK",
+      "code": "Unpointed-QUANTUM-FORK",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_VERIFIED",
@@ -22343,7 +22343,7 @@
         "incoming_edge_count": 3,
         "outgoing_edge_count": 1
       },
-      "review_provenance": "U0 registration scope and existing scoped Lean proof and mutation replay.",
+      "review_provenance": "Unpointed registration scope and existing scoped Lean proof and mutation replay.",
       "missing_unit_tests": [
         "Compare the square of a set map and that of a scalar matrix in their respective models."
       ],
@@ -22359,7 +22359,7 @@
     },
     "DER-808": {
       "id": "DER-808",
-      "code": "U0-HALF-EXCHANGE-EXTENSION",
+      "code": "Unpointed-HALF-EXCHANGE-EXTENSION",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_VERIFIED",
@@ -22372,7 +22372,7 @@
         "incoming_edge_count": 3,
         "outgoing_edge_count": 0
       },
-      "review_provenance": "U0 registration scope and existing scoped Lean proof and mutation replay.",
+      "review_provenance": "Unpointed registration scope and existing scoped Lean proof and mutation replay.",
       "missing_unit_tests": [
         "Check the four-place witness and the collision produced by diagonal readout."
       ],
@@ -22388,7 +22388,7 @@
     },
     "DER-809": {
       "id": "DER-809",
-      "code": "U0-LOCAL-DIFFERENCE",
+      "code": "Unpointed-LOCAL-DIFFERENCE",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_VERIFIED",
@@ -22401,7 +22401,7 @@
         "incoming_edge_count": 2,
         "outgoing_edge_count": 1
       },
-      "review_provenance": "U0 registration scope and existing scoped Lean proof and mutation replay.",
+      "review_provenance": "Unpointed registration scope and existing scoped Lean proof and mutation replay.",
       "missing_unit_tests": [
         "Compare matching and mismatched marginal tables against the declared gluing condition."
       ],
@@ -22417,7 +22417,7 @@
     },
     "DER-810": {
       "id": "DER-810",
-      "code": "U0-CONTEXTUAL-MODELS",
+      "code": "Unpointed-CONTEXTUAL-MODELS",
       "layer": "4_LOCAL_GLOBAL_AND_L1_GEOMETRY",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_VERIFIED",
@@ -22430,7 +22430,7 @@
         "incoming_edge_count": 2,
         "outgoing_edge_count": 0
       },
-      "review_provenance": "U0 registration scope and existing scoped Lean proof and mutation replay.",
+      "review_provenance": "Unpointed registration scope and existing scoped Lean proof and mutation replay.",
       "missing_unit_tests": [
         "Compare the four specified supports and the actual singleton overlaps."
       ],
@@ -22446,11 +22446,11 @@
     },
     "DER-811": {
       "id": "DER-811",
-      "code": "U0-REFLECTIVE",
+      "code": "Unpointed-REFLECTIVE",
       "layer": "5_INTERNAL_METATHEORY",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_VERIFIED",
-      "title": "Host Presentations of U0 and the Reach Verdict Pair",
+      "title": "Host Presentations of Unpointed and the Reach Verdict Pair",
       "current_coverage": {
         "lean_theorems_count": 6,
         "rust_checks": [],
@@ -22459,7 +22459,7 @@
         "incoming_edge_count": 5,
         "outgoing_edge_count": 1
       },
-      "review_provenance": "U0 registration scope and existing scoped Lean proof and mutation replay.",
+      "review_provenance": "Unpointed registration scope and existing scoped Lean proof and mutation replay.",
       "missing_unit_tests": [
         "Inspect both verdict fibres and the fixed host presentations."
       ],
@@ -22475,7 +22475,7 @@
     },
     "DER-812": {
       "id": "DER-812",
-      "code": "U0-REFLECTION-BRIDGES",
+      "code": "UNPOINTED-REFLECTION-BRIDGES",
       "layer": "5_INTERNAL_METATHEORY",
       "bucket": "DERIVED",
       "status_detail": "LEAN4_VERIFIED",
@@ -22488,7 +22488,7 @@
         "incoming_edge_count": 5,
         "outgoing_edge_count": 1
       },
-      "review_provenance": "U0 registration scope and existing scoped Lean proof and mutation replay.",
+      "review_provenance": "Unpointed registration scope and existing scoped Lean proof and mutation replay.",
       "missing_unit_tests": [
         "Check the encoded acceptance and refusal through the declared word interface."
       ],
@@ -22508,7 +22508,7 @@
       "layer": "0_HOST_AND_ADMISSIONS",
       "bucket": "OWED",
       "status_detail": "SUPPLIED_HOST_TERMS",
-      "title": "Supplied U0 Carrier and Free Single Orbit",
+      "title": "Supplied Unpointed Carrier and Free Single Orbit",
       "current_coverage": {
         "lean_theorems_count": 0,
         "rust_checks": [],
@@ -22517,15 +22517,15 @@
         "incoming_edge_count": 1,
         "outgoing_edge_count": 10
       },
-      "review_provenance": "U0 registration scope and existing scoped Lean proof and mutation replay.",
+      "review_provenance": "Unpointed registration scope and existing scoped Lean proof and mutation replay.",
       "missing_unit_tests": [
-        "Check that excluding a selected end leaves the U0 admission intact."
+        "Check that excluding a selected end leaves the Unpointed admission intact."
       ],
       "missing_integration_tests": [
-        "Check the distinction between the supplied U0 admission and the historical oriented witness."
+        "Check the distinction between the supplied Unpointed admission and the historical oriented witness."
       ],
       "missing_end_to_end_tests": [
-        "Check that the generated spine reports U0 as a supplied orbit."
+        "Check that the generated spine reports Unpointed as a supplied orbit."
       ],
       "missing_mutation_tests": [
         "A replacement of the supplied admission with a derived claim should require evidence."

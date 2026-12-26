@@ -8,7 +8,7 @@ The principal correction distinguishes the product-state complement Q from
 the highest-order component projector R_k. A two-site interaction inside a
 three-site cell can have QL=L while R_3 L=0.
 
-- [Manuscript](higher_cell_cochain_projection_and_retraction_dynamics.md)
+- [Manuscript](paper.md)
 - [PDF](higher_cell_cochain_projection_and_retraction_dynamics.pdf)
 - [Claim ledger](claim_ledger.md) and machine-readable [ledger](claim_ledger.yaml)
 - [Notebook](jupyter_notebooks/034_higher_cell_projection_demo.ipynb)

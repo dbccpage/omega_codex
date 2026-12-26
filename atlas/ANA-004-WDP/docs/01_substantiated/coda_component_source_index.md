@@ -15,27 +15,27 @@ remain the publication owners.
 
 | Original document | Exact source snapshot |
 | --- | --- |
-| `coda_component_packages/a/coda_a_change_log.md` | [Retained text](../03_deletion_and_archive/source_archive/coda_component_packages/a/coda_a_change_log.md.txt) |
-| `coda_component_packages/a/coda_a_claim_ledger.md` | [Retained text](../03_deletion_and_archive/source_archive/coda_component_packages/a/coda_a_claim_ledger.md.txt) |
-| `coda_component_packages/coda/coda_change_log.md` | [Retained text](../03_deletion_and_archive/source_archive/coda_component_packages/coda/coda_change_log.md.txt) |
-| `coda_component_packages/coda/coda_claim_ledger.md` | [Retained text](../../../ANA-100-CODA/coda_claim_ledger.md) |
-| `coda_component_packages/coda_gtla/coda_gtla_change_log.md` | [Retained text](../../../ANA-109-CODA-GTLA/coda_gtla_change_log.md) |
-| `coda_component_packages/coda_gtla/coda_gtla_claim_ledger.md` | [Retained text](../../../ANA-109-CODA-GTLA/coda_gtla_claim_ledger.md) |
+| `coda_component_packages/a/paper_change_log.md` | [Retained text](../03_deletion_and_archive/source_archive/coda_component_packages/a/paper_change_log.md.txt) |
+| `coda_component_packages/a/paper_claim_ledger.md` | [Retained text](../03_deletion_and_archive/source_archive/coda_component_packages/a/paper_claim_ledger.md.txt) |
+| `coda_component_packages/coda/paper_change_log.md` | [Retained text](../03_deletion_and_archive/source_archive/coda_component_packages/coda/paper_change_log.md.txt) |
+| `coda_component_packages/coda/paper_claim_ledger.md` | [Retained text](../../../ANA-100-CODA/paper_claim_ledger.md) |
+| `coda_component_packages/coda_gtla/paper_change_log.md` | [Retained text](../../../ANA-109-CODA-GTLA/paper_change_log.md) |
+| `coda_component_packages/coda_gtla/paper_claim_ledger.md` | [Retained text](../../../ANA-109-CODA-GTLA/paper_claim_ledger.md) |
 | `coda_component_packages/coda_gtla/coda_gtla_monograph.md` | [Retained text](../../../ANA-109-CODA-GTLA/coda_gtla_monograph.md) |
-| `coda_component_packages/cs/coda_cs_change_log.md` | [Retained text](../03_deletion_and_archive/source_archive/coda_component_packages/cs/coda_cs_change_log.md.txt) |
-| `coda_component_packages/cs/coda_cs_claim_ledger.md` | [Retained text](../03_deletion_and_archive/source_archive/coda_component_packages/cs/coda_cs_claim_ledger.md.txt) |
-| `coda_component_packages/cs_q/coda_cs_q_bridge_change_log.md` | [Retained text](../03_deletion_and_archive/source_archive/coda_component_packages/cs_q/coda_cs_q_bridge_change_log.md.txt) |
-| `coda_component_packages/cs_q/coda_cs_q_bridge_claim_ledger.md` | [Retained text](../../../ANA-103-CODA-CS-Q/coda_cs_q_bridge_claim_ledger.md) |
-| `coda_component_packages/fda/coda_fda_change_log.md` | [Retained text](../03_deletion_and_archive/source_archive/coda_component_packages/fda/coda_fda_change_log.md.txt) |
-| `coda_component_packages/fda/coda_fda_claim_ledger.md` | [Retained text](../../../ANA-107-CODA-FDA/coda_fda_claim_ledger.md) |
-| `coda_component_packages/foc/coda_foc_change_log.md` | [Retained text](../03_deletion_and_archive/source_archive/coda_component_packages/foc/coda_foc_change_log.md.txt) |
-| `coda_component_packages/foc/coda_foc_claim_ledger.md` | [Retained text](../../../ANA-108-CODA-FOC/coda_foc_claim_ledger.md) |
-| `coda_component_packages/mur/coda_mur_change_log.md` | [Retained text](../../../ANA-106-CODA-MUR/coda_mur_change_log.md) |
-| `coda_component_packages/mur/coda_mur_claim_ledger.md` | [Retained text](../../../ANA-106-CODA-MUR/coda_mur_claim_ledger.md) |
-| `coda_component_packages/or/coda_or_change_log.md` | [Retained text](../03_deletion_and_archive/source_archive/coda_component_packages/or/coda_or_change_log.md.txt) |
-| `coda_component_packages/or/coda_or_claim_ledger.md` | [Retained text](../../../ANA-105-CODA-OR/coda_or_claim_ledger.md) |
-| `coda_component_packages/q/coda_q_change_log.md` | [Retained text](../03_deletion_and_archive/source_archive/coda_component_packages/q/coda_q_change_log.md.txt) |
-| `coda_component_packages/q/coda_q_claim_ledger.md` | [Retained text](../03_deletion_and_archive/source_archive/coda_component_packages/q/coda_q_claim_ledger.md.txt) |
+| `coda_component_packages/cs/paper_change_log.md` | [Retained text](../03_deletion_and_archive/source_archive/coda_component_packages/cs/paper_change_log.md.txt) |
+| `coda_component_packages/cs/paper_claim_ledger.md` | [Retained text](../03_deletion_and_archive/source_archive/coda_component_packages/cs/paper_claim_ledger.md.txt) |
+| `coda_component_packages/cs_q/paper_change_log.md` | [Retained text](../03_deletion_and_archive/source_archive/coda_component_packages/cs_q/paper_change_log.md.txt) |
+| `coda_component_packages/cs_q/paper_claim_ledger.md` | [Retained text](../../../ANA-103-CODA-CS-Q/paper_claim_ledger.md) |
+| `coda_component_packages/fda/paper_change_log.md` | [Retained text](../03_deletion_and_archive/source_archive/coda_component_packages/fda/paper_change_log.md.txt) |
+| `coda_component_packages/fda/paper_claim_ledger.md` | [Retained text](../../../ANA-107-CODA-FDA/paper_claim_ledger.md) |
+| `coda_component_packages/foc/paper_change_log.md` | [Retained text](../03_deletion_and_archive/source_archive/coda_component_packages/foc/paper_change_log.md.txt) |
+| `coda_component_packages/foc/paper_claim_ledger.md` | [Retained text](../../../ANA-108-CODA-FOC/paper_claim_ledger.md) |
+| `coda_component_packages/mur/paper_change_log.md` | [Retained text](../../../ANA-106-CODA-MUR/paper_change_log.md) |
+| `coda_component_packages/mur/paper_claim_ledger.md` | [Retained text](../../../ANA-106-CODA-MUR/paper_claim_ledger.md) |
+| `coda_component_packages/or/paper_change_log.md` | [Retained text](../03_deletion_and_archive/source_archive/coda_component_packages/or/paper_change_log.md.txt) |
+| `coda_component_packages/or/paper_claim_ledger.md` | [Retained text](../../../ANA-105-CODA-OR/paper_claim_ledger.md) |
+| `coda_component_packages/q/paper_change_log.md` | [Retained text](../03_deletion_and_archive/source_archive/coda_component_packages/q/paper_change_log.md.txt) |
+| `coda_component_packages/q/paper_claim_ledger.md` | [Retained text](../03_deletion_and_archive/source_archive/coda_component_packages/q/paper_claim_ledger.md.txt) |
 | `prime_algorithm_package/oe_prime_algorithms_change_log.md` | [Retained text](source_archive/prime_algorithm_package/oe_prime_algorithms_change_log.md.txt) |
 | `prime_algorithm_package/oe_prime_algorithms_claim_ledger.md` | [Retained text](source_archive/prime_algorithm_package/oe_prime_algorithms_claim_ledger.md.txt) |
 | `discrete_deformation_calculus_package/discrete_deformation_calculus_change_log.md` | [Retained text](source_archive/discrete_deformation_calculus_package/discrete_deformation_calculus_change_log.md.txt) (see [DDC custody](ddc_integration.md)) |

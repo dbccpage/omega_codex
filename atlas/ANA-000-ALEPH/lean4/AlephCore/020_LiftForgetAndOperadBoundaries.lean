@@ -3,7 +3,7 @@ import Init
 set_option autoImplicit false
 
 /-!
-# One.LiftForgetAndOperadBoundaries — UAWD, Suite B, Operadic & Local-Model Boundaries
+# AlephCore.LiftForgetAndOperadBoundaries — UAWD, Suite B, Operadic & Local-Model Boundaries
 
 AuthorityEffect: None.
 Terms (host, priced): pure Lean core (`Init` only). Zero `sorry`, zero `admit`,
@@ -17,7 +17,7 @@ Consolidates verified theorems and constructive proofs from:
 - `004_univ_alg_wit_diff_prompt_and_response.md` (`A29`, `A30`)
 -/
 
-namespace One.LiftForgetAndOperadBoundaries
+namespace AlephCore.LiftForgetAndOperadBoundaries
 
 /-! ## Part 1 — Underdetermination, Minimal Residual & Raw IR (`UAWD003`) -/
 
@@ -498,4 +498,4 @@ theorem no_local_pr_box (f g : Bool → Bool) :
       have h11 := h true true
       simp [bxor, hf0, hf1, hg0, hg1] at h00 h01 h10 h11
 
-end One.LiftForgetAndOperadBoundaries
+end AlephCore.LiftForgetAndOperadBoundaries

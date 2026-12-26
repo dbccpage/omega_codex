@@ -76,7 +76,7 @@ If two inputs have the same value under every declared observation, every functi
 
 The source records a constructive finite-listed version: for a list `hs : List H` with decidable report equality, first-match reconstruction returns the listed answer exactly when answers are constant on listed report fibers; off-image reports return `none`. The ledger records this as Lean-checked over listed histories, with an empty axiom dependency set for the eight declarations reported there. It does not settle the relation between the `List.find?` implementation and the independent structural-recursion `PregenConstructive` algorithm (`docs/pregen/pre_genesis_sources_and_listed_history.md` §4.2; `docs/pregen/README.md`, “Separation and sufficient history”).
 
-**Claim IDs.** `ANA000-OWE-05` remains open: an explicit licensed interpretation connecting the received inscription to the occurrence structure is required. `ANA000-DK`, `ANA000-G3`, and `ANA000-U1` remain `PENDING`; `U1`’s `(2,1)` minimum is conditional on the declared `R2L` repair language, not an absolute cost of obtaining a distinction (`docs/pregen/README.md`; `paper.md` Part VI; `paper_claim_ledger.md`, Part VII).
+**Claim IDs.** `ANA000-OWE-05` remains open: an explicit licensed interpretation connecting the received inscription to the occurrence structure is required. `ANA000-DK`, `ANA000-G3`, and `ANA000-Genesis` remain `PENDING`; `Genesis`’s `(2,1)` minimum is conditional on the declared `R2L` repair language, not an absolute cost of obtaining a distinction (`docs/pregen/README.md`; `paper.md` Part VI; `paper_claim_ledger.md`, Part VII).
 
 ---
 
@@ -433,14 +433,14 @@ The crosswalk’s central counterexample is therefore not a failed computation; 
 
 The following files are cited by section or heading in this manuscript at revision `cde7b1a7a2d2a323ce7885288ad163cc3b827cd7`:
 
-- `atlas/ANA-000-ONE-ALEPH/docs/pregen/README.md` — “The blind trials”; “Separation and sufficient history”; “Open lift obligations.”
+- `atlas/ANA-000-ALEPH/docs/pregen/README.md` — “The blind trials”; “Separation and sufficient history”; “Open lift obligations.”
 - `docs/pregen/pre_genesis_primary_sources.md` — experimental design, Trial 1/Trial 2 analysis, `<a>`/`<ab>` collision.
 - `docs/pregen/pre_genesis_teaching.md` — trial record; results and arguments; lessons.
 - `docs/pregen/pre_genesis_sources_and_listed_history.md` — listed-history proof and audio custody; §4.2.
 - `docs/mssn/README.md` — “Glyphs and their manipulation”; “The 101-row atlas”; index non-identity; declared/candidate/licensed distinction.
 - `docs/mssn/mssn_levels.md` — §1 architecture and evidential stratification; §2 complete levels ledger; Levels 00–02, 06, 08, 18.
 - `docs/mssn/mirror_erasure_mss.md` — Prompt 4 and Prompt 13 for the $S(6)$/MSS-6 tower extension and retraction contract.
-- `atlas/ANA-000-ONE-ALEPH/paper.md` — Part VI Pre-Genesis; Part VII $S(n)$ §1.1–§1.7 and §2.4; Part IX GenesisAtlas cross-checks.
+- `atlas/ANA-000-ALEPH/paper.md` — Part VI Pre-Genesis; Part VII $S(n)$ §1.1–§1.7 and §2.4; Part IX GenesisAtlas cross-checks.
 - `paper_claim_ledger.md` — Part VI–IX claim IDs, status vocabulary, and unresolved obligations.
 
 No repository file was edited by this synthesis.

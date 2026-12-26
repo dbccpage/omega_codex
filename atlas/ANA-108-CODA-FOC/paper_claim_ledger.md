@@ -1,10 +1,10 @@
 # Claim Ledger — Finite Obstruction Calculus: Exact quotient diagnostics, dual witnesses, two-stage coherence, and transport (CODA-FOC)
 
 **Paper Key:** `000_coda/foc`  
-**Paper Identity:** `CODA-FOC` (`coda_foc.md`, version: `3.2.1`)  
+**Paper Identity:** `CODA-FOC` (`paper.md`, version: `3.2.1`)  
 **Date:** 2026-09-28  
 
-This ledger catalogs all mathematical definitions, theorems, corollaries, propositions, and scope fences in `coda_foc.md`. All claims are framed strictly under exact finite-dimensional cochain complexes, discrete polyhedral geometry, and exact rational linear programming duality.
+This ledger catalogs all mathematical definitions, theorems, corollaries, propositions, and scope fences in `paper.md`. All claims are framed strictly under exact finite-dimensional cochain complexes, discrete polyhedral geometry, and exact rational linear programming duality.
 
 The finite conformance evidence for FOC-T2 and FOC-C1 includes
 `code/tests/test_foc_conformance.py`: seven exact quotient cases and a

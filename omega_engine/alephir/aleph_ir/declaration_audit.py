@@ -18,7 +18,7 @@ import tempfile
 from .corpus_pipeline import _artifact_hash, _sha256_file
 from .inventory import canon_module, components_from_relpath, display_module, parse_imports
 
-REPO_ROOT = Path(__file__).resolve().parents[2]
+REPO_ROOT = Path(__file__).resolve().parents[3]
 PACKAGE = REPO_ROOT / "fm" / "lean" / "AlephIR"
 TOOLS = PACKAGE / "DeclarationTools"
 TOOLCHAIN = (TOOLS / "lean-toolchain").read_text().strip().split(":v")[-1]

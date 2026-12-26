@@ -42,7 +42,7 @@
     {
       "content_sha256": "b756359658ae331b550f3a0e6390e9ca79fbccc5d55f242c739b29c21d4d3216",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/U0/PrimitiveWitness.lean",
+      "path": "fm/lean/AnomalonCosmos/Unpointed/PrimitiveWitness.lean",
       "role": "secondary_lean_source"
     },
     {

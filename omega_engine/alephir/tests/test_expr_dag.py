@@ -5,9 +5,9 @@ import sqlite3
 import tempfile
 import unittest
 
-from aleph_ir.one import Archive, batches, consume, ingest, sha
-from aleph_ir.one_codec import pack, unpack
-from aleph_ir.one_build import candidates
+from aleph_ir.expr_dag import Archive, batches, consume, ingest, sha
+from aleph_ir.expr_dag_codec import pack, unpack
+from aleph_ir.expr_dag_build import candidates
 from aleph_ir.inventory import LeanInventory
 
 
@@ -17,7 +17,7 @@ def record(name="x", deps=()):
                 source_file="x", deps_type=list(deps), deps_body=[])
 
 
-class OneTests(unittest.TestCase):
+class ExprDagTests(unittest.TestCase):
     def setUp(self):
         self.db = sqlite3.connect(":memory:")
         self.addCleanup(self.db.close)

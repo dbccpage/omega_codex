@@ -5852,7 +5852,7 @@ entries:
   - DER-214
   - DER-51
   resolution: doc_ref
-- path: dag/derivations/06_wdp/lggr_cochain_recovery/inputs_u0_relocation.json
+- path: dag/derivations/06_wdp/lggr_cochain_recovery/inputs_relocation.json
   type: file
   dag_id: null
   resolution: unmapped
@@ -6082,7 +6082,7 @@ entries:
   - DER-208
   - DER-38
   resolution: doc_ref
-- path: dag/derivations/06_wdp/lggr_transport_recovery/inputs_u0_relocation.json
+- path: dag/derivations/06_wdp/lggr_transport_recovery/inputs_relocation.json
   type: file
   dag_id: null
   resolution: unmapped
@@ -10031,7 +10031,7 @@ entries:
   type: file
   dag_id: DER-208
   resolution: doc_ref
-- path: dag/derivations/08_succession/lggr_history_recovery/inputs_u0_relocation.json
+- path: dag/derivations/08_succession/lggr_history_recovery/inputs_relocation.json
   type: file
   dag_id: null
   resolution: unmapped
@@ -12935,7 +12935,7 @@ entries:
   type: file
   dag_id: null
   resolution: unmapped
-- path: dag/derivations/09_information/f2_score_bounds/sources_u0_relocation.json
+- path: dag/derivations/09_information/f2_score_bounds/sources_relocation.json
   type: file
   dag_id: null
   resolution: unmapped
@@ -13741,7 +13741,7 @@ entries:
   type: file
   dag_id: DER-9122
   resolution: stem_regex
-- path: dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_lggr_minimax_recovery_integration_inputs_u0_relocation.json
+- path: dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_lggr_minimax_recovery_integration_inputs_relocation.json
   type: file
   dag_id: null
   resolution: unmapped
@@ -14345,7 +14345,7 @@ entries:
   type: file
   dag_id: null
   resolution: unmapped
-- path: dag/derivations/09_information/lggr_i_p3_reference_engine/p3_integration_source_custody_u0_relocation.json
+- path: dag/derivations/09_information/lggr_i_p3_reference_engine/p3_integration_source_custody_relocation.json
   type: file
   dag_id: null
   resolution: unmapped
@@ -14537,7 +14537,7 @@ entries:
   type: file
   dag_id: null
   resolution: unmapped
-- path: dag/derivations/09_information/lggr_minimax_recovery/integration_inputs_u0_relocation.json
+- path: dag/derivations/09_information/lggr_minimax_recovery/integration_inputs_relocation.json
   type: file
   dag_id: null
   resolution: unmapped
@@ -14747,7 +14747,7 @@ entries:
   type: file
   dag_id: DER-115
   resolution: doc_ref
-- path: dag/derivations/09_information/lggr_rational_duality/inputs_u0_relocation.json
+- path: dag/derivations/09_information/lggr_rational_duality/inputs_relocation.json
   type: file
   dag_id: null
   resolution: unmapped

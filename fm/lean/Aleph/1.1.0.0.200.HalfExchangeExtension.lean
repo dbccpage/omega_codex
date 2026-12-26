@@ -4,7 +4,7 @@ namespace Unnamed.QuantumFork
 
 /-- Four places suffice for any supplied single pair, even when
 its own equality is undecidable. The extra bit is the cycle position. -/
-theorem half_exchange_on_four (p : U0) :
+theorem half_exchange_on_four (p : Unpointed) :
     ∃ (j : p.H → p.H × Bool) (r : p.H × Bool → p.H × Bool),
       (∀ x y, j x = j y → x = y) ∧
       (∀ x, r (r (j x)) = j (p.ends.swap x)) ∧

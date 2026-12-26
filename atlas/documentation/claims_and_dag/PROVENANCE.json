@@ -9946,8 +9946,8 @@
       "size": 4481
     },
     {
-      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/a/coda_a.md",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/a/coda_a.md",
+      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/a/paper.md",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/a/paper.md",
       "sha256": "335c9f67a7f78a0d27d3ec145a34db7b3bbdf6c209cdf5932c77134fe98e1b53",
       "size": 23593,
       "source_sha256": "4fdaf0d2664d151fa76746b6606113e532bd53fa8ba5d63e1712ec59b1e0cd39",
@@ -9968,14 +9968,14 @@
       "edited_after_copy": "Edited after copy on 2026-10-26: links into the private upstream removed, and paths updated to this repository's renamed folders. source_sha256 keeps the copied bytes."
     },
     {
-      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/a/coda_a_change_log.md.txt",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/a/coda_a_change_log.md.txt",
+      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/a/paper_change_log.md.txt",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/a/paper_change_log.md.txt",
       "sha256": "0c9f45025d5fd7c81bbb66d90911796909f9fe826e6d9579c2147790446e9406",
       "size": 6918
     },
     {
-      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/a/coda_a_claim_ledger.md.txt",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/a/coda_a_claim_ledger.md.txt",
+      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/a/paper_claim_ledger.md.txt",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/a/paper_claim_ledger.md.txt",
       "sha256": "68f5aaa1e89fa482019f2fac11db9a6e662b7d10592284c7d82af8df474f0bda",
       "size": 7164
     },
@@ -10252,8 +10252,8 @@
       "size": 14494
     },
     {
-      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/coda/coda.md",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/coda/coda.md",
+      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/coda/paper.md",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/coda/paper.md",
       "sha256": "4c85f54fa07b56d8ca11b744fc6f28e7459e339c653609f9ef046de3716764ee",
       "size": 47527
     },
@@ -10270,16 +10270,16 @@
       "size": 58261
     },
     {
-      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/coda/coda_change_log.md.txt",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/coda/coda_change_log.md.txt",
+      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/coda/paper_change_log.md.txt",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/coda/paper_change_log.md.txt",
       "sha256": "db4d0fa1ffad389f5632cf83c6ad03db2a3139cbb67a3600ee697e986d25b44e",
       "size": 17463,
       "source_sha256": "bcb354f177f10d650f6d79daa580c280a061375aef2b0f2cb001f167d502f68c",
       "edited_after_copy": "Edited after copy on 2026-10-26: links into the private upstream removed, and paths updated to this repository's renamed folders. source_sha256 keeps the copied bytes."
     },
     {
-      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/coda/coda_claim_ledger.md.txt",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/coda/coda_claim_ledger.md.txt",
+      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/coda/paper_claim_ledger.md.txt",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/coda/paper_claim_ledger.md.txt",
       "sha256": "b15e950d6cce74599006c5cecd4a9de9b038df16ac81abf929d2c87ff8c2fc1f",
       "size": 20492
     },
@@ -10748,14 +10748,14 @@
       "size": 5509
     },
     {
-      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/coda_gtla/coda_gtla_change_log.md.txt",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/coda_gtla/coda_gtla_change_log.md.txt",
+      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/coda_gtla/paper_change_log.md.txt",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/coda_gtla/paper_change_log.md.txt",
       "sha256": "5f51f93857fbadbddd9acb9b496cb2b2a2c56844b514313781ce16ac7ab74cd2",
       "size": 13564
     },
     {
-      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/coda_gtla/coda_gtla_claim_ledger.md.txt",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/coda_gtla/coda_gtla_claim_ledger.md.txt",
+      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/coda_gtla/paper_claim_ledger.md.txt",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/coda_gtla/paper_claim_ledger.md.txt",
       "sha256": "62c54e0ac519580d15dda332a13a3cc5d51331da01fa6bdeb33fb059629f7bea",
       "size": 22006
     },
@@ -11108,8 +11108,8 @@
       "size": 4368
     },
     {
-      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/cs/coda_cs.md",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/cs/coda_cs.md",
+      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/cs/paper.md",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/cs/paper.md",
       "sha256": "2206d6b99fff0a8bd00d1cae38babf870df2259405db3943d07e11f602c689cf",
       "size": 15869
     },
@@ -11126,14 +11126,14 @@
       "size": 24842
     },
     {
-      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/cs/coda_cs_change_log.md.txt",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/cs/coda_cs_change_log.md.txt",
+      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/cs/paper_change_log.md.txt",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/cs/paper_change_log.md.txt",
       "sha256": "08d7e6e9ac2e9997113547695d230fab1a543ba1ac69bd523bc2c5a9f6a1622f",
       "size": 13934
     },
     {
-      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/cs/coda_cs_claim_ledger.md.txt",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/cs/coda_cs_claim_ledger.md.txt",
+      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/cs/paper_claim_ledger.md.txt",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/cs/paper_claim_ledger.md.txt",
       "sha256": "6bb5539ff39cd060ecfd0cdcec42fcc8faa88de7ba507490dee0211ce4bfe9cb",
       "size": 6702
     },
@@ -11384,8 +11384,8 @@
       "size": 5343
     },
     {
-      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/cs_q/coda_cs_q_bridge.md",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/cs_q/coda_cs_q_bridge.md",
+      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/cs_q/paper.md",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/cs_q/paper.md",
       "sha256": "5457613f6421c31ac41bbe623673c6fb76ca82a3bc4e1bb0ea5eb1bc4961d387",
       "size": 19495
     },
@@ -11402,14 +11402,14 @@
       "size": 28391
     },
     {
-      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/cs_q/coda_cs_q_bridge_change_log.md.txt",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/cs_q/coda_cs_q_bridge_change_log.md.txt",
+      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/cs_q/paper_change_log.md.txt",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/cs_q/paper_change_log.md.txt",
       "sha256": "20db3547ed0ad08f0b62adecd1ff5dc8c9edfc07e9cdf181f18dfba60f75bd32",
       "size": 7978
     },
     {
-      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/cs_q/coda_cs_q_bridge_claim_ledger.md.txt",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/cs_q/coda_cs_q_bridge_claim_ledger.md.txt",
+      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/cs_q/paper_claim_ledger.md.txt",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/cs_q/paper_claim_ledger.md.txt",
       "sha256": "a5cc67393113add9dd37ab3961c31bb1cd337efb45287084b98bd2ad75ab937b",
       "size": 7052
     },
@@ -11726,8 +11726,8 @@
       "size": 4799
     },
     {
-      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/fda/coda_fda.md",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/fda/coda_fda.md",
+      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/fda/paper.md",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/fda/paper.md",
       "sha256": "d3ebc71962827edc038561dada0faac1c6053b7f0c24fb4b1004831ab2e5939a",
       "size": 28301
     },
@@ -11744,14 +11744,14 @@
       "size": 38453
     },
     {
-      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/fda/coda_fda_change_log.md.txt",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/fda/coda_fda_change_log.md.txt",
+      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/fda/paper_change_log.md.txt",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/fda/paper_change_log.md.txt",
       "sha256": "c53eae489dc5627431e7144ab1883954e415ff64c117b6b4af344c1db17584c8",
       "size": 9291
     },
     {
-      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/fda/coda_fda_claim_ledger.md.txt",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/fda/coda_fda_claim_ledger.md.txt",
+      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/fda/paper_claim_ledger.md.txt",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/fda/paper_claim_ledger.md.txt",
       "sha256": "06867ee1a0b596c1936e4a1834aeb5d56785f0db676d3b43d2f7aba874860a7d",
       "size": 17965
     },
@@ -12042,8 +12042,8 @@
       "edited_after_copy": "Edited after copy on 2026-10-26: links into the private upstream removed, and paths updated to this repository's renamed folders. source_sha256 keeps the copied bytes."
     },
     {
-      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/foc/coda_foc.md",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/foc/coda_foc.md",
+      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/foc/paper.md",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/foc/paper.md",
       "sha256": "a0d114d82ddafd0d68bb464f106c79a1b9d52ca4607870c2c2d9bbad3c597dab",
       "size": 24029
     },
@@ -12060,14 +12060,14 @@
       "size": 33510
     },
     {
-      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/foc/coda_foc_change_log.md.txt",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/foc/coda_foc_change_log.md.txt",
+      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/foc/paper_change_log.md.txt",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/foc/paper_change_log.md.txt",
       "sha256": "d1c4b076d0997923ffe52f6b886fde5363b23783dfc0311318e24c25386f0182",
       "size": 10037
     },
     {
-      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/foc/coda_foc_claim_ledger.md.txt",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/foc/coda_foc_claim_ledger.md.txt",
+      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/foc/paper_claim_ledger.md.txt",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/foc/paper_claim_ledger.md.txt",
       "sha256": "fa8f552340b7ff21721cf0cfb84ea7cf00438fe346ec2ee7bfac16bce40c2c2a",
       "size": 18021
     },
@@ -12406,8 +12406,8 @@
       "size": 5647
     },
     {
-      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/mur/coda_mur.md",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/mur/coda_mur.md",
+      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/mur/paper.md",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/mur/paper.md",
       "sha256": "4e864b40c0c5552f57ed7a3c3d2af278e3fc15bd124b337405c1c7f03afb5822",
       "size": 21618
     },
@@ -12424,14 +12424,14 @@
       "size": 30855
     },
     {
-      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/mur/coda_mur_change_log.md.txt",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/mur/coda_mur_change_log.md.txt",
+      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/mur/paper_change_log.md.txt",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/mur/paper_change_log.md.txt",
       "sha256": "a459a98987e67216524a1321a450718544c1308acc3ad3b51d4f3f6e3718b754",
       "size": 9459
     },
     {
-      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/mur/coda_mur_claim_ledger.md.txt",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/mur/coda_mur_claim_ledger.md.txt",
+      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/mur/paper_claim_ledger.md.txt",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/mur/paper_claim_ledger.md.txt",
       "sha256": "eb48d391f40dbf2c850a9c1df46e05e37dd0a3e01be694e84aedb55b59f5d39b",
       "size": 13680
     },
@@ -12772,8 +12772,8 @@
       "size": 4747
     },
     {
-      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/or/coda_or.md",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/or/coda_or.md",
+      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/or/paper.md",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/or/paper.md",
       "sha256": "2675b86e4b84a3338d6e0be0e10f2c975d9819c804e8fae36305e251ed42ce62",
       "size": 13516
     },
@@ -12790,14 +12790,14 @@
       "size": 22792
     },
     {
-      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/or/coda_or_change_log.md.txt",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/or/coda_or_change_log.md.txt",
+      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/or/paper_change_log.md.txt",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/or/paper_change_log.md.txt",
       "sha256": "b47fad5625def7edcf23d4fb7e612e0148a1f9597fb72418dc3ff9996916e363",
       "size": 7671
     },
     {
-      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/or/coda_or_claim_ledger.md.txt",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/or/coda_or_claim_ledger.md.txt",
+      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/or/paper_claim_ledger.md.txt",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/or/paper_claim_ledger.md.txt",
       "sha256": "4a6a746814fe7d9ac1585be8d74c927fed685e7e08be99eb4c977dd9c8034a3b",
       "size": 16149
     },
@@ -13078,8 +13078,8 @@
       "size": 4465
     },
     {
-      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/q/coda_q.md",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/q/coda_q.md",
+      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/q/paper.md",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/q/paper.md",
       "sha256": "bf4084e793bb260c80b88f2d61f134ea24eb923421028462710fd34e8c8214fb",
       "size": 18009,
       "source_sha256": "8f1f9477cbc6780acf3d52951eac59a2a61cec55cf5e95e1850ea6de608fd198",
@@ -13100,14 +13100,14 @@
       "edited_after_copy": "Edited after copy on 2026-10-26: links into the private upstream removed, and paths updated to this repository's renamed folders. source_sha256 keeps the copied bytes."
     },
     {
-      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/q/coda_q_change_log.md.txt",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/q/coda_q_change_log.md.txt",
+      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/q/paper_change_log.md.txt",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/q/paper_change_log.md.txt",
       "sha256": "d4bd1df023082fab1c5d4fa61e7afb43f6f558ff328556c12a78871f36604647",
       "size": 4183
     },
     {
-      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/q/coda_q_claim_ledger.md.txt",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/q/coda_q_claim_ledger.md.txt",
+      "path": "finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/q/paper_claim_ledger.md.txt",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/q/paper_claim_ledger.md.txt",
       "sha256": "864b2e21cee212a7f5303cc8d9b36db9780e601b59d8295e966f5d9af8cb3d81",
       "size": 6972
     },
@@ -28470,8 +28470,8 @@
       "size": 3069
     },
     {
-      "path": "projection_obstruction/covering_edge_descent_to_functorial_presheaves/covering_edge_descent.md",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/covering_edge_descent.md",
+      "path": "projection_obstruction/covering_edge_descent_to_functorial_presheaves/paper.md",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/paper.md",
       "sha256": "ff1bf841bbcc86d6eb9d289db7fb79e302e20d9d236e287203ef01b8823bda25",
       "size": 80356
     },
@@ -28488,22 +28488,22 @@
       "size": 97437
     },
     {
-      "path": "projection_obstruction/covering_edge_descent_to_functorial_presheaves/covering_edge_descent_change_log.md",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/covering_edge_descent_change_log.md",
+      "path": "projection_obstruction/covering_edge_descent_to_functorial_presheaves/paper_change_log.md",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/paper_change_log.md",
       "sha256": "c5c38a963cbe12028e50035f6b19e481faa98c671836cf723bfbd7d952168007",
       "size": 10906,
       "source_sha256": "6008e0f482732f11ebd84d349590d49c24281480ac4331784922bc9e2c2843a2",
       "edited_after_copy": "Edited after copy on 2026-10-26: links into the private upstream removed, and paths updated to this repository's renamed folders. source_sha256 keeps the copied bytes."
     },
     {
-      "path": "projection_obstruction/covering_edge_descent_to_functorial_presheaves/covering_edge_descent_claim_ledger.md",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/covering_edge_descent_claim_ledger.md",
+      "path": "projection_obstruction/covering_edge_descent_to_functorial_presheaves/paper_claim_ledger.md",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/paper_claim_ledger.md",
       "sha256": "8b20be61e61f1a6b2fa0dc8dfb9b547c00be72556bdfdc72821ffe090b1e2acd",
       "size": 15393
     },
     {
-      "path": "projection_obstruction/covering_edge_descent_to_functorial_presheaves/covering_edge_descent_claim_ledger.yaml",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/covering_edge_descent_claim_ledger.yaml",
+      "path": "projection_obstruction/covering_edge_descent_to_functorial_presheaves/paper_claim_ledger.yaml",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects/paper_claim_ledger.yaml",
       "sha256": "d9d4a36470f2cf2123bd7247be7c34422af57491dfea144e2576f7ece69fe8ae",
       "size": 31152
     },
@@ -29182,8 +29182,8 @@
       "size": 3436
     },
     {
-      "path": "projection_obstruction/vector_and_quantum_observer_geometries/vector_and_quantum_observer_geometries.md",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/006_vector_and_quantum_observer_geometries/vector_and_quantum_observer_geometries.md",
+      "path": "projection_obstruction/vector_and_quantum_observer_geometries/paper.md",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/006_vector_and_quantum_observer_geometries/paper.md",
       "sha256": "5b0abe938ada1bd26eb4106ca7709a129c5ce5d8676338468a7ab141755f8d66",
       "size": 61088
     },
@@ -29200,14 +29200,14 @@
       "size": 75332
     },
     {
-      "path": "projection_obstruction/vector_and_quantum_observer_geometries/vector_and_quantum_observer_geometries_change_log.md",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/006_vector_and_quantum_observer_geometries/vector_and_quantum_observer_geometries_change_log.md",
+      "path": "projection_obstruction/vector_and_quantum_observer_geometries/paper_change_log.md",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/006_vector_and_quantum_observer_geometries/paper_change_log.md",
       "sha256": "556577b78f177b5196f419ba026dad39d518bbd1055f930baf6b9f2788a0220b",
       "size": 6243
     },
     {
-      "path": "projection_obstruction/vector_and_quantum_observer_geometries/vector_and_quantum_observer_geometries_claim_ledger.md",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/006_vector_and_quantum_observer_geometries/vector_and_quantum_observer_geometries_claim_ledger.md",
+      "path": "projection_obstruction/vector_and_quantum_observer_geometries/paper_claim_ledger.md",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/006_vector_and_quantum_observer_geometries/paper_claim_ledger.md",
       "sha256": "d58f3e82b4ef00c0f218bafdb644ad954c0e2f3301967497d40edd142cd7cf61",
       "size": 9585,
       "source_sha256": "6c150f52c524fbe2a3efa5107425859d7079391c8a0191d4066ce3bd66b6e172",
@@ -29558,8 +29558,8 @@
       "size": 25
     },
     {
-      "path": "projection_obstruction/m_compatible_gauge_classification/m_compatible_gauge_classification.md",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/007_m_compatible_gauge_classification/m_compatible_gauge_classification.md",
+      "path": "projection_obstruction/m_compatible_gauge_classification/paper.md",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/007_m_compatible_gauge_classification/paper.md",
       "sha256": "4bf4cc974e52afc6899826ec030d1ea51f8afb07806c98ae299c3b57646e1b8e",
       "size": 74322
     },
@@ -29576,14 +29576,14 @@
       "size": 91804
     },
     {
-      "path": "projection_obstruction/m_compatible_gauge_classification/m_compatible_gauge_classification_change_log.md",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/007_m_compatible_gauge_classification/m_compatible_gauge_classification_change_log.md",
+      "path": "projection_obstruction/m_compatible_gauge_classification/paper_change_log.md",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/007_m_compatible_gauge_classification/paper_change_log.md",
       "sha256": "b21b2ddbfeb035fc4979773732fcf92f46a1ced9e5454e6cdc939a03c89863c5",
       "size": 9574
     },
     {
-      "path": "projection_obstruction/m_compatible_gauge_classification/m_compatible_gauge_classification_claim_ledger.md",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/007_m_compatible_gauge_classification/m_compatible_gauge_classification_claim_ledger.md",
+      "path": "projection_obstruction/m_compatible_gauge_classification/paper_claim_ledger.md",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/007_m_compatible_gauge_classification/paper_claim_ledger.md",
       "sha256": "eac9ba57328f9b4e9503bbd12e31ba96d3aa041d30ea5c61b9575582ca216d74",
       "size": 5974,
       "source_sha256": "6c63ca355dd8499da49eb300fad75a10c78a64ceca7226ef6f754277107e2f8e",
@@ -30182,8 +30182,8 @@
       "size": 4688
     },
     {
-      "path": "projection_obstruction/so_k_invariant_gauge_classification/so_k_invariant_gauge_classification.md",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/008_so_k_invariant_gauge_classification/so_k_invariant_gauge_classification.md",
+      "path": "projection_obstruction/so_k_invariant_gauge_classification/paper.md",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/008_so_k_invariant_gauge_classification/paper.md",
       "sha256": "612625208b529241397a125cd8662cbe2b8b7004060d85b9d2d7b74250894e5b",
       "size": 38909,
       "source_sha256": "f12ccfe423a592de5b085949bcc7257f09f03798a60294615e821c260bc6f7d5",
@@ -30204,14 +30204,14 @@
       "edited_after_copy": "Edited after copy on 2026-10-26: links into the private upstream removed, and paths updated to this repository's renamed folders. source_sha256 keeps the copied bytes."
     },
     {
-      "path": "projection_obstruction/so_k_invariant_gauge_classification/so_k_invariant_gauge_classification_change_log.md",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/008_so_k_invariant_gauge_classification/so_k_invariant_gauge_classification_change_log.md",
+      "path": "projection_obstruction/so_k_invariant_gauge_classification/paper_change_log.md",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/008_so_k_invariant_gauge_classification/paper_change_log.md",
       "sha256": "8c368a3dd151613dbf3657748e66d33c2ff3473c193bd339cbf4280621c91e99",
       "size": 9518
     },
     {
-      "path": "projection_obstruction/so_k_invariant_gauge_classification/so_k_invariant_gauge_classification_claim_ledger.md",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/008_so_k_invariant_gauge_classification/so_k_invariant_gauge_classification_claim_ledger.md",
+      "path": "projection_obstruction/so_k_invariant_gauge_classification/paper_claim_ledger.md",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/008_so_k_invariant_gauge_classification/paper_claim_ledger.md",
       "sha256": "f277b48b87096c53233bb5cce91852f2f4255c2bcb38ee0f8a62e404e28054aa",
       "size": 17157,
       "source_sha256": "ae4736919d36f5416f5d851f17d8888aa13496ac06006b64d37ce462d26cadfc",
@@ -30370,8 +30370,8 @@
       "size": 9842
     },
     {
-      "path": "projection_obstruction/coordinate_wise_additivity/coordinate_wise_additivity.md",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/009_coordinate_wise_additivity/coordinate_wise_additivity.md",
+      "path": "projection_obstruction/coordinate_wise_additivity/paper.md",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/009_coordinate_wise_additivity/paper.md",
       "sha256": "831451626bbc078fa3f5b0e60a15e8d3e06ade14dfec9f086e6b1f3ad46d7773",
       "size": 61835,
       "source_sha256": "590035cd7a07d104827ceae12055b3fcd551dadef20e37795bb454554ab1299a",
@@ -30390,14 +30390,14 @@
       "size": 83895
     },
     {
-      "path": "projection_obstruction/coordinate_wise_additivity/coordinate_wise_additivity_change_log.md",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/009_coordinate_wise_additivity/coordinate_wise_additivity_change_log.md",
+      "path": "projection_obstruction/coordinate_wise_additivity/paper_change_log.md",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/009_coordinate_wise_additivity/paper_change_log.md",
       "sha256": "b53c9c32c3c98125608ba25baa5a31fd47dbfa6c29e62436866d610fdc36f516",
       "size": 8207
     },
     {
-      "path": "projection_obstruction/coordinate_wise_additivity/coordinate_wise_additivity_claim_ledger.md",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/009_coordinate_wise_additivity/coordinate_wise_additivity_claim_ledger.md",
+      "path": "projection_obstruction/coordinate_wise_additivity/paper_claim_ledger.md",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/009_coordinate_wise_additivity/paper_claim_ledger.md",
       "sha256": "8419cdbe706a67b721f246acc93e1875ec692fb3ce05329669221efda32afb29",
       "size": 5418,
       "source_sha256": "d8b8843a315778de70abc93a444804f552c2560e401ed29109ab819c55963167",
@@ -30664,14 +30664,14 @@
       "edited_after_copy": "Edited after copy on 2026-10-26: links into the private upstream removed, and paths updated to this repository's renamed folders. source_sha256 keeps the copied bytes."
     },
     {
-      "path": "projection_obstruction/certified_adaptive_quantum_dynamics/033_certified_adaptive_quantum_dynamics_change_log.md",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/033_certified_adaptive_quantum_dynamics/033_certified_adaptive_quantum_dynamics_change_log.md",
+      "path": "projection_obstruction/certified_adaptive_quantum_dynamics/paper_change_log.md",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/033_certified_adaptive_quantum_dynamics/paper_change_log.md",
       "sha256": "97e3ac273f853bd5b75cf2a213e834c35a05c0e90263822e7cd24d13eae66cd9",
       "size": 3121
     },
     {
-      "path": "projection_obstruction/certified_adaptive_quantum_dynamics/033_certified_adaptive_quantum_dynamics_claim_ledger.md",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/033_certified_adaptive_quantum_dynamics/033_certified_adaptive_quantum_dynamics_claim_ledger.md",
+      "path": "projection_obstruction/certified_adaptive_quantum_dynamics/paper_claim_ledger.md",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/033_certified_adaptive_quantum_dynamics/paper_claim_ledger.md",
       "sha256": "ae52b390c10c568601c96945e09bb0674ae61d488c09d7a93178e63bce2f310a",
       "size": 3724
     },
@@ -31006,8 +31006,8 @@
       "edited_after_copy": "Edited after copy on 2026-10-26: links into the private upstream removed, and paths updated to this repository's renamed folders. source_sha256 keeps the copied bytes."
     },
     {
-      "path": "projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/higher_cell_cochain_projection_and_retraction_dynamics.md",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/034_higher_cell_cochain_projection_and_retraction_dynamics/034_higher_cell_cochain_projection_and_retraction_dynamics.md",
+      "path": "projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/paper.md",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/034_higher_cell_cochain_projection_and_retraction_dynamics/034_paper.md",
       "sha256": "3a92b474a161e6b50b31449c36110c5a2acad4be374763ae0e24c47da4bbc975",
       "size": 68117,
       "source_sha256": "4aab3a55219a3f4326ec61bd9669f550bc09ff28ecefb54e6e17a9aa52ba3976",
@@ -31028,14 +31028,14 @@
       "edited_after_copy": "Edited after copy on 2026-10-26: links into the private upstream removed, and paths updated to this repository's renamed folders. source_sha256 keeps the copied bytes."
     },
     {
-      "path": "projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/higher_cell_cochain_projection_and_retraction_dynamics_change_log.md",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/034_higher_cell_cochain_projection_and_retraction_dynamics/034_higher_cell_cochain_projection_and_retraction_dynamics_change_log.md",
+      "path": "projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/paper_change_log.md",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/034_higher_cell_cochain_projection_and_retraction_dynamics/034_paper_change_log.md",
       "sha256": "de72805b1825f62fe126e73a4523a749355712adb4f4e5c6c241bb9e167d0c01",
       "size": 4245
     },
     {
-      "path": "projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/higher_cell_cochain_projection_and_retraction_dynamics_claim_ledger.md",
-      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/034_higher_cell_cochain_projection_and_retraction_dynamics/034_higher_cell_cochain_projection_and_retraction_dynamics_claim_ledger.md",
+      "path": "projection_obstruction/higher_cell_cochain_projection_and_retraction_dynamics/paper_claim_ledger.md",
+      "source_path": "omega_engine_atlas/coda_atlas/F004_papers/002_projection_obstruction/034_higher_cell_cochain_projection_and_retraction_dynamics/034_paper_claim_ledger.md",
       "sha256": "dca79ce78e3290efd3618c340b10522c596747028fdde836716d3d883ef6dee2",
       "size": 20285
     },

@@ -7,7 +7,7 @@
 **Republication date:** 2026-10-15
 
 This ledger records the strongest supported reading of each substantive
-claim. The canonical manuscript is lggr_i_evaluated_path_kernels.md.
+claim. The canonical manuscript is paper.md.
 
 ## Status vocabulary
 

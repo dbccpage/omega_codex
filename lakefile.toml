@@ -1045,7 +1045,7 @@ roots = ["EmbeddedLimits"]
 [[lean_lib]]
 name = "U0Studies"
 srcDir = "fm/lean"
-roots = ["Aleph.«0.2.4.0.22.U0Beginning»", "Aleph.«0.3.5.0.1.CueWindows»", "Aleph.«0.3.5.0.4.Participation»", "Aleph.«0.3.5.0.8.ConcernRetake»", "Aleph.«0.3.5.0.3.KeepEndorsement»", "Aleph.«0.3.5.0.2.DecisionMemory»"]
+roots = ["Aleph.«0.2.4.0.22.Beginning»", "Aleph.«0.3.5.0.1.CueWindows»", "Aleph.«0.3.5.0.4.Participation»", "Aleph.«0.3.5.0.8.ConcernRetake»", "Aleph.«0.3.5.0.3.KeepEndorsement»", "Aleph.«0.3.5.0.2.DecisionMemory»"]
 
 [[lean_lib]]
 name = "OmittedEdgeTriangle"
@@ -1087,7 +1087,7 @@ roots = [
   "Aleph.«1.1.3.0.1.ExecutableReasoning»",
   "Aleph.«1.1.3.0.2.ReasoningAxioms»",
   "Aleph.«1.1.3.0.3.RefinementAxioms»",
-  "Aleph.«1.1.0.0.127.OmegaOneHandoff»",
+  "Aleph.«1.1.0.0.127.OmegaHandoff»",
   "Aleph.«1.2.0.0.12.Regime4Renaming»",
   "Aleph.«1.2.0.0.11.RuleCoverageBlindness»",
   "Aleph.«1.1.0.0.89.IdentificationUndo»",
@@ -1099,7 +1099,7 @@ roots = [
 [[lean_lib]]
 name = "AnomalonCosmosU0"
 srcDir = "fm/lean"
-roots = ["Aleph.«0.2.4.0.22.U0Beginning»", "Aleph.«0.3.5.0.3.KeepEndorsement»", "Aleph.«0.2.4.0.20.ThreePointMapInvalidation»"]
+roots = ["Aleph.«0.2.4.0.22.Beginning»", "Aleph.«0.3.5.0.3.KeepEndorsement»", "Aleph.«0.2.4.0.20.ThreePointMapInvalidation»"]
 
 [[lean_lib]]
 name = "AnomalonCosmosU1"

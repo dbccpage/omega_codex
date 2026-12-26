@@ -78,7 +78,7 @@ def test_claim_maps_reject_status_and_number_drift(package, kind):
     elif kind == "map":
         (package / "docs/lean_claim_map.md").write_text("CODA-17 PROVED_LOCAL", encoding="utf-8")
     else:
-        name = "coda_claim_ledger.md" if kind == "ledger" else "coda.md"
+        name = "paper_claim_ledger.md" if kind == "ledger" else "paper.md"
         p = package / name
         text = p.read_text(encoding="utf-8")
         text = text.replace("CODA-01", "MISSING-01") if kind != "duplicate_marker" else text + " (CODA-01)"

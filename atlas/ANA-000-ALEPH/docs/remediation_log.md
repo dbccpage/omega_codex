@@ -4,7 +4,7 @@
 
 Reviewed head `2f5220df310835fcf32fe1af277930c5f32e7f4c` against
 base `cf80c893245e0de65906f4d519d406d766444569`. All 40 changed
-paths are additions under `omega_engine_one_aleph_ir/`. No merge conflicts existed.
+paths are additions under `omega_engine/alephir/`. No merge conflicts existed.
 
 Three findings were reproduced by four failing regression tests.
 
@@ -210,7 +210,7 @@ Test evidence:
 - `python3 -m unittest tests.test_remediation_slice_a
   tests.test_inventory_ir_index`: 32 tests, OK, exit 0.
 - Full suite after: `python3 -m unittest discover -s tests` from
-  `omega_engine_one_aleph_ir`: 107 tests, OK, exit 0 (includes concurrent slices'
+  `omega_engine/alephir`: 107 tests, OK, exit 0 (includes concurrent slices'
   tests present in staging at run time).
 
 ## Slice D — P1 schema unification + end-to-end + P1 regression harness

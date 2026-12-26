@@ -9,18 +9,18 @@ set_option autoImplicit false
 
 namespace ZjhcWitnessedTransition.CanonicalBridge
 
-abbrev toCanonical (u : U0) : Unnamed.U0 :=
+abbrev toCanonical (u : U0) : Unnamed.Unpointed :=
   ⟨u.H, ⟨u.ends.swap, u.ends.invol, u.ends.free, u.ends.oneOrbit⟩⟩
 
-abbrev ofCanonical (u : Unnamed.U0) : U0 :=
+abbrev ofCanonical (u : Unnamed.Unpointed) : U0 :=
   ⟨u.H, ⟨u.ends.swap, u.ends.invol, u.ends.free, u.ends.oneOrbit⟩⟩
 
 @[simp] theorem ofCanonical_toCanonical (u : U0) : ofCanonical (toCanonical u) = u := rfl
-@[simp] theorem toCanonical_ofCanonical (u : Unnamed.U0) : toCanonical (ofCanonical u) = u := rfl
+@[simp] theorem toCanonical_ofCanonical (u : Unnamed.Unpointed) : toCanonical (ofCanonical u) = u := rfl
 
 theorem toCanonical_boolU0 : toCanonical boolU0 = Unnamed.boolModel := rfl
 
-theorem orbit_eq (u : Unnamed.U0) : (ofCanonical u).Orbit = u.Orbit := rfl
+theorem orbit_eq (u : Unnamed.Unpointed) : (ofCanonical u).Orbit = u.Orbit := rfl
 
 private def toCanonicalLabel {H : Type} (p : PairLabel H) : Unnamed.PairLabel H :=
   ⟨p.a, p.b, p.distinct, p.covers⟩
@@ -47,15 +47,15 @@ def ofCanonicalOccurrence {H : Type} : Unnamed.UnorderedOccurrence H → Unorder
   Quot.inductionOn o fun _ => rfl
 
 /-- A bare canonical endomorphism commuting with the partner is injective. -/
-theorem map_injective (u : Unnamed.U0) (f : Unnamed.Map u u) :
+theorem map_injective (u : Unnamed.Unpointed) (f : Unnamed.Map u u) :
     ∀ x y, f.f x = f.f y → x = y :=
   u0_equivariant_endomorphism_injective (ofCanonical u) f.f f.commutes
 
-theorem occurrence_inhabited (u : Unnamed.U0) : Nonempty (Unnamed.UnorderedOccurrence u.H) := by
+theorem occurrence_inhabited (u : Unnamed.Unpointed) : Nonempty (Unnamed.UnorderedOccurrence u.H) := by
   obtain ⟨o⟩ := native_unordered_occurrence_inhabited (ofCanonical u)
   exact ⟨toCanonicalOccurrence o⟩
 
-theorem occurrence_subsingleton (u : Unnamed.U0) (o p : Unnamed.UnorderedOccurrence u.H) :
+theorem occurrence_subsingleton (u : Unnamed.Unpointed) (o p : Unnamed.UnorderedOccurrence u.H) :
     o = p := by
   have h := native_unordered_occurrence_subsingleton (ofCanonical u)
     (ofCanonicalOccurrence o) (ofCanonicalOccurrence p)
@@ -65,14 +65,14 @@ theorem occurrence_subsingleton (u : Unnamed.U0) (o p : Unnamed.UnorderedOccurre
     _ = p := toCanonicalOccurrence_ofCanonicalOccurrence p
 
 /-- The supplied update sends every two-copy configuration to the image of the canonical occurrence. -/
-theorem step_eq_occurrence (u : Unnamed.U0) (c : UnorderedPair u.H)
+theorem step_eq_occurrence (u : Unnamed.Unpointed) (c : UnorderedPair u.H)
     (o : Unnamed.UnorderedOccurrence u.H) :
     makeDiffStep (ofCanonical u) c = embedNativeOcc (ofCanonicalOccurrence o) := by
   obtain ⟨a, _⟩ := u.ends.oneOrbit
   exact (makeDiffStep_eq_mixed (ofCanonical u) c a).trans
     (embedNativeOcc_eq_mixed (ofCanonical u) (ofCanonicalOccurrence o) a).symm
 
-theorem unique_noninjective_step (u : Unnamed.U0) (f : UnorderedPair u.H → UnorderedPair u.H)
+theorem unique_noninjective_step (u : Unnamed.Unpointed) (f : UnorderedPair u.H → UnorderedPair u.H)
     (commutes : ∀ c, f (exchAct (ofCanonical u) c) = exchAct (ofCanonical u) (f c))
     (noninj : ¬ (∀ c d, f c = f d → c = d)) :
     ∀ c, f c = makeDiffStep (ofCanonical u) c :=
@@ -80,7 +80,7 @@ theorem unique_noninjective_step (u : Unnamed.U0) (f : UnorderedPair u.H → Uno
 
 /-- The equal-to-different witness with its exchanged twin and persistent update,
 specialized to an arbitrary canonical carrier with decidable equality. -/
-theorem witnessed_transition (u : Unnamed.U0) [DecidableEq u.H] :
+theorem witnessed_transition (u : Unnamed.Unpointed) [DecidableEq u.H] :
     let step := makeDiffStep (ofCanonical u)
     let exchange := exchAct (ofCanonical u)
     ∃ before : UnorderedPair u.H,

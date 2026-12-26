@@ -21,9 +21,9 @@ Positions are indices into the replay's own occurrence list. A reader receives
 the declared columns at a supplied position. With no declared observation
 the readout is absent. A declared empty list produces a present empty reading.
 -/
-namespace OmegaCodex.U1.GenesisPassage
+namespace OmegaCodex.Genesis.GenesisPassage
 
-open PrimitivePassage OmegaCodex.U1.GenesisReadings
+open PrimitivePassage OmegaCodex.Genesis.GenesisReadings
 open OmegaCodex.Cosmos.EncounterPerformance
 
 def positionView {n : Nat} (s : PState) (i : Fin n) : Option (List Bool) :=
@@ -119,4 +119,4 @@ theorem trace_reading {n : Nat} (s : PState) (records : List TraceAlgebra.TRecor
       positionView (replayP (TraceAlgebra.eraseTrace records) s) i :=
   congrArg (fun state => positionView state i) (TraceAlgebra.replay_erases records s aligned).symm
 
-end OmegaCodex.U1.GenesisPassage
+end OmegaCodex.Genesis.GenesisPassage

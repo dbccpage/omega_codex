@@ -14,7 +14,7 @@
 2. **`DER-12102` (Ten-rule former closure, odd-carrier obstruction, and proof-lift separation)**:
    - Extends the type-former closure of `DER-401` to the ten-rule inductive grammar `ClosedFormer` (`atom`, `unit`, `empty`, `prod`, `arrow`, `subtype`, `quot`, `sigma`, `pi`, `proofLift`), showing `closedFormer_atMostOne`, `closedFormer_no_twoness`, and `code_in_closedFormer` whenever every atom sort has at most one element, while `proof_carrier_atMostOne` and `propext_collapses_equivalent` separate proof inhabitants in `PLift P` and equivalent propositions from `Prop` two-ness.
    - Establishes on `Fin 3` (`partner3`) that a symmetric irreflexive full-support partner relation exists while every endomap fails fixed-point-free involution (`three_point_no_free_involution`) and every partner selector fails permutation equivariance (`no_automorphism_invariant_selector_fin3`).
-   - Leaves `OWE-201` (cross-signature comparison of `S1` vs `U0`) open.
+   - Leaves `OWE-201` (cross-signature comparison of `S1` vs `Unpointed`) open.
 
 ## Claim Hygiene Summary
 

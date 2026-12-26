@@ -45,8 +45,8 @@ This integration is not a publication-readiness verdict.
 The requested source folder contained a v1.1 design-paper header, an older
 v0.2.x changelog history, a separate foundational manuscript/ledger, a
 discipline companion, recovery records, and diagrams. This edition resolves
-that multiple-manuscript surface into one active `coda.md` and one active
-`coda_claim_ledger.md`. The 2.0.0 version marks consolidation; it is not an
+that multiple-manuscript surface into one active `paper.md` and one active
+`paper_claim_ledger.md`. The 2.0.0 version marks consolidation; it is not an
 assertion that the research programme's open constructions are finished.
 
 - Rewrote the paper as a connected exposition: witnessed difference;
@@ -211,5 +211,5 @@ rewriting them would falsify where each quotation was read.
 
 The monograph package directory `coda_atlas/F005_coda/design/` was renamed to
 `coda_atlas/F005_coda/coda/`, aligning with the core monograph series naming
-standard. The core files were renamed to `coda.md`, `coda_change_log.md`, and
-`coda_claim_ledger.md`.
+standard. The core files were renamed to `paper.md`, `paper_change_log.md`, and
+`paper_claim_ledger.md`.

@@ -3,12 +3,12 @@ Change Log — GS-002: SO(k)-Invariant Gauge Rigidity
 
 --- yaml
 title: GS-002 SO(k)-Invariant Gauge Rigidity Change Log
-file_name: 008_so_k_invariant_gauge_classification_change_log.md
+file_name: 008_paper_change_log.md
 file_location: omega_engine/research/published/005_gauge_selection/
 status: Canonical
 paper_id: GS-002
 canonical_version: v2.0.0
-legacy_filename: 002_so_k_invariant_gauge_classification.md
+legacy_filename: 002_paper.md
 date: 2026-09-21
 ---
 

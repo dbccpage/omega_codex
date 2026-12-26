@@ -14,8 +14,8 @@ abstract: |
 **Paper ID:** `lggr_v_local_green_global_red`  
 **Date:** 2026-10-15  
 **Version:** 1.3.2  
-**Claim Ledger:** `lggr_v_local_green_global_red_claim_ledger.md`  
-**Change Log:** `lggr_v_local_green_global_red_change_log.md`  
+**Claim Ledger:** `paper_claim_ledger.md`  
+**Change Log:** `paper_change_log.md`  
 **License:** CC-BY-4.0
 
 ---

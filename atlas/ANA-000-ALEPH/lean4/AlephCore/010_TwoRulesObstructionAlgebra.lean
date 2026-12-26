@@ -3,7 +3,7 @@ import Init
 set_option autoImplicit false
 
 /-!
-# One.TwoRulesObstructionAlgebra — Two-Rule Obstruction Algebra & Repair Hierarchy
+# AlephCore.TwoRulesObstructionAlgebra — Two-Rule Obstruction Algebra & Repair Hierarchy
 
 AuthorityEffect: None.
 Terms (host, priced): pure Lean core (`Init` only). Zero `sorry`, zero `admit`,
@@ -19,7 +19,7 @@ Consolidates and compiles two previously uncompiled components from
    irreducible yet not inclusion-minimal and `no_least_repair`).
 -/
 
-namespace One.TwoRulesObstructionAlgebra
+namespace AlephCore.TwoRulesObstructionAlgebra
 
 /-! ## Part 1 — Two-Rule Obstruction Algebra (`RR-10`) -/
 
@@ -372,4 +372,4 @@ theorem pqr_locally_irreducible_not_inclusion_minimal :
       rcases hsy with h | h <;> cases h
   · exact ⟨fun _ => rfl, fun _ => rfl, fun _ => rfl⟩
 
-end One.TwoRulesObstructionAlgebra
+end AlephCore.TwoRulesObstructionAlgebra

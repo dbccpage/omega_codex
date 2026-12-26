@@ -1,4 +1,4 @@
-"""Exact typed expression DAG and partial One.AbsorbedExpr observation.
+"""Exact typed expression DAG and partial AbsorbedExpr observation.
 
 IDs are local to one immutable snapshot. The report is never an identity key.
 """
@@ -16,9 +16,9 @@ from .corpus import wire
 from .export_receipt import parse_export_receipts
 from .inventory import module_of
 from .ir import CHILD_POS
-from .one_codec import pack, unpack
+from .expr_dag_codec import pack, unpack
 
-EXPORTER = Path(__file__).resolve().parents[2] / "fm" / "lean" / "AlephIR" / "ExportIR.lean"
+EXPORTER = Path(__file__).resolve().parents[3] / "fm" / "lean" / "AlephIR" / "ExportIR.lean"
 ARITY = {"v": 1, "sort": 1, "c": 2, "@": 2, "lam": 3, "pi": 3,
          "let": 4, "proj": 3, "nat": 1, "str": 1}
 SCHEMA = """
@@ -34,7 +34,7 @@ CREATE INDEX IF NOT EXISTS lookup_name ON decl(name);
 
 
 def observe(node, reports):
-    """Only closed numeric sort levels and the six One constructors have a view."""
+    """Only closed numeric sort levels and the six AbsorbedExpr constructors have a view."""
     if None in reports:
         return None
     tag = node[0]

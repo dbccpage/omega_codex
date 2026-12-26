@@ -1,6 +1,6 @@
 import Init
-import One.«7.1.GenesisCapacityAndHorizon»
-import One.«7.2.GenesisGluingAndBell»
+import AlephCore.«7.1.GenesisCapacityAndHorizon»
+import AlephCore.«7.2.GenesisGluingAndBell»
 
 namespace Aleph.Models.Genesis
 

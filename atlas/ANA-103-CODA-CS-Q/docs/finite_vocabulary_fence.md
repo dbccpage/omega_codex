@@ -13,4 +13,4 @@
 
 **Non-inference (mandatory):** continuum scalars ⇏ finite certificate; finite certificate ⇏ finite-dim Hilbert; finite carrier ⇏ continuum object is finite.
 
-Related: `../coda_cs_q_bridge.md` §7–§8; `../lean4/Algebra.lean` and `../lean4/D01D02Records.lean`. The finite runtime domain is the explicit sample list D; it is not the arbitrary type X of the Lean factorization theorem.
+Related: `../paper.md` §7–§8; `../lean4/Algebra.lean` and `../lean4/D01D02Records.lean`. The finite runtime domain is the explicit sample list D; it is not the arbitrary type X of the Lean factorization theorem.

@@ -15,7 +15,7 @@ DuplicateDecls uses its upstream binder and universe normalization. A candidate 
 
 ## Run the audit
 
-From `omega_engine_one_aleph_ir`, with Lean available through Elan or an explicit Lean 4.35.0 binary:
+From `omega_engine/alephir`, with Lean available through Elan or an explicit Lean 4.35.0 binary:
 
 ```sh
 python3 -m aleph_ir.declaration_audit --out /path/to/audit/declarations.json
@@ -66,7 +66,7 @@ Run from the repository root in PowerShell with a Python 3.11+ environment, Rust
 
 ```powershell
 $repo = (Get-Location).Path
-$ir = Join-Path $repo 'omega_engine_one_aleph_ir'
+$ir = Join-Path $repo 'omega_engine/alephir'
 $root = Join-Path $repo 'fm\lean'
 $state = Join-Path $env:LOCALAPPDATA 'AlephIR'
 New-Item -ItemType Directory -Force $state | Out-Null
@@ -88,7 +88,7 @@ python -m aleph_ir.worker run --continuous @opts
 Keep the terminal open or use Task Scheduler. Closing Codex has no effect on a worker started locally. In a second PowerShell session at the repository root run any of these commands.
 
 ```powershell
-Set-Location omega_engine_one_aleph_ir
+Set-Location omega_engine/alephir
 $db = Join-Path $env:LOCALAPPDATA 'AlephIR\aleph.db'
 python -m aleph_ir.worker status --db $db
 python -m aleph_ir.worker failures --db $db
@@ -101,7 +101,7 @@ Wait for the active job to finish. To resume, run `python -m aleph_ir.worker run
 
 For login startup, save the setup block without provisioning as a local ps1 file, replace the first line with the absolute repository path assignment and use the absolute Python path. In Task Scheduler create an **At log on** task for the current user, with program `powershell.exe` and arguments `-NoProfile -File "C:\path\start-aleph.ps1"`. Set the working directory to the repository root. Select **Do not start a new instance** and restart on failure after one minute. Disable the task time limit for continuous operation. End the script with `exit $LASTEXITCODE` to propagate Python failures. The worker was tested on Linux. PowerShell and Task Scheduler are untested. Sleep suspends processing.
 
-For the One project set the root to `atlas\papers\000_anomalon_cosmos\ANA-666-ONE-AND-ALEPH\lean4`, scope to `One`, and use another database and the corresponding Lean pin. The worker builds from source with a private directory containing the declared in-scope import closure. It fingerprints Lake configuration, but does not provision external Lake dependencies. A missing import is a failure. Existing release shards with verified manifests can use [convergence](convergence.md). Near the disk reserve the worker pauses. It never cleans up corpus sources or historical receipts. Budget storage for retained artifacts and logs.
+For the One project set the root to `atlas\papers\000_anomalon_cosmos\ANA-000-CORE-AND-ALEPH\lean4`, scope to `One`, and use another database and the corresponding Lean pin. The worker builds from source with a private directory containing the declared in-scope import closure. It fingerprints Lake configuration, but does not provision external Lake dependencies. A missing import is a failure. Existing release shards with verified manifests can use [convergence](convergence.md). Near the disk reserve the worker pauses. It never cleans up corpus sources or historical receipts. Budget storage for retained artifacts and logs.
 
 ### Evidence and limits
 

@@ -1,4 +1,4 @@
-import WitnessedDifference.OmegaOneHandoff
+import WitnessedDifference.OmegaHandoff
 
 /-! Independent finite replay. The observed path is reconstructed as its start,
 end, and crossing count on the single agreed edge. Each next name is predicted
@@ -6,7 +6,7 @@ from the preceding name. The Python checker instead compares vertex sequences.
 Print one line per sheet pair, with e/d/r for equal/different/refused. -/
 namespace OmegaOnePathReplay
 
-open WitnessedDifference.OmegaOneHandoff (Sheet accepts)
+open WitnessedDifference.OmegaHandoff (Sheet accepts)
 
 structure Reading where
   start : Nat

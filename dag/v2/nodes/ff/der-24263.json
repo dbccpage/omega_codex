@@ -18,7 +18,7 @@
     {
       "content_sha256": "f6f029f73f9ab6ad9d2c51aaf07339dae9e433c0a7cc25ba431dabae5ede6af9",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/U0/WindowCapacity.lean",
+      "path": "fm/lean/AnomalonCosmos/Unpointed/WindowCapacity.lean",
       "role": "secondary_lean_source"
     },
     {

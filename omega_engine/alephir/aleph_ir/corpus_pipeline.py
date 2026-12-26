@@ -28,7 +28,7 @@ from typing import Any, Sequence
 from . import engine_client
 from .inventory import Inventory
 
-REPO_ROOT = Path(__file__).resolve().parents[2]
+REPO_ROOT = Path(__file__).resolve().parents[3]
 EXPORT_IR_LEAN = REPO_ROOT / "fm" / "lean" / "AlephIR" / "ExportIR.lean"
 
 

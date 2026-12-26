@@ -3,7 +3,7 @@
 **Paper:** A finite evaluator overlay across six system roles\
 **Date:** 2026-10-15 (evidence-capture baseline: 2026-10-15)\
 **Version:** 1.5.3\
-**Primary manuscript:** lggr_iii_epk_gtla_overlay.md\
+**Primary manuscript:** paper.md\
 **Evidence boundary:** paper-local Python, notebooks, Lean 4, and build scripts
 
 This ledger records the claims retained by the thin synthesis paper. Earlier

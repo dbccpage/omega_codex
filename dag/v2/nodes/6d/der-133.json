@@ -70,7 +70,7 @@
     {
       "content_sha256": "f3a219241a7f0b0e315d0ce62e97693e436ccb93744c249badcd7d9ef58c2ba6",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/U0/TransportObstruction.lean",
+      "path": "fm/lean/AnomalonCosmos/Unpointed/TransportObstruction.lean",
       "role": "secondary_lean_source"
     },
     {

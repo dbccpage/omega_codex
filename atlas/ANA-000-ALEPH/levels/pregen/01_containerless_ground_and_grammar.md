@@ -26,7 +26,7 @@ In Lean 4, [`PreGenesisOwe05Bridge.lean`](../lean4/PreGenesisOwe05Bridge.lean) s
 
 ### 2.1 Challenge 0: Complete Inertia (`genesis_underivable`)
 
-In the `19L57G1` derivation formalization ([`Inertia.lean`](../../../../../fm/lean/AnomalonCosmos/U1/19L57G1/Inertia.lean) and [`Kernel.lean`](../../../../../fm/lean/AnomalonCosmos/U1/19L57G1/Kernel.lean)), the initial `genesis` regime is `⟨0, [], [], [], []⟩`: zero data, zero judgment forms, zero instances, zero uniform rules, and zero pair-separation requirements.
+In the `19L57G1` derivation formalization ([`Inertia.lean`](../../../../../fm/lean/AnomalonCosmos/Genesis/19L57G1/Inertia.lean) and [`Kernel.lean`](../../../../../fm/lean/AnomalonCosmos/Genesis/19L57G1/Kernel.lean)), the initial `genesis` regime is `⟨0, [], [], [], []⟩`: zero data, zero judgment forms, zero instances, zero uniform rules, and zero pair-separation requirements.
 
 - **`genesis_underivable`:** Lean 4 checks that for every judgment instance `i`, `¬ derivable genesis i` holds.
 - **`underivable_of_empty`:** Whenever `r.insts = []` and `r.rules = []`, nothing is derivable in `r`; no successor state is generated internally, and the only transitions in the model are indexed by external events (`stepE`).
@@ -36,7 +36,7 @@ In the `19L57G1` derivation formalization ([`Inertia.lean`](../../../../../fm/le
 
 In Challenge 1, the external caller supplies a fresh inscription—for instance `<a>` (with a payload glyph inside the brackets) and subsequently `<ab>`. Externally, the caller sees a new glyph and sees cardinality increase from one token to two, or compares `"<a>"` against `"<ab>"` (Transcript 01; Transcript 03; Transcript 04). Internally, nothing changes:
 
-1. **`supply_no_op`:** In [`Inertia.lean`](../../../../../fm/lean/AnomalonCosmos/U1/19L57G1/Inertia.lean) (`stepE r (.supply t) = some r`), supplying a raw token leaves the internal regime unchanged. As Transcript 03 puts it, **supply is not difference**—handing someone a book in an unfamiliar script adds a physical object to their hands without giving them an apparatus to parse its symbols.
+1. **`supply_no_op`:** In [`Inertia.lean`](../../../../../fm/lean/AnomalonCosmos/Genesis/19L57G1/Inertia.lean) (`stepE r (.supply t) = some r`), supplying a raw token leaves the internal regime unchanged. As Transcript 03 puts it, **supply is not difference**—handing someone a book in an unfamiliar script adds a physical object to their hands without giving them an apparatus to parse its symbols.
 2. **Observational collapse (`collapsed_of_no_insts`):** When `r.insts = []`, derivability in any well-formed context `c` depends at most on the form index, so `collapsed r d d'` holds for every pair `d, d'`. Thus `<a>` and `<ab>` are **observationally collapsed**: internally indistinguishable blobs (Transcript 01).
 3. **Entry without expressive increase (`admission_without_expressive_increase`):** Starting from `R2L := ⟨2, [], [], [], [(0, 1)]⟩` (the two-datum, zero-instance Challenge 3 regime carrying pair-separation requirement `(0, 1)` in `Kernel.lean`), even recording a fresh datum changes the regime's datum count (`s ≠ R2L`) while leaving the previously supplied pair collapsed (`collapsed s 0 1`) whenever no separating instances exist (`Inertia.lean`, lines 85–88).
 

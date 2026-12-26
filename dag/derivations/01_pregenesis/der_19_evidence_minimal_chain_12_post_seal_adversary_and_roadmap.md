@@ -59,15 +59,15 @@ EXIT_11_LEAN=0
 ```text
 === [1] OQ-04: mu2_unique_general FOR STRICTLY INCREASING ARITY WEIGHTS ===
   Reading L (R2L): n=2, req=(0, 1), total 2-item separating responses (arity<=4) = 30
-    phiLinear(k) = k                    | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to U0: True)
-    phiSingleHole(n,k) = k*n^(k-1)      | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to U0: True)
-    phiMultiHole(n,k) = (n+1)^k - n^k   | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to U0: True)
-    phiCustom(k) = 1 if k==1 else 2     | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to U0: True)
+    phiLinear(k) = k                    | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to Unpointed: True)
+    phiSingleHole(n,k) = k*n^(k-1)      | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to Unpointed: True)
+    phiMultiHole(n,k) = (n+1)^k - n^k   | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to Unpointed: True)
+    phiCustom(k) = 1 if k==1 else 2     | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to Unpointed: True)
   Reading F (R2F): n=3, req=(1, 2), total 2-item separating responses (arity<=4) = 116
-    phiLinear(k) = k                    | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to U0: True)
-    phiSingleHole(n,k) = k*n^(k-1)      | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to U0: True)
-    phiMultiHole(n,k) = (n+1)^k - n^k   | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to U0: True)
-    phiCustom(k) = 1 if k==1 else 2     | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to U0: True)
+    phiLinear(k) = k                    | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to Unpointed: True)
+    phiSingleHole(n,k) = k*n^(k-1)      | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to Unpointed: True)
+    phiMultiHole(n,k) = (n+1)^k - n^k   | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to Unpointed: True)
+    phiCustom(k) = 1 if k==1 else 2     | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to Unpointed: True)
 
 === [2] OQ-03: 4-CONDITION CHARACTERIZATION OF 16 / 1024 MEMORY PACKETS ===
   Total packets (|M|=|I|=|O|=2): 1024
@@ -193,7 +193,7 @@ EXIT_11_PY=0
 
 | Attack ID | Target Claim (`file:line`) | Attempted Countermodel / Scope Stress-Test | Verdict (`Holds as Scoped` / `Scope Narrowed`) | Exact Narrowed Statement |
 | :--- | :--- | :--- | :--- | :--- |
-| **RT-01** | `9_oq01_to_oq04.lean:247-250`, `363-366` (`OQ-04`: `mu2_unique_general`, `mu2_unique_F_general`) | **(a) Unconstrained list length `\|δ\| > 2` with `φ 1 = 0`:** `hphi : ∀ k ≥ 2, φ 1 < φ k` allows `φ 1 = 0`, `φ k = 1` (`k ≥ 2`). On `\|δ\| = 3`, `δ = [.newForm 1, .newForm 1, .newInst 0 [0]]` separates `(0,1)` with `phiSum φ δ = 0 ≤ φ 1`, while `(applyItems R2L δ).forms = [1, 1] ≇ U0.forms = [1]`.<br>**(b) Axiom footprint:** `#print axioms` reports `[propext, Quot.sound]` from `omega`/`decide`. | **Scope Narrowed** (requires either fixed `\|δ\| = 2` from lexicographic first stage `μ1 = 2`, or positive unary floor `1 ≤ φ 1` when bounding `phiSum` alone) | Among 2-item responses `δ = [a, b]` (`μ1(δ) = 2`) with `∀ k ≥ 2, φ 1 < φ k` — or among arbitrary-length responses under lexicographic `(length, phiSum φ)` minimization with `1 ≤ φ 1` — every valid separator of `R2L` (resp. `R2F`) with `phiSum φ δ ≤ φ 1` is isomorphic via `RegimeIso` to `U0` (resp. `U0_F`). |
+| **RT-01** | `9_oq01_to_oq04.lean:247-250`, `363-366` (`OQ-04`: `mu2_unique_general`, `mu2_unique_F_general`) | **(a) Unconstrained list length `\|δ\| > 2` with `φ 1 = 0`:** `hphi : ∀ k ≥ 2, φ 1 < φ k` allows `φ 1 = 0`, `φ k = 1` (`k ≥ 2`). On `\|δ\| = 3`, `δ = [.newForm 1, .newForm 1, .newInst 0 [0]]` separates `(0,1)` with `phiSum φ δ = 0 ≤ φ 1`, while `(applyItems R2L δ).forms = [1, 1] ≇ Unpointed.forms = [1]`.<br>**(b) Axiom footprint:** `#print axioms` reports `[propext, Quot.sound]` from `omega`/`decide`. | **Scope Narrowed** (requires either fixed `\|δ\| = 2` from lexicographic first stage `μ1 = 2`, or positive unary floor `1 ≤ φ 1` when bounding `phiSum` alone) | Among 2-item responses `δ = [a, b]` (`μ1(δ) = 2`) with `∀ k ≥ 2, φ 1 < φ k` — or among arbitrary-length responses under lexicographic `(length, phiSum φ)` minimization with `1 ≤ φ 1` — every valid separator of `R2L` (resp. `R2F`) with `phiSum φ δ ≤ φ 1` is isomorphic via `RegimeIso` to `Unpointed` (resp. `U0_F`). |
 | **RT-02** | `9_oq01_to_oq04.lean:585-601`, `633-635` (`OQ-03`: `oq03_retains_iff_four_conditions`, `oq03_factor_counts`) | **(a) Coupling of `C4` (`cond4ReflexiveApart`):** `C4` references `uMask` and `rMask` via `o0, o1`; `C4 ↔ C4'` (`approx(0,0) ∧ approx(1,1)`) holds only when `C1 ∧ C2 ∧ C3` make `{o0, o1} = {0, 1}` surjective onto `\|O\| = 2`. On `\|O\| ≥ 3`, 2 test runs visit at most 2 outputs, leaving `approx(2, 2)` unconstrained.<br>**(b) Multi-step idle drift:** `retainsDistinction` tests 1 idle step (`idleSteps = 1`); `uMask ∈ {1, 9}` (`u(m, 0) = !m`) swaps `o0 ↔ o1` between odd and even idle durations unless `C2'` (`cond2PrimeIdleId`) holds. | **Scope Narrowed** (binary carrier `\|M\| = \|I\| = \|O\| = 2` and single idle step `t_idle = 1` for the `16 / 1024` count; `4 / 1024` under `C2'` for arbitrary `t_idle ≥ 1`) | On `\|M\| = \|I\| = \|O\| = 2`, 1-step operational retention `retainsDistinction p = true` holds iff `C1 ∧ C2 ∧ C3 ∧ C4` (`16 / 1024` packets). Because `C1 ∧ C2 ∧ C3` force `{o0, o1} = O`, `C4` reduces on that fiber to `C4'` (`approx(0,0) ∧ approx(1,1)`). Time-invariant retention across all idle lengths `t_idle ≥ 1` holds iff `C1 ∧ C2' ∧ C3 ∧ C4'` (`4 / 1024` packets). |
 | **RT-03** | `9_oq01_to_oq04.lean:690-694` (`OQ-01`: `list_expansion_requires_target_ne`) | **Vacuous list membership hypotheses:** In `list_expansion_requires_target_ne`, `_ha : a ∈ F x0` and `_hb : b ∈ F x0` do not appear in the proof term `irrefl_witness_ne hirr hab`. Passing `F x0 = []` still yields `a ≠ b` from `R a b` alone. | **Holds as Scoped** (upgraded in Slice 1 to bound `(F x0).length ≥ 2`) | If `Irrefl R`, `a ∈ F x0`, `b ∈ F x0`, and `R a b`, then `a ≠ b`, `2 ≤ (F x0).length`, and `¬ Subsingleton X1`. |
 | **RT-04** | `9_oq01_to_oq04.lean:757-763`, `780-796` (`OQ-02`: `d0SignedInt`, `d1SignedCycInt`, `oq02_vortex_not_in_im_d0`) | **Edge orientation convention (`e02` vs `e20`):** `../../../../../../lean4/DerivationSources/N01Pregenesis/Der19/Evidence/MinimalChain/N9Oq01ToOq04.lean` uses simplicial orientation `e02 = (0, 2)` (`v2 - v0`) with `d1SignedCycInt (e01, e12, e02) = e01 + e12 - e02`, giving `d1SignedCycInt (1, 1, 1) = 1`, whereas `wdp.md:613-625` uses cyclic orientation `e20 = (2, 0)` (`v0 - v2`) with `d1 = e01 + e12 + e20`, giving `d1 (1, 1, 1) = 3` (reconciled in `wdp.md:1478-1483`). | **Holds as Scoped** (orientation convention explicitly documented) | Under simplicial edge orientation `(e01, e12, e02) = (v1 - v0, v2 - v1, v2 - v0)`, `d1SignedCycInt (e01, e12, e02) = e01 + e12 - e02` satisfies `d1 ∘ d0 = 0`, `d1 (1, 1, 1) = 1 ≠ 0`, and `min_{c ∈ Z^3} \|(1, 1, 1) - d0 c\|_1 = 1` (achieved at `c = (0, 1, 1)`). Under cyclic orientation `e20 = -e02`, `vortex1 = (1, 1, 1)` maps to `(1, 1, -1)` in simplicial coordinates. |
@@ -375,7 +375,7 @@ flowchart TD
 
 ### 3. Legacy Definitions, Fields, and Arguments Deleted as Redundant or Unjustified
 - **Deleted duplicate 2-point types `Pos` (`TwoPosition.lean:28`) and `Val` (`Separation.lean:241`):** Replaced by `MirrorNonIdentification.TwoPoint`.
-- **Deleted duplicate `U0` regime re-declarations inside `Separation.lean:51-56`:** `Separation.lean` only needs the 6 operation transitions on small finite records; full `Regime4` belongs in Slice 2 (`MinimalSeparation.lean`).
+- **Deleted duplicate `Unpointed` regime re-declarations inside `Separation.lean:51-56`:** `Separation.lean` only needs the 6 operation transitions on small finite records; full `Regime4` belongs in Slice 2 (`MinimalSeparation.lean`).
 - **Deleted rhetorical comments and prose labels (`"internal time/place"`, `"worldline"`, `"pre-geometric"`):** Forbidden by `AGENTS.md`.
 
 ### 4. Exact Lean 4 Theorem Signatures to Implement in `lean/TorsorAndOperations.lean`
@@ -516,12 +516,12 @@ end OmegaCodex
 - `theory_of_finite_quantum_mechanics/wdp/witnessed_difference_programme.md:4555-4642` (`WDP-CH10-T01`, `C02`)
 
 ### 2. Assumptions Made (and Why Each Is Needed)
-1. **Pruned 4-tuple regime `Regime4 = (data, forms, insts, reqs)`:** Following [`3_regime_fields.md`](file:///C:/Users/a343o/source/repos/omega_codex/audit/2026-11-05_minimal_chain/3_regime_fields.md#L9-L20), the 2-valued truth carrier `U = {0, 1}` is fixed to `Bool` and `rules : List Nat` is omitted from the core minimal-separation state (because `rules = []` in `R2L`, `R2F`, `U0`, and `U0_F`, and adding an all-input rule `.newRuleAll f` only destroys separability). A standalone bridge lemma `separable_of_subrules` preserves the legacy rule-monotonicity statement for callers that inspect `rules`.
-2. **Strictly increasing positive arity weight `φ : Nat → Nat` (`1 ≤ φ 1` and `∀ k ≥ 2, φ 1 < φ k`):** Required by **RT-01** so that `phiSum φ δ ≤ φ 1` forces unary separation (`U0` / `U0_F`) both on 2-item responses (`μ1 = 2`) and under lexicographic `(length, phiSum φ)` minimization.
+1. **Pruned 4-tuple regime `Regime4 = (data, forms, insts, reqs)`:** Following [`3_regime_fields.md`](file:///C:/Users/a343o/source/repos/omega_codex/audit/2026-11-05_minimal_chain/3_regime_fields.md#L9-L20), the 2-valued truth carrier `U = {0, 1}` is fixed to `Bool` and `rules : List Nat` is omitted from the core minimal-separation state (because `rules = []` in `R2L`, `R2F`, `Unpointed`, and `U0_F`, and adding an all-input rule `.newRuleAll f` only destroys separability). A standalone bridge lemma `separable_of_subrules` preserves the legacy rule-monotonicity statement for callers that inspect `rules`.
+2. **Strictly increasing positive arity weight `φ : Nat → Nat` (`1 ≤ φ 1` and `∀ k ≥ 2, φ 1 < φ k`):** Required by **RT-01** so that `phiSum φ δ ≤ φ 1` forces unary separation (`Unpointed` / `U0_F`) both on 2-item responses (`μ1 = 2`) and under lexicographic `(length, phiSum φ)` minimization.
 3. **Partition refinement (`collapsed s ⊆ collapsed r`) or fresh-form extension (`mark_progress`) in multi-round runs (`OQ-05`):** Required by **RT-09** so that each separating round strictly increases the quotient class count (`c_{t+1} ≥ c_t + 1`), bounding the derived-quotient round count by `n - 1`.
 
 ### 3. Legacy Definitions, Fields, and Arguments Deleted as Redundant or Unjustified
-- **Deleted `rules : List Nat` from the core `Regime4` structure (`Minimal.lean:38`):** `rules` is empty in every minimal witness (`R2L`, `R2F`, `U0`, `U0_F`); keeping it in the core structure adds a dead `.newRuleAll` branch to every case analysis.
+- **Deleted `rules : List Nat` from the core `Regime4` structure (`Minimal.lean:38`):** `rules` is empty in every minimal witness (`R2L`, `R2F`, `Unpointed`, `U0_F`); keeping it in the core structure adds a dead `.newRuleAll` branch to every case analysis.
 - **Deleted duplicate `ZeroRel` definitions (`Minimal.lean:72-86` vs `ZeroEquivalence.lean:25-49`):** `MinimalSeparation.lean` imports `ZeroEquivalence` and establishes `ctxKernel_zeroRel_iff`, identifying context-plugging equivalence directly with `ZeroEquivalence.Kernel (evalCtxFamily r) i j`.
 
 ### 4. Exact Lean 4 Theorem Signatures to Implement in `lean/MinimalSeparation.lean`
@@ -579,7 +579,7 @@ theorem mu2_unique_general (φ : Nat → Nat)
     (hphi : ∀ k, 2 ≤ k → φ 1 < φ k) (a b : Item4)
     (hval : validResponse4 R2L 0 1 [a, b])
     (hmu2 : phiSum4 φ [a, b] ≤ φ 1) :
-    RegimeIso4 (applyItems4 R2L [a, b]) U0
+    RegimeIso4 (applyItems4 R2L [a, b]) Unpointed
 
 theorem mu2_unique_F_general (φ : Nat → Nat)
     (hphi : ∀ k, 2 ≤ k → φ 1 < φ k) (a b : Item4)
@@ -608,8 +608,8 @@ end OmegaCodex
 ```
 
 ### 5. Concrete Finite Countermodel (`n ≤ 4`) Testing Whether Each Assumption Can Be Dropped
-- **Drop `∀ k ≥ 2, φ 1 < φ k` in `OQ-04` (`φ(1) = 1, φ(2) = 1` on `n = 2`):** Binary responses `[.newForm 2, .newInst 0 [0, 0]]` and `[.newForm 2, .newInst 0 [0, 1]]` achieve `phiSum = 1 ≤ φ 1` while `forms = [2] ≇ U0.forms = [1]`.
-- **Drop `|δ| = 2` AND `1 ≤ φ 1` in `OQ-04` (`φ(1) = 0, φ(k) = 1` for `k ≥ 2`):** The 3-item response `[.newForm 1, .newForm 1, .newInst 0 [0]]` achieves `phiSum = 0 ≤ φ 1` with `forms = [1, 1] ≇ U0.forms = [1]` (**RT-01**).
+- **Drop `∀ k ≥ 2, φ 1 < φ k` in `OQ-04` (`φ(1) = 1, φ(2) = 1` on `n = 2`):** Binary responses `[.newForm 2, .newInst 0 [0, 0]]` and `[.newForm 2, .newInst 0 [0, 1]]` achieve `phiSum = 1 ≤ φ 1` while `forms = [2] ≇ Unpointed.forms = [1]`.
+- **Drop `|δ| = 2` AND `1 ≤ φ 1` in `OQ-04` (`φ(1) = 0, φ(k) = 1` for `k ≥ 2`):** The 3-item response `[.newForm 1, .newForm 1, .newInst 0 [0]]` achieves `phiSum = 0 ≤ φ 1` with `forms = [1, 1] ≇ Unpointed.forms = [1]` (**RT-01**).
 - **Drop partition refinement (`collapsed s ⊆ collapsed r`) in `OQ-05` (`n = 3`):** Starting from `r1 = ⟨3, [1], [(0,[0])], [(0,1)]⟩` (`c_1 = 2`, partition `{{0}, {1,2}}`), responding to collapsed pair `(1, 2)` with `δ = [.newInst 0 [2]]` yields `r2` with partition `{{0,2}, {1}}` (`c_2 = 2 = c_1`, **RT-09**).
 
 ### 6. Receipt Verification Commands for Slice 2
@@ -621,7 +621,7 @@ end OmegaCodex
 
 ## B.4 Unresolved Architectural Questions for User Review Before Writing Slice 1 & Slice 2 Code
 
-1. **Q1 (Handling of `rules : List Nat` in `MinimalSeparation.lean`):** Should `Regime4` omit `rules : List Nat` altogether from the core struct (with a separate `RegimeWithRules` wrapper for `separable_of_subrules`), or should `rules` be kept as a field constrained by `r.rules = []` in `R2L`, `R2F`, `U0`, and `U0_F`?
+1. **Q1 (Handling of `rules : List Nat` in `MinimalSeparation.lean`):** Should `Regime4` omit `rules : List Nat` altogether from the core struct (with a separate `RegimeWithRules` wrapper for `separable_of_subrules`), or should `rules` be kept as a field constrained by `r.rules = []` in `R2L`, `R2F`, `Unpointed`, and `U0_F`?
 2. **Q2 (Constructive Proof Tactics vs `Quot.sound` in `MinimalSeparation.lean`):** In `../../../../../../lean4/DerivationSources/N01Pregenesis/Der19/Evidence/MinimalChain/N9Oq01ToOq04.lean` and `../../../../../../lean4/DerivationSources/N01Pregenesis/Der19/Evidence/MinimalChain/N11Oq05ToOq08.lean`, `omega` and `decide` introduce `[propext, Quot.sound]` in `#print axioms` even when no `Quotient` type appears in the statement. Should Slices 1 and 2 allow `[propext, Quot.sound]` from `omega`/`decide`, or restrict non-quotient theorems to `[propext]`?
 3. **Q3 (Concrete `StrictChain` vs Arithmetic `QuotRefRun` in `MinimalSeparation.lean`):** In Slice 2, should `quotient_refinement_from_one` be stated over a concrete `Regime4` refinement chain (`∀ x y < r.data, separable4 r x y → separable4 s x y`, porting `Compression.StrictChain`) in addition to the arithmetic `QuotRefRun` recurrence from `../../../../../../lean4/DerivationSources/N01Pregenesis/Der19/Evidence/MinimalChain/N11Oq05ToOq08.lean`?
 

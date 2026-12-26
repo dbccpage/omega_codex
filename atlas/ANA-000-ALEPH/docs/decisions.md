@@ -21,7 +21,7 @@ AuthorityEffect: None. Baseline commit: `b6cd3b49c135dfc4da343b6476aa842c502682f
 
 ## D004 — Consolidate three Python DAG interners/codecs into one Rust DAG (pending wire-format choice)
 
-- **Observation:** `omega_engine_one_aleph_ir/aleph_ir/` currently carries three separate DAG codecs:
+- **Observation:** `omega_engine/alephir/aleph_ir/` currently carries three separate DAG codecs:
   1. `ir.py:Interner` (`expr-node-v2` SHA-256 content keys, used by `index.py` schema v4).
   2. `production.py:_dag_archive` + `_string_table` (`ball-nf/v1`, dictionary + string table + literal fallback).
   3. `one.py:Archive` + `one_codec.py` (`["one.dag", 1]` postorder rule lines + `view_node` fibers).
@@ -30,19 +30,19 @@ AuthorityEffect: None. Baseline commit: `b6cd3b49c135dfc4da343b6476aa842c502682f
   - `one.dag/v1`: 145,435 B raw, **29,921 B zlib** (vs 12,978 B raw zlib — **2.31x worse** than raw JSONL under zlib!).
 - **Decision:** `src/alephir/src/expr.rs` adopts `ir.py`'s `expr-node-v2` content key and `one.py`'s partial `AbsorbedExpr` view for read-only analysis & parity. The canonical compressed wire format (binary DAG / columnar / zstd / dictionary JSON) is **OPEN** for M04/M05 experiments before replacing `production.py` or `one_codec.py`.
 
-## D005 — Assessment of `IR1Packet`, `IR2Packet`, `IR3Automaton`, `IR4Closure` (`One/AlephIR.lean`)
+## D005 — Assessment of `IR1Packet`, `IR2Packet`, `IR3Automaton`, `IR4Closure` (`AlephCore/AlephIR.lean`)
 
-- **Finding:** These four structures formalize **distinct mathematical mechanisms** with strict separations proved in `One/Core.lean`, `One/AlephIR.lean`, and `One/Future.lean`:
+- **Finding:** These four structures formalize **distinct mathematical mechanisms** with strict separations proved in `AlephCore/Core.lean`, `AlephCore/AlephIR.lean`, and `AlephCore/Future.lean`:
   - `IR1Packet` (report + demand, `Factors`, `O`, `Joint` repair): stateless demand-side quotient/fiber obstruction.
   - `IR2Packet` (additive/differential `Observer` + demand, `forgetToIR1`): strictly stronger than `IR1Packet` (`ir1_strictly_weaker_than_ir2` — cycle lifting witness `d0` vs `d0twice`).
-  - `IR3Automaton` (total `step` + `obs`, `Future`; refined by `symbolGame.partialAutomaton` for refusal, and by `One.Future.FutureTable` for refusal + exact `Rat` cost + label): behavioral/operational continuation equivalence.
+  - `IR3Automaton` (total `step` + `obs`, `Future`; refined by `symbolGame.partialAutomaton` for refusal, and by `AlephCore.Future.FutureTable` for refusal + exact `Rat` cost + label): behavioral/operational continuation equivalence.
   - `IR4Closure` (deductive `Rules` + `stock` + `keep` + `forbid`, `trim_preserves_safety`): syntactic/deductive dependency slicing.
 - **Recommendation:** Do **not** collapse these into one flat production struct or force all four into one algorithm. Treat them as four composable typed views over a shared `Declaration` / `ExpressionDAG` substrate: `IR1` = fiber/collision view, `IR2` = algebraic/differential residual record, `IR3`/`FutureTable` = transition/continuation checker, `IR4` = dependency closure slice.
 
 ## D006 — Lean toolchain drift (`4.33.0` vs `4.34.1` vs `4.35.0`)
 
 - **Observation:**
-  - Root `lean-toolchain`, `fm/lean/lean-toolchain`, `ANA-000-ONE-ALEPH/lean4/lean-toolchain`, and `production.py:TOOLCHAIN` pin **`4.33.0`**.
+  - Root `lean-toolchain`, `fm/lean/lean-toolchain`, `ANA-000-ALEPH/lean4/lean-toolchain`, and `production.py:TOOLCHAIN` pin **`4.33.0`**.
   - `fm/lean/Math/lean-toolchain` pins **`4.34.1`**.
   - `verify.py` (`DEFAULT_LEAN` POSIX path, `TOOLCHAIN_LABEL = "toolchain-upgraded"`), `ExportIR.lean` header comment, `evaluate.py:DEFAULT_TOOLCHAIN`, `reproduction_manifest.json`, and 3 tests (`test_evaluate_adversarial.py:281`, `test_verify_obstruction_refine.py:86`, `test_schemas_e2e.py:323`) hardcode **`4.35.0`**.
 - **Defect:** `verify.py` appends `[toolchain-upgraded]` even when running Lean `4.33.0`!
@@ -51,18 +51,18 @@ AuthorityEffect: None. Baseline commit: `b6cd3b49c135dfc4da343b6476aa842c502682f
 ## D007 — Windows CRLF checkout breaks `reproduction_manifest.json` raw-byte checks
 
 - **Observation:** `core.autocrlf=true` checks out `pilot/evidence/{results,adjudicated,laws}.tsv` with CRLF (+30, +30, +43 bytes). LF-normalized SHA-256 matches `reproduction_manifest.json` identically on all three files.
-- **Recommendation (awaiting approval):** Add `omega_engine_one_aleph_ir/pilot/evidence/** -text` to `.gitattributes` (or re-verify after `git checkout`) rather than weakening raw-byte verification.
+- **Recommendation (awaiting approval):** Add `omega_engine/alephir/pilot/evidence/** -text` to `.gitattributes` (or re-verify after `git checkout`) rather than weakening raw-byte verification.
 
 ## D008 — Receipt digest mismatch & stale paths & duplicate Lean owner
 
 - **Receipt mismatch:** `ExportIR.lean` emits `artifact_digest` using `fnv-1a-64` (`artifact_digest_alg: "fnv-1a-64"`), whereas `aleph_ir/export_receipt.py` computes `sha256` with no algorithm field. Must standardize (prefer `sha256` on Rust ingest or explicit tagged digest) before M02.
-- **Stale paths:** `ComponentBoundary.lean` is at `atlas/ANA-000-ONE-ALEPH/lean4/ComponentBoundary.lean` (not `ANA-667-ALEPH-IR` as cited in `component_boundary.py:8`, `README.md:161`, and previously `src/alephir/src/lib.rs:8`). Repo-root `normal_forms/` no longer exists; YAML contracts now appear under `ANA-001-SN/normal_forms/` and `ANA-004-WDP/normal_forms/` while Rust reads `dag/derivations/10_snf_retirement/contracts_json/`.
-- **Duplicate Lean owner:** `One/DifferentialAudit/FutureKernel.lean` (2,190 lines) remains present even though `One/Future.lean` (2,774 lines) states the staging file is deleted once landed. Do not delete without Jeremy's explicit instruction.
+- **Stale paths:** `ComponentBoundary.lean` is at `atlas/ANA-000-ALEPH/lean4/ComponentBoundary.lean` (not `ANA-667-ALEPH-IR` as cited in `component_boundary.py:8`, `README.md:161`, and previously `src/alephir/src/lib.rs:8`). Repo-root `normal_forms/` no longer exists; YAML contracts now appear under `ANA-001-SN/normal_forms/` and `ANA-004-WDP/normal_forms/` while Rust reads `dag/derivations/10_snf_retirement/contracts_json/`.
+- **Duplicate Lean owner:** `AlephCore/DifferentialAudit/FutureKernel.lean` (2,190 lines) remains present even though `AlephCore/Future.lean` (2,774 lines) states the staging file is deleted once landed. Do not delete without Jeremy's explicit instruction.
 
 ## D009 — Open decisions requiring Jeremy & ChatGPT approval
 
 1. Standardize toolchain policy (`4.33.0` vs `4.35.0`) and patch the 3 hardcoded `4.35.0` tests + `verify.py:TOOLCHAIN_LABEL`.
-2. Approve `.gitattributes` `-text` rule for `omega_engine_one_aleph_ir/pilot/evidence/**` (and commit policy for `src/alephir/Cargo.lock` with `serde`/`serde_json`/`sha2`).
+2. Approve `.gitattributes` `-text` rule for `omega_engine/alephir/pilot/evidence/**` (and commit policy for `src/alephir/Cargo.lock` with `serde`/`serde_json`/`sha2`).
 3. Approve `aleph_ir.engine_result/v1` envelope and `MathematicalOutcome<T>` exit codes as M01 contract.
 4. Choose canonical M04 compressed wire format (replacing `ball-nf/v1` and `one.dag/v1`).
 5. Decide whether to migrate `ExportIR.lean` receipt digest from `fnv-1a-64` to `sha256` (or retain dual algorithm-tagged verification).
@@ -103,7 +103,7 @@ AuthorityEffect: None. Baseline commit: `b6cd3b49c135dfc4da343b6476aa842c502682f
 
 ## D016 — First native Lean executable (`aleph-demand-check`) alongside Python & Rust
 
-- **Decision:** Keep Rust (`src/alephir`) as the ingestion/SQLite/DAG engine, Python as the thin orchestration & experiment harness, and introduce a small pure-Lean-core executable (`omega_engine_one_aleph_ir/lean/DemandCheck.lean` → `aleph-demand-check.exe`) for finite demand-preservation and transition-stability checking with proved soundness/completeness lemmas (`[propext]` max).
+- **Decision:** Keep Rust (`src/alephir`) as the ingestion/SQLite/DAG engine, Python as the thin orchestration & experiment harness, and introduce a small pure-Lean-core executable (`omega_engine/alephir/lean/DemandCheck.lean` → `aleph-demand-check.exe`) for finite demand-preservation and transition-stability checking with proved soundness/completeness lemmas (`[propext]` max).
 - **Rationale:** Establishes a verified Lean-to-native-executable path without attempting a premature full migration.
 
 ## D017 — Single-pass bottom-up `detect.py` normalization & C03 memory finding
@@ -129,20 +129,20 @@ AuthorityEffect: None. Baseline commit: `b6cd3b49c135dfc4da343b6476aa842c502682f
 
 ## D021 — `.olean.private` shard merge & `--max-body-nodes` in `ExportIR.lean` (`0xC0000005` batch isolation)
 
-- **Decision:** Merge sibling `.olean.private` shards in `omega_engine_one_aleph_ir/lean/ExportIR.lean` when running on Lean `v4.36.0` module-split artifacts and bound proof-body extraction with `--max-body-nodes`. Quarantine malformed/truncated lines emitted by crashing batches instead of aborting the whole shard.
+- **Decision:** Merge sibling `.olean.private` shards in `omega_engine/alephir/lean/ExportIR.lean` when running on Lean `v4.36.0` module-split artifacts and bound proof-body extraction with `--max-body-nodes`. Quarantine malformed/truncated lines emitted by crashing batches instead of aborting the whole shard.
 - **Evidence:** On `M01-Mathlib` (`v4.36.0`), `module_private_checked=true` on all `16,962` records, `12,750` `theorem` records, and `0` misclassified `axiom`s; on `C01-proofs` (`v4.33.0`, `--max-body-nodes 50000`), `737` theorem bodies extracted with `5/5` `inspect` round-trips.
 - **Known defect recorded:** `3/6` `M01-Mathlib` batches hit Windows stack overflow `0xC0000005` (`rc=3221225477`), recovering `154/275` `.olean`s with `2` truncated lines dropped. Next Vertical A fix is making `tree`, `deps`, and `binders` iterative in `ExportIR.lean`.
 
 ## D022 — Flat `MinusOne`/`GenerativeReconstruction` placement, `PreMark.Read` boundary, & non-destructive B6 ledger
 
-- **Decision:** Place new foundational and reconstruction Lean modules flat under `fm/lean/Aleph/` (`0.0.0.0.0.MinusOne.lean`, `0.0.0.0.8.GenerativeReconstruction.lean`) with zero new subfolders and zero deletions of tracked files. Record the Section B6 elimination/absorption table and stale orphan `.olean` counts (`141` Aleph + `17` One) as a non-destructive audit ledger in `research/reconstruction_experiment_001.md`.
-- **Boundary recorded:** `PreMark.Read` requires polymorphic host-type quantification `(X : Type) → (S → X) → X` which is not derived from bare `MinusOne.Confrontation` (`R02`); `0.0.0.0.0.MinusOne.lean` uses `[propext]` on its `2` `bitConfrontation` bridge lemmas (`9/11` zero-axiom); `0.0.0.0.8.GenerativeReconstruction.lean` checks `20/20` constructions (`36/45` zero-axiom, `9/45` `[propext]`/`[Quot.sound]`, `0` `Classical.choice`).
+- **Decision:** Place new foundational and reconstruction Lean modules flat under `fm/lean/Aleph/` (`0.0.0.0.0.MinusAlephCore.lean`, `0.0.0.0.8.GenerativeReconstruction.lean`) with zero new subfolders and zero deletions of tracked files. Record the Section B6 elimination/absorption table and stale orphan `.olean` counts (`141` Aleph + `17` One) as a non-destructive audit ledger in `research/reconstruction_experiment_001.md`.
+- **Boundary recorded:** `PreMark.Read` requires polymorphic host-type quantification `(X : Type) → (S → X) → X` which is not derived from bare `MinusOne.Confrontation` (`R02`); `0.0.0.0.0.MinusAlephCore.lean` uses `[propext]` on its `2` `bitConfrontation` bridge lemmas (`9/11` zero-axiom); `0.0.0.0.8.GenerativeReconstruction.lean` checks `20/20` constructions (`36/45` zero-axiom, `9/45` `[propext]`/`[Quot.sound]`, `0` `Classical.choice`).
 - **Scope note:** No deletions of tracked `fm/lean/Aleph/` files or stale `.olean`s occur without explicit human authorization.
 
 ## D023 — Load split `.olean` / `.olean.server` / `.olean.private` shards via `Lean.readModuleDataParts`
 
 - **Root cause confirmed (A02):** Calling `readModuleData` separately on `.olean` and `.olean.private` caused deterministic Windows access violation `0xC0000005` (`-1073741819`) on `Mathlib/Logic/Equiv/Multiset.olean` (68 KB) even when explicitly retaining both `CompactedRegion` handles, because `.olean.private` contains cross-region pointers.
-- **Decision:** Switch `omega_engine_one_aleph_ir/lean/ExportIR.lean:scan` to `Lean.readModuleDataParts` (verified identical signature on Lean `v4.33.0` and `v4.36.0`).
+- **Decision:** Switch `omega_engine/alephir/lean/ExportIR.lean:scan` to `Lean.readModuleDataParts` (verified identical signature on Lean `v4.33.0` and `v4.36.0`).
 - **Evidence:** `M01-Mathlib-fixed` completed `272/272` modules (`16,199` decls, `0` failed batches, `0` dropped lines, `0` misclassified `axiom`s, `export_complete=true`, `12.03×` DAG sharing); `v4.33.0` `Obstruction` smoke test exited `0` (`58` decls).
 
 ## D024 — `0.0.0.0.8.GenerativeReconstruction.lean` is a benchmark, not a permanent foundational layer
@@ -171,7 +171,7 @@ AuthorityEffect: None. Baseline commit: `b6cd3b49c135dfc4da343b6476aa842c502682f
   `parents[3]`) point at the new path; living documents were mechanically
   path-updated in the same pass. Historical records (this file's earlier
   entries excepted by that mechanical update, the research merges in
-  `docs/`, and `atlas/ANA-000-ONE-ALEPH/paper_change_log.md`) keep their
+  `docs/`, and `atlas/ANA-000-ALEPH/paper_change_log.md`) keep their
   as-was paths and are bannered or logged as historical.
-- **Evidence:** `omega_engine_one_aleph_ir/CLEANUP_LEDGER_2026-12-25.md`
+- **Evidence:** `omega_engine/alephir/cleanup_ledger_2026_12_25.md`
   (census, rename ledger, verification receipts on the renamed tree).

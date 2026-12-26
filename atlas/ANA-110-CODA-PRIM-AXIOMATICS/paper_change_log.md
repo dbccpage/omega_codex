@@ -105,7 +105,7 @@ Verification + ledger generation pass. The v2.2–v2.5 changelog had already exe
 
 ### v2.8 (2026-09-08) — rip-papers packaging & baseline freeze
 
-* **Reconciled Stale References:** Replaced all occurrences of `000_primitive_axiomatics_v2_6_claim_ledger.md` with package-local `primitive_axiomatics_claim_ledger.md`.
+* **Reconciled Stale References:** Replaced all occurrences of `000_primitive_axiomatics_v2_6_claim_ledger.md` with package-local `paper_claim_ledger.md`.
 * **Standardized Math Delimiters:** Normalized recurring pandoc delimiter breakers (`\(...\)` to `$...$`) in §1.3.
 * **Consolidated Package-Local Lean 4 Formalization:** Mirrored and anchored all 7 sorry-free Lean 4 modules into `lean4/` under package `primitive_axiomatics` with standard kernel axioms only (`propext`, `Quot.sound`, `Classical.choice`).
 * **Exact Rational Python Replay & 99% Test Coverage:** Built `code/l000_replay.py` using pure standard library `fractions.Fraction` to certify coboundary nilpotency $d_1 d_0 = 0$, exact primal bound $\Phi_1 = 2$, exact divergence-free dual witness bound $\Phi_1 = 2$, zero duality gap certificate, closure charge $\Gamma_2 = 2$, and saturating closure ratio $R_{cl} = 1$. Added unit tests in `code/test_l000_replay.py` achieving 99% statement coverage.

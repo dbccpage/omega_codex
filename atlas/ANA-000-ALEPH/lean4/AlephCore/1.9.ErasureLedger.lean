@@ -1,5 +1,5 @@
 import Init
-import One.«1.8.CapacityGenerator»
+import AlephCore.«1.8.CapacityGenerator»
 
 set_option autoImplicit false
 

@@ -1340,7 +1340,7 @@ def run_production(out, *, repo, roots, jsonl_paths, module_root, only, limit,
                    now=None) -> tuple:
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
-    repo = Path(repo) if repo else Path(__file__).resolve().parents[2]
+    repo = Path(repo) if repo else Path(__file__).resolve().parents[3]
     module_root_path = Path(module_root) if module_root else repo / "fm" / "lean"
     if not module_root_path.is_absolute():
         module_root_path = repo / module_root_path
@@ -1691,7 +1691,7 @@ def run_production(out, *, repo, roots, jsonl_paths, module_root, only, limit,
 
 
 def _independent_verify(repo: Path, archive: Path, reference: Path) -> dict:
-    script = repo / "omega_engine_one_aleph_ir" / "ballc.py"
+    script = repo / "omega_engine/alephir" / "ballc.py"
     proc = subprocess.run(
         [sys.executable, str(script), "verify", "--archive", str(archive),
          "--reference", str(reference)],

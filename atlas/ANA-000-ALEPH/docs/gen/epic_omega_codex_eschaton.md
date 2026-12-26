@@ -62,7 +62,7 @@ Listing an item in an inventory is metadata registration, not content review. Ev
 | **Maintained `omega_codex` Lean Roots & Libraries** | `ZeroEquivalence.lean`, `PrimitiveDifference.lean`, `MirrorNonIdentification.lean`, `lean4/OmegaCodex/`, `lean4/DerivationSources/` (`RecoveryRegime`), `lean4/WitnessedDifference/`, `lean4/LGGR/`, `lean4/FiniteToContinuum/` | Existing repo estate | Reuse-first mapping required per slice |
 | **Maintained `omega_codex` DAG & Education** | `dag/derivations/01_pregenesis/` .. `08_succession/`, `education/` | Existing repo estate | Read via Atlas packet before each slice; preserve open boundaries (`tfq_0332`, `tfq_0355`) |
 | **External Physics & Cosmology Corpus** | The `_ow/penrose/` reading copies are no longer in the tree | 15 tracked files (+ `raw/` capture) were cleaned in Saga 0 | Removed from the tree |
-| **Offline Historical Archives** | Jeremy selects material for intake | Outside the current review | [S7.4 scope decision](primitives__omega_codex_eschaton__Campaign_Audit.md#offline-archive-scope) |
+| **Offline Historical Archives** | Jeremy selects material for intake | Outside the current review | [S7.4 scope decision](primitives__omega_codex_eschaton__campaign_audit.md#offline-archive-scope) |
 
 ---
 
@@ -74,7 +74,7 @@ Listing an item in an inventory is metadata registration, not content review. Ev
 | Story ID | Story Deliverable | Primary Owner | Verifier / Support | Referee / Gatekeeper | Status |
 |---|---|---|---|---|---|
 | **S0.1** | Commit standalone Lean `v4.33.0` sandbox config (`_ow/oc_eschaton/replay/`) + `replay_three_point.py` + `lean_replay_receipt.json`, preserving original `lean_verification_receipt.json`. | Gemini + Jeremy | Lean `v4.33.0` compiler | ChatGPT + Jeremy | **DONE (PR #610)** |
-| **S0.2** | Establish canonical runnable packet in `education/004_u1_genesis/primitives/omega_codex_eschaton/` (`lesson_checks.py`, `machine_context.json`, `verification/local_python.json`) and archive pointer from `_ow/oc_eschaton/Genesis_Reconstruction.md`. | Gemini + Jeremy | Python 3.12 stdlib suite (9 checks) | ChatGPT + Jeremy | **DONE (PR #610)** |
+| **S0.2** | Establish canonical runnable packet in `education/004_u1_genesis/primitives/omega_codex_eschaton/` (`lesson_checks.py`, `machine_context.json`, `verification/local_python.json`) and archive pointer from `_ow/oc_eschaton/genesis_reconstruction.md`. | Gemini + Jeremy | Python 3.12 stdlib suite (9 checks) | ChatGPT + Jeremy | **DONE (PR #610)** |
 | **S0.3** | Build single-source `generate_handout.py`, replace pipe-table code fences in `projection_quotient_descent.md` with sequential GFM sections, apply all 5 mathematical prose corrections, regenerate `.html`/`.pdf`, and visually inspect all 3 rendered PDF pages. | Gemini + Jeremy | `generate_handout.py --check` + `fitz` PNG inspection | ChatGPT + Jeremy | **DONE (PR #610)** |
 | **S0.4** | Clarify CI vs. opt-in build status and targeted review discipline in `lean4/OmegaCodexEschaton/README.md`. | Gemini + Jeremy | Repo link & hygiene check | ChatGPT + Jeremy | **DONE (PR #610)** |
 | **S0.5** | Repair `_ow/penrose/` reading copies via deterministic `.tex` converter (`build_clean_reading_copies.py`), preserve raw Substack scrape under `raw/`, and mark ASR/diarized transcript discrepancies. | Gemini + Jeremy | Grok (follow-up CCC cross-check) | ChatGPT + Jeremy | **DONE (PR #610)** |
@@ -94,7 +94,7 @@ Listing an item in an inventory is metadata registration, not content review. Ev
 
 ---
 
-[S1.2 lesson and proof map](primitives__omega_codex_eschaton__Factor_Domains.md) compares the quotient, realized image, finite list and section. The [S1.3 lesson](primitives__omega_codex_eschaton__Observer_Pairs.md) tests two questions on one pile and an update on the live subset. Its [independent review question](primitives__omega_codex_eschaton__Live_Transition_Handoff.md) gives the pinned stage example. The [S1.4 lesson](primitives__omega_codex_eschaton__Relative_Compression.md) compares two tied refinements and proves the scope of the finite chain bound.
+[S1.2 lesson and proof map](primitives__omega_codex_eschaton__factor_domains.md) compares the quotient, realized image, finite list and section. The [S1.3 lesson](primitives__omega_codex_eschaton__observer_pairs.md) tests two questions on one pile and an update on the live subset. Its [independent review question](primitives__omega_codex_eschaton__live_transition_handoff.md) gives the pinned stage example. The [S1.4 lesson](primitives__omega_codex_eschaton__relative_compression.md) compares two tied refinements and proves the scope of the finite chain bound.
 
 ### Maintained reconstruction after S1.1
 
@@ -102,7 +102,7 @@ Jeremy accepted the frozen-to-maintained correspondence in PR #616. For the rest
 
 The [native observer](../../../../lean4/OmegaCodexEschaton/Observation.lean) completes the selected unary interface through `kernelObs`. Its [compatibility target](../../../../lean4/OmegaCodexEschaton/ObservationCompat.lean) compares it at the frozen universes. Binary descent, transition compatibility and closure remain later work. S1.2 next compares quotient, realized image and a report type with a supplied section.
 
-For archival recovery, pull the declarations the lesson uses, pin their source and test the maintained statements. The [PreMssn profile lesson](primitives__omega_codex_eschaton__Genesis_Reconstruction.md#what-the-archive-already-proved) captures the first such overlap. The historical project also contains image, word-recovery and pointed graph results. The ledger tracks their separate scope. Consider a path-scoped CI receipt replay for changes to the Eschaton modules and their inputs.
+For archival recovery, pull the declarations the lesson uses, pin their source and test the maintained statements. The [PreMssn profile lesson](primitives__omega_codex_eschaton__genesis_reconstruction.md#what-the-archive-already-proved) captures the first such overlap. The historical project also contains image, word-recovery and pointed graph results. The ledger tracks their separate scope. Consider a path-scoped CI receipt replay for changes to the Eschaton modules and their inputs.
 
 The [S7.4 DAG maintenance record](primitives__omega_codex_eschaton__verification__s74_dag_maintenance.json) compares all three repository checks before and after repairing the four WDP receipt paths and the DER-52 Rust locators. DER-9704 has a Lean receipt and an open Rust binding. All three checks still exit 1. The builder stops at the legacy Python-to-Rust path mapping, the validator at DER-53, and the migration check at DER-9706.
 
@@ -115,11 +115,11 @@ The [S7.4 DAG maintenance record](primitives__omega_codex_eschaton__verification
 | **S2.2** | **Pointed Initiality, Involution Two-Cycles & Occurrence Support:** Reconstruct/bridge `PrimitiveCats`, `Bridge`, `Breaking` with Omega's `Beginning`, `EdgeWithoutNodes`, `ExternalWitness`, and `OccurrenceCoverage` (including empty-carrier satisfaction of involution laws, 4-point multiple two-cycles, and 3-cycle odd-parity non-2-colorability). | **Codex** | **Gemini + Jeremy** (symmetry/initiality edge cases) | ChatGPT |
 | **S2.3** | **Report Collision, Refusal Frontier & Paper 0 Boundary:** Bridge `Refusal`, `RefusalFrontier`, `Generator`, `SeparationCapacity` with maintained `MirrorNonIdentification.lean` and `04_authorization` (`tfq_0332`), keeping decidability and finite-model terms explicit and preserving `tfq_0332`'s open Paper 0 report-erasure obligation untouched unless separately discharged. | **Codex** | **Grok** (premise & decidability audit) | ChatGPT + Jeremy |
 
-[The S2.1 lesson](primitives__omega_codex_eschaton__Primitive_Witness.md) starts with a self-loop on one card and uses an isolated third card to test when difference can define piles.
+[The S2.1 lesson](primitives__omega_codex_eschaton__primitive_witness.md) starts with a self-loop on one card and uses an isolated third card to test when difference can define piles.
 
-[The S2.2 lesson](primitives__omega_codex_eschaton__Pointed_Occurrence.md) compares a pointed arrow, occupied flip orbits and the three-edge coloring obstruction.
+[The S2.2 lesson](primitives__omega_codex_eschaton__pointed_occurrence.md) compares a pointed arrow, occupied flip orbits and the three-edge coloring obstruction.
 
-[The S2.3 lesson](primitives__omega_codex_eschaton__Report_Collision.md) asks what a silent record can count and which positions a bounded chain report can distinguish.
+[The S2.3 lesson](primitives__omega_codex_eschaton__report_collision.md) asks what a silent record can count and which positions a bounded chain report can distinguish.
 
 ---
 
@@ -132,41 +132,41 @@ The [S7.4 DAG maintenance record](primitives__omega_codex_eschaton__verification
 | **S3.2** | **Promote `ThreePointMapInvalidation` & `ClosureStep.PreservesMaps`:** Promote the reviewed seed extension into `lean4/OmegaCodexEschaton/` alongside `ClosureSymmetry`, `QuotientRetention`, and `ResidualClosure`, establishing exact relationships with existing sealed closure theorems, registering its narrow CI/Lake check, and recording DAG/derivation updates. | **Codex** (with Gemini/Jeremy seed handoff) | **Grok** (adversarial check on carrier-preserving vs. carrier-extending repairs) | ChatGPT + Jeremy |
 | **S3.3** | **No-Outside Support Projection, Round-Trip Fidelity & Loop Holonomy:** Reconstruct/bridge `NoOutside`, `NoOutsideFidelity`, `PresentationNaturality`, `PresentationRelativity`, `PresentationDescent`, `FidelityClosure`, and `EndogenousFidelityGenerator` with Omega's `NaturalSectionHolonomy` and `ProjectionFactor` (local edge coherence coexisting with nontrivial loop holonomy obstruction). | **Codex** | **Gemini + Jeremy** (holonomy countermodels & visual diagrams) | ChatGPT |
 
-[The S3.1 lesson](primitives__omega_codex_eschaton__Stage_Refinement.md) asks when a coarser report can recover a fine class and which stage pairs count as obstructed.
+[The S3.1 lesson](primitives__omega_codex_eschaton__stage_refinement.md) asks when a coarser report can recover a fine class and which stage pairs count as obstructed.
 
-[The S3.2 lesson](primitives__omega_codex_eschaton__Closure_Continuation.md) tests the old swap after a two-color repair and exhibits a same-carrier repair.
+[The S3.2 lesson](primitives__omega_codex_eschaton__closure_continuation.md) tests the old swap after a two-color repair and exhibits a same-carrier repair.
 
-[The S3.3 lesson](primitives__omega_codex_eschaton__Network_Fidelity.md) follows a loop that fixes one ordered pair and moves another.
+[The S3.3 lesson](primitives__omega_codex_eschaton__network_fidelity.md) follows a loop that fixes one ordered pair and moves another.
 
-[The S4.1 lesson](primitives__omega_codex_eschaton__Supply_and_Demand.md) compares two histories on one empty sheet, then follows the returned demand through a two-step budget.
+[The S4.1 lesson](primitives__omega_codex_eschaton__supply_and_demand.md) compares two histories on one empty sheet, then follows the returned demand through a two-step budget.
 
-[The S4.2 lesson](primitives__omega_codex_eschaton__Response_Prices.md) compares item-only and arity prices on the two supplied separation tasks.
+[The S4.2 lesson](primitives__omega_codex_eschaton__response_prices.md) compares item-only and arity prices on the two supplied separation tasks.
 
-[The S4.3 lesson](primitives__omega_codex_eschaton__Window_Capacity.md) counts common windows and records the disposition of all twelve parked files.
+[The S4.3 lesson](primitives__omega_codex_eschaton__window_capacity.md) counts common windows and records the disposition of all twelve parked files.
 
-[The S5.1 lesson](primitives__omega_codex_eschaton__Passage_Attachment.md) counts the separately supplied attachment blocks along a mixed passage trace.
+[The S5.1 lesson](primitives__omega_codex_eschaton__passage_attachment.md) counts the separately supplied attachment blocks along a mixed passage trace.
 
-[The S5.2 lesson](primitives__omega_codex_eschaton__Boundary_Weights.md) traces both deletion orders and compares the balanced and least-cost residuals.
+[The S5.2 lesson](primitives__omega_codex_eschaton__boundary_weights.md) traces both deletion orders and compares the balanced and least-cost residuals.
 
-[The S5.3 lesson](primitives__omega_codex_eschaton__Interpreter_Limits.md) builds a missing row and compares two total extensions that agree on every code.
+[The S5.3 lesson](primitives__omega_codex_eschaton__interpreter_limits.md) builds a missing row and compares two total extensions that agree on every code.
 
-[The S6.1 lesson](primitives__omega_codex_eschaton__Reading_F_Classes.md) tests the arity bound behind five Reading F repairs and maps 18 research directories.
+[The S6.1 lesson](primitives__omega_codex_eschaton__reading_f_classes.md) tests the arity bound behind five Reading F repairs and maps 18 research directories.
 
-[The S6.2 lesson](primitives__omega_codex_eschaton__Succession_and_Duration.md) replays the same ending with different gaps and maps the 35 execution and succession projects.
+[The S6.2 lesson](primitives__omega_codex_eschaton__succession_and_duration.md) replays the same ending with different gaps and maps the 35 execution and succession projects.
 
-[The S6.3 lesson](primitives__omega_codex_eschaton__Transport_and_Obstruction.md) compares the outer loop with its two faces and traces the 19 transport, parity and cost projects.
+[The S6.3 lesson](primitives__omega_codex_eschaton__transport_and_obstruction.md) compares the outer loop with its two faces and traces the 19 transport, parity and cost projects.
 
-[The S6.4 lesson](primitives__omega_codex_eschaton__Observer_Visibility.md) tests how large a difference a zero report can hide and completes the pinned research inventory.
+[The S6.4 lesson](primitives__omega_codex_eschaton__observer_visibility.md) tests how large a difference a zero report can hide and completes the pinned research inventory.
 
-[The S6.5 lesson](primitives__omega_codex_eschaton__Witness_Erasure_and_Budget.md) connects marked triples, second-end erasure and exact unary credit preparation.
+[The S6.5 lesson](primitives__omega_codex_eschaton__witness_erasure_and_budget.md) connects marked triples, second-end erasure and exact unary credit preparation.
 
-[The S7.1 lesson](primitives__omega_codex_eschaton__Clock_and_Cone.md) synchronize three clocks and compare two rules that agree on the null cone.
+[The S7.1 lesson](primitives__omega_codex_eschaton__clock_and_cone.md) synchronize three clocks and compare two rules that agree on the null cone.
 
-[The S7.2 lesson](primitives__omega_codex_eschaton__Finite_Quantum_Fixtures.md) test a shared assignment on nine rows and compare quadratic and cubic three-path readings.
+[The S7.2 lesson](primitives__omega_codex_eschaton__finite_quantum_fixtures.md) test a shared assignment on nine rows and compare quadratic and cubic three-path readings.
 
-[The S7.3 lesson](primitives__omega_codex_eschaton__Crossover_Questions.md) compare finite prefixes with global realization and state three typed questions for a cosmological crossover.
+[The S7.3 lesson](primitives__omega_codex_eschaton__crossover_questions.md) compare finite prefixes with global realization and state three typed questions for a cosmological crossover.
 
-[The S7.4 lesson](primitives__omega_codex_eschaton__Campaign_Audit.md) reconciles both source inventories and tests the cost of recovering one finite readout.
+[The S7.4 lesson](primitives__omega_codex_eschaton__campaign_audit.md) reconciles both source inventories and tests the cost of recovering one finite readout.
 
 ---
 
@@ -212,7 +212,7 @@ The [S7.4 DAG maintenance record](primitives__omega_codex_eschaton__verification
 |---|---|---|---|---|
 | **S7.1** | **Operational Protocols, Two-Rate Clocks & Null-Cone Calibration:** Reconstruct/teach `p200_operational_protocols`, `p201_relational_spacetime`, `target_b_dynamics` alongside Omega's `ClockComparison` and `ConeIntervalCalibration` (closed-loop offset criterion, scale-2 dilation multiplying reference squared interval by 4, quartic surrogate failing rational boost check). | **Codex** | **Grok** (Lorentz/conformal cone check) | ChatGPT |
 | **S7.2** | **Finite Interference, Contextuality, Wigner/Stabilizer Fixtures & Open L1 Gap:** Review and teach `p203`–`p209d` and `qm_bridge` alongside `WitnessedDifference` quantum modules, explicitly preserving `07_l1_emergence/tfq_0355` (open residual-to-weight / Hilbert-lift gap). | **Codex** + **Gemini/Jeremy** | Grok | ChatGPT + Jeremy |
-| **S7.3** | **Projective Limits, `FiniteToContinuum` & Formal CCC Crossover Question:** Connect `coherent_process_limits`, `endogenous_continuum`, and `lean4/FiniteToContinuum/` with the CCC papers named in `Crossover_Questions.md` (Meissner–Penrose 2025, Markwell–Stevens 2023, Tod 2015). The repository copies are no longer in the tree. Formulate exact typed questions on what data a conformal/scale quotient preserves and what initial/scale data Yamabe-type crossover equations add, separating proved finite quotient theorems from open physical bridges. | **Gemini + Jeremy + Codex** | **Grok** (deep physics & Yamabe/crossover audit) | ChatGPT + Jeremy |
+| **S7.3** | **Projective Limits, `FiniteToContinuum` & Formal CCC Crossover Question:** Connect `coherent_process_limits`, `endogenous_continuum`, and `lean4/FiniteToContinuum/` with the CCC papers named in `crossover_questions.md` (Meissner–Penrose 2025, Markwell–Stevens 2023, Tod 2015). The repository copies are no longer in the tree. Formulate exact typed questions on what data a conformal/scale quotient preserves and what initial/scale data Yamabe-type crossover equations add, separating proved finite quotient theorems from open physical bridges. | **Gemini + Jeremy + Codex** | **Grok** (deep physics & Yamabe/crossover audit) | ChatGPT + Jeremy |
 | **S7.4** | **Offline Archive Intake & Campaign Closure Audit:** Ingest offline archives as Jeremy supplies them, transition their `pending_intake` rows to reviewed dispositions, verify 100% ledger coverage, run full DAG/Atlas integrity checks, and present final campaign audit for Jeremy's sign-off. | **Jeremy** (supply) + **Codex** (intake) | **Grok** + **Gemini** | **ChatGPT + Jeremy** |
 
 ---
@@ -222,4 +222,4 @@ The [S7.4 DAG maintenance record](primitives__omega_codex_eschaton__verification
 1. **What this Epic supports:** A concrete division of labor across Jeremy, ChatGPT, Codex, Gemini, and Grok; explicit git/worktree/build fences preventing repository collisions; and a complete Saga/Story map covering all 75 `19L57G1` `Derivation/` files, all 127 `research/` folders (2,915 files), maintained `omega_codex` modules/DAG areas, and Jeremy’s decision on offline archive scope. The `_ow/penrose/` reading copies are no longer in the tree.
 2. **What it does not support:** It does not claim that unreviewed source files are already verified, that the 14-day / ~250-PR schedule overrides proof or review quality, or that any open physical/L1/authorization gap has been closed.
 3. **Current formal scope.** The seed, unary observer correspondence, and maintained observer reconstruction have distinct receipts. The ledger records their coverage by declaration.
-4. **Review the reconstruction.** The [campaign audit](primitives__omega_codex_eschaton__Campaign_Audit.md#review-the-slices-in-order) links each story to its PR. The [source comparison](primitives__omega_codex_eschaton__Campaign_Audit.md#which-archived-sources-does-lake-actually-use) identifies the files covered by the historical archive and by the registered Lake target.
+4. **Review the reconstruction.** The [campaign audit](primitives__omega_codex_eschaton__campaign_audit.md#review-the-slices-in-order) links each story to its PR. The [source comparison](primitives__omega_codex_eschaton__campaign_audit.md#which-archived-sources-does-lake-actually-use) identifies the files covered by the historical archive and by the registered Lake target.

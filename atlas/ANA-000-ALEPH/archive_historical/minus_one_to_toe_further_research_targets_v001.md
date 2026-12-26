@@ -1752,7 +1752,7 @@ inductive Z6 where
   | z0 | z1 | z2 | z3 | z4 | z5
 
 inductive Z2 where
-  | u0 | u1
+  | Unpointed | Genesis
 
 inductive Z3 where
   | t0 | t1 | t2
@@ -1771,9 +1771,9 @@ def add6 : Z6 → Z6 → Z6
   | .z5, .z3 => .z2 | .z5, .z4 => .z3 | .z5, .z5 => .z4
 
 def add2 : Z2 → Z2 → Z2
-  | .u0, y   => y
-  | .u1, .u0 => .u1
-  | .u1, .u1 => .u0
+  | .Unpointed, y   => y
+  | .Genesis, .Unpointed => .Genesis
+  | .Genesis, .Genesis => .Unpointed
 
 def add3 : Z3 → Z3 → Z3
   | .t0, y   => y
@@ -1781,8 +1781,8 @@ def add3 : Z3 → Z3 → Z3
   | .t2, .t0 => .t2 | .t2, .t1 => .t0 | .t2, .t2 => .t1
 
 def mod2 : Z6 → Z2
-  | .z0 => .u0 | .z1 => .u1 | .z2 => .u0
-  | .z3 => .u1 | .z4 => .u0 | .z5 => .u1
+  | .z0 => .Unpointed | .z1 => .Genesis | .z2 => .Unpointed
+  | .z3 => .Genesis | .z4 => .Unpointed | .z5 => .Genesis
 
 def mod3 : Z6 → Z3
   | .z0 => .t0 | .z1 => .t1 | .z2 => .t2
@@ -1828,12 +1828,12 @@ theorem mod3_surj_on_X : Surj (fun x => mod3 (π6 x)) := by
   · exact ⟨.v2, rfl⟩
 
 theorem mod2_factors_q6 : Factors (fun x => mod2 (π6 x)) q6 :=
-  ⟨fun b => match b with | .u0 => false | .u1 => true, fun x => by cases x <;> rfl⟩
+  ⟨fun b => match b with | .Unpointed => false | .Genesis => true, fun x => by cases x <;> rfl⟩
 
 theorem mod3_factors_q6 : Factors (fun x => mod3 (π6 x)) q6 :=
   ⟨fun t => match t with | .t0 => false | .t1 => true | .t2 => false, fun x => by cases x <;> rfl⟩
 
-theorem z2_solves_ir2b : HasAddInvOfOne add2 .u0 .u1 := ⟨.u1, rfl⟩
+theorem z2_solves_ir2b : HasAddInvOfOne add2 .Unpointed .Genesis := ⟨.Genesis, rfl⟩
 theorem z3_solves_ir2b : HasAddInvOfOne add3 .t0 .t1 := ⟨.t2, rfl⟩
 
 /-- `Z/2` is irreducible for `q6`: any further quotient preserving `q6` is injective. -/
@@ -1843,7 +1843,7 @@ theorem z2_irreducible_for_q6 {G : Type} (f : Z2 → G)
   intro a b hab
   cases hFac with
   | intro d hd =>
-    have h01 : f .u0 ≠ f .u1 := by
+    have h01 : f .Unpointed ≠ f .Genesis := by
       intro hEq
       have hC : false = true :=
         Eq.trans (Eq.symm (hd .v0)) (Eq.trans (congrArg d hEq) (hd .v1))
@@ -1897,8 +1897,8 @@ theorem no_factor_mod3_through_mod2 :
   intro h
   cases h with
   | intro f hf =>
-    have h0 : f .u0 = .t0 := hf .z0
-    have h2 : f .u0 = .t2 := hf .z2
+    have h0 : f .Unpointed = .t0 := hf .z0
+    have h2 : f .Unpointed = .t2 := hf .z2
     have hC : Z3.t0 = Z3.t2 := Eq.trans (Eq.symm h0) h2
     cases hC
 
@@ -1908,8 +1908,8 @@ theorem no_hom_factor_mod2_through_mod3 :
   intro h
   cases h with
   | intro g hg =>
-    have h1 : g .t1 = .u1 := hg.2 .z1
-    have h2 : g .t2 = .u0 := hg.2 .z2
+    have h1 : g .t1 = .Genesis := hg.2 .z1
+    have h2 : g .t2 = .Unpointed := hg.2 .z2
     have hHom22 : g .t1 = add2 (g .t2) (g .t2) := hg.1 .t2 .t2
     rw [h1, h2] at hHom22
     cases hHom22
@@ -1936,7 +1936,7 @@ theorem z6_hom_join_destroys_ir1 {G : Type} (addG : G → G → G) (φ : Z6 → 
 /-- Subgroup join failure: any subgroup `H ≤ Z6` containing `ker(mod2)` and `ker(mod3)`
     contains `z1 = add6 z4 z3` (collapsing `π6 v1 - π6 v0`). -/
 theorem z6_subgroup_join_contains_z1 {H : Z6 → Prop} (hH : IsSubgroup6 H)
-    (hK2 : ∀ x, mod2 x = .u0 → H x)
+    (hK2 : ∀ x, mod2 x = .Unpointed → H x)
     (hK3 : ∀ x, mod3 x = .t0 → H x) :
     H .z1 :=
   hH.mem_add (hK2 .z4 rfl) (hK3 .z3 rfl)
@@ -1950,7 +1950,7 @@ theorem z6_maximal_quotients_incomparable :
     Surj (fun x => mod3 (π6 x)) ∧
     Factors (fun x => mod2 (π6 x)) q6 ∧
     Factors (fun x => mod3 (π6 x)) q6 ∧
-    HasAddInvOfOne add2 .u0 .u1 ∧
+    HasAddInvOfOne add2 .Unpointed .Genesis ∧
     HasAddInvOfOne add3 .t0 .t1 ∧
     (∀ (G : Type) (f : Z2 → G), Factors (fun x => f (mod2 (π6 x))) q6 → Inj f) ∧
     (∀ (G : Type) (addG : G → G → G) (f : Z3 → G),
@@ -1961,7 +1961,7 @@ theorem z6_maximal_quotients_incomparable :
       IsAddHom add6 addG φ → φ .z2 = φ .z0 → φ .z3 = φ .z0 →
       KernelO (fun x => φ (π6 x)) q6 .v1 .v0 ∧ ¬ Factors (fun x => φ (π6 x)) q6) ∧
     (∀ (H : Z6 → Prop), IsSubgroup6 H →
-      (∀ x, mod2 x = .u0 → H x) → (∀ x, mod3 x = .t0 → H x) → H .z1) :=
+      (∀ x, mod2 x = .Unpointed → H x) → (∀ x, mod3 x = .t0 → H x) → H .z1) :=
   ⟨mod2_hom, mod3_hom,
    mod2_surj_on_X, mod3_surj_on_X,
    mod2_factors_q6, mod3_factors_q6,
@@ -2419,37 +2419,37 @@ import numpy as np
 import math
 
 # 1. Check exact rational unit vectors in Q^2 (Pythagorean triples!)
-# Take u0 = (1, 0), u1 = (0, 1) (standard orthogonal basis!)
+# Take Unpointed = (1, 0), Genesis = (0, 1) (standard orthogonal basis!)
 # For v0, v1 unit vectors in Q^2, try (3/5, 4/5) and (4/5, -3/5) -> gives E = (3/5, 4/5, 4/5, -3/5) -> S = 3/5+4/5+4/5+3/5 = 14/5 = 2.8!!
 # WAIT A SECOND!!
 # CHECK THAT!!
-# u0 = (1, 0), u1 = (0, 1)
+# Unpointed = (1, 0), Genesis = (0, 1)
 # v0 = (3/5, 4/5), v1 = (4/5, -3/5)? Wait:
-# E00 = u0.v0 = 3/5 = 0.6
-# E01 = u0.v1 = 4/5 = 0.8
-# E10 = u1.v0 = 4/5 = 0.8
-# E11 = u1.v1 = -3/5 = -0.6
+# E00 = Unpointed.v0 = 3/5 = 0.6
+# E01 = Unpointed.v1 = 4/5 = 0.8
+# E10 = Genesis.v0 = 4/5 = 0.8
+# E11 = Genesis.v1 = -3/5 = -0.6
 # S = E00 + E01 + E10 - E11 = 3/5 + 4/5 + 4/5 - (-3/5) = 14/5 = 2.8 !!
 # WAIT: even better! What about (7/10, 7/10, 7/10, -7/10)? Does (7/10, 7/10, 7/10, -7/10) have rational Gram matrix G >= 0?
 # Let's check BOTH!
 
 # Check Pythagorean 3-4-5 realization!
-u0 = (Fraction(1), Fraction(0))
-u1 = (Fraction(0), Fraction(1))
+Unpointed = (Fraction(1), Fraction(0))
+Genesis = (Fraction(0), Fraction(1))
 v0 = (Fraction(3, 5), Fraction(4, 5))
 v1 = (Fraction(4, 5), Fraction(-3, 5))
 
 def dot(x, y): return x[0]*y[0] + x[1]*y[1]
 print("=== Pythagorean 3-4-5 exact rational quantum realization ===")
-print("norms^2:", dot(u0,u0), dot(u1,u1), dot(v0,v0), dot(v1,v1))
-E_pyth = (dot(u0,v0), dot(u0,v1), dot(u1,v0), dot(u1,v1))
+print("norms^2:", dot(Unpointed,Unpointed), dot(Genesis,Genesis), dot(v0,v0), dot(v1,v1))
+E_pyth = (dot(Unpointed,v0), dot(Unpointed,v1), dot(Genesis,v0), dot(Genesis,v1))
 S_pyth = E_pyth[0] + E_pyth[1] + E_pyth[2] - E_pyth[3]
 print("E_pyth =", E_pyth, "S =", S_pyth, "=", float(S_pyth))
 print("At scale 25 (matching TOE file!):", [int(e * 25) for e in E_pyth], "S_25 =", int(S_pyth * 25))
 # OMG!! Look at scale 25: (15, 20, 20, -15) has S_25 = 70 > 50!!
 # Even better: check symmetric Pythagorean triple (7/10)? Wait, 7^2 = 49, 100-49=51 (not a square).
 # What about (17, 17, 17, -17) or (70/99)? For isotropic (c, c, c, -c):
-# Need u0, u1 orthogonal (or angle theta), v0 = (u0+u1)/sqrt(2), v1 = (u0-u1)/sqrt(2).
+# Need Unpointed, Genesis orthogonal (or angle theta), v0 = (Unpointed+Genesis)/sqrt(2), v1 = (Unpointed-Genesis)/sqrt(2).
 # Wait: for isotropic (c, c, c, -c), if we set a = 0, b = 0 in Gram matrix G:
 # Eigenvalues of G(c,c,c,-c; 0,0) are 1 +/- sqrt(2)*c! So PSD iff |c| <= 1/sqrt(2), i.e., 2*c^2 <= 1!
 # For c = 7/10: 2 * (49/100) = 98/100 < 1 -> STRICTLY POSITIVE DEFINITE!
@@ -2476,7 +2476,7 @@ check_gram_isotropic(Fraction(7, 10))
 # THAT MEANS (7/10, 7/10, 7/10, -7/10) HAS EXACT RATIONAL UNIT VECTORS IN Q^4 (actually Q^6, or wait:
 # v0 = (7/10, 7/10, 1/10, 1/10) -> norm^2 = (49+49+1+1)/100 = 100/100 = 1!!
 # v1 = (7/10, -7/10, 1/10, -1/10) -> norm^2 = 100/100 = 1!!
-# u0 = (1, 0, 0, 0), u1 = (0, 1, 0, 0)!!
+# Unpointed = (1, 0, 0, 0), Genesis = (0, 1, 0, 0)!!
 # WAIT A SECOND!! CHECK THAT!!
 u0_iso = (Fraction(1), Fraction(0), Fraction(0), Fraction(0))
 u1_iso = (Fraction(0), Fraction(1), Fraction(0), Fraction(0))
@@ -2605,19 +2605,19 @@ import numpy as np
 
 # We want to prove PURELY ALGEBRAICALLY (zero arcsin, pure rational arithmetic!)
 # that for E = (E00, E01, E10, E11) = (4/5, 4/5, 4/5, -2/5),
-# there exist NO unit vectors u0, u1, v0, v1 in ANY real/complex inner product space
+# there exist NO unit vectors Unpointed, Genesis, v0, v1 in ANY real/complex inner product space
 # such that <u_x, v_y> = E_xy!
 #
 # Method 1: Pure polynomial Landau inequality (derived in 3 lines from Cauchy-Schwarz on projections!).
 # Let's recall the elementary 3-line proof of the algebraic Landau inequality:
-#   Given unit vectors u0, u1, v0, v1:
-#   Decompose v0 = E00 u0 + w0  where w0 _|_ u0, ||w0||^2 = 1 - E00^2
-#   Decompose v1 = E01 u0 + w1  where w1 _|_ u0, ||w1||^2 = 1 - E01^2
+#   Given unit vectors Unpointed, Genesis, v0, v1:
+#   Decompose v0 = E00 Unpointed + w0  where w0 _|_ Unpointed, ||w0||^2 = 1 - E00^2
+#   Decompose v1 = E01 Unpointed + w1  where w1 _|_ Unpointed, ||w1||^2 = 1 - E01^2
 #   Then b := <v0, v1> = E00 E01 + <w0, w1>.
 #   By Cauchy-Schwarz: |<w0, w1>| <= ||w0|| ||w1|| = sqrt((1-E00^2)(1-E01^2)).
 #   Hence:
 #     E00 E01 - sqrt((1-E00^2)(1-E01^2)) <= b <= E00 E01 + sqrt((1-E00^2)(1-E01^2)).
-#   Similarly, decomposing v0, v1 along u1:
+#   Similarly, decomposing v0, v1 along Genesis:
 #     E10 E11 - sqrt((1-E10^2)(1-E11^2)) <= b <= E10 E11 + sqrt((1-E10^2)(1-E11^2)).
 #   Therefore, for b = <v0, v1> to exist, the two intervals MUST intersect, which requires:
 #     E00 E01 - E10 E11 <= sqrt((1-E00^2)(1-E01^2)) + sqrt((1-E10^2)(1-E11^2)) !!
@@ -2654,8 +2654,8 @@ print(f"Contradiction: diff^2 - rhs2_sq = {diff**2 - rhs2_sq} > 0  (i.e. 25 > 21
 # Suppose G(E_bad; a, b) >= 0. Then for ANY real vector x, x^T G x >= 0.
 # Specifically, we only need a single quadratic form (or weighted sum of two 3x3 principal minors / Cauchy-Schwarz)!
 # Look at the proof above — it uses ONLY the two vectors:
-#   w0 = v0 - E00 u0,  w1 = v1 - E01 u0   (so <w0, w1> = b - 16/25, ||w0||^2 = ||w1||^2 = 9/25)
-#   z0 = v0 - E10 u1,  z1 = v1 - E11 u1   (so <z0, z1> = b + 8/25,  ||z0||^2 = 9/25, ||z1||^2 = 21/25)
+#   w0 = v0 - E00 Unpointed,  w1 = v1 - E01 Unpointed   (so <w0, w1> = b - 16/25, ||w0||^2 = ||w1||^2 = 9/25)
+#   z0 = v0 - E10 Genesis,  z1 = v1 - E11 Genesis   (so <z0, z1> = b + 8/25,  ||z0||^2 = 9/25, ||z1||^2 = 21/25)
 # Look at the LINEAR SUM of two squares (pure SOS, ZERO square roots, ZERO case splits!):
 #   0 <= ||w0 + w1||^2  = ||w0||^2 + ||w1||^2 + 2<w0, w1> = 18/25 + 2(b - 16/25) = 2b - 14/25
 #     => b >= 7/25 !!
@@ -2689,13 +2689,13 @@ SOS check with lambda = 14/9: b cancels identically! Residual = -7/45 (< 0 => CO
 ```python?code_reference&code_event_index=3
 from fractions import Fraction
 
-# Let u0, u1, v0, v1 be unit vectors in ANY inner product space with:
-#   <u0, v0> = 4/5, <u0, v1> = 4/5, <u1, v0> = 4/5, <u1, v1> = -2/5
-#   <u0, u1> = a (arbitrary!), <v0, v1> = b (arbitrary!)
+# Let Unpointed, Genesis, v0, v1 be unit vectors in ANY inner product space with:
+#   <Unpointed, v0> = 4/5, <Unpointed, v1> = 4/5, <Genesis, v0> = 4/5, <Genesis, v1> = -2/5
+#   <Unpointed, Genesis> = a (arbitrary!), <v0, v1> = b (arbitrary!)
 # Compute symbolically as linear polynomials in (1, a, b):
 
 def norm_sq_vec(c_u0, c_u1, c_v0, c_v1):
-    # Returns (const, coeff_a, coeff_b) for ||c_u0 u0 + c_u1 u1 + c_v0 v0 + c_v1 v1||^2
+    # Returns (const, coeff_a, coeff_b) for ||c_u0 Unpointed + c_u1 Genesis + c_v0 v0 + c_v1 v1||^2
     E00, E01, E10, E11 = Fraction(4,5), Fraction(4,5), Fraction(4,5), Fraction(-2,5)
     const = (c_u0**2 + c_u1**2 + c_v0**2 + c_v1**2
              + 2*c_u0*c_v0*E00 + 2*c_u0*c_v1*E01
@@ -2704,9 +2704,9 @@ def norm_sq_vec(c_u0, c_u1, c_v0, c_v1):
     coeff_b = 2 * c_v0 * c_v1
     return (const, coeff_a, coeff_b)
 
-# Vector 1: x1 = 5 v0 + 5 v1 - 8 u0
+# Vector 1: x1 = 5 v0 + 5 v1 - 8 Unpointed
 v1 = norm_sq_vec(-8, 0, 5, 5)
-# Vector 2: x2 = 25 v0 - 15 v1 - 26 u1
+# Vector 2: x2 = 25 v0 - 15 v1 - 26 Genesis
 v2 = norm_sq_vec(0, -26, 25, -15)
 
 print("||5v0 + 5v1 - 8u0||^2 =", v1)
@@ -2718,7 +2718,7 @@ print("15*||5v0 + 5v1 - 8u0||^2 + ||25v0 - 15v1 - 26u1||^2 =", comb)
 # WAIT A SECOND! Look at the coefficients! Can we divide by gcd?
 # Vector 1: ||5v0 + 5v1 - 8u0||^2 = 50*b - 14
 # Vector 2: ||25v0 - 15v1 - 26u1||^2 = -750*b + 174  (wait, let's check!)
-# Let's ALSO try lam = 3/2: x2 = 15 v0 - 10 v1 - 16 u1 (divide by 1 -> 15, -10, -16)!
+# Let's ALSO try lam = 3/2: x2 = 15 v0 - 10 v1 - 16 Genesis (divide by 1 -> 15, -10, -16)!
 v2_alt = norm_sq_vec(0, -16, 15, -10)
 print("||15v0 - 10v1 - 16u1||^2 =", v2_alt)
 # Wait: v1 has coeff_b = 50, v2_alt has coeff_b = -300! Ratio = 6!
@@ -2785,10 +2785,10 @@ print("  Max classical deterministic value of 96(E00+E01+E10)-64 E11 =", max_det
 #   AND notice: we can ALSO check the standard symmetric Tsirelson bound S <= 2*sqrt(2) via the famous 2-term SOS:
 #     S = E00 + E01 + E10 - E11
 #     For ANY rational upper bound r > 2*sqrt(2) (or algebraically over Q(sqrt 2)):
-#     sqrt(2)*(||v0||^2 + ||v1||^2 + ||u0||^2 + ||u1||^2) - 2*S
-#       = 1/sqrt(2) * (||u0 + u1 - sqrt(2) v0||^2 + ||u0 - u1 - sqrt(2) v1||^2) >= 0!
+#     sqrt(2)*(||v0||^2 + ||v1||^2 + ||Unpointed||^2 + ||Genesis||^2) - 2*S
+#       = 1/sqrt(2) * (||Unpointed + Genesis - sqrt(2) v0||^2 + ||Unpointed - Genesis - sqrt(2) v1||^2) >= 0!
 #     Rationalized with 17/12 > sqrt(2) (since 289 > 288):
-#     Wait: 12*(||12 u0 + 12 u1 - 17 v0||^2 + ||12 u0 - 12 u1 - 17 v1||^2) >= 0!
+#     Wait: 12*(||12 Unpointed + 12 Genesis - 17 v0||^2 + ||12 Unpointed - 12 Genesis - 17 v1||^2) >= 0!
 #     Let's check that rational Tsirelson SOS!
 v_ts1 = (12**2 + 12**2 + 17**2) # = 144 + 144 + 289 = 577
 # Cross terms of ||12u0+12u1-17v0||^2 + ||12u0-12u1-17v1||^2:
@@ -2799,7 +2799,7 @@ v_ts1 = (12**2 + 12**2 + 17**2) # = 144 + 144 + 289 = 577
 # So 408 * S <= 1154 <=> S <= 577/204 = 2.82843137... (vs 2*sqrt(2) = 2.82842712...!)
 print("\n=== Pure Integer Rational Tsirelson SOS: ||12u0+12u1-17v0||^2 + ||12u0-12u1-17v1||^2 >= 0 ===")
 print("  Proves 204 * S <= 577, i.e., S <= 577/204 =", float(Fraction(577, 204)), "vs 2*sqrt(2) =", 2*(2**0.5))
-print("  (And exact squared form: S^2 <= 8 via ||(u0+u1)||^2 + ||(u0-u1)||^2 = 4!)")
+print("  (And exact squared form: S^2 <= 8 via ||(Unpointed+Genesis)||^2 + ||(Unpointed-Genesis)||^2 = 4!)")
 
 ```
 
@@ -2820,7 +2820,7 @@ print("  (And exact squared form: S^2 <= 8 via ||(u0+u1)||^2 + ||(u0-u1)||^2 = 4
 
 === Pure Integer Rational Tsirelson SOS: ||12u0+12u1-17v0||^2 + ||12u0-12u1-17v1||^2 >= 0 ===
   Proves 204 * S <= 577, i.e., S <= 577/204 = 2.8284313725490198 vs 2*sqrt(2) = 2.8284271247461903
-  (And exact squared form: S^2 <= 8 via ||(u0+u1)||^2 + ||(u0-u1)||^2 = 4!)
+  (And exact squared form: S^2 <= 8 via ||(Unpointed+Genesis)||^2 + ||(Unpointed-Genesis)||^2 = 4!)
 
 ```
 
@@ -3059,10 +3059,10 @@ E00, E01, E10, E11, a, b = sp.symbols('E00 E01 E10 E11 a b')
 
 # 1. Exact Tsirelson S^2 <= 8 via 3-term SOS:
 #    Let p = E00 + E01, q = E10 - E11, S = p + q.
-#    w0 = v0 + v1 => ||w0||^2 = 2 + 2b, <u0, w0> = p
-#    w1 = v0 - v1 => ||w1||^2 = 2 - 2b, <u1, w1> = q
-#    ||w0 - p*u0||^2 = (2 + 2b) - 2*p*p + p^2 = 2 + 2b - p^2
-#    ||w1 - q*u1||^2 = (2 - 2b) - 2*q*q + q^2 = 2 - 2b - q^2
+#    w0 = v0 + v1 => ||w0||^2 = 2 + 2b, <Unpointed, w0> = p
+#    w1 = v0 - v1 => ||w1||^2 = 2 - 2b, <Genesis, w1> = q
+#    ||w0 - p*Unpointed||^2 = (2 + 2b) - 2*p*p + p^2 = 2 + 2b - p^2
+#    ||w1 - q*Genesis||^2 = (2 - 2b) - 2*q*q + q^2 = 2 - 2b - q^2
 #    Sum = 4 - p^2 - q^2 >= 0!
 #    Then 2*(4 - p^2 - q^2) + (p - q)^2 = 8 - (p + q)^2 = 8 - S^2 >= 0!!
 p = E00 + E01
@@ -3078,8 +3078,8 @@ print("Tsirelson exact S^2 <= 8 SOS identity residual (should be 0):", diff_tsir
 #    No, keep unit vectors ||u||^2 = 1 over OrderedCommRing K, with scale-25 correlators:
 #    25*E00 = 20, 25*E01 = 20, 25*E10 = 20, 25*E11 = -10  <=>  5*E00 = 4, 5*E01 = 4, 5*E10 = 4, 5*E11 = -2!
 #    Expand:
-#    6 * ||5*v0 + 5*v1 - 8*u0||^2 + ||15*v0 - 10*v1 - 16*u1||^2
-#    Using bilinear form with ||u0||^2=||u1||^2=||v0||^2=||v1||^2=1, <u_x, v_y>=E_xy, <v0, v1>=b:
+#    6 * ||5*v0 + 5*v1 - 8*Unpointed||^2 + ||15*v0 - 10*v1 - 16*Genesis||^2
+#    Using bilinear form with ||Unpointed||^2=||Genesis||^2=||v0||^2=||v1||^2=1, <u_x, v_y>=E_xy, <v0, v1>=b:
 def ip_expand(c_u0, c_u1, c_v0, c_v1):
     return sp.expand(
         c_u0**2 + c_u1**2 + c_v0**2 + c_v1**2
@@ -3682,25 +3682,25 @@ theorem ip_self_lin3 (c₁ c₂ c₃ : K) (x₁ x₂ x₃ : V) :
 
 end Gram
 
-/-- A quantum CHSH realization: 4 unit vectors `u0, u1, v0, v1` in any `GramSpace`. -/
+/-- A quantum CHSH realization: 4 unit vectors `Unpointed, Genesis, v0, v1` in any `GramSpace`. -/
 structure QuantumCHSH {K V : Type} (R : OrderedCommRing K) (G : GramSpace R V) where
-  u0 : V
-  u1 : V
+  Unpointed : V
+  Genesis : V
   v0 : V
   v1 : V
-  u0_unit : G.ip u0 u0 = R.one
-  u1_unit : G.ip u1 u1 = R.one
+  u0_unit : G.ip Unpointed Unpointed = R.one
+  u1_unit : G.ip Genesis Genesis = R.one
   v0_unit : G.ip v0 v0 = R.one
   v1_unit : G.ip v1 v1 = R.one
 
 def QuantumCHSH.E00 {K V : Type} {R : OrderedCommRing K} {G : GramSpace R V}
-    (Q : QuantumCHSH R G) : K := G.ip Q.u0 Q.v0
+    (Q : QuantumCHSH R G) : K := G.ip Q.Unpointed Q.v0
 def QuantumCHSH.E01 {K V : Type} {R : OrderedCommRing K} {G : GramSpace R V}
-    (Q : QuantumCHSH R G) : K := G.ip Q.u0 Q.v1
+    (Q : QuantumCHSH R G) : K := G.ip Q.Unpointed Q.v1
 def QuantumCHSH.E10 {K V : Type} {R : OrderedCommRing K} {G : GramSpace R V}
-    (Q : QuantumCHSH R G) : K := G.ip Q.u1 Q.v0
+    (Q : QuantumCHSH R G) : K := G.ip Q.Genesis Q.v0
 def QuantumCHSH.E11 {K V : Type} {R : OrderedCommRing K} {G : GramSpace R V}
-    (Q : QuantumCHSH R G) : K := G.ip Q.u1 Q.v1
+    (Q : QuantumCHSH R G) : K := G.ip Q.Genesis Q.v1
 
 def QuantumCHSH.chsh {K V : Type} {R : OrderedCommRing K} {G : GramSpace R V}
     (Q : QuantumCHSH R G) : K :=
@@ -3730,10 +3730,10 @@ theorem tsirelson_squared_bound {K V : Type} {R : OrderedCommRing K}
   let w1 := G.vadd (G.smul R.one Q.v0) (G.smul (R.ofInt (-1)) Q.v1)
   let p := R.add Q.E00 Q.E01
   let q := R.add Q.E10 (R.neg Q.E11)
-  have hp : G.ip Q.u0 w0 = p := by
+  have hp : G.ip Q.Unpointed w0 = p := by
     dsimp [w0, p, QuantumCHSH.E00, QuantumCHSH.E01]
     rw [Gram.ip_add_right G, Gram.ip_smul_right G, Gram.ip_smul_right G, R.one_mul, R.one_mul]
-  have hq : G.ip Q.u1 w1 = q := by
+  have hq : G.ip Q.Genesis w1 = q := by
     dsimp [w1, q, QuantumCHSH.E10, QuantumCHSH.E11]
     rw [Gram.ip_add_right G, Gram.ip_smul_right G, Gram.ip_smul_right G,
         R.one_mul, OCR.ofInt_neg_one R, OCR.neg_mul R, R.one_mul]
@@ -3749,8 +3749,8 @@ theorem tsirelson_squared_bound {K V : Type} {R : OrderedCommRing K}
         OCR.ofInt_neg_one R, OCR.mul_neg R, OCR.mul_one R, OCR.neg_mul R]
     change R.add (R.add R.one (R.ofInt 1)) (R.neg (R.mul (R.ofInt 2) (G.ip Q.v0 Q.v1))) = _
     rw [← R.ofInt_one, ← R.ofInt_add]
-  have hN0 := unit_proj_nonneg G Q.u0 w0 Q.u0_unit
-  have hN1 := unit_proj_nonneg G Q.u1 w1 Q.u1_unit
+  have hN0 := unit_proj_nonneg G Q.Unpointed w0 Q.u0_unit
+  have hN1 := unit_proj_nonneg G Q.Genesis w1 Q.u1_unit
   rw [hp, hw0] at hN0
   rw [hq, hw1] at hN1
   have hSum := R.add_le_add hN0 hN1
@@ -3789,9 +3789,9 @@ theorem tsirelson_squared_bound {K V : Type} {R : OrderedCommRing K}
 theorem tilted_chsh_sos_identity {K V : Type} {R : OrderedCommRing K}
     {G : GramSpace R V} (Q : QuantumCHSH R G) :
     let x1 := G.vadd (G.vadd (G.smul (R.ofInt 5) Q.v0) (G.smul (R.ofInt 5) Q.v1))
-                     (G.smul (R.ofInt (-8)) Q.u0)
+                     (G.smul (R.ofInt (-8)) Q.Unpointed)
     let x2 := G.vadd (G.vadd (G.smul (R.ofInt 15) Q.v0) (G.smul (R.ofInt (-10)) Q.v1))
-                     (G.smul (R.ofInt (-16)) Q.u1)
+                     (G.smul (R.ofInt (-16)) Q.Genesis)
     R.add (R.mul (R.ofInt 6) (G.ip x1 x1)) (G.ip x2 x2) =
     R.add (R.ofInt 1265)
       (R.add
@@ -3805,7 +3805,7 @@ theorem tilted_chsh_sos_identity {K V : Type} {R : OrderedCommRing K}
     dsimp [x1, b, QuantumCHSH.E00, QuantumCHSH.E01]
     rw [Gram.ip_self_lin3 G, Q.v0_unit, Q.v1_unit, Q.u0_unit,
         OCR.mul_one R, OCR.mul_one R, OCR.mul_one R,
-        G.ip_symm Q.v0 Q.u0, G.ip_symm Q.v1 Q.u0,
+        G.ip_symm Q.v0 Q.Unpointed, G.ip_symm Q.v1 Q.Unpointed,
         ← R.ofInt_mul, ← R.ofInt_mul, ← R.ofInt_mul,
         ← R.ofInt_add, ← R.ofInt_add,
         ← R.ofInt_mul, ← R.ofInt_mul,
@@ -3818,7 +3818,7 @@ theorem tilted_chsh_sos_identity {K V : Type} {R : OrderedCommRing K}
     dsimp [x2, b, QuantumCHSH.E10, QuantumCHSH.E11]
     rw [Gram.ip_self_lin3 G, Q.v0_unit, Q.v1_unit, Q.u1_unit,
         OCR.mul_one R, OCR.mul_one R, OCR.mul_one R,
-        G.ip_symm Q.v0 Q.u1, G.ip_symm Q.v1 Q.u1,
+        G.ip_symm Q.v0 Q.Genesis, G.ip_symm Q.v1 Q.Genesis,
         ← R.ofInt_mul, ← R.ofInt_mul, ← R.ofInt_mul,
         ← R.ofInt_add, ← R.ofInt_add,
         ← R.ofInt_mul, ← R.ofInt_mul,
@@ -3843,9 +3843,9 @@ theorem tilted_chsh_quantum_nonneg {K V : Type} {R : OrderedCommRing K}
           (R.add (R.mul (R.ofInt (-480)) Q.E00) (R.mul (R.ofInt (-480)) Q.E01))
           (R.add (R.mul (R.ofInt (-480)) Q.E10) (R.mul (R.ofInt 320) Q.E11)))) := by
   let x1 := G.vadd (G.vadd (G.smul (R.ofInt 5) Q.v0) (G.smul (R.ofInt 5) Q.v1))
-                   (G.smul (R.ofInt (-8)) Q.u0)
+                   (G.smul (R.ofInt (-8)) Q.Unpointed)
   let x2 := G.vadd (G.vadd (G.smul (R.ofInt 15) Q.v0) (G.smul (R.ofInt (-10)) Q.v1))
-                   (G.smul (R.ofInt (-16)) Q.u1)
+                   (G.smul (R.ofInt (-16)) Q.Genesis)
   have hNonneg : R.le R.zero (R.add (R.mul (R.ofInt 6) (G.ip x1 x1)) (G.ip x2 x2)) := by
     have h1 := R.mul_nonneg (R.ofInt_nonneg 6) (G.ip_nonneg x1)
     have h2 := G.ip_nonneg x2
@@ -4084,8 +4084,8 @@ end Target5QuantumBoundary
 
 Anchor all claims to the locally compiled Lean `4.33.0` (`import Init` only) baseline:
 
-* `atlas/ANA-000-ONE-ALEPH/lean4/One/0.0.MinusOne.lean` — `exit 0`, zero errors, zero warnings, `15/15` `#print axioms` checks reporting `does not depend on any axioms`.
-* `atlas/ANA-000-ONE-ALEPH/lean4/One/4.0.ConstructiveSynthesis.lean` — `exit 0`, zero errors, zero warnings, `35/35` `#print axioms` checks reporting `does not depend on any axioms`.
+* `atlas/ANA-000-ALEPH/lean4/AlephCore/0.0.MinusAlephCore.lean` — `exit 0`, zero errors, zero warnings, `15/15` `#print axioms` checks reporting `does not depend on any axioms`.
+* `atlas/ANA-000-ALEPH/lean4/AlephCore/4.0.ConstructiveSynthesis.lean` — `exit 0`, zero errors, zero warnings, `35/35` `#print axioms` checks reporting `does not depend on any axioms`.
 
 Carry forward these four standing audit rulings (do not re-litigate or silently violate them):
 

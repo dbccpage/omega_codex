@@ -26,8 +26,8 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-PKG = HERE.parents[1]  # omega_engine_one_aleph_ir/
-REPO = HERE.parents[2]
+PKG = HERE.parents[1]  # omega_engine/alephir/
+REPO = HERE.parents[3]
 sys.path.insert(0, str(PKG))
 
 from aleph_ir.inventory import (  # noqa: E402

@@ -9,7 +9,7 @@ A-T8 is retired from the active account and kept as a historical commitment. The
 ## 2026-09-28 — External review documentation repairs (P2 & P3)
 
 - **P2 (Firewall comment scoping):** Corrected docstring comments in `T02ResidualNonCreation.lean` and `T03ToyAnomalonWitness.lean` from "no map sends every residual object to authority" to "residual possession alone does not imply object-level authority," matching the exact formal statement `¬ (∀ X : GtlaObject, HasResidual X → ObjAuth X)`.
-- **P3 (Census replay instructions):** Added `lake env lean Census.lean` to `docs/000_quick_start.md`, `README.md`, `coda_a.md`, and `coda_a.tex`, providing complete replay instructions across all 73 declarations in the formal axiom census.
+- **P3 (Census replay instructions):** Added `lake env lean Census.lean` to `docs/000_quick_start.md`, `README.md`, `paper.md`, and `coda_a.tex`, providing complete replay instructions across all 73 declarations in the formal axiom census.
 
 ## 2026-09-27 — Publication review repairs
 
@@ -22,7 +22,7 @@ Validation receipts are recorded in the F005 review output. Test counts and cove
 
 ---
 title: "CODA-A: Residuals of Projections, Kernels, and Cokernels Change Log"
-file_name: coda_a_change_log.md
+file_name: paper_change_log.md
 file_location: coda_atlas/F005_coda/a/
 status: Canonical
 authority_effect: None
@@ -38,7 +38,7 @@ date: 2026-09-18
 - **A-T9 withdrawn in place and restated.** The old statement related a projection $C$ and a repair map $d_0$ that were never tied together. It fails on $V = \mathbb{Q}$, $C = I$, $d_0 = d_1 = 0$, $x = 1$, and it wrote $\ker C \subset V/\operatorname{im} C$, confusing a subspace with a quotient. The restatement adds $\operatorname{im} C = \operatorname{im} d_0$ and proves retention from A-T4a and A-T6. The register and `CLOSED_RESIDUAL` clause is moved to an implementation note.
 - **New test** `code/tests/test_a_t9_retention.py`: the counterexample, the running example, and 40 random exact instances. The ledger's former evidence, `test_layer6_a_residue_cokernel_accounting`, checked a message and is withdrawn.
 - **A-T8 retyped** from THEOREM to DECLARED COMMITMENT; the `apps/coda/domain/layers/layer6_a.py` citation is withdrawn.
-- `SHA256SUMS` and `MANIFEST.sha256` regenerated from the committed (LF) blobs. They were already stale for `coda_a.md` and `coda_a_claim_ledger.md` before this entry.
+- `SHA256SUMS` and `MANIFEST.sha256` regenerated from the committed (LF) blobs. They were already stale for `paper.md` and `paper_claim_ledger.md` before this entry.
 
 ## The Anomalon as a Typed Leftover
 

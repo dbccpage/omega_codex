@@ -43,7 +43,7 @@
     {
       "content_sha256": "1618f3e5db4ec8d0fc157d503bedf25f7f192a04f091dafea5c1c8ba3a6aa434",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/U0/BoundaryWeights.lean",
+      "path": "fm/lean/AnomalonCosmos/Unpointed/BoundaryWeights.lean",
       "role": "secondary_lean_source"
     },
     {

@@ -37,7 +37,7 @@ import time
 import zlib
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
 
 from aleph_ir.generalize import anti_unify, substitute, _free_var_refusal  # noqa: E402
 from aleph_ir.ir import CHILD_POS  # noqa: E402

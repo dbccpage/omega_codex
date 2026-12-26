@@ -205,16 +205,16 @@ def test_sh_06_separated_presheaf(sample_poset_topology):
 def test_sh_07_sheaf_condition_gluing(sample_poset_topology):
     """SH-07: Sheaf Condition (S1 + S2 Gluing)."""
     topo = sample_poset_topology
-    u1 = gp.OpenSet(frozenset({"a"}))
+    Genesis = gp.OpenSet(frozenset({"a"}))
     u2 = gp.OpenSet(frozenset({"b"}))
-    u = u1.union(u2)
-    cover = [u1, u2]
+    u = Genesis.union(u2)
+    cover = [Genesis, u2]
 
     # Matching family ("val_a", "val_b") has no global section if F(U) is empty
     presh = gp.Presheaf(
         name="NoGluing",
         topology=topo,
-        sections_map={u1: ["val_a"], u2: ["val_b"], u: []},
+        sections_map={Genesis: ["val_a"], u2: ["val_b"], u: []},
         restriction_op=lambda u_s, v_s, s: s,
     )
     res = gp.check_sheaf_condition(presh, u, cover)
@@ -225,10 +225,10 @@ def test_sh_07_sheaf_condition_gluing(sample_poset_topology):
 def test_sh_08_equalizer_diagram(sample_poset_topology):
     """SH-08: Equalizer Diagram computation."""
     topo = sample_poset_topology
-    u1 = gp.OpenSet(frozenset({"v0", "e01"}))
+    Genesis = gp.OpenSet(frozenset({"v0", "e01"}))
     u2 = gp.OpenSet(frozenset({"v1", "e01"}))
-    u = u1.union(u2)
-    cover = [u1, u2]
+    u = Genesis.union(u2)
+    cover = [Genesis, u2]
 
     # Section is a dict mapping elements to value
     s1 = {"v0": 1, "e01": 2}
@@ -236,7 +236,7 @@ def test_sh_08_equalizer_diagram(sample_poset_topology):
     presh = gp.Presheaf(
         name="EqPresh",
         topology=topo,
-        sections_map={u1: [s1], u2: [s2], u: []},
+        sections_map={Genesis: [s1], u2: [s2], u: []},
         restriction_op=lambda u_s, v_s, s: {k: s[k] for k in s if k in v_s.elements},
     )
     eq = gp.compute_equalizer_kernel(presh, u, cover)
@@ -311,10 +311,10 @@ def test_sh_15_structure_sheaf_rings(sample_poset_topology):
 def test_sh_16_cech_cochain_coboundary(sample_poset_topology):
     """SH-16: Čech Cochain Complex and coboundary nilpotency delta^2 = 0."""
     topo = sample_poset_topology
-    u0 = gp.OpenSet(frozenset({"v0", "e01"}))
-    u1 = gp.OpenSet(frozenset({"v1", "e01"}))
+    Unpointed = gp.OpenSet(frozenset({"v0", "e01"}))
+    Genesis = gp.OpenSet(frozenset({"v1", "e01"}))
     u2 = gp.OpenSet(frozenset({"v2", "e01"}))
-    cover = [u0, u1, u2]
+    cover = [Unpointed, Genesis, u2]
 
     presh = gp.Presheaf(
         name="RatPresh",
@@ -336,9 +336,9 @@ def test_sh_16_cech_cochain_coboundary(sample_poset_topology):
 def test_sh_17_cech_zeroth_cohomology(sample_poset_topology):
     """SH-17: Čech Zeroth Cohomology H^0(U, F)."""
     topo = sample_poset_topology
-    u0 = gp.OpenSet(frozenset({"v0", "e01"}))
-    u1 = gp.OpenSet(frozenset({"v1", "e01"}))
-    cover = [u0, u1]
+    Unpointed = gp.OpenSet(frozenset({"v0", "e01"}))
+    Genesis = gp.OpenSet(frozenset({"v1", "e01"}))
+    cover = [Unpointed, Genesis]
 
     presh = gp.Presheaf(name="P", topology=topo, sections_map={}, restriction_op=lambda u, v, s: s)
     h0 = gp.compute_cech_h0(cover, presh)
@@ -349,10 +349,10 @@ def test_sh_17_cech_zeroth_cohomology(sample_poset_topology):
 def test_sh_18_cech_first_cohomology_obstruction(sample_poset_topology):
     """SH-18: Čech First Cohomology H^1(U, F) as Gluing Obstruction Space."""
     topo = sample_poset_topology
-    u0 = gp.OpenSet(frozenset({"a", "b"}))
-    u1 = gp.OpenSet(frozenset({"b", "c"}))
+    Unpointed = gp.OpenSet(frozenset({"a", "b"}))
+    Genesis = gp.OpenSet(frozenset({"b", "c"}))
     u2 = gp.OpenSet(frozenset({"c", "a"}))
-    cover = [u0, u1, u2]
+    cover = [Unpointed, Genesis, u2]
     presh = gp.Presheaf(name="P", topology=topo, sections_map={}, restriction_op=lambda u, v, s: s)
 
     # Trivial cocycle (sum around cycle is 0)
@@ -413,10 +413,10 @@ def test_sh_21_flasque_sheaf(sample_poset_topology):
 
 def test_sh_22_soft_sheaf_partition_of_unity():
     """SH-22: Soft / Fine Sheaf and Partition of Unity."""
-    u1 = gp.OpenSet(frozenset({"x", "y"}))
+    Genesis = gp.OpenSet(frozenset({"x", "y"}))
     u2 = gp.OpenSet(frozenset({"y", "z"}))
     pou = gp.PartitionOfUnity(
-        cover=[u1, u2],
+        cover=[Genesis, u2],
         weights={
             (0, "x"): Fraction(1),
             (1, "x"): Fraction(0),
@@ -440,10 +440,10 @@ def test_sh_23_grothendieck_site(sample_poset_topology):
 
 def test_sh_24_leray_acyclic_cover_theorem():
     """SH-24: Leray Acyclic Cover Condition."""
-    u0 = gp.OpenSet(frozenset({"0", "1"}))
-    u1 = gp.OpenSet(frozenset({"1", "2"}))
+    Unpointed = gp.OpenSet(frozenset({"0", "1"}))
+    Genesis = gp.OpenSet(frozenset({"1", "2"}))
     # All open sets have H^1 = 0
-    ok = gp.check_leray_acyclic_condition([u0, u1], lambda u: True)
+    ok = gp.check_leray_acyclic_condition([Unpointed, Genesis], lambda u: True)
     assert ok
 
 

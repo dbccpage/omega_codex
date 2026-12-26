@@ -1,6 +1,6 @@
 # From Lean expressions to One
 
-The contract is [One/AlephIR.lean](../atlas/ANA-000-ONE-ALEPH/lean4/One/AlephIR.lean).
+The contract is [AlephCore/AlephIR.lean](../atlas/ANA-000-ALEPH/lean4/AlephCore/AlephIR.lean).
 The executable rewrite replaces each normalized type or body subtree by a reference to
 a single production with its tag, scalar payload and ordered child references.
 Expansion inverts this rewrite. SQLite indexes the productions. A standalone pack
@@ -36,7 +36,7 @@ proof bodies are outside the demand. The importer trusts the local compiler,
 artifacts and module root supplied by the caller. Only use trusted, same-version
 artifacts and trusted build inputs. A name match is not source provenance.
 
-## Run from omega_engine_one_aleph_ir (Python 3.11+)
+## Run from omega_engine/alephir (Python 3.11+)
 
 Keep generated databases and build trees outside the checkout. In PowerShell:
 

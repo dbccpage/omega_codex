@@ -12,9 +12,9 @@ Inputs (evidence classes labelled):
 
 - Staged pilot `atlas/documentation/long_horizon_v4_pilot/` (M0/M1/M2a/M3),
   baseline `35f96c06`, main at M0 `abd3e183` (#1589). M2a region:
-  `atlas/ANA-000-ONE-ALEPH/paper.md` lines 1–622 at pin `35f96c06`.
+  `atlas/ANA-000-ALEPH/paper.md` lines 1–622 at pin `35f96c06`.
 - Two live repo samples read 2026-12-24 via GitHub connector (sequential,
-  no 429): `atlas/ANA-000-ONE-ALEPH/paper_claim_ledger.md`
+  no 429): `atlas/ANA-000-ALEPH/paper_claim_ledger.md`
   (blob `9e8acea7…`) and `atlas/ANA-301-QM-FROM-CLASSICAL-ACTION/paper_claim_ledger.yaml`
   (blob `ade3c1cb…`); `dag/v2/` listing at `abd3e183`
   (manifest blob `7c719d65…`). One code search: `ONE-ENC-02` in `path:dag`

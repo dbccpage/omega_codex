@@ -9,7 +9,7 @@
 
 ## 1. Objective & Steady-State Layout (`atlas/papers/000_genesis/`)
 
-This blueprint governs the phased recomposition of the Omega Codex Genesis arc — from `U0` and Primitive Difference through Pre-Genesis, `U1` Genesis, `S(n)` / `MSS-N`, Finite Obstruction Calculus, Authorization Incompleteness, and the typed handoff into the Witnessed Difference Programme (WDP) — into one unified, receipt-backed paper package at `atlas/papers/000_genesis/`.
+This blueprint governs the phased recomposition of the Omega Codex Genesis arc — from `Unpointed` and Primitive Difference through Pre-Genesis, `Genesis` Genesis, `S(n)` / `MSS-N`, Finite Obstruction Calculus, Authorization Incompleteness, and the typed handoff into the Witnessed Difference Programme (WDP) — into one unified, receipt-backed paper package at `atlas/papers/000_genesis/`.
 
 - **Historical Path Note:** Prior to PR `#1019`, this folder was `atlas/archive/000_genesis/`. `GENESIS.md` (formerly `atlas/archive/GENESIS.md`) moved to [GENESIS.md](../../../../experiments/0_u0_u1_genesis_results/GENESIS.md) in PR `#1022`. All recomposition branches start from `origin/main` and never recreate `atlas/archive/`.
 - **Steady-State Directory Contract (Enforced Only at Chunk 5 Cutover):**
@@ -29,7 +29,7 @@ Counts below reflect tracked files on `origin/main` (`10f3346a48`) computed by `
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
 | 1 | [experiments/0_u0_u1_genesis_results/](../../../../experiments/0_u0_u1_genesis_results/README.md) | `385` | `15` | `177` | `7` | `0` | Unified [GENESIS.md](../../../../experiments/0_u0_u1_genesis_results/GENESIS.md), [FINDINGS_AND_ROADMAP.md](../../../../experiments/0_u0_u1_genesis_results/FINDINGS_AND_ROADMAP.md), reading path (`00`–`06`), `01`–`08` trials, `authorization_incompleteness/`, `0_jeremys_insanity/` (`gemini/` `v0.9`, `glm/` `v2`, `ASI/` + `OpenTerms.lean`, `genesis_original/` chain, `audio/`, `grok/`), `02_genesis_original_open/` |
 | 2 | [documentation/grok_passes/](../../../../documentation/grok_passes/grok_passes_0-4_results.md) | `3` | `0` | `3` | `0` | `0` | Mandatory anti-inflation & drift firewall ([grok_passes_0-4_results.md](../../../../documentation/grok_passes/grok_passes_0-4_results.md), [grok_passes_5_plus_results.md](../../../../documentation/grok_passes/grok_passes_5_plus_results.md), [slice_1_tfq_0581_covering_bound.md](../../../../documentation/grok_passes/slice_1_tfq_0581_covering_bound.md), committed verbatim) |
-| 3 | [dag/derivations/01_pregenesis/](../../../../dag/derivations/01_pregenesis/CLAIM_LEDGER.md) | `334` | `0` | `204` | `0` | `0` | Rungs 0–1 claim ledger (`522` primary claims), `<>` grammar, mirror non-identification, zero equivalence, torsor, minimal separation, retention |
+| 3 | [dag/derivations/01_pregenesis/](../../../../dag/derivations/01_pregenesis/claim_ledger.md) | `334` | `0` | `204` | `0` | `0` | Rungs 0–1 claim ledger (`522` primary claims), `<>` grammar, mirror non-identification, zero equivalence, torsor, minimal separation, retention |
 | 4 | [dag/derivations/02_genesis/](../../../../dag/derivations/02_genesis/README.md) | `120` | `0` | `107` | `0` | `0` | Stage 02 transition algebra, regime tuples, erasure/replay (`TFQ-0377..0449`), `genesis_proofs.md` |
 | 5 | [dag/derivations/03_finite_obstruction/](../../../../dag/derivations/03_finite_obstruction/README.md) | `263` | `0` | `94` | `0` | `0` | Rung 3 carrier residuals, observer gauge, CHSH / Bell fragment reconstruction, signed negative-mass bounds (`91` primary claims) |
 | 6 | [dag/derivations/04_authorization/](../../../../dag/derivations/04_authorization/README.md) | `15` | `0` | `15` | `0` | `0` | Authority firewall, proposal-vs.-reporting separation, seven-flag / terminalization dossiers (`TFQ-0327..0332`, `TFQ-0505..0509`) |
@@ -46,10 +46,10 @@ Active cited Lean modules under `fm/lean/` and node entries in `dag/derivation_d
 
 Each claim in `paper.md` carries a five-field header (`Claim ID`, `Status`, `Holds On (Terms)`, `Lean / Code Receipt`, `Obstructed Inference / Countermodel`), separating formal distinction, structural obstruction, operational specification, and performed witnessing, and stating **(task, comparison class, cost measure)** on every lower bound:
 
-1. **Chapter 1 — The Containerless Ground, `U0` Cut & Primitive Difference `(X, D, Z)` (Chunk 1):**
+1. **Chapter 1 — The Containerless Ground, `Unpointed` Cut & Primitive Difference `(X, D, Z)` (Chunk 1):**
    `<>` byte-vs.-grammar four-state boundary (`OWE-05` open), six separating verbs vs. historical labels, local diagonal zero (`noSameness_ne` without ambient carrier quantification), non-transitive 3-point indiscernibility (`G3` / sandcastle / `near 10 11` blocking single-label quotients), Black-Wall 5-mode boundary table, `S2` $C_2$-torsor vs. pointed initial `D2`.
-2. **Chapter 2 — Pre-Genesis Report Fibers & `U1` First Separation (Chunk 1):**
-   Fiber-constant descent vs. `no_decoder_of_collision` (choice-free forward / witnessed collision; explicit `Classical.choice` boundary noted on historical `history_report_criterion`), homological erasure vs. chain-retraction injectivity, `U1` 5-field `(D, F, I, U, Q)` regime, cost-2 unary mark minimum `(2,1)` vs. symmetric endpoint exchange `(3,2)`, and `BypassContact` occasion-bound credit vs. orbit coverage.
+2. **Chapter 2 — Pre-Genesis Report Fibers & `Genesis` First Separation (Chunk 1):**
+   Fiber-constant descent vs. `no_decoder_of_collision` (choice-free forward / witnessed collision; explicit `Classical.choice` boundary noted on historical `history_report_criterion`), homological erasure vs. chain-retraction injectivity, `Genesis` 5-field `(D, F, I, U, Q)` regime, cost-2 unary mark minimum `(2,1)` vs. symmetric endpoint exchange `(3,2)`, and `BypassContact` occasion-bound credit vs. orbit coverage.
 3. **Chapter 3 — `S(n)` Witness Tower, `MSS-N` Grammar & Sharp Capacity (Chunk 2):**
    Strict three-way separation of Sense (a) wire section–retraction (`sectionLift`/`retr`/`retract_iff`/`.nonDescent`, `AnswerTransport` $|Q|^{|B|-|A|}$), Sense (b) symmetric group actions, and the witness-tower glyph inventory `g(m)` — preserving `MSS-2 ≠ S(2)`, Postnikov refutation (`snPi0 0 ≠ snPi0 1`), `SnCarrier` mismatch against `1 + g + 3g^2`, inert `snImport`/`mssnImport`, constructive finite pigeonhole + sharp capacity `capSum`, `LawfulLift` / `zeroCost_surj` anti-cheat against `E ⊕ (E × Y)`, and external `Resolves`.
 4. **Chapter 4 — Dynamic Horizon, One-Copy Complementarity & Endogenous Self-Improvement (Chunk 2):**
@@ -71,7 +71,7 @@ Each claim in `paper.md` carries a five-field header (`Claim ID`, `Status`, `Hol
 
 ```mermaid
 flowchart TD
-    G01["Ch01_GroundAndDiff.lean (Rung 0-1: (X,D,Z), G3, S2/D2, U0)"] --> G02["Ch02_FibersAndU1.lean (Pre-Genesis fibers, U1 (2,1) minimum)"]
+    G01["Ch01_GroundAndDiff.lean (Rung 0-1: (X,D,Z), G3, S2/D2, Unpointed)"] --> G02["Ch02_FibersAndU1.lean (Pre-Genesis fibers, Genesis (2,1) minimum)"]
     G02 --> G03["Ch03_SnMssnCapacity.lean (Sense a/b/tower split, pigeonhole, LawfulLift)"]
     G03 --> G04["Ch04_HorizonAndEndogenous.lean (Lookahead, disturbance, self-revision, mirror)"]
     G02 --> G05["Ch05_ObstructionAndGluing.lean (BundleTerms quotient, monodromy, H1/L1)"]

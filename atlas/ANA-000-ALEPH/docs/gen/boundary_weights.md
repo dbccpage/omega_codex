@@ -36,4 +36,4 @@ For the shared-edge fixture, the balanced residual is (2,1,1,1,1). Setting all p
 
 `TransitionAlphabet` counts thirteen distinct signatures in a declared one-step codebook. `TraceAlgebra` supplies a rewrite system for event lists. Normalizing a list preserves its final state on every starting sheet. Set the budget to 1 and then to 2. Setting it directly to 2 has the same final effect on every sheet, yet these two lists have different normal forms. Describing the endpoint forgets a distinction the rewrite system retains.
 
-[Lean bridge](../../../../lean4/OmegaCodexEschaton/BoundaryWeights.lean) · [Compiler receipt](primitives__omega_codex_eschaton__verification__boundary_weights.json) · [Prior graph-growth lesson](primitives__omega_codex_eschaton__Passage_Attachment.md)
+[Lean bridge](../../../../lean4/OmegaCodexEschaton/BoundaryWeights.lean) · [Compiler receipt](primitives__omega_codex_eschaton__verification__boundary_weights.json) · [Prior graph-growth lesson](primitives__omega_codex_eschaton__passage_attachment.md)

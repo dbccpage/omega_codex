@@ -88,7 +88,7 @@ One line each; none is a milestone target.
 ## Milestone 1. The left side
 
 **Where the floor is today (R1 of the spine, status "met, with two-ness borrowed").**
-U0 is a supplied carrier with a free partner map covering one orbit through a propositional
+Unpointed is a supplied carrier with a free partner map covering one orbit through a propositional
 witness (OWE-203, DER-800, DER-801). Selecting an end gives the oriented comparison
 (DER-802, DER-102, DER-333). What is still borrowed:
 
@@ -97,8 +97,8 @@ witness (OWE-203, DER-800, DER-801). Selecting an end gives the oriented compari
   statement covering every host former is open (OWE-201);
 - the carrier as a type with equality before any difference (leak L2 of the 2026-11-14
   review; apartness-first branch DER-805, DER-806);
-- the partner map as a function on a pre-given carrier (U0 still has a "set of places");
-- operationally invoked, fresh or productive continuation (OWE-07): U0 has a partner
+- the partner map as a function on a pre-given carrier (Unpointed still has a "set of places");
+- operationally invoked, fresh or productive continuation (OWE-07): Unpointed has a partner
   endomap, but that alone does not establish these operational properties;
 - a common bill grammar to compare floors across signatures (DER-804 open part).
 
@@ -144,7 +144,7 @@ omega_codex as TFQ-03xx nodes in `03_finite_obstruction/`.
    operational continuation. Keep OWE-07's witness-acquisition and invocation terms open.
 7. **Description length under a fixed encoding.** Freeze DER-703's grammar, decoder,
    available library, target theorem set and search bound before comparing certified words
-   for U0, D2, the presheaf proposal and the apartness proposal. Report a shortest found
+   for Unpointed, D2, the presheaf proposal and the apartness proposal. Report a shortest found
    word or a proved bounded minimum. Shorter serialization alone does not prove a weaker
    floor or an encoding-independent meaning of "further left".
 
@@ -163,7 +163,7 @@ omega_codex as TFQ-03xx nodes in `03_finite_obstruction/`.
   remaining terms and the deletion order. Greedy deletion need not find a unique or
   globally minimal basis; a top-down candidate may differ from a bottom-up candidate.
 - *Banned-vocabulary swarm.* Run swarm3 with a `left_side` family: five seats must describe
-  U0 without the words set, element, equal, two, function, type; an adversary marks each
+  Unpointed without the words set, element, equal, two, function, type; an adversary marks each
   host notion that sneaks back in. This is a prompt/notation diagnostic, not a proof that
   terms were removed. Any model-backed run needs an explicit budget and execution receipt.
 - *Bounded rewriting census.* Enumerate rewriting systems with one mark and at most three

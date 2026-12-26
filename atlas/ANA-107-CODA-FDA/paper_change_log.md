@@ -26,7 +26,7 @@ Bound every candidate certificate to its cochain and repair map; aggregate maxim
 
 Verification results are recorded separately after execution; source edits alone do not close findings.
 title: "CODA-FDA: Finite Descent Authority Change Log"
-file_name: "coda_fda_change_log.md"
+file_name: "paper_change_log.md"
 file_location: "coda_atlas/F005_coda/fda/"
 status: "Preprint"
 authority_effect: "None"
@@ -42,7 +42,7 @@ date: "2026-09-27"
 * The ledger cited four Lean declarations that do not exist in `lean4/gtfda_authority_core.lean`: `GTFDA.coproduct_separation`, `GTFDA.role_non_impersonation`, `GTFDA.authority_gap_fence` and `GTFDA.authority_typing_boundary`. These pointers are withdrawn in place. FDA-T9 is now a PROPOSITION whose refusal summand is FDA-C1; FDA-T10 is a POLICY; FDA-T11 and FDA-T12 are SCOPE FENCES. The paper's §7.5 headings say the same.
 * `docs/lean_claim_map.md` records that FDA-T9 to FDA-T12 have no Lean declarations.
 * README names `derive_guards` as the reference guard derivation, and says that the `apps/coda` guard list is a different one.
-* `SHA256SUMS` and `MANIFEST.sha256` regenerated from the committed (LF) blobs. They were already stale for `coda_fda.md` and `coda_fda_claim_ledger.md` before this entry.
+* `SHA256SUMS` and `MANIFEST.sha256` regenerated from the committed (LF) blobs. They were already stale for `paper.md` and `paper_claim_ledger.md` before this entry.
 
 ## v0.1.0 — 2026-09-18 (Republication Remediation Pass)
 
@@ -54,16 +54,16 @@ date: "2026-09-27"
 - **Guard $g_5$ Candidate Identifier Binding**: Bound $g_5$ to the declared packet's candidate identifier set (`evaluator_class_e`), preventing arbitrary counts from certifying exhaustiveness.
 - **Formal Refusal Taxonomy**: Implemented `RefusalCode` enum (`R_nopacket`, `R_candidate`, `R_unreplayable`, `R_contradictory_evidence`, `R_obstruction`).
 - **Lean 4 Self-Containment**: Vendored `CodaReconstruction.Foundations` and `CodaReconstruction.FDA` directly in `lean4/CodaReconstruction/`, allowing `lake build` to elaborate with zero external dependencies, 0 sorry stubs, and axioms strictly within `{propext}`. Emitted axiom audit receipt to `lean4/axiom_report.txt`.
-- **Claim Ledger Rewrite**: Rewrote `coda_fda_claim_ledger.md` to map paper claims 1-to-1 (FDA-D1–D3, FDA-T1–T8, FDA-C1, FDA-P1). Excised ungrounded authority-origin cochain foundation claims, properly framing the $L_1$ quotient solver as an external scalar calculator.
+- **Claim Ledger Rewrite**: Rewrote `paper_claim_ledger.md` to map paper claims 1-to-1 (FDA-D1–D3, FDA-T1–T8, FDA-C1, FDA-P1). Excised ungrounded authority-origin cochain foundation claims, properly framing the $L_1$ quotient solver as an external scalar calculator.
 - **Manuscript Scholarly Revisions**: Added explicit in-text citations to Martin-Löf [1], Necula [2], CODA-FOC [3], Schrijver [4], and Boyd–Vandenberghe [5]. Corrected layer architecture wording to "eight operational layers, FOC through A, under the GTLA meta-architecture". Replaced "a genuine terminal" with "a terminal-branch value".
 - **End-to-End Pipeline Integration Harness**: Added `coda_fda_pipeline.py` implementing the operational 4-stage pipeline (`route` -> `descend` -> `verify` -> `terminalize`) matching Lean 4 `FDA.lean`, serialized `PipelineTrace`, and automated `GuardEvidence` extraction directly from execution records. Added 7 integration tests in `test_fda_pipeline_integration.py`.
 - **Test Suite Verification**: Clean-environment test run: `python -m pytest code/tests -v` passed with 30 passed, 0 skipped, 0 deselected across all 4 test suites.
 - **Notebook Replay**: Replayed all 3 Jupyter companion notebooks with verified stored outputs.
 - **PDF Rebuild**: Recompiled `coda_fda.pdf` (7 pages) with updated title, author, subject, keywords, and reference URLs.
 - **Documentation Consolidation & Checksum Simplification**:
-  - Consolidated supporting documentation into three maintained core documents: `README.md`, `coda_fda_claim_ledger.md`, and `coda_fda_change_log.md`.
+  - Consolidated supporting documentation into three maintained core documents: `README.md`, `paper_claim_ledger.md`, and `paper_change_log.md`.
   - Merged `docs/000_quick_start.md` (prerequisites, one-command test commands, notebook routes) and `docs/descriptions.md` (component table with explicit module boundaries) into `README.md`, retiring the standalone files.
-  - Merged `docs/coda_fda_nonclaims.md` (vocabulary fences, scope boundaries, open obligations) and `docs/coda_fda_mutation_audit.md` (reconciled fault injection mutation matrix, candidate identifier binding for $g_5$) into `coda_fda_claim_ledger.md`, retiring the standalone files.
+  - Merged `docs/coda_fda_nonclaims.md` (vocabulary fences, scope boundaries, open obligations) and `docs/coda_fda_mutation_audit.md` (reconciled fault injection mutation matrix, candidate identifier binding for $g_5$) into `paper_claim_ledger.md`, retiring the standalone files.
   - Retired stale `docs/claim_code_map.yaml` (v3.0.0 registry with conflicting claim IDs and ungrounded 'authority origin' claim) in favor of the unified claim ledger.
   - Removed empty placeholder files `code/.gitkeep`, `code/tests/.gitkeep`, and `lean4/.gitkeep`.
   - The v0.0.4 envelope used a single `SHA256SUMS`; the current release restored `MANIFEST.sha256` and verifies both manifests against the archive.

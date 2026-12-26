@@ -300,7 +300,7 @@ import Aleph.«0.2.4.0.15.RelativeCompressionCompat»
 import Aleph.«0.2.4.0.16.ReportCollision»
 import Aleph.«0.2.4.0.19.StageRefinementCompat»
 import Aleph.«0.2.4.0.20.ThreePointMapInvalidation»
-import Aleph.«0.2.4.0.22.U0Beginning»
+import Aleph.«0.2.4.0.22.Beginning»
 import Aleph.«0.2.4.0.5.ObsDescentBridge»
 import Aleph.«0.2.4.0.6.Observation»
 import Aleph.«0.2.4.0.7.ObservationCompat»

@@ -1,7 +1,7 @@
 # PO-000 — Projection Obstruction Anchor: Product Projections and Exact Short-Time Defect Bounds — Claim Ledger
 
 **Paper Key:** `projection_obstruction/projection_obstruction_paper`  
-**Paper Identity:** `PO-000` (`projection_obstruction.md`, canonical version: `v6.9.26`; an earlier revision of this line named the retired filename `projection_obstruction_paper.md`)
+**Paper Identity:** `PO-000` (`paper.md`, canonical version: `v6.9.26`; an earlier revision of this line named the retired filename `projection_obstruction_paper.md`)
 **Legacy Paper Identity:** `Paper 000` / `Paper 001` / `000_projection_obstruction_v5_6.md` (v5.6 / v5.7 / v5.8 / v6.0)  
 **Authority:** None.
 

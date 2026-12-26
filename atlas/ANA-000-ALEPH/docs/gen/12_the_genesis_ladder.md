@@ -79,7 +79,7 @@ The five folders at a glance.
 
 **Folder 6, foundations** (written in this repository). Three inventories that sort every claim by how it is backed: proved in Lean, computed exactly, stated in prose only, or imported. [this_repo.md](foundations__this_repo.md) covers what this repository holds, [genesis_19L57G1.md](foundations__genesis_19L57G1.md) covers the first study, [genesis_ongoing.md](foundations__genesis_ongoing.md) the second. These were written from clones that were read, not rebuilt.
 
-**Folder 7, language** (written in this repository). One file, [SPEC.md](language__SPEC.md), a small formal language for "only say what you have admitted". The companion page is [A language for saying only what you have](start_here__toys__12b_a_language_for_saying_only_what_you_have.md).
+**Folder 7, language** (written in this repository). One file, [spec.md](language_spec.md), a small formal language for "only say what you have admitted". The companion page is [A language for saying only what you have](start_here__toys__12b_a_language_for_saying_only_what_you_have.md).
 
 **Folder 999, external publications.** Two sub-folders, each answering one public paper or post: one about a claimed proof of the Aaronson-Ambainis conjecture, one about a holographic brain paper and a social-media post. Each has a README, a plan graph, a plain-language dissection and checking scripts. They show the project's habit of checking a claim on its record. See the [Aaronson-Ambainis README](../../../../experiments/product_paper_ripper/aaronson_ambainis_proof_claim/1_README.md) and the [holographic brain README](../../../../experiments/product_paper_ripper/threads_simulation_and_consciousness/1_README.md).
 

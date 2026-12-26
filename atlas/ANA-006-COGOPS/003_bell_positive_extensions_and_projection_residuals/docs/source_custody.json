@@ -114,14 +114,14 @@
       "bytes": 23920
     },
     {
-      "input_path": "git:762671d8cd1d61fbd30212d2bebb869aadc95850:omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/cs_q/coda_cs_q_bridge.md",
-      "preserved_copy": "docs/source_inputs/wdp_continuum/coda_cs_q_bridge.md",
+      "input_path": "git:762671d8cd1d61fbd30212d2bebb869aadc95850:omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/cs_q/paper.md",
+      "preserved_copy": "docs/source_inputs/wdp_continuum/paper.md",
       "sha256": "5457613f6421c31ac41bbe623673c6fb76ca82a3bc4e1bb0ea5eb1bc4961d387",
       "bytes": 19495
     },
     {
-      "input_path": "git:762671d8cd1d61fbd30212d2bebb869aadc95850:omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/cs/coda_cs.md",
-      "preserved_copy": "docs/source_inputs/wdp_continuum/coda_cs.md",
+      "input_path": "git:762671d8cd1d61fbd30212d2bebb869aadc95850:omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/docs/source_archive/coda_component_packages/cs/paper.md",
+      "preserved_copy": "docs/source_inputs/wdp_continuum/paper.md",
       "sha256": "2206d6b99fff0a8bd00d1cae38babf870df2259405db3943d07e11f602c689cf",
       "bytes": 15869
     }

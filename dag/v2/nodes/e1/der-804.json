@@ -44,7 +44,7 @@
   ],
   "bucket": "DERIVED",
   "claim_role": "countermodel",
-  "code": "U0-YARDSTICK",
+  "code": "Unpointed-YARDSTICK",
   "defines_terms": [],
   "gate_status": "APPROVED",
   "holds_on": [

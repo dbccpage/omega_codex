@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Exact finite check of the MUSE-IR-004 distinctions characterization.
 
-Consolidated into ANA-000-ONE-ALEPH from omega_engine_one_aleph_ir
+Consolidated into ANA-000-ALEPH from omega_engine/alephir
 (dist distinctions/ CP2-CP4 and CLAIM_LEDGER IR-07/IR-08) on 2026-12-25.
 AuthorityEffect: None. Exact integer/set arithmetic only; no floats.
 

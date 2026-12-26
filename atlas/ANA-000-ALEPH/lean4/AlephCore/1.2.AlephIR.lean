@@ -1,6 +1,6 @@
 import Init
-import One.«1.0.Core»
-import One.«1.1.Aleph»
+import AlephCore.«1.0.Core»
+import AlephCore.«1.1.Aleph»
 
 set_option autoImplicit false
 
@@ -8,16 +8,16 @@ set_option autoImplicit false
     LAYER III : `AlephIR` — ABSORBING ALL HUMAN LEAN INTO `Aleph` & `One`
 ============================================================================
 
-Terms: downstream of `One.«1.0.Core»` and `One.«1.1.Aleph»` inside Lean;
+Terms: downstream of `AlephCore.«1.0.Core»` and `AlephCore.«1.1.Aleph»` inside Lean;
 this module is a Lean-internal model of the IR facets, not the pre-Lean
 system itself and not a bottom. The pre-Lean occurrence/confrontation
-calculus and corpus absorption live in `omega_engine_one_aleph_ir/`
+calculus and corpus absorption live in `omega_engine/alephir/`
 (reference only here; see paper Part XI).
 -/
 
 namespace AlephIR
 
-open One.Kernel One.Dual
+open AlephCore.Kernel AlephCore.Dual
 
 universe u v w
 
@@ -220,7 +220,7 @@ theorem refusal_blocks_decoder (step : X → Act → Option X) (q : X → Obs)
     (x y z : X) (a : Act) (same : q x = q y)
     (hx : step x a = none) (hy : step y a = some z) :
     ¬ (continuationPacket step q a).Decodable :=
-  One.Kernel.O_blocks_factors (refusal_obstruction step q x y z a same hx hy)
+  AlephCore.Kernel.O_blocks_factors (refusal_obstruction step q x y z a same hx hy)
 
 /-- Explicit typed section; neither an arbitrary total forget nor a
 license to descend through malformed syntax. -/

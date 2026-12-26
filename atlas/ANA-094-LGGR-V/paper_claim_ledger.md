@@ -2,7 +2,7 @@
 
 **Paper key:** `001_finite_obstruction_calculus/001_local_green_global_red_foundational_series/lggr_v_local_green_global_red`  
 **Paper ID:** `lggr_v_local_green_global_red` (formerly `029_local_green_global_red` / `PO-029`)  
-**Paper:** `lggr_v_local_green_global_red.md`  
+**Paper:** `paper.md`  
 Identity: LGR · Canonical version: 1.3.2 (2026-10-15) · License: CC-BY-4.0  
 Author: Jeremy H. Carroll  
 Scope: This ledger classifies claims and maps each statement to its formal or computational evidence.

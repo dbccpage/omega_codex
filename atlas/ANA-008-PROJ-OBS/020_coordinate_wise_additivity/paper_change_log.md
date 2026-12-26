@@ -2,7 +2,7 @@
 
 ---
 title: GS-000 Coordinate-Wise Additivity Change Log
-file_name: 009_coordinate_wise_additivity_change_log.md
+file_name: 009_paper_change_log.md
 file_location: omega_engine/research/published/005_gauge_selection/
 status: Canonical
 authority_effect: None
@@ -10,7 +10,7 @@ paper_id: GS-000
 canonical_version: v6.1.1
 canonical_version_doi: 10.5281/zenodo.20723753
 repository_state: unpublished post-v6.1.1 draft
-legacy_filename: 003_coordinate_wise_additivity.md
+legacy_filename: 003_paper.md
 date: 2026-10-02
 ---
 
@@ -54,7 +54,7 @@ date: 2026-10-02
 
 ## Unpublished programme normalization (2026-07-25)
 
-* Standardized primary paper identity as `GS-000 — Coordinate-Wise Additivity and Local ℓ¹ Gauge Selection` (legacy file: `003_coordinate_wise_additivity.md`, Paper 003 / Paper 004).
+* Standardized primary paper identity as `GS-000 — Coordinate-Wise Additivity and Local ℓ¹ Gauge Selection` (legacy file: `003_paper.md`, Paper 003 / Paper 004).
 * Positioned as Step 1 in logical programme order (the purely finite coordinate-separable base theorem).
 * Proved Theorem 1 ($\nu_e(x) = w_e \sum_i |x_i|$) under edge locality, coordinate permutation symmetry, disjoint-coordinate additivity, seminorm absolute homogeneity, and graph-isomorphism invariance.
 * Consolidated in-body version history into this companion change log.
@@ -96,7 +96,7 @@ date: 2026-10-02
 
 * Improver hygiene pass (Stage 1). Part A rubric verified present (lead sentence, why-care, related work §1.1, worked replay, falsifiability, non-claim box) — no padding added.
 * Made explicit the $\ell^1$-isometric fiber hypothesis in Axiom 4 (coordinate action by signed permutations) and cited it at the point of use in Theorem 2's orbit weight-equality step. This closes the only implicit hypothesis found; no claim types changed.
-* Created sibling claim ledger `003_coordinate_wise_additivity_claim_ledger.md`; registered Paper 004 obligations in the global proof ledger (`proof_ledger_20260609.md`).
+* Created sibling claim ledger `003_paper_claim_ledger.md`; registered Paper 004 obligations in the global proof ledger (`proof_ledger_20260609.md`).
 
 ### v6.0 (May 2026)
 

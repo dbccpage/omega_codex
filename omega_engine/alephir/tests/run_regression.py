@@ -14,7 +14,7 @@ artifacts are digest-checked in both modes, and reproduced TSVs are
 compared to pilot evidence as raw bytes (the byte-identical claim),
 not as parsed rows.
 
-Pilot evidence location: $ALEPH_PILOT_DIR, else omega_engine_one_aleph_ir/pilot/evidence.
+Pilot evidence location: $ALEPH_PILOT_DIR, else omega_engine/alephir/pilot/evidence.
 Baseline run location:  $ALEPH_BASELINE_RUN, else
 ~/workspace/aleph_ir/work/baseline/run (decl.jsonl + reproduced TSVs).
 

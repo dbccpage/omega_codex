@@ -2,7 +2,7 @@ paper_identity:
   paper_id: "PO-000"
   title: "Projection Obstruction for Factorized States: Nonlinear Dynamics, Conditional ℓ¹ Diagnostics, and Exact Short-Time Defect Bounds"
   canonical_version: "v6.9.26"
-  paper_file: "projection_obstruction.md"
+  paper_file: "paper.md"
   authority_effect: "None"
   lean_sources_directory: "lean4/"
 claims:

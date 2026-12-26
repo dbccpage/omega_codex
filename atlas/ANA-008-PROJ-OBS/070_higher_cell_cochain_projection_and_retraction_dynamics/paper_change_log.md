@@ -5,7 +5,7 @@
 ## 2026-12-07: non-release Section 6 witness updates (PO-005 and PO-017)
 
 Non-release manuscript edit to Section 6 of
-`higher_cell_cochain_projection_and_retraction_dynamics.md`:
+`paper.md`:
 
 - **Edit 1 (PO-005 off-diagonal semigroup-defect replay):** Replaced the
   Proposition 6.2 boundary paragraph with the explicit formulas for

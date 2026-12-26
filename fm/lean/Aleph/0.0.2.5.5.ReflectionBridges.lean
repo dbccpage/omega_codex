@@ -35,7 +35,7 @@ def witnessedVerdict (b : Bool) : VerdictImage :=
 
 /-- The actual image of the checker has a partner given by negating the
 verdict. The witnesses come from the accepted and refused fibres. -/
-def verdictImageModel : U0 :=
+def verdictImageModel : Unpointed :=
   ⟨VerdictImage, ⟨fun v => witnessedVerdict (Bool.not v.val),
     (by rintro ⟨b, _⟩; apply Subtype.ext; cases b <;> rfl),
     (by rintro ⟨b, _⟩ e; cases b <;> exact Bool.noConfusion (congrArg Subtype.val e)),

@@ -5014,7 +5014,7 @@
    "corrections": [
     {
      "field": "omega_counterpart",
-     "old": "fm/lean/Studies/MinimalSeparation.lean:iso4U1U0 (only the U1~U0 collapse)",
+     "old": "fm/lean/Studies/MinimalSeparation.lean:iso4U1U0 (only the U1~Unpointed collapse)",
      "evidence": "Mapper said Omega lacks L three-class non-iso; atlas genesis Minimality.lean:250,259,270 has them. Verdict INTEGRATE_LEAN kept: atlas copy is not core integration."
     }
    ],
@@ -23372,7 +23372,7 @@
    "kind": "audit",
    "admissions": [],
    "result": {
-    "statement": "separable ranges over bare naturals: separable U0 0 99 holds with 99 unadmitted.",
+    "statement": "separable ranges over bare naturals: separable Unpointed 0 99 holds with 99 unadmitted.",
     "status": "lean_proved"
    },
    "countermodel": null,
@@ -23905,7 +23905,7 @@
     "Fraction-valued readout in [0,1]"
    ],
    "result": {
-    "statement": "Python isomorphism.py checks truth invariance across 3 Reading-L classes (U0,BL,BD) and 5 Reading-F classes (MarkF,DiagF,LinkF,OutF,InF) on fixed 5-partition carriers with Fraction values.",
+    "statement": "Python isomorphism.py checks truth invariance across 3 Reading-L classes (Unpointed,BL,BD) and 5 Reading-F classes (MarkF,DiagF,LinkF,OutF,InF) on fixed 5-partition carriers with Fraction values.",
     "status": "python_checked"
    },
    "countermodel": null,
@@ -29224,7 +29224,7 @@
     "cost: mu1 item count"
    ],
    "result": {
-    "statement": "mu1_minimum_not_unique: under item count the Challenge-3 minimum is not unique up to iso: unary mark U0 and binary link BL both cost 2 and are non-isomorphic.",
+    "statement": "mu1_minimum_not_unique: under item count the Challenge-3 minimum is not unique up to iso: unary mark Unpointed and binary link BL both cost 2 and are non-isomorphic.",
     "status": "lean_proved"
    },
    "countermodel": null,
@@ -29240,7 +29240,7 @@
     {
      "field": "verdict",
      "old": "DUPLICATE",
-     "evidence": "DER-07 states mu2-style uniqueness under arity weight phi; item-count non-uniqueness (U0 vs BL both valid at cost 2, non-iso) is not in lean4/."
+     "evidence": "DER-07 states mu2-style uniqueness under arity weight phi; item-count non-uniqueness (Unpointed vs BL both valid at cost 2, non-iso) is not in lean4/."
     }
    ],
    "unit": "L57-textbook-04"
@@ -29258,7 +29258,7 @@
     "cost: mu2 lexicographic"
    ],
    "result": {
-    "statement": "mu2_unique: under lexicographic (items, new-form arity sum) the minimum (2,1) is unique up to isomorphism, the unary mark U0.",
+    "statement": "mu2_unique: under lexicographic (items, new-form arity sum) the minimum (2,1) is unique up to isomorphism, the unary mark Unpointed.",
     "status": "lean_proved"
    },
    "countermodel": null,
@@ -31881,7 +31881,7 @@
     "comparison class: one-step deltas"
    ],
    "result": {
-    "statement": "Cost-1 responses never separate; under mu1 the minimum valid response is not unique (U0, BL, BD pairwise non-isomorphic); under mu2 it is unique up to iso, also for reading F.",
+    "statement": "Cost-1 responses never separate; under mu1 the minimum valid response is not unique (Unpointed, BL, BD pairwise non-isomorphic); under mu2 it is unique up to iso, also for reading F.",
     "status": "lean_proved"
    },
    "countermodel": null,

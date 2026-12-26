@@ -15,7 +15,7 @@ structure Ends (X : Type) where
   free : ∀ x, swap x ≠ x
   oneOrbit : ∃ a, ∀ x, x = a ∨ x = swap a
 
-structure U0 where
+structure Unpointed where
   H : Type
   ends : Ends H
 ```

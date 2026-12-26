@@ -2,14 +2,14 @@ import Aleph.«1.2.0.0.10.BoundaryReceipt»
 import Aleph.«0.0.2.5.0.UnnamedStructure»
 
 /-!
-Absorbed from `fm/lean/AnomalonCosmos/WitnessedDifference/OmegaOneHandoff.lean` at `4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4`.
+Absorbed from `fm/lean/AnomalonCosmos/WitnessedDifference/OmegaHandoff.lean` at `4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4`.
 Declarations keep their statements. Imports of retired modules name the current owner.
 -/
 
 
 /-! Typed OmegaOne handoff checks. The packet contains natural-number names.
 Their interpretation on an intended carrier is a separate term. -/
-namespace WitnessedDifference.OmegaOneHandoff
+namespace WitnessedDifference.OmegaHandoff
 
 open BoundaryReceipt (receive markBytes)
 open Unnamed (PairLabel SamePair UnorderedOccurrence Ends)
@@ -252,13 +252,13 @@ theorem length_cannot_recognize_mark :
 
 def Occ {X : Type} (R : X → X → Prop) : Prop := ∃ x y, x ≠ y ∧ R x y
 
-def swapEdge (u : Unnamed.U0) (x y : u.H) : Prop :=
+def swapEdge (u : Unnamed.Unpointed) (x y : u.H) : Prop :=
   y = u.ends.swap x ∨ x = u.ends.swap y
 
-theorem swapEdge_symmetric (u : Unnamed.U0) (x y : u.H) :
+theorem swapEdge_symmetric (u : Unnamed.Unpointed) (x y : u.H) :
     swapEdge u x y → swapEdge u y x := Or.symm
 
-theorem of_u0 (u : Unnamed.U0) : Occ (swapEdge u) := by
+theorem of_unpointed (u : Unnamed.Unpointed) : Occ (swapEdge u) := by
   obtain ⟨a, _⟩ := u.ends.oneOrbit
   exact ⟨a, u.ends.swap a, (u.ends.free a).symm, Or.inl rfl⟩
 
@@ -274,7 +274,7 @@ theorem graph_occ_iff_moved {X : Type} (step : X → X) :
     exact ⟨x, step x, moved.symm, Or.inl rfl⟩
 
 /-- The relation is undirected. Adding a third possible occupant leaves
-the edge visible and makes any U0 expansion on that carrier impossible. -/
+the edge visible and makes any Unpointed expansion on that carrier impossible. -/
 def oneEdge (x y : Fin 3) : Prop := (x = 0 ∧ y = 1) ∨ (x = 1 ∧ y = 0)
 
 theorem three_point_obstruction :
@@ -297,10 +297,10 @@ theorem checked_pair {X : Type} [DecidableEq X] (R : X → X → Prop)
 
 #print axioms length_cannot_recognize_mark
 #print axioms swapEdge_symmetric
-#print axioms of_u0
+#print axioms of_unpointed
 #print axioms graph_occ_iff_moved
 #print axioms three_point_obstruction
 #print axioms checked_pair
 
 end LocalOccurrence
-end WitnessedDifference.OmegaOneHandoff
+end WitnessedDifference.OmegaHandoff

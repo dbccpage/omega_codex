@@ -410,7 +410,7 @@ theorem g3_not_transitive :
       | t12 => cases ha
       | t02 => cases ht.1
 
-/-! ### 2.3 Testbed 3: `scope_obstruction` (Native `Confrontation` + Functional `One.Kernel`) -/
+/-! ### 2.3 Testbed 3: `scope_obstruction` (Native `Confrontation` + Functional `AlephCore.Kernel`) -/
 
 inductive ScopeTok where
   | s0_content | s1_content | s0_scope | s1_scope
@@ -514,7 +514,7 @@ theorem scope_primitive_obstruction :
     · intro _
       exact ⟨.s1_content, rfl, .fwd .shareS1, scope_rep_glued_s1 r hr⟩
 
-/-- Functional `One.Kernel` obstruction and decoder impossibility (`O_blocks_factors`). -/
+/-- Functional `AlephCore.Kernel` obstruction and decoder impossibility (`O_blocks_factors`). -/
 def KernelO {X R Q : Type} (report : X → R) (demand : X → Q) (a b : X) : Prop :=
   report a = report b ∧ demand a ≠ demand b
 
@@ -1817,15 +1817,15 @@ theorem confrontation_lawvere_missing_image
 end MinusOne
 
 /-! ============================================================================
-    SECTION 2 : `MinusOne → One` — EXACT FUNCTORIAL BRIDGE, `One.Kernel` (IR-1),
+    SECTION 2 : `MinusOne → One` — EXACT FUNCTORIAL BRIDGE, `AlephCore.Kernel` (IR-1),
     AUTHORIZATION INCOMPLETENESS, & LAWVERE / PROJECTION SEPARATION
 ============================================================================ -/
 
-namespace One
+namespace AlephCore
 
 open _root_.Historical.MinusOneToTOE.MinusOne
 
-/-- Functional `One.Kernel` obstruction: equal report, unequal demand. -/
+/-- Functional `AlephCore.Kernel` obstruction: equal report, unequal demand. -/
 def KernelO {X : Type u} {R : Type v} {Q : Type w}
     (pi : X → R) (need : X → Q) (a b : X) : Prop :=
   pi a = pi b ∧ need a ≠ need b
@@ -1865,7 +1865,7 @@ theorem joint_least {X : Type u} {R : Type v} {Q : Type w} {T : Type z}
     FiberConstant refined (Joint pi need) :=
   fun a b h => Prod.ext (hp a b h) (hd a b h)
 
-/-! ### 2.1 Exact Functorial Bridge: `MinusOne ↔ One.Kernel` -/
+/-! ### 2.1 Exact Functorial Bridge: `MinusOne ↔ AlephCore.Kernel` -/
 
 inductive BitGlue (X : Type u) : Port (X × Bool) → Port (X × Bool) → Prop where
   | sameState (x : X)   : BitGlue X ⟨(x, false), .adm⟩ ⟨(x, true), .adm⟩
@@ -2011,10 +2011,10 @@ private theorem bit_hasMiss_dem {X : Type u} (π q : X → Bool) (x y : X) (b : 
     change (if (if true then q x else π x) then Polarity.hit else Polarity.miss) = .miss
     rw [hq]; rfl
 
-/-- Exact Functorial Bridge (`MinusOne ↔ One.Kernel`):
+/-- Exact Functorial Bridge (`MinusOne ↔ AlephCore.Kernel`):
     For EVERY carrier `X` (including `Empty`), a `PrimitiveProjectionObstruction` in
     the Tier-1 coherent confrontation `bitConfrontation π q` exists IF AND ONLY IF
-    a `One.Kernel.KernelO` witness exists! Zero axioms (zero `propext`). -/
+    a `AlephCore.Kernel.KernelO` witness exists! Zero axioms (zero `propext`). -/
 theorem bitConfrontation_obstruction_iff_kernelO {X : Type u} (π q : X → Bool) :
     (∃ qp : Port (X × Bool), BitDem qp ∧
       PrimitiveProjectionObstruction (bitConfrontation π q) BitRep qp) ↔
@@ -2222,7 +2222,7 @@ theorem magmoidal_lawvere_fixed_point (M : PointedMagmoidalDiag.{u, v})
   exact Eq.trans h1.symm
     (Eq.trans (ha a).symm (congrArg (M.comp F) (M.diag_pt_nat a).symm))
 
-end One
+end AlephCore
 
 /-! ============================================================================
     SECTION 3 : `One → Aleph` — RULES, MYHILL–NERODE DYNAMICS (IR-3),
@@ -2466,7 +2466,7 @@ def Resolves {X Y : Type} (need : X → Y) (S : Stage X) : Prop :=
   FiberConstant S.rep need
 
 /-- Capacity collision: `n` glyphs cannot resolve `n + 1` distinct demands,
-    forcing an explicit `One.KernelO` obstruction and blocking all decoders. -/
+    forcing an explicit `AlephCore.KernelO` obstruction and blocking all decoders. -/
 theorem counting_obstruction_at_stage {n : Nat}
     (S : Stage (Fin (n + 1))) (hCnt : S.glyphCount = n) (hCap : HasCapacity S) :
     (∃ i j : Fin (n + 1), KernelO S.rep (id : Fin (n + 1) → Fin (n + 1)) i j) ∧
@@ -2757,7 +2757,7 @@ namespace LiftForgetAndCohomology
 
 open _root_.Historical.MinusOneToTOE.MinusOne _root_.Historical.MinusOneToTOE.One
 
-/-! ### 5.1 Free Lift–Forget Word Algebra (`One.Dual.Words`) -/
+/-! ### 5.1 Free Lift–Forget Word Algebra (`AlephCore.Dual.Words`) -/
 
 inductive Op where | up | down deriving DecidableEq, Repr
 abbrev NF := Nat × Nat
@@ -3276,7 +3276,7 @@ namespace TOE
 
 open _root_.Historical.MinusOneToTOE.One LiftForgetAndCohomology
 
-/-! ### 6.1 Relativistic Path Reunion (`One.LocalCuts.reunion`) -/
+/-! ### 6.1 Relativistic Path Reunion (`AlephCore.LocalCuts.reunion`) -/
 
 def fits (a b : Int) : Prop :=
   ∃ start finish : Int, finish - start = a ∧ finish - start = b
@@ -3298,7 +3298,7 @@ theorem relativistic_path_reunion :
     exact Nat.noConfusion (Nat.succ.inj (Nat.succ.inj (Nat.succ.inj
       (Nat.succ.inj (Nat.succ.inj (Nat.succ.inj he))))))⟩
 
-/-! ### 6.2 Three-Channel Defect Coupling & Quantum X/Z Order Control (`One.TOEV0`) -/
+/-! ### 6.2 Three-Channel Defect Coupling & Quantum X/Z Order Control (`AlephCore.TOEV0`) -/
 
 /-- Exact scaled CHSH correlation table (`score = 70 > 50` classical bound, `< 70.71` Tsirelson). -/
 def chshCorr : Bool → Bool → Int
@@ -3355,7 +3355,7 @@ theorem quantum_order_control :
     xGate (zGate (1, 0)) = negV (zGate (xGate (1, 0))) :=
   ⟨rfl, rfl, rfl⟩
 
-/-! ### 6.3 Five-Class Loss Audit (`One.TOEV0.Loss`) -/
+/-! ### 6.3 Five-Class Loss Audit (`AlephCore.TOEV0.Loss`) -/
 
 inductive Loss where
   | collision
@@ -3490,18 +3490,18 @@ theorem grand_synthesis_audit :
         MinusOne.ExclusiveHit  MinusOne.g3System MinusOne.g3Loc10 MinusOne.g3Loc12)) ∧
     -- [2] MinusOne → One: Exact functorial bridge + scope/auth obstruction + Lawvere split
     ((∀ (π q : Bool → Bool),
-        (∃ qp : MinusOne.Port (Bool × Bool), One.BitDem qp ∧
-          MinusOne.PrimitiveProjectionObstruction (One.bitConfrontation π q) One.BitRep qp) ↔
-        ∃ a b : Bool, One.KernelO π q a b) ∧
-      ¬ One.Factors One.contentOnly One.scopeOf ∧
-      ¬ One.Factors One.selfReceipt One.toyValid ∧
-      (One.MissingImage (fun _ _ : Bool => false) (fun _ => true) ∧
-        ¬ One.ProjectionObstruction (fun g : Bool → Bool => g) (fun g => g false)) ∧
-      ((∀ g : Bool → Unit, ¬ One.MissingImage (fun _ _ : Bool => ()) g) ∧
-        One.ProjectionObstruction (fun _ : Bool => ()) (fun b : Bool => b))) ∧
+        (∃ qp : MinusOne.Port (Bool × Bool), AlephCore.BitDem qp ∧
+          MinusOne.PrimitiveProjectionObstruction (AlephCore.bitConfrontation π q) AlephCore.BitRep qp) ↔
+        ∃ a b : Bool, AlephCore.KernelO π q a b) ∧
+      ¬ AlephCore.Factors AlephCore.contentOnly AlephCore.scopeOf ∧
+      ¬ AlephCore.Factors AlephCore.selfReceipt AlephCore.toyValid ∧
+      (AlephCore.MissingImage (fun _ _ : Bool => false) (fun _ => true) ∧
+        ¬ AlephCore.ProjectionObstruction (fun g : Bool → Bool => g) (fun g => g false)) ∧
+      ((∀ g : Bool → Unit, ¬ AlephCore.MissingImage (fun _ _ : Bool => ()) g) ∧
+        AlephCore.ProjectionObstruction (fun _ : Bool => ()) (fun b : Bool => b))) ∧
     -- [3] One → Aleph: Constructive pigeonhole + ProductLoss + Erasure unfounded cycle
     ((∀ f : Fin 3 → Fin 2, ∃ i j : Fin 3, i ≠ j ∧ f i = f j) ∧
-      ¬ One.Factors (fun s : Nat × Nat × Nat => (Aleph.dot3 (1, 1, 0) s, Aleph.dot3 (1, 0, 1) s))
+      ¬ AlephCore.Factors (fun s : Nat × Nat × Nat => (Aleph.dot3 (1, 1, 0) s, Aleph.dot3 (1, 0, 1) s))
                     (fun s => Aleph.dot3 (Aleph.mul3 (1, 1, 0) (1, 0, 1)) s) ∧
       ¬ Aleph.Cl Aleph.loopRule Aleph.onlyRule ()) ∧
     -- [4] Aleph → PrimitiveDifference: singleWitness initiality + WLEM/DNE prices + LU loss
@@ -3528,8 +3528,8 @@ theorem grand_synthesis_audit :
       (LiftForgetAndCohomology.IsExactZ3 LiftForgetAndCohomology.omegaExact ∧
         ¬ LiftForgetAndCohomology.IsExactZ3 LiftForgetAndCohomology.omegaNonExact) ∧
       ((∀ (Q : Type) (need : LiftForgetAndCohomology.CycleC0 → Q),
-          One.Factors LiftForgetAndCohomology.d0N need ↔
-          One.Factors LiftForgetAndCohomology.d0Ntwice need) ∧
+          AlephCore.Factors LiftForgetAndCohomology.d0N need ↔
+          AlephCore.Factors LiftForgetAndCohomology.d0Ntwice need) ∧
         (∃ g : LiftForgetAndCohomology.CycleC1,
           (∃ f, LiftForgetAndCohomology.d0N f = g) ∧
           ¬ ∃ f, LiftForgetAndCohomology.d0Ntwice f = g)) ∧
@@ -3545,17 +3545,17 @@ theorem grand_synthesis_audit :
       TOE.xGate (TOE.zGate (1, 0)) = TOE.negV (TOE.zGate (TOE.xGate (1, 0))) ∧
       (∀ k : TOE.Loss, TOE.lossObstruction k) ∧
       ¬ TOE.NatIndexed Bool ∧
-      ¬ One.Factors TOE.Decision.certified TOE.Decision.permitted ∧
+      ¬ AlephCore.Factors TOE.Decision.certified TOE.Decision.permitted ∧
       ¬ (∀ (OpenFiber Authority : Prop), OpenFiber → Authority)) :=
   ⟨⟨SubMinusOne.no_empty_reader, SubMinusOne.mark_ne_empty, SubMinusOne.no_anonymous_choice⟩,
    ⟨MinusOne.incoherent_self_clash_spoofs_raw_collision,
     MinusOne.single_oriented_witness_consistent,
     MinusOne.g3_not_transitive⟩,
-   ⟨fun π q => One.bitConfrontation_obstruction_iff_kernelO π q,
-    One.scope_not_decodable,
-    One.self_receipt_blocks_authorization,
-    One.missing_image_without_projection_obstruction,
-    One.projection_obstruction_without_missing_image⟩,
+   ⟨fun π q => AlephCore.bitConfrontation_obstruction_iff_kernelO π q,
+    AlephCore.scope_not_decodable,
+    AlephCore.self_receipt_blocks_authorization,
+    AlephCore.missing_image_without_projection_obstruction,
+    AlephCore.projection_obstruction_without_missing_image⟩,
    ⟨Aleph.fin_pigeonhole,
     Aleph.productLoss.2.2.2.2.2,
     Aleph.erasure_cycle_unfounded⟩,
@@ -3595,10 +3595,10 @@ theorem grand_synthesis_audit :
 #print axioms MinusOne.canonical_sound_and_complete
 #print axioms MinusOne.confrontation_representation_unique
 #print axioms MinusOne.confrontation_lawvere_missing_image
-#print axioms One.bitConfrontation_obstruction_iff_kernelO
-#print axioms One.bridge_decidable_rep_iff
-#print axioms One.constant_report_induces_projection_obstruction
-#print axioms One.magmoidal_lawvere_fixed_point
+#print axioms AlephCore.bitConfrontation_obstruction_iff_kernelO
+#print axioms AlephCore.bridge_decidable_rep_iff
+#print axioms AlephCore.constant_report_induces_projection_obstruction
+#print axioms AlephCore.magmoidal_lawvere_fixed_point
 #print axioms Aleph.mergeFeasible
 #print axioms Aleph.refusal_blocks_merge
 #print axioms Aleph.fin_pigeonhole
@@ -5531,11 +5531,11 @@ theorem score_collision :
     jointCorr25 .brokenToeNS =
       (chshCorr false false, chshCorr false true, chshCorr true false, chshCorr true true) ∧
     score .brokenToeNS = chshScore chshCorr ∧ score .pythagoreanQuantum = 70 ∧
-    MinusOneToTOE.One.KernelO score jointCorr25 .brokenToeNS .pythagoreanQuantum ∧
-    ¬ MinusOneToTOE.One.Factors score jointCorr25 := by
-  have h : MinusOneToTOE.One.KernelO score jointCorr25 .brokenToeNS .pythagoreanQuantum :=
+    MinusOneToTOE.AlephCore.KernelO score jointCorr25 .brokenToeNS .pythagoreanQuantum ∧
+    ¬ MinusOneToTOE.AlephCore.Factors score jointCorr25 := by
+  have h : MinusOneToTOE.AlephCore.KernelO score jointCorr25 .brokenToeNS .pythagoreanQuantum :=
     ⟨rfl,by decide⟩
-  exact ⟨rfl,rfl,rfl,h,MinusOneToTOE.One.O_blocks_factors h⟩
+  exact ⟨rfl,rfl,rfl,h,MinusOneToTOE.AlephCore.O_blocks_factors h⟩
 
 #print axioms independent_verdicts
 #print axioms score_collision

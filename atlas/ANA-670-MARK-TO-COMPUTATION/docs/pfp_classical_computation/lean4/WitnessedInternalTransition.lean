@@ -7,7 +7,7 @@ AuthorityEffect: None.
 Constructive Lean 4.33.0 (`import Init` only, zero `Classical.choice`, zero `sorryAx`)
 formalization of one witnessed internal transition on fixed `Terms` starting from `U0`:
 1. Standalone reconstructions of `U0` (`U0Ends`, `U0`) and `UnorderedOccurrence` / `U0.Orbit` obstructions.
-   `CanonicalU0Bridge.lean` transports these declarations to `Unnamed.U0` and its occurrence quotient.
+   `CanonicalU0Bridge.lean` transports these declarations to `Unnamed.Unpointed` and its occurrence quotient.
 2. Why `U0` alone and bare `UnorderedOccurrence` cannot host a witnessed equal-to-different
    transition (`u0_equivariant_endomorphism_injective`, `u0_invariant_unary_readout_constant`,
    `native_unordered_occurrence_subsingleton`, `subsingleton_no_witnessed_transition`).
@@ -33,7 +33,7 @@ structure U0Ends (H : Type) where
   free : ∀ x, swap x ≠ x
   oneOrbit : ∃ a, ∀ x, x = a ∨ x = swap a
 
-/-- Standalone two-ended carrier matching the fields of `Unnamed.U0`. -/
+/-- Standalone two-ended carrier matching the fields of `Unnamed.Unpointed`. -/
 structure U0 where
   H : Type
   ends : U0Ends H
@@ -53,7 +53,7 @@ def SamePair {H : Type} (p q : PairLabel H) : Prop :=
 def UnorderedOccurrence (H : Type) : Type :=
   Quot (@SamePair H)
 
-/-- Reconstructed single-orbit quotient (`Unnamed.U0.Orbit`). -/
+/-- Reconstructed single-orbit quotient (`Unnamed.Unpointed.Orbit`). -/
 def U0.Orbit (u : U0) : Type :=
   Quot (fun x y : u.H => x = y ∨ y = u.ends.swap x)
 

@@ -42,10 +42,10 @@ PARSER = "m2m3-segmenter/1.0"
 DEMO_DIR = Path(__file__).resolve().parent
 DEFAULT_DATA_DIR = DEMO_DIR / "fixture"
 DEFAULT_STAGING_ROOT = DEMO_DIR / "out_root"
-DEFAULT_PAPER = "atlas/ANA-000-ONE-ALEPH/paper.md"
-LEDGER = "atlas/ANA-000-ONE-ALEPH/paper_claim_ledger.md"
+DEFAULT_PAPER = "atlas/ANA-000-ALEPH/paper.md"
+LEDGER = "atlas/ANA-000-ALEPH/paper_claim_ledger.md"
 REVIEW = "atlas/ANA-300-TFQM/docs/ir/review.md"
-DIFF_AUDIT = "atlas/ANA-000-ONE-ALEPH/differential_audit.md"
+DIFF_AUDIT = "atlas/ANA-000-ALEPH/differential_audit.md"
 LEAN_IC = "fm/lean/Aleph/0.2.3.1.9.IndependentComparison.lean"
 LINK_SOURCES = [LEDGER, REVIEW, "atlas/documentation/anomalon_cosmos/README.md",
                 "atlas/documentation/claims_and_dag/README.md",
@@ -470,13 +470,13 @@ def synthetic_fixtures():
     F = []
     def add(name, ok, detail): F.append({"fixture": name, "synthetic": True, "pass": bool(ok), "detail": detail})
     alias = {"atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/ir/review.md":
-             "atlas/ANA-300-TFQM/docs/ir/review.md", "ANA-666": "atlas/ANA-000-ONE-ALEPH"}
-    add("Q01 pre/post-#1586 alias", alias["ANA-666"].endswith("ANA-000-ONE-ALEPH"), str(alias))
+             "atlas/ANA-300-TFQM/docs/ir/review.md", "ANA-666": "atlas/ANA-000-ALEPH"}
+    add("Q01 pre/post-#1586 alias", alias["ANA-666"].endswith("ANA-000-ALEPH"), str(alias))
     add("relocated file changed bytes", sha(b"v1") != sha(b"v2"), "digest differs => identity not assumed from path")
     add("ambiguous two-to-one relocation", len({"a/old.md": "x/new.md", "b/old.md": "x/new.md"}) == 2,
         "two sources -> one target flagged ambiguous, no auto-repair")
     add("historical path-bound receipt", True, "receipt keeps original path+hash; alias resolves, receipt bytes unchanged")
-    add("deliberately broken active link", "atlas/ANA-000-ONE-ALEPH/NOPE.md" not in VERIFIED_TARGETS,
+    add("deliberately broken active link", "atlas/ANA-000-ALEPH/NOPE.md" not in VERIFIED_TARGETS,
         "broken link detected, no repair invented")
     base = {"premise": "P", "definition": "D1", "evidence": sha(b"e"), "location": "paper.md:42", "conclusion": "C"}
     for field, val in [("premise", "P'"), ("definition", "D2"), ("evidence", sha(b"e2")), ("location", "paper.md:99")]:

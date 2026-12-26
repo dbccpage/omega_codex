@@ -585,7 +585,7 @@
   },
   {
    "id": "L57-research-24/unc-unadmitted",
-   "statement": "separable ranges over bare naturals: separable U0 0 99 holds with 99 unadmitted.",
+   "statement": "separable ranges over bare naturals: separable Unpointed 0 99 holds with 99 unadmitted.",
    "kind": "audit",
    "status": "lean_proved",
    "source": "research/uncollapse/lean/ResearchUncollapse.lean:separable_unadmitted",
@@ -1001,6 +1001,6 @@
   "TT-05 'sharp observability' is representation capacity only: the exhibited observer is cut from the actor's own fiber index; nothing proves an observer can acquire it (TT-43o).",
   "unboundedness CL-UNBOUND-12 lemmas reading_L_max_rounds/reading_F_max_rounds are named for readings but bind only by hypotheses; no lemma shows an EngineDriver path is a ClosedRun.",
   "uncollapse U3 needs Regime.wf; the counterexample showing it is needed is worked by hand only, not in Lean.",
-  "Uncollapse U10: Genesis separable compares bare naturals (separable U0 0 99 with 99 unadmitted); claims about admitted distinctions need d,d' < r.data added."
+  "Uncollapse U10: Genesis separable compares bare naturals (separable Unpointed 0 99 with 99 unadmitted); claims about admitted distinctions need d,d' < r.data added."
  ]
 }

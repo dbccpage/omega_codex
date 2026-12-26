@@ -92,7 +92,7 @@ def identity(root: Path) -> dict[str, str]:
         raise ValueError("code version differs from pyproject.toml")
     if value["manuscript_version"] != value["release_version"]:
         raise ValueError("manuscript and release versions differ")
-    manuscript = (root / "projection_obstruction.md").read_text(encoding="utf-8")
+    manuscript = (root / "paper.md").read_text(encoding="utf-8")
     try:
         from omega_engine_atlas.coda_atlas._kits.paper_header_schema import parse_paper_header
     except ImportError:

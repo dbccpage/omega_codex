@@ -38,7 +38,7 @@ COMPARE_FIELDS = ("schema_version", "module", "name", "kind",
 def main():
     lean = os.environ["LEAN_BIN"]
     olean_root = Path(os.environ["SUBST_SCRATCH"]) / "olean"
-    repo = HERE.parents[2]
+    repo = HERE.parents[3]
     fm_lean = repo / "fm" / "lean"
     exporter = fm_lean / "AlephIR" / "ExportIR.lean"
     corpus = HERE / "corpus"

@@ -1,5 +1,5 @@
-import One.«1.0.Core»
-import One.«1.1.Aleph»
+import AlephCore.«1.0.Core»
+import AlephCore.«1.1.Aleph»
 
 /-!
 # Repair boundaries
@@ -13,7 +13,7 @@ See the differential-audit report for the PR #1509 source crosswalk.
 
 set_option autoImplicit false
 
-namespace One.DifferentialAudit
+namespace AlephCore.DifferentialAudit
 
 /-! ## F.1 Substrate: terms `0 .. n-1`, atoms over two relations -/
 
@@ -526,7 +526,7 @@ theorem idMap_not_injective : idMap 0 1 0 = idMap 0 1 1 ∧ (0 : Nat) ≠ 1 :=
   ⟨rfl, by decide⟩
 
 /-- No section recovers the identified term: forgetfulness is loss,
-not a renaming. (Owner shape: `One.Dual.Words.loss`.) -/
+not a renaming. (Owner shape: `AlephCore.Dual.Words.loss`.) -/
 theorem idMap_no_section :
     ¬ ∃ s : Nat → Nat, ∀ t, t < 2 → s (idMap 0 1 t) = t := by
   rintro ⟨s, hs⟩
@@ -946,7 +946,7 @@ criterion) and unreachable without it (by the invariant). Removal:
 `obstructed → ⟨1, []⟩`. Identification: `⟨2, []⟩ → ⟨1, []⟩`.
 Add-term: `⟨1, []⟩ → ⟨2, []⟩`. Add-atom: `⟨1, []⟩ → ⟨1, [r 0 0]⟩`.
 No constructor is redundant, and the collapse is not a theorem about
-any proper sub-system obtained by deleting one. -/
+any proper sub-system obtained by deleting AlephCore. -/
 theorem rewrite_constructors_each_necessary :
     (RewriteReach obstructed ⟨1, []⟩ ∧
       ¬ Aleph.Chains.Path NoRemoveStep obstructed ⟨1, []⟩) ∧
@@ -972,12 +972,12 @@ theorem rewrite_constructors_each_necessary :
     subst this
     decide
 
-/-- What the collapse does not establish about One. The substrate atom
+/-- What the collapse does not establish about AlephCore. The substrate atom
 is removable and the obstruction state reaches an atom-free legal
-state; simultaneously, at the owner, a `One.Kernel.O` obstruction
+state; simultaneously, at the owner, a `AlephCore.Kernel.O` obstruction
 persists under every postprocessing of the report
-(`One.Kernel.postprocess_preserves_O`) and blocks every decoder
-(`One.Kernel.O_blocks_factors`). Rewriting collapse and kernel
+(`AlephCore.Kernel.postprocess_preserves_O`) and blocks every decoder
+(`AlephCore.Kernel.O_blocks_factors`). Rewriting collapse and kernel
 persistence are compatible because they are about different terms:
 admitted removal/identification of asserted atoms vs a fixed
 report/demand pair. Neither substitutes for the other, and no
@@ -985,28 +985,28 @@ authority is minted. -/
 theorem collapse_not_one_refutation :
     RewriteReach obstructed ⟨1, []⟩ ∧
     (∀ {X R Q T : Type} {π : X → R} {ν : X → Q} {a b : X},
-      One.Kernel.O π ν a b → ∀ g : R → T,
-        One.Kernel.O (fun x => g (π x)) ν a b ∧
-        ¬ One.Kernel.Factors π ν) ∧
-    One.AuthorityEffect.none ≠ One.AuthorityEffect.claimed :=
+      AlephCore.Kernel.O π ν a b → ∀ g : R → T,
+        AlephCore.Kernel.O (fun x => g (π x)) ν a b ∧
+        ¬ AlephCore.Kernel.Factors π ν) ∧
+    AlephCore.AuthorityEffect.none ≠ AlephCore.AuthorityEffect.claimed :=
   ⟨obstruction_lost_with_removal.1,
-   fun o g => ⟨One.Kernel.postprocess_preserves_O o g,
-     One.Kernel.O_blocks_factors o⟩,
+   fun o g => ⟨AlephCore.Kernel.postprocess_preserves_O o g,
+     AlephCore.Kernel.O_blocks_factors o⟩,
    by decide⟩
 
-/-- Existing-One restriction check, formal side: `One.Fence.Refused`
+/-- Existing-One restriction check, formal side: `AlephCore.Fence.Refused`
 enumerates refused primitives with exposure accounting
 (`exposed .numeralOne = [.number, .name]`, `minExposure ≤ …`); it
 imposes no restriction on `RewriteStep`. The step restriction that
 restores persistence here is `RefusedStep`, a substrate restriction,
 and it excludes removal of the obstructed atom. -/
 theorem fence_refused_not_step_restriction :
-    One.Fence.exposed One.Fence.Encoding.numeralOne =
-      [One.Fence.Refused.number, One.Fence.Refused.name] ∧
-    One.Fence.minExposure ≤
-      (One.Fence.exposed One.Fence.Encoding.numeralOne).length ∧
+    AlephCore.Fence.exposed AlephCore.Fence.Encoding.numeralOne =
+      [AlephCore.Fence.Refused.number, AlephCore.Fence.Refused.name] ∧
+    AlephCore.Fence.minExposure ≤
+      (AlephCore.Fence.exposed AlephCore.Fence.Encoding.numeralOne).length ∧
     ¬ RefusedStep obstructed (obstructed.remove ⟨Rel.r, 0, 1⟩) := by
-  refine ⟨rfl, One.Fence.exposure_at_least _, fun h => ?_⟩
+  refine ⟨rfl, AlephCore.Fence.exposure_at_least _, fun h => ?_⟩
   have hlen := refusedStep_count_le h
   simp [obstructed, St.remove, del] at hlen
 
@@ -1103,19 +1103,19 @@ def assertedApart (G : St) (u v : Nat) : Prop :=
   (∃ rel, (⟨rel, u, v⟩ : Atom) ∈ G.A) ∧ u ≠ v
 
 theorem assertedApart_irrefl (G : St) :
-    One.Kernel.Irrefl (assertedApart G) :=
+    AlephCore.Kernel.Irrefl (assertedApart G) :=
   fun _ h => h.2 rfl
 
 /-- A surviving apart atom is a witnessed irreflexive difference in
-the owner's sense (`One.Kernel.Witnessed`; fm analogue
+the owner's sense (`AlephCore.Kernel.Witnessed`; fm analogue
 `Aleph.Relation.Witnessed`, same fields). -/
 theorem atom_gives_witnessed {G : St} {a : Atom} (ha : a ∈ G.A)
-    (hne : a.x ≠ a.y) : Nonempty (One.Kernel.Witnessed Nat) :=
+    (hne : a.x ≠ a.y) : Nonempty (AlephCore.Kernel.Witnessed Nat) :=
   ⟨⟨assertedApart G, assertedApart_irrefl G, a.x, a.y,
     ⟨⟨a.rel, ha⟩, hne⟩⟩⟩
 
 theorem legal_atom_gives_witnessed {G : St} {a : Atom} (hG : G.Legal)
-    (ha : a ∈ G.A) : Nonempty (One.Kernel.Witnessed Nat) :=
+    (ha : a ∈ G.A) : Nonempty (AlephCore.Kernel.Witnessed Nat) :=
   atom_gives_witnessed ha (hG a ha)
 
 /-- The converse fails: a witnessed irreflexive difference need not
@@ -1124,7 +1124,7 @@ difference. Atom survival (persistence above) and witnessed
 difference are different statements; neither is a substitute for the
 other. -/
 theorem witnessed_not_atom_survival :
-    Nonempty (One.Kernel.Witnessed Nat) ∧
+    Nonempty (AlephCore.Kernel.Witnessed Nat) ∧
     (⟨1, []⟩ : St).A = [] ∧
     ⟨Rel.r, 0, 1⟩ ∉ (obstructed.remove ⟨Rel.r, 0, 1⟩).A ∧
     (0 : Nat) ≠ 1 := by
@@ -1167,7 +1167,7 @@ theorem genesis_owner_agreement :
 /-- Lift then forget is identity on the nose for a fresh term:
 adding a term (lift) and identifying it back into term 0 (forget)
 returns the state, atoms included. This is the substrate instance of
-the owner word law `F (L x) = x` (`One.Dual.Words.sound`). -/
+the owner word law `F (L x) = x` (`AlephCore.Dual.Words.sound`). -/
 theorem lift_forget_roundtrip {G : St} (hG : G.WF) (hpos : 0 < G.n) :
     (⟨G.n + 1, G.A⟩ : St).identify 0 G.n = G := by
   obtain ⟨gn, gA⟩ := G
@@ -1205,14 +1205,14 @@ theorem forget_lift_not_identity :
 (`L = succ`, `F = pred`) satisfy the owner's normal-form soundness,
 and the owner's `loss` gives the off-image collision. No parallel
 word algebra is defined here. -/
-theorem liftForget_word_sound (w : List One.Dual.Words.Op) (x : Nat) :
-    One.Dual.Words.eval Nat.succ Nat.pred w x =
-      One.Dual.Words.read Nat.succ Nat.pred x (One.Dual.Words.norm w) :=
-  One.Dual.Words.sound Nat.succ Nat.pred (fun _ => rfl) w x
+theorem liftForget_word_sound (w : List AlephCore.Dual.Words.Op) (x : Nat) :
+    AlephCore.Dual.Words.eval Nat.succ Nat.pred w x =
+      AlephCore.Dual.Words.read Nat.succ Nat.pred x (AlephCore.Dual.Words.norm w) :=
+  AlephCore.Dual.Words.sound Nat.succ Nat.pred (fun _ => rfl) w x
 
 theorem liftForget_loss :
     ∃ b, b ≠ 0 ∧ Nat.pred b = Nat.pred 0 :=
-  One.Dual.Words.loss Nat.succ Nat.pred (fun _ => rfl) 0
+  AlephCore.Dual.Words.loss Nat.succ Nat.pred (fun _ => rfl) 0
     (fun x h => Nat.succ_ne_zero x h)
 
 
@@ -1288,9 +1288,9 @@ refused — asserted does not imply witnessed or protected.
 (4) The same apart atom is unprotected unrestricted. -/
 theorem atom_witnessed_protected_separations :
     (⟨Rel.r, 0, 1⟩ ∈ obstructed.A ∧
-      Nonempty (One.Kernel.Witnessed Nat) ∧
+      Nonempty (AlephCore.Kernel.Witnessed Nat) ∧
       Protects RefusedReach [⟨Rel.r, 0, 1⟩]) ∧
-    (Nonempty (One.Kernel.Witnessed Nat) ∧
+    (Nonempty (AlephCore.Kernel.Witnessed Nat) ∧
       (⟨1, []⟩ : St).A = [] ∧ (0 : Nat) ≠ 1) ∧
     (⟨Rel.r, 0, 0⟩ ∈ (⟨1, [⟨Rel.r, 0, 0⟩]⟩ : St).A ∧
       ¬ assertedApart ⟨1, [⟨Rel.r, 0, 0⟩]⟩ 0 0 ∧
@@ -1311,15 +1311,15 @@ theorem atom_witnessed_protected_separations :
 
 /-! ## G.1 Carrier, demand, obstruction, repair axes -/
 
-/-- Obstruction for a FIXED report is the owner's `One.Kernel.O`
+/-- Obstruction for a FIXED report is the owner's `AlephCore.Kernel.O`
 (collision with unequal demand); no parallel definition. -/
 abbrev Obstruction {C R Q : Type} (π : C → R) (ν : C → Q) (a b : C) : Prop :=
-  One.Kernel.O π ν a b
+  AlephCore.Kernel.O π ν a b
 
 theorem obstruction_blocks_same_report {C R Q : Type} {π : C → R} {ν : C → Q}
     {a b : C} (o : Obstruction π ν a b) :
     ¬ ∃ d : R → Q, ∀ x, ν x = d (π x) :=
-  fun ⟨d, hd⟩ => One.Kernel.O_blocks_factors o
+  fun ⟨d, hd⟩ => AlephCore.Kernel.O_blocks_factors o
     ⟨d, fun x => (hd x).symm⟩
 
 /-- Admitted constructor algebra: decoder predicate + report continuation.
@@ -1457,12 +1457,12 @@ theorem budget_and_list_not_exhaustion :
   exact repair_not_exhausted fullBoolWitness
 
 /-- Typed refusal: carries the original obstruction, a token, and
-    `One.AuthorityEffect.none`. It certifies the CURRENT report's obstruction,
+    `AlephCore.AuthorityEffect.none`. It certifies the CURRENT report's obstruction,
     not exhaustion of repairs. -/
 structure TypedRefusal {C R Q : Type} (π : C → R) (ν : C → Q) (a b : C) where
   witness : Obstruction π ν a b
   token : Nat
-  effect : One.AuthorityEffect
+  effect : AlephCore.AuthorityEffect
 
 theorem refusal_not_exhaustion :
     Nonempty (TypedRefusal (fun _ : Bool => false) (fun b : Bool => b)
@@ -1494,7 +1494,7 @@ theorem grow_none_is_refusal_not_exhaustion :
     ∃ r : TypedRefusal (fun _ : Bool => false) (fun b : Bool => b) false true,
       grow (⟨none, 7⟩ : Cell fullBoolAlgebra (fun b : Bool => b))
           obstructionBool = Sum.inr r ∧
-      r.effect = One.AuthorityEffect.none ∧
+      r.effect = AlephCore.AuthorityEffect.none ∧
       ¬ RepairExhausted fullBoolAlgebra (fun b : Bool => b) :=
   ⟨⟨obstructionBool, 7, .none⟩, rfl, rfl,
    repair_not_exhausted fullBoolWitness⟩
@@ -1547,7 +1547,7 @@ theorem failure_to_find_not_exhaustion :
 /-- The owner's certified-exhaustion form: `EvolutionStep.stuck` is
 constructible exactly from a proof over all admissible lifts that none
 resolves the need (`Aleph.Capacity.Resolves` is the owner's
-`One.Kernel.FiberConstant` of the stage representation). No search
+`AlephCore.Kernel.FiberConstant` of the stage representation). No search
 outcome, budget state or refusal constructs it. -/
 theorem stuck_is_certified_exhaustion {X Y : Type}
     {S : Aleph.Capacity.Stage.{0, 0} X} {need : X → Y}
@@ -1580,8 +1580,8 @@ against the need, by the owner's `no_O_iff_fiberConstant` through
 theorem resolves_no_obstruction {X Y : Type} {need : X → Y}
     {S' : Aleph.Capacity.Stage.{0, 0} X}
     (hres : Aleph.Capacity.Resolves need S') :
-    ∀ a b, ¬ One.Kernel.O S'.rep need a b :=
-  (One.Kernel.no_O_iff_fiberConstant S'.rep need).mpr hres
+    ∀ a b, ¬ AlephCore.Kernel.O S'.rep need a b :=
+  (AlephCore.Kernel.no_O_iff_fiberConstant S'.rep need).mpr hres
 
 /-! ## G.3 Lawful lift + retraction; retraction ≠ commutation
 
@@ -1753,13 +1753,13 @@ theorem gate_word_replay {Req Word Wire : Type}
 
 /-- Without the soundness field, acceptance proves nothing: an always-true
     checker accepts a false claim. A self-reported receipt is the same
-    shape: `claimed = true` with `One.AuthorityEffect.none` is not a proof. -/
+    shape: `claimed = true` with `AlephCore.AuthorityEffect.none` is not a proof. -/
 structure RawGate (Req Word : Type) where
   check : Req → Word → Bool
 
 structure SelfReceipt where
   claimed : Bool
-  effect : One.AuthorityEffect
+  effect : AlephCore.AuthorityEffect
   deriving DecidableEq, Repr
 
 theorem receipt_never_authority :
@@ -1772,21 +1772,21 @@ theorem receipt_never_authority :
   exact h ⟨true, .none⟩ rfl
 
 /-- Kernel retention, used at the owner rather than restated:
-`One.Kernel.Retains`/`Refines` are abbrevs of `One.Kernel.FiberConstant`
-in `One.Core` (agreement there is definitional and is not reproved
+`AlephCore.Kernel.Retains`/`Refines` are abbrevs of `AlephCore.Kernel.FiberConstant`
+in `AlephCore.Core` (agreement there is definitional and is not reproved
 here as a wrapper). The content used is the owner's
 `no_O_iff_fiberConstant`: a retaining report has no obstruction pair,
 and conversely. This transfers nothing about labels, costs or refusal
 (next theorem). -/
 theorem kernel_retains_no_obstruction {X R Q : Type} (p : X → R)
     (q : X → Q) :
-    One.Kernel.Retains p q ↔ ∀ a b, ¬ One.Kernel.O p q a b :=
-  (One.Kernel.no_O_iff_fiberConstant p q).symm
+    AlephCore.Kernel.Retains p q ↔ ∀ a b, ¬ AlephCore.Kernel.O p q a b :=
+  (AlephCore.Kernel.no_O_iff_fiberConstant p q).symm
 
 /-- Same kernel, different label and different refusal behaviour:
     agreement of kernels does not identify the tables. -/
 theorem kernel_agreement_loses_label_and_refusal :
-    One.Kernel.Retains (fun _ : Bool => (0 : Nat)) (fun _ : Bool => (0 : Nat)) ∧
+    AlephCore.Kernel.Retains (fun _ : Bool => (0 : Nat)) (fun _ : Bool => (0 : Nat)) ∧
     (fun _ : Bool => (0 : Nat)) false ≠ (fun _ : Bool => (1 : Nat)) false ∧
     (fun _ : Bool => (none : Option Bool)) false ≠
       (fun b : Bool => some b) false := by
@@ -1903,8 +1903,8 @@ theorem no_natural_representative (r : Bool → Bool)
 #guard !(viewNew (swap12 0) == viewNew (swap12 1))
 #guard viewOld (swap12 0) == viewOld (swap12 1)
 -- Receipt shape carries no authority.
-#guard (⟨true, One.AuthorityEffect.none⟩ : SelfReceipt).effect ==
-  One.AuthorityEffect.none
+#guard (⟨true, AlephCore.AuthorityEffect.none⟩ : SelfReceipt).effect ==
+  AlephCore.AuthorityEffect.none
 
 /-! ## Axiom audit -/
 
@@ -1984,4 +1984,4 @@ theorem no_natural_representative (r : Bool → Bool)
 #print axioms boolLift_owner_terms
 
 
-end One.DifferentialAudit
+end AlephCore.DifferentialAudit

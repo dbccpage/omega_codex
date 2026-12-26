@@ -765,7 +765,7 @@ fn read_json_input(path: &str) -> Result<serde_json::Value, ExitCode> {
 }
 
 /// `aleph-ir inventory` — computational core ported from
-/// `omega_engine_one_aleph_ir/aleph_ir/inventory.py` + converge.py
+/// `omega_engine/alephir/aleph_ir/inventory.py` + converge.py
 /// `inventory_tree`. SQLite three-pass scan and the Lean header
 /// grammar are fenced to slice 2. AuthorityEffect: None; digests are
 /// invalidation indexes, not certificates.

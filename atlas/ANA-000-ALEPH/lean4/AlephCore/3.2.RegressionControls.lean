@@ -1,6 +1,6 @@
-import One.«1.5.FaithfulNormalization»
-import One.«3.0.RepairBoundaries»
-import One.«3.1.NormalFormCountermodels»
+import AlephCore.«1.5.FaithfulNormalization»
+import AlephCore.«3.0.RepairBoundaries»
+import AlephCore.«3.1.NormalFormCountermodels»
 
 set_option autoImplicit false
 
@@ -13,8 +13,8 @@ consolidated from PR #1509.
 
 namespace ClosureControls
 
-open One.FaithfulNormalization
-open One.DifferentialAudit
+open AlephCore.FaithfulNormalization
+open AlephCore.DifferentialAudit
 
 /-! ## 1. Empty demand family: constant-demand kernel, not total
 
@@ -333,18 +333,18 @@ is a projection of the supplied soundness field (definitional). -/
 
 theorem receipt_can_claim_authority :
     ∃ r : SelfReceipt, r.claimed = true ∧
-      r.effect = One.AuthorityEffect.claimed :=
+      r.effect = AlephCore.AuthorityEffect.claimed :=
   ⟨⟨true, .claimed⟩, rfl, rfl⟩
 
 theorem typed_refusal_can_claim_authority :
     ∃ r : TypedRefusal (fun _ : Bool => false) (fun b : Bool => b)
         false true,
-      r.effect = One.AuthorityEffect.claimed :=
+      r.effect = AlephCore.AuthorityEffect.claimed :=
   ⟨⟨obstructionBool, 0, .claimed⟩, rfl⟩
 
 theorem receipt_controls :
     (∃ r : SelfReceipt, r.claimed = true ∧
-      r.effect = One.AuthorityEffect.none ∧ ¬ False) ∧
+      r.effect = AlephCore.AuthorityEffect.none ∧ ¬ False) ∧
     ¬ ∀ r : SelfReceipt, r.claimed = true → False :=
   ⟨receipt_never_authority.2.1, receipt_never_authority.2.2⟩
 

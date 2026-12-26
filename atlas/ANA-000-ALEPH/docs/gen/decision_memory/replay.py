@@ -1,4 +1,4 @@
-"""Disposable U0 integration study. Requires the Anomalon Woland Python package and native host."""
+"""Disposable Unpointed integration study. Requires the Anomalon Woland Python package and native host."""
 
 import argparse
 import hashlib
@@ -351,6 +351,6 @@ if __name__ == "__main__":
         print(json.dumps(run(args.work, args.pack.resolve()), indent=2))
     else:
         # Some Woland ports retain SQLite handles until process exit on Windows.
-        with TemporaryDirectory(prefix="u0-woland-") as tmp:
+        with TemporaryDirectory(prefix="Unpointed-woland-") as tmp:
             subprocess.run([sys.executable, "-B", __file__, str(args.pack.resolve()), "--work", tmp],
                            check=True)

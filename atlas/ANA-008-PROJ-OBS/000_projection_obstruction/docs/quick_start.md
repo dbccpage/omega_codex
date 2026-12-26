@@ -9,7 +9,7 @@
 | When can bond signs change the purity series? | The proof in §6.6.1 and the [square and hexagon](physical_review_a/manuscript.md) |
 | How can every pair check pass while a larger measurement fails a product model? | Local Green / Global Red in §7.8 |
 
-Open the [manuscript](../projection_obstruction.md) or its [PDF](../projection_obstruction.pdf).
+Open the [manuscript](../paper.md) or its [PDF](../projection_obstruction.pdf).
 Run these commands in the extracted package with Python 3.11 or newer.
 For the complete standalone profile, first prepare the pinned Lean and
 Mathlib dependencies and set `PROJECTION_MATHLIB`. [Lean setup](projection_formalization.md)

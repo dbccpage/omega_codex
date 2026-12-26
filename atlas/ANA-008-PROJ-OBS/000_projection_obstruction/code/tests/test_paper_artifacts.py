@@ -34,7 +34,7 @@ import pytest
 PACKAGE_ROOT = Path(__file__).resolve().parents[2]
 BUILDER = PACKAGE_ROOT / "scripts" / "build_paper_artifacts.py"
 PREAMBLE = PACKAGE_ROOT / "scripts" / "obstruction-preamble.tex"
-PAPER_MD = PACKAGE_ROOT / "projection_obstruction.md"
+PAPER_MD = PACKAGE_ROOT / "paper.md"
 PAPER_TEX = PACKAGE_ROOT / "projection_obstruction.tex"
 PAPER_PDF = PACKAGE_ROOT / "projection_obstruction.pdf"
 

@@ -178,7 +178,7 @@ theorem same_operation_can_fail_uniformity :
     twist c law (false, false) (false, true) rfl
   exact Bool.noConfusion impossible
 
-/-- The Gram determinant of the basis ((1,0),(N,1)) is one. -/
+/-- The Gram determinant of the basis ((1,0),(N,1)) is AlephCore. -/
 theorem shear_gram_determinant (N : Int) : 1 * (N * N + 1) - N * N = 1 := by
   omega
 

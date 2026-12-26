@@ -2,7 +2,7 @@ Claim Ledger — GS-001: M-Compatible Gauge Classification
 ========================================================
 
 **Paper Key:** `000_coda/foc/m_compatible_gauge_classification`  
-**Paper Identity:** `GS-001`(`001_m_compatible_gauge_classification.md`, canonical version:`v1.0`)  
+**Paper Identity:** `GS-001`(`001_paper.md`, canonical version:`v1.0`)  
 **Legacy Paper Identity:**`Paper 001`/`Paper 005`**Authority:** None.
 
 This ledger catalogs every claim in`GS-001`with its type, governing hypotheses, proof location, mechanization status, and open obligations.

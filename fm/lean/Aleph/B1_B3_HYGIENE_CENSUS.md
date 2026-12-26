@@ -28,11 +28,11 @@ Post-#1623 reality, verified live at `3d93b2fa`:
   to the new main unchanged (blob-verified: main `Aleph.lean`
   `467de6db…` differs from this branch's only by that line).
 - cp3 source deletion is **already done by #1623**: 
-  `omega_engine_one_aleph_ir/distinctions/cp3/MarkedPartition.lean`
+  `omega_engine/alephir/distinctions/cp3/MarkedPartition.lean`
   was renamed to `fm/lean/AlephIR/MarkedPartition.lean` (likewise
-  `omega_engine_one_aleph_ir/lean/FiniteLiftObstruction.lean` →
+  `omega_engine/alephir/lean/FiniteLiftObstruction.lean` →
   `fm/lean/AlephIR/FiniteLiftObstruction.lean`, and the old
-  `omega_engine_one_aleph_ir/lean/` lakefile/manifest/toolchain were
+  `omega_engine/alephir/lean/` lakefile/manifest/toolchain were
   removed). Both AlephIR copies carry CRLF line endings; normalized
   diffs show content identical to their pre-#1623 sources modulo
   line endings (MarkedPartition blob `a7adaca7…` vs cp3
@@ -73,7 +73,7 @@ No local checkout build was run.
 
 ## B1a. MarkedPartition absorption — EXECUTED (duplicate-owner fence)
 
-Source at census pin: `omega_engine_one_aleph_ir/distinctions/cp3/MarkedPartition.lean`
+Source at census pin: `omega_engine/alephir/distinctions/cp3/MarkedPartition.lean`
 — 552 lines, 6 defs, 20 theorems, zero imports, zero sorry. At
 `3d93b2fa` the same content (CRLF only) is
 `fm/lean/AlephIR/MarkedPartition.lean`, a root of the `AlephIR`
@@ -136,7 +136,7 @@ Copies: `fm/lean/Aleph/Discovery/FiniteLiftObstruction.lean`
 declarations untouched) and, at `3d93b2fa`,
 `fm/lean/AlephIR/FiniteLiftObstruction.lean` (51 lines, CRLF;
 content identical modulo line endings to the pre-#1623
-`omega_engine_one_aleph_ir/lean/` copy, normalized-diff verified). Declaration-by-declaration: **identical** bodies — same
+`omega_engine/alephir/lean/` copy, normalized-diff verified). Declaration-by-declaration: **identical** bodies — same
 4 defs (`localLift`, `edgeOf`, `residual`, `reproduces`) and same
 5 theorems with same statements/proofs/`#print axioms`. Differences
 are header text and namespace: the fm/lean copy is
@@ -201,7 +201,7 @@ Mathlib-independent in everything this slice adds (zero imports).
   + `Lean`; 75 `#print axioms` over Foundation/Exhaustion/Comparison/
   IR/Counterexamples/TwoShipMemory plus a `run_cmd` environment sweep
   allowing {propext, Classical.choice, Quot.sound}. Importer:
-  `Aleph/OnePhysics.lean`. Not in aggregate/lakefile roots.
+  `Aleph/AlephPhysics.lean`. Not in aggregate/lakefile roots.
 - `fm/lean/Aleph/Woland/Operads/AxiomAudit.lean` (180 lines): imports
   the five Operads modules; 148 `#print axioms`, namespace
   `Aleph.Woland.Operads.AxiomAudit`, claims zero Classical.choice.

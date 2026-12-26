@@ -16679,7 +16679,7 @@
       "stage": "GENESIS",
       "status": "PROVED_LEAN",
       "source_status": "genesis_source.txt section 7.3 [theorem, reading L]; Minimality.lean mu1_minimum_not_unique",
-      "statement": "Under mu1 in reading L the minimum corrective augmentation is not unique. The unary mark deltaU0 and the binary link deltaBL are both valid two-item responses to Challenge 3 on R2L, no response of at most one item is valid, and their results U0 and BL are non-isomorphic because form arity is an isomorphism invariant (mu1_minimum_not_unique, U0_not_iso_BL). The theorem is stated over R2L only.",
+      "statement": "Under mu1 in reading L the minimum corrective augmentation is not unique. The unary mark deltaU0 and the binary link deltaBL are both valid two-item responses to Challenge 3 on R2L, no response of at most one item is valid, and their results Unpointed and BL are non-isomorphic because form arity is an isomorphism invariant (mu1_minimum_not_unique, U0_not_iso_BL). The theorem is stated over R2L only.",
       "source": [
         "dag/derivations/02_genesis/tfq_0440_mu1_minimum_not_unique_l.md",
         "atlas/finite_obstruction_calculus/genesis/docs/sources/genesis_source.txt:295-299",
@@ -65495,7 +65495,7 @@
       ],
       "source_slice": "pregenesis_to_wdp",
       "stage": "GENESIS",
-      "summary": "Under mu1 in reading L the minimum corrective augmentation is not unique. The unary mark deltaU0 and the binary link deltaBL are both valid two-item responses to Challenge 3 on R2L, no response of at most one item is valid, and their results U0 and BL are non-isomorphic because form arity is an isomorphism invariant (mu1_minimum_not_unique, U0_not_iso_BL). The theorem is stated over R2L only.",
+      "summary": "Under mu1 in reading L the minimum corrective augmentation is not unique. The unary mark deltaU0 and the binary link deltaBL are both valid two-item responses to Challenge 3 on R2L, no response of at most one item is valid, and their results Unpointed and BL are non-isomorphic because form arity is an isomorphism invariant (mu1_minimum_not_unique, U0_not_iso_BL). The theorem is stated over R2L only.",
       "uuid": "fde46a48-8064-5120-a019-dbdd920dd52b"
     },
     {

@@ -186,8 +186,8 @@ def test_two_glued_tetrahedra_regge_complex():
 
     # B_2: edges x faces
     b2 = [[0] * n2 for _ in range(n1)]
-    for k, (u0, u1, u2) in enumerate(faces):
-        boundary_terms = [(1, (u1, u2)), (-1, (u0, u2)), (1, (u0, u1))]
+    for k, (Unpointed, Genesis, u2) in enumerate(faces):
+        boundary_terms = [(1, (Genesis, u2)), (-1, (Unpointed, u2)), (1, (Unpointed, Genesis))]
         for sign, (src, dst) in boundary_terms:
             idx, s = get_edge_sign(src, dst)
             b2[idx][k] += sign * s
@@ -259,11 +259,11 @@ def test_four_simplex_boundary_s3_nilpotency():
     faces = list(itertools.combinations(vertices, 3))
     f_idx = {f: i for i, f in enumerate(faces)}
 
-    def get_face_sign(u0, u1, u2):
+    def get_face_sign(Unpointed, Genesis, u2):
         # Even permutation of sorted triple -> +1, odd -> -1
-        sorted_triple = tuple(sorted([u0, u1, u2]))
+        sorted_triple = tuple(sorted([Unpointed, Genesis, u2]))
         # Inversion count
-        lst = [u0, u1, u2]
+        lst = [Unpointed, Genesis, u2]
         inv = 0
         for i in range(3):
             for j in range(i + 1, 3):
@@ -286,17 +286,17 @@ def test_four_simplex_boundary_s3_nilpotency():
 
     # B_2: edges x faces
     b2 = [[0] * n2 for _ in range(n1)]
-    for k, (u0, u1, u2) in enumerate(faces):
-        boundary_terms = [(1, (u1, u2)), (-1, (u0, u2)), (1, (u0, u1))]
+    for k, (Unpointed, Genesis, u2) in enumerate(faces):
+        boundary_terms = [(1, (Genesis, u2)), (-1, (Unpointed, u2)), (1, (Unpointed, Genesis))]
         for sign, (src, dst) in boundary_terms:
             idx, s = get_edge_sign(src, dst)
             b2[idx][k] += sign * s
 
     # B_3: faces x tetrahedra
-    # partial_3(u0, u1, u2, u3) = +(u1, u2, u3) - (u0, u2, u3) + (u0, u1, u3) - (u0, u1, u2)
+    # partial_3(Unpointed, Genesis, u2, u3) = +(Genesis, u2, u3) - (Unpointed, u2, u3) + (Unpointed, Genesis, u3) - (Unpointed, Genesis, u2)
     b3 = [[0] * n3 for _ in range(n2)]
-    for l, (u0, u1, u2, u3) in enumerate(tetrahedra):
-        t_terms = [(1, (u1, u2, u3)), (-1, (u0, u2, u3)), (1, (u0, u1, u3)), (-1, (u0, u1, u2))]
+    for l, (Unpointed, Genesis, u2, u3) in enumerate(tetrahedra):
+        t_terms = [(1, (Genesis, u2, u3)), (-1, (Unpointed, u2, u3)), (1, (Unpointed, Genesis, u3)), (-1, (Unpointed, Genesis, u2))]
         for sign, face in t_terms:
             idx, s = get_face_sign(*face)
             b3[idx][l] += sign * s

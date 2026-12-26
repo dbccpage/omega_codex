@@ -30,7 +30,7 @@
     {
       "content_sha256": "563dd3dee92ccd43570c867abbfbf0f1776ebcc07b87c5eb068f7d59ee808efd",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/U0/FactorDomainsCompat.lean",
+      "path": "fm/lean/AnomalonCosmos/Unpointed/FactorDomainsCompat.lean",
       "role": "secondary_lean_source"
     },
     {

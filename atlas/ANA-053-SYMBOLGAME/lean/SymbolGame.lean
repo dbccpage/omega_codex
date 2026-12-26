@@ -389,7 +389,7 @@ theorem supplied_value_determines_x (xy : { xy : Completion // suppliedY.supplie
 end LinearFixture
 
 /-! ## Receipt scope
-Sources: ANA-051-PFP-SYMGAME/yaml/stages/stage_9_receipt.yaml:1–15 and
+Sources: ANA-053-SYMBOLGAME/yaml/stages/stage_9_receipt.yaml:1–15 and
 terminal_routing.json:1–15. These are the mathematical and resource outcomes
 used here, with the production stage routing represented separately.
 -/

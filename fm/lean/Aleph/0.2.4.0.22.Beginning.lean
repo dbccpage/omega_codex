@@ -1,9 +1,9 @@
 /-!
-# Aleph.«0.2.4.0.22.U0Beginning»
+# Aleph.«0.2.4.0.22.Beginning»
 
 AuthorityEffect: None.
 
-Restates `fm/lean/AnomalonCosmos/U0/U0Beginning.lean`.
+Restates `fm/lean/AnomalonCosmos/U0/Beginning.lean`.
 Each declaration keeps that source statement and that source name.
 Terms are the hypotheses of each declaration.
 This module does not support an inference the source does not prove.
@@ -17,7 +17,7 @@ Three small examples for Jeremy. The types, names, and rules below belong to
 our description. Each theorem can be read by asking what we had to give it.
 -/
 
-namespace U0Beginning
+namespace Beginning
 
 /-- An act of denial gives an example of an act on this occasion. -/
 theorem denialHere {ActHere : Type} (denial : ActHere) : Nonempty ActHere :=
@@ -60,4 +60,4 @@ theorem oneWordTwoDescriptions :
     Description.spreadingFilm ≠ Description.clingingDamp :=
   ⟨rfl, by decide⟩
 
-end U0Beginning
+end Beginning

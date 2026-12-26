@@ -423,5 +423,5 @@ whole enclosure claim.
 1. N. Bourbaki, *General Topology*, Chapters 1–4, Springer, 1995. <https://doi.org/10.1007/978-3-642-61701-0>
 2. W. Rudin, *Principles of Mathematical Analysis*, 3rd ed., McGraw-Hill, 1976. <https://www.worldcat.org/isbn/007054235X>
 3. T. Tao, *Analysis I*, 3rd ed., Springer, 2016. <https://doi.org/10.1007/978-981-10-1789-6>
-4. J. H. Carroll, *The Continuum Shadow: Continuum Re-presentations that Descend to the Finite Calculus (CODA-CS)*, 2026. <https://github.com/dbccpage/the_symbol_game/blob/44aff3782df7aa58a7ffc88e063a5643fd26a428/omega_engine_atlas/coda_atlas/F005_coda/cs/coda_cs.md>
+4. J. H. Carroll, *The Continuum Shadow: Continuum Re-presentations that Descend to the Finite Calculus (CODA-CS)*, 2026. <https://github.com/dbccpage/the_symbol_game/blob/44aff3782df7aa58a7ffc88e063a5643fd26a428/omega_engine_atlas/coda_atlas/F005_coda/cs/paper.md>
 5. J. H. Carroll, *The Continuum Shadow to Continuum Bridge: Finite completion and enclosure (CODA-CS-Q)*, 2026. <https://github.com/dbccpage/the_symbol_game/blob/44aff3782df7aa58a7ffc88e063a5643fd26a428/omega_engine_atlas/coda_atlas/F005_coda/cs_q/coda_cs_q.md>

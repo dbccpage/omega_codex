@@ -23,17 +23,17 @@ Review challenge to Draft 0.1:
 
 - **Re-order note:** Partial `M04` (read-only expression DAG hash-consing + `One.AbsorbedExpr` view) landed alongside `M01` because `ir.Interner` already had a frozen `expr-node-v2` SHA-256 contract, zero Lean/SQLite schema churn, and gave an immediate 17.8x internal speedup on the 58-declaration `Obstruction` export. Full `M04` (replacing `production.py` + `one_codec.py` + `ir.py` codecs with one Rust codec) still depends on `M01` + `M02`.
 - **Missing prerequisite in Draft 0.1:** Toolchain reconciliation (`4.33.0` root/Aleph/One vs `4.34.1` Math vs hardcoded `4.35.0` in `verify.py` / `test_evaluate_adversarial.py` / `test_schemas_e2e.py` / `test_verify_obstruction_refine.py`) and Windows CRLF line-ending protection for `pilot/evidence/*.tsv` block a clean green `M00` baseline on Windows.
-- **Hidden duplicate owner:** `One/DifferentialAudit/FutureKernel.lean` (2,190 lines) remains in the tree despite `One/Future.lean` (2,774 lines) stating it is deleted once landed. `aleph_ir/transport_ir.py` (1,965 lines) is also absent from `ALEPH_IR_004_*`.
+- **Hidden duplicate owner:** `AlephCore/DifferentialAudit/FutureKernel.lean` (2,190 lines) remains in the tree despite `AlephCore/Future.lean` (2,774 lines) stating it is deleted once landed. `aleph_ir/transport_ir.py` (1,965 lines) is also absent from `ALEPH_IR_004_*`.
 
 ## Milestones
 
 ### M00 — Reproducible Baseline (`CHECKED` with recorded blockers)
 
-- **Inputs:** `omega_engine_one_aleph_ir/`, `src/alephir/`, `atlas/ANA-000-ONE-ALEPH/lean4/One/`, `fm/lean/Aleph/` (1,102 `.lean` files, 802 `.olean` files under `v4.33.0`), `fm/lean/Math/` (200,833 `.lean` files under `v4.34.1`).
+- **Inputs:** `omega_engine/alephir/`, `src/alephir/`, `atlas/ANA-000-ALEPH/lean4/AlephCore/`, `fm/lean/Aleph/` (1,102 `.lean` files, 802 `.olean` files under `v4.33.0`), `fm/lean/Math/` (200,833 `.lean` files under `v4.34.1`).
 - **Outputs:** Executed test inventory, 58-declaration `Aleph.«0.0.0.0.3.Obstruction»` JSONL baseline, `benchmarks.jsonl` rows, defect list.
-- **Mathematical obligations:** Reuse existing `One/Core.lean`, `One/AlephIR.lean`, `ComponentBoundary.lean`; no new axioms or `sorry`.
-- **Implementation owners:** Existing Python (`omega_engine_one_aleph_ir/aleph_ir/`), Rust (`src/alephir`), Lean (`One/`, `fm/lean/Aleph/`).
-- **Tests:** `src/alephir` unit tests, `tests/run_regression.py`, targeted sequential batches across all `omega_engine_one_aleph_ir/tests/*.py`.
+- **Mathematical obligations:** Reuse existing `AlephCore/Core.lean`, `AlephCore/AlephIR.lean`, `ComponentBoundary.lean`; no new axioms or `sorry`.
+- **Implementation owners:** Existing Python (`omega_engine/alephir/aleph_ir/`), Rust (`src/alephir`), Lean (`AlephCore/`, `fm/lean/Aleph/`).
+- **Tests:** `src/alephir` unit tests, `tests/run_regression.py`, targeted sequential batches across all `omega_engine/alephir/tests/*.py`.
 - **Acceptance criteria:** Every existing test executed and accounted for; reproducible C00 export recorded; zero concealed failures.
 - **Actual results:**
   - `src/alephir`: 3/3 baseline tests PASS (now 10/10 after bounded slice).
@@ -44,10 +44,10 @@ Review challenge to Draft 0.1:
 
 ### M01 — Domain and API Contracts (`CHECKED` partial slice; full schema `NOT_RUN`)
 
-- **Inputs:** M00 inventory and `One/Core.lean`, `One/AlephIR.lean`, `aleph_ir/schemas.py`, `aleph_ir/transport_ir.py`, `src/alephir/src/outcome.rs`.
+- **Inputs:** M00 inventory and `AlephCore/Core.lean`, `AlephCore/AlephIR.lean`, `aleph_ir/schemas.py`, `aleph_ir/transport_ir.py`, `src/alephir/src/outcome.rs`.
 - **Outputs:** Frozen `MathematicalOutcome<T>` + `EngineError` envelope (`aleph_ir.engine_result/v1`), exit-code table (`0/10/11/12/13/2`), unified `Declaration` / `Expression` / `Obstruction` / `Demand` / `Residual` / `Certificate` / `CorpusSnapshot` contract mapped to existing Lean & Python types.
 - **Mathematical obligations:** Keep syntactic identity, structural equality, definitional equality, propositional equivalence, demand-relative equivalence, future equivalence, and reconstructibility disjoint; keep `EngineError` disjoint from `Obstructed`/`Refused`/`Unresolved`/`BudgetExhausted`.
-- **Implementation owners:** `src/alephir/src/outcome.rs`, `omega_engine_one_aleph_ir/aleph_ir/engine_client.py`, `aleph_ir/schemas.py` (reference).
+- **Implementation owners:** `src/alephir/src/outcome.rs`, `omega_engine/alephir/aleph_ir/engine_client.py`, `aleph_ir/schemas.py` (reference).
 - **Tests:** `outcome::tests::outcome_exit_codes_are_distinct`, `tests.test_rust_engine_parity`.
 - **Acceptance criteria:** Versioned JSON schema agreed by Jeremy and ChatGPT; Python controller decodes all 5 outcome variants + `EngineError` with zero fallback.
 - **Actual results:** `outcome.rs` + `engine_client.py` implemented and `CHECKED` (10/10 Rust tests, 4/4 parity tests). Remaining `Declaration`/`Demand`/`Certificate`/`CorpusSnapshot` structs await approval.
@@ -99,10 +99,10 @@ Review challenge to Draft 0.1:
 
 ### M06 — Obstruction-Driven Refinement (`NOT_RUN`)
 
-- **Inputs:** M05, `aleph_ir/obstruction.py`, `aleph_ir/refine.py`, `distinctions/cp2/{quotient,checker}.py`, `One/Core.lean`.
+- **Inputs:** M05, `aleph_ir/obstruction.py`, `aleph_ir/refine.py`, `distinctions/cp2/{quotient,checker}.py`, `AlephCore/Core.lean`.
 - **Outputs:** Rust obstruction search + partition refinement + independent witness checker with explicit refusal/cost/label separation.
 - **Mathematical obligations:** Coarsest stable refinement on finite carriers (`≤ |X| - b₀` strict passes); shortest separating word per split; empty/singleton/partial-transition policies explicit.
-- **Implementation owners:** `src/alephir` + Lean owners (`One/Core.lean`, `One/Future.lean`).
+- **Implementation owners:** `src/alephir` + Lean owners (`AlephCore/Core.lean`, `AlephCore/Future.lean`).
 - **Tests:** T06, T07, T08, T09.
 - **Acceptance criteria:** Parity with `obstruction.py`, `refine.py`, and `cp2/checker.py` (654 systems / 7,425 assertions or equivalent corpus).
 - **Actual results:** `NOT_RUN`.
@@ -110,14 +110,14 @@ Review challenge to Draft 0.1:
 
 ### M07 — Future-Faithful Compression (`NOT_RUN`)
 
-- **Inputs:** M06, `One/Future.lean`, `One/AlephIR.lean` (`IR3Automaton`), `One/DifferentialAudit/RegressionControls.lean`.
+- **Inputs:** M06, `AlephCore/Future.lean`, `AlephCore/AlephIR.lean` (`IR3Automaton`), `AlephCore/DifferentialAudit/RegressionControls.lean`.
 - **Outputs:** Rust `FutureTable` engine with exact rational (`num-rational`) costs, refusal-only and cost-only distinctions, and separating continuations.
 - **Mathematical obligations:** Exact `Rat`/`Int` arithmetic; no merge across label/refusal/enabled-cost/continuation differences; disabled costs remain inert; `countdown` sharpness preserved.
-- **Implementation owners:** `src/alephir` + `One/Future.lean`.
+- **Implementation owners:** `src/alephir` + `AlephCore/Future.lean`.
 - **Tests:** T05, T06, T09, T10, T11.
-- **Acceptance criteria:** Zero incorrect merges on admitted finite test domain; differential parity with `One/Future.lean` `#guard`/kernel controls.
+- **Acceptance criteria:** Zero incorrect merges on admitted finite test domain; differential parity with `AlephCore/Future.lean` `#guard`/kernel controls.
 - **Actual results:** `NOT_RUN`.
-- **Outstanding blockers:** M06; Lean reconciliation of `One/Future.lean` vs `One/DifferentialAudit/FutureKernel.lean`.
+- **Outstanding blockers:** M06; Lean reconciliation of `AlephCore/Future.lean` vs `AlephCore/DifferentialAudit/FutureKernel.lean`.
 
 ### M08 — Verified Mathematical Generalization (`NOT_RUN`)
 
@@ -162,7 +162,7 @@ Review challenge to Draft 0.1:
   - `verify.py` now emits `[toolchain-matched]` on `4.33.0` instead of unconditional `[toolchain-upgraded]`.
   - R09 fixed: 3 compiler identity tests (`test_evaluate_adversarial.py`, `test_verify_obstruction_refine.py`, `test_schemas_e2e.py`) now compare reported identity to actual `lean --version` output.
   - R10 diagnosed (not modified): `code/rust/checks/normal_forms` `7/8`; `naming_rule.json` hash mismatch stems from commit `1e7e55c620` editing `summary` (`normal_forms/` → `omega_engine_normal_forms/`) without updating `MANIFEST.json` (plus Windows CRLF checkout). Parent commit `1e7e55c620^` LF bytes hash exactly to `9aaef8ed...`.
-  - Remaining M00 blockers: 5 missing external pilot baseline artifacts (`$ALEPH_BASELINE_RUN`), full Python suite not re-run sequentially, `normal_forms` stale manifest hash, fresh `One/` `lake build` + axiom audit (`One.olean` present; 0 `sorry`/`admit`/`axiom` declarations in source grep).
+  - Remaining M00 blockers: 5 missing external pilot baseline artifacts (`$ALEPH_BASELINE_RUN`), full Python suite not re-run sequentially, `normal_forms` stale manifest hash, fresh `AlephCore/` `lake build` + axiom audit (`One.olean` present; 0 `sorry`/`admit`/`axiom` declarations in source grep).
 - **M01 (Domain/Outcome Contracts & Witness Replay) — `AMBER` (hardened & replayed):**
   - `ObstructionWitness` binds `input_digest`, `representation_version`, `observation_contract`, `demand`, `obstruction_class`, `left_node_key`, `right_node_key`.
   - Added independent `aleph-ir verify-witness --input <corpus.jsonl> --witness <witness.json>` checking digest, contracts, distinct node structures, equal `One.AbsorbedExpr` reports, and exact round-trip reconstruction (`establishes: "structural-fiber-collision-only"`, `proves_mathematical_inequivalence: false`).
@@ -188,7 +188,7 @@ Review challenge to Draft 0.1:
 - **R13 (Cross-language DB compatibility) — `CHECKED`:** `tests.test_store_compat_and_recovery` `4/4 OK` (0 warnings): Python→Rust read/append, Rust→Python read/append/invalidate (`stale=0` respected), distinct `module_build_id` provenance preserved, incompatible `user_version=2` refused.
 - **R14 (`normal_forms` manifest) — `CHECKED`:** Restored authenticated `naming_rule.json` from `1e7e55c620^` (exact SHA-256 `9aaef8ed...`), added `contracts_json/.gitattributes` (`*.json text eol=lf`), normalized 120 CRLF JSONs to LF without modifying `MANIFEST.json`. `cargo test --offline -p normal_forms` exit `0` (`contracts_catalog` `8/8`).
 - **R15 (Real-process crash recovery) — `CHECKED`:** `proc.kill()` mid-stream at early (`35`) and mid (`180`) transaction boundaries across 400 declarations; restart yields exact logical corpus, `PRAGMA integrity_check=ok`, and empty `foreign_key_check`.
-- **Fresh `One/` Lean build & axiom audit — `CHECKED` (`PROVED` in `One/`):** `lake build One` exit `0` (`16/16` jobs), `380` `#print axioms` lines audited, `0` `sorryAx` / `ofReduceBool` / `ofReduceNat` / `trustCompiler` (`113` use `Classical.choice` + `propext`/`Quot.sound`).
+- **Fresh `AlephCore/` Lean build & axiom audit — `CHECKED` (`PROVED` in `AlephCore/`):** `lake build AlephCore` exit `0` (`16/16` jobs), `380` `#print axioms` lines audited, `0` `sorryAx` / `ofReduceBool` / `ofReduceNat` / `trustCompiler` (`113` use `Classical.choice` + `propext`/`Quot.sound`).
 - **C02 Scaling (100 req / 99 emitted, 7,185 decls, 26.8 MB) — `CHECKED`:**
   - Found & fixed real-world JSON nesting depth `131` (exceeding `serde_json` default `128`) on `PontryaginResidualDualProgramme.IntegralRefinementC3C6.instDecidableEqScopeBoundary.decEq` via linear-time `parse_json_bounded` (`max_depth=2048`, capped by `budget.max_expr_depth`).
   - `183,519` unique DAG nodes / `1,181,840` expr visits (`6.44×` sharing), `PeakWorkingSetSize = 216.83 MB`, `20.95 s` Rust vs `37.28 s` Python (`1.78×`), `10.58 ms` query median, `EXACT_MATCH` counts, `integrity_check=ok`. C03 (~687 modules) deferred to Iteration 005 (`NOT_RUN`).
@@ -207,7 +207,7 @@ Review challenge to Draft 0.1:
 
 Completed in V0:
 
-- Native Lean `4.33.0` executable `omega_engine_one_aleph_ir/lean/.lake/build/bin/aleph-demand-check.exe` (proved soundness/completeness lemmas, zero `sorry`).
+- Native Lean `4.33.0` executable `omega_engine/alephir/lean/.lake/build/bin/aleph-demand-check.exe` (proved soundness/completeness lemmas, zero `sorry`).
 - Canonical Aleph consolidation: `fm/lean/Aleph/Discovery/FiniteLiftObstruction.lean` (`[propext, Quot.sound]`).
 - `detect.py` single-pass `_normalized_subterms_fast` (`3.15×` faster / `4.32×` lower RAM on C00; C01 `5.06 s`; `79/79` tests).
 - Typed LLR `OccurrenceSelection` (`aleph_ir/llr.py`), operational Omega compression (`aleph_ir/omega_compress.py`), and zero-NULL PG/DAG staging bridge (`aleph_ir/pg_dag_bridge.py`).
@@ -223,7 +223,7 @@ Completed in V0:
 | **O3: Binder/head-aware generalization** | First-order `generalize.anti_unify` refused `28/28` cross-module C02 pairs | `aleph_ir/generalize.py` + `detect.py` law hits | Binder-telescope normalization & head-abstraction templates | C03 DB | Prototype `anti_unify_telescope` on `Obstruction` ↔ `DistinctionTransports` pairs | Produces replayable Lean template for ≥1 cross-module pair |
 | **O4: C04/C05 scaling (`Math` 201k files)** | `2,135`-file `Math/Algebra` (`4.34.1`) read-only inventory **DONE** (`4.82 s`, `442.6 files/s`, `0` ambiguous/dup) | `aleph_ir/inventory.py` + `ExportIR.lean --pairs` | Per-package toolchain dispatch & 10k→50k shard runner | O2 (done) | Scale read-only inventory to `10,000`-file `Math` shard | Complete status distribution without cross-toolchain `.olean` mixing |
 | **O5: Live PG/DAG sync adapter** | Staging bridge is read-only JSON only | `aleph_ir/pg_dag_bridge.py` + `05_postgresql_architecture_and_sync.md` | Transactional staging loader gated by human approval | O1 + explicit user auth | Dry-run COPY validator against a scratch PG schema | Zero-NULL ingest + `vector_similarity_is_lead_only=True` verified |
-| **O6: `One/` + `Aleph` proof-body extraction** | C03 omitted proof bodies (`proof_body_policy=omitted`) | `ExportIR.lean --include-proofs` | Budgeted proof-body export & replay harness for promoted edges | O2 | Export proof bodies on C00/C01 subset and verify witness replay | Zero false promotions on `checked_edge` replay |
+| **O6: `AlephCore/` + `Aleph` proof-body extraction** | C03 omitted proof bodies (`proof_body_policy=omitted`) | `ExportIR.lean --include-proofs` | Budgeted proof-body export & replay harness for promoted edges | O2 | Export proof bodies on C00/C01 subset and verify witness replay | Zero false promotions on `checked_edge` replay |
 
 ---
 
@@ -237,7 +237,7 @@ Completed slices (details in [reconstruction_experiment_001.md](../research/reco
   - `C03-clean` (`698` live `.olean`s, `158` orphans excluded): `63,619` decls, `597,437` dep edges, `77.91 MB` Peak RSS, `pi`-peeling head coverage `4.17×` (`9,642 → 40,190`).
   - `I04-Math-10k` (`v4.34.1`, read-only source inventory): `11,582` `.lean` files across `8` roots (`232.4 files/s`, `0` ambiguous/dup, `121` complete closures).
 - **Vertical B (Flat Lean reconstructions & non-destructive B6 ledger — `PROVED` on bounded models):**
-  - `fm/lean/Aleph/0.0.0.0.0.MinusOne.lean` (`9/11` zero-axiom, `2/11` `[propext]`) and `0.0.0.0.0.PreMark.lean` (`4/4` zero-axiom).
+  - `fm/lean/Aleph/0.0.0.0.0.MinusAlephCore.lean` (`9/11` zero-axiom, `2/11` `[propext]`) and `0.0.0.0.0.PreMark.lean` (`4/4` zero-axiom).
   - `fm/lean/Aleph/0.0.0.0.8.GenerativeReconstruction.lean`: `20/20` constructions (`R01`–`R20`) across 14 subjects (`36/45` zero-axiom, `9/45` `[propext]`/`[Quot.sound]`, `0` `sorry`, `0` `Classical.choice`).
   - Non-destructive Section B6 elimination/absorption audit ledger grounded in disk census (`1,108` `.lean` files in `fm/lean/Aleph/`, `141` Aleph + `17` One stale orphan `.olean`s).
 

@@ -549,7 +549,7 @@ def test_release_contract_and_forbidden_stale_tokens() -> None:
     assert toy_witness_file.is_file()
 
     # Check ledger content
-    ledger_path = pkg_dir / "coda_a_claim_ledger.md"
+    ledger_path = pkg_dir / "paper_claim_ledger.md"
     assert ledger_path.is_file()
     ledger_text = ledger_path.read_text(encoding="utf-8")
     assert "CODA-A: Residuals of Projections, Kernels, and Cokernels" in ledger_text

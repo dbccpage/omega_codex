@@ -18,13 +18,13 @@
     {
       "content_sha256": "7fa4031b7d0d59a06aee8378119c25ea76079cd4e3876cc07f959f6d676f4d3f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/U0/ThreePointMapInvalidation.lean",
+      "path": "fm/lean/AnomalonCosmos/Unpointed/ThreePointMapInvalidation.lean",
       "role": "secondary_lean_source"
     },
     {
       "content_sha256": "f1bce87d8fee2eeed1275cadce2f38720b6f0f1bb3469f8e24b2b16c452636a6",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/U0/ClosureContinuation.lean",
+      "path": "fm/lean/AnomalonCosmos/Unpointed/ClosureContinuation.lean",
       "role": "secondary_lean_source"
     },
     {

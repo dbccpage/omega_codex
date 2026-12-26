@@ -1,6 +1,6 @@
 # General relativity
 
-Read the [integrated section](paper.md#two-ships-and-the-limits-of-reconstruction), the [Two Ships crosswalk](docs/two_ships/consolidation_crosswalk.md) and the [finite QM and computing replay](../010_theory_of_finite_quantum_mechanics/ONE_PHYSICS.md).
+Read the [integrated section](paper.md#two-ships-and-the-limits-of-reconstruction), the [Two Ships crosswalk](docs/two_ships/consolidation_crosswalk.md) and the [finite QM and computing replay](../010_theory_of_finite_quantum_mechanics/ALEPH_PHYSICS.md).
 
 [**What a Repair Must Preserve**](paper.md) is the consolidated monograph by Jeremy H. Carroll. The [reading route](paper.md#a-reading-route-from-comparisons-to-geometry) starts with paired observations, follows finite repair and metric hinge transport to an action with fixed boundary, and ends with the [quantum construction question](paper.md#111-what-would-a-quantum-construction-have-to-preserve).
 

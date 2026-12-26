@@ -457,7 +457,7 @@
     {
       "id": "s1_3",
       "title": "What can you read from a pile of cards?",
-      "lesson": "Observer_Pairs.md",
+      "lesson": "observer_pairs.md",
       "lean_declarations": [
         "OmegaCodexEschaton.ObserverPairs.pair_descend_exists_iff",
         "OmegaCodexEschaton.ObserverPairs.descendMod_exists_iff",
@@ -473,7 +473,7 @@
     {
       "id": "s1_4",
       "title": "How many piles does your question need?",
-      "lesson": "Relative_Compression.md",
+      "lesson": "relative_compression.md",
       "lean_declarations": [
         "OmegaCodexEschaton.RelativeCompression.pQ_exact",
         "OmegaCodexEschaton.RelativeCompression.pQ_adequate",
@@ -494,7 +494,7 @@
     {
       "id": "s2_1",
       "title": "When does a mark give you two?",
-      "lesson": "Primitive_Witness.md",
+      "lesson": "primitive_witness.md",
       "lean_declarations": [
         "OmegaCodexEschaton.PrimitiveWitness.irrefl_witness_ne",
         "OmegaCodexEschaton.PrimitiveWitness.selfdiff_consistent",
@@ -512,7 +512,7 @@
     {
       "id": "s2_2",
       "title": "What does one arrow account for?",
-      "lesson": "Pointed_Occurrence.md",
+      "lesson": "pointed_occurrence.md",
       "lean_declarations": [
         "OmegaCodexEschaton.PointedOccurrence.ends_iff",
         "OmegaCodexEschaton.PointedOccurrence.empty_flip",
@@ -530,7 +530,7 @@
     {
       "id": "s2_3",
       "title": "Can the record tell you how many times you tried?",
-      "lesson": "Report_Collision.md",
+      "lesson": "report_collision.md",
       "lean_declarations": [
         "OmegaCodexEschaton.ReportCollision.pair_criterion",
         "OmegaCodexEschaton.ReportCollision.pair_decoder",
@@ -549,7 +549,7 @@
     {
       "id": "s3_1",
       "title": "Which card did you start with?",
-      "lesson": "Stage_Refinement.md",
+      "lesson": "stage_refinement.md",
       "lean_declarations": [
         "OmegaCodexEschaton.StageRefinement.dormant_diagonal_obstruction",
         "OmegaCodexEschaton.StageRefinement.obstruction_after_refinement",
@@ -567,7 +567,7 @@
     {
       "id": "s3_2",
       "title": "Can you still use yesterday’s move?",
-      "lesson": "Closure_Continuation.md",
+      "lesson": "closure_continuation.md",
       "lean_declarations": [
         "DiffInterface.ClosureStep.preservesMaps_iff_exists_stageMaps",
         "DiffInterface.ThreePoint.no_active_after",
@@ -587,7 +587,7 @@
     {
       "id": "s3_3",
       "title": "What comes back after a trip around the square?",
-      "lesson": "Network_Fidelity.md",
+      "lesson": "network_fidelity.md",
       "lean_declarations": [
         "OmegaCodexEschaton.NetworkFidelity.edge_coherent",
         "OmegaCodexEschaton.NetworkFidelity.walk_action",
@@ -605,7 +605,7 @@
     {
       "id": "s4_1",
       "title": "What makes the empty sheet change?",
-      "lesson": "Supply_and_Demand.md",
+      "lesson": "supply_and_demand.md",
       "lean_declarations": [
         "OmegaCodexEschaton.SupplyAndDemand.supply_history",
         "OmegaCodexEschaton.SupplyAndDemand.empty_results",
@@ -625,7 +625,7 @@
     {
       "id": "s4_2",
       "title": "What does it cost to tell two data apart?",
-      "lesson": "Response_Prices.md",
+      "lesson": "response_prices.md",
       "lean_declarations": [
         "OmegaCodexEschaton.ResponsePrices.zero_arity_stores",
         "OmegaCodexEschaton.ResponsePrices.price_floor",
@@ -644,7 +644,7 @@
     {
       "id": "s4_3",
       "title": "When do all local readers miss the same distinction?",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "lean_declarations": [
         "OmegaCodexEschaton.WindowCapacity.window_agreement",
         "OmegaCodexEschaton.WindowCapacity.restrict_local",
@@ -663,7 +663,7 @@
     {
       "id": "s5_1",
       "title": "Can repairing a view add a vertex?",
-      "lesson": "Passage_Attachment.md",
+      "lesson": "passage_attachment.md",
       "lean_declarations": [
         "OmegaCodexEschaton.PassageAttachment.PassageTrace",
         "OmegaCodexEschaton.PassageAttachment.PassageTrace.idle",
@@ -683,7 +683,7 @@
     {
       "id": "s5_2",
       "title": "Why do the corners cancel?",
-      "lesson": "Boundary_Weights.md",
+      "lesson": "boundary_weights.md",
       "lean_declarations": [
         "OmegaCodexEschaton.BoundaryWeights.twice",
         "OmegaCodexEschaton.BoundaryWeights.same_coefficient",
@@ -703,7 +703,7 @@
     {
       "id": "s5_3",
       "title": "What can a table of interpreters describe?",
-      "lesson": "Interpreter_Limits.md",
+      "lesson": "interpreter_limits.md",
       "lean_declarations": [
         "OmegaCodexEschaton.InterpreterLimits.coded_replay",
         "OmegaCodexEschaton.InterpreterLimits.declared_class",
@@ -719,7 +719,7 @@
     {
       "id": "s6_1",
       "title": "How many ways can two entries tell 1 from 2?",
-      "lesson": "Reading_F_Classes.md",
+      "lesson": "reading_f_classes.md",
       "lean_declarations": [
         "OmegaCodexEschaton.ReadingFClasses.ternaryDelta",
         "OmegaCodexEschaton.ReadingFClasses.ternaryResult",
@@ -738,7 +738,7 @@
     {
       "id": "s6_2",
       "title": "What can the last page of a history tell you?",
-      "lesson": "Succession_and_Duration.md",
+      "lesson": "succession_and_duration.md",
       "lean_declarations": [
         "OmegaCodexEschaton.SuccessionDuration.segment_counts",
         "OmegaCodexEschaton.SuccessionDuration.endpoint_totals",
@@ -751,7 +751,7 @@
     {
       "id": "s6_3",
       "title": "Can you read the inside from the boundary?",
-      "lesson": "Transport_and_Obstruction.md",
+      "lesson": "transport_and_obstruction.md",
       "lean_declarations": [
         "OmegaCodexEschaton.TransportObstruction.hasSection",
         "OmegaCodexEschaton.TransportObstruction.outerObserver",
@@ -766,7 +766,7 @@
     {
       "id": "s6_4",
       "title": "What does a zero report let you conclude?",
-      "lesson": "Observer_Visibility.md",
+      "lesson": "observer_visibility.md",
       "lean_declarations": [
         "WitnessedDifference.ObserverVisibility.scaled_mass",
         "WitnessedDifference.ObserverVisibility.scaled_j_zero",
@@ -781,7 +781,7 @@
     {
       "id": "s6_5",
       "title": "Which end did you erase?",
-      "lesson": "Witness_Erasure_and_Budget.md",
+      "lesson": "witness_erasure_and_budget.md",
       "lean_declarations": [
         "OmegaCodex.Computation.WitnessedDifferenceErasure.forget_marks",
         "OmegaCodex.Computation.WitnessedDifferenceErasure.boundary_iff",
@@ -804,7 +804,7 @@
     {
       "id": "s7_1",
       "title": "What would calibrate a clock?",
-      "lesson": "Clock_and_Cone.md",
+      "lesson": "clock_and_cone.md",
       "lean_declarations": [
         "WitnessedDifference.ConeIntervalCalibration.dilate_two_cone_countermodel",
         "WitnessedDifference.ConeIntervalCalibration.quad11_calibrated_eq_squaredInterval",
@@ -822,7 +822,7 @@
     {
       "id": "s7_2",
       "title": "Can one mark serve nine questions?",
-      "lesson": "Finite_Quantum_Fixtures.md",
+      "lesson": "finite_quantum_fixtures.md",
       "lean_declarations": [
         "WitnessedDifference.CabelloParity.all_rays_degree_two",
         "WitnessedDifference.CabelloParity.cabello_valuation_obstruction",
@@ -839,7 +839,7 @@
     {
       "id": "s7_3",
       "title": "Does agreement at every finite stage give you a world?",
-      "lesson": "Crossover_Questions.md",
+      "lesson": "crossover_questions.md",
       "lean_declarations": [
         "FiniteToContinuum.DyadicDualThreads.third_spec",
         "FiniteToContinuum.DyadicDualThreads.third_not_integer",
@@ -854,7 +854,7 @@
     {
       "id": "s7_4",
       "title": "What could two parties recover from the same report?",
-      "lesson": "Campaign_Audit.md",
+      "lesson": "campaign_audit.md",
       "lean_declarations": [
         "WitnessedDifference.JointLorentzianCausalSpinor.traverseSpin_order4",
         "WitnessedDifference.JointLorentzianCausalSpinor.spin_traversal_readouts",

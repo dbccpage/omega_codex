@@ -1,6 +1,6 @@
 # Claim Ledger: Finite Profile Factorization and Sampling Limits (CODA-CS-Q)
 
-**Paper:** `coda_cs_q_bridge.md` / `coda_cs_q_bridge.tex`
+**Paper:** `paper.md` / `coda_cs_q_bridge.tex`
 **Programme Root:** `omega_engine_atlas/coda_atlas/F005_coda/cs_q`
 **Version:** `3.0.1`
 **Date:** `2026-09-28`

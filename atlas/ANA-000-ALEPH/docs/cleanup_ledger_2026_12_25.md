@@ -9,8 +9,8 @@ AuthorityEffect: None. PR-only pass; merge is Jeremy's.
 - **Base moved during the pass:** main advanced to
   `60b87d577abdc9937ac31da1b70d9c9ff7d839a3` (#1634 BAOL-15, #1635 Rust-review
   archive, #1636 ANA-320). Their changed-file lists were checked: none touches
-  `src/aleph/`, `src/alephir`, `omega_engine_one_aleph_ir/`, `fm/lean/AlephIR/`,
-  or `atlas/ANA-000-ONE-ALEPH/`, so every census and receipt above, taken at
+  `src/aleph/`, `src/alephir`, `omega_engine/alephir/`, `fm/lean/AlephIR/`,
+  or `atlas/ANA-000-ALEPH/`, so every census and receipt above, taken at
   `44462649`, still describes the branch base exactly for these paths. The
   branch `arlo/alephir-silo-rename` is created from `60b87d57`.
 - **Scope of this pass (bounded slice):** the `src/aleph/ir` → `src/alephir`
@@ -54,30 +54,30 @@ path-dependency on the old location. Functional importers rewired:
 
 | File | Change |
 |---|---|
-| `omega_engine_one_aleph_ir/aleph_ir/engine_client.py` | binary lookup path `src/aleph/ir/target/<profile>/aleph-ir` → `src/alephir/target/<profile>/aleph-ir`; error text updated |
+| `omega_engine/alephir/aleph_ir/engine_client.py` | binary lookup path `src/aleph/ir/target/<profile>/aleph-ir` → `src/alephir/target/<profile>/aleph-ir`; error text updated |
 | `src/alephir/tests/inventory_parity.py` | usage path updated; default `--bin` → `src/alephir/target/debug/aleph-ir`; `REPO = HERE.parents[4]` → `parents[3]` (one directory level removed) |
-| `omega_engine_one_aleph_ir/aleph_ir/component_boundary.py` | docstring: production crate is now `src/alephir` |
+| `omega_engine/alephir/aleph_ir/component_boundary.py` | docstring: production crate is now `src/alephir` |
 
 Living documents mechanically path-updated (`src/aleph/ir` → `src/alephir`,
-no other text changed): `omega_engine_one_aleph_ir/README.md`,
-`DECISIONS.md` (plus new entry D027 recording this rename),
-`TEST_PLAN.md`, `docs/convergence.md`, `docs/declaration_audit.md`,
+no other text changed): `omega_engine/alephir/README.md`,
+`decisions.md` (plus new entry D027 recording this rename),
+`test_plan.md`, `docs/convergence.md`, `docs/declaration_audit.md`,
 `docs/dual_vertical_implementation_plan.md`, `docs/implementation_status.md`,
-`docs/roadmap.md`, `atlas/ANA-000-ONE-ALEPH/paper.md`,
-`atlas/ANA-000-ONE-ALEPH/paper_claim_ledger.md` (evidence-column paths in
+`docs/roadmap.md`, `atlas/ANA-000-ALEPH/paper.md`,
+`atlas/ANA-000-ALEPH/paper_claim_ledger.md` (evidence-column paths in
 `ALEPH-C01`, `AIR-C01`, `AIR-C03` only; no claim text changed). The change is
-recorded in `atlas/ANA-000-ONE-ALEPH/paper_change_log.md`.
+recorded in `atlas/ANA-000-ALEPH/paper_change_log.md`.
 
 Historical material **not** rewritten (paths inside are as-was):
-`atlas/ANA-000-ONE-ALEPH/paper_change_log.md` entries before 2026-12-25, and
+`atlas/ANA-000-ALEPH/paper_change_log.md` entries before 2026-12-25, and
 the generated research merges in §4 marked HISTORICAL, which carry a banner
 added by this pass. Out-of-silo prose matches (`fm/lean/Aleph/IrLedgerCore.lean`,
-`fm/lean/paper_local_lean_inventory.py`, `atlas/ANA-300-TFQM/ONE_PHYSICS.md`)
+`fm/lean/paper_local_lean_inventory.py`, `atlas/ANA-300-TFQM/ALEPH_PHYSICS.md`)
 name "Aleph/IR" as prose, not the crate path, and are untouched.
 
 ## 3. Lean home — already canonical, confirmed and censused
 
-- `find omega_engine_one_aleph_ir -name '*.lean'` at base: **0 files.** No
+- `find omega_engine/alephir -name '*.lean'` at base: **0 files.** No
   residual Lean had to move; target "all AlephIR Lean in `fm/lean/AlephIR/`"
   already held and still holds.
 - `fm/lean/AlephIR/`: **18 files, 1,693 lines**, registered in
@@ -95,7 +95,7 @@ name "Aleph/IR" as prose, not the crate path, and are untouched.
   `axiom` occurs only inside checker code strings in `ReconstructIR.lean`
   ("unapproved axiom …") and one doc comment in `DemandCheck.lean`.
 
-## 4. `omega_engine_one_aleph_ir/` inventory and disposition
+## 4. `omega_engine/alephir/` inventory and disposition
 
 183 files, 69,161 lines, 4,103,989 bytes at base. Every file is accounted
 for exactly once below (directory-level disposition; full file list is the
@@ -103,7 +103,7 @@ for exactly once below (directory-level disposition; full file list is the
 
 | Directory | Files | Lines | Disposition |
 |---|---:|---:|---|
-| `.` (root) | 9 | 1,455 | RETAINED. `README.md`, `CLAIM_LEDGER.md` are the canonical living docs. `DECISIONS.md`, `TEST_PLAN.md` living record (path-updated). `BENCHMARKS.jsonl`, `PR1274_EVALUATION.md`, `README_TRANSPORT_IR.md`, `REMEDIATION_LOG.md` historical record, retained verbatim. `ballc.py` retained entry point. This ledger added here. |
+| `.` (root) | 9 | 1,455 | RETAINED. `README.md`, `claim_ledger.md` are the canonical living docs. `decisions.md`, `test_plan.md` living record (path-updated). `benchmarks.jsonl`, `pr1274_evaluation.md`, `readme_transport_ir.md`, `remediation_log.md` historical record, retained verbatim. `ballc.py` retained entry point. This ledger added here. |
 | `aleph_ir/` | 36 | 21,070 | RETAINED as the Python oracle/controller layer. **Reduction to thin controllers NOT completed** — fenced residual, §5. `engine_client.py`, `component_boundary.py` rewired in this pass. |
 | `bridge/` | 1 | 217 | RETAINED (`finite_lift_obstruction.py`). |
 | `distinctions/` (+ `cp2/`, `cp3/`, `cp4/`) | 23 | 3,105 | RETAINED research checkpoints (reports, specs, checkers, fixtures). Absorption into paper/claim ledger owed — fenced residual, §5. |
@@ -113,7 +113,7 @@ for exactly once below (directory-level disposition; full file list is the
 | `receipts/ball-demo/` | 12 | 9,815 | HISTORICAL receipts, retained verbatim. |
 | `tests/` (+ `fixtures/`) | 41 | 12,718 | RETAINED test suite. |
 
-**Deletions in this pass: none** inside `omega_engine_one_aleph_ir/`, and
+**Deletions in this pass: none** inside `omega_engine/alephir/`, and
 none anywhere except the old crate path itself, whose content moved intact
 under §1. No credit, attribution, or license file was touched.
 
@@ -128,7 +128,7 @@ under §1. No credit, attribution, or license file was touched.
   against their Rust counterparts was **not** re-run here, so no Python
   module is deleted on this pass's evidence.
 - **Docs/distinctions absorption (target 1) not done.** Tightening
-  `omega_engine_one_aleph_ir/` to a few files requires reading and absorbing
+  `omega_engine/alephir/` to a few files requires reading and absorbing
   23 distinctions files and 11 docs files into the paper and claim ledger;
   that coverage work is owed, by name, in §4. Claiming the directory
   "tightened" on this pass would be false.
@@ -157,11 +157,11 @@ Toolchain: cargo/rustc 1.85.0; Lean 4.35.0
 | Rust release tests | `cargo test --offline --release` in `src/alephir` | 39 passed, 0 failed (lib) |
 | Rust binaries | `cargo build --offline` and `--release` | `target/debug/aleph-ir`, `target/release/aleph-ir` built |
 | Python/Rust parity | `python3 src/alephir/tests/inventory_parity.py` | 20/20 parity checks passed |
-| Python engine parity | `python3 -m unittest tests.test_rust_engine_parity tests.test_component_boundary` in `omega_engine_one_aleph_ir` | 7 tests, OK |
+| Python engine parity | `python3 -m unittest tests.test_rust_engine_parity tests.test_component_boundary` in `omega_engine/alephir` | 7 tests, OK |
 | Lean build | `lake build AlephIR aleph-demand-check` in `fm/lean` | success, 9 jobs |
 | Lean axioms | `#print axioms` lines in that build | 16 audited: ⊆ {propext, Quot.sound}; no sorryAx |
 | Lean Mathlib | `fm/lean/lake-manifest.json` | packages: [] (zero dependencies) |
-| Old-path grep (scoped, post-rename) | `grep -rn "src/aleph/ir" omega_engine_one_aleph_ir src fm/lean/AlephIR atlas/ANA-000-ONE-ALEPH` | occurrences remain only in (a) this ledger, whose subject is the rename, (b) bannered historical files (§2, §4), (c) pre-2026-12-25 entries of `paper_change_log.md` |
+| Old-path grep (scoped, post-rename) | `grep -rn "src/aleph/ir" omega_engine/alephir src fm/lean/AlephIR atlas/ANA-000-ALEPH` | occurrences remain only in (a) this ledger, whose subject is the rename, (b) bannered historical files (§2, §4), (c) pre-2026-12-25 entries of `paper_change_log.md` |
 
 Receipts are regenerated against the final pushed HEAD in the PR body;
 local build artifacts (`target/`, `.lake/`) are not committed.

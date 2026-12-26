@@ -49,4 +49,4 @@ The archive lists the following twelve imports in its [parked audit root](../../
 
 The bound gives an indistinguishable **pair on terms**. The result holds for a finite alphabet, a common radius, and reports that factor through the resulting window. Those choices and the existence of a physical chain remain open.
 
-[Lean proofs](../../../../lean4/OmegaCodexEschaton/WindowCapacity.lean) · [Compiler receipt](primitives__omega_codex_eschaton__verification__window_capacity.json) · [Previous lesson on prices](primitives__omega_codex_eschaton__Response_Prices.md)
+[Lean proofs](../../../../lean4/OmegaCodexEschaton/WindowCapacity.lean) · [Compiler receipt](primitives__omega_codex_eschaton__verification__window_capacity.json) · [Previous lesson on prices](primitives__omega_codex_eschaton__response_prices.md)

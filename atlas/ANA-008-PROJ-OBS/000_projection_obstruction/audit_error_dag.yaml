@@ -1,6 +1,6 @@
 defects:
 - id: ERR-PROSE-001
-  file: projection_obstruction.md
+  file: paper.md
   lines:
   - 67
   - 82
@@ -14,7 +14,7 @@ defects:
     or 'derive' across lines 67, 80, and 82.
   status: RESOLVED
 - id: ERR-PROSE-002
-  file: projection_obstruction.md
+  file: paper.md
   lines:
   - 691
   - 838
@@ -30,7 +30,7 @@ defects:
     on lines 691 and 838.
   status: RESOLVED
 - id: ERR-PROSE-003
-  file: projection_obstruction.md
+  file: paper.md
   lines:
   - 715
   - 715
@@ -43,7 +43,7 @@ defects:
     inverse that lacks differentiability'.
   status: RESOLVED
 - id: ERR-PROSE-004
-  file: projection_obstruction.md
+  file: paper.md
   lines:
   - 1013
   - 1013
@@ -56,7 +56,7 @@ defects:
   remediation_instruction: Replace 'proving item 3' with 'establishing item 3'.
   status: RESOLVED
 - id: ERR-PROSE-005
-  file: projection_obstruction.md
+  file: paper.md
   lines:
   - 1147
   - 4730
@@ -74,7 +74,7 @@ defects:
     product states' (3838), and 'general Jordan identity' (4730).
   status: RESOLVED
 - id: ERR-PROSE-006
-  file: projection_obstruction.md
+  file: paper.md
   lines:
   - 1959
   - 4868
@@ -90,7 +90,7 @@ defects:
     or 'This establishes the claim.'
   status: RESOLVED
 - id: ERR-PROSE-007
-  file: projection_obstruction.md
+  file: paper.md
   lines:
   - 3513
   - 3513
@@ -102,7 +102,7 @@ defects:
   remediation_instruction: Replace 'guarantee' with 'certificate under general couplings'.
   status: RESOLVED
 - id: ERR-PROSE-008
-  file: projection_obstruction.md
+  file: paper.md
   lines:
   - 3824
   - 3824
@@ -117,7 +117,7 @@ defects:
     product state''.'
   status: RESOLVED
 - id: ERR-PROSE-009
-  file: projection_obstruction.md
+  file: paper.md
   lines:
   - 2036
   - 2036
@@ -131,7 +131,7 @@ defects:
     'In particular,'.
   status: RESOLVED
 - id: ERR-PROSE-010
-  file: projection_obstruction.md
+  file: paper.md
   lines:
   - 5148
   - 5151
@@ -144,7 +144,7 @@ defects:
     et al. (2011) and Emch (1972) to anchor bibliography entries.
   status: RESOLVED
 - id: ERR-MATH-001
-  file: projection_obstruction.md
+  file: paper.md
   lines:
   - 1346
   - 2975
@@ -158,7 +158,7 @@ defects:
     \(...\) to standard Markdown $..$ delimiters.
   status: RESOLVED
 - id: ERR-MATH-002
-  file: projection_obstruction.md
+  file: paper.md
   lines:
   - 1163
   - 2962
@@ -172,7 +172,7 @@ defects:
     Markdown $$...$$ blocks.
   status: RESOLVED
 - id: ERR-MATH-003
-  file: projection_obstruction.md
+  file: paper.md
   lines:
   - 3534
   - 4670
@@ -186,7 +186,7 @@ defects:
     lines to prevent fragmented delimiter parsing.
   status: RESOLVED
 - id: ERR-MATH-004
-  file: projection_obstruction.md
+  file: paper.md
   lines:
   - 1164
   - 4871
@@ -199,7 +199,7 @@ defects:
     syntax.
   status: RESOLVED
 - id: ERR-MATH-005
-  file: projection_obstruction.md
+  file: paper.md
   lines:
   - 102
   - 5100
@@ -212,7 +212,7 @@ defects:
     open/close fences \lVert and \rVert.
   status: RESOLVED
 - id: ERR-MATH-006
-  file: projection_obstruction.md
+  file: paper.md
   lines:
   - 2021
   - 2029
@@ -225,7 +225,7 @@ defects:
     \mathcal D := \mathcal S(\mathcal H)''.'
   status: RESOLVED
 - id: ERR-CLAIM-001
-  file: projection_obstruction_claim_ledger.yaml
+  file: paper_claim_ledger.yaml
   lines:
   - 3039
   - 3040
@@ -233,7 +233,7 @@ defects:
   source_snippet: YAML ledger terminates at V69-SELECTOR (line 3040); V6914-TRACE
     and V6914-CENTER missing
   downstream_dependencies:
-  - projection_obstruction_claim_ledger.md
+  - paper_claim_ledger.md
   - code.claim_coverage
   - code.verify_certificate
   remediation_instruction: Append formal YAML claim blocks for V6914-TRACE (Proposition
@@ -241,7 +241,7 @@ defects:
     to v6.9.14, and remove draft note.
   status: RESOLVED
 - id: ERR-CLAIM-002
-  file: projection_obstruction_claim_ledger.md
+  file: paper_claim_ledger.md
   lines:
   - 90
   - 210
@@ -256,7 +256,7 @@ defects:
     \lvert, and \rvert.
   status: RESOLVED
 - id: ERR-CLAIM-003
-  file: projection_obstruction_claim_ledger.yaml
+  file: paper_claim_ledger.yaml
   lines:
   - 1
   - 3040
@@ -267,10 +267,10 @@ defects:
   - Verification manifests
   - Claim coverage matrix
   remediation_instruction: Harmonize all 35 paper_pointer.heading strings to match
-    exact section headers in projection_obstruction.md.
+    exact section headers in paper.md.
   status: RESOLVED
 - id: ERR-CLAIM-004
-  file: projection_obstruction_claim_ledger.md
+  file: paper_claim_ledger.md
   lines:
   - 32
   - 212
@@ -283,7 +283,7 @@ defects:
     'cannot exist', 'uniform lower bound').
   status: RESOLVED
 - id: ERR-CLAIM-005
-  file: projection_obstruction_claim_ledger.yaml
+  file: paper_claim_ledger.yaml
   lines:
   - 667
   - 856
@@ -433,7 +433,7 @@ defects:
   downstream_dependencies:
   - release_identity.json
   - code/replay.py
-  - projection_obstruction_claim_ledger.yaml
+  - paper_claim_ledger.yaml
   remediation_instruction: Harmonize version declarations to 6.9.14 matching release_identity.json
     and manuscript.
   resolution_note: Preserved intentional constitutional invariant where code_version (6.9.5)
@@ -533,7 +533,7 @@ defects:
   resolution_note: Reconciled both ledgers, dependencies and producer/verifier maps; negative tests reject false executable dispositions.
   status: RESOLVED
 - id: ERR-V6926-TAYLOR-PREMISES
-  file: projection_obstruction_claim_ledger.md
+  file: paper_claim_ledger.md
   severity: HIGH
   source_snippet: The Taylor ledger named the wrong initial state and endpoint.
   resolution_note: Restored the tilted product state and 2658/4096 endpoint; independent Hamiltonian-amplitude series checks all coefficients through eighth order.

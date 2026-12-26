@@ -61,9 +61,9 @@ Items are grouped by file. "Counts" means the item counts toward the grade: the 
 
 - counts toward the grade: yes
 
-### Rust: `../../../../../../../../atlas/ANA-000-ONE-ALEPH/code/rust/src/obstruction_detector.rs`
+### Rust: `../../../../../../../../atlas/ANA-000-ALEPH/code/rust/src/obstruction_detector.rs`
 
-- file: `../../../../../../../../atlas/ANA-000-ONE-ALEPH/code/rust/src/obstruction_detector.rs`
+- file: `../../../../../../../../atlas/ANA-000-ALEPH/code/rust/src/obstruction_detector.rs`
 - resolution: `external_unresolved` (a path outside this repository; neither confirmed nor refuted here)
 - cited in: node.rust
 - counts toward the grade: no

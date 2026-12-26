@@ -27,15 +27,15 @@ ALIAS = 'covering_edge_descent_to_functorial_presheaves.md'
 def check_evidence(root: Path = ROOT) -> list[str]:
     """Check claim IDs/titles and every explicit Python test pointer."""
     errors: list[str] = []
-    canonical = (root / 'covering_edge_descent.md').read_text(encoding='utf-8')
+    canonical = (root / 'paper.md').read_text(encoding='utf-8')
     if canonical != (root / ALIAS).read_text(encoding='utf-8'):
         errors.append('manuscript alias differs from canonical Markdown')
-    ledger = yaml.safe_load((root / 'covering_edge_descent_claim_ledger.yaml').read_text(encoding='utf-8'))
+    ledger = yaml.safe_load((root / 'paper_claim_ledger.yaml').read_text(encoding='utf-8'))
     version = ledger['paper_identity']['canonical_version']
     project = tomllib.loads((root / 'pyproject.toml').read_text(encoding='utf-8'))['project']
     if f'*Status:* Pre-Print ({version})' not in canonical or 'v' + project['version'].rsplit('.', 1)[0] != version:
         errors.append('manuscript, claim ledger, and project versions differ')
-    digest = hashlib.sha256((root / 'covering_edge_descent.md').read_bytes()).hexdigest()
+    digest = hashlib.sha256((root / 'paper.md').read_bytes()).hexdigest()
     if not (root / 'covering_edge_descent.tex').read_text(encoding='utf-8').startswith(
             f'% Canonical Markdown SHA256: {digest}\n'):
         errors.append('TeX source digest differs from canonical Markdown; rebuild reader formats')
@@ -43,7 +43,7 @@ def check_evidence(root: Path = ROOT) -> list[str]:
     expected = [f'PO001-C{i:02}' for i in range(1, 28)]
     if Counter(c['claim_id'] for c in claims) != Counter(expected):
         errors.append('YAML claim IDs must contain C01 through C27 exactly once')
-    ledgermd = (root / 'covering_edge_descent_claim_ledger.md').read_text(encoding='utf-8')
+    ledgermd = (root / 'paper_claim_ledger.md').read_text(encoding='utf-8')
     for name, content in [('manuscript appendix', canonical.split('## Appendix B:', 1)[-1]), ('Markdown ledger', ledgermd)]:
         rows = re.findall(r'^\| (\d+) \| (?:(PO001-C\d+) \| )?([^|]+) \|', content, flags=re.M)
         if Counter(int(i) for i, _, _ in rows) != Counter(range(1, 28)):

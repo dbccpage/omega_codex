@@ -1,6 +1,6 @@
 import Init
-import One.«1.0.Core»
-import One.«1.1.Aleph»
+import AlephCore.«1.0.Core»
+import AlephCore.«1.1.Aleph»
 
 set_option autoImplicit false
 
@@ -9,12 +9,12 @@ set_option autoImplicit false
 
 Single-owner consolidation of `SnKernel` (§3–§7), `SnRenewal` (re-lift bridge),
 and `SnArithmetic.SnTowerData` (additive tally & scoped subset schedule) directly
-over `One.Kernel.O` and `Aleph.Capacity.{Stage, LawfulLift, Resolves, EvolutionStep}`.
+over `AlephCore.Kernel.O` and `Aleph.Capacity.{Stage, LawfulLift, Resolves, EvolutionStep}`.
 -/
 
 namespace Aleph.Capacity
 
-open One.Kernel
+open AlephCore.Kernel
 
 /-! ## 1. Layer 1 — Certified Single-Step Transition over `LawfulLift` -/
 
@@ -46,13 +46,13 @@ def Feasible {X Y : Type} {S : Stage.{0, 0} X}
     (S' : Stage.{0, 0} X) (l : LawfulLift S S') : Prop :=
   Pol.admissible S' l ∧ Resolves need S'
 
-/-- Certified minimal-cost continuation step over `One.Kernel.O` and `LawfulLift`,
+/-- Certified minimal-cost continuation step over `AlephCore.Kernel.O` and `LawfulLift`,
     enforcing Rule I before Rule II via `priority`. -/
 structure CertifiedStep {X Y : Type} (S : Stage.{0, 0} X)
     (need : X → Y) (Pol : Policy S) : Type 1 where
   a           : X
   b           : X
-  obstruction : One.Kernel.O S.rep need a b
+  obstruction : AlephCore.Kernel.O S.rep need a b
   target      : Stage.{0, 0} X
   lift        : LawfulLift S target
   sufficient  : Feasible need Pol target lift
@@ -455,14 +455,14 @@ def TowerExpressible (E : EndogenousRegime) : Prop :=
   ∀ L : List E.R, Tower E L → RenewAt E L
 
 /-- Re-lift bridge: any report collision between a retained entry `r ∈ L`
-    and a renewing report `r_new` yields a `One.Kernel.O` witness ready to
+    and a renewing report `r_new` yields a `AlephCore.Kernel.O` witness ready to
     populate `CertifiedStep.obstruction`. -/
 theorem renewal_collision_gives_kernelO
     (E : EndogenousRegime) (S : Stage.{0, 0} E.R) (L : List E.R)
     (hNov : NovelSummary E L)
     (r_new : E.R) (hVal : E.val r_new = E.summary L)
     (r : E.R) (hr : r ∈ L) (hCol : S.rep r = S.rep r_new) :
-    One.Kernel.O S.rep E.val r r_new :=
+    AlephCore.Kernel.O S.rep E.val r r_new :=
   ⟨hCol, fun hEq => hNov r hr (hEq.trans hVal)⟩
 
 /-! ### 3.1 Pre-Grammar First Admission (Ported from `Anomalon.ANA001.FirstReports`) -/
@@ -659,20 +659,20 @@ theorem cm_fa_drop_report_only_singleton :
 /-! ### 3.2 `SnKernel` §6 Endogenous Renewal Bridges -/
 
 /-- Any `FirstAdmissionSystem` satisfying all four first-admission terms exhibits a concrete
-`One.Kernel.O` witness against any 1-slot constant report, blocking a 1-slot decoder. -/
+`AlephCore.Kernel.O` witness against any 1-slot constant report, blocking a 1-slot decoder. -/
 theorem first_admission_forces_kernelO_on_constant_report
     (F : FirstAdmissionSystem)
     (hRep : T_report F) (hRet : T_retain F) (hDist : T_distinct F) (hRen : T_renew F) :
     ∃ r0 r1 : F.R, r1 ≠ r0 ∧
-      One.Kernel.O (fun _ : F.R => ()) F.val1 r0 r1 ∧
-      ¬ One.Kernel.Factors (fun _ : F.R => ()) F.val1 := by
+      AlephCore.Kernel.O (fun _ : F.R => ()) F.val1 r0 r1 ∧
+      ¬ AlephCore.Kernel.Factors (fun _ : F.R => ()) F.val1 := by
   rcases first_four_terms_force_second_distinct_report F hRep hRet hDist hRen with
     ⟨r0, r1, hNe, hVal0, hVal1⟩
   have hDiffVal : F.val1 r0 ≠ F.val1 r1 := by
     rw [hVal0, hVal1]
     exact F.lblNe
-  have hObs : One.Kernel.O (fun _ : F.R => ()) F.val1 r0 r1 := ⟨rfl, hDiffVal⟩
-  exact ⟨r0, r1, hNe, hObs, One.Kernel.O_blocks_factors hObs⟩
+  have hObs : AlephCore.Kernel.O (fun _ : F.R => ()) F.val1 r0 r1 := ⟨rfl, hDiffVal⟩
+  exact ⟨r0, r1, hNe, hObs, AlephCore.Kernel.O_blocks_factors hObs⟩
 
 /-- Under `NovelSummary E L` and `RenewAt E L`, the renewing report `r_new` cannot belong to `L`. -/
 theorem minimal_renewal_forces_fresh_report
@@ -1143,12 +1143,12 @@ theorem same_repair_different_rule :
       ¬ newOperationPolicy.internal identity_new_operation_step.target identity_new_operation_step.lift :=
   ⟨rfl, rfl, rfl, fun h => h⟩
 
-/-- Two-case identity presentation: no demand on `Bool` exhibits an obstruction `One.Kernel.O`. -/
+/-- Two-case identity presentation: no demand on `Bool` exhibits an obstruction `AlephCore.Kernel.O`. -/
 abbrev separatedStage : Stage.{0, 0} Bool :=
   ⟨2, Bool, id⟩
 
 theorem separated_no_obstruction {Y : Type} (need : Bool → Y) :
-    ¬ ∃ a b, One.Kernel.O separatedStage.rep need a b := by
+    ¬ ∃ a b, AlephCore.Kernel.O separatedStage.rep need a b := by
   rintro ⟨a, b, h⟩
   exact h.2 (congrArg need h.1)
 

@@ -185,7 +185,7 @@
       ],
       "omega_overlap": [
         {
-          "file": "../../../../../atlas/ANA-000-ONE-ALEPH/code/gen/trace_algebra.py",
+          "file": "../../../../../atlas/ANA-000-ALEPH/code/gen/trace_algebra.py",
           "extent": "Complete file read this round, lines1-96.",
           "relationship": "TRecord.is_well_formed replays a typed state transition and guard, rather than equating record presence with correctness; the same explicit operational-check boundary is useful for schema fences."
         }
@@ -537,12 +537,12 @@
       ],
       "omega_overlap": [
         {
-          "file": "../../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.evidence.loss_ledger.yaml",
+          "file": "../../../../../atlas/ANA-053-SYMBOLGAME/normal_forms_wdp/nf.evidence.loss_ledger.yaml",
           "extent": "Complete file read this round.",
           "relationship": "Existing draft already requires nonempty entries when distinctions are erased and distinguishes accounting from preventing loss; this implementation's optional-entry path does not meet that stated condition."
         },
         {
-          "file": "../../../../../atlas/ANA-000-ONE-ALEPH/normal_forms/gen/normal_forms__nf.epistemic.authority.yaml",
+          "file": "../../../../../atlas/ANA-000-ALEPH/normal_forms/gen/normal_forms__nf.epistemic.authority.yaml",
           "extent": "Complete file read this round.",
           "relationship": "Existing draft separates availability, validity, certification, authorization and actionability, and requires an explicit authorization witness; returned booleans here must not collapse those gates."
         }
@@ -682,7 +682,7 @@
       ],
       "omega_overlap": [
         {
-          "file": "../../../../../atlas/ANA-000-ONE-ALEPH/code/gen/trace_algebra.py",
+          "file": "../../../../../atlas/ANA-000-ALEPH/code/gen/trace_algebra.py",
           "extent": "Complete file read this round, lines1-96.",
           "relationship": "Existing trace_commutes checks concrete alternate execution orders on supplied states, keeping finite operational comparison separate from universal claims; that is the appropriate test-level comparison."
         }

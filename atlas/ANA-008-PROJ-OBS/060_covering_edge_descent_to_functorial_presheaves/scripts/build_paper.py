@@ -23,7 +23,7 @@ def main() -> None:
     for command in ['pandoc', 'xelatex']:
         if not shutil.which(command):
             raise SystemExit(f'required reader-build tool unavailable: {command}')
-    source = (ROOT / 'covering_edge_descent.md').read_bytes()
+    source = (ROOT / 'paper.md').read_bytes()
     text = source.decode('utf-8')
     title = re.search(r'^# (.+)$', text, re.M).group(1)
     date = re.search(r'^\*Date:\* (.+)$', text, re.M).group(1)

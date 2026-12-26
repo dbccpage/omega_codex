@@ -2,7 +2,7 @@ Claim Ledger — GS-002: SO(k)-Invariant Gauge Rigidity for Declared Euclidean S
 ===================================================================================
 
 **Paper Key:** `000_coda/foc/so_k_invariant_gauge_classification`  
-**Paper Identity:** `GS-002` (`so_k_invariant_gauge_classification.md`, canonical version: `v2.0.0`)  
+**Paper Identity:** `GS-002` (`paper.md`, canonical version: `v2.0.0`)  
 **Legacy Paper Identity:** `Paper 002` / `Paper 006`  
 
 This ledger catalogs every claim in `GS-002` with its type, governing hypotheses, proof location, mechanization status, and open obligations.

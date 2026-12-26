@@ -33,7 +33,7 @@ The main floor results replay on the Bool presentation.
 - The checker still needs a verified realization in its own language.
 - A physical regime selector, and a claim that anything occurred, each need further premises.
 
-The [registration record](registration.md) gives the DAG and spine locations for U0, the oriented comparison and the side branches.
+The [registration record](registration.md) gives the DAG and spine locations for Unpointed, the oriented comparison and the side branches.
 
 ## Replay
 

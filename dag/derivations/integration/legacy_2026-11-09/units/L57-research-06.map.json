@@ -102,7 +102,7 @@
    ],
    "omega_counterpart": {
     "kind": "lean_decl",
-    "ref": "fm/lean/Studies/MinimalSeparation.lean:iso4U1U0 (only the U1~U0 collapse)"
+    "ref": "fm/lean/Studies/MinimalSeparation.lean:iso4U1U0 (only the U1~Unpointed collapse)"
    },
    "verdict": "INTEGRATE_LEAN",
    "reason": "Omega lacks the L three-class non-iso theorems; they can be ported in the same slice with the same argument pattern."

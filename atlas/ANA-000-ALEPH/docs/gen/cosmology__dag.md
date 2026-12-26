@@ -1,6 +1,6 @@
 # Dependency map
 
-[Read the lesson](primitives__cosmology__README.md) · [Open the sources](primitives__cosmology__source-review.md)
+[Read the lesson](primitives__cosmology_readme.md) · [Open the sources](primitives__cosmology_source_review.md)
 
 Read the solid arrows as the route through the examples. The edge table gives
 the terms each arrow needs. Dashed arrows are research obligations. This is an

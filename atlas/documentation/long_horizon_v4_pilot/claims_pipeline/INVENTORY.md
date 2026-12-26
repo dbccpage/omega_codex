@@ -10,7 +10,7 @@
 |---|---|---|
 | `atlas/` top listing | FULL | 46 entries: 43 dirs + 3 files. ANA dirs = **41**; non-ANA dirs `atlas/999_consolidation`, `atlas/documentation` and 3 `atlas/qc_limits*` files excluded from ANA denominators. |
 | Each ANA dir, top level only | FULL | **41/41** listings returned (name/type/size/blob SHA per entry). Presence claims below are top-level unless marked nested. |
-| Nested `paper.md` / `paper_claim_ledger.md` / `*claim_ledger*` discovery | PARTIAL | `search_code` index only (see §4). Proven incomplete: it omits large top-level files `atlas/ANA-000-ONE-ALEPH/paper.md` (398,314 B), `atlas/ANA-320-FSP/paper.md` (371,627 B), `atlas/ANA-004-WDP/witnessed_difference_programme_claim_ledger.md` (923,020 B). Nested absence is **not** established. |
+| Nested `paper.md` / `paper_claim_ledger.md` / `*claim_ledger*` discovery | PARTIAL | `search_code` index only (see §4). Proven incomplete: it omits large top-level files `atlas/ANA-000-ALEPH/paper.md` (398,314 B), `atlas/ANA-320-FSP/paper.md` (371,627 B), `atlas/ANA-004-WDP/witnessed_difference_programme_claim_ledger.md` (923,020 B). Nested absence is **not** established. |
 | Nested canonical pairs found by search | PARTIAL (sizes FULL for 2) | Sizes/blob verified by direct listing for `atlas/ANA-310-MUB6/paper/` and `atlas/ANA-008-PROJ-OBS/110_fiber_descent_and_observational_obstruction/`; other nested hits are path+SHA only, no sizes fetched. |
 | Sampled ledger contents | FULL for 4 + 1 stub | `ANA-000`, `ANA-300`, `ANA-200` canonical + `ANA-004` variant (largest ledger in atlas) fetched whole; `ANA-051` stub fetched whole. All other ledgers: presence/size only, contents not read. |
 | Blocked | — | Nothing BLOCKED; no 429. |
@@ -19,7 +19,7 @@
 
 | Measure | Count | Notes |
 |---|---:|---|
-| ANA dirs | 41 | `atlas/ANA-000-ONE-ALEPH` … `atlas/ANA-999-FRONTIER` |
+| ANA dirs | 41 | `atlas/ANA-000-ALEPH` … `atlas/ANA-999-FRONTIER` |
 | `paper.md` present | **14/41** | Exactly the same 14 as ledger (below); no dir has one without the other at top level. |
 | `paper_claim_ledger.md` present | **14/41** | Canonical pair = 14/41. |
 | `paper_change_log.md` present | 13/41 | 13 of the canonical 14; exception `atlas/ANA-200-SR-GR`. |
@@ -38,7 +38,7 @@ Sizes are blob sizes in bytes; `` `xxxxxxxx` `` = first 8 of blob SHA. "Search h
 
 | ANA dir | Entries | `paper.md` | `paper_claim_ledger.md` | Naming variants / extras / container contents | Search hits | Class |
 |---|---:|---|---|---|---:|---|
-| `atlas/ANA-000-ONE-ALEPH` | 13 | 398,314 B `f37c1e8b` | 140,486 B `9e8acea7` | `CONSOLIDATION_LEDGER.md` 12,268 B `5d78733d` | 8 | CANONICAL_PAIR |
+| `atlas/ANA-000-ALEPH` | 13 | 398,314 B `f37c1e8b` | 140,486 B `9e8acea7` | `CONSOLIDATION_LEDGER.md` 12,268 B `5d78733d` | 8 | CANONICAL_PAIR |
 | `atlas/ANA-004-WDP` | 27 | — | — | ⚠ no stem manuscript; `wd2_finite_distinction_carriers_and_history_escape_claim_ledger.md` 1,796 B `6185e5b8`<br>`witnessed_difference_programme.md` 1,022,559 B `288207cd` + `witnessed_difference_programme_claim_ledger.md` 923,020 B `34744e3f` | 12 | VARIANT_LEDGER |
 | `atlas/ANA-005-LGGR` | 9 | 20,062 B `61212ff6` | 5,297 B `de01ec31` | — | 1 | CANONICAL_PAIR |
 | `atlas/ANA-005-SMPLX` | 4 | — | — | 3 subdirs: `000_normal_forms`, `001_simplex_autop`, `002_simplex_cosmos` | 1 | CONTAINER_NO_TOP_LEDGER |
@@ -48,26 +48,26 @@ Sizes are blob sizes in bytes; `` `xxxxxxxx` `` = first 8 of blob SHA. "Search h
 | `atlas/ANA-051-PFP-SYMGAME` | 7 | 954 B `55ad98eb` | 354 B `f7b39c4a` | — | 1 | CANONICAL_PAIR |
 | `atlas/ANA-080-DDC` | 9 | — | — | ⚠ no stem manuscript; `dda_trace_calculus_claim_ledger.md` 4,166 B `61ffbce8`<br>candidate manuscript `discrete_deformation_calculus.md` 47,375 B `a94fcd3d` | 1 | VARIANT_LEDGER |
 | `atlas/ANA-081-PRIME-ALGOS` | 7 | 958 B `d6c5c314` | 356 B `7a1b05bd` | — | 1 | CANONICAL_PAIR |
-| `atlas/ANA-090-LGGR-I` | 20 | — | — | `lggr_i_evaluated_path_kernels.md` 21,540 B `b9811f68` + `lggr_i_evaluated_path_kernels_claim_ledger.md` 16,386 B `c46c3f38` | 1 | VARIANT_LEDGER |
-| `atlas/ANA-091-LGGR-II` | 21 | — | — | `lggr_ii_organizational_gluing.md` 16,991 B `c555051e` + `lggr_ii_organizational_gluing_claim_ledger.md` 6,687 B `b4742ce5` | 1 | VARIANT_LEDGER |
-| `atlas/ANA-092-LGGR-III` | 20 | — | — | `lggr_iii_epk_gtla_overlay.md` 22,149 B `4f63664f` + `lggr_iii_epk_gtla_overlay_claim_ledger.md` 10,236 B `00552462` | 1 | VARIANT_LEDGER |
-| `atlas/ANA-093-LGGR-IV` | 20 | — | — | `lggr_iv_finite_presentations_completion_relative.md` 36,336 B `b9f2a6d2` + `lggr_iv_finite_presentations_completion_relative_claim_ledger.md` 11,187 B `4a9a3128` | 1 | VARIANT_LEDGER |
-| `atlas/ANA-094-LGGR-V` | 22 | — | — | `lggr_v_local_green_global_red.md` 37,182 B `9c5342d6` + `lggr_v_local_green_global_red_claim_ledger.md` 23,200 B `704fcf19` | 1 | VARIANT_LEDGER |
-| `atlas/ANA-095-LGGR-VI` | 21 | — | — | `lggr_vi_nonlinear_aggregation_and_adjoint_probing.md` 12,335 B `841d4266` + `lggr_vi_nonlinear_aggregation_and_adjoint_probing_claim_ledger.md` 2,740 B `082fb0bf` | 1 | VARIANT_LEDGER |
-| `atlas/ANA-096-LGGR-VII` | 8 | — | — | `lggr_vii_projection_residuals_and_witness_composition.md` 17,249 B `136d5187` + `lggr_vii_projection_residuals_and_witness_composition_claim_ledger.md` 4,859 B `02b0dc8a` | 1 | VARIANT_LEDGER |
-| `atlas/ANA-097-LGGR-VIII` | 10 | — | — | `lggr_viii_online_streaming_discovery_and_runtime_gluing.md` 26,282 B `5af06dd3` + `lggr_viii_online_streaming_discovery_and_runtime_gluing_claim_ledger.md` 5,561 B `4a8216b4` | 1 | VARIANT_LEDGER |
+| `atlas/ANA-090-LGGR-I` | 20 | — | — | `paper.md` 21,540 B `b9811f68` + `paper_claim_ledger.md` 16,386 B `c46c3f38` | 1 | VARIANT_LEDGER |
+| `atlas/ANA-091-LGGR-II` | 21 | — | — | `paper.md` 16,991 B `c555051e` + `paper_claim_ledger.md` 6,687 B `b4742ce5` | 1 | VARIANT_LEDGER |
+| `atlas/ANA-092-LGGR-III` | 20 | — | — | `paper.md` 22,149 B `4f63664f` + `paper_claim_ledger.md` 10,236 B `00552462` | 1 | VARIANT_LEDGER |
+| `atlas/ANA-093-LGGR-IV` | 20 | — | — | `paper.md` 36,336 B `b9f2a6d2` + `paper_claim_ledger.md` 11,187 B `4a9a3128` | 1 | VARIANT_LEDGER |
+| `atlas/ANA-094-LGGR-V` | 22 | — | — | `paper.md` 37,182 B `9c5342d6` + `paper_claim_ledger.md` 23,200 B `704fcf19` | 1 | VARIANT_LEDGER |
+| `atlas/ANA-095-LGGR-VI` | 21 | — | — | `paper.md` 12,335 B `841d4266` + `paper_claim_ledger.md` 2,740 B `082fb0bf` | 1 | VARIANT_LEDGER |
+| `atlas/ANA-096-LGGR-VII` | 8 | — | — | `paper.md` 17,249 B `136d5187` + `paper_claim_ledger.md` 4,859 B `02b0dc8a` | 1 | VARIANT_LEDGER |
+| `atlas/ANA-097-LGGR-VIII` | 10 | — | — | `paper.md` 26,282 B `5af06dd3` + `paper_claim_ledger.md` 5,561 B `4a8216b4` | 1 | VARIANT_LEDGER |
 | `atlas/ANA-098-LGGR-IX` | 4 | 20,621 B `885a302f` | 5,654 B `198bd5cb` | — | 1 | CANONICAL_PAIR |
-| `atlas/ANA-100-CODA` | 26 | — | — | `coda.md` 50,805 B `75fac555` + `coda_claim_ledger.md` 20,492 B `bda71c9c` | 1 | VARIANT_LEDGER |
-| `atlas/ANA-101-CODA-A` | 23 | — | — | `coda_a.md` 25,187 B `30fec70d` + `coda_a_claim_ledger.md` 7,271 B `83dc2bd6` | 1 | VARIANT_LEDGER |
-| `atlas/ANA-102-CODA-Q` | 21 | — | — | `coda_q.md` 19,294 B `f9124dea` + `coda_q_claim_ledger.md` 7,050 B `a844cbd4` | 1 | VARIANT_LEDGER |
-| `atlas/ANA-103-CODA-CS-Q` | 22 | — | — | `coda_cs_q_bridge.md` 20,568 B `bc548bb1` + `coda_cs_q_bridge_claim_ledger.md` 7,052 B `6facabcd` | 1 | VARIANT_LEDGER |
-| `atlas/ANA-104-CODA-CS` | 20 | — | — | `coda_cs.md` 16,831 B `e5db2bf5` + `coda_cs_claim_ledger.md` 6,702 B `595bec6b` | 1 | VARIANT_LEDGER |
-| `atlas/ANA-105-CODA-OR` | 23 | — | — | `coda_or.md` 14,982 B `b80dcc54` + `coda_or_claim_ledger.md` 16,149 B `577b9ddf` | 1 | VARIANT_LEDGER |
-| `atlas/ANA-106-CODA-MUR` | 23 | — | — | `coda_mur.md` 22,773 B `a7a19478` + `coda_mur_claim_ledger.md` 13,680 B `5a2cb65f` | 1 | VARIANT_LEDGER |
-| `atlas/ANA-107-CODA-FDA` | 22 | — | — | `coda_fda.md` 29,892 B `8595422c` + `coda_fda_claim_ledger.md` 17,965 B `c0e93198` | 1 | VARIANT_LEDGER |
-| `atlas/ANA-108-CODA-FOC` | 23 | — | — | `coda_foc.md` 26,314 B `914f1c75` + `coda_foc_claim_ledger.md` 18,021 B `c90976fc` | 1 | VARIANT_LEDGER |
-| `atlas/ANA-109-CODA-GTLA` | 21 | — | — | ⚠ no stem manuscript; `coda_gtla_claim_ledger.md` 22,006 B `5f6565ae`<br>candidate manuscript `coda_gtla_monograph.md` 30,660 B `e13086c9` | 1 | VARIANT_LEDGER |
-| `atlas/ANA-110-CODA-PRIM-AXIOMATICS` | 17 | — | — | `primitive_axiomatics.md` 146,112 B `3314e0bf` + `primitive_axiomatics_claim_ledger.md` 38,059 B `ba3f9571` | 1 | VARIANT_LEDGER |
+| `atlas/ANA-100-CODA` | 26 | — | — | `paper.md` 50,805 B `75fac555` + `paper_claim_ledger.md` 20,492 B `bda71c9c` | 1 | VARIANT_LEDGER |
+| `atlas/ANA-101-CODA-A` | 23 | — | — | `paper.md` 25,187 B `30fec70d` + `paper_claim_ledger.md` 7,271 B `83dc2bd6` | 1 | VARIANT_LEDGER |
+| `atlas/ANA-102-CODA-Q` | 21 | — | — | `paper.md` 19,294 B `f9124dea` + `paper_claim_ledger.md` 7,050 B `a844cbd4` | 1 | VARIANT_LEDGER |
+| `atlas/ANA-103-CODA-CS-Q` | 22 | — | — | `paper.md` 20,568 B `bc548bb1` + `paper_claim_ledger.md` 7,052 B `6facabcd` | 1 | VARIANT_LEDGER |
+| `atlas/ANA-104-CODA-CS` | 20 | — | — | `paper.md` 16,831 B `e5db2bf5` + `paper_claim_ledger.md` 6,702 B `595bec6b` | 1 | VARIANT_LEDGER |
+| `atlas/ANA-105-CODA-OR` | 23 | — | — | `paper.md` 14,982 B `b80dcc54` + `paper_claim_ledger.md` 16,149 B `577b9ddf` | 1 | VARIANT_LEDGER |
+| `atlas/ANA-106-CODA-MUR` | 23 | — | — | `paper.md` 22,773 B `a7a19478` + `paper_claim_ledger.md` 13,680 B `5a2cb65f` | 1 | VARIANT_LEDGER |
+| `atlas/ANA-107-CODA-FDA` | 22 | — | — | `paper.md` 29,892 B `8595422c` + `paper_claim_ledger.md` 17,965 B `c0e93198` | 1 | VARIANT_LEDGER |
+| `atlas/ANA-108-CODA-FOC` | 23 | — | — | `paper.md` 26,314 B `914f1c75` + `paper_claim_ledger.md` 18,021 B `c90976fc` | 1 | VARIANT_LEDGER |
+| `atlas/ANA-109-CODA-GTLA` | 21 | — | — | ⚠ no stem manuscript; `paper_claim_ledger.md` 22,006 B `5f6565ae`<br>candidate manuscript `coda_gtla_monograph.md` 30,660 B `e13086c9` | 1 | VARIANT_LEDGER |
+| `atlas/ANA-110-CODA-PRIM-AXIOMATICS` | 17 | — | — | `paper.md` 146,112 B `3314e0bf` + `paper_claim_ledger.md` 38,059 B `ba3f9571` | 1 | VARIANT_LEDGER |
 | `atlas/ANA-200-SR-GR` | 30 | 94,201 B `d669694c` | 98,186 B `ea4a7626` | `big_bang_and_the_gtoc_universe_claim_ledger.md` 13,383 B `a085596e`<br>`constraint_closure_and_the_l1structure_of_physical_law_claim_ledger.md` 42,373 B `9c8080cd`<br>`constraint_closure_l1_toy_model_claim_ledger.md` 6,266 B `714af275` | 10 | CANONICAL_PAIR |
 | `atlas/ANA-300-TFQM` | 19 | 201,309 B `1e2e01ec` | 103,958 B `f316f291` | `paper_math_spine.json` 121,293 B `496efb84`<br>`paper_math_spine.md` 77,911 B `47b9b7b5` | 5 | CANONICAL_PAIR |
 | `atlas/ANA-301-QM-FROM-CLASSICAL-ACTION` | 16 | 33,702 B `f141cd42` | 11,114 B `03119c8b` | `paper_claim_ledger.yaml` 15,015 B `ade3c1cb` | 1 | CANONICAL_PAIR |
@@ -84,7 +84,7 @@ Sizes are blob sizes in bytes; `` `xxxxxxxx` `` = first 8 of blob SHA. "Search h
 
 1. **Canonical trio** `paper.md` + `paper_claim_ledger.md` + `paper_change_log.md`: 13 dirs (canonical 14 minus `ANA-200`, which lacks the change log). Extras inside canonical dirs: `ANA-000` also has `CONSOLIDATION_LEDGER.md` (12,268 B); `ANA-300` has `paper_math_spine.md`/`.json`; `ANA-301` has `paper_claim_ledger.yaml` beside the `.md`; `ANA-311` has `paper_claim_ledger.snippet.md`; `ANA-670` has `papers/` subdir + `computation_vision_ledger.json` + `import_ledger.jsonl`; `ANA-310` is *not* canonical at top level — its pair is nested in `paper/` (§4).
 2. **Stem pair** `<stem>.md` + `<stem>_claim_ledger.md` (+ usually `<stem>_change_log.md`, and `.tex`/`.pdf` for LGGR/CODA deposits): 19/21 variant dirs. This is the dominant non-canonical pattern (LGGR I–VIII, CODA 100–108/110, WDP main). A rename/copy to canonical names is mechanically well-defined for these *if* one-paper-per-ANA is the intent — but see multi-ledger and deposit-manifest fences below.
-3. **Stem mismatches (2):** `atlas/ANA-080-DDC/dda_trace_calculus_claim_ledger.md` (4,166 B) + `dda_trace_calculus_change_log.md`, but manuscript candidate is `discrete_deformation_calculus.md` (47,375 B) — no `dda_trace_calculus.md`. `atlas/ANA-109-CODA-GTLA/coda_gtla_claim_ledger.md` (22,006 B) + `coda_gtla_change_log.md`, manuscript is `coda_gtla_monograph.md` (30,660 B) — no `coda_gtla.md`.
+3. **Stem mismatches (2):** `atlas/ANA-080-DDC/dda_trace_calculus_claim_ledger.md` (4,166 B) + `dda_trace_calculus_change_log.md`, but manuscript candidate is `discrete_deformation_calculus.md` (47,375 B) — no `dda_trace_calculus.md`. `atlas/ANA-109-CODA-GTLA/paper_claim_ledger.md` (22,006 B) + `paper_change_log.md`, manuscript is `coda_gtla_monograph.md` (30,660 B) — no `coda_gtla.md`.
 4. **Orphan variant ledgers (no stem manuscript at top level):** `atlas/ANA-004-WDP/wd2_finite_distinction_carriers_and_history_escape_claim_ledger.md` (1,796 B, second ledger beside the 923,020 B main one) and `atlas/ANA-200-SR-GR/constraint_closure_l1_toy_model_claim_ledger.md` (6,266 B, beside canonical + 2 stem-paired variant ledgers). `ANA-200` is the only dir with canonical pair **and** multiple variant ledgers at top level (4 `*_claim_ledger.md` total).
 5. **Container pattern (6 dirs):** only `README.md` (except `ANA-999-FRONTIER`, which has no top-level file at all — just `000_general_riemann_hypothesis/` + `001_big_thing/`) plus numbered subpaper subdirs. No single top-level manuscript exists to rename; the paper unit is below ANA level.
 6. **Deposit packaging:** LGGR I–VIII / CODA dirs carry `LICENSE`, `MANIFEST.sha256`, `SHA256SUMS`, `zenodo_metadata.json`, `.tex`/`.pdf` alongside the stem pair — renaming the `.md` pair would desync deposit manifests/hashes unless regenerated. (Observation from listing only; manifest contents not read.)
@@ -96,7 +96,7 @@ Sizes are blob sizes in bytes; `` `xxxxxxxx` `` = first 8 of blob SHA. "Search h
 Established nested facts:
 
 - **Nested canonical pair, sizes verified:** `atlas/ANA-310-MUB6/paper/paper.md` (108,663 B, `398109ec`) + `paper/paper_claim_ledger.md` (75,247 B, `4a4a74a2`) + `paper/paper_change_log.md` (33,429 B). One level down from ANA top; this is MUB6's main pair.
-- **Nested canonical pair, sizes verified:** `atlas/ANA-008-PROJ-OBS/110_fiber_descent_and_observational_obstruction/paper.md` (22,460 B, `42aa00c6`) + `paper_claim_ledger.md` (9,944 B, `7e753df4`) + `paper_claim_ledger.canonical_refs.md` (17,297 B) + `paper_change_log.md` (1,600 B). The other 8 PROJ-OBS subdirs have stem-variant ledgers per search (e.g. `000_projection_obstruction/projection_obstruction_claim_ledger.md`, `070_.../claim_ledger.md` *and* `070_.../higher_cell_cochain_projection_and_retraction_dynamics_claim_ledger.md`).
+- **Nested canonical pair, sizes verified:** `atlas/ANA-008-PROJ-OBS/110_fiber_descent_and_observational_obstruction/paper.md` (22,460 B, `42aa00c6`) + `paper_claim_ledger.md` (9,944 B, `7e753df4`) + `paper_claim_ledger.canonical_refs.md` (17,297 B) + `paper_change_log.md` (1,600 B). The other 8 PROJ-OBS subdirs have stem-variant ledgers per search (e.g. `000_projection_obstruction/projection_obstruction_claim_ledger.md`, `070_.../claim_ledger.md` *and* `070_.../paper_claim_ledger.md`).
 - **Sub-papers inside canonical dirs (path+SHA only):** `ANA-300-TFQM/docs/{dynamics,ana_001_to_double_slit,ana_001_to_finite_qm_wdp,ana_001_to_everettian_qm}/paper{,_claim_ledger}.md` (4 pairs); `ANA-200-SR-GR/docs/two_ships/paper{,_claim_ledger}.md`; `ANA-669-CHALMERS/sources/{gerunds_reunion_astra,qm_path_integral_projection}/paper{,_claim_ledger}.md`; `ANA-670-MARK-TO-COMPUTATION/papers/{from_u0_to_computation,witnessed_difference_erasure}_paper{,_claim_ledger}.md` (stem-prefixed canonical suffix); `ANA-004-WDP/docs/authorization_incompleteness/paper.md` (no paired ledger in hits; nearby `sources/authorization_incompleteness_theory_claim_ledger.md`).
 - **Container nested ledgers (search hits):** `ANA-007-FIN-OBS-CALC` 16 hits across its 17 subdirs (incl. 3 `_support/history/previous_claim_ledger.md`); `ANA-008-PROJ-OBS` 10; `ANA-006-COGOPS` 3 (only 2 of 5 subdirs); `ANA-005-SMPLX` 1 (`000_normal_forms/atlas/atlas_claim_ledger.md`); `ANA-310-MUB6` 2 (nested pair + `manuscripts/mub6/mub6_claim_ledger.md`); `ANA-999-FRONTIER` 1 (`000_general_riemann_hypothesis/code/python/rh_claim_ledger.md` — under `code/python/`, not a paper dir).
 - **Every ANA dir has ≥1 `*claim_ledger*` hit somewhere** (41/41 by search), and non-ANA `atlas/documentation/anomalon_cosmos/claim_ledger.md` also exists. Bare `claim_ledger.md` (no stem) occurs nested in `ANA-000/levels/mssn/*/`, `ANA-008/070_.../`, `ANA-200/090_.../` + historical copies, `atlas/documentation/anomalon_cosmos/`.
@@ -105,7 +105,7 @@ Established nested facts:
 
 Counting method (same for all 4): a "first-cell ID row" is a Markdown table row whose first cell contains a backticked/bold ID-like token (first such token taken) (`[A-Z][A-Z0-9]*([-_][A-Z0-9]+)+` or bold `P01`-style). This counts band/planned/crosswalk rows too — it is a *format census*, not a validated claim count. Section breakdowns separate canonical registers from supplements/crosswalks. Contents were read for format/counts only; no claim's truth/status was audited.
 
-### 5.1 `atlas/ANA-000-ONE-ALEPH/paper_claim_ledger.md` — 140,486 B, blob `9e8acea7`, 705 lines
+### 5.1 `atlas/ANA-000-ALEPH/paper_claim_ledger.md` — 140,486 B, blob `9e8acea7`, 705 lines
 
 - Title is `# ANA-666 — Unified claim ledger`, not ANA-000: a consolidation of Parts I–III + VI–IX (One, Aleph, Aleph IR, IR/counterexample, Pre-Genesis `ANA-000-PREGEN`, S(n) `ANA-001-SN`, MSS-N `ANA-002-MSSN`, Genesis Atlas `ANA-003-GEN`), explicitly retaining original IDs/status vocabularies with `AuthorityEffect: None` and no promotion by consolidation.
 - **196 first-cell ID rows, 191 unique**; the 5 duplicates are exactly the `ANA002-{GRAM,CIRC,HOR,ENDO,BRIDGE}` band rows appearing twice (band table + crosswalk). 359 table rows total (name-index tables of Lean declaration names inflate this).

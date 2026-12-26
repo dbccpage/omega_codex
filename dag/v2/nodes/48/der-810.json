@@ -30,7 +30,7 @@
   ],
   "bucket": "DERIVED",
   "claim_role": "countermodel",
-  "code": "U0-CONTEXTUAL-MODELS",
+  "code": "Unpointed-CONTEXTUAL-MODELS",
   "defines_terms": [],
   "gate_status": "APPROVED",
   "holds_on": [

@@ -27,8 +27,8 @@ from unittest import mock
 
 from aleph_ir import corpus_pipeline, engine_client, index, ir
 
-REPO_ROOT = Path(__file__).resolve().parents[2]
-EXPORT_IR = Path(__file__).resolve().parents[2] / "fm" / "lean" / "AlephIR" / "ExportIR.lean"
+REPO_ROOT = Path(__file__).resolve().parents[3]
+EXPORT_IR = Path(__file__).resolve().parents[3] / "fm" / "lean" / "AlephIR" / "ExportIR.lean"
 MATHLIB_GROUP_DEFS = (
     REPO_ROOT
     / "fm"
@@ -652,10 +652,10 @@ class TestDualVerticalV1(unittest.TestCase):
             self.assertFalse(summary["module_reconciliation"]["Bad"]["complete"])
 
     def test_dv_r08_coda_consolidation_lean_targets_verified(self) -> None:
-        one_dir = REPO_ROOT / "atlas" / "ANA-000-ONE-ALEPH" / "lean4"
+        one_dir = REPO_ROOT / "atlas" / "ANA-000-ALEPH" / "lean4"
         # One/8.0.WitnessedDifference was deleted in PR #1584 consolidation;
         # its canonical owners are the fm WitnessedDifference modules.
-        self.assertFalse((one_dir / "One" / "8.0.WitnessedDifference.lean").exists())
+        self.assertFalse((one_dir / "AlephCore" / "8.0.WitnessedDifference.lean").exists())
         canonical_core = (
             REPO_ROOT
             / "fm" / "lean" / "Math" / "Imported" / "WitnessedDifference"
@@ -664,7 +664,7 @@ class TestDualVerticalV1(unittest.TestCase):
         self.assertTrue(canonical_core.is_file(), f"missing {canonical_core}")
         self.assertNotIn("sorry", canonical_core.read_text(encoding="utf-8"))
         targets = (
-            ("8.1.CodaPrimitiveAxiomatics", one_dir / "One" / "8.1.CodaPrimitiveAxiomatics.lean"),
+            ("8.1.CodaPrimitiveAxiomatics", one_dir / "AlephCore" / "8.1.CodaPrimitiveAxiomatics.lean"),
         )
         lakefile = (one_dir / "lakefile.toml").read_text(encoding="utf-8")
         for mod_name, path in targets:

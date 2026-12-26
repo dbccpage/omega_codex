@@ -19,7 +19,7 @@ The current paper is metric completion and midpoint enclosure. Reconciled its id
 Change log — paper
 ==================
 
-paper: coda_q.md
+paper: paper.md
 programme: 001_coda
 authority_effect: None
 
@@ -52,9 +52,9 @@ authority_effect: None
   * Formalized exact state defect bounds: normalized trace distance $D_{\mathrm{tr}}(\rho, \sigma) = \frac{1}{2}\|\rho - \sigma\|_1 = \max_{0 \le \Pi \le I_d} \operatorname{Tr}(\Pi(\rho - \sigma))$ with discrete dual witness $W = \Pi_+ - \Pi_-$ certifying zero duality gap.
   * Established strict finiteness fence against ungrounded continuum overclaims (infinite-dimensional $C^*$-algebras, continuous spatial fields, continuous path integrals remain unadmitted Q-debts).
 * **Claim Hygiene & Hype Excision:**
-  * Excised all forbidden hype verbs ("proves", "merely", "guarantees") across `coda_q.md` and `coda_q_core.py`.
+  * Excised all forbidden hype verbs ("proves", "merely", "guarantees") across `paper.md` and `coda_q_core.py`.
   * Confirmed zero deprecated "General Theory" phrases throughout package.
-* **Claim Ledger Refinement (`coda_q_claim_ledger.md`):**
+* **Claim Ledger Refinement (`paper_claim_ledger.md`):**
   * Attached explicit hypotheses and exact discrete bounds to QM residual-density claims (`Q-A8t`–`Q-A8ad`) and `Q-A10`.
   * Registered `Q-A10a` (discrete projector scoping), `Q-A10b` (exact state defect bounds), and `Q-A10c` (continuum non-promotion fence).
 * **Package Infrastructure & Verification:**

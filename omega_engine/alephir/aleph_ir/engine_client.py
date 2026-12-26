@@ -57,7 +57,7 @@ def locate_engine_binary(explicit: Path | str | None = None) -> Path:
         if candidate.is_file():
             return candidate
         raise EngineClientError("missing-binary", str(candidate))
-    repo_root = Path(__file__).resolve().parents[2]
+    repo_root = Path(__file__).resolve().parents[3]
     exe = "aleph-ir.exe" if os.name == "nt" else "aleph-ir"
     for profile in ("release", "debug"):
         candidate = repo_root / "src" / "alephir" / "target" / profile / exe

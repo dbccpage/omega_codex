@@ -1,4 +1,4 @@
-"""Replay the finite examples in coda.md, optionally recording exact JSON."""
+"""Replay the finite examples in paper.md, optionally recording exact JSON."""
 
 import json
 from argparse import ArgumentParser

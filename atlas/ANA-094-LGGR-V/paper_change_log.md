@@ -388,7 +388,7 @@ purging either:
 ## v1.0.0 (2026-09-13) — Consolidation into LGGR Foundational Series
 
 * **Relocation to Foundational Series:** Moved package from `002_projection_obstruction/029_local_green_global_red` to `001_finite_obstruction_calculus/012_local_green_global_red_foundational_series/parts/lggr_v_local_green_global_red` as Part V of the unified master monograph.
-* **Canonical document naming:** Renamed primary documents to `lggr_v_local_green_global_red.md`, `lggr_v_local_green_global_red_claim_ledger.md`, and `lggr_v_local_green_global_red_change_log.md`.
+* **Canonical document naming:** Renamed primary documents to `paper.md`, `paper_claim_ledger.md`, and `paper_change_log.md`.
 * **Cross-reference synchronization:** Reconciled series paths and sibling metadata links.
 
 ## Local repair (2026-10-09) — rational Minkowski identities, no version bump
@@ -409,7 +409,7 @@ purging either:
 
 ## v1.3.2 (2026-10-15) — release metadata, link, and prose hygiene synchronization
 
-* Synchronized release date (`2026-10-15`) and version (`1.3.2`) across `lggr_v_local_green_global_red.md`, `manifest.json`, `README.md`, `pyproject.toml`, `zenodo_metadata.json`, `.zenodo.json`, `lggr_v_local_green_global_red_claim_ledger.md`, and `lggr_v_local_green_global_red_change_log.md`.
+* Synchronized release date (`2026-10-15`) and version (`1.3.2`) across `paper.md`, `manifest.json`, `README.md`, `pyproject.toml`, `zenodo_metadata.json`, `.zenodo.json`, `paper_claim_ledger.md`, and `paper_change_log.md`.
 * Replaced relative Markdown file links in the manuscript header with inline code identifiers and removed internal governance boilerplate.
 * Rebuilt `lggr_v_local_green_global_red.tex`, `lggr_v_local_green_global_red.pdf`, `MANIFEST.sha256`, `SHA256SUMS`, and `lggr_v_local_green_global_red_2026-10-15.zip`.
 

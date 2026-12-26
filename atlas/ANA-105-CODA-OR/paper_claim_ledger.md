@@ -1,10 +1,10 @@
 # Claim Ledger — CODA-OR: Omniversal Re-Presentation — Re-Presentations Transport Rules
 
 **Paper Key:** `000_coda/or/000_coda_or`  
-**Paper Identity:** `CODA-OR` (`coda_or.md`, canonical version: `v1.0 Pre-Print`, status: `first public preprint`)  
+**Paper Identity:** `CODA-OR` (`paper.md`, canonical version: `v1.0 Pre-Print`, status: `first public preprint`)  
 **Authority:** None.
 
-This ledger catalogs every definition, theorem, and scope fence in the canonical CODA-OR preprint (`coda_or.md`). Claims are organized around the actual manuscript statements (Definitions **OR-D1–OR-D4** and Theorems **OR-T1–OR-T8**). A historical mapping appendix preserves legacy GTOR identifiers and documents out-of-scope research obligations.
+This ledger catalogs every definition, theorem, and scope fence in the canonical CODA-OR preprint (`paper.md`). Claims are organized around the actual manuscript statements (Definitions **OR-D1–OR-D4** and Theorems **OR-T1–OR-T8**). A historical mapping appendix preserves legacy GTOR identifiers and documents out-of-scope research obligations.
 
 ---
 
@@ -31,7 +31,7 @@ This ledger catalogs every definition, theorem, and scope fence in the canonical
 
 ## 2. Appendix: Historical GTOR Mapping & Research Obligations
 
-This appendix documents legacy claims (GTOR-01 through GTOR-21) from earlier drafting cycles. Items outside the scope of the finite manuscript (`coda_or.md`) are explicitly recorded as unmechanized research obligations with No operational authority is conferred.
+This appendix documents legacy claims (GTOR-01 through GTOR-21) from earlier drafting cycles. Items outside the scope of the finite manuscript (`paper.md`) are explicitly recorded as unmechanized research obligations with No operational authority is conferred.
 
 | Legacy ID | Mapping to OR Claim | Scope / Status in Supplied Package | Explicit Obligation / Boundary Note |
 | :--- | :--- | :--- | :--- |

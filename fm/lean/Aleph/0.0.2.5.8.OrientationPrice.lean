@@ -12,7 +12,7 @@ open WitnessedDifference.LocatedCellPrices (UniqueChoiceBool)
 /-- The existence of a pointed-initial orientation for each given
 object has a smaller scope than uniform selection of output data. -/
 theorem per_object_orientation_iff_unique_choice_bool :
-    (∀ p : U0, ∃ a : p.H, localBill (orient p a)) ↔ UniqueChoiceBool := by
+    (∀ p : Unpointed, ∃ a : p.H, localBill (orient p a)) ↔ UniqueChoiceBool := by
   constructor
   · intro orientAll
     obtain ⟨a, localModel⟩ := orientAll propModel

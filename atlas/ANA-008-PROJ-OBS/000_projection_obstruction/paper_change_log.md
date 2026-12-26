@@ -36,7 +36,7 @@ Not a release. Deposit hashes, the PDF, and the TeX were not regenerated.
 
 - Reconstruct canonical `omega_codex/atlas/archive/projection_obstruction/projection_obstruction_paper` from `TFQM/main@8a8c0e14e` (`v6.9.26` repaired release) plus the `projection_obstruction_taylor_review` two-qubit QPU hardware protocol (`docs/republication_evidence/qpu_protocol.md`, `qpu_plan.json`, `code/republication/qpu_experiment.py`) with zero duplicate scripts.
 - Consolidate both Python (`code/` + `code/republication/`) and Rust (`code/rust/entropy_taylor.rs`, `code/rust/graph_state_timing.rs`, `code/rust/README.md`) verification sources under `code/`; cross-check offline Rust builds against `anomalon`'s `linear_algebra` (`hermitian_eigen.rs`) reproducing `entropy_sweep.csv` and `graph_state_timing.csv` byte-for-byte.
-- Align `PO-RIP-08` Claim Hygiene phrasing in §6.4–§6.5 (`projection_obstruction.md`), fix the Markdown table breaks in `projection_obstruction_claim_ledger.md`, add `verify_evidence.py` / `code/rust/` / `qpu_plan.json` regression checks in `code/tests/test_republication_review_regressions.py`, update path bindings across `verify_deposit.py`, `code/republication/`, `code/tests/test_signed_cut_purity.py`, `docs/claim_dependencies.json`, ledgers, `README.md`, `code/README.md`, and PRA manuscript, regenerate `projection_obstruction.tex` and `docs/physical_review_a/manuscript.tex` with Pandoc 3.7.0.2, and rebuild `projection_obstruction.pdf` and `docs/physical_review_a/manuscript.pdf` with Tectonic 0.17.0 (retaining upstream `8a8c0e14e` ReportLab `cycle_comparison.pdf` as documented in `docs/pdf_build_receipt.md`).
+- Align `PO-RIP-08` Claim Hygiene phrasing in §6.4–§6.5 (`paper.md`), fix the Markdown table breaks in `paper_claim_ledger.md`, add `verify_evidence.py` / `code/rust/` / `qpu_plan.json` regression checks in `code/tests/test_republication_review_regressions.py`, update path bindings across `verify_deposit.py`, `code/republication/`, `code/tests/test_signed_cut_purity.py`, `docs/claim_dependencies.json`, ledgers, `README.md`, `code/README.md`, and PRA manuscript, regenerate `projection_obstruction.tex` and `docs/physical_review_a/manuscript.tex` with Pandoc 3.7.0.2, and rebuild `projection_obstruction.pdf` and `docs/physical_review_a/manuscript.pdf` with Tectonic 0.17.0 (retaining upstream `8a8c0e14e` ReportLab `cycle_comparison.pdf` as documented in `docs/pdf_build_receipt.md`).
 - Register all five recent claim rows in Markdown, YAML, dependency inventory and both independent disposition maps; retain general written proofs as non-executable claims.
 - Correct the cancellation-window initial state and horizon; independently derive its coefficients through eighth order from Hamiltonian amplitudes.
 - Reject malformed covering-edge witness values, including NaN, infinite bounds and substring forgeries; add eight negative controls.
@@ -193,10 +193,10 @@ mathematical result, full-profile certification, or external publication.
 - Decoupled the exploratory zero-container relational spacetime, emergent Lorentz causality,
   and Regge holonomy research program into dedicated standalone paper package
   `zero_container_relational_spacetime_and_witness_holonomy`.
-- Restored `projection_obstruction.md` strictly to its core mathematical physics scope:
+- Restored `paper.md` strictly to its core mathematical physics scope:
   short-time projection obstruction, boundary tangent-cone geometry, and Lieb-Robinson
   Duhamel prediction bounds.
-- Excised Section 8 and claims V70-V73 from `projection_obstruction.md`, claim ledgers,
+- Excised Section 8 and claims V70-V73 from `paper.md`, claim ledgers,
   and verification harnesses, ensuring zero category smuggling and strict adherence
   to claim hygiene.
 
@@ -474,7 +474,7 @@ No theorem, proof, or claim status changed.
 
 ### In-house programme names removed from reader-facing text
 
-`projection_obstruction.md` and `README.md` no longer use the names of the
+`paper.md` and `README.md` no longer use the names of the
 in-house programme and its frameworks. Each sentence was rewritten by hand to
 say what the name stood for:
 

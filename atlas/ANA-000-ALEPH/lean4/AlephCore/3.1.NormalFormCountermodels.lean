@@ -1,6 +1,6 @@
-import One.«1.0.Core»
-import One.«1.1.Aleph»
-import One.«3.0.RepairBoundaries»
+import AlephCore.«1.0.Core»
+import AlephCore.«1.1.Aleph»
+import AlephCore.«3.0.RepairBoundaries»
 
 /-!
 # Normal-form countermodels
@@ -10,7 +10,7 @@ RREF and Boolean union closure. This consolidates the staged PR #1509 work.
 -/
 set_option autoImplicit false
 
-namespace One.DifferentialAudit
+namespace AlephCore.DifferentialAudit
 
 /-! ## D1. RREF certificate structure (gemini.md N1, verbatim shapes) -/
 
@@ -586,7 +586,7 @@ theorem clip_not_injective_at_top (t : Nat) :
 
 /-! ## E. Below Mark: forced vs sufficient vs primitive vs host -/
 
-/-- Lift/forget terms are the owner's `One.Dual.Words.Term`/`value`;
+/-- Lift/forget terms are the owner's `AlephCore.Dual.Words.Term`/`value`;
 the staged parallel `UTerm` grammar is deleted. Distinction: the
 owner grammar also has `lit`, so a term may depend on neither input;
 depends-on-at-most-one and no-pairing are unchanged. This is a
@@ -594,12 +594,12 @@ statement about THIS signature (unary lift/forget only, no binary
 constructor/diagonal); it does not by itself establish independence
 of any four proposed sub-Mark mechanisms. -/
 theorem term_depends_one {X : Type} (L F : X → X)
-    (t : One.Dual.Words.Term X) :
-    (∀ x y y', One.Dual.Words.value L F x y t =
-      One.Dual.Words.value L F x y' t) ∨
-    (∀ x x' y, One.Dual.Words.value L F x y t =
-      One.Dual.Words.value L F x' y t) := by
-  cases One.Dual.Words.unary L F t with
+    (t : AlephCore.Dual.Words.Term X) :
+    (∀ x y y', AlephCore.Dual.Words.value L F x y t =
+      AlephCore.Dual.Words.value L F x y' t) ∨
+    (∀ x x' y, AlephCore.Dual.Words.value L F x y t =
+      AlephCore.Dual.Words.value L F x' y t) := by
+  cases AlephCore.Dual.Words.unary L F t with
   | inl h => exact Or.inl h
   | inr h => exact Or.inr (fun x x' y => h y x x')
 
@@ -608,12 +608,12 @@ with two distinct points: the owner's `noPair`, transported. The
 two-point hypothesis is essential: on a subsingleton pairing is
 vacuous. -/
 theorem term_no_injective_pair {X Y : Type} (L F : X → X)
-    (t : One.Dual.Words.Term X) (pair : X → Y) (a b : X) (hab : a ≠ b)
+    (t : AlephCore.Dual.Words.Term X) (pair : X → Y) (a b : X) (hab : a ≠ b)
     (hinj : ∀ x y x' y',
-      pair (One.Dual.Words.value L F x y t) =
-        pair (One.Dual.Words.value L F x' y' t) →
+      pair (AlephCore.Dual.Words.value L F x y t) =
+        pair (AlephCore.Dual.Words.value L F x' y' t) →
       x = x' ∧ y = y') : False :=
-  One.Dual.Words.noPair L F t a b hab
+  AlephCore.Dual.Words.noPair L F t a b hab
     (fun x y u v h => hinj x y u v (congrArg pair h))
 
 /-- Retraction without commutation (the audited example shape), and the
@@ -678,16 +678,16 @@ theorem natural_reader_iff_nonempty (S : Type) :
     exact ⟨fun _ a => a s, fun _ _ _ _ => rfl⟩
 
 /-- Owner transport: a natural reader exists on the owner's Mark
-(`One.Fence.Mark = Unit`) and none, natural or not, on the empty
-carrier. `One.Kernel.mark_no_witnessed` is the distinction-side
+(`AlephCore.Fence.Mark = Unit`) and none, natural or not, on the empty
+carrier. `AlephCore.Kernel.mark_no_witnessed` is the distinction-side
 statement of the same boundary. -/
 theorem reader_mark_empty :
-    (∃ r : Read One.Fence.Mark, Natural r) ∧
+    (∃ r : Read AlephCore.Fence.Mark, Natural r) ∧
     ¬ Nonempty (Read Empty) ∧
-    ¬ Nonempty (One.Kernel.Witnessed One.Fence.Mark) :=
-  ⟨(natural_reader_iff_nonempty One.Fence.Mark).mpr ⟨One.Fence.token⟩,
+    ¬ Nonempty (AlephCore.Kernel.Witnessed AlephCore.Fence.Mark) :=
+  ⟨(natural_reader_iff_nonempty AlephCore.Fence.Mark).mpr ⟨AlephCore.Fence.token⟩,
    fun ⟨r⟩ => no_reader_empty_at_all r,
-   One.Kernel.mark_no_witnessed⟩
+   AlephCore.Kernel.mark_no_witnessed⟩
 
 /-- Apartness laws are independent in finite models:
 (1) irrefl + symm does not imply cotrans (symmetrized single edge on
@@ -708,8 +708,8 @@ def edgeSym : Tri → Tri → Prop
   | _, _ => False
 
 theorem edgeSym_irrefl_symm_not_cotrans :
-    One.Kernel.Irrefl edgeSym ∧
-    One.Kernel.Symm edgeSym ∧
+    AlephCore.Kernel.Irrefl edgeSym ∧
+    AlephCore.Kernel.Symm edgeSym ∧
     ¬ Cotrans edgeSym := by
   refine ⟨fun x => by cases x <;> simp [edgeSym],
     fun x y h => by cases x <;> cases y <;> simp_all [edgeSym], ?_⟩
@@ -723,8 +723,8 @@ def edgeDir : Bool → Bool → Prop
   | _, _ => False
 
 theorem edgeDir_irrefl_cotrans_not_symm :
-    One.Kernel.Irrefl edgeDir ∧ Cotrans edgeDir ∧
-    ¬ One.Kernel.Symm edgeDir := by
+    AlephCore.Kernel.Irrefl edgeDir ∧ Cotrans edgeDir ∧
+    ¬ AlephCore.Kernel.Symm edgeDir := by
   refine ⟨fun x => by cases x <;> simp [edgeDir], ?_, ?_⟩
   · intro x y h z
     cases x <;> cases y <;> cases z <;> simp_all [edgeDir]
@@ -734,8 +734,8 @@ theorem edgeDir_irrefl_cotrans_not_symm :
 def apartFst (x y : Bool × Bool) : Prop := x.1 ≠ y.1
 
 theorem apartFst_cotrans_not_tight :
-    One.Kernel.Irrefl apartFst ∧
-    One.Kernel.Symm apartFst ∧
+    AlephCore.Kernel.Irrefl apartFst ∧
+    AlephCore.Kernel.Symm apartFst ∧
     Cotrans apartFst ∧
     ¬ (∀ x y, ¬ apartFst x y → x = y) := by
   refine ⟨fun x h => h rfl, fun _ _ h => Ne.symm h, ?_, ?_⟩
@@ -1053,7 +1053,7 @@ theorem verify_rejection_not_no_cert :
     fun row hrow => by simp at hrow; subst hrow; rfl⟩⟩
 
 /-- The owner's word normal form, observational vs algebraic:
-`One.Dual.Words.norm` exists for every word unconditionally, and
+`AlephCore.Dual.Words.norm` exists for every word unconditionally, and
 `allModels` says equality of normal forms is exactly agreement in
 every lift/forget model (the algebraic/free reading). Agreement in
 one model is weaker: `succ`/`pred` on `Nat` identifies `[down]` with
@@ -1061,19 +1061,19 @@ one model is weaker: `succ`/`pred` on `Nat` identifies `[down]` with
 normal form is conditional on the model class, not on one
 observation. -/
 theorem word_norm_observational_vs_algebraic :
-    (∀ w : List One.Dual.Words.Op, ∃ p : One.Dual.Words.NF,
-      p = One.Dual.Words.norm w) ∧
-    (∀ u v : List One.Dual.Words.Op,
-      One.Dual.Words.norm u = One.Dual.Words.norm v ↔
+    (∀ w : List AlephCore.Dual.Words.Op, ∃ p : AlephCore.Dual.Words.NF,
+      p = AlephCore.Dual.Words.norm w) ∧
+    (∀ u v : List AlephCore.Dual.Words.Op,
+      AlephCore.Dual.Words.norm u = AlephCore.Dual.Words.norm v ↔
         ∀ (Y : Type) (l f : Y → Y), (∀ x, f (l x) = x) →
-          ∀ x, One.Dual.Words.eval l f u x =
-            One.Dual.Words.eval l f v x) ∧
-    One.Dual.Words.eval Nat.succ Nat.pred [One.Dual.Words.Op.down] 0 =
-      One.Dual.Words.eval Nat.succ Nat.pred [] 0 ∧
-    One.Dual.Words.norm [One.Dual.Words.Op.down] ≠
-      One.Dual.Words.norm [] :=
-  ⟨fun w => ⟨One.Dual.Words.norm w, rfl⟩,
-   fun u v => One.Dual.Words.allModels u v,
+          ∀ x, AlephCore.Dual.Words.eval l f u x =
+            AlephCore.Dual.Words.eval l f v x) ∧
+    AlephCore.Dual.Words.eval Nat.succ Nat.pred [AlephCore.Dual.Words.Op.down] 0 =
+      AlephCore.Dual.Words.eval Nat.succ Nat.pred [] 0 ∧
+    AlephCore.Dual.Words.norm [AlephCore.Dual.Words.Op.down] ≠
+      AlephCore.Dual.Words.norm [] :=
+  ⟨fun w => ⟨AlephCore.Dual.Words.norm w, rfl⟩,
+   fun u v => AlephCore.Dual.Words.allModels u v,
    rfl, by decide⟩
 
 /-! ## Physics boundaries: Bell / PR / Tsirelson / flat path -/
@@ -1527,66 +1527,66 @@ theorem rref_uniqueness_of_obligation
     c₁.resultWidth c₂.resultWidth
     (rowEquivalent_length hderiv).symm hspan
 
-end One.DifferentialAudit
+end AlephCore.DifferentialAudit
 
-#print axioms One.DifferentialAudit.cert_iff_contract
-#print axioms One.DifferentialAudit.rref_sep_wellformed_not_shape
-#print axioms One.DifferentialAudit.rref_sep_shape_not_wellformed
-#print axioms One.DifferentialAudit.rref_sep_rowEquiv_not_wellformed
-#print axioms One.DifferentialAudit.rref_sep_rowEquiv_not_shape
-#print axioms One.DifferentialAudit.rref_sep_uniqueness
-#print axioms One.DifferentialAudit.rref_derivation_not_canonical
-#print axioms One.DifferentialAudit.rref_algorithm_to_cert
-#print axioms One.DifferentialAudit.rref_certs_to_algorithm
-#print axioms One.DifferentialAudit.verifyRREF_sound
-#print axioms One.DifferentialAudit.rref_sep_verification
-#print axioms One.DifferentialAudit.inU_length_of_generators
-#print axioms One.DifferentialAudit.union_closure_contract
-#print axioms One.DifferentialAudit.min_succ_mul_owner
-#print axioms One.DifferentialAudit.reader_mark_empty
-#print axioms One.DifferentialAudit.sepA_isMaximal
-#print axioms One.DifferentialAudit.sepB_isMaximal
-#print axioms One.DifferentialAudit.sep_no_common_upper_bound
-#print axioms One.DifferentialAudit.sep_maximal_not_greatest
-#print axioms One.DifferentialAudit.eq_greatest_opposite_order
-#print axioms One.DifferentialAudit.maximal_vs_greatest_contract
-#print axioms One.DifferentialAudit.naive_maximal_not_congruence
-#print axioms One.DifferentialAudit.flip_no_measure
-#print axioms One.DifferentialAudit.chsh_contract
-#print axioms One.DifferentialAudit.ragged_add_truncates
-#print axioms One.DifferentialAudit.oob_steps_are_identity
-#print axioms One.DifferentialAudit.scale_by_zero_would_collapse
-#print axioms One.DifferentialAudit.shape_admits_ragged
-#print axioms One.DifferentialAudit.shape_not_unique_rowcount
-#print axioms One.DifferentialAudit.shape_not_unique_same_dims
-#print axioms One.DifferentialAudit.rowEquivalent_length
-#print axioms One.DifferentialAudit.inU_width_leak
-#print axioms One.DifferentialAudit.inU_no_complement
-#print axioms One.DifferentialAudit.min_mul_min_all
-#print axioms One.DifferentialAudit.clip_sub_fails
-#print axioms One.DifferentialAudit.term_depends_one
-#print axioms One.DifferentialAudit.term_no_injective_pair
-#print axioms One.DifferentialAudit.commutation_of_image_preserving
-#print axioms One.DifferentialAudit.retraction_without_commutation
-#print axioms One.DifferentialAudit.no_reader_empty_at_all
-#print axioms One.DifferentialAudit.natural_reader_iff_nonempty
-#print axioms One.DifferentialAudit.edgeSym_irrefl_symm_not_cotrans
-#print axioms One.DifferentialAudit.edgeDir_irrefl_cotrans_not_symm
-#print axioms One.DifferentialAudit.apartFst_cotrans_not_tight
-#print axioms One.DifferentialAudit.orientation_lost_by_symmetrization
-#print axioms One.DifferentialAudit.sep_no_greatest
-#print axioms One.DifferentialAudit.sepA_maximal
-#print axioms One.DifferentialAudit.naive_repair_three_elements
-#print axioms One.DifferentialAudit.chsh_deterministic_bound
-#print axioms One.DifferentialAudit.pr_chsh_four
-#print axioms One.DifferentialAudit.pr_no_signalling
-#print axioms One.DifferentialAudit.flat_twin_discrepancy
-#print axioms One.DifferentialAudit.observational_maximal_not_algebraic
-#print axioms One.DifferentialAudit.conditional_uniqueness_not_existence
-#print axioms One.DifferentialAudit.rref_conditional_uniqueness
-#print axioms One.DifferentialAudit.verify_rejection_not_no_cert
-#print axioms One.DifferentialAudit.word_norm_observational_vs_algebraic
-#print axioms One.DifferentialAudit.spanW_rowEquivalent
-#print axioms One.DifferentialAudit.rref_uniqueness_of_obligation
-#print axioms One.DifferentialAudit.spanW_rowStep
-#print axioms One.DifferentialAudit.rowStep_length_ge
+#print axioms AlephCore.DifferentialAudit.cert_iff_contract
+#print axioms AlephCore.DifferentialAudit.rref_sep_wellformed_not_shape
+#print axioms AlephCore.DifferentialAudit.rref_sep_shape_not_wellformed
+#print axioms AlephCore.DifferentialAudit.rref_sep_rowEquiv_not_wellformed
+#print axioms AlephCore.DifferentialAudit.rref_sep_rowEquiv_not_shape
+#print axioms AlephCore.DifferentialAudit.rref_sep_uniqueness
+#print axioms AlephCore.DifferentialAudit.rref_derivation_not_canonical
+#print axioms AlephCore.DifferentialAudit.rref_algorithm_to_cert
+#print axioms AlephCore.DifferentialAudit.rref_certs_to_algorithm
+#print axioms AlephCore.DifferentialAudit.verifyRREF_sound
+#print axioms AlephCore.DifferentialAudit.rref_sep_verification
+#print axioms AlephCore.DifferentialAudit.inU_length_of_generators
+#print axioms AlephCore.DifferentialAudit.union_closure_contract
+#print axioms AlephCore.DifferentialAudit.min_succ_mul_owner
+#print axioms AlephCore.DifferentialAudit.reader_mark_empty
+#print axioms AlephCore.DifferentialAudit.sepA_isMaximal
+#print axioms AlephCore.DifferentialAudit.sepB_isMaximal
+#print axioms AlephCore.DifferentialAudit.sep_no_common_upper_bound
+#print axioms AlephCore.DifferentialAudit.sep_maximal_not_greatest
+#print axioms AlephCore.DifferentialAudit.eq_greatest_opposite_order
+#print axioms AlephCore.DifferentialAudit.maximal_vs_greatest_contract
+#print axioms AlephCore.DifferentialAudit.naive_maximal_not_congruence
+#print axioms AlephCore.DifferentialAudit.flip_no_measure
+#print axioms AlephCore.DifferentialAudit.chsh_contract
+#print axioms AlephCore.DifferentialAudit.ragged_add_truncates
+#print axioms AlephCore.DifferentialAudit.oob_steps_are_identity
+#print axioms AlephCore.DifferentialAudit.scale_by_zero_would_collapse
+#print axioms AlephCore.DifferentialAudit.shape_admits_ragged
+#print axioms AlephCore.DifferentialAudit.shape_not_unique_rowcount
+#print axioms AlephCore.DifferentialAudit.shape_not_unique_same_dims
+#print axioms AlephCore.DifferentialAudit.rowEquivalent_length
+#print axioms AlephCore.DifferentialAudit.inU_width_leak
+#print axioms AlephCore.DifferentialAudit.inU_no_complement
+#print axioms AlephCore.DifferentialAudit.min_mul_min_all
+#print axioms AlephCore.DifferentialAudit.clip_sub_fails
+#print axioms AlephCore.DifferentialAudit.term_depends_one
+#print axioms AlephCore.DifferentialAudit.term_no_injective_pair
+#print axioms AlephCore.DifferentialAudit.commutation_of_image_preserving
+#print axioms AlephCore.DifferentialAudit.retraction_without_commutation
+#print axioms AlephCore.DifferentialAudit.no_reader_empty_at_all
+#print axioms AlephCore.DifferentialAudit.natural_reader_iff_nonempty
+#print axioms AlephCore.DifferentialAudit.edgeSym_irrefl_symm_not_cotrans
+#print axioms AlephCore.DifferentialAudit.edgeDir_irrefl_cotrans_not_symm
+#print axioms AlephCore.DifferentialAudit.apartFst_cotrans_not_tight
+#print axioms AlephCore.DifferentialAudit.orientation_lost_by_symmetrization
+#print axioms AlephCore.DifferentialAudit.sep_no_greatest
+#print axioms AlephCore.DifferentialAudit.sepA_maximal
+#print axioms AlephCore.DifferentialAudit.naive_repair_three_elements
+#print axioms AlephCore.DifferentialAudit.chsh_deterministic_bound
+#print axioms AlephCore.DifferentialAudit.pr_chsh_four
+#print axioms AlephCore.DifferentialAudit.pr_no_signalling
+#print axioms AlephCore.DifferentialAudit.flat_twin_discrepancy
+#print axioms AlephCore.DifferentialAudit.observational_maximal_not_algebraic
+#print axioms AlephCore.DifferentialAudit.conditional_uniqueness_not_existence
+#print axioms AlephCore.DifferentialAudit.rref_conditional_uniqueness
+#print axioms AlephCore.DifferentialAudit.verify_rejection_not_no_cert
+#print axioms AlephCore.DifferentialAudit.word_norm_observational_vs_algebraic
+#print axioms AlephCore.DifferentialAudit.spanW_rowEquivalent
+#print axioms AlephCore.DifferentialAudit.rref_uniqueness_of_obligation
+#print axioms AlephCore.DifferentialAudit.spanW_rowStep
+#print axioms AlephCore.DifferentialAudit.rowStep_length_ge

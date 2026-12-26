@@ -26,5 +26,5 @@ The axiom census covers explicit public source declarations in the three
 last-literal modules, including all 74 declarations listed as pending in
 the original receipt. The original reference-only sweep and the earlier
 failed elaboration retain their own evidence. The failed
-[Lean elaboration log](evidence/superseded/llr-laws2-contains-sorryAx.txt)
+[Lean elaboration log](evidence/superseded/llr_laws2_contains_sorry_ax.txt)
 is superseded.

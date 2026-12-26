@@ -27,7 +27,7 @@
     {
       "content_sha256": "c97f371acd2242aff863aca5659ca4cd703902809c853f6c78f278c131ee2b6d",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/U0/InterpreterLimits.lean",
+      "path": "fm/lean/AnomalonCosmos/Unpointed/InterpreterLimits.lean",
       "role": "secondary_lean_source"
     },
     {

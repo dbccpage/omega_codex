@@ -188,7 +188,7 @@ adjust rather than expect compatibility:
   `obstruction` is a `CheckedObstructionRecord`, not a claimed
   `ObstructionRecord`; a `vacuous` field was added and the empty carrier
   now factors vacuously instead of refusing; construction enforces the
-  exactly-one/flag-consistency invariants above.
+  exactly-AlephCore/flag-consistency invariants above.
 - **Witness sentinel**: missing obstruction witnesses are the `MISSING`
   sentinel, not `None` (`None` is a present value).
 - **Terminology/status**: `verified` is gone (shape-complete /

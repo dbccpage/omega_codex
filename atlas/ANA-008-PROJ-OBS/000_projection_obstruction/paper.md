@@ -3765,7 +3765,7 @@ The companion software and formalization archive (`PO-000`, release `6.9.26`, Py
 
 The package consists of the following components:
 
-- **Manuscript and Claim Ledgers:** `projection_obstruction.md`, together with the structured claim ledgers `projection_obstruction_claim_ledger.md`, `projection_obstruction_claim_ledger.yaml`, `docs/claim_dependencies.json`, and `projection_obstruction_change_log.md`.
+- **Manuscript and Claim Ledgers:** `paper.md`, together with the structured claim ledgers `paper_claim_ledger.md`, `paper_claim_ledger.yaml`, `docs/claim_dependencies.json`, and `paper_change_log.md`.
 - **Lean 4 Formalization Suite (25 `.lean` files in `lean4/`):**
   - *Signed cut-cycle sign products (Lean 4.35.0, `Std` only; v6.9.26):* `lean4/SignedCutCycle.lean` proves `SignedCutCycle.signProduct_append`, `sameProductOfAgreeingCycles`, `agreementBelowShortestChangedCycle`, and `signProduct_pair_cancels`. The first three state that integer-valued sign products agree on the concatenation of a supplied list of edge-index lists whenever they agree on each listed list. The fourth deletes one supplied repeated edge when that sign squares to 1. The graph, simple-cycle predicate, cycle decomposition, the general reduction $s_e^{m_e}=s_e^{m_e\bmod 2}$, and analytic coefficient of §6.6.1 are written proofs. Axiom reports (`propext` only) are recorded in `lean4/signed_cut_cycle_census.json`.
   - *Supplemental real/normed bounds (Lean 4.35.0, pinned Mathlib):* `lean4/ProjectionBounds.lean`, `lean4/ProjectionCensus.lean`, and `lean4/projection_lakefile.lean`, with the 20-theorem census described under "Supplemental formalization" below.

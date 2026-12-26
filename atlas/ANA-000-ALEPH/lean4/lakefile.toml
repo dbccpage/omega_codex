@@ -1,33 +1,37 @@
-name = "OneReading"
+name = "AlephCoreReading"
 version = "0.1.0"
-defaultTargets = ["One"]
+defaultTargets = ["AlephCore"]
 
 [[lean_lib]]
-name = "One"
+name = "AlephCore"
 roots = [
-  "One",
-  "One.«000_FoundationalEquivalences»",
-  "One.«010_TwoRulesObstructionAlgebra»",
-  "One.«020_LiftForgetAndOperadBoundaries»",
-  "One.«030_HostCommitmentsAndBoundary»",
-  "One.«0.1.PreGenesisBridge»",
-  "One.«1.3.ComponentBoundary»",
-  "One.«1.6.DemandRelativeElimination»",
-  "One.«1.7.ListedRecon»",
-  "One.«1.8.CapacityGenerator»",
-  "One.«1.9.ErasureLedger»",
-  "One.«4.0.ConstructiveSynthesis»",
-  "One.«5.4.SnSyntaxDescent»",
-  "One.«5.5.CarrierAndMirror»",
-  "One.«6.0.MssnAlgebraAndQuantum»",
-  "One.«6.1.MssnTopologyAndSyntax»",
-  "One.«7.0.GenesisGroundAndFibers»",
-  "One.«7.1.GenesisCapacityAndHorizon»",
-  "One.«7.2.GenesisGluingAndBell»",
-  "One.«7.3.GenesisAuthAndWdp»",
-  "One.«7.4.GenesisPrimitives»",
-  "One.«8.1.CodaPrimitiveAxiomatics»",
+  "AlephCore",
+  "AlephCore.«000_FoundationalEquivalences»",
+  "AlephCore.«010_TwoRulesObstructionAlgebra»",
+  "AlephCore.«020_LiftForgetAndOperadBoundaries»",
+  "AlephCore.«030_HostCommitmentsAndBoundary»",
+  "AlephCore.«0.1.PreGenesisBridge»",
+  "AlephCore.«1.3.ComponentBoundary»",
+  "AlephCore.«1.6.DemandRelativeElimination»",
+  "AlephCore.«1.7.ListedRecon»",
+  "AlephCore.«1.8.CapacityGenerator»",
+  "AlephCore.«1.9.ErasureLedger»",
+  "AlephCore.«4.0.ConstructiveSynthesis»",
+  "AlephCore.«5.4.SnSyntaxDescent»",
+  "AlephCore.«5.5.CarrierAndMirror»",
+  "AlephCore.«6.0.MssnAlgebraAndQuantum»",
+  "AlephCore.«6.1.MssnTopologyAndSyntax»",
+  "AlephCore.«7.0.GenesisGroundAndFibers»",
+  "AlephCore.«7.1.GenesisCapacityAndHorizon»",
+  "AlephCore.«7.2.GenesisGluingAndBell»",
+  "AlephCore.«7.3.GenesisAuthAndWdp»",
+  "AlephCore.«7.4.GenesisPrimitives»",
+  "AlephCore.«8.1.CodaPrimitiveAxiomatics»",
 ]
+
+[[lean_exe]]
+name = "aleph-lean-check"
+root = "AlephCore.AlephCheckMain"
 
 [[require]]
 name = "Eschaton"

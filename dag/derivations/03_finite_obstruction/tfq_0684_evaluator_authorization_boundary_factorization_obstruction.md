@@ -38,7 +38,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Holds On (Terms)** Registered term is `S0_lean_core_host` (`OWE-01`), extending `TFQ-0683`. Holds on finite exact state/report/authorization structures in `ProjectionObstruction.Factorization.EvalAuthFactor`.
 
-- **Discharges / Extends** Isolates why passive evaluator execution cannot substitute for administrative license/authorization checks (echoing `U0`/`U1` vs `Receipt` separation), feeding higher-cell tangent isolation in `TFQ-0685`.
+- **Discharges / Extends** Isolates why passive evaluator execution cannot substitute for administrative license/authorization checks (echoing `Unpointed`/`U1` vs `Receipt` separation), feeding higher-cell tangent isolation in `TFQ-0685`.
 
 - **Counterexamples / Excluded Scope** Models `modelA` (evaluation-exact, authorization-split) and `modelB` (evaluation-split) each fail joint boundary closure (`modelA_no_joint_close`, `modelB_no_joint_close`) whenever license information is absent from the report fibers.
 

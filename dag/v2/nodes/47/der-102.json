@@ -41,13 +41,13 @@
     {
       "content_sha256": "1a5f2c08631f6470cf86c7f7e3af9c16bb317818bcf9a3b9ce21e8a85a5fd6a4",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/U0/PointedOccurrence.lean",
+      "path": "fm/lean/AnomalonCosmos/Unpointed/PointedOccurrence.lean",
       "role": "secondary_lean_source"
     },
     {
       "content_sha256": "ed96f258f0cc3cb16f632affff4c6eb73c5223b545e7dd6085963456856f0a66",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/U0/PointedOccurrenceCompat.lean",
+      "path": "fm/lean/AnomalonCosmos/Unpointed/PointedOccurrenceCompat.lean",
       "role": "secondary_lean_source"
     },
     {

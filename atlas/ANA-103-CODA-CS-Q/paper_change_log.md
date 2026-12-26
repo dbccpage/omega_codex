@@ -24,14 +24,14 @@ Validation receipts are recorded in the F005 review output. Test counts and cove
 Change Log: CODA-CS–Q Bridge Factorization Theorem via Algorithm Prime 000
 =======================================================================
 
-All notable updates, structural reorganizations, and Lean4 additions for `coda_cs_q_bridge.md` are documented in this file.
+All notable updates, structural reorganizations, and Lean4 additions for `paper.md` are documented in this file.
 
 ---
 
 2026-07-26 — Initial Creation (v0.1)
 ------------------------------------
 
-* Created `coda_cs_q_bridge.md`, `coda_cs_q_bridge_claim_ledger.md`, `coda_cs_q_bridge_change_log.md`, and `GttcQBridge.lean`.
+* Created `paper.md`, `paper_claim_ledger.md`, `paper_change_log.md`, and `GttcQBridge.lean`.
 * Formulated the CODA-CS–Q Bridge Factorization Theorem ($q = \bar{q} \circ \operatorname{Prof} \iff \text{fiber constancy}$).
 * Established 14-tuple Bridge Packet $\mathcal{B}_q$ under 8-step `BridgeAdmissible` conditions.
 * Formalized continuum laws as infinitesimal generators of finite transport semigroups.
@@ -78,7 +78,7 @@ All notable updates, structural reorganizations, and Lean4 additions for `coda_c
 2026-09-12 — Public math note (v3.0.0)
 --------------------------------------
 
-* Rewrote `coda_cs_q_bridge.md` as a short public note: image factorization
+* Rewrote `paper.md` as a short public note: image factorization
   iff fibre constancy, $2\varepsilon$ collision bound, Lipschitz access,
   two-dot midpoint collision, image reverse versus total extension.
 * Subtitle is factorization / samples, not generator semigroups.

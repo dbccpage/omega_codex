@@ -36,4 +36,4 @@ The classroom check tries all unary and binary one-form, one-instance placements
 
 `Rounds` counts a different object. In a successful closed run, each round imposes a fresh ordered-as-written pair with smaller endpoint first, and its response adds no datum. On *n* data, the initial requirements plus completed rounds fit among *n(n−1)/2* pairs if the initial requirements are distinct and in range. Three data allow at most three such pairs starting with no requirements. The bound gives capacity. Supplying a target, choosing prices and enacting a response remain additional work.
 
-[Lean proofs](../../../../lean4/OmegaCodexEschaton/ResponsePrices.lean) · [Compiler receipt](primitives__omega_codex_eschaton__verification__response_prices.json) · [Prior lesson on supplying a demand](primitives__omega_codex_eschaton__Supply_and_Demand.md)
+[Lean proofs](../../../../lean4/OmegaCodexEschaton/ResponsePrices.lean) · [Compiler receipt](primitives__omega_codex_eschaton__verification__response_prices.json) · [Prior lesson on supplying a demand](primitives__omega_codex_eschaton__supply_and_demand.md)

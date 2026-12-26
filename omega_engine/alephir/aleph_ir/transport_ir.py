@@ -28,12 +28,12 @@ keys on components + quoting + module/name split + ``exact_key``;
 ``repair_datum`` is a partial separator, not identity;
 ``stable_with`` preserves the split, ``flattened_stable_with`` is the
 weaker flattened predicate -- neither is identity equality);
-``One.Kernel`` (``O``/``Factors``/``Joint``: checked obstructions,
+``AlephCore.Kernel`` (``O``/``Factors``/``Joint``: checked obstructions,
 kernel/joint patterns, :func:`factors_finite`; empty carrier factors
 vacuously as a finite partial decoder, asserting no total decoder);
-``One.Transport``/``TOEV0`` (residuals explicit: ``None`` undeclared
-refused, ``()`` declared none); ``One.Erasure.noScalar`` +
-``One.Capacity`` (cost vector, presentation-relative declared ratio;
+``AlephCore.Transport``/``TOEV0`` (residuals explicit: ``None`` undeclared
+refused, ``()`` declared none); ``AlephCore.Erasure.noScalar`` +
+``AlephCore.Capacity`` (cost vector, presentation-relative declared ratio;
 identical endpoints do not imply identity endomorphism, distinct
 identities do not imply identity-shaped adapter impossible).
 
@@ -1151,7 +1151,7 @@ class ObstructionRecord(_FrozenSnapshot):
 
 
 class CheckedObstructionRecord(_FrozenSnapshot):
-    """A **finite-checked** O witness (``One.Kernel.Cert`` shape).
+    """A **finite-checked** O witness (``AlephCore.Kernel.Cert`` shape).
 
     Minted only by :func:`make_checked_obstruction` /
     :func:`factors_finite`, which evaluate report/demand at distinct

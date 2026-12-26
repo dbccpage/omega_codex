@@ -79,7 +79,7 @@
     {
       "content_sha256": "ef9d8ef4c33321d1762ce64e1d9450e845aa34e8932c6a3c0f99c9af256e239b",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/U0/ObsDescentBridge.lean",
+      "path": "fm/lean/AnomalonCosmos/Unpointed/ObsDescentBridge.lean",
       "role": "secondary_lean_source"
     },
     {
@@ -90,7 +90,7 @@
     {
       "content_sha256": "7568b8cc60ea9690f650eea97e4612bce979faf0d68abd87d15f1fb09a183634",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/U0/ObservationCompat.lean",
+      "path": "fm/lean/AnomalonCosmos/Unpointed/ObservationCompat.lean",
       "role": "secondary_lean_source"
     },
     {
@@ -102,7 +102,7 @@
     {
       "content_sha256": "d9591951339326889e2c59f2cdfa8bcd6491aee8627ef7bf53aa5b8370592dc8",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/U0/StageRefinementCompat.lean",
+      "path": "fm/lean/AnomalonCosmos/Unpointed/StageRefinementCompat.lean",
       "role": "secondary_lean_source"
     },
     {

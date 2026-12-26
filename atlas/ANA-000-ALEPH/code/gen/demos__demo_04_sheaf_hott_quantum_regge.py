@@ -105,16 +105,16 @@ def run_sheaf_hott_quantum_regge_demo() -> None:
     print(f"  [SH-02, SH-03] Presheaf Functor & Stalk at v0: Germ count = {len(stalk_v0)}")
 
     # Sheaf condition vs failure of gluing
-    u1 = gp.OpenSet(frozenset({"a"}))
+    Genesis = gp.OpenSet(frozenset({"a"}))
     u2 = gp.OpenSet(frozenset({"b"}))
-    u_union = u1.union(u2)
+    u_union = Genesis.union(u2)
     presh_fail = gp.Presheaf(
         name="FailGluing",
         topology=topo,
-        sections_map={u1: ["sec_a"], u2: ["sec_b"], u_union: []},
+        sections_map={Genesis: ["sec_a"], u2: ["sec_b"], u_union: []},
         restriction_op=lambda u, v, s: s,
     )
-    sheaf_res = gp.check_sheaf_condition(presh_fail, u_union, [u1, u2])
+    sheaf_res = gp.check_sheaf_condition(presh_fail, u_union, [Genesis, u2])
     print(
         f"  [SH-06, SH-07] Sheaf Condition (Gluing Check): Is Sheaf = {sheaf_res.is_sheaf} (Correctly detected gluing failure!)"
     )
@@ -133,9 +133,9 @@ def run_sheaf_hott_quantum_regge_demo() -> None:
     # -----------------------------------------------------------------------
     print("\n--- STAGE 2: Čech Cohomology, Obstructions & Sites (Targets SH-16 to SH-25) ---")
 
-    u0 = gp.OpenSet(frozenset({"v0", "e01"}))
-    u1 = gp.OpenSet(frozenset({"v1", "e01"}))
-    cover = [u0, u1]
+    Unpointed = gp.OpenSet(frozenset({"v0", "e01"}))
+    Genesis = gp.OpenSet(frozenset({"v1", "e01"}))
+    cover = [Unpointed, Genesis]
     rat_presh = gp.Presheaf(
         name="RatPresh", topology=topo, sections_map={}, restriction_op=lambda u, v, s: s
     )

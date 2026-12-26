@@ -2,7 +2,7 @@ The declared grammar gives a non-collapsing interpretation preorder; arbitrary f
 In that grammar, both bills tested for `oneOcc` are nontrivial and fail the proposed atom condition.
 Full support survives bijective re-housing; injective enlargement can add an unused place.
 A local bill with an explicit Boolean readout agrees with DER-102 initiality.
-C1 uses C2's shared `U0`, pinned at `589516215f268ba600eee672fb5055997e0f5063`.
+C1 uses C2's shared `Unpointed`, pinned at `589516215f268ba600eee672fb5055997e0f5063`.
 
 | Criterion for `oneOcc` | Checked statement | Lean name in `UnnamedStructure.C1` | Axioms | Status |
 |---|---|---|---|---|
@@ -15,7 +15,7 @@ C1 uses C2's shared `U0`, pinned at `589516215f268ba600eee672fb5055997e0f5063`.
 
 | Other statement or definition | Lean name | Axioms | Status |
 |---|---|---|---|
-| A bill is a predicate on a specified type of structures. The classes here are pointed quivers, DER-102 PtdRel, and C2 U0. | `Bill`, `PointedQuiver`, `QuiverBill`, `PointedBill`, `UnpointedBill` | not applicable: definitions | ADMITTED |
+| A bill is a predicate on a specified type of structures. The classes here are pointed quivers, DER-102 PtdRel, and C2 Unpointed. | `Bill`, `PointedQuiver`, `QuiverBill`, `PointedBill`, `UnpointedBill` | not applicable: definitions | ADMITTED |
 | Grammar: keep, forget to loop, reverse, thin, symmetrize, product of two results from the same input, full pointed re-housing, and composition. | `Build`, `Housing` | not applicable: definitions | ADMITTED |
 | `B ⪯ C` means each C-model has a finite Build derivation to a B-model. The existential is per model, in Prop. No uniform program is extracted. | `Interprets` | not applicable: definition | ADMITTED |
 | Triviality means admitting loop. Nontriviality also requires satisfiability and excludes every Build result from loop. Atom is the proposed least-nontrivial condition plus the reverse-interpretation condition for every nontrivial bill below it, in a supplied bill class. | `trivialBill`, `Trivial`, `Nontrivial`, `Atom` | not applicable: definitions | ADMITTED |
@@ -24,7 +24,7 @@ C1 uses C2's shared `U0`, pinned at `589516215f268ba600eee672fb5055997e0f5063`.
 | Every Build production preserves equality of designated points and preserves the at-most-one property of the carrier. | `build_invariants` | none | FORCED |
 | The trivial bill is interpreted from the local bill; the reverse interpretation fails. Thus this grammar does not collapse. | `grammar_does_not_collapse` | propext, Quot.sound | FORCED |
 | The atom counterbill is invariant under full pointed relational re-housing. Its obstruction is not a choice of carrier name. | `spareBill_rehousing` | none | FORCED |
-| Every shared C2 U0 is inhabited by its one-orbit field. Its partner relation is irreflexive and symmetric. The Boolean model is inhabited. | `u0_scope` | none | FORCED from C2's supplied fields |
+| Every shared C2 Unpointed is inhabited by its one-orbit field. Its partner relation is irreflexive and symmetric. The Boolean model is inhabited. | `u0_scope` | none | FORCED from C2's supplied fields |
 
 The task for the atom comparison is model construction. Its comparison class is all
 PtdRel bills under the eight Build productions. No numerical cost is defined, so
@@ -54,9 +54,9 @@ a larger target in the support requirement gives the explicit countermodel above
   No such statement is proved for DER-401's Code grammar, all mathematical
   constructions, or all choices of K. In C1's stated grammar and the all-bills
   class, the corresponding statement is refuted.
-- **OPEN — comparison with the directionless class.** C1 supplies `Bill U0`,
+- **OPEN — comparison with the directionless class.** C1 supplies `Bill Unpointed`,
   reuses C2's type, and checks its relation laws. A common construction grammar
-  spanning PtdRel and U0, and an atom result for that grammar, remain to be
+  spanning PtdRel and Unpointed, and an atom result for that grammar, remain to be
   defined and checked. C2's comparison of equivariant maps is not substituted
   for this obligation.
 - **OPEN — a host-independent reflection test.** Given a specified predicate
@@ -80,7 +80,7 @@ Main baseline: `0fe1da579f0bb67baf650fe6ee79447f995c61bc`.
   C1 bundles their consequences into the criterion and tests its boundary.
 - DER-331 already gives `hRel`, `half_symm`,
   `half_self_irrefl_iff`, and the deck presentation. These relation facts
-  are reused for C2's U0; no local replacement of that type remains.
+  are reused for C2's Unpointed; no local replacement of that type remains.
 - DER-401 proves `ne_reflected` for maps,
   `two_not_from_forward_property` for properties kept by pointed morphisms,
   and `interp_atMostOne`/`no_floor_on_code` for its declared type formers.
@@ -92,7 +92,7 @@ Main baseline: `0fe1da579f0bb67baf650fe6ee79447f995c61bc`.
   `fourBreak_not_singleOrbit` already separate oriented initiality,
   inhabitance, and orbit coverage. The original files remain unchanged.
 - C2 at `589516215f268ba600eee672fb5055997e0f5063` supplies
-  `Unnamed.U0`, `Ends.oneOrbit` and `Unnamed.boolModel`.
+  `Unnamed.Unpointed`, `Ends.oneOrbit` and `Unnamed.boolModel`.
   C1 imports that module. C6 must include C2 when combining the branches.
 
 The required reading and the registry search are recorded in [SOURCES.md](sources.md).

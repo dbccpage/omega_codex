@@ -1,20 +1,20 @@
-import One.«1.0.Core»
-import One.«1.1.Aleph»
+import AlephCore.«1.0.Core»
+import AlephCore.«1.1.Aleph»
 
 set_option autoImplicit false
 
 /-!
-# One.HostCommitmentsAndBoundary — Below, Above, and Outside Lean + Anhypostatic Controls
+# AlephCore.HostCommitmentsAndBoundary — Below, Above, and Outside Lean + Anhypostatic Controls
 
 AuthorityEffect: None.
-Terms (host, priced): imports `One.«1.0.Core»` and `One.«1.1.Aleph»` (reusing
+Terms (host, priced): imports `AlephCore.«1.0.Core»` and `AlephCore.«1.1.Aleph»` (reusing
 `Aleph.Capacity.fin_pigeonhole` and `Aleph.Finite.fact`). Zero `sorry`, zero `admit`,
 zero custom axioms, zero Mathlib.
 
 Formalizes:
 1. **Above Lean (Executable vs Noncomputable):** constructive finite obstruction
    search `findObstructionFin` on `Fin n` with soundness and completeness proofs,
-   contrasted against noncomputable classical `One.Kernel.total_factorization`.
+   contrasted against noncomputable classical `AlephCore.Kernel.total_factorization`.
 2. **Outside Lean (Interpretation & Premise Boundary):** explicit witnesses for
    interpretation underdetermination and vacuous-premise soundness gap.
 3. **Anhypostatic Frontier Controls (`v000`, `v001`):** single-use `Unit` warrant
@@ -28,7 +28,7 @@ Formalizes:
    for `n ∈ {2, 3, 4, 5, 10}`, and the concrete two-slot `<AB><CD>` symmetry witness.
 -/
 
-namespace One.HostCommitmentsAndBoundary
+namespace AlephCore.HostCommitmentsAndBoundary
 
 /-! ## Part 1 — Above Lean: Executable Finite Obstruction Search -/
 
@@ -42,7 +42,7 @@ private def findPairInList {X R Q : Type} [DecidableEq R] [DecidableEq Q]
 private theorem findPairInList_some_sound {X R Q : Type} [DecidableEq R] [DecidableEq Q]
     (pi : X → R) (need : X → Q) (a : X) (xs : List X) {p : X × X}
     (h : findPairInList pi need a xs = some p) :
-    One.Kernel.O pi need p.1 p.2 := by
+    AlephCore.Kernel.O pi need p.1 p.2 := by
   induction xs with
   | nil => cases h
   | cons b bs ih =>
@@ -56,7 +56,7 @@ private theorem findPairInList_some_sound {X R Q : Type} [DecidableEq R] [Decida
 private theorem findPairInList_none_complete {X R Q : Type} [DecidableEq R] [DecidableEq Q]
     (pi : X → R) (need : X → Q) (a : X) (xs : List X)
     (h : findPairInList pi need a xs = none) :
-    ∀ b ∈ xs, ¬ One.Kernel.O pi need a b := by
+    ∀ b ∈ xs, ¬ AlephCore.Kernel.O pi need a b := by
   induction xs with
   | nil => intro _ hm; cases hm
   | cons b bs ih =>
@@ -80,7 +80,7 @@ def findObstructionList {X R Q : Type} [DecidableEq R] [DecidableEq Q]
 theorem findObstructionList_some_sound {X R Q : Type} [DecidableEq R] [DecidableEq Q]
     (pi : X → R) (need : X → Q) (as all : List X) {p : X × X}
     (h : findObstructionList pi need as all = some p) :
-    One.Kernel.O pi need p.1 p.2 := by
+    AlephCore.Kernel.O pi need p.1 p.2 := by
   induction as with
   | nil => cases h
   | cons a rest ih =>
@@ -98,7 +98,7 @@ theorem findObstructionList_some_sound {X R Q : Type} [DecidableEq R] [Decidable
 theorem findObstructionList_none_complete {X R Q : Type} [DecidableEq R] [DecidableEq Q]
     (pi : X → R) (need : X → Q) (as all : List X)
     (h : findObstructionList pi need as all = none) :
-    ∀ a ∈ as, ∀ b ∈ all, ¬ One.Kernel.O pi need a b := by
+    ∀ a ∈ as, ∀ b ∈ all, ¬ AlephCore.Kernel.O pi need a b := by
   induction as with
   | nil => intro _ hm; cases hm
   | cons a rest ih =>
@@ -492,7 +492,7 @@ theorem fin_pigeonhole_lt {m r : Nat} (hlt : r < m) (f : Fin m → Fin r) :
   rcases Aleph.Capacity.fin_pigeonhole g with ⟨i, j, hne, heq⟩
   refine ⟨⟨i.val, Nat.lt_of_lt_of_le i.isLt hle⟩, ⟨j.val, Nat.lt_of_lt_of_le j.isLt hle⟩, ?_, heq⟩
   intro h
-  have hv : i.val = j.val := congrArg Fin.val h
+  have hv : i.val = j.val := Fin.mk.inj h
   exact hne (Fin.ext hv)
 
 /-- Constructive binary bitstring decoding (LSB-first). -/
@@ -563,28 +563,28 @@ def finToBits (B : Nat) (k : Fin (2 ^ B)) : Fin B → Bool :=
 on two distinct bijective alignments and admits no total decoder recovering the alignment. -/
 theorem alignment_obstruction_of_lt {n r : Nat} (hlt : r < Aleph.Finite.fact n)
     (report : Bijection n → Fin r) :
-    One.Kernel.ExistsPair report id ∧ ¬ One.Kernel.Factors report id := by
+    AlephCore.Kernel.ExistsPair report id ∧ ¬ AlephCore.Kernel.Factors report id := by
   let f : Fin (Aleph.Finite.fact n) → Fin r := fun k => report (decodeAlign n k)
   rcases fin_pigeonhole_lt hlt f with ⟨k₁, k₂, hne, heq⟩
   have hbij_ne : decodeAlign n k₁ ≠ decodeAlign n k₂ := fun h =>
     hne (decodeAlign_toFun_inj n (fun x => congrArg (fun b : Bijection n => b.toFun x) h))
   exact ⟨⟨decodeAlign n k₁, decodeAlign n k₂, heq, hbij_ne⟩,
-    One.Kernel.O_blocks_factors ⟨heq, hbij_ne⟩⟩
+    AlephCore.Kernel.O_blocks_factors ⟨heq, hbij_ne⟩⟩
 
 /-- Binary capacity lower bound: if `2 ^ B < n!`, no `B`-bit report recovers the exact alignment. -/
 theorem alignment_binary_obstruction {n B : Nat} (hSmall : 2 ^ B < Aleph.Finite.fact n)
     (report : Bijection n → (Fin B → Bool)) :
-    One.Kernel.ExistsPair report id ∧ ¬ One.Kernel.Factors report id := by
+    AlephCore.Kernel.ExistsPair report id ∧ ¬ AlephCore.Kernel.Factors report id := by
   let r' : Bijection n → Fin (2 ^ B) := fun b => bitsToFin B (report b)
   rcases alignment_obstruction_of_lt hSmall r' with ⟨⟨b₁, b₂, heq, hne⟩, _⟩
   have hnat : bitsToNat B (report b₁) = bitsToNat B (report b₂) := congrArg Fin.val heq
   have hrep : report b₁ = report b₂ := funext (bitsToNat_inj B hnat)
-  exact ⟨⟨b₁, b₂, hrep, hne⟩, One.Kernel.O_blocks_factors ⟨hrep, hne⟩⟩
+  exact ⟨⟨b₁, b₂, hrep, hne⟩, AlephCore.Kernel.O_blocks_factors ⟨hrep, hne⟩⟩
 
 /-- Binary capacity achievability: if `n! ≤ 2 ^ B`, enumerating alignments gives a `B`-bit
 report that factors `id` constructively (zero `Classical.choice`). -/
 theorem alignment_binary_achievable {n B : Nat} (hBig : Aleph.Finite.fact n ≤ 2 ^ B) :
-    ∃ report : Bijection n → (Fin B → Bool), One.Kernel.Factors report id := by
+    ∃ report : Bijection n → (Fin B → Bool), AlephCore.Kernel.Factors report id := by
   let report : Bijection n → (Fin B → Bool) := fun b => natToBits B (encodeAlign n b).val
   let dec : (Fin B → Bool) → Bijection n := fun bs =>
     let k := bitsToNat B bs
@@ -610,8 +610,8 @@ suffer an obstruction pair while `B` bits achieve exact recovery. -/
 theorem alignment_min_bits_exact {n B : Nat} (hMin : IsMinBits (Aleph.Finite.fact n) B)
     (hPos : 0 < B) :
     (∀ report : Bijection n → (Fin (B - 1) → Bool),
-      One.Kernel.ExistsPair report id ∧ ¬ One.Kernel.Factors report id) ∧
-    (∃ report : Bijection n → (Fin B → Bool), One.Kernel.Factors report id) :=
+      AlephCore.Kernel.ExistsPair report id ∧ ¬ AlephCore.Kernel.Factors report id) ∧
+    (∃ report : Bijection n → (Fin B → Bool), AlephCore.Kernel.Factors report id) :=
   ⟨alignment_binary_obstruction (hMin.2.1 hPos), alignment_binary_achievable hMin.2.2⟩
 
 /-- Exact capacity table for `n ∈ {2, 3, 4, 5, 10}` checked directly in the Lean kernel. -/
@@ -641,19 +641,19 @@ def swapAlign2 : Bijection 2 where
   right_inv y := by match y with | ⟨0, _⟩ => rfl | ⟨1, _⟩ => rfl
 
 /-- Any report invariant between the two contrast-preserving two-slot alignments
-exhibits `One.Kernel.O` and blocks exact alignment decoding. -/
+exhibits `AlephCore.Kernel.O` and blocks exact alignment decoding. -/
 theorem two_slot_symmetry_obstruction {R : Type} (report : Bijection 2 → R)
     (hInv : report idAlign2 = report swapAlign2) :
     idAlign2 ≠ swapAlign2 ∧
     (∀ x y : Fin 2, x ≠ y ↔ idAlign2.toFun x ≠ idAlign2.toFun y) ∧
     (∀ x y : Fin 2, x ≠ y ↔ swapAlign2.toFun x ≠ swapAlign2.toFun y) ∧
-    One.Kernel.O report id idAlign2 swapAlign2 ∧
-    ¬ One.Kernel.Factors report id := by
+    AlephCore.Kernel.O report id idAlign2 swapAlign2 ∧
+    ¬ AlephCore.Kernel.Factors report id := by
   have hne : idAlign2 ≠ swapAlign2 := by
     intro h
     have h0 := congrArg (fun b : Bijection 2 => (b.toFun ⟨0, by omega⟩).val) h
     cases h0
-  refine ⟨hne, fun _ _ => Iff.rfl, ?_, ⟨hInv, hne⟩, One.Kernel.O_blocks_factors ⟨hInv, hne⟩⟩
+  refine ⟨hne, fun _ _ => Iff.rfl, ?_, ⟨hInv, hne⟩, AlephCore.Kernel.O_blocks_factors ⟨hInv, hne⟩⟩
   intro x y
   constructor
   · intro hxy heq
@@ -661,4 +661,4 @@ theorem two_slot_symmetry_obstruction {R : Type} (report : Bijection 2 → R)
   · intro hne' heq
     exact hne' (congrArg swapAlign2.toFun heq)
 
-end One.HostCommitmentsAndBoundary
+end AlephCore.HostCommitmentsAndBoundary

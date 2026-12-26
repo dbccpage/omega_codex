@@ -48,7 +48,7 @@ The 23 mathlib-free files were copied to a temp tree and elaborated in
 dependency order with the 4.33.0 binary. Every file exited 0. Oleans
 were written only under that temp tree.
 
-`lean --run omega_engine_one_aleph_ir/lean/ExportIR.lean` with the same binary read
+`lean --run omega_engine/alephir/lean/ExportIR.lean` with the same binary read
 those 23 oleans and exited 0. It emitted 1532 records: 606 definitions,
 844 theorems, 38 constructors, 22 recursors, 22 inductives. Every
 record has a `type_tree`. 606 have a `body_tree`. The `module` field
@@ -96,13 +96,13 @@ coboundary, and `triangle_cocycle_is_coboundary` rebuilds a potential
 from any cocycle. Elaborated with Lean 4.33.0. Those theorems depend
 on `propext` and `Quot.sound`.
 
-`omega_engine_one_aleph_ir/lean/FiniteLiftObstruction.lean` restates the same
+`omega_engine/alephir/lean/FiniteLiftObstruction.lean` restates the same
 integers without importing Mathlib. `edgeOf (localLift 1) = 1` depends
 on no axioms. `¬ ∃ v0 v1 v2, reproduces v0 v1 v2 1 1 1` depends on
 `propext` and `Quot.sound`. `reproduces 0 1 2 1 1 (-2)` has the same
 axioms. The residuals `3` and `0` depend on no axioms.
 
-`omega_engine_one_aleph_ir/bridge/finite_lift_obstruction.py` recomputes the same
+`omega_engine/alephir/bridge/finite_lift_obstruction.py` recomputes the same
 integers. Each edge of `(1, 1, 1)` has a one-edge potential `(0, edge)`.
 No one triple reproduces all three. The residual is 3. The cocycle
 `(1, 1, -2)` lifts to `(0, 1, 2)`.
@@ -114,7 +114,7 @@ Python integers are FINITELY CHECKED.
 
 Sources:
 
-- Last literal: `canonical` in `omega_engine_one_aleph_ir/llr/reference_sweep.py`.
+- Last literal: `canonical` in `omega_engine/alephir/llr/reference_sweep.py`.
 - Triangle: `FiniteCochain` and `FiniteLiftObstruction.lean`.
 - Cycle form: `Aleph.CyclePeriod.d0`, `period`, and `IsExact` in
   `fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean`.

@@ -1,9 +1,9 @@
-import One.«1.1.Aleph»
+import AlephCore.«1.1.Aleph»
 
 /-! Rounds 6–7. Finite transport and exterior projections.
 All sign, clock, and code conventions are parameters of the examples.
 AuthorityEffect: None. -/
-namespace One.Transport
+namespace AlephCore.Transport
 set_option autoImplicit false
 
 theorem gauge : ∀ x y z a b c : Bool,
@@ -109,4 +109,4 @@ theorem fixed_preparation (m : Bits) :
     ∀ a b : Bits, exterior ((fun _ => m) a) = exterior ((fun _ => m) b) :=
   fun _ _ => rfl
 
-end One.Transport
+end AlephCore.Transport

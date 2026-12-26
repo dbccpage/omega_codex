@@ -74,7 +74,7 @@ def resolve(index, mod: str):
 
 def audit_root(args: list[str]) -> str:
     """Default to the checkout containing this script, preserving the root override."""
-    return os.path.abspath(args[0]) if args else str(Path(__file__).resolve().parents[2])
+    return os.path.abspath(args[0]) if args else str(Path(__file__).resolve().parents[3])
 
 
 def main() -> None:

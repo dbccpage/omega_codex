@@ -116,7 +116,7 @@ def verify_lean_and_audit_bindings(
         cid = row_m.group(1)
         m = re.search(r"`(Ch0[1-8])`:\s*([^|;]+)", line)
         if not m:
-            if cid == "GCA-C1-06" and "test_u0_decision_memory_real_census_and_sensitivity" in line:
+            if cid == "GCA-C1-06" and "test_decision_memory_real_census_and_sensitivity" in line:
                 continue
             raise AssertionError(f"Missing Ch0X Lean receipt in claim_ledger.md for {cid}: {line}")
         ch = m.group(1)

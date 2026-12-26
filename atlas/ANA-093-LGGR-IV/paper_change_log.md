@@ -1,6 +1,6 @@
 # Change Log — LGGR IV (Finite Presentations and Completion-Relative Obstruction)
 
-paper: `lggr_iv_finite_presentations_completion_relative.md`  
+paper: `paper.md`  
 series: `001_finite_obstruction_calculus/012_local_green_global_red_foundational_series`  
 
 | Date | Version | Summary of Changes | Author |

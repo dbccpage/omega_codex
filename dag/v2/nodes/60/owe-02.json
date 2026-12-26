@@ -64,7 +64,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "The original oriented construction from the inscription '<>' supplies a type alpha, a relation R and an off-diagonal related witness (a, b) with a != b. An empty or singleton carrier admits no such witness. The oriented comparison applies after selection in the U0 route (OWE-203, DER-802).",
+  "statement": "The original oriented construction from the inscription '<>' supplies a type alpha, a relation R and an off-diagonal related witness (a, b) with a != b. An empty or singleton carrier admits no such witness. The oriented comparison applies after selection in the Unpointed route (OWE-203, DER-802).",
   "statement_sha256": "0c9b1e7c59b3618f82586764d286c988827a47d1e1a239b27ea1edda55a0ea69",
   "status_detail": "SUPPLIED_HOST_TERMS",
   "subjects": [
@@ -88,7 +88,7 @@
     }
   ],
   "taxonomy_review": {
-    "rationale": "The directed route supplies a related pair of distinct positions and a carrier. The U0 route reaches the oriented comparison after selection.",
+    "rationale": "The directed route supplies a related pair of distinct positions and a carrier. The Unpointed route reaches the oriented comparison after selection.",
     "reviewed_statement_sha256": "0c9b1e7c59b3618f82586764d286c988827a47d1e1a239b27ea1edda55a0ea69",
     "slug": "oriented-off-diagonal-witness",
     "status": "CURRENT",

@@ -24,7 +24,7 @@ them. The census is a named subset, not every declaration in the file;
 absence from it establishes nothing.
 -/
 
-namespace One.PreGenesis
+namespace AlephCore.PreGenesis
 
 /-! ## Part 1: Boundary Receipt (`BoundaryReceipt.lean`, lines 8-53) -/
 
@@ -70,7 +70,7 @@ structure Ends (X : Type) where
   free : ∀ x, swap x ≠ x
   oneOrbit : ∃ a, ∀ x, x = a ∨ x = swap a
 
-structure U0 where
+structure BridgeModel where
   H : Type
   ends : Ends H
 
@@ -101,7 +101,7 @@ def Ends.ofLabel {X : Type} [DecidableEq X] (p : PairLabel X) : Ends X := by
     · rw [h, hb]
       exact p.distinct
 
-def boolModel : U0 :=
+def boolModel : BridgeModel :=
   ⟨Bool, ⟨Bool.not, by decide, by decide, ⟨false, by decide⟩⟩⟩
 
 def TwoPointCarrier (X : Type) : Prop :=
@@ -664,7 +664,7 @@ theorem pregenesis_running_pair :
   · exact bytes_underdetermine_occurrence.2.2.2
   · decide
 
-end One.PreGenesis
+end AlephCore.PreGenesis
 
 /-! ## Axiom Audit (`#print axioms`)
 
@@ -672,18 +672,18 @@ Named subset only (see header Terms): the `Quot.sound`/`propext`
 dependence below is the compiled receipt that this bridge is not a
 zero-axiom bottom. -/
 
-#print axioms One.PreGenesis.receive
-#print axioms One.PreGenesis.carrier_pair_has_unique_occurrence
-#print axioms One.PreGenesis.d2_initial
-#print axioms One.PreGenesis.oneOcc_initial
-#print axioms One.PreGenesis.receive_exact
-#print axioms One.PreGenesis.inscription_underdetermines_floor
-#print axioms One.PreGenesis.licensed_has_unique_occurrence
-#print axioms One.PreGenesis.oneOcc_iso_d2
-#print axioms One.PreGenesis.licensed_induced_initial
-#print axioms One.PreGenesis.licensed_induced_iso_oneOcc_and_d2
-#print axioms One.PreGenesis.licensed_models_beginning_and_iso_oneOcc
-#print axioms One.PreGenesis.acceptsIndexed_models_beginning
-#print axioms One.PreGenesis.bytes_underdetermine_occurrence
-#print axioms One.PreGenesis.dropping_unique_fibers_collapses_relation
-#print axioms One.PreGenesis.pregenesis_running_pair
+#print axioms AlephCore.PreGenesis.receive
+#print axioms AlephCore.PreGenesis.carrier_pair_has_unique_occurrence
+#print axioms AlephCore.PreGenesis.d2_initial
+#print axioms AlephCore.PreGenesis.oneOcc_initial
+#print axioms AlephCore.PreGenesis.receive_exact
+#print axioms AlephCore.PreGenesis.inscription_underdetermines_floor
+#print axioms AlephCore.PreGenesis.licensed_has_unique_occurrence
+#print axioms AlephCore.PreGenesis.oneOcc_iso_d2
+#print axioms AlephCore.PreGenesis.licensed_induced_initial
+#print axioms AlephCore.PreGenesis.licensed_induced_iso_oneOcc_and_d2
+#print axioms AlephCore.PreGenesis.licensed_models_beginning_and_iso_oneOcc
+#print axioms AlephCore.PreGenesis.acceptsIndexed_models_beginning
+#print axioms AlephCore.PreGenesis.bytes_underdetermine_occurrence
+#print axioms AlephCore.PreGenesis.dropping_unique_fibers_collapses_relation
+#print axioms AlephCore.PreGenesis.pregenesis_running_pair

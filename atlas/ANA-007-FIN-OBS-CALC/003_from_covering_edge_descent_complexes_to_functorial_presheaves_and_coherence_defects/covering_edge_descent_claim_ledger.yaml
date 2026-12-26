@@ -2,7 +2,7 @@ paper_identity:
   paper_id: "PO-001"
   title: "From Covering-Edge Descent Complexes to Functorial Presheaves and Coherence Defects"
   canonical_version: "v2.0"
-  paper_file: "covering_edge_descent.md"
+  paper_file: "paper.md"
   authority_effect: "None"
   lean_sources_directory: "lean4/"
 

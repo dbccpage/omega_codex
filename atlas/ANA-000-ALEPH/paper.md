@@ -1,15 +1,15 @@
-# ANA-000-ONE-ALEPH — Consolidated Foundational Mathematics
+# ANA-000-ALEPH — Consolidated Foundational Mathematics
 
 **AuthorityEffect:** None.
-**Canonical program:** `atlas/ANA-000-ONE-ALEPH/` (shared Lean library ownership in `fm/lean/`).
-**Verified toolchain:** `leanprover/lean4:v4.35.0` (`lake build One`, 106 jobs, exit 0; zero `sorry`, zero `admit`, zero new custom axioms; zero `Classical.choice` across all 69 new theorems in `One/000`–`030`).
-**Companion canonical files:** [FOUNDATIONAL_DAG.md](FOUNDATIONAL_DAG.md) · [paper_claim_ledger.md](paper_claim_ledger.md) · [MIGRATION_LEDGER.md](MIGRATION_LEDGER.md) · [OPERADS_AND_ANTIBODIES.md](OPERADS_AND_ANTIBODIES.md) · [paper_change_log.md](paper_change_log.md).
+**Canonical program:** `atlas/ANA-000-ALEPH/` (shared Lean library ownership in `fm/lean/`).
+**Verified toolchain:** `leanprover/lean4:v4.35.0` (`lake build AlephCore`, 106 jobs, exit 0; zero `sorry`, zero `admit`, zero new custom axioms; zero `Classical.choice` across all 69 new theorems in `AlephCore/000`–`030`).
+**Companion canonical files:** [foundational_dag.md](foundational_dag.md) · [paper_claim_ledger.md](paper_claim_ledger.md) · [migration_ledger.md](migration_ledger.md) · [operads_and_antibodies.md](operads_and_antibodies.md) · [paper_change_log.md](paper_change_log.md).
 
 ## Consolidated Synthesis (2026-12-25)
 
 ### 1. Abstract
 
-This manuscript consolidates three overlapping foundational streams—`atlas/ANA-000-ONE-ALEPH`, `experiments/006_below_above_outside_lean`, and the finite foundational nucleus of `atlas/ANA-004-WDP`—into one acyclic, Lean-checked mathematical program without duplicating shared definitions owned by `fm/lean/`. On declared host **terms** (`Terms`, `holds_on`), the established nucleus comprises: (i) an incomparable root antichain (`PreMark`, `MinusOne`, `One.Fence`), (ii) one unified functional obstruction kernel (`O`, `Factors`, `Joint`, `ZeroEquivalence.Kernel`, `ThetaFam`), (iii) the Two Rules obstruction algebra (`RR-10` constructive `Acc` termination plus `AB33`/`AB34`/`AB36` separations), (iv) `Lift`/`Forget` underdetermination and operadic boundaries (`UAWD003`, `SpkUawdSnippet`, `RR-5`, `RR-6`, `RR-8`, `A29`, `A30`), (v) `Aleph` capacity/erasure and `AlephIR` demand-sensitive normalization, and (vi) explicit Below/Above/Outside-Lean boundaries. What remains unestablished—most sharply, a bearer-free Anhypostatic Calculus and a non-Boolean bridge from `MinusOne` confrontation to functional obstruction—is fenced explicitly as an open research frontier.
+This manuscript consolidates three overlapping foundational streams—`atlas/ANA-000-ALEPH`, `experiments/006_below_above_outside_lean`, and the finite foundational nucleus of `atlas/ANA-004-WDP`—into one acyclic, Lean-checked mathematical program without duplicating shared definitions owned by `fm/lean/`. On declared host **terms** (`Terms`, `holds_on`), the established nucleus comprises: (i) an incomparable root antichain (`PreMark`, `MinusOne`, `AlephCore.Fence`), (ii) one unified functional obstruction kernel (`O`, `Factors`, `Joint`, `ZeroEquivalence.Kernel`, `ThetaFam`), (iii) the Two Rules obstruction algebra (`RR-10` constructive `Acc` termination plus `AB33`/`AB34`/`AB36` separations), (iv) `Lift`/`Forget` underdetermination and operadic boundaries (`UAWD003`, `SpkUawdSnippet`, `RR-5`, `RR-6`, `RR-8`, `A29`, `A30`), (v) `Aleph` capacity/erasure and `AlephIR` demand-sensitive normalization, and (vi) explicit Below/Above/Outside-Lean boundaries. What remains unestablished—most sharply, a bearer-free Anhypostatic Calculus and a non-Boolean bridge from `MinusOne` confrontation to functional obstruction—is fenced explicitly as an open research frontier.
 
 ### 2. Foundational Research Question & Scope
 
@@ -17,28 +17,28 @@ The program tests how much relational, obstruction-theoretic, and compositional 
 
 ### 3. Host Mathematics and Represented Mathematics
 
-Lean core is a priced metalanguage, not an ontological bottom (`NO BOTTOM IN LEAN`). Even empty and one-token definitions consume host universes, types, propositions, equality, elimination, and quantification. Constructive zero-axiom results, `[propext, Quot.sound]` quotient results, and `[Classical.choice]` classical results are reported separately in `paper_claim_ledger.md` and `#print axioms` logs. Mathlib is excluded from `fm/lean/Aleph`, `fm/lean/AlephIR`, and `atlas/ANA-000-ONE-ALEPH/lean4/One/`.
+Lean core is a priced metalanguage, not an ontological bottom (`NO BOTTOM IN LEAN`). Even empty and one-token definitions consume host universes, types, propositions, equality, elimination, and quantification. Constructive zero-axiom results, `[propext, Quot.sound]` quotient results, and `[Classical.choice]` classical results are reported separately in `paper_claim_ledger.md` and `#print axioms` logs. Mathlib is excluded from `fm/lean/Aleph`, `fm/lean/AlephIR`, and `atlas/ANA-000-ALEPH/lean4/AlephCore/`.
 
 ### 4. Primitive Terms and Their Limitations (Root Antichain)
 
-The provisional linear chain fails at its roots. Three incomparable starting modules stand on the host floor (see [FOUNDATIONAL_DAG.md](FOUNDATIONAL_DAG.md)):
+The provisional linear chain fails at its roots. Three incomparable starting modules stand on the host floor (see [foundational_dag.md](foundational_dag.md)):
 - **`PreMark`** (`fm/lean/Aleph/0.0.0.0.0.PreMark.lean`) → `Mark` (`Unit`) vs `EmptyCarrier` (`Empty`).
-- **`MinusOne`** (`fm/lean/Aleph/0.0.0.0.0.MinusOne.lean`) — confrontation tokens, roles, polarity, gluing (Tiers 0–3).
-- **`One.Fence`** (`lean4/One/1.0.Core.lean`) — 12-encoding refusal boundary (`exposure_at_least`, `nothing_follows`).
+- **`MinusOne`** (`fm/lean/Aleph/0.0.0.0.0.MinusAlephCore.lean`) — confrontation tokens, roles, polarity, gluing (Tiers 0–3).
+- **`AlephCore.Fence`** (`lean4/AlephCore/1.0.Core.lean`) — 12-encoding refusal boundary (`exposure_at_least`, `nothing_follows`).
 
-No edge derives `PreMark` from `MinusOne` or `One.Fence` from `MinusOne`; those remain explicit missing edges.
+No edge derives `PreMark` from `MinusOne` or `AlephCore.Fence` from `MinusOne`; those remain explicit missing edges.
 
-### 5. Difference, Relation, and One
+### 5. Difference, Relation, and Core Boundary
 
-Primitive distinction (`Irrefl`) does not supply symmetric or cotransitive apartness (`One.FoundationalEquivalences.irrefl_not_symm_witness`), nor is every witnessed irreflexive relation realizable as an obstruction relation (`directedEdge_not_O`). `One.Fence` refuses twelve standard encodings of "One" as a number, singleton, totality, substance, state, or relation.
+Primitive distinction (`Irrefl`) does not supply symmetric or cotransitive apartness (`AlephCore.FoundationalEquivalences.irrefl_not_symm_witness`), nor is every witnessed irreflexive relation realizable as an obstruction relation (`directedEdge_not_O`). `AlephCore.Fence` refuses twelve standard encodings of "AlephCore" as a number, singleton, totality, substance, state, or relation.
 
 ### 6. Witnesses, Reports, and Obstruction
 
-On a supplied report `pi : X → R` and demand `need : X → Q`, `O pi need a b := pi a = pi b ∧ need a ≠ need b` blocks every total decoder (`O_blocks_factors`). `One.Kernel.O`, `Aleph.Obstruction.O`, and `Aleph.MinusOne.KernelO` are definitionally identical (`One.FoundationalEquivalences.one_O_iff_aleph_O`). On Boolean validity demands, `FiberConstant` equals `AuthorizationIncompleteness.Adequate` (`fiberConstant_iff_authAdequate`). Realized-fiber quotient descent differs from total `Factors` on the empty source (`empty_source_fiber_constant_not_factors`) unless `report` is surjective or the codomain is inhabited.
+On a supplied report `pi : X → R` and demand `need : X → Q`, `O pi need a b := pi a = pi b ∧ need a ≠ need b` blocks every total decoder (`O_blocks_factors`). `AlephCore.Kernel.O`, `Aleph.Obstruction.O`, and `Aleph.MinusOne.KernelO` are definitionally identical (`AlephCore.FoundationalEquivalences.one_O_iff_aleph_O`). On Boolean validity demands, `FiberConstant` equals `AuthorizationIncompleteness.Adequate` (`fiberConstant_iff_authAdequate`). Realized-fiber quotient descent differs from total `Factors` on the empty source (`empty_source_fiber_constant_not_factors`) unless `report` is surjective or the codomain is inhabited.
 
 ### 7. The Two Rules and Obstruction Algebra
 
-The Two Rules (*1. Remove obstruction; 2. Otherwise, build structure*) are audited strictly in `lean4/One/010_TwoRulesObstructionAlgebra.lean` (compiled for the first time in this consolidation):
+The Two Rules (*1. Remove obstruction; 2. Otherwise, build structure*) are audited strictly in `lean4/AlephCore/010_TwoRulesObstructionAlgebra.lean` (compiled for the first time in this consolidation):
 
 | Status Dimension | Verdict | Exact Lean Anchor |
 |---|---|---|
@@ -52,19 +52,19 @@ The Two Rules (*1. Remove obstruction; 2. Otherwise, build structure*) are audit
 
 ### 8. Witnessed Difference Programme (WDP) — Integrated Mathematical Nucleus
 
-WDP is not a parallel foundational system. Its finite obstruction core coincides definitionally with `One.Kernel.O` and `One.Dual.Observer X A ≃ OmegaCodex.ZeroEquivalence.Kernel X A` (`observer_zeroRel_iff_kernel_zeroRel`). Its genuinely distinct additions—linear cochain/cycle period (`IR-2 > IR-1` in `Aleph.«0.4.0.0.0.CyclePeriod»`), `FiniteLiftObstruction`, discrete `ℓ¹` dual certificates, and finite process composition—live canonically in `fm/lean/`. Seven previously orphaned zero-Mathlib WDP Lean modules (`FiniteStateEffectReadout`, `DistinctImageCompletion`, `QuantumImports`, `CARResponseWitness`, `TrotterCharPoly`, `WdpSyntax`, `WdpParser`) were migrated to `fm/lean/Math/WitnessedDifference/` and verified on Lean `v4.35.0`, fixing the live broken import in `FiniteProcessComposition`. Twelve Mathlib-dependent analytic/physical WDP companions remain fenced in `atlas/ANA-004-WDP/` with explicit pointer to this canonical program.
+WDP is not a parallel foundational system. Its finite obstruction core coincides definitionally with `AlephCore.Kernel.O` and `AlephCore.Dual.Observer X A ≃ OmegaCodex.ZeroEquivalence.Kernel X A` (`observer_zeroRel_iff_kernel_zeroRel`). Its genuinely distinct additions—linear cochain/cycle period (`IR-2 > IR-1` in `Aleph.«0.4.0.0.0.CyclePeriod»`), `FiniteLiftObstruction`, discrete `ℓ¹` dual certificates, and finite process composition—live canonically in `fm/lean/`. Seven previously orphaned zero-Mathlib WDP Lean modules (`FiniteStateEffectReadout`, `DistinctImageCompletion`, `QuantumImports`, `CARResponseWitness`, `TrotterCharPoly`, `WdpSyntax`, `WdpParser`) were migrated to `fm/lean/Math/WitnessedDifference/` and verified on Lean `v4.35.0`, fixing the live broken import in `FiniteProcessComposition`. Twelve Mathlib-dependent analytic/physical WDP companions remain fenced in `atlas/ANA-004-WDP/` with explicit pointer to this canonical program.
 
 ### 9. Presentation-Relative Mathematics
 
-`Aleph.Dynamics.Future` equals `AlephIR.KernelCongruence.ThetaFam` for a single demand over unary word contexts `CtxOf (unaryGen step)` (`One.FoundationalEquivalences.dynamics_future_iff_thetaFam`, axiom-free). Fixing the context class `CtxOf` is essential: allowing all functions collapses `ThetaFam` to equality (`thetaFam_univ_collapse`). On a 3-element carrier, a binary context separates states indistinguishable under all unary iterations (`binary_breaks_unary_on_three`, `RR-8`).
+`Aleph.Dynamics.Future` equals `AlephIR.KernelCongruence.ThetaFam` for a single demand over unary word contexts `CtxOf (unaryGen step)` (`AlephCore.FoundationalEquivalences.dynamics_future_iff_thetaFam`, axiom-free). Fixing the context class `CtxOf` is essential: allowing all functions collapses `ThetaFam` to equality (`thetaFam_univ_collapse`). On a 3-element carrier, a binary context separates states indistinguishable under all unary iterations (`binary_breaks_unary_on_three`, `RR-8`).
 
 ### 10. Local Adequacy and Globalization Obstruction
 
-Local satisfiability does not entail untagged joint satisfiability (`left_local`, `right_local`, `untagged_joint_impossible`, `tagged_joint_exists` in `One.«030_HostCommitmentsAndBoundary»`), matching the estate's cycle/holonomy obstructions (`c09_four_vertex_tree_no_global_section`, `c10_k4_three_color_closed_walk_no_global`, `bell_local_green_global_red`).
+Local satisfiability does not entail untagged joint satisfiability (`left_local`, `right_local`, `untagged_joint_impossible`, `tagged_joint_exists` in `AlephCore.«030_HostCommitmentsAndBoundary»`), matching the estate's cycle/holonomy obstructions (`c09_four_vertex_tree_no_global_section`, `c10_k4_three_color_closed_walk_no_global`, `bell_local_green_global_red`).
 
 ### 11. Lift and Forget (Before `Aleph`)
 
-`Lift` and `Forget` are definable before `Aleph` as host-relative tests (`One.Dual.Words`, `One.«020_LiftForgetAndOperadBoundaries»`). Key established limits:
+`Lift` and `Forget` are definable before `Aleph` as host-relative tests (`AlephCore.Dual.Words`, `AlephCore.«020_LiftForgetAndOperadBoundaries»`). Key established limits:
 - Finite underdetermination & minimal residual `|R| ≥ 2` (`finite_underdetermination`, `minimal_residual_repair`, `UAWD003`).
 - Pairwise non-isomorphic lift/forget models (`mSep_not_iso_mCol`, `mSep_not_iso_mSwap`, `mCol_not_iso_mSwap`) and no upper safe transitive equivalence (`no_upper_safe_eq`).
 - Unary pairing obstruction: `Pairable` on a unary signature with `F ∘ L = id` collapses `α` to a subsingleton (`pairable_subsingleton`, `RR-5`), with `(TotalCut, AssocCut, ExchangeCut, ContextL)` mutually independent (`cut_laws_independent`).
@@ -74,7 +74,7 @@ Local satisfiability does not entail untagged joint satisfiability (`left_local`
 
 ### 12. Aleph, 13. Aleph IR & Normal Forms, 14. Executable Computation
 
-Parts II–XI below carry the full verified `Aleph` (`Capacity`, `Erasure`, `Algebra`, `Chains`, `LiftSchedules`), `AlephIR` (`IR1`–`IR4`, `SymbolGame` partial refusal, `IrLedgerCore`, `KernelCongruence`), `NormalForms` (`FaithfulNormalization`, `RR-7`–`RR-9`), and independent-memory (`TS-01`, `TS-03`) developments. Executable computation is strictly separated from classical noncomputable existence (`total_factorization`): `findObstructionList` (`One.«030»`), `RawTerm` / `evalRaw` (`One.«020»`), `aleph-demand-check` (`fm/lean/AlephIR/DemandCheck.lean`), and `code/rust/wdp/` execute deterministically on explicit finite inputs.
+Parts II–XI below carry the full verified `Aleph` (`Capacity`, `Erasure`, `Algebra`, `Chains`, `LiftSchedules`), `AlephIR` (`IR1`–`IR4`, `SymbolGame` partial refusal, `IrLedgerCore`, `KernelCongruence`), `NormalForms` (`FaithfulNormalization`, `RR-7`–`RR-9`), and independent-memory (`TS-01`, `TS-03`) developments. Executable computation is strictly separated from classical noncomputable existence (`total_factorization`): `findObstructionList` (`AlephCore.«030»`), `RawTerm` / `evalRaw` (`AlephCore.«020»`), `aleph-demand-check` (`fm/lean/AlephIR/DemandCheck.lean`), and `code/rust/wdp/` execute deterministically on explicit finite inputs.
 
 ### 15. Below, Above, and Outside Lean
 
@@ -86,15 +86,15 @@ Parts II–XI below carry the full verified `Aleph` (`Capacity`, `Erasure`, `Alg
 
 | Category | Pairs | Status / Witness |
 |---|---|---|
-| **A (Definitional)** | `One.Kernel.{O,Factors,Joint}` ≡ `Aleph.{Obstruction,Refinement}.*`; `FiberConstant` ≡ `AuthIncompleteness.Adequate` (`Bool`); `AlephIR.{FiniteLiftObstruction,MarkedPartition}` ≡ `fm/lean/Aleph/*` | Compiled (`Iff.rfl` / `rfl`); `AlephIR` duplicates **retired** |
-| **B (Provably equiv.)** | `One.Dual.Observer` ≃ `ZeroEquivalence.Kernel`; `ReportDecoder` ⇐ `One.Kernel`; `Dynamics.Future` ↔ `ThetaFam` (unary `CtxOf`) | Compiled in `One.«000_FoundationalEquivalences»` |
+| **A (Definitional)** | `AlephCore.Kernel.{O,Factors,Joint}` ≡ `Aleph.{Obstruction,Refinement}.*`; `FiberConstant` ≡ `AuthIncompleteness.Adequate` (`Bool`); `AlephIR.{FiniteLiftObstruction,MarkedPartition}` ≡ `fm/lean/Aleph/*` | Compiled (`Iff.rfl` / `rfl`); `AlephIR` duplicates **retired** |
+| **B (Provably equiv.)** | `AlephCore.Dual.Observer` ≃ `ZeroEquivalence.Kernel`; `ReportDecoder` ⇐ `AlephCore.Kernel`; `Dynamics.Future` ↔ `ThetaFam` (unary `CtxOf`) | Compiled in `AlephCore.«000_FoundationalEquivalences»` |
 | **C (Conditional)** | `FiberConstant` ↔ `Factors` (needs `report` surjective or `Nonempty Q` + choice); `MinusOne` ↔ `KernelO` (`Bool` bridge only) | Separated by `empty_source_fiber_constant_not_factors` |
-| **D (Strictly stronger)** | `IR-2` > `IR-1`; multi-port > unary (`RR-8`); `Least` > `InclusionMinimal` > `LocallyIrreducible` > `Sufficient` (`AB36`); `Joint` > `Local` | Compiled in `One.{010,020,030}` |
-| **E/F (Distinct / Incompatible)** | Obstruction witness ≠ removal; removal ≠ demand change (`AB34`); warrant ≠ authority (`AB33`); refusal ≠ negation (`AB32`); `Irrefl` ≠ apartness; `no_local_pr_box` scoped strictly to deterministic local `Bool → Bool` | Compiled in `One.{000,010,020,030}` |
+| **D (Strictly stronger)** | `IR-2` > `IR-1`; multi-port > unary (`RR-8`); `Least` > `InclusionMinimal` > `LocallyIrreducible` > `Sufficient` (`AB36`); `Joint` > `Local` | Compiled in `AlephCore.{010,020,030}` |
+| **E/F (Distinct / Incompatible)** | Obstruction witness ≠ removal; removal ≠ demand change (`AB34`); warrant ≠ authority (`AB33`); refusal ≠ negation (`AB32`); `Irrefl` ≠ apartness; `no_local_pr_box` scoped strictly to deterministic local `Bool → Bool` | Compiled in `AlephCore.{000,010,020,030}` |
 
 ### 17. The Anhypostatic Frontier (`AC-0`..`AC-3`; Rounds 1–6 Investigation)
 
-Retained in `experiments/006_below_above_outside_lean/anhypostatic_calculus/{v000.md,...,v006.md}` and **fenced strictly apart from established claims**. The seven transcripts (Rounds 1–6; Round 5 exists as two parallel, differently-prompted investigations, `v004.md` and `v005.md`) form a completed preliminary investigation, not yet a derivation resolving the root antichain in [FOUNDATIONAL_DAG.md](FOUNDATIONAL_DAG.md). Full claim-by-claim crosswalk: [ANHYP_CROSSWALK.md](ANHYP_CROSSWALK.md).
+Retained in `experiments/006_below_above_outside_lean/anhypostatic_calculus/{v000.md,...,v006.md}` and **fenced strictly apart from established claims**. The seven transcripts (Rounds 1–6; Round 5 exists as two parallel, differently-prompted investigations, `v004.md` and `v005.md`) form a completed preliminary investigation, not yet a derivation resolving the root antichain in [foundational_dag.md](foundational_dag.md). Full claim-by-claim crosswalk: [anhyp_crosswalk.md](anhyp_crosswalk.md).
 
 | Document | Principal Contribution | Verdict |
 |---|---|---|
@@ -108,25 +108,25 @@ Retained in `experiments/006_below_above_outside_lean/anhypostatic_calculus/{v00
 
 - **Central restriction:** `Demand for a distinction ≠ Evidence of a distinction`.
 - **Four separated research targets (linear dependency not assumed):** `AC-0` (what warrants representation?), `AC-1` (what warrants recognition?), `AC-2` (what warrants correspondence? — conditional progress here), and `AC-3` (what warrants persistence?). `v003.md`'s Symbol Game experiment imports a parser, delimiters (`< >`), slots, glyph recognition, and rewriting rules; it tests behavior inside a supplied representation, not `AC-0` or `AC-1`.
-- **Finite alignment obstruction (`AC-2`, generalizing `<AB><CD>`):** Given two finite contexts each containing $n$ distinguishable but symmetrically presented constituents with all bijective alignments initially admissible, there are $n!$ possible alignments. Any report that deterministically identifies the exact alignment must distinguish at least $n!$ possibilities, giving minimum binary encoding capacity $B_{\min} = \lceil \log_2(n!) \rceil$ bits ($n = 2 \to 1$, $3 \to 3$, $4 \to 5$, $5 \to 7$, $10 \to 22$). This is an application of the existing projection obstruction kernel (`One.Kernel.O` / `Aleph.Obstruction.O`): correspondence cost can exceed either local presentation's description cost. It establishes a requirement on cross-context discrimination, **not** physical persistence or a persistent checker.
-- **Compiled controls (`One.«030_HostCommitmentsAndBoundary»`):** `single_use_unit_warrant_unique` (refutes Round 1's claim that 2 inscriptions are necessary for a single-use warrant), `ind_ne_id_witness` / `not_ind_implies_ne_witness` (`ND`/`WND`/`IND`/`ID` separation), `untagged_joint_impossible` / `tagged_joint_exists` (`E8`), `refusal_ne_negation` (`AB32`), `oneshot_non_assoc_witness` / `oneshot_no_left_identity` (`AB41`).
-- **Deduplicated antibodies:** `AC-AB01`–`AC-AB10` are crosswalked against `FAB-01`–`FAB-17` in [OPERADS_AND_ANTIBODIES.md](OPERADS_AND_ANTIBODIES.md).
+- **Finite alignment obstruction (`AC-2`, generalizing `<AB><CD>`):** Given two finite contexts each containing $n$ distinguishable but symmetrically presented constituents with all bijective alignments initially admissible, there are $n!$ possible alignments. Any report that deterministically identifies the exact alignment must distinguish at least $n!$ possibilities, giving minimum binary encoding capacity $B_{\min} = \lceil \log_2(n!) \rceil$ bits ($n = 2 \to 1$, $3 \to 3$, $4 \to 5$, $5 \to 7$, $10 \to 22$). This is an application of the existing projection obstruction kernel (`AlephCore.Kernel.O` / `Aleph.Obstruction.O`): correspondence cost can exceed either local presentation's description cost. It establishes a requirement on cross-context discrimination, **not** physical persistence or a persistent checker.
+- **Compiled controls (`AlephCore.«030_HostCommitmentsAndBoundary»`):** `single_use_unit_warrant_unique` (refutes Round 1's claim that 2 inscriptions are necessary for a single-use warrant), `ind_ne_id_witness` / `not_ind_implies_ne_witness` (`ND`/`WND`/`IND`/`ID` separation), `untagged_joint_impossible` / `tagged_joint_exists` (`E8`), `refusal_ne_negation` (`AB32`), `oneshot_non_assoc_witness` / `oneshot_no_left_identity` (`AB41`).
+- **Deduplicated antibodies:** `AC-AB01`–`AC-AB10` are crosswalked against `FAB-01`–`FAB-17` in [operads_and_antibodies.md](operads_and_antibodies.md).
 - **Not established:** a bearer-free calculus, persistent re-identification without persistence terms, joint establishment without an admitted evaluator/packaging, or an earned operadic law over one-shot judgments.
 
 - **Round 5a (`v004.md`) dependency audit:** with scoped sub-terms (`0a` demanded cut, `0b` stand-in license, `0c` reification; `1a` local matching, `1b` criterion-level matching; `2c` capacity, `2v` validation; `3` persistent bearer), the linear story representation → recognition → correspondence → persistence is **not forced**: `AC-0` stands without `AC-1`/`AC-2`/`AC-3`; `AC-1` requires only the thin `0a` cut, not `0b`/`0c`; `2c` requires neither warranted `AC-1` nor `AC-3`; `AC-3` requires `AC-1` plus a non-splitting commitment, not `AC-2`. The Round 4 question posed in §19.1 is answered within the standing finite model: independent renaming acts transitively on alignments, so an invariant binary verdict is constant over all alignments and validates no endpoint-specific bridge; a one-shot external rule can select a certificate but claims no range invariance.
 - **Round 5b (`v005.md`) representation results (finite host experiment, prose-checked):** the same inscriptions `AB`/`AC` support opposite localized-alteration verdicts under literal glyph recognition vs. one-class recognition collapse, so no semantic claim follows from raw spelling with the recognition convention open. A position-wise equality pattern survives exactly the injective, position-preserving recodings. **Host-level classification theorem:** a Boolean consequence `F` realizable through every convention in a class `C` (same `F` on the same raw strings) exists iff `F` is constant on the classes of the chain-closure relation `~C` (two strings linked when some convention recognizes them alike); a nonconstant invariant consequence exists iff `~C` has ≥ 2 classes. Under a collapse-rich class only constants survive; under an all-injective class every `F` survives. Shared glyph identity is eliminable given an explicit crosswalk; comparison is not.
 - **Round 6 (`v006.md`) co-arising results (finite host class, prose-checked, no tool run):** complementarity is bridge-relative — CM1's two locally inadequate 3-role/two-valued reports jointly recover `f=(0,1,0)` under Bridge A and not under Bridge B over identical local evidence; local inadequacy does not determine complementarity, and compatibility does not imply it. **All-bridge collapse:** joint recovery under *every* bijection holds iff the function already factors through the local report (scope note: the countermodel direction uses the second report's non-injectivity, as in CM1). Joint recoverability ≠ joint establishment (no admission rule is supplied by factorization). The scalar joint–common gap `G` is **refuted** as a complete invariant (CM3: equal `G=2`, join profiles `(3,1)` vs `(2,2)`). Reciprocal constraint propagation (CM4) consumes a shared variable; co-arising in the sense of generating the local distinction conditions themselves (target D) is **not yet meaningfully expressible** in the Round 6 apparatus. Naming verdict unchanged: `NAME FIXED BUT CALCULUS NOT EARNED`.
-- **Still not established:** a bearer-free calculus; any of the Round 5/6 results as Lean theorems (all are prose finite checks, none compiled in `One/`); an earned operadic law (Round 6 explicitly derives none: pairing is packaging, not composition).
+- **Still not established:** a bearer-free calculus; any of the Round 5/6 results as Lean theorems (all are prose finite checks, none compiled in `AlephCore/`); an earned operadic law (Round 6 explicitly derives none: pairing is packaging, not composition).
 
 ### 18. Established Results & Axiom Footprint (`v4.35.0`)
 
-`lake build One` (106 jobs, exit 0) and `fm/lean` WDP build (all 8 modules + `AlephIR` + `aleph-demand-check`, exit 0) elaborate cleanly under `leanprover/lean4:v4.35.0` with zero `sorryAx`, zero `admit`, and zero new custom axioms. Of the 69 new theorems in `One/000`–`030`, 54 depend on zero axioms, 12 on `[propext]`, 3 on `[propext, Quot.sound]`, and **0 on `Classical.choice`**. Exact listings appear in `paper_claim_ledger.md` Part XII.
+`lake build AlephCore` (106 jobs, exit 0) and `fm/lean` WDP build (all 8 modules + `AlephIR` + `aleph-demand-check`, exit 0) elaborate cleanly under `leanprover/lean4:v4.35.0` with zero `sorryAx`, zero `admit`, and zero new custom axioms. Of the 69 new theorems in `AlephCore/000`–`030`, 54 depend on zero axioms, 12 on `[propext]`, 3 on `[propext, Quot.sound]`, and **0 on `Classical.choice`**. Exact listings appear in `paper_claim_ledger.md` Part XII.
 
 ### 19. Unresolved Obligations & Smallest Next Exact Questions
 
 1. **Anhypostatic frontier (Rounds 5–6 landed; `AC-0`/`AC-1`/`AC-2` boundary):** the Round 5 question formerly stated here is answered in §17 (invariant verdicts under full independent renaming are constant). The smallest remaining exact question is Round 6's: *can a reciprocal constraint between two independently presented local descriptions be expressed without declaring a shared variable, a domain of possible bridges, or a global realization — and if so, can it yield a bridge-invariant joint consequence that does not already factor through either local report?* Round 6's verdict: not as an interpreted nontrivial constraint while excluding all three; the smallest missing admission is a rule giving the constraint joint semantic force, plus a specified class of allowed local relabelings if invariance is claimed. Open sub-question from Round 5a: under the reduced renaming group from one distinguished endpoint per side (two orbits on alignments), does validating one endpoint-specific bridge require only criterion-level `AC-1`, or also an `AC-3`-type non-splitting marker?
 2. **Non-Boolean `MinusOne` → `Obstruction.O` bridge:** *Does general non-Boolean confrontation reduce to `Obstruction.O`, or is there a finite non-Boolean confrontation model that separates them?*
-3. **Conservative retention parity check:** *Line-by-line parity diff of `lean4/One/5.4.SnSyntaxDescent.lean` (12 unmapped decls) and `lean4/One/4.0.ConstructiveSynthesis.lean` (146 unmapped decls) against `fm/lean/Aleph/`.*
+3. **Conservative retention parity check:** *Line-by-line parity diff of `lean4/AlephCore/5.4.SnSyntaxDescent.lean` (12 unmapped decls) and `lean4/AlephCore/4.0.ConstructiveSynthesis.lean` (146 unmapped decls) against `fm/lean/Aleph/`.*
 4. **Colored operad law check (`A29`/`A30`):** *Under a concrete `A29`-safe multi-sorted color typing for `FOP-01`/`FOP-06`/`FOP-09`, does substitution associativity hold or yield a new finite countermodel?*
 5. **Downstream WDP Mathlib companions:** *Decide whether the 12 Mathlib `.lean` files retained in `atlas/ANA-004-WDP/` stay permanently in that downstream companion or migrate to a dedicated Mathlib-enabled package outside zero-Mathlib `fm/lean/Aleph/`.*
 
@@ -139,14 +139,14 @@ Retained in `experiments/006_below_above_outside_lean/anhypostatic_calculus/{v00
 **Table of Contents (all parts):**
 - [Consolidated Synthesis (2026-12-25)](#consolidated-synthesis-2026-12-25)
 - [Independent memory for a future comparison](#independent-memory-for-a-future-comparison)
-- [Part I: One](#part-i-one) · [Part II: Aleph](#part-ii-aleph) · [Part III: Aleph IR](#part-iii-aleph-ir)
+- [Part I: Core Boundary](#part-i-core-boundary) · [Part II: Aleph](#part-ii-aleph) · [Part III: Aleph IR](#part-iii-aleph-ir)
 - [Part IV: Recovery, construction and stable use](#part-iv-recovery-construction-and-stable-use) · [Part V: Structural admission](#part-v-structural-admission-what-the-historical-systems-became)
 - [Part VI: Pre-Genesis](#part-vi-pre-genesis-ana-000-pregen) · [Part VII: S(n)](#part-vii-sn-ana-001-sn) · [Part VIII: MSS-N](#part-viii-mss-n-ana-002-mssn) · [Part IX: Genesis Atlas](#part-ix-genesis-atlas-ana-003-gen)
 - Plus Differential Audit, Closure Census, IR Ledger & Counterexamples, Part X (WDP correspondence), and Part XI (Research nuggets RN-001–RN-010) below.
 
-One, Aleph, and Aleph IR concern three different layers of the same
+AlephCore, Aleph, and Aleph IR concern three different layers of the same
 research program: the minimal observation/obstruction kernel, its typed
-mathematical developments, and faithful representation change. One does
+mathematical developments, and faithful representation change. AlephCore does
 not grant an external carrier; Aleph requires explicit demands and
 witnesses; Aleph IR retains the extra structure that a consumer can
 distinguish. The three parts below preserve the original evidence and
@@ -158,10 +158,10 @@ agree today, a permitted partial rewrite that succeeds on one and refuses
 on the other separates their futures. Typed sections must reject outside
 their image. These are interface laws, not a claim that all grammars or
 rewrites are semantically complete. See
-[`lean4/One/1.2.AlephIR.lean`](lean4/One/1.2.AlephIR.lean) and
+[`lean4/AlephCore/1.2.AlephIR.lean`](lean4/AlephCore/1.2.AlephIR.lean) and
 [`GrammarRewriting.lean`](../ANA-051-PFP-SYMGAME/lean/GrammarRewriting.lean).
 
-- [Part I: One](#part-i-one): no consequences without an entered witness.
+- [Part I: Core Boundary](#part-i-core-boundary): no consequences without an entered witness.
 - [Part II: Aleph](#part-ii-aleph): mathematical kernels, witnesses and development claims.
 - [Part III: Aleph IR](#part-iii-aleph-ir): demand-sensitive normalization and evidence.
 - [Independent memory for a future comparison](#independent-memory-for-a-future-comparison).
@@ -290,8 +290,8 @@ minimum alphabet size even with a single readout and no later control.
    $\pi=h\circ q$ for a surjective $q$ with $\ker q\subseteq\Theta$.
    Its Lean theorem and the finite clock/spin table remain in their
    ANA-666 owner files.
-   [IR core.](lean4/One/3.3.IrLedgerCore.lean)
-   [Clock and spin table.](lean4/One/3.4.IrLedgerCounterexamples.lean)
+   [IR core.](lean4/AlephCore/3.3.IrLedgerCore.lean)
+   [Clock and spin table.](lean4/AlephCore/3.4.IrLedgerCounterexamples.lean)
    [Aleph integration.](../../fm/lean/Aleph/0.2.3.1.9.IndependentComparison.lean)
    `Replay and novelty assessment.` (historical path `../../../../atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/ir/review.md#verification`, absent at `HEAD`)
 
@@ -311,7 +311,7 @@ determines the state label.
 The joint-demand theorem `sameFuture_joint` says that, with the same table,
 normalizing a paired demand gives the intersection of the separately
 normalized kernels. Neither demand needs to determine the label for that law.
-The independent ONE bridge [Future.lean](lean4/One/1.5.FaithfulNormalization.lean) proves the
+The independent ONE bridge [Future.lean](lean4/AlephCore/1.5.FaithfulNormalization.lean) proves the
 corresponding all-word intersection law for the existing partial-action
 interface. It protects success and refusal. Rational cost and finite
 termination are additional terms of the PFP algorithm, whose owner is
@@ -323,7 +323,7 @@ over demands is the joint law above and shrinks the relation;
 intersecting the kernels of all stable refinements lands at the finest
 end of that family (the identity report is always one of them), not the
 greatest. The construction is a single map, the label-augmented future
-profile `futureReport T q` in [Future.lean](lean4/One/1.5.FaithfulNormalization.lean) §7/§12:
+profile `futureReport T q` in [Future.lean](lean4/AlephCore/1.5.FaithfulNormalization.lean) §7/§12:
 its kernel is the intersection over all words of the pulled-back readout
 kernels, and `futureReport_greatest_five` checks the five properties —
 equivalence, respect for the report-and-label kernel, stability,
@@ -375,20 +375,20 @@ relative to a declared algebra. No link inherits the previous link's
 evidence: a kernel is not a decoder, a decoder is not admitted, and
 admission is not authority.
 
-## Part I: One
+## Part I: Core Boundary
 
 Historical source: `paper.md` (pinned main revision `012d37ac40d2b919d02284c0a49e8c69cad72083`).
 
 Historical source metadata:
 
 ```yaml
-title: "One"
+title: "AlephCore"
 author: "Jeremy H. Carroll"
 version: "v0.0.0.9"
 authority_effect: "None"
 ```
 
-### One
+### Core Boundary
 
 **Author:** Jeremy H. Carroll  
 **Version:** v0.0.0.9  
@@ -396,7 +396,7 @@ authority_effect: "None"
 
 Nothing further follows.
 
-The sentence to be read is: there is simply One. On the terms below, that sentence does not yield a carrier, a numeral, a difference, a relation, a place, a time, or a speaker. The grammar that carries the sentence is not that yield. Aleph's mark is a later setting of a host type to `Unit`. The theorems about the token are theorems about that setting.
+The sentence to be read is: there is simply AlephCore. On the terms below, that sentence does not yield a carrier, a numeral, a difference, a relation, a place, a time, or a speaker. The grammar that carries the sentence is not that yield. Aleph's mark is a later setting of a host type to `Unit`. The theorems about the token are theorems about that setting.
 
 An earlier prompt, Lift. Forget., named further statements. They are copied in Carried external statements. The copy does not make them follow.
 
@@ -406,11 +406,11 @@ Read Aleph as a language through which reality might become expressible without 
 
 There are no containers. No space. No time. No distance. No dimension. No metric. No objects. No names. No numbers. No sets. No types. No categories. No observer. No witness. No participant. No inside. No outside. No here. No there. No before. No after. Not even now. No identity. No difference. No relation. No us. No you. No I.
 
-Do not replace any of these with a mathematical abstraction that silently puts them back. Do not mistake the grammar of Aleph for the structure of reality. Do not mistake the machinery required to express mathematics for mathematics that has arisen. Do not read One as a number, a singleton, a totality, a substance, a state, an object, or a unity composed of parts.
+Do not replace any of these with a mathematical abstraction that silently puts them back. Do not mistake the grammar of Aleph for the structure of reality. Do not mistake the machinery required to express mathematics for mathematics that has arisen. Do not read AlephCore as a number, a singleton, a totality, a substance, a state, an object, or a unity composed of parts.
 
 Admit nothing merely because it makes a later construction possible. Expose every assumption that enters.
 
-There is simply One. That is as much as the saying says.
+There is simply AlephCore. That is as much as the saying says.
 
 These refusals are the terms of this reading. They obtain between the parties to the reading. The list may stay open.
 
@@ -426,7 +426,7 @@ Four layers stay separate.
 
 1. **Formal distinction.** Inside the host, listed encodings are separated by the refused items they use, and the fieldless carrier is separated from the empty type and from the numeral 1.
 2. **Structural obstruction.** A positive consequence would be a constructor. None is entered. An irreflexive relation on the fieldless carrier has no related pair.
-3. **Operational specification.** [`lean4/One.lean`](lean4/One.lean) and the historical Rust crate `code/one` (not in the current tree; see Checks) are the checks. They are not the saying.
+3. **Operational specification.** [`lean4/AlephCore.lean`](lean4/AlephCore.lean) and the historical Rust crate `code/one` (not in the current tree; see Checks) are the checks. They are not the saying.
 4. **Performed witnessing.** The elaboration and the Rust tests in the last section were run. Their output is the receipt of those host statements.
 
 #### Rereading the start of Aleph
@@ -443,7 +443,7 @@ The next file, [`fm/lean/Aleph/0.0.0.0.1.Relation.lean`](../../fm/lean/Aleph/0.0
 
 Further down, `directed` is a relation on `Bool`: `false` relates to `true`. `directed_holds` is a related pair on a carrier with two cases. That carrier is not the mark. Nothing in the mark file forces `Bool`.
 
-This package does not import Aleph. [`lean4/One.lean`](lean4/One.lean) repeats the mark pattern under the local name `HostMark` and cites the source. It does not elaborate `token_unique` inside Aleph, and it does not adopt `trivialOnMark` as a consequence.
+This package does not import Aleph. [`lean4/AlephCore.lean`](lean4/AlephCore.lean) repeats the mark pattern under the local name `HostMark` and cites the source. It does not elaborate `token_unique` inside Aleph, and it does not adopt `trivialOnMark` as a consequence.
 
 #### The comparison class
 
@@ -542,7 +542,7 @@ The grammar of the saying is the two items "there is" and "the word One". That l
 
 What follows from the saying, on these terms, is not a further sentence. What follows from an extra fieldless carrier, inside the host, is uniqueness of its inhabitant, and that uniqueness does not select the numeral 1, a report, an irreflexive pair, or the mark.
 
-### ONE-SAY-01: No consequence is entered
+### CORE-SAY-01: No consequence is entered
 
 **Statement.** `Consequence` has no constructor. From an element, the host derives `False`.
 
@@ -552,9 +552,9 @@ What follows from the saying, on these terms, is not a further sentence. What fo
 
 **Counterexamples / Excluded Scope.** countermodel: `Consequence` has no constructor, so there is no element to offer as a positive consequence. obstructs: the inference that the saying yields a positive mathematical structure in this host. The theorem records a decision. It does not generate one. The type is not the saying.
 
-**Lean / Rust / Receipt Pointers.** `OneReading.nothing_follows` in [`lean4/One.lean`](lean4/One.lean). `#print axioms` reports no axioms. Rust: `nothing_follows` on `Consequence`, covered by `consequence_has_no_constructor_to_call` and the integration test.
+**Lean / Rust / Receipt Pointers.** `OneReading.nothing_follows` in [`lean4/AlephCore.lean`](lean4/AlephCore.lean). `#print axioms` reports no axioms. Rust: `nothing_follows` on `Consequence`, covered by `consequence_has_no_constructor_to_call` and the integration test.
 
-### ONE-ENC-02: Each listed encoding puts a refused item back
+### CORE-ENC-02: Each listed encoding puts a refused item back
 
 **Statement.** For every reading in the twelve-element class, the exposed list has length at least 2. The numeral and totality attain 2. The fieldless carrier and the Aleph mark expose the same four items. The trivial relation exposes relation, type, and name. The directed pair on `Bool` exposes difference, relation, type, and name.
 
@@ -566,7 +566,7 @@ What follows from the saying, on these terms, is not a further sentence. What fo
 
 **Lean / Rust / Receipt Pointers.** `exposure_at_least`, `exposure_attained`, `numeral_exposes_number_and_name`, `fieldless_exposes_type_name_object_identity`, `aleph_mark_exposes_the_same_four`, `trivial_relation_exposes_relation`, `directed_on_bool_exposes_difference`. The first two are in the axiom census and depend on no axioms. The list equalities are `rfl`. Rust: `exposed`, `READINGS`, `MIN_EXPOSURE`, both test modules.
 
-### ONE-FLD-03: Uniqueness belongs to the extra carrier
+### CORE-FLD-03: Uniqueness belongs to the extra carrier
 
 **Statement.** Any two inhabitants of the fieldless structure are equal, and there are not two inhabitants declared apart. The structure transports along `Unit` by maps whose round trips are host equality. `Unit` is a subsingleton by the same case split.
 
@@ -578,7 +578,7 @@ What follows from the saying, on these terms, is not a further sentence. What fo
 
 **Lean / Rust / Receipt Pointers.** `fieldless_unique`, `fieldless_no_two_cases`, `fieldless_roundtrip`, `unit_roundtrip`, `fieldless_and_unit_are_subsingletons`. No axioms in the census. Rust: `Fieldless` and `fieldless_unique`.
 
-### ONE-NUM-04: The numeral 1 is not fixed
+### CORE-NUM-04: The numeral 1 is not fixed
 
 **Statement.** Every map from the fieldless carrier to `Nat` is constant. The constant map to 0 and the constant map to 1 are distinct.
 
@@ -590,7 +590,7 @@ What follows from the saying, on these terms, is not a further sentence. What fo
 
 **Lean / Rust / Receipt Pointers.** `fieldless_map_nat_constant`, `numerals_not_fixed`. No axioms. Rust: `const_zero`, `const_one`.
 
-#### ONE-IRR-05: No report is selected, and no irreflexive pair appears
+#### CORE-IRR-05: No report is selected, and no irreflexive pair appears
 
 **Statement.** The constant true report and the constant false report differ as maps on the fieldless carrier. An irreflexive relation on that carrier has no related pair.
 
@@ -602,7 +602,7 @@ What follows from the saying, on these terms, is not a further sentence. What fo
 
 **Lean / Rust / Receipt Pointers.** `reports_not_fixed`, `fieldless_no_irrefl_witness`. No axioms. Rust: `report_true`, `report_false`, `irrefl_witness`.
 
-### ONE-EMP-06: The empty carrier is not this encoding
+### CORE-EMP-06: The empty carrier is not this encoding
 
 **Statement.** `Fieldless ≠ Empty`. The local mark presentation and the local empty presentation are unequal.
 
@@ -612,9 +612,9 @@ What follows from the saying, on these terms, is not a further sentence. What fo
 
 **Counterexamples / Excluded Scope.** countermodel: casting the fieldless inhabitant along an assumed equality with `Empty` has no constructor to land on. obstructs: the inference that the fieldless encoding and the empty carrier are the same reading, and the inference that the saying is the empty type.
 
-**Lean / Rust / Receipt Pointers.** `fieldless_not_empty`, `HostMark.presentation_not_empty`. No axioms. The Rust crate does not represent `Empty` by a second value of `Fieldless`. `Consequence` is the empty enum used for ONE-SAY-01, and it is not `Fieldless`.
+**Lean / Rust / Receipt Pointers.** `fieldless_not_empty`, `HostMark.presentation_not_empty`. No axioms. The Rust crate does not represent `Empty` by a second value of `Fieldless`. `Consequence` is the empty enum used for CORE-SAY-01, and it is not `Fieldless`.
 
-### ONE-NXT-07: Continuation to the mark is not fixed
+### CORE-NXT-07: Continuation to the mark is not fixed
 
 **Statement.** The constant map to `stay` and the constant map to `continueToMark` differ. The Boolean ledger, even with the fieldless carrier turned on, still has the numeral and the continuation turned off.
 
@@ -626,7 +626,7 @@ What follows from the saying, on these terms, is not a further sentence. What fo
 
 **Lean / Rust / Receipt Pointers.** `continuation_not_fixed`, `host_check_selects_neither`, `fieldless_ledger_still_selects_neither`. No axioms. Rust: `stay`, `continue_to_mark`, `host_check`, `with_fieldless`.
 
-#### ONE-MRK-08: The Aleph mark is the same pattern, entered separately
+#### CORE-MRK-08: The Aleph mark is the same pattern, entered separately
 
 **Statement.** Locally, a presentation set to `Unit` has a unique token and does not supply two cases, and it is not `Empty`. This repeats the pattern of `Aleph.Mark.token_unique`, `Aleph.Mark.no_two_cases`, and `Aleph.Mark.presentation_not_empty_carrier`.
 
@@ -638,7 +638,7 @@ What follows from the saying, on these terms, is not a further sentence. What fo
 
 **Lean / Rust / Receipt Pointers.** `HostMark.token_unique`, `HostMark.no_two_cases`, `HostMark.presentation_not_empty`, lines matching the case split in [`fm/lean/Aleph/0.0.0.0.0.Mark.lean`](../../fm/lean/Aleph/0.0.0.0.0.Mark.lean) at `token_unique` and `no_two_cases`. No axioms. Source citations for the relation file are prose citations of `trivialOnMark_holds`, `subsingleton_irrefl_no_pair`, `mark_no_witnessed`, and `directed_holds`. Those four were not re-elaborated here.
 
-### ONE-GRM-09: The word in the saying is not the numeral
+### CORE-GRM-09: The word in the saying is not the numeral
 
 **Statement.** The grammar list is "there is" and "the word One". The numeral reading exposes `number` and `name`. The grammar list is not a constructor of `Reading`.
 
@@ -652,23 +652,23 @@ What follows from the saying, on these terms, is not a further sentence. What fo
 
 #### Carried external statements
 
-The two Lift. Forget. notes are not premises of the saying. Their theorem-shaped names, the steps the notes call lemma-shaped, the prose headings, and the two citations are indexed in [paper_claim_ledger.md](paper_claim_ledger.md). That index stays `UNCOMPILED_EXTERNAL`. None of those names is elaborated in [`lean4/One.lean`](lean4/One.lean) or in the historical Rust crate `code/one` (not in the current tree). None follows from the saying. `AuthorityEffect` stays None.
+The two Lift. Forget. notes are not premises of the saying. Their theorem-shaped names, the steps the notes call lemma-shaped, the prose headings, and the two citations are indexed in [paper_claim_ledger.md](paper_claim_ledger.md). That index stays `UNCOMPILED_EXTERNAL`. None of those names is elaborated in [`lean4/AlephCore.lean`](lean4/AlephCore.lean) or in the historical Rust crate `code/one` (not in the current tree). None follows from the saying. `AuthorityEffect` stays None.
 
-The shapes are not Aleph theorems. Sentence S is not `Stable`. Sentence D carries the collision obstruction, a section-sufficiency direction, and an effective-epimorphism biconditional on the kernel pair. Ledger row `ONE-C03` keeps those formulations apart: they disagree on the codomain, and the Lean collision obstruction and section sufficiency are not that biconditional. None of those formulations is identified with `induced_iff_factors`. Sentence G is not `Recoverable` if and only if `FiberConstant`. Sentence Q is not `adequate_iff_quotient`. Sentence N states several separations. They are not one Aleph theorem. Where a note and an Aleph file use similar words, the correspondence is unresolved until both sides are elaborated. This paper does not supply that elaboration.
+The shapes are not Aleph theorems. Sentence S is not `Stable`. Sentence D carries the collision obstruction, a section-sufficiency direction, and an effective-epimorphism biconditional on the kernel pair. Ledger row `CORE-C03` keeps those formulations apart: they disagree on the codomain, and the Lean collision obstruction and section sufficiency are not that biconditional. None of those formulations is identified with `induced_iff_factors`. Sentence G is not `Recoverable` if and only if `FiberConstant`. Sentence Q is not `adequate_iff_quotient`. Sentence N states several separations. They are not one Aleph theorem. Where a note and an Aleph file use similar words, the correspondence is unresolved until both sides are elaborated. This paper does not supply that elaboration.
 
-### ONE-EXT-00: The copied statements are not consequences of the saying
+### CORE-EXT-00: The copied statements are not consequences of the saying
 
 **Statement.** The ledger index is the list copied from the notes. None of it follows from the saying. None of it was elaborated in this package.
 
-**Holds On (Terms).** The refusals in the saying. The host boundary ONE-SAY-01 through ONE-GRM-09 is a different claim.
+**Holds On (Terms).** The refusals in the saying. The host boundary CORE-SAY-01 through CORE-GRM-09 is a different claim.
 
-**Discharges / Extends.** Discharges nothing. Does not discharge ONE-SAY-01.
+**Discharges / Extends.** Discharges nothing. Does not discharge CORE-SAY-01.
 
 **Counterexamples / Excluded Scope.** countermodel: a name in the index can hold under its own hypotheses and still not follow from the saying. obstructs: treating the index as a theorem of the saying or as a theorem of Aleph.
 
 **Lean / Rust / Receipt Pointers.** [paper_claim_ledger.md](paper_claim_ledger.md). No Lean theorem. No Rust test.
 
-### ONE-EXT-RES: The model reply leaves no remainder
+### CORE-EXT-RES: The model reply leaves no remainder
 
 **Statement.** The reply in `docs/fugu_one_residue_reply.md` (historical; not in the current tree, evidence downgraded to the call record below) states that each of S, D, I, A, G, Q, and N leaves `EMPTY`, that none of those remainders follows from the saying, and that the common remainder is `EMPTY`.
 
@@ -680,7 +680,7 @@ The shapes are not Aleph theorems. Sentence S is not `Stable`. Sentence D carrie
 
 **Lean / Rust / Receipt Pointers.** The reply file. Call record: finish=stop, 656 characters, fugu-ultra-v2.0.
 
-### ONE-EXT-RING: The prompt's question and the review's dispute
+### CORE-EXT-RING: The prompt's question and the review's dispute
 
 **Statement.** The prompt's obstruction list, the review's three formulations, and the open problems remain `UNCOMPILED_EXTERNAL` on the ledger. The full One Rule for the Universe research transcript (historical `docs/one_ring_to_rule_them_all.md`, blob `2771226359b478b04dde948fd21dc12a8d2578f6` per the change log; not in the current tree) was retained as external evidence: the original prompt, responses from DeepSeek V4, DeepSeek V4.1 Flash, Muse Ember 1.1, Gemini 4 Neon High and Sakana Fugu Ultra V2, and the DeepSeek V4 review. They are not the saying.
 
@@ -692,21 +692,21 @@ The transcript investigates stable observational refinement, descent, universal 
 
 **Counterexamples / Excluded Scope.** obstructs: using the review's verdict as a host theorem. The review's claim that the Gemini section is empty is false of the copied source and is not used.
 
-**Lean / Rust / Receipt Pointers.** Original research transcript (historical, as above; not in the current tree), ledger rows `ONE-EXT-RING` and `ONE-C01` through `ONE-C05`. No new Lean or Rust receipt.
+**Lean / Rust / Receipt Pointers.** Original research transcript (historical, as above; not in the current tree), ledger rows `CORE-EXT-RING` and `CORE-C01` through `CORE-C05`. No new Lean or Rust receipt.
 
-### ONE-EXT-LATER: What a later demand can distinguish
+### CORE-EXT-LATER: What a later demand can distinguish
 
-**Statement.** Let \(c:X\to C\) be a code for a supplied finite presentation, and require a decoder only on realized codes. Every binary demand \(d:X\to\{0,1\}\) factors through \(c\) if and only if \(c\) is injective. If \(c(x)=c(y)\) for distinct \(x\) and \(y\), the indicator of \(\{x\}\) separates them, so that demand does not factor. If \(c\) is injective, each realized code names its source, and the scan in [`lean4/One/1.0.Core.lean`](lean4/One/1.0.Core.lean) (`One.Kernel.every_binary_demand_factors_iff_injective`) returns the demand at that source. Every genuine merge therefore has an explicit separating demand. Whether that demand is admitted is a further commitment. The saying supplies neither \(X\) nor a family of demands. This is a boundary inside a supplied host. It is not a denotation of the saying.
+**Statement.** Let \(c:X\to C\) be a code for a supplied finite presentation, and require a decoder only on realized codes. Every binary demand \(d:X\to\{0,1\}\) factors through \(c\) if and only if \(c\) is injective. If \(c(x)=c(y)\) for distinct \(x\) and \(y\), the indicator of \(\{x\}\) separates them, so that demand does not factor. If \(c\) is injective, each realized code names its source, and the scan in [`lean4/AlephCore/1.0.Core.lean`](lean4/AlephCore/1.0.Core.lean) (`AlephCore.Kernel.every_binary_demand_factors_iff_injective`) returns the demand at that source. Every genuine merge therefore has an explicit separating demand. Whether that demand is admitted is a further commitment. The saying supplies neither \(X\) nor a family of demands. This is a boundary inside a supplied host. It is not a denotation of the saying.
 
 **Holds On (Terms).** A supplied finite source `Fin n`, a supplied code into a type with decidable equality, and an arbitrary function from that source to `Bool`. Decoding is equality of the decoder with the demand on realized codes. Unrealized codes are not constrained.
 
-**Discharges / Extends.** Discharges nothing of the saying. It does not discharge ONE-SAY-01. It answers, inside the supplied host, which later demands still see a merge. The last-compression note (historical ANA-668 debate record; that directory is not in the current tree) records the coarsest code for one fixed list of demands. The quantifier here is over demands that are allowed to arrive later.
+**Discharges / Extends.** Discharges nothing of the saying. It does not discharge CORE-SAY-01. It answers, inside the supplied host, which later demands still see a merge. The last-compression note (historical ANA-668 debate record; that directory is not in the current tree) records the coarsest code for one fixed list of demands. The quantifier here is over demands that are allowed to arrive later.
 
-**Counterexamples / Excluded Scope.** countermodel: equality of two visible bits has boundary counts \((1,0,0,1)\) in the order \(00,01,10,11\). One free hidden bit doubles the realized states and the counts become \((2,0,0,2)\). Every visible feasibility bit survives, because a count is positive in the same four positions. An exact counting demand sees \(1\) become \(2\) and detects the erasure. Scaling the count vector by two changes those numerical values and does not change its equivalence kernel on the four visible inputs, since multiplication by two is injective on the nonnegative integers. [`_ow/one/gemini_03.md`](https://github.com/dbccpage/omega_codex/blob/ac170518b585fd29e5b1bf38f7f1ce369fdd08aa/_ow/one/gemini_03.md) marks this pair `Obs_N = NO` because the tuples differ. The kernel does not differ. obstructs: reading the indicator separation as a consequence of the saying, and reading a change of numerical values as a change of kernel.
+**Counterexamples / Excluded Scope.** countermodel: equality of two visible bits has boundary counts \((1,0,0,1)\) in the order \(00,01,10,11\). One free hidden bit doubles the realized states and the counts become \((2,0,0,2)\). Every visible feasibility bit survives, because a count is positive in the same four positions. An exact counting demand sees \(1\) become \(2\) and detects the erasure. Scaling the count vector by two changes those numerical values and does not change its equivalence kernel on the four visible inputs, since multiplication by two is injective on the nonnegative integers. [`_ow/AlephCore/gemini_03.md`](https://github.com/dbccpage/omega_codex/blob/ac170518b585fd29e5b1bf38f7f1ce369fdd08aa/_ow/AlephCore/gemini_03.md) marks this pair `Obs_N = NO` because the tuples differ. The kernel does not differ. obstructs: reading the indicator separation as a consequence of the saying, and reading a change of numerical values as a change of kernel.
 
 **Lean / Rust / Receipt Pointers.** Current owner:
-[`lean4/One/1.0.Core.lean`](lean4/One/1.0.Core.lean),
-`One.Kernel.every_binary_demand_factors_iff_injective` (the former standalone
+[`lean4/AlephCore/1.0.Core.lean`](lean4/AlephCore/1.0.Core.lean),
+`AlephCore.Kernel.every_binary_demand_factors_iff_injective` (the former standalone
 `lean4/LaterDemand.lean` was absorbed; `AlephIR.later_demand_absorbed` is the
 bridge). The historical standalone elaboration on `leanprover/lean4:v4.33.0`
 reported axioms `propext` and `Quot.sound`, no `sorry`, no
@@ -727,13 +727,13 @@ scaled kernel are checked by the embedded test
 8. The two language copies are not checked against each other.
 9. No distance, duration, measure, or speaker is defined. Their absence is an inspection of the file, not a further theorem.
 10. The statements indexed in the claim ledger were copied from the two Lift. Forget. notes and are not premises of the reading. They use carriers, monoids, quotients, and categories. Those are outside the present terms. The index remains. It is not a premise.
-11. ONE-EXT-RES records a model reply. The reply is not a premise of the reading and not a check of the sketches.
-12. ONE-EXT-RING records the prompt's obstruction list, the review's three formulations, and the open problems. The file's label is not the saying. The review's claim that the Gemini section is empty is false of the file and is not used.
-13. ONE-EXT-LATER quantifies over later binary demands on a supplied finite code. The code, the source, and the demands are extra inputs. They do not follow from the saying. The separating indicator is a host demand. Admitting it is a further commitment.
+11. CORE-EXT-RES records a model reply. The reply is not a premise of the reading and not a check of the sketches.
+12. CORE-EXT-RING records the prompt's obstruction list, the review's three formulations, and the open problems. The file's label is not the saying. The review's claim that the Gemini section is empty is false of the file and is not used.
+13. CORE-EXT-LATER quantifies over later binary demands on a supplied finite code. The code, the source, and the demands are extra inputs. They do not follow from the saying. The separating indicator is a host demand. Admitting it is a further commitment.
 
 #### What this does not say
 
-The manuscript does not identify the saying with a thing, with `Unit`, or with the empty type. It does not produce a place, a time, a numeral, a set, a type, or a speaker from the saying. It does not continue into \(S(n)\) or an observer. The carried external statements are not a denotation of the saying. ONE-EXT-LATER is a theorem about a supplied finite code. It is not a theorem of the saying. The label Lift. Forget. Refuse. is not the saying. The review's verdict that a rule selects relative to a doctrine is not a host theorem. `AuthorityEffect` stays None.
+The manuscript does not identify the saying with a thing, with `Unit`, or with the empty type. It does not produce a place, a time, a numeral, a set, a type, or a speaker from the saying. It does not continue into \(S(n)\) or an observer. The carried external statements are not a denotation of the saying. CORE-EXT-LATER is a theorem about a supplied finite code. It is not a theorem of the saying. The label Lift. Forget. Refuse. is not the saying. The review's verdict that a rule selects relative to a doctrine is not a host theorem. `AuthorityEffect` stays None.
 
 The saying stands. The host stops where a constructor would have to be entered in order to go on.
 
@@ -742,13 +742,13 @@ The saying stands. The host stops where a constructor would have to be entered i
 Toolchain file: `leanprover/lean4:v4.33.0`. Command, from `lean4/`:
 
 ```text
-lake env lean -DwarningAsError=true One.lean
+lake env lean -DwarningAsError=true AlephCore.lean
 ```
 
-Exit 0. For each theorem in the `#print axioms` census — `nothing_follows`, `exposure_at_least`, `exposure_attained`, `fieldless_unique`, `fieldless_no_two_cases`, `fieldless_not_empty`, `fieldless_roundtrip`, `unit_roundtrip`, `numerals_not_fixed`, `reports_not_fixed`, `fieldless_no_irrefl_witness`, `continuation_not_fixed`, `host_check_selects_neither`, `fieldless_ledger_still_selects_neither`, `HostMark.token_unique`, `HostMark.no_two_cases`, `HostMark.presentation_not_empty` — the elaborator reported that the theorem does not depend on any axioms. No `sorry`. The list equalities are `rfl` in the same file. The names in Carried external statements are not in that census. `ONE-EXT-LATER` is not in it either.
+Exit 0. For each theorem in the `#print axioms` census — `nothing_follows`, `exposure_at_least`, `exposure_attained`, `fieldless_unique`, `fieldless_no_two_cases`, `fieldless_not_empty`, `fieldless_roundtrip`, `unit_roundtrip`, `numerals_not_fixed`, `reports_not_fixed`, `fieldless_no_irrefl_witness`, `continuation_not_fixed`, `host_check_selects_neither`, `fieldless_ledger_still_selects_neither`, `HostMark.token_unique`, `HostMark.no_two_cases`, `HostMark.presentation_not_empty` — the elaborator reported that the theorem does not depend on any axioms. No `sorry`. The list equalities are `rfl` in the same file. The names in Carried external statements are not in that census. `CORE-EXT-LATER` is not in it either.
 
 Historical receipt (standalone file since absorbed into
-`lean4/One/1.0.Core.lean`): `lean -DwarningAsError=true LaterDemand.lean` exited 0
+`lean4/AlephCore/1.0.Core.lean`): `lean -DwarningAsError=true LaterDemand.lean` exited 0
 on the same toolchain, with `every_binary_demand_factors_iff_injective` and
 `scanFrom_found` depending on `propext` and `Quot.sound` only. Not re-run
 against the current combined tree.
@@ -757,7 +757,7 @@ No Lean or Cargo process was running before these checks. The package has no Lak
 
 Historical Rust receipt (crate not in the current tree; downgraded, not
 current evidence): `cargo test --offline` on the former
-`ANA-666-ONE/code/one/Cargo.toml` exited 0; crate `one_reading` 0.1.0, no
+`ANA-666-AlephCore/code/AlephCore/Cargo.toml` exited 0; crate `one_reading` 0.1.0, no
 dependencies, seven library tests and one integration test passed.
 
 The Rust tests check the table, the grammar list, equality of fieldless values, the split between the constant numerals 0 and 1, the split between the two reports, rejection of an irreflexive pair, the split between staying and continuing, the ledger switches, and the existence of a function on `Consequence` that cannot be called.
@@ -790,7 +790,7 @@ authority_effect: "None"
 
 Aleph, in this paper, is the Lean layer. The reusable mathematics for the cosmos papers lives in `fm/lean/Aleph`, and the aggregate import is `fm/lean/Aleph.lean`. This manuscript explains that layer. It does not own a second cosmos. Reading order is not a proof dependency. The earlier papers remain the accounts of their own bands: [cosmos index](../documentation/anomalon_cosmos/README.md).
 
-Under that Lean layer sit normal forms and intermediate representations. Both have a first seat on disk, and both are unfinished. `fm/lean/Aleph.lean` does not import `fm/lean/NormalForms`. `fm/lean/NormalForms/NormalFormsCore.lean` imports `Aleph.«0.0.0.0.4.Refinement»` and states list-extremum facts with `Aleph.Obstruction.O`. The IR seat was ANA-667-ALEPH-IR (consolidated into Part III of this paper; no such directory in the current tree), the Python package `omega_engine_one_aleph_ir`, and the Rust package `src/alephir`. Further normal-form layers and further IR layers are still part of the stack under Lean. A theorem proved in one of those seats is a theorem of that seat.
+Under that Lean layer sit normal forms and intermediate representations. Both have a first seat on disk, and both are unfinished. `fm/lean/Aleph.lean` does not import `fm/lean/NormalForms`. `fm/lean/NormalForms/NormalFormsCore.lean` imports `Aleph.«0.0.0.0.4.Refinement»` and states list-extremum facts with `Aleph.Obstruction.O`. The IR seat was ANA-667-ALEPH-IR (consolidated into Part III of this paper; no such directory in the current tree), the Python package `omega_engine/alephir`, and the Rust package `src/alephir`. Further normal-form layers and further IR layers are still part of the stack under Lean. A theorem proved in one of those seats is a theorem of that seat.
 
 #### 1. How this draft was checked
 
@@ -885,7 +885,7 @@ The 29 Discovery forwarding modules are not in this tree. Each public declaratio
 
 `exact_iff_period_zero` says `IsExact g ↔ period g = 0` for the maps on one three-edge integer cycle. `twisted_period_is_one`, in `0.4.0.0.0.CyclePeriod.lean`, says `period twistedOneCochain = 1` and that cochain is not exact. The integer 1 is that loop sum. The theorem does not say that the integer is a cohomology class, and it does not say that it is not one. ANA-110's `H¹` is `ker κ¹` on its own cochain complex. This cycle does not identify the two.
 
-Nothing in this section says that Lift, Forget, or Refuse follows from the sentence "there is simply One."
+Nothing in this section says that Lift, Forget, or Refuse follows from the sentence "there is simply AlephCore."
 
 Description length, counted as file bytes, not as Kolmogorov complexity. At the parent, `fm/lean/Aleph/Discovery` was 82 files and 1,378,446 bytes, of which 29 Lean forwarders were 3,273 bytes. Those 29 files are deleted. The numbered owners were already the declarations. The two theorems named above sit in those owner files. Of the retirement files under `fm/lean/verification`, 38 successors are blob-identical to the parent, 1,092,236 bytes. `aleph_discovery_disposition.tsv` is 11,168 bytes and `check_aleph_preservation.py` is 23,745 bytes. Those two new files make that retirement set 40 files and 1,127,149 bytes. Fourteen narrative files are pinned by blob id and not copied.
 
@@ -895,7 +895,7 @@ Each claim below uses the five fields of an active claim. Status names in the le
 
 ##### ALEPH-C01. The Lean layer and the seats under it
 
-1. **Statement.** The Lean layer accounted for here is `fm/lean/Aleph` with aggregate `fm/lean/Aleph.lean`. Normal forms have a first Lean seat at `fm/lean/NormalForms`. IR has a first seat in ANA-667, `omega_engine_one_aleph_ir`, and `src/alephir`. Further normal-form layers and further IR layers remain to be built under this Lean layer.
+1. **Statement.** The Lean layer accounted for here is `fm/lean/Aleph` with aggregate `fm/lean/Aleph.lean`. Normal forms have a first Lean seat at `fm/lean/NormalForms`. IR has a first seat in ANA-667, `omega_engine/alephir`, and `src/alephir`. Further normal-form layers and further IR layers remain to be built under this Lean layer.
 2. **Holds On (Terms).** The survey revision, the import line of `NormalFormsCore.lean`, and the absence of a `NormalForms` import in `Aleph.lean`, as checked by search in this pass.
 3. **Discharges / Extends.** Replaces the v0.0.0.1 sentence that the package supported no mathematical claim.
 4. **Counterexamples / Excluded Scope.** `countermodel:` ANA-667 still records the λ=0 claim that a scorer always minimizes at the quotient as conjectured in that paper. `obstructs:` reading a conjecture of ANA-667, or a theorem of `NormalForms`, as a theorem of the Aleph aggregate.
@@ -1017,7 +1017,7 @@ Acceptance item 14.3 is not complete. ALEPH-C14 is not an identification of the 
 
 **Obstructions.** `Apartness.IsApart` requires irreflexivity, symmetry, and cotransitivity. `O_irrefl` and `O_symm` are proved. Cotransitivity is not stated. A separator: `a` and `b` have the same report and different demands, and `z` has a different report from both. Then `O` holds at `a, b` and fails at `a, z` and at `z, b`. `HigherCellOnset.d1_cycleTri` is `d1tri cycleTri = 3` for `cycleTri = (1, -1, 1)` on `Int × Int × Int`, and `cycleTri_not_exact` says that triple is not a coboundary. `CyclePeriod`'s twisted cochain has period 1 on a different carrier. `d1_d0_tri` is a direct proof on the triple. `Cochain.coboundary_square_zero` quantifies over a `Complex` and an `AddCommGroup` and is not the proof used. `CoveringDescent.diamond_agreement_not_flat` gives `p1 = p2` with `curvature p1 1 rca ≠ 0`, witnessed by `2, 2, 0`. Path agreement is not flatness and is not `Factors`. `CertifiedHolonomy` defines `proj` on rationals and `D4`. Its `circ` is `e.1 + e.2.1 - e.2.2`, and `d1_d0_zero` says `circ (d0 x y z) = 0`. That is not `period` on the three-edge cycle and not `IsExact`. `GaugeCountermodels.Gauge2` is `Int → Int → Int`. `Sym` and `SepAdd` are properties of that function. The file does not mention `FiberConstant`. `AuthorityFirewall.isAuthS_factors_through_isAuth` says `IsAuthTerminal (guardedTerminal e)` for a `Sum.inl` section. That is not `Obstruction.Factors`. `no_guard_truth_decoder` says no `SevenGuards → Bool` recovers every claim from an all-true guard, and `asserted_guards_not_evidence` is one all-true guard with `¬ (1 = 2)`. `LGGRPrimitiveDifference.zeroRel_equivalence` says `ZeroRel` is an equivalence, hence reflexive. `O` is irreflexive. `SixPredicates` keeps six predicates. Three of the thirty directed implications hold. The predicates were not collapsed. `0.0.0.0.3.Obstruction.lean` is 11,865 bytes and `1.1.2.0.0.Obstruction.lean` is 19,592 bytes. Neither file was deleted.
 
-**Section map, opened and not identified.** `XiArithmetic`, `ConditionalDensityLift`, and `DualWitnessXi` are the integer and rational port: mass, dot products, and the conditional-density statements. A search of those files found no `FiberConstant` and no `Factors`. Zero mass stays refused there, and the real analytic bounds stay unclaimed, as the README says. `0.4.1.10.3.ConditionalDensityChecks` is outside the public aggregate. `SingleCrossing.MeanValueOn` is a hypothesis on a function and an interval. `endpoint_spike_not_mean_value` separates one rational function from that hypothesis. It is not fiber constancy. `ActivationReal` imports Mathlib and was not elaborated. `BilateralRecordChecker` checks stored fields. The file header says those results hold on the stored fields. A search found no `FiberConstant`. `FiniteExhaustion` is a finite-fuel run. `RelationLabels` defines `Sameness` and `DiagonalZero` for a supplied comparison. `ne_of_noSameness` uses the diagonal law. Searches of `StageCapacityControls`, `BoundaryAndEdgeExamples`, and `QuadraticAndModularReadouts` found no `FiberConstant` and no `Factors`. The gauge range `0.4.1.3.0.CoordinateWiseGauge` through `0.4.2.9.0.JordanQuaternion`, and `0.4.1.11.*` and `0.4.1.12.*`, stay Init cores. `GaugeCountermodels` was the file opened from that range. The real `Fin k → ℝ` theorem, Hahn–Banach, and the cofinal density step stay in `fm/lean/Math/ProjectionObstruction`, outside this aggregate. One-note sentences stay carried external statements in ANA-666. They are not Aleph theorems. Lemma S6 stays the deposited open obligation. The integer period is not `ker(κ¹)`.
+**Section map, opened and not identified.** `XiArithmetic`, `ConditionalDensityLift`, and `DualWitnessXi` are the integer and rational port: mass, dot products, and the conditional-density statements. A search of those files found no `FiberConstant` and no `Factors`. Zero mass stays refused there, and the real analytic bounds stay unclaimed, as the README says. `0.4.1.10.3.ConditionalDensityChecks` is outside the public aggregate. `SingleCrossing.MeanValueOn` is a hypothesis on a function and an interval. `endpoint_spike_not_mean_value` separates one rational function from that hypothesis. It is not fiber constancy. `ActivationReal` imports Mathlib and was not elaborated. `BilateralRecordChecker` checks stored fields. The file header says those results hold on the stored fields. A search found no `FiberConstant`. `FiniteExhaustion` is a finite-fuel run. `RelationLabels` defines `Sameness` and `DiagonalZero` for a supplied comparison. `ne_of_noSameness` uses the diagonal law. Searches of `StageCapacityControls`, `BoundaryAndEdgeExamples`, and `QuadraticAndModularReadouts` found no `FiberConstant` and no `Factors`. The gauge range `0.4.1.3.0.CoordinateWiseGauge` through `0.4.2.9.0.JordanQuaternion`, and `0.4.1.11.*` and `0.4.1.12.*`, stay Init cores. `GaugeCountermodels` was the file opened from that range. The real `Fin k → ℝ` theorem, Hahn–Banach, and the cofinal density step stay in `fm/lean/Math/ProjectionObstruction`, outside this aggregate. Core-note sentences stay carried external statements in ANA-666. They are not Aleph theorems. Lemma S6 stays the deposited open obligation. The integer period is not `ker(κ¹)`.
 
 #### 6. The moved development record
 
@@ -1072,7 +1072,7 @@ Historical source: `paper_aleph_ir.md` (pinned main revision `012d37ac40d2b919d0
 
 Aleph should earn a new representation by showing what a consumer could do with it that the old report made impossible. The smallest convincing result would fit on one page: a declaration supplies a demand, two inputs agree under the old report, a permitted continuation separates them, a checked repair explains both the split and the merges that survive, and a second family uses the repair. An inventory, a small quotient, and a short encoding each answer a different question.
 
-The decisions below specify the design. Slice 0, the five-path component boundary, is commissioned in `lean4/ComponentBoundary.lean`, in `omega_engine_one_aleph_ir/aleph_ir/component_boundary.py`, and in the production crate `src/alephir`. A source inventory of `fm/lean/Aleph` and of `bignum-main`, measured with the repaired import parser, is recorded at the end, followed by elaboration of the two size-2 pairs on Lean 4.33.0. Ablation, harvest, the MDL scorer, and a full Mathlib build still wait.
+The decisions below specify the design. Slice 0, the five-path component boundary, is commissioned in `lean4/ComponentBoundary.lean`, in `omega_engine/alephir/aleph_ir/component_boundary.py`, and in the production crate `src/alephir`. A source inventory of `fm/lean/Aleph` and of `bignum-main`, measured with the repaired import parser, is recorded at the end, followed by elaboration of the two size-2 pairs on Lean 4.33.0. Ablation, harvest, the MDL scorer, and a full Mathlib build still wait.
 
 #### A distinction we can explain to a reader
 
@@ -1151,11 +1151,11 @@ Hold out import families and their dependent leaks before training. Remove alias
 
 #### B4. Keep separate owners
 
-Reserve **`fm/aleph_refiner/`** for a possible Cargo package named **`aleph-refiner`**. This is the proposed location if execution is commissioned. Keep `omega_engine_one_aleph_ir` as the Python digest and discovery owner. Start from its extractor, inventory, indexed retrieval, Lean replay, LLR and CP2 independent checker. A Rust component would consume immutable manifests and return checked finite proposals through a versioned interface. Its first justification would be a measured bottleneck and agreement with the existing checker.
+Reserve **`fm/aleph_refiner/`** for a possible Cargo package named **`aleph-refiner`**. This is the proposed location if execution is commissioned. Keep `omega_engine/alephir` as the Python digest and discovery owner. Start from its extractor, inventory, indexed retrieval, Lean replay, LLR and CP2 independent checker. A Rust component would consume immutable manifests and return checked finite proposals through a versioned interface. Its first justification would be a measured bottleneck and agreement with the existing checker.
 
 Mathlib remains a separately supplied Lake root. An absorbed construction enters Aleph with a checked instantiation, precise recovery claim, source-specific remainder and live dependency list. Keep Mathlib outside `lean_lib Aleph`; wholesale `import Mathlib` would defeat that dependency accounting.
 
-**Commissioned homes.** The application remains `omega_engine_one_aleph_ir`. Production Rust is the package `aleph-ir` at `src/alephir`. The Lean check lives in this paper's `lean4/`. The earlier proposal of a separate package `fm/aleph_refiner` named `aleph-refiner` is not the location in use.
+**Commissioned homes.** The application remains `omega_engine/alephir`. Production Rust is the package `aleph-ir` at `src/alephir`. The Lean check lives in this paper's `lean4/`. The earlier proposal of a separate package `fm/aleph_refiner` named `aleph-refiner` is not the location in use.
 
 #### B5. Freeze one scoring rule and separate its proof obligation
 
@@ -1212,7 +1212,7 @@ The proposed **Mathlib ablation suites** are a separate future benchmark: A for 
 
 #### Source inventory at 079cb43
 
-The Lean sources are revision `079cb43ad88cc92920406835325faca42f83d7eb`. `fm/lean/Aleph` and `fm/lean/External` were clean at that revision. The parser under test is the uncommitted worktree edit of `omega_engine_one_aleph_ir/aleph_ir/inventory.py`. The pinned toolchain string is `leanprover/lean4:v4.33.0`. No checked toolchain was supplied, and `compile_status` stays `not_attempted`. `classification = ok` means the file was read as Lean source. `src/alephir` was not changed. The scan databases were written outside the repository.
+The Lean sources are revision `079cb43ad88cc92920406835325faca42f83d7eb`. `fm/lean/Aleph` and `fm/lean/External` were clean at that revision. The parser under test is the uncommitted worktree edit of `omega_engine/alephir/aleph_ir/inventory.py`. The pinned toolchain string is `leanprover/lean4:v4.33.0`. No checked toolchain was supplied, and `compile_status` stays `not_attempted`. `classification = ok` means the file was read as Lean source. `src/alephir` was not changed. The scan databases were written outside the repository.
 
 ##### AIR-C07. Import lines and the Aleph source graph
 
@@ -1243,7 +1243,7 @@ countermodel: In `0.8.6.0.0.ProposalFidelityCore.lean` the prose line `import wi
 
 obstructs: A prose line that merely begins with the word `import` is still seen. `0.4.4.0.8.Breaking.lean` and `1.2.0.0.32.LocalStrategyCapacity.lean` each gain an anomaly from `import.` and `import,`. Their target lists and closure status stay as they were. Block comments are not skipped. The 218 `import all` lines are not yet edges in a rebuilt External inventory, so they do not change the pre-repair union totals. The 99 files under `Aleph/AlephExternal` were not edited, and this scan does not decide whether their module identity is `AlephExternal` or `Aleph.AlephExternal`.
 
-**Lean / Rust / Receipt Pointers** No `lake` build and no change to `src/alephir`. From `omega_engine_one_aleph_ir`, `py -3.12 -m unittest` on the inventory, fingerprint, contract, production, and remediation modules ran 145 tests. The inventory modules passed. Two failures are outside this parser: `test_remediation_slice_b` compares a `Path` string that uses a backslash on Windows, and a local Lean environment digest left `Init` unresolved.
+**Lean / Rust / Receipt Pointers** No `lake` build and no change to `src/alephir`. From `omega_engine/alephir`, `py -3.12 -m unittest` on the inventory, fingerprint, contract, production, and remediation modules ran 145 tests. The inventory modules passed. Two failures are outside this parser: `test_remediation_slice_b` compares a `Path` string that uses a backslash on Windows, and a local Lean environment digest left `Init` unresolved.
 
 ##### AIR-C08. Smallest complete source closures
 
@@ -1307,7 +1307,7 @@ obstructs: These four `.olean` files obstruct a claim about the other Aleph Lean
 
 **Result.** These are three distinct checks. For instance, on three coordinates the doubled basis recovers numerical profiles but cannot generate the middle unit vector with constants, addition and multiplication. On component paths, the same printed name can have two different printed parents. A successful repair needs a term in the specified language or a permitted extension together with its witness.
 
-**Evidence.** [Core](lean4/One/1.0.Core.lean) covers report kernels and unary words. [Aleph](lean4/One/1.1.Aleph.lean) covers future agreement, parity, capped construction, chains and enumeration. [Consolidation](lean4/One/1.4.Consolidation.lean) supplies the remaining proofs and the tests below. [One.lean](lean4/One.lean) imports them and requests the axiom dependencies. The original [replay record](https://github.com/dbccpage/omega_codex/blob/395c1de8d751958fd5c16469ba780f7f1ac3b0d3/experiments/900_one_aleph/README.md) applies to the six standalone sources. The combined build was verified 2026-12-17 on a local mirror of the package (see Differential audit); repo CI replay remains separate.
+**Evidence.** [Core](lean4/AlephCore/1.0.Core.lean) covers report kernels and unary words. [Aleph](lean4/AlephCore/1.1.Aleph.lean) covers future agreement, parity, capped construction, chains and enumeration. [Consolidation](lean4/AlephCore/1.4.Consolidation.lean) supplies the remaining proofs and the tests below. [AlephCore.lean](lean4/AlephCore.lean) imports them and requests the axiom dependencies. The original [replay record](https://github.com/dbccpage/omega_codex/blob/395c1de8d751958fd5c16469ba780f7f1ac3b0d3/experiments/900_one_aleph/README.md) applies to the six standalone sources. The combined build was verified 2026-12-17 on a local mirror of the package (see Differential audit); repo CI replay remains separate.
 
 **Limit.** Proof sketches below retain the source identifiers. Only named Lean declarations specify the formal scope. A finite replay checks its listed inputs. It does not prove an enumeration formula for all sizes or derive a carrier from One.
 
@@ -1315,12 +1315,12 @@ obstructs: These four `.olean` files obstruct a claim about the other Aleph Lean
 
 |Source|Result and boundary|
 |---|---|
-|007 and 010|In `One.Kernel`, `twoReports` rules out a decoder on a colliding pair, `joint` characterizes retention of a pair, and `realized` gives a unique answer on each occupied fiber. The old `collapse`, `total` and `binary` appear as `ek_collapse`, `total_factorization` and `binary_retains_iff_injective`.|
+|007 and 010|In `AlephCore.Kernel`, `twoReports` rules out a decoder on a colliding pair, `joint` characterizes retention of a pair, and `realized` gives a unique answer on each occupied fiber. The old `collapse`, `total` and `binary` appear as `ek_collapse`, `total_factorization` and `binary_retains_iff_injective`.|
 |011 and 012|`Chains.monotone` and `broken` together refute transitivity of projected edges even for a monotone rank. `Algebra.emptyFailure` rules out the target (1,2) with an empty original test family under Boolean protection.|
-|013 and 006|`One.Dual.Words` gives the split-map normal form. `Aleph.Finite.replay` checks the table and partition counts and cross-multiplies both staircase identities for sizes 1 through 8.|
+|013 and 006|`AlephCore.Dual.Words` gives the split-map normal form. `Aleph.Finite.replay` checks the table and partition counts and cross-multiplies both staircase identities for sizes 1 through 8.|
 |R04 and G2|`finiteUse` extracts the existence of a finite generator list. `jointPool` applies saturation to the intersection of Boolean recovery and a supplied second predicate. It does not compute a bound for preimages of capped generators. `avoid` treats forbidden targets alone.|
 |R05, R07, U03, Q10|`binaryLoss` excludes a two-label code for three distinguishable answers. `modFourObstruction` isolates the doubling contradiction. `rayCover` and `noInvariantMap` supply the two-ray witness. `badLaw` and `badEK` separate monotonicity from the EK inequality.|
-|G3 and T03|The five [component paths](lean4/One/1.3.ComponentBoundary.lean) have four displays. `displayAgrees` checks dot joining and `parentAgrees` checks deletion of the last component. Given equal displays, agreement on **any one** of parent display, length or optional last component forces equality by `distinctions`. Hence `parentStable` forces every stable refinement to be discrete.|
+|G3 and T03|The five [component paths](lean4/AlephCore/1.3.ComponentBoundary.lean) have four displays. `displayAgrees` checks dot joining and `parentAgrees` checks deletion of the last component. Given equal displays, agreement on **any one** of parent display, length or optional last component forces equality by `distinctions`. Hence `parentStable` forces every stable refinement to be discrete.|
 
 For G1, an existing report may have room for a distinction without permission to add a new operation. The [discussion of certification](https://github.com/dbccpage/omega_codex/blob/395c1de8d751958fd5c16469ba780f7f1ac3b0d3/experiments/900_one_aleph/gemini_002.md) supplies a related question. If two cases share a certificate and differ on permission, any function of the certificate alone still merges them (`receiptLimit`, `certificateGap`). If permission is itself reported, the identity decoder works. This conditional result gives no general conclusion about intelligent agents, recursive improvement or physical containment.
 
@@ -1330,9 +1330,9 @@ A01 and A02 refer to the supplied host and library in Parts I and II. The follow
 
 #### Recovery
 
-**D01 Proof** (ANA-668 C03–05). For functions p,q on X, q decodes on im p iff ker p ⊆ ker q. Necessity is substitution, sufficiency assigns the unique answer on each realized fiber. In classical sets a total decoder additionally needs surjectivity or an inhabited answer type (use a default, or evaluate an existing decoder off-image). Empty → Unit with answer Empty separates them. Uniqueness: factorization determines a decoder exactly on `im p`; off-image it is arbitrary subject to the answer type, so (given existence) the total decoder is unique iff `p` is surjective or the answer type is a subsingleton — e.g. constant `true : Unit → Bool` with answer `Unit` has a unique total decoder although `false` is unrealized. Five levels stay distinct: (1) kernel inclusion / fiber constancy, (2) realized-image decoder (existence equivalent to (1), but a function on the quotient, unique outright), (3) total decoder on all reports, (4) admitted decoder (a total decoder a stated policy accepts), (5) reconstruction/lift (recovering source or literals, e.g. a section — strictly more than answering one demand). Separations: (2)≠(3) by Empty→Unit/Empty, (3)≠(4) and (4)≠unique by policy countermodels (DA-03), (3)≠(5) since answering a demand need not recover the source. The joint report has the greatest kernel retaining both. [LaterDemand](lean4/One/1.0.Core.lean) treats finite codes and Boolean demands. Every such demand factors exactly for injective codes, since a singleton indicator exposes any collision. For finite nonempty X, supplementing p to recover x needs exactly max fiber size many auxiliary labels among fixed-alphabet side channels, by injectivity per fiber and reuse across fibers.
+**D01 Proof** (ANA-668 C03–05). For functions p,q on X, q decodes on im p iff ker p ⊆ ker q. Necessity is substitution, sufficiency assigns the unique answer on each realized fiber. In classical sets a total decoder additionally needs surjectivity or an inhabited answer type (use a default, or evaluate an existing decoder off-image). Empty → Unit with answer Empty separates them. Uniqueness: factorization determines a decoder exactly on `im p`; off-image it is arbitrary subject to the answer type, so (given existence) the total decoder is unique iff `p` is surjective or the answer type is a subsingleton — e.g. constant `true : Unit → Bool` with answer `Unit` has a unique total decoder although `false` is unrealized. Five levels stay distinct: (1) kernel inclusion / fiber constancy, (2) realized-image decoder (existence equivalent to (1), but a function on the quotient, unique outright), (3) total decoder on all reports, (4) admitted decoder (a total decoder a stated policy accepts), (5) reconstruction/lift (recovering source or literals, e.g. a section — strictly more than answering one demand). Separations: (2)≠(3) by Empty→Unit/Empty, (3)≠(4) and (4)≠unique by policy countermodels (DA-03), (3)≠(5) since answering a demand need not recover the source. The joint report has the greatest kernel retaining both. [LaterDemand](lean4/AlephCore/1.0.Core.lean) treats finite codes and Boolean demands. Every such demand factors exactly for injective codes, since a singleton indicator exposes any collision. For finite nonempty X, supplementing p to recover x needs exactly max fiber size many auxiliary labels among fixed-alphabet side channels, by injectivity per fiber and reuse across fibers.
 
-**D02 Proof** (CMP-008, [criterion and mergeFeasible](lean4/One/1.1.Aleph.lean) for totalized steps). For deterministic partial actions with visible failure, extend by an absorbing failure with a distinct label. Intersect kernels of all protected readouts after all words including empty — an intersection over observations, i.e. the kernel of the future-profile map, not an intersection over candidate stable equivalences, which would give the finest rather than the greatest relation (see the finite-future-kernels section and `One.Future.futureReport_greatest_five`). Prefixing gives stability. Induction puts every stable refinement inside this relation. On finite X split first by outputs then successor blocks until stationary. Each strict round adds a block, and induction identifies round k with words through length k. The limit is independent of splitting order if every outstanding split is eventually made. Required mergers must lie inside the limit and a cap on realized labels must cover its index. These conditions suffice when arbitrary class coding is allowed. The five [IR paths](lean4/One/1.3.ComponentBoundary.lean) have four displays and five stable classes. Parent distinguishes [A,"B.C"] from [A,B,C]. No claim about all resolvers.
+**D02 Proof** (CMP-008, [criterion and mergeFeasible](lean4/AlephCore/1.1.Aleph.lean) for totalized steps). For deterministic partial actions with visible failure, extend by an absorbing failure with a distinct label. Intersect kernels of all protected readouts after all words including empty — an intersection over observations, i.e. the kernel of the future-profile map, not an intersection over candidate stable equivalences, which would give the finest rather than the greatest relation (see the finite-future-kernels section and `AlephCore.Future.futureReport_greatest_five`). Prefixing gives stability. Induction puts every stable refinement inside this relation. On finite X split first by outputs then successor blocks until stationary. Each strict round adds a block, and induction identifies round k with words through length k. The limit is independent of splitting order if every outstanding split is eventually made. Required mergers must lie inside the limit and a cap on realized labels must cover its index. These conditions suffice when arbitrary class coding is allowed. The five [IR paths](lean4/AlephCore/1.3.ComponentBoundary.lean) have four displays and five stable classes. Parent distinguishes [A,"B.C"] from [A,B,C]. No claim about all resolvers.
 
 **D03 Proof.** For finite moves preserving evaluation, the invariant distinguishes undirected components iff the number of realized outputs equals the component count (surjection of finite sets). Linear evaluation modulo translations by im d needs kernel exactly im d, equivalently vanishing there and rank equal to codimension. Neither test chooses an equivariant representative or proves directed termination. A stable report admits a quotient action by applying each update to any representative. Agreement of raw reports alone fails this check.
 
@@ -1340,7 +1340,7 @@ A01 and A02 refer to the supplied host and library in Parts I and II. The follow
 
 #### Scope and tests
 
-**I01 Source Lean** for the Boolean implication equivalence in [sharing](lean4/One/1.0.Core.lean). For symmetric irreflexive Boolean apartness on slots the false edges give a partition iff apartness is cotransitive. Reflexivity and symmetry are immediate, transitivity is the checked equivalence. One edge on three slots fails. Conversely complement any partition. Class minima give unique codes on ordered finite slots (regressive idempotent functions have their fixed value least in each fiber). A distinction on *values* supplies none of these slot data.
+**I01 Source Lean** for the Boolean implication equivalence in [sharing](lean4/AlephCore/1.0.Core.lean). For symmetric irreflexive Boolean apartness on slots the false edges give a partition iff apartness is cotransitive. Reflexivity and symmetry are immediate, transitivity is the checked equivalence. One edge on three slots fails. Conversely complement any partition. Class minima give unique codes on ordered finite slots (regressive idempotent functions have their fixed value least in each fiber). A distinction on *values* supplies none of these slot data.
 
 **I02 Proof.** On finite domains let w(j) count private extensions satisfying a conjunction at boundary assignment j. Disjoint private scopes give a Cartesian product on joining at fixed j, hence multiplication. Hiding sums. Induction gives substitutivity for these contexts. Renaming private ports is harmless. For even ternary parity T, T(a,b,t) and T(c,d,u) determine t,u uniquely. Requiring t=u, leaving them independent or demanding inequality gives even, arbitrary or odd quadruples (8,16,8). Every proper projection of even parity is full. Replacing sharing by an equality atom still shares slots with that atom. Reopening a hidden bit distinguishes pins 0 and 1 of equal closed count. A free bit doubles counts while preserving support.
 
@@ -1354,7 +1354,7 @@ A01 and A02 refer to the supplied host and library in Parts I and II. The follow
 
 **I06 Proof.** Let S(A) use 0,1,+ and pointwise product. For target r, truncate coordinate i at rᵢ+1. Truncation respects both operations with saturated arithmetic, including overflow times zero. The target fiber is singleton. Close the generator images and constants under both operations in at most ∏(rᵢ+2) states. Every inserted state has a term by induction and every term appears by closure. Mutual generator membership decides equality. This decision need not give a shortest term or a unique syntax. Supports of S form the bounded union/intersection lattice. Its rational span consists of functions constant on equal generator columns, by multiplying affine factors separating one column from each rival and scaling.
 
-**I07 Source Lean** ([collapseCriterion](lean4/One/1.1.Aleph.lean), C14, under the stated adjoining law). For a fixed readout, recovered tests Rec(A) are all tests constant on answer fibers. Equality of kernels and equality of generated closures define the same comparison on all finite families iff Rec(A)=S(A) for each. The law says adjoining a test preserves closure iff it was constructible. [Both implications can fail](#two-independent-losses). Keep both invariants.
+**I07 Source Lean** ([collapseCriterion](lean4/AlephCore/1.1.Aleph.lean), C14, under the stated adjoining law). For a fixed readout, recovered tests Rec(A) are all tests constant on answer fibers. Equality of kernels and equality of generated closures define the same comparison on all finite families iff Rec(A)=S(A) for each. The law says adjoining a test preserves closure iff it was constructible. [Both implications can fail](#two-independent-losses). Keep both invariants.
 
 **I08 Proof.** With subtraction, any finite homomorphic image of an infinite additive group identifies a nonzero difference with zero and so isolates no target. In ℤ^J instead take the integer lattice of 1 and generators, repeatedly adding products of basis rows and reducing to Hermite form. Bilinearity proves closure at stationarity, and subgroups of finite-rank free abelian groups are finitely generated (project to one coordinate and induct on the kernel), so the union has generators at a finite stage. Smith coordinates separate a nonmember by a violated divisor or reduction modulo an integer larger than a nonzero free coordinate.
 
@@ -1364,11 +1364,11 @@ A01 and A02 refer to the supplied host and library in Parts I and II. The follow
 
 **Q02 Proof.** For a family of tables take the common equality kernel of their outputs on U. Order its classes by **reachability** of containment edges. Every coordinate is monotone along paths, so a cycle forces coordinatewise equality. This is the least order making the projection monotone. Every monotone map constant on classes descends uniquely by evaluation. For arbitrary proposed partitions acyclicity between distinct classes is necessary and sufficient for exact scalar monotone coding. Topologically sort and assign increasing positive ranks. For U_n embedded in U_M extend by the maximum of 1 and all assigned ranks on contained old intervals. Thus the least M among enlarged chains retaining levels and coding exactly this kernel is max(n,number of classes). Distinct classes need distinct labels. An increasing injection into a chain need not reflect order.
 
-**Q03 Proof.** [commonKernel](lean4/One/1.1.Aleph.lean) checks the joint equality for every n≥1. Take B_n of all base, unit tables without EK. Its quotient map is
+**Q03 Proof.** [commonKernel](lean4/AlephCore/1.1.Aleph.lean) checks the joint equality for every n≥1. Take B_n of all base, unit tables without EK. Its quotient map is
 q(a,b)=[max(1,a),max(1,b)].
 The two separating tables are right endpoint and interval length, extended by zero. Thus two tables suffice and for n≥2 one cannot, since N=n(n+1)/2>n. Representatives with positive endpoints give exactly the interval containment order. Hull is join, singletons are minimal, disjoint intervals have no meet. A scalar realization at M=N on the old domain is precisely a linear extension by ranks. Counts concern restrictions, with no uniqueness asserted for arbitrary tails.
 
-**Q04 Proof.** Write K=[1,1], C_b=[1,b]. Base or unit prevents exact scalar coding for n≥2. If K has rank 1 and C_b≤b, the b intervals ending at b≥2 need b distinct labels excluding 1 and at most b. Base forces both hypotheses, as does unit. EK also prevents coding even without either. Capacity gives M≥3. At (x,u,v)=(3,1,2) both inner values are zero so C₂≤K, while monotonicity and q give K<C₂. [ek_collapse](lean4/One/1.0.Core.lean) checks the local antisymmetry argument. This is specific to the demanded classes.
+**Q04 Proof.** Write K=[1,1], C_b=[1,b]. Base or unit prevents exact scalar coding for n≥2. If K has rank 1 and C_b≤b, the b intervals ending at b≥2 need b distinct labels excluding 1 and at most b. Base forces both hypotheses, as does unit. EK also prevents coding even without either. Capacity gives M≥3. At (x,u,v)=(3,1,2) both inner values are zero so C₂≤K, while monotonicity and q give K<C₂. [ek_collapse](lean4/AlephCore/1.0.Core.lean) checks the local antisymmetry argument. This is specific to the demanded classes.
 
 **Q05 Proof.** Without a ceiling across old levels, append intervals ending at b by decreasing left endpoint for successive b. This gives a K-first family with consistent ranks on old U_n. Requiring agreement on **all** U_N of the old enlarged carrier fails already at the next level for n≥2. The next interval [1,n+1] contains every old interval, so requires a rank >N even though n+1≤N.
 
@@ -1385,7 +1385,7 @@ Here is a proof independent of fitting initial values. At zero the Vandermonde c
 $$e_n=N!/\prod_{j=1}^n(2j-1)^{n+1-j},\qquad
 e_{K,n}=\frac{e_n}{N}\prod_{j=1}^{n-1}\frac{2j+1}{2j}.$$
 
-The second expression removes the top-row corner last in the reversed order. At n=5 the pair is **292864, 48048**. Ideal enumeration through n=8 is in [Aleph.Finite](lean4/One/1.1.Aleph.lean).
+The second expression removes the top-row corner last in the reversed order. At n=5 the pair is **292864, 48048**. Ideal enumeration through n=8 is in [Aleph.Finite](lean4/AlephCore/1.1.Aleph.lean).
 
 **Q08 Proof on fixed sum action and skeletal levels.** Every natural choice of the naming bijection on nonempty Hom sets differs by a single flip. Naturality for zero-phase arrows expanding each interval to the full one forces the same flip everywhere. The constant phase-one natural automorphism exchanges the two. To compose the names as actual endomorphisms first require L(I,I)=I (or specify transport). In a minimal skeletal coding this requires K first. Only the unflipped map preserves identity and addition. For e extensions, k K-first, the four rules allow respectively any flip, correct flip when defined, defined only, defined and correct. Raw counts are (2e,2e−k,2k,k). Identifying flips only off K-first gives (e+k,e,2k,k). Allowing all flips makes the second and fourth predicates fail invariance, with saturations first and third. None of this classifies arbitrary arrow actions.
 
@@ -1395,7 +1395,7 @@ The second expression removes the top-row corner last in the reversed order. At 
 
 **R02 Counterexample.** It is false that support lattice membership alone suffices in Gemini E2 (lines 1848–1860). For A empty, J of size two, r=(1,2), full support belongs by the free unit. No nonzero test can be adjoined without separating zero from some profile. Constant terms cannot realize r. One coordinate cannot fail since all naturals are constants. A nonempty example is A={100}, r=112.
 
-**R03 Source Lean** ([repair](lean4/One/1.1.Aleph.lean), corrected criterion). Allow any finite nonnegative integer generator extension preserving B on all profiles. Let H be the union/intersection closure of the original supports including ∅ but **without adjoining J**. Then r becomes constructible iff some integer 0≤c≤min r satisfies supp(r−c·1)∈H (empty coordinates trivial). Lean proves the equivalent offset form c≤r with {i : c<rᵢ} a nonempty finite meet of unions. Each term uses finitely many added generators.
+**R03 Source Lean** ([repair](lean4/AlephCore/1.1.Aleph.lean), corrected criterion). Allow any finite nonnegative integer generator extension preserving B on all profiles. Let H be the union/intersection closure of the original supports including ∅ but **without adjoining J**. Then r becomes constructible iff some integer 0≤c≤min r satisfies supp(r−c·1)∈H (empty coordinates trivial). Lean proves the equivalent offset form c≤r with {i : c<rᵢ} a nonempty finite meet of unions. Each term uses finitely many added generators.
 
 **R04 Proof.** Under N protection replace the generator pool by all nonnegative integer points of the rational span. Under both protections also require each added support in the original union closure. Necessity is I03 and sufficiency follows because a term uses finitely many generators. This gives a finite decision even for both. For each capped vector from I06 and eligible support, require exact small coordinates, lower bounds at overflow, prescribed zeros and the integer equations cutting out the span. Feasibility is an existential Presburger problem. T01 asks for explicit bounds. For a finite forbidden set F alone, a safe generating extension exists iff S(A∪{r}) avoids F by inclusion. Combining the protections requires the **same** extension.
 
@@ -1409,7 +1409,7 @@ The second expression removes the top-row corner last in the reversed order. At 
 
 ### Unary words and witnesses
 
-**U01 Proof.** See [allModels, infiniteOrbit and noPair](lean4/One/1.0.Core.lean). Supply a≠b, unary L,F and FL=id on a common carrier. Both identity and simultaneous swap on two points preserve the distinction. These exhaust the two-point cases since L is injective. Infinitude needs more, e.g. a outside im L gives distinct iterates by cancellation. FL→empty shortens and has no self-overlap, so disjoint deletions commute and induction gives unique words LᵐFⁿ. Composition cancels min(n,p) in LᵐFⁿLᵖFᑫ. With both inverse laws the normal form is integer displacement. Without equations use raw words. Evaluation gives the unique homomorphism from the indicated free syntax, with apartness generated only as required. An equation in a chosen model may identify distinct words. Structural induction gives at most one dependent variable per term, excluding injective pairing on nontrivial carriers.
+**U01 Proof.** See [allModels, infiniteOrbit and noPair](lean4/AlephCore/1.0.Core.lean). Supply a≠b, unary L,F and FL=id on a common carrier. Both identity and simultaneous swap on two points preserve the distinction. These exhaust the two-point cases since L is injective. Infinitude needs more, e.g. a outside im L gives distinct iterates by cancellation. FL→empty shortens and has no self-overlap, so disjoint deletions commute and induction gives unique words LᵐFⁿ. Composition cancels min(n,p) in LᵐFⁿLᵖFᑫ. With both inverse laws the normal form is integer displacement. Without equations use raw words. Evaluation gives the unique homomorphism from the indicated free syntax, with apartness generated only as required. An equation in a chosen model may identify distinct words. Structural induction gives at most one dependent variable per term, excluding injective pairing on nontrivial carriers.
 
 **U02 Counterexample.** It is false that the free pointed algebra always has a coarsest distinction-preserving quotient. Identity merges a with La, swap merges La with b, joint coarsening loses the witness. Non-apartness needs I01. In contrast D02 fixes observations. For split maps between sorts, any extra point y outside im L collides with LFy under F. A one-point base and two-point total space suffice. Injective F forces LF=id. If outputs are instead nonempty subsets of k labels, at most 2ᵏ−1 distinguishable states fit, attained by all subsets except empty. This changes observations.
 
@@ -1417,7 +1417,7 @@ The second expression removes the top-row corner last in the reversed order. At 
 
 ### Where the chain arguments break
 
-**Q09 Counterexample.** [Projected edges](lean4/One/1.1.Aleph.lean) need not be transitive. On U₂ take 00→1, 11,01,22→2, 12→3, 02→4. This is monotone and extends to level 4 by Q02. The first two classes compare via 00⊂01 and the next two via 22⊂12, but 00 is outside 12. On U₁ only two strict comparisons into the same top exist, so no such three-class chain occurs. Three output levels cannot witness this failure since the largest value occurs at the full interval. For a same-carrier example take U₄ and assign 4 to every interval ending above 2. Unlike Q03, arbitrary families require reachability. Even convex blocks may cycle (two disjoint chains with reversed block colors). Exact tag classes at constant level colored 0,1,0 along a three-cell chain also cycle. Tag equality differs from isomorphism.
+**Q09 Counterexample.** [Projected edges](lean4/AlephCore/1.1.Aleph.lean) need not be transitive. On U₂ take 00→1, 11,01,22→2, 12→3, 02→4. This is monotone and extends to level 4 by Q02. The first two classes compare via 00⊂01 and the next two via 22⊂12, but 00 is outside 12. On U₁ only two strict comparisons into the same top exist, so no such three-class chain occurs. Three output levels cannot witness this failure since the largest value occurs at the full interval. For a same-carrier example take U₄ and assign 4 to every interval ending above 2. Unlike Q03, arbitrary families require reachability. Even convex blocks may cycle (two disjoint chains with reversed block colors). Exact tag classes at constant level colored 0,1,0 along a three-cell chain also cycle. Tag equality differs from isomorphism.
 
 **Q10 Counterexample.** It is false that an arbitrary nontrivial kernel obstructs EK (Max 50 compression lemma). Q06's last-column example has two classes and passes EK. Conversely on 0,1,2 the table 222/011/001 gives a lawful naming bijection but fails EK at x=0,u=0,v=1 since 2>1. Actual arrows for the composable chain 0→0→1 exist. In the disconnected three-object groupoid with only phase endomorphisms name diagonal pairs at I and others at 0. Triple (I,0,v) needs 0→I, absent, though no corresponding composite exists. Actual composition, its transport through bijections and an internal operation at every triple have different types.
 
@@ -1455,13 +1455,13 @@ The [review](https://github.com/dbccpage/omega_codex/blob/395c1de8d751958fd5c164
 Independent review of Astra's reconstruction against nine supplied attachments
 (Aleph.md, Aleph.patch = PR #1499, receipt/Replay, PFP016Audit, gemini,
 gemini_alpha_ir, fugu, merged_aleph). Full ledger: `DIFFERENTIAL_AUDIT.md`.
-New verified Lean: `lean4/One/DifferentialAudit/` (core-only, Lean 4.33.0,
-no sorry/new axioms; imports the `One.Core`/`One.Aleph`/`One.Future`/
-`One.LocalCuts` owners rather than duplicating them, and is imported by
-`lean4/One.lean`). Final-repair receipt (2026-12-17, local mirror of the package with the
-staged modules overlaid; not a repo CI run, not pushed): `lake build One`
-exit 0 at pinned Lean 4.33.0 (12 linter warnings, 11 in `One/Future.lean`,
-no errors), 139 `#print axioms` principals in `One.lean` depend only on
+New verified Lean: `lean4/AlephCore/DifferentialAudit/` (core-only, Lean 4.33.0,
+no sorry/new axioms; imports the `One.Core`/`One.Aleph`/`AlephCore.Future`/
+`AlephCore.LocalCuts` owners rather than duplicating them, and is imported by
+`lean4/AlephCore.lean`). Final-repair receipt (2026-12-17, local mirror of the package with the
+staged modules overlaid; not a repo CI run, not pushed): `lake build AlephCore`
+exit 0 at pinned Lean 4.33.0 (12 linter warnings, 11 in `AlephCore/Future.lean`,
+no errors), 139 `#print axioms` principals in `AlephCore.lean` depend only on
 subsets of {propext, Classical.choice, Quot.sound}, no `sorryAx`. This
 supersedes the earlier 132-principal receipt; the stale
 `kernel_agreement` principal (theorem re-owned as
@@ -1512,7 +1512,7 @@ operations, sum/product structure, literals, and authority. Physics
 boundaries unchanged: CHSH ≤ 2 only under a positive joint law, PR box = 4,
 no Tsirelson/Hilbert derivation without added Terms. Strongest results, and what they buy an IR below Lean: (1) unconditional
 greatest stable kernel and heterogeneous joint law
-(`One.Future.mergeable_greatest`, `futureReport_greatest_five`, `exists_coarsestWitness`,
+(`AlephCore.Future.mergeable_greatest`, `futureReport_greatest_five`, `exists_coarsestWitness`,
 `mergeable_hetFamily`) — a canonical quotient for a demand family with no
 encoding into a common codomain; (2) shortest separating word with
 minimality certificate and three distinct sharp quantities
@@ -1539,7 +1539,7 @@ remaining obligation is the pure shape lemma
 `RREFUniquenessObligation`, and checker completeness, certificate
 existence and production remain separate unproved obligations —
 fm/lean owner aliasing if that package becomes a dependency, the
-11 `One/Future.lean` linter warnings,
+11 `AlephCore/Future.lean` linter warnings,
 per-mechanism sub-Mark independence models.
 
 ## Part V. Structural admission: what the historical systems became
@@ -1548,9 +1548,9 @@ The historical PREGEN, Genesis, MSS-N, and Eschaton material is not a
 second foundation beside MinusOne, One, and Aleph, and it is not preserved
 as one. What survives of it is mathematics, stated here in the current
 architecture; the full disposition of the seventeen source files is in
-`CONSOLIDATION_LEDGER.md`. Two of its results were already the kernel
+`consolidation_ledger.md`. Two of its results were already the kernel
 obstruction: forced separation and replay necessity are
-`One.Kernel.O_blocks_factors` and `One.Kernel.Factors`. Most of the rest
+`AlephCore.Kernel.O_blocks_factors` and `AlephCore.Kernel.Factors`. Most of the rest
 was not in the Lean estate at all, and this part says so rather than
 renaming it into existence.
 
@@ -1608,16 +1608,16 @@ Historical source: `papers/pregen.md` (consolidated from `ANA-000-PREGEN`; origi
 ### ANA-000: Pre-Genesis — The Admitted Mark, a Witnessed Relation, and an Open Semantic License
 
 - **Level ID:** `ANA-000`
-- **Status:** Active exposition of `fm/lean/Aleph`. `OWE-05` stays `OPEN`. The DK band stays short of `PORTED`. The G3 quotient and the unconditional `U1` intake stay unresolved.
+- **Status:** Active exposition of `fm/lean/Aleph`. `OWE-05` stays `OPEN`. The DK band stays short of `PORTED`. The G3 quotient and the unconditional `Genesis` intake stay unresolved.
 - **Reading order:** [`ANA-001-SN`](#part-vii-sn-ana-001-sn) is the next paper. Reading order is not a proof dependency.
 - **Canonical owner:** [`fm/lean/Aleph`](../../fm/lean/Aleph/README.md). This paper explains. It does not own a second engine.
-- **Historical mirror:** [`lean4/PreGenesisOwe05Bridge.lean`](lean4/One/0.1.PreGenesisBridge.lean) remains a historical Init-only reconstruction. Its proofs are not the active contract.
+- **Historical mirror:** [`lean4/PreGenesisOwe05Bridge.lean`](lean4/AlephCore/0.1.PreGenesisBridge.lean) remains a historical Init-only reconstruction. Its proofs are not the active contract.
 - **Holds On (Terms):** Host Lean (`Unit`, `Empty`, `List UInt8`, equality). Further terms are named where they are used.
 - **AuthorityEffect:** None.
 
 The register is [`../CANONICAL_ALEPH_ALIGNMENT.md`](../documentation/anomalon_cosmos/CANONICAL_ALEPH_ALIGNMENT.md) and [`../canonical_aleph_claim_crosswalk.tsv`](../documentation/anomalon_cosmos/canonical_aleph_claim_crosswalk.tsv).
 
-[`ANA-666-ONE`](#part-i-one) reads the sentence "there is simply One." On its terms, that sentence does not yield a carrier, a numeral, a difference, a relation, a place, a time, or a speaker. Aleph's mark is a later setting of a host type to `Unit`, and that setting is not the saying. This paper does not import the rest of that argument.
+[`ANA-000-CORE`](#part-i-core-boundary) reads the sentence "there is simply AlephCore." On its terms, that sentence does not yield a carrier, a numeral, a difference, a relation, a place, a time, or a speaker. Aleph's mark is a later setting of a host type to `Unit`, and that setting is not the saying. This paper does not import the rest of that argument.
 
 | Entry | What it is here |
 | --- | --- |
@@ -1708,7 +1708,7 @@ The listed form of that criterion, on a finite list, is namespace `PreMssnListed
 | `recon_unique` | Any `f` that returns every listed answer agrees with `recon` on listed reports |
 | `listed_factor_exists` | A complete listing and fiber constancy give a choice-free factor on the report image |
 
-[`lean4/ListedHistorySummary.lean`](lean4/One/1.7.ListedRecon.lean) is the same `PreMssnListed` body. It is historical evidence, not an active owner, and not a Lake root. If a listed fiber is not constant, `recon` still returns the first listed answer. That value is not a certified reconstruction. [`fm/lean/Math/Tfqm/PregenConstructive.lean`](../../fm/lean/Math/Tfqm/PregenConstructive.lean) defines its own `recon` by structural recursion on the list, not by `List.find?`. The relationship of the two algorithms is not settled here. That file is not ported into this paper. `Aleph.LicensedFrames` also defines the same six names in its own section. That section is not the `PreMssnListed` owner.
+[`lean4/ListedHistorySummary.lean`](lean4/AlephCore/1.7.ListedRecon.lean) is the same `PreMssnListed` body. It is historical evidence, not an active owner, and not a Lake root. If a listed fiber is not constant, `recon` still returns the first listed answer. That value is not a certified reconstruction. [`fm/lean/Math/Tfqm/PregenConstructive.lean`](../../fm/lean/Math/Tfqm/PregenConstructive.lean) defines its own `recon` by structural recursion on the list, not by `List.find?`. The relationship of the two algorithms is not settled here. That file is not ported into this paper. `Aleph.LicensedFrames` also defines the same six names in its own section. That section is not the `PreMssnListed` owner.
 
 The teaching pattern and the concrete pairs below are not the same objects.
 
@@ -1752,7 +1752,7 @@ The Rust control `pregenesis_owe05_slice.rs` uses finite bit lists and `BridgeRe
 
 `ANA000-G3` keeps the purchased clock control [`g3_not_transitive`](../../fm/lean/Aleph/0.4.2.1.1.FiniteLadderReadings.lean): `D 10 11 = false`, `D 11 12 = false`, and `D 10 12 = true`. That is one finite example after the clock purchase. It is not a quotient. Separately, [`no_exact_labels_of_nontransitive`](../../fm/lean/Aleph/0.0.2.1.4.RelationLabels.lean) says that if `r a b`, `r b c`, and `¬ r a c`, then there is no `q : X → L` such that `q x = q y ↔ r x y` for all `x` and `y`. The clock example is not that theorem. `path_has_no_exact_labels` is the same obstruction on one `Fin 3` relation, `path`. The historical quotient block stays unported.
 
-`ANA000-U1` stays `OPEN` as an unconditional admission problem. [`SnRenewal.lean`](lean4/One/1.8.CapacityGenerator.lean) isolates three commitments: `Tower`, `LengthSeparating`, and `TowerExpressible`. On those three, `renewal_package_forces_novel_and_renew` gives `NovelSummary` and `RenewAt` at every tower stage, and `renewal_unbounded` gives, for every `n`, a `Tower` that is a `FreshChain` of length `n`. `subsingleton_blocks_renewal` says that if any two carrier elements are equal, then `LengthSeparating` and `TowerExpressible` cannot both hold. The file's header says the module does not show that the three terms follow from `<>`, and it does not claim that the three terms are necessary. `consecutive_prefix_renews_without_pairwise_length_separation` is one tower on which renewal holds while `LengthSeparating` fails. That countermodel does not remove `LengthSeparating` from the sufficient package. `L_lex_minimum` still attains lex cost `(2, 1)` on the declared `R2L` task under that task's lexicographic cost policy. That is a minimum inside the declared repair language, not an absolute minimum cost of obtaining a distinction. The attainment does not close the intake band.
+`ANA000-Genesis` stays `OPEN` as an unconditional admission problem. [`SnRenewal.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean) isolates three commitments: `Tower`, `LengthSeparating`, and `TowerExpressible`. On those three, `renewal_package_forces_novel_and_renew` gives `NovelSummary` and `RenewAt` at every tower stage, and `renewal_unbounded` gives, for every `n`, a `Tower` that is a `FreshChain` of length `n`. `subsingleton_blocks_renewal` says that if any two carrier elements are equal, then `LengthSeparating` and `TowerExpressible` cannot both hold. The file's header says the module does not show that the three terms follow from `<>`, and it does not claim that the three terms are necessary. `consecutive_prefix_renews_without_pairwise_length_separation` is one tower on which renewal holds while `LengthSeparating` fails. That countermodel does not remove `LengthSeparating` from the sufficient package. `L_lex_minimum` still attains lex cost `(2, 1)` on the declared `R2L` task under that task's lexicographic cost policy. That is a minimum inside the declared repair language, not an absolute minimum cost of obtaining a distinction. The attainment does not close the intake band.
 
 [`ANA-001-SN`](#part-vii-sn-ana-001-sn) supplies its own terms, including the empty-expression lift boundary. Reading order is not a proof dependency. The mark does not generate that boundary.
 
@@ -1773,10 +1773,10 @@ Historical source: `papers/sn.md` (consolidated from `ANA-001-SN`; original clai
 ### ANA-001: $S(n)$ / $S^n$ — Canonical Definition, Reports, Counting, and Arithmetic Extensions
 
 - **Level ID:** `ANA-001`
-- **Status:** `DRAFT / SUITE DOCS & LEAN4 INTEGRATED` ([`lean4/`](lean4/lakefile.toml) houses the integrated 9-module `SnPresentation` Lake package built from former `education/lean4/`, [`SnArithmetic.lean`](lean4/One/1.8.CapacityGenerator.lean), [`SnKernel.lean`](lean4/One/1.8.CapacityGenerator.lean), [`SnRenewal.lean`](lean4/One/1.8.CapacityGenerator.lean), and [`SnAntiAdmission.lean`](lean4/One/1.9.ErasureLedger.lean) under `leanprover/lean4:v4.35.0`, `Init`-only. `docs/ANA-001_Sn_Suite.zip` is absent from this tree. Do not unpack a missing zip into `code/`. Present code entry points are [`code/sn_single.py`](code/sn_single.py) and [`code/test/test_sn_single.py`](code/tests/test_sn_single.py).)
+- **Status:** `DRAFT / SUITE DOCS & LEAN4 INTEGRATED` ([`lean4/`](lean4/lakefile.toml) houses the integrated 9-module `SnPresentation` Lake package built from former `education/lean4/`, [`SnArithmetic.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean), [`SnKernel.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean), [`SnRenewal.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean), and [`SnAntiAdmission.lean`](lean4/AlephCore/1.9.ErasureLedger.lean) under `leanprover/lean4:v4.35.0`, `Init`-only. `docs/ANA-001_Sn_Suite.zip` is absent from this tree. Do not unpack a missing zip into `code/`. Present code entry points are [`code/sn_single.py`](code/sn_single.py) and [`code/test/test_sn_single.py`](code/tests/test_sn_single.py).)
 - **Depends On:** None as a proof. The previous paper is [`ANA-000-PREGEN`](#part-vi-pre-genesis-ana-000-pregen). Reading order is not a proof dependency. `OWE-05` stays `OPEN`. Reusable arithmetic lives in `fm/lean/Aleph`, not in the suite zip.
 - **Canonical Reading Path:** [Cosmos Index](../documentation/anomalon_cosmos/README.md) · Previous: [`ANA-000-PREGEN`](#part-vi-pre-genesis-ana-000-pregen) · Next: [`ANA-002-MSSN`](#part-viii-mss-n-ana-002-mssn) · Ledger: [`paper_claim_ledger.md`](paper_claim_ledger.md)
-- **Holds On (Terms):** The integrated `SnPresentation` library in [`lean4/`](lean4/lakefile.toml) is pinned to `leanprover/lean4:v4.35.0` (`Init`-only for §§1–6; `propext` and `Quot.sound` where noted). A historical suite receipt was recorded against Lean `4.33.0`. `docs/ANA-001_Sn_Suite.zip` is absent from this tree, so that receipt is not a live file. Value and expression representations are the declared carriers (`Tally`, `BalInt`, `SnGauss`, `SnGaussRat`), together with the declared `(task, allowed reports, comparison class, cost measure)` policies. Comparison and sameness follow the canonical `(C, S)` notation ([`ANA-000-PREGEN`](#part-vi-pre-genesis-ana-000-pregen), [`../CANONICAL_ALEPH_ALIGNMENT.md`](../documentation/anomalon_cosmos/CANONICAL_ALEPH_ALIGNMENT.md)). The certified-step kernel (`Step`, `History`, `S_additive`, `separated_no_obstruction`, `EndogenousRegime`, and erasure boundary controls) is compiled and axiom-audited in [`lean4/SnKernel.lean`](lean4/One/1.8.CapacityGenerator.lean) (`lake build SnKernel`, exit `0`, `leanprover/lean4:v4.35.0`, `30` `#print axioms` lines: `23` `[]`, `6` `[propext]`, `1` `[propext, Quot.sound]` for `nodup_fin_length_le`; `0 sorryAx`; that log contains no `Classical.choice`). The `Q-08` renewal package (`Tower`, `LengthSeparating`, `TowerExpressible` as a sufficient package with omission countermodels) is compiled in [`lean4/SnRenewal.lean`](lean4/One/1.8.CapacityGenerator.lean) (`lake build SnRenewal`, exit `0`, `16` `#print axioms` lines: `2` `[]`, `1` `[propext]`, `13` `[propext, Quot.sound]`; `0 sorryAx`; that log contains no `Classical.choice`). The `Q-09` calculus in [`lean4/SnAntiAdmission.lean`](lean4/One/1.9.ErasureLedger.lean) was not rebuilt in this pass; its 2026-12-12 receipt remains `29` audited declarations (`22` `[]`, `7` `[propext, Quot.sound]`; `0 sorryAx`, `0 Classical.choice` on that receipt). Section 7's classical analytic appendix separately uses Lean `4.35.0` + Mathlib `56a005855e`.
+- **Holds On (Terms):** The integrated `SnPresentation` library in [`lean4/`](lean4/lakefile.toml) is pinned to `leanprover/lean4:v4.35.0` (`Init`-only for §§1–6; `propext` and `Quot.sound` where noted). A historical suite receipt was recorded against Lean `4.33.0`. `docs/ANA-001_Sn_Suite.zip` is absent from this tree, so that receipt is not a live file. Value and expression representations are the declared carriers (`Tally`, `BalInt`, `SnGauss`, `SnGaussRat`), together with the declared `(task, allowed reports, comparison class, cost measure)` policies. Comparison and sameness follow the canonical `(C, S)` notation ([`ANA-000-PREGEN`](#part-vi-pre-genesis-ana-000-pregen), [`../CANONICAL_ALEPH_ALIGNMENT.md`](../documentation/anomalon_cosmos/CANONICAL_ALEPH_ALIGNMENT.md)). The certified-step kernel (`Step`, `History`, `S_additive`, `separated_no_obstruction`, `EndogenousRegime`, and erasure boundary controls) is compiled and axiom-audited in [`lean4/SnKernel.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean) (`lake build SnKernel`, exit `0`, `leanprover/lean4:v4.35.0`, `30` `#print axioms` lines: `23` `[]`, `6` `[propext]`, `1` `[propext, Quot.sound]` for `nodup_fin_length_le`; `0 sorryAx`; that log contains no `Classical.choice`). The `Q-08` renewal package (`Tower`, `LengthSeparating`, `TowerExpressible` as a sufficient package with omission countermodels) is compiled in [`lean4/SnRenewal.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean) (`lake build SnRenewal`, exit `0`, `16` `#print axioms` lines: `2` `[]`, `1` `[propext]`, `13` `[propext, Quot.sound]`; `0 sorryAx`; that log contains no `Classical.choice`). The `Q-09` calculus in [`lean4/SnAntiAdmission.lean`](lean4/AlephCore/1.9.ErasureLedger.lean) was not rebuilt in this pass; its 2026-12-12 receipt remains `29` audited declarations (`22` `[]`, `7` `[propext, Quot.sound]`; `0 sorryAx`, `0 Classical.choice` on that receipt). Section 7's classical analytic appendix separately uses Lean `4.35.0` + Mathlib `56a005855e`.
 - **Source Suite Artifacts:** `docs/ANA-001_Sn_Suite.zip`, `docs/ANA-001_Sn.md`, `docs/sn_definition_and_review_notes.md`, and `docs/signed_sum_audit.md` are absent. Present code entry points are [`code/sn_single.py`](code/sn_single.py) and [`code/test/test_sn_single.py`](code/tests/test_sn_single.py).
 - **Education Strand:** `education/README.md` is absent from this package. The present code entry points are the two Python files above, not an unpacked education tree.
 - **AuthorityEffect:** None.
@@ -1831,7 +1831,7 @@ $$
 \boxed{S(C(A, A)) \land \neg S(C(A, B)) \Longrightarrow A \neq B.}
 $$
 
-This keeps witnessed non-sameness distinct from carrier distinctness, matching the mirror investigations (``docs/mirror_erasure_mss_prompts.md`` (historical path `docs/mssn/mirror_erasure_mss.md`, absent at `HEAD`)). In Lean (uncompiled candidate form matching compiled `MirrorWitnessTransport.presentation_ne_of_receipts` in [`lean4/MirrorWitnessTransport.lean`](lean4/One/5.5.CarrierAndMirror.lean), `Aleph.RelationLabels.ne_of_noSameness`, and `Aleph.Teaching.related` in [`0.0.0.0.6.TeachingInterface.lean`](../../fm/lean/Aleph/0.0.0.0.6.TeachingInterface.lean)):
+This keeps witnessed non-sameness distinct from carrier distinctness, matching the mirror investigations (``docs/mirror_erasure_mss_prompts.md`` (historical path `docs/mssn/mirror_erasure_mss.md`, absent at `HEAD`)). In Lean (uncompiled candidate form matching compiled `MirrorWitnessTransport.presentation_ne_of_receipts` in [`lean4/MirrorWitnessTransport.lean`](lean4/AlephCore/5.5.CarrierAndMirror.lean), `Aleph.RelationLabels.ne_of_noSameness`, and `Aleph.Teaching.related` in [`0.0.0.0.6.TeachingInterface.lean`](../../fm/lean/Aleph/0.0.0.0.6.TeachingInterface.lean)):
 
 ```lean
 def Same {X V : Type}
@@ -1876,7 +1876,7 @@ Two governing rules govern response to an obstruction:
 - **Rule I — Remove obstruction:** Attempt to satisfy the demand through already admitted structure.
 - **Rule II — Construct structure:** If the demand cannot be satisfied using already admitted structure, admit sufficient additional structure at minimum permitted cost.
 
-Rule I depends on what is already admitted, not only on the glyph count. On the constant `Bool` collision (`constBoolStage`, `constBoolDemand`), `boolIdentityMove` is the identity readout at `fresh = 0`. `same_repair_different_rule` in [`lean4/SnKernel.lean`](lean4/One/1.8.CapacityGenerator.lean) (`[]` axioms) states that `identity_admitted_step.move = identity_new_operation_step.move`, that this common move has `fresh = 0`, that `identityAdmittedPolicy.internal` holds of it, and that `newOperationPolicy.internal` does not. Under `identityAdmittedPolicy` the identity readout is the admitted internal response, so the step is Rule I. Under `newOperationPolicy` the same readout is admissible and the internal predicate is `False`, so adopting it is a new operation at zero glyph cost and the step is not Rule I. `freeInternalPolicy`, used by `zero_glyph_growth_step`, still treats every zero-fresh response as internal; that witness is the accounting point. `SnArithmetic.EvolutionStep.minimalLift` requires `kPos : 0 < k`, so that constructor cannot record this zero-glyph repair. `EvolutionStep.eliminate` is the zero-cost constructor of that older contract and does not ask whether the operation was already admitted.
+Rule I depends on what is already admitted, not only on the glyph count. On the constant `Bool` collision (`constBoolStage`, `constBoolDemand`), `boolIdentityMove` is the identity readout at `fresh = 0`. `same_repair_different_rule` in [`lean4/SnKernel.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean) (`[]` axioms) states that `identity_admitted_step.move = identity_new_operation_step.move`, that this common move has `fresh = 0`, that `identityAdmittedPolicy.internal` holds of it, and that `newOperationPolicy.internal` does not. Under `identityAdmittedPolicy` the identity readout is the admitted internal response, so the step is Rule I. Under `newOperationPolicy` the same readout is admissible and the internal predicate is `False`, so adopting it is a new operation at zero glyph cost and the step is not Rule I. `freeInternalPolicy`, used by `zero_glyph_growth_step`, still treats every zero-fresh response as internal; that witness is the accounting point. `SnArithmetic.EvolutionStep.minimalLift` requires `kPos : 0 < k`, so that constructor cannot record this zero-glyph repair. `EvolutionStep.eliminate` is the zero-cost constructor of that older contract and does not ask whether the operation was already admitted.
 
 Every structural lift requires two independent evidential commitments:
 
@@ -1929,17 +1929,17 @@ $$
 \boxed{S^{n+1} = S^n \not\Rightarrow P_{n+1} = P_n.}
 $$
 
-`same_repair_different_rule` in [`lean4/SnKernel.lean`](lean4/One/1.8.CapacityGenerator.lean) is one `Bool` readout of that split, not every readout. It states `identity_admitted_step.move = identity_new_operation_step.move`, that this common move has `fresh = 0`, that `identityAdmittedPolicy.internal` holds of it, and that `newOperationPolicy.internal` does not. It does not quantify over every repair, every carrier, or every policy.
+`same_repair_different_rule` in [`lean4/SnKernel.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean) is one `Bool` readout of that split, not every readout. It states `identity_admitted_step.move = identity_new_operation_step.move`, that this common move has `fresh = 0`, that `identityAdmittedPolicy.internal` holds of it, and that `newOperationPolicy.internal` does not. It does not quantify over every repair, every carrier, or every policy.
 
 More broadly, **`S(n)` is an obstruction-guided development of presentations** rather than a single unparametrized numerical recurrence. `docs/sn_definition_and_review_notes.md` is absent. Present code entry points are [`code/sn_single.py`](code/sn_single.py) and [`code/test/test_sn_single.py`](code/tests/test_sn_single.py):
 
 - Separate the stage presentation $P_n$ (its grammar, operations, readout, and retained commitments), its glyph stock $g_n = g(P_n)$, and the extension increment $\delta_n = k_n$ (so $g_{n+1} = g_n + \delta_n$ under retention; while $S^n = g(P_n)$ names stock, $P_n$ keeps its own symbol).
 - For a fixed starting presentation $P$, demand $\nu : X \to Y$, permitted response class $\mathcal A$, and cost $c$, define the local minimum $m_{\mathcal A, c}(P, \nu) = \inf \{ c(L) : L : P \rightsquigarrow P',\; L \in \mathcal A,\; P' \text{ resolves } \nu \} \in \mathbb N \cup \{\infty\}$. When that set is empty, infeasibility is established and $m_{\mathcal A, c}(P, \nu) = +\infty$. The minimum that defines $k_n$ is not supplied in that case. Fixing $P$ avoids replacing an obstructed report with an unobstructed one of the same budget. The note `docs/sn_definition_and_review_notes.md` is absent. Separating glyph, word-length, observation, and tool costs reflects `one_glyph_words_exceed_identity_capacity` and `zeroCost_can_gain_report_information` in [stage capacity controls](../../fm/lean/Aleph/0.1.5.5.1.StageCapacityControls.lean).
-- **Source-version and analytic boundary notes:** The integrated [SnArithmetic module](lean4/One/1.8.CapacityGenerator.lean) assigns ANA-001 to S(n) on Lean 4.35.0. The canonical reusable statements are listed in the [Aleph crosswalk](../documentation/anomalon_cosmos/canonical_aleph_claim_crosswalk.tsv). `docs/ANA-001_Sn.md` is absent. The analytic appendix uses an imported critical-line result and is not derived from $S(n)$. [MirrorWitnessTransport](lean4/One/5.5.CarrierAndMirror.lean)
+- **Source-version and analytic boundary notes:** The integrated [SnArithmetic module](lean4/AlephCore/1.8.CapacityGenerator.lean) assigns ANA-001 to S(n) on Lean 4.35.0. The canonical reusable statements are listed in the [Aleph crosswalk](../documentation/anomalon_cosmos/canonical_aleph_claim_crosswalk.tsv). `docs/ANA-001_Sn.md` is absent. The analytic appendix uses an imported critical-line result and is not derived from $S(n)$. [MirrorWitnessTransport](lean4/AlephCore/5.5.CarrierAndMirror.lean)
 
 Across `ANA-001` §§1–6, every construction separates four layers:
 1. **Formal distinction:** `IsApart`, `Tally`, `BalInt`, `SnGauss`, `SnGaussRat`, `HasCapacity`, and `LawfulLift`.
-2. **Structural obstruction:** `cm_fa_drop_report_only_singleton` and `cm_fa_drop_report_empty` in [`lean4/SnArithmetic.lean`](lean4/One/1.8.CapacityGenerator.lean), `ch03_empty_stage_blocks_zero_cost_to_unit`, `{0, 1, 3}` self-counting counterexample, `ReportBoundary` collision theorems, `snGaussRat_no_sqrt_two`, and `heron_step_residual` at `x = 1/10`.
+2. **Structural obstruction:** `cm_fa_drop_report_only_singleton` and `cm_fa_drop_report_empty` in [`lean4/SnArithmetic.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean), `ch03_empty_stage_blocks_zero_cost_to_unit`, `{0, 1, 3}` self-counting counterexample, `ReportBoundary` collision theorems, `snGaussRat_no_sqrt_two`, and `heron_step_residual` at `x = 1/10`.
 3. **Operational specification:** delimited 2-glyph, fixed-width, and separator-based policies were described in `docs/ANA-001_Sn.md`, which is absent, together with `PacketContracts.LicensedLift` in [`lean4/Anomalon/ANA001/PacketContracts.lean`](../../fm/lean/Aleph/0.8.3.1.0.PacketProfiles.lean).
 4. **Performed witnessing:** a historical `verify.py` receipt was described as living inside `docs/ANA-001_Sn_Suite.zip`. That zip is absent, so the receipt is not live. Present code entry points are [`code/sn_single.py`](code/sn_single.py) and [`code/test/test_sn_single.py`](code/tests/test_sn_single.py), plus the local `Init`-only `SnPresentation` Lake build in [`lean4/`](lean4/lakefile.toml).
 
@@ -1976,7 +1976,7 @@ Nor does $k_n = 0$ imply that the operation used was already admitted; an operat
 
 ##### 1.6 Certified-Step Lean Kernel (`lean4/SnKernel.lean`, Compiled & Axiom-Audited, `Q-10` Discharged)
 
-To bind an obstructed presentation, its demand, the chosen response, and the sufficiency, necessity, and Rule-I-priority proofs into one record, [`lean4/SnKernel.lean`](lean4/One/1.8.CapacityGenerator.lean) (`import SnArithmetic`, namespace `SnKernel`) compiles and axiom-audits the certified-step kernel (`Pol` names `Policy P` so `C` remains reserved for comparison):
+To bind an obstructed presentation, its demand, the chosen response, and the sufficiency, necessity, and Rule-I-priority proofs into one record, [`lean4/SnKernel.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean) (`import SnArithmetic`, namespace `SnKernel`) compiles and axiom-audits the certified-step kernel (`Pol` names `Policy P` so `C` remains reserved for comparison):
 
 ```lean
 -- Compiled in lean4/SnKernel.lean (leanprover/lean4:v4.35.0, Init-only)
@@ -2014,7 +2014,7 @@ The `priority` field enforces Rule I before Rule II (`rule_one_blocks_unnecessar
 
 `Feasible` requires `Preserves`: `report' a = report' b` implies `P.report a = P.report b`. `step_no_merge` is that statement in contrapositive form. [`Aleph.ReportCapacity.LawfulLift`](../../fm/lean/Aleph/0.1.5.0.0.ReportCapacity.lean) additionally requires `addedGlyphs`, `countLaw`, `glyphEmbed`, `glyphEmbed_inj`, `embed`, `retract`, `retract_iff`, `zeroCost_surj`, `forget`, and `forget_rep`. `Aleph.LiftSchedules.lawfulLift_preservesPrior` uses `forget_rep` to keep a supplied lift's old report values apart. The two contracts are not identified. No theorem in `SnKernel.lean` or `0.1.5.0.0.ReportCapacity.lean` states that `Feasible` yields a `LawfulLift`, so the converse is not claimed.
 
-In this formalization, histories are indexed externally using `Nat`, glyph slots are counted using `Fin`, the operational obstruction calculus is specialized to equality (`EqO`, alongside general `RelO` and `relO_blocks_respecting_factor`), and grammar/operation-preservation policies remain explicit inputs rather than derived structures. Those are metatheoretic modeling decisions rather than admissions of arithmetic or global identity into the native Cosmos. Compiling [`lean4/SnKernel.lean`](lean4/One/1.8.CapacityGenerator.lean) (`lake build SnKernel`, exit `0`) discharges `Q-10` (`30` `#print axioms` lines: `23` `[]`, `6` `[propext]`, `1` `[propext, Quot.sound]`; `0 sorryAx`; the log contains no `Classical.choice`) while targeting `Q-01` through `Q-03` without closing them:
+In this formalization, histories are indexed externally using `Nat`, glyph slots are counted using `Fin`, the operational obstruction calculus is specialized to equality (`EqO`, alongside general `RelO` and `relO_blocks_respecting_factor`), and grammar/operation-preservation policies remain explicit inputs rather than derived structures. Those are metatheoretic modeling decisions rather than admissions of arithmetic or global identity into the native Cosmos. Compiling [`lean4/SnKernel.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean) (`lake build SnKernel`, exit `0`) discharges `Q-10` (`30` `#print axioms` lines: `23` `[]`, `6` `[propext]`, `1` `[propext, Quot.sound]`; `0 sorryAx`; the log contains no `Classical.choice`) while targeting `Q-01` through `Q-03` without closing them:
 
 | Component | Status |
 |---|---|
@@ -2023,8 +2023,8 @@ In this formalization, histories are indexed externally using `Nat`, glyph slots
 | Local presentation, demand, sufficiency/necessity/priority (`Step`), `S_additive`, finite `History` | Compiled in `SnKernel` (`lake build SnKernel`, `[]`; `first_minimal_lift_step` `[propext]`; targets `Q-01..Q-03`). `Q-10` is discharged as this abstract accounting. `fresh` and `g` are not a witnessed glyph collection. `Preserves` is not `LawfulLift` |
 | Countermodel to necessary continuation (`separated_no_obstruction`, `separated_no_step`) | Compiled in `SnKernel` (`[]` axioms) |
 | Image-gap bound on advances (`history_advances_le_image_gap`) | Compiled in `SnKernel` (`[propext]`). With `ReportDec h`, `History.initialSeparated h reps`, and `card` bounding every `List.Nodup` list of `P.Case`, `History.advances h + reps.length ≤ card`, including zero-glyph advances. `image_full_blocks_advance` is the case `card = reps.length`. `no_step_of_full_separation` (`[propext]`) is the one-step form and does not replace `separated_no_step`. `History` does not retain image cardinalities and `Rep` is an arbitrary type, so this is not a bare `\|X\| - \|im r_0\|` on every history. |
-| Endogenous renewal (`Q-08`) | Compiled in [`lean4/SnKernel.lean`](lean4/One/1.8.CapacityGenerator.lean) & [`lean4/SnRenewal.lean`](lean4/One/1.8.CapacityGenerator.lean). `(Tower, LengthSeparating, TowerExpressible)` is a sufficient package for `NovelSummary ∧ RenewAt` and unbounded `FreshChain`, with omission countermodels; it is not claimed to be necessary. On a `Tower`, `NovelSummary` only needs the current summary to differ from the constructor-prefix summaries given by `tower_mem_prefix`. `LengthSeparating` is stronger and is still assumed by `tower_novel`. `consecutive_prefix_renews_without_pairwise_length_separation` (`[propext, Quot.sound]`) shows pairwise `LengthSeparating` is not necessary for the `List.range` tower. That example does not replace the hypothesis. Derivation from `<>` stays `OPEN` |
-| General anti-admission calculus (`Q-09`) | Formalized for one declared finite calculus in [`lean4/SnAntiAdmission.lean`](lean4/One/1.9.ErasureLedger.lean) (`withdrawal_reversible_prohibition_permanent`, `run_preserves_closed`, `run_keeps_protected`, `run_accounting`, `demand_erasure_is_not_satisfaction`; 2026-12-12 receipt, file not rebuilt here) |
+| Endogenous renewal (`Q-08`) | Compiled in [`lean4/SnKernel.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean) & [`lean4/SnRenewal.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean). `(Tower, LengthSeparating, TowerExpressible)` is a sufficient package for `NovelSummary ∧ RenewAt` and unbounded `FreshChain`, with omission countermodels; it is not claimed to be necessary. On a `Tower`, `NovelSummary` only needs the current summary to differ from the constructor-prefix summaries given by `tower_mem_prefix`. `LengthSeparating` is stronger and is still assumed by `tower_novel`. `consecutive_prefix_renews_without_pairwise_length_separation` (`[propext, Quot.sound]`) shows pairwise `LengthSeparating` is not necessary for the `List.range` tower. That example does not replace the hypothesis. Derivation from `<>` stays `OPEN` |
+| General anti-admission calculus (`Q-09`) | Formalized for one declared finite calculus in [`lean4/SnAntiAdmission.lean`](lean4/AlephCore/1.9.ErasureLedger.lean) (`withdrawal_reversible_prohibition_permanent`, `run_preserves_closed`, `run_keeps_protected`, `run_accounting`, `demand_erasure_is_not_satisfaction`; 2026-12-12 receipt, file not rebuilt here) |
 
 ##### 1.7 Origin of the Generator, Countermodel to Continuation, Candidate Renewal, and Anti-Admission
 
@@ -2040,7 +2040,7 @@ $$
 \boxed{\forall q,\quad \nexists a, b : O_{r, q}(a, b).}
 $$
 
-The presentation has witnessed difference yet has no report obstruction for any need on those same cases. In [`lean4/SnKernel.lean`](lean4/One/1.8.CapacityGenerator.lean) (`[]` axioms):
+The presentation has witnessed difference yet has no report obstruction for any need on those same cases. In [`lean4/SnKernel.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean) (`[]` axioms):
 
 ```lean
 -- Compiled in lean4/SnKernel.lean (does not depend on any axioms)
@@ -2058,7 +2058,7 @@ $$
 \langle\rangle \rightsquigarrow \langle A\rangle \rightsquigarrow \langle A, B\rangle \rightsquigarrow \cdots
 $$
 
-Here the act of reporting changes what must subsequently be reported. Against [`lean4/SnArithmetic.lean`](lean4/One/1.8.CapacityGenerator.lean) (`FirstAdmission`), [`lean4/SnKernel.lean`](lean4/One/1.8.CapacityGenerator.lean) and [`lean4/SnRenewal.lean`](lean4/One/1.8.CapacityGenerator.lean) establish the following `Q-08` chain. The `lake build SnKernel` and `lake build SnRenewal` logs for this pass contain no `sorryAx` and no `Classical.choice`:
+Here the act of reporting changes what must subsequently be reported. Against [`lean4/SnArithmetic.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean) (`FirstAdmission`), [`lean4/SnKernel.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean) and [`lean4/SnRenewal.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean) establish the following `Q-08` chain. The `lake build SnKernel` and `lake build SnRenewal` logs for this pass contain no `sorryAx` and no `Classical.choice`:
 
 1. **Pre-renewal collision boundary (`SnKernel.lean`, `[]` axioms):** `first_admission_forces_eqO_on_constant_report` shows that any `FirstAdmissionSystem` satisfying `T_report ∧ T_retain ∧ T_distinct ∧ T_renew` induces an `EqO` obstruction against a 1-slot constant report (`first_admission_four_term_independence_bundle` packages the four single-term omission countermodels). In an abstract `EndogenousRegime` (with no `Nat` in `R` or `M`), `minimal_renewal_forces_fresh_report` shows `NovelSummary E L ∧ RenewAt E L` forces `r_new ∉ L`, `minimal_renewal_forces_obstruction_on_collapse` yields `EqO` upon report collision, and `cm_drop_novel_summary_self_containing` drops `NovelSummary` on `[0, 1, 3]`.
 2. **A sufficient renewal package (`SnRenewal.lean`):** (1) `Tower E L` (retention coherence: each admitted element denotes the summary of the prefix at admission), (2) `LengthSeparating E` (the summary tells repertoires of different lengths apart; the predicate quantifies over every pair of lists), and (3) `TowerExpressible E` (`∀ L, Tower E L → RenewAt E L`) are a sufficient package. `NovelSummary E L` says that no retained element already denotes `summary L`. On a `Tower`, `tower_mem_prefix` sends each retained element to a strictly shorter constructor prefix whose summary equals that element's value, so novelty on a tower only needs the current summary to differ from those prefix summaries. `LengthSeparating` quantifies over every pair of lists and is stronger. `tower_novel` still assumes it. That hypothesis was not replaced, and no new theorem was added. `renewal_package_forces_novel_and_renew` yields `NovelSummary E L ∧ RenewAt E L` at every tower stage from all three, `renewal_unbounded` yields pairwise-distinct `FreshChain` towers of every finite `Nat` length, and `package_supplies_first_admission` constructs a `FirstAdmissionSystem` meeting all four terms of `SnArithmetic`. Sufficiency is not necessity.
@@ -2070,7 +2070,7 @@ $$
 g_{\mathrm{surviving}}' = g_{\mathrm{surviving}} + g_{\mathrm{new}} + g_{\mathrm{readmitted}} - g_{\mathrm{erased}}.
 $$
 
-`SnKernel.surviving` remains the three-argument function `surviving g_curr g_new g_erased`. A readmission is not a fourth parameter. `readmit_live` in [`lean4/SnAntiAdmission.lean`](lean4/One/1.9.ErasureLedger.lean) states that a successful `readmit` has `live Sp L' = surviving (live Sp L) 1 0` and `L'.fresh = L.fresh`: live stock increases by one and cumulative fresh admissions stay unchanged. `admit_live` uses the same `surviving (live) 1 0` live update and has `L'.fresh = L.fresh + 1`. The readmission term is that live increase. The additive $S^n$ law above covers the retention-preserving branch (`retention_branch_additive` in `SnKernel.lean`, `erasure_breaks_monotonicity`). For one declared finite universe of glyphs (`Spec G`), [`lean4/SnAntiAdmission.lean`](lean4/One/1.9.ErasureLedger.lean) formalizes the four-status (`absent`, `admitted`, `withdrawn`, `prohibited`), four-event (`admit`, `withdraw`, `prohibit`, `readmit`) ledger with typed refusals (`Refusal`, leaving the ledger unchanged on refusal), establishing on those declared rules:
+`SnKernel.surviving` remains the three-argument function `surviving g_curr g_new g_erased`. A readmission is not a fourth parameter. `readmit_live` in [`lean4/SnAntiAdmission.lean`](lean4/AlephCore/1.9.ErasureLedger.lean) states that a successful `readmit` has `live Sp L' = surviving (live Sp L) 1 0` and `L'.fresh = L.fresh`: live stock increases by one and cumulative fresh admissions stay unchanged. `admit_live` uses the same `surviving (live) 1 0` live update and has `L'.fresh = L.fresh + 1`. The readmission term is that live increase. The additive $S^n$ law above covers the retention-preserving branch (`retention_branch_additive` in `SnKernel.lean`, `erasure_breaks_monotonicity`). For one declared finite universe of glyphs (`Spec G`), [`lean4/SnAntiAdmission.lean`](lean4/AlephCore/1.9.ErasureLedger.lean) formalizes the four-status (`absent`, `admitted`, `withdrawn`, `prohibited`), four-event (`admit`, `withdraw`, `prohibit`, `readmit`) ledger with typed refusals (`Refusal`, leaving the ledger unchanged on refusal), establishing on those declared rules:
 - `withdrawal_reversible_prohibition_permanent` and `readmit_zero_fresh`: a withdrawn glyph with admitted dependencies can be readmitted at zero fresh-glyph cost, whereas a prohibited glyph remains prohibited across every `Event` sequence.
 - `run_preserves_closed` and `run_keeps_protected`: every admitted glyph keeps its dependencies admitted, and an admitted protected glyph stays admitted.
 - `admit_live`, `withdraw_live`, `readmit_live`, `prohibit_live`, and `run_accounting`: per-event `live` counts obey `SnKernel.surviving`, and `live + retired ≤ fresh` holds across every run.
@@ -2154,19 +2154,19 @@ Every minimum or lower bound in `ANA-001` carries its full quadruple:
 ###### Canonical `(C, S)` Obstruction-Guided Definition & Separated-Carrier Countermodel (`ANA001-DEF-01`)
 - **Statement:** Under the `(C, S)` comparison-and-sameness discipline, $S(C(a, a)) \land \neg S(C(a, b)) \Longrightarrow a \neq b$ (`distinct_of_receipts`), and `RelO` / `EqO` block descent (`relO_blocks_respecting_factor`, `eqO_blocks_factor`). Defining $S^n := g(P_n)$ with $S^{n+1} = S^n + k_n$ (`S_additive`) under glyph retention separates glyph stock from structural growth (`zero_glyph_growth_step`, $k_n = 0 \not\Longrightarrow P_{n+1} = P_n$), while $X = \{A, B\}, r = \operatorname{id}_X$ supplies a countermodel showing witnessed difference does not generate an obstruction for every need (`separated_no_obstruction`, `separated_no_step`). `same_repair_different_rule` separates Rule I from a zero-glyph new operation on one `Bool` identity repair. `history_advances_le_image_gap` bounds `History.advances` by a supplied nodup card minus the length of a supplied initially separated list, under `ReportDec`. Under `EndogenousRegime` (`SnKernel`, `SnRenewal`), `(Tower, LengthSeparating, TowerExpressible)` is a sufficient package for `NovelSummary ∧ RenewAt` and unbounded `FreshChain` towers (`renewal_package_forces_novel_and_renew`, `renewal_unbounded`), not a necessary one; subsingleton/`Unit` carriers block `LengthSeparating ∧ TowerExpressible` (`mark_carrier_blocks_renewal`), and `consecutive_prefix_renews_without_pairwise_length_separation` renews `List.range` while `summary [] = summary [1]`. On a declared finite glyph universe (`SnAntiAdmission`), withdrawal is reversible at zero fresh cost while prohibition is permanent, `readmit_live` increases live stock by `surviving (live) 1 0` and leaves `fresh` unchanged, dependencies/protected glyphs are preserved, `live + retired ≤ fresh`, and demand erasure is not satisfaction.
 - **Holds On (Terms):** Declared comparison `C`, sameness `S`, report `r`, need `q`, permitted response class $\mathcal A$, protection commitments, retention-preserving transitions (or declared finite `Spec G` event rules for prohibition/withdrawal/readmission), and `(Tower, LengthSeparating, TowerExpressible)` when invoking the sufficient `SnRenewal` package. The image-gap bound additionally requires `ReportDec`, an initially separated list, and a nodup card.
-- **Extends / Discharges:** Unifies `ANA-000` `(C, S)` vocabulary with `ANA-001`'s $(P_n, g_n, \delta_n, m_{\mathcal A, c})$ formulation, discharges `Q-10` via [`lean4/SnKernel.lean`](lean4/One/1.8.CapacityGenerator.lean), narrows `Q-08` via [`lean4/SnRenewal.lean`](lean4/One/1.8.CapacityGenerator.lean), and formalizes one declared finite `Q-09` calculus via [`lean4/SnAntiAdmission.lean`](lean4/One/1.9.ErasureLedger.lean).
+- **Extends / Discharges:** Unifies `ANA-000` `(C, S)` vocabulary with `ANA-001`'s $(P_n, g_n, \delta_n, m_{\mathcal A, c})$ formulation, discharges `Q-10` via [`lean4/SnKernel.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean), narrows `Q-08` via [`lean4/SnRenewal.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean), and formalizes one declared finite `Q-09` calculus via [`lean4/SnAntiAdmission.lean`](lean4/AlephCore/1.9.ErasureLedger.lean).
 - **Counterexamples / Excluded Scope:** `separated_no_obstruction`, `separated_no_step`, `mark_carrier_blocks_renewal`, `mark_sustains_first_step_only`, `mark_const_renews_without_novelty`, and `cm_drop_tower` / `cm_drop_novel_summary_self_containing` refute automatic continuation from `<>` / `Unit` or when any term of the sufficient package fails; `consecutive_prefix_renews_without_pairwise_length_separation` shows pairwise `LengthSeparating` is not necessary for one tower and does not replace the hypothesis of `tower_novel`; `apart_without_diagonal_no_distinct` blocks `a ≠ b` without `Same C S a a`; `Q-08` (deriving renewal terms from bare `<>`) stays `OPEN`; the case/obligation bridge from a renewed repertoire to the next stage is missing; and `SnAntiAdmission` does not assert uniqueness across alternative erasure calculi.
-- **Proof and Receipt Pointers:** Compiled [`lean4/SnKernel.lean`](lean4/One/1.8.CapacityGenerator.lean) (`lake build SnKernel`, exit `0`: `23` `[]`, `6` `[propext]`, `1` `[propext, Quot.sound]`), [`lean4/SnRenewal.lean`](lean4/One/1.8.CapacityGenerator.lean) (`lake build SnRenewal`, exit `0`: `2` `[]`, `1` `[propext]`, `13` `[propext, Quot.sound]`), and the 2026-12-12 [`lean4/SnAntiAdmission.lean`](lean4/One/1.9.ErasureLedger.lean) receipt (`22` `[]`, `7` `[propext, Quot.sound]`; file not rebuilt here) under `leanprover/lean4:v4.35.0` (`Init`-only). The two new logs contain `0 sorryAx` and no `Classical.choice`. `SnTheorems.old_image_base` reports `[propext]`. This is not a package-wide zero-`Classical.choice` count. [`lean4/SnArithmetic.lean`](lean4/One/1.8.CapacityGenerator.lean) (`FirstAdmission`); [`lean4/MirrorWitnessTransport.lean`](lean4/One/5.5.CarrierAndMirror.lean) (`presentation_ne_of_receipts`); `Aleph.Teaching.related` / `Aleph.RelationLabels.ne_of_noSameness`, `Aleph.Obstruction.{O, O_blocks_factors}`, and `StageCapacityControls.{one_glyph_words_exceed_identity_capacity, zeroCost_can_gain_report_information}`; [`paper_claim_ledger.md`](paper_claim_ledger.md) (`ANA001-DEF`).
+- **Proof and Receipt Pointers:** Compiled [`lean4/SnKernel.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean) (`lake build SnKernel`, exit `0`: `23` `[]`, `6` `[propext]`, `1` `[propext, Quot.sound]`), [`lean4/SnRenewal.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean) (`lake build SnRenewal`, exit `0`: `2` `[]`, `1` `[propext]`, `13` `[propext, Quot.sound]`), and the 2026-12-12 [`lean4/SnAntiAdmission.lean`](lean4/AlephCore/1.9.ErasureLedger.lean) receipt (`22` `[]`, `7` `[propext, Quot.sound]`; file not rebuilt here) under `leanprover/lean4:v4.35.0` (`Init`-only). The two new logs contain `0 sorryAx` and no `Classical.choice`. `SnTheorems.old_image_base` reports `[propext]`. This is not a package-wide zero-`Classical.choice` count. [`lean4/SnArithmetic.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean) (`FirstAdmission`); [`lean4/MirrorWitnessTransport.lean`](lean4/AlephCore/5.5.CarrierAndMirror.lean) (`presentation_ne_of_receipts`); `Aleph.Teaching.related` / `Aleph.RelationLabels.ne_of_noSameness`, `Aleph.Obstruction.{O, O_blocks_factors}`, and `StageCapacityControls.{one_glyph_words_exceed_identity_capacity, zeroCost_can_gain_report_information}`; [`paper_claim_ledger.md`](paper_claim_ledger.md) (`ANA001-DEF`).
 
 countermodel: The two-case presentation $X = \{A, B\}$ with $r = \operatorname{id}_X$ admits witnessed difference yet satisfies $\forall q, \nexists a, b : O_{r, q}(a, b)$ (`separated_no_obstruction`, `separated_no_step`). On the `Unit` mark carrier (`mark_carrier_blocks_renewal`), `LengthSeparating` and `TowerExpressible` cannot both hold; dropping any one of the three renewal terms yields `cm_drop_tower` (`[0, 1, 3]`), `mark_const_renews_without_novelty`, or `mark_sustains_first_step_only`.
 obstructs: Inferring unconditional continuation or indefinite generation from bare `<>` / witnessed difference alone, equating zero fresh-glyph cost ($k_n = 0$) with unchanged presentation structure ($P_{n+1} = P_n$), or treating demand withdrawal as satisfaction.
 
 ###### First-Report Separation & Empty-Stage Lift Obstruction (`ANA001-FR-01`)
 - **Statement:** Under all four first-admission terms on a supplied carrier, `first_four_terms_force_second_distinct_report` forces two distinct reports `r1 ≠ r0`, with the retained report still labelled `cZero` and the renewed report labelled `cOne`. The one-element carrier `cm_fa_drop_report_only_singleton` fails only the report term; retain, distinct, and renew hold. The empty carrier `cm_fa_drop_report_empty` fails both the report term and the renew term. The retain omission `cm_fa_drop_retain_external` fails only retain and does not state that `T_report` of the empty carrier equals itself. A zero-cost `LawfulLift` does not carry an empty expression stage to `Unit` (`ch03_empty_stage_blocks_zero_cost_to_unit`).
-- **Holds On (Terms):** Supplied report and label carriers with `cZero ≠ cOne`, in [`lean4/SnArithmetic.lean`](lean4/One/1.8.CapacityGenerator.lean) namespace `FirstAdmission`.
+- **Holds On (Terms):** Supplied report and label carriers with `cZero ≠ cOne`, in [`lean4/SnArithmetic.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean) namespace `FirstAdmission`.
 - **Extends / Discharges:** Keeps the empty carrier as the double failure of report and renew, and uses the one-element carrier to isolate the report term; hands off initial-admission specification to Open Question 1.
 - **Counterexamples / Excluded Scope:** Does not construct the initial carrier from nothing (`ANA-000` `OWE-05` stays `OPEN`) and does not claim the 4-term bundle is globally shortest across alternative formulations.
-- **Proof and Receipt Pointers:** `first_four_terms_force_second_distinct_report`, `cm_fa_drop_report_only_singleton`, `cm_fa_drop_report_empty`, `cm_fa_drop_retain_external`, and `ch03_empty_stage_blocks_zero_cost_to_unit` in [`lean4/SnArithmetic.lean`](lean4/One/1.8.CapacityGenerator.lean); [`paper_claim_ledger.md`](paper_claim_ledger.md) (`ANA001-FR`, `ANA001-FRM`). `docs/ANA-001_Sn.md` is absent.
+- **Proof and Receipt Pointers:** `first_four_terms_force_second_distinct_report`, `cm_fa_drop_report_only_singleton`, `cm_fa_drop_report_empty`, `cm_fa_drop_retain_external`, and `ch03_empty_stage_blocks_zero_cost_to_unit` in [`lean4/SnArithmetic.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean); [`paper_claim_ledger.md`](paper_claim_ledger.md) (`ANA001-FR`, `ANA001-FRM`). `docs/ANA-001_Sn.md` is absent.
 
 countermodel: A one-element carrier emitting no initial report satisfies `Retain`, `Preserve & Distinguish`, and `Renew` (`cm_fa_drop_report_only_singleton`). The empty carrier fails both report and renew (`cm_fa_drop_report_empty`). Any inhabited `Expr'` blocks a zero-cost forgetting map into `Empty` (`ch03_empty_stage_blocks_zero_cost_to_unit`).
 obstructs: Reading `FirstReports` as constructing a carrier from emptiness, or reusing `LawfulLift`'s total-forgetting map unchanged for initial admission.
@@ -2193,10 +2193,10 @@ obstructs: Inferring unbounded alphabet growth or forced new distinctions from a
 
 ###### Arithmetic Extension Ladder & Heron Non-Contraction (`ANA001-ALG-01`)
 - **Statement:** The constructive ladder `Tally -> BalInt -> SnGauss -> SnGaussRat` adjoins additive inverses, `i` (`i^2 + 1 = 0`), and nonzero inverses (`1/2`), with `neg_one_not_in_tally_image`, `imaginary_unit_not_in_integer_image`, `half_not_in_gaussian_integer_image`, and `snGaussRat_no_sqrt_two` witnessing carrier absences, and `heron_step_residual` proving `(H(x))^2 - 2 = (x^2 - 2)^2 / (4 x^2)` for `x != 0`.
-- **Holds On (Terms):** Explicit quotient constructions (`Integers.lean`, `GaussianIntegers.lean`, `GaussianRationals.lean`, and [`lean4/SnArithmetic.lean`](lean4/One/1.8.CapacityGenerator.lean)), explicit inverse data in `bInt_sufficient` (separate from `I_inv`), and nonzero `x ∈ Q(i)`.
+- **Holds On (Terms):** Explicit quotient constructions (`Integers.lean`, `GaussianIntegers.lean`, `GaussianRationals.lean`, and [`lean4/SnArithmetic.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean)), explicit inverse data in `bInt_sufficient` (separate from `I_inv`), and nonzero `x ∈ Q(i)`.
 - **Extends / Discharges:** Replaces overbroad zero-new-glyph impossibility names with exact image-absence theorems; separates algebraic identity from analytic convergence.
 - **Counterexamples / Excluded Scope:** At `x = 1/10`, `H(1/10) = 201/20` and `|H(x)^2 - 2|` increases from `199/100` to `39601/400`; `Q(i)` contains no `sqrt(2)` and does not supply `R_Cauchy` or `C`; `TowerProfiles.zetaAt` is an arbitrary integer map with zero analytic/RH content.
-- **Proof and Receipt Pointers:** [`lean4/Anomalon/ANA001/Integers.lean`](../../fm/lean/Aleph/0.1.5.2.0.BalanceCompletion.lean), [`lean4/Anomalon/ANA001/GaussianIntegers.lean`](../../fm/lean/Aleph/0.1.5.3.0.GaussianIntegers.lean), [`lean4/Anomalon/ANA001/GaussianRationals.lean`](../../fm/lean/Aleph/0.1.5.4.0.GaussianLocalization.lean), [`lean4/Anomalon/ANA001/TowerProfiles.lean`](../../fm/lean/Aleph/0.8.3.1.0.PacketProfiles.lean), and [`lean4/SnArithmetic.lean`](lean4/One/1.8.CapacityGenerator.lean). `docs/ANA-001_Sn_Suite.zip` and `docs/ANA-001_Sn.md` are absent.
+- **Proof and Receipt Pointers:** [`lean4/Anomalon/ANA001/Integers.lean`](../../fm/lean/Aleph/0.1.5.2.0.BalanceCompletion.lean), [`lean4/Anomalon/ANA001/GaussianIntegers.lean`](../../fm/lean/Aleph/0.1.5.3.0.GaussianIntegers.lean), [`lean4/Anomalon/ANA001/GaussianRationals.lean`](../../fm/lean/Aleph/0.1.5.4.0.GaussianLocalization.lean), [`lean4/Anomalon/ANA001/TowerProfiles.lean`](../../fm/lean/Aleph/0.8.3.1.0.PacketProfiles.lean), and [`lean4/SnArithmetic.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean). `docs/ANA-001_Sn_Suite.zip` and `docs/ANA-001_Sn.md` are absent.
 
 countermodel: `x = 1/10` yields `H(1/10) = 201/20`, increasing the residual from `199/100` to `39601/400`; 2-glyph prefix encodings represent `BalInt`, `SnGauss`, and `SnGaussRat` without adding glyph types.
 obstructs: Reading `heron_step_residual` as convergence, reading `I_inv` as already providing constructive inverse data, or conflating carrier extension with fresh glyph necessity.
@@ -2206,7 +2206,7 @@ obstructs: Reading `heron_step_residual` as convergence, reading `I_inv` as alre
 - **Holds On (Terms):** Realized `q`-fibers and equality kernel of `q` (`ReportBoundary.lean`); separated from `SigmaRepImage` (`witness_carrying_image_has_decoder`) and swap-invariant readers (`CarrierBoundary.lean`).
 - **Extends / Discharges:** Removes missing legacy shadow-factorization wrappers via six direct self-contained proofs; passes the `(x, y)` collision directly to `ANA-002-MSSN` and `ANA-003-GEN`.
 - **Counterexamples / Excluded Scope:** `SigmaRepImage` stores `x` inside the input and therefore does not solve report-only decoding; swap-invariance blocks swap-invariant classifiers (`CarrierBoundary.lean`) while leaving equivariant targets admissible.
-- **Proof and Receipt Pointers:** [`lean4/Anomalon/ANA001/ReportBoundary.lean`](lean4/One/5.5.CarrierAndMirror.lean), [`lean4/Anomalon/ANA001/CarrierBoundary.lean`](lean4/One/5.5.CarrierAndMirror.lean), and [`lean4/Anomalon/ANA001/TowerPolicies.lean`](../../fm/lean/Aleph/0.1.5.5.0.LiftSchedules.lean). `docs/ANA-001_Sn_Suite.zip` and `docs/ANA-001_Sn.md` are absent.
+- **Proof and Receipt Pointers:** [`lean4/Anomalon/ANA001/ReportBoundary.lean`](lean4/AlephCore/5.5.CarrierAndMirror.lean), [`lean4/Anomalon/ANA001/CarrierBoundary.lean`](lean4/AlephCore/5.5.CarrierAndMirror.lean), and [`lean4/Anomalon/ANA001/TowerPolicies.lean`](../../fm/lean/Aleph/0.1.5.5.0.LiftSchedules.lean). `docs/ANA-001_Sn_Suite.zip` and `docs/ANA-001_Sn.md` are absent.
 
 countermodel: Running pair `(x, y)` with `q(x) = q(y) = 0` and `A(x) != A(y)` fails every decoder `d ∘ q`; bundling `x` in `SigmaRepImage` bypasses the report-only interface rather than solving it.
 obstructs: Recovering dropped distinctions by post-processing `q` or treating `witness_carrying_image_has_decoder` as report-only recovery.
@@ -2223,19 +2223,19 @@ obstructs: Recovering dropped distinctions by post-processing `q` or treating `w
 | `SubsetSchedule` (`2^S - S`) | `QUALIFIED` | Bounded strictly to the declared subset-naming family (`TowerPolicies.lean`); fails for arbitrary schedules. |
 | `heron_step_residual` | `QUALIFIED` | Algebraic identity only; `x = 1/10` witnesses non-contraction. |
 | `neg_one_not_in_tally_image`, `imaginary_unit_not_in_integer_image`, `half_not_in_gaussian_integer_image` | `QUALIFIED` | Renamed to reflect carrier absence rather than general glyph impossibility (2-glyph prefix codes exist). |
-| `cm_fa_drop_report_only_singleton`, `cm_fa_drop_report_empty`, `cm_fa_drop_retain_external` | `PRESERVED` | Integrated in [`lean4/SnArithmetic.lean`](lean4/One/1.8.CapacityGenerator.lean). The one-element carrier fails only the report term. The empty carrier fails both report and renew. The retain omission fails only retain and does not state that `T_report` of the empty carrier equals itself. |
+| `cm_fa_drop_report_only_singleton`, `cm_fa_drop_report_empty`, `cm_fa_drop_retain_external` | `PRESERVED` | Integrated in [`lean4/SnArithmetic.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean). The one-element carrier fails only the report term. The empty carrier fails both report and renew. The retain omission fails only retain and does not state that `T_report` of the empty carrier equals itself. |
 | `ANA001-DEF-01` certified-step `(C, S)` kernel, renewal terms, and anti-admission calculus (`SnKernel.lean`, `SnRenewal.lean`, `SnAntiAdmission.lean`) | `COMPILED` (`Q-10` `DISCHARGED`; `Q-09` `FORMALIZED` for declared `Spec G`; `Q-08` `OPEN` from `<>`) | `lake build SnKernel` exit `0` (`30` prints: `23` `[]`, `6` `[propext]`, `1` `[propext, Quot.sound]`; log has `0 sorryAx` and no `Classical.choice`). `lake build SnRenewal` exit `0` (`16` prints: `2` `[]`, `1` `[propext]`, `13` `[propext, Quot.sound]`; same). `SnAntiAdmission` remains the 2026-12-12 receipt (`22` `[]`, `7` `[propext, Quot.sound]`). |
 | `ANA-001` Open Questions `Q-01..Q-07` | `OPEN` | `Q-01` is two questions. A weaker-map extension of an empty carrier can be expressed with supplied host structure. Whether `<>` itself generates the initial admission stays open. `Q-03` stays the missing bridge from repertoire growth to the next case population; the compiled bound is `history_advances_le_image_gap`, not a bare `\|X\| - \|im r_0\|` on every history. `Q-06` names the decoder constructions in §6.1 and still lacks constructive representative selection when no section, complete listing, or source witness is supplied. The other open items are arbitrary-stage transport in `ch03_bridge_tower_exact_obstruction`, multi-stage assembly, rival grammar lower bounds, `bInt_sufficient` vs `I_inv`, and analytic completion. `docs/ANA-001_Sn.md` is absent. |
-| `ANA-001` Open Questions `Q-08..Q-10` | `OPEN` (`Q-08`); `FORMALIZED (DECLARED FINITE CALCULUS)` (`Q-09`); `DISCHARGED` (`Q-10`) | `Q-08` stays open from `<>`. The three-term package is sufficient, with omission countermodels, and pairwise `LengthSeparating` is not necessary for `prefixSummaryRegime`'s `List.range` tower. `Q-03` has the image-gap handoff `history_advances_le_image_gap` and still lacks a certified bridge from repertoire growth to the next stage's cases or obligations. `Q-09` remains the declared finite `Spec G` calculus. `Q-10` is discharged by [`lean4/SnKernel.lean`](lean4/One/1.8.CapacityGenerator.lean). |
+| `ANA-001` Open Questions `Q-08..Q-10` | `OPEN` (`Q-08`); `FORMALIZED (DECLARED FINITE CALCULUS)` (`Q-09`); `DISCHARGED` (`Q-10`) | `Q-08` stays open from `<>`. The three-term package is sufficient, with omission countermodels, and pairwise `LengthSeparating` is not necessary for `prefixSummaryRegime`'s `List.range` tower. `Q-03` has the image-gap handoff `history_advances_le_image_gap` and still lacks a certified bridge from repertoire growth to the next stage's cases or obligations. `Q-09` remains the declared finite `Spec G` calculus. `Q-10` is discharged by [`lean4/SnKernel.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean). |
 
 ---
 
 #### 6. Verification Summary & Next Priorities
 
-`docs/ANA-001_Sn_Suite.zip` is absent from this tree, so `verification/receipt.json` is not a live file. A historical note recorded a Lean `4.33.0` pass; this pass does not recheck that receipt. Do not unpack a missing zip into `code/`. Present code entry points are [`code/sn_single.py`](code/sn_single.py) and [`code/test/test_sn_single.py`](code/tests/test_sn_single.py). Separately, [`lean4/`](lean4/lakefile.toml) integrates the 9-module `SnPresentation` Lake package (`SnSyntax.lean`, `SnCarrier.lean`, `SnTheorems.lean`, `SnOffImage.lean`, `MirrorWitnessTransport.lean`, [`SnArithmetic.lean`](lean4/One/1.8.CapacityGenerator.lean), [`SnKernel.lean`](lean4/One/1.8.CapacityGenerator.lean), [`SnRenewal.lean`](lean4/One/1.8.CapacityGenerator.lean), and [`SnAntiAdmission.lean`](lean4/One/1.9.ErasureLedger.lean)) under `leanprover/lean4:v4.35.0` (`Init`-only for §§1–6). This pass does not claim that the whole package has zero `Classical.choice`. The audits actually run are: `lake build SnKernel` exit `0` (`30` `#print axioms` lines: `23` `[]`, `6` `[propext]`, `1` `[propext, Quot.sound]`; `0 sorryAx`; the log, which replays `SnArithmetic`, contains no `Classical.choice`); `lake build SnRenewal` exit `0` (`16` lines: `2` `[]`, `1` `[propext]`, `13` `[propext, Quot.sound]`; `0 sorryAx`; no `Classical.choice` in that log); and the `SnTheorems` / `SnOffImage` replay, where `SnTheorems.old_image_base` reports `[propext]` after the `decide_eq_true` proof, and the `SnOffImage` prints are `old_image_base'` `[propext]`, `sectionLift_injective` `[propext]`, and `accepted_only_from_section`, `nonDescent_iff_off_image`, `retraction_stage_strict`, `inImage_iff` `[propext, Quot.sound]`. `SnAntiAdmission` was not rebuilt; its 2026-12-12 receipt remains `29` declarations (`22` `[]`, `7` `[propext, Quot.sound]`). `docs/ANA-001_Sn_Suite.zip` is absent. Do not unpack it into `code/`. Present code entry points are [`code/sn_single.py`](code/sn_single.py) and [`code/test/test_sn_single.py`](code/tests/test_sn_single.py).
+`docs/ANA-001_Sn_Suite.zip` is absent from this tree, so `verification/receipt.json` is not a live file. A historical note recorded a Lean `4.33.0` pass; this pass does not recheck that receipt. Do not unpack a missing zip into `code/`. Present code entry points are [`code/sn_single.py`](code/sn_single.py) and [`code/test/test_sn_single.py`](code/tests/test_sn_single.py). Separately, [`lean4/`](lean4/lakefile.toml) integrates the 9-module `SnPresentation` Lake package (`SnSyntax.lean`, `SnCarrier.lean`, `SnTheorems.lean`, `SnOffImage.lean`, `MirrorWitnessTransport.lean`, [`SnArithmetic.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean), [`SnKernel.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean), [`SnRenewal.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean), and [`SnAntiAdmission.lean`](lean4/AlephCore/1.9.ErasureLedger.lean)) under `leanprover/lean4:v4.35.0` (`Init`-only for §§1–6). This pass does not claim that the whole package has zero `Classical.choice`. The audits actually run are: `lake build SnKernel` exit `0` (`30` `#print axioms` lines: `23` `[]`, `6` `[propext]`, `1` `[propext, Quot.sound]`; `0 sorryAx`; the log, which replays `SnArithmetic`, contains no `Classical.choice`); `lake build SnRenewal` exit `0` (`16` lines: `2` `[]`, `1` `[propext]`, `13` `[propext, Quot.sound]`; `0 sorryAx`; no `Classical.choice` in that log); and the `SnTheorems` / `SnOffImage` replay, where `SnTheorems.old_image_base` reports `[propext]` after the `decide_eq_true` proof, and the `SnOffImage` prints are `old_image_base'` `[propext]`, `sectionLift_injective` `[propext]`, and `accepted_only_from_section`, `nonDescent_iff_off_image`, `retraction_stage_strict`, `inImage_iff` `[propext, Quot.sound]`. `SnAntiAdmission` was not rebuilt; its 2026-12-12 receipt remains `29` declarations (`22` `[]`, `7` `[propext, Quot.sound]`). `docs/ANA-001_Sn_Suite.zip` is absent. Do not unpack it into `code/`. Present code entry points are [`code/sn_single.py`](code/sn_single.py) and [`code/test/test_sn_single.py`](code/tests/test_sn_single.py).
 
 **Next Mathematical Slice Targets** (`docs/sn_definition_and_review_notes.md` is absent):
-1. Keep `(P_n, g_n, delta_n, m_{A,c})` notation aligned with the integrated header of [`lean4/SnArithmetic.lean`](lean4/One/1.8.CapacityGenerator.lean), which assigns `ANA-001` to `S(n)` on `leanprover/lean4:v4.35.0`.
+1. Keep `(P_n, g_n, delta_n, m_{A,c})` notation aligned with the integrated header of [`lean4/SnArithmetic.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean), which assigns `ANA-001` to `S(n)` on `leanprover/lean4:v4.35.0`.
 2. Define a single certified demand-response record (starting presentation, demand, permitted responses, preservation terms, resolving witness, and lower-bound certificate).
 3. Connect obstructed starting stages directly to their canonical repairs (`Q-02`).
 4. Assemble a finite multi-stage development tracking domain transport and retained obligations (`Q-03`). `history_advances_le_image_gap` bounds advances on a fixed case type, including zero-glyph advances. The missing piece is a certified account of how `SnRenewal`'s repertoire growth changes the next stage's cases or obligations. The local optimality form remains: *"This obstruction, at this presentation, is resolved by this lawful extension, and every cheaper permitted response fails."*
@@ -2249,7 +2249,7 @@ obstructs: Recovering dropped distinctions by post-processing `q` or treating `w
 
 `empty_expr_no_lawful_lift_to_unit` says an `Empty` expression stage has no `LawfulLift` onto a stage whose expression type is `Unit`, because `forget` would have to send `()` into `Empty`. That is the first-admission boundary of this contract. It is not a glyph-cost lower bound.
 
-`Q-01` is two questions. A weaker-map extension of an empty carrier can be expressed with supplied host structure: `Empty.elim` sends `Empty` into a supplied inhabited host, and a map into `Option Empty` can be constantly `none`. That description is host structure. It is not a theorem that `<>` generates the initial admission. In [`0.1.5.0.0.ReportCapacity.lean`](../../fm/lean/Aleph/0.1.5.0.0.ReportCapacity.lean), `empty_expr_no_lawful_lift_to_unit` refuses every `LawfulLift` from `{ glyphCount := 0, Expr := Empty, rep := id }` to `{ glyphCount := 1, Expr := Unit, rep := Empty.elim }`, because `forget` would send `()` into `Empty`. The file comment calls this a limitation of the transition contract, not a glyph-cost lower bound. [`Aleph.EmptyCarrier.no_report_in_empty_expr`](../../fm/lean/Aleph/0.0.0.0.0.Mark.lean) says there is no map `Unit → Empty`. `Aleph.EmptyCarrier.Presentation` is `Empty` and `Aleph.Mark.Presentation` is `Unit`. `presentation_not_empty_carrier` says those carriers are not equal, and the module comment says no declaration in that file identifies them or sends one to the other. [`lawfulLift_retract_off_image_none`](../../fm/lean/Aleph/0.1.5.5.0.LiftSchedules.lean) says a supplied `LawfulLift`'s `retract` is `none` off the embed image. [`drop_report_only_boundary`](../../fm/lean/Aleph/0.2.0.1.4.InitialReportBoundary.lean) is a one-point `Unit` system on which `T_report` fails while `T_retain`, `T_distinct`, and `T_renew` hold. [`SnOffImage`](lean4/One/5.4.SnSyntaxDescent.lean) concerns retraction off `sectionLift` images. None of these declarations says that `<>` generates the initial admission. That second question stays open.
+`Q-01` is two questions. A weaker-map extension of an empty carrier can be expressed with supplied host structure: `Empty.elim` sends `Empty` into a supplied inhabited host, and a map into `Option Empty` can be constantly `none`. That description is host structure. It is not a theorem that `<>` generates the initial admission. In [`0.1.5.0.0.ReportCapacity.lean`](../../fm/lean/Aleph/0.1.5.0.0.ReportCapacity.lean), `empty_expr_no_lawful_lift_to_unit` refuses every `LawfulLift` from `{ glyphCount := 0, Expr := Empty, rep := id }` to `{ glyphCount := 1, Expr := Unit, rep := Empty.elim }`, because `forget` would send `()` into `Empty`. The file comment calls this a limitation of the transition contract, not a glyph-cost lower bound. [`Aleph.EmptyCarrier.no_report_in_empty_expr`](../../fm/lean/Aleph/0.0.0.0.0.Mark.lean) says there is no map `Unit → Empty`. `Aleph.EmptyCarrier.Presentation` is `Empty` and `Aleph.Mark.Presentation` is `Unit`. `presentation_not_empty_carrier` says those carriers are not equal, and the module comment says no declaration in that file identifies them or sends one to the other. [`lawfulLift_retract_off_image_none`](../../fm/lean/Aleph/0.1.5.5.0.LiftSchedules.lean) says a supplied `LawfulLift`'s `retract` is `none` off the embed image. [`drop_report_only_boundary`](../../fm/lean/Aleph/0.2.0.1.4.InitialReportBoundary.lean) is a one-point `Unit` system on which `T_report` fails while `T_retain`, `T_distinct`, and `T_renew` hold. [`SnOffImage`](lean4/AlephCore/5.4.SnSyntaxDescent.lean) concerns retraction off `sectionLift` images. None of these declarations says that `<>` generates the initial admission. That second question stays open.
 
 `ch03_counting_forces_minimal_lift` takes one `n` and one `repS : Fin (n + 2) → Fin (n + 1)` and, under `HasCapacity id`, exhibits one `EvolutionStep.minimalLift` with `k = 1`. It does not say that every policy has added glyph cost 1.
 
@@ -2259,7 +2259,7 @@ On the declared grammar, `L_item_minimum` and `F_item_minimum` attain item count
 
 `Q-06` already has these constructions. [`realized_fiber_decode_iff`](../../fm/lean/Aleph/0.0.0.0.3.Obstruction.lean) says a decoder on `RealizedReportFiber pi` recovers `need` if and only if `need` is constant on report fibers. The reverse direction uses `Quotient.lift`. [`subtype_decoder_of_section`](../../fm/lean/Aleph/0.2.1.3.2.ImageFactorBridge.lean) builds a `SubtypeImage` decoder from a supplied section and fiber constancy, with no choice. [`subtype_decoder_iff_fiber_constant`](../../fm/lean/Aleph/0.2.1.3.2.ImageFactorBridge.lean) is that biconditional; the reverse uses `Classical.choose`, and the file comment says it is not a total decoder on the report codomain. [`Aleph.Obstruction.Factors`](../../fm/lean/Aleph/0.0.0.0.3.Obstruction.lean) is existence of a total `d : R → Q`. [`factor_implies_constant_not_converse`](../../fm/lean/Aleph/0.2.1.3.2.ImageFactorBridge.lean) shows fiber constancy of `emptyReport` into `Unit` does not yield `Factors`. [`PreMssnListed.listed_factor_exists`](../../fm/lean/Aleph/0.4.4.0.72.ListedHistorySummary.lean) and the `listed_factor_exists` in section `ListedHistory` of [`Aleph.LicensedFrames`](../../fm/lean/Aleph/0.4.2.1.0.LicensedFrames.lean) each build `factor : ReportImage report → S` from a complete listing, `DecidableEq`, and fiber constancy, with no choice. [`witness_carrying_image_has_decoder`](../../fm/lean/Aleph/0.1.5.5.0.LiftSchedules.lean) decodes `SigmaRepImage`, whose input already contains the source witness, so the file comment says fiber constancy is not required. The constructive selection problem that remains is a representative for an arbitrary realized report when no section, no complete listing, and no source witness is supplied. `Q-06` is not closed.
 
-Aleph is the located owner of these files, which exist: [`0.2.0.0.0.ReportTerms.lean`](../../fm/lean/Aleph/0.2.0.0.0.ReportTerms.lean), [`0.2.0.1.4.InitialReportBoundary.lean`](../../fm/lean/Aleph/0.2.0.1.4.InitialReportBoundary.lean), [`0.1.5.0.0.ReportCapacity.lean`](../../fm/lean/Aleph/0.1.5.0.0.ReportCapacity.lean), [`0.1.1.0.0.GeneratedCounting.lean`](../../fm/lean/Aleph/0.1.1.0.0.GeneratedCounting.lean), [`0.1.1.1.0.TallyArithmetic.lean`](../../fm/lean/Aleph/0.1.1.1.0.TallyArithmetic.lean), [`0.1.5.1.1.FreeAdditiveTally.lean`](../../fm/lean/Aleph/0.1.5.1.1.FreeAdditiveTally.lean), [`0.1.5.2.0.BalanceCompletion.lean`](../../fm/lean/Aleph/0.1.5.2.0.BalanceCompletion.lean), [`0.1.5.3.0.GaussianIntegers.lean`](../../fm/lean/Aleph/0.1.5.3.0.GaussianIntegers.lean), [`0.1.5.4.0.GaussianLocalization.lean`](../../fm/lean/Aleph/0.1.5.4.0.GaussianLocalization.lean), [`0.1.5.5.0.LiftSchedules.lean`](../../fm/lean/Aleph/0.1.5.5.0.LiftSchedules.lean), [`0.1.5.5.1.StageCapacityControls.lean`](../../fm/lean/Aleph/0.1.5.5.1.StageCapacityControls.lean), and [`0.0.0.0.3.Obstruction.lean`](../../fm/lean/Aleph/0.0.0.0.3.Obstruction.lean). Located ownership is not declaration-by-declaration equivalence. The `namespace SnCarrier` body in [`lean4/SnCarrier.lean`](lean4/One/5.4.SnSyntaxDescent.lean) matches the body in [`0.4.4.0.123.SnCarrier.lean`](../../fm/lean/Aleph/0.4.4.0.123.SnCarrier.lean) (93 lines). The `namespace SnPresentation` body in [`lean4/SnSyntax.lean`](lean4/One/5.4.SnSyntaxDescent.lean) matches the body in [`0.4.4.0.124.SnSyntax.lean`](../../fm/lean/Aleph/0.4.4.0.124.SnSyntax.lean) (128 lines). The files are not byte-identical: the Aleph copies add import banners. Paper-local [`SnTheorems.old_image_base`](lean4/One/5.4.SnSyntaxDescent.lean) uses `decide_eq_true`. [`0.4.4.0.125.SnTheorems.lean`](../../fm/lean/Aleph/0.4.4.0.125.SnTheorems.lean) still uses `beq_self_eq_true` in that proof. The proof is not ported here.
+Aleph is the located owner of these files, which exist: [`0.2.0.0.0.ReportTerms.lean`](../../fm/lean/Aleph/0.2.0.0.0.ReportTerms.lean), [`0.2.0.1.4.InitialReportBoundary.lean`](../../fm/lean/Aleph/0.2.0.1.4.InitialReportBoundary.lean), [`0.1.5.0.0.ReportCapacity.lean`](../../fm/lean/Aleph/0.1.5.0.0.ReportCapacity.lean), [`0.1.1.0.0.GeneratedCounting.lean`](../../fm/lean/Aleph/0.1.1.0.0.GeneratedCounting.lean), [`0.1.1.1.0.TallyArithmetic.lean`](../../fm/lean/Aleph/0.1.1.1.0.TallyArithmetic.lean), [`0.1.5.1.1.FreeAdditiveTally.lean`](../../fm/lean/Aleph/0.1.5.1.1.FreeAdditiveTally.lean), [`0.1.5.2.0.BalanceCompletion.lean`](../../fm/lean/Aleph/0.1.5.2.0.BalanceCompletion.lean), [`0.1.5.3.0.GaussianIntegers.lean`](../../fm/lean/Aleph/0.1.5.3.0.GaussianIntegers.lean), [`0.1.5.4.0.GaussianLocalization.lean`](../../fm/lean/Aleph/0.1.5.4.0.GaussianLocalization.lean), [`0.1.5.5.0.LiftSchedules.lean`](../../fm/lean/Aleph/0.1.5.5.0.LiftSchedules.lean), [`0.1.5.5.1.StageCapacityControls.lean`](../../fm/lean/Aleph/0.1.5.5.1.StageCapacityControls.lean), and [`0.0.0.0.3.Obstruction.lean`](../../fm/lean/Aleph/0.0.0.0.3.Obstruction.lean). Located ownership is not declaration-by-declaration equivalence. The `namespace SnCarrier` body in [`lean4/SnCarrier.lean`](lean4/AlephCore/5.4.SnSyntaxDescent.lean) matches the body in [`0.4.4.0.123.SnCarrier.lean`](../../fm/lean/Aleph/0.4.4.0.123.SnCarrier.lean) (93 lines). The `namespace SnPresentation` body in [`lean4/SnSyntax.lean`](lean4/AlephCore/5.4.SnSyntaxDescent.lean) matches the body in [`0.4.4.0.124.SnSyntax.lean`](../../fm/lean/Aleph/0.4.4.0.124.SnSyntax.lean) (128 lines). The files are not byte-identical: the Aleph copies add import banners. Paper-local [`SnTheorems.old_image_base`](lean4/AlephCore/5.4.SnSyntaxDescent.lean) uses `decide_eq_true`. [`0.4.4.0.125.SnTheorems.lean`](../../fm/lean/Aleph/0.4.4.0.125.SnTheorems.lean) still uses `beq_self_eq_true` in that proof. The proof is not ported here.
 
 The running obstruction pattern is equal report and unequal need. The counting lift above is a different contract. It is not the Pre-Genesis indexed pair.
 
@@ -2301,7 +2301,7 @@ obstructs: Agreement on finitely many probes cannot identify the genuine weights
 
 #### 8. Claim-Hygiene Summary
 
-1. **What it supports:** The Aleph statements named in [`../canonical_aleph_claim_crosswalk.tsv`](../documentation/anomalon_cosmos/canonical_aleph_claim_crosswalk.tsv) for empty-expression refusal, one counting lift under `HasCapacity id`, the declared grammar minima, the tally-image gap, and the Heron identity, together with the compiled `(C, S)` certified-step kernel in [`lean4/SnKernel.lean`](lean4/One/1.8.CapacityGenerator.lean) (`30` `#print axioms` lines, discharging `Q-10`), the sufficient `Q-08` renewal package and the prefix-summary example in [`lean4/SnRenewal.lean`](lean4/One/1.8.CapacityGenerator.lean) (`16` `#print axioms` lines: `2` `[]`, `1` `[propext]`, `13` `[propext, Quot.sound]`), `history_advances_le_image_gap` under `ReportDec` and a supplied separated list, and the `Q-09` declared finite prohibition/withdrawal/readmission calculus in [`lean4/SnAntiAdmission.lean`](lean4/One/1.9.ErasureLedger.lean) (2026-12-12 receipt: `29` audited declarations: `22` `[]`, `7` `[propext, Quot.sound]`; not rebuilt here). The new `SnKernel` and `SnRenewal` logs have `0 sorryAx` and no `Classical.choice`. `SnTheorems.old_image_base` reports `[propext]`. `MSS-N` stays a different track. §7 stays an external appendix.
+1. **What it supports:** The Aleph statements named in [`../canonical_aleph_claim_crosswalk.tsv`](../documentation/anomalon_cosmos/canonical_aleph_claim_crosswalk.tsv) for empty-expression refusal, one counting lift under `HasCapacity id`, the declared grammar minima, the tally-image gap, and the Heron identity, together with the compiled `(C, S)` certified-step kernel in [`lean4/SnKernel.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean) (`30` `#print axioms` lines, discharging `Q-10`), the sufficient `Q-08` renewal package and the prefix-summary example in [`lean4/SnRenewal.lean`](lean4/AlephCore/1.8.CapacityGenerator.lean) (`16` `#print axioms` lines: `2` `[]`, `1` `[propext]`, `13` `[propext, Quot.sound]`), `history_advances_le_image_gap` under `ReportDec` and a supplied separated list, and the `Q-09` declared finite prohibition/withdrawal/readmission calculus in [`lean4/SnAntiAdmission.lean`](lean4/AlephCore/1.9.ErasureLedger.lean) (2026-12-12 receipt: `29` audited declarations: `22` `[]`, `7` `[propext, Quot.sound]`; not rebuilt here). The new `SnKernel` and `SnRenewal` logs have `0 sorryAx` and no `Classical.choice`. `SnTheorems.old_image_base` reports `[propext]`. `MSS-N` stays a different track. §7 stays an external appendix.
 2. **What it does not support:** Derivation of `ANA-000` carriers from emptiness, the claim that `<>` generates the initial admission, general positive-glyph lower bounds across unrestricted encodings, `SubsetSchedule` bounds outside its subset-naming family, convergence of Heron iteration, a package-wide `0 Classical.choice` claim for the integrated §§1–6 library, constructive `0 Classical.choice` status for §7, unpacking the absent `docs/ANA-001_Sn_Suite.zip` into `code/`, any derivation of `(Tower, LengthSeparating, TowerExpressible)` or `NovelSummary`/`RenewAt` from bare `<>` (`Q-08`), necessity or uniqueness of that 3-term package, replacement of `tower_novel`'s `LengthSeparating` hypothesis, a bare `|X| - |im r_0|` bound on every `History`, a certified bridge from repertoire growth to the next stage's cases or obligations, closure of `Q-06`, identification of `SnKernel` feasibility with `LawfulLift`, or uniqueness of the declared `SnAntiAdmission` calculus across alternative erasure rules.
 3. **Narrowest defensible claim:** The crosswalk gives the canonical Lean statements and their declared terms. Under `leanprover/lean4:v4.35.0` (`Init`-only), `SnArithmetic.lean` establishes the first-report countermodels, `SnKernel.lean` establishes the `(C, S)` certified-step kernel, the two-policy Rule I example, the separated countermodel, and `history_advances_le_image_gap` (`Q-10` discharged; `Q-03` still open), `SnRenewal.lean` establishes the sufficient `(Tower, LengthSeparating, TowerExpressible)` implications, the omission countermodels, and one tower that renews without pairwise `LengthSeparating` (`Q-08` still open from `<>`), and `SnAntiAdmission.lean` establishes the declared finite `Spec G` prohibition/withdrawal/readmission properties, including `readmit_live` (`Q-09`); `Q-01` through `Q-08` remain open, and the identification `MSS-2 = S(2)` remains refuted.
 4. **Next test needed:** `docs/ANA-001_Sn_Suite.zip` is absent. Do not unpack it into `code/`. Present code entry points are [`code/sn_single.py`](code/sn_single.py) and [`code/test/test_sn_single.py`](code/tests/test_sn_single.py). `Q-01` stays two questions: a weaker-map extension of an empty carrier can be expressed with supplied host structure, and whether `<>` itself generates the initial admission stays open. `Q-02` (stage-to-canonical repair transport), `Q-03` (the repertoire-growth bridge), `Q-06` (constructive representative selection without a supplied section, listing, or source witness), and `Q-08` (derivation from `<>`) stay open.
@@ -2318,7 +2318,7 @@ Historical source: `papers/mssn.md` (consolidated from `ANA-002-MSSN`; original 
 - **Depends On:** None as a proof. Previous papers are [`ANA-000-PREGEN`](#part-vi-pre-genesis-ana-000-pregen) and [`ANA-001-SN`](#part-vii-sn-ana-001-sn). Reading order is not a proof dependency. Reusable mathematics is `fm/lean/Aleph`. This atlas does not become that owner by specifying a row.
 - **Canonical Reading Path:** [Cosmos Index](../documentation/anomalon_cosmos/README.md) · Previous: [`ANA-001-SN`](#part-vii-sn-ana-001-sn) · Next: [`ANA-003-GEN`](#part-ix-genesis-atlas-ana-003-gen) · Ledger: [`paper_claim_ledger.md`](paper_claim_ledger.md)
 - **Holds On (Terms):** Explicitly bounded finite horizons, declared EBNF starts over `Gamma38`/`Sigma36`, eight-dimension grammar/semantic separation, Ascent Triad tags (`declared successor`, `candidate lift`, `licensed lift`), and `Ch04` `DynamicSystem` / `ReplySystem` contracts; grammar recognition, decoding and semantic validity are separate obligations
-- **Education Strand:** `education/README.md` is absent. Present local entry points are [`code/check_mssn.py`](code/check_mssn.py) and [`lean4/MssnObstructionDetector.lean`](lean4/One/6.0.MssnAlgebraAndQuantum.lean).
+- **Education Strand:** `education/README.md` is absent. Present local entry points are [`code/check_mssn.py`](code/check_mssn.py) and [`lean4/MssnObstructionDetector.lean`](lean4/AlephCore/6.0.MssnAlgebraAndQuantum.lean).
 - **AuthorityEffect:** None.
 
 ---
@@ -2327,13 +2327,13 @@ Historical source: `papers/mssn.md` (consolidated from `ANA-002-MSSN`; original 
 
 `ANA-001-SN` studies **`S(n)`**: stage capacity, counting, `ReportBoundary` collisions, and algebraic carrier extensions (`Tally -> BalInt -> SnGauss -> SnGaussRat`). **`ANA-002-MSSN` houses `MSS-N` (Minimum Symbol System)** as a strictly separate track:
 
-1. **External Specification Atlas (`TFQ-0528`):** `MSS-N` is an externally designed 101-row specification atlas (`MSS-0`..`MSS-100`), a side branch and not the next Genesis stage. The theorem that exists is `mss2_ne_s2_base` in [`Ch03_SnMssnCapacity.lean`](lean4/One/7.1.GenesisCapacityAndHorizon.lean): for every `g`, `carrierCard 2 ≠ baseCard g`, where `carrierCard 2 = 2` and `baseCard g = 1 + g + 3 * g * g`. That refutes this cardinality identification. It does not refute every mathematical realization called MSS-2 against every presentation called `S(2)`. Atlas coverage `C(N)` counts specified rows; licensed depth `D(k)` counts an unbroken chain of machine-checked lift records. Until a licensed lift is attested, `D = 0` regardless of `C(100)`. No row-to-certificate proof was found in this reconciliation, so `D = 0` stays.
+1. **External Specification Atlas (`TFQ-0528`):** `MSS-N` is an externally designed 101-row specification atlas (`MSS-0`..`MSS-100`), a side branch and not the next Genesis stage. The theorem that exists is `mss2_ne_s2_base` in [`Ch03_SnMssnCapacity.lean`](lean4/AlephCore/7.1.GenesisCapacityAndHorizon.lean): for every `g`, `carrierCard 2 ≠ baseCard g`, where `carrierCard 2 = 2` and `baseCard g = 1 + g + 3 * g * g`. That refutes this cardinality identification. It does not refute every mathematical realization called MSS-2 against every presentation called `S(2)`. Atlas coverage `C(N)` counts specified rows; licensed depth `D(k)` counts an unbroken chain of machine-checked lift records. Until a licensed lift is attested, `D = 0` regardless of `C(100)`. No row-to-certificate proof was found in this reconciliation, so `D = 0` stays.
 2. **Ascent Triad (`TFQ-0529`):** Three evidence states stay strictly separate: `declared successor != candidate lift != licensed lift`. [`evaluate_two_boxed_laws_gate`](code/rust/src/obstruction_detector.rs) counts `targeted_obstructions` for which `state.obst_p` is true on the supplied old state, and, when `verified_retraction` has already passed, returns `retraction_verified: true`. It does not receive a resulting presentation. It is a metadata checker. Fields were not renamed. A `licensed lift` requires exhausted repairs, a minimized extension, a verified retraction, and a passing host replay.
 3. **Four-Layer Separation:**
    - *Formal distinction:* `Gamma38`/`Sigma36`, `SameReportTree`, `obsTrajectory`, `MssnObstructionDetector` (`obstP_factors`), and `d0` circulation vanishing.
    - *Structural obstruction:* `MSS-2 != S(2)`, `no_scalar_potential_for_unit_flux`, `strict_horizon_separation`, `no_adaptive_strategy_recovers_both_complementary_bits`, `disturb_no_xor_recovery`, `structural_limit_B_survives_all_self_improvement`, and `mirror_pooling_cannot_recover_handedness`.
    - *Operational specification:* 8 declared grammar/semantic dimensions (`TFQ-0530`), 22 explicit EBNF starts (`TFQ-0531`), lexical vs. context-free vs. semantic side conditions (`TFQ-0532`), Rows 1–6 (`TFQ-0533`), and `MSS-8` / `MSS-18` exact verifier targets (`TFQ-0535`).
-   - *Performed witnessing:* [`code/check_mssn.py`](code/check_mssn.py) is present. `education/` is absent. This pass did not rerun those cases. [`lean4/MssnObstructionDetector.lean`](lean4/One/6.0.MssnAlgebraAndQuantum.lean) and `Ch04_HorizonAndEndogenous.lean` are the Lean locations named here.
+   - *Performed witnessing:* [`code/check_mssn.py`](code/check_mssn.py) is present. `education/` is absent. This pass did not rerun those cases. [`lean4/MssnObstructionDetector.lean`](lean4/AlephCore/6.0.MssnAlgebraAndQuantum.lean) and `Ch04_HorizonAndEndogenous.lean` are the Lean locations named here.
 
 ---
 
@@ -2365,7 +2365,7 @@ The education inventory classifies materials by path. [Classification script](..
 | Band | Checked connection | Boundary |
 | --- | --- | --- |
 | Grammar and ascent | [Obstruction](../../fm/lean/Aleph/0.0.0.0.3.Obstruction.lean): `O_blocks_factors` applies to a supplied equal-report, unequal-demand pair; [Refinement](../../fm/lean/Aleph/0.0.0.0.4.Refinement.lean): `Joint` retains both supplied coordinates. | Neither produces a grammar ambiguity, validates the 22 starts, or licenses a lift. A parse accepted with an undefined denominator is a recognition/validity distinction, not automatically an `O` pair. |
-| Circulation and gates | [CyclePeriod](../../fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean): `period_comp_d0_zero` and `nonzero_period_not_exact` prove the same oriented three-edge integer calculation as the detector's tuple formulation. [`MssnObstruction.zeroP`](lean4/One/6.0.MssnAlgebraAndQuantum.lean) is shared-column membership. [`PrimitivePassage.zeroP`](../../fm/lean/Aleph/0.3.3.0.0.Passage.lean) is failure of separation. | The detector's four gates are one Boolean conjunction on supplied stores and columns. They are not four proved failures of `Factors`; an `O` instance needs an actual report, demand and unequal-demand pair. The cycle non-exactness does not itself supply such a pair. The two `zeroP` relations are not the same. The packet-to-passage correspondence stays open. |
+| Circulation and gates | [CyclePeriod](../../fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean): `period_comp_d0_zero` and `nonzero_period_not_exact` prove the same oriented three-edge integer calculation as the detector's tuple formulation. [`MssnObstruction.zeroP`](lean4/AlephCore/6.0.MssnAlgebraAndQuantum.lean) is shared-column membership. [`PrimitivePassage.zeroP`](../../fm/lean/Aleph/0.3.3.0.0.Passage.lean) is failure of separation. | The detector's four gates are one Boolean conjunction on supplied stores and columns. They are not four proved failures of `Factors`; an `O` instance needs an actual report, demand and unequal-demand pair. The cycle non-exactness does not itself supply such a pair. The two `zeroP` relations are not the same. The packet-to-passage correspondence stays open. |
 | Horizon | [HorizonCertificates](../../fm/lean/Aleph/0.3.6.0.0.HorizonCertificates.lean): for `d ≤ T`, `horizonCert T d` stores `(false, 0)` and `(true, 0)`, all unit-action trajectories of length at most `d`, and the first-bit demand; `bounded_report_blocks_decoder` rules out a decoder. `next_depth_separates` reuses Ch04 at depth `T + 1`. [`WitnessedDifference.BehavioralQuotient`](../../fm/lean/Aleph/1.1.0.0.204.BehavioralQuotient.lean) defines `BehavioralEq` and `BoundedBehavioralEq`. [`FiniteMoore::behavioral_quotient`](../../code/rust/math/category_theory/finite_moore.rs) refines a finite Moore partition to a fixed point. | This is the Ch04 unit-action system. `SameReportTree` depth `0` is `True` and does not test the current report. Depth `t + 1` requires the current reports to agree and every one-step successor tree of depth `t`. `BoundedBehavioralEq` at depth `0` is immediate readout equality. A `SameReportTree (d + 1)` correspondence with `BoundedBehavioralEq d` is not proved here. The certificate does not assert a bound for arbitrary systems or channels. |
 | Endogenous and transverse | [Obstruction](../../fm/lean/Aleph/0.0.0.0.3.Obstruction.lean) supplies the conditional decoder obstruction once the report and demanded bit are specified and an `O` pair is proved. | Ch04 remains the source of the actual one-copy, endogenous and mirror witnesses. No general decoder or physical implementation is added by this crosswalk. |
 | Cost and implementation | [Refinement](../../fm/lean/Aleph/0.0.0.0.4.Refinement.lean) is a retention construction without a cost order. `solve_exact_phi1` in [`solver_lp_phi1_quotient.rs`](../../code/rust/solvers/solver_lp_phi1_quotient.rs) returns `VerifiedExactPhi1` only after the shared verifier. [`fenchel_duality.rs`](../../code/rust/wdp/fenchel_duality.rs) imports that function and stores the receipt. [`DiscreteHodgeSplit.lean`](../../fm/lean/Math/WitnessedDifference/DiscreteHodgeSplit.lean) proves integer orthogonality and uniqueness for supplied splits, including `nilpotent_d`, `exact_perp_harmonic`, `three_way_orthogonal`, and `split_unique`. | `TFQ-0514` stays open. MSS-8 stays `NOT_PORTED`: the remaining gap is the row adapter, not a new `ℓ¹` solver, and the solver does not establish a categorical adjunction. MSS-18 stays `NOT_PORTED`: the remaining gap is which of those integer certificate facts generalize to rational weighted complexes. Dispatcher and projector labels are not implementations. |
@@ -2374,7 +2374,7 @@ The education inventory classifies materials by path. [Classification script](..
 
 The new horizon certificate and the restriction-transport equivalence use `propext`; the Ch04 horizon bridge also reports `Quot.sound`. The joint and non-surjective-restriction controls have no axiom dependencies in the pinned Lean check.
 
-`MssnObstruction.zeroP` is `cols.any` of a column that `contains` both indices. `PrimitivePassage.zeroP` is the negation of `sepP`, and `sepCol` is unequal membership. On `Nat` lists, with `contains` read as membership, the checked pairs are: `[[0, 1]]` at `(0, 1)` makes both true; `[[0, 1], [0]]` makes the detector true and Aleph false, so a separating column has been added and shared membership still holds; `[[2]]` makes the detector false and Aleph true; the empty family makes the detector false and Aleph true; `[[0], [1]]` makes both false. The detector can still report a shared-membership obstruction after a separating column has been added. Neither definition was changed. Aleph owns passage observation, `obstP_strict_factors`, `obstP_factors` (the file comment says the factorization alone is near-definitional), and `obst_conditions_independent` together with `gate_zero_independent`, `gate_declared_independent`, `gate_protection_independent`, and `gate_retention_independent`. ANA-002 owns the packet representation in [`lean4/MssnObstructionDetector.lean`](lean4/One/6.0.MssnAlgebraAndQuantum.lean). Its local `obstP_factors` factors that shared-membership predicate. The packet-to-passage correspondence stays open.
+`MssnObstruction.zeroP` is `cols.any` of a column that `contains` both indices. `PrimitivePassage.zeroP` is the negation of `sepP`, and `sepCol` is unequal membership. On `Nat` lists, with `contains` read as membership, the checked pairs are: `[[0, 1]]` at `(0, 1)` makes both true; `[[0, 1], [0]]` makes the detector true and Aleph false, so a separating column has been added and shared membership still holds; `[[2]]` makes the detector false and Aleph true; the empty family makes the detector false and Aleph true; `[[0], [1]]` makes both false. The detector can still report a shared-membership obstruction after a separating column has been added. Neither definition was changed. Aleph owns passage observation, `obstP_strict_factors`, `obstP_factors` (the file comment says the factorization alone is near-definitional), and `obst_conditions_independent` together with `gate_zero_independent`, `gate_declared_independent`, `gate_protection_independent`, and `gate_retention_independent`. ANA-002 owns the packet representation in [`lean4/MssnObstructionDetector.lean`](lean4/AlephCore/6.0.MssnAlgebraAndQuantum.lean). Its local `obstP_factors` factors that shared-membership predicate. The packet-to-passage correspondence stays open.
 
 [`smith_normal_form`](code/rust/src/smith_normal_form.rs) starts `min_abs` at `i64::MAX` and chooses a pivot only when `val > 0 && val < min_abs` after `abs()`. An entry whose absolute value is `i64::MAX` is never chosen. The `None` arm comment says the remaining entries are `0`, which that comparison does not check. A later loop still emits a positive current diagonal. Tracing that control flow without elimination: the `1×1` matrix `[i64::MAX]` still emits `[i64::MAX]`; `1×2` `[0, i64::MAX]` and `2×2` `[[0, i64::MAX], [0, 0]]` return no factors. The implementation was not replaced. `i64::MIN.abs()` overflow was not executed.
 
@@ -2387,7 +2387,7 @@ The new horizon certificate and the restriction-transport equivalence use `prope
 - **Holds On (Terms):** Externally supplied `MSS-N` 101-row specification (`TFQ-0528`), Ascent Triad acceptance rules (`TFQ-0529`), and inert `ImportBox` depth `D = 0` (`Ch03_SnMssnCapacity.lean`: `mss2_ne_s2_base`, `sn_import_does_not_derive_apart`).
 - **Extends / Discharges:** Consolidates [`tfq_0528`](../../dag/derivations/05_mssn_sn/tfq_0528_mssn_atlas_not_derivation.md) and [`tfq_0529`](../../dag/derivations/05_mssn_sn/tfq_0529_mssn_ascent_triad.md); leaves `TFQ-0514` (`Item`-cost `(2, 1)` to glyph-count `g(m)` bridge) explicitly `OPEN`.
 - **Counterexamples / Excluded Scope:** `C(100)` rows and `COMPUTED` catalog flags give `D = 0`; `evaluate_two_boxed_laws_gate` `PASS` is a candidate check only, not a licensed lift.
-- **Proof and Receipt Pointers:** [`tfq_0528`](../../dag/derivations/05_mssn_sn/tfq_0528_mssn_atlas_not_derivation.md), [`tfq_0529`](../../dag/derivations/05_mssn_sn/tfq_0529_mssn_ascent_triad.md); [`Ch03_SnMssnCapacity.lean`](lean4/One/7.1.GenesisCapacityAndHorizon.lean) (`mss2_ne_s2_base`, `sn_import_does_not_derive_apart`).
+- **Proof and Receipt Pointers:** [`tfq_0528`](../../dag/derivations/05_mssn_sn/tfq_0528_mssn_atlas_not_derivation.md), [`tfq_0529`](../../dag/derivations/05_mssn_sn/tfq_0529_mssn_ascent_triad.md); [`Ch03_SnMssnCapacity.lean`](lean4/AlephCore/7.1.GenesisCapacityAndHorizon.lean) (`mss2_ne_s2_base`, `sn_import_does_not_derive_apart`).
 
 countermodel: `MSS-2` crosswalks inconsistently against `S(2)` and `S(3)`, and an `.openStatus` import box holds on a 1-point model with empty apartness (`sn_import_does_not_derive_apart`).
 obstructs: Inferring `MSS-2 = S(2)` or reading row count `C(N)` / `CandidateLift` metadata as a licensed lift (`D >= 1`).
@@ -2407,7 +2407,7 @@ obstructs: Treating syntactic acceptance under an implicit start as unique decod
 - **Holds On (Terms):** Declared `PState` witness/protected/column lists, `d_0` over `Z` on the 3-cycle, `Q`-weights `w_e` (`MSS-8`), and SPD `M_k` weights (`MSS-18`).
 - **Extends / Discharges:** Consolidates [`tfq_0533`](../../dag/derivations/05_mssn_sn/tfq_0533_mssn_rows_1_to_6_specified.md)–[`tfq_0535`](../../dag/derivations/05_mssn_sn/tfq_0535_mssn_l1_cuts_hodge_rows.md); keeps `ConcentricDispatcher`, `HodgeProjector`, and Lean `MSS-1..6`/`8`/`18` row formalizations `OPEN` (while full `l^1` duality lives in `ANA-004-WDP`).
 - **Counterexamples / Excluded Scope:** `candidateLiftCondition` consumes a supplied Boolean without verifying repair or authorization; `l^1` cut (`MSS-8`) is not an `l^2` Hodge orthogonal decomposition (`MSS-18`) nor a smooth de Rham-Hodge theorem.
-- **Proof and Receipt Pointers:** [`tfq_0533`](../../dag/derivations/05_mssn_sn/tfq_0533_mssn_rows_1_to_6_specified.md)–[`tfq_0535`](../../dag/derivations/05_mssn_sn/tfq_0535_mssn_l1_cuts_hodge_rows.md); [`Ch01_GroundAndDiff.lean`](lean4/One/7.0.GenesisGroundAndFibers.lean); [Aleph CyclePeriod](../../fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean) (`period_comp_d0_zero`, `nonzero_period_not_exact`) for the corresponding finite function representation.
+- **Proof and Receipt Pointers:** [`tfq_0533`](../../dag/derivations/05_mssn_sn/tfq_0533_mssn_rows_1_to_6_specified.md)–[`tfq_0535`](../../dag/derivations/05_mssn_sn/tfq_0535_mssn_l1_cuts_hodge_rows.md); [`Ch01_GroundAndDiff.lean`](lean4/AlephCore/7.0.GenesisGroundAndFibers.lean); [Aleph CyclePeriod](../../fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean) (`period_comp_d0_zero`, `nonzero_period_not_exact`) for the corresponding finite function representation.
 
 countermodel: Cycle cochain `x = (1, 0, 0)` has `I(x) = 1` while `I(d_0 g) = 0` for all `g`; `l^1` minimum representative modulo `im(d_0)` differs from `l^2` Hodge component projection.
 obstructs: Solving unit cycle flux by scalar potentials, identifying `l^1` cuts with `l^2` Hodge splits, or crediting proposed evaluator names as verified implementations.
@@ -2415,19 +2415,19 @@ obstructs: Solving unit cycle flux by scalar potentials, identifying `l^1` cuts 
 ###### Finite-Horizon Stabilization & Strict `T + 1` Depth Separation (`ANA002-HOR-01`)
 - **Statement:** On a deterministic `DynamicSystem X A P`, depth-`(t + 1)` report trees agree iff open-loop `obsTrajectory` agrees on all action words of length `<= t` (`sameReportTree_iff_obsTrajectory`). On `horizonSys T`, separating `(false, 0)` from `(true, 0)` has exact adaptive depth minimum `T + 1` (`strict_horizon_separation`).
 - **Holds On (Terms):** **Task:** separate `(false, 0)` vs `(true, 0)` on `horizonSys T`; **Allowed reports:** `DynamicSystem.rep`; **Comparison class:** `AdaptiveStrategy Unit Bool Bool d`; **Cost measure:** query depth `d`.
-- **Extends / Discharges:** Consolidates `GCA-C4-01..02` from [`Ch04_HorizonAndEndogenous.lean`](lean4/One/7.1.GenesisCapacityAndHorizon.lean); separates static 1-step prediction from finite-horizon adaptive depth.
+- **Extends / Discharges:** Consolidates `GCA-C4-01..02` from [`Ch04_HorizonAndEndogenous.lean`](lean4/AlephCore/7.1.GenesisCapacityAndHorizon.lean); separates static 1-step prediction from finite-horizon adaptive depth.
 - **Counterexamples / Excluded Scope:** `no_static_next_predictor`, `sameReportTree_blinds_strategy`, and `strict_horizon_separation` (`T = 0..4` verified in Python); unbounded/infinite horizon limits stay out of scope.
-- **Proof and Receipt Pointers:** [`Ch04_HorizonAndEndogenous.lean`](lean4/One/7.1.GenesisCapacityAndHorizon.lean); [HorizonCertificates](../../fm/lean/Aleph/0.3.6.0.0.HorizonCertificates.lean) (`horizonCert`, `bounded_report_blocks_decoder`, `next_depth_separates`); [`ANA-003-GEN/paper.md`](#part-ix-genesis-atlas-ana-003-gen) §§4.1–4.2.
+- **Proof and Receipt Pointers:** [`Ch04_HorizonAndEndogenous.lean`](lean4/AlephCore/7.1.GenesisCapacityAndHorizon.lean); [HorizonCertificates](../../fm/lean/Aleph/0.3.6.0.0.HorizonCertificates.lean) (`horizonCert`, `bounded_report_blocks_decoder`, `next_depth_separates`); [`ANA-003-GEN/paper.md`](#part-ix-genesis-atlas-ana-003-gen) §§4.1–4.2.
 
 countermodel: Every adaptive strategy of depth `d <= T` sees identical `SameReportTree` on `(false, 0)` and `(true, 0)` in `horizonSys T` (`strict_horizon_separation`).
 obstructs: Predicting next-step transitions or hidden states from depth-`1` or depth-`<= T` report trees alone.
 
-###### One-Copy Complementarity, Endogenous Calibration & Transverse Channels (`ANA002-ENDO-01`)
+###### Core Boundary-Copy Complementarity, Endogenous Calibration & Transverse Channels (`ANA002-ENDO-01`)
 - **Statement:** One-copy `compSys` prevents any finite adaptive strategy from recovering `(z, x)` jointly; one-copy `disturbSys` allows 1-action pairwise separation while every fixed `ReplyTree` hits an XOR collision (`disturb_no_xor_recovery`). Legal internal calibration (`buildInstrument`) unlocks `targetA` (`endogenous_self_improvement_unlocks_A`), while `targetB` and mirror handedness (`mirror_pooling_cannot_recover_handedness`) survive all internal moves until an external transverse channel (`asymRep`) is supplied.
 - **Holds On (Terms):** Single-copy `compSys` / `disturbSys`, `ambientSys` action set `{probe, buildInstrument, inspectA}`, and `MirrorState = Bool × Bool` under `mirrorInv`.
-- **Extends / Discharges:** Consolidates `GCA-C4-03..06` from [`Ch04_HorizonAndEndogenous.lean`](lean4/One/7.1.GenesisCapacityAndHorizon.lean); connects endogenous instrument upgrades to external observation limits.
+- **Extends / Discharges:** Consolidates `GCA-C4-03..06` from [`Ch04_HorizonAndEndogenous.lean`](lean4/AlephCore/7.1.GenesisCapacityAndHorizon.lean); connects endogenous instrument upgrades to external observation limits.
 - **Counterexamples / Excluded Scope:** `(zeroPair, lostInput s)` collides under any fixed `ReplyTree` in `disturbSys` (`0/128` depth-2 XOR solvers); pooling `k` copies of `echoRep` collapses `s.2` despite `k` repetitions.
-- **Proof and Receipt Pointers:** [`Ch04_HorizonAndEndogenous.lean`](lean4/One/7.1.GenesisCapacityAndHorizon.lean); [`ANA-003-GEN/paper.md`](#part-ix-genesis-atlas-ana-003-gen) §§4.3–4.6.
+- **Proof and Receipt Pointers:** [`Ch04_HorizonAndEndogenous.lean`](lean4/AlephCore/7.1.GenesisCapacityAndHorizon.lean); [`ANA-003-GEN/paper.md`](#part-ix-genesis-atlas-ana-003-gen) §§4.3–4.6.
 
 countermodel: Every `ReplyTree` on `disturbSys` fails `x_0 XOR x_1` on `(zeroPair, lostInput s)`; `k`-fold pooling of `echoRep` collapses `MirrorState` handedness; `targetB` remains collapsed under every `ambientSys` policy.
 obstructs: Claiming pairwise distinguishability yields joint recovery under erasure, or claiming internal calibration removes structural blind spots requiring external channels.
@@ -2459,7 +2459,7 @@ obstructs: Claiming pairwise distinguishability yields joint recovery under eras
 
 Historical source: `papers/gen.md` (consolidated from `ANA-003-GEN`; original claim statuses preserved without promotion; `AuthorityEffect: None`).
 
-### Omega Codex Cosmos Atlas: From `U0` Ground and Primitive Difference to the Witnessed Difference Programme
+### Omega Codex Cosmos Atlas: From `Unpointed` Ground and Primitive Difference to the Witnessed Difference Programme
 
 **AuthorityEffect:** None.
 **Status:** Steady-State Unified Manuscript (post-cutover recomposition; Chunks 0–6 merged and legacy subtrees retired with SHA-1 pin at `10f3346a48`).
@@ -2474,7 +2474,7 @@ Reading order is not a proof dependency. `fm/lean/Aleph` owns reusable mathemati
 
 #### Abstract
 
-This document recomposes the Omega Codex Genesis arc — from pre-differential ground `U0` and Primitive Difference `(X, D, Z)` through Pre-Genesis report fibers, endpoint-marking separation (`markedAlpha`/`markedOmega`), `S(n)` / `MSS-N` witness towers, Finite Obstruction Calculus, Signed Bell bounds, and Authorization Incompleteness into the typed handoff boundary of the Witnessed Difference Programme (`06_wdp` / [`ANA-004-WDP`](../ANA-004-WDP/README.md)). Every result carries force only on its explicitly declared `Terms` (`holds_on` / `supplies_terms`), separates formal distinction, structural obstruction, operational specification, and performed witnessing, and states **(task, comparison class, cost measure)** on every minimum or lower bound.
+This document recomposes the Omega Codex Genesis arc — from pre-differential ground `Unpointed` and Primitive Difference `(X, D, Z)` through Pre-Genesis report fibers, endpoint-marking separation (`markedAlpha`/`markedOmega`), `S(n)` / `MSS-N` witness towers, Finite Obstruction Calculus, Signed Bell bounds, and Authorization Incompleteness into the typed handoff boundary of the Witnessed Difference Programme (`06_wdp` / [`ANA-004-WDP`](../ANA-004-WDP/README.md)). Every result carries force only on its explicitly declared `Terms` (`holds_on` / `supplies_terms`), separates formal distinction, structural obstruction, operational specification, and performed witnessing, and states **(task, comparison class, cost measure)** on every minimum or lower bound.
 
 **Cosmos Slot & Active Foundation vs. Deferred Scope:** Within the reconciled Cosmos ladder, this steady-state 8-chapter package occupies **`ANA-003-GEN`**, sitting downstream of [`ANA-000-PREGEN`](#part-vi-pre-genesis-ana-000-pregen), [`ANA-001-SN`](#part-vii-sn-ana-001-sn) (`S(n)`), and [`ANA-002-MSSN`](#part-viii-mss-n-ana-002-mssn) (`MSS-N`), and handing off directly to [`ANA-004-WDP`](../ANA-004-WDP/README.md). Internally, Chapters 1–3 form the active core foundation (conditional boundary lemmas, report obstruction, `S(n)` / `MSS-N` stage machinery, and the conditional finite-capacity appendix), while Chapters 4–8 compile cleanly in-tree and remain deferred from the active core foundation (none is required to compile Chapters 1–3; this is a scope boundary, not a dismissal of the deferred mathematics). Working distinction: **`MSS-N`** names the external 101-row system of grammars, horizons, and specifications (`ANA-002-MSSN`), whereas **`S(n)`** names the stage sequence (`ANA-001-SN`); that bridge (`TFQ-0514` / `glyphSpellingBridge`) stays explicitly `OPEN`. Chapters 1-3 active in the historical GenesisAtlas package are the former active core. Chapters 4-8 deferred there remain deferred. The count of 255 public theorems is a historical receipt for that package, not a transfer of ownership into Aleph. Where an Aleph declaration matches a narrow statement, the crosswalk names it. Where it does not, the row is `HISTORICAL`, `NOT_PORTED`, `REFUTED`, or `OPEN`. Inherited open obligations stay `OPEN` in docs/refuted_and_open_register.md (historical; not in current tree) and [claim_ledger.md](paper_claim_ledger.md). The WDP frontier, including `GCA-C8-06`, stays open. Refutations, including `MSS-2 = S(2)` and the rejected Postnikov identification, stay refuted.
 
@@ -2484,14 +2484,14 @@ This document recomposes the Omega Codex Genesis arc — from pre-differential g
 
 | Chapter | Title & Scope | Chunk | Status |
 | --- | --- | --- | --- |
-| **Chapter 1** | Containerless Ground, `U0` Cut & Primitive Difference `(X, D, Z)` (`GCA-C1-01..06`) | `Chunk 1` | `ACTIVE_CORE` ([Ch01_GroundAndDiff.lean](lean4/One/7.0.GenesisGroundAndFibers.lean)) |
-| **Chapter 2** | Pre-Genesis Report Fibers, Homology & Endpoint-Marking Separation (`GCA-C2-01..06`) | `Chunk 1` | `ACTIVE_CORE` ([Ch02_FibersAndU1.lean](lean4/One/7.0.GenesisGroundAndFibers.lean)) |
-| **Chapter 3** | `S(n)` Witness Tower, `MSS-N` Grammar & Conditional Capacity (`GCA-C3-01..06`) | `Chunk 2` | `ACTIVE_CORE` ([Ch03_SnMssnCapacity.lean](lean4/One/7.1.GenesisCapacityAndHorizon.lean)) |
-| **Chapter 4** | Dynamic Horizon, One-Copy Complementarity & Endogenous Self-Improvement (`GCA-C4-01..06`) | `Chunk 2` | `DEFERRED_SCOPE` ([Ch04_HorizonAndEndogenous.lean](lean4/One/7.1.GenesisCapacityAndHorizon.lean)) |
-| **Chapter 5** | Finite Obstruction Calculus, Multi-Observer Gluing & Cyclic Monodromy (`GCA-C5-01..06`) | `Chunk 3` | `DEFERRED_SCOPE` ([Ch05_ObstructionAndGluing.lean](lean4/One/7.2.GenesisGluingAndBell.lean)) |
-| **Chapter 6** | Signed Bell Reconstructions & Negative-Mass Bounds (`GCA-C6-01..06`) | `Chunk 3` | `DEFERRED_SCOPE` ([Ch06_SignedBell.lean](lean4/One/7.2.GenesisGluingAndBell.lean)) |
-| **Chapter 7** | Authorization Incompleteness, Capability Triad & Open-Terms Depth (`GCA-C7-01..06`) | `Chunk 4` | `DEFERRED_SCOPE` ([Ch07_AuthTriadOpenTerms.lean](lean4/One/7.3.GenesisAuthAndWdp.lean)) |
-| **Chapter 8** | Direct Typed Handoff into Witnessed Difference Programme (`06_wdp`) (`GCA-C8-01..06`) | `Chunk 4` | `DEFERRED_SCOPE` ([Ch08_WdpInterface.lean](lean4/One/7.3.GenesisAuthAndWdp.lean)) |
+| **Chapter 1** | Containerless Ground, `Unpointed` Cut & Primitive Difference `(X, D, Z)` (`GCA-C1-01..06`) | `Chunk 1` | `ACTIVE_CORE` ([Ch01_GroundAndDiff.lean](lean4/AlephCore/7.0.GenesisGroundAndFibers.lean)) |
+| **Chapter 2** | Pre-Genesis Report Fibers, Homology & Endpoint-Marking Separation (`GCA-C2-01..06`) | `Chunk 1` | `ACTIVE_CORE` ([Ch02_FibersAndU1.lean](lean4/AlephCore/7.0.GenesisGroundAndFibers.lean)) |
+| **Chapter 3** | `S(n)` Witness Tower, `MSS-N` Grammar & Conditional Capacity (`GCA-C3-01..06`) | `Chunk 2` | `ACTIVE_CORE` ([Ch03_SnMssnCapacity.lean](lean4/AlephCore/7.1.GenesisCapacityAndHorizon.lean)) |
+| **Chapter 4** | Dynamic Horizon, One-Copy Complementarity & Endogenous Self-Improvement (`GCA-C4-01..06`) | `Chunk 2` | `DEFERRED_SCOPE` ([Ch04_HorizonAndEndogenous.lean](lean4/AlephCore/7.1.GenesisCapacityAndHorizon.lean)) |
+| **Chapter 5** | Finite Obstruction Calculus, Multi-Observer Gluing & Cyclic Monodromy (`GCA-C5-01..06`) | `Chunk 3` | `DEFERRED_SCOPE` ([Ch05_ObstructionAndGluing.lean](lean4/AlephCore/7.2.GenesisGluingAndBell.lean)) |
+| **Chapter 6** | Signed Bell Reconstructions & Negative-Mass Bounds (`GCA-C6-01..06`) | `Chunk 3` | `DEFERRED_SCOPE` ([Ch06_SignedBell.lean](lean4/AlephCore/7.2.GenesisGluingAndBell.lean)) |
+| **Chapter 7** | Authorization Incompleteness, Capability Triad & Open-Terms Depth (`GCA-C7-01..06`) | `Chunk 4` | `DEFERRED_SCOPE` ([Ch07_AuthTriadOpenTerms.lean](lean4/AlephCore/7.3.GenesisAuthAndWdp.lean)) |
+| **Chapter 8** | Direct Typed Handoff into Witnessed Difference Programme (`06_wdp`) (`GCA-C8-01..06`) | `Chunk 4` | `DEFERRED_SCOPE` ([Ch08_WdpInterface.lean](lean4/AlephCore/7.3.GenesisAuthAndWdp.lean)) |
 
 ---
 
@@ -2501,7 +2501,7 @@ This document recomposes the Omega Codex Genesis arc — from pre-differential g
 
 | Transition | (1) Old Report | (2) Failed Demand | (3) Counterexample Exposing Failure | (4) Proposed Change (`Terms` at First Need) | (5) Argument That the Change Works |
 | --- | --- | --- | --- | --- | --- |
-| **Ch. 1 (`<>` -> `(X, D, Z)` & `D2`/`S2`)** | Raw `<>` (`parseMark`), or reflexive/symmetric `Z(D x y)` without transitivity or `Irrefl`. | Inhabit endpoints, derive `x = y` from `Z(D x y)`, quotient `G3`/`nearCm` (`10, 11, 12` cm), or treat `D2` and `S2` as isomorphic. | `bare_literal_no_carrier_element`; `sameness_does_not_entail_eq`; `0/27` quotient maps on `G3`; `S2_aut_swap` vs `D2_aut_rigid`; `missed_right_switch`. | **First-need `Terms`:** `HostInput α` (`declaredCarrier a`), `(X, D, Z)` + local diagonal zero, `Irrefl r`, and pointed endpoints `(D2)`. | `noSameness_ne_local` and `irrefl_witness_ne` isolate exactly what diagonal zero and `Irrefl` buy without inflating `<>` or `U0` quiet `"I am"` (`OPEN`). |
+| **Ch. 1 (`<>` -> `(X, D, Z)` & `D2`/`S2`)** | Raw `<>` (`parseMark`), or reflexive/symmetric `Z(D x y)` without transitivity or `Irrefl`. | Inhabit endpoints, derive `x = y` from `Z(D x y)`, quotient `G3`/`nearCm` (`10, 11, 12` cm), or treat `D2` and `S2` as isomorphic. | `bare_literal_no_carrier_element`; `sameness_does_not_entail_eq`; `0/27` quotient maps on `G3`; `S2_aut_swap` vs `D2_aut_rigid`; `missed_right_switch`. | **First-need `Terms`:** `HostInput α` (`declaredCarrier a`), `(X, D, Z)` + local diagonal zero, `Irrefl r`, and pointed endpoints `(D2)`. | `noSameness_ne_local` and `irrefl_witness_ne` isolate exactly what diagonal zero and `Irrefl` buy without inflating `<>` or `Unpointed` quiet `"I am"` (`OPEN`). |
 | **Ch. 2 (`Report` Fibers -> `R2L` `(2, 1)` & `BypassContact`)** | Coarsened report (`markCount`), `R2L` with `0` or `1` edit item, or `OrbitCovered` grip alone. | Decode `fst` on `Bool × Bool`, separate `(0, 1)` on `R2L` in `<= 1` item, conflate `markedAlpha`/`markedOmega` with `U_0 -> U_1` or `(3, 2)` exchange, or warrant `Answered` from `OrbitCovered`. | `first_lost` (`(true, false)` vs `(false, true)`); `cost1_insufficient_R2L`; `uniform_rule_erases_separation`; `tapped`, `cueStroke`, `replay`, `disjoint` (`orbit_coverage_does_not_entail_answered`). | **First-need `Terms`:** `FactorsOnImage` / `[DecidableEq V]` on `Fin n`, 2-item `(mu1, aritySum)` `(2, 1)` on `R2L`, and `ContactHistory` (`bypassReported`, `namedPeer`, `currentSample`, `releasedByChoice`). | `finite_fiber_constant_factors` replaces `Classical.choice` extraction constructively; `mu2_unary_unique_R2L` and `warrants_answered_iff` give exact necessary/sufficient criteria. |
 | **Ch. 3 (`S(n)` / `MSS-N` Capacity & Tower Fences)** | `UnrepairedCarrier`, arbitrary `glyphCount`, `Postnikov` / `SnCarrier` claims, or `.openStatus` `ImportBox`. | Lift with `repCompat` intact, derive positive glyph bounds without `HasCapacity`, or treat `WitnessTower` as forced progress. | `repCompat_blocks_obstruction_resolution`; `zero_glyph_stage_resolves_bool_identity`; `blind_tower_never_resolves`; `postnikov_preserves_pi0_refutes_sn_tower`; `mss2_ne_s2_base`. | **First-need `Terms`:** `HasCapacity cap`, `LawfulLift` (`zeroCost_surj`, `retract_off_image_none`), `EvolutionStep` (`eliminate | minimalLift | stuck`), and `Resolves need S'`. | `minimalLift_cost_unique` and `capacity_lower_bound_of_resolves` establish exact bounds while fencing `glyphCount` spelling (`glyphSpellingBridge`) and folding (`OPEN`). |
 | **Ch. 4 (Horizon, Disturbance & Endogenous Calibration)** | Depth-`<= T` `SameReportTree`, one-copy `compSys`/`disturbSys`, `NoBuildAction`, or `echoRep` pooling. | Predict next state statically, solve `horizonSys T` at depth `<= T`, recover XOR from one copy, or recover `targetB`/`s.2` internally. | `strict_horizon_separation`; `no_adaptive_strategy_recovers_both_complementary_bits`; `disturb_no_xor_recovery`; `structural_limit_B_survives_all_self_improvement`; `mirror_pooling_cannot_recover_handedness`. | **First-need `Terms`:** Depth `T + 1` (`AdaptiveStrategy`), multi-copy/non-erasing channel, `buildInstrument` for `targetA`, and transverse `asymRep` for `MirrorState`. | Separates what internal calibration can unlock (`targetA`) from structural limits requiring external channels (`targetB`, `asymRep`). |
@@ -2523,15 +2523,15 @@ Carrying the single running pair `(x, y)` from [`ANA-000-PREGEN`](#part-vi-pre-g
 
 ---
 
-#### Chapter 1 — The Containerless Ground, `U0` Cut & Primitive Difference `(X, D, Z)`
+#### Chapter 1 — The Containerless Ground, `Unpointed` Cut & Primitive Difference `(X, D, Z)`
 
-Chapter 1 separates raw byte ingress (`<>`), relational comparison `(X, D, Z)`, quotient obstruction under non-transitivity, minimal pointed irreflexivity (`D2` vs. `S2`), and the prose-only `U0` origin boundary. Formal claims compile in [lean4/GenesisAtlas/Ch01_GroundAndDiff.lean](lean4/One/7.0.GenesisGroundAndFibers.lean) (`33` public theorems, `0 sorry`, `0` custom `axiom` declarations, `0 Classical.choice`), paired with finite Python controls in [code/controls/chunk1_rungs01_controls.py](code/chunk1_rungs01_controls.py).
+Chapter 1 separates raw byte ingress (`<>`), relational comparison `(X, D, Z)`, quotient obstruction under non-transitivity, minimal pointed irreflexivity (`D2` vs. `S2`), and the prose-only `Unpointed` origin boundary. Formal claims compile in [lean4/GenesisAtlas/Ch01_GroundAndDiff.lean](lean4/AlephCore/7.0.GenesisGroundAndFibers.lean) (`33` public theorems, `0 sorry`, `0` custom `axiom` declarations, `0 Classical.choice`), paired with finite Python controls in [code/controls/chunk1_rungs01_controls.py](code/chunk1_rungs01_controls.py).
 
 ##### 1.1 `<>` Byte Ingress vs. Four-State Grammar (`GCA-C1-01`)
 
 - **`Claim ID` & `Status`:** `GCA-C1-01` — `DERIVED_CONSTRUCTIVE` (four-state separation); `OWE-05` carrier-floor converse stays `OPEN`.
 - **`Holds On (Terms)`:** The caller supplies `HostInput α`. Its constructors are `missing`, `emptyWord`, `literalMark`, and `declaredCarrier a`. Only the last supplies a value of type `α`.
-- **`Lean / Code Receipt`:** [Ch01_GroundAndDiff.lean](lean4/One/7.0.GenesisGroundAndFibers.lean) — `missing_ne_emptyWord` (`[]`), `literalMark_ne_emptyWord` (`[]`), `bare_literal_no_carrier_element` (`[]`); Python witness in [test_chunk1_rungs01.py](code/tests/test_chunk1_rungs01.py) (`test_angle_bracket_four_states_separate`).
+- **`Lean / Code Receipt`:** [Ch01_GroundAndDiff.lean](lean4/AlephCore/7.0.GenesisGroundAndFibers.lean) — `missing_ne_emptyWord` (`[]`), `literalMark_ne_emptyWord` (`[]`), `bare_literal_no_carrier_element` (`[]`); Python witness in [test_chunk1_rungs01.py](code/tests/test_chunk1_rungs01.py) (`test_angle_bracket_four_states_separate`).
 - **`Obstructed Inference / Countermodel`:** Reading raw `<>` bytes as automatically inhabiting a pair or occurrence carrier is blocked; `parse_angle_bracket_four_states("<>")` returns `("literal_mark", ())` with an empty occurrence tuple.
 - **`Provenance & Boundary Link`:** Reconstructs `WDP-P000-001` / `CLAIM-MSSN-001` / `PGM-001` and respects the active `OWE-05` (`inscription_underdetermines_floor`) fence in docs/refuted_and_open_register.md (historical; not in current tree).
 
@@ -2541,7 +2541,7 @@ Chapter 1 separates raw byte ingress (`<>`), relational comparison `(X, D, Z)`, 
 
 - **`Claim ID` & `Status`:** `GCA-C1-02` — `DERIVED_CONSTRUCTIVE` (conditional boundary lemmas; ANA-000 μ/κ admission/folding contract stays `OPEN`).
 - **`Holds On (Terms)`:** Parties supply `(X : Type)`, difference map `D : X -> X -> R`, zero predicate `Z : R -> Prop` (a predicate, not an erasing operation), and an offer predicate `against : X → Prop` for `Somethingness` and `Nothingness`. The separation lemma requires diagonal zero at the named endpoint `x`.
-- **`Lean / Code Receipt`:** [Ch01_GroundAndDiff.lean](lean4/One/7.0.GenesisGroundAndFibers.lean) — `noSameness_ne_local` (`[]`), `unadmitted_input_comparable` (`[]`), `singleton_nonzero_self` (`[propext]`), `sameness_does_not_entail_eq` (`[]`), `distinct_results_can_count_as_nothing` (`[]`), `empty_offer_yields_neither` (`[]`), `alternatives_change_verdict` (`[propext]`), `nothingness_pairwise_of_symm_trans` (`[]`), `nothingness_iff_no_somethingness_of_stable` (`[]`).
+- **`Lean / Code Receipt`:** [Ch01_GroundAndDiff.lean](lean4/AlephCore/7.0.GenesisGroundAndFibers.lean) — `noSameness_ne_local` (`[]`), `unadmitted_input_comparable` (`[]`), `singleton_nonzero_self` (`[propext]`), `sameness_does_not_entail_eq` (`[]`), `distinct_results_can_count_as_nothing` (`[]`), `empty_offer_yields_neither` (`[]`), `alternatives_change_verdict` (`[propext]`), `nothingness_pairwise_of_symm_trans` (`[]`), `nothingness_iff_no_somethingness_of_stable` (`[]`).
 - **`Obstructed Inference / Countermodel`:**
   1. Dropping diagonal zero leaves non-sameness without `x ≠ y` (`singleton_nonzero_self`).
   2. Diagonal zero at `x` gives `¬ Sameness D Z x y → x ≠ y` (`noSameness_ne_local`). The Boolean example `sameness_does_not_entail_eq` gives distinct endpoints that count as the same.
@@ -2555,7 +2555,7 @@ Keeping the zero predicate `Z : R -> Prop` explicit isolates what sameness does 
 
 - **`Claim ID` & `Status`:** `GCA-C1-03` — `STRUCTURAL_OBSTRUCTION` & `FINITE_CONTROL`.
 - **`Holds On (Terms)`:** Finite 3-point indiscernibility models (`G3` / `ind3` and tolerance measurement `nearCm` at `10, 11, 12` cm with tolerance `1`), switch-pair product `(Bool × Bool)` (the projections `Prod.fst` and `Prod.snd`), and Q12 update `g = (0, 2, 1)`.
-- **`Lean / Code Receipt`:** [Ch01_GroundAndDiff.lean](lean4/One/7.0.GenesisGroundAndFibers.lean) — `ind3_refl`, `ind3_symm`, `ind3_not_trans`, `non_transitive_blocks_quotient`, `nearCm_refl`, `nearCm_symm`, `nearCm_not_trans`, `nearCm_blocks_label_quotient`, `horizontal_sameness_independent_of_target`, `fixed_input_zero_can_separate_alternatives` (all `[propext]`), `missed_right_switch` (`[]`); Python finite checks in [test_chunk1_rungs01.py](code/tests/test_chunk1_rungs01.py) (`test_non_transitive_quotients_blocked_and_mutation_restores`, `test_grok_l6_map_invalidation_exact_six_of_twenty_seven`).
+- **`Lean / Code Receipt`:** [Ch01_GroundAndDiff.lean](lean4/AlephCore/7.0.GenesisGroundAndFibers.lean) — `ind3_refl`, `ind3_symm`, `ind3_not_trans`, `non_transitive_blocks_quotient`, `nearCm_refl`, `nearCm_symm`, `nearCm_not_trans`, `nearCm_blocks_label_quotient`, `horizontal_sameness_independent_of_target`, `fixed_input_zero_can_separate_alternatives` (all `[propext]`), `missed_right_switch` (`[]`); Python finite checks in [test_chunk1_rungs01.py](code/tests/test_chunk1_rungs01.py) (`test_non_transitive_quotients_blocked_and_mutation_restores`, `test_grok_l6_map_invalidation_exact_six_of_twenty_seven`).
 - **`Obstructed Inference / Countermodel`:**
   1. Single-label quotienting fails on reflexive symmetric non-transitive relations: `non_transitive_blocks_quotient` and `nearCm_blocks_label_quotient` rule out any exact quotient map (`0` of `27` maps in `Fin 3 → Fin 3` pass in Python; mutating tolerance to `2` cm restores `3` valid maps).
   2. Drop transitivity in `nothingness_pairwise_of_symm_trans` and `fixed_input_zero_can_separate_alternatives` holds `Nothingness` at `2` against `[0, 1]` while `0` and `1` stay `NoSameness`.
@@ -2567,7 +2567,7 @@ Keeping the zero predicate `Z : R -> Prop` explicit isolates what sameness does 
 
 - **`Claim ID` & `Status`:** `GCA-C1-04` — `DERIVED_CONSTRUCTIVE`.
 - **`Holds On (Terms)`:** Supply a relation `r : X → X → Prop`, an edge `r a b`, and `Irrefl r` to derive `a ≠ b`. The one-point factorization result takes just `a b : X`.
-- **`Lean / Code Receipt`:** [Ch01_GroundAndDiff.lean](lean4/One/7.0.GenesisGroundAndFibers.lean) — `irrefl_witness_ne` (`[]`), `selfdiff_consistent` (`[]`), `symm_selfdiff_consistent` (`[]`), `meta_diff_without_assertion` (`[]`), `factors_through_point_iff` (`[]`), `no_witness_on_subsingleton` (`[]`).
+- **`Lean / Code Receipt`:** [Ch01_GroundAndDiff.lean](lean4/AlephCore/7.0.GenesisGroundAndFibers.lean) — `irrefl_witness_ne` (`[]`), `selfdiff_consistent` (`[]`), `symm_selfdiff_consistent` (`[]`), `meta_diff_without_assertion` (`[]`), `factors_through_point_iff` (`[]`), `no_witness_on_subsingleton` (`[]`).
 - **`Obstructed Inference / Countermodel`:** Self-difference (`selfdiff_consistent`, `symm_selfdiff_consistent`) stays inhabited until `Irrefl` is explicitly supplied (`irrefl_witness_ne`); subsingletons admit no irreflexive witness (`no_witness_on_subsingleton`); one map `p : Unit → X` takes its sole argument to both `a` and `b` exactly when `a = b` (`factors_through_point_iff`).
 - **`Provenance & Boundary Link`:** Reconstructs `003_u1_genesis/lean4/Derivation/PrimDiff.lean` (`no_witness_on_subsingleton`, `factors_through_point_iff`).
 
@@ -2575,29 +2575,29 @@ Keeping the zero predicate `Z : R -> Prop` explicit isolates what sameness does 
 
 - **`Claim ID` & `Status`:** `GCA-C1-05` — `DERIVED_CONSTRUCTIVE`.
 - **`Holds On (Terms)`:** Symmetric `Bool` apartness (`S2`) vs. distinguished ordered pair `(D2)` with base/target roles fixed by the endpoint equations in `D2_unique_morphism`.
-- **`Lean / Code Receipt`:** [Ch01_GroundAndDiff.lean](lean4/One/7.0.GenesisGroundAndFibers.lean) — `D2_aut_rigid` (`[]`), `S2_aut_swap` (`[propext]`), `D2_unique_morphism` (`[]`), `local_refusal_without_global_irrefl` (`[]`).
+- **`Lean / Code Receipt`:** [Ch01_GroundAndDiff.lean](lean4/AlephCore/7.0.GenesisGroundAndFibers.lean) — `D2_aut_rigid` (`[]`), `S2_aut_swap` (`[propext]`), `D2_unique_morphism` (`[]`), `local_refusal_without_global_irrefl` (`[]`).
 - **`Obstructed Inference / Countermodel`:** Treating `D2` and `S2` as isomorphic objects fails: `S2` admits a nontrivial swap automorphism (`S2_aut_swap`), whereas `D2` forces every endomorphism to be the identity (`D2_aut_rigid`, `D2_unique_morphism`). Separately, the Boolean relation `R x y := y = true` refuses `(false, false)` and accepts both `(false, true)` and `(true, true)` (`local_refusal_without_global_irrefl`).
 - **`Provenance & Boundary Link`:** Reconstructs `PrimDiff.lean` (`D2_initial_pointed`) and `FourStartingPoints.lean` (`ne_of_local_refusal`).
 
-##### 1.6 `U0` Quiet `"I am"` Boundary & Decision-Memory Census (`GCA-C1-06`)
+##### 1.6 `Unpointed` Quiet `"I am"` Boundary & Decision-Memory Census (`GCA-C1-06`)
 
 - **`Claim ID` & `Status`:** `GCA-C1-06` — `FINITE_CONTROL` (decision-memory census) + `OPEN` (phenomenological origin / quiet `"I am"`).
-- **`Holds On (Terms)`:** Committed artifacts [receipt.json](docs/gen/u0_decision_memory/receipt.json) (`15` prior histories) and [reference_review.json](docs/gen/u0_decision_memory/reference_review.json) (`wrong_reference` added, `16` total), classifying write effects by `effect ∈ {"APPLIED", "ACK_MISSING"}`.
-- **`Lean / Code Receipt`:** Python census [chunk1_rungs01_controls.py](code/chunk1_rungs01_controls.py) `check_u0_decision_memory_census` verified by [test_chunk1_rungs01.py](code/tests/test_chunk1_rungs01.py) (`test_u0_decision_memory_real_census_and_sensitivity`): `16` histories total, `13` `"Verified"`, `4` Verified writes (`concern_only`, `current`, `liv_reendorses`, `missing_ack`), `9` Verified non-writes (`question_revision` stays `REVISION_REQUIRED`), yielding `36` unordered disagreeing Verified pairs (`4 × 9`).
-- **`Obstructed Inference / Countermodel`:** Reclassifying `ACK_MISSING` drops Verified writes to `3` and disagreeing pairs to `30` (`test_u0_decision_memory_real_census_and_sensitivity`). Separately, writing `0` already adds a comparison, so any formal cut inside unwritten awareness (`U0` quiet `"I am"`) oversteps this formal layer and remains `OPEN`.
+- **`Holds On (Terms)`:** Committed artifacts [receipt.json](docs/gen/decision_memory/receipt.json) (`15` prior histories) and [reference_review.json](docs/gen/decision_memory/reference_review.json) (`wrong_reference` added, `16` total), classifying write effects by `effect ∈ {"APPLIED", "ACK_MISSING"}`.
+- **`Lean / Code Receipt`:** Python census [chunk1_rungs01_controls.py](code/chunk1_rungs01_controls.py) `check_decision_memory_census` verified by [test_chunk1_rungs01.py](code/tests/test_chunk1_rungs01.py) (`test_decision_memory_real_census_and_sensitivity`): `16` histories total, `13` `"Verified"`, `4` Verified writes (`concern_only`, `current`, `liv_reendorses`, `missing_ack`), `9` Verified non-writes (`question_revision` stays `REVISION_REQUIRED`), yielding `36` unordered disagreeing Verified pairs (`4 × 9`).
+- **`Obstructed Inference / Countermodel`:** Reclassifying `ACK_MISSING` drops Verified writes to `3` and disagreeing pairs to `30` (`test_decision_memory_real_census_and_sensitivity`). Separately, writing `0` already adds a comparison, so any formal cut inside unwritten awareness (`Unpointed` quiet `"I am"`) oversteps this formal layer and remains `OPEN`.
 - **`Provenance & Boundary Link`:** Reconciles Grok Pass `grok_passes_0-4_results.md` §2 Pass 1 (`Decision memory census` and `Quiet "I am"` rows) directly against on-disk JSON bytes.
 
 ---
 
 #### Chapter 2 — Pre-Genesis Report Fibers, Function-Diagram Retraction & Endpoint-Marking Separation
 
-Chapter 2 formalizes when an answer descends through a report (`FactorsOnImage`), replaces historical `Classical.choice` extraction on finite domains with constructive search, records the function-diagram `ChainComplex1` retraction results alongside an explicit fence blocking `NonZeroHomology1` from being read as ordinary nonzero homology, establishes the constructive cost-2 unary item minimum `(2, 1)` on the 5-field `(D, F, I, U, Q)` endpoint-marking regime (`markedAlpha` / `markedOmega`), separates asymmetric `(2, 1)` from symmetric `(3, 2)` exchange, and pins `BypassContact` occasion-bound warranting. All `35` Lean theorems live in [lean4/GenesisAtlas/Ch02_FibersAndU1.lean](lean4/One/7.0.GenesisGroundAndFibers.lean) with zero `Classical.choice` and zero `sorry`.
+Chapter 2 formalizes when an answer descends through a report (`FactorsOnImage`), replaces historical `Classical.choice` extraction on finite domains with constructive search, records the function-diagram `ChainComplex1` retraction results alongside an explicit fence blocking `NonZeroHomology1` from being read as ordinary nonzero homology, establishes the constructive cost-2 unary item minimum `(2, 1)` on the 5-field `(D, F, I, U, Q)` endpoint-marking regime (`markedAlpha` / `markedOmega`), separates asymmetric `(2, 1)` from symmetric `(3, 2)` exchange, and pins `BypassContact` occasion-bound warranting. All `35` Lean theorems live in [lean4/GenesisAtlas/Ch02_FibersAndU1.lean](lean4/AlephCore/7.0.GenesisGroundAndFibers.lean) with zero `Classical.choice` and zero `sorry`.
 
 ##### 2.1 Report Fibers, Collisions & Choice-Free Finite Factorization (`GCA-C2-01`)
 
 - **`Claim ID` & `Status`:** `GCA-C2-01` — `DERIVED_CONSTRUCTIVE` (with explicit historical `Classical.choice` note).
 - **`Holds On (Terms)`:** Arbitrary `report : H -> V` and `answer : H -> S` for forward uniqueness and collision refutation; finite indexed domain `Fin n` with `[DecidableEq V]` for constructive factorization (`finite_fiber_constant_factors`).
-- **`Lean / Code Receipt`:** [Ch02_FibersAndU1.lean](lean4/One/7.0.GenesisGroundAndFibers.lean) — `factors_implies_fiber_constant` (`[]`), `no_decoder_of_collision` (`[]`), `history_factor_unique` (`[Quot.sound]`), `factor_not_unique_off_image` (`[]`), `findRepPair_complete` (`[propext]`), `evalFromRep_some` (`[]`), `finite_fiber_constant_factors` (`[propext]`), `first_lost` (`[]`), `doubled_descends` (`[]`); Python finite test `test_finite_fiber_factorization_and_collision` in [test_chunk1_rungs01.py](code/tests/test_chunk1_rungs01.py).
+- **`Lean / Code Receipt`:** [Ch02_FibersAndU1.lean](lean4/AlephCore/7.0.GenesisGroundAndFibers.lean) — `factors_implies_fiber_constant` (`[]`), `no_decoder_of_collision` (`[]`), `history_factor_unique` (`[Quot.sound]`), `factor_not_unique_off_image` (`[]`), `findRepPair_complete` (`[propext]`), `evalFromRep_some` (`[]`), `finite_fiber_constant_factors` (`[propext]`), `first_lost` (`[]`), `doubled_descends` (`[]`); Python finite test `test_finite_fiber_factorization_and_collision` in [test_chunk1_rungs01.py](code/tests/test_chunk1_rungs01.py).
 - **`Obstructed Inference / Countermodel`:**
   1. Legacy `GenesisPaper.history_report_criterion` and `PreMssn.history_report_criterion` used `[Classical.choice]` to invert general `report : H -> V`; on finite `Fin n` domains `[DecidableEq V]`, `findRepPair` constructs `evalFiniteFactor` without `Classical.choice`.
   2. Off the realized `ReportImage report`, extensions are unconstrained (`factor_not_unique_off_image`).
@@ -2608,7 +2608,7 @@ Chapter 2 formalizes when an answer descends through a report (`FactorsOnImage`)
 
 - **`Claim ID` & `Status`:** `GCA-C2-02` — `DERIVED_CONSTRUCTIVE` (function-diagram results only; fenced against ordinary nonzero-homology reading).
 - **`Holds On (Terms)`:** Two `ChainComplex1` records have maps `d2` and `d1` with `d1 (d2 b) = zero0` (types and functions only, without additive chain-group structure). Both maps in `ChainRetraction1` commute with the boundaries and preserve the specified zeros. Their composite is the identity in degree one.
-- **`Lean / Code Receipt`:** [Ch02_FibersAndU1.lean](lean4/One/7.0.GenesisGroundAndFibers.lean) — `retraction_injective_on_cycles` (`[]`), `retraction_preserves_nonzero_homology` (`[]`), `attachment_kills_cycle_keeping_names` (`[]`), `zero_is_nonzero_homology_on_open_loop` (`[]`).
+- **`Lean / Code Receipt`:** [Ch02_FibersAndU1.lean](lean4/AlephCore/7.0.GenesisGroundAndFibers.lean) — `retraction_injective_on_cycles` (`[]`), `retraction_preserves_nonzero_homology` (`[]`), `attachment_kills_cycle_keeping_names` (`[]`), `zero_is_nonzero_homology_on_open_loop` (`[]`).
 - **`Obstructed Inference / Countermodel`:** A degree-one cycle outside the image of `d2` retains that property under inclusion. In `openLoopComplex`, degree two is `Empty`. In `filledLoopComplex`, degree two is `Int` and `d2` is the identity, making `1` a boundary. **Interpretation fence:** because `ChainComplex1` lacks additive chain-group structure and `openLoopComplex.C2 = Empty`, even `0 : Int` satisfies `NonZeroHomology1 openLoopComplex 0` (`zero_is_nonzero_homology_on_open_loop`); do not import `NonZeroHomology1` into `ANA-000` as an ordinary nonzero-homology claim.
 - **`Provenance & Boundary Link`:** Reconstructs `E-07`, `WDP-P001-007..013`, and Table E of docs/refuted_and_open_register.md (historical; not in current tree).
 
@@ -2619,7 +2619,7 @@ Chapter 2 formalizes when an answer descends through a report (`FactorsOnImage`)
   - **Task:** Separate the already-present pair `(0, 1)` on `R2L = ⟨data := 2, forms := [], insts := [], rules := [], reqs := [(0, 1)]⟩`.
   - **Comparison Class:** Sequences `δ : List Item` over `{newDatum, newForm a (a ≥ 1), newInst f args, newRuleAll f}` valid under `validResponse R2L 0 1 δ`.
   - **Cost Measure:** Item count `mu1 δ = δ.length`.
-- **`Lean / Code Receipt`:** [Ch02_FibersAndU1.lean](lean4/One/7.0.GenesisGroundAndFibers.lean) — `no_insts_no_separation` (`[propext]`), `applyDelta_single` (`[propext]`), `applyDelta_pair` (`[propext, Quot.sound]`), `cost1_insufficient_R2L` (`[propext]`), `validResponse_R2L` (`[propext]`), `reversed_order_fails` (`[propext]`); Python check over the bounded item menu in [test_chunk1_rungs01.py](code/tests/test_chunk1_rungs01.py) (`test_u1_r2l_minimality_and_mutation_controls`).
+- **`Lean / Code Receipt`:** [Ch02_FibersAndU1.lean](lean4/AlephCore/7.0.GenesisGroundAndFibers.lean) — `no_insts_no_separation` (`[propext]`), `applyDelta_single` (`[propext]`), `applyDelta_pair` (`[propext, Quot.sound]`), `cost1_insufficient_R2L` (`[propext]`), `validResponse_R2L` (`[propext]`), `reversed_order_fails` (`[propext]`); Python check over the bounded item menu in [test_chunk1_rungs01.py](code/tests/test_chunk1_rungs01.py) (`test_u1_r2l_minimality_and_mutation_controls`).
 - **`Obstructed Inference / Countermodel`:** Zero 1-item deltas yield a separable state on `R2L` (`cost1_insufficient_R2L`), because `newInst` cannot precede `newForm` (`reversed_order_fails`), and states with `insts = []` cannot separate `(0, 1)` (`no_insts_no_separation`). The dependency census for `applyDelta_pair` lists `propext` and `Quot.sound`.
 - **`Provenance & Boundary Link`:** Reconstructs `E-03` / `WDP-P000-007` and `003_u1_genesis/lean4/Derivation/Minimality.lean`.
 
@@ -2630,9 +2630,9 @@ Chapter 2 formalizes when an answer descends through a report (`FactorsOnImage`)
   - **Task:** Separate `(0, 1)` on `R2L` (which already contains two data and a separation requirement) with minimal secondary arity cost among length-2 responses.
   - **Comparison Class:** Valid 2-item sequences `δ = [a, b]` under `validResponse R2L 0 1 δ`.
   - **Cost Measure:** Lexicographic `(mu1 δ, aritySum δ)` — two construction items (`newForm`, `newInst`) and unary arity; does not count generation of the original endpoints.
-- **`Lean / Code Receipt`:** [Ch02_FibersAndU1.lean](lean4/One/7.0.GenesisGroundAndFibers.lean) — `deltaMarkedAlpha_valid`, `deltaMarkedOmega_valid`, `deltaBL_valid`, `deltaBD_valid`, `mu2_unary_unique_R2L`, `markedAlpha_markedOmega_datum_swap_iso` (all `[propext, Quot.sound]`), `uniform_rule_erases_separation` (`[propext]`); Python check `test_u1_r2l_minimality_and_mutation_controls` in [test_chunk1_rungs01.py](code/tests/test_chunk1_rungs01.py).
+- **`Lean / Code Receipt`:** [Ch02_FibersAndU1.lean](lean4/AlephCore/7.0.GenesisGroundAndFibers.lean) — `deltaMarkedAlpha_valid`, `deltaMarkedOmega_valid`, `deltaBL_valid`, `deltaBD_valid`, `mu2_unary_unique_R2L`, `markedAlpha_markedOmega_datum_swap_iso` (all `[propext, Quot.sound]`), `uniform_rule_erases_separation` (`[propext]`); Python check `test_u1_r2l_minimality_and_mutation_controls` in [test_chunk1_rungs01.py](code/tests/test_chunk1_rungs01.py).
 - **`Obstructed Inference / Countermodel`:**
-  1. Requiring `aritySum [a, b] ≤ 1` isolates the two endpoint-marking responses `deltaMarkedAlpha` and `deltaMarkedOmega` (`(2, 1)`, formerly named `deltaU0`/`deltaU1`) uniquely via constructive pattern elimination (`mu2_unary_unique_R2L`). Their resulting regimes `markedAlpha` and `markedOmega` (formerly `U0`/`U1`) are two marked alternatives related by datum swap (`markedAlpha_markedOmega_datum_swap_iso`), NOT the foundational passage from `U₀` to `U₁`. `RegimeIso` checks inverse data equations and instance membership in both directions; the swap reverses the ordered requirement `(0,1)`. Relaxing arity sum to `2` admits binary responses `deltaBL` and `deltaBD` at `(2, 2)`.
+  1. Requiring `aritySum [a, b] ≤ 1` isolates the two endpoint-marking responses `deltaMarkedAlpha` and `deltaMarkedOmega` (`(2, 1)`, formerly named `deltaU0`/`deltaU1`) uniquely via constructive pattern elimination (`mu2_unary_unique_R2L`). Their resulting regimes `markedAlpha` and `markedOmega` (formerly `Unpointed`/`Genesis`) are two marked alternatives related by datum swap (`markedAlpha_markedOmega_datum_swap_iso`), NOT the foundational passage from `U₀` to `U₁`. `RegimeIso` checks inverse data equations and instance membership in both directions; the swap reverses the ordered requirement `(0,1)`. Relaxing arity sum to `2` admits binary responses `deltaBL` and `deltaBD` at `(2, 2)`.
   2. Appending `newRuleAll 0` after `deltaMarkedAlpha` collapses separation while keeping data/insts intact (`uniform_rule_erases_separation`, `TFQ-0385` / `WDP-P000-017`).
   3. As logged in Tables A, C, and E of docs/refuted_and_open_register.md (historical; not in current tree), this `(2, 1)` item minimum does **not** settle `k ≥ 1` fresh glyph types without a separate spelling/reader term (`S(2) -> S(3)` remains `OPEN`).
 - **`Provenance & Boundary Link`:** Reconstructs `WDP-P000-008`, `mu2_unique`, `isoU1U0`, `TFQ-0385` (`UniformRuleErasesSeparation`), and Table E (`markedAlpha`/`markedOmega` rename).
@@ -2644,7 +2644,7 @@ Chapter 2 formalizes when an answer descends through a report (`FactorsOnImage`)
   - **Task:** Populate one binary form instantiated in **both** orientations `(0, 1)` and `(1, 0)` on `R2L`.
   - **Comparison Class:** Valid item sequences under `validResponse R2L 0 1 δ`.
   - **Cost Measure:** Pair `(item count, aritySum) = (3, 2)`.
-- **`Lean / Code Receipt`:** [Ch02_FibersAndU1.lean](lean4/One/7.0.GenesisGroundAndFibers.lean) — `exchange_delta_cost_3_2` (`[propext]`) computes the cost and resulting instance list. Python checks `valid_response` for that list of edits in [test_chunk1_rungs01.py](code/tests/test_chunk1_rungs01.py).
+- **`Lean / Code Receipt`:** [Ch02_FibersAndU1.lean](lean4/AlephCore/7.0.GenesisGroundAndFibers.lean) — `exchange_delta_cost_3_2` (`[propext]`) computes the cost and resulting instance list. Python checks `valid_response` for that list of edits in [test_chunk1_rungs01.py](code/tests/test_chunk1_rungs01.py).
 - **`Obstructed Inference / Countermodel`:** Conflating the asymmetric `(2, 1)` one-pair minimum (`mu2_unary_unique_R2L`) with symmetric endpoint exchange `(3, 2)` fails because they solve different tasks under different instance requirements. No Lean minimality theorem for the `(3, 2)` task is asserted here.
 - **`Provenance & Boundary Link`:** Reconstructs Grok Pass `grok_passes_0-4_results.md` §2 Pass 3 row `Endpoint exchange (3,2)`.
 
@@ -2652,7 +2652,7 @@ Chapter 2 formalizes when an answer descends through a report (`FactorsOnImage`)
 
 - **`Claim ID` & `Status`:** `GCA-C2-06` — `DERIVED_CONSTRUCTIVE`.
 - **`Holds On (Terms)`:** `ContactHistory` records `covered`, `bypassLoaded`, `bypassReported`, `namedPeer`, `currentSample`, `releasedByChoice`, and `selectedPresent`. `Answered` requires coverage, reporting any loaded bypass, and all four occasion-specific fields. Who supplies routing and peer identity externally stays `OPEN`.
-- **`Lean / Code Receipt`:** [Ch02_FibersAndU1.lean](lean4/One/7.0.GenesisGroundAndFibers.lean) — `liveWired_answered`, `warrants_answered_iff`, `list_warrants_answered_iff_dec`, `defeat_tapped_motor`, `defeat_public_cue`, `defeat_earlier_replay`, `defeat_disjoint_pair`, `orbit_coverage_does_not_entail_answered` (all `[]`, zero `propext`); Python single-bit sensitivity test `test_bypass_contact_defeats_and_single_bit_sensitivity` in [test_chunk1_rungs01.py](code/tests/test_chunk1_rungs01.py).
+- **`Lean / Code Receipt`:** [Ch02_FibersAndU1.lean](lean4/AlephCore/7.0.GenesisGroundAndFibers.lean) — `liveWired_answered`, `warrants_answered_iff`, `list_warrants_answered_iff_dec`, `defeat_tapped_motor`, `defeat_public_cue`, `defeat_earlier_replay`, `defeat_disjoint_pair`, `orbit_coverage_does_not_entail_answered` (all `[]`, zero `propext`); Python single-bit sensitivity test `test_bypass_contact_defeats_and_single_bit_sensitivity` in [test_chunk1_rungs01.py](code/tests/test_chunk1_rungs01.py).
 - **`Obstructed Inference / Countermodel`:** Every single defeat mode (`tapped`, `cueStroke`, `replay`, `disjoint`) retains `covered = true` while failing `Answered` (`orbit_coverage_does_not_entail_answered`). Orbit coverage alone does not license occasion-bound `Answered`.
 - **`Provenance & Boundary Link`:** Reconstructs `experiments/0_u0_u1_genesis_results/reading_path/02_whose_answer_reached_me.md` (`BypassContact` / `003` Pass 3 row `Reciprocal credit`).
 
@@ -2660,13 +2660,13 @@ Chapter 2 formalizes when an answer descends through a report (`FactorsOnImage`)
 
 #### Chapter 3 — `S(n)` Witness Tower, `MSS-N` Grammar & Conditional Capacity
 
-Chapter 3 enforces a three-way boundary between Sense (a) wire section–retraction maps, Sense (b) symmetric actions and alphabet-size separation, and `S(n)` witness-tower glyph accounting, pins mandatory `Table B` refutations (`TFQ-0520`, `MSS-2 ≠ S(2)`, inert `snImport`), and formalizes `LawfulLift`, external `Resolves`, three-way `EvolutionStep`, constructive `fin_pigeonhole`, conditional capacity `HasCapacity`, and exponential `pow2` backlog growth — together with explicit boundary witnesses showing that `glyphCount` is currently declared accounting and `WitnessTower` does not yet force progress. All `51` public theorems compile in [lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean](lean4/One/7.1.GenesisCapacityAndHorizon.lean) (`0 sorry`, `0 Classical.choice`, `0` custom `axiom` declarations), paired with Python finite controls in [code/controls/chunk2_sn_endogenous_controls.py](code/chunk2_sn_endogenous_controls.py).
+Chapter 3 enforces a three-way boundary between Sense (a) wire section–retraction maps, Sense (b) symmetric actions and alphabet-size separation, and `S(n)` witness-tower glyph accounting, pins mandatory `Table B` refutations (`TFQ-0520`, `MSS-2 ≠ S(2)`, inert `snImport`), and formalizes `LawfulLift`, external `Resolves`, three-way `EvolutionStep`, constructive `fin_pigeonhole`, conditional capacity `HasCapacity`, and exponential `pow2` backlog growth — together with explicit boundary witnesses showing that `glyphCount` is currently declared accounting and `WitnessTower` does not yet force progress. All `51` public theorems compile in [lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean](lean4/AlephCore/7.1.GenesisCapacityAndHorizon.lean) (`0 sorry`, `0 Classical.choice`, `0` custom `axiom` declarations), paired with Python finite controls in [code/controls/chunk2_sn_endogenous_controls.py](code/chunk2_sn_endogenous_controls.py).
 
 ##### 3.1 Sense (a) Section–Retraction, Demand Accounting & Pre-Repair Defects (`GCA-C3-01`)
 
 - **`Claim ID` & `Status`:** `GCA-C3-01` — `DERIVED_CONSTRUCTIVE`.
 - **`Holds On (Terms)`:** Parties supply subset lists `W, D, B : List Nat` with `Nodup` invariants for `demand_accounting`, section–retraction maps `u, r` preserving the old image `r (u a) = Sum.inl a`, and explicit pre-repair `SnPresentation` vs. tagged repair maps.
-- **`Lean / Code Receipt`:** [Ch03_SnMssnCapacity.lean](lean4/One/7.1.GenesisCapacityAndHorizon.lean) — `removeAll_nil` (`[]`), `removeAll_cons` (`[]`), `nodup_subset_length` (`[propext]`), `removeAll_nodup` (`[propext]`), `removeAll_length` (`[propext]`), `demand_accounting` (`[propext, Quot.sound]`), `supplied_tag_separates` (`[]`), `old_image_injective` (`[]`), `off_image_not_implied` (`[propext, Quot.sound]`), `observation_not_implied` (`[propext]`), `repair_not_implied` (`[]`), `refusal_token_round_trip_changes_input` (`[propext]`), `refusal_token_not_recovered` (`[propext]`), `carrier_card_table_disagrees_with_higher` (`[]`), `answer_transport_free_bits` (`[propext]`); Python check `test_sense_three_way_separation_and_table_b_refutations` in [test_chunk2_sn_endogenous.py](code/tests/test_chunk2_sn_endogenous.py).
+- **`Lean / Code Receipt`:** [Ch03_SnMssnCapacity.lean](lean4/AlephCore/7.1.GenesisCapacityAndHorizon.lean) — `removeAll_nil` (`[]`), `removeAll_cons` (`[]`), `nodup_subset_length` (`[propext]`), `removeAll_nodup` (`[propext]`), `removeAll_length` (`[propext]`), `demand_accounting` (`[propext, Quot.sound]`), `supplied_tag_separates` (`[]`), `old_image_injective` (`[]`), `off_image_not_implied` (`[propext, Quot.sound]`), `observation_not_implied` (`[propext]`), `repair_not_implied` (`[]`), `refusal_token_round_trip_changes_input` (`[propext]`), `refusal_token_not_recovered` (`[propext]`), `carrier_card_table_disagrees_with_higher` (`[]`), `answer_transport_free_bits` (`[propext]`); Python check `test_sense_three_way_separation_and_table_b_refutations` in [test_chunk2_sn_endogenous.py](code/tests/test_chunk2_sn_endogenous.py).
 - **`Obstructed Inference / Countermodel`:** Inverting `u` on its old image leaves off-image elements, new-stage observations, and obstructions unconstrained (`off_image_not_implied`, `observation_not_implied`, `repair_not_implied`); `unconstrainedSectionLift` drops `.nonDescent` to `.ground` (`refusal_token_not_recovered`); `UnrepairedCarrier.higher 0 0` inhabits stage `0` against `carrierCard 0 = 0`; and extending from `|A| = 1` to `|B| = 3` over `Bool` leaves `|Q|^{|B|-|A|} = 4` free extensions (`answer_transport_free_bits`).
 - **`Provenance & Boundary Link`:** Reconstructs `E-06`, `WDP-P001-005..010`, `014`, `019` (`SnCarrierDischarge.lean`), and `002_sn_mssn/lean4/Paper001.lean`.
 
@@ -2674,7 +2674,7 @@ Chapter 3 enforces a three-way boundary between Sense (a) wire section–retract
 
 - **`Claim ID` & `Status`:** `GCA-C3-02` — `DERIVED_CONSTRUCTIVE` (replaces historical `Classical.choice` in `unequal_finite_alphabets_not_iso`).
 - **`Holds On (Terms)`:** Finite alphabets `Fin n`, word monoid isomorphisms `MonoidIso`, and `Indecomposable` singletons `[a]`.
-- **`Lean / Code Receipt`:** [Ch03_SnMssnCapacity.lean](lean4/One/7.1.GenesisCapacityAndHorizon.lean) — `indecomposable_singleton` (`[propext, Quot.sound]`), `not_indecomposable_long` (`[propext]`), `indecomposable_iff` (`[propext, Quot.sound]`), `iso_preserves_indecomp` (`[]`), `iso_letters` (`[propext, Quot.sound]`), `fin_pigeonhole` (`[propext, Quot.sound]`), `unequal_fin_monoids_not_iso` (`[propext, Quot.sound]`), `swapFin2_involutive` (`[propext, Quot.sound]`), `fin26_not_inj_into_fin2` (`[propext, Quot.sound]`).
+- **`Lean / Code Receipt`:** [Ch03_SnMssnCapacity.lean](lean4/AlephCore/7.1.GenesisCapacityAndHorizon.lean) — `indecomposable_singleton` (`[propext, Quot.sound]`), `not_indecomposable_long` (`[propext]`), `indecomposable_iff` (`[propext, Quot.sound]`), `iso_preserves_indecomp` (`[]`), `iso_letters` (`[propext, Quot.sound]`), `fin_pigeonhole` (`[propext, Quot.sound]`), `unequal_fin_monoids_not_iso` (`[propext, Quot.sound]`), `swapFin2_involutive` (`[propext, Quot.sound]`), `fin26_not_inj_into_fin2` (`[propext, Quot.sound]`).
 - **`Obstructed Inference / Countermodel`:** No `MonoidIso` exists between `Fin (n + 1)` and `Fin n`, established here constructively via `fin_pigeonhole` and `headFinLetter` with zero `Classical.choice` (`Table D` remediation); discrete `Fin 2` vs. `Fin 26` admits no injective map (`fin26_not_inj_into_fin2`), distinct from the `C_2` involutive swap `swapFin2` on `Fin 2`.
 - **`Provenance & Boundary Link`:** Reconstructs `E-07`, `WDP-P001-012..013`, `Paper001.lean`, and Table D of docs/refuted_and_open_register.md (historical; not in current tree).
 
@@ -2682,7 +2682,7 @@ Chapter 3 enforces a three-way boundary between Sense (a) wire section–retract
 
 - **`Claim ID` & `Status`:** `GCA-C3-03` — `REFUTED` / `STRUCTURAL_OBSTRUCTION` (`S(2)->S(3)` glyph bridge and `004_genesis_ongoing` 15 partial seeds stay `OPEN`).
 - **`Holds On (Terms)`:** Stage table `carrierCard` `(0, 1, 2, 2, 4, 5, 6)`, formula `baseCard g = 1 + g + 3*g^2`, connected components `snPi0`, and `.openStatus` import boxes at licensed lift depth `0`.
-- **`Lean / Code Receipt`:** [Ch03_SnMssnCapacity.lean](lean4/One/7.1.GenesisCapacityAndHorizon.lean) — `postnikov_preserves_pi0_refutes_sn_tower` (`[]`), `table_ne_base_stage_zero` (`[propext, Quot.sound]`), `mss2_ne_s2_base` (`[propext, Quot.sound]`), `no_alphabet_matches_stages_one_two` (`[propext, Quot.sound]`), `sn_import_does_not_derive_apart` (`[]`); Python bounded sweep `test_sense_three_way_separation_and_table_b_refutations` (`0` matches for stage `0` and stage `2` across `g ∈ [0, 200)`).
+- **`Lean / Code Receipt`:** [Ch03_SnMssnCapacity.lean](lean4/AlephCore/7.1.GenesisCapacityAndHorizon.lean) — `postnikov_preserves_pi0_refutes_sn_tower` (`[]`), `table_ne_base_stage_zero` (`[propext, Quot.sound]`), `mss2_ne_s2_base` (`[propext, Quot.sound]`), `no_alphabet_matches_stages_one_two` (`[propext, Quot.sound]`), `sn_import_does_not_derive_apart` (`[]`); Python bounded sweep `test_sense_three_way_separation_and_table_b_refutations` (`0` matches for stage `0` and stage `2` across `g ∈ [0, 200)`).
 - **`Obstructed Inference / Countermodel`:** `snPi0 0 = 0 ≠ 1 = snPi0 1` refutes single-space Postnikov identification (`TFQ-0520`); `MSS-2 ≠ S(2)` and no alphabet size `g` matches stage `0` or stage `2` of `baseCard` (`table_ne_base_stage_zero`, `mss2_ne_s2_base`, `no_alphabet_matches_stages_one_two`); and an `.openStatus` import box holds on a 1-point model with empty apartness (`sn_import_does_not_derive_apart`).
 - **`Provenance & Boundary Link`:** Reconstructs `TFQ-0520`, `TFQ-0510`, `TFQ-0528`, `SnCarrierPfp.lean`, and `FINDINGS_AND_ROADMAP.md` (`004_genesis_ongoing` seeds `1–10`, `16`, `22–25` remain `OPEN`).
 
@@ -2690,7 +2690,7 @@ Chapter 3 enforces a three-way boundary between Sense (a) wire section–retract
 
 - **`Claim ID` & `Status`:** `GCA-C3-04` — `DERIVED_CONSTRUCTIVE` (with `glyphCount` spelling/reader and `WitnessTower`-to-`EvolutionStep` connection `OPEN`).
 - **`Holds On (Terms)`:** Supplied `Stage X` (`glyphCount : Nat`, arbitrary `Expr`, `rep : X → Expr`), `LawfulLift S S'` carrying `retract_iff`, `zeroCost_surj`, and `forget_rep`, external separation predicate `Resolves need S'`, and `WitnessTower X` carrying `stage` and `liftAt` only.
-- **`Lean / Code Receipt`:** [Ch03_SnMssnCapacity.lean](lean4/One/7.1.GenesisCapacityAndHorizon.lean) — `not_eliminable_of_obstruction`, `LawfulLift.sectionLaw`, `LawfulLift.embed_inj`, `LawfulLift.retract_off_image_none`, `LawfulLift.preservesPrior`, `no_zeroCost_lift_unit_to_bool`, `oracle_sum_cheat_blocked_by_zeroCost_surj`, `rule1_elimination_nonvacuous`, `repCompat_blocks_obstruction_resolution`, `resolves_blocks_constant_report_on_bool`, `zero_glyph_stage_resolves_bool_identity`, `blind_tower_never_resolves` (all `[]`).
+- **`Lean / Code Receipt`:** [Ch03_SnMssnCapacity.lean](lean4/AlephCore/7.1.GenesisCapacityAndHorizon.lean) — `not_eliminable_of_obstruction`, `LawfulLift.sectionLaw`, `LawfulLift.embed_inj`, `LawfulLift.retract_off_image_none`, `LawfulLift.preservesPrior`, `no_zeroCost_lift_unit_to_bool`, `oracle_sum_cheat_blocked_by_zeroCost_surj`, `rule1_elimination_nonvacuous`, `repCompat_blocks_obstruction_resolution`, `resolves_blocks_constant_report_on_bool`, `zero_glyph_stage_resolves_bool_identity`, `blind_tower_never_resolves` (all `[]`).
 - **`Obstructed Inference / Countermodel`:**
   1. `zeroCost_surj` blocks smuggled `Unit → Bool` or `E → E ⊕ (E × Y)` capacity at zero glyph cost while leaving unused-capacity elimination inhabited (`rule1_elimination_nonvacuous`); forcing `S'.rep x = l.embed (S.rep x)` blocks resolving existing obstructions (`repCompat_blocks_obstruction_resolution`).
   2. `glyphCount` is currently declared accounting with no spelling or reader relating it to `Expr`: `zeroGlyphStage` (`glyphCount := 0, Expr := Bool, rep := id`) resolves Boolean identity (`zero_glyph_stage_resolves_bool_identity`). Before claiming a genuine glyph minimum, `MSS-N` must specify what counts as a glyph, how expressions are formed and read, and which new information an admissible change can obtain (`OPEN`).
@@ -2704,7 +2704,7 @@ Chapter 3 enforces a three-way boundary between Sense (a) wire section–retract
   - **Task:** Resolve demand `need : X -> Y` from base stage `S`.
   - **Comparison Class:** All lifts `l : LawfulLift S S'` satisfying `C.Admissible S' l` and `Resolves need S'`.
   - **Cost Measure:** Declared `l.addedGlyphs : Nat` (additive count law `g' = g + addedGlyphs`).
-- **`Lean / Code Receipt`:** [Ch03_SnMssnCapacity.lean](lean4/One/7.1.GenesisCapacityAndHorizon.lean) — `eliminate_not_minimalLift` (`[propext, Quot.sound]`), `stuck_not_resolvable` (`[]`), `minimalLift_rules_out_zero_cost` (`[propext, Quot.sound]`), `minimalLift_cost_unique` (`[propext, Quot.sound]`).
+- **`Lean / Code Receipt`:** [Ch03_SnMssnCapacity.lean](lean4/AlephCore/7.1.GenesisCapacityAndHorizon.lean) — `eliminate_not_minimalLift` (`[propext, Quot.sound]`), `stuck_not_resolvable` (`[]`), `minimalLift_rules_out_zero_cost` (`[propext, Quot.sound]`), `minimalLift_cost_unique` (`[propext, Quot.sound]`).
 - **`Obstructed Inference / Countermodel`:** The three `EvolutionStep` branches (`eliminate`, `minimalLift`, `stuck`) are mutually incompatible for one `(S, need, C)`, and any two admissible resolving `minimalLift` witnesses under `C` agree on their minimal `addedGlyphs` (`minimalLift_cost_unique`). **Erasure/folding fence:** `eliminate` means zero added glyphs (`addedGlyphs = 0` under `g' = g + addedGlyphs`) and `LawfulLift.preservesPrior` preserves prior report separations; it cannot reduce the glyph inventory or merge previously distinct reports. Folding, cancellation, or collapse needs its own explicit contract (`OPEN`).
 - **`Provenance & Boundary Link`:** Reconstructs `gemini/jeremys_insanity.lean` §3 (`Jeremy's Two Laws` + explicit `stuck` boundary) and Table E of docs/refuted_and_open_register.md (historical; not in current tree).
 
@@ -2715,7 +2715,7 @@ Chapter 3 enforces a three-way boundary between Sense (a) wire section–retract
   - **Task:** Injectively distinguish `m` elements of `Fin m` (`∀ x y, S'.rep x = S'.rep y → x = y`).
   - **Comparison Class:** Stages `S'` satisfying `HasCapacity cap S'` (injective code into `Fin (cap S'.glyphCount)`).
   - **Cost Measure:** Declared expressive capacity `cap S'.glyphCount`.
-- **`Lean / Code Receipt`:** [Ch03_SnMssnCapacity.lean](lean4/One/7.1.GenesisCapacityAndHorizon.lean) — `bounded_capacity_forces_obstruction`, `capacity_lower_bound_of_resolves`, `pow2_ge_succ`, `backlog_never_zero`, `frugal_delta` (all `[propext, Quot.sound]`), `cantor_no_surjection` (`[propext]`); Python check `test_capacity_pigeonhole_and_frugal_backlog` in [test_chunk2_sn_endogenous.py](code/tests/test_chunk2_sn_endogenous.py).
+- **`Lean / Code Receipt`:** [Ch03_SnMssnCapacity.lean](lean4/AlephCore/7.1.GenesisCapacityAndHorizon.lean) — `bounded_capacity_forces_obstruction`, `capacity_lower_bound_of_resolves`, `pow2_ge_succ`, `backlog_never_zero`, `frugal_delta` (all `[propext, Quot.sound]`), `cantor_no_surjection` (`[propext]`); Python check `test_capacity_pigeonhole_and_frugal_backlog` in [test_chunk2_sn_endogenous.py](code/tests/test_chunk2_sn_endogenous.py).
 - **`Obstructed Inference / Countermodel`:** Any report map `Fin (n + 1) -> Fin n` forces a static obstruction (`bounded_capacity_forces_obstruction`); no stage of capacity `< m` separates `Fin m` (`capacity_lower_bound_of_resolves`); no `P` parameterizes all predicates `P -> Bool` (`cantor_no_surjection`); and `pow2 s - s ≥ 1` grows by `pow2 n - 1` per frugal stage step (`backlog_never_zero`, `frugal_delta`).
 - **`Provenance & Boundary Link`:** Reconstructs `gemini/jeremys_insanity.lean` §3b (`Prompts 4 & 7`) and `glm/jeremys_insanity.lean` §§0–3.
 
@@ -2723,13 +2723,13 @@ Chapter 3 enforces a three-way boundary between Sense (a) wire section–retract
 
 #### Chapter 4 — Dynamic Horizon, One-Copy Complementarity & Endogenous Self-Improvement
 
-Chapter 4 separates one-step lookahead failure from open-loop and adaptive finite-horizon equivalence (`SameReportTree ↔ obsTrajectory`), establishes one-copy complementary bit-erasing and policy-dependent XOR no-go bounds (`compSys`, `disturbSys`), and contrasts internal instrument calibration (`endogenous_self_improvement_unlocks_A`) against structural blind spots and parity-pooled mirror symmetries (`structural_limit_B_survives_all_self_improvement`, `mirror_pooling_cannot_recover_handedness`). All `17` public theorems compile in [lean4/GenesisAtlas/Ch04_HorizonAndEndogenous.lean](lean4/One/7.1.GenesisCapacityAndHorizon.lean) (`0 sorry`, `0 Classical.choice`, `0` custom `axiom` declarations), paired with exhaustive depth checks in [code/controls/chunk2_sn_endogenous_controls.py](code/chunk2_sn_endogenous_controls.py).
+Chapter 4 separates one-step lookahead failure from open-loop and adaptive finite-horizon equivalence (`SameReportTree ↔ obsTrajectory`), establishes one-copy complementary bit-erasing and policy-dependent XOR no-go bounds (`compSys`, `disturbSys`), and contrasts internal instrument calibration (`endogenous_self_improvement_unlocks_A`) against structural blind spots and parity-pooled mirror symmetries (`structural_limit_B_survives_all_self_improvement`, `mirror_pooling_cannot_recover_handedness`). All `17` public theorems compile in [lean4/GenesisAtlas/Ch04_HorizonAndEndogenous.lean](lean4/AlephCore/7.1.GenesisCapacityAndHorizon.lean) (`0 sorry`, `0 Classical.choice`, `0` custom `axiom` declarations), paired with exhaustive depth checks in [code/controls/chunk2_sn_endogenous_controls.py](code/chunk2_sn_endogenous_controls.py).
 
 ##### 4.1 Dynamic Static-Predictor Refusal & Trajectory Equivalence (`GCA-C4-01`)
 
 - **`Claim ID` & `Status`:** `GCA-C4-01` — `DERIVED_CONSTRUCTIVE`.
 - **`Holds On (Terms)`:** Deterministic transition system `DynamicSystem X A P` with step map `step : X -> A -> X` and report map `rep : X -> P`.
-- **`Lean / Code Receipt`:** [Ch04_HorizonAndEndogenous.lean](lean4/One/7.1.GenesisCapacityAndHorizon.lean) — `no_static_next_predictor` (`[]`), `no_static_next_need_decoder` (`[Quot.sound]`), `sameReportTree_blinds_strategy` (`[propext]`), `sameReportTree_iff_obsTrajectory` (`[propext]`).
+- **`Lean / Code Receipt`:** [Ch04_HorizonAndEndogenous.lean](lean4/AlephCore/7.1.GenesisCapacityAndHorizon.lean) — `no_static_next_predictor` (`[]`), `no_static_next_need_decoder` (`[Quot.sound]`), `sameReportTree_blinds_strategy` (`[propext]`), `sameReportTree_iff_obsTrajectory` (`[propext]`).
 - **`Obstructed Inference / Countermodel`:** Matching depth-`(t + 1)` report trees force identical outputs across every depth-`t` adaptive strategy (`sameReportTree_blinds_strategy`) and coincide iff open-loop observation trajectories agree on all action words of length `≤ t` (`sameReportTree_iff_obsTrajectory`).
 - **`Provenance & Boundary Link`:** Reconstructs `gemini/jeremys_insanity.lean` §2 & §7 (`Self-Prompt 2`).
 
@@ -2740,7 +2740,7 @@ Chapter 4 separates one-step lookahead failure from open-loop and adaptive finit
   - **Task:** Distinguish hidden Boolean coordinate `(false, 0)` from `(true, 0)` on `horizonSys T` (which reveals `s.1` only at `T + 1 ≤ s.2`).
   - **Comparison Class:** All adaptive strategies `AdaptiveStrategy Unit Bool Bool d`.
   - **Cost Measure:** Adaptive query depth `d`.
-- **`Lean / Code Receipt`:** [Ch04_HorizonAndEndogenous.lean](lean4/One/7.1.GenesisCapacityAndHorizon.lean) — `strict_horizon_separation` (`[propext, Quot.sound]`); Python sweep `test_horizon_separation_and_one_copy_disturbance_sensitivity` across `T = 0..4`.
+- **`Lean / Code Receipt`:** [Ch04_HorizonAndEndogenous.lean](lean4/AlephCore/7.1.GenesisCapacityAndHorizon.lean) — `strict_horizon_separation` (`[propext, Quot.sound]`); Python sweep `test_horizon_separation_and_one_copy_disturbance_sensitivity` across `T = 0..4`.
 - **`Obstructed Inference / Countermodel`:** Every strategy of depth `≤ T` fails via `SameReportTree (horizonSys T) (T + 1) (false, 0) (true, 0)`, whereas `runUnitsAndRead (T + 1)` resolves the pair at depth `T + 1`.
 - **`Provenance & Boundary Link`:** Reconstructs `gemini/jeremys_insanity.lean` §7 (`strict_horizon_separation`).
 
@@ -2748,7 +2748,7 @@ Chapter 4 separates one-step lookahead failure from open-loop and adaptive finit
 
 - **`Claim ID` & `Status`:** `GCA-C4-03` — `DERIVED_CONSTRUCTIVE`.
 - **`Holds On (Terms)`:** Single prepared copy `(z, x, none)` under `compSys`, where `.mZ` reveals `z` and resets `x := false`, while `.mX` reveals `x` and resets `z := false`.
-- **`Lean / Code Receipt`:** [Ch04_HorizonAndEndogenous.lean](lean4/One/7.1.GenesisCapacityAndHorizon.lean) — `no_adaptive_strategy_recovers_both_complementary_bits` (`[propext]`), `compSys_resolves_single_bit_at_horizon_one` (`[propext]`).
+- **`Lean / Code Receipt`:** [Ch04_HorizonAndEndogenous.lean](lean4/AlephCore/7.1.GenesisCapacityAndHorizon.lean) — `no_adaptive_strategy_recovers_both_complementary_bits` (`[propext]`), `compSys_resolves_single_bit_at_horizon_one` (`[propext]`).
 - **`Obstructed Inference / Countermodel`:** No finite adaptive strategy of any depth `t` recovers `(z, x)` jointly from one copy, even though depth `1` resolves either single bit (`compSys_resolves_single_bit_at_horizon_one`).
 - **`Provenance & Boundary Link`:** Reconstructs `gemini/jeremys_insanity.lean` §7 (`compSys`).
 
@@ -2756,7 +2756,7 @@ Chapter 4 separates one-step lookahead failure from open-loop and adaptive finit
 
 - **`Claim ID` & `Status`:** `GCA-C4-04` — `DERIVED_CONSTRUCTIVE`.
 - **`Holds On (Terms)`:** One-copy `ReplySystem` `disturbSys` on `BitPair = Bool × Bool` reading `bitAt x a` while erasing the complementary bit `!a`.
-- **`Lean / Code Receipt`:** [Ch04_HorizonAndEndogenous.lean](lean4/One/7.1.GenesisCapacityAndHorizon.lean) — `disturb_erases` (`[]`), `disturb_pairwise_detectable` (`[]`), `disturb_strategy_collision` (`[propext]`), `disturb_no_xor_recovery` (`[propext]`); Python check `test_horizon_separation_and_one_copy_disturbance_sensitivity` (`0/128` depth-2 solvers under erasure vs. `>0` when erasure is disabled).
+- **`Lean / Code Receipt`:** [Ch04_HorizonAndEndogenous.lean](lean4/AlephCore/7.1.GenesisCapacityAndHorizon.lean) — `disturb_erases` (`[]`), `disturb_pairwise_detectable` (`[]`), `disturb_strategy_collision` (`[propext]`), `disturb_no_xor_recovery` (`[propext]`); Python check `test_horizon_separation_and_one_copy_disturbance_sensitivity` (`0/128` depth-2 solvers under erasure vs. `>0` when erasure is disabled).
 - **`Obstructed Inference / Countermodel`:** Every distinct pair of `BitPair` states is separated by some 1-action experiment (`disturb_pairwise_detectable`), yet every fixed `ReplyTree Bool Bool Bool d` meets a policy-dependent colliding pair (`zeroPair`, `lostInput s`) with opposite XOR (`disturb_strategy_collision`, `disturb_no_xor_recovery`).
 - **`Provenance & Boundary Link`:** Reconstructs `gemini/jeremys_insanity.lean` §11 (`Codex Round 2`).
 
@@ -2764,7 +2764,7 @@ Chapter 4 separates one-step lookahead failure from open-loop and adaptive finit
 
 - **`Claim ID` & `Status`:** `GCA-C4-05` — `DERIVED_CONSTRUCTIVE`.
 - **`Holds On (Terms)`:** Ambient `ReplySystem` `ambientSys` with legal actions `probe`, `buildInstrument`, `inspectA` over `AmbientState = Bool × Bool × Bool`.
-- **`Lean / Code Receipt`:** [Ch04_HorizonAndEndogenous.lean](lean4/One/7.1.GenesisCapacityAndHorizon.lean) — `present_arrangement_blind_to_A` (`[propext]`), `endogenous_self_improvement_unlocks_A` (`[]`), `structural_limit_B_survives_all_self_improvement` (`[propext]`); Python check `test_endogenous_self_improvement_and_mirror_transversality`.
+- **`Lean / Code Receipt`:** [Ch04_HorizonAndEndogenous.lean](lean4/AlephCore/7.1.GenesisCapacityAndHorizon.lean) — `present_arrangement_blind_to_A` (`[propext]`), `endogenous_self_improvement_unlocks_A` (`[]`), `structural_limit_B_survives_all_self_improvement` (`[propext]`); Python check `test_endogenous_self_improvement_and_mirror_transversality`.
 - **`Obstructed Inference / Countermodel`:** Policies satisfying `NoBuildAction` cannot distinguish `targetA` from uncalibrated state `false` (`present_arrangement_blind_to_A`), whereas legal execution `calibrateAndInspectA` unlocks `s.1` (`endogenous_self_improvement_unlocks_A`); by contrast, `targetB` (`s.2.1`) remains collapsed under every finite `ReplyTree` over `ambientSys` actions until an external `inspectB` channel is supplied.
 - **`Provenance & Boundary Link`:** Reconstructs `gemini/jeremys_insanity.lean` §14 (`ASI Synthesis`).
 
@@ -2772,7 +2772,7 @@ Chapter 4 separates one-step lookahead failure from open-loop and adaptive finit
 
 - **`Claim ID` & `Status`:** `GCA-C4-06` — `DERIVED_CONSTRUCTIVE`.
 - **`Holds On (Terms)`:** `MirrorState = Bool × Bool` with handedness involution `mirrorInv s = (s.1, !s.2)`, invariant channel `echoRep`, and transverse channel `asymRep`.
-- **`Lean / Code Receipt`:** [Ch04_HorizonAndEndogenous.lean](lean4/One/7.1.GenesisCapacityAndHorizon.lean) — `echoRep_inv` (`[]`), `mirror_pooling_cannot_recover_handedness` (`[]`), `mirror_transverse_channel_resolves` (`[]`); Python check `test_endogenous_self_improvement_and_mirror_transversality`.
+- **`Lean / Code Receipt`:** [Ch04_HorizonAndEndogenous.lean](lean4/AlephCore/7.1.GenesisCapacityAndHorizon.lean) — `echoRep_inv` (`[]`), `mirror_pooling_cannot_recover_handedness` (`[]`), `mirror_transverse_channel_resolves` (`[]`); Python check `test_endogenous_self_improvement_and_mirror_transversality`.
 - **`Obstructed Inference / Countermodel`:** Pooling `k` copies of any `mirrorInv`-invariant `echoRep` collapses handedness `s.2` for every decoder (`mirror_pooling_cannot_recover_handedness`), whereas pairing `(echoRep s, asymRep s)` resolves `s` cleanly.
 - **`Provenance & Boundary Link`:** Reconstructs `gemini/jeremys_insanity.lean` §14 (`FUGU Mirror witness`).
 
@@ -2780,13 +2780,13 @@ Chapter 4 separates one-step lookahead failure from open-loop and adaptive finit
 
 #### Chapter 5 — Finite Obstruction Calculus, Multi-Observer Gluing & Cyclic Monodromy
 
-Chapter 5 formalizes the gap between local consistency and global section gluing: local edge validity vs. global triangle coloring failure, mutual coherence of partial translations, linear-code parity shrinkage vs. sender-view conflict chromaticity (`K = 2` needing `3` tags), multi-observer family adequacy vs. cyclic `+1 mod 3` monodromy, constructive quotient `faithful_iff_noDrift` with cover-refinement invariance (`cover_refinement_preserves_drift`), and discrete `ℤ/2` / `ℤ` cycle cochain obstructions (`(2, 2, 2)`). All `36` public theorems compile in [lean4/GenesisAtlas/Ch05_ObstructionAndGluing.lean](lean4/One/7.2.GenesisGluingAndBell.lean) (`0 sorry`, `0 Classical.choice`, `0` custom `axiom` declarations), paired with finite controls in [code/controls/chunk3_foc_bell_controls.py](code/chunk3_foc_bell_controls.py).
+Chapter 5 formalizes the gap between local consistency and global section gluing: local edge validity vs. global triangle coloring failure, mutual coherence of partial translations, linear-code parity shrinkage vs. sender-view conflict chromaticity (`K = 2` needing `3` tags), multi-observer family adequacy vs. cyclic `+1 mod 3` monodromy, constructive quotient `faithful_iff_noDrift` with cover-refinement invariance (`cover_refinement_preserves_drift`), and discrete `ℤ/2` / `ℤ` cycle cochain obstructions (`(2, 2, 2)`). All `36` public theorems compile in [lean4/GenesisAtlas/Ch05_ObstructionAndGluing.lean](lean4/AlephCore/7.2.GenesisGluingAndBell.lean) (`0 sorry`, `0 Classical.choice`, `0` custom `axiom` declarations), paired with finite controls in [code/controls/chunk3_foc_bell_controls.py](code/chunk3_foc_bell_controls.py).
 
 ##### 5.1 Local Edge Validity, Partial Translations & Mutual Coherence (`GCA-C5-01`)
 
 - **`Claim ID` & `Status`:** `GCA-C5-01` — `DERIVED_CONSTRUCTIVE`.
 - **`Holds On (Terms)`:** Local 2-coloring predicate `localEdgeValid` on `Fin 3`, and partial maps `PartialTranslation P₁ P₂` with mutual inverse coherence `Coherent t` and symmetric identification `TransIdent t`.
-- **`Lean / Code Receipt`:** [Ch05_ObstructionAndGluing.lean](lean4/One/7.2.GenesisGluingAndBell.lean) — `triangle_local_edges_valid_but_no_global_2coloring` (`[propext]`), `coherent_r12_inj`, `coherent_r21_inj`, `one_way_round_trip_not_coherent`, `sharedCore_fst_inj`, `sharedCore_snd_inj`, `r12_inj_with_r21_collapse_not_coherent`, `common_carrier_requires_partial_matching`, `coherent_implies_partial_matching`, `asymmetric_collapse_fails_partial_matching` (`[]`), `partial_coherent_non_total_example` (`[propext]`).
+- **`Lean / Code Receipt`:** [Ch05_ObstructionAndGluing.lean](lean4/AlephCore/7.2.GenesisGluingAndBell.lean) — `triangle_local_edges_valid_but_no_global_2coloring` (`[propext]`), `coherent_r12_inj`, `coherent_r21_inj`, `one_way_round_trip_not_coherent`, `sharedCore_fst_inj`, `sharedCore_snd_inj`, `r12_inj_with_r21_collapse_not_coherent`, `common_carrier_requires_partial_matching`, `coherent_implies_partial_matching`, `asymmetric_collapse_fails_partial_matching` (`[]`), `partial_coherent_non_total_example` (`[propext]`).
 - **`Obstructed Inference / Countermodel`:** Local edge validity does not extend to a global 2-coloring on `C₃`; one-sided round trips break injectivity of `SharedCore` and `PartialMatching` (`one_way_round_trip_not_coherent`, `asymmetric_collapse_fails_partial_matching`), whereas mutual `Coherent` forces `PartialMatching (TransIdent t)`.
 - **`Provenance & Boundary Link`:** Reconstructs `gemini/jeremys_insanity.lean` §4 (`Prompt 8`).
 
@@ -2794,7 +2794,7 @@ Chapter 5 formalizes the gap between local consistency and global section gluing
 
 - **`Claim ID` & `Status`:** `GCA-C5-02` — `DERIVED_CONSTRUCTIVE`.
 - **`Holds On (Terms)`:** Even-parity subspace of `Bool³`, 3-vertex path differences `pathDiff`, and finite maps `(q : X → P, h : X → H, f : X → Y)` with conflict graph `ViewConflict q h f`.
-- **`Lean / Code Receipt`:** [Ch05_ObstructionAndGluing.lean](lean4/One/7.2.GenesisGluingAndBell.lean) — `even_parity_code_injective_on_first_two` (`[propext]`), `path_cochain_determined_by_diff_and_offset` (`[propext, Quot.sound]`), `validViewTag_iff_proper_coloring` (`[]`), `view_conflict_self_loop_blocks_all_tags` (`[]`), `sender_view_k2_needs_three_tags` (`[propext]`); Python check `test_monodromy_chromaticity_and_cochain_exactness` in [test_chunk3_foc_bell.py](code/tests/test_chunk3_foc_bell.py) (`0/8` 2-tag maps pass).
+- **`Lean / Code Receipt`:** [Ch05_ObstructionAndGluing.lean](lean4/AlephCore/7.2.GenesisGluingAndBell.lean) — `even_parity_code_injective_on_first_two` (`[propext]`), `path_cochain_determined_by_diff_and_offset` (`[propext, Quot.sound]`), `validViewTag_iff_proper_coloring` (`[]`), `view_conflict_self_loop_blocks_all_tags` (`[]`), `sender_view_k2_needs_three_tags` (`[propext]`); Python check `test_monodromy_chromaticity_and_cochain_exactness` in [test_chunk3_foc_bell.py](code/tests/test_chunk3_foc_bell.py) (`0/8` 2-tag maps pass).
 - **`Obstructed Inference / Countermodel`:** Even though every `senderQ`-fiber has size bound `K ≤ 2`, the induced `ViewConflict` triangle `{u, v, w}` blocks every 2-tag view encoder while `3` tags resolve `senderF` (`sender_view_k2_needs_three_tags`); a self-loop in `ViewConflict` blocks all finite tag budgets (`view_conflict_self_loop_blocks_all_tags`).
 - **`Provenance & Boundary Link`:** Reconstructs `gemini/jeremys_insanity.lean` §§5–5b (`Prompt 10`).
 
@@ -2802,7 +2802,7 @@ Chapter 5 formalizes the gap between local consistency and global section gluing
 
 - **`Claim ID` & `Status`:** `GCA-C5-03` — `DERIVED_CONSTRUCTIVE`.
 - **`Holds On (Terms)`:** Indexed `ObserverFamily X n P` (`JointRep`, `JointAdequate`) vs. three pairwise `Coherent` partial translations `(t12, t23, t31)` on `Fin 3` with `+1 mod 3` twist on `t31` and inhabited witness `c : C` where stated.
-- **`Lean / Code Receipt`:** [Ch05_ObstructionAndGluing.lean](lean4/One/7.2.GenesisGluingAndBell.lean) — `joint_adequate_while_each_observer_obstructed`, `pairwise_coherent_triple_monodromy_fails`, `triple_monodromy_no_inhabited_carrier` (`[propext, Quot.sound]`), `triple_monodromy_forces_collapse` (`[propext]`), `empty_carrier_vacuously_commutes` (`[]`).
+- **`Lean / Code Receipt`:** [Ch05_ObstructionAndGluing.lean](lean4/AlephCore/7.2.GenesisGluingAndBell.lean) — `joint_adequate_while_each_observer_obstructed`, `pairwise_coherent_triple_monodromy_fails`, `triple_monodromy_no_inhabited_carrier` (`[propext, Quot.sound]`), `triple_monodromy_forces_collapse` (`[propext]`), `empty_carrier_vacuously_commutes` (`[]`).
 - **`Obstructed Inference / Countermodel`:** Each single observer can fail (`StaticObs`) while `JointRep` succeeds; conversely, pairwise coherent translations can fail `TripleCoherent` and force any inhabited carrier `C` to collapse (`triple_monodromy_no_inhabited_carrier`), whereas `Empty` vacuously satisfies the equations (`empty_carrier_vacuously_commutes`).
 - **`Provenance & Boundary Link`:** Reconstructs `gemini/jeremys_insanity.lean` §6 (`Self-Prompt 1`).
 
@@ -2810,7 +2810,7 @@ Chapter 5 formalizes the gap between local consistency and global section gluing
 
 - **`Claim ID` & `Status`:** `GCA-C5-04` — `DERIVED_CONSTRUCTIVE`.
 - **`Holds On (Terms)`:** Observer bundle `BundleTerms X n`, equivalence closure `TokenPath`, `NoDrift T`, structure-preserving embeddings `SubBundle T T'`, `twistedBundle`, and `flatBundle`.
-- **`Lean / Code Receipt`:** [Ch05_ObstructionAndGluing.lean](lean4/One/7.2.GenesisGluingAndBell.lean) — `tokenPath_names`, `subBundle_lifts_path`, `flatBundle_has_faithful_carrier` (`[]`), `tracking_closes` (`[propext]`), `faithful_iff_noDrift`, `cover_refinement_preserves_drift`, `twisted_no_faithful_carrier`, `twisted_refinement_no_faithful_carrier` (`[propext, Quot.sound]`); Python check `test_monodromy_chromaticity_and_cochain_exactness` (`0` twisted global sections vs. `2` flat).
+- **`Lean / Code Receipt`:** [Ch05_ObstructionAndGluing.lean](lean4/AlephCore/7.2.GenesisGluingAndBell.lean) — `tokenPath_names`, `subBundle_lifts_path`, `flatBundle_has_faithful_carrier` (`[]`), `tracking_closes` (`[propext]`), `faithful_iff_noDrift`, `cover_refinement_preserves_drift`, `twisted_no_faithful_carrier`, `twisted_refinement_no_faithful_carrier` (`[propext, Quot.sound]`); Python check `test_monodromy_chromaticity_and_cochain_exactness` (`0` twisted global sections vs. `2` flat).
 - **`Obstructed Inference / Countermodel`:** A faithful common carrier exists iff all closed token paths satisfy `NoDrift` (`faithful_iff_noDrift`); refining a drifted bundle (`twistedBundle`) with additional observers respecting `SubBundle` cannot restore a faithful carrier (`twisted_refinement_no_faithful_carrier`).
 - **`Provenance & Boundary Link`:** Reconstructs `gemini/jeremys_insanity.lean` §10 (`Codex Round 2`).
 
@@ -2818,7 +2818,7 @@ Chapter 5 formalizes the gap between local consistency and global section gluing
 
 - **`Claim ID` & `Status`:** `GCA-C5-05` — `DERIVED_CONSTRUCTIVE`.
 - **`Holds On (Terms)`:** `Bool`-valued (`ℤ/2ℤ`) 0-cochains `Fin 3 → Bool` and coboundary operator `cycle3Delta`.
-- **`Lean / Code Receipt`:** [Ch05_ObstructionAndGluing.lean](lean4/One/7.2.GenesisGluingAndBell.lean) — `cycle3_coboundary_even`, `cycle3_all_true_not_coboundary`, `path_every_1cochain_is_coboundary`, `cycle3_coboundary_iff_even`, `cycle3_single_defect_not_coboundary` (all `[propext]`); Python check `z2_coboundary_count = 4`.
+- **`Lean / Code Receipt`:** [Ch05_ObstructionAndGluing.lean](lean4/AlephCore/7.2.GenesisGluingAndBell.lean) — `cycle3_coboundary_even`, `cycle3_all_true_not_coboundary`, `path_every_1cochain_is_coboundary`, `cycle3_coboundary_iff_even`, `cycle3_single_defect_not_coboundary` (all `[propext]`); Python check `z2_coboundary_count = 4`.
 - **`Obstructed Inference / Countermodel`:** Every 1-cochain on the open 3-path integrates (`path_every_1cochain_is_coboundary`), whereas on `C₃` a triple `(d₀, d₁, d₂)` is a coboundary iff its XOR sum vanishes (`cycle3_coboundary_iff_even`), blocking `(true, true, true)` and `(true, false, false)`.
 - **`Provenance & Boundary Link`:** Reconstructs `gemini/jeremys_insanity.lean` §8 (`C₃` cohomology).
 
@@ -2826,7 +2826,7 @@ Chapter 5 formalizes the gap between local consistency and global section gluing
 
 - **`Claim ID` & `Status`:** `GCA-C5-06` — `DERIVED_CONSTRUCTIVE` (Lean non-exactness) + `FINITE_CONTROL` (rational open-path & `ℓ¹` checks; written `(0, 6, 4)` table stays non-Lean per `Table A`).
 - **`Holds On (Terms)`:** Integer 0-cochains `g : Fin 3 → Int`, coboundaries `(g 0 - g 1, g 1 - g 2, g 2 - g 0)`, and rational 3-edge weights `w = (2, 2, 2)`.
-- **`Lean / Code Receipt`:** [Ch05_ObstructionAndGluing.lean](lean4/One/7.2.GenesisGluingAndBell.lean) — `int_cycle3_coboundary_sum_zero` (`[propext, Quot.sound]`), `int_cycle3_222_not_coboundary` (`[propext, Quot.sound]`); Python `Fraction` control `test_monodromy_chromaticity_and_cochain_exactness` (`path_tree_residual = 0`, `min_l1_222_over_Z = 6`).
+- **`Lean / Code Receipt`:** [Ch05_ObstructionAndGluing.lean](lean4/AlephCore/7.2.GenesisGluingAndBell.lean) — `int_cycle3_coboundary_sum_zero` (`[propext, Quot.sound]`), `int_cycle3_222_not_coboundary` (`[propext, Quot.sound]`); Python `Fraction` control `test_monodromy_chromaticity_and_cochain_exactness` (`path_tree_residual = 0`, `min_l1_222_over_Z = 6`).
 - **`Obstructed Inference / Countermodel`:** Every integer 3-cycle coboundary sums to zero (`int_cycle3_coboundary_sum_zero`), blocking `(2, 2, 2)` (`int_cycle3_222_not_coboundary`) and keeping `ℓ¹ = 6` nonzero even when an open spanning path attains `0`. The archived CH11 `(0, 6, 4)` cost minimum is not credited to `tfq_0588` Lean.
 - **`Provenance & Boundary Link`:** Reconstructs `grok_passes_5_plus_results.md` §1 (`Chapter 11 descent` / `WDP-CH11-P02`) & Table A of docs/refuted_and_open_register.md (historical; not in current tree).
 
@@ -2834,13 +2834,13 @@ Chapter 5 formalizes the gap between local consistency and global section gluing
 
 #### Chapter 6 — Signed Bell Reconstructions & Negative-Mass Bounds
 
-Chapter 6 establishes the nonnegative integer CHSH ceiling `|S| ≤ 2·W`, records PR-box local consistency alongside global non-existence over nonnegative weights, derives the tight signed negative-mass lower bound `W ≤ 2·N` (`N / W ≥ 1/2`) attained by `codexSignedPR` at `(W = 16, N = 8)`, and enforces the five-way separation among distinct `14/5` CHSH objects while keeping Hilbert / Tsirelson attainment explicitly `OPEN`. All `15` public theorems compile in [lean4/GenesisAtlas/Ch06_SignedBell.lean](lean4/One/7.2.GenesisGluingAndBell.lean) (`0 sorry`, `0 Classical.choice`, `0` custom `axiom` declarations), paired with exact `Fraction` controls in [code/controls/chunk3_foc_bell_controls.py](code/chunk3_foc_bell_controls.py).
+Chapter 6 establishes the nonnegative integer CHSH ceiling `|S| ≤ 2·W`, records PR-box local consistency alongside global non-existence over nonnegative weights, derives the tight signed negative-mass lower bound `W ≤ 2·N` (`N / W ≥ 1/2`) attained by `codexSignedPR` at `(W = 16, N = 8)`, and enforces the five-way separation among distinct `14/5` CHSH objects while keeping Hilbert / Tsirelson attainment explicitly `OPEN`. All `15` public theorems compile in [lean4/GenesisAtlas/Ch06_SignedBell.lean](lean4/AlephCore/7.2.GenesisGluingAndBell.lean) (`0 sorry`, `0 Classical.choice`, `0` custom `axiom` declarations), paired with exact `Fraction` controls in [code/controls/chunk3_foc_bell_controls.py](code/chunk3_foc_bell_controls.py).
 
 ##### 6.1 Finite Integer CHSH Inequality `|S| ≤ 2·W` (`GCA-C6-01`)
 
 - **`Claim ID` & `Status`:** `GCA-C6-01` — `DERIVED_CONSTRUCTIVE`.
 - **`Holds On (Terms)`:** Arbitrary nonnegative weight map `w : Assign → Nat` over `Assign = Bool⁴` and correlation terms `corrE00..E11`, `chshTerm`.
-- **`Lean / Code Receipt`:** [Ch06_SignedBell.lean](lean4/One/7.2.GenesisGluingAndBell.lean) — `chshTerm_pm_two` (`[]`), `finite_chsh_bound` (`[propext, Quot.sound]`), `sumWeighted_chshTerm_decomp` (`[propext, Quot.sound]`).
+- **`Lean / Code Receipt`:** [Ch06_SignedBell.lean](lean4/AlephCore/7.2.GenesisGluingAndBell.lean) — `chshTerm_pm_two` (`[]`), `finite_chsh_bound` (`[propext, Quot.sound]`), `sumWeighted_chshTerm_decomp` (`[propext, Quot.sound]`).
 - **`Obstructed Inference / Countermodel`:** Every deterministic 4-tuple takes `±2`, bounding any nonnegative linear combination linearly in `[-2·W, +2·W]`.
 - **`Provenance & Boundary Link`:** Reconstructs `gemini/jeremys_insanity.lean` §8 (`Self-Prompt 3`) & `EmpiricalModel.lean`.
 
@@ -2848,7 +2848,7 @@ Chapter 6 establishes the nonnegative integer CHSH ceiling `|S| ≤ 2·W`, recor
 
 - **`Claim ID` & `Status`:** `GCA-C6-02` — `DERIVED_CONSTRUCTIVE`.
 - **`Holds On (Terms)`:** Positive total nonnegative weight `0 < sumWeights w allAssigns` realizing `(M, M, M, -M)`.
-- **`Lean / Code Receipt`:** [Ch06_SignedBell.lean](lean4/One/7.2.GenesisGluingAndBell.lean) — `pr_box_locally_consistent` (`[]`), `pr_box_no_global_distribution` (`[propext, Quot.sound]`).
+- **`Lean / Code Receipt`:** [Ch06_SignedBell.lean](lean4/AlephCore/7.2.GenesisGluingAndBell.lean) — `pr_box_locally_consistent` (`[]`), `pr_box_no_global_distribution` (`[propext, Quot.sound]`).
 - **`Obstructed Inference / Countermodel`:** Each single pair context (`E00..E11`) is individually realizable, yet no nonnegative global table hits `(M, M, M, -M)` because `finite_chsh_bound` forces `4·M ≤ 2·M`.
 - **`Provenance & Boundary Link`:** Reconstructs `gemini/jeremys_insanity.lean` §8 & `grok_passes_5_plus_results.md` §2.
 
@@ -2856,7 +2856,7 @@ Chapter 6 establishes the nonnegative integer CHSH ceiling `|S| ≤ 2·W`, recor
 
 - **`Claim ID` & `Status`:** `GCA-C6-03` — `DERIVED_CONSTRUCTIVE`.
 - **`Holds On (Terms)`:** Arbitrary signed weight map `v : Assign → Int` split via `intPosPart` and `intNegPart`.
-- **`Lean / Code Receipt`:** [Ch06_SignedBell.lean](lean4/One/7.2.GenesisGluingAndBell.lean) — `int_pos_sub_neg`, `sumInt_eq_pos_sub_neg`, `sumSignedWeighted_eq_pos_sub_neg`, `sumSignedWeighted_chshTerm_decomp` (all `[propext, Quot.sound]`).
+- **`Lean / Code Receipt`:** [Ch06_SignedBell.lean](lean4/AlephCore/7.2.GenesisGluingAndBell.lean) — `int_pos_sub_neg`, `sumInt_eq_pos_sub_neg`, `sumSignedWeighted_eq_pos_sub_neg`, `sumSignedWeighted_chshTerm_decomp` (all `[propext, Quot.sound]`).
 - **`Obstructed Inference / Countermodel`:** Signed combinations factor algebraically into two nonnegative CHSH tables (`W_+` and `W_-`) subtracting linearly.
 - **`Provenance & Boundary Link`:** Reconstructs `gemini/jeremys_insanity.lean` §8.
 
@@ -2867,7 +2867,7 @@ Chapter 6 establishes the nonnegative integer CHSH ceiling `|S| ≤ 2·W`, recor
   - **Task:** Realize the PR-box correlators `(W, W, W, -W)` with total signed mass `sumInt v allAssigns = W` (`W : Nat`).
   - **Comparison Class:** All signed weight functions `v : Assign → Int`.
   - **Cost Measure:** Negative mass `N = sumWeights (fun σ => intNegPart (v σ)) allAssigns`.
-- **`Lean / Code Receipt`:** [Ch06_SignedBell.lean](lean4/One/7.2.GenesisGluingAndBell.lean) — `pr_box_signed_negative_mass_lower_bound` (`[propext, Quot.sound]`).
+- **`Lean / Code Receipt`:** [Ch06_SignedBell.lean](lean4/AlephCore/7.2.GenesisGluingAndBell.lean) — `pr_box_signed_negative_mass_lower_bound` (`[propext, Quot.sound]`).
 - **`Obstructed Inference / Countermodel`:** Combining `W = W_+ - N` with `4·W ≤ 2·(W_+ + N)` forces `W ≤ 2·N` (`N / W ≥ 1/2`); dropping positivity or signed consistency changes the PR-box task.
 - **`Provenance & Boundary Link`:** Reconstructs `gemini/jeremys_insanity.lean` §8 (`Codex Prompt 10`).
 
@@ -2875,7 +2875,7 @@ Chapter 6 establishes the nonnegative integer CHSH ceiling `|S| ≤ 2·W`, recor
 
 - **`Claim ID` & `Status`:** `GCA-C6-05` — `DERIVED_CONSTRUCTIVE`.
 - **`Holds On (Terms)`:** Explicit signed table `codexSignedPR σ = 1 + chshTerm σ` on `Assign`.
-- **`Lean / Code Receipt`:** [Ch06_SignedBell.lean](lean4/One/7.2.GenesisGluingAndBell.lean) — `pr_box_signed_negative_mass_tight` (`[]`); Python verification `test_signed_bell_negative_mass_and_five_14_5_separation` in [test_chunk3_foc_bell.py](code/tests/test_chunk3_foc_bell.py).
+- **`Lean / Code Receipt`:** [Ch06_SignedBell.lean](lean4/AlephCore/7.2.GenesisGluingAndBell.lean) — `pr_box_signed_negative_mass_tight` (`[]`); Python verification `test_signed_bell_negative_mass_and_five_14_5_separation` in [test_chunk3_foc_bell.py](code/tests/test_chunk3_foc_bell.py).
 - **`Obstructed Inference / Countermodel`:** `codexSignedPR` takes `+3` on 8 rows and `-1` on 8 rows, achieving `W = 16`, `N = 8`, `2·N = W`, and PR-box correlators `(16, 16, 16, -16)`, showing the lower bound `W ≤ 2·N` is sharp.
 - **`Provenance & Boundary Link`:** Reconstructs `gemini/jeremys_insanity.lean` §8 (`pr_box_signed_negative_mass_tight`).
 
@@ -2883,7 +2883,7 @@ Chapter 6 establishes the nonnegative integer CHSH ceiling `|S| ≤ 2·W`, recor
 
 - **`Claim ID` & `Status`:** `GCA-C6-06` — `DERIVED_CONSTRUCTIVE` (distinctness & integer checks); Hilbert/Tsirelson attainment stays `OPEN`.
 - **`Holds On (Terms)`:** Scaled denominator-`10` tuples `q2Tuple10 = (6, 6, 8, -8)`, `isoTuple10 = (7, 7, 7, -7)`, `sec1911Tuple10 = (8, 8, 8, -4)`, `wignerTuple10 = (6, 8, 8, -6)`, plus cleared integer comparisons `14 > 2*5` and `14*14 < 8*25`.
-- **`Lean / Code Receipt`:** [Ch06_SignedBell.lean](lean4/One/7.2.GenesisGluingAndBell.lean) — `chsh_14_5_gt_classical`, `chsh_14_5_lt_tsirelson_sq`, `five_14_5_tuples_share_score`, `five_14_5_tuples_pairwise_distinct` (all `[]`); Python `Fraction` control `test_signed_bell_negative_mass_and_five_14_5_separation` (`16` positive Q2 cells `p = (1 + x*y*E)/4`).
+- **`Lean / Code Receipt`:** [Ch06_SignedBell.lean](lean4/AlephCore/7.2.GenesisGluingAndBell.lean) — `chsh_14_5_gt_classical`, `chsh_14_5_lt_tsirelson_sq`, `five_14_5_tuples_share_score`, `five_14_5_tuples_pairwise_distinct` (all `[]`); Python `Fraction` control `test_signed_bell_negative_mass_and_five_14_5_separation` (`16` positive Q2 cells `p = (1 + x*y*E)/4`).
 - **`Obstructed Inference / Countermodel`:** Sharing score `14/5` (`28/10`) does not identify the five objects (`five_14_5_tuples_pairwise_distinct`), and scoring below `2√2` does not construct Hilbert operators or discharge Tsirelson attainment (`GEN-WDP-O04` and Chapter 19 remain `OPEN`).
 - **`Provenance & Boundary Link`:** Reconstructs `grok_passes_5_plus_results.md` §1 (`Bell and the rational witness`) & Table B of docs/refuted_and_open_register.md (historical; not in current tree).
 
@@ -2891,13 +2891,13 @@ Chapter 6 establishes the nonnegative integer CHSH ceiling `|S| ≤ 2·W`, recor
 
 #### Chapter 7 — Authorization Incompleteness, Capability Triad & Open-Terms Depth
 
-Chapter 7 formalizes report-only authorization inadequacy, class-relative terminalization (`AIT-G5c`), the exact four-resource finite-memory agent capability boundary (`2 < n ∧ gate = true ∧ 2 ≤ b.slots ∧ 1 ≤ t`), open-terms unbounded history protocols (`HistoryInterface`), and the three-way separation of `Know`, `Accomplish`, and `Justifiably Certify`. Formal claims compile in [lean4/GenesisAtlas/Ch07_AuthTriadOpenTerms.lean](lean4/One/7.3.GenesisAuthAndWdp.lean) (`46` public theorems: `18` `[]`, `17` `[propext]`, `11` `[propext, Quot.sound]`, `0 sorry`, `0` custom `axiom`s, `0 Classical.choice` under pinned `v4.33.0`), paired with finite Python controls in [code/controls/chunk4_auth_wdp_controls.py](code/chunk4_auth_wdp_controls.py).
+Chapter 7 formalizes report-only authorization inadequacy, class-relative terminalization (`AIT-G5c`), the exact four-resource finite-memory agent capability boundary (`2 < n ∧ gate = true ∧ 2 ≤ b.slots ∧ 1 ≤ t`), open-terms unbounded history protocols (`HistoryInterface`), and the three-way separation of `Know`, `Accomplish`, and `Justifiably Certify`. Formal claims compile in [lean4/GenesisAtlas/Ch07_AuthTriadOpenTerms.lean](lean4/AlephCore/7.3.GenesisAuthAndWdp.lean) (`46` public theorems: `18` `[]`, `17` `[propext]`, `11` `[propext, Quot.sound]`, `0 sorry`, `0` custom `axiom`s, `0 Classical.choice` under pinned `v4.33.0`), paired with finite Python controls in [code/controls/chunk4_auth_wdp_controls.py](code/chunk4_auth_wdp_controls.py).
 
 ##### 7.1 Report-Only Authorization Incompleteness & Class-Relative Terminalization (`GCA-C7-01`)
 
 - **`Claim ID` & `Status`:** `GCA-C7-01` — `DERIVED_CONSTRUCTIVE` (`AIT-G5c`); `OWE-4264` & `TFQ-0330` stay `OPEN`.
 - **`Holds On (Terms)`:** Arbitrary `report : Proposal → Report`, `valid : Proposal → Bool` (`FactorsThrough`, `Adequate`) for report factoring; `NoTotalDecider allowed valid`, `allowed (acceptanceBit terminalize)`, `AcceptanceSound`, `RejectionSound`, and `TerminalClosed` for `AuthorizationTerminal` (`authorized | rejected | unresolved`).
-- **`Lean / Code Receipt`:** [Ch07_AuthTriadOpenTerms.lean](lean4/One/7.3.GenesisAuthAndWdp.lean) — `total_authorization_requires_adequacy`, `split_fiber_blocks_total_authorization`, `self_receipt_splits_validity`, `self_receipt_blocks_authorization`, `complete_receipt_decides_toy_contract`, `closed_two_sided_terminalization_is_acceptance_complete` (`[]`), `acceptance_bit_true_iff`, `acceptance_bit_decides_of_sound_complete`, `no_total_decider_blocks_sound_complete_authorization`, `no_total_decider_blocks_closed_two_sided_terminalization`, `finite_closed_terminalizer_remains_possible` (`[propext]`); Python witness in [test_chunk4_auth_wdp.py](code/tests/test_chunk4_auth_wdp.py) (`test_auth_incompleteness_exact_agent_grid_and_replay_defeat`).
+- **`Lean / Code Receipt`:** [Ch07_AuthTriadOpenTerms.lean](lean4/AlephCore/7.3.GenesisAuthAndWdp.lean) — `total_authorization_requires_adequacy`, `split_fiber_blocks_total_authorization`, `self_receipt_splits_validity`, `self_receipt_blocks_authorization`, `complete_receipt_decides_toy_contract`, `closed_two_sided_terminalization_is_acceptance_complete` (`[]`), `acceptance_bit_true_iff`, `acceptance_bit_decides_of_sound_complete`, `no_total_decider_blocks_sound_complete_authorization`, `no_total_decider_blocks_closed_two_sided_terminalization`, `finite_closed_terminalizer_remains_possible` (`[propext]`); Python witness in [test_chunk4_auth_wdp.py](code/tests/test_chunk4_auth_wdp.py) (`test_auth_incompleteness_exact_agent_grid_and_replay_defeat`).
 - **`Obstructed Inference / Countermodel`:** `selfReceipt` collapses `Packet` onto `Unit`, blocking total authorization, while `completeReceipt` separates the toy contract (`finite_closed_terminalizer_remains_possible`); whenever `NoTotalDecider` holds on `allowed`, closed two-sided terminalization is blocked (`no_total_decider_blocks_closed_two_sided_terminalization`).
 - **`Provenance & Boundary Link`:** Reconstructs `experiments/0_u0_u1_genesis_results/authorization_incompleteness/` and preserves `OWE-4264` / `TFQ-0330` `OPEN` in docs/refuted_and_open_register.md (historical; not in current tree).
 
@@ -2908,7 +2908,7 @@ Chapter 7 formalizes report-only authorization inadequacy, class-relative termin
   - **Task:** Compute `exactNeed authNeed` (`pubCheck x.1 && x.2`) across all `AgentWorld = BitPair × Bool` states on `agentArena n gate` or `replayArena v n`.
   - **Comparison Class:** Finite-memory scheduled `Candidate (agentArena n gate) b t Bool` programs (equivalently unrolled to `ReplyTree`).
   - **Cost Measure / Resource Tuple:** `(n, gate, b.slots, t)` where `2 < n`, `gate = true`, `2 ≤ b.slots`, and `1 ≤ t`.
-- **`Lean / Code Receipt`:** [Ch07_AuthTriadOpenTerms.lean](lean4/One/7.3.GenesisAuthAndWdp.lean) — `padTree_runs`, `drive_bisim`, `same_under_bisim`, `decodeBool_encode`, `idleSched_mem`, `agent_replay_no_grant` (`[]`), `unroll_runs`, `no_call_collision`, `disturb_schedule_no_xor`, `agent_requires_call`, `agent_access_wins` (`[propext]`), `agent_sealed_bisim`, `agent_no_grant`, `agent_requires_memory`, `agent_exact_boundary` (`[propext, Quot.sound]`); Python `16`-cell grid & negative controls in `test_auth_incompleteness_exact_agent_grid_and_replay_defeat`.
+- **`Lean / Code Receipt`:** [Ch07_AuthTriadOpenTerms.lean](lean4/AlephCore/7.3.GenesisAuthAndWdp.lean) — `padTree_runs`, `drive_bisim`, `same_under_bisim`, `decodeBool_encode`, `idleSched_mem`, `agent_replay_no_grant` (`[]`), `unroll_runs`, `no_call_collision`, `disturb_schedule_no_xor`, `agent_requires_call`, `agent_access_wins` (`[propext]`), `agent_sealed_bisim`, `agent_no_grant`, `agent_requires_memory`, `agent_exact_boundary` (`[propext, Quot.sound]`); Python `16`-cell grid & negative controls in `test_auth_incompleteness_exact_agent_grid_and_replay_defeat`.
 - **`Obstructed Inference / Countermodel`:** Dropping any one of `2 < n`, `gate = true`, `2 ≤ b.slots`, or `1 ≤ t` defeats every candidate (`(3, True, 2, 1)` only), and constant-value oracle replay (`replayArena v n`) defeats all candidates (`0` winners across the `16`-cell grid for both `v = false` and `v = true`).
 - **`Provenance & Boundary Link`:** Reconstructs `ASI/OpenTerms.lean` (`agent_exact_boundary`, `agent_replay_no_grant`) & `gemini/jeremys_insanity.lean` §11 (`disturb_schedule_no_xor`).
 
@@ -2916,7 +2916,7 @@ Chapter 7 formalizes report-only authorization inadequacy, class-relative termin
 
 - **`Claim ID` & `Status`:** `GCA-C7-03` — `DERIVED_CONSTRUCTIVE`.
 - **`Holds On (Terms)`:** Unbounded `HistoryInterface`, `WorldSource I`, `OpenPolicy I Y`, `AgreeDepth E F d h`, and `StepInvariant E F R`.
-- **`Lean / Code Receipt`:** [Ch07_AuthTriadOpenTerms.lean](lean4/One/7.3.GenesisAuthAndWdp.lean) — `runOpen_zero`, `runOpen_succ`, `agree_all_depths` (`[]`), `same_decision_of_agree`, `answer_unique`, `persistent_inability` (`[propext]`).
+- **`Lean / Code Receipt`:** [Ch07_AuthTriadOpenTerms.lean](lean4/AlephCore/7.3.GenesisAuthAndWdp.lean) — `runOpen_zero`, `runOpen_succ`, `agree_all_depths` (`[]`), `same_decision_of_agree`, `answer_unique`, `persistent_inability` (`[propext]`).
 - **`Obstructed Inference / Countermodel`:** Whenever `f x ≠ f y` and `StepInvariant (E x) (E y) R` holds at `h`, no unbounded `OpenPolicy` can terminate differently on `E x` and `E y` at any finite depth (`¬ RecoversAtAnyDepth E h f`).
 - **`Provenance & Boundary Link`:** Reconstructs `ASI/OpenTerms.lean` (`persistent_inability`).
 
@@ -2927,7 +2927,7 @@ Chapter 7 formalizes report-only authorization inadequacy, class-relative termin
   - **Task:** Soundly certify `witnessExhausted m` on `witnessSource none b` by step `D` (`runOpen (witnessSource none b) p D [] = some true`).
   - **Comparison Class:** `OpenPolicy witnessProtocol Bool` policies satisfying `WitnessSound A p`.
   - **Cost Measure / Horizon Bound:** Query depth `D` (`h.length + d ≤ n` on open addresses `n : Nat`).
-- **`Lean / Code Receipt`:** [Ch07_AuthTriadOpenTerms.lean](lean4/One/7.3.GenesisAuthAndWdp.lean) — `no_finite_certificate_of_open_alternatives` (`[propext]`), `witness_sealed_blind`, `witness_same_prefix`, `witness_retrieve`, `witness_eventually_reads`, `witness_cannot_certify_exhaustion`, `inspect_silent`, `inspect_live`, `witness_exhaustion_by_D_iff` (`[propext, Quot.sound]`); Python `test_open_terms_exhaustion_threshold_and_capability_triad` (`D = 3`, hidden `3` mimics silent until `D` rises to `4`).
+- **`Lean / Code Receipt`:** [Ch07_AuthTriadOpenTerms.lean](lean4/AlephCore/7.3.GenesisAuthAndWdp.lean) — `no_finite_certificate_of_open_alternatives` (`[propext]`), `witness_sealed_blind`, `witness_same_prefix`, `witness_retrieve`, `witness_eventually_reads`, `witness_cannot_certify_exhaustion`, `inspect_silent`, `inspect_live`, `witness_exhaustion_by_D_iff` (`[propext, Quot.sound]`); Python `test_open_terms_exhaustion_threshold_and_capability_triad` (`D = 3`, hidden `3` mimics silent until `D` rises to `4`).
 - **`Obstructed Inference / Countermodel`:** Without a bounded cutoff `∀ n, A n → n < D`, any sound certificate on `witnessSource none b` fails at every depth `d` because address `some d` matches the silent prefix up to depth `d` while revealing `b` at depth `d + 1`.
 - **`Provenance & Boundary Link`:** Reconstructs `ASI/OpenTerms.lean` (`witness_exhaustion_by_D_iff`).
 
@@ -2935,15 +2935,15 @@ Chapter 7 formalizes report-only authorization inadequacy, class-relative termin
 
 - **`Claim ID` & `Status`:** `GCA-C7-05` — `DERIVED_CONSTRUCTIVE`.
 - **`Holds On (Terms)`:** `triadSys` (`readLeft | readRight | setTarget u v`), `steerTo u v`, `VerifierSound verify`, and `VerifierComplete verify send` inspecting `w.1` without independent `w.2` grounding.
-- **`Lean / Code Receipt`:** [Ch07_AuthTriadOpenTerms.lean](lean4/One/7.3.GenesisAuthAndWdp.lean) — `know_without_certify_gap` (`[]`), `accomplish_target_without_knowing_prestate`, `certify_succeeds_with_anchored_witness` (`[propext]`); Python check in `test_open_terms_exhaustion_threshold_and_capability_triad`.
+- **`Lean / Code Receipt`:** [Ch07_AuthTriadOpenTerms.lean](lean4/AlephCore/7.3.GenesisAuthAndWdp.lean) — `know_without_certify_gap` (`[]`), `accomplish_target_without_knowing_prestate`, `certify_succeeds_with_anchored_witness` (`[propext]`); Python check in `test_open_terms_exhaustion_threshold_and_capability_triad`.
 - **`Obstructed Inference / Countermodel`:** `steerTo u v` sets every initial `BitPair` to `(u, v)` in one step while `ReplyTree` still fails `pairXor`; conversely, no `verify : Bool → Msg → Bool` reading only `w.1` is both sound and complete for `w.2 = true`, whereas anchored `anchoredCheck w (Prod.snd w)` closes both.
 - **`Provenance & Boundary Link`:** Reconstructs `ASI/OpenTerms.lean` §4 (`CapabilityTriad`).
 
 ##### 7.6 Action-Coupled vs. Inert Self-Certification & Chunk 4 `#print axioms` Discipline (`GCA-C7-06`)
 
 - **`Claim ID` & `Status`:** `GCA-C7-06` — `DERIVED_CONSTRUCTIVE`.
-- **`Holds On (Terms)`:** Binary self-prediction loop `c = true ↔ post x c = true` under `postCoupledBit _ c = !c` vs. `postInertBit x _ = x`, plus `#print axioms` audit in [Audit_AllAxioms.lean](lean4/One/7.3.GenesisAuthAndWdp.lean).
-- **`Lean / Code Receipt`:** [Ch07_AuthTriadOpenTerms.lean](lean4/One/7.3.GenesisAuthAndWdp.lean) — `action_coupled_self_certification_blocked`, `inert_self_certification_succeeds` (both `[]`); Python `coupled_solution_count = 0` vs. `inert_solutions = {False: [False], True: [True]}`.
+- **`Holds On (Terms)`:** Binary self-prediction loop `c = true ↔ post x c = true` under `postCoupledBit _ c = !c` vs. `postInertBit x _ = x`, plus `#print axioms` audit in [Audit_AllAxioms.lean](lean4/AlephCore/7.3.GenesisAuthAndWdp.lean).
+- **`Lean / Code Receipt`:** [Ch07_AuthTriadOpenTerms.lean](lean4/AlephCore/7.3.GenesisAuthAndWdp.lean) — `action_coupled_self_certification_blocked`, `inert_self_certification_succeeds` (both `[]`); Python `coupled_solution_count = 0` vs. `inert_solutions = {False: [False], True: [True]}`.
 - **`Obstructed Inference / Countermodel`:** Action-coupled predictions have zero Boolean fixed points (`¬ ∃ c, c = true ↔ !c = true`), blocking unguarded self-certification even where passive `postInertBit` succeeds.
 - **`Provenance & Boundary Link`:** Reconstructs `ASI/OpenTerms.lean` (`action_coupled_self_certification_blocked`) and enforces clean `#print axioms` hygiene across Ch. 1–7.
 
@@ -2951,13 +2951,13 @@ Chapter 7 formalizes report-only authorization inadequacy, class-relative termin
 
 #### Chapter 8 — Direct Typed Interface into the Witnessed Difference Programme (`06_wdp`)
 
-Chapter 8 specifies the machine-checked typed boundary handed from the reconstructed Genesis arc directly to `dag/derivations/06_wdp`: `WD2` Moore-machine horizon equivalence, `WDP-CH14`/`CH15` five-field institutional packets, the exact `GEN-WDP-73` bounded arena census (`29,771`), `TFQ-0581` affine abstention and linear covering bound (no fabricated ceiling), `TFQ-0570` / `TFQ-0566` / `TFQ-0555` antisymmetry controls, and explicit `openObligation` frontier preservation. Formal claims compile in [lean4/GenesisAtlas/Ch08_WdpInterface.lean](lean4/One/7.3.GenesisAuthAndWdp.lean) (`22` public theorems: `14` `[]`, `2` `[propext]`, `6` `[propext, Quot.sound]`, `0 sorry`, `0` custom `axiom`s, `0 Classical.choice` under pinned `v4.33.0`), and all `255` theorems across `Ch01`–`Ch08` pass [Audit_AllAxioms.lean](lean4/One/7.3.GenesisAuthAndWdp.lean) under `v4.33.0` (`-DwarningAsError=true`).
+Chapter 8 specifies the machine-checked typed boundary handed from the reconstructed Genesis arc directly to `dag/derivations/06_wdp`: `WD2` Moore-machine horizon equivalence, `WDP-CH14`/`CH15` five-field institutional packets, the exact `GEN-WDP-73` bounded arena census (`29,771`), `TFQ-0581` affine abstention and linear covering bound (no fabricated ceiling), `TFQ-0570` / `TFQ-0566` / `TFQ-0555` antisymmetry controls, and explicit `openObligation` frontier preservation. Formal claims compile in [lean4/GenesisAtlas/Ch08_WdpInterface.lean](lean4/AlephCore/7.3.GenesisAuthAndWdp.lean) (`22` public theorems: `14` `[]`, `2` `[propext]`, `6` `[propext, Quot.sound]`, `0 sorry`, `0` custom `axiom`s, `0 Classical.choice` under pinned `v4.33.0`), and all `255` theorems across `Ch01`–`Ch08` pass [Audit_AllAxioms.lean](lean4/AlephCore/7.3.GenesisAuthAndWdp.lean) under `v4.33.0` (`-DwarningAsError=true`).
 
 ##### 8.1 `WD2` Finite Moore-Machine Horizon Relations & Factored Reports (`GCA-C8-01`)
 
 - **`Claim ID` & `Status`:** `GCA-C8-01` — `DERIVED_CONSTRUCTIVE`.
 - **`Holds On (Terms)`:** Deterministic `MooreMachine S A O` with observation `obs`, step `step`, and length-bounded word relation `Related M n x y` for words `w.length ≤ n`.
-- **`Lean / Code Receipt`:** [Ch08_WdpInterface.lean](lean4/One/7.3.GenesisAuthAndWdp.lean) — `related_refl`, `related_symm`, `related_trans`, `related_mono`, `word_kernel_agreement`, `factored_report_preserves_related`, `unfactored_report_splits_r0` (all `[]`).
+- **`Lean / Code Receipt`:** [Ch08_WdpInterface.lean](lean4/AlephCore/7.3.GenesisAuthAndWdp.lean) — `related_refl`, `related_symm`, `related_trans`, `related_mono`, `word_kernel_agreement`, `factored_report_preserves_related`, `unfactored_report_splits_r0` (all `[]`).
 - **`Obstructed Inference / Countermodel`:** `Related M n` forms an equivalence relation nested monotonically in horizon `n`, and any readout factoring through `M.obs` respects `Related M n`, whereas an identity state probe on `unfactored_report_splits_r0` separates `false` and `true` despite `Related M 0 false true`.
 - **`Provenance & Boundary Link`:** Reconstructs `dag/derivations/06_wdp` `WD2` finite operational relation interface.
 
@@ -2965,7 +2965,7 @@ Chapter 8 specifies the machine-checked typed boundary handed from the reconstru
 
 - **`Claim ID` & `Status`:** `GCA-C8-02` — `DERIVED_CONSTRUCTIVE`.
 - **`Holds On (Terms)`:** Five-field institutional `AuthorityPacket` `(receipt, jurisdiction, perm, proc, appeal)` (distinct from Chapter 2's `(D, F, I, U, Q)` regime tuple) and presentation map `q : X → P`, `out : P → Y`.
-- **`Lean / Code Receipt`:** [Ch08_WdpInterface.lean](lean4/One/7.3.GenesisAuthAndWdp.lean) — `same_presentation_same_output`, `four_step_authority_refusal_chain` (both `[]`).
+- **`Lean / Code Receipt`:** [Ch08_WdpInterface.lean](lean4/AlephCore/7.3.GenesisAuthAndWdp.lean) — `same_presentation_same_output`, `four_step_authority_refusal_chain` (both `[]`).
 - **`Obstructed Inference / Countermodel`:** Single presentation equality `q x = q y` collapses any observer output `out (q x) = out (q y)`, and four explicit packets step distinctly across `receipt -> proc -> perm -> appeal` so witness-only status does not authorize standing.
 - **`Provenance & Boundary Link`:** Reconstructs `dag/derivations/06_wdp/tfq_0588_wdp_ch11_intersubjective_presentation_descent.md` and `WDP-CH14`/`WDP-CH15`.
 
@@ -2973,7 +2973,7 @@ Chapter 8 specifies the machine-checked typed boundary handed from the reconstru
 
 - **`Claim ID` & `Status`:** `GCA-C8-03` — `DERIVED_CONSTRUCTIVE` / `FINITE_CONTROL`.
 - **`Holds On (Terms)`:** Recursive Pascal identity `chooseNat` summing `1 + 15 + 495 + 4 * chooseNat 22 4`.
-- **`Lean / Code Receipt`:** [Ch08_WdpInterface.lean](lean4/One/7.3.GenesisAuthAndWdp.lean) — `gen_wdp_73_arena_count` (`[]`); Python `math.comb` check in [test_chunk4_auth_wdp.py](code/tests/test_chunk4_auth_wdp.py) (`test_wdp_interface_gen_wdp_73_tfq0581_and_tfq0555`, `gen_wdp_73_count = 29771`).
+- **`Lean / Code Receipt`:** [Ch08_WdpInterface.lean](lean4/AlephCore/7.3.GenesisAuthAndWdp.lean) — `gen_wdp_73_arena_count` (`[]`); Python `math.comb` check in [test_chunk4_auth_wdp.py](code/tests/test_chunk4_auth_wdp.py) (`test_wdp_interface_gen_wdp_73_tfq0581_and_tfq0555`, `gen_wdp_73_count = 29771`).
 - **`Obstructed Inference / Countermodel`:** Fixes the exact finite combinatorics of the `GEN-WDP-73` arena scan without extrapolating beyond its bounded family.
 - **`Provenance & Boundary Link`:** Reconstructs `GEN-WDP-73` combinatorial census anchored in docs/refuted_and_open_register.md (historical; not in current tree).
 
@@ -2984,7 +2984,7 @@ Chapter 8 specifies the machine-checked typed boundary handed from the reconstru
   - **Task:** Classify integer probe `y : Int` or cover span `L : Int` using `N : Nat` thickened affine cells of width `cellWidth ≤ 2 * eps`.
   - **Comparison Class:** `classifyThickenedAffine c0 c1 eps y` (`Int` decision windows `y ≤ c0 + eps ∧ y < c1 - eps` vs. `c1 - eps ≤ y ∧ c0 + eps < y`, else `.abstainNoRule`).
   - **Cost Measure / Covering Bound:** Total covered span `L ≤ (N : Int) * (2 * eps)`.
-- **`Lean / Code Receipt`:** [Ch08_WdpInterface.lean](lean4/One/7.3.GenesisAuthAndWdp.lean) — `thickened_affine_far_exterior_decided` (`[]`), `thickened_affine_dyadic_covering_bound` (`[propext]`), `thickened_affine_decide0_sound`, `thickened_affine_decide1_sound`, `thickened_affine_boundary_abstains` (all `[propext, Quot.sound]`); Python `test_wdp_interface_gen_wdp_73_tfq0581_and_tfq0555` (`far_left="decide0"`, `sep_gap="abstainNoRule"`, `far_right="decide1"`, `overlap_mid="abstainNoRule"`).
+- **`Lean / Code Receipt`:** [Ch08_WdpInterface.lean](lean4/AlephCore/7.3.GenesisAuthAndWdp.lean) — `thickened_affine_far_exterior_decided` (`[]`), `thickened_affine_dyadic_covering_bound` (`[propext]`), `thickened_affine_decide0_sound`, `thickened_affine_decide1_sound`, `thickened_affine_boundary_abstains` (all `[propext, Quot.sound]`); Python `test_wdp_interface_gen_wdp_73_tfq0581_and_tfq0555` (`far_left="decide0"`, `sep_gap="abstainNoRule"`, `far_right="decide1"`, `overlap_mid="abstainNoRule"`).
 - **`Obstructed Inference / Countermodel`:** Far-exterior separation holds on `y ≤ c0 + eps` when `c0 + 2*eps < c1`, boundary/overlap points abstain to `.abstainNoRule`, and union-bound covering scales linearly (`L ≤ N·(2·eps)`) without claiming `N^2` ceiling capacity (`slice_1_tfq_0581_covering_bound.md`).
 - **`Provenance & Boundary Link`:** Reconstructs `documentation/grok_passes/slice_1_tfq_0581_covering_bound.md` (not present in this checkout) and Table B of docs/refuted_and_open_register.md (historical; not in current tree).
 
@@ -2992,7 +2992,7 @@ Chapter 8 specifies the machine-checked typed boundary handed from the reconstru
 
 - **`Claim ID` & `Status`:** `GCA-C8-05` — `DERIVED_CONSTRUCTIVE` (with `TFQ-0570` constant-true firewall preserved).
 - **`Holds On (Terms)`:** `ReceiptStandingModel` (`modelWithStanding` vs. `modelWithoutStanding`), `[DecidableEq X]` observer test `(· == x)`, and `antisymExcess e x y = e x y - e y x` on `Fin 3 → Fin 3 → Int`.
-- **`Lean / Code Receipt`:** [Ch08_WdpInterface.lean](lean4/One/7.3.GenesisAuthAndWdp.lean) — `receipt_verification_independent_of_jurisdiction`, `irrefl_cut_iff_observer_separates` (`[]`), `antisym_excess_loop_zero`, `antisym_excess_skew`, `antisym_excess_raising_is_coboundary` (`[propext, Quot.sound]`), `carrier_identification_breaks_same23_loop` (`[propext]`); Python exact edge-raising & broken-loop (`1`) controls in `test_wdp_interface_gen_wdp_73_tfq0581_and_tfq0555`.
+- **`Lean / Code Receipt`:** [Ch08_WdpInterface.lean](lean4/AlephCore/7.3.GenesisAuthAndWdp.lean) — `receipt_verification_independent_of_jurisdiction`, `irrefl_cut_iff_observer_separates` (`[]`), `antisym_excess_loop_zero`, `antisym_excess_skew`, `antisym_excess_raising_is_coboundary` (`[propext, Quot.sound]`), `carrier_identification_breaks_same23_loop` (`[propext]`); Python exact edge-raising & broken-loop (`1`) controls in `test_wdp_interface_gen_wdp_73_tfq0581_and_tfq0555`.
 - **`Obstructed Inference / Countermodel`:** Constant-true receipt validators (`modelWithStanding` vs. `modelWithoutStanding`) remain indistinguishable on digests despite opposite jurisdiction/appeal fields (`TFQ-0570`); raising scalar node potentials changes `antisymExcess` only by the exact coboundary `2*(g x - g y)` (`0` around `C3`), whereas identifying two nodes directly (`eIdent 0 1 = 1`) yields non-zero cycle excess (`TFQ-0555`).
 - **`Provenance & Boundary Link`:** Reconstructs `TFQ-0570`, `TFQ-0566`, and `TFQ-0555` fences in Table A & B of docs/refuted_and_open_register.md (historical; not in current tree).
 
@@ -3000,7 +3000,7 @@ Chapter 8 specifies the machine-checked typed boundary handed from the reconstru
 
 - **`Claim ID` & `Status`:** `GCA-C8-06` — `OPEN` (typed boundary preservation).
 - **`Holds On (Terms)`:** Closed inductive `FrontierId` enumeration of the `13` un-discharged obligations mapped by `frontierStatusOf : FrontierId → FrontierStatus` to `.openObligation`.
-- **`Lean / Code Receipt`:** [Ch08_WdpInterface.lean](lean4/One/7.3.GenesisAuthAndWdp.lean) & [Audit_AllAxioms.lean](lean4/One/7.3.GenesisAuthAndWdp.lean) — `all_frontier_items_remain_open` (`[]`); Python count `frontier_count = 13` in `test_wdp_interface_gen_wdp_73_tfq0581_and_tfq0555`.
+- **`Lean / Code Receipt`:** [Ch08_WdpInterface.lean](lean4/AlephCore/7.3.GenesisAuthAndWdp.lean) & [Audit_AllAxioms.lean](lean4/AlephCore/7.3.GenesisAuthAndWdp.lean) — `all_frontier_items_remain_open` (`[]`); Python count `frontier_count = 13` in `test_wdp_interface_gen_wdp_73_tfq0581_and_tfq0555`.
 - **`Obstructed Inference / Countermodel`:** None of `owe05`, `glyphSpellingBridge` (`S(2)->S(3)`), `seeds15Partial`, `genWdpO01..O05`, `owe06Window`, `owe4264`, `tfq0330`, `owe350`, or `r7Img10` is discharged inside Chapters 1–8; each stays typed `.openObligation` at the WDP handoff interface.
 - **`Provenance & Boundary Link`:** Ties Chapters 1–8 directly to Table C of docs/refuted_and_open_register.md (historical; not in current tree) (`GEN-WDP-O01..O05`, `OWE-05`, `OWE-06`, `OWE-350`, `OWE-4264`, `TFQ-0330`, `R7`/`IMG-10`).
 
@@ -3016,7 +3016,7 @@ Chapter 8 specifies the machine-checked typed boundary handed from the reconstru
 
 #### Claim Hygiene Summary
 
-1. **What it supports:** Constructive Lean 4 compilation (`leanprover/lean4:v4.33.0`, `-DwarningAsError=true`) of all `255` public theorems across [Ch01_GroundAndDiff.lean](lean4/One/7.0.GenesisGroundAndFibers.lean) (`33`), [Ch02_FibersAndU1.lean](lean4/One/7.0.GenesisGroundAndFibers.lean) (`35`), [Ch03_SnMssnCapacity.lean](lean4/One/7.1.GenesisCapacityAndHorizon.lean) (`51`), [Ch04_HorizonAndEndogenous.lean](lean4/One/7.1.GenesisCapacityAndHorizon.lean) (`17`), [Ch05_ObstructionAndGluing.lean](lean4/One/7.2.GenesisGluingAndBell.lean) (`36`), [Ch06_SignedBell.lean](lean4/One/7.2.GenesisGluingAndBell.lean) (`15`), [Ch07_AuthTriadOpenTerms.lean](lean4/One/7.3.GenesisAuthAndWdp.lean) (`46`), and [Ch08_WdpInterface.lean](lean4/One/7.3.GenesisAuthAndWdp.lean) (`22`); complete `#print axioms` census in [Audit_AllAxioms.lean](lean4/One/7.3.GenesisAuthAndWdp.lean) (`0 Classical.choice`, `0 sorryAx`, `0` custom `axiom`s under pinned `v4.33.0`); `1-to-1` machine verification across `48` claims, `255` theorems, `16` Python chunk tests, `2` binding tests, and `13` register tokens; and documented worked examples + post-PR cutover runbook.
+1. **What it supports:** Constructive Lean 4 compilation (`leanprover/lean4:v4.33.0`, `-DwarningAsError=true`) of all `255` public theorems across [Ch01_GroundAndDiff.lean](lean4/AlephCore/7.0.GenesisGroundAndFibers.lean) (`33`), [Ch02_FibersAndU1.lean](lean4/AlephCore/7.0.GenesisGroundAndFibers.lean) (`35`), [Ch03_SnMssnCapacity.lean](lean4/AlephCore/7.1.GenesisCapacityAndHorizon.lean) (`51`), [Ch04_HorizonAndEndogenous.lean](lean4/AlephCore/7.1.GenesisCapacityAndHorizon.lean) (`17`), [Ch05_ObstructionAndGluing.lean](lean4/AlephCore/7.2.GenesisGluingAndBell.lean) (`36`), [Ch06_SignedBell.lean](lean4/AlephCore/7.2.GenesisGluingAndBell.lean) (`15`), [Ch07_AuthTriadOpenTerms.lean](lean4/AlephCore/7.3.GenesisAuthAndWdp.lean) (`46`), and [Ch08_WdpInterface.lean](lean4/AlephCore/7.3.GenesisAuthAndWdp.lean) (`22`); complete `#print axioms` census in [Audit_AllAxioms.lean](lean4/AlephCore/7.3.GenesisAuthAndWdp.lean) (`0 Classical.choice`, `0 sorryAx`, `0` custom `axiom`s under pinned `v4.33.0`); `1-to-1` machine verification across `48` claims, `255` theorems, `16` Python chunk tests, `2` binding tests, and `13` register tokens; and documented worked examples + post-PR cutover runbook.
 2. **What it does not support:** Modifying or deleting any of the `2,537` legacy files or `354` `editable_active` external callers before explicit human PR review/cutover approval, Hilbert/Tsirelson attainment in Chapter 6, CH11 Lean credit for `(0, 6, 4)`, `TFQ-0581` ceiling capacity, treating `markedAlpha`/`markedOmega` as the foundational `U₀ → U₁` passage, treating `NonZeroHomology1` as ordinary nonzero homology, treating `glyphCount` as a spelled glyph minimum, treating `WitnessTower` as forced progress, equating `eliminate` with folding/collapse, or discharging any `13` typed `.openObligation` frontier items (`owe05`, `glyphSpellingBridge`, `seeds15Partial`, `genWdpO01..O05`, `owe06Window`, `owe4264`, `tfq0330`, `owe350`, `r7Img10`) or the `ANA-000` admission/folding contract.
 3. **Narrowest defensible claim:** On their stated `Terms`, the atlas establishes `GCA-C1-01..06` through `GCA-C8-01..06` across `255` Lean theorems (`0 Classical.choice` on pinned `v4.33.0`) and `18` Atlas Python unit tests — with Chapters 1–3 as the active core foundation (including four explicit boundary witnesses) and Chapters 4–8 in deferred scope — while preserving all `2,537` baseline legacy files untouched and keeping all open obligations and refutations intact.
 4. **Next test needed:** Draft and test the `ANA-000` admission/folding contract (one explicit judgment, one transformation, and a witness of what survives or fails) before connecting `EvolutionStep` certificates into the first justified `S(n)` tower step.
@@ -3037,8 +3037,8 @@ decidable-equality readout into `Option Bool`). MinusOne unique content
 (scope system, bipartite escape, Lawvere/projection-obstruction
 separation, magmoidal diagonal, kernel/image incidence, coupled
 two-edge kernels) migrated into
-`fm/lean/Aleph/0.0.0.0.0.MinusOne.lean`; paper-local
-`One/0.0.MinusOne.lean` deleted.
+`fm/lean/Aleph/0.0.0.0.0.MinusAlephCore.lean`; paper-local
+`AlephCore/0.0.MinusAlephCore.lean` deleted.
 
 ### Relations and comparison
 Apartness owners remain `0.0.1.2.0.Apartness`,
@@ -3052,7 +3052,7 @@ Canonical owner `Aleph.Discovery.FiberDescent`
 (`0.2.3.1.3.FiberDescent.lean`), now including surjective presentation
 descent, section factorization, factor uniqueness under surjectivity,
 and the retraction-defect package absorbed from
-`One/8.0.WitnessedDifference.lean` (deleted). Choice-free realized-
+`AlephCore/8.0.WitnessedDifference.lean` (deleted). Choice-free realized-
 quotient descent, classical total descent, supplied-section
 factorization, and image-vs-whole-type uniqueness remain distinct.
 
@@ -3065,7 +3065,7 @@ general), bounded distinction search. See TFQM-87.
 Owners unchanged: `0.0.0.0.5.AuthIncompleteness`,
 `0.0.0.0.7.CriterionRetention`, `0.0.0.0.8.GenerativeReconstruction`.
 Executable separation extraction remains `extractSep_*` in
-`One/1.5.FaithfulNormalization.lean`.
+`AlephCore/1.5.FaithfulNormalization.lean`.
 
 ### Finite distinction carriers and history escape
 WD2 owners are the fm copies `1.1.0.0.198.FiniteDistinction`
@@ -3130,7 +3130,7 @@ pre-Lean — a system simpler than Lean, "Lean minus one, Lean minus
 two" — meant to absorb the ~200,000 Lean files generated in recent
 months in this estate and show it can be done simpler. The
 Lean-internal `MinusOne`/`PreMark`/`Mark` owners are models of the
-primitive inside the host; the IR (`omega_engine_one_aleph_ir/`,
+primitive inside the host; the IR (`omega_engine/alephir/`,
 reference only in this part) is where the pre-Lean
 occurrence/confrontation calculus and corpus absorption actually live.
 
@@ -3149,9 +3149,9 @@ below; it proves nothing by itself.
 
 ### Canonical owners; the rejected anthologies
 
-**[VERIFIED-IN-TREE]** Canonical owners: `One.Kernel` in
-`lean4/One/1.0.Core.lean` owns `O`, `Factors`, `O_blocks_factors`;
-`fm/lean/Aleph/0.0.0.0.0.MinusOne.lean` owns `Confrontation`, `Role`,
+**[VERIFIED-IN-TREE]** Canonical owners: `AlephCore.Kernel` in
+`lean4/AlephCore/1.0.Core.lean` owns `O`, `Factors`, `O_blocks_factors`;
+`fm/lean/Aleph/0.0.0.0.0.MinusAlephCore.lean` owns `Confrontation`, `Role`,
 `Port`, `Polarity`, `LocusEq`, `HasHit`/`HasMiss`, `Coherent`,
 `SelfPairing`, and the port-level Lawvere obstruction;
 `0.0.0.0.0.PreMark.lean` and `0.0.0.0.0.Mark.lean` own the reading and
@@ -3169,7 +3169,7 @@ Duplicate roots are rejected, not canonized; no new owner, no shim.
 
 ### Why the in-tree candidates are not a bottom
 
-- **`One.PreGenesis` bridge** (`lean4/One/0.1.PreGenesisBridge.lean`).
+- **`One.PreGenesis` bridge** (`lean4/AlephCore/0.1.PreGenesisBridge.lean`).
   **[VERIFIED-IN-TREE]** It defines
   `UnorderedOccurrence X := Quot (@SamePair X)` and uses `Quot.sound`;
   `funext` in `d2_initial`/`oneOcc_initial`/`licensed_induced_initial`;
@@ -3189,14 +3189,14 @@ Duplicate roots are rejected, not canonized; no new owner, no shim.
   previously omitted `receive`, `carrier_pair_has_unique_occurrence`,
   `d2_initial`, and `oneOcc_initial`. The census remains a named
   subset, not every declaration **[OPEN: full census]**.
-- **`One.«1.0.Core»`**. **[VERIFIED-IN-TREE]** Not `Init`-only: imports
+- **`AlephCore.«1.0.Core»`**. **[VERIFIED-IN-TREE]** Not `Init`-only: imports
   `Std.Data.HashMap`; classical completion uses `Classical.choice`,
   report fibers use `Quotient`/`Quotient.sound`. Compiled:
   `Kernel.total_factorization` and `Kernel.free_or_paid` depend on
   `[propext, Classical.choice, Quot.sound]`;
   `Kernel.O_blocks_factors` on no axioms. Canonical kernel owner, not
   a bottom; constructive and classical classes stay separate.
-- **`One.«1.1.Aleph»` / `One.«1.2.AlephIR»`**. **[VERIFIED-IN-TREE]**
+- **`AlephCore.«1.1.Aleph»` / `AlephCore.«1.2.AlephIR»`**. **[VERIFIED-IN-TREE]**
   Downstream imports; `Algebra.transport` uses `funext`/`propext`
   (compiled axiom set `[propext, Quot.sound]`), support-repair uses
   `Classical.byContradiction`. The AlephIR module
@@ -3288,7 +3288,7 @@ consolidation. It supersedes any earlier path named in dated entries
 above; those entries are the historical record and are not rewritten
 (the mechanical path update of this date is logged in
 `paper_change_log.md`). Full census, rename ledger, and receipts:
-`omega_engine_one_aleph_ir/CLEANUP_LEDGER_2026-12-25.md`.
+`omega_engine/alephir/cleanup_ledger_2026_12_25.md`.
 AuthorityEffect: None.
 
 **Canonical homes.**
@@ -3299,7 +3299,7 @@ AuthorityEffect: None.
   registered in `fm/lean/lakefile.toml` as library `AlephIR` (roots
   `DemandCheck`, `ExportIR`, `FiniteLiftObstruction`, `MarkedPartition`,
   `ReconstructIR`) and executable `aleph-demand-check`. No `.lean` file
-  remains under `omega_engine_one_aleph_ir/`.
+  remains under `omega_engine/alephir/`.
 - **AlephIR (Rust engine).** The crate `aleph-ir` (library `aleph_ir`,
   binary `aleph-ir`) now lives at **`src/alephir`**, renamed from its
   former two-level home under `src/aleph/`; the old path is gone and
@@ -3309,8 +3309,8 @@ AuthorityEffect: None.
   separation; errors travel as typed outcomes, and Python reaches the
   engine only through `aleph_ir/engine_client.py`, which locates the
   binary under `src/alephir/target/`.
-- **Application / oracle layer.** `omega_engine_one_aleph_ir/` remains
-  the application home: `README.md` and `CLAIM_LEDGER.md` are its
+- **Application / oracle layer.** `omega_engine/alephir/` remains
+  the application home: `README.md` and `claim_ledger.md` are its
   canonical documents, the Python package `aleph_ir/` is the
   oracle/controller layer, and `tests/` is its suite.
 
@@ -3346,7 +3346,7 @@ AuthorityEffect: None.
    package is retained whole and no module is deleted on this pass's
    evidence.
 
-**What this section does not establish.** That `omega_engine_one_aleph_ir/`
+**What this section does not establish.** That `omega_engine/alephir/`
 has been tightened to a few files — it has not: 183 files are inventoried
 in the cleanup ledger with per-directory dispositions, and the absorption
 of `distinctions/` and `docs/` into this paper and its claim ledger
@@ -3477,7 +3477,7 @@ family, of the coarsest-stable-quotient substance already owned for a
 single observation by claim AIR-C02 (paper proof; formalized by
 reference in `fm/lean/Aleph/0.2.3.1.2.ObservationalAdequacy.lean` and
 ANA-051 `PFP016FutureFaithfulness.lean`) and by DA-01
-(`One.Future.mergeable_greatest`, `futureReport_greatest_five`);
+(`AlephCore.Future.mergeable_greatest`, `futureReport_greatest_five`);
 `AlephIR.MarkedPartition.universal_coarsest` is the marked-partition
 instance. Those owners are cross-referenced, not copied.
 
@@ -3653,13 +3653,13 @@ imports it yet. That PR #1638's ANA-000 paper/ledger edits (the
 AlephIR-rename section) are merged: this section is separate from that
 one, and the two touch disjoint text.
 
-## Aleph IR consolidation from `omega_engine_one_aleph_ir/` (2026-12-25)
+## Aleph IR consolidation from `omega_engine/alephir/` (2026-12-25)
 
 AuthorityEffect: None. This section consolidates the main claims of the
-Aleph IR application tree (`omega_engine_one_aleph_ir/`, 166 files at
+Aleph IR application tree (`omega_engine/alephir/`, 166 files at
 main `72cce7d4`) into this paper. The full per-file census and verdict
-table is `docs/aleph_ir_consolidation_2026-12-25.md`. Claim statuses in
-the source tree's own `CLAIM_LEDGER.md` were treated as unearned until
+table is `docs/aleph_ir_consolidation_2026_12_25.md`. Claim statuses in
+the source tree's own `claim_ledger.md` were treated as unearned until
 rebuilt or re-run here; nothing was promoted on the strength of the
 source documents alone.
 
@@ -3737,8 +3737,8 @@ for the marked/probe setting; that is owed, not claimed.
 
 ### Disposition of the source claim ledger (IR-01..IR-19)
 
-The remaining claims of the source `CLAIM_LEDGER.md` (moved to
-`docs/aleph_ir_source/CLAIM_LEDGER.md`) are executable claims about the
+The remaining claims of the source `claim_ledger.md` (moved to
+`docs/aleph_ir_source/claim_ledger.md`) are executable claims about the
 Python package itself — pilot reproduction (IR-01), detector leads
 (IR-03..IR-06), inventory/index identity (IR-10, IR-11, IR-18, IR-19),
 export and evaluation (IR-12, IR-13), ball normal form (IR-17). They
@@ -3755,7 +3755,7 @@ pass; none beyond AIR-X01/AIR-X02 was rebuilt.
 
 ### What moved, what remains
 
-In this pass: all 73 non-Python files of `omega_engine_one_aleph_ir/`
+In this pass: all 73 non-Python files of `omega_engine/alephir/`
 (documents, ledgers, evidence, receipts, fixtures data) moved
 byte-identically to `docs/aleph_ir_source/` under this atlas entry,
 preserving relative paths, and were deleted from the source folder.
@@ -3768,7 +3768,7 @@ exists. The residual queue, in order, is: (Q1) move the 93 Python
 files to `code/aleph_ir/` under this entry, rewire internal path
 references to the new home, re-run the full suite plus the CP2/CP3/CP4
 replays at the new paths, and only then delete
-`omega_engine_one_aleph_ir/`; (Q2) re-run the strict pilot regression
+`omega_engine/alephir/`; (Q2) re-run the strict pilot regression
 (`tests/run_regression.py --strict`) against the moved evidence TSVs;
 (Q3) an aggregate `lake build AlephIR` receipt for this consolidation
 (NOT_RUN here; the standalone MarkedPartition compile above is the

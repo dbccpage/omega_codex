@@ -22,12 +22,12 @@ From the root package with Lean 4.33.0, build and run the differential audit.
 
 ```sh
 lake build 'Aleph.«0.8.1.0.4.LastLiteralReportReadout»'
-python3 -B omega_engine_one_aleph_ir/llr/differential_check.py
+python3 -B omega_engine/alephir/llr/differential_check.py
 ```
 
 The differential audit runs `llrOfRows` and `llrCheck` in Lean against the Python oracle. It also runs alternate Lean checker implementations and records an input that exposes each changed behavior. The same command prints axioms for the explicit public declarations in the three modules.
 
-See the [follow-up note](CODEX_FOLLOWUP.md) for flattened restriction and source binding, and the [follow-up receipt](evidence/receipt.v2.json) for exact source and evidence hashes.
+See the [follow-up note](codex_followup.md) for flattened restriction and source binding, and the [follow-up receipt](evidence/receipt.v2.json) for exact source and evidence hashes.
 
 ## Adversarial verification, milestone 1
 
@@ -76,9 +76,9 @@ Reproduce from the repository root with the pinned toolchain:
 
 ```sh
 lake build 'Aleph.«0.8.1.0.4.LastLiteralReportReadout»' 'Aleph.«0.8.1.0.5.LastLiteralCanonical»'
-python3 -B omega_engine_one_aleph_ir/llr/compiler_audit.py
-python3 -B omega_engine_one_aleph_ir/llr/canonical_check.py
-python3 -B omega_engine_one_aleph_ir/llr/differential_check.py
+python3 -B omega_engine/alephir/llr/compiler_audit.py
+python3 -B omega_engine/alephir/llr/canonical_check.py
+python3 -B omega_engine/alephir/llr/differential_check.py
 ```
 
 | Next obligation | Depends on | Acceptance |
@@ -112,7 +112,7 @@ the row-binding checker.
 
 ```sh
 lake build 'Aleph.«0.8.1.0.4.LastLiteralReportReadout»' 'Aleph.«0.8.1.0.6.OccurrenceSelection»' 'Aleph.«0.8.1.0.7.LastLiteralAppend»'
-python3 -B omega_engine_one_aleph_ir/llr/compiler_audit.py --composition
+python3 -B omega_engine/alephir/llr/compiler_audit.py --composition
 ```
 
 The compiler audit covers 26 project sources and 133 public declarations.

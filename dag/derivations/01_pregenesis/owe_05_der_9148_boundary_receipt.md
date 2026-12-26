@@ -6,7 +6,7 @@ In Lean, `receive_exact` and `received_event_exact` split on equality with the t
 
 The Rust integration tests enumerate all 65,793 byte strings of length zero through two and compare each classification with both a direct literal oracle and the Lean classification. Exactly one frame is accepted. The five longer controls cover trailing space, NUL, newline, a repeated mark, and leading space. The separate replay comparison checks the receipt alone and then prefixes it to the 365 bounded suffixes and 13 named fixtures. The Rust replay uses the independent DER-33 step oracle for the suffixes. The bounded set includes 97 accepted and 268 refused suffixes.
 
-The audit still requires a supplied boundary interface and frame. Licensing the association of the received mark with a supplied two-ended carrier or U0 remains OWE-05. DER-9143 specifies the conditional interpretation once that occurrence is supplied.
+The audit still requires a supplied boundary interface and frame. Licensing the association of the received mark with a supplied two-ended carrier or Unpointed remains OWE-05. DER-9143 specifies the conditional interpretation once that occurrence is supplied.
 
 ```powershell
 lake build +WitnessedDifference.BoundaryReceipt:olean

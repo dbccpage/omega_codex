@@ -24,11 +24,11 @@ Start with a supplied regime and a passage instrument. Read its compiled
 contexts at one registered position. The final two results change the
 question from identifying that position to identifying who answered here.
 -/
-namespace OmegaCodex.U1.Genesis
+namespace OmegaCodex.Genesis.Genesis
 
 open Derivation PrimitivePassage DiffInterface
-open OmegaCodex.U1.GenesisReadings OmegaCodex.U1.GenesisPassage
-open OmegaCodex.U1.GenesisRealization OmegaCodex.Cosmos.EncounterPerformance
+open OmegaCodex.Genesis.GenesisReadings OmegaCodex.Genesis.GenesisPassage
+open OmegaCodex.Genesis.GenesisRealization OmegaCodex.Cosmos.EncounterPerformance
 
 /-- The instrument returned by the archive's event interpreter, read at a
 position registered by the regime. The initial physical interpretation is supplied. -/
@@ -140,7 +140,7 @@ theorem reciprocal_from_genesis_iff {H L R : Type} (l r : Regime)
   apply (reciprocal_iff _ _ leftIndex rightIndex pairing leftAct rightAct here).trans
   simp only [same_from_genesis]
 
-open OmegaCodex.U1.LocalContactWarrant OmegaCodex.U1.FixedCueResponse
+open OmegaCodex.Genesis.LocalContactWarrant OmegaCodex.Genesis.FixedCueResponse
 
 /-- Even giving the recorder both complete grip records, every deterministic
 event encoding, passage replay and readout preserves the live/servo collision. -/
@@ -188,4 +188,4 @@ theorem pool_only :
     exact Bool.noConfusion (((warrantsAt_iff _ _ _).mp yes (alone .right) rfl).1)
 
 end Example
-end OmegaCodex.U1.Genesis
+end OmegaCodex.Genesis.Genesis

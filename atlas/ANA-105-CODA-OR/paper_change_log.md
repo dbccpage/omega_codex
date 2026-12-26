@@ -21,13 +21,13 @@ Verification results are recorded separately after execution; source edits alone
 
 --- yaml
 title: Omniversal Re-Presentation (CODA-OR) Change Log
-file_name: coda_or_change_log.md
+file_name: paper_change_log.md
 file_location: omega_engine/research/published/001_coda/
 status: Canonical
 authority_effect: None
 paper_id: CODA-OR
 canonical_version: v1.0 Pre-Print
-legacy_filename: coda_or.md
+legacy_filename: paper.md
 date: 2026-09-18
 ---
 
@@ -36,13 +36,13 @@ date: 2026-09-18
 * **OR-T10** is retyped from THEOREM / MECHANIZED to DECLARED POLICY / HALT GUARD, withdrawn in place. Its cited file never exhausted a budget, and the "> 3.0 s" figure belonged to one app configuration. The ledger now cites two `apps/coda` tests that do exhaust a budget, typed CHECKED-FINITE.
 * **OR-T9** loses its `apps/coda` citation, which tested empty-sieve refusal, a different property.
 * **OR-T4** gains an implementer note: check $d_1 d_0 = 0$ before scoring $\Gamma_2$.
-* `SHA256SUMS` and `MANIFEST.sha256` regenerated from the committed (LF) blobs. They were already stale for `coda_or.md` and `coda_or_claim_ledger.md` before this entry.
+* `SHA256SUMS` and `MANIFEST.sha256` regenerated from the committed (LF) blobs. They were already stale for `paper.md` and `paper_claim_ledger.md` before this entry.
 
 v1.0 Pre-Print (2026-09-18) — Deposit Audit Remediation & Claim Alignment
 -------------------------------------------------------------------------
 
-* **Claim Ledger Realignment:** Rebuilt active claim matrix in `coda_or_claim_ledger.md` directly around the manuscript's actual definitions (**OR-D1–OR-D4**) and eight theorem statements (**OR-T1–OR-T8**). Subsumed and moved legacy GTOR claims (GTOR-01 through GTOR-21) to an explicit Historical & Research Obligations appendix with No operational authority is conferred.
-* **Title & Metadata Normalization:** Re-anchored canonical package title to `Omniversal Re-Presentation (CODA-OR): Re-Presentations Transport Rules` (version `v1.0 Pre-Print`, status `first public preprint`), synchronizing `coda_or.md`, `coda_or.tex`, `zenodo_metadata.json`, `CITATION.cff`, `README.md`, and `pyproject.toml`.
+* **Claim Ledger Realignment:** Rebuilt active claim matrix in `paper_claim_ledger.md` directly around the manuscript's actual definitions (**OR-D1–OR-D4**) and eight theorem statements (**OR-T1–OR-T8**). Subsumed and moved legacy GTOR claims (GTOR-01 through GTOR-21) to an explicit Historical & Research Obligations appendix with No operational authority is conferred.
+* **Title & Metadata Normalization:** Re-anchored canonical package title to `Omniversal Re-Presentation (CODA-OR): Re-Presentations Transport Rules` (version `v1.0 Pre-Print`, status `first public preprint`), synchronizing `paper.md`, `coda_or.tex`, `zenodo_metadata.json`, `CITATION.cff`, `README.md`, and `pyproject.toml`.
 * **Target Binding Invariants:** Enforced strict target binding across `SupportArrow`, `SupportSieve`, and `ComparisonObject`: $\text{sieve.target} = \text{object.id}$ and $\forall u \in \text{arrows}, u.\text{target} = \text{object.id}$. Mismatched targets raise `ValueError` at construction.
 * **Figure Script Target Repair:** Fixed teaching fixture target mismatch in `generate_figures.py` where `sieve_valid` targeted `X_valid` while the object was named `X_cert`. Each fixture object now binds strictly to its own designated sieve target.
 * **Exact Rational Differential Matrix Entries:** Enforced scalar validation across all entries of $d_0$ and $d_1$ in `EnrichedEnvironment.__post_init__`, strictly raising `TypeError` on IEEE 754 floating point numbers, booleans, and sympy symbols.
@@ -58,7 +58,7 @@ v1.0 Pre-Print (2026-09-18) — Deposit Audit Remediation & Claim Alignment
 
 * Modernized primary monograph title to: `CODA-OR: Observer Relativity — Gluing criterion, pair compatibility, and observer-relative quotients` (version `v3.0.0`).
 * Excised legacy occurrences of "General Theory of Omniversal Representation", un-scoped "General Theory", and sweeping metaphysical claims. Clarified observer relativity, pair compatibility, and observer-relative quotients.
-* Reframed all 25 claims in `coda_or_claim_ledger.md` (GTOR-01 through GTOR-05 and all 20 body claims GTOR-1 through GTOR-21) with explicit hypotheses, proof mechanisms, precise defect bounds, and edge cases.
+* Reframed all 25 claims in `paper_claim_ledger.md` (GTOR-01 through GTOR-05 and all 20 body claims GTOR-1 through GTOR-21) with explicit hypotheses, proof mechanisms, precise defect bounds, and edge cases.
 * Verified zero-float adherence: strictly exact rational arithmetic (`sympy.Rational` / `fractions.Fraction`) across all defect classifications and quotient distances; floats strictly forbidden.
 * Resolved figure generation test collision with `importlib.util` isolated loading in `test_or_generate_figures.py`. Verified 100% clean test pass across all 23 tests in `mur/code` and `or/code`.
 
@@ -73,7 +73,7 @@ v1.0 Pre-Print (2026-09-18) — Deposit Audit Remediation & Claim Alignment
 v1.0 (2026-07-25) — CODA Omega Tower Normalization
 --------------------------------------------------
 
-* Standardized primary paper identity as `CODA-OR — Comparison Envelope` (legacy file: `coda_or.md`, $\Omega\mathfrak{O}$, Layer 3).
+* Standardized primary paper identity as `CODA-OR — Comparison Envelope` (legacy file: `paper.md`, $\Omega\mathfrak{O}$, Layer 3).
 * Established authority-support sieve $\operatorname{Supp}_{\mathsf{Auth}}(X) = \{u: A \to X \mid A \in \Omega_\chi, A \text{ has inhabited authority}, \chi_u \downarrow\}$.
 * Title explicitly uses *Comparison Envelope* over omniversal representation.
 * Consolidated in-body version history into this companion change log.

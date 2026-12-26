@@ -6,7 +6,7 @@ K(x) = position-equality report: first-occurrence labels (aleph_ir.obstruction
 K_P(x) here is only a membership mask; it is used with singleton P.
 For multiple named probes the CP3 marked report also preserves the probe name.
 
-Run: python3 omega_engine_one_aleph_ir/distinctions/counterexample.py from repository root.
+Run: python3 omega_engine/alephir/distinctions/counterexample.py from repository root.
 AuthorityEffect: None. Finite executable evidence only.
 """
 import itertools

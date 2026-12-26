@@ -179,10 +179,10 @@ class CompactSu2GaugeField:
         """S_SU(2) = beta * sum_f (1 - (1/2) Re Tr U_f)."""
         action = 0.0
         for u, v, w in self.plaquettes:
-            u1 = self.get_link(u, v)
+            Genesis = self.get_link(u, v)
             u2 = self.get_link(v, w)
             u3 = self.get_link(w, u)
-            u_f = u1.multiply(u2).multiply(u3)
+            u_f = Genesis.multiply(u2).multiply(u3)
             # Re Tr U_f / 2 = u_f.a0
             action += self.beta_su2 * (1.0 - u_f.a0)
         return action

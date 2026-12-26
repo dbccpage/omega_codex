@@ -60,7 +60,7 @@ Path abbreviations:
 - **Tag:** `Derived` + `Witnessed` (Settled in `9_oq01_to_oq04.lean:250-558` and `9_oq01_to_oq04_checks.py` `[1]`)
 - **Where recorded:** `B/wdp/bridge_reg.md:35` (`GEN-WDP-O01`), `B/wdp/programme.md:151-154` (`G1`), `A/code/derivation/general_refinement.py:1-120`, `7_adversary.md` Finding `F2`.
 - **What was unsettled:** As found in `7_adversary.md` `F2`, `3_regime_fields.md` and `3_regime_deletions.py` conflated three distinct second-stage cost formulas: `Minimality.lean`'s linear `aritySum` ($k$), `3_regime_deletions.py`'s single-hole context count ($k \cdot n^{k-1}$), and `B/genesis/paper.md:253-255`'s multi-hole context count ($\sum ((n+1)^k - n^k)$). All three are instances of a strictly increasing positive function $\phi(k)$ with $\phi(1) < \phi(k)$ for $k \ge 2$, which was checked in Python (`A/code/derivation/general_refinement.py`) but not in Lean 4 (`A/lean4/Derivation/Minimality.lean`).
-- **How it is settled (see §9.1):** `mu2_unique_general` (`9_oq01_to_oq04.lean:258-369`) and `mu2_unique_F_general` (`9_oq01_to_oq04.lean:374-475`) establish in Lean 4 (with zero `Classical.choice` and zero `sorry`) that for **any** weight function `φ : Nat → Nat` satisfying `∀ k, 2 ≤ k → φ 1 < φ k`, every 2-item valid separating response `[a, b]` on `R2L` (resp. `R2F`) with `phiSum φ [a, b] ≤ φ 1` yields a regime isomorphic to `U0` (resp. `U0F`). Concrete corollaries `mu2_unique_linear`, `mu2_unique_singleHole`, and `mu2_unique_multiHole` (`9_oq01_to_oq04.lean:541-558`) instantiate the theorem for all three cost formulas.
+- **How it is settled (see §9.1):** `mu2_unique_general` (`9_oq01_to_oq04.lean:258-369`) and `mu2_unique_F_general` (`9_oq01_to_oq04.lean:374-475`) establish in Lean 4 (with zero `Classical.choice` and zero `sorry`) that for **any** weight function `φ : Nat → Nat` satisfying `∀ k, 2 ≤ k → φ 1 < φ k`, every 2-item valid separating response `[a, b]` on `R2L` (resp. `R2F`) with `phiSum φ [a, b] ≤ φ 1` yields a regime isomorphic to `Unpointed` (resp. `U0F`). Concrete corollaries `mu2_unique_linear`, `mu2_unique_singleHole`, and `mu2_unique_multiHole` (`9_oq01_to_oq04.lean:541-558`) instantiate the theorem for all three cost formulas.
 
 ### 5. `OQ-05` — Multi-Round Closure Theorem in WDP (`GEN-WDP-O03` / `A21`)
 - **Tag:** `Derived` + `Witnessed` (`DER-08` + `DER-24`, settled in `lean/MinimalSeparation.lean:662-1394`, `../../../../../../lean4/DerivationSources/N01Pregenesis/Der19/Evidence/MinimalChain/N11Oq05ToOq08.lean`, and `11_oq05_to_oq08_checks.py` `[1]`; see §11.1)
@@ -104,7 +104,7 @@ Path abbreviations:
   3. If `a = .newDatum`, every choice of `b` leaves `s.insts = []`, contradicting `no_insts_no_separation` (`9_oq01_to_oq04.lean:87-89`).
   4. Thus `a = .newForm c` with $1 \le c$. Every choice of `b` except `b = .newInst f args` again leaves `s.insts = []`.
   5. For `a = .newForm c` and `b = .newInst f args`, `phiSum φ [a, b] = φ c`. The hypothesis `phiSum φ [a, b] ≤ φ 1` gives $\phi(c) \le \phi(1)$. By case analysis on $c < 2$ vs $2 \le c$: if $2 \le c$, the hypothesis `hφ c` gives $\phi(1) < \phi(c)$, contradicting $\phi(c) \le \phi(1)$; hence $c = 1$.
-  6. With $c = 1$, $f < 1$ forces $f = 0$ and `args.length = 1`, so `args = [x]`. On `R2L`, $x \in \{0, 1\}$ yields `U0` (`isoRefl U0`) or `U1` (`isoU1U0`). On `R2F`, $x \in \{0, 1, 2\}$, where $x = 0$ is excluded by `genesis_mark_not_separable` (`9_oq01_to_oq04.lean:229-236`) and $x \in \{1, 2\}$ yields `U0F` (`isoRefl U0F`) or `U2F` (`isoU2F_U0F`).
+  6. With $c = 1$, $f < 1$ forces $f = 0$ and `args.length = 1`, so `args = [x]`. On `R2L`, $x \in \{0, 1\}$ yields `Unpointed` (`isoRefl Unpointed`) or `U1` (`isoU1U0`). On `R2F`, $x \in \{0, 1, 2\}$, where $x = 0$ is excluded by `genesis_mark_not_separable` (`9_oq01_to_oq04.lean:229-236`) and $x \in \{1, 2\}$ yields `U0F` (`isoRefl U0F`) or `U2F` (`isoU2F_U0F`).
   7. All three concrete second-stage cost functions satisfy $\forall k \ge 2,\; \phi(1) < \phi(k)$ for $n \ge 1$:
      - `phiLinear k = k` (`phiLinear_strict`, `mu2_unique_linear`, `9_oq01_to_oq04.lean:489-492, 543-546`)
      - `phiSingleHole n k = k * n ^ (k - 1)` (`phiSingleHole_strict`, `mu2_unique_singleHole`, `9_oq01_to_oq04.lean:495-511, 548-552`)
@@ -175,15 +175,15 @@ Pasted output:
 ```text
 === [1] OQ-04: mu2_unique_general FOR STRICTLY INCREASING ARITY WEIGHTS ===
   Reading L (R2L): n=2, req=(0, 1), total 2-item separating responses (arity<=4) = 30
-    phiLinear(k) = k                    | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to U0: True)
-    phiSingleHole(n,k) = k*n^(k-1)      | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to U0: True)
-    phiMultiHole(n,k) = (n+1)^k - n^k   | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to U0: True)
-    phiCustom(k) = 1 if k==1 else 2     | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to U0: True)
+    phiLinear(k) = k                    | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to Unpointed: True)
+    phiSingleHole(n,k) = k*n^(k-1)      | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to Unpointed: True)
+    phiMultiHole(n,k) = (n+1)^k - n^k   | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to Unpointed: True)
+    phiCustom(k) = 1 if k==1 else 2     | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to Unpointed: True)
   Reading F (R2F): n=3, req=(1, 2), total 2-item separating responses (arity<=4) = 116
-    phiLinear(k) = k                    | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to U0: True)
-    phiSingleHole(n,k) = k*n^(k-1)      | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to U0: True)
-    phiMultiHole(n,k) = (n+1)^k - n^k   | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to U0: True)
-    phiCustom(k) = 1 if k==1 else 2     | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to U0: True)
+    phiLinear(k) = k                    | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to Unpointed: True)
+    phiSingleHole(n,k) = k*n^(k-1)      | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to Unpointed: True)
+    phiMultiHole(n,k) = (n+1)^k - n^k   | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to Unpointed: True)
+    phiCustom(k) = 1 if k==1 else 2     | strict_inc=True | min_phi=1 | minimizers=2 (arities=[1], all iso to Unpointed: True)
 
 === [2] OQ-03: 4-CONDITION CHARACTERIZATION OF 16 / 1024 MEMORY PACKETS ===
   Total packets (|M|=|I|=|O|=2): 1024

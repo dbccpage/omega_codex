@@ -1,7 +1,7 @@
 # Claim Ledger — The Continuum Shadow (CODA-CS)
 
 **Paper Key:** `coda_atlas/F005_coda/cs`  
-**Paper Identity:** `CODA-CS` (`coda_cs.md`, canonical version: `v1.2`)  
+**Paper Identity:** `CODA-CS` (`paper.md`, canonical version: `v1.2`)  
 
 This ledger catalogs the active mathematical claims and definitions of `CODA-CS` v1.2. Each claim is typed, with explicit governing hypotheses, paper section references, packaged Lean 4 formalization declarations, and Python verification tests.
 

@@ -558,8 +558,8 @@ class DomainEngine:
 
         # B_2: edges x faces
         b2 = [[0] * n2 for _ in range(n1)]
-        for k, (u0, u1, u2) in enumerate(faces):
-            boundary_terms = [(1, (u1, u2)), (-1, (u0, u2)), (1, (u0, u1))]
+        for k, (Unpointed, Genesis, u2) in enumerate(faces):
+            boundary_terms = [(1, (Genesis, u2)), (-1, (Unpointed, u2)), (1, (Unpointed, Genesis))]
             for sign, (src, dst) in boundary_terms:
                 if (src, dst) in e_idx:
                     b2[e_idx[(src, dst)]][k] += sign

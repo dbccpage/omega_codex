@@ -8,7 +8,7 @@ The literal real-valued specialization remains missing. The admitted field has a
 
 ## Preserved alternative branches
 
-PR #167 is draft because its DER-9125 and evidence paths collide with the canonical remote import. Its tested calculus and U0 integration are preserved at `a48036df15ec7a52f4e973450305e30f0f8d9656` on `codex/lggr-f2-ordered-field-calculus`. The separate activation implementation is preserved at `79ee79b056903d6a3ab08639c0ca713ff6c6aad3` on `codex/lggr-volume-i-f2-activation`. No files or branches are deleted.
+PR #167 is draft because its DER-9125 and evidence paths collide with the canonical remote import. Its tested calculus and Unpointed integration are preserved at `a48036df15ec7a52f4e973450305e30f0f8d9656` on `codex/lggr-f2-ordered-field-calculus`. The separate activation implementation is preserved at `79ee79b056903d6a3ab08639c0ca713ff6c6aad3` on `codex/lggr-volume-i-f2-activation`. No files or branches are deleted.
 
 Those alternatives include minimum, relative-derivative and arbitrary-polynomial extensions and additional generated comparison tables. They are not part of this canonical import, and the generated tables are not published-paper fixtures. This record keeps their locations and scope explicit; it does not relabel them as canonical DER-9125 or DER-9126 evidence.
 

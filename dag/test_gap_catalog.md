@@ -3386,7 +3386,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-#### `DER-805` — U0-APART-FIRST: Apartness-First Orbit, Tightness and Restricted Forcing
+#### `DER-805` — Unpointed-APART-FIRST: Apartness-First Orbit, Tightness and Restricted Forcing
 
 - **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 8 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
@@ -3425,7 +3425,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-#### `DER-806` — U0-APARTNESS-FIBRES: A Cotransitive Apartness Pair Can Fail Tightness
+#### `DER-806` — Unpointed-APARTNESS-FIBRES: A Cotransitive Apartness Pair Can Fail Tightness
 
 - **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
@@ -3464,7 +3464,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-#### `DER-807` — U0-QUANTUM-FORK: Half-Exchange and Coherence in Declared Carrier Models
+#### `DER-807` — Unpointed-QUANTUM-FORK: Half-Exchange and Coherence in Declared Carrier Models
 
 - **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 12 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
@@ -3503,7 +3503,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-#### `DER-808` — U0-HALF-EXCHANGE-EXTENSION: Four Places Attain Half-Exchange and Diagonal Retractions Lose Coherence
+#### `DER-808` — Unpointed-HALF-EXCHANGE-EXTENSION: Four Places Attain Half-Exchange and Diagonal Retractions Lose Coherence
 
 - **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 2 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
@@ -3542,7 +3542,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-#### `DER-809` — U0-LOCAL-DIFFERENCE: Local Difference, Specker Obstruction and Two-Table Gluing
+#### `DER-809` — Unpointed-LOCAL-DIFFERENCE: Local Difference, Specker Obstruction and Two-Table Gluing
 
 - **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 7 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
@@ -3581,7 +3581,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-#### `DER-810` — U0-CONTEXTUAL-MODELS: PR Support and Uniform Matching Marginals
+#### `DER-810` — Unpointed-CONTEXTUAL-MODELS: PR Support and Uniform Matching Marginals
 
 - **Layer**: `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 5 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
@@ -5894,7 +5894,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-#### `DER-811` — U0-REFLECTIVE: Host Presentations of U0 and the Reach Verdict Pair
+#### `DER-811` — Unpointed-REFLECTIVE: Host Presentations of Unpointed and the Reach Verdict Pair
 
 - **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 6 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
@@ -5933,7 +5933,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-#### `DER-812` — U0-REFLECTION-BRIDGES: The Proposition Readout Price and the Actual Reach Image
+#### `DER-812` — UNPOINTED-REFLECTION-BRIDGES: The Proposition Readout Price and the Actual Reach Image
 
 - **Layer**: `5_INTERNAL_METATHEORY` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 4 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
@@ -14684,7 +14684,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-#### `OWE-203` — R1-SUPPLIED-FREE-SINGLE-ORBIT: Supplied U0 Carrier and Free Single Orbit
+#### `OWE-203` — R1-SUPPLIED-FREE-SINGLE-ORBIT: Supplied Unpointed Carrier and Free Single Orbit
 
 - **Layer**: `0_HOST_AND_ADMISSIONS` | **Bucket**: `OWED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 0 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
@@ -14706,15 +14706,15 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Missing Unit Tests**:
 - [Adversary 1 - Formal Soundness] A fixture consumer can show which fields of the orbit it supplies.
-- [Adversary 2 - Mechanization] Check that excluding a selected end leaves the U0 admission intact.
+- [Adversary 2 - Mechanization] Check that excluding a selected end leaves the Unpointed admission intact.
 
 **Missing Integration Tests**:
 - [Adversary 1 - Formal Soundness] Check the admission edge at each registered consumer.
-- [Adversary 2 - Mechanization] Check the distinction between the supplied U0 admission and the historical oriented witness.
+- [Adversary 2 - Mechanization] Check the distinction between the supplied Unpointed admission and the historical oriented witness.
 
 **Missing End-to-End Tests**:
 - [Adversary 1 - Formal Soundness] Replay the DAG admission accounting from the floor through its comparisons.
-- [Adversary 2 - Mechanization] Check that the generated spine reports U0 as a supplied orbit.
+- [Adversary 2 - Mechanization] Check that the generated spine reports Unpointed as a supplied orbit.
 
 **Missing Mutation Tests**:
 - [Adversary 1 - Formal Soundness] Check rejection of a graph missing the orbit admission edge.
@@ -15724,7 +15724,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 **Independent adversarial review pending.**
 
-#### `DER-14100` — LEFT-TAIL-STAGE1-U0-MINIMALITY: Floor minimality of U0 inside the 14-bill R1 comparison class C_left_tail across Type-witnessed apartness, symmetric partner relations, cycle-descent bundles, and unary word rewrites
+#### `DER-14100` — LEFT-TAIL-STAGE1-Unpointed-MINIMALITY: Floor minimality of Unpointed inside the 14-bill R1 comparison class C_left_tail across Type-witnessed apartness, symmetric partner relations, cycle-descent bundles, and unary word rewrites
 
 - **Layer**: `1_PRE_SEAL_MARK_AND_TORSOR` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 35 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/src/checks/checks_g07/tests/test_left_tail_stage1.rs', 'code/rust/src/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs']`
@@ -68864,7 +68864,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-#### `DER-800` — U0-UNNAMED-STRUCTURE: A Free Single Orbit and the Price of Unordered Pointing
+#### `DER-800` — Unpointed-UNNAMED-STRUCTURE: A Free Single Orbit and the Price of Unordered Pointing
 
 - **Layer**: `1_MINIMAL_CHAIN_CORE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 15 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
@@ -68903,7 +68903,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-#### `DER-801` — U0-PRESENTATIONS: Presentations of U0 and Equivariant Map Classes
+#### `DER-801` — Unpointed-PRESENTATIONS: Presentations of Unpointed and Equivariant Map Classes
 
 - **Layer**: `1_MINIMAL_CHAIN_CORE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 5 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
@@ -68942,7 +68942,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-#### `DER-802` — U0-REBUILD: The Oriented Floor from a Selected End of U0
+#### `DER-802` — Unpointed-REBUILD: The Oriented Floor from a Selected End of Unpointed
 
 - **Layer**: `1_MINIMAL_CHAIN_CORE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 8 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
@@ -68981,7 +68981,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-#### `DER-803` — U0-ORIENTATION-PRICE: The Price of Per-Object Orientation in Prop
+#### `DER-803` — Unpointed-ORIENTATION-PRICE: The Price of Per-Object Orientation in Prop
 
 - **Layer**: `1_MINIMAL_CHAIN_CORE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 1 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
@@ -69020,7 +69020,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ---
 
-#### `DER-804` — U0-YARDSTICK: The Oriented Atom Test in the Declared Build Grammar
+#### `DER-804` — Unpointed-YARDSTICK: The Oriented Atom Test in the Declared Build Grammar
 
 - **Layer**: `1_MINIMAL_CHAIN_CORE` | **Bucket**: `DERIVED` | **Tripartite Status**: `NON_PERFECTED`
 - **Current Coverage**: 15 Lean theorems; Standalone Rust: `False`; Meta-Validation Only: `False`; Checks: `[]`
@@ -70602,7 +70602,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 
 ### Layer: 2_SYMMETRY_QUOTIENT_AND_LOGIC (1 Nodes)
 
-#### `DER-14102` — LEFT-TAIL-STAGE1-CHOICE-PRINCIPLE-PRICES: Choice, global decidable-equality, and generic RelUndone schema prices on U0 families and global Z/2-equivariant selector separations
+#### `DER-14102` — LEFT-TAIL-STAGE1-CHOICE-PRINCIPLE-PRICES: Choice, global decidable-equality, and generic RelUndone schema prices on Unpointed families and global Z/2-equivariant selector separations
 
 - **Layer**: `2_SYMMETRY_QUOTIENT_AND_LOGIC` | **Bucket**: `DERIVED` | **Tripartite Status**: `PERFECTED`
 - **Current Coverage**: 32 Lean theorems; Standalone Rust: `True`; Meta-Validation Only: `False`; Checks: `['code/rust/src/checks/checks_g07/tests/test_left_tail_stage1.rs', 'code/rust/src/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs']`
@@ -71935,19 +71935,19 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-9123` | `CONSTRUCTIVE-ORDERED-FIELD-SUPPORT` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 22 | NO | 0 | 2 | 2 | 0 | **4** |
 | `DER-9124` | `CONSTRUCTIVE-RATIONAL-ORDERED-FIELD-HOST` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 11 | NO | 0 | 2 | 2 | 0 | **4** |
 | `DER-372` | `WOLAND-FIRST-BINDING-MISMATCH` | `6_WDP_CANONICAL_REPLAY_AND_BRIDGE` | `PERFECTED` | 6 | NO | 2 | 2 | 2 | 2 | **8** |
-| `DER-800` | `U0-UNNAMED-STRUCTURE` | `1_MINIMAL_CHAIN_CORE` | `NON_PERFECTED` | 15 | NO | 2 | 2 | 2 | 2 | **8** |
-| `DER-801` | `U0-PRESENTATIONS` | `1_MINIMAL_CHAIN_CORE` | `NON_PERFECTED` | 5 | NO | 2 | 2 | 2 | 2 | **8** |
-| `DER-802` | `U0-REBUILD` | `1_MINIMAL_CHAIN_CORE` | `NON_PERFECTED` | 8 | NO | 2 | 2 | 2 | 2 | **8** |
-| `DER-803` | `U0-ORIENTATION-PRICE` | `1_MINIMAL_CHAIN_CORE` | `NON_PERFECTED` | 1 | NO | 2 | 2 | 2 | 2 | **8** |
-| `DER-804` | `U0-YARDSTICK` | `1_MINIMAL_CHAIN_CORE` | `NON_PERFECTED` | 15 | NO | 2 | 2 | 2 | 2 | **8** |
-| `DER-805` | `U0-APART-FIRST` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 8 | NO | 2 | 2 | 2 | 2 | **8** |
-| `DER-806` | `U0-APARTNESS-FIBRES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 1 | NO | 2 | 2 | 2 | 2 | **8** |
-| `DER-807` | `U0-QUANTUM-FORK` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 12 | NO | 2 | 2 | 2 | 2 | **8** |
-| `DER-808` | `U0-HALF-EXCHANGE-EXTENSION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 2 | NO | 2 | 2 | 2 | 2 | **8** |
-| `DER-809` | `U0-LOCAL-DIFFERENCE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 7 | NO | 2 | 2 | 2 | 2 | **8** |
-| `DER-810` | `U0-CONTEXTUAL-MODELS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 5 | NO | 2 | 2 | 2 | 2 | **8** |
-| `DER-811` | `U0-REFLECTIVE` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 6 | NO | 2 | 2 | 2 | 2 | **8** |
-| `DER-812` | `U0-REFLECTION-BRIDGES` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 4 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-800` | `Unpointed-UNNAMED-STRUCTURE` | `1_MINIMAL_CHAIN_CORE` | `NON_PERFECTED` | 15 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-801` | `Unpointed-PRESENTATIONS` | `1_MINIMAL_CHAIN_CORE` | `NON_PERFECTED` | 5 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-802` | `Unpointed-REBUILD` | `1_MINIMAL_CHAIN_CORE` | `NON_PERFECTED` | 8 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-803` | `Unpointed-ORIENTATION-PRICE` | `1_MINIMAL_CHAIN_CORE` | `NON_PERFECTED` | 1 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-804` | `Unpointed-YARDSTICK` | `1_MINIMAL_CHAIN_CORE` | `NON_PERFECTED` | 15 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-805` | `Unpointed-APART-FIRST` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 8 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-806` | `Unpointed-APARTNESS-FIBRES` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 1 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-807` | `Unpointed-QUANTUM-FORK` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 12 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-808` | `Unpointed-HALF-EXCHANGE-EXTENSION` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 2 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-809` | `Unpointed-LOCAL-DIFFERENCE` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 7 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-810` | `Unpointed-CONTEXTUAL-MODELS` | `4_LOCAL_GLOBAL_AND_L1_GEOMETRY` | `NON_PERFECTED` | 5 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-811` | `Unpointed-REFLECTIVE` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 6 | NO | 2 | 2 | 2 | 2 | **8** |
+| `DER-812` | `UNPOINTED-REFLECTION-BRIDGES` | `5_INTERNAL_METATHEORY` | `NON_PERFECTED` | 4 | NO | 2 | 2 | 2 | 2 | **8** |
 | `OWE-203` | `R1-SUPPLIED-FREE-SINGLE-ORBIT` | `0_HOST_AND_ADMISSIONS` | `NON_PERFECTED` | 0 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-9125` | `LOCAL-ORDERED-FIELD-CALCULUS` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 44 | NO | 2 | 2 | 2 | 2 | **8** |
 | `DER-9126` | `LGGR-F2-ACTIVATION-SCORE` | `3_FINITE_OBSTRUCTION_AND_GAUGE` | `PERFECTED` | 15 | NO | 2 | 2 | 2 | 3 | **9** |
@@ -74886,7 +74886,7 @@ Missing tests and existing tests are counted apart. An adversary item that names
 | `DER-13011` | `REASONING-CONTEXTUAL-INCONSISTENCY-AND-OBSTRUCTION-REFUSAL` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 7 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-13012` | `REASONING-JOINT-ERROR-COVARIANCE-AND-CUSTODY-LINEAGE` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 10 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-13013` | `REASONING-OMEGA-SOLVERS-NONLYING-TERMS-GATE-BENCHMARK` | `5_INTERNAL_METATHEORY` | `PERFECTED` | 2 | NO | 0 | 0 | 0 | 0 | **0** |
-| `DER-14100` | `LEFT-TAIL-STAGE1-U0-MINIMALITY` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 35 | NO | 0 | 0 | 0 | 0 | **0** |
+| `DER-14100` | `LEFT-TAIL-STAGE1-Unpointed-MINIMALITY` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 35 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-14101` | `LEFT-TAIL-STAGE1-FORMER-TWONESS-BOUNDARY` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 29 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-14102` | `LEFT-TAIL-STAGE1-CHOICE-PRINCIPLE-PRICES` | `2_SYMMETRY_QUOTIENT_AND_LOGIC` | `PERFECTED` | 32 | NO | 0 | 0 | 0 | 0 | **0** |
 | `DER-14200` | `UNIVERSES-STAGE2-TARSKI-CODE-UNIVERSE-TWONESS` | `1_PRE_SEAL_MARK_AND_TORSOR` | `PERFECTED` | 27 | NO | 0 | 0 | 0 | 0 | **0** |

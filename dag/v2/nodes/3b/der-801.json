@@ -34,7 +34,7 @@
   ],
   "bucket": "DERIVED",
   "claim_role": "characterization",
-  "code": "U0-PRESENTATIONS",
+  "code": "Unpointed-PRESENTATIONS",
   "defines_terms": [],
   "gate_status": "APPROVED",
   "holds_on": [
@@ -98,5 +98,5 @@
     "status": "CURRENT",
     "topic_review": "statement-reviewed"
   },
-  "title": "Presentations of U0 and Equivariant Map Classes"
+  "title": "Presentations of Unpointed and Equivariant Map Classes"
 }

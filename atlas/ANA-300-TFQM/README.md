@@ -1,6 +1,6 @@
 # Theory of Finite Quantum Mechanics
 
-Read the [integrated section](paper.md#which-records-survive-composition), the [Two Ships crosswalk](../000_general_relativity/docs/two_ships/consolidation_crosswalk.md) and the [finite QM and computing replay](ONE_PHYSICS.md).
+Read the [integrated section](paper.md#which-records-survive-composition), the [Two Ships crosswalk](../000_general_relativity/docs/two_ships/consolidation_crosswalk.md) and the [finite QM and computing replay](ALEPH_PHYSICS.md).
 
 **Author:** Jeremy H. Carroll  
 **Edition:** 1.2.0 (2026-12-09)  

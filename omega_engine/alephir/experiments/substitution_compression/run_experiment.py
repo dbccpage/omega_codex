@@ -33,7 +33,7 @@ CORPUS = HERE / "corpus"
 RESULTS = HERE / "results"
 RUST_BIN = Path(os.environ.get(
     "SUBST_RUST_BIN",
-    str(HERE.parents[2] / "src" / "alephir" / "target" / "release"
+    str(HERE.parents[3] / "src" / "alephir" / "target" / "release"
         / "aleph-ir-subst-verify")))
 DECODER_SOURCE = HERE / "subst.py"
 

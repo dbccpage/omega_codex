@@ -42,7 +42,7 @@ live in `code/multiway_causal_check.py`).
 
 Anchors in the root estate: `Computation.Rewriting` (`DER-182`),
 `WitnessedDifference.LocalToGlobalConfluence` (`DER-89`),
-`WitnessedDifference.OmegaOnePaths`, `Computation.R7DisjointInterchange`
+`WitnessedDifference.OmegaPaths`, `Computation.R7DisjointInterchange`
 (`OWE-350`), and `IMG-02`.
 
 Core Lean 4.33.0 only; zero Mathlib; axioms subset of `[propext, Quot.sound]`.

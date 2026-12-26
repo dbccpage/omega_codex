@@ -1,5 +1,5 @@
 import Init
-import One.«1.0.Core»
+import AlephCore.«1.0.Core»
 
 set_option autoImplicit false
 
@@ -11,7 +11,7 @@ makes the selected answer independent of the representative; reports outside
 the listed image return `none`.
 -/
 
-namespace One.Kernel
+namespace AlephCore.Kernel
 
 section Listed
 
@@ -155,7 +155,7 @@ theorem recon_unique [DecidableEq R]
   show some (need x₀) = f (pi x)
   rw [← hf x₀ hmem₀, heq]
 
-/-! ## Direct Bridges to `One.Kernel.{O, FiberConstant, Factors}` -/
+/-! ## Direct Bridges to `AlephCore.Kernel.{O, FiberConstant, Factors}` -/
 
 theorem fiberConstantOn_of_fiberConstant
     (xs : List X) (pi : Report X R) (need : Demand X Q)
@@ -170,7 +170,7 @@ theorem fiberConstant_iff_fiberConstantOn_complete
   ⟨fiberConstantOn_of_fiberConstant xs pi need,
    fun hc a b heq => hc a (complete a) b (complete b) heq⟩
 
-/-- Any `One.Kernel.O` witness inside `xs` blocks listed reconstruction. -/
+/-- Any `AlephCore.Kernel.O` witness inside `xs` blocks listed reconstruction. -/
 theorem o_blocks_recon [DecidableEq R]
     (xs : List X) (pi : Report X R) (need : Demand X Q)
     {a b : X} (ha : a ∈ xs) (hb : b ∈ xs) (hO : O pi need a b) :
@@ -224,7 +224,7 @@ section ReportBoundaryHarvest
 
 universe u v w z
 
-/-- Alias of `One.Kernel.RealizedFiber` matching the `ReportBoundary` naming. -/
+/-- Alias of `AlephCore.Kernel.RealizedFiber` matching the `ReportBoundary` naming. -/
 abbrev ReportQuotient {X : Type u} {R : Type v} (pi : Report X R) :=
   RealizedFiber pi
 
@@ -311,7 +311,7 @@ theorem apart_without_diagonal_no_distinct :
   ⟨fun _ _ => (), fun _ => False, fun h => h, rfl⟩
 
 /-- General `(C_R, S_R, C_Q, S_Q)` obstruction: what the report treats as the same,
-    the demand treats as non-same. `One.Kernel.O` is the equality specialization. -/
+    the demand treats as non-same. `AlephCore.Kernel.O` is the equality specialization. -/
 def RelO {X R Q VR VQ : Type}
     (CR : R → R → VR) (SR : VR → Prop)
     (CQ : Q → Q → VQ) (SQ : VQ → Prop)
@@ -334,17 +334,17 @@ theorem relO_blocks_respecting_factor
   rw [← hFac a, ← hFac b]
   exact hRespects (r a) (r b) hO.1
 
-end One.Kernel
+end AlephCore.Kernel
 
-#print axioms One.Kernel.listed_history_report_criterion
-#print axioms One.Kernel.recon_eq_none_iff
-#print axioms One.Kernel.o_blocks_recon
-#print axioms One.Kernel.listed_factor_on_image
-#print axioms One.Kernel.listed_factors_iff_fiberConstant
-#print axioms One.Kernel.shadow_quotient_descent_iff_fiber_invariance
-#print axioms One.Kernel.shadow_coarsening_cannot_repair_collision
-#print axioms One.Kernel.shadow_augmentation_must_separate_collision
-#print axioms One.Kernel.shadow_derived_augmentation_cannot_repair_collision
-#print axioms One.Kernel.distinct_of_receipts
-#print axioms One.Kernel.apart_without_diagonal_no_distinct
-#print axioms One.Kernel.relO_blocks_respecting_factor
+#print axioms AlephCore.Kernel.listed_history_report_criterion
+#print axioms AlephCore.Kernel.recon_eq_none_iff
+#print axioms AlephCore.Kernel.o_blocks_recon
+#print axioms AlephCore.Kernel.listed_factor_on_image
+#print axioms AlephCore.Kernel.listed_factors_iff_fiberConstant
+#print axioms AlephCore.Kernel.shadow_quotient_descent_iff_fiber_invariance
+#print axioms AlephCore.Kernel.shadow_coarsening_cannot_repair_collision
+#print axioms AlephCore.Kernel.shadow_augmentation_must_separate_collision
+#print axioms AlephCore.Kernel.shadow_derived_augmentation_cannot_repair_collision
+#print axioms AlephCore.Kernel.distinct_of_receipts
+#print axioms AlephCore.Kernel.apart_without_diagonal_no_distinct
+#print axioms AlephCore.Kernel.relO_blocks_respecting_factor

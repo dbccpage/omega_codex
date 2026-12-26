@@ -11,7 +11,7 @@ For the exact native judgment, the five model verdicts, and the two tree equatio
 ## Unique choice and binary selection
 
 This addresses the converse to
-`Unnamed.binary_selection_implies_unique_choice` from the U0 registration,
+`Unnamed.binary_selection_implies_unique_choice` from the Unpointed registration,
 at Omega Codex revision `9262b75c23ce3fd12315f6fb8117e0bebab42ca9`.
 Both repository principles quantify over index and output carriers in Lean
 `Type` (universe zero), with witnesses expressed in `Prop`.
@@ -199,7 +199,7 @@ pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 -ChoiceComparison
 ```
 
 The [Lean source](../../../../lean4/Owe200/ChoiceComparison.lean) imports the registered C2 definitions.
-The [axiom census](evidence/ChoiceComparison.axioms.txt) is checked after the U0 proof
+The [axiom census](evidence/ChoiceComparison.axioms.txt) is checked after the Unpointed proof
 and mutation replay.
 
 DER-16120 adds finite-domain selection, a propositional fork for EM and WLEM, and the diagonal obstruction to a Boolean selector with computably tracked data and classical predicates. The precise fragments and their relation to the full host are in the [derivation report](../../08_spine/ready_obligations_2026_11_20.md#owe-200--logic-of-finite-observations-and-the-host-model-question).

@@ -1,5 +1,5 @@
 import Init
-import One.«1.0.Core»
+import AlephCore.«1.0.Core»
 
 set_option autoImplicit false
 universe u

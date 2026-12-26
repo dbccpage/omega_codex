@@ -9,7 +9,7 @@ import subprocess
 import tempfile
 
 from .inventory import module_of, root_id_of
-from .one import Archive, ingest, sha
+from .expr_dag import Archive, ingest, sha
 
 
 def candidates(db, source, output, compiler, limit, retry_failed=False):

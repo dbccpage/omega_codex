@@ -2,7 +2,7 @@
 
 This is an AI-assisted mathematical, software and publication review. It is not
 journal acceptance, an independent referee report, or a proof of every program.
-The canonical manuscript is `projection_obstruction.md`; the six-page journal
+The canonical manuscript is `paper.md`; the six-page journal
 companion gives a focused account of the signed-cycle result. The external
 standalone receipt binds the exact ZIP tested after final assembly.
 

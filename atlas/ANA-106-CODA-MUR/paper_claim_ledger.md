@@ -1,6 +1,6 @@
 # Claim Ledger — CODA-MUR: Certified Representation Transport, Composition, and Irreversible Forgetting
 
-**Paper Identity:** `CODA-MUR` (`coda_mur.md`, canonical version: `v3.1.1`, date: `2026-09-28`)  
+**Paper Identity:** `CODA-MUR` (`paper.md`, canonical version: `v3.1.1`, date: `2026-09-28`)  
 
 This ledger catalogs every definition (MUR-D1–D3) and theorem (MUR-T1–T8) in `CODA-MUR` with exact hypotheses, formal Lean symbols, computational Python symbols and tests, verified status, and explicit non-claims. Legacy overclaims (bicategory theorems, cochain $d_1 d_0 = 0$ classification, and authority increase bounds) have been purged in alignment with the manuscript.
 

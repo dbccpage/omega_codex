@@ -13,7 +13,7 @@ from llr.differential_check import ROOT, HERE
 
 class LLRIntegrationTests(unittest.TestCase):
     def test_relocated_root_and_receipts(self):
-        self.assertEqual(ROOT / "omega_engine_one_aleph_ir/llr", HERE)
+        self.assertEqual(ROOT / "omega_engine" / "alephir" / "llr", HERE)
         self.assertTrue((ROOT / "lakefile.toml").is_file())
         for name in ("receipt.v1.json", "receipt.v2.json"):
             self.assertTrue((HERE / "evidence" / name).is_file())

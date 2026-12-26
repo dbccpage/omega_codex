@@ -37,7 +37,7 @@
   ],
   "bucket": "DERIVED",
   "claim_role": "characterization",
-  "code": "U0-REBUILD",
+  "code": "Unpointed-REBUILD",
   "defines_terms": [],
   "gate_status": "APPROVED",
   "holds_on": [
@@ -67,7 +67,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "Selecting an end gives the oriented relation from U0. For that selected end the C1 local bill, hence DER-102 pointed initiality, is equivalent to existence of decidable carrier equality. The Boolean fixture reproduces d2 and its initiality. The endpoint inequality, limits of the local bill and supply comparison with an embedded Boolean pair are replayed. DER-331 also has a directionless half-occurrence comparison.",
+  "statement": "Selecting an end gives the oriented relation from Unpointed. For that selected end the C1 local bill, hence DER-102 pointed initiality, is equivalent to existence of decidable carrier equality. The Boolean fixture reproduces d2 and its initiality. The endpoint inequality, limits of the local bill and supply comparison with an embedded Boolean pair are replayed. DER-331 also has a directionless half-occurrence comparison.",
   "statement_sha256": "209b77dca89ba59f24a3fe46dac0fb59c2c57501c21b2c2aa993158068d1cf6c",
   "status_detail": "LEAN4_VERIFIED",
   "subjects": [
@@ -106,5 +106,5 @@
     "status": "CURRENT",
     "topic_review": "statement-reviewed"
   },
-  "title": "The Oriented Floor from a Selected End of U0"
+  "title": "The Oriented Floor from a Selected End of Unpointed"
 }

@@ -1,6 +1,6 @@
 import Init
 import Std.Data.HashMap
-import One.«1.0.Core»
+import AlephCore.«1.0.Core»
 
 set_option autoImplicit false
 
@@ -8,7 +8,7 @@ set_option autoImplicit false
     LAYER II : `Aleph` — THE LEAN 4 DEVELOPMENT SYSTEM
 ============================================================================
 
-Terms (host, priced): downstream of `One.«1.0.Core»`, not a bottom.
+Terms (host, priced): downstream of `AlephCore.«1.0.Core»`, not a bottom.
 Imports `Std.Data.HashMap`; `Algebra.transport` uses `funext`/`propext`
 and the support-repair arguments use `Classical.byContradiction`
 (compiled census for `transport` at end of file). Finite constructive
@@ -578,7 +578,7 @@ structure LawfulLift {X : Type u} (S S' : Stage.{u, v} X) where
   forget_rep     : ∀ x, forget (S'.rep x) = S.rep x
 
 def Resolves {X : Type u} {Y : Type w} (need : X → Y) (S' : Stage.{u, v} X) : Prop :=
-  One.Kernel.FiberConstant S'.rep need
+  AlephCore.Kernel.FiberConstant S'.rep need
 
 structure ExtensionClass (X : Type u) (Y : Type w) (S : Stage.{u, v} X) (need : X → Y) where
   Admissible : (S' : Stage.{u, v} X) → LawfulLift S S' → Prop
@@ -691,8 +691,8 @@ theorem empty_expr_no_lawful_lift_to_unit :
 
 theorem counting_obstruction_at_stage {n : Nat}
     (S : Stage.{0, 0} (Fin (n + 1))) (hCnt : S.glyphCount = n) (hCap : HasCapacity id S) :
-    One.Kernel.ExistsPair S.rep (id : Fin (n + 1) → Fin (n + 1)) ∧
-    ¬ One.Kernel.Factors S.rep (id : Fin (n + 1) → Fin (n + 1)) ∧
+    AlephCore.Kernel.ExistsPair S.rep (id : Fin (n + 1) → Fin (n + 1)) ∧
+    ¬ AlephCore.Kernel.Factors S.rep (id : Fin (n + 1) → Fin (n + 1)) ∧
     ¬ Resolves (id : Fin (n + 1) → Fin (n + 1)) S := by
   rcases hCap with ⟨code, hInj⟩
   rcases fin_pigeonhole (fun i => ⟨(code (S.rep i)).val, Nat.lt_of_lt_of_eq (code (S.rep i)).isLt hCnt⟩) with
@@ -701,7 +701,7 @@ theorem counting_obstruction_at_stage {n : Nat}
     simpa using (Fin.ext_iff.mp hEq)
   have hCode : code (S.rep i) = code (S.rep j) := Fin.ext hCodeVals
   have hRep : S.rep i = S.rep j := hInj hCode
-  exact ⟨⟨i, j, hRep, hNe⟩, One.Kernel.O_blocks_factors ⟨hRep, hNe⟩, fun hRes => hNe (hRes i j hRep)⟩
+  exact ⟨⟨i, j, hRep, hNe⟩, AlephCore.Kernel.O_blocks_factors ⟨hRep, hNe⟩, fun hRes => hNe (hRes i j hRep)⟩
 
 def minimalCountingStep (n : Nat) (repS : Fin (n + 2) → Fin (n + 1)) :
     let S : Stage.{0, 0} (Fin (n + 2)) := ⟨n + 1, Fin (n + 1), repS⟩
@@ -1341,18 +1341,18 @@ theorem aggregate_replaceFirst {α : Type} [DecidableEq α] (c : α → Int) (ol
 
 /-- Graded depth certificates (from `GradedFactorization`). -/
 structure DepthReport (X R : Type) where
-  report : One.Kernel.Report X R
+  report : AlephCore.Kernel.Report X R
   depth : Nat
 structure DepthCert (X R Q : Type) where
   base : DepthReport X R
-  need : One.Kernel.Demand X Q
+  need : AlephCore.Kernel.Demand X Q
   a : X
   b : X
-  obstructs : One.Kernel.O base.report need a b
+  obstructs : AlephCore.Kernel.O base.report need a b
 
 theorem depthCert_blocks_factors {X R Q : Type} (c : DepthCert X R Q) :
-    ¬ One.Kernel.Factors c.base.report c.need :=
-  One.Kernel.O_blocks_factors c.obstructs
+    ¬ AlephCore.Kernel.Factors c.base.report c.need :=
+  AlephCore.Kernel.O_blocks_factors c.obstructs
 
 end Woland
 
@@ -1445,7 +1445,7 @@ theorem obstruction_is_class_relative :
 def lengthView (s : Stage) : Nat := s.length
 def containsB (s : Stage) : Bool := s.any (· == .b)
 
-theorem lengthView_obstructs_containsB : One.Kernel.O lengthView containsB [.a] [.b] :=
+theorem lengthView_obstructs_containsB : AlephCore.Kernel.O lengthView containsB [.a] [.b] :=
   ⟨rfl, by decide⟩
 
 end WordModel
@@ -1463,7 +1463,7 @@ theorem g3_not_transitive : D 10 11 = false ∧ D 11 12 = false ∧ D 10 12 = tr
 
 def contentOnly (x : Nat × Bool) : Bool := x.2
 def scopeOf (x : Nat × Bool) : Nat := x.1
-theorem scope_obstruction : One.Kernel.O contentOnly scopeOf (0, false) (1, false) :=
+theorem scope_obstruction : AlephCore.Kernel.O contentOnly scopeOf (0, false) (1, false) :=
   ⟨rfl, by decide⟩
 
 abbrev MemoryHistory := List Bool × Nat
@@ -1473,7 +1473,7 @@ def memoryReport (x : MemoryHistory) : List Bool × Bool :=
 def memoryA : MemoryHistory := ([false, true, true], 0)
 def memoryB : MemoryHistory := ([true, false, true], 1)
 
-theorem memory_obstruction : One.Kernel.O memoryReport Prod.fst memoryA memoryB :=
+theorem memory_obstruction : AlephCore.Kernel.O memoryReport Prod.fst memoryA memoryB :=
   ⟨rfl, by decide⟩
 
 structure TowerReport where
@@ -1490,7 +1490,7 @@ theorem triangle_no_vertex_potential :
   rintro ⟨a, b, c, h⟩; cases a <;> cases b <;> cases c <;> simp [Bool.xor] at h
 
 def silentReport (_ : Bool) : Bool := false
-theorem silent_obstruction : One.Kernel.O silentReport (id : Bool → Bool) false true :=
+theorem silent_obstruction : AlephCore.Kernel.O silentReport (id : Bool → Bool) false true :=
   ⟨rfl, by decide⟩
 
 structure RepairProblem (P : Type) where
@@ -1517,7 +1517,7 @@ namespace Auth
 def FactorsThrough {P R : Type} (report : P → R) (valid : P → Bool) (auth : R → Bool) : Prop :=
   ∀ p, auth (report p) = valid p
 def Adequate {P R : Type} (report : P → R) (valid : P → Bool) : Prop :=
-  One.Kernel.FiberConstant report valid
+  AlephCore.Kernel.FiberConstant report valid
 
 structure Packet where semanticBit : Bool
 def selfReceipt (_ : Packet) : Unit := ()
@@ -1525,7 +1525,7 @@ def toyValid (p : Packet) : Bool := p.semanticBit
 
 theorem self_receipt_blocks_authorization :
     ¬ ∃ auth : Unit → Bool, FactorsThrough selfReceipt toyValid auth :=
-  One.Kernel.O_blocks_factors (a := ⟨false⟩) (b := ⟨true⟩) ⟨rfl, by decide⟩
+  AlephCore.Kernel.O_blocks_factors (a := ⟨false⟩) (b := ⟨true⟩) ⟨rfl, by decide⟩
 
 theorem complete_receipt_decides_toy_contract : FactorsThrough toyValid toyValid id :=
   fun _ => rfl

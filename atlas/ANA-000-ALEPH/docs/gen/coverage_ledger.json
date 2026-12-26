@@ -207,7 +207,7 @@
     "dag": [
       "DER-05"
     ],
-    "lesson": "Genesis_Reconstruction.md#read-the-bridge-in-lean",
+    "lesson": "genesis_reconstruction.md#read-the-bridge-in-lean",
     "evidence": "verification/obs_descent_bridge.json",
     "owner_control_receipt": "../../../dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json",
     "teaching_prerequisites": [
@@ -646,7 +646,7 @@
       "decision": "Recreate the selected observer interface and reporting constructor. The class type and projection wrap Lean core. The lift wraps unaryFactor and the two general proof steps specialize maintained ZeroEquivalence theorems. Recover pointwise profile equality from PreMssn. Repackage it as an observer and specialize native unary descent for indexed tasks.",
       "disposition": "reconstructed_in_omega",
       "ambient_binders": "{X : Type u} {R : Type v} {Y : Type w}; indexed profiles use {I : Type v} {V : I → Type w} and independent task answers {A : Type s}.",
-      "lesson": "Genesis_Reconstruction.md#the-maintained-observer",
+      "lesson": "genesis_reconstruction.md#the-maintained-observer",
       "evidence": "verification/observation.json"
     },
     {
@@ -715,7 +715,7 @@
       "decision": "Check both translations and identify the setoid, projections, constancy, quotient lift and reporting constructor on frozen universes.",
       "disposition": "correspondence_verified",
       "ambient_binders": "{X R Y : Type 0}",
-      "lesson": "Genesis_Reconstruction.md#the-maintained-observer",
+      "lesson": "genesis_reconstruction.md#the-maintained-observer",
       "evidence": "verification/observation_compat.json"
     },
     {
@@ -768,7 +768,7 @@
       "disposition": "correspondence_verified",
       "ambient_binders": "{A : Type u} {I : Type v} {V : I → Type w} {S : Type s}",
       "comparison_verifier": "verify_archived_profiles.py",
-      "lesson": "Genesis_Reconstruction.md#what-the-archive-already-proved"
+      "lesson": "genesis_reconstruction.md#what-the-archive-already-proved"
     },
     {
       "repository": "omega_codex",
@@ -839,7 +839,7 @@
       "decision": "Reconstruct the specified decoder domains and controls.",
       "disposition": "reconstructed_in_omega",
       "ambient_binders": "See the per-declaration source signatures.",
-      "lesson": "Factor_Domains.md",
+      "lesson": "factor_domains.md",
       "story": "S1.2",
       "dag": [
         "DER-11",
@@ -881,7 +881,7 @@
       "decision": "Instantiate maintained results at the frozen Nat/list signatures.",
       "disposition": "correspondence_verified",
       "ambient_binders": "See the per-declaration source signatures.",
-      "lesson": "Factor_Domains.md",
+      "lesson": "factor_domains.md",
       "story": "S1.2",
       "dag": [
         "DER-11",
@@ -930,7 +930,7 @@
       "decision": "Compare the finite-list criterion and on/off-image controls in Nat; list order and the all-list criterion have separate stories.",
       "disposition": "correspondence_verified",
       "ambient_binders": "See the per-declaration source signatures.",
-      "lesson": "Factor_Domains.md",
+      "lesson": "factor_domains.md",
       "story": "S1.2",
       "dag": [
         "DER-11",
@@ -968,7 +968,7 @@
       "decision": "Recovered the arbitrary-image construction with its explicit choice and its separate uniqueness proof.",
       "disposition": "correspondence_verified",
       "ambient_binders": "See the per-declaration source signatures.",
-      "lesson": "Factor_Domains.md",
+      "lesson": "factor_domains.md",
       "story": "S1.2",
       "dag": [
         "DER-11",
@@ -1001,7 +1001,7 @@
       "decision": "Supply the constructive finite-list existence theorem.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "See the per-declaration source signatures.",
-      "lesson": "Factor_Domains.md",
+      "lesson": "factor_domains.md",
       "story": "S1.2",
       "dag": [
         "DER-11",
@@ -1037,7 +1037,7 @@
       "decision": "Supply the section-constructed factor and descend predicate.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "See the per-declaration source signatures.",
-      "lesson": "Factor_Domains.md",
+      "lesson": "factor_domains.md",
       "story": "S1.2",
       "dag": [
         "DER-11",
@@ -1113,7 +1113,7 @@
       "decision": "Specializes the maintained unary, binary and pairing criteria. Pulls the Boolean collapse fixture from the Genesis archive, formalizes its subsingleton bound and demonstrates the own versus cross distinction.",
       "disposition": "reconstructed_in_omega",
       "ambient_binders": "See the universe and variable declarations above the named proofs; the frozen observer takes Type 0 arguments.",
-      "lesson": "Observer_Pairs.md",
+      "lesson": "observer_pairs.md",
       "story": "S1.3",
       "dag": [
         "DER-16400",
@@ -1186,7 +1186,7 @@
       "decision": "Instantiates four literal frozen signatures and constructs the three-card StageMaps counterexample with an inhabited live subset.",
       "disposition": "correspondence_verified",
       "ambient_binders": "See the universe and variable declarations above the named proofs; the frozen observer takes Type 0 arguments.",
-      "lesson": "Observer_Pairs.md",
+      "lesson": "observer_pairs.md",
       "story": "S1.3",
       "dag": [
         "DER-16400",
@@ -1248,7 +1248,7 @@
       "decision": "Checked the archived comparison and four factorization statements at their literal signatures. Both copies have the same LF-normalized source digest.",
       "disposition": "correspondence_verified",
       "ambient_binders": "variable {X R Y Z : Type}; open DiffInterface",
-      "lesson": "Observer_Pairs.md",
+      "lesson": "observer_pairs.md",
       "story": "S1.3",
       "dag": [
         "DER-16400",
@@ -1309,7 +1309,7 @@
       "decision": "Checked the archived comparison and four factorization statements at their literal signatures. Both copies have the same LF-normalized source digest.",
       "disposition": "correspondence_verified",
       "ambient_binders": "variable {X R Y Z : Type}; open DiffInterface",
-      "lesson": "Observer_Pairs.md",
+      "lesson": "observer_pairs.md",
       "story": "S1.3",
       "dag": [
         "DER-16400",
@@ -1338,7 +1338,7 @@
       "decision": "Constructed the public StageMaps type with every field, including live-restricted zero_pres, in the compatibility target.",
       "disposition": "correspondence_verified",
       "ambient_binders": "variable {X R : Type}; StageMaps is a structure over an existing stage.",
-      "lesson": "Observer_Pairs.md",
+      "lesson": "observer_pairs.md",
       "story": "S1.3",
       "dag": [
         "DER-16400",
@@ -1367,7 +1367,7 @@
       "decision": "Constructed the public StageMaps type with every field, including live-restricted zero_pres, in the compatibility target.",
       "disposition": "correspondence_verified",
       "ambient_binders": "variable {X R : Type}; StageMaps is a structure over an existing stage.",
-      "lesson": "Observer_Pairs.md",
+      "lesson": "observer_pairs.md",
       "story": "S1.3",
       "dag": [
         "DER-16400",
@@ -1406,7 +1406,7 @@
       "decision": "Specialized each named proof at obsSetoid O.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "variable {α : Type u} {β : Type v} {γ : Type w} {η : Type z}",
-      "lesson": "Observer_Pairs.md",
+      "lesson": "observer_pairs.md",
       "story": "S1.3",
       "dag": [
         "DER-16400",
@@ -1583,7 +1583,7 @@
       "decision": "Reuses the signature owner and finite decoder, recovers missing archive proofs, and checks the named frozen signatures and function equality.",
       "disposition": "reconstructed_in_omega",
       "ambient_binders": "All binders appear in the per-declaration signatures.",
-      "lesson": "Relative_Compression.md",
+      "lesson": "relative_compression.md",
       "story": "S1.4",
       "dag": [
         "OWE-3568"
@@ -1680,7 +1680,7 @@
       "decision": "Reuses the signature owner and finite decoder, recovers missing archive proofs, and checks the named frozen signatures and function equality.",
       "disposition": "correspondence_verified",
       "ambient_binders": "All binders appear in the per-declaration signatures.",
-      "lesson": "Relative_Compression.md",
+      "lesson": "relative_compression.md",
       "story": "S1.4",
       "dag": [
         "OWE-3568"
@@ -1756,7 +1756,7 @@
       "decision": "Restated on the same represented domains and compared at the frozen types; the two recursive first-match functions are identified by a separate induction.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Specialized to Nat as in the statements. The frozen kernel observer belongs to DiffInterface.",
-      "lesson": "Relative_Compression.md",
+      "lesson": "relative_compression.md",
       "story": "S1.4",
       "dag": [
         "OWE-3568"
@@ -1831,7 +1831,7 @@
       "decision": "Restated on the same represented domains and compared at the frozen types; the two recursive first-match functions are identified by a separate induction.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Specialized to Nat as in the statements. The frozen kernel observer belongs to DiffInterface.",
-      "lesson": "Relative_Compression.md",
+      "lesson": "relative_compression.md",
       "story": "S1.4",
       "dag": [
         "OWE-3568"
@@ -1871,7 +1871,7 @@
       "decision": "Restated on the same represented domains and compared at the frozen types; the two recursive first-match functions are identified by a separate induction.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Specialized to Nat as in the statements. The frozen kernel observer belongs to DiffInterface.",
-      "lesson": "Relative_Compression.md",
+      "lesson": "relative_compression.md",
       "story": "S1.4",
       "dag": [
         "OWE-3568"
@@ -1911,7 +1911,7 @@
       "decision": "Restated on the same represented domains and compared at the frozen types; the two recursive first-match functions are identified by a separate induction.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Specialized to Nat as in the statements. The frozen kernel observer belongs to DiffInterface.",
-      "lesson": "Relative_Compression.md",
+      "lesson": "relative_compression.md",
       "story": "S1.4",
       "dag": [
         "OWE-3568"
@@ -1968,7 +1968,7 @@
       "decision": "Reused the registered signature owner in an opt-in Lake library and checked the representative function on all inputs.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "See the per-declaration source signatures.",
-      "lesson": "Relative_Compression.md",
+      "lesson": "relative_compression.md",
       "story": "S1.4",
       "dag": [
         "OWE-3568"
@@ -2047,7 +2047,7 @@
       "decision": "Reconstructs the loop, empty relation and collision controls and reuses the maintained inequality and isolated edge.",
       "disposition": "reconstructed_in_omega",
       "ambient_binders": "The native carrier and output have independent universe levels. Frozen signatures retain their original sorts.",
-      "lesson": "Primitive_Witness.md",
+      "lesson": "primitive_witness.md",
       "story": "S2.1",
       "dag": [
         "DER-01"
@@ -2108,7 +2108,7 @@
       "decision": "Type-checks the selected legacy statements and identifies the pointed candidate and its noncollapse consequence.",
       "disposition": "correspondence_verified",
       "ambient_binders": "The native carrier and output have independent universe levels. Frozen signatures retain their original sorts.",
-      "lesson": "Primitive_Witness.md",
+      "lesson": "primitive_witness.md",
       "story": "S2.1",
       "dag": [
         "DER-01"
@@ -2161,7 +2161,7 @@
       "decision": "Checks the pointed inequality, two independence controls and collision verdict at the frozen signature.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Named declarations retain their frozen Type and Fin 3 domains.",
-      "lesson": "Primitive_Witness.md",
+      "lesson": "primitive_witness.md",
       "story": "S2.1",
       "dag": [
         "DER-01"
@@ -2213,7 +2213,7 @@
       "decision": "Checks the pointed inequality, two independence controls and collision verdict at the frozen signature.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Named declarations retain their frozen Type and Fin 3 domains.",
-      "lesson": "Primitive_Witness.md",
+      "lesson": "primitive_witness.md",
       "story": "S2.1",
       "dag": [
         "DER-01"
@@ -2259,7 +2259,7 @@
       "decision": "Identifies candidate A with a related pair and global irreflexivity and derives its one-point noncollapse consequence.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Named declarations retain their frozen Type and Fin 3 domains.",
-      "lesson": "Primitive_Witness.md",
+      "lesson": "primitive_witness.md",
       "story": "S2.1",
       "dag": [
         "DER-01"
@@ -2305,7 +2305,7 @@
       "decision": "Identifies candidate A with a related pair and global irreflexivity and derives its one-point noncollapse consequence.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Named declarations retain their frozen Type and Fin 3 domains.",
-      "lesson": "Primitive_Witness.md",
+      "lesson": "primitive_witness.md",
       "story": "S2.1",
       "dag": [
         "DER-01"
@@ -2351,7 +2351,7 @@
       "decision": "Compares complement equivalence and the three-point obstruction, including all nine entries of the relation.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Named declarations retain their frozen Type and Fin 3 domains.",
-      "lesson": "Primitive_Witness.md",
+      "lesson": "primitive_witness.md",
       "story": "S2.1",
       "dag": [
         "DER-01"
@@ -2397,7 +2397,7 @@
       "decision": "Compares complement equivalence and the three-point obstruction, including all nine entries of the relation.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Named declarations retain their frozen Type and Fin 3 domains.",
-      "lesson": "Primitive_Witness.md",
+      "lesson": "primitive_witness.md",
       "story": "S2.1",
       "dag": [
         "DER-01"
@@ -2437,7 +2437,7 @@
       "decision": "Uses the maintained inequality and the exact characterization of the Boolean off-diagonal relation.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "See the named declarations and their original type binders.",
-      "lesson": "Primitive_Witness.md",
+      "lesson": "primitive_witness.md",
       "story": "S2.1",
       "dag": [
         "DER-01"
@@ -2482,7 +2482,7 @@
       "decision": "Uses the maintained obstruction quantifying over every setoid on this carrier.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "See the named declarations and their original type binders.",
-      "lesson": "Primitive_Witness.md",
+      "lesson": "primitive_witness.md",
       "story": "S2.1",
       "dag": [
         "DER-01"
@@ -2552,7 +2552,7 @@
       "decision": "Uses the maintained occurrence and initiality owners. Proves the occupied-orbit criterion and combines endpoint coverage with the triangle obstruction.",
       "disposition": "reconstructed_in_omega",
       "ambient_binders": "Each claim states its own terms; the triangle lives on Fin 3.",
-      "lesson": "Pointed_Occurrence.md",
+      "lesson": "pointed_occurrence.md",
       "story": "S2.2",
       "dag": [
         "DER-102"
@@ -2623,7 +2623,7 @@
       "decision": "Transports pointed maps in both directions, characterizes the frozen flip extension, and specializes successful token replay to two recorded distinct ends.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Each claim states its own terms; the triangle lives on Fin 3.",
-      "lesson": "Pointed_Occurrence.md",
+      "lesson": "pointed_occurrence.md",
       "story": "S2.2",
       "dag": [
         "DER-102"
@@ -2671,7 +2671,7 @@
       "decision": "Translates arbitrary objects and maps, preserving initiality in both directions.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen scopes and event grammar are retained.",
-      "lesson": "Pointed_Occurrence.md",
+      "lesson": "pointed_occurrence.md",
       "story": "S2.2",
       "dag": [
         "DER-102"
@@ -2718,7 +2718,7 @@
       "decision": "Translates arbitrary objects and maps, preserving initiality in both directions.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen scopes and event grammar are retained.",
-      "lesson": "Pointed_Occurrence.md",
+      "lesson": "pointed_occurrence.md",
       "story": "S2.2",
       "dag": [
         "DER-102"
@@ -2762,7 +2762,7 @@
       "decision": "Reuses the second-token theorem for a locally distinct recorded filling and reconstructs the swap-invariant classification.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen scopes and event grammar are retained.",
-      "lesson": "Pointed_Occurrence.md",
+      "lesson": "pointed_occurrence.md",
       "story": "S2.2",
       "dag": [
         "DER-102"
@@ -2806,7 +2806,7 @@
       "decision": "Reuses the second-token theorem for a locally distinct recorded filling and reconstructs the swap-invariant classification.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen scopes and event grammar are retained.",
-      "lesson": "Pointed_Occurrence.md",
+      "lesson": "pointed_occurrence.md",
       "story": "S2.2",
       "dag": [
         "DER-102"
@@ -2850,7 +2850,7 @@
       "decision": "Checks why the old pairwise orbit condition needs inhabitance to give the maintained occupied orbit.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen scopes and event grammar are retained.",
-      "lesson": "Pointed_Occurrence.md",
+      "lesson": "pointed_occurrence.md",
       "story": "S2.2",
       "dag": [
         "DER-102"
@@ -2894,7 +2894,7 @@
       "decision": "Checks why the old pairwise orbit condition needs inhabitance to give the maintained occupied orbit.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen scopes and event grammar are retained.",
-      "lesson": "Pointed_Occurrence.md",
+      "lesson": "pointed_occurrence.md",
       "story": "S2.2",
       "dag": [
         "DER-102"
@@ -2942,7 +2942,7 @@
       "decision": "Uses the maintained category and unique-map proof.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Named declarations use their own carrier and structure parameters.",
-      "lesson": "Pointed_Occurrence.md",
+      "lesson": "pointed_occurrence.md",
       "story": "S2.2",
       "dag": [
         "DER-102"
@@ -2980,7 +2980,7 @@
       "decision": "Specializes support to one occurrence and reuses its initiality.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Named declarations use their own carrier and structure parameters.",
-      "lesson": "Pointed_Occurrence.md",
+      "lesson": "pointed_occurrence.md",
       "story": "S2.2",
       "dag": [
         "DER-102"
@@ -3010,7 +3010,7 @@
       "decision": "Reuses the impossibility of filling an occupied port in Empty.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Named declarations use their own carrier and structure parameters.",
-      "lesson": "Pointed_Occurrence.md",
+      "lesson": "pointed_occurrence.md",
       "story": "S2.2",
       "dag": [
         "DER-102"
@@ -3048,7 +3048,7 @@
       "decision": "Uses the two-site licence obstruction alongside pointed initiality.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Named declarations use their own carrier and structure parameters.",
-      "lesson": "Pointed_Occurrence.md",
+      "lesson": "pointed_occurrence.md",
       "story": "S2.2",
       "dag": [
         "DER-102"
@@ -3086,7 +3086,7 @@
       "decision": "Establishes full endpoint coverage for the existing triangle and reuses the coloring obstruction.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Named declarations use their own carrier and structure parameters.",
-      "lesson": "Pointed_Occurrence.md",
+      "lesson": "pointed_occurrence.md",
       "story": "S2.2",
       "dag": [
         "DER-102"
@@ -3117,7 +3117,7 @@
       "decision": "Identifies the occupied-orbit structure that extends the frozen flip.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Named declarations use their own carrier and structure parameters.",
-      "lesson": "Pointed_Occurrence.md",
+      "lesson": "pointed_occurrence.md",
       "story": "S2.2",
       "dag": [
         "DER-102"
@@ -3173,7 +3173,7 @@
       "decision": "Specializes the maintained two-assignment decoder and general collision obstruction. Characterizes when two strictly deep indices exist.",
       "disposition": "reconstructed_in_omega",
       "ambient_binders": "The two-case model labels name the two inputs being compared.",
-      "lesson": "Report_Collision.md",
+      "lesson": "report_collision.md",
       "story": "S2.3",
       "dag": [
         "DER-04"
@@ -3230,7 +3230,7 @@
       "decision": "Binds the maintained criteria to the exact silent and counted records and the frozen chain profiles, restricting index recovery to the represented chain.",
       "disposition": "correspondence_verified",
       "ambient_binders": "The two-case model labels name the two inputs being compared.",
-      "lesson": "Report_Collision.md",
+      "lesson": "report_collision.md",
       "story": "S2.3",
       "dag": [
         "DER-04"
@@ -3270,7 +3270,7 @@
       "decision": "Compares the actual complete silent records and the counted refusal discipline at the two selected histories.",
       "disposition": "correspondence_verified",
       "ambient_binders": "The natural-number positions and the flat radius profiles are those of the frozen chain.",
-      "lesson": "Report_Collision.md",
+      "lesson": "report_collision.md",
       "story": "S2.3",
       "dag": [
         "DER-04"
@@ -3309,7 +3309,7 @@
       "decision": "Compares the actual complete silent records and the counted refusal discipline at the two selected histories.",
       "disposition": "correspondence_verified",
       "ambient_binders": "The natural-number positions and the flat radius profiles are those of the frozen chain.",
-      "lesson": "Report_Collision.md",
+      "lesson": "report_collision.md",
       "story": "S2.3",
       "dag": [
         "DER-04"
@@ -3345,7 +3345,7 @@
       "decision": "Uses the exact silent collision and the represented chain state.",
       "disposition": "correspondence_verified",
       "ambient_binders": "The natural-number positions and the flat radius profiles are those of the frozen chain.",
-      "lesson": "Report_Collision.md",
+      "lesson": "report_collision.md",
       "story": "S2.3",
       "dag": [
         "DER-04"
@@ -3381,7 +3381,7 @@
       "decision": "Uses the exact silent collision and the represented chain state.",
       "disposition": "correspondence_verified",
       "ambient_binders": "The natural-number positions and the flat radius profiles are those of the frozen chain.",
-      "lesson": "Report_Collision.md",
+      "lesson": "report_collision.md",
       "story": "S2.3",
       "dag": [
         "DER-04"
@@ -3419,7 +3419,7 @@
       "decision": "Reuses the equality of the sealed depth-two reports at positions 2 and 3.",
       "disposition": "correspondence_verified",
       "ambient_binders": "The natural-number positions and the flat radius profiles are those of the frozen chain.",
-      "lesson": "Report_Collision.md",
+      "lesson": "report_collision.md",
       "story": "S2.3",
       "dag": [
         "DER-04"
@@ -3457,7 +3457,7 @@
       "decision": "Reuses the equality of the sealed depth-two reports at positions 2 and 3.",
       "disposition": "correspondence_verified",
       "ambient_binders": "The natural-number positions and the flat radius profiles are those of the frozen chain.",
-      "lesson": "Report_Collision.md",
+      "lesson": "report_collision.md",
       "story": "S2.3",
       "dag": [
         "DER-04"
@@ -3504,7 +3504,7 @@
       "decision": "Uses the deep-pair collision to refute every on-chain position decoder on the stated bound.",
       "disposition": "correspondence_verified",
       "ambient_binders": "The natural-number positions and the flat radius profiles are those of the frozen chain.",
-      "lesson": "Report_Collision.md",
+      "lesson": "report_collision.md",
       "story": "S2.3",
       "dag": [
         "DER-04"
@@ -3551,7 +3551,7 @@
       "decision": "Uses the deep-pair collision to refute every on-chain position decoder on the stated bound.",
       "disposition": "correspondence_verified",
       "ambient_binders": "The natural-number positions and the flat radius profiles are those of the frozen chain.",
-      "lesson": "Report_Collision.md",
+      "lesson": "report_collision.md",
       "story": "S2.3",
       "dag": [
         "DER-04"
@@ -3601,7 +3601,7 @@
       "decision": "Reuses the exact decidability and two-assignment terms of the mirror decoder.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "The necessity proof is generic in the carrier, report and answer types.",
-      "lesson": "Report_Collision.md",
+      "lesson": "report_collision.md",
       "story": "S2.3",
       "dag": [
         "DER-04"
@@ -3639,7 +3639,7 @@
       "decision": "Uses generic necessity to rule out deterministic factorization for colliding reports.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "The necessity proof is generic in the carrier, report and answer types.",
-      "lesson": "Report_Collision.md",
+      "lesson": "report_collision.md",
       "story": "S2.3",
       "dag": [
         "DER-04"
@@ -3729,7 +3729,7 @@
       "decision": "Proves surjectivity, the exact reverse-refinement requirement and a two-section countermodel.",
       "disposition": "reconstructed_in_omega",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Stage_Refinement.md",
+      "lesson": "stage_refinement.md",
       "story": "S3.1",
       "dag": [
         "DER-05"
@@ -3776,7 +3776,7 @@
       "decision": "Compares the three gates, demanded pairs and quotient transport at the sealed signatures.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Stage_Refinement.md",
+      "lesson": "stage_refinement.md",
       "story": "S3.1",
       "dag": [
         "DER-05"
@@ -3821,7 +3821,7 @@
       "decision": "The stage adapter retains every field; demand obtains its two conclusions from separate fields.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Stage_Refinement.md",
+      "lesson": "stage_refinement.md",
       "story": "S3.1",
       "dag": [
         "DER-05"
@@ -3865,7 +3865,7 @@
       "decision": "The stage adapter retains every field; demand obtains its two conclusions from separate fields.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Stage_Refinement.md",
+      "lesson": "stage_refinement.md",
       "story": "S3.1",
       "dag": [
         "DER-05"
@@ -3899,7 +3899,7 @@
       "decision": "Compares the maintained observer transport to the original setoid transport on each quotient class.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Stage_Refinement.md",
+      "lesson": "stage_refinement.md",
       "story": "S3.1",
       "dag": [
         "DER-05"
@@ -3933,7 +3933,7 @@
       "decision": "Compares the maintained observer transport to the original setoid transport on each quotient class.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Stage_Refinement.md",
+      "lesson": "stage_refinement.md",
       "story": "S3.1",
       "dag": [
         "DER-05"
@@ -3967,7 +3967,7 @@
       "decision": "Promotes the reviewed proof body unchanged and verifies its public signatures and compiler dependencies.",
       "disposition": "correspondence_verified",
       "ambient_binders": "The seed uses Type 0. Its finite countermodel has carrier Fin 3. The bridge uses the archived signatures at Type 0.",
-      "lesson": "Closure_Continuation.md",
+      "lesson": "closure_continuation.md",
       "story": "S3.2",
       "dag": [
         "DER-16405"
@@ -4001,7 +4001,7 @@
       "decision": "Promotes the reviewed proof body unchanged and verifies its public signatures and compiler dependencies.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "The seed uses Type 0. Its finite countermodel has carrier Fin 3. The bridge uses the archived signatures at Type 0.",
-      "lesson": "Closure_Continuation.md",
+      "lesson": "closure_continuation.md",
       "story": "S3.2",
       "dag": [
         "DER-16405"
@@ -4080,7 +4080,7 @@
       "decision": "Promotes the reviewed proof body unchanged and verifies its public signatures and compiler dependencies.",
       "disposition": "correspondence_verified",
       "ambient_binders": "The seed uses Type 0. Its finite countermodel has carrier Fin 3. The bridge uses the archived signatures at Type 0.",
-      "lesson": "Closure_Continuation.md",
+      "lesson": "closure_continuation.md",
       "story": "S3.2",
       "dag": [
         "DER-16405"
@@ -4158,7 +4158,7 @@
       "decision": "Promotes the reviewed proof body unchanged and verifies its public signatures and compiler dependencies.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "The seed uses Type 0. Its finite countermodel has carrier Fin 3. The bridge uses the archived signatures at Type 0.",
-      "lesson": "Closure_Continuation.md",
+      "lesson": "closure_continuation.md",
       "story": "S3.2",
       "dag": [
         "DER-16405"
@@ -4227,7 +4227,7 @@
       "decision": "Constructs a same-carrier repair and transports the old obstruction under the displayed live, action and observation conditions.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "The seed uses Type 0. Its finite countermodel has carrier Fin 3. The bridge uses the archived signatures at Type 0.",
-      "lesson": "Closure_Continuation.md",
+      "lesson": "closure_continuation.md",
       "story": "S3.2",
       "dag": [
         "DER-16405"
@@ -4261,7 +4261,7 @@
       "decision": "Applies the named archived result to the reports before and after the three-point update.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Closure_Continuation.md",
+      "lesson": "closure_continuation.md",
       "story": "S3.2",
       "dag": [
         "DER-16405"
@@ -4294,7 +4294,7 @@
       "decision": "Applies the named archived result to the reports before and after the three-point update.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Closure_Continuation.md",
+      "lesson": "closure_continuation.md",
       "story": "S3.2",
       "dag": [
         "DER-16405"
@@ -4323,7 +4323,7 @@
       "decision": "Applies the named archived result to the reports before and after the three-point update.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Closure_Continuation.md",
+      "lesson": "closure_continuation.md",
       "story": "S3.2",
       "dag": [
         "DER-16405"
@@ -4352,7 +4352,7 @@
       "decision": "Applies the named archived result to the reports before and after the three-point update.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Closure_Continuation.md",
+      "lesson": "closure_continuation.md",
       "story": "S3.2",
       "dag": [
         "DER-16405"
@@ -4381,7 +4381,7 @@
       "decision": "Applies the named archived result to the reports before and after the three-point update.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Closure_Continuation.md",
+      "lesson": "closure_continuation.md",
       "story": "S3.2",
       "dag": [
         "DER-16405"
@@ -4410,7 +4410,7 @@
       "decision": "Applies the named archived result to the reports before and after the three-point update.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Closure_Continuation.md",
+      "lesson": "closure_continuation.md",
       "story": "S3.2",
       "dag": [
         "DER-16405"
@@ -4491,7 +4491,7 @@
       "decision": "Binds each walk to the exact path action and compares section existence with faithful network descent.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
-      "lesson": "Network_Fidelity.md",
+      "lesson": "network_fidelity.md",
       "story": "S3.3",
       "dag": [
         "DER-132"
@@ -4534,7 +4534,7 @@
       "decision": "Uses the specific four-label square walk and its moved and fixed ordered pairs.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
-      "lesson": "Network_Fidelity.md",
+      "lesson": "network_fidelity.md",
       "story": "S3.3",
       "dag": [
         "DER-132"
@@ -4582,7 +4582,7 @@
       "decision": "Realizes both pair-map inverse equations at the frozen totalization signature.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
-      "lesson": "Network_Fidelity.md",
+      "lesson": "network_fidelity.md",
       "story": "S3.3",
       "dag": [
         "DER-132"
@@ -4627,7 +4627,7 @@
       "decision": "Exhibits equal projections with different leftover bits to obstruct a total decoder.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
-      "lesson": "Network_Fidelity.md",
+      "lesson": "network_fidelity.md",
       "story": "S3.3",
       "dag": [
         "DER-132"
@@ -4668,7 +4668,7 @@
       "decision": "The four named operational results factor through support for the given history.",
       "disposition": "correspondence_verified",
       "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
-      "lesson": "Network_Fidelity.md",
+      "lesson": "network_fidelity.md",
       "story": "S3.3",
       "dag": [
         "DER-132"
@@ -4709,7 +4709,7 @@
       "decision": "The four named operational results factor through support for the given history.",
       "disposition": "correspondence_verified",
       "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
-      "lesson": "Network_Fidelity.md",
+      "lesson": "network_fidelity.md",
       "story": "S3.3",
       "dag": [
         "DER-132"
@@ -4747,7 +4747,7 @@
       "decision": "Distinguishes loss of the notes field from preservation of the four operational outputs.",
       "disposition": "correspondence_verified",
       "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
-      "lesson": "Network_Fidelity.md",
+      "lesson": "network_fidelity.md",
       "story": "S3.3",
       "dag": [
         "DER-132"
@@ -4785,7 +4785,7 @@
       "decision": "Distinguishes loss of the notes field from preservation of the four operational outputs.",
       "disposition": "correspondence_verified",
       "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
-      "lesson": "Network_Fidelity.md",
+      "lesson": "network_fidelity.md",
       "story": "S3.3",
       "dag": [
         "DER-132"
@@ -4820,7 +4820,7 @@
       "decision": "The enlarged support-and-notes report separates the pair.",
       "disposition": "correspondence_verified",
       "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
-      "lesson": "Network_Fidelity.md",
+      "lesson": "network_fidelity.md",
       "story": "S3.3",
       "dag": [
         "DER-132"
@@ -4855,7 +4855,7 @@
       "decision": "The enlarged support-and-notes report separates the pair.",
       "disposition": "correspondence_verified",
       "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
-      "lesson": "Network_Fidelity.md",
+      "lesson": "network_fidelity.md",
       "story": "S3.3",
       "dag": [
         "DER-132"
@@ -4893,7 +4893,7 @@
       "decision": "Fidelity path action uses the sealed bijections under composition and reversal.",
       "disposition": "correspondence_verified",
       "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
-      "lesson": "Network_Fidelity.md",
+      "lesson": "network_fidelity.md",
       "story": "S3.3",
       "dag": [
         "DER-132"
@@ -4931,7 +4931,7 @@
       "decision": "Fidelity path action uses the sealed bijections under composition and reversal.",
       "disposition": "correspondence_verified",
       "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
-      "lesson": "Network_Fidelity.md",
+      "lesson": "network_fidelity.md",
       "story": "S3.3",
       "dag": [
         "DER-132"
@@ -4973,7 +4973,7 @@
       "decision": "Constructs the exact scoped arrows and their two inverse proofs.",
       "disposition": "correspondence_verified",
       "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
-      "lesson": "Network_Fidelity.md",
+      "lesson": "network_fidelity.md",
       "story": "S3.3",
       "dag": [
         "DER-132"
@@ -5015,7 +5015,7 @@
       "decision": "Constructs the exact scoped arrows and their two inverse proofs.",
       "disposition": "correspondence_verified",
       "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
-      "lesson": "Network_Fidelity.md",
+      "lesson": "network_fidelity.md",
       "story": "S3.3",
       "dag": [
         "DER-132"
@@ -5061,7 +5061,7 @@
       "decision": "Transports a moved ordered pair into the archived obstruction to an injective network descent.",
       "disposition": "correspondence_verified",
       "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
-      "lesson": "Network_Fidelity.md",
+      "lesson": "network_fidelity.md",
       "story": "S3.3",
       "dag": [
         "DER-132"
@@ -5107,7 +5107,7 @@
       "decision": "Transports a moved ordered pair into the archived obstruction to an injective network descent.",
       "disposition": "correspondence_verified",
       "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
-      "lesson": "Network_Fidelity.md",
+      "lesson": "network_fidelity.md",
       "story": "S3.3",
       "dag": [
         "DER-132"
@@ -5141,7 +5141,7 @@
       "decision": "Each supplied observer edge gives a step in the generated index relation.",
       "disposition": "correspondence_verified",
       "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
-      "lesson": "Network_Fidelity.md",
+      "lesson": "network_fidelity.md",
       "story": "S3.3",
       "dag": [
         "DER-132"
@@ -5175,7 +5175,7 @@
       "decision": "Each supplied observer edge gives a step in the generated index relation.",
       "disposition": "correspondence_verified",
       "ambient_binders": "The archived translations and maintained heterogeneous examples use Type 0. Proofs about notes use the declared represented-world and event types.",
-      "lesson": "Network_Fidelity.md",
+      "lesson": "network_fidelity.md",
       "story": "S3.3",
       "dag": [
         "DER-132"
@@ -5245,7 +5245,7 @@
       "decision": "Proves both lawful histories at the empty regime and derives scheduled counters from actual demand transitions.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Supply_and_Demand.md",
+      "lesson": "supply_and_demand.md",
       "story": "S4.1",
       "dag": [
         "DER-16822"
@@ -5289,7 +5289,7 @@
       "decision": "Uses the event grammar and contextual derivability judgments.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Supply_and_Demand.md",
+      "lesson": "supply_and_demand.md",
       "story": "S4.1",
       "dag": [
         "DER-16822"
@@ -5332,7 +5332,7 @@
       "decision": "Uses the event grammar and contextual derivability judgments.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Supply_and_Demand.md",
+      "lesson": "supply_and_demand.md",
       "story": "S4.1",
       "dag": [
         "DER-16822"
@@ -5373,7 +5373,7 @@
       "decision": "Empty stores and bare supplies determine the inert case.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Supply_and_Demand.md",
+      "lesson": "supply_and_demand.md",
       "story": "S4.1",
       "dag": [
         "DER-16822"
@@ -5414,7 +5414,7 @@
       "decision": "Empty stores and bare supplies determine the inert case.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Supply_and_Demand.md",
+      "lesson": "supply_and_demand.md",
       "story": "S4.1",
       "dag": [
         "DER-16822"
@@ -5447,7 +5447,7 @@
       "decision": "Hole substitution exposes mentions in recorded instances. The Ignition criterion specializes the result to a fresh datum.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Supply_and_Demand.md",
+      "lesson": "supply_and_demand.md",
       "story": "S4.1",
       "dag": [
         "DER-16822"
@@ -5480,7 +5480,7 @@
       "decision": "Hole substitution exposes mentions in recorded instances. The Ignition criterion specializes the result to a fresh datum.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Supply_and_Demand.md",
+      "lesson": "supply_and_demand.md",
       "story": "S4.1",
       "dag": [
         "DER-16822"
@@ -5513,7 +5513,7 @@
       "decision": "A duplicate token erases to a bare supply under the actual erasure simulation.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Supply_and_Demand.md",
+      "lesson": "supply_and_demand.md",
       "story": "S4.1",
       "dag": [
         "DER-16822"
@@ -5546,7 +5546,7 @@
       "decision": "A duplicate token erases to a bare supply under the actual erasure simulation.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Supply_and_Demand.md",
+      "lesson": "supply_and_demand.md",
       "story": "S4.1",
       "dag": [
         "DER-16822"
@@ -5583,7 +5583,7 @@
       "decision": "Setwise agreement of instance membership transports mentions and contextual collapse.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Supply_and_Demand.md",
+      "lesson": "supply_and_demand.md",
       "story": "S4.1",
       "dag": [
         "DER-16822"
@@ -5620,7 +5620,7 @@
       "decision": "Setwise agreement of instance membership transports mentions and contextual collapse.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Supply_and_Demand.md",
+      "lesson": "supply_and_demand.md",
       "story": "S4.1",
       "dag": [
         "DER-16822"
@@ -5653,7 +5653,7 @@
       "decision": "Ignition imports its replay composition lemmas. This slice reuses the dependency and reviews replayE_suffix.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Supply_and_Demand.md",
+      "lesson": "supply_and_demand.md",
       "story": "S4.1",
       "dag": [
         "DER-16822"
@@ -5686,7 +5686,7 @@
       "decision": "Ignition imports its replay composition lemmas. This slice reuses the dependency and reviews replayE_suffix.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Supply_and_Demand.md",
+      "lesson": "supply_and_demand.md",
       "story": "S4.1",
       "dag": [
         "DER-16822"
@@ -5759,7 +5759,7 @@
       "decision": "The selected inertia, mention and block results bound the lesson. The constructed history permits growth under the stated Good invariant.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Supply_and_Demand.md",
+      "lesson": "supply_and_demand.md",
       "story": "S4.1",
       "dag": [
         "DER-16822"
@@ -5832,7 +5832,7 @@
       "decision": "The selected inertia, mention and block results bound the lesson. The constructed history permits growth under the stated Good invariant.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Supply_and_Demand.md",
+      "lesson": "supply_and_demand.md",
       "story": "S4.1",
       "dag": [
         "DER-16822"
@@ -5891,7 +5891,7 @@
       "decision": "step_demand accepts one supplied ticket. run_budget is a separate recursion. The new drive_budget proof relates them for a given resubmission policy.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Supply_and_Demand.md",
+      "lesson": "supply_and_demand.md",
       "story": "S4.1",
       "dag": [
         "DER-16822"
@@ -5950,7 +5950,7 @@
       "decision": "step_demand accepts one supplied ticket. run_budget is a separate recursion. The new drive_budget proof relates them for a given resubmission policy.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Supply_and_Demand.md",
+      "lesson": "supply_and_demand.md",
       "story": "S4.1",
       "dag": [
         "DER-16822"
@@ -5986,7 +5986,7 @@
         },
         "OmegaCodexEschaton.ResponsePrices.minimum_classes": {
           "line": 65,
-          "source_signature": "theorem minimum_classes (δ : List Item) (hn : δ.length = 2) (hp : aritySum δ = 1) :\n    (validResponse R2L 0 1 δ →\n      ∃ s, applyDelta R2L δ = some s ∧ Nonempty (Iso s U0)) ∧\n    (validResponse R2F 1 2 δ →\n      ∃ s, applyDelta R2F δ = some s ∧ Nonempty (Iso s U0F))"
+          "source_signature": "theorem minimum_classes (δ : List Item) (hn : δ.length = 2) (hp : aritySum δ = 1) :\n    (validResponse R2L 0 1 δ →\n      ∃ s, applyDelta R2L δ = some s ∧ Nonempty (Iso s Unpointed)) ∧\n    (validResponse R2F 1 2 δ →\n      ∃ s, applyDelta R2F δ = some s ∧ Nonempty (Iso s U0F))"
         },
         "OmegaCodexEschaton.ResponsePrices.outside_fails": {
           "line": 76,
@@ -6015,7 +6015,7 @@
       "decision": "Proves a componentwise floor, explicit attainments, classification and round bound on their stated terms.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Response_Prices.md",
+      "lesson": "response_prices.md",
       "story": "S4.2",
       "dag": [
         "DER-16534"
@@ -6050,7 +6050,7 @@
       "decision": "Fresh mark supplies a response under well-formedness and prior separated requirements.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Response_Prices.md",
+      "lesson": "response_prices.md",
       "story": "S4.2",
       "dag": [
         "DER-16534"
@@ -6084,7 +6084,7 @@
       "decision": "Fresh mark supplies a response under well-formedness and prior separated requirements.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Response_Prices.md",
+      "lesson": "response_prices.md",
       "story": "S4.2",
       "dag": [
         "DER-16534"
@@ -6131,7 +6131,7 @@
         },
         "Derivation.mu2_unique": {
           "line": 371,
-          "source_signature": "theorem mu2_unique (a b : Item) (hval : validResponse R2L 0 1 [a, b])\n    (har : aritySum [a, b] ≤ 1) :\n    ∃ s, applyDelta R2L [a, b] = some s ∧ Nonempty (Iso s U0)"
+          "source_signature": "theorem mu2_unique (a b : Item) (hval : validResponse R2L 0 1 [a, b])\n    (har : aritySum [a, b] ≤ 1) :\n    ∃ s, applyDelta R2L [a, b] = some s ∧ Nonempty (Iso s Unpointed)"
         }
       },
       "holds_on": [
@@ -6142,7 +6142,7 @@
       "decision": "Establishes the item floor, the unbounded positive-arity family in L and the two-item low-arity L classification.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Response_Prices.md",
+      "lesson": "response_prices.md",
       "story": "S4.2",
       "dag": [
         "DER-16534"
@@ -6189,7 +6189,7 @@
         },
         "Derivation.mu2_unique": {
           "line": 371,
-          "source_signature": "theorem mu2_unique (a b : Item) (hval : validResponse R2L 0 1 [a, b])\n    (har : aritySum [a, b] ≤ 1) :\n    ∃ s, applyDelta R2L [a, b] = some s ∧ Nonempty (Iso s U0)"
+          "source_signature": "theorem mu2_unique (a b : Item) (hval : validResponse R2L 0 1 [a, b])\n    (har : aritySum [a, b] ≤ 1) :\n    ∃ s, applyDelta R2L [a, b] = some s ∧ Nonempty (Iso s Unpointed)"
         }
       },
       "holds_on": [
@@ -6200,7 +6200,7 @@
       "decision": "Establishes the item floor, the unbounded positive-arity family in L and the two-item low-arity L classification.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Response_Prices.md",
+      "lesson": "response_prices.md",
       "story": "S4.2",
       "dag": [
         "DER-16534"
@@ -6246,7 +6246,7 @@
       "decision": "Classifies F at the lowest two-component bill and rules out marking the outside datum.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Response_Prices.md",
+      "lesson": "response_prices.md",
       "story": "S4.2",
       "dag": [
         "DER-16534"
@@ -6292,7 +6292,7 @@
       "decision": "Classifies F at the lowest two-component bill and rules out marking the outside datum.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Response_Prices.md",
+      "lesson": "response_prices.md",
       "story": "S4.2",
       "dag": [
         "DER-16534"
@@ -6331,7 +6331,7 @@
       "decision": "Deletes rule items from a valid response to this separation task, with strictly fewer items when one was present.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Response_Prices.md",
+      "lesson": "response_prices.md",
       "story": "S4.2",
       "dag": [
         "DER-16534"
@@ -6370,7 +6370,7 @@
       "decision": "Deletes rule items from a valid response to this separation task, with strictly fewer items when one was present.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Response_Prices.md",
+      "lesson": "response_prices.md",
       "story": "S4.2",
       "dag": [
         "DER-16534"
@@ -6416,7 +6416,7 @@
       "decision": "Fresh successful rounds over a fixed datum count use distinct available pairs.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Response_Prices.md",
+      "lesson": "response_prices.md",
       "story": "S4.2",
       "dag": [
         "DER-16534"
@@ -6462,7 +6462,7 @@
       "decision": "Fresh successful rounds over a fixed datum count use distinct available pairs.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Response_Prices.md",
+      "lesson": "response_prices.md",
       "story": "S4.2",
       "dag": [
         "DER-16534"
@@ -6530,7 +6530,7 @@
       "decision": "Exhibits one distinct pair of deep positions blind to all readers of that window.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "story": "S4.3",
       "dag": [
         "DER-24263"
@@ -6572,7 +6572,7 @@
       "decision": "Reuses the maintained reader-independent pair of equal windows and the deep-interior locality criterion.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "story": "S4.3",
       "dag": [
         "DER-24263"
@@ -6610,7 +6610,7 @@
       "decision": "Functions on identified inputs agree.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "story": "S4.3",
       "dag": [
         "DER-24263"
@@ -6648,7 +6648,7 @@
       "decision": "Functions on identified inputs agree.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "story": "S4.3",
       "dag": [
         "DER-24263"
@@ -6681,7 +6681,7 @@
       "decision": "Bounds a strictly increasing bounded list of readings and counts unordered pairs.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "story": "S4.3",
       "dag": [
         "DER-24263"
@@ -6714,7 +6714,7 @@
       "decision": "Bounds a strictly increasing bounded list of readings and counts unordered pairs.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "story": "S4.3",
       "dag": [
         "DER-24263"
@@ -6747,7 +6747,7 @@
       "decision": "A bijection transports supplied decidable counts; the constant renaming loses a distinction.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "story": "S4.3",
       "dag": [
         "DER-24263"
@@ -6780,7 +6780,7 @@
       "decision": "A bijection transports supplied decidable counts; the constant renaming loses a distinction.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "story": "S4.3",
       "dag": [
         "DER-24263"
@@ -6813,7 +6813,7 @@
       "decision": "Counts on matched candidate lists transport. The least labelled eligible pair can change.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "story": "S4.3",
       "dag": [
         "DER-24263"
@@ -6846,7 +6846,7 @@
       "decision": "Counts on matched candidate lists transport. The least labelled eligible pair can change.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "story": "S4.3",
       "dag": [
         "DER-24263"
@@ -6877,7 +6877,7 @@
       "decision": "B+1 bounded indices in B codes have a collision.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "story": "S4.3",
       "dag": [
         "DER-24263"
@@ -6908,7 +6908,7 @@
       "decision": "B+1 bounded indices in B codes have a collision.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "story": "S4.3",
       "dag": [
         "DER-24263"
@@ -6946,7 +6946,7 @@
       "decision": "Global Nat-valued local readers collide beyond the colour-window threshold.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "story": "S4.3",
       "dag": [
         "DER-24263"
@@ -6984,7 +6984,7 @@
       "decision": "Global Nat-valued local readers collide beyond the colour-window threshold.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "story": "S4.3",
       "dag": [
         "DER-24263"
@@ -7025,7 +7025,7 @@
       "decision": "Supplied slots permit distinct witnesses, residuals and reversal operations.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "story": "S4.3",
       "dag": [
         "DER-24263"
@@ -7066,7 +7066,7 @@
       "decision": "Supplied slots permit distinct witnesses, residuals and reversal operations.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "story": "S4.3",
       "dag": [
         "DER-24263"
@@ -7101,7 +7101,7 @@
       "decision": "`skew_not_relAssoc` supplies a relation where the two bracketings disagree. `noneCompose` lacks composites and `allCompose` can have several. Endpoint types and the composition relation are supplied.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "story": "S4.3",
       "dag": [
         "DER-24263"
@@ -7136,7 +7136,7 @@
       "decision": "`skew_not_relAssoc` supplies a relation where the two bracketings disagree. `noneCompose` lacks composites and `allCompose` can have several. Endpoint types and the composition relation are supplied.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "story": "S4.3",
       "dag": [
         "DER-24263"
@@ -7174,7 +7174,7 @@
       "decision": "`colObs` reuses the declared column reader in `ContactBridge`. Its zero relation identifies exactly the quotient classes and its difference descends on those classes.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "story": "S4.3",
       "dag": [
         "DER-24263"
@@ -7212,7 +7212,7 @@
       "decision": "`colObs` reuses the declared column reader in `ContactBridge`. Its zero relation identifies exactly the quotient classes and its difference descends on those classes.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "story": "S4.3",
       "dag": [
         "DER-24263"
@@ -7246,7 +7246,7 @@
       "decision": "`renameForms_gf` inverts a bounded form-index bijection. `renameForms_arity` transports the arity entry at the renamed index.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "story": "S4.3",
       "dag": [
         "DER-24263"
@@ -7280,7 +7280,7 @@
       "decision": "`renameForms_gf` inverts a bounded form-index bijection. `renameForms_arity` transports the arity entry at the renamed index.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "story": "S4.3",
       "dag": [
         "DER-24263"
@@ -7309,7 +7309,7 @@
       "decision": "`collapsed_renameDataForm` transports a contextual collapse judgment under explicit data and form actions.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "story": "S4.3",
       "dag": [
         "DER-24263"
@@ -7338,7 +7338,7 @@
       "decision": "`collapsed_renameDataForm` transports a contextual collapse judgment under explicit data and form actions.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "story": "S4.3",
       "dag": [
         "DER-24263"
@@ -7367,7 +7367,7 @@
       "decision": "`Iso.of_components` constructs the identity-map isomorphism from equal data and form fields, equal store memberships and ordered requirements. The proof is a Type-valued definition.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "story": "S4.3",
       "dag": [
         "DER-24263"
@@ -7396,7 +7396,7 @@
       "decision": "`Iso.of_components` constructs the identity-map isomorphism from equal data and form fields, equal store memberships and ordered requirements. The proof is a Type-valued definition.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "story": "S4.3",
       "dag": [
         "DER-24263"
@@ -7431,7 +7431,7 @@
       "decision": "`relabel_iso` realizes relabeling by bijections. `iso_of_relabel_eq` builds an isomorphism from exact equality after such relabelings and ordered requirements. A serialized key still needs its own bridge to those terms.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "story": "S4.3",
       "dag": [
         "DER-24263"
@@ -7466,7 +7466,7 @@
       "decision": "`relabel_iso` realizes relabeling by bijections. `iso_of_relabel_eq` builds an isomorphism from exact equality after such relabelings and ordered requirements. A serialized key still needs its own bridge to those terms.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "story": "S4.3",
       "dag": [
         "DER-24263"
@@ -7495,7 +7495,7 @@
       "decision": "`Iso.collapsed_transport` carries contextual collapse in both directions on bounded data. The S4.3 target imports and checks this theorem.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "story": "S4.3",
       "dag": [
         "DER-24263"
@@ -7524,7 +7524,7 @@
       "decision": "`Iso.collapsed_transport` carries contextual collapse in both directions on bounded data. The S4.3 target imports and checks this theorem.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Window_Capacity.md",
+      "lesson": "window_capacity.md",
       "story": "S4.3",
       "dag": [
         "DER-24263"
@@ -7582,7 +7582,7 @@
       "decision": "Counts four store lengths on every mixed trace and characterizes exact store preservation. Constructors are also individually compiler-audited.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Passage_Attachment.md",
+      "lesson": "passage_attachment.md",
       "story": "S5.1",
       "dag": [
         "DER-17119"
@@ -7614,7 +7614,7 @@
       "decision": "Directed D2 cannot equal an observer complement.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Passage_Attachment.md",
+      "lesson": "passage_attachment.md",
       "story": "S5.1",
       "dag": [
         "DER-17119"
@@ -7645,7 +7645,7 @@
       "decision": "Directed D2 cannot equal an observer complement.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Passage_Attachment.md",
+      "lesson": "passage_attachment.md",
       "story": "S5.1",
       "dag": [
         "DER-17119"
@@ -7699,7 +7699,7 @@
       "decision": "Four gates each carry a separate omission witness; the observation gates share a field.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Passage_Attachment.md",
+      "lesson": "passage_attachment.md",
       "story": "S5.1",
       "dag": [
         "DER-17119"
@@ -7753,7 +7753,7 @@
       "decision": "Four gates each carry a separate omission witness; the observation gates share a field.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Passage_Attachment.md",
+      "lesson": "passage_attachment.md",
       "story": "S5.1",
       "dag": [
         "DER-17119"
@@ -7790,7 +7790,7 @@
       "decision": "Identifies column zero with a declared view and a blocked readout with its quotient collision.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Passage_Attachment.md",
+      "lesson": "passage_attachment.md",
       "story": "S5.1",
       "dag": [
         "DER-17119"
@@ -7827,7 +7827,7 @@
       "decision": "Identifies column zero with a declared view and a blocked readout with its quotient collision.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Passage_Attachment.md",
+      "lesson": "passage_attachment.md",
       "story": "S5.1",
       "dag": [
         "DER-17119"
@@ -7862,7 +7862,7 @@
       "decision": "A witnessed difference licenses the entry. The pre-retention state has an empty retained store.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Passage_Attachment.md",
+      "lesson": "passage_attachment.md",
       "story": "S5.1",
       "dag": [
         "DER-17119"
@@ -7897,7 +7897,7 @@
       "decision": "A witnessed difference licenses the entry. The pre-retention state has an empty retained store.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Passage_Attachment.md",
+      "lesson": "passage_attachment.md",
       "story": "S5.1",
       "dag": [
         "DER-17119"
@@ -7934,7 +7934,7 @@
       "decision": "On a declared quiescent state, protected retained pairs stay separated under every finite trace.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Passage_Attachment.md",
+      "lesson": "passage_attachment.md",
       "story": "S5.1",
       "dag": [
         "DER-17119"
@@ -7971,7 +7971,7 @@
       "decision": "On a declared quiescent state, protected retained pairs stay separated under every finite trace.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Passage_Attachment.md",
+      "lesson": "passage_attachment.md",
       "story": "S5.1",
       "dag": [
         "DER-17119"
@@ -8012,7 +8012,7 @@
       "decision": "Existing parent plus live well-formed state suffices for the supplied four-event block. Equal event counts admit distinct tree shapes.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Passage_Attachment.md",
+      "lesson": "passage_attachment.md",
       "story": "S5.1",
       "dag": [
         "DER-17119"
@@ -8053,7 +8053,7 @@
       "decision": "Existing parent plus live well-formed state suffices for the supplied four-event block. Equal event counts admit distinct tree shapes.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Passage_Attachment.md",
+      "lesson": "passage_attachment.md",
       "story": "S5.1",
       "dag": [
         "DER-17119"
@@ -8098,7 +8098,7 @@
       "decision": "Observation-only funded blocks preserve four lists. A halted proposal does nothing; both blind-pair repairs preserve the carrier.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Passage_Attachment.md",
+      "lesson": "passage_attachment.md",
       "story": "S5.1",
       "dag": [
         "DER-17119"
@@ -8143,7 +8143,7 @@
       "decision": "Observation-only funded blocks preserve four lists. A halted proposal does nothing; both blind-pair repairs preserve the carrier.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Passage_Attachment.md",
+      "lesson": "passage_attachment.md",
       "story": "S5.1",
       "dag": [
         "DER-17119"
@@ -8188,7 +8188,7 @@
       "decision": "All-stage acceptance and quiescence belong to the separately programmed represented generator.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Passage_Attachment.md",
+      "lesson": "passage_attachment.md",
       "story": "S5.1",
       "dag": [
         "DER-17119"
@@ -8233,7 +8233,7 @@
       "decision": "All-stage acceptance and quiescence belong to the separately programmed represented generator.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Passage_Attachment.md",
+      "lesson": "passage_attachment.md",
       "story": "S5.1",
       "dag": [
         "DER-17119"
@@ -8306,7 +8306,7 @@
       "decision": "Aggregates weighted double boundaries on the native staging and proves the exact shared-edge cost gap.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Boundary_Weights.md",
+      "lesson": "boundary_weights.md",
       "story": "S5.2",
       "dag": [
         "DER-91"
@@ -8346,7 +8346,7 @@
       "decision": "Reuses the maintained arithmetic and finite graph owners.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Boundary_Weights.md",
+      "lesson": "boundary_weights.md",
       "story": "S5.2",
       "dag": [
         "DER-91"
@@ -8389,7 +8389,7 @@
       "decision": "Reuses the maintained arithmetic and finite graph owners.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Boundary_Weights.md",
+      "lesson": "boundary_weights.md",
       "story": "S5.2",
       "dag": [
         "DER-91"
@@ -8409,7 +8409,7 @@
         },
         "WitnessedDifference.HarmonicResidualL1.twoResidual": {
           "line": 88,
-          "source_signature": "def twoResidual (w u0 u1 u2 u3 : Int) : R5"
+          "source_signature": "def twoResidual (w Unpointed Genesis u2 u3 : Int) : R5"
         },
         "WitnessedDifference.HarmonicResidualL1.two_harmonic_cost": {
           "line": 131,
@@ -8417,7 +8417,7 @@
         },
         "WitnessedDifference.HarmonicResidualL1.two_lower_bound": {
           "line": 136,
-          "source_signature": "theorem two_lower_bound (c u0 u1 u2 u3 : Int) :\n    4 * c.natAbs ≤ twoCost (twoResidual (4 * c) u0 u1 u2 u3)"
+          "source_signature": "theorem two_lower_bound (c Unpointed Genesis u2 u3 : Int) :\n    4 * c.natAbs ≤ twoCost (twoResidual (4 * c) Unpointed Genesis u2 u3)"
         },
         "WitnessedDifference.HarmonicResidualL1.two_attained": {
           "line": 142,
@@ -8425,7 +8425,7 @@
         },
         "WitnessedDifference.HarmonicResidualL1.two_no_balanced_minimiser": {
           "line": 153,
-          "source_signature": "theorem two_no_balanced_minimiser (c u0 u1 u2 u3 : Int) (hc : c ≠ 0)\n    (h : TwoBalanced (twoResidual (4 * c) u0 u1 u2 u3)) :\n    twoCost (twoResidual (4 * c) 0 0 0 0) < twoCost (twoResidual (4 * c) u0 u1 u2 u3)"
+          "source_signature": "theorem two_no_balanced_minimiser (c Unpointed Genesis u2 u3 : Int) (hc : c ≠ 0)\n    (h : TwoBalanced (twoResidual (4 * c) Unpointed Genesis u2 u3)) :\n    twoCost (twoResidual (4 * c) 0 0 0 0) < twoCost (twoResidual (4 * c) Unpointed Genesis u2 u3)"
         }
       },
       "holds_on": [
@@ -8436,7 +8436,7 @@
       "decision": "Reuses the maintained arithmetic and finite graph owners.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Boundary_Weights.md",
+      "lesson": "boundary_weights.md",
       "story": "S5.2",
       "dag": [
         "DER-91"
@@ -8473,7 +8473,7 @@
       "decision": "Two different triangle conventions pass the double-boundary check.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Boundary_Weights.md",
+      "lesson": "boundary_weights.md",
       "story": "S5.2",
       "dag": [
         "DER-91"
@@ -8510,7 +8510,7 @@
       "decision": "Two different triangle conventions pass the double-boundary check.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Boundary_Weights.md",
+      "lesson": "boundary_weights.md",
       "story": "S5.2",
       "dag": [
         "DER-91"
@@ -8559,7 +8559,7 @@
       "decision": "Supplies the list and sign operations and finite ladder computations.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Boundary_Weights.md",
+      "lesson": "boundary_weights.md",
       "story": "S5.2",
       "dag": [
         "DER-91"
@@ -8608,7 +8608,7 @@
       "decision": "Supplies the list and sign operations and finite ladder computations.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Boundary_Weights.md",
+      "lesson": "boundary_weights.md",
       "story": "S5.2",
       "dag": [
         "DER-91"
@@ -8645,7 +8645,7 @@
       "decision": "Renamings require hypotheses stronger than a cardinality or price coincidence.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Boundary_Weights.md",
+      "lesson": "boundary_weights.md",
       "story": "S5.2",
       "dag": [
         "DER-91"
@@ -8682,7 +8682,7 @@
       "decision": "Renamings require hypotheses stronger than a cardinality or price coincidence.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Boundary_Weights.md",
+      "lesson": "boundary_weights.md",
       "story": "S5.2",
       "dag": [
         "DER-91"
@@ -8719,7 +8719,7 @@
       "decision": "Proves the arbitrary list-cell identity and explicit altered-sign and repeated-label controls.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Boundary_Weights.md",
+      "lesson": "boundary_weights.md",
       "story": "S5.2",
       "dag": [
         "DER-91"
@@ -8756,7 +8756,7 @@
       "decision": "Proves the arbitrary list-cell identity and explicit altered-sign and repeated-label controls.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Boundary_Weights.md",
+      "lesson": "boundary_weights.md",
       "story": "S5.2",
       "dag": [
         "DER-91"
@@ -8805,7 +8805,7 @@
       "decision": "Positive totals support rational profile comparisons by cross multiplication. Integer readouts retain the sign-mixing obstruction.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Boundary_Weights.md",
+      "lesson": "boundary_weights.md",
       "story": "S5.2",
       "dag": [
         "DER-91"
@@ -8854,7 +8854,7 @@
       "decision": "Positive totals support rational profile comparisons by cross multiplication. Integer readouts retain the sign-mixing obstruction.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Boundary_Weights.md",
+      "lesson": "boundary_weights.md",
       "story": "S5.2",
       "dag": [
         "DER-91"
@@ -8887,7 +8887,7 @@
       "decision": "Counts the declared one-event signatures and identifies the unit funding event among internal menu events classified as environment-owned.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Boundary_Weights.md",
+      "lesson": "boundary_weights.md",
       "story": "S5.2",
       "dag": [
         "DER-91"
@@ -8920,7 +8920,7 @@
       "decision": "Counts the declared one-event signatures and identifies the unit funding event among internal menu events classified as environment-owned.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Boundary_Weights.md",
+      "lesson": "boundary_weights.md",
       "story": "S5.2",
       "dag": [
         "DER-91"
@@ -8957,7 +8957,7 @@
       "decision": "Rewriting preserves the final state universally but can distinguish extensionally equal budget-write sequences.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Boundary_Weights.md",
+      "lesson": "boundary_weights.md",
       "story": "S5.2",
       "dag": [
         "DER-91"
@@ -8994,7 +8994,7 @@
       "decision": "Rewriting preserves the final state universally but can distinguish extensionally equal budget-write sequences.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Boundary_Weights.md",
+      "lesson": "boundary_weights.md",
       "story": "S5.2",
       "dag": [
         "DER-91"
@@ -9047,7 +9047,7 @@
       "decision": "Builds two incompatible total extensions agreeing on every code and relates kernel evaluation to replay.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Interpreter_Limits.md",
+      "lesson": "interpreter_limits.md",
       "story": "S5.3",
       "dag": [
         "DER-17"
@@ -9083,7 +9083,7 @@
       "decision": "Replay takes a supplied event list. Repeated events can preserve the endpoint.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Interpreter_Limits.md",
+      "lesson": "interpreter_limits.md",
       "story": "S5.3",
       "dag": [
         "DER-17"
@@ -9118,7 +9118,7 @@
       "decision": "Replay takes a supplied event list. Repeated events can preserve the endpoint.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Interpreter_Limits.md",
+      "lesson": "interpreter_limits.md",
       "story": "S5.3",
       "dag": [
         "DER-17"
@@ -9152,7 +9152,7 @@
       "decision": "Separates repair, extension and represented refusal.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Interpreter_Limits.md",
+      "lesson": "interpreter_limits.md",
       "story": "S5.3",
       "dag": [
         "DER-17"
@@ -9186,7 +9186,7 @@
       "decision": "Separates repair, extension and represented refusal.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Interpreter_Limits.md",
+      "lesson": "interpreter_limits.md",
       "story": "S5.3",
       "dag": [
         "DER-17"
@@ -9235,7 +9235,7 @@
       "decision": "The 64 descriptions and the singleton tower policy have distinct roles.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Interpreter_Limits.md",
+      "lesson": "interpreter_limits.md",
       "story": "S5.3",
       "dag": [
         "DER-17"
@@ -9284,7 +9284,7 @@
       "decision": "The 64 descriptions and the singleton tower policy have distinct roles.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Interpreter_Limits.md",
+      "lesson": "interpreter_limits.md",
       "story": "S5.3",
       "dag": [
         "DER-17"
@@ -9317,7 +9317,7 @@
       "decision": "Reachable agreement permits global nonuniqueness of strict simulations.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Interpreter_Limits.md",
+      "lesson": "interpreter_limits.md",
       "story": "S5.3",
       "dag": [
         "DER-17"
@@ -9350,7 +9350,7 @@
       "decision": "Reachable agreement permits global nonuniqueness of strict simulations.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Interpreter_Limits.md",
+      "lesson": "interpreter_limits.md",
       "story": "S5.3",
       "dag": [
         "DER-17"
@@ -9396,7 +9396,7 @@
       "decision": "An indexed-world diagonal escapes a finite family; an extra optional code can take any supplied behaviour in a total interpreter.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Interpreter_Limits.md",
+      "lesson": "interpreter_limits.md",
       "story": "S5.3",
       "dag": [
         "DER-17"
@@ -9442,7 +9442,7 @@
       "decision": "An indexed-world diagonal escapes a finite family; an extra optional code can take any supplied behaviour in a total interpreter.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Interpreter_Limits.md",
+      "lesson": "interpreter_limits.md",
       "story": "S5.3",
       "dag": [
         "DER-17"
@@ -9480,7 +9480,7 @@
       "decision": "Six concrete probes single out one member of the declared class.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Interpreter_Limits.md",
+      "lesson": "interpreter_limits.md",
       "story": "S5.3",
       "dag": [
         "DER-17"
@@ -9518,7 +9518,7 @@
       "decision": "Six concrete probes single out one member of the declared class.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Interpreter_Limits.md",
+      "lesson": "interpreter_limits.md",
       "story": "S5.3",
       "dag": [
         "DER-17"
@@ -9551,7 +9551,7 @@
       "decision": "A finite-alphabet local strategy cannot clear all chain lengths, and clearing is distinct from firing.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Interpreter_Limits.md",
+      "lesson": "interpreter_limits.md",
       "story": "S5.3",
       "dag": [
         "DER-17"
@@ -9584,7 +9584,7 @@
       "decision": "A finite-alphabet local strategy cannot clear all chain lengths, and clearing is distinct from firing.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Interpreter_Limits.md",
+      "lesson": "interpreter_limits.md",
       "story": "S5.3",
       "dag": [
         "DER-17"
@@ -9629,7 +9629,7 @@
       "decision": "The finite colour bound is uniform across chain length; fresh per-pair encodings leave this class.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Interpreter_Limits.md",
+      "lesson": "interpreter_limits.md",
       "story": "S5.3",
       "dag": [
         "DER-17"
@@ -9674,7 +9674,7 @@
       "decision": "The finite colour bound is uniform across chain length; fresh per-pair encodings leave this class.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Frozen variables range over Type 0.",
-      "lesson": "Interpreter_Limits.md",
+      "lesson": "interpreter_limits.md",
       "story": "S5.3",
       "dag": [
         "DER-17"
@@ -9736,7 +9736,7 @@
       "decision": "A ternary two-item valid output has no isomorphism into any of the five named outputs.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Reading_F_Classes.md",
+      "lesson": "reading_f_classes.md",
       "story": "S6.1",
       "dag": [
         "OWE-6191"
@@ -9779,7 +9779,7 @@
       "decision": "Reuse of the upstream theorem as written. The pairwise comparisons quantify over five outputs.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Reading_F_Classes.md",
+      "lesson": "reading_f_classes.md",
       "story": "S6.1",
       "dag": [
         "OWE-6191"
@@ -9821,7 +9821,7 @@
       "decision": "Reuse of the upstream theorem as written. The pairwise comparisons quantify over five outputs.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Reading_F_Classes.md",
+      "lesson": "reading_f_classes.md",
       "story": "S6.1",
       "dag": [
         "OWE-6191"
@@ -9859,7 +9859,7 @@
       "decision": "The segment vector realizes the two endpoint totals. Its entries and tail can vary at fixed endpoints.",
       "disposition": "reconstructed_in_omega",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Succession_and_Duration.md",
+      "lesson": "succession_and_duration.md",
       "story": "S6.2",
       "dag": [
         "DER-134"
@@ -9898,7 +9898,7 @@
       "decision": "Counts changing rounds and proves that a request for the two existing data can force the entire rest count into the tail.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Succession_and_Duration.md",
+      "lesson": "succession_and_duration.md",
       "story": "S6.2",
       "dag": [
         "DER-134"
@@ -9932,7 +9932,7 @@
       "decision": "The native gap fold and two successful histories with unequal gap vectors provide the counterexample.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Succession_and_Duration.md",
+      "lesson": "succession_and_duration.md",
       "story": "S6.2",
       "dag": [
         "DER-134"
@@ -9980,7 +9980,7 @@
       "decision": "Outer classes carry the boundary reading. Opposite face defects obstruct a combined section verdict. On the obstructed neutral-boundary class the least edge support is exactly one.",
       "disposition": "reconstructed_in_omega",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Transport_and_Obstruction.md",
+      "lesson": "transport_and_obstruction.md",
       "story": "S6.3",
       "dag": [
         "DER-133"
@@ -10028,7 +10028,7 @@
       "decision": "The maintained five-edge family supplies the two sections tests and the sharp repair criteria.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Transport_and_Obstruction.md",
+      "lesson": "transport_and_obstruction.md",
       "story": "S6.3",
       "dag": [
         "DER-133"
@@ -10057,7 +10057,7 @@
       "decision": "A separating pair in one observation class precludes a quotient decoder for the paired report.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Transport_and_Obstruction.md",
+      "lesson": "transport_and_obstruction.md",
       "story": "S6.3",
       "dag": [
         "DER-133"
@@ -10101,7 +10101,7 @@
       "decision": "The classroom example uses the maintained coordinate watcher. The formal result defeats every finite bound based only on its reading.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Observer_Visibility.md",
+      "lesson": "observer_visibility.md",
       "story": "S6.4",
       "dag": [
         "DER-110"
@@ -10156,7 +10156,7 @@
       "decision": "A marked pair witnesses a difference. Six rows force equal boundary poles with five lifts, and a seventh mixed boundary row is inconsistent.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Witness_Erasure_and_Budget.md",
+      "lesson": "witness_erasure_and_budget.md",
       "story": "S6.5",
       "dag": [
         "DER-44977"
@@ -10198,7 +10198,7 @@
       "decision": "The paired relation and cost grammar control erasure. The true Fano boundary has 25 ordinary and five flip-equivariant sections.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Witness_Erasure_and_Budget.md",
+      "lesson": "witness_erasure_and_budget.md",
       "story": "S6.5",
       "dag": [
         "DER-44985"
@@ -10233,7 +10233,7 @@
       "decision": "The existing stack routine prepares exactly the supplied polynomial number of unary credits and has polynomial instruction count for fixed parameters.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Witness_Erasure_and_Budget.md",
+      "lesson": "witness_erasure_and_budget.md",
       "story": "S6.5",
       "dag": [
         "DER-16238"
@@ -10275,7 +10275,7 @@
       "decision": "Scale-two dilation and a non-invariant quartic separate the null and calibration tests.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Clock_and_Cone.md",
+      "lesson": "clock_and_cone.md",
       "story": "S7.1",
       "dag": [
         "DER-14700"
@@ -10318,7 +10318,7 @@
       "decision": "Vanishing closed sums classify consistent clocks, whose potentials differ by a constant.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Clock_and_Cone.md",
+      "lesson": "clock_and_cone.md",
       "story": "S7.1",
       "dag": [
         "DER-384"
@@ -10353,7 +10353,7 @@
       "decision": "An odd total over contexts conflicts with two occurrences of every ray. The fixed partial table admits a valuation.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Finite_Quantum_Fixtures.md",
+      "lesson": "finite_quantum_fixtures.md",
       "story": "S7.2",
       "dag": [
         "DER-94"
@@ -10386,7 +10386,7 @@
       "decision": "Two-path cross terms survive while the three-path alternating sum vanishes.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Finite_Quantum_Fixtures.md",
+      "lesson": "finite_quantum_fixtures.md",
       "story": "S7.2",
       "dag": [
         "TFQ-0620"
@@ -10417,7 +10417,7 @@
       "decision": "The zero trace of a commutator obstructs a nonzero scalar identity.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Finite_Quantum_Fixtures.md",
+      "lesson": "finite_quantum_fixtures.md",
       "story": "S7.2",
       "dag": [
         "DER-113"
@@ -10454,7 +10454,7 @@
       "decision": "The inverse-of-three thread agrees with some integer at each finite cutoff and with no single integer at all cutoffs.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Crossover_Questions.md",
+      "lesson": "crossover_questions.md",
       "story": "S7.3",
       "dag": [
         "DER-177"
@@ -10487,7 +10487,7 @@
       "decision": "Cone-equivalent presentations can disagree on an interval reading, so the named readout requires calibration.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Crossover_Questions.md",
+      "lesson": "crossover_questions.md",
       "story": "S7.3",
       "dag": [
         "DER-14700"
@@ -10536,7 +10536,7 @@
       "decision": "Coarse-report collision and matching one-bit upper and lower bounds on the finite spin lift.",
       "disposition": "maintained_owner_reused",
       "ambient_binders": "Universe parameters and field types are explicit in the maintained source.",
-      "lesson": "Campaign_Audit.md",
+      "lesson": "campaign_audit.md",
       "story": "S7.4",
       "dag": [
         "DER-16579"
@@ -10578,7 +10578,7 @@
       "decision": "Historical source reading plus finite classroom correspondence for refusal and erasure.",
       "disposition": "correspondence_verified",
       "ambient_binders": "Universe-polymorphic alphabet and decidable old-letter predicate.",
-      "lesson": "Campaign_Audit.md",
+      "lesson": "campaign_audit.md",
       "story": "S7.4",
       "dag": []
     }

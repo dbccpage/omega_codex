@@ -14,7 +14,7 @@ Aligned manuscript, code, citation metadata, and rebuilt release artifacts after
 
 ## 2026-09-28 — Lean Module Path Harmonization & Release Manifest Parity
 
-- **Lean 4 PascalCase Normalization:** Synchronized all references to Lean modules across `coda_mur.md`, `coda_mur.tex`, and `coda_mur_claim_ledger.md` to match canonical PascalCase filenames (`Algebra.lean`, `D01D02D03Records.lean`, `T01CertificatePasting.lean`, `T03T04T05LossNoCreation.lean`, `L02TerminalNonBypass.lean`, `Core.lean`), eliminating stale references.
+- **Lean 4 PascalCase Normalization:** Synchronized all references to Lean modules across `paper.md`, `coda_mur.tex`, and `paper_claim_ledger.md` to match canonical PascalCase filenames (`Algebra.lean`, `D01D02D03Records.lean`, `T01CertificatePasting.lean`, `T03T04T05LossNoCreation.lean`, `L02TerminalNonBypass.lean`, `Core.lean`), eliminating stale references.
 - **Strict Mypy Path Configuration:** Added `mypy_path = ["code"]` to `[tool.mypy]` in `pyproject.toml` per strict typing invariants.
 - **Self-Verifiable Archive Checksum Inclusion:** Updated `tools/rebuild_release.py` to package `SHA256SUMS` into `mur_2026-09-28.zip`, ensuring parity with `MANIFEST.sha256` and standalone post-extraction verifiability.
 
@@ -27,7 +27,7 @@ Verification results are recorded separately after execution; source edits alone
 ---
 
 title: "CODA-MUR Change Log"
-file_name: coda_mur_change_log.md
+file_name: paper_change_log.md
 file_location: coda_atlas/F005_coda/mur/
 status: Canonical
 authority_effect: None
@@ -67,14 +67,14 @@ date: 2026-09-18
 - **Self-Contained Lean 4 Mechanization:** Embedded self-contained `Coda.MUR` core algebra in `lean4/Algebra.lean`, removing external path dependencies. All 12 Lake build targets compile cleanly with 0 `sorry`/`admit`.
 - **Notebook Replay:** Executed all 3 companion Jupyter notebooks (`000`, `001`, `002`) with verified outputs and non-null execution counts.
 - **Test Suite Expansion:** Expanded test suite to 31 tests in `mur/code/tests` passing cleanly.
-- **Claim Ledger Overhaul:** Rewrote `coda_mur_claim_ledger.md` into exact 1-to-1 bijection with MUR-D1–D3 and MUR-T1–T8, purging unevidenced legacy bicategory and cochain claims.
+- **Claim Ledger Overhaul:** Rewrote `paper_claim_ledger.md` into exact 1-to-1 bijection with MUR-D1–D3 and MUR-T1–T8, purging unevidenced legacy bicategory and cochain claims.
 - **Discrete Policy Bar Plot:** Updated `code/generate_figures.py` to render discrete labeled policy bars instead of continuous descending curves. Rebuilt `coda_mur.pdf` with full embedded metadata.
 
 ---
 
 ## v2.1.0 — 2026-09-12 (Public Pedagogy Pass)
 
-- Rewrote `coda_mur.md` and `coda_mur.tex` into pedagogical sections: commuting squares, composition, collisions, non-recoverability, and non-bypass.
+- Rewrote `paper.md` and `coda_mur.tex` into pedagogical sections: commuting squares, composition, collisions, non-recoverability, and non-bypass.
 - Added 3 companion Jupyter notebooks (`000_moving_a_picture_to_a_coarser_one.ipynb`, `001_when_two_moves_compose.ipynb`, `002_what_you_cannot_get_back.ipynb`).
 
 ---

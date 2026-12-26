@@ -1,5 +1,5 @@
-import One.«1.1.Aleph»
-import One.«1.3.ComponentBoundary»
+import AlephCore.«1.1.Aleph»
+import AlephCore.«1.3.ComponentBoundary»
 
 /-!
 Results from experiments/900_one_aleph at 395c1de8d751958fd5c16469ba780f7f1ac3b0d3.
@@ -7,7 +7,7 @@ The paper gives the source map. All carriers, operations and policies are suppli
 -/
 set_option autoImplicit false
 
-namespace One.Kernel
+namespace AlephCore.Kernel
 variable {X Y Z A O : Type}
 
 theorem joint (r : X → O) (p : X → Y) (q : X → Z) :
@@ -42,7 +42,7 @@ theorem receiptLimit (p : X → Y) (q : X → Z) (x y : X)
     ¬ Factors (fun u => f (p u)) q :=
   O_blocks_factors (a := x) (b := y) ⟨congrArg f hp, hq⟩
 
-end One.Kernel
+end AlephCore.Kernel
 
 namespace Aleph.Algebra
 
@@ -208,8 +208,8 @@ theorem threeAnswers (x y z : Bool) : x = y ∨ y = z ∨ x = z := by
 
 theorem binaryLoss {X P Q : Type} (p : X → P) (q : X → Q)
     (a b c : X) (ab : q a ≠ q b) (bc : p b ≠ p c) (ac : p a ≠ p c)
-    (r : X → Bool) (hp : One.Kernel.FiberConstant r p)
-    (hq : One.Kernel.FiberConstant r q) : False := by
+    (r : X → Bool) (hp : AlephCore.Kernel.FiberConstant r p)
+    (hq : AlephCore.Kernel.FiberConstant r q) : False := by
   rcases threeAnswers (r a) (r b) (r c) with e | e | e
   · exact ab (hq a b e)
   · exact bc (hp b c e)
@@ -251,8 +251,8 @@ structure Decision where
   permitted : Bool
 
 theorem certificateGap :
-    ¬ One.Kernel.Factors Decision.certified Decision.permitted :=
-  One.Kernel.O_blocks_factors (a := ⟨true,false⟩) (b := ⟨true,true⟩) ⟨rfl, by decide⟩
+    ¬ AlephCore.Kernel.Factors Decision.certified Decision.permitted :=
+  AlephCore.Kernel.O_blocks_factors (a := ⟨true,false⟩) (b := ⟨true,true⟩) ⟨rfl, by decide⟩
 
 end Aleph.Models
 
@@ -266,7 +266,7 @@ only where the presupposition relation is one; nothing here imposes a total
 order or a global container.  Admission *kinds* remain distinct data because
 their contracts differ (a requirement records a demand; it does not supply
 the structure that would satisfy it). -/
-namespace One.StructuralAdmission
+namespace AlephCore.StructuralAdmission
 
 /-- The five historical admission kinds, retained as data.  They are not
 interchangeable: see `requirement_not_supply`. -/
@@ -355,8 +355,8 @@ the other: the parity report refines the constant report (the constant
 factors through parity), but parity does not factor through the constant
 report.  Direction words are not interchangeable. -/
 theorem refinement_not_quotient :
-    One.Kernel.Factors (fun n : Fin 4 => n.val % 2) (fun _ => 0) ∧
-    ¬ One.Kernel.Factors (fun _ : Fin 4 => 0) (fun n => n.val % 2) := by
+    AlephCore.Kernel.Factors (fun n : Fin 4 => n.val % 2) (fun _ => 0) ∧
+    ¬ AlephCore.Kernel.Factors (fun _ : Fin 4 => 0) (fun n => n.val % 2) := by
   constructor
   · exact ⟨fun _ => 0, fun _ => rfl⟩
   · rintro ⟨d, hd⟩
@@ -381,4 +381,4 @@ theorem shared_report_not_transport :
   rw [h1] at h2
   exact Bool.noConfusion h2
 
-end One.StructuralAdmission
+end AlephCore.StructuralAdmission

@@ -142,7 +142,7 @@ branch.
 - [Adaptive dynamics: Lean error bound](../../../../fm/lean/Math/ProjectionObstruction/CAQD/ErrorBound.lean)
 - [Adaptive dynamics: certificate honesty](../../../../fm/lean/Math/ProjectionObstruction/CAQD/LocalDecomposition.lean)
 - [Adaptive dynamics paper](../../../../atlas/archive/003_projection_obstruction/080_certified_adaptive_quantum_dynamics/certified_adaptive_quantum_dynamics.md)
-- [Its claim ledger](../../../../atlas/archive/003_projection_obstruction/080_certified_adaptive_quantum_dynamics/033_certified_adaptive_quantum_dynamics_claim_ledger.md)
+- [Its claim ledger](../../../../atlas/archive/003_projection_obstruction/080_certified_adaptive_quantum_dynamics/paper_claim_ledger.md)
 - [Main projection obstruction paper README](../../../../atlas/archive/003_projection_obstruction/010_projection_obstruction/README.md)
 - [Derivation graph](../../../../dag/derivation_dag.json) (nodes TFQ-0600 and TFQ-0606)
 - [Status words](start_here__how_we_know__status_words.md)

@@ -552,7 +552,7 @@ def GlobalSection.swap {B : LocalTwoBundle} (s : GlobalSection B) : GlobalSectio
   compat l := (B.equivariant l (s.atVertex (B.src l))).trans (congrArg (B.ends (B.dst l)).swap (s.compat l))
 
 /-- Constant bundle over `Unit` associated with a global `U0`. -/
-def constBundle (p : U0) : LocalTwoBundle where
+def constBundle (p : Unpointed) : LocalTwoBundle where
   V := Unit
   L := Empty
   src l := Empty.elim l
@@ -566,7 +566,7 @@ def constBundle (p : U0) : LocalTwoBundle where
   equivariant l := Empty.elim l
 
 /-- Global sections of `constBundle p` rebuild `Ends`. -/
-theorem constBundle_sections_ends (p : U0) :
+theorem constBundle_sections_ends (p : Unpointed) :
     Nonempty (Ends (GlobalSection (constBundle p))) := by
   obtain ⟨a, cover⟩ := p.ends.oneOrbit
   let sa : GlobalSection (constBundle p) := ⟨fun _ => a, fun l => Empty.elim l⟩

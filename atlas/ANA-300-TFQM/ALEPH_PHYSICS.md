@@ -24,7 +24,7 @@ The complete [007 paper](../007_quantum_computing/paper.md), [ledger](../007_qua
 
 ## Replay
 
-From the repository root with Lean 4.35.0 and pytest installed, run the following checks. The nested TFQM target uses Core Lean independently of the monograph's Mathlib build. The GR target imports the relay and layer-cake modules. The full Bell instance runs in OnePhysics, outside GR's local Reasoning and WitnessedDifference module names.
+From the repository root with Lean 4.35.0 and pytest installed, run the following checks. The nested TFQM target uses Core Lean independently of the monograph's Mathlib build. The GR target imports the relay and layer-cake modules. The full Bell instance runs in AlephPhysics, outside GR's local Reasoning and WitnessedDifference module names.
 
 ```sh
 band=atlas/papers/006_quantum_mechanics_and_gravity
@@ -32,7 +32,7 @@ qm=$band/010_theory_of_finite_quantum_mechanics
 qc=$band/007_quantum_computing
 dyn=$qm/docs/dynamics
 lake -d fm/lean build TwoShipMemorySource IndependentComparison
-lake -d "$dyn/lean4" build OnePhysics
+lake -d "$dyn/lean4" build AlephPhysics
 lake -d "$band/000_general_relativity/lean4" build TwoShips
 lake -d "$qc/lean4" build QuantumComputingPaper
 lake -d atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4 build One
@@ -40,7 +40,7 @@ python "$qm/docs/ir/check_two_ship_memory.py"
 PYTHONPATH="$dyn/code:$qc/code:$band/005_majorana/code/python" python -m pytest -q "$dyn/code/tests" "$qc/code/tests"
 ```
 
-[OnePhysics](../../../../fm/lean/Aleph/OnePhysics.lean) imports the [IR audit](../../../../fm/lean/Aleph/AxiomAudit.lean) and prints the dependencies of selected bridge theorems. The audit checks the IR import closure only. The pre-existing One.IrLedger and Aleph.IR namespaces still require a declaration-by-declaration comparison. Moving a file does not establish equivalence with a different signature.
+[AlephPhysics](../../../../fm/lean/Aleph/AlephPhysics.lean) imports the [IR audit](../../../../fm/lean/Aleph/AxiomAudit.lean) and prints the dependencies of selected bridge theorems. The audit checks the IR import closure only. The pre-existing One.IrLedger and Aleph.IR namespaces still require a declaration-by-declaration comparison. Moving a file does not establish equivalence with a different signature.
 
 ## Next prompt
 
@@ -70,7 +70,7 @@ python fm/lean/paper_local_lean_inventory.py --csv paper_local_lean_inventory.cs
 lake -d fm/lean build IndependentComparison
 lake -d atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4 build One
 lake -d atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/lean4 build TwoShips
-lake -d atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/dynamics/lean4 build OnePhysics
+lake -d atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/dynamics/lean4 build AlephPhysics
 lake -d fm/lean env lean Aleph/FiniteControlDescent.lean
 ```
 

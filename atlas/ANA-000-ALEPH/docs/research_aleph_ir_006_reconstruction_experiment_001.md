@@ -1,4 +1,4 @@
-> **HISTORICAL — generated research merge, retained verbatim.** Paths named inside (including the former `src/aleph/ir`) are as-was at generation time. The Rust crate moved to `src/alephir` on 2026-12-25; see `../CLEANUP_LEDGER_2026-12-25.md`.
+> **HISTORICAL — generated research merge, retained verbatim.** Paths named inside (including the former `src/aleph/ir`) are as-was at generation time. The Rust crate moved to `src/alephir` on 2026-12-25; see `../cleanup_ledger_2026_12_25.md`.
 
 # Reconstruction Experiment 001 — Dual-Vertical Convergence Report
 
@@ -13,7 +13,7 @@ A result holds only on its stated **terms**. No forbidden promotional claims are
 
 | Vertical A — Corpus & Structural Discovery | Measured Result | Status |
 |---|---|---|
-| Live vs orphan `.olean` partition (`fm/lean` + `One/`) | `Aleph`: `662` live, **`141` stale orphans**, `445` uncompiled; `One`: `36` live, **`17` stale orphans** | `CHECKED` |
+| Live vs orphan `.olean` partition (`fm/lean` + `AlephCore/`) | `Aleph`: `662` live, **`141` stale orphans**, `445` uncompiled; `One`: `36` live, **`17` stale orphans** | `CHECKED` |
 | `C01-proofs` (`v4.33.0`, `--include-proofs --max-body-nodes 50000`) | `23` modules, `2,152` decls, **`737` theorem bodies** (`1,845/1,845` def+thm bodies), `24,397` dep edges, `85,500` unique DAG nodes / `509,248` visits (`5.96×`), **`25.28 MB` Peak RSS**, `7,985.78 ms`, `qc=ok`, `0` FK errors, `0` dropped lines, **`5/5` `inspect` round-trips OK** | `CHECKED` |
 | `C03-clean` (`v4.33.0`, proof bodies omitted, orphans excluded) | `698` live `.olean`s (`662` Aleph + `36` One), **`63,619` decls**, **`597,437` dep edges**, `1,291,215` unique DAG nodes / `7,547,614` visits (`5.85×`), **`77.91 MB` Peak RSS** (`< 300 MB`), `254,875.85 ms`, `814,911,488 B` DB, `qc=ok`, `0` FK errors, `0` dropped lines, `0` failed batches | `CHECKED` |
 | `C03-clean` `pi`-peeling head coverage | `head_constant`: `9,642 / 56,083` (`17.2%`) → `conclusion_head`: **`40,190 / 56,083` (`71.7%`, `4.17×`)** | `CHECKED` |
@@ -23,7 +23,7 @@ A result holds only on its stated **terms**. No forbidden promotional claims are
 
 | Vertical B — Mathematical Reconstruction & Elimination | Measured Result | Status |
 |---|---|---|
-| Flat root `fm/lean/Aleph/0.0.0.0.0.MinusOne.lean` | Compiled (`exit 0`, `.olean` written); `9/11` theorems zero axioms; `2` `bitConfrontation` bridge lemmas depend only on `[propext]` | `PROVED` (core) |
+| Flat root `fm/lean/Aleph/0.0.0.0.0.MinusAlephCore.lean` | Compiled (`exit 0`, `.olean` written); `9/11` theorems zero axioms; `2` `bitConfrontation` bridge lemmas depend only on `[propext]` | `PROVED` (core) |
 | Flat `fm/lean/Aleph/0.0.0.0.8.GenerativeReconstruction.lean` | **`20/20` constructions (`R01`–`R20`)** across all 14 Section B5 subjects; **exit `0`, zero warnings, zero `sorry`, zero `admit`, zero `Classical.choice`, zero custom axioms**; `36/45` audited theorems zero axioms, `9/45` depend strictly on `[propext]` and/or `[Quot.sound]` (`2` `[Quot.sound]`, `2` `[propext]`, `5` `[propext, Quot.sound]`) | `PROVED` (bounded models) |
 | `Group`/`AddGroup` & `Monoid`/`AddMonoid` dual clustering | Confirmed on live `M01-Mathlib` `v4.36.0` declarations (`mul_inv_cancel_right` ↔ `add_neg_cancel_right` key `666126f11997e8d9`; `inv_mul_cancel_right` ↔ `neg_add_cancel_right` key `3304bd2ab0729565`; `inv_one`/`neg_zero` 6-way; `inv_inv`/`neg_neg` 6-way) | `CHECKED` |
 | Generic `PairQuotient` Lift unification | Unifies additive `SignedBalance` (`R14`) and multiplicative `PosRatio` (`R16`) into one cancellative commutative-monoid construction | `PROVED` |
@@ -33,7 +33,7 @@ A result holds only on its stated **terms**. No forbidden promotional claims are
 
 ## 2. The 20 Seven-Field Reconstruction Records (`R01`–`R20`)
 
-All Lean theorems below live flat in [`fm/lean/Aleph/0.0.0.0.0.MinusOne.lean`](../../fm/lean/Aleph/0.0.0.0.0.MinusOne.lean) and [`fm/lean/Aleph/0.0.0.0.8.GenerativeReconstruction.lean`](../../fm/lean/Aleph/0.0.0.0.8.GenerativeReconstruction.lean) (Lean `4.33.0`, zero `sorry`, zero custom axioms).
+All Lean theorems below live flat in [`fm/lean/Aleph/0.0.0.0.0.MinusAlephCore.lean`](../../fm/lean/Aleph/0.0.0.0.0.MinusAlephCore.lean) and [`fm/lean/Aleph/0.0.0.0.8.GenerativeReconstruction.lean`](../../fm/lean/Aleph/0.0.0.0.8.GenerativeReconstruction.lean) (Lean `4.33.0`, zero `sorry`, zero custom axioms).
 
 ### R01 — Equality and Distinction
 - **Original mathematical construction:** `Eq`/`Ne`, `Aleph.Relation.Witnessed`, `Aleph.MinusOne.Coherent` separation.
@@ -81,7 +81,7 @@ All Lean theorems below live flat in [`fm/lean/Aleph/0.0.0.0.0.MinusOne.lean`](.
 - **Remaining obstruction:** Totalizing a partial action by merging `none` with a defined result triggers an immediate `Obstruction.O` collision.
 
 ### R06 — Composition
-- **Original mathematical construction:** `Function.comp`, `DRE.run_append`, `One.Kernel.postprocess_preserves_O`.
+- **Original mathematical construction:** `Function.comp`, `DRE.run_append`, `AlephCore.Kernel.postprocess_preserves_O`.
 - **Necessary assumptions:** Cross-role port chaining (`dem ↔ adm`, Tier 2) for multi-step action composition.
 - **Existing foundational representation:** `LocusEq`, `runAct`, `Aleph.Obstruction.O`.
 - **Eliminated structure:** Parallel trace-append lemmas across `DRE` and `TraceAlgebra`.
@@ -99,7 +99,7 @@ All Lean theorems below live flat in [`fm/lean/Aleph/0.0.0.0.0.MinusOne.lean`](.
 - **Remaining obstruction:** Quotient decoders do not automatically supply total decoders on the whole ambient report type `R` without a section (`empty_source_no_factors` and `unique_decoder_iff` `Classical.choose` distinction remain separate per `aleph_ir_004_compression_experiments.md`).
 
 ### R08 — Behavioral Equivalence
-- **Original mathematical construction:** `One.Future`, `DRE.obsEq`, `ClosureContinuation`.
+- **Original mathematical construction:** `AlephCore.Future`, `DRE.obsEq`, `ClosureContinuation`.
 - **Necessary assumptions:** Quantifying agreement over all future action words `w : List C`.
 - **Existing foundational representation:** `obsEq` over `runAct`.
 - **Eliminated structure:** Ad-hoc single-step invariance checks conflating pointwise and contextual equality.
@@ -135,7 +135,7 @@ All Lean theorems below live flat in [`fm/lean/Aleph/0.0.0.0.0.MinusOne.lean`](.
 - **Remaining obstruction:** Infinite/unbounded families may lack an attainable common lower bound without a finiteness term.
 
 ### R12 — Counting
-- **Original mathematical construction:** `0.1.1.0.0.GeneratedCounting.Tally`, `One/5.0.Counting`, `Capacity.fin_pigeonhole`.
+- **Original mathematical construction:** `0.1.1.0.0.GeneratedCounting.Tally`, `AlephCore/5.0.Counting`, `Capacity.fin_pigeonhole`.
 - **Necessary assumptions:** Injective successor extension (`Tally.extend`) and strictly increasing measure `mu`.
 - **Existing foundational representation:** `Tally`, `r12_step_oneway`, constructive `fin_pigeonhole`.
 - **Eliminated structure:** Separate `Classical.choice`-based pigeonhole proofs replaced by constructive `List.find?` search.
@@ -153,7 +153,7 @@ All Lean theorems below live flat in [`fm/lean/Aleph/0.0.0.0.0.MinusOne.lean`](.
 - **Remaining obstruction:** Commutativity and cancellation are independent terms refuted by `listMonoid Bool` and `boolAndMonoid`.
 
 ### R14 — Algebraic Operations (Signed Balance via `PairQuotient` Lift)
-- **Original mathematical construction:** `0.1.1.2.0.SignedDifference`, `0.1.5.2.0.BalanceCompletion`, `One/5.1.Integers`.
+- **Original mathematical construction:** `0.1.1.2.0.SignedDifference`, `0.1.5.2.0.BalanceCompletion`, `AlephCore/5.1.Integers`.
 - **Necessary assumptions:** `CancellativeCommMonoid M` + Lean `Quot.sound`.
 - **Existing foundational representation:** Generic `PairQuotient` `(a,b) ~ (c,d) ↔ op a d = op b c`.
 - **Eliminated structure:** Parallel ad-hoc signed-difference constructions (`SignedDifference` and `BalanceCompletion`).
@@ -171,7 +171,7 @@ All Lean theorems below live flat in [`fm/lean/Aleph/0.0.0.0.0.MinusOne.lean`](.
 - **Remaining obstruction:** Absorbing elements (`false` in `boolAndMonoid`) obstruct inverses; `M01-Mathlib` shows `coercion_depth` reaches `13` across larger Mathlib hierarchies.
 
 ### R16 — Groups / Localization (Ratio via the Same `PairQuotient` Lift)
-- **Original mathematical construction:** `0.1.1.3.0.RatioResidual`, `0.1.5.4.0.GaussianLocalization`, `One/5.3.GaussianRationals`.
+- **Original mathematical construction:** `0.1.1.3.0.RatioResidual`, `0.1.5.4.0.GaussianLocalization`, `AlephCore/5.3.GaussianRationals`.
 - **Necessary assumptions:** Restriction to `PosNat = { n : Nat // 0 < n }` (multiplicatively cancellative).
 - **Existing foundational representation:** Exact same `PairQuotient` from `R14`, instantiated at `posNatMulCCM`.
 - **Eliminated structure:** Entire duplicate fraction-equivalence proof duplicated between additive integers and multiplicative ratios.
@@ -189,7 +189,7 @@ All Lean theorems below live flat in [`fm/lean/Aleph/0.0.0.0.0.MinusOne.lean`](.
 - **Remaining obstruction:** Equal nonzero support `{i0, i1}` on `C3` hosts both exact `(1, 2, 0)` and non-exact `(1, 1, 0)` over `Z3` (`r17_equal_support_separates_exact_and_nonexact`). Infinite Hilbert-space structure remains `OPEN` outside finite coordinate models.
 
 ### R18 — Boundary & Coboundary (`IR-1` vs `IR-2`)
-- **Original mathematical construction:** `One/1.2.AlephIR` (`Cycle.d0` vs `Cycle.d0twice`), `0.4.1.13.10.CochainBoundary`.
+- **Original mathematical construction:** `AlephCore/1.2.AlephIR` (`Cycle.d0` vs `Cycle.d0twice`), `0.4.1.13.10.CochainBoundary`.
 - **Necessary assumptions:** Additive integer codomain (`Int`) distinguishing `2 * d0` image from `d0` image.
 - **Existing foundational representation:** `d0Int`, `d0TwiceInt`.
 - **Eliminated structure:** None — this item is a **non-elimination barrier**.
@@ -207,7 +207,7 @@ All Lean theorems below live flat in [`fm/lean/Aleph/0.0.0.0.0.MinusOne.lean`](.
 - **Remaining obstruction:** Without coupled fiber coverage, All-Green local tallies coexist with global defect `I = 6`.
 
 ### R20 — Observation, Descent, & Lift/Forget Normal Form
-- **Original mathematical construction:** `0.0.0.0.3.Obstruction`, `0.0.0.0.4.Refinement`, `0.0.0.0.7.CriterionRetention`, `FiniteLiftObstruction`, `One/1.6.DRE`.
+- **Original mathematical construction:** `0.0.0.0.3.Obstruction`, `0.0.0.0.4.Refinement`, `0.0.0.0.7.CriterionRetention`, `FiniteLiftObstruction`, `AlephCore/1.6.DRE`.
 - **Necessary assumptions:** Explicit cost order / criterion choice for unique minimal repair.
 - **Existing foundational representation:** `lfEval`, `Aleph.Relation.criterion_bounds_need_not_be_represented`.
 - **Eliminated structure:** Assuming `L` and `F` commute or that every finite family of criteria contains its meet/join.
@@ -224,7 +224,7 @@ Grounded in live disk census (`1,108` `.lean` files under `fm/lean/Aleph/`: `807
 | Category / Namespace | Observed Count | Earliest Justified Flat Address | Action Recommended for Authorized Cleanup PR |
 |---|---:|---|---|
 | Stale pre-rename `Aleph` orphan `.olean`s (`Aleph/ANA001/*` `30`, `Aleph/Discovery/*` `29`, `Aleph/ANA002/*` `10`, `Aleph/SN/*` `10`, `Aleph/ANA000/*` `5`, `Aleph/ANA006/*` `5`, `Aleph/CogOps/*` `5`, `Aleph/Ladder/*` `4`, `Aleph/Learner/*` `4`, `Aleph/Memory/*` `3`, `000_000_Mark`..`000_040_Refinement` `5`, others `31`) | **`141` `.olean`s** | Already replaced by flat numeric `Aleph/*.lean` | Delete stale build artifacts in `.lake/build/lib/lean/Aleph/` (no source impact) |
-| Stale pre-rename `One/` orphan `.olean`s (`One/Core`, `One/Aleph`, `One/AlephIR`, `One/Future`, etc.) | **`17` `.olean`s** | Replaced by numbered `One/0.0.*`–`7.5.*` | Delete stale build artifacts in `ANA-000-ONE-ALEPH/lean4/.lake/build/lib/lean/One/` |
+| Stale pre-rename `AlephCore/` orphan `.olean`s (`AlephCore/Core`, `AlephCore/Aleph`, `AlephCore/AlephIR`, `AlephCore/Future`, etc.) | **`17` `.olean`s** | Replaced by numbered `AlephCore/0.0.*`–`7.5.*` | Delete stale build artifacts in `ANA-000-ALEPH/lean4/.lake/build/lib/lean/AlephCore/` |
 | `PREGEN` (`AlephExternal/1.0.0.0.20.PregenesisLiftChecklist.lean`, `1.0.0.0.21.PregenesisPresentationLift.lean`) | `2` files | `0.0.0.0.0` (`MinusOne`/`PreMark`/`Mark`) | Audit & absorb surviving unique checks flat, then retire subfolder files |
 | `SN` (`0.4.4.0.123–125.Sn*.lean`, `AlephExternal/1.0.0.0.27.SnCarrierPfp.lean`) | `4` files | `0.4.4.0.*` | Consolidate into single flat `Sn` owner after diff check |
 | `GEN` (`0.4.2.0.0`, `0.4.4.0.58`, `1.0.0.0.7–9`, etc.) | `20` files | `0.0.0.0.0`–`0.4.*` | Map unique theorems to `MinusOne`/`Obstruction`/`Refinement`; retire duplicates |

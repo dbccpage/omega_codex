@@ -932,9 +932,9 @@ The IDs match both companion ledgers. Prose statements, finite tests and the sel
 
 Paper sources and independent finite reference artifacts are maintained in this package tree under `CC-BY-4.0` (text) and `Apache-2.0` (code). The working October 14 supplement has not been redeposited. Its reusable Rust owner is maintained separately in the repository:
 
-- **Manuscript:** `covering_edge_descent.md`, `covering_edge_descent.tex`, `covering_edge_descent.pdf`.
-- **Claim Ledgers:** Companion `covering_edge_descent_claim_ledger.md` and `covering_edge_descent_claim_ledger.yaml`.
-- **Change Log:** Companion `covering_edge_descent_change_log.md`.
+- **Manuscript:** `paper.md`, `covering_edge_descent.tex`, `covering_edge_descent.pdf`.
+- **Claim Ledgers:** Companion `paper_claim_ledger.md` and `paper_claim_ledger.yaml`.
+- **Change Log:** Companion `paper_change_log.md`.
 - **Lean 4 Sources (`lean4/`):** 20 theorem/module sources plus `lakefile.lean`. The current focused replay uses explicitly migrated stable Lean 4.34.0 and exact Mathlib/dependency pins; the concrete incidence, flat-loss, heterogeneous incidence and transport identity modules are elaborated. This does not certify every older root or the whole manuscript. The September 27 manifest and earlier receipts remain historical records; see `lean4/README.md` and the current derivation review for exact limits.
 - **Python Computational Engine (`code/`, `code/tests/`):** Finite exact rational and cyclotomic examples, counterexamples, LP certificates, and model traces. Current replay results and limitations are recorded in `docs/review_2026_10_02.md`; tests do not establish every general mathematical claim.
 - **Reusable Rust:** `omega_homology::restriction_dga`, with focused tests in that crate; the standalone paper package includes the independent Python model and the source/replay commitments in `code/operator_incidence_verification.json`.

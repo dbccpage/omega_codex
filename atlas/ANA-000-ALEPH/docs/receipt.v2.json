@@ -20,7 +20,7 @@
       "tested_commit": "ed3444c864ea1bfe2d5501dbc4d23e46385e5e24",
       "exit_status": 0,
       "jobs": 24,
-      "log": "reproduced-draft-build.txt"
+      "log": "reproduced_draft_build.txt"
     },
     {
       "command": [
@@ -31,7 +31,7 @@
       "tested_commit": "a234954e1a900ccb30f39a844e2b9821d7a55b84",
       "exit_status": 0,
       "jobs": 24,
-      "log": "followup-lake-build.txt"
+      "log": "followup_lake_build.txt"
     },
     {
       "command": [
@@ -41,7 +41,7 @@
       ],
       "tested_commit": "a234954e1a900ccb30f39a844e2b9821d7a55b84",
       "exit_status": 0,
-      "log": "followup-differential.txt",
+      "log": "followup_differential.txt",
       "exhaustive_inputs": 7381,
       "stress_inputs": 120,
       "max_rows": 128,
@@ -64,7 +64,7 @@
       ],
       "tested_commit": "a234954e1a900ccb30f39a844e2b9821d7a55b84",
       "exit_status": 0,
-      "log": "followup-import-audit.txt",
+      "log": "followup_import_audit.txt",
       "explicit_repository_import_walk_files": 23,
       "scope": "Sparse checkout containing the audited import closure",
       "mathlib_hits": 0,
@@ -126,19 +126,19 @@
   ],
   "log_manifest": [
     {
-      "path": "experiments/anomalon/aleph_llr/evidence/reproduced-draft-build.txt",
+      "path": "experiments/anomalon/aleph_llr/evidence/reproduced_draft_build.txt",
       "sha256": "988fdf3692c273457c63cc8861092a7a78ca3b69910081fcbe67bbe691cdbdea"
     },
     {
-      "path": "experiments/anomalon/aleph_llr/evidence/followup-lake-build.txt",
+      "path": "experiments/anomalon/aleph_llr/evidence/followup_lake_build.txt",
       "sha256": "4eacdce0d56b877d2cccaa25f51c5a478dde4af657045f2943dfa9785af12b78"
     },
     {
-      "path": "experiments/anomalon/aleph_llr/evidence/followup-differential.txt",
+      "path": "experiments/anomalon/aleph_llr/evidence/followup_differential.txt",
       "sha256": "5f53d3d97378c2f320248346e58f907d47560d1589faa860dd9e8f11ba8b72f8"
     },
     {
-      "path": "experiments/anomalon/aleph_llr/evidence/followup-import-audit.txt",
+      "path": "experiments/anomalon/aleph_llr/evidence/followup_import_audit.txt",
       "sha256": "047a3663b13d1654d84f5662bc4bd86e92aa6bd8e9d49d8e02b43e5f9ecce8b9"
     }
   ],

@@ -21,7 +21,7 @@
         "T-regime",
         "T-price"
       ],
-      "joint_finding": "U0 supports an equivariant family of separating predicates indexed by an end. Either supplied end can serve. Holding the orbit fixed, a blank unary regime collapses it and a selective unary regime separates it.",
+      "joint_finding": "Unpointed supports an equivariant family of separating predicates indexed by an end. Either supplied end can serve. Holding the orbit fixed, a blank unary regime collapses it and a selective unary regime separates it.",
       "dag_decision": "Use the two well-formed Basic regimes and the re-labeling argument. Keep the demand, performance and cost outside the orbit theorem.",
       "remaining_work": "Give the interpretation and transport of contexts actually available to the two parties. Match derivability and the task/cost rule on both sheets.",
       "red_team_candidate_node": "RT_CONTEXT",

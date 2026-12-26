@@ -84,7 +84,7 @@
    "field": "verdict",
    "old": "DUPLICATE",
    "new": "INTEGRATE_LEAN",
-   "evidence": "DER-07 states mu2-style uniqueness under arity weight phi; item-count non-uniqueness (U0 vs BL both valid at cost 2, non-iso) is not in lean4/."
+   "evidence": "DER-07 states mu2-style uniqueness under arity weight phi; item-count non-uniqueness (Unpointed vs BL both valid at cost 2, non-iso) is not in lean4/."
   },
   {
    "id": "L57-textbook-04/irrefl-law-not-entailed",

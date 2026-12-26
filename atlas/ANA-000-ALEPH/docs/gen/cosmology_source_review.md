@@ -1,7 +1,7 @@
 # What you proved in Lean
 
-[Start with the lesson](primitives__cosmology__README.md) · [See how the results connect](primitives__cosmology__dag.md) ·
-[Open the file index](primitives__cosmology__source-index.tsv)
+[Start with the lesson](primitives__cosmology_readme.md) · [See how the results connect](primitives__cosmology__dag.md) ·
+[Open the file index](primitives__cosmology_source_index.tsv)
 
 I reviewed *Newton Leibniz Convergence*, the shared discussion that led to this
 request. It moved from differential information and reconstruction to evidence a
@@ -25,7 +25,7 @@ uses the analogous test with explicit reports and often finite witnesses.
 | Omega Codex Projection Obstruction | [`bf95a156dba2`][ptree] | 42 |
 | Omega Codex computation files named in the request | [`bf95a156dba2`][comp] | 3 |
 
-The [file index](primitives__cosmology__source-index.tsv) covers all 1,163 files. It records path,
+The [file index](primitives__cosmology_source_index.tsv) covers all 1,163 files. It records path,
 pinned blob, source link, line count, module heading when available, and
 declaration entry points. I screened each file’s source and declarations, read
 the proof statements and key proof terms along the cosmology route, and used the
@@ -55,7 +55,7 @@ process successive parts of one model.
 
 ## Research experiments worth remembering
 
-The [research project guide](primitives__cosmology__research-projects.md) covers all 102 subprojects.
+The [research project guide](primitives__cosmology_research_projects.md) covers all 102 subprojects.
 These are the ones that change what the cosmology can claim.
 
 | Experiment | Result and dependency |

@@ -97,8 +97,8 @@ def check_nonabelian_holonomy_and_fork() -> int:
         (1, 2, 1, 3),
         (0, -1, 1, 0),
     ]
-    U0, U1, U2, U3 = sl2_pool[1], sl2_pool[3], sl2_pool[5], sl2_pool[6]
-    H_orig = mat_mul(mat_mul(mat_mul(U0, U1), U2), U3)
+    Unpointed, U1, U2, U3 = sl2_pool[1], sl2_pool[3], sl2_pool[5], sl2_pool[6]
+    H_orig = mat_mul(mat_mul(mat_mul(Unpointed, U1), U2), U3)
 
     for g0, g1 in itertools.product(sl2_pool[:6], repeat=2):
         for g2, g3 in itertools.product(sl2_pool[:4], repeat=2):
@@ -107,7 +107,7 @@ def check_nonabelian_holonomy_and_fork() -> int:
             g2_inv = mat_inv_sl2(g2)
             g3_inv = mat_inv_sl2(g3)
 
-            U0_g = mat_mul(mat_mul(g0, U0), g1_inv)
+            U0_g = mat_mul(mat_mul(g0, Unpointed), g1_inv)
             U1_g = mat_mul(mat_mul(g1, U1), g2_inv)
             U2_g = mat_mul(mat_mul(g2, U2), g3_inv)
             U3_g = mat_mul(mat_mul(g3, U3), g0_inv)

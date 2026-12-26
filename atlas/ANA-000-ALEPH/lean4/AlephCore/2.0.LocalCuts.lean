@@ -1,9 +1,9 @@
-import One.«1.2.AlephIR»
+import AlephCore.«1.2.AlephIR»
 
 /-! Rounds 1–3. Each signature, test, recognition table, list order, fuel
 and storage cost belongs to the supplied presentation. No clock or shared
 carrier for unrelated cuts is required. AuthorityEffect: None. -/
-namespace One.LocalCuts
+namespace AlephCore.LocalCuts
 set_option autoImplicit false
 
 structure Signature where
@@ -135,4 +135,4 @@ theorem reunion :
     (3 : Int)^2 + (-4)^2 = 5^2 ∧ ¬ fits (5+5) (3+3) :=
   ⟨by decide, by decide, by decide, fun h => (by decide : (10:Int)-6 ≠ 0) ((fits_iff _ _).mp h)⟩
 
-end One.LocalCuts
+end AlephCore.LocalCuts

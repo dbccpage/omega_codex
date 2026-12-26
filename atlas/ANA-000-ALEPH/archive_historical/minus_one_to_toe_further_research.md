@@ -1,6 +1,6 @@
 # MinusOne to TOE: Consolidated Mathematical Analysis
 
-> **Local Toolchain Addendum (2026-12-19).** After this consolidation was drafted without Lean access, the embedded Lean 4 sources were extracted and built locally under Lean `4.33.0` (`import Init` only) as `atlas/ANA-000-ONE-ALEPH/lean4/One/0.0.MinusOne.lean` (`15/15` `#print axioms` checks reporting `does not depend on any axioms`) and `atlas/ANA-000-ONE-ALEPH/lean4/One/4.0.ConstructiveSynthesis.lean` (`35/35` `#print axioms` checks reporting `does not depend on any axioms`) via `lake build` (`exit 0`, `19` jobs, zero errors/warnings on both modules). All non-Lean claims, static proofs, Python checks, and source-level status tags below retain the consolidation's original legend.
+> **Local Toolchain Addendum (2026-12-19).** After this consolidation was drafted without Lean access, the embedded Lean 4 sources were extracted and built locally under Lean `4.33.0` (`import Init` only) as `atlas/ANA-000-ALEPH/lean4/AlephCore/0.0.MinusAlephCore.lean` (`15/15` `#print axioms` checks reporting `does not depend on any axioms`) and `atlas/ANA-000-ALEPH/lean4/AlephCore/4.0.ConstructiveSynthesis.lean` (`35/35` `#print axioms` checks reporting `does not depend on any axioms`) via `lake build` (`exit 0`, `19` jobs, zero errors/warnings on both modules). All non-Lean claims, static proofs, Python checks, and source-level status tags below retain the consolidation's original legend.
 
 **Evidence & Verification Legend.** No Lean 4 compilation was executed in this consolidation or in the four underlying investigations. Accordingly, every claim about Lean compilation, zero-axiom status (`Init`-only without `propext`, `funext`, `Classical.choice`, `Quot.sound`, or `omega`), and `#print axioms` audits is tagged **ASSUMED** (reported from source headers/static reading, not Lean-kernel verified). Status tags are strictly separated:
 
@@ -481,7 +481,7 @@ In content terms, that calculus can be written as a two-sorted relational calcul
 
 Equivalently: a **signed directed multigraph with two-role half-edges and an equivalence relation on half-edges**, together with the Yoneda/continuation principle for readings before tokens are named.
 
-Everything after `MinusOne` — `One.Kernel`, `Aleph` dynamics/pigeonhole/erasure, `PrimitiveDifference` pointed relations and apartness, `Lift/Forget` word normal forms, arithmetic ladder, cohomology/LGGR, TOE fences — is a definitional expansion and theorem layer over that signature. No new axioms are introduced; the header’s `#print axioms` census is the certificate.
+Everything after `MinusOne` — `AlephCore.Kernel`, `Aleph` dynamics/pigeonhole/erasure, `PrimitiveDifference` pointed relations and apartness, `Lift/Forget` word normal forms, arithmetic ladder, cohomology/LGGR, TOE fences — is a definitional expansion and theorem layer over that signature. No new axioms are introduced; the header’s `#print axioms` census is the certificate.
 
 ## Why this is the minimal generative core
 

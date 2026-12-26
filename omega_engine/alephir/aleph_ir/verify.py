@@ -1707,7 +1707,7 @@ def _export_elaborated(env, workdir, names):
     if env.export_ir_path is not None:
         export_path = Path(env.export_ir_path)
     else:
-        export_path = Path(__file__).resolve().parents[2] \
+        export_path = Path(__file__).resolve().parents[3] \
             / "fm" / "lean" / "AlephIR" / "ExportIR.lean"
     if not export_path.is_file():
         return {}, "unavailable", f"ExportIR exporter not found at {export_path}"

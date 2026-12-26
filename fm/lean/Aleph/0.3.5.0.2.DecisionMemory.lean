@@ -16,7 +16,7 @@ The reading address is a filing address. It is not a parent, not a value of S(n)
 This module is not imported from Aleph.lean. LGGR.LggrVIII is not a module of this package. The declarations in this file do not support an inference that needs that import.
 -/
 
-namespace U0.DecisionMemory
+namespace DecisionMemory
 
 open KeepEndorsement
 
@@ -144,4 +144,4 @@ theorem independent_budget_checks_insufficient :
 #print axioms joint_loses_next_decision
 #print axioms stance_bits_lose_citation
 
-end U0.DecisionMemory
+end DecisionMemory

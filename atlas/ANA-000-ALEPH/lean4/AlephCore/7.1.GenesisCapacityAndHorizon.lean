@@ -1,8 +1,8 @@
 import Init
-import One.«1.0.Core»
-import One.«1.1.Aleph»
+import AlephCore.«1.0.Core»
+import AlephCore.«1.1.Aleph»
 import Aleph.«0.1.5.5.0.LiftSchedules»
-import One.«7.0.GenesisGroundAndFibers»
+import AlephCore.«7.0.GenesisGroundAndFibers»
 
 universe u v w
 
@@ -626,10 +626,10 @@ theorem blind_tower_never_resolves (n : Nat) :
   exact Bool.noConfusion (h false true rfl)
 
 theorem bounded_capacity_forces_obstruction {n : Nat} (rep : Fin (n + 1) → Fin n) :
-    One.Kernel.ExistsPair rep (id : Fin (n + 1) → Fin (n + 1)) ∧
-    ¬ One.Kernel.Factors rep (id : Fin (n + 1) → Fin (n + 1)) := by
+    AlephCore.Kernel.ExistsPair rep (id : Fin (n + 1) → Fin (n + 1)) ∧
+    ¬ AlephCore.Kernel.Factors rep (id : Fin (n + 1) → Fin (n + 1)) := by
   rcases fin_pigeonhole rep with ⟨i, j, hNe, hEq⟩
-  exact ⟨⟨i, j, hEq, hNe⟩, One.Kernel.O_blocks_factors ⟨hEq, hNe⟩⟩
+  exact ⟨⟨i, j, hEq, hNe⟩, AlephCore.Kernel.O_blocks_factors ⟨hEq, hNe⟩⟩
 
 theorem backlog_never_zero (s : Nat) : 1 ≤ pow2 s - s := by
   have := pow2_ge_succ s

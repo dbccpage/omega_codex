@@ -10,7 +10,7 @@ This module does not support an inference the source does not prove.
 One example in the source stays one example.
 The reading address is a filing address. It is not a parent, not a value of S(n), and not a dimension.
 -/
-namespace U0.KeepEndorsement
+namespace Unpointed.KeepEndorsement
 
 inductive Person | liv | tom deriving DecidableEq, Repr
 inductive Use | privateReview | release deriving DecidableEq, Repr
@@ -134,4 +134,4 @@ end Example
 #print axioms other_entry_preserved
 #print axioms joint_cannot_recover_tom
 
-end U0.KeepEndorsement
+end Unpointed.KeepEndorsement

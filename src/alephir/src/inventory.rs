@@ -1,6 +1,6 @@
 //! Inventory computational core, ported from the Python reference in
-//! `omega_engine_one_aleph_ir/aleph_ir/inventory.py` and the git-tree
-//! manifest core of `omega_engine_one_aleph_ir/aleph_ir/converge.py`
+//! `omega_engine/alephir/aleph_ir/inventory.py` and the git-tree
+//! manifest core of `omega_engine/alephir/aleph_ir/converge.py`
 //! (`inventory_tree`).
 //!
 //! AuthorityEffect: None. Fingerprints here are invalidation indexes,

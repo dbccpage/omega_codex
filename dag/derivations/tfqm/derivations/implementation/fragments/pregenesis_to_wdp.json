@@ -1741,7 +1741,7 @@
       "prerequisites": [
         "TFQ-0381"
       ],
-      "summary": "Under mu1 in reading L the minimum corrective augmentation is not unique. The unary mark deltaU0 and the binary link deltaBL are both valid two-item responses to Challenge 3 on R2L, no response of at most one item is valid, and their results U0 and BL are non-isomorphic because form arity is an isomorphism invariant (mu1_minimum_not_unique, U0_not_iso_BL). The theorem is stated over R2L only.",
+      "summary": "Under mu1 in reading L the minimum corrective augmentation is not unique. The unary mark deltaU0 and the binary link deltaBL are both valid two-item responses to Challenge 3 on R2L, no response of at most one item is valid, and their results Unpointed and BL are non-isomorphic because form arity is an isomorphism invariant (mu1_minimum_not_unique, U0_not_iso_BL). The theorem is stated over R2L only.",
       "obligation": "Show on R2L that two valid two-item responses have non-isomorphic results and that no response of at most one item is valid.",
       "imports": [
         "Declared item grammar, measure mu1 and the implemented isomorphism relation (assumption)"
@@ -7699,7 +7699,7 @@
         "rust": [
           {
             "root": "symbol_game",
-            "path": "../../../../../../atlas/ANA-000-ONE-ALEPH/code/rust/src/obstruction_detector.rs",
+            "path": "../../../../../../atlas/ANA-000-ALEPH/code/rust/src/obstruction_detector.rs",
             "symbol": "evaluate_two_boxed_laws_gate"
           }
         ],
@@ -8885,7 +8885,7 @@
         "rust": [
           {
             "root": "symbol_game",
-            "path": "../../../../../../atlas/ANA-000-ONE-ALEPH/code/rust/src/smith_normal_form.rs",
+            "path": "../../../../../../atlas/ANA-000-ALEPH/code/rust/src/smith_normal_form.rs",
             "symbol": "compute_integral_homology"
           }
         ],
@@ -9123,7 +9123,7 @@
         "rust": [
           {
             "root": "symbol_game",
-            "path": "../../../../../../atlas/ANA-000-ONE-ALEPH/code/rust/src/obstruction_detector.rs",
+            "path": "../../../../../../atlas/ANA-000-ALEPH/code/rust/src/obstruction_detector.rs",
             "symbol": "CandidateLift"
           }
         ],
@@ -9188,7 +9188,7 @@
         "python": [
           {
             "root": "symbol_game",
-            "path": "../../../../../../atlas/ANA-000-ONE-ALEPH/code/mssn_codec.py",
+            "path": "../../../../../../atlas/ANA-000-ALEPH/code/mssn_codec.py",
             "symbol": "RawGlyphs"
           }
         ]
@@ -9457,12 +9457,12 @@
         "rust": [
           {
             "root": "symbol_game",
-            "path": "../../../../../../atlas/ANA-000-ONE-ALEPH/code/rust/src/obstruction_detector.rs",
+            "path": "../../../../../../atlas/ANA-000-ALEPH/code/rust/src/obstruction_detector.rs",
             "symbol": "verify_four_gate_factorization"
           },
           {
             "root": "symbol_game",
-            "path": "../../../../../../atlas/ANA-000-ONE-ALEPH/code/rust/src/obstruction_detector.rs",
+            "path": "../../../../../../atlas/ANA-000-ALEPH/code/rust/src/obstruction_detector.rs",
             "symbol": "audit_layer_2_circulation_flux"
           }
         ],

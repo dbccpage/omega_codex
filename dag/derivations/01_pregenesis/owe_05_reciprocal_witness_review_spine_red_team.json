@@ -103,7 +103,7 @@
         "occupants": "F1 supplies existential distinct covering endpoints; F2 supplies inhabitants via oneOrbit, with no name. F4 designates a,b; F3 can designate endpoints by a report label but named occupant binding needs its own rule.",
         "distinctness": "F1 assumes a≠b. F2 assumes swap x≠x and coverage. F4 only derives inequality from the supplied h and irreflexivity. F5 identifies different local positions before supplying a filling.",
         "occurrence": "F1 defines an unordered quotient occurrence; F2 obtains a unique orbit. F5 starts with possible occurrence indices. None of these asserts that an encounter took place.",
-        "direction": "Argument order appears with r a b at F4. Symmetrization can reuse the same h. A selected orientation of the U0 orbit enters at C1. The swap exchanges and privileges no end.",
+        "direction": "Argument order appears with r a b at F4. Symmetrization can reuse the same h. A selected orientation of the Unpointed orbit enters at C1. The swap exchanges and privileges no end.",
         "record": "F3 first takes delivered bytes, framing and receipt/report scopes. D2 separately requires a history and erasure. No receipt appears in F2.",
         "authority": "No frozen starting term installs an outside judge. Reading force belongs to the parties on R1/R2 terms. A host checking bytes can judge only its stated receipt predicate. Deciding for both parties that a physical act occurred requires an additional protocol."
       },
@@ -172,7 +172,7 @@
           "terms": "A supplied total free partner operation with one orbit."
         }
       ],
-      "surviving_claim_and_limits": "U0 supplies H and Ends H as data. Ends has a total swap, involution, freeness everywhere, and an existential covering orbit. One can prove the orbit is unique. Freeness plus coverage already entails involutivity. Global invariant selection fails on Bool. No named first occupant, report, directed act, judge or realized cosmic event occurs in this type.",
+      "surviving_claim_and_limits": "Unpointed supplies H and Ends H as data. Ends has a total swap, involution, freeness everywhere, and an existential covering orbit. One can prove the orbit is unique. Freeness plus coverage already entails involutivity. Global invariant selection fails on Bool. No named first occupant, report, directed act, judge or realized cosmic event occurs in this type.",
       "source_evidence": [
         {
           "path": "lean4/OmegaCodexEschaton/PointedOccurrence.lean",
@@ -191,7 +191,7 @@
         },
         {
           "path": "../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean",
-          "declaration": "U0",
+          "declaration": "Unpointed",
           "line": 18
         },
         {
@@ -661,10 +661,10 @@
       "holds_on": [
         {
           "id": "T-C1",
-          "terms": "U0, a selected end and the equality decisions needed by the checked orientation."
+          "terms": "Unpointed, a selected end and the equality decisions needed by the checked orientation."
         }
       ],
-      "surviving_claim_and_limits": "Fix a point a of U0 to orient the swap. For that point the local bill is equivalent to propositional availability of decidable equality. The orientation and reconstruction do not give a swap-invariant selected point.",
+      "surviving_claim_and_limits": "Fix a point a of Unpointed to orient the swap. For that point the local bill is equivalent to propositional availability of decidable equality. The orientation and reconstruction do not give a swap-invariant selected point.",
       "source_evidence": [
         {
           "path": "lean4/Research/UnnamedStructure/C6/Rebuild.lean",
@@ -2911,7 +2911,7 @@
         },
         {
           "path": "../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean",
-          "declaration": "U0",
+          "declaration": "Unpointed",
           "line": 18
         },
         {
@@ -2967,7 +2967,7 @@
       ],
       "countermodel_or_derivation": "Take H=Bool and swap=not in both worlds. Use empty forms for a regime with data=2: there is no well-formed separating context. For the other regime take data=2, forms=[1], insts=[(0,[0])], rules=[], reqs=[]. The context with form 0 and slots=[none] is well formed. It derives plug 0 by membership, while plug 1 is absent and there is no covering rule. Both have the same two-point swap data. The second-token result in Bridge assumes a history vocabulary.",
       "repair": "Split the two-point input from an explicitly encoded finite regime. A chosen Boolean test can separate two chosen ends; applying it as a Basic context requires constructing a well-formed context and its two derivability results.",
-      "remaining_obligation": "Show a regime interpretation is invariant under relabeling if claiming it depends only on U0. The models refute determination, not existence of a constant construction.",
+      "remaining_obligation": "Show a regime interpretation is invariant under relabeling if claiming it depends only on Unpointed. The models refute determination, not existence of a constant construction.",
       "methods": [
         "pinned source inspection",
         "hand derivation or hand countermodel"
@@ -5818,7 +5818,7 @@
           "requires_additional_terms"
         ]
       ],
-      "remaining_obligation": "Show a regime interpretation is invariant under relabeling if claiming it depends only on U0. The models refute determination, not existence of a constant construction."
+      "remaining_obligation": "Show a regime interpretation is invariant under relabeling if claiming it depends only on Unpointed. The models refute determination, not existence of a constant construction."
     },
     {
       "affected_edge": "C2|C3|bridge_owed",

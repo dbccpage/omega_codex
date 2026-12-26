@@ -89,7 +89,7 @@ def main() -> None:
     require(not equal_matrix(g6*real_mu*g6, real_mu.H), "nonunit fugacity guard is essential")
     require(s.im(s.expand(real_mu.det())) != 0, "real-mu complex determinant witness")
 
-    # Boundary-twist Laurent polynomial. On a two-site cycle U0=1,U1=phase.
+    # Boundary-twist Laurent polynomial. On a two-site cycle Unpointed=1,U1=phase.
     # An algebraic t^-1 supplies the adjoint twist on |t|=1; no floating angle.
     t = s.Symbol("t", nonzero=True)
     forward = s.BlockMatrix([[s.zeros(3), s.eye(3)], [-t*phase, s.zeros(3)]]).as_explicit()

@@ -26,7 +26,7 @@
   ],
   "bucket": "DERIVED",
   "claim_role": "countermodel",
-  "code": "U0-APARTNESS-FIBRES",
+  "code": "Unpointed-APARTNESS-FIBRES",
   "defines_terms": [],
   "gate_status": "APPROVED",
   "holds_on": [

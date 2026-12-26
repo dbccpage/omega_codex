@@ -208,7 +208,7 @@ theorem two_unit_passage :
     PassageCertificates.check history s one t (0,1) 1 .projectOldReport = true ∧
     PassageCertificates.check (history ++ [one.event]) t two u (2,3) 1 .projectOldReport = true ∧
     s.budget = 2 ∧ t.budget = 1 ∧ u.budget = 0 ∧ u.obs = some [[2,3],[1],[3]] ∧
-    ∀ x : Fin 4, OmegaCodex.U1.GenesisReadings.columnReading [[2,3],[1],[3]] x.val =
+    ∀ x : Fin 4, OmegaCodex.Genesis.GenesisReadings.columnReading [[2,3],[1],[3]] x.val =
       (decide (base x = 1)) :: (execute task selected x).2 := by decide
 
 end TiedExample

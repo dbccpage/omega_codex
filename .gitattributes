@@ -1761,9 +1761,9 @@ fm/lean/WitnessedDifference/ObstructionProtocolWitnesses.lean -text
 fm/lean/WitnessedDifference/ObstructionReadings.lean -text
 fm/lean/WitnessedDifference/OccurrenceChartGluing.lean -text
 fm/lean/WitnessedDifference/OccurrenceCoverage.lean -text
-fm/lean/WitnessedDifference/OmegaOneHandoff.lean -text
-fm/lean/WitnessedDifference/OmegaOnePaths.lean -text
-fm/lean/WitnessedDifference/OmegaOneSubstitution.lean -text
+fm/lean/WitnessedDifference/OmegaHandoff.lean -text
+fm/lean/WitnessedDifference/OmegaPaths.lean -text
+fm/lean/WitnessedDifference/OmegaSubstitution.lean -text
 fm/lean/WitnessedDifference/OneWayReading.lean -text
 fm/lean/Math/WitnessedDifference/OperationalInnerSplitting.lean -text
 fm/lean/Math/WitnessedDifference/OrbitCalibration.lean -text

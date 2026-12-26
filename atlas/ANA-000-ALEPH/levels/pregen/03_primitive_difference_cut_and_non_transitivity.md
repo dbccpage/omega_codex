@@ -11,7 +11,7 @@
 
 Once bare `<>` and bare `supply` produce zero internal separations ([Chapter 01](01_containerless_ground_and_grammar.md)), the `19L57G1` (`ream`) derivation investigates the weakest formal structure capable of witnessing two distinct endpoints inside the object language.
 
-In Audio Transcripts 03 (`lines 122–126`) and 04 (`line 176`), nine candidate readings for "primitive difference" are described as tested across a 72-cell matrix of Lean 4 checks and countermodels. In [`fm/lean/Aleph/0.0.2.3.0.PrimDiff.lean`](../../../../../fm/lean/Aleph/0.0.2.3.0.PrimDiff.lean) the candidate glossary (lines 26–34) indexes six core strata (`A1`, `A1i`, `A2`, `A3`, `A4`, `A5`). That file also contains `selfdiff_consistent`, `symm_selfdiff_consistent`, `meta_diff_without_assertion`, `no_witness_on_subsingleton`, and the `D2`/`S2` classifications named below. Its header says it restates `fm/lean/AnomalonCosmos/U1/PrimDiff.lean`, and that `fm/lean/AnomalonCosmos/U1/19L57G1/PrimDiff.lean` stated the same signatures for the declarations the two sources share:
+In Audio Transcripts 03 (`lines 122–126`) and 04 (`line 176`), nine candidate readings for "primitive difference" are described as tested across a 72-cell matrix of Lean 4 checks and countermodels. In [`fm/lean/Aleph/0.0.2.3.0.PrimDiff.lean`](../../../../../fm/lean/Aleph/0.0.2.3.0.PrimDiff.lean) the candidate glossary (lines 26–34) indexes six core strata (`A1`, `A1i`, `A2`, `A3`, `A4`, `A5`). That file also contains `selfdiff_consistent`, `symm_selfdiff_consistent`, `meta_diff_without_assertion`, `no_witness_on_subsingleton`, and the `D2`/`S2` classifications named below. Its header says it restates `fm/lean/AnomalonCosmos/Genesis/PrimDiff.lean`, and that `fm/lean/AnomalonCosmos/Genesis/19L57G1/PrimDiff.lean` stated the same signatures for the declarations the two sources share:
 
 ### 1.1 Bare Witnessed Pair (`W` / `A1`) and Collapse Collisions
 
@@ -83,7 +83,7 @@ Fold a slip of paper in half, open it, and pencil **A** on one half and **B** on
 <details>
 <summary>Compare the two tables</summary>
 
-The answers in order are same, across, across, same. They stay that way when the names trade places. Either side can be the one you start from. If you use 0 for same and 1 for across, the four entries are 0, 1, 1, 0. This is the two-place comparison U0 calls a *cut*.
+The answers in order are same, across, across, same. They stay that way when the names trade places. Either side can be the one you start from. If you use 0 for same and 1 for across, the four entries are 0, 1, 1, 0. This is the two-place comparison Unpointed calls a *cut*.
 
 </details>
 
@@ -96,7 +96,7 @@ Both messages read A, A. The crease is still on your paper. Your partner’s cop
 
 </details>
 
-The paper supplies two places you can point to. U0 writes `<>` for the distinction, with neither side first. The exercise gives no way to infer an order of events, who felt something, or whether any particular encounter occurred from that sign alone. If someone says only “I am,” which two experiences, if any, have they offered to compare?
+The paper supplies two places you can point to. Unpointed writes `<>` for the distinction, with neither side first. The exercise gives no way to infer an order of events, who felt something, or whether any particular encounter occurred from that sign alone. If someone says only “I am,” which two experiences, if any, have they offered to compare?
 
 - **Lean 4 & paper references:** [`PrimitiveDifference.lean`](../../../../../fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean) (`S2`, `counterpart`, `swap_preserves_relation`, `no_invariant_unary_separator`, `binary_difference_swap_invariant`) · [`ANA-003-GEN/paper.md`](../../ANA-003-GEN/paper.md) · [`../paper.md`](../paper.md)
 

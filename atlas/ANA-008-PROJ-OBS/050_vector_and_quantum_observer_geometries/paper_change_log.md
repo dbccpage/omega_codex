@@ -5,13 +5,13 @@ Change Log — GS-003: Vector and Quantum Observer Geometries
 
 --- yaml
 title: GS-003 Vector and Quantum Observer Geometries Change Log
-file_name: 006_vector_and_quantum_observer_geometries_change_log.md
+file_name: 006_paper_change_log.md
 file_location: omega_engine/research/published/005_gauge_selection/
 status: Canonical
 authority_effect: None
 paper_id: GS-003
 canonical_version: v0.4
-legacy_filename: 000_vector_and_quantum_observer_geometries.md
+legacy_filename: 000_paper.md
 date: 2026-09-21
 ---
 

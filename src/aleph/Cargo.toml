@@ -1,0 +1,20 @@
+[package]
+name = "aleph"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "MIT OR Apache-2.0"
+description = "Finite executable mirror of the Aleph core (PreMark/Mark, MinusOne, Relation/WIR, Obstruction/O, Refinement/Joint, AuthIncompleteness, Fence, Dual, and finite controls) with AuthorityEffect::None."
+
+[lib]
+name = "aleph"
+path = "src/lib.rs"
+
+[[bin]]
+name = "aleph-check"
+path = "src/bin/aleph_check.rs"
+
+[dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+

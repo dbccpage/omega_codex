@@ -13,7 +13,7 @@ One example in the source stays one example.
 The reading address is a filing address. It is not a parent, not a value of S(n), and not a dimension.
 -/
 
-namespace U0.CueWindows
+namespace Unpointed.CueWindows
 
 /-- Frame onsets use a common integer clock. Offsets and the error bound are
 agreed before the take. The endpoints of the response window count. -/
@@ -42,4 +42,4 @@ example : Fits 104 105 1 ∧ Fits 106 105 1 := by unfold Fits; decide
 example : Fits 104 105 1 ∧ ¬ Fits 107 105 1 := by unfold Fits; decide
 example : ¬ Fits 104 110 1 ∧ ¬ Fits 107 110 1 := by unfold Fits; decide
 
-end U0.CueWindows
+end Unpointed.CueWindows

@@ -37,7 +37,7 @@
         "fm/lean/verification": 8,
         "omega_engine": 3,
         "omega_engine_applications": 28,
-        "omega_engine_one_aleph_ir": 15,
+        "omega_engine/alephir": 15,
         "omega_engine_pfp": 116,
         "src": 2
       },
@@ -2372,7 +2372,7 @@
           },
           "export_batch_elapsed_ms": 4302.68,
           "module": "Aleph.«0.0.0.0.0.MinusOne»",
-          "source": "/workspace/work/omega-main/fm/lean/Aleph/0.0.0.0.0.MinusOne.lean",
+          "source": "/workspace/work/omega-main/fm/lean/Aleph/0.0.0.0.0.MinusAlephCore.lean",
           "source_sha256": "2a067cd480f5d45795907ef87cffb2c67206a273095e02a93fd0ae897b46ea13",
           "stages": [
             "DISCOVERED",
@@ -2717,7 +2717,7 @@
           },
           "export_batch_elapsed_ms": 6794.14,
           "module": "Aleph.Sciences.Quantum.DiscreteDynamicsStone",
-          "source": "/workspace/work/omega-main/fm/lean/Aleph/Sciences/Quantum/DiscreteDynamicsStone.lean",
+          "source": "/workspace/work/omega-main/fm/lean/Aleph/Sciences/Quantum/DiscreteDynamicsStAlephCore.lean",
           "source_sha256": "5300cd8b6228711a931bfd3decbfea4ff1274e8114c54e98fc9a09a44a4b2429",
           "stages": [
             "DISCOVERED",

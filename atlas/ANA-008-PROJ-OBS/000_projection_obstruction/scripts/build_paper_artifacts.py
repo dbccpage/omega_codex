@@ -32,7 +32,7 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 
 PACKAGE_ROOT = Path(__file__).resolve().parents[1]
-PAPER_MD = PACKAGE_ROOT / "projection_obstruction.md"
+PAPER_MD = PACKAGE_ROOT / "paper.md"
 PREAMBLE = PACKAGE_ROOT / "scripts" / "obstruction-preamble.tex"
 TEX_OUT = PACKAGE_ROOT / "projection_obstruction.tex"
 PDF_OUT = PACKAGE_ROOT / "projection_obstruction.pdf"

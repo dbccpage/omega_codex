@@ -52,7 +52,7 @@ The entries below preserve historical release claims. Their broader assertions a
   - Proved **Theorem 4.11 (Exact Non-Abelian 4D Simplicial Gauge Holonomy):** Exact representations over cyclotomic field $\mathbb{Q}(\zeta_8)$ certifying $Q_8$, $2T$, and $\mathrm{SO}(4)$ Wilson loop holonomies, non-abelian curvature defects, and trace gauge invariance on 4D simplicial complexes.
   - Proved **Corollary 4.11a (Discrete Non-Abelian Bianchi Identity on 4-Simplices):** Discrete non-abelian Bianchi operator $\mathcal{B}(\tau) = I_n$ closes across all 5 bounding 3-cells (tetrahedra) and total boundary $\prod \mathcal{B}_0 = I_n$ with zero defect in $\mathbb{Q}(\zeta_8)$.
 - **Complete Computational Engine:** Added `code/curved_bicomplex.py`, `code/exact_coda_solver.py`, `code/prime_triad_router.py`, `code/ddc_poset_trace.py`, `code/symbol_game_downmap.py`, `code/regge_face_poset.py`, `code/quantum_sheaf_contextuality.py`, `code/cyclotomic_gauge.py`, `code/tests/test_cyclotomic_gauge_4d.py`, and test suite expanded to 93 passing tests with 100% pass rate.
-- **Claim Registry Expanded:** Added claims `PO001-C16` through `PO001-C27` to `covering_edge_descent_claim_ledger.md` and `covering_edge_descent_claim_ledger.yaml`.
+- **Claim Registry Expanded:** Added claims `PO001-C16` through `PO001-C27` to `paper_claim_ledger.md` and `paper_claim_ledger.yaml`.
 
 ## v1.1 (2026-09-27) — Operator Cocycle and Cohomology Scope Correction
 

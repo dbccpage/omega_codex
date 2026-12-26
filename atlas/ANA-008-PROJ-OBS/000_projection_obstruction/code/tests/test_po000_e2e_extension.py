@@ -503,8 +503,8 @@ class TestTier1FeatureCoverage:
 
     def test_tier1_f21_manuscript_claims_and_theorems_structure(self):
         """F21: Manuscript claims and theorems structure validation."""
-        manuscript_path = _code_dir.parent / "projection_obstruction.md"
-        assert manuscript_path.exists(), "projection_obstruction.md must exist"
+        manuscript_path = _code_dir.parent / "paper.md"
+        assert manuscript_path.exists(), "paper.md must exist"
         text = manuscript_path.read_text(encoding="utf-8")
         # Ensure core sections are referenced
         assert "PO-000" in text
@@ -512,8 +512,8 @@ class TestTier1FeatureCoverage:
 
     def test_tier1_f22_claim_ledger_and_certificate_alignment(self):
         """F22: Claim ledger and certificate alignment verification."""
-        ledger_md = _code_dir.parent / "projection_obstruction_claim_ledger.md"
-        ledger_yaml = _code_dir.parent / "projection_obstruction_claim_ledger.yaml"
+        ledger_md = _code_dir.parent / "paper_claim_ledger.md"
+        ledger_yaml = _code_dir.parent / "paper_claim_ledger.yaml"
         assert ledger_md.exists()
         assert ledger_yaml.exists()
         md_text = ledger_md.read_text(encoding="utf-8")
@@ -702,7 +702,7 @@ class TestTier2BoundaryAndCornerCases:
 
     def test_tier2_claim_ledger_hash_invariants(self):
         """Audit: Ledger hash files must be non-empty and UTF-8 encoded."""
-        ledger = _code_dir.parent / "projection_obstruction_claim_ledger.yaml"
+        ledger = _code_dir.parent / "paper_claim_ledger.yaml"
         content = ledger.read_text(encoding="utf-8")
         assert len(content) > 1000
         assert "A1:" in content or "claim_id: A1" in content or "A1" in content

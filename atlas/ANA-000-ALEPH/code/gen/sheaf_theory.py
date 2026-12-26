@@ -366,7 +366,7 @@ def sheafify(presheaf: Presheaf[T]) -> Presheaf[Tuple[T, ...]]:
 
 def make_constant_presheaf(topology: PosetTopology, val: str) -> Presheaf[str]:
     """Constant presheaf assigns val to EVERY open set, including disconnected ones.
-    Fails S2 on disjoint unions U = U1 uplus U2!
+    Fails S2 on disjoint unions U = Genesis uplus U2!
     """
     sections = {u: [val] for u in [OpenSet(frozenset(s)) for s in [set(), topology.base_elements]]}
     for p in topology.base_elements:

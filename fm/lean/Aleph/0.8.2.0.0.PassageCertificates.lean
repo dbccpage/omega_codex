@@ -14,7 +14,7 @@ report through projection. The history may contain explicit funding events.
 
 namespace Aleph.PassageCertificates
 
-open PrimitivePassage OmegaCodex.U1.GenesisReadings PassageReports
+open PrimitivePassage OmegaCodex.Genesis.GenesisReadings PassageReports
 
 inductive Operation where
   | extend (column : List Nat)

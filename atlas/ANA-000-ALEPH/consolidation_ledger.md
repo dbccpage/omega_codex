@@ -1,6 +1,6 @@
 # ANA-666 consolidation ledger
 
-> **2026-12-25 update:** The foundational consolidation across `atlas/ANA-000-ONE-ALEPH`, `experiments/006_below_above_outside_lean`, `atlas/ANA-004-WDP`, and `fm/lean/` is recorded in [MIGRATION_LEDGER.md](MIGRATION_LEDGER.md), [FOUNDATIONAL_DAG.md](FOUNDATIONAL_DAG.md), [OPERADS_AND_ANTIBODIES.md](OPERADS_AND_ANTIBODIES.md), and `paper_claim_ledger.md` Part XII (verified on `leanprover/lean4:v4.35.0`). Historical pre-consolidation counts below remain pinned to their original base `cde7b1a7`.
+> **2026-12-25 update:** The foundational consolidation across `atlas/ANA-000-ALEPH`, `experiments/006_below_above_outside_lean`, `atlas/ANA-004-WDP`, and `fm/lean/` is recorded in [migration_ledger.md](migration_ledger.md), [foundational_dag.md](foundational_dag.md), [operads_and_antibodies.md](operads_and_antibodies.md), and `paper_claim_ledger.md` Part XII (verified on `leanprover/lean4:v4.35.0`). Historical pre-consolidation counts below remain pinned to their original base `cde7b1a7`.
 
 AuthorityEffect: None. Base: main `cde7b1a7a2d2a323ce7885288ad163cc3b827cd7`.
 Relationship and verification status are separate columns throughout: a
@@ -21,8 +21,8 @@ deletion.
 Headline finding, stated plainly: the historical mathematics mostly does
 **not** already exist in `lean4/One`. Of 243 grouped rows only 2 are MERGED
 (forced separation, replay necessity — both are the kernel obstruction
-`One.Kernel.O`/`Factors`). The estate is three disconnected components:
-the main component `One.lean` imports, and three `Init`-only islands
+`AlephCore.Kernel.O`/`Factors`). The estate is three disconnected components:
+the main component `AlephCore.lean` imports, and three `Init`-only islands
 (`0.0.MinusOne`, `1.6.DemandRelativeElimination`,
 `4.0.ConstructiveSynthesis`) imported by nothing. MinusOne has two island
 owners and none in the main component; PreMark has no named declaration
@@ -39,7 +39,7 @@ work, ledgered OPEN/INDEPENDENT below, not silently dropped.
 
 | Measure | Before | After |
 |---|---:|---:|
-| Lean files in `lean4/One` (+ `One.lean`) | 17 | 17 |
+| Lean files in `lean4/One` (+ `AlephCore.lean`) | 17 | 17 |
 | Lean lines | 16,458 | 16,586 |
 | Definitions (def/structure/inductive/abbrev) | 917 | 923 |
 | Theorems | 976 | 985 |
@@ -49,7 +49,7 @@ work, ledgered OPEN/INDEPENDENT below, not silently dropped.
 Build: `lake build` at pinned `leanprover/lean4:v4.33.0`, exit 0, 19 jobs
 (before and after; 11 pre-existing linter warnings in
 `1.5.FaithfulNormalization`). Axiom audit: the estate's own `#print axioms`
-tails (139 principals in `One.lean`, 50 in `3.1`, 35 in `4.0`, 20 in `2.3`)
+tails (139 principals in `AlephCore.lean`, 50 in `3.1`, 35 in `4.0`, 20 in `2.3`)
 report only subsets of {propext, Classical.choice, Quot.sound}; the nine
 new theorems in `1.4.Consolidation` were audited individually: seven
 axiom-free, `verdict_not_constant` propext only,
@@ -80,7 +80,7 @@ licensed by the catalog's own ascent triad. The 38 independent levels are
 candidate admission nodes, not yet formalized — OPEN.
 
 **C. Observation.** Forced separation and replay necessity reduce to
-`One.Kernel.O_blocks_factors`/`Factors` (MERGED). The rest does not:
+`AlephCore.Kernel.O_blocks_factors`/`Factors` (MERGED). The rest does not:
 context fidelity, auditor/provenance separation, and mirror transport have
 no owner. Absence-of-witness vs witnessed-negative is now a type
 (`One.StructuralAdmission.Verdict`, `absent_ne_negative`); the estate's six
@@ -120,9 +120,9 @@ it) is open; PreMark is currently duplicated, unnamed as such.
 
 | Source claim | Disposition | Surviving declaration | Preservation argument | Verification |
 |---|---|---|---|---|
-| Forced separation (PS:273-318) | MERGED | `One.Kernel.O_blocks_factors` | same contract: collapse + required difference blocks decoder | statement-level |
-| Replay necessity (PS:1439-1510) | MERGED | `One.Kernel.Factors` | π-collapse + σ-difference blocks auditor | statement-level |
-| Observational equivalence ≈ₙ (PS:637-680) | GENERALIZED | `One.Kernel.FiberConstant`, `1.5 Mergeable` | regime-relative kernel | name-level |
+| Forced separation (PS:273-318) | MERGED | `AlephCore.Kernel.O_blocks_factors` | same contract: collapse + required difference blocks decoder | statement-level |
+| Replay necessity (PS:1439-1510) | MERGED | `AlephCore.Kernel.Factors` | π-collapse + σ-difference blocks auditor | statement-level |
+| Observational equivalence ≈ₙ (PS:637-680) | GENERALIZED | `AlephCore.Kernel.FiberConstant`, `1.5 Mergeable` | regime-relative kernel | name-level |
 | Listed histories recon (LH:247-308) | SPECIALIZED | external `fm/lean/Aleph/0.4.4.0.72.ListedHistorySummary` | five mechanized parts; off-image `none` | supplied |
 | Mirror transport contract (ME) | INDEPENDENT | `One.StructuralAdmission.shared_report_not_transport` (separation only) | shared report ⇏ transport, proved; positive law unowned | proved (negative) |
 | MSS-N levels 00–100 (LV) | REDUNDANT as enumeration; 38 INDEPENDENT nodes | `One.StructuralAdmission.Admission/Available` | presupposition poset replaces rank | proved (shape) |
@@ -161,8 +161,8 @@ extraction; totals count primary.)
 | docs/gen/foundations__genesis_19L57G1.md | 894 | full | E01–E183 |
 | docs/gen/primitives_monograph.md | 553 | full | taxonomy + fidelity fence |
 | docs/gen/omega_codex_eschaton__machine_context.json | 871 | structural | — |
-| docs/gen/omega_codex_eschaton__EPIC_OMEGA_CODEX_ESCHATON.md | 225 | full | campaign pins |
-| docs/gen/omega_codex_eschaton__Genesis_Reconstruction.md | 443 | full | — |
+| docs/gen/omega_codex_eschaton__epic_omega_codex_eschaton.md | 225 | full | campaign pins |
+| docs/gen/omega_codex_eschaton__genesis_reconstruction.md | 443 | full | — |
 | docs/gen/genesis.md | 116 | full | — |
 
 Note on names: the assignment's `pre_genesis_sources_and_listed_history(1).md`

@@ -92,7 +92,7 @@ JSON claimed 797 address files and had no total.
 ## 3. Census method, and its limits
 
 - **Imports**: `aleph_ir.inventory.parse_imports` from
-  `omega_engine_one_aleph_ir` (import-parser/v3, syntactic header
+  `omega_engine/alephir` (import-parser/v3, syntactic header
   extraction — not elaboration, nothing compiled), with module
   identity by `aleph_ir.inventory.canon_module` / `module_of` (dots
   inside a filename stay in that component). The manifest generator

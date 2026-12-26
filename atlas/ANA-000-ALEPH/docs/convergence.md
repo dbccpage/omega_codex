@@ -13,7 +13,7 @@ Build the existing engine from the repository root.
 
 ```sh
 cargo build --locked --manifest-path src/alephir/Cargo.toml
-export PYTHONPATH="$PWD/omega_engine_one_aleph_ir"
+export PYTHONPATH="$PWD/omega_engine/alephir"
 ```
 
 Replay selects declarations by the source digest and export policy as well as
@@ -171,11 +171,11 @@ lake build PhaseKernels.CayleyStep PhaseKernels.PointSourceCurvature \
   PhaseKernels.QiMatrixCayley
 
 cargo test --locked --offline --manifest-path src/alephir/Cargo.toml
-python3 -m unittest -v omega_engine_one_aleph_ir/tests/test_dual_vertical_v1.py \
-  omega_engine_one_aleph_ir/tests/test_store_compat_and_recovery.py \
-  omega_engine_one_aleph_ir/tests/test_reconstruction_review.py
-lake --dir atlas/ANA-000-ONE-ALEPH/lean4 build \
-  'One.«8.0.WitnessedDifference»' 'One.«8.1.CodaPrimitiveAxiomatics»'
+python3 -m unittest -v omega_engine/alephir/tests/test_dual_vertical_v1.py \
+  omega_engine/alephir/tests/test_store_compat_and_recovery.py \
+  omega_engine/alephir/tests/test_reconstruction_review.py
+lake --dir atlas/ANA-000-ALEPH/lean4 build \
+  'AlephCore.«8.0.WitnessedDifference»' 'AlephCore.«8.1.CodaPrimitiveAxiomatics»'
 ```
 
 The earlier v4.36.0 Mathlib receipts report 275 modules requested on the

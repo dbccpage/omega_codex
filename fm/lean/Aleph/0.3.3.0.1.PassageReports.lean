@@ -10,7 +10,7 @@ which equal readings constitute an active demand. Reachability supplies the
 off-diagonal invariant for the selected pair.
 -/
 
-namespace OmegaCodex.U1.GenesisReadings
+namespace OmegaCodex.Genesis.GenesisReadings
 
 open PrimitivePassage
 
@@ -39,11 +39,11 @@ theorem zero_iff_reading (cols : List (List Nat)) (i j : Nat) :
     by_cases hi : i ∈ c <;> by_cases hj : j ∈ c <;>
       simp [columnReading, sepCol, hi, hj, ih]
 
-end OmegaCodex.U1.GenesisReadings
+end OmegaCodex.Genesis.GenesisReadings
 
 namespace Aleph.PassageReports
 
-open PrimitivePassage OmegaCodex.U1.GenesisReadings
+open PrimitivePassage OmegaCodex.Genesis.GenesisReadings
 
 /-- Exact directed restriction of the report obstruction on a replay from genesis. -/
 theorem reachable_obstruction_iff (history : List PEvent) (cols : List (List Nat))

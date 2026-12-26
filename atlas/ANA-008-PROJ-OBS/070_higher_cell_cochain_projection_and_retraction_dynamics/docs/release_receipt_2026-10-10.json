@@ -93,7 +93,7 @@
   "evidence_carry_forward": "The 74 focused tests, static census and direct notebook replay used execution_archive_sha256. Subsequent payload differences are date-line Markdown hard-break formatting, its source hash receipt, and preservation of the existing short-description/keywords/identity/license sections. TeX/PDF/compiler outputs and all executable evidence bytes remain identical. Final selected ZIP integrity was rechecked from a new clean extraction; no redundant test rerun.",
   "byte_identical_rebuild": true,
   "payload_delta_after_execution": [
-    "higher_cell_cochain_projection_and_retraction_dynamics.md",
+    "paper.md",
     "docs/descriptions.md",
     "docs/pdf_build_receipt.md"
   ],

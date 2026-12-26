@@ -50,7 +50,7 @@
       ],
       "existing_omega_copies": [
         {
-          "file": "../../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.cochain.dhnf.yaml",
+          "file": "../../../../../atlas/ANA-053-SYMBOLGAME/normal_forms_wdp/nf.cochain.dhnf.yaml",
           "sha256": "618d7e3704087043938fd15857c3a9b42e86038838f0c49921d443b333c12e3a",
           "byte_identical_to_source": false
         },
@@ -60,7 +60,7 @@
           "byte_identical_to_source": false
         },
         {
-          "file": "../../../../../atlas/ANA-000-ONE-ALEPH/normal_forms/mssn/nf.cochain.dhnf.yaml",
+          "file": "../../../../../atlas/ANA-000-ALEPH/normal_forms/mssn/nf.cochain.dhnf.yaml",
           "sha256": "ae963aba774fbf17778bdb45f65d30e50115aade673cc32bdfe73f351565df8f",
           "byte_identical_to_source": false
         }
@@ -125,7 +125,7 @@
       ],
       "existing_omega_copies": [
         {
-          "file": "../../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.coda.tsnf.yaml",
+          "file": "../../../../../atlas/ANA-053-SYMBOLGAME/normal_forms_wdp/nf.coda.tsnf.yaml",
           "sha256": "d446bf4136f2e8b48662da2207597c3673acb076fdd69b96272e2c194c33fdde",
           "byte_identical_to_source": false
         },
@@ -135,7 +135,7 @@
           "byte_identical_to_source": false
         },
         {
-          "file": "../../../../../atlas/ANA-000-ONE-ALEPH/normal_forms/mssn/nf.coda.tsnf.yaml",
+          "file": "../../../../../atlas/ANA-000-ALEPH/normal_forms/mssn/nf.coda.tsnf.yaml",
           "sha256": "95e539f2ad9f3fe7f6fcff9308b82ba404a0fdbca0317fbbb01385e93b794f04",
           "byte_identical_to_source": false
         }
@@ -177,7 +177,7 @@
       "linked_implementation_reviews": [],
       "existing_omega_copies": [
         {
-          "file": "../../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.coda.eqnf.yaml",
+          "file": "../../../../../atlas/ANA-053-SYMBOLGAME/normal_forms_wdp/nf.coda.eqnf.yaml",
           "sha256": "3c3ba1059effab0b4ec861bfe088700ad5af6107e7d82f2212155682e614aed2",
           "byte_identical_to_source": false
         }
@@ -232,7 +232,7 @@
       ],
       "existing_omega_copies": [
         {
-          "file": "../../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.fsp.bssnf.yaml",
+          "file": "../../../../../atlas/ANA-053-SYMBOLGAME/normal_forms_wdp/nf.fsp.bssnf.yaml",
           "sha256": "a4a7aae87b59207bbe3e1a77b68067aa4e5e94801edcd65b267aeb28994927a5",
           "byte_identical_to_source": false
         }
@@ -287,7 +287,7 @@
       ],
       "existing_omega_copies": [
         {
-          "file": "../../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.fsp.micnf.yaml",
+          "file": "../../../../../atlas/ANA-053-SYMBOLGAME/normal_forms_wdp/nf.fsp.micnf.yaml",
           "sha256": "a4dc2755b57e32ad687f64df9ddef388ba662dea599b9394e4c0792445cf5935",
           "byte_identical_to_source": false
         }
@@ -330,7 +330,7 @@
       "linked_implementation_reviews": [],
       "existing_omega_copies": [
         {
-          "file": "../../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.coda.gbqnf.yaml",
+          "file": "../../../../../atlas/ANA-053-SYMBOLGAME/normal_forms_wdp/nf.coda.gbqnf.yaml",
           "sha256": "dc4e8afbbce38a9ed7b520b161f7dd34a50fca5cc24d85514d96ed0a903b7ad3",
           "byte_identical_to_source": false
         }
@@ -509,7 +509,7 @@
       "linked_implementation_reviews": [],
       "existing_omega_copies": [
         {
-          "file": "../../../../../atlas/ANA-000-ONE-ALEPH/normal_forms/mssn/nf.representation.gnf.yaml",
+          "file": "../../../../../atlas/ANA-000-ALEPH/normal_forms/mssn/nf.representation.gnf.yaml",
           "sha256": "7d1d1c078b88c8cf0fff22e6996678c421b4d03ede92cd3336d3a066356699f8",
           "byte_identical_to_source": false
         }

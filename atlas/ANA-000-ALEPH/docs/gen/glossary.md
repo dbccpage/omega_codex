@@ -12,7 +12,7 @@ REPOSITORY) have [their own page](start_here__how_we_know__status_words.md).
 | Basepoint | A starting choice that everything else is then measured from. | [4](start_here__toys__04_the_sign_character.md) |
 | Bill | The list of everything admitted, each with its price. | [3](start_here__toys__03_what_is_primitive.md), [12](start_here__toys__12_the_genesis_ladder.md) |
 | C2 | The two-element group: do nothing, or swap. | [2](start_here__toys__02_two_things_no_names.md), [4](start_here__toys__04_the_sign_character.md) |
-| Capacity | In the counting-cost work, a cost multiplied by the cost read back in full. | [7b](start_here__toys__07b_one_way_of_seeing.md) |
+| Capacity | In the counting-cost work, a cost multiplied by the cost read back in full. | [7b](start_here__toys__07b_way_of_seeing.md) |
 | Carrier | The collection of things a relation is drawn on (the "paper"). | [3](start_here__toys__03_what_is_primitive.md) |
 | Certificate | A short record that a checker can follow to confirm an answer. | [10](start_here__toys__10_what_a_rule_follower_can_do.md) |
 | Character | A rule attaching plus or minus to each swap so that combining swaps combines the signs. | [4](start_here__toys__04_the_sign_character.md) |
@@ -20,7 +20,7 @@ REPOSITORY) have [their own page](start_here__how_we_know__status_words.md).
 | Collapsed, separable | No allowed question tells a pair apart; some allowed question does. | [5](start_here__toys__05_what_you_may_forget.md) |
 | Counterpart | The one other position. Taking the counterpart twice returns you, and nothing is its own counterpart. | [2](start_here__toys__02_two_things_no_names.md) |
 | Countermodel | A small written example showing that something does not follow. | [3](start_here__toys__03_what_is_primitive.md) |
-| Counting cost | A sum of absolute amounts, possibly weighted. | [7b](start_here__toys__07b_one_way_of_seeing.md) |
+| Counting cost | A sum of absolute amounts, possibly weighted. | [7b](start_here__toys__07b_way_of_seeing.md) |
 | D2 | The directed relation on two positions: one arrow from the first to the second. | [3](start_here__toys__03_what_is_primitive.md) |
 | Decoder | A yes or no function of what was observed. | [2b](start_here__toys__02b_the_mirror.md) |
 | Defect | The part of a true motion that an approximation cannot follow. | [8](start_here__toys__08_what_a_shadow_eats.md) |
@@ -56,10 +56,10 @@ REPOSITORY) have [their own page](start_here__how_we_know__status_words.md).
 | Priced observation | Looking costs something, and the cost is counted. | [5b](start_here__toys__05b_keeping_and_refusing.md) |
 | Primitive | Cannot be rebuilt from the other pieces, within a stated class. | [3](start_here__toys__03_what_is_primitive.md) |
 | Projection | A flattening that keeps one picture and discards the rest. | [8](start_here__toys__08_what_a_shadow_eats.md) |
-| Readout | A named way of reading a value off a thing. | [5](start_here__toys__05_what_you_may_forget.md), [7b](start_here__toys__07b_one_way_of_seeing.md) |
+| Readout | A named way of reading a value off a thing. | [5](start_here__toys__05_what_you_may_forget.md), [7b](start_here__toys__07b_way_of_seeing.md) |
 | Realization | A model that illustrates a stage and has no authority to extend it. | [11](start_here__toys__11_stages_and_the_ledger.md) |
 | Receipt | A file pinning exactly which source text and theorems were checked. | [Reading the map](start_here__how_we_know__reading_the_map.md) |
-| Reciprocity | Independence in one direction implies it in the other; an admitted move in the counting-cost work. | [7b](start_here__toys__07b_one_way_of_seeing.md) |
+| Reciprocity | Independence in one direction implies it in the other; an admitted move in the counting-cost work. | [7b](start_here__toys__07b_way_of_seeing.md) |
 | Refusal | A specified step that returns "no next state". A property of written rules, not a performed act. | [5b](start_here__toys__05b_keeping_and_refusing.md) |
 | Register | One of the two books kept per stage: the open list and the history. | [11](start_here__toys__11_stages_and_the_ledger.md) |
 | Regime | What has been admitted so far; a system whose power is only its declared rules. | [1](start_here__toys__01_the_first_mark.md), [12](start_here__toys__12_the_genesis_ladder.md) |

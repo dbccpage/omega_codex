@@ -22,14 +22,14 @@ separate; neither class promotes the other.
     LAYER I : `One` — THE ULTIMATE COMPRESSION KERNEL
 ============================================================================ -/
 
-namespace One
+namespace AlephCore
 
 inductive AuthorityEffect where
   | none
   | claimed
   deriving DecidableEq, Repr
 
-/-! ## 1. `One.Fence` — Refusals, Empty vs. Inhabited Mark, and Indeterminacy -/
+/-! ## 1. `AlephCore.Fence` — Refusals, Empty vs. Inhabited Mark, and Indeterminacy -/
 
 namespace Fence
 
@@ -136,7 +136,7 @@ theorem continuation_not_fixed :
 
 end Fence
 
-/-! ## 2. `One.Kernel` — The Descent Obstruction Calculus (IR-1) -/
+/-! ## 2. `AlephCore.Kernel` — The Descent Obstruction Calculus (IR-1) -/
 
 namespace Kernel
 
@@ -514,7 +514,7 @@ theorem free_or_paid {X : Type u} {R : Type v} {Q : Type w} [Nonempty Q]
 
 end Kernel
 
-/-! ## 3. `One.Dual` — Lift-Forget Normal Form & Additive Difference Layer (IR-2) -/
+/-! ## 3. `AlephCore.Dual` — Lift-Forget Normal Form & Additive Difference Layer (IR-2) -/
 
 namespace Dual
 
@@ -806,10 +806,10 @@ theorem ir1_does_not_determine_ir2 :
 
 end Cycle
 end Dual
-end One
+end AlephCore
 
 /-! ## Axiom census (named subset; see header Terms) -/
 
-#print axioms One.Kernel.O_blocks_factors
-#print axioms One.Kernel.total_factorization
-#print axioms One.Kernel.free_or_paid
+#print axioms AlephCore.Kernel.O_blocks_factors
+#print axioms AlephCore.Kernel.total_factorization
+#print axioms AlephCore.Kernel.free_or_paid

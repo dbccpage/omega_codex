@@ -31,7 +31,7 @@ def copy_package(target, omit=None):
 @pytest.mark.parametrize("fault", ["duplicate", "empty_destination", "foreign_destination"])
 def test_legacy_disposition_checks_are_independent_of_index_generation(tmp_path, fault):
     package = copy_package(tmp_path / "package")
-    ledger = package / "coda_claim_ledger.md"
+    ledger = package / "paper_claim_ledger.md"
     text = ledger.read_text(encoding="utf-8")
     if fault == "duplicate":
         text = text.replace("| FDN-02 |", "| FDN-01 |", 1)

@@ -1,6 +1,6 @@
-import One.«1.0.Core»
-import One.«1.2.AlephIR»
-import One.«2.0.LocalCuts»
+import AlephCore.«1.0.Core»
+import AlephCore.«1.2.AlephIR»
+import AlephCore.«2.0.LocalCuts»
 
 set_option autoImplicit false
 
@@ -46,7 +46,7 @@ theorem joint_future (step : X → Act → Option X) (p : X → P) (q : X → Q)
 #print axioms joint_future
 end AlephIR.SymbolGame
 
-namespace One.FaithfulNormalization
+namespace AlephCore.FaithfulNormalization
 
 
 /-! ## Restated definitions (shape of `Aleph.Discovery.Pfp`) -/
@@ -63,7 +63,7 @@ def Stable {X A L Z : Type} (T : FutureTable X A L) (q : X → Z) : Prop :=
 
 def Faithful {X A L Z W : Type} (T : FutureTable X A L)
     (q0 : X → W) (q : X → Z) : Prop :=
-  One.Kernel.Refines q q0 ∧ Stable T q
+  AlephCore.Kernel.Refines q q0 ∧ Stable T q
 
 def runWord {X A L : Type} (T : FutureTable X A L) : List A → X → Option X
   | [], x => some x
@@ -114,7 +114,7 @@ theorem stable_pair {X A L Z₁ Z₂ : Type} (T : FutureTable X A L)
 `sameFuture_joint`, used as the induction step below). -/
 theorem mergeable_joint {X A L W V : Type} (T : FutureTable X A L)
     (q : X → W) (p : X → V) (x y : X) :
-    Mergeable T (One.Kernel.Joint q p) x y ↔
+    Mergeable T (AlephCore.Kernel.Joint q p) x y ↔
       Mergeable T q x y ∧ Mergeable T p x y := by
   constructor
   · rintro ⟨Z, r, ⟨href, hst⟩, hxy⟩
@@ -137,7 +137,7 @@ theorem mergeable_congr_kernel {X A L W V : Type} (T : FutureTable X A L)
 /-- **Monotonicity** (new as a theorem; prose only in Aleph.md §3):
 a finer demand normalizes to a smaller relation. -/
 theorem mergeable_mono {X A L W V : Type} (T : FutureTable X A L)
-    {q : X → W} {p : X → V} (h : One.Kernel.Refines q p) {x y : X}
+    {q : X → W} {p : X → V} (h : AlephCore.Kernel.Refines q p) {x y : X}
     (hm : Mergeable T q x y) : Mergeable T p x y := by
   obtain ⟨Z, r, ⟨href, hst⟩, hxy⟩ := hm
   exact ⟨Z, r, ⟨fun a b hab => h a b (href a b hab), hst⟩, hxy⟩
@@ -185,9 +185,9 @@ theorem mergeable_family {X A L : Type} (T : FutureTable X A L)
       (fun _ _ => ⟨fun _ => rfl, fun _ => rfl⟩) x y).mpr h.1⟩
   | cons q qs ih =>
     have hker : ∀ a b, jointList (q :: qs) a = jointList (q :: qs) b ↔
-        One.Kernel.Joint q (jointList qs) a = One.Kernel.Joint q (jointList qs) b := by
+        AlephCore.Kernel.Joint q (jointList qs) a = AlephCore.Kernel.Joint q (jointList qs) b := by
       intro a b
-      simp [jointList, One.Kernel.Joint, Prod.ext_iff]
+      simp [jointList, AlephCore.Kernel.Joint, Prod.ext_iff]
     rw [mergeable_congr_kernel T hker, mergeable_joint, ih]
     constructor
     · rintro ⟨hq, hconst, hqs⟩
@@ -218,9 +218,9 @@ normalization already implies the new demand's normalization. This is
 the reuse statement behind Aleph.md §3, at fixed `T`. -/
 theorem mergeable_adjoin {X A L W V : Type} (T : FutureTable X A L)
     (q : X → W) (p : X → V) (x y : X) :
-    (Mergeable T (One.Kernel.Joint q p) x y → Mergeable T q x y) ∧
+    (Mergeable T (AlephCore.Kernel.Joint q p) x y → Mergeable T q x y) ∧
     ((∀ a b, Mergeable T q a b → Mergeable T p a b) →
-      (Mergeable T (One.Kernel.Joint q p) x y ↔ Mergeable T q x y)) := by
+      (Mergeable T (AlephCore.Kernel.Joint q p) x y ↔ Mergeable T q x y)) := by
   refine ⟨fun h => ((mergeable_joint T q p x y).mp h).1, fun himp => ?_⟩
   rw [mergeable_joint]
   exact ⟨fun h => h.1, fun h => ⟨h, himp x y h⟩⟩
@@ -451,7 +451,7 @@ theorem extractSep_some_spec {m k : Nat} {L W : Type} [DecidableEq W]
 
 /-- Separation datum without label coverage: if labels differ, the
 empty word's *label* separates even when every profile agrees — this
-is why `sameFuture_iff`/`horizon_complete` need `One.Kernel.Refines q T.label`,
+is why `sameFuture_iff`/`horizon_complete` need `AlephCore.Kernel.Refines q T.label`,
 while `mergeable_iff` does not. Executable instance below. -/
 def labelTable : FutureTable (Fin 2) (Fin 0) Nat :=
   ⟨fun i => i.val, fun a => a.elim0, fun a => a.elim0⟩
@@ -689,7 +689,7 @@ only fiber constancy. Total decoding on all of `R` additionally needs
 off-image data: a section (constructive), or surjectivity/inhabited
 answers classically (`total_factorization`, existing, uses
 `Classical.choice` per receipt.txt). Admitted decoding additionally
-needs a policy to accept the decoder (`One.LocalCuts.permission_matters`,
+needs a policy to accept the decoder (`AlephCore.LocalCuts.permission_matters`,
 cited in Aleph.md). The separations below are new packaging. -/
 
 
@@ -699,8 +699,8 @@ constancy holds vacuously and the realized-fiber decoder exists
 exists. (Aleph.md §6 lists this as a direct example; here it is a
 checked separation of the two levels.) -/
 theorem realized_not_total_empty :
-    One.Kernel.FiberConstant (fun _ : Empty => ()) (fun e : Empty => e) ∧
-    ¬ One.Kernel.Factors (fun _ : Empty => ()) (fun e : Empty => e) := by
+    AlephCore.Kernel.FiberConstant (fun _ : Empty => ()) (fun e : Empty => e) ∧
+    ¬ AlephCore.Kernel.Factors (fun _ : Empty => ()) (fun e : Empty => e) := by
   refine ⟨fun a => a.elim, ?_⟩
   rintro ⟨d, -⟩
   exact (d ()).elim
@@ -708,8 +708,8 @@ theorem realized_not_total_empty :
 /-- A supplied section gives a total decoder constructively (no
 choice): `d = ν ∘ section`. Contrast classical `total_factorization`. -/
 theorem total_of_section {X R Q : Type} {π : X → R} {ν : X → Q}
-    (hfc : One.Kernel.FiberConstant π ν) (sec : R → X)
-    (hsec : ∀ r, π (sec r) = r) : One.Kernel.Factors π ν :=
+    (hfc : AlephCore.Kernel.FiberConstant π ν) (sec : R → X)
+    (hsec : ∀ r, π (sec r) = r) : AlephCore.Kernel.Factors π ν :=
   ⟨fun r => ν (sec r), fun a => hfc (sec (π a)) a (hsec (π a))⟩
 
 /-- Total decoders are unique on the image of `π`. -/
@@ -749,7 +749,7 @@ def UniqueTotalDecoder {X Y Z : Type} (q : X → Y) (f : X → Z) : Prop :=
 
 /-- Kernel level, one direction only: an existing total decoder forces
 fiber constancy of the demand over the report (the shape of
-`One.Kernel.FiberConstant q f`). The converse — fiber constancy gives a
+`AlephCore.Kernel.FiberConstant q f`). The converse — fiber constancy gives a
 realized decoder, and a total one only with off-image data — is the
 existing `realized_fiber_decode_iff` / `total_factorization`, not this
 lemma. -/
@@ -847,7 +847,7 @@ theorem total_unique_iff_surjective_or_subsingleton {X Y Z : Type}
 
 /-- Same characterization with existence packaged as a hypothesis
 instead of a named decoder. In owner terms the hypothesis is
-`One.Kernel.Factors q f` up to the pointwise/`∘` spelling (next
+`AlephCore.Kernel.Factors q f` up to the pointwise/`∘` spelling (next
 theorem); the named-witness form above is the one to use when the
 decoder itself is data downstream. -/
 theorem total_unique_iff_surjective_or_subsingleton_of_exists
@@ -858,7 +858,7 @@ theorem total_unique_iff_surjective_or_subsingleton_of_exists
   obtain ⟨d, hd⟩ := hex
   exact total_unique_iff_surjective_or_subsingleton hd
 
-/-- Pointwise spelling, matching `One.Kernel.Factors π ν`
+/-- Pointwise spelling, matching `AlephCore.Kernel.Factors π ν`
 (`∃ d, ∀ a, d (π a) = ν a`) and the neighbouring §4 theorems
 `total_unique_on_image` / `total_unique_of_surjective` /
 `total_not_unique_off_image`: with an existing decoder `d`, pointwise
@@ -989,7 +989,7 @@ def AdmittedDecoder {X R Q : Type} (π : X → R) (ν : X → Q)
   ∃ d : R → Q, (∀ a, d (π a) = ν a) ∧ policy d
 
 theorem total_not_admitted :
-    One.Kernel.Factors (fun _ : Unit => ()) (fun _ : Unit => true) ∧
+    AlephCore.Kernel.Factors (fun _ : Unit => ()) (fun _ : Unit => true) ∧
     ¬ AdmittedDecoder (fun _ : Unit => ()) (fun _ : Unit => true)
       (fun d => d () = false) := by
   refine ⟨⟨fun _ => true, fun _ => rfl⟩, ?_⟩
@@ -1104,10 +1104,10 @@ theorem mergeable_family_cons {X A L : Type} (T : FutureTable X A L)
     Mergeable T (jointList (q :: qs)) x y ↔
       Mergeable T q x y ∧ Mergeable T (jointList qs) x y := by
   have hker : ∀ a b, jointList (q :: qs) a = jointList (q :: qs) b ↔
-      One.Kernel.Joint q (jointList qs) a =
-        One.Kernel.Joint q (jointList qs) b := by
+      AlephCore.Kernel.Joint q (jointList qs) a =
+        AlephCore.Kernel.Joint q (jointList qs) b := by
     intro a b
-    simp [jointList, One.Kernel.Joint, Prod.ext_iff]
+    simp [jointList, AlephCore.Kernel.Joint, Prod.ext_iff]
   rw [mergeable_congr_kernel T hker, mergeable_joint]
 
 /-- Append form: adjoining a whole family intersects normalizations. -/
@@ -1193,8 +1193,8 @@ theorem mergeable_hetFamily {X A L : Type} (T : FutureTable X A L)
     have hker : ∀ a b,
         HetDemands.jointDemand (.cons q rest) a =
           HetDemands.jointDemand (.cons q rest) b ↔
-        One.Kernel.Joint q rest.jointDemand a =
-          One.Kernel.Joint q rest.jointDemand b := by
+        AlephCore.Kernel.Joint q rest.jointDemand a =
+          AlephCore.Kernel.Joint q rest.jointDemand b := by
       intro a b
       exact Iff.rfl
     rw [mergeable_congr_kernel T hker, mergeable_joint, ih]
@@ -1564,7 +1564,7 @@ indistinguishability (owner shape: `sameFuture_iff` /
 `horizon_complete` at the all-words level). -/
 theorem mergeable_iff_futureEq_of_label_coverage {X A L W : Type}
     (T : FutureTable X A L) (q : X → W)
-    (labels : One.Kernel.Refines q T.label) (x y : X) :
+    (labels : AlephCore.Kernel.Refines q T.label) (x y : X) :
     Mergeable T q x y ↔ FutureEq T q x y := by
   constructor
   · intro hm w
@@ -1602,7 +1602,7 @@ Classical: existence is extracted from the future-report inequality;
 the finite extraction below is the constructive form. -/
 theorem exists_separating_of_not_mergeable {X A L W : Type}
     (T : FutureTable X A L) (q : X → W)
-    (labels : One.Kernel.Refines q T.label) {x y : X}
+    (labels : AlephCore.Kernel.Refines q T.label) {x y : X}
     (hm : ¬ Mergeable T q x y) :
     ∃ w : List A, profile T q x w ≠ profile T q y w := by
   apply Classical.byContradiction
@@ -1622,7 +1622,7 @@ bound, cited not reproved (see §9); here depth is the separating
 word's own length. -/
 theorem extractSep_complete_of_not_mergeable {m k : Nat} {L W : Type}
     [DecidableEq W] (T : FutureTable (Fin m) (Fin k) L)
-    (q : Fin m → W) (labels : One.Kernel.Refines q T.label)
+    (q : Fin m → W) (labels : AlephCore.Kernel.Refines q T.label)
     {x y : Fin m} (hm : ¬ Mergeable T q x y) :
     ∃ (d : Nat) (w : List (Fin k)), extractSep T q x y d = some w ∧
       profile T q x w ≠ profile T q y w ∧
@@ -1787,7 +1787,7 @@ def refineReport {X A L W : Type} (T : FutureTable X A L) (q : X → W) :
 
 theorem refineReport_refines_prev {X A L W : Type}
     (T : FutureTable X A L) (q : X → W) (n : Nat) :
-    One.Kernel.Refines (refineReport T q (n + 1)) (refineReport T q n) :=
+    AlephCore.Kernel.Refines (refineReport T q (n + 1)) (refineReport T q n) :=
   fun _ _ h => congrArg (fun p => p.2.1) h
 
 /-- Refinement-history soundness: agreement at iterate `n` is horizon
@@ -1881,7 +1881,7 @@ coverage this fails (`label_only_separation`: horizon agreement at
 every depth, iterate `1` separates by label). -/
 theorem refineReport_eq_of_horizon_of_label_coverage
     {X A L W : Type} (T : FutureTable X A L) (q : X → W)
-    (labels : One.Kernel.Refines q T.label) :
+    (labels : AlephCore.Kernel.Refines q T.label) :
     ∀ (n : Nat) (x y : X), HorizonEq T q n x y →
       refineReport T q n x = refineReport T q n y := by
   intro n
@@ -1920,7 +1920,7 @@ theorem refineReport_eq_of_horizon_of_label_coverage
 
 theorem refineReport_eq_iff_horizon_of_label_coverage
     {X A L W : Type} (T : FutureTable X A L) (q : X → W)
-    (labels : One.Kernel.Refines q T.label) (n : Nat) (x y : X) :
+    (labels : AlephCore.Kernel.Refines q T.label) (n : Nat) (x y : X) :
     refineReport T q n x = refineReport T q n y ↔
       HorizonEq T q n x y :=
   ⟨refineReport_eq_horizon T q n x y,
@@ -1932,7 +1932,7 @@ shortest separating word. Constructive: failure of extraction is
 horizon agreement, which is iterate agreement. -/
 theorem extractSep_of_refineReport_ne {m k : Nat} {L W : Type}
     [DecidableEq W] (T : FutureTable (Fin m) (Fin k) L)
-    (q : Fin m → W) (labels : One.Kernel.Refines q T.label)
+    (q : Fin m → W) (labels : AlephCore.Kernel.Refines q T.label)
     {d : Nat} {x y : Fin m}
     (hne : refineReport T q d x ≠ refineReport T q d y) :
     ∃ w, extractSep T q x y d = some w ∧
@@ -1966,7 +1966,7 @@ theorem refineReport_ne_of_extractSep_some {m k : Nat} {L W : Type}
 at depth `n+1` returns a word of length exactly `n+1`. -/
 theorem extractSep_length_eq_of_refine_history {m k : Nat}
     {L W : Type} [DecidableEq W] (T : FutureTable (Fin m) (Fin k) L)
-    (q : Fin m → W) (labels : One.Kernel.Refines q T.label)
+    (q : Fin m → W) (labels : AlephCore.Kernel.Refines q T.label)
     {n : Nat} {x y : Fin m}
     (hmerge : refineReport T q n x = refineReport T q n y)
     (hsep : refineReport T q (n + 1) x ≠ refineReport T q (n + 1) y) :
@@ -1985,7 +1985,7 @@ theorem extractSep_length_eq_of_refine_history {m k : Nat}
 
 /-- Strict kernel refinement between two reports. -/
 def StrictRefines {X Z W : Type} (q : X → Z) (p : X → W) : Prop :=
-  One.Kernel.Refines q p ∧ ¬ One.Kernel.Refines p q
+  AlephCore.Kernel.Refines q p ∧ ¬ AlephCore.Kernel.Refines p q
 
 theorem stable_of_injective {X A L Z : Type} (T : FutureTable X A L)
     {s : X → Z} (hs : ∀ x y, s x = s y → x = y) : Stable T s := by
@@ -2026,7 +2026,7 @@ theorem countdown_refineReport_pair {m i j : Nat} (hij : i < j)
     refineReport (countdown m) (fun _ => ()) (i + 1)
         ⟨i, Nat.lt_trans hij hj⟩ ≠
       refineReport (countdown m) (fun _ => ()) (i + 1) ⟨j, hj⟩ := by
-  have labels : One.Kernel.Refines (fun _ : Fin m => ())
+  have labels : AlephCore.Kernel.Refines (fun _ : Fin m => ())
       (countdown m).label := fun _ _ _ => rfl
   obtain ⟨h1, h2⟩ := countdown_horizon_pair hij hj
   exact ⟨(refineReport_eq_iff_horizon_of_label_coverage
@@ -2054,7 +2054,7 @@ theorem countdown_refineReport_stabilized {m : Nat} (hm : 1 ≤ m) :
         refineReport (countdown m) (fun _ => ()) (m - 1) y → x = y) ∧
     Stable (countdown m)
       (refineReport (countdown m) (fun _ => ()) (m - 1)) ∧
-    One.Kernel.Refines
+    AlephCore.Kernel.Refines
       (refineReport (countdown m) (fun _ => ()) (m - 1))
       (refineReport (countdown m) (fun _ => ()) m) := by
   have hinj : ∀ x y : Fin m,
@@ -2104,7 +2104,7 @@ theorem countdown_three_quantities {m : Nat} (hm : 2 ≤ m)
     (∀ n, n < m - 1 →
       StrictRefines (refineReport (countdown m) (fun _ => ()) (n + 1))
         (refineReport (countdown m) (fun _ => ()) n)) ∧
-    One.Kernel.Refines
+    AlephCore.Kernel.Refines
       (refineReport (countdown m) (fun _ => ()) (m - 1))
       (refineReport (countdown m) (fun _ => ()) m) ∧
     HorizonEq (countdown m) (fun _ => ()) (m - 2) x y ∧
@@ -2155,10 +2155,10 @@ name (not reproved): fiber constancy is exactly decodability from
 the realized quotient. -/
 theorem realized_fiber_decode_iff_owner {X R Q : Type}
     (π : X → R) (ν : X → Q) :
-    One.Kernel.Factors
-        (fun a => Quotient.mk (One.Kernel.ReportKernel π) a) ν ↔
-      One.Kernel.FiberConstant π ν :=
-  One.Kernel.realized_fiber_decode_iff π ν
+    AlephCore.Kernel.Factors
+        (fun a => Quotient.mk (AlephCore.Kernel.ReportKernel π) a) ν ↔
+      AlephCore.Kernel.FiberConstant π ν :=
+  AlephCore.Kernel.realized_fiber_decode_iff π ν
 
 /-- Total decoding is the owner's classical characterization:
 fiber constancy plus surjectivity or inhabited answers. The
@@ -2166,22 +2166,22 @@ fiber constancy plus surjectivity or inhabited answers. The
 section form is `total_of_section` in §4. -/
 theorem total_factorization_owner {X R Q : Type}
     (π : X → R) (ν : X → Q) :
-    One.Kernel.Factors π ν ↔
-      One.Kernel.FiberConstant π ν ∧
+    AlephCore.Kernel.Factors π ν ↔
+      AlephCore.Kernel.FiberConstant π ν ∧
         ((∀ r, ∃ x, π x = r) ∨ Nonempty Q) :=
-  One.Kernel.total_factorization π ν
+  AlephCore.Kernel.total_factorization π ν
 
 theorem factors_iff_fiberConstant_of_nonempty_owner {X R Q : Type}
     [Nonempty Q] (π : X → R) (ν : X → Q) :
-    One.Kernel.Factors π ν ↔ One.Kernel.FiberConstant π ν :=
-  One.Kernel.factors_iff_fiberConstant π ν
+    AlephCore.Kernel.Factors π ν ↔ AlephCore.Kernel.FiberConstant π ν :=
+  AlephCore.Kernel.factors_iff_fiberConstant π ν
 
-/-- Admitted decoding at identity demand is `One.LocalCuts.paid`:
+/-- Admitted decoding at identity demand is `AlephCore.LocalCuts.paid`:
 authority is supplied policy data, not a consequence of decodability
-(cf. `total_not_admitted`, `One.LocalCuts.permission_matters`). -/
+(cf. `total_not_admitted`, `AlephCore.LocalCuts.permission_matters`). -/
 theorem admitted_id_iff_paid {X R : Type}
-    (c : One.LocalCuts.Context X R) :
-    AdmittedDecoder c.mark id c.allowed ↔ One.LocalCuts.paid c := by
+    (c : AlephCore.LocalCuts.Context X R) :
+    AdmittedDecoder c.mark id c.allowed ↔ AlephCore.LocalCuts.paid c := by
   constructor
   · rintro ⟨d, hd, hpol⟩
     exact ⟨d, hpol, fun x => hd x⟩
@@ -2195,11 +2195,11 @@ The all-words, cost-free form is the owner's
 theorem profile_joint_eq_iff {X A L W V : Type}
     (T : FutureTable X A L) (q : X → W) (p : X → V) (x y : X)
     (w : List A) :
-    profile T (One.Kernel.Joint q p) x w =
-        profile T (One.Kernel.Joint q p) y w ↔
+    profile T (AlephCore.Kernel.Joint q p) x w =
+        profile T (AlephCore.Kernel.Joint q p) y w ↔
       profile T q x w = profile T q y w ∧
         profile T p x w = profile T p y w := by
-  unfold profile One.Kernel.Joint
+  unfold profile AlephCore.Kernel.Joint
   cases hx : runWord T w x with
   | none =>
     cases hy : runWord T w y with
@@ -2362,7 +2362,7 @@ successive adjunctions is the triple intersection. -/
 theorem mergeable_update_sequential {X A L W V U : Type}
     (T : FutureTable X A L) (q : X → W) (p : X → V) (r : X → U)
     (x y : X) :
-    Mergeable T (One.Kernel.Joint (One.Kernel.Joint q p) r) x y ↔
+    Mergeable T (AlephCore.Kernel.Joint (AlephCore.Kernel.Joint q p) r) x y ↔
       Mergeable T q x y ∧ Mergeable T p x y ∧ Mergeable T r x y := by
   rw [mergeable_joint, mergeable_joint]
   exact ⟨fun h => ⟨h.1.1, h.1.2, h.2⟩, fun h => ⟨⟨h.1, h.2.1⟩, h.2.2⟩⟩
@@ -2373,7 +2373,7 @@ existing normalization changes nothing. (Contrast
 normalize to the total relation.) -/
 theorem mergeable_update_const {X A L W : Type} (T : FutureTable X A L)
     (q : X → W) (x y : X) :
-    Mergeable T (One.Kernel.Joint q (fun _ => ())) x y ↔
+    Mergeable T (AlephCore.Kernel.Joint q (fun _ => ())) x y ↔
       Mergeable T q x y := by
   rw [mergeable_joint]
   exact ⟨fun h => h.1, fun h => ⟨h,
@@ -2405,7 +2405,7 @@ diagonal, whatever was normalized before. -/
 theorem mergeable_update_universal {X A L W V : Type}
     (T : FutureTable X A L) (q : X → W) {p : X → V}
     (hp : Function.Injective p) (x y : X) :
-    Mergeable T (One.Kernel.Joint q p) x y ↔ x = y := by
+    Mergeable T (AlephCore.Kernel.Joint q p) x y ↔ x = y := by
   rw [mergeable_joint, mergeable_universal T hp]
   exact ⟨fun h => h.2, fun h => ⟨h ▸ mergeable_refl T q x, h⟩⟩
 
@@ -2415,7 +2415,7 @@ exactly — the adjoined demand is not normalized further. -/
 theorem mergeable_stable_partial_update {X A L W V : Type}
     (T : FutureTable X A L) (q : X → W) {p : X → V}
     (hp : Stable T p) (x y : X) :
-    Mergeable T (One.Kernel.Joint q p) x y ↔
+    Mergeable T (AlephCore.Kernel.Joint q p) x y ↔
       Mergeable T q x y ∧ p x = p y := by
   rw [mergeable_joint, mergeable_of_stable T p hp]
 
@@ -2423,7 +2423,7 @@ theorem mergeable_stable_partial_update {X A L W V : Type}
 same demand changes nothing. -/
 theorem mergeable_update_self {X A L W : Type} (T : FutureTable X A L)
     (q : X → W) (x y : X) :
-    Mergeable T (One.Kernel.Joint q q) x y ↔ Mergeable T q x y := by
+    Mergeable T (AlephCore.Kernel.Joint q q) x y ↔ Mergeable T q x y := by
   rw [mergeable_joint]
   exact ⟨fun h => h.1, fun h => ⟨h, h⟩⟩
 
@@ -2575,81 +2575,81 @@ theorem constant_obs_all_disabled_mergeable {X A W : Type}
     ⟨Subsingleton.elim _ _, hq x y⟩
 
 
-end One.FaithfulNormalization
+end AlephCore.FaithfulNormalization
 
-#print axioms One.FaithfulNormalization.mergeable_family
-#print axioms One.FaithfulNormalization.mergeable_family_empty
-#print axioms One.FaithfulNormalization.mergeable_family_singleton
-#print axioms One.FaithfulNormalization.mergeable_family_nonempty
-#print axioms One.FaithfulNormalization.mergeable_family_append
-#print axioms One.FaithfulNormalization.mergeable_family_mono_subset
-#print axioms One.FaithfulNormalization.mergeable_family_duplicate
-#print axioms One.FaithfulNormalization.mergeable_hetFamily
-#print axioms One.FaithfulNormalization.mergeable_hetFamily_cons
-#print axioms One.FaithfulNormalization.mergeable_mono
-#print axioms One.FaithfulNormalization.mergeable_adjoin
-#print axioms One.FaithfulNormalization.mergeable_idempotent
-#print axioms One.FaithfulNormalization.mergeable_trans_of_coarsest
-#print axioms One.FaithfulNormalization.futureReport_coarsestWitness
-#print axioms One.FaithfulNormalization.mergeable_greatest
-#print axioms One.FaithfulNormalization.mergeable_trans
-#print axioms One.FaithfulNormalization.mergeable_idempotent_futureReport
-#print axioms One.FaithfulNormalization.extractSep_some_spec
-#print axioms One.FaithfulNormalization.extractSep_sound
-#print axioms One.FaithfulNormalization.extractSep_minimal
-#print axioms One.FaithfulNormalization.extractSep_complete
-#print axioms One.FaithfulNormalization.extractSep_none_iff_horizon
-#print axioms One.FaithfulNormalization.mergeable_iff_futureEq_of_label_coverage
-#print axioms One.FaithfulNormalization.exists_separating_of_not_mergeable
-#print axioms One.FaithfulNormalization.extractSep_complete_of_not_mergeable
-#print axioms One.FaithfulNormalization.empty_alphabet_extract
-#print axioms One.FaithfulNormalization.label_only_separation
-#print axioms One.FaithfulNormalization.refusal_only_separation
-#print axioms One.FaithfulNormalization.cost_only_separation
-#print axioms One.FaithfulNormalization.wordCost_append_of_run
-#print axioms One.FaithfulNormalization.countdown_sharp
-#print axioms One.FaithfulNormalization.countdown_three_quantities
-#print axioms One.FaithfulNormalization.countdown_refineReport_strict_step
-#print axioms One.FaithfulNormalization.countdown_refineReport_stabilized
-#print axioms One.FaithfulNormalization.extractSep_of_refineReport_ne
-#print axioms One.FaithfulNormalization.refineReport_ne_of_extractSep_some
-#print axioms One.FaithfulNormalization.extractSep_length_eq_of_refine_history
-#print axioms One.FaithfulNormalization.refineReport_eq_iff_horizon_of_label_coverage
-#print axioms One.FaithfulNormalization.total_of_section
-#print axioms One.FaithfulNormalization.realized_not_total_empty
-#print axioms One.FaithfulNormalization.realized_fiber_decode_iff_owner
-#print axioms One.FaithfulNormalization.total_factorization_owner
-#print axioms One.FaithfulNormalization.admitted_id_iff_paid
-#print axioms One.FaithfulNormalization.total_not_admitted
-#print axioms One.FaithfulNormalization.total_decoder_fiberConstant
-#print axioms One.FaithfulNormalization.total_unique_of_surjective_or_subsingleton
-#print axioms One.FaithfulNormalization.surjective_or_subsingleton_of_total_unique
-#print axioms One.FaithfulNormalization.total_unique_iff_surjective_or_subsingleton
-#print axioms One.FaithfulNormalization.total_unique_iff_surjective_or_subsingleton_of_exists
-#print axioms One.FaithfulNormalization.total_unique_iff_surjective_or_subsingleton_pointwise
-#print axioms One.FaithfulNormalization.not_subsingleton_bool
-#print axioms One.FaithfulNormalization.total_unique_control_surjective
-#print axioms One.FaithfulNormalization.total_unique_control_nonsurjective_bool
-#print axioms One.FaithfulNormalization.total_unique_control_nonsurjective_unit
-#print axioms One.FaithfulNormalization.total_unique_control_no_decoder
-#print axioms One.FaithfulNormalization.profile_joint_eq_iff
-#print axioms One.FaithfulNormalization.partialAutomaton_equiv_iff
-#print axioms One.FaithfulNormalization.partialAutomaton_equiv_not_profile
-#print axioms One.FaithfulNormalization.futureEq_iff_dynamics_future_of_total_zero
-#print axioms One.FaithfulNormalization.sum_not_product
-#print axioms One.FaithfulNormalization.mergeable_update_sequential
-#print axioms One.FaithfulNormalization.mergeable_update_const
-#print axioms One.FaithfulNormalization.mergeable_const_not_total
-#print axioms One.FaithfulNormalization.mergeable_universal
-#print axioms One.FaithfulNormalization.mergeable_update_universal
-#print axioms One.FaithfulNormalization.mergeable_stable_partial_update
-#print axioms One.FaithfulNormalization.mergeable_update_self
-#print axioms One.FaithfulNormalization.mergeable_family_update_one
-#print axioms One.FaithfulNormalization.mergeable_empty_family_not_total
-#print axioms One.FaithfulNormalization.futureReport_greatest_five
-#print axioms One.FaithfulNormalization.empty_word_profile
-#print axioms One.FaithfulNormalization.disabled_profile
-#print axioms One.FaithfulNormalization.zero_costs_wordCost
-#print axioms One.FaithfulNormalization.empty_alphabet_futureReport_eq_iff
-#print axioms One.FaithfulNormalization.all_disabled_futureReport_eq_iff
-#print axioms One.FaithfulNormalization.constant_obs_all_disabled_mergeable
+#print axioms AlephCore.FaithfulNormalization.mergeable_family
+#print axioms AlephCore.FaithfulNormalization.mergeable_family_empty
+#print axioms AlephCore.FaithfulNormalization.mergeable_family_singleton
+#print axioms AlephCore.FaithfulNormalization.mergeable_family_nonempty
+#print axioms AlephCore.FaithfulNormalization.mergeable_family_append
+#print axioms AlephCore.FaithfulNormalization.mergeable_family_mono_subset
+#print axioms AlephCore.FaithfulNormalization.mergeable_family_duplicate
+#print axioms AlephCore.FaithfulNormalization.mergeable_hetFamily
+#print axioms AlephCore.FaithfulNormalization.mergeable_hetFamily_cons
+#print axioms AlephCore.FaithfulNormalization.mergeable_mono
+#print axioms AlephCore.FaithfulNormalization.mergeable_adjoin
+#print axioms AlephCore.FaithfulNormalization.mergeable_idempotent
+#print axioms AlephCore.FaithfulNormalization.mergeable_trans_of_coarsest
+#print axioms AlephCore.FaithfulNormalization.futureReport_coarsestWitness
+#print axioms AlephCore.FaithfulNormalization.mergeable_greatest
+#print axioms AlephCore.FaithfulNormalization.mergeable_trans
+#print axioms AlephCore.FaithfulNormalization.mergeable_idempotent_futureReport
+#print axioms AlephCore.FaithfulNormalization.extractSep_some_spec
+#print axioms AlephCore.FaithfulNormalization.extractSep_sound
+#print axioms AlephCore.FaithfulNormalization.extractSep_minimal
+#print axioms AlephCore.FaithfulNormalization.extractSep_complete
+#print axioms AlephCore.FaithfulNormalization.extractSep_none_iff_horizon
+#print axioms AlephCore.FaithfulNormalization.mergeable_iff_futureEq_of_label_coverage
+#print axioms AlephCore.FaithfulNormalization.exists_separating_of_not_mergeable
+#print axioms AlephCore.FaithfulNormalization.extractSep_complete_of_not_mergeable
+#print axioms AlephCore.FaithfulNormalization.empty_alphabet_extract
+#print axioms AlephCore.FaithfulNormalization.label_only_separation
+#print axioms AlephCore.FaithfulNormalization.refusal_only_separation
+#print axioms AlephCore.FaithfulNormalization.cost_only_separation
+#print axioms AlephCore.FaithfulNormalization.wordCost_append_of_run
+#print axioms AlephCore.FaithfulNormalization.countdown_sharp
+#print axioms AlephCore.FaithfulNormalization.countdown_three_quantities
+#print axioms AlephCore.FaithfulNormalization.countdown_refineReport_strict_step
+#print axioms AlephCore.FaithfulNormalization.countdown_refineReport_stabilized
+#print axioms AlephCore.FaithfulNormalization.extractSep_of_refineReport_ne
+#print axioms AlephCore.FaithfulNormalization.refineReport_ne_of_extractSep_some
+#print axioms AlephCore.FaithfulNormalization.extractSep_length_eq_of_refine_history
+#print axioms AlephCore.FaithfulNormalization.refineReport_eq_iff_horizon_of_label_coverage
+#print axioms AlephCore.FaithfulNormalization.total_of_section
+#print axioms AlephCore.FaithfulNormalization.realized_not_total_empty
+#print axioms AlephCore.FaithfulNormalization.realized_fiber_decode_iff_owner
+#print axioms AlephCore.FaithfulNormalization.total_factorization_owner
+#print axioms AlephCore.FaithfulNormalization.admitted_id_iff_paid
+#print axioms AlephCore.FaithfulNormalization.total_not_admitted
+#print axioms AlephCore.FaithfulNormalization.total_decoder_fiberConstant
+#print axioms AlephCore.FaithfulNormalization.total_unique_of_surjective_or_subsingleton
+#print axioms AlephCore.FaithfulNormalization.surjective_or_subsingleton_of_total_unique
+#print axioms AlephCore.FaithfulNormalization.total_unique_iff_surjective_or_subsingleton
+#print axioms AlephCore.FaithfulNormalization.total_unique_iff_surjective_or_subsingleton_of_exists
+#print axioms AlephCore.FaithfulNormalization.total_unique_iff_surjective_or_subsingleton_pointwise
+#print axioms AlephCore.FaithfulNormalization.not_subsingleton_bool
+#print axioms AlephCore.FaithfulNormalization.total_unique_control_surjective
+#print axioms AlephCore.FaithfulNormalization.total_unique_control_nonsurjective_bool
+#print axioms AlephCore.FaithfulNormalization.total_unique_control_nonsurjective_unit
+#print axioms AlephCore.FaithfulNormalization.total_unique_control_no_decoder
+#print axioms AlephCore.FaithfulNormalization.profile_joint_eq_iff
+#print axioms AlephCore.FaithfulNormalization.partialAutomaton_equiv_iff
+#print axioms AlephCore.FaithfulNormalization.partialAutomaton_equiv_not_profile
+#print axioms AlephCore.FaithfulNormalization.futureEq_iff_dynamics_future_of_total_zero
+#print axioms AlephCore.FaithfulNormalization.sum_not_product
+#print axioms AlephCore.FaithfulNormalization.mergeable_update_sequential
+#print axioms AlephCore.FaithfulNormalization.mergeable_update_const
+#print axioms AlephCore.FaithfulNormalization.mergeable_const_not_total
+#print axioms AlephCore.FaithfulNormalization.mergeable_universal
+#print axioms AlephCore.FaithfulNormalization.mergeable_update_universal
+#print axioms AlephCore.FaithfulNormalization.mergeable_stable_partial_update
+#print axioms AlephCore.FaithfulNormalization.mergeable_update_self
+#print axioms AlephCore.FaithfulNormalization.mergeable_family_update_one
+#print axioms AlephCore.FaithfulNormalization.mergeable_empty_family_not_total
+#print axioms AlephCore.FaithfulNormalization.futureReport_greatest_five
+#print axioms AlephCore.FaithfulNormalization.empty_word_profile
+#print axioms AlephCore.FaithfulNormalization.disabled_profile
+#print axioms AlephCore.FaithfulNormalization.zero_costs_wordCost
+#print axioms AlephCore.FaithfulNormalization.empty_alphabet_futureReport_eq_iff
+#print axioms AlephCore.FaithfulNormalization.all_disabled_futureReport_eq_iff
+#print axioms AlephCore.FaithfulNormalization.constant_obs_all_disabled_mergeable

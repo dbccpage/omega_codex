@@ -2,7 +2,7 @@
 
 Python standard library only, zero mocks/stubs, zero fallback digests. Mirrors
 the core structures in `GenesisAtlas.Ch01` and `GenesisAtlas.Ch02` and loads the
-committed `atlas/papers/000_anomalon_cosmos/ANA-003-GEN/docs/u0_decision_memory/` receipts directly from disk.
+committed `atlas/papers/000_anomalon_cosmos/ANA-003-GEN/docs/decision_memory/` receipts directly from disk.
 """
 
 from __future__ import annotations
@@ -114,17 +114,17 @@ def check_grok_l6_map_invalidation(
 
 
 # ---------------------------------------------------------------------------
-# Ch. 1 / Ch. 2 Boundary: U0 Decision Memory Census (L4 audit on real JSON)
+# Ch. 1 / Ch. 2 Boundary: Unpointed Decision Memory Census (L4 audit on real JSON)
 # ---------------------------------------------------------------------------
 
 
-def check_u0_decision_memory_census(
+def check_decision_memory_census(
     receipt_path: pathlib.Path | None = None,
     review_path: pathlib.Path | None = None,
     write_effects: frozenset[str] = frozenset({"APPLIED", "ACK_MISSING"}),
 ) -> dict[str, object]:
-    """Recount the real committed U0 decision-memory histories (16 total, 13 Verified)."""
-    dm_dir = REPO_ROOT / "atlas" / "papers" / "000_anomalon_cosmos" / "ANA-003-GEN" / "docs" / "u0_decision_memory"
+    """Recount the real committed Unpointed decision-memory histories (16 total, 13 Verified)."""
+    dm_dir = REPO_ROOT / "atlas" / "papers" / "000_anomalon_cosmos" / "ANA-003-GEN" / "docs" / "decision_memory"
     rec_file = receipt_path or (dm_dir / "receipt.json")
     rev_file = review_path or (dm_dir / "reference_review.json")
 
