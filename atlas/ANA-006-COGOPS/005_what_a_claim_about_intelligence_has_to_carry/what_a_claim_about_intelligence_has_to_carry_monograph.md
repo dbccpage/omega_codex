@@ -252,7 +252,7 @@ The edition presents the manuscript in four papers. The fourth, “What must tra
 - §8A: the ledger against the work in progress. The edition's preface calls §8A “the argument”: the last movement is a ledger in three parts — arguments these writers failed to make clear, arguments good enough to match to a Codex result at a stated scope, and ideas the Codex does not yet carry.
 - §9: what this assembly still has not collected.
 
-The text of §§7, 8, 8A and 9 is absent from the repository. So are the P-numbered `paper_claim_ledger.md` the fragments cite (P-03, P-10–P-18, P-30, P-31, P-41, P-50), the circulation collector (`htc_circulation_and_purpose.md`) and its supplied notes, and the HTC rubric (`htc_rubric.md`). None of them is reconstructed here. The P- citations in §§1–6 are retargeted to this package's claim ledger, which also lists the missing movement's claims as UNWRITTEN.
+The text of §§7, 8, 8A and 9 is absent from the repository. So are the P-numbered `paper_claim_ledger.md` the fragments cite (P-03, P-10–P-18, P-30, P-31, P-41, P-50), the circulation collector (`htc_circulation_and_purpose.md`) and its supplied notes, and the HTC rubric (`htc_rubric.md`). None of them is reconstructed here. The P- citations in §§1–6 are retargeted to this package's claim ledger, which also lists the missing movement's claims as MISSING FROM REPOSITORY.
 
 Two pieces of in-package material partially cover the missing ground, at a different status from the missing text:
 

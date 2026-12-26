@@ -7,7 +7,7 @@ from the fragments preserved in
 [`experiments/005_rsi_singularity_unabomber`](../../../experiments/005_rsi_singularity_unabomber).
 
 - [The monograph](what_a_claim_about_intelligence_has_to_carry_monograph.md) — §§1–6 verbatim from the three surviving fragments, an editorial section recording the missing closing movement, and the companion RSI working paper as Appendix A.
-- [The claim ledger](what_a_claim_about_intelligence_has_to_carry_claim_ledger.md) — the load-bearing claims of §§1–6 and the appendix, each with its terms, one boundary check, what it does not establish, and an evidence pointer labelled recomputed / supplied / unchecked. The missing movement's claims are listed as UNWRITTEN.
+- [The claim ledger](what_a_claim_about_intelligence_has_to_carry_claim_ledger.md) — the load-bearing claims of §§1–6 and the appendix, each with its terms, one boundary check, what it does not establish, and an evidence pointer labelled recomputed / supplied / unchecked. The missing movement's claims are listed as MISSING FROM REPOSITORY.
 - [Reading guide](reading_guide.md)
 - [Change log](what_a_claim_about_intelligence_has_to_carry_change_log.md) — the assembly record: source census, per-file disposition for all 115 experiment files, the link-repair list, the missing-material list, and the verification receipts.
 - [`sources/`](sources/) — byte-identical copies of the manuscript's evidence base: the link inventory, the four HTC collectors and their supplied-notes companions, the literary first draft, the edition map, the import manifest, the two third-party PDFs, and the three audit directories. SHA-256 of every copy was verified against the experiment folder (see the change log).
