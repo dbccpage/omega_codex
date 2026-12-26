@@ -236,3 +236,22 @@ tensor claim (A-33 fence unchanged). No production IR or
 archive-format change. The Python prototype in the review
 archive was not ported; its counts were recomputed
 independently and agree.
+
+
+## PR #1678 review repair (2026-12-26)
+
+- Corrected §10.2's false "neither bounds the other" statement: earliest
+  failure depth is at most largest minimal-witness size; the 3/4
+  witness makes the inequality strict. Updated A-37 with explicit terms.
+- Defined batches as ordered sequences with repetition, matching the
+  88/256 output counts. Clarified that the archive's partial words
+  represent occurrence histories, and corrected misleading code comments.
+- Replaced the pigeonhole-only `prows_no_two_block` statement with
+  incompatibility checks on the actual words for every Boolean labeling;
+  added `literal_prows_two_block` and updated A-40's axiom report.
+- Made explicitly requested unreadable DTA3_RESULTS inputs fail, with
+  four archive-input regression tests. Unrequested archive input stays
+  optional. Fixed the reproduction command's directory transition.
+- Recorded the fresh Lean, Python and negative-control results in
+  `docs/verification.md`, including archive availability and hosted-CI
+  limits. Historical receipts and supplied archive claims are preserved.

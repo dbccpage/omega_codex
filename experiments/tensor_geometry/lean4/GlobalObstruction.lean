@@ -9,7 +9,7 @@
   occurrence. Past rows fix a column history per occurrence; equal
   histories form `c` past classes. A latent partition of at most `K`
   blocks, fixed across all rows and refining the past classes, must
-  realize every future batch: a row assigns one symbol per block, so
+  realize the proposed future batch: a row assigns one symbol per block, so
   occurrences in one block have identical columns in every row.
 
   What is in this file (all Lean 4 core only, no Mathlib, no
@@ -42,8 +42,9 @@
 
   The general counting formula (item 5), the general earliest-depth
   formula (item 3) and the general minimal-batch bound (item 4) are
-  proved in the paper (§10.2) and checked by exhaustive finite
-  enumeration in `code/obstruction_checks.py` (1,360-case grid);
+  proved in the paper (§10.2). Python checks the counting formula on
+  a 1,360-case grid, the maximum-depth formula on a separate grid,
+  and the minimal-batch bound on the stated unit-row witnesses;
   this file carries the witnesses and the necessity lemma. The
   ledger (A-34–A-40) states exactly which is which.
 
@@ -80,8 +81,8 @@ def dedupCols (l : List (List Nat)) : List (List Nat) :=
   l.foldr insertNew []
 
 /-- The joint class count of a batch: the number of distinct
-    columns. Two batches of rows with the same columns are the same
-    output; outputs are counted once (`dedupCols`). -/
+    columns. Deduplication here counts column classes, not output
+    tables; output enumeration retains the aligned column positions. -/
 def jointCount (batch : List (List Nat)) : Nat :=
   (dedupCols (columns batch)).length
 
@@ -290,21 +291,27 @@ theorem prows_pairwise_conflict :
     pcompat prow1 prow2 = false ∧ pcompat prow1 prow3 = false ∧
     pcompat prow2 prow3 = false := ⟨rfl, rfl, rfl⟩
 
-/-- No assignment of the three rows to 2 blocks is admissible:
-    every one of the 8 labelings (listed explicitly) merges some
-    pair of rows into one block, and by `prows_pairwise_conflict`
-    every merged pair is inadmissible. An assignment is the list of
-    block labels of rows 1, 2, 3. (Every proper subset admits a
-    2-block assignment — distinct labels for distinct rows; that
-    direction is checked by exhaustive search in
-    `code/obstruction_checks.py`, W3.) -/
+/-- Three partial occurrence histories admit these two-block labels
+    exactly when every same-label pair agrees wherever observed.
+    Bool labels enumerate all eight assignments, including an unused block. -/
+def threeCompatible (u v w : List (Option Nat)) (a b c : Bool) : Bool :=
+  ((a != b) || pcompat u v) &&
+  ((a != c) || pcompat u w) &&
+  ((b != c) || pcompat v w)
+
+/-- No two-block assignment realizes the actual archive words.
+    Unlike a pigeonhole-only check, this statement depends on their
+    observed values through `pcompat`. Proper subsets are checked by
+    exhaustive assignment search in Python W3. -/
 theorem prows_no_two_block :
-    ([[0, 0, 0], [0, 0, 1], [0, 1, 0], [0, 1, 1], [1, 0, 0],
-      [1, 0, 1], [1, 1, 0], [1, 1, 1]] : List (List Nat)).all
-      (fun a => ((a.drop 0).headD 0 == (a.drop 1).headD 0) ||
-        ((a.drop 0).headD 0 == (a.drop 2).headD 0) ||
-        ((a.drop 1).headD 0 == (a.drop 2).headD 0)) = true := by
+    ∀ a b c : Bool, threeCompatible prow1 prow2 prow3 a b c = false := by
   decide
+
+/-- The commissioning note's literal triple is feasible: the first
+    two histories share a block and the third takes the other. -/
+theorem literal_prows_two_block :
+    threeCompatible prow1 [some 0, some 1, none] [some 1, some 0, none]
+      false false true = true := by decide
 
 #print axioms columns_constant_on_blocks
 #print axioms w1_singles_feasible
@@ -318,3 +325,4 @@ theorem prows_no_two_block :
 #print axioms pcompat_not_transitive
 #print axioms prows_pairwise_conflict
 #print axioms prows_no_two_block
+#print axioms literal_prows_two_block

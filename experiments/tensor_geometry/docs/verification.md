@@ -397,3 +397,70 @@ the archive variant does). The archive's own `count.py` had already
 verified the same formula on the same grid (A-39); the recomputation
 here is independent and agrees, including the archive's r=16 growth
 figure 30,064,377,856 (formula-recomputed).
+
+
+## PR #1678 review repair — 2026-12-26
+
+Reviewed head `3c18f29bde8c7d862c5ea9ab86860083c04d48fc` against the
+PR base and checked merge compatibility with current main
+`8605fed24f`. All repairs are within `experiments/tensor_geometry`.
+The earlier receipts above are preserved as historical run records.
+
+Repairs: ordered batches (repetitions allowed), the inequality
+`earliest failure depth ≤ largest minimal-witness size`, explicit
+occurrence-history orientation for the partial words, and a Lean
+`prows_no_two_block` statement that checks the actual words through
+`threeCompatible` for all Boolean labels. Added the positive literal
+triple theorem. Explicitly requested unreadable archive inputs now
+fail instead of being silently skipped. The reproduction commands
+now move from `lean4` to `../code`.
+
+Fresh verification, from the repository root, with the official
+Lean 4.35.0 Linux release (commit
+`eb6cafb7290e8bd5f2937522d8d804f58f02bafc`):
+
+```sh
+# LEAN names the pinned 4.35.0 executable.
+"$LEAN" experiments/tensor_geometry/lean4/GlobalObstruction.lean
+python3 experiments/tensor_geometry/code/obstruction_checks.py
+python3 -m unittest discover -s experiments/tensor_geometry/code -p test_obstruction_checks.py -v
+```
+
+- Lean: exit 0, no warnings; all 13 printed axiom reports remain within
+  `{propext, Quot.sound}`. In particular the repaired
+  `prows_no_two_block` and new `literal_prows_two_block` each depend
+  on `[propext]`. The earlier pigeonhole-only statement had no axioms;
+  its earlier receipt is not the receipt for the repaired statement.
+- Python: exit 0; 31 PASS, including all 1,360 formula cases with zero
+  mismatches. D1 was explicitly SKIP: the review archive was not
+  available in this workspace. This review does not claim to replay
+  the four archive checks in the historical 35-check receipt.
+- Archive-input regression suite: four tests passed (unrequested,
+  missing path, directory, and malformed contents).
+- CLI negative control: with `DTA3_RESULTS` set to a nonexistent file,
+  the full checker exits 1, reports the requested input as unreadable,
+  and does not print `ALL CHECKS PASSED`.
+- Lean semantic negative control: isolate `pcompat`, the three words,
+  `threeCompatible`, and `prows_no_two_block`; replace `prow3` with
+  `prow1`. Lean rejects the no-two-block theorem with `Tactic decide
+  proved that the proposition ... is false`. Thus the obstruction
+  statement now depends on the incompatibilities, not just on three
+  items receiving two labels.
+- `git diff --check`: passed. `git merge-tree --write-tree HEAD
+  origin/main` on the reviewed starting head: clean. Changes in main
+  since the original PR base do not change the experiment's base files.
+
+Hosted CI limits: the existing `pr-fast` run 51972671363 fails in
+lane selection before any test, because
+`anomalon.omega_engine.operations.use_cases.cicd.pr_fast_gate` cannot
+be imported (`No module named 'anomalon'`). The workflow is identical
+on the PR head and current main, and neither contains that package.
+Vercel reports failure, but deployment inspection was unavailable
+(404 for the deployment, 403 when listing it under the recorded team).
+These statuses are not reported as passing local verification.
+
+Checked source SHA-256 values:
+
+- `lean4/GlobalObstruction.lean`: `1fc6378d07cbea0af952518207af8b30b4a835eb7ea64d5b06242bee0b1bd0b8`
+- `code/obstruction_checks.py`: `b5c48582a6960c2e021e311879fadc952e1473d07be755adf25848df2efde03e`
+- `code/test_obstruction_checks.py`: `7cdd194750e2dd3fe2d196a5ae3b38402aaea2fbba00267745328dd1020c2913`

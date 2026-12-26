@@ -593,18 +593,37 @@ batches fail at depth 3 (`obstruction_checks.py` W2).
 instance separates "depths 3 and 4"; it separates depths 2 and 3.
 Depth 4 adds nothing (count capped by `n`).
 
-**A-37 — Largest inclusion-minimal failed batch — PROVED
-(paper, §10.2); sharpness CHECKED (Lean).** Fixing the past and
-`c ≤ K < n`, the largest inclusion-minimal failed batch has
-`K − c + 1` rows: in any ordering each row of a minimal batch
-strictly refines the running classes (a redundant row stays
-redundant under further refinement), the penultimate count is
-at most `K`, so `c + (m − 1) ≤ K`. Sharpness by the unit-row
-construction (reserve one occurrence per class; one binary row
-per picked occurrence): at `n = 5, c = 1, K = 4` a 4-row batch
-with 5 classes, every single deletion leaving 4
-(`w2_minimal_batch`, no axioms). Earliest failure (A-36) and
-largest minimal witness are distinct quantities.
+### A-37 — Largest inclusion-minimal failed batch
+
+**Statement** — PROVED (paper, §10.2); sharpness CHECKED (Lean).
+The largest inclusion-minimal failed batch has `K − c + 1` rows.
+Each row of a minimal batch strictly refines the running classes;
+a redundant row stays redundant under further refinement. The
+penultimate count is at most `K`, so `c + (m − 1) ≤ K`.
+The earliest failure depth is at most this largest size, since an
+earliest failed batch is itself inclusion-minimal.
+
+**Holds On (Terms)** — Complete rows, fixed alignment and past,
+`q ≥ 2`, `c ≤ K < n`, and the latent-partition model of A-34.
+Batches are ordered sequences; repeated rows cannot occur in a
+minimal failed batch because deleting a repetition changes no class.
+
+**Discharges / Extends** — Extends A-34 and distinguishes the earliest
+failure depth of A-36 from the largest minimal-witness size.
+
+**Counterexamples / Excluded Scope** — countermodel: at
+`n = 5, c = 1, K = 4, q = 2`, earliest failure has 3 rows and the
+largest minimal witness has 4. obstructs: identifying these two
+quantities, or using earliest depth as an upper bound on all minimal
+witness sizes. The reverse inequality always holds. No tensor claim.
+
+**Lean / Rust / Receipt Pointers** — Sharpness reserves one occurrence
+per past class, then adds a binary unit row for each of `K − c + 1`
+picked nonreserved occurrences. The batch has `K + 1` classes and
+each single deletion leaves `K`. `lean4/GlobalObstruction.lean`:
+`w2_minimal_batch` checks the 4-row instance (no axioms); the general
+bound remains a paper proof. Python W2 checks the finite witnesses;
+`docs/verification.md` records the receipts. No Rust claim.
 
 **A-38 — The residual count and its bit charge — PROVED
 (paper, §10.2); formula CHECKED against brute force on 1,360
@@ -644,25 +663,42 @@ which is the review's (and is in any case classical). The
 archive states "No novelty claim" for its result; this ledger
 adopts the same position.
 
-**A-40 — Partial rows — CHECKED (finite countermodel, Lean +
-Python, §10.2); one commissioning statement REFUTED as printed.**
-Agreement-where-observed is not transitive
-(`pcompat_not_transitive`, axioms {propext}); hence the
-sufficiency step of A-34 ("group equal combined histories") has
-no equivalence classes for partial rows — the exact step that
-fails. The archive-variant rows `01*`, `*01`, `1*0` pairwise
-conflict (`prows_pairwise_conflict`, axioms {propext}), admit
-no 2-block assignment (`prows_no_two_block`, no axioms — every
-2-labeling merges a pair), and every proper subset admits one
-(Python W3, exhaustive assignment search). **Refuted as
-printed:** the commissioning note's literal rows `01*`, `01`,
-`10` do not pairwise differ and do not obstruct 2 blocks — the
-first two agree wherever both are observed (compatibility
-pattern [True, False, False], Python W3) and the triple admits
-the assignment {row1, row2} | {row3}. The archive's own copy of
-the problem statement prints the obstructing variant
-(`01*`, `*01`, `1*0`); the discrepancy is in the note as
-relayed, and both readings are machine-checked.
+### A-40 — Partial occurrence histories
+
+**Statement** — CHECKED (finite countermodel, Lean + Python, §10.2);
+one commissioning statement REFUTED as printed. Agreement wherever
+observed is not transitive. The archive variant `01*`, `*01`, `1*0`
+admits no two-block assignment, while every proper subset does.
+The literal triple `01*`, `01`, `10` admits two blocks.
+
+**Holds On (Terms)** — The archive's "partial rows" are occurrence
+histories (columns in A-34's model); coordinates index observations.
+Missing entries impose no constraint. Two histories can share a
+block iff they agree at every coordinate observed in both. Shorter
+literal words are padded with missing entries.
+
+**Discharges / Extends** — Identifies why A-34's sufficiency proof
+cannot be applied unchanged to partial histories. Feasibility becomes
+a compatibility constraint problem rather than an equivalence-class
+count.
+
+**Counterexamples / Excluded Scope** — countermodel: `(1,0)` agrees
+with `(1,*)`, which agrees with `(*,1)`, but the endpoints disagree.
+obstructs: forming equivalence classes by agreement wherever observed.
+The literal triple has compatibility `[True, False, False]` and the
+assignment {history1, history2} | {history3}; it does not obstruct two
+blocks. The archive's copy prints the obstructing variant. Both
+readings are checked; no general partial-table counting formula is
+claimed.
+
+**Lean / Rust / Receipt Pointers** — `lean4/GlobalObstruction.lean`:
+`pcompat_not_transitive`, `prows_pairwise_conflict`,
+`prows_no_two_block`, and `literal_prows_two_block`, each with axiom
+set {propext}. `prows_no_two_block` now checks `threeCompatible` on
+the actual words for every Boolean labeling, rather than only checking
+that each labeling repeats a label. Python W3 exhaustively checks
+assignments, including proper subsets. Mutation and compile receipts
+are in `docs/verification.md`. No Rust claim.
 
 **A-41 — DTA-3 engineering evidence — SUPPLIED, now verified
 against the archive (§10.2).** The §10.1 S6 fence (dataset and

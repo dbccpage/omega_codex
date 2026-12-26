@@ -18,10 +18,11 @@ Checks:
   W1  the four-position witness (n=4, c=1, s=[4], K=2, q=2).
   W2  n=5, c=1, K=4, q=2: max joint class counts by depth, and the
       size of the largest inclusion-minimal failed batch (K-c+1=4)
-      versus the earliest-depth failure (2 rows at depth 3).
-  W3  partial rows 01*, 01, 10: pairwise incompatibility under any
-      2-block latent assignment; every proper subset admits 2 blocks;
-      agreement-where-observed is not transitive.
+      versus the earliest-depth failure (3 rows at depth 3).
+  W3  partial occurrence histories 01*, *01, 1*0: no 2-block
+      assignment, while every proper subset admits one. The literal
+      triple 01*, 01, 10 admits two blocks. Agreement-where-observed
+      is not transitive.
   C1  the residual count formula N = sum_{sum j_i <= K} prod_i
       S(s_i,j_i) * (M)_{j_i}, M = q^r, against brute-force
       enumeration of distinct future tables, over a grid of small
@@ -254,28 +255,11 @@ def w2():
 
 
 # ----------------------------------------------------------------------
-# W3: partial rows 01*, 01, 10 (missing entries), K = 2 blocks
-# Positions: two aligned sites per row; '*' = unobserved (None).
-# A latent assignment maps each site (column position across rows is
-# NOT the model here: the three rows are three occurrences in one
-# future batch over two latent blocks) — precisely: occurrences are
-# the three rows' items x1,x2,x3; a 2-block latent partition assigns
-# each item a block; a row is a constraint: observed entries in the
-# same row at different sites may share or differ per the block
-# symbols; two items conflict if some row observes both with values
-# forcing different blocks... We use the commission's formulation:
-# items are the three partial words; two items are pairwise
-# incompatible if they agree on no common refinement: there is a
-# position where both are observed and equal-required-distinct.
-# Concretely (from the archive statement): the three partial rows
-# 01*, 01, 10 require three pairwise differences: read each row as a
-# length-3 word over positions with * missing:
-#   r1 = 0 1 * , r2 = 0 1 (padded *), r3 = 1 0 *
-# Pairwise: r1 vs r2 differ-needed at no shared position... so this
-# reading is wrong. Correct reading (verified below): occurrences
-# are positions; see paper text. This function checks the abstract
-# claim: a compatibility graph on 3 items that is a triangle (all
-# three pairs must be separated), while every 2-subset is fine.
+# W3: partial occurrence histories, K = 2 blocks.
+# The archive calls these words "rows". Each word represents one
+# occurrence, with coordinates indexing observations; it is a column
+# of the complete-row model. Two occurrences may share a block iff
+# they agree at every coordinate observed in both words.
 # ----------------------------------------------------------------------
 
 def w3():
@@ -446,11 +430,16 @@ def c_grid():
 def d_archive():
     import os
     p = os.environ.get("DTA3_RESULTS", "")
-    if not p or not os.path.exists(p):
+    if not p:
         print("[SKIP] D1 archive results.txt not supplied via "
               "DTA3_RESULTS")
         return
-    txt = open(p).read()
+    try:
+        with open(p, encoding="utf-8") as results:
+            txt = results.read()
+    except (OSError, UnicodeError) as exc:
+        check("D1 requested archive results are readable", False, str(exc))
+        return
     check("D1 archive source is 5639 bytes",
           "source 5639" in txt)
     check("D1 archive TIED 5969 / IND 6056 / HSC 2656",

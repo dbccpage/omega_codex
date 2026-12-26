@@ -480,7 +480,8 @@ latent partition extends the past at all (the past itself is the
 obstruction). The budget `K` and the cross-row alignment are
 **shared assumptions**: observations certify the lower bound
 `c ≤ K` and can never certify the upper bound `K`. A future batch
-is a set of `r` further complete rows; its *joint class count* is
+is an ordered sequence of `r` further complete rows (repetition
+allowed); its *joint class count* is
 the number of distinct joint columns (past history concatenated
 with the batch's values at that occurrence). Outputs are tables of
 columns; two latent partitions giving the same table are one
@@ -559,8 +560,10 @@ occurrence's column into the reserved all-zero column and leaves
 `K`. At `n = 5, c = 1, K = 4`: 4 rows (Lean: `w2_minimal_batch`).
 The earliest failure (Theorem 3: 3 rows at depth 3 in this
 instance; 2 rows in the four-position witness) and the largest
-minimal witness (4 rows) are different quantities; neither bounds
-the other in general.
+minimal witness (4 rows) are different quantities. The earliest
+failure depth is always at most the largest minimal-witness size:
+an earliest failed batch is itself inclusion-minimal. The inequality
+can be strict, as this 3-versus-4 example shows.
 
 **Theorem 5 (residual count) — PROVED (paper; witness scale in
 Lean; formula verified against brute force on 1,360 cases).** Put
@@ -603,8 +606,11 @@ framing, not established novelty.
 
 **Partial rows: the exact step that fails — CHECKED (finite
 countermodel, Lean + Python).** Allow missing entries. Two partial
-rows may share a block only if they agree wherever both are
-observed. That relation is **not transitive** — `(1,0)` agrees with
+histories may share a block only if they agree wherever both are
+observed. In this paragraph the archive's "partial rows" are written
+horizontally but denote occurrence histories (columns in the model);
+their coordinates index observations, not latent blocks. That relation
+is **not transitive** — `(1,0)` agrees with
 `(1,*)`, `(1,*)` agrees with `(*,1)`, but `(1,0)` and `(*,1)`
 disagree (Lean: `pcompat_not_transitive`) — so the sufficiency
 step of Theorem 1, "group equal combined histories", has no
@@ -736,14 +742,15 @@ cd experiments/tensor_geometry/lean4
 ~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean DtaReconstruction.lean
 ~/.elan/toolchains/leanprover--lean4---v4.35.0/bin/lean GlobalObstruction.lean
 
-# Python (stdlib only, exact arithmetic)
-cd experiments/tensor_geometry/code
+# Python (stdlib only, exact arithmetic; continuing from lean4 above)
+cd ../code
 python3 checks.py          # the Maaz-post checks
 python3 finite_checks.py   # sections 7, 8, 9, 11, 13
 python3 dta_controls.py    # section 10.1 controls
 python3 obstruction_checks.py  # section 10.2 (W1-W3, C1-C3; D1
                            # runs when DTA3_RESULTS points at the
                            # review archive's results.txt)
+python3 -m unittest test_obstruction_checks.py  # archive-input regressions
 ```
 
 Expected: five clean Lean compiles whose only output is the
