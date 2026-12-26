@@ -551,3 +551,167 @@ or any §6 quantity is proved in this addendum; the missing
 premise is such a bridge (same status as obligation O-4 for the
 §10 framework). Until one exists, A-23–A-32 neither support nor
 undermine any bound in §§6–11.
+
+**A-34 — The extension criterion — PROVED (paper, §10.2;
+necessity core in Lean).** A future batch is feasible under a
+latent partition of at most `K` blocks (fixed across rows,
+refining the past classes) iff its joint class count is at most
+`K`. Necessity: columns are constant on latent blocks — Lean
+`columns_constant_on_blocks` (axioms {propext, Quot.sound});
+the injection of distinct columns into blocks is the paper step.
+Sufficiency: group equal joint columns. Outputs are tables,
+counted once; several latent partitions may give one table.
+`holds_on`: complete rows; fixed alignment; `c ≤ K ≤ n`; the
+budget `K` and alignment are shared assumptions — observations
+certify `c ≤ K`, never the upper bound. The case `c > K` is
+infeasible already at the past. Does not establish: anything for
+partial rows (see A-38), or any tensor quantity (A-33 fence).
+
+**A-35 — The pairwise boundary and the four-position witness —
+PROVED (paper) / CHECKED (Lean, §10.2).** `K = c` forces every
+past class to stay together; `K > c` separates any named pair
+inside a class with one row; pairs across classes are already
+separated. Global obstruction despite pairwise separability:
+`n = 4, c = 1, K = 2, q = 2` — all 16 single rows feasible
+(`w1_singles_feasible`, no axioms), all 6 pairs separable
+(`w1_pairs_separable`, no axioms), rows `0011` + `0101` give 4
+distinct columns and fail (`w1_pair_fails`, no axioms).
+`holds_on`: the stated finite instance for the Lean part.
+
+**A-36 — Earliest obstruction depth — PROVED (paper, §10.2);
+witnesses CHECKED (Lean + brute force).** Maximum joint class
+count at depth `r` is `Σᵢ min(sᵢ, q^r)`; earliest obstruction is
+the first `r` with the sum `> K`; `K = n` never obstructs; a
+failed batch at the earliest depth has every proper sub-batch
+feasible. Instance `n = 5, c = 1, K = 4, q = 2`: counts by depth
+`1, 2, 4, 5, 5` (`w2_depth2_max`, `w2_depth3_max`, no axioms);
+explicit failing batch at depth 3 with all proper sub-batches
+feasible (`w2_depth3_witness`, `w2_depth3_subbatches`, no
+axioms); brute force: 0 failures at depths 1–2, 6,720 of 32,768
+batches fail at depth 3 (`obstruction_checks.py` W2).
+**Correction recorded:** the commissioning note says this
+instance separates "depths 3 and 4"; it separates depths 2 and 3.
+Depth 4 adds nothing (count capped by `n`).
+
+### A-37 — Largest inclusion-minimal failed batch
+
+**Statement** — PROVED (paper, §10.2); sharpness CHECKED (Lean).
+The largest inclusion-minimal failed batch has `K − c + 1` rows.
+Each row of a minimal batch strictly refines the running classes;
+a redundant row stays redundant under further refinement. The
+penultimate count is at most `K`, so `c + (m − 1) ≤ K`.
+The earliest failure depth is at most this largest size, since an
+earliest failed batch is itself inclusion-minimal.
+
+**Holds On (Terms)** — Complete rows, fixed alignment and past,
+`q ≥ 2`, `c ≤ K < n`, and the latent-partition model of A-34.
+Batches are ordered sequences; repeated rows cannot occur in a
+minimal failed batch because deleting a repetition changes no class.
+
+**Discharges / Extends** — Extends A-34 and distinguishes the earliest
+failure depth of A-36 from the largest minimal-witness size.
+
+**Counterexamples / Excluded Scope** — countermodel: at
+`n = 5, c = 1, K = 4, q = 2`, earliest failure has 3 rows and the
+largest minimal witness has 4. obstructs: identifying these two
+quantities, or using earliest depth as an upper bound on all minimal
+witness sizes. The reverse inequality always holds. No tensor claim.
+
+**Lean / Rust / Receipt Pointers** — Sharpness reserves one occurrence
+per past class, then adds a binary unit row for each of `K − c + 1`
+picked nonreserved occurrences. The batch has `K + 1` classes and
+each single deletion leaves `K`. `lean4/GlobalObstruction.lean`:
+`w2_minimal_batch` checks the 4-row instance (no axioms); the general
+bound remains a paper proof. Python W2 checks the finite witnesses;
+`docs/verification.md` records the receipts. No Rust claim.
+
+**A-38 — The residual count and its bit charge — PROVED
+(paper, §10.2); formula CHECKED against brute force on 1,360
+cases; witness scale in Lean.** With `M = q^r`, the number of
+distinct future tables is
+`N = Σ_{Σ jᵢ ≤ K} Πᵢ S(sᵢ, jᵢ) (M)_{jᵢ}`,
+`1 ≤ jᵢ ≤ min(sᵢ, M)`. Word labels may repeat across past
+classes. Fixed-width charge `⌈log₂ N⌉` bits for the batch,
+conditional on shared past, alignment, `K`, `q`, `r` and the
+enumeration (an A-24 fiber-width instance); shared data and
+code charged separately. Witness: `N = 88` at `s = [4], K = 2,
+M = 4` (`count1_witness`, no axioms), 7 bits suffice and 6 do
+not (`w1_bits`, no axioms), 88 feasible two-row outputs counted
+directly (`w1_feasible_pairs_count`, no axioms) vs 256 uncapped
+(`w1_uncapped_count`), encode/decode round trip over all 88
+outputs in the Python checks; growth `16, 88, 1696, 457216` at
+`r = 1, 2, 4, 8` (`count1_depth1`, `count1_depth4`). Grid:
+formula = brute force for all labeled past partitions,
+`n = 1..5`, `K = 1..n`, `M = 1..4` (1,360 cases, 0 mismatches,
+`obstruction_checks.py` C1); max-joint formula on its grid (C2).
+The enumeration is classical Stirling / falling-factorial
+counting; see A-39 for prior art. No novelty claimed for the
+counting itself.
+
+**A-39 — Prior art for §10.2 — CHECKED (archive inspection).**
+The DTA-3 review archive (`008_DTA3_review.zip`, supplied by
+Jeremy 2026-12-26) already contains this problem statement
+(`006_Muse_Aleph_Obstruction.md`) and an independent verification
+(`count.py`, `results.txt`): the same formula checked against
+latent-partition enumeration on the same 1,360-case grid, the
+same 88 / 7-bit witness, and threshold/long-witness constructions
+(276). This addendum's contribution is the Lean formalization of
+the witnesses and the necessity lemma, the paper proofs of
+Theorems 1–5 in the experiment's own terms, and the two
+discrepancies recorded in A-36 and A-40 — not the counting,
+which is the review's (and is in any case classical). The
+archive states "No novelty claim" for its result; this ledger
+adopts the same position.
+
+### A-40 — Partial occurrence histories
+
+**Statement** — CHECKED (finite countermodel, Lean + Python, §10.2);
+one commissioning statement REFUTED as printed. Agreement wherever
+observed is not transitive. The archive variant `01*`, `*01`, `1*0`
+admits no two-block assignment, while every proper subset does.
+The literal triple `01*`, `01`, `10` admits two blocks.
+
+**Holds On (Terms)** — The archive's "partial rows" are occurrence
+histories (columns in A-34's model); coordinates index observations.
+Missing entries impose no constraint. Two histories can share a
+block iff they agree at every coordinate observed in both. Shorter
+literal words are padded with missing entries.
+
+**Discharges / Extends** — Identifies why A-34's sufficiency proof
+cannot be applied unchanged to partial histories. Feasibility becomes
+a compatibility constraint problem rather than an equivalence-class
+count.
+
+**Counterexamples / Excluded Scope** — countermodel: `(1,0)` agrees
+with `(1,*)`, which agrees with `(*,1)`, but the endpoints disagree.
+obstructs: forming equivalence classes by agreement wherever observed.
+The literal triple has compatibility `[True, False, False]` and the
+assignment {history1, history2} | {history3}; it does not obstruct two
+blocks. The archive's copy prints the obstructing variant. Both
+readings are checked; no general partial-table counting formula is
+claimed.
+
+**Lean / Rust / Receipt Pointers** — `lean4/GlobalObstruction.lean`:
+`pcompat_not_transitive`, `prows_pairwise_conflict`,
+`prows_no_two_block`, and `literal_prows_two_block`, each with axiom
+set {propext}. `prows_no_two_block` now checks `threeCompatible` on
+the actual words for every Boolean labeling, rather than only checking
+that each labeling repeats a label. Python W3 exhaustively checks
+assignments, including proper subsets. Mutation and compile receipts
+are in `docs/verification.md`. No Rust claim.
+
+**A-41 — DTA-3 engineering evidence — SUPPLIED, now verified
+against the archive (§10.2).** The §10.1 S6 fence (dataset and
+ZIP not found) is superseded for the review archive: the ZIP
+was supplied 2026-12-26 and inspected. Its `results.txt`
+confirms: source 5,639 bytes; the three original failures
+(`children`, `instantiate`, binder-environment) reproduced;
+repaired TIED 5,969 bytes with one exception, IND 6,056, HSC
+(shared DAG) 2,656; six of eleven held-out proofs repeat
+training; the positive C case's wrapper + two unused binders
+remove to training A's normalized proof while context and goal
+still differ. Byte figures are the archive's own reported
+results (read, not recomputed); the archive's mathematical
+counts (88, 1,360-case grid) were independently recomputed
+here and agree (A-38). Fixture results, not a corpus estimate.
+Does not establish: any property of a real Lean corpus.
