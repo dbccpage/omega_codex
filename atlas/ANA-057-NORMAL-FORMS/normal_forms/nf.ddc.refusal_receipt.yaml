@@ -1,0 +1,112 @@
+schema_version: smplx.nf.contract.v0
+contract_kind: evidence_contract
+identity:
+  id: nf.ddc.refusal_receipt
+  name: Refusal Receipt Normal Form
+  short_name: RRNF
+  version: v0
+  status: active
+  family: evidence
+  theory_status: proposed
+  contract_status: active
+  verification_status: executable
+classification:
+  hierarchy_level: form
+  subject_kind:
+  - operational_refusal
+  - typed_receipt
+  - state_preservation
+  data_posture: at_rest
+  mathematical_posture: operational
+purpose:
+  excludes_anomaly: untyped failure states, unhandled execution crashes, state-mutating refusals, or unconstrained
+    retry loops
+  preserves_invariant: closed 7-member refusal vocabulary, state identity preservation step(s, M) = s,
+    and Law 3 refusal absorption
+  protected_skeleton:
+  - refusal_reason
+  - unmutated_state_digest
+  - permitted_next_set
+  - receipt_signature
+  erased_structure:
+  - failed_execution_scratchpad
+  non_claims:
+  - does not claim refusal fixes the underlying obstruction
+  - does not permit retry of the identical failed operation without structural modification
+  - Does not qualify as a relational true normal form under coda.normal_form_standard.v1; this document
+    is an extended form/contract outside the 11 classical relational normal forms.
+  - Does not confer operational authority; authority_effect is None and certified_implies_authorized is
+    false.
+governing_laws:
+- law_3: Refusal absorption (only {C, Lambda, T} may follow a typed refusal)
+contracts_referenced:
+- omega_engine_governance/contracts/contracts_omega_engine_crates/mathematics/discrete_deformation_algebra/mutation_operator.contract.yaml
+declarations_required:
+- refusal_reason
+- state_preserved
+- permitted_next
+definition:
+  source: omega_engine_education/documentation/14_discrete_deformation_calculus_ddc/normal_forms/README.md
+  section: '2.0'
+  formal_statement: 'When a proposed transition violates pre-conditions or exceeds budget, Refusal Receipt
+    Normal Form (RRNF) types the abort under operational rune M. The refusal emits an explicit typed receipt
+    containing one of seven closed reasons, leaves the underlying state digest strictly identical (step(s,
+    M) = s), and enforces refusal absorption: only {C, Λ, T} may follow a refusal without illegal retry
+    (Law 3).
+
+    '
+  quadrilateral:
+    qualifies_as_true_normal_form: false
+    qualification_gap: failure_algebra_typing_not_relational_project_join
+    anomaly_exclusion: untyped exceptions, state corruption during refusal, or self-loop retries without
+      context expansion
+    lossless_join:
+      status: state_identity_preservation
+      statement: the state before refusal is identical to the state after refusal; step is mathematically
+        an identity on state
+    dependency_preservation:
+      status: invariant_firewall_preserved
+      statement: refusal reason is verified locally against the violated pre-condition fence
+    syntactic_decision:
+      status: closed_vocabulary_decidable
+      statement: membership is decidable by membership in the closed 7-element enum and checking permitted_next
+        == {C, Lambda, T}
+  qualifies_as_true_normal_form: false
+evidence_required: []
+validation_criteria:
+- refusal reason belongs to the closed 7-member diagnostic enum
+- state hash after refusal matches state hash prior to transition identically
+- subsequent transition routes strictly to context exposure C, structural lift Λ, or terminal sink T
+terminal_routes:
+- AdmitRefusalReceipt
+- RejectIllegalRetry
+- RejectMutatedState
+- RejectUntypedRefusal
+terminal_route_map:
+  AdmitRefusalReceipt: Preserve
+  RejectIllegalRetry: Refuse
+  RejectMutatedState: Invalidate
+  RejectUntypedRefusal: Reject
+certification:
+  certificate_required: true
+  certificate_kind: refusal_step_receipt
+  obstruction_class_required: false
+  loss_ledger_required: false
+  verifier_required: true
+  loss_ledger_trigger_id: null
+failure_modes:
+- symptom: identical refused operation retried without state modification or context expansion
+  diagnosis: illegal retry loop; violates Law 3 refusal absorption
+  terminal: RejectIllegalRetry
+- symptom: state digest differs across refusal transition
+  diagnosis: refusal mutated active state
+  terminal: RejectMutatedState
+examples:
+- ref: omega_engine_education/documentation/14_discrete_deformation_calculus_ddc/00_discrete_deformation_calculus_foundations.md
+  section: '2.7'
+references:
+- omega_engine_governance/normal_forms/contracts_omega_engine_crates/mathematics/discrete_deformation_algebra/mutation_operator.contract.yaml
+schema_ref: ./normal_form_contract_schema.yaml
+authorization:
+  authorized_by: null
+  certified_implies_authorized: false
