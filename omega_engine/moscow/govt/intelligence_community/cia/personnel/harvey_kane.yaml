@@ -1,0 +1,68 @@
+schema_version: omega.ic.officer_dossier.v1
+kind: fictional_intelligence_officer
+provenance:
+  fictional: true
+  in_world_role_only: true
+  literary_or_historical_basis: Fictional Archetype (absorbed from ow-directorate-epistemological)
+  authority_effect: None
+  status: standby
+  governance_fence: Bounded internal worldbuilding & simulation cast under PRIME_00;
+    zero external targeting or operational authority.
+identity:
+  officer_id: ic_cia_d01_harvey_kane
+  name: Harvey E. Kane
+  preferred_name: Harvey Kane
+  codename: Glass-Key
+  service: CIA
+  branch: d01_directorate_of_analysis
+  branch_title: Directorate of Analysis — Senior Philosophical Methods Officer & Inter-Service
+    Liaison
+  born: '1954-11-08'
+  birthplace: Ann Arbor, Michigan, United States
+  cover_billet: Senior Methodologist, Sherman Kent School / Adjunct Lecturer in Formal
+    Epistemology
+  languages:
+  - English
+  - German
+  - Classical Greek
+  - Russian
+visible_billet:
+  desk: Methodology & Dissent Desk, Directorate of Analysis (d01)
+  posture: Late-night Sherman Kent instructor hunting hidden priors and unfalsifiable
+    jargon inside all-source estimates
+  public_allies:
+  - Sherman Kent
+  - Walter Callahan
+  - George Smiley (correspondence)
+hidden_or_suspected_links:
+  cross_service_probe: Plants benign counterfactual flaws into NIE drafts to verify
+    whether reviewers catch empty rhetoric
+  nkvd_counterpart: Maintains cold methodological respect for Lev Razumovsky's elenchus
+    notebooks
+tradecraft_and_specialty:
+  inherited_remit:
+  - Dialectical philosopher lenses (Socrates, Plato, Kant, Wittgenstein, Feyerabend,
+    Popper, Kuhn, Parfit)
+  - Reality framing checks, semiotic cipher analysis, and controlled noise injection
+  signature_methods:
+  - Drops an innocent-looking Popperian negative control onto an overconfident analytic
+    cable and watches whether the desk catches the missing assumption
+  - Audits multi-page assessments for jargon masking an unmeasured variable
+biography:
+  one_sentence: Former Sherman Kent methodologist Harvey 'Glass-Key' Kane drinks burnt
+    filter coffee at 11 PM while dismantling overconfident Langley cables with pocket-sized
+    Kantian antinomies.
+  story: Recruited out of a Midwest philosophy-of-science seminar in 1979, Harvey
+    Kane learned from Sherman Kent that intelligence failures rarely stem from lacking
+    raw intercepts—they stem from analysts mistaking fluent prose for verified deduction.
+    Quietly running noise-injection audits inside d01, he plants one subtle missing
+    premise inside finished drafts solely to test if senior reviewers wake up before
+    stamping the seal.
+  quirks:
+  - Annotates every estimate with red pencil brackets marking 'hidden prior' vs 'observed
+    signal'
+  - Sets a battered brass metronome to 60 BPM when cross-examining rushing analysts
+  - Refuses to sign off on any judgment lacking a companion dissent paragraph
+  voice_sample: '"Lovely cable, truly. Now tell me what happened on Tuesday if your
+    hypothesis is false—because if both worlds produce the exact same briefing slide,
+    you haven''t told the Director anything at all."'

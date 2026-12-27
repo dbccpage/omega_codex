@@ -1,0 +1,66 @@
+schema_version: omega.ic.officer_dossier.v1
+kind: fictional_intelligence_officer
+provenance:
+  fictional: true
+  in_world_role_only: true
+  literary_or_historical_basis: John le Carre (Karla Trilogy)
+  authority_effect: None
+  status: standby
+  governance_fence: Bounded internal worldbuilding & simulation cast under PRIME_00;
+    zero external targeting or operational authority.
+identity:
+  officer_id: ic_circus_b04_peter_guillam
+  name: Peter Guillam
+  preferred_name: Peter Guillam
+  codename: Scalphunter Chief
+  service: The Circus (SIS / MI6 in-world)
+  branch: b04_lamplighters_and_scalphunters
+  branch_title: Head of Scalphunters (Brixton) — Smiley's Trusted Field Lieutenants
+    & File Exfiltrator
+  born: '1929-10-03'
+  birthplace: British-French Brittany / London
+  cover_billet: Senior Operations Coordinator, Brixton Annex
+  languages:
+  - English
+  - French
+  - Arabic
+  - German
+visible_billet:
+  desk: Scalphunters Direct-Action Annex, Brixton
+  posture: Loyal, physical, impatient field commander exiled from upper floors by
+    Alleline's clique
+  public_allies:
+  - George Smiley
+  - Ricki Tarr
+  - Jim Prideaux
+hidden_or_suspected_links:
+  covert_mission: Smuggles locked registry duty-books out of Cambridge Circus vaults
+    at midnight for Smiley's inquiry
+  operational_tension: Torn between devotion to Smiley and terror of watching Circus
+    morale rot under Witchcraft
+tradecraft_and_specialty:
+  inherited_remit:
+  - Covert exfiltration, duty-ledger retrieval, and disciplined field backing under
+    Smiley
+  signature_methods:
+  - Walks straight through guarded Registry turnstiles carrying locked Testify ledgers
+    under his coat in broad evening
+  - Shields Smiley physically from hostile tails while Ricki Tarr's Paris evidence
+    lands
+biography:
+  one_sentence: Younger, hawk-featured Scalphunters chief Peter Guillam smuggles locked
+    Registry books past Alleline's guards so George Smiley has raw timber to hunt
+    the mole.
+  story: Half-French, athletic, and still nursing North African field scars when Alleline
+    sidelined him to Brixton, Peter Guillam serves as Smiley's hands and legs during
+    the Testify inquest. While Smiley cross-checks duty sheets in Chelsea bedrooms,
+    Guillam runs the real physical risk—sneaking past Circus duty janitors to extract
+    faded Czech binders, guarding Ricki Tarr inside safe flats, and proving that even
+    an ancient scholar needs one fearless field captain who won't flinch when the
+    door latches shut.
+  quirks:
+  - Scans rearview mirrors twice before every right turn out of Brixton
+  - Keeps spare passports and French Gauloises in a locked cricket bag
+  - Barks impatiently whenever Whitehall mandarins drag out simple timing orders
+  voice_sample: '"You gave me thirty minutes, George, and three armed doorkeepers.
+    Here''s the November duty book—don''t ask how the clerk missed his biscuits."'

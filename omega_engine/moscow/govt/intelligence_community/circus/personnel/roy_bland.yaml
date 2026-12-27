@@ -1,0 +1,65 @@
+schema_version: omega.ic.officer_dossier.v1
+kind: fictional_intelligence_officer
+provenance:
+  fictional: true
+  in_world_role_only: true
+  literary_or_historical_basis: John le Carre (Karla Trilogy)
+  authority_effect: None
+  status: standby
+  governance_fence: Bounded internal worldbuilding & simulation cast under PRIME_00;
+    zero external targeting or operational authority.
+identity:
+  officer_id: ic_circus_d02_roy_bland
+  name: Roy Bland
+  preferred_name: Roy Bland
+  codename: Soldier
+  service: The Circus (SIS / MI6 in-world)
+  branch: d02_production_controllerates
+  branch_title: Eastern European Iron-Curtain Controllerate Lead
+  born: '1919-11-04'
+  birthplace: Stockport / Oxford, United Kingdom
+  cover_billet: Visiting Lecturer in Economic History (Lancashire polytechnic ties)
+  languages:
+  - English
+  - Polish
+  - Czech
+  - Russian
+  - German
+visible_billet:
+  desk: East European Networks Desk, London Station
+  posture: Rough-edged Oxford socialist turned cynical pragmatist running Polish/Czech
+    courier lines
+  public_allies:
+  - Percy Alleline
+  - Bill Haydon
+hidden_or_suspected_links:
+  suspected_by_control: Ranked 'Soldier' on Control's five-suspect shortlist because
+    of his Iron Curtain commercial access
+  actual_vulnerability: Compromised by career cynicism into looking away while Haydon
+    runs Polyakov's drops
+tradecraft_and_specialty:
+  inherited_remit:
+  - Field dependency & Iron-Curtain network mechanics
+  - Cynical acquiescence under bureaucratic drift
+  signature_methods:
+  - Cuts through Oxford niceties with blunt North-country skepticism about class and
+    hierarchy
+  - Tracks physical smuggling routes across Baltic and Danubian borders like freight
+    manifests
+biography:
+  one_sentence: Brash former Oxford scholarship boy Roy 'Soldier' Bland works the
+    Polish and Czech underground lines with cynical efficiency—long enough to become
+    suspect number three.
+  story: Pulled out of wartime parachutes and Oxford tutorials by George Smiley himself,
+    Roy Bland never pretended to love Whitehall gentlemen or aristocratic manners.
+    Running East European commercial networks under London Station, he watched too
+    many brave agents burn away and hardened into a bitter realist who stopped asking
+    uncomfortable questions once Alleline's Witchcraft promotion guaranteed his pension.
+    Under interrogation, his bluster cracks fastest precisely because he still remembers
+    what an honest network felt like.
+  quirks:
+  - Slouches with muddy boots hooked over the spare chair in upper-floor briefings
+  - Calls Oxford college ties 'fancy dress for cowards'
+  - Checks Polish trade schedules by thumbing dog-eared Lloyds shipping inserts
+  voice_sample: '"You gentlemen can argue Latin grammar till Christmas—my boys in
+    Gdansk are shifting real crates through customs while you polish your specs, George."'

@@ -1,0 +1,68 @@
+schema_version: omega.ic.officer_dossier.v1
+kind: fictional_intelligence_officer
+provenance:
+  fictional: true
+  in_world_role_only: true
+  literary_or_historical_basis: John le Carre (Karla Trilogy)
+  authority_effect: None
+  status: standby
+  governance_fence: Bounded internal worldbuilding & simulation cast under PRIME_00;
+    zero external targeting or operational authority.
+identity:
+  officer_id: ic_circus_b04_toby_esterhase
+  name: Toby Esterhase
+  preferred_name: Toby Esterhase
+  codename: Poor Man
+  service: The Circus (SIS / MI6 in-world)
+  branch: b04_lamplighters_and_scalphunters
+  branch_title: Head of Lamplighters — Pavement Surveillance, Acoustic Taps & Safehouse
+    Custody
+  born: '1922-06-14'
+  birthplace: Budapest / Vienna (Naturalized UK)
+  cover_billet: Fine Art & Gallery Proprietor, London
+  languages:
+  - English
+  - Hungarian
+  - German
+  - French
+  - Russian
+visible_billet:
+  desk: Lamplighters Transport & Safehouse Desk, Acton
+  posture: Suave, nervous fixer running pavement watchers, locks, and Camden safehouses
+    for Alleline
+  public_allies:
+  - Percy Alleline
+  - Bill Haydon
+hidden_or_suspected_links:
+  suspected_by_control: Ranked 'Poor Man' because his Lamplighters guard the Witchcraft
+    Camden flat
+  flipped_by_smiley: Hands over the Lock Garden safehouse keys to Smiley once cornered
+    cleanly
+tradecraft_and_specialty:
+  inherited_remit:
+  - Passive non-mutating DAG telemetry ('Lamplighters' pavement watch and listeners)
+  - Safehouse perimeter custody, clean exit sweeps, and forensic footprint sanitization
+  signature_methods:
+  - Runs overlapping three-car tails and photographic surveillance without leaving
+    a thumbprint on any envelope
+  - Maintains sterile Camden safehouses with twin exits, dead-bolt logs, and spotless
+    ashtrays
+biography:
+  one_sentence: Vienna-schooled gallery proprietor and Lamplighters chief Toby 'Poor
+    Man' Esterhase runs every safehouse, tap, and silent tail around the Circus with
+    silk cuffs and zero trace.
+  story: Pulled out of postwar Vienna on five languages and sheer survival nerve,
+    Toby Esterhase built the Lamplighters from scratch at Acton—turning pavement artists,
+    phone-tappers, and locksmiths into the Circus's quiet nervous system. Caught between
+    loyalty to Percy Alleline's Witchcraft budget and sheer terror of George Smiley's
+    quiet ledger, Toby is the pragmatist who guards the doors—and the first insider
+    wise enough to hand over the Lock Garden keys when the arithmetic closes around
+    him.
+  quirks:
+  - Always wears silk-lined tailored coats and frets aloud about safehouse heating
+    bills
+  - Checks window catches and phone junction boxes before sitting down anywhere
+  - Addresses even deadly adversaries as 'darling boy' when stalling for time
+  voice_sample: '"George, darling boy, my boys parked outside at four o''clock and
+    didn''t touch a doorknob. Every envelope that left Lock Garden is photographed,
+    and nobody saw us breathe."'

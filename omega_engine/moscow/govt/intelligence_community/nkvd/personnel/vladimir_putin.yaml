@@ -1,0 +1,74 @@
+schema_version: omega.ic.officer_dossier.v1
+kind: fictional_intelligence_officer
+provenance:
+  fictional: true
+  in_world_role_only: true
+  literary_or_historical_basis: Historical / Contemporary Political Archetype (in_world_role_only)
+  authority_effect: None
+  status: standby
+  governance_fence: Bounded internal worldbuilding & simulation cast under PRIME_00;
+    zero external targeting or operational authority.
+identity:
+  officer_id: ic_nkvd_exec_02_vladimir_putin
+  name: Vladimir V. Putin
+  preferred_name: Vladimir V. Putin
+  codename: Zerkalo-2 (The Second Chair)
+  service: NKVD (in-world cognitive-operations bureau / CCRIC Apparatus)
+  branch: nkvd_executive_second_in_command
+  branch_title: Deputy Chief of Service (2nd in Command, NKVD / CCRIC) — Directorate
+    & Bureau Coordinator
+  born: '1952-10-07'
+  birthplace: Leningrad (St. Petersburg), Russian Federation
+  cover_billet: Senior Legal Liaison on Municipal & Treaty Archives (Moscow / Pokrov)
+  languages:
+  - Russian
+  - German
+  - English
+  reports_to: '[UNREVEALED — Chief of Service: Face / Mirror / Smoke]'
+visible_billet:
+  desk: Deputy Chair, Lubyanka / Pokrov Corridor — Operational Clearinghouse for All
+    Directorates
+  posture: 'Impassive legalist deputy routing orders upward and downward while Seat
+    #1 stays permanently blank'
+  public_allies:
+  - Markus Wolf
+  - Lev Razumovsky
+  - Zinaida Kravtsova
+  - Karla
+hidden_or_suspected_links:
+  chief_identity: 'Reports exclusively to Chief #[UNREVEALED] — intentionally indistinguishable
+    from another angled mirror'
+  western_mirrors: Maintains compartmented back-channel visibility into both Circus
+    Witchcraft drops and CIA d02 shell fronts
+tradecraft_and_specialty:
+  inherited_remit:
+  - Deputy coordination across all NKVD directorates (`d01`–`d10`) and bureaus (`01`–`04`,
+    `b01`–`b12`)
+  - 'Keeping the identity and locus of NKVD #1 permanently unattributed across all
+    observers'
+  signature_methods:
+  - Speaks quietly in dry municipal statutes while shifting three structural assumptions
+    underneath a visitor
+  - Routes orders through two mutually skeptical bureaus so neither learns who originated
+    the question
+biography:
+  one_sentence: 'Second-in-Command of the NKVD/CCRIC Apparatus, Vladimir V. Putin
+    sits calmly at the deputy''s desk—handling every bureau coordination while Seat
+    #1 stays veiled in faces, mirrors, and smoke.'
+  story: 'Law-trained in Leningrad and forged inside the Dresden–Moscow bureaucratic
+    labyrinth before assuming the visible deputy chair of the CCRIC Apparatus, Vladimir
+    V. Putin understands that a hierarchy''s strongest shield is asymmetry of observation.
+    Everyone in Whitehall, Langley, and the Panopticon can trace directives as far
+    as his desk; above him, the organization chart terminates in a deliberate blind
+    spot—zero signature, zero SF-86 card, leaving Chief #1 permanently unresolvable
+    from inside any observer fiber.'
+  quirks:
+  - Keeps two mechanical watches synced to Moscow and Dresden local time and checks
+    neither
+  - Delivers understated archival questions just below conversational volume
+  - Leaves the highest chair at every NKVD executive briefing polished, empty, and
+    minuted as `[UNATTRIBUTED]`
+  voice_sample: '"Take your seat, colleagues. We have the receipts from your local
+    sub-council, and they appear very orderly on paper. Tell me only this: when you
+    traced the courier back to Moscow, which mirror convinced you that you were looking
+    at the person who signed the order?"'

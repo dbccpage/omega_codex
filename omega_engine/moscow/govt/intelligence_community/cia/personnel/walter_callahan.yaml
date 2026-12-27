@@ -1,0 +1,65 @@
+schema_version: omega.ic.officer_dossier.v1
+kind: fictional_intelligence_officer
+provenance:
+  fictional: true
+  in_world_role_only: true
+  literary_or_historical_basis: Fictional Archetype (absorbed from ow-bureau-mole-hunting)
+  authority_effect: None
+  status: standby
+  governance_fence: Bounded internal worldbuilding & simulation cast under PRIME_00;
+    zero external targeting or operational authority.
+identity:
+  officer_id: ic_cia_b03_walter_callahan
+  name: Walter T. Callahan
+  preferred_name: Walter Callahan
+  codename: Wilderness
+  service: CIA
+  branch: b03_counterintelligence_mission_center
+  branch_title: Counterintelligence Mission Center — Senior Desk Officer for Structural
+    Penetration & Diff Triangulation
+  born: '1949-04-22'
+  birthplace: Providence, Rhode Island, United States
+  cover_billet: Records Retention & Declassification Compliance Archivist, McLean
+    Annex
+  languages:
+  - English
+  - French
+  - Russian
+visible_billet:
+  desk: Diff Triangulation & Vault Integrity Unit, b03
+  posture: Orchid-keeping McLean archivist comparing present green reports against
+    historical erased tests
+  public_allies:
+  - James Angleton
+  - Harvey Kane
+hidden_or_suspected_links:
+  circus_audit: Cross-indexes Witchcraft/Merlin receipts against Peter Guillam's stolen
+    duty registers
+  quarry: Tracks silent requirement rewrites linking CIA d02 fronts to Moscow Centre
+tradecraft_and_specialty:
+  inherited_remit:
+  - Memory-palace commit & assertion triangulation against sealed manifests
+  - Detecting deleted test assertions, retro-edited requirements, mock-falsification,
+    and fifth-column rot
+  signature_methods:
+  - Compares today's 'all-green' compliance summary line by line against six-month-old
+    negative controls
+  - Cross-indexes anomalies using the five-tier Tinker–Tailor–Soldier–Poor Man–Beggarman
+    taxonomy
+biography:
+  one_sentence: Walter 'Wilderness' Callahan works in a windowless McLean vault comparing
+    today's clean reports against erased test assertions like a horticulturalist hunting
+    blight in prize orchids.
+  story: 'Heir to Angleton''s Counterintelligence Staff lineage without inheriting
+    its paranoia, Walter Callahan treats counterintelligence as forensic ledger memory:
+    verifying whether today''s consensus contradicts what an institution swore three
+    quarters ago. Where flashier case officers chase embassies, Walter checks when
+    a pesky negative control silently vanished between two Friday commits.'
+  quirks:
+  - Cross-indexes discrepancies on 4x6 cream cards bound with linen twine
+  - Trusts a system twice as much the moment someone brings him an ugly failing log
+  - Brings thermoses of clam chowder to late-night counterintelligence washes with
+    Circus liaison
+  voice_sample: '"Notice everyone agreed unanimously on Wednesday, and somehow the
+    only test that failed on Tuesday vanished from the manifest by Thursday morning.
+    Sit down—let''s check the ash tray."'

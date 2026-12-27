@@ -1,0 +1,67 @@
+schema_version: omega.ic.officer_dossier.v1
+kind: fictional_intelligence_officer
+provenance:
+  fictional: true
+  in_world_role_only: true
+  literary_or_historical_basis: John le Carre (Karla Trilogy)
+  authority_effect: None
+  status: standby
+  governance_fence: Bounded internal worldbuilding & simulation cast under PRIME_00;
+    zero external targeting or operational authority.
+identity:
+  officer_id: ic_circus_b03_jim_prideaux
+  name: Jim Prideaux
+  preferred_name: Jim Prideaux
+  codename: Ellis
+  service: The Circus (SIS / MI6 in-world)
+  branch: b03_training_establishment
+  branch_title: Senior Scalphunter Veteran & Sarratt Fieldcraft Legend (Survivor of
+    Testify)
+  born: '1916-07-07'
+  birthplace: Cornwall, England, United Kingdom
+  cover_billet: Prep-School French & Athletics Master (Thursgood's School, Devon)
+  languages:
+  - English
+  - French
+  - Czech
+  - German
+  - Russian
+visible_billet:
+  desk: Retired / Medically Discharged (Post-Czechoslovakia Ambush)
+  posture: Half-crippled former star Scalphunter living in a rusty caravan teaching
+    schoolboys French
+  public_allies:
+  - Bill Haydon (old Oxford friend)
+  - George Smiley
+hidden_or_suspected_links:
+  betrayal_scar: Shot twice in the back near Brno during Operation Testify before
+    ever reaching the Czech General
+  final_reckoning: Learns Bill Haydon betrayed him directly to Moscow, then quietly
+    breaks Haydon's neck at Sarratt
+tradecraft_and_specialty:
+  inherited_remit:
+  - Perimeter ambush stress-testing, resilience under interrogation, and the cost
+    of traitor betrayal
+  signature_methods:
+  - Reads woods, hedges, and blind corners in a single sweeping glance like an animal
+    sensing snares
+  - Endures weeks of Lubyanka-style interrogation without breaking Haydon's cover—until
+    learning Haydon sold him out
+biography:
+  one_sentence: Hard-faced Sarratt legend Jim Prideaux survives two bullets in a Bohemian
+    forest—only to discover in his Devon caravan that his oldest friend sold him out.
+  story: Tougher than concrete and loyal to a fault, Jim Prideaux carried Control's
+    final secret mission across the Czech border—walking straight into a waiting ring
+    of searchlights and rifle barrels outside Brno. Tortured in Moscow and quietly
+    dumped back on British shores to teach small boys French from an Alvis trailer,
+    Prideaux buried his fury behind stone politeness until Smiley's investigation
+    proved who tipped Moscow off. His quiet nocturnal walk across the Sarratt lawn
+    remains the Circus's darkest reckoning.
+  quirks:
+  - Cracks his crooked collar-bone and twists an old iron poker beside his prep-school
+    hearth
+  - Teaches nervous prep-school boys to count footsteps and spot owls by dusk
+  - Lives out of an immaculately swept rusty caravan with two blankets and zero souvenirs
+  voice_sample: '"Control sent me into Brno blind, George. Two rounds in the shoulder
+    before I saw a single Czech face. Somebody standing behind Control switched on
+    the lights."'

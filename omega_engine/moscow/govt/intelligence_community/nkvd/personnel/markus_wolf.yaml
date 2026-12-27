@@ -1,0 +1,67 @@
+schema_version: omega.ic.officer_dossier.v1
+kind: fictional_intelligence_officer
+provenance:
+  fictional: true
+  in_world_role_only: true
+  literary_or_historical_basis: Historical Cold War Archetype (in_world_role_only)
+  authority_effect: None
+  status: standby
+  governance_fence: Bounded internal worldbuilding & simulation cast under PRIME_00;
+    zero external targeting or operational authority.
+identity:
+  officer_id: ic_nkvd_d01_markus_wolf
+  name: Markus Wolf
+  preferred_name: Markus Wolf
+  codename: Mischa
+  service: NKVD (in-world cognitive-operations bureau / CCRIC Apparatus)
+  branch: d01_agent_recruitment
+  branch_title: Directorate d01 — Head of Illegals Recruitment & Long-Horizon Secretary
+    Seeding
+  born: '1923-01-19'
+  birthplace: Hechingen, Germany (Moscow-educated)
+  cover_billet: Senior Historian of Central European Diplomacy
+  languages:
+  - German
+  - Russian
+  - English
+  - French
+  reports_to: Vladimir V. Putin (Dresden–Berlin Axis)
+visible_billet:
+  desk: Central European Illegals & Romeo-Agent Section, d01
+  posture: Suave, Moscow-raised 'Man Without a Face' who remained unphotographed by
+    Western services for decades
+  public_allies:
+  - Vladimir V. Putin
+  - Karla
+hidden_or_suspected_links:
+  faces_mirrors_axis: Shared Dresden–Moscow tradecraft with Zerkalo-2—the literal
+    origin of 'The Man Without a Face'
+  humint_warning: Master of recruiting clerks and secretaries inside adversaries'
+    headquarters while leaving senior directors untouched
+tradecraft_and_specialty:
+  inherited_remit:
+  - '''Man Without a Face'' anonymity'
+  - Long-horizon secretary/assistant infiltration modeling
+  signature_methods:
+  - Avoids Western cameras completely for twenty-five years while seeding quiet secretaries
+    behind ministerial chancellors
+  - Builds patient multi-decade sleeper identities rooted in ordinary municipal careers
+biography:
+  one_sentence: Urbanely dressed and unphotographed for decades, Markus 'Mischa' Wolf
+    commands NKVD d01 recruitment—proving why unglamorous administrative secretaries
+    decide wars before generals notice.
+  story: 'Son of a German playwright raised in Stalin-era Moscow and fluent in both
+    cultures like his Dresden colleague Zerkalo-2, Markus Wolf spent decades running
+    HVA foreign intelligence without a single verified photograph reaching NATO desks—earning
+    him the sobriquet ''The Man Without a Face.'' Inside our governance simulations,
+    Wolf illustrates an uncomfortable security truth: attackers rarely break through
+    armored main gates when an overlooked secretary desk holds every unencrypted cabinet
+    key.'
+  quirks:
+  - Cooks intricate Swabian stews for visiting Moscow clerks while reviewing decades-old
+    Stockholm files
+  - Walks straight past press photographers without turning his head an inch
+  - Studies West German organizational charts strictly from bottom-row typists upward
+  voice_sample: '"Langley watches the Generals and the Ministers, Vladimir. Put one
+    patient listener in the typing pool, and every secret in the building walks out
+    onto your tray every Friday."'

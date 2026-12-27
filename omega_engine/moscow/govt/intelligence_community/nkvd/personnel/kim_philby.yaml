@@ -1,0 +1,70 @@
+schema_version: omega.ic.officer_dossier.v1
+kind: fictional_intelligence_officer
+provenance:
+  fictional: true
+  in_world_role_only: true
+  literary_or_historical_basis: Historical Cold War Archetype (in_world_role_only)
+  authority_effect: None
+  status: standby
+  governance_fence: Bounded internal worldbuilding & simulation cast under PRIME_00;
+    zero external targeting or operational authority.
+identity:
+  officer_id: ic_nkvd_d02_kim_philby
+  name: H. A. R. 'Kim' Philby
+  preferred_name: Kim Philby
+  codename: Stanley
+  service: NKVD (in-world cognitive-operations bureau / CCRIC Apparatus)
+  branch: d02_counterintelligence_and_spy_discovery
+  branch_title: Directorate d02 — Consultant on British & US Counterintelligence Seams
+    (Section IX Defector)
+  born: '1912-01-01'
+  birthplace: Ambala, British India / Cambridge / Moscow
+  cover_billet: Senior Consultant on Occidental Social Psychology, Moscow
+  languages:
+  - English
+  - Russian
+  - German
+  - French
+  - Arabic
+  reports_to: Vladimir V. Putin / Karla
+visible_billet:
+  desk: Anglo-American Liaison Counter-Analysis Room, NKVD d02
+  posture: Charming Cambridge-accented advisor who once headed SIS Section IX and
+    lunched with Angleton
+  public_allies:
+  - Karla
+  - Oleg Kalugin
+  - George Smiley (pre-1963 ghost)
+hidden_or_suspected_links:
+  permanent_scar: Former SIS Section IX chief—the historical template upon which both
+    Circus's fear of Bill Haydon and Angleton's 'Wilderness of Mirrors' were forged
+  double_loneliness: Trusted socially in Moscow yet always kept behind locked cabinets
+    by career Chekists
+tradecraft_and_specialty:
+  inherited_remit:
+  - Insider institutional subversion pattern
+  - Why charm, pedigree, and Section-head badges never substitute for external verification
+  signature_methods:
+  - Explains effortlessly to Moscow clerks exactly how Whitehall gentlemen reassure
+    themselves while overlooking fatal treason
+  - Reads The Times of London cricket scores weeks late over marmalade and vodka
+biography:
+  one_sentence: Stammering, immaculately polite Cambridge veteran Kim 'Stanley' Philby
+    sits inside NKVD d02 analyzing how gentlemen inside SIS and Langley overlook the
+    mole standing right across their lunch table.
+  story: 'Recruited at Trinity College Cambridge and rising to run British SIS Section
+    IX''s Soviet counterintelligence desk—and Washington liaison alongside James Angleton—before
+    slipping aboard a freighter out of Beirut in 1963, Kim Philby is the literal historical
+    prototype of everything George Smiley hunts in Bill Haydon. Stationed inside our
+    in-world NKVD d02, he serves as the sober anatomy lesson of high-trust failure:
+    proving how shared accent, club loyalty, and warm manners can blind an entire
+    alliance for twenty years.'
+  quirks:
+  - Follows county cricket scores faithfully inside a Moscow flat stocked with Worcester
+    sauce
+  - Uses a mild conversational stammer precisely when disarming an earnest listener
+  - Points straight at institutional social blind spots before reading a single technical
+    diagram
+  voice_sample: '"My dear chap, Jim Angleton had every clue in his Georgetown vault
+    by ''51—he simply couldn''t imagine an old Trinity friend putting his hand in
+    the cookie jar."'
