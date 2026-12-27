@@ -26,7 +26,11 @@ from pathlib import Path
 from unittest import mock
 
 from aleph_ir.domain import ir
-from aleph_ir.infrastructure import corpus_pipeline, engine_client, index
+from aleph_ir.infrastructure import engine_client
+from aleph_ir.infrastructure import index_builds as _ixb
+from aleph_ir.infrastructure import index_schema as _ixs
+from aleph_ir.infrastructure import corpus_export as _cpe
+from aleph_ir.infrastructure import corpus_oleans as _cpo
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
 EXPORT_IR = Path(__file__).resolve().parents[3] / "fm" / "lean" / "AlephIR" / "ExportIR.lean"
@@ -259,8 +263,8 @@ class TestDualVerticalV1(unittest.TestCase):
             # Python index.py reads Rust-created v4 DB with additive tables cleanly.
             conn = sqlite3.connect(str(db))
             try:
-                index.init_db(conn)
-                found = index.query_declarations(conn, module="M.Use")
+                _ixs.init_db(conn)
+                found = _ixb.query_declarations(conn, module="M.Use")
                 self.assertEqual([r["name"] for r in found], ["M.Use.caller"])
             finally:
                 conn.close()
@@ -270,7 +274,7 @@ class TestDualVerticalV1(unittest.TestCase):
             db = Path(td) / "compat.sqlite"
             conn = sqlite3.connect(str(db))
             try:
-                index.init_db(conn)
+                _ixs.init_db(conn)
                 rec = ir.DeclRecord(
                     module="Py.Mod",
                     name="Py.Mod.seed",
@@ -281,7 +285,7 @@ class TestDualVerticalV1(unittest.TestCase):
                     deps_type=["Nat"],
                     deps_body=[],
                 )
-                index.ingest_records(conn, [rec])
+                _ixb.ingest_records(conn, [rec])
             finally:
                 conn.close()
 
@@ -337,7 +341,7 @@ class TestDualVerticalV1(unittest.TestCase):
             db = Path(td) / "legacy_v4.sqlite"
             conn = sqlite3.connect(str(db))
             try:
-                index.init_db(conn)
+                _ixs.init_db(conn)
                 rec = ir.DeclRecord(
                     module="Hist.Mod",
                     name="Hist.Mod.thm",
@@ -348,7 +352,7 @@ class TestDualVerticalV1(unittest.TestCase):
                     deps_type=["Nat"],
                     deps_body=[],
                 )
-                index.ingest_records(conn, [rec])
+                _ixb.ingest_records(conn, [rec])
                 conn.execute("DROP TABLE IF EXISTS decl_dep")
                 conn.execute("DROP TABLE IF EXISTS decl_structural_sig")
                 conn.commit()
@@ -570,7 +574,7 @@ class TestDualVerticalV1(unittest.TestCase):
             os.utime(olean_file, (now, now))
 
             # Without manifest, path existence alone is strictly source_matched.
-            no_manifest = corpus_pipeline.classify_olean_artifacts([src_root], olean_root)
+            no_manifest = _cpo.classify_olean_artifacts([src_root], olean_root)
             self.assertEqual(len(no_manifest["build_verified"]), 0)
             self.assertEqual(len(no_manifest["source_matched"]), 1)
             self.assertEqual(no_manifest["source_matched"][0]["reason"], "no-build-provenance-manifest")
@@ -582,7 +586,7 @@ class TestDualVerticalV1(unittest.TestCase):
                     "toolchain": "leanprover/lean4:v4.33.0",
                 }
             }
-            verified = corpus_pipeline.classify_olean_artifacts(
+            verified = _cpo.classify_olean_artifacts(
                 [src_root], olean_root,
                 provenance_manifest=manifest,
                 expected_toolchain="leanprover/lean4:v4.33.0",
@@ -593,7 +597,7 @@ class TestDualVerticalV1(unittest.TestCase):
             # Modify source after olean timestamp -> downgraded to source_matched.
             src_file.write_bytes(b"def x : Nat := 2\n")
             os.utime(src_file, (now + 10, now + 10))
-            stale = corpus_pipeline.classify_olean_artifacts(
+            stale = _cpo.classify_olean_artifacts(
                 [src_root], olean_root,
                 provenance_manifest=manifest,
                 expected_toolchain="leanprover/lean4:v4.33.0",
@@ -610,7 +614,7 @@ class TestDualVerticalV1(unittest.TestCase):
             out_jsonl = root / "out.jsonl"
             src.write_text("-- bad\n", encoding="utf-8")
             olean.write_bytes(b"not-a-valid-olean")
-            pair = corpus_pipeline.OleanPair(module="Bad", olean_path=olean, source_path=src)
+            pair = _cpo.OleanPair(module="Bad", olean_path=olean, source_path=src)
 
             class _FakeProc:
                 returncode = 1
@@ -631,8 +635,8 @@ class TestDualVerticalV1(unittest.TestCase):
                 def wait(self, timeout=None):
                     return self.returncode
 
-            with mock.patch("aleph_ir.infrastructure.corpus_pipeline.subprocess.Popen", _FakeProc):
-                summary = corpus_pipeline.export_oleans_batched(
+            with mock.patch("aleph_ir.infrastructure.corpus_export.subprocess.Popen", _FakeProc):
+                summary = _cpe.export_oleans_batched(
                     [pair], out_jsonl, toolchain="leanprover/lean4:v4.36.0", chunk_size=1
                 )
 

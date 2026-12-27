@@ -35,9 +35,10 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from aleph_ir.infrastructure.verify import (  # noqa: E402
-    CandidatePair, CheckSpec, LeanEnv, classify_elaborated_contract,
-    classify_statement_contract, verify_pairs)
+from aleph_ir.infrastructure.verify_common import CandidatePair, CheckSpec, LeanEnv  # noqa: E402
+from aleph_ir.infrastructure.verify_elaborated import classify_elaborated_contract
+from aleph_ir.infrastructure.verify_statement_shape import classify_statement_contract
+from aleph_ir.infrastructure.verify_replay import verify_pairs
 
 SYNTHETIC = """
 namespace A

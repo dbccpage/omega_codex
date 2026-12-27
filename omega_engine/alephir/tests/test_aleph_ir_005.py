@@ -12,17 +12,17 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from aleph_ir.domain.compression import (DECLARED_ENCODING_COSTS, compression_account,
                                  node_count)
-from aleph_ir.domain.detect import bucket_pairs, eligible_pair_count, record as dfn_record
+from aleph_ir.domain.detect_pairs import bucket_pairs, eligible_pair_count
+from aleph_ir.domain.detect_records import record as dfn_record
 from aleph_ir.use_cases.experiments import fixture_report, same_profile_holds
 from aleph_ir.domain.export_receipt import build_export_receipt, parse_export_receipts
 from aleph_ir.domain.generalize import (RELATION_KINDS, anti_unify,
                                  relation_is_unconditional_symmetric,
                                  substitute, supplied_generator_control)
-from aleph_ir.infrastructure.inventory import (DEPENDENCY_FINGERPRINT_VERSION, FingerprintNode,
-                                Inventory, decide_artifact_reuse,
-                                fingerprint_dependencies)
-from aleph_ir.infrastructure.verify import (CandidatePair, CleanRecompileFailure, LeanEnv,
-                             VerifyResult, historical_315_replay, verify_pairs)
+from aleph_ir.domain.module_identity import DEPENDENCY_FINGERPRINT_VERSION, FingerprintNode, decide_artifact_reuse, fingerprint_dependencies
+from aleph_ir.infrastructure.inventory_store import Inventory
+from aleph_ir.infrastructure.verify_common import CandidatePair, CleanRecompileFailure, LeanEnv, VerifyResult
+from aleph_ir.infrastructure.verify_replay import historical_315_replay, verify_pairs
 
 
 def _fp(source_digest, children):
@@ -682,7 +682,7 @@ class TestVerificationBatches(unittest.TestCase):
             pairs = [CandidatePair("A.a", "A.other"),
                      CandidatePair("A.bad", "A.other"),
                      CandidatePair("A.c", "A.other")]
-            with mock.patch("aleph_ir.infrastructure.verify._verify_pairs_once", side_effect=fake):
+            with mock.patch("aleph_ir.infrastructure.verify_replay._verify_pairs_once", side_effect=fake):
                 got = verify_pairs(pairs, env=self._env(root), recovery_budget=8)
             classes = [row["class"] for row in got.rows]
             self.assertEqual(classes, [
@@ -724,7 +724,7 @@ class TestVerificationBatches(unittest.TestCase):
 
             pairs = [CandidatePair("A.a", "A.other"),
                      CandidatePair("A.b", "A.other")]
-            with mock.patch("aleph_ir.infrastructure.verify._verify_pairs_once", side_effect=fake):
+            with mock.patch("aleph_ir.infrastructure.verify_replay._verify_pairs_once", side_effect=fake):
                 got = verify_pairs(pairs, env=self._env(root), recovery_budget=1)
             self.assertEqual(calls["n"], 1)
             self.assertFalse(any(row["edge_promoted"] for row in got.rows))
@@ -738,7 +738,7 @@ class TestVerificationBatches(unittest.TestCase):
             def fake(pairs, env=None, out_path=None):
                 raise AssertionError("replayed")
 
-            with mock.patch("aleph_ir.infrastructure.verify._verify_pairs_once", side_effect=fake):
+            with mock.patch("aleph_ir.infrastructure.verify_replay._verify_pairs_once", side_effect=fake):
                 got = verify_pairs(
                     [CandidatePair("A.a", "A.other")],
                     env=self._env(Path(tmp)), recovery_budget=0)
@@ -762,7 +762,7 @@ class TestVerificationBatches(unittest.TestCase):
                     "Lean error outside generated check lines "
                     "(broken imports/preamble?)")
 
-            with mock.patch("aleph_ir.infrastructure.verify._verify_pairs_once", side_effect=fake):
+            with mock.patch("aleph_ir.infrastructure.verify_replay._verify_pairs_once", side_effect=fake):
                 with self.assertRaises(RuntimeError) as caught:
                     verify_pairs([CandidatePair("A.a", "A.other"),
                                   CandidatePair("A.b", "A.other")],
@@ -787,7 +787,7 @@ class TestVerificationBatches(unittest.TestCase):
                            "inequivalence": False, "note": "n"}],
                     toolchain="t", env_digest="e", workdir=str(env.workdir))
 
-            with mock.patch("aleph_ir.infrastructure.verify._verify_pairs_once", side_effect=fake):
+            with mock.patch("aleph_ir.infrastructure.verify_replay._verify_pairs_once", side_effect=fake):
                 verify_pairs([CandidatePair("A.a", "A.other")],
                              env=self._env(root))
             self.assertEqual(seen, [root])
@@ -809,7 +809,7 @@ class TestVerificationBatches(unittest.TestCase):
 
             pairs = [CandidatePair("A.a", "A.other"),
                      CandidatePair("A.b", "A.other")]
-            with mock.patch("aleph_ir.infrastructure.verify._verify_pairs_once", side_effect=fake):
+            with mock.patch("aleph_ir.infrastructure.verify_replay._verify_pairs_once", side_effect=fake):
                 verify_pairs(pairs, env=self._env(root), batch_size=1)
             self.assertEqual(len(seen), 2)
             self.assertNotEqual(seen[0], seen[1])
@@ -840,7 +840,7 @@ class TestHistoryAndExperiments(unittest.TestCase):
             "fm/lean/Math/InformationTheory/ReportFiberDescent.lean",
             "fm/lean/Math/AlgebraicTopology/FiniteCochain.lean",
             "fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean",
-            "omega_engine/alephir/bridge/finite_lift_obstruction.py",
+            "omega_engine/alephir/aleph_ir/domain/cochain_obstruction.py",
             "fm/lean/Aleph/0.4.4.0.143.WeightProfile.lean",
             "atlas/papers/000_anomalon_cosmos/ANA-666-ONE/paper.md",
             "atlas/papers/000_anomalon_cosmos/ANA-668-ALEPH/paper.md",
@@ -929,7 +929,7 @@ class TestFalsification(unittest.TestCase):
                     "clean recompile of survivors failed; no "
                     "positive evidence recorded: x")
 
-            with mock.patch("aleph_ir.infrastructure.verify._verify_pairs_once", side_effect=fake):
+            with mock.patch("aleph_ir.infrastructure.verify_replay._verify_pairs_once", side_effect=fake):
                 got = verify_pairs(
                     [CandidatePair("A.a", "A.b"), CandidatePair("A.c", "A.d")],
                     env=LeanEnv(workdir=tmp), recovery_budget=1)
@@ -1112,7 +1112,7 @@ class TestRepairs(unittest.TestCase):
             def fake(pairs, env=None, out_path=None):
                 raise subprocess.TimeoutExpired(cmd="lean", timeout=1)
 
-            with mock.patch("aleph_ir.infrastructure.verify._verify_pairs_once", side_effect=fake):
+            with mock.patch("aleph_ir.infrastructure.verify_replay._verify_pairs_once", side_effect=fake):
                 got = verify_pairs(
                     [CandidatePair("A.a", "A.other")],
                     env=LeanEnv(workdir=tmp), recovery_budget=2)

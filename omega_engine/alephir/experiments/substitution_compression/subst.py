@@ -37,13 +37,10 @@ import time
 import zlib
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[3]))
 
 from aleph_ir.domain.generalize import anti_unify, substitute, _free_var_refusal  # noqa: E402
 from aleph_ir.domain.ir import CHILD_POS  # noqa: E402
-from aleph_ir.infrastructure.production import (  # noqa: E402
-    ProductionRefusal, _dag_archive, _envelope, _string_table,
-    canon_record, dumps, unpack_records)
+from aleph_ir.infrastructure.production_archive import ProductionRefusal, _dag_archive, _envelope, _string_table, canon_record, dumps, unpack_records  # noqa: E402
 
 SCHEMA = "aleph_ir.subst-exp/v1"
 DEFAULT_NODE_BUDGET = 10_000_000

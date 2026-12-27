@@ -8,7 +8,7 @@ import unittest
 from aleph_ir.infrastructure.expr_dag import Archive, batches, consume, ingest, sha
 from aleph_ir.infrastructure.expr_dag_codec import pack, unpack
 from aleph_ir.infrastructure.expr_dag_build import candidates
-from aleph_ir.infrastructure.inventory import LeanInventory
+from aleph_ir.infrastructure.inventory_lean import LeanInventory
 
 
 def record(name="x", deps=()):

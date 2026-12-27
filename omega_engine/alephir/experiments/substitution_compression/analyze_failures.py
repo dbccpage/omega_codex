@@ -16,11 +16,9 @@ import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE))
-sys.path.insert(0, str(HERE.parents[1]))
 
-from aleph_ir.infrastructure.production import canon_record, dumps  # noqa: E402
-import subst  # noqa: E402
+from aleph_ir.infrastructure.production_archive import canon_record, dumps  # noqa: E402
+from . import subst  # noqa: E402
 
 
 def main():

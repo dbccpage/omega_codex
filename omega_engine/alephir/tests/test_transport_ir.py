@@ -23,40 +23,11 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from aleph_ir.domain.component_boundary import Component, witness_paths  # noqa: E402
-from aleph_ir.domain.transport_ir import (  # noqa: E402
-    MAX_CANONICAL_INT_BITS,
-    MISSING,
-    CheckedObstructionRecord,
-    CostAccount,
-    CostVector,
-    Decoder,
-    DeclIdentity,
-    FactorsResult,
-    LawFingerprint,
-    ObstructionRecord,
-    RefusalError,
-    StructuralLawSignature,
-    TransportRecord,
-    canonical_equal,
-    canonical_json,
-    canonicalize,
-    cost_account,
-    declared_cost_vector,
-    declared_collection_ratio,
-    display_collision,
-    factors_finite,
-    find_display_collisions,
-    identity_from_display,
-    joint_pattern,
-    kernel_pattern,
-    law_candidate_match,
-    make_checked_obstruction,
-    make_obstruction,
-    meet_partitions,
-    partition_refines,
-    declared_ratio_exact,
-    route_failed_transport,
-)
+from aleph_ir.domain.transport_canonical import MAX_CANONICAL_INT_BITS, MISSING, RefusalError, canonical_equal, canonical_json, canonicalize
+from aleph_ir.domain.transport_record import CheckedObstructionRecord, ObstructionRecord, TransportRecord, make_obstruction
+from aleph_ir.domain.transport_cost import CostAccount, CostVector, cost_account, declared_cost_vector, declared_collection_ratio, declared_ratio_exact
+from aleph_ir.domain.transport_finite import Decoder, FactorsResult, factors_finite, joint_pattern, kernel_pattern, make_checked_obstruction, meet_partitions, partition_refines, route_failed_transport
+from aleph_ir.domain.transport_identity import DeclIdentity, LawFingerprint, StructuralLawSignature, display_collision, find_display_collisions, identity_from_display, law_candidate_match
 
 P = Component.plain
 Q = Component.quoted_text
@@ -1284,7 +1255,8 @@ class FinalCorrectivePassTests(unittest.TestCase):
 
     def test_mocked_digest_collision_not_equal_not_candidate(self):
         from unittest import mock
-        from aleph_ir import transport_ir as module
+        from aleph_ir.domain import transport_identity as module
+        from aleph_ir.domain import transport_record as record_module
         s1 = StructuralLawSignature(law="a", relation=None,
                                     direction="forward")
         s2 = StructuralLawSignature(law="b", relation=None,
@@ -1299,7 +1271,9 @@ class FinalCorrectivePassTests(unittest.TestCase):
                               demand_right=3, demand_class="d", scope="s")
         t1, t2 = complete_transport(), complete_transport(adapter_cost=9)
         with mock.patch.object(module, "_digest_canonical",
-                               return_value="0" * 64):
+                               return_value="0" * 64), \
+                mock.patch.object(record_module, "_digest_canonical",
+                                  return_value="0" * 64):
             self.assertEqual(s1.signature(), s2.signature())  # index clash
             self.assertNotEqual(s1, s2)
             self.assertEqual(s1.match_status(s2), "no-candidate")

@@ -7,7 +7,8 @@ from pathlib import Path
 
 from ..domain import ir
 
-from ..infrastructure import index
+from ..infrastructure import index_builds as _index_builds
+from ..infrastructure import index_schema as _index_schema
 from ..domain.export_receipt import parse_export_receipts
 
 
@@ -105,7 +106,7 @@ def ingest(conn, directory, package, compiler):
                 conn.execute("INSERT INTO corpus_shard VALUES (?,?,?,?,?)",
                              (package, module, compiler, digest, metadata))
                 records = checked_records(stream, receipt, digest)
-                result = index.ingest_records(conn, records, owner=package)
+                result = _index_builds.ingest_records(conn, records, owner=package)
                 stats["inserted"] += result["inserted"]
                 stats["shards"] += 1
     if not stats["shards"] and not stats["skipped"]:
@@ -176,9 +177,9 @@ def main():
     args = parser.parse_args()
     if args.shards and not (args.package and args.compiler):
         parser.error("--shards requires --package and --compiler")
-    conn = index.connect(args.db)
+    conn = _index_schema.connect(args.db)
     try:
-        index.init_db(conn)
+        _index_schema.init_db(conn)
         if args.inspect is not None:
             row = conn.execute("""SELECT record_json FROM declaration
                 WHERE id=? AND stale=0 AND superseded_by IS NULL""", (args.inspect,)).fetchone()

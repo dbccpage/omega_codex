@@ -8,7 +8,7 @@ from pathlib import Path
 import subprocess
 import tempfile
 
-from ..infrastructure.corpus_pipeline import ingest_shard, record_build
+from ..infrastructure.corpus_shards import ingest_shard, record_build
 from ..infrastructure.reconstruction import reconstruct_shard
 
 

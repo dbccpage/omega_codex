@@ -8,14 +8,10 @@ import argparse
 import json
 from pathlib import Path
 
-from ..domain.evaluate import (
-    DEFAULT_TOOLCHAIN,
-    evaluate,
-    load_edges,
-    load_ir,
-    markdown_table,
-    synthetic_corpus,
-)
+from ..domain.evaluate_records import DEFAULT_TOOLCHAIN
+from ..domain.evaluate_scoring import evaluate, markdown_table
+from ..domain.evaluate_synthetic import synthetic_corpus
+from ..infrastructure.corpus_files import load_edges, load_ir
 
 
 def main(argv=None) -> int:

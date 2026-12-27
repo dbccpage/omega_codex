@@ -20,9 +20,9 @@ from aleph_ir.domain.compression import (  # noqa: E402
     FULL_ENVIRONMENT_KIND, AssertedReplayBinding,
     CheckerValidationUnavailable, ReplayBinding,
     _exact_ratio, checker_validate_replay, compression_account)
-from aleph_ir.domain.evaluate import law_roles  # noqa: E402
+from aleph_ir.domain.evaluate_methods import law_roles  # noqa: E402
 from aleph_ir.domain.generalize import anti_unify, substitute  # noqa: E402
-from aleph_ir.infrastructure.inventory import parse_import_facts  # noqa: E402
+from aleph_ir.domain.module_identity import parse_import_facts  # noqa: E402
 
 
 def _const(name):

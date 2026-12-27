@@ -8,30 +8,10 @@ import time
 import unittest
 from pathlib import Path
 
-from aleph_ir.infrastructure.index import connect
-from aleph_ir.infrastructure.production import (
-    ProductionRefusal,
-    _finish_sharded,
-    _hash_file,
-    _ingest,
-    _load_state,
-    _save_state,
-    _verify_manifest,
-    budget_exhausted,
-    checkpoint_resume_valid,
-    classify_shards,
-    digest_only_refusal,
-    exceeds_pack_budget,
-    manifest_inventory_problems,
-    module_export_identity,
-    package_ownership,
-    pack_records,
-    resume_reuse_decision,
-    run_production,
-    verification_report,
-    verify_archive,
-    verify_command,
-)
+from aleph_ir.infrastructure.index_schema import connect
+from aleph_ir.infrastructure.production_archive import ProductionRefusal, budget_exhausted, digest_only_refusal, exceeds_pack_budget, manifest_inventory_problems, module_export_identity, package_ownership, pack_records, resume_reuse_decision, verification_report, verify_archive
+from aleph_ir.infrastructure.production_state import _finish_sharded, _hash_file, _ingest, _load_state, _save_state, _verify_manifest, checkpoint_resume_valid, classify_shards
+from aleph_ir.infrastructure.production_run import run_production, verify_command
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -225,7 +205,7 @@ class ProductionDefectTests(unittest.TestCase):
             self.assertFalse((out / "archive" / "ball.json").exists())
             self.assertFalse((out / "reference.jsonl").exists())
             proc = subprocess.run(
-                [sys.executable, "ballc.py", "run", "--out", str(out),
+                [sys.executable, "-m", "aleph_ir.entrypoints.ball", "run", "--out", str(out),
                  "--jsonl", str(source), "--pack-byte-cap", "10"],
                 cwd=ROOT, capture_output=True, text=True)
             self.assertEqual(proc.returncode, 2, proc.stdout + proc.stderr)

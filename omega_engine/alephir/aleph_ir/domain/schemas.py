@@ -1,63 +1,6 @@
-"""Shared versioned record schemas (MUSE-IR-002 remediation slice D).
+"""Producer row schemas (domain). Layer: domain, pure. Owns row normalization and text parsing for declaration/evidence records (parse_rows_text and the *_from_text functions). Does NOT read files; loaders live in infrastructure.corpus_files.
 
-AuthorityEffect: None.  This module is the *one* adaptation point between
-the producers and consumers of declaration / evidence records:
-
-  * ``lean/ExportIR.lean`` emits declaration JSONL with ``source_file``,
-    ``level_params`` (names), ``type_tree`` / ``body_tree`` and
-    ``schema_version: 1``;
-  * the pilot ``Export.lean`` emitted 6-field list rows
-    ``[file, name, kind, universe_count, type_tree, body]``;
-  * ``aleph_ir.verify`` emits a JSON *array* of checked-edge rows carrying
-    ``class`` / ``relation`` (e.g. ``kernel-definitional``,
-    ``proved-logical-iff``) and a full toolchain string plus label
-    (``Lean (version 4.35.0, ...) [toolchain-upgraded]``);
-  * pilot evidence is TSV with ``evidence`` / ``check`` in
-    ``RFL`` / ``IFF`` / ``SEPARATED`` / ``UNRESOLVED`` and a bare version.
-
-Before this module, ``evaluate.load_ir`` looked for ``file`` / ``universes``
-(so ExportIR rows lost source identity, got universe count 0 and the wrong
-corpus) and ``evaluate.load_edges`` expected JSONL/TSV with
-``evidence``/``check`` and an exact ``"4.35.0"`` toolchain (so verifier
-output crashed the loader or degraded to UNRESOLVED / toolchain-mismatch).
-Consumers now normalize through here; both old and new field names are
-accepted, so a producer mid-change cannot silently break a consumer.
-
-Canonical declaration record (``DECLARATION_SCHEMA_VERSION = 1``, matching
-ExportIR's emitted ``schema_version`` and ``ir.DeclRecord``)::
-
-    {schema_version, module, source_file, name, kind, level_params,
-     universe_count, type_tree, body_tree, corpus, ...producer extras...}
-
-Canonical evidence record (``EVIDENCE_SCHEMA_VERSION = 2``,
-MUSE-IR-003 slice C)::
-
-    {schema_version, left, right, evidence, class, relation,
-     toolchain, toolchain_raw, owner,
-     proposition, contract, scope, hypotheses, substitution,
-     proof_artifact, environment, env_manifest, environment_kind,
-     env_partial_fingerprint, evidence_complete, incomplete_reasons,
-     ...producer extras...}
-
-``evidence`` is the coarse evaluator class (RFL/IFF/SEPARATED/UNRESOLVED);
-``class``/``relation`` preserve the verifier's finer class verbatim, so
-normalization loses no information.  ``toolchain`` is the normalized bare
-version (``"4.35.0"``); ``toolchain_raw`` preserves the recorded string.
-A toolchain that carries no recognizable version normalizes to ``None``
-(unknown), never to a guessed version.
-
-Evidence v1 -> v2: v1 rows carried no proposition, so two proofs sharing
-a theorem name (e.g. ``check0`` for ``P 0 ↔ Q 0`` and ``P 1 ↔ Q 1``) were
-indistinguishable.  V2 carries the elaborated ``proposition`` (aliases
-``statement``), ``contract``, ``scope``, ``hypotheses``, ``substitution``
-and ``proof_artifact`` (aliases ``proof`` / ``proof_term``) plus the
-environment identity and its kind.  V1 rows are still accepted and
-normalized to v2, but missing fields stay missing: such a row is
-``evidence_complete=False`` (unpromotable as current evidence), never
-silently upgraded.  ``environment_kind`` distinguishes a
-``partial-replay-fingerprint`` (the verifier's ``env_digest``; capped
-below environment-compatible, see ``evaluate.evidence_status``) from a
-``full-environment-manifest`` identity.
+AuthorityEffect: None.
 """
 from __future__ import annotations
 
@@ -371,19 +314,16 @@ def parse_rows_text(text: str, *, suffix: str = "") -> list:
     return [json.loads(l) for l in lines]
 
 
-def load_declaration_rows(path) -> list[dict]:
-    """Declaration records from a producer file, canonicalized."""
-    from pathlib import Path
-    text = Path(path).read_text()
+def declaration_rows_from_text(text: str, *, suffix: str = "") -> list[dict]:
+    """Declaration records from producer text, canonicalized (pure)."""
     return [normalize_declaration_row(r)
-            for r in parse_rows_text(text, suffix=Path(path).suffix)]
+            for r in parse_rows_text(text, suffix=suffix)]
 
 
-def load_evidence_rows(path, *, toolchain=None) -> list[dict]:
-    """Evidence records from a producer file, canonicalized."""
-    from pathlib import Path
-    text = Path(path).read_text()
+def evidence_rows_from_text(text: str, *, suffix: str = "",
+                            toolchain=None) -> list[dict]:
+    """Evidence records from producer text, canonicalized (pure)."""
     return [normalize_evidence_row(r, toolchain=toolchain)
-            for r in parse_rows_text(text, suffix=Path(path).suffix)]
+            for r in parse_rows_text(text, suffix=suffix)]
 
 DECLARATION_AUDIT_SCHEMA = "aleph-ir-declaration-audit/v1"

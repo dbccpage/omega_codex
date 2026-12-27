@@ -1,38 +1,6 @@
-"""Finite obstruction search for a proposed report (MUSE-IR-001 slice 4).
+"""Witnessed-difference obstructions (domain). Layer: domain, pure. Owns partition words and find_obstructions over finite reports. A finite-checked obstruction covers the supplied carrier only.
 
-AuthorityEffect: None.  Given a finite carrier ``X`` and a report
-``N : X -> R``, look for ``x, y`` merged by ``N`` (``N x = N y``) but separated
-by a protected demand (spec section 3 step 5).  The first reproducible
-counterexample per demand class is stored with its witness data; a passing
-search claims only the scope of its enumeration, which is recorded.
-
-Demand classes:
-
-- ``classification``: a comparison ``E`` with ``not E x y`` on a merged pair
-  (the merged direction of ``N x = N y <-> E x y``; the reverse direction is
-  out of scope here and noted as such).
-- ``protected-observation``: a readout ``q`` with ``q x != q y``.  Equivalently
-  no decoder ``d`` with ``d (N x) = q x`` exists on the finite carrier.
-- ``reconstruction``: the same test for the reconstruction target.
-- ``transformation``: a permitted total ``T : X -> X`` with
-  ``N (T x) != N (T y)`` -- adequacy on starting data does not suffice.
-- ``composition``: a total ``star : X x X -> X`` and a context ``z`` with
-  ``N (x star z) != N (y star z)`` or ``N (z star x) != N (z star y)``.
-  The one-sided context form is complete for the combine demand
-  ``m (N x, N y) = N (x star y)``: if ``N (x star y) != N (x' star y')``
-  with ``N x = N x'`` and ``N y = N y'``, then one of the two context
-  comparisons at ``y`` / ``x'`` already differs.
-- ``lawful-response``: lawful-response sets ``S(x)`` whose *joint*
-  intersection over a whole fiber ``N^-1(r)`` is empty.  Pair tests suffice
-  for single-valued disagreements but can miss three-way failure, so the
-  fiber test is joint; the witness is a greedily minimised subfamily with
-  empty intersection, with pairwise-intersection status recorded.
-
-Deterministic order: pairs in carrier order (``i < j``), demands in declared
-order within a class; fibers by first member.  "First" means first in that
-order.  All functions must be total on ``X`` (transformations and composition
-must land back in ``X``); partial or ill-typed inputs are rejected, never
-silently completed.
+AuthorityEffect: None.
 """
 from __future__ import annotations
 

@@ -16,13 +16,14 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
-from aleph_ir.domain import detect
-from aleph_ir.domain.evaluate import (Decl, Edge, decl_role_witnesses,  # noqa: E402
-                               decl_roles, evaluate, law_roles,
-                               law_witnesses, markdown_table,
-                               method_normalized_tree, synthetic_corpus)
-from aleph_ir.infrastructure.inventory import (IMPORT_PARSER_VERSION, Inventory,  # noqa: E402
-                               parse_import_facts)
+from aleph_ir.domain import detect_laws as _dl
+from aleph_ir.domain import detect_records as _drec
+from aleph_ir.domain.evaluate_records import Decl, Edge  # noqa: E402
+from aleph_ir.domain.evaluate_methods import decl_role_witnesses, decl_roles, law_roles, law_witnesses, method_normalized_tree
+from aleph_ir.domain.evaluate_scoring import evaluate, markdown_table
+from aleph_ir.domain.evaluate_synthetic import synthetic_corpus
+from aleph_ir.domain.module_identity import IMPORT_PARSER_VERSION, parse_import_facts  # noqa: E402
+from aleph_ir.infrastructure.inventory_store import Inventory
 
 
 class TestHeaderGrammar(unittest.TestCase):
@@ -259,7 +260,7 @@ class TestEvaluateWitnesses(unittest.TestCase):
     def test_evaluate_agrees_with_direct_detect(self):
         for name, ty in SHAPES.items():
             with self.subTest(shape=name):
-                direct = detect.detect_laws([detect.Record(
+                direct = _dl.detect_laws([_drec.Record(
                     "f.lean", "Thm." + name, "theorem", 2, ty,
                     group="Aleph", module="M")])
                 expected = []

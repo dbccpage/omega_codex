@@ -227,7 +227,7 @@ class ContinuousTest(unittest.TestCase):
 )
 class ReleaseTest(unittest.TestCase):
     def test_exchange_transfer(self):
-        from aleph_ir.infrastructure.corpus_pipeline import ingest_shard, record_build
+        from aleph_ir.infrastructure.corpus_shards import ingest_shard, record_build
         from aleph_ir.infrastructure.reconstruction import reconstruct_shard
 
         prefix = Path(subprocess.check_output(["lean", "--print-prefix"], text=True).strip())

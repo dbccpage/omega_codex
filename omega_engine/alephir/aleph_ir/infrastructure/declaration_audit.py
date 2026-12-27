@@ -15,8 +15,9 @@ import subprocess
 import sys
 import tempfile
 
-from ..infrastructure.corpus_pipeline import _artifact_hash, _sha256_file
-from ..infrastructure.inventory import canon_module, components_from_relpath, display_module, parse_imports
+from ..infrastructure.corpus_oleans import _sha256_file
+from ..infrastructure.corpus_shards import _artifact_hash
+from ..domain.module_identity import canon_module, components_from_relpath, display_module, parse_imports
 
 REPO_ROOT = Path(__file__).resolve().parents[4]
 PACKAGE = REPO_ROOT / "fm" / "lean" / "AlephIR"

@@ -2,7 +2,7 @@
 
 import unittest
 
-from bridge.finite_lift_obstruction import check
+from aleph_ir.domain.cochain_obstruction import check
 
 
 class TestFiniteLiftObstruction(unittest.TestCase):

@@ -1,24 +1,12 @@
-"""Comparative mathematical retrieval harness (RET00–RET04) & mechanism experiment.
+"""Retrieval evaluation adapter (infrastructure). Layer: infrastructure. Owns scoring of declaration retrieval against recorded ground truth. Reports recorded levels only; promotes nothing.
 
 AuthorityEffect: None.
-
-Compares five bounded retrieval strategies over an Aleph IR SQLite database:
-- RET00: declaration-name token/substring search (control).
-- RET01: lexical BM25-style search over name + module + constant names in type_tree.
-- RET02: exact expression/type key lookup (exact_key / type_key).
-- RET03: skeleton_key + head_constant + constant-set Jaccard over type_tree.
-- RET04: candidate typed mathematical mechanism matching (syntactic/structural
-  signatures built from logical shape features in type_tree: quantifier structure,
-  equality/disequality, collision/obstruction, factorization/descent, residual/
-  reconstruction, idempotence, transition/future stability, diagonal/self-app).
-
-All outputs are syntactic/experimental leads only. Provisional retrieval metrics
-must be reported separately from human-adjudicated ground truth.
 """
 from __future__ import annotations
 
 import argparse
 import json
+import sys
 import math
 import re
 import sqlite3
@@ -26,7 +14,9 @@ from collections import Counter
 from pathlib import Path
 from typing import Any
 
-from ..domain import detect, generalize, ir
+from ..domain import generalize, ir
+from ..domain import detect_laws as _detect_laws_mod
+from ..domain import detect_records as _detect_records_mod
 
 _WORD_RE = re.compile(r"[A-Za-z0-9]+")
 
@@ -137,16 +127,17 @@ def _mechanism_features(name: str, kind: str, type_tree: Any, body_tree: Any) ->
 
     # Reuse detect.py law role classifiers when available
     try:
-        rec = detect.Record(
+        rec = _detect_records_mod.Record(
             file="", name=name, kind=kind, universe_count=0,
             type_tree=type_tree, body=body_tree,
         )
-        for law in detect.detect_laws([rec]):
+        for law in _detect_laws_mod.detect_laws([rec]):
             law_kind = getattr(law, "kind", None) or (law.get("kind") if isinstance(law, dict) else None)
             if law_kind:
                 feats.add(f"law:{law_kind}")
-    except Exception:
-        pass
+    except Exception as exc:  # best-effort enrichment: fewer features, said out loud
+        print(f"retrieval_eval: law features skipped ({type(exc).__name__})",
+              file=sys.stderr)
     return feats
 
 

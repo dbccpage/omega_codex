@@ -36,7 +36,8 @@ from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from aleph_ir.domain.evaluate import evaluate, load_edges, load_ir, markdown_table  # noqa: E402
+from aleph_ir.domain.evaluate_scoring import evaluate, markdown_table
+from aleph_ir.infrastructure.corpus_files import load_edges, load_ir  # noqa: E402
 
 RESULTS: list[tuple[str, str, str]] = []
 STRICT = False

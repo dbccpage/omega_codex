@@ -1,18 +1,6 @@
-"""Operational Omega Engine demand-relative compression.
+"""Demand-relative compression use case (application). Layer: use_cases. Orchestrates domain obstruction/refinement plus the Lean demand checker port to compress a carrier under a demand. Owns no domain rules and touches no files directly.
 
 AuthorityEffect: None.
-
-Realizes the bounded loop:
-  declare demand contract -> propose transformation (report N) ->
-  check retained distinctions & contextual transition stability ->
-  produce separating witness on failure ->
-  attempt least supported repair under declared cost ->
-  validate repaired representation ->
-  emit typed CompressionReceipt (ACCEPTED | REPAIRED_WITH_RESIDUAL | REFUSED | UNRESOLVED).
-
-Reuses `aleph_ir.obstruction`, `aleph_ir.refine`, `aleph_ir.lift_forget`, and
-optionally cross-checks the native Lean executable `aleph-demand-check` (`fm/lean`).
-Never forces an arbitrary lift or claims uniqueness without hypothesis.
 """
 from __future__ import annotations
 

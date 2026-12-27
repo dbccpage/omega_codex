@@ -14,12 +14,12 @@ import uuid
 from collections import Counter
 from pathlib import Path
 
-from ..infrastructure import engine_client, inventory
-from ..infrastructure.corpus_pipeline import (
-    EXPORT_IR_LEAN,
+from ..infrastructure import engine_client
+from ..domain import module_identity as _module_identity
+from ..infrastructure.corpus_oleans import EXPORT_IR_LEAN, _sha256_file
+from ..infrastructure.corpus_shards import (
     _artifact_hash,
     _digest,
-    _sha256_file,
     ingest_shard,
     record_build,
 )
@@ -116,16 +116,16 @@ def scan(db, args):
         if src.category != "live":
             continue
         path = (folder / src.path).relative_to(args.root).as_posix()
-        name = inventory.module_of(path)
+        name = _module_identity.module_of(path)
         if name in sources:
             raise ValueError(f"ambiguous module {name}")
         sources[name] = (path, src)
     for name, (_, src) in sources.items():
-        nodes[name] = inventory.FingerprintNode(
+        nodes[name] = _module_identity.FingerprintNode(
             src.sha256,
             tuple((m, "resolved", m) if m in sources else (m, "external", None) for m in src.imports),
         )
-    graph = inventory.fingerprint_dependencies(nodes)
+    graph = _module_identity.fingerprint_dependencies(nodes)
     rows = []
     for name, (path, src) in sources.items():
         fp = _digest([config, name, graph.values[name].fingerprint])
