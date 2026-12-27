@@ -42,7 +42,11 @@ class CorpusTest(unittest.TestCase):
         receipt = dict(kind="export_receipt", schema=EXPORT_RECEIPT_SCHEMA,
                        requested_artifact="A.olean", module_identity="A",
                        module_identity_complete=True, compiler_identity="4.33.0",
-                       truncation=False, process_outcome="emitted", records_emitted=2)
+                       truncation=False, process_outcome="emitted", records_emitted=2,
+                       # EPIC000 A3 (a): the wire fields ExportIR always emits.
+                       proof_body_policy="omitted",
+                       theorem_body_is_extracted_proof=False,
+                       omitted_theorem_body_is_extracted_proof=False)
 
         def run():
             path.with_suffix(".receipt").write_text(json.dumps(receipt))
