@@ -1,14 +1,3 @@
-/-
-  OEOS Reconstruction 001 — executable fixture tests.
-
-  Demonstrates: typed request → admission → bounded execution →
-  verification disposition → typed outcome → receipt, plus negative
-  controls that must refuse. Every check asserts an expected value; any
-  mismatch prints FAIL and the process exits nonzero. Deterministic,
-  harmless fixture operations only: no live model calls, no database, no
-  HTTP, no shell, no filesystem mutation.
--/
-
 import OS
 
 open OEOS
