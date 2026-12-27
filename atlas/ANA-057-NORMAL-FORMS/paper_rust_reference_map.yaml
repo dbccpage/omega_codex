@@ -151,7 +151,6 @@ claims:
       - code/rust/checks/normal_forms/ir/wiring.rs
     target_src_module: src/normal_forms/src/ir/mod.rs
     implemented_tests:
-      - src/normal_forms/tests/domain_tower_ir_tests.rs::decode_from_finite_soundness_and_refinement_refusal
       - src/normal_forms/tests/domain_tower_ir_tests.rs::ir_kernel_witnesses_and_scalar_lowering
       - src/normal_forms/tests/domain_tower_ir_tests.rs::subsumption_lattice_dce_and_commutative_wiring_join
 
