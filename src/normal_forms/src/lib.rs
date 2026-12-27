@@ -9,15 +9,18 @@
 
 #![forbid(unsafe_code)]
 
+pub mod ai;
 pub mod cochain;
 pub mod composition;
 pub mod contracts;
 pub mod domain;
+pub mod ir;
 pub mod relational;
+pub mod rop;
+pub mod tower;
 
 /// Constant authority effect carried by this crate.
 pub const AUTHORITY_EFFECT: contracts::AuthorityEffect = contracts::AuthorityEffect::None;
 
 /// Certification never implies authorization.
 pub const CERTIFIED_IMPLIES_AUTHORIZED: bool = false;
-

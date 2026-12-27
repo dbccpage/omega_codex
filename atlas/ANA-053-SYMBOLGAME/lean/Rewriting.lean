@@ -1,4 +1,47 @@
 import Std
+/-!
+# Rewriting — consolidated PFP / SymbolGame rewriting techniques (ANA-053)
+
+Consolidation header (added at consolidation; the body below is the
+byte-identical body of `lean/GrammarRewriting.lean` at base
+`dcf97bc1703a846237c51de9a7107deaf392af33`, blob
+`346757c6c9285f0baf6606878b46fc84b82d02fb`, transferred as the single
+owner of the ANA-053 Lean rewriting techniques; `GrammarRewriting.lean`
+is retired through the deletion ledger in `DELETION_LEDGER.md`).
+
+Technique catalogue (specification: `lean/rewriting/README.md` and
+`lean/rewriting/rewriting_strategies_pfp_wire.md`; typed contracts:
+`lean/rewriting/rewriting_types.yaml`):
+
+* Wire inscription and flat-packet refusal (`Letter`, `Input`, `payload`,
+  `inscription`, `flat`); observational sameness and replay necessity
+  (`Same`, `quiescent`, `forcedLift`, `replayNecessary`).
+* Semi-Thue packet rewriting (`Word`, `Packet`, `SemiThue`, `AtRule`).
+* Boundary wire `mss-boundary-v1`: dialects, roles, byte spans, codebook
+  entries, lossless decode, wire rendering (`Dialect`, `Role`, `Span`,
+  `Entry`, `book`, `decode`, `texts`, `lossless`, `wire`).
+* Boundary codec and repair (`Boundary`, `Codec`, `noCollision`,
+  `normalizeDigits`, `leadingZero`, `boundaryRepair`).
+* Polygraph paths and confluence (`Path`, `Path.append`, `Join`, `newman`).
+* Section retraction / S(n) descent (`Section`, `cancel`, `descend`,
+  `composite`, `rewrite09`, `outside`; TypedDescent: `section_injective`,
+  `nonDescent_iff`).
+* Prompt expansion and gate receipts (`Prompt`, `expand`, `Tree`,
+  `cardinality`, `Gate`, `Signals`, `fires`, `Clear`, `missingRefuses`,
+  `Receipt`, `Refusal`, `sealResult`, `pass`).
+* Genesis / pre-genesis grammar recognition (`SymbolGame.Grammar`:
+  `Expr`, `production`, `Matches`, `strip`, `suffixes`, `recognizes`,
+  `strip_sound`, `suffixes_sound`, `Case`, `cases`, `mismatches`).
+* Future-sensitive rewrite contracts (`partialStep`, `observe`, `Future`,
+  `future_stable`, `future_of_stable`, `refusal_separates`,
+  `path_preserves_future`).
+* Genesis wire rewriting strategies G1–G10 (GenesisWire section:
+  `GenesisState`, `GenesisItem`, `GenesisEvent`, `GenesisError`,
+  `isDiagonal`, `applyItem`, `applyDelta`, `stepEvent`, `sealGenesis`
+  and its seven audited theorems, plus two `#guard` executable checks).
+
+AuthorityEffect: None.
+-/
 
 namespace PFP.Rewriting
 

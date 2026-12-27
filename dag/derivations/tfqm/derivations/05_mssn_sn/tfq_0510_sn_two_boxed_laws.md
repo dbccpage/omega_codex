@@ -37,7 +37,7 @@ In accordance with strict constructive principles:
 ## 3. Multi-Tier Code & Proof Witnesses
 
 ### Lean 4 Theorems
-- `missing obligation: no Lean statement of the boxed laws; they are declared design rules`
+- `NormalForms.BoxedLawsStatement` in `fm/lean/NormalForms/BoxedLawsStatement.lean` (ANA-057 v0.8.2, claim NF-48): `SnTower`, `BoxedLawOne`, `BoxedLawTwo`, and `BoxedLaws` state the two laws as named propositions over declared parameters (`forces`, `unresolved`, and `authorized` are parameters, not definitions). The laws are stated there, not proved, and their design-rule status in this record is unchanged. Theorems recorded there: `positive_tower_boxed_laws` (a model of both laws), `law_one_violating_tower_not_law_one` and `law_two_violating_tower_not_law_two` (one violation of each law; the two laws are independent as stated), `no_unresolved_no_growth`, `realization_alone_refused`, and `provenance_boxed_law_one_iff` (the provenance-list form is a Law-1 instance).
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - `../../../../../atlas/ANA-000-ALEPH/code/rust/src/obstruction_detector.rs::evaluate_two_boxed_laws_gate` (private upstream source, not in this repository)

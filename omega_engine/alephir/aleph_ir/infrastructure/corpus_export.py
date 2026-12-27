@@ -266,6 +266,12 @@ def export_oleans_batched(
                 try:
                     rec = json.loads(line)
                 except ValueError:
+                    # EPIC000 A3 follow-up (b): a truncated/malformed
+                    # receipt line is not stderr noise — count it as a
+                    # dropped line so the batch reports incompleteness
+                    # instead of silently losing the receipt.
+                    if "export_receipt" in line:
+                        batch_dropped += 1
                     continue
                 if isinstance(rec, dict) and rec.get("schema") == EXPORT_RECEIPT_SCHEMA:
                     batch_recs.append(rec)
@@ -309,6 +315,13 @@ def export_oleans_batched(
                 if (mapped_mod is None or rec.get("module_identity") != mapped_mod
                         or rec.get("module_identity_complete") is not True
                         or rec.get("process_outcome") != "emitted"
+                        # EPIC000 A3 follow-up (a): the receipt's declared
+                        # proof-body policy must match what this run
+                        # requested from the exporter.
+                        or rec.get("proof_body_policy")
+                            != ("included" if include_proofs else "omitted")
+                        or rec.get("theorem_body_is_extracted_proof")
+                            is not include_proofs
                         or type(emitted) is not int or emitted < 0):
                     invalid_receipts += 1
                     continue
