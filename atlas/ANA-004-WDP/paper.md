@@ -2,7 +2,7 @@
 
 # The Witnessed Difference Programme - From Finite Distinction to Witnessed Measurement
 
-### Downstream analytic/physical companion (foundational nucleus consolidated in `atlas/ANA-000-ONE-ALEPH/`)
+### Downstream analytic/physical companion (foundational nucleus consolidated in `atlas/ANA-000-ALEPH/`)
 
 **Author:** Jeremy H. Carroll
 

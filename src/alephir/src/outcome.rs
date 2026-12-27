@@ -148,7 +148,7 @@ mod tests {
                 obstruction_class: "structural-fiber-collision".to_owned(),
                 input_digest: "sha256:00".to_owned(),
                 representation_version: "expr-node-v2".to_owned(),
-                observation_contract: "One.AbsorbedExpr/6-ctor".to_owned(),
+                observation_contract: "AbsorbedExpr/6-ctor".to_owned(),
                 demand: "absorbed-expr-injectivity".to_owned(),
                 report_id: 1,
                 left_node_id: 0,

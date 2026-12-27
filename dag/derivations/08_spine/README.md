@@ -1,7 +1,7 @@
-# Stage 08 · Codex Spine, U0 Orbit & Hypothesis H Campaign
+# Stage 08 · Codex Spine, Unpointed Orbit & Hypothesis H Campaign
 
 - **Folder Path**: `dag/derivations/08_spine/`
-- **Place in the Derivation**: Rung 1–10 (Central Codex Spine reading sequence, U0 unnamed structure registration, Stages 1–10 spine rungs, and Hypothesis H review)
+- **Place in the Derivation**: Rung 1–10 (Central Codex Spine reading sequence, Unpointed unnamed structure registration, Stages 1–10 spine rungs, and Hypothesis H review)
 - **Canonical Reading Entry**: [`dag/derivations/08_spine/codex_spine.md`](codex_spine.md)
 - **Primary DAG Claims**: 179 (`DERIVED`: 131, `OWED`: 48)
 - **Total Referencing DAG Claims**: 225

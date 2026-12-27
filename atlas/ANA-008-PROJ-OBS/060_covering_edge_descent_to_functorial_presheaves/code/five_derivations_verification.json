@@ -345,7 +345,7 @@
   "source_digests": {
     "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/observed_transport.py": "ea2e3a9cbea830847eafd36e4629831e0091990a74d4a76ddc78e5b8db37ed9a",
     "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/code/tests/test_observed_transport.py": "cb4a51d60716b1d1b12ff0c12a17ef30ad731be9124e10cf23cab6c5ece0109a",
-    "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/covering_edge_descent.md": "3e54dbf7ce8483f44bbe042368ad5cfb790e74e878591c9215558f101d91e215",
+    "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/paper.md": "3e54dbf7ce8483f44bbe042368ad5cfb790e74e878591c9215558f101d91e215",
     "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/ConcreteIncidence.lean": "4035f7b3894f55d7b58ed05390b72557b3eee1ddf8a2a4959aa94bb3d383602c",
     "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/HeterogeneousIncidence.lean": "e14cd93b886eccc2c4307503b7e47787c8105ec58c0eadb281b8c6b5fe94cdfe",
     "atlas/papers/projection_obstruction/covering_edge_descent_to_functorial_presheaves/lean4/TransportIdentities.lean": "95d8ea763628b04f6f225d5c10afe3092d7c13fdf7438b1c0cf96dd7fb51869a",

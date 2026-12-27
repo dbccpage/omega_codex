@@ -2014,7 +2014,7 @@ Obligation: Show that the Challenge 3 regime collapses the required pair and tha
 - Parent: `TFQ-0439`
 - Status: `PROVED_LEAN`
 
-Under mu1 in reading L the minimum corrective augmentation is not unique. The unary mark deltaU0 and the binary link deltaBL are both valid two-item responses to Challenge 3 on R2L, no response of at most one item is valid, and their results U0 and BL are non-isomorphic because form arity is an isomorphism invariant (mu1_minimum_not_unique, U0_not_iso_BL). The theorem is stated over R2L only.
+Under mu1 in reading L the minimum corrective augmentation is not unique. The unary mark deltaU0 and the binary link deltaBL are both valid two-item responses to Challenge 3 on R2L, no response of at most one item is valid, and their results Unpointed and BL are non-isomorphic because form arity is an isomorphism invariant (mu1_minimum_not_unique, U0_not_iso_BL). The theorem is stated over R2L only.
 
 Obligation: Show on R2L that two valid two-item responses have non-isomorphic results and that no response of at most one item is valid.
 

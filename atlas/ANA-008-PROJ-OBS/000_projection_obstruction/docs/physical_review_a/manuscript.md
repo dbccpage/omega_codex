@@ -2,7 +2,7 @@
 
 Jeremy H. Carroll
 
-Draft for *Physical Review A*. This article develops the cut-entropy calculation of *Projection Obstruction for Factorized States*. [Source manuscript, §6.6](../../projection_obstruction.md)
+Draft for *Physical Review A*. This article develops the cut-entropy calculation of *Projection Obstruction for Factorized States*. [Source manuscript, §6.6](../../paper.md)
 
 ## Abstract
 

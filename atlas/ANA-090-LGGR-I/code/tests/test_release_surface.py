@@ -132,8 +132,8 @@ def test_release_date_version_and_licences_are_aligned() -> None:
     assert metadata["license"] == "cc-by-4.0"
     for rel in (
         "README.md",
-        "lggr_i_evaluated_path_kernels.md",
-        "lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "paper.md",
+        "paper_claim_ledger.md",
         "docs/descriptions.md",
     ):
         text = (PAPER_ROOT / rel).read_text(encoding="utf-8")
@@ -268,10 +268,10 @@ def test_claim_map_python_test_handles_exist() -> None:
 
 
 def test_public_math_conditions_match_executable_boundaries() -> None:
-    manuscript = (PAPER_ROOT / "lggr_i_evaluated_path_kernels.md").read_text(
+    manuscript = (PAPER_ROOT / "paper.md").read_text(
         encoding="utf-8"
     )
-    ledger = (PAPER_ROOT / "lggr_i_evaluated_path_kernels_claim_ledger.md").read_text(
+    ledger = (PAPER_ROOT / "paper_claim_ledger.md").read_text(
         encoding="utf-8"
     )
 
@@ -288,8 +288,8 @@ def test_public_math_conditions_match_executable_boundaries() -> None:
 def test_public_prose_has_no_stale_receipt_or_internal_review_language() -> None:
     rels = (
         "README.md",
-        "lggr_i_evaluated_path_kernels.md",
-        "lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "paper.md",
+        "paper_claim_ledger.md",
         "docs/descriptions.md",
         "docs/nonclaims.md",
         "docs/quick_start.md",

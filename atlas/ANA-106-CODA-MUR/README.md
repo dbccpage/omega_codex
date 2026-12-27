@@ -20,11 +20,11 @@ A transport of a picture is a commuting square: move the states, then look, or l
 
 ```
 coda_atlas/F005_coda/mur/
-├── coda_mur.md                 # Primary manuscript (Markdown)
+├── paper.md                 # Primary manuscript (Markdown)
 ├── coda_mur.tex                # Primary manuscript (LaTeX)
 ├── coda_mur.pdf                # Compiled manuscript
-├── coda_mur_claim_ledger.md    # Claim ledger (1-to-1 bijection with MUR-D1–D3, MUR-T1–T8)
-├── coda_mur_change_log.md       # Chronological version history and audit log
+├── paper_claim_ledger.md    # Claim ledger (1-to-1 bijection with MUR-D1–D3, MUR-T1–T8)
+├── paper_change_log.md       # Chronological version history and audit log
 ├── zenodo_metadata.json        # Zenodo deposit metadata
 ├── CITATION.cff                # Citation metadata
 ├── LICENSE                     # Creative Commons Attribution 4.0 International

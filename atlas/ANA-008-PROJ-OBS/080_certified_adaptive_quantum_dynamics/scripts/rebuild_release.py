@@ -188,8 +188,8 @@ def update_verify_deposit(root: Path, all_files: list[str]) -> None:
     replacement = f"REQUIRED_FILES = {req_files!r}"
     text = re.sub(r"REQUIRED_FILES\s*=\s*\[[^\]]*\]", replacement, text)
     # Update claim ledger reference if needed
-    text = text.replace("'claim_ledger.md'", "'033_certified_adaptive_quantum_dynamics_claim_ledger.md'")
-    text = text.replace('"claim_ledger.md"', '"033_certified_adaptive_quantum_dynamics_claim_ledger.md"')
+    text = text.replace("'claim_ledger.md'", "'paper_claim_ledger.md'")
+    text = text.replace('"claim_ledger.md"', '"paper_claim_ledger.md"')
     vd_path.write_text(text, encoding="utf-8")
 
 

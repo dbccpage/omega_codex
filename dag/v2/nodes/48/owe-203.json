@@ -43,7 +43,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "R1 takes a host type and a free partner map with propositional coverage by one orbit. The Lean record U0 includes the involution law, which DER-801 recovers from freeness and coverage. No selected end or carrier equality decision is part of this admission.",
+  "statement": "R1 takes a host type and a free partner map with propositional coverage by one orbit. The Lean record Unpointed includes the involution law, which DER-801 recovers from freeness and coverage. No selected end or carrier equality decision is part of this admission.",
   "statement_sha256": "93bf4e933c4fb33c6e2a05e58368d3cf0a47c5e7fc3b6a02ecc956d5f41188ff",
   "status_detail": "SUPPLIED_HOST_TERMS",
   "subjects": [
@@ -73,5 +73,5 @@
     "status": "CURRENT",
     "topic_review": "statement-reviewed"
   },
-  "title": "Supplied U0 Carrier and Free Single Orbit"
+  "title": "Supplied Unpointed Carrier and Free Single Orbit"
 }

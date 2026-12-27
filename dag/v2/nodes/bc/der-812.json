@@ -33,7 +33,7 @@
   ],
   "bucket": "DERIVED",
   "claim_role": "characterization",
-  "code": "U0-REFLECTION-BRIDGES",
+  "code": "UNPOINTED-REFLECTION-BRIDGES",
   "defines_terms": [],
   "gate_status": "APPROVED",
   "holds_on": [

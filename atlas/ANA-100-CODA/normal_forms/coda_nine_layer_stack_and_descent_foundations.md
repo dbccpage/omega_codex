@@ -12,7 +12,7 @@ claim_status: source-grounded
 authority_effect: "None"
 source_paths:
   - omega_engine_education/documentation/research_papers/03_coda_ddc_and_prime_triad_foundations.md@81ba20500^
-  - atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/coda/coda.md
+  - atlas/finite_obstruction_calculus/witnessed_difference_programme/docs/source_archive/coda_component_packages/coda/paper.md
 last_verified: 2026-09-30
 ---
 
@@ -106,7 +106,7 @@ class DualWitnessCertificate:
 
 ## 4. The Seven Evidence-Derived FDA Halt Guards
 
-Descent algorithms across the CODA stack must terminate deterministically under the conjunction of the **Seven Evidence-Derived Halt Guards** ($g_1 \dots g_7$) from Definition FDA-D3 (`papers/fda/coda_fda.md`):
+Descent algorithms across the CODA stack must terminate deterministically under the conjunction of the **Seven Evidence-Derived Halt Guards** ($g_1 \dots g_7$) from Definition FDA-D3 (`papers/fda/paper.md`):
 
 $$\mathsf{IsAuth}(t) :\iff g_1(t) \wedge g_2(t) \wedge g_3(t) \wedge g_4(t) \wedge g_5(t) \wedge g_6(t) \wedge g_7(t)$$
 
@@ -118,7 +118,7 @@ $$\mathsf{IsAuth}(t) :\iff g_1(t) \wedge g_2(t) \wedge g_3(t) \wedge g_4(t) \wed
 6. **$g_6$ `no_pending_lift`**: The pending-lift count is identically 0 ($\text{pending\_lifts} = 0$).
 7. **$g_7$ `no_refusal`**: No active refusal sits on the result ($\neg \text{RefusalActive}$).
 
-> **Boundary Note:** In `omega_engine_coda`, seven local runtime firewall checks (role non-impersonation, exact rational arithmetic, dual witness validation, cocycle consistency, grant gap, nonterminal budget, and verification limits) guard the runtime boundary. As established in `coda_fda.md`, these runtime firewall checks are distinct from and must not be conflated with the evidence-derived mathematical guards $g_1 \dots g_7$ above.
+> **Boundary Note:** In `omega_engine_coda`, seven local runtime firewall checks (role non-impersonation, exact rational arithmetic, dual witness validation, cocycle consistency, grant gap, nonterminal budget, and verification limits) guard the runtime boundary. As established in `paper.md`, these runtime firewall checks are distinct from and must not be conflated with the evidence-derived mathematical guards $g_1 \dots g_7$ above.
 
 ---
 

@@ -128,7 +128,7 @@ claims:
     assumptions: Closed finite product carrier, Hermitian declared-support decomposition, whole-Hamiltonian
       norm bound, product initial state.
     proof_location:
-      path: higher_cell_cochain_projection_and_retraction_dynamics.md
+      path: paper.md
       heading: '### Lemma 4.3a (Site-budget refinement on a closed system)'
     execution_status: not_executed
 - id: PO034-C3b
@@ -159,7 +159,7 @@ claims:
     assumptions: Finite total carrier, fixed Hermitian Hamiltonian, declared system site budgets, product
       reduced initial state.
     proof_location:
-      path: higher_cell_cochain_projection_and_retraction_dynamics.md
+      path: paper.md
       heading: '### Lemma 4.3b (Reduced site-budget bound on a finite dilation)'
     execution_status: not_executed
 - id: PO034-C3c
@@ -188,7 +188,7 @@ claims:
     assumptions: Two-qubit jump K=|00><11|, fixed initial state |11><11|, all t>=0; no-go model is fixed
       finite autonomous Hermitian evolution.
     proof_location:
-      path: higher_cell_cochain_projection_and_retraction_dynamics.md
+      path: paper.md
       heading: '### Lemma 4.3c (A jump trajectory with no finite autonomous Hermitian dilation)'
     execution_status: not_executed
 - id: PO034-C3d
@@ -216,7 +216,7 @@ claims:
     assumptions: Finite product carrier, finite jump family, no Hamiltonian, G bounds summed squared jump
       norms, product initial state.
     proof_location:
-      path: higher_cell_cochain_projection_and_retraction_dynamics.md
+      path: paper.md
       heading: '### Lemma 4.3d (Quadratic coefficient for a finite family of jumps)'
     execution_status: not_executed
 - id: PO034-C3e
@@ -251,7 +251,7 @@ claims:
     assumptions: Finite product carrier, bounded Hermitian Hamiltonian, finite jump family, g and G bounds,
       product initial state.
     proof_location:
-      path: higher_cell_cochain_projection_and_retraction_dynamics.md
+      path: paper.md
       heading: '### Lemma 4.3e (Quadratic coefficient for a bounded Hamiltonian beside jumps)'
     execution_status: not_executed
 - id: PO034-C3f
@@ -282,7 +282,7 @@ claims:
     assumptions: Two qubits with the displayed H, K and product initial state; acceleration statement
       only, all-time autonomous no-go model.
     proof_location:
-      path: higher_cell_cochain_projection_and_retraction_dynamics.md
+      path: paper.md
       heading: '### Lemma 4.3f (The acceleration cross term does not drop)'
     execution_status: not_executed
 - id: PO034-C4
@@ -389,7 +389,7 @@ claims:
     assumptions: Density operators on a common finite product carrier; validated trace-norm state and
       evaluation-error radii; a declared bounded observation for the cochain consequence.
     proof_location:
-      path: higher_cell_cochain_projection_and_retraction_dynamics.md
+      path: paper.md
       heading: '### 4.3 Robust product defects and observed cochains (PO034-C8)'
     execution_status: not_executed
   supplemental_lean_evidence:

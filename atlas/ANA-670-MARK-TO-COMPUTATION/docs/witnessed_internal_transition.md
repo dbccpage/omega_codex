@@ -2,9 +2,9 @@
 
 **Statement:** On the supplied three-state `UnorderedPair` configuration space, an equal configuration changes to a different configuration under the unique non-injective equivariant update.
 
-**Holds On (Terms):** Lean 4.33.0 core, a canonical `Unnamed.U0` with its free partner and propositional single-orbit coverage, unordered pairs with repetition, computable equality for the data readout, the supplied update, and equal initialization.
+**Holds On (Terms):** Lean 4.33.0 core, a canonical `Unnamed.Unpointed` with its free partner and propositional single-orbit coverage, unordered pairs with repetition, computable equality for the data readout, the supplied update, and equal initialization.
 
-**Discharges / Extends:** Extends the standalone classical-computation experiment with a one-step witness and support bridge. The carrier, swap, orbit and unordered occurrence now transport to the repository’s `Unnamed.U0`. The witnessed update acts on two-copy configurations over that carrier.
+**Discharges / Extends:** Extends the standalone classical-computation experiment with a one-step witness and support bridge. The carrier, swap, orbit and unordered occurrence now transport to the repository’s `Unnamed.Unpointed`. The witnessed update acts on two-copy configurations over that carrier.
 
 **Counterexamples / Excluded Scope:** Bare canonical `U0` admits no non-injective equivariant self-map; its unordered occurrence quotient is a subsingleton. L3 and L5 remain open. No performed execution or general programmable-computer claim follows from these static theorems.
 

@@ -1,6 +1,6 @@
 name = "Eschaton"
 version = "0.1.0"
-defaultTargets = ["CosmosCheckpoint", "SpineReplays", "U1Foundations", "GenesisFoundations", "GenesisPrototype", "U1ContactChecks", "LegacyU1Imports"]
+defaultTargets = ["CosmosCheckpoint", "SpineReplays", "GenesisCoreFoundations", "GenesisFoundations", "GenesisPrototype", "ContactChecks", "LegacyGenesisImports"]
 
 [[lean_lib]]
 name = "CosmosCheckpoint"
@@ -41,7 +41,7 @@ roots = [
 ]
 
 [[lean_lib]]
-name = "U1Foundations"
+name = "GenesisCoreFoundations"
 srcDir = "."
 roots = [
   "Aleph.«0.0.2.3.0.PrimDiff»",
@@ -73,13 +73,13 @@ srcDir = "."
 roots = ["Aleph.«0.2.5.0.8.FourStartingPoints»"]
 
 [[lean_lib]]
-name = "U1ContactChecks"
+name = "ContactChecks"
 srcDir = "."
 roots = ["Aleph.«0.2.5.0.9.LocalContactWarrant»", "Aleph.«0.2.5.0.2.ContactHandoff»", "Aleph.«0.2.5.0.7.FixedCueResponse»", "Aleph.«0.2.5.0.0.BypassContact»"]
 
 [[lean_lib]]
 # Each historical library builds its public import modules. This target builds both.
-name = "LegacyU1Imports"
+name = "LegacyGenesisImports"
 roots = []
 needs = ["GenesisFoundations", "GenesisPrototype"]
 defaultFacets = ["extraDep"]
@@ -663,12 +663,12 @@ roots = [
 ]
 
 [[lean_lib]]
-name = "AnomalonCosmosU0"
+name = "AnomalonCosmosBeginning"
 srcDir = "."
-roots = ["Aleph.«0.2.4.0.22.U0Beginning»", "Aleph.«0.3.5.0.3.KeepEndorsement»", "Aleph.«0.2.4.0.20.ThreePointMapInvalidation»", "Aleph.«0.3.5.0.5.SuccessionDuration»"]
+roots = ["Aleph.«0.2.4.0.22.Beginning»", "Aleph.«0.3.5.0.3.KeepEndorsement»", "Aleph.«0.2.4.0.20.ThreePointMapInvalidation»", "Aleph.«0.3.5.0.5.SuccessionDuration»"]
 
 [[lean_lib]]
-name = "AnomalonCosmosU1"
+name = "AnomalonCosmosRelations"
 srcDir = "."
 roots = [
   "Aleph.«0.0.2.3.0.PrimDiff»",

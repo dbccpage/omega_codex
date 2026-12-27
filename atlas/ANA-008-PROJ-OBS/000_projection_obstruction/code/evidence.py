@@ -21,7 +21,7 @@ from typing import Any, Literal
 SCHEMA_VERSION: Literal["po000.mechanization_run.v4"] = "po000.mechanization_run.v4"
 
 PACKAGE_ROOT = Path(__file__).resolve().parents[1]
-CLAIM_LEDGER_PATH = PACKAGE_ROOT / "projection_obstruction_claim_ledger.md"
+CLAIM_LEDGER_PATH = PACKAGE_ROOT / "paper_claim_ledger.md"
 
 # Proof-packet rows (P001-*) are a separate index, not paper claims.
 _LEDGER_ROW = re.compile(r"^\|\s*`?([A-Z](?:\d+[A-Za-z0-9\-]*|-[A-Z][A-Z0-9\-]*))`?\s*\|", re.MULTILINE)

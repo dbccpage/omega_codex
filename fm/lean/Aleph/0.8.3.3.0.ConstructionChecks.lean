@@ -245,13 +245,13 @@ theorem unified_cosmos_full_bundle
       (∃ S' : _root_.Aleph.DistinctionTransports.Setting, _root_.Aleph.DistinctionTransports.PredA S' ∧ ¬ _root_.Aleph.DistinctionTransports.PredBc S') ∧
       ((∀ S' : _root_.Aleph.DistinctionTransports.Setting, _root_.Aleph.DistinctionTransports.PredA S' → _root_.Aleph.DistinctionTransports.LocatedDec S') →
         ∀ p : Prop, p ∨ ¬ p) ∧
-      ((let hereU0 : U0.KeepEndorsement.History :=
+      ((let hereU0 : Unpointed.KeepEndorsement.History :=
           [⟨1, 1, ⟨.tom, 7, .privateReview⟩, .keep⟩, ⟨0, 1, ⟨.liv, 7, .privateReview⟩, .keep⟩]
         _root_.Aleph.DistinctionTransports.Warrant [.left, .right]
-          (fun p c => OmegaCodex.U1.LocalContactWarrant.ownContact p c)
-          OmegaCodex.U1.LocalContactWarrant.bothClosed OmegaCodex.U1.LocalContactWarrant.live ∧
+          (fun p c => OmegaCodex.Genesis.LocalContactWarrant.ownContact p c)
+          OmegaCodex.Genesis.LocalContactWarrant.bothClosed OmegaCodex.Genesis.LocalContactWarrant.live ∧
         _root_.Aleph.DistinctionTransports.Warrant [()] (fun _ h => _root_.Aleph.DistinctionTransports.retainRecord h)
-          (fun h => U0.KeepEndorsement.joint 7 .privateReview
+          (fun h => Unpointed.KeepEndorsement.joint 7 .privateReview
             (([] : List _root_.Aleph.DistinctionTransports.EndorsementEvent).foldl
               _root_.Aleph.DistinctionTransports.advanceRecord h) = true) hereU0 ∧
         _root_.Aleph.DistinctionTransports.Warrant [()]

@@ -15,7 +15,7 @@ structure Ends (X : Type) where
   free : ∀ x, swap x ≠ x
   oneOrbit : ∃ a, ∀ x, x = a ∨ x = swap a
 
-structure U0 where
+structure Unpointed where
   H : Type
   ends : Ends H
 
@@ -106,42 +106,42 @@ theorem relation_iff_ends {X : Type} [DecidableEq X] (r : X → X → Prop) :
       · rfl
       · exact (e.invol _).symm
 
-def U0.Orbit (p : U0) :=
+def Unpointed.Orbit (p : Unpointed) :=
   Quot (fun x y : p.H => x = y ∨ y = p.ends.swap x)
 
-theorem unique_occurrence (p : U0) : ∃ o : p.Orbit, ∀ q : p.Orbit, q = o := by
+theorem unique_occurrence (p : Unpointed) : ∃ o : p.Orbit, ∀ q : p.Orbit, q = o := by
   obtain ⟨a, ha⟩ := p.ends.oneOrbit
   refine ⟨Quot.mk _ a, fun q => Quot.inductionOn q (fun x => ?_)⟩
   rcases ha x with hx | hx
   · exact congrArg (Quot.mk _) hx
   · exact (Quot.sound (r := fun x y : p.H => x = y ∨ y = p.ends.swap x) (Or.inr hx)).symm
 
-def boolModel : U0 :=
+def boolModel : Unpointed :=
   ⟨Bool, ⟨Bool.not, by decide, by decide, ⟨false, by decide⟩⟩⟩
 
-def IsIso (p q : U0) : Prop :=
+def IsIso (p q : Unpointed) : Prop :=
   ∃ (f : p.H → q.H) (g : q.H → p.H),
     (∀ x, g (f x) = x) ∧ (∀ y, f (g y) = y) ∧
     ∀ x, f (p.ends.swap x) = q.ends.swap (f x)
 
-structure Map (p q : U0) where
+structure Map (p q : Unpointed) where
   f : p.H → q.H
   commutes : ∀ x, f (p.ends.swap x) = q.ends.swap (f x)
 
-def Map.swapped {p q : U0} (f : Map p q) : Map p q :=
+def Map.swapped {p q : Unpointed} (f : Map p q) : Map p q :=
   ⟨fun x => q.ends.swap (f.f x), fun x => congrArg q.ends.swap (f.commutes x)⟩
 
-def MapClass (p q : U0) :=
+def MapClass (p q : Unpointed) :=
   Quot (fun f g : Map p q =>
     (∀ x, f.f x = g.f x) ∨ (∀ x, f.swapped.f x = g.f x))
 
-theorem raw_maps_not_unique (p q : U0) :
+theorem raw_maps_not_unique (p q : Unpointed) :
     ¬ ∃ f : Map p q, ∀ g : Map p q, g = f := by
   rintro ⟨f, unique⟩
   obtain ⟨a, _⟩ := p.ends.oneOrbit
   exact q.ends.free (f.f a) (congrArg (fun g : Map p q => g.f a) (unique f.swapped))
 
-theorem unique_map_class (p q : U0) [DecidableEq p.H] :
+theorem unique_map_class (p q : Unpointed) [DecidableEq p.H] :
     ∃ f : MapClass p q, ∀ g : MapClass p q, g = f := by
   obtain ⟨a, ha⟩ := p.ends.oneOrbit
   obtain ⟨b, hb⟩ := q.ends.oneOrbit
@@ -167,17 +167,17 @@ theorem unique_map_class (p q : U0) [DecidableEq p.H] :
 
 /-- This selection would commute with every isomorphism. The test uses a self-swap. -/
 def InvariantSelection : Prop :=
-  ∃ pick : (p : U0) → p.H, ∀ p : U0, p.ends.swap (pick p) = pick p
+  ∃ pick : (p : Unpointed) → p.H, ∀ p : Unpointed, p.ends.swap (pick p) = pick p
 
 theorem no_invariant_selection : ¬ InvariantSelection := by
   rintro ⟨pick, h⟩
   exact boolModel.ends.free (pick boolModel) (h boolModel)
 
 /-- A chosen end supplies the pointing. Its partner supplies the other end. -/
-def orient (p : U0) (a : p.H) : PtdRel :=
+def orient (p : Unpointed) (a : p.H) : PtdRel :=
   ⟨p.H, fun x y => x = a ∧ y = p.ends.swap a, a, p.ends.swap a, ⟨rfl, rfl⟩⟩
 
-theorem orient_initial (p : U0) [DecidableEq p.H] (a : p.H) :
+theorem orient_initial (p : Unpointed) [DecidableEq p.H] (a : p.H) :
     Aleph.PointedRelations.Initial (orient p a) := by
   intro T
   have cover : ∀ x : p.H, x = a ∨ x = p.ends.swap a := by
@@ -205,7 +205,7 @@ theorem orient_initial (p : U0) [DecidableEq p.H] (a : p.H) :
     · rw [hx]
       exact g.hb.trans f1.symm
 
-theorem oriented_iso_oneOcc (p : U0) [DecidableEq p.H] (a : p.H) :
+theorem oriented_iso_oneOcc (p : Unpointed) [DecidableEq p.H] (a : p.H) :
     ∃ (f : Hom (orient p a) oneOcc) (g : Hom oneOcc (orient p a)),
       comp g f = idH (orient p a) ∧ comp f g = idH oneOcc := by
   let hi := orient_initial p a
@@ -280,14 +280,14 @@ theorem binary_selection_implies_unique_choice : BinarySelection → UniqueChoic
   exact ⟨fun i => (f i).1, hf⟩
 
 /-- The graph of the partner map rules out a singleton and accounts for every end. -/
-theorem partner_supported (p : U0) :
+theorem partner_supported (p : Unpointed) :
     FullSupport (fun x y : p.H => y = p.ends.swap x) ∧
     ¬ (∀ x y : p.H, x = y) := by
   refine ⟨fun x => ⟨p.ends.swap x, rfl⟩, fun same => ?_⟩
   obtain ⟨a, _⟩ := p.ends.oneOrbit
   exact p.ends.free a (same _ _)
 
-theorem rehouse_partner (p : U0) {Y : Type} (j : p.H → Y)
+theorem rehouse_partner (p : Unpointed) {Y : Type} (j : p.H → Y)
     (inj : ∀ x y, j x = j y → x = y) (x y : p.H) :
     (∃ z, j z = j x ∧ j (p.ends.swap z) = j y) ↔ y = p.ends.swap x := by
   constructor
@@ -299,7 +299,7 @@ theorem rehouse_partner (p : U0) {Y : Type} (j : p.H → Y)
 
 /-- The source of the decisions is explicit. The output is an existence
 statement, so propositional orbit coverage can be used in its proof. -/
-theorem iso_bool (p : U0) [DecidableEq p.H] : IsIso p boolModel := by
+theorem iso_bool (p : Unpointed) [DecidableEq p.H] : IsIso p boolModel := by
   obtain ⟨a, cover⟩ := p.ends.oneOrbit
   let f (x : p.H) := if x = a then false else true
   let g (b : Bool) := if b then p.ends.swap a else a
@@ -325,7 +325,7 @@ theorem iso_bool (p : U0) [DecidableEq p.H] : IsIso p boolModel := by
 
 /-- The same selection also supplies the decision needed to reconstruct
 pointed initiality. Unique choice is used only for a single-valued label. -/
-theorem selection_orients (select : BinarySelection) (p : U0) :
+theorem selection_orients (select : BinarySelection) (p : Unpointed) :
     ∃ a : p.H, Nonempty (DecidableEq p.H) ∧
       Aleph.PointedRelations.Initial (orient p a) := by
   have two (_ : Unit) : ∃ a b : p.H, a ≠ b ∧ ∀ y : p.H, True ↔ y = a ∨ y = b := by

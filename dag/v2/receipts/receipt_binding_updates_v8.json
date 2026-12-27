@@ -13,7 +13,7 @@
       "previous_receipt_sha256": "154711fc0a6175ebcf97902050e09905065a066ba852f7c4bb3c3b33518f133a",
       "superseded_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v13/test_f2_fundamental_calculus.json",
       "superseded_receipt_sha256": "8df163eb05c6ab9bb1a35ec0d3ba35b18bba5ceef2bb40a812c68e7557610743",
-      "reason": "Replay with the U0 study registration and its current evidence recorder."
+      "reason": "Replay with the Unpointed study registration and its current evidence recorder."
     },
     {
       "artifact_index": 1,
@@ -25,7 +25,7 @@
       "previous_receipt_sha256": "8e40ada276c5532aeb7391161b5aba9eebb65e2fd54d50a52057d20ca2e23e50",
       "superseded_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v13/test_f2_dyadic_schedules.json",
       "superseded_receipt_sha256": "86c1df6ec8042c1b5e26c0d1191b6a42c3ca1c8efbfe2e603388f35e00a4f1f5",
-      "reason": "Replay with the U0 study registration and its current evidence recorder."
+      "reason": "Replay with the Unpointed study registration and its current evidence recorder."
     },
     {
       "artifact_index": 1,
@@ -37,7 +37,7 @@
       "previous_receipt_sha256": "cafd4ca4822666f196bf32c37173052abe8a89bbcb0cb3edb5e5e071615e2b67",
       "superseded_receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v13/test_f2_score_bounds.json",
       "superseded_receipt_sha256": "a90ad7a781f5bb1922f6fe346823c579576517bd7cdcc0a5550329e555e2976d",
-      "reason": "Replay with the U0 study registration and its current evidence recorder."
+      "reason": "Replay with the Unpointed study registration and its current evidence recorder."
     }
   ]
 }

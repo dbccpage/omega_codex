@@ -4,7 +4,7 @@ AuthorityEffect: None.
 
 - Status: **open**
 - Derived: no
-- Review: `experiments/0_u0_u1_genesis_results/0_jeremys_insanity/genesis_original/09_review_authorization_records_reading_u0.md`
+- Review: `experiments/0_u0_u1_genesis_results/0_jeremys_insanity/genesis_original/09_review_authorization_records_reading_unpointed.md`
 
 `haltedBlank` and `haltedMarked` share the control report `stay` and differ on the cell. The chain matches that shape as a report obstruction. The finite pair does not decide an arbitrary proposal language.
 

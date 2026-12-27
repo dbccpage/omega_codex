@@ -66,10 +66,10 @@ Production module: `code/coord_additivity.py` (tests import this surface).
 
 | Surface | Path |
 |---|---|
-| Monograph | `coordinate_wise_additivity.md` |
+| Monograph | `paper.md` |
 | PDF / TeX | `coordinate_wise_additivity.pdf` · `.tex` (local rebuild; Zenodo hosts published PDF) |
 | PDF build receipt | `docs/pdf_build_receipt.md` |
-| Claim ledger | `coordinate_wise_additivity_claim_ledger.md` |
+| Claim ledger | `paper_claim_ledger.md` |
 | Reviewer notebook | `jupyter_notebooks/reviewer_coordinate_additivity.ipynb` |
 | Refutation | `jupyter_notebooks/refutation_sandbox.ipynb` |
 | Launchers | `public_export/run_notebook.*` · `run_refutation.*` |

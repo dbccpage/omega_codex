@@ -30,7 +30,7 @@
   ],
   "bucket": "DERIVED",
   "claim_role": "characterization",
-  "code": "U0-ORIENTATION-PRICE",
+  "code": "Unpointed-ORIENTATION-PRICE",
   "defines_terms": [],
   "gate_status": "APPROVED",
   "holds_on": [
@@ -57,7 +57,7 @@
   ],
   "revision": 1,
   "schema_version": "2.0.0",
-  "statement": "The proposition that each supplied U0 has some end whose orientation satisfies the local bill is equivalent to UniqueChoiceBool. The per-object existential lives in Prop. The uniform unordered edge extractor on a fixed carrier has the BinarySelection price in DER-800.",
+  "statement": "The proposition that each supplied Unpointed has some end whose orientation satisfies the local bill is equivalent to UniqueChoiceBool. The per-object existential lives in Prop. The uniform unordered edge extractor on a fixed carrier has the BinarySelection price in DER-800.",
   "statement_sha256": "4ff8f041dddfdcf627abadaf536c611c17dfc8d978c8f74dec7315d64e05db21",
   "status_detail": "LEAN4_VERIFIED",
   "subjects": [

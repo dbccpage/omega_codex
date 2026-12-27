@@ -325,8 +325,8 @@ print("Open falsify room for FS breaks that trip when raw is confused with watch
 | --- | --- |
 | **Primary (this notebook)** | Enter + cartoon + F1/E4/D8 faces |
 | `reviewer_projection_obstruction.ipynb` | Claim walkthrough |
-| `projection_obstruction.md` | The monograph itself (deposit root) |
-| `projection_obstruction_claim_ledger.md` | Claim types & residuals |
+| `paper.md` | The monograph itself (deposit root) |
+| `paper_claim_ledger.md` | Claim types & residuals |
 | `README.md` — **Scope fences and nonclaims** | Evidence ceilings |
 | `lean4/README.md` | MECHANIZED vs LEAN_TOY map |
 

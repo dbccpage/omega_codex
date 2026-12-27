@@ -41,7 +41,7 @@
   ],
   "bucket": "DERIVED",
   "claim_role": "characterization",
-  "code": "U0-QUANTUM-FORK",
+  "code": "Unpointed-QUANTUM-FORK",
   "defines_terms": [],
   "gate_status": "APPROVED",
   "holds_on": [

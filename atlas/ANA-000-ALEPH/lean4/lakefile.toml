@@ -1,0 +1,38 @@
+name = "AlephCoreReading"
+version = "0.1.0"
+defaultTargets = ["AlephCore"]
+
+[[lean_lib]]
+name = "AlephCore"
+roots = [
+  "AlephCore",
+  "AlephCore.«000_FoundationalEquivalences»",
+  "AlephCore.«010_TwoRulesObstructionAlgebra»",
+  "AlephCore.«020_LiftForgetAndOperadBoundaries»",
+  "AlephCore.«030_HostCommitmentsAndBoundary»",
+  "AlephCore.«0.1.PreGenesisBridge»",
+  "AlephCore.«1.3.ComponentBoundary»",
+  "AlephCore.«1.6.DemandRelativeElimination»",
+  "AlephCore.«1.7.ListedRecon»",
+  "AlephCore.«1.8.CapacityGenerator»",
+  "AlephCore.«1.9.ErasureLedger»",
+  "AlephCore.«4.0.ConstructiveSynthesis»",
+  "AlephCore.«5.4.SnSyntaxDescent»",
+  "AlephCore.«5.5.CarrierAndMirror»",
+  "AlephCore.«6.0.MssnAlgebraAndQuantum»",
+  "AlephCore.«6.1.MssnTopologyAndSyntax»",
+  "AlephCore.«7.0.GenesisGroundAndFibers»",
+  "AlephCore.«7.1.GenesisCapacityAndHorizon»",
+  "AlephCore.«7.2.GenesisGluingAndBell»",
+  "AlephCore.«7.3.GenesisAuthAndWdp»",
+  "AlephCore.«7.4.GenesisPrimitives»",
+  "AlephCore.«8.1.CodaPrimitiveAxiomatics»",
+]
+
+[[lean_exe]]
+name = "aleph-lean-check"
+root = "AlephCore.AlephCheckMain"
+
+[[require]]
+name = "Eschaton"
+path = "../../../fm/lean"

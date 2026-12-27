@@ -10,7 +10,7 @@ the same stored facts. Queries cite §9 IDs.
 - State A: paper P is a member of program X only, role `primary`,
   from release r1. State B: P is additionally a member of program Y,
   role `shared`, and was formerly housed under code `ANA-666-…`
-  before the physical directory became `ANA-000-ONE-ALEPH`.
+  before the physical directory became `ANA-000-ALEPH`.
 - Without many-to-many, role- and validity-bearing membership (i.e.
   with `paper.program_id` or directory-parent-as-membership), A and B
   collapse to "P under X". Q01 (resolve historical alias / multiple

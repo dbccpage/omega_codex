@@ -15,4 +15,4 @@ The companion titles below are manuscript references, not evidence of a new publ
 
 The six historical foundation-paper labels (004, 005, 027–030) and their
 external app test citations are governed by the explicit re-citation gate
-in `../coda_gtla_claim_ledger.md`. They are not package-local proofs.
+in `../paper_claim_ledger.md`. They are not package-local proofs.

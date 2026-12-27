@@ -1,7 +1,7 @@
-# Claim Ledger · Stage 08 · Codex Spine, U0 Orbit & Hypothesis H Campaign
+# Claim Ledger · Stage 08 · Codex Spine, Unpointed Orbit & Hypothesis H Campaign
 
 - **Folder Path**: `dag/derivations/08_spine/`
-- **Place in the Derivation**: Rung 1–10 (Central Codex Spine reading sequence, U0 unnamed structure registration, Stages 1–10 spine rungs, and Hypothesis H review)
+- **Place in the Derivation**: Rung 1–10 (Central Codex Spine reading sequence, Unpointed unnamed structure registration, Stages 1–10 spine rungs, and Hypothesis H review)
 - **Canonical Reading Entry**: [`dag/derivations/08_spine/codex_spine.md`](codex_spine.md)
 - **Naming Rule**: Node-prefixed snake_case derivation page `der_<node_number>_<stage_or_domain_slug>_<subject_slug>.md` (for example, `der_12101_floor_dependency_ledger.md` in `08_spine` identifies its DAG node ID and exact mathematical subject), paired with evidence receipts under `evidence/lean_receipts/<module>_verification.json` or subfolder packets `der_<id>_<slug>/`. (concrete example: `der_12101_floor_dependency_ledger.md`)
 - **Primary DAG Claims Covered**: 179 (`DERIVED`: 131, `OWED`: 48; status details: `DERIVED_CONDITIONALLY`: 8, `DISCHARGED_PROOF_OBLIGATION`: 43, `LEAN4_AND_RUST_VERIFIED`: 54, `LEAN4_VERIFIED`: 67, `LEAN4_VERIFIED_WITH_RUST_ARTIFACT_CHECKS`: 2, `OPEN_PROOF_OBLIGATION`: 2, `PRICED_PROOF_OBLIGATION`: 2, `SUPPLIED_HOST_TERMS`: 1)
@@ -1070,15 +1070,15 @@ Every claim assigned primarily to `dag/derivations/08_spine/` is documented belo
 
 ### `DER-800` · A Free Single Orbit and the Price of Unordered Pointing
 
-- **Code**: `U0-UNNAMED-STRUCTURE` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`, `U0_free_single_orbit`
+- **Code**: `Unpointed-UNNAMED-STRUCTURE` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`, `U0_free_single_orbit`
 - **1. Statement and Terms (`holds_on`)**:
-  U0 supplies a carrier and a free partner covering one orbit through a propositional witness. Pair labels modulo exchange give a unique occurrence. Raw equivariant maps have a swap ambiguity and admit no exchange-invariant selection. For each fixed carrier X, the existence in Prop of a function selecting an ordered edge for every supported symmetric single-pair relation on X is equivalent, as a schema over X, to BinarySelection for exactly-two-solution fibres over fixed input and output types. BinarySelection implies UniqueChoice. The reverse implication or a separation result remains with OWE-200.
+  Unpointed supplies a carrier and a free partner covering one orbit through a propositional witness. Pair labels modulo exchange give a unique occurrence. Raw equivariant maps have a swap ambiguity and admit no exchange-invariant selection. For each fixed carrier X, the existence in Prop of a function selecting an ordered edge for every supported symmetric single-pair relation on X is equivalent, as a schema over X, to BinarySelection for exactly-two-solution fibres over fixed input and output types. BinarySelection implies UniqueChoice. The reverse implication or a separation result remains with OWE-200.
   *Terms required*: `S0_lean_core_host`, `U0_free_single_orbit`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *The checked statements use the Lean core host.*
   - `OWE-203` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *The single-orbit presentation is supplied as data where used.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `research.unnamed_structure.C2.UnnamedStructure` (`fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean`) and Rust implementation none. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`, `U0_free_single_orbit`) and upstream inputs without `Classical.choice` or `sorryAx`: U0 supplies a carrier and a free partner covering one orbit through a propositional witness. Pair labels modulo exchange give a unique occurrence. Raw equivariant maps have a swap ambiguity and admit no exchange-invariant selection. For each fixed carrier X, the existence in Prop of a function selecting an ordered edge for every supported symmetric single-pair relation on X is equivalent, as a schema over X, to BinarySelection for exactly-two-solution fibres over fixed input and output types. BinarySelection implies UniqueChoice. The reverse implication or a separation result remains with OWE-200.
+  Constructed and checked in Lean module `research.unnamed_structure.C2.UnnamedStructure` (`fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean`) and Rust implementation none. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`, `U0_free_single_orbit`) and upstream inputs without `Classical.choice` or `sorryAx`: Unpointed supplies a carrier and a free partner covering one orbit through a propositional witness. Pair labels modulo exchange give a unique occurrence. Raw equivariant maps have a swap ambiguity and admit no exchange-invariant selection. For each fixed carrier X, the existence in Prop of a function selecting an ordered edge for every supported symmetric single-pair relation on X is equivalent, as a schema over X, to BinarySelection for exactly-two-solution fibres over fixed input and output types. BinarySelection implies UniqueChoice. The reverse implication or a separation result remains with OWE-200.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (15)**: `Unnamed.occurrence_forgets_labels`, `Unnamed.occurrence_iff_ends`, `Unnamed.relation_iff_ends`, `Unnamed.unique_occurrence`, `Unnamed.raw_maps_not_unique`, `Unnamed.unique_map_class`, `Unnamed.no_invariant_selection`, `Unnamed.orient_initial`, `Unnamed.oriented_iso_oneOcc`, `Unnamed.extraction_iff_binary_selection`, `Unnamed.binary_selection_implies_unique_choice`, `Unnamed.partner_supported`, `Unnamed.rehouse_partner`, `Unnamed.iso_bool`, `Unnamed.selection_orients`
   - **Lean verification receipt**: `dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C2_UnnamedStructure.json`
@@ -1090,9 +1090,9 @@ Every claim assigned primarily to `dag/derivations/08_spine/` is documented belo
 
 ---
 
-### `DER-801` · Presentations of U0 and Equivariant Map Classes
+### `DER-801` · Presentations of Unpointed and Equivariant Map Classes
 
-- **Code**: `U0-PRESENTATIONS` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`, `U0_free_single_orbit`
+- **Code**: `Unpointed-PRESENTATIONS` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`, `U0_free_single_orbit`
 - **1. Statement and Terms (`holds_on`)**:
   Freeness and coverage force the involution law. A supplied end and decidable carrier equality give explicit round trips between the orbit, the pair-label quotient and the full-support symmetric one-edge relation. Equivariant maps modulo postcomposition by the target partner form a singleton with decidable equality on the source. When the target class includes the Boolean orbit, existence of such a map class into it implies decidable equality of the source in Prop. The singleton of equivariant map classes and the general one-edge relation round trip are carried by the parent DER-800 (Unnamed.unique_map_class, Unnamed.relation_iff_ends); this node's own theorems give the Bool fixture bool_graph_iff_s2.
   *Terms required*: `S0_lean_core_host`, `U0_free_single_orbit`.
@@ -1113,11 +1113,11 @@ Every claim assigned primarily to `dag/derivations/08_spine/` is documented belo
 
 ---
 
-### `DER-802` · The Oriented Floor from a Selected End of U0
+### `DER-802` · The Oriented Floor from a Selected End of Unpointed
 
-- **Code**: `U0-REBUILD` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`, `U0_free_single_orbit`
+- **Code**: `Unpointed-REBUILD` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`, `U0_free_single_orbit`
 - **1. Statement and Terms (`holds_on`)**:
-  Selecting an end gives the oriented relation from U0. For that selected end the C1 local bill, hence DER-102 pointed initiality, is equivalent to existence of decidable carrier equality. The Boolean fixture reproduces d2 and its initiality. The endpoint inequality, limits of the local bill and supply comparison with an embedded Boolean pair are replayed. DER-331 also has a directionless half-occurrence comparison.
+  Selecting an end gives the oriented relation from Unpointed. For that selected end the C1 local bill, hence DER-102 pointed initiality, is equivalent to existence of decidable carrier equality. The Boolean fixture reproduces d2 and its initiality. The endpoint inequality, limits of the local bill and supply comparison with an embedded Boolean pair are replayed. DER-331 also has a directionless half-occurrence comparison.
   *Terms required*: `S0_lean_core_host`, `U0_free_single_orbit`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *The checked statements use the Lean core host.*
@@ -1128,7 +1128,7 @@ Every claim assigned primarily to `dag/derivations/08_spine/` is documented belo
   - `DER-333` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *The rebuild restates the inequality and local bill results for the selected orientation.*
   - `DER-401` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *The oriented reconstruction replays the floor supply comparison.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `research.unnamed_structure.C6.Rebuild` (`fm/lean/Research/UnnamedStructure/C6/Rebuild.lean`) and Rust implementation none. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`, `U0_free_single_orbit`) and upstream inputs without `Classical.choice` or `sorryAx`: Selecting an end gives the oriented relation from U0. For that selected end the C1 local bill, hence DER-102 pointed initiality, is equivalent to existence of decidable carrier equality. The Boolean fixture reproduces d2 and its initiality. The endpoint inequality, limits of the local bill and supply comparison with an embedded Boolean pair are replayed. DER-331 also has a directionless half-occurrence comparison.
+  Constructed and checked in Lean module `research.unnamed_structure.C6.Rebuild` (`fm/lean/Research/UnnamedStructure/C6/Rebuild.lean`) and Rust implementation none. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`, `U0_free_single_orbit`) and upstream inputs without `Classical.choice` or `sorryAx`: Selecting an end gives the oriented relation from Unpointed. For that selected end the C1 local bill, hence DER-102 pointed initiality, is equivalent to existence of decidable carrier equality. The Boolean fixture reproduces d2 and its initiality. The endpoint inequality, limits of the local bill and supply comparison with an embedded Boolean pair are replayed. DER-331 also has a directionless half-occurrence comparison.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (8)**: `Unnamed.Rebuild.bool_orientation_is_d2`, `Unnamed.Rebuild.d2_initial_rebuilt`, `Unnamed.Rebuild.oriented_local_iff_decidable_eq`, `Unnamed.Rebuild.selection_rebuilds_local`, `Unnamed.Rebuild.ne_forced_rebuilt`, `Unnamed.Rebuild.bill_leaves_open_from_pair`, `Unnamed.Rebuild.floor_supply_iff_pair_embeds`, `Unnamed.Rebuild.floor_supply_iff_bool_embeds_rebuilt`
   - **Lean verification receipt**: `dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C6_Rebuild.json`
@@ -1142,9 +1142,9 @@ Every claim assigned primarily to `dag/derivations/08_spine/` is documented belo
 
 ### `DER-803` · The Price of Per-Object Orientation in Prop
 
-- **Code**: `U0-ORIENTATION-PRICE` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`, `U0_free_single_orbit`
+- **Code**: `Unpointed-ORIENTATION-PRICE` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`, `U0_free_single_orbit`
 - **1. Statement and Terms (`holds_on`)**:
-  The proposition that each supplied U0 has some end whose orientation satisfies the local bill is equivalent to UniqueChoiceBool. The per-object existential lives in Prop. The uniform unordered edge extractor on a fixed carrier has the BinarySelection price in DER-800.
+  The proposition that each supplied Unpointed has some end whose orientation satisfies the local bill is equivalent to UniqueChoiceBool. The per-object existential lives in Prop. The uniform unordered edge extractor on a fixed carrier has the BinarySelection price in DER-800.
   *Terms required*: `S0_lean_core_host`, `U0_free_single_orbit`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *The checked statements use the Lean core host.*
@@ -1153,7 +1153,7 @@ Every claim assigned primarily to `dag/derivations/08_spine/` is documented belo
   - `DER-802` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *The per-object result uses the equality-decision price of the selected orientation.*
   - `DER-812` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *The proposition door detects the UniqueChoiceBool price.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `research.unnamed_structure.C6.OrientationPrice` (`fm/lean/Research/UnnamedStructure/C6/OrientationPrice.lean`) and Rust implementation none. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`, `U0_free_single_orbit`) and upstream inputs without `Classical.choice` or `sorryAx`: The proposition that each supplied U0 has some end whose orientation satisfies the local bill is equivalent to UniqueChoiceBool. The per-object existential lives in Prop. The uniform unordered edge extractor on a fixed carrier has the BinarySelection price in DER-800.
+  Constructed and checked in Lean module `research.unnamed_structure.C6.OrientationPrice` (`fm/lean/Research/UnnamedStructure/C6/OrientationPrice.lean`) and Rust implementation none. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`, `U0_free_single_orbit`) and upstream inputs without `Classical.choice` or `sorryAx`: The proposition that each supplied Unpointed has some end whose orientation satisfies the local bill is equivalent to UniqueChoiceBool. The per-object existential lives in Prop. The uniform unordered edge extractor on a fixed carrier has the BinarySelection price in DER-800.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (1)**: `Unnamed.Rebuild.per_object_orientation_iff_unique_choice_bool`
   - **Lean verification receipt**: `dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C6_OrientationPrice.json`
@@ -1167,14 +1167,14 @@ Every claim assigned primarily to `dag/derivations/08_spine/` is documented belo
 
 ### `DER-804` · The Oriented Atom Test in the Declared Build Grammar
 
-- **Code**: `U0-YARDSTICK` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`, `U0_free_single_orbit`
+- **Code**: `Unpointed-YARDSTICK` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`, `U0_free_single_orbit`
 - **1. Statement and Terms (`holds_on`)**:
   The eight-production Build grammar gives a non-collapsing interpretation preorder. In the comparison class of all predicates on PtdRel, the spare-place counterbill refutes atomhood for both tested oriented bills. A Boolean readout is part of the local bill equivalent to pointed initiality. Full support survives bijective re-housing, and injective enlargement can add an unoccupied place. A common grammar for comparing bills across signatures remains open.
   *Terms required*: `S0_lean_core_host`, `U0_free_single_orbit`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *The checked statements use the Lean core host.*
   - `OWE-203` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *The single-orbit presentation is supplied as data where used.*
-  - `DER-800` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *The grammar audit uses U0 for the unpointed bill signature.*
+  - `DER-800` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *The grammar audit uses Unpointed for the unpointed bill signature.*
 - **3. Argument, Construction, or Counterexample**:
   Constructed and checked in Lean module `research.unnamed_structure.C1.Yardstick` (`fm/lean/Research/UnnamedStructure/C1/Yardstick.lean`) and Rust implementation none. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`, `U0_free_single_orbit`) and upstream inputs without `Classical.choice` or `sorryAx`: The eight-production Build grammar gives a non-collapsing interpretation preorder. In the comparison class of all predicates on PtdRel, the spare-place counterbill refutes atomhood for both tested oriented bills. A Boolean readout is part of the local bill equivalent to pointed initiality. Full support survives bijective re-housing, and injective enlargement can add an unoccupied place. A common grammar for comparing bills across signatures remains open.
 - **4. Named Theorems, Executable Checks, and Receipts**:
@@ -1190,7 +1190,7 @@ Every claim assigned primarily to `dag/derivations/08_spine/` is documented belo
 
 ### `DER-805` · Apartness-First Orbit, Tightness and Restricted Forcing
 
-- **Code**: `U0-APART-FIRST` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`, `U0_free_single_orbit`
+- **Code**: `Unpointed-APART-FIRST` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`, `U0_free_single_orbit`
 - **1. Statement and Terms (`holds_on`)**:
   Cotransitivity gives transitivity of sameness defined as absence of apartness. Tightness supplies the bridge into host equality for recovering a partner presentation. The DER-90 observer cotransitivity schema has the WLEM price. A declared catalogue can strengthen what its listed models force, and the map-class result restricts to a catalogue. Unit and Empty also supply a pair of types at the next universe level. The host-former inventory remains open under OWE-201.
   *Terms required*: `S0_lean_core_host`, `U0_free_single_orbit`.
@@ -1215,7 +1215,7 @@ Every claim assigned primarily to `dag/derivations/08_spine/` is documented belo
 
 ### `DER-806` · A Cotransitive Apartness Pair Can Fail Tightness
 
-- **Code**: `U0-APARTNESS-FIBRES` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`
+- **Code**: `Unpointed-APARTNESS-FIBRES` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`
 - **1. Statement and Terms (`holds_on`)**:
   A cotransitive apartness presentation of a single pair can have two host-distinct elements that are not apart, so the complement of apartness can identify more than host equality.
   *Terms required*: `S0_lean_core_host`.
@@ -1237,7 +1237,7 @@ Every claim assigned primarily to `dag/derivations/08_spine/` is documented belo
 
 ### `DER-807` · Half-Exchange and Coherence in Declared Carrier Models
 
-- **Code**: `U0-QUANTUM-FORK` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`, `U0_free_single_orbit`
+- **Code**: `Unpointed-QUANTUM-FORK` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`, `U0_free_single_orbit`
 - **1. Statement and Terms (`holds_on`)**:
   For the set-map square-root task, the carrier contains the two specified ends and the cost is its number of places. Four places are necessary. For two-by-two scalar matrices over a field in which 2 is invertible, a square root of the swap exists exactly when the field has a square root of minus one. The declared finite Hermitian model exhibits a distinction erased by diagonal readout. A physical regime selector remains open.
   *Terms required*: `S0_lean_core_host`, `U0_free_single_orbit`.
@@ -1260,16 +1260,16 @@ Every claim assigned primarily to `dag/derivations/08_spine/` is documented belo
 
 ### `DER-808` · Four Places Attain Half-Exchange and Diagonal Retractions Lose Coherence
 
-- **Code**: `U0-HALF-EXCHANGE-EXTENSION` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`, `U0_free_single_orbit`
+- **Code**: `Unpointed-HALF-EXCHANGE-EXTENSION` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`, `U0_free_single_orbit`
 - **1. Statement and Terms (`holds_on`)**:
-  Every supplied U0 admits a four-place set-map half-exchange extension, attaining the cardinality lower bound in DER-807. Every retraction onto the included diagonal in the declared finite state model loses some imaginary coherence distinction. The retraction target and inclusion are fixed.
+  Every supplied Unpointed admits a four-place set-map half-exchange extension, attaining the cardinality lower bound in DER-807. Every retraction onto the included diagonal in the declared finite state model loses some imaginary coherence distinction. The retraction target and inclusion are fixed.
   *Terms required*: `S0_lean_core_host`, `U0_free_single_orbit`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *The checked statements use the Lean core host.*
   - `OWE-203` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *The single-orbit presentation is supplied as data where used.*
   - `DER-807` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *The four-place extension attains the lower bound for the declared half-exchange task.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `research.unnamed_structure.C4.HalfExchangeExtension` (`fm/lean/Research/UnnamedStructure/C4/HalfExchangeExtension.lean`) and Rust implementation none. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`, `U0_free_single_orbit`) and upstream inputs without `Classical.choice` or `sorryAx`: Every supplied U0 admits a four-place set-map half-exchange extension, attaining the cardinality lower bound in DER-807. Every retraction onto the included diagonal in the declared finite state model loses some imaginary coherence distinction. The retraction target and inclusion are fixed.
+  Constructed and checked in Lean module `research.unnamed_structure.C4.HalfExchangeExtension` (`fm/lean/Research/UnnamedStructure/C4/HalfExchangeExtension.lean`) and Rust implementation none. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`, `U0_free_single_orbit`) and upstream inputs without `Classical.choice` or `sorryAx`: Every supplied Unpointed admits a four-place set-map half-exchange extension, attaining the cardinality lower bound in DER-807. Every retraction onto the included diagonal in the declared finite state model loses some imaginary coherence distinction. The retraction target and inclusion are fixed.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (2)**: `Unnamed.QuantumFork.half_exchange_on_four`, `Unnamed.QuantumFork.retraction_loses_imaginary_coherence`
   - **Lean verification receipt**: `dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C4_HalfExchangeExtension.json`
@@ -1283,7 +1283,7 @@ Every claim assigned primarily to `dag/derivations/08_spine/` is documented belo
 
 ### `DER-809` · Local Difference, Specker Obstruction and Two-Table Gluing
 
-- **Code**: `U0-LOCAL-DIFFERENCE` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`
+- **Code**: `Unpointed-LOCAL-DIFFERENCE` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`
 - **1. Statement and Terms (`holds_on`)**:
   The presentation supplies a cover, restrictions to overlaps and compatible local supports. The declared Specker support model has no global section and its uniform tables lack a nonnegative global extension. Two nonnegative integer binary tables agreeing on their common singleton marginal admit an integer gluing.
   *Terms required*: `S0_lean_core_host`.
@@ -1305,7 +1305,7 @@ Every claim assigned primarily to `dag/derivations/08_spine/` is documented belo
 
 ### `DER-810` · PR Support and Uniform Matching Marginals
 
-- **Code**: `U0-CONTEXTUAL-MODELS` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`
+- **Code**: `Unpointed-CONTEXTUAL-MODELS` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`
 - **1. Statement and Terms (`holds_on`)**:
   The declared PR support model has no global section. The uniform two-cell tables induce matching singleton marginals on the actual overlaps. A general positivity-preserving translation from the Codex weighted models remains open.
   *Terms required*: `S0_lean_core_host`.
@@ -1325,16 +1325,16 @@ Every claim assigned primarily to `dag/derivations/08_spine/` is documented belo
 
 ---
 
-### `DER-811` · Host Presentations of U0 and the Reach Verdict Pair
+### `DER-811` · Host Presentations of Unpointed and the Reach Verdict Pair
 
-- **Code**: `U0-REFLECTIVE` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`, `U0_free_single_orbit`
+- **Code**: `Unpointed-REFLECTIVE` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`, `U0_free_single_orbit`
 - **1. Statement and Terms (`holds_on`)**:
   The sum and option presentations use supplied constructor distinctions. The two-proposition presentation uses the supplied proposition subtype and its partner by negation. A separating Boolean readout exactly supplies the relevant equivariant isomorphism. The Reach checker realizes a verdict pair on its declared input words.
   *Terms required*: `S0_lean_core_host`, `U0_free_single_orbit`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *The checked statements use the Lean core host.*
   - `OWE-203` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *The single-orbit presentation is supplied as data where used.*
-  - `DER-800` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *The supplied host distinctions are presented using the U0 signature.*
+  - `DER-800` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *The supplied host distinctions are presented using the Unpointed signature.*
   - `DER-401` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *The host doors use supplied distinctions already compared in the supply study.*
   - `DER-702` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *The verdict pair uses the checked Reach checker and its word fixtures.*
 - **3. Argument, Construction, or Counterexample**:
@@ -1352,7 +1352,7 @@ Every claim assigned primarily to `dag/derivations/08_spine/` is documented belo
 
 ### `DER-812` · The Proposition Readout Price and the Actual Reach Image
 
-- **Code**: `U0-REFLECTION-BRIDGES` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`, `U0_free_single_orbit`
+- **Code**: `UNPOINTED-REFLECTION-BRIDGES` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`, `U0_free_single_orbit`
 - **1. Statement and Terms (`holds_on`)**:
   The Boolean readout of the two-proposition presentation is equivalent to UniqueChoiceBool. The actual verdict image of the Reach checker is equivariantly isomorphic to Bool, with explicit accepted and refused encoded inputs. Encoding and verifying the checker in its own rules and a host-general reflection theorem remain open.
   *Terms required*: `S0_lean_core_host`, `U0_free_single_orbit`.
@@ -1375,16 +1375,16 @@ Every claim assigned primarily to `dag/derivations/08_spine/` is documented belo
 
 ---
 
-### `OWE-203` · Supplied U0 Carrier and Free Single Orbit
+### `OWE-203` · Supplied Unpointed Carrier and Free Single Orbit
 
 - **Code**: `R1-SUPPLIED-FREE-SINGLE-ORBIT` · **Bucket**: `OWED` · **Status Detail**: `SUPPLIED_HOST_TERMS` · **Holds On (`holds_on`)**: `S0_lean_core_host`, `U0_free_single_orbit`
 - **1. Statement and Terms (`holds_on`)**:
-  R1 takes a host type and a free partner map with propositional coverage by one orbit. The Lean record U0 includes the involution law, which DER-801 recovers from freeness and coverage. No selected end or carrier equality decision is part of this admission.
+  R1 takes a host type and a free partner map with propositional coverage by one orbit. The Lean record Unpointed includes the involution law, which DER-801 recovers from freeness and coverage. No selected end or carrier equality decision is part of this admission.
   *Terms required*: `S0_lean_core_host`, `U0_free_single_orbit`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *The supplied carrier and orbit are expressed in the Lean core host.*
 - **3. Argument, Construction, or Counterexample**:
-  Supplied host term or unfreezing choice boundary (`status_detail: SUPPLIED_HOST_TERMS`). Declares the explicit agreement terms (`S0_lean_core_host`, `U0_free_single_orbit`) supplied to downstream derivations rather than an open proof target: R1 takes a host type and a free partner map with propositional coverage by one orbit. The Lean record U0 includes the involution law, which DER-801 recovers from freeness and coverage. No selected end or carrier equality decision is part of this admission.
+  Supplied host term or unfreezing choice boundary (`status_detail: SUPPLIED_HOST_TERMS`). Declares the explicit agreement terms (`S0_lean_core_host`, `U0_free_single_orbit`) supplied to downstream derivations rather than an open proof target: R1 takes a host type and a free partner map with propositional coverage by one orbit. The Lean record Unpointed includes the involution law, which DER-801 recovers from freeness and coverage. No selected end or carrier equality decision is part of this admission.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (0)**: none (Rust-only, prose, or open obligation)
   - **Lean verification receipt**: `none`
@@ -1761,24 +1761,24 @@ Every claim assigned primarily to `dag/derivations/08_spine/` is documented belo
 
 ---
 
-### `DER-14100` · Floor minimality of U0 inside the 14-bill R1 comparison class C_left_tail across Type-witnessed apartness, symmetric partner relations, cycle-descent bundles, and unary word rewrites
+### `DER-14100` · Floor minimality of Unpointed inside the 14-bill R1 comparison class C_left_tail across Type-witnessed apartness, symmetric partner relations, cycle-descent bundles, and unary word rewrites
 
-- **Code**: `LEFT-TAIL-STAGE1-U0-MINIMALITY` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_AND_RUST_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`
+- **Code**: `LEFT-TAIL-STAGE1-Unpointed-MINIMALITY` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_AND_RUST_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`
 - **1. Statement and Terms (`holds_on`)**:
-  In fm/lean/WitnessedDifference/LeftTailMinimality.lean (formal distinction and structural obstruction only; imports OrientationPrice, ApartnessFibres, and FirstThings; dependencies within propext and Quot.sound): extends DER-804's yardstick to an explicit 14-bill R1 comparison class C_left_tail (LeftTailCandidate in Lean, LeftTailBill in Rust) ordered by (twonessRank, extraPrice) with three-way constructive verdict (refutedCountermodel, requiresChoicePrice, constructivelyInterprets). Candidate 1: W0Prop X plus TypeTight matches Nonempty (Ends X) (u0_gives_w0Prop_and_tight, w0Prop_tight_gives_ends, w0Prop_iff_ends_with_tight), while finite models on Tri (size 3) and Bool x Bool (size 4) satisfy W0Prop and W0Type yet refute TypeTight and Nonempty (Ends X) (cand1_tri_countermodel, cand1_four_point_countermodel); W0Type X induces an unchosen Bool readout (w0Type_induces_bool_readout), so equipping every U0 with W0Type implies UniqueChoiceBool (w0Type_on_u0_implies_uniqueChoiceBool), and any witnessed TypeApart pair forces two distinct points in S0_lean_core_host (typeApart_witness_forces_two). Candidate 2: RelPartner X plus PartnerUnique and FunctionalPartner (or DecidableEq X with PartnerUnique) recovers Ends X (relPartner_func_gives_ends, relPartner_unique_decidable_gives_ends), uniform Type-valued reconstruction from RelPartner plus PartnerUnique extracts UniqueChoiceBool (partnerUnique_uniform_ends_implies_uniqueChoiceBool), and K_{1,2} on Tri and K_{2,2} on Bool x Bool satisfy RelPartner and refute PartnerUnique and Ends X (cand2_tri_star_countermodel, cand2_k22_countermodel). Candidate 3: GlobalSection over Cycle3 carries Ends iff cycle flip holonomy has even parity (cycle3_sections_ends_iff_even_holonomy), and the twisted bundle (false, false, true) has zero global sections (cand3_twisted_cycle3_no_sections). Candidate 4: Unit has at most one mark (unit_mark_atMostOne), List Unit embeds Bool via lengths 0 and 1 yet lacks Ends (word1_borrows_two, word1_has_no_ends), absorbing/growing/full-swap rules fail freeness or two-word orbit coverage (cand4_absorbing_not_free, cand4_growing_no_two_cover, cand4_full_swap_fixes_empty), and an invariant two-word pair recovers Ends (twoWord_orbit_gives_ends). Candidate 5: across all 13 definite-verdict bills (c != .cand2PartnerUnique), interpretsU0 c matches c.verdict = .constructivelyInterprets (interpretsU0_iff), and among constructively U0-interpreting bills u0Floor and u0FieldEliminated (DER-801) achieve minimal cost (1, 0) while zero twonessRank = 0 bills interpret U0 (u0_minimal_in_c_left_tail), establishing that U0_free_single_orbit on OWE-203 is needed inside C_left_tail while OWE-05 remains open.
+  In fm/lean/WitnessedDifference/LeftTailMinimality.lean (formal distinction and structural obstruction only; imports OrientationPrice, ApartnessFibres, and FirstThings; dependencies within propext and Quot.sound): extends DER-804's yardstick to an explicit 14-bill R1 comparison class C_left_tail (LeftTailCandidate in Lean, LeftTailBill in Rust) ordered by (twonessRank, extraPrice) with three-way constructive verdict (refutedCountermodel, requiresChoicePrice, constructivelyInterprets). Candidate 1: W0Prop X plus TypeTight matches Nonempty (Ends X) (u0_gives_w0Prop_and_tight, w0Prop_tight_gives_ends, w0Prop_iff_ends_with_tight), while finite models on Tri (size 3) and Bool x Bool (size 4) satisfy W0Prop and W0Type yet refute TypeTight and Nonempty (Ends X) (cand1_tri_countermodel, cand1_four_point_countermodel); W0Type X induces an unchosen Bool readout (w0Type_induces_bool_readout), so equipping every Unpointed with W0Type implies UniqueChoiceBool (w0Type_on_u0_implies_uniqueChoiceBool), and any witnessed TypeApart pair forces two distinct points in S0_lean_core_host (typeApart_witness_forces_two). Candidate 2: RelPartner X plus PartnerUnique and FunctionalPartner (or DecidableEq X with PartnerUnique) recovers Ends X (relPartner_func_gives_ends, relPartner_unique_decidable_gives_ends), uniform Type-valued reconstruction from RelPartner plus PartnerUnique extracts UniqueChoiceBool (partnerUnique_uniform_ends_implies_uniqueChoiceBool), and K_{1,2} on Tri and K_{2,2} on Bool x Bool satisfy RelPartner and refute PartnerUnique and Ends X (cand2_tri_star_countermodel, cand2_k22_countermodel). Candidate 3: GlobalSection over Cycle3 carries Ends iff cycle flip holonomy has even parity (cycle3_sections_ends_iff_even_holonomy), and the twisted bundle (false, false, true) has zero global sections (cand3_twisted_cycle3_no_sections). Candidate 4: Unit has at most one mark (unit_mark_atMostOne), List Unit embeds Bool via lengths 0 and 1 yet lacks Ends (word1_borrows_two, word1_has_no_ends), absorbing/growing/full-swap rules fail freeness or two-word orbit coverage (cand4_absorbing_not_free, cand4_growing_no_two_cover, cand4_full_swap_fixes_empty), and an invariant two-word pair recovers Ends (twoWord_orbit_gives_ends). Candidate 5: across all 13 definite-verdict bills (c != .cand2PartnerUnique), interpretsU0 c matches c.verdict = .constructivelyInterprets (interpretsU0_iff), and among constructively Unpointed-interpreting bills u0Floor and u0FieldEliminated (DER-801) achieve minimal cost (1, 0) while zero twonessRank = 0 bills interpret Unpointed (u0_minimal_in_c_left_tail), establishing that U0_free_single_orbit on OWE-203 is needed inside C_left_tail while OWE-05 remains open.
   *Terms required*: `S0_lean_core_host`.
 - **2. Input Nodes and Typed Edges**:
   - `OWE-01` (`OWED`) via `supplies_terms` (supplies an explicit term or model condition that must hold between the parties for the target result to count) — *Supplies Lean 4.33.0 core types, inductive definitions, equality, quotients, propext, and Quot.sound.*
-  - `DER-800` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *Provides U0 and Ends definitions used across Candidates 1 through 5 in C_left_tail.*
+  - `DER-800` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *Provides Unpointed and Ends definitions used across Candidates 1 through 5 in C_left_tail.*
   - `DER-801` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *Provides involution elimination on free single-orbit swap maps for u0FieldEliminated in C_left_tail.*
   - `DER-802` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *Provides orient and localBill equivalence for orientedInitial in C_left_tail.*
-  - `DER-803` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *Provides UniqueChoiceBool orientation pricing applied to W0Type readout extraction on U0.*
+  - `DER-803` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *Provides UniqueChoiceBool orientation pricing applied to W0Type readout extraction on Unpointed.*
   - `DER-804` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Extends the C1 yardstick discipline to the explicit nine-candidate C_left_tail bill syntax and cost order.*
   - `DER-805` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Extends tightness recovery from Prop apartness to Type-witnessed W0Prop and W0Type bills.*
   - `DER-806` (`DERIVED`) via `extends_to` (provides an upstream formulation or theorem that discharges, generalizes, or extends the obligation on the stated domain) — *Extends the four-point non-tight apartness fibre countermodel to W0Prop, W0Type, and K_{2,2} partner relations.*
   - `DER-9143` (`DERIVED`) via `derives` (provides a verified upstream theorem or finite construction used as a premise in the derivation) — *Uses TwoPointCarrier and inscription underdetermination alongside Candidate 4 unary word rewrite censuses.*
 - **3. Argument, Construction, or Counterexample**:
-  Constructed and checked in Lean module `WitnessedDifference.LeftTailMinimality` (`fm/lean/WitnessedDifference/LeftTailMinimality.lean`) and Rust implementation `code/rust/math/information_theory/information/left_tail_stage1.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: In fm/lean/WitnessedDifference/LeftTailMinimality.lean (formal distinction and structural obstruction only; imports OrientationPrice, ApartnessFibres, and FirstThings; dependencies within propext and Quot.sound): extends DER-804's yardstick to an explicit 14-bill R1 comparison class C_left_tail (LeftTailCandidate in Lean, LeftTailBill in Rust) ordered by (twonessRank, extraPrice) with three-way constructive verdict (refutedCountermodel, requiresChoicePrice, constructivelyInterprets). Candidate 1: W0Prop X plus TypeTight matches Nonempty (Ends X) (u0_gives_w0Prop_and_tight, w0Prop_tight_gives_ends, w0Prop_iff_ends_with_tight), while finite models on Tri (size 3) and Bool x Bool (size 4) satisfy W0Prop and W0Type yet refute TypeTight and Nonempty (Ends X) (cand1_tri_countermodel, cand1_four_point_countermodel); W0Type X induces an unchosen Bool readout (w0Type_induces_bool_readout), so equipping every U0 with W0Type implies UniqueChoiceBool (w0Type_on_u0_implies_uniqueChoiceBool), and any witnessed TypeApart pair forces two distinct points in S0_lean_core_host (typeApart_witness_forces_two). Candidate 2: RelPartner X plus PartnerUnique and FunctionalPartner (or DecidableEq X with PartnerUnique) recovers Ends X (relPartner_func_gives_ends, relPartner_unique_decidable_gives_ends), uniform Type-valued reconstruction from RelPartner plus PartnerUnique extracts UniqueChoiceBool (partnerUnique_uniform_ends_implies_uniqueChoiceBool), and K_{1,2} on Tri and K_{2,2} on Bool x Bool satisfy RelPartner and refute PartnerUnique and Ends X (cand2_tri_star_countermodel, cand2_k22_countermodel). Candidate 3: GlobalSection over Cycle3 carries Ends iff cycle flip holonomy has even parity (cycle3_sections_ends_iff_even_holonomy), and the twisted bundle (false, false, true) has zero global sections (cand3_twisted_cycle3_no_sections). Candidate 4: Unit has at most one mark (unit_mark_atMostOne), List Unit embeds Bool via lengths 0 and 1 yet lacks Ends (word1_borrows_two, word1_has_no_ends), absorbing/growing/full-swap rules fail freeness or two-word orbit coverage (cand4_absorbing_not_free, cand4_growing_no_two_cover, cand4_full_swap_fixes_empty), and an invariant two-word pair recovers Ends (twoWord_orbit_gives_ends). Candidate 5: across all 13 definite-verdict bills (c != .cand2PartnerUnique), interpretsU0 c matches c.verdict = .constructivelyInterprets (interpretsU0_iff), and among constructively U0-interpreting bills u0Floor and u0FieldEliminated (DER-801) achieve minimal cost (1, 0) while zero twonessRank = 0 bills interpret U0 (u0_minimal_in_c_left_tail), establishing that U0_free_single_orbit on OWE-203 is needed inside C_left_tail while OWE-05 remains open.
+  Constructed and checked in Lean module `WitnessedDifference.LeftTailMinimality` (`fm/lean/WitnessedDifference/LeftTailMinimality.lean`) and Rust implementation `code/rust/math/information_theory/information/left_tail_stage1.rs`. The derivation proceeds constructively from the stated `holds_on` terms (`S0_lean_core_host`) and upstream inputs without `Classical.choice` or `sorryAx`: In fm/lean/WitnessedDifference/LeftTailMinimality.lean (formal distinction and structural obstruction only; imports OrientationPrice, ApartnessFibres, and FirstThings; dependencies within propext and Quot.sound): extends DER-804's yardstick to an explicit 14-bill R1 comparison class C_left_tail (LeftTailCandidate in Lean, LeftTailBill in Rust) ordered by (twonessRank, extraPrice) with three-way constructive verdict (refutedCountermodel, requiresChoicePrice, constructivelyInterprets). Candidate 1: W0Prop X plus TypeTight matches Nonempty (Ends X) (u0_gives_w0Prop_and_tight, w0Prop_tight_gives_ends, w0Prop_iff_ends_with_tight), while finite models on Tri (size 3) and Bool x Bool (size 4) satisfy W0Prop and W0Type yet refute TypeTight and Nonempty (Ends X) (cand1_tri_countermodel, cand1_four_point_countermodel); W0Type X induces an unchosen Bool readout (w0Type_induces_bool_readout), so equipping every Unpointed with W0Type implies UniqueChoiceBool (w0Type_on_u0_implies_uniqueChoiceBool), and any witnessed TypeApart pair forces two distinct points in S0_lean_core_host (typeApart_witness_forces_two). Candidate 2: RelPartner X plus PartnerUnique and FunctionalPartner (or DecidableEq X with PartnerUnique) recovers Ends X (relPartner_func_gives_ends, relPartner_unique_decidable_gives_ends), uniform Type-valued reconstruction from RelPartner plus PartnerUnique extracts UniqueChoiceBool (partnerUnique_uniform_ends_implies_uniqueChoiceBool), and K_{1,2} on Tri and K_{2,2} on Bool x Bool satisfy RelPartner and refute PartnerUnique and Ends X (cand2_tri_star_countermodel, cand2_k22_countermodel). Candidate 3: GlobalSection over Cycle3 carries Ends iff cycle flip holonomy has even parity (cycle3_sections_ends_iff_even_holonomy), and the twisted bundle (false, false, true) has zero global sections (cand3_twisted_cycle3_no_sections). Candidate 4: Unit has at most one mark (unit_mark_atMostOne), List Unit embeds Bool via lengths 0 and 1 yet lacks Ends (word1_borrows_two, word1_has_no_ends), absorbing/growing/full-swap rules fail freeness or two-word orbit coverage (cand4_absorbing_not_free, cand4_growing_no_two_cover, cand4_full_swap_fixes_empty), and an invariant two-word pair recovers Ends (twoWord_orbit_gives_ends). Candidate 5: across all 13 definite-verdict bills (c != .cand2PartnerUnique), interpretsU0 c matches c.verdict = .constructivelyInterprets (interpretsU0_iff), and among constructively Unpointed-interpreting bills u0Floor and u0FieldEliminated (DER-801) achieve minimal cost (1, 0) while zero twonessRank = 0 bills interpret Unpointed (u0_minimal_in_c_left_tail), establishing that U0_free_single_orbit on OWE-203 is needed inside C_left_tail while OWE-05 remains open.
 - **4. Named Theorems, Executable Checks, and Receipts**:
   - **Lean 4.33.0 declarations (35)**: `no_ends_of_three_distinct`, `unit_has_no_ends`, `tri_has_no_ends`, `boolProd_has_no_ends`, `ends_forces_two`, `typeApart_witness_forces_two`, `u0_gives_w0Prop_and_tight`, `w0Prop_tight_gives_ends`, `w0Prop_iff_ends_with_tight`, `cand1_tri_countermodel`, `cand1_four_point_countermodel`, `w0Type_induces_bool_readout`, `w0Type_on_u0_implies_uniqueChoiceBool`, `relPartner_forces_two`, `u0_gives_relPartner`, `relPartner_unique_two_point`, `relPartner_func_gives_ends`, `relPartner_unique_decidable_gives_ends`, `cand2_tri_star_countermodel`, `cand2_k22_countermodel`, `GlobalSection.ext`, `constBundle_sections_ends`, `cycle3_sections_ends_iff_even_holonomy`, `cand3_twisted_cycle3_no_sections`, `unit_mark_atMostOne`, ... (35 total declarations)
   - **Lean verification receipt**: `dag/derivations/08_spine/evidence/lean_receipts/wdp_left_tail_minimality_verification.json`
@@ -1814,7 +1814,7 @@ Every claim assigned primarily to `dag/derivations/08_spine/` is documented belo
 
 ---
 
-### `DER-14102` · Choice, global decidable-equality, and generic RelUndone schema prices on U0 families and global Z/2-equivariant selector separations
+### `DER-14102` · Choice, global decidable-equality, and generic RelUndone schema prices on Unpointed families and global Z/2-equivariant selector separations
 
 - **Code**: `LEFT-TAIL-STAGE1-CHOICE-PRINCIPLE-PRICES` · **Bucket**: `DERIVED` · **Status Detail**: `LEAN4_AND_RUST_VERIFIED` · **Holds On (`holds_on`)**: `S0_lean_core_host`
 - **1. Statement and Terms (`holds_on`)**:

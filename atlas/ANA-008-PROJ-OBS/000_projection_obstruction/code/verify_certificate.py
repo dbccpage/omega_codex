@@ -34,7 +34,7 @@ _LEDGER_ROW = re.compile(r"^\|\s*`?([A-Z](?:\d+[A-Za-z0-9\-]*|-[A-Z][A-Z0-9\-]*)
 
 
 def _claims_from_ledger() -> set[str]:
-    ledger = Path(__file__).resolve().parents[1] / "projection_obstruction_claim_ledger.md"
+    ledger = Path(__file__).resolve().parents[1] / "paper_claim_ledger.md"
     if not ledger.is_file():
         raise FileNotFoundError(f"claim ledger required for verification: {ledger}")
     ids = {cid for cid in _LEDGER_ROW.findall(ledger.read_text(encoding="utf-8"))
@@ -295,11 +295,11 @@ REQUIRED_SOURCE_PATHS = {
 # it in the inventory meant a stray file dropped at that name would be
 # silently hashed into the publication surface.
 REQUIRED_PUBLICATION_PATHS = {
-    "projection_obstruction.md",
-    "projection_obstruction_claim_ledger.md",
+    "paper.md",
+    "paper_claim_ledger.md",
     # 2026-09-03: the machine-readable ledger is now bound by the receipt.
-    "projection_obstruction_claim_ledger.yaml",
-    "projection_obstruction_change_log.md",
+    "paper_claim_ledger.yaml",
+    "paper_change_log.md",
     # 2026-09-03: bound because the scope-fence receipt reads it.
     "README.md",
     "docs/claim_dependencies.json",
@@ -371,7 +371,7 @@ def _unique_identity_fields(pairs: list[tuple[str, Any]]) -> dict[str, Any]:
 
 
 def _verify_identity_header(package_root: Path, identity: dict[str, Any]) -> None:
-    source = (package_root / "projection_obstruction.md").read_text(encoding="utf-8")
+    source = (package_root / "paper.md").read_text(encoding="utf-8")
     end = source.find("</div>")
     if end == -1:
         raise ValueError("canonical manuscript header is missing")
@@ -654,7 +654,7 @@ def verify_document(data: Any, package_root: Path) -> list[str]:
         errors.append("promotion_eligible must be false")
 
     root = package_root.resolve()
-    pub_root = root if (root / "projection_obstruction.md").exists() else root.parent
+    pub_root = root if (root / "paper.md").exists() else root.parent
     # 2026-08-31: requirements are no longer filtered to files that exist.
     # A required-but-missing file now FAILS verification (reported twice, by
     # design: once as an inventory omission if the certificate also lacks it,

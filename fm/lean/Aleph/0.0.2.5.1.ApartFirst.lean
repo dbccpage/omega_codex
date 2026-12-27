@@ -54,16 +54,16 @@ theorem tight_pair_gives_ends {X : Type} (P : Pair X) (tight : Tight P) :
   · obtain ⟨a, cover⟩ := P.oneOrbit
     exact ⟨a, fun x => (cover x).imp (tight _ _) (tight _ _)⟩
 
-def U0.apartSignature (p : Unnamed.U0) : Signature p.H :=
+def Unpointed.apartSignature (p : Unnamed.Unpointed) : Signature p.H :=
   ⟨fun x y => y = p.ends.swap x,
     fun x h => p.ends.free x h.symm,
     fun x _ h => by rw [h, p.ends.invol]⟩
 
 /-- A covered partner graph gives an apartness-first presentation, including
 cotransitivity and tightness. Case analysis here produces propositions. -/
-theorem single_orbit_apart (p : Unnamed.U0) :
-    Cotrans (U0.apartSignature p).apart ∧
-    ∃ P : Pair p.H, P.toSignature = U0.apartSignature p ∧ Tight P := by
+theorem single_orbit_apart (p : Unnamed.Unpointed) :
+    Cotrans (Unpointed.apartSignature p).apart ∧
+    ∃ P : Pair p.H, P.toSignature = Unpointed.apartSignature p ∧ Tight P := by
   have cover (x z : p.H) : z = x ∨ z = p.ends.swap x := by
     obtain ⟨a, ha⟩ := p.ends.oneOrbit
     rcases ha x with ex | ex
@@ -71,7 +71,7 @@ theorem single_orbit_apart (p : Unnamed.U0) :
       exact ha z
     · rw [ex, p.ends.invol]
       exact (ha z).symm
-  have tight (x y : p.H) (h : Same (U0.apartSignature p) x y) : x = y :=
+  have tight (x y : p.H) (h : Same (Unpointed.apartSignature p) x y) : x = y :=
     (cover x y).elim Eq.symm (fun e => False.elim (h e))
   refine ⟨?_, ?_⟩
   · intro x y h z
@@ -80,7 +80,7 @@ theorem single_orbit_apart (p : Unnamed.U0) :
     · subst z
       exact Or.inr h
     · exact Or.inl e
-  · refine ⟨⟨U0.apartSignature p, p.ends.swap, ?_, fun _ => rfl, ?_⟩, rfl, tight⟩
+  · refine ⟨⟨Unpointed.apartSignature p, p.ends.swap, ?_, fun _ => rfl, ?_⟩, rfl, tight⟩
     · intro x
       change ¬ (x = p.ends.swap (p.ends.swap (p.ends.swap x)))
       rw [p.ends.invol]
@@ -89,10 +89,10 @@ theorem single_orbit_apart (p : Unnamed.U0) :
       refine ⟨a, fun x => (ha x).imp ?_ ?_⟩
       · intro e
         rw [e]
-        exact (U0.apartSignature p).irrefl a
+        exact (Unpointed.apartSignature p).irrefl a
       · intro e
         rw [e]
-        exact (U0.apartSignature p).irrefl (p.ends.swap a)
+        exact (Unpointed.apartSignature p).irrefl (p.ends.swap a)
 
 theorem observer_cotransitivity_price :
     (∀ (X R : Type) (O : DiffObs X R), Cotrans (obsApart O)) ↔ WLEM :=
@@ -115,10 +115,10 @@ theorem restricted_forcing_can_be_stronger :
   obtain ⟨P, hb, ht⟩ := bill_leaves_open.2
   exact hall P hb ht
 
-def HasUniqueMapsOn (C : Catalog U0) (p : U0) : Prop :=
+def HasUniqueMapsOn (C : Catalog Unpointed) (p : Unpointed) : Prop :=
   ∀ i : C.Index, ∃ f : MapClass p (C.object i), ∀ g, g = f
 
-theorem relative_unique_map_class (C : Catalog U0) (p : U0) [DecidableEq p.H] :
+theorem relative_unique_map_class (C : Catalog Unpointed) (p : Unpointed) [DecidableEq p.H] :
     HasUniqueMapsOn C p :=
   fun i => unique_map_class p (C.object i)
 

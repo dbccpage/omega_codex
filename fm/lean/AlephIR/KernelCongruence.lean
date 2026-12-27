@@ -5,7 +5,7 @@ AuthorityEffect: None.
 
 Formalizes the corrected content of research nuggets RN-004/RN-005 and the
 finite witnesses behind RN-006, RN-008 and the RN-010 countermodel, as
-integrated into `atlas/ANA-000-ONE-ALEPH` (claim rows RN-004a/RN-004b/
+integrated into `atlas/ANA-000-ALEPH` (claim rows RN-004a/RN-004b/
 RN-004c, RN-005, RN-006, RN-008, RN-010, RN-010-C).
 
 Terms, stated once and used throughout:

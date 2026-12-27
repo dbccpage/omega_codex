@@ -1,4 +1,4 @@
-﻿[
+[
   {
     "claim_id": "IK-CLM-0001",
     "paper": "Communication bound",
@@ -712,11 +712,11 @@
     "paper": "LGGR I",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/paper_claim_ledger.md",
         "line": 53
       },
       {
-        "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/paper.md",
         "line": 257
       }
     ],
@@ -781,11 +781,11 @@
     "paper": "LGGR I",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/paper_claim_ledger.md",
         "line": 63
       },
       {
-        "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/paper.md",
         "line": 266
       }
     ],
@@ -871,11 +871,11 @@
     "paper": "LGGR I",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/paper_claim_ledger.md",
         "line": 65
       },
       {
-        "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/paper.md",
         "line": 268
       }
     ],
@@ -964,11 +964,11 @@
     "paper": "LGGR I",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/paper_claim_ledger.md",
         "line": 111
       },
       {
-        "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/paper.md",
         "line": 368
       }
     ],
@@ -1048,11 +1048,11 @@
     "paper": "LGGR I",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/paper_claim_ledger.md",
         "line": 73
       },
       {
-        "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/lggr_i_evaluated_path_kernels.md",
+        "path": "atlas/archive/100_lggr/010_lggr_i_evaluated_path_kernels/paper.md",
         "line": 389
       }
     ],
@@ -1115,11 +1115,11 @@
     "paper": "LGGR II",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/lggr_ii_organizational_gluing_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/paper_claim_ledger.md",
         "line": 18
       },
       {
-        "path": "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/lggr_ii_organizational_gluing.md",
+        "path": "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/paper.md",
         "line": 103
       }
     ],
@@ -1184,11 +1184,11 @@
     "paper": "LGGR II",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/lggr_ii_organizational_gluing_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/paper_claim_ledger.md",
         "line": 23
       },
       {
-        "path": "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/lggr_ii_organizational_gluing.md",
+        "path": "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/paper.md",
         "line": 187
       }
     ],
@@ -1253,11 +1253,11 @@
     "paper": "LGGR II",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/lggr_ii_organizational_gluing_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/paper_claim_ledger.md",
         "line": 24
       },
       {
-        "path": "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/lggr_ii_organizational_gluing.md",
+        "path": "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/paper.md",
         "line": 196
       }
     ],
@@ -1340,11 +1340,11 @@
     "paper": "LGGR II",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/lggr_ii_organizational_gluing_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/paper_claim_ledger.md",
         "line": 25
       },
       {
-        "path": "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/lggr_ii_organizational_gluing.md",
+        "path": "atlas/archive/100_lggr/020_lggr_ii_organizational_gluing/paper.md",
         "line": 239
       }
     ],
@@ -1416,11 +1416,11 @@
     "paper": "LGGR III",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/lggr_iii_epk_gtla_overlay_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/paper_claim_ledger.md",
         "line": 25
       },
       {
-        "path": "atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/lggr_iii_epk_gtla_overlay.md",
+        "path": "atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/paper.md",
         "line": 253
       }
     ],
@@ -1487,11 +1487,11 @@
     "paper": "LGGR III",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/lggr_iii_epk_gtla_overlay_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/paper_claim_ledger.md",
         "line": 27
       },
       {
-        "path": "atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/lggr_iii_epk_gtla_overlay.md",
+        "path": "atlas/archive/100_lggr/030_lggr_iii_epk_gtla_overlay/paper.md",
         "line": 278
       }
     ],
@@ -1558,11 +1558,11 @@
     "paper": "LGGR IV",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/paper_claim_ledger.md",
         "line": 13
       },
       {
-        "path": "atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative.md",
+        "path": "atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/paper.md",
         "line": 61
       }
     ],
@@ -1627,11 +1627,11 @@
     "paper": "LGGR IV",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/paper_claim_ledger.md",
         "line": 14
       },
       {
-        "path": "atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative.md",
+        "path": "atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/paper.md",
         "line": 82
       }
     ],
@@ -1695,11 +1695,11 @@
     "paper": "LGGR IV",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/paper_claim_ledger.md",
         "line": 19
       },
       {
-        "path": "atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative.md",
+        "path": "atlas/archive/100_lggr/040_lggr_iv_finite_presentations_completion_relative/paper.md",
         "line": 282
       }
     ],
@@ -1765,11 +1765,11 @@
     "paper": "LGGR V",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/lggr_v_local_green_global_red_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/paper_claim_ledger.md",
         "line": 72
       },
       {
-        "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/lggr_v_local_green_global_red.md",
+        "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/paper.md",
         "line": 59
       }
     ],
@@ -1840,11 +1840,11 @@
     "paper": "LGGR V",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/lggr_v_local_green_global_red_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/paper_claim_ledger.md",
         "line": 73
       },
       {
-        "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/lggr_v_local_green_global_red.md",
+        "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/paper.md",
         "line": 95
       }
     ],
@@ -1915,11 +1915,11 @@
     "paper": "LGGR V",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/lggr_v_local_green_global_red_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/paper_claim_ledger.md",
         "line": 75
       },
       {
-        "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/lggr_v_local_green_global_red.md",
+        "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/paper.md",
         "line": 76
       }
     ],
@@ -1999,11 +1999,11 @@
     "paper": "LGGR V",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/lggr_v_local_green_global_red_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/paper_claim_ledger.md",
         "line": 78
       },
       {
-        "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/lggr_v_local_green_global_red.md",
+        "path": "atlas/archive/100_lggr/050_lggr_v_local_green_global_red/paper.md",
         "line": 108
       }
     ],
@@ -2097,11 +2097,11 @@
     "paper": "LGGR VI",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lggr_vi_nonlinear_aggregation_and_adjoint_probing_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/paper_claim_ledger.md",
         "line": 9
       },
       {
-        "path": "atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lggr_vi_nonlinear_aggregation_and_adjoint_probing.md",
+        "path": "atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/paper.md",
         "line": 66
       }
     ],
@@ -2166,11 +2166,11 @@
     "paper": "LGGR VI",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lggr_vi_nonlinear_aggregation_and_adjoint_probing_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/paper_claim_ledger.md",
         "line": 12
       },
       {
-        "path": "atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lggr_vi_nonlinear_aggregation_and_adjoint_probing.md",
+        "path": "atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/paper.md",
         "line": 132
       }
     ],
@@ -2241,11 +2241,11 @@
     "paper": "LGGR VI",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lggr_vi_nonlinear_aggregation_and_adjoint_probing_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/paper_claim_ledger.md",
         "line": 14
       },
       {
-        "path": "atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lggr_vi_nonlinear_aggregation_and_adjoint_probing.md",
+        "path": "atlas/archive/100_lggr/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/paper.md",
         "line": 193
       }
     ],
@@ -2313,11 +2313,11 @@
     "paper": "LGGR VII",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/lggr_vii_projection_residuals_and_witness_composition_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/paper_claim_ledger.md",
         "line": 9
       },
       {
-        "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/lggr_vii_projection_residuals_and_witness_composition.md",
+        "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/paper.md",
         "line": 37
       }
     ],
@@ -2386,11 +2386,11 @@
     "paper": "LGGR VII",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/lggr_vii_projection_residuals_and_witness_composition_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/paper_claim_ledger.md",
         "line": 11
       },
       {
-        "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/lggr_vii_projection_residuals_and_witness_composition.md",
+        "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/paper.md",
         "line": 45
       }
     ],
@@ -2459,11 +2459,11 @@
     "paper": "LGGR VII",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/lggr_vii_projection_residuals_and_witness_composition_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/paper_claim_ledger.md",
         "line": 16
       },
       {
-        "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/lggr_vii_projection_residuals_and_witness_composition.md",
+        "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/paper.md",
         "line": 64
       }
     ],
@@ -2533,11 +2533,11 @@
     "paper": "LGGR VII",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/lggr_vii_projection_residuals_and_witness_composition_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/paper_claim_ledger.md",
         "line": 20
       },
       {
-        "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/lggr_vii_projection_residuals_and_witness_composition.md",
+        "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/paper.md",
         "line": 95
       }
     ],
@@ -2609,7 +2609,7 @@
     "paper": "LGGR VII",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/lggr_vii_projection_residuals_and_witness_composition.md",
+        "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/paper.md",
         "line": 99
       }
     ],
@@ -2676,11 +2676,11 @@
     "paper": "LGGR VII",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/lggr_vii_projection_residuals_and_witness_composition_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/paper_claim_ledger.md",
         "line": 21
       },
       {
-        "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/lggr_vii_projection_residuals_and_witness_composition.md",
+        "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/paper.md",
         "line": 107
       }
     ],
@@ -2755,11 +2755,11 @@
     "paper": "LGGR VII",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/lggr_vii_projection_residuals_and_witness_composition_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/paper_claim_ledger.md",
         "line": 22
       },
       {
-        "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/lggr_vii_projection_residuals_and_witness_composition.md",
+        "path": "atlas/archive/100_lggr/070_lggr_vii_projection_residuals_and_witness_composition/paper.md",
         "line": 111
       }
     ],
@@ -2834,11 +2834,11 @@
     "paper": "LGGR VIII",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/lggr_viii_online_streaming_discovery_and_runtime_gluing_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/paper_claim_ledger.md",
         "line": 9
       },
       {
-        "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/lggr_viii_online_streaming_discovery_and_runtime_gluing.md",
+        "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/paper.md",
         "line": 45
       }
     ],
@@ -2908,11 +2908,11 @@
     "paper": "LGGR VIII",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/lggr_viii_online_streaming_discovery_and_runtime_gluing_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/paper_claim_ledger.md",
         "line": 15
       },
       {
-        "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/lggr_viii_online_streaming_discovery_and_runtime_gluing.md",
+        "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/paper.md",
         "line": 95
       }
     ],
@@ -2981,11 +2981,11 @@
     "paper": "LGGR VIII",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/lggr_viii_online_streaming_discovery_and_runtime_gluing_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/paper_claim_ledger.md",
         "line": 19
       },
       {
-        "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/lggr_viii_online_streaming_discovery_and_runtime_gluing.md",
+        "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/paper.md",
         "line": 177
       }
     ],
@@ -3056,11 +3056,11 @@
     "paper": "LGGR VIII",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/lggr_viii_online_streaming_discovery_and_runtime_gluing_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/paper_claim_ledger.md",
         "line": 20
       },
       {
-        "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/lggr_viii_online_streaming_discovery_and_runtime_gluing.md",
+        "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/paper.md",
         "line": 181
       }
     ],
@@ -3127,11 +3127,11 @@
     "paper": "LGGR VIII",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/lggr_viii_online_streaming_discovery_and_runtime_gluing_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/paper_claim_ledger.md",
         "line": 21
       },
       {
-        "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/lggr_viii_online_streaming_discovery_and_runtime_gluing.md",
+        "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/paper.md",
         "line": 147
       }
     ],
@@ -3194,11 +3194,11 @@
     "paper": "LGGR VIII",
     "source_locations": [
       {
-        "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/lggr_viii_online_streaming_discovery_and_runtime_gluing_claim_ledger.md",
+        "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/paper_claim_ledger.md",
         "line": 22
       },
       {
-        "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/lggr_viii_online_streaming_discovery_and_runtime_gluing.md",
+        "path": "atlas/archive/100_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/paper.md",
         "line": 163
       }
     ],

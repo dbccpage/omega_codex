@@ -1,7 +1,7 @@
 import Aleph.«0.0.2.0.1.OccurrenceSupport»
 import Aleph.«0.2.5.0.8.FourStartingPoints»
 import Aleph.«1.2.0.0.6.NoOutside»
-import Aleph.«0.2.4.0.22.U0Beginning»
+import Aleph.«0.2.4.0.22.Beginning»
 import Aleph.«0.3.5.0.3.KeepEndorsement»
 import Aleph.«0.2.5.0.3.ContextProgram»
 import Aleph.«0.3.4.0.0.LearnerRun»
@@ -110,9 +110,9 @@ theorem coat2_ne_of_local_refusal {V : Type} {r : V → V → Prop} {a b : V}
     (h : Positive r a b) (hn : Refusal r a) : a ≠ b :=
   (ne_of_status (P := fun z => r a z) h hn).symm
 
-/-- Coat 3 (`U0Beginning.distinctIfNoSelfMark` routed directly via `ne_of_status`). -/
+/-- Coat 3 (`Beginning.distinctIfNoSelfMark` routed directly via `ne_of_status`). -/
 theorem coat3_distinctIfNoSelfMark {Name : Type} {entry : Name → Name → Prop}
-    {i you : Name} (both : U0Beginning.Reciprocal entry i you)
+    {i you : Name} (both : Beginning.Reciprocal entry i you)
     (noSelfMark : ∀ name, ¬ entry name name) : i ≠ you :=
   coat1_irrefl_witness_ne noSelfMark both.1
 
@@ -158,30 +158,30 @@ theorem no_decoder_evidence_erasure {E : Type} {V : Type}
     ¬ ∃ decode : Nonempty E → V, ∀ e, decode (Eschaton.Evidence.support e) = query e :=
   Eschaton.Evidence.no_query_decoder query different
 
-/-- Instantiation 3 (`U0.KeepEndorsement`): joint release verdict cannot recover Tom's stance. -/
+/-- Instantiation 3 (`Unpointed.KeepEndorsement`): joint release verdict cannot recover Tom's stance. -/
 theorem no_decoder_u0_endorsement :
-    ¬ ∃ decode : Bool → Bool, ∀ h : U0.KeepEndorsement.History,
-      U0.KeepEndorsement.Filed h →
-        decode (U0.KeepEndorsement.joint 7 .privateReview h) =
-          U0.KeepEndorsement.stands ⟨.tom, 7, .privateReview⟩ h :=
-  U0.KeepEndorsement.joint_cannot_recover_tom
+    ¬ ∃ decode : Bool → Bool, ∀ h : Unpointed.KeepEndorsement.History,
+      Unpointed.KeepEndorsement.Filed h →
+        decode (Unpointed.KeepEndorsement.joint 7 .privateReview h) =
+          Unpointed.KeepEndorsement.stands ⟨.tom, 7, .privateReview⟩ h :=
+  Unpointed.KeepEndorsement.joint_cannot_recover_tom
 
-/-- Instantiation 4 (`OmegaCodex.U1.Genesis`): replayed passage readings cannot recover
+/-- Instantiation 4 (`OmegaCodex.Genesis.Genesis`): replayed passage readings cannot recover
 whether the peer was driven by a person on a fixed cue. -/
 theorem no_decoder_u1_sender_contact {V : Type}
-    (receiver tester : OmegaCodex.U1.LocalContactWarrant.Port) (cue slot : Bool)
-    (encode : (OmegaCodex.U1.FixedCueResponse.Grip Bool × OmegaCodex.U1.FixedCueResponse.Grip Bool) ×
-      (OmegaCodex.U1.FixedCueResponse.Grip Bool × OmegaCodex.U1.FixedCueResponse.Grip Bool) →
+    (receiver tester : OmegaCodex.Genesis.LocalContactWarrant.Port) (cue slot : Bool)
+    (encode : (OmegaCodex.Genesis.FixedCueResponse.Grip Bool × OmegaCodex.Genesis.FixedCueResponse.Grip Bool) ×
+      (OmegaCodex.Genesis.FixedCueResponse.Grip Bool × OmegaCodex.Genesis.FixedCueResponse.Grip Bool) →
       List PrimitivePassage.PEvent)
     (read : PrimitivePassage.PState → V) :
     ¬ OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt
         (fun run => read (PrimitivePassage.replayP
-          (encode (OmegaCodex.U1.FixedCueResponse.pool tester cue run))
+          (encode (OmegaCodex.Genesis.FixedCueResponse.pool tester cue run))
           PrimitivePassage.genesisP))
-        (fun run => OmegaCodex.U1.FixedCueResponse.driverAtPeer receiver
-          (OmegaCodex.U1.FixedCueResponse.inSlot run slot) = .person)
-        (OmegaCodex.U1.FixedCueResponse.genuine cue) :=
-  OmegaCodex.U1.Genesis.replay_cannot_identify_sender receiver tester cue slot encode read
+        (fun run => OmegaCodex.Genesis.FixedCueResponse.driverAtPeer receiver
+          (OmegaCodex.Genesis.FixedCueResponse.inSlot run slot) = .person)
+        (OmegaCodex.Genesis.FixedCueResponse.genuine cue) :=
+  OmegaCodex.Genesis.Genesis.replay_cannot_identify_sender receiver tester cue slot encode read
 
 /-- Instantiation 5 (`Paper001Contextual.swap_not_descends`): a projection that equates
 `(false, true)` and `(true, false)` cannot recover the first coordinate. -/
@@ -490,7 +490,7 @@ section MergeTheorem
 
 /-! ### Fiber 1: U1 Contact & Compiled Regime Closing -/
 
-open OmegaCodex.U1.LocalContactWarrant in
+open OmegaCodex.Genesis.LocalContactWarrant in
 /-- U1 Contact Fiber: both ports closing together at `live` is warranted jointly by the
 two-port panel `[.left, .right]` iff neither isolated grip fails to distinguish `alone p`,
 and an unmonitored single-port panel is refuted when the outside grip confuses `alone`. -/
@@ -505,19 +505,19 @@ theorem warrant_u1_contact_fiber {S : Type} (reading : Contacts → S) :
   exact ⟨hL.symm, hR.symm⟩
 
 /-- U1 Compiled Regime Fiber: panel equivalence `[false, true]` over two compiled U1
-regimes reduces to the joint collapsed class of both parties via `OmegaCodex.U1.Genesis.same_from_genesis`. -/
+regimes reduces to the joint collapsed class of both parties via `OmegaCodex.Genesis.Genesis.same_from_genesis`. -/
 theorem warrant_u1_compiled_regime_fiber {H L R : Type}
     (l r : Derivation.Regime)
     (leftPos : H → Fin l.data) (rightPos : H → Fin r.data)
     (leftIndex : H → L) (rightIndex : H → R) (pairing : L → R → Prop)
     (leftAct rightAct : H → Prop) (here : H) :
     let left := fun k =>
-      OmegaCodex.U1.GenesisPassage.positionView
-        (PrimitivePassage.replayP (OmegaCodex.U1.Genesis.program l)
+      OmegaCodex.Genesis.GenesisPassage.positionView
+        (PrimitivePassage.replayP (OmegaCodex.Genesis.Genesis.program l)
           PrimitivePassage.genesisP) (leftPos k)
     let right := fun k =>
-      OmegaCodex.U1.GenesisPassage.positionView
-        (PrimitivePassage.replayP (OmegaCodex.U1.Genesis.program r)
+      OmegaCodex.Genesis.GenesisPassage.positionView
+        (PrimitivePassage.replayP (OmegaCodex.Genesis.Genesis.program r)
           PrimitivePassage.genesisP) (rightPos k)
     let aligned := fun k => Eschaton.Encounter.RecognizedAt pairing (leftIndex k) (rightIndex k)
     Warrant [false, true] (fun b k => if b then right k else left k)
@@ -529,33 +529,33 @@ theorem warrant_u1_compiled_regime_fiber {H L R : Type}
   constructor
   · intro hw k ⟨hl, hr⟩
     refine hw k (fun b _ => ?_)
-    have hl' := ((OmegaCodex.U1.Genesis.same_from_genesis l (leftPos k) (leftPos here)).mpr hl).symm
-    have hr' := ((OmegaCodex.U1.Genesis.same_from_genesis r (rightPos k) (rightPos here)).mpr hr).symm
+    have hl' := ((OmegaCodex.Genesis.Genesis.same_from_genesis l (leftPos k) (leftPos here)).mpr hl).symm
+    have hr' := ((OmegaCodex.Genesis.Genesis.same_from_genesis r (rightPos k) (rightPos here)).mpr hr).symm
     cases b
     · exact hl'
     · exact hr'
   · intro h k heq
     have hl : Derivation.collapsed l (leftPos k).val (leftPos here).val :=
-      (OmegaCodex.U1.Genesis.same_from_genesis l (leftPos k) (leftPos here)).mp
+      (OmegaCodex.Genesis.Genesis.same_from_genesis l (leftPos k) (leftPos here)).mp
         (heq false (by decide)).symm
     have hr : Derivation.collapsed r (rightPos k).val (rightPos here).val :=
-      (OmegaCodex.U1.Genesis.same_from_genesis r (rightPos k) (rightPos here)).mp
+      (OmegaCodex.Genesis.Genesis.same_from_genesis r (rightPos k) (rightPos here)).mp
         (heq true (by decide)).symm
     exact h k ⟨hl, hr⟩
 
 /-! ### Fiber 2: U0 Endorsement Record & `Init`-only `DecisionMemory` -/
 
-open U0.KeepEndorsement in
+open Unpointed.KeepEndorsement in
 structure EndorsementEvent where
   day : Nat
   question : Question
   statement : Statement
 
-open U0.KeepEndorsement in
+open Unpointed.KeepEndorsement in
 def advanceRecord (h : History) (e : EndorsementEvent) : History :=
   (file h e.day e.question e.statement).getD h
 
-open U0.KeepEndorsement in
+open Unpointed.KeepEndorsement in
 def keepId : Option Entry → Option Nat
   | some ⟨id, _, _, .keep⟩ => some id
   | _ => none
@@ -563,19 +563,19 @@ def keepId : Option Entry → Option Nat
 /-- Retained endorsement summary without storing order-dependent stance accidents. -/
 structure EndorsementMemory where
   nextId : Nat
-  current : U0.KeepEndorsement.Question → Option Nat
+  current : Unpointed.KeepEndorsement.Question → Option Nat
 
-open U0.KeepEndorsement in
+open Unpointed.KeepEndorsement in
 def retainRecord (h : History) : EndorsementMemory :=
   ⟨h.length, fun q => keepId (latest q h)⟩
 
-open U0.KeepEndorsement in
+open Unpointed.KeepEndorsement in
 def acceptsMemory (m : EndorsementMemory) (e : EndorsementEvent) : Bool :=
   match e.statement with
   | .keep => true
   | .withdraw id => decide (m.current e.question = some id)
 
-open U0.KeepEndorsement in
+open Unpointed.KeepEndorsement in
 theorem acceptsMemory_iff_allowed (h : History) (e : EndorsementEvent) :
     acceptsMemory (retainRecord h) e = allowed e.question e.statement h := by
   rcases e with ⟨day, q, _ | id⟩
@@ -586,7 +586,7 @@ theorem acceptsMemory_iff_allowed (h : History) (e : EndorsementEvent) :
       rcases entry with ⟨eid, d, query, _ | cited⟩ <;>
         simp [acceptsMemory, retainRecord, allowed, old, keepId]
 
-open U0.KeepEndorsement in
+open Unpointed.KeepEndorsement in
 def updateMemory (m : EndorsementMemory) (e : EndorsementEvent) : EndorsementMemory :=
   if acceptsMemory m e then
     let id := match e.statement with
@@ -595,7 +595,7 @@ def updateMemory (m : EndorsementMemory) (e : EndorsementEvent) : EndorsementMem
     ⟨m.nextId + 1, fun q => if e.question = q then id else m.current q⟩
   else m
 
-open U0.KeepEndorsement in
+open Unpointed.KeepEndorsement in
 theorem retainRecord_advance (h : History) (e : EndorsementEvent) :
     retainRecord (advanceRecord h e) = updateMemory (retainRecord h) e := by
   unfold advanceRecord file updateMemory
@@ -615,7 +615,7 @@ theorem retainRecord_advance (h : History) (e : EndorsementEvent) :
       have diff : e.question ≠ q := fun hs => Bool.noConfusion (hq.symm.trans (decide_eq_true hs))
       simp [latest, diff]
 
-open U0.KeepEndorsement in
+open Unpointed.KeepEndorsement in
 private theorem reads_stance_eq (q : Question) (h : History) :
     ((retainRecord h).current q).isSome = stands q h := by
   cases old : latest q h with
@@ -623,17 +623,17 @@ private theorem reads_stance_eq (q : Question) (h : History) :
   | some entry =>
     rcases entry with ⟨id, d, p, _ | cited⟩ <;> simp [retainRecord, stands, old, keepId]
 
-open U0.KeepEndorsement in
+open Unpointed.KeepEndorsement in
 def bothStandMemory (take : Nat) (use : Use) (m : EndorsementMemory) : Bool :=
   (m.current ⟨.liv, take, use⟩).isSome && (m.current ⟨.tom, take, use⟩).isSome
 
-open U0.KeepEndorsement in
+open Unpointed.KeepEndorsement in
 theorem bothStandMemory_retainRecord (take : Nat) (use : Use) (h : History) :
     bothStandMemory take use (retainRecord h) = joint take use h := by
   simp [bothStandMemory, joint, reads_stance_eq]
 
 /-- U0 Record Commutation Lemma (`run_updates_commute` on endorsement records). -/
-theorem endorsement_run_updates_commute (h : U0.KeepEndorsement.History) (es : List EndorsementEvent) :
+theorem endorsement_run_updates_commute (h : Unpointed.KeepEndorsement.History) (es : List EndorsementEvent) :
     retainRecord (es.foldl advanceRecord h) = es.foldl updateMemory (retainRecord h) := by
   induction es generalizing h with
   | nil => rfl
@@ -643,21 +643,21 @@ theorem endorsement_run_updates_commute (h : U0.KeepEndorsement.History) (es : L
 
 /-- Equal `retainRecord` equivalence preserves future `joint` decisions across any finite
 sequence of filings. -/
-theorem equal_retain_preserves_future (take : Nat) (use : U0.KeepEndorsement.Use)
-    (es : List EndorsementEvent) {h₁ h₂ : U0.KeepEndorsement.History}
+theorem equal_retain_preserves_future (take : Nat) (use : Unpointed.KeepEndorsement.Use)
+    (es : List EndorsementEvent) {h₁ h₂ : Unpointed.KeepEndorsement.History}
     (hsame : retainRecord h₁ = retainRecord h₂) :
-    U0.KeepEndorsement.joint take use (es.foldl advanceRecord h₁) =
-      U0.KeepEndorsement.joint take use (es.foldl advanceRecord h₂) := by
+    Unpointed.KeepEndorsement.joint take use (es.foldl advanceRecord h₁) =
+      Unpointed.KeepEndorsement.joint take use (es.foldl advanceRecord h₂) := by
   rw [← bothStandMemory_retainRecord take use, ← bothStandMemory_retainRecord take use]
   rw [endorsement_run_updates_commute h₁ es, endorsement_run_updates_commute h₂ es, hsame]
 
 /-- Non-vacuous U0 Record `Warrant` fiber: whenever `retainRecord` matches `here`, every
 future filing sequence preserves `joint take use`. -/
-theorem warrant_u0_record_fiber (take : Nat) (use : U0.KeepEndorsement.Use)
-    (es : List EndorsementEvent) (here : U0.KeepEndorsement.History)
-    (hstand : U0.KeepEndorsement.joint take use (es.foldl advanceRecord here) = true) :
+theorem warrant_u0_record_fiber (take : Nat) (use : Unpointed.KeepEndorsement.Use)
+    (es : List EndorsementEvent) (here : Unpointed.KeepEndorsement.History)
+    (hstand : Unpointed.KeepEndorsement.joint take use (es.foldl advanceRecord here) = true) :
     Warrant [()] (fun _ h => retainRecord h)
-      (fun h => U0.KeepEndorsement.joint take use (es.foldl advanceRecord h) = true) here := by
+      (fun h => Unpointed.KeepEndorsement.joint take use (es.foldl advanceRecord h) = true) here := by
   intro h heq
   have hsame := heq () (by decide)
   rw [← equal_retain_preserves_future take use es hsame]
@@ -665,12 +665,12 @@ theorem warrant_u0_record_fiber (take : Nat) (use : U0.KeepEndorsement.Use)
 
 /-- Stance-bit-only panels lose withdrawal citations: explicit U0 outside-column control. -/
 theorem u0_stance_panel_loses_citation :
-    let liv : U0.KeepEndorsement.Question := ⟨.liv, 7, .privateReview⟩
-    let tom : U0.KeepEndorsement.Question := ⟨.tom, 7, .privateReview⟩
-    let agreed : U0.KeepEndorsement.History := [⟨1, 1, tom, .keep⟩, ⟨0, 1, liv, .keep⟩]
+    let liv : Unpointed.KeepEndorsement.Question := ⟨.liv, 7, .privateReview⟩
+    let tom : Unpointed.KeepEndorsement.Question := ⟨.tom, 7, .privateReview⟩
+    let agreed : Unpointed.KeepEndorsement.History := [⟨1, 1, tom, .keep⟩, ⟨0, 1, liv, .keep⟩]
     ¬ Warrant [true, false]
-        (fun b h => if b then U0.KeepEndorsement.stands liv h else U0.KeepEndorsement.stands tom h)
-        (fun h => U0.KeepEndorsement.allowed liv (.withdraw 0) h = true) agreed := by
+        (fun b h => if b then Unpointed.KeepEndorsement.stands liv h else Unpointed.KeepEndorsement.stands tom h)
+        (fun h => Unpointed.KeepEndorsement.allowed liv (.withdraw 0) h = true) agreed := by
   dsimp only
   apply warrant_refuted_by_outside_column _ _ _ (h₂ := [⟨1, 1, ⟨.liv, 7, .privateReview⟩, .keep⟩,
     ⟨0, 1, ⟨.tom, 7, .privateReview⟩, .keep⟩])
@@ -736,34 +736,34 @@ combines U1 two-port contact warrant, U0 `DecisionMemory` endorsement preservati
 stance-only citation countermodel), and CW mandated execution warrant (with outside-column
 `cw_unpinned_panel_loses_tip`, `relative_non_identification`, and `NoOutside.certC_ceiling`)
 under one `Warrant` kernel. -/
-theorem one_warrant_three_witnesses {S : Type} (reading : OmegaCodex.U1.LocalContactWarrant.Contacts → S)
-    (take : Nat) (use : U0.KeepEndorsement.Use) (es : List EndorsementEvent)
-    (hereU0 : U0.KeepEndorsement.History)
-    (hstandU0 : U0.KeepEndorsement.joint take use (es.foldl advanceRecord hereU0) = true)
+theorem one_warrant_three_witnesses {S : Type} (reading : OmegaCodex.Genesis.LocalContactWarrant.Contacts → S)
+    (take : Nat) (use : Unpointed.KeepEndorsement.Use) (es : List EndorsementEvent)
+    (hereU0 : Unpointed.KeepEndorsement.History)
+    (hstandU0 : Unpointed.KeepEndorsement.joint take use (es.foldl advanceRecord hereU0) = true)
     (expectedExecutor expectedTip : Nat) (hereCW : MandateRecord)
     (hokCW : mandateValid expectedExecutor expectedTip hereCW = true) :
     -- Witness 1 (U1 Contact)
-    (Warrant [.left, .right] (fun p c => OmegaCodex.U1.LocalContactWarrant.ownContact p c)
-      OmegaCodex.U1.LocalContactWarrant.bothClosed OmegaCodex.U1.LocalContactWarrant.live ∧
+    (Warrant [.left, .right] (fun p c => OmegaCodex.Genesis.LocalContactWarrant.ownContact p c)
+      OmegaCodex.Genesis.LocalContactWarrant.bothClosed OmegaCodex.Genesis.LocalContactWarrant.live ∧
       ((∀ p, OmegaCodex.Cosmos.EncounterPerformance.WarrantsAt
-          (OmegaCodex.U1.LocalContactWarrant.grip p reading)
-          OmegaCodex.U1.LocalContactWarrant.bothClosed
-          OmegaCodex.U1.LocalContactWarrant.live) ↔
-        reading (true, false) ≠ reading OmegaCodex.U1.LocalContactWarrant.live ∧
-        reading (false, true) ≠ reading OmegaCodex.U1.LocalContactWarrant.live)) ∧
+          (OmegaCodex.Genesis.LocalContactWarrant.grip p reading)
+          OmegaCodex.Genesis.LocalContactWarrant.bothClosed
+          OmegaCodex.Genesis.LocalContactWarrant.live) ↔
+        reading (true, false) ≠ reading OmegaCodex.Genesis.LocalContactWarrant.live ∧
+        reading (false, true) ≠ reading OmegaCodex.Genesis.LocalContactWarrant.live)) ∧
     -- Witness 2 (U0 Record & DecisionMemory + outside-column stance countermodel)
     (Warrant [()] (fun _ h => retainRecord h)
-        (fun h => U0.KeepEndorsement.joint take use (es.foldl advanceRecord h) = true) hereU0 ∧
-      (¬ ∃ decode : Bool → Bool, ∀ h : U0.KeepEndorsement.History,
-        U0.KeepEndorsement.Filed h →
-          decode (U0.KeepEndorsement.joint 7 .privateReview h) =
-            U0.KeepEndorsement.stands ⟨.tom, 7, .privateReview⟩ h) ∧
-      (let liv : U0.KeepEndorsement.Question := ⟨.liv, 7, .privateReview⟩
-       let tom : U0.KeepEndorsement.Question := ⟨.tom, 7, .privateReview⟩
-       let agreed : U0.KeepEndorsement.History := [⟨1, 1, tom, .keep⟩, ⟨0, 1, liv, .keep⟩]
+        (fun h => Unpointed.KeepEndorsement.joint take use (es.foldl advanceRecord h) = true) hereU0 ∧
+      (¬ ∃ decode : Bool → Bool, ∀ h : Unpointed.KeepEndorsement.History,
+        Unpointed.KeepEndorsement.Filed h →
+          decode (Unpointed.KeepEndorsement.joint 7 .privateReview h) =
+            Unpointed.KeepEndorsement.stands ⟨.tom, 7, .privateReview⟩ h) ∧
+      (let liv : Unpointed.KeepEndorsement.Question := ⟨.liv, 7, .privateReview⟩
+       let tom : Unpointed.KeepEndorsement.Question := ⟨.tom, 7, .privateReview⟩
+       let agreed : Unpointed.KeepEndorsement.History := [⟨1, 1, tom, .keep⟩, ⟨0, 1, liv, .keep⟩]
        ¬ Warrant [true, false]
-         (fun b h => if b then U0.KeepEndorsement.stands liv h else U0.KeepEndorsement.stands tom h)
-         (fun h => U0.KeepEndorsement.allowed liv (.withdraw 0) h = true) agreed)) ∧
+         (fun b h => if b then Unpointed.KeepEndorsement.stands liv h else Unpointed.KeepEndorsement.stands tom h)
+         (fun h => Unpointed.KeepEndorsement.allowed liv (.withdraw 0) h = true) agreed)) ∧
     -- Witness 3 (CW Institution + unpinned tip countermodel + relative_non_identification + NoOutside ceiling)
     (Warrant [()]
       (fun _ m => (m.verified, m.executor, m.pinnedTip))

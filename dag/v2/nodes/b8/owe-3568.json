@@ -9,7 +9,7 @@
     {
       "content_sha256": "3423ecc9e61ce61b2e9ef6489db547753b3b0eca9208d8162850682c0d4e91df",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/U0/RelativeCompressionCompat.lean",
+      "path": "fm/lean/AnomalonCosmos/Unpointed/RelativeCompressionCompat.lean",
       "role": "secondary_lean_source"
     },
     {

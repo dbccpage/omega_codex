@@ -23,7 +23,7 @@ The Reach checker attains both verdicts on specific inputs. A check of its own r
   constructor disjointness. The proposition door uses the subtype consisting of
   `False` and `True`, with membership expressed in `Prop`. Negation preserves
   the subtype, and `propext` proves that double negation returns each member.
-  This gives `propModel : U0` directly. Its membership proof cannot be used as
+  This gives `propModel : Unpointed` directly. Its membership proof cannot be used as
   a branch in a function returning a Boolean. `PropReadout` is the exact
   extra requirement for isomorphism in C2's equivariant class. OPEN is a
   derivation of `PropReadout` from the allowed host axioms alone or a separation

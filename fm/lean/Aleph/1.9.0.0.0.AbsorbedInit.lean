@@ -42,8 +42,8 @@ import Aleph.«1.1.0.0.122.ObserverReadout»
 import Aleph.«1.1.0.0.123.ObstructionProtocolWitnesses»
 import Aleph.«1.1.0.0.125.OccurrenceChartGluing»
 import Aleph.«1.1.0.0.126.OccurrenceCoverage»
-import Aleph.«1.1.0.0.128.OmegaOnePaths»
-import Aleph.«1.1.0.0.129.OmegaOneSubstitution»
+import Aleph.«1.1.0.0.128.OmegaPaths»
+import Aleph.«1.1.0.0.129.OmegaSubstitution»
 import Aleph.«1.1.0.0.13.DyadicPresentation»
 import Aleph.«1.1.0.0.130.OneWayReading»
 import Aleph.«1.1.0.0.131.OriginalGenesisObserver»

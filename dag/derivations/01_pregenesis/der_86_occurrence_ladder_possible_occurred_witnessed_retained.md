@@ -92,7 +92,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Holds On (Terms)** Registered terms are `S0_lean_core_host`, `S1_off_diagonal_pair_witness`, `S4_retention_state_bit`, and `M3_step_history_dynamics` (`OWE-01`, `OWE-02`, `OWE-03`, `OWE-04`), extending `DER-01`, `DER-02`, and `DER-05`. Holds across `EvModel`, `LogState`, and `ReceiptState` together with `U1` program/contact separation (`ContextProgram.compiledView` vs `BypassContact.Answered`).
 
-- **Discharges / Extends** Formalizes why an available `U0`/`U1` readout or `compiledView`/`replayP` operation does not constitute a performed occurrence receipt (`Receipt` / `BypassContact.Answered`), and links present-day reread retention (`observable_retained_under_reread_iff`) to durable event-time receipts (`witnessedAt_persists`).
+- **Discharges / Extends** Formalizes why an available `Unpointed`/`U1` readout or `compiledView`/`replayP` operation does not constitute a performed occurrence receipt (`Receipt` / `BypassContact.Answered`), and links present-day reread retention (`observable_retained_under_reread_iff`) to durable event-time receipts (`witnessedAt_persists`).
 
 - **Counterexamples / Excluded Scope** Readout-only executions and constant readouts leave the occurrence log empty (`readout_only_run_records_nothing`, `constant_readout_witnesses_nothing`); conversely, a logged event can lose present-day observability (`record_persists_observable_lost`). Likewise an available `U1` program evaluation (`ContextProgram.compiledView`/`replayP`) without a performed `BypassContact.Answered` / `Receipt` does not establish occurrence.
 
@@ -100,7 +100,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 countermodel: A readout-only `LogState` run records zero occurrence receipts (`readout_only_run_records_nothing`); `occurrence_not_decodable_from_W_Q` exhibits matching `(W, Q)` profiles with and without an occurred witness; and `ContextProgram.compiledView`/`replayP` availability does not produce a `BypassContact.Answered` `Receipt`.
 
-obstructs: Readout-separated states (`W`, `Q`), available `U0` comparisons, or compiled `U1` programs cannot establish occurred or witnessed status without a performed occurrence receipt (`ReceiptState` / `OWE-05`).
+obstructs: Readout-separated states (`W`, `Q`), available `Unpointed` comparisons, or compiled `U1` programs cannot establish occurred or witnessed status without a performed occurrence receipt (`ReceiptState` / `OWE-05`).
 
 ## §1. Mathematical Statement
 

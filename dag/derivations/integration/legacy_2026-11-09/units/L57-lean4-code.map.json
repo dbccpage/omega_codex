@@ -625,7 +625,7 @@
   },
   {
    "id": "L57-lean4-code/minimality-mu1-mu2",
-   "statement": "Cost-1 responses never separate; under mu1 the minimum valid response is not unique (U0, BL, BD pairwise non-isomorphic); under mu2 it is unique up to iso, also for reading F.",
+   "statement": "Cost-1 responses never separate; under mu1 the minimum valid response is not unique (Unpointed, BL, BD pairwise non-isomorphic); under mu2 it is unique up to iso, also for reading F.",
    "kind": "theorem",
    "status": "lean_proved",
    "source": "lean4/Derivation/Minimality.lean:cost1_insufficient_general,mu1_minimum_not_unique,mu2_unique; MinimalityF.lean:mu2_unique_F,genesis_mark_not_separable",

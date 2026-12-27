@@ -14,7 +14,7 @@ protected ordered pair and the funding and license of the source machine.
 
 namespace Aleph.PracticePassage
 
-open PrimitivePassage OmegaCodex.U1.GenesisReadings PassageReports PassageCertificates
+open PrimitivePassage OmegaCodex.Genesis.GenesisReadings PassageReports PassageCertificates
 
 def featureColumn (f : Fin 4 → Bool) : List Nat :=
   (FinitePractice.world4.filter f).map Fin.val

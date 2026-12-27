@@ -19,7 +19,7 @@ typesetting and byte custody only; it assigns no version or mathematical status.
 
 | Artifact | SHA-256 |
 |---|---|
-| `coordinate_wise_additivity.md` | `52b3a55d4b07d03d4e4887097cd4e13796f95f4f6b06859b018c0a61ad9d03de` |
+| `paper.md` | `52b3a55d4b07d03d4e4887097cd4e13796f95f4f6b06859b018c0a61ad9d03de` |
 | `coordinate_wise_additivity.tex` | `ffe6fd3ea6efdbc7a6a4359e2c4968fbfd79f2b5daaab5ec37c995c7bea5ac57` |
 | `coordinate_wise_additivity.pdf` | `936631a367e0efb120a3578676bc443946781051783de358aeb3f3edc2b40381` |
 

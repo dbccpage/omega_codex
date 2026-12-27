@@ -1,0 +1,78 @@
+diff --git a/atlas/ANA-008-PROJ-OBS/000_projection_obstruction/paper_lean_reference_map.yaml b/atlas/ANA-008-PROJ-OBS/000_projection_obstruction/paper_lean_reference_map.yaml
+new file mode 100644
+index 00000000..4a754571
+--- /dev/null
++++ b/atlas/ANA-008-PROJ-OBS/000_projection_obstruction/paper_lean_reference_map.yaml
+@@ -0,0 +1,35 @@
++program: ANA-008-PROJ-OBS
++paper_slug: 000_projection_obstruction
++paper_id: PO-000
++title: Projection Obstruction for Factorized States
++subtitle: Nonlinear Dynamics, Conditional ℓ¹ Diagnostics, and Exact Short-Time Defect Bounds
++edition: 508e3cfb5d48b74302870a6e5fce747f1e15b665
++coverage: partial pilot
++manuscript: projection_obstruction.md
++ledger: projection_obstruction_claim_ledger.md
++claims:
++- claim_id: A1
++  derivation_row: PO000-A1
++  sections: §1, §5.1, §5.5
++  dag_id: TFQ-0600
++  relation: limited Boolean model
++  full_claim_covered: false
++  production_bindings: []
++  gap: Composite residual and density claim remains prose-only with finite Python replays. S5 remains open.
++- claim_id: A2
++  derivation_row: PO000-A2
++  sections: §7.2
++  dag_id: TFQ-0600
++  relation: limited Boolean model
++  full_claim_covered: false
++  production_bindings: []
++  gap: An observation-map adapter is required for each application. S11 remains open.
++model_evidence:
++  scope: Two Boolean fields only. No product-state derivative or general cochain construction.
++  path: fm/lean/Math/ProjectionObstruction/Factorization/ProjectionFactor.lean
++  module: ProjectionObstruction.Factorization.ProjectionFactor
++  declarations:
++  - ProjectionObstruction.Factorization.retract_idempotent
++  - ProjectionObstruction.Factorization.leftover_with_still_picture
++  receipt: dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_factorization_projection_factor_verification.json
++  verification: Recorded source SHA-256 matched at review. No new Lean build.
+diff --git a/atlas/ANA-008-PROJ-OBS/000_projection_obstruction/paper_rust_reference_map.yaml b/atlas/ANA-008-PROJ-OBS/000_projection_obstruction/paper_rust_reference_map.yaml
+new file mode 100644
+index 00000000..04025e70
+--- /dev/null
++++ b/atlas/ANA-008-PROJ-OBS/000_projection_obstruction/paper_rust_reference_map.yaml
+@@ -0,0 +1,31 @@
++program: ANA-008-PROJ-OBS
++paper_slug: 000_projection_obstruction
++paper_id: PO-000
++title: Projection Obstruction for Factorized States
++subtitle: Nonlinear Dynamics, Conditional ℓ¹ Diagnostics, and Exact Short-Time Defect Bounds
++edition: 508e3cfb5d48b74302870a6e5fce747f1e15b665
++coverage: partial pilot
++manuscript: projection_obstruction.md
++ledger: projection_obstruction_claim_ledger.md
++claims:
++- claim_id: A1
++  derivation_row: PO000-A1
++  sections: §1, §5.1, §5.5
++  dag_id: TFQ-0600
++  relation: limited Boolean model
++  full_claim_covered: false
++  production_bindings: []
++  gap: Composite residual and density claim remains prose-only with finite Python replays. S5 remains open.
++- claim_id: A2
++  derivation_row: PO000-A2
++  sections: §7.2
++  dag_id: TFQ-0600
++  relation: limited Boolean model
++  full_claim_covered: false
++  production_bindings: []
++  gap: An observation-map adapter is required for each application. S11 remains open.
++model_evidence:
++  scope: Two Boolean fields only. No product-state derivative or general cochain construction.
++  path: code/rust/checks/checks_g09/tests/test_projection_factor_boolean.rs
++  test: all_boolean_states_have_idempotent_retraction_and_the_expected_hidden_step
++  verification: Passed as a standalone Rust test. Production owner unresolved.

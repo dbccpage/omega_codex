@@ -1,5 +1,5 @@
 {
-  "title": "Independent bridge derivations for the U0-to-cosmos spine",
+  "title": "Independent bridge derivations for the Unpointed-to-cosmos spine",
   "source_revision": "b22e001fd996014edbd541f32450516130f83bb3",
   "reviewed_graph": "dag/derivations/01_pregenesis/owe_05_reciprocal_witness_review_backbone.json",
   "reviewed_graph_sha256": "69578dbaac3340cda04b2686cf4d8d256b2240d8e107f1076e0f8f310f11e3a6",
@@ -30,7 +30,7 @@
         "to": "D4",
         "kind": "bridge_owed"
       },
-      "input_note": "Specify a syntax or transition algebra that supplies regimes, contexts and demands from stated terms. U0 supplies a local distinction.",
+      "input_note": "Specify a syntax or transition algebra that supplies regimes, contexts and demands from stated terms. Unpointed supplies a local distinction.",
       "holds_on": [
         "T-partner",
         "T-regime",
@@ -942,7 +942,7 @@
           94,
           96
         ],
-        "proposal": "Treat U : ρδ or U : PD as an inscription for co-constitution. A product, a carrier and a preferred end require separate terms. The spelling U0 here and Unnamed.U0 in Lean name different proposals.",
+        "proposal": "Treat U : ρδ or U : PD as an inscription for co-constitution. A product, a carrier and a preferred end require separate terms. The spelling Unpointed here and Unnamed.Unpointed in Lean name different proposals.",
         "test": "On the page a colon-sensitive reading distinguishes U:A from UA, and a reader who erases colons identifies their presentations. Both are exhibited after a token alphabet and reading rule have been supplied. Neither licenses writing equality or inequality at <>. In Lean, (U : A) checks U against A in an existing context; (U : ¬ U) also asks for propositional formation and typing. No raw inscription inhabits itself by this punctuation.",
         "remaining": "State which distinction either party can actually exhibit and whether it is shared. Neither reading entitles one voice to assign a role to the other."
       },
@@ -1835,7 +1835,7 @@
           "DER-800"
         ],
         "missing_evidence_warnings": [
-          "DER-800 (U0-UNNAMED-STRUCTURE): Lean 4 proof verified (Research.UnnamedStructure.C2.UnnamedStructure), but no native Rust check is registered."
+          "DER-800 (Unpointed-UNNAMED-STRUCTURE): Lean 4 proof verified (Research.UnnamedStructure.C2.UnnamedStructure), but no native Rust check is registered."
         ],
         "omitted_by_budget_count": 0
       },

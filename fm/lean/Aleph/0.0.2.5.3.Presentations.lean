@@ -97,7 +97,7 @@ theorem occurrence_roundtrips {X : Type} [DecidableEq X]
 
 /-- Decidability at the source is exactly what is needed to get a map
 class into the Boolean object. Quotient induction takes place in Prop. -/
-theorem maps_to_bool_iff_decidable (p : U0) :
+theorem maps_to_bool_iff_decidable (p : Unpointed) :
     Nonempty (MapClass p boolModel) ↔ Nonempty (DecidableEq p.H) := by
   constructor
   · rintro ⟨q⟩

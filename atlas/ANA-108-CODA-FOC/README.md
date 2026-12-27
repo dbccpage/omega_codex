@@ -4,7 +4,7 @@
 **Version:** 3.2.1 · **Date:** 2026-09-28 · preprint
 **License:** CC-BY-4.0 for the manuscript; see `LICENSE-CODE` for code.
 
-Start with [the manuscript](coda_foc.md), [claim ledger](coda_foc_claim_ledger.md),
+Start with [the manuscript](paper.md), [claim ledger](paper_claim_ledger.md),
 and [formal claim map](docs/lean_claim_map.md).
 
 ## Reproduce the finite computations

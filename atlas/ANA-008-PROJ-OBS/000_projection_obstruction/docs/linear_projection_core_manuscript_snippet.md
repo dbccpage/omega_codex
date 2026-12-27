@@ -1,6 +1,6 @@
 <!-- PR #1512 repair Slice C: ANA-008 manuscript integration snippet.
      Insert as a new subsection (suggested: inside Appendix LPC, after
-     LPC.2, or as LPC.2a). Do NOT overwrite projection_obstruction.md;
+     LPC.2, or as LPC.2a). Do NOT overwrite paper.md;
      do not renumber existing sections; Zenodo identity/version untouched
      by this snippet. AuthorityEffect: None.
      Genuinely-new check: the Gram identity PHQHP = (QHP)*(QHP), the

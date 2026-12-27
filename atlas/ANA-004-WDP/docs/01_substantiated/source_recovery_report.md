@@ -18,7 +18,7 @@ The original Genesis observer is **not** the education tuple (C,p,~,W,V,tau). Th
 
 The original operational/self-observer packet in `002_self_witnessing_and_the_awareness_boundary/manuscript.md` §3.1 lines 254 onward independently declares Sigma,S,Lambda,C,Pi, initial s0, update u, report r, profile p and context action rho. Its report/profile independence warning is explicit; memory/profile/report cannot be silently equated. The five-tuple at part 001, lines 1710–1730 is an **observer-relative world** `(image p,C,H,W,G)`, not automatically the operational packet.
 
-Original `004_calculus_of_observers_and_observation/merged_sources/what_the_hell_is_an_observer_v001.md` lines 113 onward gives the nine-tuple `(K,S,R,delta,d0,d1,J,M,tau)`. Other exact observer source receipts are the same merged_sources directory's `the_observer_object.md`, `vector_and_quantum_observer_geometries.md`, `obstruction_diagnostics_observer_control.md`, and `wd3_operational_observer_level_repair.md`. These originals are now available for source-specific adapters and countermodels rather than reconstructed from catalogue glosses.
+Original `004_calculus_of_observers_and_observation/merged_sources/what_the_hell_is_an_observer_v001.md` lines 113 onward gives the nine-tuple `(K,S,R,delta,d0,d1,J,M,tau)`. Other exact observer source receipts are the same merged_sources directory's `the_observer_object.md`, `paper.md`, `obstruction_diagnostics_observer_control.md`, and `wd3_operational_observer_level_repair.md`. These originals are now available for source-specific adapters and countermodels rather than reconstructed from catalogue glosses.
 
 ## Mathematical consequence
 

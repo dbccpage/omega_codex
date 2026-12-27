@@ -293,6 +293,6 @@ The PDF build now handles small parenthesized matrices, long code identifiers an
 ## 2026-12-20 — finite-control adequacy and IR owner split (new integration branch)
 
 - Added canonical `fm/lean/Aleph/FiniteControlDescent.lean` with a realized-report decoder iff contextual `Sound` criterion for all finite control words, and Q8 sign-loss, H₂ gate-energy and three-edge cycle-period negative fixtures. The controls and demands are supplied; no Born necessity, physical action selection, Einstein dynamics or TOE assertion is added.
-- Routed the result through `Aleph.PhysicsAscent` and `Aleph.OnePhysics`, retaining the paper-local PhysicsAscent and dynamics modules as imports.
+- Routed the result through `Aleph.PhysicsAscent` and `Aleph.AlephPhysics`, retaining the paper-local PhysicsAscent and dynamics modules as imports.
 - Statistically compared ten `One.IrLedger` proof blocks with the ten canonical `Aleph` modules. Replaced the eight declarations in the LiftReceipt block with re-export aliases, leaving nine code blocks and countermodels for subsequent source- and type-sensitive review.
 - Added the read-only full-paper Lean inventory script and a claim ledger update. Builds/axiom printing for the changed revision remain UNEXECUTED here; PR #1582 receipts are SOURCE-RECEIPT and cannot validate this revision.

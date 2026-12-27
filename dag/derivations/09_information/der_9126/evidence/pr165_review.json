@@ -8,7 +8,7 @@
   "result": "PASS",
   "findings": [
     "No defect found in the epsilon-delta definitions, product rule, necessary interior condition or hypothesis counterexamples.",
-    "Main advanced with PR166 during validation. Reconciled the U0 and F2 registrations, preserving both sets of nodes and historical evidence; regenerated the combined audit, gap catalog, spine and Atlas index."
+    "Main advanced with PR166 during validation. Reconciled the Unpointed and F2 registrations, preserving both sets of nodes and historical evidence; regenerated the combined audit, gap catalog, spine and Atlas index."
   ],
   "repair_scope": "Registration and integration metadata, plus the stale OWED=80 expectation in test_adversarial_dag_stress (updated to 81);  F2 Lean code, Rust oracle suite and original proof and execution receipts remain unchanged.",
   "preserved_f2_bindings": {

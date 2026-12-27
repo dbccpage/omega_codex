@@ -38,8 +38,8 @@ The Boolean defect, the norm, the completion, and the priced read are not suppli
 Each new question admits extra structure.
 
 - **Cost does not follow from distinction.** `Joint` and `joint_least` do not order reports by price. Separating two cases is not a bill for the instrument that separates them. [PricedRefinement.lean](../../../../fm/lean/Aleph/0.6.4.0.1.PricedRefinement.lean) declares `least_distinguishing_not_cheapest`. The proof was not read and was not compiled.
-- **A norm does not follow from a Boolean evaluator.** $\Delta_E \in \{-1,0,1\}$ is integer arithmetic on Boolean verdicts. Volume V's raw mass and its distance to a repair image need a norm and a repair image. The core says the set-level pattern is only a shadow of that geometry. Volume V is [the finite linear manuscript](../ANA-094-LGGR-V/lggr_v_local_green_global_red.md). Its Lean proofs were not read here.
-- **Completion does not imply descent.** A compatible thread in a completion can fail to land in the original carrier. Volume IV is [the completion-relative manuscript](../ANA-093-LGGR-IV/lggr_iv_finite_presentations_completion_relative.md). The dyadic owner on disk is [DyadicThreadTopologyPrices.lean](../../../../fm/lean/Aleph/1.2.0.0.17.DyadicThreadTopologyPrices.lean), which declares `thirdThread_prefix_indistinguishable`, `not_isIntegerThread_thirdThread`, and `dyadic_nonattainment`. Those proofs were not read and were not compiled. The verification receipt still treats the DER-14703 instantiation as conditional.
+- **A norm does not follow from a Boolean evaluator.** $\Delta_E \in \{-1,0,1\}$ is integer arithmetic on Boolean verdicts. Volume V's raw mass and its distance to a repair image need a norm and a repair image. The core says the set-level pattern is only a shadow of that geometry. Volume V is [the finite linear manuscript](../ANA-094-LGGR-V/paper.md). Its Lean proofs were not read here.
+- **Completion does not imply descent.** A compatible thread in a completion can fail to land in the original carrier. Volume IV is [the completion-relative manuscript](../ANA-093-LGGR-IV/paper.md). The dyadic owner on disk is [DyadicThreadTopologyPrices.lean](../../../../fm/lean/Aleph/1.2.0.0.17.DyadicThreadTopologyPrices.lean), which declares `thirdThread_prefix_indistinguishable`, `not_isIntegerThread_thirdThread`, and `dyadic_nonattainment`. Those proofs were not read and were not compiled. The verification receipt still treats the DER-14703 instantiation as conditional.
 - **Local green does not establish global correctness.** A face, a stage, a pairwise constraint, or a local evaluator can pass while the global demand fails. That is the level. The chord-square makes one case explicit. It does not replace the other volumes.
 
 ## 3. The chord-square
@@ -158,7 +158,7 @@ The canonical map is the [integration note](LGGR_ALEPH/LGGR_ALEPH_INTEGRATION.md
 | `ContextualRepair` | [0.1.3.2.0.ContextualRepair.lean](../../../../fm/lean/Aleph/0.1.3.2.0.ContextualRepair.lean) | `executed_pair_repair` is declared. The body was not read. |
 | `RepairWitnesses` | [0.8.2.1.1.RepairWitnesses.lean](../../../../fm/lean/Aleph/0.8.2.1.1.RepairWitnesses.lean) | `WitnessedExactRepair` is separated from `ExactRepairStatusOnly` by the declarations that were seen. The proofs were not read. |
 | `PricedRefinement` | [0.6.4.0.1.PricedRefinement.lean](../../../../fm/lean/Aleph/0.6.4.0.1.PricedRefinement.lean) | `least_distinguishing_not_cheapest` is the declared split between least refinement and cheapest refinement. The proof was not read. |
-| Organizational gluing | [Volume II](../ANA-091-LGGR-II/lggr_ii_organizational_gluing.md) | The product defect and the boundary counterexample. `weak_boundary_sufficiency_does_not_force_factorization`, `boundary_carrier_mixing_blocks_quotient_factorization`, and `boundary_carrier_mixing_forces_lggr` are declared in that volume's Lean sources. The proofs were not read. This is not the constraint triangle below. |
+| Organizational gluing | [Volume II](../ANA-091-LGGR-II/paper.md) | The product defect and the boundary counterexample. `weak_boundary_sufficiency_does_not_force_factorization`, `boundary_carrier_mixing_blocks_quotient_factorization`, and `boundary_carrier_mixing_forces_lggr` are declared in that volume's Lean sources. The proofs were not read. This is not the constraint triangle below. |
 
 `DyadicThreadTopologyPrices` is cited in §2. Volume I's kernel calculus, Volume V's norm geometry, and Volumes VI–VIII stay in their manuscripts. The [claim crosswalk](LGGR_ALEPH/LGGR_CLAIM_CROSSWALK.tsv) still has unresolved inventory rows for VI–VIII. The [verification receipt](LGGR_ALEPH/LGGR_VERIFICATION_RECEIPT.md) says those claims were not verified. This paper does not discharge them.
 
@@ -196,14 +196,14 @@ The chord note [hidden_chord_square.md](hidden_chord_square.md) now point here s
 
 | Volume | Package | Title | Version | Date |
 | --- | --- | --- | --- | --- |
-| I | [`lggr_i_evaluated_path_kernels`](../ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.md) | Evaluated Path Kernels for Composed Agent Reliability | 1.2.4 | 2026-10-15 |
-| II | [`lggr_ii_organizational_gluing`](../ANA-091-LGGR-II/lggr_ii_organizational_gluing.md) | Organizational Evaluator Gluing | 1.3.1 | 2026-10-15 |
-| III | [`lggr_iii_epk_gtla_overlay`](../ANA-092-LGGR-III/lggr_iii_epk_gtla_overlay.md) | A Finite Evaluator Overlay Across Six System Roles | 1.5.2 | 2026-10-15 |
-| IV | [`lggr_iv_finite_presentations_completion_relative`](../ANA-093-LGGR-IV/lggr_iv_finite_presentations_completion_relative.md) | Finite Presentations and Completion-Relative Obstruction | 0.1.1 | 2026-10-15 |
-| V | [`lggr_v_local_green_global_red`](../ANA-094-LGGR-V/lggr_v_local_green_global_red.md) | Local Green, Global Red: When Local Evaluators Cannot Certify Global Exactness | 1.3.2 | 2026-10-15 |
-| VI | [`lggr_vi_nonlinear_aggregation_and_adjoint_probing`](../ANA-095-LGGR-VI/lggr_vi_nonlinear_aggregation_and_adjoint_probing.md) | Nonlinear Aggregation, Gram Kernels, and Centered Adjoint Probing | 0.1.1 | 2026-10-15 |
-| VII | [`lggr_vii_projection_residuals_and_witness_composition`](../ANA-096-LGGR-VII/lggr_vii_projection_residuals_and_witness_composition.md) | Positive-Extension Projection Residuals, Observer-Fiber Minimax Floors, and Witnessed Composition | 0.1.0 | 2026-10-23 |
-| VIII | [`lggr_viii_online_streaming_discovery_and_runtime_gluing`](../ANA-097-LGGR-VIII/lggr_viii_online_streaming_discovery_and_runtime_gluing.md) | Online Streaming LGGG vs. LGGR Discovery for Agentic Swarms | 0.1.0 | 2026-10-24 |
+| I | [`lggr_i_evaluated_path_kernels`](../ANA-090-LGGR-I/paper.md) | Evaluated Path Kernels for Composed Agent Reliability | 1.2.4 | 2026-10-15 |
+| II | [`lggr_ii_organizational_gluing`](../ANA-091-LGGR-II/paper.md) | Organizational Evaluator Gluing | 1.3.1 | 2026-10-15 |
+| III | [`lggr_iii_epk_gtla_overlay`](../ANA-092-LGGR-III/paper.md) | A Finite Evaluator Overlay Across Six System Roles | 1.5.2 | 2026-10-15 |
+| IV | [`lggr_iv_finite_presentations_completion_relative`](../ANA-093-LGGR-IV/paper.md) | Finite Presentations and Completion-Relative Obstruction | 0.1.1 | 2026-10-15 |
+| V | [`lggr_v_local_green_global_red`](../ANA-094-LGGR-V/paper.md) | Local Green, Global Red: When Local Evaluators Cannot Certify Global Exactness | 1.3.2 | 2026-10-15 |
+| VI | [`lggr_vi_nonlinear_aggregation_and_adjoint_probing`](../ANA-095-LGGR-VI/paper.md) | Nonlinear Aggregation, Gram Kernels, and Centered Adjoint Probing | 0.1.1 | 2026-10-15 |
+| VII | [`lggr_vii_projection_residuals_and_witness_composition`](../ANA-096-LGGR-VII/paper.md) | Positive-Extension Projection Residuals, Observer-Fiber Minimax Floors, and Witnessed Composition | 0.1.0 | 2026-10-23 |
+| VIII | [`lggr_viii_online_streaming_discovery_and_runtime_gluing`](../ANA-097-LGGR-VIII/paper.md) | Online Streaming LGGG vs. LGGR Discovery for Agentic Swarms | 0.1.0 | 2026-10-24 |
 | IX | [`ANA-098-LGGR-IX`](../ANA-098-LGGR-IX/paper.md) | Distinction, Composition, and the Cost of Repair | 0.1.0 | 2026-12-15 |
 
 
@@ -228,7 +228,7 @@ class must not be identified without a map and its hypotheses.
 
 ## I. Evaluated path kernels
 
-[Manuscript](../ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.md),
+[Manuscript](../ANA-090-LGGR-I/paper.md),
 [Python](../ANA-090-LGGR-I/code/epk_core.py).
 
 - The Boolean defect is $\Delta_E=E_g-E_1E_2\in\{-1,0,1\}$.
@@ -252,7 +252,7 @@ Selected Lean declarations:
 
 ## II. Organizational evaluator gluing
 
-[Manuscript](../ANA-091-LGGR-II/lggr_ii_organizational_gluing.md),
+[Manuscript](../ANA-091-LGGR-II/paper.md),
 [Python](../ANA-091-LGGR-II/code/organizational_gluing_core.py).
 
 The organizational defect compares $E_G$ with the product of the local Boolean
@@ -272,7 +272,7 @@ theorem; those require actual restriction maps and compatibility laws.
 
 ## III. A finite evaluator overlay across six system roles
 
-[Manuscript](../ANA-092-LGGR-III/lggr_iii_epk_gtla_overlay.md),
+[Manuscript](../ANA-092-LGGR-III/paper.md),
 [Python](../ANA-092-LGGR-III/code/epk_gtla_overlay_core.py),
 [Lean source](../ANA-092-LGGR-III/lean4/Core.lean).
 
@@ -290,7 +290,7 @@ organizational quotient. `LGGR3.six_roles` counts the declared list.
 
 ## IV. Finite presentations and completion-relative obstruction
 
-[Manuscript](../ANA-093-LGGR-IV/lggr_iv_finite_presentations_completion_relative.md),
+[Manuscript](../ANA-093-LGGR-IV/paper.md),
 [Python](../ANA-093-LGGR-IV/code/lggr_iv_core.py),
 [Lean source](../ANA-093-LGGR-IV/lean4/core.lean).
 
@@ -319,7 +319,7 @@ claims. There are no declarations named `stacks_tag_086j_thread` or
 
 ## V. Finite no-recovery and repair distance
 
-[Manuscript](../ANA-094-LGGR-V/lggr_v_local_green_global_red.md),
+[Manuscript](../ANA-094-LGGR-V/paper.md),
 [exact rational replay](../ANA-094-LGGR-V/code/lgr_replay.py),
 [exact cochain checker](../ANA-094-LGGR-V/code/code_exact_obstruction.py).
 
@@ -352,7 +352,7 @@ Lake root in this package.
 
 ## VI. Nonlinear aggregation and adjoint probing
 
-[Manuscript](../ANA-095-LGGR-VI/lggr_vi_nonlinear_aggregation_and_adjoint_probing.md),
+[Manuscript](../ANA-095-LGGR-VI/paper.md),
 [Python](../ANA-095-LGGR-VI/code/lggr_vi_core.py),
 [Lean source](../ANA-095-LGGR-VI/lean4/Core.lean).
 
@@ -376,7 +376,7 @@ verification steps or a global optimization theorem.
 
 ## VII. Positive-extension projection residuals, observer-fiber minimax floors, and witnessed composition
 
-[Manuscript](../ANA-096-LGGR-VII/lggr_vii_projection_residuals_and_witness_composition.md),
+[Manuscript](../ANA-096-LGGR-VII/paper.md),
 [Python](../ANA-096-LGGR-VII/code/lggr_vii_core.py),
 [Lean source](../ANA-096-LGGR-VII/lean4/LggrVII.lean).
 
@@ -397,10 +397,10 @@ bounds under evidence-preserving recursion (`Lean 4.35.0`, zero custom axioms).
 <!-- ## viii -->
 ## VIII. Online streaming LGGG vs. LGGR discovery for agentic swarms
 
-[Manuscript](../ANA-097-LGGR-VIII/lggr_viii_online_streaming_discovery_and_runtime_gluing.md),
+[Manuscript](../ANA-097-LGGR-VIII/paper.md),
 [Python](../ANA-097-LGGR-VIII/code/lggr_viii_core.py),
 [Lean source](../ANA-097-LGGR-VIII/lean4/LggrVIII.lean),
-[Claim Ledger](../ANA-097-LGGR-VIII/lggr_viii_online_streaming_discovery_and_runtime_gluing_claim_ledger.md).
+[Claim Ledger](../ANA-097-LGGR-VIII/paper_claim_ledger.md).
 
 Extends the Local Green, Global Red framework from post-hoc batch evaluation to
 online streaming discovery during live agentic swarm execution. Evaluates finite
@@ -506,14 +506,14 @@ The eight prior volumes were present in the source checkout; Volume IX is the ed
 
 | Volume | Manuscript | What the volume adds |
 | --- | --- | --- |
-| [I](../ANA-090-LGGR-I/lggr_i_evaluated_path_kernels.md) | Evaluated Path Kernels for Composed Agent Reliability | Boolean evaluator defects, conditional composition, and carrier collisions. |
-| [II](../ANA-091-LGGR-II/lggr_ii_organizational_gluing.md) | Organizational Evaluator Gluing | Boundary sufficiency, quotient obstructions, and separately declared closure conditions. |
-| [III](../ANA-092-LGGR-III/lggr_iii_epk_gtla_overlay.md) | A finite evaluator overlay across six system roles | The same finite evaluator calculus across six role profiles. |
-| [IV](../ANA-093-LGGR-IV/lggr_iv_finite_presentations_completion_relative.md) | Finite-Stage Solvability and Completion-Relative Obstruction | Finite-stage solutions, compatible threads, and the extra obligation of descent. |
-| [V](../ANA-094-LGGR-V/lggr_v_local_green_global_red.md) | Detection and Recovery in Finite Linear Evaluation Models | Hidden raw defects, soundness on realizable defects, and separate distance-to-repair examples. |
-| [VI](../ANA-095-LGGR-VI/lggr_vi_nonlinear_aggregation_and_adjoint_probing.md) | Blind Spots Under Nonlinear Aggregation and Adjoint Probing | Postprocessing preserves blind spots; rational Gram and full sign-cube identities. |
-| [VII](../ANA-096-LGGR-VII/lggr_vii_projection_residuals_and_witness_composition.md) | Positive-Extension Projection Residuals, Observer-Fiber Minimax Floors, and Witnessed Composition | Projection residuals, observer-fiber minimax floors, and witnessed transition composition. |
-| [VIII](../ANA-097-LGGR-VIII/lggr_viii_online_streaming_discovery_and_runtime_gluing.md) | Online Streaming Discovery, Prefix Admissibility, and Runtime Gluing | Streaming collision, prefix admissibility, and runtime cycle closure. |
+| [I](../ANA-090-LGGR-I/paper.md) | Evaluated Path Kernels for Composed Agent Reliability | Boolean evaluator defects, conditional composition, and carrier collisions. |
+| [II](../ANA-091-LGGR-II/paper.md) | Organizational Evaluator Gluing | Boundary sufficiency, quotient obstructions, and separately declared closure conditions. |
+| [III](../ANA-092-LGGR-III/paper.md) | A finite evaluator overlay across six system roles | The same finite evaluator calculus across six role profiles. |
+| [IV](../ANA-093-LGGR-IV/paper.md) | Finite-Stage Solvability and Completion-Relative Obstruction | Finite-stage solutions, compatible threads, and the extra obligation of descent. |
+| [V](../ANA-094-LGGR-V/paper.md) | Detection and Recovery in Finite Linear Evaluation Models | Hidden raw defects, soundness on realizable defects, and separate distance-to-repair examples. |
+| [VI](../ANA-095-LGGR-VI/paper.md) | Blind Spots Under Nonlinear Aggregation and Adjoint Probing | Postprocessing preserves blind spots; rational Gram and full sign-cube identities. |
+| [VII](../ANA-096-LGGR-VII/paper.md) | Positive-Extension Projection Residuals, Observer-Fiber Minimax Floors, and Witnessed Composition | Projection residuals, observer-fiber minimax floors, and witnessed transition composition. |
+| [VIII](../ANA-097-LGGR-VIII/paper.md) | Online Streaming Discovery, Prefix Admissibility, and Runtime Gluing | Streaming collision, prefix admissibility, and runtime cycle closure. |
 | [IX](../ANA-098-LGGR-IX/paper.md) | Distinction, Composition, and the Cost of Repair | The obstruction tower and the binary chord-square repair and observation calculus. |
 
 The titles in the table are the titles carried by those files: Volume II and Volume V from their YAML title or subtitle, and the others from the manuscript heading that names the subject. The index keeps the 2026-10-24 series titles beside the same links.

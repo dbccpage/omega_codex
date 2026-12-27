@@ -20,9 +20,9 @@ The roster uses the labels 0 through n-1. The program explicitly submits an
 assertion, retention and protection event for every ordered distinct pair.
 It also declares the empty observer. These are choices of this construction.
 -/
-namespace OmegaCodex.U1.GenesisRoster
+namespace OmegaCodex.Genesis.GenesisRoster
 
-open PrimitivePassage Derivation OmegaCodex.U1.GenesisRealization
+open PrimitivePassage Derivation OmegaCodex.Genesis.GenesisRealization
 
 def orderedPairs (n : Nat) : List (Nat × Nat) :=
   ((List.range n).flatMap fun i => (List.range n).map (Prod.mk i)).filter
@@ -104,4 +104,4 @@ theorem prepare_from_genesis (n : Nat) :
   have mem := (mem_pairs n i.val j.val).mpr ⟨i.isLt, j.isLt, fun h => ne (Fin.ext h)⟩
   exact ⟨(mem_stock _ _ _).mpr (Or.inr mem), (mem_stock _ _ _).mpr (Or.inr mem)⟩
 
-end OmegaCodex.U1.GenesisRoster
+end OmegaCodex.Genesis.GenesisRoster

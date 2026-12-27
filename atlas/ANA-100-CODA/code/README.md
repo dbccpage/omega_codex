@@ -19,4 +19,4 @@ primal/dual witnesses and forged certificates; parity gluing; integral
 identities; and the actual legacy counterexample. Run the suite from the
 package root as documented in [README](../README.md).
 
-The [ledger](../coda_claim_ledger.md) is the authority on claim scope.
+The [ledger](../paper_claim_ledger.md) is the authority on claim scope.

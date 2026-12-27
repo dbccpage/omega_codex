@@ -14,7 +14,7 @@ Note on Omega Codex v6.9.26 reconstruction (2026-11-15): after pulling `TFQM/mai
 
 | File | SHA-256 | Notes |
 | --- | --- | --- |
-| `projection_obstruction.md` | `b8db11154f00ff0a867a53f06cf05849f6c1933693af0c8854d3e555187bfa68` | Current Omega Codex source |
+| `paper.md` | `b8db11154f00ff0a867a53f06cf05849f6c1933693af0c8854d3e555187bfa68` | Current Omega Codex source |
 | `projection_obstruction.tex` | `02d45fcd9a12b63cb99684e91a6d076d06b7c6c83cf5d99c1da0396644aefdca` | Regenerated with Pandoc 3.7.0.2 |
 | `projection_obstruction.pdf` | `cd57dced0f070675cb3955a3d5f10dc73af97d0b3e4dd01747430eba8e489aac` | Rebuilt 2026-11-15 with Tectonic 0.17.0 (`500,919` bytes, 84 pages) |
 | `docs/physical_review_a/manuscript.md` | `f8393e546f5e6096620a96594bdf1039be26bf3be9a279dfffea8d48722fbe7d` | Current Omega Codex source |

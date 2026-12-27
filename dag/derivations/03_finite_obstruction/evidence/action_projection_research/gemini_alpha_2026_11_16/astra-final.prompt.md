@@ -1054,7 +1054,7 @@ Base commit: 00bf1c089ed52576bce8cdb9d73acad1b8951fc0; uncommitted DER-9161 slic
     "N01",
     "N02"
   ],
-  "statement": "OWED: In fm/lean/WitnessedDifference/BridgeObligationReductions.lean (DER-56), across all 16 binary relations rel2FromBits on a 2-endpoint carrier Bool, irreflexivity and off-diagonal inhabitedness hold iff rFF = false, rTT = false, and (rFT = true or rTF = true) (leaving only D2, D2rev, and S2Bool), with directed unmarked-to-marked root orientation (rTF = false) uniquely selecting D2 and symmetric apartness (rFT = rTF) uniquely selecting S2Bool (bipartite_mark_admission_uniquely_forces_root_cut_vs_singleton_obstruction). Conversely, on the supplied singleton comparison carrier Unit, no single binary relation rUU or indexed multi-channel family R : I -> Unit -> Unit -> Bool is simultaneously irreflexive and inhabited, every pure map f : Unit -> Bool collapses any irreflexive relation on Bool to false, and every observable difference channel obs i u1 != obs i u2 on Unit is false (indexed_unit_relation_and_profile_irrefl_obstruction), keeping the bipartite endpoint split S1 an explicit owed admission. This directed root-cut comparison belongs to the oriented route. The U0 floor in DER-800 uses a supplied free orbit. Directed normalization still requires selection. The mark is received at the presentation boundary. Receipt supplies no exterior object or authority. DER-9143 checks conditional denotation when the occurrence is supplied. The semantic license to supply the occurrence remains open.",
+  "statement": "OWED: In fm/lean/WitnessedDifference/BridgeObligationReductions.lean (DER-56), across all 16 binary relations rel2FromBits on a 2-endpoint carrier Bool, irreflexivity and off-diagonal inhabitedness hold iff rFF = false, rTT = false, and (rFT = true or rTF = true) (leaving only D2, D2rev, and S2Bool), with directed unmarked-to-marked root orientation (rTF = false) uniquely selecting D2 and symmetric apartness (rFT = rTF) uniquely selecting S2Bool (bipartite_mark_admission_uniquely_forces_root_cut_vs_singleton_obstruction). Conversely, on the supplied singleton comparison carrier Unit, no single binary relation rUU or indexed multi-channel family R : I -> Unit -> Unit -> Bool is simultaneously irreflexive and inhabited, every pure map f : Unit -> Bool collapses any irreflexive relation on Bool to false, and every observable difference channel obs i u1 != obs i u2 on Unit is false (indexed_unit_relation_and_profile_irrefl_obstruction), keeping the bipartite endpoint split S1 an explicit owed admission. This directed root-cut comparison belongs to the oriented route. The Unpointed floor in DER-800 uses a supplied free orbit. Directed normalization still requires selection. The mark is received at the presentation boundary. Receipt supplies no exterior object or authority. DER-9143 checks conditional denotation when the occurrence is supplied. The semantic license to supply the occurrence remains open.",
   "artifacts": {
     "doc_refs": [
       "dag/derivations/01_pregenesis/foundation_notes_research_map.md",
@@ -6089,13 +6089,13 @@ theorem l1_fails_cayley_menger_four_point :
       (WithLp.toLp 1 (0, 1) : Plane 1) = -128 := by
   norm_num [cayleyMengerFourPointDet, WithLp.prod_norm_eq_of_L1]
 
-/-- For any three vectors u0, u1, u2 in Plane 2, the 3×3 entrywise-squared
+/-- For any three vectors Unpointed, u1, u2 in Plane 2, the 3×3 entrywise-squared
     Schur-Hadamard Gram matrix H_{ij} = ⟨u_i, u_j⟩² has non-negative quadratic form and
     non-negative determinant. -/
-theorem schur_hadamard_product_psd (u0 u1 u2 : Plane 2) (c0 c1 c2 : ℝ) :
-    let g00 := u0.fst * u0.fst + u0.snd * u0.snd
-    let g01 := u0.fst * u1.fst + u0.snd * u1.snd
-    let g02 := u0.fst * u2.fst + u0.snd * u2.snd
+theorem schur_hadamard_product_psd (Unpointed u1 u2 : Plane 2) (c0 c1 c2 : ℝ) :
+    let g00 := Unpointed.fst * Unpointed.fst + Unpointed.snd * Unpointed.snd
+    let g01 := Unpointed.fst * u1.fst + Unpointed.snd * u1.snd
+    let g02 := Unpointed.fst * u2.fst + Unpointed.snd * u2.snd
     let g11 := u1.fst * u1.fst + u1.snd * u1.snd
     let g12 := u1.fst * u2.fst + u1.snd * u2.snd
     let g22 := u2.fst * u2.fst + u2.snd * u2.snd
@@ -6106,28 +6106,28 @@ theorem schur_hadamard_product_psd (u0 u1 u2 : Plane 2) (c0 c1 c2 : ℝ) :
         g02 ^ 2 * (g01 ^ 2 * g12 ^ 2 - g11 ^ 2 * g02 ^ 2) := by
   dsimp only
   have hquad :
-      c0 ^ 2 * (u0.fst * u0.fst + u0.snd * u0.snd) ^ 2 +
+      c0 ^ 2 * (Unpointed.fst * Unpointed.fst + Unpointed.snd * Unpointed.snd) ^ 2 +
       c1 ^ 2 * (u1.fst * u1.fst + u1.snd * u1.snd) ^ 2 +
       c2 ^ 2 * (u2.fst * u2.fst + u2.snd * u2.snd) ^ 2 +
-      2 * c0 * c1 * (u0.fst * u1.fst + u0.snd * u1.snd) ^ 2 +
-      2 * c0 * c2 * (u0.fst * u2.fst + u0.snd * u2.snd) ^ 2 +
+      2 * c0 * c1 * (Unpointed.fst * u1.fst + Unpointed.snd * u1.snd) ^ 2 +
+      2 * c0 * c2 * (Unpointed.fst * u2.fst + Unpointed.snd * u2.snd) ^ 2 +
       2 * c1 * c2 * (u1.fst * u2.fst + u1.snd * u2.snd) ^ 2 =
-      (c0 * u0.fst ^ 2 + c1 * u1.fst ^ 2 + c2 * u2.fst ^ 2) ^ 2 +
-      2 * (c0 * u0.fst * u0.snd + c1 * u1.fst * u1.snd + c2 * u2.fst * u2.snd) ^ 2 +
-      (c0 * u0.snd ^ 2 + c1 * u1.snd ^ 2 + c2 * u2.snd ^ 2) ^ 2 := by ring
+      (c0 * Unpointed.fst ^ 2 + c1 * u1.fst ^ 2 + c2 * u2.fst ^ 2) ^ 2 +
+      2 * (c0 * Unpointed.fst * Unpointed.snd + c1 * u1.fst * u1.snd + c2 * u2.fst * u2.snd) ^ 2 +
+      (c0 * Unpointed.snd ^ 2 + c1 * u1.snd ^ 2 + c2 * u2.snd ^ 2) ^ 2 := by ring
   have hdet :
-      (u0.fst * u0.fst + u0.snd * u0.snd) ^ 2 *
+      (Unpointed.fst * Unpointed.fst + Unpointed.snd * Unpointed.snd) ^ 2 *
         ((u1.fst * u1.fst + u1.snd * u1.snd) ^ 2 * (u2.fst * u2.fst + u2.snd * u2.snd) ^ 2 -
          (u1.fst * u2.fst + u1.snd * u2.snd) ^ 4) -
-      (u0.fst * u1.fst + u0.snd * u1.snd) ^ 2 *
-        ((u0.fst * u1.fst + u0.snd * u1.snd) ^ 2 * (u2.fst * u2.fst + u2.snd * u2.snd) ^ 2 -
-         (u1.fst * u2.fst + u1.snd * u2.snd) ^ 2 * (u0.fst * u2.fst + u0.snd * u2.snd) ^ 2) +
-      (u0.fst * u2.fst + u0.snd * u2.snd) ^ 2 *
-        ((u0.fst * u1.fst + u0.snd * u1.snd) ^ 2 * (u1.fst * u2.fst + u1.snd * u2.snd) ^ 2 -
-         (u1.fst * u1.fst + u1.snd * u1.snd) ^ 2 * (u0.fst * u2.fst + u0.snd * u2.snd) ^ 2) =
-      2 * ((u0.fst * u1.snd - u0.snd * u1.fst) *
+      (Unpointed.fst * u1.fst + Unpointed.snd * u1.snd) ^ 2 *
+        ((Unpointed.fst * u1.fst + Unpointed.snd * u1.snd) ^ 2 * (u2.fst * u2.fst + u2.snd * u2.snd) ^ 2 -
+         (u1.fst * u2.fst + u1.snd * u2.snd) ^ 2 * (Unpointed.fst * u2.fst + Unpointed.snd * u2.snd) ^ 2) +
+      (Unpointed.fst * u2.fst + Unpointed.snd * u2.snd) ^ 2 *
+        ((Unpointed.fst * u1.fst + Unpointed.snd * u1.snd) ^ 2 * (u1.fst * u2.fst + u1.snd * u2.snd) ^ 2 -
+         (u1.fst * u1.fst + u1.snd * u1.snd) ^ 2 * (Unpointed.fst * u2.fst + Unpointed.snd * u2.snd) ^ 2) =
+      2 * ((Unpointed.fst * u1.snd - Unpointed.snd * u1.fst) *
            (u1.fst * u2.snd - u1.snd * u2.fst) *
-           (u2.fst * u0.snd - u2.snd * u0.fst)) ^ 2 := by ring
+           (u2.fst * Unpointed.snd - u2.snd * Unpointed.fst)) ^ 2 := by ring
   rw [hquad, hdet]
   exact ⟨by positivity, by positivity⟩
 
@@ -6136,19 +6136,19 @@ def polarizedOverlap (u v : X) : ℝ :=
   (‖u + v‖ ^ 2 - ‖u - v‖ ^ 2) / 4
 
 /-- On Plane 1, the 3×3 polarized cosine overlap matrix for the three unit
-    vectors u0 = (1, 0), u1 = (0, 1), u2 = (1/2, 1/2) has determinant -1/8 < 0, violating
+    vectors Unpointed = (1, 0), u1 = (0, 1), u2 = (1/2, 1/2) has determinant -1/8 < 0, violating
     Gram positive semidefiniteness. -/
 theorem l1_cosine_gram_fails_psd :
-    let u0 : Plane 1 := WithLp.toLp 1 (1, 0)
+    let Unpointed : Plane 1 := WithLp.toLp 1 (1, 0)
     let u1 : Plane 1 := WithLp.toLp 1 (0, 1)
     let u2 : Plane 1 := WithLp.toLp 1 (1 / 2, 1 / 2)
-    let b00 := polarizedOverlap u0 u0
-    let b01 := polarizedOverlap u0 u1
-    let b02 := polarizedOverlap u0 u2
+    let b00 := polarizedOverlap Unpointed Unpointed
+    let b01 := polarizedOverlap Unpointed u1
+    let b02 := polarizedOverlap Unpointed u2
     let b11 := polarizedOverlap u1 u1
     let b12 := polarizedOverlap u1 u2
     let b22 := polarizedOverlap u2 u2
-    ‖u0‖ = 1 ∧ ‖u1‖ = 1 ∧ ‖u2‖ = 1 ∧
+    ‖Unpointed‖ = 1 ∧ ‖u1‖ = 1 ∧ ‖u2‖ = 1 ∧
     b00 * (b11 * b22 - b12 * b12) -
       b01 * (b01 * b22 - b12 * b02) +
       b02 * (b01 * b12 - b11 * b02) = -1 / 8 := by

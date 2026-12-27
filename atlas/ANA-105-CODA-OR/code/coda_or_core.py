@@ -482,7 +482,7 @@ class ProtectedSkeleton:
 
 def reproduce_section_6a_worked_example() -> List[DiagramDefectResult]:
     """
-    Reproduces the exact four rows of the Section 6A Worked Example table from coda_or.md.
+    Reproduces the exact four rows of the Section 6A Worked Example table from paper.md.
     Environment: E = (M=Q, ||.||_1, d0, d1) with C^0 = C^1 = C^2 = Q.
     Square 1: StrictCommute (raw = 0)
     Square 2: WeakCommuteCertified (raw = 3, d0(t) = t, d1 = 0, dist = 0)

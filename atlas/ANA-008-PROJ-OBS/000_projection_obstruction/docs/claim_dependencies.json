@@ -24,7 +24,7 @@
         "code/tests/test_polynomial_onset.py"
       ],
       "formalization": "Written general proof; exact rational finite lift/annihilator checker. No general Lean theorem.",
-      "proof_file": "projection_obstruction.md",
+      "proof_file": "paper.md",
       "authority_effect": "None"
     },
     {
@@ -43,7 +43,7 @@
         "code/tests/test_connected_cumulants.py"
       ],
       "formalization": "Written specialization; finite symbolic checks. No general Lean theorem.",
-      "proof_file": "projection_obstruction.md",
+      "proof_file": "paper.md",
       "authority_effect": "None"
     },
     {
@@ -61,7 +61,7 @@
         "code/tests/test_sharp_onset.py"
       ],
       "formalization": "Written proof with finite cancellation controls; no Lean stratification theorem.",
-      "proof_file": "projection_obstruction.md",
+      "proof_file": "paper.md",
       "authority_effect": "None"
     },
     {
@@ -79,7 +79,7 @@
         "code/tests/test_sharp_onset.py"
       ],
       "formalization": "Written construction plus finite checks; not generic sharpness for arbitrary one-qubit-per-vertex Hamiltonians; no Lean theorem.",
-      "proof_file": "projection_obstruction.md",
+      "proof_file": "paper.md",
       "authority_effect": "None"
     },
     {
@@ -101,7 +101,7 @@
         "code/finite_inputs.py"
       ],
       "formalization": "Exact Gaussian-rational finite model/annihilator checker; local dimension <=8, boundary union dimension <=64, lift dimension <=256. Written general proof; no general Lean theorem. Field-by-field full cumulant coverage remains a premise.",
-      "proof_file": "projection_obstruction.md",
+      "proof_file": "paper.md",
       "authority_effect": "None"
     },
     {
@@ -120,7 +120,7 @@
         "code/tests/test_sharp_onset.py"
       ],
       "formalization": "Written error propagation; finite illustrative checks. No laboratory evaluation or Lean theorem.",
-      "proof_file": "projection_obstruction.md",
+      "proof_file": "paper.md",
       "authority_effect": "None"
     },
     {
@@ -136,7 +136,7 @@
         "code/tests/test_metric_phase_derivations.py"
       ],
       "formalization": "Written general result; finite linear-algebra examples. Closure alone does not detect nonzero retained H1; no general Lean theorem.",
-      "proof_file": "projection_obstruction.md",
+      "proof_file": "paper.md",
       "authority_effect": "None"
     },
     {
@@ -158,7 +158,7 @@
         "code/tests/test_finite_certificates.py"
       ],
       "formalization": "Written general theorem. Separate finite measurement records invoke the canonical Rust Phi1 witness calculation and independently replay bound max(Phi1/(k+1)-epsilon,0). No general Lean theorem and no laboratory-coverage verification. Positive quotient can occur in separable correlated states.",
-      "proof_file": "projection_obstruction.md",
+      "proof_file": "paper.md",
       "authority_effect": "None"
     },
     {
@@ -177,7 +177,7 @@
         "code/tests/test_physical_obstruction.py"
       ],
       "formalization": "Written proof plus symbolic finite checks. Pair blindness does not imply productness; no general Lean theorem.",
-      "proof_file": "projection_obstruction.md",
+      "proof_file": "paper.md",
       "authority_effect": "None"
     },
     {
@@ -303,7 +303,7 @@
         "code/tests/test_po000_unit.py"
       ],
       "formalization": "Written chain-rule proof. Exact symbolic checks of Example 3.3 and Remark 3.3.1. No Lean theorem. S1 remains open when the second fundamental form is nonzero.",
-      "proof_file": "projection_obstruction.md",
+      "proof_file": "paper.md",
       "authority_effect": "None"
     },
     {
@@ -318,7 +318,7 @@
         "code/retraction_geometry.py"
       ],
       "formalization": "Explicit Euclidean contraction semigroup, graph retraction, and chart calculation. The finite replay checks the same identities.",
-      "proof_file": "projection_obstruction.md",
+      "proof_file": "paper.md",
       "authority_effect": "None"
     },
     {
@@ -424,7 +424,7 @@
         "code/tests/test_observable_duhamel_certification_boundary.py"
       ],
       "formalization": "Written conditional theorem; sampled numerical output is not an enclosure or a proof of the LR premise. No general Lean theorem.",
-      "proof_file": "projection_obstruction.md",
+      "proof_file": "paper.md",
       "authority_effect": "None"
     },
     {
@@ -440,7 +440,7 @@
         "code/tests/test_po000_e2e_extension.py"
       ],
       "formalization": "Written orthogonal-sector proof with explicit intra-cluster Bell-pair counterexample. Partition optimization is weighted minimum K-cut; no assertion for arbitrary entangled cluster inputs.",
-      "proof_file": "projection_obstruction.md",
+      "proof_file": "paper.md",
       "authority_effect": "None"
     },
     {
@@ -458,7 +458,7 @@
         "code/tests/test_exact_graph_state_separation.py"
       ],
       "formalization": "Written general proof with scalar minimax reduction and selected finite controls. No general Lean theorem.",
-      "proof_file": "projection_obstruction.md",
+      "proof_file": "paper.md",
       "authority_effect": "None"
     },
     {
@@ -494,7 +494,7 @@
         "code/republication/verify_large_clifford.py"
       ],
       "formalization": "Written support, measurement and minimax proofs. The Brev records concern finite sampled outcomes under the stated stochastic model.",
-      "proof_file": "projection_obstruction.md",
+      "proof_file": "paper.md",
       "authority_effect": "None",
       "legacy_id": "PO-7.8.3"
     },
@@ -511,7 +511,7 @@
         "docs/republication_evidence/entropy_taylor_extensions.json"
       ],
       "formalization": "Written sign-moment derivation. Exact rational replay verifies coefficients and interval bounds on the two named examples.",
-      "proof_file": "projection_obstruction.md",
+      "proof_file": "paper.md",
       "authority_effect": "None",
       "legacy_id": "PO-6.6"
     },
@@ -530,7 +530,7 @@
         "code/tests/test_signed_cut_purity.py"
       ],
       "formalization": "Written general proof. Lean SignedCutCycle proves sign-product equality for a supplied decomposition. The generic-attainment corollary is a written polynomial argument for independently varying positive magnitudes; equal-magnitude cancellation remains possible.",
-      "proof_file": "projection_obstruction.md",
+      "proof_file": "paper.md",
       "authority_effect": "None"
     },
     {
@@ -549,7 +549,7 @@
         "docs/republication_evidence/signed_cut_receipt.json"
       ],
       "formalization": "Written all-time formula. Exact finite Python moment and Gaussian-integer calculations.",
-      "proof_file": "projection_obstruction.md",
+      "proof_file": "paper.md",
       "authority_effect": "None"
     },
     {
@@ -566,7 +566,7 @@
         "docs/republication_evidence/entropy_taylor_extensions.json"
       ],
       "formalization": "Written cosine-remainder proof with exact rational enclosure replay; no general Lean theorem.",
-      "proof_file": "projection_obstruction.md",
+      "proof_file": "paper.md",
       "authority_effect": "None"
     }
   ],

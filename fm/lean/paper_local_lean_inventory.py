@@ -24,7 +24,7 @@ OWNERS = {
     "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4/One/3.3.IrLedgerCore.lean": "fm/lean/Aleph/IrLedgerCore.lean",
     "atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4/One/3.4.IrLedgerCounterexamples.lean": "fm/lean/Aleph/IrLedgerCounterexamples.lean",
     "atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/dynamics/lean4/HamiltonJacobi.lean": "fm/lean/Aleph/HamiltonJacobi.lean",
-    "atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/dynamics/lean4/OnePhysics.lean": "fm/lean/Aleph/OnePhysics.lean",
+    "atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/dynamics/lean4/AlephPhysics.lean": "fm/lean/Aleph/AlephPhysics.lean",
     "atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/lean4/TwoShips.lean": "fm/lean/Aleph/TwoShipMemory.lean (interface imports multiple owners)",
     "atlas/papers/006_quantum_mechanics_and_gravity/007_quantum_computing/lean4/HadamardGate.lean": "fm/lean/Aleph/HadamardGate.lean",
     "atlas/papers/006_quantum_mechanics_and_gravity/007_quantum_computing/lean4/UniqueMarkQuery.lean": "fm/lean/Aleph/UniqueMarkQuery.lean",

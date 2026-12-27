@@ -332,7 +332,7 @@
   },
   {
    "id": "L57-textbook-04/mu1-not-unique",
-   "statement": "mu1_minimum_not_unique: under item count the Challenge-3 minimum is not unique up to iso: unary mark U0 and binary link BL both cost 2 and are non-isomorphic.",
+   "statement": "mu1_minimum_not_unique: under item count the Challenge-3 minimum is not unique up to iso: unary mark Unpointed and binary link BL both cost 2 and are non-isomorphic.",
    "kind": "theorem",
    "status": "lean_proved",
    "source": "textbook/units/21_mu1_not_unique.md:Derivation.mu1_minimum_not_unique",
@@ -350,7 +350,7 @@
   },
   {
    "id": "L57-textbook-04/mu2-unique",
-   "statement": "mu2_unique: under lexicographic (items, new-form arity sum) the minimum (2,1) is unique up to isomorphism, the unary mark U0.",
+   "statement": "mu2_unique: under lexicographic (items, new-form arity sum) the minimum (2,1) is unique up to isomorphism, the unary mark Unpointed.",
    "kind": "theorem",
    "status": "lean_proved",
    "source": "textbook/units/22_mu2_unique.md:Derivation.mu2_unique",

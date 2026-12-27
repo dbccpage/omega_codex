@@ -7,7 +7,7 @@ from pathlib import Path
 import fitz
 
 PKG = Path(__file__).resolve().parents[2]
-MD = PKG / "coda_or.md"
+MD = PKG / "paper.md"
 TEX = PKG / "coda_or.tex"
 PDF = PKG / "coda_or.pdf"
 ZENODO = PKG / "zenodo_metadata.json"

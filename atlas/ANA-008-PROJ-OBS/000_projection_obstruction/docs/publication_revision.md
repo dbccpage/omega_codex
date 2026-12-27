@@ -22,7 +22,7 @@ receipt is distributed beside them, outside the hashed payload. Historical
 contract/score records remain intact and carry a separate current-source binding;
 they are not a new L4 assessment.
 
-See the [claim ledger](../projection_obstruction_claim_ledger.md) and
+See the [claim ledger](../paper_claim_ledger.md) and
 [local evidence index](republication_evidence/README.md).
 
 ## Historical research revision, 2026-10-13

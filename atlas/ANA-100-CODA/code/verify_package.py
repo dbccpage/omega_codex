@@ -105,7 +105,7 @@ def validate_claims(root: Path) -> dict:
         for row in legacy
     ):
         raise ValueError("Legacy disposition has no valid destination")
-    paper = (root / "coda.md").read_text(encoding="utf-8")
+    paper = (root / "paper.md").read_text(encoding="utf-8")
     for row in actual["claims"]:
         if paper.count(f"({row['id']}") != 1:
             raise ValueError(f"Missing or duplicate claim marker: {row['id']}")

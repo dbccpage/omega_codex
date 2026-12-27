@@ -10,7 +10,7 @@ report. The novelty audit does not support a standalone discovery submission.
 
 The [condensed research record](#condensed-research-record) preserves the
 available relay and its truncation notice. The [full prompts and responses](prompts_and_responses.md)
-are a separate record. See the [current build and replay instructions](../../ONE_PHYSICS.md).
+are a separate record. See the [current build and replay instructions](../../ALEPH_PHYSICS.md).
 The commands in the verification table below describe the historical checkout.
 The [previous review](https://github.com/dbccpage/omega_codex/blob/62ffb7738c6aba56a12df6ef33000fb9eb080625/experiments/ir_and_grsrqmbell/review.md)
 retains the extended synthesis at the base revision.

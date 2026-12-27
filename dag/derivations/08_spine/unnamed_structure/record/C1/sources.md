@@ -58,7 +58,7 @@ replaced before the final run and commit.
 - Pin: `589516215f268ba600eee672fb5055997e0f5063`.
 - Source: `../../../../../../fm/lean/Aleph/0.0.2.5.0.UnnamedStructure.lean`.
 - The full Lean file and REPORT.md were read.
-- Reused type: `Unnamed.U0`; reused model: `Unnamed.boolModel`.
+- Reused type: `Unnamed.Unpointed`; reused model: `Unnamed.boolModel`.
 - Its `Ends` fields supply an involution, fixed-point-freeness, and a
   proposition asserting single-orbit coverage. The last field supplies
   inhabitance in C1's `u0_scope`.

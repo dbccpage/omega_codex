@@ -2,7 +2,7 @@
 //! `aleph_ir.subst-exp/v1` archive format.
 //!
 //! AuthorityEffect: None. Written from
-//! `omega_engine_one_aleph_ir/experiments/substitution_compression/FORMAT.md`
+//! `omega_engine/alephir/experiments/substitution_compression/FORMAT.md`
 //! only; it shares no code with the Python encoder/decoder in that
 //! folder, which is what makes its verdict independent evidence.
 //! It decodes the archive and compares the records, in order and

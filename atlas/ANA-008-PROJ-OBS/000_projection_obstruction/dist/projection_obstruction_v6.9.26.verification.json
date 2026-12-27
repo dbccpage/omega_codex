@@ -101,7 +101,7 @@
       ],
       "returncode": 0,
       "elapsed_seconds": 1.633,
-      "stdout": "build_paper_artifacts   AuthorityEffect: None\n  source : projection_obstruction.md (3760 lines)\n  toolchain: pandoc.EXE 3.7.0.2 | xelatex (version unavailable)\n  tex reproducible against pandoc.EXE 3.7.0.2: True\n",
+      "stdout": "build_paper_artifacts   AuthorityEffect: None\n  source : paper.md (3760 lines)\n  toolchain: pandoc.EXE 3.7.0.2 | xelatex (version unavailable)\n  tex reproducible against pandoc.EXE 3.7.0.2: True\n",
       "stderr": ""
     },
     {

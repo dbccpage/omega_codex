@@ -14,5 +14,5 @@ The [OWE-05 checker](owe05_occurrence.md) reconstructs the reciprocal pair on a 
 | `receipt_travel.md` | `06_review_woland_receipt.md` |
 | `mub_leaf_justification.md` | `07_review_mub_and_frozen.md` |
 | `carrying_converse.md` | `07_review_mub_and_frozen.md` |
-| `authorization_reduction.md` | `09_review_authorization_records_reading_u0.md` |
-| `u0_record_carrier.md` | `09_review_authorization_records_reading_u0.md` and `10_review_findings_and_chain_arbitration.md` |
+| `authorization_reduction.md` | `09_review_authorization_records_reading_unpointed.md` |
+| `record_carrier.md` | `09_review_authorization_records_reading_unpointed.md` and `10_review_findings_and_chain_arbitration.md` |

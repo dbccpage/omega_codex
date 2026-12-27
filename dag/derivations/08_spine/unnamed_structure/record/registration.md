@@ -1,7 +1,7 @@
-# U0 registration
+# Unpointed registration
 
 R1 starts from a supplied host carrier and a free partner map whose values form
-one orbit. Coverage is an existential in `Prop`. The `U0` record includes the
+one orbit. Coverage is an existential in `Prop`. The `Unpointed` record includes the
 involution law, which follows from freeness and coverage. OWE-01 records the host
 and OWE-203 records this supply. The `<>` inscription remains part of the
 historical record. The three supply comparisons in DER-401 and the open
@@ -10,7 +10,7 @@ host-wide question in OWE-201 still apply.
 | Registration | Checked result and scope |
 |---|---|
 | DER-800 and DER-801, R1 | Pair labels modulo exchange give one occurrence. A supplied end and decidable equality give explicit round trips with the full-support symmetric relation and the label quotient. With source equality decisions, equivariant maps are unique modulo the target swap. Existence of a map class into the Boolean target gives source equality decisions in `Prop`. The raw maps retain the swap obstruction. |
-| DER-802 and DER-803, R1 comparison | With an end selected, the oriented local bill and pointed initiality are equivalent to existence of decidable carrier equality. The Boolean instance recovers `d2`. For every supplied `U0`, existence in `Prop` of a locally characterized orientation is equivalent to `UniqueChoiceBool`. |
+| DER-802 and DER-803, R1 comparison | With an end selected, the oriented local bill and pointed initiality are equivalent to existence of decidable carrier equality. The Boolean instance recovers `d2`. For every supplied `Unpointed`, existence in `Prop` of a locally characterized orientation is equivalent to `UniqueChoiceBool`. |
 | OWE-202, discharged by DER-800 | For each carrier `X`, the schema asserts existence in `Prop` of a function `PairInput X → X × X` that picks an edge for every input. The schema is equivalent to `BinarySelection` for exactly two solutions on each fibre. `BinarySelection` implies `UniqueChoice`. The [OWE-200 comparison](../../../../../research/owe_200/README.md) records the subsequent separation and its scope. DER-402 prices the ordered schema separately. |
 | DER-804, R1 side branch | C1's declared `Build` grammar refutes atomhood for the two oriented bills among all predicates on `PtdRel`. The equivalence of the local bill to pointed initiality uses its Boolean readout. A common grammar across signatures remains open. |
 | DER-805 and DER-806, R2 side branch | Cotransitivity gives object-level sameness, and tightness relates it to host equality. The DER-90 observer schema costs WLEM. The declared catalogue can change what the listed objects force. The next-universe example reuses Unit and Empty under OWE-201. |
@@ -20,7 +20,7 @@ host-wide question in OWE-201 still apply.
 
 The oriented floor keeps OWE-02, DER-102, DER-333, DER-335 and DER-402.
 DER-331 also contains the symmetric half-occurrence bridge. The old oriented
-route supplies symmetry through OWE-03. In the U0 route symmetry follows from
+route supplies symmetry through OWE-03. In the Unpointed route symmetry follows from
 the partner law. OWE-03 separately records composition, retention and cost for
 later rungs. Directed root-cut normalization in OWE-05 and DER-56 still has
 its own orientation condition.

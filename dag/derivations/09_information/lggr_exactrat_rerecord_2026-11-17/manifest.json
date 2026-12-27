@@ -472,8 +472,8 @@
       "current_sha256": "fa15cc439968a2956f57744ba5f863b6c1929d318c433c8546e6761dd03e9de9"
     },
     {
-      "path": "dag/derivations/09_information/lggr_minimax_recovery/integration_inputs_u0_relocation.json",
-      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_lggr_minimax_recovery_integration_inputs_u0_relocation.json",
+      "path": "dag/derivations/09_information/lggr_minimax_recovery/integration_inputs_relocation.json",
+      "previous_copy": "dag/derivations/09_information/lggr_exactrat_rerecord_2026-11-17/previous_lggr_minimax_recovery_integration_inputs_relocation.json",
       "previous_sha256": "e8c262e5dbdd6edb1b4baa840b87be682a9fda837c9bf21d6ceb79ed0ed9c570",
       "current_sha256": "8e17b554e01b579c06f274722a2cdc1d03bc459acaa6a7ea3a7158e18467fa47"
     }

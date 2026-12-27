@@ -16,7 +16,7 @@ def destinations(text: str) -> list[str]:
 
 
 def build_index(root: Path) -> dict:
-    ledger = (root / "coda_claim_ledger.md").read_text(encoding="utf-8")
+    ledger = (root / "paper_claim_ledger.md").read_text(encoding="utf-8")
     claims: list[dict[str, Any]] = []
     for match in re.finditer(
         r"^\| \[(CODA-\d{2})\]\(coda\.md(?:#[^)]*)?\) \| ([A-Z_]+) \|", ledger, re.M
@@ -49,7 +49,7 @@ def build_index(root: Path) -> dict:
         "schema_version": 1,
         "paper_version": "2.0.1",
         "authority_effect": "None",
-        "ledger": "coda_claim_ledger.md",
+        "ledger": "paper_claim_ledger.md",
         "claims": claims,
         "legacy_dispositions": legacy,
     }

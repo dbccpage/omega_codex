@@ -1,4 +1,4 @@
-"""Exact finite examples for coda.md; no operational authority is issued.
+"""Exact finite examples for paper.md; no operational authority is issued.
 
 The linear evaluator is the three-coordinate packet in section 4, not a
 general linear-programming solver. All arithmetic inputs are exact.

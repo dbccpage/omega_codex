@@ -9,10 +9,10 @@ ROOT = Path(__file__).resolve().parents[2]
 
 def test_canonical_reader_targets_exist() -> None:
     targets = (
-        "coordinate_wise_additivity.md",
+        "paper.md",
         "coordinate_wise_additivity.pdf",
         "coordinate_wise_additivity.tex",
-        "coordinate_wise_additivity_claim_ledger.md",
+        "paper_claim_ledger.md",
         "docs/quick_start.md",
         "lean4/Core.lean",
         "lean4/CoordinateL1.lean",
@@ -55,8 +55,8 @@ def test_active_reader_docs_do_not_use_obsolete_routes() -> None:
         "docs/lean_claim_map.md",
         "docs/references.md",
         "code/README.md",
-        "coordinate_wise_additivity.md",
-        "coordinate_wise_additivity_claim_ledger.md",
+        "paper.md",
+        "paper_claim_ledger.md",
     )
     obsolete = (
         "jupyter_notebooks/001_reviewer_coordinate_additivity.ipynb",

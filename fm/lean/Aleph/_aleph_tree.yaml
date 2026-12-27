@@ -840,8 +840,8 @@ tree:
                     address: '0.2.4.0.22'
                     rung: R4
                     files:
-                      - stem: U0Beginning
-                        file: fm/lean/Aleph/0.2.4.0.22.U0Beginning.lean
+                      - stem: Beginning
+                        file: fm/lean/Aleph/0.2.4.0.22.Beginning.lean
                   '23':
                     address: '0.2.4.0.23'
                     rung: R4
@@ -4372,20 +4372,20 @@ tree:
                     address: '1.1.0.0.127'
                     rung: R1
                     files:
-                      - stem: OmegaOneHandoff
-                        file: fm/lean/Aleph/1.1.0.0.127.OmegaOneHandoff.lean
+                      - stem: OmegaHandoff
+                        file: fm/lean/Aleph/1.1.0.0.127.OmegaHandoff.lean
                   '128':
                     address: '1.1.0.0.128'
                     rung: R1
                     files:
-                      - stem: OmegaOnePaths
-                        file: fm/lean/Aleph/1.1.0.0.128.OmegaOnePaths.lean
+                      - stem: OmegaPaths
+                        file: fm/lean/Aleph/1.1.0.0.128.OmegaPaths.lean
                   '129':
                     address: '1.1.0.0.129'
                     rung: R1
                     files:
-                      - stem: OmegaOneSubstitution
-                        file: fm/lean/Aleph/1.1.0.0.129.OmegaOneSubstitution.lean
+                      - stem: OmegaSubstitution
+                        file: fm/lean/Aleph/1.1.0.0.129.OmegaSubstitution.lean
                   '130':
                     address: '1.1.0.0.130'
                     rung: R1
@@ -5681,7 +5681,7 @@ non_address_lean_modules:
   - fm/lean/Aleph/OmegaCodex/Presentation.lean
   - fm/lean/Aleph/OmegaCodex/ReadoutDescent.lean
   - fm/lean/Aleph/OmegaCodex/Recovery.lean
-  - fm/lean/Aleph/OnePhysics.lean
+  - fm/lean/Aleph/AlephPhysics.lean
   - fm/lean/Aleph/PhysicsAscent.lean
   - fm/lean/Aleph/PortGluing.lean
   - fm/lean/Aleph/Sciences.lean
@@ -6374,7 +6374,7 @@ file_inventory:
   - fm/lean/Aleph/0.2.4.0.2.FactorDomainsCompat.lean
   - fm/lean/Aleph/0.2.4.0.20.ThreePointMapInvalidation.lean
   - fm/lean/Aleph/0.2.4.0.21.TransportObstruction.lean
-  - fm/lean/Aleph/0.2.4.0.22.U0Beginning.lean
+  - fm/lean/Aleph/0.2.4.0.22.Beginning.lean
   - fm/lean/Aleph/0.2.4.0.23.BoundaryWeights.lean
   - fm/lean/Aleph/0.2.4.0.3.InterpreterLimits.lean
   - fm/lean/Aleph/0.2.4.0.4.NetworkFidelity.lean
@@ -6820,9 +6820,9 @@ file_inventory:
   - fm/lean/Aleph/1.1.0.0.124.ObstructionReadings.lean
   - fm/lean/Aleph/1.1.0.0.125.OccurrenceChartGluing.lean
   - fm/lean/Aleph/1.1.0.0.126.OccurrenceCoverage.lean
-  - fm/lean/Aleph/1.1.0.0.127.OmegaOneHandoff.lean
-  - fm/lean/Aleph/1.1.0.0.128.OmegaOnePaths.lean
-  - fm/lean/Aleph/1.1.0.0.129.OmegaOneSubstitution.lean
+  - fm/lean/Aleph/1.1.0.0.127.OmegaHandoff.lean
+  - fm/lean/Aleph/1.1.0.0.128.OmegaPaths.lean
+  - fm/lean/Aleph/1.1.0.0.129.OmegaSubstitution.lean
   - fm/lean/Aleph/1.1.0.0.13.DyadicPresentation.lean
   - fm/lean/Aleph/1.1.0.0.130.OneWayReading.lean
   - fm/lean/Aleph/1.1.0.0.131.OriginalGenesisObserver.lean
@@ -7370,7 +7370,7 @@ file_inventory:
   - fm/lean/Aleph/OmegaCodex/Presentation.lean
   - fm/lean/Aleph/OmegaCodex/ReadoutDescent.lean
   - fm/lean/Aleph/OmegaCodex/Recovery.lean
-  - fm/lean/Aleph/OnePhysics.lean
+  - fm/lean/Aleph/AlephPhysics.lean
   - fm/lean/Aleph/PhysicsAscent.lean
   - fm/lean/Aleph/PortGluing.lean
   - fm/lean/Aleph/README.md

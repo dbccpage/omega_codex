@@ -3,7 +3,7 @@ Q canonical claim and status ledger
 
 > **Local Lean in this package.** Mechanization shipped here is `lean4/coda_q_*.lean` (namespace `CodaQ`), a small declaration-schema slice (mode-being unpacking, admission-debt records, profile-collision firewall). It does **not** replay `omega_engine` `Paper_Q` / generated `paper_9999` 98× `MECHANIZED` rows. Citations of `Paper_Q.*` below are historical pointers, not files in this checkout.
 
-**Paper:** `coda_q.md` — Level Q v1.0.2 Pre-Print: Quarantined Frontier Probes Beyond the Finite-Shadow Tower
+**Paper:** `paper.md` — Level Q v1.0.2 Pre-Print: Quarantined Frontier Probes Beyond the Finite-Shadow Tower
 **Document ID:** OMEGA-Q-1.0
 **Canonical reconciliation:** G8, 2026-07-17
 **Status authority:** historical generated `paper_9999.md` is **not in this checkout**; this file is a readable paper-to-ENC crosswalk, not an independent status mint. Local evidence is `lean4/coda_q_*.lean` plus `code/tests/test_coda_q.py`.

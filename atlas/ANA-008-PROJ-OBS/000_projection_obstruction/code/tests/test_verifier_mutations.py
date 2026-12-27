@@ -57,7 +57,7 @@ def receipt() -> dict:
 @pytest.fixture
 def isolated_identity(tmp_path):
     """Copy actual identity inputs, without manufacturing a different version."""
-    for name in ("release_identity.json", "pyproject.toml", "projection_obstruction.md"):
+    for name in ("release_identity.json", "pyproject.toml", "paper.md"):
         shutil.copyfile(PACKAGE_ROOT / name, tmp_path / name)
     return tmp_path
 
@@ -252,7 +252,7 @@ def test_recent_claims_are_registered_in_both_ledgers_and_dependency_inventory()
         "V6925-CUT-ENTROPY", "V6926-SIGNED-CYCLE-ONSET",
         "V6926-EXACT-RING-CONTROLS",
     }
-    yaml_text = (PACKAGE_ROOT / "projection_obstruction_claim_ledger.yaml").read_text(encoding="utf-8")
+    yaml_text = (PACKAGE_ROOT / "paper_claim_ledger.yaml").read_text(encoding="utf-8")
     yaml_ids = set(re.findall(r"^  - claim_id: (\S+)", yaml_text, re.MULTILINE))
     dependencies = json.loads((PACKAGE_ROOT / "docs/claim_dependencies.json").read_text(encoding="utf-8"))
     assert required <= set(evidence.load_required_claim_ids())

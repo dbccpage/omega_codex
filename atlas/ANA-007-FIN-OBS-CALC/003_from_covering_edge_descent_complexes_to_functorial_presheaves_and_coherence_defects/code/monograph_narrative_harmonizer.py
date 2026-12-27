@@ -5,9 +5,9 @@ AuthorityEffect: None.
 This module automates the harmonization and epistemic verification of the monograph:
   `001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects.md`
 and its companion artifacts:
-  - `covering_edge_descent.md`
-  - `covering_edge_descent_claim_ledger.md`
-  - `covering_edge_descent_claim_ledger.yaml`
+  - `paper.md`
+  - `paper_claim_ledger.md`
+  - `paper_claim_ledger.yaml`
   - `SHA256SUMS`
 
 Enforces strict compliance with:
@@ -39,9 +39,9 @@ from typing import Any, Dict, List, Optional, Sequence, Set, Tuple
 
 PACKAGE_ROOT = Path(__file__).resolve().parents[1]
 CANONICAL_MD = PACKAGE_ROOT / "001_from_covering_edge_descent_complexes_to_functorial_presheaves_and_coherence_defects.md"
-LEGACY_MD = PACKAGE_ROOT / "covering_edge_descent.md"
-CLAIM_LEDGER_MD = PACKAGE_ROOT / "covering_edge_descent_claim_ledger.md"
-CLAIM_LEDGER_YAML = PACKAGE_ROOT / "covering_edge_descent_claim_ledger.yaml"
+LEGACY_MD = PACKAGE_ROOT / "paper.md"
+CLAIM_LEDGER_MD = PACKAGE_ROOT / "paper_claim_ledger.md"
+CLAIM_LEDGER_YAML = PACKAGE_ROOT / "paper_claim_ledger.yaml"
 SHA256_FILE = PACKAGE_ROOT / "SHA256SUMS"
 
 # Expected 10 Upgrade Theorems in PO-001 v2.0

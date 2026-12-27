@@ -2,7 +2,7 @@
   "schema_version": 1,
   "paper_version": "2.0.1",
   "authority_effect": "None",
-  "ledger": "coda_claim_ledger.md",
+  "ledger": "paper_claim_ledger.md",
   "claims": [
     {
       "id": "CODA-01",

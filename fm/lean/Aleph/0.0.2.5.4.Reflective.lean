@@ -9,7 +9,7 @@ open OmegaCodex.Computation.ReachCertificate
   (Word checkWord encodeInput swapRules swap_input_word swap_input_word_accepted malformed_input_refused)
 
 /-- The sum door, with exchange of injections. -/
-def sumModel : U0 :=
+def sumModel : Unpointed :=
   ⟨Unit ⊕ Unit, ⟨(fun | .inl _ => .inr () | .inr _ => .inl ()),
     (by rintro (⟨⟩ | ⟨⟩) <;> rfl),
     (by rintro (⟨⟩ | ⟨⟩) <;> intro h <;> nomatch h),
@@ -19,7 +19,7 @@ theorem sum_models_pair : IsIso sumModel boolModel :=
   @iso_bool sumModel (inferInstanceAs (DecidableEq (Unit ⊕ Unit)))
 
 /-- The option door gives the same exchange with different constructors. -/
-def optionModel : U0 :=
+def optionModel : Unpointed :=
   ⟨Option Unit, ⟨(fun | none => some () | some _ => none),
     (by rintro (_ | ⟨⟩) <;> rfl),
     (by rintro (_ | ⟨⟩) <;> intro h <;> nomatch h),
@@ -40,7 +40,7 @@ def propSwap (p : PropPair) : PropPair :=
     · exact Or.inr ((congrArg Not e).trans (propext ⟨fun _ => True.intro, fun _ => id⟩))
     · exact Or.inl ((congrArg Not e).trans (propext ⟨fun hn => hn True.intro, False.elim⟩))⟩
 
-def propModel : U0 :=
+def propModel : Unpointed :=
   ⟨PropPair, ⟨propSwap, (by
     intro p
     apply Subtype.ext

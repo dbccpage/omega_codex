@@ -839,7 +839,7 @@ here.
 
 ## Cross-paper evidence on the original terms
 
-Read the [integrated section](paper.md#two-ships-and-the-limits-of-reconstruction), the [Two Ships crosswalk](docs/two_ships/consolidation_crosswalk.md) and the [finite QM and computing replay](../010_theory_of_finite_quantum_mechanics/ONE_PHYSICS.md). This supplement keeps the numbered edition unchanged.
+Read the [integrated section](paper.md#two-ships-and-the-limits-of-reconstruction), the [Two Ships crosswalk](docs/two_ships/consolidation_crosswalk.md) and the [finite QM and computing replay](../010_theory_of_finite_quantum_mechanics/ALEPH_PHYSICS.md). This supplement keeps the numbered edition unchanged.
 
 | Source IDs | Terms and result | Evidence and limit |
 |---|---|---|

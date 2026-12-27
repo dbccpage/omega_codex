@@ -8,7 +8,7 @@ Start with the **claim ID** when you have one. The subject taxonomy connects the
 
 | Looking for | Start here |
 | --- | --- |
-| What a comparison preserves from a first-person account | [U0 rounds and finite examples](../../atlas/papers/000_anomalon_cosmos/ANA-003-GEN/paper.md) · [U0 Lean studies](../../fm/lean/AnomalonCosmos/U0/README.md) |
+| What a comparison preserves from a first-person account | [Unpointed rounds and finite examples](../../atlas/papers/000_anomalon_cosmos/ANA-003-GEN/paper.md) · [Unpointed Lean studies](../../fm/lean/AnomalonCosmos/Unpointed/README.md) |
 | The mark, Primitive Difference, refusal, and what a report forgets | [01 · Pre-Genesis](01_pregenesis/README.md) · [DER-01](01_pregenesis/der_01_n03_n09_primitive_difference.md) |
 | Genesis regime records and current proof locations | [02 · Genesis](02_genesis/README.md) · [Genesis proof guide](02_genesis/genesis_proofs.md) · [U1 work queue](../../fm/lean/AnomalonCosmos/U1/WORK_QUEUE.md) |
 | When does a returned correction count as a reply to my choice? | [OWE-05](owe_05_occurrence_license/claim_ledger.md) · [U1 grip experiment](../../fm/lean/AnomalonCosmos/U1/WORK_QUEUE.md#can-my-grip-tell-that-you-answered-this-choice-here) |

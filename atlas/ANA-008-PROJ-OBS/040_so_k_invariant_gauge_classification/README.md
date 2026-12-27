@@ -129,11 +129,11 @@ so_k_invariant_gauge_classification/
 │   ├── so_k_invariant_gauge_classification.ipynb
 │   └── visual_gauge_rigidity_and_separation.ipynb
 ├── lean4/                      # Lean 4 formalization package
-├── so_k_invariant_gauge_classification.md   # Complete preprint manuscript
+├── paper.md   # Complete preprint manuscript
 ├── so_k_invariant_gauge_classification.tex  # LaTeX source
 ├── so_k_invariant_gauge_classification.pdf  # Compiled preprint PDF
-├── so_k_invariant_gauge_classification_claim_ledger.md # Claim ledger
-├── so_k_invariant_gauge_classification_change_log.md    # Release change log
+├── paper_claim_ledger.md # Claim ledger
+├── paper_change_log.md    # Release change log
 ├── zenodo_metadata.json        # Zenodo deposit metadata (v2.0.0)
 ├── pyproject.toml              # Build and dependency configuration
 └── uv.lock                     # Resolved reproducible environment

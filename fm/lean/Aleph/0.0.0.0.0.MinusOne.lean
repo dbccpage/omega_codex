@@ -12,7 +12,7 @@ below is zero-axiom, but the functional bit bridge
 depends on `propext`; no file-wide zero-axiom claim is made.
 
 Provenance: consolidated from
-`atlas/ANA-000-ONE-ALEPH/lean4/One/0.0.MinusOne.lean`
+`atlas/ANA-000-ALEPH/lean4/AlephCore/0.0.MinusOne.lean`
 and `One/4.0.ConstructiveSynthesis.lean` (`F01` exclusive-verdict repair,
 `4`-tier gluing stratification, Lawvere self-pairing theorem, and exact
 `bitConfrontation` bridge into functional `KernelO`).
@@ -568,7 +568,7 @@ theorem bitConfrontation_obstruction_iff_kernelO {X : Type u} {R : Type v}
 
 /-! ## Section 6: Recovered paper-local MinusOne content (PR #1584)
 
-Migrated from `atlas/ANA-000-ONE-ALEPH/lean4/One/0.0.MinusOne.lean`
+Migrated from `atlas/ANA-000-ALEPH/lean4/AlephCore/0.0.MinusOne.lean`
 (namespace `MinusOne`) after declaration-level census: scope system,
 bipartite escape, Lawvere/projection-obstruction separation, magmoidal
 diagonal, kernel/image incidence, and coupled two-edge kernels were

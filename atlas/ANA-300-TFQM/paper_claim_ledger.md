@@ -208,7 +208,7 @@ Route breakdown (`1,034` total): `DERIVED_LEAN: 308`, `DERIVED_PROSE: 116`, `COM
 
 ## Cross-paper evidence on the original terms
 
-Read the [integrated section](paper.md#which-records-survive-composition), the [Two Ships crosswalk](../000_general_relativity/docs/two_ships/consolidation_crosswalk.md) and the [finite QM and computing replay](ONE_PHYSICS.md). This supplement keeps the numbered edition unchanged.
+Read the [integrated section](paper.md#which-records-survive-composition), the [Two Ships crosswalk](../000_general_relativity/docs/two_ships/consolidation_crosswalk.md) and the [finite QM and computing replay](ALEPH_PHYSICS.md). This supplement keeps the numbered edition unchanged.
 
 | Source IDs | Terms and result | Evidence and limit |
 |---|---|---|

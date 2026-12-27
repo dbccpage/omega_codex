@@ -480,7 +480,7 @@
       ],
       "existing_omega_copies": [
         {
-          "file": "../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.cochain.dhnf.yaml",
+          "file": "../../../../atlas/ANA-053-SYMBOLGAME/normal_forms_wdp/nf.cochain.dhnf.yaml",
           "sha256": "618d7e3704087043938fd15857c3a9b42e86038838f0c49921d443b333c12e3a",
           "byte_identical_to_source": false
         },
@@ -490,7 +490,7 @@
           "byte_identical_to_source": false
         },
         {
-          "file": "../../../../atlas/ANA-000-ONE-ALEPH/normal_forms/mssn/nf.cochain.dhnf.yaml",
+          "file": "../../../../atlas/ANA-000-ALEPH/normal_forms/mssn/nf.cochain.dhnf.yaml",
           "sha256": "ae963aba774fbf17778bdb45f65d30e50115aade673cc32bdfe73f351565df8f",
           "byte_identical_to_source": false
         }
@@ -578,7 +578,7 @@
       "linked_implementation_reviews": [],
       "existing_omega_copies": [
         {
-          "file": "../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.coda.eqnf.yaml",
+          "file": "../../../../atlas/ANA-053-SYMBOLGAME/normal_forms_wdp/nf.coda.eqnf.yaml",
           "sha256": "3c3ba1059effab0b4ec861bfe088700ad5af6107e7d82f2212155682e614aed2",
           "byte_identical_to_source": false
         }
@@ -666,7 +666,7 @@
       "linked_implementation_reviews": [],
       "existing_omega_copies": [
         {
-          "file": "../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.coda.gbqnf.yaml",
+          "file": "../../../../atlas/ANA-053-SYMBOLGAME/normal_forms_wdp/nf.coda.gbqnf.yaml",
           "sha256": "dc4e8afbbce38a9ed7b520b161f7dd34a50fca5cc24d85514d96ed0a903b7ad3",
           "byte_identical_to_source": false
         }
@@ -776,7 +776,7 @@
       ],
       "existing_omega_copies": [
         {
-          "file": "../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.coda.tsnf.yaml",
+          "file": "../../../../atlas/ANA-053-SYMBOLGAME/normal_forms_wdp/nf.coda.tsnf.yaml",
           "sha256": "d446bf4136f2e8b48662da2207597c3673acb076fdd69b96272e2c194c33fdde",
           "byte_identical_to_source": false
         },
@@ -786,7 +786,7 @@
           "byte_identical_to_source": false
         },
         {
-          "file": "../../../../atlas/ANA-000-ONE-ALEPH/normal_forms/mssn/nf.coda.tsnf.yaml",
+          "file": "../../../../atlas/ANA-000-ALEPH/normal_forms/mssn/nf.coda.tsnf.yaml",
           "sha256": "95e539f2ad9f3fe7f6fcff9308b82ba404a0fdbca0317fbbb01385e93b794f04",
           "byte_identical_to_source": false
         }
@@ -1071,7 +1071,7 @@
       ],
       "existing_omega_copies": [
         {
-          "file": "../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.fsp.bssnf.yaml",
+          "file": "../../../../atlas/ANA-053-SYMBOLGAME/normal_forms_wdp/nf.fsp.bssnf.yaml",
           "sha256": "a4a7aae87b59207bbe3e1a77b68067aa4e5e94801edcd65b267aeb28994927a5",
           "byte_identical_to_source": false
         }
@@ -1171,7 +1171,7 @@
       ],
       "existing_omega_copies": [
         {
-          "file": "../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.fsp.micnf.yaml",
+          "file": "../../../../atlas/ANA-053-SYMBOLGAME/normal_forms_wdp/nf.fsp.micnf.yaml",
           "sha256": "a4dc2755b57e32ad687f64df9ddef388ba662dea599b9394e4c0792445cf5935",
           "byte_identical_to_source": false
         }
@@ -1420,7 +1420,7 @@
       "linked_implementation_reviews": [],
       "existing_omega_copies": [
         {
-          "file": "../../../../atlas/ANA-000-ONE-ALEPH/normal_forms/mssn/nf.representation.gnf.yaml",
+          "file": "../../../../atlas/ANA-000-ALEPH/normal_forms/mssn/nf.representation.gnf.yaml",
           "sha256": "7d1d1c078b88c8cf0fff22e6996678c421b4d03ede92cd3336d3a066356699f8",
           "byte_identical_to_source": false
         }
@@ -1713,7 +1713,7 @@
       "import_decision": "adapt_after_slice_agreement",
       "omega_comparison": [
         {
-          "file": "../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/README.md",
+          "file": "../../../../atlas/ANA-053-SYMBOLGAME/normal_forms_wdp/README.md",
           "extent": "Full README read in round1; current prose/table mismatch verified.",
           "relationship": "A bounded inventory check is useful here, but no need to import a package-level catalog and its PyYAML dependency wholesale."
         }
@@ -1886,7 +1886,7 @@
       "import_decision": "reference_only",
       "omega_comparison": [
         {
-          "file": "../../../../atlas/ANA-000-ONE-ALEPH/normal_forms/mssn/nf.recursion.asrf.yaml",
+          "file": "../../../../atlas/ANA-000-ALEPH/normal_forms/mssn/nf.recursion.asrf.yaml",
           "extent": "Located by filename; contents not reviewed in this round.",
           "relationship": "An ASRF contract is already present, so direct copying another implementation would first require deciding whether an operational graph-audit task is actually needed."
         }
@@ -1977,7 +1977,7 @@
       "import_decision": "adapt_after_slice_agreement",
       "omega_comparison": [
         {
-          "file": "../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.fsp.micnf.yaml",
+          "file": "../../../../atlas/ANA-053-SYMBOLGAME/normal_forms_wdp/nf.fsp.micnf.yaml",
           "extent": "Existing contract location identified by earlier normal-form index; full contract not reread in this round.",
           "relationship": "Already names meron involutive cancellation. Compare the exact finite carrier and four laws before proposing another contract."
         },
@@ -2134,12 +2134,12 @@
       ],
       "omega_overlap": [
         {
-          "file": "../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.evidence.loss_ledger.yaml",
+          "file": "../../../../atlas/ANA-053-SYMBOLGAME/normal_forms_wdp/nf.evidence.loss_ledger.yaml",
           "extent": "Complete file read this round.",
           "relationship": "Existing draft already requires nonempty entries when distinctions are erased and distinguishes accounting from preventing loss; this implementation's optional-entry path does not meet that stated condition."
         },
         {
-          "file": "../../../../atlas/ANA-000-ONE-ALEPH/normal_forms/gen/normal_forms__nf.epistemic.authority.yaml",
+          "file": "../../../../atlas/ANA-000-ALEPH/normal_forms/gen/normal_forms__nf.epistemic.authority.yaml",
           "extent": "Complete file read this round.",
           "relationship": "Existing draft separates availability, validity, certification, authorization and actionability, and requires an explicit authorization witness; returned booleans here must not collapse those gates."
         }
@@ -2412,12 +2412,12 @@
       "import_decision": "reuse_existing",
       "omega_comparison": [
         {
-          "file": "../../../../atlas/ANA-000-ONE-ALEPH/levels/mssn/mathematics/code/smith_normal_form.py",
+          "file": "../../../../atlas/ANA-000-ALEPH/levels/mssn/mathematics/code/smith_normal_form.py",
           "extent": "Read lines 1-160 of current file, including SNFReceipt and beginning of SmithNormalForm.decompose.",
           "relationship": "Existing Omega code exposes S,P,Q, decomposition validity and determinant fields. Its actual correctness was not revalidated, but this richer receipt is a better starting comparison than copying a function returning invariant factors only."
         },
         {
-          "file": "../../../../atlas/ANA-000-ONE-ALEPH/levels/mssn/mathematics/tests/test_adversarial_smith_snf.py",
+          "file": "../../../../atlas/ANA-000-ALEPH/levels/mssn/mathematics/tests/test_adversarial_smith_snf.py",
           "extent": "Located by filename only; contents not reviewed in this round.",
           "relationship": "Existing adversarial test location to inspect before any new Smith implementation proposal."
         }
@@ -3078,7 +3078,7 @@
       ],
       "omega_overlap": [
         {
-          "file": "../../../../atlas/ANA-000-ONE-ALEPH/code/gen/trace_algebra.py",
+          "file": "../../../../atlas/ANA-000-ALEPH/code/gen/trace_algebra.py",
           "extent": "Complete file read this round, lines1-96.",
           "relationship": "TRecord.is_well_formed replays a typed state transition and guard, rather than equating record presence with correctness; the same explicit operational-check boundary is useful for schema fences."
         }
@@ -3281,7 +3281,7 @@
       ],
       "omega_overlap": [
         {
-          "file": "../../../../atlas/ANA-000-ONE-ALEPH/code/gen/trace_algebra.py",
+          "file": "../../../../atlas/ANA-000-ALEPH/code/gen/trace_algebra.py",
           "extent": "Complete file read this round, lines1-96.",
           "relationship": "Existing trace_commutes checks concrete alternate execution orders on supplied states, keeping finite operational comparison separate from universal claims; that is the appropriate test-level comparison."
         }

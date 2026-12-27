@@ -53716,7 +53716,7 @@ claims:
   - claim_id: OWE-3639
     claim_name: Local-stage or completion solvability does not establish original-carrier solvability.
     claim_text: 'Recovered claim (medium value): Local-stage or completion solvability does not establish original-carrier
-      solvability. Legacy source: papers/040_lggr_iv_finite_presentations_completion_relative/lggr_iv_finite_presentations_completion_relative_claim_ledger.md:P1.
+      solvability. Legacy source: papers/040_lggr_iv_finite_presentations_completion_relative/paper_claim_ledger.md:P1.
       Listed in the legacy claim map legacy_2026-11-10/LGGR-01.map.json as LGGR-01/fp-no-completion-laundering; not found
       on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.'
     ledger_kind: node_entry
@@ -53736,7 +53736,7 @@ claims:
   - claim_id: OWE-3640
     claim_name: For a finite-dimensional realizable defect space Y, soundness gives a finite C with I(s) <= C max_a …
     claim_text: 'Recovered claim (medium value): For a finite-dimensional realizable defect space Y, soundness gives a
-      finite C with I(s) <= C max_a J^a(s); C = 1/min{p(w): w in Y, |w|_1=1}, and C=1 if Y={0}. Legacy source: papers/050_lggr_v_local_green_global_red/lggr_v_local_green_global_red.md:§4
+      finite C with I(s) <= C max_a J^a(s); C = 1/min{p(w): w in Y, |w|_1=1}, and C=1 if Y={0}. Legacy source: papers/050_lggr_v_local_green_global_red/paper.md:§4
       (LGR-T5B). Listed in the legacy claim map legacy_2026-11-10/LGGR-02.map.json as LGGR-02/finite-dim-recovery-constant;
       not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.'
     ledger_kind: node_entry

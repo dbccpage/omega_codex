@@ -37,7 +37,7 @@
   ],
   "bucket": "DERIVED",
   "claim_role": "characterization",
-  "code": "U0-APART-FIRST",
+  "code": "Unpointed-APART-FIRST",
   "defines_terms": [],
   "gate_status": "APPROVED",
   "holds_on": [

@@ -9,7 +9,7 @@ no existing Aleph owner for the probe-subset marked report or its
 Address: next leaf after `0.8.1.0.8.PartitionAppendObstruction` in the
 0.8.1.0 finite-report sequence (FiniteReportIR .. PartitionAppendObstruction).
 Source of record at census time:
-`omega_engine_one_aleph_ir/distinctions/cp3/MarkedPartition.lean`
+`omega_engine/alephir/distinctions/cp3/MarkedPartition.lean`
 (blob `a2a443a989a15c54252c6921ea5d1a953b1b5d54` at `e1e9f819`).
 Post-#1623 (main `3d93b2fa`) that path is gone (renamed) and the
 source copy lives at `fm/lean/AlephIR/MarkedPartition.lean`

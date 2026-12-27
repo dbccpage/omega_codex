@@ -84,7 +84,7 @@
       "import_decision": "adapt_after_slice_agreement",
       "omega_comparison": [
         {
-          "file": "../../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/README.md",
+          "file": "../../../../../atlas/ANA-053-SYMBOLGAME/normal_forms_wdp/README.md",
           "extent": "Full README read in round1; current prose/table mismatch verified.",
           "relationship": "A bounded inventory check is useful here, but no need to import a package-level catalog and its PyYAML dependency wholesale."
         }
@@ -258,12 +258,12 @@
       "import_decision": "reuse_existing",
       "omega_comparison": [
         {
-          "file": "../../../../../atlas/ANA-000-ONE-ALEPH/levels/mssn/mathematics/code/smith_normal_form.py",
+          "file": "../../../../../atlas/ANA-000-ALEPH/levels/mssn/mathematics/code/smith_normal_form.py",
           "extent": "Read lines 1-160 of current file, including SNFReceipt and beginning of SmithNormalForm.decompose.",
           "relationship": "Existing Omega code exposes S,P,Q, decomposition validity and determinant fields. Its actual correctness was not revalidated, but this richer receipt is a better starting comparison than copying a function returning invariant factors only."
         },
         {
-          "file": "../../../../../atlas/ANA-000-ONE-ALEPH/levels/mssn/mathematics/tests/test_adversarial_smith_snf.py",
+          "file": "../../../../../atlas/ANA-000-ALEPH/levels/mssn/mathematics/tests/test_adversarial_smith_snf.py",
           "extent": "Located by filename only; contents not reviewed in this round.",
           "relationship": "Existing adversarial test location to inspect before any new Smith implementation proposal."
         }
@@ -318,7 +318,7 @@
       "import_decision": "adapt_after_slice_agreement",
       "omega_comparison": [
         {
-          "file": "../../../../../atlas/ANA-051-PFP-SYMGAME/normal_forms_wdp/nf.fsp.micnf.yaml",
+          "file": "../../../../../atlas/ANA-053-SYMBOLGAME/normal_forms_wdp/nf.fsp.micnf.yaml",
           "extent": "Existing contract location identified by earlier normal-form index; full contract not reread in this round.",
           "relationship": "Already names meron involutive cancellation. Compare the exact finite carrier and four laws before proposing another contract."
         },
@@ -386,7 +386,7 @@
       "import_decision": "reference_only",
       "omega_comparison": [
         {
-          "file": "../../../../../atlas/ANA-000-ONE-ALEPH/normal_forms/mssn/nf.recursion.asrf.yaml",
+          "file": "../../../../../atlas/ANA-000-ALEPH/normal_forms/mssn/nf.recursion.asrf.yaml",
           "extent": "Located by filename; contents not reviewed in this round.",
           "relationship": "An ASRF contract is already present, so direct copying another implementation would first require deciding whether an operational graph-audit task is actually needed."
         }

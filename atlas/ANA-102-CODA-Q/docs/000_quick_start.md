@@ -12,4 +12,4 @@ python -m pytest code/tests -q
 In `lean4/`, run `lake build` and `lake env lean Algebra.lean`.
 The Python examples check finite exact rational data. Completion, density,
 surjectivity and uniform extension are Lean/mathlib statements, not Python
-smoke-test conclusions. See `../coda_q_claim_ledger.md`.
+smoke-test conclusions. See `../paper_claim_ledger.md`.

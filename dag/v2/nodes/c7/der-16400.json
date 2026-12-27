@@ -25,7 +25,7 @@
     {
       "content_sha256": "b15e685d0e94f50b29b2673fa3a6a2cf6fa605a2c061a20374bdfb63d1dbfef8",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/U0/ObserverPairsCompat.lean",
+      "path": "fm/lean/AnomalonCosmos/Unpointed/ObserverPairsCompat.lean",
       "role": "secondary_lean_source"
     },
     {

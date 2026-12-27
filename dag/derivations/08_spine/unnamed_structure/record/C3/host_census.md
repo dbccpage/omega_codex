@@ -19,7 +19,7 @@ to list the entire transitive kernel dependency set.
 | U | A bundle or binder in `Type 1`, including equality between terms of `Type` |
 | R | `Nat`, including `Fin n` indices and their proofs |
 
-`Prop : Type` is an input at the carrier level. `PtdRel`, `Setting` and `U0` live in
+`Prop : Type` is an input at the carrier level. `PtdRel`, `Setting` and `Unpointed` live in
 `Type 1`. Names of bundled objects in a proof use those universes. A numeral
 only used as an index in an ordinary finite carrier is recorded as `R`.
 The theorem census and the axiom census answer different questions. The

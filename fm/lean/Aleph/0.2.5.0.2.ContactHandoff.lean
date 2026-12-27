@@ -23,10 +23,10 @@ the source and occasion of delivery. Both sends can be specified simultaneously.
 
 set_option autoImplicit false
 
-namespace OmegaCodex.U1.ContactHandoff
+namespace OmegaCodex.Genesis.ContactHandoff
 
 open OmegaCodex.Cosmos.EncounterPerformance
-open OmegaCodex.U1.LocalContactWarrant
+open OmegaCodex.Genesis.LocalContactWarrant
 
 universe u v
 
@@ -75,4 +75,4 @@ theorem held_contacts_defeat_freshness {V : Type u} (read : Contacts → V) :
   have held := (warrantsAt_iff _ _ _).mp warrant (live, live) rfl
   exact Bool.noConfusion (congrArg Prod.fst held.1)
 
-end OmegaCodex.U1.ContactHandoff
+end OmegaCodex.Genesis.ContactHandoff

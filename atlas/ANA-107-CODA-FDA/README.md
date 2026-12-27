@@ -79,11 +79,11 @@ CODA-FDA formalizes finite descent standing: standing is an internal recorded de
 | `code/generate_figures.py` | Script generating pedagogical visualization of guard satisfaction progression. | `code/tests/test_fda_generate_figures.py` |
 | `lean4/GtfdaAuthorityCore.lean` | Constructive Lean 4 formalization proving definitional firewalls (FDA-T1–T4, FDA-C1) with 0 non-kernel axioms. | `lean4/GtfdaAuthorityCoreAudit.lean`, `lake build` |
 | `lean4/FDA.lean`, `lean4/Algebra.lean` | Lean 4 multi-stage pipeline and regime reconstruction proofs (FDA-T5–T8, observation firewall, replay standing) under `{propext}`. | `lean4/Algebra.lean`, `lake build` |
-| `coda_fda.md` | Primary authoritative manuscript (editable Markdown). | Rendered in package root |
+| `paper.md` | Primary authoritative manuscript (editable Markdown). | Rendered in package root |
 | `coda_fda.tex` | LaTeX typesetting source with formal math definitions and citations. | `xelatex coda_fda.tex` |
 | `coda_fda.pdf` | Reader-facing compiled PDF publication artifact. | PDF viewer |
-| `coda_fda_claim_ledger.md` | Maintained claim ledger cataloging definitions, theorems, halt guard specifications, fault injection mutation matrix, non-claims, and open obligations. | Human review & cross-audit |
-| `coda_fda_change_log.md` | Maintained version change log recording measured remediation and release history. | Human review |
+| `paper_claim_ledger.md` | Maintained claim ledger cataloging definitions, theorems, halt guard specifications, fault injection mutation matrix, non-claims, and open obligations. | Human review & cross-audit |
+| `paper_change_log.md` | Maintained version change log recording measured remediation and release history. | Human review |
 | `lean4/axiom_report.txt` | Dated Lean 4 compilation and axiom whitelist verification receipt. | Source verification |
 | `public_export/fig1_authority_gate_descent.png` | Pedagogical teaching asset for companion notebooks illustrating discrete guard satisfaction. | `jupyter_notebooks/001_*.ipynb` |
 | `docs/zenodo_20472337_corrigendum.md` | Historical correction record for Zenodo record 20472337. | Preserved documentation |

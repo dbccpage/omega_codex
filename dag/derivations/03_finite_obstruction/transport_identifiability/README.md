@@ -76,4 +76,4 @@ cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g03 
 cargo run --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g05 --bin audit_wdp_derivation_papers
 ```
 
-[Validation](evidence/validation.json) records the actual run results and source hashes. The [audit entry](../der_9162_transport_identifiability.md) places this nested package in the full derivation-paper audit. Historical DAG receipts and source bytes remain unchanged. Adding the Lake target changes the Lakefile digest; only the two active operational U0 receipt bindings are refreshed, followed by their required S3/S4 replays.
+[Validation](evidence/validation.json) records the actual run results and source hashes. The [audit entry](../der_9162_transport_identifiability.md) places this nested package in the full derivation-paper audit. Historical DAG receipts and source bytes remain unchanged. Adding the Lake target changes the Lakefile digest; only the two active operational Unpointed receipt bindings are refreshed, followed by their required S3/S4 replays.

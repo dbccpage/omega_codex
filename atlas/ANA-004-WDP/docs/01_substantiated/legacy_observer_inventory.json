@@ -440,7 +440,7 @@
       "bundled_path": "docs/source_archive/coda_original_source_snapshot/96f536e6c72cb766bae61964dd4397f53667fa01c110df62775542f07fe8eb19.txt"
     },
     {
-      "recorded_path": "004_calculus_of_observers_and_observation/merged_sources/vector_and_quantum_observer_geometries.md",
+      "recorded_path": "004_calculus_of_observers_and_observation/merged_sources/paper.md",
       "recorded_sha256": "576d1612d55c64d11344d79ca1457e4a00dc8ddc3c77122d5b45bbdfc5d1da09",
       "recorded_bytes": 56690,
       "local_candidates": [],
@@ -448,17 +448,17 @@
       "reachable_history_exact_matches": [],
       "https_source_recovery": {
         "exact_match": true,
-        "local_recovered_path": "/workspace/.wdp-source-recovery/004_calculus_of_observers_and_observation/merged_sources/vector_and_quantum_observer_geometries.md",
+        "local_recovered_path": "/workspace/.wdp-source-recovery/004_calculus_of_observers_and_observation/merged_sources/paper.md",
         "evidence": [
           {
             "repository": "dbccpage/CODA",
             "commit": "adce498821aae1d5168bf40d8ec9c97c02401840",
-            "repository_path": "coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/parts/004_calculus_of_observers_and_observation/merged_sources/vector_and_quantum_observer_geometries.md",
+            "repository_path": "coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/parts/004_calculus_of_observers_and_observation/merged_sources/paper.md",
             "git_blob": "744ec764e9157263d7835e839a4ef151ade017de",
             "actual_sha256": "576d1612d55c64d11344d79ca1457e4a00dc8ddc3c77122d5b45bbdfc5d1da09",
             "actual_bytes": 56690,
             "exact_match": true,
-            "url": "https://raw.githubusercontent.com/dbccpage/CODA/adce498821aae1d5168bf40d8ec9c97c02401840/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/parts/004_calculus_of_observers_and_observation/merged_sources/vector_and_quantum_observer_geometries.md"
+            "url": "https://raw.githubusercontent.com/dbccpage/CODA/adce498821aae1d5168bf40d8ec9c97c02401840/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_witnessed_difference_programme/parts/004_calculus_of_observers_and_observation/merged_sources/paper.md"
           }
         ]
       },
@@ -1751,12 +1751,12 @@
           }
         },
         {
-          "recorded_path": "006_primitive_axiomatics/primitive_axiomatics.md",
+          "recorded_path": "006_primitive_axiomatics/paper.md",
           "recorded_sha256": "959d192084ec4e6aaa4f7d71342e7719efb67392bdb769be6d47db9aa522cfbf",
           "recorded_bytes": 145397,
           "local_candidates": [
             {
-              "local_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/006_primitive_axiomatics/primitive_axiomatics.md",
+              "local_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/006_primitive_axiomatics/paper.md",
               "observed_sha256": "959d192084ec4e6aaa4f7d71342e7719efb67392bdb769be6d47db9aa522cfbf",
               "observed_bytes": 145397,
               "matches_recorded_bytes": true
@@ -1827,12 +1827,12 @@
           }
         },
         {
-          "recorded_path": "006_primitive_axiomatics/primitive_axiomatics_change_log.md",
+          "recorded_path": "006_primitive_axiomatics/paper_change_log.md",
           "recorded_sha256": "dd0860e740ed71f64c3752d2942e9c158357804bb8a264cb69abaa3ff7f5bc6f",
           "recorded_bytes": 23271,
           "local_candidates": [
             {
-              "local_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/006_primitive_axiomatics/primitive_axiomatics_change_log.md",
+              "local_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/006_primitive_axiomatics/paper_change_log.md",
               "observed_sha256": "dd0860e740ed71f64c3752d2942e9c158357804bb8a264cb69abaa3ff7f5bc6f",
               "observed_bytes": 23271,
               "matches_recorded_bytes": true
@@ -1846,12 +1846,12 @@
           }
         },
         {
-          "recorded_path": "006_primitive_axiomatics/primitive_axiomatics_claim_ledger.md",
+          "recorded_path": "006_primitive_axiomatics/paper_claim_ledger.md",
           "recorded_sha256": "5ad8c4f6b4b225a52c876d8a42ad80ec5e8256e2e01045aa0487d0b2cde2d824",
           "recorded_bytes": 38099,
           "local_candidates": [
             {
-              "local_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/006_primitive_axiomatics/primitive_axiomatics_claim_ledger.md",
+              "local_path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/006_primitive_axiomatics/paper_claim_ledger.md",
               "observed_sha256": "5ad8c4f6b4b225a52c876d8a42ad80ec5e8256e2e01045aa0487d0b2cde2d824",
               "observed_bytes": 38099,
               "matches_recorded_bytes": true
@@ -7930,7 +7930,7 @@
   "retained_field_evidence": [
     {
       "id": "quotient_linear",
-      "path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/006_primitive_axiomatics/primitive_axiomatics.md",
+      "path": "omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/006_primitive_axiomatics/paper.md",
       "observed_sha256": "959d192084ec4e6aaa4f7d71342e7719efb67392bdb769be6d47db9aa522cfbf"
     },
     {
@@ -7950,7 +7950,7 @@
     },
     {
       "id": "vector_quantum",
-      "path": "atlas/papers/projection_obstruction/vector_and_quantum_observer_geometries/vector_and_quantum_observer_geometries.md",
+      "path": "atlas/papers/projection_obstruction/vector_and_quantum_observer_geometries/paper.md",
       "observed_sha256": "1b6d503d9ed5cf600c47344554eb06161535cc08ab222443540742f4bb63c719"
     },
     {
@@ -10778,7 +10778,7 @@
     {
       "source_scope": "original",
       "source_id": "original44",
-      "recorded_path": "004_calculus_of_observers_and_observation/merged_sources/vector_and_quantum_observer_geometries.md",
+      "recorded_path": "004_calculus_of_observers_and_observation/merged_sources/paper.md",
       "recorded_sha256": "576d1612d55c64d11344d79ca1457e4a00dc8ddc3c77122d5b45bbdfc5d1da09",
       "bytes": 56690,
       "source_kind": "manuscript",
@@ -10831,115 +10831,115 @@
         },
         {
           "line": 586,
-          "excerpt": "|---|---|\n| `A1` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `A2` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `A3` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |"
+          "excerpt": "|---|---|\n| `A1` | sibling `000_paper_claim_ledger.md` |\n| `A2` | sibling `000_paper_claim_ledger.md` |\n| `A3` | sibling `000_paper_claim_ledger.md` |"
         },
         {
           "line": 587,
-          "excerpt": "| `A1` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `A2` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `A3` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `A4` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |"
+          "excerpt": "| `A1` | sibling `000_paper_claim_ledger.md` |\n| `A2` | sibling `000_paper_claim_ledger.md` |\n| `A3` | sibling `000_paper_claim_ledger.md` |\n| `A4` | sibling `000_paper_claim_ledger.md` |"
         },
         {
           "line": 588,
-          "excerpt": "| `A2` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `A3` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `A4` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `B1` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |"
+          "excerpt": "| `A2` | sibling `000_paper_claim_ledger.md` |\n| `A3` | sibling `000_paper_claim_ledger.md` |\n| `A4` | sibling `000_paper_claim_ledger.md` |\n| `B1` | sibling `000_paper_claim_ledger.md` |"
         },
         {
           "line": 589,
-          "excerpt": "| `A3` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `A4` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `B1` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `B2` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |"
+          "excerpt": "| `A3` | sibling `000_paper_claim_ledger.md` |\n| `A4` | sibling `000_paper_claim_ledger.md` |\n| `B1` | sibling `000_paper_claim_ledger.md` |\n| `B2` | sibling `000_paper_claim_ledger.md` |"
         },
         {
           "line": 590,
-          "excerpt": "| `A4` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `B1` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `B2` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `B3` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |"
+          "excerpt": "| `A4` | sibling `000_paper_claim_ledger.md` |\n| `B1` | sibling `000_paper_claim_ledger.md` |\n| `B2` | sibling `000_paper_claim_ledger.md` |\n| `B3` | sibling `000_paper_claim_ledger.md` |"
         },
         {
           "line": 591,
-          "excerpt": "| `B1` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `B2` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `B3` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `B4` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |"
+          "excerpt": "| `B1` | sibling `000_paper_claim_ledger.md` |\n| `B2` | sibling `000_paper_claim_ledger.md` |\n| `B3` | sibling `000_paper_claim_ledger.md` |\n| `B4` | sibling `000_paper_claim_ledger.md` |"
         },
         {
           "line": 592,
-          "excerpt": "| `B2` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `B3` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `B4` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `B5` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |"
+          "excerpt": "| `B2` | sibling `000_paper_claim_ledger.md` |\n| `B3` | sibling `000_paper_claim_ledger.md` |\n| `B4` | sibling `000_paper_claim_ledger.md` |\n| `B5` | sibling `000_paper_claim_ledger.md` |"
         },
         {
           "line": 593,
-          "excerpt": "| `B3` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `B4` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `B5` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `C1` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |"
+          "excerpt": "| `B3` | sibling `000_paper_claim_ledger.md` |\n| `B4` | sibling `000_paper_claim_ledger.md` |\n| `B5` | sibling `000_paper_claim_ledger.md` |\n| `C1` | sibling `000_paper_claim_ledger.md` |"
         },
         {
           "line": 594,
-          "excerpt": "| `B4` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `B5` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `C1` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `C2` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |"
+          "excerpt": "| `B4` | sibling `000_paper_claim_ledger.md` |\n| `B5` | sibling `000_paper_claim_ledger.md` |\n| `C1` | sibling `000_paper_claim_ledger.md` |\n| `C2` | sibling `000_paper_claim_ledger.md` |"
         },
         {
           "line": 595,
-          "excerpt": "| `B5` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `C1` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `C2` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `C3` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |"
+          "excerpt": "| `B5` | sibling `000_paper_claim_ledger.md` |\n| `C1` | sibling `000_paper_claim_ledger.md` |\n| `C2` | sibling `000_paper_claim_ledger.md` |\n| `C3` | sibling `000_paper_claim_ledger.md` |"
         },
         {
           "line": 596,
-          "excerpt": "| `C1` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `C2` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `C3` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `C4` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |"
+          "excerpt": "| `C1` | sibling `000_paper_claim_ledger.md` |\n| `C2` | sibling `000_paper_claim_ledger.md` |\n| `C3` | sibling `000_paper_claim_ledger.md` |\n| `C4` | sibling `000_paper_claim_ledger.md` |"
         },
         {
           "line": 597,
-          "excerpt": "| `C2` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `C3` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `C4` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `C5` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |"
+          "excerpt": "| `C2` | sibling `000_paper_claim_ledger.md` |\n| `C3` | sibling `000_paper_claim_ledger.md` |\n| `C4` | sibling `000_paper_claim_ledger.md` |\n| `C5` | sibling `000_paper_claim_ledger.md` |"
         },
         {
           "line": 598,
-          "excerpt": "| `C3` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `C4` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `C5` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `C6` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |"
+          "excerpt": "| `C3` | sibling `000_paper_claim_ledger.md` |\n| `C4` | sibling `000_paper_claim_ledger.md` |\n| `C5` | sibling `000_paper_claim_ledger.md` |\n| `C6` | sibling `000_paper_claim_ledger.md` |"
         },
         {
           "line": 599,
-          "excerpt": "| `C4` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `C5` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `C6` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `C7` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |"
+          "excerpt": "| `C4` | sibling `000_paper_claim_ledger.md` |\n| `C5` | sibling `000_paper_claim_ledger.md` |\n| `C6` | sibling `000_paper_claim_ledger.md` |\n| `C7` | sibling `000_paper_claim_ledger.md` |"
         },
         {
           "line": 600,
-          "excerpt": "| `C5` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `C6` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `C7` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `C8` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |"
+          "excerpt": "| `C5` | sibling `000_paper_claim_ledger.md` |\n| `C6` | sibling `000_paper_claim_ledger.md` |\n| `C7` | sibling `000_paper_claim_ledger.md` |\n| `C8` | sibling `000_paper_claim_ledger.md` |"
         },
         {
           "line": 601,
-          "excerpt": "| `C6` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `C7` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `C8` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `C9` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |"
+          "excerpt": "| `C6` | sibling `000_paper_claim_ledger.md` |\n| `C7` | sibling `000_paper_claim_ledger.md` |\n| `C8` | sibling `000_paper_claim_ledger.md` |\n| `C9` | sibling `000_paper_claim_ledger.md` |"
         },
         {
           "line": 602,
-          "excerpt": "| `C7` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `C8` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `C9` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `D1` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |"
+          "excerpt": "| `C7` | sibling `000_paper_claim_ledger.md` |\n| `C8` | sibling `000_paper_claim_ledger.md` |\n| `C9` | sibling `000_paper_claim_ledger.md` |\n| `D1` | sibling `000_paper_claim_ledger.md` |"
         },
         {
           "line": 603,
-          "excerpt": "| `C8` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `C9` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `D1` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `D2` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |"
+          "excerpt": "| `C8` | sibling `000_paper_claim_ledger.md` |\n| `C9` | sibling `000_paper_claim_ledger.md` |\n| `D1` | sibling `000_paper_claim_ledger.md` |\n| `D2` | sibling `000_paper_claim_ledger.md` |"
         },
         {
           "line": 604,
-          "excerpt": "| `C9` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `D1` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `D2` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `D3` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |"
+          "excerpt": "| `C9` | sibling `000_paper_claim_ledger.md` |\n| `D1` | sibling `000_paper_claim_ledger.md` |\n| `D2` | sibling `000_paper_claim_ledger.md` |\n| `D3` | sibling `000_paper_claim_ledger.md` |"
         },
         {
           "line": 605,
-          "excerpt": "| `D1` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `D2` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `D3` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `GS-003` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |"
+          "excerpt": "| `D1` | sibling `000_paper_claim_ledger.md` |\n| `D2` | sibling `000_paper_claim_ledger.md` |\n| `D3` | sibling `000_paper_claim_ledger.md` |\n| `GS-003` | sibling `000_paper_claim_ledger.md` |"
         },
         {
           "line": 606,
-          "excerpt": "| `D2` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `D3` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `GS-003` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `OB-E19-2` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |"
+          "excerpt": "| `D2` | sibling `000_paper_claim_ledger.md` |\n| `D3` | sibling `000_paper_claim_ledger.md` |\n| `GS-003` | sibling `000_paper_claim_ledger.md` |\n| `OB-E19-2` | sibling `000_paper_claim_ledger.md` |"
         },
         {
           "line": 607,
-          "excerpt": "| `D3` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `GS-003` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `OB-E19-2` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `OB-E19-5` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |"
+          "excerpt": "| `D3` | sibling `000_paper_claim_ledger.md` |\n| `GS-003` | sibling `000_paper_claim_ledger.md` |\n| `OB-E19-2` | sibling `000_paper_claim_ledger.md` |\n| `OB-E19-5` | sibling `000_paper_claim_ledger.md` |"
         },
         {
           "line": 608,
-          "excerpt": "| `GS-003` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `OB-E19-2` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `OB-E19-5` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `OB-E19-6` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |"
+          "excerpt": "| `GS-003` | sibling `000_paper_claim_ledger.md` |\n| `OB-E19-2` | sibling `000_paper_claim_ledger.md` |\n| `OB-E19-5` | sibling `000_paper_claim_ledger.md` |\n| `OB-E19-6` | sibling `000_paper_claim_ledger.md` |"
         },
         {
           "line": 609,
-          "excerpt": "| `OB-E19-2` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `OB-E19-5` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `OB-E19-6` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `OB-E19-7` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |"
+          "excerpt": "| `OB-E19-2` | sibling `000_paper_claim_ledger.md` |\n| `OB-E19-5` | sibling `000_paper_claim_ledger.md` |\n| `OB-E19-6` | sibling `000_paper_claim_ledger.md` |\n| `OB-E19-7` | sibling `000_paper_claim_ledger.md` |"
         },
         {
           "line": 610,
-          "excerpt": "| `OB-E19-5` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `OB-E19-6` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `OB-E19-7` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `OB-E19-8` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |"
+          "excerpt": "| `OB-E19-5` | sibling `000_paper_claim_ledger.md` |\n| `OB-E19-6` | sibling `000_paper_claim_ledger.md` |\n| `OB-E19-7` | sibling `000_paper_claim_ledger.md` |\n| `OB-E19-8` | sibling `000_paper_claim_ledger.md` |"
         },
         {
           "line": 611,
-          "excerpt": "| `OB-E19-6` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `OB-E19-7` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `OB-E19-8` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `PKT-20260722-RES-EPOCH19` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |"
+          "excerpt": "| `OB-E19-6` | sibling `000_paper_claim_ledger.md` |\n| `OB-E19-7` | sibling `000_paper_claim_ledger.md` |\n| `OB-E19-8` | sibling `000_paper_claim_ledger.md` |\n| `PKT-20260722-RES-EPOCH19` | sibling `000_paper_claim_ledger.md` |"
         },
         {
           "line": 612,
-          "excerpt": "| `OB-E19-7` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `OB-E19-8` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `PKT-20260722-RES-EPOCH19` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n"
+          "excerpt": "| `OB-E19-7` | sibling `000_paper_claim_ledger.md` |\n| `OB-E19-8` | sibling `000_paper_claim_ledger.md` |\n| `PKT-20260722-RES-EPOCH19` | sibling `000_paper_claim_ledger.md` |\n"
         },
         {
           "line": 613,
-          "excerpt": "| `OB-E19-8` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n| `PKT-20260722-RES-EPOCH19` | sibling `000_vector_and_quantum_observer_geometries_claim_ledger.md` |\n\n<!-- claim-id-body-index:end -->"
+          "excerpt": "| `OB-E19-8` | sibling `000_paper_claim_ledger.md` |\n| `PKT-20260722-RES-EPOCH19` | sibling `000_paper_claim_ledger.md` |\n\n<!-- claim-id-body-index:end -->"
         }
       ],
       "index_status": "exact bytes checked; lexical indexing candidates, semantic identities require source-specific derivations"
@@ -12299,7 +12299,7 @@
     {
       "source_scope": "absorbed",
       "source_id": "006_primitive_axiomatics@v2.10.0",
-      "recorded_path": "006_primitive_axiomatics/primitive_axiomatics.md",
+      "recorded_path": "006_primitive_axiomatics/paper.md",
       "recorded_sha256": "959d192084ec4e6aaa4f7d71342e7719efb67392bdb769be6d47db9aa522cfbf",
       "bytes": 145397,
       "source_kind": "manuscript",
@@ -12497,7 +12497,7 @@
     {
       "source_scope": "absorbed",
       "source_id": "006_primitive_axiomatics@v2.10.0",
-      "recorded_path": "006_primitive_axiomatics/primitive_axiomatics_change_log.md",
+      "recorded_path": "006_primitive_axiomatics/paper_change_log.md",
       "recorded_sha256": "dd0860e740ed71f64c3752d2942e9c158357804bb8a264cb69abaa3ff7f5bc6f",
       "bytes": 23271,
       "source_kind": "manuscript",
@@ -12524,7 +12524,7 @@
     {
       "source_scope": "absorbed",
       "source_id": "006_primitive_axiomatics@v2.10.0",
-      "recorded_path": "006_primitive_axiomatics/primitive_axiomatics_claim_ledger.md",
+      "recorded_path": "006_primitive_axiomatics/paper_claim_ledger.md",
       "recorded_sha256": "5ad8c4f6b4b225a52c876d8a42ad80ec5e8256e2e01045aa0487d0b2cde2d824",
       "bytes": 38099,
       "source_kind": "manuscript",
@@ -20177,7 +20177,7 @@
     {
       "source_id": "original44",
       "source_scope": "original",
-      "recorded_path": "004_calculus_of_observers_and_observation/merged_sources/vector_and_quantum_observer_geometries.md",
+      "recorded_path": "004_calculus_of_observers_and_observation/merged_sources/paper.md",
       "recorded_sha256": "576d1612d55c64d11344d79ca1457e4a00dc8ddc3c77122d5b45bbdfc5d1da09",
       "classification": "known_family_definition_or_semantic_specialization",
       "reviewed_family_membership": [
@@ -20720,7 +20720,7 @@
     {
       "source_id": "006_primitive_axiomatics@v2.10.0",
       "source_scope": "absorbed",
-      "recorded_path": "006_primitive_axiomatics/primitive_axiomatics.md",
+      "recorded_path": "006_primitive_axiomatics/paper.md",
       "recorded_sha256": "959d192084ec4e6aaa4f7d71342e7719efb67392bdb769be6d47db9aa522cfbf",
       "classification": "known_family_definition_or_semantic_specialization",
       "reviewed_family_membership": [
@@ -20793,7 +20793,7 @@
     {
       "source_id": "006_primitive_axiomatics@v2.10.0",
       "source_scope": "absorbed",
-      "recorded_path": "006_primitive_axiomatics/primitive_axiomatics_change_log.md",
+      "recorded_path": "006_primitive_axiomatics/paper_change_log.md",
       "recorded_sha256": "dd0860e740ed71f64c3752d2942e9c158357804bb8a264cb69abaa3ff7f5bc6f",
       "classification": "metadata_crosswalk_or_quoted_family_support",
       "reviewed_family_membership": [
@@ -20810,7 +20810,7 @@
     {
       "source_id": "006_primitive_axiomatics@v2.10.0",
       "source_scope": "absorbed",
-      "recorded_path": "006_primitive_axiomatics/primitive_axiomatics_claim_ledger.md",
+      "recorded_path": "006_primitive_axiomatics/paper_claim_ledger.md",
       "recorded_sha256": "5ad8c4f6b4b225a52c876d8a42ad80ec5e8256e2e01045aa0487d0b2cde2d824",
       "classification": "metadata_crosswalk_or_quoted_family_support",
       "reviewed_family_membership": [

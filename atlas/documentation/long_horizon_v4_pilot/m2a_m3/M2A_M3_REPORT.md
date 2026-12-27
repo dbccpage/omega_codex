@@ -126,7 +126,7 @@ mkdir -p data/raw
 python3 demo.py --data-dir data --apply --out out_root/out_real
 ```
 
-The 13 fetched paths: `atlas/ANA-000-ONE-ALEPH/{paper.md,
+The 13 fetched paths: `atlas/ANA-000-ALEPH/{paper.md,
 paper_claim_ledger.md, CONSOLIDATION_LEDGER.md, differential_audit.md,
 paper_change_log.md}`, `atlas/ANA-300-TFQM/docs/ir/review.md`,
 `fm/lean/Aleph/0.2.3.1.9.IndependentComparison.lean`,
@@ -140,7 +140,7 @@ bytes, not copied from this report.
 
 ### M2a — bounded audit (real pin)
 
-- Region: `atlas/ANA-000-ONE-ALEPH/paper.md` lines 1–622 (introduction,
+- Region: `atlas/ANA-000-ALEPH/paper.md` lines 1–622 (introduction,
   two-ship TS-01/03/04, Finite future kernels, Part I; boundary before
   `## Part II`), 47,869 bytes, region sha256
   `6ce3a030eb63c2408e05689ffd29dfd32d9f5d5abd0c9336a5e9dd1ce06ed6f2`.
@@ -227,7 +227,7 @@ by design — canonical output must be resume-path-independent for hash
 equality — and its PASS evidence is the test suite above, which
 asserts interrupt → resume → canonical hash equality, stale-byte
 refusal, and containment rejection from a clean copy. No gate claims
-full ANA-666 coverage; `ANA-000-ONE-ALEPH` is a directory identity, not
+full ANA-666 coverage; `ANA-000-ALEPH` is a directory identity, not
 registration evidence. Stopping rule observed: end after M3
 comparison.
 

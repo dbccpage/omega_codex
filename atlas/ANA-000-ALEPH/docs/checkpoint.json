@@ -1,0 +1,11 @@
+{
+  "completed": [
+    "00_workload.json",
+    "01_candidates.json",
+    "02_generator.json",
+    "03_substitutions.json",
+    "experiments.json",
+    "04_cost.json"
+  ],
+  "schema": "aleph_ir.ball/v1"
+}

@@ -2,7 +2,7 @@
 """Differential parity: Rust `aleph-ir inventory` vs the Python oracle.
 
 AuthorityEffect: None. Runs shared fixtures through
-omega_engine_one_aleph_ir/aleph_ir/inventory.py (+ converge.py
+omega_engine/alephir/aleph_ir/inventory.py (+ converge.py
 inventory_tree) and the Rust CLI, comparing outputs exactly
 (digests byte-identical). Mutation controls must move the digest /
 flip the decision, so a parity pass cannot be vacuous.
@@ -24,7 +24,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve()
 REPO = HERE.parents[3]  # src/alephir/tests -> repo root
-sys.path.insert(0, str(REPO / "omega_engine_one_aleph_ir"))
+sys.path.insert(0, str(REPO / "omega_engine" / "alephir"))
 
 from aleph_ir import inventory as inv  # noqa: E402
 

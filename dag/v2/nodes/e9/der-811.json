@@ -34,7 +34,7 @@
   ],
   "bucket": "DERIVED",
   "claim_role": "construction",
-  "code": "U0-REFLECTIVE",
+  "code": "Unpointed-REFLECTIVE",
   "defines_terms": [],
   "gate_status": "APPROVED",
   "holds_on": [
@@ -98,5 +98,5 @@
     "status": "CURRENT",
     "topic_review": "statement-reviewed"
   },
-  "title": "Host Presentations of U0 and the Reach Verdict Pair"
+  "title": "Host Presentations of Unpointed and the Reach Verdict Pair"
 }

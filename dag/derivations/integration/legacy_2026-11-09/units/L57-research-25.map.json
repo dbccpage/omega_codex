@@ -74,7 +74,7 @@
   },
   {
    "id": "L57-research-25/python-challenge3-classes",
-   "statement": "Python isomorphism.py checks truth invariance across 3 Reading-L classes (U0,BL,BD) and 5 Reading-F classes (MarkF,DiagF,LinkF,OutF,InF) on fixed 5-partition carriers with Fraction values.",
+   "statement": "Python isomorphism.py checks truth invariance across 3 Reading-L classes (Unpointed,BL,BD) and 5 Reading-F classes (MarkF,DiagF,LinkF,OutF,InF) on fixed 5-partition carriers with Fraction values.",
    "kind": "check",
    "status": "python_checked",
    "source": "research/x301_formal_semantics/isomorphism.py",

@@ -34,8 +34,8 @@ notebook replay; direct mode does not replace those gates.
 
 - Interactive Reviewer Sandbox: [`public_export/run_notebook.bat`](../public_export/run_notebook.bat)
 - Interactive Refutation Sandbox: [`public_export/run_refutation.bat`](../public_export/run_refutation.bat)
-- Monograph Paper: [`coordinate_wise_additivity.md`](../coordinate_wise_additivity.md)
-- Claim Ledger: [`coordinate_wise_additivity_claim_ledger.md`](../coordinate_wise_additivity_claim_ledger.md)
+- Monograph Paper: [`paper.md`](../paper.md)
+- Claim Ledger: [`paper_claim_ledger.md`](../paper_claim_ledger.md)
 
 ## Reviewer & Refutation Sandboxes
 

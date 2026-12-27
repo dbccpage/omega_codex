@@ -57,7 +57,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Discharges / Extends** Audits the minimal chain across campaigns 1–3, pins the four `HWorld`-vs-`Represented.World` guard mismatches, and feeds multi-step replay and singleton-view embedding in `DER-28`.
 
-- **Counterexamples / Excluded Scope** Separating an available step operation (`U0`/`U1` view addition or `compiledView`) from a guard-accepted `Represented.World` state change or performed `Receipt`: singleton, duplicate-view, disabled-license, and no-new-separation cases all break unguarded `HWorld` correspondence. Multi-locus non-singleton `OWE-12` remains open.
+- **Counterexamples / Excluded Scope** Separating an available step operation (`Unpointed`/`U1` view addition or `compiledView`) from a guard-accepted `Represented.World` state change or performed `Receipt`: singleton, duplicate-view, disabled-license, and no-new-separation cases all break unguarded `HWorld` correspondence. Multi-locus non-singleton `OWE-12` remains open.
 
 - **Lean / Rust / Receipt Pointers** [InternalMetatheory Lean](../../../fm/lean/Derivations/Studies/InternalMetatheory.lean) · [Lean receipt](evidence_lean_receipts_internal_metatheory_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
 

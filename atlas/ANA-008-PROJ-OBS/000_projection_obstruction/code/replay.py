@@ -85,7 +85,7 @@ def _identity_object(pairs: list[tuple[str, object]]) -> dict[str, object]:
 
 
 def _validate_manuscript_identity(package_root: Path, identity: dict[str, str]) -> None:
-    header, separator, _ = (package_root / "projection_obstruction.md").read_text(
+    header, separator, _ = (package_root / "paper.md").read_text(
         encoding="utf-8"
     ).partition("</div>")
     if not separator:
@@ -215,10 +215,10 @@ def publication_hashes(package_root: Path = PACKAGE_ROOT) -> dict[str, str]:
     # the YAML ledger -- the one downstream tooling actually parses -- could
     # drift or go missing without the certificate noticing.
     required_names = (
-        "projection_obstruction.md",
-        "projection_obstruction_claim_ledger.md",
-        "projection_obstruction_claim_ledger.yaml",
-        "projection_obstruction_change_log.md",
+        "paper.md",
+        "paper_claim_ledger.md",
+        "paper_claim_ledger.yaml",
+        "paper_change_log.md",
         # 2026-09-03: README.md is a certificate *input* -- _scope_fence_receipt
         # reads it for the required scope fragments -- but was hashed by
         # nothing, so a receipt stayed valid after the document supplying its
@@ -749,7 +749,7 @@ def _scope_fence_receipt(package_root: Path) -> ClaimEvidence:
     text whenever they were missing, so it could never fail -- a check that
     manufactured the evidence it was auditing.  That fallback is deleted.
     The receipt now reads the two scope documents that actually ship
-    (``README.md`` and ``projection_obstruction.md``) and reports FAIL when
+    (``README.md`` and ``paper.md``) and reports FAIL when
     a required fragment is absent or a document is missing.
 
     2026-10-06: the authority fence is the academic nonclaim sentence
@@ -760,7 +760,7 @@ def _scope_fence_receipt(package_root: Path) -> ClaimEvidence:
     """
 
     nonclaims_file = package_root / "README.md"
-    guide_file = package_root / "projection_obstruction.md"
+    guide_file = package_root / "paper.md"
 
     nonclaims = (
         nonclaims_file.read_text(encoding="utf-8").lower() if nonclaims_file.exists() else ""
@@ -790,7 +790,7 @@ def _scope_fence_receipt(package_root: Path) -> ClaimEvidence:
     if not nonclaims:
         missing.append("README.md is missing")
     if not guide:
-        missing.append("projection_obstruction.md is missing")
+        missing.append("paper.md is missing")
     return ClaimEvidence(
         claim_ids=("A4", "A5", "A6", "A7", "C3", "D7", "D8a", "E6", "E7", "G3", "G4"),
         title="Literal authority, nonclaim, host, and companion-paper scope fences",

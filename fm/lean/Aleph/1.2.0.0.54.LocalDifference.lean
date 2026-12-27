@@ -42,10 +42,10 @@ theorem classical_iff_glues {C : Cover} (P : Presheaf C) :
 
 def single : Cover := ⟨Unit, Empty, Empty.elim, (fun o => nomatch o)⟩
 
-def onOne (p : U0) : Presheaf single :=
+def onOne (p : Unpointed) : Presheaf single :=
   ⟨fun _ => p, Empty.elim, (fun o => nomatch o), (fun o => nomatch o)⟩
 
-def oneSections (p : U0) : U0 where
+def oneSections (p : Unpointed) : U0 where
   H := Section (onOne p)
   ends :=
     ⟨fun s => ⟨fun c => p.ends.swap (s.val c), (fun o => nomatch o)⟩,
@@ -58,7 +58,7 @@ def oneSections (p : U0) : U0 where
         · exact Or.inl (Subtype.ext (funext (fun _ => e)))
         · exact Or.inr (Subtype.ext (funext (fun _ => e)))⟩
 
-theorem one_context_recovers (p : U0) : IsIso p (oneSections p) :=
+theorem one_context_recovers (p : Unpointed) : IsIso p (oneSections p) :=
   ⟨fun x => ⟨fun _ => x, (fun o => nomatch o)⟩, fun s => s.val (),
     fun _ => rfl, fun _ => Subtype.ext (funext (fun _ => rfl)), fun _ => rfl⟩
 
@@ -104,7 +104,7 @@ theorem two_binary_tables_glue (L R : Bool → Bool → Int)
 
 def onTwoCover : Cover := ⟨Bool, Unit, fun _ => false, fun _ => true⟩
 
-def identityMap (p : U0) : Map p p := ⟨id, fun _ => rfl⟩
+def identityMap (p : Unpointed) : Map p p := ⟨id, fun _ => rfl⟩
 
 def onTwo {p q t : U0} (l : Map p t) (r : Map q t) : Presheaf onTwoCover where
   localPair b := match b with | false => p | true => q

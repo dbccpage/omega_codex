@@ -25,7 +25,7 @@ context gives one column listing the positions where its plug is derivable.
 The ordered column readings can be computed. Readout descent and a party's
 warrant then have the same zero classes, with different quantifiers.
 -/
-namespace OmegaCodex.U1.GenesisReadings
+namespace OmegaCodex.Genesis.GenesisReadings
 
 open Derivation PrimitivePassage DiffInterface
 open OmegaCodex.Cosmos.EncounterPerformance
@@ -116,4 +116,4 @@ theorem context_warrant_iff (r : Regime) (claim : Fin r.data → Prop) (here : F
   · intro sound i same
     exact sound i ((collapsed_iff_view r i here).mpr same)
 
-end OmegaCodex.U1.GenesisReadings
+end OmegaCodex.Genesis.GenesisReadings

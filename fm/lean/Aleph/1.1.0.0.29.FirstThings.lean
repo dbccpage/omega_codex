@@ -78,7 +78,7 @@ theorem interpreted_pair_seed_has_unique_occurrence {X : Type} (two : TwoPointCa
   obtain ⟨occurrence, unique⟩ := carrier_pair_has_unique_occurrence two
   exact ⟨occurrence, ⟨rfl, unique⟩, fun other _ => unique other⟩
 
-theorem interpreted_seed_has_unique_orbit (p : U0) :
+theorem interpreted_seed_has_unique_orbit (p : Unpointed) :
     ∃ orbit : p.Orbit, Denotes inscription orbit ∧
       ∀ other, Denotes inscription other → other = orbit := by
   obtain ⟨orbit, unique⟩ := unique_occurrence p

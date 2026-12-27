@@ -69,7 +69,7 @@
     "Unnamed.Ends",
     "Unnamed.Map",
     "Unnamed.PairLabel",
-    "Unnamed.U0",
+    "Unnamed.Unpointed",
     "WitnessedDifference.PointedInitiality.Hom",
     "WitnessedDifference.PointedInitiality.PtdRel"],
    "external_modules_referenced":
@@ -98,7 +98,7 @@
     "Or",
     "Unnamed.Ends",
     "Unnamed.PairLabel",
-    "Unnamed.U0"],
+    "Unnamed.Unpointed"],
    "external_modules_referenced":
    ["Init.Core",
     "Init.Prelude",
@@ -123,7 +123,7 @@
     "Iff",
     "Nonempty",
     "Option",
-    "Unnamed.U0",
+    "Unnamed.Unpointed",
     "WitnessedDifference.PointedInitiality.PtdRel"],
    "external_modules_referenced":
    ["Init.Core",
@@ -142,7 +142,7 @@
    "theorems_scanned": 1,
    "node_id": "DER-803",
    "lean_module": "research.unnamed_structure.C6.OrientationPrice",
-   "inductive_families": ["Exists", "Iff", "Unnamed.U0"],
+   "inductive_families": ["Exists", "Iff", "Unnamed.Unpointed"],
    "external_modules_referenced":
    ["Init.Core",
     "WitnessedDifference.LocatedCellPrices",
@@ -184,7 +184,7 @@
     "SizeOf",
     "String",
     "True",
-    "Unnamed.U0",
+    "Unnamed.Unpointed",
     "UnnamedStructure.C1.Build",
     "UnnamedStructure.C1.Build.below",
     "UnnamedStructure.C1.Housing",

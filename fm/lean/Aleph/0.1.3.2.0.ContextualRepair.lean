@@ -14,7 +14,7 @@ The returned context distinguishes these two target registrations.
 
 namespace Aleph.ContextualRepair
 
-open Derivation OmegaCodex.U1.GenesisReadings
+open Derivation OmegaCodex.Genesis.GenesisReadings
 
 def pairIndex {r : Regime} (i j : Fin r.data) : Bool → Fin r.data
   | false => i

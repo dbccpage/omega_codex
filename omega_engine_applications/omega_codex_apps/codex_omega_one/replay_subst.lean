@@ -1,4 +1,4 @@
-import WitnessedDifference.OmegaOneSubstitution
+import WitnessedDifference.OmegaSubstitution
 
 /-! Independent finite differential replay for OmegaOne substitution along a
 witnessed renaming. Prints one token per case encoding `<verdict>:<failure>`
@@ -6,8 +6,8 @@ so Python and Lean must agree on both the outcome and the exact first failed
 judgment. -/
 namespace OmegaOneSubstReplay
 
-open WitnessedDifference.OmegaOneHandoff (Sheet)
-open WitnessedDifference.OmegaOneSubstitution (SubstFailure diagnoseSubst)
+open WitnessedDifference.OmegaHandoff (Sheet)
+open WitnessedDifference.OmegaSubstitution (SubstFailure diagnoseSubst)
 
 def failureCode : SubstFailure → String
   | .none => "ok"

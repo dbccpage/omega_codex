@@ -18,7 +18,7 @@ import unittest
 from pathlib import Path
 
 M2A_M3 = Path(__file__).resolve().parent.parent
-PAPER_REL = "atlas/ANA-000-ONE-ALEPH/paper.md"
+PAPER_REL = "atlas/ANA-000-ALEPH/paper.md"
 
 
 def run_demo(cwd, *args):

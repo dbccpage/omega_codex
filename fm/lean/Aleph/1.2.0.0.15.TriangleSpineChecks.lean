@@ -72,17 +72,17 @@ theorem triangle_running_pair_refuses_unanchored_descent :
     omega
 
 /-- `U0 -> U1` running discriminating example (`BypassContact.live` vs `BypassContact.servo`). -/
-theorem u1_bypass_running_pair (q : OmegaCodex.U1.BypassContact.Query) :
-    (OmegaCodex.U1.BypassContact.servo q).original = (OmegaCodex.U1.BypassContact.live q).original ∧
-    OmegaCodex.U1.BypassContact.Answered q (OmegaCodex.U1.BypassContact.live q) ∧
-    ¬ OmegaCodex.U1.BypassContact.Answered q (OmegaCodex.U1.BypassContact.servo q) ∧
-    OmegaCodex.U1.BypassContact.flag (OmegaCodex.U1.BypassContact.live q) = false ∧
-    OmegaCodex.U1.BypassContact.flag (OmegaCodex.U1.BypassContact.servo q) = true := by
+theorem u1_bypass_running_pair (q : OmegaCodex.Genesis.BypassContact.Query) :
+    (OmegaCodex.Genesis.BypassContact.servo q).original = (OmegaCodex.Genesis.BypassContact.live q).original ∧
+    OmegaCodex.Genesis.BypassContact.Answered q (OmegaCodex.Genesis.BypassContact.live q) ∧
+    ¬ OmegaCodex.Genesis.BypassContact.Answered q (OmegaCodex.Genesis.BypassContact.servo q) ∧
+    OmegaCodex.Genesis.BypassContact.flag (OmegaCodex.Genesis.BypassContact.live q) = false ∧
+    OmegaCodex.Genesis.BypassContact.flag (OmegaCodex.Genesis.BypassContact.servo q) = true := by
   refine ⟨?_, Or.inl rfl, ?_, rfl, rfl⟩
   · rcases q with ⟨p, t, c⟩
     cases p <;> cases t <;> cases c <;> rfl
-  · simp [OmegaCodex.U1.BypassContact.Answered, OmegaCodex.U1.BypassContact.servo,
-      OmegaCodex.U1.BypassContact.motor, OmegaCodex.U1.BypassContact.requested]
+  · simp [OmegaCodex.Genesis.BypassContact.Answered, OmegaCodex.Genesis.BypassContact.servo,
+      OmegaCodex.Genesis.BypassContact.motor, OmegaCodex.Genesis.BypassContact.requested]
 
 #print axioms d1_comp_d0_eq_zero
 #print axioms triangle_running_pair_refuses_unanchored_descent

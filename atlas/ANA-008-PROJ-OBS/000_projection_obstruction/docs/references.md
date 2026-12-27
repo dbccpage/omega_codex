@@ -3,7 +3,7 @@
 **Updated:** 2026-11-15
 
 **Scope:** Bibliographic and support-role registry for
-`projection_obstruction.md`. A registry entry identifies a source and the claim
+`paper.md`. A registry entry identifies a source and the claim
 family for which it may be relevant. It does not prove a corpus-specific claim.
 
 ## Registry protocol
@@ -42,7 +42,7 @@ Consultation labels are:
 
 ## v6.9.26 bibliography review
 
-The printed reference numbers below refer to the [manuscript](../projection_obstruction.md).
+The printed reference numbers below refer to the [manuscript](../paper.md).
 The REF-PO identifiers in the historical registry have their own numbering.
 
 | Printed reference | Primary record and role |

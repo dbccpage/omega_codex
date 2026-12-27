@@ -22,4 +22,4 @@ CODA-side proofs of the elementary statements written in the manuscript.
 No Mathlib fragment from the historical discipline subtree is a dependency.
 The project does not mechanize general norm optimization, analytic
 integration, category/functor construction, or operational authorization.
-See the [formal claim map](../coda_claim_ledger.md) for exact coverage.
+See the [formal claim map](../paper_claim_ledger.md) for exact coverage.

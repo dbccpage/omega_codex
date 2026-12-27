@@ -4,7 +4,7 @@ version = "0.1.0"
 edition = "2021"
 publish = false
 license = "MIT OR Apache-2.0"
-description = "Aleph IR computational engine: outcome contracts, component-boundary check, expression DAG hash-consing, and partial One.AbsorbedExpr view."
+description = "Aleph IR computational engine: outcome contracts, component-boundary check, expression DAG hash-consing, and partial AbsorbedExpr view."
 
 [lib]
 name = "aleph_ir"
@@ -16,7 +16,7 @@ path = "src/bin/aleph_ir.rs"
 
 # Opt-in experiment: independent decoder/verifier for the
 # aleph_ir.subst-exp/v1 archive (see
-# omega_engine_one_aleph_ir/experiments/substitution_compression/FORMAT.md).
+# omega_engine/alephir/experiments/substitution_compression/FORMAT.md).
 [[bin]]
 name = "aleph-ir-subst-verify"
 path = "src/bin/aleph_ir_subst_verify.rs"

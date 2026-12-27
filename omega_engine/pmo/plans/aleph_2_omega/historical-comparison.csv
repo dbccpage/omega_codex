@@ -1,0 +1,10 @@
+revision,path,original,current,same_path_same_blob,changed,old_only,new_only
+437be01edfb92e3d8b56255cefee4fe88acdd389,atlas/ANA-006-COGOPS,823,823,823,0,0,0
+7fb14a78591b6183663d56702f49ec849d2e5e8a,dag,27632,27632,27632,0,0,0
+794d711b9b3662713535e49ffc658b98d03447b2,omega_engine/moscow/cogops,40,40,40,0,0,0
+794d711b9b3662713535e49ffc658b98d03447b2,omega_engine/moscow/govt,423,423,423,0,0,0
+794d711b9b3662713535e49ffc658b98d03447b2,omega_engine_government,10441,10441,10441,0,0,0
+b613f4c1d017c2dbfe1c34e918325cdc1e5b5667,src/omega_engine,3163,3163,3163,0,0,0
+7ea534c11a5f4cdf7a949c2bbc863598acb6a05b,code/rust,6467,6467,6467,0,0,0
+bddd1724957eb1e1abe30e6345fd3bc0a6362fbc,src/omega_engine_v0,75,75,75,0,0,0
+661a3f5be91fffe3d3cec3d949ed1c6af8d3b8b0,src/omega_engine_v0_runtime,51,51,51,0,0,0

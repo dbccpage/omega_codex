@@ -717,13 +717,13 @@ def test_C23_extrinsic_acceleration_scale_bound_contradiction_witness() -> None:
 # ===========================================================================
 
 def test_republic_review_local_proof_anchors_resolve_in_manuscript() -> None:
-    """AC2(a) / R5: Every local proof_anchor in claim ledgers must resolve in projection_obstruction.md."""
+    """AC2(a) / R5: Every local proof_anchor in claim ledgers must resolve in paper.md."""
     import json
     import re
     import pathlib
 
     package_root = pathlib.Path(__file__).resolve().parent.parent.parent
-    manuscript_path = package_root / "projection_obstruction.md"
+    manuscript_path = package_root / "paper.md"
     assert manuscript_path.is_file(), f"Manuscript missing: {manuscript_path}"
     manuscript_text = manuscript_path.read_text(encoding="utf-8")
     norm_text = re.sub(r"\s+", " ", manuscript_text)
@@ -742,7 +742,7 @@ def test_republic_review_local_proof_anchors_resolve_in_manuscript() -> None:
 
         if disposition in ("omitted", "imported_sibling", "archived_code"):
             continue
-        if proof_file and proof_file != "projection_obstruction.md":
+        if proof_file and proof_file != "paper.md":
             continue
         if not anchor:
             continue
@@ -757,7 +757,7 @@ def test_republic_review_local_proof_anchors_resolve_in_manuscript() -> None:
             unresolved.append(f"Claim {cid}: {anchor!r}")
 
     assert unresolved == [], (
-        f"{len(unresolved)} local proof anchors failed to resolve in projection_obstruction.md:\n"
+        f"{len(unresolved)} local proof anchors failed to resolve in paper.md:\n"
         + "\n".join(f"  - {u}" for u in unresolved)
     )
     assert checked > 0, "No local claims checked"
@@ -769,7 +769,7 @@ def test_republic_review_every_bibliography_item_is_cited_in_body() -> None:
     import pathlib
 
     package_root = pathlib.Path(__file__).resolve().parent.parent.parent
-    manuscript_path = package_root / "projection_obstruction.md"
+    manuscript_path = package_root / "paper.md"
     assert manuscript_path.is_file()
     content = manuscript_path.read_text(encoding="utf-8")
 
@@ -827,7 +827,7 @@ def test_republic_review_reference_36_historical_url_pin() -> None:
     import pathlib
 
     package_root = pathlib.Path(__file__).resolve().parent.parent.parent
-    content = (package_root / "projection_obstruction.md").read_text(encoding="utf-8")
+    content = (package_root / "paper.md").read_text(encoding="utf-8")
 
     ref36_match = re.search(r"^\s*(?:26|36)\.\s+([^\n]+)", content, re.MULTILINE)
     assert ref36_match is not None, "Reference [36]/[26] not found"
@@ -844,7 +844,7 @@ def test_republic_review_duhamel_variational_priors_cited() -> None:
     import pathlib
 
     package_root = pathlib.Path(__file__).resolve().parent.parent.parent
-    content = (package_root / "projection_obstruction.md").read_text(encoding="utf-8").lower()
+    content = (package_root / "paper.md").read_text(encoding="utf-8").lower()
     assert "martinazzo" in content, "Martinazzo–Burghardt not cited in manuscript"
     assert "zoufal" in content, "Zoufal–Sutter–Woerner not cited in manuscript"
 
@@ -854,7 +854,7 @@ def test_republic_review_r1_po033_scope_attribution() -> None:
     import pathlib
 
     package_root = pathlib.Path(__file__).resolve().parent.parent.parent
-    content = (package_root / "projection_obstruction.md").read_text(encoding="utf-8")
+    content = (package_root / "paper.md").read_text(encoding="utf-8")
     lower = content.lower()
 
     assert "heuristic_uncertified" in content, "Missing HEURISTIC_UNCERTIFIED classification for PO-033"
@@ -868,7 +868,7 @@ def test_republic_review_r2_authoritative_reference_table_and_cut_material() -> 
     import pathlib
 
     package_root = pathlib.Path(__file__).resolve().parent.parent.parent
-    content = (package_root / "projection_obstruction.md").read_text(encoding="utf-8")
+    content = (package_root / "paper.md").read_text(encoding="utf-8")
 
     assert not re.search(r"\bPO-004\b", content), "Found nonexistent PO-004 reference"
     assert not re.search(r"\bPO-005\b", content), "Found nonexistent PO-005 reference"
@@ -880,7 +880,7 @@ def test_republic_review_r10_scaffolding_and_formatting() -> None:
     import pathlib
 
     package_root = pathlib.Path(__file__).resolve().parent.parent.parent
-    content = (package_root / "projection_obstruction.md").read_text(encoding="utf-8")
+    content = (package_root / "paper.md").read_text(encoding="utf-8")
 
     for term in ["Sovereign Mathematical Scope", "Relative Path in Estate", "Modular Delegation"]:
         assert term not in content, f"Legacy scaffolding term '{term}' still present in manuscript"

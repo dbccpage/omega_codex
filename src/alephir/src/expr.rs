@@ -1,13 +1,13 @@
 //! Expression DAG hash-consing (`expr-node-v2`), exact reconstruction, and
-//! partial `One.AbsorbedExpr` observation.
+//! partial `AbsorbedExpr` observation.
 //!
 //! AuthorityEffect: None.
 //!
 //! Matches the canonical key formula in
-//! `omega_engine_one_aleph_ir/aleph_ir/ir.py` (`node_content_key`) and the
+//! `omega_engine/alephir/aleph_ir/ir.py` (`node_content_key`) and the
 //! six-constructor partial projection in
-//! `omega_engine_one_aleph_ir/aleph_ir/one.py` (`observe`), specified by
-//! `atlas/ANA-000-ONE-ALEPH/lean4/One/AlephIR.lean`.
+//! `omega_engine/alephir/aleph_ir/expr_dag.py` (`observe`), specified by
+//! `atlas/ANA-000-ALEPH/lean4/AlephCore/1.2.AlephIR.lean`.
 //!
 //! Hashes are indexes only; structural agreement is checked on the stored
 //! node tuple before deduplicating. A key collision with differing structure
@@ -345,7 +345,7 @@ pub fn basis_hint(conclusion_head: Option<&str>) -> String {
     let Some(h) = conclusion_head else {
         return "tier3_corpus".to_owned();
     };
-    if h.starts_with("Aleph.MinusOne") || h.starts_with("One.MinusOne") {
+    if h.starts_with("Aleph.MinusOne") || h.starts_with("AlephCore.MinusOne") {
         "tier0_minus_one".to_owned()
     } else if h.starts_with("Aleph.Mark")
         || h.starts_with("Aleph.PreMark")
@@ -437,12 +437,12 @@ struct NodeShape {
 struct StoredNode {
     shape: NodeShape,
     key: String,
-    /// 1-based `One.AbsorbedExpr` view report ID, or `None` if residual-only.
+    /// 1-based `AbsorbedExpr` view report ID, or `None` if residual-only.
     report_id: Option<usize>,
 }
 
 pub const REPRESENTATION_VERSION: &str = "expr-node-v2";
-pub const OBSERVATION_CONTRACT: &str = "One.AbsorbedExpr/6-ctor";
+pub const OBSERVATION_CONTRACT: &str = "AbsorbedExpr/6-ctor";
 pub const DEFAULT_DEMAND: &str = "absorbed-expr-injectivity";
 
 #[derive(Clone, Copy, PartialEq, Eq, Debug)]
@@ -566,7 +566,7 @@ pub(crate) fn read_bounded_line<R: BufRead>(
     }
 }
 
-/// Partial `One.AbsorbedExpr` closed numeric level check matching `one.py:observe`.
+/// Partial `AbsorbedExpr` closed numeric level check matching `expr_dag.py:observe`.
 fn numeric_sort_level(level: &Value) -> Option<String> {
     let mut cur = level;
     let mut n: u64 = 0;
@@ -594,7 +594,7 @@ fn is_nonneg_int_token(v: &Value) -> bool {
     }
 }
 
-/// Six-constructor partial view (`One.AbsorbedExpr`) matching `one.py:observe`.
+/// Six-constructor partial view (`AbsorbedExpr`) matching `expr_dag.py:observe`.
 fn observe_view(shape: &NodeShape, child_reports: &[Option<usize>]) -> Option<String> {
     if child_reports.iter().any(Option::is_none) {
         return None;
@@ -725,7 +725,7 @@ impl ExprInterner {
         self.fibers.values().filter(|ids| ids.len() > 1).count()
     }
 
-    /// Deterministic first `One.AbsorbedExpr` fiber collision witness, bound
+    /// Deterministic first `AbsorbedExpr` fiber collision witness, bound
     /// to stable content keys and the supplied corpus digest.
     pub fn first_obstruction(&self, input_digest: &str) -> Option<ObstructionWitness> {
         for (&report_id, ids) in &self.fibers {
@@ -746,7 +746,7 @@ impl ExprInterner {
                     right_node_key: self.nodes[right].key.clone(),
                     fiber_size: ids.len(),
                     detail: format!(
-                        "One.AbsorbedExpr report {report_id} collides across {} exact expression nodes",
+                        "AbsorbedExpr report {report_id} collides across {} exact expression nodes",
                         ids.len()
                     ),
                 });
@@ -1011,7 +1011,7 @@ pub struct DagStatsReport {
 }
 
 /// Stream ExportIR JSONL, hash-cons all type/body trees, verify exact
-/// reconstruction of every root, and compute partial `One.AbsorbedExpr` fiber stats.
+/// reconstruction of every root, and compute partial `AbsorbedExpr` fiber stats.
 pub fn analyze_jsonl<R: BufRead>(
     mut reader: R,
     budget: Budget,
@@ -1302,7 +1302,7 @@ pub struct WitnessVerificationReceipt {
 ///
 /// Establishes only: `input_digest` matches, contracts match, both content-keyed
 /// expressions exist in the corpus with distinct shapes, and both map to the same
-/// `One.AbsorbedExpr` observation report. Does NOT establish mathematical inequivalence.
+/// `AbsorbedExpr` observation report. Does NOT establish mathematical inequivalence.
 pub fn verify_witness<R: BufRead>(
     mut reader: R,
     witness: &ObstructionWitness,
@@ -1440,7 +1440,7 @@ pub fn verify_witness<R: BufRead>(
         None => {
             return Ok(MathematicalOutcome::Refused(RefusalReason {
                 code: "missing-observation-report".to_owned(),
-                detail: "left expression has no One.AbsorbedExpr report".to_owned(),
+                detail: "left expression has no AbsorbedExpr report".to_owned(),
             }));
         }
     };
@@ -1449,7 +1449,7 @@ pub fn verify_witness<R: BufRead>(
         None => {
             return Ok(MathematicalOutcome::Refused(RefusalReason {
                 code: "missing-observation-report".to_owned(),
-                detail: "right expression has no One.AbsorbedExpr report".to_owned(),
+                detail: "right expression has no AbsorbedExpr report".to_owned(),
             }));
         }
     };
@@ -1500,7 +1500,7 @@ mod tests {
                 assert_eq!(report.unique_dag_nodes, 4);
                 // type_tree=1 + body(app + app(c,nat) + app(c,nat))=7 => 8 total visits
                 assert_eq!(report.total_expr_nodes, 8);
-                // nat and all ancestors are outside One.AbsorbedExpr; only `c` has a view
+                // nat and all ancestors are outside AbsorbedExpr; only `c` has a view
                 assert_eq!(report.residual_only_nodes, 3);
                 assert_eq!(report.report_count, 1);
                 assert_eq!(report.obstructed_reports, 0);

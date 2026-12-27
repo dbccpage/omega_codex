@@ -1,6 +1,6 @@
 # Projection Obstruction Anchor (PO-000)
 
-[The mechanism inventory](projection_obstruction.md#mechanism-inventory) defines the
+[The mechanism inventory](paper.md#mechanism-inventory) defines the
 core structural mechanisms within this single unified monograph. The current adversarial pass
 corrects confirmed claim and implementation defects; it does not certify every
 statement or replace the explicitly scoped reproduction records below.
@@ -300,7 +300,7 @@ created by rebuilding the local artifacts.
 | --- | --- | --- |
 | **Tier 1: Quick start** | ~3s | Executive summary in [`docs/quick_start.md`](docs/quick_start.md). |
 | **Tier 2: Interactive front door** | ~60s | **Primary:** [`jupyter_notebooks/00_enter_po000.ipynb`](jupyter_notebooks/00_enter_po000.ipynb) — single place to demo, refute, and navigate claims (projection / retraction / obstruction widgets). Wings: [Reviewer walkthrough](jupyter_notebooks/reviewer_projection_obstruction.ipynb) · [Falsification](jupyter_notebooks/falsification_sandbox.ipynb). |
-| **Tier 3: Monograph** | Deep | Primary manuscript [`projection_obstruction.md`](projection_obstruction.md), claim ledger [`projection_obstruction_claim_ledger.md`](projection_obstruction_claim_ledger.md) (+ machine-readable [`.yaml`](projection_obstruction_claim_ledger.yaml)), change log [`projection_obstruction_change_log.md`](projection_obstruction_change_log.md), and Lean 4 sources under [`lean4/`](lean4/) (see Lean honesty below). |
+| **Tier 3: Monograph** | Deep | Primary manuscript [`paper.md`](paper.md), claim ledger [`paper_claim_ledger.md`](paper_claim_ledger.md) (+ machine-readable [`.yaml`](paper_claim_ledger.yaml)), change log [`paper_change_log.md`](paper_change_log.md), and Lean 4 sources under [`lean4/`](lean4/) (see Lean honesty below). |
 
 ---
 
@@ -327,10 +327,10 @@ Paper claim (ledger row, typed status)
 | **Republication & QPU drivers** | [`code/republication/`](code/republication/) | `verify_evidence.py`, §§6.4–6.6 / 7.8.1–7.8.3 scripts, `bond_sign_swap.py`, and prepared `qpu_experiment.py` runner |
 | **Tests** | [`code/tests/`](code/tests/) | `python -m pytest code/tests` from the package root |
 | **Replay receipts & QPU protocol** | [Evidence guide](docs/republication_evidence/README.md) | Archived CSVs, Brev simulator receipts, exact local receipts, and prepared 117-circuit [QPU protocol](docs/republication_evidence/qpu_protocol.md) |
-| **Monograph** | [`projection_obstruction.md`](projection_obstruction.md) | v6.9.26 |
+| **Monograph** | [`paper.md`](paper.md) | v6.9.26 |
 | **Reader formats** | [`projection_obstruction.tex`](projection_obstruction.tex), [`projection_obstruction.pdf`](projection_obstruction.pdf) | Generated with the toolchain reported by `scripts/build_paper_artifacts.py`; tracked so the release archive rebuilds from a clean checkout |
-| **Claim ledgers** | [Markdown](projection_obstruction_claim_ledger.md) · [YAML](projection_obstruction_claim_ledger.yaml) | Claim, proof and evidence scope |
-| **Change log** | [`projection_obstruction_change_log.md`](projection_obstruction_change_log.md) | Newest first |
+| **Claim ledgers** | [Markdown](paper_claim_ledger.md) · [YAML](paper_claim_ledger.yaml) | Claim, proof and evidence scope |
+| **Change log** | [`paper_change_log.md`](paper_change_log.md) | Newest first |
 | **Lean 4 sources** | [`lean4/`](lean4/) | Scoped three-module E.1/E.6 Lake target with Lean/Mathlib 4.34.0; `SignedCutCycle.lean` (Lean 4.35.0, Std) and the 20-theorem `ProjectionBounds.lean` census (Lean 4.35.0); historical standalone files retain their separate build statuses. See `lean4/README.md`. |
 | **Quick start** | [`docs/quick_start.md`](docs/quick_start.md) | Tier-1 card |
 | **Notebooks** | [`jupyter_notebooks/`](jupyter_notebooks/) | `00_enter_po000.ipynb` is the front door |
@@ -397,7 +397,7 @@ reproducible only within the named toolchain, which
 `scripts/build_paper_artifacts.py` prints on every run.
 
 The deletions and reasons for the old archives are recorded in
-`projection_obstruction_change_log.md`.
+`paper_change_log.md`.
 
 ## Replay and independent verification
 

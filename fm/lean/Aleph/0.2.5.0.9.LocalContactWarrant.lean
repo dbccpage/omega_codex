@@ -25,7 +25,7 @@ that person and action to this sample.
 
 set_option autoImplicit false
 
-namespace OmegaCodex.U1.LocalContactWarrant
+namespace OmegaCodex.Genesis.LocalContactWarrant
 
 open OmegaCodex.Cosmos.EncounterPerformance
 open Eschaton.PartialObservation
@@ -163,4 +163,4 @@ theorem pooled_warrants (mayCopy : Port → Prop) :
   | current c => exact ⟨left, right⟩
   | copyAt p _ => exact ⟨left, right⟩
 
-end OmegaCodex.U1.LocalContactWarrant
+end OmegaCodex.Genesis.LocalContactWarrant

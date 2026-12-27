@@ -76,14 +76,14 @@ The CODA research estate is organized into separate packages under [`atlas/finit
 
 | Package | Directory | Primary Monograph |
 |---|---|---|
-| **CODA** (Consolidated) | `coda/` | `coda.md` (47.5 KB, 808 lines) |
+| **CODA** (Consolidated) | `coda/` | `paper.md` (47.5 KB, 808 lines) |
 | **FOC** — Finite Obstruction Calculus | `foc/` | — |
-| **FDA** — Finite Descent Authority | `fda/` | `coda_fda.md` |
-| **MUR** — Meta-Unifying Re-Presentation | `mur/` | `coda_mur.md` |
-| **OR** — Omniversal Re-Presentation | `or/` | `coda_or.md` |
+| **FDA** — Finite Descent Authority | `fda/` | `paper.md` |
+| **MUR** — Meta-Unifying Re-Presentation | `mur/` | `paper.md` |
+| **OR** — Omniversal Re-Presentation | `or/` | `paper.md` |
 | **CS** — Continuum Shadow | `cs/` | — |
 | **CS_Q** — Continuum Shadow–Continuum Bridge | `cs_q/` | — |
-| **Q** — Continuum | `q/` | `coda_q.md` |
+| **Q** — Continuum | `q/` | `paper.md` |
 | **A** — Anomalon | `a/` | — |
 | **CODA-GTLA** — Authority Architecture | `coda_gtla/` | `coda_gtla_monograph.md` |
 

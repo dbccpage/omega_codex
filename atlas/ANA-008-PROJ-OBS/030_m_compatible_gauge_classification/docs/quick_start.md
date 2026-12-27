@@ -18,8 +18,8 @@ python -P -m pytest code/tests -v
 
 - Interactive Reviewer Sandbox: [`public_export/run_notebook.bat`](../public_export/run_notebook.bat)
 - Interactive Refutation Sandbox: [`public_export/run_refutation.bat`](../public_export/run_refutation.bat)
-- Monograph Paper: [`m_compatible_gauge_classification.md`](../m_compatible_gauge_classification.md)
-- Claim Ledger: [`007_m_compatible_gauge_classification_claim_ledger.md`](../007_m_compatible_gauge_classification_claim_ledger.md)
+- Monograph Paper: [`paper.md`](../paper.md)
+- Claim Ledger: [`007_paper_claim_ledger.md`](../007_paper_claim_ledger.md)
 
 ## Reviewer & Refutation Sandboxes
 

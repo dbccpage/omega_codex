@@ -1,23 +1,23 @@
 path	estate	tracked_files_below	referenced_files_below	dag_ids_linked_below	linked_reviewed_subjects
 atlas/papers	atlas-archive	25188	103	DER-01,DER-04,DER-05,DER-11,DER-17,DER-91,DER-94,DER-102,DER-110,DER-113,DER-132,DER-133,DER-134,DER-177,DER-341,DER-384,DER-10605,DER-10606,DER-10607,DER-10608,DER-10609,DER-14700,DER-16001,DER-16002,DER-16003,DER-16004,DER-16005,DER-16006,DER-16007,DER-16008,DER-16009,DER-16010,DER-16011,DER-16012,DER-16013,DER-16014,DER-16015,DER-16016,DER-16017,DER-16018,DER-16019,DER-16020,DER-16021,DER-16022,DER-16023,DER-16024,DER-16025,DER-16026,DER-16027,DER-16028,DER-16029,DER-16030,DER-16031,DER-16032,DER-16033,DER-16034,DER-16035,DER-16036,DER-16037,DER-16038,DER-16238,DER-16309,DER-16310,DER-16328,DER-16329,DER-16330,DER-16331,DER-16332,DER-16333,DER-16334,DER-16335,DER-16336,DER-16337,DER-16338,DER-16339,DER-16340,DER-16356,DER-16358,DER-16400,DER-16405,DER-16534,DER-16579,DER-16822,DER-17119,DER-24263,DER-44977,DER-44978,DER-44979,DER-44980,DER-44981,DER-44982,DER-44983,DER-44984,DER-44985,DER-44986,DER-44987,DER-44988,DER-44989,DER-44990,DER-44991,DER-44992,OWE-3568,OWE-6191,OWE-8040,OWE-8101,OWE-8102,OWE-8103,OWE-8104,OWE-8105,OWE-8106,OWE-8107,OWE-8108,OWE-8109,OWE-8110,OWE-8111,OWE-8112,OWE-8113,OWE-8114,OWE-8115,OWE-8116,OWE-8117,OWE-8118,OWE-8119,OWE-8120,OWE-8121,OWE-8122,OWE-8123,OWE-8124,OWE-8125,OWE-8126,OWE-8127,OWE-8128,OWE-8129,OWE-8130,OWE-8131,OWE-8132,TFQ-0600,TFQ-0609,TFQ-0611,TFQ-0620	algebraic-topology,automata-and-languages,category-theory,chain-complexes,clifford-algebra,combinatorial-geometry,computability,computational-complexity,contextuality,discrete-optimization,elementary-number-theory,enumeration,finite-state-behavior,formal-verification,functional-analysis,general-relativity,geometry,graph-theory,group-theory,harmonic-analysis,inequalities,information-theory,linear-algebra,logic,mechanized-proof,model-theory,number-theory,operator-theory,optimization,order-theory,probability,proof-theory,quantum-formalism,relational-structures,rewriting,rings-and-algebras,scheduling,sets-and-relations,special-relativity,statistics,topology,universal-algebra
 atlas/papers/000_anomalon_cosmos	atlas-archive	5725	79	DER-01,DER-04,DER-05,DER-11,DER-17,DER-91,DER-94,DER-102,DER-110,DER-113,DER-132,DER-133,DER-134,DER-177,DER-341,DER-384,DER-10605,DER-10606,DER-10607,DER-10608,DER-10609,DER-14700,DER-16001,DER-16002,DER-16003,DER-16004,DER-16005,DER-16006,DER-16007,DER-16008,DER-16009,DER-16010,DER-16011,DER-16012,DER-16013,DER-16014,DER-16015,DER-16016,DER-16017,DER-16018,DER-16019,DER-16020,DER-16021,DER-16022,DER-16023,DER-16024,DER-16025,DER-16026,DER-16027,DER-16028,DER-16029,DER-16030,DER-16031,DER-16032,DER-16033,DER-16034,DER-16035,DER-16036,DER-16037,DER-16038,DER-16238,DER-16309,DER-16310,DER-16356,DER-16358,DER-16400,DER-16405,DER-16534,DER-16579,DER-16822,DER-17119,DER-24263,DER-44977,DER-44985,OWE-3568,OWE-6191,OWE-8040,OWE-8101,OWE-8102,OWE-8103,OWE-8104,OWE-8105,OWE-8106,OWE-8107,OWE-8108,OWE-8109,OWE-8110,OWE-8111,OWE-8112,OWE-8113,OWE-8114,OWE-8115,OWE-8116,OWE-8117,OWE-8118,OWE-8119,OWE-8120,OWE-8121,TFQ-0620	algebraic-topology,automata-and-languages,category-theory,chain-complexes,clifford-algebra,combinatorial-geometry,computational-complexity,contextuality,discrete-optimization,elementary-number-theory,enumeration,finite-state-behavior,formal-verification,functional-analysis,general-relativity,geometry,graph-theory,group-theory,harmonic-analysis,inequalities,information-theory,linear-algebra,logic,mechanized-proof,model-theory,number-theory,operator-theory,optimization,order-theory,probability,proof-theory,quantum-formalism,relational-structures,rings-and-algebras,scheduling,sets-and-relations,special-relativity,statistics,topology,universal-algebra
-atlas/ANA-000-ONE-ALEPH	atlas-archive	38	0		
-atlas/ANA-000-ONE-ALEPH/code	atlas-archive	2	0		
+atlas/ANA-000-ALEPH	atlas-archive	38	0		
+atlas/ANA-000-ALEPH/code	atlas-archive	2	0		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/code/test	atlas-archive	1	0		
-atlas/ANA-000-ONE-ALEPH/docs	atlas-archive	1	0		
+atlas/ANA-000-ALEPH/docs	atlas-archive	1	0		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education	atlas-archive	16	0		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/audio_transcripts	atlas-archive	5	0		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/code	atlas-archive	2	0		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/code/tests	atlas-archive	1	0		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/sources	atlas-archive	3	0		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/grammar	atlas-archive	3	0		
-atlas/ANA-000-ONE-ALEPH/lean4	atlas-archive	6	0		
-atlas/ANA-000-ONE-ALEPH/levels	atlas-archive	6	0		
+atlas/ANA-000-ALEPH/lean4	atlas-archive	6	0		
+atlas/ANA-000-ALEPH/levels	atlas-archive	6	0		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/rewriting	atlas-archive	1	0		
-atlas/ANA-000-ONE-ALEPH	atlas-archive	175	0		
-atlas/ANA-000-ONE-ALEPH/code	atlas-archive	2	0		
+atlas/ANA-000-ALEPH	atlas-archive	175	0		
+atlas/ANA-000-ALEPH/code	atlas-archive	2	0		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/code/test	atlas-archive	1	0		
-atlas/ANA-000-ONE-ALEPH/docs	atlas-archive	4	0		
+atlas/ANA-000-ALEPH/docs	atlas-archive	4	0		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education	atlas-archive	157	0		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/_images	atlas-archive	22	0		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/code	atlas-archive	17	0		
@@ -37,11 +37,11 @@ atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/normal_forms	at
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/papers	atlas-archive	1	0		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/prompts	atlas-archive	1	0		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/rewriting	atlas-archive	1	0		
-atlas/ANA-000-ONE-ALEPH/lean4	atlas-archive	9	0		
-atlas/ANA-000-ONE-ALEPH	atlas-archive	353	0		
-atlas/ANA-000-ONE-ALEPH/code	atlas-archive	2	0		
+atlas/ANA-000-ALEPH/lean4	atlas-archive	9	0		
+atlas/ANA-000-ALEPH	atlas-archive	353	0		
+atlas/ANA-000-ALEPH/code	atlas-archive	2	0		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/code/test	atlas-archive	1	0		
-atlas/ANA-000-ONE-ALEPH/docs	atlas-archive	1	0		
+atlas/ANA-000-ALEPH/docs	atlas-archive	1	0		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education	atlas-archive	346	0		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/_images	atlas-archive	22	0		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/code	atlas-archive	34	0		
@@ -92,14 +92,14 @@ atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/prompts	atlas-a
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/rewriting	atlas-archive	1	0		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/video	atlas-archive	1	0		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/wire_representations	atlas-archive	1	0		
-atlas/ANA-000-ONE-ALEPH/lean4	atlas-archive	1	0		
-atlas/ANA-000-ONE-ALEPH	atlas-archive	387	60	DER-01,DER-04,DER-05,DER-11,DER-17,DER-91,DER-94,DER-102,DER-110,DER-113,DER-132,DER-133,DER-134,DER-177,DER-384,DER-14700,DER-16238,DER-16400,DER-16405,DER-16534,DER-16579,DER-16822,DER-17119,DER-24263,DER-44977,DER-44985,OWE-3568,OWE-6191,TFQ-0620	algebraic-topology,automata-and-languages,category-theory,chain-complexes,clifford-algebra,combinatorial-geometry,computational-complexity,contextuality,discrete-optimization,enumeration,finite-state-behavior,formal-verification,functional-analysis,general-relativity,geometry,graph-theory,group-theory,harmonic-analysis,information-theory,linear-algebra,logic,number-theory,order-theory,proof-theory,quantum-formalism,relational-structures,rings-and-algebras,sets-and-relations,special-relativity,topology,universal-algebra
-atlas/ANA-000-ONE-ALEPH/code	atlas-archive	13	0		
+atlas/ANA-000-ALEPH/lean4	atlas-archive	1	0		
+atlas/ANA-000-ALEPH	atlas-archive	387	60	DER-01,DER-04,DER-05,DER-11,DER-17,DER-91,DER-94,DER-102,DER-110,DER-113,DER-132,DER-133,DER-134,DER-177,DER-384,DER-14700,DER-16238,DER-16400,DER-16405,DER-16534,DER-16579,DER-16822,DER-17119,DER-24263,DER-44977,DER-44985,OWE-3568,OWE-6191,TFQ-0620	algebraic-topology,automata-and-languages,category-theory,chain-complexes,clifford-algebra,combinatorial-geometry,computational-complexity,contextuality,discrete-optimization,enumeration,finite-state-behavior,formal-verification,functional-analysis,general-relativity,geometry,graph-theory,group-theory,harmonic-analysis,information-theory,linear-algebra,logic,number-theory,order-theory,proof-theory,quantum-formalism,relational-structures,rings-and-algebras,sets-and-relations,special-relativity,topology,universal-algebra
+atlas/ANA-000-ALEPH/code	atlas-archive	13	0		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/code/controls	atlas-archive	4	0		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/code/grammar	atlas-archive	1	0		
-atlas/ANA-000-ONE-ALEPH/code/tests	atlas-archive	5	0		
-atlas/ANA-000-ONE-ALEPH/docs	atlas-archive	13	0		
-atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/docs/u0_decision_memory	atlas-archive	5	0		
+atlas/ANA-000-ALEPH/code/tests	atlas-archive	5	0		
+atlas/ANA-000-ALEPH/docs	atlas-archive	13	0		
+atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/docs/decision_memory	atlas-archive	5	0		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education	atlas-archive	348	60	DER-01,DER-04,DER-05,DER-11,DER-17,DER-91,DER-94,DER-102,DER-110,DER-113,DER-132,DER-133,DER-134,DER-177,DER-384,DER-14700,DER-16238,DER-16400,DER-16405,DER-16534,DER-16579,DER-16822,DER-17119,DER-24263,DER-44977,DER-44985,OWE-3568,OWE-6191,TFQ-0620	algebraic-topology,automata-and-languages,category-theory,chain-complexes,clifford-algebra,combinatorial-geometry,computational-complexity,contextuality,discrete-optimization,enumeration,finite-state-behavior,formal-verification,functional-analysis,general-relativity,geometry,graph-theory,group-theory,harmonic-analysis,information-theory,linear-algebra,logic,number-theory,order-theory,proof-theory,quantum-formalism,relational-structures,rings-and-algebras,sets-and-relations,special-relativity,topology,universal-algebra
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/foundations	atlas-archive	3	0		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/language	atlas-archive	1	0		
@@ -152,7 +152,7 @@ atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/reading_notes/n
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/start_here	atlas-archive	24	0		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/start_here/how_we_know	atlas-archive	3	0		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/education/start_here/toys	atlas-archive	19	0		
-atlas/ANA-000-ONE-ALEPH/lean4	atlas-archive	9	0		
+atlas/ANA-000-ALEPH/lean4	atlas-archive	9	0		
 atlas/papers/000_anomalon_cosmos/ANA-666-ONE-AND-ALEPH/lean4/GenesisAtlas	atlas-archive	9	0		
 atlas/ANA-004-WDP	atlas-archive	2726	3	DER-341,DER-16356	algebraic-topology,formal-verification,relational-structures,scheduling
 atlas/ANA-004-WDP/code	atlas-archive	1135	0		
@@ -9064,7 +9064,7 @@ fm/lean/AnomalonCosmos/Research	lean	12	12	DER-800,DER-801,DER-802,DER-803,DER-8
 fm/lean/AnomalonCosmos/TheAleph	lean	1	0		
 fm/lean/AnomalonCosmos/TheLibraryOfBabel	lean	6	0		
 fm/lean/AnomalonCosmos/TheLibraryOfBabel/cosmos_dag	lean	5	0		
-fm/lean/AnomalonCosmos/U0	lean	32	23	DER-01,DER-04,DER-05,DER-11,DER-17,DER-91,DER-102,DER-132,DER-133,DER-134,DER-16400,DER-16405,DER-16534,DER-16822,DER-17119,DER-24263,OWE-3568,OWE-6191	algebraic-topology,category-theory,chain-complexes,discrete-optimization,enumeration,finite-state-behavior,formal-verification,graph-theory,group-theory,information-theory,logic,order-theory,proof-theory,relational-structures,sets-and-relations,universal-algebra
+fm/lean/AnomalonCosmos/Unpointed	lean	32	23	DER-01,DER-04,DER-05,DER-11,DER-17,DER-91,DER-102,DER-132,DER-133,DER-134,DER-16400,DER-16405,DER-16534,DER-16822,DER-17119,DER-24263,OWE-3568,OWE-6191	algebraic-topology,category-theory,chain-complexes,discrete-optimization,enumeration,finite-state-behavior,formal-verification,graph-theory,group-theory,information-theory,logic,order-theory,proof-theory,relational-structures,sets-and-relations,universal-algebra
 fm/lean/AnomalonCosmos/U1	lean	261	34	DER-83,DER-9710,DER-9719,DER-9720,DER-12201,DER-16534,DER-16535,DER-16536,DER-16537,DER-16538,DER-16539,DER-16540,DER-16541,DER-16542,DER-16543,DER-16544,DER-16545,DER-16546,DER-16547,DER-16548,DER-16549,DER-16550,DER-16551,DER-16552,DER-16553,DER-16554,DER-16555,DER-17105,DER-17119,DER-44915,DER-44916,DER-44917,DER-44918,DER-44919,DER-44921,DER-44922,DER-44925,DER-44926,DER-44927,DER-44928,DER-44970,DER-44971,DER-44972,DER-44974,DER-44975,DER-44976,OWE-3026,OWE-3323,OWE-3324,OWE-3325,OWE-3326,OWE-3327,OWE-3328,OWE-3329,OWE-3330,OWE-3958,OWE-3959,OWE-3960,OWE-3961,OWE-4319,OWE-4320,OWE-4321,OWE-4322,OWE-4323,OWE-4324,OWE-4325,OWE-4326,OWE-4327,OWE-4328,OWE-4329,OWE-4330,OWE-4331,OWE-4332,OWE-4333,OWE-4334,OWE-4335,OWE-4336,OWE-4337,OWE-4338,OWE-4339,OWE-4340	category-theory,discrete-optimization,elementary-number-theory,enumeration,finite-state-behavior,formal-verification,functional-analysis,graph-theory,graph-trees,group-theory,inequalities,linear-algebra,logic,number-theory,optimization,order-theory,proof-theory,quantum-formalism,relational-structures,rewriting,sets-and-relations,type-theory
 fm/lean/AnomalonCosmos/U1/19L57G1	lean	147	34	DER-83,DER-9710,DER-9719,DER-9720,DER-12201,DER-16534,DER-16535,DER-16536,DER-16537,DER-16538,DER-16539,DER-16540,DER-16541,DER-16542,DER-16543,DER-16544,DER-16545,DER-16546,DER-16547,DER-16548,DER-16549,DER-16550,DER-16551,DER-16552,DER-16553,DER-16554,DER-16555,DER-17105,DER-17119,DER-44915,DER-44916,DER-44917,DER-44918,DER-44919,DER-44921,DER-44922,DER-44925,DER-44926,DER-44927,DER-44928,DER-44970,DER-44971,DER-44972,DER-44974,DER-44975,DER-44976,OWE-3026,OWE-3323,OWE-3324,OWE-3325,OWE-3326,OWE-3327,OWE-3328,OWE-3329,OWE-3330,OWE-3958,OWE-3959,OWE-3960,OWE-3961,OWE-4319,OWE-4320,OWE-4321,OWE-4322,OWE-4323,OWE-4324,OWE-4325,OWE-4326,OWE-4327,OWE-4328,OWE-4329,OWE-4330,OWE-4331,OWE-4332,OWE-4333,OWE-4334,OWE-4335,OWE-4336,OWE-4337,OWE-4338,OWE-4339,OWE-4340	category-theory,discrete-optimization,elementary-number-theory,enumeration,finite-state-behavior,formal-verification,functional-analysis,graph-theory,graph-trees,group-theory,inequalities,linear-algebra,logic,number-theory,optimization,order-theory,proof-theory,quantum-formalism,relational-structures,rewriting,sets-and-relations,type-theory
 fm/lean/AnomalonCosmos/U1/19L57G1/Derivation	lean	10	2	DER-16546,DER-44916,OWE-4331	category-theory,relational-structures

@@ -83,7 +83,7 @@
     "T-physical": "A proposed assignment of formal objects and observables to physical quantities and checks of that assignment. Open.",
     "T-local-positions": "A supplied occurrence index, two formal positions per occurrence and a local equality test, invariant under simultaneous exchange of the positions.",
     "T-C0": "A supplied free partner, one-orbit coverage and the equality decisions where the comparison uses them.",
-    "T-C1": "U0, a selected end and the equality decisions needed by the checked orientation.",
+    "T-C1": "Unpointed, a selected end and the equality decisions needed by the checked orientation.",
     "T-C2": "A presented two-slot carrier and its Bool coordinates, Boolean functions, and a declared reversible embedding.",
     "T-C3": "An origin, step function, injectivity, freshness and induction or minimality, depending on the theorem. The host already has Nat and List as used in the reconstruction.",
     "T-I0": "A finite indexed carrier, comparison queries, and number of asked pairs as the worst-case cost.",
@@ -623,11 +623,11 @@
               "excerpt": "structure Ends (X : Type) where\n  swap : X → X\n  invol : ∀ x, swap (swap x) = x\n  free : ∀ x, swap x ≠ x\n  oneOrbit : ∃ a, ∀ x, x = a ∨ x = swap a"
             },
             {
-              "name": "U0",
+              "name": "Unpointed",
               "kind": "structure",
               "start_line": 18,
               "end_line": 20,
-              "excerpt": "structure U0 where\n  H : Type\n  ends : Ends H"
+              "excerpt": "structure Unpointed where\n  H : Type\n  ends : Ends H"
             },
             {
               "name": "UnorderedOccurrence",
@@ -641,7 +641,7 @@
               "kind": "theorem",
               "start_line": 112,
               "end_line": 112,
-              "excerpt": "theorem unique_occurrence (p : U0) : ∃ o : p.Orbit, ∀ q : p.Orbit, q = o := by"
+              "excerpt": "theorem unique_occurrence (p : Unpointed) : ∃ o : p.Orbit, ∀ q : p.Orbit, q = o := by"
             },
             {
               "name": "no_invariant_selection",
@@ -746,7 +746,7 @@
       "canonical": {
         "id": "DER-801",
         "dag_line": 47066,
-        "title": "Presentations of U0 and Equivariant Map Classes",
+        "title": "Presentations of Unpointed and Equivariant Map Classes",
         "status": "LEAN4_VERIFIED",
         "holds_on": [
           "S0_lean_core_host",
@@ -795,28 +795,28 @@
               "kind": "theorem",
               "start_line": 19,
               "end_line": 20,
-              "excerpt": "theorem oriented_local_iff_decidable_eq (p : U0) (a : p.H) :\n    localBill (orient p a) ↔ Nonempty (DecidableEq p.H) := by"
+              "excerpt": "theorem oriented_local_iff_decidable_eq (p : Unpointed) (a : p.H) :\n    localBill (orient p a) ↔ Nonempty (DecidableEq p.H) := by"
             },
             {
               "name": "selection_rebuilds_local",
               "kind": "theorem",
               "start_line": 33,
               "end_line": 34,
-              "excerpt": "theorem selection_rebuilds_local (select : BinarySelection) (p : U0) :\n    ∃ a : p.H, localBill (orient p a) := by"
+              "excerpt": "theorem selection_rebuilds_local (select : BinarySelection) (p : Unpointed) :\n    ∃ a : p.H, localBill (orient p a) := by"
             },
             {
               "name": "symmetricComparison",
               "kind": "def",
               "start_line": 42,
               "end_line": 43,
-              "excerpt": "def symmetricComparison (p : U0) (a : p.H) : PtdRel :=\n  ⟨p.H, fun x y => y = p.ends.swap x, a, p.ends.swap a, rfl⟩"
+              "excerpt": "def symmetricComparison (p : Unpointed) (a : p.H) : PtdRel :=\n  ⟨p.H, fun x y => y = p.ends.swap x, a, p.ends.swap a, rfl⟩"
             },
             {
               "name": "extendedComparison",
               "kind": "def",
               "start_line": 45,
               "end_line": 46,
-              "excerpt": "def extendedComparison (p : U0) (a : p.H) : PtdRel :=\n  ⟨Option p.H, edge (some a) (some (p.ends.swap a)), some a, some (p.ends.swap a), edge_holds _ _⟩"
+              "excerpt": "def extendedComparison (p : Unpointed) (a : p.H) : PtdRel :=\n  ⟨Option p.H, edge (some a) (some (p.ends.swap a)), some a, some (p.ends.swap a), edge_holds _ _⟩"
             }
           ]
         }
@@ -824,7 +824,7 @@
       "canonical": {
         "id": "DER-802",
         "dag_line": 47102,
-        "title": "The Oriented Floor from a Selected End of U0",
+        "title": "The Oriented Floor from a Selected End of Unpointed",
         "status": "LEAN4_VERIFIED",
         "holds_on": [
           "S0_lean_core_host",
@@ -950,7 +950,7 @@
               "kind": "theorem",
               "start_line": 11,
               "end_line": 12,
-              "excerpt": "theorem no_internal_half_exchange (p : U0) :\n    ¬ ∃ r : p.H → p.H, ∀ x, r (r x) = p.ends.swap x := by"
+              "excerpt": "theorem no_internal_half_exchange (p : Unpointed) :\n    ¬ ∃ r : p.H → p.H, ∀ x, r (r x) = p.ends.swap x := by"
             },
             {
               "name": "fourCycle",
@@ -1130,7 +1130,7 @@
       "holds_on": [
         "T-C2"
       ],
-      "contend": "Separate the Boolean interpretation from any claim that arbitrary propositions are located or that the host laws were produced by U0.",
+      "contend": "Separate the Boolean interpretation from any claim that arbitrary propositions are located or that the host laws were produced by Unpointed.",
       "lean": [
         {
           "source": "lean4/Computation/BooleFromDifference.lean",
@@ -3247,7 +3247,7 @@
               "kind": "def",
               "start_line": 48,
               "end_line": 59,
-              "excerpt": "def oneSections (p : U0) : U0 where\n  H := Section (onOne p)\n  ends :=\n    ⟨fun s => ⟨fun c => p.ends.swap (s.val c), (fun o => nomatch o)⟩,\n      by intro x; apply Subtype.ext; funext c; exact p.ends.invol (x.val c),\n      fun x e => p.ends.free (x.val ()) (congrArg (fun u : Section (onOne p) => u.val ()) e),\n      by\n        obtain ⟨a, cover⟩ := p.ends.oneOrbit\n        refine ⟨⟨fun _ => a, (fun o => nomatch o)⟩, fun s => ?_⟩\n        rcases cover (s.val ()) with e | e\n        · exact Or.inl (Subtype.ext (funext (fun _ => e)))\n        · exact Or.inr (Subtype.ext (funext (fun _ => e)))⟩"
+              "excerpt": "def oneSections (p : Unpointed) : Unpointed where\n  H := Section (onOne p)\n  ends :=\n    ⟨fun s => ⟨fun c => p.ends.swap (s.val c), (fun o => nomatch o)⟩,\n      by intro x; apply Subtype.ext; funext c; exact p.ends.invol (x.val c),\n      fun x e => p.ends.free (x.val ()) (congrArg (fun u : Section (onOne p) => u.val ()) e),\n      by\n        obtain ⟨a, cover⟩ := p.ends.oneOrbit\n        refine ⟨⟨fun _ => a, (fun o => nomatch o)⟩, fun s => ?_⟩\n        rcases cover (s.val ()) with e | e\n        · exact Or.inl (Subtype.ext (funext (fun _ => e)))\n        · exact Or.inr (Subtype.ext (funext (fun _ => e)))⟩"
             },
             {
               "name": "two_binary_tables_glue",
@@ -6588,7 +6588,7 @@
       "to": "D4",
       "kind": "bridge_owed",
       "bridge_id": "F2|D4|bridge_owed",
-      "original_question": "Specify a syntax or transition algebra that supplies regimes, contexts and demands from stated terms. U0 supplies a local distinction."
+      "original_question": "Specify a syntax or transition algebra that supplies regimes, contexts and demands from stated terms. Unpointed supplies a local distinction."
     },
     {
       "from": "C1",
@@ -7616,7 +7616,7 @@
       "v1_kind": "bridge_owed",
       "resolution": "conditional_repair",
       "tested_claim": "Can the free two-ended orbit itself decide a contextual demand? Can it at least support a role-equivariant separating test?",
-      "surviving_claim": "U0 supports an equivariant family of separating predicates indexed by an end. Either supplied end can serve. Holding the orbit fixed, a blank unary regime collapses it and a selective unary regime separates it.",
+      "surviving_claim": "Unpointed supports an equivariant family of separating predicates indexed by an end. Either supplied end can serve. Holding the orbit fixed, a blank unary regime collapses it and a selective unary regime separates it.",
       "holds_on": [
         "T-partner",
         "T-regime",

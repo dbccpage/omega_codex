@@ -5,7 +5,7 @@
   "gate_status": "LEGACY_UNATTESTED",
   "is_deductive": true,
   "kind": "derives",
-  "note": "Provides UniqueChoiceBool orientation pricing applied to W0Type readout extraction on U0.",
+  "note": "Provides UniqueChoiceBool orientation pricing applied to W0Type readout extraction on Unpointed.",
   "note_sha256": "61ad0e3c0e0a0e6e6a5b169909534ff39620d92769838acb7ae152f33300907e",
   "schema_version": "2.0.0",
   "terms_applied": [],

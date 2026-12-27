@@ -68,7 +68,7 @@
     {
       "content_sha256": "5ec455bdefe1fd0d6b587b1848ea90eae7671ab8425daffc1a5e16118f662978",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/U0/SuccessionDuration.lean",
+      "path": "fm/lean/AnomalonCosmos/Unpointed/SuccessionDuration.lean",
       "role": "secondary_lean_source"
     },
     {
