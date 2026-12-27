@@ -9,7 +9,7 @@ temp_testing_ground: null
 toolchain: leanprover/lean4:v4.35.0
 last_build_command: 'lake build NormalForms (cwd: fm/lean)'
 last_build_exit_code: 0
-last_build_jobs: 39
+last_build_jobs: 40
 claims:
 - claim_id: NF-03
   regime: data_at_rest
@@ -1433,6 +1433,37 @@ claims:
     NormalForms.RuntimeSecurityAndMotionLaws.zfnf_zero_gap_optimality_certificate: '[propext, Quot.sound]'
     NormalForms.RuntimeSecurityAndMotionLaws.zfnf_zero_gap_primal_optimal: '[propext, Quot.sound]'
   scope_note: 'Runtime, security, motion, sheaf and exact-rational LP laws (obligations 34-42): EFNF typed commutation square with negative controls, scoped ASCNF finite-cover sheaf gluing, MSSN split-extension retraction obstruction, scoped rent-rule accounting, scoped syntactic firewall with a semantic-limit negative control, void container refusal, HENF exterior authority soundness, scoped LRBNF finite locality, and scoped ZFNF exact-rational weak duality with zero-gap optimality certificates (strong duality and Farkas existence out of scope).'
+- claim_id: NF-48
+  regime: derivation
+  status: MECHANIZED_CANONICAL
+  canonical_file: fm/lean/NormalForms/BoxedLawsStatement.lean
+  staging_file: null
+  declarations:
+  - NormalForms.BoxedLawsStatement.no_unresolved_no_growth
+  - NormalForms.BoxedLawsStatement.realization_alone_refused
+  - NormalForms.BoxedLawsStatement.positive_tower_boxed_law_one
+  - NormalForms.BoxedLawsStatement.positive_tower_boxed_law_two
+  - NormalForms.BoxedLawsStatement.positive_tower_boxed_laws
+  - NormalForms.BoxedLawsStatement.law_one_violating_tower_not_law_one
+  - NormalForms.BoxedLawsStatement.law_one_violating_tower_law_two
+  - NormalForms.BoxedLawsStatement.law_two_violating_tower_law_one
+  - NormalForms.BoxedLawsStatement.law_two_violating_tower_not_law_two
+  - NormalForms.BoxedLawsStatement.provenance_boxed_law_one_iff
+  - NormalForms.BoxedLawsStatement.provenance_boxed_law_two
+  owe_ids: []
+  axioms_observed:
+    NormalForms.BoxedLawsStatement.no_unresolved_no_growth: does not depend on any axioms
+    NormalForms.BoxedLawsStatement.realization_alone_refused: does not depend on any axioms
+    NormalForms.BoxedLawsStatement.positive_tower_boxed_law_one: '[propext]'
+    NormalForms.BoxedLawsStatement.positive_tower_boxed_law_two: '[propext]'
+    NormalForms.BoxedLawsStatement.positive_tower_boxed_laws: '[propext]'
+    NormalForms.BoxedLawsStatement.law_one_violating_tower_not_law_one: '[propext]'
+    NormalForms.BoxedLawsStatement.law_one_violating_tower_law_two: does not depend on any axioms
+    NormalForms.BoxedLawsStatement.law_two_violating_tower_law_one: '[propext]'
+    NormalForms.BoxedLawsStatement.law_two_violating_tower_not_law_two: '[propext]'
+    NormalForms.BoxedLawsStatement.provenance_boxed_law_one_iff: does not depend on any axioms
+    NormalForms.BoxedLawsStatement.provenance_boxed_law_two: does not depend on any axioms
+  scope_note: 'Boxed laws statement (v0.8.2): the Lean statement TFQ-0510 records as its missing obligation. SnTower declares Elem, Obstruction, Realization, present, unresolved, forces, proposes and authorized as parameters (the estate supplies no definitions for these terms beyond the two sentences of TFQ-0510 section 1, repeated in tfq_2407_gth_lang_core and recorded as an import record with conservativity openStatus in atlas/ANA-300-TFQM/lean4/AdmitImport.lean snImport). BoxedLawOne, BoxedLawTwo and BoxedLaws are named propositions over that structure; the laws are stated, not proved, and obl.narnf.boxed_law_two stays open in CoverageRegister because a supplied statement is not a proof of the laws and the contract status upstream_theorem names a proved upstream theorem. Mechanized here: a model of both laws, one violation of each law, independence of the two laws as stated, the consequences no_unresolved_no_growth and realization_alone_refused from the laws as hypotheses, and provenance_boxed_law_one_iff showing the NF-46 provenance-list form is a Law-1 instance.'
 docs_normal_forms_accounting:
   register_file: fm/lean/NormalForms/CoverageRegister.lean
   register_entries: 221
@@ -1440,7 +1471,7 @@ docs_normal_forms_accounting:
   index_contracts_accounted: 121
   open_obligation_rows_accounted: 62
   open_obligation_note: '62 rows in docs/normal_forms/atlas_claim_ledger.md (60 obl.* rows plus 2 bqnf.obligation.*
-    rows): 56 mechanized in canonical Lean at v0.8.0 (15 at v0.7.0 plus 41 discharged in slices 1-4, several at stated Bucket C scope), 6 remain open: obl.narnf.boxed_law_two (design rules in TFQ-0510, no Lean statement or upstream theorem; blocker corrected at v0.8.1) and the 5 Bucket D obligations (obl.eqnf.claim_hygiene_invariant, obl.efnf.permission_soundness_precondition, obl.rpnf.reading_of_admission_unresolved, obl.scnf.measures_are_declared_not_derived, obl.nf.experimental.7nf).'
+    rows): 56 mechanized in canonical Lean at v0.8.0 (15 at v0.7.0 plus 41 discharged in slices 1-4, several at stated Bucket C scope), 6 remain open: obl.narnf.boxed_law_two (design rules in TFQ-0510; a Lean statement of both laws was supplied at v0.8.2 in BoxedLawsStatement under NF-48, stated not proved, so the obligation stays open; blocker corrected at v0.8.1) and the 5 Bucket D obligations (obl.eqnf.claim_hygiene_invariant, obl.efnf.permission_soundness_precondition, obl.rpnf.reading_of_admission_unresolved, obl.scnf.measures_are_declared_not_derived, obl.nf.experimental.7nf).'
   status_counts:
     MECHANIZED_CANONICAL: 103
     MECHANIZED_SIBLING_ALEPH: 1
