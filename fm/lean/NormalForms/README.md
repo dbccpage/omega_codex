@@ -30,13 +30,13 @@ This directory is the **single canonical Lean 4 home** for [`ANA-057-NORMAL-FORM
 | `SnfRetirement.SixNf` | `SnfRetirement/SixNf.lean` | Semantic 6NF trivial join-dependency characterization and maximal-proper projection reduction (`OWE-7005`), with `#print axioms`. |
 | `SnfRetirement.SixNfDomains` | `SnfRetirement/SixNfDomains.lean` | Finite-countermodel faithfulness interpretation and singleton-domain failure of 6NF (`OWE-7005`), with `#print axioms`. |
 
-| `AlephIR` | `AlephIR.lean` | Promoted from `atlas/ANA-057-NORMAL-FORMS/lean4/AlephIR.lean` (`NF-16`): constructive canonicalizer, master normal form, finite kernel-refinement decoder, BQNF update congruence, certificate/authority separation. `import Init` only, `#print axioms` recorded for every public theorem. |
-| `FinitePipelineLaws` | `FinitePipelineLaws.lean` | Finite laws matching `src/normal_forms/` invariants: token conservation, protected-determinant refusal, ASRF refusal cases, observer/subsumption preorders, finite decoder, watermark monotonicity, ledger tamper/unsealed refusal, classical demarcation, sign-switch composition. |
-| `CoverageRegister` | `CoverageRegister.lean` | Accounting register: 28 Rust modules + 121 index contracts + 62 obligation rows (60 `obl.*` + 2 `bqnf.obligation.*`), each with status `MECHANIZED_CANONICAL` / `MECHANIZED_SIBLING_ALEPH` / `TESTED_RUST_ONLY` / `OPEN`. The register itself discharges no theorem. |
+| `AlephIR` | `AlephIR.lean` | Promoted from `atlas/ANA-057-NORMAL-FORMS/lean4/AlephIR.lean` (`NF-16`): constructive canonicalizer, master normal form, finite kernel-refinement decoder, BQNF update congruence, extremum/quantile routing, certificate/authority separation. `import Init` only, `#print axioms` recorded for all 17 public theorems. |
+| `FinitePipelineLaws` | `FinitePipelineLaws.lean` | Finite laws matching `src/normal_forms/` invariants: authority non-escalation, token conservation, generalized protected-determinant refusal, ASRF refusal cases, observer/subsumption preorders, inductive functional-list decoder soundness, Option-returning watermark transition, 7-level wiring terminal semilattice (`join_comm`/`join_assoc`/`join_idem`/`join_preserve_left`), ledger tamper/unsealed refusal, classical demarcation, single-edge sign-switch composition, and grouped region-sum cons laws. |
+| `CoverageRegister` | `CoverageRegister.lean` | Accounting register: 32 Rust modules + 121 index contracts + 62 obligation rows (60 `obl.*` + 2 `bqnf.obligation.*`), each with status `MECHANIZED_CANONICAL` / `MECHANIZED_SIBLING_ALEPH` / `TESTED_RUST_ONLY` / `OPEN`. The register itself discharges no theorem. |
 
 ## Boundary Rules
 
-- Do not duplicate these modules under `atlas/ANA-057-NORMAL-FORMS/lean4/`.
+- `fm/lean/NormalForms/` is the canonical owner. `atlas/ANA-057-NORMAL-FORMS/lean4/AlephIR.lean` is retained only as frozen historical staging provenance and must not diverge or be treated as canonical.
 - Do not add `sorry`, `admit`, custom `axiom`, or `native_decide` here; draft experiments belong in `atlas/ANA-057-NORMAL-FORMS/lean4/` until they clear the promotion gate.
 - Cross-reference sibling canonical Lean modules (such as `fm/lean/Aleph/NormalForm.lean` for A04–A07 hitting-profile normal form) instead of copying them.
 

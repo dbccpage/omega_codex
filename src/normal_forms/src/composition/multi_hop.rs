@@ -1,10 +1,9 @@
-//! Multi-hop composition ported from
-//! `python/normal_forms/multi_hop_composition.py` and the worked examples
-//! `python/normal_forms/{observer_freshness_example,paid_revenue_example,
-//! reconciliation_example,unverified_certificate_example}.py`.
+//! Bounded finite multi-hop composition helpers grounded on
+//! `python/normal_forms/multi_hop_composition.py` and the worked examples.
 //!
-//! Hops: relational synthesis, BQNF stream with watermarks, CODA_MUR
-//! transport with a sealed loss ledger, and an observer freshness poset.
+//! Hops: lossless projection-and-rejoin check on a unique key column,
+//! transport hop with a sealed loss ledger, monotone watermarks, paid-revenue
+//! agreement, and evidence-only certificate binding status.
 //! Every hop receipt carries `AuthorityEffect::None`.
 //!
 //! AuthorityEffect: None.
@@ -12,9 +11,16 @@
 use crate::composition::ledger::{
     build_sealed_loss_ledger, verify_loss_ledger_integrity, LossLedger,
 };
-use crate::contracts::AuthorityEffect;
+use crate::contracts::{AuthorityEffect, CanonicalTerminal};
 use crate::rop::Refusal;
-use std::collections::BTreeMap;
+use std::collections::{BTreeMap, BTreeSet};
+
+/// Evidence-only binding status for a certificate record.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum CertificateBindingStatus {
+    BoundEvidenceOnly,
+    UnverifiedEvidenceOnly,
+}
 
 /// Watermark record: a monotone integer bound per stream key.
 #[derive(Debug, Clone, PartialEq, Eq, Default)]
@@ -31,7 +37,7 @@ impl WatermarkTracker {
             return Err(Refusal::simple(
                 "WATERMARK_REGRESSION",
                 "watermark moved backwards",
-                crate::contracts::CanonicalTerminal::Refuse,
+                CanonicalTerminal::Refuse,
             ));
         }
         self.marks.insert(key.to_string(), value);
@@ -39,31 +45,65 @@ impl WatermarkTracker {
     }
 }
 
-/// Relational hop: project rows onto kept columns and rejoin on the key
-/// column; the hop is lossless on terms when the rejoined row count and key
-/// set match the input.
+/// Relational projection-and-rejoin hop: splits each row on `key_column` into
+/// `(key_column ∪ kept_columns)` and `(key_column ∪ remaining_columns)`,
+/// refuses missing or duplicate join keys (which would create spurious join
+/// tuples), rejoins both projections on `key_column`, and returns the rejoined
+/// rows.
 pub fn project_and_rejoin(
     rows: &[BTreeMap<String, String>],
     key_column: &str,
     kept_columns: &[String],
 ) -> Result<Vec<BTreeMap<String, String>>, Refusal> {
-    let mut out = Vec::new();
+    let mut seen_keys = BTreeSet::new();
+    let mut left_proj: BTreeMap<String, BTreeMap<String, String>> = BTreeMap::new();
+    let mut right_proj: BTreeMap<String, BTreeMap<String, String>> = BTreeMap::new();
+
     for row in rows {
-        if !row.contains_key(key_column) {
+        let Some(key_val) = row.get(key_column) else {
             return Err(Refusal::simple(
                 "HOP_MISSING_KEY",
                 "row lacks the join key column",
-                crate::contracts::CanonicalTerminal::Refuse,
+                CanonicalTerminal::Refuse,
+            ));
+        };
+        if !seen_keys.insert(key_val.clone()) {
+            return Err(Refusal::simple(
+                "HOP_DUPLICATE_KEY",
+                "duplicate join key would produce a lossy rejoin",
+                CanonicalTerminal::Refuse,
             ));
         }
-        let projected: BTreeMap<String, String> = row
-            .iter()
-            .filter(|(k, _)| kept_columns.contains(k) || *k == key_column)
-            .map(|(k, v)| (k.clone(), v.clone()))
-            .collect();
-        out.push(projected);
+        let mut left = BTreeMap::new();
+        let mut right = BTreeMap::new();
+        for (k, v) in row {
+            if k == key_column {
+                left.insert(k.clone(), v.clone());
+                right.insert(k.clone(), v.clone());
+            } else if kept_columns.contains(k) {
+                left.insert(k.clone(), v.clone());
+            } else {
+                right.insert(k.clone(), v.clone());
+            }
+        }
+        left_proj.insert(key_val.clone(), left);
+        right_proj.insert(key_val.clone(), right);
     }
-    Ok(out)
+
+    let mut rejoined = Vec::with_capacity(rows.len());
+    for row in rows {
+        if let Some(key_val) = row.get(key_column) {
+            let mut combined = BTreeMap::new();
+            if let Some(l) = left_proj.get(key_val) {
+                combined.extend(l.clone());
+            }
+            if let Some(r) = right_proj.get(key_val) {
+                combined.extend(r.clone());
+            }
+            rejoined.push(combined);
+        }
+    }
+    Ok(rejoined)
 }
 
 /// Transport hop: erases attributes from rows and records every erasure in a
@@ -83,7 +123,7 @@ pub fn transport_hop(
         Refusal::simple(
             "LEDGER_SEAL",
             "loss ledger sealing failed",
-            crate::contracts::CanonicalTerminal::Refuse,
+            CanonicalTerminal::Refuse,
         )
     })?;
     let mut out = Vec::new();
@@ -117,14 +157,14 @@ pub fn verify_multi_hop(
         Refusal::simple(
             "LEDGER_TAMPERED",
             "sealed loss ledger failed verification",
-            crate::contracts::CanonicalTerminal::Reject,
+            CanonicalTerminal::Reject,
         )
     })?;
     if hops_completed != expected_hops {
         return Err(Refusal::simple(
             "HOP_COUNT_MISMATCH",
             "completed hops differ from the stages on terms",
-            crate::contracts::CanonicalTerminal::Refuse,
+            CanonicalTerminal::Refuse,
         ));
     }
     Ok(MultiHopReceipt {
@@ -151,12 +191,12 @@ pub fn paid_revenue_agrees(
 }
 
 /// Worked example (`unverified_certificate_example.py`): a certificate record
-/// with no checker binding is evidence only; it never yields a verified
-/// status. Returns the evidence-only marker on terms.
-pub fn certificate_is_evidence_only(has_checker_binding: bool) -> &'static str {
+/// is always evidence-only; binding status records whether it is attached to a
+/// checker result.
+pub fn certificate_is_evidence_only(has_checker_binding: bool) -> CertificateBindingStatus {
     if has_checker_binding {
-        "BOUND"
+        CertificateBindingStatus::BoundEvidenceOnly
     } else {
-        "EVIDENCE_ONLY_UNVERIFIED"
+        CertificateBindingStatus::UnverifiedEvidenceOnly
     }
 }

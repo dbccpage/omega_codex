@@ -275,10 +275,23 @@ claims:
       - AlephIR.MasterNormalForm
       - AlephIR.decodeFromFinite_correct
       - AlephIR.equivalent_iff_same_normal_form
+      - AlephIR.canonicalizer_sound
+      - AlephIR.master_normalization_preserves_contract
+      - AlephIR.master_observation_respects_quotient
+      - AlephIR.master_transition_respects_quotient
       - AlephIR.master_certificate_has_no_authority
       - AlephIR.bqnf_update_preserves_quotient
       - AlephIR.bqnf_cache_matches_full_update
+      - AlephIR.nonextremal_deletion_preserves
+      - AlephIR.extremal_deletion_without_successor_recomputes
+      - AlephIR.extremal_deletion_with_successor_repairs
+      - AlephIR.quantile_within_certified_tolerance_repairs
+      - AlephIR.quantile_outside_tolerance_recomputes
+      - AlephIR.additive_insert_delta_is_exact
+      - AlephIR.proposed_extensions_are_explicitly_marked
+      - AlephIR.all_sql_contracts_have_no_authority
       - AlephIR.mintAuthority
+    owe_ids: []
     axioms_observed:
       AlephIR.equivalent_iff_same_normal_form: "does not depend on any axioms"
       AlephIR.canonicalizer_sound: "does not depend on any axioms"
@@ -289,12 +302,15 @@ claims:
       AlephIR.decodeFromFinite_correct: "[propext, Quot.sound]"
       AlephIR.bqnf_update_preserves_quotient: "does not depend on any axioms"
       AlephIR.bqnf_cache_matches_full_update: "does not depend on any axioms"
+      AlephIR.nonextremal_deletion_preserves: "[propext]"
+      AlephIR.extremal_deletion_without_successor_recomputes: "does not depend on any axioms"
+      AlephIR.extremal_deletion_with_successor_repairs: "does not depend on any axioms"
+      AlephIR.quantile_within_certified_tolerance_repairs: "[propext]"
+      AlephIR.quantile_outside_tolerance_recomputes: "[propext]"
       AlephIR.additive_insert_delta_is_exact: "[propext]"
       AlephIR.proposed_extensions_are_explicitly_marked: "does not depend on any axioms"
       AlephIR.all_sql_contracts_have_no_authority: "does not depend on any axioms"
-    owe_ids: []
-    axioms_observed: unpromoted_staging
-    scope_note: Dependency-light staged IR specification; pending refactoring and promotion to fm/lean/NormalForms/.
+    scope_note: Promoted to canonical fm/lean/NormalForms/AlephIR.lean (import Init only; zero sorry/admit/custom axioms/Classical.choice; all 17 public theorems carry #print axioms). Staging copy retained solely as historical provenance.
 
   - claim_id: NF-17
     regime: data_under_observation
@@ -516,30 +532,43 @@ claims:
     canonical_file: fm/lean/NormalForms/FinitePipelineLaws.lean
     declarations:
       - NormalForms.FinitePipelineLaws.asrf_self_evaluation_refuses
+      - NormalForms.FinitePipelineLaws.asrf_self_reference_refuses
+      - NormalForms.FinitePipelineLaws.asrf_depth_overflow_refuses
+      - NormalForms.FinitePipelineLaws.observer_leq_refl
       - NormalForms.FinitePipelineLaws.observer_leq_trans
     axioms_observed:
       NormalForms.FinitePipelineLaws.asrf_self_evaluation_refuses: "[propext]"
-    scope_note: Domain forms are Rust-tested; ASRF and freshness finite laws are mechanized.
+      NormalForms.FinitePipelineLaws.asrf_self_reference_refuses: "[propext]"
+      NormalForms.FinitePipelineLaws.asrf_depth_overflow_refuses: "[propext]"
+      NormalForms.FinitePipelineLaws.observer_leq_refl: "does not depend on any axioms"
+      NormalForms.FinitePipelineLaws.observer_leq_trans: "does not depend on any axioms"
+    scope_note: Domain forms are bounded finite Rust checks; ASRF and freshness finite laws are mechanized.
 
   - claim_id: NF-33
     regime: data_in_representation
     status: TESTED_RUST_ONLY
     canonical_file: null
-    scope_note: Tower grammar/parser/golden corpus are Rust-tested only.
+    scope_note: Bounded level-sequence tower parser and golden corpus are Rust-tested only (full MSS-N Grammar-000 not yet ported).
 
   - claim_id: NF-34
     regime: data_in_representation
-    status: MECHANIZED_CANONICAL
-    canonical_file: fm/lean/NormalForms/AlephIR.lean
+    status: TESTED_RUST_ONLY
+    canonical_file: fm/lean/NormalForms/FinitePipelineLaws.lean
     declarations:
-      - AlephIR.decodeFromFinite_correct
       - NormalForms.FinitePipelineLaws.decode_list_correct
       - NormalForms.FinitePipelineLaws.reach_trans
+      - NormalForms.FinitePipelineLaws.join_comm
+      - NormalForms.FinitePipelineLaws.join_assoc
+      - NormalForms.FinitePipelineLaws.join_idem
+      - NormalForms.FinitePipelineLaws.join_preserve_left
     axioms_observed:
-      AlephIR.decodeFromFinite_correct: "[propext, Quot.sound]"
       NormalForms.FinitePipelineLaws.decode_list_correct: "[propext]"
       NormalForms.FinitePipelineLaws.reach_trans: "does not depend on any axioms"
-    scope_note: IR kernel/lowering/wiring are Rust-tested; decoder soundness and subsumption transitivity are mechanized in the finite forms stated.
+      NormalForms.FinitePipelineLaws.join_comm: "does not depend on any axioms"
+      NormalForms.FinitePipelineLaws.join_assoc: "does not depend on any axioms"
+      NormalForms.FinitePipelineLaws.join_idem: "does not depend on any axioms"
+      NormalForms.FinitePipelineLaws.join_preserve_left: "does not depend on any axioms"
+    scope_note: Bounded NF-IR Rust slice (full modular ir/ migration scheduled in Phase 2); canonical AlephIR.decodeFromFinite_correct is owned by NF-16, and FinitePipelineLaws owns inductive decode_list_correct, reach_trans, and the 7-level terminal semilattice laws.
 
   - claim_id: NF-35
     regime: data_in_motion
@@ -548,11 +577,18 @@ claims:
     declarations:
       - NormalForms.FinitePipelineLaws.tampered_ledger_refused
       - NormalForms.FinitePipelineLaws.unsealed_ledger_refused
-      - NormalForms.FinitePipelineLaws.watermark_monotone
+      - NormalForms.FinitePipelineLaws.watermark_regression_refused
+      - NormalForms.FinitePipelineLaws.watermark_advance_monotone
+      - NormalForms.FinitePipelineLaws.regionSum_cons_same
+      - NormalForms.FinitePipelineLaws.regionSum_cons_other
     axioms_observed:
       NormalForms.FinitePipelineLaws.tampered_ledger_refused: "[propext]"
-      NormalForms.FinitePipelineLaws.watermark_monotone: "[propext]"
-    scope_note: Multi-hop composition is Rust-tested; ledger-seal and watermark finite laws are mechanized.
+      NormalForms.FinitePipelineLaws.unsealed_ledger_refused: "[propext]"
+      NormalForms.FinitePipelineLaws.watermark_regression_refused: "[propext]"
+      NormalForms.FinitePipelineLaws.watermark_advance_monotone: "[propext, Quot.sound]"
+      NormalForms.FinitePipelineLaws.regionSum_cons_same: "[propext]"
+      NormalForms.FinitePipelineLaws.regionSum_cons_other: "[propext]"
+    scope_note: Bounded multi-hop composition helpers are Rust-tested; ledger-seal, Option-returning watermark, and regionSum finite laws are mechanized.
 
   - claim_id: NF-36
     regime: data_under_observation
@@ -564,7 +600,7 @@ claims:
     axioms_observed:
       NormalForms.FinitePipelineLaws.token_conservation: "[propext, Quot.sound]"
       NormalForms.FinitePipelineLaws.protected_drop_forces_reject: "[propext, Quot.sound]"
-    scope_note: The RAG/MCP pipeline is Rust-tested end to end; token conservation and protected-determinant refusal are mechanized in the finite forms stated.
+    scope_note: Bounded RAG/MCP pipeline is Rust-tested with structured WDNF/OBNF/CODA_MUR checks; token conservation and generalized protected-determinant refusal are mechanized in finite form.
 
   - claim_id: NF-01
     regime: scope
@@ -601,10 +637,10 @@ docs_normal_forms_accounting:
   open_obligation_rows_accounted: 62
   open_obligation_note: "62 rows in atlas_claim_ledger.md: 60 obl.* rows plus 2 bqnf.obligation.* rows"
   status_counts:
-    MECHANIZED_CANONICAL: 33
+    MECHANIZED_CANONICAL: 25
     MECHANIZED_SIBLING_ALEPH: 1
-    TESTED_RUST_ONLY: 39
-    OPEN: 142
+    TESTED_RUST_ONLY: 52
+    OPEN: 137
   contract_families:
     gen: "22 files (21 YAML) under docs/normal_forms/gen/ accounted per contract id in CoverageRegister"
     mssn: "14 files (13 YAML) under docs/normal_forms/mssn/ accounted per contract id in CoverageRegister"

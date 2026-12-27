@@ -1,9 +1,9 @@
-//! NF-IR compiler and micro-kernel ported from
-//! `python/normal_forms/{ir_kernel,ir_lowering,ir_subsumption,ir_wiring}.py`.
+//! Bounded finite NF-IR slice (to be replaced by the full modular `ir/`
+//! migration in Phase 2).
 //!
 //! Includes the finite kernel-refinement decoder (`decode_from_finite`),
-//! scalar lowering, the subsumption lattice with dead-check elimination, and
-//! the operadic wiring compiler (`NF-16`).
+//! scalar lowering, subsumption reachability with dead-check elimination, and
+//! the commutative 7-level terminal severity semilattice join (`NF-16`, `NF-34`).
 //!
 //! AuthorityEffect: None.
 
@@ -11,10 +11,9 @@ use crate::contracts::CanonicalTerminal;
 use crate::rop::Refusal;
 use std::collections::{BTreeMap, BTreeSet};
 
-/// Kernel specification: rows keyed by a field, with FDs as index pairs.
+/// Kernel specification: functional dependencies as column-index pairs.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct KernelSpec {
-    pub key_field: usize,
     pub fds: Vec<(Vec<usize>, usize)>,
 }
 
@@ -71,8 +70,7 @@ pub fn decode_from_finite(
 }
 
 /// Scalar lowering (`ir_lowering.py`): lowers a scalar term to its canonical
-/// text form. Integer terms keep exact integer text; a decimal point in an
-/// integer term refuses lowering.
+/// text form. Integer terms keep exact integer text.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub enum ScalarTerm {
     Int(i64),
@@ -151,9 +149,8 @@ impl SubsumptionLattice {
         kept
     }
 
-    /// Poset law check on the listed elements: reflexivity holds by
-    /// construction; antisymmetry fails when two distinct elements subsume
-    /// each other.
+    /// Poset law check on the listed elements: antisymmetry fails when two
+    /// distinct elements subsume each other.
     pub fn antisymmetry_violation(&self, elements: &[String]) -> Option<(String, String)> {
         for a in elements {
             for b in elements {
@@ -166,42 +163,72 @@ impl SubsumptionLattice {
     }
 }
 
-/// Wiring compiler (`ir_wiring.py`): admitted terminals for wiring joins.
-pub const WIRING_ADMITTED_TERMINALS: [&str; 3] = ["Preserve", "Repair", "Quarantine"];
+/// Seven-level wiring terminal severity order (`ir_wiring.py`).
+pub const TERMINAL_SEVERITY_ORDER: [CanonicalTerminal; 7] = [
+    CanonicalTerminal::Preserve,
+    CanonicalTerminal::Repair,
+    CanonicalTerminal::Quarantine,
+    CanonicalTerminal::Recompute,
+    CanonicalTerminal::Invalidate,
+    CanonicalTerminal::Reject,
+    CanonicalTerminal::Refuse,
+];
 
-pub fn is_admitted_terminal(terminal: &str) -> bool {
-    WIRING_ADMITTED_TERMINALS.contains(&terminal)
+/// Severity rank of a canonical terminal in the 7-level wiring semilattice;
+/// terminals outside the 7-level sequence fail closed at `Refuse` (6).
+pub fn terminal_severity_rank(terminal: CanonicalTerminal) -> u8 {
+    match terminal {
+        CanonicalTerminal::Preserve => 0,
+        CanonicalTerminal::Repair => 1,
+        CanonicalTerminal::Quarantine => 2,
+        CanonicalTerminal::Recompute => 3,
+        CanonicalTerminal::Invalidate => 4,
+        CanonicalTerminal::Reject => 5,
+        _ => 6,
+    }
 }
 
-/// Joins canonical terminals on terms: `Preserve` is the identity, `Repair`
-/// dominates `Preserve`, and any non-admitted terminal refuses the join.
-pub fn join_canonical_terminals(terminals: &[String]) -> Result<String, Refusal> {
-    let mut acc = "Preserve".to_string();
-    for t in terminals {
-        if !is_admitted_terminal(t) {
-            return Err(Refusal::simple(
-                "WIRING_TERMINAL_NOT_ADMITTED",
-                "terminal is not admitted for wiring",
-                CanonicalTerminal::Refuse,
-            ));
-        }
-        if t == "Repair" || t == "Quarantine" {
-            acc = t.clone();
+/// True for the admitted wiring terminals `Preserve`, `Repair`, `Quarantine`.
+pub fn is_admitted_terminal(terminal: CanonicalTerminal) -> bool {
+    matches!(
+        terminal,
+        CanonicalTerminal::Preserve | CanonicalTerminal::Repair | CanonicalTerminal::Quarantine
+    )
+}
+
+/// Commutative, associative, idempotent least upper bound over the 7-level
+/// terminal severity semilattice (`Preserve` is the identity; unknown tokens
+/// fail closed to `Refuse`).
+pub fn join_canonical_terminals(terminals: &[CanonicalTerminal]) -> CanonicalTerminal {
+    let mut best = CanonicalTerminal::Preserve;
+    let mut best_rank = 0u8;
+    for &t in terminals {
+        let rank = terminal_severity_rank(t);
+        if rank > best_rank {
+            best_rank = rank;
+            best = match rank {
+                0 => CanonicalTerminal::Preserve,
+                1 => CanonicalTerminal::Repair,
+                2 => CanonicalTerminal::Quarantine,
+                3 => CanonicalTerminal::Recompute,
+                4 => CanonicalTerminal::Invalidate,
+                5 => CanonicalTerminal::Reject,
+                _ => CanonicalTerminal::Refuse,
+            };
         }
     }
-    Ok(acc)
+    best
 }
 
-/// One wiring node: a named pass with an output terminal.
+/// One wiring node: a named pass with a typed [`CanonicalTerminal`].
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct WiringNode {
     pub name: String,
-    pub terminal: String,
+    pub terminal: CanonicalTerminal,
 }
 
-/// Evaluates a sequential wiring composition; the joined terminal is the
-/// composition result on terms.
-pub fn evaluate_wiring_sequence(nodes: &[WiringNode]) -> Result<String, Refusal> {
-    let terminals: Vec<String> = nodes.iter().map(|n| n.terminal.clone()).collect();
+/// Evaluates a sequential wiring composition using [`join_canonical_terminals`].
+pub fn evaluate_wiring_sequence(nodes: &[WiringNode]) -> CanonicalTerminal {
+    let terminals: Vec<CanonicalTerminal> = nodes.iter().map(|n| n.terminal).collect();
     join_canonical_terminals(&terminals)
 }

@@ -11,6 +11,26 @@ use crate::contracts::{AuthorityEffect, CanonicalTerminal};
 use std::collections::BTreeMap;
 use std::fmt;
 
+/// Typed construction errors returned by [`Refusal::new`] and [`Refusal::refuse`].
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub enum RefusalBuildError {
+    InvalidCode,
+    EmptyMessage,
+    BlankLocus,
+}
+
+impl fmt::Display for RefusalBuildError {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        match self {
+            Self::InvalidCode => write!(f, "code must be a canonical identifier"),
+            Self::EmptyMessage => write!(f, "message must be a non-empty string"),
+            Self::BlankLocus => write!(f, "locus must be non-empty when present"),
+        }
+    }
+}
+
+impl std::error::Error for RefusalBuildError {}
+
 /// Identifier rule from `rop/refusal.py`: first character alphanumeric,
 /// remaining characters in `[A-Za-z0-9._:/@-]`, non-empty after trimming.
 fn is_identifier(value: &str) -> bool {
@@ -39,24 +59,24 @@ pub struct Refusal {
 }
 
 impl Refusal {
-    /// Builds a refusal, returning `Err` text when a field fails validation.
+    /// Builds a refusal, returning a typed [`RefusalBuildError`] when a field fails validation.
     pub fn new(
         code: &str,
         message: &str,
         locus: &str,
         terminal: CanonicalTerminal,
         details: BTreeMap<String, String>,
-    ) -> Result<Self, String> {
+    ) -> Result<Self, RefusalBuildError> {
         if !is_identifier(code) {
-            return std::result::Result::Err("code must be a canonical identifier".to_string());
+            return Err(RefusalBuildError::InvalidCode);
         }
         if !is_nonempty_text(message) {
-            return std::result::Result::Err("message must be a non-empty string".to_string());
+            return Err(RefusalBuildError::EmptyMessage);
         }
         if !locus.is_empty() && !is_nonempty_text(locus) {
-            return std::result::Result::Err("locus must be non-empty when present".to_string());
+            return Err(RefusalBuildError::BlankLocus);
         }
-        std::result::Result::Ok(Self {
+        Ok(Self {
             code: code.trim().to_string(),
             message: message.trim().to_string(),
             locus: locus.trim().to_string(),
@@ -67,7 +87,7 @@ impl Refusal {
     }
 
     /// Refusal with terminal `Refuse` and no detail rows.
-    pub fn refuse(code: &str, message: &str) -> Result<Self, String> {
+    pub fn refuse(code: &str, message: &str) -> Result<Self, RefusalBuildError> {
         Self::new(
             code,
             message,
@@ -124,17 +144,10 @@ impl fmt::Display for Refusal {
         write!(f, "{}: {} at {}", self.code, self.message, self.locus)
     }
 }
+
 impl std::error::Error for Refusal {}
 
-/// Success carrier (`rop/ok.py`).
-#[derive(Debug, Clone, PartialEq, Eq)]
-pub struct Ok<T>(pub T);
-
-/// Error carrier (`rop/err.py`).
-#[derive(Debug, Clone, PartialEq, Eq)]
-pub struct Err<E>(pub E);
-
-/// Unified ROP result (`rop/result.py`): `Ok`, generic `Err`, or `Refusal`.
+/// Unified ROP result (`rop/result.py`): `Ok`, generic `Err`, or `Refused`.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub enum RopResult<T, E> {
     Ok(T),
@@ -146,9 +159,11 @@ impl<T, E> RopResult<T, E> {
     pub fn is_ok(&self) -> bool {
         matches!(self, Self::Ok(_))
     }
+
     pub fn is_refusal(&self) -> bool {
         matches!(self, Self::Refused(_))
     }
+
     pub fn map<U, F: FnOnce(T) -> U>(self, f: F) -> RopResult<U, E> {
         match self {
             Self::Ok(v) => RopResult::Ok(f(v)),
@@ -156,6 +171,7 @@ impl<T, E> RopResult<T, E> {
             Self::Refused(r) => RopResult::Refused(r),
         }
     }
+
     pub fn and_then<U, F: FnOnce(T) -> RopResult<U, E>>(self, f: F) -> RopResult<U, E> {
         match self {
             Self::Ok(v) => f(v),
@@ -163,6 +179,7 @@ impl<T, E> RopResult<T, E> {
             Self::Refused(r) => RopResult::Refused(r),
         }
     }
+
     /// Authority carried by any variant: always `None`.
     pub fn authority_effect(&self) -> AuthorityEffect {
         AuthorityEffect::None

@@ -43,30 +43,28 @@ cargo clippy --manifest-path src/normal_forms/Cargo.toml --offline --all-targets
 
 ## Pending Slices & Legacy Sources (Not Deleted Yet)
 
-Pending module to migrate: `ir/`.
+`src/ir/` currently holds a bounded finite slice (full modular `ir/` migration follows in Phase 2).
 
 | Legacy Location | Contents | Status |
 | --- | --- | --- |
 | `code/rust/core/contracts/normal_forms.rs` | `smplx.nf.contract.v0` envelope, `BoundaryRecord` | Consolidated into `src/contracts/mod.rs` (legacy kept) |
 | `code/rust/checks/checks_g03/{bqnf_exactness,bqnf_slice}.rs` | Multigraph exactness checker & BQNF slice | Consolidated into `src/cochain/{exactness,bqnf_slice}.rs` (legacy kept) |
-| `code/rust/checks/normal_forms/` | `domain/`, `contracts/`, `cochain/`, `composition/`, `ir/`, 29 tests | Pending migration of `relational/`, `domain/`, `composition/`, `ir/` |
+| `code/rust/checks/normal_forms/` | `domain/`, `contracts/`, `cochain/`, `composition/`, `ir/`, 29 tests | Reference for full parity migration (legacy kept) |
 | `atlas/ANA-000-ALEPH/code/rust/src/smith_normal_form.rs` | Integer Smith normal form | Pending |
 | `atlas/ANA-005-SMPLX/000_simplex_autop/code/auto_p/compiler/sql_normal_form.rs` | Single-profile AutoP BCNF SQLite compiler | Pending |
 
-## Ported subsystems (v0.5.0, `NF-28`–`NF-36`)
+## Added Subsystems (`v0.5.0`, `NF-28`–`NF-36`)
 
-All of `atlas/ANA-057-NORMAL-FORMS/code/` is ported into this crate; the
-per-file accounting is `source_port_coverage` in
-`atlas/ANA-057-NORMAL-FORMS/paper_rust_reference_map.yaml`.
+All 81 files under `atlas/ANA-057-NORMAL-FORMS/code/` are accounted for with explicit `port_grade` (`FULL_PORT`, `BOUNDED_FINITE_SLICE`, or `NON_RUNTIME_DOC_OR_SCRIPT`) under `source_port_coverage` in `atlas/ANA-057-NORMAL-FORMS/paper_rust_reference_map.yaml`.
 
-| Module | Port |
+| Module | Grade / Scope |
 | --- | --- |
-| `rop/` | Typed Ok/Err/Refusal result carriers (`NF-28`) |
-| `contracts/{golden,parser}.rs` | Golden schemas, parser, v0/v1, migration, catalog, totality, SQL (`NF-29`) |
-| `cochain/repair.rs` | BQNF repair/validator/F-sign, CDC replay, sales cochain, S(n) dispatch (`NF-30`) |
-| `relational/extensions.rs` | MVD, ETNF/RFNF/SKNF/DKNF, NF2, GYO, temporal 6NF, Tsou-Fischer (`NF-31`) |
-| `domain/forms.rs` | ASRF, quantum, reconciliation, topology, tower forms (`NF-32`) |
-| `tower/` | Tower grammar, parser, golden corpus (`NF-33`) |
-| `ir/` | NF-IR kernel, lowering, subsumption, wiring, finite decoder (`NF-34`, `NF-16`) |
-| `composition/multi_hop.rs` | Multi-hop composition and four worked examples (`NF-35`) |
-| `ai/` | RAG/MCP pipeline: WDNF/OBNF, CODA_MUR/TBNF, ASRF, freshness (`NF-36`) |
+| `rop/` | `FULL_PORT` — Typed `RopResult` and structured `Refusal` carriers (`NF-28`) |
+| `contracts/{golden,parser}.rs` | `BOUNDED_FINITE_SLICE` — Golden fields/definitions, parser, v0/v1, migration, catalog, totality, allowlisted SQL (`NF-29`) |
+| `cochain/repair.rs` | `BOUNDED_FINITE_SLICE` — Explicit-op CDC replay with checked sums, validator, strict `fsign`, sales total, S(n) dispatch (`NF-30`) |
+| `relational/extensions.rs` | `BOUNDED_FINITE_SLICE` — MVD trivial/superkey, ETNF/SKNF JD screens, RFNF, syntactic DKNF, PNF nest/unnest, GYO, temporal 6NF, local-superkey Tsou-Fischer (`NF-31`) |
+| `domain/forms.rs` | `BOUNDED_FINITE_SLICE` — ASRF guard, integer weight normalization, ledger diff, finite topology closure, checked level indices (`NF-32`) |
+| `tower/` | `BOUNDED_FINITE_SLICE` — Bounded level-sequence grammar, parser, golden corpus (`NF-33`) |
+| `ir/` | `BOUNDED_FINITE_SLICE` — Finite decoder, scalar lowering, subsumption reachability/DCE, commutative 7-level wiring join (`NF-34`, `NF-16`) |
+| `composition/multi_hop.rs` | `BOUNDED_FINITE_SLICE` — Lossless key-based project-and-rejoin, transport hop, monotone watermarks, paid revenue, evidence-only certificate status (`NF-35`) |
+| `ai/` | `BOUNDED_FINITE_SLICE` — Structured WDNF cut, structured OBNF collision, CODA_MUR token conservation & protected-determinant checks, ASRF, freshness (`NF-36`) |

@@ -1,5 +1,9 @@
-//! Domain form ports from `python/normal_forms/domain/{asrf,quantum_forms,
-//! reconciliation,topology,tower_forms}.py`.
+//! Bounded finite domain checks related to
+//! `python/normal_forms/domain/{asrf,quantum_forms,reconciliation,topology,tower_forms}.py`.
+//!
+//! These are compact finite predicates (ASRF guard, exact integer weight
+//! normalization, ledger key reconciliation, finite topology closure, and
+//! monotone level index check), not full ports of those Python modules.
 //!
 //! AuthorityEffect: None.
 
@@ -39,11 +43,7 @@ pub fn has_directed_cycle(edges: &[(String, String)]) -> bool {
             for next in nexts {
                 match state.get(next).copied().unwrap_or(0) {
                     1 => return true,
-                    0 => {
-                        if visit(next, graph, state) {
-                            return true;
-                        }
-                    }
+                    0 if visit(next, graph, state) => return true,
                     _ => {}
                 }
             }
@@ -90,9 +90,8 @@ pub fn evaluate_asrf_guard(step: &AsrfStep) -> Result<(), Refusal> {
     Ok(())
 }
 
-/// Quantum form record (`quantum_forms.py`): a finite probability assignment
-/// over outcome labels with integer weights. Normalization is exact: weights
-/// must sum to the supplied total.
+/// Exact integer weight normalization check: weights must sum to `total > 0`
+/// using checked `u64` arithmetic.
 pub fn quantum_weights_normalized(weights: &[u64], total: u64) -> Result<bool, Refusal> {
     let mut sum: u64 = 0;
     for w in weights {
@@ -103,8 +102,8 @@ pub fn quantum_weights_normalized(weights: &[u64], total: u64) -> Result<bool, R
     Ok(sum == total && total > 0)
 }
 
-/// Reconciliation (`reconciliation.py`): two ledgers reconcile when their
-/// per-key integer totals agree on every key present in either ledger.
+/// Finite ledger key reconciliation: returns keys whose integer totals differ
+/// between `left` and `right`.
 pub fn ledgers_reconcile(
     left: &BTreeMap<String, i64>,
     right: &BTreeMap<String, i64>,
@@ -116,12 +115,11 @@ pub fn ledgers_reconcile(
         .collect()
 }
 
-/// Topology (`topology.py`): finite topology check on a carrier set. A family
-/// is a topology when it contains the empty set and the carrier, and is
-/// closed under pairwise intersection and finite union of its members.
+/// Finite point-set topology closure check on a carrier set: contains empty
+/// set and carrier, closed under pairwise intersection and union.
 pub fn is_finite_topology(carrier: &BTreeSet<String>, family: &[BTreeSet<String>]) -> bool {
     let fam: BTreeSet<&BTreeSet<String>> = family.iter().collect();
-    if !fam.contains(&BTreeSet::new()) || !fam.contains(&carrier) {
+    if !fam.contains(&BTreeSet::new()) || !fam.contains(carrier) {
         return false;
     }
     for a in family {
@@ -136,18 +134,22 @@ pub fn is_finite_topology(carrier: &BTreeSet<String>, family: &[BTreeSet<String>
     true
 }
 
-/// Tower form (`tower_forms.py`): a tower level is admitted when its parent
-/// level exists and its refinement count does not decrease downward.
+/// Monotone level-index check: sorted levels must start at `0`, increment
+/// strictly by `1` (checked arithmetic; `u32::MAX` never overflows), and have
+/// non-decreasing refinement counts.
 pub fn tower_levels_ok(levels: &[(u32, u64)]) -> bool {
     let mut sorted: Vec<(u32, u64)> = levels.to_vec();
     sorted.sort();
+    if sorted.is_empty() || sorted[0].0 != 0 {
+        return false;
+    }
     for pair in sorted.windows(2) {
-        if pair[1].0 != pair[0].0 + 1 {
+        if pair[0].0.checked_add(1) != Some(pair[1].0) {
             return false;
         }
         if pair[1].1 < pair[0].1 {
             return false;
         }
     }
-    !sorted.is_empty() && sorted[0].0 == 0
+    true
 }

@@ -1,9 +1,8 @@
-//! Tower grammar, parser, and golden corpus ported from
-//! `python/normal_forms/tower/{grammar,parser,golden_corpus}.py`.
+//! Bounded finite level-sequence parser (`BOUNDED_FINITE_SLICE`).
 //!
-//! Grammar (on terms): a tower expression is a levelled sequence
-//! `level0 < level1 < ...` where each level names a form identifier and a
-//! non-negative integer refinement count, written `form@count`.
+//! Parses `form@count < form@count < ...` expressions and checks a small golden
+//! corpus. This is not yet the full MSS-N Grammar-000 parser in
+//! `python/normal_forms/tower/{grammar,parser,golden_corpus}.py`.
 //!
 //! AuthorityEffect: None.
 
@@ -44,16 +43,16 @@ pub fn parse_level(token: &str) -> Result<TowerLevel, Refusal> {
 
 /// Parses a full tower expression `a@1 < b@2 < c@3`.
 pub fn parse_tower(text: &str) -> Result<Vec<TowerLevel>, Refusal> {
-    let mut out = Vec::new();
-    for part in text.split('<') {
-        out.push(parse_level(part.trim())?);
-    }
-    if out.is_empty() {
+    if text.trim().is_empty() {
         return Err(Refusal::simple(
             "TOWER_EMPTY",
             "tower expression is empty",
             crate::contracts::CanonicalTerminal::Refuse,
         ));
+    }
+    let mut out = Vec::new();
+    for part in text.split('<') {
+        out.push(parse_level(part.trim())?);
     }
     Ok(out)
 }
@@ -67,7 +66,7 @@ pub fn render_tower(levels: &[TowerLevel]) -> String {
         .join(" < ")
 }
 
-/// Golden corpus entries (`golden_corpus.py`): text plus expected level count.
+/// Golden corpus entries for the bounded level-sequence syntax.
 pub const GOLDEN_CORPUS: [(&str, usize); 4] = [
     ("nf.tower.base@1", 1),
     ("nf.tower.base@1 < nf.tower.mid@2", 2),

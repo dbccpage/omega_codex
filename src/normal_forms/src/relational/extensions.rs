@@ -1,20 +1,18 @@
-//! Relational extensions ported from
+//! Bounded finite relational extension checkers related to
 //! `python/normal_forms/domain/{relational,relational_advanced,
-//! relational_extensions}.py` (audit against the existing schema/chase/
-//! decomposition/six_nf modules): MVD chase steps, ETNF/RFNF/SKNF/DKNF
-//! checkers, NF2 partitioned form, GYO hypergraph acyclicity, temporal 6NF
-//! intervals, and the Tsou-Fischer BCNF decomposition tree.
+//! relational_extensions}.py`.
+//!
+//! Covers triviality/superkey MVD checks, caller-supplied ETNF/SKNF join
+//! dependency screens, RFNF minimality, syntactic DKNF constraint-kind
+//! screening, NF2 partitioned nest/unnest round-trip, GYO hypergraph
+//! acyclicity, temporal 6NF intervals, and a local-superkey Tsou-Fischer
+//! BCNF decomposition tree. Full MVD chase remains outside this slice.
 //!
 //! AuthorityEffect: None.
 
+pub use crate::relational::schema::{attr_set, AttrSet};
+use crate::relational::schema::{compute_attribute_closure, FunctionalDependency};
 use std::collections::{BTreeMap, BTreeSet};
-
-/// Attribute set as sorted unique names.
-pub type AttrSet = BTreeSet<String>;
-
-fn set(items: &[&str]) -> AttrSet {
-    items.iter().map(|s| s.to_string()).collect()
-}
 
 /// Multivalued dependency `X ->> Y` over a heading.
 #[derive(Debug, Clone, PartialEq, Eq)]
@@ -23,8 +21,16 @@ pub struct Mvd {
     pub dependent: AttrSet,
 }
 
-/// MVD chase step: an MVD is trivial when its dependent part is covered by
-/// the determinant or by the whole heading.
+/// Constraint kind used by the syntactic DKNF screen.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub enum ConstraintKind {
+    Domain,
+    Key,
+    Other(String),
+}
+
+/// An MVD is trivial when its dependent part is covered by the determinant or
+/// by the whole heading.
 pub fn mvd_is_trivial(mvd: &Mvd, heading: &AttrSet) -> bool {
     if mvd.dependent.is_subset(&mvd.determinant) {
         return true;
@@ -33,29 +39,60 @@ pub fn mvd_is_trivial(mvd: &Mvd, heading: &AttrSet) -> bool {
     heading.is_subset(&union)
 }
 
-/// A schema satisfies an MVD set on terms when every non-trivial MVD has a
-/// superkey determinant, given the key set supplied by the caller.
+/// Checks that every non-trivial MVD in `mvds` has a superkey determinant,
+/// given the superkey set supplied by the caller.
 pub fn mvd_superkey_check(mvds: &[Mvd], heading: &AttrSet, superkeys: &[AttrSet]) -> bool {
     mvds.iter().all(|m| {
         mvd_is_trivial(m, heading) || superkeys.iter().any(|k| m.determinant.is_superset(k))
     })
 }
 
-/// ETNF check: every non-trivial JD component determinant is a superkey, and
-/// every FD determinant is a superkey or its dependent is prime. Caller
-/// supplies prime attributes and superkeys (checked data, not derived here).
+fn jd_is_trivial(components: &[AttrSet], heading: &AttrSet) -> bool {
+    components.iter().any(|c| heading.is_subset(c))
+}
+
+/// SKNF check over caller-supplied join dependencies: every non-trivial JD
+/// must contain at least one component that is a superset of a superkey.
+pub fn is_sknf(jds: &[Vec<AttrSet>], heading: &AttrSet, superkeys: &[AttrSet]) -> bool {
+    jds.iter().all(|jd| {
+        jd_is_trivial(jd, heading)
+            || jd
+                .iter()
+                .any(|comp| superkeys.iter().any(|k| comp.is_superset(k)))
+    })
+}
+
+/// Checks that every supplied key in `keys` is minimal (no proper subset is
+/// also present).
+pub fn keys_are_minimal(keys: &[AttrSet]) -> bool {
+    for (i, k1) in keys.iter().enumerate() {
+        for (j, k2) in keys.iter().enumerate() {
+            if i != j && k2.is_subset(k1) && k2 != k1 {
+                return false;
+            }
+        }
+    }
+    true
+}
+
+/// ETNF finite check over caller-supplied JDs and FDs: requires both the
+/// superkey-component JD condition ([`is_sknf`]) and the 3NF FD condition
+/// (every FD determinant is a superkey or its dependent attribute is prime).
 pub fn is_etnf(
-    fd_violations: &[(AttrSet, String)],
+    jds: &[Vec<AttrSet>],
+    fds: &[(AttrSet, String)],
+    heading: &AttrSet,
     prime_attrs: &AttrSet,
     superkeys: &[AttrSet],
 ) -> bool {
-    fd_violations
-        .iter()
-        .all(|(det, dep)| superkeys.iter().any(|k| det.is_superset(k)) || prime_attrs.contains(dep))
+    is_sknf(jds, heading, superkeys)
+        && fds
+            .iter()
+            .all(|(det, dep)| superkeys.iter().any(|k| det.is_superset(k)) || prime_attrs.contains(dep))
 }
 
-/// RFNF check (on terms supplied by caller): no FD determinant in the list
-/// is a proper subset of another determinant sharing the same dependent.
+/// RFNF check on caller-supplied FDs: no determinant is a proper subset of
+/// another determinant sharing the same dependent.
 pub fn is_rfnf(fds: &[(AttrSet, String)]) -> bool {
     for (i, (d1, dep1)) in fds.iter().enumerate() {
         for (j, (d2, dep2)) in fds.iter().enumerate() {
@@ -67,76 +104,89 @@ pub fn is_rfnf(fds: &[(AttrSet, String)]) -> bool {
     true
 }
 
-/// SKNF check: every supplied key is minimal (no proper subset is also a key).
-pub fn is_sknf(keys: &[AttrSet]) -> bool {
-    for (i, k1) in keys.iter().enumerate() {
-        for (j, k2) in keys.iter().enumerate() {
-            if i != j && k2.is_subset(k1) && k2 != k1 {
-                return false;
-            }
-        }
-    }
-    true
-}
-
-/// DKNF check: every supplied constraint is a domain or key constraint, as
-/// labelled by the caller; any other label fails the check.
-pub fn is_dknf(constraint_kinds: &[&str]) -> bool {
-    constraint_kinds
+/// Syntactic DKNF constraint-kind screen: returns `true` only when every
+/// declared constraint is labelled `Domain` or `Key`. General DKNF membership
+/// for arbitrary constraint languages is not decided by this function.
+pub fn is_dknf(constraints: &[ConstraintKind]) -> bool {
+    constraints
         .iter()
-        .all(|k| matches!(*k, "domain" | "key"))
+        .all(|k| matches!(k, ConstraintKind::Domain | ConstraintKind::Key))
 }
 
-/// NF2 partitioned normal form: `nest` groups rows by a key column into
-/// nested groups; `unnest` flattens them. Round trip is the identity on
-/// well-formed rows. A row missing the key column is a non-PNF witness.
+/// NF2 partitioned normal form: groups non-key attributes by `key_column`.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct NestedRelation {
+    pub key_column: String,
     pub groups: BTreeMap<String, Vec<BTreeMap<String, String>>>,
 }
 
-pub fn nest(rows: &[BTreeMap<String, String>], key_column: &str) -> Result<NestedRelation, String> {
+/// Projects each row onto its non-key columns and groups them under
+/// `key_column`. Missing `key_column` or duplicate identical nested tuples
+/// under the same key refuse as non-PNF witnesses.
+pub fn nest(
+    rows: &[BTreeMap<String, String>],
+    key_column: &str,
+) -> Result<NestedRelation, String> {
     let mut groups: BTreeMap<String, Vec<BTreeMap<String, String>>> = BTreeMap::new();
+    let mut seen: BTreeMap<String, BTreeSet<BTreeMap<String, String>>> = BTreeMap::new();
     for row in rows {
         let Some(key) = row.get(key_column) else {
             return Err(format!(
                 "row missing key column {key_column}: non-PNF witness"
             ));
         };
-        groups.entry(key.clone()).or_default().push(row.clone());
+        let mut payload = row.clone();
+        payload.remove(key_column);
+        if !seen.entry(key.clone()).or_default().insert(payload.clone()) {
+            return Err(format!(
+                "duplicate nested tuple under key {key_column}={key}: non-PNF witness"
+            ));
+        }
+        groups.entry(key.clone()).or_default().push(payload);
     }
-    Ok(NestedRelation { groups })
+    for payloads in groups.values_mut() {
+        payloads.sort();
+    }
+    Ok(NestedRelation {
+        key_column: key_column.to_string(),
+        groups,
+    })
 }
 
+/// Reconstructs flat rows by reinserting `(key_column, key)` into every nested
+/// tuple and sorting using `BTreeMap`'s native deterministic ordering.
 pub fn unnest(nested: &NestedRelation) -> Vec<BTreeMap<String, String>> {
     let mut out = Vec::new();
-    for rows in nested.groups.values() {
-        out.extend(rows.iter().cloned());
+    for (key, payloads) in &nested.groups {
+        for payload in payloads {
+            let mut row = payload.clone();
+            row.insert(nested.key_column.clone(), key.clone());
+            out.push(row);
+        }
     }
-    out.sort_by(|a, b| format!("{a:?}").cmp(&format!("{b:?}")));
+    out.sort();
     out
 }
 
-/// GYO hypergraph acyclicity: repeatedly remove ears (edges contained in
-/// another edge, or attributes occurring in exactly one edge). The hypergraph
-/// is acyclic when reduction reaches the empty set.
+/// GYO hypergraph acyclicity: repeatedly remove attributes occurring in one
+/// edge and edges contained in another edge. The hypergraph is acyclic when
+/// reduction reaches the empty set.
 pub fn gyo_is_acyclic(edges: &[AttrSet]) -> bool {
     let mut work: Vec<AttrSet> = edges.to_vec();
     loop {
-        work.sort_by(|a, b| format!("{a:?}").cmp(&format!("{b:?}")));
+        work.sort();
         work.dedup();
         if work.is_empty() {
             return true;
         }
         let mut progress = false;
-        // Remove attributes occurring in exactly one edge.
         let mut counts: BTreeMap<String, usize> = BTreeMap::new();
         for e in &work {
             for a in e {
                 *counts.entry(a.clone()).or_insert(0) += 1;
             }
         }
-        for e in work.iter_mut() {
+        for e in &mut work {
             let before = e.len();
             e.retain(|a| counts.get(a).copied().unwrap_or(0) > 1);
             if e.len() != before {
@@ -144,7 +194,6 @@ pub fn gyo_is_acyclic(edges: &[AttrSet]) -> bool {
             }
         }
         work.retain(|e| !e.is_empty());
-        // Remove edges contained in another edge.
         let snapshot = work.clone();
         work.retain(|e| {
             !snapshot
@@ -171,6 +220,7 @@ impl Interval {
     pub fn is_valid(&self) -> bool {
         self.start < self.end
     }
+
     pub fn overlaps(&self, other: &Self) -> bool {
         self.start < other.end && other.start < self.end
     }
@@ -201,13 +251,16 @@ pub struct BcnfTreeNode {
     pub children: Vec<BcnfTreeNode>,
 }
 
-/// Builds a Tsou-Fischer tree: while a non-superkey FD determinant exists,
-/// split the heading into (determinant + dependent) and (heading - dependent).
-/// Caller supplies FDs and a superkey test closure.
+fn is_local_superkey(det: &AttrSet, heading: &AttrSet, fds: &[FunctionalDependency]) -> bool {
+    let closure = compute_attribute_closure(det.iter(), fds);
+    heading.is_subset(&closure)
+}
+
+/// Builds a Tsou-Fischer BCNF decomposition tree, computing superkey status
+/// locally on each recursive heading from the FDs projected onto that heading.
 pub fn tsou_fischer_tree(
     heading: &AttrSet,
     fds: &[(AttrSet, String)],
-    is_superkey: &dyn Fn(&AttrSet) -> bool,
     depth_budget: usize,
 ) -> BcnfTreeNode {
     if depth_budget == 0 {
@@ -217,11 +270,23 @@ pub fn tsou_fischer_tree(
             children: Vec::new(),
         };
     }
+    let projected: Vec<FunctionalDependency> = fds
+        .iter()
+        .filter(|(det, dep)| det.is_subset(heading) && heading.contains(dep))
+        .map(|(det, dep)| {
+            let mut rhs = AttrSet::new();
+            rhs.insert(dep.clone());
+            FunctionalDependency {
+                determinant: det.clone(),
+                dependent: rhs,
+            }
+        })
+        .collect();
     for (det, dep) in fds {
         if det.is_subset(heading)
             && heading.contains(dep)
             && !det.contains(dep)
-            && !is_superkey(det)
+            && !is_local_superkey(det, heading, &projected)
         {
             let mut left: AttrSet = det.clone();
             left.insert(dep.clone());
@@ -233,8 +298,8 @@ pub fn tsou_fischer_tree(
                     heading: heading.clone(),
                     split_determinant: Some(det.clone()),
                     children: vec![
-                        tsou_fischer_tree(&left, fds, is_superkey, depth_budget - 1),
-                        tsou_fischer_tree(&right, fds, is_superkey, depth_budget - 1),
+                        tsou_fischer_tree(&left, fds, depth_budget - 1),
+                        tsou_fischer_tree(&right, fds, depth_budget - 1),
                     ],
                 };
             }
@@ -245,9 +310,4 @@ pub fn tsou_fischer_tree(
         split_determinant: None,
         children: Vec::new(),
     }
-}
-
-/// Convenience constructor used by tests and callers.
-pub fn attr_set(items: &[&str]) -> AttrSet {
-    set(items)
 }

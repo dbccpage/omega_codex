@@ -1,7 +1,7 @@
 -- Canonical promotion of `atlas/ANA-057-NORMAL-FORMS/lean4/AlephIR.lean`
 -- into the single canonical Lean home (`NF-16`). Imports reduced to
 -- `import Init`; top-level `#eval` chatter stripped; `#print axioms`
--- recorded for every public theorem at the end of the file.
+-- recorded for all 17 public theorems at the end of the file.
 -- AuthorityEffect: None. `certified_implies_authorized: false`.
 import Init
 
@@ -163,7 +163,7 @@ def nfCatalog : List NFContract :=
   , ⟨.tbnf, .representation, .establishedSourceContract, "token-bounded representation with an explicit alphabet"⟩
   , ⟨.eqnf, .epistemic, .scopedMechanizedContract, "factorization through a quotient exactly when kernels refine"⟩
   , ⟨.odnf, .epistemic, .establishedSourceContract, "observer distinguishability relative to declared probes"⟩
-  , ⟨.rpnf, .evidence, .establishedSourceContract, "replay provenance does not itself grant admission"⟩
+  , ⟨.rpnf, .evidence, .establishedSourceContract, "replay provenance does not itself grant authorization"⟩
   , ⟨.certf, .evidence, .establishedSourceContract, "certificate records a checked claim and its scope"⟩
   , ⟨.rrnf, .evidence, .establishedSourceContract, "refusal preserves the before/after boundary and permitted next actions"⟩
   , ⟨.hcnf, .cochain, .establishedSourceContract, "canonical representative modulo an explicitly supplied exact subspace"⟩
@@ -523,7 +523,7 @@ theorem all_sql_contracts_have_no_authority :
 /-! ## 11. Checks and examples -/
 
 
--- Axiom reports for every public theorem (`NF-16` promotion gate).
+-- Axiom reports for all 17 public theorems (`NF-16` promotion gate).
 #print axioms equivalent_iff_same_normal_form
 #print axioms canonicalizer_sound
 #print axioms master_normalization_preserves_contract
@@ -533,6 +533,11 @@ theorem all_sql_contracts_have_no_authority :
 #print axioms decodeFromFinite_correct
 #print axioms bqnf_update_preserves_quotient
 #print axioms bqnf_cache_matches_full_update
+#print axioms nonextremal_deletion_preserves
+#print axioms extremal_deletion_without_successor_recomputes
+#print axioms extremal_deletion_with_successor_repairs
+#print axioms quantile_within_certified_tolerance_repairs
+#print axioms quantile_outside_tolerance_recomputes
 #print axioms additive_insert_delta_is_exact
 #print axioms proposed_extensions_are_explicitly_marked
 #print axioms all_sql_contracts_have_no_authority

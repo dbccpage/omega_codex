@@ -1,23 +1,17 @@
-//! Golden schema and definition tables ported from
-//! `python/normal_forms/_golden_nfs/{normal_form_contract_schema,
+//! Golden schema and definition tables (bounded finite slice) aligned with
+//! `smplx.nf.contract.v0` / `v1` and the 113 live contract JSON documents.
+//!
+//! Sources: `python/normal_forms/_golden_nfs/{normal_form_contract_schema,
 //! normal_form_definitions,normal_form_standard_schema}.py`.
 //!
 //! AuthorityEffect: None.
 
 use crate::contracts::{CanonicalTerminal, ContractViolation};
-use std::collections::BTreeSet;
 
-/// Required top-level fields of a v0/v1 contract document on terms.
-pub const REQUIRED_CONTRACT_FIELDS: [&str; 8] = [
-    "contract_id",
-    "schema_version",
-    "domain",
-    "authority_effect",
-    "certified_implies_authorized",
-    "canonical_terminal",
-    "qualifies_as_true_normal_form",
-    "holds_on",
-];
+/// Minimal required top-level fields shared by both wire `smplx.nf.contract.*`
+/// documents and all 113 live corpus documents under
+/// `dag/derivations/10_snf_retirement/contracts_json/`.
+pub const REQUIRED_CONTRACT_FIELDS: [&str; 2] = ["schema_version", "identity"];
 
 /// Field names admitted in the standard schema table.
 pub const STANDARD_SCHEMA_FIELDS: [&str; 6] = [
@@ -116,8 +110,13 @@ pub fn definition_for(contract_id: &str) -> Option<&'static GoldenDefinition> {
         .find(|d| d.contract_id == contract_id)
 }
 
-/// Checks a parsed JSON contract document against the golden field table.
-/// Returns every missing required field as a typed violation list.
+/// Checks a parsed JSON contract document against the live `smplx.nf.contract.*`
+/// envelope requirements:
+/// - `schema_version` and `identity` must be present.
+/// - At least one terminal map (`terminal_route_map` or `canonical_terminal_map`
+///   or `terminals`) must be present.
+/// - An authority fence must be declared via top-level `authority_effect` /
+///   `certified_implies_authorized` or the nested `authorization` block.
 pub fn check_golden_fields(doc: &serde_json::Value) -> Vec<ContractViolation> {
     let mut out = Vec::new();
     let Some(obj) = doc.as_object() else {
@@ -129,31 +128,31 @@ pub fn check_golden_fields(doc: &serde_json::Value) -> Vec<ContractViolation> {
     };
     for field in REQUIRED_CONTRACT_FIELDS {
         if !obj.contains_key(field) {
-            out.push(ContractViolation::EmptyIdentityField {
-                field: leak_field(field),
-            });
+            out.push(ContractViolation::EmptyIdentityField { field });
         }
     }
-    out
-}
-
-fn leak_field(field: &str) -> &'static str {
-    match field {
-        "contract_id" => "contract_id",
-        "schema_version" => "schema_version",
-        "domain" => "domain",
-        "authority_effect" => "authority_effect",
-        "certified_implies_authorized" => "certified_implies_authorized",
-        "canonical_terminal" => "canonical_terminal",
-        "qualifies_as_true_normal_form" => "qualifies_as_true_normal_form",
-        _ => "holds_on",
+    let has_terminal_map = obj.contains_key("terminal_route_map")
+        || obj.contains_key("canonical_terminal_map")
+        || obj.contains_key("terminals");
+    if !has_terminal_map {
+        out.push(ContractViolation::EmptyIdentityField {
+            field: "terminal_route_map",
+        });
     }
+    let has_authority_fence = obj.contains_key("authorization")
+        || (obj.contains_key("authority_effect")
+            && obj.contains_key("certified_implies_authorized"));
+    if !has_authority_fence {
+        out.push(ContractViolation::EmptyIdentityField {
+            field: "authorization",
+        });
+    }
+    out
 }
 
 /// Terminal route table check: every route token must name a member of the
 /// closed 16-terminal vocabulary.
 pub fn check_terminal_routes(routes: &[String]) -> Vec<ContractViolation> {
-    let mut seen = BTreeSet::new();
     let mut out = Vec::new();
     for route in routes {
         if CanonicalTerminal::parse(route).is_none() {
@@ -163,7 +162,6 @@ pub fn check_terminal_routes(routes: &[String]) -> Vec<ContractViolation> {
                 terminal: route.clone(),
             });
         }
-        seen.insert(route.clone());
     }
     out
 }
