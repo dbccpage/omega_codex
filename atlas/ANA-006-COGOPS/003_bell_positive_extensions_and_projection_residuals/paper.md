@@ -2,7 +2,7 @@
 
 # Bell's Theorem as a Positive-Extension Obstruction
 
-### Projection residuals, uncertainty, and embedded knowledge
+## Projection residuals, uncertainty, and embedded knowledge
 
 **Author:** Jeremy H. Carroll
 
