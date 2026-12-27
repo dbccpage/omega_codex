@@ -29,6 +29,7 @@
 - `code\rust\wdp\genesis_*.rs` (25 top-level `.rs` files) and `src\omega_engine\wdp\genesis_*.rs` (24 top-level `.rs` files)
 
 **Paper & Atlas:**
+
 - `atlas\ANA-000-ALEPH\paper.md`
 - `atlas\ANA-000-ALEPH\paper_claim_ledger.md`
 - `atlas\ANA-000-ALEPH\paper_change_log.md`
@@ -81,12 +82,13 @@
 Verified directly in Lean `v4.35.0` and `atlas\ANA-000-ALEPH\foundational_dag.md`. Aleph does not use a single linear bottom; on the priced Lean host floor (`Type`, `Prop`, `Eq`, inductives), it starts from an incomparable 3-root antichain:
 
 | Root | Canonical Owner | Content | Boundary |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `Aleph.PreMark` → `Aleph.Mark` | `fm/lean/Aleph/0.0.0.0.0.PreMark.lean`, `0.0.0.0.0.Mark.lean` | Polymorphic reader `Read S := (X : Type) → (S → X) → X`, Yoneda `Natural r`, `noAnonymousChoice` on `Bool`, `no_empty_reader` on `Empty`; inhabited `Mark` (`Unit`) vs `EmptyCarrier` (`Empty`). | Does not imply confrontation (`MinusOne`) or obstruction pairs (`Mark` has no distinct pair). |
 | `Aleph.MinusOne` | `fm/lean/Aleph/0.0.0.0.0.MinusOne.lean` | Port-linked polarized confrontation (`Tok`, `Role.adm \| .dem`, `Polarity.hit \| .miss`, `Glue`, `LocusEq`, 4-tier gluing, Lawvere self-pairing, `bitConfrontation` bridge). | Does not supply a `PreMark` reader on its own terms. |
 | `AlephCore.Fence` | `atlas/ANA-000-ALEPH/lean4/AlephCore/1.0.Core.lean` | 12-encoding refusal boundary (`Refused` [33 tags], `Encoding` [12 variants], `exposed`, `minExposure = 2`, `exposure_at_least`, `nothing_follows`). | Records host-floor exposure; introduces no continuation. |
 
 Shared kernel layer directly above the antichain:
+
 - `fm/lean/Aleph/0.0.0.0.1.Relation.lean` (`On`, `ofComparison`, `SameAt`, `Irrefl`, `Witnessed` = **WIR**)
 - `fm/lean/Aleph/0.0.0.0.2.Reports.lean` (`Report`, `Demand`, `SameByReport`, `Occasion.alpha \| .omega`)
 - `fm/lean/Aleph/0.0.0.0.3.Obstruction.lean` (`O`, `Cert`, `Factors`, `FiberConstant`, `O_blocks_factors`, `RelWitness`, `realized_fiber_decode_iff`)
@@ -104,7 +106,7 @@ Use **terms** (`Terms`, `holds_on`, `supplies_terms`) rather than "admission" fo
 Roots scanned: `src`, `code/rust`, `fm/lean/Aleph`, `fm/lean/AlephIR`, `fm/lean/Math/WitnessedDifference`, `fm/lean/Math/Imported`, `fm/lean/Math/OmegaCodex`, `fm/lean/Derivations`, `atlas/ANA-000-ALEPH`, `atlas/ANA-004-WDP`, `atlas/documentation`, `omega_engine`.
 
 | Term | Files Matched | Top Directory Groups |
-|---|---:|---|
+| --- | ---: | --- |
 | `alpha_engine` | 21 | `atlas/ANA-000-ALEPH/docs`: 6, `src/omega_engine/alpha_engine`: 6, `src/omega_engine/tests`: 4, `atlas/ANA-004-WDP/docs`: 1, `atlas/ANA-004-WDP/paper_claim_ledger.md`: 1, `atlas/documentation/claims_and_dag`: 1 |
 | `Aleph` | 1,212 | `fm/lean/Aleph`: 869, `fm/lean/Math`: 76, `atlas/ANA-000-ALEPH/docs`: 40, `fm/lean/Derivations`: 29, `atlas/ANA-000-ALEPH/lean4`: 28, `omega_engine/alephir/tests`: 23 |
 | `AlephIR` | 90 | `atlas/ANA-000-ALEPH/docs`: 24, `omega_engine/alephir/aleph_ir`: 13, `omega_engine/alephir/tests`: 9, `omega_engine/alephir/experiments`: 8, `atlas/ANA-000-ALEPH/lean4`: 7, `fm/lean/AlephIR`: 5 |
@@ -167,7 +169,7 @@ Roots scanned: `src`, `code/rust`, `fm/lean/Aleph`, `fm/lean/AlephIR`, `fm/lean/
 ## Verified Duplication & Single-Owner Consolidation Map
 
 | Pair Compared | Counts (SHA-256) | Inspected Cause of Difference | Consolidation Action |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | `fm/lean/Math/OmegaCodex` vs `fm/lean/Aleph/OmegaCodex` | A=4, B=4, **identical=4**, differing=0 | Exact byte-identical copies from Tranche 1 staging. | Ready for Tranche 1 deletion PR per `DELETION_LEDGER.md` (owner: `fm/lean/Aleph/OmegaCodex`). |
 | `code/rust/core/ooutwire_primitives` vs `src/omega_engine/wdp/primitives` | A=74, B=64, identical=0, differing=62, onlyA=12, onlyB=2 | Sampled `mark.rs` differs only in `// Origin:` + `// Claim:` URN header lines. | Semantic diff all 62 shared files, select one canonical owner, re-export rather than copy. |
 | `code/rust/wdp` vs `src/omega_engine/wdp` (`*genesis*.rs`) | A=25, B=24, identical=0, differing=24, onlyA=1 (`genesis_and_sn.rs`) | Sampled `genesis_refusal.rs` differs only in `// Origin:` header and an appended placeholder `l4_mutation_checks_*` test. | Consolidate into one canonical owner after checking all 24 diffs; reconcile `genesis_and_sn.rs`. |
