@@ -10,4 +10,4 @@ and a matching SQL result do not prove a relation between every state and transi
 of the two implementations. Such a theorem needs an explicit state relation,
 initial-state correspondence, transition preservation, and failure semantics.
 
-See [the current claim ledger](claim_ledger.md) and [cleanup review](../../physics_claim_cleanup.md).
+See [the current claim ledger](claim_ledger.md) and [cleanup review](../../../docs/physics_claim_cleanup.md).

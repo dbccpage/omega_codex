@@ -62,7 +62,7 @@ This table samples ten Lean modules. The folder holds many more.
 | Two moves | Two admitted laws and what follows | `TwoMoves` |
 | Genesis record | Keep the literal first inscription in a history | `GenesisConstruction` |
 
-The last five counting-related rows continue on [the next page](start_here__toys__07b_way_of_seeing.md).
+The last five counting-related rows continue on [the next page](07b_way_of_seeing.md).
 
 ## Try this next
 Make a third box that rattles exactly like box one, and ask: is that a witnessed sameness? The programme says a failed test only shows the items are not interchangeable under that test. For a harder variant, let two friends each shake and write notes, and see when their notes can be merged. That is the gluing question in `ObserverDescent`.
@@ -76,11 +76,11 @@ Make a third box that rattles exactly like box one, and ask: is that a witnessed
 - **Declared**: put in by choice and named, not derived.
 
 ## Where this lives
-- [Programme README](../../../8_witnessed_difference_programme/README.md)
-- [Level 00, the admitted cut](../../../8_witnessed_difference_programme/levels/level_00_admitted_cut.md)
-- [Level 02, nonselection and retention](../../../8_witnessed_difference_programme/levels/level_02_residuals_obstructions.md)
-- [Level 11, the observation ladder](../../../8_witnessed_difference_programme/levels/level_11_linear_sensing_projection.md)
-- [Atlas README](../../../../atlas/archive/001_witnessed_difference_programme/README.md)
-- [Claim ledger](../../../../atlas/archive/001_witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md)
+- Programme README (`../../../8_witnessed_difference_programme/README.md`, historical path, not in current tree)
+- Level 00, the admitted cut (`../../../8_witnessed_difference_programme/levels/level_00_admitted_cut.md`, historical path, not in current tree)
+- Level 02, nonselection and retention (`../../../8_witnessed_difference_programme/levels/level_02_residuals_obstructions.md`, historical path, not in current tree)
+- Level 11, the observation ladder (`../../../8_witnessed_difference_programme/levels/level_11_linear_sensing_projection.md`, historical path, not in current tree)
+- Atlas README (`../../../../atlas/archive/001_witnessed_difference_programme/README.md`, historical path, not in current tree)
+- Claim ledger (`../../../../atlas/archive/001_witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md`, historical path, not in current tree)
 - [Research map](../../../../dag/derivations/06_wdp/route/witnessed_non_sameness_to_interference.md)
-- [Lean folder](../../../../lean4/WitnessedDifference/)
+- Lean folder (`../../../../lean4/WitnessedDifference/`, historical path, not in current tree)

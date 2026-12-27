@@ -67,10 +67,10 @@ All items below are about the two-position set called Bool in Lean. Its two memb
 
 ## Where this lives
 
-- [Symmetric difference without a preferred participant](../../../../dag/derivations/01_pregenesis/der_01/evidence/symmetric_primitive_difference.md)
-- [PrimitiveDifference.lean](../../../../lean4/PrimitiveDifference.lean)
-- [TorsorAndOperations.lean](../../../../lean4/TorsorAndOperations.lean)
-- [Receipt for PrimitiveDifference](../../../../dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json)
-- [Receipt for TorsorAndOperations](../../../../dag/derivations/01_pregenesis/evidence/lean_receipts/torsor_and_operations_verification.json)
+- Symmetric difference without a preferred participant (`../../../../dag/derivations/01_pregenesis/der_01/evidence/symmetric_primitive_difference.md`, historical path, not in current tree)
+- `PrimitiveDifference.lean` (historical path, retired/not in current tree)
+- `TorsorAndOperations.lean` (historical path, retired/not in current tree)
+- Receipt for PrimitiveDifference (`../../../../dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json`, historical path, not in current tree)
+- Receipt for TorsorAndOperations (`../../../../dag/derivations/01_pregenesis/evidence/lean_receipts/torsor_and_operations_verification.json`, historical path, not in current tree)
 - [Derivation graph (DER-01, DER-02)](../../../../dag/derivation_dag.json)
-- Next page: [The mirror](start_here__toys__02b_the_mirror.md)
+- Next page: [The mirror](02b_the_mirror.md)

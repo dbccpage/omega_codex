@@ -226,3 +226,77 @@ fn wire_error_shape_preserved_for_domain_and_json_errors() {
     let malformed = wire::handle_jsonl_line("{not-json");
     assert!(matches!(malformed, Err(AlephError::MalformedInput(_))));
 }
+
+#[test]
+fn aleph_check_binary_emits_error_envelope_on_malformed_jsonl() {
+    use std::io::Write;
+    use std::process::{Command, Stdio};
+
+    let bin = env!("CARGO_BIN_EXE_aleph-check");
+    let input = concat!(
+        "{not-valid-json\n",
+        "{\"id\":\"unknown-1\",\"op\":\"no_such_op\",\"payload\":{}}\n",
+        "{\"id\":\"bad-obs-1\",\"op\":\"obstruction_check\",\"payload\":{\"pi\":[1,2],\"need\":[1]}}\n",
+        "{\"id\":\"ok-1\",\"op\":\"words_norm\",\"payload\":{\"ops\":[\"down\",\"up\"]}}\n"
+    );
+
+    let mut child = Command::new(bin)
+        .stdin(Stdio::piped())
+        .stdout(Stdio::piped())
+        .stderr(Stdio::piped())
+        .spawn()
+        .expect("spawn aleph-check");
+    let mut stdin = child.stdin.take().expect("stdin");
+    let writer = std::thread::spawn(move || {
+        let _ = stdin.write_all(input.as_bytes());
+        let _ = stdin.flush();
+    });
+    let output = child.wait_with_output().expect("wait aleph-check");
+    writer.join().expect("stdin writer");
+
+    assert!(
+        output.status.success(),
+        "aleph-check exited non-zero ({:?}): stderr={}",
+        output.status.code(),
+        String::from_utf8_lossy(&output.stderr)
+    );
+
+    let stdout = String::from_utf8(output.stdout).expect("utf8 stdout");
+    let lines: Vec<Value> = stdout
+        .lines()
+        .map(str::trim)
+        .filter(|l| !l.is_empty())
+        .map(|l| serde_json::from_str::<Value>(l).expect("valid JSON output line"))
+        .collect();
+    assert_eq!(lines.len(), 4, "expected 4 response lines, got {lines:?}");
+
+    // 1. Malformed JSON line
+    assert_eq!(lines[0]["ok"], Value::Bool(false));
+    assert_eq!(lines[0]["authority_effect"], json!("none"));
+    assert_ne!(lines[0]["result"], Value::Null);
+    assert!(lines[0]["result"]["error"]
+        .as_str()
+        .is_some_and(|s| !s.is_empty()));
+
+    // 2. Unknown op
+    assert_eq!(lines[1]["id"], json!("unknown-1"));
+    assert_eq!(lines[1]["ok"], Value::Bool(false));
+    assert_eq!(lines[1]["authority_effect"], json!("none"));
+    assert!(lines[1]["result"]["error"]
+        .as_str()
+        .is_some_and(|s| s.contains("unknown op")));
+
+    // 3. Domain error inside valid JSONL request
+    assert_eq!(lines[2]["id"], json!("bad-obs-1"));
+    assert_eq!(lines[2]["ok"], Value::Bool(false));
+    assert_eq!(lines[2]["authority_effect"], json!("none"));
+    assert!(lines[2]["result"]["error"]
+        .as_str()
+        .is_some_and(|s| s.contains("dimension mismatch")));
+
+    // 4. Subsequent valid line still succeeds (stream did not abort/panic)
+    assert_eq!(lines[3]["id"], json!("ok-1"));
+    assert_eq!(lines[3]["ok"], Value::Bool(true));
+    assert_eq!(lines[3]["authority_effect"], json!("none"));
+    assert_eq!(lines[3]["result"], json!({ "up": 0, "down": 0 }));
+}

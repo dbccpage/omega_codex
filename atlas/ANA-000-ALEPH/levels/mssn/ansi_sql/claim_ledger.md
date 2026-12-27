@@ -24,4 +24,4 @@ AuthorityEffect: None.
 - Honeycomb routines retain link-sign products, local updates and a skew-matrix construction. Fabricated Berry-phase measurements and the purported parity/bisimulation certificate were removed.
 - The prescribed chiral-superconductor/anomaly package was removed.
 
-No complete SQL-to-Lean bisimulation theorem or physical recovery claim follows from these fixture checks. Earlier suite counts and physical “formally verified” summaries are superseded; use the actual validation record in [the cleanup review](../../physics_claim_cleanup.md).
+No complete SQL-to-Lean bisimulation theorem or physical recovery claim follows from these fixture checks. Earlier suite counts and physical “formally verified” summaries are superseded; use the actual validation record in [the cleanup review](../../../docs/physics_claim_cleanup.md).

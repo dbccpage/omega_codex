@@ -27,15 +27,15 @@ last_verified: 2026-10-08
 
 **Pin:** `dbccpage/H3V7N5QF` at `5d9488324ce976817987bd83a28d901371cfc073`.
 
-**Package:** [`genesis_ongoing`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md).
+**Package:** `genesis_ongoing` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree).
 
-![Level 02: when an identification makes `xrx`](../_images/genesis_ongoing_02_loop_ban_mss002.svg)
+![Level 02: when an identification makes `xrx`](../../images/gen/genesis_ongoing_02_loop_ban_mss002.svg)
 
 The drawing `genesis_ongoing_02_loop_ban_mss002.svg` is an education schematic in this documentation tree. The sentences below are taken from the pinned package.
 
-In the base Lean file `lean4/H3V7N5QF/Basic.lean`, `identification_obstructed_iff` says that identifying `u` and `v` in a legal asserting makes some `xrx` asserted exactly when `urv` or `vru` is asserted.
+In the base Lean file `lean4/H3V7N5QF/Basic.lean` (historical path, retired/not in current tree), `identification_obstructed_iff` says that identifying `u` and `v` in a legal asserting makes some `xrx` asserted exactly when `urv` or `vru` is asserted.
 
-Python `obstruction` in `code/xry/changes.py` names the assertions in the way. On `given(False, Sameness.FREE)`, identifying 0 with 1 returns `((0, 1),)`. On `given(True, Sameness.FREE)` it returns `((0, 1), (1, 0))`. Adding a term returns the empty obstruction.
+Python `obstruction` in `code/xry/changes.py` (historical path, retired/not in current tree) names the assertions in the way. On `given(False, Sameness.FREE)`, identifying 0 with 1 returns `((0, 1),)`. On `given(True, Sameness.FREE)` it returns `((0, 1), (1, 0))`. Adding a term returns the empty obstruction.
 
 The sixth derivation drops the ban sentence. The seventeenth derivation strikes the ban and keeps obstruction wording. Those manuscripts are `paper/sixth/paper.md` and `paper/seventeenth/paper.md`. The filename of this page keeps the education label `mss002`. MSS stage numbers are an education crosswalk. They do not appear in the pinned repository.
 
@@ -48,9 +48,9 @@ The working notes contrast intrinsic state illegality with external gate obstruc
 
 ## Files
 
-- [`lean4/H3V7N5QF/Basic.lean`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`code/xry/changes.py`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`paper/sixth/paper.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`paper/seventeenth/paper.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`research/sixth/reading_the_seed.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`research/seventeenth/reading_the_seed.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
+- `lean4/H3V7N5QF/Basic.lean` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `code/xry/changes.py` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `paper/sixth/paper.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `paper/seventeenth/paper.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `research/sixth/reading_the_seed.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `research/seventeenth/reading_the_seed.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)

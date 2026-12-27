@@ -3,7 +3,7 @@
 <!-- markdownlint-configure-file { "MD013": false, "MD033": { "allowed_elements": ["details", "summary"] } } -->
 
 **AuthorityEffect:** None.  
-**Sources Integrated:** Teaching exercises `01_two_touches.md` through `06_whose_stroke_reached_me.md` (integrated from exercises `01`–`06`; prior filenames listed in [`README.md`](README.md)); [`../../../../../fm/lean/Aleph/0.2.4.0.22.Beginning.lean`](../../../../../fm/lean/Aleph/0.2.4.0.22.Beginning.lean); [`../../../../../fm/lean/Aleph/0.2.5.0.0.BypassContact.lean`](../../../../../fm/lean/Aleph/0.2.5.0.0.BypassContact.lean); [`https://github.com/dbccpage/omega_codex/blob/4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4/fm/lean/AnomalonCosmos/Genesis/WORK_QUEUE.md#can-my-grip-tell-that-you-answered-this-choice-here`](https://github.com/dbccpage/omega_codex/blob/4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4/fm/lean/AnomalonCosmos/Genesis/WORK_QUEUE.md#can-my-grip-tell-that-you-answered-this-choice-here).
+**Sources Integrated:** Teaching exercises `01_two_touches.md` through `06_whose_stroke_reached_me.md` (integrated from exercises `01`–`06`; prior filenames listed in [`README.md`](README.md)); `../../../../../fm/lean/Aleph/0.2.4.0.22.Beginning.lean` (historical path, retired/not in current tree); `../../../../../fm/lean/Aleph/0.2.5.0.0.BypassContact.lean` (historical path, retired/not in current tree); [`https://github.com/dbccpage/omega_codex/blob/4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4/fm/lean/AnomalonCosmos/Genesis/WORK_QUEUE.md#can-my-grip-tell-that-you-answered-this-choice-here`](https://github.com/dbccpage/omega_codex/blob/4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4/fm/lean/AnomalonCosmos/Genesis/WORK_QUEUE.md#can-my-grip-tell-that-you-answered-this-choice-here).
 
 This chapter collects the six perceptual and interactive-report exercises. Across all six, the same structural pattern recurs: a compressed report, an uncalibrated reading, a single scoring rule, or a saturated physical channel can match across two distinct histories, leaving a downstream reader unable to separate them without explicitly supplied `Terms`.
 
@@ -27,7 +27,7 @@ Point to the spreading touch in each row. Your friend needs different answers. A
 
 </details>
 
-You have just tested a **comparison**. If the question was “Did both get the label *wet*?”, your record was enough. If it was “Which description came first?”, you needed the participant’s wording tied to each touch. The two histories are invented. They show how the loss can happen even when a person is speaking accurately. Lean’s `oneWordTwoDescriptions` checks the smaller step that two distinct descriptions (`Description.spreadingFilm` and `Description.clingingDamp`) yield the same word (`saysWet .spreadingFilm = saysWet .clingingDamp ∧ Description.spreadingFilm ≠ Description.clingingDamp`, where both evaluate to `true` by `saysWet`'s definition). [Teaching proof (`Beginning.lean`)](../../../../../fm/lean/Aleph/0.2.4.0.22.Beginning.lean) · [Pre-Genesis paper (`paper.md`)](../paper.md) · [Genesis paper (`ANA-003-GEN/paper.md`)](../../ANA-003-GEN/paper.md)
+You have just tested a **comparison**. If the question was “Did both get the label *wet*?”, your record was enough. If it was “Which description came first?”, you needed the participant’s wording tied to each touch. The two histories are invented. They show how the loss can happen even when a person is speaking accurately. Lean’s `oneWordTwoDescriptions` checks the smaller step that two distinct descriptions (`Description.spreadingFilm` and `Description.clingingDamp`) yield the same word (`saysWet .spreadingFilm = saysWet .clingingDamp ∧ Description.spreadingFilm ≠ Description.clingingDamp`, where both evaluate to `true` by `saysWet`'s definition). Teaching proof (`Beginning.lean`) (`../../../../../fm/lean/Aleph/0.2.4.0.22.Beginning.lean`, historical path, not in current tree) · [Pre-Genesis paper (`paper.md`)](../../paper.md) · [Genesis paper (`ANA-003-GEN/paper.md`)](../../paper.md)
 
 You can write the whole test on one line. Let $r$ be the saved words and $q$ the answer to “Which touch was spreading?” The slips give $r(A)=r(B)$ and $q(A)\ne q(B)$. Any reader given only $r$ would have to give the same answer on both slips. That is why even an exact reader of this record would sometimes be wrong.
 
@@ -69,7 +69,7 @@ All four survive. In the source carrot model, the four interpretations for A, B,
 
 </details>
 
-The first carrot model gives Alice and Bob separate experience types. The second lets us ask equality questions by giving both speakers a common type for qualities and another for manners. A reader may explore what follows from that choice. To use a comparison between people, Alice and Bob would still need grounds for the proposed matching rule (`Terms`). Even two matchings that preserve the word *orange* can give opposite verdicts. [Genesis study overview (`ANA-003-GEN/paper.md`)](../../ANA-003-GEN/paper.md) · [Pre-Genesis teaching record (`../docs/pre_genesis_teaching.md`)](../docs/pre_genesis_teaching.md)
+The first carrot model gives Alice and Bob separate experience types. The second lets us ask equality questions by giving both speakers a common type for qualities and another for manners. A reader may explore what follows from that choice. To use a comparison between people, Alice and Bob would still need grounds for the proposed matching rule (`Terms`). Even two matchings that preserve the word *orange* can give opposite verdicts. [Genesis study overview (`ANA-003-GEN/paper.md`)](../../paper.md) · `Pre-Genesis teaching record (`../docs/pre_genesis_teaching.md`)` (historical path, retired/not in current tree)
 
 **Check yourself.** Bob adds, “I’m sure it looks exactly the same.” What new entry can Alice make?
 
@@ -121,7 +121,7 @@ His spoken colour word moved. His answer on the chosen appearance comparison sta
 
 </details>
 
-The first model of the room required agreement. The third lets Bob dissent. As noted in the source exercise (`03_what_did_hearing_change.md`), its original submission failed three Lean steps and the repaired study checked 87 statements, including the model separation named `reply_can_vary_while_appearance_is_fixed`, while `AppearanceFixesReply` names the reverse rule requiring equal appearances to give equal replies across the allowed hearings (which the Bob who repeats Alice violates). [Genesis overview (`ANA-003-GEN/paper.md`)](../../ANA-003-GEN/paper.md) · [Pre-Genesis teaching record (`../docs/pre_genesis_teaching.md`)](../docs/pre_genesis_teaching.md)
+The first model of the room required agreement. The third lets Bob dissent. As noted in the source exercise (`03_what_did_hearing_change.md`), its original submission failed three Lean steps and the repaired study checked 87 statements, including the model separation named `reply_can_vary_while_appearance_is_fixed`, while `AppearanceFixesReply` names the reverse rule requiring equal appearances to give equal replies across the allowed hearings (which the Bob who repeats Alice violates). [Genesis overview (`ANA-003-GEN/paper.md`)](../../paper.md) · `Pre-Genesis teaching record (`../docs/pre_genesis_teaching.md`)` (historical path, retired/not in current tree)
 
 ---
 
@@ -206,7 +206,7 @@ Both histories give pressure and a quiet bypass in both positions. Your partner 
 
 **Ask the person at the other grip.** “Which choice, if any, did you feel you were answering?” They can correct the question or pass. A mechanical link, a remembered intention and an answer tied to this occasion each need their own evidence.
 
-- **Lean 4 companion modules:** [`BypassContact.lean`](../../../../../fm/lean/Aleph/0.2.5.0.0.BypassContact.lean) (defining `Trial`, `Stroke`, `Source.hand` vs. `Source.motor`, `Release`, `Terms`, and `quiet_sound`) and [`Genesis/WORK_QUEUE.md`](https://github.com/dbccpage/omega_codex/blob/4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4/fm/lean/AnomalonCosmos/Genesis/WORK_QUEUE.md#can-my-grip-tell-that-you-answered-this-choice-here).
+- **Lean 4 companion modules:** `BypassContact.lean` (`../../../../../fm/lean/Aleph/0.2.5.0.0.BypassContact.lean`, historical path, not in current tree) (defining `Trial`, `Stroke`, `Source.hand` vs. `Source.motor`, `Release`, `Terms`, and `quiet_sound`) and [`Genesis/WORK_QUEUE.md`](https://github.com/dbccpage/omega_codex/blob/4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4/fm/lean/AnomalonCosmos/Genesis/WORK_QUEUE.md#can-my-grip-tell-that-you-answered-this-choice-here).
 
 ---
 

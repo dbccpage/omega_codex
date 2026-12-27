@@ -4,7 +4,7 @@
 
 AuthorityEffect: None. These are three proposed experiments. They are not results, and they are not a request to edit the Lean sources they name.
 
-Parent of this note: `9240345667bece267785b6fa34d9657fed1ff45a`. The [architectural review](aleph_ir_004_architectural_review.md) records what the pipeline already does. The [roadmap](aleph_ir_004_implementation_roadmap.md) puts experiment C's substitutions into `SameProfile` on slice 6, and puts one certificate, for A, B, or C, on slice 7. Slice 6 does not add a generalization procedure. This note does not run the experiments.
+Parent of this note: `9240345667bece267785b6fa34d9657fed1ff45a`. The architectural review (`aleph_ir_004_architectural_review.md`, historical path, not in current tree) records what the pipeline already does. The roadmap (`aleph_ir_004_implementation_roadmap.md`, historical path, not in current tree) puts experiment C's substitutions into `SameProfile` on slice 6, and puts one certificate, for A, B, or C, on slice 7. Slice 6 does not add a generalization procedure. This note does not run the experiments.
 
 A result has force only on terms. Each proposed equivalence below has to name its scope. A shared generator plus a certificate is not a claim of proof minimality. Cost, when a later slice computes it, counts the generator, the parameters, the certificates, and the residuals, not the generator alone.
 

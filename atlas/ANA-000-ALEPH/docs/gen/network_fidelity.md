@@ -34,4 +34,4 @@ The maintained `ProjectionFactor` example has an even smaller record: a chart bi
 
 **Teach-back.** Point to a pair that survives all moves, then to a pair that rules out faithful descent. What extra information would distinguish two records in the same operational-support class?
 
-[Walk and projection proofs](../../../../lean4/OmegaCodexEschaton/NetworkFidelity.lean) · [Source-bound compiler audit](primitives__omega_codex_eschaton__verification__network_fidelity.json)
+Walk and projection proofs (`../../../../lean4/OmegaCodexEschaton/NetworkFidelity.lean`, historical path, not in current tree) · Source-bound compiler audit (`primitives__omega_codex_eschaton__verification__network_fidelity.json`, historical path, not in current tree)

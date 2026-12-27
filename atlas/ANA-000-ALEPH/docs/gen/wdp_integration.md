@@ -5,7 +5,7 @@ repository main `a73f0965893412996a3f26c508ae5e7d1be24cf5` (2026-10-03).
 It connects existing material to the central paper; it does not reclassify every
 educational definition as a primitive forced by the Genesis seed.
 
-The [WDP manuscript](../../../atlas/archive/001_witnessed_difference_programme/witnessed_difference_programme.md)
+The WDP manuscript (`../../../atlas/archive/001_witnessed_difference_programme/witnessed_difference_programme.md`, historical path, not in current tree)
 already incorporates the opaque seed, declared relational cuts, admission,
 ordered replay, observation preservation and the actual source raising/marked
 results in Chapters 1–4 and Appendices L–M. Chapters 10–16 and Appendix K
@@ -15,17 +15,17 @@ those results, and which native crate owns each executable part.
 
 ## Read the source grades first
 
-The [primitive audit](primitives__primitives__README.md)
+The primitive audit (`primitives__primitives__README.md`, historical path, not in current tree)
 distinguishes native event signatures, declared models, metatheoretic apparatus
 and optional domain realizations. Its 19 family labels are an educational
-taxonomy. The [level correspondence](primitives__levels__README.md)
+taxonomy. The level correspondence (`primitives__levels__README.md`, historical path, not in current tree)
 is a retrospective map, not a derivation of all MSS levels from one inscription.
 The historical external tag peels to
 `3100c4ed5ce70d2b6cff6d2ccd3b0251cf918d0a`; the cited source audit uses
 `f1d56c010e6ba10a3b9418bd7cc5953c067250f2`. These source populations and
 their evidence ceilings remain distinct.
 
-Read [the Genesis assessment](primitives__genesis.md)
+Read the Genesis assessment (`primitives__genesis.md`, historical path, not in current tree)
 with its stopping results intact: the first responses depend on the declared
 grammar, cost and equivalence; bare commuting encodings need not preserve
 observations; reversible examples do not supply strict progress. A selected
@@ -51,8 +51,8 @@ metadata saying `verification_status: executable` is not a fresh execution.
 | Observer form | Chapters 10–13 and 20; Appendix K | Source-specific observer tuples and protected reports are retained. Compressed forms are compared by explicit maps, not by slot-name similarity. |
 | Authority, epistemic and endogenous fidelity forms | Chapters 14–15 and 21; Appendix L.2 | Evidence, knowledge scope, retraction and external standing are distinct. Declared booleans or a certificate hash do not supply a grant or a missing retraction law. |
 
-The [normal-form register](primitives__normal_forms__README.md)
-contains the full IDs. The [shared language boundary](primitives__normal_forms__shared_language_boundary.md)
+The normal-form register (`primitives__normal_forms__README.md`, historical path, not in current tree)
+contains the full IDs. The shared language boundary (`primitives__normal_forms__shared_language_boundary.md`, historical path, not in current tree)
 uses this coverage to propose one executable contract interface rather than
 another copy of the mathematical implementations.
 
@@ -65,7 +65,7 @@ path-kernel implementation to LGGR (`omega_epk`), diagnostic/proposal replay to
 CODA, and finite lift/closure/terminal policies to Prime Algos. Existing WDP
 imports and its matrix error/serialization surface remain available.
 
-The [owner map and validation scope](../../../atlas/archive/001_witnessed_difference_programme/docs/01_substantiated/native_owner_decomposition.md)
+The owner map and validation scope (`../../../atlas/archive/001_witnessed_difference_programme/docs/01_substantiated/native_owner_decomposition.md`, historical path, not in current tree)
 names the real files and profiles. These finite mathematical profiles do not
 replace the owners' full operational continuation, permission or authority
 protocols. DDC is used by Prime's existing engine; this extraction does not

@@ -12,7 +12,7 @@ target unless a path is given. Evidence class in Value: [kernel-historical]
 | Candidate | Existing declaration | Relationship | Value | Action |
 |---|---|---|---|---|
 | Aleph.patch as a whole | main @ a66b2e00 | PR #1499 merged=true; 6/11 files byte/size-identical on main, experiments/alephir 5 files removed since | Re-applying would duplicate/regress [read] | REJECT (do not apply) |
-| sameFuture_joint (PFP016FutureFaithfulness:136) | AlephCore/Future.joint_future; paper front section | Distinct statements: finite table+rational cost+decided Bool vs all-word partial-automaton iff, no cost/bound. Both on main; paper already cross-states | Composition law, no label-coverage premise [kernel-historical] | KEEP (both; do not identify) |
+| sameFuture_joint (PFP016FutureFaithfulness:136) | Aleph.Core.«1.5.FaithfulNormalization» (`joint_future`, historical `AlephCore/Future.joint_future`); paper front section | Distinct statements: finite table+rational cost+decided Bool vs all-word partial-automaton iff, no cost/bound. Both on main; paper already cross-states | Composition law, no label-coverage premise [kernel-historical] | KEEP (both; do not identify) |
 | finite_refinement_bound / finite_stabilization_bound (fm ObservationalAdequacy:407/420) | Aleph.Dynamics.largest/stableFuture; AIR-C02 PAPER_PROOF | fm version is the computable bound m−c; target Dynamics is semantic largest-fixed-point, no bound. AIR-C02 still says "formalize" — stale vs fm+ANA-051 owners | Closes AIR-C02 formalization gap by reference [read] | INTEGRATE (ledger cross-ref; no copy) |
 | mergeable_iff, stable_iff_fixed, horizon_complete, finite_fixed | AlephIR.IR3Automaton.sound_merge_iff_future | Semantic merge criterion vs decided finite procedure; horizon needs label coverage, mergeable does not | Decidability + sharp horizon [kernel-historical] | KEEP in ANA-051 owner |
 | GBQNF gbqnf_exact_witness_repairs; DHNF dhnf_decomposition_unique (NormalForms) | AlephCore.Dual.Cycle exactness/period; Aleph.Chains | Router iff for supplied witness / component uniqueness under Hodge hyps; neither existence. Target Cycle is 3-edge integer exactness — different terms | Drafts closed [kernel-historical] | KEEP in NormalForms owner; paper ref exists |
@@ -31,8 +31,8 @@ target unless a path is given. Evidence class in Value: [kernel-historical]
 | Candidate | Existing declaration | Relationship | Value | Action |
 |---|---|---|---|---|
 | CORE-EXT-LATER / LaterDemand.lean links | AlephCore.Kernel.every_binary_demand_factors_iff_injective (Core:427), AlephIR.later_demand_absorbed | Theorem absorbed, file deleted, links stale | Claim survives | INTEGRATE (fix links) |
-| ONE-SAY…GRM HOST_CHECKED Rust evidence | code/ has Python only; code/one absent | Lean half present, Rust half not in tree | Ledger overstates in-tree evidence | STRENGTHEN (re-scope status or restore) |
-| ALEPH-C14 evidence paths | docs/observation_construction.py (tests embedded) | Ledger cites code/ paths that don't exist | — | INTEGRATE (path fix) |
+| ONE-SAY…GRM HOST_CHECKED Rust evidence | historical `code/one` absent at `a66b2e00`; later consolidated into `src/aleph/src/mark.rs` & `finite_models.rs` (2026-12-27) | Lean half present, Rust consolidated in `src/aleph` | Ledger updated to `src/aleph` | INTEGRATED (2026-12-27) |
+| ALEPH-C14 evidence paths | historical `docs/observation_construction.py` / `code/observation_construction.py` (retired 2026-12-27; canonical target: `src/aleph/src/observation_construction.rs`) | Consolidated into `src/aleph` | — | INTEGRATE (path fix) |
 | CORE-EXT-RES / CORE-EXT-RING evidence | docs/fugu_one_residue_*, one_ring_* absent | MODEL_REPLY/UNCOMPILED rows with dangling evidence | External, not host | DEFER (restore or mark evidence lost) |
 | AIR-C02 coarsest stable quotient PAPER_PROOF | fm finite bound + ANA-051 sameFuture (above) | Formalized elsewhere, ledger not updated | — | INTEGRATE cross-ref |
 | AIR-C03 B1–B6 / AIR-C04 MDL conjecture | AlephIR packets (IR1–IR4 facets only) | Wire contract, scorer, shard unimplemented; facets are semantic, not wire | Design record | DEFER |
@@ -83,7 +83,7 @@ target unless a path is given. Evidence class in Value: [kernel-historical]
 | Candidate | Existing declaration | Relationship | Value | Action |
 |---|---|---|---|---|
 | "Pure lift/forget over rewrite fails" five proofs | AlephIR refusal/PartialSection; LocalCuts permission_matters | Critique consistent with existing refusal/permission terms | Boundary argument | KEEP as critique; REJECT as new theorem |
-| AlephCore/RewriteBoundary.lean (Refused.Reach persistence, split_mono, colliding writings) | AlephIR.SymbolGame.refusal_blocks_merge/decoder; Future.joint_future | Embedded sketch, uncompiled; persistence-under-reach not in target (target is one-step/future equivalence) | Candidate strengthening | DEFER (extract+compile) |
+| AlephCore/RewriteBoundary.lean (historical uncompiled sketch; Refused.Reach persistence, split_mono, colliding writings) | AlephIR.SymbolGame.refusal_blocks_merge/decoder; Future.joint_future | Embedded sketch, uncompiled; persistence-under-reach not in target (target is one-step/future equivalence) | Candidate strengthening | DEFER (extract+compile) |
 | IR-1 sub-Mark local-cut VM (Rust skeleton) | AlephCore.LocalCuts; omega_engine/alephir stages | Skeleton vs existing LocalCuts semantics; no equivalence shown | — | DEFER |
 | Four irreducible primitives below Mark | AlephCore.Fence Mark/Fieldless; CORE-MRK-08 | Conflicts with One refusal to derive Mark; design claim | — | REJECT as One consequence; DEFER as IR design |
 
@@ -93,7 +93,7 @@ target unless a path is given. Evidence class in Value: [kernel-historical]
 |---|---|---|---|---|
 | Whole file as module | fm/lean/Aleph estate; ANA-051 lean | Concatenation: 2,245 imports, 36,823 decls, 2,836 duplicated names; invalid single module | Index/search corpus only | REJECT as source; KEEP as index |
 | Declared sorry/axiom freedom | census: hits are prose only | No code sorry/axiom found by shape scan; not elaboration | Weak positive | DEFER (segment + compile per owner) |
-| Overlap with target (Aleph.*, One.* names) | lean4/AlephCore/* (670 decls) | Same namespaces, provenance unestablished; equivalence unchecked | Duplicate-owner risk | DEFER segmentation vs fm/ANA-051/ANA-666 owners |
+| Overlap with target (Aleph.*, One.* names) | historical `lean4/AlephCore/*` (retired 2026-12-27; canonical target: `fm/lean/Aleph/Core/*`) (670 decls) | Same namespaces, provenance unestablished; equivalence unchecked | Duplicate-owner risk | DEFER segmentation vs fm/ANA-051/ANA-666 owners |
 
 ## Top gaps (coordinator)
 
@@ -114,10 +114,10 @@ target unless a path is given. Evidence class in Value: [kernel-historical]
 ## Completion pass (Slice C, 2026-12-17)
 
 Checked sequentially against main `a66b2e00` (PR #1509 base; head
-`81f8d82a`): target directory, `lean4/`, `lean4/AlephCore/`, `code/`, `docs/`
+`81f8d82a`): target directory, `lean4/` (historical path, retired 2026-12-27), `lean4/AlephCore/` (historical path, retired 2026-12-27; canonical target: `fm/lean/Aleph/Core/`), `code/` (historical path, retired 2026-12-27), `docs/`
 listings; `experiments/alephir` absent; ANA-051 `lean/` listing
 (GrammarRewriting at `lean/GrammarRewriting.lean`, not `lean/lean/`);
-`lean4/lean-toolchain` = `leanprover/lean4:v4.33.0`; parent directory has no
+`lean4/lean-toolchain` (historical path, retired 2026-12-27; canonical target: `fm/lean/lean-toolchain`) = `leanprover/lean4:v4.33.0`; parent directory has no
 ANA-667/ANA-668 (consolidated into ANA-666 Parts II/III) and does have
 `CANONICAL_ALEPH_ALIGNMENT.md` and `README.md`; `fm/lean/Aleph` Mark,
 Relation, and README present. A GitHub 429 then stopped further fetches:
@@ -145,17 +145,17 @@ gemini/fugu/alpha_ir Lean remains DEFER until extracted and compiled.
 Supersedes the "still open" build items above. The three DifferentialAudit
 modules (FutureKernel 2,190 lines/101 theorems, RepairBoundaries
 1,639/114, NormalFormCountermodels 1,104/79) import the package owners
-(`One.Core`, `One.Aleph`, `AlephCore.Future`, `AlephCore.LocalCuts`); parallel
+(`One.Core`, `One.Aleph`, `AlephCore.Future`, `AlephCore.LocalCuts`, historical `lean4/AlephCore/*` paths retired 2026-12-27 -> `fm/lean/Aleph/Core/*`); parallel
 `Refines`/`FiberConstant`/`Factors`/`Reach`/`UTerm`/`AuthorityEffect`
 definitions deleted. Remaining local copies are the fm/lean Pfp and
 ObservationalAdequacy shapes, not importable from this package (zero
 dependencies in `lakefile.toml`) — aliasing owed if fm/lean becomes a
-dependency. `lean4/AlephCore.lean` now imports all three modules plus 17 axiom
+dependency. Historical `lean4/AlephCore.lean` (retired 2026-12-27; canonical target: `fm/lean/Aleph/Core.lean`) now imports all three modules plus 17 axiom
 principals. Receipt on a local mirror (package sources as fetched from
 main; not repo CI): final-repair receipt 2026-12-17 supersedes —
 `lake build AlephCore` exit 0 at pinned 4.33.0, 12 linter warnings (11 in
-`AlephCore/Future.lean`), no errors; 139 `#print axioms` principals in
-`AlephCore.lean` only {propext, Classical.choice, Quot.sound}, no sorryAx;
+`AlephCore/Future.lean`, historical path retired -> `fm/lean/Aleph/Core/1.5.FaithfulNormalization.lean`), no errors; 139 `#print axioms` principals in
+historical `AlephCore.lean` (retired -> `fm/lean/Aleph/Core.lean`) only {propext, Classical.choice, Quot.sound}, no sorryAx;
 stale `kernel_agreement` principal repaired to
 `kernel_retains_no_obstruction`. Not pushed. Before wiring,
 `lake build AlephCore` built 13 jobs and produced no DifferentialAudit oleans —

@@ -3,7 +3,7 @@
 <!-- markdownlint-configure-file { "MD013": false, "MD033": { "allowed_elements": ["details", "summary"] } } -->
 
 **AuthorityEffect:** None.  
-**Sources Integrated:** Teaching exercises `10_does_tom_still_stand.md`, `11_which_keep_is_zero.md`, and `12_may_i_write.md`; [`../../../../../fm/lean/Aleph/0.3.5.0.2.DecisionMemory.lean`](../../../../../fm/lean/Aleph/0.3.5.0.2.DecisionMemory.lean); [`../../ANA-003-GEN/docs/decision_memory/README.md`](../../ANA-003-GEN/docs/decision_memory/README.md); [`../paper.md`](../paper.md) and [`../paper_claim_ledger.md`](../paper_claim_ledger.md).
+**Sources Integrated:** Teaching exercises `10_does_tom_still_stand.md`, `11_which_keep_is_zero.md`, and `12_may_i_write.md`; `../../../../../fm/lean/Aleph/0.3.5.0.2.DecisionMemory.lean` (historical path, retired/not in current tree); [`../../ANA-003-GEN/docs/decision_memory/README.md`](../../docs/gen/decision_memory/README.md); [`../paper.md`](../../paper.md) and `../paper_claim_ledger.md` (historical path, retired/not in current tree).
 
 Exercises 10–12 apply the same observational-collapse test from earlier chapters to **decision memory** and **write authority**: when can a compact summary replace a full filing log, when does a boolean status fail to carry citation identity or budget, and how does Pre-Genesis hand off to the downstream Cosmos papers?
 
@@ -40,7 +40,7 @@ Hand the two earlier “no” slips to another reader, followed by the one instr
 
 The two sheets give a witness you can hand to someone else. They agree on the short report, take the same next instruction, and require different answers. The example uses endorsements about a named use of one take. It says nothing about whether the performance felt the same to the two people.
 
-- **Lean 4 & study references:** [`DecisionMemory.lean`](../../../../../fm/lean/Aleph/0.3.5.0.2.DecisionMemory.lean) (`joint_loses_next_decision`) · [`ANA-003-GEN/docs/decision_memory/README.md`](../../ANA-003-GEN/docs/decision_memory/README.md)
+- **Lean 4 & study references:** `DecisionMemory.lean` (`../../../../../fm/lean/Aleph/0.3.5.0.2.DecisionMemory.lean`, historical path, not in current tree) (`joint_loses_next_decision`) · [`ANA-003-GEN/docs/decision_memory/README.md`](../../docs/gen/decision_memory/README.md)
 
 ---
 
@@ -80,7 +80,7 @@ Her new keep gets 3, so the next number becomes 4. Citing 0 is stale. Leave ever
 
 A keep on a different take gets its own row and uses the same next-number box. The Lean proof checks that for one filing the card accepts exactly what the full sheet accepts and ends up with the same retained entries (`accepts_iff_allowed`, `retain_advance`). Apply that step again for each filing (`equal_memory_preserves_future`). This is why equal cards agree on joint endorsement for any chosen take and use after **every finite list** of these moves (`stance_bits_lose_citation` shows that stance bits plus `nextId` alone still collide without the per-question keep numbers). The card can grow as new questions arrive. Recovering an old date or someone’s original words would be a different task.
 
-- **Lean 4 & study references:** [`DecisionMemory.lean`](../../../../../fm/lean/Aleph/0.3.5.0.2.DecisionMemory.lean) (`Memory`, `retain`, `accepts_iff_allowed`, `retain_advance`, `equal_memory_preserves_future`, `stance_bits_lose_citation`) · [`ANA-003-GEN/docs/decision_memory/README.md`](../../ANA-003-GEN/docs/decision_memory/README.md)
+- **Lean 4 & study references:** `DecisionMemory.lean` (`../../../../../fm/lean/Aleph/0.3.5.0.2.DecisionMemory.lean`, historical path, not in current tree) (`Memory`, `retain`, `accepts_iff_allowed`, `retain_advance`, `equal_memory_preserves_future`, `stance_bits_lose_citation`) · [`ANA-003-GEN/docs/decision_memory/README.md`](../../docs/gen/decision_memory/README.md)
 
 ---
 
@@ -122,7 +122,7 @@ In the recorded run the executor wrote once. A read of the target found the expe
 
 The original run records fifteen histories. The reference review replayed them and added B, the mismatched citation. Its five rounds used 35 fixture submissions. All the participants’ responses in those rounds were supplied as fixtures. Which record would you hand a partner who wanted to check B for themselves?
 
-- **Receipts & replay artifacts:** [`receipt.json` (original outcomes)](../../ANA-003-GEN/docs/decision_memory/receipt.json) · [`reference_review.json` (mismatched-citation receipt)](../../ANA-003-GEN/docs/decision_memory/reference_review.json) · [`decision_memory/README.md` (replay instructions)](../../ANA-003-GEN/docs/decision_memory/README.md)
+- **Receipts & replay artifacts:** [`receipt.json` (original outcomes)](../../docs/gen/decision_memory/receipt.json) · [`reference_review.json` (mismatched-citation receipt)](../../docs/gen/decision_memory/reference_review.json) · [`decision_memory/README.md` (replay instructions)](../../docs/gen/decision_memory/README.md)
 
 ---
 
@@ -131,13 +131,13 @@ The original run records fifteen histories. The reference review replayed them a
 `ANA-000-PREGEN` establishes the Pre-Genesis boundary before arithmetic, `S(n)`, `MSS-N`, `Genesis`, or `WDP` begins:
 
 1. **Containerless ground and wire notation (`01`):** Raw `<>` (`[0x3C, 0x3E]`), `pre_genesis.ebnf` (`6` productions, `3` starts, `40` conformance cases), and `supply_no_op` / `genesis_underivable` separate byte-level syntax from carriers and state transitions.
-2. **Experience reports, primitive difference, and cost boundaries (`02`–`04`):** Exercises `01`–`09`, `PrimDiff.lean`, and Transcripts `01`–`04` establish why compressed reports collide, why bare assertion fails on `Unit` without `Irrefl`, why `S2` symmetry requires observer anchoring (`D2`), why higher-cell fillings and time ordering enter only by explicit external declaration, and why `PreMssnListed` in [`fm/lean/Aleph/0.4.4.0.72.ListedHistorySummary.lean`](../../../../../fm/lean/Aleph/0.4.4.0.72.ListedHistorySummary.lean) (documented in [`../docs/pre_genesis_sources_and_listed_history.md`](../docs/pre_genesis_sources_and_listed_history.md)) reconstructs finite-list factors without classical choice. The package-local file is historical evidence of that body, not the active owner.
-3. **Mechanized Pre-Genesis bridge (`ANA000-GND-01..04`) and open `OWE-05`:** In [`../lean4/PreGenesisOwe05Bridge.lean`](../lean4/PreGenesisOwe05Bridge.lean) and [`../paper_claim_ledger.md`](../paper_claim_ledger.md), the running discriminating pair `(x, y)` (`pregenesis_running_pair`: `("<>", Bool, id)` vs. `("<>", Unit, fun _ => false)`) shows identical raw receipts `receive markBytes = some .mark` splitting on `Licensed` and `beginningBill`. Given explicit `Terms`, `inducedPtdRel` is isomorphic in `PtdRel` to `oneOcc` and `d2`, while **`OWE-05` remains explicitly `OPEN`**. A host-constructed `(X, report, UniqueFibers report)` does not discharge it. Closure still requires an explicitly licensed interpretation from the received inscription to the occurrence structure that preserves the required distinctions.
+2. **Experience reports, primitive difference, and cost boundaries (`02`–`04`):** Exercises `01`–`09`, `PrimDiff.lean`, and Transcripts `01`–`04` establish why compressed reports collide, why bare assertion fails on `Unit` without `Irrefl`, why `S2` symmetry requires observer anchoring (`D2`), why higher-cell fillings and time ordering enter only by explicit external declaration, and why `PreMssnListed` in `fm/lean/Aleph/0.4.4.0.72.ListedHistorySummary.lean` (historical path, retired/not in current tree) (documented in `../docs/pre_genesis_sources_and_listed_history.md` (historical path, retired/not in current tree)) reconstructs finite-list factors without classical choice. The package-local file is historical evidence of that body, not the active owner.
+3. **Mechanized Pre-Genesis bridge (`ANA000-GND-01..04`) and open `OWE-05`:** In [`../lean4/PreGenesisOwe05Bridge.lean`](../../../../fm/lean/Aleph/Core/0.1.PreGenesisBridge.lean) and `../paper_claim_ledger.md` (historical path, retired/not in current tree), the running discriminating pair `(x, y)` (`pregenesis_running_pair`: `("<>", Bool, id)` vs. `("<>", Unit, fun _ => false)`) shows identical raw receipts `receive markBytes = some .mark` splitting on `Licensed` and `beginningBill`. Given explicit `Terms`, `inducedPtdRel` is isomorphic in `PtdRel` to `oneOcc` and `d2`, while **`OWE-05` remains explicitly `OPEN`**. A host-constructed `(X, report, UniqueFibers report)` does not discharge it. Closure still requires an explicitly licensed interpretation from the received inscription to the occurrence structure that preserves the required distinctions.
 4. **Downstream Cosmos sequence:**
-   - **[`ANA-001-SN`](../../ANA-001-SN/paper.md):** Introduces `S(n)`, the initial-entry transition from an empty expression carrier to an inhabited stage (`empty_expr_no_lawful_lift_to_unit`), and `sn.ebnf`.
-   - **[`ANA-002-MSSN`](../../ANA-002-MSSN/paper.md):** Minimal Symbol Systems (`MSS-N`), normal forms, and finite-state rewriting.
-   - **[`ANA-003-GEN`](../../ANA-003-GEN/paper.md):** Genesis (`supply(<>)`, `Sigma36`, `<a->b>`), `Unpointed` decision memory (`decision_memory/`), and `Genesis` contact/bypass models.
-   - **[`ANA-004-WDP`](../../ANA-004-WDP/README.md):** The Witnessed Difference Programme (`WDP`), carrying the discriminating pair `(x, y)` and explicit `Terms` discipline across the 9-layer CODA stack.
+   - **[`ANA-001-SN`](../../paper.md):** Introduces `S(n)`, the initial-entry transition from an empty expression carrier to an inhabited stage (`empty_expr_no_lawful_lift_to_unit`), and `sn.ebnf`.
+   - **[`ANA-002-MSSN`](../../paper.md):** Minimal Symbol Systems (`MSS-N`), normal forms, and finite-state rewriting.
+   - **[`ANA-003-GEN`](../../paper.md):** Genesis (`supply(<>)`, `Sigma36`, `<a->b>`), `Unpointed` decision memory (`decision_memory/`), and `Genesis` contact/bypass models.
+   - **`ANA-004-WDP` (`../../ANA-004-WDP/README.md`, historical path, not in current tree):** The Witnessed Difference Programme (`WDP`), carrying the discriminating pair `(x, y)` and explicit `Terms` discipline across the 9-layer CODA stack.
 
 ---
 
@@ -150,4 +150,4 @@ The original run records fifteen histories. The reference review replayed them a
 
 ---
 
-[Previous: Chapter 04 — Cost Metrics, Simplicial Scaling, and Metatheory](04_cost_metrics_scaling_and_metatheory.md) · [Index](README.md) · [Pre-Genesis teaching record](../docs/pre_genesis_teaching.md)
+[Previous: Chapter 04 — Cost Metrics, Simplicial Scaling, and Metatheory](04_cost_metrics_scaling_and_metatheory.md) · [Index](README.md) · Pre-Genesis teaching record (`../docs/pre_genesis_teaching.md`, historical path, not in current tree)

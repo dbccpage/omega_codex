@@ -30,4 +30,4 @@ Leave the old colors and old moves in place. Give the fourth card any color and 
 
 The model supplies the cards, liveness, observer, demand and move. The proof checks what those terms permit. It leaves open how any physical system acquires a move or performs a refinement.
 
-[Promoted seed](../../../../lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean) · [Repair and extension theorems](../../../../lean4/OmegaCodexEschaton/ClosureContinuation.lean) · [Seed audit](primitives__omega_codex_eschaton__verification__three_point_map_invalidation.json) · [Repair audit](primitives__omega_codex_eschaton__verification__closure_continuation.json)
+Promoted seed (`../../../../lean4/OmegaCodexEschaton/ThreePointMapInvalidation.lean`, historical path, not in current tree) · Repair and extension theorems (`../../../../lean4/OmegaCodexEschaton/ClosureContinuation.lean`, historical path, not in current tree) · Seed audit (`primitives__omega_codex_eschaton__verification__three_point_map_invalidation.json`, historical path, not in current tree) · Repair audit (`primitives__omega_codex_eschaton__verification__closure_continuation.json`, historical path, not in current tree)

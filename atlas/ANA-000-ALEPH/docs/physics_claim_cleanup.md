@@ -4,7 +4,7 @@ AuthorityEffect: None. Review date: 2026-10-08 (America/New_York).
 
 > Historical record: the commands and outcomes below describe the October 8 cleanup.
 > Subsequent manuscript consolidation and October 9 checks are recorded in
-> [publication_review.md](publication_review.md). Earlier verification limits are
+> `publication_review.md` (historical path, retired/not in current tree). Earlier verification limits are
 > not current failure claims.
 
 Initial review baseline: `bf0dde5a93a9b9ffeca2dfc592584a4530c1ab0f`.
@@ -23,7 +23,7 @@ claims. A passing fixture, SQL comparison or Lean elaboration proves only its
 stated proposition. A continuum disclaimer does not repair a false finite-model
 claim.
 
-The [file manifest](physics_claim_cleanup_manifest.json) records all 16 deleted
+The file manifest (`physics_claim_cleanup_manifest.json`, historical path, not in current tree) records all 16 deleted
 files and the reason for each. Four additional path changes preserve or replace
 retained finite examples; they are listed separately from removals.
 
@@ -102,9 +102,9 @@ use `000_mssn` as the mathematical backbone before consolidating them.
 Run from this MSS-N directory:
 
 ```sh
-python -m pytest code/tests/test_physics_claim_regressions.py domains/physics/tests domains/ansi_sql/tests/test_nonabelian_anyon_bisimulation.py domains/ansi_sql/tests/test_honeycomb_flux.py -q -k 'not lean and not full_nonabelian'
+python -m pytest code/tests/test_physics_claim_regressions.py (historical path, retired/not in current tree) domains/physics/tests domains/ansi_sql/tests/test_nonabelian_anyon_bisimulation.py domains/ansi_sql/tests/test_honeycomb_flux.py -q -k 'not lean and not full_nonabelian'
 python -m pytest domains/cosmology_astrophysics/tests -q
-cargo test --manifest-path code/rust/Cargo.toml
+cargo test --manifest-path code/rust/Cargo.toml (historical path, retired/not in current tree)
 ```
 
 Results: **82 Python tests passed**, with four Lean-dependent checks deselected;

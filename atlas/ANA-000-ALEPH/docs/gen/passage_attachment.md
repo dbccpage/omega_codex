@@ -38,4 +38,4 @@ Choosing the parent matters. On the three-vertex path, attaching a fourth vertex
 
 A reader can resolve a demand on the two dots already present. To obtain an exact increase in the graph, this model supplies an attachment rule **and** an instance of its execution. The Lean relation records both the parent and the terms of that step. The origin of the first witnessed pair is still open.
 
-[Lean trace proof](../../../../lean4/OmegaCodexEschaton/PassageAttachment.lean) · [Compiler receipt](primitives__omega_codex_eschaton__verification__passage_attachment.json) · [Local readers and capacity](primitives__omega_codex_eschaton__window_capacity.md)
+Lean trace proof (`../../../../lean4/OmegaCodexEschaton/PassageAttachment.lean`, historical path, not in current tree) · Compiler receipt (`primitives__omega_codex_eschaton__verification__passage_attachment.json`, historical path, not in current tree) · Local readers and capacity (`primitives__omega_codex_eschaton__window_capacity.md`, historical path, not in current tree)

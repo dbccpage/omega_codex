@@ -1,6 +1,6 @@
 # From Lean expressions to One
 
-The contract is [AlephCore/AlephIR.lean](../atlas/ANA-000-ALEPH/lean4/AlephCore/AlephIR.lean).
+The contract is [AlephCore/AlephIR.lean](../../../fm/lean/Aleph/Core/1.2.AlephIR.lean).
 The executable rewrite replaces each normalized type or body subtree by a reference to
 a single production with its tag, scalar payload and ordered child references.
 Expansion inverts this rewrite. SQLite indexes the productions. A standalone pack

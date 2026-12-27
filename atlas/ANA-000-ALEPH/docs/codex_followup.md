@@ -2,7 +2,7 @@
 
 AuthorityEffect: None.
 
-The [follow-up receipt](evidence/receipt.v2.json) records the original draft
+The follow-up receipt (`evidence/receipt.v2.json`, historical path, not in current tree) records the original draft
 build reproduction, the follow-up build, the Lean differential and mutation
 runs, and the declaration axiom census.
 
@@ -26,5 +26,5 @@ The axiom census covers explicit public source declarations in the three
 last-literal modules, including all 74 declarations listed as pending in
 the original receipt. The original reference-only sweep and the earlier
 failed elaboration retain their own evidence. The failed
-[Lean elaboration log](evidence/superseded/llr_laws2_contains_sorry_ax.txt)
+Lean elaboration log (`evidence/superseded/llr_laws2_contains_sorry_ax.txt`, historical path, not in current tree)
 is superseded.

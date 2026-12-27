@@ -39,7 +39,7 @@ class ToricSurfaceCodeBisimulationBridge:
         self.evaluator.build_torus_lattice(L=L)
 
     def verify_lean4_kernel(self) -> bool:
-        """Verifies that lean4/toric_surface_code_core.lean elaborates cleanly."""
+        """Verifies that lean4/toric_surface_code_core.lean elaborates cleanly. (historical path, retired/not in current tree)"""
         lean_path = (
             Path(__file__).resolve().parent.parent / "lean4" / "toric_surface_code_core.lean"
         )

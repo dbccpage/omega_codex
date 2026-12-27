@@ -38,4 +38,4 @@ The open Paper 0 record asks for more than one of these finite examples. It reta
 
 **Teach-back.** What did the counter add to the record? Which two windows would you present to disprove a proposed decoder? Does a mathematical decoder tell you how anyone obtained its input?
 
-[Maintained proof](../../../../lean4/OmegaCodexEschaton/ReportCollision.lean) · [Frozen models](../../../../lean4/OmegaCodexEschaton/ReportCollisionCompat.lean) · [Native audit](primitives__omega_codex_eschaton__verification__report_collision.json) · [Comparison audit](primitives__omega_codex_eschaton__verification__report_collision_compat.json)
+Maintained proof (`../../../../lean4/OmegaCodexEschaton/ReportCollision.lean`, historical path, not in current tree) · Frozen models (`../../../../lean4/OmegaCodexEschaton/ReportCollisionCompat.lean`, historical path, not in current tree) · Native audit (`primitives__omega_codex_eschaton__verification__report_collision.json`, historical path, not in current tree) · Comparison audit (`primitives__omega_codex_eschaton__verification__report_collision_compat.json`, historical path, not in current tree)

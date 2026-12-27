@@ -10,17 +10,29 @@
 //!   13 = budget_exhausted
 //!   2  = usage error or infrastructure EngineError
 
-use aleph_ir::expr::{analyze_jsonl, verify_witness, Budget};
-use aleph_ir::outcome::{
-    EngineEnvelope, EngineError, MathematicalOutcome, ObstructionWitness,
-};
-use aleph_ir::store::{
+use aleph_ir::application::compress_op::{run_compress, run_compress_raw};
+use aleph_ir::application::corpus_ops::{
     analyze_families, backfill_deps_and_sigs, ingest_jsonl, inspect_declaration,
-    query_declarations, query_deps_scoped, IngestConfig, QueryFilter,
+    query_declarations, query_deps_scoped,
 };
-use aleph_ir::inventory::{
-    canon_module, decide_artifact_reuse, fingerprint_dependencies, inventory_tree,
-    FingerprintNode, ReuseInputs,
+use aleph_ir::application::dag_ops::{analyze_jsonl, verify_witness};
+use aleph_ir::application::detect_op::{run_detect, DetectOptions};
+use aleph_ir::application::generalize_op::{
+    extract_pair, run_anti_unify, run_anti_unify_batch, run_canonical_condition,
+    run_index_conditions, run_query_conditions, run_transport_cert,
+};
+use aleph_ir::application::inventory_ops::inventory_tree;
+use aleph_ir::domain::compress::CompressInput;
+use aleph_ir::domain::expr::Budget;
+use aleph_ir::domain::generalize::{
+    anti_unify, canonical_condition, transport_certificate, AntiUnifyOutcome,
+};
+use aleph_ir::domain::inventory::{
+    canon_module, decide_artifact_reuse, fingerprint_dependencies, FingerprintNode, ReuseInputs,
+};
+use aleph_ir::domain::ir_keys::{IngestConfig, QueryFilter};
+use aleph_ir::outcome::{
+    EngineEnvelope, EngineError, MathematicalOutcome, ObstructionWitness, PartialReceipt,
 };
 use aleph_ir::{display_class_count, stable_class_count, witness_paths};
 use serde_json::json;
@@ -29,16 +41,34 @@ use std::io::{self, BufReader};
 use std::path::PathBuf;
 use std::process::ExitCode;
 
-fn emit_json<T: serde::Serialize>(value: &T) {
-    println!(
-        "{}",
-        serde_json::to_string(value).expect("response serialization is infallible")
-    );
+fn emit_json<T: serde::Serialize>(value: &T) -> bool {
+    match serde_json::to_string(value) {
+        Ok(s) => {
+            println!("{s}");
+            true
+        }
+        Err(e) => {
+            let fallback = json!({
+                "schema": aleph_ir::outcome::ENGINE_RESULT_SCHEMA,
+                "authority_effect": aleph_ir::outcome::AUTHORITY_EFFECT,
+                "error": {
+                    "code": "serialization-error",
+                    "detail": e.to_string(),
+                },
+            });
+            if let Ok(err_str) = serde_json::to_string(&fallback) {
+                println!("{err_str}");
+            } else {
+                eprintln!("serialization-error: {e}");
+            }
+            false
+        }
+    }
 }
 
 fn emit_error(code: &str, detail: impl Into<String>) -> ExitCode {
     let err = EngineError::new(code, detail);
-    emit_json(&json!({
+    let _ = emit_json(&json!({
         "schema": aleph_ir::outcome::ENGINE_RESULT_SCHEMA,
         "authority_effect": aleph_ir::outcome::AUTHORITY_EFFECT,
         "error": err,
@@ -63,15 +93,36 @@ fn parse_str_flag(flag: &str, val: Option<&String>) -> Result<String, ExitCode> 
         .ok_or_else(|| emit_error("usage", format!("missing value for {flag}")))
 }
 
+fn parse_bool_flag(flag: &str, val: Option<&String>) -> Result<bool, ExitCode> {
+    let raw = val.ok_or_else(|| emit_error("usage", format!("missing value for {flag}")))?;
+    match raw.as_str() {
+        "true" | "1" => Ok(true),
+        "false" | "0" => Ok(false),
+        _ => Err(emit_error(
+            "usage",
+            format!("invalid boolean for {flag}: {raw}"),
+        )),
+    }
+}
+
+fn parse_f64_flag(flag: &str, val: Option<&String>) -> Result<f64, ExitCode> {
+    let raw = val.ok_or_else(|| emit_error("usage", format!("missing value for {flag}")))?;
+    raw.parse::<f64>()
+        .map_err(|e| emit_error("usage", format!("invalid float for {flag}: {e}")))
+}
+
 fn emit_result<T: serde::Serialize>(result: aleph_ir::outcome::EngineResult<T>) -> ExitCode {
     match result {
         Ok(outcome) => {
             let exit = outcome.exit_code() as u8;
-            emit_json(&EngineEnvelope::wrap(outcome));
-            ExitCode::from(exit)
+            if emit_json(&EngineEnvelope::wrap(outcome)) {
+                ExitCode::from(exit)
+            } else {
+                ExitCode::from(2)
+            }
         }
         Err(err) => {
-            emit_json(&json!({
+            let _ = emit_json(&json!({
                 "schema": aleph_ir::outcome::ENGINE_RESULT_SCHEMA,
                 "authority_effect": aleph_ir::outcome::AUTHORITY_EFFECT,
                 "error": err,
@@ -750,8 +801,11 @@ fn run_component_witness() -> ExitCode {
     });
     let outcome = MathematicalOutcome::Accepted(payload);
     let exit = outcome.exit_code() as u8;
-    emit_json(&EngineEnvelope::wrap(outcome));
-    ExitCode::from(exit)
+    if emit_json(&EngineEnvelope::wrap(outcome)) {
+        ExitCode::from(exit)
+    } else {
+        ExitCode::from(2)
+    }
 }
 
 fn read_json_input(path: &str) -> Result<serde_json::Value, ExitCode> {
@@ -773,8 +827,11 @@ fn run_inventory(args: &[String]) -> ExitCode {
     match args.first().map(String::as_str) {
         Some("canon") => {
             let names: Vec<String> = args[1..].iter().map(|n| canon_module(n)).collect();
-            emit_json(&json!({ "canon": names }));
-            ExitCode::from(0)
+            if emit_json(&json!({ "canon": names })) {
+                ExitCode::from(0)
+            } else {
+                ExitCode::from(2)
+            }
         }
         Some("fingerprint") => {
             let mut input: Option<String> = None;
@@ -806,8 +863,16 @@ fn run_inventory(args: &[String]) -> ExitCode {
                         return emit_error("usage", format!("invalid fingerprint nodes: {e}"))
                     }
                 };
-            emit_json(&fingerprint_dependencies(&nodes));
-            ExitCode::from(0)
+            match fingerprint_dependencies(&nodes) {
+                Ok(result) => {
+                    if emit_json(&result) {
+                        ExitCode::from(0)
+                    } else {
+                        ExitCode::from(2)
+                    }
+                }
+                Err(err) => emit_error(&err.code, err.detail),
+            }
         }
         Some("reuse") => {
             let mut input: Option<String> = None;
@@ -836,8 +901,16 @@ fn run_inventory(args: &[String]) -> ExitCode {
                 Ok(n) => n,
                 Err(e) => return emit_error("usage", format!("invalid reuse inputs: {e}")),
             };
-            emit_json(&decide_artifact_reuse(&inputs));
-            ExitCode::from(0)
+            match decide_artifact_reuse(&inputs) {
+                Ok(decision) => {
+                    if emit_json(&decision) {
+                        ExitCode::from(0)
+                    } else {
+                        ExitCode::from(2)
+                    }
+                }
+                Err(reason) => emit_error(&reason.code, reason.detail),
+            }
         }
         Some("tree") => {
             let mut repo = PathBuf::from(".");
@@ -875,10 +948,13 @@ fn run_inventory(args: &[String]) -> ExitCode {
             };
             match inventory_tree(&repo, &revision, &out, &prefixes) {
                 Ok(summary) => {
-                    emit_json(&summary);
-                    ExitCode::from(0)
+                    if emit_json(&summary) {
+                        ExitCode::from(0)
+                    } else {
+                        ExitCode::from(2)
+                    }
                 }
-                Err(detail) => emit_error("inventory-tree", detail),
+                Err(err) => emit_error(&err.code, err.detail),
             }
         }
         _ => emit_error(
@@ -886,6 +962,555 @@ fn run_inventory(args: &[String]) -> ExitCode {
             "usage: aleph-ir inventory <canon|fingerprint|reuse|tree> [args...]",
         ),
     }
+}
+
+fn read_json_inline_or_path(raw: &str) -> Result<serde_json::Value, ExitCode> {
+    let trimmed = raw.trim();
+    if trimmed == "-" {
+        return read_json_input("-");
+    }
+    if trimmed.starts_with('[') || trimmed.starts_with('{') {
+        if let Ok(val) = serde_json::from_str::<serde_json::Value>(trimmed) {
+            return Ok(val);
+        }
+    }
+    read_json_input(raw)
+}
+
+fn run_generalize(args: &[String]) -> ExitCode {
+    let mut mode = "anti-unify".to_owned();
+    let mut pair_file: Option<String> = None;
+    let mut left_json: Option<String> = None;
+    let mut right_json: Option<String> = None;
+    let mut batch: Option<String> = None;
+    let mut bijective_holes = false;
+    let mut max_holes: Option<usize> = None;
+    let mut input: Option<String> = None;
+    let mut universes: usize = 0;
+    let mut db: Option<String> = None;
+    let mut kind: Option<String> = None;
+    let mut name: Option<String> = None;
+    let mut raw = false;
+
+    let mut i = 0;
+    while i < args.len() {
+        match args[i].as_str() {
+            "--mode" => {
+                match parse_str_flag("--mode", args.get(i + 1)) {
+                    Ok(v) => mode = v,
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--pair-file" => {
+                match parse_str_flag("--pair-file", args.get(i + 1)) {
+                    Ok(v) => pair_file = Some(v),
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--left-json" => {
+                match parse_str_flag("--left-json", args.get(i + 1)) {
+                    Ok(v) => left_json = Some(v),
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--right-json" => {
+                match parse_str_flag("--right-json", args.get(i + 1)) {
+                    Ok(v) => right_json = Some(v),
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--batch" => {
+                match parse_str_flag("--batch", args.get(i + 1)) {
+                    Ok(v) => batch = Some(v),
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--bijective-holes" => {
+                bijective_holes = true;
+                i += 1;
+            }
+            "--max-holes" => {
+                match parse_usize_flag("--max-holes", args.get(i + 1)) {
+                    Ok(v) => max_holes = Some(v),
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--input" => {
+                match parse_str_flag("--input", args.get(i + 1)) {
+                    Ok(v) => input = Some(v),
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--universes" => {
+                match parse_usize_flag("--universes", args.get(i + 1)) {
+                    Ok(v) => universes = v,
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--db" => {
+                match parse_str_flag("--db", args.get(i + 1)) {
+                    Ok(v) => db = Some(v),
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--kind" => {
+                match parse_str_flag("--kind", args.get(i + 1)) {
+                    Ok(v) => kind = Some(v),
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--name" => {
+                match parse_str_flag("--name", args.get(i + 1)) {
+                    Ok(v) => name = Some(v),
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--raw" => {
+                raw = true;
+                i += 1;
+            }
+            other => return emit_error("usage", format!("unknown flag: {other}")),
+        }
+    }
+
+    match mode.as_str() {
+        "anti-unify" => {
+            if let Some(batch_path) = batch {
+                let res = if batch_path == "-" {
+                    let stdin = io::stdin();
+                    run_anti_unify_batch(BufReader::new(stdin.lock()), bijective_holes, max_holes)
+                } else {
+                    match File::open(&batch_path) {
+                        Ok(f) => run_anti_unify_batch(BufReader::new(f), bijective_holes, max_holes),
+                        Err(e) => Err(EngineError::new("io-error", format!("{batch_path}: {e}"))),
+                    }
+                };
+                if raw {
+                    return match res {
+                        Ok(MathematicalOutcome::Accepted(list)) => {
+                            if emit_json(&list) {
+                                ExitCode::from(0)
+                            } else {
+                                ExitCode::from(2)
+                            }
+                        }
+                        other => emit_result(other),
+                    };
+                }
+                return emit_result(res);
+            }
+
+            let (left, right) = if let Some(pfile) = pair_file {
+                let val = match read_json_input(&pfile) {
+                    Ok(v) => v,
+                    Err(c) => return c,
+                };
+                match extract_pair(&val) {
+                    Ok(p) => p,
+                    Err(e) => return emit_error(&e.code, e.detail),
+                }
+            } else if let (Some(l_raw), Some(r_raw)) = (left_json, right_json) {
+                let l = match serde_json::from_str::<serde_json::Value>(&l_raw) {
+                    Ok(v) => v,
+                    Err(e) => return emit_error("malformed-json", format!("--left-json: {e}")),
+                };
+                let r = match serde_json::from_str::<serde_json::Value>(&r_raw) {
+                    Ok(v) => v,
+                    Err(e) => return emit_error("malformed-json", format!("--right-json: {e}")),
+                };
+                (l, r)
+            } else {
+                return emit_error(
+                    "usage",
+                    "usage: aleph-ir generalize --mode anti-unify (--pair-file P | --left-json L --right-json R | --batch B)",
+                );
+            };
+
+            if raw {
+                return match anti_unify(&left, &right, bijective_holes, max_holes) {
+                    Ok(AntiUnifyOutcome::Complete(res)) => {
+                        if emit_json(&res) {
+                            ExitCode::from(0)
+                        } else {
+                            ExitCode::from(2)
+                        }
+                    }
+                    Ok(AntiUnifyOutcome::BudgetExhausted { holes_allocated }) => {
+                        emit_result::<serde_json::Value>(Ok(MathematicalOutcome::BudgetExhausted(
+                            PartialReceipt {
+                                budget_kind: "max_holes".to_owned(),
+                                limit: max_holes.unwrap_or(0) as u64,
+                                counted_as: "holes_allocated".to_owned(),
+                                declarations_processed: 0,
+                                total_expr_nodes: holes_allocated,
+                                unique_dag_nodes: holes_allocated,
+                                input_bytes_read: 0,
+                                elapsed_ms: 0,
+                            },
+                        )))
+                    }
+                    Err(e) => emit_error(&e.code, e.detail),
+                };
+            }
+
+            emit_result(run_anti_unify(&left, &right, bijective_holes, max_holes))
+        }
+        "canonical-condition" => {
+            let tree = if let Some(raw_in) = input.or(left_json) {
+                match read_json_inline_or_path(&raw_in) {
+                    Ok(v) => v,
+                    Err(c) => return c,
+                }
+            } else {
+                return emit_error(
+                    "usage",
+                    "usage: aleph-ir generalize --mode canonical-condition --input <JSON|PATH> [--universes N]",
+                );
+            };
+            if raw {
+                return match canonical_condition(&tree, universes) {
+                    Ok(cond) => {
+                        if emit_json(&cond) {
+                            ExitCode::from(0)
+                        } else {
+                            ExitCode::from(2)
+                        }
+                    }
+                    Err(reason) => {
+                        if emit_json(&json!({ "status": "unsupported", "reason": reason.detail })) {
+                            ExitCode::from(0)
+                        } else {
+                            ExitCode::from(2)
+                        }
+                    }
+                };
+            }
+            emit_result(run_canonical_condition(&tree, universes))
+        }
+        "transport-cert" => {
+            let (left, right) = if let Some(pfile) = pair_file {
+                let val = match read_json_input(&pfile) {
+                    Ok(v) => v,
+                    Err(c) => return c,
+                };
+                match extract_pair(&val) {
+                    Ok(p) => p,
+                    Err(e) => return emit_error(&e.code, e.detail),
+                }
+            } else if let (Some(l_raw), Some(r_raw)) = (left_json, right_json) {
+                let l = match read_json_inline_or_path(&l_raw) {
+                    Ok(v) => v,
+                    Err(c) => return c,
+                };
+                let r = match read_json_inline_or_path(&r_raw) {
+                    Ok(v) => v,
+                    Err(c) => return c,
+                };
+                (l, r)
+            } else {
+                return emit_error(
+                    "usage",
+                    "usage: aleph-ir generalize --mode transport-cert (--pair-file P | --left-json L --right-json R)",
+                );
+            };
+            if raw {
+                return match transport_certificate(&left, &right) {
+                    Ok(cert) => {
+                        if emit_json(&cert) {
+                            ExitCode::from(0)
+                        } else {
+                            ExitCode::from(2)
+                        }
+                    }
+                    Err(reason) => {
+                        if emit_json(&json!({ "status": "unsupported", "reason": reason.detail })) {
+                            ExitCode::from(0)
+                        } else {
+                            ExitCode::from(2)
+                        }
+                    }
+                };
+            }
+            emit_result(run_transport_cert(&left, &right))
+        }
+        "index-conditions" => {
+            let Some(db_path) = db else {
+                return emit_error(
+                    "usage",
+                    "usage: aleph-ir generalize --mode index-conditions --db <path.sqlite>",
+                );
+            };
+            emit_result(run_index_conditions(&PathBuf::from(db_path)))
+        }
+        "query-conditions" => {
+            let (Some(db_path), Some(qkind), Some(qname)) = (db, kind, name) else {
+                return emit_error(
+                    "usage",
+                    "usage: aleph-ir generalize --mode query-conditions --db <path.sqlite> --kind <KIND> --name <NAME>",
+                );
+            };
+            emit_result(run_query_conditions(&PathBuf::from(db_path), &qkind, &qname))
+        }
+        other => emit_error("usage", format!("unknown generalize --mode: {other}")),
+    }
+}
+
+fn run_detect_cmd(args: &[String]) -> ExitCode {
+    let mut input: Option<String> = None;
+    let mut mode = "cross".to_owned();
+    let mut max_pairs_per_bucket: Option<usize> = None;
+    let mut max_scores: Option<usize> = None;
+    let mut max_postings: Option<usize> = None;
+    let mut aliases: Option<PathBuf> = None;
+    let mut max_rare_df: usize = 4;
+    let mut out_path: Option<PathBuf> = None;
+    let mut raw = false;
+
+    let mut i = 0;
+    while i < args.len() {
+        match args[i].as_str() {
+            "--mode" => {
+                match parse_str_flag("--mode", args.get(i + 1)) {
+                    Ok(v) => mode = v,
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--max-pairs-per-bucket" => {
+                match parse_usize_flag("--max-pairs-per-bucket", args.get(i + 1)) {
+                    Ok(v) => max_pairs_per_bucket = Some(v),
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--max-scores" => {
+                match parse_usize_flag("--max-scores", args.get(i + 1)) {
+                    Ok(v) => max_scores = Some(v),
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--max-postings" => {
+                match parse_usize_flag("--max-postings", args.get(i + 1)) {
+                    Ok(v) => max_postings = Some(v),
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--aliases" => {
+                match parse_str_flag("--aliases", args.get(i + 1)) {
+                    Ok(v) => aliases = Some(PathBuf::from(v)),
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--max-rare-df" => {
+                match parse_usize_flag("--max-rare-df", args.get(i + 1)) {
+                    Ok(v) => max_rare_df = v,
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--out" => {
+                match parse_str_flag("--out", args.get(i + 1)) {
+                    Ok(v) => out_path = Some(PathBuf::from(v)),
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--input" => {
+                match parse_str_flag("--input", args.get(i + 1)) {
+                    Ok(v) => input = Some(v),
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--raw" => {
+                raw = true;
+                i += 1;
+            }
+            other if other.starts_with('-') && other != "-" => {
+                return emit_error("usage", format!("unknown flag: {other}"));
+            }
+            path => {
+                if input.is_some() {
+                    return emit_error("usage", "expected at most one input path");
+                }
+                input = Some(path.to_owned());
+                i += 1;
+            }
+        }
+    }
+
+    let Some(path) = input else {
+        return emit_error(
+            "usage",
+            "usage: aleph-ir detect <input.jsonl-or--> [--mode cross|within|all] [--max-pairs-per-bucket N] [--max-scores N] [--max-postings N] [--aliases PATH] [--max-rare-df N] [--out PATH] [--raw]",
+        );
+    };
+
+    let opts = DetectOptions {
+        mode: &mode,
+        max_pairs_per_bucket,
+        max_scores,
+        max_postings,
+        aliases_path: aliases.as_deref(),
+        max_rare_df,
+    };
+
+    let result = if path == "-" {
+        let stdin = io::stdin();
+        run_detect(BufReader::new(stdin.lock()), &opts)
+    } else {
+        match File::open(&path) {
+            Ok(file) => run_detect(BufReader::new(file), &opts),
+            Err(e) => Err(EngineError::new("io-error", format!("{path}: {e}"))),
+        }
+    };
+
+    let payload = match result {
+        Ok(MathematicalOutcome::Accepted(p)) => p,
+        other => return emit_result(other),
+    };
+
+    if let Some(ref dest) = out_path {
+        match serde_json::to_string_pretty(&payload) {
+            Ok(mut text) => {
+                text.push('\n');
+                if let Err(e) = std::fs::write(dest, text) {
+                    return emit_error("io-error", format!("{}: {e}", dest.display()));
+                }
+            }
+            Err(e) => return emit_error("serialization-error", e.to_string()),
+        }
+        if raw {
+            return ExitCode::from(0);
+        }
+    }
+
+    if raw {
+        match serde_json::to_string_pretty(&payload) {
+            Ok(text) => {
+                println!("{text}");
+                ExitCode::from(0)
+            }
+            Err(e) => emit_error("serialization-error", e.to_string()),
+        }
+    } else {
+        emit_result(Ok(MathematicalOutcome::Accepted(payload)))
+    }
+}
+
+fn run_compress_cmd(args: &[String]) -> ExitCode {
+    let mut input_path: Option<String> = None;
+    let mut allow_repair: Option<bool> = None;
+    let mut cost_budget: Option<f64> = None;
+    let mut missing_policy: Option<String> = None;
+    let mut strict_budget = false;
+    let mut raw = false;
+
+    let mut i = 0;
+    while i < args.len() {
+        match args[i].as_str() {
+            "--input" => {
+                match parse_str_flag("--input", args.get(i + 1)) {
+                    Ok(v) => input_path = Some(v),
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--allow-repair" => {
+                match parse_bool_flag("--allow-repair", args.get(i + 1)) {
+                    Ok(v) => allow_repair = Some(v),
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--cost-budget" => {
+                match parse_f64_flag("--cost-budget", args.get(i + 1)) {
+                    Ok(v) => cost_budget = Some(v),
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--missing-policy" => {
+                match parse_str_flag("--missing-policy", args.get(i + 1)) {
+                    Ok(v) => missing_policy = Some(v),
+                    Err(c) => return c,
+                }
+                i += 2;
+            }
+            "--strict-budget" => {
+                strict_budget = true;
+                i += 1;
+            }
+            "--raw" => {
+                raw = true;
+                i += 1;
+            }
+            other if other.starts_with('-') && other != "-" => {
+                return emit_error("usage", format!("unknown flag: {other}"));
+            }
+            path => {
+                if input_path.is_some() {
+                    return emit_error("usage", "expected at most one input path");
+                }
+                input_path = Some(path.to_owned());
+                i += 1;
+            }
+        }
+    }
+
+    let Some(path) = input_path else {
+        return emit_error(
+            "usage",
+            "usage: aleph-ir compress --input <path-or--> [--allow-repair true|false] [--cost-budget N] [--missing-policy reject|self_loop|unresolved] [--strict-budget] [--raw]",
+        );
+    };
+
+    let val = match read_json_input(&path) {
+        Ok(v) => v,
+        Err(c) => return c,
+    };
+    let mut cfg: CompressInput = match serde_json::from_value(val) {
+        Ok(c) => c,
+        Err(e) => return emit_error("malformed-input", format!("invalid compress input: {e}")),
+    };
+    if let Some(ar) = allow_repair {
+        cfg.allow_repair = ar;
+    }
+    if let Some(cb) = cost_budget {
+        cfg.cost_budget = Some(cb);
+    }
+    if let Some(mp) = missing_policy {
+        cfg.missing_policy = mp;
+    }
+
+    if raw {
+        return match run_compress_raw(&cfg) {
+            Ok(receipt) => {
+                if emit_json(&receipt) {
+                    ExitCode::from(0)
+                } else {
+                    ExitCode::from(2)
+                }
+            }
+            Err(e) => emit_error(&e.code, e.detail),
+        };
+    }
+
+    emit_result(run_compress(&cfg, strict_budget))
 }
 
 fn main() -> ExitCode {
@@ -901,9 +1526,12 @@ fn main() -> ExitCode {
         Some("deps") => run_deps(&args[1..]),
         Some("component-witness") => run_component_witness(),
         Some("inventory") => run_inventory(&args[1..]),
+        Some("generalize") => run_generalize(&args[1..]),
+        Some("detect") => run_detect_cmd(&args[1..]),
+        Some("compress") => run_compress_cmd(&args[1..]),
         _ => emit_error(
             "usage",
-            "usage: aleph-ir <dag-stats|verify-witness|ingest|query|inspect|analyze-families|backfill|deps|component-witness|inventory> [args...]",
+            "usage: aleph-ir <dag-stats|verify-witness|ingest|query|inspect|analyze-families|backfill|deps|component-witness|inventory|generalize|detect|compress> [args...]",
         ),
     }
 }

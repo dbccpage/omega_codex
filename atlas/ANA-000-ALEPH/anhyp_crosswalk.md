@@ -15,7 +15,7 @@ only and is fenced as such in the ledger.
 | Tree | Files | Content |
 |---|---|---|
 | `anhypostatic_calculus/` | 7 files, 336,346 B, all Markdown | `v000` Round 1 (88,717 B), `v001` Round 2 (93,797 B), `v002` Round 3 (41,178 B), `v003` Round 4 (18,534 B), `v004` Round 5a (34,510 B), `v005` Round 5b (21,574 B), `v006` Round 6 (38,036 B). Each file = prompt + one model response (DeepSeek Flash / Fugu Max V2). No Lean, no code. |
-| `ANA-000-ALEPH/` | 597 files, 9,792,514 B | 206 md, 155 py, 88 svg, 56 lean (1,419,741 B), 29 json, 24 rs, 14 sql, misc. Subtrees: `levels/` 209, `docs/` 152, `code/` 92, `images/` 88, `lean4/` 43, top-level 9, `archive_historical/` 4. |
+| `ANA-000-ALEPH/` | 597 files at 2026-12-25 snapshot (pre-M4) | 206 md, 155 py, 88 svg, 56 lean (1,419,741 B), 29 json, 24 rs, 14 sql, misc. Historical subtrees at that snapshot: `levels/` 209, `docs/` 152, `code/` 92 (retired 2026-12-27; consolidated into `src/aleph` & `src/alephir`), `images/` 88, `lean4/` 43 (retired 2026-12-27; consolidated into `fm/lean/Aleph/Core/`), top-level 9, `archive_historical/` 4. |
 
 ## What ANA-000 already had (Rounds 1–4)
 

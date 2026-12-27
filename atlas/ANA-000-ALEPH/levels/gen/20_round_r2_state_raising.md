@@ -24,9 +24,9 @@ last_verified: 2026-10-11
 
 **Pin:** `dbccpage/H3V7N5QF` at `5d9488324ce976817987bd83a28d901371cfc073`.
 
-**Package:** [`genesis_ongoing`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md).
+**Package:** `genesis_ongoing` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree).
 
-![Level 20: H2 raising, scored on derivation 23](../_images/genesis_ongoing_20_round_r2_state_raising.svg)
+![Level 20: H2 raising, scored on derivation 23](../../images/gen/genesis_ongoing_20_round_r2_state_raising.svg)
 
 The drawing `genesis_ongoing_20_round_r2_state_raising.svg` is an education schematic in this documentation tree. The sentences below are taken from the pinned package.
 
@@ -53,7 +53,7 @@ The score file says the prediction file was not edited, and it checks the predic
 
 ## Files
 
-- [`meta/climbing/h2_raising/score.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`paper/twentythird/paper.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`research/twentythird/reading_the_seed.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
+- `meta/climbing/h2_raising/score.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `paper/twentythird/paper.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `research/twentythird/reading_the_seed.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
 

@@ -1,0 +1,10 @@
+//! Application use-case orchestration for AlephIR.
+//!
+//! AuthorityEffect: None.
+
+pub mod compress_op;
+pub mod corpus_ops;
+pub mod dag_ops;
+pub mod detect_op;
+pub mod generalize_op;
+pub mod inventory_ops;

@@ -37,14 +37,14 @@ fool themselves, so every page of this wiki prints the pile next to the sentence
 
 | Word | Plain meaning | What to look for next to it |
 |---|---|---|
-| PROVED | A strict proof-checking program (Lean 4) accepted the written statement. | A theorem name and a file under `lean4/`. |
+| PROVED | A strict proof-checking program (Lean 4) accepted the written statement. | A theorem name and a file under `lean4/`. *(historical path, retired/not in current tree)* |
 | COUNTERMODEL | A small, fully written example shows that something does not follow. | The name of the example and its file. |
 | ADMITTED | An assumption taken on purpose. | Its price: what you had to bring to get it. |
 | OWED | An open obligation the project has written down. | Often an id such as `OWE-20` in the derivation graph. |
 | ARGUED | Reasoned in prose. No machine checked it. | The document that makes the argument. |
 | NOT YET IN THE REPOSITORY | Lives in the project Library or a neighbouring repository. | Where it lives and its date. |
 
-The [claim ledger](../../../../atlas/atlas_claim_ledger.md) uses the DAG buckets DERIVED, OWED and IMAGINED. An OWED node may record a supplied assumption or an open obligation. A DERIVED node may carry a conditional Lean theorem, finite Rust evidence, or a historical custody record. [Reading the map](start_here__how_we_know__reading_the_map.md) shows how to tell which evidence supports an entry.
+The claim ledger (`../../../../atlas/atlas_claim_ledger.md`, historical path, not in current tree) uses the DAG buckets DERIVED, OWED and IMAGINED. An OWED node may record a supplied assumption or an open obligation. A DERIVED node may carry a conditional Lean theorem, finite Rust evidence, or a historical custody record. [Reading the map](how_we_know__reading_the_map.md) shows how to tell which evidence supports an entry.
 
 ## What this does not say
 
@@ -75,7 +75,7 @@ One more rule. Whenever a page says "the minimum" or "at least", it must also sa
 
 ## Try this next
 
-Open any page in [toys](../education/start_here/toys) and cover the status column with your hand. Guess the
+Open any page in `toys` (historical path, retired/not in current tree) and cover the status column with your hand. Guess the
 status of each row from the wording alone, then look. Sentences that sound certain are
 sometimes ARGUED, and modest ones are sometimes PROVED.
 

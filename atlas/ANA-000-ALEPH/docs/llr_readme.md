@@ -27,7 +27,7 @@ python3 -B omega_engine/alephir/llr/differential_check.py
 
 The differential audit runs `llrOfRows` and `llrCheck` in Lean against the Python oracle. It also runs alternate Lean checker implementations and records an input that exposes each changed behavior. The same command prints axioms for the explicit public declarations in the three modules.
 
-See the [follow-up note](codex_followup.md) for flattened restriction and source binding, and the [follow-up receipt](evidence/receipt.v2.json) for exact source and evidence hashes.
+See the [follow-up note](codex_followup.md) for flattened restriction and source binding, and the follow-up receipt (`evidence/receipt.v2.json`, historical path, not in current tree) for exact source and evidence hashes.
 
 ## Adversarial verification, milestone 1
 

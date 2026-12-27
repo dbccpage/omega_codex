@@ -41,7 +41,7 @@ class QuantumStateTransferBisimulationBridge:
         self.evaluator.populate_witness_operators()
 
     def verify_lean4_kernel(self) -> bool:
-        """Verifies that lean4/quantum_state_transfer_core.lean elaborates cleanly."""
+        """Verifies that lean4/quantum_state_transfer_core.lean elaborates cleanly. (historical path, retired/not in current tree)"""
         lean_path = (
             Path(__file__).resolve().parent.parent / "lean4" / "quantum_state_transfer_core.lean"
         )

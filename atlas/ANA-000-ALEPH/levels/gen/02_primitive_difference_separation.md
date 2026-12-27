@@ -24,6 +24,6 @@ AuthorityEffect: None. Teaching milestone; no identity with an S(n) stage or MSS
 
 **Implementation or open obligation:** Name which of relation, witness, law and observation is admitted in the proposed application.
 
-See the [current Genesis account](primitives__genesis.md), [all-source crosswalk](primitives__source_crosswalk.md), [selected families](primitives__primitives__README.md) and [source-adapter history](primitives___docs__genesis_research_and_level_engine_synthesis.md#2-executed-research-extension-genesis_primitivesresearch_extension).
+See the current Genesis account (`primitives__genesis.md`, historical path, not in current tree), all-source crosswalk (`primitives__source_crosswalk.md`, historical path, not in current tree), selected families (`primitives__primitives__README.md`, historical path, not in current tree) and source-adapter history (`primitives___docs__genesis_research_and_level_engine_synthesis.md#2-executed-research-extension-genesis_primitivesresearch_extension`, historical path, not in current tree).
 
-![Difference and a demand for separation](primitives___images__genesis_02_primitive_difference_separation.svg)
+![Difference and a demand for separation](../../images/gen/genesis_02_primitive_difference_separation.svg)

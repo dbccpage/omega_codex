@@ -2,7 +2,7 @@
 
 Admit is a deep embedding, in Lean, of a finite fragment of the Genesis regime calculus as that calculus is recorded in this repository. It is not a derivation of later mathematics or of physics. A later theory is not derived from the core. It can be written down only as an import record: the axioms are named, the cost is named, and conservativity is either proved or left open.
 
-The four Lean modules live under `lean4/Tfqm`. [Core](../../../lean4/Tfqm/AdmitCore.lean) · [Reflection](../../../lean4/Tfqm/AdmitReflect.lean) · [Interpretation](../../../lean4/Tfqm/AdmitInterpret.lean) · [Imports](../../../lean4/Tfqm/AdmitImport.lean) AuthorityEffect of each module is None.
+The four Lean modules live under `lean4/Tfqm`. Core (`../../../lean4/Tfqm/AdmitCore.lean`, historical path, not in current tree) · Reflection (`../../../lean4/Tfqm/AdmitReflect.lean`, historical path, not in current tree) · Interpretation (`../../../lean4/Tfqm/AdmitInterpret.lean`, historical path, not in current tree) · Imports (`../../../lean4/Tfqm/AdmitImport.lean`, historical path, not in current tree) AuthorityEffect of each module is None.
 
 ## What the core takes from Genesis
 
@@ -10,12 +10,12 @@ The core uses only structure that the repository states for Genesis.
 
 - A regime has admitted data, forms, instances, rules, and requirements, and it changes by an admission event or by impose. Supply is external (TFQ-0378). Admit stores three of those fields: `data`, `forms`, and `cuts`. A cut is the stored instance of a distinction. Rules and requirements are not fields. They are the open import `rulesImport`.
 - A supply step returns the same regime (TFQ-0379, `supply_noop`). The core has no reading flag, so the step does not select reading L or reading F.
-- The ban on a reflexive cut is part of the cut-admission rule. From an admitted cut the endpoints are distinct (`endpoints_apart`). Two distinct data indices do not by themselves yield a cut (`distinct_not_cut`). The opposite ordered cut is not derived (`reverse_not_held`). This is the fragment corresponding to TFQ-0387 and to `lean4/AdmissionFloor.lean` (`endpoints_apart`, `law_not_derived_from_distinctness`). The target relation in `identification_breaks_law` is supplied data, as in `AdmissionFloor.identification_breaks_law`.
+- The ban on a reflexive cut is part of the cut-admission rule. From an admitted cut the endpoints are distinct (`endpoints_apart`). Two distinct data indices do not by themselves yield a cut (`distinct_not_cut`). The opposite ordered cut is not derived (`reverse_not_held`). This is the fragment corresponding to TFQ-0387 and to `lean4/AdmissionFloor.lean` (historical path, retired/not in current tree) (`endpoints_apart`, `law_not_derived_from_distinctness`). The target relation in `identification_breaks_law` is supplied data, as in `AdmissionFloor.identification_breaks_law`.
 - Presentation tokens, indices, and equality of indices are metatheory. An object datum is an admitted index (TFQ-0430). `token_not_typed` is the corresponding refusal.
 - Positive form arity, and refusal of a repeated data admission, are extra clauses in the ledger, not consequences of the regime inscription (TFQ-0378). The core therefore allows arity 0 (`zero_arity_types`) and a repeated `admitData` (`readmit_present`).
 - Impose is an event constructor and has no step rule (`impose_no_step`).
 
-S(n) is not a core constructor. TFQ-0510 records the two boxed laws as design rules of the 002_oesn strand, not as theorems of 19L57G1, and records that no checker enforces them. TFQ-0528 records MSS-N as an externally designed atlas, with MSS-2 not equal to S(2), and with licensed depth 0. Both are open imports below. `lean4/ChainRetraction.lean` is not used: a chain retraction is not an admission rule of this fragment.
+S(n) is not a core constructor. TFQ-0510 records the two boxed laws as design rules of the 002_oesn strand, not as theorems of 19L57G1, and records that no checker enforces them. TFQ-0528 records MSS-N as an externally designed atlas, with MSS-2 not equal to S(2), and with licensed depth 0. Both are open imports below. `lean4/ChainRetraction.lean` (historical path, retired/not in current tree) is not used: a chain retraction is not an admission rule of this fragment.
 
 The cost-two floor of TFQ-0381 is not a theorem here. It is stated there for one declared response grammar, and the same note says a change of grammar can change the cost. Admit does not recompute that minimum. Costs in import records are names, not that number.
 

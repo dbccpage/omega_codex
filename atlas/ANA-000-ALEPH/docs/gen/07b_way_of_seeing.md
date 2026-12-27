@@ -45,7 +45,7 @@ Normalising a comparison needs a scalar that squares to 2. No integer does (`int
 
 ## What this does not say
 - Move 1 and Move 2 are not derived. They are admissions with prices. Nothing here claims counting "recovers" anything without them.
-- The admissions are not named as Lean theorems. In `TwoMoves.lean` and `Recovery.lean` they are propositions (`Reciprocity`, `CapacityConservation`). The names `reciprocity_admission` and `capacity_conservation_admission` that the README gives for them did not appear in a search of `lean4/`.
+- The admissions are not named as Lean theorems. In `TwoMoves.lean` and `Recovery.lean` they are propositions (`Reciprocity`, `CapacityConservation`). The names `reciprocity_admission` and `capacity_conservation_admission` that the README gives for them did not appear in a search of `lean4/` (historical path, retired/not in current tree).
 - Some lemma names use a label from physics literature (the bound on a four-number sum). The statements proved are integer inequalities. No physical claim is made on this page.
 - The bound "at most 8" is a bound on a sum of four numbers under the law. It is not a statement about any experiment.
 - The phase records in `docs/one_way_of_seeing/` describe "planned" and "scheduled" steps as of their writing. The receipts and the DAG are the current record.
@@ -68,11 +68,11 @@ Add a third jar and see whether you can still find a pair of sortings whose comp
 - [One Way of Seeing README](../../../../dag/derivations/08_spine/one_way_of_seeing/README.md)
 - [Glossary](../../../../dag/derivations/08_spine/one_way_of_seeing/02_glossary.md)
 - [Master chain](../../../../dag/derivations/08_spine/one_way_of_seeing/03_master_chain.md)
-- [CountingCost](../../../../lean4/WitnessedDifference/CountingCost.lean)
-- [CountingFailure](../../../../lean4/WitnessedDifference/CountingFailure.lean)
-- [ReadoutPlurality](../../../../lean4/WitnessedDifference/ReadoutPlurality.lean)
-- [BookkeepingObstruction](../../../../lean4/WitnessedDifference/BookkeepingObstruction.lean)
-- [TwoMoves](../../../../lean4/WitnessedDifference/TwoMoves.lean)
-- [OmegaCodex Core](../../../../lean4/OmegaCodex/Core.lean), [Recovery](../../../../lean4/OmegaCodex/Recovery.lean), [Bridge](../../../../lean4/OmegaCodex/Bridge.lean)
+- CountingCost (`../../../../lean4/WitnessedDifference/CountingCost.lean`, historical path, not in current tree)
+- CountingFailure (`../../../../lean4/WitnessedDifference/CountingFailure.lean`, historical path, not in current tree)
+- ReadoutPlurality (`../../../../lean4/WitnessedDifference/ReadoutPlurality.lean`, historical path, not in current tree)
+- BookkeepingObstruction (`../../../../lean4/WitnessedDifference/BookkeepingObstruction.lean`, historical path, not in current tree)
+- TwoMoves (`../../../../lean4/WitnessedDifference/TwoMoves.lean`, historical path, not in current tree)
+- OmegaCodex Core (`../../../../lean4/OmegaCodex/Core.lean`, historical path, not in current tree), Recovery (`../../../../lean4/OmegaCodex/Recovery.lean`, historical path, not in current tree), Bridge (`../../../../lean4/OmegaCodex/Bridge.lean`, historical path, not in current tree)
 - [DAG](../../../../dag/derivation_dag.json)
-- [Previous page](start_here__toys__07_witnessed_difference.md)
+- [Previous page](07_witnessed_difference.md)

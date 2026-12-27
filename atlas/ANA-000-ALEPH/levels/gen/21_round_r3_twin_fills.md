@@ -26,9 +26,9 @@ last_verified: 2026-10-11
 
 **Pin:** `dbccpage/H3V7N5QF` at `5d9488324ce976817987bd83a28d901371cfc073`.
 
-**Package:** [`genesis_ongoing`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md).
+**Package:** `genesis_ongoing` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree).
 
-![Level 21: H3 twin fills, derivations 24 and 25](../_images/genesis_ongoing_21_round_r3_twin_fills.svg)
+![Level 21: H3 twin fills, derivations 24 and 25](../../images/gen/genesis_ongoing_21_round_r3_twin_fills.svg)
 
 The drawing `genesis_ongoing_21_round_r3_twin_fills.svg` is an education schematic in this documentation tree. The sentences below are taken from the pinned package.
 
@@ -57,9 +57,9 @@ The 3B score names Lean `told_iff`, `nothing_balanced`, `cone_decides`, and `bli
 
 ## Files
 
-- [`meta/climbing/h3_twin_fills/3b_fill_three/score.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`paper/twentyfourth/paper.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`paper/twentyfifth/paper.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`research/twentyfourth/reading_the_seed.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`research/twentyfifth/reading_the_seed.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
+- `meta/climbing/h3_twin_fills/3b_fill_three/score.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `paper/twentyfourth/paper.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `paper/twentyfifth/paper.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `research/twentyfourth/reading_the_seed.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `research/twentyfifth/reading_the_seed.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
 

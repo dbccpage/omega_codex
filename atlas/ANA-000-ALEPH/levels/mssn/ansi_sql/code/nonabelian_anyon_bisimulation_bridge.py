@@ -44,7 +44,7 @@ class NonAbelianAnyonFixtureChecks:
         self.evaluator.populate_ising_model()
 
     def verify_lean4_kernel(self) -> bool:
-        """Verifies that lean4/nonabelian_anyon_core.lean elaborates cleanly."""
+        """Verifies that lean4/nonabelian_anyon_core.lean elaborates cleanly. (historical path, retired/not in current tree)"""
         lean_path = Path(__file__).resolve().parent.parent / "lean4" / "nonabelian_anyon_core.lean"
         if not lean_path.exists():
             return False

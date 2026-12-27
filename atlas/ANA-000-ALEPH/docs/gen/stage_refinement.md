@@ -32,4 +32,4 @@ A finer observer can remove an obstruction by distinguishing its ends. With rete
 
 **Teach-back.** With two red backs, show one trip that succeeds and one that fails using the very same rule. Then explain why a dormant diagonal obstruction cannot be a demanded pair.
 
-[Maintained proof](../../../../lean4/OmegaCodexEschaton/StageRefinement.lean) · [Frozen stage and quotient comparison](../../../../lean4/OmegaCodexEschaton/StageRefinementCompat.lean) · [Native audit](primitives__omega_codex_eschaton__verification__stage_refinement.json) · [Compatibility audit](primitives__omega_codex_eschaton__verification__stage_refinement_compat.json)
+Maintained proof (`../../../../lean4/OmegaCodexEschaton/StageRefinement.lean`, historical path, not in current tree) · Frozen stage and quotient comparison (`../../../../lean4/OmegaCodexEschaton/StageRefinementCompat.lean`, historical path, not in current tree) · Native audit (`primitives__omega_codex_eschaton__verification__stage_refinement.json`, historical path, not in current tree) · Compatibility audit (`primitives__omega_codex_eschaton__verification__stage_refinement_compat.json`, historical path, not in current tree)

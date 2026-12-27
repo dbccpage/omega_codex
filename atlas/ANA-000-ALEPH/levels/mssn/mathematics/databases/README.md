@@ -62,4 +62,4 @@ CREATE TABLE IF NOT EXISTS smith_normal_form_factors (
 3. **The narrowest defensible claim:**  
    Finite abstract simplicial complexes and their boundary matrices can be losslessly represented in 1NF relations, with exact homology groups computable via integer matrix transformations.
 4. **The next test needed:**  
-   Execute cross-domain bisimulation receipts verifying bijection between `lean4/simplicial_complex.lean` and SQLite table queries.
+   Execute cross-domain bisimulation receipts verifying bijection between `lean4/simplicial_complex.lean` (historical path, retired/not in current tree) and SQLite table queries.

@@ -35,4 +35,4 @@ Join A to B, B to C, and C to A. Every card occurs as an end. Every edge has dif
 
 The drawings supply an occurrence, port positions, maps or a history at the points where each is used. These proofs leave open how a physical occurrence could supply those terms.
 
-[Native Lean](../../../../lean4/OmegaCodexEschaton/PointedOccurrence.lean) · [Frozen comparison](../../../../lean4/OmegaCodexEschaton/PointedOccurrenceCompat.lean) · [Native audit](primitives__omega_codex_eschaton__verification__pointed_occurrence.json) · [Comparison audit](primitives__omega_codex_eschaton__verification__pointed_occurrence_compat.json)
+Native Lean (`../../../../lean4/OmegaCodexEschaton/PointedOccurrence.lean`, historical path, not in current tree) · Frozen comparison (`../../../../lean4/OmegaCodexEschaton/PointedOccurrenceCompat.lean`, historical path, not in current tree) · Native audit (`primitives__omega_codex_eschaton__verification__pointed_occurrence.json`, historical path, not in current tree) · Comparison audit (`primitives__omega_codex_eschaton__verification__pointed_occurrence_compat.json`, historical path, not in current tree)

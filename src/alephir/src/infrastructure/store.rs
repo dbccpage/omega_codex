@@ -11,7 +11,10 @@
 //! - Refuses pre-existing databases with `PRAGMA user_version != 4` (never migrates in place).
 //! - Immutable `expr_node` rows: `INSERT OR IGNORE` + full structural check on key match.
 
-use crate::domain::expr::{canonical_json, node_content_key, ExprInterner, StructuralSig};
+use crate::domain::expr::{canonical_json, node_content_key, sha256_hex, ExprInterner, StructuralSig};
+use crate::domain::generalize::{
+    anti_unify, canonical_condition, peel_pi_binders, transport_certificate, AntiUnifyOutcome,
+};
 use crate::domain::ir_keys::{
     build_scope_parts, record_dep_pairs, BackfillReport, DepHub, DepNodeInfo, DependencyPairs,
     FamilyAnalysisReport, FamilyCluster, QueryFilter, DeclarationSummary,
@@ -136,6 +139,35 @@ CREATE INDEX IF NOT EXISTS decl_sig_stripped ON decl_structural_sig(stripped_typ
 CREATE INDEX IF NOT EXISTS decl_sig_head ON decl_structural_sig(conclusion_head, decl_id);
 "#;
 
+pub const CONDITIONS_SCHEMA_SQL: &str = r#"
+CREATE TABLE IF NOT EXISTS worker_condition(
+  decl_id INTEGER, position INTEGER, role TEXT, key TEXT, canonical TEXT,
+  PRIMARY KEY(decl_id, position));
+CREATE INDEX IF NOT EXISTS condition_join ON worker_condition(role, key);
+CREATE TABLE IF NOT EXISTS worker_normal(
+  decl_id INTEGER PRIMARY KEY, bucket TEXT, normal TEXT, mapping TEXT, residual TEXT);
+CREATE INDEX IF NOT EXISTS normal_join ON worker_normal(bucket);
+CREATE TABLE IF NOT EXISTS worker_pair(
+  lhs INTEGER, rhs INTEGER, kind TEXT, evidence TEXT,
+  PRIMARY KEY(lhs, rhs, kind));
+"#;
+
+#[derive(Clone, PartialEq, Eq, Debug, serde::Serialize, serde::Deserialize)]
+pub struct ConditionIndexReport {
+    pub db_path: String,
+    pub declarations_indexed: usize,
+    pub conditions_inserted: usize,
+    pub normals_inserted: usize,
+    pub lgg_pairs_inserted: usize,
+    pub transport_pairs_inserted: usize,
+}
+
+#[derive(Clone, PartialEq, Eq, Debug, serde::Serialize, serde::Deserialize)]
+pub struct ConditionQueryHit {
+    pub module: String,
+    pub name: String,
+}
+
 pub(crate) enum RefusalOrError {
     Refused(RefusalReason),
     Err(EngineError),
@@ -167,6 +199,7 @@ impl CorpusStore {
         &self.db
     }
 
+    #[cfg(test)]
     pub(crate) fn exec(&self, sql: &str) -> Result<(), EngineError> {
         self.db.exec(sql)
     }
@@ -872,6 +905,369 @@ impl CorpusStore {
             missing_sig_decls,
             index_coverage_complete,
         })
+    }
+
+    pub(crate) fn index_conditions(
+        &self,
+        db_path: &Path,
+    ) -> Result<ConditionIndexReport, EngineError> {
+        self.db.exec(CONDITIONS_SCHEMA_SQL)?;
+        let tx = self.db.begin_immediate()?;
+
+        let mut rows: Vec<(i64, String, i64, String, String)> = Vec::new();
+        {
+            let mut st = self.db.prepare(
+                "SELECT id, COALESCE(kind,''), COALESCE(universe_count,0), COALESCE(skeleton_key,''), COALESCE(record_json,'{}') FROM declaration WHERE stale=0 AND superseded_by IS NULL ORDER BY id ASC",
+            )?;
+            while st.step()? {
+                rows.push((
+                    st.col_i64(0),
+                    st.col_text(1),
+                    st.col_i64(2),
+                    st.col_text(3),
+                    st.col_text(4),
+                ));
+            }
+        }
+
+        let mut ins_cond = self.db.prepare(
+            "INSERT OR REPLACE INTO worker_condition(decl_id, position, role, key, canonical) VALUES(?,?,?,?,?)",
+        )?;
+        let mut ins_norm = self.db.prepare(
+            "INSERT OR REPLACE INTO worker_normal(decl_id, bucket, normal, mapping, residual) VALUES(?,?,?,?,?)",
+        )?;
+        let mut sel_match = self.db.prepare(
+            "SELECT d.id, d.record_json FROM worker_normal n JOIN declaration d ON d.id=n.decl_id WHERE n.bucket=? AND n.normal=? AND d.id!=? AND d.id<? AND d.stale=0 AND d.superseded_by IS NULL ORDER BY d.id ASC LIMIT 1",
+        )?;
+        let mut ins_pair = self.db.prepare(
+            "INSERT OR REPLACE INTO worker_pair(lhs, rhs, kind, evidence) VALUES(?,?,?,?)",
+        )?;
+
+        let mut skeletons: HashMap<(i64, String), (i64, Value)> = HashMap::new();
+        let mut transport_pairs: Vec<(i64, i64, Value, Value)> = Vec::new();
+        let mut declarations_indexed = 0usize;
+        let mut conditions_inserted = 0usize;
+        let mut normals_inserted = 0usize;
+        let mut lgg_pairs_inserted = 0usize;
+
+        for (decl_id, kind, uc, skel_key, rec_json) in rows {
+            let Ok(rec) = parse_json_bounded(&rec_json, 2048) else {
+                continue;
+            };
+            let Some(type_tree) = rec.get("type_tree").cloned() else {
+                continue;
+            };
+            declarations_indexed += 1;
+            let (binders, goal) = peel_pi_binders(&type_tree);
+            let mut ctx: Vec<Value> = Vec::new();
+            let total_pos = binders.len() + 1;
+            for pos in 0..total_pos {
+                let (role, b_kind, expr): (&str, Value, &Value) = if pos < binders.len() {
+                    let (ref bk, ref dom) = binders[pos];
+                    let r = if bk.as_i64() == Some(3) {
+                        "instance"
+                    } else {
+                        "domain"
+                    };
+                    (r, bk.clone(), dom)
+                } else {
+                    ("conclusion", Value::Null, goal)
+                };
+                let val = json!(["context/v1", uc, ctx, b_kind, expr]);
+                let encoded = canonical_json(&val)?;
+                let digest = sha256_hex(encoded.as_bytes());
+                ins_cond.reset()?;
+                ins_cond.bind_i64(1, decl_id)?;
+                ins_cond.bind_i64(2, pos as i64)?;
+                ins_cond.bind_text(3, role)?;
+                ins_cond.bind_text(4, &digest)?;
+                ins_cond.bind_text(5, &encoded)?;
+                let _ = ins_cond.step()?;
+                conditions_inserted += 1;
+                if pos < binders.len() {
+                    ctx.push(json!([b_kind, expr]));
+                }
+            }
+
+            if kind != "theorem" && kind != "thm" {
+                continue;
+            }
+            let u_usize = usize::try_from(uc.max(0)).unwrap_or(0);
+            match canonical_condition(&type_tree, u_usize) {
+                Ok(cond) => {
+                    let bucket = sha256_hex(canonical_json(&Value::String(cond.key.clone()))?.as_bytes());
+                    let mapping_json = canonical_json(&json!(cond.mapping))?;
+                    sel_match.reset()?;
+                    sel_match.bind_text(1, &bucket)?;
+                    sel_match.bind_text(2, &cond.key)?;
+                    sel_match.bind_i64(3, decl_id)?;
+                    sel_match.bind_i64(4, decl_id)?;
+                    if sel_match.step()? {
+                        let other_id = sel_match.col_i64(0);
+                        let other_rec_json = sel_match.col_text(1);
+                        if let Ok(other_rec) = parse_json_bounded(&other_rec_json, 2048) {
+                            if let Some(other_tree) = other_rec.get("type_tree").cloned() {
+                                transport_pairs.push((other_id, decl_id, other_tree, type_tree.clone()));
+                            }
+                        }
+                    }
+                    ins_norm.reset()?;
+                    ins_norm.bind_i64(1, decl_id)?;
+                    ins_norm.bind_text(2, &bucket)?;
+                    ins_norm.bind_text(3, &cond.key)?;
+                    ins_norm.bind_text(4, &mapping_json)?;
+                    ins_norm.bind_null(5)?;
+                    let _ = ins_norm.step()?;
+                    normals_inserted += 1;
+                }
+                Err(reason) => {
+                    ins_norm.reset()?;
+                    ins_norm.bind_i64(1, decl_id)?;
+                    ins_norm.bind_null(2)?;
+                    ins_norm.bind_null(3)?;
+                    ins_norm.bind_text(4, "null")?;
+                    ins_norm.bind_text(5, &reason.detail)?;
+                    let _ = ins_norm.step()?;
+                    normals_inserted += 1;
+                }
+            }
+
+            let skel_bucket = (uc, skel_key);
+            if let Some((first_id, first_tree)) = skeletons.get(&skel_bucket) {
+                if *first_id != decl_id {
+                    if let AntiUnifyOutcome::Complete(proposal) =
+                        anti_unify(first_tree, &type_tree, false, None)?
+                    {
+                        let ev = serde_json::to_string(&proposal).map_err(|e| {
+                            EngineError::new("serialization-error", e.to_string())
+                        })?;
+                        ins_pair.reset()?;
+                        ins_pair.bind_i64(1, *first_id)?;
+                        ins_pair.bind_i64(2, decl_id)?;
+                        ins_pair.bind_text(3, "LGG")?;
+                        ins_pair.bind_text(4, &ev)?;
+                        let _ = ins_pair.step()?;
+                        lgg_pairs_inserted += 1;
+                    }
+                }
+            } else {
+                skeletons.insert(skel_bucket, (decl_id, type_tree));
+            }
+        }
+
+        let mut transport_pairs_inserted = 0usize;
+        for (n, (lhs, rhs, left, right)) in transport_pairs.into_iter().enumerate() {
+            let evidence = if n < 12 {
+                match transport_certificate(&left, &right) {
+                    Ok(cert) => json!({
+                        "status": "SUPPORTED",
+                        "canonical_key": cert.canonical_key,
+                        "source": cert.source,
+                    }),
+                    Err(reason) => json!({
+                        "status": "unsupported",
+                        "reason": reason.detail,
+                    }),
+                }
+            } else {
+                json!({ "status": "budget" })
+            };
+            let ev_str = canonical_json(&evidence)?;
+            ins_pair.reset()?;
+            ins_pair.bind_i64(1, lhs)?;
+            ins_pair.bind_i64(2, rhs)?;
+            ins_pair.bind_text(3, "transport")?;
+            ins_pair.bind_text(4, &ev_str)?;
+            let _ = ins_pair.step()?;
+            transport_pairs_inserted += 1;
+        }
+        tx.commit()?;
+
+        Ok(ConditionIndexReport {
+            db_path: db_path.to_string_lossy().into_owned(),
+            declarations_indexed,
+            conditions_inserted,
+            normals_inserted,
+            lgg_pairs_inserted,
+            transport_pairs_inserted,
+        })
+    }
+
+    pub(crate) fn query_conditions(
+        &self,
+        kind: &str,
+        name: &str,
+    ) -> Result<Result<Vec<ConditionQueryHit>, RefusalReason>, EngineError> {
+        let active_a = "a.stale=0 AND a.superseded_by IS NULL";
+        let active_b = "b.stale=0 AND b.superseded_by IS NULL";
+        let active_d = "d.stale=0 AND d.superseded_by IS NULL";
+        let has_table = |tbl: &str| -> Result<bool, EngineError> {
+            let mut st = self
+                .db
+                .prepare("SELECT COUNT(*) FROM sqlite_master WHERE type='table' AND name=?")?;
+            st.bind_text(1, tbl)?;
+            Ok(st.step()? && st.col_i64(0) > 0)
+        };
+
+        let mut out = Vec::new();
+        match kind {
+            "domain" | "conclusion" | "instance" => {
+                if !has_table("worker_condition")? {
+                    return Ok(Err(RefusalReason::generalization_refused(
+                        "conditions-not-indexed",
+                        "worker_condition table missing; run `aleph-ir generalize --mode index-conditions` first",
+                    )));
+                }
+                let mut st = self.db.prepare(&format!(
+                    "SELECT DISTINCT b.module, b.name FROM declaration a \
+                     JOIN worker_condition x ON x.decl_id=a.id \
+                     JOIN worker_condition y ON x.role=y.role AND x.key=y.key AND x.canonical=y.canonical \
+                     JOIN declaration b ON y.decl_id=b.id \
+                     WHERE x.role=? AND a.name=? AND a.id!=b.id AND {active_a} AND {active_b} ORDER BY 1,2"
+                ))?;
+                st.bind_text(1, kind)?;
+                st.bind_text(2, name)?;
+                while st.step()? {
+                    out.push(ConditionQueryHit {
+                        module: st.col_text(0),
+                        name: st.col_text(1),
+                    });
+                }
+            }
+            "proof" | "value" | "type" => {
+                if !has_table("decl_dep")? {
+                    return Ok(Err(RefusalReason::generalization_refused(
+                        "incomplete-index-coverage",
+                        "decl_dep table missing; run `aleph-ir backfill` first",
+                    )));
+                }
+                let mut st = self.db.prepare(&format!(
+                    "SELECT DISTINCT d.module, d.name FROM declaration d \
+                     JOIN decl_dep e ON d.id=e.decl_id \
+                     WHERE {active_d} AND e.target_name=? AND \
+                     (CASE WHEN e.slot='type' THEN 'type' WHEN d.kind IN ('theorem','thm') THEN 'proof' ELSE 'value' END)=? \
+                     ORDER BY 1,2"
+                ))?;
+                st.bind_text(1, name)?;
+                st.bind_text(2, kind)?;
+                while st.step()? {
+                    out.push(ConditionQueryHit {
+                        module: st.col_text(0),
+                        name: st.col_text(1),
+                    });
+                }
+            }
+            "affected" => {
+                if !has_table("decl_dep")? {
+                    return Ok(Err(RefusalReason::generalization_refused(
+                        "incomplete-index-coverage",
+                        "decl_dep table missing; run `aleph-ir backfill` first",
+                    )));
+                }
+                let mut st = self.db.prepare(&format!(
+                    "WITH RECURSIVE callers(name) AS (SELECT ? UNION \
+                     SELECT d.name FROM declaration d JOIN decl_dep e ON e.decl_id=d.id \
+                     JOIN callers c ON c.name=e.target_name WHERE {active_d}) \
+                     SELECT d.module, d.name FROM declaration d WHERE {active_d} AND d.name IN callers ORDER BY 1,2"
+                ))?;
+                st.bind_text(1, name)?;
+                while st.step()? {
+                    out.push(ConditionQueryHit {
+                        module: st.col_text(0),
+                        name: st.col_text(1),
+                    });
+                }
+            }
+            "skeleton" => {
+                let mut st = self.db.prepare(&format!(
+                    "SELECT DISTINCT b.module, b.name FROM declaration a \
+                     JOIN declaration b USING(skeleton_key) \
+                     WHERE a.name=? AND a.id!=b.id AND {active_a} AND {active_b} ORDER BY 1,2"
+                ))?;
+                st.bind_text(1, name)?;
+                while st.step()? {
+                    out.push(ConditionQueryHit {
+                        module: st.col_text(0),
+                        name: st.col_text(1),
+                    });
+                }
+            }
+            "mechanism" => {
+                if has_table("reconstruction_attempt")? {
+                    let mut st = self.db.prepare(&format!(
+                        "SELECT DISTINCT b.module, b.name FROM declaration a \
+                         JOIN reconstruction_attempt x ON a.id=x.decl_id \
+                         JOIN reconstruction_attempt y ON x.construction=y.construction AND y.verifier_sha256=x.verifier_sha256 \
+                         JOIN declaration b ON b.id=y.decl_id \
+                         WHERE a.name=? AND a.id!=b.id AND {active_a} AND {active_b} ORDER BY 1,2"
+                    ))?;
+                    st.bind_text(1, name)?;
+                    while st.step()? {
+                        out.push(ConditionQueryHit {
+                            module: st.col_text(0),
+                            name: st.col_text(1),
+                        });
+                    }
+                }
+            }
+            "generalization" => {
+                if !has_table("worker_pair")? {
+                    return Ok(Err(RefusalReason::generalization_refused(
+                        "conditions-not-indexed",
+                        "worker_pair table missing; run `aleph-ir generalize --mode index-conditions` first",
+                    )));
+                }
+                let mut st = self.db.prepare(&format!(
+                    "SELECT DISTINCT b.module, b.name FROM worker_pair p \
+                     JOIN declaration a ON a.id IN (p.lhs, p.rhs) \
+                     JOIN declaration b ON b.id IN (p.lhs, p.rhs) \
+                     WHERE a.name=? AND a.id!=b.id AND p.kind='LGG' AND {active_a} AND {active_b} \
+                     AND json_extract(p.evidence, '$.reconstructs')=1 ORDER BY 1,2"
+                ))?;
+                st.bind_text(1, name)?;
+                while st.step()? {
+                    out.push(ConditionQueryHit {
+                        module: st.col_text(0),
+                        name: st.col_text(1),
+                    });
+                }
+            }
+            "permutation" | "extra-true" => {
+                if !has_table("worker_normal")? {
+                    return Ok(Err(RefusalReason::generalization_refused(
+                        "conditions-not-indexed",
+                        "worker_normal table missing; run `aleph-ir generalize --mode index-conditions` first",
+                    )));
+                }
+                let mut st = self.db.prepare(&format!(
+                    "SELECT DISTINCT b.module, b.name FROM declaration a \
+                     JOIN worker_normal x ON a.id=x.decl_id \
+                     JOIN worker_normal y ON x.bucket=y.bucket AND x.normal=y.normal \
+                     JOIN declaration b ON b.id=y.decl_id \
+                     WHERE a.name=? AND a.id!=b.id AND {active_a} AND {active_b} AND \
+                     ((?='permutation' AND json_array_length(x.mapping)=json_array_length(y.mapping) \
+                       AND x.mapping!=y.mapping AND instr(x.mapping,'null')=0 AND instr(y.mapping,'null')=0) \
+                      OR (?='extra-true' AND abs(json_array_length(x.mapping)-json_array_length(y.mapping))=1)) \
+                     ORDER BY 1,2"
+                ))?;
+                st.bind_text(1, name)?;
+                st.bind_text(2, kind)?;
+                st.bind_text(3, kind)?;
+                while st.step()? {
+                    out.push(ConditionQueryHit {
+                        module: st.col_text(0),
+                        name: st.col_text(1),
+                    });
+                }
+            }
+            other => {
+                return Ok(Err(RefusalReason::generalization_refused(
+                    "invalid-query-kind",
+                    format!("unknown condition query kind {other:?}"),
+                )));
+            }
+        }
+        Ok(Ok(out))
     }
 }
 

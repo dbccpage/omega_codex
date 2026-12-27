@@ -26,15 +26,15 @@ last_verified: 2026-10-08
 
 **Pin:** `dbccpage/H3V7N5QF` at `5d9488324ce976817987bd83a28d901371cfc073`.
 
-**Package:** [`genesis_ongoing`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md).
+**Package:** `genesis_ongoing` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree).
 
-![Level 05: counted assertions do not decrease](../_images/genesis_ongoing_05_monotone_mass_growth.svg)
+![Level 05: counted assertions do not decrease](../../images/gen/genesis_ongoing_05_monotone_mass_growth.svg)
 
 The drawing `genesis_ongoing_05_monotone_mass_growth.svg` is an education schematic in this documentation tree. The sentences below are taken from the pinned package.
 
-Derivation 4 counts assertions. `lean4/Fourth/Contain.lean` states `theorem Reach4.mult_le`: along `Reach4 s t n`, `s.M p ≤ t.M p` for every pair `p`. The file header says multiplicity does not decrease.
+Derivation 4 counts assertions. `lean4/Fourth/Contain.lean` (historical path, retired/not in current tree) states `theorem Reach4.mult_le`: along `Reach4 s t n`, `s.M p ≤ t.M p` for every pair `p`. The file header says multiplicity does not decrease.
 
-`Reach4.arb_mult_le` is the same fact at the pair that writes `arb`. The axiom print is in `lean4/Fourth/Axioms.lean`.
+`Reach4.arb_mult_le` is the same fact at the pair that writes `arb`. The axiom print is in `lean4/Fourth/Axioms.lean` (historical path, retired/not in current tree).
 
 The manuscript is `paper/fourth/paper.md`.
 
@@ -48,8 +48,8 @@ The working notes for derivations 4 and 5 examine assertion arithmetic:
 
 ## Files
 
-- [`paper/fourth/paper.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`research/fourth/reading_the_seed.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`research/fifth/reading_the_seed.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`lean4/Fourth/Contain.lean`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
-- [`lean4/Fourth/Axioms.lean`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
+- `paper/fourth/paper.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `research/fourth/reading_the_seed.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `research/fifth/reading_the_seed.md` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `lean4/Fourth/Contain.lean` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
+- `lean4/Fourth/Axioms.lean` (`../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md`, historical path, not in current tree)
