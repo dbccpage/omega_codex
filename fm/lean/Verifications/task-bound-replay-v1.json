@@ -1,0 +1,153 @@
+{
+  "receipt": {
+    "cost": 2,
+    "initial": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ]
+    ],
+    "normal": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "outcome": "repaired",
+    "report": [
+      {
+        "base": 0,
+        "bits": [
+          false,
+          false
+        ]
+      },
+      {
+        "base": 0,
+        "bits": [
+          true,
+          false
+        ]
+      },
+      {
+        "base": 1,
+        "bits": [
+          false,
+          false
+        ]
+      },
+      {
+        "base": 1,
+        "bits": [
+          false,
+          true
+        ]
+      }
+    ],
+    "selected": [
+      "first-pair",
+      "second-pair"
+    ],
+    "task": "tied-feasible",
+    "taskBinding": "4553bc94f921824e39e54df97033b790095088479d1dee1a3d92155791ab190e",
+    "trace": [
+      {
+        "active": [
+          [
+            2,
+            3
+          ]
+        ],
+        "instrument": "first-pair",
+        "ordinal": 1,
+        "spent": 1
+      },
+      {
+        "active": [],
+        "instrument": "second-pair",
+        "ordinal": 4,
+        "spent": 2
+      }
+    ]
+  },
+  "task": {
+    "base": [
+      0,
+      0,
+      1,
+      1
+    ],
+    "budget": 2,
+    "cases": [
+      "c0",
+      "c1",
+      "c2",
+      "c3"
+    ],
+    "features": [
+      {
+        "bits": [
+          false,
+          false,
+          false,
+          false
+        ],
+        "id": "constant",
+        "price": 1
+      },
+      {
+        "bits": [
+          false,
+          true,
+          false,
+          false
+        ],
+        "id": "first-pair",
+        "price": 1
+      },
+      {
+        "bits": [
+          false,
+          true,
+          true,
+          false
+        ],
+        "id": "both",
+        "price": 2
+      },
+      {
+        "bits": [
+          true,
+          false,
+          false,
+          true
+        ],
+        "id": "inverse-both",
+        "price": 2
+      },
+      {
+        "bits": [
+          false,
+          false,
+          false,
+          true
+        ],
+        "id": "second-pair",
+        "price": 1
+      }
+    ],
+    "id": "tied-feasible",
+    "need": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "needSize": 2,
+    "schema": "aleph-priced-features-v1"
+  }
+}

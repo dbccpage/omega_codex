@@ -36,7 +36,7 @@ From repository root:
 ```powershell
 py -3.12 omega_engine_operads/skills/governance-clean-arch/scripts/check_inward_dependencies.py
 py -3.12 src/alephir/tests/inventory_parity.py --bin src/alephir/target/debug/aleph-ir.exe
-py -3.12 fm/lean/verification/check_lean_statements.py
+py -3.12 fm/lean/Verifications/check_lean_statements.py
 ```
 
 ## Boundaries

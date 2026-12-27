@@ -7,7 +7,8 @@ code/derivation Python modules listed by the original SEALED_PINS.json.
 """
 
 import argparse
-import hashlib
+
+from blob_hash import git_blob_sha1
 import json
 import os
 import re
@@ -48,7 +49,7 @@ PINNED_DEPENDENCIES = {
 def check_blobs(root, inputs):
     for name, expected in inputs.items():
         data = (root / name).read_bytes()
-        blob = hashlib.sha1(f"blob {len(data)}\0".encode() + data).hexdigest()
+        blob = git_blob_sha1(data)
         if blob != expected:
             raise ValueError(f"{name} differs from Genesis {PIN}")
 

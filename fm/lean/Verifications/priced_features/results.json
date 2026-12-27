@@ -1,0 +1,3525 @@
+{
+  "schema": "aleph-priced-feature-benchmark-v1",
+  "lean": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "platform": "Linux x86_64",
+  "repeats": 7,
+  "sourceSHA256": {
+    "Aleph/0.0.0.0.0.Mark.lean": "ff5a80f3c7661f23b8888a70447eaf69566ca13f51824971faaf97f15a126097",
+    "Aleph/0.0.0.0.1.Relation.lean": "fc3c515070efda4459440ef450878f7ae1733b37c5a2692fe6f1430b3e184967",
+    "Aleph/0.0.0.0.2.Reports.lean": "f7758acc637a651225690575617b5d30ef0f901a035c451ca69c87a930ffd04c",
+    "Aleph/0.0.0.0.3.Obstruction.lean": "276c44c77b782973f23166c9373fef3d76c535fd90807eeb79f75d3473218104",
+    "Aleph/0.2.1.0.0.Collision.lean": "d98f7bcf6c625217fe93b1d5ee9bb61febf9a86225b0c677ce94b73bb3d38436",
+    "Aleph/0.2.1.2.0.FeatureReports.lean": "b6759fb5e77e71ddd4ceef4b099309cf415a5a59d27853942da9c668fd6b59f7",
+    "Aleph/0.3.0.5.0.PricedFeatureSearch.lean": "b2cc3710929c36c2aee28d85115465bf91157a7b90c1b1f0fb4d95277c02b196",
+    "verification/priced_features/Benchmark.lean": "bacff646699dfd9e5a06502d4e92dc73b880bddf05274ebe458ca5d18452bc89",
+    "verification/priced_features/benchmark.py": "af24740fc43bbaa2dfd7225bc1631e50be38cd512142c0a6f99104f8b57538a7",
+    "verification/priced_features/protocol.json": "3d4414e071a64c1d552d7daecfc7ef856e8ed01bb936f3163c018f996a555bf5",
+    "verification/priced_features/tasks.json": "d26711c520f3efd9eff4f8ce25086b35496cc814466e237e66c810ff2409a3b1"
+  },
+  "controls": 10,
+  "heldout": 48,
+  "summary": {
+    "greedy": {
+      "heldOutStatuses": {
+        "alreadyAdequate": 2,
+        "poolRefused": 17,
+        "repaired": 16,
+        "unsupported": 13
+      },
+      "heldOutSubsetsExamined": 387,
+      "heldOutDistinctSubsetsExamined": 333,
+      "heldOutInstrumentReads": 3588,
+      "heldOutSearchMedianNs": 71674,
+      "heldOutReplayMedianNs": 22404,
+      "successfulAboveOptimum": 2,
+      "missedFeasibleTasks": 1,
+      "wholeProcessPeakRssKiB": 882784,
+      "mutantsRejected": [
+        "constantCollapse",
+        "constantFeature",
+        "removedCase",
+        "unchanged",
+        "undercharged",
+        "withdrawnDemand",
+        "wrongTask"
+      ]
+    },
+    "exhaustive": {
+      "heldOutStatuses": {
+        "alreadyAdequate": 2,
+        "budgetRefused": 12,
+        "poolRefused": 17,
+        "repaired": 17
+      },
+      "heldOutSubsetsExamined": 1820,
+      "heldOutDistinctSubsetsExamined": 1820,
+      "heldOutInstrumentReads": 3588,
+      "heldOutSearchMedianNs": 106141,
+      "heldOutReplayMedianNs": 39975,
+      "successfulAboveOptimum": 0,
+      "missedFeasibleTasks": 0,
+      "wholeProcessPeakRssKiB": 887732,
+      "mutantsRejected": [
+        "constantCollapse",
+        "constantFeature",
+        "removedCase",
+        "unchanged",
+        "undercharged",
+        "withdrawnDemand",
+        "wrongTask"
+      ]
+    },
+    "witnessed": {
+      "heldOutStatuses": {
+        "alreadyAdequate": 2,
+        "budgetRefused": 12,
+        "poolRefused": 17,
+        "repaired": 17
+      },
+      "heldOutSubsetsExamined": 128,
+      "heldOutDistinctSubsetsExamined": 128,
+      "heldOutInstrumentReads": 3588,
+      "heldOutSearchMedianNs": 75623,
+      "heldOutReplayMedianNs": 34536,
+      "successfulAboveOptimum": 0,
+      "missedFeasibleTasks": 0,
+      "wholeProcessPeakRssKiB": 885928,
+      "mutantsRejected": [
+        "constantCollapse",
+        "constantFeature",
+        "removedCase",
+        "unchanged",
+        "undercharged",
+        "withdrawnDemand",
+        "wrongTask"
+      ]
+    }
+  },
+  "controlEvidence": {
+    "greedy": [
+      {
+        "cost": 2,
+        "distinctSubsets": 10,
+        "imageAdequate": true,
+        "instrumentReads": 20,
+        "outcome": "repaired",
+        "pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "peakPending": 1,
+        "report": [
+          {
+            "base": 0,
+            "bits": [
+              false,
+              false
+            ]
+          },
+          {
+            "base": 0,
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "base": 1,
+            "bits": [
+              false,
+              false
+            ]
+          },
+          {
+            "base": 1,
+            "bits": [
+              false,
+              true
+            ]
+          }
+        ],
+        "selected": [
+          "first-pair",
+          "second-pair"
+        ],
+        "subsetEvaluations": 12,
+        "task": "tied-feasible",
+        "ties": [
+          [
+            "first-pair",
+            "second-pair"
+          ]
+        ],
+        "tiesCompleteOnSuccess": false,
+        "totalDecoder": null
+      },
+      {
+        "distinctSubsets": 0,
+        "instrumentReads": 8,
+        "outcome": "poolRefused",
+        "pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "peakPending": 0,
+        "subsetEvaluations": 0,
+        "task": "incapable",
+        "tiesCompleteOnSuccess": false,
+        "witness": [
+          2,
+          3
+        ]
+      },
+      {
+        "distinctSubsets": 10,
+        "instrumentReads": 20,
+        "outcome": "unsupported",
+        "pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "peakPending": 1,
+        "reason": "greedy reached a budget dead end",
+        "subsetEvaluations": 11,
+        "task": "budget-short",
+        "tiesCompleteOnSuccess": false
+      },
+      {
+        "cost": 0,
+        "distinctSubsets": 0,
+        "imageAdequate": true,
+        "instrumentReads": 0,
+        "outcome": "alreadyAdequate",
+        "pairs": [],
+        "peakPending": 0,
+        "report": [
+          {
+            "base": 0,
+            "bits": []
+          },
+          {
+            "base": 1,
+            "bits": []
+          },
+          {
+            "base": 0,
+            "bits": []
+          },
+          {
+            "base": 1,
+            "bits": []
+          }
+        ],
+        "selected": [],
+        "subsetEvaluations": 0,
+        "task": "adequate",
+        "ties": [
+          []
+        ],
+        "tiesCompleteOnSuccess": false,
+        "totalDecoder": null
+      },
+      {
+        "cost": 0,
+        "distinctSubsets": 0,
+        "imageAdequate": true,
+        "instrumentReads": 0,
+        "outcome": "alreadyAdequate",
+        "pairs": [],
+        "peakPending": 0,
+        "report": [],
+        "selected": [],
+        "subsetEvaluations": 0,
+        "task": "off-image",
+        "ties": [
+          []
+        ],
+        "tiesCompleteOnSuccess": false,
+        "totalDecoder": false
+      },
+      {
+        "cost": 0,
+        "distinctSubsets": 0,
+        "imageAdequate": true,
+        "instrumentReads": 0,
+        "outcome": "alreadyAdequate",
+        "pairs": [],
+        "peakPending": 0,
+        "report": [
+          {
+            "base": 0,
+            "bits": []
+          },
+          {
+            "base": 1,
+            "bits": []
+          }
+        ],
+        "selected": [],
+        "subsetEvaluations": 0,
+        "task": "constant-demand",
+        "ties": [
+          []
+        ],
+        "tiesCompleteOnSuccess": false,
+        "totalDecoder": null
+      },
+      {
+        "distinctSubsets": 0,
+        "instrumentReads": 0,
+        "outcome": "unsupported",
+        "pairs": null,
+        "peakPending": 0,
+        "reason": "capacity limit",
+        "subsetEvaluations": 0,
+        "task": "over-cap",
+        "tiesCompleteOnSuccess": false
+      },
+      {
+        "outcome": "invalid",
+        "reason": "duplicate instrument identifier",
+        "task": "invalid-id"
+      },
+      {
+        "cost": 3,
+        "distinctSubsets": 7,
+        "imageAdequate": true,
+        "instrumentReads": 36,
+        "outcome": "repaired",
+        "pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            10,
+            11
+          ]
+        ],
+        "peakPending": 1,
+        "report": [
+          {
+            "base": 0,
+            "bits": [
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "base": 0,
+            "bits": [
+              true,
+              true,
+              false
+            ]
+          },
+          {
+            "base": 1,
+            "bits": [
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "base": 1,
+            "bits": [
+              true,
+              true,
+              false
+            ]
+          },
+          {
+            "base": 2,
+            "bits": [
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "base": 2,
+            "bits": [
+              true,
+              false,
+              true
+            ]
+          },
+          {
+            "base": 3,
+            "bits": [
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "base": 3,
+            "bits": [
+              true,
+              false,
+              true
+            ]
+          },
+          {
+            "base": 4,
+            "bits": [
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "base": 4,
+            "bits": [
+              false,
+              true,
+              false
+            ]
+          },
+          {
+            "base": 5,
+            "bits": [
+              false,
+              false,
+              false
+            ]
+          },
+          {
+            "base": 5,
+            "bits": [
+              false,
+              false,
+              true
+            ]
+          }
+        ],
+        "selected": [
+          "wide",
+          "left",
+          "right"
+        ],
+        "subsetEvaluations": 10,
+        "task": "greedy-gap",
+        "ties": [
+          [
+            "wide",
+            "left",
+            "right"
+          ]
+        ],
+        "tiesCompleteOnSuccess": false,
+        "totalDecoder": null
+      },
+      {
+        "distinctSubsets": 7,
+        "instrumentReads": 36,
+        "outcome": "unsupported",
+        "pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            10,
+            11
+          ]
+        ],
+        "peakPending": 1,
+        "reason": "greedy reached a budget dead end",
+        "subsetEvaluations": 9,
+        "task": "greedy-stuck",
+        "tiesCompleteOnSuccess": false
+      }
+    ],
+    "exhaustive": [
+      {
+        "cost": 2,
+        "distinctSubsets": 32,
+        "imageAdequate": true,
+        "instrumentReads": 20,
+        "outcome": "repaired",
+        "pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "peakPending": 1,
+        "report": [
+          {
+            "base": 0,
+            "bits": [
+              false
+            ]
+          },
+          {
+            "base": 0,
+            "bits": [
+              true
+            ]
+          },
+          {
+            "base": 1,
+            "bits": [
+              true
+            ]
+          },
+          {
+            "base": 1,
+            "bits": [
+              false
+            ]
+          }
+        ],
+        "selected": [
+          "both"
+        ],
+        "subsetEvaluations": 32,
+        "task": "tied-feasible",
+        "ties": [
+          [
+            "both"
+          ],
+          [
+            "inverse-both"
+          ],
+          [
+            "first-pair",
+            "second-pair"
+          ]
+        ],
+        "tiesCompleteOnSuccess": true,
+        "totalDecoder": null
+      },
+      {
+        "distinctSubsets": 0,
+        "instrumentReads": 8,
+        "outcome": "poolRefused",
+        "pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "peakPending": 0,
+        "subsetEvaluations": 0,
+        "task": "incapable",
+        "tiesCompleteOnSuccess": true,
+        "witness": [
+          2,
+          3
+        ]
+      },
+      {
+        "distinctSubsets": 32,
+        "instrumentReads": 20,
+        "outcome": "budgetRefused",
+        "pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "peakPending": 1,
+        "subsetEvaluations": 32,
+        "task": "budget-short",
+        "tiesCompleteOnSuccess": true
+      },
+      {
+        "cost": 0,
+        "distinctSubsets": 0,
+        "imageAdequate": true,
+        "instrumentReads": 0,
+        "outcome": "alreadyAdequate",
+        "pairs": [],
+        "peakPending": 0,
+        "report": [
+          {
+            "base": 0,
+            "bits": []
+          },
+          {
+            "base": 1,
+            "bits": []
+          },
+          {
+            "base": 0,
+            "bits": []
+          },
+          {
+            "base": 1,
+            "bits": []
+          }
+        ],
+        "selected": [],
+        "subsetEvaluations": 0,
+        "task": "adequate",
+        "ties": [
+          []
+        ],
+        "tiesCompleteOnSuccess": true,
+        "totalDecoder": null
+      },
+      {
+        "cost": 0,
+        "distinctSubsets": 0,
+        "imageAdequate": true,
+        "instrumentReads": 0,
+        "outcome": "alreadyAdequate",
+        "pairs": [],
+        "peakPending": 0,
+        "report": [],
+        "selected": [],
+        "subsetEvaluations": 0,
+        "task": "off-image",
+        "ties": [
+          []
+        ],
+        "tiesCompleteOnSuccess": true,
+        "totalDecoder": false
+      },
+      {
+        "cost": 0,
+        "distinctSubsets": 0,
+        "imageAdequate": true,
+        "instrumentReads": 0,
+        "outcome": "alreadyAdequate",
+        "pairs": [],
+        "peakPending": 0,
+        "report": [
+          {
+            "base": 0,
+            "bits": []
+          },
+          {
+            "base": 1,
+            "bits": []
+          }
+        ],
+        "selected": [],
+        "subsetEvaluations": 0,
+        "task": "constant-demand",
+        "ties": [
+          []
+        ],
+        "tiesCompleteOnSuccess": true,
+        "totalDecoder": null
+      },
+      {
+        "distinctSubsets": 0,
+        "instrumentReads": 0,
+        "outcome": "unsupported",
+        "pairs": null,
+        "peakPending": 0,
+        "reason": "capacity limit",
+        "subsetEvaluations": 0,
+        "task": "over-cap",
+        "tiesCompleteOnSuccess": true
+      },
+      {
+        "outcome": "invalid",
+        "reason": "duplicate instrument identifier",
+        "task": "invalid-id"
+      },
+      {
+        "cost": 2,
+        "distinctSubsets": 8,
+        "imageAdequate": true,
+        "instrumentReads": 36,
+        "outcome": "repaired",
+        "pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            10,
+            11
+          ]
+        ],
+        "peakPending": 1,
+        "report": [
+          {
+            "base": 0,
+            "bits": [
+              false,
+              false
+            ]
+          },
+          {
+            "base": 0,
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "base": 1,
+            "bits": [
+              false,
+              false
+            ]
+          },
+          {
+            "base": 1,
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "base": 2,
+            "bits": [
+              false,
+              false
+            ]
+          },
+          {
+            "base": 2,
+            "bits": [
+              false,
+              true
+            ]
+          },
+          {
+            "base": 3,
+            "bits": [
+              false,
+              false
+            ]
+          },
+          {
+            "base": 3,
+            "bits": [
+              false,
+              true
+            ]
+          },
+          {
+            "base": 4,
+            "bits": [
+              false,
+              false
+            ]
+          },
+          {
+            "base": 4,
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "base": 5,
+            "bits": [
+              false,
+              false
+            ]
+          },
+          {
+            "base": 5,
+            "bits": [
+              false,
+              true
+            ]
+          }
+        ],
+        "selected": [
+          "left",
+          "right"
+        ],
+        "subsetEvaluations": 8,
+        "task": "greedy-gap",
+        "ties": [
+          [
+            "left",
+            "right"
+          ]
+        ],
+        "tiesCompleteOnSuccess": true,
+        "totalDecoder": null
+      },
+      {
+        "cost": 2,
+        "distinctSubsets": 8,
+        "imageAdequate": true,
+        "instrumentReads": 36,
+        "outcome": "repaired",
+        "pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            10,
+            11
+          ]
+        ],
+        "peakPending": 1,
+        "report": [
+          {
+            "base": 0,
+            "bits": [
+              false,
+              false
+            ]
+          },
+          {
+            "base": 0,
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "base": 1,
+            "bits": [
+              false,
+              false
+            ]
+          },
+          {
+            "base": 1,
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "base": 2,
+            "bits": [
+              false,
+              false
+            ]
+          },
+          {
+            "base": 2,
+            "bits": [
+              false,
+              true
+            ]
+          },
+          {
+            "base": 3,
+            "bits": [
+              false,
+              false
+            ]
+          },
+          {
+            "base": 3,
+            "bits": [
+              false,
+              true
+            ]
+          },
+          {
+            "base": 4,
+            "bits": [
+              false,
+              false
+            ]
+          },
+          {
+            "base": 4,
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "base": 5,
+            "bits": [
+              false,
+              false
+            ]
+          },
+          {
+            "base": 5,
+            "bits": [
+              false,
+              true
+            ]
+          }
+        ],
+        "selected": [
+          "left",
+          "right"
+        ],
+        "subsetEvaluations": 8,
+        "task": "greedy-stuck",
+        "ties": [
+          [
+            "left",
+            "right"
+          ]
+        ],
+        "tiesCompleteOnSuccess": true,
+        "totalDecoder": null
+      }
+    ],
+    "witnessed": [
+      {
+        "cost": 2,
+        "distinctSubsets": 5,
+        "imageAdequate": true,
+        "instrumentReads": 20,
+        "outcome": "repaired",
+        "pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "peakPending": 3,
+        "report": [
+          {
+            "base": 0,
+            "bits": [
+              false
+            ]
+          },
+          {
+            "base": 0,
+            "bits": [
+              true
+            ]
+          },
+          {
+            "base": 1,
+            "bits": [
+              true
+            ]
+          },
+          {
+            "base": 1,
+            "bits": [
+              false
+            ]
+          }
+        ],
+        "selected": [
+          "both"
+        ],
+        "subsetEvaluations": 5,
+        "task": "tied-feasible",
+        "ties": [
+          [
+            "both"
+          ],
+          [
+            "inverse-both"
+          ],
+          [
+            "first-pair",
+            "second-pair"
+          ]
+        ],
+        "tiesCompleteOnSuccess": true,
+        "totalDecoder": null
+      },
+      {
+        "distinctSubsets": 0,
+        "instrumentReads": 8,
+        "outcome": "poolRefused",
+        "pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "peakPending": 0,
+        "subsetEvaluations": 0,
+        "task": "incapable",
+        "tiesCompleteOnSuccess": true,
+        "witness": [
+          2,
+          3
+        ]
+      },
+      {
+        "distinctSubsets": 2,
+        "instrumentReads": 20,
+        "outcome": "budgetRefused",
+        "pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "peakPending": 1,
+        "subsetEvaluations": 2,
+        "task": "budget-short",
+        "tiesCompleteOnSuccess": true
+      },
+      {
+        "cost": 0,
+        "distinctSubsets": 0,
+        "imageAdequate": true,
+        "instrumentReads": 0,
+        "outcome": "alreadyAdequate",
+        "pairs": [],
+        "peakPending": 0,
+        "report": [
+          {
+            "base": 0,
+            "bits": []
+          },
+          {
+            "base": 1,
+            "bits": []
+          },
+          {
+            "base": 0,
+            "bits": []
+          },
+          {
+            "base": 1,
+            "bits": []
+          }
+        ],
+        "selected": [],
+        "subsetEvaluations": 0,
+        "task": "adequate",
+        "ties": [
+          []
+        ],
+        "tiesCompleteOnSuccess": true,
+        "totalDecoder": null
+      },
+      {
+        "cost": 0,
+        "distinctSubsets": 0,
+        "imageAdequate": true,
+        "instrumentReads": 0,
+        "outcome": "alreadyAdequate",
+        "pairs": [],
+        "peakPending": 0,
+        "report": [],
+        "selected": [],
+        "subsetEvaluations": 0,
+        "task": "off-image",
+        "ties": [
+          []
+        ],
+        "tiesCompleteOnSuccess": true,
+        "totalDecoder": false
+      },
+      {
+        "cost": 0,
+        "distinctSubsets": 0,
+        "imageAdequate": true,
+        "instrumentReads": 0,
+        "outcome": "alreadyAdequate",
+        "pairs": [],
+        "peakPending": 0,
+        "report": [
+          {
+            "base": 0,
+            "bits": []
+          },
+          {
+            "base": 1,
+            "bits": []
+          }
+        ],
+        "selected": [],
+        "subsetEvaluations": 0,
+        "task": "constant-demand",
+        "ties": [
+          []
+        ],
+        "tiesCompleteOnSuccess": true,
+        "totalDecoder": null
+      },
+      {
+        "distinctSubsets": 0,
+        "instrumentReads": 0,
+        "outcome": "unsupported",
+        "pairs": null,
+        "peakPending": 0,
+        "reason": "capacity limit",
+        "subsetEvaluations": 0,
+        "task": "over-cap",
+        "tiesCompleteOnSuccess": true
+      },
+      {
+        "outcome": "invalid",
+        "reason": "duplicate instrument identifier",
+        "task": "invalid-id"
+      },
+      {
+        "cost": 2,
+        "distinctSubsets": 3,
+        "imageAdequate": true,
+        "instrumentReads": 36,
+        "outcome": "repaired",
+        "pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            10,
+            11
+          ]
+        ],
+        "peakPending": 1,
+        "report": [
+          {
+            "base": 0,
+            "bits": [
+              false,
+              false
+            ]
+          },
+          {
+            "base": 0,
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "base": 1,
+            "bits": [
+              false,
+              false
+            ]
+          },
+          {
+            "base": 1,
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "base": 2,
+            "bits": [
+              false,
+              false
+            ]
+          },
+          {
+            "base": 2,
+            "bits": [
+              false,
+              true
+            ]
+          },
+          {
+            "base": 3,
+            "bits": [
+              false,
+              false
+            ]
+          },
+          {
+            "base": 3,
+            "bits": [
+              false,
+              true
+            ]
+          },
+          {
+            "base": 4,
+            "bits": [
+              false,
+              false
+            ]
+          },
+          {
+            "base": 4,
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "base": 5,
+            "bits": [
+              false,
+              false
+            ]
+          },
+          {
+            "base": 5,
+            "bits": [
+              false,
+              true
+            ]
+          }
+        ],
+        "selected": [
+          "left",
+          "right"
+        ],
+        "subsetEvaluations": 3,
+        "task": "greedy-gap",
+        "ties": [
+          [
+            "left",
+            "right"
+          ]
+        ],
+        "tiesCompleteOnSuccess": true,
+        "totalDecoder": null
+      },
+      {
+        "cost": 2,
+        "distinctSubsets": 3,
+        "imageAdequate": true,
+        "instrumentReads": 36,
+        "outcome": "repaired",
+        "pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            7
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            10,
+            11
+          ]
+        ],
+        "peakPending": 1,
+        "report": [
+          {
+            "base": 0,
+            "bits": [
+              false,
+              false
+            ]
+          },
+          {
+            "base": 0,
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "base": 1,
+            "bits": [
+              false,
+              false
+            ]
+          },
+          {
+            "base": 1,
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "base": 2,
+            "bits": [
+              false,
+              false
+            ]
+          },
+          {
+            "base": 2,
+            "bits": [
+              false,
+              true
+            ]
+          },
+          {
+            "base": 3,
+            "bits": [
+              false,
+              false
+            ]
+          },
+          {
+            "base": 3,
+            "bits": [
+              false,
+              true
+            ]
+          },
+          {
+            "base": 4,
+            "bits": [
+              false,
+              false
+            ]
+          },
+          {
+            "base": 4,
+            "bits": [
+              true,
+              false
+            ]
+          },
+          {
+            "base": 5,
+            "bits": [
+              false,
+              false
+            ]
+          },
+          {
+            "base": 5,
+            "bits": [
+              false,
+              true
+            ]
+          }
+        ],
+        "selected": [
+          "left",
+          "right"
+        ],
+        "subsetEvaluations": 3,
+        "task": "greedy-stuck",
+        "ties": [
+          [
+            "left",
+            "right"
+          ]
+        ],
+        "tiesCompleteOnSuccess": true,
+        "totalDecoder": null
+      }
+    ]
+  },
+  "cases": {
+    "greedy": [
+      {
+        "task": "tied-feasible",
+        "outcome": "repaired",
+        "price": 2,
+        "minimumWithinBudget": 2,
+        "subsetEvaluations": 12,
+        "distinctSubsets": 10,
+        "instrumentReads": 20,
+        "peakPending": 1,
+        "searchMedianNs": 52378,
+        "replayMedianNs": 15951
+      },
+      {
+        "task": "incapable",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 8,
+        "peakPending": 0,
+        "searchMedianNs": 8319,
+        "replayMedianNs": 6289
+      },
+      {
+        "task": "budget-short",
+        "outcome": "unsupported",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 11,
+        "distinctSubsets": 10,
+        "instrumentReads": 20,
+        "peakPending": 1,
+        "searchMedianNs": 45324,
+        "replayMedianNs": 4439
+      },
+      {
+        "task": "adequate",
+        "outcome": "alreadyAdequate",
+        "price": 0,
+        "minimumWithinBudget": 0,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 0,
+        "peakPending": 0,
+        "searchMedianNs": 898,
+        "replayMedianNs": 1341
+      },
+      {
+        "task": "off-image",
+        "outcome": "alreadyAdequate",
+        "price": 0,
+        "minimumWithinBudget": 0,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 0,
+        "peakPending": 0,
+        "searchMedianNs": 878,
+        "replayMedianNs": 1369
+      },
+      {
+        "task": "constant-demand",
+        "outcome": "alreadyAdequate",
+        "price": 0,
+        "minimumWithinBudget": 0,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 0,
+        "peakPending": 0,
+        "searchMedianNs": 899,
+        "replayMedianNs": 1326
+      },
+      {
+        "task": "over-cap",
+        "outcome": "unsupported",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 0,
+        "peakPending": 0,
+        "searchMedianNs": 420,
+        "replayMedianNs": 397
+      },
+      {
+        "task": "invalid-id",
+        "outcome": "invalid",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": null,
+        "distinctSubsets": null,
+        "instrumentReads": null,
+        "peakPending": null,
+        "searchMedianNs": null,
+        "replayMedianNs": null
+      },
+      {
+        "task": "greedy-gap",
+        "outcome": "repaired",
+        "price": 3,
+        "minimumWithinBudget": 2,
+        "subsetEvaluations": 10,
+        "distinctSubsets": 7,
+        "instrumentReads": 36,
+        "peakPending": 1,
+        "searchMedianNs": 74392,
+        "replayMedianNs": 40714
+      },
+      {
+        "task": "greedy-stuck",
+        "outcome": "unsupported",
+        "price": null,
+        "minimumWithinBudget": 2,
+        "subsetEvaluations": 9,
+        "distinctSubsets": 7,
+        "instrumentReads": 36,
+        "peakPending": 1,
+        "searchMedianNs": 59956,
+        "replayMedianNs": 8289
+      },
+      {
+        "task": "held-1729-00",
+        "outcome": "unsupported",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 15,
+        "distinctSubsets": 13,
+        "instrumentReads": 120,
+        "peakPending": 1,
+        "searchMedianNs": 161618,
+        "replayMedianNs": 21695
+      },
+      {
+        "task": "held-1729-01",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 78,
+        "peakPending": 0,
+        "searchMedianNs": 64530,
+        "replayMedianNs": 34427
+      },
+      {
+        "task": "held-1729-02",
+        "outcome": "alreadyAdequate",
+        "price": 0,
+        "minimumWithinBudget": 0,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 0,
+        "peakPending": 0,
+        "searchMedianNs": 2582,
+        "replayMedianNs": 3214
+      },
+      {
+        "task": "held-1729-03",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 112,
+        "peakPending": 0,
+        "searchMedianNs": 76105,
+        "replayMedianNs": 39412
+      },
+      {
+        "task": "held-1729-04",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 108,
+        "peakPending": 0,
+        "searchMedianNs": 64161,
+        "replayMedianNs": 31172
+      },
+      {
+        "task": "held-1729-05",
+        "outcome": "unsupported",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 18,
+        "distinctSubsets": 15,
+        "instrumentReads": 130,
+        "peakPending": 1,
+        "searchMedianNs": 185472,
+        "replayMedianNs": 23453
+      },
+      {
+        "task": "held-1729-06",
+        "outcome": "alreadyAdequate",
+        "price": 0,
+        "minimumWithinBudget": 0,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 0,
+        "peakPending": 0,
+        "searchMedianNs": 2012,
+        "replayMedianNs": 2512
+      },
+      {
+        "task": "held-1729-07",
+        "outcome": "repaired",
+        "price": 10,
+        "minimumWithinBudget": 10,
+        "subsetEvaluations": 13,
+        "distinctSubsets": 10,
+        "instrumentReads": 48,
+        "peakPending": 1,
+        "searchMedianNs": 83583,
+        "replayMedianNs": 40687
+      },
+      {
+        "task": "held-1729-08",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 24,
+        "peakPending": 0,
+        "searchMedianNs": 19943,
+        "replayMedianNs": 10422
+      },
+      {
+        "task": "held-1729-09",
+        "outcome": "repaired",
+        "price": 2,
+        "minimumWithinBudget": 2,
+        "subsetEvaluations": 8,
+        "distinctSubsets": 7,
+        "instrumentReads": 36,
+        "peakPending": 1,
+        "searchMedianNs": 53420,
+        "replayMedianNs": 16525
+      },
+      {
+        "task": "held-1729-10",
+        "outcome": "repaired",
+        "price": 5,
+        "minimumWithinBudget": 5,
+        "subsetEvaluations": 12,
+        "distinctSubsets": 10,
+        "instrumentReads": 60,
+        "peakPending": 1,
+        "searchMedianNs": 85116,
+        "replayMedianNs": 34156
+      },
+      {
+        "task": "held-1729-11",
+        "outcome": "unsupported",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 3,
+        "distinctSubsets": 3,
+        "instrumentReads": 20,
+        "peakPending": 1,
+        "searchMedianNs": 27059,
+        "replayMedianNs": 6378
+      },
+      {
+        "task": "held-1729-12",
+        "outcome": "repaired",
+        "price": 7,
+        "minimumWithinBudget": 7,
+        "subsetEvaluations": 10,
+        "distinctSubsets": 8,
+        "instrumentReads": 48,
+        "peakPending": 1,
+        "searchMedianNs": 71405,
+        "replayMedianNs": 33679
+      },
+      {
+        "task": "held-1729-13",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 48,
+        "peakPending": 0,
+        "searchMedianNs": 28464,
+        "replayMedianNs": 10631
+      },
+      {
+        "task": "held-1729-14",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 32,
+        "peakPending": 0,
+        "searchMedianNs": 27097,
+        "replayMedianNs": 15812
+      },
+      {
+        "task": "held-1729-15",
+        "outcome": "unsupported",
+        "price": null,
+        "minimumWithinBudget": 8,
+        "subsetEvaluations": 18,
+        "distinctSubsets": 16,
+        "instrumentReads": 60,
+        "peakPending": 1,
+        "searchMedianNs": 114274,
+        "replayMedianNs": 8574
+      },
+      {
+        "task": "held-9341-00",
+        "outcome": "repaired",
+        "price": 9,
+        "minimumWithinBudget": 7,
+        "subsetEvaluations": 25,
+        "distinctSubsets": 22,
+        "instrumentReads": 160,
+        "peakPending": 1,
+        "searchMedianNs": 219886,
+        "replayMedianNs": 68681
+      },
+      {
+        "task": "held-9341-01",
+        "outcome": "repaired",
+        "price": 3,
+        "minimumWithinBudget": 3,
+        "subsetEvaluations": 4,
+        "distinctSubsets": 3,
+        "instrumentReads": 16,
+        "peakPending": 1,
+        "searchMedianNs": 30619,
+        "replayMedianNs": 18145
+      },
+      {
+        "task": "held-9341-02",
+        "outcome": "unsupported",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 24,
+        "distinctSubsets": 22,
+        "instrumentReads": 208,
+        "peakPending": 1,
+        "searchMedianNs": 267988,
+        "replayMedianNs": 24976
+      },
+      {
+        "task": "held-9341-03",
+        "outcome": "repaired",
+        "price": 2,
+        "minimumWithinBudget": 2,
+        "subsetEvaluations": 12,
+        "distinctSubsets": 10,
+        "instrumentReads": 70,
+        "peakPending": 1,
+        "searchMedianNs": 95365,
+        "replayMedianNs": 39403
+      },
+      {
+        "task": "held-9341-04",
+        "outcome": "unsupported",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 12,
+        "distinctSubsets": 10,
+        "instrumentReads": 48,
+        "peakPending": 1,
+        "searchMedianNs": 71944,
+        "replayMedianNs": 8547
+      },
+      {
+        "task": "held-9341-05",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 112,
+        "peakPending": 0,
+        "searchMedianNs": 66897,
+        "replayMedianNs": 29893
+      },
+      {
+        "task": "held-9341-06",
+        "outcome": "repaired",
+        "price": 8,
+        "minimumWithinBudget": 8,
+        "subsetEvaluations": 16,
+        "distinctSubsets": 13,
+        "instrumentReads": 80,
+        "peakPending": 1,
+        "searchMedianNs": 132685,
+        "replayMedianNs": 52156
+      },
+      {
+        "task": "held-9341-07",
+        "outcome": "repaired",
+        "price": 6,
+        "minimumWithinBudget": 5,
+        "subsetEvaluations": 25,
+        "distinctSubsets": 22,
+        "instrumentReads": 96,
+        "peakPending": 1,
+        "searchMedianNs": 158444,
+        "replayMedianNs": 40369
+      },
+      {
+        "task": "held-9341-08",
+        "outcome": "unsupported",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 21,
+        "distinctSubsets": 19,
+        "instrumentReads": 98,
+        "peakPending": 1,
+        "searchMedianNs": 135293,
+        "replayMedianNs": 11273
+      },
+      {
+        "task": "held-9341-09",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 96,
+        "peakPending": 0,
+        "searchMedianNs": 57670,
+        "replayMedianNs": 23114
+      },
+      {
+        "task": "held-9341-10",
+        "outcome": "repaired",
+        "price": 4,
+        "minimumWithinBudget": 4,
+        "subsetEvaluations": 13,
+        "distinctSubsets": 10,
+        "instrumentReads": 56,
+        "peakPending": 1,
+        "searchMedianNs": 92621,
+        "replayMedianNs": 47074
+      },
+      {
+        "task": "held-9341-11",
+        "outcome": "unsupported",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 7,
+        "distinctSubsets": 7,
+        "instrumentReads": 96,
+        "peakPending": 1,
+        "searchMedianNs": 76858,
+        "replayMedianNs": 12250
+      },
+      {
+        "task": "held-9341-12",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 48,
+        "peakPending": 0,
+        "searchMedianNs": 33027,
+        "replayMedianNs": 16969
+      },
+      {
+        "task": "held-9341-13",
+        "outcome": "unsupported",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 3,
+        "distinctSubsets": 3,
+        "instrumentReads": 16,
+        "peakPending": 1,
+        "searchMedianNs": 22866,
+        "replayMedianNs": 5139
+      },
+      {
+        "task": "held-9341-14",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 160,
+        "peakPending": 0,
+        "searchMedianNs": 117703,
+        "replayMedianNs": 49427
+      },
+      {
+        "task": "held-9341-15",
+        "outcome": "repaired",
+        "price": 3,
+        "minimumWithinBudget": 3,
+        "subsetEvaluations": 14,
+        "distinctSubsets": 12,
+        "instrumentReads": 72,
+        "peakPending": 1,
+        "searchMedianNs": 98878,
+        "replayMedianNs": 34488
+      },
+      {
+        "task": "held-61153-00",
+        "outcome": "repaired",
+        "price": 8,
+        "minimumWithinBudget": 8,
+        "subsetEvaluations": 10,
+        "distinctSubsets": 8,
+        "instrumentReads": 32,
+        "peakPending": 1,
+        "searchMedianNs": 58662,
+        "replayMedianNs": 24311
+      },
+      {
+        "task": "held-61153-01",
+        "outcome": "unsupported",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 4,
+        "distinctSubsets": 4,
+        "instrumentReads": 66,
+        "peakPending": 1,
+        "searchMedianNs": 60782,
+        "replayMedianNs": 17475
+      },
+      {
+        "task": "held-61153-02",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 20,
+        "peakPending": 0,
+        "searchMedianNs": 15405,
+        "replayMedianNs": 8050
+      },
+      {
+        "task": "held-61153-03",
+        "outcome": "unsupported",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 21,
+        "distinctSubsets": 19,
+        "instrumentReads": 112,
+        "peakPending": 1,
+        "searchMedianNs": 154763,
+        "replayMedianNs": 13026
+      },
+      {
+        "task": "held-61153-04",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 28,
+        "peakPending": 0,
+        "searchMedianNs": 22466,
+        "replayMedianNs": 12469
+      },
+      {
+        "task": "held-61153-05",
+        "outcome": "repaired",
+        "price": 6,
+        "minimumWithinBudget": 6,
+        "subsetEvaluations": 16,
+        "distinctSubsets": 13,
+        "instrumentReads": 80,
+        "peakPending": 1,
+        "searchMedianNs": 133520,
+        "replayMedianNs": 54178
+      },
+      {
+        "task": "held-61153-06",
+        "outcome": "repaired",
+        "price": 7,
+        "minimumWithinBudget": 7,
+        "subsetEvaluations": 8,
+        "distinctSubsets": 6,
+        "instrumentReads": 54,
+        "peakPending": 1,
+        "searchMedianNs": 76842,
+        "replayMedianNs": 45575
+      },
+      {
+        "task": "held-61153-07",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 96,
+        "peakPending": 0,
+        "searchMedianNs": 53583,
+        "replayMedianNs": 24639
+      },
+      {
+        "task": "held-61153-08",
+        "outcome": "repaired",
+        "price": 5,
+        "minimumWithinBudget": 5,
+        "subsetEvaluations": 19,
+        "distinctSubsets": 16,
+        "instrumentReads": 120,
+        "peakPending": 1,
+        "searchMedianNs": 188677,
+        "replayMedianNs": 63946
+      },
+      {
+        "task": "held-61153-09",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 110,
+        "peakPending": 0,
+        "searchMedianNs": 68140,
+        "replayMedianNs": 32761
+      },
+      {
+        "task": "held-61153-10",
+        "outcome": "repaired",
+        "price": 4,
+        "minimumWithinBudget": 4,
+        "subsetEvaluations": 16,
+        "distinctSubsets": 14,
+        "instrumentReads": 126,
+        "peakPending": 1,
+        "searchMedianNs": 154001,
+        "replayMedianNs": 49893
+      },
+      {
+        "task": "held-61153-11",
+        "outcome": "unsupported",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 9,
+        "distinctSubsets": 8,
+        "instrumentReads": 64,
+        "peakPending": 1,
+        "searchMedianNs": 76744,
+        "replayMedianNs": 12023
+      },
+      {
+        "task": "held-61153-12",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 84,
+        "peakPending": 0,
+        "searchMedianNs": 45511,
+        "replayMedianNs": 14291
+      },
+      {
+        "task": "held-61153-13",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 80,
+        "peakPending": 0,
+        "searchMedianNs": 45516,
+        "replayMedianNs": 16286
+      },
+      {
+        "task": "held-61153-14",
+        "outcome": "unsupported",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 11,
+        "distinctSubsets": 10,
+        "instrumentReads": 100,
+        "peakPending": 1,
+        "searchMedianNs": 92477,
+        "replayMedianNs": 16109
+      },
+      {
+        "task": "held-61153-15",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 60,
+        "peakPending": 0,
+        "searchMedianNs": 39767,
+        "replayMedianNs": 17470
+      }
+    ],
+    "exhaustive": [
+      {
+        "task": "tied-feasible",
+        "outcome": "repaired",
+        "price": 2,
+        "minimumWithinBudget": 2,
+        "subsetEvaluations": 32,
+        "distinctSubsets": 32,
+        "instrumentReads": 20,
+        "peakPending": 1,
+        "searchMedianNs": 178941,
+        "replayMedianNs": 35219
+      },
+      {
+        "task": "incapable",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 8,
+        "peakPending": 0,
+        "searchMedianNs": 14120,
+        "replayMedianNs": 10204
+      },
+      {
+        "task": "budget-short",
+        "outcome": "budgetRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 32,
+        "distinctSubsets": 32,
+        "instrumentReads": 20,
+        "peakPending": 1,
+        "searchMedianNs": 183020,
+        "replayMedianNs": 133004
+      },
+      {
+        "task": "adequate",
+        "outcome": "alreadyAdequate",
+        "price": 0,
+        "minimumWithinBudget": 0,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 0,
+        "peakPending": 0,
+        "searchMedianNs": 850,
+        "replayMedianNs": 1331
+      },
+      {
+        "task": "off-image",
+        "outcome": "alreadyAdequate",
+        "price": 0,
+        "minimumWithinBudget": 0,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 0,
+        "peakPending": 0,
+        "searchMedianNs": 825,
+        "replayMedianNs": 1309
+      },
+      {
+        "task": "constant-demand",
+        "outcome": "alreadyAdequate",
+        "price": 0,
+        "minimumWithinBudget": 0,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 0,
+        "peakPending": 0,
+        "searchMedianNs": 858,
+        "replayMedianNs": 1285
+      },
+      {
+        "task": "over-cap",
+        "outcome": "unsupported",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 0,
+        "peakPending": 0,
+        "searchMedianNs": 400,
+        "replayMedianNs": 371
+      },
+      {
+        "task": "invalid-id",
+        "outcome": "invalid",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": null,
+        "distinctSubsets": null,
+        "instrumentReads": null,
+        "peakPending": null,
+        "searchMedianNs": null,
+        "replayMedianNs": null
+      },
+      {
+        "task": "greedy-gap",
+        "outcome": "repaired",
+        "price": 2,
+        "minimumWithinBudget": 2,
+        "subsetEvaluations": 8,
+        "distinctSubsets": 8,
+        "instrumentReads": 36,
+        "peakPending": 1,
+        "searchMedianNs": 60191,
+        "replayMedianNs": 32619
+      },
+      {
+        "task": "greedy-stuck",
+        "outcome": "repaired",
+        "price": 2,
+        "minimumWithinBudget": 2,
+        "subsetEvaluations": 8,
+        "distinctSubsets": 8,
+        "instrumentReads": 36,
+        "peakPending": 1,
+        "searchMedianNs": 97131,
+        "replayMedianNs": 52014
+      },
+      {
+        "task": "held-1729-00",
+        "outcome": "budgetRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 32,
+        "distinctSubsets": 32,
+        "instrumentReads": 120,
+        "peakPending": 1,
+        "searchMedianNs": 317088,
+        "replayMedianNs": 181678
+      },
+      {
+        "task": "held-1729-01",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 78,
+        "peakPending": 0,
+        "searchMedianNs": 57960,
+        "replayMedianNs": 32557
+      },
+      {
+        "task": "held-1729-02",
+        "outcome": "alreadyAdequate",
+        "price": 0,
+        "minimumWithinBudget": 0,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 0,
+        "peakPending": 0,
+        "searchMedianNs": 2649,
+        "replayMedianNs": 3056
+      },
+      {
+        "task": "held-1729-03",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 112,
+        "peakPending": 0,
+        "searchMedianNs": 73241,
+        "replayMedianNs": 37946
+      },
+      {
+        "task": "held-1729-04",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 108,
+        "peakPending": 0,
+        "searchMedianNs": 63601,
+        "replayMedianNs": 31810
+      },
+      {
+        "task": "held-1729-05",
+        "outcome": "budgetRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 32,
+        "distinctSubsets": 32,
+        "instrumentReads": 130,
+        "peakPending": 1,
+        "searchMedianNs": 256822,
+        "replayMedianNs": 493412
+      },
+      {
+        "task": "held-1729-06",
+        "outcome": "alreadyAdequate",
+        "price": 0,
+        "minimumWithinBudget": 0,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 0,
+        "peakPending": 0,
+        "searchMedianNs": 2079,
+        "replayMedianNs": 2572
+      },
+      {
+        "task": "held-1729-07",
+        "outcome": "repaired",
+        "price": 10,
+        "minimumWithinBudget": 10,
+        "subsetEvaluations": 16,
+        "distinctSubsets": 16,
+        "instrumentReads": 48,
+        "peakPending": 1,
+        "searchMedianNs": 107637,
+        "replayMedianNs": 39862
+      },
+      {
+        "task": "held-1729-08",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 24,
+        "peakPending": 0,
+        "searchMedianNs": 19645,
+        "replayMedianNs": 10458
+      },
+      {
+        "task": "held-1729-09",
+        "outcome": "repaired",
+        "price": 2,
+        "minimumWithinBudget": 2,
+        "subsetEvaluations": 64,
+        "distinctSubsets": 64,
+        "instrumentReads": 36,
+        "peakPending": 1,
+        "searchMedianNs": 377755,
+        "replayMedianNs": 17921
+      },
+      {
+        "task": "held-1729-10",
+        "outcome": "repaired",
+        "price": 5,
+        "minimumWithinBudget": 5,
+        "subsetEvaluations": 32,
+        "distinctSubsets": 32,
+        "instrumentReads": 60,
+        "peakPending": 1,
+        "searchMedianNs": 205296,
+        "replayMedianNs": 34676
+      },
+      {
+        "task": "held-1729-11",
+        "outcome": "budgetRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 4,
+        "distinctSubsets": 4,
+        "instrumentReads": 20,
+        "peakPending": 1,
+        "searchMedianNs": 31155,
+        "replayMedianNs": 20020
+      },
+      {
+        "task": "held-1729-12",
+        "outcome": "repaired",
+        "price": 7,
+        "minimumWithinBudget": 7,
+        "subsetEvaluations": 16,
+        "distinctSubsets": 16,
+        "instrumentReads": 48,
+        "peakPending": 1,
+        "searchMedianNs": 105094,
+        "replayMedianNs": 32664
+      },
+      {
+        "task": "held-1729-13",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 48,
+        "peakPending": 0,
+        "searchMedianNs": 28162,
+        "replayMedianNs": 10348
+      },
+      {
+        "task": "held-1729-14",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 32,
+        "peakPending": 0,
+        "searchMedianNs": 26550,
+        "replayMedianNs": 15552
+      },
+      {
+        "task": "held-1729-15",
+        "outcome": "repaired",
+        "price": 8,
+        "minimumWithinBudget": 8,
+        "subsetEvaluations": 64,
+        "distinctSubsets": 64,
+        "instrumentReads": 60,
+        "peakPending": 1,
+        "searchMedianNs": 383417,
+        "replayMedianNs": 29597
+      },
+      {
+        "task": "held-9341-00",
+        "outcome": "repaired",
+        "price": 7,
+        "minimumWithinBudget": 7,
+        "subsetEvaluations": 256,
+        "distinctSubsets": 256,
+        "instrumentReads": 160,
+        "peakPending": 1,
+        "searchMedianNs": 1776495,
+        "replayMedianNs": 56120
+      },
+      {
+        "task": "held-9341-01",
+        "outcome": "repaired",
+        "price": 3,
+        "minimumWithinBudget": 3,
+        "subsetEvaluations": 4,
+        "distinctSubsets": 4,
+        "instrumentReads": 16,
+        "peakPending": 1,
+        "searchMedianNs": 26700,
+        "replayMedianNs": 16727
+      },
+      {
+        "task": "held-9341-02",
+        "outcome": "budgetRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 256,
+        "distinctSubsets": 256,
+        "instrumentReads": 208,
+        "peakPending": 1,
+        "searchMedianNs": 1712216,
+        "replayMedianNs": 963458
+      },
+      {
+        "task": "held-9341-03",
+        "outcome": "repaired",
+        "price": 2,
+        "minimumWithinBudget": 2,
+        "subsetEvaluations": 32,
+        "distinctSubsets": 32,
+        "instrumentReads": 70,
+        "peakPending": 1,
+        "searchMedianNs": 216347,
+        "replayMedianNs": 40544
+      },
+      {
+        "task": "held-9341-04",
+        "outcome": "budgetRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 16,
+        "distinctSubsets": 16,
+        "instrumentReads": 48,
+        "peakPending": 1,
+        "searchMedianNs": 103474,
+        "replayMedianNs": 70552
+      },
+      {
+        "task": "held-9341-05",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 112,
+        "peakPending": 0,
+        "searchMedianNs": 69262,
+        "replayMedianNs": 30877
+      },
+      {
+        "task": "held-9341-06",
+        "outcome": "repaired",
+        "price": 8,
+        "minimumWithinBudget": 8,
+        "subsetEvaluations": 32,
+        "distinctSubsets": 32,
+        "instrumentReads": 80,
+        "peakPending": 1,
+        "searchMedianNs": 224962,
+        "replayMedianNs": 51285
+      },
+      {
+        "task": "held-9341-07",
+        "outcome": "repaired",
+        "price": 5,
+        "minimumWithinBudget": 5,
+        "subsetEvaluations": 256,
+        "distinctSubsets": 256,
+        "instrumentReads": 96,
+        "peakPending": 1,
+        "searchMedianNs": 2516844,
+        "replayMedianNs": 125143
+      },
+      {
+        "task": "held-9341-08",
+        "outcome": "budgetRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 128,
+        "distinctSubsets": 128,
+        "instrumentReads": 98,
+        "peakPending": 1,
+        "searchMedianNs": 1413451,
+        "replayMedianNs": 904456
+      },
+      {
+        "task": "held-9341-09",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 96,
+        "peakPending": 0,
+        "searchMedianNs": 96796,
+        "replayMedianNs": 39942
+      },
+      {
+        "task": "held-9341-10",
+        "outcome": "repaired",
+        "price": 4,
+        "minimumWithinBudget": 4,
+        "subsetEvaluations": 16,
+        "distinctSubsets": 16,
+        "instrumentReads": 56,
+        "peakPending": 1,
+        "searchMedianNs": 190169,
+        "replayMedianNs": 73269
+      },
+      {
+        "task": "held-9341-11",
+        "outcome": "budgetRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 64,
+        "distinctSubsets": 64,
+        "instrumentReads": 96,
+        "peakPending": 1,
+        "searchMedianNs": 696841,
+        "replayMedianNs": 341658
+      },
+      {
+        "task": "held-9341-12",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 48,
+        "peakPending": 0,
+        "searchMedianNs": 33096,
+        "replayMedianNs": 17026
+      },
+      {
+        "task": "held-9341-13",
+        "outcome": "budgetRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 4,
+        "distinctSubsets": 4,
+        "instrumentReads": 16,
+        "peakPending": 1,
+        "searchMedianNs": 29462,
+        "replayMedianNs": 16803
+      },
+      {
+        "task": "held-9341-14",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 160,
+        "peakPending": 0,
+        "searchMedianNs": 107189,
+        "replayMedianNs": 47258
+      },
+      {
+        "task": "held-9341-15",
+        "outcome": "repaired",
+        "price": 3,
+        "minimumWithinBudget": 3,
+        "subsetEvaluations": 64,
+        "distinctSubsets": 64,
+        "instrumentReads": 72,
+        "peakPending": 1,
+        "searchMedianNs": 577211,
+        "replayMedianNs": 62397
+      },
+      {
+        "task": "held-61153-00",
+        "outcome": "repaired",
+        "price": 8,
+        "minimumWithinBudget": 8,
+        "subsetEvaluations": 16,
+        "distinctSubsets": 16,
+        "instrumentReads": 32,
+        "peakPending": 1,
+        "searchMedianNs": 151862,
+        "replayMedianNs": 65911
+      },
+      {
+        "task": "held-61153-01",
+        "outcome": "budgetRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 8,
+        "distinctSubsets": 8,
+        "instrumentReads": 66,
+        "peakPending": 1,
+        "searchMedianNs": 80118,
+        "replayMedianNs": 49481
+      },
+      {
+        "task": "held-61153-02",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 20,
+        "peakPending": 0,
+        "searchMedianNs": 15689,
+        "replayMedianNs": 8013
+      },
+      {
+        "task": "held-61153-03",
+        "outcome": "budgetRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 128,
+        "distinctSubsets": 128,
+        "instrumentReads": 112,
+        "peakPending": 1,
+        "searchMedianNs": 1357300,
+        "replayMedianNs": 1020815
+      },
+      {
+        "task": "held-61153-04",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 28,
+        "peakPending": 0,
+        "searchMedianNs": 36357,
+        "replayMedianNs": 20359
+      },
+      {
+        "task": "held-61153-05",
+        "outcome": "repaired",
+        "price": 6,
+        "minimumWithinBudget": 6,
+        "subsetEvaluations": 32,
+        "distinctSubsets": 32,
+        "instrumentReads": 80,
+        "peakPending": 1,
+        "searchMedianNs": 379058,
+        "replayMedianNs": 84092
+      },
+      {
+        "task": "held-61153-06",
+        "outcome": "repaired",
+        "price": 7,
+        "minimumWithinBudget": 7,
+        "subsetEvaluations": 8,
+        "distinctSubsets": 8,
+        "instrumentReads": 54,
+        "peakPending": 1,
+        "searchMedianNs": 107968,
+        "replayMedianNs": 72317
+      },
+      {
+        "task": "held-61153-07",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 96,
+        "peakPending": 0,
+        "searchMedianNs": 87770,
+        "replayMedianNs": 40008
+      },
+      {
+        "task": "held-61153-08",
+        "outcome": "repaired",
+        "price": 5,
+        "minimumWithinBudget": 5,
+        "subsetEvaluations": 64,
+        "distinctSubsets": 64,
+        "instrumentReads": 120,
+        "peakPending": 1,
+        "searchMedianNs": 885665,
+        "replayMedianNs": 116453
+      },
+      {
+        "task": "held-61153-09",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 110,
+        "peakPending": 0,
+        "searchMedianNs": 103207,
+        "replayMedianNs": 48628
+      },
+      {
+        "task": "held-61153-10",
+        "outcome": "repaired",
+        "price": 4,
+        "minimumWithinBudget": 4,
+        "subsetEvaluations": 128,
+        "distinctSubsets": 128,
+        "instrumentReads": 126,
+        "peakPending": 1,
+        "searchMedianNs": 1429755,
+        "replayMedianNs": 94438
+      },
+      {
+        "task": "held-61153-11",
+        "outcome": "budgetRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 16,
+        "distinctSubsets": 16,
+        "instrumentReads": 64,
+        "peakPending": 1,
+        "searchMedianNs": 204535,
+        "replayMedianNs": 120859
+      },
+      {
+        "task": "held-61153-12",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 84,
+        "peakPending": 0,
+        "searchMedianNs": 68987,
+        "replayMedianNs": 23098
+      },
+      {
+        "task": "held-61153-13",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 80,
+        "peakPending": 0,
+        "searchMedianNs": 69922,
+        "replayMedianNs": 25925
+      },
+      {
+        "task": "held-61153-14",
+        "outcome": "budgetRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 32,
+        "distinctSubsets": 32,
+        "instrumentReads": 100,
+        "peakPending": 1,
+        "searchMedianNs": 384757,
+        "replayMedianNs": 183203
+      },
+      {
+        "task": "held-61153-15",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 60,
+        "peakPending": 0,
+        "searchMedianNs": 63459,
+        "replayMedianNs": 28562
+      }
+    ],
+    "witnessed": [
+      {
+        "task": "tied-feasible",
+        "outcome": "repaired",
+        "price": 2,
+        "minimumWithinBudget": 2,
+        "subsetEvaluations": 5,
+        "distinctSubsets": 5,
+        "instrumentReads": 20,
+        "peakPending": 3,
+        "searchMedianNs": 63464,
+        "replayMedianNs": 34447
+      },
+      {
+        "task": "incapable",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 8,
+        "peakPending": 0,
+        "searchMedianNs": 8312,
+        "replayMedianNs": 6140
+      },
+      {
+        "task": "budget-short",
+        "outcome": "budgetRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 2,
+        "distinctSubsets": 2,
+        "instrumentReads": 20,
+        "peakPending": 1,
+        "searchMedianNs": 39357,
+        "replayMedianNs": 97736
+      },
+      {
+        "task": "adequate",
+        "outcome": "alreadyAdequate",
+        "price": 0,
+        "minimumWithinBudget": 0,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 0,
+        "peakPending": 0,
+        "searchMedianNs": 847,
+        "replayMedianNs": 1345
+      },
+      {
+        "task": "off-image",
+        "outcome": "alreadyAdequate",
+        "price": 0,
+        "minimumWithinBudget": 0,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 0,
+        "peakPending": 0,
+        "searchMedianNs": 839,
+        "replayMedianNs": 1306
+      },
+      {
+        "task": "constant-demand",
+        "outcome": "alreadyAdequate",
+        "price": 0,
+        "minimumWithinBudget": 0,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 0,
+        "peakPending": 0,
+        "searchMedianNs": 825,
+        "replayMedianNs": 1294
+      },
+      {
+        "task": "over-cap",
+        "outcome": "unsupported",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 0,
+        "peakPending": 0,
+        "searchMedianNs": 448,
+        "replayMedianNs": 364
+      },
+      {
+        "task": "invalid-id",
+        "outcome": "invalid",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": null,
+        "distinctSubsets": null,
+        "instrumentReads": null,
+        "peakPending": null,
+        "searchMedianNs": null,
+        "replayMedianNs": null
+      },
+      {
+        "task": "greedy-gap",
+        "outcome": "repaired",
+        "price": 2,
+        "minimumWithinBudget": 2,
+        "subsetEvaluations": 3,
+        "distinctSubsets": 3,
+        "instrumentReads": 36,
+        "peakPending": 1,
+        "searchMedianNs": 68749,
+        "replayMedianNs": 33414
+      },
+      {
+        "task": "greedy-stuck",
+        "outcome": "repaired",
+        "price": 2,
+        "minimumWithinBudget": 2,
+        "subsetEvaluations": 3,
+        "distinctSubsets": 3,
+        "instrumentReads": 36,
+        "peakPending": 1,
+        "searchMedianNs": 68082,
+        "replayMedianNs": 33387
+      },
+      {
+        "task": "held-1729-00",
+        "outcome": "budgetRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 2,
+        "distinctSubsets": 2,
+        "instrumentReads": 120,
+        "peakPending": 1,
+        "searchMedianNs": 146283,
+        "replayMedianNs": 150528
+      },
+      {
+        "task": "held-1729-01",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 78,
+        "peakPending": 0,
+        "searchMedianNs": 59440,
+        "replayMedianNs": 33173
+      },
+      {
+        "task": "held-1729-02",
+        "outcome": "alreadyAdequate",
+        "price": 0,
+        "minimumWithinBudget": 0,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 0,
+        "peakPending": 0,
+        "searchMedianNs": 2643,
+        "replayMedianNs": 3186
+      },
+      {
+        "task": "held-1729-03",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 112,
+        "peakPending": 0,
+        "searchMedianNs": 75762,
+        "replayMedianNs": 39064
+      },
+      {
+        "task": "held-1729-04",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 108,
+        "peakPending": 0,
+        "searchMedianNs": 75484,
+        "replayMedianNs": 34778
+      },
+      {
+        "task": "held-1729-05",
+        "outcome": "budgetRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 3,
+        "distinctSubsets": 3,
+        "instrumentReads": 130,
+        "peakPending": 1,
+        "searchMedianNs": 165730,
+        "replayMedianNs": 489583
+      },
+      {
+        "task": "held-1729-06",
+        "outcome": "alreadyAdequate",
+        "price": 0,
+        "minimumWithinBudget": 0,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 0,
+        "peakPending": 0,
+        "searchMedianNs": 2092,
+        "replayMedianNs": 2645
+      },
+      {
+        "task": "held-1729-07",
+        "outcome": "repaired",
+        "price": 10,
+        "minimumWithinBudget": 10,
+        "subsetEvaluations": 4,
+        "distinctSubsets": 4,
+        "instrumentReads": 48,
+        "peakPending": 1,
+        "searchMedianNs": 89825,
+        "replayMedianNs": 40620
+      },
+      {
+        "task": "held-1729-08",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 24,
+        "peakPending": 0,
+        "searchMedianNs": 24045,
+        "replayMedianNs": 11702
+      },
+      {
+        "task": "held-1729-09",
+        "outcome": "repaired",
+        "price": 2,
+        "minimumWithinBudget": 2,
+        "subsetEvaluations": 2,
+        "distinctSubsets": 2,
+        "instrumentReads": 36,
+        "peakPending": 1,
+        "searchMedianNs": 49893,
+        "replayMedianNs": 16798
+      },
+      {
+        "task": "held-1729-10",
+        "outcome": "repaired",
+        "price": 5,
+        "minimumWithinBudget": 5,
+        "subsetEvaluations": 3,
+        "distinctSubsets": 3,
+        "instrumentReads": 60,
+        "peakPending": 1,
+        "searchMedianNs": 78589,
+        "replayMedianNs": 32470
+      },
+      {
+        "task": "held-1729-11",
+        "outcome": "budgetRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 1,
+        "distinctSubsets": 1,
+        "instrumentReads": 20,
+        "peakPending": 1,
+        "searchMedianNs": 32747,
+        "replayMedianNs": 20799
+      },
+      {
+        "task": "held-1729-12",
+        "outcome": "repaired",
+        "price": 7,
+        "minimumWithinBudget": 7,
+        "subsetEvaluations": 4,
+        "distinctSubsets": 4,
+        "instrumentReads": 48,
+        "peakPending": 2,
+        "searchMedianNs": 80864,
+        "replayMedianNs": 33302
+      },
+      {
+        "task": "held-1729-13",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 48,
+        "peakPending": 0,
+        "searchMedianNs": 29143,
+        "replayMedianNs": 10886
+      },
+      {
+        "task": "held-1729-14",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 32,
+        "peakPending": 0,
+        "searchMedianNs": 27392,
+        "replayMedianNs": 15969
+      },
+      {
+        "task": "held-1729-15",
+        "outcome": "repaired",
+        "price": 8,
+        "minimumWithinBudget": 8,
+        "subsetEvaluations": 3,
+        "distinctSubsets": 3,
+        "instrumentReads": 60,
+        "peakPending": 1,
+        "searchMedianNs": 81295,
+        "replayMedianNs": 30997
+      },
+      {
+        "task": "held-9341-00",
+        "outcome": "repaired",
+        "price": 7,
+        "minimumWithinBudget": 7,
+        "subsetEvaluations": 25,
+        "distinctSubsets": 25,
+        "instrumentReads": 160,
+        "peakPending": 7,
+        "searchMedianNs": 497948,
+        "replayMedianNs": 55780
+      },
+      {
+        "task": "held-9341-01",
+        "outcome": "repaired",
+        "price": 3,
+        "minimumWithinBudget": 3,
+        "subsetEvaluations": 2,
+        "distinctSubsets": 2,
+        "instrumentReads": 16,
+        "peakPending": 1,
+        "searchMedianNs": 34584,
+        "replayMedianNs": 18174
+      },
+      {
+        "task": "held-9341-02",
+        "outcome": "budgetRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 1,
+        "distinctSubsets": 1,
+        "instrumentReads": 208,
+        "peakPending": 1,
+        "searchMedianNs": 195560,
+        "replayMedianNs": 959553
+      },
+      {
+        "task": "held-9341-03",
+        "outcome": "repaired",
+        "price": 2,
+        "minimumWithinBudget": 2,
+        "subsetEvaluations": 3,
+        "distinctSubsets": 3,
+        "instrumentReads": 70,
+        "peakPending": 1,
+        "searchMedianNs": 130046,
+        "replayMedianNs": 39458
+      },
+      {
+        "task": "held-9341-04",
+        "outcome": "budgetRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 1,
+        "distinctSubsets": 1,
+        "instrumentReads": 48,
+        "peakPending": 1,
+        "searchMedianNs": 55650,
+        "replayMedianNs": 69383
+      },
+      {
+        "task": "held-9341-05",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 112,
+        "peakPending": 0,
+        "searchMedianNs": 71010,
+        "replayMedianNs": 31311
+      },
+      {
+        "task": "held-9341-06",
+        "outcome": "repaired",
+        "price": 8,
+        "minimumWithinBudget": 8,
+        "subsetEvaluations": 6,
+        "distinctSubsets": 6,
+        "instrumentReads": 80,
+        "peakPending": 3,
+        "searchMedianNs": 148504,
+        "replayMedianNs": 52318
+      },
+      {
+        "task": "held-9341-07",
+        "outcome": "repaired",
+        "price": 5,
+        "minimumWithinBudget": 5,
+        "subsetEvaluations": 5,
+        "distinctSubsets": 5,
+        "instrumentReads": 96,
+        "peakPending": 3,
+        "searchMedianNs": 129419,
+        "replayMedianNs": 59038
+      },
+      {
+        "task": "held-9341-08",
+        "outcome": "budgetRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 4,
+        "distinctSubsets": 4,
+        "instrumentReads": 98,
+        "peakPending": 3,
+        "searchMedianNs": 155040,
+        "replayMedianNs": 501767
+      },
+      {
+        "task": "held-9341-09",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 96,
+        "peakPending": 0,
+        "searchMedianNs": 59262,
+        "replayMedianNs": 24714
+      },
+      {
+        "task": "held-9341-10",
+        "outcome": "repaired",
+        "price": 4,
+        "minimumWithinBudget": 4,
+        "subsetEvaluations": 5,
+        "distinctSubsets": 5,
+        "instrumentReads": 56,
+        "peakPending": 2,
+        "searchMedianNs": 114775,
+        "replayMedianNs": 46341
+      },
+      {
+        "task": "held-9341-11",
+        "outcome": "budgetRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 1,
+        "distinctSubsets": 1,
+        "instrumentReads": 96,
+        "peakPending": 1,
+        "searchMedianNs": 112970,
+        "replayMedianNs": 205419
+      },
+      {
+        "task": "held-9341-12",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 48,
+        "peakPending": 0,
+        "searchMedianNs": 33196,
+        "replayMedianNs": 17204
+      },
+      {
+        "task": "held-9341-13",
+        "outcome": "budgetRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 1,
+        "distinctSubsets": 1,
+        "instrumentReads": 16,
+        "peakPending": 1,
+        "searchMedianNs": 29669,
+        "replayMedianNs": 17221
+      },
+      {
+        "task": "held-9341-14",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 160,
+        "peakPending": 0,
+        "searchMedianNs": 112162,
+        "replayMedianNs": 48746
+      },
+      {
+        "task": "held-9341-15",
+        "outcome": "repaired",
+        "price": 3,
+        "minimumWithinBudget": 3,
+        "subsetEvaluations": 5,
+        "distinctSubsets": 5,
+        "instrumentReads": 72,
+        "peakPending": 3,
+        "searchMedianNs": 110304,
+        "replayMedianNs": 34294
+      },
+      {
+        "task": "held-61153-00",
+        "outcome": "repaired",
+        "price": 8,
+        "minimumWithinBudget": 8,
+        "subsetEvaluations": 4,
+        "distinctSubsets": 4,
+        "instrumentReads": 32,
+        "peakPending": 2,
+        "searchMedianNs": 68337,
+        "replayMedianNs": 41763
+      },
+      {
+        "task": "held-61153-01",
+        "outcome": "budgetRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 1,
+        "distinctSubsets": 1,
+        "instrumentReads": 66,
+        "peakPending": 1,
+        "searchMedianNs": 81475,
+        "replayMedianNs": 46689
+      },
+      {
+        "task": "held-61153-02",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 20,
+        "peakPending": 0,
+        "searchMedianNs": 15076,
+        "replayMedianNs": 7812
+      },
+      {
+        "task": "held-61153-03",
+        "outcome": "budgetRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 9,
+        "distinctSubsets": 9,
+        "instrumentReads": 112,
+        "peakPending": 4,
+        "searchMedianNs": 215321,
+        "replayMedianNs": 621354
+      },
+      {
+        "task": "held-61153-04",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 28,
+        "peakPending": 0,
+        "searchMedianNs": 22271,
+        "replayMedianNs": 12175
+      },
+      {
+        "task": "held-61153-05",
+        "outcome": "repaired",
+        "price": 6,
+        "minimumWithinBudget": 6,
+        "subsetEvaluations": 11,
+        "distinctSubsets": 11,
+        "instrumentReads": 80,
+        "peakPending": 4,
+        "searchMedianNs": 222957,
+        "replayMedianNs": 53087
+      },
+      {
+        "task": "held-61153-06",
+        "outcome": "repaired",
+        "price": 7,
+        "minimumWithinBudget": 7,
+        "subsetEvaluations": 3,
+        "distinctSubsets": 3,
+        "instrumentReads": 54,
+        "peakPending": 1,
+        "searchMedianNs": 87749,
+        "replayMedianNs": 48465
+      },
+      {
+        "task": "held-61153-07",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 96,
+        "peakPending": 0,
+        "searchMedianNs": 54913,
+        "replayMedianNs": 24999
+      },
+      {
+        "task": "held-61153-08",
+        "outcome": "repaired",
+        "price": 5,
+        "minimumWithinBudget": 5,
+        "subsetEvaluations": 13,
+        "distinctSubsets": 13,
+        "instrumentReads": 120,
+        "peakPending": 6,
+        "searchMedianNs": 276204,
+        "replayMedianNs": 64721
+      },
+      {
+        "task": "held-61153-09",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 110,
+        "peakPending": 0,
+        "searchMedianNs": 63837,
+        "replayMedianNs": 29496
+      },
+      {
+        "task": "held-61153-10",
+        "outcome": "repaired",
+        "price": 4,
+        "minimumWithinBudget": 4,
+        "subsetEvaluations": 4,
+        "distinctSubsets": 4,
+        "instrumentReads": 126,
+        "peakPending": 2,
+        "searchMedianNs": 143430,
+        "replayMedianNs": 49068
+      },
+      {
+        "task": "held-61153-11",
+        "outcome": "budgetRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 1,
+        "distinctSubsets": 1,
+        "instrumentReads": 64,
+        "peakPending": 1,
+        "searchMedianNs": 71237,
+        "replayMedianNs": 73761
+      },
+      {
+        "task": "held-61153-12",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 84,
+        "peakPending": 0,
+        "searchMedianNs": 44578,
+        "replayMedianNs": 14131
+      },
+      {
+        "task": "held-61153-13",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 80,
+        "peakPending": 0,
+        "searchMedianNs": 46596,
+        "replayMedianNs": 16413
+      },
+      {
+        "task": "held-61153-14",
+        "outcome": "budgetRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 1,
+        "distinctSubsets": 1,
+        "instrumentReads": 100,
+        "peakPending": 1,
+        "searchMedianNs": 100885,
+        "replayMedianNs": 111689
+      },
+      {
+        "task": "held-61153-15",
+        "outcome": "poolRefused",
+        "price": null,
+        "minimumWithinBudget": null,
+        "subsetEvaluations": 0,
+        "distinctSubsets": 0,
+        "instrumentReads": 60,
+        "peakPending": 0,
+        "searchMedianNs": 39263,
+        "replayMedianNs": 17289
+      }
+    ]
+  }
+}

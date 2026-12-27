@@ -20,7 +20,7 @@
 
 ### `fm/lean/` top level
 `Aleph.lean` (aggregate, 27,532 B), `Aleph/`, `Derivations/`, `External/`,
-`Math/`, `NormalForms/`, `ProofChecks/`, `Sciences/`, `verification/`,
+`Math/`, `NormalForms/`, `ProofChecks/`, `Sciences/`, `Verifications/`,
 `_licenses/`, `lakefile.toml` (34,109 B), `lake-manifest.json`,
 `lean-toolchain`,
 `.gitattributes`. No `AnomalonCosmos/` directory at this pin (see §4 fence).
@@ -91,12 +91,12 @@
 
 README (verbatim substance): "Active modules are flat… The 29 former Discovery
 implementations are the numbered owners in
-`../verification/aleph_discovery_crosswalk.tsv`. Declaration namespaces are
+`../Verifications/aleph_discovery_crosswalk.tsv`. Declaration namespaces are
 unchanged. The forwarding directory has been removed."
-`verification/check_aleph_preservation.py --check-history` checks the 29 owners,
+`Verifications/check_aleph_preservation.py --check-history` checks the 29 owners,
 **1,145 public theorem names**, ledgers, pinned blobs. Historical
 declaration-owner table retained byte-for-byte at
-`verification/aleph_declaration_owners_0a869c16.tsv` (outside active tree);
+`Verifications/aleph_declaration_owners_0a869c16.tsv` (outside active tree);
 retired `LEDGER.tsv`/`DeclarationOwners.tsv`/`CampaignRecord.md`/
 `TfqmWdpDisposition.tsv` live on revision `0a869c16…`.
 
@@ -119,7 +119,7 @@ The 29 crosswalk owners (legacy → owner, namespace retained):
 Namespaces mostly `Aleph.Discovery.*` / `Aleph.Discovery.Cogops*` /
 `Aleph.Discovery.Pfp` — **namespace ≠ path** now; import by numbered stem.
 
-`fm/lean/verification/` (27 entries): the crosswalk/disposition/babel/relation
+`fm/lean/Verifications/` (26 entries): the crosswalk/disposition/babel
 contract TSVs, `check_aleph_preservation.py`, `check_lean_statements.py`,
 `checkpoint_axioms.txt`, replay/check Lean files, and `cogops/`, `pfp/`,
 `priced_features/`, `projection_obstruction/` control dirs.
