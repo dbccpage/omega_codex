@@ -1,4 +1,4 @@
-import Imported.CoordinateWiseAdditivity.Gs003CoordinateL1
+import CoordinateWiseAdditivity.Gs003CoordinateL1
 import Mathlib.Analysis.SpecialFunctions.Pow.Real
 import Mathlib.Tactic.NormNum
 
