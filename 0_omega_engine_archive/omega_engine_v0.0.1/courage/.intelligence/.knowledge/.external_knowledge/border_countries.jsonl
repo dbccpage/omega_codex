@@ -1,9 +1,0 @@
-{"border_id": 1, "country_name": "Austria", "border_length_km": 801.0, "direction": "South", "eu_member": true, "schengen_member": true}
-{"border_id": 2, "country_name": "Czechia", "border_length_km": 704.0, "direction": "Southeast", "eu_member": true, "schengen_member": true}
-{"border_id": 3, "country_name": "Poland", "border_length_km": 447.0, "direction": "East", "eu_member": true, "schengen_member": true}
-{"border_id": 4, "country_name": "Netherlands", "border_length_km": 575.0, "direction": "Northwest", "eu_member": true, "schengen_member": true}
-{"border_id": 5, "country_name": "France", "border_length_km": 418.0, "direction": "Southwest", "eu_member": true, "schengen_member": true}
-{"border_id": 6, "country_name": "Denmark", "border_length_km": 140.0, "direction": "North", "eu_member": true, "schengen_member": true}
-{"border_id": 7, "country_name": "Belgium", "border_length_km": 133.0, "direction": "West", "eu_member": true, "schengen_member": true}
-{"border_id": 8, "country_name": "Luxembourg", "border_length_km": 128.0, "direction": "Southwest", "eu_member": true, "schengen_member": true}
-{"border_id": 9, "country_name": "Switzerland", "border_length_km": 348.0, "direction": "South", "eu_member": false, "schengen_member": true}
