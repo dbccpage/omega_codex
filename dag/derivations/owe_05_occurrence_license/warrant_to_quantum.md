@@ -154,7 +154,7 @@ obstructs: An unnoticed exchange of effect entries can change the probability. H
 
 obstructs: Equating two densities from agreement on a single measurement or even on every diagonal measurement. The richer preparations require an additional input beyond the accepted bit law.
 
-**Lean / Rust / Receipt Pointers.** [CoherentPreparations](../../../fm/lean/CoherentPreparations.lean) constructs the states and effects and proves `no_law_only_encoder`. The [axiom transcript](../../../fm/lean/verification/checkpoint_axioms.txt) records the checked declarations.
+**Lean / Rust / Receipt Pointers.** [CoherentPreparations](../../../fm/lean/CoherentPreparations.lean) constructs the states and effects and proves `no_law_only_encoder`. The [axiom transcript](../../../fm/lean/Verifications/checkpoint_axioms.txt) records the checked declarations.
 
 ## 10. A weighted identity and bit-flip channel
 

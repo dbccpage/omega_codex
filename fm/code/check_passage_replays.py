@@ -4,7 +4,6 @@ From fm/lean, run:
   lake env lean --run verification/ExportPassageCases.lean | python3 ../code/check_passage_replays.py
 """
 
-import hashlib
 import json
 import sys
 from pathlib import Path
@@ -17,10 +16,12 @@ PRIMITIVES = REPO / (
 sys.path.insert(0, str(PRIMITIVES))
 from primitives.code.primitive_passage import col_ok, obst_p, preplay, pstep, refine_ok, sep_p
 
+from blob_hash import git_blob_sha1
+
 
 def blob_id(path):
     content = path.read_bytes()
-    return hashlib.sha1(f"blob {len(content)}\0".encode() + content).hexdigest()
+    return git_blob_sha1(content)
 
 
 def natural(value):

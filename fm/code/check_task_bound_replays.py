@@ -1,10 +1,10 @@
 """Exercise the Rust task-bound protocol with Lean's exported trace and finite controls.
 
 Run from fm/lean after building priced_feature_replay and the Aleph library:
-    lake env lean --run verification/TaskBoundReplay.lean > /tmp/aleph-task.json
+    lake env lean --run Verifications/TaskBoundReplay.lean > /tmp/aleph-task.json
     python3 ../code/check_task_bound_replays.py --checker ../../code/rust/target/debug/priced_feature_replay --export /tmp/aleph-task.json --exhaustive
-    lake env lean --run verification/priced_features/Benchmark.lean witnessed /tmp/task-array.json 1 > /tmp/decisions.jsonl
-    python3 ../code/check_task_bound_replays.py --checker /path/to/priced_feature_replay --decisions /tmp/decisions.jsonl --tasks verification/priced_features/tasks.json --exact-policy
+    lake env lean --run Verifications/priced_features/Benchmark.lean witnessed /tmp/task-array.json 1 > /tmp/decisions.jsonl
+    python3 ../code/check_task_bound_replays.py --checker /path/to/priced_feature_replay --decisions /tmp/decisions.jsonl --tasks Verifications/priced_features/tasks.json --exact-policy
 """
 
 import argparse
@@ -19,7 +19,8 @@ from pathlib import Path
 import finite_report_ir
 
 
-VERIFICATION = Path(__file__).resolve().parents[2] / "fm" / "lean" / "verification"
+from repo_paths import VERIFICATIONS as VERIFICATION
+
 FIXTURE = VERIFICATION / "task-bound-replay-v1.json"
 FORMAT = "aleph.priced-feature-replay.v1"
 

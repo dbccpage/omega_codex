@@ -1,7 +1,7 @@
 """Verify the compiled repair API against the Wave 2 source crosswalk.
 
 From fm/lean, run
-  lake env lean verification/RepairContracts.lean | python3 ../code/check_repair_contracts.py
+  lake env lean Verifications/RepairContracts.lean | python3 ../code/check_repair_contracts.py
 """
 
 import hashlib
@@ -11,8 +11,7 @@ import sys
 from pathlib import Path
 
 
-REPOSITORY = Path(__file__).resolve().parents[2]
-VERIFICATION = REPOSITORY / "fm" / "lean" / "verification"
+from repo_paths import REPOSITORY, VERIFICATIONS
 
 
 def current_identifier(source, old):
@@ -23,7 +22,7 @@ def current_identifier(source, old):
 
 
 def verify(compiled):
-    manifest = json.loads((VERIFICATION / "repair-contracts.json").read_text())
+    manifest = json.loads((VERIFICATIONS / "repair-contracts.json").read_text())
     if manifest["schema"] != "aleph.repair-declaration-crosswalk.v1":
         raise ValueError("unknown repair declaration crosswalk")
     passage = manifest["passage"]

@@ -1,0 +1,83 @@
+path	blob	disposition	successor
+fm/lean/Aleph/Discovery/CertifiedHolonomy.lean	cfed2065e84a46f62da864ab36132f0020437160	deleted-forwarder	
+fm/lean/Aleph/Discovery/Cogops/CLAIM_LEDGER.md	74ff0e155e1d324bfe3832470d25ffb594fc9c2f	moved	fm/lean/verification/cogops/CLAIM_LEDGER.md
+fm/lean/Aleph/Discovery/Cogops/CLAIM_LEDGER.tsv	29325f58ea6055fb5bc22b738236cec475357275	moved	fm/lean/verification/cogops/CLAIM_LEDGER.tsv
+fm/lean/Aleph/Discovery/Cogops/CarrierTransport.lean	8caf3026a53ca6f92eefb32a20e1c226f777cfff	deleted-forwarder	
+fm/lean/Aleph/Discovery/Cogops/Darkening.lean	12d7a075426c7b2bf3cae268b065e5b3c79b507c	deleted-forwarder	
+fm/lean/Aleph/Discovery/Cogops/HandoffRetention.lean	73663ff5aa69a057713524f40a0042c127cdbca6	deleted-forwarder	
+fm/lean/Aleph/Discovery/Cogops/LpBell.lean	573e26972203852f24d96685789cd2f3b0bfae99	deleted-forwarder	
+fm/lean/Aleph/Discovery/Cogops/OWNER_RECOVERY.md	2f9c7356336e0ac8842b384d60c41f8fcd451e2b	pinned-blob	
+fm/lean/Aleph/Discovery/Cogops/PLACEMENT_MAP.md	467564929a0a7e4690f8a21724f0dccfa66cd85a	pinned-blob	
+fm/lean/Aleph/Discovery/Cogops/PricedRefinement.lean	4138423c27332dc526d1fdbb928c4ccb444c59b9	deleted-forwarder	
+fm/lean/Aleph/Discovery/Cogops/README.md	2f808bfd4bdef09cc0c052b884b853ef68b399b5	pinned-blob	
+fm/lean/Aleph/Discovery/Cogops/RefineOrCreate.lean	982ab7560fc2981d6d72b7463d029a33d087cc51	deleted-forwarder	
+fm/lean/Aleph/Discovery/Cogops/StoppingDisclosure.lean	6ffe5afcbce9a81fdb576ffe5fe9634c897ed779	deleted-forwarder	
+fm/lean/Aleph/Discovery/Cogops/VERIFICATION.md	952da45ab91886deb55de808b01e46bac59dbb9f	moved	fm/lean/verification/cogops/VERIFICATION.md
+fm/lean/Aleph/Discovery/Cogops/WarrantMandate.lean	5eb73cd8dc65665f3d250264eca1a5f61eae7a77	deleted-forwarder	
+fm/lean/Aleph/Discovery/Cogops/controls_carrier_transport.py	b2e8df6a7703668a8709c74059d5b8d42261355c	moved	fm/lean/verification/cogops/controls/controls_carrier_transport.py
+fm/lean/Aleph/Discovery/Cogops/controls_darkening.py	c601ade52e726fe82075f220d29b06121cd20aab	moved	fm/lean/verification/cogops/controls/controls_darkening.py
+fm/lean/Aleph/Discovery/Cogops/controls_handoff_retention.py	f15381972cbd69e292136c16b64a193ac7567bb5	moved	fm/lean/verification/cogops/controls/controls_handoff_retention.py
+fm/lean/Aleph/Discovery/Cogops/controls_lp_bell.py	45ba7caf41b4941dfdbb0a96cc754917054cc4e8	moved	fm/lean/verification/cogops/controls/controls_lp_bell.py
+fm/lean/Aleph/Discovery/Cogops/controls_priced_refinement.py	a279b57c7cb7c5392bed7a31da049b3d20b6dfb7	moved	fm/lean/verification/cogops/controls/controls_priced_refinement.py
+fm/lean/Aleph/Discovery/Cogops/controls_refine_or_create.py	226e5c551804730d7871fdebd0114a1b5610ef07	moved	fm/lean/verification/cogops/controls/controls_refine_or_create.py
+fm/lean/Aleph/Discovery/Cogops/controls_stopping_disclosure.py	b16f089c20aef7f3ed82fadad402d77649ea0c63	moved	fm/lean/verification/cogops/controls/controls_stopping_disclosure.py
+fm/lean/Aleph/Discovery/Cogops/controls_warrant_mandate.py	ea7e3f72e9aa31538a204212bbd1621fc1488a24	moved	fm/lean/verification/cogops/controls/controls_warrant_mandate.py
+fm/lean/Aleph/Discovery/CoveringDescent.lean	c0ead8ca92c03baf5f121f0b9433191953c432cf	deleted-forwarder	
+fm/lean/Aleph/Discovery/FiberDescent.lean	8bd6eb53d68ce1d170816d66e0b811071a135d92	deleted-forwarder	
+fm/lean/Aleph/Discovery/FiberWidth.lean	27f7f75487757c0a79a0c072951fa8372bb050f2	deleted-forwarder	
+fm/lean/Aleph/Discovery/GaugeCountermodels.lean	8df66b7a0ae91671ba2eeff5cf14909a5bf9a461	deleted-forwarder	
+fm/lean/Aleph/Discovery/HigherCellOnset.lean	5f681e53cb384594fdbc3594b959e822783ed53c	deleted-forwarder	
+fm/lean/Aleph/Discovery/MCompatibleGauge.lean	6f2161043fb92d3db900e79840545197f146355e	deleted-forwarder	
+fm/lean/Aleph/Discovery/OWNERS.tsv	fd4d19c0a19c31071c53dd4d848d4b7b0ac4e0c9	moved	fm/lean/verification/aleph_discovery_crosswalk.tsv
+fm/lean/Aleph/Discovery/ObservationalAdequacy.lean	60b10d87c412b2a1a75896d61e1214de8200854b	deleted-forwarder	
+fm/lean/Aleph/Discovery/PartitionAppendObstruction.lean	640f8842860dd339d01a9a405f131384d1aa23f0	deleted-forwarder	
+fm/lean/Aleph/Discovery/Pfp/AuthorityFirewall.lean	53d03d95125023f1816b34f0fb07f74790a00863	deleted-forwarder	
+fm/lean/Aleph/Discovery/Pfp/CLAIM_LEDGER.tsv	8aad2cb05be520c902bec6d2f51b9db967347eaa	moved	fm/lean/verification/pfp/CLAIM_LEDGER.tsv
+fm/lean/Aleph/Discovery/Pfp/CONSOLIDATION_IMAGE_RESIDUAL.md	b0e8232810cfea2c1eef8d40ca64938a10b01755	pinned-blob	
+fm/lean/Aleph/Discovery/Pfp/ChannelsFrontier.lean	171bbb5f17c091e4dc471d8503e955ec7e8aef07	deleted-forwarder	
+fm/lean/Aleph/Discovery/Pfp/DetectorCustody.lean	000e4ffd7387fecd0a879947b830783883f68ec4	deleted-forwarder	
+fm/lean/Aleph/Discovery/Pfp/Diagnostics.lean	c9b40251c8d4d07be3101516a514823df183c2d6	deleted-forwarder	
+fm/lean/Aleph/Discovery/Pfp/FiniteObstruction.lean	e9351065257cde2aef85f21bbae4520a53c5c579	deleted-forwarder	
+fm/lean/Aleph/Discovery/Pfp/FutureFaithfulCompression.lean	76e09a7e9163ce3d6ae31865b26f986029a7c6a9	deleted-forwarder	
+fm/lean/Aleph/Discovery/Pfp/Gluing.lean	1a92c353d41e4ba4a7ea9f1dab5e0ff34e7625e3	deleted-forwarder	
+fm/lean/Aleph/Discovery/Pfp/OWNER_RECOVERY.md	576d66ee9d8d3db43dfc8c68e5718919fe95b71f	pinned-blob	
+fm/lean/Aleph/Discovery/Pfp/OperadicInterface.lean	5b1f03f03d0b751591c6ce54f4d8f5641380e3d4	deleted-forwarder	
+fm/lean/Aleph/Discovery/Pfp/PLACEMENT.md	db51ec9af771b2702ef6b43b4274035495e721b2	pinned-blob	
+fm/lean/Aleph/Discovery/Pfp/ProposalFidelityCore.lean	ddac0c59a6ead7a660d236a7b5ced76e41447f85	deleted-forwarder	
+fm/lean/Aleph/Discovery/Pfp/README.md	ad91e1894e9adce7daab317885e8a822737b90de	pinned-blob	
+fm/lean/Aleph/Discovery/Pfp/RECEIPT.md	e66f154fb197e91a0a44aaea20fae20d92d45a99	moved	fm/lean/verification/pfp/RECEIPT.md
+fm/lean/Aleph/Discovery/Pfp/ReentryScopeFuel.lean	19b88a15c280058e19049f48c2b596c71ac3d3cb	deleted-forwarder	
+fm/lean/Aleph/Discovery/Pfp/controls/test_authority_firewall.py	17ee8bebe01c05e3637b9a44677f882f2ace745f	moved	fm/lean/verification/pfp/controls/test_authority_firewall.py
+fm/lean/Aleph/Discovery/Pfp/controls/test_channels_frontier.py	8ecf72243289c937d07c46aae886175d9d942345	moved	fm/lean/verification/pfp/controls/test_channels_frontier.py
+fm/lean/Aleph/Discovery/Pfp/controls/test_detector_custody.py	434d5a1ebb67a717316a71e52ed75acf71d87c5d	moved	fm/lean/verification/pfp/controls/test_detector_custody.py
+fm/lean/Aleph/Discovery/Pfp/controls/test_diagnostics.py	c79afeef1d42f1500d0daa6052e803dba75bb690	moved	fm/lean/verification/pfp/controls/test_diagnostics.py
+fm/lean/Aleph/Discovery/Pfp/controls/test_finite_obstruction.py	613bf384dd5fd335db50fbfd20a1289dc576fabb	moved	fm/lean/verification/pfp/controls/test_finite_obstruction.py
+fm/lean/Aleph/Discovery/Pfp/controls/test_future_faithful_compression.py	6d226178a768dbc6244bcd56727acc55711b7416	moved	fm/lean/verification/pfp/controls/test_future_faithful_compression.py
+fm/lean/Aleph/Discovery/Pfp/controls/test_gluing.py	5c4885c9612dd840bb43b5c42ef5e26d01d421a1	moved	fm/lean/verification/pfp/controls/test_gluing.py
+fm/lean/Aleph/Discovery/Pfp/controls/test_operadic_interface.py	c6bd61cd0cb9a752b4844d803c9a47f9f61a2509	moved	fm/lean/verification/pfp/controls/test_operadic_interface.py
+fm/lean/Aleph/Discovery/Pfp/controls/test_proposal_fidelity_core.py	9e0179e194097fe0d6010e384d45725c71bb7ea6	moved	fm/lean/verification/pfp/controls/test_proposal_fidelity_core.py
+fm/lean/Aleph/Discovery/Pfp/controls/test_reentry_scope_fuel.py	77918c9c8adc8b6ec28e55160f84566657c41261	moved	fm/lean/verification/pfp/controls/test_reentry_scope_fuel.py
+fm/lean/Aleph/Discovery/Pfp/controls/validate_claim_ledger.py	bc385bedc03c7464727c57ef98d75e4b8b1d9e1b	moved	fm/lean/verification/pfp/controls/validate_claim_ledger.py
+fm/lean/Aleph/Discovery/ProjectionObstruction/AXIOM_AUDIT.txt	2ca3e6e911b61efb7a8a477f7118d6e2ea9d9397	moved	fm/lean/verification/projection_obstruction/AXIOM_AUDIT.txt
+fm/lean/Aleph/Discovery/ProjectionObstruction/CLAIM_LEDGER.tsv	04c540fe3cd8246866bdc4e7cd251d9f82906a31	moved	fm/lean/verification/projection_obstruction/CLAIM_LEDGER.tsv
+fm/lean/Aleph/Discovery/ProjectionObstruction/CONTROL_COUNTS.md	d84d23b3961a281bebc4d5450c534fc2d5c5f000	moved	fm/lean/verification/projection_obstruction/CONTROL_COUNTS.md
+fm/lean/Aleph/Discovery/ProjectionObstruction/NOTES_010.md	7e2c8eaeb2569e7e92ee6ee81cff457418c735d6	pinned-blob	
+fm/lean/Aleph/Discovery/ProjectionObstruction/NOTES_020_130.md	a03a3d44142e0476d2a4dc8357daa01d14939498	pinned-blob	
+fm/lean/Aleph/Discovery/ProjectionObstruction/OWNER_RECOVERY.md	d67521b1e7a885a38132f467d87d423b24aadf5e	pinned-blob	
+fm/lean/Aleph/Discovery/ProjectionObstruction/PLACEMENT.md	340032fb81072dd098ee3f14e22c5ce13c046c76	pinned-blob	
+fm/lean/Aleph/Discovery/ProjectionObstruction/README.md	eb727cec17be058b613300e828f46b4ff406252d	pinned-blob	
+fm/lean/Aleph/Discovery/ProjectionObstruction/RECEIPT.md	f9386ebbbbd49a246fad67baad3be4c1feb76545	moved	fm/lean/verification/projection_obstruction/RECEIPT.md
+fm/lean/Aleph/Discovery/ProjectionObstruction/controls_covering.py	2499eec25f6022e5bc7cc1214f2b702069e80d68	moved	fm/lean/verification/projection_obstruction/controls/controls_covering.py
+fm/lean/Aleph/Discovery/ProjectionObstruction/controls_fiber.py	c4d61577b89d5e3c2ec96337e7feae5d05029cc7	moved	fm/lean/verification/projection_obstruction/controls/controls_fiber.py
+fm/lean/Aleph/Discovery/ProjectionObstruction/controls_gauge.py	82c2ef89599055e52056b6ce12dc7ac8d0111041	moved	fm/lean/verification/projection_obstruction/controls/controls_gauge.py
+fm/lean/Aleph/Discovery/ProjectionObstruction/controls_higher.py	807364870234167a7ec8d43500ba6af18cc107b3	moved	fm/lean/verification/projection_obstruction/controls/controls_higher.py
+fm/lean/Aleph/Discovery/ProjectionObstruction/controls_holonomy.py	e4747e2dcdfaab92483029dccff88885407fd229	moved	fm/lean/verification/projection_obstruction/controls/controls_holonomy.py
+fm/lean/Aleph/Discovery/ProjectionObstruction/controls_mgauge.py	577b6e4827a72c2de54145f6a638f6e76eb4a172	moved	fm/lean/verification/projection_obstruction/controls/controls_mgauge.py
+fm/lean/Aleph/Discovery/ProjectionObstruction/controls_six.py	c0052689c196965daa63565b1bc081c42bffbf54	moved	fm/lean/verification/projection_obstruction/controls/controls_six.py
+fm/lean/Aleph/Discovery/ProjectionObstruction/controls_width.py	18d69421115f1430acc78ffedb47d25b922f0934	moved	fm/lean/verification/projection_obstruction/controls/controls_width.py
+fm/lean/Aleph/Discovery/ProjectionObstruction/fidelity_audit.tsv	d332f41bc57e659447a3d7b561f9e4df4a1335c8	moved	fm/lean/verification/projection_obstruction/fidelity_audit.tsv
+fm/lean/Aleph/Discovery/ProjectionObstruction/fidelity_audit_summary.md	d6e330eb61f1a089bad6ce386e67fc7d18dbffc9	pinned-blob	
+fm/lean/Aleph/Discovery/README.md	9cbe1fde5e194ee0b16784e83db8860e5e3e42bf	pinned-blob	
+fm/lean/Aleph/Discovery/SixPredicates.lean	4db05fa36662904299f44f6713a3df83fd387964	deleted-forwarder	
+fm/lean/Aleph/Discovery/TransformationDescent.lean	55dcc7c2af97c5a7f5845581cc3581c9c0a178a2	deleted-forwarder	
+fm/lean/Aleph/Discovery/check_owners.py	7a5e935247064b1bec76e4a4191e4242fb909117	replaced	fm/lean/verification/check_aleph_preservation.py
