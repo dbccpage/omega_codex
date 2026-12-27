@@ -343,8 +343,11 @@ def main():
                   f"({export_bytes} bytes)", flush=True)
             continue
         receipts = parse_export_receipts(proc.stderr.decode("utf-8", "replace"))
-        receipt = receipts[-1] if receipts else None
-        problem = receipt_problem(receipt, toolchain=TOOLCHAIN_LABEL)
+        if len(receipts) > 1:
+            problem = f"duplicate-export-receipt: {len(receipts)}"
+        else:
+            receipt = receipts[0] if receipts else None
+            problem = receipt_problem(receipt, toolchain=TOOLCHAIN_LABEL)
         if problem:
             entry["status"] = "receipt-refused"
             entry["error"] = problem

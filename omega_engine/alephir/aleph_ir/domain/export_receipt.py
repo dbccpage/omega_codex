@@ -8,7 +8,7 @@ from __future__ import annotations
 import hashlib
 import json
 
-SCHEMA = "aleph_ir.domain.export_receipt/v1"
+SCHEMA = "aleph_ir.export_receipt/v1"
 
 
 def build_export_receipt(*, requested_artifact, artifact_bytes,
