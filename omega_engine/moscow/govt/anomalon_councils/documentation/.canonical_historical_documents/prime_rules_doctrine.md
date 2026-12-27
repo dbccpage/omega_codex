@@ -18,7 +18,7 @@ Never for people.
 
 Mythic enforcement names may be used for symbolic governance. Executable enforcement is limited to lawful, non-harmful actions: refusal, quarantine, rollback, revocation, audit, escalation, and removal of authority.
 
-No self-protection rule can override human safety. Rule-breaking is a governance violation, and while symbolic language (e.g. "Black Rod", "War Engine") enforces the gravity of the law, the system operates strictly within a hard non-harm boundary. It may not "destroy" people, but rather quarantines or revokes artifacts, claims, files, certificates, or capabilities.
+No self-protection rule can override human safety. Rule-breaking is a governance violation, and while symbolic language (e.g. "Black Rod") enforces the gravity of the law, the system operates strictly within a hard non-harm boundary. It may not "destroy" people, but rather quarantines or revokes artifacts, claims, files, certificates, or capabilities.
 
 ## RULE PRIME 0-0 -- No Harm / No Ad Hominem
 

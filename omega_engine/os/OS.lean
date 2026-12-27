@@ -1,36 +1,3 @@
-/-
-  OEOS Reconstruction 001 — minimal Omega Engine Operating System kernel.
-
-  Lean 4 core only. No Mathlib, no `sorry`, no invented axioms, no
-  noncomputable definitions in the executable path.
-
-  OEOS is the machine execution substrate. It does not own mathematical
-  reasoning, semantic evaluation, operad composition, prompt interpretation,
-  or epistemic authorization. Nothing in this file converts a host
-  capability into semantic authority: there is no such type and no such
-  constructor. Every receipt carries `AuthorityEffect.none`.
-
-  Distinctions preserved from the Python implementation
-  (`mergedpython.py`, governed task domain L13910-14912, ports
-  L10881-11202, application service L14979-15645):
-
-  * executor success (`verifying`) versus verified completion (`completed`);
-  * cancellation versus failure;
-  * unknown execution status versus confirmed failure;
-  * registered capability versus available capability;
-  * host capability versus semantic authority (no conversion exists);
-  * receipt existence versus receipt verification (`checkReceipt` is an
-    internal-consistency check binding a receipt to the modeled task
-    record; it does not establish that execution occurred or that any
-    external verifier validated a result — see R06 note at `checkReceipt`);
-  * budget exhaustion versus mathematical obstruction (distinct outcomes).
-
-  External infrastructure (cryptographic hashing, key protection, process
-  isolation, network, database, provider calls) is not implemented here and
-  fails closed with a typed refusal. No noncryptographic hash is substituted
-  for SHA-256, and no placeholder grants authorization.
--/
-
 namespace OEOS
 
 /-- Task identity. A distinct wrapper so task, executor, and verifier
