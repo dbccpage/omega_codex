@@ -1,0 +1,140 @@
+# Paper -> Lean reference map for ANA-006-COGOPS/004
+# (carrier-relative first contact). Created 2026-12-27: the file was an
+# empty placeholder (blob e69de29b) at every pin supplied for it.
+# Locations are repo paths at live main 6b30962e plus the one module this
+# pass moves into fm/lean/Aleph. Axiom footprints were recomputed at
+# that base under Lean v4.35.0 (assembled closure; exact-tree fm/lean
+# lake build is a separate receipt and is not claimed here).
+paper: ANA-006-COGOPS/004_carrier_relative_first_contact
+base: 6b30962e19e0fd469bd3244c7c9be15baca02255
+toolchain: leanprover/lean4:v4.35.0
+
+modules:
+  - name: WTFATA
+    deposit_path: atlas/ANA-006-COGOPS/004_carrier_relative_first_contact/lean/WTFATA.lean
+    aleph_owner: fm/lean/Aleph/1.2.0.0.11.CarrierDependentInterpretation.lean
+    aleph_owner_note: >-
+      The Aleph file already owns this exact declaration content
+      (all 15 declarations, statements and proof bodies identical
+      modulo comments/headers; absorbed earlier from the same WTFATA
+      v001 lineage, namespace WTFATA kept). The atlas file is the
+      deposit copy and stays; no second Aleph copy is created.
+    imports: []
+    axioms:
+      WTFATA.no_carrier_independent_interpretation: []
+      WTFATA.carrier_selection_suffices: []
+      WTFATA.selected_carrier_suffices: []
+      WTFATA.no_transport_accept_reject: []
+      WTFATA.no_comm_accept_reject: []
+  - name: CarrierBridge
+    deposit_path: atlas/ANA-006-COGOPS/004_carrier_relative_first_contact/lean/CarrierBridge.lean
+    aleph_owner: null
+    stays_reason: >-
+      Fails Aleph admission (choice-free rule): CarrierBridge.interpTransport_iff_kerLE
+      and CarrierBridge.interpTransport_of_kerLE depend on Classical.choice
+      (footprint [propext, Classical.choice, Quot.sound], recomputed
+      2026-12-27). Stays in atlas; builds only in an assembled closure
+      with WTFATA and the ObserverBridge owner built as module
+      ObserverBridge.
+    imports:
+      - WTFATA
+      - fm/lean/Aleph/0.2.3.0.0.ObserverBridge.lean  # as module ObserverBridge
+    axioms_with_choice:
+      - CarrierBridge.interpTransport_iff_kerLE
+      - CarrierBridge.interpTransport_of_kerLE
+  - name: FirstContactVerdict
+    former_path: atlas/ANA-006-COGOPS/004_carrier_relative_first_contact/lean/FirstContactVerdict.lean
+    aleph_path: fm/lean/Aleph/1.2.0.0.73.FirstContactVerdict.lean
+    moved: true
+    move_note: >-
+      Single-owner transfer this pass. Declaration content identical to
+      the source modulo comments and imports: imports WTFATA and
+      ReportFiberDescent dropped (unused by every proof; ReportFiberDescent
+      is named only in comments), import ObserverBridge replaced by the
+      canonical Aleph owner module. Compiles standalone against that
+      owner under v4.35.0; footprints identical to the deposited receipt.
+    imports:
+      - fm/lean/Aleph/0.2.3.0.0.ObserverBridge.lean  # as module Aleph.«0.2.3.0.0.ObserverBridge»
+    axioms:
+      FirstContactVerdict.joint_factors_both: []
+      FirstContactVerdict.joint_least_iff: []
+      FirstContactVerdict.relabel_factors: []
+      FirstContactVerdict.no_decision_from_constant_report: []
+      FirstContactVerdict.nonidentifiable_pair: [propext]
+      FirstContactVerdict.verdict_pair: []
+  - name: ObserverBridge
+    aleph_path: fm/lean/Aleph/0.2.3.0.0.ObserverBridge.lean
+    role: Canonical owner of KerLE / Translates used by CarrierBridge and FirstContactVerdict.
+  - name: ReportFiberDescent
+    path: fm/lean/Math/InformationTheory/ReportFiberDescent.lean
+    role: >-
+      Owner of lost_bit_obstruction and unique_decoder_iff, named in
+      FirstContactVerdict comments. Not imported by any moved module.
+      Note: ReportFiberDescent.unique_decoder_iff itself depends on
+      Classical.choice; it is not an Aleph module and is not moved here.
+
+claims:
+  # Dispositions are those of paper_claim_ledger.md (C1-C17); lean_refs
+  # name the declarations the ledger and receipts actually bind.
+  - id: C1
+    lean_refs: [WTFATA.no_carrier_independent_interpretation]
+  - id: C2
+    lean_refs: [WTFATA.carrier_selection_suffices, WTFATA.selected_carrier_suffices]
+  - id: C3
+    lean_refs: [WTFATA.carrier_selection_suffices]
+  - id: C4
+    lean_refs: []
+    note: Judgment (A2/A3); laboratory support only, not mechanized.
+  - id: C5
+    lean_refs: []
+    note: Structural (A2); the section 5 carrier table is the evidence.
+  - id: C6
+    lean_refs:
+      - CarrierBridge.translates_of_lawful
+      - CarrierBridge.acceptance_blocks_despite_interp_transport
+      - WTFATA.no_transport_accept_reject
+  - id: C7
+    lean_refs: []
+    note: Protocol judgment (A3).
+  - id: C8
+    lean_refs:
+      - FirstContactVerdict.joint_factors_both
+      - FirstContactVerdict.joint_least_iff
+    note: Ordering as protocol is A3 judgment; the joint-refinement content is mechanized.
+  - id: C9
+    lean_refs: []
+    note: Follows from C5 + C8 as judgment.
+  - id: C10
+    lean_refs:
+      - CarrierBridge.missing_field_not_contact
+      - CarrierBridge.raw_inscription_not_contact
+    note: Corrected form (CarrierBridge section 6 erratum) is what stands.
+  - id: C11
+    lean_refs: []
+    note: Judgment (A3).
+  - id: C12
+    lean_refs: [WTFATA.no_carrier_independent_interpretation]
+    note: Same content as C1 in type-theoretic dress; no separate mechanization.
+  - id: C13
+    lean_refs:
+      - FirstContactVerdict.nonidentifiable_pair
+      - FirstContactVerdict.no_decision_from_constant_report
+    note: The identification gap is the narrowed reading; see ledger section 4.
+  - id: C14
+    lean_refs:
+      - WTFATA.no_carrier_independent_interpretation
+      - WTFATA.no_transport_accept_reject
+      - CarrierBridge.kerLE_of_lawful
+      - CarrierBridge.interpTransport_iff_kerLE
+  - id: C15
+    lean_refs: []
+    note: Superseded; answered in the fiber setting by code/first_contact_lab.py.
+  - id: C16
+    lean_refs: []
+    note: Refuted (stale section 5 pointers in the short essay PDF; the PDF is a frozen deposit).
+  - id: C17
+    lean_refs: []
+    note: >-
+      Build-scope claim: standalone lean compilation and assembled
+      closure only; no lakefile exists in the atlas folder and no
+      exact-tree fm/lean lake build is claimed.
