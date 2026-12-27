@@ -4,11 +4,11 @@
 **AuthorityEffect:** None  
 **Priority** — First. Start with A1. Each numbered phase below is one implementation PR. Jeremy decides merges. No swarm is required.
 
-**Status** — Plan only. [Muse’s review](EPIC000_EPIC001-concerns-and-dissent.md) at `a4bf3c2e7` and the EPIC files on `b04d2b59c` match. A local prototype informed the acceptance tests. No prototype code, implementation approval or completed phase is implied by this document.
+**Status** — Plan only. [Muse’s review](EPIC000_EPIC001-concerns-and-dissent.md) at `a4bf3c2e7` and the EPIC files on `b04d2b59c` match. A local prototype informed the acceptance tests. No prototype code, implementation approval or completed phase is implied by this document. Re-pin main before dispatch. The Python owner paths below reflect the merge of #1710 at `379236e09`.
 
 **Review ledger** — The [772-row TSV](aleph_wdp_fusion_review_ledger.tsv) owns the file rows.
 
-**Adjacent canonical LFIR resources:** [lfir_rf_mapping.md](../../alephir/documentation/lfir_rf_mapping.md) · [lfir_stage_ab_inventory.md](../../alephir/documentation/lfir_stage_ab_inventory.md)  
+**LFIR references at the review pin** — [lfir_rf_mapping.md](https://github.com/dbccpage/omega_codex/blob/a4bf3c2e781c0f84b1f01f70352121069f2bed5d/omega_engine/alephir/documentation/lfir_rf_mapping.md) · [lfir_stage_ab_inventory.md](https://github.com/dbccpage/omega_codex/blob/a4bf3c2e781c0f84b1f01f70352121069f2bed5d/omega_engine/alephir/documentation/lfir_stage_ab_inventory.md)
 **Executable finite core:** [src/aleph](../../../src/aleph) · [AlephCheckMain.lean](../../../atlas/ANA-000-ALEPH/lean4/AlephCore/AlephCheckMain.lean)  
 **Wording rule:** Use **terms** (`Terms`, `holds_on`, `supplies_terms`) rather than "admission" for contextual conditions.
 
@@ -21,7 +21,7 @@
 | PR | Scope | Dependency | Evidence needed for review |
 | --- | --- | --- | --- |
 | A1 | WDP finite Horn inputs into the Aleph checker | None | Five checked statements, two positive controls and six refusals |
-| A2 | Reconcile Lean export receipts in Python | Check [#1710](https://github.com/dbccpage/omega_codex/pull/1710) first | Real exporter passes, malformed receipts fail |
+| A2 | Reconcile Lean export receipts in Python | Use merged [#1710](https://github.com/dbccpage/omega_codex/pull/1710) | Real exporter passes, malformed receipts fail |
 | A3 | One local command from Lean through Rust and back to the caller | A1 and A2 | Both verdicts and their dependencies in a fresh index |
 | A4 | One held-out mathematical problem and its counterexample | A3 | Independently checked answers, costs and failure cases |
 | A5 | Migrate one actual consumer | A3 and a named caller | Before/after behavior on the same inputs and a passing caller build |
@@ -40,7 +40,7 @@ Use atoms 0–3, fact 0 and ordered rules [0] → 1 and [0,1] → 2. Accept the 
 
 ### A2. Fix the receipt contract at the reader
 
-[Lean emits](../../../fm/lean/AlephIR/ExportIR.lean#L219) `aleph_ir.export_receipt/v1`. [Python expected](../../../omega_engine/alephir/aleph_ir/domain/export_receipt.py#L11) `aleph_ir.domain.export_receipt/v1`. In a local run the declarations arrived while Python counted zero receipts. Preserve Lean’s wire value, define it once in Python and use it in the builder and all readers. Check `corpus_pipeline.py` on the baseline or `corpus_export.py` after #1710. At head `da92d56c0` the mismatch was still present. Recheck the actual branch before editing. If an existing PR already satisfies A2, cite that PR and its tests instead of opening a duplicate.
+[Lean emits](../../../fm/lean/AlephIR/ExportIR.lean#L219) `aleph_ir.export_receipt/v1`. [Python expected](../../../omega_engine/alephir/aleph_ir/domain/export_receipt.py#L11) `aleph_ir.domain.export_receipt/v1`. In a local run the declarations arrived while Python counted zero receipts. Preserve Lean’s wire value, define it once in Python and use it in the builder and all readers. At merged main `379236e09` the mismatch remains in `domain/export_receipt.py` and `infrastructure/corpus_export.py`. Use the split `corpus_oleans`, `corpus_export` and `corpus_shards` owners as needed. Keep the former `corpus_pipeline.py` retired. Recheck the actual branch before editing. If an existing PR already satisfies A2, cite that PR and its tests instead of opening a duplicate.
 
 Run a real `lean --run AlephIR/ExportIR.lean --pairs` batch on matching compiled modules. Require exactly one receipt per artifact with the correct module identity, proof policy, complete status and emitted count. Test missing, duplicate, wrong-schema, wrong-module, count-mismatched and truncated receipts. Each must block a successful run. Attach the failing baseline and the corrected output. Keep Python restructuring out of this PR.
 
@@ -50,7 +50,7 @@ Expose a single replay command with a nonzero failure exit and a JSON summary. P
 
 ```sh
 cargo build --locked --manifest-path src/alephir/Cargo.toml --bin aleph-ir
-python -m omega_engine.alephir.aleph_ir.entrypoints.wdp_reasoning
+(cd omega_engine/alephir && python -m aleph_ir.entrypoints.wdp_reasoning)
 cargo test --locked --manifest-path src/alephir/Cargo.toml
 (cd omega_engine/alephir && python -m unittest discover -v -s tests)
 ```
@@ -78,7 +78,7 @@ Hashes, paths and typed expression matches nominate candidates. Compare hypothes
 [Witnessed choice](../../../experiments/006_below_above_outside_lean/aleph_and_witnessed_choice.md) asks for one fixed successful program and, for each admissible competitor ψ, a possibly different pair with equal ψ reports and unequal demanded answers. The two-bit `varyingPairs` example rules out interchanging those quantifiers. Applying `O_blocks_factors` to a supplied pair leaves the construction of the pair for each ψ open. File counts, checker agreement and LFIR levels do not discharge this obligation. It does not block the integration.
 
 ### LFIR Schema & Stage A+B Resource Constraints (Mandatory)
-Consult `omega_engine/alephir/documentation/lfir_rf_mapping.md` and `omega_engine/alephir/documentation/lfir_stage_ab_inventory.md`:
+Use the two pinned LFIR documents linked above. The live Python tree changed in #1710.
 - Classify declaration-level outcomes strictly with existing `R0–R5` / `F01–F14` mappings and `distinction_contract.py` `STATUSES` (no third status language; `UNDERDETERMINED` ≠ `OPEN`; `F04`/`F06`/`F07` do **not** establish `F10` without a Stage I/J search residue).
 - Keep `fm/lean/Aleph/AlephExternal/` Phase 2 `Finset` residue (`201` `.lean`, `82` chain files, `50` using `Finset`) fenced as a separate core-only `FSet` port commission (`F04`/`F06`, never `F10`).
 - Preserve Stage C–N coverage denominators (`files(X, P)`, `decls(X, P)`): failed elaborations stay in the denominator as `F02`/`F03`, never excluded.
@@ -159,8 +159,8 @@ Use **terms** (`Terms`, `holds_on`, `supplies_terms`) rather than "admission" fo
 ### AlephIR
 
 - `omega_engine\alephir` (renamed from `omega_engine_one_aleph_ir`)
-- `omega_engine\alephir\documentation\lfir_rf_mapping.md` (adjacent canonical resource: LFIR `R0–R5` / `F01–F14` mapping onto existing Aleph IR schema, binding `F10` fence, closure-ledger status alignment)
-- `omega_engine\alephir\documentation\lfir_stage_ab_inventory.md` (adjacent canonical resource: Stage A+B inventory at pins `6fa8c1ce`/`508e3cfb`, `_aleph_tree` JSON/YAML parity census, `AlephExternal/` Phase 2 `Finset` fence, Stage C–N coverage denominators, and 5 Stage C residuals)
+- `omega_engine\alephir\documentation\lfir_rf_mapping.md` (historical reference: LFIR `R0–R5` / `F01–F14` mapping onto existing Aleph IR schema, binding `F10` fence, closure-ledger status alignment)
+- `omega_engine\alephir\documentation\lfir_stage_ab_inventory.md` (historical reference: Stage A+B inventory at pins `6fa8c1ce`/`508e3cfb`, `_aleph_tree` JSON/YAML parity census, `AlephExternal/` Phase 2 `Finset` fence, Stage C–N coverage denominators, and 5 Stage C residuals)
 - `fm\lean\AlephIR` (`DemandCheck`, `ExportIR`, `KernelCongruence`, `ReconstructIR`, `SubstDemand`; repaired in Stage A+B)
 - `src\alephir` (`aleph-ir` Rust crate, 39/39 tests passing)
 
@@ -447,7 +447,7 @@ The count of explicit axiom declarations covers exported rows only. Use `#print 
 
 ### 5.7 LFIR Schema Mapping (`R0–R5` / `F01–F14`), Stage A+B Census, & Coverage Denominators
 
-Integrated from the adjacent canonical resources [lfir_rf_mapping.md](../../alephir/documentation/lfir_rf_mapping.md) and [lfir_stage_ab_inventory.md](../../alephir/documentation/lfir_stage_ab_inventory.md) (inventory pins `6fa8c1ce` / base `508e3cfb`, `AuthorityEffect: None`, Lean `v4.35.0`). No second IR or competing Aleph enumeration is introduced.
+Integrated from the historical references [lfir_rf_mapping.md](https://github.com/dbccpage/omega_codex/blob/a4bf3c2e781c0f84b1f01f70352121069f2bed5d/omega_engine/alephir/documentation/lfir_rf_mapping.md) and [lfir_stage_ab_inventory.md](https://github.com/dbccpage/omega_codex/blob/a4bf3c2e781c0f84b1f01f70352121069f2bed5d/omega_engine/alephir/documentation/lfir_stage_ab_inventory.md) (inventory pins `6fa8c1ce` / base `508e3cfb`, `AuthorityEffect: None`, Lean `v4.35.0`). No second IR or competing Aleph enumeration is introduced.
 
 #### Reconstruction Levels `R0–R5`
 
@@ -577,5 +577,5 @@ Direct inspection and import scanning confirm that **all 12 files are transitive
 
 1. **What EPIC000 supports:** Verified on-disk inventory for all 10 fusion terms across 12 canonical roots plus `experiments/wd2_standalone` (11 files), tracked Lean reasoning files (170 in-scope + 2 external), and tracked Rust reasoning files (40 files); complete 772/772 file accounting across the 9 requested directories; integrated LFIR Stage A+B schema mapping (`R0–R5` / `F01–F14`), `_aleph_tree` parity census (`6fa8c1ce`/`508e3cfb`), `AlephExternal/` `Finset` fence, and coverage denominators linked from `omega_engine/alephir/documentation/`; live `ExportIR.lean` + `aleph-ir` declaration-level deduplication census over 921 compiled `.olean` shards (`62,994` active declarations, `0` explicit `axiom` declarations); clean compilation of `AlephCore.«030_HostCommitmentsAndBoundary»` and `aleph-lean-check.exe` under Lean `v4.35.0`; and identical canonical JSON verdicts between the Lean 4 and Rust binaries on 229 differential cases (54 fixtures + 50 baseline random + 125 large-carrier fuzz cases up to `n = 64`), with passing mutation negative controls.
 2. **What EPIC000 does not support:** It does not establish formal semantic equivalence between arbitrary Rust code and Lean propositions, does not cover uncompiled `.lean` files outside the 921 exported `.olean` shards (including most of `Math/Reasoning/` and `Derivations/Reasoning/`), does not replace the owed full-tree rerun of the 524 Python tests under `omega_engine/alephir/` (Stage A+B ran in a sparse checkout), does not absorb the 12 Mathlib-dependent `ANA-004-WDP` Lean files or the 201 `AlephExternal/` files, and does not delete or merge duplicate files on disk.
-3. **Narrowest defensible claim:** Under the local Lean (`v4.33.0`/`v4.35.0`) and Rust toolchains, all 772 files in the 9 target directories plus `experiments/wd2_standalone` and Rust/Lean reasoning files are inventoried, LFIR `R0–R5`/`F01–F14` boundaries and Stage C–N denominators are attached from the adjacent canonical resources, the 921 compiled `.olean` shards are indexed in `aleph-ir` for Tranche 1–2B deduplication triage, and the Lean and Rust `src/aleph` binaries agree on all 229 tested finite cases.
+3. **Narrowest defensible claim:** Under the local Lean (`v4.33.0`/`v4.35.0`) and Rust toolchains, all 772 files in the 9 target directories plus `experiments/wd2_standalone` and Rust/Lean reasoning files are inventoried, LFIR `R0–R5`/`F01–F14` boundaries and Stage C–N denominators are attached from the historical references, the 921 compiled `.olean` shards are indexed in `aleph-ir` for Tranche 1–2B deduplication triage, and the Lean and Rust `src/aleph` binaries agree on all 229 tested finite cases.
 4. **Next test needed** — Implement A1 and check both verdicts, including the six mutations, before claiming a working integration.
