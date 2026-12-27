@@ -26,15 +26,24 @@ explicit finite carriers and are marked "absent upstream, proved locally"
 in their section comments.
 
 For `obl.narnf.boxed_law_two`: the contract `nf.epistemic.nar_nf` cites
-ref `002_s_n`, section `sn.md`. No file `002_s_n` or `sn.md` was located
-in this repository at this head; the DAG corpus pointers record that
-the ref is not evaluated there. The Boxed Law 2 statement itself is
-recorded in `atlas/ANA-057-NORMAL-FORMS/docs/normal_forms/sn/README.md`
+ref `002_s_n`, section `sn.md`. Rechecked at post-#1730 main `baf182ca`
+against the three sources named by Jeremy: `002_s_n` is a folder/strand
+name, not a file. `dag/derivations/05_mssn_sn/tfq_0510_sn_two_boxed_laws.md`
+(TFQ-0510) records the two boxed laws as design rules, not theorems: no
+Lean statement of the boxed laws exists there (recorded as a missing
+obligation), no checker enforces them, and the archived SN-C01 label is
+superseded and not adopted. `atlas/ANA-000-ALEPH/paper.md` describes
+`evaluate_two_boxed_laws_gate` (`src/aleph/src/cochain_obstruction.rs`)
+as a metadata checker on supplied flags whose PASS is a candidate check
+only, not a licensed lift, and
+`atlas/ANA-000-ALEPH/paper_lean_reference_map.yaml` has no boxed-law
+theorem entry. The Boxed Law 2 statement itself is recorded in
+`atlas/ANA-057-NORMAL-FORMS/docs/normal_forms/sn/README.md`
 (lines 55 and 78-79: the representation arrow `S(n) -> R(S(n))` is
 strictly one-way; external realizations possess zero authority to extend
 Genesis) and in the contract's formal statement. The theorem in that
 section is scoped to that recorded statement, and the obligation is
-fenced as not bridged to an upstream Lean theorem.
+fenced as not bridged to an upstream Lean theorem, because none exists.
 
 Terms: every result holds on the terms stated in its section.
 AuthorityEffect: None.
@@ -537,9 +546,10 @@ theorem no_witness_on_fin_zero (_r : Fin 0 → Fin 0 → Prop) :
     ∀ _a : Fin 0, False := fun a => Fin.elim0 a
 
 /-! ## 33. obl.narnf.boxed_law_two
-NOT BRIDGED to an upstream Lean theorem: the cited source `002_s_n`,
-section `sn.md`, was not located as a file in this repository at this
-head. The theorem below is scoped to the Boxed Law 2 statement recorded
+NOT BRIDGED to an upstream Lean theorem: the cited ref `002_s_n` is a
+folder/strand name, and TFQ-0510 in `dag/derivations/05_mssn_sn/`
+records the boxed laws as design rules with no Lean statement (see the
+module header for the recheck at post-#1730 main). The theorem below is scoped to the Boxed Law 2 statement recorded
 in `docs/normal_forms/sn/README.md` (lines 55, 78-79) and in the
 contract `nf.epistemic.nar_nf`'s formal statement: a derivation step is
 in the form when every generative source in its provenance list is

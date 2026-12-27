@@ -1275,7 +1275,7 @@ claims:
     NormalForms.AlephObligationBridges.support_list_card_two: '[propext]'
     NormalForms.AlephObligationBridges.unit_no_countermodel: '[propext]'
     NormalForms.AlephObligationBridges.witness_multiplicity: does not depend on any axioms
-  scope_note: 'Aleph bridges and derivation obligations (obligations 19-33): upstream bridges to PrimDiff and PointedRelations where present, local finite-carrier discharges where absent upstream. Obligation 33 (obl.narnf.boxed_law_two) is NOT discharged as an upstream bridge: no 002_s_n source and no fm/lean/One directory exist at this head; only the scoped contract statement is discharged and the register keeps the obligation open.'
+  scope_note: 'Aleph bridges and derivation obligations (obligations 19-33): upstream bridges to PrimDiff and PointedRelations where present, local finite-carrier discharges where absent upstream. Obligation 33 (obl.narnf.boxed_law_two) is NOT discharged as an upstream bridge and the register keeps it open; blocker corrected at v0.8.1: 002_s_n is a folder/strand name, TFQ-0510 (dag/derivations/05_mssn_sn/tfq_0510_sn_two_boxed_laws.md) records the boxed laws as design rules with no Lean statement and no enforcing checker, the ANA-000 lean map has no boxed-law theorem entry, and the Rust gate in ANA-000 paper.md is a metadata checker on supplied flags (candidate check only); only the scoped contract statement is discharged.'
 - claim_id: NF-47
   regime: runtime
   status: MECHANIZED_CANONICAL
@@ -1440,7 +1440,7 @@ docs_normal_forms_accounting:
   index_contracts_accounted: 121
   open_obligation_rows_accounted: 62
   open_obligation_note: '62 rows in docs/normal_forms/atlas_claim_ledger.md (60 obl.* rows plus 2 bqnf.obligation.*
-    rows): 56 mechanized in canonical Lean at v0.8.0 (15 at v0.7.0 plus 41 discharged in slices 1-4, several at stated Bucket C scope), 6 remain open: obl.narnf.boxed_law_two (no upstream source at this head) and the 5 Bucket D obligations (obl.eqnf.claim_hygiene_invariant, obl.efnf.permission_soundness_precondition, obl.rpnf.reading_of_admission_unresolved, obl.scnf.measures_are_declared_not_derived, obl.nf.experimental.7nf).'
+    rows): 56 mechanized in canonical Lean at v0.8.0 (15 at v0.7.0 plus 41 discharged in slices 1-4, several at stated Bucket C scope), 6 remain open: obl.narnf.boxed_law_two (design rules in TFQ-0510, no Lean statement or upstream theorem; blocker corrected at v0.8.1) and the 5 Bucket D obligations (obl.eqnf.claim_hygiene_invariant, obl.efnf.permission_soundness_precondition, obl.rpnf.reading_of_admission_unresolved, obl.scnf.measures_are_declared_not_derived, obl.nf.experimental.7nf).'
   status_counts:
     MECHANIZED_CANONICAL: 103
     MECHANIZED_SIBLING_ALEPH: 1
