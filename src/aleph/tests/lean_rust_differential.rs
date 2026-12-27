@@ -34,13 +34,14 @@ fn run_binary_jsonl(bin: &std::path::Path, input: &str) -> Vec<Value> {
         .stderr(Stdio::piped())
         .spawn()
         .unwrap_or_else(|e| panic!("failed to spawn {}: {e}", bin.display()));
-    child
-        .stdin
-        .as_mut()
-        .expect("stdin pipe")
-        .write_all(input.as_bytes())
-        .expect("write stdin");
+    let mut stdin = child.stdin.take().expect("stdin pipe");
+    let input_owned = input.to_string();
+    let writer = std::thread::spawn(move || {
+        let _ = stdin.write_all(input_owned.as_bytes());
+        let _ = stdin.flush();
+    });
     let output = child.wait_with_output().expect("wait output");
+    writer.join().expect("stdin writer thread panicked");
     assert!(
         output.status.success(),
         "binary {} failed (status={:?}):\nstderr={}",
