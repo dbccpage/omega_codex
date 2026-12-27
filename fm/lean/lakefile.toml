@@ -851,9 +851,9 @@ srcDir = "Math/Imported/WitnessedDifference"
 roots = ["WitnessedDifference.Core"]
 
 [[lean_lib]]
-name = "AlephWolandOperads"
+name = "OmegaEngineMoscowOperads"
 srcDir = "."
-roots = ["Aleph.Woland.Operads"]
+roots = ["OmegaEngine.Moscow.Operads"]
 
 
 

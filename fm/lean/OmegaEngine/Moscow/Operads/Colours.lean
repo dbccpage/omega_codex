@@ -7,7 +7,7 @@ AuthorityEffect: None.
 GenesisEffect: None.
 authorized_by: None.
 
-Canonical Stratum-1 foundations for `Aleph.Woland.Operads`:
+Canonical Stratum-1 foundations for `OmegaEngine.Moscow.Operads`:
 - Closed 10-colour universe `C_10` (`Audit`, `Code`, `Contract`, `Diagram`,
   `Ledger`, `Paper`, `Post`, `Proof`, `Receipt`, `State`)
 - Binary polarity core (`plus` = constructive `O^+`, `minus` = interrogative `O^-`)
@@ -19,7 +19,7 @@ Canonical Stratum-1 foundations for `Aleph.Woland.Operads`:
   `AuthorizedBy.none`, and `Receipt`.
 -/
 
-namespace Aleph.Woland.Operads
+namespace OmegaEngine.Moscow.Operads
 
 /-- Sovereign authority effect: all Moscow operad kernels carry strictly `AuthorityEffect.none`. -/
 inductive AuthorityEffect where
@@ -266,4 +266,4 @@ theorem receipt_non_authority (r : Receipt) :
   cases r.authorizedBy
   exact ⟨rfl, rfl, rfl, rfl⟩
 
-end Aleph.Woland.Operads
+end OmegaEngine.Moscow.Operads

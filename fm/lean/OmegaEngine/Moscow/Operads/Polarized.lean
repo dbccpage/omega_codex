@@ -1,6 +1,6 @@
 import Init
-import Aleph.Woland.Operads.Colours
-import Aleph.Woland.Operads.Planar
+import OmegaEngine.Moscow.Operads.Colours
+import OmegaEngine.Moscow.Operads.Planar
 
 /-!
 # OP-09 & OP-19: Four-Polarity Core, Graft Guards, Finding Monotonicity, and Detection–Repair Orthogonality
@@ -21,9 +21,9 @@ Formalizes the `OP-19` completion over the binary `(O^+, O^-)` core in `Planar.l
 - Fail-closed `Gate4Receipt` carrying `AuthorityEffect.none` and `AuthorizedBy.none`.
 -/
 
-namespace Aleph.Woland.Operads.Polarized
+namespace OmegaEngine.Moscow.Operads.Polarized
 
-open Aleph.Woland.Operads
+open OmegaEngine.Moscow.Operads
 
 /-- Full four-polarity operad classification (`OP-19`):
     - `constructive`  (`O^+`): produces candidate artifacts
@@ -414,4 +414,4 @@ theorem gate4_refuses_when_findings_nonempty
   | nil => exact False.elim (hne h)
   | cons _ _ => simp
 
-end Aleph.Woland.Operads.Polarized
+end OmegaEngine.Moscow.Operads.Polarized

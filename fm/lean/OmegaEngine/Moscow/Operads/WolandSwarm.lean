@@ -1,6 +1,6 @@
 import Init
-import Aleph.Woland.Operads.Colours
-import Aleph.Woland.Operads.Planar
+import OmegaEngine.Moscow.Operads.Colours
+import OmegaEngine.Moscow.Operads.Planar
 
 /-!
 # Woland Swarm Operads Formalization
@@ -27,9 +27,9 @@ Consolidated formalization uniting `WolandSwarmCore`, `WolandSwarmMachine`,
    refusal, and `HostStep` indexed by `AuthorityEffect.none`.
 -/
 
-namespace Aleph.Woland.Operads.WolandSwarm
+namespace OmegaEngine.Moscow.Operads.WolandSwarm
 
-open Aleph.Woland.Operads
+open OmegaEngine.Moscow.Operads
 
 /-! ## Section 1: `SwarmSpecialization` Narrowing Closure -/
 
@@ -1280,4 +1280,4 @@ theorem runHost_holds_on (c : HostCtor) (s d b : Int) :
     stepHoldsOn { priorDemand := s, discharged := d, born := b } (runHost c s d b) := by
   cases c <;> exact ⟨rfl, rfl, rfl, rfl⟩
 
-end Aleph.Woland.Operads.WolandSwarm
+end OmegaEngine.Moscow.Operads.WolandSwarm

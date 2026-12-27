@@ -1,5 +1,5 @@
 import Init
-import Aleph.Woland.Operads.Colours
+import OmegaEngine.Moscow.Operads.Colours
 
 /-!
 # Canonical Planar Coloured Operad Kernel (`OP-01`..`OP-17`)
@@ -8,7 +8,7 @@ AuthorityEffect: None.
 GenesisEffect: None.
 authorized_by: None.
 
-Consolidated core-only (`import Init` + `Aleph.Woland.Operads.Colours`) planar
+Consolidated core-only (`import Init` + `OmegaEngine.Moscow.Operads.Colours`) planar
 operad formalization covering:
 - `OperadOp` with structural `isIdentity : Bool` (preventing `id_*` name spoofing)
 - `PlanarTree`, decidable `WellTyped`, `leaves`, partial `graftAt`, `normalize`, `composeAt`
@@ -20,7 +20,7 @@ operad formalization covering:
 - Sovereign non-authority `DeliberationReceipt` and `TregReceipt` (`AuthorityEffect.none`, `AuthorizedBy.none`).
 -/
 
-namespace Aleph.Woland.Operads
+namespace OmegaEngine.Moscow.Operads
 
 /-! ## Section 1: Typed Operation Signatures & Anti-Spoofing Structural Identity -/
 
@@ -1553,4 +1553,4 @@ theorem emitTregReceipt_non_authority
     (emitTregReceipt id op prot lrn fp tot cur).authorityEffect.toString = "None" :=
   ⟨rfl, rfl, rfl⟩
 
-end Aleph.Woland.Operads
+end OmegaEngine.Moscow.Operads

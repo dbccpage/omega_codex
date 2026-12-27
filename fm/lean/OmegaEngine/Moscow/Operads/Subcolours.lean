@@ -1,5 +1,5 @@
 import Init
-import Aleph.Woland.Operads.Colours
+import OmegaEngine.Moscow.Operads.Colours
 
 /-!
 # OP-18 — Subcolour Refinement, Base Erasure Functor, and Five-Axis Lifecycle Facets
@@ -20,9 +20,9 @@ formalization of:
 - Five-axis `LifecycleFacets` using `TermsFacet` (`unheld | held | retired`).
 -/
 
-namespace Aleph.Woland.Operads.Subcolours
+namespace OmegaEngine.Moscow.Operads.Subcolours
 
-open Aleph.Woland.Operads
+open OmegaEngine.Moscow.Operads
 
 /-- Exact 8 settled `Base.sub` subcolours matching `SETTLED_SUBCOLOURS`. -/
 inductive SubColour where
@@ -680,4 +680,4 @@ theorem executable_requires_held_terms {lf : LifecycleFacets}
     (hex : lf.isExecutable) : lf.terms = .held :=
   hex.2.2.2.2
 
-end Aleph.Woland.Operads.Subcolours
+end OmegaEngine.Moscow.Operads.Subcolours
