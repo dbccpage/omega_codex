@@ -230,8 +230,8 @@ lean_lib WitnessedRelationMathImports where
   srcDir := "."
   leanOptions := #[⟨`autoImplicit, true⟩]
   roots := #[
-    `BookedPhase.Kernel, `Contextuality.ContextualModels, `OmegaCodex.Presentation,
-    `OmegaCodex.ReadoutDescent, `OmegaCodex.Recovery, `WitnessedDifference.ActivationScore,
+    `BookedPhase.Kernel, `Contextuality.ContextualModels,
+    `WitnessedDifference.ActivationScore,
     `WitnessedDifference.SingleCrossing,
     `WitnessedDifference.ChoicePrinciplePrices, `WitnessedDifference.ChshRepairFloor,
     `WitnessedDifference.ClassicalCorner, `WitnessedDifference.ComponentReports,
