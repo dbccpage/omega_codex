@@ -13,8 +13,7 @@ use std::fmt;
 use std::path::{Path, PathBuf};
 
 /// Supported `smplx.nf.contract.*` schema versions.
-pub const SUPPORTED_SCHEMA_VERSIONS: [&str; 2] =
-    ["smplx.nf.contract.v0", "smplx.nf.contract.v1"];
+pub const SUPPORTED_SCHEMA_VERSIONS: [&str; 2] = ["smplx.nf.contract.v0", "smplx.nf.contract.v1"];
 
 /// Exact set of 11 classical relational true normal forms
 /// (`qualifies_as_true_normal_form: true`).
@@ -215,7 +214,10 @@ impl fmt::Display for ContractViolation {
                 "unsupported schema_version {schema_version:?} in {contract_id}"
             ),
             Self::InvalidStem { id } => {
-                write!(f, "invalid contract stem {id:?}; expected nf.<domain>.<form>")
+                write!(
+                    f,
+                    "invalid contract stem {id:?}; expected nf.<domain>.<form>"
+                )
             }
             Self::EmptyIdentityField { field } => {
                 write!(f, "identity.{field} must not be empty")
@@ -534,7 +536,10 @@ fn collect_json_files(dir: &Path, out: &mut Vec<PathBuf>) -> Result<(), Contract
             let fname = name.to_str().unwrap_or_default();
             if matches!(
                 fname,
-                "index.json" | "MANIFEST.json" | "nf_domain_index.json" | "packaged_demo_catalog.json"
+                "index.json"
+                    | "MANIFEST.json"
+                    | "nf_domain_index.json"
+                    | "packaged_demo_catalog.json"
             ) {
                 continue;
             }
@@ -669,3 +674,5 @@ impl BoundaryRecord {
         self.capacity_bound.saturating_sub(self.admitted_items)
     }
 }
+pub mod golden;
+pub mod parser;

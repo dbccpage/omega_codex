@@ -1052,6 +1052,9 @@ roots = [
   "SnfRetirement.PassageAndFaceContracts",
   "SnfRetirement.SixNf",
   "SnfRetirement.SixNfDomains",
+  "AlephIR",
+  "FinitePipelineLaws",
+  "CoverageRegister",
 ]
 
 # EPIC000 A1: WDP and Aleph executable-reasoning sources for AlephIR.WdpReasoning.

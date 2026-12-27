@@ -5,6 +5,6 @@
 
 pub mod chase;
 pub mod decomposition;
+pub mod extensions;
 pub mod schema;
 pub mod six_nf;
-
