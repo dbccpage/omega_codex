@@ -10,10 +10,15 @@ import AlephCore.«3.1.NormalFormCountermodels»
 import AlephCore.«3.2.RegressionControls»
 import AlephCore.«3.3.IrLedgerCore»
 import AlephCore.«3.4.IrLedgerCounterexamples»
-import AlephCore.«000_FoundationalEquivalences»
-import AlephCore.«010_TwoRulesObstructionAlgebra»
-import AlephCore.«020_LiftForgetAndOperadBoundaries»
-import AlephCore.«030_HostCommitmentsAndBoundary»
+import AlephCore.«0.2.FoundationalEquivalences»
+import AlephCore.«0.3.TwoRulesObstructionAlgebra»
+import AlephCore.«0.4.RepairMinimality»
+import AlephCore.«0.5.LiftForgetUnderdetermination»
+import AlephCore.«0.6.CutLawsAndResiduals»
+import AlephCore.«0.7.OperadAndLocalBounds»
+import AlephCore.«0.8.ExecutableObstructionSearch»
+import AlephCore.«0.9.HostBoundaryControls»
+import AlephCore.«0.10.AlignmentObstruction»
 
 set_option autoImplicit false
 
@@ -167,75 +172,79 @@ set_option autoImplicit false
 #print axioms AlephCore.DifferentialAudit.rref_sep_uniqueness
 
 -- IR Ledger & Counterexamples (2026-12-19, review.md integration).
-#print axioms AlephCore.IrLedger.Foundation.local_records_do_not_determine_incidence
-#print axioms AlephCore.IrLedger.Foundation.gluing_represents_finite_chain
-#print axioms AlephCore.IrLedger.Foundation.orientation_forget_obstruction
-#print axioms AlephCore.IrLedger.Foundation.forget_orientation_equal
-#print axioms AlephCore.IrLedger.Foundation.contraction_terminates_of_measure
-#print axioms AlephCore.IrLedger.Foundation.newman_confluent
-#print axioms AlephCore.IrLedger.Foundation.unique_normal_form_of_confluent
-#print axioms AlephCore.IrLedger.Exhaustion.isMin_minkowski
-#print axioms AlephCore.IrLedger.Exhaustion.isMax_minkowski
-#print axioms AlephCore.IrLedger.Exhaustion.minkowski_assoc
-#print axioms AlephCore.IrLedger.Exhaustion.Istar_add_closed
-#print axioms AlephCore.IrLedger.Exhaustion.Istar_indecomposable
-#print axioms AlephCore.IrLedger.Exhaustion.extremal_monoid_not_finitely_generated
-#print axioms AlephCore.IrLedger.Comparison.global_section_implies_closed_walk_survival
-#print axioms AlephCore.IrLedger.Comparison.bijective_holonomy_fixed_point_equiv
-#print axioms AlephCore.IrLedger.Comparison.spanning_tree_unique_descent
-#print axioms AlephCore.IrLedger.Comparison.natural_join_assoc
-#print axioms AlephCore.IrLedger.Comparison.W_concat
-#print axioms AlephCore.IrLedger.Comparison.naive_does_not_enforce_binding_equality
-#print axioms AlephCore.IrLedger.Comparison.endpoint_projection_exact_iff
-#print axioms AlephCore.IrLedger.Comparison.endpoint_projection_shared_overlap_exact_iff
-#print axioms AlephCore.IrLedger.IR.equivD_equivalence
-#print axioms AlephCore.IrLedger.IR.equivD_congr
-#print axioms AlephCore.IrLedger.IR.equivD_maximal
-#print axioms AlephCore.IrLedger.IR.equivD_union
-#print axioms AlephCore.IrLedger.IR.quotient_sound
-#print axioms AlephCore.IrLedger.IR.unsound_iff_obstruction
-#print axioms AlephCore.IrLedger.IR.sound_surjective_factorization
-#print axioms AlephCore.IrLedger.IR.profile_complete_invariant
-#print axioms AlephCore.IrLedger.IR.subset_sat
-#print axioms AlephCore.IrLedger.IR.profile_sat
-#print axioms AlephCore.IrLedger.IR.sat_idem
-#print axioms AlephCore.IrLedger.IR.sat_unique_maximal
-#print axioms AlephCore.IrLedger.IR.equivL_unrestricted
-#print axioms AlephCore.IrLedger.IR.full_recovery_iff
-#print axioms AlephCore.IrLedger.IR.lift_exists_iff_receipt_sufficient
-#print axioms AlephCore.IrLedger.IR.obstruction_does_not_imply_repair
-#print axioms AlephCore.IrLedger.IR.receipt_coarsening_can_destroy_lift
-#print axioms AlephCore.IrLedger.IR.lift_requires_larger_carrier
-#print axioms AlephCore.IrLedger.IR.pigeonhole
-#print axioms AlephCore.IrLedger.IR.no_fixed_finite_receipt_budget
-#print axioms AlephCore.IrLedger.IR.internal_reducedness_not_external_adequacy
-#print axioms AlephCore.IrLedger.IR.receipt_equiv_characterizes_sufficiency
-#print axioms AlephCore.IrLedgerCounterexamples.c01_local_records_not_composition
-#print axioms AlephCore.IrLedgerCounterexamples.c03_orientation_obstruction
-#print axioms AlephCore.IrLedgerCounterexamples.c04_boolean_blocking_quotient
-#print axioms AlephCore.IrLedgerCounterexamples.c05_single_role_reversing_gluing_irreducible
-#print axioms AlephCore.IrLedgerCounterexamples.c07_non_unique_exhaustion_depth
-#print axioms AlephCore.IrLedgerCounterexamples.c08_zero_one_not_in_Istar
-#print axioms AlephCore.IrLedgerCounterexamples.c09_four_vertex_tree_no_global_section
-#print axioms AlephCore.IrLedgerCounterexamples.c10_k4_three_color_closed_walk_no_global
-#print axioms AlephCore.IrLedgerCounterexamples.c11_ambiguous_transport_globally_realizable
-#print axioms AlephCore.IrLedgerCounterexamples.c15_incomplete_observable_region
-#print axioms AlephCore.IrLedgerCounterexamples.c16_non_unique_minimal_generators
-#print axioms AlephCore.IrLedgerCounterexamples.c17_same_receipt_noniso_refinements
-#print axioms AlephCore.IrLedgerCounterexamples.p4_three_history_clock_spin_underdetermination
+-- Prefix correction 2026-12-26: these theorems are owned by `fm/lean/Aleph`
+-- under the `One.*` namespaces (`One.IrLedger.*`, `One.IrLedgerCounterexamples`,
+-- `One.PhysicsAscent`); the `AlephCore.*` prefixes previously used here named
+-- no constants and failed the build at base. See `CLAIMS_AUDIT.md` item CA-08.
+#print axioms One.IrLedger.Foundation.local_records_do_not_determine_incidence
+#print axioms One.IrLedger.Foundation.gluing_represents_finite_chain
+#print axioms One.IrLedger.Foundation.orientation_forget_obstruction
+#print axioms One.IrLedger.Foundation.forget_orientation_equal
+#print axioms One.IrLedger.Foundation.contraction_terminates_of_measure
+#print axioms One.IrLedger.Foundation.newman_confluent
+#print axioms One.IrLedger.Foundation.unique_normal_form_of_confluent
+#print axioms One.IrLedger.Exhaustion.isMin_minkowski
+#print axioms One.IrLedger.Exhaustion.isMax_minkowski
+#print axioms One.IrLedger.Exhaustion.minkowski_assoc
+#print axioms One.IrLedger.Exhaustion.Istar_add_closed
+#print axioms One.IrLedger.Exhaustion.Istar_indecomposable
+#print axioms One.IrLedger.Exhaustion.extremal_monoid_not_finitely_generated
+#print axioms One.IrLedger.Comparison.global_section_implies_closed_walk_survival
+#print axioms One.IrLedger.Comparison.bijective_holonomy_fixed_point_equiv
+#print axioms One.IrLedger.Comparison.spanning_tree_unique_descent
+#print axioms One.IrLedger.Comparison.natural_join_assoc
+#print axioms One.IrLedger.Comparison.W_concat
+#print axioms One.IrLedger.Comparison.naive_does_not_enforce_binding_equality
+#print axioms One.IrLedger.Comparison.endpoint_projection_exact_iff
+#print axioms One.IrLedger.Comparison.endpoint_projection_shared_overlap_exact_iff
+#print axioms One.IrLedger.IR.equivD_equivalence
+#print axioms One.IrLedger.IR.equivD_congr
+#print axioms One.IrLedger.IR.equivD_maximal
+#print axioms One.IrLedger.IR.equivD_union
+#print axioms One.IrLedger.IR.quotient_sound
+#print axioms One.IrLedger.IR.unsound_iff_obstruction
+#print axioms One.IrLedger.IR.sound_surjective_factorization
+#print axioms One.IrLedger.IR.profile_complete_invariant
+#print axioms One.IrLedger.IR.subset_sat
+#print axioms One.IrLedger.IR.profile_sat
+#print axioms One.IrLedger.IR.sat_idem
+#print axioms One.IrLedger.IR.sat_unique_maximal
+#print axioms One.IrLedger.IR.equivL_unrestricted
+#print axioms One.IrLedger.IR.full_recovery_iff
+#print axioms One.IrLedger.IR.lift_exists_iff_receipt_sufficient
+#print axioms One.IrLedger.IR.obstruction_does_not_imply_repair
+#print axioms One.IrLedger.IR.receipt_coarsening_can_destroy_lift
+#print axioms One.IrLedger.IR.lift_requires_larger_carrier
+#print axioms One.IrLedger.IR.pigeonhole
+#print axioms One.IrLedger.IR.no_fixed_finite_receipt_budget
+#print axioms One.IrLedger.IR.internal_reducedness_not_external_adequacy
+#print axioms One.IrLedger.IR.receipt_equiv_characterizes_sufficiency
+#print axioms One.IrLedgerCounterexamples.c01_local_records_not_composition
+#print axioms One.IrLedgerCounterexamples.c03_orientation_obstruction
+#print axioms One.IrLedgerCounterexamples.c04_boolean_blocking_quotient
+#print axioms One.IrLedgerCounterexamples.c05_single_role_reversing_gluing_irreducible
+#print axioms One.IrLedgerCounterexamples.c07_non_unique_exhaustion_depth
+#print axioms One.IrLedgerCounterexamples.c08_zero_one_not_in_Istar
+#print axioms One.IrLedgerCounterexamples.c09_four_vertex_tree_no_global_section
+#print axioms One.IrLedgerCounterexamples.c10_k4_three_color_closed_walk_no_global
+#print axioms One.IrLedgerCounterexamples.c11_ambiguous_transport_globally_realizable
+#print axioms One.IrLedgerCounterexamples.c15_incomplete_observable_region
+#print axioms One.IrLedgerCounterexamples.c16_non_unique_minimal_generators
+#print axioms One.IrLedgerCounterexamples.c17_same_receipt_noniso_refinements
+#print axioms One.IrLedgerCounterexamples.p4_three_history_clock_spin_underdetermination
 
 -- DefectCoupling & PhysicsAscent coverage (2026-12-25 consolidation).
 #print axioms AlephCore.DefectCoupling.controls
 #print axioms AlephCore.DefectCoupling.order_control
 #print axioms AlephCore.DefectCoupling.audit
-#print axioms AlephCore.PhysicsAscent.canDecodeAll_iff_sound
-#print axioms AlephCore.PhysicsAscent.O_blocks_factors
-#print axioms AlephCore.PhysicsAscent.factors_iff_fiberConstant
-#print axioms AlephCore.PhysicsAscent.exact_iff_period_zero
-#print axioms AlephCore.PhysicsAscent.no_common_clock
-#print axioms AlephCore.PhysicsAscent.summaryClosed_iter
+#print axioms One.PhysicsAscent.canDecodeAll_iff_sound
+#print axioms One.PhysicsAscent.O_blocks_factors
+#print axioms One.PhysicsAscent.factors_iff_fiberConstant
+#print axioms One.PhysicsAscent.exact_iff_period_zero
+#print axioms One.PhysicsAscent.no_common_clock
+#print axioms One.PhysicsAscent.summaryClosed_iter
 
--- Consolidated Foundational Modules (000-030, 2026-12-25).
+-- Consolidated Foundational Modules (0.2–0.10; renamed from 000–030 on 2026-12-26).
 #print axioms AlephCore.FoundationalEquivalences.one_O_iff_aleph_O
 #print axioms AlephCore.FoundationalEquivalences.one_factors_iff_aleph_factors
 #print axioms AlephCore.FoundationalEquivalences.one_joint_eq_aleph_joint
@@ -260,61 +269,61 @@ set_option autoImplicit false
 #print axioms AlephCore.TwoRulesObstructionAlgebra.progress_not_termination
 #print axioms AlephCore.TwoRulesObstructionAlgebra.repair_order_not_confluent
 #print axioms AlephCore.TwoRulesObstructionAlgebra.confluent_allows_nonminimal_step
-#print axioms AlephCore.TwoRulesObstructionAlgebra.collapsed_no_decoder
-#print axioms AlephCore.TwoRulesObstructionAlgebra.extended_exact
-#print axioms AlephCore.TwoRulesObstructionAlgebra.extended_public_still_collapses
-#print axioms AlephCore.TwoRulesObstructionAlgebra.replacement_exact
-#print axioms AlephCore.TwoRulesObstructionAlgebra.demand_change_ne_obstruction_removal
-#print axioms AlephCore.TwoRulesObstructionAlgebra.warrant_does_not_entail_authority
-#print axioms AlephCore.TwoRulesObstructionAlgebra.no_least_repair
-#print axioms AlephCore.TwoRulesObstructionAlgebra.tri_least_implies_inclusion_minimal
-#print axioms AlephCore.TwoRulesObstructionAlgebra.tri_cardMin_implies_inclusion_minimal
-#print axioms AlephCore.TwoRulesObstructionAlgebra.tri_inclusion_minimal_implies_locally_irreducible
-#print axioms AlephCore.TwoRulesObstructionAlgebra.pq_locally_irreducible_not_card_min
-#print axioms AlephCore.TwoRulesObstructionAlgebra.pqr_locally_irreducible_not_inclusion_minimal
-#print axioms AlephCore.LiftForgetAndOperadBoundaries.finite_underdetermination
-#print axioms AlephCore.LiftForgetAndOperadBoundaries.residuals_injective
-#print axioms AlephCore.LiftForgetAndOperadBoundaries.minimal_residual_repair
-#print axioms AlephCore.LiftForgetAndOperadBoundaries.raw_roundtrip
-#print axioms AlephCore.LiftForgetAndOperadBoundaries.raw_read_pub_stuck
-#print axioms AlephCore.LiftForgetAndOperadBoundaries.mSep_not_iso_mCol
-#print axioms AlephCore.LiftForgetAndOperadBoundaries.mSep_not_iso_mSwap
-#print axioms AlephCore.LiftForgetAndOperadBoundaries.mCol_not_iso_mSwap
-#print axioms AlephCore.LiftForgetAndOperadBoundaries.no_upper_safe_eq
-#print axioms AlephCore.LiftForgetAndOperadBoundaries.pairable_subsingleton
-#print axioms AlephCore.LiftForgetAndOperadBoundaries.cut_laws_independent
-#print axioms AlephCore.LiftForgetAndOperadBoundaries.residual_comp
-#print axioms AlephCore.LiftForgetAndOperadBoundaries.residual_capacity_non_multiplicative
-#print axioms AlephCore.LiftForgetAndOperadBoundaries.binary_breaks_unary_on_three
-#print axioms AlephCore.LiftForgetAndOperadBoundaries.A29_one_color_binary_operad_infinite_arities
-#print axioms AlephCore.LiftForgetAndOperadBoundaries.A29_no_finite_cover
-#print axioms AlephCore.LiftForgetAndOperadBoundaries.A30_non_iso_binary_hom_sets
-#print axioms AlephCore.LiftForgetAndOperadBoundaries.no_local_pr_box
-#print axioms AlephCore.HostCommitmentsAndBoundary.findObstructionList_some_sound
-#print axioms AlephCore.HostCommitmentsAndBoundary.findObstructionList_none_complete
-#print axioms AlephCore.HostCommitmentsAndBoundary.bool_collapsed_exec_witness
-#print axioms AlephCore.HostCommitmentsAndBoundary.bool_identity_exec_clear
-#print axioms AlephCore.HostCommitmentsAndBoundary.vacuous_premise_soundness_gap
-#print axioms AlephCore.HostCommitmentsAndBoundary.interpretation_underdetermination
-#print axioms AlephCore.HostCommitmentsAndBoundary.single_use_unit_warrant_unique
-#print axioms AlephCore.HostCommitmentsAndBoundary.ind_ne_id_witness
-#print axioms AlephCore.HostCommitmentsAndBoundary.not_ind_implies_ne_witness
-#print axioms AlephCore.HostCommitmentsAndBoundary.left_local
-#print axioms AlephCore.HostCommitmentsAndBoundary.right_local
-#print axioms AlephCore.HostCommitmentsAndBoundary.untagged_joint_impossible
-#print axioms AlephCore.HostCommitmentsAndBoundary.tagged_joint_exists
-#print axioms AlephCore.HostCommitmentsAndBoundary.refusal_ne_negation
-#print axioms AlephCore.HostCommitmentsAndBoundary.oneshot_non_assoc_witness
-#print axioms AlephCore.HostCommitmentsAndBoundary.oneshot_no_left_identity
-#print axioms AlephCore.HostCommitmentsAndBoundary.decodeAlign_toFun_inj
-#print axioms AlephCore.HostCommitmentsAndBoundary.encodeAlign_decodeAlign
-#print axioms AlephCore.HostCommitmentsAndBoundary.decodeAlign_encodeAlign
-#print axioms AlephCore.HostCommitmentsAndBoundary.alignment_obstruction_of_lt
-#print axioms AlephCore.HostCommitmentsAndBoundary.alignment_binary_obstruction
-#print axioms AlephCore.HostCommitmentsAndBoundary.alignment_binary_achievable
-#print axioms AlephCore.HostCommitmentsAndBoundary.alignment_min_bits_exact
-#print axioms AlephCore.HostCommitmentsAndBoundary.alignment_min_bits_table
-#print axioms AlephCore.HostCommitmentsAndBoundary.two_slot_symmetry_obstruction
+#print axioms AlephCore.RepairMinimality.collapsed_no_decoder
+#print axioms AlephCore.RepairMinimality.extended_exact
+#print axioms AlephCore.RepairMinimality.extended_public_still_collapses
+#print axioms AlephCore.RepairMinimality.replacement_exact
+#print axioms AlephCore.RepairMinimality.demand_change_ne_obstruction_removal
+#print axioms AlephCore.RepairMinimality.warrant_does_not_entail_authority
+#print axioms AlephCore.RepairMinimality.no_least_repair
+#print axioms AlephCore.RepairMinimality.tri_least_implies_inclusion_minimal
+#print axioms AlephCore.RepairMinimality.tri_cardMin_implies_inclusion_minimal
+#print axioms AlephCore.RepairMinimality.tri_inclusion_minimal_implies_locally_irreducible
+#print axioms AlephCore.RepairMinimality.pq_locally_irreducible_not_card_min
+#print axioms AlephCore.RepairMinimality.pqr_locally_irreducible_not_inclusion_minimal
+#print axioms AlephCore.LiftForgetUnderdetermination.finite_underdetermination
+#print axioms AlephCore.LiftForgetUnderdetermination.residuals_injective
+#print axioms AlephCore.LiftForgetUnderdetermination.minimal_residual_repair
+#print axioms AlephCore.LiftForgetUnderdetermination.raw_roundtrip
+#print axioms AlephCore.LiftForgetUnderdetermination.raw_read_pub_stuck
+#print axioms AlephCore.LiftForgetUnderdetermination.mSep_not_iso_mCol
+#print axioms AlephCore.LiftForgetUnderdetermination.mSep_not_iso_mSwap
+#print axioms AlephCore.LiftForgetUnderdetermination.mCol_not_iso_mSwap
+#print axioms AlephCore.LiftForgetUnderdetermination.no_upper_safe_eq
+#print axioms AlephCore.CutLawsAndResiduals.pairable_subsingleton
+#print axioms AlephCore.CutLawsAndResiduals.cut_laws_independent
+#print axioms AlephCore.CutLawsAndResiduals.residual_comp
+#print axioms AlephCore.CutLawsAndResiduals.residual_capacity_non_multiplicative
+#print axioms AlephCore.CutLawsAndResiduals.binary_breaks_unary_on_three
+#print axioms AlephCore.OperadAndLocalBounds.A29_one_color_binary_operad_infinite_arities
+#print axioms AlephCore.OperadAndLocalBounds.A29_no_finite_cover
+#print axioms AlephCore.OperadAndLocalBounds.A30_non_iso_binary_hom_sets
+#print axioms AlephCore.OperadAndLocalBounds.no_local_pr_box
+#print axioms AlephCore.ExecutableObstructionSearch.findObstructionList_some_sound
+#print axioms AlephCore.ExecutableObstructionSearch.findObstructionList_none_complete
+#print axioms AlephCore.ExecutableObstructionSearch.bool_collapsed_exec_witness
+#print axioms AlephCore.ExecutableObstructionSearch.bool_identity_exec_clear
+#print axioms AlephCore.HostBoundaryControls.vacuous_premise_soundness_gap
+#print axioms AlephCore.HostBoundaryControls.interpretation_underdetermination
+#print axioms AlephCore.HostBoundaryControls.single_use_unit_warrant_unique
+#print axioms AlephCore.HostBoundaryControls.ind_ne_id_witness
+#print axioms AlephCore.HostBoundaryControls.not_ind_implies_ne_witness
+#print axioms AlephCore.HostBoundaryControls.left_local
+#print axioms AlephCore.HostBoundaryControls.right_local
+#print axioms AlephCore.HostBoundaryControls.untagged_joint_impossible
+#print axioms AlephCore.HostBoundaryControls.tagged_joint_exists
+#print axioms AlephCore.HostBoundaryControls.refusal_ne_negation
+#print axioms AlephCore.HostBoundaryControls.oneshot_non_assoc_witness
+#print axioms AlephCore.HostBoundaryControls.oneshot_no_left_identity
+#print axioms AlephCore.AlignmentObstruction.decodeAlign_toFun_inj
+#print axioms AlephCore.AlignmentObstruction.encodeAlign_decodeAlign
+#print axioms AlephCore.AlignmentObstruction.decodeAlign_encodeAlign
+#print axioms AlephCore.AlignmentObstruction.alignment_obstruction_of_lt
+#print axioms AlephCore.AlignmentObstruction.alignment_binary_obstruction
+#print axioms AlephCore.AlignmentObstruction.alignment_binary_achievable
+#print axioms AlephCore.AlignmentObstruction.alignment_min_bits_exact
+#print axioms AlephCore.AlignmentObstruction.alignment_min_bits_table
+#print axioms AlephCore.AlignmentObstruction.two_slot_symmetry_obstruction
 
 def main : IO Unit := do
   IO.println "=== OneAleph Unified Verification (AuthorityEffect: none) ==="
